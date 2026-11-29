@@ -1594,6 +1594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baldur's Gate: Siege of Dragonspear - Digital Deluxe Edition | 52617 | [52617-baldurs-gate-siege-of-dragonspear-digital-deluxe-edition.json](./52617-baldurs-gate-siege-of-dragonspear-digital-deluxe-edition.json) |
 | Baldur's Gate: Tales of the Sword Coast | 81 | [81-baldurs-gate-tales-of-the-sword-coast.json](./81-baldurs-gate-tales-of-the-sword-coast.json) |
 | Baldur's Gate: The Complete Saga | 52616 | [52616-baldurs-gate-the-complete-saga.json](./52616-baldurs-gate-the-complete-saga.json) |
+| Baldur's Gate: The Original Saga | 431308 | [431308-baldurs-gate-the-original-saga.json](./431308-baldurs-gate-the-original-saga.json) |
 | Baldwin's Bear | 195262 | [195262-baldwins-bear.json](./195262-baldwins-bear.json) |
 | Baldy Bounce | 217460 | [217460-baldy-bounce.json](./217460-baldy-bounce.json) |
 | Baldy Dash | 314681 | [314681-baldy-dash.json](./314681-baldy-dash.json) |
@@ -8766,6 +8767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Rig Europe | 60097 | [60097-big-rig-europe.json](./60097-big-rig-europe.json) |
 | Big Rig Racing | 206285 | [206285-big-rig-racing.json](./206285-big-rig-racing.json) |
 | Big Rigs: Over the Road Racing | 7557 | [7557-big-rigs-over-the-road-racing.json](./7557-big-rigs-over-the-road-racing.json) |
+| Big Rigs: Over the Road Racing - You're Winner | 430704 | [430704-big-rigs-over-the-road-racing-youre-winner.json](./430704-big-rigs-over-the-road-racing-youre-winner.json) |
 | Big Rumble Boxing: Creed Champions | 137129 | [137129-big-rumble-boxing-creed-champions.json](./137129-big-rumble-boxing-creed-champions.json) |
 | Big Rumble Boxing: Creed Champions - Day One Edition | 153022 | [153022-big-rumble-boxing-creed-champions-day-one-edition.json](./153022-big-rumble-boxing-creed-champions-day-one-edition.json) |
 | Big Run | 11961 | [11961-big-run.json](./11961-big-run.json) |
@@ -9477,7 +9479,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Biomydra | 30749 | [30749-biomydra.json](./30749-biomydra.json) |
 | Bion Clash | 361009 | [361009-bion-clash.json](./361009-bion-clash.json) |
 | Bionic Attack | 36527 | [36527-bionic-attack.json](./36527-bionic-attack.json) |
-| Bionic Battle Mutants | 74990 | [74990-bionic-battle-mutants.json](./74990-bionic-battle-mutants.json) |
 | Bionic Battler | 48964 | [48964-bionic-battler.json](./48964-bionic-battler.json) |
 | Bionic Breakthrough | 268577 | [268577-bionic-breakthrough.json](./268577-bionic-breakthrough.json) |
 | Bionic Chainsaw Pogo Gorilla | 14526 | [14526-bionic-chainsaw-pogo-gorilla.json](./14526-bionic-chainsaw-pogo-gorilla.json) |
@@ -11560,6 +11561,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bleeding Canvas | 248729 | [248729-bleeding-canvas.json](./248729-bleeding-canvas.json) |
 | Bleeding Code | 328968 | [328968-bleeding-code.json](./328968-bleeding-code.json) |
 | Bleeding Deities | 244407 | [244407-bleeding-deities.json](./244407-bleeding-deities.json) |
+| Bleeding in Ink | 430719 | [430719-bleeding-in-ink.json](./430719-bleeding-in-ink.json) |
 | Bleeding Kansas | 51939 | [51939-bleeding-kansas.json](./51939-bleeding-kansas.json) |
 | Bleeding Knife | 89339 | [89339-bleeding-knife.json](./89339-bleeding-knife.json) |
 | Bleeding Metal Rainbow | 368730 | [368730-bleeding-metal-rainbow.json](./368730-bleeding-metal-rainbow.json) |
