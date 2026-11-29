@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T13:45:55.580Z",
-  "total_soundtracks": 3980,
+  "generated_at": "2026-11-29T14:15:55.894Z",
+  "total_soundtracks": 3981,
   "games": [
     {
       "igdb_id": 292844,
@@ -34571,6 +34571,20 @@
         {
           "album_name": "Revita (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2g8d3OuEacKcrZeyJNvZnf",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 55295,
+      "game_name": "Rex: Another Island",
+      "game_url": "https://ostdb.net/games/rex-another-island",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738152477a7e3e75e1dd5fdd4c",
+      "albums": [
+        {
+          "album_name": "Rex: Another Island the Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2ShUFn5PNQkt5gtvDAwZ0Z",
           "apple_music_url": "",
           "album_link_url": ""
         }
