@@ -3867,9 +3867,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teenage Mutant Ninja Turtles VS Power Rangers: Ultimate Hero Clash! | 58455 | [58455-teenage-mutant-ninja-turtles-vs-power-rangers-ultimate-hero-clash.json](./58455-teenage-mutant-ninja-turtles-vs-power-rangers-ultimate-hero-clash.json) |
 | Teenage Mutant Ninja Turtles x Hello Kitty and Friends | 362718 | [362718-teenage-mutant-ninja-turtles-x-hello-kitty-and-friends.json](./362718-teenage-mutant-ninja-turtles-x-hello-kitty-and-friends.json) |
 | Teenage Mutant Ninja Turtles X Justice League Turbo | 176027 | [176027-teenage-mutant-ninja-turtles-x-justice-league-turbo.json](./176027-teenage-mutant-ninja-turtles-x-justice-league-turbo.json) |
-| Teenage Mutant Ninja Turtles: Battle Match | 59375 | [59375-teenage-mutant-ninja-turtles-battle-match.json](./59375-teenage-mutant-ninja-turtles-battle-match.json) |
 | Teenage Mutant Ninja Turtles: Battle of the City | 146105 | [146105-teenage-mutant-ninja-turtles-battle-of-the-city.json](./146105-teenage-mutant-ninja-turtles-battle-of-the-city.json) |
-| Teenage Mutant Ninja Turtles: Brothers Unite | 61238 | [61238-teenage-mutant-ninja-turtles-brothers-unite.json](./61238-teenage-mutant-ninja-turtles-brothers-unite.json) |
 | Teenage Mutant Ninja Turtles: Cowabunga | 181836 | [181836-teenage-mutant-ninja-turtles-cowabunga.json](./181836-teenage-mutant-ninja-turtles-cowabunga.json) |
 | Teenage Mutant Ninja Turtles: Dark Horizons | 64790 | [64790-teenage-mutant-ninja-turtles-dark-horizons.json](./64790-teenage-mutant-ninja-turtles-dark-horizons.json) |
 | Teenage Mutant Ninja Turtles: Dimension X Assault | 198938 | [198938-teenage-mutant-ninja-turtles-dimension-x-assault.json](./198938-teenage-mutant-ninja-turtles-dimension-x-assault.json) |
@@ -4308,7 +4306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temple Knight Saga: Oath of the Knight's Sword | 267682 | [267682-temple-knight-saga-oath-of-the-knights-sword.json](./267682-temple-knight-saga-oath-of-the-knights-sword.json) |
 | Temple Maker 64 | 400852 | [400852-temple-maker-64.json](./400852-temple-maker-64.json) |
 | Temple of Aeryn | 267435 | [267435-temple-of-aeryn.json](./267435-temple-of-aeryn.json) |
-| Temple of Aluxes | 61621 | [61621-temple-of-aluxes.json](./61621-temple-of-aluxes.json) |
 | Temple Of Anubis: Judgement Of The Dead | 271736 | [271736-temple-of-anubis-judgement-of-the-dead.json](./271736-temple-of-anubis-judgement-of-the-dead.json) |
 | Temple of Apshai Trilogy | 2864 | [2864-temple-of-apshai-trilogy.json](./2864-temple-of-apshai-trilogy.json) |
 | Temple of Azathoth | 271060 | [271060-temple-of-azathoth.json](./271060-temple-of-azathoth.json) |
@@ -4360,7 +4357,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temple of the Winds | 282968 | [282968-temple-of-the-winds.json](./282968-temple-of-the-winds.json) |
 | Temple of the Wumpus | 148767 | [148767-temple-of-the-wumpus.json](./148767-temple-of-the-wumpus.json) |
 | Temple of Xiala | 86317 | [86317-temple-of-xiala.json](./86317-temple-of-xiala.json) |
-| Temple of Yog | 60419 | [60419-temple-of-yog.json](./60419-temple-of-yog.json) |
 | Temple of Your Mom | 423954 | [423954-temple-of-your-mom.json](./423954-temple-of-your-mom.json) |
 | Temple Raid | 74503 | [74503-temple-raid.json](./74503-temple-raid.json) |
 | Temple Raider | 181596 | [181596-temple-raider.json](./181596-temple-raider.json) |
@@ -7215,7 +7211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bartlett Saga | 387700 | [387700-the-bartlett-saga.json](./387700-the-bartlett-saga.json) |
 | The Base | 69386 | [69386-the-base.json](./69386-the-base.json) |
 | The Baseball 2002: Battle Ball Park Sengen | 267529 | [267529-the-baseball-2002-battle-ball-park-sengen.json](./267529-the-baseball-2002-battle-ball-park-sengen.json) |
-| The Baseball 2003 | 61401 | [61401-the-baseball-2003.json](./61401-the-baseball-2003.json) |
 | The Baseball 2003: Akikigou | 78816 | [78816-the-baseball-2003-akikigou.json](./78816-the-baseball-2003-akikigou.json) |
 | The Baseball 2003: Shuuki-gou | 269389 | [269389-the-baseball-2003-shuuki-gou.json](./269389-the-baseball-2003-shuuki-gou.json) |
 | The Baseball T | 217912 | [217912-the-baseball-t.json](./217912-the-baseball-t.json) |
@@ -11064,7 +11059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The First Scene | 360867 | [360867-the-first-scene.json](./360867-the-first-scene.json) |
 | The First Seal | 431478 | [431478-the-first-seal.json](./431478-the-first-seal.json) |
 | The First Settlement VR | 311550 | [311550-the-first-settlement-vr.json](./311550-the-first-settlement-vr.json) |
-| The First Skunk Bundle | 57866 | [57866-the-first-skunk-bundle.json](./57866-the-first-skunk-bundle.json) |
 | The First SMW Hack that will Ever be so Lucky as to Gain the Luxury of Leaving My PC | 278628 | [278628-the-first-smw-hack-that-will-ever-be-so-lucky-as-to-gain-the-luxury-of-leaving-my-pc.json](./278628-the-first-smw-hack-that-will-ever-be-so-lucky-as-to-gain-the-luxury-of-leaving-my-pc.json) |
 | The First Song of Dissonance | 137178 | [137178-the-first-song-of-dissonance.json](./137178-the-first-song-of-dissonance.json) |
 | The First Spark | 32394 | [32394-the-first-spark.json](./32394-the-first-spark.json) |
@@ -21718,7 +21712,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Walking Pet | 348503 | [348503-the-walking-pet.json](./348503-the-walking-pet.json) |
 | The Walking Stick | 189785 | [189785-the-walking-stick.json](./189785-the-walking-stick.json) |
 | The Walking Trade | 345095 | [345095-the-walking-trade.json](./345095-the-walking-trade.json) |
-| The Walking Vegetables | 61617 | [61617-the-walking-vegetables.json](./61617-the-walking-vegetables.json) |
 | The Walking Vegetables: Radical! Edition | 111344 | [111344-the-walking-vegetables-radical-edition.json](./111344-the-walking-vegetables-radical-edition.json) |
 | The Walking Zombie | 75798 | [75798-the-walking-zombie.json](./75798-the-walking-zombie.json) |
 | The Walking Zombie 2 | 112665 | [112665-the-walking-zombie-2.json](./112665-the-walking-zombie-2.json) |
@@ -21833,7 +21826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wassie Games | 215730 | [215730-the-wassie-games.json](./215730-the-wassie-games.json) |
 | The Waste Land | 10987 | [10987-the-waste-land.json](./10987-the-waste-land.json) |
 | The Wasted Knight | 207325 | [207325-the-wasted-knight.json](./207325-the-wasted-knight.json) |
-| The Wastes | 59604 | [59604-the-wastes.json](./59604-the-wastes.json) |
 | The Watch | 286875 | [286875-the-watch.json](./286875-the-watch.json) |
 | The Watch | 377135 | [377135-the-watch.json](./377135-the-watch.json) |
 | The Watcher | 184139 | [184139-the-watcher.json](./184139-the-watcher.json) |
@@ -22916,7 +22908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thesis: Purple Locus | 343192 | [343192-thesis-purple-locus.json](./343192-thesis-purple-locus.json) |
 | Thesmophoria | 244304 | [244304-thesmophoria.json](./244304-thesmophoria.json) |
 | TheSpoiler | 289962 | [289962-thespoiler.json](./289962-thespoiler.json) |
-| Theta | 67736 | [67736-theta.json](./67736-theta.json) |
 | Theta and Paralldoxs on Worldlines | 317165 | [317165-theta-and-paralldoxs-on-worldlines.json](./317165-theta-and-paralldoxs-on-worldlines.json) |
 | Theta Poker Pro-Texas Hold 'Em | 90969 | [90969-theta-poker-pro-texas-hold-em.json](./90969-theta-poker-pro-texas-hold-em.json) |
 | Thetaball | 81831 | [81831-thetaball.json](./81831-thetaball.json) |
@@ -26678,7 +26669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Mysteries 3: The Final Enigma | 17764 | [17764-time-mysteries-3-the-final-enigma.json](./17764-time-mysteries-3-the-final-enigma.json) |
 | Time Mysteries 3: The Final Enigma - Collector's Edition | 416215 | [416215-time-mysteries-3-the-final-enigma-collectors-edition.json](./416215-time-mysteries-3-the-final-enigma-collectors-edition.json) |
 | Time Mysteries Collection | 53801 | [53801-time-mysteries-collection.json](./53801-time-mysteries-collection.json) |
-| Time Mysteries: Inheritance | 58495 | [58495-time-mysteries-inheritance.json](./58495-time-mysteries-inheritance.json) |
 | Time Mysteries: Inheritance - Remastered | 35726 | [35726-time-mysteries-inheritance-remastered.json](./35726-time-mysteries-inheritance-remastered.json) |
 | Time Navigator | 152022 | [152022-time-navigator.json](./152022-time-navigator.json) |
 | Time Ninja Sakura | 54864 | [54864-time-ninja-sakura.json](./54864-time-ninja-sakura.json) |
@@ -30494,7 +30484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Totems: Game of Conquest | 200188 | [200188-totems-game-of-conquest.json](./200188-totems-game-of-conquest.json) |
 | Toten | 233486 | [233486-toten.json](./233486-toten.json) |
 | Totenkampf: Anime Waifus vs WW2 Zombies | 398414 | [398414-totenkampf-anime-waifus-vs-ww2-zombies.json](./398414-totenkampf-anime-waifus-vs-ww2-zombies.json) |
-| Totes the Goat | 57886 | [57886-totes-the-goat.json](./57886-totes-the-goat.json) |
 | TotK Recomp | 426670 | [426670-totk-recomp.json](./426670-totk-recomp.json) |
 | Totm | 17865 | [17865-totm.json](./17865-totm.json) |
 | Toto a la Campagne | 137904 | [137904-toto-a-la-campagne.json](./137904-toto-a-la-campagne.json) |
@@ -31860,8 +31849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Cowboy Royale: RPG Dragon's Challenge | 378955 | [378955-toy-cowboy-royale-rpg-dragons-challenge.json](./378955-toy-cowboy-royale-rpg-dragons-challenge.json) |
 | Toy Craft | 259887 | [259887-toy-craft.json](./259887-toy-craft.json) |
 | Toy Defense | 57791 | [57791-toy-defense.json](./57791-toy-defense.json) |
-| Toy Defense 2 | 57792 | [57792-toy-defense-2.json](./57792-toy-defense-2.json) |
-| Toy Defense 3: Fantasy | 57790 | [57790-toy-defense-3-fantasy.json](./57790-toy-defense-3-fantasy.json) |
 | Toy Defense. World War I | 88687 | [88687-toy-defense-world-war-i.json](./88687-toy-defense-world-war-i.json) |
 | TOY DJ - An Electronic Music Rhythm Game | 100909 | [100909-toy-dj-an-electronic-music-rhythm-game.json](./100909-toy-dj-an-electronic-music-rhythm-game.json) |
 | Toy Drop Balance Challenge | 342152 | [342152-toy-drop-balance-challenge.json](./342152-toy-drop-balance-challenge.json) |
@@ -36138,7 +36125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TripleBuilder | 161168 | [161168-triplebuilder.json](./161168-triplebuilder.json) |
 | Triplets Trouble!!! | 262903 | [262903-triplets-trouble.json](./262903-triplets-trouble.json) |
 | Triplicata | 54537 | [54537-triplicata.json](./54537-triplicata.json) |
-| Triplicity | 56113 | [56113-triplicity.json](./56113-triplicity.json) |
 | Tripline | 87800 | [87800-tripline.json](./87800-tripline.json) |
 | Tripp | 144866 | [144866-tripp.json](./144866-tripp.json) |
 | Tripper | 296151 | [296151-tripper.json](./296151-tripper.json) |
@@ -36247,7 +36233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Vault: Golf Trivia | 93772 | [93772-trivia-vault-golf-trivia.json](./93772-trivia-vault-golf-trivia.json) |
 | Trivia Vault: Health Trivia Deluxe | 81880 | [81880-trivia-vault-health-trivia-deluxe.json](./81880-trivia-vault-health-trivia-deluxe.json) |
 | Trivia Vault: Literature Trivia | 101626 | [101626-trivia-vault-literature-trivia.json](./101626-trivia-vault-literature-trivia.json) |
-| Trivia Vault: Mini Mixed Trivia | 55739 | [55739-trivia-vault-mini-mixed-trivia.json](./55739-trivia-vault-mini-mixed-trivia.json) |
 | Trivia Vault: Mini Mixed Trivia 2 | 55738 | [55738-trivia-vault-mini-mixed-trivia-2.json](./55738-trivia-vault-mini-mixed-trivia-2.json) |
 | Trivia Vault: Mini Mixed Trivia 3 | 59131 | [59131-trivia-vault-mini-mixed-trivia-3.json](./59131-trivia-vault-mini-mixed-trivia-3.json) |
 | Trivia Vault: Mini Mixed Trivia 4 | 59130 | [59130-trivia-vault-mini-mixed-trivia-4.json](./59130-trivia-vault-mini-mixed-trivia-4.json) |
@@ -36256,7 +36241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Vault: Movie Trivia | 99663 | [99663-trivia-vault-movie-trivia.json](./99663-trivia-vault-movie-trivia.json) |
 | Trivia Vault: Music Trivia | 104219 | [104219-trivia-vault-music-trivia.json](./104219-trivia-vault-music-trivia.json) |
 | Trivia Vault: Science & History Trivia 2 | 55550 | [55550-trivia-vault-science-and-history-trivia-2.json](./55550-trivia-vault-science-and-history-trivia-2.json) |
-| Trivia Vault: Super Heroes Trivia 2 | 55748 | [55748-trivia-vault-super-heroes-trivia-2.json](./55748-trivia-vault-super-heroes-trivia-2.json) |
 | Trivia Vault: Tennis Trivia | 96955 | [96955-trivia-vault-tennis-trivia.json](./96955-trivia-vault-tennis-trivia.json) |
 | Trivia Vault: Toy Trivia | 101614 | [101614-trivia-vault-toy-trivia.json](./101614-trivia-vault-toy-trivia.json) |
 | Trivia Vault: TV Trivia | 100150 | [100150-trivia-vault-tv-trivia.json](./100150-trivia-vault-tv-trivia.json) |
