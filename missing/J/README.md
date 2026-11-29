@@ -2855,7 +2855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Johnny Turbo's Arcade: Wizard Fire | 103557 | [103557-johnny-turbos-arcade-wizard-fire.json](./103557-johnny-turbos-arcade-wizard-fire.json) |
 | Johnny Upgrade | 286642 | [286642-johnny-upgrade.json](./286642-johnny-upgrade.json) |
 | Johnny's Minefield | 77049 | [77049-johnnys-minefield.json](./77049-johnnys-minefield.json) |
-| Johnny's Payday Panic | 59480 | [59480-johnnys-payday-panic.json](./59480-johnnys-payday-panic.json) |
 | Johns.Game | 90482 | [90482-johns-game.json](./90482-johns-game.json) |
 | Johny Explorer | 231358 | [231358-johny-explorer.json](./231358-johny-explorer.json) |
 | Johny Vayna | 251148 | [251148-johny-vayna.json](./251148-johny-vayna.json) |
@@ -3488,7 +3487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juice | 139264 | [139264-juice.json](./139264-juice.json) |
 | Juice | 292357 | [292357-juice.json](./292357-juice.json) |
 | Juice Factory | 359648 | [359648-juice-factory.json](./359648-juice-factory.json) |
-| Juice Fresh | 55778 | [55778-juice-fresh.json](./55778-juice-fresh.json) |
 | Juice Fresh: Fruit Elimination | 187901 | [187901-juice-fresh-fruit-elimination.json](./187901-juice-fresh-fruit-elimination.json) |
 | Juice Fruity Splash | 106467 | [106467-juice-fruity-splash.json](./106467-juice-fruity-splash.json) |
 | Juice Galaxy | 142940 | [142940-juice-galaxy.json](./142940-juice-galaxy.json) |
