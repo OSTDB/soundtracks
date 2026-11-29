@@ -8616,6 +8616,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shape | 249434 | [249434-shape.json](./249434-shape.json) |
 | Shape | 323834 | [323834-shape.json](./323834-shape.json) |
 | Shape Arena | 161451 | [161451-shape-arena.json](./161451-shape-arena.json) |
+| Shape Attack | 431878 | [431878-shape-attack.json](./431878-shape-attack.json) |
 | Shape Boxed | 412627 | [412627-shape-boxed.json](./412627-shape-boxed.json) |
 | Shape Boxing 2: Wii de Enjoy Diet! | 136886 | [136886-shape-boxing-2-wii-de-enjoy-diet.json](./136886-shape-boxing-2-wii-de-enjoy-diet.json) |
 | Shape Brawl | 339933 | [339933-shape-brawl.json](./339933-shape-brawl.json) |
@@ -14202,6 +14203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sketch of a job that you had | 184090 | [184090-sketch-of-a-job-that-you-had.json](./184090-sketch-of-a-job-that-you-had.json) |
 | Sketch Quest | 382171 | [382171-sketch-quest.json](./382171-sketch-quest.json) |
 | Sketch Rider | 235246 | [235246-sketch-rider.json](./235246-sketch-rider.json) |
+| Sketch Switch | 430708 | [430708-sketch-switch.json](./430708-sketch-switch.json) |
 | Sketch Wars | 36849 | [36849-sketch-wars.json](./36849-sketch-wars.json) |
 | Sketch, Share, Solve | 198164 | [198164-sketch-share-solve.json](./198164-sketch-share-solve.json) |
 | Sketch, Share, Solve: Video Games & Animals | 341154 | [341154-sketch-share-solve-video-games-and-animals.json](./341154-sketch-share-solve-video-games-and-animals.json) |
@@ -15185,7 +15187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SkyTime | 31794 | [31794-skytime.json](./31794-skytime.json) |
 | Skytorn | 21598 | [21598-skytorn.json](./21598-skytorn.json) |
 | SkyTrip America | 208916 | [208916-skytrip-america.json](./208916-skytrip-america.json) |
-| Skytropolis | 74255 | [74255-skytropolis.json](./74255-skytropolis.json) |
 | Skyts | 279042 | [279042-skyts.json](./279042-skyts.json) |
 | Skyturns | 419721 | [419721-skyturns.json](./419721-skyturns.json) |
 | Skyvern | 350422 | [350422-skyvern.json](./350422-skyvern.json) |
@@ -15699,6 +15700,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slender: The Tall Silhouette | 414860 | [414860-slender-the-tall-silhouette.json](./414860-slender-the-tall-silhouette.json) |
 | Slender: Visit into the Woods | 236922 | [236922-slender-visit-into-the-woods.json](./236922-slender-visit-into-the-woods.json) |
 | Slenderclown: Be Afraid of It! | 321301 | [321301-slenderclown-be-afraid-of-it.json](./321301-slenderclown-be-afraid-of-it.json) |
+| SlenderCraft | 429915 | [429915-slendercraft.json](./429915-slendercraft.json) |
 | Slendergus | 162063 | [162063-slendergus.json](./162063-slendergus.json) |
 | Slenderman | 152491 | [152491-slenderman.json](./152491-slenderman.json) |
 | Slenderman History: WWII Faceless Horror | 321165 | [321165-slenderman-history-wwii-faceless-horror.json](./321165-slenderman-history-wwii-faceless-horror.json) |
@@ -18089,6 +18091,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow Fortress | 26592 | [26592-snow-fortress.json](./26592-snow-fortress.json) |
 | Snow Fortress 2 | 258592 | [258592-snow-fortress-2.json](./258592-snow-fortress-2.json) |
 | Snow Games VR | 29782 | [29782-snow-games-vr.json](./29782-snow-games-vr.json) |
+| Snow Globe Panic | 431844 | [431844-snow-globe-panic.json](./431844-snow-globe-panic.json) |
 | Snow Horse | 16318 | [16318-snow-horse.json](./16318-snow-horse.json) |
 | Snow Island | 122586 | [122586-snow-island.json](./122586-snow-island.json) |
 | Snow Jewels | 118526 | [118526-snow-jewels.json](./118526-snow-jewels.json) |
@@ -18110,6 +18113,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow Moto Racing Freedom | 29593 | [29593-snow-moto-racing-freedom.json](./29593-snow-moto-racing-freedom.json) |
 | Snow Moto: Racing Adventure | 283810 | [283810-snow-moto-racing-adventure.json](./283810-snow-moto-racing-adventure.json) |
 | Snow Mountain | 237559 | [237559-snow-mountain.json](./237559-snow-mountain.json) |
+| Snow of Penglai | 431824 | [431824-snow-of-penglai.json](./431824-snow-of-penglai.json) |
 | Snow of Spirit | 215546 | [215546-snow-of-spirit.json](./215546-snow-of-spirit.json) |
 | Snow Off Road | 194165 | [194165-snow-off-road.json](./194165-snow-off-road.json) |
 | Snow Panic | 428770 | [428770-snow-panic.json](./428770-snow-panic.json) |
@@ -21500,6 +21504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
 | Sortalis | 425142 | [425142-sortalis.json](./425142-sortalis.json) |
 | Sorted | 392265 | [392265-sorted.json](./392265-sorted.json) |
+| Sorted by Christmas | 430724 | [430724-sorted-by-christmas.json](./430724-sorted-by-christmas.json) |
 | Sorted! | 219586 | [219586-sorted.json](./219586-sorted.json) |
 | Sorter | 388912 | [388912-sorter.json](./388912-sorter.json) |
 | Sorter - Toddler & Baby Educational Learning Games | 89021 | [89021-sorter-toddler-and-baby-educational-learning-games.json](./89021-sorter-toddler-and-baby-educational-learning-games.json) |
