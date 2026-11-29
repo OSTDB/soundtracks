@@ -1876,7 +1876,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A World With No Colour | 122257 | [122257-a-world-with-no-colour.json](./122257-a-world-with-no-colour.json) |
 | A World With out You | 239205 | [239205-a-world-with-out-you.json](./239205-a-world-with-out-you.json) |
 | A World Without... Videogames | 352373 | [352373-a-world-without-videogames.json](./352373-a-world-without-videogames.json) |
-| A Writer and His Daughter | 55551 | [55551-a-writer-and-his-daughter.json](./55551-a-writer-and-his-daughter.json) |
 | A xustiza pola man | 176271 | [176271-a-xustiza-pola-man.json](./176271-a-xustiza-pola-man.json) |
 | A Year at Pooh Corner | 45575 | [45575-a-year-at-pooh-corner.json](./45575-a-year-at-pooh-corner.json) |
 | A Year of Riddles | 232505 | [232505-a-year-of-riddles.json](./232505-a-year-of-riddles.json) |
@@ -3930,7 +3929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adopt an Animal Near Me | 211312 | [211312-adopt-an-animal-near-me.json](./211312-adopt-an-animal-near-me.json) |
 | Adopt Me Please | 410894 | [410894-adopt-me-please.json](./410894-adopt-me-please.json) |
 | Adopted Passion Realize Your Dream | 279849 | [279849-adopted-passion-realize-your-dream.json](./279849-adopted-passion-realize-your-dream.json) |
-| Adoption | 55670 | [55670-adoption.json](./55670-adoption.json) |
 | Adora and My Treasure | 301598 | [301598-adora-and-my-treasure.json](./301598-adora-and-my-treasure.json) |
 | Adorabilis | 254373 | [254373-adorabilis.json](./254373-adorabilis.json) |
 | Adorable Adventures | 353276 | [353276-adorable-adventures.json](./353276-adorable-adventures.json) |
@@ -4635,7 +4633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventures of JQ Jones: "Isle of the Serpent Empress" | 132676 | [132676-adventures-of-jq-jones-isle-of-the-serpent-empress.json](./132676-adventures-of-jq-jones-isle-of-the-serpent-empress.json) |
 | Adventures of Julia | 176317 | [176317-adventures-of-julia.json](./176317-adventures-of-julia.json) |
 | Adventures of Keith Night: After a Shadow | 73733 | [73733-adventures-of-keith-night-after-a-shadow.json](./73733-adventures-of-keith-night-after-a-shadow.json) |
-| Adventures of Kok | 55367 | [55367-adventures-of-kok.json](./55367-adventures-of-kok.json) |
 | Adventures of Lolo | 191467 | [191467-adventures-of-lolo.json](./191467-adventures-of-lolo.json) |
 | Adventures of Lolo | 205731 | [205731-adventures-of-lolo.json](./205731-adventures-of-lolo.json) |
 | Adventures of Lolo | 3662 | [3662-adventures-of-lolo.json](./3662-adventures-of-lolo.json) |
@@ -6673,7 +6670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Air Support | 24060 | [24060-air-support.json](./24060-air-support.json) |
 | Air Support! | 214311 | [214311-air-support.json](./214311-air-support.json) |
 | Air Supremacy | 12281 | [12281-air-supremacy.json](./12281-air-supremacy.json) |
-| Air Tactical | 55224 | [55224-air-tactical.json](./55224-air-tactical.json) |
 | Air Taxi | 94633 | [94633-air-taxi.json](./94633-air-taxi.json) |
 | Air Tennis | 302760 | [302760-air-tennis.json](./302760-air-tennis.json) |
 | Air Time | 179993 | [179993-air-time.json](./179993-air-time.json) |
@@ -6854,7 +6850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airman X | 233180 | [233180-airman-x.json](./233180-airman-x.json) |
 | Airmash | 82558 | [82558-airmash.json](./82558-airmash.json) |
 | AirMech | 1365 | [1365-airmech.json](./1365-airmech.json) |
-| AirMech: Wastelands | 54816 | [54816-airmech-wastelands.json](./54816-airmech-wastelands.json) |
 | Airmen | 37402 | [37402-airmen.json](./37402-airmen.json) |
 | Airoheart | 142513 | [142513-airoheart.json](./142513-airoheart.json) |
 | Airon Ball | 37433 | [37433-airon-ball.json](./37433-airon-ball.json) |
@@ -8072,7 +8067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alicia Quatermain 3: The Mystery of the Flaming Gold | 113180 | [113180-alicia-quatermain-3-the-mystery-of-the-flaming-gold.json](./113180-alicia-quatermain-3-the-mystery-of-the-flaming-gold.json) |
 | Alicia Quatermain 4: Da Vinci and the Time Machine | 125030 | [125030-alicia-quatermain-4-da-vinci-and-the-time-machine.json](./125030-alicia-quatermain-4-da-vinci-and-the-time-machine.json) |
 | Alicia Quatermain: Secret of the Lost Treasures - Collector's Edition | 357118 | [357118-alicia-quatermain-secret-of-the-lost-treasures-collectors-edition.json](./357118-alicia-quatermain-secret-of-the-lost-treasures-collectors-edition.json) |
-| Alicia Quatermain: Secrets of the Lost Treasures | 55533 | [55533-alicia-quatermain-secrets-of-the-lost-treasures.json](./55533-alicia-quatermain-secrets-of-the-lost-treasures.json) |
 | Alicorn Simulator 3D | 105718 | [105718-alicorn-simulator-3d.json](./105718-alicorn-simulator-3d.json) |
 | Alida | 7665 | [7665-alida.json](./7665-alida.json) |
 | Alien | 12240 | [12240-alien.json](./12240-alien.json) |
@@ -12456,7 +12450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ankhesenamun's Histories | 178115 | [178115-ankhesenamuns-histories.json](./178115-ankhesenamuns-histories.json) |
 | Ankhet | 213958 | [213958-ankhet.json](./213958-ankhet.json) |
 | Ankhway: The Interplanetary Legacy | 344876 | [344876-ankhway-the-interplanetary-legacy.json](./344876-ankhway-the-interplanetary-legacy.json) |
-| Anki | 54737 | [54737-anki.json](./54737-anki.json) |
 | Anki Overdrive: Supertrucks | 54620 | [54620-anki-overdrive-supertrucks.json](./54620-anki-overdrive-supertrucks.json) |
 | Ankoku Densetsu | 38095 | [38095-ankoku-densetsu.json](./38095-ankoku-densetsu.json) |
 | Ankoku Shinwa: Yamato Takeru Densetsu | 48633 | [48633-ankoku-shinwa-yamato-takeru-densetsu.json](./48633-ankoku-shinwa-yamato-takeru-densetsu.json) |
@@ -17174,7 +17167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Art: Das Kunstmagazin Puzzle: Echter Puzzlespass für Unterwegs | 252659 | [252659-art-das-kunstmagazin-puzzle-echter-puzzlespass-fur-unterwegs.json](./252659-art-das-kunstmagazin-puzzle-echter-puzzlespass-fur-unterwegs.json) |
 | Art&.. More | 263659 | [263659-art-and-more.json](./263659-art-and-more.json) |
 | Art7 | 208429 | [208429-art7.json](./208429-art7.json) |
-| Artania | 54998 | [54998-artania.json](./54998-artania.json) |
 | Artbook: Color by Numbers | 107354 | [107354-artbook-color-by-numbers.json](./107354-artbook-color-by-numbers.json) |
 | Artdink Game Log: Aquanaut’s Holiday | 397629 | [397629-artdink-game-log-aquanaut-s-holiday.json](./397629-artdink-game-log-aquanaut-s-holiday.json) |
 | Artdink Game Log: Tail of the Sun | 377258 | [377258-artdink-game-log-tail-of-the-sun.json](./377258-artdink-game-log-tail-of-the-sun.json) |
@@ -21515,7 +21507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Axis Fall | 423280 | [423280-axis-fall.json](./423280-axis-fall.json) |
 | Axis Football 2015 | 35276 | [35276-axis-football-2015.json](./35276-axis-football-2015.json) |
 | Axis Football 2016 | 32085 | [32085-axis-football-2016.json](./32085-axis-football-2016.json) |
-| Axis Football 2017 | 54812 | [54812-axis-football-2017.json](./54812-axis-football-2017.json) |
 | Axis Football 2019 | 122034 | [122034-axis-football-2019.json](./122034-axis-football-2019.json) |
 | Axis Football 2020 | 140957 | [140957-axis-football-2020.json](./140957-axis-football-2020.json) |
 | Axis Football 2021 | 153011 | [153011-axis-football-2021.json](./153011-axis-football-2021.json) |
