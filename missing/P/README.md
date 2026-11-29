@@ -7432,6 +7432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigmarines | 386555 | [386555-pigmarines.json](./386555-pigmarines.json) |
 | Pigmen's Challenge | 379708 | [379708-pigmens-challenge.json](./379708-pigmens-challenge.json) |
 | Pigment | 377050 | [377050-pigment.json](./377050-pigment.json) |
+| Pigment Pop | 430801 | [430801-pigment-pop.json](./430801-pigment-pop.json) |
 | Pigmenta | 287058 | [287058-pigmenta.json](./287058-pigmenta.json) |
 | Pigmentone | 32240 | [32240-pigmentone.json](./32240-pigmentone.json) |
 | Pigments | 210468 | [210468-pigments.json](./210468-pigments.json) |
@@ -11745,6 +11746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plunder Panic | 97965 | [97965-plunder-panic.json](./97965-plunder-panic.json) |
 | Plunder Pirates | 60830 | [60830-plunder-pirates.json](./60830-plunder-pirates.json) |
 | Plunder Protocol | 420544 | [420544-plunder-protocol.json](./420544-plunder-protocol.json) |
+| Plunder Run | 430802 | [430802-plunder-run.json](./430802-plunder-run.json) |
 | Plunder Rush | 426215 | [426215-plunder-rush.json](./426215-plunder-rush.json) |
 | Plunder Squad | 107797 | [107797-plunder-squad.json](./107797-plunder-squad.json) |
 | Plunder Struck | 196919 | [196919-plunder-struck.json](./196919-plunder-struck.json) |
@@ -20191,6 +20193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punching Bags | 93139 | [93139-punching-bags.json](./93139-punching-bags.json) |
 | Punching Storm | 358332 | [358332-punching-storm.json](./358332-punching-storm.json) |
 | Punchline | 291572 | [291572-punchline.json](./291572-punchline.json) |
+| Punchline | 431300 | [431300-punchline.json](./431300-punchline.json) |
 | Punchline!! | 130189 | [130189-punchline.json](./130189-punchline.json) |
 | Punchman | 188159 | [188159-punchman.json](./188159-punchman.json) |
 | PunchMan Online | 182234 | [182234-punchman-online.json](./182234-punchman-online.json) |
