@@ -5240,7 +5240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattleTrucks | 29299 | [29299-battletrucks.json](./29299-battletrucks.json) |
 | BattleTubers | 280794 | [280794-battletubers.json](./280794-battletubers.json) |
 | Battleverse Champions | 219972 | [219972-battleverse-champions.json](./219972-battleverse-champions.json) |
-| Battlevoid: Sector Siege | 72488 | [72488-battlevoid-sector-siege.json](./72488-battlevoid-sector-siege.json) |
 | Battlevoid: Sector Siege | 77439 | [77439-battlevoid-sector-siege.json](./77439-battlevoid-sector-siege.json) |
 | Battlewagon | 65486 | [65486-battlewagon.json](./65486-battlewagon.json) |
 | Battlewang | 23845 | [23845-battlewang.json](./23845-battlewang.json) |
