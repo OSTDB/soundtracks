@@ -1702,7 +1702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NDE Rescue | 31857 | [31857-nde-rescue.json](./31857-nde-rescue.json) |
 | NDHA: Non Dominant Hand Adventures | 421941 | [421941-ndha-non-dominant-hand-adventures.json](./421941-ndha-non-dominant-hand-adventures.json) |
 | NDR Racing | 60862 | [60862-ndr-racing.json](./60862-ndr-racing.json) |
-| Ne no Kami - The Two Princess Knights of Kyoto Part 2 | 59240 | [59240-ne-no-kami-the-two-princess-knights-of-kyoto-part-2.json](./59240-ne-no-kami-the-two-princess-knights-of-kyoto-part-2.json) |
 | Ne no Kami: The Two Princess Knights of Kyoto | 32848 | [32848-ne-no-kami-the-two-princess-knights-of-kyoto.json](./32848-ne-no-kami-the-two-princess-knights-of-kyoto.json) |
 | Ne no Kami: The Two Princess Knights of Kyoto - Extra Story | 155241 | [155241-ne-no-kami-the-two-princess-knights-of-kyoto-extra-story.json](./155241-ne-no-kami-the-two-princess-knights-of-kyoto-extra-story.json) |
 | Ne Touchez Pas 5 | 115253 | [115253-ne-touchez-pas-5.json](./115253-ne-touchez-pas-5.json) |
@@ -2946,7 +2945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Tail | 119431 | [119431-neon-tail.json](./119431-neon-tail.json) |
 | Neon Tea | 363169 | [363169-neon-tea.json](./363169-neon-tea.json) |
 | Neon Terrarium | 428915 | [428915-neon-terrarium.json](./428915-neon-terrarium.json) |
-| Neon the Ninja | 55773 | [55773-neon-the-ninja.json](./55773-neon-the-ninja.json) |
 | Neon Tide | 120912 | [120912-neon-tide.json](./120912-neon-tide.json) |
 | Neon Tower Blast | 120757 | [120757-neon-tower-blast.json](./120757-neon-tower-blast.json) |
 | Neon Trap Defense | 185526 | [185526-neon-trap-defense.json](./185526-neon-trap-defense.json) |
@@ -3629,7 +3627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neves | 21523 | [21523-neves.json](./21523-neves.json) |
 | Neves Plus | 79730 | [79730-neves-plus.json](./79730-neves-plus.json) |
 | NevoMove | 401917 | [401917-nevomove.json](./401917-nevomove.json) |
-| Nevrosa: Escape | 68172 | [68172-nevrosa-escape.json](./68172-nevrosa-escape.json) |
 | Nevrosa: Prelude | 27446 | [27446-nevrosa-prelude.json](./27446-nevrosa-prelude.json) |
 | Nevryon | 261332 | [261332-nevryon.json](./261332-nevryon.json) |
 | Nevsky Run | 110389 | [110389-nevsky-run.json](./110389-nevsky-run.json) |
