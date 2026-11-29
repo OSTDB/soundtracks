@@ -960,7 +960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War Dogs: Red's Return | 147095 | [147095-war-dogs-reds-return.json](./147095-war-dogs-reds-return.json) |
 | War Dots | 211150 | [211150-war-dots.json](./211150-war-dots.json) |
 | War Doves | 24999 | [24999-war-doves.json](./24999-war-doves.json) |
-| War Dragons | 60209 | [60209-war-dragons.json](./60209-war-dragons.json) |
 | War Drone | 386955 | [386955-war-drone.json](./386955-war-drone.json) |
 | War Drone FPV Quad Simulator | 312417 | [312417-war-drone-fpv-quad-simulator.json](./312417-war-drone-fpv-quad-simulator.json) |
 | War Dust | 110950 | [110950-war-dust.json](./110950-war-dust.json) |
@@ -2715,7 +2714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Watch Eye | 389832 | [389832-watch-eye.json](./389832-watch-eye.json) |
 | Watch Grass Grow Simulator | 384224 | [384224-watch-grass-grow-simulator.json](./384224-watch-grass-grow-simulator.json) |
 | Watch Mario | 278623 | [278623-watch-mario.json](./278623-watch-mario.json) |
-| Watch Me Jump | 55772 | [55772-watch-me-jump.json](./55772-watch-me-jump.json) |
 | Watch Me Stream My Mental Breakdown | 132514 | [132514-watch-me-stream-my-mental-breakdown.json](./132514-watch-me-stream-my-mental-breakdown.json) |
 | Watch My Step! | 415204 | [415204-watch-my-step.json](./415204-watch-my-step.json) |
 | Watch Out | 55290 | [55290-watch-out.json](./55290-watch-out.json) |
@@ -2724,7 +2722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Watch Out! | 100220 | [100220-watch-out.json](./100220-watch-out.json) |
 | Watch out!!! | 304191 | [304191-watch-out.json](./304191-watch-out.json) |
 | Watch Over Christmas | 97077 | [97077-watch-over-christmas.json](./97077-watch-over-christmas.json) |
-| Watch Paint Dry | 57312 | [57312-watch-paint-dry.json](./57312-watch-paint-dry.json) |
 | Watch Party | 340131 | [340131-watch-party.json](./340131-watch-party.json) |
 | Watch Quest! Heroes of Time | 60359 | [60359-watch-quest-heroes-of-time.json](./60359-watch-quest-heroes-of-time.json) |
 | Watch Restoration | 334039 | [334039-watch-restoration.json](./334039-watch-restoration.json) |
@@ -4084,7 +4081,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | West of Dead: Path of the Crow Deluxe Edition | 238162 | [238162-west-of-dead-path-of-the-crow-deluxe-edition.json](./238162-west-of-dead-path-of-the-crow-deluxe-edition.json) |
 | West of Dead: Path of the Crow Edition | 154954 | [154954-west-of-dead-path-of-the-crow-edition.json](./154954-west-of-dead-path-of-the-crow-edition.json) |
 | West of Loathing: Reckonin' at Gun Manor | 154168 | [154168-west-of-loathing-reckonin-at-gun-manor.json](./154168-west-of-loathing-reckonin-at-gun-manor.json) |
-| West of Red | 59137 | [59137-west-of-red.json](./59137-west-of-red.json) |
 | West of the Witchlands | 272882 | [272882-west-of-the-witchlands.json](./272882-west-of-the-witchlands.json) |
 | West Ride | 256334 | [256334-west-ride.json](./256334-west-ride.json) |
 | West Somerset Railway Route | 53916 | [53916-west-somerset-railway-route.json](./53916-west-somerset-railway-route.json) |
@@ -8233,7 +8229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WolfKnights | 59930 | [59930-wolfknights.json](./59930-wolfknights.json) |
 | Wolflame | 19305 | [19305-wolflame.json](./19305-wolflame.json) |
 | Wolfling | 182509 | [182509-wolfling.json](./182509-wolfling.json) |
-| Wolflord - Online Werewolf | 67938 | [67938-wolflord-online-werewolf.json](./67938-wolflord-online-werewolf.json) |
 | Wolfman | 320547 | [320547-wolfman.json](./320547-wolfman.json) |
 | Wolfman | 54716 | [54716-wolfman.json](./54716-wolfman.json) |
 | Wolfoo: Kindergarten, Preschool | 223894 | [223894-wolfoo-kindergarten-preschool.json](./223894-wolfoo-kindergarten-preschool.json) |
@@ -8737,7 +8732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Club: Word Puzzle Game | 106358 | [106358-word-club-word-puzzle-game.json](./106358-word-club-word-puzzle-game.json) |
 | Word Colors | 174468 | [174468-word-colors.json](./174468-word-colors.json) |
 | Word Commander | 93863 | [93863-word-commander.json](./93863-word-commander.json) |
-| Word Connect | 57583 | [57583-word-connect.json](./57583-word-connect.json) |
 | Word Connect | 88761 | [88761-word-connect.json](./88761-word-connect.json) |
 | Word Connect 2 | 105965 | [105965-word-connect-2.json](./105965-word-connect-2.json) |
 | Word Connect HD | 96069 | [96069-word-connect-hd.json](./96069-word-connect-hd.json) |
