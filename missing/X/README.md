@@ -717,7 +717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XenoHaven | 374869 | [374869-xenohaven.json](./374869-xenohaven.json) |
 | Xenoids | 191203 | [191203-xenoids.json](./191203-xenoids.json) |
 | Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
-| Xenomarine | 74260 | [74260-xenomarine.json](./74260-xenomarine.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
 | XenoMiner | 62728 | [62728-xenominer.json](./62728-xenominer.json) |
 | Xenomire | 411532 | [411532-xenomire.json](./411532-xenomire.json) |
