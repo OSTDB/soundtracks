@@ -7693,7 +7693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chefs Together | 284817 | [284817-chefs-together.json](./284817-chefs-together.json) |
 | ChefSquad | 176703 | [176703-chefsquad.json](./176703-chefsquad.json) |
 | Cheftastic: Buffet Blast | 188775 | [188775-cheftastic-buffet-blast.json](./188775-cheftastic-buffet-blast.json) |
-| ChefU | 55427 | [55427-chefu.json](./55427-chefu.json) |
 | Chefware | 376535 | [376535-chefware.json](./376535-chefware.json) |
 | Chefy-Chef | 192671 | [192671-chefy-chef.json](./192671-chefy-chef.json) |
 | Cheggers' Party Quiz | 43216 | [43216-cheggers-party-quiz.json](./43216-cheggers-party-quiz.json) |
@@ -8989,7 +8988,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chocolat Rush | 120789 | [120789-chocolat-rush.json](./120789-chocolat-rush.json) |
 | Chocolat: Maid Cafe "Curio" | 194712 | [194712-chocolat-maid-cafe-curio.json](./194712-chocolat-maid-cafe-curio.json) |
 | Chocolate | 300565 | [300565-chocolate.json](./300565-chocolate.json) |
-| Chocolate | 54825 | [54825-chocolate.json](./54825-chocolate.json) |
 | Chocolate Cage | 283571 | [283571-chocolate-cage.json](./283571-chocolate-cage.json) |
 | Chocolate Cake | 397948 | [397948-chocolate-cake.json](./397948-chocolate-cake.json) |
 | Chocolate Carol | 299687 | [299687-chocolate-carol.json](./299687-chocolate-carol.json) |
@@ -9667,7 +9665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chromapix | 338523 | [338523-chromapix.json](./338523-chromapix.json) |
 | Chromarena | 188666 | [188666-chromarena.json](./188666-chromarena.json) |
 | Chromascape | 387276 | [387276-chromascape.json](./387276-chromascape.json) |
-| Chromasia | 55345 | [55345-chromasia.json](./55345-chromasia.json) |
 | Chromasia Rock Paper Tactics | 112170 | [112170-chromasia-rock-paper-tactics.json](./112170-chromasia-rock-paper-tactics.json) |
 | ChromaSphere: Viridis | 419102 | [419102-chromasphere-viridis.json](./419102-chromasphere-viridis.json) |
 | ChromaSquares | 107427 | [107427-chromasquares.json](./107427-chromasquares.json) |
@@ -11181,7 +11178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clad in Iron Chincha Islands 1866 | 226304 | [226304-clad-in-iron-chincha-islands-1866.json](./226304-clad-in-iron-chincha-islands-1866.json) |
 | Clad in Iron War of the Pacific 1879 | 231022 | [231022-clad-in-iron-war-of-the-pacific-1879.json](./231022-clad-in-iron-war-of-the-pacific-1879.json) |
 | Clad In Iron: Carolines 1885 | 171737 | [171737-clad-in-iron-carolines-1885.json](./171737-clad-in-iron-carolines-1885.json) |
-| Clad in Iron: Gulf of Mexico 1864 | 55607 | [55607-clad-in-iron-gulf-of-mexico-1864.json](./55607-clad-in-iron-gulf-of-mexico-1864.json) |
 | Clad in Iron: Philippines 1898 - Manila Bay 1898 | 170949 | [170949-clad-in-iron-philippines-1898-manila-bay-1898.json](./170949-clad-in-iron-philippines-1898-manila-bay-1898.json) |
 | Clad In Iron: War of The Pacific 1879 | 334186 | [334186-clad-in-iron-war-of-the-pacific-1879.json](./334186-clad-in-iron-war-of-the-pacific-1879.json) |
 | Cladmen | 151028 | [151028-cladmen.json](./151028-cladmen.json) |
@@ -12841,7 +12837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CMYW | 34607 | [34607-cmyw.json](./34607-cmyw.json) |
 | Co Operation: MultiTurn | 217500 | [217500-co-operation-multiturn.json](./217500-co-operation-multiturn.json) |
 | Co-Ape: Rise of the Monke | 349006 | [349006-co-ape-rise-of-the-monke.json](./349006-co-ape-rise-of-the-monke.json) |
-| Co-Co Corn Mafia | 54838 | [54838-co-co-corn-mafia.json](./54838-co-co-corn-mafia.json) |
 | Co-Drive Chaos | 389952 | [389952-co-drive-chaos.json](./389952-co-drive-chaos.json) |
 | Co-Jump, Fly | 127090 | [127090-co-jump-fly.json](./127090-co-jump-fly.json) |
 | Co-omets | 287247 | [287247-co-omets.json](./287247-co-omets.json) |
@@ -13623,7 +13618,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Shuulathoi | 308067 | [308067-cold-shuulathoi.json](./308067-cold-shuulathoi.json) |
 | Cold Silence | 118024 | [118024-cold-silence.json](./118024-cold-silence.json) |
 | Cold Snap | 401621 | [401621-cold-snap.json](./401621-cold-snap.json) |
-| Cold Space | 54826 | [54826-cold-space.json](./54826-cold-space.json) |
 | Cold Steel | 314630 | [314630-cold-steel.json](./314630-cold-steel.json) |
 | Cold Steel | 373518 | [373518-cold-steel.json](./373518-cold-steel.json) |
 | Cold Stone Creamery: Scoop It Up | 51013 | [51013-cold-stone-creamery-scoop-it-up.json](./51013-cold-stone-creamery-scoop-it-up.json) |
@@ -14759,7 +14753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Combat Overrun | 121086 | [121086-combat-overrun.json](./121086-combat-overrun.json) |
 | Combat Pilot: Carrier Qualification | 392211 | [392211-combat-pilot-carrier-qualification.json](./392211-combat-pilot-carrier-qualification.json) |
 | Combat Queen | 74801 | [74801-combat-queen.json](./74801-combat-queen.json) |
-| Combat Raccoon | 54857 | [54857-combat-raccoon.json](./54857-combat-raccoon.json) |
 | Combat Racers | 33461 | [33461-combat-racers.json](./33461-combat-racers.json) |
 | Combat Rally | 326213 | [326213-combat-rally.json](./326213-combat-rally.json) |
 | Combat Reloaded | 98242 | [98242-combat-reloaded.json](./98242-combat-reloaded.json) |
@@ -18809,7 +18802,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crafting Block World | 121908 | [121908-crafting-block-world.json](./121908-crafting-block-world.json) |
 | Crafting Block World: Magic Dungeons Adventure | 254922 | [254922-crafting-block-world-magic-dungeons-adventure.json](./254922-crafting-block-world-magic-dungeons-adventure.json) |
 | Crafting Combat | 272270 | [272270-crafting-combat.json](./272270-crafting-combat.json) |
-| Crafting Dead | 55517 | [55517-crafting-dead.json](./55517-crafting-dead.json) |
 | Crafting Idle Clicker | 101787 | [101787-crafting-idle-clicker.json](./101787-crafting-idle-clicker.json) |
 | Crafting in Berxley | 412982 | [412982-crafting-in-berxley.json](./412982-crafting-in-berxley.json) |
 | Crafting Mama | 47810 | [47810-crafting-mama.json](./47810-crafting-mama.json) |
@@ -20407,7 +20399,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Theory | 339290 | [339290-crimson-theory.json](./339290-crimson-theory.json) |
 | Crimson Thread of Fate | 318769 | [318769-crimson-thread-of-fate.json](./318769-crimson-thread-of-fate.json) |
 | Crimson Tide | 275410 | [275410-crimson-tide.json](./275410-crimson-tide.json) |
-| Crimson Tide: Operation Online | 55402 | [55402-crimson-tide-operation-online.json](./55402-crimson-tide-operation-online.json) |
 | Crimson Tides of Tethyr: Enhanced Edition | 310350 | [310350-crimson-tides-of-tethyr-enhanced-edition.json](./310350-crimson-tides-of-tethyr-enhanced-edition.json) |
 | Crimson Tower | 365176 | [365176-crimson-tower.json](./365176-crimson-tower.json) |
 | Crimson Trigger | 30174 | [30174-crimson-trigger.json](./30174-crimson-trigger.json) |
@@ -23475,7 +23466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cute Knight Kingdom | 60944 | [60944-cute-knight-kingdom.json](./60944-cute-knight-kingdom.json) |
 | Cute Lady | 172228 | [172228-cute-lady.json](./172228-cute-lady.json) |
 | Cute Mold | 374161 | [374161-cute-mold.json](./374161-cute-mold.json) |
-| Cute Monsters Battle Arena | 55655 | [55655-cute-monsters-battle-arena.json](./55655-cute-monsters-battle-arena.json) |
 | Cute Munchies | 56857 | [56857-cute-munchies.json](./56857-cute-munchies.json) |
 | Cute Nurses | 367011 | [367011-cute-nurses.json](./367011-cute-nurses.json) |
 | Cute Patoots | 404909 | [404909-cute-patoots.json](./404909-cute-patoots.json) |
