@@ -10095,6 +10095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hockey Rage 2005 | 70576 | [70576-hockey-rage-2005.json](./70576-hockey-rage-2005.json) |
 | Hockey Shooter VR | 190882 | [190882-hockey-shooter-vr.json](./190882-hockey-shooter-vr.json) |
 | Hockey Solitaire | 102578 | [102578-hockey-solitaire.json](./102578-hockey-solitaire.json) |
+| Hockey Solitaire | 431924 | [431924-hockey-solitaire.json](./431924-hockey-solitaire.json) |
 | Hockey Space | 44174 | [44174-hockey-space.json](./44174-hockey-space.json) |
 | Hockey Stars | 238931 | [238931-hockey-stars.json](./238931-hockey-stars.json) |
 | Hockey Super Squad | 321537 | [321537-hockey-super-squad.json](./321537-hockey-super-squad.json) |
@@ -11308,6 +11309,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Honyarara Magic | 98446 | [98446-honyarara-magic.json](./98446-honyarara-magic.json) |
 | Hoo-Boy | 56660 | [56660-hoo-boy.json](./56660-hoo-boy.json) |
 | Hood | 426054 | [426054-hood.json](./426054-hood.json) |
+| Hood | 431944 | [431944-hood.json](./431944-hood.json) |
 | Hood Episode 1 | 393032 | [393032-hood-episode-1.json](./393032-hood-episode-1.json) |
 | Hood Episode 2 | 393035 | [393035-hood-episode-2.json](./393035-hood-episode-2.json) |
 | Hood Episode 3 | 393039 | [393039-hood-episode-3.json](./393039-hood-episode-3.json) |
@@ -13205,6 +13207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Get Espers! | 420878 | [420878-how-to-get-espers.json](./420878-how-to-get-espers.json) |
 | How to God | 343055 | [343055-how-to-god.json](./343055-how-to-god.json) |
 | How to Grow a Black Hole | 405789 | [405789-how-to-grow-a-black-hole.json](./405789-how-to-grow-a-black-hole.json) |
+| How to Grow a Man: 7-Character Epilogue DLC | 430851 | [430851-how-to-grow-a-man-7-character-epilogue-dlc.json](./430851-how-to-grow-a-man-7-character-epilogue-dlc.json) |
 | How to Grow Your Sausage | 404405 | [404405-how-to-grow-your-sausage.json](./404405-how-to-grow-your-sausage.json) |
 | How to Hack in? | 128057 | [128057-how-to-hack-in.json](./128057-how-to-hack-in.json) |
 | How to Kill a Fly | 397986 | [397986-how-to-kill-a-fly.json](./397986-how-to-kill-a-fly.json) |
