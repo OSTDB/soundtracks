@@ -1610,7 +1610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rainbow Slide | 233235 | [233235-rainbow-slide.json](./233235-rainbow-slide.json) |
 | Rainbow Snake | 68506 | [68506-rainbow-snake.json](./68506-rainbow-snake.json) |
 | Rainbow Splash | 242792 | [242792-rainbow-splash.json](./242792-rainbow-splash.json) |
-| Rainbow Step | 67929 | [67929-rainbow-step.json](./67929-rainbow-step.json) |
 | Rainbow Story Global | 197637 | [197637-rainbow-story-global.json](./197637-rainbow-story-global.json) |
 | Rainbow Tap | 203307 | [203307-rainbow-tap.json](./203307-rainbow-tap.json) |
 | Rainbow Tower Defense | 416287 | [416287-rainbow-tower-defense.json](./416287-rainbow-tower-defense.json) |
@@ -1684,7 +1683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rainy single room | 205588 | [205588-rainy-single-room.json](./205588-rainy-single-room.json) |
 | Rainy Time Travel | 405864 | [405864-rainy-time-travel.json](./405864-rainy-time-travel.json) |
 | RainyCloud | 224542 | [224542-rainycloud.json](./224542-rainycloud.json) |
-| Rainyday | 67905 | [67905-rainyday.json](./67905-rainyday.json) |
 | RainyDay | 265243 | [265243-rainyday.json](./265243-rainyday.json) |
 | Raioh | 265303 | [265303-raioh.json](./265303-raioh.json) |
 | Raiohgar: Asuka and the King of Steel | 126816 | [126816-raiohgar-asuka-and-the-king-of-steel.json](./126816-raiohgar-asuka-and-the-king-of-steel.json) |
@@ -3220,7 +3218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reader Rabbit: Beginner Addition | 245415 | [245415-reader-rabbit-beginner-addition.json](./245415-reader-rabbit-beginner-addition.json) |
 | Reader Rabbit: I Can Read With Phonics | 366183 | [366183-reader-rabbit-i-can-read-with-phonics.json](./366183-reader-rabbit-i-can-read-with-phonics.json) |
 | Reader Rabbit: Kindergarten | 138102 | [138102-reader-rabbit-kindergarten.json](./138102-reader-rabbit-kindergarten.json) |
-| Reader Rabbit: Kindergarten | 67333 | [67333-reader-rabbit-kindergarten.json](./67333-reader-rabbit-kindergarten.json) |
 | Reader Rabbit: on a Mission to Help the Lion Flowers | 122496 | [122496-reader-rabbit-on-a-mission-to-help-the-lion-flowers.json](./122496-reader-rabbit-on-a-mission-to-help-the-lion-flowers.json) |
 | Reader Rabbit: Thinking Adventures Ages 4-6 | 144857 | [144857-reader-rabbit-thinking-adventures-ages-4-6.json](./144857-reader-rabbit-thinking-adventures-ages-4-6.json) |
 | Reader Rabbit's Interactive Reading Journey 2 | 411094 | [411094-reader-rabbits-interactive-reading-journey-2.json](./411094-reader-rabbits-interactive-reading-journey-2.json) |
@@ -3347,7 +3344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real Dodger 3D | 256355 | [256355-real-dodger-3d.json](./256355-real-dodger-3d.json) |
 | Real Dominoes | 209275 | [209275-real-dominoes.json](./209275-real-dominoes.json) |
 | Real Drags | 24992 | [24992-real-drags.json](./24992-real-drags.json) |
-| Real Drift Car Racing | 60308 | [60308-real-drift-car-racing.json](./60308-real-drift-car-racing.json) |
 | Real Drift Multiplayer | 256564 | [256564-real-drift-multiplayer.json](./256564-real-drift-multiplayer.json) |
 | Real Drift Multiplayer 2 | 265586 | [265586-real-drift-multiplayer-2.json](./265586-real-drift-multiplayer-2.json) |
 | Real Drift Racing | 119444 | [119444-real-drift-racing.json](./119444-real-drift-racing.json) |
@@ -6866,7 +6862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retexo Mori | 155975 | [155975-retexo-mori.json](./155975-retexo-mori.json) |
 | Rethawed | 320929 | [320929-rethawed.json](./320929-rethawed.json) |
 | ReThink | 29260 | [29260-rethink.json](./29260-rethink.json) |
-| ReThink \| Evolved | 55757 | [55757-rethink-evolved.json](./55757-rethink-evolved.json) |
 | ReThink \| Evolved 3 | 118007 | [118007-rethink-evolved-3.json](./118007-rethink-evolved-3.json) |
 | ReThink \| Evolved 5 | 244849 | [244849-rethink-evolved-5.json](./244849-rethink-evolved-5.json) |
 | ReThink \| Evolved 6 | 398607 | [398607-rethink-evolved-6.json](./398607-rethink-evolved-6.json) |
@@ -7260,7 +7255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Return of the Twin Peaks | 419357 | [419357-return-of-the-twin-peaks.json](./419357-return-of-the-twin-peaks.json) |
 | Return of the USSR | 291854 | [291854-return-of-the-ussr.json](./291854-return-of-the-ussr.json) |
 | Return of the Video Dead: Demon in the Shell | 197283 | [197283-return-of-the-video-dead-demon-in-the-shell.json](./197283-return-of-the-video-dead-demon-in-the-shell.json) |
-| Return of the Zombie King | 57336 | [57336-return-of-the-zombie-king.json](./57336-return-of-the-zombie-king.json) |
 | Return of Touhou Mother | 191767 | [191767-return-of-touhou-mother.json](./191767-return-of-touhou-mother.json) |
 | Return of Warrior | 259491 | [259491-return-of-warrior.json](./259491-return-of-warrior.json) |
 | Return or No Return | 267447 | [267447-return-or-no-return.json](./267447-return-or-no-return.json) |
@@ -12329,7 +12323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Romance of the Three Kingdoms: Legend of Shu Han | 305625 | [305625-romance-of-the-three-kingdoms-legend-of-shu-han.json](./305625-romance-of-the-three-kingdoms-legend-of-shu-han.json) |
 | Romance of the Three Kingdoms: The Legend of CaoCao | 121225 | [121225-romance-of-the-three-kingdoms-the-legend-of-caocao.json](./121225-romance-of-the-three-kingdoms-the-legend-of-caocao.json) |
 | Romance Protocol | 399380 | [399380-romance-protocol.json](./399380-romance-protocol.json) |
-| Romance with Chocolate - Hidden Objects | 55794 | [55794-romance-with-chocolate-hidden-objects.json](./55794-romance-with-chocolate-hidden-objects.json) |
 | Romancelvania | 141964 | [141964-romancelvania.json](./141964-romancelvania.json) |
 | Romancelvania: Deluxe Edition | 241314 | [241314-romancelvania-deluxe-edition.json](./241314-romancelvania-deluxe-edition.json) |
 | Romancia: Another Legend | 71968 | [71968-romancia-another-legend.json](./71968-romancia-another-legend.json) |
@@ -14664,7 +14657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RunningMarty | 164108 | [164108-runningmarty.json](./164108-runningmarty.json) |
 | Runnordai | 254844 | [254844-runnordai.json](./254844-runnordai.json) |
 | Runny Bunny | 317999 | [317999-runny-bunny.json](./317999-runny-bunny.json) |
-| Runny Egg | 58339 | [58339-runny-egg.json](./58339-runny-egg.json) |
 | Runnyk | 193517 | [193517-runnyk.json](./193517-runnyk.json) |
 | Runo | 154153 | [154153-runo.json](./154153-runo.json) |
 | Runombie | 292287 | [292287-runombie.json](./292287-runombie.json) |
