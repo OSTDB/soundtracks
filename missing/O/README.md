@@ -52,7 +52,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | O:anquan | 230214 | [230214-o-anquan.json](./230214-o-anquan.json) |
 | O! Holy Knight | 285588 | [285588-o-holy-knight.json](./285588-o-holy-knight.json) |
 | O! My Genesis VR | 27182 | [27182-o-my-genesis-vr.json](./27182-o-my-genesis-vr.json) |
-| O! Strelalka!!! | 55265 | [55265-o-strelalka.json](./55265-o-strelalka.json) |
 | O.A.C: World Begins | 197581 | [197581-o-a-c-world-begins.json](./197581-o-a-c-world-begins.json) |
 | O.B.O.L | 402359 | [402359-o-b-o-l.json](./402359-o-b-o-l.json) |
 | O.C.D.: On Completeness & Dissonance | 104924 | [104924-o-c-d-on-completeness-and-dissonance.json](./104924-o-c-d-on-completeness-and-dissonance.json) |
@@ -1279,7 +1278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ogopogo | 351546 | [351546-ogopogo.json](./351546-ogopogo.json) |
 | Ogora | 323936 | [323936-ogora.json](./323936-ogora.json) |
 | Ograidet | 261073 | [261073-ograidet.json](./261073-ograidet.json) |
-| Ogre | 54713 | [54713-ogre.json](./54713-ogre.json) |
 | Ogre Battle 64: Person of Lordly Caliber | 3568 | [3568-ogre-battle-64-person-of-lordly-caliber.json](./3568-ogre-battle-64-person-of-lordly-caliber.json) |
 | Ogre Battle Gaiden | 66085 | [66085-ogre-battle-gaiden.json](./66085-ogre-battle-gaiden.json) |
 | Ogre Battle: The March of the Black Queen | 9805 | [9805-ogre-battle-the-march-of-the-black-queen.json](./9805-ogre-battle-the-march-of-the-black-queen.json) |
@@ -4051,7 +4049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Sexy Sudoku | 187207 | [187207-operation-sexy-sudoku.json](./187207-operation-sexy-sudoku.json) |
 | Operation Shadow | 72916 | [72916-operation-shadow.json](./72916-operation-shadow.json) |
 | Operation Shadow: Theatres of War | 47585 | [47585-operation-shadow-theatres-of-war.json](./47585-operation-shadow-theatres-of-war.json) |
-| Operation Sheep Defense | 55400 | [55400-operation-sheep-defense.json](./55400-operation-sheep-defense.json) |
 | Operation Siege | 235716 | [235716-operation-siege.json](./235716-operation-siege.json) |
 | Operation Smash | 58311 | [58311-operation-smash.json](./58311-operation-smash.json) |
 | Operation Snowman | 112473 | [112473-operation-snowman.json](./112473-operation-snowman.json) |
@@ -5165,7 +5162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osu!Octave | 202713 | [202713-osu-octave.json](./202713-osu-octave.json) |
 | Osu!Stream | 219931 | [219931-osu-stream.json](./219931-osu-stream.json) |
 | Oswald | 130892 | [130892-oswald.json](./130892-oswald.json) |
-| Oswald's Adventure | 55347 | [55347-oswalds-adventure.json](./55347-oswalds-adventure.json) |
 | Oswald's Supermarket | 299781 | [299781-oswalds-supermarket.json](./299781-oswalds-supermarket.json) |
 | Osy Osmosis | 32052 | [32052-osy-osmosis.json](./32052-osy-osmosis.json) |
 | Osyaberi! Horijyo! Gekihori: Anna Holinski Saves the Universe, Alright?! | 222425 | [222425-osyaberi-horijyo-gekihori-anna-holinski-saves-the-universe-alright.json](./222425-osyaberi-horijyo-gekihori-anna-holinski-saves-the-universe-alright.json) |
@@ -5662,7 +5658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of Action | 246027 | [246027-out-of-action.json](./246027-out-of-action.json) |
 | Out of Ammo | 177536 | [177536-out-of-ammo.json](./177536-out-of-ammo.json) |
 | Out of Ammo | 23990 | [23990-out-of-ammo.json](./23990-out-of-ammo.json) |
-| Out of Ammo: Death Drive | 54823 | [54823-out-of-ammo-death-drive.json](./54823-out-of-ammo-death-drive.json) |
 | Out of Body | 243722 | [243722-out-of-body.json](./243722-out-of-body.json) |
 | Out of Body | 377171 | [377171-out-of-body.json](./377171-out-of-body.json) |
 | Out of Bounds | 142535 | [142535-out-of-bounds.json](./142535-out-of-bounds.json) |
