@@ -278,6 +278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Had | 239085 | [239085-had.json](./239085-had.json) |
 | Hadaka Apron Gakuen | 396986 | [396986-hadaka-apron-gakuen.json](./396986-hadaka-apron-gakuen.json) |
 | Hadal | 384310 | [384310-hadal.json](./384310-hadal.json) |
+| Hadal Line | 430714 | [430714-hadal-line.json](./430714-hadal-line.json) |
 | Hadalis | 384311 | [384311-hadalis.json](./384311-hadalis.json) |
 | Hadalyth Zero | 414616 | [414616-hadalyth-zero.json](./414616-hadalyth-zero.json) |
 | Hadarot | 291248 | [291248-hadarot.json](./291248-hadarot.json) |
@@ -692,6 +693,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half-Life: Operation Rift | 221881 | [221881-half-life-operation-rift.json](./221881-half-life-operation-rift.json) |
 | Half-Life: Operation Rosenberg | 221905 | [221905-half-life-operation-rosenberg.json](./221905-half-life-operation-rosenberg.json) |
 | Half-Life: Peaces Like Us | 221213 | [221213-half-life-peaces-like-us.json](./221213-half-life-peaces-like-us.json) |
+| Half-Life: Pocket DX | 430688 | [430688-half-life-pocket-dx.json](./430688-half-life-pocket-dx.json) |
 | Half-Life: Prison | 221855 | [221855-half-life-prison.json](./221855-half-life-prison.json) |
 | Half-Life: Pulse | 248292 | [248292-half-life-pulse.json](./248292-half-life-pulse.json) |
 | Half-Life: Rally | 221805 | [221805-half-life-rally.json](./221805-half-life-rally.json) |
@@ -3075,6 +3077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hattrick! | 93137 | [93137-hattrick.json](./93137-hattrick.json) |
 | Hatup | 204093 | [204093-hatup.json](./204093-hatup.json) |
 | Hau'oli | 418073 | [418073-hauoli.json](./418073-hauoli.json) |
+| Haul | 431832 | [431832-haul.json](./431832-haul.json) |
 | Haul Asteroid | 72418 | [72418-haul-asteroid.json](./72418-haul-asteroid.json) |
 | Haul Away Joe | 176393 | [176393-haul-away-joe.json](./176393-haul-away-joe.json) |
 | Haul My Home | 415256 | [415256-haul-my-home.json](./415256-haul-my-home.json) |
@@ -4435,7 +4438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heck Deck | 154054 | [154054-heck-deck.json](./154054-heck-deck.json) |
 | Heckin' Slimes | 176788 | [176788-heckin-slimes.json](./176788-heckin-slimes.json) |
 | Heckle Dungeon | 123999 | [123999-heckle-dungeon.json](./123999-heckle-dungeon.json) |
-| Heckpoint | 74539 | [74539-heckpoint.json](./74539-heckpoint.json) |
 | Hectic Highways | 114104 | [114104-hectic-highways.json](./114104-hectic-highways.json) |
 | Hectic Space 2 | 194176 | [194176-hectic-space-2.json](./194176-hectic-space-2.json) |
 | Hectic Void | 106325 | [106325-hectic-void.json](./106325-hectic-void.json) |
@@ -5007,7 +5009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellbreach: Vegas | 235620 | [235620-hellbreach-vegas.json](./235620-hellbreach-vegas.json) |
 | Hellbreachers | 145888 | [145888-hellbreachers.json](./145888-hellbreachers.json) |
 | Hellbreak | 323576 | [323576-hellbreak.json](./323576-hellbreak.json) |
-| Hellbreaker | 74863 | [74863-hellbreaker.json](./74863-hellbreaker.json) |
 | Hellbreath | 154100 | [154100-hellbreath.json](./154100-hellbreath.json) |
 | Hellbrella | 345003 | [345003-hellbrella.json](./345003-hellbrella.json) |
 | Hellbridge | 399268 | [399268-hellbridge.json](./399268-hellbridge.json) |
@@ -5450,6 +5451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellventure | 227063 | [227063-hellventure.json](./227063-hellventure.json) |
 | Hellver | 129692 | [129692-hellver.json](./129692-hellver.json) |
 | Hellvivors | 217317 | [217317-hellvivors.json](./217317-hellvivors.json) |
+| Hellwake | 431877 | [431877-hellwake.json](./431877-hellwake.json) |
 | Hellwalker: Gremory | 389667 | [389667-hellwalker-gremory.json](./389667-hellwalker-gremory.json) |
 | Hellwatch | 258070 | [258070-hellwatch.json](./258070-hellwatch.json) |
 | Hellway | 112693 | [112693-hellway.json](./112693-hellway.json) |
@@ -6943,7 +6945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Road Online | 367851 | [367851-hero-road-online.json](./367851-hero-road-online.json) |
 | Hero Royale | 181144 | [181144-hero-royale.json](./181144-hero-royale.json) |
 | Hero RPG | 399137 | [399137-hero-rpg.json](./399137-hero-rpg.json) |
-| Hero Rush: Mad King | 72417 | [72417-hero-rush-mad-king.json](./72417-hero-rush-mad-king.json) |
 | Hero Saga | 298517 | [298517-hero-saga.json](./298517-hero-saga.json) |
 | Hero Secret Realm Survivor Roguelike | 366293 | [366293-hero-secret-realm-survivor-roguelike.json](./366293-hero-secret-realm-survivor-roguelike.json) |
 | Hero Seekers | 378763 | [378763-hero-seekers.json](./378763-hero-seekers.json) |
@@ -7494,7 +7495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hex Empire | 101917 | [101917-hex-empire.json](./101917-hex-empire.json) |
 | Hex For Hire | 182925 | [182925-hex-for-hire.json](./182925-hex-for-hire.json) |
 | Hex FRVR | 105456 | [105456-hex-frvr.json](./105456-hex-frvr.json) |
-| Hex Gambit | 70704 | [70704-hex-gambit.json](./70704-hex-gambit.json) |
 | Hex Gambit: Respawned | 133136 | [133136-hex-gambit-respawned.json](./133136-hex-gambit-respawned.json) |
 | HEX Hacking Simulator | 156205 | [156205-hex-hacking-simulator.json](./156205-hex-hacking-simulator.json) |
 | Hex Harmony | 406994 | [406994-hex-harmony.json](./406994-hex-harmony.json) |
@@ -8231,7 +8231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Object - Home Makeover | 71572 | [71572-hidden-object-home-makeover.json](./71572-hidden-object-home-makeover.json) |
 | Hidden Object - Magic of Christmas | 71252 | [71252-hidden-object-magic-of-christmas.json](./71252-hidden-object-magic-of-christmas.json) |
 | Hidden Object - Spring is Here! | 71251 | [71251-hidden-object-spring-is-here.json](./71251-hidden-object-spring-is-here.json) |
-| Hidden Object - Sweet Home | 72403 | [72403-hidden-object-sweet-home.json](./72403-hidden-object-sweet-home.json) |
 | Hidden Object - Tea Time | 71250 | [71250-hidden-object-tea-time.json](./71250-hidden-object-tea-time.json) |
 | Hidden Object - Tools | 67899 | [67899-hidden-object-tools.json](./67899-hidden-object-tools.json) |
 | Hidden Object - Unwrap the Secrets of the Lost Candy World! Seek & Find Hunt Game | 71207 | [71207-hidden-object-unwrap-the-secrets-of-the-lost-candy-world-seek-and-find-hunt-game.json](./71207-hidden-object-unwrap-the-secrets-of-the-lost-candy-world-seek-and-find-hunt-game.json) |
@@ -9006,7 +9005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highlander: The Gathering | 67240 | [67240-highlander-the-gathering.json](./67240-highlander-the-gathering.json) |
 | Highlander: The Last of the MacLeods | 46925 | [46925-highlander-the-last-of-the-macleods.json](./46925-highlander-the-last-of-the-macleods.json) |
 | Highlands | 35482 | [35482-highlands.json](./35482-highlands.json) |
-| Highlands, Deep Waters | 72513 | [72513-highlands-deep-waters.json](./72513-highlands-deep-waters.json) |
 | Highlaundry | 156208 | [156208-highlaundry.json](./156208-highlaundry.json) |
 | Highlaundry Overwashed: Play with your friends! | 296130 | [296130-highlaundry-overwashed-play-with-your-friends.json](./296130-highlaundry-overwashed-play-with-your-friends.json) |
 | Highlight | 120591 | [120591-highlight.json](./120591-highlight.json) |
@@ -9449,7 +9447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hinomaruko | 122404 | [122404-hinomaruko.json](./122404-hinomaruko.json) |
 | Hinter | 197461 | [197461-hinter.json](./197461-hinter.json) |
 | Hinter Gittern Vol. II | 100143 | [100143-hinter-gittern-vol-ii.json](./100143-hinter-gittern-vol-ii.json) |
-| Hinterhalt | 74477 | [74477-hinterhalt.json](./74477-hinterhalt.json) |
 | Hinterhalt 3 | 132211 | [132211-hinterhalt-3.json](./132211-hinterhalt-3.json) |
 | Hinterkaifeck: The Farmhouse Murders | 388894 | [388894-hinterkaifeck-the-farmhouse-murders.json](./388894-hinterkaifeck-the-farmhouse-murders.json) |
 | Hinterland | 137307 | [137307-hinterland.json](./137307-hinterland.json) |
@@ -10591,6 +10588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hololive Holo's Hanafuda | 339960 | [339960-hololive-holos-hanafuda.json](./339960-hololive-holos-hanafuda.json) |
 | Hololive Horror | 210581 | [210581-hololive-horror.json](./210581-hololive-horror.json) |
 | Hololive Isekai | 182106 | [182106-hololive-isekai.json](./182106-hololive-isekai.json) |
+| Hololive Mahjong: Holo-jong | 431511 | [431511-hololive-mahjong-holo-jong.json](./431511-hololive-mahjong-holo-jong.json) |
 | Hololive Treasure Mountain | 311821 | [311821-hololive-treasure-mountain.json](./311821-hololive-treasure-mountain.json) |
 | Hololive Treasure Mountain MegaPack | 346007 | [346007-hololive-treasure-mountain-megapack.json](./346007-hololive-treasure-mountain-megapack.json) |
 | Hololore: Amethyst | 266868 | [266868-hololore-amethyst.json](./266868-hololore-amethyst.json) |
@@ -10657,6 +10655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy Moly | 185816 | [185816-holy-moly.json](./185816-holy-moly.json) |
 | Holy Moonlight | 401454 | [401454-holy-moonlight.json](./401454-holy-moonlight.json) |
 | Holy Nest | 431293 | [431293-holy-nest.json](./431293-holy-nest.json) |
+| Holy Night Sleigh | 431840 | [431840-holy-night-sleigh.json](./431840-holy-night-sleigh.json) |
 | Holy Nope! | 390307 | [390307-holy-nope.json](./390307-holy-nope.json) |
 | Holy Ocean | 239744 | [239744-holy-ocean.json](./239744-holy-ocean.json) |
 | Holy Paladin Cynthia | 235390 | [235390-holy-paladin-cynthia.json](./235390-holy-paladin-cynthia.json) |
@@ -13205,7 +13204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Escape a Kidnapper | 367450 | [367450-how-to-escape-a-kidnapper.json](./367450-how-to-escape-a-kidnapper.json) |
 | How to Fix the Future: Book One | 392509 | [392509-how-to-fix-the-future-book-one.json](./392509-how-to-fix-the-future-book-one.json) |
 | How to Fly a Cannon | 405537 | [405537-how-to-fly-a-cannon.json](./405537-how-to-fly-a-cannon.json) |
-| How to Fool a Liar King | 72344 | [72344-how-to-fool-a-liar-king.json](./72344-how-to-fool-a-liar-king.json) |
 | How to Fool a Liar King: Remastered | 188470 | [188470-how-to-fool-a-liar-king-remastered.json](./188470-how-to-fool-a-liar-king-remastered.json) |
 | How to Get a Japanese Girlfriend (And Save the World) | 292634 | [292634-how-to-get-a-japanese-girlfriend-and-save-the-world.json](./292634-how-to-get-a-japanese-girlfriend-and-save-the-world.json) |
 | How to Get Espers! | 420878 | [420878-how-to-get-espers.json](./420878-how-to-get-espers.json) |
