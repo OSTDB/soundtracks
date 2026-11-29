@@ -5701,7 +5701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Who's There | 318664 | [318664-whos-there.json](./318664-whos-there.json) |
 | Who's Who 2.0 | 336393 | [336393-whos-who-2-0.json](./336393-whos-who-2-0.json) |
 | Who's Who? | 214921 | [214921-whos-who.json](./214921-whos-who.json) |
-| Who's your Santa !? | 55588 | [55588-whos-your-santa.json](./55588-whos-your-santa.json) |
 | Who's Your Weapon | 181664 | [181664-whos-your-weapon.json](./181664-whos-your-weapon.json) |
 | WhoBob WhatPants??? | 343185 | [343185-whobob-whatpants.json](./343185-whobob-whatpants.json) |
 | Whodunchat | 418675 | [418675-whodunchat.json](./418675-whodunchat.json) |
@@ -6769,7 +6768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winged Knights: Penetration | 57765 | [57765-winged-knights-penetration.json](./57765-winged-knights-penetration.json) |
 | Winged Raider | 216837 | [216837-winged-raider.json](./216837-winged-raider.json) |
 | Winged Sakura: Demon Civil War | 32648 | [32648-winged-sakura-demon-civil-war.json](./32648-winged-sakura-demon-civil-war.json) |
-| Winged Sakura: Endless Dream | 54803 | [54803-winged-sakura-endless-dream.json](./54803-winged-sakura-endless-dream.json) |
 | Winged Sakura: Mindy's Arc | 36172 | [36172-winged-sakura-mindys-arc.json](./36172-winged-sakura-mindys-arc.json) |
 | Winged Sakura: Mindy's Arc 2 | 111049 | [111049-winged-sakura-mindys-arc-2.json](./111049-winged-sakura-mindys-arc-2.json) |
 | Winged Warrior | 365219 | [365219-winged-warrior.json](./365219-winged-warrior.json) |
