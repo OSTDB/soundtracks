@@ -2035,6 +2035,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yua's Yuri Office | 273774 | [273774-yuas-yuri-office.json](./273774-yuas-yuri-office.json) |
 | Yuan Ka Card 2: MetaCard2 | 276136 | [276136-yuan-ka-card-2-metacard2.json](./276136-yuan-ka-card-2-metacard2.json) |
 | Yuǎngǔ Dàlù Wàizhuàn: Gǔdào de Jìntóu | 128239 | [128239-yuangu-dalu-waizhuan-gudao-de-jintou.json](./128239-yuangu-dalu-waizhuan-gudao-de-jintou.json) |
+| Yuanrong | 430855 | [430855-yuanrong.json](./430855-yuanrong.json) |
 | Yuánshǐ Bùluò | 120857 | [120857-yuanshi-buluo.json](./120857-yuanshi-buluo.json) |
 | Yubasumi | 431658 | [431658-yubasumi.json](./431658-yubasumi.json) |
 | Yubisaki Connection | 333578 | [333578-yubisaki-connection.json](./333578-yubisaki-connection.json) |
