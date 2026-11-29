@@ -88,7 +88,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | K3LVN | 208793 | [208793-k3lvn.json](./208793-k3lvn.json) |
 | K9 Uprising | 200383 | [200383-k9-uprising.json](./200383-k9-uprising.json) |
 | Ka 2: Let's Go Hawaii | 43660 | [43660-ka-2-lets-go-hawaii.json](./43660-ka-2-lets-go-hawaii.json) |
-| Ka Mate | 55542 | [55542-ka-mate.json](./55542-ka-mate.json) |
 | Ka-50 Hokum | 94959 | [94959-ka-50-hokum.json](./94959-ka-50-hokum.json) |
 | Ka-52 Team Alligator | 78646 | [78646-ka-52-team-alligator.json](./78646-ka-52-team-alligator.json) |
 | Ka-Blooey | 42660 | [42660-ka-blooey.json](./42660-ka-blooey.json) |
@@ -3841,7 +3840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Builders | 143884 | [143884-kingdom-builders.json](./143884-kingdom-builders.json) |
 | Kingdom Chess | 163691 | [163691-kingdom-chess.json](./163691-kingdom-chess.json) |
 | Kingdom Chronicles HD | 102651 | [102651-kingdom-chronicles-hd.json](./102651-kingdom-chronicles-hd.json) |
-| Kingdom City Drowning Ep1 - The Champion | 55463 | [55463-kingdom-city-drowning-ep1-the-champion.json](./55463-kingdom-city-drowning-ep1-the-champion.json) |
 | Kingdom Clicker | 180926 | [180926-kingdom-clicker.json](./180926-kingdom-clicker.json) |
 | Kingdom Clicker | 91157 | [91157-kingdom-clicker.json](./91157-kingdom-clicker.json) |
 | Kingdom Coins - Dozer of Coins Arcade Game | 88707 | [88707-kingdom-coins-dozer-of-coins-arcade-game.json](./88707-kingdom-coins-dozer-of-coins-arcade-game.json) |
@@ -4023,7 +4021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom of the Ants | 418121 | [418121-kingdom-of-the-ants.json](./418121-kingdom-of-the-ants.json) |
 | Kingdom of the Dead | 166793 | [166793-kingdom-of-the-dead.json](./166793-kingdom-of-the-dead.json) |
 | Kingdom of the Dinosaurs | 65072 | [65072-kingdom-of-the-dinosaurs.json](./65072-kingdom-of-the-dinosaurs.json) |
-| Kingdom of the Dragon | 54866 | [54866-kingdom-of-the-dragon.json](./54866-kingdom-of-the-dragon.json) |
 | Kingdom of the Untitled Magic | 154033 | [154033-kingdom-of-the-untitled-magic.json](./154033-kingdom-of-the-untitled-magic.json) |
 | Kingdom of the Winds: Yeon | 140257 | [140257-kingdom-of-the-winds-yeon.json](./140257-kingdom-of-the-winds-yeon.json) |
 | Kingdom of Velvet Сhains | 385315 | [385315-kingdom-of-velvet-hains.json](./385315-kingdom-of-velvet-hains.json) |
@@ -4935,6 +4932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kizuna Kirameku Koi Iroha | 77659 | [77659-kizuna-kirameku-koi-iroha.json](./77659-kizuna-kirameku-koi-iroha.json) |
 | Kizuna Kirameku Koi Iroha: Tsubaki Renka | 194529 | [194529-kizuna-kirameku-koi-iroha-tsubaki-renka.json](./194529-kizuna-kirameku-koi-iroha-tsubaki-renka.json) |
 | Kizunare Fable | 336865 | [336865-kizunare-fable.json](./336865-kizunare-fable.json) |
+| Kizutsuke | 431922 | [431922-kizutsuke.json](./431922-kizutsuke.json) |
 | Kizuyami | 267009 | [267009-kizuyami.json](./267009-kizuyami.json) |
 | KKCKC | 258243 | [258243-kkckc.json](./258243-kkckc.json) |
 | KKHTA: Security Watch | 261927 | [261927-kkhta-security-watch.json](./261927-kkhta-security-watch.json) |
