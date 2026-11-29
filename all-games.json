@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T09:06:00.954Z",
-  "total_soundtracks": 3977,
+  "generated_at": "2026-11-29T09:15:55.908Z",
+  "total_soundtracks": 3978,
   "games": [
     {
       "igdb_id": 292844,
@@ -18242,6 +18242,20 @@
           "album_name": "Grand Theft Auto: San Andreas (Official Theme Song)",
           "spotify_url": "https://open.spotify.com/album/20kEyCFY0DQz9VwbhxkKgZ",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 59774,
+      "game_name": "Grapple Force Rena",
+      "game_url": "https://ostdb.net/games/grapple-force-rena",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27374313548845d8385b0c947f8",
+      "albums": [
+        {
+          "album_name": "Grapple Force Rena (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4bsbBhT4iIc858krPhiFtZ",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
