@@ -2831,6 +2831,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Polo | 308141 | [308141-water-polo.json](./308141-water-polo.json) |
 | Water Polo | 346104 | [346104-water-polo.json](./346104-water-polo.json) |
 | Water Polo | 83684 | [83684-water-polo.json](./83684-water-polo.json) |
+| Water Polo: Arcade World Cup | 430812 | [430812-water-polo-arcade-world-cup.json](./430812-water-polo-arcade-world-cup.json) |
 | Water Power | 261410 | [261410-water-power.json](./261410-water-power.json) |
 | Water Rain | 158077 | [158077-water-rain.json](./158077-water-rain.json) |
 | Water Rapids | 213709 | [213709-water-rapids.json](./213709-water-rapids.json) |
@@ -3694,6 +3695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WeFly | 310594 | [310594-wefly.json](./310594-wefly.json) |
 | Wega & The Lost Media | 358293 | [358293-wega-and-the-lost-media.json](./358293-wega-and-the-lost-media.json) |
 | Wega: Lost in the Outer Reaches | 213406 | [213406-wega-lost-in-the-outer-reaches.json](./213406-wega-lost-in-the-outer-reaches.json) |
+| Wega's Challenge 64 | 431786 | [431786-wegas-challenge-64.json](./431786-wegas-challenge-64.json) |
 | Weggye's Adventures | 240785 | [240785-weggyes-adventures.json](./240785-weggyes-adventures.json) |
 | Wegi | 324638 | [324638-wegi.json](./324638-wegi.json) |
 | WEGO World War II: Overlord | 412244 | [412244-wego-world-war-ii-overlord.json](./412244-wego-world-war-ii-overlord.json) |
@@ -8808,6 +8810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Mouse | 88561 | [88561-word-mouse.json](./88561-word-mouse.json) |
 | Word Munchers | 82151 | [82151-word-munchers.json](./82151-word-munchers.json) |
 | Word Munchers Deluxe | 66722 | [66722-word-munchers-deluxe.json](./66722-word-munchers-deluxe.json) |
+| Word Nook | 430809 | [430809-word-nook.json](./430809-word-nook.json) |
 | Word Nut | 104739 | [104739-word-nut.json](./104739-word-nut.json) |
 | Word of Kitchen | 190702 | [190702-word-of-kitchen.json](./190702-word-of-kitchen.json) |
 | Word of Mouth Stories | 152991 | [152991-word-of-mouth-stories.json](./152991-word-of-mouth-stories.json) |
