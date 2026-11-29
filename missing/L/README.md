@@ -1088,6 +1088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LanVodis | 202895 | [202895-lanvodis.json](./202895-lanvodis.json) |
 | Lǎobǎn Gōnglüè | 121049 | [121049-laoban-gonglue.json](./121049-laoban-gonglue.json) |
 | Lap of the Gods | 30210 | [30210-lap-of-the-gods.json](./30210-lap-of-the-gods.json) |
+| LapbyLap | 431088 | [431088-lapbylap.json](./431088-lapbylap.json) |
 | Lapidary: Jewel Craft Simulator | 291323 | [291323-lapidary-jewel-craft-simulator.json](./291323-lapidary-jewel-craft-simulator.json) |
 | Lapin | 161220 | [161220-lapin.json](./161220-lapin.json) |
 | Lapin Malin : J'apprends à lire et à ecrire | 147201 | [147201-lapin-malin-japprends-a-lire-et-a-ecrire.json](./147201-lapin-malin-japprends-a-lire-et-a-ecrire.json) |
@@ -5815,6 +5816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ligmanauts | 391283 | [391283-ligmanauts.json](./391283-ligmanauts.json) |
 | Ligmar | 361692 | [361692-ligmar.json](./361692-ligmar.json) |
 | Ligo | 258539 | [258539-ligo.json](./258539-ligo.json) |
+| Ligungi | 430846 | [430846-ligungi.json](./430846-ligungi.json) |
 | Liha | 344799 | [344799-liha.json](./344799-liha.json) |
 | Lihiman | 375873 | [375873-lihiman.json](./375873-lihiman.json) |
 | Lihue | 163210 | [163210-lihue.json](./163210-lihue.json) |
@@ -7475,6 +7477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Live the Life | 158235 | [158235-live-the-life.json](./158235-live-the-life.json) |
 | Live to Win | 129622 | [129622-live-to-win.json](./129622-live-to-win.json) |
 | Live together Now | 278919 | [278919-live-together-now.json](./278919-live-together-now.json) |
+| Live Tracks | 430790 | [430790-live-tracks.json](./430790-live-tracks.json) |
 | Live Wire! | 122569 | [122569-live-wire.json](./122569-live-wire.json) |
 | Live with Mary | 247830 | [247830-live-with-mary.json](./247830-live-with-mary.json) |
 | Live x Evil | 220245 | [220245-live-x-evil.json](./220245-live-x-evil.json) |
@@ -8071,6 +8074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Logiart Grimoire: Emil's Magic Training, Part 5 | 357390 | [357390-logiart-grimoire-emils-magic-training-part-5.json](./357390-logiart-grimoire-emils-magic-training-part-5.json) |
 | Logic | 264784 | [264784-logic.json](./264784-logic.json) |
 | Logic and Candy | 236125 | [236125-logic-and-candy.json](./236125-logic-and-candy.json) |
+| Logic Arrows | 431965 | [431965-logic-arrows.json](./431965-logic-arrows.json) |
 | Logic Bombs | 353412 | [353412-logic-bombs.json](./353412-logic-bombs.json) |
 | Logic Car | 154257 | [154257-logic-car.json](./154257-logic-car.json) |
 | Logic Circuit: Marble Puzzle | 210854 | [210854-logic-circuit-marble-puzzle.json](./210854-logic-circuit-marble-puzzle.json) |
