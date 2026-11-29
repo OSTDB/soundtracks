@@ -33,7 +33,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z Ops: DeadZone | 337764 | [337764-z-ops-deadzone.json](./337764-z-ops-deadzone.json) |
 | Z Route: Redemption | 395510 | [395510-z-route-redemption.json](./395510-z-route-redemption.json) |
 | Z RPG | 411356 | [411356-z-rpg.json](./411356-z-rpg.json) |
-| Z Runaway | 55600 | [55600-z-runaway.json](./55600-z-runaway.json) |
 | Z Rush | 304579 | [304579-z-rush.json](./304579-z-rush.json) |
 | Z Virus: Outbreak | 362983 | [362983-z-virus-outbreak.json](./362983-z-virus-outbreak.json) |
 | Z ViRus: V.I.R.M Uprising | 44209 | [44209-z-virus-v-i-r-m-uprising.json](./44209-z-virus-v-i-r-m-uprising.json) |
@@ -1820,7 +1819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Camp Apocalypse | 196614 | [196614-zombie-camp-apocalypse.json](./196614-zombie-camp-apocalypse.json) |
 | Zombie Camp: Last Survivor | 35540 | [35540-zombie-camp-last-survivor.json](./35540-zombie-camp-last-survivor.json) |
 | Zombie Camping | 155972 | [155972-zombie-camping.json](./155972-zombie-camping.json) |
-| Zombie Car Massacre | 55304 | [55304-zombie-car-massacre.json](./55304-zombie-car-massacre.json) |
 | Zombie Cards: Survival Showdown | 318885 | [318885-zombie-cards-survival-showdown.json](./318885-zombie-cards-survival-showdown.json) |
 | Zombie Carnage 2 | 184476 | [184476-zombie-carnage-2.json](./184476-zombie-carnage-2.json) |
 | Zombie Castaways | 96450 | [96450-zombie-castaways.json](./96450-zombie-castaways.json) |
@@ -2214,7 +2212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Sokoban for Playdate | 230792 | [230792-zombie-sokoban-for-playdate.json](./230792-zombie-sokoban-for-playdate.json) |
 | Zombie Soldier | 110999 | [110999-zombie-soldier.json](./110999-zombie-soldier.json) |
 | Zombie Solitaire 2 Chapter 1 | 37007 | [37007-zombie-solitaire-2-chapter-1.json](./37007-zombie-solitaire-2-chapter-1.json) |
-| Zombie Solitaire 2 Chapter 2 | 54828 | [54828-zombie-solitaire-2-chapter-2.json](./54828-zombie-solitaire-2-chapter-2.json) |
 | Zombie Soup | 123792 | [123792-zombie-soup.json](./123792-zombie-soup.json) |
 | Zombie Space Shooter II | 228119 | [228119-zombie-space-shooter-ii.json](./228119-zombie-space-shooter-ii.json) |
 | Zombie Spectre | 159458 | [159458-zombie-spectre.json](./159458-zombie-spectre.json) |
@@ -2469,7 +2466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombion: Survival | 283071 | [283071-zombion-survival.json](./283071-zombion-survival.json) |
 | Zombiotik | 117446 | [117446-zombiotik.json](./117446-zombiotik.json) |
 | Zombitatos the end of the Pc master race | 31916 | [31916-zombitatos-the-end-of-the-pc-master-race.json](./31916-zombitatos-the-end-of-the-pc-master-race.json) |
-| Zombitatos: Ultimate Game of the Year Edition | 55407 | [55407-zombitatos-ultimate-game-of-the-year-edition.json](./55407-zombitatos-ultimate-game-of-the-year-edition.json) |
 | Zombitsu | 23484 | [23484-zombitsu.json](./23484-zombitsu.json) |
 | ZombiU 2 | 284514 | [284514-zombiu-2.json](./284514-zombiu-2.json) |
 | ZombLabs | 31891 | [31891-zomblabs.json](./31891-zomblabs.json) |
@@ -2513,7 +2509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zomby Soldier | 81799 | [81799-zomby-soldier.json](./81799-zomby-soldier.json) |
 | Zomcade | 148825 | [148825-zomcade.json](./148825-zomcade.json) |
 | Zomcats Invasion | 277989 | [277989-zomcats-invasion.json](./277989-zomcats-invasion.json) |
-| ZomDay | 54476 | [54476-zomday.json](./54476-zomday.json) |
 | Zomdied | 399432 | [399432-zomdied.json](./399432-zomdied.json) |
 | ZOMG! | 25020 | [25020-zomg.json](./25020-zomg.json) |
 | zOMG!es | 388114 | [388114-zomg-es.json](./388114-zomg-es.json) |
