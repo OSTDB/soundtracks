@@ -633,6 +633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Ghostly Rose | 191943 | [191943-a-ghostly-rose.json](./191943-a-ghostly-rose.json) |
 | A Ghostly Tale | 123834 | [123834-a-ghostly-tale.json](./123834-a-ghostly-tale.json) |
 | A Giant Problem | 115094 | [115094-a-giant-problem.json](./115094-a-giant-problem.json) |
+| A Gift for Hazel | 430681 | [430681-a-gift-for-hazel.json](./430681-a-gift-for-hazel.json) |
 | A Gift of War | 189341 | [189341-a-gift-of-war.json](./189341-a-gift-of-war.json) |
 | A Girl A Rain | 415766 | [415766-a-girl-a-rain.json](./415766-a-girl-a-rain.json) |
 | A Girl Adrift | 119219 | [119219-a-girl-adrift.json](./119219-a-girl-adrift.json) |
@@ -1200,6 +1201,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Perfect Day for White Dolphin | 150480 | [150480-a-perfect-day-for-white-dolphin.json](./150480-a-perfect-day-for-white-dolphin.json) |
 | A Person Stands on an Empty Stage | 327522 | [327522-a-person-stands-on-an-empty-stage.json](./327522-a-person-stands-on-an-empty-stage.json) |
 | A Personal Nightmare | 41868 | [41868-a-personal-nightmare.json](./41868-a-personal-nightmare.json) |
+| A Personal Winter | 431884 | [431884-a-personal-winter.json](./431884-a-personal-winter.json) |
 | A Pet Shop After Dark | 138081 | [138081-a-pet-shop-after-dark.json](./138081-a-pet-shop-after-dark.json) |
 | A Philosophical Discussion of Worms | 382736 | [382736-a-philosophical-discussion-of-worms.json](./382736-a-philosophical-discussion-of-worms.json) |
 | A Phone Found in Tall Grass | 245025 | [245025-a-phone-found-in-tall-grass.json](./245025-a-phone-found-in-tall-grass.json) |
@@ -9465,6 +9467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alt Oxygen | 166329 | [166329-alt-oxygen.json](./166329-alt-oxygen.json) |
 | Alt Tarot | 178477 | [178477-alt-tarot.json](./178477-alt-tarot.json) |
 | Alt-G: A Lateral Thinking Game | 78168 | [78168-alt-g-a-lateral-thinking-game.json](./78168-alt-g-a-lateral-thinking-game.json) |
+| Alt-Tab Legend | 430676 | [430676-alt-tab-legend.json](./430676-alt-tab-legend.json) |
 | alt:V | 171970 | [171970-alt-v.json](./171970-alt-v.json) |
 | Alt254 | 135287 | [135287-alt254.json](./135287-alt254.json) |
 | Alta's Odyssey | 269968 | [269968-altas-odyssey.json](./269968-altas-odyssey.json) |
@@ -9835,7 +9838,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amaze Classic | 98686 | [98686-amaze-classic.json](./98686-amaze-classic.json) |
 | Amaze Dark Times | 55285 | [55285-amaze-dark-times.json](./55285-amaze-dark-times.json) |
 | AMaze DOS | 191078 | [191078-amaze-dos.json](./191078-amaze-dos.json) |
-| Amaze Double | 75005 | [75005-amaze-double.json](./75005-amaze-double.json) |
 | Amaze Gears 2 | 125095 | [125095-amaze-gears-2.json](./125095-amaze-gears-2.json) |
 | Amaze Gears 3 | 158660 | [158660-amaze-gears-3.json](./158660-amaze-gears-3.json) |
 | Amaze Lunar | 115320 | [115320-amaze-lunar.json](./115320-amaze-lunar.json) |
@@ -11324,6 +11326,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angel Blade: Neo Tokyo Guardians | 123291 | [123291-angel-blade-neo-tokyo-guardians.json](./123291-angel-blade-neo-tokyo-guardians.json) |
 | Angel Cat Sugar | 141423 | [141423-angel-cat-sugar.json](./141423-angel-cat-sugar.json) |
 | Angel Chaser | 397442 | [397442-angel-chaser.json](./397442-angel-chaser.json) |
+| Angel City | 431852 | [431852-angel-city.json](./431852-angel-city.json) |
 | Angel Clicker | 381320 | [381320-angel-clicker.json](./381320-angel-clicker.json) |
 | Angel Club | 385849 | [385849-angel-club.json](./385849-angel-club.json) |
 | Angel Code | 52405 | [52405-angel-code.json](./52405-angel-code.json) |
@@ -12972,6 +12975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Another World | 343437 | [343437-another-world.json](./343437-another-world.json) |
 | Another World | 343679 | [343679-another-world.json](./343679-another-world.json) |
 | Another World | 392454 | [392454-another-world.json](./392454-another-world.json) |
+| Another World | 430660 | [430660-another-world.json](./430660-another-world.json) |
 | Another World Adventures | 379448 | [379448-another-world-adventures.json](./379448-another-world-adventures.json) |
 | Another World for Dreamcast | 343875 | [343875-another-world-for-dreamcast.json](./343875-another-world-for-dreamcast.json) |
 | Another World in the Morning | 258260 | [258260-another-world-in-the-morning.json](./258260-another-world-in-the-morning.json) |
@@ -13084,6 +13088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Antadin DX | 171996 | [171996-antadin-dx.json](./171996-antadin-dx.json) |
 | Antago | 11904 | [11904-antago.json](./11904-antago.json) |
 | Antagonist | 27869 | [27869-antagonist.json](./27869-antagonist.json) |
+| Antagony | 431825 | [431825-antagony.json](./431825-antagony.json) |
 | Antagony | 94603 | [94603-antagony.json](./94603-antagony.json) |
 | Antarah | 326691 | [326691-antarah.json](./326691-antarah.json) |
 | Antarctic Adventure | 239172 | [239172-antarctic-adventure.json](./239172-antarctic-adventure.json) |
@@ -13635,6 +13640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ape Quest | 42799 | [42799-ape-quest.json](./42799-ape-quest.json) |
 | Ape Reunion | 271267 | [271267-ape-reunion.json](./271267-ape-reunion.json) |
 | Ape Squad | 271677 | [271677-ape-squad.json](./271677-ape-squad.json) |
+| Ape vs Alien | 431881 | [431881-ape-vs-alien.json](./431881-ape-vs-alien.json) |
 | Ape vs. Caveman | 223636 | [223636-ape-vs-caveman.json](./223636-ape-vs-caveman.json) |
 | Ape-X | 36771 | [36771-ape-x.json](./36771-ape-x.json) |
 | Apees | 382249 | [382249-apees.json](./382249-apees.json) |
@@ -17002,6 +17008,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ArrowBase | 189808 | [189808-arrowbase.json](./189808-arrowbase.json) |
 | Arrowborn | 97013 | [97013-arrowborn.json](./97013-arrowborn.json) |
 | Arrowbound | 286962 | [286962-arrowbound.json](./286962-arrowbound.json) |
+| Arrowdle | 430692 | [430692-arrowdle.json](./430692-arrowdle.json) |
 | Arrowman | 389463 | [389463-arrowman.json](./389463-arrowman.json) |
 | Arrowmancer | 176690 | [176690-arrowmancer.json](./176690-arrowmancer.json) |
 | Arrowmania | 284355 | [284355-arrowmania.json](./284355-arrowmania.json) |
@@ -17273,7 +17280,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Artifact Hunter | 156036 | [156036-artifact-hunter.json](./156036-artifact-hunter.json) |
 | Artifact Hunter: The Lost Prophecy | 195014 | [195014-artifact-hunter-the-lost-prophecy.json](./195014-artifact-hunter-the-lost-prophecy.json) |
 | Artifact Nova | 409280 | [409280-artifact-nova.json](./409280-artifact-nova.json) |
-| Artifact Quest 2 | 75035 | [75035-artifact-quest-2.json](./75035-artifact-quest-2.json) |
 | Artifact Red-X | 63365 | [63365-artifact-red-x.json](./63365-artifact-red-x.json) |
 | Artifact Reforged | 422354 | [422354-artifact-reforged.json](./422354-artifact-reforged.json) |
 | Artifact Run | 384534 | [384534-artifact-run.json](./384534-artifact-run.json) |
@@ -19270,6 +19276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asura's Wrath | 5495 | [5495-asuras-wrath.json](./5495-asuras-wrath.json) |
 | Asura's Wrath Episode 11.5 | 217920 | [217920-asuras-wrath-episode-11-5.json](./217920-asuras-wrath-episode-11-5.json) |
 | Asura's Wrath Episode 15.5 | 217921 | [217921-asuras-wrath-episode-15-5.json](./217921-asuras-wrath-episode-15-5.json) |
+| Asura's Wrath Native PC Port | 430667 | [430667-asuras-wrath-native-pc-port.json](./430667-asuras-wrath-native-pc-port.json) |
 | Asura's Wrath: Lost Episode 1 | 182447 | [182447-asuras-wrath-lost-episode-1.json](./182447-asuras-wrath-lost-episode-1.json) |
 | Asura's Wrath: Lost Episode 2 | 182448 | [182448-asuras-wrath-lost-episode-2.json](./182448-asuras-wrath-lost-episode-2.json) |
 | Asura's Wrath: Part IV Nirvana | 157312 | [157312-asuras-wrath-part-iv-nirvana.json](./157312-asuras-wrath-part-iv-nirvana.json) |
