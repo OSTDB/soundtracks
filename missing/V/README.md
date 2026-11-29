@@ -1570,7 +1570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velvetist: The City of Machine Guns | 133343 | [133343-velvetist-the-city-of-machine-guns.json](./133343-velvetist-the-city-of-machine-guns.json) |
 | Vem, Exu | 404026 | [404026-vem-exu.json](./404026-vem-exu.json) |
 | Vempire | 42803 | [42803-vempire.json](./42803-vempire.json) |
-| VEmpire - The Kings of Darkness | 54830 | [54830-vempire-the-kings-of-darkness.json](./54830-vempire-the-kings-of-darkness.json) |
 | Ven Adventure | 216495 | [216495-ven-adventure.json](./216495-ven-adventure.json) |
 | Ven Games | 145472 | [145472-ven-games.json](./145472-ven-games.json) |
 | Ven VR Adventure | 129938 | [129938-ven-vr-adventure.json](./129938-ven-vr-adventure.json) |
@@ -2107,6 +2106,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vi.Dange | 152802 | [152802-vi-dange.json](./152802-vi-dange.json) |
 | Via | 147154 | [147154-via.json](./147154-via.json) |
 | VIA | 377289 | [377289-via.json](./377289-via.json) |
+| Via Libera: Italian Train Driver | 431961 | [431961-via-libera-italian-train-driver.json](./431961-via-libera-italian-train-driver.json) |
 | Via Mortis | 200937 | [200937-via-mortis.json](./200937-via-mortis.json) |
 | Via Negativa | 186623 | [186623-via-negativa.json](./186623-via-negativa.json) |
 | Viaja Baraja | 241256 | [241256-viaja-baraja.json](./241256-viaja-baraja.json) |
@@ -4319,7 +4319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxel Tactics | 160016 | [160016-voxel-tactics.json](./160016-voxel-tactics.json) |
 | Voxel Tank VR | 74291 | [74291-voxel-tank-vr.json](./74291-voxel-tank-vr.json) |
 | Voxel Tanks | 102246 | [102246-voxel-tanks.json](./102246-voxel-tanks.json) |
-| Voxel Turf | 54798 | [54798-voxel-turf.json](./54798-voxel-turf.json) |
 | Voxel Tycoon | 83973 | [83973-voxel-tycoon.json](./83973-voxel-tycoon.json) |
 | Voxel Warfare Online | 124508 | [124508-voxel-warfare-online.json](./124508-voxel-warfare-online.json) |
 | Voxel Works Quest | 182836 | [182836-voxel-works-quest.json](./182836-voxel-works-quest.json) |
