@@ -7312,6 +7312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze Twister | 191820 | [191820-maze-twister.json](./191820-maze-twister.json) |
 | Maze Up! | 74243 | [74243-maze-up.json](./74243-maze-up.json) |
 | Maze Walker | 81977 | [81977-maze-walker.json](./81977-maze-walker.json) |
+| Maze Warden TD | 430778 | [430778-maze-warden-td.json](./430778-maze-warden-td.json) |
 | Maze Wars | 116316 | [116316-maze-wars.json](./116316-maze-wars.json) |
 | Maze with Cube | 146775 | [146775-maze-with-cube.json](./146775-maze-with-cube.json) |
 | Maze Workout: Lost Urban Exit Game - Trials 1 | 167930 | [167930-maze-workout-lost-urban-exit-game-trials-1.json](./167930-maze-workout-lost-urban-exit-game-trials-1.json) |
@@ -15413,6 +15414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mint Christmas | 273781 | [273781-mint-christmas.json](./273781-mint-christmas.json) |
 | Mint Dodgers | 320165 | [320165-mint-dodgers.json](./320165-mint-dodgers.json) |
 | Mint Fantome's Freak or Treat | 321270 | [321270-mint-fantomes-freak-or-treat.json](./321270-mint-fantomes-freak-or-treat.json) |
+| Mint Master | 430797 | [430797-mint-master.json](./430797-mint-master.json) |
 | Mint Muse Sound Flare | 168126 | [168126-mint-muse-sound-flare.json](./168126-mint-muse-sound-flare.json) |
 | Mint Works | 159818 | [159818-mint-works.json](./159818-mint-works.json) |
 | Mint's Hints | 318297 | [318297-mints-hints.json](./318297-mints-hints.json) |
@@ -22531,6 +22533,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Murmurs | 380643 | [380643-murmurs.json](./380643-murmurs.json) |
 | Murmurs of Fear: A Whisper of Loneliness | 372923 | [372923-murmurs-of-fear-a-whisper-of-loneliness.json](./372923-murmurs-of-fear-a-whisper-of-loneliness.json) |
 | Murnatan | 62718 | [62718-murnatan.json](./62718-murnatan.json) |
+| Muroboros | 430810 | [430810-muroboros.json](./430810-muroboros.json) |
 | Murphy da yo Zenin Shuugou | 246576 | [246576-murphy-da-yo-zenin-shuugou.json](./246576-murphy-da-yo-zenin-shuugou.json) |
 | Murphy's Minerals | 330157 | [330157-murphys-minerals.json](./330157-murphys-minerals.json) |
 | Murphy's Street | 137998 | [137998-murphys-street.json](./137998-murphys-street.json) |
