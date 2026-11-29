@@ -700,7 +700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Easyland 2 | 328065 | [328065-easyland-2.json](./328065-easyland-2.json) |
 | Easyland 3 | 379973 | [379973-easyland-3.json](./379973-easyland-3.json) |
 | EasyPianoGame | 130802 | [130802-easypianogame.json](./130802-easypianogame.json) |
-| Eat All the Things | 54724 | [54724-eat-all-the-things.json](./54724-eat-all-the-things.json) |
 | Eat and Evolve | 227957 | [227957-eat-and-evolve.json](./227957-eat-and-evolve.json) |
 | Eat Bananas | 213399 | [213399-eat-bananas.json](./213399-eat-bananas.json) |
 | Eat Beat: Dead Spike-san | 58950 | [58950-eat-beat-dead-spike-san.json](./58950-eat-beat-dead-spike-san.json) |
@@ -2660,7 +2659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elemental Battle Academy | 124405 | [124405-elemental-battle-academy.json](./124405-elemental-battle-academy.json) |
 | Elemental Battlefields | 188999 | [188999-elemental-battlefields.json](./188999-elemental-battlefields.json) |
 | Elemental Brawl | 342967 | [342967-elemental-brawl.json](./342967-elemental-brawl.json) |
-| Elemental Combat | 55223 | [55223-elemental-combat.json](./55223-elemental-combat.json) |
 | Elemental Cube | 308317 | [308317-elemental-cube.json](./308317-elemental-cube.json) |
 | Elemental Defender | 339733 | [339733-elemental-defender.json](./339733-elemental-defender.json) |
 | Elemental Defenders TD | 161496 | [161496-elemental-defenders-td.json](./161496-elemental-defenders-td.json) |
@@ -6533,7 +6531,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Omnochronom! | 108632 | [108632-escape-the-omnochronom.json](./108632-escape-the-omnochronom.json) |
 | Escape the Ordinary: Tales of Romina Manor | 158410 | [158410-escape-the-ordinary-tales-of-romina-manor.json](./158410-escape-the-ordinary-tales-of-romina-manor.json) |
 | Escape the Outbreak | 169022 | [169022-escape-the-outbreak.json](./169022-escape-the-outbreak.json) |
-| Escape the Pacific | 54510 | [54510-escape-the-pacific.json](./54510-escape-the-pacific.json) |
 | Escape the Panda Donuts | 214334 | [214334-escape-the-panda-donuts.json](./214334-escape-the-panda-donuts.json) |
 | Escape the Past | 32463 | [32463-escape-the-past.json](./32463-escape-the-past.json) |
 | Escape the past Collection | 177053 | [177053-escape-the-past-collection.json](./177053-escape-the-past-collection.json) |
@@ -7216,7 +7213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternity Warriors 3 | 344807 | [344807-eternity-warriors-3.json](./344807-eternity-warriors-3.json) |
 | ﻿Eternity Warriors 4 | 348747 | [348747-eternity-warriors-4.json](./348747-eternity-warriors-4.json) |
 | Eternity Warriors II | 38501 | [38501-eternity-warriors-ii.json](./38501-eternity-warriors-ii.json) |
-| Eternity Warriors VR | 54652 | [54652-eternity-warriors-vr.json](./54652-eternity-warriors-vr.json) |
 | Eternity: Farfalla the Holy sword | 105812 | [105812-eternity-farfalla-the-holy-sword.json](./105812-eternity-farfalla-the-holy-sword.json) |
 | Eternity's Echo: Patient Zero | 277453 | [277453-eternitys-echo-patient-zero.json](./277453-eternitys-echo-patient-zero.json) |
 | Eternium | 120172 | [120172-eternium.json](./120172-eternium.json) |
@@ -8348,7 +8344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil is Back | 244449 | [244449-evil-is-back.json](./244449-evil-is-back.json) |
 | Evil Islands: Curse of the Lost Soul | 13156 | [13156-evil-islands-curse-of-the-lost-soul.json](./13156-evil-islands-curse-of-the-lost-soul.json) |
 | Evil Journey: Plan A | 263639 | [263639-evil-journey-plan-a.json](./263639-evil-journey-plan-a.json) |
-| Evil Labs | 55426 | [55426-evil-labs.json](./55426-evil-labs.json) |
 | Evil Lands | 120564 | [120564-evil-lands.json](./120564-evil-lands.json) |
 | Evil Leafy Maze Game: Deluxe | 381491 | [381491-evil-leafy-maze-game-deluxe.json](./381491-evil-leafy-maze-game-deluxe.json) |
 | Evil Lurks Below | 340161 | [340161-evil-lurks-below.json](./340161-evil-lurks-below.json) |
@@ -8377,7 +8372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Officer | 259596 | [259596-evil-officer.json](./259596-evil-officer.json) |
 | Evil Orbs | 31297 | [31297-evil-orbs.json](./31297-evil-orbs.json) |
 | Evil Origin | 348814 | [348814-evil-origin.json](./348814-evil-origin.json) |
-| Evil Park | 54888 | [54888-evil-park.json](./54888-evil-park.json) |
 | Evil Plays Dice | 381370 | [381370-evil-plays-dice.json](./381370-evil-plays-dice.json) |
 | Evil Pongon Game | 376158 | [376158-evil-pongon-game.json](./376158-evil-pongon-game.json) |
 | Evil Possession | 28796 | [28796-evil-possession.json](./28796-evil-possession.json) |
