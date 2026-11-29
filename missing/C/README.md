@@ -9939,6 +9939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronokicker 202K | 181161 | [181161-chronokicker-202k.json](./181161-chronokicker-202k.json) |
 | Chronology: Deluxe Edition | 257371 | [257371-chronology-deluxe-edition.json](./257371-chronology-deluxe-edition.json) |
 | Chronomancy: Watchmaker's Curse | 184504 | [184504-chronomancy-watchmakers-curse.json](./184504-chronomancy-watchmakers-curse.json) |
+| ChronoMarket | 431827 | [431827-chronomarket.json](./431827-chronomarket.json) |
 | Chronomaster | 189291 | [189291-chronomaster.json](./189291-chronomaster.json) |
 | Chronometer | 92352 | [92352-chronometer.json](./92352-chronometer.json) |
 | Chronomina | 185620 | [185620-chronomina.json](./185620-chronomina.json) |
@@ -24173,7 +24174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyborg Earthworm | 131696 | [131696-cyborg-earthworm.json](./131696-cyborg-earthworm.json) |
 | Cyborg Force | 310147 | [310147-cyborg-force.json](./310147-cyborg-force.json) |
 | Cyborg Hunter | 45653 | [45653-cyborg-hunter.json](./45653-cyborg-hunter.json) |
-| Cyborg Invasion Shooter | 75018 | [75018-cyborg-invasion-shooter.json](./75018-cyborg-invasion-shooter.json) |
 | Cyborg Invasion Shooter 3: Savior of the World | 115501 | [115501-cyborg-invasion-shooter-3-savior-of-the-world.json](./115501-cyborg-invasion-shooter-3-savior-of-the-world.json) |
 | Cyborg Justice | 46236 | [46236-cyborg-justice.json](./46236-cyborg-justice.json) |
 | Cyborg Killer Moscow 2042 | 126131 | [126131-cyborg-killer-moscow-2042.json](./126131-cyborg-killer-moscow-2042.json) |
