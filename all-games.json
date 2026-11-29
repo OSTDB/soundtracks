@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T09:25:54.760Z",
-  "total_soundtracks": 3979,
+  "generated_at": "2026-11-29T13:45:55.580Z",
+  "total_soundtracks": 3980,
   "games": [
     {
       "igdb_id": 292844,
@@ -24527,6 +24527,20 @@
         {
           "album_name": "Loddlenaut (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3HP55FmPitKADIpg52TO4x",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 55401,
+      "game_name": "Logos",
+      "game_url": "https://ostdb.net/games/logos",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739188ae0d2348ff9150b1b238",
+      "albums": [
+        {
+          "album_name": "LOGOS (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1eAy0YVFnL9hMQCXtP2yFU",
           "apple_music_url": "",
           "album_link_url": ""
         }
