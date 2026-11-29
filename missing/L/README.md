@@ -2311,7 +2311,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lazy Climbers | 400464 | [400464-lazy-climbers.json](./400464-lazy-climbers.json) |
 | Lazy Devil's game life | 95257 | [95257-lazy-devils-game-life.json](./95257-lazy-devils-game-life.json) |
 | Lazy Dog | 336322 | [336322-lazy-dog.json](./336322-lazy-dog.json) |
-| Lazy Galaxy | 75016 | [75016-lazy-galaxy.json](./75016-lazy-galaxy.json) |
 | Lazy Galaxy 2 | 150858 | [150858-lazy-galaxy-2.json](./150858-lazy-galaxy-2.json) |
 | Lazy Galaxy Bundle | 335624 | [335624-lazy-galaxy-bundle.json](./335624-lazy-galaxy-bundle.json) |
 | Lazy gang | 157910 | [157910-lazy-gang.json](./157910-lazy-gang.json) |
@@ -9751,6 +9750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Shipwreck | 72367 | [72367-lost-shipwreck.json](./72367-lost-shipwreck.json) |
 | Lost Skies | 250163 | [250163-lost-skies.json](./250163-lost-skies.json) |
 | Lost Snowmen | 187983 | [187983-lost-snowmen.json](./187983-lost-snowmen.json) |
+| Lost Sock Simulator 3000 | 430641 | [430641-lost-sock-simulator-3000.json](./430641-lost-sock-simulator-3000.json) |
 | Lost Socks: Naughty Brothers | 32053 | [32053-lost-socks-naughty-brothers.json](./32053-lost-socks-naughty-brothers.json) |
 | Lost Soul | 184128 | [184128-lost-soul.json](./184128-lost-soul.json) |
 | Lost Soul | 250888 | [250888-lost-soul.json](./250888-lost-soul.json) |
@@ -9920,6 +9920,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lotus: The Self-Made Witch | 226674 | [226674-lotus-the-self-made-witch.json](./226674-lotus-the-self-made-witch.json) |
 | LotusMeditation | 403193 | [403193-lotusmeditation.json](./403193-lotusmeditation.json) |
 | Lotwick Hill | 422109 | [422109-lotwick-hill.json](./422109-lotwick-hill.json) |
+| Lotyas | 431772 | [431772-lotyas.json](./431772-lotyas.json) |
 | Lotzo and The Ray of Light | 391251 | [391251-lotzo-and-the-ray-of-light.json](./391251-lotzo-and-the-ray-of-light.json) |
 | Lou's Lagoon | 214706 | [214706-lous-lagoon.json](./214706-lous-lagoon.json) |
 | Lou's Revenge | 164850 | [164850-lous-revenge.json](./164850-lous-revenge.json) |
