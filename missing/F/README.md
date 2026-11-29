@@ -447,6 +447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faces of the Forest | 323596 | [323596-faces-of-the-forest.json](./323596-faces-of-the-forest.json) |
 | Faces of War | 10272 | [10272-faces-of-war.json](./10272-faces-of-war.json) |
 | Faces...tris III | 79320 | [79320-faces-tris-iii.json](./79320-faces-tris-iii.json) |
+| Facet | 430794 | [430794-facet.json](./430794-facet.json) |
 | Faceted Flight | 35655 | [35655-faceted-flight.json](./35655-faceted-flight.json) |
 | Facets | 183189 | [183189-facets.json](./183189-facets.json) |
 | Facettes | 155855 | [155855-facettes.json](./155855-facettes.json) |
@@ -3277,6 +3278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farty Bird | 148805 | [148805-farty-bird.json](./148805-farty-bird.json) |
 | Farty Rocket | 177182 | [177182-farty-rocket.json](./177182-farty-rocket.json) |
 | Farwake | 403666 | [403666-farwake.json](./403666-farwake.json) |
+| Farwend | 430808 | [430808-farwend.json](./430808-farwend.json) |
 | FarWest Colony | 269019 | [269019-farwest-colony.json](./269019-farwest-colony.json) |
 | Farwoods | 203248 | [203248-farwoods.json](./203248-farwoods.json) |
 | Farworld Pioneers | 151956 | [151956-farworld-pioneers.json](./151956-farworld-pioneers.json) |
@@ -4628,6 +4630,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fergus the Fly | 29641 | [29641-fergus-the-fly.json](./29641-fergus-the-fly.json) |
 | Feria 3000 | 391057 | [391057-feria-3000.json](./391057-feria-3000.json) |
 | Feria d'Arles | 126394 | [126394-feria-darles.json](./126394-feria-darles.json) |
+| Férias Imobiliárias | 431927 | [431927-ferias-imobiliarias.json](./431927-ferias-imobiliarias.json) |
 | Fermata on the Pithos | 208234 | [208234-fermata-on-the-pithos.json](./208234-fermata-on-the-pithos.json) |
 | Fermi.gg | 429447 | [429447-fermi-gg.json](./429447-fermi-gg.json) |
 | Fermion: Mirai kara no Houmonsha | 387532 | [387532-fermion-mirai-kara-no-houmonsha.json](./387532-fermion-mirai-kara-no-houmonsha.json) |
@@ -9210,6 +9213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flip It | 309636 | [309636-flip-it.json](./309636-flip-it.json) |
 | Flip It 2 | 254698 | [254698-flip-it-2.json](./254698-flip-it-2.json) |
 | Flip Joy | 258247 | [258247-flip-joy.json](./258247-flip-joy.json) |
+| Flip Machina | 430786 | [430786-flip-machina.json](./430786-flip-machina.json) |
 | Flip Man! | 119253 | [119253-flip-man.json](./119253-flip-man.json) |
 | Flip Maze | 137589 | [137589-flip-maze.json](./137589-flip-maze.json) |
 | Flip Me Not | 405008 | [405008-flip-me-not.json](./405008-flip-me-not.json) |
@@ -15306,6 +15310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Full Contact | 353613 | [353613-full-contact.json](./353613-full-contact.json) |
 | Full Contact Teams Racing | 241053 | [241053-full-contact-teams-racing.json](./241053-full-contact-teams-racing.json) |
 | Full Count Baseball | 93244 | [93244-full-count-baseball.json](./93244-full-count-baseball.json) |
+| Full Course Mayhem | 430815 | [430815-full-course-mayhem.json](./430815-full-course-mayhem.json) |
 | Full Court Heroes | 235625 | [235625-full-court-heroes.json](./235625-full-court-heroes.json) |
 | Full Deck Poker Solitaire | 88733 | [88733-full-deck-poker-solitaire.json](./88733-full-deck-poker-solitaire.json) |
 | Full Deck Pro Solitaire | 87487 | [87487-full-deck-pro-solitaire.json](./87487-full-deck-pro-solitaire.json) |
