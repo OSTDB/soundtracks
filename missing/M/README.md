@@ -1816,7 +1816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magical Spot | 40365 | [40365-magical-spot.json](./40365-magical-spot.json) |
 | Magical Spot II | 40364 | [40364-magical-spot-ii.json](./40364-magical-spot-ii.json) |
 | Magical Squadron | 263691 | [263691-magical-squadron.json](./263691-magical-squadron.json) |
-| Magical Squash | 74578 | [74578-magical-squash.json](./74578-magical-squash.json) |
 | Magical Star Pillars | 87976 | [87976-magical-star-pillars.json](./87976-magical-star-pillars.json) |
 | Magical Starsign | 15839 | [15839-magical-starsign.json](./15839-magical-starsign.json) |
 | Magical Stick Girl Miracle Kurun | 125427 | [125427-magical-stick-girl-miracle-kurun.json](./125427-magical-stick-girl-miracle-kurun.json) |
@@ -2291,7 +2290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Kyoushitsu | 130623 | [130623-mahjong-kyoushitsu.json](./130623-mahjong-kyoushitsu.json) |
 | Mahjong Lemon Angel | 42004 | [42004-mahjong-lemon-angel.json](./42004-mahjong-lemon-angel.json) |
 | Mahjong Lonely Island: Majong Star Tower Deluxe | 232387 | [232387-mahjong-lonely-island-majong-star-tower-deluxe.json](./232387-mahjong-lonely-island-majong-star-tower-deluxe.json) |
-| Mahjong Magic Islands | 74386 | [74386-mahjong-magic-islands.json](./74386-mahjong-magic-islands.json) |
 | Mahjong Magic Journey 2 | 109345 | [109345-mahjong-magic-journey-2.json](./109345-mahjong-magic-journey-2.json) |
 | Mahjong Magic Journey 3 | 109343 | [109343-mahjong-magic-journey-3.json](./109343-mahjong-magic-journey-3.json) |
 | Mahjong Mandy: Solitaire Trail | 418007 | [418007-mahjong-mandy-solitaire-trail.json](./418007-mahjong-mandy-solitaire-trail.json) |
@@ -4041,7 +4039,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marble Racing | 137570 | [137570-marble-racing.json](./137570-marble-racing.json) |
 | Marble Racing Manager | 388747 | [388747-marble-racing-manager.json](./388747-marble-racing-manager.json) |
 | Marble Run | 185194 | [185194-marble-run.json](./185194-marble-run.json) |
-| Marble Run | 74451 | [74451-marble-run.json](./74451-marble-run.json) |
 | Marble Run 2D | 87990 | [87990-marble-run-2d.json](./87990-marble-run-2d.json) |
 | Marble Run Maker | 346878 | [346878-marble-run-maker.json](./346878-marble-run-maker.json) |
 | Marble Saga: Kororinpa | 4962 | [4962-marble-saga-kororinpa.json](./4962-marble-saga-kororinpa.json) |
@@ -7677,7 +7674,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mecarobot Golf | 42498 | [42498-mecarobot-golf.json](./42498-mecarobot-golf.json) |
 | Meccha Horror | 429947 | [429947-meccha-horror.json](./429947-meccha-horror.json) |
 | Meccha Zombies | 116581 | [116581-meccha-zombies.json](./116581-meccha-zombies.json) |
-| Meccha! Taiko no Tatsujin DS: 7-tsu no Shima no Daibouken | 72548 | [72548-meccha-taiko-no-tatsujin-ds-7-tsu-no-shima-no-daibouken.json](./72548-meccha-taiko-no-tatsujin-ds-7-tsu-no-shima-no-daibouken.json) |
 | Mech | 110274 | [110274-mech.json](./110274-mech.json) |
 | Mech 4X | 395899 | [395899-mech-4x.json](./395899-mech-4x.json) |
 | Mech Academy | 267302 | [267302-mech-academy.json](./267302-mech-academy.json) |
@@ -9723,7 +9719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Megaton Musashi: Cross | 58097 | [58097-megaton-musashi-cross.json](./58097-megaton-musashi-cross.json) |
 | Megaton Punch | 134458 | [134458-megaton-punch.json](./134458-megaton-punch.json) |
 | Megaton Rainfall | 54580 | [54580-megaton-rainfall.json](./54580-megaton-rainfall.json) |
-| Megaton: Total Destruction | 69413 | [69413-megaton-total-destruction.json](./69413-megaton-total-destruction.json) |
 | Megatouch Mobile Arcade | 286675 | [286675-megatouch-mobile-arcade.json](./286675-megatouch-mobile-arcade.json) |
 | Megatramp: A Success Story | 312613 | [312613-megatramp-a-success-story.json](./312613-megatramp-a-success-story.json) |
 | MegaTraveller 1: The Zhodani Conspiracy | 12678 | [12678-megatraveller-1-the-zhodani-conspiracy.json](./12678-megatraveller-1-the-zhodani-conspiracy.json) |
@@ -13100,7 +13095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Midnight Train: Going Anywhere | 176489 | [176489-midnight-train-going-anywhere.json](./176489-midnight-train-going-anywhere.json) |
 | Midnight Train: New Moon | 401047 | [401047-midnight-train-new-moon.json](./401047-midnight-train-new-moon.json) |
 | Midnight Transmission | 331334 | [331334-midnight-transmission.json](./331334-midnight-transmission.json) |
-| Midnight Ultra | 74592 | [74592-midnight-ultra.json](./74592-midnight-ultra.json) |
 | Midnight Wanderers: Quest for the Chariot | 361330 | [361330-midnight-wanderers-quest-for-the-chariot.json](./361330-midnight-wanderers-quest-for-the-chariot.json) |
 | Midnight Watch | 310097 | [310097-midnight-watch.json](./310097-midnight-watch.json) |
 | Midnight Watcher: Village | 403685 | [403685-midnight-watcher-village.json](./403685-midnight-watcher-village.json) |
@@ -14129,7 +14123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mindscorn | 374753 | [374753-mindscorn.json](./374753-mindscorn.json) |
 | Mindseeker | 48427 | [48427-mindseeker.json](./48427-mindseeker.json) |
 | Mindset | 253171 | [253171-mindset.json](./253171-mindset.json) |
-| Mindset | 68616 | [68616-mindset.json](./68616-mindset.json) |
 | MindsEye | 320873 | [320873-mindseye.json](./320873-mindseye.json) |
 | Mindseye Blacklisted | 400290 | [400290-mindseye-blacklisted.json](./400290-mindseye-blacklisted.json) |
 | Mindshadow | 12185 | [12185-mindshadow.json](./12185-mindshadow.json) |
@@ -15161,7 +15154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minimalist Tower Defense: The Last Tower | 303883 | [303883-minimalist-tower-defense-the-last-tower.json](./303883-minimalist-tower-defense-the-last-tower.json) |
 | Minimalistic Golf | 181710 | [181710-minimalistic-golf.json](./181710-minimalistic-golf.json) |
 | Minimally Invasive | 244270 | [244270-minimally-invasive.json](./244270-minimally-invasive.json) |
-| Minimancer | 74927 | [74927-minimancer.json](./74927-minimancer.json) |
 | MiniMania | 210088 | [210088-minimania.json](./210088-minimania.json) |
 | MiniMap Kingdom | 166743 | [166743-minimap-kingdom.json](./166743-minimap-kingdom.json) |
 | Minimapperz | 337302 | [337302-minimapperz.json](./337302-minimapperz.json) |
@@ -21537,7 +21529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mr. Driller: Drill Till You Drop | 25176 | [25176-mr-driller-drill-till-you-drop.json](./25176-mr-driller-drill-till-you-drop.json) |
 | Mr. Driller: DrillLand | 135546 | [135546-mr-driller-drillland.json](./135546-mr-driller-drillland.json) |
 | Mr. Drumstix' Music Studio | 69232 | [69232-mr-drumstix-music-studio.json](./69232-mr-drumstix-music-studio.json) |
-| Mr. Dubstep | 68322 | [68322-mr-dubstep.json](./68322-mr-dubstep.json) |
 | Mr. E | 240578 | [240578-mr-e.json](./240578-mr-e.json) |
 | Mr. E's Magic Maze | 428102 | [428102-mr-es-magic-maze.json](./428102-mr-es-magic-maze.json) |
 | Mr. Elevator | 337088 | [337088-mr-elevator.json](./337088-mr-elevator.json) |
@@ -23418,7 +23409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Colony 2 | 200723 | [200723-my-colony-2.json](./200723-my-colony-2.json) |
 | My Coloring Book | 147836 | [147836-my-coloring-book.json](./147836-my-coloring-book.json) |
 | My Coloring Book 2 | 196184 | [196184-my-coloring-book-2.json](./196184-my-coloring-book-2.json) |
-| My Coloring Book: Animals | 68658 | [68658-my-coloring-book-animals.json](./68658-my-coloring-book-animals.json) |
 | My Coloring Book: Food and Beverage | 76785 | [76785-my-coloring-book-food-and-beverage.json](./76785-my-coloring-book-food-and-beverage.json) |
 | My Coloring Books: 2 in 1 Bundle | 400069 | [400069-my-coloring-books-2-in-1-bundle.json](./400069-my-coloring-books-2-in-1-bundle.json) |
 | My Company and I Fell Into an RPG | 132217 | [132217-my-company-and-i-fell-into-an-rpg.json](./132217-my-company-and-i-fell-into-an-rpg.json) |
