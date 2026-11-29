@@ -20534,7 +20534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aussie Rules Evolution 2 | 354182 | [354182-aussie-rules-evolution-2.json](./354182-aussie-rules-evolution-2.json) |
 | Aussie Rules Footy | 9107 | [9107-aussie-rules-footy.json](./9107-aussie-rules-footy.json) |
 | Aussie Sports VR | 31920 | [31920-aussie-sports-vr.json](./31920-aussie-sports-vr.json) |
-| Austen Translation | 68768 | [68768-austen-translation.json](./68768-austen-translation.json) |
 | Austerity X | 407587 | [407587-austerity-x.json](./407587-austerity-x.json) |
 | Austerlitz | 11925 | [11925-austerlitz.json](./11925-austerlitz.json) |
 | Austerlitz: Napoleon's Greatest Victory | 71954 | [71954-austerlitz-napoleons-greatest-victory.json](./71954-austerlitz-napoleons-greatest-victory.json) |
