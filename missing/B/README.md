@@ -270,7 +270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baby Game Plan 0-3 | 379611 | [379611-baby-game-plan-0-3.json](./379611-baby-game-plan-0-3.json) |
 | Baby Ghost: Jump Away With Jewel | 175361 | [175361-baby-ghost-jump-away-with-jewel.json](./175361-baby-ghost-jump-away-with-jewel.json) |
 | Baby Goat Billy | 159826 | [159826-baby-goat-billy.json](./159826-baby-goat-billy.json) |
-| Baby Hands | 68834 | [68834-baby-hands.json](./68834-baby-hands.json) |
 | Baby Hazel Baby Care Games | 89737 | [89737-baby-hazel-baby-care-games.json](./89737-baby-hazel-baby-care-games.json) |
 | Baby Hazel Easter Fun | 89710 | [89710-baby-hazel-easter-fun.json](./89710-baby-hazel-easter-fun.json) |
 | Baby Hazel Hand Fracture | 106767 | [106767-baby-hazel-hand-fracture.json](./106767-baby-hazel-hand-fracture.json) |
@@ -1866,7 +1865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ballistic Craft | 128300 | [128300-ballistic-craft.json](./128300-ballistic-craft.json) |
 | Ballistic M.A.D.ness | 156887 | [156887-ballistic-m-a-d-ness.json](./156887-ballistic-m-a-d-ness.json) |
 | Ballistic Machines | 152680 | [152680-ballistic-machines.json](./152680-ballistic-machines.json) |
-| Ballistic Mini Golf | 74117 | [74117-ballistic-mini-golf.json](./74117-ballistic-mini-golf.json) |
 | Ballistic Overkill | 17320 | [17320-ballistic-overkill.json](./17320-ballistic-overkill.json) |
 | Ballistic Protection | 30995 | [30995-ballistic-protection.json](./30995-ballistic-protection.json) |
 | Ballistic Showdown | 259933 | [259933-ballistic-showdown.json](./259933-ballistic-showdown.json) |
@@ -3307,7 +3305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bartender Simulator | 217058 | [217058-bartender-simulator.json](./217058-bartender-simulator.json) |
 | Bartender Simulator & Fast Food Van Simulator 2026 | 413374 | [413374-bartender-simulator-and-fast-food-van-simulator-2026.json](./413374-bartender-simulator-and-fast-food-van-simulator-2026.json) |
 | Bartender Simulator 2026 | 388070 | [388070-bartender-simulator-2026.json](./388070-bartender-simulator-2026.json) |
-| Bartender VR Simulator | 74216 | [74216-bartender-vr-simulator.json](./74216-bartender-vr-simulator.json) |
 | Bartender: The Right Mix | 192098 | [192098-bartender-the-right-mix.json](./192098-bartender-the-right-mix.json) |
 | Bartenders | 244205 | [244205-bartenders.json](./244205-bartenders.json) |
 | Barter & Blades | 281953 | [281953-barter-and-blades.json](./281953-barter-and-blades.json) |
@@ -5381,7 +5378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BC Project | 110046 | [110046-bc-project.json](./110046-bc-project.json) |
 | BC Racers | 5362 | [5362-bc-racers.json](./5362-bc-racers.json) |
 | BCBasic | 313457 | [313457-bcbasic.json](./313457-bcbasic.json) |
-| BCFX: The Doug Williams Edition | 70603 | [70603-bcfx-the-doug-williams-edition.json](./70603-bcfx-the-doug-williams-edition.json) |
 | BCI VR Horror Attraction: The Mad Trail | 202097 | [202097-bci-vr-horror-attraction-the-mad-trail.json](./202097-bci-vr-horror-attraction-the-mad-trail.json) |
 | Bckspce | 411576 | [411576-bckspce.json](./411576-bckspce.json) |
 | BCT Commander | 61834 | [61834-bct-commander.json](./61834-bct-commander.json) |
@@ -8956,7 +8952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bike Rivals | 256188 | [256188-bike-rivals.json](./256188-bike-rivals.json) |
 | Bike Runner | 370592 | [370592-bike-runner.json](./370592-bike-runner.json) |
 | Bike Rush | 227508 | [227508-bike-rush.json](./227508-bike-rush.json) |
-| Bike Rush | 73170 | [73170-bike-rush.json](./73170-bike-rush.json) |
 | Bike Stunt 3D Freestyle | 303374 | [303374-bike-stunt-3d-freestyle.json](./303374-bike-stunt-3d-freestyle.json) |
 | Bike Stunt Master | 105960 | [105960-bike-stunt-master.json](./105960-bike-stunt-master.json) |
 | Bike Stunts Simulator | 391368 | [391368-bike-stunts-simulator.json](./391368-bike-stunts-simulator.json) |
@@ -9364,7 +9359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bio Prototype 2 | 303372 | [303372-bio-prototype-2.json](./303372-bio-prototype-2.json) |
 | Bio Senshi Dan: Increaser to no Tatakai | 48647 | [48647-bio-senshi-dan-increaser-to-no-tatakai.json](./48647-bio-senshi-dan-increaser-to-no-tatakai.json) |
 | Bio Sin | 394989 | [394989-bio-sin.json](./394989-bio-sin.json) |
-| Bio Soup | 72354 | [72354-bio-soup.json](./72354-bio-soup.json) |
 | Bio Spheres | 13402 | [13402-bio-spheres.json](./13402-bio-spheres.json) |
 | Bio Worm | 134359 | [134359-bio-worm.json](./134359-bio-worm.json) |
 | Bio-Breaker | 378070 | [378070-bio-breaker.json](./378070-bio-breaker.json) |
@@ -11199,7 +11193,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blast Judgment | 324328 | [324328-blast-judgment.json](./324328-blast-judgment.json) |
 | Blast Killer | 338280 | [338280-blast-killer.json](./338280-blast-killer.json) |
 | Blast Lacrosse | 44876 | [44876-blast-lacrosse.json](./44876-blast-lacrosse.json) |
-| Blast Lander | 74125 | [74125-blast-lander.json](./74125-blast-lander.json) |
 | Blast Linkers | 399616 | [399616-blast-linkers.json](./399616-blast-linkers.json) |
 | Blast Miner! | 206300 | [206300-blast-miner.json](./206300-blast-miner.json) |
 | Blast Monkeys | 300527 | [300527-blast-monkeys.json](./300527-blast-monkeys.json) |
@@ -11262,7 +11255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blaster Boy | 348547 | [348547-blaster-boy.json](./348547-blaster-boy.json) |
 | Blaster Bunny + | 135014 | [135014-blaster-bunny.json](./135014-blaster-bunny.json) |
 | Blaster Bunny Chronicles | 363661 | [363661-blaster-bunny-chronicles.json](./363661-blaster-bunny-chronicles.json) |
-| Blaster Cop | 68759 | [68759-blaster-cop.json](./68759-blaster-cop.json) |
 | Blaster Force | 409270 | [409270-blaster-force.json](./409270-blaster-force.json) |
 | Blaster Lilo | 113868 | [113868-blaster-lilo.json](./113868-blaster-lilo.json) |
 | Blaster Master | 2367 | [2367-blaster-master.json](./2367-blaster-master.json) |
@@ -12534,7 +12526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood 2: The Blood Group | 51704 | [51704-blood-2-the-blood-group.json](./51704-blood-2-the-blood-group.json) |
 | Blood Accord | 338336 | [338336-blood-accord.json](./338336-blood-accord.json) |
 | Blood Alloy: Reborn | 17454 | [17454-blood-alloy-reborn.json](./17454-blood-alloy-reborn.json) |
-| Blood Ancestors | 68712 | [68712-blood-ancestors.json](./68712-blood-ancestors.json) |
 | Blood Ancestors: Open Alpha | 100573 | [100573-blood-ancestors-open-alpha.json](./100573-blood-ancestors-open-alpha.json) |
 | Blood and Bones: A Skeleton Scorned | 262312 | [262312-blood-and-bones-a-skeleton-scorned.json](./262312-blood-and-bones-a-skeleton-scorned.json) |
 | Blood and Brass | 395386 | [395386-blood-and-brass.json](./395386-blood-and-brass.json) |
@@ -16600,7 +16591,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boy Beats World | 127337 | [127337-boy-beats-world.json](./127337-boy-beats-world.json) |
 | Boy Goes to Space | 128584 | [128584-boy-goes-to-space.json](./128584-boy-goes-to-space.json) |
 | Boy Hero Ken: Haunted House Investigation | 345715 | [345715-boy-hero-ken-haunted-house-investigation.json](./345715-boy-hero-ken-haunted-house-investigation.json) |
-| Boy Next Door | 74120 | [74120-boy-next-door.json](./74120-boy-next-door.json) |
 | Boy Racer | 13431 | [13431-boy-racer.json](./13431-boy-racer.json) |
 | Boy vs. Genius | 119014 | [119014-boy-vs-genius.json](./119014-boy-vs-genius.json) |
 | Boy with Cat | 207172 | [207172-boy-with-cat.json](./207172-boy-with-cat.json) |
@@ -16981,7 +16971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BraSonic | 210756 | [210756-brasonic.json](./210756-brasonic.json) |
 | BraSonic 2 | 326825 | [326825-brasonic-2.json](./326825-brasonic-2.json) |
 | Brass | 302431 | [302431-brass.json](./302431-brass.json) |
-| Brass | 68443 | [68443-brass.json](./68443-brass.json) |
 | Brass & Bramble | 371467 | [371467-brass-and-bramble.json](./371467-brass-and-bramble.json) |
 | Brass Bellow | 131958 | [131958-brass-bellow.json](./131958-brass-bellow.json) |
 | Brass Lament | 343277 | [343277-brass-lament.json](./343277-brass-lament.json) |
