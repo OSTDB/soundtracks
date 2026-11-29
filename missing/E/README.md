@@ -734,7 +734,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eat Your Vegetables! | 265754 | [265754-eat-your-vegetables.json](./265754-eat-your-vegetables.json) |
 | Eat Your Words | 104798 | [104798-eat-your-words.json](./104798-eat-your-words.json) |
 | Eat Your Words: Word Puzzles | 232125 | [232125-eat-your-words-word-puzzles.json](./232125-eat-your-words-word-puzzles.json) |
-| Eat, Sleep, Bet, Repeat | 68167 | [68167-eat-sleep-bet-repeat.json](./68167-eat-sleep-bet-repeat.json) |
 | Eat, Sleep, Repeat | 179008 | [179008-eat-sleep-repeat.json](./179008-eat-sleep-repeat.json) |
 | Eat: The Revolution | 76637 | [76637-eat-the-revolution.json](./76637-eat-the-revolution.json) |
 | Eat! Fat! Fight! | 51115 | [51115-eat-fat-fight.json](./51115-eat-fat-fight.json) |
@@ -894,7 +893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echo Generation 2 | 378228 | [378228-echo-generation-2.json](./378228-echo-generation-2.json) |
 | Echo Generation: Midnight Edition | 304747 | [304747-echo-generation-midnight-edition.json](./304747-echo-generation-midnight-edition.json) |
 | Echo Glass | 58215 | [58215-echo-glass.json](./58215-echo-glass.json) |
-| Echo Grotto | 59232 | [59232-echo-grotto.json](./59232-echo-grotto.json) |
 | Echo Harvest | 415160 | [415160-echo-harvest.json](./415160-echo-harvest.json) |
 | Echo in Capistrano | 303510 | [303510-echo-in-capistrano.json](./303510-echo-in-capistrano.json) |
 | Echo Isle | 388459 | [388459-echo-isle.json](./388459-echo-isle.json) |
@@ -6651,7 +6649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape!!! | 213526 | [213526-escape.json](./213526-escape.json) |
 | Escape30DayCircle | 360650 | [360650-escape30daycircle.json](./360650-escape30daycircle.json) |
 | Escaped Chasm | 116988 | [116988-escaped-chasm.json](./116988-escaped-chasm.json) |
-| Escapee GO! | 67059 | [67059-escapee-go.json](./67059-escapee-go.json) |
 | EscapeeZ | 117783 | [117783-escapeez.json](./117783-escapeez.json) |
 | Escapeland | 264714 | [264714-escapeland.json](./264714-escapeland.json) |
 | EscapeMono | 273502 | [273502-escapemono.json](./273502-escapemono.json) |
@@ -7080,7 +7077,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Liiivie EP2: Hiding in the dark | 196068 | [196068-eternal-liiivie-ep2-hiding-in-the-dark.json](./196068-eternal-liiivie-ep2-hiding-in-the-dark.json) |
 | Eternal Liiivie: EP1 Liiivie - Isolated From the World | 284348 | [284348-eternal-liiivie-ep1-liiivie-isolated-from-the-world.json](./284348-eternal-liiivie-ep1-liiivie-isolated-from-the-world.json) |
 | Eternal Link | 345085 | [345085-eternal-link.json](./345085-eternal-link.json) |
-| Eternal Lore | 56600 | [56600-eternal-lore.json](./56600-eternal-lore.json) |
 | Eternal Love | 164283 | [164283-eternal-love.json](./164283-eternal-love.json) |
 | Eternal Lux | 185351 | [185351-eternal-lux.json](./185351-eternal-lux.json) |
 | Eternal Magic | 122918 | [122918-eternal-magic.json](./122918-eternal-magic.json) |
@@ -8693,7 +8689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Excavator Simulator VR | 151339 | [151339-excavator-simulator-vr.json](./151339-excavator-simulator-vr.json) |
 | Excavatorrr | 242574 | [242574-excavatorrr.json](./242574-excavatorrr.json) |
 | Excave II: Wizard of the Underworld | 60429 | [60429-excave-ii-wizard-of-the-underworld.json](./60429-excave-ii-wizard-of-the-underworld.json) |
-| Excave III: Tower of Destiny | 58726 | [58726-excave-iii-tower-of-destiny.json](./58726-excave-iii-tower-of-destiny.json) |
 | Exceed | 56117 | [56117-exceed.json](./56117-exceed.json) |
 | eXceed 2nd: Vampire | 229550 | [229550-exceed-2nd-vampire.json](./229550-exceed-2nd-vampire.json) |
 | eXceed 2nd: Vampire REX | 9291 | [9291-exceed-2nd-vampire-rex.json](./9291-exceed-2nd-vampire-rex.json) |
