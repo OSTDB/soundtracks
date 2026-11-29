@@ -2882,7 +2882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Targetshooter | 393215 | [393215-targetshooter.json](./393215-targetshooter.json) |
 | Targhan | 10849 | [10849-targhan.json](./10849-targhan.json) |
 | Taria & Como | 340849 | [340849-taria-and-como.json](./340849-taria-and-como.json) |
-| Tarim | 55314 | [55314-tarim.json](./55314-tarim.json) |
 | Tarinaimono | 108142 | [108142-tarinaimono.json](./108142-tarinaimono.json) |
 | Tarisland | 254235 | [254235-tarisland.json](./254235-tarisland.json) |
 | Tarisland: Season 1 - Blight Dragon Elegy | 314403 | [314403-tarisland-season-1-blight-dragon-elegy.json](./314403-tarisland-season-1-blight-dragon-elegy.json) |
@@ -10533,7 +10532,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Exodus | 188839 | [188839-the-exodus.json](./188839-the-exodus.json) |
 | The Exomachinist | 153930 | [153930-the-exomachinist.json](./153930-the-exomachinist.json) |
 | The Exorcist | 117425 | [117425-the-exorcist.json](./117425-the-exorcist.json) |
-| The Exorcist | 54469 | [54469-the-exorcist.json](./54469-the-exorcist.json) |
 | The Exorcist: Gravebound Horror | 335555 | [335555-the-exorcist-gravebound-horror.json](./335555-the-exorcist-gravebound-horror.json) |
 | The Exorcist: Legion VR | 72420 | [72420-the-exorcist-legion-vr.json](./72420-the-exorcist-legion-vr.json) |
 | The Exorcist: Legion VR - Chapter 2: Idle Hands | 168817 | [168817-the-exorcist-legion-vr-chapter-2-idle-hands.json](./168817-the-exorcist-legion-vr-chapter-2-idle-hands.json) |
@@ -15984,7 +15982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Metronomicon: Slay the Dance Floor - J-Punch Pack | 154690 | [154690-the-metronomicon-slay-the-dance-floor-j-punch-pack.json](./154690-the-metronomicon-slay-the-dance-floor-j-punch-pack.json) |
 | The Metronomicon: Slay the Dance Floor - The End Records Challenge Pack | 225580 | [225580-the-metronomicon-slay-the-dance-floor-the-end-records-challenge-pack.json](./225580-the-metronomicon-slay-the-dance-floor-the-end-records-challenge-pack.json) |
 | The Metronomicon: Slay The Dance Floor - The End Records Challenge Pack | 225234 | [225234-the-metronomicon-slay-the-dance-floor-the-end-records-challenge-pack.json](./225234-the-metronomicon-slay-the-dance-floor-the-end-records-challenge-pack.json) |
-| The Mexican Dream | 55622 | [55622-the-mexican-dream.json](./55622-the-mexican-dream.json) |
 | The Miami Horror | 176347 | [176347-the-miami-horror.json](./176347-the-miami-horror.json) |
 | The Mice Guys | 179939 | [179939-the-mice-guys.json](./179939-the-mice-guys.json) |
 | The Mice Men | 70698 | [70698-the-mice-men.json](./70698-the-mice-men.json) |
@@ -19673,7 +19670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Solar System | 65405 | [65405-the-solar-system.json](./65405-the-solar-system.json) |
 | The Soldat with Twin Arms | 151753 | [151753-the-soldat-with-twin-arms.json](./151753-the-soldat-with-twin-arms.json) |
 | The Soldier and the Golden Princess | 331116 | [331116-the-soldier-and-the-golden-princess.json](./331116-the-soldier-and-the-golden-princess.json) |
-| The soldier in the mine | 54458 | [54458-the-soldier-in-the-mine.json](./54458-the-soldier-in-the-mine.json) |
 | The Soldiers Factory | 164336 | [164336-the-soldiers-factory.json](./164336-the-soldiers-factory.json) |
 | The Sole Survivor | 149929 | [149929-the-sole-survivor.json](./149929-the-sole-survivor.json) |
 | The Solitaire Conspiracy | 139032 | [139032-the-solitaire-conspiracy.json](./139032-the-solitaire-conspiracy.json) |
@@ -35635,7 +35631,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trialspire | 397782 | [397782-trialspire.json](./397782-trialspire.json) |
 | Trialtime Reborn | 192793 | [192793-trialtime-reborn.json](./192793-trialtime-reborn.json) |
 | Triametric | 112641 | [112641-triametric.json](./112641-triametric.json) |
-| Trianga's Project: Battle Splash 2.0 | 55705 | [55705-triangas-project-battle-splash-2-0.json](./55705-triangas-project-battle-splash-2-0.json) |
 | Trianga's Project: Battle Splash 2.0 - Earth's Legacy M.A.I.A | 289466 | [289466-triangas-project-battle-splash-2-0-earths-legacy-m-a-i-a.json](./289466-triangas-project-battle-splash-2-0-earths-legacy-m-a-i-a.json) |
 | Trianga's Project: Battle Splash 2.0 - Pentaga Maid Outfit #1 | 298482 | [298482-triangas-project-battle-splash-2-0-pentaga-maid-outfit-1.json](./298482-triangas-project-battle-splash-2-0-pentaga-maid-outfit-1.json) |
 | Trianga's Project: Battle Splash 2.0 - Quadra Maid Outfit #1 | 298483 | [298483-triangas-project-battle-splash-2-0-quadra-maid-outfit-1.json](./298483-triangas-project-battle-splash-2-0-quadra-maid-outfit-1.json) |
@@ -36231,7 +36226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Vault Football Trivia | 93690 | [93690-trivia-vault-football-trivia.json](./93690-trivia-vault-football-trivia.json) |
 | Trivia Vault Olympics Trivia | 88201 | [88201-trivia-vault-olympics-trivia.json](./88201-trivia-vault-olympics-trivia.json) |
 | Trivia Vault: 1980's Trivia | 54342 | [54342-trivia-vault-1980s-trivia.json](./54342-trivia-vault-1980s-trivia.json) |
-| Trivia Vault: 1980's Trivia 2 | 54879 | [54879-trivia-vault-1980s-trivia-2.json](./54879-trivia-vault-1980s-trivia-2.json) |
 | Trivia Vault: Art Trivia | 97241 | [97241-trivia-vault-art-trivia.json](./97241-trivia-vault-art-trivia.json) |
 | Trivia Vault: Auto Racing Trivia | 90285 | [90285-trivia-vault-auto-racing-trivia.json](./90285-trivia-vault-auto-racing-trivia.json) |
 | Trivia Vault: Boxing Trivia | 90180 | [90180-trivia-vault-boxing-trivia.json](./90180-trivia-vault-boxing-trivia.json) |
@@ -36250,7 +36244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Vault: Mixed Trivia 2 | 86310 | [86310-trivia-vault-mixed-trivia-2.json](./86310-trivia-vault-mixed-trivia-2.json) |
 | Trivia Vault: Movie Trivia | 99663 | [99663-trivia-vault-movie-trivia.json](./99663-trivia-vault-movie-trivia.json) |
 | Trivia Vault: Music Trivia | 104219 | [104219-trivia-vault-music-trivia.json](./104219-trivia-vault-music-trivia.json) |
-| Trivia Vault: Science & History Trivia 2 | 55550 | [55550-trivia-vault-science-and-history-trivia-2.json](./55550-trivia-vault-science-and-history-trivia-2.json) |
 | Trivia Vault: Tennis Trivia | 96955 | [96955-trivia-vault-tennis-trivia.json](./96955-trivia-vault-tennis-trivia.json) |
 | Trivia Vault: Toy Trivia | 101614 | [101614-trivia-vault-toy-trivia.json](./101614-trivia-vault-toy-trivia.json) |
 | Trivia Vault: TV Trivia | 100150 | [100150-trivia-vault-tv-trivia.json](./100150-trivia-vault-tv-trivia.json) |
@@ -37391,7 +37384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TTT Classic | 374211 | [374211-ttt-classic.json](./374211-ttt-classic.json) |
 | TTT: The Torrential Turnabout | 306621 | [306621-ttt-the-torrential-turnabout.json](./306621-ttt-the-torrential-turnabout.json) |
 | TTV!Zone Collection 1 | 315171 | [315171-ttv-zone-collection-1.json](./315171-ttv-zone-collection-1.json) |
-| TTV2 | 55301 | [55301-ttv2.json](./55301-ttv2.json) |
 | TTV4 | 206865 | [206865-ttv4.json](./206865-ttv4.json) |
 | Tu cara me suena: El videojuego | 332817 | [332817-tu-cara-me-suena-el-videojuego.json](./332817-tu-cara-me-suena-el-videojuego.json) |
 | Tu Dealer the Game | 105823 | [105823-tu-dealer-the-game.json](./105823-tu-dealer-the-game.json) |
