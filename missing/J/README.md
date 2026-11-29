@@ -1040,7 +1040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JBMod | 222836 | [222836-jbmod.json](./222836-jbmod.json) |
 | JBomb | 340769 | [340769-jbomb.json](./340769-jbomb.json) |
 | JCB Digger | 13730 | [13730-jcb-digger.json](./13730-jcb-digger.json) |
-| JCB Pioneer: Mars | 55194 | [55194-jcb-pioneer-mars.json](./55194-jcb-pioneer-mars.json) |
 | JD Ware Advance | 417567 | [417567-jd-ware-advance.json](./417567-jd-ware-advance.json) |
 | JDG & le RPG | 354052 | [354052-jdg-and-le-rpg.json](./354052-jdg-and-le-rpg.json) |
 | JDM Drag Racing | 219457 | [219457-jdm-drag-racing.json](./219457-jdm-drag-racing.json) |
@@ -3296,7 +3295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joy Mech Fight | 48123 | [48123-joy-mech-fight.json](./48123-joy-mech-fight.json) |
 | Joy of Ping Pong | 230844 | [230844-joy-of-ping-pong.json](./230844-joy-of-ping-pong.json) |
 | Joy of Programming: Software Engineering Simulator | 228805 | [228805-joy-of-programming-software-engineering-simulator.json](./228805-joy-of-programming-software-engineering-simulator.json) |
-| Joy Pony | 54456 | [54456-joy-pony.json](./54456-joy-pony.json) |
 | Joy Ride Turbo | 15859 | [15859-joy-ride-turbo.json](./15859-joy-ride-turbo.json) |
 | Joy Striker | 360705 | [360705-joy-striker.json](./360705-joy-striker.json) |
 | Joy the Pug | 144187 | [144187-joy-the-pug.json](./144187-joy-the-pug.json) |
