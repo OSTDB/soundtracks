@@ -67,20 +67,20 @@ The most popular games still missing a soundtrack. Click **Add it**, fill in the
 
 | **[A](./A/README.md)** | **[B](./B/README.md)** | **[C](./C/README.md)** | **[D](./D/README.md)** | **[E](./E/README.md)** | **[F](./F/README.md)** | **[G](./G/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 21815 games | 21421 games | 24374 games | 22663 games | 9895 games | 16492 games | 13365 games |
+| 21806 games | 21414 games | 24364 games | 22654 games | 9889 games | 16491 games | 13359 games |
 
 | **[H](./H/README.md)** | **[I](./I/README.md)** | **[J](./J/README.md)** | **[K](./K/README.md)** | **[L](./L/README.md)** | **[M](./M/README.md)** | **[N](./N/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15022 games | 8072 games | 4906 games | 7486 games | 11895 games | 25770 games | 9070 games |
+| 15019 games | 8071 games | 4904 games | 7483 games | 11892 games | 25765 games | 9070 games |
 
 | **[O](./O/README.md)** | **[P](./P/README.md)** | **[Q](./Q/README.md)** | **[R](./R/README.md)** | **[S](./S/README.md)** | **[T](./T/README.md)** | **[U](./U/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6847 games | 21863 games | 1487 games | 15180 games | 42174 games | 39057 games | 4237 games |
+| 6842 games | 21853 games | 1485 games | 15172 games | 42155 games | 39049 games | 4235 games |
 
 | **[V](./V/README.md)** | **[W](./W/README.md)** | **[X](./X/README.md)** | **[Y](./Y/README.md)** | **[Z](./Z/README.md)** | **[0-9](./0-9/README.md)** |
 | --- | --- | --- | --- | --- | --- |
-| 5005 games | 11114 games | 1234 games | 2502 games | 3075 games | 4308 games |
+| 5003 games | 11112 games | 1234 games | 2502 games | 3070 games | 4305 games |
 
 ---
 
-_370329 games missing a soundtrack · last updated 2026-11-29T14:27:20.276Z_
+_370198 games missing a soundtrack · last updated 2026-11-29T18:25:02.263Z_
