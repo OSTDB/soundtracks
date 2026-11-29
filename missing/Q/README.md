@@ -88,7 +88,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qavo | 135031 | [135031-qavo.json](./135031-qavo.json) |
 | Qazaq: Son of the Sun | 305710 | [305710-qazaq-son-of-the-sun.json](./305710-qazaq-son-of-the-sun.json) |
 | Qb | 100040 | [100040-qb.json](./100040-qb.json) |
-| Qb | 54827 | [54827-qb.json](./54827-qb.json) |
 | QB - a cube's tale | 96911 | [96911-qb-a-cubes-tale.json](./96911-qb-a-cubes-tale.json) |
 | QB Debugger Hero | 384786 | [384786-qb-debugger-hero.json](./384786-qb-debugger-hero.json) |
 | QB Planets | 150686 | [150686-qb-planets.json](./150686-qb-planets.json) |
@@ -133,6 +132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qīngmèng Tán: Wèng zhī Piān | 128987 | [128987-qingmeng-tan-weng-zhi-pian.json](./128987-qingmeng-tan-weng-zhi-pian.json) |
 | Qīngniǎo no Xūxiàng | 331944 | [331944-qingniao-no-xuxiang.json](./331944-qingniao-no-xuxiang.json) |
 | Qingping Bookstore | 208231 | [208231-qingping-bookstore.json](./208231-qingping-bookstore.json) |
+| Qíngrén Lèi | 431935 | [431935-qingren-lei.json](./431935-qingren-lei.json) |
 | Qīngwā Tiào Mónǐqì | 114530 | [114530-qingwa-tiao-moniqi.json](./114530-qingwa-tiao-moniqi.json) |
 | Qinoto | 96130 | [96130-qinoto.json](./96130-qinoto.json) |
 | Qipa World-Hello Big Adventure | 111893 | [111893-qipa-world-hello-big-adventure.json](./111893-qipa-world-hello-big-adventure.json) |
@@ -245,7 +245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quad Desert Fury | 6540 | [6540-quad-desert-fury.json](./6540-quad-desert-fury.json) |
 | Quad Dice Defence | 195157 | [195157-quad-dice-defence.json](./195157-quad-dice-defence.json) |
 | Quad Fighter K | 96385 | [96385-quad-fighter-k.json](./96385-quad-fighter-k.json) |
-| Quad Hopping | 54887 | [54887-quad-hopping.json](./54887-quad-hopping.json) |
 | Quad Puzzler | 357994 | [357994-quad-puzzler.json](./357994-quad-puzzler.json) |
 | Quad Run | 271191 | [271191-quad-run.json](./271191-quad-run.json) |
 | Quadanoid | 245283 | [245283-quadanoid.json](./245283-quadanoid.json) |
