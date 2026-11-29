@@ -9213,6 +9213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chopper Attack | 3428 | [3428-chopper-attack.json](./3428-chopper-attack.json) |
 | Chopper Battle | 91527 | [91527-chopper-battle.json](./91527-chopper-battle.json) |
 | Chopper Battle New Horizon | 75767 | [75767-chopper-battle-new-horizon.json](./75767-chopper-battle-new-horizon.json) |
+| Chopper Cave | 430788 | [430788-chopper-cave.json](./430788-chopper-cave.json) |
 | Chopper Command | 18408 | [18408-chopper-command.json](./18408-chopper-command.json) |
 | Chopper Commando | 78716 | [78716-chopper-commando.json](./78716-chopper-commando.json) |
 | Chopper Defence | 427032 | [427032-chopper-defence.json](./427032-chopper-defence.json) |
@@ -9517,6 +9518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Puzzle 3 | 76672 | [76672-christmas-puzzle-3.json](./76672-christmas-puzzle-3.json) |
 | Christmas Puzzle 4 | 279001 | [279001-christmas-puzzle-4.json](./279001-christmas-puzzle-4.json) |
 | Christmas Puzzle 5 | 280312 | [280312-christmas-puzzle-5.json](./280312-christmas-puzzle-5.json) |
+| Christmas Puzzle Solitaire | 431919 | [431919-christmas-puzzle-solitaire.json](./431919-christmas-puzzle-solitaire.json) |
 | Christmas Puzzle Story | 328540 | [328540-christmas-puzzle-story.json](./328540-christmas-puzzle-story.json) |
 | Christmas Race | 322983 | [322983-christmas-race.json](./322983-christmas-race.json) |
 | Christmas Race | 76107 | [76107-christmas-race.json](./76107-christmas-race.json) |
@@ -9647,6 +9649,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma: Tidy Up The Paint Store! | 428723 | [428723-chroma-tidy-up-the-paint-store.json](./428723-chroma-tidy-up-the-paint-store.json) |
 | Chroma+Elektron | 199564 | [199564-chroma-elektron.json](./199564-chroma-elektron.json) |
 | ChromaBeat | 171712 | [171712-chromabeat.json](./171712-chromabeat.json) |
+| Chromabelt | 430792 | [430792-chromabelt.json](./430792-chromabelt.json) |
 | Chromacell | 290540 | [290540-chromacell.json](./290540-chromacell.json) |
 | Chromacore | 365332 | [365332-chromacore.json](./365332-chromacore.json) |
 | Chromadi | 367931 | [367931-chromadi.json](./367931-chromadi.json) |
@@ -11512,6 +11515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Classic Kong | 134306 | [134306-classic-kong.json](./134306-classic-kong.json) |
 | Classic Logical Bundle | 169545 | [169545-classic-logical-bundle.json](./169545-classic-logical-bundle.json) |
 | Classic Mahjong | 99859 | [99859-classic-mahjong.json](./99859-classic-mahjong.json) |
+| Classic Manager: Football | 430816 | [430816-classic-manager-football.json](./430816-classic-manager-football.json) |
 | Classic Marathon | 300567 | [300567-classic-marathon.json](./300567-classic-marathon.json) |
 | Classic Marathon 2 | 300571 | [300571-classic-marathon-2.json](./300571-classic-marathon-2.json) |
 | Classic Marathon Infinity | 300572 | [300572-classic-marathon-infinity.json](./300572-classic-marathon-infinity.json) |
@@ -11794,6 +11798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clear Skye Thinking | 301779 | [301779-clear-skye-thinking.json](./301779-clear-skye-thinking.json) |
 | Clear The Coast | 270692 | [270692-clear-the-coast.json](./270692-clear-the-coast.json) |
 | Clear the Lot | 224082 | [224082-clear-the-lot.json](./224082-clear-the-lot.json) |
+| Clear the Snow | 430913 | [430913-clear-the-snow.json](./430913-clear-the-snow.json) |
 | Clear the Space | 235050 | [235050-clear-the-space.json](./235050-clear-the-space.json) |
 | Clear the Train | 255247 | [255247-clear-the-train.json](./255247-clear-the-train.json) |
 | Clear Vision | 95568 | [95568-clear-vision.json](./95568-clear-vision.json) |
@@ -13335,6 +13340,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coffee House Chaos! | 206983 | [206983-coffee-house-chaos.json](./206983-coffee-house-chaos.json) |
 | Coffee In Space | 420895 | [420895-coffee-in-space.json](./420895-coffee-in-space.json) |
 | Coffee Inc 2 | 193686 | [193686-coffee-inc-2.json](./193686-coffee-inc-2.json) |
+| Coffee Inc: City of Victoria | 430767 | [430767-coffee-inc-city-of-victoria.json](./430767-coffee-inc-city-of-victoria.json) |
 | Coffee Keeper | 426935 | [426935-coffee-keeper.json](./426935-coffee-keeper.json) |
 | Coffee Kiss | 179079 | [179079-coffee-kiss.json](./179079-coffee-kiss.json) |
 | Coffee Mafia | 112322 | [112322-coffee-mafia.json](./112322-coffee-mafia.json) |
@@ -17122,6 +17128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corel Wild Cards | 421856 | [421856-corel-wild-cards.json](./421856-corel-wild-cards.json) |
 | Coreless | 267730 | [267730-coreless.json](./267730-coreless.json) |
 | Corelith | 406237 | [406237-corelith.json](./406237-corelith.json) |
+| Coremine Corp | 430819 | [430819-coremine-corp.json](./430819-coremine-corp.json) |
 | Corenoid: Let's Build Steel Maidens | 82623 | [82623-corenoid-lets-build-steel-maidens.json](./82623-corenoid-lets-build-steel-maidens.json) |
 | CorePiercer | 159716 | [159716-corepiercer.json](./159716-corepiercer.json) |
 | Corepunk | 127513 | [127513-corepunk.json](./127513-corepunk.json) |
@@ -19665,6 +19672,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Plane Landing | 208460 | [208460-crazy-plane-landing.json](./208460-crazy-plane-landing.json) |
 | Crazy Planets | 182210 | [182210-crazy-planets.json](./182210-crazy-planets.json) |
 | Crazy Plant Shop | 17214 | [17214-crazy-plant-shop.json](./17214-crazy-plant-shop.json) |
+| Crazy Plinko | 431936 | [431936-crazy-plinko.json](./431936-crazy-plinko.json) |
 | Crazy Plus | 264781 | [264781-crazy-plus.json](./264781-crazy-plus.json) |
 | Crazy Pocket | 413613 | [413613-crazy-pocket.json](./413613-crazy-pocket.json) |
 | Crazy Pong | 198015 | [198015-crazy-pong.json](./198015-crazy-pong.json) |
@@ -21118,6 +21126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown & Applause | 421110 | [421110-crown-and-applause.json](./421110-crown-and-applause.json) |
 | Crown & Capital | 318331 | [318331-crown-and-capital.json](./318331-crown-and-capital.json) |
 | Crown & Cauldron | 184921 | [184921-crown-and-cauldron.json](./184921-crown-and-cauldron.json) |
+| Crown & Clash | 430833 | [430833-crown-and-clash.json](./430833-crown-and-clash.json) |
 | Crown & Coin: The Hundred Years | 427736 | [427736-crown-and-coin-the-hundred-years.json](./427736-crown-and-coin-the-hundred-years.json) |
 | Crown and Adventure | 309573 | [309573-crown-and-adventure.json](./309573-crown-and-adventure.json) |
 | Crown Champion: Legends of the Arena | 31349 | [31349-crown-champion-legends-of-the-arena.json](./31349-crown-champion-legends-of-the-arena.json) |
@@ -23476,6 +23485,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cute Puppy Academy | 328547 | [328547-cute-puppy-academy.json](./328547-cute-puppy-academy.json) |
 | Cute Puzzle | 111015 | [111015-cute-puzzle.json](./111015-cute-puzzle.json) |
 | Cute Puzzles!!! | 249758 | [249758-cute-puzzles.json](./249758-cute-puzzles.json) |
+| Cute Reapers in My Room | 430789 | [430789-cute-reapers-in-my-room.json](./430789-cute-reapers-in-my-room.json) |
 | Cute Snake | 193473 | [193473-cute-snake.json](./193473-cute-snake.json) |
 | Cute Socks | 310722 | [310722-cute-socks.json](./310722-cute-socks.json) |
 | Cute Space Bosses | 114687 | [114687-cute-space-bosses.json](./114687-cute-space-bosses.json) |
@@ -24324,6 +24334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyraid | 48953 | [48953-cyraid.json](./48953-cyraid.json) |
 | Cyrano | 212026 | [212026-cyrano.json](./212026-cyrano.json) |
 | Cyrano Story | 133639 | [133639-cyrano-story.json](./133639-cyrano-story.json) |
+| Cyranoid | 430830 | [430830-cyranoid.json](./430830-cyranoid.json) |
 | Cyrcles | 180065 | [180065-cyrcles.json](./180065-cyrcles.json) |
 | Cyrgoth's Manor | 268890 | [268890-cyrgoths-manor.json](./268890-cyrgoths-manor.json) |
 | Cyrgoth's Revenge | 268891 | [268891-cyrgoths-revenge.json](./268891-cyrgoths-revenge.json) |
