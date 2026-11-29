@@ -823,6 +823,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fairy Tail 2 | 306138 | [306138-fairy-tail-2.json](./306138-fairy-tail-2.json) |
 | Fairy Tail 2: Bonus Feature - Arena | 330446 | [330446-fairy-tail-2-bonus-feature-arena.json](./330446-fairy-tail-2-bonus-feature-arena.json) |
 | Fairy Tail 2: Digital Deluxe | 324470 | [324470-fairy-tail-2-digital-deluxe.json](./324470-fairy-tail-2-digital-deluxe.json) |
+| Fairy Tail 2: Erza Outfit - Miss Fairy Tail Contest | 431692 | [431692-fairy-tail-2-erza-outfit-miss-fairy-tail-contest.json](./431692-fairy-tail-2-erza-outfit-miss-fairy-tail-contest.json) |
 | Fairy Tail 2: Lucy Outfit - "Miss Fairy Tail Contest" | 324462 | [324462-fairy-tail-2-lucy-outfit-miss-fairy-tail-contest.json](./324462-fairy-tail-2-lucy-outfit-miss-fairy-tail-contest.json) |
 | Fairy Tail 2: Outfit Set - Swimsuit | 332229 | [332229-fairy-tail-2-outfit-set-swimsuit.json](./332229-fairy-tail-2-outfit-set-swimsuit.json) |
 | Fairy Tail 2: Ultimate Edition | 324378 | [324378-fairy-tail-2-ultimate-edition.json](./324378-fairy-tail-2-ultimate-edition.json) |
@@ -2744,7 +2745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faria: Ghosts of the Stream | 32149 | [32149-faria-ghosts-of-the-stream.json](./32149-faria-ghosts-of-the-stream.json) |
 | Faria: Spiritbird | 90433 | [90433-faria-spiritbird.json](./90433-faria-spiritbird.json) |
 | Faria: Starfall | 59249 | [59249-faria-starfall.json](./59249-faria-starfall.json) |
-| Fariwalk: The Prelude | 74997 | [74997-fariwalk-the-prelude.json](./74997-fariwalk-the-prelude.json) |
 | Farjius no Jakoutei: Neo Metal Fantasy | 69862 | [69862-farjius-no-jakoutei-neo-metal-fantasy.json](./69862-farjius-no-jakoutei-neo-metal-fantasy.json) |
 | Farjob | 107976 | [107976-farjob.json](./107976-farjob.json) |
 | FarKae City | 183835 | [183835-farkae-city.json](./183835-farkae-city.json) |
@@ -3813,6 +3813,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fate/Samurai Remnant: Additional Episode 2 - Record's Fragment: Yagyu Sword Chronicles | 298493 | [298493-fate-samurai-remnant-additional-episode-2-records-fragment-yagyu-sword-chronicles.json](./298493-fate-samurai-remnant-additional-episode-2-records-fragment-yagyu-sword-chronicles.json) |
 | Fate/Samurai Remnant: Additional Episode 3 - Record's Fragment: Bailong and the Crimson Demon | 306712 | [306712-fate-samurai-remnant-additional-episode-3-records-fragment-bailong-and-the-crimson-demon.json](./306712-fate-samurai-remnant-additional-episode-3-records-fragment-bailong-and-the-crimson-demon.json) |
 | Fate/Samurai Remnant: Digital Deluxe Edition | 259526 | [259526-fate-samurai-remnant-digital-deluxe-edition.json](./259526-fate-samurai-remnant-digital-deluxe-edition.json) |
+| Fate/Samurai Remnant: Phantasmal Dress - Miyamoto Musashi | 431697 | [431697-fate-samurai-remnant-phantasmal-dress-miyamoto-musashi.json](./431697-fate-samurai-remnant-phantasmal-dress-miyamoto-musashi.json) |
+| Fate/Samurai Remnant: Phantasmal Dress "Miyamoto Iori" | 431694 | [431694-fate-samurai-remnant-phantasmal-dress-miyamoto-iori.json](./431694-fate-samurai-remnant-phantasmal-dress-miyamoto-iori.json) |
+| Fate/Samurai Remnant: Phantasmal Dress "Saber" | 431693 | [431693-fate-samurai-remnant-phantasmal-dress-saber.json](./431693-fate-samurai-remnant-phantasmal-dress-saber.json) |
 | Fate/Stay Night | 12328 | [12328-fate-stay-night.json](./12328-fate-stay-night.json) |
 | Fate/Stay Night + Fate/Hollow Ataraxia Bundle | 362790 | [362790-fate-stay-night-fate-hollow-ataraxia-bundle.json](./362790-fate-stay-night-fate-hollow-ataraxia-bundle.json) |
 | Fate/Stay Night: First Press Limited Edition | 307303 | [307303-fate-stay-night-first-press-limited-edition.json](./307303-fate-stay-night-first-press-limited-edition.json) |
@@ -8301,6 +8304,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights Before Freddy's | 340119 | [340119-five-nights-before-freddys.json](./340119-five-nights-before-freddys.json) |
 | Five Nights in Anime | 47051 | [47051-five-nights-in-anime.json](./47051-five-nights-in-anime.json) |
 | Five Nights in Anime 2 | 165200 | [165200-five-nights-in-anime-2.json](./165200-five-nights-in-anime-2.json) |
+| Five Nights in Anime: Reborn | 430008 | [430008-five-nights-in-anime-reborn.json](./430008-five-nights-in-anime-reborn.json) |
 | Five Nights in Minecraft | 417036 | [417036-five-nights-in-minecraft.json](./417036-five-nights-in-minecraft.json) |
 | Five Nights in Minecraft 2 | 417048 | [417048-five-nights-in-minecraft-2.json](./417048-five-nights-in-minecraft-2.json) |
 | Five Nights in Minecraft 3 | 417053 | [417053-five-nights-in-minecraft-3.json](./417053-five-nights-in-minecraft-3.json) |
