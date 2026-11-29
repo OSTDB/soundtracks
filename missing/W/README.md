@@ -542,7 +542,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wall Simulator 2017 | 53882 | [53882-wall-simulator-2017.json](./53882-wall-simulator-2017.json) |
 | Wall Street | 261989 | [261989-wall-street.json](./261989-wall-street.json) |
 | Wall Street Bets | 164070 | [164070-wall-street-bets.json](./164070-wall-street-bets.json) |
-| Wall Street Junior | 74381 | [74381-wall-street-junior.json](./74381-wall-street-junior.json) |
 | Wall Street Kid | 48261 | [48261-wall-street-kid.json](./48261-wall-street-kid.json) |
 | Wall Street Massacre | 394138 | [394138-wall-street-massacre.json](./394138-wall-street-massacre.json) |
 | Wall Street Raider | 186757 | [186757-wall-street-raider.json](./186757-wall-street-raider.json) |
@@ -964,7 +963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War Dragons | 60209 | [60209-war-dragons.json](./60209-war-dragons.json) |
 | War Drone | 386955 | [386955-war-drone.json](./386955-war-drone.json) |
 | War Drone FPV Quad Simulator | 312417 | [312417-war-drone-fpv-quad-simulator.json](./312417-war-drone-fpv-quad-simulator.json) |
-| War Drones | 74617 | [74617-war-drones.json](./74617-war-drones.json) |
 | War Dust | 110950 | [110950-war-dust.json](./110950-war-dust.json) |
 | War Eagles | 50352 | [50352-war-eagles.json](./50352-war-eagles.json) |
 | War Ender | 105570 | [105570-war-ender.json](./105570-war-ender.json) |
@@ -1748,7 +1746,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer 40,000: Sanctus Reach - Horrors of the Warp | 111746 | [111746-warhammer-40-000-sanctus-reach-horrors-of-the-warp.json](./111746-warhammer-40-000-sanctus-reach-horrors-of-the-warp.json) |
 | Warhammer 40,000: Sanctus Reach - Legacy of the Weirdboy | 111745 | [111745-warhammer-40-000-sanctus-reach-legacy-of-the-weirdboy.json](./111745-warhammer-40-000-sanctus-reach-legacy-of-the-weirdboy.json) |
 | Warhammer 40,000: Sanctus Reach - Sons of Cadia | 111744 | [111744-warhammer-40-000-sanctus-reach-sons-of-cadia.json](./111744-warhammer-40-000-sanctus-reach-sons-of-cadia.json) |
-| Warhammer 40,000: Space Hulk | 74199 | [74199-warhammer-40-000-space-hulk.json](./74199-warhammer-40-000-space-hulk.json) |
 | Warhammer 40,000: Space Marine - Anniversary Edition | 186034 | [186034-warhammer-40-000-space-marine-anniversary-edition.json](./186034-warhammer-40-000-space-marine-anniversary-edition.json) |
 | Warhammer 40,000: Space Marine - Chaos Unleashed Map Pack | 163390 | [163390-warhammer-40-000-space-marine-chaos-unleashed-map-pack.json](./163390-warhammer-40-000-space-marine-chaos-unleashed-map-pack.json) |
 | Warhammer 40,000: Space Marine - Death Guard Champion Chapter Pack DLC | 225870 | [225870-warhammer-40-000-space-marine-death-guard-champion-chapter-pack-dlc.json](./225870-warhammer-40-000-space-marine-death-guard-champion-chapter-pack-dlc.json) |
@@ -4701,6 +4698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | When A Mimosa Blooms | 98021 | [98021-when-a-mimosa-blooms.json](./98021-when-a-mimosa-blooms.json) |
 | When Aster Falls | 177899 | [177899-when-aster-falls.json](./177899-when-aster-falls.json) |
 | When Bricks Fly | 224534 | [224534-when-bricks-fly.json](./224534-when-bricks-fly.json) |
+| When Chests Rain Tons of Loot | 431828 | [431828-when-chests-rain-tons-of-loot.json](./431828-when-chests-rain-tons-of-loot.json) |
 | When Clones Attack! | 69945 | [69945-when-clones-attack.json](./69945-when-clones-attack.json) |
 | When Day Breaks | 216346 | [216346-when-day-breaks.json](./216346-when-day-breaks.json) |
 | When Destiny Comes Knocking | 238909 | [238909-when-destiny-comes-knocking.json](./238909-when-destiny-comes-knocking.json) |
@@ -8053,7 +8051,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WMS Slots: Zeus II | 53114 | [53114-wms-slots-zeus-ii.json](./53114-wms-slots-zeus-ii.json) |
 | WMS Slots: Zeus II | 77513 | [77513-wms-slots-zeus-ii.json](./77513-wms-slots-zeus-ii.json) |
 | WMW: War Machine Wrestling | 200090 | [200090-wmw-war-machine-wrestling.json](./200090-wmw-war-machine-wrestling.json) |
-| WN | 74455 | [74455-wn.json](./74455-wn.json) |
 | WN RPG Hoshi no Kuzure | 294242 | [294242-wn-rpg-hoshi-no-kuzure.json](./294242-wn-rpg-hoshi-no-kuzure.json) |
 | Wǒ de Shòu'ěr Hòugōng: Xùzhāng | 126234 | [126234-wo-de-shouer-hougong-xuzhang.json](./126234-wo-de-shouer-hougong-xuzhang.json) |
 | Wǒ de Tǎnkè Wǒ de Tuán | 369854 | [369854-wo-de-tanke-wo-de-tuan.json](./369854-wo-de-tanke-wo-de-tuan.json) |
@@ -8623,7 +8620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woodworm | 381485 | [381485-woodworm.json](./381485-woodworm.json) |
 | Woodworm Classic | 306738 | [306738-woodworm-classic.json](./306738-woodworm-classic.json) |
 | Woody Ball | 76009 | [76009-woody-ball.json](./76009-woody-ball.json) |
-| Woody Blox | 74916 | [74916-woody-blox.json](./74916-woody-blox.json) |
 | Woody Chopper | 160269 | [160269-woody-chopper.json](./160269-woody-chopper.json) |
 | Woody Poco | 210801 | [210801-woody-poco.json](./210801-woody-poco.json) |
 | Woody Pop | 21551 | [21551-woody-pop.json](./21551-woody-pop.json) |
@@ -10351,7 +10347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worse Things Happen At Sea | 46039 | [46039-worse-things-happen-at-sea.json](./46039-worse-things-happen-at-sea.json) |
 | Worship | 144971 | [144971-worship.json](./144971-worship.json) |
 | Worship The Demon Lord With Friends | 301721 | [301721-worship-the-demon-lord-with-friends.json](./301721-worship-the-demon-lord-with-friends.json) |
-| Worshippers | 74926 | [74926-worshippers.json](./74926-worshippers.json) |
 | Worshippers of Cthulhu | 292876 | [292876-worshippers-of-cthulhu.json](./292876-worshippers-of-cthulhu.json) |
 | Worshippers of the Gain | 334172 | [334172-worshippers-of-the-gain.json](./334172-worshippers-of-the-gain.json) |
 | Worst Bowling Game | 415694 | [415694-worst-bowling-game.json](./415694-worst-bowling-game.json) |
@@ -10999,7 +10994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WWE SmackDown! vs. Raw 2006 | 18323 | [18323-wwe-smackdown-vs-raw-2006.json](./18323-wwe-smackdown-vs-raw-2006.json) |
 | WWE SuperCard | 79072 | [79072-wwe-supercard.json](./79072-wwe-supercard.json) |
 | WWE Survivor Series | 6685 | [6685-wwe-survivor-series.json](./6685-wwe-survivor-series.json) |
-| WWE Tap Mania | 69501 | [69501-wwe-tap-mania.json](./69501-wwe-tap-mania.json) |
 | WWE Undefeated | 140927 | [140927-wwe-undefeated.json](./140927-wwe-undefeated.json) |
 | WWE Universe | 119174 | [119174-wwe-universe.json](./119174-wwe-universe.json) |
 | WWE With Authority! | 64173 | [64173-wwe-with-authority.json](./64173-wwe-with-authority.json) |
