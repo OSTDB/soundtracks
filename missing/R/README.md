@@ -7812,7 +7812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rex Sedes | 82785 | [82785-rex-sedes.json](./82785-rex-sedes.json) |
 | Rex Summons a Meteor | 424007 | [424007-rex-summons-a-meteor.json](./424007-rex-summons-a-meteor.json) |
 | Rex Verbi | 174318 | [174318-rex-verbi.json](./174318-rex-verbi.json) |
-| Rex: Another Island | 55295 | [55295-rex-another-island.json](./55295-rex-another-island.json) |
 | Rex! Your Interactive Pet Dinosaur | 313491 | [313491-rex-your-interactive-pet-dinosaur.json](./313491-rex-your-interactive-pet-dinosaur.json) |
 | Rexaura | 127891 | [127891-rexaura.json](./127891-rexaura.json) |
 | Rexodus: A VR Story Experience | 32665 | [32665-rexodus-a-vr-story-experience.json](./32665-rexodus-a-vr-story-experience.json) |
