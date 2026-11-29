@@ -2190,6 +2190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Wars | 99328 | [99328-garden-wars.json](./99328-garden-wars.json) |
 | Garden Watering | 234452 | [234452-garden-watering.json](./234452-garden-watering.json) |
 | Garden Weeder | 246334 | [246334-garden-weeder.json](./246334-garden-weeder.json) |
+| Garden Whack | 431846 | [431846-garden-whack.json](./431846-garden-whack.json) |
 | Garden Witch Life | 182112 | [182112-garden-witch-life.json](./182112-garden-witch-life.json) |
 | Garden Work Simulator 2026 | 396547 | [396547-garden-work-simulator-2026.json](./396547-garden-work-simulator-2026.json) |
 | Garden's Bane: DG's Quest | 208610 | [208610-gardens-bane-dgs-quest.json](./208610-gardens-bane-dgs-quest.json) |
@@ -3698,6 +3699,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geoff Capes Strongman | 79164 | [79164-geoff-capes-strongman.json](./79164-geoff-capes-strongman.json) |
 | GeoFlag | 406484 | [406484-geoflag.json](./406484-geoflag.json) |
 | GeoFooty | 426173 | [426173-geofooty.json](./426173-geofooty.json) |
+| GeoFramer | 431838 | [431838-geoframer.json](./431838-geoframer.json) |
 | GeoFS | 142942 | [142942-geofs.json](./142942-geofs.json) |
 | GeoFunGames | 402209 | [402209-geofungames.json](./402209-geofungames.json) |
 | GeoFußball | 422707 | [422707-geofu-ball.json](./422707-geofu-ball.json) |
@@ -11199,7 +11201,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Groaning Steel | 170541 | [170541-groaning-steel.json](./170541-groaning-steel.json) |
 | Grobda | 21687 | [21687-grobda.json](./21687-grobda.json) |
 | Grobda Remix | 229459 | [229459-grobda-remix.json](./229459-grobda-remix.json) |
-| Grobda Remix | 74986 | [74986-grobda-remix.json](./74986-grobda-remix.json) |
 | Grobnopolis \| Last Days | 363914 | [363914-grobnopolis-last-days.json](./363914-grobnopolis-last-days.json) |
 | Grocer Guessr | 426170 | [426170-grocer-guessr.json](./426170-grocer-guessr.json) |
 | Groceries and JumpScares | 253730 | [253730-groceries-and-jumpscares.json](./253730-groceries-and-jumpscares.json) |
@@ -11560,6 +11561,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GrowBud | 373134 | [373134-growbud.json](./373134-growbud.json) |
 | Growers | 264058 | [264058-growers.json](./264058-growers.json) |
 | Growers | 269971 | [269971-growers.json](./269971-growers.json) |
+| Growing Apart From Yuika | 431797 | [431797-growing-apart-from-yuika.json](./431797-growing-apart-from-yuika.json) |
 | Growing My Grandpa! | 200660 | [200660-growing-my-grandpa.json](./200660-growing-my-grandpa.json) |
 | Growing My Manhole | 404809 | [404809-growing-my-manhole.json](./404809-growing-my-manhole.json) |
 | Growing Pain | 182804 | [182804-growing-pain.json](./182804-growing-pain.json) |
