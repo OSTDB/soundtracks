@@ -5661,6 +5661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glider 4.0 | 72313 | [72313-glider-4-0.json](./72313-glider-4-0.json) |
 | Glider Classic | 128791 | [128791-glider-classic.json](./128791-glider-classic.json) |
 | Glider Island | 32109 | [32109-glider-island.json](./32109-glider-island.json) |
+| Glider Nut | 430827 | [430827-glider-nut.json](./430827-glider-nut.json) |
 | Glider Pilot | 262115 | [262115-glider-pilot.json](./262115-glider-pilot.json) |
 | Glider Pro | 92749 | [92749-glider-pro.json](./92749-glider-pro.json) |
 | Glider Retro | 426835 | [426835-glider-retro.json](./426835-glider-retro.json) |
@@ -7440,6 +7441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Rush 1898 | 421772 | [421772-gold-rush-1898.json](./421772-gold-rush-1898.json) |
 | Gold Rush 3 | 78164 | [78164-gold-rush-3.json](./78164-gold-rush-3.json) |
 | Gold Rush Clicker | 264658 | [264658-gold-rush-clicker.json](./264658-gold-rush-clicker.json) |
+| Gold Rush Griddlers | 431958 | [431958-gold-rush-griddlers.json](./431958-gold-rush-griddlers.json) |
 | Gold Rush in the Oort Cloud | 44298 | [44298-gold-rush-in-the-oort-cloud.json](./44298-gold-rush-in-the-oort-cloud.json) |
 | Gold Rush Ventures | 398099 | [398099-gold-rush-ventures.json](./398099-gold-rush-ventures.json) |
 | Gold Rush: The Game - Frankenstein Machinery | 172293 | [172293-gold-rush-the-game-frankenstein-machinery.json](./172293-gold-rush-the-game-frankenstein-machinery.json) |
@@ -10475,6 +10477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greg Norman's Shark Attack! The Ultimate Golf Simulator | 63188 | [63188-greg-normans-shark-attack-the-ultimate-golf-simulator.json](./63188-greg-normans-shark-attack-the-ultimate-golf-simulator.json) |
 | Greg Norman's Ultimate Golf | 98979 | [98979-greg-normans-ultimate-golf.json](./98979-greg-normans-ultimate-golf.json) |
 | Greg the Clumsy Ghost | 134977 | [134977-greg-the-clumsy-ghost.json](./134977-greg-the-clumsy-ghost.json) |
+| Greg vs. The World | 430857 | [430857-greg-vs-the-world.json](./430857-greg-vs-the-world.json) |
 | Greg's Deadly Draft | 271025 | [271025-gregs-deadly-draft.json](./271025-gregs-deadly-draft.json) |
 | Gregg: Tower Defence | 295858 | [295858-gregg-tower-defence.json](./295858-gregg-tower-defence.json) |
 | Grégoire Lefèbvre Investigations: The Vow of Hate | 390670 | [390670-gregoire-lefebvre-investigations-the-vow-of-hate.json](./390670-gregoire-lefebvre-investigations-the-vow-of-hate.json) |
@@ -11016,6 +11019,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimm's Princess | 299627 | [299627-grimms-princess.json](./299627-grimms-princess.json) |
 | GrimmKitchen | 326225 | [326225-grimmkitchen.json](./326225-grimmkitchen.json) |
 | Grimmlins Tale | 199374 | [199374-grimmlins-tale.json](./199374-grimmlins-tale.json) |
+| Grimmloch | 430768 | [430768-grimmloch.json](./430768-grimmloch.json) |
 | Grimms | 63714 | [63714-grimms.json](./63714-grimms.json) |
 | Grimms Echoes | 131722 | [131722-grimms-echoes.json](./131722-grimms-echoes.json) |
 | Grimms Nightmare | 109177 | [109177-grimms-nightmare.json](./109177-grimms-nightmare.json) |
@@ -12062,6 +12066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guild Wars 2: Visions of Eternity | 355793 | [355793-guild-wars-2-visions-of-eternity.json](./355793-guild-wars-2-visions-of-eternity.json) |
 | Guild Wars 3 | 404694 | [404694-guild-wars-3.json](./404694-guild-wars-3.json) |
 | Guild Wars Trilogy | 27843 | [27843-guild-wars-trilogy.json](./27843-guild-wars-trilogy.json) |
+| Guild Wars: Afterlife | 431850 | [431850-guild-wars-afterlife.json](./431850-guild-wars-afterlife.json) |
 | Guild Wars: Bonus Mission Pack | 97103 | [97103-guild-wars-bonus-mission-pack.json](./97103-guild-wars-bonus-mission-pack.json) |
 | Guild Wars: Collector's Edition | 142287 | [142287-guild-wars-collectors-edition.json](./142287-guild-wars-collectors-edition.json) |
 | Guild Wars: Eye of the North | 8969 | [8969-guild-wars-eye-of-the-north.json](./8969-guild-wars-eye-of-the-north.json) |
