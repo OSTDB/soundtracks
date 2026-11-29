@@ -4234,7 +4234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernal Veil II | 384465 | [384465-infernal-veil-ii.json](./384465-infernal-veil-ii.json) |
 | Infernal Wave | 259645 | [259645-infernal-wave.json](./259645-infernal-wave.json) |
 | Infernal West | 415107 | [415107-infernal-west.json](./415107-infernal-west.json) |
-| Infernales | 59237 | [59237-infernales.json](./59237-infernales.json) |
 | Infernales: Circles of Hell | 89079 | [89079-infernales-circles-of-hell.json](./89079-infernales-circles-of-hell.json) |
 | Infernax | 122386 | [122386-infernax.json](./122386-infernax.json) |
 | Infernax: Deux or Die | 248094 | [248094-infernax-deux-or-die.json](./248094-infernax-deux-or-die.json) |
@@ -4423,7 +4422,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Game Works Episode 1 | 36214 | [36214-infinite-game-works-episode-1.json](./36214-infinite-game-works-episode-1.json) |
 | Infinite Gateway | 68850 | [68850-infinite-gateway.json](./68850-infinite-gateway.json) |
 | Infinite Golf | 217605 | [217605-infinite-golf.json](./217605-infinite-golf.json) |
-| Infinite Golf | 56139 | [56139-infinite-golf.json](./56139-infinite-golf.json) |
 | Infinite Golf 2 | 153825 | [153825-infinite-golf-2.json](./153825-infinite-golf-2.json) |
 | Infinite Gravity | 90716 | [90716-infinite-gravity.json](./90716-infinite-gravity.json) |
 | Infinite Guitars | 133239 | [133239-infinite-guitars.json](./133239-infinite-guitars.json) |
@@ -6104,7 +6102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Pyramid | 155262 | [155262-into-the-pyramid.json](./155262-into-the-pyramid.json) |
 | Into the Radius 2 | 279128 | [279128-into-the-radius-2.json](./279128-into-the-radius-2.json) |
 | Into the Restless Ruins | 295885 | [295885-into-the-restless-ruins.json](./295885-into-the-restless-ruins.json) |
-| Into the Rhythm VR | 56620 | [56620-into-the-rhythm-vr.json](./56620-into-the-rhythm-vr.json) |
 | Into the Rift | 25318 | [25318-into-the-rift.json](./25318-into-the-rift.json) |
 | Into the Sands | 423743 | [423743-into-the-sands.json](./423743-into-the-sands.json) |
 | Into the Shadows | 180179 | [180179-into-the-shadows.json](./180179-into-the-shadows.json) |
@@ -6237,7 +6234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | InuYasha: The Secret of the Cursed Mask | 43655 | [43655-inuyasha-the-secret-of-the-cursed-mask.json](./43655-inuyasha-the-secret-of-the-cursed-mask.json) |
 | Inv | 100134 | [100134-inv.json](./100134-inv.json) |
 | Inv+ | 94593 | [94593-inv.json](./94593-inv.json) |
-| Inva Noid | 58655 | [58655-inva-noid.json](./58655-inva-noid.json) |
 | Inva-taxi | 9076 | [9076-inva-taxi.json](./9076-inva-taxi.json) |
 | Invad3s | 14131 | [14131-invad3s.json](./14131-invad3s.json) |
 | Invade | 302216 | [302216-invade.json](./302216-invade.json) |
