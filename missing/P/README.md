@@ -1116,7 +1116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pale Peril | 277091 | [277091-pale-peril.json](./277091-pale-peril.json) |
 | Pale Roots | 172888 | [172888-pale-roots.json](./172888-pale-roots.json) |
 | Pale Sand, Dark Skies | 179508 | [179508-pale-sand-dark-skies.json](./179508-pale-sand-dark-skies.json) |
-| Pale Spectrum - Part Two of the Book of Gray Magic | 56689 | [56689-pale-spectrum-part-two-of-the-book-of-gray-magic.json](./56689-pale-spectrum-part-two-of-the-book-of-gray-magic.json) |
 | Pale Static | 422369 | [422369-pale-static.json](./422369-pale-static.json) |
 | Pale Tide | 403823 | [403823-pale-tide.json](./403823-pale-tide.json) |
 | Palefrost | 427343 | [427343-palefrost.json](./427343-palefrost.json) |
@@ -2017,7 +2016,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper Wars | 374421 | [374421-paper-wars.json](./374421-paper-wars.json) |
 | Paper Wars: Cannon Fodder Devastated | 88328 | [88328-paper-wars-cannon-fodder-devastated.json](./88328-paper-wars-cannon-fodder-devastated.json) |
 | Paper Wars: Cannon Fodder! | 78423 | [78423-paper-wars-cannon-fodder.json](./78423-paper-wars-cannon-fodder.json) |
-| Paper Wings | 57269 | [57269-paper-wings.json](./57269-paper-wings.json) |
 | Paper Wizards | 192340 | [192340-paper-wizards.json](./192340-paper-wizards.json) |
 | Paper Work | 279920 | [279920-paper-work.json](./279920-paper-work.json) |
 | Paper World - Spot the Differences | 106887 | [106887-paper-world-spot-the-differences.json](./106887-paper-world-spot-the-differences.json) |
@@ -8241,7 +8239,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball Planet | 68920 | [68920-pinball-planet.json](./68920-pinball-planet.json) |
 | Pinball Power | 43740 | [43740-pinball-power.json](./43740-pinball-power.json) |
 | Pinball Prelude | 15564 | [15564-pinball-prelude.json](./15564-pinball-prelude.json) |
-| Pinball Pulse: The Ancients Beckon | 67355 | [67355-pinball-pulse-the-ancients-beckon.json](./67355-pinball-pulse-the-ancients-beckon.json) |
 | Pinball Quest | 48026 | [48026-pinball-quest.json](./48026-pinball-quest.json) |
 | Pinball Racer | 287351 | [287351-pinball-racer.json](./287351-pinball-racer.json) |
 | Pinball Rocks HD | 343837 | [343837-pinball-rocks-hd.json](./343837-pinball-rocks-hd.json) |
@@ -14616,7 +14613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop Gems | 232575 | [232575-pop-gems.json](./232575-pop-gems.json) |
 | Pop Idol: The Official Video Game | 65883 | [65883-pop-idol-the-official-video-game.json](./65883-pop-idol-the-official-video-game.json) |
 | Pop in Q: Dance for Quintet | 392574 | [392574-pop-in-q-dance-for-quintet.json](./392574-pop-in-q-dance-for-quintet.json) |
-| Pop Island | 68124 | [68124-pop-island.json](./68124-pop-island.json) |
 | Pop Islands | 94868 | [94868-pop-islands.json](./94868-pop-islands.json) |
 | Pop it, Please! | 164228 | [164228-pop-it-please.json](./164228-pop-it-please.json) |
 | Pop It! | 319881 | [319881-pop-it.json](./319881-pop-it.json) |
@@ -14654,7 +14650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop the Ice | 107080 | [107080-pop-the-ice.json](./107080-pop-the-ice.json) |
 | Pop the Jewel | 233435 | [233435-pop-the-jewel.json](./233435-pop-the-jewel.json) |
 | Pop the Lock | 256976 | [256976-pop-the-lock.json](./256976-pop-the-lock.json) |
-| Pop the Lock | 58518 | [58518-pop-the-lock.json](./58518-pop-the-lock.json) |
 | Pop This Pop-It | 163189 | [163189-pop-this-pop-it.json](./163189-pop-this-pop-it.json) |
 | Pop to Win | 379807 | [379807-pop-to-win.json](./379807-pop-to-win.json) |
 | Pop Top Adventure | 195538 | [195538-pop-top-adventure.json](./195538-pop-top-adventure.json) |
@@ -16930,7 +16925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Princess Ruby | 226052 | [226052-princess-ruby.json](./226052-princess-ruby.json) |
 | Princess Sahirah is a Spoiled Brat! | 46490 | [46490-princess-sahirah-is-a-spoiled-brat.json](./46490-princess-sahirah-is-a-spoiled-brat.json) |
 | Princess Sera Adventures | 188957 | [188957-princess-sera-adventures.json](./188957-princess-sera-adventures.json) |
-| Princess Serena ~Raid of Demon Legion~ | 55761 | [55761-princess-serena-raid-of-demon-legion.json](./55761-princess-serena-raid-of-demon-legion.json) |
 | Princess Shall Prevail | 368375 | [368375-princess-shall-prevail.json](./368375-princess-shall-prevail.json) |
 | Princess Snow White | 69024 | [69024-princess-snow-white.json](./69024-princess-snow-white.json) |
 | Princess Snow White: The Enchanted Mirror | 320455 | [320455-princess-snow-white-the-enchanted-mirror.json](./320455-princess-snow-white-the-enchanted-mirror.json) |
@@ -19006,7 +19000,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Projections | 150775 | [150775-projections.json](./150775-projections.json) |
 | Projective | 128722 | [128722-projective.json](./128722-projective.json) |
 | ProjectL | 63241 | [63241-projectl.json](./63241-projectl.json) |
-| ProjectM : Daydream | 56606 | [56606-projectm-daydream.json](./56606-projectm-daydream.json) |
 | ProjectM : Dream | 56605 | [56605-projectm-dream.json](./56605-projectm-dream.json) |
 | ProjectNimbus | 100205 | [100205-projectnimbus.json](./100205-projectnimbus.json) |
 | Projectopia World | 424100 | [424100-projectopia-world.json](./424100-projectopia-world.json) |
@@ -20057,8 +20050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pump King | 190284 | [190284-pump-king.json](./190284-pump-king.json) |
 | Pump Press | 277299 | [277299-pump-press.json](./277299-pump-press.json) |
 | Pump-Action Captain | 35053 | [35053-pump-action-captain.json](./35053-pump-action-captain.json) |
-| Pumped BMX 2 | 59751 | [59751-pumped-bmx-2.json](./59751-pumped-bmx-2.json) |
-| Pumped BMX 3 | 57707 | [57707-pumped-bmx-3.json](./57707-pumped-bmx-3.json) |
 | Pumped BMX Flow | 174894 | [174894-pumped-bmx-flow.json](./174894-pumped-bmx-flow.json) |
 | Pumped BMX Pro | 114796 | [114796-pumped-bmx-pro.json](./114796-pumped-bmx-pro.json) |
 | Pumped: BMX | 59752 | [59752-pumped-bmx.json](./59752-pumped-bmx.json) |
@@ -20165,7 +20156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punch Monkey | 316512 | [316512-punch-monkey.json](./316512-punch-monkey.json) |
 | Punch Out | 311981 | [311981-punch-out.json](./311981-punch-out.json) |
 | Punch Perfect | 112426 | [112426-punch-perfect.json](./112426-punch-perfect.json) |
-| Punch Planet | 57268 | [57268-punch-planet.json](./57268-punch-planet.json) |
 | Punch Pong | 184983 | [184983-punch-pong.json](./184983-punch-pong.json) |
 | Punch Quest | 41505 | [41505-punch-quest.json](./41505-punch-quest.json) |
 | Punch the Garden | 269982 | [269982-punch-the-garden.json](./269982-punch-the-garden.json) |
@@ -21228,7 +21218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Kingdoms | 5113 | [5113-puzzle-kingdoms.json](./5113-puzzle-kingdoms.json) |
 | Puzzle Kombat | 265855 | [265855-puzzle-kombat.json](./265855-puzzle-kombat.json) |
 | Puzzle Lab | 88118 | [88118-puzzle-lab.json](./88118-puzzle-lab.json) |
-| Puzzle Labyrinth | 58344 | [58344-puzzle-labyrinth.json](./58344-puzzle-labyrinth.json) |
 | Puzzle Land | 274713 | [274713-puzzle-land.json](./274713-puzzle-land.json) |
 | Puzzle Land | 318878 | [318878-puzzle-land.json](./318878-puzzle-land.json) |
 | Puzzle League | 179406 | [179406-puzzle-league.json](./179406-puzzle-league.json) |
@@ -21705,7 +21694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pwn Age: 31337 AD | 67075 | [67075-pwn-age-31337-ad.json](./67075-pwn-age-31337-ad.json) |
 | PWN: Combat Hacking | 63677 | [63677-pwn-combat-hacking.json](./63677-pwn-combat-hacking.json) |
 | Pwn! | 341318 | [341318-pwn.json](./341318-pwn.json) |
-| Pwnd | 56095 | [56095-pwnd.json](./56095-pwnd.json) |
 | Pwned | 68517 | [68517-pwned.json](./68517-pwned.json) |
 | Pwnk | 188199 | [188199-pwnk.json](./188199-pwnk.json) |
 | Pwny Xpress | 183313 | [183313-pwny-xpress.json](./183313-pwny-xpress.json) |
