@@ -4341,7 +4341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinimine | 218882 | [218882-infinimine.json](./218882-infinimine.json) |
 | Infiniminer | 92027 | [92027-infiniminer.json](./92027-infiniminer.json) |
 | Infinimoes | 333654 | [333654-infinimoes.json](./333654-infinimoes.json) |
-| InfiniPicross | 54690 | [54690-infinipicross.json](./54690-infinipicross.json) |
 | InfiniPicross 2.0: 100 Large Puzzles - Animals | 163426 | [163426-infinipicross-2-0-100-large-puzzles-animals.json](./163426-infinipicross-2-0-100-large-puzzles-animals.json) |
 | InfiniPicross 2.0: 100 Medium Puzzles | 163425 | [163425-infinipicross-2-0-100-medium-puzzles.json](./163425-infinipicross-2-0-100-medium-puzzles.json) |
 | InfiniPicross 2.0: Halloween | 220028 | [220028-infinipicross-2-0-halloween.json](./220028-infinipicross-2-0-halloween.json) |
