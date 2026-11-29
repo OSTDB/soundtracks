@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 3,982" src="https://img.shields.io/badge/soundtracks-3%2C982-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,499" src="https://img.shields.io/badge/games-3%2C499-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 370,237" src="https://img.shields.io/badge/missing-370%2C237-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 370,198" src="https://img.shields.io/badge/missing-370%2C198-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fossil-hunters"><img src="https://i.scdn.co/image/ab67616d0000b273d291484adb1ce309d18678e9" width="120" height="120" alt="" /></a><br /><sub><b>Fossil Hunters</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rex-another-island"><img src="https://i.scdn.co/image/ab67616d0000b2738152477a7e3e75e1dd5fdd4c" width="120" height="120" alt="" /></a><br /><sub><b>Rex: Another Island</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/logos"><img src="https://i.scdn.co/image/ab67616d0000b2739188ae0d2348ff9150b1b238" width="120" height="120" alt="" /></a><br /><sub><b>Logos</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/word-puzzles-by-powgi"><img src="https://i.scdn.co/image/ab67616d0000b273f9adf2f3c4a7c986a2238134" width="120" height="120" alt="" /></a><br /><sub><b>Word Puzzles by Powgi</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/grapple-force-rena"><img src="https://i.scdn.co/image/ab67616d0000b27374313548845d8385b0c947f8" width="120" height="120" alt="" /></a><br /><sub><b>Grapple Force Rena</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/torn"><img src="https://i.scdn.co/image/ab67616d0000b27308908a473e09b8fd8a07c844" width="120" height="120" alt="" /></a><br /><sub><b>Torn</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/austen-translation"><img src="https://i.scdn.co/image/ab67616d0000b2735fa0df3325a1b2dc1b88b232" width="120" height="120" alt="" /></a><br /><sub><b>Austen Translation</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/battlevoid-sector-siege"><img src="https://i.scdn.co/image/ab67616d0000b2736d467aaea29e5c374d167f51" width="120" height="120" alt="" /></a><br /><sub><b>Battlevoid: Sector Siege</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/skytropolis"><img src="https://i.scdn.co/image/ab67616d0000b27368e08c23cae3f04eafd7a9f1" width="120" height="120" alt="" /></a><br /><sub><b>Skytropolis</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blackberry-honey"><img src="https://i.scdn.co/image/ab67616d0000b2734556707d3ec391ddd40423ff" width="120" height="120" alt="" /></a><br /><sub><b>Blackberry Honey</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dreamstones"><img src="https://i.scdn.co/image/ab67616d0000b273c52aad3d598414db9ab2bf4d" width="120" height="120" alt="" /></a><br /><sub><b>Dreamstones</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/glitchs-trip"><img src="https://i.scdn.co/image/ab67616d0000b2738a4fcc42dabc9124f3760e28" width="120" height="120" alt="" /></a><br /><sub><b>Glitch's Trip</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oure"><img src="https://i.scdn.co/image/ab67616d0000b273458bd6de6348efda28b2de8e" width="120" height="120" alt="" /></a><br /><sub><b>Oure</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/make-sail"><img src="https://i.scdn.co/image/ab67616d0000b273b02866af071c2812e4dcb0b9" width="120" height="120" alt="" /></a><br /><sub><b>Make Sail</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gunlock"><img src="https://i.scdn.co/image/ab67616d0000b2734ebb191d0d31195660d90dce" width="120" height="120" alt="" /></a><br /><sub><b>Gunlock</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (370,237 games).
+More in **[missing/](missing/README.md)** (370,198 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 3,982 soundtracks &middot; last updated 2026-11-29T14:25:50.517Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 3,982 soundtracks &middot; last updated 2026-11-29T18:41:04.644Z</sub>
