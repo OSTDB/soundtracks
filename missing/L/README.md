@@ -8202,7 +8202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Logo Quiz: Guess the Image | 232483 | [232483-logo-quiz-guess-the-image.json](./232483-logo-quiz-guess-the-image.json) |
 | Logo Test: Devinez la Marque | 392694 | [392694-logo-test-devinez-la-marque.json](./392694-logo-test-devinez-la-marque.json) |
 | Logomania | 392695 | [392695-logomania.json](./392695-logomania.json) |
-| Logos | 55401 | [55401-logos.json](./55401-logos.json) |
 | Logos Panic: Goaisatu | 37942 | [37942-logos-panic-goaisatu.json](./37942-logos-panic-goaisatu.json) |
 | Logos Quiz | 254425 | [254425-logos-quiz.json](./254425-logos-quiz.json) |
 | Logosmancer | 427349 | [427349-logosmancer.json](./427349-logosmancer.json) |
