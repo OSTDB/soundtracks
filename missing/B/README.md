@@ -1181,6 +1181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bae Yong-joon to Manabu Kankokugo DS: Test-Hen | 269659 | [269659-bae-yong-joon-to-manabu-kankokugo-ds-test-hen.json](./269659-bae-yong-joon-to-manabu-kankokugo-ds-test-hen.json) |
 | Bael's Rock | 368977 | [368977-baels-rock.json](./368977-baels-rock.json) |
 | Baerim | 415672 | [415672-baerim.json](./415672-baerim.json) |
+| BaeSplit: Chaos Down Under | 430803 | [430803-baesplit-chaos-down-under.json](./430803-baesplit-chaos-down-under.json) |
 | Baezult | 31846 | [31846-baezult.json](./31846-baezult.json) |
 | Baezult 2 | 30832 | [30832-baezult-2.json](./30832-baezult-2.json) |
 | Baff | 118340 | [118340-baff.json](./118340-baff.json) |
@@ -2965,6 +2966,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler: Chu-Hi-Can | 338375 | [338375-barcode-battler-chu-hi-can.json](./338375-barcode-battler-chu-hi-can.json) |
 | Barcode Battler: Dragon Battler - Obocchama-kun: Binbo Taizou | 431171 | [431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json](./431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json) |
 | Barcode Battler: Dragon Battler - Obocchama-kun: Fukurokouji Kanemitsu | 431168 | [431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json](./431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json) |
+| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Anma Special | 431175 | [431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json](./431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json) |
 | Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Kunio | 431174 | [431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json](./431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json) |
 | Barcode Battler: Dry BL | 338361 | [338361-barcode-battler-dry-bl.json](./338361-barcode-battler-dry-bl.json) |
 | Barcode Battler: Iron-Cola | 338360 | [338360-barcode-battler-iron-cola.json](./338360-barcode-battler-iron-cola.json) |
@@ -5637,6 +5639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beamrider | 5661 | [5661-beamrider.json](./5661-beamrider.json) |
 | Beams | 113950 | [113950-beams.json](./113950-beams.json) |
 | BeamStruggle | 367616 | [367616-beamstruggle.json](./367616-beamstruggle.json) |
+| Beamweave | 430783 | [430783-beamweave.json](./430783-beamweave.json) |
 | Bean | 145760 | [145760-bean.json](./145760-bean.json) |
 | Bean | 182958 | [182958-bean.json](./182958-bean.json) |
 | Bean | 311237 | [311237-bean.json](./311237-bean.json) |
@@ -6569,6 +6572,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beauty Shooter | 367340 | [367340-beauty-shooter.json](./367340-beauty-shooter.json) |
 | Beauty Showdown: Awakening | 273088 | [273088-beauty-showdown-awakening.json](./273088-beauty-showdown-awakening.json) |
 | Beauty Solitaire | 305640 | [305640-beauty-solitaire.json](./305640-beauty-solitaire.json) |
+| Beauty Store Tidy Up Together | 431802 | [431802-beauty-store-tidy-up-together.json](./431802-beauty-store-tidy-up-together.json) |
 | Beauty vs. Robot | 170279 | [170279-beauty-vs-robot.json](./170279-beauty-vs-robot.json) |
 | Beauty vs. Zombie | 309844 | [309844-beauty-vs-zombie.json](./309844-beauty-vs-zombie.json) |
 | Beauty’s Target | 343230 | [343230-beauty-s-target.json](./343230-beauty-s-target.json) |
@@ -9323,6 +9327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Binky XXIV: Game Streamer "Binky" Plays Grotto of the Grebulons | 279024 | [279024-binky-xxiv-game-streamer-binky-plays-grotto-of-the-grebulons.json](./279024-binky-xxiv-game-streamer-binky-plays-grotto-of-the-grebulons.json) |
 | Binky's Facts and Opinions | 314163 | [314163-binkys-facts-and-opinions.json](./314163-binkys-facts-and-opinions.json) |
 | Binky's Trash Service | 142483 | [142483-binkys-trash-service.json](./142483-binkys-trash-service.json) |
+| Binshot | 430785 | [430785-binshot.json](./430785-binshot.json) |
 | Binxonia | 418086 | [418086-binxonia.json](./418086-binxonia.json) |
 | Binyuu Hunter | 426046 | [426046-binyuu-hunter.json](./426046-binyuu-hunter.json) |
 | Bio Attack | 40031 | [40031-bio-attack.json](./40031-bio-attack.json) |
@@ -10350,6 +10355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Friday | 176745 | [176745-black-friday.json](./176745-black-friday.json) |
 | Black Friday | 249699 | [249699-black-friday.json](./249699-black-friday.json) |
 | Black Friday | 367121 | [367121-black-friday.json](./367121-black-friday.json) |
+| Black Friday 64 | 431788 | [431788-black-friday-64.json](./431788-black-friday-64.json) |
 | Black Friday Janitor: Clean the Whole Mall | 413300 | [413300-black-friday-janitor-clean-the-whole-mall.json](./413300-black-friday-janitor-clean-the-whole-mall.json) |
 | Black Friday: The Game | 68600 | [68600-black-friday-the-game.json](./68600-black-friday-the-game.json) |
 | Black Future '88 | 74561 | [74561-black-future-88.json](./74561-black-future-88.json) |
@@ -13737,6 +13743,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Board Game Online | 60809 | [60809-board-game-online.json](./60809-board-game-online.json) |
 | Board Game Party | 303172 | [303172-board-game-party.json](./303172-board-game-party.json) |
 | Board Game Society | 337063 | [337063-board-game-society.json](./337063-board-game-society.json) |
+| Board Game Tycoon | 431885 | [431885-board-game-tycoon.json](./431885-board-game-tycoon.json) |
 | Board Gamer's Delight | 52690 | [52690-board-gamers-delight.json](./52690-board-gamers-delight.json) |
 | Board Games | 271929 | [271929-board-games.json](./271929-board-games.json) |
 | Board Games Gallery (10 Games) | 100168 | [100168-board-games-gallery-10-games.json](./100168-board-games-gallery-10-games.json) |
@@ -16869,6 +16876,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brainrot: Tralalero and The Lost Soul of AI | 368760 | [368760-brainrot-tralalero-and-the-lost-soul-of-ai.json](./368760-brainrot-tralalero-and-the-lost-soul-of-ai.json) |
 | Brainrot's Hamster Game | 348519 | [348519-brainrots-hamster-game.json](./348519-brainrots-hamster-game.json) |
 | Brainrots Evolution | 401376 | [401376-brainrots-evolution.json](./401376-brainrots-evolution.json) |
+| Brainrotteria | 430773 | [430773-brainrotteria.json](./430773-brainrotteria.json) |
 | Brainrotting | 425550 | [425550-brainrotting.json](./425550-brainrotting.json) |
 | Brains & Hearts | 330163 | [330163-brains-and-hearts.json](./330163-brains-and-hearts.json) |
 | Brains Diamonds | 246435 | [246435-brains-diamonds.json](./246435-brains-diamonds.json) |
@@ -19712,6 +19720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Build in Time | 146489 | [146489-build-in-time.json](./146489-build-in-time.json) |
 | Build It | 108620 | [108620-build-it.json](./108620-build-it.json) |
 | Build It Green: Back to the Beach | 206323 | [206323-build-it-green-back-to-the-beach.json](./206323-build-it-green-back-to-the-beach.json) |
+| Build It Up | 431920 | [431920-build-it-up.json](./431920-build-it-up.json) |
 | Build It: Miami Beach Resort | 341017 | [341017-build-it-miami-beach-resort.json](./341017-build-it-miami-beach-resort.json) |
 | Build It!: Das Bauhaus | 14352 | [14352-build-it-das-bauhaus.json](./14352-build-it-das-bauhaus.json) |
 | Build Lands | 201239 | [201239-build-lands.json](./201239-build-lands.json) |
@@ -20192,6 +20201,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bun Buns: Cute DLC | 395689 | [395689-bun-buns-cute-dlc.json](./395689-bun-buns-cute-dlc.json) |
 | Bun Rush | 430609 | [430609-bun-rush.json](./430609-bun-rush.json) |
 | Bun Snap | 180175 | [180175-bun-snap.json](./180175-bun-snap.json) |
+| Bun Voyage | 431816 | [431816-bun-voyage.json](./431816-bun-voyage.json) |
 | Bun Wars: Best of fun for Boys Girls and Kids | 101533 | [101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json](./101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json) |
 | Buna Wants Beer | 318525 | [318525-buna-wants-beer.json](./318525-buna-wants-beer.json) |
 | Bunbons | 210322 | [210322-bunbons.json](./210322-bunbons.json) |
