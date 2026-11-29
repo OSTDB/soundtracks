@@ -273,7 +273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gabby's Dollhouse: A-meow-zing Moves | 421393 | [421393-gabbys-dollhouse-a-meow-zing-moves.json](./421393-gabbys-dollhouse-a-meow-zing-moves.json) |
 | Gabby's Dollhouse: Ready to Party | 355923 | [355923-gabbys-dollhouse-ready-to-party.json](./355923-gabbys-dollhouse-ready-to-party.json) |
 | Gabe Newell Simulator | 13618 | [13618-gabe-newell-simulator.json](./13618-gabe-newell-simulator.json) |
-| Gaben Clicker | 54468 | [54468-gaben-clicker.json](./54468-gaben-clicker.json) |
 | Gaben Kingdom | 29457 | [29457-gaben-kingdom.json](./29457-gaben-kingdom.json) |
 | GabeN: The Final Decision | 34448 | [34448-gaben-the-final-decision.json](./34448-gaben-the-final-decision.json) |
 | Gabenwood 2: 99 Hidden Euros | 296513 | [296513-gabenwood-2-99-hidden-euros.json](./296513-gabenwood-2-99-hidden-euros.json) |
@@ -5254,7 +5253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Girls & Sweets: Chapter 2 | 297111 | [297111-girls-and-sweets-chapter-2.json](./297111-girls-and-sweets-chapter-2.json) |
 | Girls Academy | 224048 | [224048-girls-academy.json](./224048-girls-academy.json) |
 | Girls and Dragons | 165922 | [165922-girls-and-dragons.json](./165922-girls-and-dragons.json) |
-| Girls and Dungeons | 54869 | [54869-girls-and-dungeons.json](./54869-girls-and-dungeons.json) |
 | Girls and Quiz | 40710 | [40710-girls-and-quiz.json](./40710-girls-and-quiz.json) |
 | Girls and Robots | 266761 | [266761-girls-and-robots.json](./266761-girls-and-robots.json) |
 | Girls And Robots 2 | 271889 | [271889-girls-and-robots-2.json](./271889-girls-and-robots-2.json) |
@@ -7688,7 +7686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golem | 47987 | [47987-golem.json](./47987-golem.json) |
 | Golem Arcana | 251257 | [251257-golem-arcana.json](./251257-golem-arcana.json) |
 | Golem Builder | 235401 | [235401-golem-builder.json](./235401-golem-builder.json) |
-| Golem Creation Kit | 54990 | [54990-golem-creation-kit.json](./54990-golem-creation-kit.json) |
 | Golem Epic Adventures | 238297 | [238297-golem-epic-adventures.json](./238297-golem-epic-adventures.json) |
 | Golem no Maigo | 64705 | [64705-golem-no-maigo.json](./64705-golem-no-maigo.json) |
 | Golem Rage | 96378 | [96378-golem-rage.json](./96378-golem-rage.json) |
@@ -10125,7 +10122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Great Deceiver | 329871 | [329871-great-deceiver.json](./329871-great-deceiver.json) |
 | Great Eggzample | 68751 | [68751-great-eggzample.json](./68751-great-eggzample.json) |
 | Great Escape | 24454 | [24454-great-escape.json](./24454-great-escape.json) |
-| Great eSports Manager | 55485 | [55485-great-esports-manager.json](./55485-great-esports-manager.json) |
 | Great Feats of Ancient Russ | 298236 | [298236-great-feats-of-ancient-russ.json](./298236-great-feats-of-ancient-russ.json) |
 | Great Filter | 279838 | [279838-great-filter.json](./279838-great-filter.json) |
 | Great Flame | 273770 | [273770-great-flame.json](./273770-great-flame.json) |
@@ -11078,7 +11074,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimstone Survivors | 317714 | [317714-grimstone-survivors.json](./317714-grimstone-survivors.json) |
 | Grimstone Valley | 340326 | [340326-grimstone-valley.json](./340326-grimstone-valley.json) |
 | Grimstorm | 191881 | [191881-grimstorm.json](./191881-grimstorm.json) |
-| Grimtale Island | 55278 | [55278-grimtale-island.json](./55278-grimtale-island.json) |
 | Grimtrace | 383197 | [383197-grimtrace.json](./383197-grimtrace.json) |
 | Grimvalor | 110417 | [110417-grimvalor.json](./110417-grimvalor.json) |
 | Grimvane | 416297 | [416297-grimvane.json](./416297-grimvane.json) |
@@ -12325,7 +12320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guītú | 414118 | [414118-guitu.json](./414118-guitu.json) |
 | Guivo | 409193 | [409193-guivo.json](./409193-guivo.json) |
 | Guǐyāchuáng | 386346 | [386346-guiyachuang.json](./386346-guiyachuang.json) |
-| GuJian | 54824 | [54824-gujian.json](./54824-gujian.json) |
 | GuJian 2 | 54821 | [54821-gujian-2.json](./54821-gujian-2.json) |
 | Gujian 3 | 113649 | [113649-gujian-3.json](./113649-gujian-3.json) |
 | GuJian Online | 63024 | [63024-gujian-online.json](./63024-gujian-online.json) |
