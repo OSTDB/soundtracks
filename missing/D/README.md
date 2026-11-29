@@ -674,6 +674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dam Busters | 139494 | [139494-dam-busters.json](./139494-dam-busters.json) |
 | Dam Busters | 245069 | [245069-dam-busters.json](./245069-dam-busters.json) |
 | Dam Dam Stompland | 92317 | [92317-dam-dam-stompland.json](./92317-dam-dam-stompland.json) |
+| Dam Fools | 431819 | [431819-dam-fools.json](./431819-dam-fools.json) |
 | Dam Panic | 346038 | [346038-dam-panic.json](./346038-dam-panic.json) |
 | Dam Rush XD | 397392 | [397392-dam-rush-xd.json](./397392-dam-rush-xd.json) |
 | Dama Gallery | 154977 | [154977-dama-gallery.json](./154977-dama-gallery.json) |
@@ -9104,6 +9105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Detective Kobayashi | 118321 | [118321-detective-kobayashi.json](./118321-detective-kobayashi.json) |
 | Detective Lin: Time Murder Frenzy | 301915 | [301915-detective-lin-time-murder-frenzy.json](./301915-detective-lin-time-murder-frenzy.json) |
 | Detective Luigi | 286424 | [286424-detective-luigi.json](./286424-detective-luigi.json) |
+| Detective Mahjong | 431954 | [431954-detective-mahjong.json](./431954-detective-mahjong.json) |
 | Detective Malinowski The Truth Will Be Revealed | 378116 | [378116-detective-malinowski-the-truth-will-be-revealed.json](./378116-detective-malinowski-the-truth-will-be-revealed.json) |
 | Detective Mane | 357365 | [357365-detective-mane.json](./357365-detective-mane.json) |
 | Detective March Forward: The Missing Will | 132268 | [132268-detective-march-forward-the-missing-will.json](./132268-detective-march-forward-the-missing-will.json) |
@@ -9580,6 +9582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devils Wind Mine | 294156 | [294156-devils-wind-mine.json](./294156-devils-wind-mine.json) |
 | Devils: The Boruta Revenge | 431121 | [431121-devils-the-boruta-revenge.json](./431121-devils-the-boruta-revenge.json) |
 | DevilShaft: TheTower | 116843 | [116843-devilshaft-thetower.json](./116843-devilshaft-thetower.json) |
+| Devilstopia | 430807 | [430807-devilstopia.json](./430807-devilstopia.json) |
 | DevilutionX | 242688 | [242688-devilutionx.json](./242688-devilutionx.json) |
 | Devin and the Celestial Necropolis | 218205 | [218205-devin-and-the-celestial-necropolis.json](./218205-devin-and-the-celestial-necropolis.json) |
 | Devinica | 253979 | [253979-devinica.json](./253979-devinica.json) |
@@ -21994,6 +21997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusk 12: Deadly Zone | 17738 | [17738-dusk-12-deadly-zone.json](./17738-dusk-12-deadly-zone.json) |
 | Dusk Child | 134498 | [134498-dusk-child.json](./134498-dusk-child.json) |
 | Dusk City | 315389 | [315389-dusk-city.json](./315389-dusk-city.json) |
+| Dusk City: Beacon of Tranquility | 430770 | [430770-dusk-city-beacon-of-tranquility.json](./430770-dusk-city-beacon-of-tranquility.json) |
 | Dusk Diver | 109434 | [109434-dusk-diver.json](./109434-dusk-diver.json) |
 | Dusk Diver 2 | 171860 | [171860-dusk-diver-2.json](./171860-dusk-diver-2.json) |
 | Dusk Diver 2: Digital Deluxe Edition | 238328 | [238328-dusk-diver-2-digital-deluxe-edition.json](./238328-dusk-diver-2-digital-deluxe-edition.json) |
