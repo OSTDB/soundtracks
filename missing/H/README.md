@@ -375,7 +375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hailing from the Abyss | 190262 | [190262-hailing-from-the-abyss.json](./190262-hailing-from-the-abyss.json) |
 | Hailpath MV | 181447 | [181447-hailpath-mv.json](./181447-hailpath-mv.json) |
 | Hailstorm | 363955 | [363955-hailstorm.json](./363955-hailstorm.json) |
-| Hailstorm | 68171 | [68171-hailstorm.json](./68171-hailstorm.json) |
 | Haimrik | 32349 | [32349-haimrik.json](./32349-haimrik.json) |
 | Hain | 386980 | [386980-hain.json](./386980-hain.json) |
 | Hainya World | 253494 | [253494-hainya-world.json](./253494-hainya-world.json) |
@@ -2307,7 +2306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardcore Weapon Challenge - FPS Action | 103834 | [103834-hardcore-weapon-challenge-fps-action.json](./103834-hardcore-weapon-challenge-fps-action.json) |
 | Hardcore Yet Laid-Back Hero Battle: Kamihime Ginga | 418075 | [418075-hardcore-yet-laid-back-hero-battle-kamihime-ginga.json](./418075-hardcore-yet-laid-back-hero-battle-kamihime-ginga.json) |
 | Hardcore Yet Laid-Back Hero Battle: Kamuikko-tan Passionate Edition!? | 424823 | [424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json](./424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json) |
-| Hardcore ZBoy | 59139 | [59139-hardcore-zboy.json](./59139-hardcore-zboy.json) |
 | Hardcore: The Game | 181053 | [181053-hardcore-the-game.json](./181053-hardcore-the-game.json) |
 | Hardcore!!! MILF Sex Party | 289508 | [289508-hardcore-milf-sex-party.json](./289508-hardcore-milf-sex-party.json) |
 | HardCube | 32302 | [32302-hardcube.json](./32302-hardcube.json) |
@@ -3640,7 +3638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Head Mode | 178948 | [178948-head-mode.json](./178948-head-mode.json) |
 | Head North | 180370 | [180370-head-north.json](./180370-head-north.json) |
 | Head North: The Inevitable | 269604 | [269604-head-north-the-inevitable.json](./269604-head-north-the-inevitable.json) |
-| Head of State | 57338 | [57338-head-of-state.json](./57338-head-of-state.json) |
 | Head of the Student Council Himeno: Lewd Manifesto | 82613 | [82613-head-of-the-student-council-himeno-lewd-manifesto.json](./82613-head-of-the-student-council-himeno-lewd-manifesto.json) |
 | Head On | 16971 | [16971-head-on.json](./16971-head-on.json) |
 | Head On | 339852 | [339852-head-on.json](./339852-head-on.json) |
@@ -5611,7 +5608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Henshin MyBro! | 338627 | [338627-henshin-mybro.json](./338627-henshin-mybro.json) |
 | Henshinko! | 205757 | [205757-henshinko.json](./205757-henshinko.json) |
 | Hent-Ai Puzzle | 303669 | [303669-hent-ai-puzzle.json](./303669-hent-ai-puzzle.json) |
-| Hentai | 55752 | [55752-hentai.json](./55752-hentai.json) |
 | Hentai 15 Puzzle 2 | 236379 | [236379-hentai-15-puzzle-2.json](./236379-hentai-15-puzzle-2.json) |
 | Hentai 18+ | 261874 | [261874-hentai-18.json](./261874-hentai-18.json) |
 | Hentai Abandoned | 389172 | [389172-hentai-abandoned.json](./389172-hentai-abandoned.json) |
