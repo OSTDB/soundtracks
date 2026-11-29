@@ -2300,7 +2300,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2D Knifflis | 365463 | [365463-2d-knifflis.json](./365463-2d-knifflis.json) |
 | 2D Knock-Out | 326747 | [326747-2d-knock-out.json](./326747-2d-knock-out.json) |
 | 2D Mahjong Temple | 105480 | [105480-2d-mahjong-temple.json](./105480-2d-mahjong-temple.json) |
-| 2D Neon Cube | 55635 | [55635-2d-neon-cube.json](./55635-2d-neon-cube.json) |
 | 2D Owen | 134578 | [134578-2d-owen.json](./134578-2d-owen.json) |
 | 2D Paintball | 56832 | [56832-2d-paintball.json](./56832-2d-paintball.json) |
 | 2D Platformer Game (Toy Factory) | 184282 | [184282-2d-platformer-game-toy-factory.json](./184282-2d-platformer-game-toy-factory.json) |
@@ -2808,7 +2807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Grand Prix | 152608 | [152608-3d-grand-prix.json](./152608-3d-grand-prix.json) |
 | 3D Gravity Rocket | 102974 | [102974-3d-gravity-rocket.json](./102974-3d-gravity-rocket.json) |
 | 3D Gunner | 128551 | [128551-3d-gunner.json](./128551-3d-gunner.json) |
-| 3D Hardcore Cube | 55329 | [55329-3d-hardcore-cube.json](./55329-3d-hardcore-cube.json) |
 | 3D Hardcore Cube 2 | 76794 | [76794-3d-hardcore-cube-2.json](./76794-3d-hardcore-cube-2.json) |
 | 3D Havoc | 11110 | [11110-3d-havoc.json](./11110-3d-havoc.json) |
 | 3D Hearts Deluxe | 205937 | [205937-3d-hearts-deluxe.json](./205937-3d-hearts-deluxe.json) |
@@ -4005,7 +4003,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8AM: The Swimming Pool | 377396 | [377396-8am-the-swimming-pool.json](./377396-8am-the-swimming-pool.json) |
 | 8AM: The Warehouse | 375238 | [375238-8am-the-warehouse.json](./375238-8am-the-warehouse.json) |
 | 8Ball Zig Zig Zi | 90865 | [90865-8ball-zig-zig-zi.json](./90865-8ball-zig-zig-zi.json) |
-| 8BallAllstars | 55079 | [55079-8ballallstars.json](./55079-8ballallstars.json) |
 | 8bit Arena | 117108 | [117108-8bit-arena.json](./117108-8bit-arena.json) |
 | 8bit Doves | 262348 | [262348-8bit-doves.json](./262348-8bit-doves.json) |
 | 8Bit Fiesta | 24822 | [24822-8bit-fiesta.json](./24822-8bit-fiesta.json) |
