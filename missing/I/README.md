@@ -355,6 +355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Fought the Lawn | 223478 | [223478-i-fought-the-lawn.json](./223478-i-fought-the-lawn.json) |
 | I Found a Cat in the Rain | 383659 | [383659-i-found-a-cat-in-the-rain.json](./383659-i-found-a-cat-in-the-rain.json) |
 | I Found a New Friend | 202568 | [202568-i-found-a-new-friend.json](./202568-i-found-a-new-friend.json) |
+| I Found A Vault Full Of Gems So Now I'm Stealing Every Single One | 431853 | [431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json](./431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json) |
 | I Found Myself in a Strange House and I'm Scared | 368640 | [368640-i-found-myself-in-a-strange-house-and-im-scared.json](./368640-i-found-myself-in-a-strange-house-and-im-scared.json) |
 | I Get This Call Every Day | 36358 | [36358-i-get-this-call-every-day.json](./36358-i-get-this-call-every-day.json) |
 | I Gooned at My Grandmas Crib at 2 AM While My Mom Wasnt Watching | 383419 | [383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json](./383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json) |
@@ -538,6 +539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I No Longer Fear The Ranger Guarding My Heel | 277090 | [277090-i-no-longer-fear-the-ranger-guarding-my-heel.json](./277090-i-no-longer-fear-the-ranger-guarding-my-heel.json) |
 | I of the Enemy | 222809 | [222809-i-of-the-enemy.json](./222809-i-of-the-enemy.json) |
 | I Offered You the Crown | 355016 | [355016-i-offered-you-the-crown.json](./355016-i-offered-you-the-crown.json) |
+| I Only Moved My Mouse | 431862 | [431862-i-only-moved-my-mouse.json](./431862-i-only-moved-my-mouse.json) |
 | I open the harem in the last days | 154267 | [154267-i-open-the-harem-in-the-last-days.json](./154267-i-open-the-harem-in-the-last-days.json) |
 | I Opened the Walls and Found Something Beautiful | 177498 | [177498-i-opened-the-walls-and-found-something-beautiful.json](./177498-i-opened-the-walls-and-found-something-beautiful.json) |
 | I Pay No Rent | 100389 | [100389-i-pay-no-rent.json](./100389-i-pay-no-rent.json) |
@@ -1753,6 +1755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Interstellar Factory 2 | 234522 | [234522-idle-interstellar-factory-2.json](./234522-idle-interstellar-factory-2.json) |
 | Idle Inventor: Factory Tycoon | 167288 | [167288-idle-inventor-factory-tycoon.json](./167288-idle-inventor-factory-tycoon.json) |
 | Idle Iron Knight | 196355 | [196355-idle-iron-knight.json](./196355-idle-iron-knight.json) |
+| Idle Isekai | 430685 | [430685-idle-isekai.json](./430685-idle-isekai.json) |
 | Idle Isekai Mining | 426858 | [426858-idle-isekai-mining.json](./426858-idle-isekai-mining.json) |
 | Idle Keep | 405434 | [405434-idle-keep.json](./405434-idle-keep.json) |
 | Idle Kingdom Builder | 97401 | [97401-idle-kingdom-builder.json](./97401-idle-kingdom-builder.json) |
@@ -2504,7 +2507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Illegal Simulator | 302058 | [302058-illegal-simulator.json](./302058-illegal-simulator.json) |
 | Illegourmet | 423647 | [423647-illegourmet.json](./423647-illegourmet.json) |
 | Illi | 113963 | [113963-illi.json](./113963-illi.json) |
-| Illie | 74950 | [74950-illie.json](./74950-illie.json) |
 | Illiteracy | 178489 | [178489-illiteracy.json](./178489-illiteracy.json) |
 | Illmatic Envelope Dillinjah | 225333 | [225333-illmatic-envelope-dillinjah.json](./225333-illmatic-envelope-dillinjah.json) |
 | Illmatic Envelope Swamp + Radirgy Swag | 158949 | [158949-illmatic-envelope-swamp-radirgy-swag.json](./158949-illmatic-envelope-swamp-radirgy-swag.json) |
@@ -2770,6 +2772,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immaculate Heart | 423636 | [423636-immaculate-heart.json](./423636-immaculate-heart.json) |
 | Immaginification | 427337 | [427337-immaginification.json](./427337-immaginification.json) |
 | Immanence | 128213 | [128213-immanence.json](./128213-immanence.json) |
+| Immanuel | 430005 | [430005-immanuel.json](./430005-immanuel.json) |
 | Immay | 253922 | [253922-immay.json](./253922-immay.json) |
 | Immediate | 322356 | [322356-immediate.json](./322356-immediate.json) |
 | Immemory | 313939 | [313939-immemory.json](./313939-immemory.json) |
@@ -4271,6 +4274,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernovasion | 269663 | [269663-infernovasion.json](./269663-infernovasion.json) |
 | Infernulia | 300973 | [300973-infernulia.json](./300973-infernulia.json) |
 | Infernum | 113799 | [113799-infernum.json](./113799-infernum.json) |
+| Infernum | 431823 | [431823-infernum.json](./431823-infernum.json) |
 | Infernum Bound | 337094 | [337094-infernum-bound.json](./337094-infernum-bound.json) |
 | Infernum Peak | 144527 | [144527-infernum-peak.json](./144527-infernum-peak.json) |
 | Infernum VR | 371181 | [371181-infernum-vr.json](./371181-infernum-vr.json) |
@@ -4636,6 +4640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Nikki: Golden Dust | 410212 | [410212-infinity-nikki-golden-dust.json](./410212-infinity-nikki-golden-dust.json) |
 | Infinity Nikki: Golden Season | 370959 | [370959-infinity-nikki-golden-season.json](./370959-infinity-nikki-golden-season.json) |
 | Infinity Nikki: Life as a Poem | 383945 | [383945-infinity-nikki-life-as-a-poem.json](./383945-infinity-nikki-life-as-a-poem.json) |
+| Infinity Nikki: Of Yesterday and Tomorrow | 431829 | [431829-infinity-nikki-of-yesterday-and-tomorrow.json](./431829-infinity-nikki-of-yesterday-and-tomorrow.json) |
 | Infinity Nikki: Playful Season | 348488 | [348488-infinity-nikki-playful-season.json](./348488-infinity-nikki-playful-season.json) |
 | Infinity Nikki: Revelry Season | 336160 | [336160-infinity-nikki-revelry-season.json](./336160-infinity-nikki-revelry-season.json) |
 | Infinity Nikki: Shooting Star Season | 327087 | [327087-infinity-nikki-shooting-star-season.json](./327087-infinity-nikki-shooting-star-season.json) |
