@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T09:15:55.908Z",
-  "total_soundtracks": 3978,
+  "generated_at": "2026-11-29T09:25:54.760Z",
+  "total_soundtracks": 3979,
   "games": [
     {
       "igdb_id": 292844,
@@ -50601,6 +50601,20 @@
         {
           "album_name": "Woodo (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1DGCyxkCk6FeOz6t9EHJEl",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 59522,
+      "game_name": "Word Puzzles by Powgi",
+      "game_url": "https://ostdb.net/games/word-puzzles-by-powgi",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f9adf2f3c4a7c986a2238134",
+      "albums": [
+        {
+          "album_name": "Word Puzzles by POWGI (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7oYeV82w45a74NgKUIQrto",
           "apple_music_url": "",
           "album_link_url": ""
         }
