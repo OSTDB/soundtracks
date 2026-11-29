@@ -2097,6 +2097,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Random Core Defense | 310816 | [310816-random-core-defense.json](./310816-random-core-defense.json) |
 | Random Deck | 341309 | [341309-random-deck.json](./341309-random-deck.json) |
 | Random Dice | 137650 | [137650-random-dice.json](./137650-random-dice.json) |
+| Random Dice 2 | 430774 | [430774-random-dice-2.json](./430774-random-dice-2.json) |
 | Random Dice: Go | 239620 | [239620-random-dice-go.json](./239620-random-dice-go.json) |
 | Random Dice: Wars | 216130 | [216130-random-dice-wars.json](./216130-random-dice-wars.json) |
 | Random Dragons | 389525 | [389525-random-dragons.json](./389525-random-dragons.json) |
@@ -2139,6 +2140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Randomizator | 44300 | [44300-randomizator.json](./44300-randomizator.json) |
 | Randomlands | 156602 | [156602-randomlands.json](./156602-randomlands.json) |
 | Randomlife Reborn | 347587 | [347587-randomlife-reborn.json](./347587-randomlife-reborn.json) |
+| RandomLife: Capítulo 1 | 430766 | [430766-randomlife-capitulo-1.json](./430766-randomlife-capitulo-1.json) |
 | Randomly Jerk Simulator | 326376 | [326376-randomly-jerk-simulator.json](./326376-randomly-jerk-simulator.json) |
 | Randompunk 2077 | 182773 | [182773-randompunk-2077.json](./182773-randompunk-2077.json) |
 | RandomRoll Challenge | 378092 | [378092-randomroll-challenge.json](./378092-randomroll-challenge.json) |
@@ -8762,6 +8764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ring Battle | 361737 | [361737-ring-battle.json](./361737-ring-battle.json) |
 | Ring Craft | 291843 | [291843-ring-craft.json](./291843-ring-craft.json) |
 | Ring Cycle | 2499 | [2499-ring-cycle.json](./2499-ring-cycle.json) |
+| Ring Dash GBA | 430854 | [430854-ring-dash-gba.json](./430854-ring-dash-gba.json) |
 | Ring Dash SMS | 430982 | [430982-ring-dash-sms.json](./430982-ring-dash-sms.json) |
 | Ring Fit Adventure: Rhythm Game | 320954 | [320954-ring-fit-adventure-rhythm-game.json](./320954-ring-fit-adventure-rhythm-game.json) |
 | Ring Flyer | 411314 | [411314-ring-flyer.json](./411314-ring-flyer.json) |
@@ -14724,6 +14727,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rush 'Hower | 252322 | [252322-rush-hower.json](./252322-rush-hower.json) |
 | Rush & Command | 137902 | [137902-rush-and-command.json](./137902-rush-and-command.json) |
 | Rush 2: Extreme Racing USA | 3593 | [3593-rush-2-extreme-racing-usa.json](./3593-rush-2-extreme-racing-usa.json) |
+| Rush Against Traffic | 431907 | [431907-rush-against-traffic.json](./431907-rush-against-traffic.json) |
 | Rush and Blush | 333782 | [333782-rush-and-blush.json](./333782-rush-and-blush.json) |
 | Rush Arena | 228127 | [228127-rush-arena.json](./228127-rush-arena.json) |
 | Rush Back | 270680 | [270680-rush-back.json](./270680-rush-back.json) |
