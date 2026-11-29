@@ -246,6 +246,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sable Maze: Norwich Caves - Collector's Edition | 74353 | [74353-sable-maze-norwich-caves-collectors-edition.json](./74353-sable-maze-norwich-caves-collectors-edition.json) |
 | Sable Maze: Sinister Knowledge | 187921 | [187921-sable-maze-sinister-knowledge.json](./187921-sable-maze-sinister-knowledge.json) |
 | Sable Maze: Sinister Knowledge - Collector’s Edition | 228242 | [228242-sable-maze-sinister-knowledge-collector-s-edition.json](./228242-sable-maze-sinister-knowledge-collector-s-edition.json) |
+| Sable Maze: Soul Catcher | 431916 | [431916-sable-maze-soul-catcher.json](./431916-sable-maze-soul-catcher.json) |
 | Sable Maze: Soul Catcher - Collector’s Edition | 97138 | [97138-sable-maze-soul-catcher-collector-s-edition.json](./97138-sable-maze-soul-catcher-collector-s-edition.json) |
 | Sable Maze: Sullivan River | 139727 | [139727-sable-maze-sullivan-river.json](./139727-sable-maze-sullivan-river.json) |
 | Sable Maze: Sullivan River - Collector's Edition | 30045 | [30045-sable-maze-sullivan-river-collectors-edition.json](./30045-sable-maze-sullivan-river-collectors-edition.json) |
@@ -4244,6 +4245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scratch Off! | 396963 | [396963-scratch-off.json](./396963-scratch-off.json) |
 | Scratch the Cat | 344665 | [344665-scratch-the-cat.json](./344665-scratch-the-cat.json) |
 | Scratch the Ticket | 404220 | [404220-scratch-the-ticket.json](./404220-scratch-the-ticket.json) |
+| Scratch Tickets With Your Friends | 431837 | [431837-scratch-tickets-with-your-friends.json](./431837-scratch-tickets-with-your-friends.json) |
 | Scratch Wars | 139365 | [139365-scratch-wars.json](./139365-scratch-wars.json) |
 | Scratch Your Luck | 424012 | [424012-scratch-your-luck.json](./424012-scratch-your-luck.json) |
 | Scratch: The Ultimate DJ | 52796 | [52796-scratch-the-ultimate-dj.json](./52796-scratch-the-ultimate-dj.json) |
@@ -4291,6 +4293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Screaming Wings | 12759 | [12759-screaming-wings.json](./12759-screaming-wings.json) |
 | ScreamRide | 8730 | [8730-screamride.json](./8730-screamride.json) |
 | Screams from the Past | 256731 | [256731-screams-from-the-past.json](./256731-screams-from-the-past.json) |
+| Screams of the Abyss | 431923 | [431923-screams-of-the-abyss.json](./431923-screams-of-the-abyss.json) |
 | Screamy Ski | 56286 | [56286-screamy-ski.json](./56286-screamy-ski.json) |
 | Scree | 236371 | [236371-scree.json](./236371-scree.json) |
 | Screech | 312788 | [312788-screech.json](./312788-screech.json) |
@@ -4336,6 +4339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Screw Master 3D: Pin Puzzle | 328582 | [328582-screw-master-3d-pin-puzzle.json](./328582-screw-master-3d-pin-puzzle.json) |
 | Screw Pin Jam Puzzle | 307558 | [307558-screw-pin-jam-puzzle.json](./307558-screw-pin-jam-puzzle.json) |
 | Screw Puzzle Master | 357991 | [357991-screw-puzzle-master.json](./357991-screw-puzzle-master.json) |
+| Screw Puzzle: Mansion Makeover | 431953 | [431953-screw-puzzle-mansion-makeover.json](./431953-screw-puzzle-mansion-makeover.json) |
 | Screw That | 403975 | [403975-screw-that.json](./403975-screw-that.json) |
 | Screw Workshop | 421452 | [421452-screw-workshop.json](./421452-screw-workshop.json) |
 | Screw You, Bear Dad | 57495 | [57495-screw-you-bear-dad.json](./57495-screw-you-bear-dad.json) |
@@ -13334,6 +13338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sinful Eden | 32770 | [32770-sinful-eden.json](./32770-sinful-eden.json) |
 | Sinful Roses | 299062 | [299062-sinful-roses.json](./299062-sinful-roses.json) |
 | Sinful Soul | 240710 | [240710-sinful-soul.json](./240710-sinful-soul.json) |
+| Sinful States of America | 431950 | [431950-sinful-states-of-america.json](./431950-sinful-states-of-america.json) |
 | Sinful Villa | 368949 | [368949-sinful-villa.json](./368949-sinful-villa.json) |
 | Sing & Fly: Music space game | 175101 | [175101-sing-and-fly-music-space-game.json](./175101-sing-and-fly-music-space-game.json) |
 | Sing 4: The Hits Edition | 50602 | [50602-sing-4-the-hits-edition.json](./50602-sing-4-the-hits-edition.json) |
@@ -18238,6 +18243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowdreams -lost in winter- | 146324 | [146324-snowdreams-lost-in-winter.json](./146324-snowdreams-lost-in-winter.json) |
 | Snowdrift | 401698 | [401698-snowdrift.json](./401698-snowdrift.json) |
 | Snowdrop Escape | 170562 | [170562-snowdrop-escape.json](./170562-snowdrop-escape.json) |
+| Snowdrop Lane | 430798 | [430798-snowdrop-lane.json](./430798-snowdrop-lane.json) |
 | Snowdrop the Blade Master | 265629 | [265629-snowdrop-the-blade-master.json](./265629-snowdrop-the-blade-master.json) |
 | SnowDropRock | 249529 | [249529-snowdroprock.json](./249529-snowdroprock.json) |
 | Snowed In | 421605 | [421605-snowed-in.json](./421605-snowed-in.json) |
@@ -18365,6 +18371,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowtracked | 216888 | [216888-snowtracked.json](./216888-snowtracked.json) |
 | SnowTraxx | 206997 | [206997-snowtraxx.json](./206997-snowtraxx.json) |
 | Snowtrix | 301300 | [301300-snowtrix.json](./301300-snowtrix.json) |
+| Snowtub Bowling | 431908 | [431908-snowtub-bowling.json](./431908-snowtub-bowling.json) |
 | SnowTunes Island | 189263 | [189263-snowtunes-island.json](./189263-snowtunes-island.json) |
 | Snowy Flag | 291444 | [291444-snowy-flag.json](./291444-snowy-flag.json) |
 | Snowy Leaps | 233436 | [233436-snowy-leaps.json](./233436-snowy-leaps.json) |
@@ -25527,6 +25534,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpinCross | 202040 | [202040-spincross.json](./202040-spincross.json) |
 | Spindizzy Worlds | 15374 | [15374-spindizzy-worlds.json](./15374-spindizzy-worlds.json) |
 | Spindle | 159684 | [159684-spindle.json](./159684-spindle.json) |
+| Spindown | 431790 | [431790-spindown.json](./431790-spindown.json) |
 | SpinDrive Ping Pong | 43354 | [43354-spindrive-ping-pong.json](./43354-spindrive-ping-pong.json) |
 | Spine | 165432 | [165432-spine.json](./165432-spine.json) |
 | Spine & Quill | 304630 | [304630-spine-and-quill.json](./304630-spine-and-quill.json) |
@@ -26374,6 +26382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spooky's Jumpscare Mansion Plus | 356227 | [356227-spookys-jumpscare-mansion-plus.json](./356227-spookys-jumpscare-mansion-plus.json) |
 | SpookY2K | 373784 | [373784-spooky2k.json](./373784-spooky2k.json) |
 | Spookyard | 161546 | [161546-spookyard.json](./161546-spookyard.json) |
+| SpookyJong | 431956 | [431956-spookyjong.json](./431956-spookyjong.json) |
 | SpookyKillers | 191121 | [191121-spookykillers.json](./191121-spookykillers.json) |
 | Spookyman | 54951 | [54951-spookyman.json](./54951-spookyman.json) |
 | Spookynakki | 275810 | [275810-spookynakki.json](./275810-spookynakki.json) |
@@ -37631,6 +37640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Move Quest | 358909 | [358909-super-move-quest.json](./358909-super-move-quest.json) |
 | Super Movie Tycoon | 346616 | [346616-super-movie-tycoon.json](./346616-super-movie-tycoon.json) |
 | Super Mr. Kake | 55480 | [55480-super-mr-kake.json](./55480-super-mr-kake.json) |
+| Super Mr. Krabs | 431789 | [431789-super-mr-krabs.json](./431789-super-mr-krabs.json) |
 | Super Mu | 269202 | [269202-super-mu.json](./269202-super-mu.json) |
 | Super Mumtaz Bros. | 183613 | [183613-super-mumtaz-bros.json](./183613-super-mumtaz-bros.json) |
 | Super Munchers | 50336 | [50336-super-munchers.json](./50336-super-munchers.json) |
@@ -40944,6 +40954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweety Kitty | 219560 | [219560-sweety-kitty.json](./219560-sweety-kitty.json) |
 | Sweety Kitty 2 | 224774 | [224774-sweety-kitty-2.json](./224774-sweety-kitty-2.json) |
 | Sweety Little Witch | 158924 | [158924-sweety-little-witch.json](./158924-sweety-little-witch.json) |
+| Sweety Prince 2 | 431943 | [431943-sweety-prince-2.json](./431943-sweety-prince-2.json) |
 | Sweety Sweets | 259024 | [259024-sweety-sweets.json](./259024-sweety-sweets.json) |
 | Sweevo's World | 26343 | [26343-sweevos-world.json](./26343-sweevos-world.json) |
 | Sweezy Gunner | 17306 | [17306-sweezy-gunner.json](./17306-sweezy-gunner.json) |
