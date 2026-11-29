@@ -1721,7 +1721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead City | 294168 | [294168-undead-city.json](./294168-undead-city.json) |
 | Undead Darlings: No Cure for Love | 80611 | [80611-undead-darlings-no-cure-for-love.json](./80611-undead-darlings-no-cure-for-love.json) |
 | Undead Defense TD | 394918 | [394918-undead-defense-td.json](./394918-undead-defense-td.json) |
-| Undead Development | 55406 | [55406-undead-development.json](./55406-undead-development.json) |
 | Undead Development 2 | 150396 | [150396-undead-development-2.json](./150396-undead-development-2.json) |
 | Undead Eatery | 129842 | [129842-undead-eatery.json](./129842-undead-eatery.json) |
 | Undead Empire | 51637 | [51637-undead-empire.json](./51637-undead-empire.json) |
@@ -2863,7 +2862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlikely | 311437 | [311437-unlikely.json](./311437-unlikely.json) |
 | Unlikely Heroes | 159422 | [159422-unlikely-heroes.json](./159422-unlikely-heroes.json) |
 | Unlikely Heroes | 80882 | [80882-unlikely-heroes.json](./80882-unlikely-heroes.json) |
-| Unlikely Stickman | 55560 | [55560-unlikely-stickman.json](./55560-unlikely-stickman.json) |
 | Unlikely Suspects | 63916 | [63916-unlikely-suspects.json](./63916-unlikely-suspects.json) |
 | Unlimited | 268217 | [268217-unlimited.json](./268217-unlimited.json) |
 | Unlimited | 44243 | [44243-unlimited.json](./44243-unlimited.json) |
