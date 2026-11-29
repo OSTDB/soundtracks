@@ -1227,6 +1227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZeroRanger | 59737 | [59737-zeroranger.json](./59737-zeroranger.json) |
 | Zerosen | 345918 | [345918-zerosen.json](./345918-zerosen.json) |
 | ZeroSpace | 262659 | [262659-zerospace.json](./262659-zerospace.json) |
+| ZeroSpace Radio | 430826 | [430826-zerospace-radio.json](./430826-zerospace-radio.json) |
 | Zeroth | 362004 | [362004-zeroth.json](./362004-zeroth.json) |
 | Zeroth Zone | 72133 | [72133-zeroth-zone.json](./72133-zeroth-zone.json) |
 | Zerouno Games Collection Pack 1 | 312066 | [312066-zerouno-games-collection-pack-1.json](./312066-zerouno-games-collection-pack-1.json) |
@@ -1743,6 +1744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Army 4: Dead War - Left 4 Dead Bundle | 199894 | [199894-zombie-army-4-dead-war-left-4-dead-bundle.json](./199894-zombie-army-4-dead-war-left-4-dead-bundle.json) |
 | Zombie Army 4: Dead War - Left 4 Dead Character Pack 1 | 155449 | [155449-zombie-army-4-dead-war-left-4-dead-character-pack-1.json](./155449-zombie-army-4-dead-war-left-4-dead-character-pack-1.json) |
 | Zombie Army 4: Dead War - Left 4 Dead Character Pack 2 | 224370 | [224370-zombie-army-4-dead-war-left-4-dead-character-pack-2.json](./224370-zombie-army-4-dead-war-left-4-dead-character-pack-2.json) |
+| Zombie Army 4: Dead War - Lone Wolf Jun Outfit | 431762 | [431762-zombie-army-4-dead-war-lone-wolf-jun-outfit.json](./431762-zombie-army-4-dead-war-lone-wolf-jun-outfit.json) |
 | Zombie Army 4: Dead War - M1903 Springfield Rifle Bundle | 224376 | [224376-zombie-army-4-dead-war-m1903-springfield-rifle-bundle.json](./224376-zombie-army-4-dead-war-m1903-springfield-rifle-bundle.json) |
 | Zombie Army 4: Dead War - M1934 Pistol Bundle | 224371 | [224371-zombie-army-4-dead-war-m1934-pistol-bundle.json](./224371-zombie-army-4-dead-war-m1934-pistol-bundle.json) |
 | Zombie Army 4: Dead War - Mission 1: Terror Lab | 141055 | [141055-zombie-army-4-dead-war-mission-1-terror-lab.json](./141055-zombie-army-4-dead-war-mission-1-terror-lab.json) |
