@@ -8185,6 +8185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everyday Soccer | 61342 | [61342-everyday-soccer.json](./61342-everyday-soccer.json) |
 | Everyday Sororicide | 380679 | [380679-everyday-sororicide.json](./380679-everyday-sororicide.json) |
 | Everyday Spelunker | 62301 | [62301-everyday-spelunker.json](./62301-everyday-spelunker.json) |
+| Everyday Titfuck with Vel | 430787 | [430787-everyday-titfuck-with-vel.json](./430787-everyday-titfuck-with-vel.json) |
 | Everyday Today's Menu for Emiya Family | 146416 | [146416-everyday-todays-menu-for-emiya-family.json](./146416-everyday-todays-menu-for-emiya-family.json) |
 | Everyday Today's Menu for Emiya Family: Lancer Scenario Pack | 238000 | [238000-everyday-todays-menu-for-emiya-family-lancer-scenario-pack.json](./238000-everyday-todays-menu-for-emiya-family-lancer-scenario-pack.json) |
 | Everyone Fights | 339776 | [339776-everyone-fights.json](./339776-everyone-fights.json) |
