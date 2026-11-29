@@ -12581,7 +12581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fossil Fighters: Frontier | 8609 | [8609-fossil-fighters-frontier.json](./8609-fossil-fighters-frontier.json) |
 | Fossil Finder | 211127 | [211127-fossil-finder.json](./211127-fossil-finder.json) |
 | Fossil Hunter | 152024 | [152024-fossil-hunter.json](./152024-fossil-hunter.json) |
-| Fossil Hunters | 55242 | [55242-fossil-hunters.json](./55242-fossil-hunters.json) |
 | Fossil Island | 341126 | [341126-fossil-island.json](./341126-fossil-island.json) |
 | Fossil League | 21393 | [21393-fossil-league.json](./21393-fossil-league.json) |
 | Fossil Quest | 386729 | [386729-fossil-quest.json](./386729-fossil-quest.json) |
