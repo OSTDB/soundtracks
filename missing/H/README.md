@@ -2258,7 +2258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HardAF | 276839 | [276839-hardaf.json](./276839-hardaf.json) |
 | HardBack | 105664 | [105664-hardback.json](./105664-hardback.json) |
 | HardBall | 268448 | [268448-hardball.json](./268448-hardball.json) |
-| HardBall | 55358 | [55358-hardball.json](./55358-hardball.json) |
 | HardBall '95 | 45782 | [45782-hardball-95.json](./45782-hardball-95.json) |
 | Hardball + Hardball 2 | 336132 | [336132-hardball-hardball-2.json](./336132-hardball-hardball-2.json) |
 | HardBall 4 | 12468 | [12468-hardball-4.json](./12468-hardball-4.json) |
@@ -9288,7 +9287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hikidashi Aita | 261032 | [261032-hikidashi-aita.json](./261032-hikidashi-aita.json) |
 | Hikikomori Life | 169864 | [169864-hikikomori-life.json](./169864-hikikomori-life.json) |
 | Hikikomori No Chuunibyou | 32072 | [32072-hikikomori-no-chuunibyou.json](./32072-hikikomori-no-chuunibyou.json) |
-| Hiking Simulator 2017 | 55491 | [55491-hiking-simulator-2017.json](./55491-hiking-simulator-2017.json) |
 | Hikisakareta Badaaru | 394545 | [394545-hikisakareta-badaaru.json](./394545-hikisakareta-badaaru.json) |
 | Hikki Girls | 385033 | [385033-hikki-girls.json](./385033-hikki-girls.json) |
 | Hikki Life | 431128 | [431128-hikki-life.json](./431128-hikki-life.json) |
@@ -11483,7 +11481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hop Step Sing! Astral Piece | 127818 | [127818-hop-step-sing-astral-piece.json](./127818-hop-step-sing-astral-piece.json) |
 | Hop Step Sing! Happy People | 165713 | [165713-hop-step-sing-happy-people.json](./165713-hop-step-sing-happy-people.json) |
 | Hop Step Sing! High Quality Edition | 30998 | [30998-hop-step-sing-high-quality-edition.json](./30998-hop-step-sing-high-quality-edition.json) |
-| Hop Step Sing! Kimamani Summer Vacation | 55335 | [55335-hop-step-sing-kimamani-summer-vacation.json](./55335-hop-step-sing-kimamani-summer-vacation.json) |
 | Hop Step Sing! Kiss x Kiss x Kiss | 43182 | [43182-hop-step-sing-kiss-x-kiss-x-kiss.json](./43182-hop-step-sing-kiss-x-kiss-x-kiss.json) |
 | Hop Step Sing! Nozokanaide Naked Heart | 109344 | [109344-hop-step-sing-nozokanaide-naked-heart.json](./109344-hop-step-sing-nozokanaide-naked-heart.json) |
 | Hop Step Sing! Shikiri Shiishiba: By My Side | 259294 | [259294-hop-step-sing-shikiri-shiishiba-by-my-side.json](./259294-hop-step-sing-shikiri-shiishiba-by-my-side.json) |
