@@ -842,7 +842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Spider-Man: Limited Edition | 381722 | [381722-ultimate-spider-man-limited-edition.json](./381722-ultimate-spider-man-limited-edition.json) |
 | Ultimate Spider-Man: Total Mayhem | 66349 | [66349-ultimate-spider-man-total-mayhem.json](./66349-ultimate-spider-man-total-mayhem.json) |
 | Ultimate Spider-Man: Ultimate Spider-Cycle | 61293 | [61293-ultimate-spider-man-ultimate-spider-cycle.json](./61293-ultimate-spider-man-ultimate-spider-cycle.json) |
-| Ultimate Spinner Simulator - Unstress Yourself | 74467 | [74467-ultimate-spinner-simulator-unstress-yourself.json](./74467-ultimate-spinner-simulator-unstress-yourself.json) |
 | Ultimate Starfighter | 201245 | [201245-ultimate-starfighter.json](./201245-ultimate-starfighter.json) |
 | Ultimate Stealth Triple Pack | 56723 | [56723-ultimate-stealth-triple-pack.json](./56723-ultimate-stealth-triple-pack.json) |
 | Ultimate Street Fighter: Fist of Fate | 368444 | [368444-ultimate-street-fighter-fist-of-fate.json](./368444-ultimate-street-fighter-fist-of-fate.json) |
@@ -930,7 +929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimotion: Swing Zone Sports | 220269 | [220269-ultimotion-swing-zone-sports.json](./220269-ultimotion-swing-zone-sports.json) |
 | Ultimuh MCMLXVII: Part 2 of the 39th Trilogy - The Quest for the Golden Amulet | 73462 | [73462-ultimuh-mcmlxvii-part-2-of-the-39th-trilogy-the-quest-for-the-golden-amulet.json](./73462-ultimuh-mcmlxvii-part-2-of-the-39th-trilogy-the-quest-for-the-golden-amulet.json) |
 | Ultimus | 267425 | [267425-ultimus.json](./267425-ultimus.json) |
-| Ultimus bellum | 74703 | [74703-ultimus-bellum.json](./74703-ultimus-bellum.json) |
 | Ultionus: A Tale of Petty Revenge | 36408 | [36408-ultionus-a-tale-of-petty-revenge.json](./36408-ultionus-a-tale-of-petty-revenge.json) |
 | Ultire: Balls Out | 124259 | [124259-ultire-balls-out.json](./124259-ultire-balls-out.json) |
 | Ultizurk III: The GuildMaster's Quest | 233133 | [233133-ultizurk-iii-the-guildmasters-quest.json](./233133-ultizurk-iii-the-guildmasters-quest.json) |
@@ -2848,7 +2846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlanded | 133122 | [133122-unlanded.json](./133122-unlanded.json) |
 | Unlasting Horror | 29243 | [29243-unlasting-horror.json](./29243-unlasting-horror.json) |
 | Unleash | 398974 | [398974-unleash.json](./398974-unleash.json) |
-| Unleash | 72340 | [72340-unleash.json](./72340-unleash.json) |
 | Unleash Hell | 119643 | [119643-unleash-hell.json](./119643-unleash-hell.json) |
 | Unleash The Avatar | 395986 | [395986-unleash-the-avatar.json](./395986-unleash-the-avatar.json) |
 | Unleashed | 334938 | [334938-unleashed.json](./334938-unleashed.json) |
@@ -3337,8 +3334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Until Last Tomorrow | 224815 | [224815-until-last-tomorrow.json](./224815-until-last-tomorrow.json) |
 | Until Lights Out | 217059 | [217059-until-lights-out.json](./217059-until-lights-out.json) |
 | Until None Remain | 345765 | [345765-until-none-remain.json](./345765-until-none-remain.json) |
-| Until None Remain VR | 68365 | [68365-until-none-remain-vr.json](./68365-until-none-remain-vr.json) |
-| Until None Remain: Battle Royale VR | 74556 | [74556-until-none-remain-battle-royale-vr.json](./74556-until-none-remain-battle-royale-vr.json) |
 | Until North Ends | 391385 | [391385-until-north-ends.json](./391385-until-north-ends.json) |
 | Until Oblivion | 309908 | [309908-until-oblivion.json](./309908-until-oblivion.json) |
 | Until September | 120047 | [120047-until-september.json](./120047-until-september.json) |
@@ -4162,6 +4157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utopia: The New Worlds | 14642 | [14642-utopia-the-new-worlds.json](./14642-utopia-the-new-worlds.json) |
 | Utopian Mining | 408744 | [408744-utopian-mining.json](./408744-utopian-mining.json) |
 | Utopias: Navigating Without Coordinates | 132635 | [132635-utopias-navigating-without-coordinates.json](./132635-utopias-navigating-without-coordinates.json) |
+| Utopium | 430718 | [430718-utopium.json](./430718-utopium.json) |
 | Utopos | 156635 | [156635-utopos.json](./156635-utopos.json) |
 | uTris | 415733 | [415733-utris.json](./415733-utris.json) |
 | Utsuho's Great Hunger Battle | 262101 | [262101-utsuhos-great-hunger-battle.json](./262101-utsuhos-great-hunger-battle.json) |
