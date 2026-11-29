@@ -30040,7 +30040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tormentum: Dark Sorrow | 9035 | [9035-tormentum-dark-sorrow.json](./9035-tormentum-dark-sorrow.json) |
 | Tormenture | 276592 | [276592-tormenture.json](./276592-tormenture.json) |
 | Torn | 253595 | [253595-torn.json](./253595-torn.json) |
-| Torn | 60675 | [60675-torn.json](./60675-torn.json) |
 | Torn | 94720 | [94720-torn.json](./94720-torn.json) |
 | Torn Apart | 108097 | [108097-torn-apart.json](./108097-torn-apart.json) |
 | Torn Asunder | 108018 | [108018-torn-asunder.json](./108018-torn-asunder.json) |
