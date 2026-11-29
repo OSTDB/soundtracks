@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T01:15:54.865Z",
-  "total_soundtracks": 3973,
+  "generated_at": "2026-11-29T02:25:59.206Z",
+  "total_soundtracks": 3974,
   "games": [
     {
       "igdb_id": 292844,
@@ -37817,6 +37817,20 @@
         {
           "album_name": "Skylanders Trap Team (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2qkJV8TkFHNN9BwaP1nGmZ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 74255,
+      "game_name": "Skytropolis",
+      "game_url": "https://ostdb.net/games/skytropolis",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27368e08c23cae3f04eafd7a9f1",
+      "albums": [
+        {
+          "album_name": "Skytropolis (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6UjS9pD77eEJhfEPywYg3z",
           "apple_music_url": "",
           "album_link_url": ""
         }
