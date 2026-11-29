@@ -117,6 +117,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Bug's Life | 247330 | [247330-a-bugs-life.json](./247330-a-bugs-life.json) |
 | A Bug's Life | 2847 | [2847-a-bugs-life.json](./2847-a-bugs-life.json) |
 | A Bug's Life | 49841 | [49841-a-bugs-life.json](./49841-a-bugs-life.json) |
+| A Bug's Life / Monsters, Inc.: Scare Island | 431910 | [431910-a-bugs-life-monsters-inc-scare-island.json](./431910-a-bugs-life-monsters-inc-scare-island.json) |
 | A Bug's Life: Active Play | 311677 | [311677-a-bugs-life-active-play.json](./311677-a-bugs-life-active-play.json) |
 | A buggy Adventure | 143353 | [143353-a-buggy-adventure.json](./143353-a-buggy-adventure.json) |
 | A Building Full of Cats | 199237 | [199237-a-building-full-of-cats.json](./199237-a-building-full-of-cats.json) |
@@ -2811,6 +2812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abysswalkers | 260646 | [260646-abysswalkers.json](./260646-abysswalkers.json) |
 | Abysus Arena | 303751 | [303751-abysus-arena.json](./303751-abysus-arena.json) |
 | Abyzou Rituals: The Manson Case | 423600 | [423600-abyzou-rituals-the-manson-case.json](./423600-abyzou-rituals-the-manson-case.json) |
+| Abyzz | 431960 | [431960-abyzz.json](./431960-abyzz.json) |
 | ABZoo | 14203 | [14203-abzoo.json](./14203-abzoo.json) |
 | Abzorb | 134247 | [134247-abzorb.json](./134247-abzorb.json) |
 | Abzu: Deluxe Edition | 52553 | [52553-abzu-deluxe-edition.json](./52553-abzu-deluxe-edition.json) |
@@ -10405,6 +10407,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amid the Lines | 165530 | [165530-amid-the-lines.json](./165530-amid-the-lines.json) |
 | Amid Worlds: Laser Puzzle Game | 175569 | [175569-amid-worlds-laser-puzzle-game.json](./175569-amid-worlds-laser-puzzle-game.json) |
 | Amida | 7755 | [7755-amida.json](./7755-amida.json) |
+| Amida Q | 430817 | [430817-amida-q.json](./430817-amida-q.json) |
 | Amida's Path | 84741 | [84741-amidas-path.json](./84741-amidas-path.json) |
 | AmidaDaMida | 328388 | [328388-amidadamida.json](./328388-amidadamida.json) |
 | Amidakuji Knight | 214024 | [214024-amidakuji-knight.json](./214024-amidakuji-knight.json) |
@@ -14002,6 +14005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apple Jam | 13956 | [13956-apple-jam.json](./13956-apple-jam.json) |
 | Apple Knight | 127033 | [127033-apple-knight.json](./127033-apple-knight.json) |
 | Apple Knight 2 | 249682 | [249682-apple-knight-2.json](./249682-apple-knight-2.json) |
+| Apple Knight 3 | 430775 | [430775-apple-knight-3.json](./430775-apple-knight-3.json) |
 | Apple Man | 333670 | [333670-apple-man.json](./333670-apple-man.json) |
 | Apple Man Sam | 395502 | [395502-apple-man-sam.json](./395502-apple-man-sam.json) |
 | Apple Orchard Escape | 329848 | [329848-apple-orchard-escape.json](./329848-apple-orchard-escape.json) |
@@ -15485,6 +15489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Archa | 342117 | [342117-archa.json](./342117-archa.json) |
 | Archaelund | 127438 | [127438-archaelund.json](./127438-archaelund.json) |
 | Archaeogem | 219060 | [219060-archaeogem.json](./219060-archaeogem.json) |
+| Archaeologist Diary: The Lost Zodiac Gem - Collector's Edition | 431957 | [431957-archaeologist-diary-the-lost-zodiac-gem-collectors-edition.json](./431957-archaeologist-diary-the-lost-zodiac-gem-collectors-edition.json) |
 | Archaeology | 262514 | [262514-archaeology.json](./262514-archaeology.json) |
 | Archaeology: Egypt | 371480 | [371480-archaeology-egypt.json](./371480-archaeology-egypt.json) |
 | Archaeology: Frozen Knights | 337969 | [337969-archaeology-frozen-knights.json](./337969-archaeology-frozen-knights.json) |
@@ -16984,6 +16989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrowborn | 97013 | [97013-arrowborn.json](./97013-arrowborn.json) |
 | Arrowbound | 286962 | [286962-arrowbound.json](./286962-arrowbound.json) |
 | Arrowdle | 430692 | [430692-arrowdle.json](./430692-arrowdle.json) |
+| Arrowglide | 430782 | [430782-arrowglide.json](./430782-arrowglide.json) |
 | Arrowman | 389463 | [389463-arrowman.json](./389463-arrowman.json) |
 | Arrowmancer | 176690 | [176690-arrowmancer.json](./176690-arrowmancer.json) |
 | Arrowmania | 284355 | [284355-arrowmania.json](./284355-arrowmania.json) |
@@ -21330,6 +21336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Away to the Stars | 243165 | [243165-away-to-the-stars.json](./243165-away-to-the-stars.json) |
 | Away: Journey to the Unexpected | 27443 | [27443-away-journey-to-the-unexpected.json](./27443-away-journey-to-the-unexpected.json) |
 | Away: Shuffle Dungeon | 21332 | [21332-away-shuffle-dungeon.json](./21332-away-shuffle-dungeon.json) |
+| Awayleg | 430777 | [430777-awayleg.json](./430777-awayleg.json) |
 | Awaysis | 348231 | [348231-awaysis.json](./348231-awaysis.json) |
 | Awe | 284564 | [284564-awe.json](./284564-awe.json) |
 | Awe of Despair | 75811 | [75811-awe-of-despair.json](./75811-awe-of-despair.json) |
