@@ -3296,6 +3296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TCG Master Trader | 368362 | [368362-tcg-master-trader.json](./368362-tcg-master-trader.json) |
 | TCG Multiplayer Card Shop Simulator | 322643 | [322643-tcg-multiplayer-card-shop-simulator.json](./322643-tcg-multiplayer-card-shop-simulator.json) |
 | TCG One | 149983 | [149983-tcg-one.json](./149983-tcg-one.json) |
+| TCG Shop Life | 431566 | [431566-tcg-shop-life.json](./431566-tcg-shop-life.json) |
 | TCG World | 193544 | [193544-tcg-world.json](./193544-tcg-world.json) |
 | TCG: Fantasy Card Collection | 428940 | [428940-tcg-fantasy-card-collection.json](./428940-tcg-fantasy-card-collection.json) |
 | Tcheco in the Castle of Lucio | 35037 | [35037-tcheco-in-the-castle-of-lucio.json](./35037-tcheco-in-the-castle-of-lucio.json) |
@@ -8113,6 +8114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cardian: Light the Shrines | 418698 | [418698-the-cardian-light-the-shrines.json](./418698-the-cardian-light-the-shrines.json) |
 | The Cardinal of the Kremlin | 14382 | [14382-the-cardinal-of-the-kremlin.json](./14382-the-cardinal-of-the-kremlin.json) |
 | The Cardinal Park Case | 427237 | [427237-the-cardinal-park-case.json](./427237-the-cardinal-park-case.json) |
+| The Cardkov | 430804 | [430804-the-cardkov.json](./430804-the-cardkov.json) |
 | The Cards Never Lie | 185402 | [185402-the-cards-never-lie.json](./185402-the-cards-never-lie.json) |
 | The Cards You're Dealt | 182877 | [182877-the-cards-youre-dealt.json](./182877-the-cards-youre-dealt.json) |
 | The Caregiver | 143687 | [143687-the-caregiver.json](./143687-the-caregiver.json) |
@@ -16653,6 +16655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Nine Lives of Nim: Fortune's Fool | 117239 | [117239-the-nine-lives-of-nim-fortunes-fool.json](./117239-the-nine-lives-of-nim-fortunes-fool.json) |
 | The Nine Lives of Secret Agent Katt | 83092 | [83092-the-nine-lives-of-secret-agent-katt.json](./83092-the-nine-lives-of-secret-agent-katt.json) |
 | The Nine Rebirths | 326291 | [326291-the-nine-rebirths.json](./326291-the-nine-rebirths.json) |
+| The Nine Regions | 431833 | [431833-the-nine-regions.json](./431833-the-nine-regions.json) |
 | The Nine Tailed Celestial Fox | 304548 | [304548-the-nine-tailed-celestial-fox.json](./304548-the-nine-tailed-celestial-fox.json) |
 | The Ninja | 12889 | [12889-the-ninja.json](./12889-the-ninja.json) |
 | The Ninja | 131008 | [131008-the-ninja.json](./131008-the-ninja.json) |
@@ -23187,6 +23190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thinker | 426392 | [426392-thinker.json](./426392-thinker.json) |
 | ThinkExplosive | 265274 | [265274-thinkexplosive.json](./265274-thinkexplosive.json) |
 | ThinkFast | 133005 | [133005-thinkfast.json](./133005-thinkfast.json) |
+| Thinki: Brain Games | 431918 | [431918-thinki-brain-games.json](./431918-thinki-brain-games.json) |
 | Thinkin' Science: Zap! | 243422 | [243422-thinkin-science-zap.json](./243422-thinkin-science-zap.json) |
 | Thinkin' Things Collection 1 | 79004 | [79004-thinkin-things-collection-1.json](./79004-thinkin-things-collection-1.json) |
 | Thinkin' Things Collection 2 | 70086 | [70086-thinkin-things-collection-2.json](./70086-thinkin-things-collection-2.json) |
@@ -26398,6 +26402,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Till Checkout Do Us Part | 381156 | [381156-till-checkout-do-us-part.json](./381156-till-checkout-do-us-part.json) |
 | Till Death Rolls Us Apart | 400544 | [400544-till-death-rolls-us-apart.json](./400544-till-death-rolls-us-apart.json) |
 | Till Midnight | 352048 | [352048-till-midnight.json](./352048-till-midnight.json) |
+| Till the Field | 431804 | [431804-till-the-field.json](./431804-till-the-field.json) |
 | Till The Light | 406933 | [406933-till-the-light.json](./406933-till-the-light.json) |
 | Tillandsia | 428082 | [428082-tillandsia.json](./428082-tillandsia.json) |
 | Tilligence | 185022 | [185022-tilligence.json](./185022-tilligence.json) |
@@ -29505,6 +29510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tonzurakko | 66630 | [66630-tonzurakko.json](./66630-tonzurakko.json) |
 | Tonzurakko | 77042 | [77042-tonzurakko.json](./77042-tonzurakko.json) |
 | Too Accurate to Be Scary...Your True Feelings Revealed by This Image | 409505 | [409505-too-accurate-to-be-scary-your-true-feelings-revealed-by-this-image.json](./409505-too-accurate-to-be-scary-your-true-feelings-revealed-by-this-image.json) |
+| Too Angry to Clean | 431831 | [431831-too-angry-to-clean.json](./431831-too-angry-to-clean.json) |
 | Too Angry To Die | 309916 | [309916-too-angry-to-die.json](./309916-too-angry-to-die.json) |
 | Too Angry to Space | 23349 | [23349-too-angry-to-space.json](./23349-too-angry-to-space.json) |
 | Too Bouncy? | 263340 | [263340-too-bouncy.json](./263340-too-bouncy.json) |
@@ -31271,6 +31277,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower Brawl | 252430 | [252430-tower-brawl.json](./252430-tower-brawl.json) |
 | Tower Builder | 105804 | [105804-tower-builder.json](./105804-tower-builder.json) |
 | Tower Builder | 259157 | [259157-tower-builder.json](./259157-tower-builder.json) |
+| Tower Call | 430805 | [430805-tower-call.json](./430805-tower-call.json) |
 | Tower Clash | 200005 | [200005-tower-clash.json](./200005-tower-clash.json) |
 | Tower Climb | 125754 | [125754-tower-climb.json](./125754-tower-climb.json) |
 | Tower Color | 254180 | [254180-tower-color.json](./254180-tower-color.json) |
@@ -34542,6 +34549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Transformers: Decepticons | 206749 | [206749-transformers-decepticons.json](./206749-transformers-decepticons.json) |
 | Transformers: Earth Wars | 58345 | [58345-transformers-earth-wars.json](./58345-transformers-earth-wars.json) |
 | Transformers: Earthspark - Expedition | 254819 | [254819-transformers-earthspark-expedition.json](./254819-transformers-earthspark-expedition.json) |
+| Transformers: Eternal War | 430772 | [430772-transformers-eternal-war.json](./430772-transformers-eternal-war.json) |
 | Transformers: Fall of Cybertron | 8361 | [8361-transformers-fall-of-cybertron.json](./8361-transformers-fall-of-cybertron.json) |
 | Transformers: Fall of Cybertron - Dinobot Destructor Pack | 235422 | [235422-transformers-fall-of-cybertron-dinobot-destructor-pack.json](./235422-transformers-fall-of-cybertron-dinobot-destructor-pack.json) |
 | Transformers: Fall of Cybertron - Massive Fury Pack | 235518 | [235518-transformers-fall-of-cybertron-massive-fury-pack.json](./235518-transformers-fall-of-cybertron-massive-fury-pack.json) |
@@ -35324,6 +35332,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treble Cat HD | 107558 | [107558-treble-cat-hd.json](./107558-treble-cat-hd.json) |
 | Treble-Basie | 390756 | [390756-treble-basie.json](./390756-treble-basie.json) |
 | Trebuchet | 36086 | [36086-trebuchet.json](./36086-trebuchet.json) |
+| Trebuchet Hold'em | 431917 | [431917-trebuchet-holdem.json](./431917-trebuchet-holdem.json) |
 | Trebuchet Town | 175993 | [175993-trebuchet-town.json](./175993-trebuchet-town.json) |
 | Tree | 107899 | [107899-tree.json](./107899-tree.json) |
 | Tree | 335586 | [335586-tree.json](./335586-tree.json) |
@@ -36003,6 +36012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trinium Wars | 18923 | [18923-trinium-wars.json](./18923-trinium-wars.json) |
 | Trinket | 114653 | [114653-trinket.json](./114653-trinket.json) |
 | Trinket Bag Maker | 382569 | [382569-trinket-bag-maker.json](./382569-trinket-bag-maker.json) |
+| Trinket! | 431912 | [431912-trinket.json](./431912-trinket.json) |
 | Trinkets | 355078 | [355078-trinkets.json](./355078-trinkets.json) |
 | Trinkets and Gunpowder | 420139 | [420139-trinkets-and-gunpowder.json](./420139-trinkets-and-gunpowder.json) |
 | Trino | 15012 | [15012-trino.json](./15012-trino.json) |
