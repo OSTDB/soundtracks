@@ -2472,7 +2472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Car Dealership Simulator | 216183 | [216183-car-dealership-simulator.json](./216183-car-dealership-simulator.json) |
 | Car Dealership Simulator 2 | 348687 | [348687-car-dealership-simulator-2.json](./348687-car-dealership-simulator-2.json) |
 | Car Delivery Man | 243855 | [243855-car-delivery-man.json](./243855-car-delivery-man.json) |
-| Car Demolition Clicker | 74140 | [74140-car-demolition-clicker.json](./74140-car-demolition-clicker.json) |
 | Car Destroyer | 203888 | [203888-car-destroyer.json](./203888-car-destroyer.json) |
 | Car Detailing & Wash Simulator: Luxury Car Cleaner | 328728 | [328728-car-detailing-and-wash-simulator-luxury-car-cleaner.json](./328728-car-detailing-and-wash-simulator-luxury-car-cleaner.json) |
 | Car Detailing Cleaner Simulator | 288761 | [288761-car-detailing-cleaner-simulator.json](./288761-car-detailing-cleaner-simulator.json) |
@@ -8776,7 +8775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chinese Chess Deluxe | 146922 | [146922-chinese-chess-deluxe.json](./146922-chinese-chess-deluxe.json) |
 | Chinese Chess Party | 242372 | [242372-chinese-chess-party.json](./242372-chinese-chess-party.json) |
 | Chinese Chess Wargame | 259502 | [259502-chinese-chess-wargame.json](./259502-chinese-chess-wargame.json) |
-| Chinese Chess: Elephant Game | 72872 | [72872-chinese-chess-elephant-game.json](./72872-chinese-chess-elephant-game.json) |
 | Chinese Chess: Xiangqi | 396997 | [396997-chinese-chess-xiangqi.json](./396997-chinese-chess-xiangqi.json) |
 | Chinese Culinary Shop | 276221 | [276221-chinese-culinary-shop.json](./276221-chinese-culinary-shop.json) |
 | Chinese Driving License Test | 113140 | [113140-chinese-driving-license-test.json](./113140-chinese-driving-license-test.json) |
@@ -11784,7 +11782,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CleanSheet | 191967 | [191967-cleansheet.json](./191967-cleansheet.json) |
 | CleanSheet 2 | 404382 | [404382-cleansheet-2.json](./404382-cleansheet-2.json) |
 | Cleansing Day | 418442 | [418442-cleansing-day.json](./418442-cleansing-day.json) |
-| Cleansuit | 74460 | [74460-cleansuit.json](./74460-cleansuit.json) |
 | CleanTwin | 346462 | [346462-cleantwin.json](./346462-cleantwin.json) |
 | Cleanup Crew | 169823 | [169823-cleanup-crew.json](./169823-cleanup-crew.json) |
 | Cleanup Crew | 286088 | [286088-cleanup-crew.json](./286088-cleanup-crew.json) |
@@ -12475,7 +12472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cloud: Telos | 236377 | [236377-cloud-telos.json](./236377-cloud-telos.json) |
 | Cloudbase Prime | 31803 | [31803-cloudbase-prime.json](./31803-cloudbase-prime.json) |
 | Cloudberry Kingdom | 9864 | [9864-cloudberry-kingdom.json](./9864-cloudberry-kingdom.json) |
-| Cloudborn | 68714 | [68714-cloudborn.json](./68714-cloudborn.json) |
 | CloudBound | 31374 | [31374-cloudbound.json](./31374-cloudbound.json) |
 | Cloudbreaker | 355555 | [355555-cloudbreaker.json](./355555-cloudbreaker.json) |
 | Cloudbuilt | 16820 | [16820-cloudbuilt.json](./16820-cloudbuilt.json) |
@@ -14089,7 +14085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Odyssey | 263307 | [263307-color-odyssey.json](./263307-color-odyssey.json) |
 | Color of Love | 339410 | [339410-color-of-love.json](./339410-color-of-love.json) |
 | Color of My Sound: Volume 1 | 309534 | [309534-color-of-my-sound-volume-1.json](./309534-color-of-my-sound-volume-1.json) |
-| Color Oil | 74710 | [74710-color-oil.json](./74710-color-oil.json) |
 | Color Pals | 223301 | [223301-color-pals.json](./223301-color-pals.json) |
 | Color Party | 105186 | [105186-color-party.json](./105186-color-party.json) |
 | Color Path | 96466 | [96466-color-path.json](./96466-color-path.json) |
@@ -20345,7 +20340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Dragon | 4757 | [4757-crimson-dragon.json](./4757-crimson-dragon.json) |
 | Crimson Dragon Side Story | 79815 | [79815-crimson-dragon-side-story.json](./79815-crimson-dragon-side-story.json) |
 | Crimson Earth | 28945 | [28945-crimson-earth.json](./28945-crimson-earth.json) |
-| Crimson Earth 2 | 74682 | [74682-crimson-earth-2.json](./74682-crimson-earth-2.json) |
 | Crimson Echoes | 369318 | [369318-crimson-echoes.json](./369318-crimson-echoes.json) |
 | Crimson Empire: Circumstances to Serve a Noble | 58056 | [58056-crimson-empire-circumstances-to-serve-a-noble.json](./58056-crimson-empire-circumstances-to-serve-a-noble.json) |
 | Crimson Eve | 393152 | [393152-crimson-eve.json](./393152-crimson-eve.json) |
@@ -20374,7 +20368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Light | 104141 | [104141-crimson-light.json](./104141-crimson-light.json) |
 | Crimson Mansion | 362404 | [362404-crimson-mansion.json](./362404-crimson-mansion.json) |
 | Crimson Memories | 391803 | [391803-crimson-memories.json](./391803-crimson-memories.json) |
-| Crimson Memories | 68887 | [68887-crimson-memories.json](./68887-crimson-memories.json) |
 | Crimson Metal | 29168 | [29168-crimson-metal.json](./29168-crimson-metal.json) |
 | Crimson Metal: Episode II | 174168 | [174168-crimson-metal-episode-ii.json](./174168-crimson-metal-episode-ii.json) |
 | Crimson Metal: Episode III | 174163 | [174163-crimson-metal-episode-iii.json](./174163-crimson-metal-episode-iii.json) |
@@ -22608,7 +22601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cuckoo Mask | 253983 | [253983-cuckoo-mask.json](./253983-cuckoo-mask.json) |
 | CuckTales | 309448 | [309448-cucktales.json](./309448-cucktales.json) |
 | Cuckwork: Mama pays for her useless son's failures with her body | 82898 | [82898-cuckwork-mama-pays-for-her-useless-sons-failures-with-her-body.json](./82898-cuckwork-mama-pays-for-her-useless-sons-failures-with-her-body.json) |
-| Cuco | 68195 | [68195-cuco.json](./68195-cuco.json) |
 | Cucu | 346320 | [346320-cucu.json](./346320-cucu.json) |
 | Cucu | 380100 | [380100-cucu.json](./380100-cucu.json) |
 | Cucumber | 303437 | [303437-cucumber.json](./303437-cucumber.json) |
