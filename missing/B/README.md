@@ -1089,7 +1089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bad School Boy | 81160 | [81160-bad-school-boy.json](./81160-bad-school-boy.json) |
 | Bad Sector 3 | 371265 | [371265-bad-sector-3.json](./371265-bad-sector-3.json) |
 | Bad Sector HDD | 31203 | [31203-bad-sector-hdd.json](./31203-bad-sector-hdd.json) |
-| Bad Shooter 2 | 55284 | [55284-bad-shooter-2.json](./55284-bad-shooter-2.json) |
 | Bad Slime | 415832 | [415832-bad-slime.json](./415832-bad-slime.json) |
 | Bad Smell | 62083 | [62083-bad-smell.json](./62083-bad-smell.json) |
 | Bad Soccer Manager | 197235 | [197235-bad-soccer-manager.json](./197235-bad-soccer-manager.json) |
@@ -6882,7 +6881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beetle Ninja | 145265 | [145265-beetle-ninja.json](./145265-beetle-ninja.json) |
 | Beetle Shock | 390364 | [390364-beetle-shock.json](./390364-beetle-shock.json) |
 | Beetle Sumo | 408435 | [408435-beetle-sumo.json](./408435-beetle-sumo.json) |
-| Beetle Uprising | 55506 | [55506-beetle-uprising.json](./55506-beetle-uprising.json) |
 | Beetle.io | 240338 | [240338-beetle-io.json](./240338-beetle-io.json) |
 | Beetlebum | 204198 | [204198-beetlebum.json](./204198-beetlebum.json) |
 | Beetlejuice | 198700 | [198700-beetlejuice.json](./198700-beetlejuice.json) |
@@ -7031,7 +7029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Behind the Brush! | 321700 | [321700-behind-the-brush.json](./321700-behind-the-brush.json) |
 | Behind the Corner | 425709 | [425709-behind-the-corner.json](./425709-behind-the-corner.json) |
 | Behind the Curtain | 342609 | [342609-behind-the-curtain.json](./342609-behind-the-curtain.json) |
-| Behind the Door | 55450 | [55450-behind-the-door.json](./55450-behind-the-door.json) |
 | Behind the Frame: The Finest Scenery - Deluxe Edition | 203690 | [203690-behind-the-frame-the-finest-scenery-deluxe-edition.json](./203690-behind-the-frame-the-finest-scenery-deluxe-edition.json) |
 | Behind the Frame: The Finest Scenery / The Star Named Eos | 341796 | [341796-behind-the-frame-the-finest-scenery-the-star-named-eos.json](./341796-behind-the-frame-the-finest-scenery-the-star-named-eos.json) |
 | Behind the Frame: The Finest Scenery VR | 244666 | [244666-behind-the-frame-the-finest-scenery-vr.json](./244666-behind-the-frame-the-finest-scenery-vr.json) |
@@ -12179,7 +12176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Block vs Block II | 100448 | [100448-block-vs-block-ii.json](./100448-block-vs-block-ii.json) |
 | Block vs. Block | 175053 | [175053-block-vs-block.json](./175053-block-vs-block.json) |
 | Block Warfare Zombies | 343814 | [343814-block-warfare-zombies.json](./343814-block-warfare-zombies.json) |
-| Block Warriors | 55236 | [55236-block-warriors.json](./55236-block-warriors.json) |
 | Block Warriors: Definitive Edition | 195917 | [195917-block-warriors-definitive-edition.json](./195917-block-warriors-definitive-edition.json) |
 | Block Warriors: Open World Game | 77501 | [77501-block-warriors-open-world-game.json](./77501-block-warriors-open-world-game.json) |
 | Block Wars | 77224 | [77224-block-wars.json](./77224-block-wars.json) |
@@ -12498,7 +12494,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blooby Block | 246862 | [246862-blooby-block.json](./246862-blooby-block.json) |
 | Bloock | 425780 | [425780-bloock.json](./425780-bloock.json) |
 | Blood | 7644 | [7644-blood.json](./7644-blood.json) |
-| Blood 'n Bikinis | 54815 | [54815-blood-n-bikinis.json](./54815-blood-n-bikinis.json) |
 | Blood 'N Bullets | 239778 | [239778-blood-n-bullets.json](./239778-blood-n-bullets.json) |
 | Blood 'n Guts | 37070 | [37070-blood-n-guts.json](./37070-blood-n-guts.json) |
 | Blood 'n' Guts | 380107 | [380107-blood-n-guts.json](./380107-blood-n-guts.json) |
@@ -13055,7 +13050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloody Mary: Forgotten Curse | 110704 | [110704-bloody-mary-forgotten-curse.json](./110704-bloody-mary-forgotten-curse.json) |
 | Bloody Mary's Mansion | 90225 | [90225-bloody-marys-mansion.json](./90225-bloody-marys-mansion.json) |
 | Bloody Merc | 152814 | [152814-bloody-merc.json](./152814-bloody-merc.json) |
-| Bloody Mice | 55457 | [55457-bloody-mice.json](./55457-bloody-mice.json) |
 | Bloody Moon | 271072 | [271072-bloody-moon.json](./271072-bloody-moon.json) |
 | Bloody Night Cult | 336446 | [336446-bloody-night-cult.json](./336446-bloody-night-cult.json) |
 | Bloody Nightshift | 176743 | [176743-bloody-nightshift.json](./176743-bloody-nightshift.json) |
@@ -13330,7 +13324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue Angel 69 | 11970 | [11970-blue-angel-69.json](./11970-blue-angel-69.json) |
 | Blue Angelo | 18253 | [18253-blue-angelo.json](./18253-blue-angelo.json) |
 | Blue Angelo: Angels from the Shrine | 66051 | [66051-blue-angelo-angels-from-the-shrine.json](./66051-blue-angelo-angels-from-the-shrine.json) |
-| Blue Angels Aerobatic Flight Simulator | 55544 | [55544-blue-angels-aerobatic-flight-simulator.json](./55544-blue-angels-aerobatic-flight-simulator.json) |
 | Blue Angels: Aerobatic Sim | 110206 | [110206-blue-angels-aerobatic-sim.json](./110206-blue-angels-aerobatic-sim.json) |
 | Blue Angels: Formation Flight Simulation | 11971 | [11971-blue-angels-formation-flight-simulation.json](./11971-blue-angels-formation-flight-simulation.json) |
 | Blue Angels: Ready, Break! | 110207 | [110207-blue-angels-ready-break.json](./110207-blue-angels-ready-break.json) |
