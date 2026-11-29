@@ -4270,7 +4270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let's be architects | 81659 | [81659-lets-be-architects.json](./81659-lets-be-architects.json) |
 | Let's Boogie | 329058 | [329058-lets-boogie.json](./329058-lets-boogie.json) |
 | Let's Bounce! Popsicle Boy! | 255021 | [255021-lets-bounce-popsicle-boy.json](./255021-lets-bounce-popsicle-boy.json) |
-| Let's Bowl VR | 55424 | [55424-lets-bowl-vr.json](./55424-lets-bowl-vr.json) |
 | Let's Bravo Music | 326944 | [326944-lets-bravo-music.json](./326944-lets-bravo-music.json) |
 | Let's Build a Dungeon | 314389 | [314389-lets-build-a-dungeon.json](./314389-lets-build-a-dungeon.json) |
 | Let's Build a Garden | 340914 | [340914-lets-build-a-garden.json](./340914-lets-build-a-garden.json) |
@@ -6861,7 +6860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Dig Game | 411186 | [411186-little-dig-game.json](./411186-little-dig-game.json) |
 | Little Diggel | 29764 | [29764-little-diggel.json](./29764-little-diggel.json) |
 | Little Disaster | 248345 | [248345-little-disaster.json](./248345-little-disaster.json) |
-| Little Dog | 55720 | [55720-little-dog.json](./55720-little-dog.json) |
 | Little Dog Bob | 163784 | [163784-little-dog-bob.json](./163784-little-dog-bob.json) |
 | Little Doll Princess Oyatsu-hen | 222488 | [222488-little-doll-princess-oyatsu-hen.json](./222488-little-doll-princess-oyatsu-hen.json) |
 | Little Doll Princess: Ryouri-Hen | 222451 | [222451-little-doll-princess-ryouri-hen.json](./222451-little-doll-princess-ryouri-hen.json) |
@@ -8756,7 +8754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loopr | 391163 | [391163-loopr.json](./391163-loopr.json) |
 | LoopReap | 427463 | [427463-loopreap.json](./427463-loopreap.json) |
 | Loops | 279172 | [279172-loops.json](./279172-loops.json) |
-| Loops of Zen | 54811 | [54811-loops-of-zen.json](./54811-loops-of-zen.json) |
 | Loopsters | 367079 | [367079-loopsters.json](./367079-loopsters.json) |
 | Loopstructor | 296978 | [296978-loopstructor.json](./296978-loopstructor.json) |
 | Loopsy | 207929 | [207929-loopsy.json](./207929-loopsy.json) |
