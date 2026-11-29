@@ -5651,7 +5651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ko Ima ni Ari | 357166 | [357166-ko-ima-ni-ari.json](./357166-ko-ima-ni-ari.json) |
 | Ko Ko Ro... | 278022 | [278022-ko-ko-ro.json](./278022-ko-ko-ro.json) |
 | KO Legends | 239475 | [239475-ko-legends.json](./239475-ko-legends.json) |
-| KO Mech | 56667 | [56667-ko-mech.json](./56667-ko-mech.json) |
 | KO Punch | 62795 | [62795-ko-punch.json](./62795-ko-punch.json) |
 | KO Seiki Beast Sanjuushi | 108922 | [108922-ko-seiki-beast-sanjuushi.json](./108922-ko-seiki-beast-sanjuushi.json) |
 | Koa and the Five Pirates of Mara | 197486 | [197486-koa-and-the-five-pirates-of-mara.json](./197486-koa-and-the-five-pirates-of-mara.json) |
@@ -7456,7 +7455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyro | 50156 | [50156-kyro.json](./50156-kyro.json) |
 | Kyros | 39989 | [39989-kyros.json](./39989-kyros.json) |
 | Kyua | 206548 | [206548-kyua.json](./206548-kyua.json) |
-| Kyub | 58225 | [58225-kyub.json](./58225-kyub.json) |
 | Kyub Crazy Colors | 265431 | [265431-kyub-crazy-colors.json](./265431-kyub-crazy-colors.json) |
 | Kyubu Kyubu Dice | 215336 | [215336-kyubu-kyubu-dice.json](./215336-kyubu-kyubu-dice.json) |
 | Kyuiin | 78524 | [78524-kyuiin.json](./78524-kyuiin.json) |
