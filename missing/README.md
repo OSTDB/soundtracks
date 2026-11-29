@@ -79,8 +79,8 @@ The most popular games still missing a soundtrack. Click **Add it**, fill in the
 
 | **[V](./V/README.md)** | **[W](./W/README.md)** | **[X](./X/README.md)** | **[Y](./Y/README.md)** | **[Z](./Z/README.md)** | **[0-9](./0-9/README.md)** |
 | --- | --- | --- | --- | --- | --- |
-| 5004 games | 11118 games | 1236 games | 2501 games | 3074 games | 4308 games |
+| 5004 games | 11117 games | 1236 games | 2501 games | 3074 games | 4308 games |
 
 ---
 
-_370399 games missing a soundtrack · last updated 2026-11-29T09:17:17.204Z_
+_370398 games missing a soundtrack · last updated 2026-11-29T09:26:40.744Z_
