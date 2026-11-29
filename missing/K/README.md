@@ -2560,6 +2560,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kickochet | 128298 | [128298-kickochet.json](./128298-kickochet.json) |
 | Kickoff | 425065 | [425065-kickoff.json](./425065-kickoff.json) |
 | KickOff | 165841 | [165841-kickoff.json](./165841-kickoff.json) |
+| Kickoff Arcade | 431690 | [431690-kickoff-arcade.json](./431690-kickoff-arcade.json) |
 | Kickoff CM | 114627 | [114627-kickoff-cm.json](./114627-kickoff-cm.json) |
 | Kickoff Legends | 28338 | [28338-kickoff-legends.json](./28338-kickoff-legends.json) |
 | Kickoff Returner Pro | 89445 | [89445-kickoff-returner-pro.json](./89445-kickoff-returner-pro.json) |
@@ -4345,6 +4346,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kioku: Last Summer | 357491 | [357491-kioku-last-summer.json](./357491-kioku-last-summer.json) |
 | Kiomet | 358225 | [358225-kiomet.json](./358225-kiomet.json) |
 | Kiopioke! | 286369 | [286369-kiopioke.json](./286369-kiopioke.json) |
+| Kiosco Simulator | 431875 | [431875-kiosco-simulator.json](./431875-kiosco-simulator.json) |
 | Kiosk 199X | 390332 | [390332-kiosk-199x.json](./390332-kiosk-199x.json) |
 | Kiosk Simulator | 280398 | [280398-kiosk-simulator.json](./280398-kiosk-simulator.json) |
 | Kiospoly | 188785 | [188785-kiospoly.json](./188785-kiospoly.json) |
@@ -4865,7 +4867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitty Powers' Matchmaker: Deluxe Edition | 146689 | [146689-kitty-powers-matchmaker-deluxe-edition.json](./146689-kitty-powers-matchmaker-deluxe-edition.json) |
 | Kitty Q | 214063 | [214063-kitty-q.json](./214063-kitty-q.json) |
 | Kitty Rainbow | 136466 | [136466-kitty-rainbow.json](./136466-kitty-rainbow.json) |
-| Kitty Rescue | 74611 | [74611-kitty-rescue.json](./74611-kitty-rescue.json) |
 | Kitty Rhythm TD | 306996 | [306996-kitty-rhythm-td.json](./306996-kitty-rhythm-td.json) |
 | Kitty Run | 103014 | [103014-kitty-run.json](./103014-kitty-run.json) |
 | Kitty Rush | 372974 | [372974-kitty-rush.json](./372974-kitty-rush.json) |
@@ -5084,7 +5085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knife Aim Hit: Throwing Games | 235297 | [235297-knife-aim-hit-throwing-games.json](./235297-knife-aim-hit-throwing-games.json) |
 | Knife Battle - Hit the target | 95794 | [95794-knife-battle-hit-the-target.json](./95794-knife-battle-hit-the-target.json) |
 | Knife Battles | 74911 | [74911-knife-battles.json](./74911-knife-battles.json) |
-| Knife Club VR | 68607 | [68607-knife-club-vr.json](./68607-knife-club-vr.json) |
 | Knife Dash: Hit to Crush Pizza | 101671 | [101671-knife-dash-hit-to-crush-pizza.json](./101671-knife-dash-hit-to-crush-pizza.json) |
 | Knife Edge: Nose Gunner | 3533 | [3533-knife-edge-nose-gunner.json](./3533-knife-edge-nose-gunner.json) |
 | Knife Flip - Hit Geometry Cube | 104666 | [104666-knife-flip-hit-geometry-cube.json](./104666-knife-flip-hit-geometry-cube.json) |
@@ -5378,7 +5378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knights Crypt | 219884 | [219884-knights-crypt.json](./219884-knights-crypt.json) |
 | Knights End | 390270 | [390270-knights-end.json](./390270-knights-end.json) |
 | Knights Fight 2: New Blood | 188313 | [188313-knights-fight-2-new-blood.json](./188313-knights-fight-2-new-blood.json) |
-| Knights Hunt | 72501 | [72501-knights-hunt.json](./72501-knights-hunt.json) |
 | Knights in a Different Spacetime | 374866 | [374866-knights-in-a-different-spacetime.json](./374866-knights-in-a-different-spacetime.json) |
 | Knights in Armor | 123084 | [123084-knights-in-armor.json](./123084-knights-in-armor.json) |
 | Knights in Shining Armor: Our King's Tale Episode 1 | 25378 | [25378-knights-in-shining-armor-our-kings-tale-episode-1.json](./25378-knights-in-shining-armor-our-kings-tale-episode-1.json) |
