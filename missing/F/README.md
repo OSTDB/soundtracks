@@ -6444,7 +6444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Find the Whales: Español | 231160 | [231160-find-the-whales-espanol.json](./231160-find-the-whales-espanol.json) |
 | Find The ZTA VI CD | 426938 | [426938-find-the-zta-vi-cd.json](./426938-find-the-zta-vi-cd.json) |
 | Find This Pixel Anomaly | 320982 | [320982-find-this-pixel-anomaly.json](./320982-find-this-pixel-anomaly.json) |
-| Find this! | 54859 | [54859-find-this.json](./54859-find-this.json) |
 | Find Together on Stream | 289411 | [289411-find-together-on-stream.json](./289411-find-together-on-stream.json) |
 | Find True Love or Hell! | 292932 | [292932-find-true-love-or-hell.json](./292932-find-true-love-or-hell.json) |
 | Find Up! | 264212 | [264212-find-up.json](./264212-find-up.json) |
