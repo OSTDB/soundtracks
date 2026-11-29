@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-29T00:45:55.616Z",
-  "total_soundtracks": 3972,
+  "generated_at": "2026-11-29T01:15:54.865Z",
+  "total_soundtracks": 3973,
   "games": [
     {
       "igdb_id": 292844,
@@ -5305,6 +5305,20 @@
         {
           "album_name": "Black Skylands (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3eSHDpUJESFXyEZcXW2SRQ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 74602,
+      "game_name": "Blackberry Honey",
+      "game_url": "https://ostdb.net/games/blackberry-honey",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734556707d3ec391ddd40423ff",
+      "albums": [
+        {
+          "album_name": "Blackberry Honey (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1SegdkgdPENDRCFeLQEAzh",
           "apple_music_url": "",
           "album_link_url": ""
         }
