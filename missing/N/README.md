@@ -208,7 +208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nakano Jinkaku Ishoku Kenkyuushou | 395279 | [395279-nakano-jinkaku-ishoku-kenkyuushou.json](./395279-nakano-jinkaku-ishoku-kenkyuushou.json) |
 | Nakano Kouichi Kanshuu: Keirin-ou | 37913 | [37913-nakano-kouichi-kanshuu-keirin-ou.json](./37913-nakano-kouichi-kanshuu-keirin-ou.json) |
 | Nakashima Tetsunari no Othello Seminar | 54943 | [54943-nakashima-tetsunari-no-othello-seminar.json](./54943-nakashima-tetsunari-no-othello-seminar.json) |
-| Nakawak | 68193 | [68193-nakawak.json](./68193-nakawak.json) |
 | Nakayama Miho no Tokimeki High School | 41284 | [41284-nakayama-miho-no-tokimeki-high-school.json](./41284-nakayama-miho-no-tokimeki-high-school.json) |
 | Nakayoshi All-Stars: Mezase Gakuen Idol | 130495 | [130495-nakayoshi-all-stars-mezase-gakuen-idol.json](./130495-nakayoshi-all-stars-mezase-gakuen-idol.json) |
 | Nakayoshi Chao! | 210297 | [210297-nakayoshi-chao.json](./210297-nakayoshi-chao.json) |
@@ -955,7 +954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nascent Prophecy | 183754 | [183754-nascent-prophecy.json](./183754-nascent-prophecy.json) |
 | Nascor Descent | 424592 | [424592-nascor-descent.json](./424592-nascor-descent.json) |
 | Naser: Son of Man | 138240 | [138240-naser-son-of-man.json](./138240-naser-son-of-man.json) |
-| Nash Racing 2: Muscle cars | 68598 | [68598-nash-racing-2-muscle-cars.json](./68598-nash-racing-2-muscle-cars.json) |
 | Nash Racing 3: Drifter | 212044 | [212044-nash-racing-3-drifter.json](./212044-nash-racing-3-drifter.json) |
 | Nash Racing Pursuit 2 | 409606 | [409606-nash-racing-pursuit-2.json](./409606-nash-racing-pursuit-2.json) |
 | Nash Racing: 70 Seconds Left | 367163 | [367163-nash-racing-70-seconds-left.json](./367163-nash-racing-70-seconds-left.json) |
@@ -1865,6 +1863,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NecroLand: Undead Corps | 127361 | [127361-necroland-undead-corps.json](./127361-necroland-undead-corps.json) |
 | Necrologium | 372404 | [372404-necrologium.json](./372404-necrologium.json) |
 | Necrology | 381660 | [381660-necrology.json](./381660-necrology.json) |
+| Necrolord | 430655 | [430655-necrolord.json](./430655-necrolord.json) |
 | Necromage | 305706 | [305706-necromage.json](./305706-necromage.json) |
 | Necromance | 347935 | [347935-necromance.json](./347935-necromance.json) |
 | Necromance-chan | 151791 | [151791-necromance-chan.json](./151791-necromance-chan.json) |
@@ -5639,7 +5638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nimbatus: Drone Creator | 132564 | [132564-nimbatus-drone-creator.json](./132564-nimbatus-drone-creator.json) |
 | Nimbatus: The Space Drone Constructor | 34919 | [34919-nimbatus-the-space-drone-constructor.json](./34919-nimbatus-the-space-drone-constructor.json) |
 | Nimbit Frontier | 258173 | [258173-nimbit-frontier.json](./258173-nimbit-frontier.json) |
-| Nimble Bunn | 68805 | [68805-nimble-bunn.json](./68805-nimble-bunn.json) |
 | Nimble Fish | 55234 | [55234-nimble-fish.json](./55234-nimble-fish.json) |
 | Nimble Numbers Ned | 41561 | [41561-nimble-numbers-ned.json](./41561-nimble-numbers-ned.json) |
 | Nimble Quest | 16780 | [16780-nimble-quest.json](./16780-nimble-quest.json) |
@@ -6107,7 +6105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Wars | 118880 | [118880-ninja-wars.json](./118880-ninja-wars.json) |
 | Ninja Wars: Battle Simulator | 320526 | [320526-ninja-wars-battle-simulator.json](./320526-ninja-wars-battle-simulator.json) |
 | Ninja Warz | 314669 | [314669-ninja-warz.json](./314669-ninja-warz.json) |
-| Ninja Way | 74635 | [74635-ninja-way.json](./74635-ninja-way.json) |
 | Ninja World | 268104 | [268104-ninja-world.json](./268104-ninja-world.json) |
 | Ninja World 2 | 268105 | [268105-ninja-world-2.json](./268105-ninja-world-2.json) |
 | Ninja World 3 | 268106 | [268106-ninja-world-3.json](./268106-ninja-world-3.json) |
@@ -6892,6 +6889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Time to Live | 34550 | [34550-no-time-to-live.json](./34550-no-time-to-live.json) |
 | No toilet paper!! | 151682 | [151682-no-toilet-paper.json](./151682-no-toilet-paper.json) |
 | No Tomorrow | 297162 | [297162-no-tomorrow.json](./297162-no-tomorrow.json) |
+| No Touch. | 431868 | [431868-no-touch.json](./431868-no-touch.json) |
 | No Trace | 36754 | [36754-no-trace.json](./36754-no-trace.json) |
 | No Transmission | 183070 | [183070-no-transmission.json](./183070-no-transmission.json) |
 | No Truce With The Groceries | 419229 | [419229-no-truce-with-the-groceries.json](./419229-no-truce-with-the-groceries.json) |
@@ -8249,6 +8247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nova Fleet | 430213 | [430213-nova-fleet.json](./430213-nova-fleet.json) |
 | Nova Flow | 95049 | [95049-nova-flow.json](./95049-nova-flow.json) |
 | Nova Force | 60583 | [60583-nova-force.json](./60583-nova-force.json) |
+| Nova Forever | 431714 | [431714-nova-forever.json](./431714-nova-forever.json) |
 | Nova Genetics | 160073 | [160073-nova-genetics.json](./160073-nova-genetics.json) |
 | Nova Hearts | 280389 | [280389-nova-hearts.json](./280389-nova-hearts.json) |
 | Nova Hunter | 385520 | [385520-nova-hunter.json](./385520-nova-hunter.json) |
@@ -8710,7 +8709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Num-Sama | 270561 | [270561-num-sama.json](./270561-num-sama.json) |
 | Numachina | 350412 | [350412-numachina.json](./350412-numachina.json) |
 | Numan Athletics | 39966 | [39966-numan-athletics.json](./39966-numan-athletics.json) |
-| Numantia | 73075 | [73075-numantia.json](./73075-numantia.json) |
 | Numanuin | 235364 | [235364-numanuin.json](./235364-numanuin.json) |
 | Numb | 127444 | [127444-numb.json](./127444-numb.json) |
 | Numb Nimbus | 271183 | [271183-numb-nimbus.json](./271183-numb-nimbus.json) |
