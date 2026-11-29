@@ -2384,7 +2384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Vanilla Syndrome | 91933 | [91933-mahjong-vanilla-syndrome.json](./91933-mahjong-vanilla-syndrome.json) |
 | Mahjong Venice Mystery Classic | 99179 | [99179-mahjong-venice-mystery-classic.json](./99179-mahjong-venice-mystery-classic.json) |
 | Mahjong Village | 181531 | [181531-mahjong-village.json](./181531-mahjong-village.json) |
-| Mahjong VR | 61605 | [61605-mahjong-vr.json](./61605-mahjong-vr.json) |
 | Mahjong Wisdom | 67175 | [67175-mahjong-wisdom.json](./67175-mahjong-wisdom.json) |
 | Mahjong Wonders | 232490 | [232490-mahjong-wonders.json](./232490-mahjong-wonders.json) |
 | Mahjong Woods | 255507 | [255507-mahjong-woods.json](./255507-mahjong-woods.json) |
@@ -2918,7 +2917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Make A Scene: Safari | 99897 | [99897-make-a-scene-safari.json](./99897-make-a-scene-safari.json) |
 | Make a Scene: Transport | 103120 | [103120-make-a-scene-transport.json](./103120-make-a-scene-transport.json) |
 | Make a Scene: Under the Sea | 101073 | [101073-make-a-scene-under-the-sea.json](./101073-make-a-scene-under-the-sea.json) |
-| Make a word! | 55755 | [55755-make-a-word.json](./55755-make-a-word.json) |
 | Make America Great Again | 36447 | [36447-make-america-great-again.json](./36447-make-america-great-again.json) |
 | Make America Great Again: The Trump Presidency | 31663 | [31663-make-america-great-again-the-trump-presidency.json](./31663-make-america-great-again-the-trump-presidency.json) |
 | Make Border Great Again! | 74345 | [74345-make-border-great-again.json](./74345-make-border-great-again.json) |
@@ -5194,7 +5192,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marshmallow Marvin: Grimvault | 339551 | [339551-marshmallow-marvin-grimvault.json](./339551-marshmallow-marvin-grimvault.json) |
 | Marshmallow Marvin: Templestone | 336928 | [336928-marshmallow-marvin-templestone.json](./336928-marshmallow-marvin-templestone.json) |
 | Marshmallow Marvin: Timberfall | 349821 | [349821-marshmallow-marvin-timberfall.json](./349821-marshmallow-marvin-timberfall.json) |
-| Marshmallow Melee | 67600 | [67600-marshmallow-melee.json](./67600-marshmallow-melee.json) |
 | Marshmallow Nights | 177833 | [177833-marshmallow-nights.json](./177833-marshmallow-nights.json) |
 | Marshmallow Penguins VR | 185433 | [185433-marshmallow-penguins-vr.json](./185433-marshmallow-penguins-vr.json) |
 | Marshmallow Tank | 132572 | [132572-marshmallow-tank.json](./132572-marshmallow-tank.json) |
@@ -10091,7 +10088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memetown USA | 108002 | [108002-memetown-usa.json](./108002-memetown-usa.json) |
 | Memetric: Classic | 239562 | [239562-memetric-classic.json](./239562-memetric-classic.json) |
 | Memetric: Final Lifeforms | 153213 | [153213-memetric-final-lifeforms.json](./153213-memetric-final-lifeforms.json) |
-| Memetyper | 67926 | [67926-memetyper.json](./67926-memetyper.json) |
 | MemGame | 128641 | [128641-memgame.json](./128641-memgame.json) |
 | MemGrid | 408104 | [408104-memgrid.json](./408104-memgrid.json) |
 | MeMic | 333327 | [333327-memic.json](./333327-memic.json) |
@@ -11066,7 +11062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mesopotamia | 428401 | [428401-mesopotamia.json](./428401-mesopotamia.json) |
 | Mesopotamia: The Game | 359928 | [359928-mesopotamia-the-game.json](./359928-mesopotamia-the-game.json) |
 | Mesorift Survival | 350403 | [350403-mesorift-survival.json](./350403-mesorift-survival.json) |
-| Mesozoica | 57084 | [57084-mesozoica.json](./57084-mesozoica.json) |
 | Mesozoikum | 161622 | [161622-mesozoikum.json](./161622-mesozoikum.json) |
 | Mess | 346896 | [346896-mess.json](./346896-mess.json) |
 | Mess Adventures | 153329 | [153329-mess-adventures.json](./153329-mess-adventures.json) |
@@ -11352,7 +11347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metal Max 2 | 37929 | [37929-metal-max-2.json](./37929-metal-max-2.json) |
 | Metal Max 2 Kai | 49690 | [49690-metal-max-2-kai.json](./49690-metal-max-2-kai.json) |
 | Metal Max 2: Reloaded | 65858 | [65858-metal-max-2-reloaded.json](./65858-metal-max-2-reloaded.json) |
-| Metal Max 3 | 66922 | [66922-metal-max-3.json](./66922-metal-max-3.json) |
 | Metal Max 4: Moonlight Diva | 63165 | [63165-metal-max-4-moonlight-diva.json](./63165-metal-max-4-moonlight-diva.json) |
 | Metal Max Balls | 249310 | [249310-metal-max-balls.json](./249310-metal-max-balls.json) |
 | Metal Max Returns | 38373 | [38373-metal-max-returns.json](./38373-metal-max-returns.json) |
@@ -11473,7 +11467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metal Tales: Fury of the Guitar Gods | 34080 | [34080-metal-tales-fury-of-the-guitar-gods.json](./34080-metal-tales-fury-of-the-guitar-gods.json) |
 | Metal Tales: Overkill | 149692 | [149692-metal-tales-overkill.json](./149692-metal-tales-overkill.json) |
 | Metal Thunder | 320475 | [320475-metal-thunder.json](./320475-metal-thunder.json) |
-| Metal Torrent | 67703 | [67703-metal-torrent.json](./67703-metal-torrent.json) |
 | Metal Toy Excavator | 336842 | [336842-metal-toy-excavator.json](./336842-metal-toy-excavator.json) |
 | Metal Undergrowth | 372428 | [372428-metal-undergrowth.json](./372428-metal-undergrowth.json) |
 | Metal Unit | 125038 | [125038-metal-unit.json](./125038-metal-unit.json) |
@@ -16928,7 +16921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Modercai Bowling | 321235 | [321235-modercai-bowling.json](./321235-modercai-bowling.json) |
 | Moderium | 127214 | [127214-moderium.json](./127214-moderium.json) |
 | Modern Air Combat: Beyond Visual Range | 264797 | [264797-modern-air-combat-beyond-visual-range.json](./264797-modern-air-combat-beyond-visual-range.json) |
-| Modern Air Power | 59315 | [59315-modern-air-power.json](./59315-modern-air-power.json) |
 | Modern and Retro Bundle | 331538 | [331538-modern-and-retro-bundle.json](./331538-modern-and-retro-bundle.json) |
 | Modern Arena | 394359 | [394359-modern-arena.json](./394359-modern-arena.json) |
 | Modern Assault Tanks | 155026 | [155026-modern-assault-tanks.json](./155026-modern-assault-tanks.json) |
