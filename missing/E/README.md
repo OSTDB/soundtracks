@@ -203,7 +203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ear Hockey, a Microsoft Garage Project | 210740 | [210740-ear-hockey-a-microsoft-garage-project.json](./210740-ear-hockey-a-microsoft-garage-project.json) |
 | Earache: Extreme Metal Racing | 72596 | [72596-earache-extreme-metal-racing.json](./72596-earache-extreme-metal-racing.json) |
 | Eardis: Revolution Force | 112893 | [112893-eardis-revolution-force.json](./112893-eardis-revolution-force.json) |
-| Eared Hero | 68194 | [68194-eared-hero.json](./68194-eared-hero.json) |
 | Earl Bobby is looking for his Balls | 78686 | [78686-earl-bobby-is-looking-for-his-balls.json](./78686-earl-bobby-is-looking-for-his-balls.json) |
 | Earl Bobby is looking for his Shoes | 93317 | [93317-earl-bobby-is-looking-for-his-shoes.json](./93317-earl-bobby-is-looking-for-his-shoes.json) |
 | Earl Grey | 181711 | [181711-earl-grey.json](./181711-earl-grey.json) |
@@ -785,7 +784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ebonstar | 57627 | [57627-ebonstar.json](./57627-ebonstar.json) |
 | Ebontale | 179184 | [179184-ebontale.json](./179184-ebontale.json) |
 | Ebony | 129919 | [129919-ebony.json](./129919-ebony.json) |
-| Ebony Spire: Heresy | 74239 | [74239-ebony-spire-heresy.json](./74239-ebony-spire-heresy.json) |
 | Ebuc | 83890 | [83890-ebuc.json](./83890-ebuc.json) |
 | Ebullition LBVR | 121769 | [121769-ebullition-lbvr.json](./121769-ebullition-lbvr.json) |
 | Eburnean | 98296 | [98296-eburnean.json](./98296-eburnean.json) |
@@ -2258,7 +2256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Sorrado Speedway | 307402 | [307402-el-sorrado-speedway.json](./307402-el-sorrado-speedway.json) |
 | El Stompo | 333925 | [333925-el-stompo.json](./333925-el-stompo.json) |
 | El Taco Diablo | 115127 | [115127-el-taco-diablo.json](./115127-el-taco-diablo.json) |
-| El Tango de la Muerte | 68838 | [68838-el-tango-de-la-muerte.json](./68838-el-tango-de-la-muerte.json) |
 | El Tesoro de Isla Alcachofa | 94443 | [94443-el-tesoro-de-isla-alcachofa.json](./94443-el-tesoro-de-isla-alcachofa.json) |
 | El Tigre: The Adventures of Manny Rivera | 264869 | [264869-el-tigre-the-adventures-of-manny-rivera.json](./264869-el-tigre-the-adventures-of-manny-rivera.json) |
 | El Velo: Hell Has No Limits | 427868 | [427868-el-velo-hell-has-no-limits.json](./427868-el-velo-hell-has-no-limits.json) |
@@ -2332,7 +2329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elden Sword | 371122 | [371122-elden-sword.json](./371122-elden-sword.json) |
 | Elden: Path of the Forgotten | 95139 | [95139-elden-path-of-the-forgotten.json](./95139-elden-path-of-the-forgotten.json) |
 | Elder Blaze | 242709 | [242709-elder-blaze.json](./242709-elder-blaze.json) |
-| Elder Chaos | 74564 | [74564-elder-chaos.json](./74564-elder-chaos.json) |
 | Elder Gate | 166660 | [166660-elder-gate.json](./166660-elder-gate.json) |
 | Elder Gods Simulator | 285360 | [285360-elder-gods-simulator.json](./285360-elder-gods-simulator.json) |
 | Elder Goo | 114737 | [114737-elder-goo.json](./114737-elder-goo.json) |
@@ -2886,7 +2882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevator Zero | 287996 | [287996-elevator-zero.json](./287996-elevator-zero.json) |
 | Elevator: Avici | 411906 | [411906-elevator-avici.json](./411906-elevator-avici.json) |
 | Elevator: Source | 381322 | [381322-elevator-source.json](./381322-elevator-source.json) |
-| Elevator... to the Moon! | 69457 | [69457-elevator-to-the-moon.json](./69457-elevator-to-the-moon.json) |
 | Elevator...to the Moon!: Turbo Champion's Edition | 115468 | [115468-elevator-to-the-moon-turbo-champions-edition.json](./115468-elevator-to-the-moon-turbo-champions-edition.json) |
 | Elevators | 67007 | [67007-elevators.json](./67007-elevators.json) |
 | Elevators Amiss | 57580 | [57580-elevators-amiss.json](./57580-elevators-amiss.json) |
@@ -3520,6 +3515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emerald & Mrs. Ghost: The Ship that Never Returns | 113591 | [113591-emerald-and-mrs-ghost-the-ship-that-never-returns.json](./113591-emerald-and-mrs-ghost-the-ship-that-never-returns.json) |
 | Emerald Ambush | 257295 | [257295-emerald-ambush.json](./257295-emerald-ambush.json) |
 | Emerald Bathhouse | 268776 | [268776-emerald-bathhouse.json](./268776-emerald-bathhouse.json) |
+| Emerald Battle Paradise | 430694 | [430694-emerald-battle-paradise.json](./430694-emerald-battle-paradise.json) |
 | Emerald Blue | 376361 | [376361-emerald-blue.json](./376361-emerald-blue.json) |
 | Emerald Caravan | 279139 | [279139-emerald-caravan.json](./279139-emerald-caravan.json) |
 | Emerald City | 257139 | [257139-emerald-city.json](./257139-emerald-city.json) |
@@ -5478,7 +5474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EpochStar | 395400 | [395400-epochstar.json](./395400-epochstar.json) |
 | Epocria | 137409 | [137409-epocria.json](./137409-epocria.json) |
 | Epolevne | 176355 | [176355-epolevne.json](./176355-epolevne.json) |
-| Eponymous | 74257 | [74257-eponymous.json](./74257-eponymous.json) |
 | Epopy | 74733 | [74733-epopy.json](./74733-epopy.json) |
 | Epos 11 | 355525 | [355525-epos-11.json](./355525-epos-11.json) |
 | Epos Survivors | 372688 | [372688-epos-survivors.json](./372688-epos-survivors.json) |
@@ -5494,7 +5489,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epsilon Hyperpunk | 423888 | [423888-epsilon-hyperpunk.json](./423888-epsilon-hyperpunk.json) |
 | Epsilon Jump Prime | 74533 | [74533-epsilon-jump-prime.json](./74533-epsilon-jump-prime.json) |
 | Epsilon Protocol | 342277 | [342277-epsilon-protocol.json](./342277-epsilon-protocol.json) |
-| Epsilon Tahari: Reign of the Machines | 69736 | [69736-epsilon-tahari-reign-of-the-machines.json](./69736-epsilon-tahari-reign-of-the-machines.json) |
 | Epsilon wars | 167296 | [167296-epsilon-wars.json](./167296-epsilon-wars.json) |
 | Epsilon Zero | 424499 | [424499-epsilon-zero.json](./424499-epsilon-zero.json) |
 | Epstein | 284575 | [284575-epstein.json](./284575-epstein.json) |
@@ -9120,7 +9114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exorcism Agency | 355208 | [355208-exorcism-agency.json](./355208-exorcism-agency.json) |
 | Exorcism Express | 181153 | [181153-exorcism-express.json](./181153-exorcism-express.json) |
 | Exorcism Ritual | 231177 | [231177-exorcism-ritual.json](./231177-exorcism-ritual.json) |
-| Exorcism: Case Zero | 72489 | [72489-exorcism-case-zero.json](./72489-exorcism-case-zero.json) |
 | Exorcism:Nuo Rituals | 390564 | [390564-exorcism-nuo-rituals.json](./390564-exorcism-nuo-rituals.json) |
 | Exorcismus: Vade Retro Satana | 431719 | [431719-exorcismus-vade-retro-satana.json](./431719-exorcismus-vade-retro-satana.json) |
 | Exorcist | 200360 | [200360-exorcist.json](./200360-exorcist.json) |
