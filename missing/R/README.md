@@ -23,7 +23,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | R_sin | 117787 | [117787-r-sin.json](./117787-r-sin.json) |
 | R-Ack | 260101 | [260101-r-ack.json](./260101-r-ack.json) |
 | R-Beta | 225617 | [225617-r-beta.json](./225617-r-beta.json) |
-| R-Coil | 68792 | [68792-r-coil.json](./68792-r-coil.json) |
 | R-Draw | 108857 | [108857-r-draw.json](./108857-r-draw.json) |
 | R-Gear | 241250 | [241250-r-gear.json](./241250-r-gear.json) |
 | R-Lyke: Reverse | 238568 | [238568-r-lyke-reverse.json](./238568-r-lyke-reverse.json) |
@@ -3166,7 +3165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reach Your Destiny | 297797 | [297797-reach-your-destiny.json](./297797-reach-your-destiny.json) |
 | Reach: SOS | 143138 | [143138-reach-sos.json](./143138-reach-sos.json) |
 | Reachin' Pichin | 322826 | [322826-reachin-pichin.json](./322826-reachin-pichin.json) |
-| Reaching for Petals: VR Edition | 68664 | [68664-reaching-for-petals-vr-edition.json](./68664-reaching-for-petals-vr-edition.json) |
 | Reaching the Seven: Asteroids | 178627 | [178627-reaching-the-seven-asteroids.json](./178627-reaching-the-seven-asteroids.json) |
 | React Wars | 392959 | [392959-react-wars.json](./392959-react-wars.json) |
 | React-O-Matic | 262506 | [262506-react-o-matic.json](./262506-react-o-matic.json) |
@@ -5099,7 +5097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Refence | 333244 | [333244-refence.json](./333244-refence.json) |
 | Referee Life Simulator 2026 | 373192 | [373192-referee-life-simulator-2026.json](./373192-referee-life-simulator-2026.json) |
 | Referee Simulator | 171818 | [171818-referee-simulator.json](./171818-referee-simulator.json) |
-| Reficul | 74504 | [74504-reficul.json](./74504-reficul.json) |
 | Reficul 666 | 151432 | [151432-reficul-666.json](./151432-reficul-666.json) |
 | Refidenptio | 258988 | [258988-refidenptio.json](./258988-refidenptio.json) |
 | Refight: Burning Engine | 110765 | [110765-refight-burning-engine.json](./110765-refight-burning-engine.json) |
@@ -5427,6 +5424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reindeer Racing | 340708 | [340708-reindeer-racing.json](./340708-reindeer-racing.json) |
 | Reindeer Rescue | 68708 | [68708-reindeer-rescue.json](./68708-reindeer-rescue.json) |
 | Reindeer Rescue | 80355 | [80355-reindeer-rescue.json](./80355-reindeer-rescue.json) |
+| Reindeer Ridge Run | 431843 | [431843-reindeer-ridge-run.json](./431843-reindeer-ridge-run.json) |
 | Reindeer Story | 211798 | [211798-reindeer-story.json](./211798-reindeer-story.json) |
 | Reine des Fleurs | 86190 | [86190-reine-des-fleurs.json](./86190-reine-des-fleurs.json) |
 | Reiner Knizia Tigris & Euphrates | 103574 | [103574-reiner-knizia-tigris-and-euphrates.json](./103574-reiner-knizia-tigris-and-euphrates.json) |
@@ -6406,6 +6404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil 0 | 15108 | [15108-resident-evil-0.json](./15108-resident-evil-0.json) |
 | Resident Evil 0: Complete Costume Pack | 261040 | [261040-resident-evil-0-complete-costume-pack.json](./261040-resident-evil-0-complete-costume-pack.json) |
 | Resident Evil 0: Demake | 407906 | [407906-resident-evil-0-demake.json](./407906-resident-evil-0-demake.json) |
+| Resident Evil 0: Fan Design T-shirt Pack | 431709 | [431709-resident-evil-0-fan-design-t-shirt-pack.json](./431709-resident-evil-0-fan-design-t-shirt-pack.json) |
 | Resident Evil 1: Roku's cut | 325945 | [325945-resident-evil-1-rokus-cut.json](./325945-resident-evil-1-rokus-cut.json) |
 | Resident Evil 1.5 | 129858 | [129858-resident-evil-1-5.json](./129858-resident-evil-1-5.json) |
 | Resident Evil 1.5: Battle Coliseum | 400424 | [400424-resident-evil-1-5-battle-coliseum.json](./400424-resident-evil-1-5-battle-coliseum.json) |
@@ -6824,7 +6823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resurgence | 138985 | [138985-resurgence.json](./138985-resurgence.json) |
 | Resurgence | 56594 | [56594-resurgence.json](./56594-resurgence.json) |
 | Resurgence of the Storm | 282398 | [282398-resurgence-of-the-storm.json](./282398-resurgence-of-the-storm.json) |
-| Resurgence: Earth United | 71193 | [71193-resurgence-earth-united.json](./71193-resurgence-earth-united.json) |
 | Resurgent | 177565 | [177565-resurgent.json](./177565-resurgent.json) |
 | Resurrect | 272729 | [272729-resurrect.json](./272729-resurrect.json) |
 | Resurrection | 284263 | [284263-resurrection.json](./284263-resurrection.json) |
@@ -6957,6 +6955,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro Cut | 340696 | [340696-retro-cut.json](./340696-retro-cut.json) |
 | Retro Defense | 38701 | [38701-retro-defense.json](./38701-retro-defense.json) |
 | Retro Derby | 202047 | [202047-retro-derby.json](./202047-retro-derby.json) |
+| Retro District: Game Store Simulator | 431864 | [431864-retro-district-game-store-simulator.json](./431864-retro-district-game-store-simulator.json) |
 | Retro Drift | 128222 | [128222-retro-drift.json](./128222-retro-drift.json) |
 | Retro Drive | 220686 | [220686-retro-drive.json](./220686-retro-drive.json) |
 | Retro Drive: Revamped | 318289 | [318289-retro-drive-revamped.json](./318289-retro-drive-revamped.json) |
@@ -8228,6 +8227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ricochet Ranger | 183626 | [183626-ricochet-ranger.json](./183626-ricochet-ranger.json) |
 | Ricochet Raven | 370668 | [370668-ricochet-raven.json](./370668-ricochet-raven.json) |
 | Ricochet Riders | 404995 | [404995-ricochet-riders.json](./404995-ricochet-riders.json) |
+| Ricochet Rocket | 430690 | [430690-ricochet-rocket.json](./430690-ricochet-rocket.json) |
 | Ricochet Rodeo | 223419 | [223419-ricochet-rodeo.json](./223419-ricochet-rodeo.json) |
 | Ricochet Squad | 364403 | [364403-ricochet-squad.json](./364403-ricochet-squad.json) |
 | Ricochet Theory | 57736 | [57736-ricochet-theory.json](./57736-ricochet-theory.json) |
@@ -8419,7 +8419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ride: Yamaha Historical Bikes | 168487 | [168487-ride-yamaha-historical-bikes.json](./168487-ride-yamaha-historical-bikes.json) |
 | Ridegear Guybrave | 70904 | [70904-ridegear-guybrave.json](./70904-ridegear-guybrave.json) |
 | Ridegear Guybrave II | 70903 | [70903-ridegear-guybrave-ii.json](./70903-ridegear-guybrave-ii.json) |
-| RideOp | 72415 | [72415-rideop.json](./72415-rideop.json) |
 | RideOp - VR Thrill Ride Experience | 111766 | [111766-rideop-vr-thrill-ride-experience.json](./111766-rideop-vr-thrill-ride-experience.json) |
 | RideOp: New Heights - Expansion pack | 226950 | [226950-rideop-new-heights-expansion-pack.json](./226950-rideop-new-heights-expansion-pack.json) |
 | Rider | 87651 | [87651-rider.json](./87651-rider.json) |
@@ -11350,7 +11349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocky Mountain Trophy Hunter 2 - Above the Treeline | 69091 | [69091-rocky-mountain-trophy-hunter-2-above-the-treeline.json](./69091-rocky-mountain-trophy-hunter-2-above-the-treeline.json) |
 | Rocky Mountain Trophy Hunter 2003 | 51362 | [51362-rocky-mountain-trophy-hunter-2003.json](./51362-rocky-mountain-trophy-hunter-2003.json) |
 | Rocky Mountain Trophy Hunter 3 | 71733 | [71733-rocky-mountain-trophy-hunter-3.json](./71733-rocky-mountain-trophy-hunter-3.json) |
-| Rocky Mountain Trophy Hunter: Alaskan Expedition | 69084 | [69084-rocky-mountain-trophy-hunter-alaskan-expedition.json](./69084-rocky-mountain-trophy-hunter-alaskan-expedition.json) |
 | Rocky Mountain Trophy Hunter: Alaskan Expedition | 69094 | [69094-rocky-mountain-trophy-hunter-alaskan-expedition.json](./69094-rocky-mountain-trophy-hunter-alaskan-expedition.json) |
 | Rocky Mountain: Trophy Hunter | 249158 | [249158-rocky-mountain-trophy-hunter.json](./249158-rocky-mountain-trophy-hunter.json) |
 | Rocky Mountain: Trophy Hunter | 49946 | [49946-rocky-mountain-trophy-hunter.json](./49946-rocky-mountain-trophy-hunter.json) |
@@ -11615,7 +11613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Process | 427987 | [427987-rogue-process.json](./427987-rogue-process.json) |
 | Rogue Production Facility | 156899 | [156899-rogue-production-facility.json](./156899-rogue-production-facility.json) |
 | Rogue Quest | 402511 | [402511-rogue-quest.json](./402511-rogue-quest.json) |
-| Rogue Quest: The Vault of the Lost Tyrant | 74358 | [74358-rogue-quest-the-vault-of-the-lost-tyrant.json](./74358-rogue-quest-the-vault-of-the-lost-tyrant.json) |
 | Rogue Raccoon | 358356 | [358356-rogue-raccoon.json](./358356-rogue-raccoon.json) |
 | Rogue Racer | 273785 | [273785-rogue-racer.json](./273785-rogue-racer.json) |
 | Rogue Racing: PinkSlip | 234322 | [234322-rogue-racing-pinkslip.json](./234322-rogue-racing-pinkslip.json) |
@@ -12276,7 +12273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Romance of the Three Kingdoms IV: Wall of Fire | 350298 | [350298-romance-of-the-three-kingdoms-iv-wall-of-fire.json](./350298-romance-of-the-three-kingdoms-iv-wall-of-fire.json) |
 | Romance of the Three Kingdoms IV: Wall of Fire | 350561 | [350561-romance-of-the-three-kingdoms-iv-wall-of-fire.json](./350561-romance-of-the-three-kingdoms-iv-wall-of-fire.json) |
 | Romance of the Three Kingdoms IV: Wall of Fire | 7040 | [7040-romance-of-the-three-kingdoms-iv-wall-of-fire.json](./7040-romance-of-the-three-kingdoms-iv-wall-of-fire.json) |
-| Romance of the Three Kingdoms IX with Power Up Kit | 74684 | [74684-romance-of-the-three-kingdoms-ix-with-power-up-kit.json](./74684-romance-of-the-three-kingdoms-ix-with-power-up-kit.json) |
 | Romance of the Three Kingdoms IX: Power Up Kit | 350632 | [350632-romance-of-the-three-kingdoms-ix-power-up-kit.json](./350632-romance-of-the-three-kingdoms-ix-power-up-kit.json) |
 | Romance of the Three Kingdoms Maker | 34575 | [34575-romance-of-the-three-kingdoms-maker.json](./34575-romance-of-the-three-kingdoms-maker.json) |
 | Romance of the Three Kingdoms V with Power Up Kit | 91115 | [91115-romance-of-the-three-kingdoms-v-with-power-up-kit.json](./91115-romance-of-the-three-kingdoms-v-with-power-up-kit.json) |
@@ -13798,7 +13794,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugby League Raw | 385080 | [385080-rugby-league-raw.json](./385080-rugby-league-raw.json) |
 | Rugby League Riot | 274478 | [274478-rugby-league-riot.json](./274478-rugby-league-riot.json) |
 | Rugby League Team Manager 2015 | 35315 | [35315-rugby-league-team-manager-2015.json](./35315-rugby-league-team-manager-2015.json) |
-| Rugby League Team Manager 2018 | 68707 | [68707-rugby-league-team-manager-2018.json](./68707-rugby-league-team-manager-2018.json) |
 | Rugby League Team Manager 4 | 324617 | [324617-rugby-league-team-manager-4.json](./324617-rugby-league-team-manager-4.json) |
 | Rugby Manager | 126086 | [126086-rugby-manager.json](./126086-rugby-manager.json) |
 | Rugby Nations 15 | 194164 | [194164-rugby-nations-15.json](./194164-rugby-nations-15.json) |
