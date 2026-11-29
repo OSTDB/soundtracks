@@ -406,7 +406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mad Dog McCree: Gunslinger Pack | 78300 | [78300-mad-dog-mccree-gunslinger-pack.json](./78300-mad-dog-mccree-gunslinger-pack.json) |
 | Mad Dojo | 29627 | [29627-mad-dojo.json](./29627-mad-dojo.json) |
 | Mad Donna | 40366 | [40366-mad-donna.json](./40366-mad-donna.json) |
-| Mad Driver | 55708 | [55708-mad-driver.json](./55708-mad-driver.json) |
 | Mad Dvizhuha: Benzovoz | 425906 | [425906-mad-dvizhuha-benzovoz.json](./425906-mad-dvizhuha-benzovoz.json) |
 | Mad Ever After | 412748 | [412748-mad-ever-after.json](./412748-mad-ever-after.json) |
 | Mad Evolution: Idle Merge | 422943 | [422943-mad-evolution-idle-merge.json](./422943-mad-evolution-idle-merge.json) |
@@ -3057,7 +3056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Making History: The Calm & the Storm - Gold Edition | 25516 | [25516-making-history-the-calm-and-the-storm-gold-edition.json](./25516-making-history-the-calm-and-the-storm-gold-edition.json) |
 | Making History: The Great War | 17085 | [17085-making-history-the-great-war.json](./17085-making-history-the-great-war.json) |
 | Making History: The Great War - The Red Army | 170808 | [170808-making-history-the-great-war-the-red-army.json](./170808-making-history-the-great-war-the-red-army.json) |
-| Making History: The Second World War | 54805 | [54805-making-history-the-second-world-war.json](./54805-making-history-the-second-world-war.json) |
 | Making History: The World Wars | 54214 | [54214-making-history-the-world-wars.json](./54214-making-history-the-world-wars.json) |
 | Making it Home | 123463 | [123463-making-it-home.json](./123463-making-it-home.json) |
 | Making Lovely | 387501 | [387501-making-lovely.json](./387501-making-lovely.json) |
@@ -3287,6 +3285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mami no Doki-doki Tiro Finale | 56759 | [56759-mami-no-doki-doki-tiro-finale.json](./56759-mami-no-doki-doki-tiro-finale.json) |
 | Mamirin | 65618 | [65618-mamirin.json](./65618-mamirin.json) |
 | Mamiya | 145621 | [145621-mamiya.json](./145621-mamiya.json) |
+| Mamiya: A Shared Illusion of the World's End | 418819 | [418819-mamiya-a-shared-illusion-of-the-worlds-end.json](./418819-mamiya-a-shared-illusion-of-the-worlds-end.json) |
 | Mamiya: Complete Collection | 405491 | [405491-mamiya-complete-collection.json](./405491-mamiya-complete-collection.json) |
 | Mamiya: DoomsDayDreams | 277669 | [277669-mamiya-doomsdaydreams.json](./277669-mamiya-doomsdaydreams.json) |
 | Mamiya: Downfall | 368583 | [368583-mamiya-downfall.json](./368583-mamiya-downfall.json) |
@@ -5718,7 +5717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Masked Chain Dance | 221580 | [221580-masked-chain-dance.json](./221580-masked-chain-dance.json) |
 | Masked Devourer | 329427 | [329427-masked-devourer.json](./329427-masked-devourer.json) |
 | Masked Forces | 30527 | [30527-masked-forces.json](./30527-masked-forces.json) |
-| Masked Forces 2: Mystic Demons | 55523 | [55523-masked-forces-2-mystic-demons.json](./55523-masked-forces-2-mystic-demons.json) |
 | Masked Forces: Zombie Survival | 41909 | [41909-masked-forces-zombie-survival.json](./41909-masked-forces-zombie-survival.json) |
 | Masked io | 288932 | [288932-masked-io.json](./288932-masked-io.json) |
 | Masked Ninja Action | 164702 | [164702-masked-ninja-action.json](./164702-masked-ninja-action.json) |
@@ -7295,7 +7293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze Rescue | 28381 | [28381-maze-rescue.json](./28381-maze-rescue.json) |
 | Maze Revolver | 426677 | [426677-maze-revolver.json](./426677-maze-revolver.json) |
 | Maze Roller | 32203 | [32203-maze-roller.json](./32203-maze-roller.json) |
-| Maze Run VR | 55416 | [55416-maze-run-vr.json](./55416-maze-run-vr.json) |
 | Maze Runner | 203741 | [203741-maze-runner.json](./203741-maze-runner.json) |
 | Maze Runner | 72108 | [72108-maze-runner.json](./72108-maze-runner.json) |
 | Maze Runner II | 242690 | [242690-maze-runner-ii.json](./242690-maze-runner-ii.json) |
@@ -12793,7 +12790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mid-Death Crisis | 295495 | [295495-mid-death-crisis.json](./295495-mid-death-crisis.json) |
 | Mid-Garts | 41651 | [41651-mid-garts.json](./41651-mid-garts.json) |
 | Mida's Adventure | 203611 | [203611-midas-adventure.json](./203611-midas-adventure.json) |
-| Midair | 55115 | [55115-midair.json](./55115-midair.json) |
 | Midair 2 | 133680 | [133680-midair-2.json](./133680-midair-2.json) |
 | Midara na Mahoutsukai to Kyuuseishu | 194482 | [194482-midara-na-mahoutsukai-to-kyuuseishu.json](./194482-midara-na-mahoutsukai-to-kyuuseishu.json) |
 | Midas | 338837 | [338837-midas.json](./338837-midas.json) |
