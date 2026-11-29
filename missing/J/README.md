@@ -492,7 +492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jake Power: Policeman | 123329 | [123329-jake-power-policeman.json](./123329-jake-power-policeman.json) |
 | Jake's Apple Harvest | 258548 | [258548-jakes-apple-harvest.json](./258548-jakes-apple-harvest.json) |
 | Jake's Halloween Night | 216770 | [216770-jakes-halloween-night.json](./216770-jakes-halloween-night.json) |
-| Jake's Love Story | 68331 | [68331-jakes-love-story.json](./68331-jakes-love-story.json) |
 | Jakers: The Adventures of Piggley Winks | 19653 | [19653-jakers-the-adventures-of-piggley-winks.json](./19653-jakers-the-adventures-of-piggley-winks.json) |
 | Jakers! Kart Racing | 268178 | [268178-jakers-kart-racing.json](./268178-jakers-kart-racing.json) |
 | Jaki Crush | 38361 | [38361-jaki-crush.json](./38361-jaki-crush.json) |
@@ -1213,7 +1212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JellyGo! | 419165 | [419165-jellygo.json](./419165-jellygo.json) |
 | JellyKing : Rule The World | 312650 | [312650-jellyking-rule-the-world.json](./312650-jellyking-rule-the-world.json) |
 | JellyMen | 196775 | [196775-jellymen.json](./196775-jellymen.json) |
-| JellyNoid | 74652 | [74652-jellynoid.json](./74652-jellynoid.json) |
 | Jellyphant escape | 115974 | [115974-jellyphant-escape.json](./115974-jellyphant-escape.json) |
 | JellyStar | 392090 | [392090-jellystar.json](./392090-jellystar.json) |
 | Jellyx | 120164 | [120164-jellyx.json](./120164-jellyx.json) |
@@ -1518,7 +1516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetman Fly Adventure | 169549 | [169549-jetman-fly-adventure.json](./169549-jetman-fly-adventure.json) |
 | JetMan Galactic | 241874 | [241874-jetman-galactic.json](./241874-jetman-galactic.json) |
 | Jetman Hero: Jetpack Shooter | 223553 | [223553-jetman-hero-jetpack-shooter.json](./223553-jetman-hero-jetpack-shooter.json) |
-| JetmanGo | 68467 | [68467-jetmango.json](./68467-jetmango.json) |
 | Jetpac | 187877 | [187877-jetpac.json](./187877-jetpac.json) |
 | Jetpac | 7851 | [7851-jetpac.json](./7851-jetpac.json) |
 | Jetpac Refuelled | 7854 | [7854-jetpac-refuelled.json](./7854-jetpac-refuelled.json) |
@@ -1598,7 +1595,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jettomero: Hero of the Universe | 69382 | [69382-jettomero-hero-of-the-universe.json](./69382-jettomero-hero-of-the-universe.json) |
 | JetTurbo | 261865 | [261865-jetturbo.json](./261865-jetturbo.json) |
 | JetWireClimber | 312166 | [312166-jetwireclimber.json](./312166-jetwireclimber.json) |
-| JetX | 74511 | [74511-jetx.json](./74511-jetx.json) |
 | JetX Racing | 115476 | [115476-jetx-racing.json](./115476-jetx-racing.json) |
 | JetX: Space Edition | 118333 | [118333-jetx-space-edition.json](./118333-jetx-space-edition.json) |
 | Jetz Rampage 4: Revenge | 361279 | [361279-jetz-rampage-4-revenge.json](./361279-jetz-rampage-4-revenge.json) |
@@ -2236,7 +2232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jikkyou Keiba Simulation: Stable Star | 37847 | [37847-jikkyou-keiba-simulation-stable-star.json](./37847-jikkyou-keiba-simulation-stable-star.json) |
 | Jikkyou Oshaberi Parodius | 38390 | [38390-jikkyou-oshaberi-parodius.json](./38390-jikkyou-oshaberi-parodius.json) |
 | Jikkyou Oshaberi Parodius: Forever With Me | 45458 | [45458-jikkyou-oshaberi-parodius-forever-with-me.json](./45458-jikkyou-oshaberi-parodius-forever-with-me.json) |
-| Jikkyou Pawafuru Major League | 69275 | [69275-jikkyou-pawafuru-major-league.json](./69275-jikkyou-pawafuru-major-league.json) |
 | Jikkyou Pawafuru Major League 2009 | 69266 | [69266-jikkyou-pawafuru-major-league-2009.json](./69266-jikkyou-pawafuru-major-league-2009.json) |
 | Jikkyou Pawafuru Pro Yakyuu '96 | 384770 | [384770-jikkyou-pawafuru-pro-yakyuu-96.json](./384770-jikkyou-pawafuru-pro-yakyuu-96.json) |
 | Jikkyou Pawafuru Pro Yakyuu '96: Kaimaku-ban | 42644 | [42644-jikkyou-pawafuru-pro-yakyuu-96-kaimaku-ban.json](./42644-jikkyou-pawafuru-pro-yakyuu-96-kaimaku-ban.json) |
@@ -3370,7 +3365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jstris | 137955 | [137955-jstris.json](./137955-jstris.json) |
 | JTAC Beats | 294960 | [294960-jtac-beats.json](./294960-jtac-beats.json) |
 | JTron | 281144 | [281144-jtron.json](./281144-jtron.json) |
-| Ju | 74382 | [74382-ju.json](./74382-ju.json) |
 | Ju Ju Densetsu | 40202 | [40202-ju-ju-densetsu.json](./40202-ju-ju-densetsu.json) |
 | Ju-men: Cursed Masks | 389845 | [389845-ju-men-cursed-masks.json](./389845-ju-men-cursed-masks.json) |
 | Ju-on: The Grudge | 4945 | [4945-ju-on-the-grudge.json](./4945-ju-on-the-grudge.json) |
@@ -4741,6 +4735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Pickin' Apples | 426447 | [426447-just-pickin-apples.json](./426447-just-pickin-apples.json) |
 | Just Pizza | 309183 | [309183-just-pizza.json](./309183-just-pizza.json) |
 | Just Place Brain Training One Shot | 371421 | [371421-just-place-brain-training-one-shot.json](./371421-just-place-brain-training-one-shot.json) |
+| Just Place It: Tidy Up the Cozy House | 430680 | [430680-just-place-it-tidy-up-the-cozy-house.json](./430680-just-place-it-tidy-up-the-cozy-house.json) |
 | Just Platformer 100 | 325497 | [325497-just-platformer-100.json](./325497-just-platformer-100.json) |
 | Just Plumbers in Hallowville | 287622 | [287622-just-plumbers-in-hallowville.json](./287622-just-plumbers-in-hallowville.json) |
 | Just Pong | 383077 | [383077-just-pong.json](./383077-just-pong.json) |
