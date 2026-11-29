@@ -428,7 +428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Rush | 242002 | [242002-x-rush.json](./242002-x-rush.json) |
 | X-Sail | 249709 | [249709-x-sail.json](./249709-x-sail.json) |
 | X-Samkok | 328363 | [328363-x-samkok.json](./328363-x-samkok.json) |
-| X-Scape | 67155 | [67155-x-scape.json](./67155-x-scape.json) |
 | X-Sports | 231105 | [231105-x-sports.json](./231105-x-sports.json) |
 | X-Squad | 19423 | [19423-x-squad.json](./19423-x-squad.json) |
 | X-Tactics | 19482 | [19482-x-tactics.json](./19482-x-tactics.json) |
@@ -1145,7 +1144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtremes vs Zombies | 426457 | [426457-xtremes-vs-zombies.json](./426457-xtremes-vs-zombies.json) |
 | Xtrike | 55318 | [55318-xtrike.json](./55318-xtrike.json) |
 | Xtris | 330842 | [330842-xtris.json](./330842-xtris.json) |
-| XType Plus | 61248 | [61248-xtype-plus.json](./61248-xtype-plus.json) |
 | xTypeVersus | 154016 | [154016-xtypeversus.json](./154016-xtypeversus.json) |
 | Xuán Chén Xiāntú | 130928 | [130928-xuan-chen-xiantu.json](./130928-xuan-chen-xiantu.json) |
 | Xuan Dou Zhi Wang | 93555 | [93555-xuan-dou-zhi-wang.json](./93555-xuan-dou-zhi-wang.json) |
