@@ -1469,7 +1469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game Keeper: Somebody Messed Up My Shop! | 420849 | [420849-game-keeper-somebody-messed-up-my-shop.json](./420849-game-keeper-somebody-messed-up-my-shop.json) |
 | Game Kids: Baseball Bash | 334631 | [334631-game-kids-baseball-bash.json](./334631-game-kids-baseball-bash.json) |
 | Game Machine 2 | 346762 | [346762-game-machine-2.json](./346762-game-machine-2.json) |
-| Game Machines: Arcade Casino | 74121 | [74121-game-machines-arcade-casino.json](./74121-game-machines-arcade-casino.json) |
 | Game Market Mayhem | 417159 | [417159-game-market-mayhem.json](./417159-game-market-mayhem.json) |
 | Game Master II | 41747 | [41747-game-master-ii.json](./41747-game-master-ii.json) |
 | Game Master Plus | 115106 | [115106-game-master-plus.json](./115106-game-master-plus.json) |
@@ -2684,7 +2683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaze of the Eyeless | 191089 | [191089-gaze-of-the-eyeless.json](./191089-gaze-of-the-eyeless.json) |
 | Gazed | 393476 | [393476-gazed.json](./393476-gazed.json) |
 | Gazelle in a Winter Coat | 216614 | [216614-gazelle-in-a-winter-coat.json](./216614-gazelle-in-a-winter-coat.json) |
-| Gazillionaire | 69550 | [69550-gazillionaire.json](./69550-gazillionaire.json) |
 | Gazillionaire Deluxe | 70223 | [70223-gazillionaire-deluxe.json](./70223-gazillionaire-deluxe.json) |
 | Gazmatera II: America's Least Wanted | 190029 | [190029-gazmatera-ii-americas-least-wanted.json](./190029-gazmatera-ii-americas-least-wanted.json) |
 | Gazmatera: Return of the Generals | 149039 | [149039-gazmatera-return-of-the-generals.json](./149039-gazmatera-return-of-the-generals.json) |
@@ -3344,7 +3342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Genesys | 83196 | [83196-genesys.json](./83196-genesys.json) |
 | Genesys Dice | 102838 | [102838-genesys-dice.json](./102838-genesys-dice.json) |
 | Genetic | 270663 | [270663-genetic.json](./270663-genetic.json) |
-| Genetic Disaster | 68324 | [68324-genetic-disaster.json](./68324-genetic-disaster.json) |
 | Genetic Drift | 24831 | [24831-genetic-drift.json](./24831-genetic-drift.json) |
 | Genetic Fluff | 152941 | [152941-genetic-fluff.json](./152941-genetic-fluff.json) |
 | Genetic Species | 73458 | [73458-genetic-species.json](./73458-genetic-species.json) |
@@ -6854,7 +6851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God bless, or Goddess | 358972 | [358972-god-bless-or-goddess.json](./358972-god-bless-or-goddess.json) |
 | God Brawl | 258662 | [258662-god-brawl.json](./258662-god-brawl.json) |
 | God Busters: Who watches the Watchers? | 232460 | [232460-god-busters-who-watches-the-watchers.json](./232460-god-busters-who-watches-the-watchers.json) |
-| God Came to the Cave | 70298 | [70298-god-came-to-the-cave.json](./70298-god-came-to-the-cave.json) |
 | God Candle | 428110 | [428110-god-candle.json](./428110-god-candle.json) |
 | God Codex | 423662 | [423662-god-codex.json](./423662-god-codex.json) |
 | God Cop Bad Cop | 157518 | [157518-god-cop-bad-cop.json](./157518-god-cop-bad-cop.json) |
@@ -7313,7 +7309,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Going Live! | 297668 | [297668-going-live.json](./297668-going-live.json) |
 | Going My Way? | 406927 | [406927-going-my-way.json](./406927-going-my-way.json) |
 | Going Nowhere | 410699 | [410699-going-nowhere.json](./410699-going-nowhere.json) |
-| Going Nowhere: The Dream | 74383 | [74383-going-nowhere-the-dream.json](./74383-going-nowhere-the-dream.json) |
 | Going Nuts | 70405 | [70405-going-nuts.json](./70405-going-nuts.json) |
 | Going Once! | 407736 | [407736-going-once.json](./407736-going-once.json) |
 | Going Rogue | 223360 | [223360-going-rogue.json](./223360-going-rogue.json) |
@@ -8543,7 +8538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gormiti: The Masters of the Gorm Island | 137260 | [137260-gormiti-the-masters-of-the-gorm-island.json](./137260-gormiti-the-masters-of-the-gorm-island.json) |
 | Gorn | 41047 | [41047-gorn.json](./41047-gorn.json) |
 | Goro | 59129 | [59129-goro.json](./59129-goro.json) |
-| Goro 2 | 74655 | [74655-goro-2.json](./74655-goro-2.json) |
 | GoRogue | 199795 | [199795-gorogue.json](./199795-gorogue.json) |
 | Goronyan Puzzle: Nyanpi | 243267 | [243267-goronyan-puzzle-nyanpi.json](./243267-goronyan-puzzle-nyanpi.json) |
 | Goroons | 99290 | [99290-goroons.json](./99290-goroons.json) |
@@ -8731,7 +8725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoVenture Micro Business | 31865 | [31865-goventure-micro-business.json](./31865-goventure-micro-business.json) |
 | GoVenture Typing | 117708 | [117708-goventure-typing.json](./117708-goventure-typing.json) |
 | Government Contractors: Arms of Influence | 327249 | [327249-government-contractors-arms-of-influence.json](./327249-government-contractors-arms-of-influence.json) |
-| Government Simulator | 74673 | [74673-government-simulator.json](./74673-government-simulator.json) |
 | Government Simulator 2 | 219407 | [219407-government-simulator-2.json](./219407-government-simulator-2.json) |
 | Government X | 244481 | [244481-government-x.json](./244481-government-x.json) |
 | Governor of Poker | 10374 | [10374-governor-of-poker.json](./10374-governor-of-poker.json) |
@@ -8962,7 +8955,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Granada | 280323 | [280323-granada.json](./280323-granada.json) |
 | Granada | 46209 | [46209-granada.json](./46209-granada.json) |
 | Granado Espada | 16129 | [16129-granado-espada.json](./16129-granado-espada.json) |
-| Granado Espada For SEA | 74387 | [74387-granado-espada-for-sea.json](./74387-granado-espada-for-sea.json) |
 | Granado Espada Japan | 130109 | [130109-granado-espada-japan.json](./130109-granado-espada-japan.json) |
 | Granado Espada M | 197354 | [197354-granado-espada-m.json](./197354-granado-espada-m.json) |
 | GranAge Online | 64192 | [64192-granage-online.json](./64192-granage-online.json) |
