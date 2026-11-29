@@ -64,7 +64,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | L.O.L.: Lack of Love | 45799 | [45799-l-o-l-lack-of-love.json](./45799-l-o-l-lack-of-love.json) |
 | L.OD | 281253 | [281253-l-od.json](./281253-l-od.json) |
 | L.S.D.: Lasting Spiritual Derangement | 174018 | [174018-l-s-d-lasting-spiritual-derangement.json](./174018-l-s-d-lasting-spiritual-derangement.json) |
-| L.S.S | 56675 | [56675-l-s-s.json](./56675-l-s-s.json) |
 | L.S.S II | 220836 | [220836-l-s-s-ii.json](./220836-l-s-s-ii.json) |
 | L'a L'a Cofflhu Fhtagnyaa | 150792 | [150792-la-la-cofflhu-fhtagnyaa.json](./150792-la-la-cofflhu-fhtagnyaa.json) |
 | L'Abbaye des Morts | 270228 | [270228-labbaye-des-morts.json](./270228-labbaye-des-morts.json) |
@@ -819,7 +818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lancaster | 292836 | [292836-lancaster.json](./292836-lancaster.json) |
 | Lancaster | 71943 | [71943-lancaster.json](./71943-lancaster.json) |
 | Lance A Lot | 18948 | [18948-lance-a-lot.json](./18948-lance-a-lot.json) |
-| Lance A Lot: Enhanced Edition | 59258 | [59258-lance-a-lot-enhanced-edition.json](./59258-lance-a-lot-enhanced-edition.json) |
 | Lancelot | 12169 | [12169-lancelot.json](./12169-lancelot.json) |
 | Lancelot: The Silver Knight | 416512 | [416512-lancelot-the-silver-knight.json](./416512-lancelot-the-silver-knight.json) |
 | Lancelot's Hangover : The Quest for the Holy Booze | 107775 | [107775-lancelots-hangover-the-quest-for-the-holy-booze.json](./107775-lancelots-hangover-the-quest-for-the-holy-booze.json) |
@@ -3810,7 +3808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Racers: The Video Game | 341908 | [341908-lego-racers-the-video-game.json](./341908-lego-racers-the-video-game.json) |
 | LEGO Rock Band | 194934 | [194934-lego-rock-band.json](./194934-lego-rock-band.json) |
 | LEGO Rock Band | 2695 | [2695-lego-rock-band.json](./2695-lego-rock-band.json) |
-| LEGO Scooby-Doo! Escape from Haunted Isle | 56930 | [56930-lego-scooby-doo-escape-from-haunted-isle.json](./56930-lego-scooby-doo-escape-from-haunted-isle.json) |
 | LEGO Soccer Mania | 343452 | [343452-lego-soccer-mania.json](./343452-lego-soccer-mania.json) |
 | LEGO Soccer Mania | 49221 | [49221-lego-soccer-mania.json](./49221-lego-soccer-mania.json) |
 | LEGO Sonic the Hedgehog: Speed Sphere Challenge | 261238 | [261238-lego-sonic-the-hedgehog-speed-sphere-challenge.json](./261238-lego-sonic-the-hedgehog-speed-sphere-challenge.json) |
@@ -5339,7 +5336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life or Reach | 293674 | [293674-life-or-reach.json](./293674-life-or-reach.json) |
 | Life Organizer | 214320 | [214320-life-organizer.json](./214320-life-organizer.json) |
 | Life Quest | 98154 | [98154-life-quest.json](./98154-life-quest.json) |
-| Life Quest 2: Metropoville | 60938 | [60938-life-quest-2-metropoville.json](./60938-life-quest-2-metropoville.json) |
 | Life Redemption | 123904 | [123904-life-redemption.json](./123904-life-redemption.json) |
 | Life Save Service | 376677 | [376677-life-save-service.json](./376677-life-save-service.json) |
 | Life Saver | 247989 | [247989-life-saver.json](./247989-life-saver.json) |
@@ -11328,7 +11324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luna & Sol: Nightmare Ward | 368819 | [368819-luna-and-sol-nightmare-ward.json](./368819-luna-and-sol-nightmare-ward.json) |
 | Luna and the Crystal of Light | 342426 | [342426-luna-and-the-crystal-of-light.json](./342426-luna-and-the-crystal-of-light.json) |
 | Luna and the Dreams | 387563 | [387563-luna-and-the-dreams.json](./387563-luna-and-the-dreams.json) |
-| Luna and the Moonling | 55817 | [55817-luna-and-the-moonling.json](./55817-luna-and-the-moonling.json) |
 | Luna and the Sea | 369356 | [369356-luna-and-the-sea.json](./369356-luna-and-the-sea.json) |
 | Luna and the Stars | 225554 | [225554-luna-and-the-stars.json](./225554-luna-and-the-stars.json) |
 | Luna and the Wasted City of Sin | 326791 | [326791-luna-and-the-wasted-city-of-sin.json](./326791-luna-and-the-wasted-city-of-sin.json) |
