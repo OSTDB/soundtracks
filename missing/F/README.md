@@ -4364,7 +4364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Feeding Kimunakji 2 | 122924 | [122924-feeding-kimunakji-2.json](./122924-feeding-kimunakji-2.json) |
 | Feeding My Ducks | 390995 | [390995-feeding-my-ducks.json](./390995-feeding-my-ducks.json) |
 | Feeding My Fish: Make Aquarium | 151760 | [151760-feeding-my-fish-make-aquarium.json](./151760-feeding-my-fish-make-aquarium.json) |
-| Feeding the Monster | 69237 | [69237-feeding-the-monster.json](./69237-feeding-the-monster.json) |
 | Feeding the Velociraptors | 348578 | [348578-feeding-the-velociraptors.json](./348578-feeding-the-velociraptors.json) |
 | Feeding Yuyuko | 412226 | [412226-feeding-yuyuko.json](./412226-feeding-yuyuko.json) |
 | FeedMe Puzzle | 358047 | [358047-feedme-puzzle.json](./358047-feedme-puzzle.json) |
@@ -4902,7 +4901,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fidget Spinner | 100888 | [100888-fidget-spinner.json](./100888-fidget-spinner.json) |
 | Fidget Spinner | 41921 | [41921-fidget-spinner.json](./41921-fidget-spinner.json) |
 | Fidget Spinner - Extra Speed | 102606 | [102606-fidget-spinner-extra-speed.json](./102606-fidget-spinner-extra-speed.json) |
-| Fidget Spinner Editor | 68595 | [68595-fidget-spinner-editor.json](./68595-fidget-spinner-editor.json) |
 | Fidget Spinner RPG | 199784 | [199784-fidget-spinner-rpg.json](./199784-fidget-spinner-rpg.json) |
 | Fidget Spinner Simulator | 51415 | [51415-fidget-spinner-simulator.json](./51415-fidget-spinner-simulator.json) |
 | Fidget Spinner Simulator 2018 | 98741 | [98741-fidget-spinner-simulator-2018.json](./98741-fidget-spinner-simulator-2018.json) |
@@ -10526,14 +10524,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Food Flinger VR | 185764 | [185764-food-flinger-vr.json](./185764-food-flinger-vr.json) |
 | Food for Frog | 385224 | [385224-food-for-frog.json](./385224-food-for-frog.json) |
 | Food For Pigs | 235308 | [235308-food-for-pigs.json](./235308-food-for-pigs.json) |
-| Food Force | 70363 | [70363-food-force.json](./70363-food-force.json) |
 | Food Frenzy | 209465 | [209465-food-frenzy.json](./209465-food-frenzy.json) |
 | Food From a Stranger | 378211 | [378211-food-from-a-stranger.json](./378211-food-from-a-stranger.json) |
 | Food Gang | 144361 | [144361-food-gang.json](./144361-food-gang.json) |
 | Food Girls - Bubbles' Drink Stand VR | 131823 | [131823-food-girls-bubbles-drink-stand-vr.json](./131823-food-girls-bubbles-drink-stand-vr.json) |
 | Food Girls: Civil War | 127701 | [127701-food-girls-civil-war.json](./127701-food-girls-civil-war.json) |
 | Food Guess: Pixel Art Trivia | 405477 | [405477-food-guess-pixel-art-trivia.json](./405477-food-guess-pixel-art-trivia.json) |
-| Food Hunter | 74438 | [74438-food-hunter.json](./74438-food-hunter.json) |
 | Food Inc: Home of the Supply | 370470 | [370470-food-inc-home-of-the-supply.json](./370470-food-inc-home-of-the-supply.json) |
 | Food Industry | 143889 | [143889-food-industry.json](./143889-food-industry.json) |
 | Food Jump | 99250 | [99250-food-jump.json](./99250-food-jump.json) |
@@ -10889,7 +10885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Stars: Head Ball Soccer Co-op Battle | 328535 | [328535-football-stars-head-ball-soccer-co-op-battle.json](./328535-football-stars-head-ball-soccer-co-op-battle.json) |
 | Football Story | 103391 | [103391-football-story.json](./103391-football-story.json) |
 | Football Streaker Simulator | 259086 | [259086-football-streaker-simulator.json](./259086-football-streaker-simulator.json) |
-| Football Strike | 68338 | [68338-football-strike.json](./68338-football-strike.json) |
 | Football Striker 2024 | 304264 | [304264-football-striker-2024.json](./304264-football-striker-2024.json) |
 | Football Striker 2025 | 335834 | [335834-football-striker-2025.json](./335834-football-striker-2025.json) |
 | Football Strip | 71088 | [71088-football-strip.json](./71088-football-strip.json) |
@@ -11314,7 +11309,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forest Doesn’t Care | 358851 | [358851-forest-doesn-t-care.json](./358851-forest-doesn-t-care.json) |
 | Forest Dongmul | 219316 | [219316-forest-dongmul.json](./219316-forest-dongmul.json) |
 | Forest Dungeon | 389487 | [389487-forest-dungeon.json](./389487-forest-dungeon.json) |
-| Forest Escape | 74230 | [74230-forest-escape.json](./74230-forest-escape.json) |
 | Forest Escape: Last Train | 389724 | [389724-forest-escape-last-train.json](./389724-forest-escape-last-train.json) |
 | Forest Fables | 347047 | [347047-forest-fables.json](./347047-forest-fables.json) |
 | Forest Factory | 358893 | [358893-forest-factory.json](./358893-forest-factory.json) |
@@ -12592,7 +12586,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fossil Hunters | 55242 | [55242-fossil-hunters.json](./55242-fossil-hunters.json) |
 | Fossil Island | 341126 | [341126-fossil-island.json](./341126-fossil-island.json) |
 | Fossil League | 21393 | [21393-fossil-league.json](./21393-fossil-league.json) |
-| Fossil League: Dino Tournament Championship | 73049 | [73049-fossil-league-dino-tournament-championship.json](./73049-fossil-league-dino-tournament-championship.json) |
 | Fossil Quest | 386729 | [386729-fossil-quest.json](./386729-fossil-quest.json) |
 | Fossil Skater | 318214 | [318214-fossil-skater.json](./318214-fossil-skater.json) |
 | Fossil Sweeper | 247462 | [247462-fossil-sweeper.json](./247462-fossil-sweeper.json) |
@@ -12639,7 +12632,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Found | 176862 | [176862-found.json](./176862-found.json) |
 | Found | 31303 | [31303-found.json](./31303-found.json) |
 | Found | 422717 | [422717-found.json](./422717-found.json) |
-| Found Horror Game 11.exe | 74626 | [74626-found-horror-game-11-exe.json](./74626-found-horror-game-11-exe.json) |
 | Found it! | 283289 | [283289-found-it.json](./283289-found-it.json) |
 | Found It!: Lost & Found Co. | 419160 | [419160-found-it-lost-and-found-co.json](./419160-found-it-lost-and-found-co.json) |
 | Found: A Hidden Object Adventure | 111322 | [111322-found-a-hidden-object-adventure.json](./111322-found-a-hidden-object-adventure.json) |
@@ -13481,7 +13473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Free Bees | 224245 | [224245-free-bees.json](./224245-free-bees.json) |
 | Free Billy | 256662 | [256662-free-billy.json](./256662-free-billy.json) |
 | Free Birds: Baby Turkey Trouble | 227825 | [227825-free-birds-baby-turkey-trouble.json](./227825-free-birds-baby-turkey-trouble.json) |
-| Free Bowling 3D | 68507 | [68507-free-bowling-3d.json](./68507-free-bowling-3d.json) |
 | Free Cell Collection | 88717 | [88717-free-cell-collection.json](./88717-free-cell-collection.json) |
 | Free Chess | 297904 | [297904-free-chess.json](./297904-free-chess.json) |
 | Free Chess: Blocky Set | 354204 | [354204-free-chess-blocky-set.json](./354204-free-chess-blocky-set.json) |
@@ -14925,7 +14916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frozen islands: new horizons | 101881 | [101881-frozen-islands-new-horizons.json](./101881-frozen-islands-new-horizons.json) |
 | Frozen Kingdom | 294390 | [294390-frozen-kingdom.json](./294390-frozen-kingdom.json) |
 | Frozen Knight | 109376 | [109376-frozen-knight.json](./109376-frozen-knight.json) |
-| Frozen Mahjong | 71255 | [71255-frozen-mahjong.json](./71255-frozen-mahjong.json) |
 | Frozen Memories | 129226 | [129226-frozen-memories.json](./129226-frozen-memories.json) |
 | Frozen Mystery | 112847 | [112847-frozen-mystery.json](./112847-frozen-mystery.json) |
 | Frozen Rune | 379163 | [379163-frozen-rune.json](./379163-frozen-rune.json) |
@@ -15467,7 +15457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fullsenders | 348016 | [348016-fullsenders.json](./348016-fullsenders.json) |
 | Fullvoice Reborn | 114521 | [114521-fullvoice-reborn.json](./114521-fullvoice-reborn.json) |
 | Fully Automated | 384762 | [384762-fully-automated.json](./384762-fully-automated.json) |
-| Fully Automated Luxury Gay Space Communism | 69522 | [69522-fully-automated-luxury-gay-space-communism.json](./69522-fully-automated-luxury-gay-space-communism.json) |
 | Fully Dogomatic | 301289 | [301289-fully-dogomatic.json](./301289-fully-dogomatic.json) |
 | Fully Loaded Collector's Pack - Awesomenauts Assemble! Game Bundle | 90662 | [90662-fully-loaded-collectors-pack-awesomenauts-assemble-game-bundle.json](./90662-fully-loaded-collectors-pack-awesomenauts-assemble-game-bundle.json) |
 | fullybroKen | 171359 | [171359-fullybroken.json](./171359-fullybroken.json) |
@@ -15863,7 +15852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Furi: One More Fight | 53090 | [53090-furi-one-more-fight.json](./53090-furi-one-more-fight.json) |
 | Furi: Onnamusha | 200436 | [200436-furi-onnamusha.json](./200436-furi-onnamusha.json) |
 | Furia de Weichafes | 250711 | [250711-furia-de-weichafes.json](./250711-furia-de-weichafes.json) |
-| Furidashi: Drift Cyber Sport | 74669 | [74669-furidashi-drift-cyber-sport.json](./74669-furidashi-drift-cyber-sport.json) |
 | Furidashi: Drift Cyber Sport - Premium Cars Pack 1 | 227071 | [227071-furidashi-drift-cyber-sport-premium-cars-pack-1.json](./227071-furidashi-drift-cyber-sport-premium-cars-pack-1.json) |
 | Furidashi: Drift Cyber Sport - Premium Cars Pack 2 | 227070 | [227070-furidashi-drift-cyber-sport-premium-cars-pack-2.json](./227070-furidashi-drift-cyber-sport-premium-cars-pack-2.json) |
 | Furiends | 106691 | [106691-furiends.json](./106691-furiends.json) |
