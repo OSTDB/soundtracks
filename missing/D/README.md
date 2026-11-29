@@ -6198,7 +6198,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Noise | 104872 | [104872-deep-noise.json](./104872-deep-noise.json) |
 | Deep Ocean Rush | 125083 | [125083-deep-ocean-rush.json](./125083-deep-ocean-rush.json) |
 | Deep of the Ocean | 173411 | [173411-deep-of-the-ocean.json](./173411-deep-of-the-ocean.json) |
-| Deep Ones | 55258 | [55258-deep-ones.json](./55258-deep-ones.json) |
 | Deep Panic | 402271 | [402271-deep-panic.json](./402271-deep-panic.json) |
 | Deep Pixel Melancholy | 347185 | [347185-deep-pixel-melancholy.json](./347185-deep-pixel-melancholy.json) |
 | Deep Pockets-Super Pro Pool and Billiards | 40605 | [40605-deep-pockets-super-pro-pool-and-billiards.json](./40605-deep-pockets-super-pro-pool-and-billiards.json) |
@@ -6563,7 +6562,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defend or Die | 12991 | [12991-defend-or-die.json](./12991-defend-or-die.json) |
 | Defend the Base: Tower Turret Shooting Range | 278195 | [278195-defend-the-base-tower-turret-shooting-range.json](./278195-defend-the-base-tower-turret-shooting-range.json) |
 | Defend the Bits TD | 203957 | [203957-defend-the-bits-td.json](./203957-defend-the-bits-td.json) |
-| Defend the Cake | 55471 | [55471-defend-the-cake.json](./55471-defend-the-cake.json) |
 | Defend the Cake Tower Defense | 175173 | [175173-defend-the-cake-tower-defense.json](./175173-defend-the-cake-tower-defense.json) |
 | Defend the Castle | 381735 | [381735-defend-the-castle.json](./381735-defend-the-castle.json) |
 | Defend the Circle | 132691 | [132691-defend-the-circle.json](./132691-defend-the-circle.json) |
@@ -6667,7 +6665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defenders of Cardom | 257959 | [257959-defenders-of-cardom.json](./257959-defenders-of-cardom.json) |
 | Defenders of Cinderkeep | 422635 | [422635-defenders-of-cinderkeep.json](./422635-defenders-of-cinderkeep.json) |
 | Defenders of Dynatron City | 48066 | [48066-defenders-of-dynatron-city.json](./48066-defenders-of-dynatron-city.json) |
-| Defenders of Ekron | 54489 | [54489-defenders-of-ekron.json](./54489-defenders-of-ekron.json) |
 | Defenders of Ekron: Definitive Edition | 106624 | [106624-defenders-of-ekron-definitive-edition.json](./106624-defenders-of-ekron-definitive-edition.json) |
 | Defenders of Etheria | 342258 | [342258-defenders-of-etheria.json](./342258-defenders-of-etheria.json) |
 | Defenders of Kingdom | 197243 | [197243-defenders-of-kingdom.json](./197243-defenders-of-kingdom.json) |
@@ -6701,7 +6698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defendion | 97032 | [97032-defendion.json](./97032-defendion.json) |
 | Defendo | 305437 | [305437-defendo.json](./305437-defendo.json) |
 | Defendo | 305438 | [305438-defendo.json](./305438-defendo.json) |
-| Defendoooooor!! | 55229 | [55229-defendoooooor.json](./55229-defendoooooor.json) |
 | Defendor | 267733 | [267733-defendor.json](./267733-defendor.json) |
 | Defendrion | 367929 | [367929-defendrion.json](./367929-defendrion.json) |
 | Defendron | 260378 | [260378-defendron.json](./260378-defendron.json) |
@@ -7002,11 +6998,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delicious: Emily's Big Surprise | 322569 | [322569-delicious-emilys-big-surprise.json](./322569-delicious-emilys-big-surprise.json) |
 | Delicious: Emily's Childhood Memories | 177070 | [177070-delicious-emilys-childhood-memories.json](./177070-delicious-emilys-childhood-memories.json) |
 | Delicious: Emily's Christmas Carol | 30914 | [30914-delicious-emilys-christmas-carol.json](./30914-delicious-emilys-christmas-carol.json) |
+| Delicious: Emily's Festival of Dreams | 417601 | [417601-delicious-emilys-festival-of-dreams.json](./417601-delicious-emilys-festival-of-dreams.json) |
 | Delicious: Emily's Holiday Season | 89536 | [89536-delicious-emilys-holiday-season.json](./89536-delicious-emilys-holiday-season.json) |
 | Delicious: Emily's Home Sweet Home | 30387 | [30387-delicious-emilys-home-sweet-home.json](./30387-delicious-emilys-home-sweet-home.json) |
 | Delicious: Emily's Honeymoon Cruise | 145628 | [145628-delicious-emilys-honeymoon-cruise.json](./145628-delicious-emilys-honeymoon-cruise.json) |
 | Delicious: Emily's Hopes & Fears | 30684 | [30684-delicious-emilys-hopes-and-fears.json](./30684-delicious-emilys-hopes-and-fears.json) |
-| Delicious: Emily's Miracle of Life | 54527 | [54527-delicious-emilys-miracle-of-life.json](./54527-delicious-emilys-miracle-of-life.json) |
 | Delicious: Emily's New Beginning | 30917 | [30917-delicious-emilys-new-beginning.json](./30917-delicious-emilys-new-beginning.json) |
 | Delicious: Emily's Road Trip - Collector's Edition | 358097 | [358097-delicious-emilys-road-trip-collectors-edition.json](./358097-delicious-emilys-road-trip-collectors-edition.json) |
 | Delicious: Emily's Taste of Fame | 89222 | [89222-delicious-emilys-taste-of-fame.json](./89222-delicious-emilys-taste-of-fame.json) |
@@ -7748,7 +7744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demonrift TD : The Mountain of doom | 136247 | [136247-demonrift-td-the-mountain-of-doom.json](./136247-demonrift-td-the-mountain-of-doom.json) |
 | Demonrock: War of Ages | 216156 | [216156-demonrock-war-of-ages.json](./216156-demonrock-war-of-ages.json) |
 | Demons | 306588 | [306588-demons.json](./306588-demons.json) |
-| Demons Age | 55050 | [55050-demons-age.json](./55050-demons-age.json) |
 | Demons and Altar | 208832 | [208832-demons-and-altar.json](./208832-demons-and-altar.json) |
 | Demons and Doobins | 291760 | [291760-demons-and-doobins.json](./291760-demons-and-doobins.json) |
 | Demons are coming! | 278160 | [278160-demons-are-coming.json](./278160-demons-are-coming.json) |
@@ -8031,7 +8026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depth Hunter 2: Treasure Hunter | 167272 | [167272-depth-hunter-2-treasure-hunter.json](./167272-depth-hunter-2-treasure-hunter.json) |
 | Depth Loop | 317854 | [317854-depth-loop.json](./317854-depth-loop.json) |
 | Depth of Consciousness | 114315 | [114315-depth-of-consciousness.json](./114315-depth-of-consciousness.json) |
-| Depth of Extinction | 55543 | [55543-depth-of-extinction.json](./55543-depth-of-extinction.json) |
 | Depth of Extinction: Definitive Edition | 222236 | [222236-depth-of-extinction-definitive-edition.json](./222236-depth-of-extinction-definitive-edition.json) |
 | Depth of Mind | 372394 | [372394-depth-of-mind.json](./372394-depth-of-mind.json) |
 | Depth Overload | 387812 | [387812-depth-overload.json](./387812-depth-overload.json) |
@@ -10085,7 +10079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice to Pay | 346399 | [346399-dice-to-pay.json](./346399-dice-to-pay.json) |
 | Dice Tourney | 165750 | [165750-dice-tourney.json](./165750-dice-tourney.json) |
 | Dice Tower | 352502 | [352502-dice-tower.json](./352502-dice-tower.json) |
-| Dice Tower Defense | 55593 | [55593-dice-tower-defense.json](./55593-dice-tower-defense.json) |
 | Dice Town Mobile | 175217 | [175217-dice-town-mobile.json](./175217-dice-town-mobile.json) |
 | Dice Trek | 331580 | [331580-dice-trek.json](./331580-dice-trek.json) |
 | Dice Tribes: Ambitions | 200871 | [200871-dice-tribes-ambitions.json](./200871-dice-tribes-ambitions.json) |
@@ -17837,7 +17830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon's Dream | 268638 | [268638-dragons-dream.json](./268638-dragons-dream.json) |
 | Dragon's Dungeon | 321486 | [321486-dragons-dungeon.json](./321486-dragons-dungeon.json) |
 | Dragon's Dungeon | 322426 | [322426-dragons-dungeon.json](./322426-dragons-dungeon.json) |
-| Dragon's Dungeon: Awakening | 55540 | [55540-dragons-dungeon-awakening.json](./55540-dragons-dungeon-awakening.json) |
 | Dragon's Earth | 42254 | [42254-dragons-earth.json](./42254-dragons-earth.json) |
 | Dragon's Egg: A Gourmet Fantasy | 385006 | [385006-dragons-egg-a-gourmet-fantasy.json](./385006-dragons-egg-a-gourmet-fantasy.json) |
 | Dragon's Eye | 170218 | [170218-dragons-eye.json](./170218-dragons-eye.json) |
@@ -21722,7 +21714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeons & Lesbians | 134554 | [134554-dungeons-and-lesbians.json](./134554-dungeons-and-lesbians.json) |
 | Dungeons & Miners | 174256 | [174256-dungeons-and-miners.json](./174256-dungeons-and-miners.json) |
 | Dungeons & Such | 104511 | [104511-dungeons-and-such.json](./104511-dungeons-and-such.json) |
-| Dungeons & Treasure VR | 55377 | [55377-dungeons-and-treasure-vr.json](./55377-dungeons-and-treasure-vr.json) |
 | Dungeons & Warbands | 390685 | [390685-dungeons-and-warbands.json](./390685-dungeons-and-warbands.json) |
 | Dungeons & Zombies | 125215 | [125215-dungeons-and-zombies.json](./125215-dungeons-and-zombies.json) |
 | Dungeons 2 | 9767 | [9767-dungeons-2.json](./9767-dungeons-2.json) |
