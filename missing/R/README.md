@@ -2189,7 +2189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rangers Football Coach Season 2001-2002 | 59385 | [59385-rangers-football-coach-season-2001-2002.json](./59385-rangers-football-coach-season-2001-2002.json) |
 | Rangers of Oblivion | 113636 | [113636-rangers-of-oblivion.json](./113636-rangers-of-oblivion.json) |
 | RangerSteve.io | 56400 | [56400-rangersteve-io.json](./56400-rangersteve-io.json) |
-| Rangi | 54836 | [54836-rangi.json](./54836-rangi.json) |
 | Rangingstrike | 224824 | [224824-rangingstrike.json](./224824-rangingstrike.json) |
 | Rango | 248575 | [248575-rango.json](./248575-rango.json) |
 | Rango | 248576 | [248576-rango.json](./248576-rango.json) |
@@ -2936,7 +2935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RC Overdrive | 393799 | [393799-rc-overdrive.json](./393799-rc-overdrive.json) |
 | RC Plane | 249652 | [249652-rc-plane.json](./249652-rc-plane.json) |
 | Rc Plane 2 | 260654 | [260654-rc-plane-2.json](./260654-rc-plane-2.json) |
-| RC Plane 3 | 55487 | [55487-rc-plane-3.json](./55487-rc-plane-3.json) |
 | RC Plane 3: Canyon Scenario | 167718 | [167718-rc-plane-3-canyon-scenario.json](./167718-rc-plane-3-canyon-scenario.json) |
 | RC Plane VR | 129065 | [129065-rc-plane-vr.json](./129065-rc-plane-vr.json) |
 | RC Racers II | 71728 | [71728-rc-racers-ii.json](./71728-rc-racers-ii.json) |
@@ -6789,7 +6787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RestorArt: Fairwood Hills - Collector's Edition | 294314 | [294314-restorart-fairwood-hills-collectors-edition.json](./294314-restorart-fairwood-hills-collectors-edition.json) |
 | Restorart: Horizon Bay Collector's Edition | 344416 | [344416-restorart-horizon-bay-collectors-edition.json](./344416-restorart-horizon-bay-collectors-edition.json) |
 | Restoration | 426414 | [426414-restoration.json](./426414-restoration.json) |
-| Restoration | 55356 | [55356-restoration.json](./55356-restoration.json) |
 | Restoration Master | 158095 | [158095-restoration-master.json](./158095-restoration-master.json) |
 | Restore | 305314 | [305314-restore.json](./305314-restore.json) |
 | Restore | 397658 | [397658-restore.json](./397658-restore.json) |
@@ -12049,7 +12046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RollerCoaster VR Universe | 160153 | [160153-rollercoaster-vr-universe.json](./160153-rollercoaster-vr-universe.json) |
 | Rollercoaster World | 85842 | [85842-rollercoaster-world.json](./85842-rollercoaster-world.json) |
 | Rollercoaster World 2 | 230305 | [230305-rollercoaster-world-2.json](./230305-rollercoaster-world-2.json) |
-| Rollercoaster Xperience | 55434 | [55434-rollercoaster-xperience.json](./55434-rollercoaster-xperience.json) |
 | Rollercoin | 234956 | [234956-rollercoin.json](./234956-rollercoin.json) |
 | Rollerdrome | 203366 | [203366-rollerdrome.json](./203366-rollerdrome.json) |
 | RollerForce | 31935 | [31935-rollerforce.json](./31935-rollerforce.json) |
@@ -12872,7 +12868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rose Riddle: The Fairytale Detective - Collector's Edition | 177086 | [177086-rose-riddle-the-fairytale-detective-collectors-edition.json](./177086-rose-riddle-the-fairytale-detective-collectors-edition.json) |
 | Rose Seed Replica | 167381 | [167381-rose-seed-replica.json](./167381-rose-seed-replica.json) |
 | Rose:Ruin | 408320 | [408320-rose-ruin.json](./408320-rose-ruin.json) |
-| Rosebaker's Icy Treats | 55495 | [55495-rosebakers-icy-treats.json](./55495-rosebakers-icy-treats.json) |
 | Roseblight | 138554 | [138554-roseblight.json](./138554-roseblight.json) |
 | Rosebound | 412697 | [412697-rosebound.json](./412697-rosebound.json) |
 | Roseline | 276831 | [276831-roseline.json](./276831-roseline.json) |
@@ -13849,7 +13844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruin 2: Mimic Adventures | 313241 | [313241-ruin-2-mimic-adventures.json](./313241-ruin-2-mimic-adventures.json) |
 | Ruin and Rebirth | 376031 | [376031-ruin-and-rebirth.json](./376031-ruin-and-rebirth.json) |
 | Ruin Arm | 38292 | [38292-ruin-arm.json](./38292-ruin-arm.json) |
-| Ruin City Gasolina | 55343 | [55343-ruin-city-gasolina.json](./55343-ruin-city-gasolina.json) |
 | Ruin Hacker | 419715 | [419715-ruin-hacker.json](./419715-ruin-hacker.json) |
 | Ruin Hunter Raichi | 392456 | [392456-ruin-hunter-raichi.json](./392456-ruin-hunter-raichi.json) |
 | Ruin Hunters | 149270 | [149270-ruin-hunters.json](./149270-ruin-hunters.json) |
@@ -13946,7 +13940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rule the Waves 3: Expanded Battles | 324928 | [324928-rule-the-waves-3-expanded-battles.json](./324928-rule-the-waves-3-expanded-battles.json) |
 | Rule the Waves II | 147020 | [147020-rule-the-waves-ii.json](./147020-rule-the-waves-ii.json) |
 | Rule the World in Peace | 53559 | [53559-rule-the-world-in-peace.json](./53559-rule-the-world-in-peace.json) |
-| Rule with an Iron Fish | 55122 | [55122-rule-with-an-iron-fish.json](./55122-rule-with-an-iron-fish.json) |
 | Rule Your School | 30165 | [30165-rule-your-school.json](./30165-rule-your-school.json) |
 | Rule: After Waking Up, Please Don't Call Me | 415848 | [415848-rule-after-waking-up-please-dont-call-me.json](./415848-rule-after-waking-up-please-dont-call-me.json) |
 | Rule34dle | 361573 | [361573-rule34dle.json](./361573-rule34dle.json) |
@@ -14776,7 +14769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rush Rush Red Shoes | 418033 | [418033-rush-rush-red-shoes.json](./418033-rush-rush-red-shoes.json) |
 | Rush Team | 57953 | [57953-rush-team.json](./57953-rush-team.json) |
 | Rush Team 2 | 57854 | [57854-rush-team-2.json](./57854-rush-team-2.json) |
-| Rush to Adventure | 55225 | [55225-rush-to-adventure.json](./55225-rush-to-adventure.json) |
 | Rush to Survive | 110004 | [110004-rush-to-survive.json](./110004-rush-to-survive.json) |
 | Rush Troopers | 184657 | [184657-rush-troopers.json](./184657-rush-troopers.json) |
 | Rush Ultimate | 337006 | [337006-rush-ultimate.json](./337006-rush-ultimate.json) |
