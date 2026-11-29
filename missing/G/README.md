@@ -625,7 +625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Core: The Lost Fleet | 30100 | [30100-galactic-core-the-lost-fleet.json](./30100-galactic-core-the-lost-fleet.json) |
 | Galactic Corsairs | 273618 | [273618-galactic-corsairs.json](./273618-galactic-corsairs.json) |
 | Galactic Counselors | 292245 | [292245-galactic-counselors.json](./292245-galactic-counselors.json) |
-| Galactic Crew | 56636 | [56636-galactic-crew.json](./56636-galactic-crew.json) |
 | Galactic Crew II | 150994 | [150994-galactic-crew-ii.json](./150994-galactic-crew-ii.json) |
 | Galactic Crusader | 195039 | [195039-galactic-crusader.json](./195039-galactic-crusader.json) |
 | Galactic Crusader | 48121 | [48121-galactic-crusader.json](./48121-galactic-crusader.json) |
@@ -5965,7 +5964,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glorgorian Weather Initiative | 393509 | [393509-glorgorian-weather-initiative.json](./393509-glorgorian-weather-initiative.json) |
 | Gloria in Excelsis Deo | 74751 | [74751-gloria-in-excelsis-deo.json](./74751-gloria-in-excelsis-deo.json) |
 | Gloria in Somnium | 308426 | [308426-gloria-in-somnium.json](./308426-gloria-in-somnium.json) |
-| Gloria Sinica: Han Xiongnu Wars | 67930 | [67930-gloria-sinica-han-xiongnu-wars.json](./67930-gloria-sinica-han-xiongnu-wars.json) |
 | Gloria Union: Twin Fates in Blue Ocean | 66057 | [66057-gloria-union-twin-fates-in-blue-ocean.json](./66057-gloria-union-twin-fates-in-blue-ocean.json) |
 | Gloria Victis | 23282 | [23282-gloria-victis.json](./23282-gloria-victis.json) |
 | Gloria Victis: Merchant Pack | 405949 | [405949-gloria-victis-merchant-pack.json](./405949-gloria-victis-merchant-pack.json) |
@@ -8196,7 +8194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goodbye.Monster | 323716 | [323716-goodbye-monster.json](./323716-goodbye-monster.json) |
 | Goodbyes | 284732 | [284732-goodbyes.json](./284732-goodbyes.json) |
 | Goodcode's Cavern | 356675 | [356675-goodcodes-cavern.json](./356675-goodcodes-cavern.json) |
-| Goodfolks | 61704 | [61704-goodfolks.json](./61704-goodfolks.json) |
 | Goodgame Empire | 70902 | [70902-goodgame-empire.json](./70902-goodgame-empire.json) |
 | Goodgame Farm Fever | 251304 | [251304-goodgame-farm-fever.json](./251304-goodgame-farm-fever.json) |
 | Goodgame Farmer | 251303 | [251303-goodgame-farmer.json](./251303-goodgame-farmer.json) |
@@ -8537,7 +8534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gormiti: The Lords of Nature! | 51032 | [51032-gormiti-the-lords-of-nature.json](./51032-gormiti-the-lords-of-nature.json) |
 | Gormiti: The Masters of the Gorm Island | 137260 | [137260-gormiti-the-masters-of-the-gorm-island.json](./137260-gormiti-the-masters-of-the-gorm-island.json) |
 | Gorn | 41047 | [41047-gorn.json](./41047-gorn.json) |
-| Goro | 59129 | [59129-goro.json](./59129-goro.json) |
 | GoRogue | 199795 | [199795-gorogue.json](./199795-gorogue.json) |
 | Goronyan Puzzle: Nyanpi | 243267 | [243267-goronyan-puzzle-nyanpi.json](./243267-goronyan-puzzle-nyanpi.json) |
 | Goroons | 99290 | [99290-goroons.json](./99290-goroons.json) |
@@ -8594,7 +8590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gotcha Babes X-treme | 57912 | [57912-gotcha-babes-x-treme.json](./57912-gotcha-babes-x-treme.json) |
 | Gotcha Force | 3936 | [3936-gotcha-force.json](./3936-gotcha-force.json) |
 | Gotcha Number for Playdate | 276716 | [276716-gotcha-number-for-playdate.json](./276716-gotcha-number-for-playdate.json) |
-| Gotcha Racing | 59897 | [59897-gotcha-racing.json](./59897-gotcha-racing.json) |
 | Gotcha! | 27535 | [27535-gotcha.json](./27535-gotcha.json) |
 | Gotcha! The Sport! | 5848 | [5848-gotcha-the-sport.json](./5848-gotcha-the-sport.json) |
 | Gotchaball | 252006 | [252006-gotchaball.json](./252006-gotchaball.json) |
