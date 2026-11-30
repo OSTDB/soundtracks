@@ -3551,7 +3551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emergency 2012 | 27485 | [27485-emergency-2012.json](./27485-emergency-2012.json) |
 | Emergency 2012: The Quest for Peace | 66318 | [66318-emergency-2012-the-quest-for-peace.json](./66318-emergency-2012-the-quest-for-peace.json) |
 | Emergency 2013 | 2979 | [2979-emergency-2013.json](./2979-emergency-2013.json) |
-| Emergency 2014 | 52960 | [52960-emergency-2014.json](./52960-emergency-2014.json) |
 | Emergency 2016 | 52959 | [52959-emergency-2016.json](./52959-emergency-2016.json) |
 | Emergency 2017 | 31411 | [31411-emergency-2017.json](./31411-emergency-2017.json) |
 | Emergency 3 | 46457 | [46457-emergency-3.json](./46457-emergency-3.json) |
@@ -8328,7 +8327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Genius 2: World Domination - Portal Pack | 174131 | [174131-evil-genius-2-world-domination-portal-pack.json](./174131-evil-genius-2-world-domination-portal-pack.json) |
 | Evil Genius 2: World Domination - Rise of the Valkyrie Pack | 226847 | [226847-evil-genius-2-world-domination-rise-of-the-valkyrie-pack.json](./226847-evil-genius-2-world-domination-rise-of-the-valkyrie-pack.json) |
 | Evil Genius 2: World Domination - Team Fortress 2: Pyro Pack | 226848 | [226848-evil-genius-2-world-domination-team-fortress-2-pyro-pack.json](./226848-evil-genius-2-world-domination-team-fortress-2-pyro-pack.json) |
-| Evil Genome | 51565 | [51565-evil-genome.json](./51565-evil-genome.json) |
 | Evil Girls Party! | 265213 | [265213-evil-girls-party.json](./265213-evil-girls-party.json) |
 | Evil Glitch | 28803 | [28803-evil-glitch.json](./28803-evil-glitch.json) |
 | Evil God | 90508 | [90508-evil-god.json](./90508-evil-god.json) |
