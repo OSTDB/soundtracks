@@ -5552,6 +5552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relayer: Limited Edition | 172776 | [172776-relayer-limited-edition.json](./172776-relayer-limited-edition.json) |
 | Release Me | 106810 | [106810-release-me.json](./106810-release-me.json) |
 | Release Me | 310173 | [310173-release-me.json](./310173-release-me.json) |
+| Release the Bride | 431974 | [431974-release-the-bride.json](./431974-release-the-bride.json) |
 | Releaseburg | 375471 | [375471-releaseburg.json](./375471-releaseburg.json) |
 | Relentless | 111883 | [111883-relentless.json](./111883-relentless.json) |
 | Relentless | 129699 | [129699-relentless.json](./129699-relentless.json) |
@@ -12362,6 +12363,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Romarinho a Caminho do Gol | 255833 | [255833-romarinho-a-caminho-do-gol.json](./255833-romarinho-a-caminho-do-gol.json) |
 | Romb | 377254 | [377254-romb.json](./377254-romb.json) |
 | Romby | 50508 | [50508-romby.json](./50508-romby.json) |
+| Rombykon | 431870 | [431870-rombykon.json](./431870-rombykon.json) |
 | Romcab Puzzle | 426317 | [426317-romcab-puzzle.json](./426317-romcab-puzzle.json) |
 | Rome 2077: Space Wars | 157317 | [157317-rome-2077-space-wars.json](./157317-rome-2077-space-wars.json) |
 | Rome 2077: Tactics | 187526 | [187526-rome-2077-tactics.json](./187526-rome-2077-tactics.json) |
@@ -12633,6 +12635,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roombo: First Blood | 114015 | [114015-roombo-first-blood.json](./114015-roombo-first-blood.json) |
 | Roomelier | 426376 | [426376-roomelier.json](./426376-roomelier.json) |
 | Roomgaze | 347644 | [347644-roomgaze.json](./347644-roomgaze.json) |
+| Roomies with a Naughty Comic Artist | 432010 | [432010-roomies-with-a-naughty-comic-artist.json](./432010-roomies-with-a-naughty-comic-artist.json) |
 | Roomka | 292231 | [292231-roomka.json](./292231-roomka.json) |
 | Roomli | 203363 | [203363-roomli.json](./203363-roomli.json) |
 | Roommania #203 | 94027 | [94027-roommania-203.json](./94027-roommania-203.json) |
