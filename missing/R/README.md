@@ -4064,7 +4064,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recess | 406223 | [406223-recess.json](./406223-recess.json) |
 | Recess Riot | 242455 | [242455-recess-riot.json](./242455-recess-riot.json) |
 | Recesses | 317409 | [317409-recesses.json](./317409-recesses.json) |
-| Recession | 38797 | [38797-recession.json](./38797-recession.json) |
 | Recettear: An Item Shop's Tale | 12524 | [12524-recettear-an-item-shops-tale.json](./12524-recettear-an-item-shops-tale.json) |
 | Recettear: An Item Shop's Tale HD Edition | 327136 | [327136-recettear-an-item-shops-tale-hd-edition.json](./327136-recettear-an-item-shops-tale-hd-edition.json) |
 | Recharge | 332861 | [332861-recharge.json](./332861-recharge.json) |
@@ -5517,7 +5516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relax Memory Game | 155903 | [155903-relax-memory-game.json](./155903-relax-memory-game.json) |
 | Relax Scramble: Endless Word Puzzle | 357992 | [357992-relax-scramble-endless-word-puzzle.json](./357992-relax-scramble-endless-word-puzzle.json) |
 | Relax Simulator | 129359 | [129359-relax-simulator.json](./129359-relax-simulator.json) |
-| Relax Walk VR | 37020 | [37020-relax-walk-vr.json](./37020-relax-walk-vr.json) |
 | Relax: Mow Some Grass | 180178 | [180178-relax-mow-some-grass.json](./180178-relax-mow-some-grass.json) |
 | Relaxation balls | 30765 | [30765-relaxation-balls.json](./30765-relaxation-balls.json) |
 | Relaxe | 346928 | [346928-relaxe.json](./346928-relaxe.json) |
@@ -6014,7 +6012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ReNut | 427071 | [427071-renut.json](./427071-renut.json) |
 | Renxia | 278696 | [278696-renxia.json](./278696-renxia.json) |
 | Rěnzhě Guī OL | 83088 | [83088-renzhe-gui-ol.json](./83088-renzhe-gui-ol.json) |
-| Renzo Racer | 38812 | [38812-renzo-racer.json](./38812-renzo-racer.json) |
 | Reoguna | 425435 | [425435-reoguna.json](./425435-reoguna.json) |
 | Reouija Sleepover | 214436 | [214436-reouija-sleepover.json](./214436-reouija-sleepover.json) |
 | Reoxia | 399240 | [399240-reoxia.json](./399240-reoxia.json) |
@@ -6286,7 +6283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rescue Pets: My ePets | 252120 | [252120-rescue-pets-my-epets.json](./252120-rescue-pets-my-epets.json) |
 | Rescue Q | 330794 | [330794-rescue-q.json](./330794-rescue-q.json) |
 | Rescue Quest | 346597 | [346597-rescue-quest.json](./346597-rescue-quest.json) |
-| Rescue Quest Gold | 36971 | [36971-rescue-quest-gold.json](./36971-rescue-quest-gold.json) |
 | Rescue Quest Gold: Collector's Edition | 203375 | [203375-rescue-quest-gold-collectors-edition.json](./203375-rescue-quest-gold-collectors-edition.json) |
 | Rescue Race | 243810 | [243810-rescue-race.json](./243810-rescue-race.json) |
 | Rescue Raider | 38564 | [38564-rescue-raider.json](./38564-rescue-raider.json) |
@@ -7299,7 +7295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Return to Paradise Heights | 71644 | [71644-return-to-paradise-heights.json](./71644-return-to-paradise-heights.json) |
 | Return to Pirate's Island 2 | 72537 | [72537-return-to-pirates-island-2.json](./72537-return-to-pirates-island-2.json) |
 | Return to Pirate's Isle | 18527 | [18527-return-to-pirates-isle.json](./18527-return-to-pirates-isle.json) |
-| Return to Planet X | 38810 | [38810-return-to-planet-x.json](./38810-return-to-planet-x.json) |
 | Return to Planet Zoveka | 425402 | [425402-return-to-planet-zoveka.json](./425402-return-to-planet-zoveka.json) |
 | Return to PopoloCrois: A Story of Seasons Fairytale | 11005 | [11005-return-to-popolocrois-a-story-of-seasons-fairytale.json](./11005-return-to-popolocrois-a-story-of-seasons-fairytale.json) |
 | Return to Ravenholm | 237522 | [237522-return-to-ravenholm.json](./237522-return-to-ravenholm.json) |
@@ -9871,7 +9866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RoadKill | 4089 | [4089-roadkill.json](./4089-roadkill.json) |
 | Roadkill Agora | 331804 | [331804-roadkill-agora.json](./331804-roadkill-agora.json) |
 | Roadkill Raceway | 235176 | [235176-roadkill-raceway.json](./235176-roadkill-raceway.json) |
-| RoadkillerZ | 36975 | [36975-roadkillerz.json](./36975-roadkillerz.json) |
 | Roadlike | 311547 | [311547-roadlike.json](./311547-roadlike.json) |
 | RoadOut | 140794 | [140794-roadout.json](./140794-roadout.json) |
 | RoadPipe | 261604 | [261604-roadpipe.json](./261604-roadpipe.json) |
@@ -14172,7 +14166,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Ninja Run | 190074 | [190074-run-ninja-run.json](./190074-run-ninja-run.json) |
 | Run Ninja Run | 394143 | [394143-run-ninja-run.json](./394143-run-ninja-run.json) |
 | Run Ninja Run 2 | 394144 | [394144-run-ninja-run-2.json](./394144-run-ninja-run-2.json) |
-| Run of Mydan | 38336 | [38336-run-of-mydan.json](./38336-run-of-mydan.json) |
 | Run On | 253086 | [253086-run-on.json](./253086-run-on.json) |
 | Run On Home | 242333 | [242333-run-on-home.json](./242333-run-on-home.json) |
 | Run on the Beat | 232598 | [232598-run-on-the-beat.json](./232598-run-on-the-beat.json) |
