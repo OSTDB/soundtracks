@@ -1029,6 +1029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pakistan Quiz | 329411 | [329411-pakistan-quiz.json](./329411-pakistan-quiz.json) |
 | Pakka Pets Village | 230212 | [230212-pakka-pets-village.json](./230212-pakka-pets-village.json) |
 | Pakku Pony | 374671 | [374671-pakku-pony.json](./374671-pakku-pony.json) |
+| Paklonk! | 432153 | [432153-paklonk.json](./432153-paklonk.json) |
 | Paklyx | 382809 | [382809-paklyx.json](./382809-paklyx.json) |
 | Pako | 9568 | [9568-pako.json](./9568-pako.json) |
 | Pako 3 | 188261 | [188261-pako-3.json](./188261-pako-3.json) |
@@ -4250,6 +4251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peacemaker: Protect, Search & Destroy | 382364 | [382364-peacemaker-protect-search-and-destroy.json](./382364-peacemaker-protect-search-and-destroy.json) |
 | Peacemaker: The Die Is Cast | 419314 | [419314-peacemaker-the-die-is-cast.json](./419314-peacemaker-the-die-is-cast.json) |
 | Peacequarium | 312707 | [312707-peacequarium.json](./312707-peacequarium.json) |
+| Peaceward Chronicles | 432121 | [432121-peaceward-chronicles.json](./432121-peaceward-chronicles.json) |
 | Peach | 313650 | [313650-peach.json](./313650-peach.json) |
 | Peach & Daisy: The Royal Games | 48569 | [48569-peach-and-daisy-the-royal-games.json](./48569-peach-and-daisy-the-royal-games.json) |
 | Peach Blood | 112239 | [112239-peach-blood.json](./112239-peach-blood.json) |
@@ -14919,6 +14921,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Porcelain Panic | 86643 | [86643-porcelain-panic.json](./86643-porcelain-panic.json) |
 | Porcelain Tales | 186031 | [186031-porcelain-tales.json](./186031-porcelain-tales.json) |
 | Porcelana | 187557 | [187557-porcelana.json](./187557-porcelana.json) |
+| Porchlight | 432115 | [432115-porchlight.json](./432115-porchlight.json) |
 | Porcini | 148999 | [148999-porcini.json](./148999-porcini.json) |
 | Porcuball | 96122 | [96122-porcuball.json](./96122-porcuball.json) |
 | Porcunipine | 35684 | [35684-porcunipine.json](./35684-porcunipine.json) |
@@ -17003,6 +17006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prism Indigo DX | 298242 | [298242-prism-indigo-dx.json](./298242-prism-indigo-dx.json) |
 | Prism Panic | 396707 | [396707-prism-panic.json](./396707-prism-panic.json) |
 | Prism Pets | 85349 | [85349-prism-pets.json](./85349-prism-pets.json) |
+| Prism Planet | 432157 | [432157-prism-planet.json](./432157-prism-planet.json) |
 | Prism Queen's Heroine | 83934 | [83934-prism-queens-heroine.json](./83934-prism-queens-heroine.json) |
 | Prism Shift | 347090 | [347090-prism-shift.json](./347090-prism-shift.json) |
 | Prism TCG | 422865 | [422865-prism-tcg.json](./422865-prism-tcg.json) |
