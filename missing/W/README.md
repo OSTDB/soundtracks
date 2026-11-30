@@ -10005,6 +10005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World War Z: Deluxe Edition | 220899 | [220899-world-war-z-deluxe-edition.json](./220899-world-war-z-deluxe-edition.json) |
 | World War Z: Desert Defenders Weapons Pack | 332044 | [332044-world-war-z-desert-defenders-weapons-pack.json](./332044-world-war-z-desert-defenders-weapons-pack.json) |
 | World War Z: Explorer Weapons Pack | 406467 | [406467-world-war-z-explorer-weapons-pack.json](./406467-world-war-z-explorer-weapons-pack.json) |
+| World War Z: Florida Episode | 432128 | [432128-world-war-z-florida-episode.json](./432128-world-war-z-florida-episode.json) |
 | World War Z: Game of the Year Edition | 133945 | [133945-world-war-z-game-of-the-year-edition.json](./133945-world-war-z-game-of-the-year-edition.json) |
 | World War Z: Golden Bloom Weapon Skins Pack | 406454 | [406454-world-war-z-golden-bloom-weapon-skins-pack.json](./406454-world-war-z-golden-bloom-weapon-skins-pack.json) |
 | World War Z: Lunar New Year Skin Pack | 406457 | [406457-world-war-z-lunar-new-year-skin-pack.json](./406457-world-war-z-lunar-new-year-skin-pack.json) |
