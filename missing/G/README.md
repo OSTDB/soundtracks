@@ -2338,7 +2338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garrison I-II | 112231 | [112231-garrison-i-ii.json](./112231-garrison-i-ii.json) |
 | Garrison II: The Legend Continues | 47155 | [47155-garrison-ii-the-legend-continues.json](./47155-garrison-ii-the-legend-continues.json) |
 | Garrison: A Mercenary's Story | 155765 | [155765-garrison-a-mercenarys-story.json](./155765-garrison-a-mercenarys-story.json) |
-| Garrison: Archangel | 36762 | [36762-garrison-archangel.json](./36762-garrison-archangel.json) |
 | Garrulismo | 314745 | [314745-garrulismo.json](./314745-garrulismo.json) |
 | Garry Kitchen's Battletank | 10623 | [10623-garry-kitchens-battletank.json](./10623-garry-kitchens-battletank.json) |
 | Garry Kitchen's Battletank | 79173 | [79173-garry-kitchens-battletank.json](./79173-garry-kitchens-battletank.json) |
@@ -3868,7 +3867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Germ Wars | 30482 | [30482-germ-wars.json](./30482-germ-wars.json) |
 | German 101 | 93543 | [93543-german-101.json](./93543-german-101.json) |
 | Gërman Boy | 331889 | [331889-german-boy.json](./331889-german-boy.json) |
-| German Fortress 3D | 41946 | [41946-german-fortress-3d.json](./41946-german-fortress-3d.json) |
 | German Road Racer Pro | 100731 | [100731-german-road-racer-pro.json](./100731-german-road-racer-pro.json) |
 | German Tantei-dan Maringumi: Himitsu Kichi wo Mamore! | 346031 | [346031-german-tantei-dan-maringumi-himitsu-kichi-wo-mamore.json](./346031-german-tantei-dan-maringumi-himitsu-kichi-wo-mamore.json) |
 | German Tanteidan Marin-gumi: Maruhi Jigomar Sousa File | 41335 | [41335-german-tanteidan-marin-gumi-maruhi-jigomar-sousa-file.json](./41335-german-tanteidan-marin-gumi-maruhi-jigomar-sousa-file.json) |
@@ -6083,7 +6081,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glowing Abyss | 278766 | [278766-glowing-abyss.json](./278766-glowing-abyss.json) |
 | Glowing Cat | 112098 | [112098-glowing-cat.json](./112098-glowing-cat.json) |
 | Glowing Lamps | 425462 | [425462-glowing-lamps.json](./425462-glowing-lamps.json) |
-| Glowing Sokoban | 41949 | [41949-glowing-sokoban.json](./41949-glowing-sokoban.json) |
 | Glowing Stones: Heroes' Awakening | 371019 | [371019-glowing-stones-heroes-awakening.json](./371019-glowing-stones-heroes-awakening.json) |
 | Glowkeeper | 337078 | [337078-glowkeeper.json](./337078-glowkeeper.json) |
 | Glowmonkey Skateboarding | 234725 | [234725-glowmonkey-skateboarding.json](./234725-glowmonkey-skateboarding.json) |
@@ -7331,7 +7328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gokai Awesome Simulator + | 326416 | [326416-gokai-awesome-simulator.json](./326416-gokai-awesome-simulator.json) |
 | GoKart: New Mexico | 193449 | [193449-gokart-new-mexico.json](./193449-gokart-new-mexico.json) |
 | Gökbörü | 430520 | [430520-gokboru.json](./430520-gokboru.json) |
-| Goken | 36608 | [36608-goken.json](./36608-goken.json) |
 | Gokichi-kun Series: Igo Nyuumon Doujou | 239566 | [239566-gokichi-kun-series-igo-nyuumon-doujou.json](./239566-gokichi-kun-series-igo-nyuumon-doujou.json) |
 | Gokigen na Schmetterlinge | 418124 | [418124-gokigen-na-schmetterlinge.json](./418124-gokigen-na-schmetterlinge.json) |
 | Gokinjo Boukentai | 42398 | [42398-gokinjo-boukentai.json](./42398-gokinjo-boukentai.json) |
@@ -8181,7 +8177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goodbye Eternity | 260469 | [260469-goodbye-eternity.json](./260469-goodbye-eternity.json) |
 | Goodbye Gordon | 184322 | [184322-goodbye-gordon.json](./184322-goodbye-gordon.json) |
 | Goodbye Monster | 325139 | [325139-goodbye-monster.json](./325139-goodbye-monster.json) |
-| Goodbye My King | 40841 | [40841-goodbye-my-king.json](./40841-goodbye-my-king.json) |
 | Goodbye Page | 374964 | [374964-goodbye-page.json](./374964-goodbye-page.json) |
 | Goodbye Seoul | 267853 | [267853-goodbye-seoul.json](./267853-goodbye-seoul.json) |
 | Goodbye Shadow: My Confessions | 420099 | [420099-goodbye-shadow-my-confessions.json](./420099-goodbye-shadow-my-confessions.json) |
@@ -9572,7 +9567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grav Blazer | 43082 | [43082-grav-blazer.json](./43082-grav-blazer.json) |
 | Grav Blazer Squared | 55716 | [55716-grav-blazer-squared.json](./55716-grav-blazer-squared.json) |
 | Grav Factor | 236323 | [236323-grav-factor.json](./236323-grav-factor.json) |
-| Grav Grav Gravity | 43163 | [43163-grav-grav-gravity.json](./43163-grav-grav-gravity.json) |
 | Grav My Balls | 345127 | [345127-grav-my-balls.json](./345127-grav-my-balls.json) |
 | Grav\|Lab | 25201 | [25201-grav-lab.json](./25201-grav-lab.json) |
 | Grav1ty | 275994 | [275994-grav1ty.json](./275994-grav1ty.json) |
@@ -9585,7 +9579,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave | 62500 | [62500-grave.json](./62500-grave.json) |
 | Grave | 7411 | [7411-grave.json](./7411-grave.json) |
 | Grave Apologies | 137137 | [137137-grave-apologies.json](./137137-grave-apologies.json) |
-| Grave Chase | 38752 | [38752-grave-chase.json](./38752-grave-chase.json) |
 | Grave Complex | 148087 | [148087-grave-complex.json](./148087-grave-complex.json) |
 | Grave Danger | 26585 | [26585-grave-danger.json](./26585-grave-danger.json) |
 | Grave Danger: Ultimate Edition | 84531 | [84531-grave-danger-ultimate-edition.json](./84531-grave-danger-ultimate-edition.json) |
@@ -9961,7 +9954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Pro | 287799 | [287799-gravity-pro.json](./287799-gravity-pro.json) |
 | Gravity Pull | 202172 | [202172-gravity-pull.json](./202172-gravity-pull.json) |
 | Gravity puzzles | 81844 | [81844-gravity-puzzles.json](./81844-gravity-puzzles.json) |
-| Gravity Quest | 39764 | [39764-gravity-quest.json](./39764-gravity-quest.json) |
 | Gravity Racers | 379054 | [379054-gravity-racers.json](./379054-gravity-racers.json) |
 | Gravity Range | 175333 | [175333-gravity-range.json](./175333-gravity-range.json) |
 | Gravity Reversal | 126057 | [126057-gravity-reversal.json](./126057-gravity-reversal.json) |
@@ -10049,7 +10041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gray Memory | 116269 | [116269-gray-memory.json](./116269-gray-memory.json) |
 | Gray Planet | 344872 | [344872-gray-planet.json](./344872-gray-planet.json) |
 | Gray platformer | 142420 | [142420-gray-platformer.json](./142420-gray-platformer.json) |
-| Gray Skies, Dark Waters | 37002 | [37002-gray-skies-dark-waters.json](./37002-gray-skies-dark-waters.json) |
 | Gray Space | 149351 | [149351-gray-space.json](./149351-gray-space.json) |
 | Gray Tank | 29394 | [29394-gray-tank.json](./29394-gray-tank.json) |
 | Gray Trading | 406492 | [406492-gray-trading.json](./406492-gray-trading.json) |
@@ -10309,7 +10300,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Green Blood | 103034 | [103034-green-blood.json](./103034-green-blood.json) |
 | Green Breach | 416833 | [416833-green-breach.json](./416833-green-breach.json) |
 | Green Button | 309270 | [309270-green-button.json](./309270-green-button.json) |
-| Green Cat | 36722 | [36722-green-cat.json](./36722-green-cat.json) |
 | Green City | 146462 | [146462-green-city.json](./146462-green-city.json) |
 | Green Crab Grab | 336166 | [336166-green-crab-grab.json](./336166-green-crab-grab.json) |
 | Green Crust | 184799 | [184799-green-crust.json](./184799-green-crust.json) |
