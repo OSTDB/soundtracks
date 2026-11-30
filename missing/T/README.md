@@ -22163,7 +22163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Witcher: Versus | 198179 | [198179-the-witcher-versus.json](./198179-the-witcher-versus.json) |
 | The Witches Pond | 277823 | [277823-the-witches-pond.json](./277823-the-witches-pond.json) |
 | The Witches Story | 270828 | [270828-the-witches-story.json](./270828-the-witches-story.json) |
-| The Witches' Tea Party | 51383 | [51383-the-witches-tea-party.json](./51383-the-witches-tea-party.json) |
 | The Witches' Whisk | 304257 | [304257-the-witches-whisk.json](./304257-the-witches-whisk.json) |
 | The Witching Hour | 394223 | [394223-the-witching-hour.json](./394223-the-witching-hour.json) |
 | The Witchling Marjolaine | 176025 | [176025-the-witchling-marjolaine.json](./176025-the-witchling-marjolaine.json) |
