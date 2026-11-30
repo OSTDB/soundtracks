@@ -4088,6 +4088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrabble Interactive: 2009 Edition | 51157 | [51157-scrabble-interactive-2009-edition.json](./51157-scrabble-interactive-2009-edition.json) |
 | Scrabble Plus | 209005 | [209005-scrabble-plus.json](./209005-scrabble-plus.json) |
 | Scrabble Rack Attack | 78829 | [78829-scrabble-rack-attack.json](./78829-scrabble-rack-attack.json) |
+| Scrabble Shake-Up | 432158 | [432158-scrabble-shake-up.json](./432158-scrabble-shake-up.json) |
 | Scrabble Slam! | 66694 | [66694-scrabble-slam.json](./66694-scrabble-slam.json) |
 | Scrabble Sprint | 191503 | [191503-scrabble-sprint.json](./191503-scrabble-sprint.json) |
 | Scrabble Tetris | 385944 | [385944-scrabble-tetris.json](./385944-scrabble-tetris.json) |
@@ -10152,6 +10153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shiny Ski Resort | 103936 | [103936-shiny-ski-resort.json](./103936-shiny-ski-resort.json) |
 | Shiny Stones | 360696 | [360696-shiny-stones.json](./360696-shiny-stones.json) |
 | Shiny Summer | 164897 | [164897-shiny-summer.json](./164897-shiny-summer.json) |
+| Shiny Treasure: Pirate Blast | 432105 | [432105-shiny-treasure-pirate-blast.json](./432105-shiny-treasure-pirate-blast.json) |
 | Shiny-Man-Adventures | 211751 | [211751-shiny-man-adventures.json](./211751-shiny-man-adventures.json) |
 | Shiny: A Robotic Adventure | 99726 | [99726-shiny-a-robotic-adventure.json](./99726-shiny-a-robotic-adventure.json) |
 | Shiny: Deluxe Edition | 118929 | [118929-shiny-deluxe-edition.json](./118929-shiny-deluxe-edition.json) |
@@ -14438,6 +14440,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skipchaser | 31927 | [31927-skipchaser.json](./31927-skipchaser.json) |
 | Skiplit | 27799 | [27799-skiplit.json](./27799-skiplit.json) |
 | Skipp and Friends: Unexpected Journey | 134285 | [134285-skipp-and-friends-unexpected-journey.json](./134285-skipp-and-friends-unexpected-journey.json) |
+| Skipper | 432154 | [432154-skipper.json](./432154-skipper.json) |
 | Skipper | 61299 | [61299-skipper.json](./61299-skipper.json) |
 | Skipper | 83786 | [83786-skipper.json](./83786-skipper.json) |
 | Skipper & Skeeto: Den Store Legedag | 285638 | [285638-skipper-and-skeeto-den-store-legedag.json](./285638-skipper-and-skeeto-den-store-legedag.json) |
@@ -19709,6 +19712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Some Things Stay Broken | 428935 | [428935-some-things-stay-broken.json](./428935-some-things-stay-broken.json) |
 | Some Trashy Game | 181536 | [181536-some-trashy-game.json](./181536-some-trashy-game.json) |
 | Some Type of Trip | 407613 | [407613-some-type-of-trip.json](./407613-some-type-of-trip.json) |
+| Some Watermelon Simulator | 432098 | [432098-some-watermelon-simulator.json](./432098-some-watermelon-simulator.json) |
 | Some: The House | 350308 | [350308-some-the-house.json](./350308-some-the-house.json) |
 | Somebody's Home: The Boarding House | 428229 | [428229-somebodys-home-the-boarding-house.json](./428229-somebodys-home-the-boarding-house.json) |
 | Someday | 120923 | [120923-someday.json](./120923-someday.json) |
