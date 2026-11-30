@@ -756,7 +756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ylem's Cat | 414903 | [414903-ylems-cat.json](./414903-ylems-cat.json) |
 | Ylvar | 185573 | [185573-ylvar.json](./185573-ylvar.json) |
 | YMF500G | 272040 | [272040-ymf500g.json](./272040-ymf500g.json) |
-| Ymir | 50092 | [50092-ymir.json](./50092-ymir.json) |
 | Ymn7 | 302401 | [302401-ymn7.json](./302401-ymn7.json) |
 | Yn | 229272 | [229272-yn.json](./229272-yn.json) |
 | Yn Moddey Dhoo | 414389 | [414389-yn-moddey-dhoo.json](./414389-yn-moddey-dhoo.json) |
