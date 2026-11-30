@@ -563,6 +563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Rush Champions | 17726 | [17726-quantum-rush-champions.json](./17726-quantum-rush-champions.json) |
 | Quantum Rush Champions: Jump Start Tournament | 172121 | [172121-quantum-rush-champions-jump-start-tournament.json](./172121-quantum-rush-champions-jump-start-tournament.json) |
 | Quantum Rush Online | 212717 | [212717-quantum-rush-online.json](./212717-quantum-rush-online.json) |
+| Quantum Seed | 432067 | [432067-quantum-seed.json](./432067-quantum-seed.json) |
 | Quantum Siege | 54725 | [54725-quantum-siege.json](./54725-quantum-siege.json) |
 | Quantum Sleeper | 318358 | [318358-quantum-sleeper.json](./318358-quantum-sleeper.json) |
 | Quantum Soteriology | 333900 | [333900-quantum-soteriology.json](./333900-quantum-soteriology.json) |
@@ -1185,6 +1186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet is the Eyes | 279263 | [279263-quiet-is-the-eyes.json](./279263-quiet-is-the-eyes.json) |
 | Quiet Manor | 229906 | [229906-quiet-manor.json](./229906-quiet-manor.json) |
 | Quiet Maple | 184992 | [184992-quiet-maple.json](./184992-quiet-maple.json) |
+| Quiet Move | 432134 | [432134-quiet-move.json](./432134-quiet-move.json) |
 | Quiet on Set | 266300 | [266300-quiet-on-set.json](./266300-quiet-on-set.json) |
 | Quiet Rehabilitation | 281411 | [281411-quiet-rehabilitation.json](./281411-quiet-rehabilitation.json) |
 | Quiet Sleep | 117250 | [117250-quiet-sleep.json](./117250-quiet-sleep.json) |
