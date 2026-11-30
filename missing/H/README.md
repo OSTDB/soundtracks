@@ -3267,7 +3267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haunted Obachestra Vol. 1 Awaking | 254617 | [254617-haunted-obachestra-vol-1-awaking.json](./254617-haunted-obachestra-vol-1-awaking.json) |
 | Haunted Obachestra Vol. 2 Bianke | 254618 | [254618-haunted-obachestra-vol-2-bianke.json](./254618-haunted-obachestra-vol-2-bianke.json) |
 | Haunted Observation | 426678 | [426678-haunted-observation.json](./426678-haunted-observation.json) |
-| Haunted Past: Realm of Ghosts | 36380 | [36380-haunted-past-realm-of-ghosts.json](./36380-haunted-past-realm-of-ghosts.json) |
 | Haunted Paws | 302983 | [302983-haunted-paws.json](./302983-haunted-paws.json) |
 | Haunted Places | 207761 | [207761-haunted-places.json](./207761-haunted-places.json) |
 | Haunted Property | 309491 | [309491-haunted-property.json](./309491-haunted-property.json) |
@@ -4511,7 +4510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Height | 380987 | [380987-height.json](./380987-height.json) |
 | Heileen | 63528 | [63528-heileen.json](./63528-heileen.json) |
 | Heileen 2: The Hands Of Fate | 17507 | [17507-heileen-2-the-hands-of-fate.json](./17507-heileen-2-the-hands-of-fate.json) |
-| Heileen 3: New Horizons | 36280 | [36280-heileen-3-new-horizons.json](./36280-heileen-3-new-horizons.json) |
 | Heileen: Sail Away | 50442 | [50442-heileen-sail-away.json](./50442-heileen-sail-away.json) |
 | Heiligenstadt no Uta | 131908 | [131908-heiligenstadt-no-uta.json](./131908-heiligenstadt-no-uta.json) |
 | Heim | 131959 | [131959-heim.json](./131959-heim.json) |
@@ -4928,7 +4926,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell University | 264140 | [264140-hell-university.json](./264140-hell-university.json) |
 | Hell Wait | 399052 | [399052-hell-wait.json](./399052-hell-wait.json) |
 | Hell Warders | 28009 | [28009-hell-warders.json](./28009-hell-warders.json) |
-| Hell Warders - Beta | 36473 | [36473-hell-warders-beta.json](./36473-hell-warders-beta.json) |
 | Hell Warriors | 127380 | [127380-hell-warriors.json](./127380-hell-warriors.json) |
 | Hell Weaver | 192714 | [192714-hell-weaver.json](./192714-hell-weaver.json) |
 | Hell Wedding | 114502 | [114502-hell-wedding.json](./114502-hell-wedding.json) |
@@ -6803,7 +6800,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Among Us | 143686 | [143686-hero-among-us.json](./143686-hero-among-us.json) |
 | Hero and a Wicked Man | 372938 | [372938-hero-and-a-wicked-man.json](./372938-hero-and-a-wicked-man.json) |
 | Hero and Daughter | 58887 | [58887-hero-and-daughter.json](./58887-hero-and-daughter.json) |
-| Hero and Daughter+ | 36388 | [36388-hero-and-daughter.json](./36388-hero-and-daughter.json) |
 | Hero Bank | 61446 | [61446-hero-bank.json](./61446-hero-bank.json) |
 | Hero Bank 2 | 60825 | [60825-hero-bank-2.json](./60825-hero-bank-2.json) |
 | Hero Barrier | 29747 | [29747-hero-barrier.json](./29747-hero-barrier.json) |
@@ -7266,7 +7262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Solitairea | 294862 | [294862-heroes-of-solitairea.json](./294862-heroes-of-solitairea.json) |
 | Heroes of SoulCraft | 17770 | [17770-heroes-of-soulcraft.json](./17770-heroes-of-soulcraft.json) |
 | Heroes of Spyria | 250462 | [250462-heroes-of-spyria.json](./250462-heroes-of-spyria.json) |
-| Heroes of Steel RPG | 36360 | [36360-heroes-of-steel-rpg.json](./36360-heroes-of-steel-rpg.json) |
 | Heroes of Steel Tactics RPG | 53191 | [53191-heroes-of-steel-tactics-rpg.json](./53191-heroes-of-steel-tactics-rpg.json) |
 | Heroes of the 357th | 15474 | [15474-heroes-of-the-357th.json](./15474-heroes-of-the-357th.json) |
 | Heroes of the Ashenwatch | 267850 | [267850-heroes-of-the-ashenwatch.json](./267850-heroes-of-the-ashenwatch.json) |
@@ -12683,7 +12678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotel Tycoon 2 | 104296 | [104296-hotel-tycoon-2.json](./104296-hotel-tycoon-2.json) |
 | Hotel Tycoon 2 HD | 101014 | [101014-hotel-tycoon-2-hd.json](./101014-hotel-tycoon-2-hd.json) |
 | Hotel VIP | 384876 | [384876-hotel-vip.json](./384876-hotel-vip.json) |
-| Hotel: Collector's Edition | 36379 | [36379-hotel-collectors-edition.json](./36379-hotel-collectors-edition.json) |
 | Hotel: Lake DLC | 265871 | [265871-hotel-lake-dlc.json](./265871-hotel-lake-dlc.json) |
 | Hotel: Lake Edition | 265870 | [265870-hotel-lake-edition.json](./265870-hotel-lake-edition.json) |
 | Hotelnomaly | 318062 | [318062-hotelnomaly.json](./318062-hotelnomaly.json) |
