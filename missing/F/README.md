@@ -322,7 +322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fable Mosaics: Rapunzel | 294218 | [294218-fable-mosaics-rapunzel.json](./294218-fable-mosaics-rapunzel.json) |
 | Fable of Fairy Stones | 222064 | [222064-fable-of-fairy-stones.json](./222064-fable-of-fairy-stones.json) |
 | Fable of Sand Paws | 203986 | [203986-fable-of-sand-paws.json](./203986-fable-of-sand-paws.json) |
-| Fable Rush | 52283 | [52283-fable-rush.json](./52283-fable-rush.json) |
 | Fable: 20th Anniversary Demake | 342668 | [342668-fable-20th-anniversary-demake.json](./342668-fable-20th-anniversary-demake.json) |
 | Fable: Coin Golf | 92131 | [92131-fable-coin-golf.json](./92131-fable-coin-golf.json) |
 | Fable: Order of the Hero | 405262 | [405262-fable-order-of-the-hero.json](./405262-fable-order-of-the-hero.json) |
@@ -2851,7 +2850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Frenzy 3: Madagascar | 54031 | [54031-farm-frenzy-3-madagascar.json](./54031-farm-frenzy-3-madagascar.json) |
 | Farm Frenzy 3: Madagascar HD | 93909 | [93909-farm-frenzy-3-madagascar-hd.json](./93909-farm-frenzy-3-madagascar-hd.json) |
 | Farm Frenzy 3: Russian Roulette | 54030 | [54030-farm-frenzy-3-russian-roulette.json](./54030-farm-frenzy-3-russian-roulette.json) |
-| Farm Frenzy 3: Russian Village | 53034 | [53034-farm-frenzy-3-russian-village.json](./53034-farm-frenzy-3-russian-village.json) |
 | Farm Frenzy 4 | 17317 | [17317-farm-frenzy-4.json](./17317-farm-frenzy-4.json) |
 | Farm Frenzy Collection | 34762 | [34762-farm-frenzy-collection.json](./34762-farm-frenzy-collection.json) |
 | Farm Frenzy Madness | 53033 | [53033-farm-frenzy-madness.json](./53033-farm-frenzy-madness.json) |
@@ -3778,6 +3776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fate/Grand Order: Anti-Primate Biosphere, Tunguska Sanctuary | 415292 | [415292-fate-grand-order-anti-primate-biosphere-tunguska-sanctuary.json](./415292-fate-grand-order-anti-primate-biosphere-tunguska-sanctuary.json) |
 | Fate/Grand Order: Babylonia | 414462 | [414462-fate-grand-order-babylonia.json](./414462-fate-grand-order-babylonia.json) |
 | Fate/Grand Order: Chronicles of an Eternal Nostalgic Journey, Past Chaldea | 421066 | [421066-fate-grand-order-chronicles-of-an-eternal-nostalgic-journey-past-chaldea.json](./421066-fate-grand-order-chronicles-of-an-eternal-nostalgic-journey-past-chaldea.json) |
+| Fate/Grand Order: Cosmos in the Lostbelt - Final Chapter | 421015 | [421015-fate-grand-order-cosmos-in-the-lostbelt-final-chapter.json](./421015-fate-grand-order-cosmos-in-the-lostbelt-final-chapter.json) |
 | Fate/Grand Order: Cosmos in the Lostbelt - Prologue | 416798 | [416798-fate-grand-order-cosmos-in-the-lostbelt-prologue.json](./416798-fate-grand-order-cosmos-in-the-lostbelt-prologue.json) |
 | Fate/Grand Order: Epic of Remnant EX - SE.RA.PH | 414365 | [414365-fate-grand-order-epic-of-remnant-ex-se-ra-ph.json](./414365-fate-grand-order-epic-of-remnant-ex-se-ra-ph.json) |
 | Fate/Grand Order: Epic of Remnant I - Shinjuku | 414364 | [414364-fate-grand-order-epic-of-remnant-i-shinjuku.json](./414364-fate-grand-order-epic-of-remnant-i-shinjuku.json) |
@@ -3802,6 +3801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fate/Grand Order: Singularity VI - Camelot | 417421 | [417421-fate-grand-order-singularity-vi-camelot.json](./417421-fate-grand-order-singularity-vi-camelot.json) |
 | Fate/Grand Order: Spiral Proof World - Lilim Harlot | 419173 | [419173-fate-grand-order-spiral-proof-world-lilim-harlot.json](./419173-fate-grand-order-spiral-proof-world-lilim-harlot.json) |
 | Fate/Grand Order: Summer Celeb Experience! | 418687 | [418687-fate-grand-order-summer-celeb-experience.json](./418687-fate-grand-order-summer-celeb-experience.json) |
+| Fate/Grand Order: The Beginning of After Time | 421105 | [421105-fate-grand-order-the-beginning-of-after-time.json](./421105-fate-grand-order-the-beginning-of-after-time.json) |
 | Fate/Grand Order: Tokugawa Restoration Labyrinth - Ooku | 413488 | [413488-fate-grand-order-tokugawa-restoration-labyrinth-ooku.json](./413488-fate-grand-order-tokugawa-restoration-labyrinth-ooku.json) |
 | Fate/Grand Order: Vengeful Demon's Wail at the Prison Tower | 418739 | [418739-fate-grand-order-vengeful-demons-wail-at-the-prison-tower.json](./418739-fate-grand-order-vengeful-demons-wail-at-the-prison-tower.json) |
 | Fate/Hollow Ataraxia | 12329 | [12329-fate-hollow-ataraxia.json](./12329-fate-hollow-ataraxia.json) |
@@ -4902,7 +4902,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fidget Spinner | 41921 | [41921-fidget-spinner.json](./41921-fidget-spinner.json) |
 | Fidget Spinner - Extra Speed | 102606 | [102606-fidget-spinner-extra-speed.json](./102606-fidget-spinner-extra-speed.json) |
 | Fidget Spinner RPG | 199784 | [199784-fidget-spinner-rpg.json](./199784-fidget-spinner-rpg.json) |
-| Fidget Spinner Simulator | 51415 | [51415-fidget-spinner-simulator.json](./51415-fidget-spinner-simulator.json) |
 | Fidget Spinner Simulator 2018 | 98741 | [98741-fidget-spinner-simulator-2018.json](./98741-fidget-spinner-simulator-2018.json) |
 | Fidget Town | 220247 | [220247-fidget-town.json](./220247-fidget-town.json) |
 | Fidget Widget | 373057 | [373057-fidget-widget.json](./373057-fidget-widget.json) |
@@ -7465,7 +7464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Flop | 272770 | [272770-fish-flop.json](./272770-fish-flop.json) |
 | Fish Fly Fever | 134685 | [134685-fish-fly-fever.json](./134685-fish-fly-fever.json) |
 | Fish Food! | 146431 | [146431-fish-food.json](./146431-fish-food.json) |
-| Fish for gold | 51584 | [51584-fish-for-gold.json](./51584-fish-for-gold.json) |
 | Fish For Reel | 87185 | [87185-fish-for-reel.json](./87185-fish-for-reel.json) |
 | Fish Game | 269021 | [269021-fish-game.json](./269021-fish-game.json) |
 | Fish Game | 381020 | [381020-fish-game.json](./381020-fish-game.json) |
@@ -11175,7 +11173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forbidden Quake OST Liner Notes | 262422 | [262422-forbidden-quake-ost-liner-notes.json](./262422-forbidden-quake-ost-liner-notes.json) |
 | Forbidden Quest | 25087 | [25087-forbidden-quest.json](./25087-forbidden-quest.json) |
 | Forbidden Secrets: Alien Town | 54036 | [54036-forbidden-secrets-alien-town.json](./54036-forbidden-secrets-alien-town.json) |
-| Forbidden Secrets: Alien Town - Collector's Edition | 53035 | [53035-forbidden-secrets-alien-town-collectors-edition.json](./53035-forbidden-secrets-alien-town-collectors-edition.json) |
 | Forbidden Siren 2 | 14411 | [14411-forbidden-siren-2.json](./14411-forbidden-siren-2.json) |
 | Forbidden Solitaire | 330176 | [330176-forbidden-solitaire.json](./330176-forbidden-solitaire.json) |
 | Forbidden Solitaire: The Discarded | 425907 | [425907-forbidden-solitaire-the-discarded.json](./425907-forbidden-solitaire-the-discarded.json) |
@@ -11657,7 +11654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forgotten Journey | 154105 | [154105-forgotten-journey.json](./154105-forgotten-journey.json) |
 | Forgotten Journey | 350352 | [350352-forgotten-journey.json](./350352-forgotten-journey.json) |
 | Forgotten Knight | 277124 | [277124-forgotten-knight.json](./277124-forgotten-knight.json) |
-| Forgotten Land | 53096 | [53096-forgotten-land.json](./53096-forgotten-land.json) |
 | Forgotten Lands: First Colony | 64724 | [64724-forgotten-lands-first-colony.json](./64724-forgotten-lands-first-colony.json) |
 | Forgotten Lands: Online | 340236 | [340236-forgotten-lands-online.json](./340236-forgotten-lands-online.json) |
 | Forgotten Lectures: Fall of a Dynasty - The Beginning | 260447 | [260447-forgotten-lectures-fall-of-a-dynasty-the-beginning.json](./260447-forgotten-lectures-fall-of-a-dynasty-the-beginning.json) |
@@ -12849,7 +12845,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foxfall | 127526 | [127526-foxfall.json](./127526-foxfall.json) |
 | Foxfire | 404247 | [404247-foxfire.json](./404247-foxfire.json) |
 | FoxFire Mine | 279142 | [279142-foxfire-mine.json](./279142-foxfire-mine.json) |
-| Foxfolk | 52050 | [52050-foxfolk.json](./52050-foxfolk.json) |
 | FoxHaunt | 386279 | [386279-foxhaunt.json](./386279-foxhaunt.json) |
 | Foxhaven | 269966 | [269966-foxhaven.json](./269966-foxhaven.json) |
 | Foxhole | 27091 | [27091-foxhole.json](./27091-foxhole.json) |
