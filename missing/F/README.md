@@ -1121,7 +1121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fall Of The MS Estonia | 294295 | [294295-fall-of-the-ms-estonia.json](./294295-fall-of-the-ms-estonia.json) |
 | Fall of the New Age | 177095 | [177095-fall-of-the-new-age.json](./177095-fall-of-the-new-age.json) |
 | Fall of the New Age: Collector's Edition | 251468 | [251468-fall-of-the-new-age-collectors-edition.json](./251468-fall-of-the-new-age-collectors-edition.json) |
-| Fall of the New Age: Premium Edition | 36265 | [36265-fall-of-the-new-age-premium-edition.json](./36265-fall-of-the-new-age-premium-edition.json) |
 | Fall of the Son | 264108 | [264108-fall-of-the-son.json](./264108-fall-of-the-son.json) |
 | Fall of the Space Core, Vol. 1 | 392847 | [392847-fall-of-the-space-core-vol-1.json](./392847-fall-of-the-space-core-vol-1.json) |
 | Fall of the Stick Knights | 251797 | [251797-fall-of-the-stick-knights.json](./251797-fall-of-the-stick-knights.json) |
@@ -11429,7 +11428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forestress Shade | 397495 | [397495-forestress-shade.json](./397495-forestress-shade.json) |
 | Forestrike | 310694 | [310694-forestrike.json](./310694-forestrike.json) |
 | Forestry | 29950 | [29950-forestry.json](./29950-forestry.json) |
-| Forestry 2017 - The Simulation | 36394 | [36394-forestry-2017-the-simulation.json](./36394-forestry-2017-the-simulation.json) |
 | Forestry 2017: The Simulation | 24718 | [24718-forestry-2017-the-simulation.json](./24718-forestry-2017-the-simulation.json) |
 | Forestry: The Simulation | 147858 | [147858-forestry-the-simulation.json](./147858-forestry-the-simulation.json) |
 | Forests Are For Trees | 107021 | [107021-forests-are-for-trees.json](./107021-forests-are-for-trees.json) |
@@ -11911,7 +11909,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Formula Rush | 332868 | [332868-formula-rush.json](./332868-formula-rush.json) |
 | Formula Team | 157899 | [157899-formula-team.json](./157899-formula-team.json) |
 | Formula Top | 199646 | [199646-formula-top.json](./199646-formula-top.json) |
-| Formula Truck 2013 | 36392 | [36392-formula-truck-2013.json](./36392-formula-truck-2013.json) |
 | Formula Uno Racing | 375718 | [375718-formula-uno-racing.json](./375718-formula-uno-racing.json) |
 | Formula V20: 1985 | 304140 | [304140-formula-v20-1985.json](./304140-formula-v20-1985.json) |
 | Formula X | 99643 | [99643-formula-x.json](./99643-formula-x.json) |
