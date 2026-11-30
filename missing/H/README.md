@@ -2214,7 +2214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Rock Dice Party | 228298 | [228298-hard-rock-dice-party.json](./228298-hard-rock-dice-party.json) |
 | Hard Rock Pinball | 133434 | [133434-hard-rock-pinball.json](./133434-hard-rock-pinball.json) |
 | Hard Rock Racing | 103878 | [103878-hard-rock-racing.json](./103878-hard-rock-racing.json) |
-| Hard Rock Zombie Truck | 54337 | [54337-hard-rock-zombie-truck.json](./54337-hard-rock-zombie-truck.json) |
 | Hard Rock Zombie Truck Plastiline | 109870 | [109870-hard-rock-zombie-truck-plastiline.json](./109870-hard-rock-zombie-truck-plastiline.json) |
 | Hard Room | 33806 | [33806-hard-room.json](./33806-hard-room.json) |
 | Hard Steel | 152710 | [152710-hard-steel.json](./152710-hard-steel.json) |
