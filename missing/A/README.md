@@ -17706,6 +17706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashen World | 379451 | [379451-ashen-world.json](./379451-ashen-world.json) |
 | Ashen: Definitive Edition | 165871 | [165871-ashen-definitive-edition.json](./165871-ashen-definitive-edition.json) |
 | Ashen: Nightstorm Isle | 133044 | [133044-ashen-nightstorm-isle.json](./133044-ashen-nightstorm-isle.json) |
+| Ashenreign | 432005 | [432005-ashenreign.json](./432005-ashenreign.json) |
 | Ashentia Hauntings | 386822 | [386822-ashentia-hauntings.json](./386822-ashentia-hauntings.json) |
 | Asher | 184726 | [184726-asher.json](./184726-asher.json) |
 | Asher | 33483 | [33483-asher.json](./33483-asher.json) |
@@ -18752,6 +18753,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Bounty | 415830 | [415830-astral-bounty.json](./415830-astral-bounty.json) |
 | Astral Break | 326916 | [326916-astral-break.json](./326916-astral-break.json) |
 | Astral Chain | 115283 | [115283-astral-chain.json](./115283-astral-chain.json) |
+| Astral Chain Recomp | 431987 | [431987-astral-chain-recomp.json](./431987-astral-chain-recomp.json) |
 | Astral Chain: Collector's Edition | 136273 | [136273-astral-chain-collectors-edition.json](./136273-astral-chain-collectors-edition.json) |
 | Astral Chain: Limited Edition | 136025 | [136025-astral-chain-limited-edition.json](./136025-astral-chain-limited-edition.json) |
 | Astral Chronicles | 124444 | [124444-astral-chronicles.json](./124444-astral-chronicles.json) |
@@ -19881,6 +19883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atomic City | 371147 | [371147-atomic-city.json](./371147-atomic-city.json) |
 | Atomic City Adventures: The Case of the Black Dragon | 65718 | [65718-atomic-city-adventures-the-case-of-the-black-dragon.json](./65718-atomic-city-adventures-the-case-of-the-black-dragon.json) |
 | Atomic Cyclecar Racing | 192363 | [192363-atomic-cyclecar-racing.json](./192363-atomic-cyclecar-racing.json) |
+| Atomic Cyclecar Racing 2 | 431860 | [431860-atomic-cyclecar-racing-2.json](./431860-atomic-cyclecar-racing-2.json) |
 | Atomic Driver | 73731 | [73731-atomic-driver.json](./73731-atomic-driver.json) |
 | Atomic Escape | 203879 | [203879-atomic-escape.json](./203879-atomic-escape.json) |
 | Atomic Exile | 303900 | [303900-atomic-exile.json](./303900-atomic-exile.json) |
