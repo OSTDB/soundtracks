@@ -2235,7 +2235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victoria's Body | 158655 | [158655-victorias-body.json](./158655-victorias-body.json) |
 | Victoriam | 374917 | [374917-victoriam.json](./374917-victoriam.json) |
 | Victorian Admirals | 17039 | [17039-victorian-admirals.json](./17039-victorian-admirals.json) |
-| Victorian Admirals Anthology | 36399 | [36399-victorian-admirals-anthology.json](./36399-victorian-admirals-anthology.json) |
 | Victorian Admirals: Caroline Crisis 1885 | 58290 | [58290-victorian-admirals-caroline-crisis-1885.json](./58290-victorian-admirals-caroline-crisis-1885.json) |
 | Victorian Admirals: Marianas Incident 1887 | 58293 | [58293-victorian-admirals-marianas-incident-1887.json](./58293-victorian-admirals-marianas-incident-1887.json) |
 | Victorian Admirals: Panama Crisis 1885 | 58291 | [58291-victorian-admirals-panama-crisis-1885.json](./58291-victorian-admirals-panama-crisis-1885.json) |
@@ -2422,7 +2421,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vietcong: Red Dawn | 62327 | [62327-vietcong-red-dawn.json](./62327-vietcong-red-dawn.json) |
 | VietDoom | 196013 | [196013-vietdoom.json](./196013-vietdoom.json) |
 | Vietnam | 80736 | [80736-vietnam.json](./80736-vietnam.json) |
-| Vietnam '65 | 36116 | [36116-vietnam-65.json](./36116-vietnam-65.json) |
 | Vietnam '66 | 292480 | [292480-vietnam-66.json](./292480-vietnam-66.json) |
 | Vietnam 2: Special Assignment | 73247 | [73247-vietnam-2-special-assignment.json](./73247-vietnam-2-special-assignment.json) |
 | Vietnam Communist: Against U.S. Invasion | 423727 | [423727-vietnam-communist-against-u-s-invasion.json](./423727-vietnam-communist-against-u-s-invasion.json) |
@@ -2502,7 +2500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viking Age: Odin’s Warrior | 103414 | [103414-viking-age-odin-s-warrior.json](./103414-viking-age-odin-s-warrior.json) |
 | Viking Berserker | 154050 | [154050-viking-berserker.json](./154050-viking-berserker.json) |
 | Viking Breaker | 346586 | [346586-viking-breaker.json](./346586-viking-breaker.json) |
-| Viking Brothers | 36372 | [36372-viking-brothers.json](./36372-viking-brothers.json) |
 | Viking Brothers 2 | 53872 | [53872-viking-brothers-2.json](./53872-viking-brothers-2.json) |
 | Viking Brothers 3 CE | 104452 | [104452-viking-brothers-3-ce.json](./104452-viking-brothers-3-ce.json) |
 | Viking Brothers 3: Collector's Edition | 177091 | [177091-viking-brothers-3-collectors-edition.json](./177091-viking-brothers-3-collectors-edition.json) |
