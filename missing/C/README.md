@@ -3585,7 +3585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cars Race-O-Rama | 4749 | [4749-cars-race-o-rama.json](./4749-cars-race-o-rama.json) |
 | Cars Spin | 303397 | [303397-cars-spin.json](./303397-cars-spin.json) |
 | Cars Supercharged | 76453 | [76453-cars-supercharged.json](./76453-cars-supercharged.json) |
-| Cars Toon | 36249 | [36249-cars-toon.json](./36249-cars-toon.json) |
 | Cars Toon Mater's Tall Tales | 50687 | [50687-cars-toon-maters-tall-tales.json](./50687-cars-toon-maters-tall-tales.json) |
 | Cars Toon: Tokyo Mater | 230550 | [230550-cars-toon-tokyo-mater.json](./230550-cars-toon-tokyo-mater.json) |
 | Cars vs Train | 230939 | [230939-cars-vs-train.json](./230939-cars-vs-train.json) |
@@ -7801,7 +7800,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cherry Tower | 281040 | [281040-cherry-tower.json](./281040-cherry-tower.json) |
 | Cherry Tree High Comedy Club | 10080 | [10080-cherry-tree-high-comedy-club.json](./10080-cherry-tree-high-comedy-club.json) |
 | Cherry Tree High Girls' Fight | 33094 | [33094-cherry-tree-high-girls-fight.json](./33094-cherry-tree-high-girls-fight.json) |
-| Cherry Tree High I! My! Girls! | 36156 | [36156-cherry-tree-high-i-my-girls.json](./36156-cherry-tree-high-i-my-girls.json) |
 | Cherry Tree High!! My! Girls! | 10081 | [10081-cherry-tree-high-my-girls.json](./10081-cherry-tree-high-my-girls.json) |
 | Cherry VX | 161380 | [161380-cherry-vx.json](./161380-cherry-vx.json) |
 | Cherry's Joi | 307209 | [307209-cherrys-joi.json](./307209-cherrys-joi.json) |
@@ -13884,7 +13882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colonies | 118353 | [118353-colonies.json](./118353-colonies.json) |
 | Colonies End | 122829 | [122829-colonies-end.json](./122829-colonies-end.json) |
 | Colonies of The Remnant | 302867 | [302867-colonies-of-the-remnant.json](./302867-colonies-of-the-remnant.json) |
-| Colonies Online | 36439 | [36439-colonies-online.json](./36439-colonies-online.json) |
 | Colonies: Neociv | 311707 | [311707-colonies-neociv.json](./311707-colonies-neociv.json) |
 | Colonisator | 336634 | [336634-colonisator.json](./336634-colonisator.json) |
 | Coloniser | 382544 | [382544-coloniser.json](./382544-coloniser.json) |
@@ -14546,7 +14543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colossal Cave VR | 253587 | [253587-colossal-cave-vr.json](./253587-colossal-cave-vr.json) |
 | Colossal Citadels | 217343 | [217343-colossal-citadels.json](./217343-colossal-citadels.json) |
 | Colossal Crisis | 338880 | [338880-colossal-crisis.json](./338880-colossal-crisis.json) |
-| Colossal Kaiju Combat: Kaijuland Battles | 36353 | [36353-colossal-kaiju-combat-kaijuland-battles.json](./36353-colossal-kaiju-combat-kaijuland-battles.json) |
 | Colossal Kickoff | 343767 | [343767-colossal-kickoff.json](./343767-colossal-kickoff.json) |
 | Colossal Saga | 126663 | [126663-colossal-saga.json](./126663-colossal-saga.json) |
 | Colossals | 127686 | [127686-colossals.json](./127686-colossals.json) |
@@ -15055,7 +15051,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command-Ω Omega | 357814 | [357814-command-omega.json](./357814-command-omega.json) |
 | Command: Aces of the Deep | 72276 | [72276-command-aces-of-the-deep.json](./72276-command-aces-of-the-deep.json) |
 | Command: Modern Air / Naval Operations | 79974 | [79974-command-modern-air-naval-operations.json](./79974-command-modern-air-naval-operations.json) |
-| Command: Modern Air / Naval Operations WOTY | 36237 | [36237-command-modern-air-naval-operations-woty.json](./36237-command-modern-air-naval-operations-woty.json) |
 | Command: Modern Operations | 123352 | [123352-command-modern-operations.json](./123352-command-modern-operations.json) |
 | Command: Modern Operations - Chains of War | 167870 | [167870-command-modern-operations-chains-of-war.json](./167870-command-modern-operations-chains-of-war.json) |
 | Command: Modern Operations - Desert Storm | 115909 | [115909-command-modern-operations-desert-storm.json](./115909-command-modern-operations-desert-storm.json) |
@@ -15291,8 +15286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Company of Heroes 2: Soviet Commander - Urban Defense Tactics | 168274 | [168274-company-of-heroes-2-soviet-commander-urban-defense-tactics.json](./168274-company-of-heroes-2-soviet-commander-urban-defense-tactics.json) |
 | Company of Heroes 2: The British Forces | 11496 | [11496-company-of-heroes-2-the-british-forces.json](./11496-company-of-heroes-2-the-british-forces.json) |
 | Company of Heroes 2: The Western Front Armies | 8444 | [8444-company-of-heroes-2-the-western-front-armies.json](./8444-company-of-heroes-2-the-western-front-armies.json) |
-| Company of Heroes 2: The Western Front Armies - Oberkommando West | 36375 | [36375-company-of-heroes-2-the-western-front-armies-oberkommando-west.json](./36375-company-of-heroes-2-the-western-front-armies-oberkommando-west.json) |
-| Company of Heroes 2: The Western Front Armies - US Forces | 36374 | [36374-company-of-heroes-2-the-western-front-armies-us-forces.json](./36374-company-of-heroes-2-the-western-front-armies-us-forces.json) |
 | Company of Heroes 2: US Forces Commander - Mechanized Company | 168289 | [168289-company-of-heroes-2-us-forces-commander-mechanized-company.json](./168289-company-of-heroes-2-us-forces-commander-mechanized-company.json) |
 | Company of Heroes 2: US Forces Commander - Rifle Company | 168290 | [168290-company-of-heroes-2-us-forces-commander-rifle-company.json](./168290-company-of-heroes-2-us-forces-commander-rifle-company.json) |
 | Company of Heroes 2: Victory at Stalingrad | 52834 | [52834-company-of-heroes-2-victory-at-stalingrad.json](./52834-company-of-heroes-2-victory-at-stalingrad.json) |
@@ -22358,7 +22351,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubeshift | 54542 | [54542-cubeshift.json](./54542-cubeshift.json) |
 | CubeShooter | 203967 | [203967-cubeshooter.json](./203967-cubeshooter.json) |
 | CubeShot | 218635 | [218635-cubeshot.json](./218635-cubeshot.json) |
-| Cubesis | 36225 | [36225-cubesis.json](./36225-cubesis.json) |
 | CubeStrike | 412222 | [412222-cubestrike.json](./412222-cubestrike.json) |
 | Cubetastic | 52337 | [52337-cubetastic.json](./52337-cubetastic.json) |
 | Cubether | 221232 | [221232-cubether.json](./221232-cubether.json) |
@@ -22714,7 +22706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cultivator Legacy | 199987 | [199987-cultivator-legacy.json](./199987-cultivator-legacy.json) |
 | Culto a los dioses | 228428 | [228428-culto-a-los-dioses.json](./228428-culto-a-los-dioses.json) |
 | Cultris II | 61485 | [61485-cultris-ii.json](./61485-cultris-ii.json) |
-| Cults and Daggers | 36160 | [36160-cults-and-daggers.json](./36160-cults-and-daggers.json) |
 | Cults of the Endtimes | 389742 | [389742-cults-of-the-endtimes.json](./389742-cults-of-the-endtimes.json) |
 | Cultural Delights | 348594 | [348594-cultural-delights.json](./348594-cultural-delights.json) |
 | Culture House | 260631 | [260631-culture-house.json](./260631-culture-house.json) |
