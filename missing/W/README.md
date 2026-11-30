@@ -2225,7 +2225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warring Kingdoms: Chronicles of War | 423308 | [423308-warring-kingdoms-chronicles-of-war.json](./423308-warring-kingdoms-chronicles-of-war.json) |
 | Warring States | 168687 | [168687-warring-states.json](./168687-warring-states.json) |
 | Warring States Tactics | 60516 | [60516-warring-states-tactics.json](./60516-warring-states-tactics.json) |
-| Warring States: Tactics | 36417 | [36417-warring-states-tactics.json](./36417-warring-states-tactics.json) |
 | Warring Universe | 290459 | [290459-warring-universe.json](./290459-warring-universe.json) |
 | Warring Worms | 73769 | [73769-warring-worms.json](./73769-warring-worms.json) |
 | Warring Worms: The Worm (re)Turns | 73285 | [73285-warring-worms-the-worm-re-turns.json](./73285-warring-worms-the-worm-re-turns.json) |
@@ -3381,7 +3380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Sing Superstar Quiz | 63900 | [63900-we-sing-superstar-quiz.json](./63900-we-sing-superstar-quiz.json) |
 | We Sing UK Hits | 5274 | [5274-we-sing-uk-hits.json](./5274-we-sing-uk-hits.json) |
 | We Ski & Snowboard | 5276 | [5276-we-ski-and-snowboard.json](./5276-we-ski-and-snowboard.json) |
-| We Slay Monsters | 36183 | [36183-we-slay-monsters.json](./36183-we-slay-monsters.json) |
 | We Stay Behind | 121827 | [121827-we-stay-behind.json](./121827-we-stay-behind.json) |
 | We Steal From Old People: The Game | 429108 | [429108-we-steal-from-old-people-the-game.json](./429108-we-steal-from-old-people-the-game.json) |
 | We Surrender! | 427109 | [427109-we-surrender.json](./427109-we-surrender.json) |
@@ -6304,7 +6302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildlife Matters | 280438 | [280438-wildlife-matters.json](./280438-wildlife-matters.json) |
 | Wildlife Park | 17591 | [17591-wildlife-park.json](./17591-wildlife-park.json) |
 | Wildlife Park 2 | 17491 | [17491-wildlife-park-2.json](./17491-wildlife-park-2.json) |
-| Wildlife Park 2 - Horses | 36286 | [36286-wildlife-park-2-horses.json](./36286-wildlife-park-2-horses.json) |
 | Wildlife Park 2: Crazy Zoo | 17524 | [17524-wildlife-park-2-crazy-zoo.json](./17524-wildlife-park-2-crazy-zoo.json) |
 | Wildlife Park 2: Dino World | 17551 | [17551-wildlife-park-2-dino-world.json](./17551-wildlife-park-2-dino-world.json) |
 | Wildlife Park 2: Domestic Animals | 163273 | [163273-wildlife-park-2-domestic-animals.json](./163273-wildlife-park-2-domestic-animals.json) |
@@ -9061,7 +9058,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Words cannot convey | 105709 | [105709-words-cannot-convey.json](./105709-words-cannot-convey.json) |
 | Words Collide | 254165 | [254165-words-collide.json](./254165-words-collide.json) |
 | Words for a bird | 134692 | [134692-words-for-a-bird.json](./134692-words-for-a-bird.json) |
-| Words for Evil | 36107 | [36107-words-for-evil.json](./36107-words-for-evil.json) |
 | Words for in Between | 398282 | [398282-words-for-in-between.json](./398282-words-for-in-between.json) |
 | Words from Pluto... | 395061 | [395061-words-from-pluto.json](./395061-words-from-pluto.json) |
 | Words Guesser | 314664 | [314664-words-guesser.json](./314664-words-guesser.json) |
@@ -9527,7 +9523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Kadal: Protector of Hammerdale | 423239 | [423239-world-of-kadal-protector-of-hammerdale.json](./423239-world-of-kadal-protector-of-hammerdale.json) |
 | World of Kings | 119227 | [119227-world-of-kings.json](./119227-world-of-kings.json) |
 | World of Kung Fu United | 98485 | [98485-world-of-kung-fu-united.json](./98485-world-of-kung-fu-united.json) |
-| World of Leaders | 36140 | [36140-world-of-leaders.json](./36140-world-of-leaders.json) |
 | World of Legends | 115461 | [115461-world-of-legends.json](./115461-world-of-legends.json) |
 | World of Machines: Tanks War Operation | 257710 | [257710-world-of-machines-tanks-war-operation.json](./257710-world-of-machines-tanks-war-operation.json) |
 | World of Magic: Rise of Magic | 304918 | [304918-world-of-magic-rise-of-magic.json](./304918-world-of-magic-rise-of-magic.json) |
@@ -10137,10 +10132,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WorldNeverland: White Rose Wedding Attire Set | 302303 | [302303-worldneverland-white-rose-wedding-attire-set.json](./302303-worldneverland-white-rose-wedding-attire-set.json) |
 | WorldQuest | 101609 | [101609-worldquest.json](./101609-worldquest.json) |
 | Worldquiz | 243084 | [243084-worldquiz.json](./243084-worldquiz.json) |
-| Worlds | 36277 | [36277-worlds.json](./36277-worlds.json) |
 | Worlds | 381007 | [381007-worlds.json](./381007-worlds.json) |
 | Worlds Adrift | 17836 | [17836-worlds-adrift.json](./17836-worlds-adrift.json) |
-| Worlds Adrift Island Creator | 36387 | [36387-worlds-adrift-island-creator.json](./36387-worlds-adrift-island-creator.json) |
 | Worlds Align: Beginning | 187933 | [187933-worlds-align-beginning.json](./187933-worlds-align-beginning.json) |
 | Worlds Align: Beginning - Collector's Edition | 254909 | [254909-worlds-align-beginning-collectors-edition.json](./254909-worlds-align-beginning-collectors-edition.json) |
 | Worlds Align: Deadly Dream | 187945 | [187945-worlds-align-deadly-dream.json](./187945-worlds-align-deadly-dream.json) |
