@@ -1726,7 +1726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewel Quest: Seven Seas - Collector's Edition | 31047 | [31047-jewel-quest-seven-seas-collectors-edition.json](./31047-jewel-quest-seven-seas-collectors-edition.json) |
 | Jewel Quest: The Sapphire Dragon | 210021 | [210021-jewel-quest-the-sapphire-dragon.json](./210021-jewel-quest-the-sapphire-dragon.json) |
 | Jewel Quest: The Sapphire Dragon | 85213 | [85213-jewel-quest-the-sapphire-dragon.json](./85213-jewel-quest-the-sapphire-dragon.json) |
-| Jewel Rotation | 38668 | [38668-jewel-rotation.json](./38668-jewel-rotation.json) |
 | Jewel Run | 223830 | [223830-jewel-run.json](./223830-jewel-run.json) |
 | Jewel Shooter | 10477 | [10477-jewel-shooter.json](./10477-jewel-shooter.json) |
 | Jewel Spirits | 347733 | [347733-jewel-spirits.json](./347733-jewel-spirits.json) |
@@ -4716,7 +4715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just One Boss | 179648 | [179648-just-one-boss.json](./179648-just-one-boss.json) |
 | Just One Chance | 181701 | [181701-just-one-chance.json](./181701-just-one-chance.json) |
 | Just One Color | 87951 | [87951-just-one-color.json](./87951-just-one-color.json) |
-| Just One Line | 40702 | [40702-just-one-line.json](./40702-just-one-line.json) |
 | Just One Man | 390340 | [390340-just-one-man.json](./390340-just-one-man.json) |
 | Just One More Coin | 424326 | [424326-just-one-more-coin.json](./424326-just-one-more-coin.json) |
 | Just One More Fly | 424328 | [424328-just-one-more-fly.json](./424328-just-one-more-fly.json) |
