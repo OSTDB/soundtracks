@@ -2428,7 +2428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harlequin's Nightmare | 108817 | [108817-harlequins-nightmare.json](./108817-harlequins-nightmare.json) |
 | Harlequinade | 406863 | [406863-harlequinade.json](./406863-harlequinade.json) |
 | Harley Davidson: Race Across America | 49926 | [49926-harley-davidson-race-across-america.json](./49926-harley-davidson-race-across-america.json) |
-| Harley Pasternak's Hollywood Workout | 50963 | [50963-harley-pasternaks-hollywood-workout.json](./50963-harley-pasternaks-hollywood-workout.json) |
 | Harley-Davidson & L.A. Riders | 39479 | [39479-harley-davidson-and-l-a-riders.json](./39479-harley-davidson-and-l-a-riders.json) |
 | Harley-Davidson Motorcycles: Road to Daytona | 198752 | [198752-harley-davidson-motorcycles-road-to-daytona.json](./198752-harley-davidson-motorcycles-road-to-daytona.json) |
 | Harley-Davidson: Race Across America | 209795 | [209795-harley-davidson-race-across-america.json](./209795-harley-davidson-race-across-america.json) |
@@ -4726,7 +4725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helium | 33731 | [33731-helium.json](./33731-helium.json) |
 | Helium Electric | 190104 | [190104-helium-electric.json](./190104-helium-electric.json) |
 | Helium Hills | 137310 | [137310-helium-hills.json](./137310-helium-hills.json) |
-| Helium Rain | 51733 | [51733-helium-rain.json](./51733-helium-rain.json) |
 | Helium Run | 296735 | [296735-helium-run.json](./296735-helium-run.json) |
 | Helium Skies | 65808 | [65808-helium-skies.json](./65808-helium-skies.json) |
 | Helium Skies 2 | 67910 | [67910-helium-skies-2.json](./67910-helium-skies-2.json) |
@@ -10205,7 +10203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold Fast | 13006 | [13006-hold-fast.json](./13006-hold-fast.json) |
 | Hold Me Still | 366353 | [366353-hold-me-still.json](./366353-hold-me-still.json) |
 | Hold Me Tight All Night, Onii-chan! | 315733 | [315733-hold-me-tight-all-night-onii-chan.json](./315733-hold-me-tight-all-night-onii-chan.json) |
-| Hold My Beer | 51581 | [51581-hold-my-beer.json](./51581-hold-my-beer.json) |
 | Hold My Cargo | 426828 | [426828-hold-my-cargo.json](./426828-hold-my-cargo.json) |
 | Hold My Hand (Or Let Go) | 412537 | [412537-hold-my-hand-or-let-go.json](./412537-hold-my-hand-or-let-go.json) |
 | Hold My Pistaches | 310335 | [310335-hold-my-pistaches.json](./310335-hold-my-pistaches.json) |
@@ -11439,6 +11436,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoops: Shut Up and Jam | 245294 | [245294-hoops-shut-up-and-jam.json](./245294-hoops-shut-up-and-jam.json) |
 | Hoops: Shut Up and Jam 2 | 245293 | [245293-hoops-shut-up-and-jam-2.json](./245293-hoops-shut-up-and-jam-2.json) |
 | HoopsFPS | 195132 | [195132-hoopsfps.json](./195132-hoopsfps.json) |
+| Hooptown Hero | 430748 | [430748-hooptown-hero.json](./430748-hooptown-hero.json) |
 | Hoopworld | 21744 | [21744-hoopworld.json](./21744-hoopworld.json) |
 | Hooray for Maths | 318034 | [318034-hooray-for-maths.json](./318034-hooray-for-maths.json) |
 | Hooray for Spelling | 318044 | [318044-hooray-for-spelling.json](./318044-hooray-for-spelling.json) |
@@ -14335,7 +14333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huxley Pig | 67653 | [67653-huxley-pig.json](./67653-huxley-pig.json) |
 | Huxley: The Dystopia | 73011 | [73011-huxley-the-dystopia.json](./73011-huxley-the-dystopia.json) |
 | Huygen's Disclosure | 62375 | [62375-huygens-disclosure.json](./62375-huygens-disclosure.json) |
-| Huygens Principle | 51477 | [51477-huygens-principle.json](./51477-huygens-principle.json) |
 | HuZero: Caravan Edition | 222850 | [222850-huzero-caravan-edition.json](./222850-huzero-caravan-edition.json) |
 | Hv Rebellion | 184568 | [184568-hv-rebellion.json](./184568-hv-rebellion.json) |
 | Hvor | 132895 | [132895-hvor.json](./132895-hvor.json) |
@@ -14549,7 +14546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper Dragon Ball Z | 137123 | [137123-hyper-dragon-ball-z.json](./137123-hyper-dragon-ball-z.json) |
 | Hyper Drill | 224612 | [224612-hyper-drill.json](./224612-hyper-drill.json) |
 | Hyper Drive Runner | 303554 | [303554-hyper-drive-runner.json](./303554-hyper-drive-runner.json) |
-| Hyper Drive: The Insane Gravity Race | 51598 | [51598-hyper-drive-the-insane-gravity-race.json](./51598-hyper-drive-the-insane-gravity-race.json) |
 | Hyper Drone X | 195731 | [195731-hyper-drone-x.json](./195731-hyper-drone-x.json) |
 | Hyper Duel | 45459 | [45459-hyper-duel.json](./45459-hyper-duel.json) |
 | Hyper Dungeon Crawler | 159414 | [159414-hyper-dungeon-crawler.json](./159414-hyper-dungeon-crawler.json) |
@@ -14916,7 +14912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyperthymesia | 382116 | [382116-hyperthymesia.json](./382116-hyperthymesia.json) |
 | Hypertron | 210058 | [210058-hypertron.json](./210058-hypertron.json) |
 | HyperTyper 2000 | 359685 | [359685-hypertyper-2000.json](./359685-hypertyper-2000.json) |
-| Hyperun | 49512 | [49512-hyperun.json](./49512-hyperun.json) |
 | Hyperventila: The Game | 125059 | [125059-hyperventila-the-game.json](./125059-hyperventila-the-game.json) |
 | HyperViolent | 167750 | [167750-hyperviolent.json](./167750-hyperviolent.json) |
 | Hypervox | 393191 | [393191-hypervox.json](./393191-hypervox.json) |
