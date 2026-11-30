@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-30T15:45:56.700Z",
-  "total_soundtracks": 3987,
+  "generated_at": "2026-11-30T16:16:08.996Z",
+  "total_soundtracks": 3989,
   "games": [
     {
       "igdb_id": 292844,
@@ -7399,6 +7399,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/cat-quest-iii-original-game-soundtrack/1762343344?uo=4",
           "album_link_url": "https://album.link/i/1762343344"
+        }
+      ]
+    },
+    {
+      "igdb_id": 36077,
+      "game_name": "Catmouth Island",
+      "game_url": "https://ostdb.net/games/catmouth-island",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b9426b3b04471dd87630afbe",
+      "albums": [
+        {
+          "album_name": "Catmouth Island (Extended Beach Party Edition Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7E3gfrA2ep68IadCNHaxPW",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -33899,6 +33913,20 @@
         {
           "album_name": "Redout: Space Assault (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/59xCgpEXJ8eoFbGUx4HidC",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 36093,
+      "game_name": "Redux: Dark Matters",
+      "game_url": "https://ostdb.net/games/redux-dark-matters",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734a2e1fdfe862fee380b94419",
+      "albums": [
+        {
+          "album_name": "REDUX: Dark Matters Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5fFrtRszBNuPb5oRzFRwGS",
           "apple_music_url": "",
           "album_link_url": ""
         }
