@@ -13749,7 +13749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lair | 177132 | [177132-the-lair.json](./177132-the-lair.json) |
 | The Lair of DOOMestic Animals | 271487 | [271487-the-lair-of-doomestic-animals.json](./271487-the-lair-of-doomestic-animals.json) |
 | The Lair of Nekro Neko | 307695 | [307695-the-lair-of-nekro-neko.json](./307695-the-lair-of-nekro-neko.json) |
-| The Lake House: Children of Silence | 54299 | [54299-the-lake-house-children-of-silence.json](./54299-the-lake-house-children-of-silence.json) |
 | The Lake House: Children of Silence - Collector's Edition | 53263 | [53263-the-lake-house-children-of-silence-collectors-edition.json](./53263-the-lake-house-children-of-silence-collectors-edition.json) |
 | The Lake Lady | 348486 | [348486-the-lake-lady.json](./348486-the-lake-lady.json) |
 | The Lake of the Blind Mannequin | 228637 | [228637-the-lake-of-the-blind-mannequin.json](./228637-the-lake-of-the-blind-mannequin.json) |
@@ -20568,7 +20567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Third Surveillance Bureau | 415831 | [415831-the-third-surveillance-bureau.json](./415831-the-third-surveillance-bureau.json) |
 | The Third Tourist | 356563 | [356563-the-third-tourist.json](./356563-the-third-tourist.json) |
 | The Third Wish | 253079 | [253079-the-third-wish.json](./253079-the-third-wish.json) |
-| The Thirst of Hearts | 54343 | [54343-the-thirst-of-hearts.json](./54343-the-thirst-of-hearts.json) |
 | The Thirst Road | 318735 | [318735-the-thirst-road.json](./318735-the-thirst-road.json) |
 | The Thirteenth Floor | 177309 | [177309-the-thirteenth-floor.json](./177309-the-thirteenth-floor.json) |
 | The Thirty Nine Steps | 63664 | [63664-the-thirty-nine-steps.json](./63664-the-thirty-nine-steps.json) |
@@ -21055,7 +21053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Treasures of Montezuma 5 | 33510 | [33510-the-treasures-of-montezuma-5.json](./33510-the-treasures-of-montezuma-5.json) |
 | The Treasures of Mystery Island | 175802 | [175802-the-treasures-of-mystery-island.json](./175802-the-treasures-of-mystery-island.json) |
 | The Treasures of Mystery Island 2: The Gates of Fate | 53773 | [53773-the-treasures-of-mystery-island-2-the-gates-of-fate.json](./53773-the-treasures-of-mystery-island-2-the-gates-of-fate.json) |
-| The Treasures of Mystery Island 3: The Ghost Ship | 54295 | [54295-the-treasures-of-mystery-island-3-the-ghost-ship.json](./54295-the-treasures-of-mystery-island-3-the-ghost-ship.json) |
 | The Treasures of Mystery Island: The Ghost Ship | 53772 | [53772-the-treasures-of-mystery-island-the-ghost-ship.json](./53772-the-treasures-of-mystery-island-the-ghost-ship.json) |
 | The Tree | 156064 | [156064-the-tree.json](./156064-the-tree.json) |
 | The Tree | 192232 | [192232-the-tree.json](./192232-the-tree.json) |
@@ -36225,7 +36222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Vault Basketball Trivia | 88085 | [88085-trivia-vault-basketball-trivia.json](./88085-trivia-vault-basketball-trivia.json) |
 | Trivia Vault Football Trivia | 93690 | [93690-trivia-vault-football-trivia.json](./93690-trivia-vault-football-trivia.json) |
 | Trivia Vault Olympics Trivia | 88201 | [88201-trivia-vault-olympics-trivia.json](./88201-trivia-vault-olympics-trivia.json) |
-| Trivia Vault: 1980's Trivia | 54342 | [54342-trivia-vault-1980s-trivia.json](./54342-trivia-vault-1980s-trivia.json) |
 | Trivia Vault: Art Trivia | 97241 | [97241-trivia-vault-art-trivia.json](./97241-trivia-vault-art-trivia.json) |
 | Trivia Vault: Auto Racing Trivia | 90285 | [90285-trivia-vault-auto-racing-trivia.json](./90285-trivia-vault-auto-racing-trivia.json) |
 | Trivia Vault: Boxing Trivia | 90180 | [90180-trivia-vault-boxing-trivia.json](./90180-trivia-vault-boxing-trivia.json) |
