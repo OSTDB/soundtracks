@@ -2260,7 +2260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laza Knitez!! | 134513 | [134513-laza-knitez.json](./134513-laza-knitez.json) |
 | Lazare's Sacrifice | 422249 | [422249-lazares-sacrifice.json](./422249-lazares-sacrifice.json) |
 | Lazaret | 211740 | [211740-lazaret.json](./211740-lazaret.json) |
-| Lazaretto | 36454 | [36454-lazaretto.json](./36454-lazaretto.json) |
 | Lazarian | 23917 | [23917-lazarian.json](./23917-lazarian.json) |
 | Lazarus | 28273 | [28273-lazarus.json](./28273-lazarus.json) |
 | Lazarus A.D. 2222 | 258384 | [258384-lazarus-a-d-2222.json](./258384-lazarus-a-d-2222.json) |
@@ -9622,7 +9621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Manor | 302190 | [302190-lost-manor.json](./302190-lost-manor.json) |
 | Lost Mansion | 279836 | [279836-lost-mansion.json](./279836-lost-mansion.json) |
 | Lost Marbles | 204178 | [204178-lost-marbles.json](./204178-lost-marbles.json) |
-| Lost Marbles | 36365 | [36365-lost-marbles.json](./36365-lost-marbles.json) |
 | Lost Maria: Namonaki Hana | 394168 | [394168-lost-maria-namonaki-hana.json](./394168-lost-maria-namonaki-hana.json) |
 | Lost Mars | 92584 | [92584-lost-mars.json](./92584-lost-mars.json) |
 | Lost Mastery | 304633 | [304633-lost-mastery.json](./304633-lost-mastery.json) |
