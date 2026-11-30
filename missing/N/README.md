@@ -4877,6 +4877,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Jackal: Blood Debt | 352487 | [352487-night-jackal-blood-debt.json](./352487-night-jackal-blood-debt.json) |
 | Night Janitor | 205738 | [205738-night-janitor.json](./205738-night-janitor.json) |
 | Night Keep | 311622 | [311622-night-keep.json](./311622-night-keep.json) |
+| Night Lab | 432011 | [432011-night-lab.json](./432011-night-lab.json) |
 | Night Life | 13562 | [13562-night-life.json](./13562-night-life.json) |
 | Night Light | 206626 | [206626-night-light.json](./206626-night-light.json) |
 | Night Light | 220448 | [220448-night-light.json](./220448-night-light.json) |
@@ -7457,6 +7458,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Non-Binary | 207964 | [207964-non-binary.json](./207964-non-binary.json) |
 | Non-Compliant | 126575 | [126575-non-compliant.json](./126575-non-compliant.json) |
 | Non-Euclidean | 223722 | [223722-non-euclidean.json](./223722-non-euclidean.json) |
+| Non-Euclidean Chess | 431971 | [431971-non-euclidean-chess.json](./431971-non-euclidean-chess.json) |
 | Non-Euclidean Minesweeper | 398902 | [398902-non-euclidean-minesweeper.json](./398902-non-euclidean-minesweeper.json) |
 | Non-Fellows | 260342 | [260342-non-fellows.json](./260342-non-fellows.json) |
 | Non-League Manager | 419205 | [419205-non-league-manager.json](./419205-non-league-manager.json) |
