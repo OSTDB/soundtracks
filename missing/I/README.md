@@ -3257,7 +3257,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Freedom Rest Ideal Tomorrows | 247900 | [247900-in-freedom-rest-ideal-tomorrows.json](./247900-in-freedom-rest-ideal-tomorrows.json) |
 | In Full Bloom | 349756 | [349756-in-full-bloom.json](./349756-in-full-bloom.json) |
 | In Game | 116542 | [116542-in-game.json](./116542-in-game.json) |
-| In Game Adventure: Legend of Monsters | 43127 | [43127-in-game-adventure-legend-of-monsters.json](./43127-in-game-adventure-legend-of-monsters.json) |
 | In Gehenna Fantasy Heroine Edition | 367735 | [367735-in-gehenna-fantasy-heroine-edition.json](./367735-in-gehenna-fantasy-heroine-edition.json) |
 | In Girum | 421568 | [421568-in-girum.json](./421568-in-girum.json) |
 | In Good Company | 184906 | [184906-in-good-company.json](./184906-in-good-company.json) |
@@ -6504,7 +6503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invocation | 351292 | [351292-invocation.json](./351292-invocation.json) |
 | Invocation: Ghost Photography | 390057 | [390057-invocation-ghost-photography.json](./390057-invocation-ghost-photography.json) |
 | Invocation: The Festival of Souls | 221084 | [221084-invocation-the-festival-of-souls.json](./221084-invocation-the-festival-of-souls.json) |
-| inVokeR | 36821 | [36821-invoker.json](./36821-invoker.json) |
 | Invokers Tournament | 60781 | [60781-invokers-tournament.json](./60781-invokers-tournament.json) |
 | Invokers: Titan Legacy | 389816 | [389816-invokers-titan-legacy.json](./389816-invokers-titan-legacy.json) |
 | Involuntary Fighting Simulator | 393974 | [393974-involuntary-fighting-simulator.json](./393974-involuntary-fighting-simulator.json) |
