@@ -2155,6 +2155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lawn Mowing Simulator VR | 284830 | [284830-lawn-mowing-simulator-vr.json](./284830-lawn-mowing-simulator-vr.json) |
 | Lawn Mowing Simulator: Ancient Britain | 196062 | [196062-lawn-mowing-simulator-ancient-britain.json](./196062-lawn-mowing-simulator-ancient-britain.json) |
 | Lawn Mowing Simulator: Dino Safari | 196154 | [196154-lawn-mowing-simulator-dino-safari.json](./196154-lawn-mowing-simulator-dino-safari.json) |
+| Lawn Mowing Simulator: Heritage Park | 432126 | [432126-lawn-mowing-simulator-heritage-park.json](./432126-lawn-mowing-simulator-heritage-park.json) |
 | Lawn Mowing Simulator: Landmark Edition | 201779 | [201779-lawn-mowing-simulator-landmark-edition.json](./201779-lawn-mowing-simulator-landmark-edition.json) |
 | Lawn of Time: Unicorn Snow | 228676 | [228676-lawn-of-time-unicorn-snow.json](./228676-lawn-of-time-unicorn-snow.json) |
 | Lawn Order | 413028 | [413028-lawn-order.json](./413028-lawn-order.json) |
@@ -5068,6 +5069,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Library of Souls | 183568 | [183568-library-of-souls.json](./183568-library-of-souls.json) |
 | Libre TrainSim | 184426 | [184426-libre-trainsim.json](./184426-libre-trainsim.json) |
 | LibreCars | 28479 | [28479-librecars.json](./28479-librecars.json) |
+| LibreCorsa | 432119 | [432119-librecorsa.json](./432119-librecorsa.json) |
 | LibreQuake | 383788 | [383788-librequake.json](./383788-librequake.json) |
 | Librerama | 176992 | [176992-librerama.json](./176992-librerama.json) |
 | Libretta | 56129 | [56129-libretta.json](./56129-libretta.json) |
@@ -9615,6 +9617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Lost Lost | 330507 | [330507-lost-lost-lost.json](./330507-lost-lost-lost.json) |
 | Lost Love Island | 278148 | [278148-lost-love-island.json](./278148-lost-love-island.json) |
 | Lost Luggage | 18501 | [18501-lost-luggage.json](./18501-lost-luggage.json) |
+| Lost Luggage | 432169 | [432169-lost-luggage.json](./432169-lost-luggage.json) |
 | Lost Lullabies: The Orphanage Chronicles | 304530 | [304530-lost-lullabies-the-orphanage-chronicles.json](./304530-lost-lullabies-the-orphanage-chronicles.json) |
 | Lost Lures | 387302 | [387302-lost-lures.json](./387302-lost-lures.json) |
 | Lost Luxury | 268896 | [268896-lost-luxury.json](./268896-lost-luxury.json) |
