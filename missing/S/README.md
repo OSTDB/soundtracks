@@ -21783,6 +21783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Saga: Episode 1 | 8174 | [8174-soul-saga-episode-1.json](./8174-soul-saga-episode-1.json) |
 | Soul Saver | 134637 | [134637-soul-saver.json](./134637-soul-saver.json) |
 | Soul Scar | 361971 | [361971-soul-scar.json](./361971-soul-scar.json) |
+| Soul Scroll | 430742 | [430742-soul-scroll.json](./430742-soul-scroll.json) |
 | Soul Searchin' | 407515 | [407515-soul-searchin.json](./407515-soul-searchin.json) |
 | Soul Searching | 216872 | [216872-soul-searching.json](./216872-soul-searching.json) |
 | Soul Searching | 27357 | [27357-soul-searching.json](./27357-soul-searching.json) |
@@ -25066,6 +25067,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sphere III: Enchanted World | 34619 | [34619-sphere-iii-enchanted-world.json](./34619-sphere-iii-enchanted-world.json) |
 | Sphere Invasion | 172340 | [172340-sphere-invasion.json](./172340-sphere-invasion.json) |
 | Sphere of Destiny | 13759 | [13759-sphere-of-destiny.json](./13759-sphere-of-destiny.json) |
+| Sphere Roller | 430745 | [430745-sphere-roller.json](./430745-sphere-roller.json) |
 | Sphere Shootout | 258790 | [258790-sphere-shootout.json](./258790-sphere-shootout.json) |
 | Sphere Slice | 56019 | [56019-sphere-slice.json](./56019-sphere-slice.json) |
 | Sphere TD | 400231 | [400231-sphere-td.json](./400231-sphere-td.json) |
