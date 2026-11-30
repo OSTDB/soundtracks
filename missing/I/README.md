@@ -356,7 +356,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Found a New Friend | 202568 | [202568-i-found-a-new-friend.json](./202568-i-found-a-new-friend.json) |
 | I Found A Vault Full Of Gems So Now I'm Stealing Every Single One | 431853 | [431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json](./431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json) |
 | I Found Myself in a Strange House and I'm Scared | 368640 | [368640-i-found-myself-in-a-strange-house-and-im-scared.json](./368640-i-found-myself-in-a-strange-house-and-im-scared.json) |
-| I Get This Call Every Day | 36358 | [36358-i-get-this-call-every-day.json](./36358-i-get-this-call-every-day.json) |
 | I Gooned at My Grandmas Crib at 2 AM While My Mom Wasnt Watching | 383419 | [383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json](./383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json) |
 | I got a cat maid | 128013 | [128013-i-got-a-cat-maid.json](./128013-i-got-a-cat-maid.json) |
 | I Got a Millenary Cat | 197401 | [197401-i-got-a-millenary-cat.json](./197401-i-got-a-millenary-cat.json) |
@@ -698,7 +697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Want to Be a Werewolf | 250676 | [250676-i-want-to-be-a-werewolf.json](./250676-i-want-to-be-a-werewolf.json) |
 | I Want to be Alive | 252610 | [252610-i-want-to-be-alive.json](./252610-i-want-to-be-alive.json) |
 | I Want To Be Happy | 293672 | [293672-i-want-to-be-happy.json](./293672-i-want-to-be-happy.json) |
-| I Want to Be Human | 36433 | [36433-i-want-to-be-human.json](./36433-i-want-to-be-human.json) |
 | I Want to be Popular! | 183902 | [183902-i-want-to-be-popular.json](./183902-i-want-to-be-popular.json) |
 | I Want to Believe | 319728 | [319728-i-want-to-believe.json](./319728-i-want-to-believe.json) |
 | I Want To Cheat | 314815 | [314815-i-want-to-cheat.json](./314815-i-want-to-cheat.json) |
@@ -2470,7 +2468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Il-2 Sturmovik: Ultimate Edition | 146130 | [146130-il-2-sturmovik-ultimate-edition.json](./146130-il-2-sturmovik-ultimate-edition.json) |
 | IL13-Sonya E-Links | 331235 | [331235-il13-sonya-e-links.json](./331235-il13-sonya-e-links.json) |
 | Ila: A Frosty Glide | 305076 | [305076-ila-a-frosty-glide.json](./305076-ila-a-frosty-glide.json) |
-| Ilamentia | 36133 | [36133-ilamentia.json](./36133-ilamentia.json) |
 | Ilavath: Battle Arenas | 291723 | [291723-ilavath-battle-arenas.json](./291723-ilavath-battle-arenas.json) |
 | Ilbis: The Ocean of Death | 83873 | [83873-ilbis-the-ocean-of-death.json](./83873-ilbis-the-ocean-of-death.json) |
 | Ilcruthac | 401203 | [401203-ilcruthac.json](./401203-ilcruthac.json) |
@@ -4414,7 +4411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Game Cartridge Collection: Balloon Story | 364336 | [364336-infinite-game-cartridge-collection-balloon-story.json](./364336-infinite-game-cartridge-collection-balloon-story.json) |
 | Infinite Game Cartridge Collection: Dungeon Grove | 385420 | [385420-infinite-game-cartridge-collection-dungeon-grove.json](./385420-infinite-game-cartridge-collection-dungeon-grove.json) |
 | Infinite Game Cartridge Collection: Underground Digger | 428185 | [428185-infinite-game-cartridge-collection-underground-digger.json](./428185-infinite-game-cartridge-collection-underground-digger.json) |
-| Infinite Game Works Episode 0 | 36316 | [36316-infinite-game-works-episode-0.json](./36316-infinite-game-works-episode-0.json) |
 | Infinite Game Works Episode 1 | 36214 | [36214-infinite-game-works-episode-1.json](./36214-infinite-game-works-episode-1.json) |
 | Infinite Gateway | 68850 | [68850-infinite-gateway.json](./68850-infinite-gateway.json) |
 | Infinite Golf | 217605 | [217605-infinite-golf.json](./217605-infinite-golf.json) |
@@ -5858,7 +5854,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interplay Collection 1 | 130816 | [130816-interplay-collection-1.json](./130816-interplay-collection-1.json) |
 | Interplay Collection 2 | 130687 | [130687-interplay-collection-2.json](./130687-interplay-collection-2.json) |
 | Interplay Klondike Solitaire | 308359 | [308359-interplay-klondike-solitaire.json](./308359-interplay-klondike-solitaire.json) |
-| Interplay Solitaire | 36423 | [36423-interplay-solitaire.json](./36423-interplay-solitaire.json) |
 | Interplay Sports Baseball 2000 | 44735 | [44735-interplay-sports-baseball-2000.json](./44735-interplay-sports-baseball-2000.json) |
 | Interplay Sports Baseball 2000 | 94418 | [94418-interplay-sports-baseball-2000.json](./94418-interplay-sports-baseball-2000.json) |
 | Interplay's 10 Year Anthology: Classic Collection | 93381 | [93381-interplays-10-year-anthology-classic-collection.json](./93381-interplays-10-year-anthology-classic-collection.json) |
