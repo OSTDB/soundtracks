@@ -6689,6 +6689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Matterhorn | 306001 | [306001-matterhorn.json](./306001-matterhorn.json) |
 | Matterhorn Mirka | 179540 | [179540-matterhorn-mirka.json](./179540-matterhorn-mirka.json) |
 | Matterhorn Screamer! | 71089 | [71089-matterhorn-screamer.json](./71089-matterhorn-screamer.json) |
+| Matters of Trust | 432096 | [432096-matters-of-trust.json](./432096-matters-of-trust.json) |
 | Matthew: Last Journey | 152808 | [152808-matthew-last-journey.json](./152808-matthew-last-journey.json) |
 | Matthiola Reverie Verse: Lost Island | 204819 | [204819-matthiola-reverie-verse-lost-island.json](./204819-matthiola-reverie-verse-lost-island.json) |
 | Matts & the Metamagicians | 181684 | [181684-matts-and-the-metamagicians.json](./181684-matts-and-the-metamagicians.json) |
@@ -11006,6 +11007,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merry Glade | 98698 | [98698-merry-glade.json](./98698-merry-glade.json) |
 | Merry Go Round | 287636 | [287636-merry-go-round.json](./287636-merry-go-round.json) |
 | Merry Go Wrong | 181323 | [181323-merry-go-wrong.json](./181323-merry-go-wrong.json) |
+| Merry Nightmares | 432137 | [432137-merry-nightmares.json](./432137-merry-nightmares.json) |
 | Merry Snowballs | 27016 | [27016-merry-snowballs.json](./27016-merry-snowballs.json) |
 | Merry Xmas Santa | 57170 | [57170-merry-xmas-santa.json](./57170-merry-xmas-santa.json) |
 | Merry XMerge | 280128 | [280128-merry-xmerge.json](./280128-merry-xmerge.json) |
@@ -13922,6 +13924,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Detective Psychology Test | 409539 | [409539-mind-detective-psychology-test.json](./409539-mind-detective-psychology-test.json) |
 | Mind Diver | 236519 | [236519-mind-diver.json](./236519-mind-diver.json) |
 | Mind Donor | 225559 | [225559-mind-donor.json](./225559-mind-donor.json) |
+| Mind Echoes: Broken Vow | 432081 | [432081-mind-echoes-broken-vow.json](./432081-mind-echoes-broken-vow.json) |
 | Mind Echoes: Broken Vow - Collector's Edition | 426885 | [426885-mind-echoes-broken-vow-collectors-edition.json](./426885-mind-echoes-broken-vow-collectors-edition.json) |
 | Mind Echoes: Remnants of the Past | 416705 | [416705-mind-echoes-remnants-of-the-past.json](./416705-mind-echoes-remnants-of-the-past.json) |
 | Mind Echoes: Remnants of the Past - Collector's Edition | 349977 | [349977-mind-echoes-remnants-of-the-past-collectors-edition.json](./349977-mind-echoes-remnants-of-the-past-collectors-edition.json) |
@@ -20454,6 +20457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Motherless: Season 2 - Chapter 16 | 227025 | [227025-motherless-season-2-chapter-16.json](./227025-motherless-season-2-chapter-16.json) |
 | Motherload | 19070 | [19070-motherload.json](./19070-motherload.json) |
 | Motherload: Goldium Edition | 186345 | [186345-motherload-goldium-edition.json](./186345-motherload-goldium-edition.json) |
+| Motherlode | 432087 | [432087-motherlode.json](./432087-motherlode.json) |
 | Mothers and Daughters | 281782 | [281782-mothers-and-daughters.json](./281782-mothers-and-daughters.json) |
 | Mothers and Daughters: Wilson Family | 426564 | [426564-mothers-and-daughters-wilson-family.json](./426564-mothers-and-daughters-wilson-family.json) |
 | Mothers of the Animal Kingdom | 82194 | [82194-mothers-of-the-animal-kingdom.json](./82194-mothers-of-the-animal-kingdom.json) |
