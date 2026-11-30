@@ -1742,7 +1742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead Menace | 190311 | [190311-undead-menace.json](./190311-undead-menace.json) |
 | Undead Night Crew | 376065 | [376065-undead-night-crew.json](./376065-undead-night-crew.json) |
 | Undead Onslaught | 302193 | [302193-undead-onslaught.json](./302193-undead-onslaught.json) |
-| Undead Overlord | 36363 | [36363-undead-overlord.json](./36363-undead-overlord.json) |
 | Undead Paradise | 310790 | [310790-undead-paradise.json](./310790-undead-paradise.json) |
 | Undead Party | 222268 | [222268-undead-party.json](./222268-undead-party.json) |
 | Undead Pixel Monks | 190239 | [190239-undead-pixel-monks.json](./190239-undead-pixel-monks.json) |
@@ -1794,7 +1793,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undeclaration of Human Rights | 370441 | [370441-undeclaration-of-human-rights.json](./370441-undeclaration-of-human-rights.json) |
 | Undefeatable | 295733 | [295733-undefeatable.json](./295733-undefeatable.json) |
 | Undefeated | 121220 | [121220-undefeated.json](./121220-undefeated.json) |
-| Undefeated | 36179 | [36179-undefeated.json](./36179-undefeated.json) |
 | Undefeated | 409862 | [409862-undefeated.json](./409862-undefeated.json) |
 | Undefeated: Genesis | 264303 | [264303-undefeated-genesis.json](./264303-undefeated-genesis.json) |
 | Undefined | 111026 | [111026-undefined.json](./111026-undefined.json) |
