@@ -2892,7 +2892,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viral Cry | 87821 | [87821-viral-cry.json](./87821-viral-cry.json) |
 | Viral Days | 251639 | [251639-viral-days.json](./251639-viral-days.json) |
 | Viral Descent | 408705 | [408705-viral-descent.json](./408705-viral-descent.json) |
-| Viral EX | 43114 | [43114-viral-ex.json](./43114-viral-ex.json) |
 | Viral Execution | 138422 | [138422-viral-execution.json](./138422-viral-execution.json) |
 | Viral Fear | 258400 | [258400-viral-fear.json](./258400-viral-fear.json) |
 | Viral Firar | 166698 | [166698-viral-firar.json](./166698-viral-firar.json) |
@@ -3233,7 +3232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Skipper 3 | 60663 | [60663-virtual-skipper-3.json](./60663-virtual-skipper-3.json) |
 | Virtual Skipper 4 | 60662 | [60662-virtual-skipper-4.json](./60662-virtual-skipper-4.json) |
 | Virtual Skydiving | 116866 | [116866-virtual-skydiving.json](./116866-virtual-skydiving.json) |
-| Virtual SlotCars | 40501 | [40501-virtual-slotcars.json](./40501-virtual-slotcars.json) |
 | Virtual Sniper | 387484 | [387484-virtual-sniper.json](./387484-virtual-sniper.json) |
 | Virtual Snooker | 70168 | [70168-virtual-snooker.json](./70168-virtual-snooker.json) |
 | Virtual Soccer | 46005 | [46005-virtual-soccer.json](./46005-virtual-soccer.json) |
@@ -3962,7 +3960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidronaut | 359152 | [359152-voidronaut.json](./359152-voidronaut.json) |
 | Voidrp | 424216 | [424216-voidrp.json](./424216-voidrp.json) |
 | Voidrun | 232011 | [232011-voidrun.json](./232011-voidrun.json) |
-| Voidrunner | 36569 | [36569-voidrunner.json](./36569-voidrunner.json) |
 | Voidrunner | 377287 | [377287-voidrunner.json](./377287-voidrunner.json) |
 | Voidrunner | 52755 | [52755-voidrunner.json](./52755-voidrunner.json) |
 | Voidrunner + Hellgate | 98167 | [98167-voidrunner-hellgate.json](./98167-voidrunner-hellgate.json) |
@@ -4650,7 +4647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Sky Walk | 189114 | [189114-vr-sky-walk.json](./189114-vr-sky-walk.json) |
 | VR Skydiving | 168985 | [168985-vr-skydiving.json](./168985-vr-skydiving.json) |
 | VR Slots 3D | 368240 | [368240-vr-slots-3d.json](./368240-vr-slots-3d.json) |
-| VR Slugger | 40529 | [40529-vr-slugger.json](./40529-vr-slugger.json) |
 | VR Smash Park | 111716 | [111716-vr-smash-park.json](./111716-vr-smash-park.json) |
 | VR Snake Battle | 113240 | [113240-vr-snake-battle.json](./113240-vr-snake-battle.json) |
 | VR Sniper Hunt | 288472 | [288472-vr-sniper-hunt.json](./288472-vr-sniper-hunt.json) |
@@ -4683,7 +4679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Tennis Online | 53016 | [53016-vr-tennis-online.json](./53016-vr-tennis-online.json) |
 | VR the Anime Girls Method | 91065 | [91065-vr-the-anime-girls-method.json](./91065-vr-the-anime-girls-method.json) |
 | VR The Diner Duo | 25118 | [25118-vr-the-diner-duo.json](./25118-vr-the-diner-duo.json) |
-| VR Theme Park Rides | 40860 | [40860-vr-theme-park-rides.json](./40860-vr-theme-park-rides.json) |
 | VR Thrills | 257804 | [257804-vr-thrills.json](./257804-vr-thrills.json) |
 | VR Time Machine Dinosaur Park (+ Cardboard) | 95785 | [95785-vr-time-machine-dinosaur-park-cardboard.json](./95785-vr-time-machine-dinosaur-park-cardboard.json) |
 | VR Time Machine Travelling in History: Visit ancient Egypt, Babylon and Greece in B.C. 400 | 150648 | [150648-vr-time-machine-travelling-in-history-visit-ancient-egypt-babylon-and-greece-in-b-c-400.json](./150648-vr-time-machine-travelling-in-history-visit-ancient-egypt-babylon-and-greece-in-b-c-400.json) |
