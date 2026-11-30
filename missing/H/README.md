@@ -1462,7 +1462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanakisou | 234529 | [234529-hanakisou.json](./234529-hanakisou.json) |
 | Hanako | 143388 | [143388-hanako.json](./143388-hanako.json) |
 | Hanako in the Abandoned School | 207766 | [207766-hanako-in-the-abandoned-school.json](./207766-hanako-in-the-abandoned-school.json) |
-| Hanako: Honor & Blade | 36605 | [36605-hanako-honor-and-blade.json](./36605-hanako-honor-and-blade.json) |
 | Hanako's flower shop | 163787 | [163787-hanakos-flower-shop.json](./163787-hanakos-flower-shop.json) |
 | Hanamaru Koumuten | 363672 | [363672-hanamaru-koumuten.json](./363672-hanamaru-koumuten.json) |
 | Hanami | 156806 | [156806-hanami.json](./156806-hanami.json) |
@@ -7368,7 +7367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroic Battle | 89178 | [89178-heroic-battle.json](./89178-heroic-battle.json) |
 | Heroic City | 235776 | [235776-heroic-city.json](./235776-heroic-city.json) |
 | Heroic Defender GoFalcon | 363913 | [363913-heroic-defender-gofalcon.json](./363913-heroic-defender-gofalcon.json) |
-| Heroic Dungeon | 41963 | [41963-heroic-dungeon.json](./41963-heroic-dungeon.json) |
 | Heroic Episode | 98169 | [98169-heroic-episode.json](./98169-heroic-episode.json) |
 | Heroic Expedition | 146030 | [146030-heroic-expedition.json](./146030-heroic-expedition.json) |
 | Heroic Hop: A New Adventure Begins | 371985 | [371985-heroic-hop-a-new-adventure-begins.json](./371985-heroic-hop-a-new-adventure-begins.json) |
@@ -8802,7 +8800,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Cars 2 | 325014 | [325014-high-cars-2.json](./325014-high-cars-2.json) |
 | High Cars 3 | 386368 | [386368-high-cars-3.json](./386368-high-cars-3.json) |
 | High Cats | 105646 | [105646-high-cats.json](./105646-high-cats.json) |
-| High clear VR | 41907 | [41907-high-clear-vr.json](./41907-high-clear-vr.json) |
 | High Clouds | 372995 | [372995-high-clouds.json](./372995-high-clouds.json) |
 | High Command: Europe 1939-'45 | 71806 | [71806-high-command-europe-1939-45.json](./71806-high-command-europe-1939-45.json) |
 | High Delivery | 397844 | [397844-high-delivery.json](./397844-high-delivery.json) |
@@ -10847,7 +10844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home Town Work | 393768 | [393768-home-town-work.json](./393768-home-town-work.json) |
 | Home trip | 262103 | [262103-home-trip.json](./262103-home-trip.json) |
 | Home VR | 197003 | [197003-home-vr.json](./197003-home-vr.json) |
-| Home Wars | 43334 | [43334-home-wars.json](./43334-home-wars.json) |
 | Home Watcher | 415249 | [415249-home-watcher.json](./415249-home-watcher.json) |
 | Home Wind | 191283 | [191283-home-wind.json](./191283-home-wind.json) |
 | Home World Run | 315322 | [315322-home-world-run.json](./315322-home-world-run.json) |
@@ -11479,7 +11475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hop Step Sing! Astral Piece | 127818 | [127818-hop-step-sing-astral-piece.json](./127818-hop-step-sing-astral-piece.json) |
 | Hop Step Sing! Happy People | 165713 | [165713-hop-step-sing-happy-people.json](./165713-hop-step-sing-happy-people.json) |
 | Hop Step Sing! High Quality Edition | 30998 | [30998-hop-step-sing-high-quality-edition.json](./30998-hop-step-sing-high-quality-edition.json) |
-| Hop Step Sing! Kiss x Kiss x Kiss | 43182 | [43182-hop-step-sing-kiss-x-kiss-x-kiss.json](./43182-hop-step-sing-kiss-x-kiss-x-kiss.json) |
 | Hop Step Sing! Nozokanaide Naked Heart | 109344 | [109344-hop-step-sing-nozokanaide-naked-heart.json](./109344-hop-step-sing-nozokanaide-naked-heart.json) |
 | Hop Step Sing! Shikiri Shiishiba: By My Side | 259294 | [259294-hop-step-sing-shikiri-shiishiba-by-my-side.json](./259294-hop-step-sing-shikiri-shiishiba-by-my-side.json) |
 | Hop Step Sing! Summer Live 2023 | 340483 | [340483-hop-step-sing-summer-live-2023.json](./340483-hop-step-sing-summer-live-2023.json) |
@@ -12014,7 +12009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horse Racing | 281211 | [281211-horse-racing.json](./281211-horse-racing.json) |
 | Horse Racing | 284951 | [284951-horse-racing.json](./284951-horse-racing.json) |
 | Horse Racing | 47279 | [47279-horse-racing.json](./47279-horse-racing.json) |
-| Horse Racing 2016 | 38770 | [38770-horse-racing-2016.json](./38770-horse-racing-2016.json) |
 | Horse Racing 3D: Kids Edition | 88551 | [88551-horse-racing-3d-kids-edition.json](./88551-horse-racing-3d-kids-edition.json) |
 | Horse Racing Creating Derby | 341837 | [341837-horse-racing-creating-derby.json](./341837-horse-racing-creating-derby.json) |
 | Horse Racing Derby | 100506 | [100506-horse-racing-derby.json](./100506-horse-racing-derby.json) |
@@ -13279,7 +13273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How!? | 258192 | [258192-how.json](./258192-how.json) |
 | Howard Dean for Iowa | 91812 | [91812-howard-dean-for-iowa.json](./91812-howard-dean-for-iowa.json) |
 | Howard Marks Video Casino Games | 58370 | [58370-howard-marks-video-casino-games.json](./58370-howard-marks-video-casino-games.json) |
-| Howard Phillips Lovecar | 38781 | [38781-howard-phillips-lovecar.json](./38781-howard-phillips-lovecar.json) |
 | Howard the Duck: Adventure on Volcano Island | 28853 | [28853-howard-the-duck-adventure-on-volcano-island.json](./28853-howard-the-duck-adventure-on-volcano-island.json) |
 | Howdy, Jacob! | 148512 | [148512-howdy-jacob.json](./148512-howdy-jacob.json) |
 | Howdy! The Western Game | 100584 | [100584-howdy-the-western-game.json](./100584-howdy-the-western-game.json) |
@@ -13405,7 +13398,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HSNU Academy 79th Anniversary | 396207 | [396207-hsnu-academy-79th-anniversary.json](./396207-hsnu-academy-79th-anniversary.json) |
 | HSS: Reload | 317306 | [317306-hss-reload.json](./317306-hss-reload.json) |
 | HSV Adventure Racing | 185994 | [185994-hsv-adventure-racing.json](./185994-hsv-adventure-racing.json) |
-| HSX: Hypersonic Xtreme | 43656 | [43656-hsx-hypersonic-xtreme.json](./43656-hsx-hypersonic-xtreme.json) |
 | HTC | 221914 | [221914-htc.json](./221914-htc.json) |
 | HTD | 150960 | [150960-htd.json](./150960-htd.json) |
 | HTML5 Pacman | 366552 | [366552-html5-pacman.json](./366552-html5-pacman.json) |
@@ -13464,7 +13456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hudson Hawk | 18836 | [18836-hudson-hawk.json](./18836-hudson-hawk.json) |
 | Hudson Hawk | 365689 | [365689-hudson-hawk.json](./365689-hudson-hawk.json) |
 | Hudson Selection Vol. 1: Cubic Lode Runner | 77828 | [77828-hudson-selection-vol-1-cubic-lode-runner.json](./77828-hudson-selection-vol-1-cubic-lode-runner.json) |
-| Hudson Selection Vol. 2: Star Soldier | 43207 | [43207-hudson-selection-vol-2-star-soldier.json](./43207-hudson-selection-vol-2-star-soldier.json) |
 | Hudson Selection Vol. 3: PC Genjin - Pithecanthropus Computerurus | 50580 | [50580-hudson-selection-vol-3-pc-genjin-pithecanthropus-computerurus.json](./50580-hudson-selection-vol-3-pc-genjin-pithecanthropus-computerurus.json) |
 | Hudson Selection Vol. 4: Takahashi Meijin no Bouken-jima | 50574 | [50574-hudson-selection-vol-4-takahashi-meijin-no-bouken-jima.json](./50574-hudson-selection-vol-4-takahashi-meijin-no-bouken-jima.json) |
 | Hudson x Greeeen Live!? Deeees!? | 97682 | [97682-hudson-x-greeeen-live-deeees.json](./97682-hudson-x-greeeen-live-deeees.json) |
