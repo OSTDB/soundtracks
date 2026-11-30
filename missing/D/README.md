@@ -139,7 +139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | D.W. Dagger: Chapter One | 168837 | [168837-d-w-dagger-chapter-one.json](./168837-d-w-dagger-chapter-one.json) |
 | D.W. The Picky Eater | 297896 | [297896-d-w-the-picky-eater.json](./297896-d-w-the-picky-eater.json) |
 | D.W.'s Nightmare | 248212 | [248212-d-w-s-nightmare.json](./248212-d-w-s-nightmare.json) |
-| D.W.A.R.F.S. | 36414 | [36414-d-w-a-r-f-s.json](./36414-d-w-a-r-f-s.json) |
 | D' | 174654 | [174654-d.json](./174654-d.json) |
 | D' Mär Lucidium: Grimmgart | 393175 | [393175-d-mar-lucidium-grimmgart.json](./393175-d-mar-lucidium-grimmgart.json) |
 | D'ark | 412132 | [412132-dark.json](./412132-dark.json) |
@@ -1922,7 +1921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Lord's Maze | 209472 | [209472-dark-lords-maze.json](./209472-dark-lords-maze.json) |
 | Dark Lords Don't Give A :) | 113519 | [113519-dark-lords-dont-give-a.json](./113519-dark-lords-dont-give-a.json) |
 | Dark Lore Mysteries: Hunt For the Truth | 52841 | [52841-dark-lore-mysteries-hunt-for-the-truth.json](./52841-dark-lore-mysteries-hunt-for-the-truth.json) |
-| Dark Lore Mysteries: The Hunt For Truth | 36381 | [36381-dark-lore-mysteries-the-hunt-for-truth.json](./36381-dark-lore-mysteries-the-hunt-for-truth.json) |
 | Dark Lots | 427470 | [427470-dark-lots.json](./427470-dark-lots.json) |
 | Dark Lovers: Extended Edition | 264770 | [264770-dark-lovers-extended-edition.json](./264770-dark-lovers-extended-edition.json) |
 | Dark Mage | 40687 | [40687-dark-mage.json](./40687-dark-mage.json) |
@@ -6672,7 +6670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defenders of the Atlantic | 179479 | [179479-defenders-of-the-atlantic.json](./179479-defenders-of-the-atlantic.json) |
 | Defenders of the Dune | 339507 | [339507-defenders-of-the-dune.json](./339507-defenders-of-the-dune.json) |
 | Defenders of the Earth | 12569 | [12569-defenders-of-the-earth.json](./12569-defenders-of-the-earth.json) |
-| Defenders of the Last Colony | 36208 | [36208-defenders-of-the-last-colony.json](./36208-defenders-of-the-last-colony.json) |
 | Defenders of the Mystic Garden | 52180 | [52180-defenders-of-the-mystic-garden.json](./52180-defenders-of-the-mystic-garden.json) |
 | Defenders of the Omniverse | 255385 | [255385-defenders-of-the-omniverse.json](./255385-defenders-of-the-omniverse.json) |
 | Defenders of the Realm VR | 36709 | [36709-defenders-of-the-realm-vr.json](./36709-defenders-of-the-realm-vr.json) |
@@ -6749,7 +6746,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defense X | 366130 | [366130-defense-x.json](./366130-defense-x.json) |
 | Defense Zone | 17611 | [17611-defense-zone.json](./17611-defense-zone.json) |
 | Defense Zone 3 | 181979 | [181979-defense-zone-3.json](./181979-defense-zone-3.json) |
-| Defense Zone 3 Ultra HD | 36205 | [36205-defense-zone-3-ultra-hd.json](./36205-defense-zone-3-ultra-hd.json) |
 | DefenseCraft | 261758 | [261758-defensecraft.json](./261758-defensecraft.json) |
 | Defensia | 165935 | [165935-defensia.json](./165935-defensia.json) |
 | Defensive | 287499 | [287499-defensive.json](./287499-defensive.json) |
@@ -14688,7 +14684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Shoot Rabbit | 113165 | [113165-dont-shoot-rabbit.json](./113165-dont-shoot-rabbit.json) |
 | Don't Shoot the Puppy | 136454 | [136454-dont-shoot-the-puppy.json](./136454-dont-shoot-the-puppy.json) |
 | Don't Shoot Us | 274908 | [274908-dont-shoot-us.json](./274908-dont-shoot-us.json) |
-| Don't Shoot Yourself! | 36152 | [36152-dont-shoot-yourself.json](./36152-dont-shoot-yourself.json) |
 | Don't Shout Together | 276238 | [276238-dont-shout-together.json](./276238-dont-shout-together.json) |
 | Don't Sink | 75173 | [75173-dont-sink.json](./75173-dont-sink.json) |
 | Don't Skip The Beat | 398706 | [398706-dont-skip-the-beat.json](./398706-dont-skip-the-beat.json) |
@@ -17343,7 +17338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Fantasy Book I and II Bundle | 99554 | [99554-dragon-fantasy-book-i-and-ii-bundle.json](./99554-dragon-fantasy-book-i-and-ii-bundle.json) |
 | Dragon Fantasy: Book I | 52176 | [52176-dragon-fantasy-book-i.json](./52176-dragon-fantasy-book-i.json) |
 | Dragon Fantasy: Book II | 52175 | [52175-dragon-fantasy-book-ii.json](./52175-dragon-fantasy-book-ii.json) |
-| Dragon Fantasy: The Black Tome of Ice | 36219 | [36219-dragon-fantasy-the-black-tome-of-ice.json](./36219-dragon-fantasy-the-black-tome-of-ice.json) |
 | Dragon Fate: Cards and Minigames | 285615 | [285615-dragon-fate-cards-and-minigames.json](./285615-dragon-fate-cards-and-minigames.json) |
 | Dragon Fight VR | 133389 | [133389-dragon-fight-vr.json](./133389-dragon-fight-vr.json) |
 | Dragon Fighter | 144672 | [144672-dragon-fighter.json](./144672-dragon-fighter.json) |
@@ -17779,7 +17773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon: Marked for Death | 55199 | [55199-dragon-marked-for-death.json](./55199-dragon-marked-for-death.json) |
 | Dragon: The Bruce Lee Story | 18617 | [18617-dragon-the-bruce-lee-story.json](./18617-dragon-the-bruce-lee-story.json) |
 | Dragon: The Bruce Lee Story | 218422 | [218422-dragon-the-bruce-lee-story.json](./218422-dragon-the-bruce-lee-story.json) |
-| Dragon: The Game | 36282 | [36282-dragon-the-game.json](./36282-dragon-the-game.json) |
 | Dragon's Alphabet | 74841 | [74841-dragons-alphabet.json](./74841-dragons-alphabet.json) |
 | Dragon's Bane | 148541 | [148541-dragons-bane.json](./148541-dragons-bane.json) |
 | Dragon's Blade | 107603 | [107603-dragons-blade.json](./107603-dragons-blade.json) |
@@ -18997,7 +18990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreamscapes: The Full Journey | 410379 | [410379-dreamscapes-the-full-journey.json](./410379-dreamscapes-the-full-journey.json) |
 | Dreamscapes: The Sandman | 10246 | [10246-dreamscapes-the-sandman.json](./10246-dreamscapes-the-sandman.json) |
 | Dreamscapes: The Sandman - Collector's Edition | 356189 | [356189-dreamscapes-the-sandman-collectors-edition.json](./356189-dreamscapes-the-sandman-collectors-edition.json) |
-| Dreamscapes: The Sandman - Premium Edition | 36383 | [36383-dreamscapes-the-sandman-premium-edition.json](./36383-dreamscapes-the-sandman-premium-edition.json) |
 | DreamScript | 158050 | [158050-dreamscript.json](./158050-dreamscript.json) |
 | Dreamsdwell Stories | 146506 | [146506-dreamsdwell-stories.json](./146506-dreamsdwell-stories.json) |
 | Dreamsend: Wintersong | 411537 | [411537-dreamsend-wintersong.json](./411537-dreamsend-wintersong.json) |
@@ -21928,7 +21920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dupli_City | 126966 | [126966-dupli-city.json](./126966-dupli-city.json) |
 | Duplicado | 234406 | [234406-duplicado.json](./234406-duplicado.json) |
 | Duplicate Dissolution | 294124 | [294124-duplicate-dissolution.json](./294124-duplicate-dissolution.json) |
-| dUpLicity ~Beyond the Lies~ | 36104 | [36104-duplicity-beyond-the-lies.json](./36104-duplicity-beyond-the-lies.json) |
 | Duplicity Loop | 278525 | [278525-duplicity-loop.json](./278525-duplicity-loop.json) |
 | Duplo | 407947 | [407947-duplo.json](./407947-duplo.json) |
 | Duppy Detective Tashia | 215885 | [215885-duppy-detective-tashia.json](./215885-duppy-detective-tashia.json) |
