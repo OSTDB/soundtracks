@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-30T12:55:55.507Z",
-  "total_soundtracks": 3985,
+  "generated_at": "2026-11-30T14:45:58.342Z",
+  "total_soundtracks": 3986,
   "games": [
     {
       "igdb_id": 292844,
@@ -3767,6 +3767,20 @@
         {
           "album_name": "Backspace Bouken (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5yuvYqGi3lHu92OSwLLR4B",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 36218,
+      "game_name": "Bacon Man: An Adventure",
+      "game_url": "https://ostdb.net/games/bacon-man-an-adventure",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27321596432b5059dcde03f7d2a",
+      "albums": [
+        {
+          "album_name": "Bacon Man: An Adventure (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6xUsyzEKA1fN1utB7dEuDd",
           "apple_music_url": "",
           "album_link_url": ""
         }
