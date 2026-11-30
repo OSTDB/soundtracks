@@ -5037,6 +5037,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FIFA 09 | 240317 | [240317-fifa-09.json](./240317-fifa-09.json) |
 | FIFA 09 PC | 424849 | [424849-fifa-09-pc.json](./424849-fifa-09-pc.json) |
 | FIFA 09: Ultimate Team | 23015 | [23015-fifa-09-ultimate-team.json](./23015-fifa-09-ultimate-team.json) |
+| FIFA 10 PC | 432052 | [432052-fifa-10-pc.json](./432052-fifa-10-pc.json) |
 | FIFA 10: Ultimate Team | 22973 | [22973-fifa-10-ultimate-team.json](./22973-fifa-10-ultimate-team.json) |
 | FIFA 12: UEFA Euro 2012 | 22265 | [22265-fifa-12-uefa-euro-2012.json](./22265-fifa-12-uefa-euro-2012.json) |
 | FIFA 13 | 240394 | [240394-fifa-13.json](./240394-fifa-13.json) |
