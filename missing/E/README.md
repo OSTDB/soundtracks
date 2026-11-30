@@ -2286,7 +2286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elasto Mania II | 143383 | [143383-elasto-mania-ii.json](./143383-elasto-mania-ii.json) |
 | Elasto Mania Trilogy Pack | 193754 | [193754-elasto-mania-trilogy-pack.json](./193754-elasto-mania-trilogy-pack.json) |
 | Elasto Mania: Remastered | 187473 | [187473-elasto-mania-remastered.json](./187473-elasto-mania-remastered.json) |
-| Elastrix | 36087 | [36087-elastrix.json](./36087-elastrix.json) |
 | Elated Sorrow | 184889 | [184889-elated-sorrow.json](./184889-elated-sorrow.json) |
 | Elation for the Wonder Box 6000 | 225567 | [225567-elation-for-the-wonder-box-6000.json](./225567-elation-for-the-wonder-box-6000.json) |
 | ELbab | 380791 | [380791-elbab.json](./380791-elbab.json) |
@@ -3880,7 +3879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire! | 13640 | [13640-empire.json](./13640-empire.json) |
 | Empire's Order | 254713 | [254713-empires-order.json](./254713-empires-order.json) |
 | Empires | 29123 | [29123-empires.json](./29123-empires.json) |
-| Empires | 36445 | [36445-empires.json](./36445-empires.json) |
 | Empires & Allies | 257272 | [257272-empires-and-allies.json](./257272-empires-and-allies.json) |
 | Empires & Allies | 60553 | [60553-empires-and-allies.json](./60553-empires-and-allies.json) |
 | Empires & Dungeons 2: The Sultanate | 54001 | [54001-empires-and-dungeons-2-the-sultanate.json](./54001-empires-and-dungeons-2-the-sultanate.json) |
@@ -3916,7 +3914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Employee 925 | 364167 | [364167-employee-925.json](./364167-employee-925.json) |
 | Employee A | 188994 | [188994-employee-a.json](./188994-employee-a.json) |
 | Employee of the Month | 202550 | [202550-employee-of-the-month.json](./202550-employee-of-the-month.json) |
-| Employee Recycling Center | 36463 | [36463-employee-recycling-center.json](./36463-employee-recycling-center.json) |
 | Employee Rules of the Night Strings | 309361 | [309361-employee-rules-of-the-night-strings.json](./309361-employee-rules-of-the-night-strings.json) |
 | Employee: Mika | 418812 | [418812-employee-mika.json](./418812-employee-mika.json) |
 | Empolicy | 290736 | [290736-empolicy.json](./290736-empolicy.json) |
@@ -5356,7 +5353,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epic Snails | 68696 | [68696-epic-snails.json](./68696-epic-snails.json) |
 | Epic Snowday Adventure | 89498 | [89498-epic-snowday-adventure.json](./89498-epic-snowday-adventure.json) |
 | Epic Space Trader | 337664 | [337664-epic-space-trader.json](./337664-epic-space-trader.json) |
-| Epic Space: Online | 36322 | [36322-epic-space-online.json](./36322-epic-space-online.json) |
 | Epic Super Bowser World | 387506 | [387506-epic-super-bowser-world.json](./387506-epic-super-bowser-world.json) |
 | Epic Survivors | 219252 | [219252-epic-survivors.json](./219252-epic-survivors.json) |
 | Epic Survivors | 339084 | [339084-epic-survivors.json](./339084-epic-survivors.json) |
@@ -6005,7 +6001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Cronos X | 191968 | [191968-escape-from-cronos-x.json](./191968-escape-from-cronos-x.json) |
 | Escape From Crypt | 388302 | [388302-escape-from-crypt.json](./388302-escape-from-crypt.json) |
 | Escape from Cyber City | 45931 | [45931-escape-from-cyber-city.json](./45931-escape-from-cyber-city.json) |
-| Escape From Darkmoor Manor | 36105 | [36105-escape-from-darkmoor-manor.json](./36105-escape-from-darkmoor-manor.json) |
 | Escape from Darkness | 286914 | [286914-escape-from-darkness.json](./286914-escape-from-darkness.json) |
 | Escape from Darkness | 292201 | [292201-escape-from-darkness.json](./292201-escape-from-darkness.json) |
 | Escape from Death | 270110 | [270110-escape-from-death.json](./270110-escape-from-death.json) |
