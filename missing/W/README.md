@@ -104,6 +104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wadality | 189887 | [189887-wadality.json](./189887-wadality.json) |
 | Wadanohara and the Great Blue Sea | 46614 | [46614-wadanohara-and-the-great-blue-sea.json](./46614-wadanohara-and-the-great-blue-sea.json) |
 | Wadanohara and the Great Blue Sea -Reboot- | 142190 | [142190-wadanohara-and-the-great-blue-sea-reboot.json](./142190-wadanohara-and-the-great-blue-sea-reboot.json) |
+| Waddle Detour | 432018 | [432018-waddle-detour.json](./432018-waddle-detour.json) |
 | Waddle Dev Vs Kirby Dark Dawn | 395700 | [395700-waddle-dev-vs-kirby-dark-dawn.json](./395700-waddle-dev-vs-kirby-dark-dawn.json) |
 | Waddle Doom | 366613 | [366613-waddle-doom.json](./366613-waddle-doom.json) |
 | Waddle Home | 25568 | [25568-waddle-home.json](./25568-waddle-home.json) |
@@ -9155,6 +9156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Work Inc. | 393821 | [393821-work-inc.json](./393821-work-inc.json) |
 | Work It Out! Job Challenge | 186941 | [186941-work-it-out-job-challenge.json](./186941-work-it-out-job-challenge.json) |
 | Work Life Balance | 372470 | [372470-work-life-balance.json](./372470-work-life-balance.json) |
+| Work Life Balance | 432002 | [432002-work-life-balance.json](./432002-work-life-balance.json) |
 | Work Sucks, Let’s Play Dou Dizhu! | 373315 | [373315-work-sucks-let-s-play-dou-dizhu.json](./373315-work-sucks-let-s-play-dou-dizhu.json) |
 | Work Till Die | 391060 | [391060-work-till-die.json](./391060-work-till-die.json) |
 | Work Trip | 135792 | [135792-work-trip.json](./135792-work-trip.json) |
