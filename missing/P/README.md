@@ -2945,6 +2945,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parry Counter | 414476 | [414476-parry-counter.json](./414476-parry-counter.json) |
 | Parry de Bougai! Dual Runner | 355190 | [355190-parry-de-bougai-dual-runner.json](./355190-parry-de-bougai-dual-runner.json) |
 | Parry King | 263044 | [263044-parry-king.json](./263044-parry-king.json) |
+| Parry the Bullet | 431866 | [431866-parry-the-bullet.json](./431866-parry-the-bullet.json) |
 | Parrydox: Battle of the Alamo | 389930 | [389930-parrydox-battle-of-the-alamo.json](./389930-parrydox-battle-of-the-alamo.json) |
 | Parrygon | 424656 | [424656-parrygon.json](./424656-parrygon.json) |
 | ParryMaster | 374810 | [374810-parrymaster.json](./374810-parrymaster.json) |
@@ -4085,6 +4086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Payday: The Heist - Wolfpack | 167701 | [167701-payday-the-heist-wolfpack.json](./167701-payday-the-heist-wolfpack.json) |
 | Payday: Wolf Pack | 240931 | [240931-payday-wolf-pack.json](./240931-payday-wolf-pack.json) |
 | Paydirt | 387036 | [387036-paydirt.json](./387036-paydirt.json) |
+| Paydirt | 431984 | [431984-paydirt.json](./431984-paydirt.json) |
 | PayGame | 347563 | [347563-paygame.json](./347563-paygame.json) |
 | Payload | 174454 | [174454-payload.json](./174454-payload.json) |
 | Payload | 175919 | [175919-payload.json](./175919-payload.json) |
@@ -12728,6 +12730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Blue Kaizo | 268065 | [268065-pokemon-blue-kaizo.json](./268065-pokemon-blue-kaizo.json) |
 | Pokémon Blue Randomizer | 329874 | [329874-pokemon-blue-randomizer.json](./329874-pokemon-blue-randomizer.json) |
 | Pokemon Bois | 250467 | [250467-pokemon-bois.json](./250467-pokemon-bois.json) |
+| Pokémon Boundless Black 2 | 432055 | [432055-pokemon-boundless-black-2.json](./432055-pokemon-boundless-black-2.json) |
 | Pokémon Box: Ruby & Sapphire | 93046 | [93046-pokemon-box-ruby-and-sapphire.json](./93046-pokemon-box-ruby-and-sapphire.json) |
 | Pokemon Breeder | 196863 | [196863-pokemon-breeder.json](./196863-pokemon-breeder.json) |
 | Pokémon Brilliant Diamond | 144051 | [144051-pokemon-brilliant-diamond.json](./144051-pokemon-brilliant-diamond.json) |
