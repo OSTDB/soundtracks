@@ -461,7 +461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ocean Cat | 245902 | [245902-ocean-cat.json](./245902-ocean-cat.json) |
 | Ocean City Killer | 353978 | [353978-ocean-city-killer.json](./353978-ocean-city-killer.json) |
 | Ocean City Racing | 10636 | [10636-ocean-city-racing.json](./10636-ocean-city-racing.json) |
-| Ocean City Racing: Redux | 36294 | [36294-ocean-city-racing-redux.json](./36294-ocean-city-racing-redux.json) |
 | Ocean Classics Volume 1 | 109909 | [109909-ocean-classics-volume-1.json](./109909-ocean-classics-volume-1.json) |
 | Ocean Commander | 51016 | [51016-ocean-commander.json](./51016-ocean-commander.json) |
 | Ocean Conqueror | 54625 | [54625-ocean-conqueror.json](./54625-ocean-conqueror.json) |
