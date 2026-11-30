@@ -5688,6 +5688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nine Men's Morris | 94798 | [94798-nine-mens-morris.json](./94798-nine-mens-morris.json) |
 | Nine Men's Morris Multiplayer | 351063 | [351063-nine-mens-morris-multiplayer.json](./351063-nine-mens-morris-multiplayer.json) |
 | Nine Mile Ride | 384473 | [384473-nine-mile-ride.json](./384473-nine-mile-ride.json) |
+| Nine Nests: Cozy Sudoku | 432123 | [432123-nine-nests-cozy-sudoku.json](./432123-nine-nests-cozy-sudoku.json) |
 | Nine Nights | 258262 | [258262-nine-nights.json](./258262-nine-nights.json) |
 | Nine Nights | 289678 | [289678-nine-nights.json](./289678-nine-nights.json) |
 | Nine Nights: Martial Ci Lang Story | 300857 | [300857-nine-nights-martial-ci-lang-story.json](./300857-nine-nights-martial-ci-lang-story.json) |
