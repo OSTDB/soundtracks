@@ -889,7 +889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bacon Escape 2: Spaced Out! | 114647 | [114647-bacon-escape-2-spaced-out.json](./114647-bacon-escape-2-spaced-out.json) |
 | Bacon Grease | 277492 | [277492-bacon-grease.json](./277492-bacon-grease.json) |
 | Bacon in Zane | 399719 | [399719-bacon-in-zane.json](./399719-bacon-in-zane.json) |
-| Bacon Man: An Adventure | 36218 | [36218-bacon-man-an-adventure.json](./36218-bacon-man-an-adventure.json) |
 | Bacon May Die | 55534 | [55534-bacon-may-die.json](./55534-bacon-may-die.json) |
 | Bacon Quest: Lovers' Beef - Special Edition | 368962 | [368962-bacon-quest-lovers-beef-special-edition.json](./368962-bacon-quest-lovers-beef-special-edition.json) |
 | Bacon Rebellion | 34121 | [34121-bacon-rebellion.json](./34121-bacon-rebellion.json) |
