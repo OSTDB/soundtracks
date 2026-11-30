@@ -1017,7 +1017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quester | 197387 | [197387-quester.json](./197387-quester.json) |
 | Quester | 246156 | [246156-quester.json](./246156-quester.json) |
 | Quester | 46852 | [46852-quester.json](./46852-quester.json) |
-| Questerium: Sinister Trinity HD - Collector's Edition | 36234 | [36234-questerium-sinister-trinity-hd-collectors-edition.json](./36234-questerium-sinister-trinity-hd-collectors-edition.json) |
 | Questery | 97082 | [97082-questery.json](./97082-questery.json) |
 | QuestEvent | 35542 | [35542-questevent.json](./35542-questevent.json) |
 | Questfarers of the Stone | 419772 | [419772-questfarers-of-the-stone.json](./419772-questfarers-of-the-stone.json) |
