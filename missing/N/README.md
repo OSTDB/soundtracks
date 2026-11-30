@@ -262,7 +262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Namakorium | 363010 | [363010-namakorium.json](./363010-namakorium.json) |
 | Namariel Legends: Iron Lord | 140314 | [140314-namariel-legends-iron-lord.json](./140314-namariel-legends-iron-lord.json) |
 | Namariel Legends: Iron Lord - Collector's Edition | 251484 | [251484-namariel-legends-iron-lord-collectors-edition.json](./251484-namariel-legends-iron-lord-collectors-edition.json) |
-| Namariel Legends: Iron Lord - Premium Edition | 36273 | [36273-namariel-legends-iron-lord-premium-edition.json](./36273-namariel-legends-iron-lord-premium-edition.json) |
 | Namaste Virtual Yoga Retreat | 81684 | [81684-namaste-virtual-yoga-retreat.json](./81684-namaste-virtual-yoga-retreat.json) |
 | Nambers | 101900 | [101900-nambers.json](./101900-nambers.json) |
 | Nambers Level Pack | 409245 | [409245-nambers-level-pack.json](./409245-nambers-level-pack.json) |
@@ -1024,7 +1023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | National Rugby Manager: European Rugby Pack | 227022 | [227022-national-rugby-manager-european-rugby-pack.json](./227022-national-rugby-manager-european-rugby-pack.json) |
 | National Rugby Manager: Southern Hemisphere Rugby Pack | 227021 | [227021-national-rugby-manager-southern-hemisphere-rugby-pack.json](./227021-national-rugby-manager-southern-hemisphere-rugby-pack.json) |
 | National Videogame Museum | 251545 | [251545-national-videogame-museum.json](./251545-national-videogame-museum.json) |
-| National Zombie Park | 36148 | [36148-national-zombie-park.json](./36148-national-zombie-park.json) |
 | Nationality Guesser | 340229 | [340229-nationality-guesser.json](./340229-nationality-guesser.json) |
 | Nations | 366326 | [366326-nations.json](./366326-nations.json) |
 | Nations At War Digital | 132511 | [132511-nations-at-war-digital.json](./132511-nations-at-war-digital.json) |
@@ -2911,7 +2909,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Rush 3D Endless Speed Challenge | 402106 | [402106-neon-rush-3d-endless-speed-challenge.json](./402106-neon-rush-3d-endless-speed-challenge.json) |
 | Neon Seoul: Outrun | 76933 | [76933-neon-seoul-outrun.json](./76933-neon-seoul-outrun.json) |
 | Neon Sex Dream | 231352 | [231352-neon-sex-dream.json](./231352-neon-sex-dream.json) |
-| Neon Shadow | 36331 | [36331-neon-shadow.json](./36331-neon-shadow.json) |
 | Neon Shadow Mobile | 85679 | [85679-neon-shadow-mobile.json](./85679-neon-shadow-mobile.json) |
 | Neon Shift | 284132 | [284132-neon-shift.json](./284132-neon-shift.json) |
 | Neon Ships: The Type'em Up Shooter | 143707 | [143707-neon-ships-the-typeem-up-shooter.json](./143707-neon-ships-the-typeem-up-shooter.json) |
