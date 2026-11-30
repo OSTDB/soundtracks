@@ -1616,7 +1616,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1921: Shadow of the Old World | 180729 | [180729-1921-shadow-of-the-old-world.json](./180729-1921-shadow-of-the-old-world.json) |
 | 1930 Langman Tan | 187087 | [187087-1930-langman-tan.json](./187087-1930-langman-tan.json) |
 | 1930: Ink & Bullets | 415652 | [415652-1930-ink-and-bullets.json](./415652-1930-ink-and-bullets.json) |
-| 1931: Scheherazade at the Library of Pergamum | 36136 | [36136-1931-scheherazade-at-the-library-of-pergamum.json](./36136-1931-scheherazade-at-the-library-of-pergamum.json) |
 | 1938 | 357750 | [357750-1938.json](./357750-1938.json) |
 | 1939 | 265966 | [265966-1939.json](./265966-1939.json) |
 | 1940 | 223811 | [223811-1940.json](./223811-1940.json) |
