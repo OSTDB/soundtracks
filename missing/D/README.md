@@ -14753,6 +14753,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Take Me Away | 329074 | [329074-dont-take-me-away.json](./329074-dont-take-me-away.json) |
 | Don't Take This Risk | 75223 | [75223-dont-take-this-risk.json](./75223-dont-take-this-risk.json) |
 | Don't Talk to Strangers | 180638 | [180638-dont-talk-to-strangers.json](./180638-dont-talk-to-strangers.json) |
+| Don't Tap Red | 432051 | [432051-dont-tap-red.json](./432051-dont-tap-red.json) |
 | Don't Tap the White Tile | 57324 | [57324-dont-tap-the-white-tile.json](./57324-dont-tap-the-white-tile.json) |
 | Don't Tax Me, Bro! | 38966 | [38966-dont-tax-me-bro.json](./38966-dont-tax-me-bro.json) |
 | Don't Tell My Wife | 396197 | [396197-dont-tell-my-wife.json](./396197-dont-tell-my-wife.json) |
