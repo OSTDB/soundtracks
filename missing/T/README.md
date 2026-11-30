@@ -18574,6 +18574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Scene of the Crime: Golden Doll | 392733 | [392733-the-scene-of-the-crime-golden-doll.json](./392733-the-scene-of-the-crime-golden-doll.json) |
 | The Scenic Treasures - Japanese Learning Visual Novel | 112927 | [112927-the-scenic-treasures-japanese-learning-visual-novel.json](./112927-the-scenic-treasures-japanese-learning-visual-novel.json) |
 | The Scent of Home | 181729 | [181729-the-scent-of-home.json](./181729-the-scent-of-home.json) |
+| The Scent of Home | 432163 | [432163-the-scent-of-home.json](./432163-the-scent-of-home.json) |
 | The Scent of Summer | 81983 | [81983-the-scent-of-summer.json](./81983-the-scent-of-summer.json) |
 | The Scheme | 62582 | [62582-the-scheme.json](./62582-the-scheme.json) |
 | The Schism | 291358 | [291358-the-schism.json](./291358-the-schism.json) |
@@ -34842,6 +34843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TrashBox | 102664 | [102664-trashbox.json](./102664-trashbox.json) |
 | Trashcan Man | 394936 | [394936-trashcan-man.json](./394936-trashcan-man.json) |
 | Trashcan Simulator | 329594 | [329594-trashcan-simulator.json](./329594-trashcan-simulator.json) |
+| Trashcan: Clean the Park | 432062 | [432062-trashcan-clean-the-park.json](./432062-trashcan-clean-the-park.json) |
 | Trashed | 143592 | [143592-trashed.json](./143592-trashed.json) |
 | Trashmageddon: Recycled | 397449 | [397449-trashmageddon-recycled.json](./397449-trashmageddon-recycled.json) |
 | Trashman | 23054 | [23054-trashman.json](./23054-trashman.json) |
@@ -37906,6 +37908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turnout | 337760 | [337760-turnout.json](./337760-turnout.json) |
 | Turnover | 35196 | [35196-turnover.json](./35196-turnover.json) |
 | Turnpike | 308463 | [308463-turnpike.json](./308463-turnpike.json) |
+| Turnpike | 432160 | [432160-turnpike.json](./432160-turnpike.json) |
 | TurnSkull | 280436 | [280436-turnskull.json](./280436-turnskull.json) |
 | Turntablist: DJ Battle | 37527 | [37527-turntablist-dj-battle.json](./37527-turntablist-dj-battle.json) |
 | TurnTack | 113084 | [113084-turntack.json](./113084-turntack.json) |
