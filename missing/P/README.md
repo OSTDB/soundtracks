@@ -747,7 +747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pahelica Revelations | 22116 | [22116-pahelica-revelations.json](./22116-pahelica-revelations.json) |
 | Pahelika Secret Legends | 10649 | [10649-pahelika-secret-legends.json](./10649-pahelika-secret-legends.json) |
 | Pahelika: Revelations | 83726 | [83726-pahelika-revelations.json](./83726-pahelika-revelations.json) |
-| Pahelika: Revelations HD | 36164 | [36164-pahelika-revelations-hd.json](./36164-pahelika-revelations-hd.json) |
 | Pahtkest! | 382342 | [382342-pahtkest.json](./382342-pahtkest.json) |
 | Pai | 292496 | [292496-pai.json](./292496-pai.json) |
 | Pai Touch! | 77064 | [77064-pai-touch.json](./77064-pai-touch.json) |
@@ -8959,7 +8958,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirates: Wind of Chaos | 248875 | [248875-pirates-wind-of-chaos.json](./248875-pirates-wind-of-chaos.json) |
 | Pirates! | 267320 | [267320-pirates.json](./267320-pirates.json) |
 | Pirates! Gold | 9232 | [9232-pirates-gold.json](./9232-pirates-gold.json) |
-| Pirates! Gold Plus | 36216 | [36216-pirates-gold-plus.json](./36216-pirates-gold-plus.json) |
 | Pirates! Showdown | 103840 | [103840-pirates-showdown.json](./103840-pirates-showdown.json) |
 | Pirates! Showdown: Enhanced Edition | 289318 | [289318-pirates-showdown-enhanced-edition.json](./289318-pirates-showdown-enhanced-edition.json) |
 | Pirates? Pirates! | 132375 | [132375-pirates-pirates.json](./132375-pirates-pirates.json) |
@@ -10845,7 +10843,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planets Under Attack | 16408 | [16408-planets-under-attack.json](./16408-planets-under-attack.json) |
 | Planets: The life of normalcy has ended! | 124678 | [124678-planets-the-life-of-normalcy-has-ended.json](./124678-planets-the-life-of-normalcy-has-ended.json) |
 | Planetshaper | 421927 | [421927-planetshaper.json](./421927-planetshaper.json) |
-| Planetship | 36098 | [36098-planetship.json](./36098-planetship.json) |
 | Planetside | 299854 | [299854-planetside.json](./299854-planetside.json) |
 | PlanetSide 2 | 1265 | [1265-planetside-2.json](./1265-planetside-2.json) |
 | PlanetSide 2: Essential Pack | 225573 | [225573-planetside-2-essential-pack.json](./225573-planetside-2-essential-pack.json) |
@@ -16132,7 +16129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prehistorik Man | 49030 | [49030-prehistorik-man.json](./49030-prehistorik-man.json) |
 | Prehistorik Man | 85589 | [85589-prehistorik-man.json](./85589-prehistorik-man.json) |
 | PrehistorTic | 185504 | [185504-prehistortic.json](./185504-prehistortic.json) |
-| Prelogate | 36151 | [36151-prelogate.json](./36151-prelogate.json) |
 | Prelude Dark Pain | 301494 | [301494-prelude-dark-pain.json](./301494-prelude-dark-pain.json) |
 | Prelude for a Dream | 44255 | [44255-prelude-for-a-dream.json](./44255-prelude-for-a-dream.json) |
 | Prelude Gardens | 395576 | [395576-prelude-gardens.json](./395576-prelude-gardens.json) |
@@ -17491,7 +17487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Pilkki | 169332 | [169332-pro-pilkki.json](./169332-pro-pilkki.json) |
 | Pro Pilkki 2 | 93597 | [93597-pro-pilkki-2.json](./93597-pro-pilkki-2.json) |
 | Pro Pilot '99 | 69960 | [69960-pro-pilot-99.json](./69960-pro-pilot-99.json) |
-| Pro Pinball Ultra | 36376 | [36376-pro-pinball-ultra.json](./36376-pro-pinball-ultra.json) |
 | Pro Pinball: Fantastic Journey | 43877 | [43877-pro-pinball-fantastic-journey.json](./43877-pro-pinball-fantastic-journey.json) |
 | Pro Pinball: Timeshock! | 12905 | [12905-pro-pinball-timeshock.json](./12905-pro-pinball-timeshock.json) |
 | Pro Pinball: Trilogy | 46372 | [46372-pro-pinball-trilogy.json](./46372-pro-pinball-trilogy.json) |
