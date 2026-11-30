@@ -3421,6 +3421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Schach | 122738 | [122738-schach.json](./122738-schach.json) |
 | Schach Attacke | 86146 | [86146-schach-attacke.json](./86146-schach-attacke.json) |
 | Schachkampf | 237238 | [237238-schachkampf.json](./237238-schachkampf.json) |
+| Schachspiel Ultimate Online | 432053 | [432053-schachspiel-ultimate-online.json](./432053-schachspiel-ultimate-online.json) |
 | Schacht | 31775 | [31775-schacht.json](./31775-schacht.json) |
 | Schäferstündchen Adventures | 78920 | [78920-schaferstundchen-adventures.json](./78920-schaferstundchen-adventures.json) |
 | SchafkopfSpiel | 141048 | [141048-schafkopfspiel.json](./141048-schafkopfspiel.json) |
@@ -12715,6 +12716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sime is Back | 297854 | [297854-sime-is-back.json](./297854-sime-is-back.json) |
 | Sime Is Back 18+ | 380363 | [380363-sime-is-back-18.json](./380363-sime-is-back-18.json) |
 | Sime Is Back: 3D Old School | 340370 | [340370-sime-is-back-3d-old-school.json](./340370-sime-is-back-3d-old-school.json) |
+| Sime Returns | 431976 | [431976-sime-returns.json](./431976-sime-returns.json) |
 | SimEarth: The Living Planet | 42017 | [42017-simearth-the-living-planet.json](./42017-simearth-the-living-planet.json) |
 | SimEarth: The Living Planet | 44456 | [44456-simearth-the-living-planet.json](./44456-simearth-the-living-planet.json) |
 | SimEarth: The Living Planet | 5438 | [5438-simearth-the-living-planet.json](./5438-simearth-the-living-planet.json) |
@@ -14447,6 +14449,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skip Beat! | 77070 | [77070-skip-beat.json](./77070-skip-beat.json) |
 | Skip Lake | 164045 | [164045-skip-lake.json](./164045-skip-lake.json) |
 | Skip Lake 2 | 205741 | [205741-skip-lake-2.json](./205741-skip-lake-2.json) |
+| Skip Stone: Sektir | 432033 | [432033-skip-stone-sektir.json](./432033-skip-stone-sektir.json) |
 | Skip's Sanity | 99072 | [99072-skips-sanity.json](./99072-skips-sanity.json) |
 | Skipchaser | 31927 | [31927-skipchaser.json](./31927-skipchaser.json) |
 | Skiplit | 27799 | [27799-skiplit.json](./27799-skiplit.json) |
@@ -19198,6 +19201,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solateria | 311932 | [311932-solateria.json](./311932-solateria.json) |
 | Solatorobo: Red the Hunter | 9597 | [9597-solatorobo-red-the-hunter.json](./9597-solatorobo-red-the-hunter.json) |
 | Solbane | 189297 | [189297-solbane.json](./189297-solbane.json) |
+| SolBites | 431812 | [431812-solbites.json](./431812-solbites.json) |
 | Solborne Gorge | 323556 | [323556-solborne-gorge.json](./323556-solborne-gorge.json) |
 | Solbot Energy Rush | 105401 | [105401-solbot-energy-rush.json](./105401-solbot-energy-rush.json) |
 | Solbrain: Knight of Darkness | 283521 | [283521-solbrain-knight-of-darkness.json](./283521-solbrain-knight-of-darkness.json) |
@@ -24903,6 +24907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellforge | 32864 | [32864-spellforge.json](./32864-spellforge.json) |
 | Spellforged | 295357 | [295357-spellforged.json](./295357-spellforged.json) |
 | Spellfort | 247835 | [247835-spellfort.json](./247835-spellfort.json) |
+| SpellFray | 432014 | [432014-spellfray.json](./432014-spellfray.json) |
 | Spellgear | 32691 | [32691-spellgear.json](./32691-spellgear.json) |
 | Spellgrimage | 199226 | [199226-spellgrimage.json](./199226-spellgrimage.json) |
 | Spellgroove | 220600 | [220600-spellgroove.json](./220600-spellgroove.json) |
@@ -27665,6 +27670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stakeholder Game | 190069 | [190069-stakeholder-game.json](./190069-stakeholder-game.json) |
 | Stakes Winner | 39626 | [39626-stakes-winner.json](./39626-stakes-winner.json) |
 | Stakes Winner 2 | 39625 | [39625-stakes-winner-2.json](./39625-stakes-winner-2.json) |
+| Staking Your Life on a Prank! | 432017 | [432017-staking-your-life-on-a-prank.json](./432017-staking-your-life-on-a-prank.json) |
 | Stalag 1 | 306223 | [306223-stalag-1.json](./306223-stalag-1.json) |
 | Stalagflight | 108861 | [108861-stalagflight.json](./108861-stalagflight.json) |
 | StalakMiner | 176073 | [176073-stalakminer.json](./176073-stalakminer.json) |
