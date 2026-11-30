@@ -3151,7 +3151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Impping! | 350400 | [350400-impping.json](./350400-impping.json) |
 | Impractical Spells | 295525 | [295525-impractical-spells.json](./295525-impractical-spells.json) |
 | Imprecision | 254907 | [254907-imprecision.json](./254907-imprecision.json) |
-| Impresja | 47992 | [47992-impresja.json](./47992-impresja.json) |
 | Impressionista: Water Lilies | 182859 | [182859-impressionista-water-lilies.json](./182859-impressionista-water-lilies.json) |
 | Impressions | 128996 | [128996-impressions.json](./128996-impressions.json) |
 | Impressive Title | 166479 | [166479-impressive-title.json](./166479-impressive-title.json) |
@@ -4086,7 +4085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inertix | 264974 | [264974-inertix.json](./264974-inertix.json) |
 | Ines | 340925 | [340925-ines.json](./340925-ines.json) |
 | Inescapable | 17302 | [17302-inescapable.json](./17302-inescapable.json) |
-| Inescapable VR: Underground | 51571 | [51571-inescapable-vr-underground.json](./51571-inescapable-vr-underground.json) |
 | Inescapable: No Rules, No Rescue | 244764 | [244764-inescapable-no-rules-no-rescue.json](./244764-inescapable-no-rules-no-rescue.json) |
 | Inescaped | 290730 | [290730-inescaped.json](./290730-inescaped.json) |
 | Ineth | 217280 | [217280-ineth.json](./217280-ineth.json) |
@@ -5270,7 +5268,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insert Coin | 401482 | [401482-insert-coin.json](./401482-insert-coin.json) |
 | Insert Coin: Arcade Party | 391272 | [391272-insert-coin-arcade-party.json](./391272-insert-coin-arcade-party.json) |
 | Insert Item Apocalypse | 304577 | [304577-insert-item-apocalypse.json](./304577-insert-item-apocalypse.json) |
-| Insert Paper | 52052 | [52052-insert-paper.json](./52052-insert-paper.json) |
 | Insert Rich Family Name | 247601 | [247601-insert-rich-family-name.json](./247601-insert-rich-family-name.json) |
 | Insert Three Coins | 293264 | [293264-insert-three-coins.json](./293264-insert-three-coins.json) |
 | Insert Title Here | 251382 | [251382-insert-title-here.json](./251382-insert-title-here.json) |
@@ -6877,7 +6874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Tank: The Invasion of Normandy | 19956 | [19956-iron-tank-the-invasion-of-normandy.json](./19956-iron-tank-the-invasion-of-normandy.json) |
 | Iron Throne: Kingdoms | 101518 | [101518-iron-throne-kingdoms.json](./101518-iron-throne-kingdoms.json) |
 | Iron Thumbs | 428991 | [428991-iron-thumbs.json](./428991-iron-thumbs.json) |
-| Iron Tides | 51561 | [51561-iron-tides.json](./51561-iron-tides.json) |
 | Iron Trackers | 67721 | [67721-iron-trackers.json](./67721-iron-trackers.json) |
 | Iron Trails: Outlaw Pursuit | 322242 | [322242-iron-trails-outlaw-pursuit.json](./322242-iron-trails-outlaw-pursuit.json) |
 | Iron Verdict | 423378 | [423378-iron-verdict.json](./423378-iron-verdict.json) |
@@ -7307,7 +7303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Town Zombie Paradise | 117478 | [117478-island-town-zombie-paradise.json](./117478-island-town-zombie-paradise.json) |
 | Island Treasure Chase | 369316 | [369316-island-treasure-chase.json](./369316-island-treasure-chase.json) |
 | Island Treasures | 420882 | [420882-island-treasures.json](./420882-island-treasures.json) |
-| Island Tribe | 54117 | [54117-island-tribe.json](./54117-island-tribe.json) |
 | Island Tribe 2 | 54116 | [54116-island-tribe-2.json](./54116-island-tribe-2.json) |
 | Island Tribe 3 | 25001 | [25001-island-tribe-3.json](./25001-island-tribe-3.json) |
 | Island Tribe 4 | 76635 | [76635-island-tribe-4.json](./76635-island-tribe-4.json) |
@@ -7885,7 +7880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Its Simple, Shoot | 115977 | [115977-its-simple-shoot.json](./115977-its-simple-shoot.json) |
 | Its Snowing | 282613 | [282613-its-snowing.json](./282613-its-snowing.json) |
 | Its Time To Meet God | 334131 | [334131-its-time-to-meet-god.json](./334131-its-time-to-meet-god.json) |
-| Its Village | 51502 | [51502-its-village.json](./51502-its-village.json) |
 | Its your last chance in new school | 128855 | [128855-its-your-last-chance-in-new-school.json](./128855-its-your-last-chance-in-new-school.json) |
 | ItsJustAStory | 251745 | [251745-itsjustastory.json](./251745-itsjustastory.json) |
 | Itsu Doko de Online | 220295 | [220295-itsu-doko-de-online.json](./220295-itsu-doko-de-online.json) |
