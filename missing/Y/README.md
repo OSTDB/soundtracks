@@ -1757,7 +1757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youtuber Boys: Love Behind the Camera | 403722 | [403722-youtuber-boys-love-behind-the-camera.json](./403722-youtuber-boys-love-behind-the-camera.json) |
 | Youtuber Girls: Love Behind the Camera | 404266 | [404266-youtuber-girls-love-behind-the-camera.json](./404266-youtuber-girls-love-behind-the-camera.json) |
 | Youtuber Survivors | 244155 | [244155-youtuber-survivors.json](./244155-youtuber-survivors.json) |
-| Youtubers Clicker | 54332 | [54332-youtubers-clicker.json](./54332-youtubers-clicker.json) |
 | Youtubers Life | 19331 | [19331-youtubers-life.json](./19331-youtubers-life.json) |
 | Youtubers Life - Cooking Channel | 89533 | [89533-youtubers-life-cooking-channel.json](./89533-youtubers-life-cooking-channel.json) |
 | Youtubers Life - Music Channel | 87467 | [87467-youtubers-life-music-channel.json](./87467-youtubers-life-music-channel.json) |
