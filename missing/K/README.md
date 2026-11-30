@@ -1287,7 +1287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kartofelka | 80982 | [80982-kartofelka.json](./80982-kartofelka.json) |
 | Kartoffelpüree: Der Gemüse-Shooter | 100078 | [100078-kartoffelpuree-der-gemuse-shooter.json](./100078-kartoffelpuree-der-gemuse-shooter.json) |
 | Kartoffl | 193045 | [193045-kartoffl.json](./193045-kartoffl.json) |
-| Kartong | 38787 | [38787-kartong.json](./38787-kartong.json) |
 | Kartong - Death by Cardboard! | 77571 | [77571-kartong-death-by-cardboard.json](./77571-kartong-death-by-cardboard.json) |
 | Kartoon Crazy Racing | 246602 | [246602-kartoon-crazy-racing.json](./246602-kartoon-crazy-racing.json) |
 | Kartoon Racing: Singleplayer Multiplayer Racing | 213140 | [213140-kartoon-racing-singleplayer-multiplayer-racing.json](./213140-kartoon-racing-singleplayer-multiplayer-racing.json) |
@@ -1392,7 +1391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Katana Rama | 207666 | [207666-katana-rama.json](./207666-katana-rama.json) |
 | Katana Robo: RTA | 278546 | [278546-katana-robo-rta.json](./278546-katana-robo-rta.json) |
 | Katana Soul | 115074 | [115074-katana-soul.json](./115074-katana-soul.json) |
-| Katana X | 41132 | [41132-katana-x.json](./41132-katana-x.json) |
 | Katana Zero DLC | 339625 | [339625-katana-zero-dlc.json](./339625-katana-zero-dlc.json) |
 | Katana Zero: The Dragon Mod | 426043 | [426043-katana-zero-the-dragon-mod.json](./426043-katana-zero-the-dragon-mod.json) |
 | Katana's Path | 289307 | [289307-katanas-path.json](./289307-katanas-path.json) |
@@ -3107,7 +3105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killerball | 84211 | [84211-killerball.json](./84211-killerball.json) |
 | KillerMUD | 112253 | [112253-killermud.json](./112253-killermud.json) |
 | KillerNight | 310289 | [310289-killernight.json](./310289-killernight.json) |
-| Killers and Thieves | 36726 | [36726-killers-and-thieves.json](./36726-killers-and-thieves.json) |
 | Killerwatt | 61520 | [61520-killerwatt.json](./61520-killerwatt.json) |
 | Killest Fights Craw-Mech | 399900 | [399900-killest-fights-craw-mech.json](./399900-killest-fights-craw-mech.json) |
 | Killfest | 232932 | [232932-killfest.json](./232932-killfest.json) |
@@ -3316,7 +3313,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kimono Cats | 249774 | [249774-kimono-cats.json](./249774-kimono-cats.json) |
 | Kimono Girls | 286449 | [286449-kimono-girls.json](./286449-kimono-girls.json) |
 | Kimulator : Fight for your destiny | 32569 | [32569-kimulator-fight-for-your-destiny.json](./32569-kimulator-fight-for-your-destiny.json) |
-| Kimulator 2: Brother of Time | 37435 | [37435-kimulator-2-brother-of-time.json](./37435-kimulator-2-brother-of-time.json) |
 | Kin | 84169 | [84169-kin.json](./84169-kin.json) |
 | Kin | 98306 | [98306-kin.json](./98306-kin.json) |
 | Kin and Conquest | 400228 | [400228-kin-and-conquest.json](./400228-kin-and-conquest.json) |
