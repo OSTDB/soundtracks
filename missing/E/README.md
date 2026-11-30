@@ -5279,7 +5279,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epic Knight | 187661 | [187661-epic-knight.json](./187661-epic-knight.json) |
 | Epic Knight 2 | 253420 | [253420-epic-knight-2.json](./253420-epic-knight-2.json) |
 | Epic Landscapes Jigsaw | 354404 | [354404-epic-landscapes-jigsaw.json](./354404-epic-landscapes-jigsaw.json) |
-| Epic Little War Game | 36715 | [36715-epic-little-war-game.json](./36715-epic-little-war-game.json) |
 | Epic Loon | 55216 | [55216-epic-loon.json](./55216-epic-loon.json) |
 | Epic Loot | 110310 | [110310-epic-loot.json](./110310-epic-loot.json) |
 | Epic Manager - Create Your Own Adventuring Agency | 26553 | [26553-epic-manager-create-your-own-adventuring-agency.json](./26553-epic-manager-create-your-own-adventuring-agency.json) |
@@ -5556,7 +5555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Equites | 40299 | [40299-equites.json](./40299-equites.json) |
 | Equity Game | 424234 | [424234-equity-game.json](./424234-equity-game.json) |
 | Equiverse | 303801 | [303801-equiverse.json](./303801-equiverse.json) |
-| Equivoque | 40705 | [40705-equivoque.json](./40705-equivoque.json) |
 | ER | 69779 | [69779-er.json](./69779-er.json) |
 | ER Pandemic Simulator | 159991 | [159991-er-pandemic-simulator.json](./159991-er-pandemic-simulator.json) |
 | ER-cade | 342930 | [342930-er-cade.json](./342930-er-cade.json) |
@@ -6847,7 +6845,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ESPN's 2-Minute Drill | 69010 | [69010-espns-2-minute-drill.json](./69010-espns-2-minute-drill.json) |
 | ESPNU College Town | 93571 | [93571-espnu-college-town.json](./93571-espnu-college-town.json) |
 | Esport Club Tycoon | 197370 | [197370-esport-club-tycoon.json](./197370-esport-club-tycoon.json) |
-| ESports Club | 39762 | [39762-esports-club.json](./39762-esports-club.json) |
 | Esports Godfather | 159504 | [159504-esports-godfather.json](./159504-esports-godfather.json) |
 | Esports Godfather Origin | 282161 | [282161-esports-godfather-origin.json](./282161-esports-godfather-origin.json) |
 | ESports Hero | 335458 | [335458-esports-hero.json](./335458-esports-hero.json) |
@@ -7211,7 +7208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternity Warriors | 38502 | [38502-eternity-warriors.json](./38502-eternity-warriors.json) |
 | Eternity Warriors 3 | 344807 | [344807-eternity-warriors-3.json](./344807-eternity-warriors-3.json) |
 | ﻿Eternity Warriors 4 | 348747 | [348747-eternity-warriors-4.json](./348747-eternity-warriors-4.json) |
-| Eternity Warriors II | 38501 | [38501-eternity-warriors-ii.json](./38501-eternity-warriors-ii.json) |
 | Eternity: Farfalla the Holy sword | 105812 | [105812-eternity-farfalla-the-holy-sword.json](./105812-eternity-farfalla-the-holy-sword.json) |
 | Eternity's Echo: Patient Zero | 277453 | [277453-eternitys-echo-patient-zero.json](./277453-eternitys-echo-patient-zero.json) |
 | Eternium | 120172 | [120172-eternium.json](./120172-eternium.json) |
@@ -8167,7 +8163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everybody's Stranger | 240641 | [240641-everybodys-stranger.json](./240641-everybodys-stranger.json) |
 | Everyday Baseball VR | 107415 | [107415-everyday-baseball-vr.json](./107415-everyday-baseball-vr.json) |
 | Everyday Devil | 380839 | [380839-everyday-devil.json](./380839-everyday-devil.json) |
-| Everyday Golf VR | 40504 | [40504-everyday-golf-vr.json](./40504-everyday-golf-vr.json) |
 | Everyday Heroines: 3 in 1 | 332012 | [332012-everyday-heroines-3-in-1.json](./332012-everyday-heroines-3-in-1.json) |
 | Everyday House Tamagotchi | 222427 | [222427-everyday-house-tamagotchi.json](./222427-everyday-house-tamagotchi.json) |
 | Everyday Jigsaw | 87088 | [87088-everyday-jigsaw.json](./87088-everyday-jigsaw.json) |
@@ -8479,7 +8474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evochron Legends | 15118 | [15118-evochron-legends.json](./15118-evochron-legends.json) |
 | Evochron Mobile | 188288 | [188288-evochron-mobile.json](./188288-evochron-mobile.json) |
 | Evochron Renegades | 15117 | [15117-evochron-renegades.json](./15117-evochron-renegades.json) |
-| EvoCreo | 38064 | [38064-evocreo.json](./38064-evocreo.json) |
 | Evocreo II | 335808 | [335808-evocreo-ii.json](./335808-evocreo-ii.json) |
 | Evofish | 85652 | [85652-evofish.json](./85652-evofish.json) |
 | EvoGene | 248314 | [248314-evogene.json](./248314-evogene.json) |
@@ -9241,7 +9235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Expense | 220020 | [220020-expense.json](./220020-expense.json) |
 | Experdle: For Word Experts | 232121 | [232121-experdle-for-word-experts.json](./232121-experdle-for-word-experts.json) |
 | Experience | 114836 | [114836-experience.json](./114836-experience.json) |
-| Experience | 36599 | [36599-experience.json](./36599-experience.json) |
 | eXperience 112 | 17873 | [17873-experience-112.json](./17873-experience-112.json) |
 | Experience the Energy: Take the Challenge | 169535 | [169535-experience-the-energy-take-the-challenge.json](./169535-experience-the-energy-take-the-challenge.json) |
 | Experience: Colorblindness | 112363 | [112363-experience-colorblindness.json](./112363-experience-colorblindness.json) |
