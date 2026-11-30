@@ -1004,7 +1004,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Landshay: Event Night | 186348 | [186348-landshay-event-night.json](./186348-landshay-event-night.json) |
 | Landslide | 256756 | [256756-landslide.json](./256756-landslide.json) |
 | Landstalker | 15072 | [15072-landstalker.json](./15072-landstalker.json) |
-| LandTraveller | 39275 | [39275-landtraveller.json](./39275-landtraveller.json) |
 | Landwars | 90175 | [90175-landwars.json](./90175-landwars.json) |
 | Landy Land | 283129 | [283129-landy-land.json](./283129-landy-land.json) |
 | Lane Drifter | 365901 | [365901-lane-drifter.json](./365901-lane-drifter.json) |
@@ -1812,7 +1811,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last State | 384198 | [384198-last-state.json](./384198-last-state.json) |
 | Last Stickman : Battle Royale | 103105 | [103105-last-stickman-battle-royale.json](./103105-last-stickman-battle-royale.json) |
 | Last Stitch Goodnight | 31887 | [31887-last-stitch-goodnight.json](./31887-last-stitch-goodnight.json) |
-| Last Stonelord | 41911 | [41911-last-stonelord.json](./41911-last-stonelord.json) |
 | Last Stop | 125631 | [125631-last-stop.json](./125631-last-stop.json) |
 | Last Stop | 345518 | [345518-last-stop.json](./345518-last-stop.json) |
 | Last Stop Before Earth | 422274 | [422274-last-stop-before-earth.json](./422274-last-stop-before-earth.json) |
@@ -1926,7 +1924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Late for Class | 177287 | [177287-late-for-class.json](./177287-late-for-class.json) |
 | Late For Class: Variety King | 191252 | [191252-late-for-class-variety-king.json](./191252-late-for-class-variety-king.json) |
 | Late for Love | 176517 | [176517-late-for-love.json](./176517-late-for-love.json) |
-| Late For Work | 43064 | [43064-late-for-work.json](./43064-late-for-work.json) |
 | Late gift | 392548 | [392548-late-gift.json](./392548-late-gift.json) |
 | Late Homework | 313188 | [313188-late-homework.json](./313188-late-homework.json) |
 | Late Hours | 383559 | [383559-late-hours.json](./383559-late-hours.json) |
@@ -3286,7 +3283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legendary Heros in the Three Kingdoms | 96941 | [96941-legendary-heros-in-the-three-kingdoms.json](./96941-legendary-heros-in-the-three-kingdoms.json) |
 | Legendary Hoplite | 216738 | [216738-legendary-hoplite.json](./216738-legendary-hoplite.json) |
 | Legendary Hoplite: Arachne’s Trial | 285956 | [285956-legendary-hoplite-arachne-s-trial.json](./285956-legendary-hoplite-arachne-s-trial.json) |
-| Legendary Hunter VR | 38629 | [38629-legendary-hunter-vr.json](./38629-legendary-hunter-vr.json) |
 | Legendary Journeys | 150281 | [150281-legendary-journeys.json](./150281-legendary-journeys.json) |
 | Legendary Knight | 130087 | [130087-legendary-knight.json](./130087-legendary-knight.json) |
 | Legendary Knight | 199786 | [199786-legendary-knight.json](./199786-legendary-knight.json) |
@@ -5051,7 +5047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liberty's Kids | 186062 | [186062-libertys-kids.json](./186062-libertys-kids.json) |
 | Libi | 418998 | [418998-libi.json](./418998-libi.json) |
 | Liblade | 181032 | [181032-liblade.json](./181032-liblade.json) |
-| Libra of the Vampire Princess | 37392 | [37392-libra-of-the-vampire-princess.json](./37392-libra-of-the-vampire-princess.json) |
 | Libra of the Vampire Princess: Lycoris & Aoi in The Promise Plus Iris in Homeworld | 90627 | [90627-libra-of-the-vampire-princess-lycoris-and-aoi-in-the-promise-plus-iris-in-homeworld.json](./90627-libra-of-the-vampire-princess-lycoris-and-aoi-in-the-promise-plus-iris-in-homeworld.json) |
 | Libra: There Are Two | 379272 | [379272-libra-there-are-two.json](./379272-libra-there-are-two.json) |
 | Librarian | 172292 | [172292-librarian.json](./172292-librarian.json) |
@@ -6550,7 +6545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lionel the Dragon | 197079 | [197079-lionel-the-dragon.json](./197079-lionel-the-dragon.json) |
 | Lionel Trains Presents: Trans-Con! | 348978 | [348978-lionel-trains-presents-trans-con.json](./348978-lionel-trains-presents-trans-con.json) |
 | Lionel Trains: On Track | 10738 | [10738-lionel-trains-on-track.json](./10738-lionel-trains-on-track.json) |
-| Lionessy Story | 39778 | [39778-lionessy-story.json](./39778-lionessy-story.json) |
 | Lionfish Reef Patrol | 156759 | [156759-lionfish-reef-patrol.json](./156759-lionfish-reef-patrol.json) |
 | Liong: the Dragon Dance | 144210 | [144210-liong-the-dragon-dance.json](./144210-liong-the-dragon-dance.json) |
 | Liong: the Lost Amulets | 144209 | [144209-liong-the-lost-amulets.json](./144209-liong-the-lost-amulets.json) |
@@ -8327,7 +8321,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lone Lines: RPG | 422397 | [422397-lone-lines-rpg.json](./422397-lone-lines-rpg.json) |
 | Lone McLonegan : A Western Adventure | 153926 | [153926-lone-mclonegan-a-western-adventure.json](./153926-lone-mclonegan-a-western-adventure.json) |
 | Lone Pine | 373641 | [373641-lone-pine.json](./373641-lone-pine.json) |
-| Lone Pirate VR | 38794 | [38794-lone-pirate-vr.json](./38794-lone-pirate-vr.json) |
 | Lone Planet | 196956 | [196956-lone-planet.json](./196956-lone-planet.json) |
 | Lone Ruin | 204013 | [204013-lone-ruin.json](./204013-lone-ruin.json) |
 | Lone Samurai. | 100666 | [100666-lone-samurai.json](./100666-lone-samurai.json) |
@@ -8531,7 +8524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Longshot Universe | 28259 | [28259-longshot-universe.json](./28259-longshot-universe.json) |
 | LongStory | 74495 | [74495-longstory.json](./74495-longstory.json) |
 | LongStory 2 | 253480 | [253480-longstory-2.json](./253480-longstory-2.json) |
-| Longsword Tabletop Tactics | 41045 | [41045-longsword-tabletop-tactics.json](./41045-longsword-tabletop-tactics.json) |
 | Longtail!! | 351080 | [351080-longtail.json](./351080-longtail.json) |
 | Longvinter | 152626 | [152626-longvinter.json](./152626-longvinter.json) |
 | Lóngzhōng Cè | 118494 | [118494-longzhong-ce.json](./118494-longzhong-ce.json) |
@@ -11751,7 +11743,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luvu: Your Desktop Pet | 422210 | [422210-luvu-your-desktop-pet.json](./422210-luvu-your-desktop-pet.json) |
 | Lux | 329071 | [329071-lux.json](./329071-lux.json) |
 | Lux | 72442 | [72442-lux.json](./72442-lux.json) |
-| Lux Alliance | 37003 | [37003-lux-alliance.json](./37003-lux-alliance.json) |
 | Lux Delux | 35965 | [35965-lux-delux.json](./35965-lux-delux.json) |
 | Lux Delux: American History Lux | 163034 | [163034-lux-delux-american-history-lux.json](./163034-lux-delux-american-history-lux.json) |
 | Lux Delux: Ancient Empires Lux | 163035 | [163035-lux-delux-ancient-empires-lux.json](./163035-lux-delux-ancient-empires-lux.json) |
