@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-30T03:46:00.754Z",
-  "total_soundtracks": 3983,
+  "generated_at": "2026-11-30T05:35:57.007Z",
+  "total_soundtracks": 3984,
   "games": [
     {
       "igdb_id": 292844,
@@ -37447,6 +37447,20 @@
         {
           "album_name": "Silicon Zeroes (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/26pLVcEFtX1ol4pPmvnvdi",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 47164,
+      "game_name": "Silver Grapple",
+      "game_url": "https://ostdb.net/games/silver-grapple",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27324486af6fbac21bbb2e712f7",
+      "albums": [
+        {
+          "album_name": "Silver Grapple (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1mDpuCjePq8XSd21PQ9i3h",
           "apple_music_url": "",
           "album_link_url": ""
         }
