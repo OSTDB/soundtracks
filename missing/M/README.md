@@ -2912,7 +2912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Make A Scene: Safari | 99897 | [99897-make-a-scene-safari.json](./99897-make-a-scene-safari.json) |
 | Make a Scene: Transport | 103120 | [103120-make-a-scene-transport.json](./103120-make-a-scene-transport.json) |
 | Make a Scene: Under the Sea | 101073 | [101073-make-a-scene-under-the-sea.json](./101073-make-a-scene-under-the-sea.json) |
-| Make America Great Again | 36447 | [36447-make-america-great-again.json](./36447-make-america-great-again.json) |
 | Make America Great Again: The Trump Presidency | 31663 | [31663-make-america-great-again-the-trump-presidency.json](./31663-make-america-great-again-the-trump-presidency.json) |
 | Make Border Great Again! | 74345 | [74345-make-border-great-again.json](./74345-make-border-great-again.json) |
 | Make Butter Together! | 120013 | [120013-make-butter-together.json](./120013-make-butter-together.json) |
@@ -7698,7 +7697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mech Knight Chronicles | 63570 | [63570-mech-knight-chronicles.json](./63570-mech-knight-chronicles.json) |
 | Mech League Hunting | 87952 | [87952-mech-league-hunting.json](./87952-mech-league-hunting.json) |
 | Mech Log Zero | 356338 | [356338-mech-log-zero.json](./356338-mech-log-zero.json) |
-| Mech Marines: Steel March | 36112 | [36112-mech-marines-steel-march.json](./36112-mech-marines-steel-march.json) |
 | Mech Mastery | 246805 | [246805-mech-mastery.json](./246805-mech-mastery.json) |
 | Mech Mechanic Simulator | 116068 | [116068-mech-mechanic-simulator.json](./116068-mech-mechanic-simulator.json) |
 | Mech Merc Company | 121498 | [121498-mech-merc-company.json](./121498-mech-merc-company.json) |
@@ -9868,7 +9866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Melioristic Egalitarian Artist 1: Help! All of Art Is Trapped Until It Can Be Properly Defined! | 428961 | [428961-melioristic-egalitarian-artist-1-help-all-of-art-is-trapped-until-it-can-be-properly-defined.json](./428961-melioristic-egalitarian-artist-1-help-all-of-art-is-trapped-until-it-can-be-properly-defined.json) |
 | Melissa | 225798 | [225798-melissa.json](./225798-melissa.json) |
 | Melissa K. and the Heart of Gold | 58148 | [58148-melissa-k-and-the-heart-of-gold.json](./58148-melissa-k-and-the-heart-of-gold.json) |
-| Melissa K. and the Heart of Gold: Collector's Edition | 36235 | [36235-melissa-k-and-the-heart-of-gold-collectors-edition.json](./36235-melissa-k-and-the-heart-of-gold-collectors-edition.json) |
 | Melkhior's Mansion | 183289 | [183289-melkhiors-mansion.json](./183289-melkhiors-mansion.json) |
 | Melkhior's Tower | 413811 | [413811-melkhiors-tower.json](./413811-melkhiors-tower.json) |
 | Melkis: Spend With You the Sweet Days Like Fairy Tales | 222241 | [222241-melkis-spend-with-you-the-sweet-days-like-fairy-tales.json](./222241-melkis-spend-with-you-the-sweet-days-like-fairy-tales.json) |
@@ -15160,7 +15157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mining Copper | 224545 | [224545-mining-copper.json](./224545-mining-copper.json) |
 | Mining Factory | 226197 | [226197-mining-factory.json](./226197-mining-factory.json) |
 | Mining Heroes: Puzzle RPG | 358026 | [358026-mining-heroes-puzzle-rpg.json](./358026-mining-heroes-puzzle-rpg.json) |
-| Mining Industry | 36239 | [36239-mining-industry.json](./36239-mining-industry.json) |
 | Mining Mechs | 266440 | [266440-mining-mechs.json](./266440-mining-mechs.json) |
 | Mining Mechs + Magnetic Mystery Bundle | 309059 | [309059-mining-mechs-magnetic-mystery-bundle.json](./309059-mining-mechs-magnetic-mystery-bundle.json) |
 | Mining Mechs: Camel Chaos | 340578 | [340578-mining-mechs-camel-chaos.json](./340578-mining-mechs-camel-chaos.json) |
@@ -15617,7 +15613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mirror Mirror | 340938 | [340938-mirror-mirror.json](./340938-mirror-mirror.json) |
 | Mirror Movement | 156825 | [156825-mirror-movement.json](./156825-mirror-movement.json) |
 | Mirror Museum | 348003 | [348003-mirror-museum.json](./348003-mirror-museum.json) |
-| Mirror Mysteries 2: Forgotten Kingdoms | 36333 | [36333-mirror-mysteries-2-forgotten-kingdoms.json](./36333-mirror-mysteries-2-forgotten-kingdoms.json) |
 | Mirror of Heaven | 380979 | [380979-mirror-of-heaven.json](./380979-mirror-of-heaven.json) |
 | Mirror of Immortality | 187421 | [187421-mirror-of-immortality.json](./187421-mirror-of-immortality.json) |
 | Mirror of the Phantom Maiden | 363087 | [363087-mirror-of-the-phantom-maiden.json](./363087-mirror-of-the-phantom-maiden.json) |
@@ -20210,7 +20205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morvyn Gutter | 341338 | [341338-morvyn-gutter.json](./341338-morvyn-gutter.json) |
 | Morwen Estate | 342068 | [342068-morwen-estate.json](./342068-morwen-estate.json) |
 | Mos Speedrun | 92279 | [92279-mos-speedrun.json](./92279-mos-speedrun.json) |
-| Mos Speedrun 2 | 36158 | [36158-mos-speedrun-2.json](./36158-mos-speedrun-2.json) |
 | Mosa Lina | 258680 | [258680-mosa-lina.json](./258680-mosa-lina.json) |
 | Mosa Lina: Second Layer | 345745 | [345745-mosa-lina-second-layer.json](./345745-mosa-lina-second-layer.json) |
 | Mosaic | 196367 | [196367-mosaic.json](./196367-mosaic.json) |
@@ -20531,7 +20525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moto Racer 4: Rider Pack - Space Dasher | 261010 | [261010-moto-racer-4-rider-pack-space-dasher.json](./261010-moto-racer-4-rider-pack-space-dasher.json) |
 | Moto Racer 4: Rider Pack - The Truth | 261009 | [261009-moto-racer-4-rider-pack-the-truth.json](./261009-moto-racer-4-rider-pack-the-truth.json) |
 | Moto Racer Advance | 6515 | [6515-moto-racer-advance.json](./6515-moto-racer-advance.json) |
-| Moto Racer Collection | 36248 | [36248-moto-racer-collection.json](./36248-moto-racer-collection.json) |
 | Moto Racer Highway Traffic | 396132 | [396132-moto-racer-highway-traffic.json](./396132-moto-racer-highway-traffic.json) |
 | Moto Racer Simulator GT Games | 256759 | [256759-moto-racer-simulator-gt-games.json](./256759-moto-racer-simulator-gt-games.json) |
 | Moto Racer World Tour | 10562 | [10562-moto-racer-world-tour.json](./10562-moto-racer-world-tour.json) |
@@ -20654,7 +20647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MotoGP 13: MotoGP Champions | 168355 | [168355-motogp-13-motogp-champions.json](./168355-motogp-13-motogp-champions.json) |
 | MotoGP 13:Red Bull Rookies Cup | 168356 | [168356-motogp-13-red-bull-rookies-cup.json](./168356-motogp-13-red-bull-rookies-cup.json) |
 | MotoGP 14 | 7451 | [7451-motogp-14.json](./7451-motogp-14.json) |
-| MotoGP 14 Compact | 36238 | [36238-motogp-14-compact.json](./36238-motogp-14-compact.json) |
 | MotoGP 14: Donington Park British Grand Prix DLC | 168358 | [168358-motogp-14-donington-park-british-grand-prix-dlc.json](./168358-motogp-14-donington-park-british-grand-prix-dlc.json) |
 | MotoGP 14: Moto2 and Moto3 | 238653 | [238653-motogp-14-moto2-and-moto3.json](./238653-motogp-14-moto2-and-moto3.json) |
 | MotoGP 14: Red Bull Rookies Cup DLC | 168357 | [168357-motogp-14-red-bull-rookies-cup-dlc.json](./168357-motogp-14-red-bull-rookies-cup-dlc.json) |
@@ -21135,7 +21127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Movie Maven: A Tycoon Game | 127524 | [127524-movie-maven-a-tycoon-game.json](./127524-movie-maven-a-tycoon-game.json) |
 | Movie Night | 310560 | [310560-movie-night.json](./310560-movie-night.json) |
 | Movie Quest | 206339 | [206339-movie-quest.json](./206339-movie-quest.json) |
-| Movie Studio Boss: The Sequel | 36185 | [36185-movie-studio-boss-the-sequel.json](./36185-movie-studio-boss-the-sequel.json) |
 | Movie Studio Tycoon | 59794 | [59794-movie-studio-tycoon.json](./59794-movie-studio-tycoon.json) |
 | Movie studios party | 215284 | [215284-movie-studios-party.json](./215284-movie-studios-party.json) |
 | Movie Theater Simulator | 377798 | [377798-movie-theater-simulator.json](./377798-movie-theater-simulator.json) |
@@ -22263,7 +22254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mungyodance 2 | 251286 | [251286-mungyodance-2.json](./251286-mungyodance-2.json) |
 | Mungyodance 3: The Third Rave | 251287 | [251287-mungyodance-3-the-third-rave.json](./251287-mungyodance-3-the-third-rave.json) |
 | Mungyodance Final | 251288 | [251288-mungyodance-final.json](./251288-mungyodance-final.json) |
-| Munich Bus Simulator | 36440 | [36440-munich-bus-simulator.json](./36440-munich-bus-simulator.json) |
 | Munin | 17123 | [17123-munin.json](./17123-munin.json) |
 | Munkiki's Castles | 111740 | [111740-munkikis-castles.json](./111740-munkikis-castles.json) |
 | Munlay Online | 271682 | [271682-munlay-online.json](./271682-munlay-online.json) |
@@ -23192,7 +23182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MXGP 26: The Official Game - Scrubdesignz Liveries | 424471 | [424471-mxgp-26-the-official-game-scrubdesignz-liveries.json](./424471-mxgp-26-the-official-game-scrubdesignz-liveries.json) |
 | MXGP Motocross Rush | 251736 | [251736-mxgp-motocross-rush.json](./251736-mxgp-motocross-rush.json) |
 | MXGP: The Official Motocross Videogame | 7692 | [7692-mxgp-the-official-motocross-videogame.json](./7692-mxgp-the-official-motocross-videogame.json) |
-| MXGP: The Official Motocross Videogame Compact | 36113 | [36113-mxgp-the-official-motocross-videogame-compact.json](./36113-mxgp-the-official-motocross-videogame-compact.json) |
 | MXGP2: The Official Motocross Videogame | 20391 | [20391-mxgp2-the-official-motocross-videogame.json](./20391-mxgp2-the-official-motocross-videogame.json) |
 | MXGP2: The Official Motocross Videogame - Day One Edition | 89839 | [89839-mxgp2-the-official-motocross-videogame-day-one-edition.json](./89839-mxgp2-the-official-motocross-videogame-day-one-edition.json) |
 | MXGP3: The Official Motocross Videogame - Additional Tracks | 166429 | [166429-mxgp3-the-official-motocross-videogame-additional-tracks.json](./166429-mxgp3-the-official-motocross-videogame-additional-tracks.json) |
@@ -25688,7 +25677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mythos: Book One | 344543 | [344543-mythos-book-one.json](./344543-mythos-book-one.json) |
 | Mythos: Slavic Builder | 150784 | [150784-mythos-slavic-builder.json](./150784-mythos-slavic-builder.json) |
 | Mythos: Sudoku | 190761 | [190761-mythos-sudoku.json](./190761-mythos-sudoku.json) |
-| Mythos: The Beginning | 36206 | [36206-mythos-the-beginning.json](./36206-mythos-the-beginning.json) |
 | Mythrealm | 159514 | [159514-mythrealm.json](./159514-mythrealm.json) |
 | Mythrel | 232736 | [232736-mythrel.json](./232736-mythrel.json) |
 | Mythrera | 238676 | [238676-mythrera.json](./238676-mythrera.json) |
