@@ -375,7 +375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fabulous Samurai Star | 256325 | [256325-fabulous-samurai-star.json](./256325-fabulous-samurai-star.json) |
 | Fabulous Shop | 246550 | [246550-fabulous-shop.json](./246550-fabulous-shop.json) |
 | Fabulous: Angela's Fashion Fever | 31039 | [31039-fabulous-angelas-fashion-fever.json](./31039-fabulous-angelas-fashion-fever.json) |
-| Fabulous: Angela's High School Reunion | 38039 | [38039-fabulous-angelas-high-school-reunion.json](./38039-fabulous-angelas-high-school-reunion.json) |
 | Fabulous: Angela's True Colors | 113769 | [113769-fabulous-angelas-true-colors.json](./113769-fabulous-angelas-true-colors.json) |
 | Faby Bird : The Flappy Adventure | 86991 | [86991-faby-bird-the-flappy-adventure.json](./86991-faby-bird-the-flappy-adventure.json) |
 | Facada | 395036 | [395036-facada.json](./395036-facada.json) |
@@ -3096,7 +3095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farming Simulator 17: Platinum Expansion | 24785 | [24785-farming-simulator-17-platinum-expansion.json](./24785-farming-simulator-17-platinum-expansion.json) |
 | Farming Simulator 17: Premium Digital Edition | 164622 | [164622-farming-simulator-17-premium-digital-edition.json](./164622-farming-simulator-17-premium-digital-edition.json) |
 | Farming Simulator 17: Ropa Pack | 90136 | [90136-farming-simulator-17-ropa-pack.json](./90136-farming-simulator-17-ropa-pack.json) |
-| Farming Simulator 18 | 41027 | [41027-farming-simulator-18.json](./41027-farming-simulator-18.json) |
 | Farming Simulator 19 | 87210 | [87210-farming-simulator-19.json](./87210-farming-simulator-19.json) |
 | Farming Simulator 19: Alpine Farming | 142604 | [142604-farming-simulator-19-alpine-farming.json](./142604-farming-simulator-19-alpine-farming.json) |
 | Farming Simulator 19: Alpine Farming Expansion | 166102 | [166102-farming-simulator-19-alpine-farming-expansion.json](./166102-farming-simulator-19-alpine-farming-expansion.json) |
@@ -4899,7 +4897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fidget | 412506 | [412506-fidget.json](./412506-fidget.json) |
 | Fidget Pong | 69371 | [69371-fidget-pong.json](./69371-fidget-pong.json) |
 | Fidget Spinner | 100888 | [100888-fidget-spinner.json](./100888-fidget-spinner.json) |
-| Fidget Spinner | 41921 | [41921-fidget-spinner.json](./41921-fidget-spinner.json) |
 | Fidget Spinner - Extra Speed | 102606 | [102606-fidget-spinner-extra-speed.json](./102606-fidget-spinner-extra-speed.json) |
 | Fidget Spinner RPG | 199784 | [199784-fidget-spinner-rpg.json](./199784-fidget-spinner-rpg.json) |
 | Fidget Spinner Simulator 2018 | 98741 | [98741-fidget-spinner-simulator-2018.json](./98741-fidget-spinner-simulator-2018.json) |
@@ -9134,7 +9131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flight to Eternity | 28969 | [28969-flight-to-eternity.json](./28969-flight-to-eternity.json) |
 | Flight Unlimited | 3352 | [3352-flight-unlimited.json](./3352-flight-unlimited.json) |
 | Flight Unlimited 2K16 | 77440 | [77440-flight-unlimited-2k16.json](./77440-flight-unlimited-2k16.json) |
-| Flight Unlimited 2K18 | 43104 | [43104-flight-unlimited-2k18.json](./43104-flight-unlimited-2k18.json) |
 | Flight Unlimited Helicopter | 174488 | [174488-flight-unlimited-helicopter.json](./174488-flight-unlimited-helicopter.json) |
 | Flight Unlimited II | 714 | [714-flight-unlimited-ii.json](./714-flight-unlimited-ii.json) |
 | Flight Unlimited III | 715 | [715-flight-unlimited-iii.json](./715-flight-unlimited-iii.json) |
