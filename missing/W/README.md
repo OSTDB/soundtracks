@@ -223,6 +223,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waifu Fight: Dango Style | 90777 | [90777-waifu-fight-dango-style.json](./90777-waifu-fight-dango-style.json) |
 | Waifu Fighter: Family Friendly | 236311 | [236311-waifu-fighter-family-friendly.json](./236311-waifu-fighter-family-friendly.json) |
 | Waifu Force | 264527 | [264527-waifu-force.json](./264527-waifu-force.json) |
+| Waifu Gamers | 431522 | [431522-waifu-gamers.json](./431522-waifu-gamers.json) |
 | Waifu Hell | 277553 | [277553-waifu-hell.json](./277553-waifu-hell.json) |
 | Waifu Hunter - Secret of Pirates | 112806 | [112806-waifu-hunter-secret-of-pirates.json](./112806-waifu-hunter-secret-of-pirates.json) |
 | Waifu Hunter: Episode 1 - The Runaway Samurai | 110541 | [110541-waifu-hunter-episode-1-the-runaway-samurai.json](./110541-waifu-hunter-episode-1-the-runaway-samurai.json) |
@@ -3520,7 +3521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weaver's Oath | 420111 | [420111-weavers-oath.json](./420111-weavers-oath.json) |
 | Weavers of Life | 420108 | [420108-weavers-of-life.json](./420108-weavers-of-life.json) |
 | Weaverse | 107678 | [107678-weaverse.json](./107678-weaverse.json) |
-| Weaves of Fate | 53306 | [53306-weaves-of-fate.json](./53306-weaves-of-fate.json) |
 | Weaving | 118601 | [118601-weaving.json](./118601-weaving.json) |
 | Weaving Tides | 118076 | [118076-weaving-tides.json](./118076-weaving-tides.json) |
 | Web City 1 | 82834 | [82834-web-city-1.json](./82834-web-city-1.json) |
@@ -3732,7 +3732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weird Park Trilogy | 35197 | [35197-weird-park-trilogy.json](./35197-weird-park-trilogy.json) |
 | Weird Park: Broken Tune | 53130 | [53130-weird-park-broken-tune.json](./53130-weird-park-broken-tune.json) |
 | Weird Park: Broken Tune - Collector's Edition | 53129 | [53129-weird-park-broken-tune-collectors-edition.json](./53129-weird-park-broken-tune-collectors-edition.json) |
-| Weird Park: Scary Tales | 53128 | [53128-weird-park-scary-tales.json](./53128-weird-park-scary-tales.json) |
 | Weird Park: The Final Show | 53127 | [53127-weird-park-the-final-show.json](./53127-weird-park-the-final-show.json) |
 | Weird Pizza Dreams | 323344 | [323344-weird-pizza-dreams.json](./323344-weird-pizza-dreams.json) |
 | Weird Rituals in the Ancient Temples | 98403 | [98403-weird-rituals-in-the-ancient-temples.json](./98403-weird-rituals-in-the-ancient-temples.json) |
@@ -7005,7 +7004,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winter Challenge 2008 | 53123 | [53123-winter-challenge-2008.json](./53123-winter-challenge-2008.json) |
 | Winter Challenge: World Class Competition | 70724 | [70724-winter-challenge-world-class-competition.json](./70724-winter-challenge-world-class-competition.json) |
 | Winter Clothing | 333968 | [333968-winter-clothing.json](./333968-winter-clothing.json) |
-| Winter Cold | 52297 | [52297-winter-cold.json](./52297-winter-cold.json) |
 | Winter Cometh | 122400 | [122400-winter-cometh.json](./122400-winter-cometh.json) |
 | Winter Dream | 179264 | [179264-winter-dream.json](./179264-winter-dream.json) |
 | Winter Ember | 124002 | [124002-winter-ember.json](./124002-winter-ember.json) |
@@ -9138,7 +9136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WordWarrior | 243168 | [243168-wordwarrior.json](./243168-wordwarrior.json) |
 | WordWhile | 101413 | [101413-wordwhile.json](./101413-wordwhile.json) |
 | WordWhizzle Pop | 100692 | [100692-wordwhizzle-pop.json](./100692-wordwhizzle-pop.json) |
-| WordWhizzle Search | 52881 | [52881-wordwhizzle-search.json](./52881-wordwhizzle-search.json) |
 | Wordy Online | 391016 | [391016-wordy-online.json](./391016-wordy-online.json) |
 | Wordy Weapon | 381666 | [381666-wordy-weapon.json](./381666-wordy-weapon.json) |
 | WordyBuilder | 245972 | [245972-wordybuilder.json](./245972-wordybuilder.json) |
@@ -9234,7 +9231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Beauties | 84357 | [84357-world-beauties.json](./84357-world-beauties.json) |
 | World Billiards Tournament: Break Nine | 61750 | [61750-world-billiards-tournament-break-nine.json](./61750-world-billiards-tournament-break-nine.json) |
 | World Boss | 189872 | [189872-world-boss.json](./189872-world-boss.json) |
-| World Bowling | 49005 | [49005-world-bowling.json](./49005-world-bowling.json) |
 | World Boxing | 48599 | [48599-world-boxing.json](./48599-world-boxing.json) |
 | World Boxing Challenge | 237372 | [237372-world-boxing-challenge.json](./237372-world-boxing-challenge.json) |
 | World Boxing Manager | 30292 | [30292-world-boxing-manager.json](./30292-world-boxing-manager.json) |
