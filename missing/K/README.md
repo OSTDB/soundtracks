@@ -4503,6 +4503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kirilma: Helix Horizon | 406847 | [406847-kirilma-helix-horizon.json](./406847-kirilma-helix-horizon.json) |
 | Kirin Come | 238704 | [238704-kirin-come.json](./238704-kirin-come.json) |
 | Kirin no Kuni | 317157 | [317157-kirin-no-kuni.json](./317157-kirin-no-kuni.json) |
+| Kiripop | 431978 | [431978-kiripop.json](./431978-kiripop.json) |
 | Kirisame Escape | 377363 | [377363-kirisame-escape.json](./377363-kirisame-escape.json) |
 | Kiritan Island Okawari! | 204731 | [204731-kiritan-island-okawari.json](./204731-kiritan-island-okawari.json) |
 | Kiritan Thruster | 351761 | [351761-kiritan-thruster.json](./351761-kiritan-thruster.json) |
@@ -6116,6 +6117,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kong II | 228273 | [228273-kong-ii.json](./228273-kong-ii.json) |
 | Kong Strikes Back! | 77453 | [77453-kong-strikes-back.json](./77453-kong-strikes-back.json) |
 | Kong Studios | 368009 | [368009-kong-studios.json](./368009-kong-studios.json) |
+| Kōng Zhī Gē: Měi Dāng Cízhēn Zàicì Zhèndòng, Wǒ Biàn Zài Cǐ Děngdài | 432043 | [432043-kong-zhi-ge-mei-dang-cizhen-zaici-zhendong-wo-bian-zai-ci-dengdai.json](./432043-kong-zhi-ge-mei-dang-cizhen-zaici-zhendong-wo-bian-zai-ci-dengdai.json) |
 | Kong: King of Atlantis | 49334 | [49334-kong-king-of-atlantis.json](./49334-kong-king-of-atlantis.json) |
 | Kong: Survivor Instinct | 314136 | [314136-kong-survivor-instinct.json](./314136-kong-survivor-instinct.json) |
 | Kong: Survivor Instinct - Titans Edition | 393449 | [393449-kong-survivor-instinct-titans-edition.json](./393449-kong-survivor-instinct-titans-edition.json) |
