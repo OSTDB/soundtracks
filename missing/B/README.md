@@ -14547,6 +14547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bomberman | 287647 | [287647-bomberman.json](./287647-bomberman.json) |
 | Bomberman | 3445 | [3445-bomberman.json](./3445-bomberman.json) |
 | Bomberman | 3446 | [3446-bomberman.json](./3446-bomberman.json) |
+| Bomberman | 432038 | [432038-bomberman.json](./432038-bomberman.json) |
 | BomberMan | 379264 | [379264-bomberman.json](./379264-bomberman.json) |
 | Bomberman '08 | 198191 | [198191-bomberman-08.json](./198191-bomberman-08.json) |
 | Bomberman '93 | 42097 | [42097-bomberman-93.json](./42097-bomberman-93.json) |
@@ -15391,6 +15392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Border of her Heart 2 | 156669 | [156669-border-of-her-heart-2.json](./156669-border-of-her-heart-2.json) |
 | Border of Insanity | 110152 | [110152-border-of-insanity.json](./110152-border-of-insanity.json) |
 | Border of Insanity Origins | 128206 | [128206-border-of-insanity-origins.json](./128206-border-of-insanity-origins.json) |
+| Border of Rain | 431998 | [431998-border-of-rain.json](./431998-border-of-rain.json) |
 | Border Officer | 117132 | [117132-border-officer.json](./117132-border-officer.json) |
 | Border Patrol | 316523 | [316523-border-patrol.json](./316523-border-patrol.json) |
 | Border Patrol Officer: Control Duty Simulator | 317567 | [317567-border-patrol-officer-control-duty-simulator.json](./317567-border-patrol-officer-control-duty-simulator.json) |
