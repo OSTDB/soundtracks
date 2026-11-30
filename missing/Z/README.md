@@ -251,7 +251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaetherfall | 375223 | [375223-zaetherfall.json](./375223-zaetherfall.json) |
 | Zafe's Adventures | 316423 | [316423-zafes-adventures.json](./316423-zafes-adventures.json) |
 | Zafehouse | 125022 | [125022-zafehouse.json](./125022-zafehouse.json) |
-| Zafehouse Diaries 2 | 37414 | [37414-zafehouse-diaries-2.json](./37414-zafehouse-diaries-2.json) |
 | Zafehouse: Diaries | 16649 | [16649-zafehouse-diaries.json](./16649-zafehouse-diaries.json) |
 | Zag | 301967 | [301967-zag.json](./301967-zag.json) |
 | Zaga | 80773 | [80773-zaga.json](./80773-zaga.json) |
@@ -854,7 +853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zen Twins | 102629 | [102629-zen-twins.json](./102629-zen-twins.json) |
 | Zen Universe | 133094 | [133094-zen-universe.json](./133094-zen-universe.json) |
 | Zen Vs Gravity | 110893 | [110893-zen-vs-gravity.json](./110893-zen-vs-gravity.json) |
-| Zen vs Zombie | 38753 | [38753-zen-vs-zombie.json](./38753-zen-vs-zombie.json) |
 | Zen Wars | 200187 | [200187-zen-wars.json](./200187-zen-wars.json) |
 | Zen Wash | 381713 | [381713-zen-wash.json](./381713-zen-wash.json) |
 | Zen with a Pen | 260252 | [260252-zen-with-a-pen.json](./260252-zen-with-a-pen.json) |
@@ -2133,7 +2131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Redbox | 112187 | [112187-zombie-redbox.json](./112187-zombie-redbox.json) |
 | Zombie Restaurant | 318092 | [318092-zombie-restaurant.json](./318092-zombie-restaurant.json) |
 | Zombie Retro Simulation | 177273 | [177273-zombie-retro-simulation.json](./177273-zombie-retro-simulation.json) |
-| Zombie Riot | 36711 | [36711-zombie-riot.json](./36711-zombie-riot.json) |
 | Zombie Road Rage | 326535 | [326535-zombie-road-rage.json](./326535-zombie-road-rage.json) |
 | Zombie Road Rider | 126590 | [126590-zombie-road-rider.json](./126590-zombie-road-rider.json) |
 | Zombie Road Trip | 232609 | [232609-zombie-road-trip.json](./232609-zombie-road-trip.json) |
@@ -2704,7 +2701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoocube | 2627 | [2627-zoocube.json](./2627-zoocube.json) |
 | Zoogarnian | 215661 | [215661-zoogarnian.json](./215661-zoogarnian.json) |
 | ZooHop | 247997 | [247997-zoohop.json](./247997-zoohop.json) |
-| Zooicide | 43124 | [43124-zooicide.json](./43124-zooicide.json) |
 | Zooika | 315383 | [315383-zooika.json](./315383-zooika.json) |
 | Zooistry | 68182 | [68182-zooistry.json](./68182-zooistry.json) |
 | Zook Hero 2 | 311018 | [311018-zook-hero-2.json](./311018-zook-hero-2.json) |
