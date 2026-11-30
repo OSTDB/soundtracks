@@ -15550,7 +15550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Concerto on White: Cajon Story - Touhou Project Music Pack | 388970 | [388970-concerto-on-white-cajon-story-touhou-project-music-pack.json](./388970-concerto-on-white-cajon-story-touhou-project-music-pack.json) |
 | Conchiglia | 357206 | [357206-conchiglia.json](./357206-conchiglia.json) |
 | Concierge | 359888 | [359888-concierge.json](./359888-concierge.json) |
-| Conclave | 36120 | [36120-conclave.json](./36120-conclave.json) |
 | Conclave | 80371 | [80371-conclave.json](./80371-conclave.json) |
 | Conclave: Dissension | 244086 | [244086-conclave-dissension.json](./244086-conclave-dissension.json) |
 | Concluse | 95239 | [95239-concluse.json](./95239-concluse.json) |
