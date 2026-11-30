@@ -2255,7 +2255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Captain Toad Treasure Tracker for SNES II | 162624 | [162624-captain-toad-treasure-tracker-for-snes-ii.json](./162624-captain-toad-treasure-tracker-for-snes-ii.json) |
 | Captain Toad: Prism Star Quest | 358338 | [358338-captain-toad-prism-star-quest.json](./358338-captain-toad-prism-star-quest.json) |
 | Captain Toad: Treasure Tracker | 7337 | [7337-captain-toad-treasure-tracker.json](./7337-captain-toad-treasure-tracker.json) |
-| Captain Toad: Treasure Tracker - Special Edition | 51139 | [51139-captain-toad-treasure-tracker-special-edition.json](./51139-captain-toad-treasure-tracker-special-edition.json) |
 | Captain Toad: Treasure Tracker - Special Episode | 132225 | [132225-captain-toad-treasure-tracker-special-episode.json](./132225-captain-toad-treasure-tracker-special-episode.json) |
 | Captain Toad: Treasure Tracker + Special Episode | 136381 | [136381-captain-toad-treasure-tracker-special-episode.json](./136381-captain-toad-treasure-tracker-special-episode.json) |
 | Captain Toad's Dungeon Dash! | 231662 | [231662-captain-toads-dungeon-dash.json](./231662-captain-toads-dungeon-dash.json) |
@@ -8227,7 +8226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chick Boy Adventures | 190149 | [190149-chick-boy-adventures.json](./190149-chick-boy-adventures.json) |
 | Chick Chaser | 70507 | [70507-chick-chaser.json](./70507-chick-chaser.json) |
 | Chick Chick Boom | 231528 | [231528-chick-chick-boom.json](./231528-chick-chick-boom.json) |
-| Chick Chick Boom | 51125 | [51125-chick-chick-boom.json](./51125-chick-chick-boom.json) |
 | Chick City Construction | 174872 | [174872-chick-city-construction.json](./174872-chick-city-construction.json) |
 | Chick Clicker | 344995 | [344995-chick-clicker.json](./344995-chick-clicker.json) |
 | Chick Defender | 343057 | [343057-chick-defender.json](./343057-chick-defender.json) |
@@ -10448,7 +10446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circuit City | 188676 | [188676-circuit-city.json](./188676-circuit-city.json) |
 | Circuit Defender | 211197 | [211197-circuit-defender.json](./211197-circuit-defender.json) |
 | Circuit Defender | 380074 | [380074-circuit-defender.json](./380074-circuit-defender.json) |
-| Circuit Dude | 51789 | [51789-circuit-dude.json](./51789-circuit-dude.json) |
 | Circuit Flow | 413943 | [413943-circuit-flow.json](./413943-circuit-flow.json) |
 | Circuit Keep | 407686 | [407686-circuit-keep.json](./407686-circuit-keep.json) |
 | Circuit Maze | 333494 | [333494-circuit-maze.json](./333494-circuit-maze.json) |
@@ -12025,7 +12022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clickpocalypse | 298531 | [298531-clickpocalypse.json](./298531-clickpocalypse.json) |
 | Clickpocalypse II | 247311 | [247311-clickpocalypse-ii.json](./247311-clickpocalypse-ii.json) |
 | Clickr | 10095 | [10095-clickr.json](./10095-clickr.json) |
-| ClickRaid | 50512 | [50512-clickraid.json](./50512-clickraid.json) |
 | Clicks Of Courage | 249717 | [249717-clicks-of-courage.json](./249717-clicks-of-courage.json) |
 | Clicksama | 346306 | [346306-clicksama.json](./346306-clicksama.json) |
 | ClickShot | 381739 | [381739-clickshot.json](./381739-clickshot.json) |
@@ -12474,7 +12470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cloudbuilt: Through the Fog | 50328 | [50328-cloudbuilt-through-the-fog.json](./50328-cloudbuilt-through-the-fog.json) |
 | Cloudburst | 250844 | [250844-cloudburst.json](./250844-cloudburst.json) |
 | Cloudburst | 285057 | [285057-cloudburst.json](./285057-cloudburst.json) |
-| CloudCity VR | 50518 | [50518-cloudcity-vr.json](./50518-cloudcity-vr.json) |
 | Clouded | 111936 | [111936-clouded.json](./111936-clouded.json) |
 | Clouded VR | 211522 | [211522-clouded-vr.json](./211522-clouded-vr.json) |
 | Cloudface | 62601 | [62601-cloudface.json](./62601-cloudface.json) |
@@ -12688,7 +12683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clucky's Picnic Adventure | 177692 | [177692-cluckys-picnic-adventure.json](./177692-cluckys-picnic-adventure.json) |
 | Cluckzilla | 181409 | [181409-cluckzilla.json](./181409-cluckzilla.json) |
 | Cludbugz Twisted Magic | 180059 | [180059-cludbugz-twisted-magic.json](./180059-cludbugz-twisted-magic.json) |
-| Cludbugz's Twisted Magic | 51969 | [51969-cludbugzs-twisted-magic.json](./51969-cludbugzs-twisted-magic.json) |
 | Clue | 206977 | [206977-clue.json](./206977-clue.json) |
 | Clue | 4380 | [4380-clue.json](./4380-clue.json) |
 | Clue | 77150 | [77150-clue.json](./77150-clue.json) |
@@ -13335,7 +13329,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coffee Golf | 252420 | [252420-coffee-golf.json](./252420-coffee-golf.json) |
 | Coffee House Chaos! | 206983 | [206983-coffee-house-chaos.json](./206983-coffee-house-chaos.json) |
 | Coffee In Space | 420895 | [420895-coffee-in-space.json](./420895-coffee-in-space.json) |
+| Coffee Inc | 430757 | [430757-coffee-inc.json](./430757-coffee-inc.json) |
 | Coffee Inc 2 | 193686 | [193686-coffee-inc-2.json](./193686-coffee-inc-2.json) |
+| Coffee Inc 2: Custom Interior | 430754 | [430754-coffee-inc-2-custom-interior.json](./430754-coffee-inc-2-custom-interior.json) |
+| Coffee Inc 2: Sports Expansion | 430751 | [430751-coffee-inc-2-sports-expansion.json](./430751-coffee-inc-2-sports-expansion.json) |
+| Coffee Inc 2+ | 430756 | [430756-coffee-inc-2.json](./430756-coffee-inc-2.json) |
+| Coffee Inc: City of Augusta | 430765 | [430765-coffee-inc-city-of-augusta.json](./430765-coffee-inc-city-of-augusta.json) |
+| Coffee Inc: City of Las Palmas | 430764 | [430764-coffee-inc-city-of-las-palmas.json](./430764-coffee-inc-city-of-las-palmas.json) |
 | Coffee Inc: City of Victoria | 430767 | [430767-coffee-inc-city-of-victoria.json](./430767-coffee-inc-city-of-victoria.json) |
 | Coffee Keeper | 426935 | [426935-coffee-keeper.json](./426935-coffee-keeper.json) |
 | Coffee Kiss | 179079 | [179079-coffee-kiss.json](./179079-coffee-kiss.json) |
@@ -16259,7 +16259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Consume Me | 123255 | [123255-consume-me.json](./123255-consume-me.json) |
 | Consume Thy Flesh: The Pumpkin Smashing Sim | 189137 | [189137-consume-thy-flesh-the-pumpkin-smashing-sim.json](./189137-consume-thy-flesh-the-pumpkin-smashing-sim.json) |
 | Consumed Awakening | 126726 | [126726-consumed-awakening.json](./126726-consumed-awakening.json) |
-| Consummate:Missing World | 51974 | [51974-consummate-missing-world.json](./51974-consummate-missing-world.json) |
 | Consumption | 179537 | [179537-consumption.json](./179537-consumption.json) |
 | Consumption Line | 365924 | [365924-consumption-line.json](./365924-consumption-line.json) |
 | Consumption Model | 401956 | [401956-consumption-model.json](./401956-consumption-model.json) |
@@ -19118,7 +19117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash Team Rumble: Season 1 | 252546 | [252546-crash-team-rumble-season-1.json](./252546-crash-team-rumble-season-1.json) |
 | Crash Team Rumble: Season 2 | 297687 | [297687-crash-team-rumble-season-2.json](./297687-crash-team-rumble-season-2.json) |
 | Crash Team Rumble: Season 3 | 297688 | [297688-crash-team-rumble-season-3.json](./297688-crash-team-rumble-season-3.json) |
-| Crash Test Billy | 51473 | [51473-crash-test-billy.json](./51473-crash-test-billy.json) |
 | Crash Test Idiot | 193419 | [193419-crash-test-idiot.json](./193419-crash-test-idiot.json) |
 | Crash Test Idiots 2: Multiplayer | 278692 | [278692-crash-test-idiots-2-multiplayer.json](./278692-crash-test-idiots-2-multiplayer.json) |
 | Crash Test Launcher | 132074 | [132074-crash-test-launcher.json](./132074-crash-test-launcher.json) |
@@ -22219,7 +22217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cube Life: Island Survival 2018 | 96067 | [96067-cube-life-island-survival-2018.json](./96067-cube-life-island-survival-2018.json) |
 | Cube Life: Island Survival HD | 85062 | [85062-cube-life-island-survival-hd.json](./85062-cube-life-island-survival-hd.json) |
 | Cube Life: Pixel Action Heroes | 70826 | [70826-cube-life-pixel-action-heroes.json](./70826-cube-life-pixel-action-heroes.json) |
-| Cube Link | 51966 | [51966-cube-link.json](./51966-cube-link.json) |
 | Cube Man | 115367 | [115367-cube-man.json](./115367-cube-man.json) |
 | Cube Master | 116966 | [116966-cube-master.json](./116966-cube-master.json) |
 | Cube Master | 13708 | [13708-cube-master.json](./13708-cube-master.json) |
@@ -23979,7 +23976,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cybermere | 169811 | [169811-cybermere.json](./169811-cybermere.json) |
 | Cybermonk | 125657 | [125657-cybermonk.json](./125657-cybermonk.json) |
 | Cybermorph | 40803 | [40803-cybermorph.json](./40803-cybermorph.json) |
-| Cybermotion | 51492 | [51492-cybermotion.json](./51492-cybermotion.json) |
 | Cybermycha i więźniowie Drappa | 140925 | [140925-cybermycha-i-wiezniowie-drappa.json](./140925-cybermycha-i-wiezniowie-drappa.json) |
 | Cybernated | 313681 | [313681-cybernated.json](./313681-cybernated.json) |
 | Cybernator | 28388 | [28388-cybernator.json](./28388-cybernator.json) |
