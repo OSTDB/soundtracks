@@ -2166,7 +2166,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 21 | 110876 | [110876-21.json](./110876-21.json) |
 | 21 Blitz | 125939 | [125939-21-blitz.json](./125939-21-blitz.json) |
 | 21 Card Games | 68253 | [68253-21-card-games.json](./68253-21-card-games.json) |
-| 21 Days | 40869 | [40869-21-days.json](./40869-21-days.json) |
 | 21 Emon: Mezase! Hotel-Ou | 57442 | [57442-21-emon-mezase-hotel-ou.json](./57442-21-emon-mezase-hotel-ou.json) |
 | 21 Gewinnt | 98932 | [98932-21-gewinnt.json](./98932-21-gewinnt.json) |
 | 21 Mayble Drive | 298202 | [298202-21-mayble-drive.json](./298202-21-mayble-drive.json) |
