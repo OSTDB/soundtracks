@@ -316,7 +316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaiju Super Datetech | 176609 | [176609-kaiju-super-datetech.json](./176609-kaiju-super-datetech.json) |
 | Kaiju Wars | 171757 | [171757-kaiju-wars.json](./171757-kaiju-wars.json) |
 | Kaiju Wars + Legend of Keepers: Monsters & Demons Bundle | 287111 | [287111-kaiju-wars-legend-of-keepers-monsters-and-demons-bundle.json](./287111-kaiju-wars-legend-of-keepers-monsters-and-demons-bundle.json) |
-| Kaiju-A-GoGo | 36155 | [36155-kaiju-a-gogo.json](./36155-kaiju-a-gogo.json) |
 | Kaiju-A-GoGo: Grey Goop | 159650 | [159650-kaiju-a-gogo-grey-goop.json](./159650-kaiju-a-gogo-grey-goop.json) |
 | Kaiju-ou Godzilla | 72803 | [72803-kaiju-ou-godzilla.json](./72803-kaiju-ou-godzilla.json) |
 | Kaijuland | 63788 | [63788-kaijuland.json](./63788-kaijuland.json) |
@@ -7315,7 +7314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kvaka-zadavaka | 367906 | [367906-kvaka-zadavaka.json](./367906-kvaka-zadavaka.json) |
 | Kvark | 244262 | [244262-kvark.json](./244262-kvark.json) |
 | Kvlt | 216390 | [216390-kvlt.json](./216390-kvlt.json) |
-| Kwaan | 36092 | [36092-kwaan.json](./36092-kwaan.json) |
 | Kwad | 408730 | [408730-kwad.json](./408730-kwad.json) |
 | Kwah! | 36685 | [36685-kwah.json](./36685-kwah.json) |
 | Kwaidan: Azuma Manor Story | 102426 | [102426-kwaidan-azuma-manor-story.json](./102426-kwaidan-azuma-manor-story.json) |
