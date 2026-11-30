@@ -987,6 +987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halnote | 97801 | [97801-halnote.json](./97801-halnote.json) |
 | Halo 2 Digsite: Alpha Moon | 332818 | [332818-halo-2-digsite-alpha-moon.json](./332818-halo-2-digsite-alpha-moon.json) |
 | Halo 2 Digsite: E3 2003 Demo | 321524 | [321524-halo-2-digsite-e3-2003-demo.json](./321524-halo-2-digsite-e3-2003-demo.json) |
+| Halo 2 Recomp | 431988 | [431988-halo-2-recomp.json](./431988-halo-2-recomp.json) |
 | Halo 2 Uncut | 257553 | [257553-halo-2-uncut.json](./257553-halo-2-uncut.json) |
 | Halo 2: Anniversary | 125009 | [125009-halo-2-anniversary.json](./125009-halo-2-anniversary.json) |
 | Halo 2: Blastacular Pack | 394642 | [394642-halo-2-blastacular-pack.json](./394642-halo-2-blastacular-pack.json) |
@@ -13429,6 +13430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huang Ye Ri Ji | 283417 | [283417-huang-ye-ri-ji.json](./283417-huang-ye-ri-ji.json) |
 | Huáng Yì Qúnxiá Zhuàn M | 157281 | [157281-huang-yi-qunxia-zhuan-m.json](./157281-huang-yi-qunxia-zhuan-m.json) |
 | Huang Zhu Qian Kun | 308872 | [308872-huang-zhu-qian-kun.json](./308872-huang-zhu-qian-kun.json) |
+| Huāngdǎo Diàoyú Jì | 432047 | [432047-huangdao-diaoyu-ji.json](./432047-huangdao-diaoyu-ji.json) |
 | Huāngdǎo Qiúshēng | 123555 | [123555-huangdao-qiusheng.json](./123555-huangdao-qiusheng.json) |
 | Huangmei C | 427334 | [427334-huangmei-c.json](./427334-huangmei-c.json) |
 | Huāngyě Rìjì: Gūdǎo | 283413 | [283413-huangye-riji-gudao.json](./283413-huangye-riji-gudao.json) |
