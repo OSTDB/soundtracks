@@ -28,7 +28,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Rebirth: Home of Light | 52125 | [52125-x-rebirth-home-of-light.json](./52125-x-rebirth-home-of-light.json) |
 | X Rebirth: Home of Light - Complete Edition | 51777 | [51777-x-rebirth-home-of-light-complete-edition.json](./51777-x-rebirth-home-of-light-complete-edition.json) |
 | X Rebirth: The Teladi Outpost | 52124 | [52124-x-rebirth-the-teladi-outpost.json](./52124-x-rebirth-the-teladi-outpost.json) |
-| X Rebirth: VR Edition | 52251 | [52251-x-rebirth-vr-edition.json](./52251-x-rebirth-vr-edition.json) |
 | X Rock | 95380 | [95380-x-rock.json](./95380-x-rock.json) |
 | X Roulette | 312514 | [312514-x-roulette.json](./312514-x-roulette.json) |
 | X Run 3 | 312517 | [312517-x-run-3.json](./312517-x-run-3.json) |
@@ -623,7 +622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xena: Warrior Princess - Girls Just Wanna Have Fun | 205823 | [205823-xena-warrior-princess-girls-just-wanna-have-fun.json](./205823-xena-warrior-princess-girls-just-wanna-have-fun.json) |
 | Xena: Warrior Princess - The Talisman of Fate | 3647 | [3647-xena-warrior-princess-the-talisman-of-fate.json](./3647-xena-warrior-princess-the-talisman-of-fate.json) |
 | Xendless | 164069 | [164069-xendless.json](./164069-xendless.json) |
-| Xenia | 53098 | [53098-xenia.json](./53098-xenia.json) |
 | Xenia is Online | 403680 | [403680-xenia-is-online.json](./403680-xenia-is-online.json) |
 | Xenia's Ark | 110535 | [110535-xenias-ark.json](./110535-xenias-ark.json) |
 | Xenic | 74059 | [74059-xenic.json](./74059-xenic.json) |
