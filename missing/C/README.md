@@ -5346,7 +5346,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CatMelon: Suika Game | 297945 | [297945-catmelon-suika-game.json](./297945-catmelon-suika-game.json) |
 | CatMischief | 427478 | [427478-catmischief.json](./427478-catmischief.json) |
 | Catmorphosis | 395252 | [395252-catmorphosis.json](./395252-catmorphosis.json) |
-| Catmouth Island | 36077 | [36077-catmouth-island.json](./36077-catmouth-island.json) |
 | CatMxn: Chapter 1 | 196788 | [196788-catmxn-chapter-1.json](./196788-catmxn-chapter-1.json) |
 | CatNab | 188986 | [188986-catnab.json](./188986-catnab.json) |
 | Catnight | 188582 | [188582-catnight.json](./188582-catnight.json) |
