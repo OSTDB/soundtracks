@@ -215,7 +215,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack Nicklaus Golf | 49040 | [49040-jack-nicklaus-golf.json](./49040-jack-nicklaus-golf.json) |
 | Jack Nicklaus Golf & Course Design: Signature Edition | 69639 | [69639-jack-nicklaus-golf-and-course-design-signature-edition.json](./69639-jack-nicklaus-golf-and-course-design-signature-edition.json) |
 | Jack Nicklaus Online Golf Tour | 62272 | [62272-jack-nicklaus-online-golf-tour.json](./62272-jack-nicklaus-online-golf-tour.json) |
-| Jack Nicklaus Perfect Golf | 36378 | [36378-jack-nicklaus-perfect-golf.json](./36378-jack-nicklaus-perfect-golf.json) |
 | Jack Nicklaus presents The Major Championship Courses of 1989 | 74888 | [74888-jack-nicklaus-presents-the-major-championship-courses-of-1989.json](./74888-jack-nicklaus-presents-the-major-championship-courses-of-1989.json) |
 | Jack Nicklaus' Greatest 18 Holes of Major Championship Golf | 18101 | [18101-jack-nicklaus-greatest-18-holes-of-major-championship-golf.json](./18101-jack-nicklaus-greatest-18-holes-of-major-championship-golf.json) |
 | Jack Nicklaus' Power Challenge Golf | 46532 | [46532-jack-nicklaus-power-challenge-golf.json](./46532-jack-nicklaus-power-challenge-golf.json) |
@@ -3426,7 +3425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Judgement Angel | 367089 | [367089-judgement-angel.json](./367089-judgement-angel.json) |
 | Judgement Silversword | 140313 | [140313-judgement-silversword.json](./140313-judgement-silversword.json) |
 | Judgement Silversword: Rebirth Edition | 37699 | [37699-judgement-silversword-rebirth-edition.json](./37699-judgement-silversword-rebirth-edition.json) |
-| Judgement Silversword: Resurrection | 36405 | [36405-judgement-silversword-resurrection.json](./36405-judgement-silversword-resurrection.json) |
 | JudgeSim | 298230 | [298230-judgesim.json](./298230-judgesim.json) |
 | Judgment | 109274 | [109274-judgment.json](./109274-judgment.json) |
 | Judgment | 261480 | [261480-judgment.json](./261480-judgment.json) |
@@ -3820,7 +3818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumpcore | 376802 | [376802-jumpcore.json](./376802-jumpcore.json) |
 | JumpCubox | 149173 | [149173-jumpcubox.json](./149173-jumpcubox.json) |
 | Jumpcut Jigsaws | 407311 | [407311-jumpcut-jigsaws.json](./407311-jumpcut-jigsaws.json) |
-| Jumpdrive | 36361 | [36361-jumpdrive.json](./36361-jumpdrive.json) |
 | Jumper | 182368 | [182368-jumper.json](./182368-jumper.json) |
 | Jumper | 205099 | [205099-jumper.json](./205099-jumper.json) |
 | Jumper | 43578 | [43578-jumper.json](./43578-jumper.json) |
