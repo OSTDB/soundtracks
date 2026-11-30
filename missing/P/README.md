@@ -27,7 +27,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | P-Racing | 245619 | [245619-p-racing.json](./245619-p-racing.json) |
 | P-Robots | 93029 | [93029-p-robots.json](./93029-p-robots.json) |
 | P-Type | 282377 | [282377-p-type.json](./282377-p-type.json) |
-| P-Walker's Simulation | 36820 | [36820-p-walkers-simulation.json](./36820-p-walkers-simulation.json) |
 | P.3 | 123815 | [123815-p-3.json](./123815-p-3.json) |
 | P.A.C.K.: Post Apocalyptic Cleaning Kit | 344087 | [344087-p-a-c-k-post-apocalyptic-cleaning-kit.json](./344087-p-a-c-k-post-apocalyptic-cleaning-kit.json) |
 | P.A.I.N.T. | 161522 | [161522-p-a-i-n-t.json](./161522-p-a-i-n-t.json) |
@@ -1292,7 +1291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panda Jump Seasons | 353362 | [353362-panda-jump-seasons.json](./353362-panda-jump-seasons.json) |
 | Panda Keeper | 395661 | [395661-panda-keeper.json](./395661-panda-keeper.json) |
 | Panda Legend | 214723 | [214723-panda-legend.json](./214723-panda-legend.json) |
-| Panda Love | 43087 | [43087-panda-love.json](./43087-panda-love.json) |
 | Panda Lu Baby Bear Care 2 | 227472 | [227472-panda-lu-baby-bear-care-2.json](./227472-panda-lu-baby-bear-care-2.json) |
 | Panda Lu Baby Bear City | 102672 | [102672-panda-lu-baby-bear-city.json](./102672-panda-lu-baby-bear-city.json) |
 | Panda Lu Baby Bear World - New Pet Care Adventure | 102473 | [102473-panda-lu-baby-bear-world-new-pet-care-adventure.json](./102473-panda-lu-baby-bear-world-new-pet-care-adventure.json) |
@@ -6352,7 +6350,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pharmacy Owner Simulator | 423187 | [423187-pharmacy-owner-simulator.json](./423187-pharmacy-owner-simulator.json) |
 | Pharmacy Simulator | 297809 | [297809-pharmacy-simulator.json](./297809-pharmacy-simulator.json) |
 | Pharmageddon | 268272 | [268272-pharmageddon.json](./268272-pharmageddon.json) |
-| Pharmakon | 43138 | [43138-pharmakon.json](./43138-pharmakon.json) |
 | Pharos | 340568 | [340568-pharos.json](./340568-pharos.json) |
 | Pharos Light | 292764 | [292764-pharos-light.json](./292764-pharos-light.json) |
 | Phase | 183277 | [183277-phase.json](./183277-phase.json) |
@@ -7781,7 +7778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pilot Unknown | 116284 | [116284-pilot-unknown.json](./116284-pilot-unknown.json) |
 | Pilot Winds | 246599 | [246599-pilot-winds.json](./246599-pilot-winds.json) |
 | Pilot's Misadventures | 161376 | [161376-pilots-misadventures.json](./161376-pilots-misadventures.json) |
-| Pilot's Path | 41509 | [41509-pilots-path.json](./41509-pilots-path.json) |
 | Piloteer | 35617 | [35617-piloteer.json](./35617-piloteer.json) |
 | Pilots of Darsalon | 133452 | [133452-pilots-of-darsalon.json](./133452-pilots-of-darsalon.json) |
 | Pilotwings | 9619 | [9619-pilotwings.json](./9619-pilotwings.json) |
@@ -10532,7 +10528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Alcatraz 2 | 34779 | [34779-planet-alcatraz-2.json](./34779-planet-alcatraz-2.json) |
 | Planet Alpha: Digital Deluxe Edition | 124893 | [124893-planet-alpha-digital-deluxe-edition.json](./124893-planet-alpha-digital-deluxe-edition.json) |
 | Planet Ancrya Chronicles | 105557 | [105557-planet-ancrya-chronicles.json](./105557-planet-ancrya-chronicles.json) |
-| Planet Ancyra Chronicles | 38795 | [38795-planet-ancyra-chronicles.json](./38795-planet-ancyra-chronicles.json) |
 | Planet Arkadia | 16614 | [16614-planet-arkadia.json](./16614-planet-arkadia.json) |
 | Planet Assault | 89936 | [89936-planet-assault.json](./89936-planet-assault.json) |
 | Planet Automata | 121941 | [121941-planet-automata.json](./121941-planet-automata.json) |
@@ -10847,7 +10842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planets 3 | 137026 | [137026-planets-3.json](./137026-planets-3.json) |
 | Planets Ambrosia | 351538 | [351538-planets-ambrosia.json](./351538-planets-ambrosia.json) |
 | Planets Battle | 150836 | [150836-planets-battle.json](./150836-planets-battle.json) |
-| Planets of War | 37426 | [37426-planets-of-war.json](./37426-planets-of-war.json) |
 | Planets Under Attack | 16408 | [16408-planets-under-attack.json](./16408-planets-under-attack.json) |
 | Planets: The life of normalcy has ended! | 124678 | [124678-planets-the-life-of-normalcy-has-ended.json](./124678-planets-the-life-of-normalcy-has-ended.json) |
 | Planetshaper | 421927 | [421927-planetshaper.json](./421927-planetshaper.json) |
@@ -15952,7 +15946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Practice Teacher | 388156 | [388156-practice-teacher.json](./388156-practice-teacher.json) |
 | Practice Your Bridge | 88664 | [88664-practice-your-bridge.json](./88664-practice-your-bridge.json) |
 | Practise English! | 131023 | [131023-practise-english.json](./131023-practise-english.json) |
-| Practisim VR | 36641 | [36641-practisim-vr.json](./36641-practisim-vr.json) |
 | Prado Car Stunts Arena | 27993 | [27993-prado-car-stunts-arena.json](./27993-prado-car-stunts-arena.json) |
 | PraeBot | 115168 | [115168-praebot.json](./115168-praebot.json) |
 | Praecantor Lila: Bell Spell | 192655 | [192655-praecantor-lila-bell-spell.json](./192655-praecantor-lila-bell-spell.json) |
@@ -16330,7 +16323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Preston Sterling and the Legend of Excalibur | 55868 | [55868-preston-sterling-and-the-legend-of-excalibur.json](./55868-preston-sterling-and-the-legend-of-excalibur.json) |
 | PreStrafe | 374804 | [374804-prestrafe.json](./374804-prestrafe.json) |
 | Presumed Guilty! | 417615 | [417615-presumed-guilty.json](./417615-presumed-guilty.json) |
-| Preta: Vendetta Rising | 41943 | [41943-preta-vendetta-rising.json](./41943-preta-vendetta-rising.json) |
 | Pretend | 143272 | [143272-pretend.json](./143272-pretend.json) |
 | Pretend Cars Racing | 176673 | [176673-pretend-cars-racing.json](./176673-pretend-cars-racing.json) |
 | Pretend Cars Racing 2 | 302222 | [302222-pretend-cars-racing-2.json](./302222-pretend-cars-racing-2.json) |
@@ -19042,7 +19034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prometheus Unbound | 290019 | [290019-prometheus-unbound.json](./290019-prometheus-unbound.json) |
 | Prometheus Wept | 133459 | [133459-prometheus-wept.json](./133459-prometheus-wept.json) |
 | Prometheus: The Fire Thief | 35433 | [35433-prometheus-the-fire-thief.json](./35433-prometheus-the-fire-thief.json) |
-| Promethium | 38983 | [38983-promethium.json](./38983-promethium.json) |
 | Promise | 277498 | [277498-promise.json](./277498-promise.json) |
 | Promise Mascot Agency | 299593 | [299593-promise-mascot-agency.json](./299593-promise-mascot-agency.json) |
 | Promise Me, You'll Live | 280803 | [280803-promise-me-youll-live.json](./280803-promise-me-youll-live.json) |
