@@ -5995,6 +5995,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cecil Hollow | 253613 | [253613-cecil-hollow.json](./253613-cecil-hollow.json) |
 | Cecil Run | 129007 | [129007-cecil-run.json](./129007-cecil-run.json) |
 | Cecile | 84489 | [84489-cecile.json](./84489-cecile.json) |
+| Cecilia | 432016 | [432016-cecilia.json](./432016-cecilia.json) |
 | Cedar Junction | 114120 | [114120-cedar-junction.json](./114120-cedar-junction.json) |
 | Cede | 108974 | [108974-cede.json](./108974-cede.json) |
 | Cede | 303400 | [303400-cede.json](./303400-cede.json) |
@@ -15676,6 +15677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Confinement Community Project | 312891 | [312891-confinement-community-project.json](./312891-confinement-community-project.json) |
 | Confinio: Reality Prison | 336855 | [336855-confinio-reality-prison.json](./336855-confinio-reality-prison.json) |
 | Confinium | 184336 | [184336-confinium.json](./184336-confinium.json) |
+| Confiscated! | 432023 | [432023-confiscated.json](./432023-confiscated.json) |
 | Confiscator | 292235 | [292235-confiscator.json](./292235-confiscator.json) |
 | Conflagrant Rodent | 271815 | [271815-conflagrant-rodent.json](./271815-conflagrant-rodent.json) |
 | Conflicks - Revolutionary Space Battles | 17195 | [17195-conflicks-revolutionary-space-battles.json](./17195-conflicks-revolutionary-space-battles.json) |
@@ -20270,7 +20272,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Criminal Case Investigation - Special Squad | 108583 | [108583-criminal-case-investigation-special-squad.json](./108583-criminal-case-investigation-special-squad.json) |
 | Criminal Case: Mysteries | 262385 | [262385-criminal-case-mysteries.json](./262385-criminal-case-mysteries.json) |
 | Criminal Case: Pacific Bay | 96261 | [96261-criminal-case-pacific-bay.json](./96261-criminal-case-pacific-bay.json) |
+| Criminal Case: Paris | 432031 | [432031-criminal-case-paris.json](./432031-criminal-case-paris.json) |
 | Criminal Case: Save the World! | 262383 | [262383-criminal-case-save-the-world.json](./262383-criminal-case-save-the-world.json) |
+| Criminal Case: Supernatural Investigations | 432029 | [432029-criminal-case-supernatural-investigations.json](./432029-criminal-case-supernatural-investigations.json) |
 | Criminal Case: The Conspiracy | 262381 | [262381-criminal-case-the-conspiracy.json](./262381-criminal-case-the-conspiracy.json) |
 | Criminal Case: Travel in Time | 262388 | [262388-criminal-case-travel-in-time.json](./262388-criminal-case-travel-in-time.json) |
 | Criminal Cleaner Simulator | 344238 | [344238-criminal-cleaner-simulator.json](./344238-criminal-cleaner-simulator.json) |
@@ -24220,6 +24224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CyclingArcadeRaceSimulator | 368598 | [368598-cyclingarcaderacesimulator.json](./368598-cyclingarcaderacesimulator.json) |
 | Cyclo 8 | 322587 | [322587-cyclo-8.json](./322587-cyclo-8.json) |
 | Cyclo Chambers | 218704 | [218704-cyclo-chambers.json](./218704-cyclo-chambers.json) |
+| Cyclo Online | 431834 | [431834-cyclo-online.json](./431834-cyclo-online.json) |
 | Cyclod | 59754 | [59754-cyclod.json](./59754-cyclod.json) |
 | CycloHex | 192977 | [192977-cyclohex.json](./192977-cyclohex.json) |
 | CycloManiacs | 234694 | [234694-cyclomaniacs.json](./234694-cyclomaniacs.json) |
