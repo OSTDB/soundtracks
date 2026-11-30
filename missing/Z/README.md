@@ -2393,7 +2393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombies Must Die | 151476 | [151476-zombies-must-die.json](./151476-zombies-must-die.json) |
 | Zombies Noir | 220272 | [220272-zombies-noir.json](./220272-zombies-noir.json) |
 | Zombies on a cruise | 142029 | [142029-zombies-on-a-cruise.json](./142029-zombies-on-a-cruise.json) |
-| Zombies on a Plane | 36295 | [36295-zombies-on-a-plane.json](./36295-zombies-on-a-plane.json) |
 | Zombies Overloaded | 124618 | [124618-zombies-overloaded.json](./124618-zombies-overloaded.json) |
 | Zombies Per Minute | 429744 | [429744-zombies-per-minute.json](./429744-zombies-per-minute.json) |
 | Zombies Rising Dawn | 272441 | [272441-zombies-rising-dawn.json](./272441-zombies-rising-dawn.json) |
