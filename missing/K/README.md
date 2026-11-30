@@ -577,7 +577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kalzor: 2000 | 38773 | [38773-kalzor-2000.json](./38773-kalzor-2000.json) |
 | KaM Remake | 190698 | [190698-kam-remake.json](./190698-kam-remake.json) |
 | Kam Thunder | 249513 | [249513-kam-thunder.json](./249513-kam-thunder.json) |
-| Kama Bullet Heritage | 51963 | [51963-kama-bullet-heritage.json](./51963-kama-bullet-heritage.json) |
 | Kama Bullet Heritage 2 | 96891 | [96891-kama-bullet-heritage-2.json](./96891-kama-bullet-heritage-2.json) |
 | Kama Sutra | 139025 | [139025-kama-sutra.json](./139025-kama-sutra.json) |
 | Kama Sutra: Manara | 71691 | [71691-kama-sutra-manara.json](./71691-kama-sutra-manara.json) |
@@ -1203,7 +1202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karman line: the edge of war | 173969 | [173969-karman-line-the-edge-of-war.json](./173969-karman-line-the-edge-of-war.json) |
 | KarmaRun | 294651 | [294651-karmarun.json](./294651-karmarun.json) |
 | KarmaStar | 67811 | [67811-karmastar.json](./67811-karmastar.json) |
-| Karmasutra | 51474 | [51474-karmasutra.json](./51474-karmasutra.json) |
 | Karmen's Interactive Playplace | 212366 | [212366-karmens-interactive-playplace.json](./212366-karmens-interactive-playplace.json) |
 | Karmen's Interactive Playplace: Redux | 212375 | [212375-karmens-interactive-playplace-redux.json](./212375-karmens-interactive-playplace-redux.json) |
 | Karmx | 371198 | [371198-karmx.json](./371198-karmx.json) |
@@ -1484,7 +1482,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kattonauten | 180844 | [180844-kattonauten.json](./180844-kattonauten.json) |
 | Katuba's Poacher | 258232 | [258232-katubas-poacher.json](./258232-katubas-poacher.json) |
 | Katy & Bob: Safari Café | 91236 | [91236-katy-and-bob-safari-cafe.json](./91236-katy-and-bob-safari-cafe.json) |
-| Katy & Bob: Way Back Home | 54157 | [54157-katy-and-bob-way-back-home.json](./54157-katy-and-bob-way-back-home.json) |
 | Katy Perry Revenge | 66038 | [66038-katy-perry-revenge.json](./66038-katy-perry-revenge.json) |
 | Katy Perry Revenge 2 | 66036 | [66036-katy-perry-revenge-2.json](./66036-katy-perry-revenge-2.json) |
 | Katyusha | 75917 | [75917-katyusha.json](./75917-katyusha.json) |
@@ -3543,7 +3540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Oddball Ends the World | 52532 | [52532-king-oddball-ends-the-world.json](./52532-king-oddball-ends-the-world.json) |
 | King of Avalon | 265517 | [265517-king-of-avalon.json](./265517-king-of-avalon.json) |
 | King of Avalon: Dragon Warfare | 74962 | [74962-king-of-avalon-dragon-warfare.json](./74962-king-of-avalon-dragon-warfare.json) |
-| King of Bali | 50547 | [50547-king-of-bali.json](./50547-king-of-bali.json) |
 | King of Bees in Fantasy Land | 139310 | [139310-king-of-bees-in-fantasy-land.json](./139310-king-of-bees-in-fantasy-land.json) |
 | King of BMX | 91979 | [91979-king-of-bmx.json](./91979-king-of-bmx.json) |
 | King of Booze: Drinking Game | 31590 | [31590-king-of-booze-drinking-game.json](./31590-king-of-booze-drinking-game.json) |
@@ -6818,7 +6814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kryh Explorer | 275946 | [275946-kryh-explorer.json](./275946-kryh-explorer.json) |
 | Kryp | 184711 | [184711-kryp.json](./184711-kryp.json) |
 | Krypt | 204948 | [204948-krypt.json](./204948-krypt.json) |
-| KryptCrawler | 51521 | [51521-kryptcrawler.json](./51521-kryptcrawler.json) |
 | Kryptic | 178845 | [178845-kryptic.json](./178845-kryptic.json) |
 | Krypton Comet | 137312 | [137312-krypton-comet.json](./137312-krypton-comet.json) |
 | Krypton Egg | 10493 | [10493-krypton-egg.json](./10493-krypton-egg.json) |
