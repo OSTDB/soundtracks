@@ -2583,7 +2583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 30-in-1 Game Collection: Volume 2 | 119514 | [119514-30-in-1-game-collection-volume-2.json](./119514-30-in-1-game-collection-volume-2.json) |
 | 30,000 Games | 97119 | [97119-30-000-games.json](./97119-30-000-games.json) |
 | 300 Arcade Games | 98887 | [98887-300-arcade-games.json](./98887-300-arcade-games.json) |
-| 300 Dwarves | 52354 | [52354-300-dwarves.json](./52354-300-dwarves.json) |
 | 300 Heroes | 75139 | [75139-300-heroes.json](./75139-300-heroes.json) |
 | 300 Line Christmas: Naughty or Nice | 326912 | [326912-300-line-christmas-naughty-or-nice.json](./326912-300-line-christmas-naughty-or-nice.json) |
 | 300 Miles to Her: Every Hitcher Lies | 415338 | [415338-300-miles-to-her-every-hitcher-lies.json](./415338-300-miles-to-her-every-hitcher-lies.json) |
