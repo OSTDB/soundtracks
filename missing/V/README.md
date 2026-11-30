@@ -159,7 +159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacation in Paradise | 370256 | [370256-vacation-in-paradise.json](./370256-vacation-in-paradise.json) |
 | Vacation Island | 204236 | [204236-vacation-island.json](./204236-vacation-island.json) |
 | Vacation Isle Beach Party | 50601 | [50601-vacation-isle-beach-party.json](./50601-vacation-isle-beach-party.json) |
-| Vacation Mogul | 53877 | [53877-vacation-mogul.json](./53877-vacation-mogul.json) |
 | Vacation Paradise: Alaska - Collector's Edition | 336988 | [336988-vacation-paradise-alaska-collectors-edition.json](./336988-vacation-paradise-alaska-collectors-edition.json) |
 | Vacation Paradise: California - Collector's Edition | 192473 | [192473-vacation-paradise-california-collectors-edition.json](./192473-vacation-paradise-california-collectors-edition.json) |
 | Vacation Paradise: Florida - Collector's Edition | 254785 | [254785-vacation-paradise-florida-collectors-edition.json](./254785-vacation-paradise-florida-collectors-edition.json) |
@@ -609,6 +608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valor & Victory: Stalingrad | 191004 | [191004-valor-and-victory-stalingrad.json](./191004-valor-and-victory-stalingrad.json) |
 | Valor and Glory: Napoleonic Wars | 153484 | [153484-valor-and-glory-napoleonic-wars.json](./153484-valor-and-glory-napoleonic-wars.json) |
 | Valor Legends: Eternity | 171164 | [171164-valor-legends-eternity.json](./171164-valor-legends-eternity.json) |
+| Valor MMO | 427277 | [427277-valor-mmo.json](./427277-valor-mmo.json) |
 | Valor Mortis | 361833 | [361833-valor-mortis.json](./361833-valor-mortis.json) |
 | Valor of Battle | 304927 | [304927-valor-of-battle.json](./304927-valor-of-battle.json) |
 | Valor of Man | 326576 | [326576-valor-of-man.json](./326576-valor-of-man.json) |
@@ -2442,7 +2442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viewpoint | 20707 | [20707-viewpoint.json](./20707-viewpoint.json) |
 | Viewpoint | 321578 | [321578-viewpoint.json](./321578-viewpoint.json) |
 | Viewpoint 2064 | 225296 | [225296-viewpoint-2064.json](./225296-viewpoint-2064.json) |
-| Viewpoints | 51715 | [51715-viewpoints.json](./51715-viewpoints.json) |
 | Viewport: The A.R.K. Protocol | 349759 | [349759-viewport-the-a-r-k-protocol.json](./349759-viewport-the-a-r-k-protocol.json) |
 | ViewSelect the Game | 140588 | [140588-viewselect-the-game.json](./140588-viewselect-the-game.json) |
 | Viewtiful Joe | 341259 | [341259-viewtiful-joe.json](./341259-viewtiful-joe.json) |
@@ -4506,7 +4505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Fitness: R18 DLC | 275820 | [275820-vr-fitness-r18-dlc.json](./275820-vr-fitness-r18-dlc.json) |
 | VR Flush | 104134 | [104134-vr-flush.json](./104134-vr-flush.json) |
 | VR FlyMaster | 120226 | [120226-vr-flymaster.json](./120226-vr-flymaster.json) |
-| VR Formula | 51517 | [51517-vr-formula.json](./51517-vr-formula.json) |
 | VR Fun World | 31140 | [31140-vr-fun-world.json](./31140-vr-fun-world.json) |
 | VR Funhouse: Christmas Edition | 216848 | [216848-vr-funhouse-christmas-edition.json](./216848-vr-funhouse-christmas-edition.json) |
 | VR Future Wars: Aircraft Carrier-UAV Confrontation | 154589 | [154589-vr-future-wars-aircraft-carrier-uav-confrontation.json](./154589-vr-future-wars-aircraft-carrier-uav-confrontation.json) |
