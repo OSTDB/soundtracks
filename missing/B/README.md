@@ -1779,6 +1779,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ball Wall Jump Bump | 375693 | [375693-ball-wall-jump-bump.json](./375693-ball-wall-jump-bump.json) |
 | Ball With Pistons | 204807 | [204807-ball-with-pistons.json](./204807-ball-with-pistons.json) |
 | Ball x Pit: Risen Ballbylon | 419026 | [419026-ball-x-pit-risen-ballbylon.json](./419026-ball-x-pit-risen-ballbylon.json) |
+| Ball x Pit: The Naturalist Update | 430730 | [430730-ball-x-pit-the-naturalist-update.json](./430730-ball-x-pit-the-naturalist-update.json) |
+| Ball x Pit: The Regal Update | 430729 | [430729-ball-x-pit-the-regal-update.json](./430729-ball-x-pit-the-regal-update.json) |
 | Ball X Pit: The Shadow Update | 400629 | [400629-ball-x-pit-the-shadow-update.json](./400629-ball-x-pit-the-shadow-update.json) |
 | Ball-Aqua | 423807 | [423807-ball-aqua.json](./423807-ball-aqua.json) |
 | Ball-e | 229823 | [229823-ball-e.json](./229823-ball-e.json) |
@@ -4984,7 +4986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattleGroupVR | 131215 | [131215-battlegroupvr.json](./131215-battlegroupvr.json) |
 | BattleGroupVR2 | 344170 | [344170-battlegroupvr2.json](./344170-battlegroupvr2.json) |
 | BattleGuild | 251816 | [251816-battleguild.json](./251816-battleguild.json) |
-| Battlegun | 52276 | [52276-battlegun.json](./52276-battlegun.json) |
 | BattleHand | 59017 | [59017-battlehand.json](./59017-battlehand.json) |
 | BattleHand Heroes | 102671 | [102671-battlehand-heroes.json](./102671-battlehand-heroes.json) |
 | Battlehawks 1942 | 178 | [178-battlehawks-1942.json](./178-battlehawks-1942.json) |
@@ -7809,7 +7810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Best Sniper: Shooting Hunter | 211301 | [211301-best-sniper-shooting-hunter.json](./211301-best-sniper-shooting-hunter.json) |
 | Best Spider Solitaire | 104604 | [104604-best-spider-solitaire.json](./104604-best-spider-solitaire.json) |
 | Best Streamer | 401785 | [401785-best-streamer.json](./401785-best-streamer.json) |
-| Best Time Kill | 51476 | [51476-best-time-kill.json](./51476-best-time-kill.json) |
 | Best Triple Yatzy Ever | 103721 | [103721-best-triple-yatzy-ever.json](./103721-best-triple-yatzy-ever.json) |
 | Best VRcase 9000 | 211450 | [211450-best-vrcase-9000.json](./211450-best-vrcase-9000.json) |
 | Best Word | 234068 | [234068-best-word.json](./234068-best-word.json) |
@@ -10022,7 +10022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bitcoin Bounce | 208314 | [208314-bitcoin-bounce.json](./208314-bitcoin-bounce.json) |
 | Bitcoin Bounty Hunt | 177987 | [177987-bitcoin-bounty-hunt.json](./177987-bitcoin-bounty-hunt.json) |
 | Bitcoin Chill | 368961 | [368961-bitcoin-chill.json](./368961-bitcoin-chill.json) |
-| Bitcoin Collector | 53209 | [53209-bitcoin-collector.json](./53209-bitcoin-collector.json) |
 | Bitcoin Collector: Spinners Attack | 68665 | [68665-bitcoin-collector-spinners-attack.json](./68665-bitcoin-collector-spinners-attack.json) |
 | Bitcoin Escape | 253283 | [253283-bitcoin-escape.json](./253283-bitcoin-escape.json) |
 | Bitcoin highway | 83587 | [83587-bitcoin-highway.json](./83587-bitcoin-highway.json) |
@@ -15277,7 +15276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boost | 29832 | [29832-boost.json](./29832-boost.json) |
 | Boost 2 | 79375 | [79375-boost-2.json](./79375-boost-2.json) |
 | Boost Arena | 103370 | [103370-boost-arena.json](./103370-boost-arena.json) |
-| Boost Beast | 51518 | [51518-boost-beast.json](./51518-boost-beast.json) |
 | Boost Beginner | 273035 | [273035-boost-beginner.json](./273035-boost-beginner.json) |
 | Boost Buddies | 277116 | [277116-boost-buddies.json](./277116-boost-buddies.json) |
 | Boost Panic | 315361 | [315361-boost-panic.json](./315361-boost-panic.json) |
@@ -15726,7 +15724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Botinator | 385519 | [385519-botinator.json](./385519-botinator.json) |
 | Botland Chronicles | 211472 | [211472-botland-chronicles.json](./211472-botland-chronicles.json) |
 | Botlands | 426956 | [426956-botlands.json](./426956-botlands.json) |
-| Botlike: A Robot's Rampage | 53310 | [53310-botlike-a-robots-rampage.json](./53310-botlike-a-robots-rampage.json) |
 | Botlings | 400729 | [400729-botlings.json](./400729-botlings.json) |
 | Botmania | 429655 | [429655-botmania.json](./429655-botmania.json) |
 | Botmare | 408414 | [408414-botmare.json](./408414-botmare.json) |
@@ -16541,7 +16538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boxlife | 36262 | [36262-boxlife.json](./36262-boxlife.json) |
 | BoxLoop | 207542 | [207542-boxloop.json](./207542-boxloop.json) |
 | BoxLoop 2 | 232240 | [232240-boxloop-2.json](./232240-boxloop-2.json) |
-| BoxMaker | 52078 | [52078-boxmaker.json](./52078-boxmaker.json) |
 | Boxman | 267860 | [267860-boxman.json](./267860-boxman.json) |
 | Boxman Adventures | 203896 | [203896-boxman-adventures.json](./203896-boxman-adventures.json) |
 | Boxman in the World of the Wuuza Wizards | 318481 | [318481-boxman-in-the-world-of-the-wuuza-wizards.json](./318481-boxman-in-the-world-of-the-wuuza-wizards.json) |
@@ -17574,7 +17570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breaking Friendships | 253562 | [253562-breaking-friendships.json](./253562-breaking-friendships.json) |
 | Breaking Game | 371276 | [371276-breaking-game.json](./371276-breaking-game.json) |
 | Breaking Gates | 141008 | [141008-breaking-gates.json](./141008-breaking-gates.json) |
-| Breaking Good | 51968 | [51968-breaking-good.json](./51968-breaking-good.json) |
 | Breaking Lockdown | 136593 | [136593-breaking-lockdown.json](./136593-breaking-lockdown.json) |
 | Breaking Mad | 123515 | [123515-breaking-mad.json](./123515-breaking-mad.json) |
 | Breaking Newton | 192214 | [192214-breaking-newton.json](./192214-breaking-newton.json) |
@@ -18705,7 +18700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brunch Rush | 211031 | [211031-brunch-rush.json](./211031-brunch-rush.json) |
 | Brunelleschi: Age of Architects | 57535 | [57535-brunelleschi-age-of-architects.json](./57535-brunelleschi-age-of-architects.json) |
 | Bruneva | 329052 | [329052-bruneva.json](./329052-bruneva.json) |
-| Brunhilda and the Dark Crystal | 52490 | [52490-brunhilda-and-the-dark-crystal.json](./52490-brunhilda-and-the-dark-crystal.json) |
 | Brunilda | 182334 | [182334-brunilda.json](./182334-brunilda.json) |
 | Bruno Mars Revenge | 92373 | [92373-bruno-mars-revenge.json](./92373-bruno-mars-revenge.json) |
 | Bruno: Lost In Nightmares | 301080 | [301080-bruno-lost-in-nightmares.json](./301080-bruno-lost-in-nightmares.json) |
@@ -21015,7 +21009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Business Tycoon Billionaire | 103823 | [103823-business-tycoon-billionaire.json](./103823-business-tycoon-billionaire.json) |
 | Business Wars | 48723 | [48723-business-wars.json](./48723-business-wars.json) |
 | Business Wars: The Card Game | 133113 | [133113-business-wars-the-card-game.json](./133113-business-wars-the-card-game.json) |
-| BusinessMan | 52066 | [52066-businessman.json](./52066-businessman.json) |
 | Businessman Simulator | 402891 | [402891-businessman-simulator.json](./402891-businessman-simulator.json) |
 | Businessman Simulator 2 | 402971 | [402971-businessman-simulator-2.json](./402971-businessman-simulator-2.json) |
 | Businessman Simulator 3 | 402973 | [402973-businessman-simulator-3.json](./402973-businessman-simulator-3.json) |
