@@ -1107,7 +1107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultrafrog and the City of Destruction | 56426 | [56426-ultrafrog-and-the-city-of-destruction.json](./56426-ultrafrog-and-the-city-of-destruction.json) |
 | Ultrafun | 211908 | [211908-ultrafun.json](./211908-ultrafun.json) |
 | UltraGirl Alters | 348122 | [348122-ultragirl-alters.json](./348122-ultragirl-alters.json) |
-| UltraGoodness | 36966 | [36966-ultragoodness.json](./36966-ultragoodness.json) |
 | UltraGoodness 2 | 121539 | [121539-ultragoodness-2.json](./121539-ultragoodness-2.json) |
 | UltraGoodness Franchise Bundle | 227118 | [227118-ultragoodness-franchise-bundle.json](./227118-ultragoodness-franchise-bundle.json) |
 | Ultragun Dreamland | 138728 | [138728-ultragun-dreamland.json](./138728-ultragun-dreamland.json) |
@@ -2500,6 +2499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unholy Trinity | 368808 | [368808-unholy-trinity.json](./368808-unholy-trinity.json) |
 | Unhomely | 389822 | [389822-unhomely.json](./389822-unhomely.json) |
 | Unhost | 400251 | [400251-unhost.json](./400251-unhost.json) |
+| Unhuman | 430747 | [430747-unhuman.json](./430747-unhuman.json) |
 | Unhuman Nightmare | 336826 | [336826-unhuman-nightmare.json](./336826-unhuman-nightmare.json) |
 | UnHumanize | 319011 | [319011-unhumanize.json](./319011-unhumanize.json) |
 | Uni | 115402 | [115402-uni.json](./115402-uni.json) |
@@ -3358,7 +3358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untime | 372040 | [372040-untime.json](./372040-untime.json) |
 | Untitled | 186022 | [186022-untitled.json](./186022-untitled.json) |
 | Untitled | 218540 | [218540-untitled.json](./218540-untitled.json) |
-| Untitled | 37015 | [37015-untitled.json](./37015-untitled.json) |
 | Untitled Automation Game | 391639 | [391639-untitled-automation-game.json](./391639-untitled-automation-game.json) |
 | Untitled Automaton Survival Game | 109947 | [109947-untitled-automaton-survival-game.json](./109947-untitled-automaton-survival-game.json) |
 | Untitled Black Panther Game | 256091 | [256091-untitled-black-panther-game.json](./256091-untitled-black-panther-game.json) |
