@@ -3429,6 +3429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Management Wanted | 364652 | [364652-management-wanted.json](./364652-management-wanted.json) |
 | Management Worlds Bundle | 325005 | [325005-management-worlds-bundle.json](./325005-management-worlds-bundle.json) |
 | Manager Can be Tough!: Case of the Kidnapped Waitress | 251909 | [251909-manager-can-be-tough-case-of-the-kidnapped-waitress.json](./251909-manager-can-be-tough-case-of-the-kidnapped-waitress.json) |
+| Manager Season | 432004 | [432004-manager-season.json](./432004-manager-season.json) |
 | ManagerLeague | 152113 | [152113-managerleague.json](./152113-managerleague.json) |
 | ManagerLeague | 93957 | [93957-managerleague.json](./93957-managerleague.json) |
 | Managun Wizard | 357015 | [357015-managun-wizard.json](./357015-managun-wizard.json) |
@@ -10355,6 +10356,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memory Oblivion: CnGalGirl | 393824 | [393824-memory-oblivion-cngalgirl.json](./393824-memory-oblivion-cngalgirl.json) |
 | Memory of a Broken Dimension | 24950 | [24950-memory-of-a-broken-dimension.json](./24950-memory-of-a-broken-dimension.json) |
 | Memory of Camping | 224120 | [224120-memory-of-camping.json](./224120-memory-of-camping.json) |
+| Memory of Galateia | 431999 | [431999-memory-of-galateia.json](./431999-memory-of-galateia.json) |
 | Memory of Lust | 384760 | [384760-memory-of-lust.json](./384760-memory-of-lust.json) |
 | Memory of Memorie: A Chill Story | 409654 | [409654-memory-of-memorie-a-chill-story.json](./409654-memory-of-memorie-a-chill-story.json) |
 | Memory Of Psycho | 349505 | [349505-memory-of-psycho.json](./349505-memory-of-psycho.json) |
@@ -14778,6 +14780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Golf | 209507 | [209507-mini-golf.json](./209507-mini-golf.json) |
 | Mini Golf | 246469 | [246469-mini-golf.json](./246469-mini-golf.json) |
 | Mini Golf | 419738 | [419738-mini-golf.json](./419738-mini-golf.json) |
+| Mini Golf | 432037 | [432037-mini-golf.json](./432037-mini-golf.json) |
 | Mini Golf | 56823 | [56823-mini-golf.json](./56823-mini-golf.json) |
 | Mini Golf & Pool Bundle | 231040 | [231040-mini-golf-and-pool-bundle.json](./231040-mini-golf-and-pool-bundle.json) |
 | Mini Golf 18 | 106515 | [106515-mini-golf-18.json](./106515-mini-golf-18.json) |
@@ -19702,6 +19705,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | More Zombies | 234905 | [234905-more-zombies.json](./234905-more-zombies.json) |
 | More/Less | 351044 | [351044-more-less.json](./351044-more-less.json) |
 | Moreau | 111347 | [111347-moreau.json](./111347-moreau.json) |
+| MoreLife Simulator | 432034 | [432034-morelife-simulator.json](./432034-morelife-simulator.json) |
 | Morels | 112394 | [112394-morels.json](./112394-morels.json) |
 | Morels: Homestead | 196373 | [196373-morels-homestead.json](./196373-morels-homestead.json) |
 | Morels: Out of this World | 400984 | [400984-morels-out-of-this-world.json](./400984-morels-out-of-this-world.json) |
