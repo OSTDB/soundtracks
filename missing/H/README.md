@@ -13814,6 +13814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunger Lane | 403687 | [403687-hunger-lane.json](./403687-hunger-lane.json) |
 | Hunger of The Elder Slime | 180846 | [180846-hunger-of-the-elder-slime.json](./180846-hunger-of-the-elder-slime.json) |
 | Hunger Tower | 123710 | [123710-hunger-tower.json](./123710-hunger-tower.json) |
+| Hungerillion | 432065 | [432065-hungerillion.json](./432065-hungerillion.json) |
 | Hungover | 131792 | [131792-hungover.json](./131792-hungover.json) |
 | Hungribles | 419697 | [419697-hungribles.json](./419697-hungribles.json) |
 | Hungrities | 386695 | [386695-hungrities.json](./386695-hungrities.json) |
