@@ -1216,6 +1216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jen Burger Restaurant | 104364 | [104364-jen-burger-restaurant.json](./104364-jen-burger-restaurant.json) |
 | Jen Saves Ben | 223704 | [223704-jen-saves-ben.json](./223704-jen-saves-ben.json) |
 | Jendo: Origins | 161323 | [161323-jendo-origins.json](./161323-jendo-origins.json) |
+| Jenes15: The Legacyquel | 432140 | [432140-jenes15-the-legacyquel.json](./432140-jenes15-the-legacyquel.json) |
 | Jenesis | 141115 | [141115-jenesis.json](./141115-jenesis.json) |
 | Jenga | 91317 | [91317-jenga.json](./91317-jenga.json) |
 | Jenga Cat | 336649 | [336649-jenga-cat.json](./336649-jenga-cat.json) |
@@ -2643,6 +2644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joe Blade II | 45243 | [45243-joe-blade-ii.json](./45243-joe-blade-ii.json) |
 | Joe Blade III | 45242 | [45242-joe-blade-iii.json](./45242-joe-blade-iii.json) |
 | Joe Blunt Up In Smoke | 123507 | [123507-joe-blunt-up-in-smoke.json](./123507-joe-blunt-up-in-smoke.json) |
+| Joe Cable | 432110 | [432110-joe-cable.json](./432110-joe-cable.json) |
 | Joe Danger | 11240 | [11240-joe-danger.json](./11240-joe-danger.json) |
 | Joe Danger 2: The Movie | 11241 | [11241-joe-danger-2-the-movie.json](./11241-joe-danger-2-the-movie.json) |
 | Joe Danger 2: The Movie - Undead Movie Pack | 226866 | [226866-joe-danger-2-the-movie-undead-movie-pack.json](./226866-joe-danger-2-the-movie-undead-movie-pack.json) |
