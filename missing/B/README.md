@@ -1959,7 +1959,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Balloon Rescue | 67699 | [67699-balloon-rescue.json](./67699-balloon-rescue.json) |
 | Balloon Ride | 412625 | [412625-balloon-ride.json](./412625-balloon-ride.json) |
 | Balloon Saga | 171135 | [171135-balloon-saga.json](./171135-balloon-saga.json) |
-| Balloon Saga | 41912 | [41912-balloon-saga.json](./41912-balloon-saga.json) |
 | Balloon Slider Mania | 307371 | [307371-balloon-slider-mania.json](./307371-balloon-slider-mania.json) |
 | Balloon Smash | 130693 | [130693-balloon-smash.json](./130693-balloon-smash.json) |
 | Balloon Star | 368980 | [368980-balloon-star.json](./368980-balloon-star.json) |
@@ -4515,7 +4514,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle of Kings | 101591 | [101591-battle-of-kings.json](./101591-battle-of-kings.json) |
 | Battle of Luzon 1945 | 103530 | [103530-battle-of-luzon-1945.json](./103530-battle-of-luzon-1945.json) |
 | Battle of Orion 10: First contact | 235474 | [235474-battle-of-orion-10-first-contact.json](./235474-battle-of-orion-10-first-contact.json) |
-| Battle of Painters | 37403 | [37403-battle-of-painters.json](./37403-battle-of-painters.json) |
 | Battle of Pirates | 426039 | [426039-battle-of-pirates.json](./426039-battle-of-pirates.json) |
 | Battle of Pirates: Legend Return | 194147 | [194147-battle-of-pirates-legend-return.json](./194147-battle-of-pirates-legend-return.json) |
 | Battle of Plans | 417500 | [417500-battle-of-plans.json](./417500-battle-of-plans.json) |
@@ -4694,7 +4692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Strike | 404526 | [404526-battle-strike.json](./404526-battle-strike.json) |
 | Battle Strike World War | 169103 | [169103-battle-strike-world-war.json](./169103-battle-strike-world-war.json) |
 | Battle Submarine | 38185 | [38185-battle-submarine.json](./38185-battle-submarine.json) |
-| Battle Summoners | 36522 | [36522-battle-summoners.json](./36522-battle-summoners.json) |
 | Battle Summoners VR Basic | 104190 | [104190-battle-summoners-vr-basic.json](./104190-battle-summoners-vr-basic.json) |
 | Battle Support | 197261 | [197261-battle-support.json](./197261-battle-support.json) |
 | Battle Support | 336727 | [336727-battle-support.json](./336727-battle-support.json) |
@@ -7625,7 +7622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bermuda Triangle | 22557 | [22557-bermuda-triangle.json](./22557-bermuda-triangle.json) |
 | Bermuda Triangle | 81493 | [81493-bermuda-triangle.json](./81493-bermuda-triangle.json) |
 | Bermuda Triangle: Saving the Coral | 67391 | [67391-bermuda-triangle-saving-the-coral.json](./67391-bermuda-triangle-saving-the-coral.json) |
-| Bermuda: Lost Survival | 43365 | [43365-bermuda-lost-survival.json](./43365-bermuda-lost-survival.json) |
 | Bermudes | 185089 | [185089-bermudes.json](./185089-bermudes.json) |
 | Bernackels' Shoggoth | 75267 | [75267-bernackels-shoggoth.json](./75267-bernackels-shoggoth.json) |
 | Bernadette and the Demon Circus | 129449 | [129449-bernadette-and-the-demon-circus.json](./129449-bernadette-and-the-demon-circus.json) |
@@ -12285,7 +12281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlockJump | 273822 | [273822-blockjump.json](./273822-blockjump.json) |
 | Blockland | 7591 | [7591-blockland.json](./7591-blockland.json) |
 | Blockland Rebuilt | 341728 | [341728-blockland-rebuilt.json](./341728-blockland-rebuilt.json) |
-| Blockle | 36497 | [36497-blockle.json](./36497-blockle.json) |
 | BlockLock | 167468 | [167468-blocklock.json](./167468-blocklock.json) |
 | Blocklords | 262888 | [262888-blocklords.json](./262888-blocklords.json) |
 | Blockman | 61933 | [61933-blockman.json](./61933-blockman.json) |
@@ -15165,7 +15160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boom Voyage | 288112 | [288112-boom-voyage.json](./288112-boom-voyage.json) |
 | Boom Wars | 188436 | [188436-boom-wars.json](./188436-boom-wars.json) |
 | Boom Zoo | 297226 | [297226-boom-zoo.json](./297226-boom-zoo.json) |
-| Boom-Bahh | 43537 | [43537-boom-bahh.json](./43537-boom-bahh.json) |
 | Boom-Bap!! | 393739 | [393739-boom-bap.json](./393739-boom-bap.json) |
 | Boom-Shaka-Laka! | 281962 | [281962-boom-shaka-laka.json](./281962-boom-shaka-laka.json) |
 | Boom: Defense of Abydos | 393202 | [393202-boom-defense-of-abydos.json](./393202-boom-defense-of-abydos.json) |
@@ -19944,7 +19938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bullet Noir | 317536 | [317536-bullet-noir.json](./317536-bullet-noir.json) |
 | Bullet of Armor | 370589 | [370589-bullet-of-armor.json](./370589-bullet-of-armor.json) |
 | Bullet Ouroboros | 391646 | [391646-bullet-ouroboros.json](./391646-bullet-ouroboros.json) |
-| Bullet Party | 43075 | [43075-bullet-party.json](./43075-bullet-party.json) |
 | Bullet Party 2 | 174999 | [174999-bullet-party-2.json](./174999-bullet-party-2.json) |
 | Bullet Priest | 219732 | [219732-bullet-priest.json](./219732-bullet-priest.json) |
 | Bullet Quest | 199461 | [199461-bullet-quest.json](./199461-bullet-quest.json) |
