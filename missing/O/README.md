@@ -1502,6 +1502,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oil.exe | 407889 | [407889-oil-exe.json](./407889-oil-exe.json) |
 | Oil's Well | 24392 | [24392-oils-well.json](./24392-oils-well.json) |
 | Oil's Well | 40901 | [40901-oils-well.json](./40901-oils-well.json) |
+| Oilbird | 431915 | [431915-oilbird.json](./431915-oilbird.json) |
 | Oilcap | 131046 | [131046-oilcap.json](./131046-oilcap.json) |
 | Oiled | 101361 | [101361-oiled.json](./101361-oiled.json) |
 | Oiligarchy | 101735 | [101735-oiligarchy.json](./101735-oiligarchy.json) |
@@ -3951,6 +3952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Bodycam | 316848 | [316848-operation-bodycam.json](./316848-operation-bodycam.json) |
 | Operation Breadcrumbs | 291805 | [291805-operation-breadcrumbs.json](./291805-operation-breadcrumbs.json) |
 | Operation Breakout | 30839 | [30839-operation-breakout.json](./30839-operation-breakout.json) |
+| Operation Bust Expansion: Summer Vacation | 431979 | [431979-operation-bust-expansion-summer-vacation.json](./431979-operation-bust-expansion-summer-vacation.json) |
 | Operation C | 11522 | [11522-operation-c.json](./11522-operation-c.json) |
 | Operation Carnage | 72257 | [72257-operation-carnage.json](./72257-operation-carnage.json) |
 | Operation Caucasus | 369475 | [369475-operation-caucasus.json](./369475-operation-caucasus.json) |
@@ -4700,6 +4702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orebody: Sand Ripples | 304241 | [304241-orebody-sand-ripples.json](./304241-orebody-sand-ripples.json) |
 | Orebound | 316787 | [316787-orebound.json](./316787-orebound.json) |
 | Orecatraz | 431010 | [431010-orecatraz.json](./431010-orecatraz.json) |
+| Oredle | 431992 | [431992-oredle.json](./431992-oredle.json) |
 | Oreflux | 373331 | [373331-oreflux.json](./373331-oreflux.json) |
 | Oregon | 213729 | [213729-oregon.json](./213729-oregon.json) |
 | Oregon Trail II | 47099 | [47099-oregon-trail-ii.json](./47099-oregon-trail-ii.json) |
