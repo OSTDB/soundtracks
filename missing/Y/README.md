@@ -317,7 +317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YangBo Adventure | 81622 | [81622-yangbo-adventure.json](./81622-yangbo-adventure.json) |
 | Yangshuo Invasion | 321368 | [321368-yangshuo-invasion.json](./321368-yangshuo-invasion.json) |
 | Yánhuáng Dàlù | 130150 | [130150-yanhuang-dalu.json](./130150-yanhuang-dalu.json) |
-| Yankai's Peak. | 43515 | [43515-yankais-peak.json](./43515-yankais-peak.json) |
 | Yankai's Triangle | 25950 | [25950-yankais-triangle.json](./25950-yankais-triangle.json) |
 | Yankee Rabbits | 367827 | [367827-yankee-rabbits.json](./367827-yankee-rabbits.json) |
 | Yanny vs. Laurel | 102705 | [102705-yanny-vs-laurel.json](./102705-yanny-vs-laurel.json) |
@@ -1686,7 +1685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Sinclair Magnificent 7 July 1991 | 71389 | [71389-your-sinclair-magnificent-7-july-1991.json](./71389-your-sinclair-magnificent-7-july-1991.json) |
 | Your Sister's Drown'd, Laertes | 135302 | [135302-your-sisters-drownd-laertes.json](./135302-your-sisters-drownd-laertes.json) |
 | Your Sisters | 367899 | [367899-your-sisters.json](./367899-your-sisters.json) |
-| Your Smile Beyond Twilight | 41906 | [41906-your-smile-beyond-twilight.json](./41906-your-smile-beyond-twilight.json) |
 | Your Spaceport! | 250681 | [250681-your-spaceport.json](./250681-your-spaceport.json) |
 | Your Spider | 192021 | [192021-your-spider.json](./192021-your-spider.json) |
 | Your Star | 31534 | [31534-your-star.json](./31534-your-star.json) |
@@ -2095,7 +2093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuki's Tale | 114834 | [114834-yukis-tale.json](./114834-yukis-tale.json) |
 | Yuki's Vacation | 73119 | [73119-yukis-vacation.json](./73119-yukis-vacation.json) |
 | Yukibana: Kira | 329903 | [329903-yukibana-kira.json](./329903-yukibana-kira.json) |
-| Yukie: A Japanese Winter Fairy Tale | 37545 | [37545-yukie-a-japanese-winter-fairy-tale.json](./37545-yukie-a-japanese-winter-fairy-tale.json) |
 | Yukigatari | 268662 | [268662-yukigatari.json](./268662-yukigatari.json) |
 | Yukigatari | 268663 | [268663-yukigatari.json](./268663-yukigatari.json) |
 | Yukigatari Renewal | 268664 | [268664-yukigatari-renewal.json](./268664-yukigatari-renewal.json) |
