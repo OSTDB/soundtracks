@@ -682,7 +682,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Narco Strike | 115387 | [115387-narco-strike.json](./115387-narco-strike.json) |
 | Narco Tycoon | 153896 | [153896-narco-tycoon.json](./153896-narco-tycoon.json) |
 | Narco Wars | 263133 | [263133-narco-wars.json](./263133-narco-wars.json) |
-| NarcoGuerra | 50217 | [50217-narcoguerra.json](./50217-narcoguerra.json) |
 | Narcolepsy | 201330 | [201330-narcolepsy.json](./201330-narcolepsy.json) |
 | Narcolepsy | 91415 | [91415-narcolepsy.json](./91415-narcolepsy.json) |
 | Narcoleptic Strata | 360907 | [360907-narcoleptic-strata.json](./360907-narcoleptic-strata.json) |
@@ -2810,7 +2809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Grid | 392205 | [392205-neon-grid.json](./392205-neon-grid.json) |
 | Neon Grid Defenders | 297887 | [297887-neon-grid-defenders.json](./297887-neon-grid-defenders.json) |
 | Neon GT Racing | 428296 | [428296-neon-gt-racing.json](./428296-neon-gt-racing.json) |
-| Neon Hardcore | 51586 | [51586-neon-hardcore.json](./51586-neon-hardcore.json) |
 | Neon Hardcorps | 33429 | [33429-neon-hardcorps.json](./33429-neon-hardcorps.json) |
 | Neon Haze | 152042 | [152042-neon-haze.json](./152042-neon-haze.json) |
 | Neon Hearts City | 331383 | [331383-neon-hearts-city.json](./331383-neon-hearts-city.json) |
@@ -4086,7 +4084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Next Acre | 430141 | [430141-next-acre.json](./430141-next-acre.json) |
 | Next Action Frog | 395933 | [395933-next-action-frog.json](./395933-next-action-frog.json) |
 | Next Business Trip | 347054 | [347054-next-business-trip.json](./347054-next-business-trip.json) |
-| Next Day: Survival | 51495 | [51495-next-day-survival.json](./51495-next-day-survival.json) |
 | Next Door | 148067 | [148067-next-door.json](./148067-next-door.json) |
 | Next Door: An Eternal World | 188411 | [188411-next-door-an-eternal-world.json](./188411-next-door-an-eternal-world.json) |
 | Next Earth: The Journey Trilogy | 149568 | [149568-next-earth-the-journey-trilogy.json](./149568-next-earth-the-journey-trilogy.json) |
@@ -5360,7 +5357,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmares Before Disney | 242467 | [242467-nightmares-before-disney.json](./242467-nightmares-before-disney.json) |
 | Nightmares from the Deep 2: The Siren's Call | 17139 | [17139-nightmares-from-the-deep-2-the-sirens-call.json](./17139-nightmares-from-the-deep-2-the-sirens-call.json) |
 | Nightmares from the Deep 3: Davy Jones | 17140 | [17140-nightmares-from-the-deep-3-davy-jones.json](./17140-nightmares-from-the-deep-3-davy-jones.json) |
-| Nightmares from the Deep Collection | 53419 | [53419-nightmares-from-the-deep-collection.json](./53419-nightmares-from-the-deep-collection.json) |
 | Nightmares from the Deep: A Hidden Object Adventure | 124990 | [124990-nightmares-from-the-deep-a-hidden-object-adventure.json](./124990-nightmares-from-the-deep-a-hidden-object-adventure.json) |
 | Nightmares from the Deep: Cursed Heart | 140247 | [140247-nightmares-from-the-deep-cursed-heart.json](./140247-nightmares-from-the-deep-cursed-heart.json) |
 | Nightmares from the Deep: Cursed Heart - Collector's Edition | 54250 | [54250-nightmares-from-the-deep-cursed-heart-collectors-edition.json](./54250-nightmares-from-the-deep-cursed-heart-collectors-edition.json) |
@@ -6609,7 +6605,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Life: Zombie Survivor | 293872 | [293872-no-life-zombie-survivor.json](./293872-no-life-zombie-survivor.json) |
 | No Light | 150684 | [150684-no-light.json](./150684-no-light.json) |
 | No Light | 155932 | [155932-no-light.json](./155932-no-light.json) |
-| No Lights | 52080 | [52080-no-lights.json](./52080-no-lights.json) |
 | No Lights 2 | 195477 | [195477-no-lights-2.json](./195477-no-lights-2.json) |
 | No Limit Drag Racing 2 | 227370 | [227370-no-limit-drag-racing-2.json](./227370-no-limit-drag-racing-2.json) |
 | No Limite | 140882 | [140882-no-limite.json](./140882-no-limite.json) |
@@ -8755,7 +8750,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Number Match: Number games | 231880 | [231880-number-match-number-games.json](./231880-number-match-number-games.json) |
 | Number Merge Mania | 358289 | [358289-number-merge-mania.json](./358289-number-merge-mania.json) |
 | Number Munchers | 128661 | [128661-number-munchers.json](./128661-number-munchers.json) |
-| Number Munchers | 50339 | [50339-number-munchers.json](./50339-number-munchers.json) |
 | Number Munchers Tribute | 71767 | [71767-number-munchers-tribute.json](./71767-number-munchers-tribute.json) |
 | Number One Fighter | 262892 | [262892-number-one-fighter.json](./262892-number-one-fighter.json) |
 | Number One Kill | 313843 | [313843-number-one-kill.json](./313843-number-one-kill.json) |
