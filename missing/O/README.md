@@ -3936,6 +3936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Abyss: New Tokyo Legacy - Limited Edition | 89916 | [89916-operation-abyss-new-tokyo-legacy-limited-edition.json](./89916-operation-abyss-new-tokyo-legacy-limited-edition.json) |
 | Operation Air Assault 2 | 25507 | [25507-operation-air-assault-2.json](./25507-operation-air-assault-2.json) |
 | Operation Airsoft | 146587 | [146587-operation-airsoft.json](./146587-operation-airsoft.json) |
+| Operation Anti-Robot | 430741 | [430741-operation-anti-robot.json](./430741-operation-anti-robot.json) |
 | Operation Apex | 75498 | [75498-operation-apex.json](./75498-operation-apex.json) |
 | Operation Apocalypse | 23991 | [23991-operation-apocalypse.json](./23991-operation-apocalypse.json) |
 | Operation Area 51 | 123694 | [123694-operation-area-51.json](./123694-operation-area-51.json) |
@@ -4813,7 +4814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Origin of Storms | 276981 | [276981-origin-of-storms.json](./276981-origin-of-storms.json) |
 | Origin of the Magic Book | 404363 | [404363-origin-of-the-magic-book.json](./404363-origin-of-the-magic-book.json) |
 | Origin Online | 139279 | [139279-origin-online.json](./139279-origin-online.json) |
-| Origin Space | 52281 | [52281-origin-space.json](./52281-origin-space.json) |
 | Origin Unknown | 247859 | [247859-origin-unknown.json](./247859-origin-unknown.json) |
 | Origin Wars: Arena | 428256 | [428256-origin-wars-arena.json](./428256-origin-wars-arena.json) |
 | Original | 117226 | [117226-original.json](./117226-original.json) |
@@ -5649,7 +5649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out Fishing | 344699 | [344699-out-fishing.json](./344699-out-fishing.json) |
 | Out for Blood | 276380 | [276380-out-for-blood.json](./276380-out-for-blood.json) |
 | Out for Blood | 418660 | [418660-out-for-blood.json](./418660-out-for-blood.json) |
-| Out for Blood | 50539 | [50539-out-for-blood.json](./50539-out-for-blood.json) |
 | Out For Delivery | 152380 | [152380-out-for-delivery.json](./152380-out-for-delivery.json) |
 | Out From the White | 176452 | [176452-out-from-the-white.json](./176452-out-from-the-white.json) |
 | Out Here | 410555 | [410555-out-here.json](./410555-out-here.json) |
