@@ -1363,7 +1363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales of Frah'Akin | 309783 | [309783-tales-of-frahakin.json](./309783-tales-of-frahakin.json) |
 | Tales of Gaia | 99841 | [99841-tales-of-gaia.json](./99841-tales-of-gaia.json) |
 | Tales of Glacier VR | 57036 | [57036-tales-of-glacier-vr.json](./57036-tales-of-glacier-vr.json) |
-| Tales of Glory | 36618 | [36618-tales-of-glory.json](./36618-tales-of-glory.json) |
 | Tales of Glory 2: Retaliation | 170367 | [170367-tales-of-glory-2-retaliation.json](./170367-tales-of-glory-2-retaliation.json) |
 | Tales Of Glory 3 : Fists of Legend | 384127 | [384127-tales-of-glory-3-fists-of-legend.json](./384127-tales-of-glory-3-fists-of-legend.json) |
 | Tales of Glory 4 : Ragnarök | 432048 | [432048-tales-of-glory-4-ragnarok.json](./432048-tales-of-glory-4-ragnarok.json) |
@@ -2700,7 +2699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tap to Dive | 233090 | [233090-tap-to-dive.json](./233090-tap-to-dive.json) |
 | Tap To Jump On Time 3D | 254389 | [254389-tap-to-jump-on-time-3d.json](./254389-tap-to-jump-on-time-3d.json) |
 | Tap to Merge | 227164 | [227164-tap-to-merge.json](./227164-tap-to-merge.json) |
-| Tap Touch Run | 37422 | [37422-tap-touch-run.json](./37422-tap-touch-run.json) |
 | Tap Toy | 56194 | [56194-tap-toy.json](./56194-tap-toy.json) |
 | Tap Track Heroes | 241864 | [241864-tap-track-heroes.json](./241864-tap-track-heroes.json) |
 | Tap Transcend | 58137 | [58137-tap-transcend.json](./58137-tap-transcend.json) |
@@ -7020,7 +7018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Awesome Adventures of Victor Vector & Yondo: The Hypnotic Harp | 70457 | [70457-the-awesome-adventures-of-victor-vector-and-yondo-the-hypnotic-harp.json](./70457-the-awesome-adventures-of-victor-vector-and-yondo-the-hypnotic-harp.json) |
 | The Awesome Adventures of Victor Vector & Yondo: The Last Dinosaur Egg | 73364 | [73364-the-awesome-adventures-of-victor-vector-and-yondo-the-last-dinosaur-egg.json](./73364-the-awesome-adventures-of-victor-vector-and-yondo-the-last-dinosaur-egg.json) |
 | The Awesome Adventures of Victor Vector & Yondo: The Vampire's Coffin | 70794 | [70794-the-awesome-adventures-of-victor-vector-and-yondo-the-vampires-coffin.json](./70794-the-awesome-adventures-of-victor-vector-and-yondo-the-vampires-coffin.json) |
-| The Awkward Steve Duology | 43117 | [43117-the-awkward-steve-duology.json](./43117-the-awkward-steve-duology.json) |
 | The Axolotl Project | 60022 | [60022-the-axolotl-project.json](./60022-the-axolotl-project.json) |
 | The Axys Adventures: Truth Seeker - Battle Against the Lies | 73052 | [73052-the-axys-adventures-truth-seeker-battle-against-the-lies.json](./73052-the-axys-adventures-truth-seeker-battle-against-the-lies.json) |
 | The Ayna | 405874 | [405874-the-ayna.json](./405874-the-ayna.json) |
@@ -11124,7 +11121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Flayed Man | 329396 | [329396-the-flayed-man.json](./329396-the-flayed-man.json) |
 | The Flea Evolution | 188103 | [188103-the-flea-evolution.json](./188103-the-flea-evolution.json) |
 | The Flea Evolution: Bugaboo | 189151 | [189151-the-flea-evolution-bugaboo.json](./189151-the-flea-evolution-bugaboo.json) |
-| The Fleet | 38720 | [38720-the-fleet.json](./38720-the-fleet.json) |
 | The Fleets of Sol | 34949 | [34949-the-fleets-of-sol.json](./34949-the-fleets-of-sol.json) |
 | The Flesh Beneath | 425103 | [425103-the-flesh-beneath.json](./425103-the-flesh-beneath.json) |
 | The Flesh God | 74187 | [74187-the-flesh-god.json](./74187-the-flesh-god.json) |
@@ -11352,7 +11348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fragment | 120369 | [120369-the-fragment.json](./120369-the-fragment.json) |
 | The Frame on the Wall | 171844 | [171844-the-frame-on-the-wall.json](./171844-the-frame-on-the-wall.json) |
 | The Francy Droo & Friends Collection | 75621 | [75621-the-francy-droo-and-friends-collection.json](./75621-the-francy-droo-and-friends-collection.json) |
-| The Frankenstein Wars | 36955 | [36955-the-frankenstein-wars.json](./36955-the-frankenstein-wars.json) |
 | The Frater Fracas | 300671 | [300671-the-frater-fracas.json](./300671-the-frater-fracas.json) |
 | The Freak Circus | 357521 | [357521-the-freak-circus.json](./357521-the-freak-circus.json) |
 | The Freddy Files | 277284 | [277284-the-freddy-files.json](./277284-the-freddy-files.json) |
@@ -11829,7 +11824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Grafted Gear | 348665 | [348665-the-grafted-gear.json](./348665-the-grafted-gear.json) |
 | The Gramsby Summoning | 203650 | [203650-the-gramsby-summoning.json](./203650-the-gramsby-summoning.json) |
 | The Grand Adventures of Leo | 274376 | [274376-the-grand-adventures-of-leo.json](./274376-the-grand-adventures-of-leo.json) |
-| The Grand Ball | 36496 | [36496-the-grand-ball.json](./36496-the-grand-ball.json) |
 | The Grand Ball: Deluxe Edition | 53741 | [53741-the-grand-ball-deluxe-edition.json](./53741-the-grand-ball-deluxe-edition.json) |
 | The Grand Book Archive: Tidy Up | 415246 | [415246-the-grand-book-archive-tidy-up.json](./415246-the-grand-book-archive-tidy-up.json) |
 | The Grand Canyon VR Experience | 19025 | [19025-the-grand-canyon-vr-experience.json](./19025-the-grand-canyon-vr-experience.json) |
@@ -20349,7 +20343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Tau Ceti Terminus | 154895 | [154895-the-tau-ceti-terminus.json](./154895-the-tau-ceti-terminus.json) |
 | The Tau Experiment | 276144 | [276144-the-tau-experiment.json](./276144-the-tau-experiment.json) |
 | The Tavern | 114607 | [114607-the-tavern.json](./114607-the-tavern.json) |
-| The Tavern | 36596 | [36596-the-tavern.json](./36596-the-tavern.json) |
 | The Tavern In the Woods | 347191 | [347191-the-tavern-in-the-woods.json](./347191-the-tavern-in-the-woods.json) |
 | The Tavern of Magic | 86413 | [86413-the-tavern-of-magic.json](./86413-the-tavern-of-magic.json) |
 | The Tavern Online. | 214767 | [214767-the-tavern-online.json](./214767-the-tavern-online.json) |
@@ -21089,7 +21082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Trip | 287216 | [287216-the-trip.json](./287216-the-trip.json) |
 | The Trip Adventure | 66636 | [66636-the-trip-adventure.json](./66636-the-trip-adventure.json) |
 | The Tripods | 72927 | [72927-the-tripods.json](./72927-the-tripods.json) |
-| The Tritan Initiative | 43077 | [43077-the-tritan-initiative.json](./43077-the-tritan-initiative.json) |
 | The Triumphant Return of Diabolos | 157333 | [157333-the-triumphant-return-of-diabolos.json](./157333-the-triumphant-return-of-diabolos.json) |
 | The Trivia Show | 425731 | [425731-the-trivia-show.json](./425731-the-trivia-show.json) |
 | The Trivial Dead | 145649 | [145649-the-trivial-dead.json](./145649-the-trivial-dead.json) |
@@ -21713,7 +21705,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wall | 272111 | [272111-the-wall.json](./272111-the-wall.json) |
 | The Wall | 333454 | [333454-the-wall.json](./333454-the-wall.json) |
 | The Wall | 402127 | [402127-the-wall.json](./402127-the-wall.json) |
-| The Wall | 40514 | [40514-the-wall.json](./40514-the-wall.json) |
 | The Wall | 94086 | [94086-the-wall.json](./94086-the-wall.json) |
 | The Wall Mustn't Fall | 215793 | [215793-the-wall-mustnt-fall.json](./215793-the-wall-mustnt-fall.json) |
 | The Wall: Medieval Heroes | 108731 | [108731-the-wall-medieval-heroes.json](./108731-the-wall-medieval-heroes.json) |
@@ -23846,7 +23837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Throneheir | 326658 | [326658-throneheir.json](./326658-throneheir.json) |
 | Throrbs | 420208 | [420208-throrbs.json](./420208-throrbs.json) |
 | Throst | 429249 | [429249-throst.json](./429249-throst.json) |
-| Throttle Powah VR | 36976 | [36976-throttle-powah-vr.json](./36976-throttle-powah-vr.json) |
 | Throttle Trace | 399244 | [399244-throttle-trace.json](./399244-throttle-trace.json) |
 | Through | 338969 | [338969-through.json](./338969-through.json) |
 | Through | 94765 | [94765-through.json](./94765-through.json) |
@@ -26469,7 +26459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Timber Slash | 108473 | [108473-timber-slash.json](./108473-timber-slash.json) |
 | Timber Story | 189272 | [189272-timber-story.json](./189272-timber-story.json) |
 | Timber Tales | 291443 | [291443-timber-tales.json](./291443-timber-tales.json) |
-| Timber Tennis | 36619 | [36619-timber-tennis.json](./36619-timber-tennis.json) |
 | Timber Trail | 374638 | [374638-timber-trail.json](./374638-timber-trail.json) |
 | Timber Trails Alpine Puzzle | 358003 | [358003-timber-trails-alpine-puzzle.json](./358003-timber-trails-alpine-puzzle.json) |
 | Timber Trails Alpine Puzzle: Expansion Pack 1 | 358006 | [358006-timber-trails-alpine-puzzle-expansion-pack-1.json](./358006-timber-trails-alpine-puzzle-expansion-pack-1.json) |
@@ -28022,7 +28011,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | To the Hilt | 427695 | [427695-to-the-hilt.json](./427695-to-the-hilt.json) |
 | To the Home | 405478 | [405478-to-the-home.json](./405478-to-the-home.json) |
 | To the Kingdom | 352287 | [352287-to-the-kingdom.json](./352287-to-the-kingdom.json) |
-| To the Light | 36719 | [36719-to-the-light.json](./36719-to-the-light.json) |
 | To The Mars | 264573 | [264573-to-the-mars.json](./264573-to-the-mars.json) |
 | To the Mars! | 59074 | [59074-to-the-mars.json](./59074-to-the-mars.json) |
 | To the Max | 164242 | [164242-to-the-max.json](./164242-to-the-max.json) |
@@ -29536,7 +29524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Snakes | 233082 | [233082-too-many-snakes.json](./233082-too-many-snakes.json) |
 | Too Many Super Shotguns | 251633 | [251633-too-many-super-shotguns.json](./251633-too-many-super-shotguns.json) |
 | Too Many Toys! | 415373 | [415373-too-many-toys.json](./415373-too-many-toys.json) |
-| Too Many Weapons | 37023 | [37023-too-many-weapons.json](./37023-too-many-weapons.json) |
 | Too Many Zombies! | 148610 | [148610-too-many-zombies.json](./148610-too-many-zombies.json) |
 | Too Much Baggage | 420480 | [420480-too-much-baggage.json](./420480-too-much-baggage.json) |
 | Too Much Water | 157879 | [157879-too-much-water.json](./157879-too-much-water.json) |
@@ -36299,7 +36286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trojan | 287583 | [287583-trojan.json](./287583-trojan.json) |
 | Trojan | 298372 | [298372-trojan.json](./298372-trojan.json) |
 | Trojan | 39993 | [39993-trojan.json](./39993-trojan.json) |
-| Trojan Inc. | 40450 | [40450-trojan-inc.json](./40450-trojan-inc.json) |
 | Trojan Legend | 345945 | [345945-trojan-legend.json](./345945-trojan-legend.json) |
 | Trojka | 410639 | [410639-trojka.json](./410639-trojka.json) |
 | Trolddom | 321632 | [321632-trolddom.json](./321632-trolddom.json) |
@@ -36816,7 +36802,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | True Abstraction: Rewind | 264538 | [264538-true-abstraction-rewind.json](./264538-true-abstraction-rewind.json) |
 | True Backrooms | 288557 | [288557-true-backrooms.json](./288557-true-backrooms.json) |
 | True Beauty | 242019 | [242019-true-beauty.json](./242019-true-beauty.json) |
-| True Blades | 36725 | [36725-true-blades.json](./36725-true-blades.json) |
 | True Bliss | 35448 | [35448-true-bliss.json](./35448-true-bliss.json) |
 | True Blood: The Karthanian Ultimatum | 312810 | [312810-true-blood-the-karthanian-ultimatum.json](./312810-true-blood-the-karthanian-ultimatum.json) |
 | True Boxing VR | 263732 | [263732-true-boxing-vr.json](./263732-true-boxing-vr.json) |
