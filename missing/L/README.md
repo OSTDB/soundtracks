@@ -1593,6 +1593,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Hope Sniper | 208218 | [208218-last-hope-sniper.json](./208218-last-hope-sniper.json) |
 | Last Hope Z - VR | 117822 | [117822-last-hope-z-vr.json](./117822-last-hope-z-vr.json) |
 | Last Hope: Pink Bullets | 45817 | [45817-last-hope-pink-bullets.json](./45817-last-hope-pink-bullets.json) |
+| Last Hope: Zombie Autobattler | 430746 | [430746-last-hope-zombie-autobattler.json](./430746-last-hope-zombie-autobattler.json) |
 | Last Hopeless | 255991 | [255991-last-hopeless.json](./255991-last-hopeless.json) |
 | Last Hour | 192175 | [192175-last-hour.json](./192175-last-hour.json) |
 | Last Hour of an Epic to the Moon RPG | 274905 | [274905-last-hour-of-an-epic-to-the-moon-rpg.json](./274905-last-hour-of-an-epic-to-the-moon-rpg.json) |
@@ -1785,7 +1786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Sinner | 187164 | [187164-last-sinner.json](./187164-last-sinner.json) |
 | Last Slice | 131674 | [131674-last-slice.json](./131674-last-slice.json) |
 | Last Solace | 417027 | [417027-last-solace.json](./417027-last-solace.json) |
-| Last Soldier | 52270 | [52270-last-soldier.json](./52270-last-soldier.json) |
 | Last Soul | 142925 | [142925-last-soul.json](./142925-last-soul.json) |
 | Last Soul | 343776 | [343776-last-soul.json](./343776-last-soul.json) |
 | Last Souls | 195971 | [195971-last-souls.json](./195971-last-souls.json) |
@@ -6261,7 +6261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Line Rider 2: Unbound | 4972 | [4972-line-rider-2-unbound.json](./4972-line-rider-2-unbound.json) |
 | Line Rider iRide | 92355 | [92355-line-rider-iride.json](./92355-line-rider-iride.json) |
 | Line Rider JavaScript | 58115 | [58115-line-rider-javascript.json](./58115-line-rider-javascript.json) |
-| Line Rider: Freestyle | 54163 | [54163-line-rider-freestyle.json](./54163-line-rider-freestyle.json) |
 | Line Runner 2 | 90401 | [90401-line-runner-2.json](./90401-line-runner-2.json) |
 | Line Simulator | 156857 | [156857-line-simulator.json](./156857-line-simulator.json) |
 | Line Simulator 2020 | 137244 | [137244-line-simulator-2020.json](./137244-line-simulator-2020.json) |
@@ -7756,7 +7755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lobotrypo | 332254 | [332254-lobotrypo.json](./332254-lobotrypo.json) |
 | Lobstar: Arcade Version | 349982 | [349982-lobstar-arcade-version.json](./349982-lobstar-arcade-version.json) |
 | Lobster Bay | 42145 | [42145-lobster-bay.json](./42145-lobster-bay.json) |
-| Lobster Empire | 52769 | [52769-lobster-empire.json](./52769-lobster-empire.json) |
 | Lobster Game | 190469 | [190469-lobster-game.json](./190469-lobster-game.json) |
 | Lobsterbotomy | 182137 | [182137-lobsterbotomy.json](./182137-lobsterbotomy.json) |
 | Lobsterpunk | 369895 | [369895-lobsterpunk.json](./369895-lobsterpunk.json) |
@@ -11521,6 +11519,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunatic Rave 2 | 79901 | [79901-lunatic-rave-2.json](./79901-lunatic-rave-2.json) |
 | Lunatic Viewer: Streamer Girl at Risk | 215979 | [215979-lunatic-viewer-streamer-girl-at-risk.json](./215979-lunatic-viewer-streamer-girl-at-risk.json) |
 | LunaticRave NextWave: Endless Music | 56717 | [56717-lunaticrave-nextwave-endless-music.json](./56717-lunaticrave-nextwave-endless-music.json) |
+| Lunatik | 430727 | [430727-lunatik.json](./430727-lunatik.json) |
 | Lunavania | 317783 | [317783-lunavania.json](./317783-lunavania.json) |
 | Lunavoid | 356023 | [356023-lunavoid.json](./356023-lunavoid.json) |
 | Lunaxxx | 101175 | [101175-lunaxxx.json](./101175-lunaxxx.json) |
@@ -11827,7 +11826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lyantei | 114993 | [114993-lyantei.json](./114993-lyantei.json) |
 | Lyara | 224709 | [224709-lyara.json](./224709-lyara.json) |
 | Lyca | 332032 | [332032-lyca.json](./332032-lyca.json) |
-| Lycah | 51739 | [51739-lycah.json](./51739-lycah.json) |
 | Lycans | 272501 | [272501-lycans.json](./272501-lycans.json) |
 | Lycans 2 | 427096 | [427096-lycans-2.json](./427096-lycans-2.json) |
 | Lycanthorn | 139511 | [139511-lycanthorn.json](./139511-lycanthorn.json) |
