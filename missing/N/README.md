@@ -980,7 +980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nasu-8 | 346300 | [346300-nasu-8.json](./346300-nasu-8.json) |
 | Nasubi | 409910 | [409910-nasubi.json](./409910-nasubi.json) |
 | Nasubi Room | 360622 | [360622-nasubi-room.json](./360622-nasubi-room.json) |
-| Nasway | 37434 | [37434-nasway.json](./37434-nasway.json) |
 | Nat Geo Challenge! Wild Life | 21573 | [21573-nat-geo-challenge-wild-life.json](./21573-nat-geo-challenge-wild-life.json) |
 | Nat Geo Traveler: Sudoku China | 67262 | [67262-nat-geo-traveler-sudoku-china.json](./67262-nat-geo-traveler-sudoku-china.json) |
 | Natação | 359760 | [359760-natacao.json](./359760-natacao.json) |
@@ -6416,7 +6415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitroneers | 120021 | [120021-nitroneers.json](./120021-nitroneers.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel | 13552 | [13552-nitroplus-blasterz-heroines-infinite-duel.json](./13552-nitroplus-blasterz-heroines-infinite-duel.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Limited Edition | 167134 | [167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json](./167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json) |
-| NitroRage | 40703 | [40703-nitrorage.json](./40703-nitrorage.json) |
 | Nitrous Firetruck | 236458 | [236458-nitrous-firetruck.json](./236458-nitrous-firetruck.json) |
 | Nitrous Fury | 385085 | [385085-nitrous-fury.json](./385085-nitrous-fury.json) |
 | Nitroverse | 189806 | [189806-nitroverse.json](./189806-nitroverse.json) |
