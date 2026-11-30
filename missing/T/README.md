@@ -72,6 +72,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ta ga Tame ni Oni wa Naku | 163357 | [163357-ta-ga-tame-ni-oni-wa-naku.json](./163357-ta-ga-tame-ni-oni-wa-naku.json) |
 | Ta ga tame no Alchemist | 216212 | [216212-ta-ga-tame-no-alchemist.json](./216212-ta-ga-tame-no-alchemist.json) |
 | Ta Mère En Slip | 281799 | [281799-ta-mere-en-slip.json](./281799-ta-mere-en-slip.json) |
+| Tā Shuō Shān Yǔ Yù Lái | 432042 | [432042-ta-shuo-shan-yu-yu-lai.json](./432042-ta-shuo-shan-yu-yu-lai.json) |
 | Taaltris | 94699 | [94699-taaltris.json](./94699-taaltris.json) |
 | Taarradhin | 57179 | [57179-taarradhin.json](./57179-taarradhin.json) |
 | Tab + Notch | 401091 | [401091-tab-notch.json](./401091-tab-notch.json) |
@@ -1365,6 +1366,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales of Glory | 36618 | [36618-tales-of-glory.json](./36618-tales-of-glory.json) |
 | Tales of Glory 2: Retaliation | 170367 | [170367-tales-of-glory-2-retaliation.json](./170367-tales-of-glory-2-retaliation.json) |
 | Tales Of Glory 3 : Fists of Legend | 384127 | [384127-tales-of-glory-3-fists-of-legend.json](./384127-tales-of-glory-3-fists-of-legend.json) |
+| Tales of Glory 4 : Ragnarök | 432048 | [432048-tales-of-glory-4-ragnarok.json](./432048-tales-of-glory-4-ragnarok.json) |
 | Tales of Graces f | 20444 | [20444-tales-of-graces-f.json](./20444-tales-of-graces-f.json) |
 | Tales of Graces F Remastered | 314945 | [314945-tales-of-graces-f-remastered.json](./314945-tales-of-graces-f-remastered.json) |
 | Tales of Graces F Remastered: Deluxe Edition | 324370 | [324370-tales-of-graces-f-remastered-deluxe-edition.json](./324370-tales-of-graces-f-remastered-deluxe-edition.json) |
@@ -3238,6 +3240,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taxinaut | 211889 | [211889-taxinaut.json](./211889-taxinaut.json) |
 | TaxingTiles | 277937 | [277937-taxingtiles.json](./277937-taxingtiles.json) |
 | TaxMan | 19478 | [19478-taxman.json](./19478-taxman.json) |
+| TAXO: Smash Arena | 432013 | [432013-taxo-smash-arena.json](./432013-taxo-smash-arena.json) |
 | Tay Son Dynasty | 256343 | [256343-tay-son-dynasty.json](./256343-tay-son-dynasty.json) |
 | Taya's Alphabet | 195465 | [195465-tayas-alphabet.json](./195465-tayas-alphabet.json) |
 | Taygeta | 271983 | [271983-taygeta.json](./271983-taygeta.json) |
@@ -10034,6 +10037,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ecdysis | 204846 | [204846-the-ecdysis.json](./204846-the-ecdysis.json) |
 | The Echo | 353970 | [353970-the-echo.json](./353970-the-echo.json) |
 | The Echo Escape | 294311 | [294311-the-echo-escape.json](./294311-the-echo-escape.json) |
+| The Echo of MeMe: For You Adrift in the Sea of Reveries | 432020 | [432020-the-echo-of-meme-for-you-adrift-in-the-sea-of-reveries.json](./432020-the-echo-of-meme-for-you-adrift-in-the-sea-of-reveries.json) |
 | The Echo Paradox | 285811 | [285811-the-echo-paradox.json](./285811-the-echo-paradox.json) |
 | The Echo Whispers | 261652 | [261652-the-echo-whispers.json](./261652-the-echo-whispers.json) |
 | The Echoes of Mars | 301841 | [301841-the-echoes-of-mars.json](./301841-the-echoes-of-mars.json) |
@@ -16049,6 +16053,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mine Song But It's In A Playable Doom WAD | 331156 | [331156-the-mine-song-but-its-in-a-playable-doom-wad.json](./331156-the-mine-song-but-its-in-a-playable-doom-wad.json) |
 | The Minecraft tribute game | 46077 | [46077-the-minecraft-tribute-game.json](./46077-the-minecraft-tribute-game.json) |
 | The Miner Digs | 185413 | [185413-the-miner-digs.json](./185413-the-miner-digs.json) |
+| The Miner Was Replaced | 432025 | [432025-the-miner-was-replaced.json](./432025-the-miner-was-replaced.json) |
 | The Miner's Routine | 421317 | [421317-the-miners-routine.json](./421317-the-miners-routine.json) |
 | The Miners | 31215 | [31215-the-miners.json](./31215-the-miners.json) |
 | The Mines of Morseph | 55289 | [55289-the-mines-of-morseph.json](./55289-the-mines-of-morseph.json) |
@@ -17437,6 +17442,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Plan | 11764 | [11764-the-plan.json](./11764-the-plan.json) |
 | The Plane Effect | 143100 | [143100-the-plane-effect.json](./143100-the-plane-effect.json) |
 | The Plane Game | 185483 | [185483-the-plane-game.json](./185483-the-plane-game.json) |
+| The Planet Crafter: Magnetaris | 432040 | [432040-the-planet-crafter-magnetaris.json](./432040-the-planet-crafter-magnetaris.json) |
 | The Planet Crafter: Planet Humble | 317867 | [317867-the-planet-crafter-planet-humble.json](./317867-the-planet-crafter-planet-humble.json) |
 | The Planet Crafter: Toxicity | 373883 | [373883-the-planet-crafter-toxicity.json](./373883-the-planet-crafter-toxicity.json) |
 | The Planet Miner | 424813 | [424813-the-planet-miner.json](./424813-the-planet-miner.json) |
@@ -21964,6 +21970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Whisperer | 240127 | [240127-the-whisperer.json](./240127-the-whisperer.json) |
 | The Whisperer in Darkness | 33700 | [33700-the-whisperer-in-darkness.json](./33700-the-whisperer-in-darkness.json) |
 | The Whispering Bones | 389400 | [389400-the-whispering-bones.json](./389400-the-whispering-bones.json) |
+| The Whispering God Bound Girl | 431995 | [431995-the-whispering-god-bound-girl.json](./431995-the-whispering-god-bound-girl.json) |
 | The Whispering Valley | 161643 | [161643-the-whispering-valley.json](./161643-the-whispering-valley.json) |
 | The Whispering Woods | 335361 | [335361-the-whispering-woods.json](./335361-the-whispering-woods.json) |
 | The Whistle | 270168 | [270168-the-whistle.json](./270168-the-whistle.json) |
