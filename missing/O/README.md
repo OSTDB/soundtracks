@@ -1441,7 +1441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OhMyRace! | 274900 | [274900-ohmyrace.json](./274900-ohmyrace.json) |
 | OhMyWitch! | 266876 | [266876-ohmywitch.json](./266876-ohmywitch.json) |
 | Ohno Odyssey | 23519 | [23519-ohno-odyssey.json](./23519-ohno-odyssey.json) |
-| Ohota Krepkoe | 43102 | [43102-ohota-krepkoe.json](./43102-ohota-krepkoe.json) |
 | Ohr | 35055 | [35055-ohr.json](./35055-ohr.json) |
 | Ohr Oni | 186620 | [186620-ohr-oni.json](./186620-ohr-oni.json) |
 | OhShape | 124406 | [124406-ohshape.json](./124406-ohshape.json) |
@@ -2068,7 +2067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ominous Presence | 252725 | [252725-ominous-presence.json](./252725-ominous-presence.json) |
 | Ominous Recall | 317382 | [317382-ominous-recall.json](./317382-ominous-recall.json) |
 | Ominous Stew | 249022 | [249022-ominous-stew.json](./249022-ominous-stew.json) |
-| Ominous Tales: The Forsaken Isle | 38759 | [38759-ominous-tales-the-forsaken-isle.json](./38759-ominous-tales-the-forsaken-isle.json) |
 | Ominous Tales: The Forsaken Isle - Collector's Edition | 283839 | [283839-ominous-tales-the-forsaken-isle-collectors-edition.json](./283839-ominous-tales-the-forsaken-isle-collectors-edition.json) |
 | Ominous! | 135069 | [135069-ominous.json](./135069-ominous.json) |
 | OminouSushi | 420938 | [420938-ominousushi.json](./420938-ominousushi.json) |
@@ -4577,7 +4575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Order from Caos 2 | 194897 | [194897-order-from-caos-2.json](./194897-order-from-caos-2.json) |
 | Order Land | 222494 | [222494-order-land.json](./222494-order-land.json) |
 | Order matters | 26486 | [26486-order-matters.json](./26486-order-matters.json) |
-| Order No. 227: Not one step back! | 39262 | [39262-order-no-227-not-one-step-back.json](./39262-order-no-227-not-one-step-back.json) |
 | Order of Ataxia: Initial Effects | 54800 | [54800-order-of-ataxia-initial-effects.json](./54800-order-of-ataxia-initial-effects.json) |
 | Order of Battle: Allies Defiant | 154565 | [154565-order-of-battle-allies-defiant.json](./154565-order-of-battle-allies-defiant.json) |
 | Order of Battle: Allies Victorious | 220614 | [220614-order-of-battle-allies-victorious.json](./220614-order-of-battle-allies-victorious.json) |
@@ -5515,7 +5512,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Our Dreadling | 372960 | [372960-our-dreadling.json](./372960-our-dreadling.json) |
 | Our Dying World | 203781 | [203781-our-dying-world.json](./203781-our-dying-world.json) |
 | Our Elusive Suffering | 195686 | [195686-our-elusive-suffering.json](./195686-our-elusive-suffering.json) |
-| Our End of the World | 36889 | [36889-our-end-of-the-world.json](./36889-our-end-of-the-world.json) |
 | Our Ephemeral Nights | 377032 | [377032-our-ephemeral-nights.json](./377032-our-ephemeral-nights.json) |
 | Our Exciting Summer Camp | 343549 | [343549-our-exciting-summer-camp.json](./343549-our-exciting-summer-camp.json) |
 | Our Eyes See No Evil | 361841 | [361841-our-eyes-see-no-evil.json](./361841-our-eyes-see-no-evil.json) |
