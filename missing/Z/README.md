@@ -1805,6 +1805,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Boom | 31608 | [31608-zombie-boom.json](./31608-zombie-boom.json) |
 | Zombie Bowl-O-Rama | 9308 | [9308-zombie-bowl-o-rama.json](./9308-zombie-bowl-o-rama.json) |
 | Zombie Bowl-O-Rama HD | 175226 | [175226-zombie-bowl-o-rama-hd.json](./175226-zombie-bowl-o-rama-hd.json) |
+| Zombie Brain | 432035 | [432035-zombie-brain.json](./432035-zombie-brain.json) |
 | Zombie Brains | 233040 | [233040-zombie-brains.json](./233040-zombie-brains.json) |
 | Zombie Breakdown | 230900 | [230900-zombie-breakdown.json](./230900-zombie-breakdown.json) |
 | Zombie Brigade: No Brain No Gain | 84931 | [84931-zombie-brigade-no-brain-no-gain.json](./84931-zombie-brigade-no-brain-no-gain.json) |
