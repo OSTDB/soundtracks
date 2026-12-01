@@ -830,7 +830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Sonic Quiz V.2 | 328357 | [328357-ultimate-sonic-quiz-v-2.json](./328357-ultimate-sonic-quiz-v-2.json) |
 | Ultimate Sonic Smackdown | 350894 | [350894-ultimate-sonic-smackdown.json](./350894-ultimate-sonic-smackdown.json) |
 | Ultimate Space Battleship | 337525 | [337525-ultimate-space-battleship.json](./337525-ultimate-space-battleship.json) |
-| Ultimate Space Commando | 35963 | [35963-ultimate-space-commando.json](./35963-ultimate-space-commando.json) |
 | Ultimate Sparring | 334077 | [334077-ultimate-sparring.json](./334077-ultimate-sparring.json) |
 | Ultimate Speed Run | 250710 | [250710-ultimate-speed-run.json](./250710-ultimate-speed-run.json) |
 | Ultimate Spider-Man | 200911 | [200911-ultimate-spider-man.json](./200911-ultimate-spider-man.json) |
@@ -1788,7 +1787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undeads | 281913 | [281913-undeads.json](./281913-undeads.json) |
 | Undeads vs. Humans | 192497 | [192497-undeads-vs-humans.json](./192497-undeads-vs-humans.json) |
 | Undeadworld | 223663 | [223663-undeadworld.json](./223663-undeadworld.json) |
-| Undeadz! | 35886 | [35886-undeadz.json](./35886-undeadz.json) |
 | Undecember | 175015 | [175015-undecember.json](./175015-undecember.json) |
 | Undeclaration of Human Rights | 370441 | [370441-undeclaration-of-human-rights.json](./370441-undeclaration-of-human-rights.json) |
 | Undefeatable | 295733 | [295733-undefeatable.json](./295733-undefeatable.json) |
@@ -2578,7 +2576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uninvited | 378915 | [378915-uninvited.json](./378915-uninvited.json) |
 | Uninvited | 8708 | [8708-uninvited.json](./8708-uninvited.json) |
 | Uninvited Guest | 181052 | [181052-uninvited-guest.json](./181052-uninvited-guest.json) |
-| Uninvited: MacVenture Series | 35912 | [35912-uninvited-macventure-series.json](./35912-uninvited-macventure-series.json) |
 | Union | 151048 | [151048-union.json](./151048-union.json) |
 | Union | 226751 | [226751-union.json](./226751-union.json) |
 | Union Arena Tutorial App | 328901 | [328901-union-arena-tutorial-app.json](./328901-union-arena-tutorial-app.json) |
