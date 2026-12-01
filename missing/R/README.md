@@ -6174,6 +6174,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Requiem Aeternam Eden | 150794 | [150794-requiem-aeternam-eden.json](./150794-requiem-aeternam-eden.json) |
 | Requiem For a Lost World | 319910 | [319910-requiem-for-a-lost-world.json](./319910-requiem-for-a-lost-world.json) |
 | Requiem for an Angel | 285384 | [285384-requiem-for-an-angel.json](./285384-requiem-for-an-angel.json) |
+| Requiem for Noodles | 432136 | [432136-requiem-for-noodles.json](./432136-requiem-for-noodles.json) |
 | Requiem Hurts | 22404 | [22404-requiem-hurts.json](./22404-requiem-hurts.json) |
 | Requiem Hurts: Rainy Escape | 22405 | [22405-requiem-hurts-rainy-escape.json](./22405-requiem-hurts-rainy-escape.json) |
 | Requiem Memory | 265584 | [265584-requiem-memory.json](./265584-requiem-memory.json) |
@@ -10536,6 +10537,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robotville: Dawn of Robot AI | 327961 | [327961-robotville-dawn-of-robot-ai.json](./327961-robotville-dawn-of-robot-ai.json) |
 | RobotWar | 25129 | [25129-robotwar.json](./25129-robotwar.json) |
 | Robotz | 405876 | [405876-robotz.json](./405876-robotz.json) |
+| RoboVanRush | 432145 | [432145-robovanrush.json](./432145-robovanrush.json) |
 | RoboVDino | 75314 | [75314-robovdino.json](./75314-robovdino.json) |
 | Robovenger | 192421 | [192421-robovenger.json](./192421-robovenger.json) |
 | RoboVirus | 84288 | [84288-robovirus.json](./84288-robovirus.json) |
