@@ -6290,7 +6290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Over the Hedge: Hammy Goes Nuts! | 358372 | [358372-over-the-hedge-hammy-goes-nuts.json](./358372-over-the-hedge-hammy-goes-nuts.json) |
 | Over the Hedge: Hammy Goes Nuts! | 358374 | [358374-over-the-hedge-hammy-goes-nuts.json](./358374-over-the-hedge-hammy-goes-nuts.json) |
 | Over the Hill | 329124 | [329124-over-the-hill.json](./329124-over-the-hill.json) |
-| Over the Hills and Far Away | 34615 | [34615-over-the-hills-and-far-away.json](./34615-over-the-hills-and-far-away.json) |
 | Over The Horizon | 310818 | [310818-over-the-horizon.json](./310818-over-the-horizon.json) |
 | Over the Monochrome Rainbow featuring Shogo Hamada | 137319 | [137319-over-the-monochrome-rainbow-featuring-shogo-hamada.json](./137319-over-the-monochrome-rainbow-featuring-shogo-hamada.json) |
 | Over the Moon | 184353 | [184353-over-the-moon.json](./184353-over-the-moon.json) |
