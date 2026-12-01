@@ -251,7 +251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dactylus | 268397 | [268397-dactylus.json](./268397-dactylus.json) |
 | Dad | 306167 | [306167-dad.json](./306167-dad.json) |
 | Dad and Me: Super Daddy Punch Hero | 208195 | [208195-dad-and-me-super-daddy-punch-hero.json](./208195-dad-and-me-super-daddy-punch-hero.json) |
-| Dad Beat Dads | 34847 | [34847-dad-beat-dads.json](./34847-dad-beat-dads.json) |
 | Dad Broke the Moon! | 181327 | [181327-dad-broke-the-moon.json](./181327-dad-broke-the-moon.json) |
 | Dad by the Sword | 218687 | [218687-dad-by-the-sword.json](./218687-dad-by-the-sword.json) |
 | Dad Discovers The Internet | 297084 | [297084-dad-discovers-the-internet.json](./297084-dad-discovers-the-internet.json) |
@@ -2235,7 +2234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Stories | 311685 | [311685-dark-stories.json](./311685-dark-stories.json) |
 | Dark Storm | 61490 | [61490-dark-storm.json](./61490-dark-storm.json) |
 | Dark Storm Ascension | 54585 | [54585-dark-storm-ascension.json](./54585-dark-storm-ascension.json) |
-| Dark Storm VR Missions | 34649 | [34649-dark-storm-vr-missions.json](./34649-dark-storm-vr-missions.json) |
 | Dark Stream | 406849 | [406849-dark-stream.json](./406849-dark-stream.json) |
 | Dark Strokes: Sins of the Fathers | 52839 | [52839-dark-strokes-sins-of-the-fathers.json](./52839-dark-strokes-sins-of-the-fathers.json) |
 | Dark Strokes: Sins of the Fathers - Collector's Edition | 52838 | [52838-dark-strokes-sins-of-the-fathers-collectors-edition.json](./52838-dark-strokes-sins-of-the-fathers-collectors-edition.json) |
@@ -4964,7 +4962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadwar: Old Lies | 94730 | [94730-deadwar-old-lies.json](./94730-deadwar-old-lies.json) |
 | Deadwater Saloon | 190136 | [190136-deadwater-saloon.json](./190136-deadwater-saloon.json) |
 | Deadwave | 402845 | [402845-deadwave.json](./402845-deadwave.json) |
-| Deadweight | 34839 | [34839-deadweight.json](./34839-deadweight.json) |
 | DeadWire | 332252 | [332252-deadwire.json](./332252-deadwire.json) |
 | Deadwood Drive | 385302 | [385302-deadwood-drive.json](./385302-deadwood-drive.json) |
 | Deadwood: The Forgotten Curse | 22738 | [22738-deadwood-the-forgotten-curse.json](./22738-deadwood-the-forgotten-curse.json) |
@@ -8411,7 +8408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deserted Island | 343742 | [343742-deserted-island.json](./343742-deserted-island.json) |
 | Deserted: The Story of Peter | 32028 | [32028-deserted-the-story-of-peter.json](./32028-deserted-the-story-of-peter.json) |
 | Deserter | 323940 | [323940-deserter.json](./323940-deserter.json) |
-| Deserter Simulator | 34791 | [34791-deserter-simulator.json](./34791-deserter-simulator.json) |
 | Deserter: Prologue | 364985 | [364985-deserter-prologue.json](./364985-deserter-prologue.json) |
 | DesertLand 2115 | 34350 | [34350-desertland-2115.json](./34350-desertland-2115.json) |
 | Deserto Divino | 334880 | [334880-deserto-divino.json](./334880-deserto-divino.json) |
@@ -15980,7 +15976,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Double Clue: Solitaire Stories | 36501 | [36501-double-clue-solitaire-stories.json](./36501-double-clue-solitaire-stories.json) |
 | Double Clutch | 45710 | [45710-double-clutch.json](./45710-double-clutch.json) |
 | Double Cross | 96135 | [96135-double-cross.json](./96135-double-cross.json) |
-| Double Cubes | 34727 | [34727-double-cubes.json](./34727-double-cubes.json) |
 | Double D Dodgeball | 23043 | [23043-double-d-dodgeball.json](./23043-double-d-dodgeball.json) |
 | Double Damnation | 213981 | [213981-double-damnation.json](./213981-double-damnation.json) |
 | Double Dangerous | 330809 | [330809-double-dangerous.json](./330809-double-dangerous.json) |
@@ -17831,7 +17826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon's Treasure | 236589 | [236589-dragons-treasure.json](./236589-dragons-treasure.json) |
 | Dragon's Valkyrie: Wings of Fire | 337667 | [337667-dragons-valkyrie-wings-of-fire.json](./337667-dragons-valkyrie-wings-of-fire.json) |
 | Dragon's Vengeance | 154047 | [154047-dragons-vengeance.json](./154047-dragons-vengeance.json) |
-| Dragon's Wake | 34533 | [34533-dragons-wake.json](./34533-dragons-wake.json) |
 | Dragon's Wandering Tavern | 153985 | [153985-dragons-wandering-tavern.json](./153985-dragons-wandering-tavern.json) |
 | Dragon's Wrath | 114136 | [114136-dragons-wrath.json](./114136-dragons-wrath.json) |
 | Dragona | 57840 | [57840-dragona.json](./57840-dragona.json) |
