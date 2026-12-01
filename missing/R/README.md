@@ -4840,7 +4840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redemption of the Cat Demon Girl | 275545 | [275545-redemption-of-the-cat-demon-girl.json](./275545-redemption-of-the-cat-demon-girl.json) |
 | Redemption of the Damned | 147345 | [147345-redemption-of-the-damned.json](./147345-redemption-of-the-damned.json) |
 | Redemption Reapers | 228744 | [228744-redemption-reapers.json](./228744-redemption-reapers.json) |
-| Redemption: Eternal Quest | 34754 | [34754-redemption-eternal-quest.json](./34754-redemption-eternal-quest.json) |
 | Redemption: Liar | 65221 | [65221-redemption-liar.json](./65221-redemption-liar.json) |
 | Redemption: The Sin Eternal | 423656 | [423656-redemption-the-sin-eternal.json](./423656-redemption-the-sin-eternal.json) |
 | Redemption: Tyranny of Daetorem | 86315 | [86315-redemption-tyranny-of-daetorem.json](./86315-redemption-tyranny-of-daetorem.json) |
@@ -7704,7 +7703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revolution: Path of a Weaponsmith | 157416 | [157416-revolution-path-of-a-weaponsmith.json](./157416-revolution-path-of-a-weaponsmith.json) |
 | Revolution: The New Cycle | 261096 | [261096-revolution-the-new-cycle.json](./261096-revolution-the-new-cycle.json) |
 | Revolution: The Spark | 143659 | [143659-revolution-the-spark.json](./143659-revolution-the-spark.json) |
-| Revolution: Virtual Playspace | 34829 | [34829-revolution-virtual-playspace.json](./34829-revolution-virtual-playspace.json) |
 | Revolution: War of Independence | 212304 | [212304-revolution-war-of-independence.json](./212304-revolution-war-of-independence.json) |
 | Revolution: Young Mao | 411869 | [411869-revolution-young-mao.json](./411869-revolution-young-mao.json) |
 | Revolution! | 145203 | [145203-revolution.json](./145203-revolution.json) |
@@ -10429,7 +10427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot Unlock | 344139 | [344139-robot-unlock.json](./344139-robot-unlock.json) |
 | Robot Vacuum Simulator 2013 | 61629 | [61629-robot-vacuum-simulator-2013.json](./61629-robot-vacuum-simulator-2013.json) |
 | Robot Vacuum Simulator X | 130370 | [130370-robot-vacuum-simulator-x.json](./130370-robot-vacuum-simulator-x.json) |
-| Robot vs Birds Zombies | 34782 | [34782-robot-vs-birds-zombies.json](./34782-robot-vs-birds-zombies.json) |
 | Robot vs Monsters | 312842 | [312842-robot-vs-monsters.json](./312842-robot-vs-monsters.json) |
 | Robot vs. | 256027 | [256027-robot-vs.json](./256027-robot-vs.json) |
 | Robot Wants Fishy | 142207 | [142207-robot-wants-fishy.json](./142207-robot-wants-fishy.json) |
