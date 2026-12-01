@@ -2278,7 +2278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warriorlock | 180093 | [180093-warriorlock.json](./180093-warriorlock.json) |
 | Warriors | 377151 | [377151-warriors.json](./377151-warriors.json) |
 | Warriors | 417157 | [417157-warriors.json](./417157-warriors.json) |
-| Warriors & Castles | 35200 | [35200-warriors-and-castles.json](./35200-warriors-and-castles.json) |
 | Warriors & Mages | 173270 | [173270-warriors-and-mages.json](./173270-warriors-and-mages.json) |
 | Warriors All-Stars: Treasure Box | 212334 | [212334-warriors-all-stars-treasure-box.json](./212334-warriors-all-stars-treasure-box.json) |
 | Warriors Heaven | 150991 | [150991-warriors-heaven.json](./150991-warriors-heaven.json) |
@@ -3065,7 +3064,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Way of Boy | 125099 | [125099-way-of-boy.json](./125099-way-of-boy.json) |
 | Way of Boy: Another Way | 132672 | [132672-way-of-boy-another-way.json](./132672-way-of-boy-another-way.json) |
 | Way of Defector: Kim Eun-sim | 159599 | [159599-way-of-defector-kim-eun-sim.json](./159599-way-of-defector-kim-eun-sim.json) |
-| Way of Gold and Steel | 35179 | [35179-way-of-gold-and-steel.json](./35179-way-of-gold-and-steel.json) |
 | Way of Hero | 29722 | [29722-way-of-hero.json](./29722-way-of-hero.json) |
 | Way of Heroes | 159839 | [159839-way-of-heroes.json](./159839-way-of-heroes.json) |
 | Way of Madness | 371261 | [371261-way-of-madness.json](./371261-way-of-madness.json) |
@@ -3502,7 +3500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weather Lord: Legendary Hero - Collector's Edition | 32114 | [32114-weather-lord-legendary-hero-collectors-edition.json](./32114-weather-lord-legendary-hero-collectors-edition.json) |
 | Weather Lord: Royal Holidays | 53917 | [53917-weather-lord-royal-holidays.json](./53917-weather-lord-royal-holidays.json) |
 | Weather Lord: Royal Holidays - Collector's Edition | 30117 | [30117-weather-lord-royal-holidays-collectors-edition.json](./30117-weather-lord-royal-holidays-collectors-edition.json) |
-| Weather Lord: The Successor's Path | 35444 | [35444-weather-lord-the-successors-path.json](./35444-weather-lord-the-successors-path.json) |
 | Weather Report | 362919 | [362919-weather-report.json](./362919-weather-report.json) |
 | Weather the Storm | 377109 | [377109-weather-the-storm.json](./377109-weather-the-storm.json) |
 | Weathered | 62827 | [62827-weathered.json](./62827-weathered.json) |
@@ -7295,7 +7292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wish of Abyss Dungeon | 195143 | [195143-wish-of-abyss-dungeon.json](./195143-wish-of-abyss-dungeon.json) |
 | Wish Of Hers | 385744 | [385744-wish-of-hers.json](./385744-wish-of-hers.json) |
 | Wish on this Flower | 360611 | [360611-wish-on-this-flower.json](./360611-wish-on-this-flower.json) |
-| Wish Project | 35307 | [35307-wish-project.json](./35307-wish-project.json) |
 | Wish Ready Go! | 330667 | [330667-wish-ready-go.json](./330667-wish-ready-go.json) |
 | Wish Stone: Nonogram | 312363 | [312363-wish-stone-nonogram.json](./312363-wish-stone-nonogram.json) |
 | Wish Talk | 196901 | [196901-wish-talk.json](./196901-wish-talk.json) |
@@ -8386,7 +8382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonderbook: Diggs Nightcrawler | 25090 | [25090-wonderbook-diggs-nightcrawler.json](./25090-wonderbook-diggs-nightcrawler.json) |
 | Wonderbook: Walking with Dinosaurs | 25089 | [25089-wonderbook-walking-with-dinosaurs.json](./25089-wonderbook-walking-with-dinosaurs.json) |
 | Wonderbox: The Adventure Maker | 142352 | [142352-wonderbox-the-adventure-maker.json](./142352-wonderbox-the-adventure-maker.json) |
-| WonderCat Adventures | 34924 | [34924-wondercat-adventures.json](./34924-wondercat-adventures.json) |
 | WonderCell | 274868 | [274868-wondercell.json](./274868-wondercell.json) |
 | WonderEnd 0 | 341258 | [341258-wonderend-0.json](./341258-wonderend-0.json) |
 | Wonderers: Eternal World | 194056 | [194056-wonderers-eternal-world.json](./194056-wonderers-eternal-world.json) |
@@ -8486,7 +8481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonka's World of Candy | 112151 | [112151-wonkas-world-of-candy.json](./112151-wonkas-world-of-candy.json) |
 | WonkaZoid: Oompa Candy Flip | 313237 | [313237-wonkazoid-oompa-candy-flip.json](./313237-wonkazoid-oompa-candy-flip.json) |
 | WonkaZoid: Shockball Showdown | 313238 | [313238-wonkazoid-shockball-showdown.json](./313238-wonkazoid-shockball-showdown.json) |
-| Wonky Pigeon! | 35413 | [35413-wonky-pigeon.json](./35413-wonky-pigeon.json) |
 | Wonky Ship | 59821 | [59821-wonky-ship.json](./59821-wonky-ship.json) |
 | Wonky Ship: Black Hole Down | 168322 | [168322-wonky-ship-black-hole-down.json](./168322-wonky-ship-black-hole-down.json) |
 | Wonky Wizard | 181006 | [181006-wonky-wizard.json](./181006-wonky-wizard.json) |
@@ -8949,7 +8943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Wise | 157723 | [157723-word-wise.json](./157723-word-wise.json) |
 | Word Wiz | 370359 | [370359-word-wiz.json](./370359-word-wiz.json) |
 | Word Wizard 3D | 84937 | [84937-word-wizard-3d.json](./84937-word-wizard-3d.json) |
-| Word Wonders: The Tower of Babel | 35465 | [35465-word-wonders-the-tower-of-babel.json](./35465-word-wonders-the-tower-of-babel.json) |
 | Word World | 235029 | [235029-word-world.json](./235029-word-world.json) |
 | Word Worm | 229344 | [229344-word-worm.json](./229344-word-worm.json) |
 | Word Worm | 361732 | [361732-word-worm.json](./361732-word-worm.json) |
@@ -9958,7 +9951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World War Doh | 110291 | [110291-world-war-doh.json](./110291-world-war-doh.json) |
 | World War Heroes | 82962 | [82962-world-war-heroes.json](./82962-world-war-heroes.json) |
 | World War Heroes: WW2 FPS Shooter! | 96747 | [96747-world-war-heroes-ww2-fps-shooter.json](./96747-world-war-heroes-ww2-fps-shooter.json) |
-| World War I | 35439 | [35439-world-war-i.json](./35439-world-war-i.json) |
 | World War I: The Great War | 23745 | [23745-world-war-i-the-great-war.json](./23745-world-war-i-the-great-war.json) |
 | World War II Armored Recon | 351508 | [351508-world-war-ii-armored-recon.json](./351508-world-war-ii-armored-recon.json) |
 | World War II City Rebirth Tycoon | 322400 | [322400-world-war-ii-city-rebirth-tycoon.json](./322400-world-war-ii-city-rebirth-tycoon.json) |
