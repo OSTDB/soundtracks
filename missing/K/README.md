@@ -6389,7 +6389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Korunu Kopia: Fushigi no Sumu Machi | 135895 | [135895-korunu-kopia-fushigi-no-sumu-machi.json](./135895-korunu-kopia-fushigi-no-sumu-machi.json) |
 | Korvae in Space | 55339 | [55339-korvae-in-space.json](./55339-korvae-in-space.json) |
 | Korvux | 102909 | [102909-korvux.json](./102909-korvux.json) |
-| Korwin the Game | 35114 | [35114-korwin-the-game.json](./35114-korwin-the-game.json) |
 | Koryuu no Mimi | 42385 | [42385-koryuu-no-mimi.json](./42385-koryuu-no-mimi.json) |
 | Korza Motor | 335982 | [335982-korza-motor.json](./335982-korza-motor.json) |
 | Kosaka-san: Remaster | 283066 | [283066-kosaka-san-remaster.json](./283066-kosaka-san-remaster.json) |
@@ -6649,7 +6648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kram | 46878 | [46878-kram.json](./46878-kram.json) |
 | Kram Keep | 177209 | [177209-kram-keep.json](./177209-kram-keep.json) |
 | Kramer Hentai Adventure 3 | 138588 | [138588-kramer-hentai-adventure-3.json](./138588-kramer-hentai-adventure-3.json) |
-| Kramora's Shadow | 35192 | [35192-kramoras-shadow.json](./35192-kramoras-shadow.json) |
 | Krampen | 257203 | [257203-krampen.json](./257203-krampen.json) |
 | Krampus | 25317 | [25317-krampus.json](./25317-krampus.json) |
 | Krampus | 427933 | [427933-krampus.json](./427933-krampus.json) |
