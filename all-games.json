@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T01:46:01.097Z",
-  "total_soundtracks": 3993,
+  "generated_at": "2026-12-01T04:35:55.658Z",
+  "total_soundtracks": 3994,
   "games": [
     {
       "igdb_id": 292844,
@@ -11290,6 +11290,20 @@
           "album_name": "DEVIL MAY CRY 5 Original SoundTrack",
           "spotify_url": "https://open.spotify.com/album/57bqKQ5YarXCm4BB9dwBOW",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 35663,
+      "game_name": "Devouring Stars",
+      "game_url": "https://ostdb.net/games/devouring-stars",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731c0d7a610a929ba52b40e5df",
+      "albums": [
+        {
+          "album_name": "Devouring Stars - Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0saAgxJDjvhKQta2cnsyCK",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
