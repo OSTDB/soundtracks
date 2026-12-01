@@ -4345,6 +4345,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbis Fugae | 129613 | [129613-orbis-fugae.json](./129613-orbis-fugae.json) |
 | Orbis Multiplex | 176625 | [176625-orbis-multiplex.json](./176625-orbis-multiplex.json) |
 | Orbis Sepia: The End of Worlds | 168582 | [168582-orbis-sepia-the-end-of-worlds.json](./168582-orbis-sepia-the-end-of-worlds.json) |
+| Orbis: God Simulator | 431730 | [431730-orbis-god-simulator.json](./431730-orbis-god-simulator.json) |
 | Orbisia | 197129 | [197129-orbisia.json](./197129-orbisia.json) |
 | Orbit | 237266 | [237266-orbit.json](./237266-orbit.json) |
 | Orbit | 309933 | [309933-orbit.json](./309933-orbit.json) |
@@ -4442,7 +4443,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbiterrion | 153359 | [153359-orbiterrion.json](./153359-orbiterrion.json) |
 | OrbitFix | 406966 | [406966-orbitfix.json](./406966-orbitfix.json) |
 | Orbitmine | 398502 | [398502-orbitmine.json](./398502-orbitmine.json) |
-| Orbitor | 36074 | [36074-orbitor.json](./36074-orbitor.json) |
 | Orbitous | 362383 | [362383-orbitous.json](./362383-orbitous.json) |
 | OrbiTower | 404603 | [404603-orbitower.json](./404603-orbitower.json) |
 | Orbitron | 120146 | [120146-orbitron.json](./120146-orbitron.json) |
