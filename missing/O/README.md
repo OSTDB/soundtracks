@@ -3766,7 +3766,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Opal's Quest | 64917 | [64917-opals-quest.json](./64917-opals-quest.json) |
 | Opaldune | 288787 | [288787-opaldune.json](./288787-opaldune.json) |
 | Opalescence | 211049 | [211049-opalescence.json](./211049-opalescence.json) |
-| Opaline | 35246 | [35246-opaline.json](./35246-opaline.json) |
 | Opaloid Kingdom | 226025 | [226025-opaloid-kingdom.json](./226025-opaloid-kingdom.json) |
 | Ope | 129840 | [129840-ope.json](./129840-ope.json) |
 | Opec Idle | 168041 | [168041-opec-idle.json](./168041-opec-idle.json) |
@@ -4485,7 +4484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbyss | 343264 | [343264-orbyss.json](./343264-orbyss.json) |
 | Orbz | 80044 | [80044-orbz.json](./80044-orbz.json) |
 | Orc and Hypnotized Femdogs | 98543 | [98543-orc-and-hypnotized-femdogs.json](./98543-orc-and-hypnotized-femdogs.json) |
-| Orc Assault | 35218 | [35218-orc-assault.json](./35218-orc-assault.json) |
 | Orc Attack | 23944 | [23944-orc-attack.json](./23944-orc-attack.json) |
 | Orc Attack: Flatulent Rebellion | 7044 | [7044-orc-attack-flatulent-rebellion.json](./7044-orc-attack-flatulent-rebellion.json) |
 | Orc Covenant | 236076 | [236076-orc-covenant.json](./236076-orc-covenant.json) |
@@ -4721,7 +4719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orevore Courier | 188626 | [188626-orevore-courier.json](./188626-orevore-courier.json) |
 | Orf Ski Challange 2016 | 125880 | [125880-orf-ski-challange-2016.json](./125880-orf-ski-challange-2016.json) |
 | Org | 74272 | [74272-org.json](./74272-org.json) |
-| Organ Biker | 35390 | [35390-organ-biker.json](./35390-organ-biker.json) |
 | Organ Corruption | 297909 | [297909-organ-corruption.json](./297909-organ-corruption.json) |
 | Organ Failure | 383385 | [383385-organ-failure.json](./383385-organ-failure.json) |
 | Organ Game: Merge Puzzle | 313521 | [313521-organ-game-merge-puzzle.json](./313521-organ-game-merge-puzzle.json) |
@@ -4845,7 +4842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orion Sandbox 2 | 429355 | [429355-orion-sandbox-2.json](./429355-orion-sandbox-2.json) |
 | Orion Sandbox Enhanced | 109848 | [109848-orion-sandbox-enhanced.json](./109848-orion-sandbox-enhanced.json) |
 | Orion shadow of jerboa | 127339 | [127339-orion-shadow-of-jerboa.json](./127339-orion-shadow-of-jerboa.json) |
-| Orion: A Sci-Fi Visual Novel | 34962 | [34962-orion-a-sci-fi-visual-novel.json](./34962-orion-a-sci-fi-visual-novel.json) |
 | Orion: Dino Beatdown - Jurassic Edition | 93631 | [93631-orion-dino-beatdown-jurassic-edition.json](./93631-orion-dino-beatdown-jurassic-edition.json) |
 | Orion: Prelude - Ultimate Edition | 53434 | [53434-orion-prelude-ultimate-edition.json](./53434-orion-prelude-ultimate-edition.json) |
 | Orion: The Eternal Punishment | 149900 | [149900-orion-the-eternal-punishment.json](./149900-orion-the-eternal-punishment.json) |
