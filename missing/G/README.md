@@ -1123,7 +1123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Trek | 80258 | [80258-galaxy-trek.json](./80258-galaxy-trek.json) |
 | Galaxy Trucker | 60538 | [60538-galaxy-trucker.json](./60538-galaxy-trucker.json) |
 | Galaxy Trucker Pocket | 200218 | [200218-galaxy-trucker-pocket.json](./200218-galaxy-trucker-pocket.json) |
-| Galaxy Union | 35402 | [35402-galaxy-union.json](./35402-galaxy-union.json) |
 | Galaxy Unwritten | 427653 | [427653-galaxy-unwritten.json](./427653-galaxy-unwritten.json) |
 | Galaxy War | 171857 | [171857-galaxy-war.json](./171857-galaxy-war.json) |
 | Galaxy War | 287514 | [287514-galaxy-war.json](./287514-galaxy-war.json) |
@@ -1628,7 +1627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game Tube | 76912 | [76912-game-tube.json](./76912-game-tube.json) |
 | Game Tycoon | 127332 | [127332-game-tycoon.json](./127332-game-tycoon.json) |
 | Game Tycoon 1.5 | 16964 | [16964-game-tycoon-1-5.json](./16964-game-tycoon-1-5.json) |
-| Game Type | 35177 | [35177-game-type.json](./35177-game-type.json) |
 | Game Type DX | 208040 | [208040-game-type-dx.json](./208040-game-type-dx.json) |
 | Game With Balls | 356839 | [356839-game-with-balls.json](./356839-game-with-balls.json) |
 | Game with Car | 192895 | [192895-game-with-car.json](./192895-game-with-car.json) |
@@ -3044,7 +3042,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gem Twyx | 88153 | [88153-gem-twyx.json](./88153-gem-twyx.json) |
 | Gem Venture | 217326 | [217326-gem-venture.json](./217326-gem-venture.json) |
 | Gem Warrior R | 392084 | [392084-gem-warrior-r.json](./392084-gem-warrior-r.json) |
-| Gem Wars: Attack of the Jiblets | 35242 | [35242-gem-wars-attack-of-the-jiblets.json](./35242-gem-wars-attack-of-the-jiblets.json) |
 | Gem Wizard | 273489 | [273489-gem-wizard.json](./273489-gem-wizard.json) |
 | Gem Wizards Tactics | 142742 | [142742-gem-wizards-tactics.json](./142742-gem-wizards-tactics.json) |
 | Gem Worlds | 190026 | [190026-gem-worlds.json](./190026-gem-worlds.json) |
@@ -5144,7 +5141,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Girl Actions | 108815 | [108815-girl-actions.json](./108815-girl-actions.json) |
 | Girl Adventure | 181738 | [181738-girl-adventure.json](./181738-girl-adventure.json) |
 | Girl Agent | 157429 | [157429-girl-agent.json](./157429-girl-agent.json) |
-| Girl Amazon Survival | 35159 | [35159-girl-amazon-survival.json](./35159-girl-amazon-survival.json) |
 | Girl and Boy dressup miraculous games | 99249 | [99249-girl-and-boy-dressup-miraculous-games.json](./99249-girl-and-boy-dressup-miraculous-games.json) |
 | Girl and Chainsaw | 219328 | [219328-girl-and-chainsaw.json](./219328-girl-and-chainsaw.json) |
 | Girl and chocolate | 82519 | [82519-girl-and-chocolate.json](./82519-girl-and-chocolate.json) |
@@ -5599,7 +5595,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glass Smash 64 | 338801 | [338801-glass-smash-64.json](./338801-glass-smash-64.json) |
 | Glass Tactics | 244518 | [244518-glass-tactics.json](./244518-glass-tactics.json) |
 | Glass Walls | 180667 | [180667-glass-walls.json](./180667-glass-walls.json) |
-| Glass Wing | 34943 | [34943-glass-wing.json](./34943-glass-wing.json) |
 | Glass Wings | 238456 | [238456-glass-wings.json](./238456-glass-wings.json) |
 | Glass x Cannon | 370731 | [370731-glass-x-cannon.json](./370731-glass-x-cannon.json) |
 | Glass: Petit Glass - Part.2 | 227451 | [227451-glass-petit-glass-part-2.json](./227451-glass-petit-glass-part-2.json) |
@@ -9293,6 +9288,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Tour Racing '99 | 91686 | [91686-grand-tour-racing-99.json](./91686-grand-tour-racing-99.json) |
 | Grand Tour Racing: GT-R 400 | 60888 | [60888-grand-tour-racing-gt-r-400.json](./60888-grand-tour-racing-gt-r-400.json) |
 | Grand Touring | 93440 | [93440-grand-touring.json](./93440-grand-touring.json) |
+| Grand Trade Anarchy: Vesper City | 431657 | [431657-grand-trade-anarchy-vesper-city.json](./431657-grand-trade-anarchy-vesper-city.json) |
 | Grand Truck Simulator 2 | 205149 | [205149-grand-truck-simulator-2.json](./205149-grand-truck-simulator-2.json) |
 | Grand Trucker Aniki: Shigoto to Kenka to Koimoyou | 133781 | [133781-grand-trucker-aniki-shigoto-to-kenka-to-koimoyou.json](./133781-grand-trucker-aniki-shigoto-to-kenka-to-koimoyou.json) |
 | Grand Truckismo | 61012 | [61012-grand-truckismo.json](./61012-grand-truckismo.json) |
@@ -12841,7 +12837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunple: Gunman's Proof | 42590 | [42590-gunple-gunmans-proof.json](./42590-gunple-gunmans-proof.json) |
 | Gunpoint | 3242 | [3242-gunpoint.json](./3242-gunpoint.json) |
 | Gunpoint Gambit | 391036 | [391036-gunpoint-gambit.json](./391036-gunpoint-gambit.json) |
-| Gunpowder | 35117 | [35117-gunpowder.json](./35117-gunpowder.json) |
 | Gunpowder Massacre | 301259 | [301259-gunpowder-massacre.json](./301259-gunpowder-massacre.json) |
 | Gunpowder on the Teeth 2 | 127670 | [127670-gunpowder-on-the-teeth-2.json](./127670-gunpowder-on-the-teeth-2.json) |
 | Gunpowder on the Teeth: Arcade | 113764 | [113764-gunpowder-on-the-teeth-arcade.json](./113764-gunpowder-on-the-teeth-arcade.json) |
