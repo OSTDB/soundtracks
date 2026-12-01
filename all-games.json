@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-11-30T16:16:08.996Z",
-  "total_soundtracks": 3989,
+  "generated_at": "2026-12-01T00:25:56.649Z",
+  "total_soundtracks": 3990,
   "games": [
     {
       "igdb_id": 292844,
@@ -2711,6 +2711,20 @@
         {
           "album_name": "Arthur And The Invisibles Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1wR8BA0bv5RjbDpIFgF7XX",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 36032,
+      "game_name": "Artizens",
+      "game_url": "https://ostdb.net/games/artizens",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e31088be599dddcf02a06ec",
+      "albums": [
+        {
+          "album_name": "Artizens (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1mNwAVf1C7Fgyh8f9S3B82",
           "apple_music_url": "",
           "album_link_url": ""
         }
