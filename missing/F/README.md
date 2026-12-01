@@ -2986,7 +2986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Vet | 357386 | [357386-farm-vet.json](./357386-farm-vet.json) |
 | Farm Wars | 219291 | [219291-farm-wars.json](./219291-farm-wars.json) |
 | Farm Wars: The Farmer's Wrath | 215567 | [215567-farm-wars-the-farmers-wrath.json](./215567-farm-wars-the-farmers-wrath.json) |
-| Farm World | 36062 | [36062-farm-world.json](./36062-farm-world.json) |
 | Farm Your Friends | 132276 | [132276-farm-your-friends.json](./132276-farm-your-friends.json) |
 | Farm&Fix 2020 | 115383 | [115383-farm-and-fix-2020.json](./115383-farm-and-fix-2020.json) |
 | Farm2 + | 406082 | [406082-farm2.json](./406082-farm2.json) |
