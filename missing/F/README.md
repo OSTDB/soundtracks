@@ -446,7 +446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faces of War | 10272 | [10272-faces-of-war.json](./10272-faces-of-war.json) |
 | Faces...tris III | 79320 | [79320-faces-tris-iii.json](./79320-faces-tris-iii.json) |
 | Facet | 430794 | [430794-facet.json](./430794-facet.json) |
-| Faceted Flight | 35655 | [35655-faceted-flight.json](./35655-faceted-flight.json) |
 | Facets | 183189 | [183189-facets.json](./183189-facets.json) |
 | Facettes | 155855 | [155855-facettes.json](./155855-facettes.json) |
 | FaceValue | 237233 | [237233-facevalue.json](./237233-facevalue.json) |
@@ -687,7 +686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fair Food Maker Game | 97153 | [97153-fair-food-maker-game.json](./97153-fair-food-maker-game.json) |
 | Fair Islands VR | 31315 | [31315-fair-islands-vr.json](./31315-fair-islands-vr.json) |
 | Fair n Square | 177160 | [177160-fair-n-square.json](./177160-fair-n-square.json) |
-| Fair Strike | 35675 | [35675-fair-strike.json](./35675-fair-strike.json) |
 | Fair, then Partly Piggy | 289741 | [289741-fair-then-partly-piggy.json](./289741-fair-then-partly-piggy.json) |
 | Faircroft's Antiques: Home for Christmas | 150943 | [150943-faircrofts-antiques-home-for-christmas.json](./150943-faircrofts-antiques-home-for-christmas.json) |
 | Faircroft's Antiques: Home for Christmas - Collector's Edition | 147755 | [147755-faircrofts-antiques-home-for-christmas-collectors-edition.json](./147755-faircrofts-antiques-home-for-christmas-collectors-edition.json) |
@@ -2783,7 +2781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farlife | 192545 | [192545-farlife.json](./192545-farlife.json) |
 | Farlight 84 | 142862 | [142862-farlight-84.json](./142862-farlight-84.json) |
 | Farlight Commanders | 150805 | [150805-farlight-commanders.json](./150805-farlight-commanders.json) |
-| Farlight Explorers | 35681 | [35681-farlight-explorers.json](./35681-farlight-explorers.json) |
 | Farm | 328533 | [328533-farm.json](./328533-farm.json) |
 | Farm | 364085 | [364085-farm.json](./364085-farm.json) |
 | Farm & Drive | 414688 | [414688-farm-and-drive.json](./414688-farm-and-drive.json) |
@@ -5712,7 +5709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Drive Fury | 176014 | [176014-final-drive-fury.json](./176014-final-drive-fury.json) |
 | Final Drive: Nitro | 137237 | [137237-final-drive-nitro.json](./137237-final-drive-nitro.json) |
 | Final Duel 2: Deathmatch arena | 73775 | [73775-final-duel-2-deathmatch-arena.json](./73775-final-duel-2-deathmatch-arena.json) |
-| Final Dusk | 36046 | [36046-final-dusk.json](./36046-final-dusk.json) |
 | Final Duty: Zombie Nation | 104388 | [104388-final-duty-zombie-nation.json](./104388-final-duty-zombie-nation.json) |
 | Final Earth | 79508 | [79508-final-earth.json](./79508-final-earth.json) |
 | Final Echo | 348802 | [348802-final-echo.json](./348802-final-echo.json) |
@@ -8926,7 +8922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleets of Heroes | 113384 | [113384-fleets-of-heroes.json](./113384-fleets-of-heroes.json) |
 | Fleish & Cherry in Crazy Hotel | 62054 | [62054-fleish-and-cherry-in-crazy-hotel.json](./62054-fleish-and-cherry-in-crazy-hotel.json) |
 | Flekkia | 415300 | [415300-flekkia.json](./415300-flekkia.json) |
-| Flem | 35960 | [35960-flem.json](./35960-flem.json) |
 | Flempire | 224248 | [224248-flempire.json](./224248-flempire.json) |
 | Flerp | 215575 | [215575-flerp.json](./215575-flerp.json) |
 | Flesh | 169095 | [169095-flesh.json](./169095-flesh.json) |
@@ -11546,7 +11541,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forgery: Before the Law (Study) | 421879 | [421879-forgery-before-the-law-study.json](./421879-forgery-before-the-law-study.json) |
 | Forget | 313530 | [313530-forget.json](./313530-forget.json) |
 | Forget Me Not, My Love | 238890 | [238890-forget-me-not-my-love.json](./238890-forget-me-not-my-love.json) |
-| Forget Me Not: My Organic Garden | 35566 | [35566-forget-me-not-my-organic-garden.json](./35566-forget-me-not-my-organic-garden.json) |
 | Forget Me Not: Palette | 64474 | [64474-forget-me-not-palette.json](./64474-forget-me-not-palette.json) |
 | Forget Something? | 295156 | [295156-forget-something.json](./295156-forget-something.json) |
 | Forget the Brakes | 134604 | [134604-forget-the-brakes.json](./134604-forget-the-brakes.json) |
