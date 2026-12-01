@@ -3421,7 +3421,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baseball Mogul 2012 | 65218 | [65218-baseball-mogul-2012.json](./65218-baseball-mogul-2012.json) |
 | Baseball Mogul 2013 | 60000 | [60000-baseball-mogul-2013.json](./60000-baseball-mogul-2013.json) |
 | Baseball Mogul 2014 | 60011 | [60011-baseball-mogul-2014.json](./60011-baseball-mogul-2014.json) |
-| Baseball Mogul 2015 | 34798 | [34798-baseball-mogul-2015.json](./34798-baseball-mogul-2015.json) |
 | Baseball Mogul 2017 | 52285 | [52285-baseball-mogul-2017.json](./52285-baseball-mogul-2017.json) |
 | Baseball Mogul 2018 | 99042 | [99042-baseball-mogul-2018.json](./99042-baseball-mogul-2018.json) |
 | Baseball Mogul 2021 | 144946 | [144946-baseball-mogul-2021.json](./144946-baseball-mogul-2021.json) |
@@ -5171,7 +5170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battlestations: Midway | 4223 | [4223-battlestations-midway.json](./4223-battlestations-midway.json) |
 | Battlestations: Pacific | 4222 | [4222-battlestations-pacific.json](./4222-battlestations-pacific.json) |
 | BattleSteam | 121856 | [121856-battlesteam.json](./121856-battlesteam.json) |
-| BattleStick | 34635 | [34635-battlestick.json](./34635-battlestick.json) |
 | BattleStick 2 | 149744 | [149744-battlestick-2.json](./149744-battlestick-2.json) |
 | Battlestone | 63084 | [63084-battlestone.json](./63084-battlestone.json) |
 | BattleStones | 90851 | [90851-battlestones.json](./90851-battlestones.json) |
@@ -8084,7 +8082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Fighting 2 | 59474 | [59474-beyond-fighting-2.json](./59474-beyond-fighting-2.json) |
 | Beyond Fighting 3 | 56150 | [56150-beyond-fighting-3.json](./56150-beyond-fighting-3.json) |
 | Beyond Flesh and Blood | 18350 | [18350-beyond-flesh-and-blood.json](./18350-beyond-flesh-and-blood.json) |
-| Beyond Flesh and Blood Episode 1 | 34740 | [34740-beyond-flesh-and-blood-episode-1.json](./34740-beyond-flesh-and-blood-episode-1.json) |
 | Beyond Galaxyland | 296381 | [296381-beyond-galaxyland.json](./296381-beyond-galaxyland.json) |
 | Beyond Golden Coins: Wario's Conquest + SML2 Reclaimed | 316536 | [316536-beyond-golden-coins-warios-conquest-sml2-reclaimed.json](./316536-beyond-golden-coins-warios-conquest-sml2-reclaimed.json) |
 | Beyond Good & Evil 2 | 1936 | [1936-beyond-good-and-evil-2.json](./1936-beyond-good-and-evil-2.json) |
@@ -10778,7 +10775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackscar Mountain | 72093 | [72093-blackscar-mountain.json](./72093-blackscar-mountain.json) |
 | Blackscreen Simulator | 74952 | [74952-blackscreen-simulator.json](./74952-blackscreen-simulator.json) |
 | Blacksea Odyssey: Limited Edition | 166202 | [166202-blacksea-odyssey-limited-edition.json](./166202-blacksea-odyssey-limited-edition.json) |
-| BlackShadows | 34561 | [34561-blackshadows.json](./34561-blackshadows.json) |
 | Blackshard | 332935 | [332935-blackshard.json](./332935-blackshard.json) |
 | Blackshift | 118147 | [118147-blackshift.json](./118147-blackshift.json) |
 | BlackShot | 33760 | [33760-blackshot.json](./33760-blackshot.json) |
@@ -11226,7 +11222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blasted Fortress | 36029 | [36029-blasted-fortress.json](./36029-blasted-fortress.json) |
 | Blasted GutZ | 391619 | [391619-blasted-gutz.json](./391619-blasted-gutz.json) |
 | Blasted Lands | 287270 | [287270-blasted-lands.json](./287270-blasted-lands.json) |
-| Blasted Road Terror | 34658 | [34658-blasted-road-terror.json](./34658-blasted-road-terror.json) |
 | Blasten!! | 161408 | [161408-blasten.json](./161408-blasten.json) |
 | Blaster | 220758 | [220758-blaster.json](./220758-blaster.json) |
 | Blaster | 282971 | [282971-blaster.json](./282971-blaster.json) |
@@ -11264,7 +11259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blaster Multiplayer | 284010 | [284010-blaster-multiplayer.json](./284010-blaster-multiplayer.json) |
 | Blaster Panic | 248996 | [248996-blaster-panic.json](./248996-blaster-panic.json) |
 | Blaster Rush Blocks | 360547 | [360547-blaster-rush-blocks.json](./360547-blaster-rush-blocks.json) |
-| Blaster Shooter GunGuy! | 34672 | [34672-blaster-shooter-gunguy.json](./34672-blaster-shooter-gunguy.json) |
 | Blaster Simulator | 9387 | [9387-blaster-simulator.json](./9387-blaster-simulator.json) |
 | Blaster Squad | 132215 | [132215-blaster-squad.json](./132215-blaster-squad.json) |
 | Blaster Tank | 135379 | [135379-blaster-tank.json](./135379-blaster-tank.json) |
@@ -18157,7 +18151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bright Sudoku | 225980 | [225980-bright-sudoku.json](./225980-bright-sudoku.json) |
 | Bright Tracer | 248957 | [248957-bright-tracer.json](./248957-bright-tracer.json) |
 | Brightblood | 159846 | [159846-brightblood.json](./159846-brightblood.json) |
-| Brighter Day | 34811 | [34811-brighter-day.json](./34811-brighter-day.json) |
 | Brighter Days | 391187 | [391187-brighter-days.json](./391187-brighter-days.json) |
 | Brighter Shores | 291334 | [291334-brighter-shores.json](./291334-brighter-shores.json) |
 | Brighter Than Burning | 334300 | [334300-brighter-than-burning.json](./334300-brighter-than-burning.json) |
@@ -19408,7 +19401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buff Doge | 219066 | [219066-buff-doge.json](./219066-buff-doge.json) |
 | Buff Huckem Fully Wrecked | 270187 | [270187-buff-huckem-fully-wrecked.json](./270187-buff-huckem-fully-wrecked.json) |
 | Buff Imposter | 178367 | [178367-buff-imposter.json](./178367-buff-imposter.json) |
-| Buff Knight Advanced | 34864 | [34864-buff-knight-advanced.json](./34864-buff-knight-advanced.json) |
 | Buff Studio Bundle | 335609 | [335609-buff-studio-bundle.json](./335609-buff-studio-bundle.json) |
 | Buffalo Bill's Wild West Show | 12284 | [12284-buffalo-bills-wild-west-show.json](./12284-buffalo-bills-wild-west-show.json) |
 | Buffalo Roundup | 13888 | [13888-buffalo-roundup.json](./13888-buffalo-roundup.json) |
@@ -19723,7 +19715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Build-a-lot: On Vacation | 363330 | [363330-build-a-lot-on-vacation.json](./363330-build-a-lot-on-vacation.json) |
 | Build-A-Lot: The Elizabethan Era | 341621 | [341621-build-a-lot-the-elizabethan-era.json](./341621-build-a-lot-the-elizabethan-era.json) |
 | Build-A-Putt | 356007 | [356007-build-a-putt.json](./356007-build-a-putt.json) |
-| Buildanauts | 34638 | [34638-buildanauts.json](./34638-buildanauts.json) |
 | BuildCraft | 232655 | [232655-buildcraft.json](./232655-buildcraft.json) |
 | Builder Ben | 13824 | [13824-builder-ben.json](./13824-builder-ben.json) |
 | Builder Flipper Bundle | 276307 | [276307-builder-flipper-bundle.json](./276307-builder-flipper-bundle.json) |
