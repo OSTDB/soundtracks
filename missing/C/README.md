@@ -20467,7 +20467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Critadel | 163659 | [163659-critadel.json](./163659-critadel.json) |
 | Criteria | 326203 | [326203-criteria.json](./326203-criteria.json) |
 | Critias Empire | 197123 | [197123-critias-empire.json](./197123-critias-empire.json) |
-| Critical Annihilation | 36027 | [36027-critical-annihilation.json](./36027-critical-annihilation.json) |
 | Critical Blow | 44797 | [44797-critical-blow.json](./44797-critical-blow.json) |
 | Critical Bullet: 7th Target | 72121 | [72121-critical-bullet-7th-target.json](./72121-critical-bullet-7th-target.json) |
 | Critical Bypass | 245065 | [245065-critical-bypass.json](./245065-critical-bypass.json) |
