@@ -1062,7 +1062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jedi Survive | 393847 | [393847-jedi-survive.json](./393847-jedi-survive.json) |
 | Jedi vs Jedi: Blades of Light | 382670 | [382670-jedi-vs-jedi-blades-of-light.json](./382670-jedi-vs-jedi-blades-of-light.json) |
 | Jeebo & Jerbo vs. Life | 171985 | [171985-jeebo-and-jerbo-vs-life.json](./171985-jeebo-and-jerbo-vs-life.json) |
-| Jeeboman | 34688 | [34688-jeeboman.json](./34688-jeeboman.json) |
 | Jeep 4x4 Adventure | 70131 | [70131-jeep-4x4-adventure.json](./70131-jeep-4x4-adventure.json) |
 | Jeep Climb Mountain | 312834 | [312834-jeep-climb-mountain.json](./312834-jeep-climb-mountain.json) |
 | Jeep Command | 47177 | [47177-jeep-command.json](./47177-jeep-command.json) |
@@ -2606,7 +2605,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Job Simulator: Human Relations | 413169 | [413169-job-simulator-human-relations.json](./413169-job-simulator-human-relations.json) |
 | Job Simulator: The 2050 Archives | 12596 | [12596-job-simulator-the-2050-archives.json](./12596-job-simulator-the-2050-archives.json) |
 | Job the Leprechaun | 210435 | [210435-job-the-leprechaun.json](./210435-job-the-leprechaun.json) |
-| Job the Leprechaun | 34849 | [34849-job-the-leprechaun.json](./34849-job-the-leprechaun.json) |
 | Jobby | 413335 | [413335-jobby.json](./413335-jobby.json) |
 | Jobhunt | 178465 | [178465-jobhunt.json](./178465-jobhunt.json) |
 | Jobifai | 340774 | [340774-jobifai.json](./340774-jobifai.json) |
@@ -4481,7 +4479,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Act Natural | 148161 | [148161-just-act-natural.json](./148161-just-act-natural.json) |
 | Just Act Natural: Museum | 295388 | [295388-just-act-natural-museum.json](./295388-just-act-natural-museum.json) |
 | Just Act Natural: Premium Version | 195317 | [195317-just-act-natural-premium-version.json](./195317-just-act-natural-premium-version.json) |
-| Just Alone | 34799 | [34799-just-alone.json](./34799-just-alone.json) |
 | Just an Ordinary Bike Ride | 403620 | [403620-just-an-ordinary-bike-ride.json](./403620-just-an-ordinary-bike-ride.json) |
 | Just Anomalies | 337582 | [337582-just-anomalies.json](./337582-just-anomalies.json) |
 | Just Anomaly: Hospital | 413208 | [413208-just-anomaly-hospital.json](./413208-just-anomaly-hospital.json) |
