@@ -5115,6 +5115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seatercel | 345946 | [345946-seatercel.json](./345946-seatercel.json) |
 | Seaward | 361870 | [361870-seaward.json](./361870-seaward.json) |
 | Seaway | 181901 | [181901-seaway.json](./181901-seaway.json) |
+| Seaways | 432188 | [432188-seaways.json](./432188-seaways.json) |
 | Seaweed Assault | 65080 | [65080-seaweed-assault.json](./65080-seaweed-assault.json) |
 | Seawitch | 62064 | [62064-seawitch.json](./62064-seawitch.json) |
 | Seawolf | 78987 | [78987-seawolf.json](./78987-seawolf.json) |
@@ -6144,6 +6145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sekien no Inganock ~What a Beautiful People~ Fullvoice ReBORN | 378204 | [378204-sekien-no-inganock-what-a-beautiful-people-fullvoice-reborn.json](./378204-sekien-no-inganock-what-a-beautiful-people-fullvoice-reborn.json) |
 | Sekigahara | 345909 | [345909-sekigahara.json](./345909-sekigahara.json) |
 | Sekigahara | 43203 | [43203-sekigahara.json](./43203-sekigahara.json) |
+| Sekigahara 1600: Must Attack | 432084 | [432084-sekigahara-1600-must-attack.json](./432084-sekigahara-1600-must-attack.json) |
 | Sekimori Gami: Saien | 300959 | [300959-sekimori-gami-saien.json](./300959-sekimori-gami-saien.json) |
 | Sekira | 345093 | [345093-sekira.json](./345093-sekira.json) |
 | Sekirei: Mirai Kara no Okurimono | 65547 | [65547-sekirei-mirai-kara-no-okurimono.json](./65547-sekirei-mirai-kara-no-okurimono.json) |
@@ -21437,6 +21439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Sort Yokai | 428579 | [428579-sort-sort-yokai.json](./428579-sort-sort-yokai.json) |
 | Sort The Bunnies | 421974 | [421974-sort-the-bunnies.json](./421974-sort-the-bunnies.json) |
 | Sort the Capybaras | 419742 | [419742-sort-the-capybaras.json](./419742-sort-the-capybaras.json) |
+| Sort the Creatures | 432179 | [432179-sort-the-creatures.json](./432179-sort-the-creatures.json) |
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
 | Sort the Luggage | 428720 | [428720-sort-the-luggage.json](./428720-sort-the-luggage.json) |
 | Sort the Magic Potions: Tidy Up and Shelve | 428573 | [428573-sort-the-magic-potions-tidy-up-and-shelve.json](./428573-sort-the-magic-potions-tidy-up-and-shelve.json) |
@@ -31277,6 +31280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Still Alive: Idle | 417604 | [417604-still-alive-idle.json](./417604-still-alive-idle.json) |
 | Still Alive: The Clan Battle | 174954 | [174954-still-alive-the-clan-battle.json](./174954-still-alive-the-clan-battle.json) |
 | Still Be a Human | 192088 | [192088-still-be-a-human.json](./192088-still-be-a-human.json) |
+| Still Bound | 432193 | [432193-still-bound.json](./432193-still-bound.json) |
 | Still Breathing | 418545 | [418545-still-breathing.json](./418545-still-breathing.json) |
 | Still Dark at Dawn | 111028 | [111028-still-dark-at-dawn.json](./111028-still-dark-at-dawn.json) |
 | Still Here | 208684 | [208684-still-here.json](./208684-still-here.json) |
@@ -40832,6 +40836,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweetest Thing | 85412 | [85412-sweetest-thing.json](./85412-sweetest-thing.json) |
 | Sweetest Valentine | 214809 | [214809-sweetest-valentine.json](./214809-sweetest-valentine.json) |
 | Sweetheart | 415166 | [415166-sweetheart.json](./415166-sweetheart.json) |
+| Sweetheart, We're Infested | 432177 | [432177-sweetheart-were-infested.json](./432177-sweetheart-were-infested.json) |
 | SweetHex: Celestial Encounters | 197516 | [197516-sweethex-celestial-encounters.json](./197516-sweethex-celestial-encounters.json) |
 | Sweetie Candy Maze: Azure Honeyberry | 427624 | [427624-sweetie-candy-maze-azure-honeyberry.json](./427624-sweetie-candy-maze-azure-honeyberry.json) |
 | Sweetie Candy Maze: Blackberry | 412383 | [412383-sweetie-candy-maze-blackberry.json](./412383-sweetie-candy-maze-blackberry.json) |
