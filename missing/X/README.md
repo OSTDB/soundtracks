@@ -686,7 +686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition | 405446 | [405446-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition.json](./405446-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition.json) |
 | Xenoblade Chronicles: Future Connected | 134328 | [134328-xenoblade-chronicles-future-connected.json](./134328-xenoblade-chronicles-future-connected.json) |
 | Xenoblade Genesis | 405450 | [405450-xenoblade-genesis.json](./405450-xenoblade-genesis.json) |
-| XenoBloom | 34734 | [34734-xenobloom.json](./34734-xenobloom.json) |
 | Xenobox VR | 43062 | [43062-xenobox-vr.json](./43062-xenobox-vr.json) |
 | Xenobreakers: Classic Tower Defense | 337065 | [337065-xenobreakers-classic-tower-defense.json](./337065-xenobreakers-classic-tower-defense.json) |
 | XenoCave | 97072 | [97072-xenocave.json](./97072-xenocave.json) |
