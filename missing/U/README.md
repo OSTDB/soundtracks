@@ -2388,7 +2388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfeigned Depths | 302049 | [302049-unfeigned-depths.json](./302049-unfeigned-depths.json) |
 | Unferat | 135566 | [135566-unferat.json](./135566-unferat.json) |
 | Unfinished | 297902 | [297902-unfinished.json](./297902-unfinished.json) |
-| Unfinished - An Artist's Lament | 34810 | [34810-unfinished-an-artists-lament.json](./34810-unfinished-an-artists-lament.json) |
 | Unfinished 2 | 338589 | [338589-unfinished-2.json](./338589-unfinished-2.json) |
 | Unfinished Battle | 89389 | [89389-unfinished-battle.json](./89389-unfinished-battle.json) |
 | Unfolded Cube | 295321 | [295321-unfolded-cube.json](./295321-unfolded-cube.json) |
