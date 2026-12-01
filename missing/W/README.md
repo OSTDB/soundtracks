@@ -2339,7 +2339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warriors' Market Mayhem VIP | 102532 | [102532-warriors-market-mayhem-vip.json](./102532-warriors-market-mayhem-vip.json) |
 | Warriors' Wrath | 32743 | [32743-warriors-wrath.json](./32743-warriors-wrath.json) |
 | Warroid | 41784 | [41784-warroid.json](./41784-warroid.json) |
-| Wars Across the World | 35987 | [35987-wars-across-the-world.json](./35987-wars-across-the-world.json) |
 | Wars Across the World: Agathocles 312 | 193190 | [193190-wars-across-the-world-agathocles-312.json](./193190-wars-across-the-world-agathocles-312.json) |
 | Wars Across the World: Armada 1588 | 159620 | [159620-wars-across-the-world-armada-1588.json](./159620-wars-across-the-world-armada-1588.json) |
 | Wars Across the World: Austerlitz 1805 | 159603 | [159603-wars-across-the-world-austerlitz-1805.json](./159603-wars-across-the-world-austerlitz-1805.json) |
@@ -7982,7 +7981,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizards vs. Soldiers And Robots | 295722 | [295722-wizards-vs-soldiers-and-robots.json](./295722-wizards-vs-soldiers-and-robots.json) |
 | Wizards, Knights & Archers | 220719 | [220719-wizards-knights-and-archers.json](./220719-wizards-knights-and-archers.json) |
 | Wizards: Wand of Epicosity | 136566 | [136566-wizards-wand-of-epicosity.json](./136566-wizards-wand-of-epicosity.json) |
-| Wizards' Clash | 35738 | [35738-wizards-clash.json](./35738-wizards-clash.json) |
 | Wizarducks and the Lost Hat | 287683 | [287683-wizarducks-and-the-lost-hat.json](./287683-wizarducks-and-the-lost-hat.json) |
 | WizardWare | 400983 | [400983-wizardware.json](./400983-wizardware.json) |
 | WizardWars.Online | 273763 | [273763-wizardwars-online.json](./273763-wizardwars-online.json) |
