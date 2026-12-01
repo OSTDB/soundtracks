@@ -2117,7 +2117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tank Battle Resist | 266017 | [266017-tank-battle-resist.json](./266017-tank-battle-resist.json) |
 | Tank Battle Retro | 148094 | [148094-tank-battle-retro.json](./148094-tank-battle-retro.json) |
 | Tank Battle Royale | 169718 | [169718-tank-battle-royale.json](./169718-tank-battle-royale.json) |
-| Tank Battle: 1944 | 34600 | [34600-tank-battle-1944.json](./34600-tank-battle-1944.json) |
 | Tank Battle: 1945 | 31044 | [31044-tank-battle-1945.json](./31044-tank-battle-1945.json) |
 | Tank Battle: Blitzkrieg | 31041 | [31041-tank-battle-blitzkrieg.json](./31041-tank-battle-blitzkrieg.json) |
 | Tank Battle: East Front | 29059 | [29059-tank-battle-east-front.json](./29059-tank-battle-east-front.json) |
@@ -8187,7 +8186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cat in the Hijab | 55930 | [55930-the-cat-in-the-hijab.json](./55930-the-cat-in-the-hijab.json) |
 | The Cat in Yellow | 415851 | [415851-the-cat-in-yellow.json](./415851-the-cat-in-yellow.json) |
 | The Cat is Dying | 383075 | [383075-the-cat-is-dying.json](./383075-the-cat-is-dying.json) |
-| The Cat Machine | 34837 | [34837-the-cat-machine.json](./34837-the-cat-machine.json) |
 | The Cat Maze | 218709 | [218709-the-cat-maze.json](./218709-the-cat-maze.json) |
 | The Cat Scheduled Oil Sampling Game | 281379 | [281379-the-cat-scheduled-oil-sampling-game.json](./281379-the-cat-scheduled-oil-sampling-game.json) |
 | The Cat That Got the Milk | 283742 | [283742-the-cat-that-got-the-milk.json](./283742-the-cat-that-got-the-milk.json) |
@@ -9989,7 +9987,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dwarf | 257879 | [257879-the-dwarf.json](./257879-the-dwarf.json) |
 | The Dwarf Kingdom | 310903 | [310903-the-dwarf-kingdom.json](./310903-the-dwarf-kingdom.json) |
 | The Dwarf Kingdom: Magic World of War vs Orks and Dragon | 237724 | [237724-the-dwarf-kingdom-magic-world-of-war-vs-orks-and-dragon.json](./237724-the-dwarf-kingdom-magic-world-of-war-vs-orks-and-dragon.json) |
-| The Dwarf Run | 34654 | [34654-the-dwarf-run.json](./34654-the-dwarf-run.json) |
 | The Dwarves | 13164 | [13164-the-dwarves.json](./13164-the-dwarves.json) |
 | The Dwarves of Glistenveld | 117359 | [117359-the-dwarves-of-glistenveld.json](./117359-the-dwarves-of-glistenveld.json) |
 | The Dwarves: Deluxe Edition | 53727 | [53727-the-dwarves-deluxe-edition.json](./53727-the-dwarves-deluxe-edition.json) |
@@ -13760,7 +13757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Land of Eyas | 36301 | [36301-the-land-of-eyas.json](./36301-the-land-of-eyas.json) |
 | The Land of Fog | 320808 | [320808-the-land-of-fog.json](./320808-the-land-of-fog.json) |
 | The Land of Glass | 89402 | [89402-the-land-of-glass.json](./89402-the-land-of-glass.json) |
-| The Land of Lamia | 34838 | [34838-the-land-of-lamia.json](./34838-the-land-of-lamia.json) |
 | The Land of Magic | 292338 | [292338-the-land-of-magic.json](./292338-the-land-of-magic.json) |
 | The Land of Morning Calm | 358888 | [358888-the-land-of-morning-calm.json](./358888-the-land-of-morning-calm.json) |
 | The Land of Oqvara: Forest Realm | 431571 | [431571-the-land-of-oqvara-forest-realm.json](./431571-the-land-of-oqvara-forest-realm.json) |
@@ -14298,7 +14294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Voyage of the SS Aurelia | 405016 | [405016-the-last-voyage-of-the-ss-aurelia.json](./405016-the-last-voyage-of-the-ss-aurelia.json) |
 | The Last Wait | 424606 | [424606-the-last-wait.json](./424606-the-last-wait.json) |
 | The Last War | 173257 | [173257-the-last-war.json](./173257-the-last-war.json) |
-| The Last Warlock | 34881 | [34881-the-last-warlock.json](./34881-the-last-warlock.json) |
 | The Last Warmage | 298631 | [298631-the-last-warmage.json](./298631-the-last-warmage.json) |
 | The Last Warrior | 148981 | [148981-the-last-warrior.json](./148981-the-last-warrior.json) |
 | The Last Warrior | 47150 | [47150-the-last-warrior.json](./47150-the-last-warrior.json) |
@@ -21461,7 +21456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Very Organized Thief | 50225 | [50225-the-very-organized-thief.json](./50225-the-very-organized-thief.json) |
 | The VHS Paradise | 281553 | [281553-the-vhs-paradise.json](./281553-the-vhs-paradise.json) |
 | The Vice Squad | 47252 | [47252-the-vice-squad.json](./47252-the-vice-squad.json) |
-| The Viceroy | 34825 | [34825-the-viceroy.json](./34825-the-viceroy.json) |
 | The Victims of Lost Sunny Days: Eclipse | 343143 | [343143-the-victims-of-lost-sunny-days-eclipse.json](./343143-the-victims-of-lost-sunny-days-eclipse.json) |
 | The Victor Initiative | 320732 | [320732-the-victor-initiative.json](./320732-the-victor-initiative.json) |
 | The Video Game Machine | 123066 | [123066-the-video-game-machine.json](./123066-the-video-game-machine.json) |
@@ -22391,7 +22385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Young Indiana Jones Chronicles | 48254 | [48254-the-young-indiana-jones-chronicles.json](./48254-the-young-indiana-jones-chronicles.json) |
 | The young mathematician: Easy difficulty | 109395 | [109395-the-young-mathematician-easy-difficulty.json](./109395-the-young-mathematician-easy-difficulty.json) |
 | The Young Ones | 40933 | [40933-the-young-ones.json](./40933-the-young-ones.json) |
-| The Youthdrainers | 34701 | [34701-the-youthdrainers.json](./34701-the-youthdrainers.json) |
 | The Yukon Trail | 73782 | [73782-the-yukon-trail.json](./73782-the-yukon-trail.json) |
 | The Z Axis: Continuum | 104794 | [104794-the-z-axis-continuum.json](./104794-the-z-axis-continuum.json) |
 | The Z Land: FPS Survival | 153472 | [153472-the-z-land-fps-survival.json](./153472-the-z-land-fps-survival.json) |
@@ -24218,7 +24211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tic-Tac-Whoa! | 328689 | [328689-tic-tac-whoa.json](./328689-tic-tac-whoa.json) |
 | Tic-Tac: Twelve O’Clock | 157093 | [157093-tic-tac-twelve-o-clock.json](./157093-tic-tac-twelve-o-clock.json) |
 | Tic-Tactics-Toe | 397175 | [397175-tic-tactics-toe.json](./397175-tic-tactics-toe.json) |
-| Tic-Toc-Tower | 34781 | [34781-tic-toc-tower.json](./34781-tic-toc-tower.json) |
 | Tic-Toc-Tower: Teslagrad | 171063 | [171063-tic-toc-tower-teslagrad.json](./171063-tic-toc-tower-teslagrad.json) |
 | TIC's Revenge | 332243 | [332243-tics-revenge.json](./332243-tics-revenge.json) |
 | Tichi3D | 236830 | [236830-tichi3d.json](./236830-tichi3d.json) |
@@ -31585,7 +31577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Towerborne | 252839 | [252839-towerborne.json](./252839-towerborne.json) |
 | Towerbots | 148172 | [148172-towerbots.json](./148172-towerbots.json) |
 | Towerburst | 422964 | [422964-towerburst.json](./422964-towerburst.json) |
-| TowerClimb | 34609 | [34609-towerclimb.json](./34609-towerclimb.json) |
 | Towercore: Survivors | 272898 | [272898-towercore-survivors.json](./272898-towercore-survivors.json) |
 | TowerDefenceDesigner | 296648 | [296648-towerdefencedesigner.json](./296648-towerdefencedesigner.json) |
 | Towerdefense Blobsmash | 344730 | [344730-towerdefense-blobsmash.json](./344730-towerdefense-blobsmash.json) |
@@ -35868,7 +35859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trigon: Space Story - Deluxe Edition | 227186 | [227186-trigon-space-story-deluxe-edition.json](./227186-trigon-space-story-deluxe-edition.json) |
 | Trigonal | 188097 | [188097-trigonal.json](./188097-trigonal.json) |
 | Trigonarium | 284311 | [284311-trigonarium.json](./284311-trigonarium.json) |
-| Trigonarium | 34718 | [34718-trigonarium.json](./34718-trigonarium.json) |
 | Trigono | 413156 | [413156-trigono.json](./413156-trigono.json) |
 | Trigonometric Equations | 399883 | [399883-trigonometric-equations.json](./399883-trigonometric-equations.json) |
 | Trigonometry | 75792 | [75792-trigonometry.json](./75792-trigonometry.json) |
