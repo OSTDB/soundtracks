@@ -19562,7 +19562,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Psycho Soldier | 41086 | [41086-psycho-soldier.json](./41086-psycho-soldier.json) |
 | Psycho Sphere | 389499 | [389499-psycho-sphere.json](./389499-psycho-sphere.json) |
 | Psycho Squirrels | 101260 | [101260-psycho-squirrels.json](./101260-psycho-squirrels.json) |
-| Psycho Starship Rampage | 34856 | [34856-psycho-starship-rampage.json](./34856-psycho-starship-rampage.json) |
 | Psycho Strafe | 358969 | [358969-psycho-strafe.json](./358969-psycho-strafe.json) |
 | Psycho Train | 53483 | [53483-psycho-train.json](./53483-psycho-train.json) |
 | Psycho Waluigi | 132724 | [132724-psycho-waluigi.json](./132724-psycho-waluigi.json) |
