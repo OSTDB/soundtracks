@@ -4250,7 +4250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let Them Fight | 262841 | [262841-let-them-fight.json](./262841-let-them-fight.json) |
 | Let Them Trade | 137703 | [137703-let-them-trade.json](./137703-let-them-trade.json) |
 | Let There Be Cat! | 183539 | [183539-let-there-be-cat.json](./183539-let-there-be-cat.json) |
-| Let There Be Life | 35984 | [35984-let-there-be-life.json](./35984-let-there-be-life.json) |
 | Let There Be Light | 197025 | [197025-let-there-be-light.json](./197025-let-there-be-light.json) |
 | Let There Be Smite! | 414288 | [414288-let-there-be-smite.json](./414288-let-there-be-smite.json) |
 | Let Your Egg People Grow Into Large Trees | 248804 | [248804-let-your-egg-people-grow-into-large-trees.json](./248804-let-your-egg-people-grow-into-large-trees.json) |
@@ -7405,7 +7404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LittleWarGame | 9625 | [9625-littlewargame.json](./9625-littlewargame.json) |
 | Littlewing | 143965 | [143965-littlewing.json](./143965-littlewing.json) |
 | Littlewitch Parfait: Kuroneko Mahouten Monogatari | 56559 | [56559-littlewitch-parfait-kuroneko-mahouten-monogatari.json](./56559-littlewitch-parfait-kuroneko-mahouten-monogatari.json) |
-| Littlewitch Romanesque: Editio Regia | 35757 | [35757-littlewitch-romanesque-editio-regia.json](./35757-littlewitch-romanesque-editio-regia.json) |
 | Liturnian | 388073 | [388073-liturnian.json](./388073-liturnian.json) |
 | Liu Yi's strange world adventure | 193637 | [193637-liu-yis-strange-world-adventure.json](./193637-liu-yis-strange-world-adventure.json) |
 | Liu Yin | 175728 | [175728-liu-yin.json](./175728-liu-yin.json) |
@@ -9408,7 +9406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Impressions | 125381 | [125381-lost-impressions.json](./125381-lost-impressions.json) |
 | Lost In 80s II | 89673 | [89673-lost-in-80s-ii.json](./89673-lost-in-80s-ii.json) |
 | Lost in a FairyTale | 427258 | [427258-lost-in-a-fairytale.json](./427258-lost-in-a-fairytale.json) |
-| Lost in a Forest | 35895 | [35895-lost-in-a-forest.json](./35895-lost-in-a-forest.json) |
 | Lost in Abyss | 156895 | [156895-lost-in-abyss.json](./156895-lost-in-abyss.json) |
 | Lost in Anomaly | 325622 | [325622-lost-in-anomaly.json](./325622-lost-in-anomaly.json) |
 | Lost in Art | 407328 | [407328-lost-in-art.json](./407328-lost-in-art.json) |
@@ -9992,7 +9989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love at Any Cost | 298909 | [298909-love-at-any-cost.json](./298909-love-at-any-cost.json) |
 | Love at First Frost | 426343 | [426343-love-at-first-frost.json](./426343-love-at-first-frost.json) |
 | Love at First Sight | 342424 | [342424-love-at-first-sight.json](./342424-love-at-first-sight.json) |
-| Love at First Sight | 35697 | [35697-love-at-first-sight.json](./35697-love-at-first-sight.json) |
 | Love At First Squeak | 251068 | [251068-love-at-first-squeak.json](./251068-love-at-first-squeak.json) |
 | Love at The Milky Way Diner | 298467 | [298467-love-at-the-milky-way-diner.json](./298467-love-at-the-milky-way-diner.json) |
 | Love at the RatbagTrash Cabin! | 399040 | [399040-love-at-the-ratbagtrash-cabin.json](./399040-love-at-the-ratbagtrash-cabin.json) |
