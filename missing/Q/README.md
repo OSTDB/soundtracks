@@ -1019,7 +1019,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quester | 246156 | [246156-quester.json](./246156-quester.json) |
 | Quester | 46852 | [46852-quester.json](./46852-quester.json) |
 | Questery | 97082 | [97082-questery.json](./97082-questery.json) |
-| QuestEvent | 35542 | [35542-questevent.json](./35542-questevent.json) |
 | Questfarers of the Stone | 419772 | [419772-questfarers-of-the-stone.json](./419772-questfarers-of-the-stone.json) |
 | Questi Quest | 393079 | [393079-questi-quest.json](./393079-questi-quest.json) |
 | Questinarium | 393467 | [393467-questinarium.json](./393467-questinarium.json) |
