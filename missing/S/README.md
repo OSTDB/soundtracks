@@ -30416,7 +30416,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Steel Maiden | 408001 | [408001-steel-maiden.json](./408001-steel-maiden.json) |
 | Steel Manticore | 295016 | [295016-steel-manticore.json](./295016-steel-manticore.json) |
 | Steel Nations | 148209 | [148209-steel-nations.json](./148209-steel-nations.json) |
-| Steel Ocean | 34752 | [34752-steel-ocean.json](./34752-steel-ocean.json) |
 | Steel Ocean: Wolves of Deep Sea | 195340 | [195340-steel-ocean-wolves-of-deep-sea.json](./195340-steel-ocean-wolves-of-deep-sea.json) |
 | Steel Panthers 3: Campaign Disk | 208764 | [208764-steel-panthers-3-campaign-disk.json](./208764-steel-panthers-3-campaign-disk.json) |
 | Steel Panthers II: Modern Battles | 883 | [883-steel-panthers-ii-modern-battles.json](./883-steel-panthers-ii-modern-battles.json) |
