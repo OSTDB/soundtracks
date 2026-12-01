@@ -8329,7 +8329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Resurrection | 44995 | [44995-alien-resurrection.json](./44995-alien-resurrection.json) |
 | Alien Returns | 270469 | [270469-alien-returns.json](./270469-alien-returns.json) |
 | Alien Revival | 105007 | [105007-alien-revival.json](./105007-alien-revival.json) |
-| Alien Robot Monsters | 34724 | [34724-alien-robot-monsters.json](./34724-alien-robot-monsters.json) |
 | Alien Run | 32480 | [32480-alien-run.json](./32480-alien-run.json) |
 | Alien Rush | 344126 | [344126-alien-rush.json](./344126-alien-rush.json) |
 | Alien Rush | 376851 | [376851-alien-rush.json](./376851-alien-rush.json) |
