@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T00:56:00.965Z",
-  "total_soundtracks": 3992,
+  "generated_at": "2026-12-01T01:46:01.097Z",
+  "total_soundtracks": 3993,
   "games": [
     {
       "igdb_id": 292844,
@@ -37301,6 +37301,20 @@
         {
           "album_name": "Shipped (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/71Qbl4RfFVNUXFmiGQnHBu",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 35936,
+      "game_name": "Shipwreck",
+      "game_url": "https://ostdb.net/games/shipwreck",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b5aa4dbf062f5265e872d6bc",
+      "albums": [
+        {
+          "album_name": "Shipwreck: The Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7wfJw58ckNLPIrM2Ml4Up2",
           "apple_music_url": "",
           "album_link_url": ""
         }
