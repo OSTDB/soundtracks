@@ -3954,7 +3954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New York Mysteries 2: High Voltage | 89632 | [89632-new-york-mysteries-2-high-voltage.json](./89632-new-york-mysteries-2-high-voltage.json) |
 | New York Mysteries 5: Power of Art | 418315 | [418315-new-york-mysteries-5-power-of-art.json](./418315-new-york-mysteries-5-power-of-art.json) |
 | New York Mysteries 6: The Undying | 428300 | [428300-new-york-mysteries-6-the-undying.json](./428300-new-york-mysteries-6-the-undying.json) |
-| New York Mysteries: High Voltage | 34697 | [34697-new-york-mysteries-high-voltage.json](./34697-new-york-mysteries-high-voltage.json) |
 | New York Mysteries: Power of Art | 255307 | [255307-new-york-mysteries-power-of-art.json](./255307-new-york-mysteries-power-of-art.json) |
 | New York Mysteries: Power of Art - Collector's Edition | 339642 | [339642-new-york-mysteries-power-of-art-collectors-edition.json](./339642-new-york-mysteries-power-of-art-collectors-edition.json) |
 | New York Mysteries: Secrets of the Mafia | 35163 | [35163-new-york-mysteries-secrets-of-the-mafia.json](./35163-new-york-mysteries-secrets-of-the-mafia.json) |
@@ -6121,8 +6120,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NinjaFall | 223206 | [223206-ninjafall.json](./223206-ninjafall.json) |
 | NinjaFT | 237426 | [237426-ninjaft.json](./237426-ninjaft.json) |
 | NinjaGo Endless Runner | 59303 | [59303-ninjago-endless-runner.json](./59303-ninjago-endless-runner.json) |
-| Ninjahtic | 34887 | [34887-ninjahtic.json](./34887-ninjahtic.json) |
-| Ninjahtic Mind Tricks | 34818 | [34818-ninjahtic-mind-tricks.json](./34818-ninjahtic-mind-tricks.json) |
 | Ninjakul 2: The Last Ninja | 421590 | [421590-ninjakul-2-the-last-ninja.json](./421590-ninjakul-2-the-last-ninja.json) |
 | Ninjakul in the AUIC Temple | 421591 | [421591-ninjakul-in-the-auic-temple.json](./421591-ninjakul-in-the-auic-temple.json) |
 | Ninjala | 103346 | [103346-ninjala.json](./103346-ninjala.json) |
