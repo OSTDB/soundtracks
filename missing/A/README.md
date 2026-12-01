@@ -2319,7 +2319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abduction | 268333 | [268333-abduction.json](./268333-abduction.json) |
 | Abduction | 288123 | [288123-abduction.json](./288123-abduction.json) |
 | Abduction | 312919 | [312919-abduction.json](./312919-abduction.json) |
-| Abduction Action! Plus | 35490 | [35490-abduction-action-plus.json](./35490-abduction-action-plus.json) |
 | Abduction Bit | 30664 | [30664-abduction-bit.json](./30664-abduction-bit.json) |
 | Abduction Episode 1: Her Name Was Sarah | 32170 | [32170-abduction-episode-1-her-name-was-sarah.json](./32170-abduction-episode-1-her-name-was-sarah.json) |
 | Abduction Escape | 337117 | [337117-abduction-escape.json](./337117-abduction-escape.json) |
@@ -2420,7 +2419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abomin-Agency! | 312658 | [312658-abomin-agency.json](./312658-abomin-agency.json) |
 | Abomination | 71602 | [71602-abomination.json](./71602-abomination.json) |
 | Abomination Ops | 355575 | [355575-abomination-ops.json](./355575-abomination-ops.json) |
-| Abomination Tower | 36011 | [36011-abomination-tower.json](./36011-abomination-tower.json) |
 | Abomiracers | 197084 | [197084-abomiracers.json](./197084-abomiracers.json) |
 | Abondoned Village | 277282 | [277282-abondoned-village.json](./277282-abondoned-village.json) |
 | Aborigenus | 110070 | [110070-aborigenus.json](./110070-aborigenus.json) |
@@ -10738,7 +10736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | An Idle Nightmare | 334839 | [334839-an-idle-nightmare.json](./334839-an-idle-nightmare.json) |
 | An Idle Nightmare 2: Sabbath | 335018 | [335018-an-idle-nightmare-2-sabbath.json](./335018-an-idle-nightmare-2-sabbath.json) |
 | An Imp and an Impostor | 378174 | [378174-an-imp-and-an-impostor.json](./378174-an-imp-and-an-impostor.json) |
-| An Imp? A Fiend! | 35635 | [35635-an-imp-a-fiend.json](./35635-an-imp-a-fiend.json) |
 | An Incremental Game About Placing Blocks | 390177 | [390177-an-incremental-game-about-placing-blocks.json](./390177-an-incremental-game-about-placing-blocks.json) |
 | An Indie Game a Month: Unreal Journey | 190973 | [190973-an-indie-game-a-month-unreal-journey.json](./190973-an-indie-game-a-month-unreal-journey.json) |
 | An Inner Walk | 251061 | [251061-an-inner-walk.json](./251061-an-inner-walk.json) |
@@ -12907,7 +12904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Another Small Favor... | 58011 | [58011-another-small-favor.json](./58011-another-small-favor.json) |
 | Another Sonic 2 Remake | 299015 | [299015-another-sonic-2-remake.json](./299015-another-sonic-2-remake.json) |
 | Another Space Opera: Episode 1 - The Wake of The Giant | 216469 | [216469-another-space-opera-episode-1-the-wake-of-the-giant.json](./216469-another-space-opera-episode-1-the-wake-of-the-giant.json) |
-| Another Star | 35545 | [35545-another-star.json](./35545-another-star.json) |
 | Another Summer | 420474 | [420474-another-summer.json](./420474-another-summer.json) |
 | Another Super Mario 3D | 132829 | [132829-another-super-mario-3d.json](./132829-another-super-mario-3d.json) |
 | Another Super Mario Bros. Wii | 132850 | [132850-another-super-mario-bros-wii.json](./132850-another-super-mario-bros-wii.json) |
@@ -13154,7 +13150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anti-Idle: The Game | 225644 | [225644-anti-idle-the-game.json](./225644-anti-idle-the-game.json) |
 | Anti-Jump-Man | 130374 | [130374-anti-jump-man.json](./130374-anti-jump-man.json) |
 | Anti-Nightmare Master Plan | 211435 | [211435-anti-nightmare-master-plan.json](./211435-anti-nightmare-master-plan.json) |
-| Anti-Opoly | 35916 | [35916-anti-opoly.json](./35916-anti-opoly.json) |
 | Anti-Sane | 236798 | [236798-anti-sane.json](./236798-anti-sane.json) |
 | Anti-Science Brigade | 149908 | [149908-anti-science-brigade.json](./149908-anti-science-brigade.json) |
 | Anti-TuringTest | 371914 | [371914-anti-turingtest.json](./371914-anti-turingtest.json) |
@@ -14093,7 +14088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apsaras | 425673 | [425673-apsaras.json](./425673-apsaras.json) |
 | Apsis | 193090 | [193090-apsis.json](./193090-apsis.json) |
 | Apsis Online | 169600 | [169600-apsis-online.json](./169600-apsis-online.json) |
-| APT | 35534 | [35534-apt.json](./35534-apt.json) |
 | Apt. 407 | 345437 | [345437-apt-407.json](./345437-apt-407.json) |
 | Apt. Map | 227438 | [227438-apt-map.json](./227438-apt-map.json) |
 | Aptacris: Dipolos Anomalia | 424732 | [424732-aptacris-dipolos-anomalia.json](./424732-aptacris-dipolos-anomalia.json) |
@@ -15873,7 +15867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Area Radar Controller | 15600 | [15600-area-radar-controller.json](./15600-area-radar-controller.json) |
 | Area Wars | 429411 | [429411-area-wars.json](./429411-area-wars.json) |
 | Area Zero | 360739 | [360739-area-zero.json](./360739-area-zero.json) |
-| Area-X | 35734 | [35734-area-x.json](./35734-area-x.json) |
 | Area: Zero | 221151 | [221151-area-zero.json](./221151-area-zero.json) |
 | Area93 | 265502 | [265502-area93.json](./265502-area93.json) |
 | aReaker Water | 74068 | [74068-areaker-water.json](./74068-areaker-water.json) |
@@ -19096,7 +19089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astronaut Adventure | 323489 | [323489-astronaut-adventure.json](./323489-astronaut-adventure.json) |
 | Astronaut Assault | 291286 | [291286-astronaut-assault.json](./291286-astronaut-assault.json) |
 | Astronaut Bundle | 247142 | [247142-astronaut-bundle.json](./247142-astronaut-bundle.json) |
-| Astronaut Simulator | 35580 | [35580-astronaut-simulator.json](./35580-astronaut-simulator.json) |
 | Astronaut Simulator | 396223 | [396223-astronaut-simulator.json](./396223-astronaut-simulator.json) |
 | Astronaut Spacewalk | 174354 | [174354-astronaut-spacewalk.json](./174354-astronaut-spacewalk.json) |
 | Astronaut Training | 238791 | [238791-astronaut-training.json](./238791-astronaut-training.json) |
@@ -20059,7 +20051,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Attack of the Killer Tomatoes | 28435 | [28435-attack-of-the-killer-tomatoes.json](./28435-attack-of-the-killer-tomatoes.json) |
 | Attack of the Killer Tomatoes | 7761 | [7761-attack-of-the-killer-tomatoes.json](./7761-attack-of-the-killer-tomatoes.json) |
 | Attack of the Killer Virus | 413256 | [413256-attack-of-the-killer-virus.json](./413256-attack-of-the-killer-virus.json) |
-| Attack of the Labyrinth + | 35539 | [35539-attack-of-the-labyrinth.json](./35539-attack-of-the-labyrinth.json) |
 | Attack of the Mechadonk: The Ultimate Donkey | 173200 | [173200-attack-of-the-mechadonk-the-ultimate-donkey.json](./173200-attack-of-the-mechadonk-the-ultimate-donkey.json) |
 | Attack of the Movies 3D | 4683 | [4683-attack-of-the-movies-3d.json](./4683-attack-of-the-movies-3d.json) |
 | Attack of the Murder Hornets | 180495 | [180495-attack-of-the-murder-hornets.json](./180495-attack-of-the-murder-hornets.json) |
