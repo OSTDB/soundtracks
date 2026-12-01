@@ -1707,7 +1707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VenusBlood Gaia International | 260444 | [260444-venusblood-gaia-international.json](./260444-venusblood-gaia-international.json) |
 | VenusBlood Hollow International | 186513 | [186513-venusblood-hollow-international.json](./186513-venusblood-hollow-international.json) |
 | VenusBlood Ragnarok International | 348435 | [348435-venusblood-ragnarok-international.json](./348435-venusblood-ragnarok-international.json) |
-| Venusian Vengeance | 35704 | [35704-venusian-vengeance.json](./35704-venusian-vengeance.json) |
 | Venusville | 312829 | [312829-venusville.json](./312829-venusville.json) |
 | Ver | 193032 | [193032-ver.json](./193032-ver.json) |
 | Vera Blanc: Full Moon | 140912 | [140912-vera-blanc-full-moon.json](./140912-vera-blanc-full-moon.json) |
@@ -4258,7 +4257,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vox in Tenebris | 349314 | [349314-vox-in-tenebris.json](./349314-vox-in-tenebris.json) |
 | Vox Manipuli | 365319 | [365319-vox-manipuli.json](./365319-vox-manipuli.json) |
 | Vox Populi II: 2026-2029 | 418822 | [418822-vox-populi-ii-2026-2029.json](./418822-vox-populi-ii-2026-2029.json) |
-| Vox Populi Vox Dei 2 | 35892 | [35892-vox-populi-vox-dei-2.json](./35892-vox-populi-vox-dei-2.json) |
 | Vox Populi, Vox Dei | 242914 | [242914-vox-populi-vox-dei.json](./242914-vox-populi-vox-dei.json) |
 | Vox Populi: Australia 2025 | 371806 | [371806-vox-populi-australia-2025.json](./371806-vox-populi-australia-2025.json) |
 | Vox Populi: Brazil 2022 | 220522 | [220522-vox-populi-brazil-2022.json](./220522-vox-populi-brazil-2022.json) |
