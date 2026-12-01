@@ -1153,6 +1153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raid One: 1 vs 5 Online Boss Battle | 403854 | [403854-raid-one-1-vs-5-online-boss-battle.json](./403854-raid-one-1-vs-5-online-boss-battle.json) |
 | Raid over Moscow | 18168 | [18168-raid-over-moscow.json](./18168-raid-over-moscow.json) |
 | Raid over Moscow | 251636 | [251636-raid-over-moscow.json](./251636-raid-over-moscow.json) |
+| Raid Racers | 431801 | [431801-raid-racers.json](./431801-raid-racers.json) |
 | Raid Run | 302869 | [302869-raid-run.json](./302869-raid-run.json) |
 | Raid Rush | 355014 | [355014-raid-rush.json](./355014-raid-rush.json) |
 | Raid the Dungeon | 299200 | [299200-raid-the-dungeon.json](./299200-raid-the-dungeon.json) |
@@ -2940,7 +2941,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RC Rush | 152566 | [152566-rc-rush.json](./152566-rc-rush.json) |
 | RC Service Simulator | 127521 | [127521-rc-service-simulator.json](./127521-rc-service-simulator.json) |
 | RC SIM 2022 | 369554 | [369554-rc-sim-2022.json](./369554-rc-sim-2022.json) |
-| RC Simulation 2.0 | 34978 | [34978-rc-simulation-2-0.json](./34978-rc-simulation-2-0.json) |
 | RC Spy Drone 2018 | 102548 | [102548-rc-spy-drone-2018.json](./102548-rc-spy-drone-2018.json) |
 | RC Tandems | 427142 | [427142-rc-tandems.json](./427142-rc-tandems.json) |
 | RC Toy Machines | 100173 | [100173-rc-toy-machines.json](./100173-rc-toy-machines.json) |
@@ -3103,6 +3103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re:Vessel | 202321 | [202321-re-vessel.json](./202321-re-vessel.json) |
 | Re:Viced | 61945 | [61945-re-viced.json](./61945-re-viced.json) |
 | Re:volvers8 | 109291 | [109291-re-volvers8.json](./109291-re-volvers8.json) |
+| Re:Wire | 422670 | [422670-re-wire.json](./422670-re-wire.json) |
 | Re:Zero - Infinity | 193944 | [193944-re-zero-infinity.json](./193944-re-zero-infinity.json) |
 | Re:Zero - Starting Life in Another World: Death or Kiss | 26668 | [26668-re-zero-starting-life-in-another-world-death-or-kiss.json](./26668-re-zero-starting-life-in-another-world-death-or-kiss.json) |
 | Re:Zero - Starting Life in Another World: Lost in Memories | 137943 | [137943-re-zero-starting-life-in-another-world-lost-in-memories.json](./137943-re-zero-starting-life-in-another-world-lost-in-memories.json) |
@@ -3888,7 +3889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebel Tank Solo-Raid | 333131 | [333131-rebel-tank-solo-raid.json](./333131-rebel-tank-solo-raid.json) |
 | Rebel Transmute | 128766 | [128766-rebel-transmute.json](./128766-rebel-transmute.json) |
 | Rebel Trucker: Cajun Blood Money | 50911 | [50911-rebel-trucker-cajun-blood-money.json](./50911-rebel-trucker-cajun-blood-money.json) |
-| Rebel Wings | 35051 | [35051-rebel-wings.json](./35051-rebel-wings.json) |
 | Rebel! | 259138 | [259138-rebel.json](./259138-rebel.json) |
 | Rebel! Pure Love Fighters! | 153027 | [153027-rebel-pure-love-fighters.json](./153027-rebel-pure-love-fighters.json) |
 | Rebellion | 223359 | [223359-rebellion.json](./223359-rebellion.json) |
@@ -4842,7 +4842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redemption Reapers | 228744 | [228744-redemption-reapers.json](./228744-redemption-reapers.json) |
 | Redemption: Eternal Quest | 34754 | [34754-redemption-eternal-quest.json](./34754-redemption-eternal-quest.json) |
 | Redemption: Liar | 65221 | [65221-redemption-liar.json](./65221-redemption-liar.json) |
-| Redemption: Saints and Sinners | 35425 | [35425-redemption-saints-and-sinners.json](./35425-redemption-saints-and-sinners.json) |
 | Redemption: The Sin Eternal | 423656 | [423656-redemption-the-sin-eternal.json](./423656-redemption-the-sin-eternal.json) |
 | Redemption: Tyranny of Daetorem | 86315 | [86315-redemption-tyranny-of-daetorem.json](./86315-redemption-tyranny-of-daetorem.json) |
 | Redemption: Wrath of Sin | 265568 | [265568-redemption-wrath-of-sin.json](./265568-redemption-wrath-of-sin.json) |
@@ -4953,7 +4952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redshaw Valley | 426597 | [426597-redshaw-valley.json](./426597-redshaw-valley.json) |
 | RedShift | 328963 | [328963-redshift.json](./328963-redshift.json) |
 | Redshift 7 | 27253 | [27253-redshift-7.json](./27253-redshift-7.json) |
-| Redshift Blueshift | 35314 | [35314-redshift-blueshift.json](./35314-redshift-blueshift.json) |
 | Redshift VR | 111067 | [111067-redshift-vr.json](./111067-redshift-vr.json) |
 | RedShip | 188968 | [188968-redship.json](./188968-redship.json) |
 | Redshirt | 9220 | [9220-redshirt.json](./9220-redshirt.json) |
@@ -7186,7 +7184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retruco 3D | 401508 | [401508-retruco-3d.json](./401508-retruco-3d.json) |
 | Retry | 60715 | [60715-retry.json](./60715-retry.json) |
 | Retrys | 355576 | [355576-retrys.json](./355576-retrys.json) |
-| Retsnom | 34946 | [34946-retsnom.json](./34946-retsnom.json) |
 | Rettend: File 1 | 185931 | [185931-rettend-file-1.json](./185931-rettend-file-1.json) |
 | Rettou Juudan Nekkyoku Janshi: Higashi Nippon-hen | 56052 | [56052-rettou-juudan-nekkyoku-janshi-higashi-nippon-hen.json](./56052-rettou-juudan-nekkyoku-janshi-higashi-nippon-hen.json) |
 | Rettungssimulator Online | 144937 | [144937-rettungssimulator-online.json](./144937-rettungssimulator-online.json) |
@@ -9181,7 +9178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rising | 32387 | [32387-rising.json](./32387-rising.json) |
 | Rising Angels: Fates | 60441 | [60441-rising-angels-fates.json](./60441-rising-angels-fates.json) |
 | Rising Angels: Fates Allegiance | 75215 | [75215-rising-angels-fates-allegiance.json](./75215-rising-angels-fates-allegiance.json) |
-| Rising Angels: Hope | 35326 | [35326-rising-angels-hope.json](./35326-rising-angels-hope.json) |
 | Rising Angels: Judgment | 341394 | [341394-rising-angels-judgment.json](./341394-rising-angels-judgment.json) |
 | Rising Angels: Reborn | 17817 | [17817-rising-angels-reborn.json](./17817-rising-angels-reborn.json) |
 | Rising Angels: The Red Rose | 60424 | [60424-rising-angels-the-red-rose.json](./60424-rising-angels-the-red-rose.json) |
@@ -9971,7 +9967,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robbers Runners | 86717 | [86717-robbers-runners.json](./86717-robbers-runners.json) |
 | Robbery Bob | 19501 | [19501-robbery-bob.json](./19501-robbery-bob.json) |
 | Robbery Bob 2: Double Trouble | 114650 | [114650-robbery-bob-2-double-trouble.json](./114650-robbery-bob-2-double-trouble.json) |
-| Robbery Bob: Man of Steal | 35166 | [35166-robbery-bob-man-of-steal.json](./35166-robbery-bob-man-of-steal.json) |
 | Robbery Day | 334206 | [334206-robbery-day.json](./334206-robbery-day.json) |
 | Robbery Madness: Thief Games | 219782 | [219782-robbery-madness-thief-games.json](./219782-robbery-madness-thief-games.json) |
 | Robbery Rush | 315940 | [315940-robbery-rush.json](./315940-robbery-rush.json) |
@@ -11685,6 +11680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue-Fp | 242970 | [242970-rogue-fp.json](./242970-rogue-fp.json) |
 | Rogue-Like: Evolution | 282677 | [282677-rogue-like-evolution.json](./282677-rogue-like-evolution.json) |
 | Rogue, Rogue, Baby! | 238694 | [238694-rogue-rogue-baby.json](./238694-rogue-rogue-baby.json) |
+| Rogue: Amulet of Aivilo | 431749 | [431749-rogue-amulet-of-aivilo.json](./431749-rogue-amulet-of-aivilo.json) |
 | Rogue: Genesia | 211066 | [211066-rogue-genesia.json](./211066-rogue-genesia.json) |
 | Rogue: The Adventure Game | 73979 | [73979-rogue-the-adventure-game.json](./73979-rogue-the-adventure-game.json) |
 | Rogue'n Roll | 29362 | [29362-roguen-roll.json](./29362-roguen-roll.json) |
@@ -12100,7 +12096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rolling Ronny | 12752 | [12752-rolling-ronny.json](./12752-rolling-ronny.json) |
 | Rolling Rumble | 123781 | [123781-rolling-rumble.json](./123781-rolling-rumble.json) |
 | Rolling Rush | 223168 | [223168-rolling-rush.json](./223168-rolling-rush.json) |
-| Rolling Shapes | 35214 | [35214-rolling-shapes.json](./35214-rolling-shapes.json) |
 | Rolling Sky | 403281 | [403281-rolling-sky.json](./403281-rolling-sky.json) |
 | Rolling Sky | 57247 | [57247-rolling-sky.json](./57247-rolling-sky.json) |
 | Rolling Sky 2 | 146801 | [146801-rolling-sky-2.json](./146801-rolling-sky-2.json) |
@@ -13761,7 +13756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugby League Live 4: World Cup Edition | 83777 | [83777-rugby-league-live-4-world-cup-edition.json](./83777-rugby-league-live-4-world-cup-edition.json) |
 | Rugby League Raw | 385080 | [385080-rugby-league-raw.json](./385080-rugby-league-raw.json) |
 | Rugby League Riot | 274478 | [274478-rugby-league-riot.json](./274478-rugby-league-riot.json) |
-| Rugby League Team Manager 2015 | 35315 | [35315-rugby-league-team-manager-2015.json](./35315-rugby-league-team-manager-2015.json) |
 | Rugby League Team Manager 4 | 324617 | [324617-rugby-league-team-manager-4.json](./324617-rugby-league-team-manager-4.json) |
 | Rugby Manager | 126086 | [126086-rugby-manager.json](./126086-rugby-manager.json) |
 | Rugby Nations 15 | 194164 | [194164-rugby-nations-15.json](./194164-rugby-nations-15.json) |
@@ -15034,7 +15028,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruyn HD | 345565 | [345565-ruyn-hd.json](./345565-ruyn-hd.json) |
 | Ruza | 222696 | [222696-ruza.json](./222696-ruza.json) |
 | Ruzar: The Dark Stones | 310217 | [310217-ruzar-the-dark-stones.json](./310217-ruzar-the-dark-stones.json) |
-| Ruzh Delta Z | 35230 | [35230-ruzh-delta-z.json](./35230-ruzh-delta-z.json) |
 | Ruzzle | 58212 | [58212-ruzzle.json](./58212-ruzzle.json) |
 | Ruzzle Adventure | 38910 | [38910-ruzzle-adventure.json](./38910-ruzzle-adventure.json) |
 | RV Co-Op Roadtrip | 405192 | [405192-rv-co-op-roadtrip.json](./405192-rv-co-op-roadtrip.json) |
