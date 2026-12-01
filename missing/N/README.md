@@ -8182,6 +8182,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notified | 107728 | [107728-notified.json](./107728-notified.json) |
 | Notmads | 211700 | [211700-notmads.json](./211700-notmads.json) |
 | Notmycar | 85834 | [85834-notmycar.json](./85834-notmycar.json) |
+| Notoris 2: Warlords | 432206 | [432206-notoris-2-warlords.json](./432206-notoris-2-warlords.json) |
 | Notoris: The Goblin War | 191174 | [191174-notoris-the-goblin-war.json](./191174-notoris-the-goblin-war.json) |
 | Notpron | 202394 | [202394-notpron.json](./202394-notpron.json) |
 | Notre-Dame de Paris: Journey Back in Time | 151074 | [151074-notre-dame-de-paris-journey-back-in-time.json](./151074-notre-dame-de-paris-journey-back-in-time.json) |
