@@ -26,8 +26,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | C-War 2 | 119010 | [119010-c-war-2.json](./119010-c-war-2.json) |
 | C-Wars | 16658 | [16658-c-wars.json](./16658-c-wars.json) |
 | C: The Contra Adventure | 45010 | [45010-c-the-contra-adventure.json](./45010-c-the-contra-adventure.json) |
-| C:\raft | 34862 | [34862-c-raft.json](./34862-c-raft.json) |
-| C. Kane | 34880 | [34880-c-kane.json](./34880-c-kane.json) |
 | C.A.G.E. | 414376 | [414376-c-a-g-e.json](./414376-c-a-g-e.json) |
 | C.A.L.O.R.I.E.S. 9000 | 183492 | [183492-c-a-l-o-r-i-e-s-9000.json](./183492-c-a-l-o-r-i-e-s-9000.json) |
 | C.A.P.I | 307422 | [307422-c-a-p-i.json](./307422-c-a-p-i.json) |
@@ -1043,7 +1041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Call of the Winter Monarch | 183758 | [183758-call-of-the-winter-monarch.json](./183758-call-of-the-winter-monarch.json) |
 | Call of Thief | 363598 | [363598-call-of-thief.json](./363598-call-of-thief.json) |
 | Call of Thrones | 143186 | [143186-call-of-thrones.json](./143186-call-of-thrones.json) |
-| Call of Tomsk-7 | 34751 | [34751-call-of-tomsk-7.json](./34751-call-of-tomsk-7.json) |
 | Call of Toys: Tower Defense! | 275357 | [275357-call-of-toys-tower-defense.json](./275357-call-of-toys-tower-defense.json) |
 | Call Of Unity | 387734 | [387734-call-of-unity.json](./387734-call-of-unity.json) |
 | Call of War | 55476 | [55476-call-of-war.json](./55476-call-of-war.json) |
@@ -2528,7 +2525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Car Mats | 219384 | [219384-car-mats.json](./219384-car-mats.json) |
 | Car Mayhem | 119511 | [119511-car-mayhem.json](./119511-car-mayhem.json) |
 | Car Mechanic Flipper | 113661 | [113661-car-mechanic-flipper.json](./113661-car-mechanic-flipper.json) |
-| Car Mechanic Manager | 34569 | [34569-car-mechanic-manager.json](./34569-car-mechanic-manager.json) |
 | Car Mechanic Manager 2023 | 197276 | [197276-car-mechanic-manager-2023.json](./197276-car-mechanic-manager-2023.json) |
 | Car Mechanic Pinball | 219301 | [219301-car-mechanic-pinball.json](./219301-car-mechanic-pinball.json) |
 | Car Mechanic Shop Simulator | 322660 | [322660-car-mechanic-shop-simulator.json](./322660-car-mechanic-shop-simulator.json) |
@@ -3872,7 +3868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cashier Simulator | 332312 | [332312-cashier-simulator.json](./332312-cashier-simulator.json) |
 | Cashket | 432172 | [432172-cashket.json](./432172-cashket.json) |
 | Cashrooms | 338494 | [338494-cashrooms.json](./338494-cashrooms.json) |
-| Cashtronauts | 34834 | [34834-cashtronauts.json](./34834-cashtronauts.json) |
 | Casina: A Visual Novel set in Ancient Greece | 144016 | [144016-casina-a-visual-novel-set-in-ancient-greece.json](./144016-casina-a-visual-novel-set-in-ancient-greece.json) |
 | Casino | 206887 | [206887-casino.json](./206887-casino.json) |
 | Casino | 54797 | [54797-casino.json](./54797-casino.json) |
@@ -9794,7 +9789,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicles of the Mattock | 181676 | [181676-chronicles-of-the-mattock.json](./181676-chronicles-of-the-mattock.json) |
 | Chronicles Of The Sinner | 426697 | [426697-chronicles-of-the-sinner.json](./426697-chronicles-of-the-sinner.json) |
 | Chronicles of the Sword | 15477 | [15477-chronicles-of-the-sword.json](./15477-chronicles-of-the-sword.json) |
-| Chronicles of the Witches and Warlocks | 34614 | [34614-chronicles-of-the-witches-and-warlocks.json](./34614-chronicles-of-the-witches-and-warlocks.json) |
 | Chronicles of the Wolf | 258184 | [258184-chronicles-of-the-wolf.json](./258184-chronicles-of-the-wolf.json) |
 | Chronicles of Time: Timeline Zero | 239723 | [239723-chronicles-of-time-timeline-zero.json](./239723-chronicles-of-time-timeline-zero.json) |
 | Chronicles of Tsufanubra | 123252 | [123252-chronicles-of-tsufanubra.json](./123252-chronicles-of-tsufanubra.json) |
@@ -12809,7 +12803,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CMSR | 247124 | [247124-cmsr.json](./247124-cmsr.json) |
 | CMT Presents: Karaoke Revolution Country | 81142 | [81142-cmt-presents-karaoke-revolution-country.json](./81142-cmt-presents-karaoke-revolution-country.json) |
 | CMYP | 234603 | [234603-cmyp.json](./234603-cmyp.json) |
-| CMYW | 34607 | [34607-cmyw.json](./34607-cmyw.json) |
 | Co Operation: MultiTurn | 217500 | [217500-co-operation-multiturn.json](./217500-co-operation-multiturn.json) |
 | Co-Ape: Rise of the Monke | 349006 | [349006-co-ape-rise-of-the-monke.json](./349006-co-ape-rise-of-the-monke.json) |
 | Co-Drive Chaos | 389952 | [389952-co-drive-chaos.json](./389952-co-drive-chaos.json) |
@@ -13847,7 +13840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Collision Hero | 175854 | [175854-collision-hero.json](./175854-collision-hero.json) |
 | Collision Paradise | 259905 | [259905-collision-paradise.json](./259905-collision-paradise.json) |
 | Collision System Test | 369007 | [369007-collision-system-test.json](./369007-collision-system-test.json) |
-| Collisions | 34756 | [34756-collisions.json](./34756-collisions.json) |
 | Collisions: Cosmic Geometry | 346925 | [346925-collisions-cosmic-geometry.json](./346925-collisions-cosmic-geometry.json) |
 | Collisus | 149736 | [149736-collisus.json](./149736-collisus.json) |
 | Colloc | 120424 | [120424-colloc.json](./120424-colloc.json) |
@@ -13903,7 +13895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colony 7 | 8398 | [8398-colony-7.json](./8398-colony-7.json) |
 | Colony Alpha | 387847 | [387847-colony-alpha.json](./387847-colony-alpha.json) |
 | Colony Antares | 150682 | [150682-colony-antares.json](./150682-colony-antares.json) |
-| Colony Assault | 34554 | [34554-colony-assault.json](./34554-colony-assault.json) |
 | Colony Attack | 323097 | [323097-colony-attack.json](./323097-colony-attack.json) |
 | Colony Battle | 145686 | [145686-colony-battle.json](./145686-colony-battle.json) |
 | Colony Defenders TD | 286648 | [286648-colony-defenders-td.json](./286648-colony-defenders-td.json) |
@@ -22035,7 +22026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ctrl+Alt+Repeat | 274088 | [274088-ctrl-alt-repeat.json](./274088-ctrl-alt-repeat.json) |
 | CtrlC | 239735 | [239735-ctrlc.json](./239735-ctrlc.json) |
 | Ctrlsink | 390252 | [390252-ctrlsink.json](./390252-ctrlsink.json) |
-| CTU: Counter Terrorism Unit | 34586 | [34586-ctu-counter-terrorism-unit.json](./34586-ctu-counter-terrorism-unit.json) |
 | CTU: Marine Sharpshooter | 27560 | [27560-ctu-marine-sharpshooter.json](./27560-ctu-marine-sharpshooter.json) |
 | Cu-Blit | 190372 | [190372-cu-blit.json](./190372-cu-blit.json) |
 | Cu-On-Pa BS Ban | 134436 | [134436-cu-on-pa-bs-ban.json](./134436-cu-on-pa-bs-ban.json) |
