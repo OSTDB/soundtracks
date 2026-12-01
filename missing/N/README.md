@@ -8185,7 +8185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notoris: The Goblin War | 191174 | [191174-notoris-the-goblin-war.json](./191174-notoris-the-goblin-war.json) |
 | Notpron | 202394 | [202394-notpron.json](./202394-notpron.json) |
 | Notre-Dame de Paris: Journey Back in Time | 151074 | [151074-notre-dame-de-paris-journey-back-in-time.json](./151074-notre-dame-de-paris-journey-back-in-time.json) |
-| Notrium | 35751 | [35751-notrium.json](./35751-notrium.json) |
 | Nótt & Dagr | 135039 | [135039-nott-and-dagr.json](./135039-nott-and-dagr.json) |
 | Nott Longa | 181090 | [181090-nott-longa.json](./181090-nott-longa.json) |
 | Nottolot | 290648 | [290648-nottolot.json](./290648-nottolot.json) |
