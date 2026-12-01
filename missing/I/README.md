@@ -3591,7 +3591,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incel Simulator | 315286 | [315286-incel-simulator.json](./315286-incel-simulator.json) |
 | Incel Syndrome | 156721 | [156721-incel-syndrome.json](./156721-incel-syndrome.json) |
 | InCell | 12302 | [12302-incell.json](./12302-incell.json) |
-| InCell VR | 34595 | [34595-incell-vr.json](./34595-incell-vr.json) |
 | Incelthread | 345448 | [345448-incelthread.json](./345448-incelthread.json) |
 | Incen(diary) | 357115 | [357115-incen-diary.json](./357115-incen-diary.json) |
 | Incendium | 246205 | [246205-incendium.json](./246205-incendium.json) |
@@ -4242,7 +4241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inferno | 274190 | [274190-inferno.json](./274190-inferno.json) |
 | Inferno | 346092 | [346092-inferno.json](./346092-inferno.json) |
 | Inferno | 91849 | [91849-inferno.json](./91849-inferno.json) |
-| Inferno 2 | 34822 | [34822-inferno-2.json](./34822-inferno-2.json) |
 | Inferno Arena | 197505 | [197505-inferno-arena.json](./197505-inferno-arena.json) |
 | Inferno Cafe | 425203 | [425203-inferno-cafe.json](./425203-inferno-cafe.json) |
 | Inferno Climber | 33761 | [33761-inferno-climber.json](./33761-inferno-climber.json) |
