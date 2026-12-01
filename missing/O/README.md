@@ -2377,7 +2377,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once and Future | 73068 | [73068-once-and-future.json](./73068-once-and-future.json) |
 | Once Be Human | 208149 | [208149-once-be-human.json](./208149-once-be-human.json) |
 | Once Before Us | 373838 | [373838-once-before-us.json](./373838-once-before-us.json) |
-| Once Bitten, Twice Dead | 35491 | [35491-once-bitten-twice-dead.json](./35491-once-bitten-twice-dead.json) |
 | Once Chance | 16755 | [16755-once-chance.json](./16755-once-chance.json) |
 | Once Clover Died | 318845 | [318845-once-clover-died.json](./318845-once-clover-died.json) |
 | Once Ever After | 111467 | [111467-once-ever-after.json](./111467-once-ever-after.json) |
@@ -4359,7 +4358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit Drop | 120339 | [120339-orbit-drop.json](./120339-orbit-drop.json) |
 | Orbit Economica | 337343 | [337343-orbit-economica.json](./337343-orbit-economica.json) |
 | Orbit Express | 258401 | [258401-orbit-express.json](./258401-orbit-express.json) |
-| Orbit HD | 35595 | [35595-orbit-hd.json](./35595-orbit-hd.json) |
 | Orbit Jumping | 26023 | [26023-orbit-jumping.json](./26023-orbit-jumping.json) |
 | Orbit Legends | 110029 | [110029-orbit-legends.json](./110029-orbit-legends.json) |
 | Orbit Maze | 347189 | [347189-orbit-maze.json](./347189-orbit-maze.json) |
@@ -6091,7 +6089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outpost | 14487 | [14487-outpost.json](./14487-outpost.json) |
 | Outpost | 195952 | [195952-outpost.json](./195952-outpost.json) |
 | Outpost | 244185 | [244185-outpost.json](./244185-outpost.json) |
-| Outpost 13 | 35744 | [35744-outpost-13.json](./35744-outpost-13.json) |
 | Outpost 16 | 320862 | [320862-outpost-16.json](./320862-outpost-16.json) |
 | Outpost 2: Divided Destiny | 50138 | [50138-outpost-2-divided-destiny.json](./50138-outpost-2-divided-destiny.json) |
 | Outpost 3 | 312729 | [312729-outpost-3.json](./312729-outpost-3.json) |
