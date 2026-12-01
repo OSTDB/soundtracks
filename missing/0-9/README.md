@@ -231,7 +231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | #Rekt | 86142 | [86142-rekt.json](./86142-rekt.json) |
 | #RunningSnake 2 | 97089 | [97089-runningsnake-2.json](./97089-runningsnake-2.json) |
 | #SelfCare | 106771 | [106771-selfcare.json](./106771-selfcare.json) |
-| #SelfieTennis | 34683 | [34683-selfietennis.json](./34683-selfietennis.json) |
 | #SinucaAttack | 143494 | [143494-sinucaattack.json](./143494-sinucaattack.json) |
 | #SkiJump | 82007 | [82007-skijump.json](./82007-skijump.json) |
 | #Wish travel, Super Puzzles Dream | 147423 | [147423-wish-travel-super-puzzles-dream.json](./147423-wish-travel-super-puzzles-dream.json) |
@@ -502,7 +501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 Million Bounces | 424711 | [424711-10-million-bounces.json](./424711-10-million-bounces.json) |
 | 10 Million Cubes | 431288 | [431288-10-million-cubes.json](./431288-10-million-cubes.json) |
 | 10 Million Pixels | 413109 | [413109-10-million-pixels.json](./413109-10-million-pixels.json) |
-| 10 Minute Barbarian | 34776 | [34776-10-minute-barbarian.json](./34776-10-minute-barbarian.json) |
 | 10 Minute Massacre | 316985 | [316985-10-minute-massacre.json](./316985-10-minute-massacre.json) |
 | 10 Minute Solution | 6464 | [6464-10-minute-solution.json](./6464-10-minute-solution.json) |
 | 10 Minute Solution Knock Out Body | 137758 | [137758-10-minute-solution-knock-out-body.json](./137758-10-minute-solution-knock-out-body.json) |
