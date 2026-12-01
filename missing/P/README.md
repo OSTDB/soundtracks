@@ -19070,6 +19070,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Propeller King | 207674 | [207674-propeller-king.json](./207674-propeller-king.json) |
 | Propeller Pete | 334178 | [334178-propeller-pete.json](./334178-propeller-pete.json) |
 | Propeller Rat | 318333 | [318333-propeller-rat.json](./318333-propeller-rat.json) |
+| Proper Football Boss | 432204 | [432204-proper-football-boss.json](./432204-proper-football-boss.json) |
 | Proper Tosser | 413493 | [413493-proper-tosser.json](./413493-proper-tosser.json) |
 | Property | 83593 | [83593-property.json](./83593-property.json) |
 | Property Brothers Home Design | 187801 | [187801-property-brothers-home-design.json](./187801-property-brothers-home-design.json) |
@@ -20090,6 +20091,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PunBall | 226779 | [226779-punball.json](./226779-punball.json) |
 | Punch & Judy | 354584 | [354584-punch-and-judy.json](./354584-punch-and-judy.json) |
 | Punch A Bunch | 164128 | [164128-punch-a-bunch.json](./164128-punch-a-bunch.json) |
+| Punch a Hole Into My Chest | 432224 | [432224-punch-a-hole-into-my-chest.json](./432224-punch-a-hole-into-my-chest.json) |
 | Punch A Plant! | 306431 | [306431-punch-a-plant.json](./306431-punch-a-plant.json) |
 | Punch Arena | 390726 | [390726-punch-arena.json](./390726-punch-arena.json) |
 | Punch Ball Antonball | 313052 | [313052-punch-ball-antonball.json](./313052-punch-ball-antonball.json) |
