@@ -491,8 +491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Labyrneath | 111055 | [111055-labyrneath.json](./111055-labyrneath.json) |
 | Labyrneath II | 225360 | [225360-labyrneath-ii.json](./225360-labyrneath-ii.json) |
 | Labyronia 2 | 137691 | [137691-labyronia-2.json](./137691-labyronia-2.json) |
-| Labyronia RPG | 34725 | [34725-labyronia-rpg.json](./34725-labyronia-rpg.json) |
-| Labyronia RPG 2 | 34593 | [34593-labyronia-rpg-2.json](./34593-labyronia-rpg-2.json) |
 | Lac Viet Journey | 374915 | [374915-lac-viet-journey.json](./374915-lac-viet-journey.json) |
 | Lac-Pochette Centennial | 398508 | [398508-lac-pochette-centennial.json](./398508-lac-pochette-centennial.json) |
 | Lacerta | 323542 | [323542-lacerta.json](./323542-lacerta.json) |
@@ -540,7 +538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ladies of Sorrow: Night One | 323551 | [323551-ladies-of-sorrow-night-one.json](./323551-ladies-of-sorrow-night-one.json) |
 | Ladies Orders | 121839 | [121839-ladies-orders.json](./121839-ladies-orders.json) |
 | Ladies, Don't Tempt My Immortality | 384297 | [384297-ladies-dont-tempt-my-immortality.json](./384297-ladies-dont-tempt-my-immortality.json) |
-| Ladra | 34769 | [34769-ladra.json](./34769-ladra.json) |
 | Ladrão de Corpos | 293560 | [293560-ladrao-de-corpos.json](./293560-ladrao-de-corpos.json) |
 | Lady & Lonely Boy: Ojou-sama to Bocchi-kun | 308619 | [308619-lady-and-lonely-boy-ojou-sama-to-bocchi-kun.json](./308619-lady-and-lonely-boy-ojou-sama-to-bocchi-kun.json) |
 | Lady and Blade | 121869 | [121869-lady-and-blade.json](./121869-lady-and-blade.json) |
@@ -3433,7 +3430,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legends of Savvarah: Time of Pariah | 264002 | [264002-legends-of-savvarah-time-of-pariah.json](./264002-legends-of-savvarah-time-of-pariah.json) |
 | Legends of Seven Seas | 221406 | [221406-legends-of-seven-seas.json](./221406-legends-of-seven-seas.json) |
 | Legends of Snooker: One Shot | 170937 | [170937-legends-of-snooker-one-shot.json](./170937-legends-of-snooker-one-shot.json) |
-| Legends of Solitaire: Curse of the Dragons | 34532 | [34532-legends-of-solitaire-curse-of-the-dragons.json](./34532-legends-of-solitaire-curse-of-the-dragons.json) |
 | Legends of Solitaire: Diamond Relic | 138396 | [138396-legends-of-solitaire-diamond-relic.json](./138396-legends-of-solitaire-diamond-relic.json) |
 | Legends of Starkadia | 290902 | [290902-legends-of-starkadia.json](./290902-legends-of-starkadia.json) |
 | Legends of Taria | 425804 | [425804-legends-of-taria.json](./425804-legends-of-taria.json) |
@@ -4470,7 +4466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let's Sing 16 | 53272 | [53272-lets-sing-16.json](./53272-lets-sing-16.json) |
 | Let's Sing 2014 | 60896 | [60896-lets-sing-2014.json](./60896-lets-sing-2014.json) |
 | Let's Sing 2015 | 60897 | [60897-lets-sing-2015.json](./60897-lets-sing-2015.json) |
-| Let's Sing 2016 | 34567 | [34567-lets-sing-2016.json](./34567-lets-sing-2016.json) |
 | Let's Sing 2017 | 82275 | [82275-lets-sing-2017.json](./82275-lets-sing-2017.json) |
 | Let's Sing 2017 with German Hits | 136157 | [136157-lets-sing-2017-with-german-hits.json](./136157-lets-sing-2017-with-german-hits.json) |
 | Let's Sing 2017: Hits Francais et Internationaux | 268192 | [268192-lets-sing-2017-hits-francais-et-internationaux.json](./268192-lets-sing-2017-hits-francais-et-internationaux.json) |
@@ -7943,7 +7938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LocoRoco Midnight Carnival | 247085 | [247085-locoroco-midnight-carnival.json](./247085-locoroco-midnight-carnival.json) |
 | LocoRoco Remastered | 26234 | [26234-locoroco-remastered.json](./26234-locoroco-remastered.json) |
 | LocoSoccer 2 | 300540 | [300540-locosoccer-2.json](./300540-locosoccer-2.json) |
-| LocoSoccer Classic | 34601 | [34601-locosoccer-classic.json](./34601-locosoccer-classic.json) |
 | Locospotter | 83128 | [83128-locospotter.json](./83128-locospotter.json) |
 | Locostation | 399311 | [399311-locostation.json](./399311-locostation.json) |
 | Locotier | 193489 | [193489-locotier.json](./193489-locotier.json) |
