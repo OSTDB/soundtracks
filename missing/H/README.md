@@ -244,7 +244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hacker vs It | 412745 | [412745-hacker-vs-it.json](./412745-hacker-vs-it.json) |
 | Hacker: The Dark Shadow | 423097 | [423097-hacker-the-dark-shadow.json](./423097-hacker-the-dark-shadow.json) |
 | Hacker's Adventure | 142244 | [142244-hackers-adventure.json](./142244-hackers-adventure.json) |
-| Hacker's Beat | 35560 | [35560-hackers-beat.json](./35560-hackers-beat.json) |
 | Hacker’s Journey | 411625 | [411625-hacker-s-journey.json](./411625-hacker-s-journey.json) |
 | Hacker's Life | 271030 | [271030-hackers-life.json](./271030-hackers-life.json) |
 | Hacker's Restart | 367696 | [367696-hackers-restart.json](./367696-hackers-restart.json) |
@@ -14049,7 +14048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunter Desert Simulator: Sniper Rifle | 409533 | [409533-hunter-desert-simulator-sniper-rifle.json](./409533-hunter-desert-simulator-sniper-rifle.json) |
 | Hunter from East | 375524 | [375524-hunter-from-east.json](./375524-hunter-from-east.json) |
 | Hunter From Hell | 383456 | [383456-hunter-from-hell.json](./383456-hunter-from-hell.json) |
-| Hunter Gatherer | 35518 | [35518-hunter-gatherer.json](./35518-hunter-gatherer.json) |
 | Hunter Girls | 159905 | [159905-hunter-girls.json](./159905-hunter-girls.json) |
 | Hunter Girls | 259065 | [259065-hunter-girls.json](./259065-hunter-girls.json) |
 | Hunter Hearts | 164873 | [164873-hunter-hearts.json](./164873-hunter-hearts.json) |
@@ -14973,7 +14971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hypotheticards: a nature collection mystery!! | 182848 | [182848-hypotheticards-a-nature-collection-mystery.json](./182848-hypotheticards-a-nature-collection-mystery.json) |
 | Hypothetimania | 278405 | [278405-hypothetimania.json](./278405-hypothetimania.json) |
 | Hypoxia: One Last Breath | 167291 | [167291-hypoxia-one-last-breath.json](./167291-hypoxia-one-last-breath.json) |
-| Hypt | 35488 | [35488-hypt.json](./35488-hypt.json) |
 | HypurrX | 336535 | [336535-hypurrx.json](./336535-hypurrx.json) |
 | Hyranies CCG | 417831 | [417831-hyranies-ccg.json](./417831-hyranies-ccg.json) |
 | Hyrax Hill | 419963 | [419963-hyrax-hill.json](./419963-hyrax-hill.json) |
