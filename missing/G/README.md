@@ -3676,7 +3676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GeoChampion | 233627 | [233627-geochampion.json](./233627-geochampion.json) |
 | GeoChatter | 191423 | [191423-geochatter.json](./191423-geochatter.json) |
 | GeoCoach | 424677 | [424677-geocoach.json](./424677-geocoach.json) |
-| Geocore | 35654 | [35654-geocore.json](./35654-geocore.json) |
 | Geocraft | 388241 | [388241-geocraft.json](./388241-geocraft.json) |
 | Geode Climb | 261592 | [261592-geode-climb.json](./261592-geode-climb.json) |
 | geoDefence Swarm | 23254 | [23254-geodefence-swarm.json](./23254-geodefence-swarm.json) |
@@ -9607,7 +9606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave Pobbery | 267258 | [267258-grave-pobbery.json](./267258-grave-pobbery.json) |
 | Grave Profits | 420225 | [420225-grave-profits.json](./420225-grave-profits.json) |
 | Grave Prosperity: Part 1 | 96869 | [96869-grave-prosperity-part-1.json](./96869-grave-prosperity-part-1.json) |
-| Grave Prosperity: Redux- part 1 | 35553 | [35553-grave-prosperity-redux-part-1.json](./35553-grave-prosperity-redux-part-1.json) |
 | Grave Prosperity: The Vestigial Princess | 202204 | [202204-grave-prosperity-the-vestigial-princess.json](./202204-grave-prosperity-the-vestigial-princess.json) |
 | Grave Realms | 303986 | [303986-grave-realms.json](./303986-grave-realms.json) |
 | Grave Regrets | 380132 | [380132-grave-regrets.json](./380132-grave-regrets.json) |
@@ -9727,7 +9725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GraviFire | 144277 | [144277-gravifire.json](./144277-gravifire.json) |
 | Gravikitty | 422786 | [422786-gravikitty.json](./422786-gravikitty.json) |
 | Gravillipse | 252159 | [252159-gravillipse.json](./252159-gravillipse.json) |
-| Gravilon | 35652 | [35652-gravilon.json](./35652-gravilon.json) |
 | GraviMaze | 254886 | [254886-gravimaze.json](./254886-gravimaze.json) |
 | Gravinaytor | 305002 | [305002-gravinaytor.json](./305002-gravinaytor.json) |
 | Gravinoid | 128933 | [128933-gravinoid.json](./128933-gravinoid.json) |
@@ -12997,7 +12994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunslingers & Zombies | 117184 | [117184-gunslingers-and-zombies.json](./117184-gunslingers-and-zombies.json) |
 | Gunslingers of the Wasteland vs. The Zombies from Mars | 170503 | [170503-gunslingers-of-the-wasteland-vs-the-zombies-from-mars.json](./170503-gunslingers-of-the-wasteland-vs-the-zombies-from-mars.json) |
 | Gunslugs | 35187 | [35187-gunslugs.json](./35187-gunslugs.json) |
-| Gunslugs 2 | 35977 | [35977-gunslugs-2.json](./35977-gunslugs-2.json) |
 | Gunslugs: Rogue Tactics | 114017 | [114017-gunslugs-rogue-tactics.json](./114017-gunslugs-rogue-tactics.json) |
 | Gunsmith | 355085 | [355085-gunsmith.json](./355085-gunsmith.json) |
 | Gunsmith Master Simulator | 367693 | [367693-gunsmith-master-simulator.json](./367693-gunsmith-master-simulator.json) |
