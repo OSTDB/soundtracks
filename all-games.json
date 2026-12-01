@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T09:20:57.067Z",
-  "total_soundtracks": 3998,
+  "generated_at": "2026-12-01T10:05:57.961Z",
+  "total_soundtracks": 3999,
   "games": [
     {
       "igdb_id": 292844,
@@ -877,6 +877,20 @@
         {
           "album_name": "Adventure Lamp (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0H3ujN7mRcHhez5LjGuEsW",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 35109,
+      "game_name": "ADventure Lib",
+      "game_url": "https://ostdb.net/games/adventure-lib",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c92cc7e83ec60eb5b45cfad4",
+      "albums": [
+        {
+          "album_name": "Adventure Lib (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6G083b892vOoCFgpqr0x5j",
           "apple_music_url": "",
           "album_link_url": ""
         }
