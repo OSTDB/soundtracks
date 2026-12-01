@@ -11234,6 +11234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clang | 85956 | [85956-clang.json](./85956-clang.json) |
 | Clank-Robotics | 407028 | [407028-clank-robotics.json](./407028-clank-robotics.json) |
 | Clank! | 307437 | [307437-clank.json](./307437-clank.json) |
+| Clanker Town | 432186 | [432186-clanker-town.json](./432186-clanker-town.json) |
 | Clankers! | 376050 | [376050-clankers.json](./376050-clankers.json) |
 | Clannad | 262473 | [262473-clannad.json](./262473-clannad.json) |
 | Clannad | 262492 | [262492-clannad.json](./262492-clannad.json) |
@@ -12472,6 +12473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cloudpunk: City of Ghosts | 145294 | [145294-cloudpunk-city-of-ghosts.json](./145294-cloudpunk-city-of-ghosts.json) |
 | Cloudpunk: Ultimate Edition | 193737 | [193737-cloudpunk-ultimate-edition.json](./193737-cloudpunk-ultimate-edition.json) |
 | Cloudrift | 19031 | [19031-cloudrift.json](./19031-cloudrift.json) |
+| Cloudrift Islands | 432113 | [432113-cloudrift-islands.json](./432113-cloudrift-islands.json) |
 | Cloudrooms | 400618 | [400618-cloudrooms.json](./400618-cloudrooms.json) |
 | Clouds & Sheep | 255732 | [255732-clouds-and-sheep.json](./255732-clouds-and-sheep.json) |
 | Clouds & Sheep 2 | 33595 | [33595-clouds-and-sheep-2.json](./33595-clouds-and-sheep-2.json) |
@@ -12659,6 +12661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cluck Yegger in Escape from the Planet of the Poultroid | 59607 | [59607-cluck-yegger-in-escape-from-the-planet-of-the-poultroid.json](./59607-cluck-yegger-in-escape-from-the-planet-of-the-poultroid.json) |
 | Cluck-a-Thon | 258116 | [258116-cluck-a-thon.json](./258116-cluck-a-thon.json) |
 | Cluck: Hat Pack 3 | 248394 | [248394-cluck-hat-pack-3.json](./248394-cluck-hat-pack-3.json) |
+| Cluckin' Crash | 432061 | [432061-cluckin-crash.json](./432061-cluckin-crash.json) |
 | Clucking Dubbed to Feathers | 268872 | [268872-clucking-dubbed-to-feathers.json](./268872-clucking-dubbed-to-feathers.json) |
 | Cluckles Adventure: Premium Edition | 52802 | [52802-cluckles-adventure-premium-edition.json](./52802-cluckles-adventure-premium-edition.json) |
 | Cluckles' Adventure | 29221 | [29221-cluckles-adventure.json](./29221-cluckles-adventure.json) |
@@ -13501,6 +13504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin-Op Kingdom | 98766 | [98766-coin-op-kingdom.json](./98766-coin-op-kingdom.json) |
 | Coin-Op Vice | 289816 | [289816-coin-op-vice.json](./289816-coin-op-vice.json) |
 | Coin$ Pusher Ltd | 408089 | [408089-coin-pusher-ltd.json](./408089-coin-pusher-ltd.json) |
+| Coination | 432150 | [432150-coination.json](./432150-coination.json) |
 | CoinBlock Clicker | 274904 | [274904-coinblock-clicker.json](./274904-coinblock-clicker.json) |
 | Coinbox Hero | 294224 | [294224-coinbox-hero.json](./294224-coinbox-hero.json) |
 | Coincidences? | 373043 | [373043-coincidences.json](./373043-coincidences.json) |
@@ -13510,6 +13514,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coindle | 376642 | [376642-coindle.json](./376642-coindle.json) |
 | Coinfields | 378751 | [378751-coinfields.json](./378751-coinfields.json) |
 | Coinflate!! | 345135 | [345135-coinflate.json](./345135-coinflate.json) |
+| Coinflict | 432239 | [432239-coinflict.json](./432239-coinflict.json) |
 | CoinForge | 338874 | [338874-coinforge.json](./338874-coinforge.json) |
 | CoinLife | 133824 | [133824-coinlife.json](./133824-coinlife.json) |
 | Coinon | 104014 | [104014-coinon.json](./104014-coinon.json) |
@@ -17989,6 +17994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countdown 1: The Body | 229147 | [229147-countdown-1-the-body.json](./229147-countdown-1-the-body.json) |
 | Countdown 2: The Soul | 229148 | [229148-countdown-2-the-soul.json](./229148-countdown-2-the-soul.json) |
 | Countdown 3: The Mind | 229149 | [229149-countdown-3-the-mind.json](./229149-countdown-3-the-mind.json) |
+| Countdown Cavern | 432237 | [432237-countdown-cavern.json](./432237-countdown-cavern.json) |
 | Countdown Final Zone | 157934 | [157934-countdown-final-zone.json](./157934-countdown-final-zone.json) |
 | Countdown to Christmas | 273153 | [273153-countdown-to-christmas.json](./273153-countdown-to-christmas.json) |
 | Countdown To Death | 315707 | [315707-countdown-to-death.json](./315707-countdown-to-death.json) |
@@ -22470,6 +22476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubiti Dash 'n' Dodge | 308170 | [308170-cubiti-dash-n-dodge.json](./308170-cubiti-dash-n-dodge.json) |
 | Cubiti Parti | 202749 | [202749-cubiti-parti.json](./202749-cubiti-parti.json) |
 | Cubito Mayhem | 101715 | [101715-cubito-mayhem.json](./101715-cubito-mayhem.json) |
+| Cubito World | 432022 | [432022-cubito-world.json](./432022-cubito-world.json) |
 | Cubitrix | 277257 | [277257-cubitrix.json](./277257-cubitrix.json) |
 | Cubium Dreams | 33381 | [33381-cubium-dreams.json](./33381-cubium-dreams.json) |
 | Cubiverse | 108774 | [108774-cubiverse.json](./108774-cubiverse.json) |
@@ -22836,6 +22843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curfuffles | 255036 | [255036-curfuffles.json](./255036-curfuffles.json) |
 | Curilemu | 305090 | [305090-curilemu.json](./305090-curilemu.json) |
 | Curing Covid | 159913 | [159913-curing-covid.json](./159913-curing-covid.json) |
+| Curio | 432196 | [432196-curio.json](./432196-curio.json) |
 | Curio Compendium | 358643 | [358643-curio-compendium.json](./358643-curio-compendium.json) |
 | Curio Quest | 102027 | [102027-curio-quest.json](./102027-curio-quest.json) |
 | Curio Shop | 400821 | [400821-curio-shop.json](./400821-curio-shop.json) |
