@@ -3654,6 +3654,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oodee's Passion | 249407 | [249407-oodees-passion.json](./249407-oodees-passion.json) |
 | Oodlescape - The Apocalypse | 29598 | [29598-oodlescape-the-apocalypse.json](./29598-oodlescape-the-apocalypse.json) |
 | Ooe | 166397 | [166397-ooe.json](./166397-ooe.json) |
+| Ooe | 432235 | [432235-ooe.json](./432235-ooe.json) |
 | Ooedo Blacksmith | 143445 | [143445-ooedo-blacksmith.json](./143445-ooedo-blacksmith.json) |
 | Ooedo Huusui Ingaritsu: Hanabi 2 | 386064 | [386064-ooedo-huusui-ingaritsu-hanabi-2.json](./386064-ooedo-huusui-ingaritsu-hanabi-2.json) |
 | Ooedo Senryoubako | 269521 | [269521-ooedo-senryoubako.json](./269521-ooedo-senryoubako.json) |
@@ -4261,6 +4262,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orange Adventure | 31860 | [31860-orange-adventure.json](./31860-orange-adventure.json) |
 | Orange Alert | 386661 | [386661-orange-alert.json](./386661-orange-alert.json) |
 | Orange Blossoms | 311755 | [311755-orange-blossoms.json](./311755-orange-blossoms.json) |
+| Orange Braincell | 432039 | [432039-orange-braincell.json](./432039-orange-braincell.json) |
 | Orange Cast | 104986 | [104986-orange-cast.json](./104986-orange-cast.json) |
 | Orange Cast: Prologue | 151198 | [151198-orange-cast-prologue.json](./151198-orange-cast-prologue.json) |
 | Orange County | 140573 | [140573-orange-county.json](./140573-orange-county.json) |
