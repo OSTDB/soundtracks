@@ -267,7 +267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuadraDigger | 59952 | [59952-quadradigger.json](./59952-quadradigger.json) |
 | Quadradius | 29040 | [29040-quadradius.json](./29040-quadradius.json) |
 | Quadralien | 12727 | [12727-quadralien.json](./12727-quadralien.json) |
-| Quadrant | 35355 | [35355-quadrant.json](./35355-quadrant.json) |
 | Quadrant | 35391 | [35391-quadrant.json](./35391-quadrant.json) |
 | Quadrant | 390316 | [390316-quadrant.json](./390316-quadrant.json) |
 | Quadrant 7 | 322393 | [322393-quadrant-7.json](./322393-quadrant-7.json) |
@@ -504,7 +503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Coffee Conundrum: Director's Cut | 400937 | [400937-quantum-coffee-conundrum-directors-cut.json](./400937-quantum-coffee-conundrum-directors-cut.json) |
 | Quantum Coherence | 215901 | [215901-quantum-coherence.json](./215901-quantum-coherence.json) |
 | Quantum Conquest | 295329 | [295329-quantum-conquest.json](./295329-quantum-conquest.json) |
-| Quantum Conscience | 35087 | [35087-quantum-conscience.json](./35087-quantum-conscience.json) |
 | Quantum Contact | 175150 | [175150-quantum-contact.json](./175150-quantum-contact.json) |
 | Quantum Contours | 278394 | [278394-quantum-contours.json](./278394-quantum-contours.json) |
 | Quantum Conundrum | 2448 | [2448-quantum-conundrum.json](./2448-quantum-conundrum.json) |
