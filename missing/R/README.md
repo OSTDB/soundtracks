@@ -2601,7 +2601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ravenloft: Strahd's Possession | 2508 | [2508-ravenloft-strahds-possession.json](./2508-ravenloft-strahds-possession.json) |
 | Ravenlok: Legendary Edition | 368219 | [368219-ravenlok-legendary-edition.json](./368219-ravenlok-legendary-edition.json) |
 | Ravenmark: Mercenaries | 63534 | [63534-ravenmark-mercenaries.json](./63534-ravenmark-mercenaries.json) |
-| Ravenmark: Scourge of Estellion | 35354 | [35354-ravenmark-scourge-of-estellion.json](./35354-ravenmark-scourge-of-estellion.json) |
 | Ravenmoore Psychiatric Hospital | 376463 | [376463-ravenmoore-psychiatric-hospital.json](./376463-ravenmoore-psychiatric-hospital.json) |
 | Ravenous | 361635 | [361635-ravenous.json](./361635-ravenous.json) |
 | Ravenous | 377340 | [377340-ravenous.json](./377340-ravenous.json) |
