@@ -285,7 +285,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Machine Yearning | 245254 | [245254-machine-yearning.json](./245254-machine-yearning.json) |
 | Machineboy Complete Collection | 154614 | [154614-machineboy-complete-collection.json](./154614-machineboy-complete-collection.json) |
 | MachineCraft | 34580 | [34580-machinecraft.json](./34580-machinecraft.json) |
-| Machineers | 35621 | [35621-machineers.json](./35621-machineers.json) |
 | Machineers: Episode 2 - River City | 174422 | [174422-machineers-episode-2-river-city.json](./174422-machineers-episode-2-river-city.json) |
 | Machinefall | 388088 | [388088-machinefall.json](./388088-machinefall.json) |
 | Machinegun Geometry | 68756 | [68756-machinegun-geometry.json](./68756-machinegun-geometry.json) |
@@ -842,7 +841,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madou Senki: Deep Dungeon | 41232 | [41232-madou-senki-deep-dungeon.json](./41232-madou-senki-deep-dungeon.json) |
 | Madou Sugoroku | 253716 | [253716-madou-sugoroku.json](./253716-madou-sugoroku.json) |
 | Madoushi Lulba | 235095 | [235095-madoushi-lulba.json](./235095-madoushi-lulba.json) |
-| MadOut | 35679 | [35679-madout.json](./35679-madout.json) |
 | Madout Big City | 29580 | [29580-madout-big-city.json](./29580-madout-big-city.json) |
 | MadOut Ice Storm | 34479 | [34479-madout-ice-storm.json](./34479-madout-ice-storm.json) |
 | MadOut Open City | 33869 | [33869-madout-open-city.json](./33869-madout-open-city.json) |
@@ -3798,7 +3796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Many Nights a Whisper | 335230 | [335230-many-nights-a-whisper.json](./335230-many-nights-a-whisper.json) |
 | Many Years Ago | 146483 | [146483-many-years-ago.json](./146483-many-years-ago.json) |
 | Manygolf | 54740 | [54740-manygolf.json](./54740-manygolf.json) |
-| Manyland | 35940 | [35940-manyland.json](./35940-manyland.json) |
 | Mànyóu Wǔ Qiānnián | 367660 | [367660-manyou-wu-qiannian.json](./367660-manyou-wu-qiannian.json) |
 | Manzaka | 288757 | [288757-manzaka.json](./288757-manzaka.json) |
 | Mao Tan | 137606 | [137606-mao-tan.json](./137606-mao-tan.json) |
@@ -14536,7 +14533,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miner Ultra Shooter | 56662 | [56662-miner-ultra-shooter.json](./56662-miner-ultra-shooter.json) |
 | Miner Ultra Wild Tides | 106494 | [106494-miner-ultra-wild-tides.json](./106494-miner-ultra-wild-tides.json) |
 | Miner Vidis | 305681 | [305681-miner-vidis.json](./305681-miner-vidis.json) |
-| Miner Warfare | 35667 | [35667-miner-warfare.json](./35667-miner-warfare.json) |
 | Miner Wars Arena | 16409 | [16409-miner-wars-arena.json](./16409-miner-wars-arena.json) |
 | Miner: Dig Deep | 23846 | [23846-miner-dig-deep.json](./23846-miner-dig-deep.json) |
 | Miner's Delight + | 348597 | [348597-miners-delight.json](./348597-miners-delight.json) |
@@ -20729,7 +20725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MotoRace USA | 4626 | [4626-motorace-usa.json](./4626-motorace-usa.json) |
 | Motoracing | 380925 | [380925-motoracing.json](./380925-motoracing.json) |
 | Motorball | 137599 | [137599-motorball.json](./137599-motorball.json) |
-| Motorbike | 35923 | [35923-motorbike.json](./35923-motorbike.json) |
 | Motorbike Clicker | 337625 | [337625-motorbike-clicker.json](./337625-motorbike-clicker.json) |
 | Motorbike Evolution 2024 | 254902 | [254902-motorbike-evolution-2024.json](./254902-motorbike-evolution-2024.json) |
 | Motorbike Evolution 2025 | 384574 | [384574-motorbike-evolution-2025.json](./384574-motorbike-evolution-2025.json) |
@@ -25136,7 +25131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Masters: Mysteries of the Heart | 201812 | [201812-mystery-masters-mysteries-of-the-heart.json](./201812-mystery-masters-mysteries-of-the-heart.json) |
 | Mystery Masters: Mystery 6 Pack | 208806 | [208806-mystery-masters-mystery-6-pack.json](./208806-mystery-masters-mystery-6-pack.json) |
 | Mystery Masters: Psycho Train | 60296 | [60296-mystery-masters-psycho-train.json](./60296-mystery-masters-psycho-train.json) |
-| Mystery Masters: Psycho Train - Deluxe Edition | 35884 | [35884-mystery-masters-psycho-train-deluxe-edition.json](./35884-mystery-masters-psycho-train-deluxe-edition.json) |
 | Mystery Masters: Supernatural Stories | 200962 | [200962-mystery-masters-supernatural-stories.json](./200962-mystery-masters-supernatural-stories.json) |
 | Mystery Masters: The Secret of the Pharaoh's Amulet | 202085 | [202085-mystery-masters-the-secret-of-the-pharaohs-amulet.json](./202085-mystery-masters-the-secret-of-the-pharaohs-amulet.json) |
 | Mystery Masters: The Secret Stories Collection | 202086 | [202086-mystery-masters-the-secret-stories-collection.json](./202086-mystery-masters-the-secret-stories-collection.json) |
