@@ -1433,7 +1433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jet Pilot | 330740 | [330740-jet-pilot.json](./330740-jet-pilot.json) |
 | Jet Pilot Rising | 134358 | [134358-jet-pilot-rising.json](./134358-jet-pilot-rising.json) |
 | Jet Race | 359462 | [359462-jet-race.json](./359462-jet-race.json) |
-| Jet Racing Extreme | 34903 | [34903-jet-racing-extreme.json](./34903-jet-racing-extreme.json) |
 | Jet Riders | 209997 | [209997-jet-riders.json](./209997-jet-riders.json) |
 | Jet Rocket | 56115 | [56115-jet-rocket.json](./56115-jet-rocket.json) |
 | Jet Run: City Defender | 58172 | [58172-jet-run-city-defender.json](./58172-jet-run-city-defender.json) |
