@@ -4845,7 +4845,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orion Sandbox 2 | 429355 | [429355-orion-sandbox-2.json](./429355-orion-sandbox-2.json) |
 | Orion Sandbox Enhanced | 109848 | [109848-orion-sandbox-enhanced.json](./109848-orion-sandbox-enhanced.json) |
 | Orion shadow of jerboa | 127339 | [127339-orion-shadow-of-jerboa.json](./127339-orion-shadow-of-jerboa.json) |
-| Orion Trail | 34971 | [34971-orion-trail.json](./34971-orion-trail.json) |
 | Orion: A Sci-Fi Visual Novel | 34962 | [34962-orion-a-sci-fi-visual-novel.json](./34962-orion-a-sci-fi-visual-novel.json) |
 | Orion: Dino Beatdown - Jurassic Edition | 93631 | [93631-orion-dino-beatdown-jurassic-edition.json](./93631-orion-dino-beatdown-jurassic-edition.json) |
 | Orion: Prelude - Ultimate Edition | 53434 | [53434-orion-prelude-ultimate-edition.json](./53434-orion-prelude-ultimate-edition.json) |
