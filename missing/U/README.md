@@ -3933,7 +3933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urine Trouble: Pee V Pee | 423657 | [423657-urine-trouble-pee-v-pee.json](./423657-urine-trouble-pee-v-pee.json) |
 | Urizen Frosty Plus the New Warriors | 169828 | [169828-urizen-frosty-plus-the-new-warriors.json](./169828-urizen-frosty-plus-the-new-warriors.json) |
 | Urizen Shadows of the Cold | 34574 | [34574-urizen-shadows-of-the-cold.json](./34574-urizen-shadows-of-the-cold.json) |
-| Urja | 36064 | [36064-urja.json](./36064-urja.json) |
 | Urkon Online | 133650 | [133650-urkon-online.json](./133650-urkon-online.json) |
 | URLate | 334424 | [334424-urlate.json](./334424-urlate.json) |
 | URLIRL | 394837 | [394837-urlirl.json](./394837-urlirl.json) |
@@ -4011,7 +4010,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Usagi na Panic | 210774 | [210774-usagi-na-panic.json](./210774-usagi-na-panic.json) |
 | Usagi Sekai: Bunny Shaman | 338581 | [338581-usagi-sekai-bunny-shaman.json](./338581-usagi-sekai-bunny-shaman.json) |
 | Usagi Shima | 204511 | [204511-usagi-shima.json](./204511-usagi-shima.json) |
-| Usagi Yojimbo: Way of the Ronin | 36060 | [36060-usagi-yojimbo-way-of-the-ronin.json](./36060-usagi-yojimbo-way-of-the-ronin.json) |
 | Usagi: Yasei no Touhai - Yamashiro Mahjong-hen | 154843 | [154843-usagi-yasei-no-touhai-yamashiro-mahjong-hen.json](./154843-usagi-yasei-no-touhai-yamashiro-mahjong-hen.json) |
 | Usagiri | 126108 | [126108-usagiri.json](./126108-usagiri.json) |
 | Usagito Watashi | 280908 | [280908-usagito-watashi.json](./280908-usagito-watashi.json) |
@@ -4168,6 +4166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utsushite Jikkan! Diet Memo | 91682 | [91682-utsushite-jikkan-diet-memo.json](./91682-utsushite-jikkan-diet-memo.json) |
 | Utter a Name | 326216 | [326216-utter-a-name.json](./326216-utter-a-name.json) |
 | Utter Inverse | 213415 | [213415-utter-inverse.json](./213415-utter-inverse.json) |
+| Utter Shambles | 422612 | [422612-utter-shambles.json](./422612-utter-shambles.json) |
 | Utter Takedown | 244607 | [244607-utter-takedown.json](./244607-utter-takedown.json) |
 | Utterance | 410721 | [410721-utterance.json](./410721-utterance.json) |
 | UtuRoom | 416648 | [416648-uturoom.json](./416648-uturoom.json) |
