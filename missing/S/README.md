@@ -4435,7 +4435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ScruTiny in the Great Round | 172409 | [172409-scrutiny-in-the-great-round.json](./172409-scrutiny-in-the-great-round.json) |
 | Scruzzleword | 21582 | [21582-scruzzleword.json](./21582-scruzzleword.json) |
 | Scryer's Shadow | 352460 | [352460-scryers-shadow.json](./352460-scryers-shadow.json) |
-| SCS deOrbit | 36050 | [36050-scs-deorbit.json](./36050-scs-deorbit.json) |
 | SCSIcide | 70766 | [70766-scsicide.json](./70766-scsicide.json) |
 | Scuba Bear | 178678 | [178678-scuba-bear.json](./178678-scuba-bear.json) |
 | Scuba Brick | 247073 | [247073-scuba-brick.json](./247073-scuba-brick.json) |
@@ -28112,7 +28111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Monja | 419789 | [419789-star-monja.json](./419789-star-monja.json) |
 | Star Monkey | 71291 | [71291-star-monkey.json](./71291-star-monkey.json) |
 | Star Mountain | 301059 | [301059-star-mountain.json](./301059-star-mountain.json) |
-| Star Nomad | 36067 | [36067-star-nomad.json](./36067-star-nomad.json) |
 | Star Nomad 2 | 34107 | [34107-star-nomad-2.json](./34107-star-nomad-2.json) |
 | Star Nomad Elite | 175236 | [175236-star-nomad-elite.json](./175236-star-nomad-elite.json) |
 | Star Ocean | 11209 | [11209-star-ocean.json](./11209-star-ocean.json) |
