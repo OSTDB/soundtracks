@@ -5930,7 +5930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interstellar Pioneering | 318108 | [318108-interstellar-pioneering.json](./318108-interstellar-pioneering.json) |
 | Interstellar Plunderer | 287003 | [287003-interstellar-plunderer.json](./287003-interstellar-plunderer.json) |
 | Interstellar Rangers | 268827 | [268827-interstellar-rangers.json](./268827-interstellar-rangers.json) |
-| Interstellar Rift | 35476 | [35476-interstellar-rift.json](./35476-interstellar-rift.json) |
 | Interstellar Sentinel | 252027 | [252027-interstellar-sentinel.json](./252027-interstellar-sentinel.json) |
 | Interstellar Sentinel 2 | 347927 | [347927-interstellar-sentinel-2.json](./347927-interstellar-sentinel-2.json) |
 | Interstellar Space: Genesis - Evolving Empires | 200502 | [200502-interstellar-space-genesis-evolving-empires.json](./200502-interstellar-space-genesis-evolving-empires.json) |
