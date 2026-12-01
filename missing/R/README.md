@@ -836,7 +836,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radish Field | 277699 | [277699-radish-field.json](./277699-radish-field.json) |
 | Radish Kid Ascension | 180824 | [180824-radish-kid-ascension.json](./180824-radish-kid-ascension.json) |
 | Radium | 209320 | [209320-radium.json](./209320-radium.json) |
-| Radium | 35607 | [35607-radium.json](./35607-radium.json) |
 | Radium | 405335 | [405335-radium.json](./405335-radium.json) |
 | Radium Lux | 349392 | [349392-radium-lux.json](./349392-radium-lux.json) |
 | Radius | 80259 | [80259-radius.json](./80259-radius.json) |
@@ -1226,7 +1225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raiders! Forsaken Earth | 153676 | [153676-raiders-forsaken-earth.json](./153676-raiders-forsaken-earth.json) |
 | Raiders5 | 40166 | [40166-raiders5.json](./40166-raiders5.json) |
 | RaidersSphere3rd | 392444 | [392444-raiderssphere3rd.json](./392444-raiderssphere3rd.json) |
-| RaidersSphere4th | 35981 | [35981-raiderssphere4th.json](./35981-raiderssphere4th.json) |
 | RaidersSphereSecond | 392469 | [392469-raidersspheresecond.json](./392469-raidersspheresecond.json) |
 | RaiderZ | 20883 | [20883-raiderz.json](./20883-raiderz.json) |
 | Raidfield 2 | 160242 | [160242-raidfield-2.json](./160242-raidfield-2.json) |
@@ -1538,7 +1536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rainbow Gate | 388404 | [388404-rainbow-gate.json](./388404-rainbow-gate.json) |
 | Rainbow Heart Farewell | 181693 | [181693-rainbow-heart-farewell.json](./181693-rainbow-heart-farewell.json) |
 | Rainbow Heights Academy: Year 1 | 212141 | [212141-rainbow-heights-academy-year-1.json](./212141-rainbow-heights-academy-year-1.json) |
-| Rainbow Hero | 35906 | [35906-rainbow-hero.json](./35906-rainbow-hero.json) |
 | Rainbow High: Runway Rush | 249255 | [249255-rainbow-high-runway-rush.json](./249255-rainbow-high-runway-rush.json) |
 | Rainbow Hills | 216742 | [216742-rainbow-hills.json](./216742-rainbow-hills.json) |
 | Rainbow Hippie | 6783 | [6783-rainbow-hippie.json](./6783-rainbow-hippie.json) |
@@ -5339,7 +5336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reign and Ruin | 211662 | [211662-reign-and-ruin.json](./211662-reign-and-ruin.json) |
 | Reign Down | 280348 | [280348-reign-down.json](./280348-reign-down.json) |
 | Reign of Amira: The Lost Kingdom | 38996 | [38996-reign-of-amira-the-lost-kingdom.json](./38996-reign-of-amira-the-lost-kingdom.json) |
-| Reign of Bullets | 35604 | [35604-reign-of-bullets.json](./35604-reign-of-bullets.json) |
 | Reign of Cats | 312774 | [312774-reign-of-cats.json](./312774-reign-of-cats.json) |
 | Reign of Dwarf | 207622 | [207622-reign-of-dwarf.json](./207622-reign-of-dwarf.json) |
 | Reign of Fire | 248461 | [248461-reign-of-fire.json](./248461-reign-of-fire.json) |
@@ -5503,7 +5499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relative Frame | 382932 | [382932-relative-frame.json](./382932-relative-frame.json) |
 | Relative Velocity | 385993 | [385993-relative-velocity.json](./385993-relative-velocity.json) |
 | Relativity | 31637 | [31637-relativity.json](./31637-relativity.json) |
-| Relativity Wars - A Science Space RTS | 35953 | [35953-relativity-wars-a-science-space-rts.json](./35953-relativity-wars-a-science-space-rts.json) |
 | Relatle | 320752 | [320752-relatle.json](./320752-relatle.json) |
 | Relatos Silenciados: Visita Indesejada | 338334 | [338334-relatos-silenciados-visita-indesejada.json](./338334-relatos-silenciados-visita-indesejada.json) |
 | Relax & Learn World Heritage | 409561 | [409561-relax-and-learn-world-heritage.json](./409561-relax-and-learn-world-heritage.json) |
@@ -6296,7 +6291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rescue Squad | 24006 | [24006-rescue-squad.json](./24006-rescue-squad.json) |
 | Rescue Squad Omega | 185387 | [185387-rescue-squad-omega.json](./185387-rescue-squad-omega.json) |
 | Rescue Tale | 126485 | [126485-rescue-tale.json](./126485-rescue-tale.json) |
-| Rescue Team | 36019 | [36019-rescue-team.json](./36019-rescue-team.json) |
 | Rescue Team 10: Danger from Outer Space! - Collector's Edition | 186969 | [186969-rescue-team-10-danger-from-outer-space-collectors-edition.json](./186969-rescue-team-10-danger-from-outer-space-collectors-edition.json) |
 | Rescue Team 4 | 53502 | [53502-rescue-team-4.json](./53502-rescue-team-4.json) |
 | Rescue Team 5 | 34082 | [34082-rescue-team-5.json](./34082-rescue-team-5.json) |
@@ -13986,7 +13980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rumble Crumble | 349216 | [349216-rumble-crumble.json](./349216-rumble-crumble.json) |
 | Rumble Cube Deluxe | 209043 | [209043-rumble-cube-deluxe.json](./209043-rumble-cube-deluxe.json) |
 | Rumble Fighter | 67352 | [67352-rumble-fighter.json](./67352-rumble-fighter.json) |
-| Rumble Fighter: Unleashed | 35531 | [35531-rumble-fighter-unleashed.json](./35531-rumble-fighter-unleashed.json) |
 | Rumble Heroes | 242203 | [242203-rumble-heroes.json](./242203-rumble-heroes.json) |
 | Rumble Hockey | 137866 | [137866-rumble-hockey.json](./137866-rumble-hockey.json) |
 | Rumble in the Midwest | 182950 | [182950-rumble-in-the-midwest.json](./182950-rumble-in-the-midwest.json) |
