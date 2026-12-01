@@ -11674,6 +11674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Gladiator: Road of the Sword | 39853 | [39853-the-gladiator-road-of-the-sword.json](./39853-the-gladiator-road-of-the-sword.json) |
 | The Gladiators of Rome | 27619 | [27619-the-gladiators-of-rome.json](./27619-the-gladiators-of-rome.json) |
 | The Gladiators: Galactic Circus Games | 71740 | [71740-the-gladiators-galactic-circus-games.json](./71740-the-gladiators-galactic-circus-games.json) |
+| The Glass Perimeter | 432248 | [432248-the-glass-perimeter.json](./432248-the-glass-perimeter.json) |
 | The Glass Sea | 369883 | [369883-the-glass-sea.json](./369883-the-glass-sea.json) |
 | The Glass Staircase | 116968 | [116968-the-glass-staircase.json](./116968-the-glass-staircase.json) |
 | The Glassfire Amulet | 166941 | [166941-the-glassfire-amulet.json](./166941-the-glassfire-amulet.json) |
@@ -15723,6 +15724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Man Who Calls the Shots | 114630 | [114630-the-man-who-calls-the-shots.json](./114630-the-man-who-calls-the-shots.json) |
 | The Man Who Killed Time | 59681 | [59681-the-man-who-killed-time.json](./59681-the-man-who-killed-time.json) |
 | The Man Who Walked | 374051 | [374051-the-man-who-walked.json](./374051-the-man-who-walked.json) |
+| The Man with the Bag: Naughty or Nice | 432201 | [432201-the-man-with-the-bag-naughty-or-nice.json](./432201-the-man-with-the-bag-naughty-or-nice.json) |
 | The Man with the Dog | 111126 | [111126-the-man-with-the-dog.json](./111126-the-man-with-the-dog.json) |
 | The Man with the Ivory Cane | 121339 | [121339-the-man-with-the-ivory-cane.json](./121339-the-man-with-the-ivory-cane.json) |
 | The Man You See | 378536 | [378536-the-man-you-see.json](./378536-the-man-you-see.json) |
@@ -17826,6 +17828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Question's Quest of Sin | 322370 | [322370-the-questions-quest-of-sin.json](./322370-the-questions-quest-of-sin.json) |
 | The Quiet After | 378086 | [378086-the-quiet-after.json](./378086-the-quiet-after.json) |
 | The Quiet Apocalypse | 181087 | [181087-the-quiet-apocalypse.json](./181087-the-quiet-apocalypse.json) |
+| The Quiet Cabinet | 432254 | [432254-the-quiet-cabinet.json](./432254-the-quiet-cabinet.json) |
 | The Quiet Collection | 59887 | [59887-the-quiet-collection.json](./59887-the-quiet-collection.json) |
 | The Quiet Days of Dorothy | 391324 | [391324-the-quiet-days-of-dorothy.json](./391324-the-quiet-days-of-dorothy.json) |
 | The Quiet Execution | 275411 | [275411-the-quiet-execution.json](./275411-the-quiet-execution.json) |
@@ -18877,6 +18880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Seven Years War (1756-1763): Pomeranian War | 171610 | [171610-the-seven-years-war-1756-1763-pomeranian-war.json](./171610-the-seven-years-war-1756-1763-pomeranian-war.json) |
 | The Seventh Floor | 337152 | [337152-the-seventh-floor.json](./337152-the-seventh-floor.json) |
 | The Seventh Link | 356863 | [356863-the-seventh-link.json](./356863-the-seventh-link.json) |
+| The Seventh Night Funeral | 432223 | [432223-the-seventh-night-funeral.json](./432223-the-seventh-night-funeral.json) |
 | The Seventh Screening | 424528 | [424528-the-seventh-screening.json](./424528-the-seventh-screening.json) |
 | The Seventh Seal | 389595 | [389595-the-seventh-seal.json](./389595-the-seventh-seal.json) |
 | The Seventh Seal: Resurrection of the Dark Lord | 112016 | [112016-the-seventh-seal-resurrection-of-the-dark-lord.json](./112016-the-seventh-seal-resurrection-of-the-dark-lord.json) |
@@ -22518,6 +22522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TheBootCamp | 195219 | [195219-thebootcamp.json](./195219-thebootcamp.json) |
 | THEC64 Mini | 215425 | [215425-thec64-mini.json](./215425-thec64-mini.json) |
 | TheC64 Mini: Black Edition | 360591 | [360591-thec64-mini-black-edition.json](./360591-thec64-mini-black-edition.json) |
+| Thecatcher | 432252 | [432252-thecatcher.json](./432252-thecatcher.json) |
 | TheCube | 224935 | [224935-thecube.json](./224935-thecube.json) |
 | TheCube | 380904 | [380904-thecube.json](./380904-thecube.json) |
 | TheDawn | 141735 | [141735-thedawn.json](./141735-thedawn.json) |
@@ -28105,6 +28110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toast Clicker | 395630 | [395630-toast-clicker.json](./395630-toast-clicker.json) |
 | Toast Defense | 150977 | [150977-toast-defense.json](./150977-toast-defense.json) |
 | Toast Factory | 380512 | [380512-toast-factory.json](./380512-toast-factory.json) |
+| Toast Flipper | 432173 | [432173-toast-flipper.json](./432173-toast-flipper.json) |
 | Toast Ghost | 307739 | [307739-toast-ghost.json](./307739-toast-ghost.json) |
 | Toast Girl | 82577 | [82577-toast-girl.json](./82577-toast-girl.json) |
 | Toast Hell | 350556 | [350556-toast-hell.json](./350556-toast-hell.json) |
@@ -30889,6 +30895,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touhou Puppet Play Enhanced (Reloaded) | 349738 | [349738-touhou-puppet-play-enhanced-reloaded.json](./349738-touhou-puppet-play-enhanced-reloaded.json) |
 | Touhou Quest: Mugen no Spellcard | 250584 | [250584-touhou-quest-mugen-no-spellcard.json](./250584-touhou-quest-mugen-no-spellcard.json) |
 | Touhou Rakuryuusei: The Shattered Sky | 280870 | [280870-touhou-rakuryuusei-the-shattered-sky.json](./280870-touhou-rakuryuusei-the-shattered-sky.json) |
+| Touhou Random Tower Defense | 432141 | [432141-touhou-random-tower-defense.json](./432141-touhou-random-tower-defense.json) |
 | Touhou Rei'iden: The Highly Responsive to Prayers | 45967 | [45967-touhou-reiiden-the-highly-responsive-to-prayers.json](./45967-touhou-reiiden-the-highly-responsive-to-prayers.json) |
 | Touhou Rekkaden: Rift in a Friendship Game | 204669 | [204669-touhou-rekkaden-rift-in-a-friendship-game.json](./204669-touhou-rekkaden-rift-in-a-friendship-game.json) |
 | Touhou Renkyouto: Subterranean Festival of Love and Jealousy | 318452 | [318452-touhou-renkyouto-subterranean-festival-of-love-and-jealousy.json](./318452-touhou-renkyouto-subterranean-festival-of-love-and-jealousy.json) |
@@ -31738,6 +31745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Townsmen: A Kingdom Rebuilt - Complete Edition | 220919 | [220919-townsmen-a-kingdom-rebuilt-complete-edition.json](./220919-townsmen-a-kingdom-rebuilt-complete-edition.json) |
 | Townsmen: A Kingdom Rebuilt - The Seaside Empire | 155067 | [155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json](./155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json) |
 | Townville, the Show | 132178 | [132178-townville-the-show.json](./132178-townville-the-show.json) |
+| Townworks | 432202 | [432202-townworks.json](./432202-townworks.json) |
 | Towny Bar | 325516 | [325516-towny-bar.json](./325516-towny-bar.json) |
 | TowOrbs | 413726 | [413726-toworbs.json](./413726-toworbs.json) |
 | Tox-17 | 423169 | [423169-tox-17.json](./423169-tox-17.json) |
