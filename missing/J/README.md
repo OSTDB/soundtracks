@@ -4620,7 +4620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Date | 253928 | [253928-just-date.json](./253928-just-date.json) |
 | Just Date Vegan | 368656 | [368656-just-date-vegan.json](./368656-just-date-vegan.json) |
 | Just deal with it! | 103397 | [103397-just-deal-with-it.json](./103397-just-deal-with-it.json) |
-| Just Death | 36073 | [36073-just-death.json](./36073-just-death.json) |
 | Just Defense | 157924 | [157924-just-defense.json](./157924-just-defense.json) |
 | Just Deserts | 32899 | [32899-just-deserts.json](./32899-just-deserts.json) |
 | Just Die Already | 134784 | [134784-just-die-already.json](./134784-just-die-already.json) |
@@ -4661,7 +4660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Get 2048: A Simple Puzzle Game! | 264218 | [264218-just-get-2048-a-simple-puzzle-game.json](./264218-just-get-2048-a-simple-puzzle-game.json) |
 | Just Get In Through the Door | 158677 | [158677-just-get-in-through-the-door.json](./158677-just-get-in-through-the-door.json) |
 | Just Get There | 291747 | [291747-just-get-there.json](./291747-just-get-there.json) |
-| Just Get Through | 36059 | [36059-just-get-through.json](./36059-just-get-through.json) |
 | Just Get Z | 259236 | [259236-just-get-z.json](./259236-just-get-z.json) |
 | Just Glide | 137649 | [137649-just-glide.json](./137649-just-glide.json) |
 | Just Go | 189956 | [189956-just-go.json](./189956-just-go.json) |
