@@ -1427,7 +1427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Sinister Glitch | 389944 | [389944-a-sinister-glitch.json](./389944-a-sinister-glitch.json) |
 | A Siren's Call | 132562 | [132562-a-sirens-call.json](./132562-a-sirens-call.json) |
 | A Siren's Call VR: Death Comes At Night | 195228 | [195228-a-sirens-call-vr-death-comes-at-night.json](./195228-a-sirens-call-vr-death-comes-at-night.json) |
-| A Sirius Game | 34694 | [34694-a-sirius-game.json](./34694-a-sirius-game.json) |
 | A Sister's Journey | 183157 | [183157-a-sisters-journey.json](./183157-a-sisters-journey.json) |
 | A Sketchbook About Her Sun | 152682 | [152682-a-sketchbook-about-her-sun.json](./152682-a-sketchbook-about-her-sun.json) |
 | A Skier's Journey | 180504 | [180504-a-skiers-journey.json](./180504-a-skiers-journey.json) |
@@ -1984,7 +1983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A.I: Mnemosyne | 374224 | [374224-a-i-mnemosyne.json](./374224-a-i-mnemosyne.json) |
 | A.I. A New Kind of Love | 254953 | [254953-a-i-a-new-kind-of-love.json](./254953-a-i-a-new-kind-of-love.json) |
 | A.I. An Experience With Artificial Intelligence | 73556 | [73556-a-i-an-experience-with-artificial-intelligence.json](./73556-a-i-an-experience-with-artificial-intelligence.json) |
-| A.I. Invasion | 34855 | [34855-a-i-invasion.json](./34855-a-i-invasion.json) |
 | A.I. Invasion: Road of Rodan | 164435 | [164435-a-i-invasion-road-of-rodan.json](./164435-a-i-invasion-road-of-rodan.json) |
 | A.I. P.I. | 379413 | [379413-a-i-p-i.json](./379413-a-i-p-i.json) |
 | A.I. Puzzler | 206100 | [206100-a-i-puzzler.json](./206100-a-i-puzzler.json) |
@@ -4067,7 +4065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Advanced Education with Viktor Strobovski | 182059 | [182059-advanced-education-with-viktor-strobovski.json](./182059-advanced-education-with-viktor-strobovski.json) |
 | Advanced Fantasian: Quest for Lost Sanctuary | 304243 | [304243-advanced-fantasian-quest-for-lost-sanctuary.json](./304243-advanced-fantasian-quest-for-lost-sanctuary.json) |
 | Advanced Fruit Machine Simulator | 12348 | [12348-advanced-fruit-machine-simulator.json](./12348-advanced-fruit-machine-simulator.json) |
-| Advanced Gaming Platform: Epica | 34557 | [34557-advanced-gaming-platform-epica.json](./34557-advanced-gaming-platform-epica.json) |
 | Advanced Intelligence Surveillance Agency | 150651 | [150651-advanced-intelligence-surveillance-agency.json](./150651-advanced-intelligence-surveillance-agency.json) |
 | Advanced Kick Challenge | 379477 | [379477-advanced-kick-challenge.json](./379477-advanced-kick-challenge.json) |
 | Advanced Lawnmower Simulator | 142432 | [142432-advanced-lawnmower-simulator.json](./142432-advanced-lawnmower-simulator.json) |
@@ -11537,7 +11534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Anna: Christmas Quest | 281605 | [281605-angry-anna-christmas-quest.json](./281605-angry-anna-christmas-quest.json) |
 | Angry Anna: Halloween Quest 2 | 281607 | [281607-angry-anna-halloween-quest-2.json](./281607-angry-anna-halloween-quest-2.json) |
 | Angry Armies | 65674 | [65674-angry-armies.json](./65674-angry-armies.json) |
-| Angry Arrows | 34755 | [34755-angry-arrows.json](./34755-angry-arrows.json) |
 | Angry Ball VR | 112961 | [112961-angry-ball-vr.json](./112961-angry-ball-vr.json) |
 | Angry Barry | 67987 | [67987-angry-barry.json](./67987-angry-barry.json) |
 | Angry Battalion | 330191 | [330191-angry-battalion.json](./330191-angry-battalion.json) |
@@ -15355,7 +15351,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Shores | 343800 | [343800-arcane-shores.json](./343800-arcane-shores.json) |
 | Arcane Shores | 377111 | [377111-arcane-shores.json](./377111-arcane-shores.json) |
 | Arcane Showdown | 129308 | [129308-arcane-showdown.json](./129308-arcane-showdown.json) |
-| Arcane Sorcery | 34548 | [34548-arcane-sorcery.json](./34548-arcane-sorcery.json) |
 | Arcane Soul | 193966 | [193966-arcane-soul.json](./193966-arcane-soul.json) |
 | Arcane Soul + | 38712 | [38712-arcane-soul.json](./38712-arcane-soul.json) |
 | Arcane Straight: Summoned Soul | 101406 | [101406-arcane-straight-summoned-soul.json](./101406-arcane-straight-summoned-soul.json) |
@@ -16588,7 +16583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armor Battle | 5656 | [5656-armor-battle.json](./5656-armor-battle.json) |
 | Armor Blitz | 12647 | [12647-armor-blitz.json](./12647-armor-blitz.json) |
 | Armor Blitz | 276698 | [276698-armor-blitz.json](./276698-armor-blitz.json) |
-| Armor Clash | 34622 | [34622-armor-clash.json](./34622-armor-clash.json) |
 | Armor Clash 2022 | 188092 | [188092-armor-clash-2022.json](./188092-armor-clash-2022.json) |
 | Armor Clash 3 | 121052 | [121052-armor-clash-3.json](./121052-armor-clash-3.json) |
 | Armor Clash II | 30338 | [30338-armor-clash-ii.json](./30338-armor-clash-ii.json) |
@@ -16783,7 +16777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Army of Ninjas | 240195 | [240195-army-of-ninjas.json](./240195-army-of-ninjas.json) |
 | Army of Numbers | 151298 | [151298-army-of-numbers.json](./151298-army-of-numbers.json) |
 | Army of One | 199494 | [199494-army-of-one.json](./199494-army-of-one.json) |
-| Army of Pixels | 34757 | [34757-army-of-pixels.json](./34757-army-of-pixels.json) |
 | Army of Robots | 68533 | [68533-army-of-robots.json](./68533-army-of-robots.json) |
 | Army of Squirrels | 54721 | [54721-army-of-squirrels.json](./54721-army-of-squirrels.json) |
 | Army of Tactics | 281437 | [281437-army-of-tactics.json](./281437-army-of-tactics.json) |
@@ -20397,7 +20390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aurora Chronicles | 217228 | [217228-aurora-chronicles.json](./217228-aurora-chronicles.json) |
 | Aurora Dawn Poet | 371120 | [371120-aurora-dawn-poet.json](./371120-aurora-dawn-poet.json) |
 | Aurora Defense | 319822 | [319822-aurora-defense.json](./319822-aurora-defense.json) |
-| Aurora Dusk: Steam Age | 34581 | [34581-aurora-dusk-steam-age.json](./34581-aurora-dusk-steam-age.json) |
 | Aurora Fall | 418057 | [418057-aurora-fall.json](./418057-aurora-fall.json) |
 | Aurora Feint | 92765 | [92765-aurora-feint.json](./92765-aurora-feint.json) |
 | Aurora Feint II: The Arena | 70611 | [70611-aurora-feint-ii-the-arena.json](./70611-aurora-feint-ii-the-arena.json) |
@@ -20519,7 +20511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auto Clicker Pro | 303902 | [303902-auto-clicker-pro.json](./303902-auto-clicker-pro.json) |
 | Auto Club Revolution | 80491 | [80491-auto-club-revolution.json](./80491-auto-club-revolution.json) |
 | Auto Crusher Palladium | 229229 | [229229-auto-crusher-palladium.json](./229229-auto-crusher-palladium.json) |
-| Auto Dealership Tycoon | 34713 | [34713-auto-dealership-tycoon.json](./34713-auto-dealership-tycoon.json) |
 | Auto Defense | 256249 | [256249-auto-defense.json](./256249-auto-defense.json) |
 | Auto Derby Casino | 391770 | [391770-auto-derby-casino.json](./391770-auto-derby-casino.json) |
 | Auto Destruct | 45084 | [45084-auto-destruct.json](./45084-auto-destruct.json) |
