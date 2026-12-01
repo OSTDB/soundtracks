@@ -3229,6 +3229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Character | 128781 | [128781-in-character.json](./128781-in-character.json) |
 | In Cold Blood | 9680 | [9680-in-cold-blood.json](./9680-in-cold-blood.json) |
 | In Cold Dark | 166937 | [166937-in-cold-dark.json](./166937-in-cold-dark.json) |
+| In Control: Rocketry | 432180 | [432180-in-control-rocketry.json](./432180-in-control-rocketry.json) |
 | In Corporeal | 287220 | [287220-in-corporeal.json](./287220-in-corporeal.json) |
 | In Cubation | 73715 | [73715-in-cubation.json](./73715-in-cubation.json) |
 | In Darkness | 83570 | [83570-in-darkness.json](./83570-in-darkness.json) |
