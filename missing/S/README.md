@@ -8283,7 +8283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadows of Three: Coup | 426542 | [426542-shadows-of-three-coup.json](./426542-shadows-of-three-coup.json) |
 | Shadows of Time | 16586 | [16586-shadows-of-time.json](./16586-shadows-of-time.json) |
 | Shadows of Truth | 270472 | [270472-shadows-of-truth.json](./270472-shadows-of-truth.json) |
-| Shadows of War | 35998 | [35998-shadows-of-war.json](./35998-shadows-of-war.json) |
 | Shadows of War 2 | 391171 | [391171-shadows-of-war-2.json](./391171-shadows-of-war-2.json) |
 | Shadows Of Wyrmwood | 328134 | [328134-shadows-of-wyrmwood.json](./328134-shadows-of-wyrmwood.json) |
 | Shadows of Zana | 259700 | [259700-shadows-of-zana.json](./259700-shadows-of-zana.json) |
