@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T12:35:55.909Z",
-  "total_soundtracks": 4002,
+  "generated_at": "2026-12-01T12:55:55.516Z",
+  "total_soundtracks": 4003,
   "games": [
     {
       "igdb_id": 292844,
@@ -49395,6 +49395,20 @@
         {
           "album_name": "Walkabout Mini Golf (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5YnrA0GEU56D2KvL9HUetR",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 34830,
+      "game_name": "Walkerman",
+      "game_url": "https://ostdb.net/games/walkerman",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d2e132fb29f4b723b2f4d989",
+      "albums": [
+        {
+          "album_name": "Walkerman (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Vj6r6ZpvtB7e3H4pYnCpH",
           "apple_music_url": "",
           "album_link_url": ""
         }
