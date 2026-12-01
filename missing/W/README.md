@@ -1528,6 +1528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: Sisters of Parvos Riptid Pack | 223710 | [223710-warframe-sisters-of-parvos-riptid-pack.json](./223710-warframe-sisters-of-parvos-riptid-pack.json) |
 | Warframe: Sisters of Parvos Waverider Pack | 227081 | [227081-warframe-sisters-of-parvos-waverider-pack.json](./227081-warframe-sisters-of-parvos-waverider-pack.json) |
 | Warframe: Starter Weapon Pack | 353309 | [353309-warframe-starter-weapon-pack.json](./353309-warframe-starter-weapon-pack.json) |
+| Warframe: Tau | 432185 | [432185-warframe-tau.json](./432185-warframe-tau.json) |
 | Warframe: TennoCon 2024 Digital Pack | 294972 | [294972-warframe-tennocon-2024-digital-pack.json](./294972-warframe-tennocon-2024-digital-pack.json) |
 | Warframe: The Deadlock Protocol | 198578 | [198578-warframe-the-deadlock-protocol.json](./198578-warframe-the-deadlock-protocol.json) |
 | Warframe: The Duviri Paradox | 204361 | [204361-warframe-the-duviri-paradox.json](./204361-warframe-the-duviri-paradox.json) |
