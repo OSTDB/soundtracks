@@ -912,7 +912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XIII: Covert Identity | 130412 | [130412-xiii-covert-identity.json](./130412-xiii-covert-identity.json) |
 | XIII: Limited Edition | 136002 | [136002-xiii-limited-edition.json](./136002-xiii-limited-edition.json) |
 | XIII: Lost Identity | 53101 | [53101-xiii-lost-identity.json](./53101-xiii-lost-identity.json) |
-| XIIZeal | 35573 | [35573-xiizeal.json](./35573-xiizeal.json) |
 | Xile | 54731 | [54731-xile.json](./54731-xile.json) |
 | Xilosaga | 284832 | [284832-xilosaga.json](./284832-xilosaga.json) |
 | Xilost | 118354 | [118354-xilost.json](./118354-xilost.json) |
@@ -963,7 +962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xkcd: Hoverboard | 59459 | [59459-xkcd-hoverboard.json](./59459-xkcd-hoverboard.json) |
 | XL1: Clipping Point | 86621 | [86621-xl1-clipping-point.json](./86621-xl1-clipping-point.json) |
 | Xlands | 403750 | [403750-xlands.json](./403750-xlands.json) |
-| XLarn | 35484 | [35484-xlarn.json](./35484-xlarn.json) |
 | XLM's Dr. Harrison | 361277 | [361277-xlms-dr-harrison.json](./361277-xlms-dr-harrison.json) |
 | XLR | 33394 | [33394-xlr.json](./33394-xlr.json) |
 | Xmas Apocalypse | 226114 | [226114-xmas-apocalypse.json](./226114-xmas-apocalypse.json) |
