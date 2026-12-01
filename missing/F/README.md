@@ -660,6 +660,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Failed State | 98375 | [98375-failed-state.json](./98375-failed-state.json) |
 | Failed Trust | 290558 | [290558-failed-trust.json](./290558-failed-trust.json) |
 | FailFactory | 348515 | [348515-failfactory.json](./348515-failfactory.json) |
+| Failling Capsule | 432146 | [432146-failling-capsule.json](./432146-failling-capsule.json) |
 | Failman | 431337 | [431337-failman.json](./431337-failman.json) |
 | Failover | 420419 | [420419-failover.json](./420419-failover.json) |
 | FailRooms | 417806 | [417806-failrooms.json](./417806-failrooms.json) |
