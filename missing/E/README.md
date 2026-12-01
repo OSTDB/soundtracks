@@ -1374,7 +1374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edenfall | 321940 | [321940-edenfall.json](./321940-edenfall.json) |
 | Edenfall: Legacy of the First Wardens | 235937 | [235937-edenfall-legacy-of-the-first-wardens.json](./235937-edenfall-legacy-of-the-first-wardens.json) |
 | Edengate: The Edge of Life | 217918 | [217918-edengate-the-edge-of-life.json](./217918-edengate-the-edge-of-life.json) |
-| Edengrad | 34968 | [34968-edengrad.json](./34968-edengrad.json) |
 | Edengrall | 129102 | [129102-edengrall.json](./129102-edengrall.json) |
 | Edens Zero | 139185 | [139185-edens-zero.json](./139185-edens-zero.json) |
 | Edens Zero Deluxe Edition | 336887 | [336887-edens-zero-deluxe-edition.json](./336887-edens-zero-deluxe-edition.json) |
@@ -8187,7 +8186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everything I Do is Art, But Nothing I Do Makes Any Difference, Part II Or: How I Learned to Stop Worrying and Love the Gallery | 180254 | [180254-everything-i-do-is-art-but-nothing-i-do-makes-any-difference-part-ii-or-how-i-learned-to-stop-worrying-and-love-the-gallery.json](./180254-everything-i-do-is-art-but-nothing-i-do-makes-any-difference-part-ii-or-how-i-learned-to-stop-worrying-and-love-the-gallery.json) |
 | Everything I Know, and Everything I'm Ever Gonna Know | 372067 | [372067-everything-i-know-and-everything-im-ever-gonna-know.json](./372067-everything-i-know-and-everything-im-ever-gonna-know.json) |
 | Everything I Say | 401922 | [401922-everything-i-say.json](./401922-everything-i-say.json) |
-| Everything is Black and White | 35396 | [35396-everything-is-black-and-white.json](./35396-everything-is-black-and-white.json) |
 | Everything is Copper | 341859 | [341859-everything-is-copper.json](./341859-everything-is-copper.json) |
 | Everything Is Crab | 363945 | [363945-everything-is-crab.json](./363945-everything-is-crab.json) |
 | Everything is Crab: Supporter Pack | 400873 | [400873-everything-is-crab-supporter-pack.json](./400873-everything-is-crab-supporter-pack.json) |
@@ -9332,7 +9330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Explory Story | 160203 | [160203-explory-story.json](./160203-explory-story.json) |
 | Explosion | 200466 | [200466-explosion.json](./200466-explosion.json) |
 | Explosion Magic Firebolt VR | 125087 | [125087-explosion-magic-firebolt-vr.json](./125087-explosion-magic-firebolt-vr.json) |
-| Explosionade | 35176 | [35176-explosionade.json](./35176-explosionade.json) |
 | Explosionade DX | 146797 | [146797-explosionade-dx.json](./146797-explosionade-dx.json) |
 | Explosioneer | 389034 | [389034-explosioneer.json](./389034-explosioneer.json) |
 | Explosiovania | 361258 | [361258-explosiovania.json](./361258-explosiovania.json) |
