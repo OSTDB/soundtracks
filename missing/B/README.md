@@ -6550,6 +6550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beauty Girl Chronicles: Island Obstacle Challenge | 302797 | [302797-beauty-girl-chronicles-island-obstacle-challenge.json](./302797-beauty-girl-chronicles-island-obstacle-challenge.json) |
 | Beauty Hunt | 87455 | [87455-beauty-hunt.json](./87455-beauty-hunt.json) |
 | Beauty Jigsaw | 307887 | [307887-beauty-jigsaw.json](./307887-beauty-jigsaw.json) |
+| Beauty Jigsaw Puzzles | 432138 | [432138-beauty-jigsaw-puzzles.json](./432138-beauty-jigsaw-puzzles.json) |
 | Beauty Jigsaw: Image Pack | 357874 | [357874-beauty-jigsaw-image-pack.json](./357874-beauty-jigsaw-image-pack.json) |
 | Beauty Lawyer Victoria 2 | 200058 | [200058-beauty-lawyer-victoria-2.json](./200058-beauty-lawyer-victoria-2.json) |
 | Beauty List | 92133 | [92133-beauty-list.json](./92133-beauty-list.json) |
@@ -6960,6 +6961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Before You Disappear | 395971 | [395971-before-you-disappear.json](./395971-before-you-disappear.json) |
 | Before You Forget | 261447 | [261447-before-you-forget.json](./261447-before-you-forget.json) |
 | Before You Get Trapped in the Black Lilies. | 361948 | [361948-before-you-get-trapped-in-the-black-lilies.json](./361948-before-you-get-trapped-in-the-black-lilies.json) |
+| Before You Melt | 432240 | [432240-before-you-melt.json](./432240-before-you-melt.json) |
 | Before Your Eyes | 305472 | [305472-before-your-eyes.json](./305472-before-your-eyes.json) |
 | BeforeDisaster | 368224 | [368224-beforedisaster.json](./368224-beforedisaster.json) |
 | Befriended Curse | 314321 | [314321-befriended-curse.json](./314321-befriended-curse.json) |
@@ -9974,6 +9976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bit Reverse | 256665 | [256665-bit-reverse.json](./256665-bit-reverse.json) |
 | Bit Shifter | 34699 | [34699-bit-shifter.json](./34699-bit-shifter.json) |
 | Bit Siege | 60679 | [60679-bit-siege.json](./60679-bit-siege.json) |
+| Bit Souls: Demastered | 432236 | [432236-bit-souls-demastered.json](./432236-bit-souls-demastered.json) |
 | Bit Storm VR: First Loop | 74192 | [74192-bit-storm-vr-first-loop.json](./74192-bit-storm-vr-first-loop.json) |
 | Bit Sword | 190032 | [190032-bit-sword.json](./190032-bit-sword.json) |
 | Bit the Apple, So What? | 249069 | [249069-bit-the-apple-so-what.json](./249069-bit-the-apple-so-what.json) |
@@ -15504,6 +15507,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Borgo the Cat | 331213 | [331213-borgo-the-cat.json](./331213-borgo-the-cat.json) |
 | BorielZONE | 279734 | [279734-borielzone.json](./279734-borielzone.json) |
 | Boring | 332702 | [332702-boring.json](./332702-boring.json) |
+| Boring Car Stories: Maghrebine des Transports et Logistique | 432152 | [432152-boring-car-stories-maghrebine-des-transports-et-logistique.json](./432152-boring-car-stories-maghrebine-des-transports-et-logistique.json) |
 | Boring Game | 166741 | [166741-boring-game.json](./166741-boring-game.json) |
 | Boring in paradise | 156657 | [156657-boring-in-paradise.json](./156657-boring-in-paradise.json) |
 | Boring Movies | 296382 | [296382-boring-movies.json](./296382-boring-movies.json) |
@@ -17296,6 +17300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brazil Fencing Club VR | 275100 | [275100-brazil-fencing-club-vr.json](./275100-brazil-fencing-club-vr.json) |
 | Brazilian Adventure | 81710 | [81710-brazilian-adventure.json](./81710-brazilian-adventure.json) |
 | Brazilian Drug Dealer 3: I Opened a Portal to Hell in the Favela Trying To Revive Mit Aia I Need to Close It | 317175 | [317175-brazilian-drug-dealer-3-i-opened-a-portal-to-hell-in-the-favela-trying-to-revive-mit-aia-i-need-to-close-it.json](./317175-brazilian-drug-dealer-3-i-opened-a-portal-to-hell-in-the-favela-trying-to-revive-mit-aia-i-need-to-close-it.json) |
+| Brazilian Drug Dealer Zero: I Stole the Golden Golly Jetpack From the Drug Lord and Now All the Thugs Wanna Kill Me | 432233 | [432233-brazilian-drug-dealer-zero-i-stole-the-golden-golly-jetpack-from-the-drug-lord-and-now-all-the-thugs-wanna-kill-me.json](./432233-brazilian-drug-dealer-zero-i-stole-the-golden-golly-jetpack-from-the-drug-lord-and-now-all-the-thugs-wanna-kill-me.json) |
 | Brazilian Root | 93709 | [93709-brazilian-root.json](./93709-brazilian-root.json) |
 | Brazilian Street Food Simulator | 215482 | [215482-brazilian-street-food-simulator.json](./215482-brazilian-street-food-simulator.json) |
 | BrazSonic 20XX | 265039 | [265039-brazsonic-20xx.json](./265039-brazsonic-20xx.json) |
@@ -21088,6 +21093,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Busy Streets | 324269 | [324269-busy-streets.json](./324269-busy-streets.json) |
 | Busy Sweets Factory | 44499 | [44499-busy-sweets-factory.json](./44499-busy-sweets-factory.json) |
 | Busy With Holes | 365561 | [365561-busy-with-holes.json](./365561-busy-with-holes.json) |
+| But in Briefs | 432245 | [432245-but-in-briefs.json](./432245-but-in-briefs.json) |
 | But That Was [Yesterday] | 203353 | [203353-but-that-was-yesterday.json](./203353-but-that-was-yesterday.json) |
 | But to Paint a Universe | 36080 | [36080-but-to-paint-a-universe.json](./36080-but-to-paint-a-universe.json) |
 | But to Paint a Universe Deluxe | 52698 | [52698-but-to-paint-a-universe-deluxe.json](./52698-but-to-paint-a-universe-deluxe.json) |
