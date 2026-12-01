@@ -9750,7 +9750,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicles Meteorfall | 390062 | [390062-chronicles-meteorfall.json](./390062-chronicles-meteorfall.json) |
 | Chronicles of 2 Heroes: Amaterasu's Wrath | 191850 | [191850-chronicles-of-2-heroes-amaterasus-wrath.json](./191850-chronicles-of-2-heroes-amaterasus-wrath.json) |
 | Chronicles of 2 Heroes: Amaterasu's Wrath - Collector's Edition | 245276 | [245276-chronicles-of-2-heroes-amaterasus-wrath-collectors-edition.json](./245276-chronicles-of-2-heroes-amaterasus-wrath-collectors-edition.json) |
-| Chronicles of a Dark Lord: Episode 1 - Tides of Fate Complete | 36076 | [36076-chronicles-of-a-dark-lord-episode-1-tides-of-fate-complete.json](./36076-chronicles-of-a-dark-lord-episode-1-tides-of-fate-complete.json) |
 | Chronicles of a Dark Lord: Episode 1 Tides of Fate | 10085 | [10085-chronicles-of-a-dark-lord-episode-1-tides-of-fate.json](./10085-chronicles-of-a-dark-lord-episode-1-tides-of-fate.json) |
 | Chronicles of a Dark Lord: Episode 1 Tides of Fate - Nightmare Vision | 10086 | [10086-chronicles-of-a-dark-lord-episode-1-tides-of-fate-nightmare-vision.json](./10086-chronicles-of-a-dark-lord-episode-1-tides-of-fate-nightmare-vision.json) |
 | Chronicles of a Dark Lord: Episode 2 War of the Abyss | 7856 | [7856-chronicles-of-a-dark-lord-episode-2-war-of-the-abyss.json](./7856-chronicles-of-a-dark-lord-episode-2-war-of-the-abyss.json) |
