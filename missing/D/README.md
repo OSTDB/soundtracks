@@ -7751,7 +7751,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demons to Diamonds | 17019 | [17019-demons-to-diamonds.json](./17019-demons-to-diamonds.json) |
 | Demons vs. Fairyland | 245328 | [245328-demons-vs-fairyland.json](./245328-demons-vs-fairyland.json) |
 | Demons vs. Wizards | 239118 | [239118-demons-vs-wizards.json](./239118-demons-vs-wizards.json) |
-| Demons with Shotguns | 35205 | [35205-demons-with-shotguns.json](./35205-demons-with-shotguns.json) |
 | Demons with Shotguns: Deluxe Edition | 52890 | [52890-demons-with-shotguns-deluxe-edition.json](./52890-demons-with-shotguns-deluxe-edition.json) |
 | Demons' Night Fever | 351210 | [351210-demons-night-fever.json](./351210-demons-night-fever.json) |
 | Demons' Timeline | 388666 | [388666-demons-timeline.json](./388666-demons-timeline.json) |
