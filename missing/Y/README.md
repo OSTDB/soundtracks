@@ -1213,7 +1213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are My Treasure | 295720 | [295720-you-are-my-treasure.json](./295720-you-are-my-treasure.json) |
 | You are Never Alone | 112389 | [112389-you-are-never-alone.json](./112389-you-are-never-alone.json) |
 | You are next | 132680 | [132680-you-are-next.json](./132680-you-are-next.json) |
-| You Are Not A Banana | 36016 | [36016-you-are-not-a-banana.json](./36016-you-are-not-a-banana.json) |
 | You Are Not a Banana: Better Edition | 252544 | [252544-you-are-not-a-banana-better-edition.json](./252544-you-are-not-a-banana-better-edition.json) |
 | You Are Not Alice | 343866 | [343866-you-are-not-alice.json](./343866-you-are-not-alice.json) |
 | You Are Not Alone | 182839 | [182839-you-are-not-alone.json](./182839-you-are-not-alone.json) |
