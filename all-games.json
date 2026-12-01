@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T04:35:55.658Z",
-  "total_soundtracks": 3994,
+  "generated_at": "2026-12-01T06:25:55.874Z",
+  "total_soundtracks": 3995,
   "games": [
     {
       "igdb_id": 292844,
@@ -21823,6 +21823,20 @@
         {
           "album_name": "Interstellar Prime (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4rZFUN7HdQ5w4IaMgUwYNX",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 35476,
+      "game_name": "Interstellar Rift",
+      "game_url": "https://ostdb.net/games/interstellar-rift",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27357221935f5e3b52403552eed",
+      "albums": [
+        {
+          "album_name": "Interstellar Rift (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/37RBsbKGme0rcFWpEU6mrL",
           "apple_music_url": "",
           "album_link_url": ""
         }
