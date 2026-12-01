@@ -7860,6 +7860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golf: Hole in Two | 273321 | [273321-golf-hole-in-two.json](./273321-golf-hole-in-two.json) |
 | Golf: Minigolf | 376710 | [376710-golf-minigolf.json](./376710-golf-minigolf.json) |
 | Golf: Tee it Up! | 20794 | [20794-golf-tee-it-up.json](./20794-golf-tee-it-up.json) |
+| Golf: The Journey | 432192 | [432192-golf-the-journey.json](./432192-golf-the-journey.json) |
 | Golf: The Ultimate Collection | 314665 | [314665-golf-the-ultimate-collection.json](./314665-golf-the-ultimate-collection.json) |
 | Golf's Best: St. Andrews - The Home of Golf | 71773 | [71773-golfs-best-st-andrews-the-home-of-golf.json](./71773-golfs-best-st-andrews-the-home-of-golf.json) |
 | Golf+ | 186012 | [186012-golf.json](./186012-golf.json) |
@@ -10325,6 +10326,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Green Green: Kanenone Dynamic | 294622 | [294622-green-green-kanenone-dynamic.json](./294622-green-green-kanenone-dynamic.json) |
 | Green Green: Kanenone Romantic | 294624 | [294624-green-green-kanenone-romantic.json](./294624-green-green-kanenone-romantic.json) |
 | Green Green: Overdrive Edition | 125743 | [125743-green-green-overdrive-edition.json](./125743-green-green-overdrive-edition.json) |
+| Green Guy Goes Grappling | 432246 | [432246-green-guy-goes-grappling.json](./432246-green-guy-goes-grappling.json) |
 | Green Guy Goes Grappling 2 | 255065 | [255065-green-guy-goes-grappling-2.json](./255065-green-guy-goes-grappling-2.json) |
 | Green Hale | 271958 | [271958-green-hale.json](./271958-green-hale.json) |
 | Green Hawk Down | 211978 | [211978-green-hawk-down.json](./211978-green-hawk-down.json) |
