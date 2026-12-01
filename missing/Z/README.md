@@ -1813,7 +1813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Cam Body Cam Shooter | 369790 | [369790-zombie-cam-body-cam-shooter.json](./369790-zombie-cam-body-cam-shooter.json) |
 | Zombie Camp | 31985 | [31985-zombie-camp.json](./31985-zombie-camp.json) |
 | Zombie Camp Apocalypse | 196614 | [196614-zombie-camp-apocalypse.json](./196614-zombie-camp-apocalypse.json) |
-| Zombie Camp: Last Survivor | 35540 | [35540-zombie-camp-last-survivor.json](./35540-zombie-camp-last-survivor.json) |
 | Zombie Camping | 155972 | [155972-zombie-camping.json](./155972-zombie-camping.json) |
 | Zombie Cards: Survival Showdown | 318885 | [318885-zombie-cards-survival-showdown.json](./318885-zombie-cards-survival-showdown.json) |
 | Zombie Carnage 2 | 184476 | [184476-zombie-carnage-2.json](./184476-zombie-carnage-2.json) |
