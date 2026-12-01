@@ -700,7 +700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Mecha GunSuit | 420144 | [420144-galactic-mecha-gunsuit.json](./420144-galactic-mecha-gunsuit.json) |
 | Galactic Merchant | 201626 | [201626-galactic-merchant.json](./201626-galactic-merchant.json) |
 | Galactic Mining Corp | 132093 | [132093-galactic-mining-corp.json](./132093-galactic-mining-corp.json) |
-| Galactic Missile Defense | 34807 | [34807-galactic-missile-defense.json](./34807-galactic-missile-defense.json) |
 | Galactic Nemesis | 197252 | [197252-galactic-nemesis.json](./197252-galactic-nemesis.json) |
 | Galactic Nine Lives | 360850 | [360850-galactic-nine-lives.json](./360850-galactic-nine-lives.json) |
 | Galactic Orbital Death Sport | 75190 | [75190-galactic-orbital-death-sport.json](./75190-galactic-orbital-death-sport.json) |
@@ -10722,7 +10721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridwalker | 405587 | [405587-gridwalker.json](./405587-gridwalker.json) |
 | Gridwardens | 395905 | [395905-gridwardens.json](./395905-gridwardens.json) |
 | GridWars | 92989 | [92989-gridwars.json](./92989-gridwars.json) |
-| Gridworld | 34617 | [34617-gridworld.json](./34617-gridworld.json) |
 | Gridz | 229815 | [229815-gridz.json](./229815-gridz.json) |
 | Gridz Keeper | 378760 | [378760-gridz-keeper.json](./378760-gridz-keeper.json) |
 | Grief | 207713 | [207713-grief.json](./207713-grief.json) |
@@ -11857,7 +11855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guardians of the Wild Sky | 347896 | [347896-guardians-of-the-wild-sky.json](./347896-guardians-of-the-wild-sky.json) |
 | Guardians of the Zodiac | 299008 | [299008-guardians-of-the-zodiac.json](./299008-guardians-of-the-zodiac.json) |
 | Guardians of Time: The Chronicles of Chronos | 290448 | [290448-guardians-of-time-the-chronicles-of-chronos.json](./290448-guardians-of-time-the-chronicles-of-chronos.json) |
-| Guardians of Victoria | 34882 | [34882-guardians-of-victoria.json](./34882-guardians-of-victoria.json) |
 | Guardians Planetfall | 380582 | [380582-guardians-planetfall.json](./380582-guardians-planetfall.json) |
 | Guardians Survival | 244307 | [244307-guardians-survival.json](./244307-guardians-survival.json) |
 | Guardians: Agents of Justice | 199676 | [199676-guardians-agents-of-justice.json](./199676-guardians-agents-of-justice.json) |
@@ -11982,7 +11979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guide the Ghost | 84494 | [84494-guide-the-ghost.json](./84494-guide-the-ghost.json) |
 | Guide the Light | 175514 | [175514-guide-the-light.json](./175514-guide-the-light.json) |
 | Guide To Apocalypse | 334492 | [334492-guide-to-apocalypse.json](./334492-guide-to-apocalypse.json) |
-| Guided Meditation VR | 34577 | [34577-guided-meditation-vr.json](./34577-guided-meditation-vr.json) |
 | Guided Missile | 40318 | [40318-guided-missile.json](./40318-guided-missile.json) |
 | Guidelicious | 264753 | [264753-guidelicious.json](./264753-guidelicious.json) |
 | Guidelines for the Book of Changes | 291277 | [291277-guidelines-for-the-book-of-changes.json](./291277-guidelines-for-the-book-of-changes.json) |
@@ -12503,7 +12499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gun Repair Shop | 386436 | [386436-gun-repair-shop.json](./386436-gun-repair-shop.json) |
 | Gun Restoration Shop Simulator | 410317 | [410317-gun-restoration-shop-simulator.json](./410317-gun-restoration-shop-simulator.json) |
 | Gun Road | 96678 | [96678-gun-road.json](./96678-gun-road.json) |
-| Gun Rocket | 34733 | [34733-gun-rocket.json](./34733-gun-rocket.json) |
 | Gun Rounds | 134481 | [134481-gun-rounds.json](./134481-gun-rounds.json) |
 | Gun Runner | 319122 | [319122-gun-runner.json](./319122-gun-runner.json) |
 | Gun Runner | 81287 | [81287-gun-runner.json](./81287-gun-runner.json) |
