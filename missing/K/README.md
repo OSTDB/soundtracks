@@ -1957,6 +1957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kellogg's Frosties Gr-r-rand Prix | 398944 | [398944-kelloggs-frosties-gr-r-rand-prix.json](./398944-kelloggs-frosties-gr-r-rand-prix.json) |
 | Kellogg's Gut Bacteria Reef | 154767 | [154767-kelloggs-gut-bacteria-reef.json](./154767-kelloggs-gut-bacteria-reef.json) |
 | Kellogg's Marvel's Civil War VR | 322365 | [322365-kelloggs-marvels-civil-war-vr.json](./322365-kelloggs-marvels-civil-war-vr.json) |
+| Kellogg's Pop-Up Adventures Featuring Disney Parks | 409379 | [409379-kelloggs-pop-up-adventures-featuring-disney-parks.json](./409379-kelloggs-pop-up-adventures-featuring-disney-parks.json) |
 | Kellogg's The Amazing Spider-Man 2 | 322362 | [322362-kelloggs-the-amazing-spider-man-2.json](./322362-kelloggs-the-amazing-spider-man-2.json) |
 | Kellogg's Tour 1988 | 418777 | [418777-kelloggs-tour-1988.json](./418777-kelloggs-tour-1988.json) |
 | Kells | 156604 | [156604-kells.json](./156604-kells.json) |
@@ -5651,7 +5652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koakuma | 222787 | [222787-koakuma.json](./222787-koakuma.json) |
 | Koakuma Nurse no Itazura Karte: Kangoshi Kanojo to no Dousei Seikatsu | 402718 | [402718-koakuma-nurse-no-itazura-karte-kangoshi-kanojo-to-no-dousei-seikatsu.json](./402718-koakuma-nurse-no-itazura-karte-kangoshi-kanojo-to-no-dousei-seikatsu.json) |
 | Koakuma-chan no Yuuwaku! | 421702 | [421702-koakuma-chan-no-yuuwaku.json](./421702-koakuma-chan-no-yuuwaku.json) |
-| Koala Kids | 34981 | [34981-koala-kids.json](./34981-koala-kids.json) |
 | Koala Kids Golf | 368740 | [368740-koala-kids-golf.json](./368740-koala-kids-golf.json) |
 | Koala Lumpur: Journey to the Edge | 6736 | [6736-koala-lumpur-journey-to-the-edge.json](./6736-koala-lumpur-journey-to-the-edge.json) |
 | Koala Quest: Parenthood Prevention | 171321 | [171321-koala-quest-parenthood-prevention.json](./171321-koala-quest-parenthood-prevention.json) |
