@@ -4241,7 +4241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heaven Dust Collection | 317215 | [317215-heaven-dust-collection.json](./317215-heaven-dust-collection.json) |
 | Heaven for Death | 233829 | [233829-heaven-for-death.json](./233829-heaven-for-death.json) |
 | Heaven Forest - VR MMO | 32581 | [32581-heaven-forest-vr-mmo.json](./32581-heaven-forest-vr-mmo.json) |
-| Heaven Forest Nights | 35430 | [35430-heaven-forest-nights.json](./35430-heaven-forest-nights.json) |
 | Heaven Impact | 301001 | [301001-heaven-impact.json](./301001-heaven-impact.json) |
 | Heaven Island Life | 33991 | [33991-heaven-island-life.json](./33991-heaven-island-life.json) |
 | Heaven Jump | 293184 | [293184-heaven-jump.json](./293184-heaven-jump.json) |
@@ -7236,7 +7235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Nature 4 in 1 | 332023 | [332023-heroes-of-nature-4-in-1.json](./332023-heroes-of-nature-4-in-1.json) |
 | Heroes of Newerth | 763 | [763-heroes-of-newerth.json](./763-heroes-of-newerth.json) |
 | Heroes of Newerth Reborn | 376014 | [376014-heroes-of-newerth-reborn.json](./376014-heroes-of-newerth-reborn.json) |
-| Heroes of Normandie | 35367 | [35367-heroes-of-normandie.json](./35367-heroes-of-normandie.json) |
 | Heroes of Normandie: 21st Panzer Division | 155340 | [155340-heroes-of-normandie-21st-panzer-division.json](./155340-heroes-of-normandie-21st-panzer-division.json) |
 | Heroes of Normandie: Bulletproof Edition | 53190 | [53190-heroes-of-normandie-bulletproof-edition.json](./53190-heroes-of-normandie-bulletproof-edition.json) |
 | Heroes of Normandie: US Rangers | 172010 | [172010-heroes-of-normandie-us-rangers.json](./172010-heroes-of-normandie-us-rangers.json) |
@@ -8990,7 +8988,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highlander: The Game | 120295 | [120295-highlander-the-game.json](./120295-highlander-the-game.json) |
 | Highlander: The Gathering | 67240 | [67240-highlander-the-gathering.json](./67240-highlander-the-gathering.json) |
 | Highlander: The Last of the MacLeods | 46925 | [46925-highlander-the-last-of-the-macleods.json](./46925-highlander-the-last-of-the-macleods.json) |
-| Highlands | 35482 | [35482-highlands.json](./35482-highlands.json) |
 | Highlaundry | 156208 | [156208-highlaundry.json](./156208-highlaundry.json) |
 | Highlaundry Overwashed: Play with your friends! | 296130 | [296130-highlaundry-overwashed-play-with-your-friends.json](./296130-highlaundry-overwashed-play-with-your-friends.json) |
 | Highlight | 120591 | [120591-highlight.json](./120591-highlight.json) |
@@ -9513,7 +9510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hired Blade | 385761 | [385761-hired-blade.json](./385761-hired-blade.json) |
 | Hired Explorer | 340978 | [340978-hired-explorer.json](./340978-hired-explorer.json) |
 | Hired Guns | 2527 | [2527-hired-guns.json](./2527-hired-guns.json) |
-| Hired Ops | 35145 | [35145-hired-ops.json](./35145-hired-ops.json) |
 | Hired Stars | 373169 | [373169-hired-stars.json](./373169-hired-stars.json) |
 | Hired Team: Trial Gold | 73849 | [73849-hired-team-trial-gold.json](./73849-hired-team-trial-gold.json) |
 | Hired: Assassin Simulator | 244673 | [244673-hired-assassin-simulator.json](./244673-hired-assassin-simulator.json) |
@@ -12759,7 +12755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hound Riders | 415780 | [415780-hound-riders.json](./415780-hound-riders.json) |
 | Hound: Automaton | 320145 | [320145-hound-automaton.json](./320145-hound-automaton.json) |
 | Hounded | 347083 | [347083-hounded.json](./347083-hounded.json) |
-| Hounds: The Last Hope | 35373 | [35373-hounds-the-last-hope.json](./35373-hounds-the-last-hope.json) |
 | Hounimal | 341720 | [341720-hounimal.json](./341720-hounimal.json) |
 | Hour Night | 178083 | [178083-hour-night.json](./178083-hour-night.json) |
 | Hour of Redemption | 379785 | [379785-hour-of-redemption.json](./379785-hour-of-redemption.json) |
@@ -12966,6 +12961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Usher | 25721 | [25721-house-of-usher.json](./25721-house-of-usher.json) |
 | House of Velez | 27087 | [27087-house-of-velez.json](./27087-house-of-velez.json) |
 | House of Velez: Part 2 | 171505 | [171505-house-of-velez-part-2.json](./171505-house-of-velez-part-2.json) |
+| House of Wardians: Unchained | 430563 | [430563-house-of-wardians-unchained.json](./430563-house-of-wardians-unchained.json) |
 | House of Weirdos | 197214 | [197214-house-of-weirdos.json](./197214-house-of-weirdos.json) |
 | House of Witches | 211057 | [211057-house-of-witches.json](./211057-house-of-witches.json) |
 | House of Wolves | 200847 | [200847-house-of-wolves.json](./200847-house-of-wolves.json) |
@@ -14413,7 +14409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hydra: Poseidon's Сonspiracy | 342645 | [342645-hydra-poseidons-onspiracy.json](./342645-hydra-poseidons-onspiracy.json) |
 | Hydrangea | 299171 | [299171-hydrangea.json](./299171-hydrangea.json) |
 | Hydrate | 314911 | [314911-hydrate.json](./314911-hydrate.json) |
-| Hydraulic Empire | 34969 | [34969-hydraulic-empire.json](./34969-hydraulic-empire.json) |
 | Hydraulic Press | 372043 | [372043-hydraulic-press.json](./372043-hydraulic-press.json) |
 | Hydraulic Press Pocket | 400391 | [400391-hydraulic-press-pocket.json](./400391-hydraulic-press-pocket.json) |
 | Hydraulic Slam | 337773 | [337773-hydraulic-slam.json](./337773-hydraulic-slam.json) |
