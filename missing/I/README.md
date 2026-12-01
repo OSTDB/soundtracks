@@ -4037,7 +4037,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Industry Manager: Future Technologies | 25808 | [25808-industry-manager-future-technologies.json](./25808-industry-manager-future-technologies.json) |
 | Industry Mania | 181097 | [181097-industry-mania.json](./181097-industry-mania.json) |
 | Industry Transporter 3D | 88409 | [88409-industry-transporter-3d.json](./88409-industry-transporter-3d.json) |
-| Industry Transporters | 35102 | [35102-industry-transporters.json](./35102-industry-transporters.json) |
 | IndustryPlayer | 79239 | [79239-industryplayer.json](./79239-industryplayer.json) |
 | IndustrySim Virtual Platform | 104919 | [104919-industrysim-virtual-platform.json](./104919-industrysim-virtual-platform.json) |
 | Indy 4 | 18583 | [18583-indy-4.json](./18583-indy-4.json) |
@@ -4184,7 +4183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infection Rate | 55677 | [55677-infection-rate.json](./55677-infection-rate.json) |
 | Infection X | 260417 | [260417-infection-x.json](./260417-infection-x.json) |
 | Infection: Board Game | 147906 | [147906-infection-board-game.json](./147906-infection-board-game.json) |
-| Infection: Humanity's Last Gasp | 34907 | [34907-infection-humanitys-last-gasp.json](./34907-infection-humanitys-last-gasp.json) |
 | Infectious | 148939 | [148939-infectious.json](./148939-infectious.json) |
 | Infectis | 121978 | [121978-infectis.json](./121978-infectis.json) |
 | Infecto | 89934 | [89934-infecto.json](./89934-infecto.json) |
@@ -7192,7 +7190,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Deck | 374252 | [374252-island-deck.json](./374252-island-deck.json) |
 | Island Defence | 54119 | [54119-island-defence.json](./54119-island-defence.json) |
 | Island Defender Jets | 223249 | [223249-island-defender-jets.json](./223249-island-defender-jets.json) |
-| Island Defense | 35096 | [35096-island-defense.json](./35096-island-defense.json) |
 | Island Designer | 296652 | [296652-island-designer.json](./296652-island-designer.json) |
 | Island Diary | 154583 | [154583-island-diary.json](./154583-island-diary.json) |
 | Island Dominated by Succubi: You Are A Sex Slave of Lewd Devils | 83290 | [83290-island-dominated-by-succubi-you-are-a-sex-slave-of-lewd-devils.json](./83290-island-dominated-by-succubi-you-are-a-sex-slave-of-lewd-devils.json) |
