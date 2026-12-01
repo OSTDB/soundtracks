@@ -2669,7 +2669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Far Til Fire: Gi'r Aldrig Op | 129779 | [129779-far-til-fire-gir-aldrig-op.json](./129779-far-til-fire-gir-aldrig-op.json) |
 | Far West | 70157 | [70157-far-west.json](./70157-far-west.json) |
 | Far Worlds | 138662 | [138662-far-worlds.json](./138662-far-worlds.json) |
-| Far-Out | 34792 | [34792-far-out.json](./34792-far-out.json) |
 | Far: Changing Tides | 152259 | [152259-far-changing-tides.json](./152259-far-changing-tides.json) |
 | FAR: Changing Tides - Deluxe Edition | 187823 | [187823-far-changing-tides-deluxe-edition.json](./187823-far-changing-tides-deluxe-edition.json) |
 | Far: Lone Sails | 19520 | [19520-far-lone-sails.json](./19520-far-lone-sails.json) |
@@ -2847,14 +2846,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Frenzy 3: Madagascar HD | 93909 | [93909-farm-frenzy-3-madagascar-hd.json](./93909-farm-frenzy-3-madagascar-hd.json) |
 | Farm Frenzy 3: Russian Roulette | 54030 | [54030-farm-frenzy-3-russian-roulette.json](./54030-farm-frenzy-3-russian-roulette.json) |
 | Farm Frenzy 4 | 17317 | [17317-farm-frenzy-4.json](./17317-farm-frenzy-4.json) |
-| Farm Frenzy Collection | 34762 | [34762-farm-frenzy-collection.json](./34762-farm-frenzy-collection.json) |
 | Farm Frenzy Madness | 53033 | [53033-farm-frenzy-madness.json](./53033-farm-frenzy-madness.json) |
 | Farm Frenzy Prostokvashino | 320397 | [320397-farm-frenzy-prostokvashino.json](./320397-farm-frenzy-prostokvashino.json) |
 | Farm Frenzy: Ancient Rome | 54029 | [54029-farm-frenzy-ancient-rome.json](./54029-farm-frenzy-ancient-rome.json) |
 | Farm Frenzy: Animal Country | 201278 | [201278-farm-frenzy-animal-country.json](./201278-farm-frenzy-animal-country.json) |
 | Farm Frenzy: Forever and Ever! | 201279 | [201279-farm-frenzy-forever-and-ever.json](./201279-farm-frenzy-forever-and-ever.json) |
 | Farm Frenzy: Gone Fishing | 54028 | [54028-farm-frenzy-gone-fishing.json](./54028-farm-frenzy-gone-fishing.json) |
-| Farm Frenzy: Heave Ho | 34629 | [34629-farm-frenzy-heave-ho.json](./34629-farm-frenzy-heave-ho.json) |
 | Farm Frenzy: Pizza Party | 16092 | [16092-farm-frenzy-pizza-party.json](./16092-farm-frenzy-pizza-party.json) |
 | Farm Frenzy: Refreshed | 143155 | [143155-farm-frenzy-refreshed.json](./143155-farm-frenzy-refreshed.json) |
 | Farm Frenzy: Refreshed - Collector's Edition | 177101 | [177101-farm-frenzy-refreshed-collectors-edition.json](./177101-farm-frenzy-refreshed-collectors-edition.json) |
@@ -3276,7 +3273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fary's Cabin in the Tangled Woods | 346838 | [346838-farys-cabin-in-the-tangled-woods.json](./346838-farys-cabin-in-the-tangled-woods.json) |
 | Faryloopa | 389198 | [389198-faryloopa.json](./389198-faryloopa.json) |
 | FAS: Fight Action Sandbox | 243569 | [243569-fas-fight-action-sandbox.json](./243569-fas-fight-action-sandbox.json) |
-| Fasaria World Online | 34530 | [34530-fasaria-world-online.json](./34530-fasaria-world-online.json) |
 | Fasaria World: Ancients of Moons | 53051 | [53051-fasaria-world-ancients-of-moons.json](./53051-fasaria-world-ancients-of-moons.json) |
 | Fasaria World: Ancients of Moons + Server | 99444 | [99444-fasaria-world-ancients-of-moons-server.json](./99444-fasaria-world-ancients-of-moons-server.json) |
 | Fascination | 10793 | [10793-fascination.json](./10793-fascination.json) |
@@ -4703,7 +4699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ferrule Instincts | 211952 | [211952-ferrule-instincts.json](./211952-ferrule-instincts.json) |
 | Ferrum | 406729 | [406729-ferrum.json](./406729-ferrum.json) |
 | Ferrum inc | 199571 | [199571-ferrum-inc.json](./199571-ferrum-inc.json) |
-| Ferrum's Secrets: where is grandpa? | 34729 | [34729-ferrums-secrets-where-is-grandpa.json](./34729-ferrums-secrets-where-is-grandpa.json) |
 | Ferrum's Secrets: Where is grandpa? - Collector's edition | 53047 | [53047-ferrums-secrets-where-is-grandpa-collectors-edition.json](./53047-ferrums-secrets-where-is-grandpa-collectors-edition.json) |
 | Ferry Good Day | 391725 | [391725-ferry-good-day.json](./391725-ferry-good-day.json) |
 | Ferryman Puzzle | 85138 | [85138-ferryman-puzzle.json](./85138-ferryman-puzzle.json) |
@@ -13570,7 +13565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freedom | 271995 | [271995-freedom.json](./271995-freedom.json) |
 | Freedom Bomber | 362929 | [362929-freedom-bomber.json](./362929-freedom-bomber.json) |
 | Freedom Bridge | 115034 | [115034-freedom-bridge.json](./115034-freedom-bridge.json) |
-| Freedom Cry | 34653 | [34653-freedom-cry.json](./34653-freedom-cry.json) |
 | Freedom Drive | 220023 | [220023-freedom-drive.json](./220023-freedom-drive.json) |
 | Freedom Fall | 16829 | [16829-freedom-fall.json](./16829-freedom-fall.json) |
 | Freedom Farming: The American Way | 226723 | [226723-freedom-farming-the-american-way.json](./226723-freedom-farming-the-american-way.json) |
