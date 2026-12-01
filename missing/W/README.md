@@ -1673,7 +1673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer 40,000: Dawn of War III - Collector's Edition | 27768 | [27768-warhammer-40-000-dawn-of-war-iii-collectors-edition.json](./27768-warhammer-40-000-dawn-of-war-iii-collectors-edition.json) |
 | Warhammer 40,000: Dawn of War III - Limited Edition | 27769 | [27769-warhammer-40-000-dawn-of-war-iii-limited-edition.json](./27769-warhammer-40-000-dawn-of-war-iii-limited-edition.json) |
 | Warhammer 40,000: Dawn of War IV | 361859 | [361859-warhammer-40-000-dawn-of-war-iv.json](./361859-warhammer-40-000-dawn-of-war-iv.json) |
-| Warhammer 40,000: Deathwatch - Enhanced Edition | 34636 | [34636-warhammer-40-000-deathwatch-enhanced-edition.json](./34636-warhammer-40-000-deathwatch-enhanced-edition.json) |
 | Warhammer 40,000: Deathwatch Tyranids Invasion | 30804 | [30804-warhammer-40-000-deathwatch-tyranids-invasion.json](./30804-warhammer-40-000-deathwatch-tyranids-invasion.json) |
 | Warhammer 40,000: Eternal Crusade | 7630 | [7630-warhammer-40-000-eternal-crusade.json](./7630-warhammer-40-000-eternal-crusade.json) |
 | Warhammer 40,000: Eternal Crusade - Abaddon War Pack | 224431 | [224431-warhammer-40-000-eternal-crusade-abaddon-war-pack.json](./224431-warhammer-40-000-eternal-crusade-abaddon-war-pack.json) |
@@ -2781,7 +2780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Ball | 147536 | [147536-water-ball.json](./147536-water-ball.json) |
 | Water Balloon Mania | 147467 | [147467-water-balloon-mania.json](./147467-water-balloon-mania.json) |
 | Water balls | 39847 | [39847-water-balls.json](./39847-water-balls.json) |
-| Water Bears VR | 34719 | [34719-water-bears-vr.json](./34719-water-bears-vr.json) |
 | Water Blast Shooter: Wet Gun | 323109 | [323109-water-blast-shooter-wet-gun.json](./323109-water-blast-shooter-wet-gun.json) |
 | Water Boiling Simulator | 179004 | [179004-water-boiling-simulator.json](./179004-water-boiling-simulator.json) |
 | Water Bottle Flip Challenge 2 | 99212 | [99212-water-bottle-flip-challenge-2.json](./99212-water-bottle-flip-challenge-2.json) |
@@ -2959,7 +2957,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wave Jumper | 189839 | [189839-wave-jumper.json](./189839-wave-jumper.json) |
 | Wave Machine | 179602 | [179602-wave-machine.json](./179602-wave-machine.json) |
 | Wave Magic VR | 31723 | [31723-wave-magic-vr.json](./31723-wave-magic-vr.json) |
-| Wave Mechanics | 34871 | [34871-wave-mechanics.json](./34871-wave-mechanics.json) |
 | Wave of Color | 389942 | [389942-wave-of-color.json](./389942-wave-of-color.json) |
 | Wave of Darkness | 17704 | [17704-wave-of-darkness.json](./17704-wave-of-darkness.json) |
 | Wave of Elms | 244927 | [244927-wave-of-elms.json](./244927-wave-of-elms.json) |
@@ -3182,7 +3179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wayward Shadows | 213416 | [213416-wayward-shadows.json](./213416-wayward-shadows.json) |
 | Wayward Sky | 24878 | [24878-wayward-sky.json](./24878-wayward-sky.json) |
 | Wayward Souls: Curse of Shadow | 19270 | [19270-wayward-souls-curse-of-shadow.json](./19270-wayward-souls-curse-of-shadow.json) |
-| Wayward Terran Frontier: Zero Falls | 34680 | [34680-wayward-terran-frontier-zero-falls.json](./34680-wayward-terran-frontier-zero-falls.json) |
 | Wayward Tide | 94066 | [94066-wayward-tide.json](./94066-wayward-tide.json) |
 | WaywaY | 76925 | [76925-wayway.json](./76925-wayway.json) |
 | WAZATO: Sabotage or Mistake? | 426730 | [426730-wazato-sabotage-or-mistake.json](./426730-wazato-sabotage-or-mistake.json) |
@@ -6544,7 +6540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wind Angel III | 195186 | [195186-wind-angel-iii.json](./195186-wind-angel-iii.json) |
 | Wind Boys! | 172837 | [172837-wind-boys.json](./172837-wind-boys.json) |
 | Wind Breaker: Furyou-tachi no Eiyuutan | 326789 | [326789-wind-breaker-furyou-tachi-no-eiyuutan.json](./326789-wind-breaker-furyou-tachi-no-eiyuutan.json) |
-| Wind Child | 34632 | [34632-wind-child.json](./34632-wind-child.json) |
 | Wind Chill | 372904 | [372904-wind-chill.json](./372904-wind-chill.json) |
 | Wind Fantasy Double Cross | 408793 | [408793-wind-fantasy-double-cross.json](./408793-wind-fantasy-double-cross.json) |
 | Wind Fantasy II: Alive | 350516 | [350516-wind-fantasy-ii-alive.json](./350516-wind-fantasy-ii-alive.json) |
@@ -10049,7 +10044,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World's End Club: Deluxe Edition | 146152 | [146152-worlds-end-club-deluxe-edition.json](./146152-worlds-end-club-deluxe-edition.json) |
 | World's End Garden | 98043 | [98043-worlds-end-garden.json](./98043-worlds-end-garden.json) |
 | World's Fair Jig Saw | 130865 | [130865-worlds-fair-jig-saw.json](./130865-worlds-fair-jig-saw.json) |
-| World's Fastest Pizza | 34599 | [34599-worlds-fastest-pizza.json](./34599-worlds-fastest-pizza.json) |
 | World's Goodest Pup | 295718 | [295718-worlds-goodest-pup.json](./295718-worlds-goodest-pup.json) |
 | World's Greatest Cities Mahjong | 356376 | [356376-worlds-greatest-cities-mahjong.json](./356376-worlds-greatest-cities-mahjong.json) |
 | World's Greatest Cities Mosaics | 107434 | [107434-worlds-greatest-cities-mosaics.json](./107434-worlds-greatest-cities-mosaics.json) |
