@@ -507,7 +507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earthshine | 345762 | [345762-earthshine.json](./345762-earthshine.json) |
 | Earthsiege 2 | 11229 | [11229-earthsiege-2.json](./11229-earthsiege-2.json) |
 | Earthtia Saga: Larthur's Legend | 242223 | [242223-earthtia-saga-larthurs-legend.json](./242223-earthtia-saga-larthurs-legend.json) |
-| Earthtongue | 35546 | [35546-earthtongue.json](./35546-earthtongue.json) |
 | Earthworm Jim | 242349 | [242349-earthworm-jim.json](./242349-earthworm-jim.json) |
 | Earthworm Jim | 242350 | [242350-earthworm-jim.json](./242350-earthworm-jim.json) |
 | Earthworm Jim | 282759 | [282759-earthworm-jim.json](./282759-earthworm-jim.json) |
@@ -557,10 +556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | East Prussia '14 | 59185 | [59185-east-prussia-14.json](./59185-east-prussia-14.json) |
 | East Scarp | 299612 | [299612-east-scarp.json](./299612-east-scarp.json) |
 | East Side Story | 10271 | [10271-east-side-story.json](./10271-east-side-story.json) |
-| East Tower - Akio | 35634 | [35634-east-tower-akio.json](./35634-east-tower-akio.json) |
-| East Tower - Kuon | 35600 | [35600-east-tower-kuon.json](./35600-east-tower-kuon.json) |
-| East Tower - Kurenai | 35601 | [35601-east-tower-kurenai.json](./35601-east-tower-kurenai.json) |
-| East Tower - Takashi | 35599 | [35599-east-tower-takashi.json](./35599-east-tower-takashi.json) |
 | East Tower: Complete Edition | 52928 | [52928-east-tower-complete-edition.json](./52928-east-tower-complete-edition.json) |
 | East Trade Tycoon | 214113 | [214113-east-trade-tycoon.json](./214113-east-trade-tycoon.json) |
 | East Trade Tycoon: Inheritance | 320577 | [320577-east-trade-tycoon-inheritance.json](./320577-east-trade-tycoon-inheritance.json) |
@@ -1522,7 +1517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edo Mono | 250476 | [250476-edo-mono.json](./250476-edo-mono.json) |
 | Edo no Kiba | 42389 | [42389-edo-no-kiba.json](./42389-edo-no-kiba.json) |
 | Edogawa Ranpo no Kaijin Nijuu Mensou DS | 421197 | [421197-edogawa-ranpo-no-kaijin-nijuu-mensou-ds.json](./421197-edogawa-ranpo-no-kaijin-nijuu-mensou-ds.json) |
-| Edolie | 35755 | [35755-edolie.json](./35755-edolie.json) |
 | eDominations | 99043 | [99043-edominations.json](./99043-edominations.json) |
 | EdoPro | 234123 | [234123-edopro.json](./234123-edopro.json) |
 | Edouard Roivas: The Eye of Law | 310413 | [310413-edouard-roivas-the-eye-of-law.json](./310413-edouard-roivas-the-eye-of-law.json) |
@@ -2460,7 +2454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electric Blue: Gecko dash! | 297530 | [297530-electric-blue-gecko-dash.json](./297530-electric-blue-gecko-dash.json) |
 | Electric Box 2 | 368722 | [368722-electric-box-2.json](./368722-electric-box-2.json) |
 | Electric Car Tycoon | 217199 | [217199-electric-car-tycoon.json](./217199-electric-car-tycoon.json) |
-| Electric Circuit | 35500 | [35500-electric-circuit.json](./35500-electric-circuit.json) |
 | Electric Crayon 3.1: At the Zoo | 68970 | [68970-electric-crayon-3-1-at-the-zoo.json](./68970-electric-crayon-3-1-at-the-zoo.json) |
 | Electric Crayon Deluxe: At the Zoo | 72203 | [72203-electric-crayon-deluxe-at-the-zoo.json](./72203-electric-crayon-deluxe-at-the-zoo.json) |
 | Electric Crayon Deluxe: Dinosaurs Are Forever | 71765 | [71765-electric-crayon-deluxe-dinosaurs-are-forever.json](./71765-electric-crayon-deluxe-dinosaurs-are-forever.json) |
@@ -2743,7 +2736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elementary Anatomy: With Story Mode | 369332 | [369332-elementary-anatomy-with-story-mode.json](./369332-elementary-anatomy-with-story-mode.json) |
 | Elementary Arithmetic Game | 113021 | [113021-elementary-arithmetic-game.json](./113021-elementary-arithmetic-game.json) |
 | Elementary math / Bingo Math | 169266 | [169266-elementary-math-bingo-math.json](./169266-elementary-math-bingo-math.json) |
-| Elementary My Dear Majesty! | 35902 | [35902-elementary-my-dear-majesty.json](./35902-elementary-my-dear-majesty.json) |
 | Elementary Trolleyology | 267715 | [267715-elementary-trolleyology.json](./267715-elementary-trolleyology.json) |
 | Elementaurus | 185326 | [185326-elementaurus.json](./185326-elementaurus.json) |
 | Elementerra | 36770 | [36770-elementerra.json](./36770-elementerra.json) |
@@ -3431,6 +3423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emberfall | 326838 | [326838-emberfall.json](./326838-emberfall.json) |
 | Emberfate: Tempest of Elements | 207069 | [207069-emberfate-tempest-of-elements.json](./207069-emberfate-tempest-of-elements.json) |
 | Emberfly | 336013 | [336013-emberfly.json](./336013-emberfly.json) |
+| Emberfrost | 431212 | [431212-emberfrost.json](./431212-emberfrost.json) |
 | Embergarde | 14737 | [14737-embergarde.json](./14737-embergarde.json) |
 | Emberglade | 415895 | [415895-emberglade.json](./415895-emberglade.json) |
 | Emberglass | 154983 | [154983-emberglass.json](./154983-emberglass.json) |
@@ -4271,7 +4264,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endgame: Survival | 213651 | [213651-endgame-survival.json](./213651-endgame-survival.json) |
 | Endheld | 425664 | [425664-endheld.json](./425664-endheld.json) |
 | Endhop | 383631 | [383631-endhop.json](./383631-endhop.json) |
-| Endica VII: The Dream King | 35924 | [35924-endica-vii-the-dream-king.json](./35924-endica-vii-the-dream-king.json) |
 | Ending | 63174 | [63174-ending.json](./63174-ending.json) |
 | Ending It Today | 355536 | [355536-ending-it-today.json](./355536-ending-it-today.json) |
 | Ending Name | 284788 | [284788-ending-name.json](./284788-ending-name.json) |
@@ -4817,7 +4809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enigma Squad: Animal Chaos | 298978 | [298978-enigma-squad-animal-chaos.json](./298978-enigma-squad-animal-chaos.json) |
 | Enigma: | 25686 | [25686-enigma.json](./25686-enigma.json) |
 | Enigma: A Codebreaking Game | 186587 | [186587-enigma-a-codebreaking-game.json](./186587-enigma-a-codebreaking-game.json) |
-| Enigma: An Illusion Named Family | 35612 | [35612-enigma-an-illusion-named-family.json](./35612-enigma-an-illusion-named-family.json) |
 | Enigma: Rising Tide | 24099 | [24099-enigma-rising-tide.json](./24099-enigma-rising-tide.json) |
 | Enigma: Tiny Spy | 237593 | [237593-enigma-tiny-spy.json](./237593-enigma-tiny-spy.json) |
 | Enigmarble | 269024 | [269024-enigmarble.json](./269024-enigmarble.json) |
