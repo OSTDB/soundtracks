@@ -2962,6 +2962,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatoful Boyfriend: Holiday Star | 14397 | [14397-hatoful-boyfriend-holiday-star.json](./14397-hatoful-boyfriend-holiday-star.json) |
 | Hatomo Battles the Yomi Demons | 281316 | [281316-hatomo-battles-the-yomi-demons.json](./281316-hatomo-battles-the-yomi-demons.json) |
 | Hatone | 260620 | [260620-hatone.json](./260620-hatone.json) |
+| Hatrallot | 432184 | [432184-hatrallot.json](./432184-hatrallot.json) |
 | Hatred | 7857 | [7857-hatred.json](./7857-hatred.json) |
 | Hatred and Blood | 371769 | [371769-hatred-and-blood.json](./371769-hatred-and-blood.json) |
 | Hatris | 265016 | [265016-hatris.json](./265016-hatris.json) |
@@ -8703,6 +8704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hide and Shriek | 25341 | [25341-hide-and-shriek.json](./25341-hide-and-shriek.json) |
 | Hide and Sink | 410928 | [410928-hide-and-sink.json](./410928-hide-and-sink.json) |
 | Hide for Cat: All for the Best | 269993 | [269993-hide-for-cat-all-for-the-best.json](./269993-hide-for-cat-all-for-the-best.json) |
+| Hide Game | 432194 | [432194-hide-game.json](./432194-hide-game.json) |
 | Hide In Dummy | 335233 | [335233-hide-in-dummy.json](./335233-hide-in-dummy.json) |
 | Hide N Seek : Mini Games | 104724 | [104724-hide-n-seek-mini-games.json](./104724-hide-n-seek-mini-games.json) |
 | Hide N Seek VR | 74938 | [74938-hide-n-seek-vr.json](./74938-hide-n-seek-vr.json) |
