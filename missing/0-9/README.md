@@ -2869,7 +2869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Next Puzzle | 357971 | [357971-3d-next-puzzle.json](./357971-3d-next-puzzle.json) |
 | 3D Ninja Fighter | 217715 | [217715-3d-ninja-fighter.json](./217715-3d-ninja-fighter.json) |
 | 3D OutRun | 84660 | [84660-3d-outrun.json](./84660-3d-outrun.json) |
-| 3D Paraglider | 35324 | [35324-3d-paraglider.json](./35324-3d-paraglider.json) |
 | 3D Pets Vol 1 | 310358 | [310358-3d-pets-vol-1.json](./310358-3d-pets-vol-1.json) |
 | 3D Pets: PC Pup | 310362 | [310362-3d-pets-pc-pup.json](./310362-3d-pets-pc-pup.json) |
 | 3D Pets: Splat! The Cat | 310361 | [310361-3d-pets-splat-the-cat.json](./310361-3d-pets-splat-the-cat.json) |
@@ -3895,7 +3894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8-Bit Adventures 1+2 Bundle | 237592 | [237592-8-bit-adventures-1-2-bundle.json](./237592-8-bit-adventures-1-2-bundle.json) |
 | 8-Bit Adventures 2 | 74653 | [74653-8-bit-adventures-2.json](./74653-8-bit-adventures-2.json) |
 | 8-Bit Adventures: The Forgotten Journey | 139719 | [139719-8-bit-adventures-the-forgotten-journey.json](./139719-8-bit-adventures-the-forgotten-journey.json) |
-| 8-Bit Adventures: The Forgotten Journey - Remastered Edition | 35235 | [35235-8-bit-adventures-the-forgotten-journey-remastered-edition.json](./35235-8-bit-adventures-the-forgotten-journey-remastered-edition.json) |
 | 8-Bit Arena VR | 30627 | [30627-8-bit-arena-vr.json](./30627-8-bit-arena-vr.json) |
 | 8-Bit Armies | 18907 | [18907-8-bit-armies.json](./18907-8-bit-armies.json) |
 | 8-Bit Armies: Arena | 27333 | [27333-8-bit-armies-arena.json](./27333-8-bit-armies-arena.json) |
