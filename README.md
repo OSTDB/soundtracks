@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 3,995" src="https://img.shields.io/badge/soundtracks-3%2C995-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,512" src="https://img.shields.io/badge/games-3%2C512-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 369,825" src="https://img.shields.io/badge/missing-369%2C825-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,659" src="https://img.shields.io/badge/missing-369%2C659-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/interstellar-rift"><img src="https://i.scdn.co/image/ab67616d0000b27357221935f5e3b52403552eed" width="120" height="120" alt="" /></a><br /><sub><b>Interstellar Rift</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/devouring-stars"><img src="https://i.scdn.co/image/ab67616d0000b2731c0d7a610a929ba52b40e5df" width="120" height="120" alt="" /></a><br /><sub><b>Devouring Stars</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/shipwreck"><img src="https://i.scdn.co/image/ab67616d0000b273b5aa4dbf062f5265e872d6bc" width="120" height="120" alt="" /></a><br /><sub><b>Shipwreck</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/shadows-of-war"><img src="https://i.scdn.co/image/ab67616d0000b27317b2db43ff07b977de7a176a" width="120" height="120" alt="" /></a><br /><sub><b>Shadows of War</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/critical-annihilation"><img src="https://i.scdn.co/image/ab67616d0000b273d140ab627035a413a237202c" width="120" height="120" alt="" /></a><br /><sub><b>Critical Annihilation</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/artizens"><img src="https://i.scdn.co/image/ab67616d0000b2732e31088be599dddcf02a06ec" width="120" height="120" alt="" /></a><br /><sub><b>Artizens</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/redux-dark-matters"><img src="https://i.scdn.co/image/ab67616d0000b2734a2e1fdfe862fee380b94419" width="120" height="120" alt="" /></a><br /><sub><b>Redux: Dark Matters</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/catmouth-island"><img src="https://i.scdn.co/image/ab67616d0000b273b9426b3b04471dd87630afbe" width="120" height="120" alt="" /></a><br /><sub><b>Catmouth Island</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/conclave"><img src="https://i.scdn.co/image/ab67616d0000b27354bb6d4de13872342b2b59ad" width="120" height="120" alt="" /></a><br /><sub><b>Conclave</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bacon-man-an-adventure"><img src="https://i.scdn.co/image/ab67616d0000b27321596432b5059dcde03f7d2a" width="120" height="120" alt="" /></a><br /><sub><b>Bacon Man: An Adventure</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/9th-dawn-ii"><img src="https://i.scdn.co/image/ab67616d0000b273ec58172dcf4cddd77473285f" width="120" height="120" alt="" /></a><br /><sub><b>9th Dawn II</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/silver-grapple"><img src="https://i.scdn.co/image/ab67616d0000b27324486af6fbac21bbb2e712f7" width="120" height="120" alt="" /></a><br /><sub><b>Silver Grapple</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-witches-tea-party"><img src="https://i.scdn.co/image/ab67616d0000b273cc9c6fe53104ac4e2828514d" width="120" height="120" alt="" /></a><br /><sub><b>The Witches' Tea Party</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fossil-hunters"><img src="https://i.scdn.co/image/ab67616d0000b273d291484adb1ce309d18678e9" width="120" height="120" alt="" /></a><br /><sub><b>Fossil Hunters</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rex-another-island"><img src="https://i.scdn.co/image/ab67616d0000b2738152477a7e3e75e1dd5fdd4c" width="120" height="120" alt="" /></a><br /><sub><b>Rex: Another Island</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/logos"><img src="https://i.scdn.co/image/ab67616d0000b2739188ae0d2348ff9150b1b238" width="120" height="120" alt="" /></a><br /><sub><b>Logos</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (369,825 games).
+More in **[missing/](missing/README.md)** (369,659 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 3,995 soundtracks &middot; last updated 2026-12-01T06:25:49.624Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 3,995 soundtracks &middot; last updated 2026-12-01T06:41:07.623Z</sub>
