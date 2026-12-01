@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T11:15:57.038Z",
-  "total_soundtracks": 4000,
+  "generated_at": "2026-12-01T11:25:55.790Z",
+  "total_soundtracks": 4001,
   "games": [
     {
       "igdb_id": 292844,
@@ -30502,6 +30502,20 @@
           "album_name": "Ori and the Will of the Wisps (Original Soundtrack Recording)",
           "spotify_url": "https://open.spotify.com/album/0BRICN5TGMT1WqFcZkYOaF",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 34971,
+      "game_name": "Orion Trail",
+      "game_url": "https://ostdb.net/games/orion-trail",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738d87701d9fe4d6624974b42e",
+      "albums": [
+        {
+          "album_name": "Orion Trail Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7M6bUCs0oGi44VxD6WqUN4",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
