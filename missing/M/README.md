@@ -1126,7 +1126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maggot Feast | 265886 | [265886-maggot-feast.json](./265886-maggot-feast.json) |
 | Maggot House: Song of the Hanging Mirror | 417222 | [417222-maggot-house-song-of-the-hanging-mirror.json](./417222-maggot-house-song-of-the-hanging-mirror.json) |
 | Maggotmania | 109041 | [109041-maggotmania.json](./109041-maggotmania.json) |
-| Magi | 35415 | [35415-magi.json](./35415-magi.json) |
 | Magi Death Fight: Mahou Gakuen | 58878 | [58878-magi-death-fight-mahou-gakuen.json](./58878-magi-death-fight-mahou-gakuen.json) |
 | Magi Nation | 49708 | [49708-magi-nation.json](./49708-magi-nation.json) |
 | Magi Nation: Keeper's Quest | 315445 | [315445-magi-nation-keepers-quest.json](./315445-magi-nation-keepers-quest.json) |
