@@ -472,7 +472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nangong Detective Agency | 360153 | [360153-nangong-detective-agency.json](./360153-nangong-detective-agency.json) |
 | Nani ni Mieru? Shindan | 267231 | [267231-nani-ni-mieru-shindan.json](./267231-nani-ni-mieru-shindan.json) |
 | Nanika Game Online | 342086 | [342086-nanika-game-online.json](./342086-nanika-game-online.json) |
-| Naninights | 34897 | [34897-naninights.json](./34897-naninights.json) |
 | Naniwa Wangan Battle | 143672 | [143672-naniwa-wangan-battle.json](./143672-naniwa-wangan-battle.json) |
 | Nankin | 95374 | [95374-nankin.json](./95374-nankin.json) |
 | Nankin no Adventure | 41401 | [41401-nankin-no-adventure.json](./41401-nankin-no-adventure.json) |
@@ -2157,6 +2156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Negima! Magister Negi Magi: Private Lesson - Dame Desu Toshokan | 49705 | [49705-negima-magister-negi-magi-private-lesson-dame-desu-toshokan.json](./49705-negima-magister-negi-magi-private-lesson-dame-desu-toshokan.json) |
 | Negima! Magister Negi Magi: Private Lesson 2 - Ojama Shimasu Parasite de Chu | 49704 | [49704-negima-magister-negi-magi-private-lesson-2-ojama-shimasu-parasite-de-chu.json](./49704-negima-magister-negi-magi-private-lesson-2-ojama-shimasu-parasite-de-chu.json) |
 | Negima!? Chou Mahora Taisen Chuu: Check-iin Zenin Shuugou! Yappari Onsen Kichaimashitaa | 276088 | [276088-negima-chou-mahora-taisen-chuu-check-iin-zenin-shuugou-yappari-onsen-kichaimashitaa.json](./276088-negima-chou-mahora-taisen-chuu-check-iin-zenin-shuugou-yappari-onsen-kichaimashitaa.json) |
+| Negima!? Magister Negi Magi: 3 Jikan-me - Koi to Mahou to Sekaiju Densetsu! | 431820 | [431820-negima-magister-negi-magi-3-jikan-me-koi-to-mahou-to-sekaiju-densetsu.json](./431820-negima-magister-negi-magi-3-jikan-me-koi-to-mahou-to-sekaiju-densetsu.json) |
 | Negima!? Magister Negi Magi: Chou Mahora Taisen Cut-iin, Keiyaku Shikkou Dechai-masuu | 79524 | [79524-negima-magister-negi-magi-chou-mahora-taisen-cut-iin-keiyaku-shikkou-dechai-masuu.json](./79524-negima-magister-negi-magi-chou-mahora-taisen-cut-iin-keiyaku-shikkou-dechai-masuu.json) |
 | Negima!? Magister Negi Magi: Dream Tactic Yumemiru Otome Princess | 276089 | [276089-negima-magister-negi-magi-dream-tactic-yumemiru-otome-princess.json](./276089-negima-magister-negi-magi-dream-tactic-yumemiru-otome-princess.json) |
 | Negima!? Magister Negi Magi: Neo-Pactio Fight!! | 72653 | [72653-negima-magister-negi-magi-neo-pactio-fight.json](./72653-negima-magister-negi-magi-neo-pactio-fight.json) |
@@ -2961,7 +2961,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon8 | 76855 | [76855-neon8.json](./76855-neon8.json) |
 | NeonArcade: Adventure Puzzle Muse | 111378 | [111378-neonarcade-adventure-puzzle-muse.json](./111378-neonarcade-adventure-puzzle-muse.json) |
 | NeonBall | 52345 | [52345-neonball.json](./52345-neonball.json) |
-| Neoncube | 34983 | [34983-neoncube.json](./34983-neoncube.json) |
 | NeonCyber.exe | 217426 | [217426-neoncyber-exe.json](./217426-neoncyber-exe.json) |
 | Neondrops | 166610 | [166610-neondrops.json](./166610-neondrops.json) |
 | Neoneon Tribe | 399299 | [399299-neoneon-tribe.json](./399299-neoneon-tribe.json) |
@@ -3059,7 +3058,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neptune | 18805 | [18805-neptune.json](./18805-neptune.json) |
 | Neptune | 313451 | [313451-neptune.json](./313451-neptune.json) |
 | Neptune | 363812 | [363812-neptune.json](./363812-neptune.json) |
-| Neptune Flux | 35020 | [35020-neptune-flux.json](./35020-neptune-flux.json) |
 | Neptune Have Mercy | 59758 | [59758-neptune-have-mercy.json](./59758-neptune-have-mercy.json) |
 | Neptune Island | 319796 | [319796-neptune-island.json](./319796-neptune-island.json) |
 | Neptune Spear | 371424 | [371424-neptune-spear.json](./371424-neptune-spear.json) |
@@ -3727,7 +3725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Joe & Mac: Caveman Ninja - T-Rex Edition | 219437 | [219437-new-joe-and-mac-caveman-ninja-t-rex-edition.json](./219437-new-joe-and-mac-caveman-ninja-t-rex-edition.json) |
 | New Journey to the West | 320543 | [320543-new-journey-to-the-west.json](./320543-new-journey-to-the-west.json) |
 | New Kids Nitro Racer | 334419 | [334419-new-kids-nitro-racer.json](./334419-new-kids-nitro-racer.json) |
-| New Kind of Adventure | 35089 | [35089-new-kind-of-adventure.json](./35089-new-kind-of-adventure.json) |
 | New King | 132395 | [132395-new-king.json](./132395-new-king.json) |
 | New Lands | 193241 | [193241-new-lands.json](./193241-new-lands.json) |
 | New Lands 1 | 252390 | [252390-new-lands-1.json](./252390-new-lands-1.json) |
