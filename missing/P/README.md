@@ -16354,7 +16354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pretty Girls Game Collection 4 | 342770 | [342770-pretty-girls-game-collection-4.json](./342770-pretty-girls-game-collection-4.json) |
 | Pretty Girls Klondike Solitaire | 150297 | [150297-pretty-girls-klondike-solitaire.json](./150297-pretty-girls-klondike-solitaire.json) |
 | Pretty Girls Klondike Solitaire Plus | 260351 | [260351-pretty-girls-klondike-solitaire-plus.json](./260351-pretty-girls-klondike-solitaire-plus.json) |
-| Pretty Girls Mahjong Solitaire | 34716 | [34716-pretty-girls-mahjong-solitaire.json](./34716-pretty-girls-mahjong-solitaire.json) |
 | Pretty Girls Mahjong Solitaire: Blue | 170376 | [170376-pretty-girls-mahjong-solitaire-blue.json](./170376-pretty-girls-mahjong-solitaire-blue.json) |
 | Pretty Girls Mahjong Solitaire: Green | 168067 | [168067-pretty-girls-mahjong-solitaire-green.json](./168067-pretty-girls-mahjong-solitaire-green.json) |
 | Pretty Girls Panic! | 30181 | [30181-pretty-girls-panic.json](./30181-pretty-girls-panic.json) |
@@ -18684,7 +18683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Tachyon | 297793 | [297793-project-tachyon.json](./297793-project-tachyon.json) |
 | Project Tal | 375111 | [375111-project-tal.json](./375111-project-tal.json) |
 | Project Tank | 84065 | [84065-project-tank.json](./84065-project-tank.json) |
-| Project Tarvotan | 34809 | [34809-project-tarvotan.json](./34809-project-tarvotan.json) |
 | Project Taurus | 37431 | [37431-project-taurus.json](./37431-project-taurus.json) |
 | Project TB | 275989 | [275989-project-tb.json](./275989-project-tb.json) |
 | Project Teddy | 251922 | [251922-project-teddy.json](./251922-project-teddy.json) |
@@ -19264,7 +19262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protorunner | 220662 | [220662-protorunner.json](./220662-protorunner.json) |
 | Protory Jigen | 326078 | [326078-protory-jigen.json](./326078-protory-jigen.json) |
 | Protos Magos | 235804 | [235804-protos-magos.json](./235804-protos-magos.json) |
-| Protoshift | 34555 | [34555-protoshift.json](./34555-protoshift.json) |
 | Protoshock | 258442 | [258442-protoshock.json](./258442-protoshock.json) |
 | ProtoStar | 420763 | [420763-protostar.json](./420763-protostar.json) |
 | Protostar Drift | 103679 | [103679-protostar-drift.json](./103679-protostar-drift.json) |
