@@ -10277,7 +10277,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ships That Fight Underground | 389379 | [389379-ships-that-fight-underground.json](./389379-ships-that-fight-underground.json) |
 | ShipSwing | 206185 | [206185-shipswing.json](./206185-shipswing.json) |
 | Shipwreck | 176573 | [176573-shipwreck.json](./176573-shipwreck.json) |
-| Shipwreck | 35936 | [35936-shipwreck.json](./35936-shipwreck.json) |
 | Shipwreck Escape | 152827 | [152827-shipwreck-escape.json](./152827-shipwreck-escape.json) |
 | Shipwrecked | 263713 | [263713-shipwrecked.json](./263713-shipwrecked.json) |
 | Shipwrecked | 265295 | [265295-shipwrecked.json](./265295-shipwrecked.json) |
