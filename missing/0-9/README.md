@@ -552,7 +552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 voor Taal | 268068 | [268068-10-voor-taal.json](./268068-10-voor-taal.json) |
 | 10 Ways From Sunday | 165500 | [165500-10-ways-from-sunday.json](./165500-10-ways-from-sunday.json) |
 | 10 x 10 | 83086 | [83086-10-x-10.json](./83086-10-x-10.json) |
-| 10 Years After | 36024 | [36024-10-years-after.json](./36024-10-years-after.json) |
 | 10 Years of Doom | 260499 | [260499-10-years-of-doom.json](./260499-10-years-of-doom.json) |
 | 10-103 | 176499 | [176499-10-103.json](./176499-10-103.json) |
 | 10-103: Null Kelvin | 176835 | [176835-10-103-null-kelvin.json](./176835-10-103-null-kelvin.json) |
@@ -2729,7 +2728,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Brick Breaker Revolution | 66431 | [66431-3d-brick-breaker-revolution.json](./66431-3d-brick-breaker-revolution.json) |
 | 3D Brick Breaker Revolution 2 | 66152 | [66152-3d-brick-breaker-revolution-2.json](./66152-3d-brick-breaker-revolution-2.json) |
 | 3D Brick Bustin Madness | 205832 | [205832-3d-brick-bustin-madness.json](./205832-3d-brick-bustin-madness.json) |
-| 3d Bridges | 35510 | [35510-3d-bridges.json](./35510-3d-bridges.json) |
 | 3D Bug Attack: Revenge of the Killer Centipedes! | 57824 | [57824-3d-bug-attack-revenge-of-the-killer-centipedes.json](./57824-3d-bug-attack-revenge-of-the-killer-centipedes.json) |
 | 3D Bumper Billiards | 424689 | [424689-3d-bumper-billiards.json](./424689-3d-bumper-billiards.json) |
 | 3D Caveman Rocks & 3D Brick Bustin Madness | 205834 | [205834-3d-caveman-rocks-and-3d-brick-bustin-madness.json](./205834-3d-caveman-rocks-and-3d-brick-bustin-madness.json) |
@@ -2777,7 +2775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Driving Game 4.0 | 411215 | [411215-3d-driving-game-4-0.json](./411215-3d-driving-game-4-0.json) |
 | 3D Driving School | 52544 | [52544-3d-driving-school.json](./52544-3d-driving-school.json) |
 | 3D Ecco the Dolphin | 84666 | [84666-3d-ecco-the-dolphin.json](./84666-3d-ecco-the-dolphin.json) |
-| 3d Engineers | 35889 | [35889-3d-engineers.json](./35889-3d-engineers.json) |
 | 3D Escape Game: Chinese Room | 199913 | [199913-3d-escape-game-chinese-room.json](./199913-3d-escape-game-chinese-room.json) |
 | 3D Escape Room: Cursed Legacy | 390381 | [390381-3d-escape-room-cursed-legacy.json](./390381-3d-escape-room-cursed-legacy.json) |
 | 3D Escape Room: Detective Story | 333064 | [333064-3d-escape-room-detective-story.json](./333064-3d-escape-room-detective-story.json) |
@@ -4190,7 +4187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 99 Spirits: Special Edition | 52348 | [52348-99-spirits-special-edition.json](./52348-99-spirits-special-edition.json) |
 | 99 Spirits: Weeping Demon's Bell | 11439 | [11439-99-spirits-weeping-demons-bell.json](./11439-99-spirits-weeping-demons-bell.json) |
 | 99 Waves | 283870 | [283870-99-waves.json](./283870-99-waves.json) |
-| 99 Waves to Die | 35492 | [35492-99-waves-to-die.json](./35492-99-waves-to-die.json) |
 | 99 Ways to Die | 313838 | [313838-99-ways-to-die.json](./313838-99-ways-to-die.json) |
 | 99.99% 3D: Fill the Ball | 232146 | [232146-99-99-3d-fill-the-ball.json](./232146-99-99-3d-fill-the-ball.json) |
 | 99% | 359669 | [359669-99.json](./359669-99.json) |
