@@ -417,7 +417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth No More | 11579 | [11579-earth-no-more.json](./11579-earth-no-more.json) |
 | Earth of Oryn | 217206 | [217206-earth-of-oryn.json](./217206-earth-of-oryn.json) |
 | Earth on Stream | 403773 | [403773-earth-on-stream.json](./403773-earth-on-stream.json) |
-| Earth Overclocked | 34828 | [34828-earth-overclocked.json](./34828-earth-overclocked.json) |
 | Earth Rising | 235694 | [235694-earth-rising.json](./235694-earth-rising.json) |
 | Earth Romancer | 54980 | [54980-earth-romancer.json](./54980-earth-romancer.json) |
 | Earth Saver | 342381 | [342381-earth-saver.json](./342381-earth-saver.json) |
@@ -5302,7 +5301,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epic Prose: Special Edition | 52020 | [52020-epic-prose-special-edition.json](./52020-epic-prose-special-edition.json) |
 | Epic PVP Castles | 74616 | [74616-epic-pvp-castles.json](./74616-epic-pvp-castles.json) |
 | Epic Quest | 302552 | [302552-epic-quest.json](./302552-epic-quest.json) |
-| Epic Quest of the 4 Crystals | 34695 | [34695-epic-quest-of-the-4-crystals.json](./34695-epic-quest-of-the-4-crystals.json) |
 | Epic Race: The Stadium | 231751 | [231751-epic-race-the-stadium.json](./231751-epic-race-the-stadium.json) |
 | Epic Racers | 198460 | [198460-epic-racers.json](./198460-epic-racers.json) |
 | Epic Racers | 233642 | [233642-epic-racers.json](./233642-epic-racers.json) |
@@ -8489,7 +8487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evolution | 150743 | [150743-evolution.json](./150743-evolution.json) |
 | Evolution | 178006 | [178006-evolution.json](./178006-evolution.json) |
 | Evolution | 23915 | [23915-evolution.json](./23915-evolution.json) |
-| Evolution | 34674 | [34674-evolution.json](./34674-evolution.json) |
 | Evolution | 370144 | [370144-evolution.json](./370144-evolution.json) |
 | Evolution - Multiplayer FPS | 100071 | [100071-evolution-multiplayer-fps.json](./100071-evolution-multiplayer-fps.json) |
 | Evolution & Climate Bundle | 238043 | [238043-evolution-and-climate-bundle.json](./238043-evolution-and-climate-bundle.json) |
