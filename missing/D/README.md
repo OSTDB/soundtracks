@@ -9608,7 +9608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoured by Darkness | 216015 | [216015-devoured-by-darkness.json](./216015-devoured-by-darkness.json) |
 | Devoured Time | 35583 | [35583-devoured-time.json](./35583-devoured-time.json) |
 | Devouring City | 422996 | [422996-devouring-city.json](./422996-devouring-city.json) |
-| Devouring Stars | 35663 | [35663-devouring-stars.json](./35663-devouring-stars.json) |
 | Devout | 429831 | [429831-devout.json](./429831-devout.json) |
 | Devtheism | 134512 | [134512-devtheism.json](./134512-devtheism.json) |
 | DevTycoon | 329780 | [329780-devtycoon.json](./329780-devtycoon.json) |
@@ -12538,6 +12537,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dispatch | 181267 | [181267-dispatch.json](./181267-dispatch.json) |
 | Dispatch | 339997 | [339997-dispatch.json](./339997-dispatch.json) |
 | Dispatch Madness | 289262 | [289262-dispatch-madness.json](./289262-dispatch-madness.json) |
+| Dispatch Simulator | 431120 | [431120-dispatch-simulator.json](./431120-dispatch-simulator.json) |
 | Dispatch: Episode 1 - Pivot | 376768 | [376768-dispatch-episode-1-pivot.json](./376768-dispatch-episode-1-pivot.json) |
 | Dispatch: Episode 2 - Onboard | 376771 | [376771-dispatch-episode-2-onboard.json](./376771-dispatch-episode-2-onboard.json) |
 | Dispatch: Episode 4 - Restructure | 376960 | [376960-dispatch-episode-4-restructure.json](./376960-dispatch-episode-4-restructure.json) |
