@@ -5348,6 +5348,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knights & Nonsense | 431476 | [431476-knights-and-nonsense.json](./431476-knights-and-nonsense.json) |
 | Knights & Outlaws | 120917 | [120917-knights-and-outlaws.json](./120917-knights-and-outlaws.json) |
 | Knights & Slimes | 115649 | [115649-knights-and-slimes.json](./115649-knights-and-slimes.json) |
+| Knights & Squires | 432205 | [432205-knights-and-squires.json](./432205-knights-and-squires.json) |
 | Knights and Castles | 182732 | [182732-knights-and-castles.json](./182732-knights-and-castles.json) |
 | Knights and Craftsmen | 223689 | [223689-knights-and-craftsmen.json](./223689-knights-and-craftsmen.json) |
 | Knights and Dungeons | 160055 | [160055-knights-and-dungeons.json](./160055-knights-and-dungeons.json) |
