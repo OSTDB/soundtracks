@@ -13810,7 +13810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mimic | 359605 | [359605-mimic.json](./359605-mimic.json) |
 | Mimic | 80902 | [80902-mimic.json](./80902-mimic.json) |
 | Mimic Alert | 319475 | [319475-mimic-alert.json](./319475-mimic-alert.json) |
-| Mimic Arena | 33785 | [33785-mimic-arena.json](./33785-mimic-arena.json) |
 | Mimic Busters | 418674 | [418674-mimic-busters.json](./418674-mimic-busters.json) |
 | Mimic Dungeon | 273707 | [273707-mimic-dungeon.json](./273707-mimic-dungeon.json) |
 | Mimic Hunger | 427566 | [427566-mimic-hunger.json](./427566-mimic-hunger.json) |
