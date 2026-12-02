@@ -10504,7 +10504,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Among the Dead | 81923 | [81923-among-the-dead.json](./81923-among-the-dead.json) |
 | Among The Dead | 303157 | [303157-among-the-dead.json](./303157-among-the-dead.json) |
 | Among the Dead Ones | 174671 | [174671-among-the-dead-ones.json](./174671-among-the-dead-ones.json) |
-| Among the Heavens | 34313 | [34313-among-the-heavens.json](./34313-among-the-heavens.json) |
 | Among the Innocent: A Stricken Tale | 30439 | [30439-among-the-innocent-a-stricken-tale.json](./30439-among-the-innocent-a-stricken-tale.json) |
 | Among the Leaves | 381901 | [381901-among-the-leaves.json](./381901-among-the-leaves.json) |
 | Among The Light | 385148 | [385148-among-the-light.json](./385148-among-the-light.json) |
@@ -13480,7 +13479,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aotearoa | 60137 | [60137-aotearoa.json](./60137-aotearoa.json) |
 | Aotenjo: Infinite Hands | 309815 | [309815-aotenjo-infinite-hands.json](./309815-aotenjo-infinite-hands.json) |
 | Aotu World | 241502 | [241502-aotu-world.json](./241502-aotu-world.json) |
-| Aozora Meikyuu | 33908 | [33908-aozora-meikyuu.json](./33908-aozora-meikyuu.json) |
 | Aozora Stripe | 77722 | [77722-aozora-stripe.json](./77722-aozora-stripe.json) |
 | Aozora Under Girls: Karsome Irony | 119755 | [119755-aozora-under-girls-karsome-irony.json](./119755-aozora-under-girls-karsome-irony.json) |
 | Aozora Under Girls! | 54933 | [54933-aozora-under-girls.json](./54933-aozora-under-girls.json) |
@@ -13744,7 +13742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apocalypse Factory | 237192 | [237192-apocalypse-factory.json](./237192-apocalypse-factory.json) |
 | Apocalypse Gardening | 60210 | [60210-apocalypse-gardening.json](./60210-apocalypse-gardening.json) |
 | Apocalypse Heroes | 174920 | [174920-apocalypse-heroes.json](./174920-apocalypse-heroes.json) |
-| Apocalypse Hotel: The Post-Apocalyptic Hotel Simulator! | 34217 | [34217-apocalypse-hotel-the-post-apocalyptic-hotel-simulator.json](./34217-apocalypse-hotel-the-post-apocalyptic-hotel-simulator.json) |
 | Apocalypse Hotel: The Post-Apocalyptic Hotel Simulator! - Museum of Horror! | 171089 | [171089-apocalypse-hotel-the-post-apocalyptic-hotel-simulator-museum-of-horror.json](./171089-apocalypse-hotel-the-post-apocalyptic-hotel-simulator-museum-of-horror.json) |
 | Apocalypse Hotel: The Post-Apocalyptic Hotel Simulator! - The Thin Blue Line! | 171088 | [171088-apocalypse-hotel-the-post-apocalyptic-hotel-simulator-the-thin-blue-line.json](./171088-apocalypse-hotel-the-post-apocalyptic-hotel-simulator-the-thin-blue-line.json) |
 | Apocalypse Hunters | 104991 | [104991-apocalypse-hunters.json](./104991-apocalypse-hunters.json) |
@@ -16739,7 +16736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Army Defense 3 | 83279 | [83279-army-defense-3.json](./83279-army-defense-3.json) |
 | Army Driver | 204087 | [204087-army-driver.json](./204087-army-driver.json) |
 | Army Factory | 425843 | [425843-army-factory.json](./425843-army-factory.json) |
-| Army Gals | 34023 | [34023-army-gals.json](./34023-army-gals.json) |
 | Army Gals: The Poker Game | 171582 | [171582-army-gals-the-poker-game.json](./171582-army-gals-the-poker-game.json) |
 | Army General | 28257 | [28257-army-general.json](./28257-army-general.json) |
 | Army Guns Collector | 90759 | [90759-army-guns-collector.json](./90759-army-guns-collector.json) |
@@ -18612,7 +18608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asterook | 129654 | [129654-asterook.json](./129654-asterook.json) |
 | Asteros | 304681 | [304681-asteros.json](./304681-asteros.json) |
 | Asterrunner | 149721 | [149721-asterrunner.json](./149721-asterrunner.json) |
-| Astervoid 2000 | 33948 | [33948-astervoid-2000.json](./33948-astervoid-2000.json) |
 | Asterz | 343141 | [343141-asterz.json](./343141-asterz.json) |
 | Asthenia | 381637 | [381637-asthenia.json](./381637-asthenia.json) |
 | Asther | 419527 | [419527-asther.json](./419527-asther.json) |
@@ -18744,7 +18739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Guard | 218640 | [218640-astral-guard.json](./218640-astral-guard.json) |
 | Astral Guardian | 243600 | [243600-astral-guardian.json](./243600-astral-guardian.json) |
 | Astral Guardians | 303188 | [303188-astral-guardians.json](./303188-astral-guardians.json) |
-| Astral Gun | 34103 | [34103-astral-gun.json](./34103-astral-gun.json) |
 | Astral Gunners | 105582 | [105582-astral-gunners.json](./105582-astral-gunners.json) |
 | Astral Heroes | 32858 | [32858-astral-heroes.json](./32858-astral-heroes.json) |
 | Astral Horizon | 258158 | [258158-astral-horizon.json](./258158-astral-horizon.json) |
@@ -19704,7 +19698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlantic Edge | 107935 | [107935-atlantic-edge.json](./107935-atlantic-edge.json) |
 | Atlantic Journey: The Lost Brother | 175797 | [175797-atlantic-journey-the-lost-brother.json](./175797-atlantic-journey-the-lost-brother.json) |
 | Atlantic Quest | 85504 | [85504-atlantic-quest.json](./85504-atlantic-quest.json) |
-| Atlantic Quest 2: New Adventure | 34158 | [34158-atlantic-quest-2-new-adventure.json](./34158-atlantic-quest-2-new-adventure.json) |
 | Atlantic Quest Solitaire | 35023 | [35023-atlantic-quest-solitaire.json](./35023-atlantic-quest-solitaire.json) |
 | Atlantic Rim | 180827 | [180827-atlantic-rim.json](./180827-atlantic-rim.json) |
 | Atlantica Europe | 148255 | [148255-atlantica-europe.json](./148255-atlantica-europe.json) |
@@ -20643,7 +20636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Automata 10 Pack Volume 2 | 258188 | [258188-automata-10-pack-volume-2.json](./258188-automata-10-pack-volume-2.json) |
 | Automata Break | 139455 | [139455-automata-break.json](./139455-automata-break.json) |
 | Automata Ecosystem: Cellular Automata Simulation | 202527 | [202527-automata-ecosystem-cellular-automata-simulation.json](./202527-automata-ecosystem-cellular-automata-simulation.json) |
-| Automata Empire | 33947 | [33947-automata-empire.json](./33947-automata-empire.json) |
 | Automata Streetcar | 303903 | [303903-automata-streetcar.json](./303903-automata-streetcar.json) |
 | Automate Death | 429360 | [429360-automate-death.json](./429360-automate-death.json) |
 | Automate Defend Repeat | 258069 | [258069-automate-defend-repeat.json](./258069-automate-defend-repeat.json) |
@@ -20887,7 +20879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Avarice | 383169 | [383169-avarice.json](./383169-avarice.json) |
 | Avaricity: New Shadows | 303059 | [303059-avaricity-new-shadows.json](./303059-avaricity-new-shadows.json) |
 | Avaris | 377821 | [377821-avaris.json](./377821-avaris.json) |
-| Avaris 2 | 33986 | [33986-avaris-2.json](./33986-avaris-2.json) |
 | Avaris 2 | 377822 | [377822-avaris-2.json](./377822-avaris-2.json) |
 | Avaris3 | 271104 | [271104-avaris3.json](./271104-avaris3.json) |
 | Avaritia | 232635 | [232635-avaritia.json](./232635-avaritia.json) |
