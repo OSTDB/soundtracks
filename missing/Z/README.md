@@ -75,7 +75,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z: Escape - Aftermath | 171322 | [171322-z-escape-aftermath.json](./171322-z-escape-aftermath.json) |
 | Z: Steel Soldiers | 3276 | [3276-z-steel-soldiers.json](./3276-z-steel-soldiers.json) |
 | Z: The End | 36400 | [36400-z-the-end.json](./36400-z-the-end.json) |
-| Z. Year One | 33836 | [33836-z-year-one.json](./33836-z-year-one.json) |
 | Z.A.P. | 300135 | [300135-z-a-p.json](./300135-z-a-p.json) |
 | Z.A.R. | 35721 | [35721-z-a-r.json](./35721-z-a-r.json) |
 | Z.A.T.O.: I Love the World and Everything In It | 376847 | [376847-z-a-t-o-i-love-the-world-and-everything-in-it.json](./376847-z-a-t-o-i-love-the-world-and-everything-in-it.json) |
@@ -418,7 +417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zarya and the Cursed Skull | 29229 | [29229-zarya-and-the-cursed-skull.json](./29229-zarya-and-the-cursed-skull.json) |
 | Zarya-1: Mystery on the Moon | 38792 | [38792-zarya-1-mystery-on-the-moon.json](./38792-zarya-1-mystery-on-the-moon.json) |
 | Zarzon | 39346 | [39346-zarzon.json](./39346-zarzon.json) |
-| Zasa: An AI Story | 33399 | [33399-zasa-an-ai-story.json](./33399-zasa-an-ai-story.json) |
 | Zashiki-mawashi | 356812 | [356812-zashiki-mawashi.json](./356812-zashiki-mawashi.json) |
 | Zatch Bell! Electric Arena | 65146 | [65146-zatch-bell-electric-arena.json](./65146-zatch-bell-electric-arena.json) |
 | Zatch Bell! Mamodo Battles | 4584 | [4584-zatch-bell-mamodo-battles.json](./4584-zatch-bell-mamodo-battles.json) |
@@ -1478,7 +1476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zipper | 151981 | [151981-zipper.json](./151981-zipper.json) |
 | Zipper | 282186 | [282186-zipper.json](./282186-zipper.json) |
 | Zipper Amusement Ride | 104668 | [104668-zipper-amusement-ride.json](./104668-zipper-amusement-ride.json) |
-| Zipple World | 33755 | [33755-zipple-world.json](./33755-zipple-world.json) |
 | Zipple World 2: The Sweet Chaos | 33052 | [33052-zipple-world-2-the-sweet-chaos.json](./33052-zipple-world-2-the-sweet-chaos.json) |
 | Zippy Detective: Cats Hidden | 244528 | [244528-zippy-detective-cats-hidden.json](./244528-zippy-detective-cats-hidden.json) |
 | Zippy Froger | 246376 | [246376-zippy-froger.json](./246376-zippy-froger.json) |
@@ -2094,7 +2091,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Panic in Zombieland Plus | 120219 | [120219-zombie-panic-in-zombieland-plus.json](./120219-zombie-panic-in-zombieland-plus.json) |
 | Zombie Panic! | 67706 | [67706-zombie-panic.json](./67706-zombie-panic.json) |
 | Zombie Panic! Source | 29119 | [29119-zombie-panic-source.json](./29119-zombie-panic-source.json) |
-| Zombie Parking | 33324 | [33324-zombie-parking.json](./33324-zombie-parking.json) |
 | Zombie Parkour Apocalypse | 296276 | [296276-zombie-parkour-apocalypse.json](./296276-zombie-parkour-apocalypse.json) |
 | Zombie Parkour Runner | 363938 | [363938-zombie-parkour-runner.json](./363938-zombie-parkour-runner.json) |
 | Zombie Parkour Runner Plus | 364047 | [364047-zombie-parkour-runner-plus.json](./364047-zombie-parkour-runner-plus.json) |
