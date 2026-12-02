@@ -2701,6 +2701,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Boost | 117682 | [117682-neon-boost.json](./117682-neon-boost.json) |
 | Neon Breaker | 208531 | [208531-neon-breaker.json](./208531-neon-breaker.json) |
 | Neon Breaker: Endless Arcade | 424615 | [424615-neon-breaker-endless-arcade.json](./424615-neon-breaker-endless-arcade.json) |
+| Neon Brick Breaker | 432297 | [432297-neon-brick-breaker.json](./432297-neon-brick-breaker.json) |
 | Neon Bricks | 189786 | [189786-neon-bricks.json](./189786-neon-bricks.json) |
 | Neon Brood | 99599 | [99599-neon-brood.json](./99599-neon-brood.json) |
 | Neon Cat Tickler | 116792 | [116792-neon-cat-tickler.json](./116792-neon-cat-tickler.json) |
@@ -5303,6 +5304,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Puppeteer | 138563 | [138563-nightmare-puppeteer.json](./138563-nightmare-puppeteer.json) |
 | Nightmare Pursuit | 313915 | [313915-nightmare-pursuit.json](./313915-nightmare-pursuit.json) |
 | Nightmare Puzzles: The Unknown | 351553 | [351553-nightmare-puzzles-the-unknown.json](./351553-nightmare-puzzles-the-unknown.json) |
+| Nightmare Raid: Blood Card Storm | 432337 | [432337-nightmare-raid-blood-card-storm.json](./432337-nightmare-raid-blood-card-storm.json) |
 | Nightmare Rally | 36540 | [36540-nightmare-rally.json](./36540-nightmare-rally.json) |
 | Nightmare Reaper | 117281 | [117281-nightmare-reaper.json](./117281-nightmare-reaper.json) |
 | Nightmare Reaper: Multiplayer Update | 369777 | [369777-nightmare-reaper-multiplayer-update.json](./369777-nightmare-reaper-multiplayer-update.json) |
