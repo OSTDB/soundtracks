@@ -1148,7 +1148,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palimpsest: Where Magic Remembers | 428202 | [428202-palimpsest-where-magic-remembers.json](./428202-palimpsest-where-magic-remembers.json) |
 | Palindrome Syndrome: Escape Room | 139604 | [139604-palindrome-syndrome-escape-room.json](./139604-palindrome-syndrome-escape-room.json) |
 | Palingenesis | 329082 | [329082-palingenesis.json](./329082-palingenesis.json) |
-| Palinurus | 33121 | [33121-palinurus.json](./33121-palinurus.json) |
 | Palisade | 135455 | [135455-palisade.json](./135455-palisade.json) |
 | Palisade | 429734 | [429734-palisade.json](./429734-palisade.json) |
 | Palisade Guardian | 387946 | [387946-palisade-guardian.json](./387946-palisade-guardian.json) |
@@ -5543,7 +5542,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perspectrip | 75206 | [75206-perspectrip.json](./75206-perspectrip.json) |
 | Perspectrum | 106613 | [106613-perspectrum.json](./106613-perspectrum.json) |
 | Persuasion RPG | 409223 | [409223-persuasion-rpg.json](./409223-persuasion-rpg.json) |
-| Pertinence | 33181 | [33181-pertinence.json](./33181-pertinence.json) |
 | Perudo | 124556 | [124556-perudo.json](./124556-perudo.json) |
 | Perv Simulator VR | 174421 | [174421-perv-simulator-vr.json](./174421-perv-simulator-vr.json) |
 | Perv Sluts Next Door: That Girls' Kinks You Haven't Yet Seen | 82606 | [82606-perv-sluts-next-door-that-girls-kinks-you-havent-yet-seen.json](./82606-perv-sluts-next-door-that-girls-kinks-you-havent-yet-seen.json) |
@@ -5736,6 +5734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peter Frankl: Puzzle no Tou | 254499 | [254499-peter-frankl-puzzle-no-tou.json](./254499-peter-frankl-puzzle-no-tou.json) |
 | Peter Gabriel: Eve | 73631 | [73631-peter-gabriel-eve.json](./73631-peter-gabriel-eve.json) |
 | Peter Griffin Bike | 343930 | [343930-peter-griffin-bike.json](./343930-peter-griffin-bike.json) |
+| Peter Griffin: Toilet Scrubbing Simulator | 411124 | [411124-peter-griffin-toilet-scrubbing-simulator.json](./411124-peter-griffin-toilet-scrubbing-simulator.json) |
 | Peter Jackson's King Kong: The Official Game of the Movie | 248541 | [248541-peter-jacksons-king-kong-the-official-game-of-the-movie.json](./248541-peter-jacksons-king-kong-the-official-game-of-the-movie.json) |
 | Peter Jackson's King Kong: The Official Game of the Movie | 248542 | [248542-peter-jacksons-king-kong-the-official-game-of-the-movie.json](./248542-peter-jacksons-king-kong-the-official-game-of-the-movie.json) |
 | Peter Jackson's King Kong: The Official Game of the Movie | 248543 | [248543-peter-jacksons-king-kong-the-official-game-of-the-movie.json](./248543-peter-jacksons-king-kong-the-official-game-of-the-movie.json) |
@@ -7772,6 +7771,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pilot Sports | 105426 | [105426-pilot-sports.json](./105426-pilot-sports.json) |
 | Pilot Unknown | 116284 | [116284-pilot-unknown.json](./116284-pilot-unknown.json) |
 | Pilot Winds | 246599 | [246599-pilot-winds.json](./246599-pilot-winds.json) |
+| Pilot's Doll Closet | 428924 | [428924-pilots-doll-closet.json](./428924-pilots-doll-closet.json) |
 | Pilot's Misadventures | 161376 | [161376-pilots-misadventures.json](./161376-pilots-misadventures.json) |
 | Pilots of Darsalon | 133452 | [133452-pilots-of-darsalon.json](./133452-pilots-of-darsalon.json) |
 | Pilotwings | 9619 | [9619-pilotwings.json](./9619-pilotwings.json) |
@@ -9530,7 +9530,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Puzzles Fantasy Jigsaws | 389396 | [389396-pixel-puzzles-fantasy-jigsaws.json](./389396-pixel-puzzles-fantasy-jigsaws.json) |
 | Pixel Puzzles Illustrations & Anime: Jigsaw Pack - Variety Pack XS | 263868 | [263868-pixel-puzzles-illustrations-and-anime-jigsaw-pack-variety-pack-xs.json](./263868-pixel-puzzles-illustrations-and-anime-jigsaw-pack-variety-pack-xs.json) |
 | Pixel Puzzles Japan Jigsaws | 389414 | [389414-pixel-puzzles-japan-jigsaws.json](./389414-pixel-puzzles-japan-jigsaws.json) |
-| Pixel Puzzles Junior | 33190 | [33190-pixel-puzzles-junior.json](./33190-pixel-puzzles-junior.json) |
 | Pixel Puzzles Mosaics | 28746 | [28746-pixel-puzzles-mosaics.json](./28746-pixel-puzzles-mosaics.json) |
 | Pixel Puzzles The Musical | 303656 | [303656-pixel-puzzles-the-musical.json](./303656-pixel-puzzles-the-musical.json) |
 | Pixel Puzzles The Musical: Chaosbay - Jigsaw Pack | 303653 | [303653-pixel-puzzles-the-musical-chaosbay-jigsaw-pack.json](./303653-pixel-puzzles-the-musical-chaosbay-jigsaw-pack.json) |
@@ -11326,7 +11325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Playfield.Earth | 75988 | [75988-playfield-earth.json](./75988-playfield-earth.json) |
 | Playfield.Earth / Urban Management | 75989 | [75989-playfield-earth-urban-management.json](./75989-playfield-earth-urban-management.json) |
 | PlayForm: Human Dynamics | 202436 | [202436-playform-human-dynamics.json](./202436-playform-human-dynamics.json) |
-| PlayFortress | 33102 | [33102-playfortress.json](./33102-playfortress.json) |
 | Playful Math | 104439 | [104439-playful-math.json](./104439-playful-math.json) |
 | Playground | 186175 | [186175-playground.json](./186175-playground.json) |
 | Playground AR: Physics Sandbox | 89172 | [89172-playground-ar-physics-sandbox.json](./89172-playground-ar-physics-sandbox.json) |
@@ -12989,6 +12987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Lazarus | 337439 | [337439-pokemon-lazarus.json](./337439-pokemon-lazarus.json) |
 | Pokémon Lazy Green | 343374 | [343374-pokemon-lazy-green.json](./343374-pokemon-lazy-green.json) |
 | Pokémon Leaf Green Randomizer | 329886 | [329886-pokemon-leaf-green-randomizer.json](./329886-pokemon-leaf-green-randomizer.json) |
+| Pokémon LeafGreen Regrown | 425503 | [425503-pokemon-leafgreen-regrown.json](./425503-pokemon-leafgreen-regrown.json) |
 | Pokémon League of Legends | 229045 | [229045-pokemon-league-of-legends.json](./229045-pokemon-league-of-legends.json) |
 | Pokémon Legends: Arceus | 144054 | [144054-pokemon-legends-arceus.json](./144054-pokemon-legends-arceus.json) |
 | Pokémon Legends: Arceus - Daybreak | 221843 | [221843-pokemon-legends-arceus-daybreak.json](./221843-pokemon-legends-arceus-daybreak.json) |
@@ -13000,6 +12999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Liquid Crystal | 129822 | [129822-pokemon-liquid-crystal.json](./129822-pokemon-liquid-crystal.json) |
 | Pokémon Little Cup Red | 264094 | [264094-pokemon-little-cup-red.json](./264094-pokemon-little-cup-red.json) |
 | Pokémon Lost Silver | 320167 | [320167-pokemon-lost-silver.json](./320167-pokemon-lost-silver.json) |
+| Pokémon Lost Silver | 427650 | [427650-pokemon-lost-silver.json](./427650-pokemon-lost-silver.json) |
 | Pokémon Lost World: Echoes of Eternity | 360181 | [360181-pokemon-lost-world-echoes-of-eternity.json](./360181-pokemon-lost-world-echoes-of-eternity.json) |
 | Pokémon LuigiGreen | 372605 | [372605-pokemon-luigigreen.json](./372605-pokemon-luigigreen.json) |
 | Pokémon Luminescent Platinum | 199621 | [199621-pokemon-luminescent-platinum.json](./199621-pokemon-luminescent-platinum.json) |
@@ -15251,6 +15251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Postfrost | 247751 | [247751-postfrost.json](./247751-postfrost.json) |
 | Posthaste | 264569 | [264569-posthaste.json](./264569-posthaste.json) |
 | Posthaste Emporium | 250874 | [250874-posthaste-emporium.json](./250874-posthaste-emporium.json) |
+| Posthistorica | 431327 | [431327-posthistorica.json](./431327-posthistorica.json) |
 | Posthuman: Guardians vs Psion | 398559 | [398559-posthuman-guardians-vs-psion.json](./398559-posthuman-guardians-vs-psion.json) |
 | Posthuman: Sanctuary | 105270 | [105270-posthuman-sanctuary.json](./105270-posthuman-sanctuary.json) |
 | Posthumors | 405229 | [405229-posthumors.json](./405229-posthumors.json) |
@@ -18576,7 +18577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Rose | 296613 | [296613-project-rose.json](./296613-project-rose.json) |
 | Project Rot | 361926 | [361926-project-rot.json](./361926-project-rot.json) |
 | Project Roy | 404601 | [404601-project-roy.json](./404601-project-roy.json) |
-| Project RPG | 33192 | [33192-project-rpg.json](./33192-project-rpg.json) |
 | Project Runner | 190316 | [190316-project-runner.json](./190316-project-runner.json) |
 | Project Runway | 25171 | [25171-project-runway.json](./25171-project-runway.json) |
 | Project RyMe | 271936 | [271936-project-ryme.json](./271936-project-ryme.json) |
@@ -21100,7 +21100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Fuzz: Idle Stories | 102009 | [102009-puzzle-fuzz-idle-stories.json](./102009-puzzle-fuzz-idle-stories.json) |
 | Puzzle Fuzzle | 312651 | [312651-puzzle-fuzzle.json](./312651-puzzle-fuzzle.json) |
 | Puzzle Fuzzy | 429511 | [429511-puzzle-fuzzy.json](./429511-puzzle-fuzzy.json) |
-| Puzzle Galaxies | 32936 | [32936-puzzle-galaxies.json](./32936-puzzle-galaxies.json) |
 | Puzzle Galaxy | 211315 | [211315-puzzle-galaxy.json](./211315-puzzle-galaxy.json) |
 | Puzzle Galaxy: Animal Album | 212363 | [212363-puzzle-galaxy-animal-album.json](./212363-puzzle-galaxy-animal-album.json) |
 | Puzzle Galaxy: Beautiful Paintings - 47 new puzzles | 378863 | [378863-puzzle-galaxy-beautiful-paintings-47-new-puzzles.json](./378863-puzzle-galaxy-beautiful-paintings-47-new-puzzles.json) |
