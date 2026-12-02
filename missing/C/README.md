@@ -9591,6 +9591,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christminster | 60021 | [60021-christminster.json](./60021-christminster.json) |
 | Christopher Columbus | 221865 | [221865-christopher-columbus.json](./221865-christopher-columbus.json) |
 | Christopher Columbus is an Idiot | 57436 | [57436-christopher-columbus-is-an-idiot.json](./57436-christopher-columbus-is-an-idiot.json) |
+| Christopher Ledger: Corporate Auditor | 432228 | [432228-christopher-ledger-corporate-auditor.json](./432228-christopher-ledger-corporate-auditor.json) |
 | Chrith: Ai no Tabidachi | 137980 | [137980-chrith-ai-no-tabidachi.json](./137980-chrith-ai-no-tabidachi.json) |
 | Chroam | 349858 | [349858-chroam.json](./349858-chroam.json) |
 | Chroisen 2 | 188388 | [188388-chroisen-2.json](./188388-chroisen-2.json) |
@@ -18367,6 +18368,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cowhop | 239631 | [239631-cowhop.json](./239631-cowhop.json) |
 | CowHunter | 73146 | [73146-cowhunter.json](./73146-cowhunter.json) |
 | Cowlifters: Clash for Cows | 174714 | [174714-cowlifters-clash-for-cows.json](./174714-cowlifters-clash-for-cows.json) |
+| Cowmouflage | 432191 | [432191-cowmouflage.json](./432191-cowmouflage.json) |
 | CoWorker | 192766 | [192766-coworker.json](./192766-coworker.json) |
 | Cowpocalypse | 118382 | [118382-cowpocalypse.json](./118382-cowpocalypse.json) |
 | Cowpocalypse | 274776 | [274776-cowpocalypse.json](./274776-cowpocalypse.json) |
