@@ -5282,10 +5282,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catherine Ragnor and the Legend of the Flying Dutchman | 189113 | [189113-catherine-ragnor-and-the-legend-of-the-flying-dutchman.json](./189113-catherine-ragnor-and-the-legend-of-the-flying-dutchman.json) |
 | Catherine Ragnor: Blackbeards Fury | 215503 | [215503-catherine-ragnor-blackbeards-fury.json](./215503-catherine-ragnor-blackbeards-fury.json) |
 | Catherine: Full Body | 78497 | [78497-catherine-full-body.json](./78497-catherine-full-body.json) |
+| Catherine: Full Body - Bonus Content Bundle | 432534 | [432534-catherine-full-body-bonus-content-bundle.json](./432534-catherine-full-body-bonus-content-bundle.json) |
+| Catherine: Full Body - Digital Deluxe Edition | 432536 | [432536-catherine-full-body-digital-deluxe-edition.json](./432536-catherine-full-body-digital-deluxe-edition.json) |
 | Catherine: Full Body - Dynamite Full Body Box | 136282 | [136282-catherine-full-body-dynamite-full-body-box.json](./136282-catherine-full-body-dynamite-full-body-box.json) |
 | Catherine: Full Body - Heart's Desire Premium Edition | 72067 | [72067-catherine-full-body-hearts-desire-premium-edition.json](./72067-catherine-full-body-hearts-desire-premium-edition.json) |
 | Catherine: Full Body - Launch Edition | 136327 | [136327-catherine-full-body-launch-edition.json](./136327-catherine-full-body-launch-edition.json) |
 | Catherine: Full Body - Limited Edition | 136037 | [136037-catherine-full-body-limited-edition.json](./136037-catherine-full-body-limited-edition.json) |
+| Catherine: Full Body - Persona 5 Joker Character & Commentary Set | 432530 | [432530-catherine-full-body-persona-5-joker-character-and-commentary-set.json](./432530-catherine-full-body-persona-5-joker-character-and-commentary-set.json) |
 | Catherine: Japanese Edition | 74899 | [74899-catherine-japanese-edition.json](./74899-catherine-japanese-edition.json) |
 | Catherine: Love is Over Edition | 74897 | [74897-catherine-love-is-over-edition.json](./74897-catherine-love-is-over-edition.json) |
 | Catherine: Stray Sheep Deluxe Edition | 74898 | [74898-catherine-stray-sheep-deluxe-edition.json](./74898-catherine-stray-sheep-deluxe-edition.json) |
@@ -7419,6 +7422,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ChatFight! | 220544 | [220544-chatfight.json](./220544-chatfight.json) |
 | Chatfox Tax Evasion Adventure | 297420 | [297420-chatfox-tax-evasion-adventure.json](./297420-chatfox-tax-evasion-adventure.json) |
 | ChatGladiators | 411104 | [411104-chatgladiators.json](./411104-chatgladiators.json) |
+| ChatGuessr | 432499 | [432499-chatguessr.json](./432499-chatguessr.json) |
 | Chatle | 415433 | [415433-chatle.json](./415433-chatle.json) |
 | ChatPlay | 379185 | [379185-chatplay.json](./379185-chatplay.json) |
 | Chatseat | 217604 | [217604-chatseat.json](./217604-chatseat.json) |
@@ -11699,6 +11703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clean Sweep | 18784 | [18784-clean-sweep.json](./18784-clean-sweep.json) |
 | Clean Sweep | 301287 | [301287-clean-sweep.json](./301287-clean-sweep.json) |
 | Clean the Bay | 430036 | [430036-clean-the-bay.json](./430036-clean-the-bay.json) |
+| Clean the City | 432495 | [432495-clean-the-city.json](./432495-clean-the-city.json) |
 | Clean The Sea! | 284820 | [284820-clean-the-sea.json](./284820-clean-the-sea.json) |
 | Clean Tides | 422435 | [422435-clean-tides.json](./422435-clean-tides.json) |
 | Clean Up After Your Dog | 280427 | [280427-clean-up-after-your-dog.json](./280427-clean-up-after-your-dog.json) |
@@ -12254,6 +12259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clone Drone | 233465 | [233465-clone-drone.json](./233465-clone-drone.json) |
 | Clone Drone Danger | 234479 | [234479-clone-drone-danger.json](./234479-clone-drone-danger.json) |
 | Clone Drone in the Danger Zone | 29411 | [29411-clone-drone-in-the-danger-zone.json](./29411-clone-drone-in-the-danger-zone.json) |
+| Clone Duel | 432494 | [432494-clone-duel.json](./432494-clone-duel.json) |
 | Clone Evolution | 317060 | [317060-clone-evolution.json](./317060-clone-evolution.json) |
 | Clone Hero | 84922 | [84922-clone-hero.json](./84922-clone-hero.json) |
 | Clone Hero: Guitar Hero Tracklist | 294143 | [294143-clone-hero-guitar-hero-tracklist.json](./294143-clone-hero-guitar-hero-tracklist.json) |
