@@ -1874,6 +1874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer: Vermintide 2 - Sister of the Thorn | 155702 | [155702-warhammer-vermintide-2-sister-of-the-thorn.json](./155702-warhammer-vermintide-2-sister-of-the-thorn.json) |
 | Warhammer: Vermintide 2 - The Well of Dreams | 344671 | [344671-warhammer-vermintide-2-the-well-of-dreams.json](./344671-warhammer-vermintide-2-the-well-of-dreams.json) |
 | Warhammer: Vermintide 2 - Ultimate Edition | 118700 | [118700-warhammer-vermintide-2-ultimate-edition.json](./118700-warhammer-vermintide-2-ultimate-edition.json) |
+| Warhammer: Vermintide 2 - Verminous Dreams | 421908 | [421908-warhammer-vermintide-2-verminous-dreams.json](./421908-warhammer-vermintide-2-verminous-dreams.json) |
 | Warhammer: Vermintide 2 - Versus | 314400 | [314400-warhammer-vermintide-2-versus.json](./314400-warhammer-vermintide-2-versus.json) |
 | Warhammer: Vermintide 2 - Warrior Priest Career | 195414 | [195414-warhammer-vermintide-2-warrior-priest-career.json](./195414-warhammer-vermintide-2-warrior-priest-career.json) |
 | Warhammer: Vermintide 2 - Winds of Magic | 115671 | [115671-warhammer-vermintide-2-winds-of-magic.json](./115671-warhammer-vermintide-2-winds-of-magic.json) |
@@ -2412,7 +2413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wars for the containers | 115196 | [115196-wars-for-the-containers.json](./115196-wars-for-the-containers.json) |
 | Wars of Cards: Roma | 241781 | [241781-wars-of-cards-roma.json](./241781-wars-of-cards-roma.json) |
 | Wars of Glory | 108684 | [108684-wars-of-glory.json](./108684-wars-of-glory.json) |
-| Wars of Napoleon | 33092 | [33092-wars-of-napoleon.json](./33092-wars-of-napoleon.json) |
 | Wars of Prasia | 188381 | [188381-wars-of-prasia.json](./188381-wars-of-prasia.json) |
 | Wars of the Roses | 106201 | [106201-wars-of-the-roses.json](./106201-wars-of-the-roses.json) |
 | Wars of the Roses: Rosenkönig | 103567 | [103567-wars-of-the-roses-rosenkonig.json](./103567-wars-of-the-roses-rosenkonig.json) |
@@ -5582,7 +5582,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Who Made This | 338369 | [338369-who-made-this.json](./338369-who-made-this.json) |
 | Who Made this Art? Human or AI | 286652 | [286652-who-made-this-art-human-or-ai.json](./286652-who-made-this-art-human-or-ai.json) |
 | Who Murdered My Empress? | 291705 | [291705-who-murdered-my-empress.json](./291705-who-murdered-my-empress.json) |
-| Who Must Die | 33112 | [33112-who-must-die.json](./33112-who-must-die.json) |
 | Who Needs a Hero? | 140731 | [140731-who-needs-a-hero.json](./140731-who-needs-a-hero.json) |
 | Who Needs to Study? | 371209 | [371209-who-needs-to-study.json](./371209-who-needs-to-study.json) |
 | Who owns the kangaroo? | 71215 | [71215-who-owns-the-kangaroo.json](./71215-who-owns-the-kangaroo.json) |
@@ -5786,7 +5785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wiblits | 58269 | [58269-wiblits.json](./58269-wiblits.json) |
 | Wiblu | 287692 | [287692-wiblu.json](./287692-wiblu.json) |
 | WiccAtriX | 282212 | [282212-wiccatrix.json](./282212-wiccatrix.json) |
-| Wicce | 32928 | [32928-wicce.json](./32928-wicce.json) |
 | Wichtel | 405483 | [405483-wichtel.json](./405483-wichtel.json) |
 | Wick | 25843 | [25843-wick.json](./25843-wick.json) |
 | Wick3r: Cheese, Keys & Speed | 315462 | [315462-wick3r-cheese-keys-and-speed.json](./315462-wick3r-cheese-keys-and-speed.json) |
