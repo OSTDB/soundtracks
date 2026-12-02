@@ -10917,6 +10917,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dimension X | 246067 | [246067-dimension-x.json](./246067-dimension-x.json) |
 | Dimensional | 26578 | [26578-dimensional.json](./26578-dimensional.json) |
 | Dimensional Animals | 244160 | [244160-dimensional-animals.json](./244160-dimensional-animals.json) |
+| Dimensional Breach | 432404 | [432404-dimensional-breach.json](./432404-dimensional-breach.json) |
 | Dimensional Dexterity | 252179 | [252179-dimensional-dexterity.json](./252179-dimensional-dexterity.json) |
 | Dimensional Dilemma | 330506 | [330506-dimensional-dilemma.json](./330506-dimensional-dilemma.json) |
 | Dimensional Double Shift | 317856 | [317856-dimensional-double-shift.json](./317856-dimensional-double-shift.json) |
