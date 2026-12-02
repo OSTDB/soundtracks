@@ -89,7 +89,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wacky Waiters | 92370 | [92370-wacky-waiters.json](./92370-wacky-waiters.json) |
 | Wacky Weapons | 244346 | [244346-wacky-weapons.json](./244346-wacky-weapons.json) |
 | Wacky West | 332992 | [332992-wacky-west.json](./332992-wacky-west.json) |
-| Wacky Wheels HD | 33999 | [33999-wacky-wheels-hd.json](./33999-wacky-wheels-hd.json) |
 | Wacky Wings VR | 30162 | [30162-wacky-wings-vr.json](./30162-wacky-wings-vr.json) |
 | Wacky Winter | 124415 | [124415-wacky-winter.json](./124415-wacky-winter.json) |
 | Wacky Wizard | 70751 | [70751-wacky-wizard.json](./70751-wacky-wizard.json) |
@@ -1880,7 +1879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer: Vermintide 2 - Versus | 314400 | [314400-warhammer-vermintide-2-versus.json](./314400-warhammer-vermintide-2-versus.json) |
 | Warhammer: Vermintide 2 - Warrior Priest Career | 195414 | [195414-warhammer-vermintide-2-warrior-priest-career.json](./195414-warhammer-vermintide-2-warrior-priest-career.json) |
 | Warhammer: Vermintide 2 - Winds of Magic | 115671 | [115671-warhammer-vermintide-2-winds-of-magic.json](./115671-warhammer-vermintide-2-winds-of-magic.json) |
-| Warhammer: Vermintide VR - Hero Trials | 34254 | [34254-warhammer-vermintide-vr-hero-trials.json](./34254-warhammer-vermintide-vr-hero-trials.json) |
 | Warhaos | 161406 | [161406-warhaos.json](./161406-warhaos.json) |
 | Warhaven | 163087 | [163087-warhaven.json](./163087-warhaven.json) |
 | Warhawk | 36532 | [36532-warhawk.json](./36532-warhawk.json) |
@@ -5017,7 +5015,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where's My Loot? | 266014 | [266014-wheres-my-loot.json](./266014-wheres-my-loot.json) |
 | Where's My Lunch?! | 170360 | [170360-wheres-my-lunch.json](./170360-wheres-my-lunch.json) |
 | Where's My Mickey? | 63275 | [63275-wheres-my-mickey.json](./63275-wheres-my-mickey.json) |
-| Where's My Mommy? | 34215 | [34215-wheres-my-mommy.json](./34215-wheres-my-mommy.json) |
 | Where's My Perry? | 65064 | [65064-wheres-my-perry.json](./65064-wheres-my-perry.json) |
 | Where's My Phone?! | 149863 | [149863-wheres-my-phone.json](./149863-wheres-my-phone.json) |
 | Where's My Red Ball? | 429982 | [429982-wheres-my-red-ball.json](./429982-wheres-my-red-ball.json) |
@@ -5418,7 +5415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Men Can't Jump | 40821 | [40821-white-men-cant-jump.json](./40821-white-men-cant-jump.json) |
 | White Middle Class Guy Simulator | 261976 | [261976-white-middle-class-guy-simulator.json](./261976-white-middle-class-guy-simulator.json) |
 | White Mirror | 214734 | [214734-white-mirror.json](./214734-white-mirror.json) |
-| White Mirror | 33882 | [33882-white-mirror.json](./33882-white-mirror.json) |
 | White Mourning: Museum In Pale | 226117 | [226117-white-mourning-museum-in-pale.json](./226117-white-mourning-museum-in-pale.json) |
 | White Night | 352190 | [352190-white-night.json](./352190-white-night.json) |
 | White Night | 8921 | [8921-white-night.json](./8921-white-night.json) |
@@ -5826,7 +5822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wicked Tuna | 248700 | [248700-wicked-tuna.json](./248700-wicked-tuna.json) |
 | Wicked West | 383281 | [383281-wicked-west.json](./383281-wicked-west.json) |
 | Wicked Willow | 137647 | [137647-wicked-willow.json](./137647-wicked-willow.json) |
-| Wicked Witches | 34186 | [34186-wicked-witches.json](./34186-wicked-witches.json) |
 | Wicked World #1 | 197780 | [197780-wicked-world-1.json](./197780-wicked-world-1.json) |
 | Wicked! | 297463 | [297463-wicked.json](./297463-wicked.json) |
 | WickedWhims | 259219 | [259219-wickedwhims.json](./259219-wickedwhims.json) |
@@ -6472,6 +6467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wills test game | 82079 | [82079-wills-test-game.json](./82079-wills-test-game.json) |
 | Willy and Charlie: Solitaire | 425416 | [425416-willy-and-charlie-solitaire.json](./425416-willy-and-charlie-solitaire.json) |
 | Willy and Rosie: Bust Out of the Big House | 273387 | [273387-willy-and-rosie-bust-out-of-the-big-house.json](./273387-willy-and-rosie-bust-out-of-the-big-house.json) |
+| Willy Bear Beach 2 | 422044 | [422044-willy-bear-beach-2.json](./422044-willy-bear-beach-2.json) |
 | Willy Byte in the Digital Dimension | 319887 | [319887-willy-byte-in-the-digital-dimension.json](./319887-willy-byte-in-the-digital-dimension.json) |
 | Willy Crash | 225626 | [225626-willy-crash.json](./225626-willy-crash.json) |
 | Willy Crash Mini | 225627 | [225627-willy-crash-mini.json](./225627-willy-crash-mini.json) |
@@ -7323,7 +7319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wishlist | 244300 | [244300-wishlist.json](./244300-wishlist.json) |
 | Wishmaker | 305478 | [305478-wishmaker.json](./305478-wishmaker.json) |
 | Wishmaster | 33734 | [33734-wishmaster.json](./33734-wishmaster.json) |
-| Wishmere | 34044 | [34044-wishmere.json](./34044-wishmere.json) |
 | WishPot | 390574 | [390574-wishpot.json](./390574-wishpot.json) |
 | Wishseeker | 415089 | [415089-wishseeker.json](./415089-wishseeker.json) |
 | Wishy Washy | 133163 | [133163-wishy-washy.json](./133163-wishy-washy.json) |
@@ -8269,7 +8264,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Womb | 262595 | [262595-womb.json](./262595-womb.json) |
 | Womb Defense Force | 311575 | [311575-womb-defense-force.json](./311575-womb-defense-force.json) |
 | Womb of Worms | 394378 | [394378-womb-of-worms.json](./394378-womb-of-worms.json) |
-| Womb Room | 33934 | [33934-womb-room.json](./33934-womb-room.json) |
 | Wombel | 315329 | [315329-wombel.json](./315329-wombel.json) |
 | WomboCombo | 390248 | [390248-wombocombo.json](./390248-wombocombo.json) |
 | Wǒmen de Dàxué | 120600 | [120600-women-de-daxue.json](./120600-women-de-daxue.json) |
