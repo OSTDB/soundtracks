@@ -4769,6 +4769,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inhabitants | 69675 | [69675-inhabitants.json](./69675-inhabitants.json) |
 | Inhabitants of The Fir Forest | 176230 | [176230-inhabitants-of-the-fir-forest.json](./176230-inhabitants-of-the-fir-forest.json) |
 | Inhabited Island: Prisoner of Power | 352354 | [352354-inhabited-island-prisoner-of-power.json](./352354-inhabited-island-prisoner-of-power.json) |
+| Inhabited Island: The Earthling | 387306 | [387306-inhabited-island-the-earthling.json](./387306-inhabited-island-the-earthling.json) |
 | Inherent Evil - The Haunted Hotel | 114408 | [114408-inherent-evil-the-haunted-hotel.json](./114408-inherent-evil-the-haunted-hotel.json) |
 | Inherent Evil: The Haunted Hotel | 71951 | [71951-inherent-evil-the-haunted-hotel.json](./71951-inherent-evil-the-haunted-hotel.json) |
 | Inherit the Earth | 143532 | [143532-inherit-the-earth.json](./143532-inherit-the-earth.json) |
