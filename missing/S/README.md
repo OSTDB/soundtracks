@@ -4212,6 +4212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scraps of the Machine | 377683 | [377683-scraps-of-the-machine.json](./377683-scraps-of-the-machine.json) |
 | Scraps: Hellmouth Creek | 391580 | [391580-scraps-hellmouth-creek.json](./391580-scraps-hellmouth-creek.json) |
 | Scraps: Modular Vehicle Combat | 12816 | [12816-scraps-modular-vehicle-combat.json](./12816-scraps-modular-vehicle-combat.json) |
+| Scrapscrap | 432343 | [432343-scrapscrap.json](./432343-scrapscrap.json) |
 | Scrapshoot | 190840 | [190840-scrapshoot.json](./190840-scrapshoot.json) |
 | Scrapstorm | 429991 | [429991-scrapstorm.json](./429991-scrapstorm.json) |
 | Scraptail: Down the Drain | 278514 | [278514-scraptail-down-the-drain.json](./278514-scraptail-down-the-drain.json) |
@@ -10784,6 +10785,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ShootUp.io | 176607 | [176607-shootup-io.json](./176607-shootup-io.json) |
 | Shootvaders: The Beginning | 190945 | [190945-shootvaders-the-beginning.json](./190945-shootvaders-the-beginning.json) |
 | ShootX | 343260 | [343260-shootx.json](./343260-shootx.json) |
+| Shooty | 432335 | [432335-shooty.json](./432335-shooty.json) |
 | Shooty 2D | 150482 | [150482-shooty-2d.json](./150482-shooty-2d.json) |
 | Shooty and the Catfish: Episode 1 | 181838 | [181838-shooty-and-the-catfish-episode-1.json](./181838-shooty-and-the-catfish-episode-1.json) |
 | Shooty and the Catfish: Episode 2 | 181936 | [181936-shooty-and-the-catfish-episode-2.json](./181936-shooty-and-the-catfish-episode-2.json) |
@@ -12481,6 +12483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silly Scribbles | 285965 | [285965-silly-scribbles.json](./285965-silly-scribbles.json) |
 | Silly Seance | 218196 | [218196-silly-seance.json](./218196-silly-seance.json) |
 | Silly Skateboarding | 180698 | [180698-silly-skateboarding.json](./180698-silly-skateboarding.json) |
+| Silly Soccer Mini-Game: Dribble Master | 432320 | [432320-silly-soccer-mini-game-dribble-master.json](./432320-silly-soccer-mini-game-dribble-master.json) |
 | Silly Souls | 422809 | [422809-silly-souls.json](./422809-silly-souls.json) |
 | Silly Suspects | 309735 | [309735-silly-suspects.json](./309735-silly-suspects.json) |
 | Silly Sync | 379894 | [379894-silly-sync.json](./379894-silly-sync.json) |
@@ -13035,6 +13038,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Simple Mosaics: Nonogram Puzzles | 289270 | [289270-simple-mosaics-nonogram-puzzles.json](./289270-simple-mosaics-nonogram-puzzles.json) |
 | Simple Multipliers | 243677 | [243677-simple-multipliers.json](./243677-simple-multipliers.json) |
 | Simple Number-Based Color Sense IQ Test | 290424 | [290424-simple-number-based-color-sense-iq-test.json](./290424-simple-number-based-color-sense-iq-test.json) |
+| Simple Parkour | 432340 | [432340-simple-parkour.json](./432340-simple-parkour.json) |
 | Simple Racing | 108404 | [108404-simple-racing.json](./108404-simple-racing.json) |
 | Simple Railroad | 121069 | [121069-simple-railroad.json](./121069-simple-railroad.json) |
 | Simple Rally | 236247 | [236247-simple-rally.json](./236247-simple-rally.json) |
@@ -15722,6 +15726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slice It! | 21585 | [21585-slice-it.json](./21585-slice-it.json) |
 | Slice N' Hook | 67335 | [67335-slice-n-hook.json](./67335-slice-n-hook.json) |
 | Slice of Ages | 329055 | [329055-slice-of-ages.json](./329055-slice-of-ages.json) |
+| Slice of Fortune | 432354 | [432354-slice-of-fortune.json](./432354-slice-of-fortune.json) |
 | Slice of Life | 301710 | [301710-slice-of-life.json](./301710-slice-of-life.json) |
 | Slice of Life | 346357 | [346357-slice-of-life.json](./346357-slice-of-life.json) |
 | Slice of Life | 55276 | [55276-slice-of-life.json](./55276-slice-of-life.json) |
@@ -18139,6 +18144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowballer | 133186 | [133186-snowballer.json](./133186-snowballer.json) |
 | Snowballs | 131221 | [131221-snowballs.json](./131221-snowballs.json) |
 | Snowballs | 221083 | [221083-snowballs.json](./221083-snowballs.json) |
+| Snowballz | 432341 | [432341-snowballz.json](./432341-snowballz.json) |
 | Snowbird Solitaire | 354998 | [354998-snowbird-solitaire.json](./354998-snowbird-solitaire.json) |
 | Snowblind Aces | 216239 | [216239-snowblind-aces.json](./216239-snowblind-aces.json) |
 | Snowboard | 157972 | [157972-snowboard.json](./157972-snowboard.json) |
@@ -26720,6 +26726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sprocket Junkie | 65213 | [65213-sprocket-junkie.json](./65213-sprocket-junkie.json) |
 | Sprocket Rocket Rumble | 123028 | [123028-sprocket-rocket-rumble.json](./123028-sprocket-rocket-rumble.json) |
 | Sprocket Rocket: Design and Conquer | 320885 | [320885-sprocket-rocket-design-and-conquer.json](./320885-sprocket-rocket-design-and-conquer.json) |
+| Sprocket Sort | 432307 | [432307-sprocket-sort.json](./432307-sprocket-sort.json) |
 | Sprocket Wings | 189155 | [189155-sprocket-wings.json](./189155-sprocket-wings.json) |
 | Sproggiwood | 14686 | [14686-sproggiwood.json](./14686-sproggiwood.json) |
 | Sproing | 329401 | [329401-sproing.json](./329401-sproing.json) |
@@ -27736,6 +27743,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Bind | 287241 | [287241-star-bind.json](./287241-star-bind.json) |
 | Star Birds | 305171 | [305171-star-birds.json](./305171-star-birds.json) |
 | Star Blaster | 18844 | [18844-star-blaster.json](./18844-star-blaster.json) |
+| Star Blaster | 432301 | [432301-star-blaster.json](./432301-star-blaster.json) |
 | Star Blaze | 95389 | [95389-star-blaze.json](./95389-star-blaze.json) |
 | Star Blazer | 18799 | [18799-star-blazer.json](./18799-star-blazer.json) |
 | Star Blues | 216795 | [216795-star-blues.json](./216795-star-blues.json) |
@@ -31276,6 +31284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Still Warm | 405791 | [405791-still-warm.json](./405791-still-warm.json) |
 | Still Waters | 342913 | [342913-still-waters.json](./342913-still-waters.json) |
 | Still Winter | 389855 | [389855-still-winter.json](./389855-still-winter.json) |
+| Still With Me | 432333 | [432333-still-with-me.json](./432333-still-with-me.json) |
 | Still Working? | 423644 | [423644-still-working.json](./423644-still-working.json) |
 | Still, I Am. | 424235 | [424235-still-i-am.json](./424235-still-i-am.json) |
 | StillAsleep | 405745 | [405745-stillasleep.json](./405745-stillasleep.json) |
