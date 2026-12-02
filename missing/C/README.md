@@ -13433,6 +13433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin and Contract: Brackenmarch | 425720 | [425720-coin-and-contract-brackenmarch.json](./425720-coin-and-contract-brackenmarch.json) |
 | Coin Blitz | 369527 | [369527-coin-blitz.json](./369527-coin-blitz.json) |
 | Coin Cascade | 323124 | [323124-coin-cascade.json](./323124-coin-cascade.json) |
+| Coin Clicker Empire | 432293 | [432293-coin-clicker-empire.json](./432293-coin-clicker-empire.json) |
 | Coin Coliseum | 184851 | [184851-coin-coliseum.json](./184851-coin-coliseum.json) |
 | Coin Collection Challenge | 379904 | [379904-coin-collection-challenge.json](./379904-coin-collection-challenge.json) |
 | Coin Commander | 128349 | [128349-coin-commander.json](./128349-coin-commander.json) |
@@ -16521,6 +16522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coof Attack | 141272 | [141272-coof-attack.json](./141272-coof-attack.json) |
 | CoogyLoop | 242567 | [242567-coogyloop.json](./242567-coogyloop.json) |
 | Cook 'Til Escape: Nyanzou & Kumakichi - Escape Game | 301178 | [301178-cook-til-escape-nyanzou-and-kumakichi-escape-game.json](./301178-cook-til-escape-nyanzou-and-kumakichi-escape-game.json) |
+| Cook & Sail | 432361 | [432361-cook-and-sail.json](./432361-cook-and-sail.json) |
 | Cook and Play: Animal Friends | 366735 | [366735-cook-and-play-animal-friends.json](./366735-cook-and-play-animal-friends.json) |
 | Cook Baker Match | 175425 | [175425-cook-baker-match.json](./175425-cook-baker-match.json) |
 | Cook Fest | 236392 | [236392-cook-fest.json](./236392-cook-fest.json) |
