@@ -115,6 +115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Am Night | 352165 | [352165-i-am-night.json](./352165-i-am-night.json) |
 | I am not a Monster | 116567 | [116567-i-am-not-a-monster.json](./116567-i-am-not-a-monster.json) |
 | I Am Not A Robot | 388336 | [388336-i-am-not-a-robot.json](./388336-i-am-not-a-robot.json) |
+| I Am Not a Robot: Proof of Personhood | 432547 | [432547-i-am-not-a-robot-proof-of-personhood.json](./432547-i-am-not-a-robot-proof-of-personhood.json) |
 | I Am Not Crazy | 307183 | [307183-i-am-not-crazy.json](./307183-i-am-not-crazy.json) |
 | I am not legend | 192790 | [192790-i-am-not-legend.json](./192790-i-am-not-legend.json) |
 | I Am Not What Remains | 176498 | [176498-i-am-not-what-remains.json](./176498-i-am-not-what-remains.json) |
@@ -764,6 +765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wish it Was Morning All the Time | 237193 | [237193-i-wish-it-was-morning-all-the-time.json](./237193-i-wish-it-was-morning-all-the-time.json) |
 | I Wish Michael Phantomino Were Here | 158244 | [158244-i-wish-michael-phantomino-were-here.json](./158244-i-wish-michael-phantomino-were-here.json) |
 | I Wish You Rain | 23884 | [23884-i-wish-you-rain.json](./23884-i-wish-you-rain.json) |
+| I Wish You Weren't Here | 432501 | [432501-i-wish-you-werent-here.json](./432501-i-wish-you-werent-here.json) |
 | I Wish... Todoke, Kono Omoi | 77940 | [77940-i-wish-todoke-kono-omoi.json](./77940-i-wish-todoke-kono-omoi.json) |
 | I Witness | 298139 | [298139-i-witness.json](./298139-i-witness.json) |
 | I woke up and now I'm a knight?! | 210519 | [210519-i-woke-up-and-now-im-a-knight.json](./210519-i-woke-up-and-now-im-a-knight.json) |
@@ -7230,6 +7232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island of Deception | 81810 | [81810-island-of-deception.json](./81810-island-of-deception.json) |
 | Island of Despair | 326801 | [326801-island-of-despair.json](./326801-island-of-despair.json) |
 | Island of Enchantment | 296940 | [296940-island-of-enchantment.json](./296940-island-of-enchantment.json) |
+| Island of Forbidden Desires | 432507 | [432507-island-of-forbidden-desires.json](./432507-island-of-forbidden-desires.json) |
 | Island of Girls Dreams | 163205 | [163205-island-of-girls-dreams.json](./163205-island-of-girls-dreams.json) |
 | Island of Hearts | 373514 | [373514-island-of-hearts.json](./373514-island-of-hearts.json) |
 | Island of Hope | 194601 | [194601-island-of-hope.json](./194601-island-of-hope.json) |
