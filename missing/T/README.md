@@ -324,7 +324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TacoFace | 30091 | [30091-tacoface.json](./30091-tacoface.json) |
 | Tacom Island | 401902 | [401902-tacom-island.json](./401902-tacom-island.json) |
 | Tacoma | 8259 | [8259-tacoma.json](./8259-tacoma.json) |
-| Tacopocalypse | 34092 | [34092-tacopocalypse.json](./34092-tacopocalypse.json) |
 | TacOps | 77252 | [77252-tacops.json](./77252-tacops.json) |
 | Tacs Classic Collection | 403728 | [403728-tacs-classic-collection.json](./403728-tacs-classic-collection.json) |
 | TacTac Prologue | 198383 | [198383-tactac-prologue.json](./198383-tactac-prologue.json) |
@@ -6219,7 +6218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Abduction of Oscar Z | 300808 | [300808-the-abduction-of-oscar-z.json](./300808-the-abduction-of-oscar-z.json) |
 | The Abettor's Letters | 58071 | [58071-the-abettors-letters.json](./58071-the-abettors-letters.json) |
 | The Abjuration Stand | 425332 | [425332-the-abjuration-stand.json](./425332-the-abjuration-stand.json) |
-| The Ables: Freepoint High | 33901 | [33901-the-ables-freepoint-high.json](./33901-the-ables-freepoint-high.json) |
 | The Abnormal Place | 155299 | [155299-the-abnormal-place.json](./155299-the-abnormal-place.json) |
 | The Abominable Shitpit | 418772 | [418772-the-abominable-shitpit.json](./418772-the-abominable-shitpit.json) |
 | The Abominable Snowmen | 15586 | [15586-the-abominable-snowmen.json](./15586-the-abominable-snowmen.json) |
@@ -7003,7 +7001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Awakening of a Villainous Lady: A Crimson and Pure White Romance | 310208 | [310208-the-awakening-of-a-villainous-lady-a-crimson-and-pure-white-romance.json](./310208-the-awakening-of-a-villainous-lady-a-crimson-and-pure-white-romance.json) |
 | The Awakening of Mummies | 147323 | [147323-the-awakening-of-mummies.json](./147323-the-awakening-of-mummies.json) |
 | The Awakening Program | 235606 | [235606-the-awakening-program.json](./235606-the-awakening-program.json) |
-| The Away Team | 33939 | [33939-the-away-team.json](./33939-the-away-team.json) |
 | The Away Team: Lost Exodus | 120897 | [120897-the-away-team-lost-exodus.json](./120897-the-away-team-lost-exodus.json) |
 | The Awesome Adventures of Captain Spirit | 103283 | [103283-the-awesome-adventures-of-captain-spirit.json](./103283-the-awesome-adventures-of-captain-spirit.json) |
 | The Awesome Adventures of Victor Vector & Yondo: The Cyberplasm Formula | 72098 | [72098-the-awesome-adventures-of-victor-vector-and-yondo-the-cyberplasm-formula.json](./72098-the-awesome-adventures-of-victor-vector-and-yondo-the-cyberplasm-formula.json) |
@@ -7477,7 +7474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Big Pond | 243340 | [243340-the-big-pond.json](./243340-the-big-pond.json) |
 | The Big Red Adventure | 12404 | [12404-the-big-red-adventure.json](./12404-the-big-red-adventure.json) |
 | The Big Robot Project | 146089 | [146089-the-big-robot-project.json](./146089-the-big-robot-project.json) |
-| The Big Secret of a Small Town | 34303 | [34303-the-big-secret-of-a-small-town.json](./34303-the-big-secret-of-a-small-town.json) |
 | The Big Simulation Box 3: Best of Simulations | 136373 | [136373-the-big-simulation-box-3-best-of-simulations.json](./136373-the-big-simulation-box-3-best-of-simulations.json) |
 | The Big Sleaze | 13396 | [13396-the-big-sleaze.json](./13396-the-big-sleaze.json) |
 | The Big SokoBang | 127162 | [127162-the-big-sokobang.json](./127162-the-big-sokobang.json) |
@@ -10557,7 +10553,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Expression Amrilato | 119580 | [119580-the-expression-amrilato.json](./119580-the-expression-amrilato.json) |
 | The Exterminator | 68429 | [68429-the-exterminator.json](./68429-the-exterminator.json) |
 | The Exterminator | 78504 | [78504-the-exterminator.json](./78504-the-exterminator.json) |
-| The Extinction | 34137 | [34137-the-extinction.json](./34137-the-extinction.json) |
 | The Extinguishers | 169667 | [169667-the-extinguishers.json](./169667-the-extinguishers.json) |
 | The Extraterrestrials Museum of Earth Exploration | 225188 | [225188-the-extraterrestrials-museum-of-earth-exploration.json](./225188-the-extraterrestrials-museum-of-earth-exploration.json) |
 | The Extravagant Bill | 185322 | [185322-the-extravagant-bill.json](./185322-the-extravagant-bill.json) |
@@ -10663,7 +10658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fall of Elements | 264607 | [264607-the-fall-of-elements.json](./264607-the-fall-of-elements.json) |
 | The Fall of Elena Temple | 264844 | [264844-the-fall-of-elena-temple.json](./264844-the-fall-of-elena-temple.json) |
 | The Fall of Eskaria | 137630 | [137630-the-fall-of-eskaria.json](./137630-the-fall-of-eskaria.json) |
-| The Fall of Gods | 33957 | [33957-the-fall-of-gods.json](./33957-the-fall-of-gods.json) |
 | The Fall of Lazarus | 28679 | [28679-the-fall-of-lazarus.json](./28679-the-fall-of-lazarus.json) |
 | The Fall of Magic Castle | 378368 | [378368-the-fall-of-magic-castle.json](./378368-the-fall-of-magic-castle.json) |
 | The Fall of Nemesis: Clash of the Kaijujin | 62681 | [62681-the-fall-of-nemesis-clash-of-the-kaijujin.json](./62681-the-fall-of-nemesis-clash-of-the-kaijujin.json) |
@@ -10930,7 +10924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Final Front | 382440 | [382440-the-final-front.json](./382440-the-final-front.json) |
 | The Final Frontier | 110097 | [110097-the-final-frontier.json](./110097-the-final-frontier.json) |
 | The Final Frontier | 168428 | [168428-the-final-frontier.json](./168428-the-final-frontier.json) |
-| The Final Frontier: Space Simulator | 34239 | [34239-the-final-frontier-space-simulator.json](./34239-the-final-frontier-space-simulator.json) |
 | The Final Heist | 184640 | [184640-the-final-heist.json](./184640-the-final-heist.json) |
 | The Final Hour | 190061 | [190061-the-final-hour.json](./190061-the-final-hour.json) |
 | The Final Hours of Mass Effect 3 | 202354 | [202354-the-final-hours-of-mass-effect-3.json](./202354-the-final-hours-of-mass-effect-3.json) |
@@ -11686,7 +11679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Glory of America | 322068 | [322068-the-glory-of-america.json](./322068-the-glory-of-america.json) |
 | The Glory of Walkure | 146660 | [146660-the-glory-of-walkure.json](./146660-the-glory-of-walkure.json) |
 | The Glory of Walkure 2 | 146662 | [146662-the-glory-of-walkure-2.json](./146662-the-glory-of-walkure-2.json) |
-| The Glow | 33955 | [33955-the-glow.json](./33955-the-glow.json) |
 | The Glued | 344878 | [344878-the-glued.json](./344878-the-glued.json) |
 | The Goalkeeper | 70946 | [70946-the-goalkeeper.json](./70946-the-goalkeeper.json) |
 | The Goblin is Out | 240123 | [240123-the-goblin-is-out.json](./240123-the-goblin-is-out.json) |
@@ -18769,7 +18761,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Senses Escape | 315752 | [315752-the-senses-escape.json](./315752-the-senses-escape.json) |
 | The Sensha | 59418 | [59418-the-sensha.json](./59418-the-sensha.json) |
 | The Sensifier | 410722 | [410722-the-sensifier.json](./410722-the-sensifier.json) |
-| The Sentient | 34184 | [34184-the-sentient.json](./34184-the-sentient.json) |
 | The Sentient Box | 226594 | [226594-the-sentient-box.json](./226594-the-sentient-box.json) |
 | The Sentinel | 130975 | [130975-the-sentinel.json](./130975-the-sentinel.json) |
 | The Sentinel | 265158 | [265158-the-sentinel.json](./265158-the-sentinel.json) |
@@ -20010,7 +20001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Street 10 VR | 308600 | [308600-the-street-10-vr.json](./308600-the-street-10-vr.json) |
 | The Street King | 413727 | [413727-the-street-king.json](./413727-the-street-king.json) |
 | The Stretchers | 125286 | [125286-the-stretchers.json](./125286-the-stretchers.json) |
-| The Strike | 34011 | [34011-the-strike.json](./34011-the-strike.json) |
 | The Stroke of Midnight | 99611 | [99611-the-stroke-of-midnight.json](./99611-the-stroke-of-midnight.json) |
 | The Strong High School | 301224 | [301224-the-strong-high-school.json](./301224-the-strong-high-school.json) |
 | The Strongest Ancestor | 301614 | [301614-the-strongest-ancestor.json](./301614-the-strongest-ancestor.json) |
@@ -22125,7 +22115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Witching Hour | 394223 | [394223-the-witching-hour.json](./394223-the-witching-hour.json) |
 | The Witchling Marjolaine | 176025 | [176025-the-witchling-marjolaine.json](./176025-the-witchling-marjolaine.json) |
 | The Witchmade Shop | 189865 | [189865-the-witchmade-shop.json](./189865-the-witchmade-shop.json) |
-| The Withering | 33907 | [33907-the-withering.json](./33907-the-withering.json) |
 | The Witness | 7425 | [7425-the-witness.json](./7425-the-witness.json) |
 | The Wizard | 181239 | [181239-the-wizard.json](./181239-the-wizard.json) |
 | The Wizard | 236332 | [236332-the-wizard.json](./236332-the-wizard.json) |
@@ -22748,7 +22737,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | There She Goes, Wriggle Nightbug! | 305013 | [305013-there-she-goes-wriggle-nightbug.json](./305013-there-she-goes-wriggle-nightbug.json) |
 | There Swings a Skull | 165248 | [165248-there-swings-a-skull.json](./165248-there-swings-a-skull.json) |
 | There Swings a Skull: Grim Tidings | 200528 | [200528-there-swings-a-skull-grim-tidings.json](./200528-there-swings-a-skull-grim-tidings.json) |
-| There Was a Caveman | 34339 | [34339-there-was-a-caveman.json](./34339-there-was-a-caveman.json) |
 | There Was a Dream | 112027 | [112027-there-was-a-dream.json](./112027-there-was-a-dream.json) |
 | There Was a Mixup at the Factory! | 227810 | [227810-there-was-a-mixup-at-the-factory.json](./227810-there-was-a-mixup-at-the-factory.json) |
 | There was something here | 183873 | [183873-there-was-something-here.json](./183873-there-was-something-here.json) |
@@ -26699,7 +26687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Takers | 361861 | [361861-time-takers.json](./361861-time-takers.json) |
 | Time Tangle: Adventure Time | 61147 | [61147-time-tangle-adventure-time.json](./61147-time-tangle-adventure-time.json) |
 | Time Tenshi | 318022 | [318022-time-tenshi.json](./318022-time-tenshi.json) |
-| Time Tenshi | 34022 | [34022-time-tenshi.json](./34022-time-tenshi.json) |
 | Time Tenshi 2 | 32837 | [32837-time-tenshi-2.json](./32837-time-tenshi-2.json) |
 | Time Tenshi 2: Special Edition | 30407 | [30407-time-tenshi-2-special-edition.json](./30407-time-tenshi-2-special-edition.json) |
 | Time Tenshi 2: Special Edition DLC | 168070 | [168070-time-tenshi-2-special-edition-dlc.json](./168070-time-tenshi-2-special-edition-dlc.json) |
@@ -33574,7 +33561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trainz Classics Volume 1 & 2 | 54184 | [54184-trainz-classics-volume-1-and-2.json](./54184-trainz-classics-volume-1-and-2.json) |
 | Trainz Classics Volume 3 | 54183 | [54183-trainz-classics-volume-3.json](./54183-trainz-classics-volume-3.json) |
 | Trainz Driver 2 | 248408 | [248408-trainz-driver-2.json](./248408-trainz-driver-2.json) |
-| Trainz Driver 2016 | 34212 | [34212-trainz-driver-2016.json](./34212-trainz-driver-2016.json) |
 | Trainz Plus | 204302 | [204302-trainz-plus.json](./204302-trainz-plus.json) |
 | Trainz Plus DLC - Pro Train: AC44C6M Loco Bundle | 384733 | [384733-trainz-plus-dlc-pro-train-ac44c6m-loco-bundle.json](./384733-trainz-plus-dlc-pro-train-ac44c6m-loco-bundle.json) |
 | Trainz Plus DLC: Blue Comet 2.0 - The Seashore's Finest Train | 263159 | [263159-trainz-plus-dlc-blue-comet-2-0-the-seashores-finest-train.json](./263159-trainz-plus-dlc-blue-comet-2-0-the-seashores-finest-train.json) |
@@ -38924,7 +38910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Typy.io | 430513 | [430513-typy-io.json](./430513-typy-io.json) |
 | Tyr | 371867 | [371867-tyr.json](./371867-tyr.json) |
 | Tyr: Chains of Valhalla | 96750 | [96750-tyr-chains-of-valhalla.json](./96750-tyr-chains-of-valhalla.json) |
-| Tyran | 33937 | [33937-tyran.json](./33937-tyran.json) |
 | Tyrania: A Kinetic Visual Novel | 161579 | [161579-tyrania-a-kinetic-visual-novel.json](./161579-tyrania-a-kinetic-visual-novel.json) |
 | Tyrannical Chickens | 278726 | [278726-tyrannical-chickens.json](./278726-tyrannical-chickens.json) |
 | Tyrannis | 149260 | [149260-tyrannis.json](./149260-tyrannis.json) |
