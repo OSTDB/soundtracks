@@ -937,7 +937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War Attack | 108898 | [108898-war-attack.json](./108898-war-attack.json) |
 | War Battle Royale Battlegrounds | 370171 | [370171-war-battle-royale-battlegrounds.json](./370171-war-battle-royale-battlegrounds.json) |
 | War Beasts | 164273 | [164273-war-beasts.json](./164273-war-beasts.json) |
-| War Birds: WW2 Air strike 1942 | 33281 | [33281-war-birds-ww2-air-strike-1942.json](./33281-war-birds-ww2-air-strike-1942.json) |
 | War Brokers | 74845 | [74845-war-brokers.json](./74845-war-brokers.json) |
 | War Builder League | 55993 | [55993-war-builder-league.json](./55993-war-builder-league.json) |
 | War by Grow Games | 125982 | [125982-war-by-grow-games.json](./125982-war-by-grow-games.json) |
@@ -1331,7 +1330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WarBirds Red Baron | 50397 | [50397-warbirds-red-baron.json](./50397-warbirds-red-baron.json) |
 | Warbirds Red Baron 2012 | 53142 | [53142-warbirds-red-baron-2012.json](./53142-warbirds-red-baron-2012.json) |
 | Warbirds Spitfire | 224344 | [224344-warbirds-spitfire.json](./224344-warbirds-spitfire.json) |
-| Warbit | 33433 | [33433-warbit.json](./33433-warbit.json) |
 | Warbit Union | 184385 | [184385-warbit-union.json](./184385-warbit-union.json) |
 | Warbits | 90444 | [90444-warbits.json](./90444-warbits.json) |
 | Warbits+ | 245923 | [245923-warbits.json](./245923-warbits.json) |
@@ -1831,7 +1829,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer Underworlds: Online - Warband: The Storm of Celestus | 168970 | [168970-warhammer-underworlds-online-warband-the-storm-of-celestus.json](./168970-warhammer-underworlds-online-warband-the-storm-of-celestus.json) |
 | Warhammer Underworlds: Online - Warband: Thorns of the Briar Queen | 168969 | [168969-warhammer-underworlds-online-warband-thorns-of-the-briar-queen.json](./168969-warhammer-underworlds-online-warband-thorns-of-the-briar-queen.json) |
 | Warhammer Underworlds: Shadespire Edition | 251096 | [251096-warhammer-underworlds-shadespire-edition.json](./251096-warhammer-underworlds-shadespire-edition.json) |
-| Warhammer: Arcane Magic | 33565 | [33565-warhammer-arcane-magic.json](./33565-warhammer-arcane-magic.json) |
 | Warhammer: Arcane Magic Deluxe | 53907 | [53907-warhammer-arcane-magic-deluxe.json](./53907-warhammer-arcane-magic-deluxe.json) |
 | Warhammer: Battle for Atluma | 28882 | [28882-warhammer-battle-for-atluma.json](./28882-warhammer-battle-for-atluma.json) |
 | Warhammer: Battle March | 20786 | [20786-warhammer-battle-march.json](./20786-warhammer-battle-march.json) |
@@ -7318,7 +7315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wishlands Defence | 295723 | [295723-wishlands-defence.json](./295723-wishlands-defence.json) |
 | Wishlist | 244300 | [244300-wishlist.json](./244300-wishlist.json) |
 | Wishmaker | 305478 | [305478-wishmaker.json](./305478-wishmaker.json) |
-| Wishmaster | 33734 | [33734-wishmaster.json](./33734-wishmaster.json) |
 | WishPot | 390574 | [390574-wishpot.json](./390574-wishpot.json) |
 | Wishseeker | 415089 | [415089-wishseeker.json](./415089-wishseeker.json) |
 | Wishy Washy | 133163 | [133163-wishy-washy.json](./133163-wishy-washy.json) |
@@ -7446,7 +7442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch Wrath | 299861 | [299861-witch-wrath.json](./299861-witch-wrath.json) |
 | Witch You Want | 318407 | [318407-witch-you-want.json](./318407-witch-you-want.json) |
 | Witch Zoe: Hentai Shuffle | 367969 | [367969-witch-zoe-hentai-shuffle.json](./367969-witch-zoe-hentai-shuffle.json) |
-| Witch-Bot Meglilo | 33652 | [33652-witch-bot-meglilo.json](./33652-witch-bot-meglilo.json) |
 | Witch, Gnomes, Faun and Others | 430850 | [430850-witch-gnomes-faun-and-others.json](./430850-witch-gnomes-faun-and-others.json) |
 | Witch: A Special Delivery | 178071 | [178071-witch-a-special-delivery.json](./178071-witch-a-special-delivery.json) |
 | Witch! | 70854 | [70854-witch.json](./70854-witch.json) |
@@ -7868,7 +7863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizard101 | 47101 | [47101-wizard101.json](./47101-wizard101.json) |
 | Wizardas | 117648 | [117648-wizardas.json](./117648-wizardas.json) |
 | WizardChess | 132439 | [132439-wizardchess.json](./132439-wizardchess.json) |
-| WizardCraft | 33264 | [33264-wizardcraft.json](./33264-wizardcraft.json) |
 | WizardCraft Colonies | 120947 | [120947-wizardcraft-colonies.json](./120947-wizardcraft-colonies.json) |
 | Wizardia | 218344 | [218344-wizardia.json](./218344-wizardia.json) |
 | Wizardians: In Defence of Magic | 126896 | [126896-wizardians-in-defence-of-magic.json](./126896-wizardians-in-defence-of-magic.json) |
@@ -8228,7 +8222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolfschanze | 81168 | [81168-wolfschanze.json](./81168-wolfschanze.json) |
 | Wolfschanze II | 27646 | [27646-wolfschanze-ii.json](./27646-wolfschanze-ii.json) |
 | Wolfskin's Curse | 178868 | [178868-wolfskins-curse.json](./178868-wolfskins-curse.json) |
-| Wolfsong | 33568 | [33568-wolfsong.json](./33568-wolfsong.json) |
 | Wolfsschanze: Operation Götterdämmerung | 421585 | [421585-wolfsschanze-operation-gotterdammerung.json](./421585-wolfsschanze-operation-gotterdammerung.json) |
 | Wolfstar Adventures in the Inu System | 213405 | [213405-wolfstar-adventures-in-the-inu-system.json](./213405-wolfstar-adventures-in-the-inu-system.json) |
 | Wolfstride: Golden God Edition | 186364 | [186364-wolfstride-golden-god-edition.json](./186364-wolfstride-golden-god-edition.json) |
