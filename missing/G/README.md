@@ -4947,7 +4947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gigabot Run | 365233 | [365233-gigabot-run.json](./365233-gigabot-run.json) |
 | Gigabuster | 112454 | [112454-gigabuster.json](./112454-gigabuster.json) |
 | Gigachad Survivals | 253084 | [253084-gigachad-survivals.json](./253084-gigachad-survivals.json) |
-| Gigachess | 34128 | [34128-gigachess.json](./34128-gigachess.json) |
 | Gigachess: Brilliant Blitz Level Pack | 166224 | [166224-gigachess-brilliant-blitz-level-pack.json](./166224-gigachess-brilliant-blitz-level-pack.json) |
 | Gigachomp | 421844 | [421844-gigachomp.json](./421844-gigachomp.json) |
 | Gigacrab: Getting Over The Meme | 330123 | [330123-gigacrab-getting-over-the-meme.json](./330123-gigacrab-getting-over-the-meme.json) |
@@ -9414,6 +9413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Granny: Chapter Two | 127767 | [127767-granny-chapter-two.json](./127767-granny-chapter-two.json) |
 | Granny: Chapter Two Reworked | 423746 | [423746-granny-chapter-two-reworked.json](./423746-granny-chapter-two-reworked.json) |
 | Granny: Escape Together | 324118 | [324118-granny-escape-together.json](./324118-granny-escape-together.json) |
+| Granny: Legacy | 423737 | [423737-granny-legacy.json](./423737-granny-legacy.json) |
 | Granny: Recaptured | 423491 | [423491-granny-recaptured.json](./423491-granny-recaptured.json) |
 | Granny's Garden | 11848 | [11848-grannys-garden.json](./11848-grannys-garden.json) |
 | Granny's Gotcha | 343414 | [343414-grannys-gotcha.json](./343414-grannys-gotcha.json) |
