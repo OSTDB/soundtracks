@@ -2338,7 +2338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unending Aqua | 405732 | [405732-unending-aqua.json](./405732-unending-aqua.json) |
 | UnEnding Bloody Call | 218276 | [218276-unending-bloody-call.json](./218276-unending-bloody-call.json) |
 | Unending Dawn | 298846 | [298846-unending-dawn.json](./298846-unending-dawn.json) |
-| Unending Galaxy | 33590 | [33590-unending-galaxy.json](./33590-unending-galaxy.json) |
 | Unending War: Grand-Strategy Chess | 163681 | [163681-unending-war-grand-strategy-chess.json](./163681-unending-war-grand-strategy-chess.json) |
 | Unepic | 3018 | [3018-unepic.json](./3018-unepic.json) |
 | UnEpic: Collector's Edition | 166178 | [166178-unepic-collectors-edition.json](./166178-unepic-collectors-edition.json) |
@@ -2447,7 +2446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unguided Order | 379032 | [379032-unguided-order.json](./379032-unguided-order.json) |
 | Ungus | 229659 | [229659-ungus.json](./229659-ungus.json) |
 | Unhack | 35978 | [35978-unhack.json](./35978-unhack.json) |
-| Unhack 2 | 33530 | [33530-unhack-2.json](./33530-unhack-2.json) |
 | Unhack: Destruction | 172365 | [172365-unhack-destruction.json](./172365-unhack-destruction.json) |
 | Unhackable | 226581 | [226581-unhackable.json](./226581-unhackable.json) |
 | Unhallowed | 256834 | [256834-unhallowed.json](./256834-unhallowed.json) |
