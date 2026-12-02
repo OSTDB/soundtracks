@@ -462,6 +462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ocean City Killer | 353978 | [353978-ocean-city-killer.json](./353978-ocean-city-killer.json) |
 | Ocean City Racing | 10636 | [10636-ocean-city-racing.json](./10636-ocean-city-racing.json) |
 | Ocean Classics Volume 1 | 109909 | [109909-ocean-classics-volume-1.json](./109909-ocean-classics-volume-1.json) |
+| Ocean Cleaner Idle | 432277 | [432277-ocean-cleaner-idle.json](./432277-ocean-cleaner-idle.json) |
 | Ocean Commander | 51016 | [51016-ocean-commander.json](./51016-ocean-commander.json) |
 | Ocean Conqueror | 54625 | [54625-ocean-conqueror.json](./54625-ocean-conqueror.json) |
 | Ocean Current Punk | 190845 | [190845-ocean-current-punk.json](./190845-ocean-current-punk.json) |
@@ -4630,6 +4631,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ordinary Heroes | 347937 | [347937-ordinary-heroes.json](./347937-ordinary-heroes.json) |
 | Ordinary Human Game | 164653 | [164653-ordinary-human-game.json](./164653-ordinary-human-game.json) |
 | Ordinary Oddness | 425220 | [425220-ordinary-oddness.json](./425220-ordinary-oddness.json) |
+| Ordinary People | 432278 | [432278-ordinary-people.json](./432278-ordinary-people.json) |
 | Ordinary Rooms | 253237 | [253237-ordinary-rooms.json](./253237-ordinary-rooms.json) |
 | Ordinary Stickman Goes For A Walk | 289245 | [289245-ordinary-stickman-goes-for-a-walk.json](./289245-ordinary-stickman-goes-for-a-walk.json) |
 | Ordinary Suspects | 418211 | [418211-ordinary-suspects.json](./418211-ordinary-suspects.json) |
@@ -5173,6 +5175,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otaku's Adventure | 118355 | [118355-otakus-adventure.json](./118355-otakus-adventure.json) |
 | Otaku's Adventure: The World Just Keeps Turning | 299119 | [299119-otakus-adventure-the-world-just-keeps-turning.json](./299119-otakus-adventure-the-world-just-keeps-turning.json) |
 | Otaku's Challenge | 367628 | [367628-otakus-challenge.json](./367628-otakus-challenge.json) |
+| Otaku's Dream: Tidy Up | 432270 | [432270-otakus-dream-tidy-up.json](./432270-otakus-dream-tidy-up.json) |
 | Otaku's Rage: Waifu Strikes Back | 144368 | [144368-otakus-rage-waifu-strikes-back.json](./144368-otakus-rage-waifu-strikes-back.json) |
 | Otakus Don't Want to Fall in Love | 303295 | [303295-otakus-dont-want-to-fall-in-love.json](./303295-otakus-dont-want-to-fall-in-love.json) |
 | Otar Island | 380769 | [380769-otar-island.json](./380769-otar-island.json) |
@@ -6508,6 +6511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overnight | 340122 | [340122-overnight.json](./340122-overnight.json) |
 | OverNight | 207512 | [207512-overnight.json](./207512-overnight.json) |
 | Overnight 2: Reboot | 370084 | [370084-overnight-2-reboot.json](./370084-overnight-2-reboot.json) |
+| Overnight Cleaning Duty | 432491 | [432491-overnight-cleaning-duty.json](./432491-overnight-cleaning-duty.json) |
 | Overnight Interview | 376024 | [376024-overnight-interview.json](./376024-overnight-interview.json) |
 | Overnight Tea | 314819 | [314819-overnight-tea.json](./314819-overnight-tea.json) |
 | Overnight Watch | 311589 | [311589-overnight-watch.json](./311589-overnight-watch.json) |
