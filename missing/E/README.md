@@ -427,7 +427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth Seeker | 4829 | [4829-earth-seeker.json](./4829-earth-seeker.json) |
 | Earth Shaker | 46042 | [46042-earth-shaker.json](./46042-earth-shaker.json) |
 | Earth Simulator | 427724 | [427724-earth-simulator.json](./427724-earth-simulator.json) |
-| Earth Space Colonies | 33646 | [33646-earth-space-colonies.json](./33646-earth-space-colonies.json) |
 | Earth Space Defenders | 373211 | [373211-earth-space-defenders.json](./373211-earth-space-defenders.json) |
 | Earth Special Forces | 95036 | [95036-earth-special-forces.json](./95036-earth-special-forces.json) |
 | Earth Taken | 362339 | [362339-earth-taken.json](./362339-earth-taken.json) |
@@ -926,7 +925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echo Signal | 329101 | [329101-echo-signal.json](./329101-echo-signal.json) |
 | Echo Stalker | 425408 | [425408-echo-stalker.json](./425408-echo-stalker.json) |
 | Echo Storm | 238473 | [238473-echo-storm.json](./238473-echo-storm.json) |
-| Echo Tokyo: Phoenix | 33788 | [33788-echo-tokyo-phoenix.json](./33788-echo-tokyo-phoenix.json) |
 | Echo Tokyo: Reaper | 75757 | [75757-echo-tokyo-reaper.json](./75757-echo-tokyo-reaper.json) |
 | Echo Tower | 395535 | [395535-echo-tower.json](./395535-echo-tower.json) |
 | Echo VR | 141378 | [141378-echo-vr.json](./141378-echo-vr.json) |
@@ -3352,7 +3350,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elysium Skies | 285711 | [285711-elysium-skies.json](./285711-elysium-skies.json) |
 | Elysium Trials | 257801 | [257801-elysium-trials.json](./257801-elysium-trials.json) |
 | Elysium VR | 103358 | [103358-elysium-vr.json](./103358-elysium-vr.json) |
-| Elysium: Blood Games | 33828 | [33828-elysium-blood-games.json](./33828-elysium-blood-games.json) |
 | Elysium: Blue Den Mansion | 410488 | [410488-elysium-blue-den-mansion.json](./410488-elysium-blue-den-mansion.json) |
 | Elysium's Curse | 257352 | [257352-elysiums-curse.json](./257352-elysiums-curse.json) |
 | Elzypon | 386909 | [386909-elzypon.json](./386909-elzypon.json) |
@@ -3831,7 +3828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire of the Ants: Limited Edition | 291541 | [291541-empire-of-the-ants-limited-edition.json](./291541-empire-of-the-ants-limited-edition.json) |
 | Empire of the Dead Souls | 93748 | [93748-empire-of-the-dead-souls.json](./93748-empire-of-the-dead-souls.json) |
 | Empire of the Fallen Steel | 37388 | [37388-empire-of-the-fallen-steel.json](./37388-empire-of-the-fallen-steel.json) |
-| Empire of the Gods | 33662 | [33662-empire-of-the-gods.json](./33662-empire-of-the-gods.json) |
 | Empire of the Golden Witch | 277241 | [277241-empire-of-the-golden-witch.json](./277241-empire-of-the-golden-witch.json) |
 | Empire of the Insects | 350011 | [350011-empire-of-the-insects.json](./350011-empire-of-the-insects.json) |
 | Empire of the Over-Mind | 18470 | [18470-empire-of-the-over-mind.json](./18470-empire-of-the-over-mind.json) |
@@ -4223,7 +4219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endangered | 32077 | [32077-endangered.json](./32077-endangered.json) |
 | Endangered Proposition | 119599 | [119599-endangered-proposition.json](./119599-endangered-proposition.json) |
 | Endarchy | 327340 | [327340-endarchy.json](./327340-endarchy.json) |
-| Endciv | 33502 | [33502-endciv.json](./33502-endciv.json) |
 | EndCycle | 56833 | [56833-endcycle.json](./56833-endcycle.json) |
 | Endeavor | 188622 | [188622-endeavor.json](./188622-endeavor.json) |
 | Endeavor | 228677 | [228677-endeavor.json](./228677-endeavor.json) |
@@ -5092,10 +5087,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Environmental Station Alpha | 18076 | [18076-environmental-station-alpha.json](./18076-environmental-station-alpha.json) |
 | EnvironmentZ | 374724 | [374724-environmentz.json](./374724-environmentz.json) |
 | Envoy | 265360 | [265360-envoy.json](./265360-envoy.json) |
-| Envoy | 33413 | [33413-envoy.json](./33413-envoy.json) |
 | Envoy 2 | 33367 | [33367-envoy-2.json](./33367-envoy-2.json) |
 | Envoy of Nezphere | 105309 | [105309-envoy-of-nezphere.json](./105309-envoy-of-nezphere.json) |
-| Envy the Dead | 33227 | [33227-envy-the-dead.json](./33227-envy-the-dead.json) |
 | Envyus | 269967 | [269967-envyus.json](./269967-envyus.json) |
 | Enworden | 211713 | [211713-enworden.json](./211713-enworden.json) |
 | Enyla X | 149598 | [149598-enyla-x.json](./149598-enyla-x.json) |
@@ -6601,7 +6594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape: Mall | 372025 | [372025-escape-mall.json](./372025-escape-mall.json) |
 | Escape: Mouse Gun | 126236 | [126236-escape-mouse-gun.json](./126236-escape-mouse-gun.json) |
 | Escape: Secret of the Hidden Room - The Collaborator | 108008 | [108008-escape-secret-of-the-hidden-room-the-collaborator.json](./108008-escape-secret-of-the-hidden-room-the-collaborator.json) |
-| Escape: Sierra Leone | 33570 | [33570-escape-sierra-leone.json](./33570-escape-sierra-leone.json) |
 | Escape: Site-13 | 211065 | [211065-escape-site-13.json](./211065-escape-site-13.json) |
 | Escape: Small Laboratory | 224055 | [224055-escape-small-laboratory.json](./224055-escape-small-laboratory.json) |
 | Escape: The Brother's Saloon | 156821 | [156821-escape-the-brothers-saloon.json](./156821-escape-the-brothers-saloon.json) |
