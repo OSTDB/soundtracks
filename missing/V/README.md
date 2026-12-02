@@ -2693,7 +2693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Villion:Code | 387425 | [387425-villion-code.json](./387425-villion-code.json) |
 | Villnoire | 143562 | [143562-villnoire.json](./143562-villnoire.json) |
 | Villwars | 203575 | [203575-villwars.json](./203575-villwars.json) |
-| Vilmonic | 33104 | [33104-vilmonic.json](./33104-vilmonic.json) |
 | Vilomah | 215672 | [215672-vilomah.json](./215672-vilomah.json) |
 | Vilovejets | 413657 | [413657-vilovejets.json](./413657-vilovejets.json) |
 | Vilset | 137607 | [137607-vilset.json](./137607-vilset.json) |
@@ -3435,7 +3434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vista Quest 2 | 418083 | [418083-vista-quest-2.json](./418083-vista-quest-2.json) |
 | Vista Quest Pocket | 419274 | [419274-vista-quest-pocket.json](./419274-vista-quest-pocket.json) |
 | Vista World | 244372 | [244372-vista-world.json](./244372-vista-world.json) |
-| Vistascapes VR | 32891 | [32891-vistascapes-vr.json](./32891-vistascapes-vr.json) |
 | Visual DOS 2024 | 364528 | [364528-visual-dos-2024.json](./364528-visual-dos-2024.json) |
 | Visual DOS: Integer Overflow | 364520 | [364520-visual-dos-integer-overflow.json](./364520-visual-dos-integer-overflow.json) |
 | Visual echoes | 183941 | [183941-visual-echoes.json](./183941-visual-echoes.json) |
@@ -4417,7 +4415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Atlantis Search: with Deep Diving | 157008 | [157008-vr-atlantis-search-with-deep-diving.json](./157008-vr-atlantis-search-with-deep-diving.json) |
 | VR Audio Visualizer | 29304 | [29304-vr-audio-visualizer.json](./29304-vr-audio-visualizer.json) |
 | VR Balloon Flying over Tokyo and Hokkaido | 154765 | [154765-vr-balloon-flying-over-tokyo-and-hokkaido.json](./154765-vr-balloon-flying-over-tokyo-and-hokkaido.json) |
-| VR Baseball - Home Run Competition | 33105 | [33105-vr-baseball-home-run-competition.json](./33105-vr-baseball-home-run-competition.json) |
 | VR Baseball 2000 | 62254 | [62254-vr-baseball-2000.json](./62254-vr-baseball-2000.json) |
 | VR Baseball 99 | 44931 | [44931-vr-baseball-99.json](./44931-vr-baseball-99.json) |
 | VR Basketball Hoops | 148686 | [148686-vr-basketball-hoops.json](./148686-vr-basketball-hoops.json) |
@@ -4792,7 +4789,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vroom: Aerie | 19052 | [19052-vroom-aerie.json](./19052-vroom-aerie.json) |
 | Vroom! | 165215 | [165215-vroom.json](./165215-vroom.json) |
 | Vroomies | 296734 | [296734-vroomies.json](./296734-vroomies.json) |
-| Vroomist | 32915 | [32915-vroomist.json](./32915-vroomist.json) |
 | Vroomity Loops | 429592 | [429592-vroomity-loops.json](./429592-vroomity-loops.json) |
 | VRosty | 258363 | [258363-vrosty.json](./258363-vrosty.json) |
 | vRotors Be There | 133601 | [133601-vrotors-be-there.json](./133601-vrotors-be-there.json) |
