@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T03:35:54.514Z",
-  "total_soundtracks": 4008,
+  "generated_at": "2026-12-02T04:15:54.977Z",
+  "total_soundtracks": 4009,
   "games": [
     {
       "igdb_id": 292844,
@@ -20367,6 +20367,20 @@
         {
           "album_name": "Hindsight (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/78sSOiloma6fjo59VkRDRM",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 34060,
+      "game_name": "Hiragana Pixel Party",
+      "game_url": "https://ostdb.net/games/hiragana-pixel-party",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273233e8b7e718e9e4b53c85e86",
+      "albums": [
+        {
+          "album_name": "Hiragana Pixel Party (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2WjGdnGxHr74c4IIA6dVqN",
           "apple_music_url": "",
           "album_link_url": ""
         }
