@@ -3528,7 +3528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emeraldium | 294207 | [294207-emeraldium.json](./294207-emeraldium.json) |
 | Emerge | 262710 | [262710-emerge.json](./262710-emerge.json) |
 | Emerge | 342631 | [342631-emerge.json](./342631-emerge.json) |
-| Emerge: Cities of the Apocalypse | 33136 | [33136-emerge-cities-of-the-apocalypse.json](./33136-emerge-cities-of-the-apocalypse.json) |
 | Emergence | 130878 | [130878-emergence.json](./130878-emergence.json) |
 | Emergency | 249915 | [249915-emergency.json](./249915-emergency.json) |
 | Emergency | 346073 | [346073-emergency.json](./346073-emergency.json) |
@@ -3547,7 +3546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emergency Ambulance Simulator 2013 | 137549 | [137549-emergency-ambulance-simulator-2013.json](./137549-emergency-ambulance-simulator-2013.json) |
 | Emergency Buddies | 412685 | [412685-emergency-buddies.json](./412685-emergency-buddies.json) |
 | Emergency Call 112: KEF - Das Kleineinsatzfahrzeug | 170724 | [170724-emergency-call-112-kef-das-kleineinsatzfahrzeug.json](./170724-emergency-call-112-kef-das-kleineinsatzfahrzeug.json) |
-| Emergency Call 112: The Fire Fighting Simulation | 32829 | [32829-emergency-call-112-the-fire-fighting-simulation.json](./32829-emergency-call-112-the-fire-fighting-simulation.json) |
 | Emergency Call 112: The Fire Fighting Simulation 2 | 144936 | [144936-emergency-call-112-the-fire-fighting-simulation-2.json](./144936-emergency-call-112-the-fire-fighting-simulation-2.json) |
 | Emergency Call 112: The Fire Fighting Simulation 2 - The Swap Body Vehicle | 315608 | [315608-emergency-call-112-the-fire-fighting-simulation-2-the-swap-body-vehicle.json](./315608-emergency-call-112-the-fire-fighting-simulation-2-the-swap-body-vehicle.json) |
 | Emergency Call 112: The Fire Fighting Simulation 2 - Volunteer Firefighters | 315605 | [315605-emergency-call-112-the-fire-fighting-simulation-2-volunteer-firefighters.json](./315605-emergency-call-112-the-fire-fighting-simulation-2-volunteer-firefighters.json) |
