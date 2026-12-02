@@ -4723,6 +4723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadliest Warrior: Legends | 21080 | [21080-deadliest-warrior-legends.json](./21080-deadliest-warrior-legends.json) |
 | Deadliest Warrior: The Game | 67092 | [67092-deadliest-warrior-the-game.json](./67092-deadliest-warrior-the-game.json) |
 | Deadlight | 2354 | [2354-deadlight.json](./2354-deadlight.json) |
+| Deadlight: A Zombie Chronicle | 432266 | [432266-deadlight-a-zombie-chronicle.json](./432266-deadlight-a-zombie-chronicle.json) |
 | Deadlight: Director's Cut | 19454 | [19454-deadlight-directors-cut.json](./19454-deadlight-directors-cut.json) |
 | Deadlike | 345618 | [345618-deadlike.json](./345618-deadlike.json) |
 | Deadline | 154318 | [154318-deadline.json](./154318-deadline.json) |
@@ -4892,6 +4893,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadly Voltage: Rise of the Invincible | 52866 | [52866-deadly-voltage-rise-of-the-invincible.json](./52866-deadly-voltage-rise-of-the-invincible.json) |
 | Deadly Voyage | 429047 | [429047-deadly-voyage.json](./429047-deadly-voyage.json) |
 | Deadly Way | 151004 | [151004-deadly-way.json](./151004-deadly-way.json) |
+| Deadly, Round | 432093 | [432093-deadly-round.json](./432093-deadly-round.json) |
 | Deadman Diaries | 197848 | [197848-deadman-diaries.json](./197848-deadman-diaries.json) |
 | Deadman's Cross | 52181 | [52181-deadmans-cross.json](./52181-deadmans-cross.json) |
 | Deadnaut: Signal Lost | 207677 | [207677-deadnaut-signal-lost.json](./207677-deadnaut-signal-lost.json) |
@@ -8008,6 +8010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depthbound Descent | 403793 | [403793-depthbound-descent.json](./403793-depthbound-descent.json) |
 | Depthcharge | 18609 | [18609-depthcharge.json](./18609-depthcharge.json) |
 | DepthLess | 349450 | [349450-depthless.json](./349450-depthless.json) |
+| Depthline | 432258 | [432258-depthline.json](./432258-depthline.json) |
 | DepthMera | 55511 | [55511-depthmera.json](./55511-depthmera.json) |
 | Depthqvr Aqua | 174038 | [174038-depthqvr-aqua.json](./174038-depthqvr-aqua.json) |
 | Depthris | 263973 | [263973-depthris.json](./263973-depthris.json) |
@@ -10275,6 +10278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Die Last | 295068 | [295068-die-last.json](./295068-die-last.json) |
 | Die Legende der Wikinger | 91397 | [91397-die-legende-der-wikinger.json](./91397-die-legende-der-wikinger.json) |
 | Die Legende von Saya - Befehl aus der Dunkelheit | 128454 | [128454-die-legende-von-saya-befehl-aus-der-dunkelheit.json](./128454-die-legende-von-saya-befehl-aus-der-dunkelheit.json) |
+| Die Legende von Shinvara | 432271 | [432271-die-legende-von-shinvara.json](./432271-die-legende-von-shinvara.json) |
 | Die letzte Schlacht der Elfen | 88953 | [88953-die-letzte-schlacht-der-elfen.json](./88953-die-letzte-schlacht-der-elfen.json) |
 | Die Like a Hero | 153891 | [153891-die-like-a-hero.json](./153891-die-like-a-hero.json) |
 | Die Meeple | 416777 | [416777-die-meeple.json](./416777-die-meeple.json) |
@@ -14605,6 +14609,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Pause Game! | 389988 | [389988-dont-pause-game.json](./389988-dont-pause-game.json) |
 | Don't Pee | 285411 | [285411-dont-pee.json](./285411-dont-pee.json) |
 | Don't Pee in the Tub | 78565 | [78565-dont-pee-in-the-tub.json](./78565-dont-pee-in-the-tub.json) |
+| Don't Pick Me Up | 432166 | [432166-dont-pick-me-up.json](./432166-dont-pick-me-up.json) |
 | Don't Pick Up | 418095 | [418095-dont-pick-up.json](./418095-dont-pick-up.json) |
 | Don't Pick Up Stray Aliens | 409002 | [409002-dont-pick-up-stray-aliens.json](./409002-dont-pick-up-stray-aliens.json) |
 | Don't Play Breakout Deluxe | 373480 | [373480-dont-play-breakout-deluxe.json](./373480-dont-play-breakout-deluxe.json) |
@@ -15939,6 +15944,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dotto Botto | 192218 | [192218-dotto-botto.json](./192218-dotto-botto.json) |
 | Dottori-kun | 40099 | [40099-dottori-kun.json](./40099-dottori-kun.json) |
 | Dotty | 265692 | [265692-dotty.json](./265692-dotty.json) |
+| Dotty.exe | 432242 | [432242-dotty-exe.json](./432242-dotty-exe.json) |
 | Dotu | 330110 | [330110-dotu.json](./330110-dotu.json) |
 | DotX | 110633 | [110633-dotx.json](./110633-dotx.json) |
 | Dotzz | 26536 | [26536-dotzz.json](./26536-dotzz.json) |
