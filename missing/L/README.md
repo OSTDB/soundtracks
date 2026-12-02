@@ -773,7 +773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lamia 1999 | 123022 | [123022-lamia-1999.json](./123022-lamia-1999.json) |
 | Lamia Must Die | 34902 | [34902-lamia-must-die.json](./34902-lamia-must-die.json) |
 | Lamia's Bambina | 240783 | [240783-lamias-bambina.json](./240783-lamias-bambina.json) |
-| Lamia's Game Room | 33724 | [33724-lamias-game-room.json](./33724-lamias-game-room.json) |
 | Lamia's Plan | 154893 | [154893-lamias-plan.json](./154893-lamias-plan.json) |
 | Lamina | 184259 | [184259-lamina.json](./184259-lamina.json) |
 | Lamina Bruise | 293040 | [293040-lamina-bruise.json](./293040-lamina-bruise.json) |
@@ -1570,7 +1569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Helion | 317863 | [317863-last-helion.json](./317863-last-helion.json) |
 | Last Hero | 196430 | [196430-last-hero.json](./196430-last-hero.json) |
 | Last Heroes | 35248 | [35248-last-heroes.json](./35248-last-heroes.json) |
-| Last Heroes 2 | 33695 | [33695-last-heroes-2.json](./33695-last-heroes-2.json) |
 | Last Heroes 3 | 18643 | [18643-last-heroes-3.json](./18643-last-heroes-3.json) |
 | Last Heroes 4 | 29167 | [29167-last-heroes-4.json](./29167-last-heroes-4.json) |
 | Last Hit Titan | 337476 | [337476-last-hit-titan.json](./337476-last-hit-titan.json) |
@@ -2730,7 +2728,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leave | 419910 | [419910-leave.json](./419910-leave.json) |
 | Leave a Light | 211907 | [211907-leave-a-light.json](./211907-leave-a-light.json) |
 | Leave Home | 91518 | [91518-leave-home.json](./91518-leave-home.json) |
-| Leave Me Alone: A Trip to Hell | 33497 | [33497-leave-me-alone-a-trip-to-hell.json](./33497-leave-me-alone-a-trip-to-hell.json) |
 | Leave Me Alone! | 177953 | [177953-leave-me-alone.json](./177953-leave-me-alone.json) |
 | Leave Me Alone! | 427733 | [427733-leave-me-alone.json](./427733-leave-me-alone.json) |
 | Leave No One Behind: la Drang | 152994 | [152994-leave-no-one-behind-la-drang.json](./152994-leave-no-one-behind-la-drang.json) |
@@ -2940,7 +2937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy of the Ark: The Long Awakening | 410014 | [410014-legacy-of-the-ark-the-long-awakening.json](./410014-legacy-of-the-ark-the-long-awakening.json) |
 | Legacy of the Beast | 107276 | [107276-legacy-of-the-beast.json](./107276-legacy-of-the-beast.json) |
 | Legacy of the Dragonborn | 356218 | [356218-legacy-of-the-dragonborn.json](./356218-legacy-of-the-dragonborn.json) |
-| Legacy of the Elder Star | 33555 | [33555-legacy-of-the-elder-star.json](./33555-legacy-of-the-elder-star.json) |
 | Legacy of the Fiend | 430299 | [430299-legacy-of-the-fiend.json](./430299-legacy-of-the-fiend.json) |
 | Legacy Of The Legends | 252191 | [252191-legacy-of-the-legends.json](./252191-legacy-of-the-legends.json) |
 | Legacy of the Pact | 230877 | [230877-legacy-of-the-pact.json](./230877-legacy-of-the-pact.json) |
@@ -5555,7 +5551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Light Quest | 89793 | [89793-light-quest.json](./89793-light-quest.json) |
 | Light Rangers: Mending the Maniac Madness | 209406 | [209406-light-rangers-mending-the-maniac-madness.json](./209406-light-rangers-mending-the-maniac-madness.json) |
 | Light Reforged | 302553 | [302553-light-reforged.json](./302553-light-reforged.json) |
-| Light Repair Team #4 | 33498 | [33498-light-repair-team-4.json](./33498-light-repair-team-4.json) |
 | Light Rider | 108427 | [108427-light-rider.json](./108427-light-rider.json) |
 | Light Runner | 107083 | [107083-light-runner.json](./107083-light-runner.json) |
 | Light Shinobi | 185479 | [185479-light-shinobi.json](./185479-light-shinobi.json) |
@@ -7276,7 +7271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Venture | 299586 | [299586-little-venture.json](./299586-little-venture.json) |
 | Little Viking | 197745 | [197745-little-viking.json](./197745-little-viking.json) |
 | Little Voyagers: Study Sessions | 427891 | [427891-little-voyagers-study-sessions.json](./427891-little-voyagers-study-sessions.json) |
-| Little Walker | 33388 | [33388-little-walker.json](./33388-little-walker.json) |
 | Little War Online | 58713 | [58713-little-war-online.json](./58713-little-war-online.json) |
 | Little Warlings | 181763 | [181763-little-warlings.json](./181763-little-warlings.json) |
 | Little Warlock | 114664 | [114664-little-warlock.json](./114664-little-warlock.json) |
@@ -10953,7 +10947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LudoNarraCon Supporter Pack featuring Cyrano | 146052 | [146052-ludonarracon-supporter-pack-featuring-cyrano.json](./146052-ludonarracon-supporter-pack-featuring-cyrano.json) |
 | Ludopolis | 119984 | [119984-ludopolis.json](./119984-ludopolis.json) |
 | LudoRace | 311016 | [311016-ludorace.json](./311016-ludorace.json) |
-| Ludoria | 33778 | [33778-ludoria.json](./33778-ludoria.json) |
 | Ludoversity: A Spanish Adventure | 109966 | [109966-ludoversity-a-spanish-adventure.json](./109966-ludoversity-a-spanish-adventure.json) |
 | Ludu | 26491 | [26491-ludu.json](./26491-ludu.json) |
 | Ludum Creare | 176981 | [176981-ludum-creare.json](./176981-ludum-creare.json) |
@@ -11570,7 +11563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lupin the Third Part III: Jigoku no Kyuushutsu Sakusen | 349409 | [349409-lupin-the-third-part-iii-jigoku-no-kyuushutsu-sakusen.json](./349409-lupin-the-third-part-iii-jigoku-no-kyuushutsu-sakusen.json) |
 | Lupin the Third Part III: Sanjou! Kogane no Ude | 349411 | [349411-lupin-the-third-part-iii-sanjou-kogane-no-ude.json](./349411-lupin-the-third-part-iii-sanjou-kogane-no-ude.json) |
 | Lupin the Third: Cagliostro no Shiro | 66204 | [66204-lupin-the-third-cagliostro-no-shiro.json](./66204-lupin-the-third-cagliostro-no-shiro.json) |
-| Lupinball | 33847 | [33847-lupinball.json](./33847-lupinball.json) |
 | Lupiton's Wonder Palette | 66245 | [66245-lupitons-wonder-palette.json](./66245-lupitons-wonder-palette.json) |
 | Lupo Alberto: The VideoGame | 98958 | [98958-lupo-alberto-the-videogame.json](./98958-lupo-alberto-the-videogame.json) |
 | Lupos Adventure | 85712 | [85712-lupos-adventure.json](./85712-lupos-adventure.json) |
