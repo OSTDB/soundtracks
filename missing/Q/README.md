@@ -876,7 +876,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quell Logic Collection | 15816 | [15816-quell-logic-collection.json](./15816-quell-logic-collection.json) |
 | Quell Memento | 15743 | [15743-quell-memento.json](./15743-quell-memento.json) |
 | Quell the Disaster | 289272 | [289272-quell-the-disaster.json](./289272-quell-the-disaster.json) |
-| Quell Zen | 32836 | [32836-quell-zen.json](./32836-quell-zen.json) |
 | Quemarropa | 402341 | [402341-quemarropa.json](./402341-quemarropa.json) |
 | Quench | 106138 | [106138-quench.json](./106138-quench.json) |
 | QuentBlast | 218666 | [218666-quentblast.json](./218666-quentblast.json) |
@@ -1455,6 +1454,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quotle | 321113 | [321113-quotle.json](./321113-quotle.json) |
 | QuoVadis | 125792 | [125792-quovadis.json](./125792-quovadis.json) |
 | QuoVadis 2: Wakusei Kyoushuu Ovan Rei | 123631 | [123631-quovadis-2-wakusei-kyoushuu-ovan-rei.json](./123631-quovadis-2-wakusei-kyoushuu-ovan-rei.json) |
+| QuoVadis: Iberukatsu Seneki | 419716 | [419716-quovadis-iberukatsu-seneki.json](./419716-quovadis-iberukatsu-seneki.json) |
 | Quraish | 191688 | [191688-quraish.json](./191688-quraish.json) |
 | Qurare: Magic Library | 19605 | [19605-qurare-magic-library.json](./19605-qurare-magic-library.json) |
 | Quriocity | 221073 | [221073-quriocity.json](./221073-quriocity.json) |
