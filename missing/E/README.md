@@ -1553,7 +1553,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eeeek Abyss | 235811 | [235811-eeeek-abyss.json](./235811-eeeek-abyss.json) |
 | Eek! The Cat | 42613 | [42613-eek-the-cat.json](./42613-eek-the-cat.json) |
 | EEK3 Virtual Show Floor | 145630 | [145630-eek3-virtual-show-floor.json](./145630-eek3-virtual-show-floor.json) |
-| Eekeemoo - Splinters of the Dark Shard | 34172 | [34172-eekeemoo-splinters-of-the-dark-shard.json](./34172-eekeemoo-splinters-of-the-dark-shard.json) |
 | EekoWorld | 234400 | [234400-eekoworld.json](./234400-eekoworld.json) |
 | Eekscape: Everyone Panic! | 417021 | [417021-eekscape-everyone-panic.json](./417021-eekscape-everyone-panic.json) |
 | Eel Game | 361295 | [361295-eel-game.json](./361295-eel-game.json) |
@@ -2612,7 +2611,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elemensional Rift | 123261 | [123261-elemensional-rift.json](./123261-elemensional-rift.json) |
 | Elemensional Rift | 380311 | [380311-elemensional-rift.json](./380311-elemensional-rift.json) |
 | Element | 339732 | [339732-element.json](./339732-element.json) |
-| Element | 33996 | [33996-element.json](./33996-element.json) |
 | Element Are We | 275348 | [275348-element-are-we.json](./275348-element-are-we.json) |
 | Element Battle Royale | 286793 | [286793-element-battle-royale.json](./286793-element-battle-royale.json) |
 | Element Cattos | 377361 | [377361-element-cattos.json](./377361-element-cattos.json) |
@@ -3063,7 +3061,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elite Status: Platinum Concierge | 253301 | [253301-elite-status-platinum-concierge.json](./253301-elite-status-platinum-concierge.json) |
 | Elite Tanks | 139414 | [139414-elite-tanks.json](./139414-elite-tanks.json) |
 | Elite Trials | 96778 | [96778-elite-trials.json](./96778-elite-trials.json) |
-| Elite vs. Freedom | 34014 | [34014-elite-vs-freedom.json](./34014-elite-vs-freedom.json) |
 | Elite Warriors: Vietnam | 23786 | [23786-elite-warriors-vietnam.json](./23786-elite-warriors-vietnam.json) |
 | Elite X: Street Racer | 282842 | [282842-elite-x-street-racer.json](./282842-elite-x-street-racer.json) |
 | Elite: Dangerous - Arena | 58355 | [58355-elite-dangerous-arena.json](./58355-elite-dangerous-arena.json) |
@@ -3681,7 +3678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emme Saves the Galaxy | 260204 | [260204-emme-saves-the-galaxy.json](./260204-emme-saves-the-galaxy.json) |
 | Emmensity | 356639 | [356639-emmensity.json](./356639-emmensity.json) |
 | Emmerdale DVD Game | 315194 | [315194-emmerdale-dvd-game.json](./315194-emmerdale-dvd-game.json) |
-| Emmerholt: Prologue | 33998 | [33998-emmerholt-prologue.json](./33998-emmerholt-prologue.json) |
 | Emmitt Smith Football | 42559 | [42559-emmitt-smith-football.json](./42559-emmitt-smith-football.json) |
 | Emmy II | 62195 | [62195-emmy-ii.json](./62195-emmy-ii.json) |
 | Emmy: The Funny Game | 62196 | [62196-emmy-the-funny-game.json](./62196-emmy-the-funny-game.json) |
@@ -5553,7 +5549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Era of Darkness | 287735 | [287735-era-of-darkness.json](./287735-era-of-darkness.json) |
 | Era of Defense | 157509 | [157509-era-of-defense.json](./157509-era-of-defense.json) |
 | Era of Legends | 125897 | [125897-era-of-legends.json](./125897-era-of-legends.json) |
-| Era of Majesty | 34198 | [34198-era-of-majesty.json](./34198-era-of-majesty.json) |
 | Era of Miracles | 124167 | [124167-era-of-miracles.json](./124167-era-of-miracles.json) |
 | Era of Newborns | 113190 | [113190-era-of-newborns.json](./113190-era-of-newborns.json) |
 | Era of Samurai: Code of Love | 163356 | [163356-era-of-samurai-code-of-love.json](./163356-era-of-samurai-code-of-love.json) |
