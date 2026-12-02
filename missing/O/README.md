@@ -300,6 +300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscura | 162841 | [162841-obscura.json](./162841-obscura.json) |
 | Obscura | 213178 | [213178-obscura.json](./213178-obscura.json) |
 | Obscura | 341492 | [341492-obscura.json](./341492-obscura.json) |
+| Obscura Index: Vault Zero | 426370 | [426370-obscura-index-vault-zero.json](./426370-obscura-index-vault-zero.json) |
 | Obscura Protocol | 333807 | [333807-obscura-protocol.json](./333807-obscura-protocol.json) |
 | Obscurant | 175520 | [175520-obscurant.json](./175520-obscurant.json) |
 | Obscurant | 195837 | [195837-obscurant.json](./195837-obscurant.json) |
@@ -536,6 +537,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oceanhorn: Chronos Dungeon | 142346 | [142346-oceanhorn-chronos-dungeon.json](./142346-oceanhorn-chronos-dungeon.json) |
 | Oceanhorn: Monster of Uncharted Seas | 18975 | [18975-oceanhorn-monster-of-uncharted-seas.json](./18975-oceanhorn-monster-of-uncharted-seas.json) |
 | Oceania: Sea Animals Kids Story, Coloring & Games | 95108 | [95108-oceania-sea-animals-kids-story-coloring-and-games.json](./95108-oceania-sea-animals-kids-story-coloring-and-games.json) |
+| Oceanic | 387433 | [387433-oceanic.json](./387433-oceanic.json) |
 | Oceanic Discoveries Duo | 271830 | [271830-oceanic-discoveries-duo.json](./271830-oceanic-discoveries-duo.json) |
 | Oceanic Rails | 370942 | [370942-oceanic-rails.json](./370942-oceanic-rails.json) |
 | Oceanides of the World's End: Legend of the Big-breasted Swimsuit Beauty Guardian | 344556 | [344556-oceanides-of-the-worlds-end-legend-of-the-big-breasted-swimsuit-beauty-guardian.json](./344556-oceanides-of-the-worlds-end-legend-of-the-big-breasted-swimsuit-beauty-guardian.json) |
@@ -2531,7 +2533,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Day for Ched | 10647 | [10647-one-day-for-ched.json](./10647-one-day-for-ched.json) |
 | One Day for Revenge | 104020 | [104020-one-day-for-revenge.json](./104020-one-day-for-revenge.json) |
 | One Day Hike | 298435 | [298435-one-day-hike.json](./298435-one-day-hike.json) |
-| One Day in London | 32931 | [32931-one-day-in-london.json](./32931-one-day-in-london.json) |
 | One Day in London: Chapter III | 167884 | [167884-one-day-in-london-chapter-iii.json](./167884-one-day-in-london-chapter-iii.json) |
 | One Day in London: Chapter IV | 167883 | [167883-one-day-in-london-chapter-iv.json](./167883-one-day-in-london-chapter-iv.json) |
 | One Day in London: Chapter V | 167885 | [167885-one-day-in-london-chapter-v.json](./167885-one-day-in-london-chapter-v.json) |
@@ -3715,6 +3716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oops, All Tanks! | 417987 | [417987-oops-all-tanks.json](./417987-oops-all-tanks.json) |
 | Oops, I said Yes?! | 239870 | [239870-oops-i-said-yes.json](./239870-oops-i-said-yes.json) |
 | Oops, No Floor! | 421179 | [421179-oops-no-floor.json](./421179-oops-no-floor.json) |
+| Oops! All Fortresses | 428756 | [428756-oops-all-fortresses.json](./428756-oops-all-fortresses.json) |
 | Oops! All Greyboxes! | 262548 | [262548-oops-all-greyboxes.json](./262548-oops-all-greyboxes.json) |
 | Oops! All Gyarus! | 294991 | [294991-oops-all-gyarus.json](./294991-oops-all-gyarus.json) |
 | Oops! All Keys | 214868 | [214868-oops-all-keys.json](./214868-oops-all-keys.json) |
@@ -5948,6 +5950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outer Frontier | 160128 | [160128-outer-frontier.json](./160128-outer-frontier.json) |
 | Outer Orbit Sushi | 36925 | [36925-outer-orbit-sushi.json](./36925-outer-orbit-sushi.json) |
 | Outer Outage | 265964 | [265964-outer-outage.json](./265964-outer-outage.json) |
+| Outer Pizza Delivery | 419693 | [419693-outer-pizza-delivery.json](./419693-outer-pizza-delivery.json) |
 | Outer Rangers | 422994 | [422994-outer-rangers.json](./422994-outer-rangers.json) |
 | Outer Rat | 143020 | [143020-outer-rat.json](./143020-outer-rat.json) |
 | Outer Ridge | 14506 | [14506-outer-ridge.json](./14506-outer-ridge.json) |
