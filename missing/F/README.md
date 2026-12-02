@@ -3869,7 +3869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Father: The Truth | 202565 | [202565-father-the-truth.json](./202565-father-the-truth.json) |
 | Father.io | 58074 | [58074-father-io.json](./58074-father-io.json) |
 | Father's Day Journey | 304270 | [304270-fathers-day-journey.json](./304270-fathers-day-journey.json) |
-| Father's Island | 33072 | [33072-fathers-island.json](./33072-fathers-island.json) |
 | Father's Love | 364983 | [364983-fathers-love.json](./364983-fathers-love.json) |
 | Fatherhood | 235564 | [235564-fatherhood.json](./235564-fatherhood.json) |
 | Fathers Farm | 377851 | [377851-fathers-farm.json](./377851-fathers-farm.json) |
@@ -9042,7 +9041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flight 732 | 87932 | [87932-flight-732.json](./87932-flight-732.json) |
 | Flight 737: Maximum | 195810 | [195810-flight-737-maximum.json](./195810-flight-737-maximum.json) |
 | Flight 74 | 152730 | [152730-flight-74.json](./152730-flight-74.json) |
-| Flight 787 - Advanced | 32843 | [32843-flight-787-advanced.json](./32843-flight-787-advanced.json) |
 | Flight 787: Advanced | 197630 | [197630-flight-787-advanced.json](./197630-flight-787-advanced.json) |
 | Flight Academy | 62999 | [62999-flight-academy.json](./62999-flight-academy.json) |
 | Flight Assignment: Airline Transport Pilot | 80275 | [80275-flight-assignment-airline-transport-pilot.json](./80275-flight-assignment-airline-transport-pilot.json) |
@@ -10239,6 +10237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FNaF Multiplayer: Forgotten Pizzeria | 260060 | [260060-fnaf-multiplayer-forgotten-pizzeria.json](./260060-fnaf-multiplayer-forgotten-pizzeria.json) |
 | FNAF Online Multiplayer | 375783 | [375783-fnaf-online-multiplayer.json](./375783-fnaf-online-multiplayer.json) |
 | FNaF The Drawned | 397124 | [397124-fnaf-the-drawned.json](./397124-fnaf-the-drawned.json) |
+| FNaF The Drawned VR | 397127 | [397127-fnaf-the-drawned-vr.json](./397127-fnaf-the-drawned-vr.json) |
 | FNaF Ultimate Edition | 281319 | [281319-fnaf-ultimate-edition.json](./281319-fnaf-ultimate-edition.json) |
 | FNAF Weird Mobile Port | 382359 | [382359-fnaf-weird-mobile-port.json](./382359-fnaf-weird-mobile-port.json) |
 | FNaF World | 241218 | [241218-fnaf-world.json](./241218-fnaf-world.json) |
