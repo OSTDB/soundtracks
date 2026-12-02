@@ -5293,6 +5293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Comics: X-Men - Tiger Barcodzz | 198992 | [198992-marvel-comics-x-men-tiger-barcodzz.json](./198992-marvel-comics-x-men-tiger-barcodzz.json) |
 | Marvel Contest of Champions | 28107 | [28107-marvel-contest-of-champions.json](./28107-marvel-contest-of-champions.json) |
 | Marvel Cosmic Invasion: Cyclops & The Thing | 411354 | [411354-marvel-cosmic-invasion-cyclops-and-the-thing.json](./411354-marvel-cosmic-invasion-cyclops-and-the-thing.json) |
+| Marvel Cosmic Invasion: Deluxe Edition | 432125 | [432125-marvel-cosmic-invasion-deluxe-edition.json](./432125-marvel-cosmic-invasion-deluxe-edition.json) |
 | Marvel Cosmic Invasion: The Siege of Castle Doom | 422320 | [422320-marvel-cosmic-invasion-the-siege-of-castle-doom.json](./422320-marvel-cosmic-invasion-the-siege-of-castle-doom.json) |
 | Marvel Disk Wars: Avengers - Ultimate Heroes | 61656 | [61656-marvel-disk-wars-avengers-ultimate-heroes.json](./61656-marvel-disk-wars-avengers-ultimate-heroes.json) |
 | Marvel Duel | 138543 | [138543-marvel-duel.json](./138543-marvel-duel.json) |
@@ -9267,6 +9268,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Sports | 397367 | [397367-mega-sports.json](./397367-mega-sports.json) |
 | Mega Sports | 397368 | [397368-mega-sports.json](./397368-mega-sports.json) |
 | Mega Sports | 94333 | [94333-mega-sports.json](./94333-mega-sports.json) |
+| Mega Squad Survivors | 432244 | [432244-mega-squad-survivors.json](./432244-mega-squad-survivors.json) |
 | Mega Starforce: Return to the Great Star | 275311 | [275311-mega-starforce-return-to-the-great-star.json](./275311-mega-starforce-return-to-the-great-star.json) |
 | Mega Store | 228009 | [228009-mega-store.json](./228009-mega-store.json) |
 | Mega Sudoku Plus | 59066 | [59066-mega-sudoku-plus.json](./59066-mega-sudoku-plus.json) |
@@ -10092,6 +10094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memora Wanderer | 298267 | [298267-memora-wanderer.json](./298267-memora-wanderer.json) |
 | Memorabilia | 177412 | [177412-memorabilia.json](./177412-memorabilia.json) |
 | Memorabilia | 202448 | [202448-memorabilia.json](./202448-memorabilia.json) |
+| Memorabilia | 432492 | [432492-memorabilia.json](./432492-memorabilia.json) |
 | Memorabilia: Mia's Mysterious Memory Machine | 61216 | [61216-memorabilia-mias-mysterious-memory-machine.json](./61216-memorabilia-mias-mysterious-memory-machine.json) |
 | Memoralia | 341398 | [341398-memoralia.json](./341398-memoralia.json) |
 | Memoralysis: The Scorched Home | 323230 | [323230-memoralysis-the-scorched-home.json](./323230-memoralysis-the-scorched-home.json) |
@@ -10637,6 +10640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meranbaralan | 297378 | [297378-meranbaralan.json](./297378-meranbaralan.json) |
 | Merauders: A Voyage of Discovery | 296981 | [296981-merauders-a-voyage-of-discovery.json](./296981-merauders-a-voyage-of-discovery.json) |
 | Merc Commander | 423323 | [423323-merc-commander.json](./423323-merc-commander.json) |
+| Merc Drop | 432261 | [432261-merc-drop.json](./432261-merc-drop.json) |
 | Merc Elite | 63276 | [63276-merc-elite.json](./63276-merc-elite.json) |
 | Merc Storia - The Healer and the Melody of the Heart | 333560 | [333560-merc-storia-the-healer-and-the-melody-of-the-heart.json](./333560-merc-storia-the-healer-and-the-melody-of-the-heart.json) |
 | Merc Storia: Ijutsushi to Kane no Neiro | 276006 | [276006-merc-storia-ijutsushi-to-kane-no-neiro.json](./276006-merc-storia-ijutsushi-to-kane-no-neiro.json) |
@@ -14922,6 +14926,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Tennis: Perfect Smash | 267346 | [267346-mini-tennis-perfect-smash.json](./267346-mini-tennis-perfect-smash.json) |
 | Mini Thief | 32521 | [32521-mini-thief.json](./32521-mini-thief.json) |
 | Mini Toss | 323159 | [323159-mini-toss.json](./323159-mini-toss.json) |
+| Mini Tower Racers | 432521 | [432521-mini-tower-racers.json](./432521-mini-tower-racers.json) |
 | Mini Trains | 123358 | [123358-mini-trains.json](./123358-mini-trains.json) |
 | Mini Transport | 129742 | [129742-mini-transport.json](./129742-mini-transport.json) |
 | Mini Treasure Girl | 291066 | [291066-mini-treasure-girl.json](./291066-mini-treasure-girl.json) |
@@ -20339,6 +20344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mother | 133707 | [133707-mother.json](./133707-mother.json) |
 | Mother | 150274 | [150274-mother.json](./150274-mother.json) |
 | Mother | 238665 | [238665-mother.json](./238665-mother.json) |
+| Mother | 432487 | [432487-mother.json](./432487-mother.json) |
 | Mother 1+2 | 78585 | [78585-mother-1-2.json](./78585-mother-1-2.json) |
 | Mother 2 Deluxe | 246585 | [246585-mother-2-deluxe.json](./246585-mother-2-deluxe.json) |
 | Mother 2: Perfect Edition | 305370 | [305370-mother-2-perfect-edition.json](./305370-mother-2-perfect-edition.json) |
@@ -23297,6 +23303,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Candy Love: New Gen | 227973 | [227973-my-candy-love-new-gen.json](./227973-my-candy-love-new-gen.json) |
 | My Candy Love: University Life | 186655 | [186655-my-candy-love-university-life.json](./186655-my-candy-love-university-life.json) |
 | My Cannibal Family | 404918 | [404918-my-cannibal-family.json](./404918-my-cannibal-family.json) |
+| My Captain's Unbinding | 432181 | [432181-my-captains-unbinding.json](./432181-my-captains-unbinding.json) |
 | My Car My Life | 373542 | [373542-my-car-my-life.json](./373542-my-car-my-life.json) |
 | My Car Salon Pro | 323166 | [323166-my-car-salon-pro.json](./323166-my-car-salon-pro.json) |
 | My Card Is Better Than Your Card! | 342224 | [342224-my-card-is-better-than-your-card.json](./342224-my-card-is-better-than-your-card.json) |
@@ -23482,6 +23489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Elemental Prince | 299018 | [299018-my-elemental-prince.json](./299018-my-elemental-prince.json) |
 | My Elemental Prince: Remake | 299022 | [299022-my-elemental-prince-remake.json](./299022-my-elemental-prince-remake.json) |
 | My Elf Girlfriend | 206007 | [206007-my-elf-girlfriend.json](./206007-my-elf-girlfriend.json) |
+| My Elf Gym Adventure! | 432508 | [432508-my-elf-gym-adventure.json](./432508-my-elf-gym-adventure.json) |
 | My Empire | 149590 | [149590-my-empire.json](./149590-my-empire.json) |
 | My Empire | 182321 | [182321-my-empire.json](./182321-my-empire.json) |
 | My English Coach: Para Hispanoparlantes | 82064 | [82064-my-english-coach-para-hispanoparlantes.json](./82064-my-english-coach-para-hispanoparlantes.json) |
@@ -23711,6 +23719,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Group Members Suck!! | 417572 | [417572-my-group-members-suck.json](./417572-my-group-members-suck.json) |
 | My Grumpy Hyena! | 180444 | [180444-my-grumpy-hyena.json](./180444-my-grumpy-hyena.json) |
 | My Gyaru Girlfriend | 210609 | [210609-my-gyaru-girlfriend.json](./210609-my-gyaru-girlfriend.json) |
+| My Gym Adventure! | 432510 | [432510-my-gym-adventure.json](./432510-my-gym-adventure.json) |
 | My Gym Mommy Treats Me Like A Kid | 393560 | [393560-my-gym-mommy-treats-me-like-a-kid.json](./393560-my-gym-mommy-treats-me-like-a-kid.json) |
 | My Gym Partner's a Monkey: Hall of the Wild | 241128 | [241128-my-gym-partners-a-monkey-hall-of-the-wild.json](./241128-my-gym-partners-a-monkey-hall-of-the-wild.json) |
 | My Gym: Fitness Studio Manager | 233473 | [233473-my-gym-fitness-studio-manager.json](./233473-my-gym-fitness-studio-manager.json) |
