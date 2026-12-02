@@ -3713,6 +3713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incremental Mass Rewritten | 309187 | [309187-incremental-mass-rewritten.json](./309187-incremental-mass-rewritten.json) |
 | Incremental Math | 398668 | [398668-incremental-math.json](./398668-incremental-math.json) |
 | Incremental Orbits | 428577 | [428577-incremental-orbits.json](./428577-incremental-orbits.json) |
+| Incremental Pain Profit | 432388 | [432388-incremental-pain-profit.json](./432388-incremental-pain-profit.json) |
 | Incremental Ragebait | 388083 | [388083-incremental-ragebait.json](./388083-incremental-ragebait.json) |
 | Incremental Retro Racing | 403098 | [403098-incremental-retro-racing.json](./403098-incremental-retro-racing.json) |
 | Incremental RTS | 430129 | [430129-incremental-rts.json](./430129-incremental-rts.json) |
