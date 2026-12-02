@@ -595,7 +595,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Evil | 180324 | [180324-ultimate-evil.json](./180324-ultimate-evil.json) |
 | Ultimate Farm Simulator | 102478 | [102478-ultimate-farm-simulator.json](./102478-ultimate-farm-simulator.json) |
 | Ultimate Fatal Octopus | 289232 | [289232-ultimate-fatal-octopus.json](./289232-ultimate-fatal-octopus.json) |
-| Ultimate Fight Manager 2016 | 33207 | [33207-ultimate-fight-manager-2016.json](./33207-ultimate-fight-manager-2016.json) |
 | Ultimate Fighter | 38413 | [38413-ultimate-fighter.json](./38413-ultimate-fighter.json) |
 | Ultimate Fighters | 202435 | [202435-ultimate-fighters.json](./202435-ultimate-fighters.json) |
 | Ultimate Fighting Championship | 201741 | [201741-ultimate-fighting-championship.json](./201741-ultimate-fighting-championship.json) |
@@ -2410,7 +2409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unforgiven: Shattered Souls | 139357 | [139357-unforgiven-shattered-souls.json](./139357-unforgiven-shattered-souls.json) |
 | Unforgiven: Shattered Souls Portable | 139358 | [139358-unforgiven-shattered-souls-portable.json](./139358-unforgiven-shattered-souls-portable.json) |
 | Unforgiving Happiness | 75266 | [75266-unforgiving-happiness.json](./75266-unforgiving-happiness.json) |
-| Unforgiving Trials: The Darkest Crusade | 32868 | [32868-unforgiving-trials-the-darkest-crusade.json](./32868-unforgiving-trials-the-darkest-crusade.json) |
 | Unforgiving Trials: The Space Crusade | 31141 | [31141-unforgiving-trials-the-space-crusade.json](./31141-unforgiving-trials-the-space-crusade.json) |
 | Unforgotten | 133054 | [133054-unforgotten.json](./133054-unforgotten.json) |
 | Unforgotten: Ordinance | 276816 | [276816-unforgotten-ordinance.json](./276816-unforgotten-ordinance.json) |
@@ -2577,6 +2575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uninvited | 378915 | [378915-uninvited.json](./378915-uninvited.json) |
 | Uninvited | 8708 | [8708-uninvited.json](./8708-uninvited.json) |
 | Uninvited Guest | 181052 | [181052-uninvited-guest.json](./181052-uninvited-guest.json) |
+| Uninvited: The Quest for the Red Diamond | 387296 | [387296-uninvited-the-quest-for-the-red-diamond.json](./387296-uninvited-the-quest-for-the-red-diamond.json) |
 | Union | 151048 | [151048-union.json](./151048-union.json) |
 | Union | 226751 | [226751-union.json](./226751-union.json) |
 | Union Arena Tutorial App | 328901 | [328901-union-arena-tutorial-app.json](./328901-union-arena-tutorial-app.json) |
