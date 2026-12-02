@@ -1412,7 +1412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pandrax | 118194 | [118194-pandrax.json](./118194-pandrax.json) |
 | Pandu | 169681 | [169681-pandu.json](./169681-pandu.json) |
 | Pandum Online | 32686 | [32686-pandum-online.json](./32686-pandum-online.json) |
-| Pane in the Glass | 34185 | [34185-pane-in-the-glass.json](./34185-pane-in-the-glass.json) |
 | Panekit: Infinitive Crafting Toy Case | 60596 | [60596-panekit-infinitive-crafting-toy-case.json](./60596-panekit-infinitive-crafting-toy-case.json) |
 | Panel Action Bingo | 49031 | [49031-panel-action-bingo.json](./49031-panel-action-bingo.json) |
 | Panel Attack | 167702 | [167702-panel-attack.json](./167702-panel-attack.json) |
@@ -3949,7 +3948,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pay Your Crimes | 339090 | [339090-pay-your-crimes.json](./339090-pay-your-crimes.json) |
 | Pay your Deeds | 415592 | [415592-pay-your-deeds.json](./415592-pay-your-deeds.json) |
 | Pay Your Space Debt | 404019 | [404019-pay-your-space-debt.json](./404019-pay-your-space-debt.json) |
-| Pay2Win: The Tricks Exposed | 34100 | [34100-pay2win-the-tricks-exposed.json](./34100-pay2win-the-tricks-exposed.json) |
 | PayaPaya | 243724 | [243724-payapaya.json](./243724-payapaya.json) |
 | Payasos & Balazos | 373828 | [373828-payasos-and-balazos.json](./373828-payasos-and-balazos.json) |
 | Payback | 387404 | [387404-payback.json](./387404-payback.json) |
@@ -5317,7 +5315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perplexity: Suburban Home | 116688 | [116688-perplexity-suburban-home.json](./116688-perplexity-suburban-home.json) |
 | PerPuzzle | 105911 | [105911-perpuzzle.json](./105911-perpuzzle.json) |
 | Perquisite Strata X | 246885 | [246885-perquisite-strata-x.json](./246885-perquisite-strata-x.json) |
-| Perraw - FPS Clone War | 34309 | [34309-perraw-fps-clone-war.json](./34309-perraw-fps-clone-war.json) |
 | Perrengue de escritor | 341894 | [341894-perrengue-de-escritor.json](./341894-perrengue-de-escritor.json) |
 | Perry Cooking American Hamburger | 365024 | [365024-perry-cooking-american-hamburger.json](./365024-perry-cooking-american-hamburger.json) |
 | Perry Mason: The Case of the Mandarin Murder | 26018 | [26018-perry-mason-the-case-of-the-mandarin-murder.json](./26018-perry-mason-the-case-of-the-mandarin-murder.json) |
@@ -11043,7 +11040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plasticalypse: TrashSub Adventures | 144025 | [144025-plasticalypse-trashsub-adventures.json](./144025-plasticalypse-trashsub-adventures.json) |
 | PlasticFighter | 310738 | [310738-plasticfighter.json](./310738-plasticfighter.json) |
 | Plasticity | 119192 | [119192-plasticity.json](./119192-plasticity.json) |
-| Plastiland | 33985 | [33985-plastiland.json](./33985-plastiland.json) |
 | Plastomorphosis | 259123 | [259123-plastomorphosis.json](./259123-plastomorphosis.json) |
 | Plastris | 130263 | [130263-plastris.json](./130263-plastris.json) |
 | Plastron | 92939 | [92939-plastron.json](./92939-plastron.json) |
@@ -13528,7 +13524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poker Pop | 209346 | [209346-poker-pop.json](./209346-poker-pop.json) |
 | Poker Pop! | 209145 | [209145-poker-pop.json](./209145-poker-pop.json) |
 | Poker Pretty Girls Battle: Fantasy World Edition | 146175 | [146175-poker-pretty-girls-battle-fantasy-world-edition.json](./146175-poker-pretty-girls-battle-fantasy-world-edition.json) |
-| Poker Pretty Girls Battle: Texas Hold'em | 34324 | [34324-poker-pretty-girls-battle-texas-holdem.json](./34324-poker-pretty-girls-battle-texas-holdem.json) |
 | Poker Puzzle Pokers Wii | 408944 | [408944-poker-puzzle-pokers-wii.json](./408944-poker-puzzle-pokers-wii.json) |
 | Poker Quest | 130976 | [130976-poker-quest.json](./130976-poker-quest.json) |
 | Poker Relay | 328422 | [328422-poker-relay.json](./328422-poker-relay.json) |
@@ -16291,7 +16286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pressure Cooker | 25732 | [25732-pressure-cooker.json](./25732-pressure-cooker.json) |
 | Pressure Cooker | 354884 | [354884-pressure-cooker.json](./354884-pressure-cooker.json) |
 | Pressure Gauge | 40756 | [40756-pressure-gauge.json](./40756-pressure-gauge.json) |
-| Pressure Overdrive | 33926 | [33926-pressure-overdrive.json](./33926-pressure-overdrive.json) |
 | Pressure Pop! | 209926 | [209926-pressure-pop.json](./209926-pressure-pop.json) |
 | Pressure Protocol | 390341 | [390341-pressure-protocol.json](./390341-pressure-protocol.json) |
 | Pressure Washer | 251912 | [251912-pressure-washer.json](./251912-pressure-washer.json) |
@@ -17917,6 +17911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project - Labyrinth | 393219 | [393219-project-labyrinth.json](./393219-project-labyrinth.json) |
 | Project '88 | 54281 | [54281-project-88.json](./54281-project-88.json) |
 | Project "Fire" | 31370 | [31370-project-fire.json](./31370-project-fire.json) |
+| Project 10k | 431544 | [431544-project-10k.json](./431544-project-10k.json) |
 | Project 117 | 420551 | [420551-project-117.json](./420551-project-117.json) |
 | Project 13 | 281467 | [281467-project-13.json](./281467-project-13.json) |
 | Project 13 Perception Test | 309693 | [309693-project-13-perception-test.json](./309693-project-13-perception-test.json) |
