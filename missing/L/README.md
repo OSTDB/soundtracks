@@ -1468,7 +1468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Days of Snow | 95363 | [95363-last-days-of-snow.json](./95363-last-days-of-snow.json) |
 | Last Days of Spring 2 | 30682 | [30682-last-days-of-spring-2.json](./30682-last-days-of-spring-2.json) |
 | Last Days of Spring 2: Deluxe Edition | 53264 | [53264-last-days-of-spring-2-deluxe-edition.json](./53264-last-days-of-spring-2-deluxe-edition.json) |
-| Last Days of Spring Visual Novel | 34322 | [34322-last-days-of-spring-visual-novel.json](./34322-last-days-of-spring-visual-novel.json) |
 | Last Days of Tsufana | 421551 | [421551-last-days-of-tsufana.json](./421551-last-days-of-tsufana.json) |
 | Last Days: Survival | 95759 | [95759-last-days-survival.json](./95759-last-days-survival.json) |
 | Last Debt | 179341 | [179341-last-debt.json](./179341-last-debt.json) |
@@ -5223,7 +5222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life is Feudal: Forest Village | 23345 | [23345-life-is-feudal-forest-village.json](./23345-life-is-feudal-forest-village.json) |
 | Life Is Feudal: MMO | 24611 | [24611-life-is-feudal-mmo.json](./24611-life-is-feudal-mmo.json) |
 | Life is Feudal: Your Own | 9243 | [9243-life-is-feudal-your-own.json](./9243-life-is-feudal-your-own.json) |
-| Life is Hard | 34148 | [34148-life-is-hard.json](./34148-life-is-hard.json) |
 | Life Is Hard, and Then You Buy a Cactus | 178957 | [178957-life-is-hard-and-then-you-buy-a-cactus.json](./178957-life-is-hard-and-then-you-buy-a-cactus.json) |
 | Life is Magic | 64426 | [64426-life-is-magic.json](./64426-life-is-magic.json) |
 | Life Is Not Auto | 237122 | [237122-life-is-not-auto.json](./237122-life-is-not-auto.json) |
@@ -5381,7 +5379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lifeguard | 61576 | [61576-lifeguard.json](./61576-lifeguard.json) |
 | Lifeguard Simulator | 169732 | [169732-lifeguard-simulator.json](./169732-lifeguard-simulator.json) |
 | LifeLeech | 146373 | [146373-lifeleech.json](./146373-lifeleech.json) |
-| Lifeless | 34047 | [34047-lifeless.json](./34047-lifeless.json) |
 | Lifeless Horizon | 266900 | [266900-lifeless-horizon.json](./266900-lifeless-horizon.json) |
 | Lifeless Planet: Premier Edition | 20950 | [20950-lifeless-planet-premier-edition.json](./20950-lifeless-planet-premier-edition.json) |
 | Lifeless Vanguard | 116764 | [116764-lifeless-vanguard.json](./116764-lifeless-vanguard.json) |
@@ -5622,7 +5619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LightBear | 268994 | [268994-lightbear.json](./268994-lightbear.json) |
 | LightBear: Grizzelda Returns | 289008 | [289008-lightbear-grizzelda-returns.json](./289008-lightbear-grizzelda-returns.json) |
 | Lightbender | 329105 | [329105-lightbender.json](./329105-lightbender.json) |
-| Lightbender | 34230 | [34230-lightbender.json](./34230-lightbender.json) |
 | LightBike | 140302 | [140302-lightbike.json](./140302-lightbike.json) |
 | LightBike 2 | 234015 | [234015-lightbike-2.json](./234015-lightbike-2.json) |
 | Lightblade VR | 32546 | [32546-lightblade-vr.json](./32546-lightblade-vr.json) |
@@ -8257,7 +8253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lombardi's World | 141576 | [141576-lombardis-world.json](./141576-lombardis-world.json) |
 | Lomo Overgrow | 398346 | [398346-lomo-overgrow.json](./398346-lomo-overgrow.json) |
 | Lona: Realm of Colors | 54677 | [54677-lona-realm-of-colors.json](./54677-lona-realm-of-colors.json) |
-| Lonath Online | 34323 | [34323-lonath-online.json](./34323-lonath-online.json) |
 | Londoleon: Not a Single Penny | 422294 | [422294-londoleon-not-a-single-penny.json](./422294-londoleon-not-a-single-penny.json) |
 | London 2012: Official Mobile Game | 137015 | [137015-london-2012-official-mobile-game.json](./137015-london-2012-official-mobile-game.json) |
 | London 2012: The Official Video Game | 7055 | [7055-london-2012-the-official-video-game.json](./7055-london-2012-the-official-video-game.json) |
@@ -8338,7 +8333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lone Wolf Saga | 273956 | [273956-lone-wolf-saga.json](./273956-lone-wolf-saga.json) |
 | Lone Wolf: Fire on the Water | 14069 | [14069-lone-wolf-fire-on-the-water.json](./14069-lone-wolf-fire-on-the-water.json) |
 | Lone Wolf: Flight from the Dark | 14074 | [14074-lone-wolf-flight-from-the-dark.json](./14074-lone-wolf-flight-from-the-dark.json) |
-| Lone Wolf: Horizon | 33857 | [33857-lone-wolf-horizon.json](./33857-lone-wolf-horizon.json) |
 | Lone Wolf: World War 2 | 142264 | [142264-lone-wolf-world-war-2.json](./142264-lone-wolf-world-war-2.json) |
 | lone.AI | 295404 | [295404-lone-ai.json](./295404-lone-ai.json) |
 | Lonecastle | 132493 | [132493-lonecastle.json](./132493-lonecastle.json) |
@@ -9564,7 +9558,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Kittens: Maze Garden | 166696 | [166696-lost-kittens-maze-garden.json](./166696-lost-kittens-maze-garden.json) |
 | Lost Knight | 130433 | [130433-lost-knight.json](./130433-lost-knight.json) |
 | Lost Labyrinth | 65402 | [65402-lost-labyrinth.json](./65402-lost-labyrinth.json) |
-| Lost Labyrinth Extended Version | 34020 | [34020-lost-labyrinth-extended-version.json](./34020-lost-labyrinth-extended-version.json) |
 | Lost Lagoon 2: Cursed and Forgotten | 206651 | [206651-lost-lagoon-2-cursed-and-forgotten.json](./206651-lost-lagoon-2-cursed-and-forgotten.json) |
 | Lost Lagoon: The Trail of Destiny | 214018 | [214018-lost-lagoon-the-trail-of-destiny.json](./214018-lost-lagoon-the-trail-of-destiny.json) |
 | Lost Land Adventure | 124422 | [124422-lost-land-adventure.json](./124422-lost-land-adventure.json) |
@@ -11555,7 +11548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luòchén zhī Yù | 114382 | [114382-luochen-zhi-yu.json](./114382-luochen-zhi-yu.json) |
 | Luonnonvoimat | 390771 | [390771-luonnonvoimat.json](./390771-luonnonvoimat.json) |
 | LuoYang | 291278 | [291278-luoyang.json](./291278-luoyang.json) |
-| Lup | 34161 | [34161-lup.json](./34161-lup.json) |
 | Lupa | 190319 | [190319-lupa.json](./190319-lupa.json) |
 | Lupin 3sei | 255401 | [255401-lupin-3sei.json](./255401-lupin-3sei.json) |
 | Lupin III | 290867 | [290867-lupin-iii.json](./290867-lupin-iii.json) |
