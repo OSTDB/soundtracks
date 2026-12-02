@@ -2097,7 +2097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Party | 258556 | [258556-zombie-party.json](./258556-zombie-party.json) |
 | Zombie Party | 27113 | [27113-zombie-party.json](./27113-zombie-party.json) |
 | Zombie Pets | 64579 | [64579-zombie-pets.json](./64579-zombie-pets.json) |
-| Zombie Pinball | 33114 | [33114-zombie-pinball.json](./33114-zombie-pinball.json) |
 | Zombie Pirate Robot Attack | 175261 | [175261-zombie-pirate-robot-attack.json](./175261-zombie-pirate-robot-attack.json) |
 | Zombie Pixel Zombie | 56314 | [56314-zombie-pixel-zombie.json](./56314-zombie-pixel-zombie.json) |
 | Zombie Police: Christmas Dancing with Police Zombies | 288443 | [288443-zombie-police-christmas-dancing-with-police-zombies.json](./288443-zombie-police-christmas-dancing-with-police-zombies.json) |
@@ -2106,6 +2105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Pop | 74981 | [74981-zombie-pop.json](./74981-zombie-pop.json) |
 | Zombie Prison Break | 237106 | [237106-zombie-prison-break.json](./237106-zombie-prison-break.json) |
 | Zombie Protocol | 374254 | [374254-zombie-protocol.json](./374254-zombie-protocol.json) |
+| Zombie Puke | 418559 | [418559-zombie-puke.json](./418559-zombie-puke.json) |
 | Zombie Quarantine | 43543 | [43543-zombie-quarantine.json](./43543-zombie-quarantine.json) |
 | Zombie Quarantine: Blackout Survival | 334106 | [334106-zombie-quarantine-blackout-survival.json](./334106-zombie-quarantine-blackout-survival.json) |
 | Zombie Quest | 181084 | [181084-zombie-quest.json](./181084-zombie-quest.json) |
@@ -2443,7 +2443,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZombiGon | 311440 | [311440-zombigon.json](./311440-zombigon.json) |
 | Zombii Attack | 84966 | [84966-zombii-attack.json](./84966-zombii-attack.json) |
 | Zombikini PinballZ | 258886 | [258886-zombikini-pinballz.json](./258886-zombikini-pinballz.json) |
-| Zombillie | 33167 | [33167-zombillie.json](./33167-zombillie.json) |
 | Zombillionaire | 423614 | [423614-zombillionaire.json](./423614-zombillionaire.json) |
 | Zombinions | 235041 | [235041-zombinions.json](./235041-zombinions.json) |
 | Zombinoia | 137884 | [137884-zombinoia.json](./137884-zombinoia.json) |
@@ -2645,6 +2644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Tycoon 2 DS | 20773 | [20773-zoo-tycoon-2-ds.json](./20773-zoo-tycoon-2-ds.json) |
 | Zoo Tycoon 2: African Adventure | 70116 | [70116-zoo-tycoon-2-african-adventure.json](./70116-zoo-tycoon-2-african-adventure.json) |
 | Zoo Tycoon 2: Arabian Nights | 378442 | [378442-zoo-tycoon-2-arabian-nights.json](./378442-zoo-tycoon-2-arabian-nights.json) |
+| Zoo Tycoon 2: Christmas Pack | 387234 | [387234-zoo-tycoon-2-christmas-pack.json](./387234-zoo-tycoon-2-christmas-pack.json) |
 | Zoo Tycoon 2: Dino Danger Pack | 147018 | [147018-zoo-tycoon-2-dino-danger-pack.json](./147018-zoo-tycoon-2-dino-danger-pack.json) |
 | Zoo Tycoon 2: Endangered Species | 79604 | [79604-zoo-tycoon-2-endangered-species.json](./79604-zoo-tycoon-2-endangered-species.json) |
 | Zoo Tycoon 2: Extinct Animals | 21528 | [21528-zoo-tycoon-2-extinct-animals.json](./21528-zoo-tycoon-2-extinct-animals.json) |
@@ -2833,6 +2833,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zotrix: Solar Division | 96371 | [96371-zotrix-solar-division.json](./96371-zotrix-solar-division.json) |
 | Zotto suru Kowai Toshi Densetsu | 252406 | [252406-zotto-suru-kowai-toshi-densetsu.json](./252406-zotto-suru-kowai-toshi-densetsu.json) |
 | Zou's App | 52300 | [52300-zous-app.json](./52300-zous-app.json) |
+| Zouge no Tou -Decode the Words- | 415741 | [415741-zouge-no-tou-decode-the-words.json](./415741-zouge-no-tou-decode-the-words.json) |
 | Zoul Dungeon | 316677 | [316677-zoul-dungeon.json](./316677-zoul-dungeon.json) |
 | Zovid-19 Remake | 195905 | [195905-zovid-19-remake.json](./195905-zovid-19-remake.json) |
 | Zovid27: The Last Vaccine | 427759 | [427759-zovid27-the-last-vaccine.json](./427759-zovid27-the-last-vaccine.json) |
@@ -2858,7 +2859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zra Stories | 267041 | [267041-zra-stories.json](./267041-zra-stories.json) |
 | Zragg | 428046 | [428046-zragg.json](./428046-zragg.json) |
 | Zrist | 383314 | [383314-zrist.json](./383314-zrist.json) |
-| ZRoll | 33118 | [33118-zroll.json](./33118-zroll.json) |
 | Zruce Adventures | 194718 | [194718-zruce-adventures.json](./194718-zruce-adventures.json) |
 | ZRun | 95366 | [95366-zrun.json](./95366-zrun.json) |
 | Zrust | 312486 | [312486-zrust.json](./312486-zrust.json) |
