@@ -5232,6 +5232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secret Agent: The Escape | 116806 | [116806-secret-agent-the-escape.json](./116806-secret-agent-the-escape.json) |
 | Secret Agents | 179197 | [179197-secret-agents.json](./179197-secret-agents.json) |
 | Secret Airport: Mystery Stealth | 91067 | [91067-secret-airport-mystery-stealth.json](./91067-secret-airport-mystery-stealth.json) |
+| Secret Alien | 431830 | [431830-secret-alien.json](./431830-secret-alien.json) |
 | Secret Archives | 294476 | [294476-secret-archives.json](./294476-secret-archives.json) |
 | Secret Backrooms | 204094 | [204094-secret-backrooms.json](./204094-secret-backrooms.json) |
 | Secret Backrooms 2 | 250865 | [250865-secret-backrooms-2.json](./250865-secret-backrooms-2.json) |
@@ -10241,6 +10242,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ShipLord | 19326 | [19326-shiplord.json](./19326-shiplord.json) |
 | Shipmatch | 256232 | [256232-shipmatch.json](./256232-shipmatch.json) |
 | ShipOS 1994 | 312191 | [312191-shipos-1994.json](./312191-shipos-1994.json) |
+| Shipper Simulator | 431939 | [431939-shipper-simulator.json](./431939-shipper-simulator.json) |
 | Shippin | 325204 | [325204-shippin.json](./325204-shippin.json) |
 | Shipping | 417634 | [417634-shipping.json](./417634-shipping.json) |
 | Shipping Manager | 264937 | [264937-shipping-manager.json](./264937-shipping-manager.json) |
@@ -39475,6 +39477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Surf Girls Love Sex | 389764 | [389764-surf-girls-love-sex.json](./389764-surf-girls-love-sex.json) |
 | Surf Ninjas | 181670 | [181670-surf-ninjas.json](./181670-surf-ninjas.json) |
 | Surf Ninjas | 38836 | [38836-surf-ninjas.json](./38836-surf-ninjas.json) |
+| Surf or Die | 431909 | [431909-surf-or-die.json](./431909-surf-or-die.json) |
 | Surf Park | 270883 | [270883-surf-park.json](./270883-surf-park.json) |
 | Surf Planet | 337567 | [337567-surf-planet.json](./337567-surf-planet.json) |
 | Surf Riders | 44962 | [44962-surf-riders.json](./44962-surf-riders.json) |
