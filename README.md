@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,018" src="https://img.shields.io/badge/soundtracks-4%2C018-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,535" src="https://img.shields.io/badge/games-3%2C535-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 369,098" src="https://img.shields.io/badge/missing-369%2C098-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,170" src="https://img.shields.io/badge/missing-369%2C170-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/quell-zen"><img src="https://i.scdn.co/image/ab67616d0000b27383dab44c085e0f81bac92c97" width="120" height="120" alt="" /></a><br /><sub><b>Quell Zen</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seduce-me-2-the-demon-war"><img src="https://i.scdn.co/image/ab67616d0000b2732ad52f34a0a877afe176bcd7" width="120" height="120" alt="" /></a><br /><sub><b>Seduce Me 2: The Demon War</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/onion-force"><img src="https://i.scdn.co/image/ab67616d0000b273663fae7438fa30139b4b36da" width="120" height="120" alt="" /></a><br /><sub><b>Onion Force</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/aveyond-4-shadow-of-the-mist"><img src="https://i.scdn.co/image/ab67616d0000b27372c8f3072aecc4c16a734a11" width="120" height="120" alt="" /></a><br /><sub><b>Aveyond 4: Shadow of the Mist</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mimic-arena"><img src="https://i.scdn.co/image/ab67616d0000b2738f9067b62cea8916b489a782" width="120" height="120" alt="" /></a><br /><sub><b>Mimic Arena</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/3drpg"><img src="https://i.scdn.co/image/ab67616d0000b273ca0092f4a9c9c37392a7f43f" width="120" height="120" alt="" /></a><br /><sub><b>3DRPG</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/miner-meltdown"><img src="https://i.scdn.co/image/ab67616d0000b27381968fdf823202b85960f277" width="120" height="120" alt="" /></a><br /><sub><b>Miner Meltdown</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dark-days"><img src="https://i.scdn.co/image/ab67616d0000b273f33ab66c0b219fb5d2cd846e" width="120" height="120" alt="" /></a><br /><sub><b>Dark Days</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/miner-meltdown"><img src="https://i.scdn.co/image/ab67616d0000b27381968fdf823202b85960f277" width="120" height="120" alt="" /></a><br /><sub><b>Miner Meltdown</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dark-days"><img src="https://i.scdn.co/image/ab67616d0000b273f33ab66c0b219fb5d2cd846e" width="120" height="120" alt="" /></a><br /><sub><b>Dark Days</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/atlantic-fleet"><img src="https://i.scdn.co/image/ab67616d0000b2736b6ff51b690e02af92af01c6" width="120" height="120" alt="" /></a><br /><sub><b>Atlantic Fleet</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hiragana-pixel-party"><img src="https://i.scdn.co/image/ab67616d0000b273233e8b7e718e9e4b53c85e86" width="120" height="120" alt="" /></a><br /><sub><b>Hiragana Pixel Party</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gigachess"><img src="https://i.scdn.co/image/ab67616d0000b273b197dcbb7170a29e9d9bea8e" width="120" height="120" alt="" /></a><br /><sub><b>Gigachess</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/liftoff"><img src="https://i.scdn.co/image/ab67616d0000b27338e4628cb959aeeb2d419e27" width="120" height="120" alt="" /></a><br /><sub><b>Liftoff</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blue-sheep"><img src="https://i.scdn.co/image/ab67616d0000b273128853cb69b1c18deb9516c9" width="120" height="120" alt="" /></a><br /><sub><b>Blue Sheep</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/alien-robot-monsters"><img src="https://i.scdn.co/image/ab67616d0000b27336afea0c0e1071dea45d6cef" width="120" height="120" alt="" /></a><br /><sub><b>Alien Robot Monsters</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (369,098 games).
+More in **[missing/](missing/README.md)** (369,170 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,018 soundtracks &middot; last updated 2026-12-02T16:05:48.083Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,018 soundtracks &middot; last updated 2026-12-02T18:41:14.654Z</sub>
