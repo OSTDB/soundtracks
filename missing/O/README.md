@@ -3378,7 +3378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onion Assault | 231024 | [231024-onion-assault.json](./231024-onion-assault.json) |
 | Onion Delivery | 318730 | [318730-onion-delivery.json](./318730-onion-delivery.json) |
 | Onion Detective 2 | 320423 | [320423-onion-detective-2.json](./320423-onion-detective-2.json) |
-| Onion Force | 33699 | [33699-onion-force.json](./33699-onion-force.json) |
 | Onion House | 384920 | [384920-onion-house.json](./384920-onion-house.json) |
 | Onion Knight | 24562 | [24562-onion-knight.json](./24562-onion-knight.json) |
 | Onirarium | 432346 | [432346-onirarium.json](./432346-onirarium.json) |
