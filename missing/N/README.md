@@ -5370,6 +5370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NightmareZ | 31849 | [31849-nightmarez.json](./31849-nightmarez.json) |
 | Nightmarise | 376859 | [376859-nightmarise.json](./376859-nightmarise.json) |
 | Nightmarish Paranoia | 379308 | [379308-nightmarish-paranoia.json](./379308-nightmarish-paranoia.json) |
+| NightMayor | 432120 | [432120-nightmayor.json](./432120-nightmayor.json) |
 | Nightmaze | 400722 | [400722-nightmaze.json](./400722-nightmaze.json) |
 | Nightmere | 412021 | [412021-nightmere.json](./412021-nightmere.json) |
 | NightMetal | 247846 | [247846-nightmetal.json](./247846-nightmetal.json) |
