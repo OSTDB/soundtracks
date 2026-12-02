@@ -41,6 +41,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I am an Air Traffic Controller 4: Airport New Chitose - RJCC | 219201 | [219201-i-am-an-air-traffic-controller-4-airport-new-chitose-rjcc.json](./219201-i-am-an-air-traffic-controller-4-airport-new-chitose-rjcc.json) |
 | I am an Air Traffic Controller Airport Hero Hawaii | 84545 | [84545-i-am-an-air-traffic-controller-airport-hero-hawaii.json](./84545-i-am-an-air-traffic-controller-airport-hero-hawaii.json) |
 | I am an Air Traffic Controller: Airport Hero Centrair - 20th Anniversary | 323700 | [323700-i-am-an-air-traffic-controller-airport-hero-centrair-20th-anniversary.json](./323700-i-am-an-air-traffic-controller-airport-hero-centrair-20th-anniversary.json) |
+| I Am an Air Traffic Controller: Airport Hero Centrair - Allstars | 394772 | [394772-i-am-an-air-traffic-controller-airport-hero-centrair-allstars.json](./394772-i-am-an-air-traffic-controller-airport-hero-centrair-allstars.json) |
 | I am an Air Traffic Controller: Airport Hero Centrair EX | 415391 | [415391-i-am-an-air-traffic-controller-airport-hero-centrair-ex.json](./415391-i-am-an-air-traffic-controller-airport-hero-centrair-ex.json) |
 | I am an Air Traffic Controller: Airport Hero Haneda | 99968 | [99968-i-am-an-air-traffic-controller-airport-hero-haneda.json](./99968-i-am-an-air-traffic-controller-airport-hero-haneda.json) |
 | I am an Air Traffic Controller: Airport Hero Haneda - Allstars | 271512 | [271512-i-am-an-air-traffic-controller-airport-hero-haneda-allstars.json](./271512-i-am-an-air-traffic-controller-airport-hero-haneda-allstars.json) |
@@ -3097,7 +3098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Impossible Fighter Frog | 86554 | [86554-impossible-fighter-frog.json](./86554-impossible-fighter-frog.json) |
 | Impossible Game | 292574 | [292574-impossible-game.json](./292574-impossible-game.json) |
 | Impossible Game(boy) | 230605 | [230605-impossible-game-boy.json](./230605-impossible-game-boy.json) |
-| Impossible Geometry | 34358 | [34358-impossible-geometry.json](./34358-impossible-geometry.json) |
 | Impossible Golf: Worldwide Fantasy Tour | 210083 | [210083-impossible-golf-worldwide-fantasy-tour.json](./210083-impossible-golf-worldwide-fantasy-tour.json) |
 | Impossible Island | 302770 | [302770-impossible-island.json](./302770-impossible-island.json) |
 | Impossible Isles | 175609 | [175609-impossible-isles.json](./175609-impossible-isles.json) |
@@ -3756,7 +3756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indecision. | 83969 | [83969-indecision.json](./83969-indecision.json) |
 | Indect | 135062 | [135062-indect.json](./135062-indect.json) |
 | Indeep | 55503 | [55503-indeep.json](./55503-indeep.json) |
-| Indef | 34310 | [34310-indef.json](./34310-indef.json) |
 | Indefinite: Interrogation Game | 101889 | [101889-indefinite-interrogation-game.json](./101889-indefinite-interrogation-game.json) |
 | Indekos | 328613 | [328613-indekos.json](./328613-indekos.json) |
 | Indemon Tales | 250783 | [250783-indemon-tales.json](./250783-indemon-tales.json) |
@@ -5997,7 +5996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Backrooms | 188730 | [188730-into-the-backrooms.json](./188730-into-the-backrooms.json) |
 | Into The Backrooms | 345753 | [345753-into-the-backrooms.json](./345753-into-the-backrooms.json) |
 | Into the Backrooms: Last Tape | 285726 | [285726-into-the-backrooms-last-tape.json](./285726-into-the-backrooms-last-tape.json) |
-| Into the Belly of the Beast | 33890 | [33890-into-the-belly-of-the-beast.json](./33890-into-the-belly-of-the-beast.json) |
 | Into the Blue | 109033 | [109033-into-the-blue.json](./109033-into-the-blue.json) |
 | Into the Box | 183001 | [183001-into-the-box.json](./183001-into-the-box.json) |
 | Into the Breach: Advanced Edition | 247511 | [247511-into-the-breach-advanced-edition.json](./247511-into-the-breach-advanced-edition.json) |
@@ -6884,7 +6882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ironcast: The Stirling Pack | 170296 | [170296-ironcast-the-stirling-pack.json](./170296-ironcast-the-stirling-pack.json) |
 | Ironclad | 66823 | [66823-ironclad.json](./66823-ironclad.json) |
 | Ironclad Tactics: Deluxe Edition | 51849 | [51849-ironclad-tactics-deluxe-edition.json](./51849-ironclad-tactics-deluxe-edition.json) |
-| Ironclads 2: American Civil War | 34229 | [34229-ironclads-2-american-civil-war.json](./34229-ironclads-2-american-civil-war.json) |
 | Ironclads 2: Boshin War | 29289 | [29289-ironclads-2-boshin-war.json](./29289-ironclads-2-boshin-war.json) |
 | Ironclads 2: Caroline Islands War 1885 | 51941 | [51941-ironclads-2-caroline-islands-war-1885.json](./51941-ironclads-2-caroline-islands-war-1885.json) |
 | Ironclads 2: War of the Pacific | 30721 | [30721-ironclads-2-war-of-the-pacific.json](./30721-ironclads-2-war-of-the-pacific.json) |
@@ -7403,7 +7400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isles of Yore | 189958 | [189958-isles-of-yore.json](./189958-isles-of-yore.json) |
 | Isles.gg | 430531 | [430531-isles-gg.json](./430531-isles-gg.json) |
 | Islet Hell | 367596 | [367596-islet-hell.json](./367596-islet-hell.json) |
-| Islet Online | 33917 | [33917-islet-online.json](./33917-islet-online.json) |
 | Isletopia | 211551 | [211551-isletopia.json](./211551-isletopia.json) |
 | Islets | 180154 | [180154-islets.json](./180154-islets.json) |
 | Islets Defense | 322054 | [322054-islets-defense.json](./322054-islets-defense.json) |
