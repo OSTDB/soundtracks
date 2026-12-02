@@ -1914,7 +1914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Escape: The Driving Dead | 213589 | [213589-zombie-escape-the-driving-dead.json](./213589-zombie-escape-the-driving-dead.json) |
 | Zombie Estate | 66378 | [66378-zombie-estate.json](./66378-zombie-estate.json) |
 | Zombie Estate 2 | 31727 | [31727-zombie-estate-2.json](./31727-zombie-estate-2.json) |
-| Zombie Exodus | 34182 | [34182-zombie-exodus.json](./34182-zombie-exodus.json) |
 | Zombie Exodus: Safe Haven | 30783 | [30783-zombie-exodus-safe-haven.json](./30783-zombie-exodus-safe-haven.json) |
 | Zombie Exodus: Safe Haven - Part Four | 388743 | [388743-zombie-exodus-safe-haven-part-four.json](./388743-zombie-exodus-safe-haven-part-four.json) |
 | Zombie Exodus: Safe Haven - Part Three | 192242 | [192242-zombie-exodus-safe-haven-part-three.json](./192242-zombie-exodus-safe-haven-part-three.json) |
@@ -2286,7 +2285,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie War: New World | 194157 | [194157-zombie-war-new-world.json](./194157-zombie-war-new-world.json) |
 | Zombie Warrior Man | 349890 | [349890-zombie-warrior-man.json](./349890-zombie-warrior-man.json) |
 | Zombie Wars | 151263 | [151263-zombie-wars.json](./151263-zombie-wars.json) |
-| Zombie Wars: Invasion | 33859 | [33859-zombie-wars-invasion.json](./33859-zombie-wars-invasion.json) |
 | Zombie Warz | 238459 | [238459-zombie-warz.json](./238459-zombie-warz.json) |
 | Zombie Wasteland Together | 423613 | [423613-zombie-wasteland-together.json](./423613-zombie-wasteland-together.json) |
 | Zombie Watch | 82359 | [82359-zombie-watch.json](./82359-zombie-watch.json) |
