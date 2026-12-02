@@ -2405,6 +2405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ele-Mental | 149082 | [149082-ele-mental.json](./149082-ele-mental.json) |
 | Elea | 17469 | [17469-elea.json](./17469-elea.json) |
 | Elea Eluanda: Das verschwundene Tröstereulenbuch | 364822 | [364822-elea-eluanda-das-verschwundene-trostereulenbuch.json](./364822-elea-eluanda-das-verschwundene-trostereulenbuch.json) |
+| Elea: Deluxe Edition | 432516 | [432516-elea-deluxe-edition.json](./432516-elea-deluxe-edition.json) |
 | Eleanor | 381290 | [381290-eleanor.json](./381290-eleanor.json) |
 | Eleanor 3 | 286502 | [286502-eleanor-3.json](./286502-eleanor-3.json) |
 | Eleanor in Miami | 369772 | [369772-eleanor-in-miami.json](./369772-eleanor-in-miami.json) |
@@ -2846,6 +2847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevator Action: Death Parade | 69123 | [69123-elevator-action-death-parade.json](./69123-elevator-action-death-parade.json) |
 | Elevator Action: Old & New | 49284 | [49284-elevator-action-old-and-new.json](./49284-elevator-action-old-and-new.json) |
 | Elevator Action: Returns - S-Tribute | 226807 | [226807-elevator-action-returns-s-tribute.json](./226807-elevator-action-returns-s-tribute.json) |
+| Elevator Button Simulator | 432114 | [432114-elevator-button-simulator.json](./432114-elevator-button-simulator.json) |
 | Elevator Down | 313553 | [313553-elevator-down.json](./313553-elevator-down.json) |
 | Elevator Fight | 83200 | [83200-elevator-fight.json](./83200-elevator-fight.json) |
 | Elevator Game | 141433 | [141433-elevator-game.json](./141433-elevator-game.json) |
