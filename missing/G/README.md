@@ -936,7 +936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy | 24000 | [24000-galaxy.json](./24000-galaxy.json) |
 | Galaxy | 381043 | [381043-galaxy.json](./381043-galaxy.json) |
 | Galaxy 5000 | 48120 | [48120-galaxy-5000.json](./48120-galaxy-5000.json) |
-| Galaxy Admirals | 34261 | [34261-galaxy-admirals.json](./34261-galaxy-admirals.json) |
 | Galaxy Angel | 70414 | [70414-galaxy-angel.json](./70414-galaxy-angel.json) |
 | Galaxy Angel Ex | 203462 | [203462-galaxy-angel-ex.json](./203462-galaxy-angel-ex.json) |
 | Galaxy Angel Game Boy Advance: Moridakusan Tenshi no Full Course Okawari Jiyuu | 49562 | [49562-galaxy-angel-game-boy-advance-moridakusan-tenshi-no-full-course-okawari-jiyuu.json](./49562-galaxy-angel-game-boy-advance-moridakusan-tenshi-no-full-course-okawari-jiyuu.json) |
@@ -2190,7 +2189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Witch Life | 182112 | [182112-garden-witch-life.json](./182112-garden-witch-life.json) |
 | Garden Work Simulator 2026 | 396547 | [396547-garden-work-simulator-2026.json](./396547-garden-work-simulator-2026.json) |
 | Garden's Bane: DG's Quest | 208610 | [208610-gardens-bane-dgs-quest.json](./208610-gardens-bane-dgs-quest.json) |
-| Gardenarium | 33945 | [33945-gardenarium.json](./33945-gardenarium.json) |
 | Gardener | 285578 | [285578-gardener.json](./285578-gardener.json) |
 | Gardener Simulator | 390636 | [390636-gardener-simulator.json](./390636-gardener-simulator.json) |
 | Gardener the Ripper | 101291 | [101291-gardener-the-ripper.json](./101291-gardener-the-ripper.json) |
@@ -3126,7 +3124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gems of Magic: Double Pack | 242051 | [242051-gems-of-magic-double-pack.json](./242051-gems-of-magic-double-pack.json) |
 | Gems of Magic: Father's Day | 154166 | [154166-gems-of-magic-fathers-day.json](./154166-gems-of-magic-fathers-day.json) |
 | Gems of Magic: Lost Family | 116367 | [116367-gems-of-magic-lost-family.json](./116367-gems-of-magic-lost-family.json) |
-| Gems of the Aztecs | 33868 | [33868-gems-of-the-aztecs.json](./33868-gems-of-the-aztecs.json) |
 | Gems of War | 9531 | [9531-gems-of-war.json](./9531-gems-of-war.json) |
 | Gems Rush | 319964 | [319964-gems-rush.json](./319964-gems-rush.json) |
 | Gems Witch | 174986 | [174986-gems-witch.json](./174986-gems-witch.json) |
@@ -6251,7 +6248,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnomes Garden: Return of the Queen | 163832 | [163832-gnomes-garden-return-of-the-queen.json](./163832-gnomes-garden-return-of-the-queen.json) |
 | Gnomes Garden: The Lost King | 244101 | [244101-gnomes-garden-the-lost-king.json](./244101-gnomes-garden-the-lost-king.json) |
 | Gnomes Solitaire | 195589 | [195589-gnomes-solitaire.json](./195589-gnomes-solitaire.json) |
-| Gnomes Vs. Fairies | 34349 | [34349-gnomes-vs-fairies.json](./34349-gnomes-vs-fairies.json) |
 | Gnomes Vs. Fairies: Greckel's Quest | 53078 | [53078-gnomes-vs-fairies-greckels-quest.json](./53078-gnomes-vs-fairies-greckels-quest.json) |
 | Gnomes vs. Knights | 310272 | [310272-gnomes-vs-knights.json](./310272-gnomes-vs-knights.json) |
 | Gnomes vs. Knights | 424878 | [424878-gnomes-vs-knights.json](./424878-gnomes-vs-knights.json) |
@@ -6638,7 +6634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoatCart | 409178 | [409178-goatcart.json](./409178-goatcart.json) |
 | GOATier.io | 414528 | [414528-goatier-io.json](./414528-goatier-io.json) |
 | Goatlings | 166460 | [166460-goatlings.json](./166460-goatlings.json) |
-| GoatPunks | 33929 | [33929-goatpunks.json](./33929-goatpunks.json) |
 | Goatquizz | 421893 | [421893-goatquizz.json](./421893-goatquizz.json) |
 | GoatUp | 93491 | [93491-goatup.json](./93491-goatup.json) |
 | GoatUp 2 | 22195 | [22195-goatup-2.json](./22195-goatup-2.json) |
@@ -6712,7 +6707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Daily Life | 263131 | [263131-goblin-daily-life.json](./263131-goblin-daily-life.json) |
 | Goblin Dash | 235042 | [235042-goblin-dash.json](./235042-goblin-dash.json) |
 | Goblin Defenders: Steel 'n' Wood | 53076 | [53076-goblin-defenders-steel-n-wood.json](./53076-goblin-defenders-steel-n-wood.json) |
-| Goblin Defenders: Steel'n' Wood | 34081 | [34081-goblin-defenders-steeln-wood.json](./34081-goblin-defenders-steeln-wood.json) |
 | Goblin Dice and Cleave | 370140 | [370140-goblin-dice-and-cleave.json](./370140-goblin-dice-and-cleave.json) |
 | Goblin Dish | 413454 | [413454-goblin-dish.json](./413454-goblin-dish.json) |
 | Goblin Dodge | 424431 | [424431-goblin-dodge.json](./424431-goblin-dodge.json) |
@@ -6863,7 +6857,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God For A Day | 277267 | [277267-god-for-a-day.json](./277267-god-for-a-day.json) |
 | God Forsaken | 375213 | [375213-god-forsaken.json](./375213-god-forsaken.json) |
 | God Game | 150432 | [150432-god-game.json](./150432-god-game.json) |
-| God Game : The Odyssey | 34235 | [34235-god-game-the-odyssey.json](./34235-god-game-the-odyssey.json) |
 | God Girl | 250927 | [250927-god-girl.json](./250927-god-girl.json) |
 | God Give Me One More Chance | 400282 | [400282-god-give-me-one-more-chance.json](./400282-god-give-me-one-more-chance.json) |
 | God Hand | 114865 | [114865-god-hand.json](./114865-god-hand.json) |
@@ -7171,7 +7164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Godtail | 207755 | [207755-godtail.json](./207755-godtail.json) |
 | Godumas | 207628 | [207628-godumas.json](./207628-godumas.json) |
 | Godus | 3115 | [3115-godus.json](./3115-godus.json) |
-| Godus Wars | 33997 | [33997-godus-wars.json](./33997-godus-wars.json) |
 | Godville | 47002 | [47002-godville.json](./47002-godville.json) |
 | Godwalker | 260240 | [260240-godwalker.json](./260240-godwalker.json) |
 | Godway: Only Up Simulator | 391134 | [391134-godway-only-up-simulator.json](./391134-godway-only-up-simulator.json) |
@@ -12409,7 +12401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gun Blade | 212204 | [212204-gun-blade.json](./212204-gun-blade.json) |
 | Gun Blood Cowboy Duel | 103506 | [103506-gun-blood-cowboy-duel.json](./103506-gun-blood-cowboy-duel.json) |
 | Gun Boat Duck Hunt | 274110 | [274110-gun-boat-duck-hunt.json](./274110-gun-boat-duck-hunt.json) |
-| Gun Bombers | 34242 | [34242-gun-bombers.json](./34242-gun-bombers.json) |
 | Gun Bots | 157067 | [157067-gun-bots.json](./157067-gun-bots.json) |
 | Gun Breaker | 227258 | [227258-gun-breaker.json](./227258-gun-breaker.json) |
 | Gun Bro | 325001 | [325001-gun-bro.json](./325001-gun-bro.json) |
