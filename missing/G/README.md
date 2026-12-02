@@ -3647,7 +3647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geo Gods | 257471 | [257471-geo-gods.json](./257471-geo-gods.json) |
 | Geo IQ World Master | 381915 | [381915-geo-iq-world-master.json](./381915-geo-iq-world-master.json) |
 | Geo Land: The Dream Traveler Remastered | 382436 | [382436-geo-land-the-dream-traveler-remastered.json](./382436-geo-land-the-dream-traveler-remastered.json) |
-| GEO Master | 33353 | [33353-geo-master.json](./33353-geo-master.json) |
 | Geo Mythica | 264315 | [264315-geo-mythica.json](./264315-geo-mythica.json) |
 | Geo Puzzle | 47888 | [47888-geo-puzzle.json](./47888-geo-puzzle.json) |
 | Geo Storm | 38652 | [38652-geo-storm.json](./38652-geo-storm.json) |
@@ -4775,7 +4774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Giana's Return | 4365 | [4365-gianas-return.json](./4365-gianas-return.json) |
 | Gianluca Vialli's European Manager | 93211 | [93211-gianluca-viallis-european-manager.json](./93211-gianluca-viallis-european-manager.json) |
 | Gianpierino Adventures 2 | 410648 | [410648-gianpierino-adventures-2.json](./410648-gianpierino-adventures-2.json) |
-| GiAnt | 33696 | [33696-giant.json](./33696-giant.json) |
 | Giant and Me | 174757 | [174757-giant-and-me.json](./174757-giant-and-me.json) |
 | Giant Bear Rampage! | 119544 | [119544-giant-bear-rampage.json](./119544-giant-bear-rampage.json) |
 | Giant Blobs From Mars | 157391 | [157391-giant-blobs-from-mars.json](./157391-giant-blobs-from-mars.json) |
@@ -5750,7 +5748,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glitchphobia | 139462 | [139462-glitchphobia.json](./139462-glitchphobia.json) |
 | GlitchPoly | 140396 | [140396-glitchpoly.json](./140396-glitchpoly.json) |
 | Glitchpunk | 142927 | [142927-glitchpunk.json](./142927-glitchpunk.json) |
-| Glitchrunners | 33456 | [33456-glitchrunners.json](./33456-glitchrunners.json) |
 | Glitchskier | 113946 | [113946-glitchskier.json](./113946-glitchskier.json) |
 | Glitchspace | 6070 | [6070-glitchspace.json](./6070-glitchspace.json) |
 | Glitchspankr | 282076 | [282076-glitchspankr.json](./282076-glitchspankr.json) |
@@ -9108,7 +9105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Ouvert | 93106 | [93106-grand-ouvert.json](./93106-grand-ouvert.json) |
 | Grand Piano Keys | 200552 | [200552-grand-piano-keys.json](./200552-grand-piano-keys.json) |
 | Grand Piano Simulator | 312440 | [312440-grand-piano-simulator.json](./312440-grand-piano-simulator.json) |
-| Grand Pigeon's Duty | 33346 | [33346-grand-pigeons-duty.json](./33346-grand-pigeons-duty.json) |
 | Grand Poker Casino | 371816 | [371816-grand-poker-casino.json](./371816-grand-poker-casino.json) |
 | Grand Poo World | 138218 | [138218-grand-poo-world.json](./138218-grand-poo-world.json) |
 | Grand Poo World II | 138219 | [138219-grand-poo-world-ii.json](./138219-grand-poo-world-ii.json) |
@@ -9853,7 +9849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Circuit 2 | 403884 | [403884-gravity-circuit-2.json](./403884-gravity-circuit-2.json) |
 | Gravity Circuit Jukebox | 309032 | [309032-gravity-circuit-jukebox.json](./309032-gravity-circuit-jukebox.json) |
 | Gravity Circuit: Deluxe Edition | 309034 | [309034-gravity-circuit-deluxe-edition.json](./309034-gravity-circuit-deluxe-edition.json) |
-| Gravity Compass | 33585 | [33585-gravity-compass.json](./33585-gravity-compass.json) |
 | Gravity Control | 121351 | [121351-gravity-control.json](./121351-gravity-control.json) |
 | Gravity Control | 292778 | [292778-gravity-control.json](./292778-gravity-control.json) |
 | Gravity Core | 128900 | [128900-gravity-core.json](./128900-gravity-core.json) |
