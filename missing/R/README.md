@@ -1254,7 +1254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rail Adventures - VR Tech Demo | 93872 | [93872-rail-adventures-vr-tech-demo.json](./93872-rail-adventures-vr-tech-demo.json) |
 | Rail Blazers run | 102641 | [102641-rail-blazers-run.json](./102641-rail-blazers-run.json) |
 | Rail Capital | 420415 | [420415-rail-capital.json](./420415-rail-capital.json) |
-| Rail Cargo Simulator | 33446 | [33446-rail-cargo-simulator.json](./33446-rail-cargo-simulator.json) |
 | Rail Chase | 124326 | [124326-rail-chase.json](./124326-rail-chase.json) |
 | Rail Chase 2 | 39469 | [39469-rail-chase-2.json](./39469-rail-chase-2.json) |
 | Rail Estate | 387367 | [387367-rail-estate.json](./387367-rail-estate.json) |
@@ -3936,7 +3935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebirth of Civilzation | 164034 | [164034-rebirth-of-civilzation.json](./164034-rebirth-of-civilzation.json) |
 | Rebirth of Fortune | 174322 | [174322-rebirth-of-fortune.json](./174322-rebirth-of-fortune.json) |
 | Rebirth of Fortune 2 | 212397 | [212397-rebirth-of-fortune-2.json](./212397-rebirth-of-fortune-2.json) |
-| Rebirth of Island | 33348 | [33348-rebirth-of-island.json](./33348-rebirth-of-island.json) |
 | Rebirth of Myths: Dragonborn | 297616 | [297616-rebirth-of-myths-dragonborn.json](./297616-rebirth-of-myths-dragonborn.json) |
 | Rebirth Online | 208143 | [208143-rebirth-online.json](./208143-rebirth-online.json) |
 | Rebirth RC | 147808 | [147808-rebirth-rc.json](./147808-rebirth-rc.json) |
@@ -5892,7 +5890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Renascor | 389677 | [389677-renascor.json](./389677-renascor.json) |
 | Renations | 64214 | [64214-renations.json](./64214-renations.json) |
 | Rencia | 120925 | [120925-rencia.json](./120925-rencia.json) |
-| Rencounter | 33818 | [33818-rencounter.json](./33818-rencounter.json) |
 | Rendagor | 372058 | [372058-rendagor.json](./372058-rendagor.json) |
 | Render96 | 143305 | [143305-render96.json](./143305-render96.json) |
 | Rendering Ranger: R2 | 38369 | [38369-rendering-ranger-r2.json](./38369-rendering-ranger-r2.json) |
@@ -7426,7 +7423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenge of Meta Knight | 271263 | [271263-revenge-of-meta-knight.json](./271263-revenge-of-meta-knight.json) |
 | Revenge of Meta Knight | 271406 | [271406-revenge-of-meta-knight.json](./271406-revenge-of-meta-knight.json) |
 | Revenge of Noxi | 254148 | [254148-revenge-of-noxi.json](./254148-revenge-of-noxi.json) |
-| Revenge of Roger Rouge | 33516 | [33516-revenge-of-roger-rouge.json](./33516-revenge-of-roger-rouge.json) |
 | Revenge of the 'Gator: Gold | 257393 | [257393-revenge-of-the-gator-gold.json](./257393-revenge-of-the-gator-gold.json) |
 | Revenge of the Antagonist | 290890 | [290890-revenge-of-the-antagonist.json](./290890-revenge-of-the-antagonist.json) |
 | Revenge of the Apes | 40772 | [40772-revenge-of-the-apes.json](./40772-revenge-of-the-apes.json) |
@@ -7737,7 +7733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rewarding Community Bundle | 212579 | [212579-rewarding-community-bundle.json](./212579-rewarding-community-bundle.json) |
 | Rewild | 317762 | [317762-rewild.json](./317762-rewild.json) |
 | Rewilder | 303782 | [303782-rewilder.json](./303782-rewilder.json) |
-| Rewind | 33621 | [33621-rewind.json](./33621-rewind.json) |
 | Rewind | 409829 | [409829-rewind.json](./409829-rewind.json) |
 | Rewind 99 | 374207 | [374207-rewind-99.json](./374207-rewind-99.json) |
 | Rewind And Reclaim | 274821 | [274821-rewind-and-reclaim.json](./274821-rewind-and-reclaim.json) |
@@ -9309,7 +9304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risky Chronicles and the Curse of Destiny | 296595 | [296595-risky-chronicles-and-the-curse-of-destiny.json](./296595-risky-chronicles-and-the-curse-of-destiny.json) |
 | Risky Floors | 167374 | [167374-risky-floors.json](./167374-risky-floors.json) |
 | Risky Mining | 382702 | [382702-risky-mining.json](./382702-risky-mining.json) |
-| Risky Rescue | 33558 | [33558-risky-rescue.json](./33558-risky-rescue.json) |
 | Risky Rider 3D | 175598 | [175598-risky-rider-3d.json](./175598-risky-rider-3d.json) |
 | Risky Roads | 300993 | [300993-risky-roads.json](./300993-risky-roads.json) |
 | Risky Rocket | 360615 | [360615-risky-rocket.json](./360615-risky-rocket.json) |
@@ -9830,7 +9824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road59: A Yakuza’s Last Stand | 326923 | [326923-road59-a-yakuza-s-last-stand.json](./326923-road59-a-yakuza-s-last-stand.json) |
 | RoadBlasters | 12367 | [12367-roadblasters.json](./12367-roadblasters.json) |
 | RoadBlasters | 405055 | [405055-roadblasters.json](./405055-roadblasters.json) |
-| Roadclub: League Racing | 33644 | [33644-roadclub-league-racing.json](./33644-roadclub-league-racing.json) |
 | RoadCraft | 314239 | [314239-roadcraft.json](./314239-roadcraft.json) |
 | RoadCraft: 1-Year Anniversary Edition | 397906 | [397906-roadcraft-1-year-anniversary-edition.json](./397906-roadcraft-1-year-anniversary-edition.json) |
 | RoadCraft: Aramatsu Bowhead 30T | 374731 | [374731-roadcraft-aramatsu-bowhead-30t.json](./374731-roadcraft-aramatsu-bowhead-30t.json) |
