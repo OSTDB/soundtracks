@@ -14532,6 +14532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Heroes: Trails Through Daybreak II | 185864 | [185864-the-legend-of-heroes-trails-through-daybreak-ii.json](./185864-the-legend-of-heroes-trails-through-daybreak-ii.json) |
 | The Legend of Heroes: Trails through Daybreak II - Deluxe Edition | 313763 | [313763-the-legend-of-heroes-trails-through-daybreak-ii-deluxe-edition.json](./313763-the-legend-of-heroes-trails-through-daybreak-ii-deluxe-edition.json) |
 | The Legend of Heroes: Trails through Daybreak II - Limited Edition | 313762 | [313762-the-legend-of-heroes-trails-through-daybreak-ii-limited-edition.json](./313762-the-legend-of-heroes-trails-through-daybreak-ii-limited-edition.json) |
+| The Legend of Heroes: Trails through Daybreak II - Shizuna's Z1 Pit Girl Attire | 431931 | [431931-the-legend-of-heroes-trails-through-daybreak-ii-shizunas-z1-pit-girl-attire.json](./431931-the-legend-of-heroes-trails-through-daybreak-ii-shizunas-z1-pit-girl-attire.json) |
 | The Legend of Heroes: Trails to Azure | 23323 | [23323-the-legend-of-heroes-trails-to-azure.json](./23323-the-legend-of-heroes-trails-to-azure.json) |
 | The Legend of Heroes: Trails to Azure - Deluxe Edition | 249169 | [249169-the-legend-of-heroes-trails-to-azure-deluxe-edition.json](./249169-the-legend-of-heroes-trails-to-azure-deluxe-edition.json) |
 | The Legend of Heroes: Trails to Azure - Limited Edition | 313566 | [313566-the-legend-of-heroes-trails-to-azure-limited-edition.json](./313566-the-legend-of-heroes-trails-to-azure-limited-edition.json) |
@@ -16354,7 +16355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mystery Files of Detective Inaba No. 3 | 131577 | [131577-the-mystery-files-of-detective-inaba-no-3.json](./131577-the-mystery-files-of-detective-inaba-no-3.json) |
 | The Mystery Fountain in Space | 192878 | [192878-the-mystery-fountain-in-space.json](./192878-the-mystery-fountain-in-space.json) |
 | The Mystery Mist | 325156 | [325156-the-mystery-mist.json](./325156-the-mystery-mist.json) |
-| The Mystery of a Lost Planet | 34522 | [34522-the-mystery-of-a-lost-planet.json](./34522-the-mystery-of-a-lost-planet.json) |
 | The Mystery of Arkham Manor | 232516 | [232516-the-mystery-of-arkham-manor.json](./232516-the-mystery-of-arkham-manor.json) |
 | The Mystery of Bikini Island | 286519 | [286519-the-mystery-of-bikini-island.json](./286519-the-mystery-of-bikini-island.json) |
 | The Mystery of Blackthorn Castle 2 | 289974 | [289974-the-mystery-of-blackthorn-castle-2.json](./289974-the-mystery-of-blackthorn-castle-2.json) |
@@ -23235,6 +23235,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This Floor Is Mine | 428646 | [428646-this-floor-is-mine.json](./428646-this-floor-is-mine.json) |
 | This Game | 232780 | [232780-this-game.json](./232780-this-game.json) |
 | This Game | 357815 | [357815-this-game.json](./357815-this-game.json) |
+| This Game Costs 200 Dollars | 431949 | [431949-this-game-costs-200-dollars.json](./431949-this-game-costs-200-dollars.json) |
 | This Game is a Dog | 180322 | [180322-this-game-is-a-dog.json](./180322-this-game-is-a-dog.json) |
 | This Game is Crap | 370888 | [370888-this-game-is-crap.json](./370888-this-game-is-crap.json) |
 | This Game Is Easy | 271566 | [271566-this-game-is-easy.json](./271566-this-game-is-easy.json) |
@@ -27004,7 +27005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tina wa Seirei Tsukai | 194925 | [194925-tina-wa-seirei-tsukai.json](./194925-tina-wa-seirei-tsukai.json) |
 | Tina: Swordswoman of the Scarlet Prison | 115490 | [115490-tina-swordswoman-of-the-scarlet-prison.json](./115490-tina-swordswoman-of-the-scarlet-prison.json) |
 | Tina's Toy Factory | 59900 | [59900-tinas-toy-factory.json](./59900-tinas-toy-factory.json) |
-| Tinboy | 34507 | [34507-tinboy.json](./34507-tinboy.json) |
 | Tincan | 333076 | [333076-tincan.json](./333076-tincan.json) |
 | Tincan 2 | 333212 | [333212-tincan-2.json](./333212-tincan-2.json) |
 | Tincan HD | 333079 | [333079-tincan-hd.json](./333079-tincan-hd.json) |
@@ -30623,6 +30623,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touhou Bunkachou: Shoot the Bullet | 27170 | [27170-touhou-bunkachou-shoot-the-bullet.json](./27170-touhou-bunkachou-shoot-the-bullet.json) |
 | Touhou Cannonball | 111052 | [111052-touhou-cannonball.json](./111052-touhou-cannonball.json) |
 | Touhou Chaos of Black Loong | 322860 | [322860-touhou-chaos-of-black-loong.json](./322860-touhou-chaos-of-black-loong.json) |
+| Touhou Chess | 431654 | [431654-touhou-chess.json](./431654-touhou-chess.json) |
 | Touhou Chinyuuki: Hafling Hearts!! | 63406 | [63406-touhou-chinyuuki-hafling-hearts.json](./63406-touhou-chinyuuki-hafling-hearts.json) |
 | Touhou Chireiden: Subterranean Animism | 27165 | [27165-touhou-chireiden-subterranean-animism.json](./27165-touhou-chireiden-subterranean-animism.json) |
 | Touhou Chouhatsuyou: Burgeoning Tresses of Longevity | 337504 | [337504-touhou-chouhatsuyou-burgeoning-tresses-of-longevity.json](./337504-touhou-chouhatsuyou-burgeoning-tresses-of-longevity.json) |
