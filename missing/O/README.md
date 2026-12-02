@@ -924,7 +924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of Blood and Descent | 317601 | [317601-of-blood-and-descent.json](./317601-of-blood-and-descent.json) |
 | Of Blood and Shadows | 183109 | [183109-of-blood-and-shadows.json](./183109-of-blood-and-shadows.json) |
 | Of Bricks and Patterns | 406362 | [406362-of-bricks-and-patterns.json](./406362-of-bricks-and-patterns.json) |
-| Of Carrots and Blood | 33604 | [33604-of-carrots-and-blood.json](./33604-of-carrots-and-blood.json) |
 | Of Crowns & Chains | 377546 | [377546-of-crowns-and-chains.json](./377546-of-crowns-and-chains.json) |
 | Of Dead Earth | 285078 | [285078-of-dead-earth.json](./285078-of-dead-earth.json) |
 | Of Dice and Minions | 420800 | [420800-of-dice-and-minions.json](./420800-of-dice-and-minions.json) |
@@ -5856,7 +5855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outbreak: Lydia Daniels Collection | 301741 | [301741-outbreak-lydia-daniels-collection.json](./301741-outbreak-lydia-daniels-collection.json) |
 | Outbreak: Old School Collection | 314154 | [314154-outbreak-old-school-collection.json](./314154-outbreak-old-school-collection.json) |
 | Outbreak: Palladium Collection | 196278 | [196278-outbreak-palladium-collection.json](./196278-outbreak-palladium-collection.json) |
-| Outbreak: Pandemic Evolution | 33504 | [33504-outbreak-pandemic-evolution.json](./33504-outbreak-pandemic-evolution.json) |
 | Outbreak: Phantasmagoria Collection | 331428 | [331428-outbreak-phantasmagoria-collection.json](./331428-outbreak-phantasmagoria-collection.json) |
 | Outbreak: Platinum Collection | 205578 | [205578-outbreak-platinum-collection.json](./205578-outbreak-platinum-collection.json) |
 | Outbreak: Retro 2D Nightmares Collection | 339070 | [339070-outbreak-retro-2d-nightmares-collection.json](./339070-outbreak-retro-2d-nightmares-collection.json) |
