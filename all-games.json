@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T06:35:53.698Z",
-  "total_soundtracks": 4013,
+  "generated_at": "2026-12-02T06:56:00.612Z",
+  "total_soundtracks": 4014,
   "games": [
     {
       "igdb_id": 292844,
@@ -27137,6 +27137,20 @@
         {
           "album_name": "Milo and the Magpies (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4o7PDmxbKxQknA3xzkUeuH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 33785,
+      "game_name": "Mimic Arena",
+      "game_url": "https://ostdb.net/games/mimic-arena",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738f9067b62cea8916b489a782",
+      "albums": [
+        {
+          "album_name": "Mimic: Arena (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6jeIVvk9iKsWN8mB10FCk9",
           "apple_music_url": "",
           "album_link_url": ""
         }
