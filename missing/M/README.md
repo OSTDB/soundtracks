@@ -370,7 +370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mad Blocker Arcade | 65744 | [65744-mad-blocker-arcade.json](./65744-mad-blocker-arcade.json) |
 | Mad Blocker HD | 52558 | [52558-mad-blocker-hd.json](./52558-mad-blocker-hd.json) |
 | Mad Bulldozer | 143931 | [143931-mad-bulldozer.json](./143931-mad-bulldozer.json) |
-| Mad Bullets | 33262 | [33262-mad-bullets.json](./33262-mad-bullets.json) |
 | Mad Bullz | 202469 | [202469-mad-bullz.json](./202469-mad-bullz.json) |
 | Mad Burger 3: Wild West | 102040 | [102040-mad-burger-3-wild-west.json](./102040-mad-burger-3-wild-west.json) |
 | Mad Bus | 156101 | [156101-mad-bus.json](./156101-mad-bus.json) |
@@ -1017,7 +1016,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magatsu Wahrheit | 194004 | [194004-magatsu-wahrheit.json](./194004-magatsu-wahrheit.json) |
 | Magazine Editor | 29433 | [29433-magazine-editor.json](./29433-magazine-editor.json) |
 | Magazine Mogul | 135642 | [135642-magazine-mogul.json](./135642-magazine-mogul.json) |
-| Magdalena | 33779 | [33779-magdalena.json](./33779-magdalena.json) |
 | Magdalene | 277491 | [277491-magdalene.json](./277491-magdalene.json) |
 | Mage | 120467 | [120467-mage.json](./120467-mage.json) |
 | MAGE | 400712 | [400712-mage.json](./400712-mage.json) |
@@ -1462,7 +1460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Pockets | 12181 | [12181-magic-pockets.json](./12181-magic-pockets.json) |
 | Magic Pot&ter Battlegrounds | 150500 | [150500-magic-pot-and-ter-battlegrounds.json](./150500-magic-pot-and-ter-battlegrounds.json) |
 | Magic Potion Destroyer | 55227 | [55227-magic-potion-destroyer.json](./55227-magic-potion-destroyer.json) |
-| Magic Potion Explorer | 33550 | [33550-magic-potion-explorer.json](./33550-magic-potion-explorer.json) |
 | Magic Potion Liberators | 239811 | [239811-magic-potion-liberators.json](./239811-magic-potion-liberators.json) |
 | Magic Potion Millionaire | 135423 | [135423-magic-potion-millionaire.json](./135423-magic-potion-millionaire.json) |
 | Magic Potion Stories | 252666 | [252666-magic-potion-stories.json](./252666-magic-potion-stories.json) |
@@ -3216,7 +3213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malum Escape | 311500 | [311500-malum-escape.json](./311500-malum-escape.json) |
 | Malum Incarnatum | 336200 | [336200-malum-incarnatum.json](./336200-malum-incarnatum.json) |
 | Malus | 133214 | [133214-malus.json](./133214-malus.json) |
-| Malus Code | 33557 | [33557-malus-code.json](./33557-malus-code.json) |
 | Malvin`s Prehistoric Adventures | 129228 | [129228-malvin-s-prehistoric-adventures.json](./129228-malvin-s-prehistoric-adventures.json) |
 | Malvinas 2032 | 69243 | [69243-malvinas-2032.json](./69243-malvinas-2032.json) |
 | Malvinas: La Ultima Carta | 303645 | [303645-malvinas-la-ultima-carta.json](./303645-malvinas-la-ultima-carta.json) |
@@ -4034,7 +4030,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marble Souls | 412504 | [412504-marble-souls.json](./412504-marble-souls.json) |
 | Marble Stars | 422394 | [422394-marble-stars.json](./422394-marble-stars.json) |
 | Marble Trap | 121977 | [121977-marble-trap.json](./121977-marble-trap.json) |
-| Marble Void | 33235 | [33235-marble-void.json](./33235-marble-void.json) |
 | Marble Watchness | 223625 | [223625-marble-watchness.json](./223625-marble-watchness.json) |
 | Marble Woka Woka | 86673 | [86673-marble-woka-woka.json](./86673-marble-woka-woka.json) |
 | Marble World | 144745 | [144745-marble-world.json](./144745-marble-world.json) |
@@ -7205,7 +7200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze Keeper | 310345 | [310345-maze-keeper.json](./310345-maze-keeper.json) |
 | Maze Knight | 269179 | [269179-maze-knight.json](./269179-maze-knight.json) |
 | Maze Land | 92143 | [92143-maze-land.json](./92143-maze-land.json) |
-| Maze Lord | 33305 | [33305-maze-lord.json](./33305-maze-lord.json) |
 | Maze Lovers Memorial | 367469 | [367469-maze-lovers-memorial.json](./367469-maze-lovers-memorial.json) |
 | Maze Machina | 119646 | [119646-maze-machina.json](./119646-maze-machina.json) |
 | Maze Madness | 101598 | [101598-maze-madness.json](./101598-maze-madness.json) |
@@ -7878,7 +7872,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mecho Tales | 56589 | [56589-mecho-tales.json](./56589-mecho-tales.json) |
 | Mecho Wars | 52567 | [52567-mecho-wars.json](./52567-mecho-wars.json) |
 | Mecho Wars: Desert Ashes | 114174 | [114174-mecho-wars-desert-ashes.json](./114174-mecho-wars-desert-ashes.json) |
-| MechoEcho | 33730 | [33730-mechoecho.json](./33730-mechoecho.json) |
 | Mechone | 151321 | [151321-mechone.json](./151321-mechone.json) |
 | Mechowars | 42818 | [42818-mechowars.json](./42818-mechowars.json) |
 | MechQuest | 78644 | [78644-mechquest.json](./78644-mechquest.json) |
@@ -8206,7 +8199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medieval Nightt: Part 1 | 311804 | [311804-medieval-nightt-part-1.json](./311804-medieval-nightt-part-1.json) |
 | Medieval Pathfinder | 336050 | [336050-medieval-pathfinder.json](./336050-medieval-pathfinder.json) |
 | Medieval Pig | 334432 | [334432-medieval-pig.json](./334432-medieval-pig.json) |
-| Medieval Playground | 33708 | [33708-medieval-playground.json](./33708-medieval-playground.json) |
 | Medieval Quest | 406848 | [406848-medieval-quest.json](./406848-medieval-quest.json) |
 | Medieval Questionnaire | 288816 | [288816-medieval-questionnaire.json](./288816-medieval-questionnaire.json) |
 | Medieval Real Estate | 81773 | [81773-medieval-real-estate.json](./81773-medieval-real-estate.json) |
@@ -9832,7 +9824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Melancholy Date | 245949 | [245949-melancholy-date.json](./245949-melancholy-date.json) |
 | Melancholy Lake: Camocipher12 Shorts | 408711 | [408711-melancholy-lake-camocipher12-shorts.json](./408711-melancholy-lake-camocipher12-shorts.json) |
 | Melancholy Love | 139483 | [139483-melancholy-love.json](./139483-melancholy-love.json) |
-| Melancholy Republic | 33666 | [33666-melancholy-republic.json](./33666-melancholy-republic.json) |
 | Melania | 188697 | [188697-melania.json](./188697-melania.json) |
 | Melanie and the Magic Forest | 311946 | [311946-melanie-and-the-magic-forest.json](./311946-melanie-and-the-magic-forest.json) |
 | Melbits POD | 138236 | [138236-melbits-pod.json](./138236-melbits-pod.json) |
@@ -11561,7 +11552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metasweeper | 217352 | [217352-metasweeper.json](./217352-metasweeper.json) |
 | Metathrone | 173771 | [173771-metathrone.json](./173771-metathrone.json) |
 | Metatron | 120061 | [120061-metatron.json](./120061-metatron.json) |
-| MetaTron | 33213 | [33213-metatron.json](./33213-metatron.json) |
 | Metavaxx | 159052 | [159052-metavaxx.json](./159052-metavaxx.json) |
 | Metaverse | 17885 | [17885-metaverse.json](./17885-metaverse.json) |
 | Metaverse Construction Kit | 34001 | [34001-metaverse-construction-kit.json](./34001-metaverse-construction-kit.json) |
@@ -12037,7 +12027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miasmata | 11062 | [11062-miasmata.json](./11062-miasmata.json) |
 | Miautemágica | 393559 | [393559-miautemagica.json](./393559-miautemagica.json) |
 | Miazma or the Devil's Stone | 99012 | [99012-miazma-or-the-devils-stone.json](./99012-miazma-or-the-devils-stone.json) |
-| Mibibli's Quest | 33229 | [33229-mibiblis-quest.json](./33229-mibiblis-quest.json) |
 | Mibo: Escape Adventure | 194156 | [194156-mibo-escape-adventure.json](./194156-mibo-escape-adventure.json) |
 | Miboujin Nikki: Akogare no Ano Hito to Hitotsu Yane no Shita | 82972 | [82972-miboujin-nikki-akogare-no-ano-hito-to-hitotsu-yane-no-shita.json](./82972-miboujin-nikki-akogare-no-ano-hito-to-hitotsu-yane-no-shita.json) |
 | Mibt | 168974 | [168974-mibt.json](./168974-mibt.json) |
@@ -13145,7 +13134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Might | 32223 | [32223-might.json](./32223-might.json) |
 | Might & Magic Collection | 53357 | [53357-might-and-magic-collection.json](./53357-might-and-magic-collection.json) |
 | Might & Magic Heroes VI: Complete Edition | 53356 | [53356-might-and-magic-heroes-vi-complete-edition.json](./53356-might-and-magic-heroes-vi-complete-edition.json) |
-| Might & Magic Heroes VII - Trial by Fire | 33474 | [33474-might-and-magic-heroes-vii-trial-by-fire.json](./33474-might-and-magic-heroes-vii-trial-by-fire.json) |
 | Might & Magic Heroes VII: Complete Edition | 136161 | [136161-might-and-magic-heroes-vii-complete-edition.json](./136161-might-and-magic-heroes-vii-complete-edition.json) |
 | Might & Magic Heroes VII: Deluxe Edition | 53355 | [53355-might-and-magic-heroes-vii-deluxe-edition.json](./53355-might-and-magic-heroes-vii-deluxe-edition.json) |
 | Might & Magic Heroes VII: Ultimate Edition | 219753 | [219753-might-and-magic-heroes-vii-ultimate-edition.json](./219753-might-and-magic-heroes-vii-ultimate-edition.json) |
@@ -13915,7 +13903,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Echoes: Remnants of the Past - Collector's Edition | 349977 | [349977-mind-echoes-remnants-of-the-past-collectors-edition.json](./349977-mind-echoes-remnants-of-the-past-collectors-edition.json) |
 | Mind Echoes: The Lost Mysteries - Collector's Edition | 338696 | [338696-mind-echoes-the-lost-mysteries-collectors-edition.json](./338696-mind-echoes-the-lost-mysteries-collectors-edition.json) |
 | Mind Flowers | 380221 | [380221-mind-flowers.json](./380221-mind-flowers.json) |
-| Mind Games | 33393 | [33393-mind-games.json](./33393-mind-games.json) |
 | Mind Games | 81416 | [81416-mind-games.json](./81416-mind-games.json) |
 | Mind Games Entertainment Pack for Windows | 119138 | [119138-mind-games-entertainment-pack-for-windows.json](./119138-mind-games-entertainment-pack-for-windows.json) |
 | Mind Gazing | 424176 | [424176-mind-gazing.json](./424176-mind-gazing.json) |
@@ -14022,7 +14009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minda | 368256 | [368256-minda.json](./368256-minda.json) |
 | MindArms | 346382 | [346382-mindarms.json](./346382-mindarms.json) |
 | Mindaro | 355123 | [355123-mindaro.json](./355123-mindaro.json) |
-| Mindball Play | 33455 | [33455-mindball-play.json](./33455-mindball-play.json) |
 | Mindbender | 71529 | [71529-mindbender.json](./71529-mindbender.json) |
 | MindBloc | 260004 | [260004-mindbloc.json](./260004-mindbloc.json) |
 | Mindblood Genesis | 257172 | [257172-mindblood-genesis.json](./257172-mindblood-genesis.json) |
@@ -14064,7 +14050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mindless | 153001 | [153001-mindless.json](./153001-mindless.json) |
 | MindLess | 128457 | [128457-mindless.json](./128457-mindless.json) |
 | Mindless Breakpoint | 236440 | [236440-mindless-breakpoint.json](./236440-mindless-breakpoint.json) |
-| Mindless Running | 33533 | [33533-mindless-running.json](./33533-mindless-running.json) |
 | MindLoop | 182613 | [182613-mindloop.json](./182613-mindloop.json) |
 | MindLoop | 365195 | [365195-mindloop.json](./365195-mindloop.json) |
 | MindMaze | 94823 | [94823-mindmaze.json](./94823-mindmaze.json) |
@@ -15062,7 +15047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MiniGolf in Frozen City | 99909 | [99909-minigolf-in-frozen-city.json](./99909-minigolf-in-frozen-city.json) |
 | MiniGolf in Venice | 97002 | [97002-minigolf-in-venice.json](./97002-minigolf-in-venice.json) |
 | MiniGolf Island | 235156 | [235156-minigolf-island.json](./235156-minigolf-island.json) |
-| MiniGolf Mania | 33237 | [33237-minigolf-mania.json](./33237-minigolf-mania.json) |
 | Minigolf Maniacs | 209219 | [209219-minigolf-maniacs.json](./209219-minigolf-maniacs.json) |
 | Minigolf Party | 182200 | [182200-minigolf-party.json](./182200-minigolf-party.json) |
 | Minigolf Rush | 401563 | [401563-minigolf-rush.json](./401563-minigolf-rush.json) |
@@ -16570,7 +16554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moadra | 190169 | [190169-moadra.json](./190169-moadra.json) |
 | Moai | 285721 | [285721-moai.json](./285721-moai.json) |
 | Moai 3: Trade Mission | 58646 | [58646-moai-3-trade-mission.json](./58646-moai-3-trade-mission.json) |
-| Moai 3: Trade Mission - Collector's Edition | 33654 | [33654-moai-3-trade-mission-collectors-edition.json](./33654-moai-3-trade-mission-collectors-edition.json) |
 | Moai 4: Terra Incognita | 140193 | [140193-moai-4-terra-incognita.json](./140193-moai-4-terra-incognita.json) |
 | Moai 4: Terra Incognita - Collector's Edition | 32571 | [32571-moai-4-terra-incognita-collectors-edition.json](./32571-moai-4-terra-incognita-collectors-edition.json) |
 | Moai 5: New Generation - Collector's Edition | 177088 | [177088-moai-5-new-generation-collectors-edition.json](./177088-moai-5-new-generation-collectors-edition.json) |
@@ -19286,7 +19269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moonlight | 221432 | [221432-moonlight.json](./221432-moonlight.json) |
 | Moonlight | 229651 | [229651-moonlight.json](./229651-moonlight.json) |
 | Moonlight | 261534 | [261534-moonlight.json](./261534-moonlight.json) |
-| Moonlight | 33711 | [33711-moonlight.json](./33711-moonlight.json) |
 | Moonlight | 422035 | [422035-moonlight.json](./422035-moonlight.json) |
 | MoonLight | 344831 | [344831-moonlight.json](./344831-moonlight.json) |
 | Moonlight Adventure | 275368 | [275368-moonlight-adventure.json](./275368-moonlight-adventure.json) |
@@ -21568,7 +21550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mr. Mudkip 3 | 323876 | [323876-mr-mudkip-3.json](./323876-mr-mudkip-3.json) |
 | Mr. Mueller's Grand Experiment | 284894 | [284894-mr-muellers-grand-experiment.json](./284894-mr-muellers-grand-experiment.json) |
 | Mr. Mullet | 396424 | [396424-mr-mullet.json](./396424-mr-mullet.json) |
-| Mr. Nibbles Forever | 33372 | [33372-mr-nibbles-forever.json](./33372-mr-nibbles-forever.json) |
 | Mr. Nomad | 270992 | [270992-mr-nomad.json](./270992-mr-nomad.json) |
 | Mr. Nutz | 19782 | [19782-mr-nutz.json](./19782-mr-nutz.json) |
 | Mr. Nutz | 249142 | [249142-mr-nutz.json](./249142-mr-nutz.json) |
@@ -24913,7 +24894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mysteries of the Manor | 297752 | [297752-mysteries-of-the-manor.json](./297752-mysteries-of-the-manor.json) |
 | Mysteries of the Mind: Coma - Collector's Edition | 426208 | [426208-mysteries-of-the-mind-coma-collectors-edition.json](./426208-mysteries-of-the-mind-coma-collectors-edition.json) |
 | Mysteries of the Past: Shadow of the Daemon | 140196 | [140196-mysteries-of-the-past-shadow-of-the-daemon.json](./140196-mysteries-of-the-past-shadow-of-the-daemon.json) |
-| Mysteries of the Past: Shadow of the Daemon - Collector's Edition | 33581 | [33581-mysteries-of-the-past-shadow-of-the-daemon-collectors-edition.json](./33581-mysteries-of-the-past-shadow-of-the-daemon-collectors-edition.json) |
 | Mysteries of the Past: Shadow of the Deamon | 87275 | [87275-mysteries-of-the-past-shadow-of-the-deamon.json](./87275-mysteries-of-the-past-shadow-of-the-deamon.json) |
 | Mysteries Under Lake Ophelia | 178415 | [178415-mysteries-under-lake-ophelia.json](./178415-mysteries-under-lake-ophelia.json) |
 | Mysterious Adventure of Michael | 44205 | [44205-mysterious-adventure-of-michael.json](./44205-mysterious-adventure-of-michael.json) |
@@ -25345,7 +25325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystic Defender | 27989 | [27989-mystic-defender.json](./27989-mystic-defender.json) |
 | Mystic Defense | 30581 | [30581-mystic-defense.json](./30581-mystic-defense.json) |
 | Mystic Destinies: Echoes | 76284 | [76284-mystic-destinies-echoes.json](./76284-mystic-destinies-echoes.json) |
-| Mystic Destinies: Serendipity of Aeons | 33805 | [33805-mystic-destinies-serendipity-of-aeons.json](./33805-mystic-destinies-serendipity-of-aeons.json) |
 | Mystic Destinies: Serendipity of Aeons - Deluxe Edition | 168502 | [168502-mystic-destinies-serendipity-of-aeons-deluxe-edition.json](./168502-mystic-destinies-serendipity-of-aeons-deluxe-edition.json) |
 | Mystic Destinies: Serendipity of Aeons - Hikaru: Book 1 | 168501 | [168501-mystic-destinies-serendipity-of-aeons-hikaru-book-1.json](./168501-mystic-destinies-serendipity-of-aeons-hikaru-book-1.json) |
 | Mystic Destinies: Serendipity of Aeons - Hikaru: Book II | 168505 | [168505-mystic-destinies-serendipity-of-aeons-hikaru-book-ii.json](./168505-mystic-destinies-serendipity-of-aeons-hikaru-book-ii.json) |
@@ -25395,7 +25374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystic Mayhem | 64647 | [64647-mystic-mayhem.json](./64647-mystic-mayhem.json) |
 | Mystic Mayhem Unleashed | 121398 | [121398-mystic-mayhem-unleashed.json](./121398-mystic-mayhem-unleashed.json) |
 | Mystic Maze | 197981 | [197981-mystic-maze.json](./197981-mystic-maze.json) |
-| Mystic Melee | 33218 | [33218-mystic-melee.json](./33218-mystic-melee.json) |
 | Mystic Merchant | 348189 | [348189-mystic-merchant.json](./348189-mystic-merchant.json) |
 | Mystic Messenger | 27259 | [27259-mystic-messenger.json](./27259-mystic-messenger.json) |
 | Mystic Messenger: April Fool's 2017 DLC | 257839 | [257839-mystic-messenger-april-fools-2017-dlc.json](./257839-mystic-messenger-april-fools-2017-dlc.json) |
@@ -25448,7 +25426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystic Warriors Battleground | 245269 | [245269-mystic-warriors-battleground.json](./245269-mystic-warriors-battleground.json) |
 | Mystic Warriors: Wrath of the Ninjas | 39519 | [39519-mystic-warriors-wrath-of-the-ninjas.json](./39519-mystic-warriors-wrath-of-the-ninjas.json) |
 | Mystica | 230921 | [230921-mystica.json](./230921-mystica.json) |
-| Mystica: The Ninth Society | 33377 | [33377-mystica-the-ninth-society.json](./33377-mystica-the-ninth-society.json) |
 | Mystical | 12691 | [12691-mystical.json](./12691-mystical.json) |
 | Mystical | 34821 | [34821-mystical.json](./34821-mystical.json) |
 | Mystical Chain | 202950 | [202950-mystical-chain.json](./202950-mystical-chain.json) |
