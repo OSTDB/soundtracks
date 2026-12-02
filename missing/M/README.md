@@ -2550,6 +2550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maid-San's Bath Towel | 65297 | [65297-maid-sans-bath-towel.json](./65297-maid-sans-bath-towel.json) |
 | Maid-San's Caving Adventure | 65301 | [65301-maid-sans-caving-adventure.json](./65301-maid-sans-caving-adventure.json) |
 | Maid's Melancholy | 247854 | [247854-maids-melancholy.json](./247854-maids-melancholy.json) |
+| Maidan Rush | 432382 | [432382-maidan-rush.json](./432382-maidan-rush.json) |
 | Maiden | 142743 | [142743-maiden.json](./142743-maiden.json) |
 | Maiden | 344870 | [344870-maiden.json](./344870-maiden.json) |
 | Maiden and Lord | 337378 | [337378-maiden-and-lord.json](./337378-maiden-and-lord.json) |
@@ -3242,6 +3243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malzbie's Pinball Collection: The Garden Table | 166016 | [166016-malzbies-pinball-collection-the-garden-table.json](./166016-malzbies-pinball-collection-the-garden-table.json) |
 | Malzbie's Pinball Collection: Time Flight | 162736 | [162736-malzbies-pinball-collection-time-flight.json](./162736-malzbies-pinball-collection-time-flight.json) |
 | Mama | 403441 | [403441-mama.json](./403441-mama.json) |
+| Mama | 432311 | [432311-mama.json](./432311-mama.json) |
 | Mama & Son: Clean House | 270447 | [270447-mama-and-son-clean-house.json](./270447-mama-and-son-clean-house.json) |
 | Mama Cabra | 341167 | [341167-mama-cabra.json](./341167-mama-cabra.json) |
 | Mama Die and Retry | 232953 | [232953-mama-die-and-retry.json](./232953-mama-die-and-retry.json) |
@@ -11004,6 +11006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merry XMerge | 280128 | [280128-merry-xmerge.json](./280128-merry-xmerge.json) |
 | Merry's Errands | 208221 | [208221-merrys-errands.json](./208221-merrys-errands.json) |
 | Merry’s Seven Wishes | 390839 | [390839-merry-s-seven-wishes.json](./390839-merry-s-seven-wishes.json) |
+| Merrymaker | 432325 | [432325-merrymaker.json](./432325-merrymaker.json) |
 | Merto's Part | 168644 | [168644-mertos-part.json](./168644-mertos-part.json) |
 | Meru Purana | 125421 | [125421-meru-purana.json](./125421-meru-purana.json) |
 | Merv Griffin's Crosswords | 50945 | [50945-merv-griffins-crosswords.json](./50945-merv-griffins-crosswords.json) |
@@ -11015,6 +11018,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mes Comptines | 85283 | [85283-mes-comptines.json](./85283-mes-comptines.json) |
 | Mesa | 233214 | [233214-mesa.json](./233214-mesa.json) |
 | Mesa | 252098 | [252098-mesa.json](./252098-mesa.json) |
+| Mescla! | 432319 | [432319-mescla.json](./432319-mescla.json) |
 | Mesektet | 418543 | [418543-mesektet.json](./418543-mesektet.json) |
 | MesetaMiner: CodeName | 173973 | [173973-mesetaminer-codename.json](./173973-mesetaminer-codename.json) |
 | Meseugaki Yeong-ae-nim! | 232426 | [232426-meseugaki-yeong-ae-nim.json](./232426-meseugaki-yeong-ae-nim.json) |
@@ -15708,6 +15712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Misdecayed | 375847 | [375847-misdecayed.json](./375847-misdecayed.json) |
 | Misdie: Into the Game | 351238 | [351238-misdie-into-the-game.json](./351238-misdie-into-the-game.json) |
 | Mise en War | 421766 | [421766-mise-en-war.json](./421766-mise-en-war.json) |
+| Miser King: Gamesforfarm | 432314 | [432314-miser-king-gamesforfarm.json](./432314-miser-king-gamesforfarm.json) |
 | Miserere | 124550 | [124550-miserere.json](./124550-miserere.json) |
 | Miseria | 38032 | [38032-miseria.json](./38032-miseria.json) |
 | Miseria | 397630 | [397630-miseria.json](./397630-miseria.json) |
@@ -19515,6 +19520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moorhuhn: Winter-Edition | 256675 | [256675-moorhuhn-winter-edition.json](./256675-moorhuhn-winter-edition.json) |
 | Moorko | 414155 | [414155-moorko.json](./414155-moorko.json) |
 | Moorland Sonata | 180169 | [180169-moorland-sonata.json](./180169-moorland-sonata.json) |
+| Moorlet | 432323 | [432323-moorlet.json](./432323-moorlet.json) |
 | Moosa: Dirty Fate | 396026 | [396026-moosa-dirty-fate.json](./396026-moosa-dirty-fate.json) |
 | Moose Antipoo Adventure | 122584 | [122584-moose-antipoo-adventure.json](./122584-moose-antipoo-adventure.json) |
 | Moose Boarders | 327381 | [327381-moose-boarders.json](./327381-moose-boarders.json) |
@@ -19532,6 +19538,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moot District | 114436 | [114436-moot-district.json](./114436-moot-district.json) |
 | Mootantz Escape | 56011 | [56011-mootantz-escape.json](./56011-mootantz-escape.json) |
 | Mootation | 412016 | [412016-mootation.json](./412016-mootation.json) |
+| Moove | 432353 | [432353-moove.json](./432353-moove.json) |
 | Mop Boy | 120570 | [120570-mop-boy.json](./120570-mop-boy.json) |
 | Mop of the Dead | 249876 | [249876-mop-of-the-dead.json](./249876-mop-of-the-dead.json) |
 | MOP Operation Cleanup | 32961 | [32961-mop-operation-cleanup.json](./32961-mop-operation-cleanup.json) |
@@ -25010,6 +25017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Case Files: Crossfade - Collector's Edition | 146511 | [146511-mystery-case-files-crossfade-collectors-edition.json](./146511-mystery-case-files-crossfade-collectors-edition.json) |
 | Mystery Case Files: Dire Grove | 5514 | [5514-mystery-case-files-dire-grove.json](./5514-mystery-case-files-dire-grove.json) |
 | Mystery Case Files: Dire Grove - Collector's Edition | 426227 | [426227-mystery-case-files-dire-grove-collectors-edition.json](./426227-mystery-case-files-dire-grove-collectors-edition.json) |
+| Mystery Case Files: Dire Grove Remastered - Collector's Edition | 432370 | [432370-mystery-case-files-dire-grove-remastered-collectors-edition.json](./432370-mystery-case-files-dire-grove-remastered-collectors-edition.json) |
 | Mystery Case Files: Dire Grove, Sacred Grove | 140230 | [140230-mystery-case-files-dire-grove-sacred-grove.json](./140230-mystery-case-files-dire-grove-sacred-grove.json) |
 | Mystery Case Files: Dire Grove, Sacred Grove - Collector's Edition | 135809 | [135809-mystery-case-files-dire-grove-sacred-grove-collectors-edition.json](./135809-mystery-case-files-dire-grove-sacred-grove-collectors-edition.json) |
 | Mystery Case Files: Escape from Ravenhearst | 5516 | [5516-mystery-case-files-escape-from-ravenhearst.json](./5516-mystery-case-files-escape-from-ravenhearst.json) |
