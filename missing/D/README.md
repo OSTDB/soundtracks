@@ -16,6 +16,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | D Pistols | 261005 | [261005-d-pistols.json](./261005-d-pistols.json) |
 | D_Cide Traumerei | 172834 | [172834-d-cide-traumerei.json](./172834-d-cide-traumerei.json) |
 | D-100 | 250968 | [250968-d-100.json](./250968-d-100.json) |
+| D-A: Black | 420593 | [420593-d-a-black.json](./420593-d-a-black.json) |
+| D-A: White | 420594 | [420594-d-a-white.json](./420594-d-a-white.json) |
 | D-Beat Heroes | 403380 | [403380-d-beat-heroes.json](./403380-d-beat-heroes.json) |
 | D-Bug | 296131 | [296131-d-bug.json](./296131-d-bug.json) |
 | D-Corp | 142824 | [142824-d-corp.json](./142824-d-corp.json) |
@@ -5807,7 +5809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Decisive Battles of WWII: Ardennes Offensive | 209091 | [209091-decisive-battles-of-wwii-ardennes-offensive.json](./209091-decisive-battles-of-wwii-ardennes-offensive.json) |
 | Decisive Battles of WWII: Korsun Pocket | 768 | [768-decisive-battles-of-wwii-korsun-pocket.json](./768-decisive-battles-of-wwii-korsun-pocket.json) |
 | Decisive Campaigns: Ardennes Offensive | 143427 | [143427-decisive-campaigns-ardennes-offensive.json](./143427-decisive-campaigns-ardennes-offensive.json) |
-| Decisive Campaigns: Barbarossa | 33205 | [33205-decisive-campaigns-barbarossa.json](./33205-decisive-campaigns-barbarossa.json) |
 | Decisive Campaigns: The Blitzkrieg from Warsaw to Paris | 36053 | [36053-decisive-campaigns-the-blitzkrieg-from-warsaw-to-paris.json](./36053-decisive-campaigns-the-blitzkrieg-from-warsaw-to-paris.json) |
 | Decisive Strike | 199812 | [199812-decisive-strike.json](./199812-decisive-strike.json) |
 | Deck 'Em! | 236650 | [236650-deck-em.json](./236650-deck-em.json) |
@@ -6562,7 +6563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defend Wallace | 424112 | [424112-defend-wallace.json](./424112-defend-wallace.json) |
 | Defend Your Buttress | 76500 | [76500-defend-your-buttress.json](./76500-defend-your-buttress.json) |
 | Defend Your Castle | 383124 | [383124-defend-your-castle.json](./383124-defend-your-castle.json) |
-| Defend Your Crypt | 33130 | [33130-defend-your-crypt.json](./33130-defend-your-crypt.json) |
 | Defend Your Flaahgra | 323038 | [323038-defend-your-flaahgra.json](./323038-defend-your-flaahgra.json) |
 | Defend Your Honor | 402989 | [402989-defend-your-honor.json](./402989-defend-your-honor.json) |
 | Defend Your Kingdom | 41972 | [41972-defend-your-kingdom.json](./41972-defend-your-kingdom.json) |
@@ -14155,8 +14155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dom-2 | 366376 | [366376-dom-2.json](./366376-dom-2.json) |
 | Doma | 269264 | [269264-doma.json](./269264-doma.json) |
 | Domain | 149957 | [149957-domain.json](./149957-domain.json) |
-| Domain Defense | 33197 | [33197-domain-defense.json](./33197-domain-defense.json) |
-| Domain Defense VR | 33183 | [33183-domain-defense-vr.json](./33183-domain-defense-vr.json) |
 | Domain Master | 427706 | [427706-domain-master.json](./427706-domain-master.json) |
 | Domain of God | 368270 | [368270-domain-of-god.json](./368270-domain-of-god.json) |
 | Domain Owner | 312203 | [312203-domain-owner.json](./312203-domain-owner.json) |
@@ -14286,7 +14284,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Domino Royale | 88851 | [88851-domino-royale.json](./88851-domino-royale.json) |
 | Domino Sandbox | 164257 | [164257-domino-sandbox.json](./164257-domino-sandbox.json) |
 | Domino Simulator | 161523 | [161523-domino-simulator.json](./161523-domino-simulator.json) |
-| Domino Sky | 33131 | [33131-domino-sky.json](./33131-domino-sky.json) |
 | Domino Solitaire | 83430 | [83430-domino-solitaire.json](./83430-domino-solitaire.json) |
 | Domino Tinkerer | 426845 | [426845-domino-tinkerer.json](./426845-domino-tinkerer.json) |
 | Domino VR | 31894 | [31894-domino-vr.json](./31894-domino-vr.json) |
@@ -14422,7 +14419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Die | 151570 | [151570-dont-die.json](./151570-dont-die.json) |
 | Don't Die | 343339 | [343339-dont-die.json](./343339-dont-die.json) |
 | Don't Die Alone | 256788 | [256788-dont-die-alone.json](./256788-dont-die-alone.json) |
-| Don't Die Dateless, Dummy! | 33198 | [33198-dont-die-dateless-dummy.json](./33198-dont-die-dateless-dummy.json) |
 | Don't die in space! | 236783 | [236783-dont-die-in-space.json](./236783-dont-die-in-space.json) |
 | Don't Die Roguelike | 395892 | [395892-dont-die-roguelike.json](./395892-dont-die-roguelike.json) |
 | Don't Die, Collect Loot | 247861 | [247861-dont-die-collect-loot.json](./247861-dont-die-collect-loot.json) |
@@ -14947,6 +14943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donkey Kong Pac-Man Crossover | 290237 | [290237-donkey-kong-pac-man-crossover.json](./290237-donkey-kong-pac-man-crossover.json) |
 | Donkey Kong Parking Attendant Arcade Game | 297265 | [297265-donkey-kong-parking-attendant-arcade-game.json](./297265-donkey-kong-parking-attendant-arcade-game.json) |
 | Donkey Kong Plus | 185889 | [185889-donkey-kong-plus.json](./185889-donkey-kong-plus.json) |
+| Donkey Kong QoL Improvement Anniversary Edition Fix the Game Patch | 410426 | [410426-donkey-kong-qol-improvement-anniversary-edition-fix-the-game-patch.json](./410426-donkey-kong-qol-improvement-anniversary-edition-fix-the-game-patch.json) |
 | Donkey Kong Redux | 331437 | [331437-donkey-kong-redux.json](./331437-donkey-kong-redux.json) |
 | Donkey Kong Returns | 191438 | [191438-donkey-kong-returns.json](./191438-donkey-kong-returns.json) |
 | Donkey Kong RNDMZR | 308716 | [308716-donkey-kong-rndmzr.json](./308716-donkey-kong-rndmzr.json) |
@@ -18409,7 +18406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dream C Club: Host Girls on Stage | 62711 | [62711-dream-c-club-host-girls-on-stage.json](./62711-dream-c-club-host-girls-on-stage.json) |
 | Dream Cafe | 271074 | [271074-dream-cafe.json](./271074-dream-cafe.json) |
 | Dream Cage | 329222 | [329222-dream-cage.json](./329222-dream-cage.json) |
-| Dream Car Racing 3D | 32896 | [32896-dream-car-racing-3d.json](./32896-dream-car-racing-3d.json) |
 | Dream Card | 168523 | [168523-dream-card.json](./168523-dream-card.json) |
 | Dream Cars | 53982 | [53982-dream-cars.json](./53982-dream-cars.json) |
 | Dream Cat Paradise | 374175 | [374175-dream-cat-paradise.json](./374175-dream-cat-paradise.json) |
@@ -20054,7 +20050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drunkoff V. | 268296 | [268296-drunkoff-v.json](./268296-drunkoff-v.json) |
 | Drunkonauts | 375201 | [375201-drunkonauts.json](./375201-drunkonauts.json) |
 | Druonio | 177013 | [177013-druonio.json](./177013-druonio.json) |
-| Drusilla Dreams | 33149 | [33149-drusilla-dreams.json](./33149-drusilla-dreams.json) |
 | Druta-Cinta | 324619 | [324619-druta-cinta.json](./324619-druta-cinta.json) |
 | Druuna: Morbus Gravis | 23445 | [23445-druuna-morbus-gravis.json](./23445-druuna-morbus-gravis.json) |
 | Dry | 176804 | [176804-dry.json](./176804-dry.json) |
@@ -20147,7 +20142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dual Chroma: Academy Carols | 238546 | [238546-dual-chroma-academy-carols.json](./238546-dual-chroma-academy-carols.json) |
 | Dual Chroma: Far Shore | 196699 | [196699-dual-chroma-far-shore.json](./196699-dual-chroma-far-shore.json) |
 | Dual Chroma: Haereticus | 259563 | [259563-dual-chroma-haereticus.json](./259563-dual-chroma-haereticus.json) |
-| Dual Core | 33168 | [33168-dual-core.json](./33168-dual-core.json) |
 | Dual Discovery: Unite Challenge | 320318 | [320318-dual-discovery-unite-challenge.json](./320318-dual-discovery-unite-challenge.json) |
 | Dual Eclipse | 309848 | [309848-dual-eclipse.json](./309848-dual-eclipse.json) |
 | Dual Fire Walled City | 375898 | [375898-dual-fire-walled-city.json](./375898-dual-fire-walled-city.json) |
