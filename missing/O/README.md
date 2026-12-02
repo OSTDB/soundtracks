@@ -3687,7 +3687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ookami-kun to Kabocha-kun | 216557 | [216557-ookami-kun-to-kabocha-kun.json](./216557-ookami-kun-to-kabocha-kun.json) |
 | Ookami-otoko Satsujin Jiken | 56755 | [56755-ookami-otoko-satsujin-jiken.json](./56755-ookami-otoko-satsujin-jiken.json) |
 | Ookeenga | 225842 | [225842-ookeenga.json](./225842-ookeenga.json) |
-| Ookibloks | 34516 | [34516-ookibloks.json](./34516-ookibloks.json) |
 | Ookiku Furikabutte: Honto no Ace ni Nareru Kamo | 61431 | [61431-ookiku-furikabutte-honto-no-ace-ni-nareru-kamo.json](./61431-ookiku-furikabutte-honto-no-ace-ni-nareru-kamo.json) |
 | Ookouchi Gengorou Ikka | 247528 | [247528-ookouchi-gengorou-ikka.json](./247528-ookouchi-gengorou-ikka.json) |
 | Ookujira - Giant Whale Rampage | 56244 | [56244-ookujira-giant-whale-rampage.json](./56244-ookujira-giant-whale-rampage.json) |
