@@ -1026,6 +1026,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War in the South Pacific | 26397 | [26397-war-in-the-south-pacific.json](./26397-war-in-the-south-pacific.json) |
 | War In Zone | 408053 | [408053-war-in-zone.json](./408053-war-in-zone.json) |
 | War Inc InfantryZone | 125841 | [125841-war-inc-infantryzone.json](./125841-war-inc-infantryzone.json) |
+| War Inc: Rising | 432524 | [432524-war-inc-rising.json](./432524-war-inc-rising.json) |
 | War Inc. | 94459 | [94459-war-inc.json](./94459-war-inc.json) |
 | War Inc. Battlezone | 16261 | [16261-war-inc-battlezone.json](./16261-war-inc-battlezone.json) |
 | War is Hare | 274523 | [274523-war-is-hare.json](./274523-war-is-hare.json) |
@@ -7470,6 +7471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch's Reign | 153858 | [153858-witchs-reign.json](./153858-witchs-reign.json) |
 | Witch's Rhythm Puzzle | 244594 | [244594-witchs-rhythm-puzzle.json](./244594-witchs-rhythm-puzzle.json) |
 | Witch's Tales | 104743 | [104743-witchs-tales.json](./104743-witchs-tales.json) |
+| Witch’s Tidy-Up | 432548 | [432548-witch-s-tidy-up.json](./432548-witch-s-tidy-up.json) |
 | Witch's Tower | 355199 | [355199-witchs-tower.json](./355199-witchs-tower.json) |
 | Witch's Weapon | 196331 | [196331-witchs-weapon.json](./196331-witchs-weapon.json) |
 | Witch's Wish | 47703 | [47703-witchs-wish.json](./47703-witchs-wish.json) |
