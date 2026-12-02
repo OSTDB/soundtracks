@@ -4203,7 +4203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ReCore: Definitive Edition | 54787 | [54787-recore-definitive-edition.json](./54787-recore-definitive-edition.json) |
 | Recore: Eye of Obsidian | 139396 | [139396-recore-eye-of-obsidian.json](./139396-recore-eye-of-obsidian.json) |
 | Recoup | 373182 | [373182-recoup.json](./373182-recoup.json) |
-| Recourse | 34138 | [34138-recourse.json](./34138-recourse.json) |
 | Recover One ni Hanataba wo | 429045 | [429045-recover-one-ni-hanataba-wo.json](./429045-recover-one-ni-hanataba-wo.json) |
 | Recovering Stolen | 336683 | [336683-recovering-stolen.json](./336683-recovering-stolen.json) |
 | Recovery Dog | 345211 | [345211-recovery-dog.json](./345211-recovery-dog.json) |
@@ -4239,7 +4238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recursed: The Ice Palace | 322272 | [322272-recursed-the-ice-palace.json](./322272-recursed-the-ice-palace.json) |
 | Recursion | 296738 | [296738-recursion.json](./296738-recursion.json) |
 | Recursion | 379376 | [379376-recursion.json](./379376-recursion.json) |
-| Recursion Deluxe | 33924 | [33924-recursion-deluxe.json](./33924-recursion-deluxe.json) |
 | Recursion: Alignment | 418368 | [418368-recursion-alignment.json](./418368-recursion-alignment.json) |
 | Recursive | 382590 | [382590-recursive.json](./382590-recursive.json) |
 | Recursive Dragon | 103648 | [103648-recursive-dragon.json](./103648-recursive-dragon.json) |
@@ -4501,7 +4499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Hands: 2-Player Game | 174002 | [174002-red-hands-2-player-game.json](./174002-red-hands-2-player-game.json) |
 | Red Haven | 218714 | [218714-red-haven.json](./218714-red-haven.json) |
 | Red Hawk | 411129 | [411129-red-hawk.json](./411129-red-hawk.json) |
-| Red Haze | 33886 | [33886-red-haze.json](./33886-red-haze.json) |
 | Red Haze: Bruises Glimmer in Starlight | 325820 | [325820-red-haze-bruises-glimmer-in-starlight.json](./325820-red-haze-bruises-glimmer-in-starlight.json) |
 | Red Head: To The Rescue | 273604 | [273604-red-head-to-the-rescue.json](./273604-red-head-to-the-rescue.json) |
 | Red Heat | 12743 | [12743-red-heat.json](./12743-red-heat.json) |
@@ -11516,7 +11513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Glitch Ultra: Upgrade | 276989 | [276989-rogue-glitch-ultra-upgrade.json](./276989-rogue-glitch-ultra-upgrade.json) |
 | Rogue Hanafuda | 389638 | [389638-rogue-hanafuda.json](./389638-rogue-hanafuda.json) |
 | Rogue Hands! | 333352 | [333352-rogue-hands.json](./333352-rogue-hands.json) |
-| Rogue Harvest | 34280 | [34280-rogue-harvest.json](./34280-rogue-harvest.json) |
 | Rogue Hearts Dungeon | 43269 | [43269-rogue-hearts-dungeon.json](./43269-rogue-hearts-dungeon.json) |
 | Rogue Heist | 105233 | [105233-rogue-heist.json](./105233-rogue-heist.json) |
 | Rogue Heroes | 61120 | [61120-rogue-heroes.json](./61120-rogue-heroes.json) |
@@ -13590,7 +13586,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rubber Duck Frontier | 425578 | [425578-rubber-duck-frontier.json](./425578-rubber-duck-frontier.json) |
 | Rubber Duck Race Simulator | 356535 | [356535-rubber-duck-race-simulator.json](./356535-rubber-duck-race-simulator.json) |
 | Rubber Duck Survival | 411556 | [411556-rubber-duck-survival.json](./411556-rubber-duck-survival.json) |
-| Rubber Ducky and the Rainbow Gun | 34093 | [34093-rubber-ducky-and-the-rainbow-gun.json](./34093-rubber-ducky-and-the-rainbow-gun.json) |
 | Rubber Ducky Massacre | 145876 | [145876-rubber-ducky-massacre.json](./145876-rubber-ducky-massacre.json) |
 | Rubber Head Bob | 314537 | [314537-rubber-head-bob.json](./314537-rubber-head-bob.json) |
 | Rubber Hose Rampage | 285259 | [285259-rubber-hose-rampage.json](./285259-rubber-hose-rampage.json) |
@@ -14160,7 +14155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Pizza Run | 275705 | [275705-run-pizza-run.json](./275705-run-pizza-run.json) |
 | Run Pizza Run 2 | 332988 | [332988-run-pizza-run-2.json](./332988-run-pizza-run-2.json) |
 | Run Prop, Run! | 142058 | [142058-run-prop-run.json](./142058-run-prop-run.json) |
-| Run Rabbit Run | 34282 | [34282-run-rabbit-run.json](./34282-run-rabbit-run.json) |
 | Run Ralph Run | 158112 | [158112-run-ralph-run.json](./158112-run-ralph-run.json) |
 | Run Ran! Side Scrollers | 270018 | [270018-run-ran-side-scrollers.json](./270018-run-ran-side-scrollers.json) |
 | Run Rob Run! | 125608 | [125608-run-rob-run.json](./125608-run-rob-run.json) |
@@ -14216,7 +14210,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run to Infinity: Impossible Mode | 230778 | [230778-run-to-infinity-impossible-mode.json](./230778-run-to-infinity-impossible-mode.json) |
 | Run to Nowhere | 206705 | [206705-run-to-nowhere.json](./206705-run-to-nowhere.json) |
 | Run Tom Hanks Run | 307294 | [307294-run-tom-hanks-run.json](./307294-run-tom-hanks-run.json) |
-| Run Turn Die | 34140 | [34140-run-turn-die.json](./34140-run-turn-die.json) |
 | Run Up | 387801 | [387801-run-up.json](./387801-run-up.json) |
 | Run VR | 95731 | [95731-run-vr.json](./95731-run-vr.json) |
 | Run Willy! | 215866 | [215866-run-willy.json](./215866-run-willy.json) |
@@ -15092,7 +15085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RymdResa | 11735 | [11735-rymdresa.json](./11735-rymdresa.json) |
 | Ryn: And the Thread of Life | 378245 | [378245-ryn-and-the-thread-of-life.json](./378245-ryn-and-the-thread-of-life.json) |
 | Ryne-Arca | 372893 | [372893-ryne-arca.json](./372893-ryne-arca.json) |
-| Rynn's Adventure: Trouble in the Enchanted Forest | 34013 | [34013-rynns-adventure-trouble-in-the-enchanted-forest.json](./34013-rynns-adventure-trouble-in-the-enchanted-forest.json) |
 | Ryo & Gears | 340677 | [340677-ryo-and-gears.json](./340677-ryo-and-gears.json) |
 | Ryo: The Haunted Office | 234538 | [234538-ryo-the-haunted-office.json](./234538-ryo-the-haunted-office.json) |
 | Ryojyoku Chokyou | 97791 | [97791-ryojyoku-chokyou.json](./97791-ryojyoku-chokyou.json) |
