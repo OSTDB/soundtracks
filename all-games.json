@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-01T14:05:59.671Z",
-  "total_soundtracks": 4005,
+  "generated_at": "2026-12-02T02:05:55.933Z",
+  "total_soundtracks": 4006,
   "games": [
     {
       "igdb_id": 292844,
@@ -5905,6 +5905,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/blue-protocol-songs-collection-%E6%98%9F%E3%81%AE%E5%BD%BC%E6%96%B9%E3%81%B8-%E3%83%90%E3%83%95%E3%82%A1%E3%83%AA%E3%82%A2%E8%81%96%E6%AD%8C-ep/1746439816?uo=4",
           "album_link_url": "https://album.link/i/1746439816"
+        }
+      ]
+    },
+    {
+      "igdb_id": 34306,
+      "game_name": "Blue Sheep",
+      "game_url": "https://ostdb.net/games/blue-sheep",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273128853cb69b1c18deb9516c9",
+      "albums": [
+        {
+          "album_name": "Blue Sheep (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5encJL4bE9ZNgCBCqTDODu",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
