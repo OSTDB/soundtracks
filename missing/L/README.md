@@ -2404,6 +2404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Repaire | 413326 | [413326-le-repaire.json](./413326-le-repaire.json) |
 | Le Réprobateur | 28016 | [28016-le-reprobateur.json](./28016-le-reprobateur.json) |
 | Le Sanglot des Cigales R: Tomes 5 et 6 | 276055 | [276055-le-sanglot-des-cigales-r-tomes-5-et-6.json](./276055-le-sanglot-des-cigales-r-tomes-5-et-6.json) |
+| Le Sanglot des Cigales: Cycle des Énigmes | 410359 | [410359-le-sanglot-des-cigales-cycle-des-enigmes.json](./410359-le-sanglot-des-cigales-cycle-des-enigmes.json) |
 | Le Sanglot des Cigales: Tomes 1 et 2 | 276054 | [276054-le-sanglot-des-cigales-tomes-1-et-2.json](./276054-le-sanglot-des-cigales-tomes-1-et-2.json) |
 | Le Sceptre d'Anubis | 304052 | [304052-le-sceptre-danubis.json](./304052-le-sceptre-danubis.json) |
 | Le Schmilblick | 118315 | [118315-le-schmilblick.json](./118315-le-schmilblick.json) |
@@ -4155,6 +4156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Les Quatre Alices | 55490 | [55490-les-quatre-alices.json](./55490-les-quatre-alices.json) |
 | Les Ripoux | 133439 | [133439-les-ripoux.json](./133439-les-ripoux.json) |
 | Les Schtroumpfs Sauvent la Nature | 400625 | [400625-les-schtroumpfs-sauvent-la-nature.json](./400625-les-schtroumpfs-sauvent-la-nature.json) |
+| Les Shadoks, le jeu: La Promenade | 387308 | [387308-les-shadoks-le-jeu-la-promenade.json](./387308-les-shadoks-le-jeu-la-promenade.json) |
 | Les Terres d'Amarande | 69473 | [69473-les-terres-damarande.json](./69473-les-terres-damarande.json) |
 | Les trois Mousquetaires | 264267 | [264267-les-trois-mousquetaires.json](./264267-les-trois-mousquetaires.json) |
 | Les Trucs qui Tombent | 381502 | [381502-les-trucs-qui-tombent.json](./381502-les-trucs-qui-tombent.json) |
@@ -5222,6 +5224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life is Feudal: Your Own | 9243 | [9243-life-is-feudal-your-own.json](./9243-life-is-feudal-your-own.json) |
 | Life Is Hard, and Then You Buy a Cactus | 178957 | [178957-life-is-hard-and-then-you-buy-a-cactus.json](./178957-life-is-hard-and-then-you-buy-a-cactus.json) |
 | Life is Magic | 64426 | [64426-life-is-magic.json](./64426-life-is-magic.json) |
+| Life Is Music | 387309 | [387309-life-is-music.json](./387309-life-is-music.json) |
 | Life Is Not Auto | 237122 | [237122-life-is-not-auto.json](./237122-life-is-not-auto.json) |
 | Life Is Not the End | 156999 | [156999-life-is-not-the-end.json](./156999-life-is-not-the-end.json) |
 | Life is Pain | 239584 | [239584-life-is-pain.json](./239584-life-is-pain.json) |
@@ -7914,7 +7917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locole | 232592 | [232592-locole.json](./232592-locole.json) |
 | Locom | 409151 | [409151-locom.json](./409151-locom.json) |
 | Locomalito Arcade Legends | 278198 | [278198-locomalito-arcade-legends.json](./278198-locomalito-arcade-legends.json) |
-| Locomancer | 32840 | [32840-locomancer.json](./32840-locomancer.json) |
 | LoCoMo | 396125 | [396125-locomo.json](./396125-locomo.json) |
 | Locomochi | 415310 | [415310-locomochi.json](./415310-locomochi.json) |
 | Locomotion | 202410 | [202410-locomotion.json](./202410-locomotion.json) |
@@ -8234,6 +8236,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lollipop Chainsaw 2 Back2Back | 356930 | [356930-lollipop-chainsaw-2-back2back.json](./356930-lollipop-chainsaw-2-back2back.json) |
 | Lollipop Chainsaw RePop: Nintendo Switch 2 Edition | 401101 | [401101-lollipop-chainsaw-repop-nintendo-switch-2-edition.json](./401101-lollipop-chainsaw-repop-nintendo-switch-2-edition.json) |
 | Lollipop Chainsaw: Premium Edition | 268855 | [268855-lollipop-chainsaw-premium-edition.json](./268855-lollipop-chainsaw-premium-edition.json) |
+| Lollipop Chainsaw: Valentine Edition | 418681 | [418681-lollipop-chainsaw-valentine-edition.json](./418681-lollipop-chainsaw-valentine-edition.json) |
 | Lollipop Knight | 195137 | [195137-lollipop-knight.json](./195137-lollipop-knight.json) |
 | Lollipop Land | 230625 | [230625-lollipop-land.json](./230625-lollipop-land.json) |
 | Lollipop: Summer! | 217202 | [217202-lollipop-summer.json](./217202-lollipop-summer.json) |
@@ -10109,7 +10112,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love in the Crimson Void | 288898 | [288898-love-in-the-crimson-void.json](./288898-love-in-the-crimson-void.json) |
 | Love in the Dark | 261573 | [261573-love-in-the-dark.json](./261573-love-in-the-dark.json) |
 | Love in the Distance | 143212 | [143212-love-in-the-distance.json](./143212-love-in-the-distance.json) |
-| Love in the Glen | 33083 | [33083-love-in-the-glen.json](./33083-love-in-the-glen.json) |
 | Love in the Glen: Deluxe Edition | 53291 | [53291-love-in-the-glen-deluxe-edition.json](./53291-love-in-the-glen-deluxe-edition.json) |
 | Love in the Time of Spellphage | 364524 | [364524-love-in-the-time-of-spellphage.json](./364524-love-in-the-time-of-spellphage.json) |
 | Love In the Valley | 284745 | [284745-love-in-the-valley.json](./284745-love-in-the-valley.json) |
