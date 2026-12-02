@@ -1388,7 +1388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vehicle Cavalier | 64199 | [64199-vehicle-cavalier.json](./64199-vehicle-cavalier.json) |
 | Vehicle Construction Kit | 375588 | [375588-vehicle-construction-kit.json](./375588-vehicle-construction-kit.json) |
 | Vehicle No. 4 | 364835 | [364835-vehicle-no-4.json](./364835-vehicle-no-4.json) |
-| Vehicle Simulator | 34243 | [34243-vehicle-simulator.json](./34243-vehicle-simulator.json) |
 | Vehicle VR | 38731 | [38731-vehicle-vr.json](./38731-vehicle-vr.json) |
 | Vehicle! Vehicle! Vehicle!!! | 135442 | [135442-vehicle-vehicle-vehicle.json](./135442-vehicle-vehicle-vehicle.json) |
 | VehiCraft | 116047 | [116047-vehicraft.json](./116047-vehicraft.json) |
@@ -1912,7 +1911,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vertigo Enigma | 407062 | [407062-vertigo-enigma.json](./407062-vertigo-enigma.json) |
 | Vertigo FPS | 103707 | [103707-vertigo-fps.json](./103707-vertigo-fps.json) |
 | Vertigo Racing | 57402 | [57402-vertigo-racing.json](./57402-vertigo-racing.json) |
-| Vertigo Void | 34255 | [34255-vertigo-void.json](./34255-vertigo-void.json) |
 | Vertigo: Binaural Beats | 233063 | [233063-vertigo-binaural-beats.json](./233063-vertigo-binaural-beats.json) |
 | Vertigo: Remastered | 135121 | [135121-vertigo-remastered.json](./135121-vertigo-remastered.json) |
 | Vertigo! | 116908 | [116908-vertigo.json](./116908-vertigo.json) |
@@ -2546,7 +2544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viking Rise | 246290 | [246290-viking-rise.json](./246290-viking-rise.json) |
 | Viking Run | 430613 | [430613-viking-run.json](./430613-viking-run.json) |
 | Viking Rush: Clan Defenders' Glory Clash Chronicle | 235147 | [235147-viking-rush-clan-defenders-glory-clash-chronicle.json](./235147-viking-rush-clan-defenders-glory-clash-chronicle.json) |
-| Viking Saga: New World | 34084 | [34084-viking-saga-new-world.json](./34084-viking-saga-new-world.json) |
 | Viking Saga: The Cursed Ring | 34113 | [34113-viking-saga-the-cursed-ring.json](./34113-viking-saga-the-cursed-ring.json) |
 | Viking Sisters | 117812 | [117812-viking-sisters.json](./117812-viking-sisters.json) |
 | Viking Squad | 24837 | [24837-viking-squad.json](./24837-viking-squad.json) |
@@ -3969,7 +3966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidspace | 128155 | [128155-voidspace.json](./128155-voidspace.json) |
 | Voidspawn | 259356 | [259356-voidspawn.json](./259356-voidspawn.json) |
 | Voidspeed Outlaw | 157026 | [157026-voidspeed-outlaw.json](./157026-voidspeed-outlaw.json) |
-| Voidspire Tactics | 34200 | [34200-voidspire-tactics.json](./34200-voidspire-tactics.json) |
 | Voidstalker | 381926 | [381926-voidstalker.json](./381926-voidstalker.json) |
 | Voidstepper | 384035 | [384035-voidstepper.json](./384035-voidstepper.json) |
 | Voidstorm | 309549 | [309549-voidstorm.json](./309549-voidstorm.json) |
@@ -4218,7 +4214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vortex Rolling | 152743 | [152743-vortex-rolling.json](./152743-vortex-rolling.json) |
 | Vortex Royale | 427220 | [427220-vortex-royale.json](./427220-vortex-royale.json) |
 | Vortex Rush | 98706 | [98706-vortex-rush.json](./98706-vortex-rush.json) |
-| Vortex: The Gateway | 34348 | [34348-vortex-the-gateway.json](./34348-vortex-the-gateway.json) |
 | Vortexika | 232612 | [232612-vortexika.json](./232612-vortexika.json) |
 | Vortexion | 318864 | [318864-vortexion.json](./318864-vortexion.json) |
 | VortexWars2 | 101759 | [101759-vortexwars2.json](./101759-vortexwars2.json) |
@@ -4547,7 +4542,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Kanojo | 75900 | [75900-vr-kanojo.json](./75900-vr-kanojo.json) |
 | VR Kart 360 | 309681 | [309681-vr-kart-360.json](./309681-vr-kart-360.json) |
 | VR Karts | 35536 | [35536-vr-karts.json](./35536-vr-karts.json) |
-| VR Karts SteamVR | 34002 | [34002-vr-karts-steamvr.json](./34002-vr-karts-steamvr.json) |
 | VR Karts: Sprint | 123103 | [123103-vr-karts-sprint.json](./123103-vr-karts-sprint.json) |
 | VR Katherine | 368402 | [368402-vr-katherine.json](./368402-vr-katherine.json) |
 | VR Kayaking Game | 186255 | [186255-vr-kayaking-game.json](./186255-vr-kayaking-game.json) |
@@ -4799,7 +4793,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vroom Vroom Bundle! | 96360 | [96360-vroom-vroom-bundle.json](./96360-vroom-vroom-bundle.json) |
 | Vroom Vroom Valley | 253444 | [253444-vroom-vroom-valley.json](./253444-vroom-vroom-valley.json) |
 | Vroom: Aerie | 19052 | [19052-vroom-aerie.json](./19052-vroom-aerie.json) |
-| Vroom: Galleon | 34188 | [34188-vroom-galleon.json](./34188-vroom-galleon.json) |
 | Vroom! | 165215 | [165215-vroom.json](./165215-vroom.json) |
 | Vroomies | 296734 | [296734-vroomies.json](./296734-vroomies.json) |
 | Vroomist | 32915 | [32915-vroomist.json](./32915-vroomist.json) |
