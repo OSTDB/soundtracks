@@ -1782,6 +1782,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sanctuary of the Ruler | 427264 | [427264-sanctuary-of-the-ruler.json](./427264-sanctuary-of-the-ruler.json) |
 | Sanctuary Saga | 233575 | [233575-sanctuary-saga.json](./233575-sanctuary-saga.json) |
 | Sanctuary VR | 30182 | [30182-sanctuary-vr.json](./30182-sanctuary-vr.json) |
+| Sanctuary: Iovela | 432506 | [432506-sanctuary-iovela.json](./432506-sanctuary-iovela.json) |
 | Sanctuary: Shattered Sun | 235668 | [235668-sanctuary-shattered-sun.json](./235668-sanctuary-shattered-sun.json) |
 | SanctuaryRPG: Black Edition | 25549 | [25549-sanctuaryrpg-black-edition.json](./25549-sanctuaryrpg-black-edition.json) |
 | Sanctum | 236690 | [236690-sanctum.json](./236690-sanctum.json) |
@@ -7359,6 +7360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sex Motel | 288885 | [288885-sex-motel.json](./288885-sex-motel.json) |
 | Sex Novel: Cheating Wife | 418852 | [418852-sex-novel-cheating-wife.json](./418852-sex-novel-cheating-wife.json) |
 | Sex Novel: Cheating Wife 2 | 411242 | [411242-sex-novel-cheating-wife-2.json](./411242-sex-novel-cheating-wife-2.json) |
+| Sex Novel: Cheating Wife 3 | 432505 | [432505-sex-novel-cheating-wife-3.json](./432505-sex-novel-cheating-wife-3.json) |
 | Sex Novel: Swingers Villa | 417821 | [417821-sex-novel-swingers-villa.json](./417821-sex-novel-swingers-villa.json) |
 | Sex Novel: Swingers Yacht | 389755 | [389755-sex-novel-swingers-yacht.json](./389755-sex-novel-swingers-yacht.json) |
 | Sex Office Story | 171580 | [171580-sex-office-story.json](./171580-sex-office-story.json) |
@@ -16030,6 +16032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slime-san: Sheeple's Sequel | 83993 | [83993-slime-san-sheeples-sequel.json](./83993-slime-san-sheeples-sequel.json) |
 | Slime-san: Superslime Edition | 96019 | [96019-slime-san-superslime-edition.json](./96019-slime-san-superslime-edition.json) |
 | Slime, Fire and Soul | 287794 | [287794-slime-fire-and-soul.json](./287794-slime-fire-and-soul.json) |
+| Slime, Get Out! | 432490 | [432490-slime-get-out.json](./432490-slime-get-out.json) |
 | Slime: Desulted | 183465 | [183465-slime-desulted.json](./183465-slime-desulted.json) |
 | Slime: Isekai Memories | 178301 | [178301-slime-isekai-memories.json](./178301-slime-isekai-memories.json) |
 | Slime:Evo | 143021 | [143021-slime-evo.json](./143021-slime-evo.json) |
@@ -16744,6 +16747,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Bowling 3D | 84881 | [84881-smash-bowling-3d.json](./84881-smash-bowling-3d.json) |
 | Smash Boy Ver.KZ | 106547 | [106547-smash-boy-ver-kz.json](./106547-smash-boy-ver-kz.json) |
 | Smash Bros. Rumble | 210677 | [210677-smash-bros-rumble.json](./210677-smash-bros-rumble.json) |
+| Smash Bugs | 432512 | [432512-smash-bugs.json](./432512-smash-bugs.json) |
 | Smash Cars | 335702 | [335702-smash-cars.json](./335702-smash-cars.json) |
 | Smash Cat | 417269 | [417269-smash-cat.json](./417269-smash-cat.json) |
 | Smash Cat | 50219 | [50219-smash-cat.json](./50219-smash-cat.json) |
@@ -22042,6 +22046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SoundlessNightmare | 342541 | [342541-soundlessnightmare.json](./342541-soundlessnightmare.json) |
 | SoundLites | 90594 | [90594-soundlites.json](./90594-soundlites.json) |
 | Soundmarine | 180889 | [180889-soundmarine.json](./180889-soundmarine.json) |
+| Soundness of Mind | 432489 | [432489-soundness-of-mind.json](./432489-soundness-of-mind.json) |
 | Soundodger 2 | 140864 | [140864-soundodger-2.json](./140864-soundodger-2.json) |
 | Soundodger+ | 14408 | [14408-soundodger.json](./14408-soundodger.json) |
 | Soundpatch | 135354 | [135354-soundpatch.json](./135354-soundpatch.json) |
@@ -34454,6 +34459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suite PreCure: Melody Collection | 124063 | [124063-suite-precure-melody-collection.json](./124063-suite-precure-melody-collection.json) |
 | Suite Room no Nemurihime Celebteki Zeitaku Ren'ai | 229029 | [229029-suite-room-no-nemurihime-celebteki-zeitaku-renai.json](./229029-suite-room-no-nemurihime-celebteki-zeitaku-renai.json) |
 | Suite Snake | 198045 | [198045-suite-snake.json](./198045-suite-snake.json) |
+| Suits & Stallions | 432539 | [432539-suits-and-stallions.json](./432539-suits-and-stallions.json) |
 | Suits: A Business RPG | 16135 | [16135-suits-a-business-rpg.json](./16135-suits-a-business-rpg.json) |
 | Suits: Absolute Power | 128034 | [128034-suits-absolute-power.json](./128034-suits-absolute-power.json) |
 | SuitU | 341166 | [341166-suitu.json](./341166-suitu.json) |
