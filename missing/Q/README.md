@@ -228,6 +228,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quack Magic | 338649 | [338649-quack-magic.json](./338649-quack-magic.json) |
 | Quack my Duck | 258392 | [258392-quack-my-duck.json](./258392-quack-my-duck.json) |
 | Quack Quack Up | 402884 | [402884-quack-quack-up.json](./402884-quack-quack-up.json) |
+| Quack Strike | 432367 | [432367-quack-strike.json](./432367-quack-strike.json) |
 | Quackdzilla: Pool Cleaning Simulator | 302003 | [302003-quackdzilla-pool-cleaning-simulator.json](./302003-quackdzilla-pool-cleaning-simulator.json) |
 | Quacker Blaster | 63286 | [63286-quacker-blaster.json](./63286-quacker-blaster.json) |
 | Quacker Bros: First Heist | 310346 | [310346-quacker-bros-first-heist.json](./310346-quacker-bros-first-heist.json) |
