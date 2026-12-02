@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T06:56:00.612Z",
-  "total_soundtracks": 4014,
+  "generated_at": "2026-12-02T07:26:01.116Z",
+  "total_soundtracks": 4015,
   "games": [
     {
       "igdb_id": 292844,
@@ -3683,6 +3683,20 @@
         {
           "album_name": "Aveyond 2: Ean's Quest (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0AhB5gnmOlzjnaA7KJ6GFy",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 33732,
+      "game_name": "Aveyond 4: Shadow of the Mist",
+      "game_url": "https://ostdb.net/games/aveyond-4-shadow-of-the-mist",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27372c8f3072aecc4c16a734a11",
+      "albums": [
+        {
+          "album_name": "Aveyond 4: Shadow of the Mist (Music Soundtrack Selections)",
+          "spotify_url": "https://open.spotify.com/album/70A9jnRHlTn3mECHpyK0La",
           "apple_music_url": "",
           "album_link_url": ""
         }
