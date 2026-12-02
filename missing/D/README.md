@@ -366,6 +366,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dagdrom | 183468 | [183468-dagdrom.json](./183468-dagdrom.json) |
 | Dagdrøm | 223260 | [223260-dagdr-m.json](./223260-dagdr-m.json) |
 | DaGeDar | 47924 | [47924-dagedar.json](./47924-dagedar.json) |
+| Dagesh | 432552 | [432552-dagesh.json](./432552-dagesh.json) |
 | Dagestan Technology Anthology | 52844 | [52844-dagestan-technology-anthology.json](./52844-dagestan-technology-anthology.json) |
 | Dagga | 329462 | [329462-dagga.json](./329462-dagga.json) |
 | Daggan | 173377 | [173377-daggan.json](./173377-daggan.json) |
@@ -9574,6 +9575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoul: Curse of the Soulless | 157273 | [157273-devoul-curse-of-the-soulless.json](./157273-devoul-curse-of-the-soulless.json) |
 | Devour | 139708 | [139708-devour.json](./139708-devour.json) |
 | Devour | 181916 | [181916-devour.json](./181916-devour.json) |
+| Devour & Evolve | 432497 | [432497-devour-and-evolve.json](./432497-devour-and-evolve.json) |
 | Devour the Elixir | 390151 | [390151-devour-the-elixir.json](./390151-devour-the-elixir.json) |
 | Devour Them All | 72510 | [72510-devour-them-all.json](./72510-devour-them-all.json) |
 | Devour: The Carnival | 375085 | [375085-devour-the-carnival.json](./375085-devour-the-carnival.json) |
@@ -14639,6 +14641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Screw Up! | 233636 | [233636-dont-screw-up.json](./233636-dont-screw-up.json) |
 | Don't Shit on My #!$@& Roof | 216308 | [216308-dont-shit-on-my-and-roof.json](./216308-dont-shit-on-my-and-roof.json) |
 | Don't Shit Your Pants | 11537 | [11537-dont-shit-your-pants.json](./11537-dont-shit-your-pants.json) |
+| Don't Shoot (I'm a Man) | 432545 | [432545-dont-shoot-im-a-man.json](./432545-dont-shoot-im-a-man.json) |
 | Don't Shoot First! | 336575 | [336575-dont-shoot-first.json](./336575-dont-shoot-first.json) |
 | Don't Shoot Politics | 339540 | [339540-dont-shoot-politics.json](./339540-dont-shoot-politics.json) |
 | Don't Shoot Rabbit | 113165 | [113165-dont-shoot-rabbit.json](./113165-dont-shoot-rabbit.json) |
