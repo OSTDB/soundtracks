@@ -460,7 +460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mad Muzzles | 41925 | [41925-mad-muzzles.json](./41925-mad-muzzles.json) |
 | Mad News | 265973 | [265973-mad-news.json](./265973-mad-news.json) |
 | Mad News | 79752 | [79752-mad-news.json](./79752-mad-news.json) |
-| Mad Nords: Probably an Epic Quest | 34327 | [34327-mad-nords-probably-an-epic-quest.json](./34327-mad-nords-probably-an-epic-quest.json) |
 | Mad Nurse | 41150 | [41150-mad-nurse.json](./41150-mad-nurse.json) |
 | Mad Octahedron | 104483 | [104483-mad-octahedron.json](./104483-mad-octahedron.json) |
 | Mad Pack | 146046 | [146046-mad-pack.json](./146046-mad-pack.json) |
@@ -842,7 +841,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madoushi Lulba | 235095 | [235095-madoushi-lulba.json](./235095-madoushi-lulba.json) |
 | Madout Big City | 29580 | [29580-madout-big-city.json](./29580-madout-big-city.json) |
 | MadOut Ice Storm | 34479 | [34479-madout-ice-storm.json](./34479-madout-ice-storm.json) |
-| MadOut Open City | 33869 | [33869-madout-open-city.json](./33869-madout-open-city.json) |
 | MadOut: Metal | 187793 | [187793-madout-metal.json](./187793-madout-metal.json) |
 | MadPug | 418257 | [418257-madpug.json](./418257-madpug.json) |
 | Mądra Głowa | 272958 | [272958-madra-g-owa.json](./272958-madra-g-owa.json) |
@@ -5064,7 +5062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mars | 281857 | [281857-mars.json](./281857-mars.json) |
 | Mars | 91026 | [91026-mars.json](./91026-mars.json) |
 | Mars | 91393 | [91393-mars.json](./91393-mars.json) |
-| Mars 2030 | 34234 | [34234-mars-2030.json](./34234-mars-2030.json) |
 | Mars 2055 | 208437 | [208437-mars-2055.json](./208437-mars-2055.json) |
 | Mars 3D | 159197 | [159197-mars-3d.json](./159197-mars-3d.json) |
 | Mars Accident | 157477 | [157477-mars-accident.json](./157477-mars-accident.json) |
@@ -6864,7 +6861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Max's Adventure | 426524 | [426524-maxs-adventure.json](./426524-maxs-adventure.json) |
 | Max's Adventures: Summer Edition | 390077 | [390077-maxs-adventures-summer-edition.json](./390077-maxs-adventures-summer-edition.json) |
 | Max's Big Bust 2 - Max's Bigger Bust | 140626 | [140626-maxs-big-bust-2-maxs-bigger-bust.json](./140626-maxs-big-bust-2-maxs-bigger-bust.json) |
-| Max's Big Bust: A Captain Nekorai Tale | 34086 | [34086-maxs-big-bust-a-captain-nekorai-tale.json](./34086-maxs-big-bust-a-captain-nekorai-tale.json) |
 | Max's Tales | 255151 | [255151-maxs-tales.json](./255151-maxs-tales.json) |
 | MaxControl | 31928 | [31928-maxcontrol.json](./31928-maxcontrol.json) |
 | Maxi 15 | 93934 | [93934-maxi-15.json](./93934-maxi-15.json) |
@@ -11444,7 +11440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metal Survivor | 224520 | [224520-metal-survivor.json](./224520-metal-survivor.json) |
 | Metal Swarm Infinity | 167680 | [167680-metal-swarm-infinity.json](./167680-metal-swarm-infinity.json) |
 | Metal Swat | 208078 | [208078-metal-swat.json](./208078-metal-swat.json) |
-| Metal Tales: Fury of the Guitar Gods | 34080 | [34080-metal-tales-fury-of-the-guitar-gods.json](./34080-metal-tales-fury-of-the-guitar-gods.json) |
 | Metal Tales: Overkill | 149692 | [149692-metal-tales-overkill.json](./149692-metal-tales-overkill.json) |
 | Metal Thunder | 320475 | [320475-metal-thunder.json](./320475-metal-thunder.json) |
 | Metal Toy Excavator | 336842 | [336842-metal-toy-excavator.json](./336842-metal-toy-excavator.json) |
@@ -13097,7 +13092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Midsummer | 369285 | [369285-midsummer.json](./369285-midsummer.json) |
 | Midsummer Leg's Dream | 303791 | [303791-midsummer-legs-dream.json](./303791-midsummer-legs-dream.json) |
 | Midsummer Madness | 154040 | [154040-midsummer-madness.json](./154040-midsummer-madness.json) |
-| Midsummer Night | 34176 | [34176-midsummer-night.json](./34176-midsummer-night.json) |
 | Midtown Crazy Race | 85290 | [85290-midtown-crazy-race.json](./85290-midtown-crazy-race.json) |
 | Midtown Madness | 2348 | [2348-midtown-madness.json](./2348-midtown-madness.json) |
 | Midtown Madness 2 | 5930 | [5930-midtown-madness-2.json](./5930-midtown-madness-2.json) |
@@ -13577,7 +13571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Military:Run | 101463 | [101463-military-run.json](./101463-military-run.json) |
 | Military.io | 197362 | [197362-military-io.json](./197362-military-io.json) |
 | Milites Fortunae | 249210 | [249210-milites-fortunae.json](./249210-milites-fortunae.json) |
-| Militia | 34028 | [34028-militia.json](./34028-militia.json) |
 | Militsioner | 138274 | [138274-militsioner.json](./138274-militsioner.json) |
 | Milk | 229592 | [229592-milk.json](./229592-milk.json) |
 | Milk | 314396 | [314396-milk.json](./314396-milk.json) |
@@ -15076,7 +15069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minigolf Rush | 401563 | [401563-minigolf-rush.json](./401563-minigolf-rush.json) |
 | Minigolf the Game | 66598 | [66598-minigolf-the-game.json](./66598-minigolf-the-game.json) |
 | MiniGolf Tour | 165603 | [165603-minigolf-tour.json](./165603-minigolf-tour.json) |
-| Minigolf VR | 34356 | [34356-minigolf-vr.json](./34356-minigolf-vr.json) |
 | MinigolfParkVR | 114465 | [114465-minigolfparkvr.json](./114465-minigolfparkvr.json) |
 | Minigore | 76624 | [76624-minigore.json](./76624-minigore.json) |
 | Minigore 2: Zombies | 64188 | [64188-minigore-2-zombies.json](./64188-minigore-2-zombies.json) |
@@ -16158,7 +16150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mistero a Villa MilaFlora | 115258 | [115258-mistero-a-villa-milaflora.json](./115258-mistero-a-villa-milaflora.json) |
 | Mistery | 237470 | [237470-mistery.json](./237470-mistery.json) |
 | Mistery | 264046 | [264046-mistery.json](./264046-mistery.json) |
-| Mistfal | 34068 | [34068-mistfal.json](./34068-mistfal.json) |
 | Mistfall | 239042 | [239042-mistfall.json](./239042-mistfall.json) |
 | Mistfall Ruins | 391249 | [391249-mistfall-ruins.json](./391249-mistfall-ruins.json) |
 | Mistful Crimson Morning | 341911 | [341911-mistful-crimson-morning.json](./341911-mistful-crimson-morning.json) |
@@ -16853,7 +16844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Modavuj Platform | 369631 | [369631-modavuj-platform.json](./369631-modavuj-platform.json) |
 | Modavuj: Forest Camp | 413149 | [413149-modavuj-forest-camp.json](./413149-modavuj-forest-camp.json) |
 | ModBots | 193577 | [193577-modbots.json](./193577-modbots.json) |
-| Modbox | 34150 | [34150-modbox.json](./34150-modbox.json) |
 | Mode | 61659 | [61659-mode.json](./61659-mode.json) |
 | Model 3 Test Drive | 96057 | [96057-model-3-test-drive.json](./96057-model-3-test-drive.json) |
 | Model Academy | 84606 | [84606-model-academy.json](./84606-model-academy.json) |
@@ -25577,7 +25567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MythBusters: The First Experiment | 199095 | [199095-mythbusters-the-first-experiment.json](./199095-mythbusters-the-first-experiment.json) |
 | MythBusters: The Game | 118232 | [118232-mythbusters-the-game.json](./118232-mythbusters-the-game.json) |
 | MythClash | 419980 | [419980-mythclash.json](./419980-mythclash.json) |
-| Mytheon | 34171 | [34171-mytheon.json](./34171-mytheon.json) |
 | Mytheon: Egypt Pack | 170794 | [170794-mytheon-egypt-pack.json](./170794-mytheon-egypt-pack.json) |
 | Mythfall | 304752 | [304752-mythfall.json](./304752-mythfall.json) |
 | Mythgard | 105679 | [105679-mythgard.json](./105679-mythgard.json) |
