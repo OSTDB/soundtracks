@@ -1438,7 +1438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You: The Untold Stories | 106543 | [106543-you-the-untold-stories.json](./106543-you-the-untold-stories.json) |
 | You. Me. Heaven. | 329483 | [329483-you-me-heaven.json](./329483-you-me-heaven.json) |
 | You. Me. Hell. | 329480 | [329480-you-me-hell.json](./329480-you-me-hell.json) |
-| You... and who else? | 33098 | [33098-you-and-who-else.json](./33098-you-and-who-else.json) |
 | You’d Be Surprised!? Everyday English Vocabulary Fill-in-the-Blank Quiz | 396869 | [396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json](./396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json) |
 | You'll Be Mined | 428726 | [428726-youll-be-mined.json](./428726-youll-be-mined.json) |
 | You’ll Never Find It! | 423579 | [423579-you-ll-never-find-it.json](./423579-you-ll-never-find-it.json) |
@@ -2356,6 +2355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuri Paddle: An Anime Convention Murder Mystery | 318404 | [318404-yuri-paddle-an-anime-convention-murder-mystery.json](./318404-yuri-paddle-an-anime-convention-murder-mystery.json) |
 | Yuri Sword Saga | 291062 | [291062-yuri-sword-saga.json](./291062-yuri-sword-saga.json) |
 | Yuri-iro Frottage | 428351 | [428351-yuri-iro-frottage.json](./428351-yuri-iro-frottage.json) |
+| Yuri's Enlightenment | 387761 | [387761-yuris-enlightenment.json](./387761-yuris-enlightenment.json) |
 | Yurikago | 150898 | [150898-yurikago.json](./150898-yurikago.json) |
 | Yurikago yori Tenshi made | 402470 | [402470-yurikago-yori-tenshi-made.json](./402470-yurikago-yori-tenshi-made.json) |
 | Yurippoi Date | 425954 | [425954-yurippoi-date.json](./425954-yurippoi-date.json) |
