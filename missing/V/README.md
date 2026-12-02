@@ -317,7 +317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valencia Surehunter: Staff of the Irismancer | 360544 | [360544-valencia-surehunter-staff-of-the-irismancer.json](./360544-valencia-surehunter-staff-of-the-irismancer.json) |
 | Valendor | 398807 | [398807-valendor.json](./398807-valendor.json) |
 | Valenium | 382294 | [382294-valenium.json](./382294-valenium.json) |
-| Valens | 33537 | [33537-valens.json](./33537-valens.json) |
 | Valentina | 147092 | [147092-valentina.json](./147092-valentina.json) |
 | Valentine Candy Break | 210695 | [210695-valentine-candy-break.json](./210695-valentine-candy-break.json) |
 | Valentine Candy Break 2 | 194392 | [194392-valentine-candy-break-2.json](./194392-valentine-candy-break-2.json) |
@@ -3888,7 +3887,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Tyrant | 95078 | [95078-void-tyrant.json](./95078-void-tyrant.json) |
 | Void Vanguard | 419331 | [419331-void-vanguard.json](./419331-void-vanguard.json) |
 | Void Vanguards | 384045 | [384045-void-vanguards.json](./384045-void-vanguards.json) |
-| Void Vikings | 33573 | [33573-void-vikings.json](./33573-void-vikings.json) |
 | Void War | 291212 | [291212-void-war.json](./291212-void-war.json) |
 | Void War | 73668 | [73668-void-war.json](./73668-void-war.json) |
 | Void Ward | 419264 | [419264-void-ward.json](./419264-void-ward.json) |
@@ -4716,7 +4714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vrack Botanicals | 257135 | [257135-vrack-botanicals.json](./257135-vrack-botanicals.json) |
 | Vradark's Revenge | 231823 | [231823-vradarks-revenge.json](./231823-vradarks-revenge.json) |
 | VRAdventure | 124156 | [124156-vradventure.json](./124156-vradventure.json) |
-| VRAmp | 33766 | [33766-vramp.json](./33766-vramp.json) |
 | VRandish | 156797 | [156797-vrandish.json](./156797-vrandish.json) |
 | VRange | 110491 | [110491-vrange.json](./110491-vrange.json) |
 | Vranygrai | 235766 | [235766-vranygrai.json](./235766-vranygrai.json) |
