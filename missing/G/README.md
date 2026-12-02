@@ -389,7 +389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GagImpact | 390267 | [390267-gagimpact.json](./390267-gagimpact.json) |
 | Gah! | 258508 | [258508-gah.json](./258508-gah.json) |
 | Gahkthun of the Golden Lightning | 27000 | [27000-gahkthun-of-the-golden-lightning.json](./27000-gahkthun-of-the-golden-lightning.json) |
-| Gahkthun of the Golden Lightning: Steam Edition | 33106 | [33106-gahkthun-of-the-golden-lightning-steam-edition.json](./33106-gahkthun-of-the-golden-lightning-steam-edition.json) |
 | GAI Stops Auto: Right Version Simulator | 157125 | [157125-gai-stops-auto-right-version-simulator.json](./157125-gai-stops-auto-right-version-simulator.json) |
 | Gai Travel | 100240 | [100240-gai-travel.json](./100240-gai-travel.json) |
 | Gaia | 106502 | [106502-gaia.json](./106502-gaia.json) |
@@ -4497,7 +4496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Town | 303288 | [303288-ghost-town.json](./303288-ghost-town.json) |
 | Ghost Town | 335127 | [335127-ghost-town.json](./335127-ghost-town.json) |
 | Ghost Town | 92178 | [92178-ghost-town.json](./92178-ghost-town.json) |
-| Ghost Town Mine Ride & Shootin' Gallery | 33079 | [33079-ghost-town-mine-ride-and-shootin-gallery.json](./33079-ghost-town-mine-ride-and-shootin-gallery.json) |
 | Ghost Town Mysteries: Bodie | 53081 | [53081-ghost-town-mysteries-bodie.json](./53081-ghost-town-mysteries-bodie.json) |
 | Ghost Town: Dawn of War | 152317 | [152317-ghost-town-dawn-of-war.json](./152317-ghost-town-dawn-of-war.json) |
 | Ghost Towns: Cats of Ulthar | 59499 | [59499-ghost-towns-cats-of-ulthar.json](./59499-ghost-towns-cats-of-ulthar.json) |
@@ -6355,6 +6353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Go Magnet! | 297513 | [297513-go-go-magnet.json](./297513-go-go-magnet.json) |
 | Go go mr yamaguchi | 39811 | [39811-go-go-mr-yamaguchi.json](./39811-go-go-mr-yamaguchi.json) |
 | Go Go Muffin | 212451 | [212451-go-go-muffin.json](./212451-go-go-muffin.json) |
+| Go Go Plant 2 | 412704 | [412704-go-go-plant-2.json](./412704-go-go-plant-2.json) |
 | Go Go Plant! | 412702 | [412702-go-go-plant.json](./412702-go-go-plant.json) |
 | Go Go Poncho! | 89958 | [89958-go-go-poncho.json](./89958-go-go-poncho.json) |
 | Go Go Redball | 239245 | [239245-go-go-redball.json](./239245-go-go-redball.json) |
@@ -8493,6 +8492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gorilla Soccer | 204037 | [204037-gorilla-soccer.json](./204037-gorilla-soccer.json) |
 | Gorilla Tag | 143228 | [143228-gorilla-tag.json](./143228-gorilla-tag.json) |
 | Gorilla Tag Contagion | 409988 | [409988-gorilla-tag-contagion.json](./409988-gorilla-tag-contagion.json) |
+| Gorilla Tag Monke Mayhem | 411841 | [411841-gorilla-tag-monke-mayhem.json](./411841-gorilla-tag-monke-mayhem.json) |
 | Gorilla Town | 128133 | [128133-gorilla-town.json](./128133-gorilla-town.json) |
 | Gorilla Unko | 387627 | [387627-gorilla-unko.json](./387627-gorilla-unko.json) |
 | GorillaCraft | 271548 | [271548-gorillacraft.json](./271548-gorillacraft.json) |
@@ -9847,7 +9847,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Cab | 270132 | [270132-gravity-cab.json](./270132-gravity-cab.json) |
 | Gravity Castle | 233706 | [233706-gravity-castle.json](./233706-gravity-castle.json) |
 | Gravity Cat | 143705 | [143705-gravity-cat.json](./143705-gravity-cat.json) |
-| Gravity Cat | 32853 | [32853-gravity-cat.json](./32853-gravity-cat.json) |
 | Gravity Changing | 424251 | [424251-gravity-changing.json](./424251-gravity-changing.json) |
 | Gravity Chaos: Video Store | 430127 | [430127-gravity-chaos-video-store.json](./430127-gravity-chaos-video-store.json) |
 | Gravity Chase | 125656 | [125656-gravity-chase.json](./125656-gravity-chase.json) |
@@ -10703,6 +10702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GridRoad | 269761 | [269761-gridroad.json](./269761-gridroad.json) |
 | Gridrunner | 18663 | [18663-gridrunner.json](./18663-gridrunner.json) |
 | Gridrunner | 310566 | [310566-gridrunner.json](./310566-gridrunner.json) |
+| Gridrunner 2K | 425199 | [425199-gridrunner-2k.json](./425199-gridrunner-2k.json) |
 | Gridrunner Revolution | 14947 | [14947-gridrunner-revolution.json](./14947-gridrunner-revolution.json) |
 | Gridrunner++ | 61033 | [61033-gridrunner.json](./61033-gridrunner.json) |
 | Gridrush | 427710 | [427710-gridrush.json](./427710-gridrush.json) |
