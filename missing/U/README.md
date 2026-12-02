@@ -2138,6 +2138,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undertale Hard Mode: Director's Cut | 364600 | [364600-undertale-hard-mode-directors-cut.json](./364600-undertale-hard-mode-directors-cut.json) |
 | Undertale Last Breath | 218848 | [218848-undertale-last-breath.json](./218848-undertale-last-breath.json) |
 | Undertale Last Breath Renewed | 223646 | [223646-undertale-last-breath-renewed.json](./223646-undertale-last-breath-renewed.json) |
+| Undertale Last Breath: Resurrection | 425773 | [425773-undertale-last-breath-resurrection.json](./425773-undertale-last-breath-resurrection.json) |
 | Undertale Patience | 307154 | [307154-undertale-patience.json](./307154-undertale-patience.json) |
 | Undertale Perseverance | 398006 | [398006-undertale-perseverance.json](./398006-undertale-perseverance.json) |
 | Undertale Plus | 329655 | [329655-undertale-plus.json](./329655-undertale-plus.json) |
