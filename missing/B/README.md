@@ -6747,6 +6747,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BeeCells XL | 90393 | [90393-beecells-xl.json](./90393-beecells-xl.json) |
 | Beeder's Big Adventure | 417526 | [417526-beeders-big-adventure.json](./417526-beeders-big-adventure.json) |
 | Beeeeeeeam | 82765 | [82765-beeeeeeeam.json](./82765-beeeeeeeam.json) |
+| Beef | 432212 | [432212-beef.json](./432212-beef.json) |
 | Beef Cat Ultra | 295104 | [295104-beef-cat-ultra.json](./295104-beef-cat-ultra.json) |
 | Beef Drop | 14706 | [14706-beef-drop.json](./14706-beef-drop.json) |
 | Beef Jerky | 237039 | [237039-beef-jerky.json](./237039-beef-jerky.json) |
@@ -10202,6 +10203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Arhat: Wujing | 391644 | [391644-black-arhat-wujing.json](./391644-black-arhat-wujing.json) |
 | Black Armor: Battle For Survivors | 326173 | [326173-black-armor-battle-for-survivors.json](./326173-black-armor-battle-for-survivors.json) |
 | Black Astral | 201317 | [201317-black-astral.json](./201317-black-astral.json) |
+| Black Autumn: 1438 | 432090 | [432090-black-autumn-1438.json](./432090-black-autumn-1438.json) |
 | Black Baby | 139292 | [139292-black-baby.json](./139292-black-baby.json) |
 | Black Baby Classic | 178461 | [178461-black-baby-classic.json](./178461-black-baby-classic.json) |
 | Black Bart | 101367 | [101367-black-bart.json](./101367-black-bart.json) |
@@ -19825,6 +19827,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bullet Audyssey | 320253 | [320253-bullet-audyssey.json](./320253-bullet-audyssey.json) |
 | Bullet Ball | 182170 | [182170-bullet-ball.json](./182170-bullet-ball.json) |
 | Bullet Ballet | 348186 | [348186-bullet-ballet.json](./348186-bullet-ballet.json) |
+| Bullet Banshee | 432175 | [432175-bullet-banshee.json](./432175-bullet-banshee.json) |
 | Bullet Barrage Basketball | 417367 | [417367-bullet-barrage-basketball.json](./417367-bullet-barrage-basketball.json) |
 | Bullet Bash | 205246 | [205246-bullet-bash.json](./205246-bullet-bash.json) |
 | Bullet Battle | 174721 | [174721-bullet-battle.json](./174721-bullet-battle.json) |
@@ -20268,6 +20271,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunny Bond | 265395 | [265395-bunny-bond.json](./265395-bunny-bond.json) |
 | Bunny Box Breakout | 221192 | [221192-bunny-box-breakout.json](./221192-bunny-box-breakout.json) |
 | Bunny Bricks | 10855 | [10855-bunny-bricks.json](./10855-bunny-bricks.json) |
+| Bunny Bring Bits | 432095 | [432095-bunny-bring-bits.json](./432095-bunny-bring-bits.json) |
 | Bunny Bundle | 251123 | [251123-bunny-bundle.json](./251123-bunny-bundle.json) |
 | Bunny Bundle 2 | 196280 | [196280-bunny-bundle-2.json](./196280-bunny-bundle-2.json) |
 | Bunny Bunker | 312160 | [312160-bunny-bunker.json](./312160-bunny-bunker.json) |
@@ -20812,6 +20816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bus Driving Simulator 24: City Roads - School Bus | 284960 | [284960-bus-driving-simulator-24-city-roads-school-bus.json](./284960-bus-driving-simulator-24-city-roads-school-bus.json) |
 | Bus Driving Simulator: EVO | 315928 | [315928-bus-driving-simulator-evo.json](./315928-bus-driving-simulator-evo.json) |
 | Bus Escape: Traffic Jam | 357384 | [357384-bus-escape-traffic-jam.json](./357384-bus-escape-traffic-jam.json) |
+| Bus Fever Party: The Original | 432269 | [432269-bus-fever-party-the-original.json](./432269-bus-fever-party-the-original.json) |
 | Bus Fix 2019 | 120179 | [120179-bus-fix-2019.json](./120179-bus-fix-2019.json) |
 | Bus Flipper Simulator | 326464 | [326464-bus-flipper-simulator.json](./326464-bus-flipper-simulator.json) |
 | Bus Manager 26 | 396948 | [396948-bus-manager-26.json](./396948-bus-manager-26.json) |
