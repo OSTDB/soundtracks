@@ -201,13 +201,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hack Time | 51450 | [51450-hack-time.json](./51450-hack-time.json) |
 | Hack Watch | 208501 | [208501-hack-watch.json](./208501-hack-watch.json) |
 | Hack You | 426999 | [426999-hack-you.json](./426999-hack-you.json) |
-| Hack_It | 33489 | [33489-hack-it.json](./33489-hack-it.json) |
 | Hack_Me | 31309 | [31309-hack-me.json](./31309-hack-me.json) |
 | Hack_Me 2 | 29287 | [29287-hack-me-2.json](./29287-hack-me-2.json) |
 | Hack_Me 3 | 120751 | [120751-hack-me-3.json](./120751-hack-me-3.json) |
 | Hack_Me Collection | 53175 | [53175-hack-me-collection.json](./53175-hack-me-collection.json) |
 | Hack-R | 413399 | [413399-hack-r.json](./413399-hack-r.json) |
-| Hack, Slash & Backstab | 33600 | [33600-hack-slash-and-backstab.json](./33600-hack-slash-and-backstab.json) |
 | Hack.bak | 386363 | [386363-hack-bak.json](./386363-hack-bak.json) |
 | Hack.ing | 290927 | [290927-hack-ing.json](./290927-hack-ing.json) |
 | Hack'n Dice | 184438 | [184438-hackn-dice.json](./184438-hackn-dice.json) |
@@ -2214,7 +2212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Rock Pinball | 133434 | [133434-hard-rock-pinball.json](./133434-hard-rock-pinball.json) |
 | Hard Rock Racing | 103878 | [103878-hard-rock-racing.json](./103878-hard-rock-racing.json) |
 | Hard Rock Zombie Truck Plastiline | 109870 | [109870-hard-rock-zombie-truck-plastiline.json](./109870-hard-rock-zombie-truck-plastiline.json) |
-| Hard Room | 33806 | [33806-hard-room.json](./33806-hard-room.json) |
 | Hard Steel | 152710 | [152710-hard-steel.json](./152710-hard-steel.json) |
 | Hard Survivor | 232973 | [232973-hard-survivor.json](./232973-hard-survivor.json) |
 | Hard Tapes | 164054 | [164054-hard-tapes.json](./164054-hard-tapes.json) |
@@ -6836,7 +6833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero for Hire | 192248 | [192248-hero-for-hire.json](./192248-hero-for-hire.json) |
 | Hero Forces | 19141 | [19141-hero-forces.json](./19141-hero-forces.json) |
 | Hero Generations | 17301 | [17301-hero-generations.json](./17301-hero-generations.json) |
-| Hero Generations: ReGen | 33556 | [33556-hero-generations-regen.json](./33556-hero-generations-regen.json) |
 | Hero Go | 100480 | [100480-hero-go.json](./100480-hero-go.json) |
 | Hero Great Wars | 252131 | [252131-hero-great-wars.json](./252131-hero-great-wars.json) |
 | Hero Guider | 316030 | [316030-hero-guider.json](./316030-hero-guider.json) |
@@ -6920,7 +6916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Puzzle | 141384 | [141384-hero-puzzle.json](./141384-hero-puzzle.json) |
 | Hero Quest | 331670 | [331670-hero-quest.json](./331670-hero-quest.json) |
 | Hero Quest: God of Chaos | 368391 | [368391-hero-quest-god-of-chaos.json](./368391-hero-quest-god-of-chaos.json) |
-| Hero Quest: Tower Conflict | 33248 | [33248-hero-quest-tower-conflict.json](./33248-hero-quest-tower-conflict.json) |
 | Hero Raging Fire | 164180 | [164180-hero-raging-fire.json](./164180-hero-raging-fire.json) |
 | Hero Realms | 203785 | [203785-hero-realms.json](./203785-hero-realms.json) |
 | Hero Rescue | 319947 | [319947-hero-rescue.json](./319947-hero-rescue.json) |
@@ -7193,7 +7188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Legionwood: Episode 2 | 171561 | [171561-heroes-of-legionwood-episode-2.json](./171561-heroes-of-legionwood-episode-2.json) |
 | Heroes of Legionwood: Episode 3 | 171562 | [171562-heroes-of-legionwood-episode-3.json](./171562-heroes-of-legionwood-episode-3.json) |
 | Heroes of Loot | 13624 | [13624-heroes-of-loot.json](./13624-heroes-of-loot.json) |
-| Heroes of Loot 2 | 33596 | [33596-heroes-of-loot-2.json](./33596-heroes-of-loot-2.json) |
 | Heroes of Loot: Gauntlet of Power | 243874 | [243874-heroes-of-loot-gauntlet-of-power.json](./243874-heroes-of-loot-gauntlet-of-power.json) |
 | Heroes of Lust and Magic | 417997 | [417997-heroes-of-lust-and-magic.json](./417997-heroes-of-lust-and-magic.json) |
 | Heroes of Magic & Cards | 369047 | [369047-heroes-of-magic-and-cards.json](./369047-heroes-of-magic-and-cards.json) |
@@ -14489,7 +14483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper Black Bass '95 | 61349 | [61349-hyper-black-bass-95.json](./61349-hyper-black-bass-95.json) |
 | Hyper Blob | 54779 | [54779-hyper-blob.json](./54779-hyper-blob.json) |
 | Hyper Bounce Blast | 34328 | [34328-hyper-bounce-blast.json](./34328-hyper-bounce-blast.json) |
-| Hyper Box | 33599 | [33599-hyper-box.json](./33599-hyper-box.json) |
 | Hyper Bullet | 172881 | [172881-hyper-bullet.json](./172881-hyper-bullet.json) |
 | Hyper Bullet | 402564 | [402564-hyper-bullet.json](./402564-hyper-bullet.json) |
 | Hyper Bun Buster: Rocket Hammer Action | 368624 | [368624-hyper-bun-buster-rocket-hammer-action.json](./368624-hyper-bun-buster-rocket-hammer-action.json) |
