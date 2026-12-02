@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T07:26:01.116Z",
-  "total_soundtracks": 4015,
+  "generated_at": "2026-12-02T07:35:56.779Z",
+  "total_soundtracks": 4016,
   "games": [
     {
       "igdb_id": 292844,
@@ -30453,6 +30453,20 @@
         {
           "album_name": "Onimusha: Warlords (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Xfhs2fSndWIkTlEFHr8sq",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 33699,
+      "game_name": "Onion Force",
+      "game_url": "https://ostdb.net/games/onion-force",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273663fae7438fa30139b4b36da",
+      "albums": [
+        {
+          "album_name": "Onion Force (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0KiuBWFvsGizWEJaWgX4oV",
           "apple_music_url": "",
           "album_link_url": ""
         }
