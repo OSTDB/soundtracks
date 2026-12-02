@@ -2865,6 +2865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gee Bee | 2752 | [2752-gee-bee.json](./2752-gee-bee.json) |
 | Gee Bee Air Rally | 12115 | [12115-gee-bee-air-rally.json](./12115-gee-bee-air-rally.json) |
 | Gee, Tea, Eh, Seven? | 422785 | [422785-gee-tea-eh-seven.json](./422785-gee-tea-eh-seven.json) |
+| Geek Fighter | 432225 | [432225-geek-fighter.json](./432225-geek-fighter.json) |
 | Geek Fighter | 90816 | [90816-geek-fighter.json](./90816-geek-fighter.json) |
 | Geek Mind | 124663 | [124663-geek-mind.json](./124663-geek-mind.json) |
 | Geek Resort | 35240 | [35240-geek-resort.json](./35240-geek-resort.json) |
@@ -6139,6 +6140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glyphs of the Pharaohs | 177002 | [177002-glyphs-of-the-pharaohs.json](./177002-glyphs-of-the-pharaohs.json) |
 | Glyphscape | 349401 | [349401-glyphscape.json](./349401-glyphscape.json) |
 | Glyphweaver | 420112 | [420112-glyphweaver.json](./420112-glyphweaver.json) |
+| Glyphwild | 432164 | [432164-glyphwild.json](./432164-glyphwild.json) |
 | Glyphwing: World Geography | 417444 | [417444-glyphwing-world-geography.json](./417444-glyphwing-world-geography.json) |
 | GM Double Fall | 401556 | [401556-gm-double-fall.json](./401556-gm-double-fall.json) |
 | GM Golf Challenge | 401554 | [401554-gm-golf-challenge.json](./401554-gm-golf-challenge.json) |
@@ -6858,6 +6860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God Game | 150432 | [150432-god-game.json](./150432-god-game.json) |
 | God Girl | 250927 | [250927-god-girl.json](./250927-god-girl.json) |
 | God Give Me One More Chance | 400282 | [400282-god-give-me-one-more-chance.json](./400282-god-give-me-one-more-chance.json) |
+| God Guilt: Stealth Ninja Action | 432265 | [432265-god-guilt-stealth-ninja-action.json](./432265-god-guilt-stealth-ninja-action.json) |
 | God Hand | 114865 | [114865-god-hand.json](./114865-god-hand.json) |
 | God Hand | 8803 | [8803-god-hand.json](./8803-god-hand.json) |
 | God Hates Charades | 60899 | [60899-god-hates-charades.json](./60899-god-hates-charades.json) |
@@ -8736,6 +8739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GraalOnline Classic | 57224 | [57224-graalonline-classic.json](./57224-graalonline-classic.json) |
 | GraalOnline Classic+ | 38871 | [38871-graalonline-classic.json](./38871-graalonline-classic.json) |
 | GraalOnline Era | 55842 | [55842-graalonline-era.json](./55842-graalonline-era.json) |
+| GraalOnline Zone | 432251 | [432251-graalonline-zone.json](./432251-graalonline-zone.json) |
 | GraalOnline: Delteria | 82153 | [82153-graalonline-delteria.json](./82153-graalonline-delteria.json) |
 | Graamaseva | 242873 | [242873-graamaseva.json](./242873-graamaseva.json) |
 | Grab | 202813 | [202813-grab.json](./202813-grab.json) |
