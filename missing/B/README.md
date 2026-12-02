@@ -8121,7 +8121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond R'proach | 407643 | [407643-beyond-rproach.json](./407643-beyond-rproach.json) |
 | Beyond Reach | 316725 | [316725-beyond-reach.json](./316725-beyond-reach.json) |
 | Beyond Reality | 317339 | [317339-beyond-reality.json](./317339-beyond-reality.json) |
-| Beyond Reality | 33914 | [33914-beyond-reality.json](./33914-beyond-reality.json) |
 | Beyond Realm | 431199 | [431199-beyond-realm.json](./431199-beyond-realm.json) |
 | Beyond Reason | 303715 | [303715-beyond-reason.json](./303715-beyond-reason.json) |
 | Beyond Revival | 273569 | [273569-beyond-revival.json](./273569-beyond-revival.json) |
@@ -11042,7 +11041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bladeslinger | 63632 | [63632-bladeslinger.json](./63632-bladeslinger.json) |
 | Bladesmith Shop Simulator | 420007 | [420007-bladesmith-shop-simulator.json](./420007-bladesmith-shop-simulator.json) |
 | Bladesong | 254662 | [254662-bladesong.json](./254662-bladesong.json) |
-| Bladestar | 33964 | [33964-bladestar.json](./33964-bladestar.json) |
 | Bladestorm: Nightmare | 19927 | [19927-bladestorm-nightmare.json](./19927-bladestorm-nightmare.json) |
 | Bladestorm: The Hundred Years' War | 6919 | [6919-bladestorm-the-hundred-years-war.json](./6919-bladestorm-the-hundred-years-war.json) |
 | Bladeweave | 420011 | [420011-bladeweave.json](./420011-bladeweave.json) |
@@ -11111,7 +11109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlapRacer | 71507 | [71507-blapracer.json](./71507-blapracer.json) |
 | Blargle and the Quest for the Nothing Burger | 415208 | [415208-blargle-and-the-quest-for-the-nothing-burger.json](./415208-blargle-and-the-quest-for-the-nothing-burger.json) |
 | Blaring Rooms | 377873 | [377873-blaring-rooms.json](./377873-blaring-rooms.json) |
-| Blarp! | 34015 | [34015-blarp.json](./34015-blarp.json) |
 | Blasé Ace | 264405 | [264405-blase-ace.json](./264405-blase-ace.json) |
 | Blaseball | 136475 | [136475-blaseball.json](./136475-blaseball.json) |
 | Blasfemia | 343698 | [343698-blasfemia.json](./343698-blasfemia.json) |
@@ -12677,7 +12674,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood of Darkness | 153434 | [153434-blood-of-darkness.json](./153434-blood-of-darkness.json) |
 | Blood of Heroes | 146880 | [146880-blood-of-heroes.json](./146880-blood-of-heroes.json) |
 | Blood of Jurassic | 48366 | [48366-blood-of-jurassic.json](./48366-blood-of-jurassic.json) |
-| Blood of Magic | 33941 | [33941-blood-of-magic.json](./33941-blood-of-magic.json) |
 | Blood of Mehran | 319481 | [319481-blood-of-mehran.json](./319481-blood-of-mehran.json) |
 | Blood of Old | 28759 | [28759-blood-of-old.json](./28759-blood-of-old.json) |
 | Blood of Old: The Rise To Greatness | 307570 | [307570-blood-of-old-the-rise-to-greatness.json](./307570-blood-of-old-the-rise-to-greatness.json) |
@@ -17857,7 +17853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick Game | 288262 | [288262-brick-game.json](./288262-brick-game.json) |
 | Brick Hero Clash | 259627 | [259627-brick-hero-clash.json](./259627-brick-hero-clash.json) |
 | Brick Hill | 185905 | [185905-brick-hill.json](./185905-brick-hill.json) |
-| Brick Inventions | 34191 | [34191-brick-inventions.json](./34191-brick-inventions.json) |
 | Brick Kick | 40757 | [40757-brick-kick.json](./40757-brick-kick.json) |
 | Brick Mini Golf | 297249 | [297249-brick-mini-golf.json](./297249-brick-mini-golf.json) |
 | Brick Odyssey | 229332 | [229332-brick-odyssey.json](./229332-brick-odyssey.json) |
