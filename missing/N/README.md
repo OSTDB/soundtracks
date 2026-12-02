@@ -288,6 +288,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Namco Gallery Vol. 2 | 64028 | [64028-namco-gallery-vol-2.json](./64028-namco-gallery-vol-2.json) |
 | Namco Gallery Vol. 3 | 64029 | [64029-namco-gallery-vol-3.json](./64029-namco-gallery-vol-3.json) |
 | Namco Games Portal | 220254 | [220254-namco-games-portal.json](./220254-namco-games-portal.json) |
+| Namco Heritage Bundle | 432522 | [432522-namco-heritage-bundle.json](./432522-namco-heritage-bundle.json) |
 | Namco High | 62502 | [62502-namco-high.json](./62502-namco-high.json) |
 | Namco History Vol. 1 | 220150 | [220150-namco-history-vol-1.json](./220150-namco-history-vol-1.json) |
 | Namco History Vol. 2 | 220151 | [220151-namco-history-vol-2.json](./220151-namco-history-vol-2.json) |
@@ -1304,6 +1305,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Navigating the Labyrinth | 274549 | [274549-navigating-the-labyrinth.json](./274549-navigating-the-labyrinth.json) |
 | Navigator | 105612 | [105612-navigator.json](./105612-navigator.json) |
 | Navigator | 377348 | [377348-navigator.json](./377348-navigator.json) |
+| Navigator Project | 432537 | [432537-navigator-project.json](./432537-navigator-project.json) |
 | Navigatris | 94666 | [94666-navigatris.json](./94666-navigatris.json) |
 | Navigavia: Kirka's Island | 267107 | [267107-navigavia-kirkas-island.json](./267107-navigavia-kirkas-island.json) |
 | Navin: In Search of the Light | 157462 | [157462-navin-in-search-of-the-light.json](./157462-navin-in-search-of-the-light.json) |
@@ -2978,6 +2980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoNomicon | 37005 | [37005-neonomicon.json](./37005-neonomicon.json) |
 | Neonova | 313646 | [313646-neonova.json](./313646-neonova.json) |
 | Neonova Puzzle: Orange | 431410 | [431410-neonova-puzzle-orange.json](./431410-neonova-puzzle-orange.json) |
+| Neonova Puzzle: Pink | 432511 | [432511-neonova-puzzle-pink.json](./432511-neonova-puzzle-pink.json) |
 | NeonPlat | 61930 | [61930-neonplat.json](./61930-neonplat.json) |
 | NeonPlat Adventures | 61929 | [61929-neonplat-adventures.json](./61929-neonplat-adventures.json) |
 | NeonPlat Extreme | 61951 | [61951-neonplat-extreme.json](./61951-neonplat-extreme.json) |
@@ -3577,6 +3580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevertales: The Abomination | 187941 | [187941-nevertales-the-abomination.json](./187941-nevertales-the-abomination.json) |
 | Nevertales: The Beauty Within | 140203 | [140203-nevertales-the-beauty-within.json](./140203-nevertales-the-beauty-within.json) |
 | Nevertales: The Beauty Within - Collector's Edition | 32786 | [32786-nevertales-the-beauty-within-collectors-edition.json](./32786-nevertales-the-beauty-within-collectors-edition.json) |
+| Neverwake | 432496 | [432496-neverwake.json](./432496-neverwake.json) |
 | Neverwards | 342159 | [342159-neverwards.json](./342159-neverwards.json) |
 | Neverway | 339608 | [339608-neverway.json](./339608-neverway.json) |
 | Neverwinter Nights | 216 | [216-neverwinter-nights.json](./216-neverwinter-nights.json) |
