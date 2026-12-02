@@ -714,6 +714,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paddock Note '95 | 268522 | [268522-paddock-note-95.json](./268522-paddock-note-95.json) |
 | Paddy the Penguin | 358622 | [358622-paddy-the-penguin.json](./358622-paddy-the-penguin.json) |
 | Padel Pro World Tour | 409553 | [409553-padel-pro-world-tour.json](./409553-padel-pro-world-tour.json) |
+| PadlessBox | 432275 | [432275-padlessbox.json](./432275-padlessbox.json) |
 | Padria Online | 55553 | [55553-padria-online.json](./55553-padria-online.json) |
 | PafuPafu | 310844 | [310844-pafupafu.json](./310844-pafupafu.json) |
 | Pagan Age | 167465 | [167465-pagan-age.json](./167465-pagan-age.json) |
@@ -2937,6 +2938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parralysis | 399271 | [399271-parralysis.json](./399271-parralysis.json) |
 | Parrot | 186827 | [186827-parrot.json](./186827-parrot.json) |
 | Parrot Hero | 390886 | [390886-parrot-hero.json](./390886-parrot-hero.json) |
+| Parruits! | 432509 | [432509-parruits.json](./432509-parruits.json) |
 | Parry Counter | 414476 | [414476-parry-counter.json](./414476-parry-counter.json) |
 | Parry de Bougai! Dual Runner | 355190 | [355190-parry-de-bougai-dual-runner.json](./355190-parry-de-bougai-dual-runner.json) |
 | Parry King | 263044 | [263044-parry-king.json](./263044-parry-king.json) |
@@ -9416,6 +9418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Jumper | 192040 | [192040-pixel-jumper.json](./192040-pixel-jumper.json) |
 | Pixel Kane | 273439 | [273439-pixel-kane.json](./273439-pixel-kane.json) |
 | Pixel Killers - The Showdown | 56646 | [56646-pixel-killers-the-showdown.json](./56646-pixel-killers-the-showdown.json) |
+| Pixel Kingdom | 432232 | [432232-pixel-kingdom.json](./432232-pixel-kingdom.json) |
 | Pixel Knight | 252675 | [252675-pixel-knight.json](./252675-pixel-knight.json) |
 | Pixel Knight: Nation War | 428917 | [428917-pixel-knight-nation-war.json](./428917-pixel-knight-nation-war.json) |
 | Pixel Knights Online | 227375 | [227375-pixel-knights-online.json](./227375-pixel-knights-online.json) |
@@ -10968,6 +10971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies: Garden Warfare 2 - Deluxe Edition | 81997 | [81997-plants-vs-zombies-garden-warfare-2-deluxe-edition.json](./81997-plants-vs-zombies-garden-warfare-2-deluxe-edition.json) |
 | Plants vs. Zombies: Garden Warfare 2 - No-Brainerz Upgrade | 225460 | [225460-plants-vs-zombies-garden-warfare-2-no-brainerz-upgrade.json](./225460-plants-vs-zombies-garden-warfare-2-no-brainerz-upgrade.json) |
 | Plants vs. Zombies: GOTY Edition | 20546 | [20546-plants-vs-zombies-goty-edition.json](./20546-plants-vs-zombies-goty-edition.json) |
+| Plants vs. Zombies: Harvest Season | 432086 | [432086-plants-vs-zombies-harvest-season.json](./432086-plants-vs-zombies-harvest-season.json) |
 | Plants vs. Zombies: Heroes | 25230 | [25230-plants-vs-zombies-heroes.json](./25230-plants-vs-zombies-heroes.json) |
 | Plants vs. Zombies: Match | 287877 | [287877-plants-vs-zombies-match.json](./287877-plants-vs-zombies-match.json) |
 | Plants vs. Zombies: Original Edition | 310568 | [310568-plants-vs-zombies-original-edition.json](./310568-plants-vs-zombies-original-edition.json) |
