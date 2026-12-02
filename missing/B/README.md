@@ -214,6 +214,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babette | 318874 | [318874-babette.json](./318874-babette.json) |
 | Babies Dream of Dead Worlds | 279742 | [279742-babies-dream-of-dead-worlds.json](./279742-babies-dream-of-dead-worlds.json) |
 | Babies vs. Monsters | 304174 | [304174-babies-vs-monsters.json](./304174-babies-vs-monsters.json) |
+| Babitonga: Puzzle Attack | 432318 | [432318-babitonga-puzzle-attack.json](./432318-babitonga-puzzle-attack.json) |
 | Babka | 343254 | [343254-babka.json](./343254-babka.json) |
 | Babo & Luda Adventure | 421215 | [421215-babo-and-luda-adventure.json](./421215-babo-and-luda-adventure.json) |
 | Babo Violent 2 | 72760 | [72760-babo-violent-2.json](./72760-babo-violent-2.json) |
@@ -512,6 +513,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Back to the Scene | 369609 | [369609-back-to-the-scene.json](./369609-back-to-the-scene.json) |
 | Back to the Village | 395244 | [395244-back-to-the-village.json](./395244-back-to-the-village.json) |
 | Back to the War | 355225 | [355225-back-to-the-war.json](./355225-back-to-the-war.json) |
+| Back to Work | 432308 | [432308-back-to-work.json](./432308-back-to-work.json) |
 | Back Together | 425448 | [425448-back-together.json](./425448-back-together.json) |
 | Back Track | 49165 | [49165-back-track.json](./49165-back-track.json) |
 | Back Wars | 105726 | [105726-back-wars.json](./105726-back-wars.json) |
