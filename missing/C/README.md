@@ -1479,7 +1479,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candelabra Estoscerro | 143077 | [143077-candelabra-estoscerro.json](./143077-candelabra-estoscerro.json) |
 | Candellum | 401706 | [401706-candellum.json](./401706-candellum.json) |
 | Candera: The Forgotten Realm | 127809 | [127809-candera-the-forgotten-realm.json](./127809-candera-the-forgotten-realm.json) |
-| Candice DeBebe's Incredibly Trick Lifestyle | 33246 | [33246-candice-debebes-incredibly-trick-lifestyle.json](./33246-candice-debebes-incredibly-trick-lifestyle.json) |
 | Candice DeBebe's Tantalising Tricks | 223396 | [223396-candice-debebes-tantalising-tricks.json](./223396-candice-debebes-tantalising-tricks.json) |
 | Candidus Caves | 297429 | [297429-candidus-caves.json](./297429-candidus-caves.json) |
 | Candied Carols | 177343 | [177343-candied-carols.json](./177343-candied-carols.json) |
@@ -6161,7 +6160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cell: Emergence | 22326 | [22326-cell-emergence.json](./22326-cell-emergence.json) |
 | Cell: Idle Factory Incremental | 248150 | [248150-cell-idle-factory-incremental.json](./248150-cell-idle-factory-incremental.json) |
 | Cellar | 188520 | [188520-cellar.json](./188520-cellar.json) |
-| Cellar | 33323 | [33323-cellar.json](./33323-cellar.json) |
 | Cellar Cleanup Simulator | 420756 | [420756-cellar-cleanup-simulator.json](./420756-cellar-cleanup-simulator.json) |
 | Cellar Creek | 428687 | [428687-cellar-creek.json](./428687-cellar-creek.json) |
 | Cellar Keeper | 411220 | [411220-cellar-keeper.json](./411220-cellar-keeper.json) |
@@ -7654,7 +7652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chef Ramsay | 248130 | [248130-chef-ramsay.json](./248130-chef-ramsay.json) |
 | Chef RPG | 191154 | [191154-chef-rpg.json](./191154-chef-rpg.json) |
 | Chef Showdown | 256391 | [256391-chef-showdown.json](./256391-chef-showdown.json) |
-| Chef Solitaire: USA | 33793 | [33793-chef-solitaire-usa.json](./33793-chef-solitaire-usa.json) |
 | Chef Strikes Back | 338511 | [338511-chef-strikes-back.json](./338511-chef-strikes-back.json) |
 | Chef Survivor | 258569 | [258569-chef-survivor.json](./258569-chef-survivor.json) |
 | Chef Town | 257007 | [257007-chef-town.json](./257007-chef-town.json) |
@@ -8406,7 +8403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicks in Trouble | 390873 | [390873-chicks-in-trouble.json](./390873-chicks-in-trouble.json) |
 | Chicktionary | 375202 | [375202-chicktionary.json](./375202-chicktionary.json) |
 | Chicku | 181397 | [181397-chicku.json](./181397-chicku.json) |
-| Chicku | 33515 | [33515-chicku.json](./33515-chicku.json) |
 | Chickweed | 203626 | [203626-chickweed.json](./203626-chickweed.json) |
 | Chicky Blocks | 379277 | [379277-chicky-blocks.json](./379277-chicky-blocks.json) |
 | Chicky Woggy | 305433 | [305433-chicky-woggy.json](./305433-chicky-woggy.json) |
@@ -11109,7 +11105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Civil War Strategy | 271790 | [271790-civil-war-strategy.json](./271790-civil-war-strategy.json) |
 | Civil War: 1861 | 31043 | [31043-civil-war-1861.json](./31043-civil-war-1861.json) |
 | Civil War: 1862 | 31079 | [31079-civil-war-1862.json](./31079-civil-war-1862.json) |
-| Civil War: 1863 | 33668 | [33668-civil-war-1863.json](./33668-civil-war-1863.json) |
 | Civil War: 1863 Gold | 107390 | [107390-civil-war-1863-gold.json](./107390-civil-war-1863-gold.json) |
 | Civil War: 1864 | 68373 | [68373-civil-war-1864.json](./68373-civil-war-1864.json) |
 | Civil War: 1864 Gold | 99176 | [99176-civil-war-1864-gold.json](./99176-civil-war-1864-gold.json) |
@@ -15154,7 +15149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commandos: Origins - No Man Left Behind | 399159 | [399159-commandos-origins-no-man-left-behind.json](./399159-commandos-origins-no-man-left-behind.json) |
 | Commandos: Origins - Shadows over Crete | 377670 | [377670-commandos-origins-shadows-over-crete.json](./377670-commandos-origins-shadows-over-crete.json) |
 | Commandos: Strike Force | 275 | [275-commandos-strike-force.json](./275-commandos-strike-force.json) |
-| Commands & Colors: The Great War | 33342 | [33342-commands-and-colors-the-great-war.json](./33342-commands-and-colors-the-great-war.json) |
 | CommanDSKeen | 298943 | [298943-commandskeen.json](./298943-commandskeen.json) |
 | Commbat | 56340 | [56340-commbat.json](./56340-commbat.json) |
 | Comme Tu Veux | 327181 | [327181-comme-tu-veux.json](./327181-comme-tu-veux.json) |
@@ -19735,7 +19729,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CrazyBus | 9077 | [9077-crazybus.json](./9077-crazybus.json) |
 | CrazyCaps | 217038 | [217038-crazycaps.json](./217038-crazycaps.json) |
 | CrazyCar | 93612 | [93612-crazycar.json](./93612-crazycar.json) |
-| CrazyCars3D | 33431 | [33431-crazycars3d.json](./33431-crazycars3d.json) |
 | CrazyCat | 86500 | [86500-crazycat.json](./86500-crazycat.json) |
 | CrazyCattle3D | 339875 | [339875-crazycattle3d.json](./339875-crazycattle3d.json) |
 | CrazyCubes - Mobile Low Poly Game | 117483 | [117483-crazycubes-mobile-low-poly-game.json](./117483-crazycubes-mobile-low-poly-game.json) |
