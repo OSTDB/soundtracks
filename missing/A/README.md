@@ -565,6 +565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Game About Everbranching | 425050 | [425050-a-game-about-everbranching.json](./425050-a-game-about-everbranching.json) |
 | A Game About Farting | 425051 | [425051-a-game-about-farting.json](./425051-a-game-about-farting.json) |
 | A Game About Feeding A Black Hole | 370580 | [370580-a-game-about-feeding-a-black-hole.json](./370580-a-game-about-feeding-a-black-hole.json) |
+| A Game About Feeding A Black Hole: Googly Eye Supporter Pack | 418294 | [418294-a-game-about-feeding-a-black-hole-googly-eye-supporter-pack.json](./418294-a-game-about-feeding-a-black-hole-googly-eye-supporter-pack.json) |
 | A Game About Fishing | 412382 | [412382-a-game-about-fishing.json](./412382-a-game-about-fishing.json) |
 | A Game About Flicking A Switch | 287146 | [287146-a-game-about-flicking-a-switch.json](./287146-a-game-about-flicking-a-switch.json) |
 | A Game About Flipping Cards | 407864 | [407864-a-game-about-flipping-cards.json](./407864-a-game-about-flipping-cards.json) |
@@ -7362,6 +7363,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alabama Smith in Escape from Pompeii | 52384 | [52384-alabama-smith-in-escape-from-pompeii.json](./52384-alabama-smith-in-escape-from-pompeii.json) |
 | Alabama Smith in the Quest of Fate | 25273 | [25273-alabama-smith-in-the-quest-of-fate.json](./25273-alabama-smith-in-the-quest-of-fate.json) |
 | Alabama Smith: Escape from Pompeii | 176893 | [176893-alabama-smith-escape-from-pompeii.json](./176893-alabama-smith-escape-from-pompeii.json) |
+| Alabama: Pop de Cute na Shinri Test | 387135 | [387135-alabama-pop-de-cute-na-shinri-test.json](./387135-alabama-pop-de-cute-na-shinri-test.json) |
 | Alabaster | 60017 | [60017-alabaster.json](./60017-alabaster.json) |
 | Alabaster Dawn | 214927 | [214927-alabaster-dawn.json](./214927-alabaster-dawn.json) |
 | Alaca | 272778 | [272778-alaca.json](./272778-alaca.json) |
@@ -19700,7 +19702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlantic '41 | 296049 | [296049-atlantic-41.json](./296049-atlantic-41.json) |
 | Atlantic City Action | 38605 | [38605-atlantic-city-action.json](./38605-atlantic-city-action.json) |
 | Atlantic Edge | 107935 | [107935-atlantic-edge.json](./107935-atlantic-edge.json) |
-| Atlantic Fleet | 34012 | [34012-atlantic-fleet.json](./34012-atlantic-fleet.json) |
 | Atlantic Journey: The Lost Brother | 175797 | [175797-atlantic-journey-the-lost-brother.json](./175797-atlantic-journey-the-lost-brother.json) |
 | Atlantic Quest | 85504 | [85504-atlantic-quest.json](./85504-atlantic-quest.json) |
 | Atlantic Quest 2: New Adventure | 34158 | [34158-atlantic-quest-2-new-adventure.json](./34158-atlantic-quest-2-new-adventure.json) |
