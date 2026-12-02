@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T04:55:55.977Z",
-  "total_soundtracks": 4011,
+  "generated_at": "2026-12-02T05:35:57.136Z",
+  "total_soundtracks": 4012,
   "games": [
     {
       "igdb_id": 292844,
@@ -27389,6 +27389,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/minekos-night-market-original-game-soundtrack/1736348740?uo=4",
           "album_link_url": "https://album.link/i/1736348740"
+        }
+      ]
+    },
+    {
+      "igdb_id": 33936,
+      "game_name": "Miner Meltdown",
+      "game_url": "https://ostdb.net/games/miner-meltdown",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27381968fdf823202b85960f277",
+      "albums": [
+        {
+          "album_name": "Miner Meltdown (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2kDCN1CxEp09xOnBH4BCmx",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
