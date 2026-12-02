@@ -14514,7 +14514,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miner Inconvenience | 179791 | [179791-miner-inconvenience.json](./179791-miner-inconvenience.json) |
 | Miner Lou | 116918 | [116918-miner-lou.json](./116918-miner-lou.json) |
 | Miner Man | 391215 | [391215-miner-man.json](./391215-miner-man.json) |
-| Miner Meltdown | 33936 | [33936-miner-meltdown.json](./33936-miner-meltdown.json) |
 | Miner Mike | 121196 | [121196-miner-mike.json](./121196-miner-mike.json) |
 | Miner of Minerals | 199409 | [199409-miner-of-minerals.json](./199409-miner-of-minerals.json) |
 | Miner Open Chests | 320581 | [320581-miner-open-chests.json](./320581-miner-open-chests.json) |
@@ -16228,6 +16227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mite ha Ikenai | 300344 | [300344-mite-ha-ikenai.json](./300344-mite-ha-ikenai.json) |
 | Mite Kiite Nou de Kanjite Crossword Tengoku | 269440 | [269440-mite-kiite-nou-de-kanjite-crossword-tengoku.json](./269440-mite-kiite-nou-de-kanjite-crossword-tengoku.json) |
 | MITH: Make It To Heaven | 408446 | [408446-mith-make-it-to-heaven.json](./408446-mith-make-it-to-heaven.json) |
+| Mithara Online | 415628 | [415628-mithara-online.json](./415628-mithara-online.json) |
 | Mithos | 159980 | [159980-mithos.json](./159980-mithos.json) |
 | Mithos | 39102 | [39102-mithos.json](./39102-mithos.json) |
 | Mithra | 285485 | [285485-mithra.json](./285485-mithra.json) |
