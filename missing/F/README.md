@@ -8467,6 +8467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flaiser | 183449 | [183449-flaiser.json](./183449-flaiser.json) |
 | Flak | 14073 | [14073-flak.json](./14073-flak.json) |
 | Flak | 170893 | [170893-flak.json](./170893-flak.json) |
+| Flak Happy | 432210 | [432210-flak-happy.json](./432210-flak-happy.json) |
 | Flak Simulator | 426469 | [426469-flak-simulator.json](./426469-flak-simulator.json) |
 | Flakboy | 264480 | [264480-flakboy.json](./264480-flakboy.json) |
 | Flakboy 2 | 265903 | [265903-flakboy-2.json](./265903-flakboy-2.json) |
@@ -15586,6 +15587,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fungal Fiefdom | 293567 | [293567-fungal-fiefdom.json](./293567-fungal-fiefdom.json) |
 | FungEye | 291235 | [291235-fungeye.json](./291235-fungeye.json) |
 | Funghi Explosion | 112100 | [112100-funghi-explosion.json](./112100-funghi-explosion.json) |
+| Funghi's Den | 432264 | [432264-funghis-den.json](./432264-funghis-den.json) |
 | Fungi | 127590 | [127590-fungi.json](./127590-fungi.json) |
 | Fungi Crossing | 333157 | [333157-fungi-crossing.json](./333157-fungi-crossing.json) |
 | Fungi Fantastico | 333013 | [333013-fungi-fantastico.json](./333013-fungi-fantastico.json) |
