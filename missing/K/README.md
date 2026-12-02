@@ -1076,7 +1076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karaoke Studio Senyou Cassette Vol. 2 | 267751 | [267751-karaoke-studio-senyou-cassette-vol-2.json](./267751-karaoke-studio-senyou-cassette-vol-2.json) |
 | Karapath | 217091 | [217091-karapath.json](./217091-karapath.json) |
 | Karapuchi | 82581 | [82581-karapuchi.json](./82581-karapuchi.json) |
-| Karaski: What Goes Up... | 33962 | [33962-karaski-what-goes-up.json](./33962-karaski-what-goes-up.json) |
 | Karasu Meltdown! | 277166 | [277166-karasu-meltdown.json](./277166-karasu-meltdown.json) |
 | Karate | 14253 | [14253-karate.json](./14253-karate.json) |
 | Karate | 250219 | [250219-karate.json](./250219-karate.json) |
@@ -1262,7 +1261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kart Racer | 50968 | [50968-kart-racer.json](./50968-kart-racer.json) |
 | Kart Racing | 381228 | [381228-kart-racing.json](./381228-kart-racing.json) |
 | Kart Racing 3D - Top Car Racer Chaser Action Rally | 101568 | [101568-kart-racing-3d-top-car-racer-chaser-action-rally.json](./101568-kart-racing-3d-top-car-racer-chaser-action-rally.json) |
-| Kart Racing Pro | 34118 | [34118-kart-racing-pro.json](./34118-kart-racing-pro.json) |
 | Kart Racing Star Simulator Game | 342414 | [342414-kart-racing-star-simulator-game.json](./342414-kart-racing-star-simulator-game.json) |
 | Kart Racing Strike | 394919 | [394919-kart-racing-strike.json](./394919-kart-racing-strike.json) |
 | Kart Racing Supercharged! | 137924 | [137924-kart-racing-supercharged.json](./137924-kart-racing-supercharged.json) |
@@ -1671,7 +1669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KBlocks | 82967 | [82967-kblocks.json](./82967-kblocks.json) |
 | KBRD | 251699 | [251699-kbrd.json](./251699-kbrd.json) |
 | KBreakOut | 141550 | [141550-kbreakout.json](./141550-kbreakout.json) |
-| KByte | 34109 | [34109-kbyte.json](./34109-kbyte.json) |
 | KC Returns! | 97527 | [97527-kc-returns.json](./97527-kc-returns.json) |
 | KC Returns! II | 208374 | [208374-kc-returns-ii.json](./208374-kc-returns-ii.json) |
 | Kcpts | 244297 | [244297-kcpts.json](./244297-kcpts.json) |
@@ -3793,6 +3790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King's Quest I: Quest for the Crown | 132065 | [132065-kings-quest-i-quest-for-the-crown.json](./132065-kings-quest-i-quest-for-the-crown.json) |
 | King's Quest II: Romancing the Stones | 77309 | [77309-kings-quest-ii-romancing-the-stones.json](./77309-kings-quest-ii-romancing-the-stones.json) |
 | King's Quest II: Romancing the Throne | 852 | [852-kings-quest-ii-romancing-the-throne.json](./852-kings-quest-ii-romancing-the-throne.json) |
+| King's Quest III | 421878 | [421878-kings-quest-iii.json](./421878-kings-quest-iii.json) |
 | King's Quest III Redux: To Heir is Human | 132066 | [132066-kings-quest-iii-redux-to-heir-is-human.json](./132066-kings-quest-iii-redux-to-heir-is-human.json) |
 | King's Quest IV: The Perils of Rosella | 744 | [744-kings-quest-iv-the-perils-of-rosella.json](./744-kings-quest-iv-the-perils-of-rosella.json) |
 | King's Quest IV: The Perils of Rosella Retold | 230506 | [230506-kings-quest-iv-the-perils-of-rosella-retold.json](./230506-kings-quest-iv-the-perils-of-rosella-retold.json) |
@@ -4196,7 +4194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings of Emperor Bonaparte | 323495 | [323495-kings-of-emperor-bonaparte.json](./323495-kings-of-emperor-bonaparte.json) |
 | Kings of Glory | 143893 | [143893-kings-of-glory.json](./143893-kings-of-glory.json) |
 | Kings of Hell | 142960 | [142960-kings-of-hell.json](./142960-kings-of-hell.json) |
-| Kings of Israel | 33878 | [33878-kings-of-israel.json](./33878-kings-of-israel.json) |
 | Kings of Leon Revenge | 66041 | [66041-kings-of-leon-revenge.json](./66041-kings-of-leon-revenge.json) |
 | Kings of Lorn: The Fall of Ebris | 119284 | [119284-kings-of-lorn-the-fall-of-ebris.json](./119284-kings-of-lorn-the-fall-of-ebris.json) |
 | Kings of Paradise | 147307 | [147307-kings-of-paradise.json](./147307-kings-of-paradise.json) |
@@ -5099,7 +5096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knight 'n' Grail | 41118 | [41118-knight-n-grail.json](./41118-knight-n-grail.json) |
 | Knight & Damsel | 24023 | [24023-knight-and-damsel.json](./24023-knight-and-damsel.json) |
 | Knight 24/7 | 183846 | [183846-knight-24-7.json](./183846-knight-24-7.json) |
-| Knight Adventure | 34315 | [34315-knight-adventure.json](./34315-knight-adventure.json) |
 | Knight Age | 23548 | [23548-knight-age.json](./23548-knight-age.json) |
 | Knight Age: Jousting | 387935 | [387935-knight-age-jousting.json](./387935-knight-age-jousting.json) |
 | Knight Amount | 426710 | [426710-knight-amount.json](./426710-knight-amount.json) |
@@ -6617,7 +6613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kraft & Slash | 176348 | [176348-kraft-and-slash.json](./176348-kraft-and-slash.json) |
 | Krafteers | 174863 | [174863-krafteers.json](./174863-krafteers.json) |
 | Krai Mira | 24708 | [24708-krai-mira.json](./24708-krai-mira.json) |
-| Krai Mira: Extended Cut | 34301 | [34301-krai-mira-extended-cut.json](./34301-krai-mira-extended-cut.json) |
 | Krai. Digital-Poetry Vol. 1 | 191452 | [191452-krai-digital-poetry-vol-1.json](./191452-krai-digital-poetry-vol-1.json) |
 | Kraino | 91143 | [91143-kraino.json](./91143-kraino.json) |
 | Kraino Origins | 211149 | [211149-kraino-origins.json](./211149-kraino-origins.json) |
