@@ -2227,6 +2227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Layers | 75098 | [75098-layers.json](./75098-layers.json) |
 | Layers Deep | 291279 | [291279-layers-deep.json](./291279-layers-deep.json) |
 | Layers of Bust | 405024 | [405024-layers-of-bust.json](./405024-layers-of-bust.json) |
+| Layers of Fear & Observer Bundle | 432513 | [432513-layers-of-fear-and-observer-bundle.json](./432513-layers-of-fear-and-observer-bundle.json) |
 | Layers of Fear 2 | 239164 | [239164-layers-of-fear-2.json](./239164-layers-of-fear-2.json) |
 | Layers of Fear 2 | 90107 | [90107-layers-of-fear-2.json](./90107-layers-of-fear-2.json) |
 | Layers of Fear 3 | 390145 | [390145-layers-of-fear-3.json](./390145-layers-of-fear-3.json) |
@@ -7233,6 +7234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Square Things | 114288 | [114288-little-square-things.json](./114288-little-square-things.json) |
 | Little Squire's Quests | 146778 | [146778-little-squires-quests.json](./146778-little-squires-quests.json) |
 | Little Squirrel Cabin | 377926 | [377926-little-squirrel-cabin.json](./377926-little-squirrel-cabin.json) |
+| Little St. Files Mayhem | 432504 | [432504-little-st-files-mayhem.json](./432504-little-st-files-mayhem.json) |
 | Little Stars | 180996 | [180996-little-stars.json](./180996-little-stars.json) |
 | Little Stone Journey | 378121 | [378121-little-stone-journey.json](./378121-little-stone-journey.json) |
 | Little Strategy | 65384 | [65384-little-strategy.json](./65384-little-strategy.json) |
@@ -11111,6 +11113,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luma Island | 293035 | [293035-luma-island.json](./293035-luma-island.json) |
 | Luma Island: Pirates | 347822 | [347822-luma-island-pirates.json](./347822-luma-island-pirates.json) |
 | Lumak's Wraptiles | 55000 | [55000-lumaks-wraptiles.json](./55000-lumaks-wraptiles.json) |
+| Lumanto | 432538 | [432538-lumanto.json](./432538-lumanto.json) |
 | Lumara | 348712 | [348712-lumara.json](./348712-lumara.json) |
 | LumaWorlds | 411677 | [411677-lumaworlds.json](./411677-lumaworlds.json) |
 | Lumba: Hangover | 226876 | [226876-lumba-hangover.json](./226876-lumba-hangover.json) |
