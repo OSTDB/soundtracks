@@ -2201,7 +2201,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Deluxe HD | 70900 | [70900-mahjong-deluxe-hd.json](./70900-mahjong-deluxe-hd.json) |
 | Mahjong Demon | 104419 | [104419-mahjong-demon.json](./104419-mahjong-demon.json) |
 | Mahjong Demon XL | 221333 | [221333-mahjong-demon-xl.json](./221333-mahjong-demon-xl.json) |
-| Mahjong Destiny | 32830 | [32830-mahjong-destiny.json](./32830-mahjong-destiny.json) |
 | Mahjong Detective: The Stolen Love | 295919 | [295919-mahjong-detective-the-stolen-love.json](./295919-mahjong-detective-the-stolen-love.json) |
 | Mahjong Dimensions 3D: Fantasy Anime | 367120 | [367120-mahjong-dimensions-3d-fantasy-anime.json](./367120-mahjong-dimensions-3d-fantasy-anime.json) |
 | Mahjong Dojo | 71144 | [71144-mahjong-dojo.json](./71144-mahjong-dojo.json) |
@@ -2612,6 +2611,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maimai DX Circle Plus | 394931 | [394931-maimai-dx-circle-plus.json](./394931-maimai-dx-circle-plus.json) |
 | Maimai DX Festival | 239849 | [239849-maimai-dx-festival.json](./239849-maimai-dx-festival.json) |
 | Maimai DX Festival Plus | 243688 | [243688-maimai-dx-festival-plus.json](./243688-maimai-dx-festival-plus.json) |
+| Maimai DX Magical | 416963 | [416963-maimai-dx-magical.json](./416963-maimai-dx-magical.json) |
 | Maimai DX Plus | 331676 | [331676-maimai-dx-plus.json](./331676-maimai-dx-plus.json) |
 | Maimai DX Prism | 316354 | [316354-maimai-dx-prism.json](./316354-maimai-dx-prism.json) |
 | Maimai DX Prism Plus | 335417 | [335417-maimai-dx-prism-plus.json](./335417-maimai-dx-prism-plus.json) |
@@ -5101,7 +5101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mars Mirage | 341214 | [341214-mars-mirage.json](./341214-mars-mirage.json) |
 | Mars Mission | 155836 | [155836-mars-mission.json](./155836-mars-mission.json) |
 | Mars Mission II | 59475 | [59475-mars-mission-ii.json](./59475-mars-mission-ii.json) |
-| Mars Odyssey | 32929 | [32929-mars-odyssey.json](./32929-mars-odyssey.json) |
 | Mars Parking Simulator | 193254 | [193254-mars-parking-simulator.json](./193254-mars-parking-simulator.json) |
 | Mars Power Industries | 108083 | [108083-mars-power-industries.json](./108083-mars-power-industries.json) |
 | Mars Power Industries Deluxe | 122168 | [122168-mars-power-industries-deluxe.json](./122168-mars-power-industries-deluxe.json) |
@@ -5256,6 +5255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Martin Mystery: Monster Invasion | 194613 | [194613-martin-mystery-monster-invasion.json](./194613-martin-mystery-monster-invasion.json) |
 | Martin The Let's Player | 257083 | [257083-martin-the-lets-player.json](./257083-martin-the-lets-player.json) |
 | Martin Wort's Special Report | 112310 | [112310-martin-worts-special-report.json](./112310-martin-worts-special-report.json) |
+| Martin: No Filter Fighters | 425737 | [425737-martin-no-filter-fighters.json](./425737-martin-no-filter-fighters.json) |
 | Marty and the Eldritch Horror | 176964 | [176964-marty-and-the-eldritch-horror.json](./176964-marty-and-the-eldritch-horror.json) |
 | Marty and the Trouble with Cheese | 144553 | [144553-marty-and-the-trouble-with-cheese.json](./144553-marty-and-the-trouble-with-cheese.json) |
 | Marty McFart | 183589 | [183589-marty-mcfart.json](./183589-marty-mcfart.json) |
@@ -9957,7 +9957,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Melted Valor | 373454 | [373454-melted-valor.json](./373454-melted-valor.json) |
 | Melter Man | 34411 | [34411-melter-man.json](./34411-melter-man.json) |
 | Melting Encyclopedia | 298402 | [298402-melting-encyclopedia.json](./298402-melting-encyclopedia.json) |
-| Melting Hearts: Our Love Will Grow 2 | 33080 | [33080-melting-hearts-our-love-will-grow-2.json](./33080-melting-hearts-our-love-will-grow-2.json) |
 | Melting Moon | 280935 | [280935-melting-moon.json](./280935-melting-moon.json) |
 | Melting of the Winter Gears | 318103 | [318103-melting-of-the-winter-gears.json](./318103-melting-of-the-winter-gears.json) |
 | Melting Point | 219668 | [219668-melting-point.json](./219668-melting-point.json) |
@@ -11764,6 +11763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metroid Dread | 233651 | [233651-metroid-dread.json](./233651-metroid-dread.json) |
 | Metroid Dread | 323061 | [323061-metroid-dread.json](./323061-metroid-dread.json) |
 | Metroid Dread Demake | 195336 | [195336-metroid-dread-demake.json](./195336-metroid-dread-demake.json) |
+| Metroid Dread Recomp | 425467 | [425467-metroid-dread-recomp.json](./425467-metroid-dread-recomp.json) |
 | Metroid Dread: Special Edition | 153646 | [153646-metroid-dread-special-edition.json](./153646-metroid-dread-special-edition.json) |
 | Metroid Dreadnought | 142221 | [142221-metroid-dreadnought.json](./142221-metroid-dreadnought.json) |
 | Metroid Ecliption | 324077 | [324077-metroid-ecliption.json](./324077-metroid-ecliption.json) |
@@ -13943,7 +13943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Over Monarchy | 347339 | [347339-mind-over-monarchy.json](./347339-mind-over-monarchy.json) |
 | Mind Over Mushroom | 86605 | [86605-mind-over-mushroom.json](./86605-mind-over-mushroom.json) |
 | Mind Over Scissors | 387301 | [387301-mind-over-scissors.json](./387301-mind-over-scissors.json) |
-| Mind OVR Matter | 32838 | [32838-mind-ovr-matter.json](./32838-mind-ovr-matter.json) |
 | Mind Palace | 177267 | [177267-mind-palace.json](./177267-mind-palace.json) |
 | Mind Palace | 277775 | [277775-mind-palace.json](./277775-mind-palace.json) |
 | Mind Palace | 307594 | [307594-mind-palace.json](./307594-mind-palace.json) |
@@ -21024,7 +21023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mousin' Around! | 92433 | [92433-mousin-around.json](./92433-mousin-around.json) |
 | Mouskattack | 282111 | [282111-mouskattack.json](./282111-mouskattack.json) |
 | Moussacre | 283763 | [283763-moussacre.json](./283763-moussacre.json) |
-| Moustache Mountain | 33133 | [33133-moustache-mountain.json](./33133-moustache-mountain.json) |
 | Moustake | 202022 | [202022-moustake.json](./202022-moustake.json) |
 | Mouth Mover | 175495 | [175495-mouth-mover.json](./175495-mouth-mover.json) |
 | Mouth Sweet | 83295 | [83295-mouth-sweet.json](./83295-mouth-sweet.json) |
@@ -22970,6 +22968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutus Meteora | 261190 | [261190-mutus-meteora.json](./261190-mutus-meteora.json) |
 | Muumit ja näkymätön lapsi | 414930 | [414930-muumit-ja-nakymaton-lapsi.json](./414930-muumit-ja-nakymaton-lapsi.json) |
 | Muumit ja Taikalamppu | 178047 | [178047-muumit-ja-taikalamppu.json](./178047-muumit-ja-taikalamppu.json) |
+| Muumit ja Taikatalvi | 416054 | [416054-muumit-ja-taikatalvi.json](./416054-muumit-ja-taikatalvi.json) |
 | Muumit ja Taikurin hattu | 108737 | [108737-muumit-ja-taikurin-hattu.json](./108737-muumit-ja-taikurin-hattu.json) |
 | Muumit meren aalloilla | 26376 | [26376-muumit-meren-aalloilla.json](./26376-muumit-meren-aalloilla.json) |
 | Muumit piilosilla | 26375 | [26375-muumit-piilosilla.json](./26375-muumit-piilosilla.json) |
@@ -23907,7 +23906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Kingdom for the Princess IV HD | 106348 | [106348-my-kingdom-for-the-princess-iv-hd.json](./106348-my-kingdom-for-the-princess-iv-hd.json) |
 | My Klutzy Cupid | 248894 | [248894-my-klutzy-cupid.json](./248894-my-klutzy-cupid.json) |
 | My Koi | 88110 | [88110-my-koi.json](./88110-my-koi.json) |
-| My Lady | 33134 | [33134-my-lady.json](./33134-my-lady.json) |
 | My Lady Juliet | 238406 | [238406-my-lady-juliet.json](./238406-my-lady-juliet.json) |
 | My Lady Sayo: Zettai Kunshu! Sayo-sama | 196175 | [196175-my-lady-sayo-zettai-kunshu-sayo-sama.json](./196175-my-lady-sayo-zettai-kunshu-sayo-sama.json) |
 | My Land | 251341 | [251341-my-land.json](./251341-my-land.json) |
@@ -24002,6 +24000,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Little Pony AR | 274703 | [274703-my-little-pony-ar.json](./274703-my-little-pony-ar.json) |
 | My Little Pony Celebration | 138466 | [138466-my-little-pony-celebration.json](./138466-my-little-pony-celebration.json) |
 | My Little Pony Crystal Princess: The Runaway Rainbow | 49389 | [49389-my-little-pony-crystal-princess-the-runaway-rainbow.json](./49389-my-little-pony-crystal-princess-the-runaway-rainbow.json) |
+| My Little Pony Game (Only for True Fans) | 425859 | [425859-my-little-pony-game-only-for-true-fans.json](./425859-my-little-pony-game-only-for-true-fans.json) |
 | My Little Pony Hair Salon | 287085 | [287085-my-little-pony-hair-salon.json](./287085-my-little-pony-hair-salon.json) |
 | My Little Pony Read & Play | 242951 | [242951-my-little-pony-read-and-play.json](./242951-my-little-pony-read-and-play.json) |
 | My Little Pony World | 221943 | [221943-my-little-pony-world.json](./221943-my-little-pony-world.json) |
