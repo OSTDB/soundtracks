@@ -5510,6 +5510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whizz Ball | 150849 | [150849-whizz-ball.json](./150849-whizz-ball.json) |
 | Whizzle | 79090 | [79090-whizzle.json](./79090-whizzle.json) |
 | WHMIS 2015 VR | 196122 | [196122-whmis-2015-vr.json](./196122-whmis-2015-vr.json) |
+| Who Am I | 432332 | [432332-who-am-i.json](./432332-who-am-i.json) |
 | Who Am I Next?: Animals | 410096 | [410096-who-am-i-next-animals.json](./410096-who-am-i-next-animals.json) |
 | Who Am I: Hidden Object Adventure Full | 175555 | [175555-who-am-i-hidden-object-adventure-full.json](./175555-who-am-i-hidden-object-adventure-full.json) |
 | Who am I: Remedy | 280363 | [280363-who-am-i-remedy.json](./280363-who-am-i-remedy.json) |
@@ -8814,6 +8815,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Puzzles by Powgi: Deluxe Edition | 140414 | [140414-word-puzzles-by-powgi-deluxe-edition.json](./140414-word-puzzles-by-powgi-deluxe-edition.json) |
 | Word Quest | 266062 | [266062-word-quest.json](./266062-word-quest.json) |
 | Word Quest | 374098 | [374098-word-quest.json](./374098-word-quest.json) |
+| Word Quest Daily | 432294 | [432294-word-quest-daily.json](./432294-word-quest-daily.json) |
 | Word Quest Fantasy | 385067 | [385067-word-quest-fantasy.json](./385067-word-quest-fantasy.json) |
 | Word Quest Nature | 414890 | [414890-word-quest-nature.json](./414890-word-quest-nature.json) |
 | Word Quest Space | 378773 | [378773-word-quest-space.json](./378773-word-quest-space.json) |
