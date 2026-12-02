@@ -2695,6 +2695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harukoharu | 389951 | [389951-harukoharu.json](./389951-harukoharu.json) |
 | Harukoi Otome: Greetings from the Maidens' Garden | 23432 | [23432-harukoi-otome-greetings-from-the-maidens-garden.json](./23432-harukoi-otome-greetings-from-the-maidens-garden.json) |
 | Harukuru: Spring has Come True? | 332633 | [332633-harukuru-spring-has-come-true.json](./332633-harukuru-spring-has-come-true.json) |
+| Harukuru: Spring Has Come True? | 432381 | [432381-harukuru-spring-has-come-true.json](./432381-harukuru-spring-has-come-true.json) |
 | Harum Scarum | 138992 | [138992-harum-scarum.json](./138992-harum-scarum.json) |
 | Haruna: Spring | 398513 | [398513-haruna-spring.json](./398513-haruna-spring.json) |
 | Haruoto Alice Gram: Snow Drop | 113585 | [113585-haruoto-alice-gram-snow-drop.json](./113585-haruoto-alice-gram-snow-drop.json) |
@@ -11400,6 +11401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoop Dynasty: Rise of a Legend | 411682 | [411682-hoop-dynasty-rise-of-a-legend.json](./411682-hoop-dynasty-rise-of-a-legend.json) |
 | Hoop Fever | 90691 | [90691-hoop-fever.json](./90691-hoop-fever.json) |
 | Hoop Fighters | 236724 | [236724-hoop-fighters.json](./236724-hoop-fighters.json) |
+| Hoop Flick | 432296 | [432296-hoop-flick.json](./432296-hoop-flick.json) |
 | Hoop Gawds | 143899 | [143899-hoop-gawds.json](./143899-hoop-gawds.json) |
 | Hoop Land | 250996 | [250996-hoop-land.json](./250996-hoop-land.json) |
 | Hoop League Tactics | 237604 | [237604-hoop-league-tactics.json](./237604-hoop-league-tactics.json) |
