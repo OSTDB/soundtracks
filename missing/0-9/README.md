@@ -935,7 +935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1000 Days to Escape | 120028 | [120028-1000-days-to-escape.json](./120028-1000-days-to-escape.json) |
 | 1000 Deaths | 172435 | [172435-1000-deaths.json](./172435-1000-deaths.json) |
 | 1000 Games: Volume 3 | 125839 | [125839-1000-games-volume-3.json](./125839-1000-games-volume-3.json) |
-| 1000 Heads Among the Trees | 34360 | [34360-1000-heads-among-the-trees.json](./34360-1000-heads-among-the-trees.json) |
 | 1000 Heroz | 92579 | [92579-1000-heroz.json](./92579-1000-heroz.json) |
 | 1000 Hidden Objects | 415039 | [415039-1000-hidden-objects.json](./415039-1000-hidden-objects.json) |
 | 1000 Hidden Snails | 203391 | [203391-1000-hidden-snails.json](./203391-1000-hidden-snails.json) |
