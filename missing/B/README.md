@@ -121,6 +121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B100X: Auto Dungeon RPG | 142667 | [142667-b100x-auto-dungeon-rpg.json](./142667-b100x-auto-dungeon-rpg.json) |
 | B17 Flying Fortress | 11928 | [11928-b17-flying-fortress.json](./11928-b17-flying-fortress.json) |
 | B1g Br0th3r | 136243 | [136243-b1g-br0th3r.json](./136243-b1g-br0th3r.json) |
+| B2recomp | 424196 | [424196-b2recomp.json](./424196-b2recomp.json) |
 | B3 | 289382 | [289382-b3.json](./289382-b3.json) |
 | B3313 | 191278 | [191278-b3313.json](./191278-b3313.json) |
 | B3313 Unabandoned | 281260 | [281260-b3313-unabandoned.json](./281260-b3313-unabandoned.json) |
@@ -6758,7 +6759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BeeFense | 29096 | [29096-beefense.json](./29096-beefense.json) |
 | BeeFense BeeMastered | 148400 | [148400-beefense-beemastered.json](./148400-beefense-beemastered.json) |
 | BeeFriend | 320045 | [320045-beefriend.json](./320045-beefriend.json) |
-| Beeftacular | 32831 | [32831-beeftacular.json](./32831-beeftacular.json) |
 | Beeftown Beatdown | 238769 | [238769-beeftown-beatdown.json](./238769-beeftown-beatdown.json) |
 | Beefurious, Shura! | 294675 | [294675-beefurious-shura.json](./294675-beefurious-shura.json) |
 | Beefy Boi | 415572 | [415572-beefy-boi.json](./415572-beefy-boi.json) |
@@ -8388,7 +8388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Biblioteksspel | 393749 | [393749-biblioteksspel.json](./393749-biblioteksspel.json) |
 | Biblistry | 58797 | [58797-biblistry.json](./58797-biblistry.json) |
 | Bibots | 192350 | [192350-bibots.json](./192350-bibots.json) |
-| Bibou | 32916 | [32916-bibou.json](./32916-bibou.json) |
 | Bibou Quest | 150917 | [150917-bibou-quest.json](./150917-bibou-quest.json) |
 | Bic's Christmas Tale | 317344 | [317344-bics-christmas-tale.json](./317344-bics-christmas-tale.json) |
 | Bichiro in a Cave | 275195 | [275195-bichiro-in-a-cave.json](./275195-bichiro-in-a-cave.json) |
@@ -8550,7 +8549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Buck Deer Hunting | 101469 | [101469-big-buck-deer-hunting.json](./101469-big-buck-deer-hunting.json) |
 | Big Buck HD | 63988 | [63988-big-buck-hd.json](./63988-big-buck-hd.json) |
 | Big Buck Hunter | 263652 | [263652-big-buck-hunter.json](./263652-big-buck-hunter.json) |
-| Big Buck Hunter Arcade | 33191 | [33191-big-buck-hunter-arcade.json](./33191-big-buck-hunter-arcade.json) |
 | Big Buck Hunter Arcade: Elk Adventure Pack | 226810 | [226810-big-buck-hunter-arcade-elk-adventure-pack.json](./226810-big-buck-hunter-arcade-elk-adventure-pack.json) |
 | Big Buck Hunter II: Sportsman's Paradise | 263654 | [263654-big-buck-hunter-ii-sportsmans-paradise.json](./263654-big-buck-hunter-ii-sportsmans-paradise.json) |
 | Big Buck Hunter Pro | 220075 | [220075-big-buck-hunter-pro.json](./220075-big-buck-hunter-pro.json) |
