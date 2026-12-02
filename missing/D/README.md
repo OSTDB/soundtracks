@@ -3339,7 +3339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Day at the Races | 242821 | [242821-day-at-the-races.json](./242821-day-at-the-races.json) |
 | Day D: Through Time - Collector's Edition | 355556 | [355556-day-d-through-time-collectors-edition.json](./355556-day-d-through-time-collectors-edition.json) |
 | Day D: Time Mayhem | 52874 | [52874-day-d-time-mayhem.json](./52874-day-d-time-mayhem.json) |
-| Day D: Tower Rush | 34213 | [34213-day-d-tower-rush.json](./34213-day-d-tower-rush.json) |
 | Day Dream | 284233 | [284233-day-dream.json](./284233-day-dream.json) |
 | Day Dreamin' Davey | 48139 | [48139-day-dreamin-davey.json](./48139-day-dreamin-davey.json) |
 | Day Hard | 222413 | [222413-day-hard.json](./222413-day-hard.json) |
@@ -6800,7 +6799,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defrag | 136116 | [136116-defrag.json](./136116-defrag.json) |
 | Defrag Incremental | 404516 | [404516-defrag-incremental.json](./404516-defrag-incremental.json) |
 | Defrag Memories | 203643 | [203643-defrag-memories.json](./203643-defrag-memories.json) |
-| Defragmented | 33935 | [33935-defragmented.json](./33935-defragmented.json) |
 | Defragmenting | 390232 | [390232-defragmenting.json](./390232-defragmenting.json) |
 | Defrain | 103390 | [103390-defrain.json](./103390-defrain.json) |
 | Deft | 182742 | [182742-deft.json](./182742-deft.json) |
@@ -8408,7 +8406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deserted: The Story of Peter | 32028 | [32028-deserted-the-story-of-peter.json](./32028-deserted-the-story-of-peter.json) |
 | Deserter | 323940 | [323940-deserter.json](./323940-deserter.json) |
 | Deserter: Prologue | 364985 | [364985-deserter-prologue.json](./364985-deserter-prologue.json) |
-| DesertLand 2115 | 34350 | [34350-desertland-2115.json](./34350-desertland-2115.json) |
 | Deserto Divino | 334880 | [334880-deserto-divino.json](./334880-deserto-divino.json) |
 | Desertopia | 244804 | [244804-desertopia.json](./244804-desertopia.json) |
 | DesertShootout | 88047 | [88047-desertshootout.json](./88047-desertshootout.json) |
@@ -9738,7 +9735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diablo: The Abyss | 399033 | [399033-diablo-the-abyss.json](./399033-diablo-the-abyss.json) |
 | Diablo: The Hell 2 | 248386 | [248386-diablo-the-hell-2.json](./248386-diablo-the-hell-2.json) |
 | DiabloSlayer | 101207 | [101207-diabloslayer.json](./101207-diabloslayer.json) |
-| Diabolical | 34096 | [34096-diabolical.json](./34096-diabolical.json) |
 | Diabolical Pitch | 19904 | [19904-diabolical-pitch.json](./19904-diabolical-pitch.json) |
 | Diabolik 01: Inafferrabile Criminale | 138700 | [138700-diabolik-01-inafferrabile-criminale.json](./138700-diabolik-01-inafferrabile-criminale.json) |
 | Diabolik 02: La Gemma di Salomone | 138713 | [138713-diabolik-02-la-gemma-di-salomone.json](./138713-diabolik-02-la-gemma-di-salomone.json) |
@@ -11884,7 +11880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Discoverer | 123841 | [123841-discoverer.json](./123841-discoverer.json) |
 | Discoveries of the Deep | 69627 | [69627-discoveries-of-the-deep.json](./69627-discoveries-of-the-deep.json) |
 | Discovering America | 93097 | [93097-discovering-america.json](./93097-discovering-america.json) |
-| Discovering Colors - Animals | 34195 | [34195-discovering-colors-animals.json](./34195-discovering-colors-animals.json) |
 | Discovering Colors - Animals (Coloring Book) | 106572 | [106572-discovering-colors-animals-coloring-book.json](./106572-discovering-colors-animals-coloring-book.json) |
 | Discovering Endangered Wildlife | 262258 | [262258-discovering-endangered-wildlife.json](./262258-discovering-endangered-wildlife.json) |
 | Discovering Galimore | 294154 | [294154-discovering-galimore.json](./294154-discovering-galimore.json) |
@@ -12781,7 +12776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divergence | 262279 | [262279-divergence.json](./262279-divergence.json) |
 | Divergence | 276673 | [276673-divergence.json](./276673-divergence.json) |
 | Divergence: Fracture | 422530 | [422530-divergence-fracture.json](./422530-divergence-fracture.json) |
-| Divergence: Online | 34007 | [34007-divergence-online.json](./34007-divergence-online.json) |
 | Divergence: Year Zero | 31287 | [31287-divergence-year-zero.json](./31287-divergence-year-zero.json) |
 | Divergences | 356267 | [356267-divergences.json](./356267-divergences.json) |
 | Divergences of Darkness Rework | 418975 | [418975-divergences-of-darkness-rework.json](./418975-divergences-of-darkness-rework.json) |
@@ -16781,7 +16775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draemony | 429415 | [429415-draemony.json](./429415-draemony.json) |
 | Draft | 133704 | [133704-draft.json](./133704-draft.json) |
 | Draft Cycling | 430236 | [430236-draft-cycling.json](./430236-draft-cycling.json) |
-| Draft Day Sports College Basketball 3 | 34174 | [34174-draft-day-sports-college-basketball-3.json](./34174-draft-day-sports-college-basketball-3.json) |
 | Draft Day Sports: College Basketball 2017 | 75338 | [75338-draft-day-sports-college-basketball-2017.json](./75338-draft-day-sports-college-basketball-2017.json) |
 | Draft Day Sports: College Basketball 2020 | 131764 | [131764-draft-day-sports-college-basketball-2020.json](./131764-draft-day-sports-college-basketball-2020.json) |
 | Draft Day Sports: College Basketball 2021 | 137141 | [137141-draft-day-sports-college-basketball-2021.json](./137141-draft-day-sports-college-basketball-2021.json) |
@@ -17891,7 +17884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragonlord Chronicles MMO | 145962 | [145962-dragonlord-chronicles-mmo.json](./145962-dragonlord-chronicles-mmo.json) |
 | DragonMirrored with Hyoga & Magma | 305769 | [305769-dragonmirrored-with-hyoga-and-magma.json](./305769-dragonmirrored-with-hyoga-and-magma.json) |
 | Dragonnet Havoc | 361725 | [361725-dragonnet-havoc.json](./361725-dragonnet-havoc.json) |
-| Dragonpath | 33931 | [33931-dragonpath.json](./33931-dragonpath.json) |
 | Dragonpaw | 293800 | [293800-dragonpaw.json](./293800-dragonpaw.json) |
 | DragonRealms | 66380 | [66380-dragonrealms.json](./66380-dragonrealms.json) |
 | DragonRide VR | 128176 | [128176-dragonride-vr.json](./128176-dragonride-vr.json) |
