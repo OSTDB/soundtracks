@@ -1658,7 +1658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Day Afternoon | 140598 | [140598-dark-day-afternoon.json](./140598-dark-day-afternoon.json) |
 | Dark Days | 170255 | [170255-dark-days.json](./170255-dark-days.json) |
 | Dark Days | 289710 | [289710-dark-days.json](./289710-dark-days.json) |
-| Dark Days | 33989 | [33989-dark-days.json](./33989-dark-days.json) |
 | Dark Days of Horror | 102181 | [102181-dark-days-of-horror.json](./102181-dark-days-of-horror.json) |
 | Dark Days: Devil Hunt | 224605 | [224605-dark-days-devil-hunt.json](./224605-dark-days-devil-hunt.json) |
 | Dark Days: Zombie Survival | 197372 | [197372-dark-days-zombie-survival.json](./197372-dark-days-zombie-survival.json) |
@@ -17220,6 +17219,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Battler 2: Barcode Fighter - Arisugawa Sakura | 431735 | [431735-dragon-battler-2-barcode-fighter-arisugawa-sakura.json](./431735-dragon-battler-2-barcode-fighter-arisugawa-sakura.json) |
 | Dragon Battler 2: Barcode Fighter - Kakesu Takumi | 431738 | [431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json](./431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json) |
 | Dragon Battler 2: Barcode Fighter - Kodou Retsu | 431737 | [431737-dragon-battler-2-barcode-fighter-kodou-retsu.json](./431737-dragon-battler-2-barcode-fighter-kodou-retsu.json) |
+| Dragon Battler 2: Barcode Fighter - KT-1 | 431748 | [431748-dragon-battler-2-barcode-fighter-kt-1.json](./431748-dragon-battler-2-barcode-fighter-kt-1.json) |
+| Dragon Battler 2: Barcode Fighter - Steve Sequoia | 431736 | [431736-dragon-battler-2-barcode-fighter-steve-sequoia.json](./431736-dragon-battler-2-barcode-fighter-steve-sequoia.json) |
 | Dragon Beat: Legend of Pinball | 73754 | [73754-dragon-beat-legend-of-pinball.json](./73754-dragon-beat-legend-of-pinball.json) |
 | Dragon Blade 2 | 410339 | [410339-dragon-blade-2.json](./410339-dragon-blade-2.json) |
 | Dragon Blast | 107035 | [107035-dragon-blast.json](./107035-dragon-blast.json) |
