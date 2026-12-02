@@ -187,6 +187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Linea | 246164 | [246164-la-linea.json](./246164-la-linea.json) |
 | La Llave y Fabián Shones | 323227 | [323227-la-llave-y-fabian-shones.json](./323227-la-llave-y-fabian-shones.json) |
 | La Llorona Wants Your Soul | 291737 | [291737-la-llorona-wants-your-soul.json](./291737-la-llorona-wants-your-soul.json) |
+| La Logia Lautaro | 432379 | [432379-la-logia-lautaro.json](./432379-la-logia-lautaro.json) |
 | LA Machine Guns | 66785 | [66785-la-machine-guns.json](./66785-la-machine-guns.json) |
 | La Madriguera | 203439 | [203439-la-madriguera.json](./203439-la-madriguera.json) |
 | La maison perdue de l’oncle Ernest | 287328 | [287328-la-maison-perdue-de-l-oncle-ernest.json](./287328-la-maison-perdue-de-l-oncle-ernest.json) |
@@ -8848,6 +8849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lootfest Wars | 83945 | [83945-lootfest-wars.json](./83945-lootfest-wars.json) |
 | Lootfest2 | 233348 | [233348-lootfest2.json](./233348-lootfest2.json) |
 | Lootimals | 369547 | [369547-lootimals.json](./369547-lootimals.json) |
+| Looting Frogs | 432322 | [432322-looting-frogs.json](./432322-looting-frogs.json) |
 | Lootist | 316735 | [316735-lootist.json](./316735-lootist.json) |
 | Lootkeeper: Tidy Up the Loot | 423872 | [423872-lootkeeper-tidy-up-the-loot.json](./423872-lootkeeper-tidy-up-the-loot.json) |
 | LootLite | 144919 | [144919-lootlite.json](./144919-lootlite.json) |
