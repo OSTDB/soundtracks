@@ -4114,6 +4114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reco Love: Blue Ocean | 136761 | [136761-reco-love-blue-ocean.json](./136761-reco-love-blue-ocean.json) |
 | Reco Love: Blue Ocean/Gold Beach | 77423 | [77423-reco-love-blue-ocean-gold-beach.json](./77423-reco-love-blue-ocean-gold-beach.json) |
 | Reco Love: Gold Beach | 136759 | [136759-reco-love-gold-beach.json](./136759-reco-love-gold-beach.json) |
+| Recognition | 432315 | [432315-recognition.json](./432315-recognition.json) |
 | Recognition Test 23 | 246676 | [246676-recognition-test-23.json](./246676-recognition-test-23.json) |
 | Recoil | 117276 | [117276-recoil.json](./117276-recoil.json) |
 | Recoil | 277347 | [277347-recoil.json](./277347-recoil.json) |
@@ -5627,6 +5628,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relirium: Iseki to Deai to Bouken to | 387347 | [387347-relirium-iseki-to-deai-to-bouken-to.json](./387347-relirium-iseki-to-deai-to-bouken-to.json) |
 | Relive | 334323 | [334323-relive.json](./334323-relive.json) |
 | Relive | 34413 | [34413-relive.json](./34413-relive.json) |
+| Relive the Fear: Mistvale Garage | 432363 | [432363-relive-the-fear-mistvale-garage.json](./432363-relive-the-fear-mistvale-garage.json) |
 | Relive the Fear: Perfect Neighbor | 410494 | [410494-relive-the-fear-perfect-neighbor.json](./410494-relive-the-fear-perfect-neighbor.json) |
 | Relive The Past | 387966 | [387966-relive-the-past.json](./387966-relive-the-past.json) |
 | Relive Your Life | 299703 | [299703-relive-your-life.json](./299703-relive-your-life.json) |
@@ -9764,6 +9766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road to Fame | 367408 | [367408-road-to-fame.json](./367408-road-to-fame.json) |
 | Road to Fame | 54326 | [54326-road-to-fame.json](./54326-road-to-fame.json) |
 | Road to Glory | 416572 | [416572-road-to-glory.json](./416572-road-to-glory.json) |
+| Road to Group One | 432286 | [432286-road-to-group-one.json](./432286-road-to-group-one.json) |
 | Road to Guangdong | 114520 | [114520-road-to-guangdong.json](./114520-road-to-guangdong.json) |
 | Road to Hades | 306867 | [306867-road-to-hades.json](./306867-road-to-hades.json) |
 | Road To Heaven | 400566 | [400566-road-to-heaven.json](./400566-road-to-heaven.json) |
