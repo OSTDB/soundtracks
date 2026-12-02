@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T05:35:57.136Z",
-  "total_soundtracks": 4012,
+  "generated_at": "2026-12-02T06:35:53.698Z",
+  "total_soundtracks": 4013,
   "games": [
     {
       "igdb_id": 292844,
@@ -195,6 +195,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/33-immortals-original-soundtrack/1800447956?uo=4",
           "album_link_url": "https://album.link/i/1800447956"
+        }
+      ]
+    },
+    {
+      "igdb_id": 33819,
+      "game_name": "3DRPG",
+      "game_url": "https://ostdb.net/games/3drpg",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ca0092f4a9c9c37392a7f43f",
+      "albums": [
+        {
+          "album_name": "3drpg (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4BmNitCpita0OgoST8qzUf",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
