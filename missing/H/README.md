@@ -9491,7 +9491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hiragana Flashcards | 391533 | [391533-hiragana-flashcards.json](./391533-hiragana-flashcards.json) |
 | Hiragana Hero | 303308 | [303308-hiragana-hero.json](./303308-hiragana-hero.json) |
 | Hiragana Katakana Ninja | 372185 | [372185-hiragana-katakana-ninja.json](./372185-hiragana-katakana-ninja.json) |
-| Hiragana Pixel Party | 34060 | [34060-hiragana-pixel-party.json](./34060-hiragana-pixel-party.json) |
 | Hiragana Pow! | 367100 | [367100-hiragana-pow.json](./367100-hiragana-pow.json) |
 | Hiragana Word Challenge | 418325 | [418325-hiragana-word-challenge.json](./418325-hiragana-word-challenge.json) |
 | Hirai Nya | 333507 | [333507-hirai-nya.json](./333507-hirai-nya.json) |
