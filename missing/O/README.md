@@ -1408,7 +1408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OH! My Office | 223992 | [223992-oh-my-office.json](./223992-oh-my-office.json) |
 | Oh! My Sister's Slit Is... | 97839 | [97839-oh-my-sisters-slit-is.json](./97839-oh-my-sisters-slit-is.json) |
 | Oh! Robot: Legendary Mechanic | 356300 | [356300-oh-robot-legendary-mechanic.json](./356300-oh-robot-legendary-mechanic.json) |
-| Oh! RPG! | 33983 | [33983-oh-rpg.json](./33983-oh-rpg.json) |
 | Oh! Sheep | 233733 | [233733-oh-sheep.json](./233733-oh-sheep.json) |
 | Oh! You Monster! | 53426 | [53426-oh-you-monster.json](./53426-oh-you-monster.json) |
 | Oh!Ware | 388642 | [388642-oh-ware.json](./388642-oh-ware.json) |
@@ -5556,7 +5555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Our Little Friend | 310770 | [310770-our-little-friend.json](./310770-our-little-friend.json) |
 | Our Lonely Flesh | 113953 | [113953-our-lonely-flesh.json](./113953-our-lonely-flesh.json) |
 | Our Long Walk Home | 283815 | [283815-our-long-walk-home.json](./283815-our-long-walk-home.json) |
-| Our Love Will Grow | 33946 | [33946-our-love-will-grow.json](./33946-our-love-will-grow.json) |
 | Our Magic Window | 271939 | [271939-our-magic-window.json](./271939-our-magic-window.json) |
 | Our Memories: Hentai | 236187 | [236187-our-memories-hentai.json](./236187-our-memories-hentai.json) |
 | Our Metal Bowl | 390653 | [390653-our-metal-bowl.json](./390653-our-metal-bowl.json) |
@@ -5726,6 +5724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of the Deathmount | 231505 | [231505-out-of-the-deathmount.json](./231505-out-of-the-deathmount.json) |
 | Out of the ground | 226202 | [226202-out-of-the-ground.json](./226202-out-of-the-ground.json) |
 | Out of the Ink Machine | 394992 | [394992-out-of-the-ink-machine.json](./394992-out-of-the-ink-machine.json) |
+| Out of the Ink Machine: Final Draft | 420459 | [420459-out-of-the-ink-machine-final-draft.json](./420459-out-of-the-ink-machine-final-draft.json) |
 | Out of the Loop | 95085 | [95085-out-of-the-loop.json](./95085-out-of-the-loop.json) |
 | Out of the Mist | 259121 | [259121-out-of-the-mist.json](./259121-out-of-the-mist.json) |
 | Out of the Ocean | 370075 | [370075-out-of-the-ocean.json](./370075-out-of-the-ocean.json) |
