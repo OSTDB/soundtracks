@@ -394,7 +394,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Doll in a Dream | 409864 | [409864-a-doll-in-a-dream.json](./409864-a-doll-in-a-dream.json) |
 | A Doodle Fly | 241045 | [241045-a-doodle-fly.json](./241045-a-doodle-fly.json) |
 | A Doomer Boards Christmas Carol | 257183 | [257183-a-doomer-boards-christmas-carol.json](./257183-a-doomer-boards-christmas-carol.json) |
-| A dragon girl looks up at the endless sky | 33166 | [33166-a-dragon-girl-looks-up-at-the-endless-sky.json](./33166-a-dragon-girl-looks-up-at-the-endless-sky.json) |
 | A Dragon Named Coal | 236808 | [236808-a-dragon-named-coal.json](./236808-a-dragon-named-coal.json) |
 | a Dragon's reQuest | 314740 | [314740-a-dragons-request.json](./314740-a-dragons-request.json) |
 | A Dragon's Tale VR | 116595 | [116595-a-dragons-tale-vr.json](./116595-a-dragons-tale-vr.json) |
@@ -4601,6 +4600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventures of Chris | 184757 | [184757-adventures-of-chris.json](./184757-adventures-of-chris.json) |
 | Adventures of DaKoo the Dragon | 214026 | [214026-adventures-of-dakoo-the-dragon.json](./214026-adventures-of-dakoo-the-dragon.json) |
 | Adventures of Deliveryman | 267481 | [267481-adventures-of-deliveryman.json](./267481-adventures-of-deliveryman.json) |
+| Adventures of Demo | 428237 | [428237-adventures-of-demo.json](./428237-adventures-of-demo.json) |
 | Adventures of Dino Riki | 8741 | [8741-adventures-of-dino-riki.json](./8741-adventures-of-dino-riki.json) |
 | Adventures of Dragon | 81821 | [81821-adventures-of-dragon.json](./81821-adventures-of-dragon.json) |
 | Adventures of Fluzz | 31449 | [31449-adventures-of-fluzz.json](./31449-adventures-of-fluzz.json) |
@@ -6285,12 +6285,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AI2U: With You 'Til The End | 293905 | [293905-ai2u-with-you-til-the-end.json](./293905-ai2u-with-you-til-the-end.json) |
 | AiAi Banana Catch | 425590 | [425590-aiai-banana-catch.json](./425590-aiai-banana-catch.json) |
 | Aiai Kitan | 378484 | [378484-aiai-kitan.json](./378484-aiai-kitan.json) |
-| Aiball | 32852 | [32852-aiball.json](./32852-aiball.json) |
 | Aibeya | 121520 | [121520-aibeya.json](./121520-aibeya.json) |
 | Aibeya 2 | 150039 | [150039-aibeya-2.json](./150039-aibeya-2.json) |
 | Aibeya 3 | 398622 | [398622-aibeya-3.json](./398622-aibeya-3.json) |
 | Aibeya: Premium Limited Edition | 166265 | [166265-aibeya-premium-limited-edition.json](./166265-aibeya-premium-limited-edition.json) |
 | Aibou DS | 269543 | [269543-aibou-ds.json](./269543-aibou-ds.json) |
+| Aibyou Sekai V: Subete ga Ai ni Itaru -Euphoria- | 416004 | [416004-aibyou-sekai-v-subete-ga-ai-ni-itaru-euphoria.json](./416004-aibyou-sekai-v-subete-ga-ai-ni-itaru-euphoria.json) |
 | AiCaterine | 259248 | [259248-aicaterine.json](./259248-aicaterine.json) |
 | Aice | 369793 | [369793-aice.json](./369793-aice.json) |
 | Aichi Emperors Zero | 176672 | [176672-aichi-emperors-zero.json](./176672-aichi-emperors-zero.json) |
@@ -9724,7 +9724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amapani! | 204660 | [204660-amapani.json](./204660-amapani.json) |
 | Amaranth | 239560 | [239560-amaranth.json](./239560-amaranth.json) |
 | Amaranth III | 69264 | [69264-amaranth-iii.json](./69264-amaranth-iii.json) |
-| Amaranthine | 33200 | [33200-amaranthine.json](./33200-amaranthine.json) |
 | Amaranthine Voyage: Legacy of the Guardians | 98344 | [98344-amaranthine-voyage-legacy-of-the-guardians.json](./98344-amaranthine-voyage-legacy-of-the-guardians.json) |
 | Amaranthine Voyage: Legacy of the Guardians - Collector's Edition | 416874 | [416874-amaranthine-voyage-legacy-of-the-guardians-collectors-edition.json](./416874-amaranthine-voyage-legacy-of-the-guardians-collectors-edition.json) |
 | Amaranthine Voyage: The Living Mountain | 58027 | [58027-amaranthine-voyage-the-living-mountain.json](./58027-amaranthine-voyage-the-living-mountain.json) |
@@ -11219,7 +11218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Andromeda: Rebirth of Humanity | 148973 | [148973-andromeda-rebirth-of-humanity.json](./148973-andromeda-rebirth-of-humanity.json) |
 | Andromeda: There is No God Up Here | 22001 | [22001-andromeda-there-is-no-god-up-here.json](./22001-andromeda-there-is-no-god-up-here.json) |
 | Andromedas Erbe | 131028 | [131028-andromedas-erbe.json](./131028-andromedas-erbe.json) |
-| Andromedum | 33138 | [33138-andromedum.json](./33138-andromedum.json) |
 | Andromis | 377085 | [377085-andromis.json](./377085-andromis.json) |
 | Andromium | 94740 | [94740-andromium.json](./94740-andromium.json) |
 | Androne | 42155 | [42155-androne.json](./42155-androne.json) |
@@ -13216,7 +13214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AntiShatter | 219693 | [219693-antishatter.json](./219693-antishatter.json) |
 | Antishoot | 283918 | [283918-antishoot.json](./283918-antishoot.json) |
 | Antisnake | 102441 | [102441-antisnake.json](./102441-antisnake.json) |
-| Antisphere | 32876 | [32876-antisphere.json](./32876-antisphere.json) |
 | Antisquad | 9773 | [9773-antisquad.json](./9773-antisquad.json) |
 | AntiSquad Tactics | 38987 | [38987-antisquad-tactics.json](./38987-antisquad-tactics.json) |
 | Antisquad: Hotseat | 164542 | [164542-antisquad-hotseat.json](./164542-antisquad-hotseat.json) |
@@ -16504,7 +16501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armechgeddon | 238623 | [238623-armechgeddon.json](./238623-armechgeddon.json) |
 | Armed & Delirious | 71321 | [71321-armed-and-delirious.json](./71321-armed-and-delirious.json) |
 | Armed 7 DX | 147074 | [147074-armed-7-dx.json](./147074-armed-7-dx.json) |
-| Armed Against the Undead | 32898 | [32898-armed-against-the-undead.json](./32898-armed-against-the-undead.json) |
 | Armed Air Forces | 193945 | [193945-armed-air-forces.json](./193945-armed-air-forces.json) |
 | Armed Air Forces | 242683 | [242683-armed-air-forces.json](./242683-armed-air-forces.json) |
 | Armed and Armoured | 190747 | [190747-armed-and-armoured.json](./190747-armed-and-armoured.json) |
@@ -18709,7 +18705,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Dive | 404088 | [404088-astral-dive.json](./404088-astral-dive.json) |
 | Astral Divide | 277816 | [277816-astral-divide.json](./277816-astral-divide.json) |
 | Astral Dodge | 268876 | [268876-astral-dodge.json](./268876-astral-dodge.json) |
-| Astral Domine | 33078 | [33078-astral-domine.json](./33078-astral-domine.json) |
 | Astral Druids | 278002 | [278002-astral-druids.json](./278002-astral-druids.json) |
 | Astral Dusk | 347398 | [347398-astral-dusk.json](./347398-astral-dusk.json) |
 | Astral Equilibrium | 140358 | [140358-astral-equilibrium.json](./140358-astral-equilibrium.json) |
@@ -20237,7 +20232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Audica: The Chainsmokers ft. Daya - "Don't Let Me Down" | 360342 | [360342-audica-the-chainsmokers-ft-daya-dont-let-me-down.json](./360342-audica-the-chainsmokers-ft-daya-dont-let-me-down.json) |
 | Audica: The Weeknd - "Can't Feel My Face" | 360343 | [360343-audica-the-weeknd-cant-feel-my-face.json](./360343-audica-the-weeknd-cant-feel-my-face.json) |
 | Audica: Zedd, Maren Morris & Grey - "The Middle" | 360340 | [360340-audica-zedd-maren-morris-and-grey-the-middle.json](./360340-audica-zedd-maren-morris-and-grey-the-middle.json) |
-| Audio Arena | 33141 | [33141-audio-arena.json](./33141-audio-arena.json) |
 | Audio Clash: Battle of the Bands | 152128 | [152128-audio-clash-battle-of-the-bands.json](./152128-audio-clash-battle-of-the-bands.json) |
 | Audio Drive 2 VR | 338181 | [338181-audio-drive-2-vr.json](./338181-audio-drive-2-vr.json) |
 | Audio Factory | 76149 | [76149-audio-factory.json](./76149-audio-factory.json) |
@@ -20360,7 +20354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auris | 421353 | [421353-auris.json](./421353-auris.json) |
 | Aurium 2 | 317062 | [317062-aurium-2.json](./317062-aurium-2.json) |
 | Auro the Bunny | 188848 | [188848-auro-the-bunny.json](./188848-auro-the-bunny.json) |
-| Auro: A Monster-Bumping Adventure | 33099 | [33099-auro-a-monster-bumping-adventure.json](./33099-auro-a-monster-bumping-adventure.json) |
 | Aurora | 168509 | [168509-aurora.json](./168509-aurora.json) |
 | Aurora | 170459 | [170459-aurora.json](./170459-aurora.json) |
 | Aurora | 171522 | [171522-aurora.json](./171522-aurora.json) |
