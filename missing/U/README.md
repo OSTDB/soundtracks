@@ -2379,6 +2379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfair Souls: Darkest Grind | 190303 | [190303-unfair-souls-darkest-grind.json](./190303-unfair-souls-darkest-grind.json) |
 | Unfair Undyne | 368953 | [368953-unfair-undyne.json](./368953-unfair-undyne.json) |
 | Unfair War: Survivors | 398394 | [398394-unfair-war-survivors.json](./398394-unfair-war-survivors.json) |
+| Unfallen | 431639 | [431639-unfallen.json](./431639-unfallen.json) |
 | Unfamiliar | 275214 | [275214-unfamiliar.json](./275214-unfamiliar.json) |
 | Unfamiliar Lands | 330584 | [330584-unfamiliar-lands.json](./330584-unfamiliar-lands.json) |
 | Unfated | 267672 | [267672-unfated.json](./267672-unfated.json) |
@@ -2390,6 +2391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfinished | 297902 | [297902-unfinished.json](./297902-unfinished.json) |
 | Unfinished 2 | 338589 | [338589-unfinished-2.json](./338589-unfinished-2.json) |
 | Unfinished Battle | 89389 | [89389-unfinished-battle.json](./89389-unfinished-battle.json) |
+| Unfit | 431941 | [431941-unfit.json](./431941-unfit.json) |
 | Unfolded Cube | 295321 | [295321-unfolded-cube.json](./295321-unfolded-cube.json) |
 | Unfolded: Camellia Tales | 146049 | [146049-unfolded-camellia-tales.json](./146049-unfolded-camellia-tales.json) |
 | Unfolding Engine: Paint a Game | 112822 | [112822-unfolding-engine-paint-a-game.json](./112822-unfolding-engine-paint-a-game.json) |
