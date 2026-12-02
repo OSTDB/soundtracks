@@ -4377,6 +4377,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pebble Witch | 151022 | [151022-pebble-witch.json](./151022-pebble-witch.json) |
 | Pebble's Bakery | 180714 | [180714-pebbles-bakery.json](./180714-pebbles-bakery.json) |
 | PebbleDash | 252448 | [252448-pebbledash.json](./252448-pebbledash.json) |
+| Pebblehold | 432306 | [432306-pebblehold.json](./432306-pebblehold.json) |
 | Pebbles | 419869 | [419869-pebbles.json](./419869-pebbles.json) |
 | Pebbles | 420199 | [420199-pebbles.json](./420199-pebbles.json) |
 | Pebbles Quest | 324337 | [324337-pebbles-quest.json](./324337-pebbles-quest.json) |
@@ -11638,6 +11639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plotwords | 394116 | [394116-plotwords.json](./394116-plotwords.json) |
 | Plover | 180432 | [180432-plover.json](./180432-plover.json) |
 | Plow the Snow! | 217105 | [217105-plow-the-snow.json](./217105-plow-the-snow.json) |
+| Plow-a-Lot | 432330 | [432330-plow-a-lot.json](./432330-plow-a-lot.json) |
 | Plowing | 276190 | [276190-plowing.json](./276190-plowing.json) |
 | Plowing Through | 271806 | [271806-plowing-through.json](./271806-plowing-through.json) |
 | Plox Neon | 80963 | [80963-plox-neon.json](./80963-plox-neon.json) |
@@ -20719,6 +20721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Put My Gun Down! | 419021 | [419021-put-my-gun-down.json](./419021-put-my-gun-down.json) |
 | Put One In for Johnny Minn | 366710 | [366710-put-one-in-for-johnny-minn.json](./366710-put-one-in-for-johnny-minn.json) |
 | Put Out the Fire | 366882 | [366882-put-out-the-fire.json](./366882-put-out-the-fire.json) |
+| Put Out the Sun | 432400 | [432400-put-out-the-sun.json](./432400-put-out-the-sun.json) |
 | Put Pud Nudli's Adventure | 202512 | [202512-put-pud-nudlis-adventure.json](./202512-put-pud-nudlis-adventure.json) |
 | Put the Fries in the Bag | 335692 | [335692-put-the-fries-in-the-bag.json](./335692-put-the-fries-in-the-bag.json) |
 | Put the Sausage in the Bun | 322281 | [322281-put-the-sausage-in-the-bun.json](./322281-put-the-sausage-in-the-bun.json) |
@@ -21252,6 +21255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Party VR | 246948 | [246948-puzzle-party-vr.json](./246948-puzzle-party-vr.json) |
 | Puzzle Party: 10 Games | 100175 | [100175-puzzle-party-10-games.json](./100175-puzzle-party-10-games.json) |
 | Puzzle Patrol | 126796 | [126796-puzzle-patrol.json](./126796-puzzle-patrol.json) |
+| Puzzle Peace | 432317 | [432317-puzzle-peace.json](./432317-puzzle-peace.json) |
 | Puzzle Pedestrians | 144276 | [144276-puzzle-pedestrians.json](./144276-puzzle-pedestrians.json) |
 | Puzzle Pedestrians | 147840 | [147840-puzzle-pedestrians.json](./147840-puzzle-pedestrians.json) |
 | Puzzle Pelago | 117200 | [117200-puzzle-pelago.json](./117200-puzzle-pelago.json) |
