@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T04:15:54.977Z",
-  "total_soundtracks": 4009,
+  "generated_at": "2026-12-02T04:36:01.453Z",
+  "total_soundtracks": 4010,
   "games": [
     {
       "igdb_id": 292844,
@@ -3465,6 +3465,20 @@
         {
           "album_name": "Athena Crisis (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0MDkbUi9WmZNG1qCxgckkG",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 34012,
+      "game_name": "Atlantic Fleet",
+      "game_url": "https://ostdb.net/games/atlantic-fleet",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736b6ff51b690e02af92af01c6",
+      "albums": [
+        {
+          "album_name": "Atlantic Fleet (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3IlMv09IpzdUIuvJWr7fOg",
           "apple_music_url": "",
           "album_link_url": ""
         }
