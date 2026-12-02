@@ -2790,6 +2790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barclay: The Marrowdale Murder | 29219 | [29219-barclay-the-marrowdale-murder.json](./29219-barclay-the-marrowdale-murder.json) |
 | Barcode Battler | 308060 | [308060-barcode-battler.json](./308060-barcode-battler.json) |
 | Barcode Battler | 308062 | [308062-barcode-battler.json](./308062-barcode-battler.json) |
+| Barcode Battler Candy: Rarman | 431627 | [431627-barcode-battler-candy-rarman.json](./431627-barcode-battler-candy-rarman.json) |
 | Barcode Battler II: Barcode Fighter - Dash Beetle I | 431742 | [431742-barcode-battler-ii-barcode-fighter-dash-beetle-i.json](./431742-barcode-battler-ii-barcode-fighter-dash-beetle-i.json) |
 | Barcode Battler II: Batman Returns - Batman | 329827 | [329827-barcode-battler-ii-batman-returns-batman.json](./329827-barcode-battler-ii-batman-returns-batman.json) |
 | Barcode Battler II: Batman Returns - Catwoman | 329828 | [329828-barcode-battler-ii-batman-returns-catwoman.json](./329828-barcode-battler-ii-batman-returns-catwoman.json) |
@@ -2966,6 +2967,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler: Dragon Battler - Obocchama-kun: Binbo Taizou | 431171 | [431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json](./431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json) |
 | Barcode Battler: Dragon Battler - Obocchama-kun: Fukurokouji Kanemitsu | 431168 | [431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json](./431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json) |
 | Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Anma Special | 431175 | [431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json](./431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json) |
+| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Double Dragon Ryuuji | 431176 | [431176-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-double-dragon-ryuuji.json](./431176-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-double-dragon-ryuuji.json) |
+| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Gouda | 431177 | [431177-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-gouda.json](./431177-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-gouda.json) |
 | Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Kunio | 431174 | [431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json](./431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json) |
 | Barcode Battler: Dry BL | 338361 | [338361-barcode-battler-dry-bl.json](./338361-barcode-battler-dry-bl.json) |
 | Barcode Battler: Iron-Cola | 338360 | [338360-barcode-battler-iron-cola.json](./338360-barcode-battler-iron-cola.json) |
@@ -13469,7 +13472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue Screen Adventures | 31519 | [31519-blue-screen-adventures.json](./31519-blue-screen-adventures.json) |
 | Blue Seed: Kushinada Hirokuden | 45409 | [45409-blue-seed-kushinada-hirokuden.json](./45409-blue-seed-kushinada-hirokuden.json) |
 | Blue Shark | 40276 | [40276-blue-shark.json](./40276-blue-shark.json) |
-| Blue Sheep | 34306 | [34306-blue-sheep.json](./34306-blue-sheep.json) |
 | Blue Ship | 429399 | [429399-blue-ship.json](./429399-blue-ship.json) |
 | Blue Shutter | 367528 | [367528-blue-shutter.json](./367528-blue-shutter.json) |
 | Blue Sign | 412477 | [412477-blue-sign.json](./412477-blue-sign.json) |
