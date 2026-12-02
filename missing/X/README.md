@@ -41,7 +41,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X_Purrsonline_X | 176734 | [176734-x-purrsonline-x.json](./176734-x-purrsonline-x.json) |
 | X-1 | 375353 | [375353-x-1.json](./375353-x-1.json) |
 | X-15 Alpha Mission | 40934 | [40934-x-15-alpha-mission.json](./40934-x-15-alpha-mission.json) |
-| X-17 | 33373 | [33373-x-17.json](./33373-x-17.json) |
 | X-Blades | 7256 | [7256-x-blades.json](./7256-x-blades.json) |
 | X-Blades HD | 230804 | [230804-x-blades-hd.json](./230804-x-blades-hd.json) |
 | X-Blades HD Gold | 230814 | [230814-x-blades-hd-gold.json](./230814-x-blades-hd-gold.json) |
@@ -561,7 +560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xbox Party Mansion | 339813 | [339813-xbox-party-mansion.json](./339813-xbox-party-mansion.json) |
 | Xcalibur 2 | 257245 | [257245-xcalibur-2.json](./257245-xcalibur-2.json) |
 | XCar: Experimental Racing | 2394 | [2394-xcar-experimental-racing.json](./2394-xcar-experimental-racing.json) |
-| XCavalypse | 33412 | [33412-xcavalypse.json](./33412-xcavalypse.json) |
 | Xcavator 2025 | 381088 | [381088-xcavator-2025.json](./381088-xcavator-2025.json) |
 | Xceed: Psychic Romance | 299643 | [299643-xceed-psychic-romance.json](./299643-xceed-psychic-romance.json) |
 | Xcel | 14873 | [14873-xcel.json](./14873-xcel.json) |
@@ -962,7 +960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XL1: Clipping Point | 86621 | [86621-xl1-clipping-point.json](./86621-xl1-clipping-point.json) |
 | Xlands | 403750 | [403750-xlands.json](./403750-xlands.json) |
 | XLM's Dr. Harrison | 361277 | [361277-xlms-dr-harrison.json](./361277-xlms-dr-harrison.json) |
-| XLR | 33394 | [33394-xlr.json](./33394-xlr.json) |
 | Xmas Apocalypse | 226114 | [226114-xmas-apocalypse.json](./226114-xmas-apocalypse.json) |
 | Xmas Boom | 254136 | [254136-xmas-boom.json](./254136-xmas-boom.json) |
 | Xmas Gift | 277689 | [277689-xmas-gift.json](./277689-xmas-gift.json) |
