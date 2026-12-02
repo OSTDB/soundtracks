@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T02:05:55.933Z",
-  "total_soundtracks": 4006,
+  "generated_at": "2026-12-02T02:25:56.112Z",
+  "total_soundtracks": 4007,
   "games": [
     {
       "igdb_id": 292844,
@@ -24361,6 +24361,20 @@
         {
           "album_name": "Lifeless Planet (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4AUAWvX8XmiLUehe96QosF",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 34251,
+      "game_name": "Liftoff",
+      "game_url": "https://ostdb.net/games/liftoff",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27338e4628cb959aeeb2d419e27",
+      "albums": [
+        {
+          "album_name": "Liftoff Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0EUZVHSjue4iHelhOLOePF",
           "apple_music_url": "",
           "album_link_url": ""
         }
