@@ -8180,7 +8180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball Hazard | 74336 | [74336-pinball-hazard.json](./74336-pinball-hazard.json) |
 | Pinball HD | 175348 | [175348-pinball-hd.json](./175348-pinball-hd.json) |
 | Pinball HD | 88282 | [88282-pinball-hd.json](./88282-pinball-hd.json) |
-| Pinball HD Collection | 33355 | [33355-pinball-hd-collection.json](./33355-pinball-hd-collection.json) |
 | Pinball HD: Classic Arcade, Zen + Space Games | 99895 | [99895-pinball-hd-classic-arcade-zen-space-games.json](./99895-pinball-hd-classic-arcade-zen-space-games.json) |
 | Pinball Hero | 357210 | [357210-pinball-hero.json](./357210-pinball-hero.json) |
 | Pinball Heroes | 229161 | [229161-pinball-heroes.json](./229161-pinball-heroes.json) |
@@ -9916,7 +9915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel World: Unity-Chan! | 305585 | [305585-pixel-world-unity-chan.json](./305585-pixel-world-unity-chan.json) |
 | Pixel Worlds | 36708 | [36708-pixel-worlds.json](./36708-pixel-worlds.json) |
 | Pixel Xiuzhen | 106508 | [106508-pixel-xiuzhen.json](./106508-pixel-xiuzhen.json) |
-| Pixel Z - Gun Day | 33690 | [33690-pixel-z-gun-day.json](./33690-pixel-z-gun-day.json) |
 | Pixel Z Hunter 3D | 282685 | [282685-pixel-z-hunter-3d.json](./282685-pixel-z-hunter-3d.json) |
 | Pixel Zombie | 76389 | [76389-pixel-zombie.json](./76389-pixel-zombie.json) |
 | Pixel Zombie Survival | 155942 | [155942-pixel-zombie-survival.json](./155942-pixel-zombie-survival.json) |
@@ -10014,7 +10012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PixelMaker | 84816 | [84816-pixelmaker.json](./84816-pixelmaker.json) |
 | PixelMaker | 85345 | [85345-pixelmaker.json](./85345-pixelmaker.json) |
 | PixelMaker Studio | 147894 | [147894-pixelmaker-studio.json](./147894-pixelmaker-studio.json) |
-| Pixelman | 33609 | [33609-pixelman.json](./33609-pixelman.json) |
 | Pixelmancer | 220467 | [220467-pixelmancer.json](./220467-pixelmancer.json) |
 | Pixelmancy | 319371 | [319371-pixelmancy.json](./319371-pixelmancy.json) |
 | Pixelment TD | 277919 | [277919-pixelment-td.json](./277919-pixelment-td.json) |
@@ -12332,7 +12329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Point4Point | 292195 | [292195-point4point.json](./292195-point4point.json) |
 | Pointaway | 431641 | [431641-pointaway.json](./431641-pointaway.json) |
 | Pointblank | 131216 | [131216-pointblank.json](./131216-pointblank.json) |
-| Pointless | 33544 | [33544-pointless.json](./33544-pointless.json) |
 | Pointless Climb | 425019 | [425019-pointless-climb.json](./425019-pointless-climb.json) |
 | Pointless Fighting | 360129 | [360129-pointless-fighting.json](./360129-pointless-fighting.json) |
 | Pointless Platform | 69679 | [69679-pointless-platform.json](./69679-pointless-platform.json) |
@@ -14202,7 +14198,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polyturned | 238383 | [238383-polyturned.json](./238383-polyturned.json) |
 | Polyville Canyon | 140795 | [140795-polyville-canyon.json](./140795-polyville-canyon.json) |
 | Polywar | 326772 | [326772-polywar.json](./326772-polywar.json) |
-| Polywar | 33496 | [33496-polywar.json](./33496-polywar.json) |
 | PolyWar | 341564 | [341564-polywar.json](./341564-polywar.json) |
 | PolyZ | 297875 | [297875-polyz.json](./297875-polyz.json) |
 | PolyZen Drive | 278679 | [278679-polyzen-drive.json](./278679-polyzen-drive.json) |
@@ -15475,7 +15470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pow! 2 | 192252 | [192252-pow-2.json](./192252-pow-2.json) |
 | Powa! | 141622 | [141622-powa.json](./141622-powa.json) |
 | Powamo | 172343 | [172343-powamo.json](./172343-powamo.json) |
-| Powargrid | 33257 | [33257-powargrid.json](./33257-powargrid.json) |
 | PowBall Deluxe | 412564 | [412564-powball-deluxe.json](./412564-powball-deluxe.json) |
 | PowBall Renaissance | 54508 | [54508-powball-renaissance.json](./54508-powball-renaissance.json) |
 | Powder | 49505 | [49505-powder.json](./49505-powder.json) |
