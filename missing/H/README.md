@@ -8673,7 +8673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hide and Luig | 385411 | [385411-hide-and-luig.json](./385411-hide-and-luig.json) |
 | Hide and Moo! | 414286 | [414286-hide-and-moo.json](./414286-hide-and-moo.json) |
 | Hide and Run | 147535 | [147535-hide-and-run.json](./147535-hide-and-run.json) |
-| Hide and Secret Treasure of the Ages | 32874 | [32874-hide-and-secret-treasure-of-the-ages.json](./32874-hide-and-secret-treasure-of-the-ages.json) |
 | Hide and Secret: Pharaoh's Quest | 88264 | [88264-hide-and-secret-pharaohs-quest.json](./88264-hide-and-secret-pharaohs-quest.json) |
 | Hide and Secret: The Lost World | 126687 | [126687-hide-and-secret-the-lost-world.json](./126687-hide-and-secret-the-lost-world.json) |
 | Hide and Seek | 131331 | [131331-hide-and-seek.json](./131331-hide-and-seek.json) |
@@ -8834,7 +8833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Noon In Akhetaten | 308387 | [308387-high-noon-in-akhetaten.json](./308387-high-noon-in-akhetaten.json) |
 | High Noon Revolver | 27197 | [27197-high-noon-revolver.json](./27197-high-noon-revolver.json) |
 | High Noon VR | 75256 | [75256-high-noon-vr.json](./75256-high-noon-vr.json) |
-| High Octane Drift | 33174 | [33174-high-octane-drift.json](./33174-high-octane-drift.json) |
 | High on Life: DLC Bundle | 270301 | [270301-high-on-life-dlc-bundle.json](./270301-high-on-life-dlc-bundle.json) |
 | High on Life: High on Knife | 253091 | [253091-high-on-life-high-on-knife.json](./253091-high-on-life-high-on-knife.json) |
 | High on Racing | 35462 | [35462-high-on-racing.json](./35462-high-on-racing.json) |
@@ -12554,7 +12552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotel Anatolia | 29328 | [29328-hotel-anatolia.json](./29328-hotel-anatolia.json) |
 | Hotel Architect | 188789 | [188789-hotel-architect.json](./188789-hotel-architect.json) |
 | Hotel Barcelona: Late Check-Out DLC - From Dusk Valley to Grandall Estate. | 399310 | [399310-hotel-barcelona-late-check-out-dlc-from-dusk-valley-to-grandall-estate.json](./399310-hotel-barcelona-late-check-out-dlc-from-dusk-valley-to-grandall-estate.json) |
-| Hotel Blind | 33139 | [33139-hotel-blind.json](./33139-hotel-blind.json) |
 | Hotel Blue Rose no 99 no Heya | 330989 | [330989-hotel-blue-rose-no-99-no-heya.json](./330989-hotel-blue-rose-no-99-no-heya.json) |
 | Hotel Boom! | 251789 | [251789-hotel-boom.json](./251789-hotel-boom.json) |
 | Hotel Builder | 217168 | [217168-hotel-builder.json](./217168-hotel-builder.json) |
