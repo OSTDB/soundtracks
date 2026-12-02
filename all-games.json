@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T04:36:01.453Z",
-  "total_soundtracks": 4010,
+  "generated_at": "2026-12-02T04:55:55.977Z",
+  "total_soundtracks": 4011,
   "games": [
     {
       "igdb_id": 292844,
@@ -9863,6 +9863,20 @@
         {
           "album_name": "DARIUSBURST CHRONICLE SAVIOURS ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/13ElXUoyXJkOUlUwLVITzf",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 33989,
+      "game_name": "Dark Days",
+      "game_url": "https://ostdb.net/games/dark-days",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f33ab66c0b219fb5d2cd846e",
+      "albums": [
+        {
+          "album_name": "Dark Days (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6XLlSW1UH708Rvgu7NadBD",
           "apple_music_url": "",
           "album_link_url": ""
         }
