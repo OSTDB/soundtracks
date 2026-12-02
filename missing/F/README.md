@@ -1451,7 +1451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Falling Star Town: The Ghost from Past | 416976 | [416976-falling-star-town-the-ghost-from-past.json](./416976-falling-star-town-the-ghost-from-past.json) |
 | Falling Stars | 27489 | [27489-falling-stars.json](./27489-falling-stars.json) |
 | Falling Stars | 359397 | [359397-falling-stars.json](./359397-falling-stars.json) |
-| Falling Stars: War of Empires | 33562 | [33562-falling-stars-war-of-empires.json](./33562-falling-stars-war-of-empires.json) |
 | Falling Stars... And Other Celestial Objects | 295618 | [295618-falling-stars-and-other-celestial-objects.json](./295618-falling-stars-and-other-celestial-objects.json) |
 | Falling Thingies | 347951 | [347951-falling-thingies.json](./347951-falling-thingies.json) |
 | Falling to Heaven | 197052 | [197052-falling-to-heaven.json](./197052-falling-to-heaven.json) |
@@ -3572,7 +3571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fatal Evidence: The Missing - Collector's Edition | 132447 | [132447-fatal-evidence-the-missing-collectors-edition.json](./132447-fatal-evidence-the-missing-collectors-edition.json) |
 | Fatal Falls | 295825 | [295825-fatal-falls.json](./295825-fatal-falls.json) |
 | Fatal Fantasy VII | 233840 | [233840-fatal-fantasy-vii.json](./233840-fatal-fantasy-vii.json) |
-| Fatal Fight | 33318 | [33318-fatal-fight.json](./33318-fatal-fight.json) |
 | Fatal Flash | 98227 | [98227-fatal-flash.json](./98227-fatal-flash.json) |
 | Fatal Focus | 401232 | [401232-fatal-focus.json](./401232-fatal-focus.json) |
 | Fatal Force: Earth Assault | 306000 | [306000-fatal-force-earth-assault.json](./306000-fatal-force-earth-assault.json) |
@@ -6346,7 +6344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Find Objects | 163203 | [163203-find-objects.json](./163203-find-objects.json) |
 | Find Objects in Living Room | 241217 | [241217-find-objects-in-living-room.json](./241217-find-objects-in-living-room.json) |
 | Find or be Found | 327034 | [327034-find-or-be-found.json](./327034-find-or-be-found.json) |
-| Find Out | 33490 | [33490-find-out.json](./33490-find-out.json) |
 | Find Pairs | 246490 | [246490-find-pairs.json](./246490-find-pairs.json) |
 | Find Petey | 367739 | [367739-find-petey.json](./367739-find-petey.json) |
 | Find Pixel | 74998 | [74998-find-pixel.json](./74998-find-pixel.json) |
@@ -7339,7 +7336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | First Person Shooter | 368688 | [368688-first-person-shooter.json](./368688-first-person-shooter.json) |
 | First Person Shouter | 332978 | [332978-first-person-shouter.json](./332978-first-person-shouter.json) |
 | First Person Stapler | 306282 | [306282-first-person-stapler.json](./306282-first-person-stapler.json) |
-| First Person Tennis - The Real Tennis Simulator | 33434 | [33434-first-person-tennis-the-real-tennis-simulator.json](./33434-first-person-tennis-the-real-tennis-simulator.json) |
 | First Queen | 302697 | [302697-first-queen.json](./302697-first-queen.json) |
 | First Queen | 42432 | [42432-first-queen.json](./42432-first-queen.json) |
 | First Queen II | 302698 | [302698-first-queen-ii.json](./302698-first-queen-ii.json) |
@@ -9435,7 +9431,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floaty McFloatFace: Just Keep Floating | 300587 | [300587-floaty-mcfloatface-just-keep-floating.json](./300587-floaty-mcfloatface-just-keep-floating.json) |
 | Floaty Rescue | 390842 | [390842-floaty-rescue.json](./390842-floaty-rescue.json) |
 | Flob and the Shattered Dimension | 315323 | [315323-flob-and-the-shattered-dimension.json](./315323-flob-and-the-shattered-dimension.json) |
-| Flobe | 33718 | [33718-flobe.json](./33718-flobe.json) |
 | Flocc | 194190 | [194190-flocc.json](./194190-flocc.json) |
 | FloCity | 244260 | [244260-flocity.json](./244260-flocity.json) |
 | Flock | 177446 | [177446-flock.json](./177446-flock.json) |
@@ -11684,7 +11679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forgotten Symphony | 266420 | [266420-forgotten-symphony.json](./266420-forgotten-symphony.json) |
 | Forgotten Tales | 318150 | [318150-forgotten-tales.json](./318150-forgotten-tales.json) |
 | Forgotten Tales RPG | 318149 | [318149-forgotten-tales-rpg.json](./318149-forgotten-tales-rpg.json) |
-| Forgotten Tales: Day of the Dead | 33244 | [33244-forgotten-tales-day-of-the-dead.json](./33244-forgotten-tales-day-of-the-dead.json) |
 | Forgotten Towns | 423152 | [423152-forgotten-towns.json](./423152-forgotten-towns.json) |
 | Forgotten Trace: Thanatos in Nostalgia | 156967 | [156967-forgotten-trace-thanatos-in-nostalgia.json](./156967-forgotten-trace-thanatos-in-nostalgia.json) |
 | Forgotten Trails | 406697 | [406697-forgotten-trails.json](./406697-forgotten-trails.json) |
