@@ -520,7 +520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nanobotic | 111962 | [111962-nanobotic.json](./111962-nanobotic.json) |
 | Nanobots | 143456 | [143456-nanobots.json](./143456-nanobots.json) |
 | Nanobots | 281389 | [281389-nanobots.json](./281389-nanobots.json) |
-| Nanobots | 33325 | [33325-nanobots.json](./33325-nanobots.json) |
 | Nanocells: Mission - Back Home | 143277 | [143277-nanocells-mission-back-home.json](./143277-nanocells-mission-back-home.json) |
 | Nanociv | 176620 | [176620-nanociv.json](./176620-nanociv.json) |
 | NaNoCollabMo: Autumn Harvest | 281315 | [281315-nanocollabmo-autumn-harvest.json](./281315-nanocollabmo-autumn-harvest.json) |
@@ -2197,7 +2196,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neighborhood Watch | 133484 | [133484-neighborhood-watch.json](./133484-neighborhood-watch.json) |
 | Neighborhood Watchers | 424054 | [424054-neighborhood-watchers.json](./424054-neighborhood-watchers.json) |
 | Neighborhoods | 403820 | [403820-neighborhoods.json](./403820-neighborhoods.json) |
-| Neighborhorde | 33452 | [33452-neighborhorde.json](./33452-neighborhorde.json) |
 | Neighboring Islands | 28423 | [28423-neighboring-islands.json](./28423-neighboring-islands.json) |
 | Neighborly Love | 431340 | [431340-neighborly-love.json](./431340-neighborly-love.json) |
 | Neighbors | 192653 | [192653-neighbors.json](./192653-neighbors.json) |
@@ -2807,7 +2805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Grid | 392205 | [392205-neon-grid.json](./392205-neon-grid.json) |
 | Neon Grid Defenders | 297887 | [297887-neon-grid-defenders.json](./297887-neon-grid-defenders.json) |
 | Neon GT Racing | 428296 | [428296-neon-gt-racing.json](./428296-neon-gt-racing.json) |
-| Neon Hardcorps | 33429 | [33429-neon-hardcorps.json](./33429-neon-hardcorps.json) |
 | Neon Haze | 152042 | [152042-neon-haze.json](./152042-neon-haze.json) |
 | Neon Hearts City | 331383 | [331383-neon-hearts-city.json](./331383-neon-hearts-city.json) |
 | Neon Heights | 278144 | [278144-neon-heights.json](./278144-neon-heights.json) |
@@ -3946,7 +3943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Years 7016 | 137301 | [137301-new-years-7016.json](./137301-new-years-7016.json) |
 | New Years Eve Slaughter 2022 | 257416 | [257416-new-years-eve-slaughter-2022.json](./257416-new-years-eve-slaughter-2022.json) |
 | New York 2017 | 184192 | [184192-new-york-2017.json](./184192-new-york-2017.json) |
-| New York Bus Simulator | 33445 | [33445-new-york-bus-simulator.json](./33445-new-york-bus-simulator.json) |
 | New York City | 25698 | [25698-new-york-city.json](./25698-new-york-city.json) |
 | New York City Driver | 243696 | [243696-new-york-city-driver.json](./243696-new-york-city-driver.json) |
 | New York Collection | 53416 | [53416-new-york-collection.json](./53416-new-york-collection.json) |
@@ -5604,7 +5600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nil Admirari no Tenbin: Kuroyuri Enyoutan | 131906 | [131906-nil-admirari-no-tenbin-kuroyuri-enyoutan.json](./131906-nil-admirari-no-tenbin-kuroyuri-enyoutan.json) |
 | Nil Admirari no Tenbin: Teito Genwaku Kitan | 12640 | [12640-nil-admirari-no-tenbin-teito-genwaku-kitan.json](./12640-nil-admirari-no-tenbin-teito-genwaku-kitan.json) |
 | Nil Admirari no Tenbin: Twin Pack | 200560 | [200560-nil-admirari-no-tenbin-twin-pack.json](./200560-nil-admirari-no-tenbin-twin-pack.json) |
-| Nil-Ninjahtic: Ronin | 33435 | [33435-nil-ninjahtic-ronin.json](./33435-nil-ninjahtic-ronin.json) |
 | Nila Dhuma | 57184 | [57184-nila-dhuma.json](./57184-nila-dhuma.json) |
 | Nildigo | 347788 | [347788-nildigo.json](./347788-nildigo.json) |
 | Nile Express | 428100 | [428100-nile-express.json](./428100-nile-express.json) |
@@ -8085,7 +8080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notakto | 233722 | [233722-notakto.json](./233722-notakto.json) |
 | Notch - The Innocent LunA Collection | 53424 | [53424-notch-the-innocent-luna-collection.json](./53424-notch-the-innocent-luna-collection.json) |
 | NotChess | 362748 | [362748-notchess.json](./362748-notchess.json) |
-| NotCoD | 33686 | [33686-notcod.json](./33686-notcod.json) |
 | Note 2 | 200409 | [200409-note-2.json](./200409-note-2.json) |
 | Note Brawl | 194521 | [194521-note-brawl.json](./194521-note-brawl.json) |
 | Note Fighter | 110252 | [110252-note-fighter.json](./110252-note-fighter.json) |
@@ -8911,7 +8905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuts Pipeline | 411994 | [411994-nuts-pipeline.json](./411994-nuts-pipeline.json) |
 | Nuts Protocol | 207192 | [207192-nuts-protocol.json](./207192-nuts-protocol.json) |
 | Nuts Space Shooter | 201515 | [201515-nuts-space-shooter.json](./201515-nuts-space-shooter.json) |
-| Nuts!: Battle of the Bulge | 33809 | [33809-nuts-battle-of-the-bulge.json](./33809-nuts-battle-of-the-bulge.json) |
 | NutShot | 291356 | [291356-nutshot.json](./291356-nutshot.json) |
 | Nutshot Simulator | 424683 | [424683-nutshot-simulator.json](./424683-nutshot-simulator.json) |
 | NutsMania | 401757 | [401757-nutsmania.json](./401757-nutsmania.json) |
