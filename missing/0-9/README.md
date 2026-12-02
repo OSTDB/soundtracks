@@ -1634,7 +1634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1943 Berlin Blitz | 110705 | [110705-1943-berlin-blitz.json](./110705-1943-berlin-blitz.json) |
 | 1943 Deadly Desert | 101450 | [101450-1943-deadly-desert.json](./101450-1943-deadly-desert.json) |
 | 1943 Kai: Midway Kaisen | 39865 | [39865-1943-kai-midway-kaisen.json](./39865-1943-kai-midway-kaisen.json) |
-| 1943 Megami Strike | 33580 | [33580-1943-megami-strike.json](./33580-1943-megami-strike.json) |
 | 1943: Kai | 42079 | [42079-1943-kai.json](./42079-1943-kai.json) |
 | 1943: One Year After | 145414 | [145414-1943-one-year-after.json](./145414-1943-one-year-after.json) |
 | 1943: The Battle of Midway | 218334 | [218334-1943-the-battle-of-midway.json](./218334-1943-the-battle-of-midway.json) |
@@ -2270,7 +2269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 28 Days Later: The Game | 334843 | [334843-28-days-later-the-game.json](./334843-28-days-later-the-game.json) |
 | 28 Pixels Later | 271205 | [271205-28-pixels-later.json](./271205-28-pixels-later.json) |
 | 28 Robots Later | 52546 | [52546-28-robots-later.json](./52546-28-robots-later.json) |
-| 28 Waves Later | 33486 | [33486-28-waves-later.json](./33486-28-waves-later.json) |
 | 280 Zzzap | 19710 | [19710-280-zzzap.json](./19710-280-zzzap.json) |
 | 280 Zzzap/Dodgem 2001 | 139471 | [139471-280-zzzap-dodgem-2001.json](./139471-280-zzzap-dodgem-2001.json) |
 | 286 Miles | 333601 | [333601-286-miles.json](./333601-286-miles.json) |
@@ -3724,7 +3722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 7 Light-Years | 62017 | [62017-7-light-years.json](./62017-7-light-years.json) |
 | 7 Little Words | 115641 | [115641-7-little-words.json](./115641-7-little-words.json) |
 | 7 Lives | 119530 | [119530-7-lives.json](./119530-7-lives.json) |
-| 7 Mages | 33448 | [33448-7-mages.json](./33448-7-mages.json) |
 | 7 Mages Complete | 52541 | [52541-7-mages-complete.json](./52541-7-mages-complete.json) |
 | 7 Meters Away: Oscar and the Cell of the Soul | 308955 | [308955-7-meters-away-oscar-and-the-cell-of-the-soul.json](./308955-7-meters-away-oscar-and-the-cell-of-the-soul.json) |
 | 7 Millimeters | 424563 | [424563-7-millimeters.json](./424563-7-millimeters.json) |
