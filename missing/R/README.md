@@ -1861,6 +1861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rally Shift | 93356 | [93356-rally-shift.json](./93356-rally-shift.json) |
 | Rally Speedway | 47213 | [47213-rally-speedway.json](./47213-rally-speedway.json) |
 | Rally Sport | 113446 | [113446-rally-sport.json](./113446-rally-sport.json) |
+| Rally the Parties | 432259 | [432259-rally-the-parties.json](./432259-rally-the-parties.json) |
 | Rally TS | 406194 | [406194-rally-ts.json](./406194-rally-ts.json) |
 | Rally-X | 18620 | [18620-rally-x.json](./18620-rally-x.json) |
 | Rally-X Arrangement | 229440 | [229440-rally-x-arrangement.json](./229440-rally-x-arrangement.json) |
@@ -6156,6 +6157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Repunk | 255675 | [255675-repunk.json](./255675-repunk.json) |
 | Repurpose | 163138 | [163138-repurpose.json](./163138-repurpose.json) |
 | ReqeustP | 376504 | [376504-reqeustp.json](./376504-reqeustp.json) |
+| Request Stop | 432267 | [432267-request-stop.json](./432267-request-stop.json) |
 | Requeue | 183972 | [183972-requeue.json](./183972-requeue.json) |
 | Requia Online | 175329 | [175329-requia-online.json](./175329-requia-online.json) |
 | Requie-mu | 292859 | [292859-requie-mu.json](./292859-requie-mu.json) |
