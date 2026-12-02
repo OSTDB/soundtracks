@@ -4413,6 +4413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventure of Great Wolf | 118813 | [118813-adventure-of-great-wolf.json](./118813-adventure-of-great-wolf.json) |
 | Adventure of Kanjiro Chapter 1 | 410401 | [410401-adventure-of-kanjiro-chapter-1.json](./410401-adventure-of-kanjiro-chapter-1.json) |
 | Adventure of Kanjiro Chapter 2 | 417893 | [417893-adventure-of-kanjiro-chapter-2.json](./417893-adventure-of-kanjiro-chapter-2.json) |
+| Adventure of Kanjiro Chapter 3 | 432328 | [432328-adventure-of-kanjiro-chapter-3.json](./432328-adventure-of-kanjiro-chapter-3.json) |
 | Adventure of Leek | 191068 | [191068-adventure-of-leek.json](./191068-adventure-of-leek.json) |
 | Adventure of Mak | 184910 | [184910-adventure-of-mak.json](./184910-adventure-of-mak.json) |
 | Adventure of Masters | 107277 | [107277-adventure-of-masters.json](./107277-adventure-of-masters.json) |
@@ -15839,6 +15840,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Area 51: Defence | 391044 | [391044-area-51-defence.json](./391044-area-51-defence.json) |
 | Area 51: Running Ninja Raid | 184087 | [184087-area-51-running-ninja-raid.json](./184087-area-51-running-ninja-raid.json) |
 | Area 51: Site 4 | 39836 | [39836-area-51-site-4.json](./39836-area-51-site-4.json) |
+| Area 51: The Awakening | 432364 | [432364-area-51-the-awakening.json](./432364-area-51-the-awakening.json) |
 | Area 51/Maximum Force Duo | 39597 | [39597-area-51-maximum-force-duo.json](./39597-area-51-maximum-force-duo.json) |
 | Area 75 | 389177 | [389177-area-75.json](./389177-area-75.json) |
 | Area 86 | 89601 | [89601-area-86.json](./89601-area-86.json) |
@@ -16914,6 +16916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrow Dungeon | 351720 | [351720-arrow-dungeon.json](./351720-arrow-dungeon.json) |
 | Arrow Flash | 46522 | [46522-arrow-flash.json](./46522-arrow-flash.json) |
 | Arrow Flick | 262463 | [262463-arrow-flick.json](./262463-arrow-flick.json) |
+| Arrow Grid Escape | 432304 | [432304-arrow-grid-escape.json](./432304-arrow-grid-escape.json) |
 | Arrow Hell | 425842 | [425842-arrow-hell.json](./425842-arrow-hell.json) |
 | Arrow Match | 201987 | [201987-arrow-match.json](./201987-arrow-match.json) |
 | Arrow of Death: Part 1 | 24688 | [24688-arrow-of-death-part-1.json](./24688-arrow-of-death-part-1.json) |
@@ -17748,6 +17751,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes to Ashes | 247903 | [247903-ashes-to-ashes.json](./247903-ashes-to-ashes.json) |
 | Ashes to Ashes | 258104 | [258104-ashes-to-ashes.json](./258104-ashes-to-ashes.json) |
 | Ashes to Ashes | 69776 | [69776-ashes-to-ashes.json](./69776-ashes-to-ashes.json) |
+| Ashes to Stars: Desktop Idler | 432375 | [432375-ashes-to-stars-desktop-idler.json](./432375-ashes-to-stars-desktop-idler.json) |
 | Ashes: 2063 | 141485 | [141485-ashes-2063.json](./141485-ashes-2063.json) |
 | Ashes: 2063 - Enriched Edition | 184100 | [184100-ashes-2063-enriched-edition.json](./184100-ashes-2063-enriched-edition.json) |
 | Ashes: Afterglow | 184280 | [184280-ashes-afterglow.json](./184280-ashes-afterglow.json) |
@@ -18374,6 +18378,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astera | 304678 | [304678-astera.json](./304678-astera.json) |
 | Asteraiser | 425667 | [425667-asteraiser.json](./425667-asteraiser.json) |
 | Asterball | 290883 | [290883-asterball.json](./290883-asterball.json) |
+| Astercord | 432288 | [432288-astercord.json](./432288-astercord.json) |
 | Astercys | 307875 | [307875-astercys.json](./307875-astercys.json) |
 | Asterelis | 118404 | [118404-asterelis.json](./118404-asterelis.json) |
 | Asterfel | 360763 | [360763-asterfel.json](./360763-asterfel.json) |
