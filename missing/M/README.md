@@ -196,7 +196,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maces and Dices | 252028 | [252028-maces-and-dices.json](./252028-maces-and-dices.json) |
 | MacGolf | 288706 | [288706-macgolf.json](./288706-macgolf.json) |
 | MacGolf Classic | 294654 | [294654-macgolf-classic.json](./294654-macgolf-classic.json) |
-| MacGuffin | 34526 | [34526-macguffin.json](./34526-macguffin.json) |
 | Mach 3 | 12442 | [12442-mach-3.json](./12442-mach-3.json) |
 | Mach Breakers | 39707 | [39707-mach-breakers.json](./39707-mach-breakers.json) |
 | Mach Brutale | 405213 | [405213-mach-brutale.json](./405213-mach-brutale.json) |
@@ -1229,6 +1228,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Chess | 104161 | [104161-magic-chess.json](./104161-magic-chess.json) |
 | Magic Chess | 413901 | [413901-magic-chess.json](./413901-magic-chess.json) |
 | Magic Chess Online | 138575 | [138575-magic-chess-online.json](./138575-magic-chess-online.json) |
+| Magic Chess RPG | 431933 | [431933-magic-chess-rpg.json](./431933-magic-chess-rpg.json) |
 | Magic Chess: Go Go | 330884 | [330884-magic-chess-go-go.json](./330884-magic-chess-go-go.json) |
 | Magic Chou Party: Marisa to Marisa no Gensou Hanabi | 207040 | [207040-magic-chou-party-marisa-to-marisa-no-gensou-hanabi.json](./207040-magic-chou-party-marisa-to-marisa-no-gensou-hanabi.json) |
 | Magic Christmas Escape | 315607 | [315607-magic-christmas-escape.json](./315607-magic-christmas-escape.json) |
