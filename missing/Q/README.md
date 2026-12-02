@@ -500,7 +500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Break: Timeless Collector's Edition | 103387 | [103387-quantum-break-timeless-collectors-edition.json](./103387-quantum-break-timeless-collectors-edition.json) |
 | Quantum Bummer Blues | 206846 | [206846-quantum-bummer-blues.json](./206846-quantum-bummer-blues.json) |
 | Quantum Castle | 145409 | [145409-quantum-castle.json](./145409-quantum-castle.json) |
-| Quantum Chess | 33252 | [33252-quantum-chess.json](./33252-quantum-chess.json) |
 | Quantum Coffee Conundrum: Director's Cut | 400937 | [400937-quantum-coffee-conundrum-directors-cut.json](./400937-quantum-coffee-conundrum-directors-cut.json) |
 | Quantum Coherence | 215901 | [215901-quantum-coherence.json](./215901-quantum-coherence.json) |
 | Quantum Conquest | 295329 | [295329-quantum-conquest.json](./295329-quantum-conquest.json) |
@@ -588,7 +587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuantZ | 10200 | [10200-quantz.json](./10200-quantz.json) |
 | Quanwang Gongdi: Gui Cun | 326901 | [326901-quanwang-gongdi-gui-cun.json](./326901-quanwang-gongdi-gui-cun.json) |
 | QuaQua | 188778 | [188778-quaqua.json](./188778-quaqua.json) |
-| Quar: Battle for Gate 18 | 33649 | [33649-quar-battle-for-gate-18.json](./33649-quar-battle-for-gate-18.json) |
 | Quar: Infernal Machines | 116239 | [116239-quar-infernal-machines.json](./116239-quar-infernal-machines.json) |
 | Quarantennis | 179977 | [179977-quarantennis.json](./179977-quarantennis.json) |
 | Quarantine | 271508 | [271508-quarantine.json](./271508-quarantine.json) |
