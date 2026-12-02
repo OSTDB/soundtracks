@@ -4763,7 +4763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Mail Co. | 406739 | [406739-cat-mail-co.json](./406739-cat-mail-co.json) |
 | Cat Mart | 294664 | [294664-cat-mart.json](./294664-cat-mart.json) |
 | Cat Me If You Can | 330066 | [330066-cat-me-if-you-can.json](./330066-cat-me-if-you-can.json) |
-| Cat Meat | 32911 | [32911-cat-meat.json](./32911-cat-meat.json) |
 | Cat Meme Clicker | 391214 | [391214-cat-meme-clicker.json](./391214-cat-meme-clicker.json) |
 | Cat Memories - Find the Hidden Stories | 305973 | [305973-cat-memories-find-the-hidden-stories.json](./305973-cat-memories-find-the-hidden-stories.json) |
 | Cat Meoir: Feline Detective | 298416 | [298416-cat-meoir-feline-detective.json](./298416-cat-meoir-feline-detective.json) |
@@ -5097,7 +5096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catch a Pack: Incremental Card Game | 425847 | [425847-catch-a-pack-incremental-card-game.json](./425847-catch-a-pack-incremental-card-game.json) |
 | Catch Beshi!! Scooping Game | 322666 | [322666-catch-beshi-scooping-game.json](./322666-catch-beshi-scooping-game.json) |
 | Catch Bus | 232033 | [232033-catch-bus.json](./232033-catch-bus.json) |
-| Catch Canvas | 33095 | [33095-catch-canvas.json](./33095-catch-canvas.json) |
 | Catch Driver | 112145 | [112145-catch-driver.json](./112145-catch-driver.json) |
 | Catch Fish | 246272 | [246272-catch-fish.json](./246272-catch-fish.json) |
 | Catch Flex: AI Dance Game | 280164 | [280164-catch-flex-ai-dance-game.json](./280164-catch-flex-ai-dance-game.json) |
@@ -5517,6 +5515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cats vs Zombies II | 379651 | [379651-cats-vs-zombies-ii.json](./379651-cats-vs-zombies-ii.json) |
 | Cats vs. Aliens | 295561 | [295561-cats-vs-aliens.json](./295561-cats-vs-aliens.json) |
 | Cats vs. Dogs | 365543 | [365543-cats-vs-dogs.json](./365543-cats-vs-dogs.json) |
+| Cats vs. Dogs | 414378 | [414378-cats-vs-dogs.json](./414378-cats-vs-dogs.json) |
 | Cats vs. Dogs: Military Mission | 324185 | [324185-cats-vs-dogs-military-mission.json](./324185-cats-vs-dogs-military-mission.json) |
 | Cats vs. Ghosts | 281981 | [281981-cats-vs-ghosts.json](./281981-cats-vs-ghosts.json) |
 | Cats vs. Rats | 372029 | [372029-cats-vs-rats.json](./372029-cats-vs-rats.json) |
@@ -5601,6 +5600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catz II: Your Virtual Petz | 73463 | [73463-catz-ii-your-virtual-petz.json](./73463-catz-ii-your-virtual-petz.json) |
 | Catz: Your Computer Petz | 79286 | [79286-catz-your-computer-petz.json](./79286-catz-your-computer-petz.json) |
 | Caucasus: Nanatsuki no Nie | 166376 | [166376-caucasus-nanatsuki-no-nie.json](./166376-caucasus-nanatsuki-no-nie.json) |
+| Cauchemars: Les Aventures Épisode 5 - Véra Verrue l'Hurluberlue | 413882 | [413882-cauchemars-les-aventures-episode-5-vera-verrue-lhurluberlue.json](./413882-cauchemars-les-aventures-episode-5-vera-verrue-lhurluberlue.json) |
 | Caught by a Spider | 330917 | [330917-caught-by-a-spider.json](./330917-caught-by-a-spider.json) |
 | Caught in Nowhere | 160076 | [160076-caught-in-nowhere.json](./160076-caught-in-nowhere.json) |
 | Caught Lacking: Femboy Edition | 385247 | [385247-caught-lacking-femboy-edition.json](./385247-caught-lacking-femboy-edition.json) |
@@ -7791,7 +7791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cherry Tale | 228866 | [228866-cherry-tale.json](./228866-cherry-tale.json) |
 | Cherry Tower | 281040 | [281040-cherry-tower.json](./281040-cherry-tower.json) |
 | Cherry Tree High Comedy Club | 10080 | [10080-cherry-tree-high-comedy-club.json](./10080-cherry-tree-high-comedy-club.json) |
-| Cherry Tree High Girls' Fight | 33094 | [33094-cherry-tree-high-girls-fight.json](./33094-cherry-tree-high-girls-fight.json) |
 | Cherry Tree High!! My! Girls! | 10081 | [10081-cherry-tree-high-my-girls.json](./10081-cherry-tree-high-my-girls.json) |
 | Cherry VX | 161380 | [161380-cherry-vx.json](./161380-cherry-vx.json) |
 | Cherry's Joi | 307209 | [307209-cherrys-joi.json](./307209-cherrys-joi.json) |
@@ -9386,7 +9385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Across America | 417584 | [417584-christmas-across-america.json](./417584-christmas-across-america.json) |
 | Christmas Across America: Collector's Edition | 383278 | [383278-christmas-across-america-collectors-edition.json](./383278-christmas-across-america-collectors-edition.json) |
 | Christmas Adventure of Rocket Penguin | 85027 | [85027-christmas-adventure-of-rocket-penguin.json](./85027-christmas-adventure-of-rocket-penguin.json) |
-| Christmas Adventure: Candy Storm | 33159 | [33159-christmas-adventure-candy-storm.json](./33159-christmas-adventure-candy-storm.json) |
 | Christmas Adventures: A Winter Night's Dream | 163921 | [163921-christmas-adventures-a-winter-nights-dream.json](./163921-christmas-adventures-a-winter-nights-dream.json) |
 | Christmas at Marisol Bay | 184047 | [184047-christmas-at-marisol-bay.json](./184047-christmas-at-marisol-bay.json) |
 | Christmas Bazaar: Manager Simulator | 325265 | [325265-christmas-bazaar-manager-simulator.json](./325265-christmas-bazaar-manager-simulator.json) |
@@ -10126,7 +10124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ChuSinGura 46+1 Hyakka Sakigake-hen | 83104 | [83104-chusingura-46-1-hyakka-sakigake-hen.json](./83104-chusingura-46-1-hyakka-sakigake-hen.json) |
 | ChuSinGura 46+1 Kanade Hon-ChuuShinGura-hen | 83107 | [83107-chusingura-46-1-kanade-hon-chuushingura-hen.json](./83107-chusingura-46-1-kanade-hon-chuushingura-hen.json) |
 | ChuSingura 46+1 Wacchi to Onii-chan no Love Love Nagaya Seikatsu | 335756 | [335756-chusingura-46-1-wacchi-to-onii-chan-no-love-love-nagaya-seikatsu.json](./335756-chusingura-46-1-wacchi-to-onii-chan-no-love-love-nagaya-seikatsu.json) |
-| ChuSingura46+1 S | 32917 | [32917-chusingura46-1-s.json](./32917-chusingura46-1-s.json) |
 | ChuSingura46+1 S: Chapter 2 & 3 | 168851 | [168851-chusingura46-1-s-chapter-2-and-3.json](./168851-chusingura46-1-s-chapter-2-and-3.json) |
 | ChuSingura46+1 S: Chapter 4 & 5 | 168850 | [168850-chusingura46-1-s-chapter-4-and-5.json](./168850-chusingura46-1-s-chapter-4-and-5.json) |
 | ChuSinGura46+1 V | 335771 | [335771-chusingura46-1-v.json](./335771-chusingura46-1-v.json) |
@@ -23162,7 +23159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cursor Blast | 348439 | [348439-cursor-blast.json](./348439-cursor-blast.json) |
 | Cursor Camp | 402092 | [402092-cursor-camp.json](./402092-cursor-camp.json) |
 | Cursor Car | 182928 | [182928-cursor-car.json](./182928-cursor-car.json) |
-| Cursor Challenge | 33120 | [33120-cursor-challenge.json](./33120-cursor-challenge.json) |
 | Cursor Custodian | 178856 | [178856-cursor-custodian.json](./178856-cursor-custodian.json) |
 | Cursor Invisible | 230444 | [230444-cursor-invisible.json](./230444-cursor-invisible.json) |
 | Cursor Kingdom | 316668 | [316668-cursor-kingdom.json](./316668-cursor-kingdom.json) |
