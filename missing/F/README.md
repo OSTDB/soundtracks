@@ -3230,7 +3230,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faroda | 362765 | [362765-faroda.json](./362765-faroda.json) |
 | Faroeste | 231206 | [231206-faroeste.json](./231206-faroeste.json) |
 | Farol del Diablo (Devil's Lantern) | 347136 | [347136-farol-del-diablo-devils-lantern.json](./347136-farol-del-diablo-devils-lantern.json) |
-| Faron's Fate | 34311 | [34311-farons-fate.json](./34311-farons-fate.json) |
 | Farplane Relic | 110768 | [110768-farplane-relic.json](./110768-farplane-relic.json) |
 | Farpost 44 | 208542 | [208542-farpost-44.json](./208542-farpost-44.json) |
 | Farr | 425035 | [425035-farr.json](./425035-farr.json) |
@@ -4472,7 +4471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Felspire | 23660 | [23660-felspire.json](./23660-felspire.json) |
 | Felt Mansion | 187315 | [187315-felt-mansion.json](./187315-felt-mansion.json) |
 | Felt That: Boxing | 347117 | [347117-felt-that-boxing.json](./347117-felt-that-boxing.json) |
-| Felt Tip Circus | 33906 | [33906-felt-tip-circus.json](./33906-felt-tip-circus.json) |
 | Feltopia | 325282 | [325282-feltopia.json](./325282-feltopia.json) |
 | Feluna Base | 258234 | [258234-feluna-base.json](./258234-feluna-base.json) |
 | Felzi | 423350 | [423350-felzi.json](./423350-felzi.json) |
@@ -7026,6 +7024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fire: Ungh's Quest | 58565 | [58565-fire-unghs-quest.json](./58565-fire-unghs-quest.json) |
 | Fire! | 223091 | [223091-fire.json](./223091-fire.json) |
 | Fire. Hold. Repeat. | 422604 | [422604-fire-hold-repeat.json](./422604-fire-hold-repeat.json) |
+| Fire5 | 431847 | [431847-fire5.json](./431847-fire5.json) |
 | FireAirPlan | 195926 | [195926-fireairplan.json](./195926-fireairplan.json) |
 | Firearm | 206762 | [206762-firearm.json](./206762-firearm.json) |
 | Firearms | 229495 | [229495-firearms.json](./229495-firearms.json) |
@@ -7915,7 +7914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fist of Truth | 98502 | [98502-fist-of-truth.json](./98502-fist-of-truth.json) |
 | Fist of Yokai | 253485 | [253485-fist-of-yokai.json](./253485-fist-of-yokai.json) |
 | Fist Puncher | 9088 | [9088-fist-puncher.json](./9088-fist-puncher.json) |
-| Fist Slash: Of Ultimate Fury | 34302 | [34302-fist-slash-of-ultimate-fury.json](./34302-fist-slash-of-ultimate-fury.json) |
 | Fist Tower | 233125 | [233125-fist-tower.json](./233125-fist-tower.json) |
 | Fista 3-in-1 Retro Pack | 254762 | [254762-fista-3-in-1-retro-pack.json](./254762-fista-3-in-1-retro-pack.json) |
 | Fista Retro Horror Pack | 309323 | [309323-fista-retro-horror-pack.json](./309323-fista-retro-horror-pack.json) |
@@ -13078,7 +13076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fragment's Note: After Stories | 200262 | [200262-fragments-note-after-stories.json](./200262-fragments-note-after-stories.json) |
 | Fragment's Note+ | 221086 | [221086-fragments-note.json](./221086-fragments-note.json) |
 | Fragment's Note+ AfterStory | 233948 | [233948-fragments-note-afterstory.json](./233948-fragments-note-afterstory.json) |
-| Fragmental | 33954 | [33954-fragmental.json](./33954-fragmental.json) |
 | Fragmentary | 390767 | [390767-fragmentary.json](./390767-fragmentary.json) |
 | Fragmentary Order | 398499 | [398499-fragmentary-order.json](./398499-fragmentary-order.json) |
 | Fragmented 6th | 348772 | [348772-fragmented-6th.json](./348772-fragmented-6th.json) |
@@ -14152,7 +14149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fritz: Grandmaster Challenge | 209577 | [209577-fritz-grandmaster-challenge.json](./209577-fritz-grandmaster-challenge.json) |
 | Fritz: Your Chess Coach | 262648 | [262648-fritz-your-chess-coach.json](./262648-fritz-your-chess-coach.json) |
 | Fritz&Chesster: learn to play chess Vol. 1 - Edition 2023 | 249044 | [249044-fritz-and-chesster-learn-to-play-chess-vol-1-edition-2023.json](./249044-fritz-and-chesster-learn-to-play-chess-vol-1-edition-2023.json) |
-| FritzChess 15 | 33899 | [33899-fritzchess-15.json](./33899-fritzchess-15.json) |
 | Frizzle | 319194 | [319194-frizzle.json](./319194-frizzle.json) |
 | Frizzy | 34764 | [34764-frizzy.json](./34764-frizzy.json) |
 | FRLG.IPS | 405235 | [405235-frlg-ips.json](./405235-frlg-ips.json) |
