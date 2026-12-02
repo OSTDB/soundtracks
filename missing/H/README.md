@@ -3517,6 +3517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hazard Protocol | 280335 | [280335-hazard-protocol.json](./280335-hazard-protocol.json) |
 | Hazard Run | 25805 | [25805-hazard-run.json](./25805-hazard-run.json) |
 | Hazard School: Bully Fight | 234430 | [234430-hazard-school-bully-fight.json](./234430-hazard-school-bully-fight.json) |
+| Hazard Suits | 432198 | [432198-hazard-suits.json](./432198-hazard-suits.json) |
 | Hazard Versus | 353393 | [353393-hazard-versus.json](./353393-hazard-versus.json) |
 | Hazard Voyage | 420491 | [420491-hazard-voyage.json](./420491-hazard-voyage.json) |
 | Hazard: Let Us Out! | 346336 | [346336-hazard-let-us-out.json](./346336-hazard-let-us-out.json) |
@@ -6079,12 +6080,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hentai Madness | 365446 | [365446-hentai-madness.json](./365446-hentai-madness.json) |
 | Hentai Magic | 371366 | [371366-hentai-magic.json](./371366-hentai-magic.json) |
 | Hentai Magic Academy | 368625 | [368625-hentai-magic-academy.json](./368625-hentai-magic-academy.json) |
+| Hentai Magic Helena | 432503 | [432503-hentai-magic-helena.json](./432503-hentai-magic-helena.json) |
 | Hentai Magic Milf | 389174 | [389174-hentai-magic-milf.json](./389174-hentai-magic-milf.json) |
 | Hentai MagicalGirl | 237403 | [237403-hentai-magicalgirl.json](./237403-hentai-magicalgirl.json) |
 | Hentai Mahjong: Long Day | 365447 | [365447-hentai-mahjong-long-day.json](./365447-hentai-mahjong-long-day.json) |
 | Hentai Maid Club | 149429 | [149429-hentai-maid-club.json](./149429-hentai-maid-club.json) |
 | Hentai Maid Memories | 246840 | [246840-hentai-maid-memories.json](./246840-hentai-maid-memories.json) |
 | Hentai Maid Momoka | 294019 | [294019-hentai-maid-momoka.json](./294019-hentai-maid-momoka.json) |
+| Hentai Maid Shira | 432502 | [432502-hentai-maid-shira.json](./432502-hentai-maid-shira.json) |
 | Hentai Maido | 366496 | [366496-hentai-maido.json](./366496-hentai-maido.json) |
 | Hentai Mania | 302293 | [302293-hentai-mania.json](./302293-hentai-mania.json) |
 | Hentai Marina | 411200 | [411200-hentai-marina.json](./411200-hentai-marina.json) |
@@ -10180,6 +10183,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold Controller | 211904 | [211904-hold-controller.json](./211904-hold-controller.json) |
 | Hold Down Hoppip | 94457 | [94457-hold-down-hoppip.json](./94457-hold-down-hoppip.json) |
 | Hold Fast | 13006 | [13006-hold-fast.json](./13006-hold-fast.json) |
+| Hold It! | 432101 | [432101-hold-it.json](./432101-hold-it.json) |
 | Hold Me Still | 366353 | [366353-hold-me-still.json](./366353-hold-me-still.json) |
 | Hold Me Tight All Night, Onii-chan! | 315733 | [315733-hold-me-tight-all-night-onii-chan.json](./315733-hold-me-tight-all-night-onii-chan.json) |
 | Hold My Cargo | 426828 | [426828-hold-my-cargo.json](./426828-hold-my-cargo.json) |
