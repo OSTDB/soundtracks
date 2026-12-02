@@ -428,6 +428,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaizo Mario World 2 | 132716 | [132716-kaizo-mario-world-2.json](./132716-kaizo-mario-world-2.json) |
 | Kaizo Mario World 3 | 132721 | [132721-kaizo-mario-world-3.json](./132721-kaizo-mario-world-3.json) |
 | Kaizo Nikki | 229648 | [229648-kaizo-nikki.json](./229648-kaizo-nikki.json) |
+| Kaizo Sonic the Hedgehog 2 | 432488 | [432488-kaizo-sonic-the-hedgehog-2.json](./432488-kaizo-sonic-the-hedgehog-2.json) |
 | Kaizoku Sentai Gokaiger: Atsumete Henshin! 35 Sentai | 63580 | [63580-kaizoku-sentai-gokaiger-atsumete-henshin-35-sentai.json](./63580-kaizoku-sentai-gokaiger-atsumete-henshin-35-sentai.json) |
 | Kaizou Choujin Schbibinman | 42052 | [42052-kaizou-choujin-schbibinman.json](./42052-kaizou-choujin-schbibinman.json) |
 | Kaizou Choujin Schbibinman 3: Ikai no Princess | 37583 | [37583-kaizou-choujin-schbibinman-3-ikai-no-princess.json](./37583-kaizou-choujin-schbibinman-3-ikai-no-princess.json) |
@@ -1325,6 +1326,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kashiri Kyoufu no Shashin | 261374 | [261374-kashiri-kyoufu-no-shashin.json](./261374-kashiri-kyoufu-no-shashin.json) |
 | Kashiwa-Mochi Kai | 82575 | [82575-kashiwa-mochi-kai.json](./82575-kashiwa-mochi-kai.json) |
 | Kashiwagi Shigetaka no Top Water Bassing | 37967 | [37967-kashiwagi-shigetaka-no-top-water-bassing.json](./37967-kashiwagi-shigetaka-no-top-water-bassing.json) |
+| Kashta | 432549 | [432549-kashta.json](./432549-kashta.json) |
 | Kasi | 141388 | [141388-kasi.json](./141388-kasi.json) |
 | Kasiori | 146821 | [146821-kasiori.json](./146821-kasiori.json) |
 | Kaskade | 351782 | [351782-kaskade.json](./351782-kaskade.json) |
@@ -3196,6 +3198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killover | 361815 | [361815-killover.json](./361815-killover.json) |
 | Killpaku! | 321380 | [321380-killpaku.json](./321380-killpaku.json) |
 | Killrun | 145940 | [145940-killrun.json](./145940-killrun.json) |
+| Killsec | 432555 | [432555-killsec.json](./432555-killsec.json) |
 | Killsquad | 118600 | [118600-killsquad.json](./118600-killsquad.json) |
 | KillSteel | 161475 | [161475-killsteel.json](./161475-killsteel.json) |
 | Killstreak | 150885 | [150885-killstreak.json](./150885-killstreak.json) |
@@ -6913,6 +6916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kujaku-ou II | 48439 | [48439-kujaku-ou-ii.json](./48439-kujaku-ou-ii.json) |
 | Kujibiki Unbalance: Kaichou Onegai Smash Fight | 165564 | [165564-kujibiki-unbalance-kaichou-onegai-smash-fight.json](./165564-kujibiki-unbalance-kaichou-onegai-smash-fight.json) |
 | Kujira Monogatari | 242745 | [242745-kujira-monogatari.json](./242745-kujira-monogatari.json) |
+| Kujira no Hara | 432542 | [432542-kujira-no-hara.json](./432542-kujira-no-hara.json) |
 | Kujiragami no Tearstilla | 144633 | [144633-kujiragami-no-tearstilla.json](./144633-kujiragami-no-tearstilla.json) |
 | Kujlevka | 172179 | [172179-kujlevka.json](./172179-kujlevka.json) |
 | Kukinta | 285306 | [285306-kukinta.json](./285306-kukinta.json) |
