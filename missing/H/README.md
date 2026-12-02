@@ -4243,7 +4243,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heaven for Death | 233829 | [233829-heaven-for-death.json](./233829-heaven-for-death.json) |
 | Heaven Forest - VR MMO | 32581 | [32581-heaven-forest-vr-mmo.json](./32581-heaven-forest-vr-mmo.json) |
 | Heaven Impact | 301001 | [301001-heaven-impact.json](./301001-heaven-impact.json) |
-| Heaven Island Life | 33991 | [33991-heaven-island-life.json](./33991-heaven-island-life.json) |
 | Heaven Jump | 293184 | [293184-heaven-jump.json](./293184-heaven-jump.json) |
 | Heaven Keepers | 192941 | [192941-heaven-keepers.json](./192941-heaven-keepers.json) |
 | Heaven Knows You | 208395 | [208395-heaven-knows-you.json](./208395-heaven-knows-you.json) |
@@ -6664,7 +6663,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herd!!! | 234004 | [234004-herd.json](./234004-herd.json) |
 | Herder | 149862 | [149862-herder.json](./149862-herder.json) |
 | Herding Cats | 208262 | [208262-herding-cats.json](./208262-herding-cats.json) |
-| Herding Dog | 34307 | [34307-herding-dog.json](./34307-herding-dog.json) |
 | Herdles | 258749 | [258749-herdles.json](./258749-herdles.json) |
 | Herdy Gerdy | 43657 | [43657-herdy-gerdy.json](./43657-herdy-gerdy.json) |
 | Herdyn, Wanna be MaN | 154575 | [154575-herdyn-wanna-be-man.json](./154575-herdyn-wanna-be-man.json) |
@@ -6821,7 +6819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Cummy | 285398 | [285398-hero-cummy.json](./285398-hero-cummy.json) |
 | Hero Defence | 25095 | [25095-hero-defence.json](./25095-hero-defence.json) |
 | Hero Defender | 114114 | [114114-hero-defender.json](./114114-hero-defender.json) |
-| Hero Defense | 34216 | [34216-hero-defense.json](./34216-hero-defense.json) |
 | Hero Defense King | 103029 | [103029-hero-defense-king.json](./103029-hero-defense-king.json) |
 | Hero Defense: Haunted Island | 80217 | [80217-hero-defense-haunted-island.json](./80217-hero-defense-haunted-island.json) |
 | Hero Defiant | 70505 | [70505-hero-defiant.json](./70505-hero-defiant.json) |
@@ -9008,7 +9005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highrise City: Vacation Season | 312037 | [312037-highrise-city-vacation-season.json](./312037-highrise-city-vacation-season.json) |
 | Highrise Guardian | 248084 | [248084-highrise-guardian.json](./248084-highrise-guardian.json) |
 | Highrise Heroes | 241342 | [241342-highrise-heroes.json](./241342-highrise-heroes.json) |
-| Highrise Heroes: Word Challenge | 34120 | [34120-highrise-heroes-word-challenge.json](./34120-highrise-heroes-word-challenge.json) |
 | Highrise Mogul | 158239 | [158239-highrise-mogul.json](./158239-highrise-mogul.json) |
 | Highrisers | 113771 | [113771-highrisers.json](./113771-highrisers.json) |
 | Highrollers | 235885 | [235885-highrollers.json](./235885-highrollers.json) |
@@ -10541,7 +10537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HoloCure: Save the Fans! | 206336 | [206336-holocure-save-the-fans.json](./206336-holocure-save-the-fans.json) |
 | Holocure: Update 0.6 | 261921 | [261921-holocure-update-0-6.json](./261921-holocure-update-0-6.json) |
 | Holodama: Content Clash | 386190 | [386190-holodama-content-clash.json](./386190-holodama-content-clash.json) |
-| Holodance | 34003 | [34003-holodance.json](./34003-holodance.json) |
 | Holodaze | 32566 | [32566-holodaze.json](./32566-holodaze.json) |
 | Holodeck Arena | 211020 | [211020-holodeck-arena.json](./211020-holodeck-arena.json) |
 | Holodrive | 20365 | [20365-holodrive.json](./20365-holodrive.json) |
@@ -11677,7 +11672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hordes of Hunger | 244839 | [244839-hordes-of-hunger.json](./244839-hordes-of-hunger.json) |
 | Hordes of Zendar | 196461 | [196461-hordes-of-zendar.json](./196461-hordes-of-zendar.json) |
 | Hordes.io | 125365 | [125365-hordes-io.json](./125365-hordes-io.json) |
-| HordeZ | 34197 | [34197-hordez.json](./34197-hordez.json) |
 | Hordia | 415334 | [415334-hordia.json](./415334-hordia.json) |
 | Hordiaz | 107361 | [107361-hordiaz.json](./107361-hordiaz.json) |
 | Hordound | 207764 | [207764-hordound.json](./207764-hordound.json) |
@@ -11872,7 +11866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horror Hunt | 121600 | [121600-horror-hunt.json](./121600-horror-hunt.json) |
 | Horror Hunt: Until Daylight | 208070 | [208070-horror-hunt-until-daylight.json](./208070-horror-hunt-until-daylight.json) |
 | Horror In Hongdae | 303570 | [303570-horror-in-hongdae.json](./303570-horror-in-hongdae.json) |
-| Horror in the Asylum | 33870 | [33870-horror-in-the-asylum.json](./33870-horror-in-the-asylum.json) |
 | Horror in the Forest | 365258 | [365258-horror-in-the-forest.json](./365258-horror-in-the-forest.json) |
 | Horror In Valkeala | 192951 | [192951-horror-in-valkeala.json](./192951-horror-in-valkeala.json) |
 | Horror Inside the Forest | 266441 | [266441-horror-inside-the-forest.json](./266441-horror-inside-the-forest.json) |
