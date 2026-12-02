@@ -14390,6 +14390,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arac | 13804 | [13804-arac.json](./13804-arac.json) |
 | Arachnaut | 415845 | [415845-arachnaut.json](./415845-arachnaut.json) |
 | Arachne | 184245 | [184245-arachne.json](./184245-arachne.json) |
+| Arachne's Loom | 431871 | [431871-arachnes-loom.json](./431871-arachnes-loom.json) |
 | Arachne's Stone | 326913 | [326913-arachnes-stone.json](./326913-arachnes-stone.json) |
 | Arachnid | 83489 | [83489-arachnid.json](./83489-arachnid.json) |
 | Arachnid Wars | 385934 | [385934-arachnid-wars.json](./385934-arachnid-wars.json) |
