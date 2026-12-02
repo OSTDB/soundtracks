@@ -2352,6 +2352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jimmy Neutron vs. Jimmy Negatron | 248695 | [248695-jimmy-neutron-vs-jimmy-negatron.json](./248695-jimmy-neutron-vs-jimmy-negatron.json) |
 | Jimmy Neutron vs. Jimmy Negatron | 6478 | [6478-jimmy-neutron-vs-jimmy-negatron.json](./6478-jimmy-neutron-vs-jimmy-negatron.json) |
 | Jimmy Neutron: Boy Genius | 2966 | [2966-jimmy-neutron-boy-genius.json](./2966-jimmy-neutron-boy-genius.json) |
+| Jimmy Neutron: Boy Genius | 411212 | [411212-jimmy-neutron-boy-genius.json](./411212-jimmy-neutron-boy-genius.json) |
 | Jimmy vs. Zombies | 51668 | [51668-jimmy-vs-zombies.json](./51668-jimmy-vs-zombies.json) |
 | Jimmy White's 'Whirlwind' Snooker | 12159 | [12159-jimmy-whites-whirlwind-snooker.json](./12159-jimmy-whites-whirlwind-snooker.json) |
 | Jimmy White's 2: Cueball | 45852 | [45852-jimmy-whites-2-cueball.json](./45852-jimmy-whites-2-cueball.json) |
@@ -2456,7 +2457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jīnyōng Qúnxiá Zhuàn 5 | 397399 | [397399-jinyong-qunxia-zhuan-5.json](./397399-jinyong-qunxia-zhuan-5.json) |
 | Jipoiz | 285422 | [285422-jipoiz.json](./285422-jipoiz.json) |
 | Jippo! Street | 234000 | [234000-jippo-street.json](./234000-jippo-street.json) |
-| JiPS | 33203 | [33203-jips.json](./33203-jips.json) |
 | Jipsaya Bap Jwo! | 224403 | [224403-jipsaya-bap-jwo.json](./224403-jipsaya-bap-jwo.json) |
 | Jirai the Red Panda | 333798 | [333798-jirai-the-red-panda.json](./333798-jirai-the-red-panda.json) |
 | Jirai-kei Girl: Vengeance | 398138 | [398138-jirai-kei-girl-vengeance.json](./398138-jirai-kei-girl-vengeance.json) |
@@ -3587,6 +3587,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumbo Airport Story | 219930 | [219930-jumbo-airport-story.json](./219930-jumbo-airport-story.json) |
 | Jumbo Egg Hunt (Fun Easter Egg Hunting Adventure) | 91051 | [91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json](./91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json) |
 | Jumbo Jet Pilot | 60676 | [60676-jumbo-jet-pilot.json](./60676-jumbo-jet-pilot.json) |
+| Jumbo Mario | 411368 | [411368-jumbo-mario.json](./411368-jumbo-mario.json) |
 | Jumbo Ozaki no Hole in One Professional | 48340 | [48340-jumbo-ozaki-no-hole-in-one-professional.json](./48340-jumbo-ozaki-no-hole-in-one-professional.json) |
 | Jumbo Pumbo | 341471 | [341471-jumbo-pumbo.json](./341471-jumbo-pumbo.json) |
 | Jumbo: Jewel of Realms | 197165 | [197165-jumbo-jewel-of-realms.json](./197165-jumbo-jewel-of-realms.json) |
