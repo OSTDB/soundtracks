@@ -1819,6 +1819,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamit: The Skyward Voyage | 321281 | [321281-gamit-the-skyward-voyage.json](./321281-gamit-the-skyward-voyage.json) |
 | Gamitate the Meditation Game | 147374 | [147374-gamitate-the-meditation-game.json](./147374-gamitate-the-meditation-game.json) |
 | Gamius Type IV | 51175 | [51175-gamius-type-iv.json](./51175-gamius-type-iv.json) |
+| Gamixo | 432553 | [432553-gamixo.json](./432553-gamixo.json) |
 | Gamlet | 146109 | [146109-gamlet.json](./146109-gamlet.json) |
 | Gamma 19 | 213480 | [213480-gamma-19.json](./213480-gamma-19.json) |
 | Gamma Blast | 86412 | [86412-gamma-blast.json](./86412-gamma-blast.json) |
@@ -5467,6 +5468,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gladiator Rumble | 340303 | [340303-gladiator-rumble.json](./340303-gladiator-rumble.json) |
 | Gladiator School | 284329 | [284329-gladiator-school.json](./284329-gladiator-school.json) |
 | Gladiator School | 30486 | [30486-gladiator-school.json](./30486-gladiator-school.json) |
+| Gladiator Survivors | 432554 | [432554-gladiator-survivors.json](./432554-gladiator-survivors.json) |
 | Gladiator Trainer | 31289 | [31289-gladiator-trainer.json](./31289-gladiator-trainer.json) |
 | Gladiator Vs. | 137521 | [137521-gladiator-vs.json](./137521-gladiator-vs.json) |
 | Gladiator Warrior | 390849 | [390849-gladiator-warrior.json](./390849-gladiator-warrior.json) |
