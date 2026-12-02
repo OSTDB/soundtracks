@@ -21069,7 +21069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aveyond 3: Orbs of Magic - Chapter 2: Gates of Night | 10013 | [10013-aveyond-3-orbs-of-magic-chapter-2-gates-of-night.json](./10013-aveyond-3-orbs-of-magic-chapter-2-gates-of-night.json) |
 | Aveyond 3: Orbs of Magic - Chapter 3: The Lost Orb | 10014 | [10014-aveyond-3-orbs-of-magic-chapter-3-the-lost-orb.json](./10014-aveyond-3-orbs-of-magic-chapter-3-the-lost-orb.json) |
 | Aveyond 3: Orbs of Magic - Chapter 4: The Darkthrop Prophecy | 10015 | [10015-aveyond-3-orbs-of-magic-chapter-4-the-darkthrop-prophecy.json](./10015-aveyond-3-orbs-of-magic-chapter-4-the-darkthrop-prophecy.json) |
-| Aveyond 4: Shadow of the Mist | 33732 | [33732-aveyond-4-shadow-of-the-mist.json](./33732-aveyond-4-shadow-of-the-mist.json) |
 | Aveyond: Ean's Quest | 52437 | [52437-aveyond-eans-quest.json](./52437-aveyond-eans-quest.json) |
 | Aveyond: Gates of Night | 52436 | [52436-aveyond-gates-of-night.json](./52436-aveyond-gates-of-night.json) |
 | Aveyond: Lord of Twilight | 50172 | [50172-aveyond-lord-of-twilight.json](./50172-aveyond-lord-of-twilight.json) |
