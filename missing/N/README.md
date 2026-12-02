@@ -2920,7 +2920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Snap | 140597 | [140597-neon-snap.json](./140597-neon-snap.json) |
 | Neon Souls | 189226 | [189226-neon-souls.json](./189226-neon-souls.json) |
 | Neon Space | 19325 | [19325-neon-space.json](./19325-neon-space.json) |
-| Neon Space Ultra | 32934 | [32934-neon-space-ultra.json](./32934-neon-space-ultra.json) |
 | Neon Spaceboard | 99597 | [99597-neon-spaceboard.json](./99597-neon-spaceboard.json) |
 | Neon Speed | 199738 | [199738-neon-speed.json](./199738-neon-speed.json) |
 | Neon Spellstorm | 329750 | [329750-neon-spellstorm.json](./329750-neon-spellstorm.json) |
@@ -5361,6 +5360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmares of Death | 96205 | [96205-nightmares-of-death.json](./96205-nightmares-of-death.json) |
 | Nightmares of the death | 212969 | [212969-nightmares-of-the-death.json](./212969-nightmares-of-the-death.json) |
 | Nightmares: The Adventures – Broken Bone’s Complaint | 360037 | [360037-nightmares-the-adventures-broken-bone-s-complaint.json](./360037-nightmares-the-adventures-broken-bone-s-complaint.json) |
+| Nightmares: The Adventures Episode 2 - Who Wants to Frame Hairy deBully? | 413794 | [413794-nightmares-the-adventures-episode-2-who-wants-to-frame-hairy-debully.json](./413794-nightmares-the-adventures-episode-2-who-wants-to-frame-hairy-debully.json) |
 | Nightmares: The Adventures Episode 3 - The Baron of Vermin Famine | 413797 | [413797-nightmares-the-adventures-episode-3-the-baron-of-vermin-famine.json](./413797-nightmares-the-adventures-episode-3-the-baron-of-vermin-famine.json) |
 | Nightmares: The Adventures Episode 4 - The Stolen Souvenirs of Rob.R | 413870 | [413870-nightmares-the-adventures-episode-4-the-stolen-souvenirs-of-rob-r.json](./413870-nightmares-the-adventures-episode-4-the-stolen-souvenirs-of-rob-r.json) |
 | Nightmarescape | 280471 | [280471-nightmarescape.json](./280471-nightmarescape.json) |
@@ -5498,6 +5498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nihon Pro Mahjong Renmei Kounin: Honkaku Pro Mahjong: Shin Tetsuman | 369122 | [369122-nihon-pro-mahjong-renmei-kounin-honkaku-pro-mahjong-shin-tetsuman.json](./369122-nihon-pro-mahjong-renmei-kounin-honkaku-pro-mahjong-shin-tetsuman.json) |
 | Nihon Pro Mahjong Renmei Kounin: Tehodoki Mahjong Nyuumon-hen | 369847 | [369847-nihon-pro-mahjong-renmei-kounin-tehodoki-mahjong-nyuumon-hen.json](./369847-nihon-pro-mahjong-renmei-kounin-tehodoki-mahjong-nyuumon-hen.json) |
 | Nihon Pro Mahjong Renmei: Kounin Dojo Yaburi | 82269 | [82269-nihon-pro-mahjong-renmei-kounin-dojo-yaburi.json](./82269-nihon-pro-mahjong-renmei-kounin-dojo-yaburi.json) |
+| Nihon Sumo Kyokai Kounin: Nihon Oozumou | 387288 | [387288-nihon-sumo-kyokai-kounin-nihon-oozumou.json](./387288-nihon-sumo-kyokai-kounin-nihon-oozumou.json) |
 | Nihon Sumo Kyokai Kounin: Nihon Oozumou Gekitou Honbasho-hen | 318502 | [318502-nihon-sumo-kyokai-kounin-nihon-oozumou-gekitou-honbasho-hen.json](./318502-nihon-sumo-kyokai-kounin-nihon-oozumou-gekitou-honbasho-hen.json) |
 | Nihon-shi Nengou Grid | 288434 | [288434-nihon-shi-nengou-grid.json](./288434-nihon-shi-nengou-grid.json) |
 | Nihongo de Asobo | 327598 | [327598-nihongo-de-asobo.json](./327598-nihongo-de-asobo.json) |
