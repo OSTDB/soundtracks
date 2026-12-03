@@ -2901,6 +2901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Razortron 2084 | 116893 | [116893-razortron-2084.json](./116893-razortron-2084.json) |
 | Razzmatazz | 40392 | [40392-razzmatazz.json](./40392-razzmatazz.json) |
 | RB Axolotl | 108962 | [108962-rb-axolotl.json](./108962-rb-axolotl.json) |
+| RB-1710 | 401909 | [401909-rb-1710.json](./401909-rb-1710.json) |
 | RBI Baseball | 100281 | [100281-rbi-baseball.json](./100281-rbi-baseball.json) |
 | RBI Baseball '95 | 45876 | [45876-rbi-baseball-95.json](./45876-rbi-baseball-95.json) |
 | RBI Baseball 21 | 142825 | [142825-rbi-baseball-21.json](./142825-rbi-baseball-21.json) |
@@ -13526,6 +13527,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RTAG Rise | 88176 | [88176-rtag-rise.json](./88176-rtag-rise.json) |
 | RTC-3057 | 315564 | [315564-rtc-3057.json](./315564-rtc-3057.json) |
 | RTCW Pro | 362728 | [362728-rtcw-pro.json](./362728-rtcw-pro.json) |
+| RTCWQuest | 401769 | [401769-rtcwquest.json](./401769-rtcwquest.json) |
 | RTD: Road to Desolace | 212151 | [212151-rtd-road-to-desolace.json](./212151-rtd-road-to-desolace.json) |
 | RTE Worlds | 273127 | [273127-rte-worlds.json](./273127-rte-worlds.json) |
 | RTFM | 397619 | [397619-rtfm.json](./397619-rtfm.json) |
