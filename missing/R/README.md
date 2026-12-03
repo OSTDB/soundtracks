@@ -463,7 +463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raceborn | 311638 | [311638-raceborn.json](./311638-raceborn.json) |
 | Racecar Bed | 216943 | [216943-racecar-bed.json](./216943-racecar-bed.json) |
 | Racecar Crashers | 391835 | [391835-racecar-crashers.json](./391835-racecar-crashers.json) |
-| Racecar.io | 31020 | [31020-racecar-io.json](./31020-racecar-io.json) |
 | RaceClub | 391381 | [391381-raceclub.json](./391381-raceclub.json) |
 | RaceCraft | 238861 | [238861-racecraft.json](./238861-racecraft.json) |
 | RaceDay | 427898 | [427898-raceday.json](./427898-raceday.json) |
@@ -6186,7 +6185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Requiem: Rise of the Reaver | 36343 | [36343-requiem-rise-of-the-reaver.json](./36343-requiem-rise-of-the-reaver.json) |
 | Requiem: Unleashed | 341093 | [341093-requiem-unleashed.json](./341093-requiem-unleashed.json) |
 | Requiescat | 164933 | [164933-requiescat.json](./164933-requiescat.json) |
-| Requiescence | 31219 | [31219-requiescence.json](./31219-requiescence.json) |
 | Required Synergy Workshop: Deja Damnation | 399951 | [399951-required-synergy-workshop-deja-damnation.json](./399951-required-synergy-workshop-deja-damnation.json) |
 | Requisition VR | 193293 | [193293-requisition-vr.json](./193293-requisition-vr.json) |
 | Requisition VR: Survival Update | 253181 | [253181-requisition-vr-survival-update.json](./253181-requisition-vr-survival-update.json) |
@@ -6997,7 +6995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro One | 78092 | [78092-retro-one.json](./78092-retro-one.json) |
 | Retro One - Part 2 | 78809 | [78809-retro-one-part-2.json](./78809-retro-one-part-2.json) |
 | Retro Otrop | 400288 | [400288-retro-otrop.json](./400288-retro-otrop.json) |
-| Retro Parking | 31129 | [31129-retro-parking.json](./31129-retro-parking.json) |
 | Retro Pistol Hero | 337891 | [337891-retro-pistol-hero.json](./337891-retro-pistol-hero.json) |
 | Retro Pixel Castles | 138064 | [138064-retro-pixel-castles.json](./138064-retro-pixel-castles.json) |
 | Retro Pixel Racers | 117835 | [117835-retro-pixel-racers.json](./117835-retro-pixel-racers.json) |
@@ -11382,7 +11379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rog & Roll | 139401 | [139401-rog-and-roll.json](./139401-rog-and-roll.json) |
 | Rog Citadel XV | 173934 | [173934-rog-citadel-xv.json](./173934-rog-citadel-xv.json) |
 | Rog n' Mon | 211588 | [211588-rog-n-mon.json](./211588-rog-n-mon.json) |
-| Rogalia | 31300 | [31300-rogalia.json](./31300-rogalia.json) |
 | Rogalik | 99654 | [99654-rogalik.json](./99654-rogalik.json) |
 | Rogan: The Thief in the Castle | 117269 | [117269-rogan-the-thief-in-the-castle.json](./117269-rogan-the-thief-in-the-castle.json) |
 | Roger Clemens' MVP Baseball | 365656 | [365656-roger-clemens-mvp-baseball.json](./365656-roger-clemens-mvp-baseball.json) |
@@ -13742,7 +13738,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugby Sevens 23 | 240817 | [240817-rugby-sevens-23.json](./240817-rugby-sevens-23.json) |
 | Rugby Tycoon Rugby Rovigo Delta | 340683 | [340683-rugby-tycoon-rugby-rovigo-delta.json](./340683-rugby-tycoon-rugby-rovigo-delta.json) |
 | Rugby Union Team Manager 2015 | 17946 | [17946-rugby-union-team-manager-2015.json](./17946-rugby-union-team-manager-2015.json) |
-| Rugby Union Team Manager 2017 | 31304 | [31304-rugby-union-team-manager-2017.json](./31304-rugby-union-team-manager-2017.json) |
 | Rugby Union Team Manager 3 | 167488 | [167488-rugby-union-team-manager-3.json](./167488-rugby-union-team-manager-3.json) |
 | Rugby Union Team Manager 4 | 225072 | [225072-rugby-union-team-manager-4.json](./225072-rugby-union-team-manager-4.json) |
 | Rugby World Cup 1995 | 45551 | [45551-rugby-world-cup-1995.json](./45551-rugby-world-cup-1995.json) |
@@ -14835,7 +14830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Russian Soul Simulator | 285562 | [285562-russian-soul-simulator.json](./285562-russian-soul-simulator.json) |
 | Russian Square Plus! Edition | 256375 | [256375-russian-square-plus-edition.json](./256375-russian-square-plus-edition.json) |
 | Russian Subway Dogs | 56564 | [56564-russian-subway-dogs.json](./56564-russian-subway-dogs.json) |
-| Russian SuperHero Dead Ivan | 31340 | [31340-russian-superhero-dead-ivan.json](./31340-russian-superhero-dead-ivan.json) |
 | Russian Survivors | 344991 | [344991-russian-survivors.json](./344991-russian-survivors.json) |
 | Russian Test | 370548 | [370548-russian-test.json](./370548-russian-test.json) |
 | Russian Train Trip | 189054 | [189054-russian-train-trip.json](./189054-russian-train-trip.json) |
