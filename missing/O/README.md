@@ -1454,6 +1454,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oids | 15328 | [15328-oids.json](./15328-oids.json) |
 | Oiia | 371196 | [371196-oiia.json](./371196-oiia.json) |
 | Oiia The Game | 346198 | [346198-oiia-the-game.json](./346198-oiia-the-game.json) |
+| Oiiai Typing Challenge | 401899 | [401899-oiiai-typing-challenge.json](./401899-oiiai-typing-challenge.json) |
 | Oik | 27338 | [27338-oik.json](./27338-oik.json) |
 | Oik 2 | 29078 | [29078-oik-2.json](./29078-oik-2.json) |
 | Oik 3D | 139619 | [139619-oik-3d.json](./139619-oik-3d.json) |
@@ -2364,6 +2365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onamae nan dakke? Otona mo Kodomo mo Kantan Tanoshii Namae Ate Quiz Game | 233941 | [233941-onamae-nan-dakke-otona-mo-kodomo-mo-kantan-tanoshii-namae-ate-quiz-game.json](./233941-onamae-nan-dakke-otona-mo-kodomo-mo-kantan-tanoshii-namae-ate-quiz-game.json) |
 | Onanigan | 181383 | [181383-onanigan.json](./181383-onanigan.json) |
 | Onar | 211525 | [211525-onar.json](./211525-onar.json) |
+| Onaraburu Samurai | 401773 | [401773-onaraburu-samurai.json](./401773-onaraburu-samurai.json) |
 | Onasu | 229397 | [229397-onasu.json](./229397-onasu.json) |
 | Onc' Picsou | 198841 | [198841-onc-picsou.json](./198841-onc-picsou.json) |
 | OnCall | 276185 | [276185-oncall.json](./276185-oncall.json) |
@@ -4037,6 +4039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Sci-Fi: Hentai Girls | 349301 | [349301-operation-sci-fi-hentai-girls.json](./349301-operation-sci-fi-hentai-girls.json) |
 | Operation Scorched Earth | 402153 | [402153-operation-scorched-earth.json](./402153-operation-scorched-earth.json) |
 | Operation Scorched Earth III | 402155 | [402155-operation-scorched-earth-iii.json](./402155-operation-scorched-earth-iii.json) |
+| Operation Scorched Earth Part II | 402154 | [402154-operation-scorched-earth-part-ii.json](./402154-operation-scorched-earth-part-ii.json) |
 | Operation Scorpion: Take Down | 303871 | [303871-operation-scorpion-take-down.json](./303871-operation-scorpion-take-down.json) |
 | Operation Sea Wolf | 241463 | [241463-operation-sea-wolf.json](./241463-operation-sea-wolf.json) |
 | Operation Secret Storm | 3143 | [3143-operation-secret-storm.json](./3143-operation-secret-storm.json) |
@@ -4987,6 +4990,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osaka Kowloonjo | 394451 | [394451-osaka-kowloonjo.json](./394451-osaka-kowloonjo.json) |
 | Osaka's Dream | 325667 | [325667-osakas-dream.json](./325667-osakas-dream.json) |
 | Osakabe | 159144 | [159144-osakabe.json](./159144-osakabe.json) |
+| Osamuraisann | 401758 | [401758-osamuraisann.json](./401758-osamuraisann.json) |
 | Osananajimi no Iru Kurashi | 396954 | [396954-osananajimi-no-iru-kurashi.json](./396954-osananajimi-no-iru-kurashi.json) |
 | Osananajimi no Onee-chan wa Senzoku Maid!: Natsuyasumi Dousei Seikatsu | 280643 | [280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json](./280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json) |
 | Osananajimi Ojou-sama to H de Himitsu na Dousei Seikatsu | 396903 | [396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json](./396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json) |
