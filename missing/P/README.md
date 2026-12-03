@@ -3739,6 +3739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pause Screen From Battletoads | 323789 | [323789-pause-screen-from-battletoads.json](./323789-pause-screen-from-battletoads.json) |
 | Pause To Play | 256707 | [256707-pause-to-play.json](./256707-pause-to-play.json) |
 | Pavane: See No Evil | 396445 | [396445-pavane-see-no-evil.json](./396445-pavane-see-no-evil.json) |
+| Pave the Universe | 432419 | [432419-pave-the-universe.json](./432419-pave-the-universe.json) |
 | Pavel Quest | 35333 | [35333-pavel-quest.json](./35333-pavel-quest.json) |
 | Pavement Pummel | 302432 | [302432-pavement-pummel.json](./302432-pavement-pummel.json) |
 | Pavephobia | 259047 | [259047-pavephobia.json](./259047-pavephobia.json) |
@@ -6475,6 +6476,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phmlspd | 223132 | [223132-phmlspd.json](./223132-phmlspd.json) |
 | Phn-Home | 134941 | [134941-phn-home.json](./134941-phn-home.json) |
 | Pho King My Life | 258423 | [258423-pho-king-my-life.json](./258423-pho-king-my-life.json) |
+| Phở Rush | 432441 | [432441-pho-rush.json](./432441-pho-rush.json) |
+| Phở-tastic | 432422 | [432422-pho-tastic.json](./432422-pho-tastic.json) |
 | Phobia | 12715 | [12715-phobia.json](./12715-phobia.json) |
 | Phobia | 202320 | [202320-phobia.json](./202320-phobia.json) |
 | Phobia | 205114 | [205114-phobia.json](./205114-phobia.json) |
@@ -9084,6 +9087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pitstop II | 24660 | [24660-pitstop-ii.json](./24660-pitstop-ii.json) |
 | Pitstop in Purgatory | 208564 | [208564-pitstop-in-purgatory.json](./208564-pitstop-in-purgatory.json) |
 | Pitta | 297976 | [297976-pitta.json](./297976-pitta.json) |
+| Pitter-Patter | 432443 | [432443-pitter-patter.json](./432443-pitter-patter.json) |
 | PitterPot | 110811 | [110811-pitterpot.json](./110811-pitterpot.json) |
 | Pittsfield | 98322 | [98322-pittsfield.json](./98322-pittsfield.json) |
 | Pitty Meaty | 368657 | [368657-pitty-meaty.json](./368657-pitty-meaty.json) |
@@ -19654,6 +19658,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PTRL Stockcar Edition | 212136 | [212136-ptrl-stockcar-edition.json](./212136-ptrl-stockcar-edition.json) |
 | PTS: Coach | 383395 | [383395-pts-coach.json](./383395-pts-coach.json) |
 | Pual Blarp Ghoul Cop | 327945 | [327945-pual-blarp-ghoul-cop.json](./327945-pual-blarp-ghoul-cop.json) |
+| Pub Ball | 432392 | [432392-pub-ball.json](./432392-pub-ball.json) |
 | PUB Bubbles | 104360 | [104360-pub-bubbles.json](./104360-pub-bubbles.json) |
 | Pub Darts | 77101 | [77101-pub-darts.json](./77101-pub-darts.json) |
 | Pub Encounter | 33397 | [33397-pub-encounter.json](./33397-pub-encounter.json) |
