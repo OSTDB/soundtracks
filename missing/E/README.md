@@ -31,7 +31,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | E-On | 211701 | [211701-e-on.json](./211701-e-on.json) |
 | E-Police | 341531 | [341531-e-police.json](./341531-e-police.json) |
 | E-Reader 5-Card Sample Pack | 355538 | [355538-e-reader-5-card-sample-pack.json](./355538-e-reader-5-card-sample-pack.json) |
-| e-River Cabin Journal | 32452 | [32452-e-river-cabin-journal.json](./32452-e-river-cabin-journal.json) |
 | E-scape | 186962 | [186962-e-scape.json](./186962-e-scape.json) |
 | E-Shop Tycoon | 293624 | [293624-e-shop-tycoon.json](./293624-e-shop-tycoon.json) |
 | E-Shop Tycoon | 390034 | [390034-e-shop-tycoon.json](./390034-e-shop-tycoon.json) |
@@ -3923,7 +3922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empty Handed | 54858 | [54858-empty-handed.json](./54858-empty-handed.json) |
 | Empty Head | 229291 | [229291-empty-head.json](./229291-empty-head.json) |
 | Empty Heaven: Liminal Dream | 400318 | [400318-empty-heaven-liminal-dream.json](./400318-empty-heaven-liminal-dream.json) |
-| Empty Horizons | 32247 | [32247-empty-horizons.json](./32247-empty-horizons.json) |
 | Empty Human Beans | 340898 | [340898-empty-human-beans.json](./340898-empty-human-beans.json) |
 | Empty Mind: Blank Fate | 307578 | [307578-empty-mind-blank-fate.json](./307578-empty-mind-blank-fate.json) |
 | Empty Sharp | 125043 | [125043-empty-sharp.json](./125043-empty-sharp.json) |
@@ -4383,7 +4381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Invaders | 100365 | [100365-endless-invaders.json](./100365-endless-invaders.json) |
 | Endless Isolation | 405715 | [405715-endless-isolation.json](./405715-endless-isolation.json) |
 | Endless Jump: Infinity Loop | 232331 | [232331-endless-jump-infinity-loop.json](./232331-endless-jump-infinity-loop.json) |
-| Endless Labyrinth | 32264 | [32264-endless-labyrinth.json](./32264-endless-labyrinth.json) |
 | Endless League | 111129 | [111129-endless-league.json](./111129-endless-league.json) |
 | Endless Legend | 9278 | [9278-endless-legend.json](./9278-endless-legend.json) |
 | Endless Legend - Inferno | 143844 | [143844-endless-legend-inferno.json](./143844-endless-legend-inferno.json) |
@@ -8492,7 +8489,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evolution of a Mini World: Physics Wonderland | 153429 | [153429-evolution-of-a-mini-world-physics-wonderland.json](./153429-evolution-of-a-mini-world-physics-wonderland.json) |
 | Evolution of War | 173023 | [173023-evolution-of-war.json](./173023-evolution-of-war.json) |
 | Evolution Pinball VR: The Summoning | 28428 | [28428-evolution-pinball-vr-the-summoning.json](./28428-evolution-pinball-vr-the-summoning.json) |
-| Evolution Planet: Gold Edition | 32290 | [32290-evolution-planet-gold-edition.json](./32290-evolution-planet-gold-edition.json) |
 | Evolution RTS | 36359 | [36359-evolution-rts.json](./36359-evolution-rts.json) |
 | Evolution Skateboarding | 3908 | [3908-evolution-skateboarding.json](./3908-evolution-skateboarding.json) |
 | Evolution Soccer | 137690 | [137690-evolution-soccer.json](./137690-evolution-soccer.json) |
@@ -9525,7 +9521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Extreme Exorcism | 20026 | [20026-extreme-exorcism.json](./20026-extreme-exorcism.json) |
 | Extreme flight | 118411 | [118411-extreme-flight.json](./118411-extreme-flight.json) |
 | Extreme Force: Grant City Anti-Crime | 91679 | [91679-extreme-force-grant-city-anti-crime.json](./91679-extreme-force-grant-city-anti-crime.json) |
-| Extreme Forklifting 2 | 32175 | [32175-extreme-forklifting-2.json](./32175-extreme-forklifting-2.json) |
 | Extreme Forklifting 3 | 352766 | [352766-extreme-forklifting-3.json](./352766-extreme-forklifting-3.json) |
 | Extreme Formula Championship | 101592 | [101592-extreme-formula-championship.json](./101592-extreme-formula-championship.json) |
 | Extreme Garage: Offroad | 395653 | [395653-extreme-garage-offroad.json](./395653-extreme-garage-offroad.json) |
