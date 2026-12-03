@@ -7994,6 +7994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medal of Honor: Airborne Elite | 341117 | [341117-medal-of-honor-airborne-elite.json](./341117-medal-of-honor-airborne-elite.json) |
 | Medal of Honor: Allied Assault - Breakthrough | 9229 | [9229-medal-of-honor-allied-assault-breakthrough.json](./9229-medal-of-honor-allied-assault-breakthrough.json) |
 | Medal of Honor: Allied Assault - War Chest | 51836 | [51836-medal-of-honor-allied-assault-war-chest.json](./51836-medal-of-honor-allied-assault-war-chest.json) |
+| Medal of Honor: Allied Assault / Battlefield 1942 / Command & Conquer: Generals | 404030 | [404030-medal-of-honor-allied-assault-battlefield-1942-command-and-conquer-generals.json](./404030-medal-of-honor-allied-assault-battlefield-1942-command-and-conquer-generals.json) |
 | Medal of Honor: Complete Collection | 120544 | [120544-medal-of-honor-complete-collection.json](./120544-medal-of-honor-complete-collection.json) |
 | Medal of Honor: Heroes | 1312 | [1312-medal-of-honor-heroes.json](./1312-medal-of-honor-heroes.json) |
 | Medal of Honor: Heroes 2 | 1315 | [1315-medal-of-honor-heroes-2.json](./1315-medal-of-honor-heroes-2.json) |
