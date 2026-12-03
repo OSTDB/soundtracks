@@ -2466,7 +2466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nemesis Island | 223723 | [223723-nemesis-island.json](./223723-nemesis-island.json) |
 | Nemesis Macana | 364630 | [364630-nemesis-macana.json](./364630-nemesis-macana.json) |
 | Nemesis of the Roman Empire | 10593 | [10593-nemesis-of-the-roman-empire.json](./10593-nemesis-of-the-roman-empire.json) |
-| Nemesis Perspective | 30982 | [30982-nemesis-perspective.json](./30982-nemesis-perspective.json) |
 | Nemesis Shock | 346397 | [346397-nemesis-shock.json](./346397-nemesis-shock.json) |
 | Nemesis Tamatou | 301723 | [301723-nemesis-tamatou.json](./301723-nemesis-tamatou.json) |
 | Nemesis the Warlock | 37187 | [37187-nemesis-the-warlock.json](./37187-nemesis-the-warlock.json) |
@@ -2944,7 +2943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Tower Blast | 120757 | [120757-neon-tower-blast.json](./120757-neon-tower-blast.json) |
 | Neon Trap Defense | 185526 | [185526-neon-trap-defense.json](./185526-neon-trap-defense.json) |
 | Neon Tyrant | 430072 | [430072-neon-tyrant.json](./430072-neon-tyrant.json) |
-| Neon Ultra | 31296 | [31296-neon-ultra.json](./31296-neon-ultra.json) |
 | Neon Universe | 104433 | [104433-neon-universe.json](./104433-neon-universe.json) |
 | Neon Valley: Revenge | 84098 | [84098-neon-valley-revenge.json](./84098-neon-valley-revenge.json) |
 | Neon Vault Rush | 394634 | [394634-neon-vault-rush.json](./394634-neon-vault-rush.json) |
@@ -4829,7 +4827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Flight | 42137 | [42137-night-flight.json](./42137-night-flight.json) |
 | Night Fly | 81598 | [81598-night-fly.json](./81598-night-fly.json) |
 | Night Flyer: A Bat's Journey | 180440 | [180440-night-flyer-a-bats-journey.json](./180440-night-flyer-a-bats-journey.json) |
-| Night Forest | 31285 | [31285-night-forest.json](./31285-night-forest.json) |
 | Night Freak | 263430 | [263430-night-freak.json](./263430-night-freak.json) |
 | Night Fright | 318402 | [318402-night-fright.json](./318402-night-fright.json) |
 | Night Furries | 367512 | [367512-night-furries.json](./367512-night-furries.json) |
@@ -7148,7 +7145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nock | 193297 | [193297-nock.json](./193297-nock.json) |
 | Nock & Load | 341482 | [341482-nock-and-load.json](./341482-nock-and-load.json) |
 | Nock Nock Loose | 410307 | [410307-nock-nock-loose.json](./410307-nock-nock-loose.json) |
-| Nock: Hidden Arrow | 31389 | [31389-nock-hidden-arrow.json](./31389-nock-hidden-arrow.json) |
 | Nocked! | 174208 | [174208-nocked.json](./174208-nocked.json) |
 | Nocko | 157004 | [157004-nocko.json](./157004-nocko.json) |
 | Nocky el Armadillo | 372048 | [372048-nocky-el-armadillo.json](./372048-nocky-el-armadillo.json) |
