@@ -79,7 +79,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z.A.R. | 35721 | [35721-z-a-r.json](./35721-z-a-r.json) |
 | Z.A.T.O.: I Love the World and Everything In It | 376847 | [376847-z-a-t-o-i-love-the-world-and-everything-in-it.json](./376847-z-a-t-o-i-love-the-world-and-everything-in-it.json) |
 | Z.I.O.N: Deluxe Edition | 52101 | [52101-z-i-o-n-deluxe-edition.json](./52101-z-i-o-n-deluxe-edition.json) |
-| Z.I.O.N. | 32721 | [32721-z-i-o-n.json](./32721-z-i-o-n.json) |
 | Z.O.M.B.I.E. | 163952 | [163952-z-o-m-b-i-e.json](./163952-z-o-m-b-i-e.json) |
 | Z.O.N.A | 235285 | [235285-z-o-n-a.json](./235285-z-o-n-a.json) |
 | Z.O.N.A Project X | 234584 | [234584-z-o-n-a-project-x.json](./234584-z-o-n-a-project-x.json) |
@@ -961,7 +960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeno no Nichijou | 284577 | [284577-zeno-no-nichijou.json](./284577-zeno-no-nichijou.json) |
 | Zenobi Adventures CD | 85893 | [85893-zenobi-adventures-cd.json](./85893-zenobi-adventures-cd.json) |
 | Zenodeath | 118828 | [118828-zenodeath.json](./118828-zenodeath.json) |
-| Zenodyne R | 32755 | [32755-zenodyne-r.json](./32755-zenodyne-r.json) |
 | Zenoken | 326633 | [326633-zenoken.json](./326633-zenoken.json) |
 | Zenomatrix | 332450 | [332450-zenomatrix.json](./332450-zenomatrix.json) |
 | Zenonia | 38725 | [38725-zenonia.json](./38725-zenonia.json) |
@@ -2542,7 +2540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zone Nova | 431758 | [431758-zone-nova.json](./431758-zone-nova.json) |
 | Zone of Action | 138557 | [138557-zone-of-action.json](./138557-zone-of-action.json) |
 | Zone of Death | 164169 | [164169-zone-of-death.json](./164169-zone-of-death.json) |
-| Zone of Lacryma | 32241 | [32241-zone-of-lacryma.json](./32241-zone-of-lacryma.json) |
 | Zone of the Enders | 1472 | [1472-zone-of-the-enders.json](./1472-zone-of-the-enders.json) |
 | Zone of the Enders HD Collection | 24230 | [24230-zone-of-the-enders-hd-collection.json](./24230-zone-of-the-enders-hd-collection.json) |
 | Zone of the Enders HD Collection: Limited Collector's Edition | 44659 | [44659-zone-of-the-enders-hd-collection-limited-collectors-edition.json](./44659-zone-of-the-enders-hd-collection-limited-collectors-edition.json) |
