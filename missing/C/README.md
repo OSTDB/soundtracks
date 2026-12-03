@@ -103,6 +103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | C7010 Video Chess Module | 165256 | [165256-c7010-video-chess-module.json](./165256-c7010-video-chess-module.json) |
 | C99 Games | 421188 | [421188-c99-games.json](./421188-c99-games.json) |
 | Cá Trê | 320632 | [320632-ca-tre.json](./320632-ca-tre.json) |
+| Cá Viên Chiên | 432458 | [432458-ca-vien-chien.json](./432458-ca-vien-chien.json) |
 | Caaahr! | 405654 | [405654-caaahr.json](./405654-caaahr.json) |
 | Caaargh! | 56116 | [56116-caaargh.json](./56116-caaargh.json) |
 | Caapora Adventure: Ojibe's Revenge | 171379 | [171379-caapora-adventure-ojibes-revenge.json](./171379-caapora-adventure-ojibes-revenge.json) |
@@ -12313,6 +12314,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Close the Windows, Lock the Doors | 184965 | [184965-close-the-windows-lock-the-doors.json](./184965-close-the-windows-lock-the-doors.json) |
 | Close to Flight | 265786 | [265786-close-to-flight.json](./265786-close-to-flight.json) |
 | Close to Light | 380114 | [380114-close-to-light.json](./380114-close-to-light.json) |
+| Close to the Scene | 432798 | [432798-close-to-the-scene.json](./432798-close-to-the-scene.json) |
 | Close to You | 217874 | [217874-close-to-you.json](./217874-close-to-you.json) |
 | Close to: Inori no Oka | 196027 | [196027-close-to-inori-no-oka.json](./196027-close-to-inori-no-oka.json) |
 | Close Your Eyes | 133323 | [133323-close-your-eyes.json](./133323-close-your-eyes.json) |
@@ -12994,6 +12996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coda | 358349 | [358349-coda.json](./358349-coda.json) |
 | Coda | 383424 | [383424-coda.json](./383424-coda.json) |
 | Coddle Pets: Dragon Garden | 159022 | [159022-coddle-pets-dragon-garden.json](./159022-coddle-pets-dragon-garden.json) |
+| Coddleity | 432471 | [432471-coddleity.json](./432471-coddleity.json) |
 | Code 3: Police Response | 149713 | [149713-code-3-police-response.json](./149713-code-3-police-response.json) |
 | Code 608 | 405968 | [405968-code-608.json](./405968-code-608.json) |
 | Code 7 | 27175 | [27175-code-7.json](./27175-code-7.json) |
@@ -14763,6 +14766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Combiner the Card Game | 106327 | [106327-combiner-the-card-game.json](./106327-combiner-the-card-game.json) |
 | Combines.io | 327942 | [327942-combines-io.json](./327942-combines-io.json) |
 | CombiPark Tonde Mat | 289738 | [289738-combipark-tonde-mat.json](./289738-combipark-tonde-mat.json) |
+| Combo & Stealth | 432566 | [432566-combo-and-stealth.json](./432566-combo-and-stealth.json) |
 | Combo Babies | 167811 | [167811-combo-babies.json](./167811-combo-babies.json) |
 | Combo Bombo | 245982 | [245982-combo-bombo.json](./245982-combo-bombo.json) |
 | Combo Card Clashers | 208491 | [208491-combo-card-clashers.json](./208491-combo-card-clashers.json) |
@@ -15212,6 +15216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Companion | 30884 | [30884-companion.json](./30884-companion.json) |
 | Companion Monster | 202004 | [202004-companion-monster.json](./202004-companion-monster.json) |
 | Companion of Darkness | 342630 | [342630-companion-of-darkness.json](./342630-companion-of-darkness.json) |
+| Companion Star Diary | 432822 | [432822-companion-star-diary.json](./432822-companion-star-diary.json) |
 | Companions of Xanth | 12412 | [12412-companions-of-xanth.json](./12412-companions-of-xanth.json) |
 | Company is Watching | 401498 | [401498-company-is-watching.json](./401498-company-is-watching.json) |
 | Company Loyalty | 179986 | [179986-company-loyalty.json](./179986-company-loyalty.json) |
@@ -17213,6 +17218,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corporation Master | 55889 | [55889-corporation-master.json](./55889-corporation-master.json) |
 | Corporeal | 321258 | [321258-corporeal.json](./321258-corporeal.json) |
 | Corporeal | 365138 | [365138-corporeal.json](./365138-corporeal.json) |
+| Corporeal: Fulfilment | 432864 | [432864-corporeal-fulfilment.json](./432864-corporeal-fulfilment.json) |
 | Corposlop | 416231 | [416231-corposlop.json](./416231-corposlop.json) |
 | Corpse | 256506 | [256506-corpse.json](./256506-corpse.json) |
 | Corpse Box Racers | 176586 | [176586-corpse-box-racers.json](./176586-corpse-box-racers.json) |
@@ -20534,6 +20540,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crococo | 406883 | [406883-crococo.json](./406883-crococo.json) |
 | Crocodile Blood: The Final Moments of Kurumizawa Keiko | 394154 | [394154-crocodile-blood-the-final-moments-of-kurumizawa-keiko.json](./394154-crocodile-blood-the-final-moments-of-kurumizawa-keiko.json) |
 | Crocodile Transformator | 217388 | [217388-crocodile-transformator.json](./217388-crocodile-transformator.json) |
+| Crocodiles Comes Ashore | 432486 | [432486-crocodiles-comes-ashore.json](./432486-crocodiles-comes-ashore.json) |
 | Crocodine: The Buffet | 128939 | [128939-crocodine-the-buffet.json](./128939-crocodine-the-buffet.json) |
 | Crocodingus in Cube Island | 213862 | [213862-crocodingus-in-cube-island.json](./213862-crocodingus-in-cube-island.json) |
 | Crocodracula: The Beginning | 216331 | [216331-crocodracula-the-beginning.json](./216331-crocodracula-the-beginning.json) |
