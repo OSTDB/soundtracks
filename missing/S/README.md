@@ -1011,6 +1011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sakura Hime 4 | 286539 | [286539-sakura-hime-4.json](./286539-sakura-hime-4.json) |
 | Sakura Hime 5 | 340670 | [340670-sakura-hime-5.json](./340670-sakura-hime-5.json) |
 | Sakura Hime 6 | 406363 | [406363-sakura-hime-6.json](./406363-sakura-hime-6.json) |
+| Sakura Hime 7 | 431234 | [431234-sakura-hime-7.json](./431234-sakura-hime-7.json) |
 | Sakura In Gameland | 147073 | [147073-sakura-in-gameland.json](./147073-sakura-in-gameland.json) |
 | Sakura in Paris | 253615 | [253615-sakura-in-paris.json](./253615-sakura-in-paris.json) |
 | Sakura Isekai Adventure | 297387 | [297387-sakura-isekai-adventure.json](./297387-sakura-isekai-adventure.json) |
@@ -1133,6 +1134,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sakurazaka Shouboutai | 137323 | [137323-sakurazaka-shouboutai.json](./137323-sakurazaka-shouboutai.json) |
 | Sakusaku Daigoutou Returns | 66313 | [66313-sakusaku-daigoutou-returns.json](./66313-sakusaku-daigoutou-returns.json) |
 | SakuSaku Witch | 425931 | [425931-sakusaku-witch.json](./425931-sakusaku-witch.json) |
+| Sakutto Panda: Kutsuu | 391667 | [391667-sakutto-panda-kutsuu.json](./391667-sakutto-panda-kutsuu.json) |
+| Sakutto Panda: Mousou Danmatsuma | 391909 | [391909-sakutto-panda-mousou-danmatsuma.json](./391909-sakutto-panda-mousou-danmatsuma.json) |
+| Sakutto Panda: Onihebi | 392418 | [392418-sakutto-panda-onihebi.json](./392418-sakutto-panda-onihebi.json) |
 | Sakuya Izayoi Gives You Advice and Dabs | 129389 | [129389-sakuya-izayoi-gives-you-advice-and-dabs.json](./129389-sakuya-izayoi-gives-you-advice-and-dabs.json) |
 | Sakuya Izayoi Gives You Advice and Dabs: Nitori Kawashiro Offers You Advice in Exchange for Cucumbers and Eats the Cucumbers | 150236 | [150236-sakuya-izayoi-gives-you-advice-and-dabs-nitori-kawashiro-offers-you-advice-in-exchange-for-cucumbers-and-eats-the-cucumbers.json](./150236-sakuya-izayoi-gives-you-advice-and-dabs-nitori-kawashiro-offers-you-advice-in-exchange-for-cucumbers-and-eats-the-cucumbers.json) |
 | Sakuya-san Crisis & SakuTaku | 210549 | [210549-sakuya-san-crisis-and-sakutaku.json](./210549-sakuya-san-crisis-and-sakutaku.json) |
@@ -2395,6 +2399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SAS: Anti-Terror Force | 43294 | [43294-sas-anti-terror-force.json](./43294-sas-anti-terror-force.json) |
 | SAS: Zombie Assault | 267508 | [267508-sas-zombie-assault.json](./267508-sas-zombie-assault.json) |
 | SAS: Zombie Assault 2 | 267983 | [267983-sas-zombie-assault-2.json](./267983-sas-zombie-assault-2.json) |
+| SAS: Zombie Assault 2 - Insane Asylum | 392634 | [392634-sas-zombie-assault-2-insane-asylum.json](./392634-sas-zombie-assault-2-insane-asylum.json) |
 | SAS: Zombie Assault 3 | 188396 | [188396-sas-zombie-assault-3.json](./188396-sas-zombie-assault-3.json) |
 | SAS: Zombie Assault 4 | 39197 | [39197-sas-zombie-assault-4.json](./39197-sas-zombie-assault-4.json) |
 | Sasa | 48602 | [48602-sasa.json](./48602-sasa.json) |
@@ -4163,6 +4168,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Mechanic | 16611 | [16611-scrap-mechanic.json](./16611-scrap-mechanic.json) |
 | Scrap Mechanic: Rocket Game | 102525 | [102525-scrap-mechanic-rocket-game.json](./102525-scrap-mechanic-rocket-game.json) |
 | Scrap Metal | 22978 | [22978-scrap-metal.json](./22978-scrap-metal.json) |
+| Scrap Metal | 393472 | [393472-scrap-metal.json](./393472-scrap-metal.json) |
 | Scrap Metal Factory | 208945 | [208945-scrap-metal-factory.json](./208945-scrap-metal-factory.json) |
 | Scrap Metal Heroes Rebuilt | 286305 | [286305-scrap-metal-heroes-rebuilt.json](./286305-scrap-metal-heroes-rebuilt.json) |
 | Scrap Protocol | 389847 | [389847-scrap-protocol.json](./389847-scrap-protocol.json) |
@@ -21943,6 +21949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soulsland: Last Fight | 215718 | [215718-soulsland-last-fight.json](./215718-soulsland-last-fight.json) |
 | Soulslinger | 223041 | [223041-soulslinger.json](./223041-soulslinger.json) |
 | Soulsmith | 89561 | [89561-soulsmith.json](./89561-soulsmith.json) |
+| SoulSpace Língjiè: Sì Yuánsù zhī Qíyuàn | 394198 | [394198-soulspace-lingjie-si-yuansu-zhi-qiyuan.json](./394198-soulspace-lingjie-si-yuansu-zhi-qiyuan.json) |
 | Soulssss | 336952 | [336952-soulssss.json](./336952-soulssss.json) |
 | Soulstack | 421687 | [421687-soulstack.json](./421687-soulstack.json) |
 | Soulstar | 5453 | [5453-soulstar.json](./5453-soulstar.json) |
@@ -22269,6 +22276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spa World | 396617 | [396617-spa-world.json](./396617-spa-world.json) |
 | Spaaace! | 179052 | [179052-spaaace.json](./179052-spaaace.json) |
 | Spac Cop, Sereth | 97843 | [97843-spac-cop-sereth.json](./97843-spac-cop-sereth.json) |
+| Spac-Man | 392845 | [392845-spac-man.json](./392845-spac-man.json) |
 | Space | 213452 | [213452-space.json](./213452-space.json) |
 | Space | 305641 | [305641-space.json](./305641-space.json) |
 | Space | 421842 | [421842-space.json](./421842-space.json) |
@@ -29997,6 +30005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stay Dead | 359518 | [359518-stay-dead.json](./359518-stay-dead.json) |
 | Stay Dead Evolution | 10896 | [10896-stay-dead-evolution.json](./10896-stay-dead-evolution.json) |
 | Stay Focus | 296992 | [296992-stay-focus.json](./296992-stay-focus.json) |
+| Stay Frosty 2: Stay Frostier | 394459 | [394459-stay-frosty-2-stay-frostier.json](./394459-stay-frosty-2-stay-frostier.json) |
 | Stay Home | 112018 | [112018-stay-home.json](./112018-stay-home.json) |
 | Stay Home | 184055 | [184055-stay-home.json](./184055-stay-home.json) |
 | Stay Home | 255487 | [255487-stay-home.json](./255487-stay-home.json) |
@@ -31620,7 +31629,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stories and Smoke | 153799 | [153799-stories-and-smoke.json](./153799-stories-and-smoke.json) |
 | Stories from Sol: The Gun-Dog | 212585 | [212585-stories-from-sol-the-gun-dog.json](./212585-stories-from-sol-the-gun-dog.json) |
 | Stories From the Cores | 231774 | [231774-stories-from-the-cores.json](./231774-stories-from-the-cores.json) |
+| Stories from the Factory 2: Feeding Hour | 431696 | [431696-stories-from-the-factory-2-feeding-hour.json](./431696-stories-from-the-factory-2-feeding-hour.json) |
 | Stories From the Factory 3: A Slow Turn | 425648 | [425648-stories-from-the-factory-3-a-slow-turn.json](./425648-stories-from-the-factory-3-a-slow-turn.json) |
+| Stories From the Factory: Find Me | 431691 | [431691-stories-from-the-factory-find-me.json](./431691-stories-from-the-factory-find-me.json) |
 | Stories from the Outbreak | 216522 | [216522-stories-from-the-outbreak.json](./216522-stories-from-the-outbreak.json) |
 | Stories in Glass: Winter | 274911 | [274911-stories-in-glass-winter.json](./274911-stories-in-glass-winter.json) |
 | Stories In Stone | 106434 | [106434-stories-in-stone.json](./106434-stories-in-stone.json) |
