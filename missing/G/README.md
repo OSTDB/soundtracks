@@ -510,7 +510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gal Pani | 423971 | [423971-gal-pani.json](./423971-gal-pani.json) |
 | Gal Pani X | 250208 | [250208-gal-pani-x.json](./250208-gal-pani-x.json) |
 | Gal Vs Village | 390714 | [390714-gal-vs-village.json](./390714-gal-vs-village.json) |
-| Gal-X-E | 32633 | [32633-gal-x-e.json](./32633-gal-x-e.json) |
 | Gal, Geek and Summer | 364078 | [364078-gal-geek-and-summer.json](./364078-gal-geek-and-summer.json) |
 | Gal's Dungeon | 376186 | [376186-gals-dungeon.json](./376186-gals-dungeon.json) |
 | Gal*Gun | 304988 | [304988-gal-gun.json](./304988-gal-gun.json) |
@@ -4891,7 +4890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Giga Fighters Men in Black | 218018 | [218018-giga-fighters-men-in-black.json](./218018-giga-fighters-men-in-black.json) |
 | Giga Fighters the Lost World: Jurassic Park | 218019 | [218019-giga-fighters-the-lost-world-jurassic-park.json](./218019-giga-fighters-the-lost-world-jurassic-park.json) |
 | Giga Fighters WCW/nWo | 218017 | [218017-giga-fighters-wcw-nwo.json](./218017-giga-fighters-wcw-nwo.json) |
-| Giga Girl | 32598 | [32598-giga-girl.json](./32598-giga-girl.json) |
 | Giga Pets Explorer | 274249 | [274249-giga-pets-explorer.json](./274249-giga-pets-explorer.json) |
 | Giga Pets Plus: A Bug's Life | 218040 | [218040-giga-pets-plus-a-bugs-life.json](./218040-giga-pets-plus-a-bugs-life.json) |
 | Giga Pets Plus: Giga Circus | 218036 | [218036-giga-pets-plus-giga-circus.json](./218036-giga-pets-plus-giga-circus.json) |
@@ -5830,7 +5828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Global Rescue | 362051 | [362051-global-rescue.json](./362051-global-rescue.json) |
 | Global Resistance | 304273 | [304273-global-resistance.json](./304273-global-resistance.json) |
 | Global Shipping Simulator | 326414 | [326414-global-shipping-simulator.json](./326414-global-shipping-simulator.json) |
-| Global Soccer Manager | 32568 | [32568-global-soccer-manager.json](./32568-global-soccer-manager.json) |
 | Global Soccer Manager 2015 | 98428 | [98428-global-soccer-manager-2015.json](./98428-global-soccer-manager-2015.json) |
 | Global Soccer Manager 2017 | 28646 | [28646-global-soccer-manager-2017.json](./28646-global-soccer-manager-2017.json) |
 | Global Soccer Manager 2018 | 89413 | [89413-global-soccer-manager-2018.json](./89413-global-soccer-manager-2018.json) |
@@ -6024,7 +6021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glow | 180567 | [180567-glow.json](./180567-glow.json) |
 | Glow | 233725 | [233725-glow.json](./233725-glow.json) |
 | Glow | 295460 | [295460-glow.json](./295460-glow.json) |
-| Glow | 32346 | [32346-glow.json](./32346-glow.json) |
 | Glow | 369253 | [369253-glow.json](./369253-glow.json) |
 | Glow Air Hockey | 87548 | [87548-glow-air-hockey.json](./87548-glow-air-hockey.json) |
 | Glow and Panic | 427956 | [427956-glow-and-panic.json](./427956-glow-and-panic.json) |
@@ -6332,7 +6328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go for a Punch! Saki Sanobashi | 264722 | [264722-go-for-a-punch-saki-sanobashi.json](./264722-go-for-a-punch-saki-sanobashi.json) |
 | Go For a Walk | 128165 | [128165-go-for-a-walk.json](./128165-go-for-a-walk.json) |
 | Go for Gold | 421735 | [421735-go-for-gold.json](./421735-go-for-gold.json) |
-| Go For Launch: Mercury | 32765 | [32765-go-for-launch-mercury.json](./32765-go-for-launch-mercury.json) |
 | Go for the Gold | 270252 | [270252-go-for-the-gold.json](./270252-go-for-the-gold.json) |
 | Go Forward Survivors | 373775 | [373775-go-forward-survivors.json](./373775-go-forward-survivors.json) |
 | Go Go Ackman | 15926 | [15926-go-go-ackman.json](./15926-go-go-ackman.json) |
@@ -9370,7 +9365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grandpa's Cheese | 200532 | [200532-grandpas-cheese.json](./200532-grandpas-cheese.json) |
 | Grandpa's House | 257900 | [257900-grandpas-house.json](./257900-grandpas-house.json) |
 | Grandpa's House | 426416 | [426416-grandpas-house.json](./426416-grandpas-house.json) |
-| Grandpa's Table | 32664 | [32664-grandpas-table.json](./32664-grandpas-table.json) |
 | Grandpa's Workshop | 68925 | [68925-grandpas-workshop.json](./68925-grandpas-workshop.json) |
 | GrandPaper | 322676 | [322676-grandpaper.json](./322676-grandpaper.json) |
 | GrandPrix Unlimited 2017 | 88537 | [88537-grandprix-unlimited-2017.json](./88537-grandprix-unlimited-2017.json) |
@@ -9649,7 +9643,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graven | 138982 | [138982-graven.json](./138982-graven.json) |
 | Graven | 417009 | [417009-graven.json](./417009-graven.json) |
 | Graven: Deluxe Edition | 336046 | [336046-graven-deluxe-edition.json](./336046-graven-deluxe-edition.json) |
-| Graven: The Purple Moon Prophecy | 32694 | [32694-graven-the-purple-moon-prophecy.json](./32694-graven-the-purple-moon-prophecy.json) |
 | Gravenfall: Veil of Darkness | 323482 | [323482-gravenfall-veil-of-darkness.json](./323482-gravenfall-veil-of-darkness.json) |
 | GraveRun | 33286 | [33286-graverun.json](./33286-graverun.json) |
 | GraveRunners | 152637 | [152637-graverunners.json](./152637-graverunners.json) |
