@@ -3285,6 +3285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pastel Putter | 218409 | [218409-pastel-putter.json](./218409-pastel-putter.json) |
 | Pastel x Pastels | 229490 | [229490-pastel-x-pastels.json](./229490-pastel-x-pastels.json) |
 | Pastelia Stories | 32434 | [32434-pastelia-stories.json](./32434-pastelia-stories.json) |
+| Pastellistic | 432451 | [432451-pastellistic.json](./432451-pastellistic.json) |
 | Pasteman Pat | 301549 | [301549-pasteman-pat.json](./301549-pasteman-pat.json) |
 | Pastfinder | 24667 | [24667-pastfinder.json](./24667-pastfinder.json) |
 | Pastimes | 415198 | [415198-pastimes.json](./415198-pastimes.json) |
@@ -4531,6 +4532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PegoRoco | 428879 | [428879-pegoroco.json](./428879-pegoroco.json) |
 | Pegote | 398714 | [398714-pegote.json](./398714-pegote.json) |
 | PegPigeon | 405549 | [405549-pegpigeon.json](./405549-pegpigeon.json) |
+| PegQuest | 432850 | [432850-pegquest.json](./432850-pegquest.json) |
 | Pegs of Hell | 416008 | [416008-pegs-of-hell.json](./416008-pegs-of-hell.json) |
 | Pegs X Stickers | 399929 | [399929-pegs-x-stickers.json](./399929-pegs-x-stickers.json) |
 | Pegshot: Vendetta | 346743 | [346743-pegshot-vendetta.json](./346743-pegshot-vendetta.json) |
@@ -5117,6 +5119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfect Heist 2: Historic Characters DLC | 274740 | [274740-perfect-heist-2-historic-characters-dlc.json](./274740-perfect-heist-2-historic-characters-dlc.json) |
 | Perfect Heist 2: Pietsmiet DLC | 418505 | [418505-perfect-heist-2-pietsmiet-dlc.json](./418505-perfect-heist-2-pietsmiet-dlc.json) |
 | Perfect Hit . . . | 106722 | [106722-perfect-hit.json](./106722-perfect-hit.json) |
+| Perfect Hosts | 432871 | [432871-perfect-hosts.json](./432871-perfect-hosts.json) |
 | Perfect Hue Arena | 384075 | [384075-perfect-hue-arena.json](./384075-perfect-hue-arena.json) |
 | Perfect Inventory | 223411 | [223411-perfect-inventory.json](./223411-perfect-inventory.json) |
 | Perfect Jump | 204811 | [204811-perfect-jump.json](./204811-perfect-jump.json) |
@@ -13615,6 +13618,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokkie | 181477 | [181477-pokkie.json](./181477-pokkie.json) |
 | Poko Memorial: 18th Hole Miniature Golf | 73537 | [73537-poko-memorial-18th-hole-miniature-golf.json](./73537-poko-memorial-18th-hole-miniature-golf.json) |
 | Poko Poko Field | 412749 | [412749-poko-poko-field.json](./412749-poko-poko-field.json) |
+| Poko: Tilt & Roll! | 432809 | [432809-poko-tilt-and-roll.json](./432809-poko-tilt-and-roll.json) |
 | Poko's Artic Quest | 379301 | [379301-pokos-artic-quest.json](./379301-pokos-artic-quest.json) |
 | Pokoh | 155914 | [155914-pokoh.json](./155914-pokoh.json) |
 | Pokon Factory Survival | 150936 | [150936-pokon-factory-survival.json](./150936-pokon-factory-survival.json) |
@@ -15282,6 +15286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pot Farm - Grass Roots | 39215 | [39215-pot-farm-grass-roots.json](./39215-pot-farm-grass-roots.json) |
 | Pot Farmer | 235972 | [235972-pot-farmer.json](./235972-pot-farmer.json) |
 | Pot Man | 241452 | [241452-pot-man.json](./241452-pot-man.json) |
+| Pot o' Gnomes | 432569 | [432569-pot-o-gnomes.json](./432569-pot-o-gnomes.json) |
 | Pot of Gold | 257827 | [257827-pot-of-gold.json](./257827-pot-of-gold.json) |
 | Pot Panic | 94649 | [94649-pot-panic.json](./94649-pot-panic.json) |
 | Pot Smasher | 426947 | [426947-pot-smasher.json](./426947-pot-smasher.json) |
