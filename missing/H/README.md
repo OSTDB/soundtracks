@@ -659,6 +659,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half-Life: Dark Future | 221884 | [221884-half-life-dark-future.json](./221884-half-life-dark-future.json) |
 | Half-Life: Dark Matter | 150592 | [150592-half-life-dark-matter.json](./150592-half-life-dark-matter.json) |
 | Half-Life: Decay | 6738 | [6738-half-life-decay.json](./6738-half-life-decay.json) |
+| Half-Life: Decay: Singularity | 390047 | [390047-half-life-decay-singularity.json](./390047-half-life-decay-singularity.json) |
 | Half-Life: E7 Black Star | 196832 | [196832-half-life-e7-black-star.json](./196832-half-life-e7-black-star.json) |
 | Half-Life: Echoes | 150226 | [150226-half-life-echoes.json](./150226-half-life-echoes.json) |
 | Half-Life: Edge of Darkness | 196833 | [196833-half-life-edge-of-darkness.json](./196833-half-life-edge-of-darkness.json) |
@@ -1580,7 +1581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Handshakes: Hands On | 233010 | [233010-handshakes-hands-on.json](./233010-handshakes-hands-on.json) |
 | Handsome and Brave | 392228 | [392228-handsome-and-brave.json](./392228-handsome-and-brave.json) |
 | Handsome Laundering: The Mystic Lover | 385263 | [385263-handsome-laundering-the-mystic-lover.json](./385263-handsome-laundering-the-mystic-lover.json) |
-| Handsome Mr. Frog | 31905 | [31905-handsome-mr-frog.json](./31905-handsome-mr-frog.json) |
 | Handsome Roadkill | 177210 | [177210-handsome-roadkill.json](./177210-handsome-roadkill.json) |
 | HandsON | 158232 | [158232-handson.json](./158232-handson.json) |
 | Handstand Hank | 337911 | [337911-handstand-hank.json](./337911-handstand-hank.json) |
@@ -1881,7 +1881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Drummer VR | 29993 | [29993-happy-drummer-vr.json](./29993-happy-drummer-vr.json) |
 | Happy Dungeons | 52238 | [52238-happy-dungeons.json](./52238-happy-dungeons.json) |
 | Happy Easter | 311383 | [311383-happy-easter.json](./311383-happy-easter.json) |
-| Happy Empire | 31693 | [31693-happy-empire.json](./31693-happy-empire.json) |
 | Happy Empire - The Marriage Voyage | 105650 | [105650-happy-empire-the-marriage-voyage.json](./105650-happy-empire-the-marriage-voyage.json) |
 | Happy Empire 2: The Lost Relic | 105989 | [105989-happy-empire-2-the-lost-relic.json](./105989-happy-empire-2-the-lost-relic.json) |
 | Happy Empire: A Bouquet for the Princess | 30918 | [30918-happy-empire-a-bouquet-for-the-princess.json](./30918-happy-empire-a-bouquet-for-the-princess.json) |
@@ -10315,7 +10314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holiday Eye Spy | 332177 | [332177-holiday-eye-spy.json](./332177-holiday-eye-spy.json) |
 | Holiday Eye Spy 2 | 391337 | [391337-holiday-eye-spy-2.json](./391337-holiday-eye-spy-2.json) |
 | Holiday Farm | 309837 | [309837-holiday-farm.json](./309837-holiday-farm.json) |
-| Holiday Flight Simulator | 32112 | [32112-holiday-flight-simulator.json](./32112-holiday-flight-simulator.json) |
 | Holiday Harry | 381069 | [381069-holiday-harry.json](./381069-holiday-harry.json) |
 | Holiday Haywire | 236233 | [236233-holiday-haywire.json](./236233-holiday-haywire.json) |
 | Holiday Hex | 225789 | [225789-holiday-hex.json](./225789-holiday-hex.json) |
@@ -12135,7 +12133,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hospital Tycoon | 10133 | [10133-hospital-tycoon.json](./10133-hospital-tycoon.json) |
 | Hospital Tycoon | 220171 | [220171-hospital-tycoon.json](./220171-hospital-tycoon.json) |
 | Hospitality VR | 160135 | [160135-hospitality-vr.json](./160135-hospitality-vr.json) |
-| Hospitalize | 31983 | [31983-hospitalize.json](./31983-hospitalize.json) |
 | Host 714 | 153440 | [153440-host-714.json](./153440-host-714.json) |
 | Host Master and the Conquest of Humor | 62186 | [62186-host-master-and-the-conquest-of-humor.json](./62186-host-master-and-the-conquest-of-humor.json) |
 | Host Master Deux: Quest for Identity | 62185 | [62185-host-master-deux-quest-for-identity.json](./62185-host-master-deux-quest-for-identity.json) |
