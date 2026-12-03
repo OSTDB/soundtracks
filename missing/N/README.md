@@ -239,7 +239,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Näkemiin: Hongkong | 85757 | [85757-nakemiin-hongkong.json](./85757-nakemiin-hongkong.json) |
 | Naki no Ryuu: Mahjong Hishou-den | 37912 | [37912-naki-no-ryuu-mahjong-hishou-den.json](./37912-naki-no-ryuu-mahjong-hishou-den.json) |
 | Naki the balls nightmare | 26256 | [26256-naki-the-balls-nightmare.json](./26256-naki-the-balls-nightmare.json) |
-| Nakiti Generations | 31762 | [31762-nakiti-generations.json](./31762-nakiti-generations.json) |
 | Naklua VR | 75598 | [75598-naklua-vr.json](./75598-naklua-vr.json) |
 | Nakobeat | 325313 | [325313-nakobeat.json](./325313-nakobeat.json) |
 | Nakornsampan | 181046 | [181046-nakornsampan.json](./181046-nakornsampan.json) |
@@ -5452,7 +5451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightstalkers | 422077 | [422077-nightstalkers.json](./422077-nightstalkers.json) |
 | NightStar | 126130 | [126130-nightstar.json](./126130-nightstar.json) |
 | Nightstar: Rogue Wings | 29419 | [29419-nightstar-rogue-wings.json](./29419-nightstar-rogue-wings.json) |
-| Nightstar: Starfighter | 31815 | [31815-nightstar-starfighter.json](./31815-nightstar-starfighter.json) |
 | Nightstars | 233964 | [233964-nightstars.json](./233964-nightstars.json) |
 | NightStars: Project 1 | 314067 | [314067-nightstars-project-1.json](./314067-nightstars-project-1.json) |
 | Nightsteel Survivors | 255274 | [255274-nightsteel-survivors.json](./255274-nightsteel-survivors.json) |
@@ -6410,6 +6408,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitronauts | 333144 | [333144-nitronauts.json](./333144-nitronauts.json) |
 | Nitroneers | 120021 | [120021-nitroneers.json](./120021-nitroneers.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel | 13552 | [13552-nitroplus-blasterz-heroines-infinite-duel.json](./13552-nitroplus-blasterz-heroines-infinite-duel.json) |
+| Nitroplus Blasterz: Heroines Infinite Duel - Additional Color Variation 1 | 389467 | [389467-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-1.json](./389467-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-1.json) |
+| Nitroplus Blasterz: Heroines Infinite Duel - Additional Color Variation 2 | 389468 | [389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json](./389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Limited Edition | 167134 | [167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json](./167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json) |
 | Nitrous Firetruck | 236458 | [236458-nitrous-firetruck.json](./236458-nitrous-firetruck.json) |
 | Nitrous Fury | 385085 | [385085-nitrous-fury.json](./385085-nitrous-fury.json) |
@@ -7226,6 +7226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noddy in Toyland | 98333 | [98333-noddy-in-toyland.json](./98333-noddy-in-toyland.json) |
 | Noddy: A Day in Toyland | 49388 | [49388-noddy-a-day-in-toyland.json](./49388-noddy-a-day-in-toyland.json) |
 | Noddy: Detective for a Day | 73664 | [73664-noddy-detective-for-a-day.json](./73664-noddy-detective-for-a-day.json) |
+| Noddy: Let's Get Ready for School! | 389815 | [389815-noddy-lets-get-ready-for-school.json](./389815-noddy-lets-get-ready-for-school.json) |
 | Noddy: Rainbow Adventures | 230441 | [230441-noddy-rainbow-adventures.json](./230441-noddy-rainbow-adventures.json) |
 | Noddy: The Magic of Toytown on a CD-ROM | 130271 | [130271-noddy-the-magic-of-toytown-on-a-cd-rom.json](./130271-noddy-the-magic-of-toytown-on-a-cd-rom.json) |
 | Noddy's Big Adventure | 321603 | [321603-noddys-big-adventure.json](./321603-noddys-big-adventure.json) |
@@ -7808,7 +7809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northern Lights | 114840 | [114840-northern-lights.json](./114840-northern-lights.json) |
 | Northern Lights | 345534 | [345534-northern-lights.json](./345534-northern-lights.json) |
 | Northern Lights | 345535 | [345535-northern-lights.json](./345535-northern-lights.json) |
-| Northern Regime | 31875 | [31875-northern-regime.json](./31875-northern-regime.json) |
 | Northern Saga | 429312 | [429312-northern-saga.json](./429312-northern-saga.json) |
 | Northern Shadow | 9944 | [9944-northern-shadow.json](./9944-northern-shadow.json) |
 | Northern Song Dynasty | 304007 | [304007-northern-song-dynasty.json](./304007-northern-song-dynasty.json) |
@@ -7947,7 +7947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not a Hero | 6045 | [6045-not-a-hero.json](./6045-not-a-hero.json) |
 | Not a Hero - Me, Myself & Bunnylord | 140548 | [140548-not-a-hero-me-myself-and-bunnylord.json](./140548-not-a-hero-me-myself-and-bunnylord.json) |
 | Not A Hero: Global MegaLord Edition | 51866 | [51866-not-a-hero-global-megalord-edition.json](./51866-not-a-hero-global-megalord-edition.json) |
-| Not a Hero: Super Snazzy Edition | 32038 | [32038-not-a-hero-super-snazzy-edition.json](./32038-not-a-hero-super-snazzy-edition.json) |
 | Not a Masterpıece | 311214 | [311214-not-a-masterp-ece.json](./311214-not-a-masterp-ece.json) |
 | Not a Penny More, Not a Penny Less | 54595 | [54595-not-a-penny-more-not-a-penny-less.json](./54595-not-a-penny-more-not-a-penny-less.json) |
 | Not a Prank | 118977 | [118977-not-a-prank.json](./118977-not-a-prank.json) |
