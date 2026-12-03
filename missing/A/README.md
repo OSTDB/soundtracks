@@ -1085,6 +1085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A New Beginning | 7147 | [7147-a-new-beginning.json](./7147-a-new-beginning.json) |
 | A New Beginning: Final Cut Edition | 52535 | [52535-a-new-beginning-final-cut-edition.json](./52535-a-new-beginning-final-cut-edition.json) |
 | A New Don | 183433 | [183433-a-new-don.json](./183433-a-new-don.json) |
+| A New Game | 388415 | [388415-a-new-game.json](./388415-a-new-game.json) |
 | A New Home | 126137 | [126137-a-new-home.json](./126137-a-new-home.json) |
 | A New Kaizo Era | 213572 | [213572-a-new-kaizo-era.json](./213572-a-new-kaizo-era.json) |
 | A New Leaf: Memories | 167583 | [167583-a-new-leaf-memories.json](./167583-a-new-leaf-memories.json) |
@@ -16945,6 +16946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrows and Antiquity | 274377 | [274377-arrows-and-antiquity.json](./274377-arrows-and-antiquity.json) |
 | Arrows Left | 242505 | [242505-arrows-left.json](./242505-arrows-left.json) |
 | Arrows Puzzle | 425841 | [425841-arrows-puzzle.json](./425841-arrows-puzzle.json) |
+| Arrows-Hearts | 389029 | [389029-arrows-hearts.json](./389029-arrows-hearts.json) |
 | Arrows: Puzzle Escape | 383565 | [383565-arrows-puzzle-escape.json](./383565-arrows-puzzle-escape.json) |
 | Arrowscapades | 401766 | [401766-arrowscapades.json](./401766-arrowscapades.json) |
 | Arrowscapes: Arrows Puzzle | 392368 | [392368-arrowscapes-arrows-puzzle.json](./392368-arrowscapes-arrows-puzzle.json) |
@@ -20967,6 +20969,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Avatar's Rock | 59727 | [59727-avatars-rock.json](./59727-avatars-rock.json) |
 | Avatara | 231984 | [231984-avatara.json](./231984-avatara.json) |
 | AvatarCard | 283957 | [283957-avatarcard.json](./283957-avatarcard.json) |
+| Avataria | 388137 | [388137-avataria.json](./388137-avataria.json) |
 | Avatarika | 29692 | [29692-avatarika.json](./29692-avatarika.json) |
 | Avatars on the Edge | 399222 | [399222-avatars-on-the-edge.json](./399222-avatars-on-the-edge.json) |
 | Avatars Saga | 243704 | [243704-avatars-saga.json](./243704-avatars-saga.json) |
