@@ -433,7 +433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Knew You Would Find This | 177816 | [177816-i-knew-you-would-find-this.json](./177816-i-knew-you-would-find-this.json) |
 | I Know a Guy | 389006 | [389006-i-know-a-guy.json](./389006-i-know-a-guy.json) |
 | I Know a Spot | 408984 | [408984-i-know-a-spot.json](./408984-i-know-a-spot.json) |
-| I Know a Tale | 31280 | [31280-i-know-a-tale.json](./31280-i-know-a-tale.json) |
 | I Know Kung Fu | 425088 | [425088-i-know-kung-fu.json](./425088-i-know-kung-fu.json) |
 | I Know This Place..? | 244472 | [244472-i-know-this-place.json](./244472-i-know-this-place.json) |
 | I Know This Place..?: Chapter II | 291780 | [291780-i-know-this-place-chapter-ii.json](./291780-i-know-this-place-chapter-ii.json) |
@@ -3161,7 +3160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imprisoned | 63203 | [63203-imprisoned.json](./63203-imprisoned.json) |
 | Imprisoned Hyperion | 157313 | [157313-imprisoned-hyperion.json](./157313-imprisoned-hyperion.json) |
 | Imprisoned Hyperion 2 | 247720 | [247720-imprisoned-hyperion-2.json](./247720-imprisoned-hyperion-2.json) |
-| Imprisoned Light | 31040 | [31040-imprisoned-light.json](./31040-imprisoned-light.json) |
 | Imprisoned Queen | 156540 | [156540-imprisoned-queen.json](./156540-imprisoned-queen.json) |
 | Improbability | 311485 | [311485-improbability.json](./311485-improbability.json) |
 | Improbability Control Bureau | 264787 | [264787-improbability-control-bureau.json](./264787-improbability-control-bureau.json) |
@@ -6724,7 +6722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Emblem: Gaiden | 353819 | [353819-iron-emblem-gaiden.json](./353819-iron-emblem-gaiden.json) |
 | Iron Evil | 203970 | [203970-iron-evil.json](./203970-iron-evil.json) |
 | Iron Feather | 71609 | [71609-iron-feather.json](./71609-iron-feather.json) |
-| Iron Fish | 31078 | [31078-iron-fish.json](./31078-iron-fish.json) |
 | Iron Fisticle | 17529 | [17529-iron-fisticle.json](./17529-iron-fisticle.json) |
 | Iron Force | 343855 | [343855-iron-force.json](./343855-iron-force.json) |
 | Iron Force 2 | 243706 | [243706-iron-force-2.json](./243706-iron-force-2.json) |
