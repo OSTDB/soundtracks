@@ -2097,6 +2097,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Random Dungeon | 260725 | [260725-random-dungeon.json](./260725-random-dungeon.json) |
 | Random Dungeon | 313944 | [313944-random-dungeon.json](./313944-random-dungeon.json) |
 | Random Dungeon Game | 333018 | [333018-random-dungeon-game.json](./333018-random-dungeon-game.json) |
+| Random Fantasy Defense | 432464 | [432464-random-fantasy-defense.json](./432464-random-fantasy-defense.json) |
 | Random Hero Defense | 304416 | [304416-random-hero-defense.json](./304416-random-hero-defense.json) |
 | Random Heroes | 59895 | [59895-random-heroes.json](./59895-random-heroes.json) |
 | Random Heroes 2 | 59892 | [59892-random-heroes-2.json](./59892-random-heroes-2.json) |
@@ -3244,6 +3245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ready or Not: Dark Waters | 324580 | [324580-ready-or-not-dark-waters.json](./324580-ready-or-not-dark-waters.json) |
 | Ready or Not: Home Invasion | 308700 | [308700-ready-or-not-home-invasion.json](./308700-ready-or-not-home-invasion.json) |
 | Ready or Not: The Deadline is Coming! | 409095 | [409095-ready-or-not-the-deadline-is-coming.json](./409095-ready-or-not-the-deadline-is-coming.json) |
+| Ready or Not: The Fifth Gate | 432870 | [432870-ready-or-not-the-fifth-gate.json](./432870-ready-or-not-the-fifth-gate.json) |
 | Ready or Not: VRO Mod | 360775 | [360775-ready-or-not-vro-mod.json](./360775-ready-or-not-vro-mod.json) |
 | Ready or Nowhere | 413370 | [413370-ready-or-nowhere.json](./413370-ready-or-nowhere.json) |
 | Ready Player Fuck | 97689 | [97689-ready-player-fuck.json](./97689-ready-player-fuck.json) |
@@ -3955,6 +3957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebolt | 360062 | [360062-rebolt.json](./360062-rebolt.json) |
 | Rebons | 68890 | [68890-rebons.json](./68890-rebons.json) |
 | Rebooker | 377415 | [377415-rebooker.json](./377415-rebooker.json) |
+| Reboop | 432873 | [432873-reboop.json](./432873-reboop.json) |
 | Reboot | 171611 | [171611-reboot.json](./171611-reboot.json) |
 | ReBoot | 219015 | [219015-reboot.json](./219015-reboot.json) |
 | ReBoot | 31091 | [31091-reboot.json](./31091-reboot.json) |
@@ -6001,6 +6004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reouija Sleepover | 214436 | [214436-reouija-sleepover.json](./214436-reouija-sleepover.json) |
 | Reoxia | 399240 | [399240-reoxia.json](./399240-reoxia.json) |
 | Repair Adventure | 265531 | [265531-repair-adventure.json](./265531-repair-adventure.json) |
+| Repair Guru | 432858 | [432858-repair-guru.json](./432858-repair-guru.json) |
 | Repair Plane | 303790 | [303790-repair-plane.json](./303790-repair-plane.json) |
 | Repair Programming | 181140 | [181140-repair-programming.json](./181140-repair-programming.json) |
 | Repair Shop | 181317 | [181317-repair-shop.json](./181317-repair-shop.json) |
@@ -9839,6 +9843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RoadKill | 4089 | [4089-roadkill.json](./4089-roadkill.json) |
 | Roadkill Agora | 331804 | [331804-roadkill-agora.json](./331804-roadkill-agora.json) |
 | Roadkill Raceway | 235176 | [235176-roadkill-raceway.json](./235176-roadkill-raceway.json) |
+| Roadless | 432888 | [432888-roadless.json](./432888-roadless.json) |
 | Roadlike | 311547 | [311547-roadlike.json](./311547-roadlike.json) |
 | RoadOut | 140794 | [140794-roadout.json](./140794-roadout.json) |
 | RoadPipe | 261604 | [261604-roadpipe.json](./261604-roadpipe.json) |
@@ -13666,6 +13671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rude Chess | 290351 | [290351-rude-chess.json](./290351-rude-chess.json) |
 | Rude Racers: 2D Combat Racing | 133021 | [133021-rude-racers-2d-combat-racing.json](./133021-rude-racers-2d-combat-racing.json) |
 | Rude Supermarket Simulator | 417383 | [417383-rude-supermarket-simulator.json](./417383-rude-supermarket-simulator.json) |
+| Rudefox Master Jump | 432468 | [432468-rudefox-master-jump.json](./432468-rudefox-master-jump.json) |
 | Rudeirer.wtf | 370043 | [370043-rudeirer-wtf.json](./370043-rudeirer-wtf.json) |
 | Rudimentary Unfinished Shooter Entry | 413891 | [413891-rudimentary-unfinished-shooter-entry.json](./413891-rudimentary-unfinished-shooter-entry.json) |
 | Rudo Resurrection | 66646 | [66646-rudo-resurrection.json](./66646-rudo-resurrection.json) |
@@ -14868,6 +14874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rust Dungeon | 421552 | [421552-rust-dungeon.json](./421552-rust-dungeon.json) |
 | Rust in Peace | 271765 | [271765-rust-in-peace.json](./271765-rust-in-peace.json) |
 | Rust Knight | 193948 | [193948-rust-knight.json](./193948-rust-knight.json) |
+| Rust Lords: Appliance Uprising | 432558 | [432558-rust-lords-appliance-uprising.json](./432558-rust-lords-appliance-uprising.json) |
 | Rust Mobile | 358975 | [358975-rust-mobile.json](./358975-rust-mobile.json) |
 | Rust Moon | 361433 | [361433-rust-moon.json](./361433-rust-moon.json) |
 | Rust of New York | 407168 | [407168-rust-of-new-york.json](./407168-rust-of-new-york.json) |
