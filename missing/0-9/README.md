@@ -258,7 +258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ~Song of Homunculus~ | 418651 | [418651-song-of-homunculus.json](./418651-song-of-homunculus.json) |
 | △ to X no Nazotoki | 267246 | [267246-to-x-no-nazotoki.json](./267246-to-x-no-nazotoki.json) |
 | $$$://Somnialys, I Am Tired So I Bought a Couple Dreams | 399563 | [399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json](./399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json) |
-| $1 Ride | 31922 | [31922-1-ride.json](./31922-1-ride.json) |
 | $1,000,000 Kid: Maboroshi no Teiou-hen | 215126 | [215126-1-000-000-kid-maboroshi-no-teiou-hen.json](./215126-1-000-000-kid-maboroshi-no-teiou-hen.json) |
 | 0 = 0 = 0 | 249535 | [249535-0-0-0.json](./249535-0-0-0.json) |
 | 0 Day | 30555 | [30555-0-day.json](./30555-0-day.json) |
@@ -2537,7 +2536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3:30 am. at Floater's Cemetery | 184959 | [184959-3-30-am-at-floaters-cemetery.json](./184959-3-30-am-at-floaters-cemetery.json) |
 | 3:33 A.M. | 318976 | [318976-3-33-a-m.json](./318976-3-33-a-m.json) |
 | 3:33 AM | 389849 | [389849-3-33-am.json](./389849-3-33-am.json) |
-| 3..2..1..Grenades! | 32004 | [32004-3-2-1-grenades.json](./32004-3-2-1-grenades.json) |
 | 3.14 Idle | 328165 | [328165-3-14-idle.json](./328165-3-14-idle.json) |
 | 3.2m2 | 328167 | [328167-3-2m2.json](./328167-3-2m2.json) |
 | 3.5 Ins Micro Disc Software: Adventure with Technician Ted / Heathrow International Air Traffic Control | 137331 | [137331-3-5-ins-micro-disc-software-adventure-with-technician-ted-heathrow-international-air-traffic-control.json](./137331-3-5-ins-micro-disc-software-adventure-with-technician-ted-heathrow-international-air-traffic-control.json) |
@@ -4233,6 +4231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ánima | 295839 | [295839-anima.json](./295839-anima.json) |
 | Ānquán Jiàoyù | 102177 | [102177-anquan-jiaoyu.json](./102177-anquan-jiaoyu.json) |
 | Ànyán no Shénzú Ove: Fēng zhī Zhāng | 394202 | [394202-anyan-no-shenzu-ove-feng-zhi-zhang.json](./394202-anyan-no-shenzu-ove-feng-zhi-zhang.json) |
+| Ànyán Shénzú: Chénshuì de Sùmìng | 394204 | [394204-anyan-shenzu-chenshui-de-suming.json](./394204-anyan-shenzu-chenshui-de-suming.json) |
 | Ảo Mộng Tru Tiên | 380388 | [380388-ao-mong-tru-tien.json](./380388-ao-mong-tru-tien.json) |
 | Àohuáng Yì Jiànjué | 114337 | [114337-aohuang-yi-jianjue.json](./114337-aohuang-yi-jianjue.json) |
 | Àojiàn Qíngyuán | 148618 | [148618-aojian-qingyuan.json](./148618-aojian-qingyuan.json) |
