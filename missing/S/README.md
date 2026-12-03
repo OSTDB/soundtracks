@@ -7704,7 +7704,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shades of Doom | 71518 | [71518-shades-of-doom.json](./71518-shades-of-doom.json) |
 | Shades of Fear: North Loop | 430350 | [430350-shades-of-fear-north-loop.json](./430350-shades-of-fear-north-loop.json) |
 | Shades of Heroes | 126843 | [126843-shades-of-heroes.json](./126843-shades-of-heroes.json) |
+| Shades of Manhattan | 402071 | [402071-shades-of-manhattan.json](./402071-shades-of-manhattan.json) |
 | Shades of Manhattan 2 | 182453 | [182453-shades-of-manhattan-2.json](./182453-shades-of-manhattan-2.json) |
+| Shades of Manhattan 3: City of Chaos | 402075 | [402075-shades-of-manhattan-3-city-of-chaos.json](./402075-shades-of-manhattan-3-city-of-chaos.json) |
 | Shades of Rayna | 147017 | [147017-shades-of-rayna.json](./147017-shades-of-rayna.json) |
 | Shades of Rayna: Lasher Class | 280379 | [280379-shades-of-rayna-lasher-class.json](./280379-shades-of-rayna-lasher-class.json) |
 | Shades of Sakura | 161616 | [161616-shades-of-sakura.json](./161616-shades-of-sakura.json) |
@@ -23265,6 +23267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Renegades: The Series | 73859 | [73859-space-renegades-the-series.json](./73859-space-renegades-the-series.json) |
 | Space Repairman | 239224 | [239224-space-repairman.json](./239224-space-repairman.json) |
 | Space Rescue | 204328 | [204328-space-rescue.json](./204328-space-rescue.json) |
+| Space Rescue | 402162 | [402162-space-rescue.json](./402162-space-rescue.json) |
 | Space Rescue | 70231 | [70231-space-rescue.json](./70231-space-rescue.json) |
 | Space Rescue HD | 100406 | [100406-space-rescue-hd.json](./100406-space-rescue-hd.json) |
 | Space Rescue in Jupiter | 274860 | [274860-space-rescue-in-jupiter.json](./274860-space-rescue-in-jupiter.json) |
@@ -27408,6 +27411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stack Bounce | 302747 | [302747-stack-bounce.json](./302747-stack-bounce.json) |
 | Stack Buddies | 259970 | [259970-stack-buddies.json](./259970-stack-buddies.json) |
 | Stack by Stack | 204137 | [204137-stack-by-stack.json](./204137-stack-by-stack.json) |
+| Stack Challenge | 402018 | [402018-stack-challenge.json](./402018-stack-challenge.json) |
 | Stack Columns | 63129 | [63129-stack-columns.json](./63129-stack-columns.json) |
 | Stack Dango | 108734 | [108734-stack-dango.json](./108734-stack-dango.json) |
 | Stack Defense | 156906 | [156906-stack-defense.json](./156906-stack-defense.json) |
@@ -28439,6 +28443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars | 307080 | [307080-star-wars.json](./307080-star-wars.json) |
 | Star Wars | 341792 | [341792-star-wars.json](./341792-star-wars.json) |
 | Star Wars | 345947 | [345947-star-wars.json](./345947-star-wars.json) |
+| Star Wars | 401608 | [401608-star-wars.json](./401608-star-wars.json) |
 | Star Wars | 420746 | [420746-star-wars.json](./420746-star-wars.json) |
 | Star Wars | 54649 | [54649-star-wars.json](./54649-star-wars.json) |
 | Star Wars | 72396 | [72396-star-wars.json](./72396-star-wars.json) |
@@ -30000,6 +30005,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stay Lit, Find Radio | 151042 | [151042-stay-lit-find-radio.json](./151042-stay-lit-find-radio.json) |
 | Stay Live: Ghost Viewers | 431255 | [431255-stay-live-ghost-viewers.json](./431255-stay-live-ghost-viewers.json) |
 | Stay Mayor | 60756 | [60756-stay-mayor.json](./60756-stay-mayor.json) |
+| Stay n Alive II | 401574 | [401574-stay-n-alive-ii.json](./401574-stay-n-alive-ii.json) |
+| Stay n Alive II 3D | 401575 | [401575-stay-n-alive-ii-3d.json](./401575-stay-n-alive-ii-3d.json) |
 | Stay on Board | 184556 | [184556-stay-on-board.json](./184556-stay-on-board.json) |
 | Stay on Line: Line Runner | 240926 | [240926-stay-on-line-line-runner.json](./240926-stay-on-line-line-runner.json) |
 | Stay On the White Lines | 426486 | [426486-stay-on-the-white-lines.json](./426486-stay-on-the-white-lines.json) |
@@ -33454,6 +33461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stupid Zombies Xterminator | 209935 | [209935-stupid-zombies-xterminator.json](./209935-stupid-zombies-xterminator.json) |
 | StupidAdoptables | 25032 | [25032-stupidadoptables.json](./25032-stupidadoptables.json) |
 | Stupidella | 198416 | [198416-stupidella.json](./198416-stupidella.json) |
+| Stupidy Race Deluxe | 401576 | [401576-stupidy-race-deluxe.json](./401576-stupidy-race-deluxe.json) |
 | Stupor | 391434 | [391434-stupor.json](./391434-stupor.json) |
 | SturmFront - The Mutant War | 15394 | [15394-sturmfront-the-mutant-war.json](./15394-sturmfront-the-mutant-war.json) |
 | SturmFront: The Mutant War - Farewell Edition | 215362 | [215362-sturmfront-the-mutant-war-farewell-edition.json](./215362-sturmfront-the-mutant-war-farewell-edition.json) |
@@ -36155,6 +36163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super GunWorld 2 | 27300 | [27300-super-gunworld-2.json](./27300-super-gunworld-2.json) |
 | Super Gussun Oyoyo | 42641 | [42641-super-gussun-oyoyo.json](./42641-super-gussun-oyoyo.json) |
 | Super Gussun Oyoyo 2 | 38385 | [38385-super-gussun-oyoyo-2.json](./38385-super-gussun-oyoyo-2.json) |
+| Super Gyaoppi 9 in 1 | 402026 | [402026-super-gyaoppi-9-in-1.json](./402026-super-gyaoppi-9-in-1.json) |
 | Super Hack Attack! | 318074 | [318074-super-hack-attack.json](./318074-super-hack-attack.json) |
 | Super Hammer Bros. | 381758 | [381758-super-hammer-bros.json](./381758-super-hammer-bros.json) |
 | Super Hamster Ball | 227869 | [227869-super-hamster-ball.json](./227869-super-hamster-ball.json) |
