@@ -8901,6 +8901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleets of Heroes | 113384 | [113384-fleets-of-heroes.json](./113384-fleets-of-heroes.json) |
 | Fleish & Cherry in Crazy Hotel | 62054 | [62054-fleish-and-cherry-in-crazy-hotel.json](./62054-fleish-and-cherry-in-crazy-hotel.json) |
 | Flekkia | 415300 | [415300-flekkia.json](./415300-flekkia.json) |
+| Flemenco | 432713 | [432713-flemenco.json](./432713-flemenco.json) |
 | Flempire | 224248 | [224248-flempire.json](./224248-flempire.json) |
 | Flerp | 215575 | [215575-flerp.json](./215575-flerp.json) |
 | Flesh | 169095 | [169095-flesh.json](./169095-flesh.json) |
