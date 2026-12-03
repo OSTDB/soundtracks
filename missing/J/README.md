@@ -2206,6 +2206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigten: Mandala of Shadows | 376449 | [376449-jigten-mandala-of-shadows.json](./376449-jigten-mandala-of-shadows.json) |
 | Jigty Jigsaw Puzzles | 328004 | [328004-jigty-jigsaw-puzzles.json](./328004-jigty-jigsaw-puzzles.json) |
 | Jiguland | 164964 | [164964-jiguland.json](./164964-jiguland.json) |
+| Jigyaku no Uta Another Birthday | 393942 | [393942-jigyaku-no-uta-another-birthday.json](./393942-jigyaku-no-uta-another-birthday.json) |
 | Jigzo | 363576 | [363576-jigzo.json](./363576-jigzo.json) |
 | JigZone | 254712 | [254712-jigzone.json](./254712-jigzone.json) |
 | Jiji and the Mysterious Forest: Chapter 1 | 122566 | [122566-jiji-and-the-mysterious-forest-chapter-1.json](./122566-jiji-and-the-mysterious-forest-chapter-1.json) |
@@ -4501,7 +4502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Another Runner | 204109 | [204109-just-another-runner.json](./204109-just-another-runner.json) |
 | Just Arms | 129656 | [129656-just-arms.json](./129656-just-arms.json) |
 | Just Arrived | 428661 | [428661-just-arrived.json](./428661-just-arrived.json) |
-| Just Bat: VR Cricket | 31362 | [31362-just-bat-vr-cricket.json](./31362-just-bat-vr-cricket.json) |
 | Just Beat Em Up : World of Fury | 108326 | [108326-just-beat-em-up-world-of-fury.json](./108326-just-beat-em-up-world-of-fury.json) |
 | Just Because of Beauty | 279082 | [279082-just-because-of-beauty.json](./279082-just-because-of-beauty.json) |
 | Just Beneath the Skin 2D | 29228 | [29228-just-beneath-the-skin-2d.json](./29228-just-beneath-the-skin-2d.json) |
@@ -4660,7 +4660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Grandma and Me | 361985 | [361985-just-grandma-and-me.json](./361985-just-grandma-and-me.json) |
 | Just Grill the Steak! | 324055 | [324055-just-grill-the-steak.json](./324055-just-grill-the-steak.json) |
 | Just Grow | 372614 | [372614-just-grow.json](./372614-just-grow.json) |
-| Just Hero | 31339 | [31339-just-hero.json](./31339-just-hero.json) |
 | Just Hero: Collector's Edition | 53244 | [53244-just-hero-collectors-edition.json](./53244-just-hero-collectors-edition.json) |
 | Just Hide | 266074 | [266074-just-hide.json](./266074-just-hide.json) |
 | Just Hit The Button | 261936 | [261936-just-hit-the-button.json](./261936-just-hit-the-button.json) |
