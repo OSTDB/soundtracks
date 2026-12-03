@@ -6589,6 +6589,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defender | 346133 | [346133-defender.json](./346133-defender.json) |
 | Defender | 3873 | [3873-defender.json](./3873-defender.json) |
 | Defender | 388144 | [388144-defender.json](./388144-defender.json) |
+| Defender | 394534 | [394534-defender.json](./394534-defender.json) |
 | Defender | 85569 | [85569-defender.json](./85569-defender.json) |
 | Defender 2000 | 40817 | [40817-defender-2000.json](./40817-defender-2000.json) |
 | Defender 3D | 110744 | [110744-defender-3d.json](./110744-defender-3d.json) |
@@ -8584,11 +8585,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desolation | 246009 | [246009-desolation.json](./246009-desolation.json) |
 | Desolation | 284364 | [284364-desolation.json](./284364-desolation.json) |
 | Desolation | 84070 | [84070-desolation.json](./84070-desolation.json) |
+| Desolation 2: The Bunker of Fear | 393773 | [393773-desolation-2-the-bunker-of-fear.json](./393773-desolation-2-the-bunker-of-fear.json) |
 | Desolation Arcanist | 398700 | [398700-desolation-arcanist.json](./398700-desolation-arcanist.json) |
 | Desolation Escape | 315672 | [315672-desolation-escape.json](./315672-desolation-escape.json) |
 | Desolation Seed | 183301 | [183301-desolation-seed.json](./183301-desolation-seed.json) |
 | Desolation Tycoon | 169361 | [169361-desolation-tycoon.json](./169361-desolation-tycoon.json) |
 | Desolation: End of Days | 148583 | [148583-desolation-end-of-days.json](./148583-desolation-end-of-days.json) |
+| Desolation: The Stages of Anxiety | 393508 | [393508-desolation-the-stages-of-anxiety.json](./393508-desolation-the-stages-of-anxiety.json) |
 | Desolatium | 150643 | [150643-desolatium.json](./150643-desolatium.json) |
 | Desolatium: Prologue | 200115 | [200115-desolatium-prologue.json](./200115-desolatium-prologue.json) |
 | Desolator | 79458 | [79458-desolator.json](./79458-desolator.json) |
@@ -12991,6 +12994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DJ Bunny | 389673 | [389673-dj-bunny.json](./389673-dj-bunny.json) |
 | DJ Clicker: World Tour | 264655 | [264655-dj-clicker-world-tour.json](./264655-dj-clicker-world-tour.json) |
 | DJ Fest Vol.1 | 393494 | [393494-dj-fest-vol-1.json](./393494-dj-fest-vol-1.json) |
+| DJ Fest Volume 2 | 393496 | [393496-dj-fest-volume-2.json](./393496-dj-fest-volume-2.json) |
 | DJ Fuzz Ball | 419206 | [419206-dj-fuzz-ball.json](./419206-dj-fuzz-ball.json) |
 | DJ Hero | 2679 | [2679-dj-hero.json](./2679-dj-hero.json) |
 | DJ Hero 3D | 78237 | [78237-dj-hero-3d.json](./78237-dj-hero-3d.json) |
@@ -14520,6 +14524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Go into the Woods | 119847 | [119847-dont-go-into-the-woods.json](./119847-dont-go-into-the-woods.json) |
 | Don't Go Live | 399210 | [399210-dont-go-live.json](./399210-dont-go-live.json) |
 | Don't Go Maki-chan | 82715 | [82715-dont-go-maki-chan.json](./82715-dont-go-maki-chan.json) |
+| Don't Go Offline <3 | 431715 | [431715-dont-go-offline-3.json](./431715-dont-go-offline-3.json) |
 | Don't Go Out | 350300 | [350300-dont-go-out.json](./350300-dont-go-out.json) |
 | Don't Go Up There | 387546 | [387546-dont-go-up-there.json](./387546-dont-go-up-there.json) |
 | Don't Go, Pikachu! | 250496 | [250496-dont-go-pikachu.json](./250496-dont-go-pikachu.json) |
@@ -16198,6 +16203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Douchebag Life | 232785 | [232785-douchebag-life.json](./232785-douchebag-life.json) |
 | Douchebag Workout 2 | 331814 | [331814-douchebag-workout-2.json](./331814-douchebag-workout-2.json) |
 | Douchebag: Ultimate Bro Pack | 366107 | [366107-douchebag-ultimate-bro-pack.json](./366107-douchebag-ultimate-bro-pack.json) |
+| Douchebag's Chick | 393640 | [393640-douchebags-chick.json](./393640-douchebags-chick.json) |
 | Doudas Danger | 203625 | [203625-doudas-danger.json](./203625-doudas-danger.json) |
 | DoudingMan | 264015 | [264015-doudingman.json](./264015-doudingman.json) |
 | DoudingMan: Expansion Packs | 288899 | [288899-doudingman-expansion-packs.json](./288899-doudingman-expansion-packs.json) |
@@ -17201,6 +17207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Battler 2: Barcode Fighter - Kakesu Takumi | 431738 | [431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json](./431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json) |
 | Dragon Battler 2: Barcode Fighter - Kodou Retsu | 431737 | [431737-dragon-battler-2-barcode-fighter-kodou-retsu.json](./431737-dragon-battler-2-barcode-fighter-kodou-retsu.json) |
 | Dragon Battler 2: Barcode Fighter - KT-1 | 431748 | [431748-dragon-battler-2-barcode-fighter-kt-1.json](./431748-dragon-battler-2-barcode-fighter-kt-1.json) |
+| Dragon Battler 2: Barcode Fighter - Shoulder Shield | 431624 | [431624-dragon-battler-2-barcode-fighter-shoulder-shield.json](./431624-dragon-battler-2-barcode-fighter-shoulder-shield.json) |
 | Dragon Battler 2: Barcode Fighter - Steve Sequoia | 431736 | [431736-dragon-battler-2-barcode-fighter-steve-sequoia.json](./431736-dragon-battler-2-barcode-fighter-steve-sequoia.json) |
 | Dragon Beat: Legend of Pinball | 73754 | [73754-dragon-beat-legend-of-pinball.json](./73754-dragon-beat-legend-of-pinball.json) |
 | Dragon Blade 2 | 410339 | [410339-dragon-blade-2.json](./410339-dragon-blade-2.json) |
