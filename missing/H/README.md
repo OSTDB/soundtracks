@@ -2302,7 +2302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardcore Yet Laid-Back Hero Battle: Kamuikko-tan Passionate Edition!? | 424823 | [424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json](./424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json) |
 | Hardcore: The Game | 181053 | [181053-hardcore-the-game.json](./181053-hardcore-the-game.json) |
 | Hardcore!!! MILF Sex Party | 289508 | [289508-hardcore-milf-sex-party.json](./289508-hardcore-milf-sex-party.json) |
-| HardCube | 32302 | [32302-hardcube.json](./32302-hardcube.json) |
 | HardCube + Mystery Mine Bundle | 164695 | [164695-hardcube-mystery-mine-bundle.json](./164695-hardcube-mystery-mine-bundle.json) |
 | HardCube 2 | 220033 | [220033-hardcube-2.json](./220033-hardcube-2.json) |
 | Harddrive | 197509 | [197509-harddrive.json](./197509-harddrive.json) |
@@ -3940,7 +3939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heart's Medicine: Doctor's Oath | 112025 | [112025-hearts-medicine-doctors-oath.json](./112025-hearts-medicine-doctors-oath.json) |
 | Heart's Medicine: Season One | 88660 | [88660-hearts-medicine-season-one.json](./88660-hearts-medicine-season-one.json) |
 | Heart's Medicine: Season One - Remastered | 177083 | [177083-hearts-medicine-season-one-remastered.json](./177083-hearts-medicine-season-one-remastered.json) |
-| Heart's Medicine: Time to Heal | 32311 | [32311-hearts-medicine-time-to-heal.json](./32311-hearts-medicine-time-to-heal.json) |
 | Heart&Slash | 17911 | [17911-heart-and-slash.json](./17911-heart-and-slash.json) |
 | Heartache | 57687 | [57687-heartache.json](./57687-heartache.json) |
 | Heartache 101: Sour into Sweet | 124365 | [124365-heartache-101-sour-into-sweet.json](./124365-heartache-101-sour-into-sweet.json) |
@@ -4239,7 +4237,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heaven Dust 2 | 153344 | [153344-heaven-dust-2.json](./153344-heaven-dust-2.json) |
 | Heaven Dust Collection | 317215 | [317215-heaven-dust-collection.json](./317215-heaven-dust-collection.json) |
 | Heaven for Death | 233829 | [233829-heaven-for-death.json](./233829-heaven-for-death.json) |
-| Heaven Forest - VR MMO | 32581 | [32581-heaven-forest-vr-mmo.json](./32581-heaven-forest-vr-mmo.json) |
 | Heaven Impact | 301001 | [301001-heaven-impact.json](./301001-heaven-impact.json) |
 | Heaven Jump | 293184 | [293184-heaven-jump.json](./293184-heaven-jump.json) |
 | Heaven Keepers | 192941 | [192941-heaven-keepers.json](./192941-heaven-keepers.json) |
@@ -4529,7 +4526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heiress II | 417969 | [417969-heiress-ii.json](./417969-heiress-ii.json) |
 | Heirloom | 239972 | [239972-heirloom.json](./239972-heirloom.json) |
 | Heirs | 329072 | [329072-heirs.json](./329072-heirs.json) |
-| Heirs and Graces | 32497 | [32497-heirs-and-graces.json](./32497-heirs-and-graces.json) |
 | Heirs of Heaven | 346237 | [346237-heirs-of-heaven.json](./346237-heirs-of-heaven.json) |
 | Heirs of the Fountains | 418724 | [418724-heirs-of-the-fountains.json](./418724-heirs-of-the-fountains.json) |
 | Heirs of the Kings | 124313 | [124313-heirs-of-the-kings.json](./124313-heirs-of-the-kings.json) |
@@ -7264,7 +7260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of the Earth: inVasion | 117559 | [117559-heroes-of-the-earth-invasion.json](./117559-heroes-of-the-earth-invasion.json) |
 | Heroes of the Galaxy | 195162 | [195162-heroes-of-the-galaxy.json](./195162-heroes-of-the-galaxy.json) |
 | Heroes of the Indianapolis 500 | 209870 | [209870-heroes-of-the-indianapolis-500.json](./209870-heroes-of-the-indianapolis-500.json) |
-| Heroes of the Monkey Tavern | 32360 | [32360-heroes-of-the-monkey-tavern.json](./32360-heroes-of-the-monkey-tavern.json) |
 | Heroes of the Multiverse | 117213 | [117213-heroes-of-the-multiverse.json](./117213-heroes-of-the-multiverse.json) |
 | Heroes of the Multiverse | 175687 | [175687-heroes-of-the-multiverse.json](./175687-heroes-of-the-multiverse.json) |
 | Heroes of the Obelisk | 62761 | [62761-heroes-of-the-obelisk.json](./62761-heroes-of-the-obelisk.json) |
@@ -10533,7 +10528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HoloCure: Save the Fans! | 206336 | [206336-holocure-save-the-fans.json](./206336-holocure-save-the-fans.json) |
 | Holocure: Update 0.6 | 261921 | [261921-holocure-update-0-6.json](./261921-holocure-update-0-6.json) |
 | Holodama: Content Clash | 386190 | [386190-holodama-content-clash.json](./386190-holodama-content-clash.json) |
-| Holodaze | 32566 | [32566-holodaze.json](./32566-holodaze.json) |
 | Holodeck Arena | 211020 | [211020-holodeck-arena.json](./211020-holodeck-arena.json) |
 | Holodrive | 20365 | [20365-holodrive.json](./20365-holodrive.json) |
 | HoloDungeon: Koyori vs HollowLive in Honsha Tower | 410033 | [410033-holodungeon-koyori-vs-hollowlive-in-honsha-tower.json](./410033-holodungeon-koyori-vs-hollowlive-in-honsha-tower.json) |
@@ -11411,7 +11405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoops Manager 2 | 175249 | [175249-hoops-manager-2.json](./175249-hoops-manager-2.json) |
 | Hoops Mania | 417382 | [417382-hoops-mania.json](./417382-hoops-mania.json) |
 | Hoops Puzzler | 187796 | [187796-hoops-puzzler.json](./187796-hoops-puzzler.json) |
-| Hoops VR | 32414 | [32414-hoops-vr.json](./32414-hoops-vr.json) |
 | Hoops World | 265355 | [265355-hoops-world.json](./265355-hoops-world.json) |
 | Hoops: Shut Up and Jam | 245294 | [245294-hoops-shut-up-and-jam.json](./245294-hoops-shut-up-and-jam.json) |
 | Hoops: Shut Up and Jam 2 | 245293 | [245293-hoops-shut-up-and-jam-2.json](./245293-hoops-shut-up-and-jam-2.json) |
@@ -12933,7 +12926,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Sin | 189967 | [189967-house-of-sin.json](./189967-house-of-sin.json) |
 | House of Slender-Man | 64425 | [64425-house-of-slender-man.json](./64425-house-of-slender-man.json) |
 | House of Slendrina | 101150 | [101150-house-of-slendrina.json](./101150-house-of-slendrina.json) |
-| House of Snark 6-in-1 Bundle | 32436 | [32436-house-of-snark-6-in-1-bundle.json](./32436-house-of-snark-6-in-1-bundle.json) |
 | House of Specters | 213786 | [213786-house-of-specters.json](./213786-house-of-specters.json) |
 | House of Spikes | 271786 | [271786-house-of-spikes.json](./271786-house-of-spikes.json) |
 | House of Tarot | 46313 | [46313-house-of-tarot.json](./46313-house-of-tarot.json) |
