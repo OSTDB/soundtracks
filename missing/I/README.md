@@ -2482,6 +2482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ili | 401199 | [401199-ili.json](./401199-ili.json) |
 | Iliad | 423806 | [423806-iliad.json](./423806-iliad.json) |
 | Ilíada Espacial 2 | 310142 | [310142-iliada-espacial-2.json](./310142-iliada-espacial-2.json) |
+| Iligks Episode One: Theseus | 388724 | [388724-iligks-episode-one-theseus.json](./388724-iligks-episode-one-theseus.json) |
 | IlinkWord Play | 267332 | [267332-ilinkword-play.json](./267332-ilinkword-play.json) |
 | ILive | 110115 | [110115-ilive.json](./110115-ilive.json) |
 | Iljimae-jeon: Manman Papa Sikjeok-pyeon | 145615 | [145615-iljimae-jeon-manman-papa-sikjeok-pyeon.json](./145615-iljimae-jeon-manman-papa-sikjeok-pyeon.json) |
@@ -5914,7 +5915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interstellar Inn | 285090 | [285090-interstellar-inn.json](./285090-interstellar-inn.json) |
 | Interstellar Interruption | 309153 | [309153-interstellar-interruption.json](./309153-interstellar-interruption.json) |
 | Interstellar Invaders | 68715 | [68715-interstellar-invaders.json](./68715-interstellar-invaders.json) |
-| Interstellar Logistics Inc | 32033 | [32033-interstellar-logistics-inc.json](./32033-interstellar-logistics-inc.json) |
 | Interstellar Marines | 5031 | [5031-interstellar-marines.json](./5031-interstellar-marines.json) |
 | Interstellar Marines: Spearhead Edition | 25059 | [25059-interstellar-marines-spearhead-edition.json](./25059-interstellar-marines-spearhead-edition.json) |
 | Interstellar Nomad | 369671 | [369671-interstellar-nomad.json](./369671-interstellar-nomad.json) |
@@ -6330,7 +6330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invector: Rhythm Galaxy - Latin Power Song Pack | 265249 | [265249-invector-rhythm-galaxy-latin-power-song-pack.json](./265249-invector-rhythm-galaxy-latin-power-song-pack.json) |
 | Invector: Rhythm Galaxy - Spinnin' Song Pack | 272743 | [272743-invector-rhythm-galaxy-spinnin-song-pack.json](./272743-invector-rhythm-galaxy-spinnin-song-pack.json) |
 | InVein | 402487 | [402487-invein.json](./402487-invein.json) |
-| Invention 2 | 31667 | [31667-invention-2.json](./31667-invention-2.json) |
 | Invention 3 | 187591 | [187591-invention-3.json](./187591-invention-3.json) |
 | Invention 4 | 261778 | [261778-invention-4.json](./261778-invention-4.json) |
 | Invention 5 | 336699 | [336699-invention-5.json](./336699-invention-5.json) |
