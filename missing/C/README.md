@@ -4471,6 +4471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castlevania: Part 3 | 398844 | [398844-castlevania-part-3.json](./398844-castlevania-part-3.json) |
 | Castlevania: Portrait of Ruin | 1138 | [1138-castlevania-portrait-of-ruin.json](./1138-castlevania-portrait-of-ruin.json) |
 | Castlevania: Portrait of Ruin | 315315 | [315315-castlevania-portrait-of-ruin.json](./315315-castlevania-portrait-of-ruin.json) |
+| Castlevania: Portrait of Ruin - Richter Into Sisters Mode | 406172 | [406172-castlevania-portrait-of-ruin-richter-into-sisters-mode.json](./406172-castlevania-portrait-of-ruin-richter-into-sisters-mode.json) |
 | Castlevania: Remnants of Darkness | 409586 | [409586-castlevania-remnants-of-darkness.json](./409586-castlevania-remnants-of-darkness.json) |
 | Castlevania: Resurrection | 67824 | [67824-castlevania-resurrection.json](./67824-castlevania-resurrection.json) |
 | Castlevania: Rondo of Blood | 1139 | [1139-castlevania-rondo-of-blood.json](./1139-castlevania-rondo-of-blood.json) |
@@ -4722,6 +4723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Interstellar: Episode II | 173994 | [173994-cat-interstellar-episode-ii.json](./173994-cat-interstellar-episode-ii.json) |
 | CAT Interstellar: Recast | 163666 | [163666-cat-interstellar-recast.json](./163666-cat-interstellar-recast.json) |
 | Cat Island | 188271 | [188271-cat-island.json](./188271-cat-island.json) |
+| Cat Island | 431836 | [431836-cat-island.json](./431836-cat-island.json) |
 | Cat Island Petrichor | 368803 | [368803-cat-island-petrichor.json](./368803-cat-island-petrichor.json) |
 | Cat Isle | 371378 | [371378-cat-isle.json](./371378-cat-isle.json) |
 | Cat Jigsaw Puzzle Games | 241325 | [241325-cat-jigsaw-puzzle-games.json](./241325-cat-jigsaw-puzzle-games.json) |
