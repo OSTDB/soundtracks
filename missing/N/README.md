@@ -2065,6 +2065,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Need for Speed: Payback - Deluxe Edition | 23161 | [23161-need-for-speed-payback-deluxe-edition.json](./23161-need-for-speed-payback-deluxe-edition.json) |
 | Need for Speed: Payback - Pontiac Firebird & Aston Martin DB5 Superbuild Bundle | 225944 | [225944-need-for-speed-payback-pontiac-firebird-and-aston-martin-db5-superbuild-bundle.json](./225944-need-for-speed-payback-pontiac-firebird-and-aston-martin-db5-superbuild-bundle.json) |
 | Need for Speed: Payback - Speedcross Story | 211842 | [211842-need-for-speed-payback-speedcross-story.json](./211842-need-for-speed-payback-speedcross-story.json) |
+| Need for Speed: Porsche 2000 / Command & Conquer: Renegade | 403977 | [403977-need-for-speed-porsche-2000-command-and-conquer-renegade.json](./403977-need-for-speed-porsche-2000-command-and-conquer-renegade.json) |
 | Need for Speed: Porsche Unleashed | 248143 | [248143-need-for-speed-porsche-unleashed.json](./248143-need-for-speed-porsche-unleashed.json) |
 | Need for Speed: Porsche Unleashed | 94 | [94-need-for-speed-porsche-unleashed.json](./94-need-for-speed-porsche-unleashed.json) |
 | Need for Speed: ProStreet | 210431 | [210431-need-for-speed-prostreet.json](./210431-need-for-speed-prostreet.json) |
@@ -2079,6 +2080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Need for Speed: Shift 2 Unleashed - Limited Edition | 142546 | [142546-need-for-speed-shift-2-unleashed-limited-edition.json](./142546-need-for-speed-shift-2-unleashed-limited-edition.json) |
 | Need for Speed: The Run | 193780 | [193780-need-for-speed-the-run.json](./193780-need-for-speed-the-run.json) |
 | Need for Speed: The Run | 248134 | [248134-need-for-speed-the-run.json](./248134-need-for-speed-the-run.json) |
+| Need for Speed: The Run - Limited Edition | 403136 | [403136-need-for-speed-the-run-limited-edition.json](./403136-need-for-speed-the-run-limited-edition.json) |
 | Need for Speed: Top Speed | 210103 | [210103-need-for-speed-top-speed.json](./210103-need-for-speed-top-speed.json) |
 | Need for Speed: Unbound - Ford Mustang GT Legendary Custom Pack | 254273 | [254273-need-for-speed-unbound-ford-mustang-gt-legendary-custom-pack.json](./254273-need-for-speed-unbound-ford-mustang-gt-legendary-custom-pack.json) |
 | Need for Speed: Unbound - Robojets Swag Pack | 254272 | [254272-need-for-speed-unbound-robojets-swag-pack.json](./254272-need-for-speed-unbound-robojets-swag-pack.json) |
@@ -7365,6 +7367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noitanigami | 184184 | [184184-noitanigami.json](./184184-noitanigami.json) |
 | Noitapeli | 249886 | [249886-noitapeli.json](./249886-noitapeli.json) |
 | Noitcelfer | 248128 | [248128-noitcelfer.json](./248128-noitcelfer.json) |
+| Noitcelfer II | 403835 | [403835-noitcelfer-ii.json](./403835-noitcelfer-ii.json) |
 | Noite Animal | 65627 | [65627-noite-animal.json](./65627-noite-animal.json) |
 | Noite de Bingo: Fofoca com Vampiro | 308014 | [308014-noite-de-bingo-fofoca-com-vampiro.json](./308014-noite-de-bingo-fofoca-com-vampiro.json) |
 | Noitu Love 2: Devolution | 16347 | [16347-noitu-love-2-devolution.json](./16347-noitu-love-2-devolution.json) |
