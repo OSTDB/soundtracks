@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-03T06:26:02.563Z",
-  "total_soundtracks": 4019,
+  "generated_at": "2026-12-03T07:35:55.375Z",
+  "total_soundtracks": 4020,
   "games": [
     {
       "igdb_id": 292844,
@@ -31439,6 +31439,20 @@
         {
           "album_name": "Pathway (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/79cRKy9bV0Oh3NpzpWCKtn",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 31999,
+      "game_name": "Patterna",
+      "game_url": "https://ostdb.net/games/patterna",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f0d625c9ad71604c1d8adb94",
+      "albums": [
+        {
+          "album_name": "Patterna (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4qo4Iu2OWfQTwBbQqaoog5",
           "apple_music_url": "",
           "album_link_url": ""
         }
