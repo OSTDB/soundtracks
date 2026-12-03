@@ -444,7 +444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Father's Tale | 357791 | [357791-a-fathers-tale.json](./357791-a-fathers-tale.json) |
 | A Favor | 161748 | [161748-a-favor.json](./161748-a-favor.json) |
 | A Favor For The Alchemist | 385343 | [385343-a-favor-for-the-alchemist.json](./385343-a-favor-for-the-alchemist.json) |
-| A Fear of Heights, and Other Things | 31138 | [31138-a-fear-of-heights-and-other-things.json](./31138-a-fear-of-heights-and-other-things.json) |
 | A Feeble Saga | 126043 | [126043-a-feeble-saga.json](./126043-a-feeble-saga.json) |
 | A Femboy Polished My Knob | 385245 | [385245-a-femboy-polished-my-knob.json](./385245-a-femboy-polished-my-knob.json) |
 | A Few Billion Square Tiles | 104687 | [104687-a-few-billion-square-tiles.json](./104687-a-few-billion-square-tiles.json) |
@@ -1891,7 +1890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A-2481 Remastered: Death Vault | 394808 | [394808-a-2481-remastered-death-vault.json](./394808-a-2481-remastered-death-vault.json) |
 | A-7 | 98271 | [98271-a-7.json](./98271-a-7.json) |
 | A-B-C Bowler | 93958 | [93958-a-b-c-bowler.json](./93958-a-b-c-bowler.json) |
-| A-Escape VR | 31004 | [31004-a-escape-vr.json](./31004-a-escape-vr.json) |
 | A-Force: Armour Force | 62182 | [62182-a-force-armour-force.json](./62182-a-force-armour-force.json) |
 | A-GA: Gekidou no Wakusei | 71939 | [71939-a-ga-gekidou-no-wakusei.json](./71939-a-ga-gekidou-no-wakusei.json) |
 | A-Gents | 33071 | [33071-a-gents.json](./33071-a-gents.json) |
@@ -4708,7 +4706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aegers Borg | 377496 | [377496-aegers-borg.json](./377496-aegers-borg.json) |
 | Aegis | 115886 | [115886-aegis.json](./115886-aegis.json) |
 | Aegis | 266000 | [266000-aegis.json](./266000-aegis.json) |
-| Aegis | 31206 | [31206-aegis.json](./31206-aegis.json) |
 | Aegis | 417449 | [417449-aegis.json](./417449-aegis.json) |
 | Aegis 2186 | 29253 | [29253-aegis-2186.json](./29253-aegis-2186.json) |
 | Aegis Defenders | 35210 | [35210-aegis-defenders.json](./35210-aegis-defenders.json) |
@@ -9192,7 +9189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alone: Shattered Tribes | 368732 | [368732-alone-shattered-tribes.json](./368732-alone-shattered-tribes.json) |
 | Alone: Zombiewoods | 385662 | [385662-alone-zombiewoods.json](./385662-alone-zombiewoods.json) |
 | Alone? | 24926 | [24926-alone.json](./24926-alone.json) |
-| Alone? VR | 31282 | [31282-alone-vr.json](./31282-alone-vr.json) |
 | Alone. Again. | 379167 | [379167-alone-again.json](./379167-alone-again.json) |
 | Alonecats | 293085 | [293085-alonecats.json](./293085-alonecats.json) |
 | AloneGuy | 267480 | [267480-aloneguy.json](./267480-aloneguy.json) |
@@ -16180,7 +16176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arizona Derby | 116376 | [116376-arizona-derby.json](./116376-arizona-derby.json) |
 | Arizona Derby 2 | 188873 | [188873-arizona-derby-2.json](./188873-arizona-derby-2.json) |
 | Arizona Rose and the Pharaohs' Riddles | 29870 | [29870-arizona-rose-and-the-pharaohs-riddles.json](./29870-arizona-rose-and-the-pharaohs-riddles.json) |
-| Arizona Rose and the Pirates' Riddles | 30994 | [30994-arizona-rose-and-the-pirates-riddles.json](./30994-arizona-rose-and-the-pirates-riddles.json) |
 | Arizona Sunshine | 18303 | [18303-arizona-sunshine.json](./18303-arizona-sunshine.json) |
 | Arizona Sunshine | 404896 | [404896-arizona-sunshine.json](./404896-arizona-sunshine.json) |
 | Arizona Sunshine II | 250628 | [250628-arizona-sunshine-ii.json](./250628-arizona-sunshine-ii.json) |
@@ -18475,7 +18470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asteroid Belt | 15602 | [15602-asteroid-belt.json](./15602-asteroid-belt.json) |
 | Asteroid Blaster | 178960 | [178960-asteroid-blaster.json](./178960-asteroid-blaster.json) |
 | Asteroid Blaster | 217824 | [217824-asteroid-blaster.json](./217824-asteroid-blaster.json) |
-| Asteroid Blaster VR | 31134 | [31134-asteroid-blaster-vr.json](./31134-asteroid-blaster-vr.json) |
 | Asteroid Blasters | 160125 | [160125-asteroid-blasters.json](./160125-asteroid-blasters.json) |
 | Asteroid Blockade | 359444 | [359444-asteroid-blockade.json](./359444-asteroid-blockade.json) |
 | Asteroid Boom Cosmic Courier | 373061 | [373061-asteroid-boom-cosmic-courier.json](./373061-asteroid-boom-cosmic-courier.json) |
