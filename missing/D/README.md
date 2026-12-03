@@ -928,6 +928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dance of Elements | 430679 | [430679-dance-of-elements.json](./430679-dance-of-elements.json) |
 | Dance of the Butterflies | 412278 | [412278-dance-of-the-butterflies.json](./412278-dance-of-the-butterflies.json) |
 | Dance of the Damned | 85066 | [85066-dance-of-the-damned.json](./85066-dance-of-the-damned.json) |
+| Dance of the Flock | 432425 | [432425-dance-of-the-flock.json](./432425-dance-of-the-flock.json) |
 | Dance of the Stereomancer | 364692 | [364692-dance-of-the-stereomancer.json](./364692-dance-of-the-stereomancer.json) |
 | Dance of the Vampires | 168323 | [168323-dance-of-the-vampires.json](./168323-dance-of-the-vampires.json) |
 | Dance of Theseus | 393986 | [393986-dance-of-theseus.json](./393986-dance-of-theseus.json) |
@@ -2387,6 +2388,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darkcean | 284188 | [284188-darkcean.json](./284188-darkcean.json) |
 | Darkchaser: Battletide | 296660 | [296660-darkchaser-battletide.json](./296660-darkchaser-battletide.json) |
 | DarkCoating | 163397 | [163397-darkcoating.json](./163397-darkcoating.json) |
+| DarkCrown | 432430 | [432430-darkcrown.json](./432430-darkcrown.json) |
 | Darkdire | 112954 | [112954-darkdire.json](./112954-darkdire.json) |
 | Darkdire: The Advanced Set - Greencastle Expansion | 224125 | [224125-darkdire-the-advanced-set-greencastle-expansion.json](./224125-darkdire-the-advanced-set-greencastle-expansion.json) |
 | Darke: Haunting Hours | 424760 | [424760-darke-haunting-hours.json](./424760-darke-haunting-hours.json) |
@@ -3453,6 +3455,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daylight District | 287307 | [287307-daylight-district.json](./287307-daylight-district.json) |
 | Daylight Dread | 317214 | [317214-daylight-dread.json](./317214-daylight-dread.json) |
 | Daylight Savings | 178837 | [178837-daylight-savings.json](./178837-daylight-savings.json) |
+| Daylo Games | 432399 | [432399-daylo-games.json](./432399-daylo-games.json) |
 | Daymaker: Release From Doomsday | 265654 | [265654-daymaker-release-from-doomsday.json](./265654-daymaker-release-from-doomsday.json) |
 | Daymare 1998: Black Edition | 135970 | [135970-daymare-1998-black-edition.json](./135970-daymare-1998-black-edition.json) |
 | Daymare Cat | 129557 | [129557-daymare-cat.json](./129557-daymare-cat.json) |
@@ -5015,6 +5018,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dear Agent | 185739 | [185739-dear-agent.json](./185739-dear-agent.json) |
 | Dear Agony Aunt | 173073 | [173073-dear-agony-aunt.json](./173073-dear-agony-aunt.json) |
 | Dear Althea | 150488 | [150488-dear-althea.json](./150488-dear-althea.json) |
+| Dear Ancestor | 432435 | [432435-dear-ancestor.json](./432435-dear-ancestor.json) |
 | Dear Apothecary | 112391 | [112391-dear-apothecary.json](./112391-dear-apothecary.json) |
 | Dear Blue | 297470 | [297470-dear-blue.json](./297470-dear-blue.json) |
 | Dear Boys | 44419 | [44419-dear-boys.json](./44419-dear-boys.json) |
