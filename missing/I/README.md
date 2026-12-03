@@ -7,6 +7,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game | IGDB ID | File |
 |---|---|---|
 | I | 407644 | [407644-i.json](./407644-i.json) |
+| I (CON) | 432466 | [432466-i-con.json](./432466-i-con.json) |
 | I <3 You! | 107442 | [107442-i-3-you.json](./107442-i-3-you.json) |
 | I Accidentally Restarted the USSR | 167527 | [167527-i-accidentally-restarted-the-ussr.json](./167527-i-accidentally-restarted-the-ussr.json) |
 | I Accidentally Time-Traveled to the Year 2088 and All I Want to Do Is Wash My Robot Girlfriend! | 430114 | [430114-i-accidentally-time-traveled-to-the-year-2088-and-all-i-want-to-do-is-wash-my-robot-girlfriend.json](./430114-i-accidentally-time-traveled-to-the-year-2088-and-all-i-want-to-do-is-wash-my-robot-girlfriend.json) |
@@ -2886,6 +2887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortal: And the Death that Follows | 217325 | [217325-immortal-and-the-death-that-follows.json](./217325-immortal-and-the-death-that-follows.json) |
 | Immortal: Gates of Pyre | 141069 | [141069-immortal-gates-of-pyre.json](./141069-immortal-gates-of-pyre.json) |
 | Immortal: Mors tud, vita mea | 178831 | [178831-immortal-mors-tud-vita-mea.json](./178831-immortal-mors-tud-vita-mea.json) |
+| Immortal: The Fate of Death | 432476 | [432476-immortal-the-fate-of-death.json](./432476-immortal-the-fate-of-death.json) |
 | Immortal: Unchained | 55038 | [55038-immortal-unchained.json](./55038-immortal-unchained.json) |
 | Immortal: Unchained - Storm Breaker | 118202 | [118202-immortal-unchained-storm-breaker.json](./118202-immortal-unchained-storm-breaker.json) |
 | Immortal's Way | 302068 | [302068-immortals-way.json](./302068-immortals-way.json) |
@@ -5042,6 +5044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inner Rain | 334402 | [334402-inner-rain.json](./334402-inner-rain.json) |
 | Inner Riddle | 96669 | [96669-inner-riddle.json](./96669-inner-riddle.json) |
 | Inner Rooms | 405938 | [405938-inner-rooms.json](./405938-inner-rooms.json) |
+| Inner Scales I: Choice | 432799 | [432799-inner-scales-i-choice.json](./432799-inner-scales-i-choice.json) |
 | Inner Seasons | 258964 | [258964-inner-seasons.json](./258964-inner-seasons.json) |
 | Inner silence | 29869 | [29869-inner-silence.json](./29869-inner-silence.json) |
 | Inner Space | 417484 | [417484-inner-space.json](./417484-inner-space.json) |
