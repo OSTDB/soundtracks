@@ -8158,6 +8158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chibi Maruko-chan: Uki Uki Shopping | 48719 | [48719-chibi-maruko-chan-uki-uki-shopping.json](./48719-chibi-maruko-chan-uki-uki-shopping.json) |
 | Chibi Maruko-chan: Waku-waku Shopping | 45644 | [45644-chibi-maruko-chan-waku-waku-shopping.json](./45644-chibi-maruko-chan-waku-waku-shopping.json) |
 | Chibi Ninja Shino-kun: Treasure of Demon Tower | 242442 | [242442-chibi-ninja-shino-kun-treasure-of-demon-tower.json](./242442-chibi-ninja-shino-kun-treasure-of-demon-tower.json) |
+| Chibi Pachi: Alien Fever | 402037 | [402037-chibi-pachi-alien-fever.json](./402037-chibi-pachi-alien-fever.json) |
 | Chibi Reboot | 336690 | [336690-chibi-reboot.json](./336690-chibi-reboot.json) |
 | Chibi Reboot 2 | 338513 | [338513-chibi-reboot-2.json](./338513-chibi-reboot-2.json) |
 | Chibi Survivor Weather Lord - Survival | 89189 | [89189-chibi-survivor-weather-lord-survival.json](./89189-chibi-survivor-weather-lord-survival.json) |
@@ -20684,6 +20685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cross Concerto | 368707 | [368707-cross-concerto.json](./368707-cross-concerto.json) |
 | Cross Contamination | 421148 | [421148-cross-contamination.json](./421148-cross-contamination.json) |
 | Cross Core | 193899 | [193899-cross-core.json](./193899-cross-core.json) |
+| Cross Country Alien Part III | 401910 | [401910-cross-country-alien-part-iii.json](./401910-cross-country-alien-part-iii.json) |
 | Cross Country Express - An Oddfellows Mini | 121335 | [121335-cross-country-express-an-oddfellows-mini.json](./121335-cross-country-express-an-oddfellows-mini.json) |
 | Cross Country Skiing VR | 99035 | [99035-cross-country-skiing-vr.json](./99035-cross-country-skiing-vr.json) |
 | Cross Court Tennis 2 | 332906 | [332906-cross-court-tennis-2.json](./332906-cross-court-tennis-2.json) |
