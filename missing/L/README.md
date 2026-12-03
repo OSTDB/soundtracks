@@ -1138,7 +1138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lara Croft's Poker Party | 299543 | [299543-lara-crofts-poker-party.json](./299543-lara-crofts-poker-party.json) |
 | Lara Gates: The Lost Talisman Hidden Object Game | 144761 | [144761-lara-gates-the-lost-talisman-hidden-object-game.json](./144761-lara-gates-the-lost-talisman-hidden-object-game.json) |
 | Lara's Mysterious Restorations | 210213 | [210213-laras-mysterious-restorations.json](./210213-laras-mysterious-restorations.json) |
-| Laraan | 32303 | [32303-laraan.json](./32303-laraan.json) |
 | Laranja! | 391059 | [391059-laranja.json](./391059-laranja.json) |
 | Larax & Zaco | 129402 | [129402-larax-and-zaco.json](./129402-larax-and-zaco.json) |
 | Larcenauts | 149018 | [149018-larcenauts.json](./149018-larcenauts.json) |
@@ -3103,7 +3102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Mir | 62774 | [62774-legend-of-mir.json](./62774-legend-of-mir.json) |
 | Legend of Mir 2 | 67644 | [67644-legend-of-mir-2.json](./67644-legend-of-mir-2.json) |
 | Legend of Mir 3 | 51197 | [51197-legend-of-mir-3.json](./51197-legend-of-mir-3.json) |
-| Legend of Miro | 32687 | [32687-legend-of-miro.json](./32687-legend-of-miro.json) |
 | Legend of Moros | 33320 | [33320-legend-of-moros.json](./33320-legend-of-moros.json) |
 | Legend of Mortal | 203852 | [203852-legend-of-mortal.json](./203852-legend-of-mortal.json) |
 | Legend of Mulan | 64453 | [64453-legend-of-mulan.json](./64453-legend-of-mulan.json) |
@@ -3447,7 +3445,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legends of the Round Table | 287791 | [287791-legends-of-the-round-table.json](./287791-legends-of-the-round-table.json) |
 | Legends of the Shadows | 208391 | [208391-legends-of-the-shadows.json](./208391-legends-of-the-shadows.json) |
 | Legends of the Universe - Cosmic Bounty | 75953 | [75953-legends-of-the-universe-cosmic-bounty.json](./75953-legends-of-the-universe-cosmic-bounty.json) |
-| Legends of the Universe - StarCore | 32527 | [32527-legends-of-the-universe-starcore.json](./32527-legends-of-the-universe-starcore.json) |
 | Legends of the Wild | 358481 | [358481-legends-of-the-wild.json](./358481-legends-of-the-wild.json) |
 | Legends of the Wild West: Golden Hill | 338055 | [338055-legends-of-the-wild-west-golden-hill.json](./338055-legends-of-the-wild-west-golden-hill.json) |
 | Legends of Time | 31673 | [31673-legends-of-time.json](./31673-legends-of-time.json) |
@@ -5621,7 +5618,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lightbender | 329105 | [329105-lightbender.json](./329105-lightbender.json) |
 | LightBike | 140302 | [140302-lightbike.json](./140302-lightbike.json) |
 | LightBike 2 | 234015 | [234015-lightbike-2.json](./234015-lightbike-2.json) |
-| Lightblade VR | 32546 | [32546-lightblade-vr.json](./32546-lightblade-vr.json) |
 | Lightblue | 144505 | [144505-lightblue.json](./144505-lightblue.json) |
 | Lightbot Jr: Coding Puzzles | 93907 | [93907-lightbot-jr-coding-puzzles.json](./93907-lightbot-jr-coding-puzzles.json) |
 | Lightbot: Programming Puzzles | 88528 | [88528-lightbot-programming-puzzles.json](./88528-lightbot-programming-puzzles.json) |
@@ -6190,7 +6186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lindsi Luna Blast | 62215 | [62215-lindsi-luna-blast.json](./62215-lindsi-luna-blast.json) |
 | Lindwyrm | 262827 | [262827-lindwyrm.json](./262827-lindwyrm.json) |
 | Line | 184685 | [184685-line.json](./184685-line.json) |
-| Line / Dash | 32187 | [32187-line-dash.json](./32187-line-dash.json) |
 | Line 88 | 240472 | [240472-line-88.json](./240472-line-88.json) |
 | Line Attack Heroes | 4971 | [4971-line-attack-heroes.json](./4971-line-attack-heroes.json) |
 | Line Bender | 275329 | [275329-line-bender.json](./275329-line-bender.json) |
@@ -8886,7 +8881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord Democrat Strikes Out! | 116314 | [116314-lord-democrat-strikes-out.json](./116314-lord-democrat-strikes-out.json) |
 | Lord Legend: Match Brawl | 196585 | [196585-lord-legend-match-brawl.json](./196585-lord-legend-match-brawl.json) |
 | Lord Liberty Quest II: Pure White | 416022 | [416022-lord-liberty-quest-ii-pure-white.json](./416022-lord-liberty-quest-ii-pure-white.json) |
-| Lord Mayor | 32376 | [32376-lord-mayor.json](./32376-lord-mayor.json) |
 | Lord Monarch | 356968 | [356968-lord-monarch.json](./356968-lord-monarch.json) |
 | Lord Monarch | 37941 | [37941-lord-monarch.json](./37941-lord-monarch.json) |
 | Lord Monarch First | 130550 | [130550-lord-monarch-first.json](./130550-lord-monarch-first.json) |
@@ -8911,7 +8905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord of doors | 320955 | [320955-lord-of-doors.json](./320955-lord-of-doors.json) |
 | Lord of Dragons | 234865 | [234865-lord-of-dragons.json](./234865-lord-of-dragons.json) |
 | Lord of Dungeons | 83691 | [83691-lord-of-dungeons.json](./83691-lord-of-dungeons.json) |
-| Lord of Dwarves | 32552 | [32552-lord-of-dwarves.json](./32552-lord-of-dwarves.json) |
 | Lord of Empires | 238713 | [238713-lord-of-empires.json](./238713-lord-of-empires.json) |
 | Lord of Fire & Ice | 211589 | [211589-lord-of-fire-and-ice.json](./211589-lord-of-fire-and-ice.json) |
 | Lord of Gun | 40370 | [40370-lord-of-gun.json](./40370-lord-of-gun.json) |
@@ -9687,7 +9680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Robot | 163781 | [163781-lost-robot.json](./163781-lost-robot.json) |
 | Lost Ronin | 83850 | [83850-lost-ronin.json](./83850-lost-ronin.json) |
 | Lost Room: Escape | 324723 | [324723-lost-room-escape.json](./324723-lost-room-escape.json) |
-| Lost Route | 32647 | [32647-lost-route.json](./32647-lost-route.json) |
 | Lost Ruins | 142596 | [142596-lost-ruins.json](./142596-lost-ruins.json) |
 | Lost Ruins of Arnak | 350426 | [350426-lost-ruins-of-arnak.json](./350426-lost-ruins-of-arnak.json) |
 | Lost Saga | 63868 | [63868-lost-saga.json](./63868-lost-saga.json) |
@@ -11510,7 +11502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunchtime at Lilly's | 229266 | [229266-lunchtime-at-lillys.json](./229266-lunchtime-at-lillys.json) |
 | Lunchtime of the Damned | 70838 | [70838-lunchtime-of-the-damned.json](./70838-lunchtime-of-the-damned.json) |
 | Lunchy | 320401 | [320401-lunchy.json](./320401-lunchy.json) |
-| Lune | 32455 | [32455-lune.json](./32455-lune.json) |
 | Lunebug | 361916 | [361916-lunebug.json](./361916-lunebug.json) |
 | Luneia the Soothsayer | 409731 | [409731-luneia-the-soothsayer.json](./409731-luneia-the-soothsayer.json) |
 | Lunera | 356673 | [356673-lunera.json](./356673-lunera.json) |
