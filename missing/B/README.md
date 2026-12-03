@@ -14739,7 +14739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bone's Cafe | 188921 | [188921-bones-cafe.json](./188921-bones-cafe.json) |
 | Bone2.exe: Life After Death | 248825 | [248825-bone2-exe-life-after-death.json](./248825-bone2-exe-life-after-death.json) |
 | BoneBone | 19752 | [19752-bonebone.json](./19752-bonebone.json) |
-| BoneBone: Rise of the Deathlord | 32808 | [32808-bonebone-rise-of-the-deathlord.json](./32808-bonebone-rise-of-the-deathlord.json) |
 | Bonebuilder | 344058 | [344058-bonebuilder.json](./344058-bonebuilder.json) |
 | BoneCraft | 51268 | [51268-bonecraft.json](./51268-bonecraft.json) |
 | Boned | 338431 | [338431-boned.json](./338431-boned.json) |
