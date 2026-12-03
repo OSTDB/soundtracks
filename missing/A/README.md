@@ -4516,7 +4516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventure with the Goddess | 231195 | [231195-adventure-with-the-goddess.json](./231195-adventure-with-the-goddess.json) |
 | Adventure Word: Around the World | 275890 | [275890-adventure-word-around-the-world.json](./275890-adventure-word-around-the-world.json) |
 | Adventure Workshop 4th-6th Grade 5th Edition | 72114 | [72114-adventure-workshop-4th-6th-grade-5th-edition.json](./72114-adventure-workshop-4th-6th-grade-5th-edition.json) |
-| Adventure World | 32772 | [32772-adventure-world.json](./32772-adventure-world.json) |
 | Adventure Xpress | 60717 | [60717-adventure-xpress.json](./60717-adventure-xpress.json) |
 | Adventure XT | 84125 | [84125-adventure-xt.json](./84125-adventure-xt.json) |
 | Adventure: All in the Game | 58070 | [58070-adventure-all-in-the-game.json](./58070-adventure-all-in-the-game.json) |
@@ -10603,7 +10602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AMTAG: Another Medieval Themed Adventure Game | 316714 | [316714-amtag-another-medieval-themed-adventure-game.json](./316714-amtag-another-medieval-themed-adventure-game.json) |
 | Amtrack | 62249 | [62249-amtrack.json](./62249-amtrack.json) |
 | Amulet | 291515 | [291515-amulet.json](./291515-amulet.json) |
-| Amulet of Dreams | 32588 | [32588-amulet-of-dreams.json](./32588-amulet-of-dreams.json) |
 | Amulet of Lovar | 245957 | [245957-amulet-of-lovar.json](./245957-amulet-of-lovar.json) |
 | Amulet of the seven souls | 68186 | [68186-amulet-of-the-seven-souls.json](./68186-amulet-of-the-seven-souls.json) |
 | Amulet of Time: Shadow of La Rochelle | 169858 | [169858-amulet-of-time-shadow-of-la-rochelle.json](./169858-amulet-of-time-shadow-of-la-rochelle.json) |
@@ -10985,7 +10983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ancient Games Of Nations: The Royal Game Of Ur | 232286 | [232286-ancient-games-of-nations-the-royal-game-of-ur.json](./232286-ancient-games-of-nations-the-royal-game-of-ur.json) |
 | Ancient Gladiators | 187251 | [187251-ancient-gladiators.json](./187251-ancient-gladiators.json) |
 | Ancient Glory | 129129 | [129129-ancient-glory.json](./129129-ancient-glory.json) |
-| Ancient Go | 32714 | [32714-ancient-go.json](./32714-ancient-go.json) |
 | Ancient Gods | 172362 | [172362-ancient-gods.json](./172362-ancient-gods.json) |
 | Ancient Guardian | 30479 | [30479-ancient-guardian.json](./30479-ancient-guardian.json) |
 | Ancient Guardians: The Dragon | 234203 | [234203-ancient-guardians-the-dragon.json](./234203-ancient-guardians-the-dragon.json) |
@@ -11071,7 +11068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ancient Viking | 262855 | [262855-ancient-viking.json](./262855-ancient-viking.json) |
 | Ancient Villa | 325797 | [325797-ancient-villa.json](./325797-ancient-villa.json) |
 | Ancient Village 2 | 249685 | [249685-ancient-village-2.json](./249685-ancient-village-2.json) |
-| Ancient VR coaster | 32297 | [32297-ancient-vr-coaster.json](./32297-ancient-vr-coaster.json) |
 | Ancient War: Three Kingdoms | 113695 | [113695-ancient-war-three-kingdoms.json](./113695-ancient-war-three-kingdoms.json) |
 | Ancient Warfare | 83693 | [83693-ancient-warfare.json](./83693-ancient-warfare.json) |
 | Ancient Warfare 2 | 83694 | [83694-ancient-warfare-2.json](./83694-ancient-warfare-2.json) |
@@ -11187,7 +11183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Android Best Retro Lode Runner | 107043 | [107043-android-best-retro-lode-runner.json](./107043-android-best-retro-lode-runner.json) |
 | Android Helipad | 123465 | [123465-android-helipad.json](./123465-android-helipad.json) |
 | Android Hunter A | 23852 | [23852-android-hunter-a.json](./23852-android-hunter-a.json) |
-| Android John | 32276 | [32276-android-john.json](./32276-android-john.json) |
 | Android John 2.1 | 76339 | [76339-android-john-2-1.json](./76339-android-john-2-1.json) |
 | Android One: The Reactor Run | 13321 | [13321-android-one-the-reactor-run.json](./13321-android-one-the-reactor-run.json) |
 | Android Runner | 100820 | [100820-android-runner.json](./100820-android-runner.json) |
@@ -11275,7 +11270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angel Egg: This Is Not My Body | 430108 | [430108-angel-egg-this-is-not-my-body.json](./430108-angel-egg-this-is-not-my-body.json) |
 | Angel Engine | 387370 | [387370-angel-engine.json](./387370-angel-engine.json) |
 | Angel Essence | 399400 | [399400-angel-essence.json](./399400-angel-essence.json) |
-| Angel Express: Tokkyu Tenshi | 32651 | [32651-angel-express-tokkyu-tenshi.json](./32651-angel-express-tokkyu-tenshi.json) |
 | Angel Flare | 51487 | [51487-angel-flare.json](./51487-angel-flare.json) |
 | Angel Garden | 393606 | [393606-angel-garden.json](./393606-angel-garden.json) |
 | Angel Gate | 242241 | [242241-angel-gate.json](./242241-angel-gate.json) |
@@ -13164,7 +13158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Antihero | 26856 | [26856-antihero.json](./26856-antihero.json) |
 | Antihero Book Club | 51694 | [51694-antihero-book-club.json](./51694-antihero-book-club.json) |
 | Antihero: Deluxe Edition | 51712 | [51712-antihero-deluxe-edition.json](./51712-antihero-deluxe-edition.json) |
-| Antihorror | 32249 | [32249-antihorror.json](./32249-antihorror.json) |
 | Antihue | 297461 | [297461-antihue.json](./297461-antihue.json) |
 | AntiKiller | 52415 | [52415-antikiller.json](./52415-antikiller.json) |
 | AntiMatcher | 403582 | [403582-antimatcher.json](./403582-antimatcher.json) |
@@ -14030,7 +14023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apprentice of Darkness | 425806 | [425806-apprentice-of-darkness.json](./425806-apprentice-of-darkness.json) |
 | Approach Trainer | 14261 | [14261-approach-trainer.json](./14261-approach-trainer.json) |
 | Approaches | 185093 | [185093-approaches.json](./185093-approaches.json) |
-| Approaching Blocks | 32764 | [32764-approaching-blocks.json](./32764-approaching-blocks.json) |
 | Approaching Cao Army | 254773 | [254773-approaching-cao-army.json](./254773-approaching-cao-army.json) |
 | Approaching Infinity | 59586 | [59586-approaching-infinity.json](./59586-approaching-infinity.json) |
 | Approaching Infinity Survivors | 425823 | [425823-approaching-infinity-survivors.json](./425823-approaching-infinity-survivors.json) |
@@ -17930,7 +17922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aspiring Artist | 429353 | [429353-aspiring-artist.json](./429353-aspiring-artist.json) |
 | Aspiring Light | 161583 | [161583-aspiring-light.json](./161583-aspiring-light.json) |
 | Aspis | 346933 | [346933-aspis.json](./346933-aspis.json) |
-| ASRECorp | 32176 | [32176-asrecorp.json](./32176-asrecorp.json) |
 | Ass Sniffing Simulator | 398496 | [398496-ass-sniffing-simulator.json](./398496-ass-sniffing-simulator.json) |
 | Ass: Press F! | 379705 | [379705-ass-press-f.json](./379705-ass-press-f.json) |
 | Assasin Top Down | 295183 | [295183-assasin-top-down.json](./295183-assasin-top-down.json) |
@@ -18993,7 +18984,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astrocraft | 418889 | [418889-astrocraft.json](./418889-astrocraft.json) |
 | Astrocreep | 430090 | [430090-astrocreep.json](./430090-astrocreep.json) |
 | Astrodelia | 290827 | [290827-astrodelia.json](./290827-astrodelia.json) |
-| Astroderps | 32323 | [32323-astroderps.json](./32323-astroderps.json) |
 | AstroDiner Manager | 387097 | [387097-astrodiner-manager.json](./387097-astrodiner-manager.json) |
 | Astrodition | 149583 | [149583-astrodition.json](./149583-astrodition.json) |
 | Astrodle | 291592 | [291592-astrodle.json](./291592-astrodle.json) |
