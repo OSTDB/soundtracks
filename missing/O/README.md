@@ -3342,6 +3342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onimusha Soul | 63642 | [63642-onimusha-soul.json](./63642-onimusha-soul.json) |
 | Onimusha Tactics | 6526 | [6526-onimusha-tactics.json](./6526-onimusha-tactics.json) |
 | Onimusha: Blade Warriors | 10551 | [10551-onimusha-blade-warriors.json](./10551-onimusha-blade-warriors.json) |
+| Onimusha: Curtain of Darkness | 406025 | [406025-onimusha-curtain-of-darkness.json](./406025-onimusha-curtain-of-darkness.json) |
 | Onimusha: Dawn of Dreams | 11759 | [11759-onimusha-dawn-of-dreams.json](./11759-onimusha-dawn-of-dreams.json) |
 | Onimusha: Dawn of Dreams | 404056 | [404056-onimusha-dawn-of-dreams.json](./404056-onimusha-dawn-of-dreams.json) |
 | Onimusha: Warlords | 5845 | [5845-onimusha-warlords.json](./5845-onimusha-warlords.json) |
@@ -4925,6 +4926,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orrstead | 191513 | [191513-orrstead.json](./191513-orrstead.json) |
 | Ors Killing | 149346 | [149346-ors-killing.json](./149346-ors-killing.json) |
 | Orso | 390200 | [390200-orso.json](./390200-orso.json) |
+| Orson Powell: Lycanthropus | 405506 | [405506-orson-powell-lycanthropus.json](./405506-orson-powell-lycanthropus.json) |
 | Orten Was the Case | 211596 | [211596-orten-was-the-case.json](./211596-orten-was-the-case.json) |
 | Orthanc | 146634 | [146634-orthanc.json](./146634-orthanc.json) |
 | Ortharion Project | 122065 | [122065-ortharion-project.json](./122065-ortharion-project.json) |
@@ -6320,6 +6322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overbooked | 413044 | [413044-overbooked.json](./413044-overbooked.json) |
 | Overboss | 214604 | [214604-overboss.json](./214604-overboss.json) |
 | Overbowed | 189098 | [189098-overbowed.json](./189098-overbowed.json) |
+| Overburden | 431887 | [431887-overburden.json](./431887-overburden.json) |
 | Overcast - Walden and the Werewolf | 17228 | [17228-overcast-walden-and-the-werewolf.json](./17228-overcast-walden-and-the-werewolf.json) |
 | Overcast and Light Rain | 185011 | [185011-overcast-and-light-rain.json](./185011-overcast-and-light-rain.json) |
 | Overcat | 373530 | [373530-overcat.json](./373530-overcat.json) |
@@ -6618,6 +6621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overvåkerne | 338108 | [338108-overvakerne.json](./338108-overvakerne.json) |
 | Overview: Rain Echoes | 325063 | [325063-overview-rain-echoes.json](./325063-overview-rain-echoes.json) |
 | Overvoid | 419333 | [419333-overvoid.json](./419333-overvoid.json) |
+| Overvolt RC | 431865 | [431865-overvolt-rc.json](./431865-overvolt-rc.json) |
 | OverWall | 188728 | [188728-overwall.json](./188728-overwall.json) |
 | Overwatch 2: Complete Hero Collection | 261336 | [261336-overwatch-2-complete-hero-collection.json](./261336-overwatch-2-complete-hero-collection.json) |
 | Overwatch 2: Hero Collection | 261335 | [261335-overwatch-2-hero-collection.json](./261335-overwatch-2-hero-collection.json) |
