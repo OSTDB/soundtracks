@@ -13781,6 +13781,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugrats: Studio Tour | 2788 | [2788-rugrats-studio-tour.json](./2788-rugrats-studio-tour.json) |
 | Rugrats: Time Travelers | 2791 | [2791-rugrats-time-travelers.json](./2791-rugrats-time-travelers.json) |
 | Rugrats: Totally Angelica | 2789 | [2789-rugrats-totally-angelica.json](./2789-rugrats-totally-angelica.json) |
+| Rugs! | 432383 | [432383-rugs.json](./432383-rugs.json) |
 | Rúguǒ Yīshēng Zhǐ Yǒu Sān Shí Suì | 121646 | [121646-ruguo-yisheng-zhi-you-san-shi-sui.json](./121646-ruguo-yisheng-zhi-you-san-shi-sui.json) |
 | Ruh & the Glow | 178597 | [178597-ruh-and-the-glow.json](./178597-ruh-and-the-glow.json) |
 | Rui ha Tomo wo Yobu | 79650 | [79650-rui-ha-tomo-wo-yobu.json](./79650-rui-ha-tomo-wo-yobu.json) |
@@ -14619,6 +14620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runt | 392177 | [392177-runt.json](./392177-runt.json) |
 | Runt of the Litter | 27586 | [27586-runt-of-the-litter.json](./27586-runt-of-the-litter.json) |
 | Runtalis | 384117 | [384117-runtalis.json](./384117-runtalis.json) |
+| Runtime Terror | 432416 | [432416-runtime-terror.json](./432416-runtime-terror.json) |
 | RunVR | 30732 | [30732-runvr.json](./30732-runvr.json) |
 | Runway | 174345 | [174345-runway.json](./174345-runway.json) |
 | Runway | 370076 | [370076-runway.json](./370076-runway.json) |
