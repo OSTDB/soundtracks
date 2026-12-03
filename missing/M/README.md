@@ -3234,6 +3234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malzbie's Pinball Collection: Time Flight | 162736 | [162736-malzbies-pinball-collection-time-flight.json](./162736-malzbies-pinball-collection-time-flight.json) |
 | Mama | 403441 | [403441-mama.json](./403441-mama.json) |
 | Mama | 432311 | [432311-mama.json](./432311-mama.json) |
+| Mama | 432667 | [432667-mama.json](./432667-mama.json) |
 | Mama & Son: Clean House | 270447 | [270447-mama-and-son-clean-house.json](./270447-mama-and-son-clean-house.json) |
 | Mama Cabra | 341167 | [341167-mama-cabra.json](./341167-mama-cabra.json) |
 | Mama Die and Retry | 232953 | [232953-mama-die-and-retry.json](./232953-mama-die-and-retry.json) |
@@ -6100,6 +6101,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Masterpiece | 351033 | [351033-masterpiece.json](./351033-masterpiece.json) |
 | Masterpiece Malpractice | 425568 | [425568-masterpiece-malpractice.json](./425568-masterpiece-malpractice.json) |
 | Masterpiece Mansion | 209553 | [209553-masterpiece-mansion.json](./209553-masterpiece-mansion.json) |
+| Masterpiece: Restore the Gallery | 432676 | [432676-masterpiece-restore-the-gallery.json](./432676-masterpiece-restore-the-gallery.json) |
 | Masterpieced | 231543 | [231543-masterpieced.json](./231543-masterpieced.json) |
 | MasterPlan | 150888 | [150888-masterplan.json](./150888-masterplan.json) |
 | Masterplan Tycoon | 152954 | [152954-masterplan-tycoon.json](./152954-masterplan-tycoon.json) |
@@ -14010,6 +14012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MindBloc | 260004 | [260004-mindbloc.json](./260004-mindbloc.json) |
 | Mindblood Genesis | 257172 | [257172-mindblood-genesis.json](./257172-mindblood-genesis.json) |
 | Mindblower Pack | 78023 | [78023-mindblower-pack.json](./78023-mindblower-pack.json) |
+| Mindbound | 432681 | [432681-mindbound.json](./432681-mindbound.json) |
 | Mindbreak Mansion | 320038 | [320038-mindbreak-mansion.json](./320038-mindbreak-mansion.json) |
 | Mindbug Online | 261577 | [261577-mindbug-online.json](./261577-mindbug-online.json) |
 | Mindbuster | 90925 | [90925-mindbuster.json](./90925-mindbuster.json) |
@@ -19773,6 +19776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morphic Puzzle | 114636 | [114636-morphic-puzzle.json](./114636-morphic-puzzle.json) |
 | Morphicle | 60305 | [60305-morphicle.json](./60305-morphicle.json) |
 | Morphies Law | 25633 | [25633-morphies-law.json](./25633-morphies-law.json) |
+| Morphin' Angel Twinkle Heart | 432672 | [432672-morphin-angel-twinkle-heart.json](./432672-morphin-angel-twinkle-heart.json) |
 | Morphine | 26520 | [26520-morphine.json](./26520-morphine.json) |
 | Morphing | 335215 | [335215-morphing.json](./335215-morphing.json) |
 | Morphing Blocks | 428952 | [428952-morphing-blocks.json](./428952-morphing-blocks.json) |
