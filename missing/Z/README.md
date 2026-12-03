@@ -1400,6 +1400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ziggy | 157325 | [157325-ziggy.json](./157325-ziggy.json) |
 | Ziggy | 251302 | [251302-ziggy.json](./251302-ziggy.json) |
 | Ziggy | 253461 | [253461-ziggy.json](./253461-ziggy.json) |
+| Ziggy in a Balloon | 432803 | [432803-ziggy-in-a-balloon.json](./432803-ziggy-in-a-balloon.json) |
 | Ziggy Kids Racing | 246971 | [246971-ziggy-kids-racing.json](./246971-ziggy-kids-racing.json) |
 | Ziggy Putts | 58188 | [58188-ziggy-putts.json](./58188-ziggy-putts.json) |
 | Ziggy Road | 235136 | [235136-ziggy-road.json](./235136-ziggy-road.json) |
@@ -3010,6 +3011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zwölfzehn | 93186 | [93186-zwolfzehn.json](./93186-zwolfzehn.json) |
 | Zworx | 93489 | [93489-zworx.json](./93489-zworx.json) |
 | ZX Asteroids | 319602 | [319602-zx-asteroids.json](./319602-zx-asteroids.json) |
+| ZX Bomber | 401913 | [401913-zx-bomber.json](./401913-zx-bomber.json) |
 | ZX Chess II | 319524 | [319524-zx-chess-ii.json](./319524-zx-chess-ii.json) |
 | ZX Compendium | 319525 | [319525-zx-compendium.json](./319525-zx-compendium.json) |
 | ZX Spectrum Pac-Man Arcade | 281479 | [281479-zx-spectrum-pac-man-arcade.json](./281479-zx-spectrum-pac-man-arcade.json) |
