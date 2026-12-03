@@ -220,7 +220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quaantuum Strike | 336021 | [336021-quaantuum-strike.json](./336021-quaantuum-strike.json) |
 | Quack & Hatch | 347946 | [347946-quack-and-hatch.json](./347946-quack-and-hatch.json) |
 | Quack Attack | 293835 | [293835-quack-attack.json](./293835-quack-attack.json) |
-| Quack Attack 1985 | 32117 | [32117-quack-attack-1985.json](./32117-quack-attack-1985.json) |
 | Quack Attack 1985: Turbo DX Edition | 138603 | [138603-quack-attack-1985-turbo-dx-edition.json](./138603-quack-attack-1985-turbo-dx-edition.json) |
 | Quack Invasion | 244886 | [244886-quack-invasion.json](./244886-quack-invasion.json) |
 | Quack Island | 211535 | [211535-quack-island.json](./211535-quack-island.json) |
@@ -724,7 +723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qubes | 115324 | [115324-qubes.json](./115324-qubes.json) |
 | Qubes | 348943 | [348943-qubes.json](./348943-qubes.json) |
 | QubeTown | 114414 | [114414-qubetown.json](./114414-qubetown.json) |
-| Qubic | 31906 | [31906-qubic.json](./31906-qubic.json) |
 | Qubic | 388284 | [388284-qubic.json](./388284-qubic.json) |
 | Qubic 2025 Bestsellers | 393051 | [393051-qubic-2025-bestsellers.json](./393051-qubic-2025-bestsellers.json) |
 | Qubica | 381414 | [381414-qubica.json](./381414-qubica.json) |
@@ -758,6 +756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quebrantar: The Black Swamp | 315696 | [315696-quebrantar-the-black-swamp.json](./315696-quebrantar-the-black-swamp.json) |
 | Quecksilber | 245872 | [245872-quecksilber.json](./245872-quecksilber.json) |
 | Quedex | 22527 | [22527-quedex.json](./22527-quedex.json) |
+| Queen | 389090 | [389090-queen.json](./389090-queen.json) |
 | Queen Anne's Lace | 387561 | [387561-queen-annes-lace.json](./387561-queen-annes-lace.json) |
 | Queen Ant Perfume Episode 0: The Mad Love of Jack the Ripper | 339111 | [339111-queen-ant-perfume-episode-0-the-mad-love-of-jack-the-ripper.json](./339111-queen-ant-perfume-episode-0-the-mad-love-of-jack-the-ripper.json) |
 | Queen At Arms | 24617 | [24617-queen-at-arms.json](./24617-queen-at-arms.json) |
@@ -1287,6 +1286,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Carnival 2 -Meguriai Version- | 106284 | [106284-quiz-carnival-2-meguriai-version.json](./106284-quiz-carnival-2-meguriai-version.json) |
 | Quiz Challenge | 424427 | [424427-quiz-challenge.json](./424427-quiz-challenge.json) |
 | Quiz Challenge Multiplayer | 413939 | [413939-quiz-challenge-multiplayer.json](./413939-quiz-challenge-multiplayer.json) |
+| Quiz Charaokedon! Toei Tokusatsu Hero Part 1 | 387675 | [387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json](./387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json) |
+| Quiz Charaokedon! Toei Tokusatsu Hero Part 2 | 387676 | [387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json](./387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json) |
 | Quiz Climber | 94122 | [94122-quiz-climber.json](./94122-quiz-climber.json) |
 | Quiz Climber Rivals | 22923 | [22923-quiz-climber-rivals.json](./22923-quiz-climber-rivals.json) |
 | Quiz Club | 97059 | [97059-quiz-club.json](./97059-quiz-club.json) |
