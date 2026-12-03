@@ -11996,6 +11996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortiori | 374937 | [374937-fortiori.json](./374937-fortiori.json) |
 | Fortissimo | 12643 | [12643-fortissimo.json](./12643-fortissimo.json) |
 | Fortissimo FA//Akkord:Nachsten Phase | 101597 | [101597-fortissimo-fa-akkord-nachsten-phase.json](./101597-fortissimo-fa-akkord-nachsten-phase.json) |
+| Fortissimo//Akkord:Bsusvier | 402907 | [402907-fortissimo-akkord-bsusvier.json](./402907-fortissimo-akkord-bsusvier.json) |
 | Fortitude Invasion | 208273 | [208273-fortitude-invasion.json](./208273-fortitude-invasion.json) |
 | Fortitude Tower Defense | 333149 | [333149-fortitude-tower-defense.json](./333149-fortitude-tower-defense.json) |
 | Fortix | 15023 | [15023-fortix.json](./15023-fortix.json) |
