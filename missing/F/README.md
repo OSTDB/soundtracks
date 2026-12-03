@@ -886,7 +886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fairyland: Fairy Power | 30518 | [30518-fairyland-fairy-power.json](./30518-fairyland-fairy-power.json) |
 | Fairyland: Fairylines | 111367 | [111367-fairyland-fairylines.json](./111367-fairyland-fairylines.json) |
 | Fairyland: Guild | 107689 | [107689-fairyland-guild.json](./107689-fairyland-guild.json) |
-| Fairyland: Incursion | 32301 | [32301-fairyland-incursion.json](./32301-fairyland-incursion.json) |
 | Fairyland: Manuscript | 51431 | [51431-fairyland-manuscript.json](./51431-fairyland-manuscript.json) |
 | Fairyland: Merge and Magic | 227113 | [227113-fairyland-merge-and-magic.json](./227113-fairyland-merge-and-magic.json) |
 | Fairyland: Power Dice | 103473 | [103473-fairyland-power-dice.json](./103473-fairyland-power-dice.json) |
@@ -1101,7 +1100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fall of an Empire | 190278 | [190278-fall-of-an-empire.json](./190278-fall-of-an-empire.json) |
 | Fall of Bali | 224296 | [224296-fall-of-bali.json](./224296-fall-of-bali.json) |
 | Fall of castles - Battle Simulator | 115120 | [115120-fall-of-castles-battle-simulator.json](./115120-fall-of-castles-battle-simulator.json) |
-| Fall of Civilization | 32726 | [32726-fall-of-civilization.json](./32726-fall-of-civilization.json) |
 | Fall of Freya | 31993 | [31993-fall-of-freya.json](./31993-fall-of-freya.json) |
 | Fall of Gods | 240763 | [240763-fall-of-gods.json](./240763-fall-of-gods.json) |
 | Fall of Gorithia: Nym's Fate | 342597 | [342597-fall-of-gorithia-nyms-fate.json](./342597-fall-of-gorithia-nyms-fate.json) |
@@ -2275,7 +2273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fantasy Journey | 413489 | [413489-fantasy-journey.json](./413489-fantasy-journey.json) |
 | Fantasy Kingdom Defense HD | 381651 | [381651-fantasy-kingdom-defense-hd.json](./381651-fantasy-kingdom-defense-hd.json) |
 | Fantasy Kingdom Merchant Simulator | 395531 | [395531-fantasy-kingdom-merchant-simulator.json](./395531-fantasy-kingdom-merchant-simulator.json) |
-| Fantasy Kingdom Simulator | 32495 | [32495-fantasy-kingdom-simulator.json](./32495-fantasy-kingdom-simulator.json) |
 | Fantasy Kingdom: Fantasy Tiny Forest | 219290 | [219290-fantasy-kingdom-fantasy-tiny-forest.json](./219290-fantasy-kingdom-fantasy-tiny-forest.json) |
 | Fantasy Knight | 400435 | [400435-fantasy-knight.json](./400435-fantasy-knight.json) |
 | Fantasy Kommander: Eukarion Wars | 264213 | [264213-fantasy-kommander-eukarion-wars.json](./264213-fantasy-kommander-eukarion-wars.json) |
@@ -2335,7 +2332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fantasy Monster Hunt | 346683 | [346683-fantasy-monster-hunt.json](./346683-fantasy-monster-hunt.json) |
 | Fantasy Mosaics | 57350 | [57350-fantasy-mosaics.json](./57350-fantasy-mosaics.json) |
 | Fantasy Mosaics 13: Unexpected Visitor | 95579 | [95579-fantasy-mosaics-13-unexpected-visitor.json](./95579-fantasy-mosaics-13-unexpected-visitor.json) |
-| Fantasy Mosaics 14: Fourth Color | 32397 | [32397-fantasy-mosaics-14-fourth-color.json](./32397-fantasy-mosaics-14-fourth-color.json) |
 | Fantasy Mosaics 15: Ancient Land | 37428 | [37428-fantasy-mosaics-15-ancient-land.json](./37428-fantasy-mosaics-15-ancient-land.json) |
 | Fantasy Mosaics 16: Six Colors in Wonderland | 37437 | [37437-fantasy-mosaics-16-six-colors-in-wonderland.json](./37437-fantasy-mosaics-16-six-colors-in-wonderland.json) |
 | Fantasy Mosaics 17: New Palette | 38777 | [38777-fantasy-mosaics-17-new-palette.json](./38777-fantasy-mosaics-17-new-palette.json) |
@@ -3052,7 +3048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farmine Land | 325722 | [325722-farmine-land.json](./325722-farmine-land.json) |
 | Farming | 340059 | [340059-farming.json](./340059-farming.json) |
 | Farming & Supermarket: Clicker | 405610 | [405610-farming-and-supermarket-clicker.json](./405610-farming-and-supermarket-clicker.json) |
-| Farming 6-in-1 bundle | 32766 | [32766-farming-6-in-1-bundle.json](./32766-farming-6-in-1-bundle.json) |
 | Farming Adventure Double Pack: Orange Season + Garden Witch Life | 381716 | [381716-farming-adventure-double-pack-orange-season-garden-witch-life.json](./381716-farming-adventure-double-pack-orange-season-garden-witch-life.json) |
 | Farming Camp | 383138 | [383138-farming-camp.json](./383138-farming-camp.json) |
 | Farming Collection | 364100 | [364100-farming-collection.json](./364100-farming-collection.json) |
@@ -5639,7 +5634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Apex | 289268 | [289268-final-apex.json](./289268-final-apex.json) |
 | Final Approach | 18973 | [18973-final-approach.json](./18973-final-approach.json) |
 | Final Approach | 95485 | [95485-final-approach.json](./95485-final-approach.json) |
-| Final Approach: Pilot Edition | 32519 | [32519-final-approach-pilot-edition.json](./32519-final-approach-pilot-edition.json) |
 | Final Armada | 43297 | [43297-final-armada.json](./43297-final-armada.json) |
 | Final Assault | 39115 | [39115-final-assault.json](./39115-final-assault.json) |
 | Final Assault | 94615 | [94615-final-assault.json](./94615-final-assault.json) |
@@ -6507,7 +6501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finding Her | 387955 | [387955-finding-her.json](./387955-finding-her.json) |
 | Finding Home | 190252 | [190252-finding-home.json](./190252-finding-home.json) |
 | Finding Hooman | 419785 | [419785-finding-hooman.json](./419785-finding-hooman.json) |
-| Finding Hope | 32520 | [32520-finding-hope.json](./32520-finding-hope.json) |
 | Finding Ice | 214066 | [214066-finding-ice.json](./214066-finding-ice.json) |
 | Finding Jack's Treasure | 95956 | [95956-finding-jacks-treasure.json](./95956-finding-jacks-treasure.json) |
 | Finding Kathy | 151333 | [151333-finding-kathy.json](./151333-finding-kathy.json) |
@@ -10813,7 +10806,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Manager Mobile 2016 | 58378 | [58378-football-manager-mobile-2016.json](./58378-football-manager-mobile-2016.json) |
 | Football Manager Quiz | 318991 | [318991-football-manager-quiz.json](./318991-football-manager-quiz.json) |
 | Football Manager Touch 2016 | 371216 | [371216-football-manager-touch-2016.json](./371216-football-manager-touch-2016.json) |
-| Football Manager Touch 2017 | 32494 | [32494-football-manager-touch-2017.json](./32494-football-manager-touch-2017.json) |
 | Football Manager: World Cup Edition | 41003 | [41003-football-manager-world-cup-edition.json](./41003-football-manager-world-cup-edition.json) |
 | Football Master | 256954 | [256954-football-master.json](./256954-football-master.json) |
 | Football Master 2: FT9's Coming | 223938 | [223938-football-master-2-ft9s-coming.json](./223938-football-master-2-ft9s-coming.json) |
@@ -13147,7 +13139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Framed by the Yakuza | 210313 | [210313-framed-by-the-yakuza.json](./210313-framed-by-the-yakuza.json) |
 | Framed Collection: Deluxe Edition | 396833 | [396833-framed-collection-deluxe-edition.json](./396833-framed-collection-deluxe-edition.json) |
 | Framed Fear | 340953 | [340953-framed-fear.json](./340953-framed-fear.json) |
-| Framed Wings | 32528 | [32528-framed-wings.json](./32528-framed-wings.json) |
 | Frameland: A Binary Tale | 182034 | [182034-frameland-a-binary-tale.json](./182034-frameland-a-binary-tale.json) |
 | FramePerfect | 394532 | [394532-frameperfect.json](./394532-frameperfect.json) |
 | Framework Zero: Terminal Panic | 405750 | [405750-framework-zero-terminal-panic.json](./405750-framework-zero-terminal-panic.json) |
@@ -15568,7 +15559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Funfair Billionaire | 334493 | [334493-funfair-billionaire.json](./334493-funfair-billionaire.json) |
 | Funfair Party | 94861 | [94861-funfair-party.json](./94861-funfair-party.json) |
 | Funfair Party Games | 85163 | [85163-funfair-party-games.json](./85163-funfair-party-games.json) |
-| Funfair Ride Simulator 3 | 32190 | [32190-funfair-ride-simulator-3.json](./32190-funfair-ride-simulator-3.json) |
 | Funfair Ride Simulator 3: Ride Pack 1 | 227069 | [227069-funfair-ride-simulator-3-ride-pack-1.json](./227069-funfair-ride-simulator-3-ride-pack-1.json) |
 | Funfair Ride Simulator 3: Ride Pack 2 | 162273 | [162273-funfair-ride-simulator-3-ride-pack-2.json](./162273-funfair-ride-simulator-3-ride-pack-2.json) |
 | Funfair Ride Simulator 3: Ride Pack 3 | 162272 | [162272-funfair-ride-simulator-3-ride-pack-3.json](./162272-funfair-ride-simulator-3-ride-pack-3.json) |
