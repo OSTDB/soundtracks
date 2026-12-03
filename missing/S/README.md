@@ -2963,6 +2963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Say No to Rom-Coms! | 258359 | [258359-say-no-to-rom-coms.json](./258359-say-no-to-rom-coms.json) |
 | Say No! More | 126120 | [126120-say-no-more.json](./126120-say-no-more.json) |
 | Say Something Positive About | 265219 | [265219-say-something-positive-about.json](./265219-say-something-positive-about.json) |
+| Say the Magic Word | 432697 | [432697-say-the-magic-word.json](./432697-say-the-magic-word.json) |
 | Say When! | 346918 | [346918-say-when.json](./346918-say-when.json) |
 | Saya no Uta | 15830 | [15830-saya-no-uta.json](./15830-saya-no-uta.json) |
 | Saya: Immoral Labyrinth | 97993 | [97993-saya-immoral-labyrinth.json](./97993-saya-immoral-labyrinth.json) |
@@ -6898,6 +6899,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Served | 135037 | [135037-served.json](./135037-served.json) |
 | Served in Yong'an | 266474 | [266474-served-in-yongan.json](./266474-served-in-yongan.json) |
 | Served! A Gourmet Race | 104684 | [104684-served-a-gourmet-race.json](./104684-served-a-gourmet-race.json) |
+| Server Cleanup: Night Shift | 432682 | [432682-server-cleanup-night-shift.json](./432682-server-cleanup-night-shift.json) |
 | Server is Down | 138751 | [138751-server-is-down.json](./138751-server-is-down.json) |
 | Server Owner Tycoon | 211176 | [211176-server-owner-tycoon.json](./211176-server-owner-tycoon.json) |
 | Server Preserver | 177139 | [177139-server-preserver.json](./177139-server-preserver.json) |
@@ -11361,6 +11363,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shu's Misfortune | 157396 | [157396-shus-misfortune.json](./157396-shus-misfortune.json) |
 | Shubada! | 120228 | [120228-shubada.json](./120228-shubada.json) |
 | Shubibinman Zero | 94064 | [94064-shubibinman-zero.json](./94064-shubibinman-zero.json) |
+| Shuck | 432671 | [432671-shuck.json](./432671-shuck.json) |
 | Shudder | 107997 | [107997-shudder.json](./107997-shudder.json) |
 | ShudderStep | 247787 | [247787-shudderstep.json](./247787-shudderstep.json) |
 | Shudu | 247017 | [247017-shudu.json](./247017-shudu.json) |
@@ -19691,6 +19694,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Something in the Water | 160285 | [160285-something-in-the-water.json](./160285-something-in-the-water.json) |
 | Something In The Well | 266749 | [266749-something-in-the-well.json](./266749-something-in-the-well.json) |
 | Something in the Woods | 261263 | [261263-something-in-the-woods.json](./261263-something-in-the-woods.json) |
+| Something Is in Your Closet | 432678 | [432678-something-is-in-your-closet.json](./432678-something-is-in-your-closet.json) |
 | Something Is Off | 429718 | [429718-something-is-off.json](./429718-something-is-off.json) |
 | Something is Weird | 342005 | [342005-something-is-weird.json](./342005-something-is-weird.json) |
 | Something is Wrong | 114841 | [114841-something-is-wrong.json](./114841-something-is-wrong.json) |
@@ -27457,6 +27461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stacker | 228667 | [228667-stacker.json](./228667-stacker.json) |
 | Stacker | 75715 | [75715-stacker.json](./75715-stacker.json) |
 | Stacker Puzzle | 163516 | [163516-stacker-puzzle.json](./163516-stacker-puzzle.json) |
+| Stacker: Tidy Up the Game Store | 432677 | [432677-stacker-tidy-up-the-game-store.json](./432677-stacker-tidy-up-the-game-store.json) |
 | Stackflow | 361687 | [361687-stackflow.json](./361687-stackflow.json) |
 | StackHoops | 244698 | [244698-stackhoops.json](./244698-stackhoops.json) |
 | Stacking | 4851 | [4851-stacking.json](./4851-stacking.json) |
@@ -39698,6 +39703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survival Of Exon | 293599 | [293599-survival-of-exon.json](./293599-survival-of-exon.json) |
 | Survival of Primitive | 214021 | [214021-survival-of-primitive.json](./214021-survival-of-primitive.json) |
 | Survival of Runt | 392233 | [392233-survival-of-runt.json](./392233-survival-of-runt.json) |
+| Survival of the Smartest | 432685 | [432685-survival-of-the-smartest.json](./432685-survival-of-the-smartest.json) |
 | Survival on a Deserted Island | 265134 | [265134-survival-on-a-deserted-island.json](./265134-survival-on-a-deserted-island.json) |
 | Survival on Amazonia | 167931 | [167931-survival-on-amazonia.json](./167931-survival-on-amazonia.json) |
 | Survival on Raft | 86804 | [86804-survival-on-raft.json](./86804-survival-on-raft.json) |
