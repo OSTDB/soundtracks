@@ -1051,6 +1051,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mage Math | 122060 | [122060-mage-math.json](./122060-mage-math.json) |
 | Mage Mayhem | 256102 | [256102-mage-mayhem.json](./256102-mage-mayhem.json) |
 | Mage Mountain | 149726 | [149726-mage-mountain.json](./149726-mage-mountain.json) |
+| Mage no Higekitan | 394060 | [394060-mage-no-higekitan.json](./394060-mage-no-higekitan.json) |
+| Mage no Ingaroku | 394061 | [394061-mage-no-ingaroku.json](./394061-mage-no-ingaroku.json) |
+| Mage no Tenseiroku | 394063 | [394063-mage-no-tenseiroku.json](./394063-mage-no-tenseiroku.json) |
 | Mage Noir | 199439 | [199439-mage-noir.json](./199439-mage-noir.json) |
 | Mage of Tempest Castle | 371352 | [371352-mage-of-tempest-castle.json](./371352-mage-of-tempest-castle.json) |
 | Mage of the Olekta Desert | 159760 | [159760-mage-of-the-olekta-desert.json](./159760-mage-of-the-olekta-desert.json) |
@@ -1293,6 +1296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Flute | 33643 | [33643-magic-flute.json](./33643-magic-flute.json) |
 | Magic Fly | 15253 | [15253-magic-fly.json](./15253-magic-fly.json) |
 | Magic Force | 265100 | [265100-magic-force.json](./265100-magic-force.json) |
+| Magic Forest | 394536 | [394536-magic-forest.json](./394536-magic-forest.json) |
 | Magic Forest | 56614 | [56614-magic-forest.json](./56614-magic-forest.json) |
 | Magic Forest Escape | 315647 | [315647-magic-forest-escape.json](./315647-magic-forest-escape.json) |
 | Magic Forest Escape 2 | 315653 | [315653-magic-forest-escape-2.json](./315653-magic-forest-escape-2.json) |
@@ -3001,6 +3005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Make-Up Touch 2 | 98831 | [98831-make-up-touch-2.json](./98831-make-up-touch-2.json) |
 | MakeBridge | 93438 | [93438-makebridge.json](./93438-makebridge.json) |
 | Maken Shao: Demon Sword | 43421 | [43421-maken-shao-demon-sword.json](./43421-maken-shao-demon-sword.json) |
+| Maken Shao: Demon Sword - First Press Limited Edition | 392493 | [392493-maken-shao-demon-sword-first-press-limited-edition.json](./392493-maken-shao-demon-sword-first-press-limited-edition.json) |
 | Maken X | 46378 | [46378-maken-x.json](./46378-maken-x.json) |
 | Maken-shi Sara | 189001 | [189001-maken-shi-sara.json](./189001-maken-shi-sara.json) |
 | Makenines | 110254 | [110254-makenines.json](./110254-makenines.json) |
@@ -3487,6 +3492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mandragora: Whispers of the Witch Tree - Update 1.6 | 358275 | [358275-mandragora-whispers-of-the-witch-tree-update-1-6.json](./358275-mandragora-whispers-of-the-witch-tree-update-1-6.json) |
 | Mandragore | 13013 | [13013-mandragore.json](./13013-mandragore.json) |
 | Mandrake | 348298 | [348298-mandrake.json](./348298-mandrake.json) |
+| Mandrake 1 | 392726 | [392726-mandrake-1.json](./392726-mandrake-1.json) |
 | Mandrake Boys | 202398 | [202398-mandrake-boys.json](./202398-mandrake-boys.json) |
 | Mandrake Girls: Garden of Secret | 202399 | [202399-mandrake-girls-garden-of-secret.json](./202399-mandrake-girls-garden-of-secret.json) |
 | Mandrake Phantasy | 183300 | [183300-mandrake-phantasy.json](./183300-mandrake-phantasy.json) |
@@ -5792,6 +5798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mass Mayhem 2099 A.D. | 394147 | [394147-mass-mayhem-2099-a-d.json](./394147-mass-mayhem-2099-a-d.json) |
 | Mass Mayhem 3 | 393904 | [393904-mass-mayhem-3.json](./393904-mass-mayhem-3.json) |
 | Mass Mayhem 4 | 337228 | [337228-mass-mayhem-4.json](./337228-mass-mayhem-4.json) |
+| Mass Mayhem: Extra Bloody Zombie Apocalypse | 393906 | [393906-mass-mayhem-extra-bloody-zombie-apocalypse.json](./393906-mass-mayhem-extra-bloody-zombie-apocalypse.json) |
 | Mass Murderer | 421398 | [421398-mass-murderer.json](./421398-mass-murderer.json) |
 | Mass Plus | 126576 | [126576-mass-plus.json](./126576-mass-plus.json) |
 | Mass Vector | 34260 | [34260-mass-vector.json](./34260-mass-vector.json) |
@@ -12906,6 +12913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Midnight Heaven | 244728 | [244728-midnight-heaven.json](./244728-midnight-heaven.json) |
 | Midnight Heist | 184953 | [184953-midnight-heist.json](./184953-midnight-heist.json) |
 | Midnight Heist | 254432 | [254432-midnight-heist.json](./254432-midnight-heist.json) |
+| Midnight Hold'em Poker | 394260 | [394260-midnight-holdem-poker.json](./394260-midnight-holdem-poker.json) |
 | Midnight Horde | 240657 | [240657-midnight-horde.json](./240657-midnight-horde.json) |
 | Midnight Horror School | 292834 | [292834-midnight-horror-school.json](./292834-midnight-horror-school.json) |
 | Midnight Hunter | 101748 | [101748-midnight-hunter.json](./101748-midnight-hunter.json) |
@@ -19689,6 +19697,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moribund Gold: A Pirate Adventure | 401054 | [401054-moribund-gold-a-pirate-adventure.json](./401054-moribund-gold-a-pirate-adventure.json) |
 | Moribunderland | 183964 | [183964-moribunderland.json](./183964-moribunderland.json) |
 | Morigami | 260613 | [260613-morigami.json](./260613-morigami.json) |
+| MoriHime Live&Rock! | 431727 | [431727-morihime-live-and-rock.json](./431727-morihime-live-and-rock.json) |
 | Moriko Kyouhaku Jiken | 130570 | [130570-moriko-kyouhaku-jiken.json](./130570-moriko-kyouhaku-jiken.json) |
 | Morikomori Life | 262977 | [262977-morikomori-life.json](./262977-morikomori-life.json) |
 | Morimens | 309816 | [309816-morimens.json](./309816-morimens.json) |
@@ -25048,6 +25057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Crypt | 261520 | [261520-mystery-crypt.json](./261520-mystery-crypt.json) |
 | Mystery Detective Adventure | 308509 | [308509-mystery-detective-adventure.json](./308509-mystery-detective-adventure.json) |
 | Mystery Detective Adventure 2 | 417924 | [417924-mystery-detective-adventure-2.json](./417924-mystery-detective-adventure-2.json) |
+| Mystery Digger: Definitive Edition | 427246 | [427246-mystery-digger-definitive-edition.json](./427246-mystery-digger-definitive-edition.json) |
 | Mystery Dungeon | 200184 | [200184-mystery-dungeon.json](./200184-mystery-dungeon.json) |
 | Mystery Dungeon: Shiren the Wanderer | 78341 | [78341-mystery-dungeon-shiren-the-wanderer.json](./78341-mystery-dungeon-shiren-the-wanderer.json) |
 | Mystery Eater 2nd! | 82215 | [82215-mystery-eater-2nd.json](./82215-mystery-eater-2nd.json) |
