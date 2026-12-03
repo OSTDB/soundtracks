@@ -720,6 +720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kamikomori | 358504 | [358504-kamikomori.json](./358504-kamikomori.json) |
 | Kamikuishiki-mura Monogatari | 130768 | [130768-kamikuishiki-mura-monogatari.json](./130768-kamikuishiki-mura-monogatari.json) |
 | Kamikura Hina no Himitsu: Gohoubi ha Watashi no Karada | 396484 | [396484-kamikura-hina-no-himitsu-gohoubi-ha-watashi-no-karada.json](./396484-kamikura-hina-no-himitsu-gohoubi-ha-watashi-no-karada.json) |
+| Kamila's Masochist Meets the Sadist | 401579 | [401579-kamilas-masochist-meets-the-sadist.json](./401579-kamilas-masochist-meets-the-sadist.json) |
 | Kamila's Masochistic Game | 401577 | [401577-kamilas-masochistic-game.json](./401577-kamilas-masochistic-game.json) |
 | Kamila's Sadist Meets the Pacifists | 401580 | [401580-kamilas-sadist-meets-the-pacifists.json](./401580-kamilas-sadist-meets-the-pacifists.json) |
 | Kamile VR | 121527 | [121527-kamile-vr.json](./121527-kamile-vr.json) |
@@ -6972,6 +6973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kunai Master | 224024 | [224024-kunai-master.json](./224024-kunai-master.json) |
 | Kunai Strike | 203557 | [203557-kunai-strike.json](./203557-kunai-strike.json) |
 | Kundara: Art of Cards | 381311 | [381311-kundara-art-of-cards.json](./381311-kundara-art-of-cards.json) |
+| Kunekkuneccho | 402160 | [402160-kunekkuneccho.json](./402160-kunekkuneccho.json) |
 | Kung Foo! | 91469 | [91469-kung-foo.json](./91469-kung-foo.json) |
 | Kung Food | 12365 | [12365-kung-food.json](./12365-kung-food.json) |
 | Kung Fu | 214458 | [214458-kung-fu.json](./214458-kung-fu.json) |
