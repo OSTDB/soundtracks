@@ -9560,6 +9560,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave | 62500 | [62500-grave.json](./62500-grave.json) |
 | Grave | 7411 | [7411-grave.json](./7411-grave.json) |
 | Grave Apologies | 137137 | [137137-grave-apologies.json](./137137-grave-apologies.json) |
+| Grave Bros | 432662 | [432662-grave-bros.json](./432662-grave-bros.json) |
 | Grave Complex | 148087 | [148087-grave-complex.json](./148087-grave-complex.json) |
 | Grave Danger | 26585 | [26585-grave-danger.json](./26585-grave-danger.json) |
 | Grave Danger: Ultimate Edition | 84531 | [84531-grave-danger-ultimate-edition.json](./84531-grave-danger-ultimate-edition.json) |
@@ -10669,6 +10670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
 | Gridiron Fight | 39731 | [39731-gridiron-fight.json](./39731-gridiron-fight.json) |
 | Gridiron Football League | 416118 | [416118-gridiron-football-league.json](./416118-gridiron-football-league.json) |
+| Gridiron Gore | 432712 | [432712-gridiron-gore.json](./432712-gridiron-gore.json) |
 | Gridiron Masters '98 | 401535 | [401535-gridiron-masters-98.json](./401535-gridiron-masters-98.json) |
 | Gridiron Solitaire | 16885 | [16885-gridiron-solitaire.json](./16885-gridiron-solitaire.json) |
 | Gridiron Thunder | 51171 | [51171-gridiron-thunder.json](./51171-gridiron-thunder.json) |
@@ -11430,6 +11432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Groundhog Life | 183241 | [183241-groundhog-life.json](./183241-groundhog-life.json) |
 | GroundInFlames | 431617 | [431617-groundinflames.json](./431617-groundinflames.json) |
 | Groundless | 105455 | [105455-groundless.json](./105455-groundless.json) |
+| Groundmend: Last Bot on Earth | 432674 | [432674-groundmend-last-bot-on-earth.json](./432674-groundmend-last-bot-on-earth.json) |
 | Grounds of Glory | 114873 | [114873-grounds-of-glory.json](./114873-grounds-of-glory.json) |
 | Groundskeeper | 183402 | [183402-groundskeeper.json](./183402-groundskeeper.json) |
 | Groundskeeper | 399329 | [399329-groundskeeper.json](./399329-groundskeeper.json) |
