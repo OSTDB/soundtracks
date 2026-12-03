@@ -8403,6 +8403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lonely Troops Collection | 53304 | [53304-lonely-troops-collection.json](./53304-lonely-troops-collection.json) |
 | Lonely Turret 2 | 267029 | [267029-lonely-turret-2.json](./267029-lonely-turret-2.json) |
 | Lonely Vietnam | 401600 | [401600-lonely-vietnam.json](./401600-lonely-vietnam.json) |
+| Lonely Vietnam 2nd Episode: Alone in Dark | 401601 | [401601-lonely-vietnam-2nd-episode-alone-in-dark.json](./401601-lonely-vietnam-2nd-episode-alone-in-dark.json) |
 | Lonely Vietnam 3: Sweet Revenge | 401603 | [401603-lonely-vietnam-3-sweet-revenge.json](./401603-lonely-vietnam-3-sweet-revenge.json) |
 | Lonely White | 212993 | [212993-lonely-white.json](./212993-lonely-white.json) |
 | Lonely Wolf Treat | 95919 | [95919-lonely-wolf-treat.json](./95919-lonely-wolf-treat.json) |
