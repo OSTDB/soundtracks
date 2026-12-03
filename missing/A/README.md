@@ -4516,6 +4516,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventure with Firefly | 220545 | [220545-adventure-with-firefly.json](./220545-adventure-with-firefly.json) |
 | Adventure with the Goddess | 231195 | [231195-adventure-with-the-goddess.json](./231195-adventure-with-the-goddess.json) |
 | Adventure Word: Around the World | 275890 | [275890-adventure-word-around-the-world.json](./275890-adventure-word-around-the-world.json) |
+| Adventure Workshop 4th-6th Grade | 406759 | [406759-adventure-workshop-4th-6th-grade.json](./406759-adventure-workshop-4th-6th-grade.json) |
 | Adventure Workshop 4th-6th Grade 5th Edition | 72114 | [72114-adventure-workshop-4th-6th-grade-5th-edition.json](./72114-adventure-workshop-4th-6th-grade-5th-edition.json) |
 | Adventure Xpress | 60717 | [60717-adventure-xpress.json](./60717-adventure-xpress.json) |
 | Adventure XT | 84125 | [84125-adventure-xt.json](./84125-adventure-xt.json) |
@@ -5070,6 +5071,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aethernaut | 136660 | [136660-aethernaut.json](./136660-aethernaut.json) |
 | AetherShot | 318055 | [318055-aethershot.json](./318055-aethershot.json) |
 | Aetherspace | 44089 | [44089-aetherspace.json](./44089-aetherspace.json) |
+| Aetherweaver: Rune Odyssey | 404955 | [404955-aetherweaver-rune-odyssey.json](./404955-aetherweaver-rune-odyssey.json) |
 | Aethris: Into the Unknown | 426763 | [426763-aethris-into-the-unknown.json](./426763-aethris-into-the-unknown.json) |
 | Aethyr | 142476 | [142476-aethyr.json](./142476-aethyr.json) |
 | Aetolia | 122895 | [122895-aetolia.json](./122895-aetolia.json) |
@@ -13667,6 +13669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apex Swoop: Card Game | 426128 | [426128-apex-swoop-card-game.json](./426128-apex-swoop-card-game.json) |
 | Apex Swoop: Card Game - Space Aliens Pack | 426136 | [426136-apex-swoop-card-game-space-aliens-pack.json](./426136-apex-swoop-card-game-space-aliens-pack.json) |
 | Apex Tournament | 76385 | [76385-apex-tournament.json](./76385-apex-tournament.json) |
+| Apex-07 | 431880 | [431880-apex-07.json](./431880-apex-07.json) |
 | Apexaris Tower | 313558 | [313558-apexaris-tower.json](./313558-apexaris-tower.json) |
 | Apez | 74150 | [74150-apez.json](./74150-apez.json) |
 | Aphantasia | 379921 | [379921-aphantasia.json](./379921-aphantasia.json) |
