@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-03T07:35:55.375Z",
-  "total_soundtracks": 4020,
+  "generated_at": "2026-12-03T08:25:56.678Z",
+  "total_soundtracks": 4021,
   "games": [
     {
       "igdb_id": 292844,
@@ -5432,6 +5432,20 @@
           "album_name": "《黑神话：悟空》游戏音乐精选集（Black Myth: Wukong Soundtrack Selection）",
           "spotify_url": "https://open.spotify.com/album/0tdZ4l3vrAbRFcCT7B4kmY",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 31911,
+      "game_name": "Black Sand Drift",
+      "game_url": "https://ostdb.net/games/black-sand-drift",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736063b80e21f597cd3764a743",
+      "albums": [
+        {
+          "album_name": "Black Sand Drift (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/669khnlrniiORM75QXst2O",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
