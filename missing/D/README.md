@@ -2746,6 +2746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Das Boot | 311321 | [311321-das-boot.json](./311321-das-boot.json) |
 | Das Boot: German U-Boat Simulation | 14332 | [14332-das-boot-german-u-boat-simulation.json](./14332-das-boot-german-u-boat-simulation.json) |
 | Das Erbe | 86037 | [86037-das-erbe.json](./86037-das-erbe.json) |
+| Das Felleisen | 405480 | [405480-das-felleisen.json](./405480-das-felleisen.json) |
 | Das Geheimnis der Ägyptischen Mumie | 92285 | [92285-das-geheimnis-der-agyptischen-mumie.json](./92285-das-geheimnis-der-agyptischen-mumie.json) |
 | Das Geheimnis der Happy Hippo-Insel | 130607 | [130607-das-geheimnis-der-happy-hippo-insel.json](./130607-das-geheimnis-der-happy-hippo-insel.json) |
 | Das Geheimnis von Lakeshore | 265381 | [265381-das-geheimnis-von-lakeshore.json](./265381-das-geheimnis-von-lakeshore.json) |
@@ -4415,6 +4416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Orbit | 429874 | [429874-dead-orbit.json](./429874-dead-orbit.json) |
 | Dead Outbreak | 274113 | [274113-dead-outbreak.json](./274113-dead-outbreak.json) |
 | Dead Paradise | 294637 | [294637-dead-paradise.json](./294637-dead-paradise.json) |
+| Dead Paradise | 404245 | [404245-dead-paradise.json](./404245-dead-paradise.json) |
 | Dead Paradise 2 | 404248 | [404248-dead-paradise-2.json](./404248-dead-paradise-2.json) |
 | Dead Paradise 3 | 404358 | [404358-dead-paradise-3.json](./404358-dead-paradise-3.json) |
 | Dead Paradise 4 | 404385 | [404385-dead-paradise-4.json](./404385-dead-paradise-4.json) |
@@ -6872,6 +6874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deja Vu | 149779 | [149779-deja-vu.json](./149779-deja-vu.json) |
 | Deja Vu | 229690 | [229690-deja-vu.json](./229690-deja-vu.json) |
 | Déjà Vu | 193653 | [193653-deja-vu.json](./193653-deja-vu.json) |
+| Déjà Vu | 405508 | [405508-deja-vu.json](./405508-deja-vu.json) |
 | Deja Vu 2: Lost in Las Vegas!! | 12418 | [12418-deja-vu-2-lost-in-las-vegas.json](./12418-deja-vu-2-lost-in-las-vegas.json) |
 | Déjà Vu I | 310192 | [310192-deja-vu-i.json](./310192-deja-vu-i.json) |
 | Déjà Vu I & II: The Casebooks of Ace Harding | 49895 | [49895-deja-vu-i-and-ii-the-casebooks-of-ace-harding.json](./49895-deja-vu-i-and-ii-the-casebooks-of-ace-harding.json) |
@@ -8566,6 +8569,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desmond's Dungeon | 294474 | [294474-desmonds-dungeon.json](./294474-desmonds-dungeon.json) |
 | Desohunter | 156524 | [156524-desohunter.json](./156524-desohunter.json) |
 | Desol | 401333 | [401333-desol.json](./401333-desol.json) |
+| Desolara RPG | 431254 | [431254-desolara-rpg.json](./431254-desolara-rpg.json) |
 | Desolate City: Last Show | 277440 | [277440-desolate-city-last-show.json](./277440-desolate-city-last-show.json) |
 | Desolate City: The Bloody Dawn | 140134 | [140134-desolate-city-the-bloody-dawn.json](./140134-desolate-city-the-bloody-dawn.json) |
 | Desolate City: The Bloody Dawn - Enhanced Edition | 113731 | [113731-desolate-city-the-bloody-dawn-enhanced-edition.json](./113731-desolate-city-the-bloody-dawn-enhanced-edition.json) |
@@ -9273,6 +9277,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deutschland sucht den Superstar | 130904 | [130904-deutschland-sucht-den-superstar.json](./130904-deutschland-sucht-den-superstar.json) |
 | Deutschlands Brettspiele | 144427 | [144427-deutschlands-brettspiele.json](./144427-deutschlands-brettspiele.json) |
 | Deutschlands Kartenspiele | 144428 | [144428-deutschlands-kartenspiele.json](./144428-deutschlands-kartenspiele.json) |
+| Deux pages avant la fin du monde | 405655 | [405655-deux-pages-avant-la-fin-du-monde.json](./405655-deux-pages-avant-la-fin-du-monde.json) |
 | Dev Guy | 35720 | [35720-dev-guy.json](./35720-dev-guy.json) |
 | Dev Inc | 152835 | [152835-dev-inc.json](./152835-dev-inc.json) |
 | Dev_Hell | 244583 | [244583-dev-hell.json](./244583-dev-hell.json) |
@@ -14872,6 +14877,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donkey Kong Country 3: Dixie Kong's Double Trouble! | 1094 | [1094-donkey-kong-country-3-dixie-kongs-double-trouble.json](./1094-donkey-kong-country-3-dixie-kongs-double-trouble.json) |
 | Donkey Kong Country 3: Tag Team Trouble | 162834 | [162834-donkey-kong-country-3-tag-team-trouble.json](./162834-donkey-kong-country-3-tag-team-trouble.json) |
 | Donkey Kong Country 4 | 186648 | [186648-donkey-kong-country-4.json](./186648-donkey-kong-country-4.json) |
+| Donkey Kong Country 4: The DK Bay | 431876 | [431876-donkey-kong-country-4-the-dk-bay.json](./431876-donkey-kong-country-4-the-dk-bay.json) |
 | Donkey Kong Country Mania | 162831 | [162831-donkey-kong-country-mania.json](./162831-donkey-kong-country-mania.json) |
 | Donkey Kong Country Mirrored | 350715 | [350715-donkey-kong-country-mirrored.json](./350715-donkey-kong-country-mirrored.json) |
 | Donkey Kong Country NES Edition | 338803 | [338803-donkey-kong-country-nes-edition.json](./338803-donkey-kong-country-nes-edition.json) |
@@ -15820,6 +15826,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dos-Plan | 271105 | [271105-dos-plan.json](./271105-dos-plan.json) |
 | DOS: Steve Pardo | 289828 | [289828-dos-steve-pardo.json](./289828-dos-steve-pardo.json) |
 | Dose of Order: Pharmacy Tidy Up | 429112 | [429112-dose-of-order-pharmacy-tidy-up.json](./429112-dose-of-order-pharmacy-tidy-up.json) |
+| Dose Rate | 431861 | [431861-dose-rate.json](./431861-dose-rate.json) |
 | Dose Response | 217458 | [217458-dose-response.json](./217458-dose-response.json) |
 | Doshin the Giant | 3894 | [3894-doshin-the-giant.json](./3894-doshin-the-giant.json) |
 | Doshin the Giant 1 | 159279 | [159279-doshin-the-giant-1.json](./159279-doshin-the-giant-1.json) |
