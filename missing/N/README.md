@@ -2420,6 +2420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nekoroid | 152144 | [152144-nekoroid.json](./152144-nekoroid.json) |
 | Nekosan | 217614 | [217614-nekosan.json](./217614-nekosan.json) |
 | NekoSpin | 330095 | [330095-nekospin.json](./330095-nekospin.json) |
+| Nekotcha | 402023 | [402023-nekotcha.json](./402023-nekotcha.json) |
 | Nekoto | 296594 | [296594-nekoto.json](./296594-nekoto.json) |
 | Nekour | 138501 | [138501-nekour.json](./138501-nekour.json) |
 | Nekowater | 274034 | [274034-nekowater.json](./274034-nekowater.json) |
@@ -3776,6 +3777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Outbreak | 33729 | [33729-new-outbreak.json](./33729-new-outbreak.json) |
 | New Path 1: Adventure or Normality? | 124237 | [124237-new-path-1-adventure-or-normality.json](./124237-new-path-1-adventure-or-normality.json) |
 | New Planets | 128249 | [128249-new-planets.json](./128249-new-planets.json) |
+| New Pocket Boy: Kyouryuu Park | 402042 | [402042-new-pocket-boy-kyouryuu-park.json](./402042-new-pocket-boy-kyouryuu-park.json) |
 | New Pokémon Snap | 135142 | [135142-new-pokemon-snap.json](./135142-new-pokemon-snap.json) |
 | New Quest: Don't Get Bored! | 178943 | [178943-new-quest-dont-get-bored.json](./178943-new-quest-dont-get-bored.json) |
 | New Rally-X | 18621 | [18621-new-rally-x.json](./18621-new-rally-x.json) |
