@@ -673,6 +673,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saiki Kusuo no Psi Nan: Shijou Psi Dai no Psi Nan!? | 136888 | [136888-saiki-kusuo-no-psi-nan-shijou-psi-dai-no-psi-nan.json](./136888-saiki-kusuo-no-psi-nan-shijou-psi-dai-no-psi-nan.json) |
 | Saikin Koi Shiteru? | 123410 | [123410-saikin-koi-shiteru.json](./123410-saikin-koi-shiteru.json) |
 | Saikin MMO | 306083 | [306083-saikin-mmo.json](./306083-saikin-mmo.json) |
+| Saikin, Shinkin wo Manabu RPG | 405259 | [405259-saikin-shinkin-wo-manabu-rpg.json](./405259-saikin-shinkin-wo-manabu-rpg.json) |
 | Saikiri | 396610 | [396610-saikiri.json](./396610-saikiri.json) |
 | Saikko-nee to Death Game | 301025 | [301025-saikko-nee-to-death-game.json](./301025-saikko-nee-to-death-game.json) |
 | Saiko no Sutoka | 141288 | [141288-saiko-no-sutoka.json](./141288-saiko-no-sutoka.json) |
@@ -28160,6 +28161,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Revenge X: Discord Star Adventure | 285681 | [285681-star-revenge-x-discord-star-adventure.json](./285681-star-revenge-x-discord-star-adventure.json) |
 | Star Reverie | 424173 | [424173-star-reverie.json](./424173-star-reverie.json) |
 | Star Rider | 24012 | [24012-star-rider.json](./24012-star-rider.json) |
+| Star Rider | 405481 | [405481-star-rider.json](./405481-star-rider.json) |
 | Star Rift Saga | 223251 | [223251-star-rift-saga.json](./223251-star-rift-saga.json) |
 | Star Ring | 295927 | [295927-star-ring.json](./295927-star-ring.json) |
 | Star Rising | 353391 | [353391-star-rising.json](./353391-star-rising.json) |
