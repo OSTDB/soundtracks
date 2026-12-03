@@ -7322,6 +7322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KWRPGII | 323969 | [323969-kwrpgii.json](./323969-kwrpgii.json) |
 | KWRPGIII | 323922 | [323922-kwrpgiii.json](./323922-kwrpgiii.json) |
 | Kwun Tong | 330666 | [330666-kwun-tong.json](./330666-kwun-tong.json) |
+| Ký Ức Di Sản | 432485 | [432485-ky-uc-di-san.json](./432485-ky-uc-di-san.json) |
 | Kya: Dark Lineage | 22283 | [22283-kya-dark-lineage.json](./22283-kya-dark-lineage.json) |
 | Kyatto Ninden Teyandee | 24480 | [24480-kyatto-ninden-teyandee.json](./24480-kyatto-ninden-teyandee.json) |
 | Kyber Knights | 126927 | [126927-kyber-knights.json](./126927-kyber-knights.json) |
