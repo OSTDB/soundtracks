@@ -2514,7 +2514,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darkness and a Crowd | 44250 | [44250-darkness-and-a-crowd.json](./44250-darkness-and-a-crowd.json) |
 | Darkness and Fear: Eerie Shadows | 271658 | [271658-darkness-and-fear-eerie-shadows.json](./271658-darkness-and-fear-eerie-shadows.json) |
 | Darkness and Flame | 291651 | [291651-darkness-and-flame.json](./291651-darkness-and-flame.json) |
-| Darkness and Flame: Born of Fire | 31292 | [31292-darkness-and-flame-born-of-fire.json](./31292-darkness-and-flame-born-of-fire.json) |
 | Darkness and Flame: Born of Fire - Collector's Edition | 417842 | [417842-darkness-and-flame-born-of-fire-collectors-edition.json](./417842-darkness-and-flame-born-of-fire-collectors-edition.json) |
 | Darkness and Flame: Enemy in Reflection | 127207 | [127207-darkness-and-flame-enemy-in-reflection.json](./127207-darkness-and-flame-enemy-in-reflection.json) |
 | Darkness and Flame: Enemy in Reflection - Collector's Edition | 417843 | [417843-darkness-and-flame-enemy-in-reflection-collectors-edition.json](./417843-darkness-and-flame-enemy-in-reflection-collectors-edition.json) |
@@ -12156,7 +12155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disney Illusion Island: Mystery in Monoth | 306161 | [306161-disney-illusion-island-mystery-in-monoth.json](./306161-disney-illusion-island-mystery-in-monoth.json) |
 | Disney Infinity | 300594 | [300594-disney-infinity.json](./300594-disney-infinity.json) |
 | Disney Infinity 2.0 Spider-Man Playset | 263922 | [263922-disney-infinity-2-0-spider-man-playset.json](./263922-disney-infinity-2-0-spider-man-playset.json) |
-| Disney Infinity 2.0: Gold Edition | 30978 | [30978-disney-infinity-2-0-gold-edition.json](./30978-disney-infinity-2-0-gold-edition.json) |
 | Disney Infinity 2.0: Marvel Super Heroes | 17818 | [17818-disney-infinity-2-0-marvel-super-heroes.json](./17818-disney-infinity-2-0-marvel-super-heroes.json) |
 | Disney Infinity 3.0 | 11083 | [11083-disney-infinity-3-0.json](./11083-disney-infinity-3-0.json) |
 | Disney Infinity 4.0 | 240940 | [240940-disney-infinity-4-0.json](./240940-disney-infinity-4-0.json) |
@@ -12768,7 +12766,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divergence | 262279 | [262279-divergence.json](./262279-divergence.json) |
 | Divergence | 276673 | [276673-divergence.json](./276673-divergence.json) |
 | Divergence: Fracture | 422530 | [422530-divergence-fracture.json](./422530-divergence-fracture.json) |
-| Divergence: Year Zero | 31287 | [31287-divergence-year-zero.json](./31287-divergence-year-zero.json) |
 | Divergences | 356267 | [356267-divergences.json](./356267-divergences.json) |
 | Divergences of Darkness Rework | 418975 | [418975-divergences-of-darkness-rework.json](./418975-divergences-of-darkness-rework.json) |
 | Divergent Shift | 85095 | [85095-divergent-shift.json](./85095-divergent-shift.json) |
@@ -14135,7 +14132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dolphin Swim | 116737 | [116737-dolphin-swim.json](./116737-dolphin-swim.json) |
 | Dolphin Trainer | 269739 | [269739-dolphin-trainer.json](./269739-dolphin-trainer.json) |
 | Dolphin Trainer VR | 156946 | [156946-dolphin-trainer-vr.json](./156946-dolphin-trainer-vr.json) |
-| Dolphin Up | 31155 | [31155-dolphin-up.json](./31155-dolphin-up.json) |
 | Dolphin Wave | 212640 | [212640-dolphin-wave.json](./212640-dolphin-wave.json) |
 | Dolphin's Dream | 74704 | [74704-dolphins-dream.json](./74704-dolphins-dream.json) |
 | Dolphins-Cyborgs and open space | 81756 | [81756-dolphins-cyborgs-and-open-space.json](./81756-dolphins-cyborgs-and-open-space.json) |
@@ -17371,7 +17367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon King: The Fighting Game | 184099 | [184099-dragon-king-the-fighting-game.json](./184099-dragon-king-the-fighting-game.json) |
 | Dragon Kingdom | 182277 | [182277-dragon-kingdom.json](./182277-dragon-kingdom.json) |
 | Dragon Kingdom | 312637 | [312637-dragon-kingdom.json](./312637-dragon-kingdom.json) |
-| Dragon Kingdom War | 30961 | [30961-dragon-kingdom-war.json](./30961-dragon-kingdom-war.json) |
 | Dragon Kingdom War: Deluxe Edition | 52945 | [52945-dragon-kingdom-war-deluxe-edition.json](./52945-dragon-kingdom-war-deluxe-edition.json) |
 | Dragon Kingdoms: A Legend's Beginning | 236322 | [236322-dragon-kingdoms-a-legends-beginning.json](./236322-dragon-kingdoms-a-legends-beginning.json) |
 | Dragon Kings | 269027 | [269027-dragon-kings.json](./269027-dragon-kings.json) |
@@ -18455,7 +18450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dream Day: Wedding | 209173 | [209173-dream-day-wedding.json](./209173-dream-day-wedding.json) |
 | Dream Day: Wedding Destinations | 47781 | [47781-dream-day-wedding-destinations.json](./47781-dream-day-wedding-destinations.json) |
 | Dream Dazia | 378543 | [378543-dream-dazia.json](./378543-dream-dazia.json) |
-| Dream Dealer | 31214 | [31214-dream-dealer.json](./31214-dream-dealer.json) |
 | Dream Delirio's | 391398 | [391398-dream-delirios.json](./391398-dream-delirios.json) |
 | Dream Detective | 126379 | [126379-dream-detective.json](./126379-dream-detective.json) |
 | Dream Diary | 202155 | [202155-dream-diary.json](./202155-dream-diary.json) |
