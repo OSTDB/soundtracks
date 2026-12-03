@@ -3537,7 +3537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of Avalon: Dragon Warfare | 74962 | [74962-king-of-avalon-dragon-warfare.json](./74962-king-of-avalon-dragon-warfare.json) |
 | King of Bees in Fantasy Land | 139310 | [139310-king-of-bees-in-fantasy-land.json](./139310-king-of-bees-in-fantasy-land.json) |
 | King of BMX | 91979 | [91979-king-of-bmx.json](./91979-king-of-bmx.json) |
-| King of Booze: Drinking Game | 31590 | [31590-king-of-booze-drinking-game.json](./31590-king-of-booze-drinking-game.json) |
 | King of Bowling | 166543 | [166543-king-of-bowling.json](./166543-king-of-bowling.json) |
 | King of Bowling 2: Professional-hen | 166544 | [166544-king-of-bowling-2-professional-hen.json](./166544-king-of-bowling-2-professional-hen.json) |
 | King of Bowling 3 | 278873 | [278873-king-of-bowling-3.json](./278873-king-of-bowling-3.json) |
@@ -4634,6 +4633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kissrim: Full Production Limited Edition | 395335 | [395335-kissrim-full-production-limited-edition.json](./395335-kissrim-full-production-limited-edition.json) |
 | Kissrim: Motto Miryoku!? Extra Story | 395336 | [395336-kissrim-motto-miryoku-extra-story.json](./395336-kissrim-motto-miryoku-extra-story.json) |
 | Kisten Royale | 352228 | [352228-kisten-royale.json](./352228-kisten-royale.json) |
+| Kit and the Octopod | 387934 | [387934-kit-and-the-octopod.json](./387934-kit-and-the-octopod.json) |
 | Kit Cat | 297806 | [297806-kit-cat.json](./297806-kit-cat.json) |
 | Kit Out Your House | 177723 | [177723-kit-out-your-house.json](./177723-kit-out-your-house.json) |
 | KIT-10 | 372211 | [372211-kit-10.json](./372211-kit-10.json) |
@@ -4688,7 +4688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitchen Wars | 319205 | [319205-kitchen-wars.json](./319205-kitchen-wars.json) |
 | Kitchened | 393135 | [393135-kitchened.json](./393135-kitchened.json) |
 | Kitchinko | 271009 | [271009-kitchinko.json](./271009-kitchinko.json) |
-| Kite | 31757 | [31757-kite.json](./31757-kite.json) |
 | Kite Fight | 213267 | [213267-kite-fight.json](./213267-kite-fight.json) |
 | Kite Fighting | 346833 | [346833-kite-fighting.json](./346833-kite-fighting.json) |
 | Kite Flying Simulator | 368951 | [368951-kite-flying-simulator.json](./368951-kite-flying-simulator.json) |
@@ -4811,7 +4810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitty Cat Resort | 245350 | [245350-kitty-cat-resort.json](./245350-kitty-cat-resort.json) |
 | Kitty Cat Squash | 192691 | [192691-kitty-cat-squash.json](./192691-kitty-cat-squash.json) |
 | Kitty Cat Tycoon | 169125 | [169125-kitty-cat-tycoon.json](./169125-kitty-cat-tycoon.json) |
-| Kitty Cat: Jigsaw Puzzles | 32122 | [32122-kitty-cat-jigsaw-puzzles.json](./32122-kitty-cat-jigsaw-puzzles.json) |
 | Kitty Cat's Drag Race | 113772 | [113772-kitty-cats-drag-race.json](./113772-kitty-cats-drag-race.json) |
 | Kitty Catsanova | 101694 | [101694-kitty-catsanova.json](./101694-kitty-catsanova.json) |
 | Kitty Cauldron | 375773 | [375773-kitty-cauldron.json](./375773-kitty-cauldron.json) |
@@ -5691,6 +5689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kobolok | 167450 | [167450-kobolok.json](./167450-kobolok.json) |
 | Koboo: The Tree Spirit | 152679 | [152679-koboo-the-tree-spirit.json](./152679-koboo-the-tree-spirit.json) |
 | Koboomballs | 112845 | [112845-koboomballs.json](./112845-koboomballs.json) |
+| KoBRasil | 429966 | [429966-kobrasil.json](./429966-kobrasil.json) |
 | Kobuta Survivor | 373254 | [373254-kobuta-survivor.json](./373254-kobuta-survivor.json) |
 | Kobyashi Naru | 52204 | [52204-kobyashi-naru.json](./52204-kobyashi-naru.json) |
 | KochiKame: Ryo-san's Billion-yen Beat | 402892 | [402892-kochikame-ryo-sans-billion-yen-beat.json](./402892-kochikame-ryo-sans-billion-yen-beat.json) |
@@ -6200,7 +6199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Konpeki no Kantai 2 Advance | 91759 | [91759-konpeki-no-kantai-2-advance.json](./91759-konpeki-no-kantai-2-advance.json) |
 | Konpeki no Kantai 2 Perfect | 91761 | [91761-konpeki-no-kantai-2-perfect.json](./91761-konpeki-no-kantai-2-perfect.json) |
 | Konrad the Rocket | 68793 | [68793-konrad-the-rocket.json](./68793-konrad-the-rocket.json) |
-| Konrad's Kittens | 31830 | [31830-konrads-kittens.json](./31830-konrads-kittens.json) |
 | Konran;Zanki | 353452 | [353452-konran-zanki.json](./353452-konran-zanki.json) |
 | Konsairi | 158337 | [158337-konsairi.json](./158337-konsairi.json) |
 | Konshin Saiban | 423726 | [423726-konshin-saiban.json](./423726-konshin-saiban.json) |
