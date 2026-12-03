@@ -645,6 +645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sai | 185100 | [185100-sai.json](./185100-sai.json) |
 | Sai | 251071 | [251071-sai.json](./251071-sai.json) |
 | Sai Combat | 26435 | [26435-sai-combat.json](./26435-sai-combat.json) |
+| SAI-1 | 432460 | [432460-sai-1.json](./432460-sai-1.json) |
 | SAI: Immediate Assistance Service | 375784 | [375784-sai-immediate-assistance-service.json](./375784-sai-immediate-assistance-service.json) |
 | Saiaku Naru Saiyaku Ningen ni Sasagu | 207924 | [207924-saiaku-naru-saiyaku-ningen-ni-sasagu.json](./207924-saiaku-naru-saiyaku-ningen-ni-sasagu.json) |
 | Saiaku Tantei Kanojo | 150115 | [150115-saiaku-tantei-kanojo.json](./150115-saiaku-tantei-kanojo.json) |
@@ -3055,6 +3056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scalebound | 7345 | [7345-scalebound.json](./7345-scalebound.json) |
 | ScaleBox | 344714 | [344714-scalebox.json](./344714-scalebox.json) |
 | Scaledeep | 399997 | [399997-scaledeep.json](./399997-scaledeep.json) |
+| Scaledoku | 432826 | [432826-scaledoku.json](./432826-scaledoku.json) |
 | ScaleMan | 223920 | [223920-scaleman.json](./223920-scaleman.json) |
 | Scalemarch | 356012 | [356012-scalemarch.json](./356012-scalemarch.json) |
 | Scaleplanet | 201411 | [201411-scaleplanet.json](./201411-scaleplanet.json) |
@@ -3084,6 +3086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scalpel, Please! | 342516 | [342516-scalpel-please.json](./342516-scalpel-please.json) |
 | Scalpers' Spoils | 422126 | [422126-scalpers-spoils.json](./422126-scalpers-spoils.json) |
 | Scam Artist | 413774 | [413774-scam-artist.json](./413774-scam-artist.json) |
+| Scam Center Saboteur | 432570 | [432570-scam-center-saboteur.json](./432570-scam-center-saboteur.json) |
 | Scam Line | 379595 | [379595-scam-line.json](./379595-scam-line.json) |
 | Scam With Your Friends | 418295 | [418295-scam-with-your-friends.json](./418295-scam-with-your-friends.json) |
 | SCAMP 2025 | 376048 | [376048-scamp-2025.json](./376048-scamp-2025.json) |
@@ -12677,6 +12680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SimEarth: The Living Planet | 42017 | [42017-simearth-the-living-planet.json](./42017-simearth-the-living-planet.json) |
 | SimEarth: The Living Planet | 44456 | [44456-simearth-the-living-planet.json](./44456-simearth-the-living-planet.json) |
 | SimEarth: The Living Planet | 5438 | [5438-simearth-the-living-planet.json](./5438-simearth-the-living-planet.json) |
+| SimFarm | 432821 | [432821-simfarm.json](./432821-simfarm.json) |
 | SimFarm | 8804 | [8804-simfarm.json](./8804-simfarm.json) |
 | Simgirls | 289399 | [289399-simgirls.json](./289399-simgirls.json) |
 | Simgirls: Lovemore College RPG | 121076 | [121076-simgirls-lovemore-college-rpg.json](./121076-simgirls-lovemore-college-rpg.json) |
@@ -21479,6 +21483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soucha Yi Ke | 309969 | [309969-soucha-yi-ke.json](./309969-soucha-yi-ke.json) |
 | Soudentou no Mimei | 64211 | [64211-soudentou-no-mimei.json](./64211-soudentou-no-mimei.json) |
 | Souen no Iseki | 206174 | [206174-souen-no-iseki.json](./206174-souen-no-iseki.json) |
+| Souffle | 432535 | [432535-souffle.json](./432535-souffle.json) |
 | Sougetsu Ninja: Kikyou | 119708 | [119708-sougetsu-ninja-kikyou.json](./119708-sougetsu-ninja-kikyou.json) |
 | Sougou Kakutougi Rings: Astral Bout 3 | 38298 | [38298-sougou-kakutougi-rings-astral-bout-3.json](./38298-sougou-kakutougi-rings-astral-bout-3.json) |
 | Sougou Kakutougi: Astral Bout | 38295 | [38295-sougou-kakutougi-astral-bout.json](./38295-sougou-kakutougi-astral-bout.json) |
@@ -32790,6 +32795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Street Warrior | 44621 | [44621-street-warrior.json](./44621-street-warrior.json) |
 | Street Warriors Online | 34067 | [34067-street-warriors-online.json](./34067-street-warriors-online.json) |
 | Street Wise: A Teenager's Story | 295760 | [295760-street-wise-a-teenagers-story.json](./295760-street-wise-a-teenagers-story.json) |
+| Street Witch | 432860 | [432860-street-witch.json](./432860-street-witch.json) |
 | Street Wrestler | 20721 | [20721-street-wrestler.json](./20721-street-wrestler.json) |
 | Street-food Tycoon Chef Fever: World Cook-ing Star | 248067 | [248067-street-food-tycoon-chef-fever-world-cook-ing-star.json](./248067-street-food-tycoon-chef-fever-world-cook-ing-star.json) |
 | Street's Disciple | 235414 | [235414-streets-disciple.json](./235414-streets-disciple.json) |
@@ -34990,6 +34996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunhara: Ecorpy Islands | 425285 | [425285-sunhara-ecorpy-islands.json](./425285-sunhara-ecorpy-islands.json) |
 | Sunken | 103715 | [103715-sunken.json](./103715-sunken.json) |
 | Sunken | 19347 | [19347-sunken.json](./19347-sunken.json) |
+| Sunken Bell Ferry | 432816 | [432816-sunken-bell-ferry.json](./432816-sunken-bell-ferry.json) |
 | Sunken Brawl | 75147 | [75147-sunken-brawl.json](./75147-sunken-brawl.json) |
 | Sunken Cathedral | 403267 | [403267-sunken-cathedral.json](./403267-sunken-cathedral.json) |
 | Sunken Century | 188318 | [188318-sunken-century.json](./188318-sunken-century.json) |
