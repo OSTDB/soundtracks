@@ -4178,6 +4178,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Advanced PET: Navi Chip - Woodman | 353008 | [353008-advanced-pet-navi-chip-woodman.json](./353008-advanced-pet-navi-chip-woodman.json) |
 | Advanced Pinball Simulator | 13289 | [13289-advanced-pinball-simulator.json](./13289-advanced-pinball-simulator.json) |
 | Advanced Power Dolls 2 | 56170 | [56170-advanced-power-dolls-2.json](./56170-advanced-power-dolls-2.json) |
+| Advanced Rogue | 415601 | [415601-advanced-rogue.json](./415601-advanced-rogue.json) |
 | Advanced Rugby Simulator | 14153 | [14153-advanced-rugby-simulator.json](./14153-advanced-rugby-simulator.json) |
 | Advanced Set the Rope on Fire Cartridge | 67033 | [67033-advanced-set-the-rope-on-fire-cartridge.json](./67033-advanced-set-the-rope-on-fire-cartridge.json) |
 | Advanced Shells | 308381 | [308381-advanced-shells.json](./308381-advanced-shells.json) |
@@ -4584,6 +4585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventures in the Light & Dark | 102316 | [102316-adventures-in-the-light-and-dark.json](./102316-adventures-in-the-light-and-dark.json) |
 | Adventures in the Magic Kingdom | 8130 | [8130-adventures-in-the-magic-kingdom.json](./8130-adventures-in-the-magic-kingdom.json) |
 | Adventures in the Magic Kingdom: Sora Edition | 306736 | [306736-adventures-in-the-magic-kingdom-sora-edition.json](./306736-adventures-in-the-magic-kingdom-sora-edition.json) |
+| Adventures in the Mysterious World II: Soul Gate | 394189 | [394189-adventures-in-the-mysterious-world-ii-soul-gate.json](./394189-adventures-in-the-mysterious-world-ii-soul-gate.json) |
 | Adventures In Time & Space | 342233 | [342233-adventures-in-time-and-space.json](./342233-adventures-in-time-and-space.json) |
 | Adventures in Tower Defence Land | 423582 | [423582-adventures-in-tower-defence-land.json](./423582-adventures-in-tower-defence-land.json) |
 | Adventures Nearby | 187558 | [187558-adventures-nearby.json](./187558-adventures-nearby.json) |
@@ -6292,6 +6294,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aibeya 3 | 398622 | [398622-aibeya-3.json](./398622-aibeya-3.json) |
 | Aibeya: Premium Limited Edition | 166265 | [166265-aibeya-premium-limited-edition.json](./166265-aibeya-premium-limited-edition.json) |
 | Aibou DS | 269543 | [269543-aibou-ds.json](./269543-aibou-ds.json) |
+| Aibyou Sekai I Zeemenshu -After/Beforemath- | 431508 | [431508-aibyou-sekai-i-zeemenshu-after-beforemath.json](./431508-aibyou-sekai-i-zeemenshu-after-beforemath.json) |
 | Aibyou Sekai V: Subete ga Ai ni Itaru -Euphoria- | 416004 | [416004-aibyou-sekai-v-subete-ga-ai-ni-itaru-euphoria.json](./416004-aibyou-sekai-v-subete-ga-ai-ni-itaru-euphoria.json) |
 | AiCaterine | 259248 | [259248-aicaterine.json](./259248-aicaterine.json) |
 | Aice | 369793 | [369793-aice.json](./369793-aice.json) |
@@ -13406,6 +13409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ao Zora to Nakama Tachi: Yume no Bouken | 49492 | [49492-ao-zora-to-nakama-tachi-yume-no-bouken.json](./49492-ao-zora-to-nakama-tachi-yume-no-bouken.json) |
 | Ao Zora to Nakama Tachi: Yume no Bouken Plus | 44842 | [44842-ao-zora-to-nakama-tachi-yume-no-bouken-plus.json](./44842-ao-zora-to-nakama-tachi-yume-no-bouken-plus.json) |
 | Ao-Don DS: Hanabi no Goku & Hanabi no Takumi | 269649 | [269649-ao-don-ds-hanabi-no-goku-and-hanabi-no-takumi.json](./269649-ao-don-ds-hanabi-no-goku-and-hanabi-no-takumi.json) |
+| AO-Hell | 430940 | [430940-ao-hell.json](./430940-ao-hell.json) |
 | AO: Containment Breach | 297379 | [297379-ao-containment-breach.json](./297379-ao-containment-breach.json) |
 | AO3dle | 369853 | [369853-ao3dle.json](./369853-ao3dle.json) |
 | AO3dle | 372439 | [372439-ao3dle.json](./372439-ao3dle.json) |
@@ -16325,6 +16329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arkem | 244684 | [244684-arkem.json](./244684-arkem.json) |
 | Arken | 177337 | [177337-arken.json](./177337-arken.json) |
 | Arken Age | 277628 | [277628-arken-age.json](./277628-arken-age.json) |
+| Arkenrift | 431166 | [431166-arkenrift.json](./431166-arkenrift.json) |
 | Arker: The Legend of Ohm | 164864 | [164864-arker-the-legend-of-ohm.json](./164864-arker-the-legend-of-ohm.json) |
 | Arkero VR | 228202 | [228202-arkero-vr.json](./228202-arkero-vr.json) |
 | Arkfront | 182204 | [182204-arkfront.json](./182204-arkfront.json) |
@@ -19120,6 +19125,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AstroSlugs | 8393 | [8393-astroslugs.json](./8393-astroslugs.json) |
 | Astrosmash | 251858 | [251858-astrosmash.json](./251858-astrosmash.json) |
 | Astrosmash | 382989 | [382989-astrosmash.json](./382989-astrosmash.json) |
+| Astrosmash | 392401 | [392401-astrosmash.json](./392401-astrosmash.json) |
 | Astrosmash | 5657 | [5657-astrosmash.json](./5657-astrosmash.json) |
 | Astrosphere | 279281 | [279281-astrosphere.json](./279281-astrosphere.json) |
 | Astrostack | 311363 | [311363-astrostack.json](./311363-astrostack.json) |
@@ -19213,6 +19219,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asylum Night Shift 3: Haunted Hospital | 99668 | [99668-asylum-night-shift-3-haunted-hospital.json](./99668-asylum-night-shift-3-haunted-hospital.json) |
 | Asylum Nightmares | 280668 | [280668-asylum-nightmares.json](./280668-asylum-nightmares.json) |
 | Asylum of Horror | 302092 | [302092-asylum-of-horror.json](./302092-asylum-of-horror.json) |
+| Asylum of Pleasure and Pain | 394151 | [394151-asylum-of-pleasure-and-pain.json](./394151-asylum-of-pleasure-and-pain.json) |
 | Asylum of the Dead | 126935 | [126935-asylum-of-the-dead.json](./126935-asylum-of-the-dead.json) |
 | Asylum of the Forsaken | 318619 | [318619-asylum-of-the-forsaken.json](./318619-asylum-of-the-forsaken.json) |
 | Asylum of the Wretched | 262175 | [262175-asylum-of-the-wretched.json](./262175-asylum-of-the-wretched.json) |
