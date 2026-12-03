@@ -5267,6 +5267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knightfall | 387936 | [387936-knightfall.json](./387936-knightfall.json) |
 | Knightfall | 56059 | [56059-knightfall.json](./56059-knightfall.json) |
 | Knightfall 2 | 128659 | [128659-knightfall-2.json](./128659-knightfall-2.json) |
+| Knightfall Idle | 432717 | [432717-knightfall-idle.json](./432717-knightfall-idle.json) |
 | Knightfall Showdown | 322969 | [322969-knightfall-showdown.json](./322969-knightfall-showdown.json) |
 | Knightfall: A Daring Journey | 195019 | [195019-knightfall-a-daring-journey.json](./195019-knightfall-a-daring-journey.json) |
 | Knightfall: Death and Taxes | 80730 | [80730-knightfall-death-and-taxes.json](./80730-knightfall-death-and-taxes.json) |
