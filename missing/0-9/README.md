@@ -207,7 +207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | #21: The World | 166495 | [166495-21-the-world.json](./166495-21-the-world.json) |
 | #7-J5Z: The Driftwood Experiment | 343447 | [343447-7-j5z-the-driftwood-experiment.json](./343447-7-j5z-the-driftwood-experiment.json) |
 | #AkiRobots | 141023 | [141023-akirobots.json](./141023-akirobots.json) |
-| #Archery | 32298 | [32298-archery.json](./32298-archery.json) |
 | #Blud | 117500 | [117500-blud.json](./117500-blud.json) |
 | #COMPASS | 107623 | [107623-compass.json](./107623-compass.json) |
 | #CuteSnake | 90003 | [90003-cutesnake.json](./90003-cutesnake.json) |
@@ -2207,7 +2206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 24 Grab Points | 358076 | [358076-24-grab-points.json](./358076-24-grab-points.json) |
 | 24 Hour Crime Scene: Travel Edition | 176826 | [176826-24-hour-crime-scene-travel-edition.json](./176826-24-hour-crime-scene-travel-edition.json) |
 | 24 Hours | 308346 | [308346-24-hours.json](./308346-24-hours.json) |
-| 24 Hours | 32489 | [32489-24-hours.json](./32489-24-hours.json) |
 | 24 Hours 'til Rescue | 33491 | [33491-24-hours-til-rescue.json](./33491-24-hours-til-rescue.json) |
 | 24 Jingles to Bell | 394832 | [394832-24-jingles-to-bell.json](./394832-24-jingles-to-bell.json) |
 | 24 Killers | 141454 | [141454-24-killers.json](./141454-24-killers.json) |
@@ -4108,7 +4106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9.03m | 16837 | [16837-9-03m.json](./16837-9-03m.json) |
 | 9.8 | 424708 | [424708-9-8.json](./424708-9-8.json) |
 | 9/11 Simulator | 425255 | [425255-9-11-simulator.json](./425255-9-11-simulator.json) |
-| 90 Minute Fever | 32709 | [32709-90-minute-fever.json](./32709-90-minute-fever.json) |
 | 90 Minutes European Prime Goal | 42663 | [42663-90-minutes-european-prime-goal.json](./42663-90-minutes-european-prime-goal.json) |
 | 90 Minutes: Sega Championship Football | 45802 | [45802-90-minutes-sega-championship-football.json](./45802-90-minutes-sega-championship-football.json) |
 | 90 Second Portraits | 51220 | [51220-90-second-portraits.json](./51220-90-second-portraits.json) |
