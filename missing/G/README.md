@@ -3054,7 +3054,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gemblades | 386881 | [386881-gemblades.json](./386881-gemblades.json) |
 | Gembot | 419689 | [419689-gembot.json](./419689-gembot.json) |
 | Gembound | 426684 | [426684-gembound.json](./426684-gembound.json) |
-| GemBreak | 32813 | [32813-gembreak.json](./32813-gembreak.json) |
 | GemCore | 214157 | [214157-gemcore.json](./214157-gemcore.json) |
 | GemCraft | 23979 | [23979-gemcraft.json](./23979-gemcraft.json) |
 | GemCraft - Chasing Shadows | 17321 | [17321-gemcraft-chasing-shadows.json](./17321-gemcraft-chasing-shadows.json) |
@@ -10777,7 +10776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grim Dawn: Forgotten Gods | 105041 | [105041-grim-dawn-forgotten-gods.json](./105041-grim-dawn-forgotten-gods.json) |
 | Grim Dawn: Steam Loyalist Items Pack 3 | 293438 | [293438-grim-dawn-steam-loyalist-items-pack-3.json](./293438-grim-dawn-steam-loyalist-items-pack-3.json) |
 | Grim Dice | 401023 | [401023-grim-dice.json](./401023-grim-dice.json) |
-| Grim Dragons | 32825 | [32825-grim-dragons.json](./32825-grim-dragons.json) |
 | Grim Dungeon | 301103 | [301103-grim-dungeon.json](./301103-grim-dungeon.json) |
 | Grim Earth | 107957 | [107957-grim-earth.json](./107957-grim-earth.json) |
 | Grim Ember | 149524 | [149524-grim-ember.json](./149524-grim-ember.json) |
