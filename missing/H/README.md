@@ -3961,6 +3961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heartbeats: A Galactic Requiem | 60473 | [60473-heartbeats-a-galactic-requiem.json](./60473-heartbeats-a-galactic-requiem.json) |
 | Heartbite: Dating by Daylight | 241852 | [241852-heartbite-dating-by-daylight.json](./241852-heartbite-dating-by-daylight.json) |
 | HeartBound | 377566 | [377566-heartbound.json](./377566-heartbound.json) |
+| Heartbreak Havoc Vs. Sky: Redux | 393275 | [393275-heartbreak-havoc-vs-sky-redux.json](./393275-heartbreak-havoc-vs-sky-redux.json) |
 | Heartbreak Hysteria | 376519 | [376519-heartbreak-hysteria.json](./376519-heartbreak-hysteria.json) |
 | Heartbreak Land | 305603 | [305603-heartbreak-land.json](./305603-heartbreak-land.json) |
 | Heartbreaker: The Visual Novel | 306454 | [306454-heartbreaker-the-visual-novel.json](./306454-heartbreaker-the-visual-novel.json) |
@@ -9877,9 +9878,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HitPost.Online | 398076 | [398076-hitpost-online.json](./398076-hitpost-online.json) |
 | Hitstick 2: No Time for Diplomacy | 393405 | [393405-hitstick-2-no-time-for-diplomacy.json](./393405-hitstick-2-no-time-for-diplomacy.json) |
 | Hitstick 3: Deadly Breeze | 393406 | [393406-hitstick-3-deadly-breeze.json](./393406-hitstick-3-deadly-breeze.json) |
+| Hitstick 4: International Killer | 393409 | [393409-hitstick-4-international-killer.json](./393409-hitstick-4-international-killer.json) |
 | Hitstick 5: Redemption | 393410 | [393410-hitstick-5-redemption.json](./393410-hitstick-5-redemption.json) |
 | Hitstick 6: Last Contracts | 393411 | [393411-hitstick-6-last-contracts.json](./393411-hitstick-6-last-contracts.json) |
 | Hitstick Rebirth | 393421 | [393421-hitstick-rebirth.json](./393421-hitstick-rebirth.json) |
+| Hitstick: Silence Is Over | 393404 | [393404-hitstick-silence-is-over.json](./393404-hitstick-silence-is-over.json) |
 | Hitstream | 268454 | [268454-hitstream.json](./268454-hitstream.json) |
 | Hitstun | 242446 | [242446-hitstun.json](./242446-hitstun.json) |
 | Hitsuji no Hakobune | 408308 | [408308-hitsuji-no-hakobune.json](./408308-hitsuji-no-hakobune.json) |
