@@ -5220,6 +5220,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terrapy | 251349 | [251349-terrapy.json](./251349-terrapy.json) |
 | TerraRealms: The Discovery - Episode I | 122732 | [122732-terrarealms-the-discovery-episode-i.json](./122732-terrarealms-the-discovery-episode-i.json) |
 | Terraria 2 | 3021 | [3021-terraria-2.json](./3021-terraria-2.json) |
+| Terraria: 1.3 | 401795 | [401795-terraria-1-3.json](./401795-terraria-1-3.json) |
 | Terraria: Bigger and Boulder | 386978 | [386978-terraria-bigger-and-boulder.json](./386978-terraria-bigger-and-boulder.json) |
 | Terraria: Calamity Mod | 141229 | [141229-terraria-calamity-mod.json](./141229-terraria-calamity-mod.json) |
 | Terraria: Collector's Edition | 201885 | [201885-terraria-collectors-edition.json](./201885-terraria-collectors-edition.json) |
@@ -5227,6 +5228,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terraria: Journey's End | 295662 | [295662-terraria-journeys-end.json](./295662-terraria-journeys-end.json) |
 | Terraria: Lunar Veil Mod | 361816 | [361816-terraria-lunar-veil-mod.json](./361816-terraria-lunar-veil-mod.json) |
 | Terraria: Mod of Redemption | 223036 | [223036-terraria-mod-of-redemption.json](./223036-terraria-mod-of-redemption.json) |
+| Terraria: Old Chinese Version | 401801 | [401801-terraria-old-chinese-version.json](./401801-terraria-old-chinese-version.json) |
 | Terraria: Otherworld | 25677 | [25677-terraria-otherworld.json](./25677-terraria-otherworld.json) |
 | Terraria: Spirit Mod | 222686 | [222686-terraria-spirit-mod.json](./222686-terraria-spirit-mod.json) |
 | Terraria: Split Mod | 223035 | [223035-terraria-split-mod.json](./223035-terraria-split-mod.json) |
@@ -14667,6 +14669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Yan Loong 1+2 | 275824 | [275824-the-legend-of-yan-loong-1-2.json](./275824-the-legend-of-yan-loong-1-2.json) |
 | The Legend of You | 390139 | [390139-the-legend-of-you.json](./390139-the-legend-of-you.json) |
 | The Legend of Young | 220691 | [220691-the-legend-of-young.json](./220691-the-legend-of-young.json) |
+| The Legend of Zelda 3D | 402272 | [402272-the-legend-of-zelda-3d.json](./402272-the-legend-of-zelda-3d.json) |
 | The Legend of Zelda Game Watch | 172501 | [172501-the-legend-of-zelda-game-watch.json](./172501-the-legend-of-zelda-game-watch.json) |
 | The Legend of Zelda GBC | 278876 | [278876-the-legend-of-zelda-gbc.json](./278876-the-legend-of-zelda-gbc.json) |
 | The Legend of Zelda Ocarina of Time 3D: First Edition | 89904 | [89904-the-legend-of-zelda-ocarina-of-time-3d-first-edition.json](./89904-the-legend-of-zelda-ocarina-of-time-3d-first-edition.json) |
@@ -28648,6 +28651,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom & Jerry MMO | 79312 | [79312-tom-and-jerry-mmo.json](./79312-tom-and-jerry-mmo.json) |
 | Tom & Jerry Popper | 363633 | [363633-tom-and-jerry-popper.json](./363633-tom-and-jerry-popper.json) |
 | Tom & Jerry Popper | 47255 | [47255-tom-and-jerry-popper.json](./47255-tom-and-jerry-popper.json) |
+| Tom & Jerry Prank | 402137 | [402137-tom-and-jerry-prank.json](./402137-tom-and-jerry-prank.json) |
 | Tom & Jerry: Hunting High and Low | 8024 | [8024-tom-and-jerry-hunting-high-and-low.json](./8024-tom-and-jerry-hunting-high-and-low.json) |
 | Tom & Jerry: The Ultimate Game of Cat and Mouse! | 8023 | [8023-tom-and-jerry-the-ultimate-game-of-cat-and-mouse.json](./8023-tom-and-jerry-the-ultimate-game-of-cat-and-mouse.json) |
 | Tom & Jerry: Yankee Doodle’s Cat-astrophe | 57689 | [57689-tom-and-jerry-yankee-doodle-s-cat-astrophe.json](./57689-tom-and-jerry-yankee-doodle-s-cat-astrophe.json) |
