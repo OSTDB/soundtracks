@@ -1973,6 +1973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vessel | 141977 | [141977-vessel.json](./141977-vessel.json) |
 | Vessel | 347990 | [347990-vessel.json](./347990-vessel.json) |
 | Vessel | 364709 | [364709-vessel.json](./364709-vessel.json) |
+| Vessel | 432673 | [432673-vessel.json](./432673-vessel.json) |
 | Vessel | 8382 | [8382-vessel.json](./8382-vessel.json) |
 | Vessel Blue | 238638 | [238638-vessel-blue.json](./238638-vessel-blue.json) |
 | Vessel Damage Control Trainer | 243417 | [243417-vessel-damage-control-trainer.json](./243417-vessel-damage-control-trainer.json) |
