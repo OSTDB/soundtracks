@@ -8801,6 +8801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Creation of Sylebrium | 212054 | [212054-the-creation-of-sylebrium.json](./212054-the-creation-of-sylebrium.json) |
 | The Creativest Love Doll | 82747 | [82747-the-creativest-love-doll.json](./82747-the-creativest-love-doll.json) |
 | The Creator | 347359 | [347359-the-creator.json](./347359-the-creator.json) |
+| The Creator: Live Together | 432715 | [432715-the-creator-live-together.json](./432715-the-creator-live-together.json) |
 | The Creature | 120783 | [120783-the-creature.json](./120783-the-creature.json) |
 | The Creature | 231457 | [231457-the-creature.json](./231457-the-creature.json) |
 | The Creature in my Dreams | 330369 | [330369-the-creature-in-my-dreams.json](./330369-the-creature-in-my-dreams.json) |
@@ -19556,6 +19557,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Smurfs' Village and the Magical Meadow | 109158 | [109158-the-smurfs-village-and-the-magical-meadow.json](./109158-the-smurfs-village-and-the-magical-meadow.json) |
 | The Snack World: TreJarers | 26501 | [26501-the-snack-world-trejarers.json](./26501-the-snack-world-trejarers.json) |
 | The Snackbar at the End of the World | 429689 | [429689-the-snackbar-at-the-end-of-the-world.json](./429689-the-snackbar-at-the-end-of-the-world.json) |
+| The Snake Catcher | 432702 | [432702-the-snake-catcher.json](./432702-the-snake-catcher.json) |
 | The Snake Is the Tower | 382098 | [382098-the-snake-is-the-tower.json](./382098-the-snake-is-the-tower.json) |
 | The Snake King | 146947 | [146947-the-snake-king.json](./146947-the-snake-king.json) |
 | The Snake Kingdom of Gennibar-Six | 337649 | [337649-the-snake-kingdom-of-gennibar-six.json](./337649-the-snake-kingdom-of-gennibar-six.json) |
@@ -24303,8 +24305,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Backpack | 309874 | [309874-tidy-backpack.json](./309874-tidy-backpack.json) |
 | Tidy Backpack: In the Faraway Lands | 412003 | [412003-tidy-backpack-in-the-faraway-lands.json](./412003-tidy-backpack-in-the-faraway-lands.json) |
 | Tidy Bakery | 427162 | [427162-tidy-bakery.json](./427162-tidy-bakery.json) |
+| Tidy Botanical | 432675 | [432675-tidy-botanical.json](./432675-tidy-botanical.json) |
 | Tidy Cauldron | 288613 | [288613-tidy-cauldron.json](./288613-tidy-cauldron.json) |
 | Tidy Farm | 425169 | [425169-tidy-farm.json](./425169-tidy-farm.json) |
+| Tidy Garage | 432680 | [432680-tidy-garage.json](./432680-tidy-garage.json) |
 | Tidy Mall Together | 427305 | [427305-tidy-mall-together.json](./427305-tidy-mall-together.json) |
 | Tidy Mart | 411999 | [411999-tidy-mart.json](./411999-tidy-mart.json) |
 | Tidy or Treat | 419560 | [419560-tidy-or-treat.json](./419560-tidy-or-treat.json) |
@@ -24319,6 +24323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Toys | 364033 | [364033-tidy-toys.json](./364033-tidy-toys.json) |
 | Tidy Up | 406153 | [406153-tidy-up.json](./406153-tidy-up.json) |
 | Tidy Up | 412006 | [412006-tidy-up.json](./412006-tidy-up.json) |
+| Tidy Up Bukkos! | 432683 | [432683-tidy-up-bukkos.json](./432683-tidy-up-bukkos.json) |
 | Tidy Up History | 412000 | [412000-tidy-up-history.json](./412000-tidy-up-history.json) |
 | Tidy Up Ltd. | 431140 | [431140-tidy-up-ltd.json](./431140-tidy-up-ltd.json) |
 | Tidy up the Backrooms | 420916 | [420916-tidy-up-the-backrooms.json](./420916-tidy-up-the-backrooms.json) |
@@ -28564,6 +28569,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tokyo Ogre Gate | 84488 | [84488-tokyo-ogre-gate.json](./84488-tokyo-ogre-gate.json) |
 | Tokyo Onmyouji: Tengenjibashi Rei no Baai - V Edition | 144684 | [144684-tokyo-onmyouji-tengenjibashi-rei-no-baai-v-edition.json](./144684-tokyo-onmyouji-tengenjibashi-rei-no-baai-v-edition.json) |
 | Tokyo Pachi-Slot Adventure | 48877 | [48877-tokyo-pachi-slot-adventure.json](./48877-tokyo-pachi-slot-adventure.json) |
+| Tokyo Pawn Shop Simulator | 432652 | [432652-tokyo-pawn-shop-simulator.json](./432652-tokyo-pawn-shop-simulator.json) |
 | Tokyo Pinball | 250264 | [250264-tokyo-pinball.json](./250264-tokyo-pinball.json) |
 | Tokyo Psychodemic | 248944 | [248944-tokyo-psychodemic.json](./248944-tokyo-psychodemic.json) |
 | Tokyo purgatorio | 201331 | [201331-tokyo-purgatorio.json](./201331-tokyo-purgatorio.json) |
