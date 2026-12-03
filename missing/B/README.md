@@ -127,6 +127,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B3313 Unabandoned | 281260 | [281260-b3313-unabandoned.json](./281260-b3313-unabandoned.json) |
 | B360 | 133393 | [133393-b360.json](./133393-b360.json) |
 | B67 | 138742 | [138742-b67.json](./138742-b67.json) |
+| B87 Gaming Platform | 432813 | [432813-b87-gaming-platform.json](./432813-b87-gaming-platform.json) |
 | B99 | 133265 | [133265-b99.json](./133265-b99.json) |
 | B99 Overclocked | 288664 | [288664-b99-overclocked.json](./288664-b99-overclocked.json) |
 | Ba Bị | 381312 | [381312-ba-bi.json](./381312-ba-bi.json) |
@@ -7837,6 +7838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bete Grise | 391904 | [391904-bete-grise.json](./391904-bete-grise.json) |
 | Betelgeuse | 137946 | [137946-betelgeuse.json](./137946-betelgeuse.json) |
 | Beth the Exhibitionist | 154582 | [154582-beth-the-exhibitionist.json](./154582-beth-the-exhibitionist.json) |
+| Bethany's Talishop | 432557 | [432557-bethanys-talishop.json](./432557-bethanys-talishop.json) |
 | Bethesda Pinball | 297501 | [297501-bethesda-pinball.json](./297501-bethesda-pinball.json) |
 | Betia Pera-pera English Adventure | 194976 | [194976-betia-pera-pera-english-adventure.json](./194976-betia-pera-pera-english-adventure.json) |
 | BeTiled! | 39054 | [39054-betiled.json](./39054-betiled.json) |
@@ -12642,6 +12644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood Moon Horror | 262810 | [262810-blood-moon-horror.json](./262810-blood-moon-horror.json) |
 | Blood Moon Massacre | 373904 | [373904-blood-moon-massacre.json](./373904-blood-moon-massacre.json) |
 | Blood Moon Reckoning | 385976 | [385976-blood-moon-reckoning.json](./385976-blood-moon-reckoning.json) |
+| Blood Moon RPG | 432459 | [432459-blood-moon-rpg.json](./432459-blood-moon-rpg.json) |
 | Blood Moon: The Last Stand | 90815 | [90815-blood-moon-the-last-stand.json](./90815-blood-moon-the-last-stand.json) |
 | Blood Night | 326976 | [326976-blood-night.json](./326976-blood-night.json) |
 | Blood Night | 394066 | [394066-blood-night.json](./394066-blood-night.json) |
@@ -17649,6 +17652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BreathePeace.World | 111722 | [111722-breathepeace-world.json](./111722-breathepeace-world.json) |
 | Breathless | 14346 | [14346-breathless.json](./14346-breathless.json) |
 | Breathless | 222638 | [222638-breathless.json](./222638-breathless.json) |
+| Breathless | 432866 | [432866-breathless.json](./432866-breathless.json) |
 | Breathless Bliss | 88916 | [88916-breathless-bliss.json](./88916-breathless-bliss.json) |
 | Breathless Winds | 237159 | [237159-breathless-winds.json](./237159-breathless-winds.json) |
 | Breathless: Will you Understand Me? | 292459 | [292459-breathless-will-you-understand-me.json](./292459-breathless-will-you-understand-me.json) |
@@ -18915,6 +18919,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble | 153746 | [153746-bubble.json](./153746-bubble.json) |
 | Bubble | 287650 | [287650-bubble.json](./287650-bubble.json) |
 | Bubble | 372377 | [372377-bubble.json](./372377-bubble.json) |
+| Bubble | 432465 | [432465-bubble.json](./432465-bubble.json) |
 | Bubble | 88295 | [88295-bubble.json](./88295-bubble.json) |
 | Bubble 2000 | 38618 | [38618-bubble-2000.json](./38618-bubble-2000.json) |
 | Bubble Aim | 316555 | [316555-bubble-aim.json](./316555-bubble-aim.json) |
@@ -21161,6 +21166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buubuu Mario | 131953 | [131953-buubuu-mario.json](./131953-buubuu-mario.json) |
 | Buy a Croquette! | 360750 | [360750-buy-a-croquette.json](./360750-buy-a-croquette.json) |
 | Buy Hyacinths | 214008 | [214008-buy-hyacinths.json](./214008-buy-hyacinths.json) |
+| Buy It Now! | 432556 | [432556-buy-it-now.json](./432556-buy-it-now.json) |
 | Buy Low Sell High | 109707 | [109707-buy-low-sell-high.json](./109707-buy-low-sell-high.json) |
 | Buy Me Some Soup | 188682 | [188682-buy-me-some-soup.json](./188682-buy-me-some-soup.json) |
 | Buy My Snake Oil | 236645 | [236645-buy-my-snake-oil.json](./236645-buy-my-snake-oil.json) |
