@@ -9903,7 +9903,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Turtles | 185714 | [185714-world-turtles.json](./185714-world-turtles.json) |
 | World Ultimate Mafia | 323546 | [323546-world-ultimate-mafia.json](./323546-world-ultimate-mafia.json) |
 | World Voyage | 53109 | [53109-world-voyage.json](./53109-world-voyage.json) |
-| World VR Competition | 32801 | [32801-world-vr-competition.json](./32801-world-vr-competition.json) |
 | World War | 78611 | [78611-world-war.json](./78611-world-war.json) |
 | World War 0x | 253120 | [253120-world-war-0x.json](./253120-world-war-0x.json) |
 | World War 1 | 262051 | [262051-world-war-1.json](./262051-world-war-1.json) |
