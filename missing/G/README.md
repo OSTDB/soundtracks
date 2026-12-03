@@ -8860,6 +8860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grain Rot | 400575 | [400575-grain-rot.json](./400575-grain-rot.json) |
 | Grain Sling | 273916 | [273916-grain-sling.json](./273916-grain-sling.json) |
 | Grainhold | 390256 | [390256-grainhold.json](./390256-grainhold.json) |
+| Grainlock: New Rift | 432415 | [432415-grainlock-new-rift.json](./432415-grainlock-new-rift.json) |
 | Grainwind Incident 77 | 229358 | [229358-grainwind-incident-77.json](./229358-grainwind-incident-77.json) |
 | Gral | 101295 | [101295-gral.json](./101295-gral.json) |
 | Gramik Paint Roller | 253223 | [253223-gramik-paint-roller.json](./253223-gramik-paint-roller.json) |
@@ -9584,6 +9585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave Odds | 424537 | [424537-grave-odds.json](./424537-grave-odds.json) |
 | Grave of Stars | 431494 | [431494-grave-of-stars.json](./431494-grave-of-stars.json) |
 | Grave of the Petrified | 132476 | [132476-grave-of-the-petrified.json](./132476-grave-of-the-petrified.json) |
+| Grave of the Unheard | 432426 | [432426-grave-of-the-unheard.json](./432426-grave-of-the-unheard.json) |
 | Grave of Träumerei | 229414 | [229414-grave-of-traumerei.json](./229414-grave-of-traumerei.json) |
 | Grave of Voices | 375610 | [375610-grave-of-voices.json](./375610-grave-of-voices.json) |
 | Grave Orbit | 419081 | [419081-grave-orbit.json](./419081-grave-orbit.json) |
