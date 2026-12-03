@@ -2379,7 +2379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eldritch Evolution | 340106 | [340106-eldritch-evolution.json](./340106-eldritch-evolution.json) |
 | Eldritch Exterminators | 264600 | [264600-eldritch-exterminators.json](./264600-eldritch-exterminators.json) |
 | Eldritch Horror: Digital Edition | 375792 | [375792-eldritch-horror-digital-edition.json](./375792-eldritch-horror-digital-edition.json) |
-| Eldritch Hunter | 31653 | [31653-eldritch-hunter.json](./31653-eldritch-hunter.json) |
 | Eldritch Lands: The Witch Queen's Eternal War | 190899 | [190899-eldritch-lands-the-witch-queens-eternal-war.json](./190899-eldritch-lands-the-witch-queens-eternal-war.json) |
 | Eldritch Slayer | 424496 | [424496-eldritch-slayer.json](./424496-eldritch-slayer.json) |
 | Eldritch Soul | 320839 | [320839-eldritch-soul.json](./320839-eldritch-soul.json) |
@@ -2418,6 +2417,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elec Dude | 192493 | [192493-elec-dude.json](./192493-elec-dude.json) |
 | Elecade | 400907 | [400907-elecade.json](./400907-elecade.json) |
 | Elect | 331720 | [331720-elect.json](./331720-elect.json) |
+| Elect.horse | 430087 | [430087-elect-horse.json](./430087-elect-horse.json) |
 | Electation | 256614 | [256614-electation.json](./256614-electation.json) |
 | Electigirl: High Tension Beauty | 333198 | [333198-electigirl-high-tension-beauty.json](./333198-electigirl-high-tension-beauty.json) |
 | Electio | 391307 | [391307-electio.json](./391307-electio.json) |
@@ -2840,6 +2840,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevator Action 3D | 286679 | [286679-elevator-action-3d.json](./286679-elevator-action-3d.json) |
 | Elevator Action 500 | 394313 | [394313-elevator-action-500.json](./394313-elevator-action-500.json) |
 | Elevator Action Deluxe | 52169 | [52169-elevator-action-deluxe.json](./52169-elevator-action-deluxe.json) |
+| Elevator Action Deluxe: Additional Stage 1 | 389473 | [389473-elevator-action-deluxe-additional-stage-1.json](./389473-elevator-action-deluxe-additional-stage-1.json) |
 | Elevator Action EX | 50017 | [50017-elevator-action-ex.json](./50017-elevator-action-ex.json) |
 | Elevator Action Invasion DLX | 203438 | [203438-elevator-action-invasion-dlx.json](./203438-elevator-action-invasion-dlx.json) |
 | Elevator Action Returns | 11729 | [11729-elevator-action-returns.json](./11729-elevator-action-returns.json) |
@@ -3296,7 +3297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elvera | 207651 | [207651-elvera.json](./207651-elvera.json) |
 | Elves | 295940 | [295940-elves.json](./295940-elves.json) |
 | Elves '87 | 246233 | [246233-elves-87.json](./246233-elves-87.json) |
-| Elves Adventure | 31972 | [31972-elves-adventure.json](./31972-elves-adventure.json) |
 | Elves and Ornaments | 234399 | [234399-elves-and-ornaments.json](./234399-elves-and-ornaments.json) |
 | Elves Castle and Secrets | 233900 | [233900-elves-castle-and-secrets.json](./233900-elves-castle-and-secrets.json) |
 | Elves Christmas Hentai Puzzle | 217197 | [217197-elves-christmas-hentai-puzzle.json](./217197-elves-christmas-hentai-puzzle.json) |
@@ -5126,6 +5126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eons of War | 110661 | [110661-eons-of-war.json](./110661-eons-of-war.json) |
 | Eonwar | 217315 | [217315-eonwar.json](./217315-eonwar.json) |
 | EOPN: Test RS | 285549 | [285549-eopn-test-rs.json](./285549-eopn-test-rs.json) |
+| Eorguessr | 388222 | [388222-eorguessr.json](./388222-eorguessr.json) |
 | Eormor: Shattered Lands | 120918 | [120918-eormor-shattered-lands.json](./120918-eormor-shattered-lands.json) |
 | Eos | 147330 | [147330-eos.json](./147330-eos.json) |
 | Eos 27 | 173952 | [173952-eos-27.json](./173952-eos-27.json) |
@@ -6069,7 +6070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Peruácru Island | 388911 | [388911-escape-from-peruacru-island.json](./388911-escape-from-peruacru-island.json) |
 | Escape From Planet Aelea | 172870 | [172870-escape-from-planet-aelea.json](./172870-escape-from-planet-aelea.json) |
 | Escape from Playtime | 415180 | [415180-escape-from-playtime.json](./415180-escape-from-playtime.json) |
-| Escape from Pleasure Planet | 32138 | [32138-escape-from-pleasure-planet.json](./32138-escape-from-pleasure-planet.json) |
 | Escape from Poalet | 157376 | [157376-escape-from-poalet.json](./157376-escape-from-poalet.json) |
 | Escape from police | 114294 | [114294-escape-from-police.json](./114294-escape-from-police.json) |
 | Escape From Prison Multiplayer | 337823 | [337823-escape-from-prison-multiplayer.json](./337823-escape-from-prison-multiplayer.json) |
@@ -8051,6 +8051,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evertile: Battle Arena | 122463 | [122463-evertile-battle-arena.json](./122463-evertile-battle-arena.json) |
 | Evertown | 33782 | [33782-evertown.json](./33782-evertown.json) |
 | Evertrail | 420409 | [420409-evertrail.json](./420409-evertrail.json) |
+| Evertrail Idle | 431675 | [431675-evertrail-idle.json](./431675-evertrail-idle.json) |
 | Evertree Inn | 30187 | [30187-evertree-inn.json](./30187-evertree-inn.json) |
 | Evertried | 142081 | [142081-evertried.json](./142081-evertried.json) |
 | Evertwine | 206877 | [206877-evertwine.json](./206877-evertwine.json) |
@@ -8178,7 +8179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everything is Going to be OK | 75861 | [75861-everything-is-going-to-be-ok.json](./75861-everything-is-going-to-be-ok.json) |
 | Everything Is Gun! | 403363 | [403363-everything-is-gun.json](./403363-everything-is-gun.json) |
 | Everything is Mayo | 121326 | [121326-everything-is-mayo.json](./121326-everything-is-mayo.json) |
-| Everything is Peachy | 31646 | [31646-everything-is-peachy.json](./31646-everything-is-peachy.json) |
 | Everything Must Fall | 28132 | [28132-everything-must-fall.json](./28132-everything-must-fall.json) |
 | Everything Must Fit! | 418136 | [418136-everything-must-fit.json](./418136-everything-must-fit.json) |
 | Everything Must Word | 430864 | [430864-everything-must-word.json](./430864-everything-must-word.json) |
@@ -8823,7 +8823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Existence speed | 30985 | [30985-existence-speed.json](./30985-existence-speed.json) |
 | Existence: The Outer Reach | 239369 | [239369-existence-the-outer-reach.json](./239369-existence-the-outer-reach.json) |
 | Existensis | 149445 | [149445-existensis.json](./149445-existensis.json) |
-| Existentia | 31805 | [31805-existentia.json](./31805-existentia.json) |
 | Existential | 193503 | [193503-existential.json](./193503-existential.json) |
 | Existential Dilogy | 199819 | [199819-existential-dilogy.json](./199819-existential-dilogy.json) |
 | Existential Dread | 265996 | [265996-existential-dread.json](./265996-existential-dread.json) |
