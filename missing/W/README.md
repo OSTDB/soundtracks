@@ -2645,6 +2645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wasure Yuki | 283804 | [283804-wasure-yuki.json](./283804-wasure-yuki.json) |
 | Wasurenagusa | 112529 | [112529-wasurenagusa.json](./112529-wasurenagusa.json) |
 | Wat A Life | 129023 | [129023-wat-a-life.json](./129023-wat-a-life.json) |
+| Wat Tambors Fishing Jamboree | 432695 | [432695-wat-tambors-fishing-jamboree.json](./432695-wat-tambors-fishing-jamboree.json) |
 | Wat? | 244277 | [244277-wat.json](./244277-wat.json) |
 | Wataju: My Super Fulfilling Real Life | 216786 | [216786-wataju-my-super-fulfilling-real-life.json](./216786-wataju-my-super-fulfilling-real-life.json) |
 | Watamari Part2: A Fake Marriage? | 375295 | [375295-watamari-part2-a-fake-marriage.json](./375295-watamari-part2-a-fake-marriage.json) |
