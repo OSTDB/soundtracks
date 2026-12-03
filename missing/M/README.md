@@ -135,6 +135,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ma Pension d'Animaux: Bébés Câlins | 144681 | [144681-ma-pension-danimaux-bebes-calins.json](./144681-ma-pension-danimaux-bebes-calins.json) |
 | Ma Petite Ferme | 341253 | [341253-ma-petite-ferme.json](./341253-ma-petite-ferme.json) |
 | Ma première visite à la tour du sens | 345578 | [345578-ma-premiere-visite-a-la-tour-du-sens.json](./345578-ma-premiere-visite-a-la-tour-du-sens.json) |
+| Ma princesse adorée | 405662 | [405662-ma-princesse-adoree.json](./405662-ma-princesse-adoree.json) |
 | Ma Puzzle | 181209 | [181209-ma-puzzle.json](./181209-ma-puzzle.json) |
 | Ma vie en rogue | 328978 | [328978-ma-vie-en-rogue.json](./328978-ma-vie-en-rogue.json) |
 | MA-RI-A: Ningyoukan no Noroi | 112053 | [112053-ma-ri-a-ningyoukan-no-noroi.json](./112053-ma-ri-a-ningyoukan-no-noroi.json) |
@@ -4734,6 +4735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Stops Climate Change 64 | 250093 | [250093-mario-stops-climate-change-64.json](./250093-mario-stops-climate-change-64.json) |
 | Mario Strikers Charged | 2255 | [2255-mario-strikers-charged.json](./2255-mario-strikers-charged.json) |
 | Mario Strikers: Battle League | 191398 | [191398-mario-strikers-battle-league.json](./191398-mario-strikers-battle-league.json) |
+| Mario Strikers: Battle League - Version 1.1.0 | 406449 | [406449-mario-strikers-battle-league-version-1-1-0.json](./406449-mario-strikers-battle-league-version-1-1-0.json) |
 | Mario Super Sluggers | 3987 | [3987-mario-super-sluggers.json](./3987-mario-super-sluggers.json) |
 | Mario Super Sluggers Cards | 339844 | [339844-mario-super-sluggers-cards.json](./339844-mario-super-sluggers-cards.json) |
 | Mario Superstar | 275325 | [275325-mario-superstar.json](./275325-mario-superstar.json) |
@@ -13460,6 +13462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miku Legends 2 | 328207 | [328207-miku-legends-2.json](./328207-miku-legends-2.json) |
 | Miku Miku Hockey | 62780 | [62780-miku-miku-hockey.json](./62780-miku-miku-hockey.json) |
 | Miku Miku Hockey 2.0 | 365125 | [365125-miku-miku-hockey-2-0.json](./365125-miku-miku-hockey-2-0.json) |
+| Miku Monogatari: Yume to Taisetsu na Mono | 405256 | [405256-miku-monogatari-yume-to-taisetsu-na-mono.json](./405256-miku-monogatari-yume-to-taisetsu-na-mono.json) |
 | Miku no 2048 | 185743 | [185743-miku-no-2048.json](./185743-miku-no-2048.json) |
 | Miku Runner | 289890 | [289890-miku-runner.json](./289890-miku-runner.json) |
 | Miku-15 | 307502 | [307502-miku-15.json](./307502-miku-15.json) |
@@ -14457,6 +14460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minefields | 299512 | [299512-minefields.json](./299512-minefields.json) |
 | MineFight | 56625 | [56625-minefight.json](./56625-minefight.json) |
 | MineFinitum | 186276 | [186276-minefinitum.json](./186276-minefinitum.json) |
+| MineFun.io | 406692 | [406692-minefun-io.json](./406692-minefun-io.json) |
 | MineGeon: Renegades | 325205 | [325205-minegeon-renegades.json](./325205-minegeon-renegades.json) |
 | MineGeon: Space Mining Dungeon | 227369 | [227369-minegeon-space-mining-dungeon.json](./227369-minegeon-space-mining-dungeon.json) |
 | Minehunter | 41471 | [41471-minehunter.json](./41471-minehunter.json) |
