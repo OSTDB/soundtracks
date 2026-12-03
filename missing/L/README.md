@@ -4745,6 +4745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LettersFall 110% | 392794 | [392794-lettersfall-110.json](./392794-lettersfall-110.json) |
 | LetterStealth | 250171 | [250171-letterstealth.json](./250171-letterstealth.json) |
 | Letterswirl | 236972 | [236972-letterswirl.json](./236972-letterswirl.json) |
+| Lettres de Port-Lanterne | 431685 | [431685-lettres-de-port-lanterne.json](./431685-lettres-de-port-lanterne.json) |
 | Lettriq: Evaluez Votre QI Lettrique | 154733 | [154733-lettriq-evaluez-votre-qi-lettrique.json](./154733-lettriq-evaluez-votre-qi-lettrique.json) |
 | Lettro | 410579 | [410579-lettro.json](./410579-lettro.json) |
 | Lettters | 340564 | [340564-lettters.json](./340564-lettters.json) |
@@ -9597,6 +9598,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Lullabies: The Orphanage Chronicles | 304530 | [304530-lost-lullabies-the-orphanage-chronicles.json](./304530-lost-lullabies-the-orphanage-chronicles.json) |
 | Lost Lures | 387302 | [387302-lost-lures.json](./387302-lost-lures.json) |
 | Lost Luxury | 268896 | [268896-lost-luxury.json](./268896-lost-luxury.json) |
+| Lost Lyric | 392421 | [392421-lost-lyric.json](./392421-lost-lyric.json) |
 | Lost Manor | 302190 | [302190-lost-manor.json](./302190-lost-manor.json) |
 | Lost Mansion | 279836 | [279836-lost-mansion.json](./279836-lost-mansion.json) |
 | Lost Marbles | 204178 | [204178-lost-marbles.json](./204178-lost-marbles.json) |
