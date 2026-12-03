@@ -6707,7 +6707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phrase Master | 93332 | [93332-phrase-master.json](./93332-phrase-master.json) |
 | Phrase Party! | 95916 | [95916-phrase-party.json](./95916-phrase-party.json) |
 | Phrase Passport Japan A Travel Japanese Quiz | 407270 | [407270-phrase-passport-japan-a-travel-japanese-quiz.json](./407270-phrase-passport-japan-a-travel-japanese-quiz.json) |
-| Phrase Shift | 31145 | [31145-phrase-shift.json](./31145-phrase-shift.json) |
 | Phrased Out | 185740 | [185740-phrased-out.json](./185740-phrased-out.json) |
 | Phrasefight | 106115 | [106115-phrasefight.json](./106115-phrasefight.json) |
 | Phraze Craze | 307911 | [307911-phraze-craze.json](./307911-phraze-craze.json) |
@@ -6731,7 +6730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phyrexia | 208055 | [208055-phyrexia.json](./208055-phyrexia.json) |
 | Phyrok | 60941 | [60941-phyrok.json](./60941-phyrok.json) |
 | Physarum: Slime Mold Simulator | 165336 | [165336-physarum-slime-mold-simulator.json](./165336-physarum-slime-mold-simulator.json) |
-| PhysDrive | 30973 | [30973-physdrive.json](./30973-physdrive.json) |
 | Physiblock | 315426 | [315426-physiblock.json](./315426-physiblock.json) |
 | Physica-E | 55737 | [55737-physica-e.json](./55737-physica-e.json) |
 | Physical Contact: 2048 | 70884 | [70884-physical-contact-2048.json](./70884-physical-contact-2048.json) |
@@ -9047,7 +9045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pitch Shift | 180676 | [180676-pitch-shift.json](./180676-pitch-shift.json) |
 | Pitch Silent | 230154 | [230154-pitch-silent.json](./230154-pitch-silent.json) |
 | Pitch-Hit | 57710 | [57710-pitch-hit.json](./57710-pitch-hit.json) |
-| Pitch-Hit: Baseball | 31347 | [31347-pitch-hit-baseball.json](./31347-pitch-hit-baseball.json) |
 | Pitched Battle | 149785 | [149785-pitched-battle.json](./149785-pitched-battle.json) |
 | Pitcher and the Whale | 153355 | [153355-pitcher-and-the-whale.json](./153355-pitcher-and-the-whale.json) |
 | Pitcher's Duel | 44304 | [44304-pitchers-duel.json](./44304-pitchers-duel.json) |
@@ -9916,7 +9913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Zombie | 76389 | [76389-pixel-zombie.json](./76389-pixel-zombie.json) |
 | Pixel Zombie Survival | 155942 | [155942-pixel-zombie-survival.json](./155942-pixel-zombie-survival.json) |
 | Pixel Zumbi | 68502 | [68502-pixel-zumbi.json](./68502-pixel-zumbi.json) |
-| Pixel-Warfare: Pro | 31256 | [31256-pixel-warfare-pro.json](./31256-pixel-warfare-pro.json) |
 | Pixel: Are You Squared? | 35701 | [35701-pixel-are-you-squared.json](./35701-pixel-are-you-squared.json) |
 | Pixel's Hallows Eve | 139209 | [139209-pixels-hallows-eve.json](./139209-pixels-hallows-eve.json) |
 | Pixel's Time Paradox | 254264 | [254264-pixels-time-paradox.json](./254264-pixels-time-paradox.json) |
@@ -11140,7 +11136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Platoon | 79175 | [79175-platoon.json](./79175-platoon.json) |
 | Platoon Commander | 328034 | [328034-platoon-commander.json](./328034-platoon-commander.json) |
 | Platoon Leader | 152132 | [152132-platoon-leader.json](./152132-platoon-leader.json) |
-| Platro | 31346 | [31346-platro.json](./31346-platro.json) |
 | Platswarmers | 374235 | [374235-platswarmers.json](./374235-platswarmers.json) |
 | Plättchen Twist 'n' Paint | 21801 | [21801-plattchen-twist-n-paint.json](./21801-plattchen-twist-n-paint.json) |
 | PlatterMania | 291970 | [291970-plattermania.json](./291970-plattermania.json) |
@@ -14089,10 +14084,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polygeddon: Survive | 248035 | [248035-polygeddon-survive.json](./248035-polygeddon-survive.json) |
 | Polyglock | 348400 | [348400-polyglock.json](./348400-polyglock.json) |
 | Polyglot Language Learning Quiz | 370760 | [370760-polyglot-language-learning-quiz.json](./370760-polyglot-language-learning-quiz.json) |
-| Polygod | 31192 | [31192-polygod.json](./31192-polygod.json) |
 | Polygon | 130203 | [130203-polygon.json](./130203-polygon.json) |
 | Polygon Arena | 268976 | [268976-polygon-arena.json](./268976-polygon-arena.json) |
-| Polygon Attack | 31249 | [31249-polygon-attack.json](./31249-polygon-attack.json) |
 | Polygon Base | 274207 | [274207-polygon-base.json](./274207-polygon-base.json) |
 | Polygon Bit Battle Royale | 286311 | [286311-polygon-bit-battle-royale.json](./286311-polygon-bit-battle-royale.json) |
 | Polygon Evolution | 232599 | [232599-polygon-evolution.json](./232599-polygon-evolution.json) |
@@ -16488,7 +16481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primal Carnage: Extinction - Ultimate Spitter Pack | 274974 | [274974-primal-carnage-extinction-ultimate-spitter-pack.json](./274974-primal-carnage-extinction-ultimate-spitter-pack.json) |
 | Primal Carnage: Extinction - Ultimate Tyrant Pack | 274957 | [274957-primal-carnage-extinction-ultimate-tyrant-pack.json](./274957-primal-carnage-extinction-ultimate-tyrant-pack.json) |
 | Primal Carnage: Genesis | 80564 | [80564-primal-carnage-genesis.json](./80564-primal-carnage-genesis.json) |
-| Primal Carnage: Onslaught | 31029 | [31029-primal-carnage-onslaught.json](./31029-primal-carnage-onslaught.json) |
 | Primal Chronicles | 336618 | [336618-primal-chronicles.json](./336618-primal-chronicles.json) |
 | Primal Clicker | 427982 | [427982-primal-clicker.json](./427982-primal-clicker.json) |
 | Primal Dinosaur Shooter: Dino Killer | 374672 | [374672-primal-dinosaur-shooter-dino-killer.json](./374672-primal-dinosaur-shooter-dino-killer.json) |
