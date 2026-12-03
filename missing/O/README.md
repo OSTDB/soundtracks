@@ -271,6 +271,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oblivion Eagle | 231795 | [231795-oblivion-eagle.json](./231795-oblivion-eagle.json) |
 | Oblivion Eclipse | 216976 | [216976-oblivion-eclipse.json](./216976-oblivion-eclipse.json) |
 | Oblivion Eve | 290295 | [290295-oblivion-eve.json](./290295-oblivion-eve.json) |
+| Oblivion for Quake II | 402850 | [402850-oblivion-for-quake-ii.json](./402850-oblivion-for-quake-ii.json) |
 | Oblivion Lost Remake Semi-Official Patches: Standalone | 423905 | [423905-oblivion-lost-remake-semi-official-patches-standalone.json](./423905-oblivion-lost-remake-semi-official-patches-standalone.json) |
 | Oblivion Lost Remake: Vector of Alienation | 324631 | [324631-oblivion-lost-remake-vector-of-alienation.json](./324631-oblivion-lost-remake-vector-of-alienation.json) |
 | Oblivion Maiden | 407419 | [407419-oblivion-maiden.json](./407419-oblivion-maiden.json) |
@@ -4313,6 +4314,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orb Tour | 169496 | [169496-orb-tour.json](./169496-orb-tour.json) |
 | Orb Tower | 331951 | [331951-orb-tower.json](./331951-orb-tower.json) |
 | Orb-3D | 48191 | [48191-orb-3d.json](./48191-orb-3d.json) |
+| Orb.Farm | 403679 | [403679-orb-farm.json](./403679-orb-farm.json) |
 | Orb's Betrayal | 271732 | [271732-orbs-betrayal.json](./271732-orbs-betrayal.json) |
 | Orba | 391987 | [391987-orba.json](./391987-orba.json) |
 | Orbals | 145437 | [145437-orbals.json](./145437-orbals.json) |
