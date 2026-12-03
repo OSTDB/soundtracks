@@ -4496,6 +4496,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pegasus Door | 55647 | [55647-pegasus-door.json](./55647-pegasus-door.json) |
 | Pegasus Golden Five | 61480 | [61480-pegasus-golden-five.json](./61480-pegasus-golden-five.json) |
 | Pegasus II | 254970 | [254970-pegasus-ii.json](./254970-pegasus-ii.json) |
+| Pegasus Odyssey | 402200 | [402200-pegasus-odyssey.json](./402200-pegasus-odyssey.json) |
 | Pegasus: Broken Wings | 170677 | [170677-pegasus-broken-wings.json](./170677-pegasus-broken-wings.json) |
 | Pegaxy | 188410 | [188410-pegaxy.json](./188410-pegaxy.json) |
 | Pegdrop Hearts | 250166 | [250166-pegdrop-hearts.json](./250166-pegdrop-hearts.json) |
@@ -5283,6 +5284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Permafrost | 202319 | [202319-permafrost.json](./202319-permafrost.json) |
 | Permafrost | 302147 | [302147-permafrost.json](./302147-permafrost.json) |
 | Perman | 346037 | [346037-perman.json](./346037-perman.json) |
+| Perman Dai Pinch | 402035 | [402035-perman-dai-pinch.json](./402035-perman-dai-pinch.json) |
 | Perman Part 2: Himitsu Kessha Madoodan wo Taose! | 48349 | [48349-perman-part-2-himitsu-kessha-madoodan-wo-taose.json](./48349-perman-part-2-himitsu-kessha-madoodan-wo-taose.json) |
 | Perman World | 346040 | [346040-perman-world.json](./346040-perman-world.json) |
 | Perman: Enban wo Torikaese | 60747 | [60747-perman-enban-wo-torikaese.json](./60747-perman-enban-wo-torikaese.json) |
@@ -13231,6 +13233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokemon Shining Opal | 337420 | [337420-pokemon-shining-opal.json](./337420-pokemon-shining-opal.json) |
 | Pokémon Shining Pearl | 144052 | [144052-pokemon-shining-pearl.json](./144052-pokemon-shining-pearl.json) |
 | Pokémon Shinju Adventures | 331943 | [331943-pokemon-shinju-adventures.json](./331943-pokemon-shinju-adventures.json) |
+| Pokémon Shinobi | 401784 | [401784-pokemon-shinobi.json](./401784-pokemon-shinobi.json) |
 | Pokémon Shiny Gold Sigma | 306768 | [306768-pokemon-shiny-gold-sigma.json](./306768-pokemon-shiny-gold-sigma.json) |
 | Pokémon Shiny Gold Version | 284037 | [284037-pokemon-shiny-gold-version.json](./284037-pokemon-shiny-gold-version.json) |
 | Pokémon Showdown | 87797 | [87797-pokemon-showdown.json](./87797-pokemon-showdown.json) |
@@ -13688,6 +13691,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polaris | 276429 | [276429-polaris.json](./276429-polaris.json) |
 | Polaris | 305654 | [305654-polaris.json](./305654-polaris.json) |
 | Polaris | 380125 | [380125-polaris.json](./380125-polaris.json) |
+| Polaris | 402259 | [402259-polaris.json](./402259-polaris.json) |
 | Polaris Chord | 263343 | [263343-polaris-chord.json](./263343-polaris-chord.json) |
 | Polaris Outpost | 226991 | [226991-polaris-outpost.json](./226991-polaris-outpost.json) |
 | Polaris Outpost | 272037 | [272037-polaris-outpost.json](./272037-polaris-outpost.json) |
