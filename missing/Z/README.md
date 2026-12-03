@@ -1493,13 +1493,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zippy the Circle: Special | 229474 | [229474-zippy-the-circle-special.json](./229474-zippy-the-circle-special.json) |
 | Zippy the Porcupine | 18411 | [18411-zippy-the-porcupine.json](./18411-zippy-the-porcupine.json) |
 | Zippy Zombi | 73813 | [73813-zippy-zombi.json](./73813-zippy-zombi.json) |
+| ZipZaps Street Rally | 394057 | [394057-zipzaps-street-rally.json](./394057-zipzaps-street-rally.json) |
 | Ziq | 105068 | [105068-ziq.json](./105068-ziq.json) |
 | Ziria | 106091 | [106091-ziria.json](./106091-ziria.json) |
 | Ziriax | 80305 | [80305-ziriax.json](./80305-ziriax.json) |
 | Zirkus-Simulator 2013 | 52781 | [52781-zirkus-simulator-2013.json](./52781-zirkus-simulator-2013.json) |
 | Ziro | 9298 | [9298-ziro.json](./9298-ziro.json) |
 | Zirquitz | 333803 | [333803-zirquitz.json](./333803-zirquitz.json) |
-| Zissi's Island | 31644 | [31644-zissis-island.json](./31644-zissis-island.json) |
 | Zitifono | 362715 | [362715-zitifono.json](./362715-zitifono.json) |
 | Zitrax | 106305 | [106305-zitrax.json](./106305-zitrax.json) |
 | Zits and Giggles | 91475 | [91475-zits-and-giggles.json](./91475-zits-and-giggles.json) |
@@ -1806,7 +1806,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Cafe | 316348 | [316348-zombie-cafe.json](./316348-zombie-cafe.json) |
 | Zombie Call: Trigger 3D | 187311 | [187311-zombie-call-trigger-3d.json](./187311-zombie-call-trigger-3d.json) |
 | Zombie Cam Body Cam Shooter | 369790 | [369790-zombie-cam-body-cam-shooter.json](./369790-zombie-cam-body-cam-shooter.json) |
-| Zombie Camp | 31985 | [31985-zombie-camp.json](./31985-zombie-camp.json) |
 | Zombie Camp Apocalypse | 196614 | [196614-zombie-camp-apocalypse.json](./196614-zombie-camp-apocalypse.json) |
 | Zombie Camping | 155972 | [155972-zombie-camping.json](./155972-zombie-camping.json) |
 | Zombie Cards: Survival Showdown | 318885 | [318885-zombie-cards-survival-showdown.json](./318885-zombie-cards-survival-showdown.json) |
@@ -2448,7 +2447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombiology | 301638 | [301638-zombiology.json](./301638-zombiology.json) |
 | Zombion: Survival | 283071 | [283071-zombion-survival.json](./283071-zombion-survival.json) |
 | Zombiotik | 117446 | [117446-zombiotik.json](./117446-zombiotik.json) |
-| Zombitatos the end of the Pc master race | 31916 | [31916-zombitatos-the-end-of-the-pc-master-race.json](./31916-zombitatos-the-end-of-the-pc-master-race.json) |
 | Zombitsu | 23484 | [23484-zombitsu.json](./23484-zombitsu.json) |
 | ZombiU 2 | 284514 | [284514-zombiu-2.json](./284514-zombiu-2.json) |
 | ZombLabs | 31891 | [31891-zomblabs.json](./31891-zomblabs.json) |
