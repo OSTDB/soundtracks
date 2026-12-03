@@ -696,6 +696,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paddle Master VR | 75202 | [75202-paddle-master-vr.json](./75202-paddle-master-vr.json) |
 | Paddle Momentum | 413904 | [413904-paddle-momentum.json](./413904-paddle-momentum.json) |
 | Paddle Paddle Paddle | 336330 | [336330-paddle-paddle-paddle.json](./336330-paddle-paddle-paddle.json) |
+| Paddle Pals | 432692 | [432692-paddle-pals.json](./432692-paddle-pals.json) |
 | Paddle Pop Kombatei | 388895 | [388895-paddle-pop-kombatei.json](./388895-paddle-pop-kombatei.json) |
 | Paddle Protectors | 270498 | [270498-paddle-protectors.json](./270498-paddle-protectors.json) |
 | Paddle Together | 366244 | [366244-paddle-together.json](./366244-paddle-together.json) |
@@ -6238,6 +6239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phantom Playhouse | 331949 | [331949-phantom-playhouse.json](./331949-phantom-playhouse.json) |
 | Phantom Processing | 360909 | [360909-phantom-processing.json](./360909-phantom-processing.json) |
 | Phantom Project | 192623 | [192623-phantom-project.json](./192623-phantom-project.json) |
+| Phantom Protocol | 432701 | [432701-phantom-protocol.json](./432701-phantom-protocol.json) |
 | Phantom Proxy | 149172 | [149172-phantom-proxy.json](./149172-phantom-proxy.json) |
 | Phantom Racing | 199443 | [199443-phantom-racing.json](./199443-phantom-racing.json) |
 | Phantom Recall | 214338 | [214338-phantom-recall.json](./214338-phantom-recall.json) |
@@ -12202,6 +12204,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poetry of Blood: Eclipse | 247614 | [247614-poetry-of-blood-eclipse.json](./247614-poetry-of-blood-eclipse.json) |
 | Poetry Pigeon | 309604 | [309604-poetry-pigeon.json](./309604-poetry-pigeon.json) |
 | Poetry, wine and sword | 158186 | [158186-poetry-wine-and-sword.json](./158186-poetry-wine-and-sword.json) |
+| Pofi's Highway Crew | 432660 | [432660-pofis-highway-crew.json](./432660-pofis-highway-crew.json) |
 | Pog | 168510 | [168510-pog.json](./168510-pog.json) |
 | Pog 2 | 157503 | [157503-pog-2.json](./157503-pog-2.json) |
 | Pog 3 | 152961 | [152961-pog-3.json](./152961-pog-3.json) |
