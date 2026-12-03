@@ -2081,6 +2081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HappyKids | 335234 | [335234-happykids.json](./335234-happykids.json) |
 | Happyland Adventures | 50094 | [50094-happyland-adventures.json](./50094-happyland-adventures.json) |
 | Happyland Adventures - Xmas Edition | 138841 | [138841-happyland-adventures-xmas-edition.json](./138841-happyland-adventures-xmas-edition.json) |
+| HappyMinesweeper | 405186 | [405186-happyminesweeper.json](./405186-happyminesweeper.json) |
 | HappyPlayers | 201186 | [201186-happyplayers.json](./201186-happyplayers.json) |
 | HappySnowMan | 236540 | [236540-happysnowman.json](./236540-happysnowman.json) |
 | HappyTruck: Fruit Express | 261945 | [261945-happytruck-fruit-express.json](./261945-happytruck-fruit-express.json) |
@@ -2617,6 +2618,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harry Potter: Skurge Challenge | 305737 | [305737-harry-potter-skurge-challenge.json](./305737-harry-potter-skurge-challenge.json) |
 | Harry Potter: Spells | 66432 | [66432-harry-potter-spells.json](./66432-harry-potter-spells.json) |
 | Harry Potter: Wizards Unite | 75563 | [75563-harry-potter-wizards-unite.json](./75563-harry-potter-wizards-unite.json) |
+| Harry Quantum 3: Cheese Carnival | 404635 | [404635-harry-quantum-3-cheese-carnival.json](./404635-harry-quantum-3-cheese-carnival.json) |
+| Harry Quantum 4: Doc Star | 404636 | [404636-harry-quantum-4-doc-star.json](./404636-harry-quantum-4-doc-star.json) |
 | Harry Quantum Episode 1: TV Go Home | 404417 | [404417-harry-quantum-episode-1-tv-go-home.json](./404417-harry-quantum-episode-1-tv-go-home.json) |
 | Harry Quantum Episode 2: Unmasked | 404494 | [404494-harry-quantum-episode-2-unmasked.json](./404494-harry-quantum-episode-2-unmasked.json) |
 | Harry Styles Heardle | 225622 | [225622-harry-styles-heardle.json](./225622-harry-styles-heardle.json) |
@@ -11100,6 +11103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hong Kong Obscure | 245861 | [245861-hong-kong-obscure.json](./245861-hong-kong-obscure.json) |
 | Hong Kong Phooey: No.1 Super Guy | 71528 | [71528-hong-kong-phooey-no-1-super-guy.json](./71528-hong-kong-phooey-no-1-super-guy.json) |
 | Hong Lou Meng: Lin Daiyu yu Bei Jing Wang | 394801 | [394801-hong-lou-meng-lin-daiyu-yu-bei-jing-wang.json](./394801-hong-lou-meng-lin-daiyu-yu-bei-jing-wang.json) |
+| Hōng Yú Méng | 431779 | [431779-hong-yu-meng.json](./431779-hong-yu-meng.json) |
 | Hónghuǒ | 137764 | [137764-honghuo.json](./137764-honghuo.json) |
 | HongKong Noir | 255283 | [255283-hongkong-noir.json](./255283-hongkong-noir.json) |
 | Honjou Rendoku to Ushinawareta Nachlass | 398976 | [398976-honjou-rendoku-to-ushinawareta-nachlass.json](./398976-honjou-rendoku-to-ushinawareta-nachlass.json) |
@@ -12726,6 +12730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houkago Yuri Ecchi | 428352 | [428352-houkago-yuri-ecchi.json](./428352-houkago-yuri-ecchi.json) |
 | Houkagou Colorful Step: Bunka-bu! | 202597 | [202597-houkagou-colorful-step-bunka-bu.json](./202597-houkagou-colorful-step-bunka-bu.json) |
 | Houkagou Colorful Step: Undou-bu! | 202596 | [202596-houkagou-colorful-step-undou-bu.json](./202596-houkagou-colorful-step-undou-bu.json) |
+| Houkai-mura | 405250 | [405250-houkai-mura.json](./405250-houkai-mura.json) |
 | Houm | 417430 | [417430-houm.json](./417430-houm.json) |
 | Houma Hunter Lime | 117027 | [117027-houma-hunter-lime.json](./117027-houma-hunter-lime.json) |
 | Houma Hunter Lime Dai 02 Wa | 117028 | [117028-houma-hunter-lime-dai-02-wa.json](./117028-houma-hunter-lime-dai-02-wa.json) |
@@ -14595,6 +14600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper Scuffle | 114338 | [114338-hyper-scuffle.json](./114338-hyper-scuffle.json) |
 | Hyper Securities 2 | 295947 | [295947-hyper-securities-2.json](./295947-hyper-securities-2.json) |
 | Hyper Securities S | 247349 | [247349-hyper-securities-s.json](./247349-hyper-securities-s.json) |
+| Hyper Securities: Kinmirai Bishoujo Police Nisshi | 406640 | [406640-hyper-securities-kinmirai-bishoujo-police-nisshi.json](./406640-hyper-securities-kinmirai-bishoujo-police-nisshi.json) |
 | Hyper Sentinel | 85191 | [85191-hyper-sentinel.json](./85191-hyper-sentinel.json) |
 | Hyper Sentinel Fusion | 336447 | [336447-hyper-sentinel-fusion.json](./336447-hyper-sentinel-fusion.json) |
 | Hyper Shapes | 232443 | [232443-hyper-shapes.json](./232443-hyper-shapes.json) |
