@@ -3575,6 +3575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Up Words | 200370 | [200370-up-words.json](./200370-up-words.json) |
 | Up Yours | 93093 | [93093-up-yours.json](./93093-up-yours.json) |
 | Up-Beat!! | 414561 | [414561-up-beat.json](./414561-up-beat.json) |
+| Up, Up! Neon Stairs | 432716 | [432716-up-up-neon-stairs.json](./432716-up-up-neon-stairs.json) |
 | Up! The Floor Is Lava | 303705 | [303705-up-the-floor-is-lava.json](./303705-up-the-floor-is-lava.json) |
 | Up'n Down | 40091 | [40091-upn-down.json](./40091-upn-down.json) |
 | Upaon: A Snake's Journey | 153754 | [153754-upaon-a-snakes-journey.json](./153754-upaon-a-snakes-journey.json) |
