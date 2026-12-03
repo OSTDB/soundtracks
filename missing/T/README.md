@@ -12421,6 +12421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Hole Town | 304912 | [304912-the-hole-town.json](./304912-the-hole-town.json) |
 | The Holiday Bakeoff | 325348 | [325348-the-holiday-bakeoff.json](./325348-the-holiday-bakeoff.json) |
 | The Holiday Express: Runaway Elf | 231000 | [231000-the-holiday-express-runaway-elf.json](./231000-the-holiday-express-runaway-elf.json) |
+| The Holiday Mod | 393143 | [393143-the-holiday-mod.json](./393143-the-holiday-mod.json) |
 | The Holiday Story | 377875 | [377875-the-holiday-story.json](./377875-the-holiday-story.json) |
 | The Hollow | 14116 | [14116-the-hollow.json](./14116-the-hollow.json) |
 | The Hollow | 388518 | [388518-the-hollow.json](./388518-the-hollow.json) |
@@ -18524,6 +18525,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Scary Square | 169862 | [169862-the-scary-square.json](./169862-the-scary-square.json) |
 | The Scavenger | 69198 | [69198-the-scavenger.json](./69198-the-scavenger.json) |
 | The Scene Of the Crime | 383374 | [383374-the-scene-of-the-crime.json](./383374-the-scene-of-the-crime.json) |
+| The Scene of the Crime: Dream of Murder | 392741 | [392741-the-scene-of-the-crime-dream-of-murder.json](./392741-the-scene-of-the-crime-dream-of-murder.json) |
 | The Scene of the Crime: Golden Doll | 392733 | [392733-the-scene-of-the-crime-golden-doll.json](./392733-the-scene-of-the-crime-golden-doll.json) |
 | The Scenic Treasures - Japanese Learning Visual Novel | 112927 | [112927-the-scenic-treasures-japanese-learning-visual-novel.json](./112927-the-scenic-treasures-japanese-learning-visual-novel.json) |
 | The Scent of Home | 181729 | [181729-the-scent-of-home.json](./181729-the-scent-of-home.json) |
@@ -24379,7 +24381,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiěxuè Gōngshā | 151615 | [151615-tiexue-gongsha.json](./151615-tiexue-gongsha.json) |
 | Tiff and Tussle | 288614 | [288614-tiff-and-tussle.json](./288614-tiff-and-tussle.json) |
 | Tiffany Alvord Dream World | 233079 | [233079-tiffany-alvord-dream-world.json](./233079-tiffany-alvord-dream-world.json) |
+| Tiffy’s Magical Tales: Ali Baba and the Forty Thieves | 391674 | [391674-tiffy-s-magical-tales-ali-baba-and-the-forty-thieves.json](./391674-tiffy-s-magical-tales-ali-baba-and-the-forty-thieves.json) |
 | Tiffy's Magical Tales: Pinocchio | 323976 | [323976-tiffys-magical-tales-pinocchio.json](./323976-tiffys-magical-tales-pinocchio.json) |
+| Tiffy's Magical Tales: Thumbelina | 391673 | [391673-tiffys-magical-tales-thumbelina.json](./391673-tiffys-magical-tales-thumbelina.json) |
 | Tiger & Bunny: Hero's Day | 63842 | [63842-tiger-and-bunny-heros-day.json](./63842-tiger-and-bunny-heros-day.json) |
 | Tiger & Bunny: On Air Jack! | 64861 | [64861-tiger-and-bunny-on-air-jack.json](./64861-tiger-and-bunny-on-air-jack.json) |
 | Tiger & Elpho | 175479 | [175479-tiger-and-elpho.json](./175479-tiger-and-elpho.json) |
@@ -29248,6 +29252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tonari ni Kanojo no Iru Shiawase: Two Farce | 70892 | [70892-tonari-ni-kanojo-no-iru-shiawase-two-farce.json](./70892-tonari-ni-kanojo-no-iru-shiawase-two-farce.json) |
 | Tonari ni Kanojo no Iru Shiawase: Winter Guest | 142444 | [142444-tonari-ni-kanojo-no-iru-shiawase-winter-guest.json](./142444-tonari-ni-kanojo-no-iru-shiawase-winter-guest.json) |
 | Tonari ni Kanojo no Iru Shiawase: Winter Guest - Limited Edition | 212314 | [212314-tonari-ni-kanojo-no-iru-shiawase-winter-guest-limited-edition.json](./212314-tonari-ni-kanojo-no-iru-shiawase-winter-guest-limited-edition.json) |
+| Tonari no Heya ni Rasubosu ga Iru. | 393943 | [393943-tonari-no-heya-ni-rasubosu-ga-iru.json](./393943-tonari-no-heya-ni-rasubosu-ga-iru.json) |
 | Tonari no My Teacher | 98017 | [98017-tonari-no-my-teacher.json](./98017-tonari-no-my-teacher.json) |
 | Tonari no Princess Rolfee! | 70402 | [70402-tonari-no-princess-rolfee.json](./70402-tonari-no-princess-rolfee.json) |
 | Tonari no Totoro | 184324 | [184324-tonari-no-totoro.json](./184324-tonari-no-totoro.json) |
@@ -30429,6 +30434,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touch 'N' Go | 73214 | [73214-touch-n-go.json](./73214-touch-n-go.json) |
 | Touch 'N' Play Collection | 206746 | [206746-touch-n-play-collection.json](./206746-touch-n-play-collection.json) |
 | Touch & Explore | 235120 | [235120-touch-and-explore.json](./235120-touch-and-explore.json) |
+| Touch & Go! | 425918 | [425918-touch-and-go.json](./425918-touch-and-go.json) |
 | Touch Battle Ninja | 58828 | [58828-touch-battle-ninja.json](./58828-touch-battle-ninja.json) |
 | Touch Battle Tank 3D | 55907 | [55907-touch-battle-tank-3d.json](./55907-touch-battle-tank-3d.json) |
 | Touch Battle Tank 3D-2 | 55912 | [55912-touch-battle-tank-3d-2.json](./55912-touch-battle-tank-3d-2.json) |
