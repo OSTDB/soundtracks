@@ -3573,6 +3573,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Action Man: Search For Base X | 49868 | [49868-action-man-search-for-base-x.json](./49868-action-man-search-for-base-x.json) |
 | Action Mania | 255866 | [255866-action-mania.json](./255866-action-mania.json) |
 | Action Masters | 92808 | [92808-action-masters.json](./92808-action-masters.json) |
+| Action Maze | 401558 | [401558-action-maze.json](./401558-action-maze.json) |
 | Action Mogura | 165098 | [165098-action-mogura.json](./165098-action-mogura.json) |
 | Action Ninja Dash | 237608 | [237608-action-ninja-dash.json](./237608-action-ninja-dash.json) |
 | Action Pachio | 38352 | [38352-action-pachio.json](./38352-action-pachio.json) |
@@ -7569,6 +7570,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alchemy | 337805 | [337805-alchemy.json](./337805-alchemy.json) |
 | Alchemy | 3754 | [3754-alchemy.json](./3754-alchemy.json) |
 | Alchemy | 397482 | [397482-alchemy.json](./397482-alchemy.json) |
+| Alchemy | 401612 | [401612-alchemy.json](./401612-alchemy.json) |
 | Alchemy | 426397 | [426397-alchemy.json](./426397-alchemy.json) |
 | Alchemy 1000 | 134383 | [134383-alchemy-1000.json](./134383-alchemy-1000.json) |
 | Alchemy Absorption: Melody | 157940 | [157940-alchemy-absorption-melody.json](./157940-alchemy-absorption-melody.json) |
@@ -17331,6 +17333,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Artur's Pinball | 231197 | [231197-arturs-pinball.json](./231197-arturs-pinball.json) |
 | Artura | 11918 | [11918-artura.json](./11918-artura.json) |
 | Artus Against the Demon of the Museum | 310663 | [310663-artus-against-the-demon-of-the-museum.json](./310663-artus-against-the-demon-of-the-museum.json) |
+| Aru Hi Totsuzen Top Ota ga Tan'ori Shita | 401852 | [401852-aru-hi-totsuzen-top-ota-ga-tanori-shita.json](./401852-aru-hi-totsuzen-top-ota-ga-tanori-shita.json) |
 | Aru Kanrinin no Koi: Autumn + Winter | 246942 | [246942-aru-kanrinin-no-koi-autumn-winter.json](./246942-aru-kanrinin-no-koi-autumn-winter.json) |
 | Aru Kanrinin no Koi: Between the Seasons | 246943 | [246943-aru-kanrinin-no-koi-between-the-seasons.json](./246943-aru-kanrinin-no-koi-between-the-seasons.json) |
 | Aru Kanrinin no Koi: Spring + Summer | 246938 | [246938-aru-kanrinin-no-koi-spring-summer.json](./246938-aru-kanrinin-no-koi-spring-summer.json) |
