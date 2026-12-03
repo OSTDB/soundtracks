@@ -684,7 +684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OctoRaid VR | 192604 | [192604-octoraid-vr.json](./192604-octoraid-vr.json) |
 | Octordle | 194880 | [194880-octordle.json](./194880-octordle.json) |
 | OctorSpace | 74141 | [74141-octorspace.json](./74141-octorspace.json) |
-| Octoshield VR | 32392 | [32392-octoshield-vr.json](./32392-octoshield-vr.json) |
 | Octov | 25754 | [25754-octov.json](./25754-octov.json) |
 | Octro Tambola | 173883 | [173883-octro-tambola.json](./173883-octro-tambola.json) |
 | Octrons Challenge Reloaded | 229883 | [229883-octrons-challenge-reloaded.json](./229883-octrons-challenge-reloaded.json) |
@@ -917,7 +916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oekaki Programmer | 346041 | [346041-oekaki-programmer.json](./346041-oekaki-programmer.json) |
 | Oekaki Puzzle Battle Vol. 1: Yuusha-Oh GaoGaiGar Version | 124427 | [124427-oekaki-puzzle-battle-vol-1-yuusha-oh-gaogaigar-version.json](./124427-oekaki-puzzle-battle-vol-1-yuusha-oh-gaogaigar-version.json) |
 | Oel | 62611 | [62611-oel.json](./62611-oel.json) |
-| Oese | 32490 | [32490-oese.json](./32490-oese.json) |
 | Oeuf | 375317 | [375317-oeuf.json](./375317-oeuf.json) |
 | Of a Feather | 178515 | [178515-of-a-feather.json](./178515-of-a-feather.json) |
 | Of Ash and Dust | 313253 | [313253-of-ash-and-dust.json](./313253-of-ash-and-dust.json) |
@@ -949,7 +947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of Light and Darkness: The Prophecy | 50385 | [50385-of-light-and-darkness-the-prophecy.json](./50385-of-light-and-darkness-the-prophecy.json) |
 | Of Light and Darkness: The Prophecy - Premonitions | 79564 | [79564-of-light-and-darkness-the-prophecy-premonitions.json](./79564-of-light-and-darkness-the-prophecy-premonitions.json) |
 | Of Love and Eternity | 176129 | [176129-of-love-and-eternity.json](./176129-of-love-and-eternity.json) |
-| Of Love and Sorrow | 32161 | [32161-of-love-and-sorrow.json](./32161-of-love-and-sorrow.json) |
 | Of Love and Violence | 409236 | [409236-of-love-and-violence.json](./409236-of-love-and-violence.json) |
 | Of Man and War | 184865 | [184865-of-man-and-war.json](./184865-of-man-and-war.json) |
 | Of Me and My Mirror | 380680 | [380680-of-me-and-my-mirror.json](./380680-of-me-and-my-mirror.json) |
@@ -3040,7 +3037,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Slime Army | 307597 | [307597-one-slime-army.json](./307597-one-slime-army.json) |
 | One Small Favor | 163859 | [163859-one-small-favor.json](./163859-one-small-favor.json) |
 | One Small Favor | 176929 | [176929-one-small-favor.json](./176929-one-small-favor.json) |
-| One Small Fire At A Time | 32577 | [32577-one-small-fire-at-a-time.json](./32577-one-small-fire-at-a-time.json) |
 | One Small Square Backyard | 209024 | [209024-one-small-square-backyard.json](./209024-one-small-square-backyard.json) |
 | One Sock Short | 428589 | [428589-one-sock-short.json](./428589-one-sock-short.json) |
 | One Socket | 295611 | [295611-one-socket.json](./295611-one-socket.json) |
@@ -4132,7 +4128,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operator | 250827 | [250827-operator.json](./250827-operator.json) |
 | Operator 41 | 125511 | [125511-operator-41.json](./125511-operator-41.json) |
 | Operator Ace's Simple Infinite Survival | 278734 | [278734-operator-aces-simple-infinite-survival.json](./278734-operator-aces-simple-infinite-survival.json) |
-| Operator Overload | 32378 | [32378-operator-overload.json](./32378-operator-overload.json) |
 | Operator Unknown | 374424 | [374424-operator-unknown.json](./374424-operator-unknown.json) |
 | Operator: Drones | 257894 | [257894-operator-drones.json](./257894-operator-drones.json) |
 | Operator: Northridge Park | 148333 | [148333-operator-northridge-park.json](./148333-operator-northridge-park.json) |
@@ -4425,7 +4420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Shipyards | 123945 | [123945-orbital-shipyards.json](./123945-orbital-shipyards.json) |
 | Orbital Siege | 365057 | [365057-orbital-siege.json](./365057-orbital-siege.json) |
 | Orbital Strike VR | 136464 | [136464-orbital-strike-vr.json](./136464-orbital-strike-vr.json) |
-| Orbital Strike: Arena | 32316 | [32316-orbital-strike-arena.json](./32316-orbital-strike-arena.json) |
 | Orbital Survivor | 378680 | [378680-orbital-survivor.json](./378680-orbital-survivor.json) |
 | Orbital Traffic Controller | 399778 | [399778-orbital-traffic-controller.json](./399778-orbital-traffic-controller.json) |
 | Orbital X | 31797 | [31797-orbital-x.json](./31797-orbital-x.json) |
@@ -4489,7 +4483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orc Covenant | 236076 | [236076-orc-covenant.json](./236076-orc-covenant.json) |
 | Orc Dungeon | 115294 | [115294-orc-dungeon.json](./115294-orc-dungeon.json) |
 | Orc Hunt | 186277 | [186277-orc-hunt.json](./186277-orc-hunt.json) |
-| Orc Hunter VR | 32275 | [32275-orc-hunter-vr.json](./32275-orc-hunter-vr.json) |
 | Orc Hunter: Elven Archers VR | 333269 | [333269-orc-hunter-elven-archers-vr.json](./333269-orc-hunter-elven-archers-vr.json) |
 | Orc Incremental | 399030 | [399030-orc-incremental.json](./399030-orc-incremental.json) |
 | Orc Incursion | 292754 | [292754-orc-incursion.json](./292754-orc-incursion.json) |
@@ -5115,7 +5108,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osomatsu-san: NEET Dasshutsu Spiral!! | 56253 | [56253-osomatsu-san-neet-dasshutsu-spiral.json](./56253-osomatsu-san-neet-dasshutsu-spiral.json) |
 | Osouji Sentai Clean Keeper | 91785 | [91785-osouji-sentai-clean-keeper.json](./91785-osouji-sentai-clean-keeper.json) |
 | Osouji Sentai Clean Keeper H | 91784 | [91784-osouji-sentai-clean-keeper-h.json](./91784-osouji-sentai-clean-keeper-h.json) |
-| Osozaki: Late Blooming - First | 32661 | [32661-osozaki-late-blooming-first.json](./32661-osozaki-late-blooming-first.json) |
 | OSP Entertainment Complete Archive | 63792 | [63792-osp-entertainment-complete-archive.json](./63792-osp-entertainment-complete-archive.json) |
 | Ospesjel | 297415 | [297415-ospesjel.json](./297415-ospesjel.json) |
 | OSR Unhinged | 91946 | [91946-osr-unhinged.json](./91946-osr-unhinged.json) |
@@ -6405,7 +6397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overdrive Warfare: Premium Edition | 353357 | [353357-overdrive-warfare-premium-edition.json](./353357-overdrive-warfare-premium-edition.json) |
 | Overdriven | 94063 | [94063-overdriven.json](./94063-overdriven.json) |
 | Overdriven Evolution | 207574 | [207574-overdriven-evolution.json](./207574-overdriven-evolution.json) |
-| Overdriven Reloaded | 32259 | [32259-overdriven-reloaded.json](./32259-overdriven-reloaded.json) |
 | Overdriven Reloaded: Special Edition | 53438 | [53438-overdriven-reloaded-special-edition.json](./53438-overdriven-reloaded-special-edition.json) |
 | Overdue | 419224 | [419224-overdue.json](./419224-overdue.json) |
 | Overdue | 426297 | [426297-overdue.json](./426297-overdue.json) |
@@ -6444,7 +6435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overheat | 163156 | [163156-overheat.json](./163156-overheat.json) |
 | Overheat | 417171 | [417171-overheat.json](./417171-overheat.json) |
 | Overheat: Kitchen Chaos | 324134 | [324134-overheat-kitchen-chaos.json](./324134-overheat-kitchen-chaos.json) |
-| Overhell | 32555 | [32555-overhell.json](./32555-overhell.json) |
 | Overhills | 279108 | [279108-overhills.json](./279108-overhills.json) |
 | Overhit | 119204 | [119204-overhit.json](./119204-overhit.json) |
 | Overhours | 253599 | [253599-overhours.json](./253599-overhours.json) |
