@@ -8963,6 +8963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highgrounds | 179824 | [179824-highgrounds.json](./179824-highgrounds.json) |
 | HighKing | 320036 | [320036-highking.json](./320036-highking.json) |
 | Highland Games | 417472 | [417472-highland-games.json](./417472-highland-games.json) |
+| Highland Gods | 432865 | [432865-highland-gods.json](./432865-highland-gods.json) |
 | Highland Haven | 402725 | [402725-highland-haven.json](./402725-highland-haven.json) |
 | Highland Huntress | 302079 | [302079-highland-huntress.json](./302079-highland-huntress.json) |
 | Highland Panic | 248077 | [248077-highland-panic.json](./248077-highland-panic.json) |
@@ -11442,6 +11443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hop N' Swap | 340481 | [340481-hop-n-swap.json](./340481-hop-n-swap.json) |
 | Hop Off | 184958 | [184958-hop-off.json](./184958-hop-off.json) |
 | Hop on It | 332890 | [332890-hop-on-it.json](./332890-hop-on-it.json) |
+| Hop or Plop! | 432804 | [432804-hop-or-plop.json](./432804-hop-or-plop.json) |
 | Hop Owl | 255544 | [255544-hop-owl.json](./255544-hop-owl.json) |
 | Hop Rocket | 384806 | [384806-hop-rocket.json](./384806-hop-rocket.json) |
 | Hop Skip and Thump | 187257 | [187257-hop-skip-and-thump.json](./187257-hop-skip-and-thump.json) |
@@ -14282,6 +14284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hustler 2055 | 84425 | [84425-hustler-2055.json](./84425-hustler-2055.json) |
 | Hustlerix | 260277 | [260277-hustlerix.json](./260277-hustlerix.json) |
 | Hustomten | 167564 | [167564-hustomten.json](./167564-hustomten.json) |
+| HUSTory Keeper | 432457 | [432457-hustory-keeper.json](./432457-hustory-keeper.json) |
 | Hutaoriji: Emoji Girl Menhera | 188360 | [188360-hutaoriji-emoji-girl-menhera.json](./188360-hutaoriji-emoji-girl-menhera.json) |
 | Huts | 129575 | [129575-huts.json](./129575-huts.json) |
 | Hutspiel | 367456 | [367456-hutspiel.json](./367456-hutspiel.json) |
