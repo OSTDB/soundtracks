@@ -370,6 +370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nameless Origin | 230190 | [230190-nameless-origin.json](./230190-nameless-origin.json) |
 | Nameless Record | 163757 | [163757-nameless-record.json](./163757-nameless-record.json) |
 | Nameless Shells | 267916 | [267916-nameless-shells.json](./267916-nameless-shells.json) |
+| Nameless the Game | 393341 | [393341-nameless-the-game.json](./393341-nameless-the-game.json) |
 | Nameless Worlds | 117585 | [117585-nameless-worlds.json](./117585-nameless-worlds.json) |
 | Nameless: The Departed Cycle | 224188 | [224188-nameless-the-departed-cycle.json](./224188-nameless-the-departed-cycle.json) |
 | Nameless: the Hackers | 200322 | [200322-nameless-the-hackers.json](./200322-nameless-the-hackers.json) |
