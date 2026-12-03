@@ -3264,7 +3264,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual World | 311302 | [311302-virtual-world.json](./311302-virtual-world.json) |
 | Virtual World Primus | 172105 | [172105-virtual-world-primus.json](./172105-virtual-world-primus.json) |
 | Virtual World: Digital Girl | 379544 | [379544-virtual-world-digital-girl.json](./379544-virtual-world-digital-girl.json) |
-| Virtual-O | 31266 | [31266-virtual-o.json](./31266-virtual-o.json) |
 | VirtualAbbey | 107131 | [107131-virtualabbey.json](./107131-virtualabbey.json) |
 | VirtualBus | 383790 | [383790-virtualbus.json](./383790-virtualbus.json) |
 | VirtualBuster | 289915 | [289915-virtualbuster.json](./289915-virtualbuster.json) |
@@ -3835,7 +3834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Raider | 362041 | [362041-void-raider.json](./362041-void-raider.json) |
 | Void Raiders | 19105 | [19105-void-raiders.json](./19105-void-raiders.json) |
 | Void Raiders | 335962 | [335962-void-raiders.json](./335962-void-raiders.json) |
-| Void Rangers | 31277 | [31277-void-rangers.json](./31277-void-rangers.json) |
 | Void Reaper | 280129 | [280129-void-reaper.json](./280129-void-reaper.json) |
 | Void Reaver | 390730 | [390730-void-reaver.json](./390730-void-reaver.json) |
 | Void Red | 376001 | [376001-void-red.json](./376001-void-red.json) |
@@ -4334,7 +4332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxotron | 405237 | [405237-voxotron.json](./405237-voxotron.json) |
 | Voxquarter | 366461 | [366461-voxquarter.json](./366461-voxquarter.json) |
 | Voxquest: The Firebird | 193574 | [193574-voxquest-the-firebird.json](./193574-voxquest-the-firebird.json) |
-| VoxreD | 31083 | [31083-voxred.json](./31083-voxred.json) |
 | Voxrush | 211138 | [211138-voxrush.json](./211138-voxrush.json) |
 | VoxStory | 137887 | [137887-voxstory.json](./137887-voxstory.json) |
 | VoxSys | 247847 | [247847-voxsys.json](./247847-voxsys.json) |
@@ -4523,7 +4520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Invaders: Complete Edition | 53018 | [53018-vr-invaders-complete-edition.json](./53018-vr-invaders-complete-edition.json) |
 | VR Jetpack Game | 123389 | [123389-vr-jetpack-game.json](./123389-vr-jetpack-game.json) |
 | VR Jogger | 107951 | [107951-vr-jogger.json](./107951-vr-jogger.json) |
-| VR Journey | 31345 | [31345-vr-journey.json](./31345-vr-journey.json) |
 | VR Jurassic Escape | 146971 | [146971-vr-jurassic-escape.json](./146971-vr-jurassic-escape.json) |
 | VR Jurassic island roller coaster | 208645 | [208645-vr-jurassic-island-roller-coaster.json](./208645-vr-jurassic-island-roller-coaster.json) |
 | VR Kanojo | 75900 | [75900-vr-kanojo.json](./75900-vr-kanojo.json) |
@@ -4966,7 +4962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vyulettes | 371006 | [371006-vyulettes.json](./371006-vyulettes.json) |
 | Vyun, Kosmeya, and the Witch's Curse | 374714 | [374714-vyun-kosmeya-and-the-witchs-curse.json](./374714-vyun-kosmeya-and-the-witchs-curse.json) |
 | Vyzyvatel | 374717 | [374717-vyzyvatel.json](./374717-vyzyvatel.json) |
-| Vzerthos: Heir of Thunder | 31112 | [31112-vzerthos-heir-of-thunder.json](./31112-vzerthos-heir-of-thunder.json) |
 | VZfit Explorer | 130050 | [130050-vzfit-explorer.json](./130050-vzfit-explorer.json) |
 | VZfit Play | 125428 | [125428-vzfit-play.json](./125428-vzfit-play.json) |
 | Vzlom Zhopy | 129301 | [129301-vzlom-zhopy.json](./129301-vzlom-zhopy.json) |
