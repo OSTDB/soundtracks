@@ -12567,6 +12567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The House on Ninth Avenue | 260625 | [260625-the-house-on-ninth-avenue.json](./260625-the-house-on-ninth-avenue.json) |
 | The House on the Hill | 387555 | [387555-the-house-on-the-hill.json](./387555-the-house-on-the-hill.json) |
 | The House on the Left | 178731 | [178731-the-house-on-the-left.json](./178731-the-house-on-the-left.json) |
+| The House on the Other Side of the Storm | 405658 | [405658-the-house-on-the-other-side-of-the-storm.json](./405658-the-house-on-the-other-side-of-the-storm.json) |
 | The House Remembers | 372752 | [372752-the-house-remembers.json](./372752-the-house-remembers.json) |
 | The House Sitter's 5 Nights | 344270 | [344270-the-house-sitters-5-nights.json](./344270-the-house-sitters-5-nights.json) |
 | The House Swich Places | 180463 | [180463-the-house-swich-places.json](./180463-the-house-swich-places.json) |
@@ -13436,10 +13437,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The King of Fighter XV: Characters - Team Awakened Orochi | 212988 | [212988-the-king-of-fighter-xv-characters-team-awakened-orochi.json](./212988-the-king-of-fighter-xv-characters-team-awakened-orochi.json) |
 | The King of Fighters | 207007 | [207007-the-king-of-fighters.json](./207007-the-king-of-fighters.json) |
 | The King of Fighters '94 | 15426 | [15426-the-king-of-fighters-94.json](./15426-the-king-of-fighters-94.json) |
+| The King of Fighters '94 Re-bout: Special Edition | 404744 | [404744-the-king-of-fighters-94-re-bout-special-edition.json](./404744-the-king-of-fighters-94-re-bout-special-edition.json) |
 | The King of Fighters '95 | 15427 | [15427-the-king-of-fighters-95.json](./15427-the-king-of-fighters-95.json) |
 | The King of Fighters '95 | 191473 | [191473-the-king-of-fighters-95.json](./191473-the-king-of-fighters-95.json) |
 | The King of Fighters '96 | 12588 | [12588-the-king-of-fighters-96.json](./12588-the-king-of-fighters-96.json) |
 | The King of Fighters '96 | 261014 | [261014-the-king-of-fighters-96.json](./261014-the-king-of-fighters-96.json) |
+| The King of Fighters '96 + '95 (Gentei KOF Double Pack) | 404488 | [404488-the-king-of-fighters-96-95-gentei-kof-double-pack.json](./404488-the-king-of-fighters-96-95-gentei-kof-double-pack.json) |
 | The King of Fighters '96 Collection | 75462 | [75462-the-king-of-fighters-96-collection.json](./75462-the-king-of-fighters-96-collection.json) |
 | The King of Fighters '97 | 15428 | [15428-the-king-of-fighters-97.json](./15428-the-king-of-fighters-97.json) |
 | The King of Fighters '97 OL | 80566 | [80566-the-king-of-fighters-97-ol.json](./80566-the-king-of-fighters-97-ol.json) |
@@ -13461,6 +13464,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The King of Fighters 2012-i | 131075 | [131075-the-king-of-fighters-2012-i.json](./131075-the-king-of-fighters-2012-i.json) |
 | The King of Fighters AllStar | 102809 | [102809-the-king-of-fighters-allstar.json](./102809-the-king-of-fighters-allstar.json) |
 | The King of Fighters Arena | 225887 | [225887-the-king-of-fighters-arena.json](./225887-the-king-of-fighters-arena.json) |
+| The King of Fighters Best Collection | 404500 | [404500-the-king-of-fighters-best-collection.json](./404500-the-king-of-fighters-best-collection.json) |
 | The King of Fighters Bundle | 271119 | [271119-the-king-of-fighters-bundle.json](./271119-the-king-of-fighters-bundle.json) |
 | The King of Fighters Collection: The Orochi Saga | 21711 | [21711-the-king-of-fighters-collection-the-orochi-saga.json](./21711-the-king-of-fighters-collection-the-orochi-saga.json) |
 | The King of Fighters Encounter | 61195 | [61195-the-king-of-fighters-encounter.json](./61195-the-king-of-fighters-encounter.json) |
@@ -16702,6 +16706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ocean Hunter | 39475 | [39475-the-ocean-hunter.json](./39475-the-ocean-hunter.json) |
 | The Ocean View From the Keiyo Line | 304093 | [304093-the-ocean-view-from-the-keiyo-line.json](./304093-the-ocean-view-from-the-keiyo-line.json) |
 | The Ocean Will Have Us All | 220695 | [220695-the-ocean-will-have-us-all.json](./220695-the-ocean-will-have-us-all.json) |
+| The Ocean, Like Time | 431763 | [431763-the-ocean-like-time.json](./431763-the-ocean-like-time.json) |
 | The Octots | 165452 | [165452-the-octots.json](./165452-the-octots.json) |
 | The Odaiba Box | 53766 | [53766-the-odaiba-box.json](./53766-the-odaiba-box.json) |
 | The Odarian Accounts | 218705 | [218705-the-odarian-accounts.json](./218705-the-odarian-accounts.json) |
