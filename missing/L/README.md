@@ -2529,7 +2529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | League of Fighters | 107159 | [107159-league-of-fighters.json](./107159-league-of-fighters.json) |
 | League of Foes | 373487 | [373487-league-of-foes.json](./373487-league-of-foes.json) |
 | League of Golf | 201206 | [201206-league-of-golf.json](./201206-league-of-golf.json) |
-| League Of Guessing | 31381 | [31381-league-of-guessing.json](./31381-league-of-guessing.json) |
 | League of Immortals | 274635 | [274635-league-of-immortals.json](./274635-league-of-immortals.json) |
 | League of Kingdoms | 188647 | [188647-league-of-kingdoms.json](./188647-league-of-kingdoms.json) |
 | League of Legends: 2025 Season One - Welcome to Noxus | 327916 | [327916-league-of-legends-2025-season-one-welcome-to-noxus.json](./327916-league-of-legends-2025-season-one-welcome-to-noxus.json) |
@@ -5407,7 +5406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lifespan 5seconds | 107701 | [107701-lifespan-5seconds.json](./107701-lifespan-5seconds.json) |
 | Lifespawn | 169534 | [169534-lifespawn.json](./169534-lifespawn.json) |
 | Lifespeed | 27386 | [27386-lifespeed.json](./27386-lifespeed.json) |
-| Lifestream - A Haunting Text Adventure | 31344 | [31344-lifestream-a-haunting-text-adventure.json](./31344-lifestream-a-haunting-text-adventure.json) |
 | Lifestyle Manager | 64007 | [64007-lifestyle-manager.json](./64007-lifestyle-manager.json) |
 | Lifetakers & Heartbreakers | 340917 | [340917-lifetakers-and-heartbreakers.json](./340917-lifetakers-and-heartbreakers.json) |
 | Lifetime | 236400 | [236400-lifetime.json](./236400-lifetime.json) |
@@ -8794,7 +8792,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loot Monkey: Bling Palace | 106352 | [106352-loot-monkey-bling-palace.json](./106352-loot-monkey-bling-palace.json) |
 | Loot of Baal | 348719 | [348719-loot-of-baal.json](./348719-loot-of-baal.json) |
 | Loot of Idle | 374942 | [374942-loot-of-idle.json](./374942-loot-of-idle.json) |
-| Loot or Die | 31403 | [31403-loot-or-die.json](./31403-loot-or-die.json) |
 | Loot Poring | 364542 | [364542-loot-poring.json](./364542-loot-poring.json) |
 | Loot Profit | 346643 | [346643-loot-profit.json](./346643-loot-profit.json) |
 | Loot Rascals | 27511 | [27511-loot-rascals.json](./27511-loot-rascals.json) |
