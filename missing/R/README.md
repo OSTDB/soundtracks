@@ -5708,6 +5708,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remember: A Horror Puzzle Game | 174484 | [174484-remember-a-horror-puzzle-game.json](./174484-remember-a-horror-puzzle-game.json) |
 | Remember? | 224863 | [224863-remember.json](./224863-remember.json) |
 | Remember11: The Age of Infinity | 18040 | [18040-remember11-the-age-of-infinity.json](./18040-remember11-the-age-of-infinity.json) |
+| Remember11: The Age of Infinity - Limited Edition | 404503 | [404503-remember11-the-age-of-infinity-limited-edition.json](./404503-remember11-the-age-of-infinity-limited-edition.json) |
 | Remembering Emily | 348865 | [348865-remembering-emily.json](./348865-remembering-emily.json) |
 | Remembering Which Buttons Take However Long to Press | 57713 | [57713-remembering-which-buttons-take-however-long-to-press.json](./57713-remembering-which-buttons-take-however-long-to-press.json) |
 | Remembering/Not remembering Sin | 239439 | [239439-remembering-not-remembering-sin.json](./239439-remembering-not-remembering-sin.json) |
@@ -7019,6 +7020,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro Revengers | 260551 | [260551-retro-revengers.json](./260551-retro-revengers.json) |
 | Retro Revolution 2 | 63230 | [63230-retro-revolution-2.json](./63230-retro-revolution-2.json) |
 | Retro Rewind: Video Store Simulator | 346334 | [346334-retro-rewind-video-store-simulator.json](./346334-retro-rewind-video-store-simulator.json) |
+| Retro Rhythm | 431778 | [431778-retro-rhythm.json](./431778-retro-rhythm.json) |
 | Retro Ride | 196982 | [196982-retro-ride.json](./196982-retro-ride.json) |
 | Retro Road Rumble | 84843 | [84843-retro-road-rumble.json](./84843-retro-road-rumble.json) |
 | Retro Robots 2D | 319402 | [319402-retro-robots-2d.json](./319402-retro-robots-2d.json) |
@@ -11449,6 +11451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Company: Season 10 - Eternal Conflict | 406728 | [406728-rogue-company-season-10-eternal-conflict.json](./406728-rogue-company-season-10-eternal-conflict.json) |
 | Rogue Company: Season 11 - Three Wishes | 406733 | [406733-rogue-company-season-11-three-wishes.json](./406733-rogue-company-season-11-three-wishes.json) |
 | Rogue Company: Season 12 - Virtual Horizons | 406734 | [406734-rogue-company-season-12-virtual-horizons.json](./406734-rogue-company-season-12-virtual-horizons.json) |
+| Rogue Company: Season 13 - Cyber Summer | 406741 | [406741-rogue-company-season-13-cyber-summer.json](./406741-rogue-company-season-13-cyber-summer.json) |
 | Rogue Company: Season 14 - The Winter Warfare | 403214 | [403214-rogue-company-season-14-the-winter-warfare.json](./403214-rogue-company-season-14-the-winter-warfare.json) |
 | Rogue Company: Season 2 | 404140 | [404140-rogue-company-season-2.json](./404140-rogue-company-season-2.json) |
 | Rogue Company: Season 4 | 405089 | [405089-rogue-company-season-4.json](./405089-rogue-company-season-4.json) |
@@ -13462,6 +13465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RPG Tsukuuru 95 | 63512 | [63512-rpg-tsukuuru-95.json](./63512-rpg-tsukuuru-95.json) |
 | RPG Tsukuuru Advance | 49795 | [49795-rpg-tsukuuru-advance.json](./49795-rpg-tsukuuru-advance.json) |
 | RPG Tsukuuru Dante 98 | 65619 | [65619-rpg-tsukuuru-dante-98.json](./65619-rpg-tsukuuru-dante-98.json) |
+| RPG Tsukuuru Dante 98 II | 431751 | [431751-rpg-tsukuuru-dante-98-ii.json](./431751-rpg-tsukuuru-dante-98-ii.json) |
 | RPG Tsukuuru DS | 281690 | [281690-rpg-tsukuuru-ds.json](./281690-rpg-tsukuuru-ds.json) |
 | RPG Tsukuuru DS+ Expansion - Retro SciFi | 53538 | [53538-rpg-tsukuuru-ds-expansion-retro-scifi.json](./53538-rpg-tsukuuru-ds-expansion-retro-scifi.json) |
 | RPG Tsukuuru DS+: Create the New World | 63508 | [63508-rpg-tsukuuru-ds-create-the-new-world.json](./63508-rpg-tsukuuru-ds-create-the-new-world.json) |
