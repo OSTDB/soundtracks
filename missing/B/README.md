@@ -4817,6 +4817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattleCrew: Space Pirates | 26807 | [26807-battlecrew-space-pirates.json](./26807-battlecrew-space-pirates.json) |
 | BattleCross | 266827 | [266827-battlecross.json](./266827-battlecross.json) |
 | Battlecruiser 3000AD | 77288 | [77288-battlecruiser-3000ad.json](./77288-battlecruiser-3000ad.json) |
+| Battlecruiser Epsilon | 432444 | [432444-battlecruiser-epsilon.json](./432444-battlecruiser-epsilon.json) |
 | Battlecruiser Generations | 174031 | [174031-battlecruiser-generations.json](./174031-battlecruiser-generations.json) |
 | Battlecruiser Millennium | 61898 | [61898-battlecruiser-millennium.json](./61898-battlecruiser-millennium.json) |
 | Battlecruiser Millennium: Gold Edition | 205907 | [205907-battlecruiser-millennium-gold-edition.json](./205907-battlecruiser-millennium-gold-edition.json) |
@@ -5417,6 +5418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Be King | 372786 | [372786-be-king.json](./372786-be-king.json) |
 | Be Like Pac-Man and the Ghostly Adventures | 185672 | [185672-be-like-pac-man-and-the-ghostly-adventures.json](./185672-be-like-pac-man-and-the-ghostly-adventures.json) |
 | Be Lost | 369099 | [369099-be-lost.json](./369099-be-lost.json) |
+| Be Me Be Me! | 432440 | [432440-be-me-be-me.json](./432440-be-me-be-me.json) |
 | Be Missed and Remembered: The Letter from Mayoiga | 376416 | [376416-be-missed-and-remembered-the-letter-from-mayoiga.json](./376416-be-missed-and-remembered-the-letter-from-mayoiga.json) |
 | Be My Horde | 372403 | [372403-be-my-horde.json](./372403-be-my-horde.json) |
 | Be My Loyal Subject | 215490 | [215490-be-my-loyal-subject.json](./215490-be-my-loyal-subject.json) |
@@ -9732,6 +9734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Birds Aren’t Real | 249357 | [249357-birds-aren-t-real.json](./249357-birds-aren-t-real.json) |
 | Birds Birds Birds | 107209 | [107209-birds-birds-birds.json](./107209-birds-birds-birds.json) |
 | Birds Blitz | 242663 | [242663-birds-blitz.json](./242663-birds-blitz.json) |
+| Birds Hunting | 432408 | [432408-birds-hunting.json](./432408-birds-hunting.json) |
 | Birds In Paradise | 239124 | [239124-birds-in-paradise.json](./239124-birds-in-paradise.json) |
 | Birds no More | 245317 | [245317-birds-no-more.json](./245317-birds-no-more.json) |
 | Birds of a Feather | 284590 | [284590-birds-of-a-feather.json](./284590-birds-of-a-feather.json) |
@@ -11905,6 +11908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloc | 85001 | [85001-bloc.json](./85001-bloc.json) |
 | Bloc | 94860 | [94860-bloc.json](./94860-bloc.json) |
 | Bloc-Age: Path of the Oracle | 259124 | [259124-bloc-age-path-of-the-oracle.json](./259124-bloc-age-path-of-the-oracle.json) |
+| Blocade | 432405 | [432405-blocade.json](./432405-blocade.json) |
 | Blocate | 360302 | [360302-blocate.json](./360302-blocate.json) |
 | Blocco | 94466 | [94466-blocco.json](./94466-blocco.json) |
 | Blochead | 78963 | [78963-blochead.json](./78963-blochead.json) |
@@ -16491,6 +16495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boxing Star: KO Master | 214312 | [214312-boxing-star-ko-master.json](./214312-boxing-star-ko-master.json) |
 | Boxing Star: Match 3 | 325734 | [325734-boxing-star-match-3.json](./325734-boxing-star-match-3.json) |
 | Boxing Surgery Simulator 2000 | 183515 | [183515-boxing-surgery-simulator-2000.json](./183515-boxing-surgery-simulator-2000.json) |
+| Boxing Tycoon | 432418 | [432418-boxing-tycoon.json](./432418-boxing-tycoon.json) |
 | Boxing Wrestle | 277704 | [277704-boxing-wrestle.json](./277704-boxing-wrestle.json) |
 | Boxlife | 36262 | [36262-boxlife.json](./36262-boxlife.json) |
 | BoxLoop | 207542 | [207542-boxloop.json](./207542-boxloop.json) |
