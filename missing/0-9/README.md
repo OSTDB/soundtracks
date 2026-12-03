@@ -2724,7 +2724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Caveman Rocks & 3D Brick Bustin Madness | 205834 | [205834-3d-caveman-rocks-and-3d-brick-bustin-madness.json](./205834-3d-caveman-rocks-and-3d-brick-bustin-madness.json) |
 | 3D Challenge | 310515 | [310515-3d-challenge.json](./310515-3d-challenge.json) |
 | 3D Chess | 223001 | [223001-3d-chess.json](./223001-3d-chess.json) |
-| 3D Chess | 31139 | [31139-3d-chess.json](./31139-3d-chess.json) |
 | 3D Chess Black and White | 245258 | [245258-3d-chess-black-and-white.json](./245258-3d-chess-black-and-white.json) |
 | 3D Chess Online | 266080 | [266080-3d-chess-online.json](./266080-3d-chess-online.json) |
 | 3D Chess Q14 | 289455 | [289455-3d-chess-q14.json](./289455-3d-chess-q14.json) |
@@ -4022,7 +4021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8Floor Bundle 4 in 1 part 8 | 342239 | [342239-8floor-bundle-4-in-1-part-8.json](./342239-8floor-bundle-4-in-1-part-8.json) |
 | 8Floor Strategic Collection | 119912 | [119912-8floor-strategic-collection.json](./119912-8floor-strategic-collection.json) |
 | 8i | 32988 | [32988-8i.json](./32988-8i.json) |
-| 8Infinity | 31366 | [31366-8infinity.json](./31366-8infinity.json) |
 | 8minSurvival | 304669 | [304669-8minsurvival.json](./304669-8minsurvival.json) |
 | 8th Avenue | 333576 | [333576-8th-avenue.json](./333576-8th-avenue.json) |
 | 8th Baspis | 308925 | [308925-8th-baspis.json](./308925-8th-baspis.json) |
