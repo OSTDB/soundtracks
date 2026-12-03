@@ -1009,7 +1009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Call of the Elder Gods | 347882 | [347882-call-of-the-elder-gods.json](./347882-call-of-the-elder-gods.json) |
 | Call of the Golden Valley | 219217 | [219217-call-of-the-golden-valley.json](./219217-call-of-the-golden-valley.json) |
 | Call of the Grave | 310089 | [310089-call-of-the-grave.json](./310089-call-of-the-grave.json) |
-| Call of the Mighty Warriors | 32483 | [32483-call-of-the-mighty-warriors.json](./32483-call-of-the-mighty-warriors.json) |
 | Call of the Ninja! | 35730 | [35730-call-of-the-ninja.json](./35730-call-of-the-ninja.json) |
 | Call of the Ocean | 76838 | [76838-call-of-the-ocean.json](./76838-call-of-the-ocean.json) |
 | Call of the Sea | 133306 | [133306-call-of-the-sea.json](./133306-call-of-the-sea.json) |
@@ -2866,7 +2865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card of Darkness | 122759 | [122759-card-of-darkness.json](./122759-card-of-darkness.json) |
 | Card of Destiny: Hikari to Yami no Tougousha | 283328 | [283328-card-of-destiny-hikari-to-yami-no-tougousha.json](./283328-card-of-destiny-hikari-to-yami-no-tougousha.json) |
 | Card of Legend: Awaken Angels | 317150 | [317150-card-of-legend-awaken-angels.json](./317150-card-of-legend-awaken-angels.json) |
-| Card of Spirits | 32439 | [32439-card-of-spirits.json](./32439-card-of-spirits.json) |
 | Card Party | 49520 | [49520-card-party.json](./49520-card-party.json) |
 | Card Party Showdown | 405903 | [405903-card-party-showdown.json](./405903-card-party-showdown.json) |
 | Card Players Paradise | 206830 | [206830-card-players-paradise.json](./206830-card-players-paradise.json) |
@@ -6659,7 +6657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cham the Cat Adventure | 187000 | [187000-cham-the-cat-adventure.json](./187000-cham-the-cat-adventure.json) |
 | Chambara | 21933 | [21933-chambara.json](./21933-chambara.json) |
 | Chamber | 182693 | [182693-chamber.json](./182693-chamber.json) |
-| Chamber 19 | 32543 | [32543-chamber-19.json](./32543-chamber-19.json) |
 | Chamber no. 5 | 367380 | [367380-chamber-no-5.json](./367380-chamber-no-5.json) |
 | Chamber of Hex | 257381 | [257381-chamber-of-hex.json](./257381-chamber-of-hex.json) |
 | Chamber of the Greblicks | 177759 | [177759-chamber-of-the-greblicks.json](./177759-chamber-of-the-greblicks.json) |
@@ -10884,7 +10881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City of Gangsters: Criminal Record | 193747 | [193747-city-of-gangsters-criminal-record.json](./193747-city-of-gangsters-criminal-record.json) |
 | City of Gangsters: Deluxe Edition | 173783 | [173783-city-of-gangsters-deluxe-edition.json](./173783-city-of-gangsters-deluxe-edition.json) |
 | City of Gangsters: Shadow Government | 203928 | [203928-city-of-gangsters-shadow-government.json](./203928-city-of-gangsters-shadow-government.json) |
-| City of God I: Prison Empire | 32719 | [32719-city-of-god-i-prison-empire.json](./32719-city-of-god-i-prison-empire.json) |
 | City of God I: Prison Empire - Outrage | 170431 | [170431-city-of-god-i-prison-empire-outrage.json](./170431-city-of-god-i-prison-empire-outrage.json) |
 | City of Graves | 284975 | [284975-city-of-graves.json](./284975-city-of-graves.json) |
 | City of Heroes | 7830 | [7830-city-of-heroes.json](./7830-city-of-heroes.json) |
@@ -14116,7 +14112,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Switch Trivia | 89751 | [89751-color-switch-trivia.json](./89751-color-switch-trivia.json) |
 | Color Symphony | 17725 | [17725-color-symphony.json](./17725-color-symphony.json) |
 | Color Symphony 2 | 34396 | [34396-color-symphony-2.json](./34396-color-symphony-2.json) |
-| Color Syndrome | 32447 | [32447-color-syndrome.json](./32447-color-syndrome.json) |
 | Color Tanks | 407624 | [407624-color-tanks.json](./407624-color-tanks.json) |
 | Color Teaser | 261527 | [261527-color-teaser.json](./261527-color-teaser.json) |
 | Color the Truth | 57512 | [57512-color-the-truth.json](./57512-color-the-truth.json) |
@@ -15443,7 +15438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Comuni Non Comuni | 299158 | [299158-comuni-non-comuni.json](./299158-comuni-non-comuni.json) |
 | Comunidad de Zombis | 431468 | [431468-comunidad-de-zombis.json](./431468-comunidad-de-zombis.json) |
 | Con 10 Sedi | 267163 | [267163-con-10-sedi.json](./267163-con-10-sedi.json) |
-| Con Amore | 32419 | [32419-con-amore.json](./32419-con-amore.json) |
 | Con Man: The Game | 76571 | [76571-con-man-the-game.json](./76571-con-man-the-game.json) |
 | Con Rồng Cháu Tiên | 151876 | [151876-con-rong-chau-tien.json](./151876-con-rong-chau-tien.json) |
 | Con-Quest | 13512 | [13512-con-quest.json](./13512-con-quest.json) |
@@ -15526,7 +15520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conclave: Dissension | 244086 | [244086-conclave-dissension.json](./244086-conclave-dissension.json) |
 | Concluse | 95239 | [95239-concluse.json](./95239-concluse.json) |
 | Concluse 2: The Drifting Prefecture | 116553 | [116553-concluse-2-the-drifting-prefecture.json](./116553-concluse-2-the-drifting-prefecture.json) |
-| Conclusion | 32197 | [32197-conclusion.json](./32197-conclusion.json) |
 | Concord | 107972 | [107972-concord.json](./107972-concord.json) |
 | Concordia: Digital Edition | 140392 | [140392-concordia-digital-edition.json](./140392-concordia-digital-edition.json) |
 | Concordia: Digital Edition - Aegyptus & Creta | 193169 | [193169-concordia-digital-edition-aegyptus-and-creta.json](./193169-concordia-digital-edition-aegyptus-and-creta.json) |
@@ -15665,7 +15658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conflict: Middle East | 69884 | [69884-conflict-middle-east.json](./69884-conflict-middle-east.json) |
 | Conflict: Middle East - Arab/Israeli Wars: 1973-? | 15917 | [15917-conflict-middle-east-arab-israeli-wars-1973.json](./15917-conflict-middle-east-arab-israeli-wars-1973.json) |
 | Conflict: The Middle East Simulation | 14627 | [14627-conflict-the-middle-east-simulation.json](./14627-conflict-the-middle-east-simulation.json) |
-| ConflictCraft | 32255 | [32255-conflictcraft.json](./32255-conflictcraft.json) |
 | ConflictCraft 2 | 190087 | [190087-conflictcraft-2.json](./190087-conflictcraft-2.json) |
 | Conflicto Armado | 431484 | [431484-conflicto-armado.json](./431484-conflicto-armado.json) |
 | Confluence: An Of Sense and Soul Soliloquy | 338884 | [338884-confluence-an-of-sense-and-soul-soliloquy.json](./338884-confluence-an-of-sense-and-soul-soliloquy.json) |
@@ -19669,7 +19661,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Stars: Sport Climbing | 312081 | [312081-crazy-stars-sport-climbing.json](./312081-crazy-stars-sport-climbing.json) |
 | Crazy Steam Bros 2 | 35640 | [35640-crazy-steam-bros-2.json](./35640-crazy-steam-bros-2.json) |
 | Crazy Stone Deep Learning | 208915 | [208915-crazy-stone-deep-learning.json](./208915-crazy-stone-deep-learning.json) |
-| Crazy Stone Deep Learning -The First Edition- | 32534 | [32534-crazy-stone-deep-learning-the-first-edition.json](./32534-crazy-stone-deep-learning-the-first-edition.json) |
 | Crazy Street Traffic Race | 105520 | [105520-crazy-street-traffic-race.json](./105520-crazy-street-traffic-race.json) |
 | Crazy Streets - Thrill Drive 4 | 65912 | [65912-crazy-streets-thrill-drive-4.json](./65912-crazy-streets-thrill-drive-4.json) |
 | Crazy Strike Bowling | 64700 | [64700-crazy-strike-bowling.json](./64700-crazy-strike-bowling.json) |
@@ -23712,7 +23703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyber Seekers: Conquest | 298239 | [298239-cyber-seekers-conquest.json](./298239-cyber-seekers-conquest.json) |
 | Cyber Sensation: Malware Breakout | 298275 | [298275-cyber-sensation-malware-breakout.json](./298275-cyber-sensation-malware-breakout.json) |
 | Cyber Sensation: MicroLife | 351631 | [351631-cyber-sensation-microlife.json](./351631-cyber-sensation-microlife.json) |
-| Cyber Sentinel | 32460 | [32460-cyber-sentinel.json](./32460-cyber-sentinel.json) |
 | Cyber Sentinel | 352329 | [352329-cyber-sentinel.json](./352329-cyber-sentinel.json) |
 | Cyber Seraph | 140447 | [140447-cyber-seraph.json](./140447-cyber-seraph.json) |
 | Cyber Serpent | 276681 | [276681-cyber-serpent.json](./276681-cyber-serpent.json) |
