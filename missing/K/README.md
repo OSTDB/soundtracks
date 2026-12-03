@@ -1722,7 +1722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keep Combo | 255052 | [255052-keep-combo.json](./255052-keep-combo.json) |
 | Keep Cutting | 406146 | [406146-keep-cutting.json](./406146-keep-cutting.json) |
 | Keep Deep Sheep | 333607 | [333607-keep-deep-sheep.json](./333607-keep-deep-sheep.json) |
-| Keep Defending | 31350 | [31350-keep-defending.json](./31350-keep-defending.json) |
 | Keep Digging | 364702 | [364702-keep-digging.json](./364702-keep-digging.json) |
 | Keep Driving | 310904 | [310904-keep-driving.json](./310904-keep-driving.json) |
 | Keep Farming Aura | 421295 | [421295-keep-farming-aura.json](./421295-keep-farming-aura.json) |
@@ -3184,7 +3183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killing Time: Resurrected | 304742 | [304742-killing-time-resurrected.json](./304742-killing-time-resurrected.json) |
 | Killing Tragedy Samsara | 372999 | [372999-killing-tragedy-samsara.json](./372999-killing-tragedy-samsara.json) |
 | Killing Trials | 114903 | [114903-killing-trials.json](./114903-killing-trials.json) |
-| Killing Zombies | 31150 | [31150-killing-zombies.json](./31150-killing-zombies.json) |
 | Killing, My Friend | 94059 | [94059-killing-my-friend.json](./94059-killing-my-friend.json) |
 | Killistar | 325759 | [325759-killistar.json](./325759-killistar.json) |
 | KillJoy | 271934 | [271934-killjoy.json](./271934-killjoy.json) |
@@ -4208,7 +4206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings Origin | 375714 | [375714-kings-origin.json](./375714-kings-origin.json) |
 | Kings Shire | 237073 | [237073-kings-shire.json](./237073-kings-shire.json) |
 | Kings Town | 157361 | [157361-kings-town.json](./157361-kings-town.json) |
-| Kings under the hill | 31390 | [31390-kings-under-the-hill.json](./31390-kings-under-the-hill.json) |
 | Kings' Cross | 112354 | [112354-kings-cross.json](./112354-kings-cross.json) |
 | Kingsblood | 216706 | [216706-kingsblood.json](./216706-kingsblood.json) |
 | Kingsborn | 126279 | [126279-kingsborn.json](./126279-kingsborn.json) |
@@ -4871,7 +4868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KittyClinic | 182594 | [182594-kittyclinic.json](./182594-kittyclinic.json) |
 | KittyKart | 256972 | [256972-kittykart.json](./256972-kittykart.json) |
 | Kittypocalypse | 23870 | [23870-kittypocalypse.json](./23870-kittypocalypse.json) |
-| Kittypocalypse: Ungoggled | 31278 | [31278-kittypocalypse-ungoggled.json](./31278-kittypocalypse-ungoggled.json) |
 | KittyRope | 422849 | [422849-kittyrope.json](./422849-kittyrope.json) |
 | KittyToy | 306605 | [306605-kittytoy.json](./306605-kittytoy.json) |
 | Kity Builder | 204525 | [204525-kity-builder.json](./204525-kity-builder.json) |
@@ -5986,7 +5982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kombate Mexicano Elexiones | 261555 | [261555-kombate-mexicano-elexiones.json](./261555-kombate-mexicano-elexiones.json) |
 | Kombi | 340888 | [340888-kombi.json](./340888-kombi.json) |
 | Kombi Travels: Jigsaw Landscapes | 163007 | [163007-kombi-travels-jigsaw-landscapes.json](./163007-kombi-travels-jigsaw-landscapes.json) |
-| Kombine | 31026 | [31026-kombine.json](./31026-kombine.json) |
 | Kombinera | 194249 | [194249-kombinera.json](./194249-kombinera.json) |
 | Kombo | 232889 | [232889-kombo.json](./232889-kombo.json) |
 | Kombo King | 188993 | [188993-kombo-king.json](./188993-kombo-king.json) |
@@ -5995,7 +5990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Komiiworld Adventure | 336440 | [336440-komiiworld-adventure.json](./336440-komiiworld-adventure.json) |
 | Kommersant | 180295 | [180295-kommersant.json](./180295-kommersant.json) |
 | Kommersant | 81640 | [81640-kommersant.json](./81640-kommersant.json) |
-| Kommissar | 31042 | [31042-kommissar.json](./31042-kommissar.json) |
 | Kommissar Kugelblitz: Das Geheimnis von Spooky Hill | 220963 | [220963-kommissar-kugelblitz-das-geheimnis-von-spooky-hill.json](./220963-kommissar-kugelblitz-das-geheimnis-von-spooky-hill.json) |
 | Kommissar Kugelblitz: Der Fall Wüstenkönig | 221256 | [221256-kommissar-kugelblitz-der-fall-wustenkonig.json](./221256-kommissar-kugelblitz-der-fall-wustenkonig.json) |
 | Kommissar Kugelblitz: Vermisst am Mississippi | 282691 | [282691-kommissar-kugelblitz-vermisst-am-mississippi.json](./282691-kommissar-kugelblitz-vermisst-am-mississippi.json) |
