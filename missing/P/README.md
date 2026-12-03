@@ -1483,7 +1483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panic 64 | 130373 | [130373-panic-64.json](./130373-panic-64.json) |
 | Panic 64 | 413784 | [413784-panic-64.json](./413784-panic-64.json) |
 | Panic at Community | 168544 | [168544-panic-at-community.json](./168544-panic-at-community.json) |
-| Panic at Multiverse High! | 31660 | [31660-panic-at-multiverse-high.json](./31660-panic-at-multiverse-high.json) |
 | Panic Attack | 163845 | [163845-panic-attack.json](./163845-panic-attack.json) |
 | Panic Attack - Devil's Favorite | 66161 | [66161-panic-attack-devils-favorite.json](./66161-panic-attack-devils-favorite.json) |
 | Panic Ball! | 315841 | [315841-panic-ball.json](./315841-panic-ball.json) |
@@ -8223,7 +8222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball Masters | 295324 | [295324-pinball-masters.json](./295324-pinball-masters.json) |
 | Pinball Neon | 349214 | [349214-pinball-neon.json](./349214-pinball-neon.json) |
 | Pinball Paladins | 364703 | [364703-pinball-paladins.json](./364703-pinball-paladins.json) |
-| Pinball Parlor | 31684 | [31684-pinball-parlor.json](./31684-pinball-parlor.json) |
 | Pinball Planet | 68920 | [68920-pinball-planet.json](./68920-pinball-planet.json) |
 | Pinball Power | 43740 | [43740-pinball-power.json](./43740-pinball-power.json) |
 | Pinball Prelude | 15564 | [15564-pinball-prelude.json](./15564-pinball-prelude.json) |
@@ -11401,6 +11399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PlayStation All-Stars Battle Royale: Fun Pack Costumes | 388494 | [388494-playstation-all-stars-battle-royale-fun-pack-costumes.json](./388494-playstation-all-stars-battle-royale-fun-pack-costumes.json) |
 | PlayStation All-Stars Battle Royale: Funky Astro Suit PaRappa | 315077 | [315077-playstation-all-stars-battle-royale-funky-astro-suit-parappa.json](./315077-playstation-all-stars-battle-royale-funky-astro-suit-parappa.json) |
 | PlayStation All-Stars Battle Royale: Graveyard | 313018 | [313018-playstation-all-stars-battle-royale-graveyard.json](./313018-playstation-all-stars-battle-royale-graveyard.json) |
+| PlayStation All-Stars Battle Royale: Gravity Rush The Dark Cat Costume | 388888 | [388888-playstation-all-stars-battle-royale-gravity-rush-the-dark-cat-costume.json](./388888-playstation-all-stars-battle-royale-gravity-rush-the-dark-cat-costume.json) |
 | PlayStation All-Stars Battle Royale: Heavy Hitters Pack | 388491 | [388491-playstation-all-stars-battle-royale-heavy-hitters-pack.json](./388491-playstation-all-stars-battle-royale-heavy-hitters-pack.json) |
 | PlayStation All-Stars Battle Royale: Heroes Pack Costumes | 388493 | [388493-playstation-all-stars-battle-royale-heroes-pack-costumes.json](./388493-playstation-all-stars-battle-royale-heroes-pack-costumes.json) |
 | PlayStation All-Stars Battle Royale: Instructor Mooselini Minion | 315079 | [315079-playstation-all-stars-battle-royale-instructor-mooselini-minion.json](./315079-playstation-all-stars-battle-royale-instructor-mooselini-minion.json) |
@@ -13089,6 +13088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Peridot | 383194 | [383194-pokemon-peridot.json](./383194-pokemon-peridot.json) |
 | Pokémon Periwinkle Version: Special Blobbos Edition | 290234 | [290234-pokemon-periwinkle-version-special-blobbos-edition.json](./290234-pokemon-periwinkle-version-special-blobbos-edition.json) |
 | Pokémon Pesadilla | 254529 | [254529-pokemon-pesadilla.json](./254529-pokemon-pesadilla.json) |
+| Pokémon Pesadilla Eterna | 390623 | [390623-pokemon-pesadilla-eterna.json](./390623-pokemon-pesadilla-eterna.json) |
 | Pokémon Phoenix Red | 397755 | [397755-pokemon-phoenix-red.json](./397755-pokemon-phoenix-red.json) |
 | Pokémon Photon | 361346 | [361346-pokemon-photon.json](./361346-pokemon-photon.json) |
 | Pokémon Photonic Sun | 214739 | [214739-pokemon-photonic-sun.json](./214739-pokemon-photonic-sun.json) |
@@ -15241,7 +15241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Postcards from the Apocalypse | 386552 | [386552-postcards-from-the-apocalypse.json](./386552-postcards-from-the-apocalypse.json) |
 | Postcat Caitsith | 194318 | [194318-postcat-caitsith.json](./194318-postcat-caitsith.json) |
 | Postcodeloterij Deal or No Deal: Het Interactive DVD-Spel | 319736 | [319736-postcodeloterij-deal-or-no-deal-het-interactive-dvd-spel.json](./319736-postcodeloterij-deal-or-no-deal-het-interactive-dvd-spel.json) |
-| PostCollapse | 31888 | [31888-postcollapse.json](./31888-postcollapse.json) |
 | Poster Paster | 41161 | [41161-poster-paster.json](./41161-poster-paster.json) |
 | Poster Sticker | 150392 | [150392-poster-sticker.json](./150392-poster-sticker.json) |
 | Posterdle | 246235 | [246235-posterdle.json](./246235-posterdle.json) |
@@ -15900,7 +15899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poyopoyo Kansatsu Nikki | 61410 | [61410-poyopoyo-kansatsu-nikki.json](./61410-poyopoyo-kansatsu-nikki.json) |
 | PoyPoy's Mean Mining Machine | 421770 | [421770-poypoys-mean-mining-machine.json](./421770-poypoys-mean-mining-machine.json) |
 | Pozionista | 310148 | [310148-pozionista.json](./310148-pozionista.json) |
-| Pozzo Jello Crusade | 31807 | [31807-pozzo-jello-crusade.json](./31807-pozzo-jello-crusade.json) |
 | PP | 260296 | [260296-pp.json](./260296-pp.json) |
 | PP Puncher | 158084 | [158084-pp-puncher.json](./158084-pp-puncher.json) |
 | PP: Pathetic Predator | 364479 | [364479-pp-pathetic-predator.json](./364479-pp-pathetic-predator.json) |
@@ -18369,7 +18367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Lodus | 64744 | [64744-project-lodus.json](./64744-project-lodus.json) |
 | Project Looking Glass | 396343 | [396343-project-looking-glass.json](./396343-project-looking-glass.json) |
 | Project Loro | 262690 | [262690-project-loro.json](./262690-project-loro.json) |
-| Project Lounge | 31895 | [31895-project-lounge.json](./31895-project-lounge.json) |
 | Project Lucie | 81052 | [81052-project-lucie.json](./81052-project-lucie.json) |
 | Project Luminext | 372653 | [372653-project-luminext.json](./372653-project-luminext.json) |
 | Project Lumoria | 136481 | [136481-project-lumoria.json](./136481-project-lumoria.json) |
@@ -20071,7 +20068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punch Arena | 390726 | [390726-punch-arena.json](./390726-punch-arena.json) |
 | Punch Ball Antonball | 313052 | [313052-punch-ball-antonball.json](./313052-punch-ball-antonball.json) |
 | Punch Ball Mario Bros. | 91994 | [91994-punch-ball-mario-bros.json](./91994-punch-ball-mario-bros.json) |
-| Punch Bomb | 31852 | [31852-punch-bomb.json](./31852-punch-bomb.json) |
 | Punch Boy | 83212 | [83212-punch-boy.json](./83212-punch-boy.json) |
 | Punch Champs | 356941 | [356941-punch-champs.json](./356941-punch-champs.json) |
 | Punch Chess | 332237 | [332237-punch-chess.json](./332237-punch-chess.json) |
