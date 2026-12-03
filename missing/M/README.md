@@ -3084,7 +3084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malavision: The Origin | 31812 | [31812-malavision-the-origin.json](./31812-malavision-the-origin.json) |
 | Malaya No Hihou | 41650 | [41650-malaya-no-hihou.json](./41650-malaya-no-hihou.json) |
 | Malazar's Inscrutable Tower | 421451 | [421451-malazars-inscrutable-tower.json](./421451-malazars-inscrutable-tower.json) |
-| Malazard: The Master of Magic | 32139 | [32139-malazard-the-master-of-magic.json](./32139-malazard-the-master-of-magic.json) |
 | Malcade | 366997 | [366997-malcade.json](./366997-malcade.json) |
 | Malcom's Day | 118013 | [118013-malcoms-day.json](./118013-malcoms-day.json) |
 | Maldark: Conqueror of All Worlds | 195069 | [195069-maldark-conqueror-of-all-worlds.json](./195069-maldark-conqueror-of-all-worlds.json) |
@@ -14232,6 +14231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Adidas Adventures Add-On | 347687 | [347687-minecraft-adidas-adventures-add-on.json](./347687-minecraft-adidas-adventures-add-on.json) |
 | Minecraft: Adventure Time Mash-up | 235324 | [235324-minecraft-adventure-time-mash-up.json](./235324-minecraft-adventure-time-mash-up.json) |
 | Minecraft: Aether Legends | 410286 | [410286-minecraft-aether-legends.json](./410286-minecraft-aether-legends.json) |
+| Minecraft: All the Wool Add-On | 388848 | [388848-minecraft-all-the-wool-add-on.json](./388848-minecraft-all-the-wool-add-on.json) |
 | Minecraft: Angry Birds | 214370 | [214370-minecraft-angry-birds.json](./214370-minecraft-angry-birds.json) |
 | Minecraft: Annoying Difficulty | 298310 | [298310-minecraft-annoying-difficulty.json](./298310-minecraft-annoying-difficulty.json) |
 | Minecraft: Aotearoa New Zealand | 337537 | [337537-minecraft-aotearoa-new-zealand.json](./337537-minecraft-aotearoa-new-zealand.json) |
@@ -14249,6 +14249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Biome Settlers Pack 1 | 302658 | [302658-minecraft-biome-settlers-pack-1.json](./302658-minecraft-biome-settlers-pack-1.json) |
 | Minecraft: Biome Settlers Pack 2 | 302660 | [302660-minecraft-biome-settlers-pack-2.json](./302660-minecraft-biome-settlers-pack-2.json) |
 | Minecraft: Bountiful Update | 221873 | [221873-minecraft-bountiful-update.json](./221873-minecraft-bountiful-update.json) |
+| Minecraft: Builders & Biomes | 388864 | [388864-minecraft-builders-and-biomes.json](./388864-minecraft-builders-and-biomes.json) |
 | Minecraft: Bundles of Bravery | 318247 | [318247-minecraft-bundles-of-bravery.json](./318247-minecraft-bundles-of-bravery.json) |
 | Minecraft: Bundles of Bravery | 318248 | [318248-minecraft-bundles-of-bravery.json](./318248-minecraft-bundles-of-bravery.json) |
 | Minecraft: Buzzy Bees | 221926 | [221926-minecraft-buzzy-bees.json](./221926-minecraft-buzzy-bees.json) |
@@ -14414,6 +14415,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: The World Warrior | 276090 | [276090-minecraft-the-world-warrior.json](./276090-minecraft-the-world-warrior.json) |
 | Minecraft: Thomas and friends 3 in 1 Shampoo Hair and Body Wash Mod | 331017 | [331017-minecraft-thomas-and-friends-3-in-1-shampoo-hair-and-body-wash-mod.json](./331017-minecraft-thomas-and-friends-3-in-1-shampoo-hair-and-body-wash-mod.json) |
 | Minecraft: Time Capsule | 343905 | [343905-minecraft-time-capsule.json](./343905-minecraft-time-capsule.json) |
+| Minecraft: Timeless Toys Skins | 388861 | [388861-minecraft-timeless-toys-skins.json](./388861-minecraft-timeless-toys-skins.json) |
 | Minecraft: Tiny Takeover | 393595 | [393595-minecraft-tiny-takeover.json](./393595-minecraft-tiny-takeover.json) |
 | Minecraft: Toontown | 326036 | [326036-minecraft-toontown.json](./326036-minecraft-toontown.json) |
 | Minecraft: Toy Story Mash-up | 254066 | [254066-minecraft-toy-story-mash-up.json](./254066-minecraft-toy-story-mash-up.json) |
@@ -14624,7 +14626,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minesweeper Twist | 296973 | [296973-minesweeper-twist.json](./296973-minesweeper-twist.json) |
 | Minesweeper Ultimate | 167815 | [167815-minesweeper-ultimate.json](./167815-minesweeper-ultimate.json) |
 | Minesweeper Versus | 143410 | [143410-minesweeper-versus.json](./143410-minesweeper-versus.json) |
-| MineSweeper VR | 31617 | [31617-minesweeper-vr.json](./31617-minesweeper-vr.json) |
 | MineSweeper VR: Zombies | 53349 | [53349-minesweeper-vr-zombies.json](./53349-minesweeper-vr-zombies.json) |
 | Minesweeper X | 173981 | [173981-minesweeper-x.json](./173981-minesweeper-x.json) |
 | Minesweeper X | 87547 | [87547-minesweeper-x.json](./87547-minesweeper-x.json) |
@@ -15367,6 +15368,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minsk '44 Gold | 384921 | [384921-minsk-44-gold.json](./384921-minsk-44-gold.json) |
 | Minskies | 115631 | [115631-minskies.json](./115631-minskies.json) |
 | Minskies: The Abduction | 73102 | [73102-minskies-the-abduction.json](./73102-minskies-the-abduction.json) |
+| Minstrel: Kowareta Ningyou | 388558 | [388558-minstrel-kowareta-ningyou.json](./388558-minstrel-kowareta-ningyou.json) |
 | MinSweeper | 84137 | [84137-minsweeper.json](./84137-minsweeper.json) |
 | Mint | 90989 | [90989-mint.json](./90989-mint.json) |
 | Mint Christmas | 273781 | [273781-mint-christmas.json](./273781-mint-christmas.json) |
@@ -17340,6 +17342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Momentum Missile Mayhem 2015 | 388205 | [388205-momentum-missile-mayhem-2015.json](./388205-momentum-missile-mayhem-2015.json) |
 | Momentum Missile Mayhem 3 | 388202 | [388202-momentum-missile-mayhem-3.json](./388202-momentum-missile-mayhem-3.json) |
 | Momentum Missile Mayhem 4 | 388203 | [388203-momentum-missile-mayhem-4.json](./388203-momentum-missile-mayhem-4.json) |
+| Momentum Missile Mayhem: Ultimate Edition | 388201 | [388201-momentum-missile-mayhem-ultimate-edition.json](./388201-momentum-missile-mayhem-ultimate-edition.json) |
 | Momentum Mod | 58157 | [58157-momentum-mod.json](./58157-momentum-mod.json) |
 | Momentum Tenebris | 184678 | [184678-momentum-tenebris.json](./184678-momentum-tenebris.json) |
 | Momi | 358564 | [358564-momi.json](./358564-momi.json) |
@@ -20037,6 +20040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortal Kombat: Armageddon - Premium Edition | 23793 | [23793-mortal-kombat-armageddon-premium-edition.json](./23793-mortal-kombat-armageddon-premium-edition.json) |
 | Mortal Kombat: Compatibility Pack 1 | 388882 | [388882-mortal-kombat-compatibility-pack-1.json](./388882-mortal-kombat-compatibility-pack-1.json) |
 | Mortal Kombat: Compatibility Pack 2 | 388883 | [388883-mortal-kombat-compatibility-pack-2.json](./388883-mortal-kombat-compatibility-pack-2.json) |
+| Mortal Kombat: Compatibility Pack 3 Featuring Klassic Skins | 388885 | [388885-mortal-kombat-compatibility-pack-3-featuring-klassic-skins.json](./388885-mortal-kombat-compatibility-pack-3-featuring-klassic-skins.json) |
 | Mortal Kombat: Deadly Alliance | 229852 | [229852-mortal-kombat-deadly-alliance.json](./229852-mortal-kombat-deadly-alliance.json) |
 | Mortal Kombat: Deception | 1613 | [1613-mortal-kombat-deception.json](./1613-mortal-kombat-deception.json) |
 | Mortal Kombat: Deception - Kollector's Edition | 45151 | [45151-mortal-kombat-deception-kollectors-edition.json](./45151-mortal-kombat-deception-kollectors-edition.json) |
@@ -20044,6 +20048,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortal Kombat: Defenders of the Earth | 232865 | [232865-mortal-kombat-defenders-of-the-earth.json](./232865-mortal-kombat-defenders-of-the-earth.json) |
 | Mortal Kombat: Defenders of The Realm | 253499 | [253499-mortal-kombat-defenders-of-the-realm.json](./253499-mortal-kombat-defenders-of-the-realm.json) |
 | Mortal Kombat: Freddy Krueger | 388985 | [388985-mortal-kombat-freddy-krueger.json](./388985-mortal-kombat-freddy-krueger.json) |
+| Mortal Kombat: Klassic Skins Pack #1 | 388984 | [388984-mortal-kombat-klassic-skins-pack-1.json](./388984-mortal-kombat-klassic-skins-pack-1.json) |
 | Mortal Kombat: Kollector's Edition | 44559 | [44559-mortal-kombat-kollectors-edition.json](./44559-mortal-kombat-kollectors-edition.json) |
 | Mortal Kombat: Komplete Edition | 2977 | [2977-mortal-kombat-komplete-edition.json](./2977-mortal-kombat-komplete-edition.json) |
 | Mortal Kombat: Legacy Kollection | 347122 | [347122-mortal-kombat-legacy-kollection.json](./347122-mortal-kombat-legacy-kollection.json) |
@@ -20051,6 +20056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortal Kombat: Legacy Kollection - Kollector's Edition | 403916 | [403916-mortal-kombat-legacy-kollection-kollectors-edition.json](./403916-mortal-kombat-legacy-kollection-kollectors-edition.json) |
 | Mortal Kombat: Onslaught | 224009 | [224009-mortal-kombat-onslaught.json](./224009-mortal-kombat-onslaught.json) |
 | Mortal Kombat: Outworld Assassins | 257336 | [257336-mortal-kombat-outworld-assassins.json](./257336-mortal-kombat-outworld-assassins.json) |
+| Mortal Kombat: Rain | 388982 | [388982-mortal-kombat-rain.json](./388982-mortal-kombat-rain.json) |
 | Mortal Kombat: Shaolin Monks | 1614 | [1614-mortal-kombat-shaolin-monks.json](./1614-mortal-kombat-shaolin-monks.json) |
 | Mortal Kombat: Solano Edition | 185760 | [185760-mortal-kombat-solano-edition.json](./185760-mortal-kombat-solano-edition.json) |
 | Mortal Kombat: Tiger Barcodzz | 362598 | [362598-mortal-kombat-tiger-barcodzz.json](./362598-mortal-kombat-tiger-barcodzz.json) |
@@ -20880,7 +20886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mount Misfits | 420231 | [420231-mount-misfits.json](./420231-mount-misfits.json) |
 | Mount Quest: Take the Upper Hand Among Classmates | 343546 | [343546-mount-quest-take-the-upper-hand-among-classmates.json](./343546-mount-quest-take-the-upper-hand-among-classmates.json) |
 | Mount Serenity: Guardian of the Spirits | 148029 | [148029-mount-serenity-guardian-of-the-spirits.json](./148029-mount-serenity-guardian-of-the-spirits.json) |
-| Mount Wingsuit | 32082 | [32082-mount-wingsuit.json](./32082-mount-wingsuit.json) |
 | Mount Wingsuit 2 | 199301 | [199301-mount-wingsuit-2.json](./199301-mount-wingsuit-2.json) |
 | Mount Your Friends | 15916 | [15916-mount-your-friends.json](./15916-mount-your-friends.json) |
 | Mount Your Friends 3D: A Hard Man is Good to Climb | 78155 | [78155-mount-your-friends-3d-a-hard-man-is-good-to-climb.json](./78155-mount-your-friends-3d-a-hard-man-is-good-to-climb.json) |
