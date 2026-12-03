@@ -2077,7 +2077,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omni Blade | 312023 | [312023-omni-blade.json](./312023-omni-blade.json) |
 | Omni Growth | 425359 | [425359-omni-growth.json](./425359-omni-growth.json) |
 | Omni Kitty | 391070 | [391070-omni-kitty.json](./391070-omni-kitty.json) |
-| Omni Link | 31270 | [31270-omni-link.json](./31270-omni-link.json) |
 | Omni Magic! | 221736 | [221736-omni-magic.json](./221736-omni-magic.json) |
 | Omni-Dissonance | 379825 | [379825-omni-dissonance.json](./379825-omni-dissonance.json) |
 | Omni-Play Basketball | 73125 | [73125-omni-play-basketball.json](./73125-omni-play-basketball.json) |
