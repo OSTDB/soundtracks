@@ -2844,7 +2844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gebinden | 387616 | [387616-gebinden.json](./387616-gebinden.json) |
 | Gebo | 178196 | [178196-gebo.json](./178196-gebo.json) |
 | Gebockers | 165260 | [165260-gebockers.json](./165260-gebockers.json) |
-| Gebub's Adventure | 31869 | [31869-gebubs-adventure.json](./31869-gebubs-adventure.json) |
 | Gecko Blaster | 43256 | [43256-gecko-blaster.json](./43256-gecko-blaster.json) |
 | Gecko Gods | 151312 | [151312-gecko-gods.json](./151312-gecko-gods.json) |
 | Gecko Shuffle | 402846 | [402846-gecko-shuffle.json](./402846-gecko-shuffle.json) |
@@ -3159,6 +3158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gen.loss | 307213 | [307213-gen-loss.json](./307213-gen-loss.json) |
 | Genba no Kizuna | 235738 | [235738-genba-no-kizuna.json](./235738-genba-no-kizuna.json) |
 | Genbu's Favour | 322556 | [322556-genbus-favour.json](./322556-genbus-favour.json) |
+| Gendai Daisenryaku | 429970 | [429970-gendai-daisenryaku.json](./429970-gendai-daisenryaku.json) |
 | Gendai Daisenryaku 2016: Chitsujo no Houkai, Haken Kokka Shittsui | 83311 | [83311-gendai-daisenryaku-2016-chitsujo-no-houkai-haken-kokka-shittsui.json](./83311-gendai-daisenryaku-2016-chitsujo-no-houkai-haken-kokka-shittsui.json) |
 | Gendai Daisenryaku 2017: Henbou Suru Gunji Kinkou! Senritsu no Power Game | 83312 | [83312-gendai-daisenryaku-2017-henbou-suru-gunji-kinkou-senritsu-no-power-game.json](./83312-gendai-daisenryaku-2017-henbou-suru-gunji-kinkou-senritsu-no-power-game.json) |
 | Gendai Daisenryaku 2020: Yureru Sekai Chitsujo! Taikoku no Yabou to Sekai Taisen | 136748 | [136748-gendai-daisenryaku-2020-yureru-sekai-chitsujo-taikoku-no-yabou-to-sekai-taisen.json](./136748-gendai-daisenryaku-2020-yureru-sekai-chitsujo-taikoku-no-yabou-to-sekai-taisen.json) |
