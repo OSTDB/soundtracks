@@ -3284,6 +3284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Build Below | 361760 | [361760-we-build-below.json](./361760-we-build-below.json) |
 | We Build Cabins | 414715 | [414715-we-build-cabins.json](./414715-we-build-cabins.json) |
 | We Can Make It | 216485 | [216485-we-can-make-it.json](./216485-we-can-make-it.json) |
+| We Can Make the World Better! | 432448 | [432448-we-can-make-the-world-better.json](./432448-we-can-make-the-world-better.json) |
 | We Can Smell It (maybe) | 376632 | [376632-we-can-smell-it-maybe.json](./376632-we-can-smell-it-maybe.json) |
 | We can't get through the zombies | 81720 | [81720-we-cant-get-through-the-zombies.json](./81720-we-cant-get-through-the-zombies.json) |
 | We Carry the Fire | 257321 | [257321-we-carry-the-fire.json](./257321-we-carry-the-fire.json) |
@@ -4779,6 +4780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where Adabanas Grow: An Asian Sim Date | 423251 | [423251-where-adabanas-grow-an-asian-sim-date.json](./423251-where-adabanas-grow-an-asian-sim-date.json) |
 | Where Ages Go | 179885 | [179885-where-ages-go.json](./179885-where-ages-go.json) |
 | Where am I? | 61819 | [61819-where-am-i.json](./61819-where-am-i.json) |
+| Where Am I? | 432437 | [432437-where-am-i.json](./432437-where-am-i.json) |
 | Where Am I?: GeoGuess Game | 333996 | [333996-where-am-i-geoguess-game.json](./333996-where-am-i-geoguess-game.json) |
 | Where Angels Cry: Hell Broke Loose | 22084 | [22084-where-angels-cry-hell-broke-loose.json](./22084-where-angels-cry-hell-broke-loose.json) |
 | Where Angels Cry: Tears of the Fallen | 140144 | [140144-where-angels-cry-tears-of-the-fallen.json](./140144-where-angels-cry-tears-of-the-fallen.json) |
