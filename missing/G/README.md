@@ -2102,6 +2102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Circuit | 185006 | [185006-garden-circuit.json](./185006-garden-circuit.json) |
 | Garden City | 151118 | [151118-garden-city.json](./151118-garden-city.json) |
 | Garden City Bundle | 295257 | [295257-garden-city-bundle.json](./295257-garden-city-bundle.json) |
+| Garden Cleaner: Cozy Grass Simulator | 432812 | [432812-garden-cleaner-cozy-grass-simulator.json](./432812-garden-cleaner-cozy-grass-simulator.json) |
 | Garden Cleanup Simulator | 407366 | [407366-garden-cleanup-simulator.json](./407366-garden-cleanup-simulator.json) |
 | Garden Defense | 53086 | [53086-garden-defense.json](./53086-garden-defense.json) |
 | Garden Designer Simulator | 404529 | [404529-garden-designer-simulator.json](./404529-garden-designer-simulator.json) |
@@ -5478,6 +5479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gladiator's Glory: Salvation | 170651 | [170651-gladiators-glory-salvation.json](./170651-gladiators-glory-salvation.json) |
 | Gladiatorerna | 400040 | [400040-gladiatorerna.json](./400040-gladiatorerna.json) |
 | Gladiatori | 188893 | [188893-gladiatori.json](./188893-gladiatori.json) |
+| Gladiatoria | 432893 | [432893-gladiatoria.json](./432893-gladiatoria.json) |
 | Gladiatorial Conquest: Battle Arena of Legends | 283266 | [283266-gladiatorial-conquest-battle-arena-of-legends.json](./283266-gladiatorial-conquest-battle-arena-of-legends.json) |
 | Gladiators | 418479 | [418479-gladiators.json](./418479-gladiators.json) |
 | Gladiators and Glory | 226567 | [226567-gladiators-and-glory.json](./226567-gladiators-and-glory.json) |
@@ -6401,6 +6403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go North | 319058 | [319058-go-north.json](./319058-go-north.json) |
 | Go Nutz | 217271 | [217271-go-nutz.json](./217271-go-nutz.json) |
 | Go on Forever | 179322 | [179322-go-on-forever.json](./179322-go-on-forever.json) |
+| Go Oopi | 432453 | [432453-go-oopi.json](./432453-go-oopi.json) |
 | Go or Leave | 131695 | [131695-go-or-leave.json](./131695-go-or-leave.json) |
 | Go Outside Simulator | 111491 | [111491-go-outside-simulator.json](./111491-go-outside-simulator.json) |
 | Go Over the Edge | 235755 | [235755-go-over-the-edge.json](./235755-go-over-the-edge.json) |
@@ -8760,6 +8763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grabber | 354656 | [354656-grabber.json](./354656-grabber.json) |
 | Grabbers in the Woods | 294426 | [294426-grabbers-in-the-woods.json](./294426-grabbers-in-the-woods.json) |
 | Grabbles | 61741 | [61741-grabbles.json](./61741-grabbles.json) |
+| Grabbus | 432797 | [432797-grabbus.json](./432797-grabbus.json) |
 | Grabe 4x4 | 233310 | [233310-grabe-4x4.json](./233310-grabe-4x4.json) |
 | Grabit | 412373 | [412373-grabit.json](./412373-grabit.json) |
 | Grabitoons | 231049 | [231049-grabitoons.json](./231049-grabitoons.json) |
