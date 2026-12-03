@@ -9640,6 +9640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | History of Meme Essence | 278025 | [278025-history-of-meme-essence.json](./278025-history-of-meme-essence.json) |
 | History of Space | 267702 | [267702-history-of-space.json](./267702-history-of-space.json) |
 | History Racers 2 | 127691 | [127691-history-racers-2.json](./127691-history-racers-2.json) |
+| History Repeat | 432429 | [432429-history-repeat.json](./432429-history-repeat.json) |
 | History Table: Lore & Quiz | 173254 | [173254-history-table-lore-and-quiz.json](./173254-history-table-lore-and-quiz.json) |
 | History Trivia: Ancient-Modern | 87236 | [87236-history-trivia-ancient-modern.json](./87236-history-trivia-ancient-modern.json) |
 | History Warriors | 126238 | [126238-history-warriors.json](./126238-history-warriors.json) |
