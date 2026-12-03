@@ -12996,7 +12996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ant Legion: For the Swarm | 219854 | [219854-ant-legion-for-the-swarm.json](./219854-ant-legion-for-the-swarm.json) |
 | Ant Man | 313899 | [313899-ant-man.json](./313899-ant-man.json) |
 | Ant Nation | 210250 | [210250-ant-nation.json](./210250-ant-nation.json) |
-| Ant Queen | 32809 | [32809-ant-queen.json](./32809-ant-queen.json) |
 | Ant Raid | 39242 | [39242-ant-raid.json](./39242-ant-raid.json) |
 | Ant Run | 73925 | [73925-ant-run.json](./73925-ant-run.json) |
 | Ant secret | 280405 | [280405-ant-secret.json](./280405-ant-secret.json) |
