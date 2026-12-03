@@ -2989,7 +2989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waveform Wipeout | 105687 | [105687-waveform-wipeout.json](./105687-waveform-wipeout.json) |
 | Waveform: Eris | 168945 | [168945-waveform-eris.json](./168945-waveform-eris.json) |
 | Wavefront | 384120 | [384120-wavefront.json](./384120-wavefront.json) |
-| WaveLand | 31159 | [31159-waveland.json](./31159-waveland.json) |
 | Wavelength | 140902 | [140902-wavelength.json](./140902-wavelength.json) |
 | Waveling Island | 424834 | [424834-waveling-island.json](./424834-waveling-island.json) |
 | Waven | 109536 | [109536-waven.json](./109536-waven.json) |
@@ -3951,7 +3950,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wellboy | 200076 | [200076-wellboy.json](./200076-wellboy.json) |
 | Wellington's Peninsular Campaign | 144828 | [144828-wellingtons-peninsular-campaign.json](./144828-wellingtons-peninsular-campaign.json) |
 | Wellington's Victory | 106728 | [106728-wellingtons-victory.json](./106728-wellingtons-victory.json) |
-| Wells | 31298 | [31298-wells.json](./31298-wells.json) |
 | Wells & Fargo | 78840 | [78840-wells-and-fargo.json](./78840-wells-and-fargo.json) |
 | Wellspring: Altar of Roots | 76984 | [76984-wellspring-altar-of-roots.json](./76984-wellspring-altar-of-roots.json) |
 | WellTown | 114477 | [114477-welltown.json](./114477-welltown.json) |
@@ -4466,7 +4464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What We Carry | 405565 | [405565-what-we-carry.json](./405565-what-we-carry.json) |
 | What We Pretend to Be | 142173 | [142173-what-we-pretend-to-be.json](./142173-what-we-pretend-to-be.json) |
 | What would Google say? | 108370 | [108370-what-would-google-say.json](./108370-what-would-google-say.json) |
-| What Would You Do? | 31396 | [31396-what-would-you-do.json](./31396-what-would-you-do.json) |
 | What would you like to have today? | 177855 | [177855-what-would-you-like-to-have-today.json](./177855-what-would-you-like-to-have-today.json) |
 | What You Didn't See | 428099 | [428099-what-you-didnt-see.json](./428099-what-you-didnt-see.json) |
 | What You Take With You | 362233 | [362233-what-you-take-with-you.json](./362233-what-you-take-with-you.json) |
