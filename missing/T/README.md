@@ -1062,6 +1062,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Takedown! | 94191 | [94191-takedown.json](./94191-takedown.json) |
 | Takelshin | 148456 | [148456-takelshin.json](./148456-takelshin.json) |
 | Takemiya Masaki Kudan no Igo Taishou | 37794 | [37794-takemiya-masaki-kudan-no-igo-taishou.json](./37794-takemiya-masaki-kudan-no-igo-taishou.json) |
+| Taken | 432843 | [432843-taken.json](./432843-taken.json) |
 | Taken Away | 137735 | [137735-taken-away.json](./137735-taken-away.json) |
 | Taken Soul | 273400 | [273400-taken-soul.json](./273400-taken-soul.json) |
 | Taken Souls: Blood Ritual | 139427 | [139427-taken-souls-blood-ritual.json](./139427-taken-souls-blood-ritual.json) |
@@ -3295,6 +3296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tchia: Kepler Customization Pack | 243232 | [243232-tchia-kepler-customization-pack.json](./243232-tchia-kepler-customization-pack.json) |
 | Tchia: Oléti Edition | 239605 | [239605-tchia-oleti-edition.json](./239605-tchia-oleti-edition.json) |
 | Tchin | 311518 | [311518-tchin.json](./311518-tchin.json) |
+| Tchotchke Tactics | 432793 | [432793-tchotchke-tactics.json](./432793-tchotchke-tactics.json) |
 | Tchou | 179458 | [179458-tchou.json](./179458-tchou.json) |
 | Tchow Rainbow | 216449 | [216449-tchow-rainbow.json](./216449-tchow-rainbow.json) |
 | Tchunk | 323437 | [323437-tchunk.json](./323437-tchunk.json) |
@@ -6002,6 +6004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | That Stupid Game | 207467 | [207467-that-stupid-game.json](./207467-that-stupid-game.json) |
 | That Summer | 204256 | [204256-that-summer.json](./204256-that-summer.json) |
 | That Summer: Hannah's Summer Vacation | 398043 | [398043-that-summer-hannahs-summer-vacation.json](./398043-that-summer-hannahs-summer-vacation.json) |
+| That Thing | 432462 | [432462-that-thing.json](./432462-that-thing.json) |
 | That Time I Became Friends with The Royal Scuttlebug Family and Fell From Space | 304155 | [304155-that-time-i-became-friends-with-the-royal-scuttlebug-family-and-fell-from-space.json](./304155-that-time-i-became-friends-with-the-royal-scuttlebug-family-and-fell-from-space.json) |
 | That Time I Found a Box | 341377 | [341377-that-time-i-found-a-box.json](./341377-that-time-i-found-a-box.json) |
 | That time I got reincarnated as a fictional Defence Lawyer in an Ace Attorney fangame and had to defend myself against incredibly unfair odds. | 309990 | [309990-that-time-i-got-reincarnated-as-a-fictional-defence-lawyer-in-an-ace-attorney-fangame-and-had-to-defend-myself-against-incredibly-unfair-odds.json](./309990-that-time-i-got-reincarnated-as-a-fictional-defence-lawyer-in-an-ace-attorney-fangame-and-had-to-defend-myself-against-incredibly-unfair-odds.json) |
@@ -13935,6 +13938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Harvest: Uncanny Smile | 389837 | [389837-the-last-harvest-uncanny-smile.json](./389837-the-last-harvest-uncanny-smile.json) |
 | The Last Haven | 381306 | [381306-the-last-haven.json](./381306-the-last-haven.json) |
 | The Last Hearth Defense | 352321 | [352321-the-last-hearth-defense.json](./352321-the-last-hearth-defense.json) |
+| The Last Helva | 432842 | [432842-the-last-helva.json](./432842-the-last-helva.json) |
 | The Last Hentai: Miku | 367885 | [367885-the-last-hentai-miku.json](./367885-the-last-hentai-miku.json) |
 | The Last Hero | 343592 | [343592-the-last-hero.json](./343592-the-last-hero.json) |
 | The Last Hero | 343593 | [343593-the-last-hero.json](./343593-the-last-hero.json) |
@@ -19862,6 +19866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Steadfast VR Challenge | 109821 | [109821-the-steadfast-vr-challenge.json](./109821-the-steadfast-vr-challenge.json) |
 | The Stealth House: Secret Key | 101018 | [101018-the-stealth-house-secret-key.json](./101018-the-stealth-house-secret-key.json) |
 | The Stealth Inc 1 & 2 Ultimate-est Edition | 118503 | [118503-the-stealth-inc-1-and-2-ultimate-est-edition.json](./118503-the-stealth-inc-1-and-2-ultimate-est-edition.json) |
+| The Steam Guardian | 432887 | [432887-the-steam-guardian.json](./432887-the-steam-guardian.json) |
 | The Steamboat of Madness | 421645 | [421645-the-steamboat-of-madness.json](./421645-the-steamboat-of-madness.json) |
 | The Stellar Station Engineer | 306396 | [306396-the-stellar-station-engineer.json](./306396-the-stellar-station-engineer.json) |
 | The Stepfather Remake | 332279 | [332279-the-stepfather-remake.json](./332279-the-stepfather-remake.json) |
@@ -22985,6 +22990,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thief: Deadly Shadows | 3 | [3-thief-deadly-shadows.json](./3-thief-deadly-shadows.json) |
 | Thief: Definitive Edition | 154657 | [154657-thief-definitive-edition.json](./154657-thief-definitive-edition.json) |
 | Thief: Master Thief Edition | 53797 | [53797-thief-master-thief-edition.json](./53797-thief-master-thief-edition.json) |
+| Thief: Reign of Ash | 432882 | [432882-thief-reign-of-ash.json](./432882-thief-reign-of-ash.json) |
 | Thief: Shadow Edition | 93888 | [93888-thief-shadow-edition.json](./93888-thief-shadow-edition.json) |
 | Thief: The Bank Heist | 117274 | [117274-thief-the-bank-heist.json](./117274-thief-the-bank-heist.json) |
 | Thief: The Black Parade | 278770 | [278770-thief-the-black-parade.json](./278770-thief-the-black-parade.json) |
@@ -23831,6 +23837,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Throw Weight | 428490 | [428490-throw-weight.json](./428490-throw-weight.json) |
 | Throw Wizard | 224636 | [224636-throw-wizard.json](./224636-throw-wizard.json) |
 | Throw Your Phone: Into the Ocean | 288615 | [288615-throw-your-phone-into-the-ocean.json](./288615-throw-your-phone-into-the-ocean.json) |
+| Throwaway | 432844 | [432844-throwaway.json](./432844-throwaway.json) |
 | Throwback | 253178 | [253178-throwback.json](./253178-throwback.json) |
 | ThrowBomb | 261947 | [261947-throwbomb.json](./261947-throwbomb.json) |
 | ThrowDown | 351778 | [351778-throwdown.json](./351778-throwdown.json) |
@@ -30039,6 +30046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toska | 334482 | [334482-toska.json](./334482-toska.json) |
 | Toska | 339637 | [339637-toska.json](./339637-toska.json) |
 | Toss | 402223 | [402223-toss.json](./402223-toss.json) |
+| Toss It | 432862 | [432862-toss-it.json](./432862-toss-it.json) |
 | Toss King | 226753 | [226753-toss-king.json](./226753-toss-king.json) |
 | Toss n Go | 84945 | [84945-toss-n-go.json](./84945-toss-n-go.json) |
 | Toss Office | 422029 | [422029-toss-office.json](./422029-toss-office.json) |
@@ -34905,6 +34913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Traveler's Refrain | 287784 | [287784-travelers-refrain.json](./287784-travelers-refrain.json) |
 | Traveler's Refrain x Dreamscaper | 396437 | [396437-travelers-refrain-x-dreamscaper.json](./396437-travelers-refrain-x-dreamscaper.json) |
 | Traveler's Tavern | 264539 | [264539-travelers-tavern.json](./264539-travelers-tavern.json) |
+| Travelers | 432561 | [432561-travelers.json](./432561-travelers.json) |
 | Travelers and Tales | 225495 | [225495-travelers-and-tales.json](./225495-travelers-and-tales.json) |
 | Travelers in Space Crack | 193424 | [193424-travelers-in-space-crack.json](./193424-travelers-in-space-crack.json) |
 | Travelin' | 271888 | [271888-travelin.json](./271888-travelin.json) |
@@ -37318,6 +37327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tuggowar: Arsenal Management | 358260 | [358260-tuggowar-arsenal-management.json](./358260-tuggowar-arsenal-management.json) |
 | Tugtics | 166323 | [166323-tugtics.json](./166323-tugtics.json) |
 | TuHou Remilia: Begin of Scarlet Family | 226543 | [226543-tuhou-remilia-begin-of-scarlet-family.json](./226543-tuhou-remilia-begin-of-scarlet-family.json) |
+| Túi Ba Gang | 432478 | [432478-tui-ba-gang.json](./432478-tui-ba-gang.json) |
 | Tui Shou: Sokoban | 372023 | [372023-tui-shou-sokoban.json](./372023-tui-shou-sokoban.json) |
 | Tuin | 213904 | [213904-tuin.json](./213904-tuin.json) |
 | Tuiterland | 272144 | [272144-tuiterland.json](./272144-tuiterland.json) |
