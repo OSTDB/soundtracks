@@ -475,6 +475,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qualle Party: Bonus Maps | 296869 | [296869-qualle-party-bonus-maps.json](./296869-qualle-party-bonus-maps.json) |
 | Quallet | 287725 | [287725-quallet.json](./287725-quallet.json) |
 | Quallet 2 | 411271 | [411271-quallet-2.json](./411271-quallet-2.json) |
+| Quán Ăn Bến Cuối - The Last Stop Eatery | 432454 | [432454-quan-an-ben-cuoi-the-last-stop-eatery.json](./432454-quan-an-ben-cuoi-the-last-stop-eatery.json) |
 | Quan min zhao bu tong | 402360 | [402360-quan-min-zhao-bu-tong.json](./402360-quan-min-zhao-bu-tong.json) |
 | Quán Zhàn Tiānxià | 156616 | [156616-quan-zhan-tianxia.json](./156616-quan-zhan-tianxia.json) |
 | Quandaries | 94166 | [94166-quandaries.json](./94166-quandaries.json) |
