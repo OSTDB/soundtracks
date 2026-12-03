@@ -545,6 +545,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Calamity Creatures | 217266 | [217266-calamity-creatures.json](./217266-calamity-creatures.json) |
 | Calamity Eliminator | 190418 | [190418-calamity-eliminator.json](./190418-calamity-eliminator.json) |
 | Calamity Mod: Calamity Overhaul | 395105 | [395105-calamity-mod-calamity-overhaul.json](./395105-calamity-mod-calamity-overhaul.json) |
+| Calamity Mod: Catalyst Mod | 390535 | [390535-calamity-mod-catalyst-mod.json](./390535-calamity-mod-catalyst-mod.json) |
 | Calamity Mod: Infernum Mode | 277546 | [277546-calamity-mod-infernum-mode.json](./277546-calamity-mod-infernum-mode.json) |
 | Calamity Sanctuary | 219216 | [219216-calamity-sanctuary.json](./219216-calamity-sanctuary.json) |
 | Calamity: Wrath of the Gods | 365124 | [365124-calamity-wrath-of-the-gods.json](./365124-calamity-wrath-of-the-gods.json) |
@@ -4180,7 +4181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castle in the Sands | 404818 | [404818-castle-in-the-sands.json](./404818-castle-in-the-sands.json) |
 | Castle in the Sky: Clash of Sky Palace | 192753 | [192753-castle-in-the-sky-clash-of-sky-palace.json](./192753-castle-in-the-sky-clash-of-sky-palace.json) |
 | Castle Infinity | 63576 | [63576-castle-infinity.json](./63576-castle-infinity.json) |
-| Castle Invasion: Throne Out | 32127 | [32127-castle-invasion-throne-out.json](./32127-castle-invasion-throne-out.json) |
 | Castle Itter: The Strangest Battle of WWII | 169423 | [169423-castle-itter-the-strangest-battle-of-wwii.json](./169423-castle-itter-the-strangest-battle-of-wwii.json) |
 | Castle Kaahoo | 271453 | [271453-castle-kaahoo.json](./271453-castle-kaahoo.json) |
 | Castle Karthenfrost | 308385 | [308385-castle-karthenfrost.json](./308385-castle-karthenfrost.json) |
@@ -11896,7 +11896,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Click Quest 3D | 169824 | [169824-click-quest-3d.json](./169824-click-quest-3d.json) |
 | Click Quest 3D 2: Plus | 379551 | [379551-click-quest-3d-2-plus.json](./379551-click-quest-3d-2-plus.json) |
 | Click Real Fast | 367105 | [367105-click-real-fast.json](./367105-click-real-fast.json) |
-| Click Space Miner | 31714 | [31714-click-space-miner.json](./31714-click-space-miner.json) |
 | Click Space Miner 2 | 120121 | [120121-click-space-miner-2.json](./120121-click-space-miner-2.json) |
 | Click Space Miner 2: Deluxe Edition | 170121 | [170121-click-space-miner-2-deluxe-edition.json](./170121-click-space-miner-2-deluxe-edition.json) |
 | Click the Ball! | 365716 | [365716-click-the-ball.json](./365716-click-the-ball.json) |
@@ -13404,7 +13403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cogret | 128279 | [128279-cogret.json](./128279-cogret.json) |
 | Cogs | 9984 | [9984-cogs.json](./9984-cogs.json) |
 | Cogs and Carnage | 291215 | [291215-cogs-and-carnage.json](./291215-cogs-and-carnage.json) |
-| Cogs and Cowboys | 31818 | [31818-cogs-and-cowboys.json](./31818-cogs-and-cowboys.json) |
 | Cogs Lite | 100257 | [100257-cogs-lite.json](./100257-cogs-lite.json) |
 | Cogs of Combat | 201120 | [201120-cogs-of-combat.json](./201120-cogs-of-combat.json) |
 | Cogs Of Conflict | 271529 | [271529-cogs-of-conflict.json](./271529-cogs-of-conflict.json) |
@@ -16946,7 +16944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Copter | 14010 | [14010-copter.json](./14010-copter.json) |
 | Copter | 291600 | [291600-copter.json](./291600-copter.json) |
 | Copter 271 | 13516 | [13516-copter-271.json](./13516-copter-271.json) |
-| Copter and Sky | 32101 | [32101-copter-and-sky.json](./32101-copter-and-sky.json) |
 | Copter Besieged | 345649 | [345649-copter-besieged.json](./345649-copter-besieged.json) |
 | Copter Blocks | 232595 | [232595-copter-blocks.json](./232595-copter-blocks.json) |
 | Copter Capers | 261990 | [261990-copter-capers.json](./261990-copter-capers.json) |
@@ -17796,7 +17793,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cosmos Conquer | 188451 | [188451-cosmos-conquer.json](./188451-cosmos-conquer.json) |
 | Cosmos Cop | 48314 | [48314-cosmos-cop.json](./48314-cosmos-cop.json) |
 | Cosmos Crash | 57873 | [57873-cosmos-crash.json](./57873-cosmos-crash.json) |
-| Cosmos Crash VR | 31761 | [31761-cosmos-crash-vr.json](./31761-cosmos-crash-vr.json) |
 | Cosmos Defenders | 85553 | [85553-cosmos-defenders.json](./85553-cosmos-defenders.json) |
 | Cosmos Defense | 107529 | [107529-cosmos-defense.json](./107529-cosmos-defense.json) |
 | Cosmos Invictus | 103030 | [103030-cosmos-invictus.json](./103030-cosmos-invictus.json) |
@@ -18309,7 +18305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coward Town | 141619 | [141619-coward-town.json](./141619-coward-town.json) |
 | Cowardice | 199512 | [199512-cowardice.json](./199512-cowardice.json) |
 | Cowardly Heroes | 182298 | [182298-cowardly-heroes.json](./182298-cowardly-heroes.json) |
-| Cowbots and Aliens | 31595 | [31595-cowbots-and-aliens.json](./31595-cowbots-and-aliens.json) |
 | Cowboy | 346053 | [346053-cowboy.json](./346053-cowboy.json) |
 | Cowboy | 67132 | [67132-cowboy.json](./67132-cowboy.json) |
 | Cowboy : Attack of Wild Animal | 100533 | [100533-cowboy-attack-of-wild-animal.json](./100533-cowboy-attack-of-wild-animal.json) |
@@ -18894,7 +18889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Craps+ | 174251 | [174251-craps.json](./174251-craps.json) |
 | Crapshoot | 380095 | [380095-crapshoot.json](./380095-crapshoot.json) |
 | CrapShoot | 319239 | [319239-crapshoot.json](./319239-crapshoot.json) |
-| CrapsVR | 31932 | [31932-crapsvr.json](./31932-crapsvr.json) |
 | Crash | 171273 | [171273-crash.json](./171273-crash.json) |
 | Crash | 39514 | [39514-crash.json](./39514-crash.json) |
 | Crash 'n Burn | 95438 | [95438-crash-n-burn.json](./95438-crash-n-burn.json) |
@@ -19086,7 +19080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash Twinsanity 3D | 210232 | [210232-crash-twinsanity-3d.json](./210232-crash-twinsanity-3d.json) |
 | Crash Twinsanity Evolution | 417288 | [417288-crash-twinsanity-evolution.json](./417288-crash-twinsanity-evolution.json) |
 | Crash vs. Spyro Racing | 269687 | [269687-crash-vs-spyro-racing.json](./269687-crash-vs-spyro-racing.json) |
-| Crash Wheels | 31657 | [31657-crash-wheels.json](./31657-crash-wheels.json) |
 | Crash World | 77711 | [77711-crash-world.json](./77711-crash-world.json) |
 | Crash Zone | 359746 | [359746-crash-zone.json](./359746-crash-zone.json) |
 | Crash-Course Domo | 68061 | [68061-crash-course-domo.json](./68061-crash-course-domo.json) |
@@ -22497,7 +22490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubuleto | 374124 | [374124-cubuleto.json](./374124-cubuleto.json) |
 | Cubulus | 12556 | [12556-cubulus.json](./12556-cubulus.json) |
 | Cubus | 290882 | [290882-cubus.json](./290882-cubus.json) |
-| Cubway | 31800 | [31800-cubway.json](./31800-cubway.json) |
 | Cuby Bop | 39675 | [39675-cuby-bop.json](./39675-cuby-bop.json) |
 | Cuby Panic | 313988 | [313988-cuby-panic.json](./313988-cuby-panic.json) |
 | CubyJump | 110308 | [110308-cubyjump.json](./110308-cubyjump.json) |
@@ -23271,7 +23263,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Custom Robo V2 | 3463 | [3463-custom-robo-v2.json](./3463-custom-robo-v2.json) |
 | Custom Romance City 3D3 | 403817 | [403817-custom-romance-city-3d3.json](./403817-custom-romance-city-3d3.json) |
 | Custom Street World Tour | 201967 | [201967-custom-street-world-tour.json](./201967-custom-street-world-tour.json) |
-| Custom Town | 31597 | [31597-custom-town.json](./31597-custom-town.json) |
 | CustomBullet | 219747 | [219747-custombullet.json](./219747-custombullet.json) |
 | Customer Cums First! | 286398 | [286398-customer-cums-first.json](./286398-customer-cums-first.json) |
 | Customer Disservice | 296715 | [296715-customer-disservice.json](./296715-customer-disservice.json) |
