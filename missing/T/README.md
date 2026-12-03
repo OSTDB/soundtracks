@@ -8598,6 +8598,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Comedian Adventure | 266884 | [266884-the-comedian-adventure.json](./266884-the-comedian-adventure.json) |
 | The Comet Game | 79411 | [79411-the-comet-game.json](./79411-the-comet-game.json) |
 | The Comfort Zone | 177417 | [177417-the-comfort-zone.json](./177417-the-comfort-zone.json) |
+| The Command & Conquer Collection | 403056 | [403056-the-command-and-conquer-collection.json](./403056-the-command-and-conquer-collection.json) |
 | The Commander of Steel | 262063 | [262063-the-commander-of-steel.json](./262063-the-commander-of-steel.json) |
 | The Commission 1920 | 143304 | [143304-the-commission-1920.json](./143304-the-commission-1920.json) |
 | The Communist Dogifesto | 82345 | [82345-the-communist-dogifesto.json](./82345-the-communist-dogifesto.json) |
@@ -30282,6 +30283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Total War: Warhammer III - Limited Edition | 146143 | [146143-total-war-warhammer-iii-limited-edition.json](./146143-total-war-warhammer-iii-limited-edition.json) |
 | Total War: Warhammer III - Lords of the End Times | 380378 | [380378-total-war-warhammer-iii-lords-of-the-end-times.json](./380378-total-war-warhammer-iii-lords-of-the-end-times.json) |
 | Total War: Warhammer III - Ogre Kingdoms | 194428 | [194428-total-war-warhammer-iii-ogre-kingdoms.json](./194428-total-war-warhammer-iii-ogre-kingdoms.json) |
+| Total War: Warhammer III - Omens of Destruction | 403287 | [403287-total-war-warhammer-iii-omens-of-destruction.json](./403287-total-war-warhammer-iii-omens-of-destruction.json) |
 | Total War: Warhammer III - Omens of Destruction: Gorbad | 325526 | [325526-total-war-warhammer-iii-omens-of-destruction-gorbad.json](./325526-total-war-warhammer-iii-omens-of-destruction-gorbad.json) |
 | Total War: Warhammer III - Shadows of Change | 251223 | [251223-total-war-warhammer-iii-shadows-of-change.json](./251223-total-war-warhammer-iii-shadows-of-change.json) |
 | Total War: Warhammer III - Thrones of Decay | 251224 | [251224-total-war-warhammer-iii-thrones-of-decay.json](./251224-total-war-warhammer-iii-thrones-of-decay.json) |
@@ -30795,6 +30797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touhou Mashousei: Fairies of Sorcery | 280178 | [280178-touhou-mashousei-fairies-of-sorcery.json](./280178-touhou-mashousei-fairies-of-sorcery.json) |
 | Touhou Meijinka: Song of Divine Tempest | 276143 | [276143-touhou-meijinka-song-of-divine-tempest.json](./276143-touhou-meijinka-song-of-divine-tempest.json) |
 | Touhou Meisuishu: Resurrection of Heaven's Liquor | 375382 | [375382-touhou-meisuishu-resurrection-of-heavens-liquor.json](./375382-touhou-meisuishu-resurrection-of-heavens-liquor.json) |
+| Touhou Mikagami Sekai: Reflection of This Fact. | 402855 | [402855-touhou-mikagami-sekai-reflection-of-this-fact.json](./402855-touhou-mikagami-sekai-reflection-of-this-fact.json) |
 | Touhou Mini Map | 292828 | [292828-touhou-mini-map.json](./292828-touhou-mini-map.json) |
 | Touhou Misfortune Mirror's Tale | 335060 | [335060-touhou-misfortune-mirrors-tale.json](./335060-touhou-misfortune-mirrors-tale.json) |
 | Touhou Mix | 193870 | [193870-touhou-mix.json](./193870-touhou-mix.json) |
