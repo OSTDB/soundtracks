@@ -374,7 +374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fabulous Place | 160184 | [160184-fabulous-place.json](./160184-fabulous-place.json) |
 | Fabulous Samurai Star | 256325 | [256325-fabulous-samurai-star.json](./256325-fabulous-samurai-star.json) |
 | Fabulous Shop | 246550 | [246550-fabulous-shop.json](./246550-fabulous-shop.json) |
-| Fabulous: Angela's Fashion Fever | 31039 | [31039-fabulous-angelas-fashion-fever.json](./31039-fabulous-angelas-fashion-fever.json) |
 | Fabulous: Angela's True Colors | 113769 | [113769-fabulous-angelas-true-colors.json](./113769-fabulous-angelas-true-colors.json) |
 | Faby Bird : The Flappy Adventure | 86991 | [86991-faby-bird-the-flappy-adventure.json](./86991-faby-bird-the-flappy-adventure.json) |
 | Facada | 395036 | [395036-facada.json](./395036-facada.json) |
@@ -2539,7 +2538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Far Away Train | 150527 | [150527-far-away-train.json](./150527-far-away-train.json) |
 | Far Away, Pixel Horror | 177696 | [177696-far-away-pixel-horror.json](./177696-far-away-pixel-horror.json) |
 | Far Beyond the World | 158979 | [158979-far-beyond-the-world.json](./158979-far-beyond-the-world.json) |
-| Far Beyond: A space odyssey VR | 31230 | [31230-far-beyond-a-space-odyssey-vr.json](./31230-far-beyond-a-space-odyssey-vr.json) |
 | Far Cnight | 99729 | [99729-far-cnight.json](./99729-far-cnight.json) |
 | Far Cry 2 | 317303 | [317303-far-cry-2.json](./317303-far-cry-2.json) |
 | Far Cry 2 + Ghost Recon Advanced Warfighter | 147227 | [147227-far-cry-2-ghost-recon-advanced-warfighter.json](./147227-far-cry-2-ghost-recon-advanced-warfighter.json) |
@@ -3346,7 +3344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fast & Furious: Spy Racers Rise of Sh1ft3r - Complete Edition | 218500 | [218500-fast-and-furious-spy-racers-rise-of-sh1ft3r-complete-edition.json](./218500-fast-and-furious-spy-racers-rise-of-sh1ft3r-complete-edition.json) |
 | Fast & Furious: SuperCars | 65413 | [65413-fast-and-furious-supercars.json](./65413-fast-and-furious-supercars.json) |
 | Fast & Furry Bundle | 342397 | [342397-fast-and-furry-bundle.json](./342397-fast-and-furry-bundle.json) |
-| Fast Action Hero | 31096 | [31096-fast-action-hero.json](./31096-fast-action-hero.json) |
 | Fast Action Paq | 79585 | [79585-fast-action-paq.json](./79585-fast-action-paq.json) |
 | Fast and Curious | 32076 | [32076-fast-and-curious.json](./32076-fast-and-curious.json) |
 | Fast and Furious Arcade | 98694 | [98694-fast-and-furious-arcade.json](./98694-fast-and-furious-arcade.json) |
@@ -4993,7 +4990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FierceWind Decay | 132530 | [132530-fiercewind-decay.json](./132530-fiercewind-decay.json) |
 | Fiermuraille | 402112 | [402112-fiermuraille.json](./402112-fiermuraille.json) |
 | Fiery Arrow | 257876 | [257876-fiery-arrow.json](./257876-fiery-arrow.json) |
-| Fiery Disaster | 31031 | [31031-fiery-disaster.json](./31031-fiery-disaster.json) |
 | Fiery Melody | 180094 | [180094-fiery-melody.json](./180094-fiery-melody.json) |
 | Fiery Rivaz | 237720 | [237720-fiery-rivaz.json](./237720-fiery-rivaz.json) |
 | Fiesta | 51217 | [51217-fiesta.json](./51217-fiesta.json) |
@@ -6128,7 +6124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Profit: A Shop RPG | 196721 | [196721-final-profit-a-shop-rpg.json](./196721-final-profit-a-shop-rpg.json) |
 | Final Project | 249676 | [249676-final-project.json](./249676-final-project.json) |
 | Final Prophet | 37420 | [37420-final-prophet.json](./37420-final-prophet.json) |
-| Final Quest II | 31037 | [31037-final-quest-ii.json](./31037-final-quest-ii.json) |
 | Final Racing | 206761 | [206761-final-racing.json](./206761-final-racing.json) |
 | Final Ranger | 280953 | [280953-final-ranger.json](./280953-final-ranger.json) |
 | Final Recurrence | 215570 | [215570-final-recurrence.json](./215570-final-recurrence.json) |
