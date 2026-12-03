@@ -7817,6 +7817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bet on Beta | 415119 | [415119-bet-on-beta.json](./415119-bet-on-beta.json) |
 | Bet on It | 397967 | [397967-bet-on-it.json](./397967-bet-on-it.json) |
 | Bet on Man | 114857 | [114857-bet-on-man.json](./114857-bet-on-man.json) |
+| Bet on Samurai | 401761 | [401761-bet-on-samurai.json](./401761-bet-on-samurai.json) |
 | Bet on Soldier: Black out Saigon | 52464 | [52464-bet-on-soldier-black-out-saigon.json](./52464-bet-on-soldier-black-out-saigon.json) |
 | Bet on Soldier: Blood of Sahara | 52463 | [52463-bet-on-soldier-blood-of-sahara.json](./52463-bet-on-soldier-blood-of-sahara.json) |
 | Bet on Soldier: Blood Sport | 22511 | [22511-bet-on-soldier-blood-sport.json](./22511-bet-on-soldier-blood-sport.json) |
@@ -11328,6 +11329,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlazBlue: Central Fiction - Limited Edition | 212326 | [212326-blazblue-central-fiction-limited-edition.json](./212326-blazblue-central-fiction-limited-edition.json) |
 | BlazBlue: Central Fiction - Special Edition | 109607 | [109607-blazblue-central-fiction-special-edition.json](./109607-blazblue-central-fiction-special-edition.json) |
 | BlazBlue: Chrono Phantasma | 5643 | [5643-blazblue-chrono-phantasma.json](./5643-blazblue-chrono-phantasma.json) |
+| BlazBlue: Chrono Phantasma - Additional Character Color 1 | 402027 | [402027-blazblue-chrono-phantasma-additional-character-color-1.json](./402027-blazblue-chrono-phantasma-additional-character-color-1.json) |
+| BlazBlue: Chrono Phantasma - Additional Character Color 2 | 402028 | [402028-blazblue-chrono-phantasma-additional-character-color-2.json](./402028-blazblue-chrono-phantasma-additional-character-color-2.json) |
 | BlazBlue: Chrono Phantasma - Limited Edition | 42963 | [42963-blazblue-chrono-phantasma-limited-edition.json](./42963-blazblue-chrono-phantasma-limited-edition.json) |
 | BlazBlue: Chrono Phantasma Extend | 11612 | [11612-blazblue-chrono-phantasma-extend.json](./11612-blazblue-chrono-phantasma-extend.json) |
 | BlazBlue: Chrono Phantasma Extend - Additional Character Color 1 | 388880 | [388880-blazblue-chrono-phantasma-extend-additional-character-color-1.json](./388880-blazblue-chrono-phantasma-extend-additional-character-color-1.json) |
@@ -12021,6 +12024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Block Fuse | 113326 | [113326-block-fuse.json](./113326-block-fuse.json) |
 | Block Gal | 38587 | [38587-block-gal.json](./38587-block-gal.json) |
 | Block Game | 280480 | [280480-block-game.json](./280480-block-game.json) |
+| Block Game & Echo Key GA888 | 402017 | [402017-block-game-and-echo-key-ga888.json](./402017-block-game-and-echo-key-ga888.json) |
 | Block Game Skyland Forrest | 213681 | [213681-block-game-skyland-forrest.json](./213681-block-game-skyland-forrest.json) |
 | Block Game: Mine, Craft and Drive | 213680 | [213680-block-game-mine-craft-and-drive.json](./213680-block-game-mine-craft-and-drive.json) |
 | Block Games:Avoid | 273764 | [273764-block-games-avoid.json](./273764-block-games-avoid.json) |
@@ -20395,6 +20399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bureau 13 | 47012 | [47012-bureau-13.json](./47012-bureau-13.json) |
 | Bureau of Contacts | 288669 | [288669-bureau-of-contacts.json](./288669-bureau-of-contacts.json) |
 | Bureau of Contacts: Mansion | 338452 | [338452-bureau-of-contacts-mansion.json](./338452-bureau-of-contacts-mansion.json) |
+| Bureau of Steam Engineering | 402382 | [402382-bureau-of-steam-engineering.json](./402382-bureau-of-steam-engineering.json) |
 | Bureaucracy | 12618 | [12618-bureaucracy.json](./12618-bureaucracy.json) |
 | Bureaucromancer | 408233 | [408233-bureaucromancer.json](./408233-bureaucromancer.json) |
 | Burg | 208562 | [208562-burg.json](./208562-burg.json) |
