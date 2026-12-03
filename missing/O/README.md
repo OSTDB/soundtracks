@@ -574,6 +574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ochakumi | 78020 | [78020-ochakumi.json](./78020-ochakumi.json) |
 | Ochakumi + | 71433 | [71433-ochakumi.json](./71433-ochakumi.json) |
 | Ochanoma Densetsu | 264269 | [264269-ochanoma-densetsu.json](./264269-ochanoma-densetsu.json) |
+| Ochiba no Daichi wo Hashire | 393789 | [393789-ochiba-no-daichi-wo-hashire.json](./393789-ochiba-no-daichi-wo-hashire.json) |
 | Ochige Designer Tsukutte Pon! | 128361 | [128361-ochige-designer-tsukutte-pon.json](./128361-ochige-designer-tsukutte-pon.json) |
 | Ochimono Puzzle King | 82582 | [82582-ochimono-puzzle-king.json](./82582-ochimono-puzzle-king.json) |
 | Ochin ni Toshi Puzzle Tonjan!? | 48798 | [48798-ochin-ni-toshi-puzzle-tonjan.json](./48798-ochin-ni-toshi-puzzle-tonjan.json) |
@@ -2126,6 +2127,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omori | 26673 | [26673-omori.json](./26673-omori.json) |
 | Omori x Yume Nikki Crossover Fangame | 300974 | [300974-omori-x-yume-nikki-crossover-fangame.json](./300974-omori-x-yume-nikki-crossover-fangame.json) |
 | Omori: The Dreamer | 341101 | [341101-omori-the-dreamer.json](./341101-omori-the-dreamer.json) |
+| Omori.exe | 391268 | [391268-omori-exe.json](./391268-omori-exe.json) |
 | Omoshiro Action: Ii Otona-tachi no Daibouken | 222251 | [222251-omoshiro-action-ii-otona-tachi-no-daibouken.json](./222251-omoshiro-action-ii-otona-tachi-no-daibouken.json) |
 | Omoshiro Sankaku Time Machine | 218224 | [218224-omoshiro-sankaku-time-machine.json](./218224-omoshiro-sankaku-time-machine.json) |
 | Omoshiroi Moro | 259826 | [259826-omoshiroi-moro.json](./259826-omoshiroi-moro.json) |
@@ -4982,6 +4984,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OS:Memories | 203179 | [203179-os-memories.json](./203179-os-memories.json) |
 | OS95 Plus! | 389500 | [389500-os95-plus.json](./389500-os95-plus.json) |
 | Osada | 63472 | [63472-osada.json](./63472-osada.json) |
+| Osaka Gitayuu | 394334 | [394334-osaka-gitayuu.json](./394334-osaka-gitayuu.json) |
 | Osaka Kowloonjo | 394451 | [394451-osaka-kowloonjo.json](./394451-osaka-kowloonjo.json) |
 | Osaka's Dream | 325667 | [325667-osakas-dream.json](./325667-osakas-dream.json) |
 | Osakabe | 159144 | [159144-osakabe.json](./159144-osakabe.json) |
