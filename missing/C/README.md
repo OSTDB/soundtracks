@@ -11602,6 +11602,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Claw Machine | 307372 | [307372-claw-machine.json](./307372-claw-machine.json) |
 | Claw Machine Arcade | 303218 | [303218-claw-machine-arcade.json](./303218-claw-machine-arcade.json) |
 | Claw Machine Sim | 259013 | [259013-claw-machine-sim.json](./259013-claw-machine-sim.json) |
+| Claw Quest | 432439 | [432439-claw-quest.json](./432439-claw-quest.json) |
 | Claw Staff | 117844 | [117844-claw-staff.json](./117844-claw-staff.json) |
 | Claw Stars | 174992 | [174992-claw-stars.json](./174992-claw-stars.json) |
 | Clawball | 295640 | [295640-clawball.json](./295640-clawball.json) |
@@ -13542,6 +13543,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Blooded Sniper Shooting | 102676 | [102676-cold-blooded-sniper-shooting.json](./102676-cold-blooded-sniper-shooting.json) |
 | Cold Boot | 348876 | [348876-cold-boot.json](./348876-cold-boot.json) |
 | Cold Breath | 151050 | [151050-cold-breath.json](./151050-cold-breath.json) |
+| Cold Brew in the Morning | 432428 | [432428-cold-brew-in-the-morning.json](./432428-cold-brew-in-the-morning.json) |
 | Cold Cable: Lifeshift | 115810 | [115810-cold-cable-lifeshift.json](./115810-cold-cable-lifeshift.json) |
 | Cold Call | 165989 | [165989-cold-call.json](./165989-cold-call.json) |
 | Cold Call | 422980 | [422980-cold-call.json](./422980-cold-call.json) |
@@ -20634,6 +20636,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crops! | 292960 | [292960-crops.json](./292960-crops.json) |
 | Cropshots | 185009 | [185009-cropshots.json](./185009-cropshots.json) |
 | Cropsmare! | 287998 | [287998-cropsmare.json](./287998-cropsmare.json) |
+| Cropworks | 432366 | [432366-cropworks.json](./432366-cropworks.json) |
 | Croquet | 95342 | [95342-croquet.json](./95342-croquet.json) |
 | Croquet Clash | 242199 | [242199-croquet-clash.json](./242199-croquet-clash.json) |
 | Croquet Conundrum | 319662 | [319662-croquet-conundrum.json](./319662-croquet-conundrum.json) |
