@@ -2950,7 +2950,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Void Runner | 96905 | [96905-neon-void-runner.json](./96905-neon-void-runner.json) |
 | Neon Warfare: CyberArena | 399664 | [399664-neon-warfare-cyberarena.json](./399664-neon-warfare-cyberarena.json) |
 | Neon Warfield | 349213 | [349213-neon-warfield.json](./349213-neon-warfield.json) |
-| Neon Warp | 32458 | [32458-neon-warp.json](./32458-neon-warp.json) |
 | Neon Warrior | 150811 | [150811-neon-warrior.json](./150811-neon-warrior.json) |
 | Neon Wars | 312925 | [312925-neon-wars.json](./312925-neon-wars.json) |
 | Neon Wasteland | 331768 | [331768-neon-wasteland.json](./331768-neon-wasteland.json) |
@@ -7578,7 +7577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nonvilia | 168513 | [168513-nonvilia.json](./168513-nonvilia.json) |
 | NonZero | 182657 | [182657-nonzero.json](./182657-nonzero.json) |
 | Noob Hunter | 130053 | [130053-noob-hunter.json](./130053-noob-hunter.json) |
-| Noob Squad | 32242 | [32242-noob-squad.json](./32242-noob-squad.json) |
 | Noob: Les Sans-Factions - Limited Edition | 242937 | [242937-noob-les-sans-factions-limited-edition.json](./242937-noob-les-sans-factions-limited-edition.json) |
 | Noob: The Factionless | 130564 | [130564-noob-the-factionless.json](./130564-noob-the-factionless.json) |
 | Noob's Room | 383574 | [383574-noobs-room.json](./383574-noobs-room.json) |
