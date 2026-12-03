@@ -8418,7 +8418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Design Hero | 107305 | [107305-design-hero.json](./107305-design-hero.json) |
 | Design Home | 54707 | [54707-design-home.json](./54707-design-home.json) |
 | Design It Girl! | 96306 | [96306-design-it-girl.json](./96306-design-it-girl.json) |
-| Design it, Drive it: Speedboats | 32081 | [32081-design-it-drive-it-speedboats.json](./32081-design-it-drive-it-speedboats.json) |
 | Design My Room: Fashion | 107667 | [107667-design-my-room-fashion.json](./107667-design-my-room-fashion.json) |
 | Design Your Own Railroad | 79963 | [79963-design-your-own-railroad.json](./79963-design-your-own-railroad.json) |
 | Designasaurus | 147228 | [147228-designasaurus.json](./147228-designasaurus.json) |
@@ -10408,7 +10407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig 'em | 181551 | [181551-dig-em.json](./181551-dig-em.json) |
 | Dig & Deal | 347070 | [347070-dig-and-deal.json](./347070-dig-and-deal.json) |
 | Dig & Spike Volleyball | 94194 | [94194-dig-and-spike-volleyball.json](./94194-dig-and-spike-volleyball.json) |
-| Dig 4 Destruction | 31981 | [31981-dig-4-destruction.json](./31981-dig-4-destruction.json) |
 | Dig a Little Deeper | 273507 | [273507-dig-a-little-deeper.json](./273507-dig-a-little-deeper.json) |
 | Dig a Road | 310048 | [310048-dig-a-road.json](./310048-dig-a-road.json) |
 | Dig and Shoot | 84026 | [84026-dig-and-shoot.json](./84026-dig-and-shoot.json) |
@@ -14426,7 +14424,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Die! Douche! | 149336 | [149336-dont-die-douche.json](./149336-dont-die-douche.json) |
 | Don't Dig Down | 269768 | [269768-dont-dig-down.json](./269768-dont-dig-down.json) |
 | Don't Dig Up the Dead | 298781 | [298781-dont-dig-up-the-dead.json](./298781-dont-dig-up-the-dead.json) |
-| Don't Disturb | 32065 | [32065-dont-disturb.json](./32065-dont-disturb.json) |
 | Don't Dive Deep | 164043 | [164043-dont-dive-deep.json](./164043-dont-dive-deep.json) |
 | Don't Drain the Lake | 431648 | [431648-dont-drain-the-lake.json](./431648-dont-drain-the-lake.json) |
 | Don't Drink & Drive Simulator 2018 | 182794 | [182794-dont-drink-and-drive-simulator-2018.json](./182794-dont-drink-and-drive-simulator-2018.json) |
@@ -15804,6 +15801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dormiveglia | 142527 | [142527-dormiveglia.json](./142527-dormiveglia.json) |
 | Dorobune to Zainin | 389381 | [389381-dorobune-to-zainin.json](./389381-dorobune-to-zainin.json) |
 | Dorodon | 40100 | [40100-dorodon.json](./40100-dorodon.json) |
+| Dorohedoro 8Bit Edition | 389279 | [389279-dorohedoro-8bit-edition.json](./389279-dorohedoro-8bit-edition.json) |
 | Doronko Wanko: Bulldog | 356790 | [356790-doronko-wanko-bulldog.json](./356790-doronko-wanko-bulldog.json) |
 | Doronko Wanko: Corgi | 356793 | [356793-doronko-wanko-corgi.json](./356793-doronko-wanko-corgi.json) |
 | Doronko Wanko: Jack Russell Terrier | 356792 | [356792-doronko-wanko-jack-russell-terrier.json](./356792-doronko-wanko-jack-russell-terrier.json) |
@@ -17133,6 +17131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Ball: Origins 2 | 20412 | [20412-dragon-ball-origins-2.json](./20412-dragon-ball-origins-2.json) |
 | Dragon Ball: Pilaf no Gyakushuu | 346785 | [346785-dragon-ball-pilaf-no-gyakushuu.json](./346785-dragon-ball-pilaf-no-gyakushuu.json) |
 | Dragon Ball: Raging Blast | 19310 | [19310-dragon-ball-raging-blast.json](./19310-dragon-ball-raging-blast.json) |
+| Dragon Ball: Raging Blast - Warriors of Justice Pack | 388874 | [388874-dragon-ball-raging-blast-warriors-of-justice-pack.json](./388874-dragon-ball-raging-blast-warriors-of-justice-pack.json) |
 | Dragon Ball: Raging Blast 2 | 19311 | [19311-dragon-ball-raging-blast-2.json](./19311-dragon-ball-raging-blast-2.json) |
 | Dragon Ball: Raging Blast 2 - Limited Edition | 47453 | [47453-dragon-ball-raging-blast-2-limited-edition.json](./47453-dragon-ball-raging-blast-2-limited-edition.json) |
 | Dragon Ball: Revenge of King Piccolo | 19309 | [19309-dragon-ball-revenge-of-king-piccolo.json](./19309-dragon-ball-revenge-of-king-piccolo.json) |
@@ -18246,7 +18245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | drawwars.io | 389104 | [389104-drawwars-io.json](./389104-drawwars-io.json) |
 | Drawy | 145283 | [145283-drawy.json](./145283-drawy.json) |
 | Drawz | 113265 | [113265-drawz.json](./113265-drawz.json) |
-| Drayt Empire | 32032 | [32032-drayt-empire.json](./32032-drayt-empire.json) |
 | Drazen Petrovic Basket | 69676 | [69676-drazen-petrovic-basket.json](./69676-drazen-petrovic-basket.json) |
 | DRazor | 156084 | [156084-drazor.json](./156084-drazor.json) |
 | Drazy and the Puppets JB | 424815 | [424815-drazy-and-the-puppets-jb.json](./424815-drazy-and-the-puppets-jb.json) |
@@ -19398,7 +19396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drive Me Crazy | 327086 | [327086-drive-me-crazy.json](./327086-drive-me-crazy.json) |
 | Drive Me to Hell | 253969 | [253969-drive-me-to-hell.json](./253969-drive-me-to-hell.json) |
 | Drive Me to the Moon | 122018 | [122018-drive-me-to-the-moon.json](./122018-drive-me-to-the-moon.json) |
-| Drive Megapolis | 31659 | [31659-drive-megapolis.json](./31659-drive-megapolis.json) |
 | Drive of the Dead | 414854 | [414854-drive-of-the-dead.json](./414854-drive-of-the-dead.json) |
 | Drive On Lucy | 323299 | [323299-drive-on-lucy.json](./323299-drive-on-lucy.json) |
 | Drive on Moscow: Crisis in Command Vol. 2 | 99877 | [99877-drive-on-moscow-crisis-in-command-vol-2.json](./99877-drive-on-moscow-crisis-in-command-vol-2.json) |
@@ -20357,7 +20354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DuckMan | 160043 | [160043-duckman.json](./160043-duckman.json) |
 | Duckman: The Graphic Adventures of a Private Dick | 71418 | [71418-duckman-the-graphic-adventures-of-a-private-dick.json](./71418-duckman-the-graphic-adventures-of-a-private-dick.json) |
 | Duckoleon | 375219 | [375219-duckoleon.json](./375219-duckoleon.json) |
-| Duckpocalypse | 31767 | [31767-duckpocalypse.json](./31767-duckpocalypse.json) |
 | Ducks | 141578 | [141578-ducks.json](./141578-ducks.json) |
 | Ducks | 314262 | [314262-ducks.json](./314262-ducks.json) |
 | Ducks | 314263 | [314263-ducks.json](./314263-ducks.json) |
