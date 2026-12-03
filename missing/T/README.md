@@ -8683,7 +8683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cookie Project | 282996 | [282996-the-cookie-project.json](./282996-the-cookie-project.json) |
 | The Cooking Class | 228651 | [228651-the-cooking-class.json](./228651-the-cooking-class.json) |
 | The Cooking Club | 343206 | [343206-the-cooking-club.json](./343206-the-cooking-club.json) |
-| The Cooking Game | 32134 | [32134-the-cooking-game.json](./32134-the-cooking-game.json) |
 | The Cooking Game: Deluxe Edition | 53704 | [53704-the-cooking-game-deluxe-edition.json](./53704-the-cooking-game-deluxe-edition.json) |
 | The Cool Croc Twins | 12548 | [12548-the-cool-croc-twins.json](./12548-the-cool-croc-twins.json) |
 | The Cool Guys Are Level 100 | 316409 | [316409-the-cool-guys-are-level-100.json](./316409-the-cool-guys-are-level-100.json) |
