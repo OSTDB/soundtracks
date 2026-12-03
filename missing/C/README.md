@@ -19469,7 +19469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Foot | 98147 | [98147-crazy-foot.json](./98147-crazy-foot.json) |
 | Crazy Foota | 92936 | [92936-crazy-foota.json](./92936-crazy-foota.json) |
 | Crazy for Speed 2 | 105872 | [105872-crazy-for-speed-2.json](./105872-crazy-for-speed-2.json) |
-| Crazy Forest | 32814 | [32814-crazy-forest.json](./32814-crazy-forest.json) |
 | Crazy Forest 2 | 111684 | [111684-crazy-forest-2.json](./111684-crazy-forest-2.json) |
 | Crazy Freekick | 233555 | [233555-crazy-freekick.json](./233555-crazy-freekick.json) |
 | Crazy Frog Arcade Racer | 43226 | [43226-crazy-frog-arcade-racer.json](./43226-crazy-frog-arcade-racer.json) |
