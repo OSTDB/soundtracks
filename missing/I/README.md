@@ -3831,6 +3831,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indiana Jones and the Staff of Kings | 4932 | [4932-indiana-jones-and-the-staff-of-kings.json](./4932-indiana-jones-and-the-staff-of-kings.json) |
 | Indiana Jones and the Temple of Doom | 12156 | [12156-indiana-jones-and-the-temple-of-doom.json](./12156-indiana-jones-and-the-temple-of-doom.json) |
 | Indiana Jones and the Temple of Doom | 290273 | [290273-indiana-jones-and-the-temple-of-doom.json](./290273-indiana-jones-and-the-temple-of-doom.json) |
+| Indiana Jones and the Temple of Doom | 431809 | [431809-indiana-jones-and-the-temple-of-doom.json](./431809-indiana-jones-and-the-temple-of-doom.json) |
 | Indiana Jones and the Temple of the Spheres | 322929 | [322929-indiana-jones-and-the-temple-of-the-spheres.json](./322929-indiana-jones-and-the-temple-of-the-spheres.json) |
 | Indiana Jones in Revenge of the Ancients | 22218 | [22218-indiana-jones-in-revenge-of-the-ancients.json](./22218-indiana-jones-in-revenge-of-the-ancients.json) |
 | Indiana Jones in the Lost Kingdom | 25862 | [25862-indiana-jones-in-the-lost-kingdom.json](./25862-indiana-jones-in-the-lost-kingdom.json) |
@@ -5683,6 +5684,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interlude | 355855 | [355855-interlude.json](./355855-interlude.json) |
 | Interlude | 64764 | [64764-interlude.json](./64764-interlude.json) |
 | Interlude | 80037 | [80037-interlude.json](./80037-interlude.json) |
+| Interlude Alpha no Otome: Ikari Osamete (F ace less) | 403468 | [403468-interlude-alpha-no-otome-ikari-osamete-f-ace-less.json](./403468-interlude-alpha-no-otome-ikari-osamete-f-ace-less.json) |
+| Interlude Alpha no Otome: Kanki no Uta (F rag ment) | 403467 | [403467-interlude-alpha-no-otome-kanki-no-uta-f-rag-ment.json](./403467-interlude-alpha-no-otome-kanki-no-uta-f-rag-ment.json) |
+| Interlude Alpha no Otome: Kuiarashitamu (F low er) | 403470 | [403470-interlude-alpha-no-otome-kuiarashitamu-f-low-er.json](./403470-interlude-alpha-no-otome-kuiarashitamu-f-low-er.json) |
+| Interlude Alpha no Otome: Warenaio (F lo ater) | 403469 | [403469-interlude-alpha-no-otome-warenaio-f-lo-ater.json](./403469-interlude-alpha-no-otome-warenaio-f-lo-ater.json) |
 | Interminal | 185565 | [185565-interminal.json](./185565-interminal.json) |
 | Intermundia: Dungeons, Polygons & Magic | 333001 | [333001-intermundia-dungeons-polygons-and-magic.json](./333001-intermundia-dungeons-polygons-and-magic.json) |
 | Intern Astronaut | 58556 | [58556-intern-astronaut.json](./58556-intern-astronaut.json) |
