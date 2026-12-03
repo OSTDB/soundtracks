@@ -2402,6 +2402,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Estrellas | 424690 | [424690-3-estrellas.json](./424690-3-estrellas.json) |
 | 3 Foot Ninja | 241472 | [241472-3-foot-ninja.json](./241472-3-foot-ninja.json) |
 | 3 Foot Ninja II | 323623 | [323623-3-foot-ninja-ii.json](./323623-3-foot-ninja-ii.json) |
+| 3 for 1 Value Pack: Volume #6 | 404517 | [404517-3-for-1-value-pack-volume-6.json](./404517-3-for-1-value-pack-volume-6.json) |
 | 3 Games in 1: Tak and the Power of Juju / SpongeBob SquarePants: SuperSponge / Rugrats: I Gotta Go Party | 82098 | [82098-3-games-in-1-tak-and-the-power-of-juju-spongebob-squarepants-supersponge-rugrats-i-gotta-go-party.json](./82098-3-games-in-1-tak-and-the-power-of-juju-spongebob-squarepants-supersponge-rugrats-i-gotta-go-party.json) |
 | 3 Geeks | 115242 | [115242-3-geeks.json](./115242-3-geeks.json) |
 | 3 Haikus a Little Guy Can Walk Around & Talk | 285163 | [285163-3-haikus-a-little-guy-can-walk-around-and-talk.json](./285163-3-haikus-a-little-guy-can-walk-around-and-talk.json) |
