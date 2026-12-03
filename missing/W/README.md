@@ -380,6 +380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waku Waku Sweets: Happy Sweets Making | 96093 | [96093-waku-waku-sweets-happy-sweets-making.json](./96093-waku-waku-sweets-happy-sweets-making.json) |
 | Waku-waku Doubutsu Land | 101034 | [101034-waku-waku-doubutsu-land.json](./101034-waku-waku-doubutsu-land.json) |
 | Waku-waku Doubutsu Land | 136603 | [136603-waku-waku-doubutsu-land.json](./136603-waku-waku-doubutsu-land.json) |
+| Waku-waku DS 1 Nensei | 392648 | [392648-waku-waku-ds-1-nensei.json](./392648-waku-waku-ds-1-nensei.json) |
 | Waku-waku Monster | 62010 | [62010-waku-waku-monster.json](./62010-waku-waku-monster.json) |
 | Waku-waku Puyo Puyo Dungeon | 70934 | [70934-waku-waku-puyo-puyo-dungeon.json](./70934-waku-waku-puyo-puyo-dungeon.json) |
 | Waku-waku Ski Wonder Spur | 37770 | [37770-waku-waku-ski-wonder-spur.json](./37770-waku-waku-ski-wonder-spur.json) |
@@ -4686,6 +4687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | When Chests Rain Tons of Loot | 431828 | [431828-when-chests-rain-tons-of-loot.json](./431828-when-chests-rain-tons-of-loot.json) |
 | When Clones Attack! | 69945 | [69945-when-clones-attack.json](./69945-when-clones-attack.json) |
 | When Day Breaks | 216346 | [216346-when-day-breaks.json](./216346-when-day-breaks.json) |
+| When DEI Won the World | 430251 | [430251-when-dei-won-the-world.json](./430251-when-dei-won-the-world.json) |
 | When Destiny Comes Knocking | 238909 | [238909-when-destiny-comes-knocking.json](./238909-when-destiny-comes-knocking.json) |
 | When Dreams Wake | 398342 | [398342-when-dreams-wake.json](./398342-when-dreams-wake.json) |
 | When Eyes Close | 360745 | [360745-when-eyes-close.json](./360745-when-eyes-close.json) |
@@ -4953,6 +4955,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where the river dies | 120250 | [120250-where-the-river-dies.json](./120250-where-the-river-dies.json) |
 | Where The Road Fades | 404196 | [404196-where-the-road-fades.json](./404196-where-the-road-fades.json) |
 | Where the Roots grow | 375383 | [375383-where-the-roots-grow.json](./375383-where-the-roots-grow.json) |
+| Where the Rose Is Blooming | 393144 | [393144-where-the-rose-is-blooming.json](./393144-where-the-rose-is-blooming.json) |
 | Where the Sea Meets the Sky | 249419 | [249419-where-the-sea-meets-the-sky.json](./249419-where-the-sea-meets-the-sky.json) |
 | Where the Seeds Fall | 416123 | [416123-where-the-seeds-fall.json](./416123-where-the-seeds-fall.json) |
 | Where the Sky Is | 366779 | [366779-where-the-sky-is.json](./366779-where-the-sky-is.json) |
@@ -5876,6 +5879,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wii Chess | 5280 | [5280-wii-chess.json](./5280-wii-chess.json) |
 | Wii Fit | 2186 | [2186-wii-fit.json](./2186-wii-fit.json) |
 | Wii Fit U | 5325 | [5325-wii-fit-u.json](./5325-wii-fit-u.json) |
+| Wii Funkin': Vs Matt | 393145 | [393145-wii-funkin-vs-matt.json](./393145-wii-funkin-vs-matt.json) |
 | Wii Karaoke U by Joysound | 3107 | [3107-wii-karaoke-u-by-joysound.json](./3107-wii-karaoke-u-by-joysound.json) |
 | Wii Music | 3244 | [3244-wii-music.json](./3244-wii-music.json) |
 | Wii Party | 2189 | [2189-wii-party.json](./2189-wii-party.json) |
@@ -7902,6 +7906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizardry V: Heart of the Maelstrom | 10495 | [10495-wizardry-v-heart-of-the-maelstrom.json](./10495-wizardry-v-heart-of-the-maelstrom.json) |
 | Wizardry Variants: Daphne | 150013 | [150013-wizardry-variants-daphne.json](./150013-wizardry-variants-daphne.json) |
 | Wizardry VI & VII Complete | 125574 | [125574-wizardry-vi-and-vii-complete.json](./125574-wizardry-vi-and-vii-complete.json) |
+| Wizardry VI: Bane of the Cosmic Forge | 418197 | [418197-wizardry-vi-bane-of-the-cosmic-forge.json](./418197-wizardry-vi-bane-of-the-cosmic-forge.json) |
 | Wizardry VII: Gadeia no Houshu | 328693 | [328693-wizardry-vii-gadeia-no-houshu.json](./328693-wizardry-vii-gadeia-no-houshu.json) |
 | Wizardry Xth: Mugen no Gakuto - Unlimited Students | 14698 | [14698-wizardry-xth-mugen-no-gakuto-unlimited-students.json](./14698-wizardry-xth-mugen-no-gakuto-unlimited-students.json) |
 | Wizardry Xth: Zensen no Gakufu - Academy of Frontier | 14695 | [14695-wizardry-xth-zensen-no-gakufu-academy-of-frontier.json](./14695-wizardry-xth-zensen-no-gakufu-academy-of-frontier.json) |
