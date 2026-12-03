@@ -11834,6 +11834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Click & Loot | 424707 | [424707-click-and-loot.json](./424707-click-and-loot.json) |
 | Click & Mine | 397443 | [397443-click-and-mine.json](./397443-click-and-mine.json) |
 | Click Adventure | 364144 | [364144-click-adventure.json](./364144-click-adventure.json) |
+| Click Alike: Scooby-Doo | 403006 | [403006-click-alike-scooby-doo.json](./403006-click-alike-scooby-doo.json) |
 | Click and Collect | 199349 | [199349-click-and-collect.json](./199349-click-and-collect.json) |
 | Click and Conquer | 342682 | [342682-click-and-conquer.json](./342682-click-and-conquer.json) |
 | Click and Manage Tycoon | 107440 | [107440-click-and-manage-tycoon.json](./107440-click-and-manage-tycoon.json) |
@@ -14957,36 +14958,54 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command & Conquer 3: Alien Prophecies | 408360 | [408360-command-and-conquer-3-alien-prophecies.json](./408360-command-and-conquer-3-alien-prophecies.json) |
 | Command & Conquer 3: Kane's Wrath | 395863 | [395863-command-and-conquer-3-kanes-wrath.json](./395863-command-and-conquer-3-kanes-wrath.json) |
 | Command & Conquer 3: Kane's Wrath | 707 | [707-command-and-conquer-3-kanes-wrath.json](./707-command-and-conquer-3-kanes-wrath.json) |
+| Command & Conquer 3: Limited Collection | 403177 | [403177-command-and-conquer-3-limited-collection.json](./403177-command-and-conquer-3-limited-collection.json) |
 | Command & Conquer 3: Tiberium Wars | 281426 | [281426-command-and-conquer-3-tiberium-wars.json](./281426-command-and-conquer-3-tiberium-wars.json) |
 | Command & Conquer 3: Tiberium Wars - Ground Zero Map | 403955 | [403955-command-and-conquer-3-tiberium-wars-ground-zero-map.json](./403955-command-and-conquer-3-tiberium-wars-ground-zero-map.json) |
 | Command & Conquer 3: Tiberium Wars - Kane Edition | 207005 | [207005-command-and-conquer-3-tiberium-wars-kane-edition.json](./207005-command-and-conquer-3-tiberium-wars-kane-edition.json) |
+| Command & Conquer 3: Tiberium Wars - Kane Tèbié Bǎn | 403964 | [403964-command-and-conquer-3-tiberium-wars-kane-tebie-ban.json](./403964-command-and-conquer-3-tiberium-wars-kane-tebie-ban.json) |
 | Command & Conquer 3: Tiberium Wars - Map Pack 1 | 403965 | [403965-command-and-conquer-3-tiberium-wars-map-pack-1.json](./403965-command-and-conquer-3-tiberium-wars-map-pack-1.json) |
+| Command & Conquer 3: Wojny o Tyberium - Limitowana Edycja Kolekcjonerska | 403967 | [403967-command-and-conquer-3-wojny-o-tyberium-limitowana-edycja-kolekcjonerska.json](./403967-command-and-conquer-3-wojny-o-tyberium-limitowana-edycja-kolekcjonerska.json) |
 | Command & Conquer 3D | 414520 | [414520-command-and-conquer-3d.json](./414520-command-and-conquer-3d.json) |
 | Command & Conquer and The Covert Operations | 290216 | [290216-command-and-conquer-and-the-covert-operations.json](./290216-command-and-conquer-and-the-covert-operations.json) |
 | Command & Conquer Remastered Collection | 112104 | [112104-command-and-conquer-remastered-collection.json](./112104-command-and-conquer-remastered-collection.json) |
+| Command & Conquer Remastered Collection: 25th Anniversary Edition | 404115 | [404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json](./404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json) |
+| Command & Conquer Remastered Collection: Special Edition | 404116 | [404116-command-and-conquer-remastered-collection-special-edition.json](./404116-command-and-conquer-remastered-collection-special-edition.json) |
+| Command & Conquer: Commemorative Edition | 403047 | [403047-command-and-conquer-commemorative-edition.json](./403047-command-and-conquer-commemorative-edition.json) |
 | Command & Conquer: Generals - Deluxe Edition | 87190 | [87190-command-and-conquer-generals-deluxe-edition.json](./87190-command-and-conquer-generals-deluxe-edition.json) |
 | Command & Conquer: Generals - Zero Hour | 650 | [650-command-and-conquer-generals-zero-hour.json](./650-command-and-conquer-generals-zero-hour.json) |
 | Command & Conquer: Generals Evolution | 268711 | [268711-command-and-conquer-generals-evolution.json](./268711-command-and-conquer-generals-evolution.json) |
 | Command & Conquer: Legions | 256912 | [256912-command-and-conquer-legions.json](./256912-command-and-conquer-legions.json) |
 | Command & Conquer: Legions - Season Red Alert | 314404 | [314404-command-and-conquer-legions-season-red-alert.json](./314404-command-and-conquer-legions-season-red-alert.json) |
+| Command & Conquer: Mission CD - Gegenangriff - Limited Edition | 403845 | [403845-command-and-conquer-mission-cd-gegenangriff-limited-edition.json](./403845-command-and-conquer-mission-cd-gegenangriff-limited-edition.json) |
 | Command & Conquer: Red Alert - Counterstrike | 676 | [676-command-and-conquer-red-alert-counterstrike.json](./676-command-and-conquer-red-alert-counterstrike.json) |
 | Command & Conquer: Red Alert - Retaliation | 18785 | [18785-command-and-conquer-red-alert-retaliation.json](./18785-command-and-conquer-red-alert-retaliation.json) |
 | Command & Conquer: Red Alert - The Aftermath | 652 | [652-command-and-conquer-red-alert-the-aftermath.json](./652-command-and-conquer-red-alert-the-aftermath.json) |
+| Command & Conquer: Red Alert - The Arsenal | 403438 | [403438-command-and-conquer-red-alert-the-arsenal.json](./403438-command-and-conquer-red-alert-the-arsenal.json) |
+| Command & Conquer: Red Alert - The Collectors' Pack | 403836 | [403836-command-and-conquer-red-alert-the-collectors-pack.json](./403836-command-and-conquer-red-alert-the-collectors-pack.json) |
+| Command & Conquer: Red Alert - The Domination Pack | 403212 | [403212-command-and-conquer-red-alert-the-domination-pack.json](./403212-command-and-conquer-red-alert-the-domination-pack.json) |
+| Command & Conquer: Red Alert 2 - Collector's Edition | 403831 | [403831-command-and-conquer-red-alert-2-collectors-edition.json](./403831-command-and-conquer-red-alert-2-collectors-edition.json) |
 | Command & Conquer: Red Alert 2 - Mental Omega | 180284 | [180284-command-and-conquer-red-alert-2-mental-omega.json](./180284-command-and-conquer-red-alert-2-mental-omega.json) |
 | Command & Conquer: Red Alert 2 - Yuri's Revenge | 648 | [648-command-and-conquer-red-alert-2-yuris-revenge.json](./648-command-and-conquer-red-alert-2-yuris-revenge.json) |
 | Command & Conquer: Red Alert 3 - Commander's Challenge | 833 | [833-command-and-conquer-red-alert-3-commanders-challenge.json](./833-command-and-conquer-red-alert-3-commanders-challenge.json) |
 | Command & Conquer: Red Alert 3 - Decimation Map Pack | 403957 | [403957-command-and-conquer-red-alert-3-decimation-map-pack.json](./403957-command-and-conquer-red-alert-3-decimation-map-pack.json) |
+| Command & Conquer: Red Alert 3 - Isles of Conflict | 403948 | [403948-command-and-conquer-red-alert-3-isles-of-conflict.json](./403948-command-and-conquer-red-alert-3-isles-of-conflict.json) |
 | Command & Conquer: Red Alert 3 - Premier Edition | 210703 | [210703-command-and-conquer-red-alert-3-premier-edition.json](./210703-command-and-conquer-red-alert-3-premier-edition.json) |
 | Command & Conquer: Red Alert 3 - Ultimate Edition | 21205 | [21205-command-and-conquer-red-alert-3-ultimate-edition.json](./21205-command-and-conquer-red-alert-3-ultimate-edition.json) |
 | Command & Conquer: Red Alert 3 - Uprising | 759 | [759-command-and-conquer-red-alert-3-uprising.json](./759-command-and-conquer-red-alert-3-uprising.json) |
+| Command & Conquer: Red Alert 3 Bundle | 403445 | [403445-command-and-conquer-red-alert-3-bundle.json](./403445-command-and-conquer-red-alert-3-bundle.json) |
 | Command & Conquer: Red Alert Mobile | 77221 | [77221-command-and-conquer-red-alert-mobile.json](./77221-command-and-conquer-red-alert-mobile.json) |
 | Command & Conquer: Red Alert Remastered | 134362 | [134362-command-and-conquer-red-alert-remastered.json](./134362-command-and-conquer-red-alert-remastered.json) |
+| Command & Conquer: Red Strike | 403218 | [403218-command-and-conquer-red-strike.json](./403218-command-and-conquer-red-strike.json) |
 | Command & Conquer: Remastered | 128832 | [128832-command-and-conquer-remastered.json](./128832-command-and-conquer-remastered.json) |
 | Command & Conquer: Sole Survivor | 664 | [664-command-and-conquer-sole-survivor.json](./664-command-and-conquer-sole-survivor.json) |
+| Command & Conquer: Teil 1 - Der Tiberiumkonflikt - Limitierte Sonderedition | 403950 | [403950-command-and-conquer-teil-1-der-tiberiumkonflikt-limitierte-sonderedition.json](./403950-command-and-conquer-teil-1-der-tiberiumkonflikt-limitierte-sonderedition.json) |
 | Command & Conquer: The Covert Operations | 663 | [663-command-and-conquer-the-covert-operations.json](./663-command-and-conquer-the-covert-operations.json) |
 | Command & Conquer: The First Decade | 18165 | [18165-command-and-conquer-the-first-decade.json](./18165-command-and-conquer-the-first-decade.json) |
 | Command & Conquer: The Ultimate Collection | 50885 | [50885-command-and-conquer-the-ultimate-collection.json](./50885-command-and-conquer-the-ultimate-collection.json) |
+| Command & Conquer: Theater of War | 403161 | [403161-command-and-conquer-theater-of-war.json](./403161-command-and-conquer-theater-of-war.json) |
+| Command & Conquer: Tiberian Sun - Firepower | 403302 | [403302-command-and-conquer-tiberian-sun-firepower.json](./403302-command-and-conquer-tiberian-sun-firepower.json) |
 | Command & Conquer: Tiberian Sun - Firestorm | 900 | [900-command-and-conquer-tiberian-sun-firestorm.json](./900-command-and-conquer-tiberian-sun-firestorm.json) |
+| Command & Conquer: Tiberian Sun - Platinum Edition | 403338 | [403338-command-and-conquer-tiberian-sun-platinum-edition.json](./403338-command-and-conquer-tiberian-sun-platinum-edition.json) |
 | Command & Conquer: Tiberium Alliances | 23545 | [23545-command-and-conquer-tiberium-alliances.json](./23545-command-and-conquer-tiberium-alliances.json) |
 | Command & Control 3 | 150976 | [150976-command-and-control-3.json](./150976-command-and-control-3.json) |
 | Command 2120 | 432143 | [432143-command-2120.json](./432143-command-2120.json) |
@@ -18224,6 +18243,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cover Orange Players Pack | 403308 | [403308-cover-orange-players-pack.json](./403308-cover-orange-players-pack.json) |
 | Cover Orange Players Pack 2 | 403311 | [403311-cover-orange-players-pack-2.json](./403311-cover-orange-players-pack-2.json) |
 | Cover Orange Players Pack 3 | 403355 | [403355-cover-orange-players-pack-3.json](./403355-cover-orange-players-pack-3.json) |
+| Cover Orange: Journey Space | 403369 | [403369-cover-orange-journey-space.json](./403369-cover-orange-journey-space.json) |
+| Cover Orange: Journey. Gangsters | 403367 | [403367-cover-orange-journey-gangsters.json](./403367-cover-orange-journey-gangsters.json) |
+| Cover Orange: Journey. Knights | 403359 | [403359-cover-orange-journey-knights.json](./403359-cover-orange-journey-knights.json) |
+| Cover Orange: Journey. Pirates | 403361 | [403361-cover-orange-journey-pirates.json](./403361-cover-orange-journey-pirates.json) |
+| Cover Orange: Journey. Wild West | 403362 | [403362-cover-orange-journey-wild-west.json](./403362-cover-orange-journey-wild-west.json) |
 | Cover Sky | 121077 | [121077-cover-sky.json](./121077-cover-sky.json) |
 | Cover Story | 426137 | [426137-cover-story.json](./426137-cover-story.json) |
 | Cover U: Raora Route | 351001 | [351001-cover-u-raora-route.json](./351001-cover-u-raora-route.json) |
