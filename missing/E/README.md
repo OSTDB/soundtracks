@@ -1116,6 +1116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echomnesia | 346537 | [346537-echomnesia.json](./346537-echomnesia.json) |
 | EchoMon: Pack & Stack | 430514 | [430514-echomon-pack-and-stack.json](./430514-echomon-pack-and-stack.json) |
 | Echoplex | 25237 | [25237-echoplex.json](./25237-echoplex.json) |
+| Echoranch | 432885 | [432885-echoranch.json](./432885-echoranch.json) |
 | Echoria: Ancient Echoes | 125115 | [125115-echoria-ancient-echoes.json](./125115-echoria-ancient-echoes.json) |
 | Echoris | 423810 | [423810-echoris.json](./423810-echoris.json) |
 | Echos in the Dark | 266621 | [266621-echos-in-the-dark.json](./266621-echos-in-the-dark.json) |
@@ -3144,6 +3145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elly's Adventure | 315203 | [315203-ellys-adventure.json](./315203-ellys-adventure.json) |
 | Elly's Adventures: Diamond Eye | 53997 | [53997-ellys-adventures-diamond-eye.json](./53997-ellys-adventures-diamond-eye.json) |
 | Elly's Cake Cafe | 167549 | [167549-ellys-cake-cafe.json](./167549-ellys-cake-cafe.json) |
+| Ellyvan's Coconut Parade | 406887 | [406887-ellyvans-coconut-parade.json](./406887-ellyvans-coconut-parade.json) |
 | Elm Knight: A Living Body Armor | 91762 | [91762-elm-knight-a-living-body-armor.json](./91762-elm-knight-a-living-body-armor.json) |
 | Elman España: Anarchy | 121364 | [121364-elman-espana-anarchy.json](./121364-elman-espana-anarchy.json) |
 | Elmarion: Dragon's Princess | 149791 | [149791-elmarion-dragons-princess.json](./149791-elmarion-dragons-princess.json) |
@@ -4250,6 +4252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endheld | 425664 | [425664-endheld.json](./425664-endheld.json) |
 | Endhop | 383631 | [383631-endhop.json](./383631-endhop.json) |
 | Ending | 63174 | [63174-ending.json](./63174-ending.json) |
+| Ending ha Naindesuka!? | 405243 | [405243-ending-ha-naindesuka.json](./405243-ending-ha-naindesuka.json) |
 | Ending It Today | 355536 | [355536-ending-it-today.json](./355536-ending-it-today.json) |
 | Ending Name | 284788 | [284788-ending-name.json](./284788-ending-name.json) |
 | Ending Note | 424280 | [424280-ending-note.json](./424280-ending-note.json) |
@@ -4856,6 +4859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enlightenment: Druid II | 12585 | [12585-enlightenment-druid-ii.json](./12585-enlightenment-druid-ii.json) |
 | Enlightenus | 100251 | [100251-enlightenus.json](./100251-enlightenus.json) |
 | Enlil: Rise Of the End | 387486 | [387486-enlil-rise-of-the-end.json](./387486-enlil-rise-of-the-end.json) |
+| Enlil's Enigma | 432818 | [432818-enlils-enigma.json](./432818-enlils-enigma.json) |
 | Enlisted | 26431 | [26431-enlisted.json](./26431-enlisted.json) |
 | Enlisted: "Firestorm" Bundle | 331553 | [331553-enlisted-firestorm-bundle.json](./331553-enlisted-firestorm-bundle.json) |
 | Enlisted: "Guerrilla Warfare" Bundle | 331554 | [331554-enlisted-guerrilla-warfare-bundle.json](./331554-enlisted-guerrilla-warfare-bundle.json) |
