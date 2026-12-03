@@ -412,6 +412,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Back Alley Tales | 314181 | [314181-back-alley-tales.json](./314181-back-alley-tales.json) |
 | Back and Back to Hell | 187189 | [187189-back-and-back-to-hell.json](./187189-back-and-back-to-hell.json) |
 | Back at the Barnyard: Slop Bucket Games | 7994 | [7994-back-at-the-barnyard-slop-bucket-games.json](./7994-back-at-the-barnyard-slop-bucket-games.json) |
+| Back at the Front | 402806 | [402806-back-at-the-front.json](./402806-back-at-the-front.json) |
 | Back Door Man | 57997 | [57997-back-door-man.json](./57997-back-door-man.json) |
 | Back Driver Simulator | 401367 | [401367-back-driver-simulator.json](./401367-back-driver-simulator.json) |
 | Back Fire | 251136 | [251136-back-fire.json](./251136-back-fire.json) |
@@ -20131,6 +20132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bun Wars: Best of fun for Boys Girls and Kids | 101533 | [101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json](./101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json) |
 | Buna Wants Beer | 318525 | [318525-buna-wants-beer.json](./318525-buna-wants-beer.json) |
 | Bunbons | 210322 | [210322-bunbons.json](./210322-bunbons.json) |
+| Bunbun Shinbunbu EX: Bunbunmaru Shinbun vs. Kakashi Nenpou | 402847 | [402847-bunbun-shinbunbu-ex-bunbunmaru-shinbun-vs-kakashi-nenpou.json](./402847-bunbun-shinbunbu-ex-bunbunmaru-shinbun-vs-kakashi-nenpou.json) |
 | Bunbun Shinbunbu: You are Newspaper! | 402707 | [402707-bunbun-shinbunbu-you-are-newspaper.json](./402707-bunbun-shinbunbu-you-are-newspaper.json) |
 | Bunbun Tower | 179365 | [179365-bunbun-tower.json](./179365-bunbun-tower.json) |
 | Bunce | 189903 | [189903-bunce.json](./189903-bunce.json) |
