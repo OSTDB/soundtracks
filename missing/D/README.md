@@ -19147,7 +19147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drift Girls | 58786 | [58786-drift-girls.json](./58786-drift-girls.json) |
 | Drift Go | 211770 | [211770-drift-go.json](./211770-drift-go.json) |
 | Drift Highway: Retro Console Edition | 365855 | [365855-drift-highway-retro-console-edition.json](./365855-drift-highway-retro-console-edition.json) |
-| Drift Horizon Online | 32820 | [32820-drift-horizon-online.json](./32820-drift-horizon-online.json) |
 | Drift Horizon: Car Driving & Tuning | 250104 | [250104-drift-horizon-car-driving-and-tuning.json](./250104-drift-horizon-car-driving-and-tuning.json) |
 | Drift Horizon: Racing, Driving & Parking Trial Simulator Games | 219453 | [219453-drift-horizon-racing-driving-and-parking-trial-simulator-games.json](./219453-drift-horizon-racing-driving-and-parking-trial-simulator-games.json) |
 | Drift Hunters | 145530 | [145530-drift-hunters.json](./145530-drift-hunters.json) |
