@@ -1608,6 +1608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Journal | 363122 | [363122-last-journal.json](./363122-last-journal.json) |
 | Last Joy | 126591 | [126591-last-joy.json](./126591-last-joy.json) |
 | Last Judgment: VR | 173965 | [173965-last-judgment-vr.json](./173965-last-judgment-vr.json) |
+| Last Keep: Banner of War | 431764 | [431764-last-keep-banner-of-war.json](./431764-last-keep-banner-of-war.json) |
 | Last Kid on the Bus | 409712 | [409712-last-kid-on-the-bus.json](./409712-last-kid-on-the-bus.json) |
 | Last Kids on Earth: Hit the Deck! | 223330 | [223330-last-kids-on-earth-hit-the-deck.json](./223330-last-kids-on-earth-hit-the-deck.json) |
 | Last King of Africa | 47883 | [47883-last-king-of-africa.json](./47883-last-king-of-africa.json) |
@@ -2351,6 +2352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Bescherelle Pratique | 269714 | [269714-le-bescherelle-pratique.json](./269714-le-bescherelle-pratique.json) |
 | Le Bonk: Academic Version | 255938 | [255938-le-bonk-academic-version.json](./255938-le-bonk-academic-version.json) |
 | Le Bureau Des Rêves | 343306 | [343306-le-bureau-des-reves.json](./343306-le-bureau-des-reves.json) |
+| Le Cercle des Gros Geeks Disparus | 405490 | [405490-le-cercle-des-gros-geeks-disparus.json](./405490-le-cercle-des-gros-geeks-disparus.json) |
 | Le Cerueil Bar | 432461 | [432461-le-cerueil-bar.json](./432461-le-cerueil-bar.json) |
 | Le Chat Fonce | 275284 | [275284-le-chat-fonce.json](./275284-le-chat-fonce.json) |
 | Le Chat Fonce: Gnome Cafe | 287999 | [287999-le-chat-fonce-gnome-cafe.json](./287999-le-chat-fonce-gnome-cafe.json) |
@@ -2374,6 +2376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Gars Qui A Fait Doom | 299442 | [299442-le-gars-qui-a-fait-doom.json](./299442-le-gars-qui-a-fait-doom.json) |
 | Le Havre (The Harbor) | 90748 | [90748-le-havre-the-harbor.json](./90748-le-havre-the-harbor.json) |
 | Le Havre: The Inland Port | 24027 | [24027-le-havre-the-inland-port.json](./24027-le-havre-the-inland-port.json) |
+| Le Héros dont vous êtes le livre | 405656 | [405656-le-heros-dont-vous-etes-le-livre.json](./405656-le-heros-dont-vous-etes-le-livre.json) |
 | Le jeu du chômeur | 387285 | [387285-le-jeu-du-chomeur.json](./387285-le-jeu-du-chomeur.json) |
 | Le Loup et le Chien | 346063 | [346063-le-loup-et-le-chien.json](./346063-le-loup-et-le-chien.json) |
 | Le Maître des Âmes | 94596 | [94596-le-maitre-des-ames.json](./94596-le-maitre-des-ames.json) |
@@ -2397,6 +2400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Ninja Game | 429146 | [429146-le-ninja-game.json](./429146-le-ninja-game.json) |
 | Le Pacte | 304056 | [304056-le-pacte.json](./304056-le-pacte.json) |
 | Le Parker: Sous Chef Extraordinaire | 99102 | [99102-le-parker-sous-chef-extraordinaire.json](./99102-le-parker-sous-chef-extraordinaire.json) |
+| Le Passager du Temps | 405502 | [405502-le-passager-du-temps.json](./405502-le-passager-du-temps.json) |
 | Le pays d'Adibou | 307626 | [307626-le-pays-dadibou.json](./307626-le-pays-dadibou.json) |
 | Le Pendu en Français | 89464 | [89464-le-pendu-en-francais.json](./89464-le-pendu-en-francais.json) |
 | Le Petit Raccoon | 388944 | [388944-le-petit-raccoon.json](./388944-le-petit-raccoon.json) |
@@ -3536,6 +3540,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lego 2K Drive: Aquadirt Racer Pack | 323088 | [323088-lego-2k-drive-aquadirt-racer-pack.json](./323088-lego-2k-drive-aquadirt-racer-pack.json) |
 | LEGO 2K Drive: Awesome Edition | 242494 | [242494-lego-2k-drive-awesome-edition.json](./242494-lego-2k-drive-awesome-edition.json) |
 | LEGO 2K Drive: Awesome Rivals Edition | 242495 | [242495-lego-2k-drive-awesome-rivals-edition.json](./242495-lego-2k-drive-awesome-rivals-edition.json) |
+| LEGO 2K Drive: Da Kar | 404677 | [404677-lego-2k-drive-da-kar.json](./404677-lego-2k-drive-da-kar.json) |
+| LEGO 2K Drive: Desert of Destruction Buggy | 404666 | [404666-lego-2k-drive-desert-of-destruction-buggy.json](./404666-lego-2k-drive-desert-of-destruction-buggy.json) |
 | LEGO 2K Drive: Premium Drive Pass Season 2 | 268591 | [268591-lego-2k-drive-premium-drive-pass-season-2.json](./268591-lego-2k-drive-premium-drive-pass-season-2.json) |
 | LEGO 2K Drive: Premium Drive Pass Season 3 | 280581 | [280581-lego-2k-drive-premium-drive-pass-season-3.json](./280581-lego-2k-drive-premium-drive-pass-season-3.json) |
 | LEGO 2K Drive: Premium Drive Pass Season 4 | 291671 | [291671-lego-2k-drive-premium-drive-pass-season-4.json](./291671-lego-2k-drive-premium-drive-pass-season-4.json) |
@@ -4136,6 +4142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Les Habitants Del Soleil | 177993 | [177993-les-habitants-del-soleil.json](./177993-les-habitants-del-soleil.json) |
 | Les Heures Bleues: Sang sur pierre à Pétrichor | 394172 | [394172-les-heures-bleues-sang-sur-pierre-a-petrichor.json](./394172-les-heures-bleues-sang-sur-pierre-a-petrichor.json) |
 | Les Heures Bleues: Wedding at Astérie | 393577 | [393577-les-heures-bleues-wedding-at-asterie.json](./393577-les-heures-bleues-wedding-at-asterie.json) |
+| Les Heures du Vent | 405488 | [405488-les-heures-du-vent.json](./405488-les-heures-du-vent.json) |
 | Les Incollables CE1-CE2 | 269834 | [269834-les-incollables-ce1-ce2.json](./269834-les-incollables-ce1-ce2.json) |
 | Les Manley Bundle | 154176 | [154176-les-manley-bundle.json](./154176-les-manley-bundle.json) |
 | Les Manley in: Lost in L.A. | 72090 | [72090-les-manley-in-lost-in-l-a.json](./72090-les-manley-in-lost-in-l-a.json) |
