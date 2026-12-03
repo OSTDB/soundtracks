@@ -4540,6 +4540,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pegzo | 78073 | [78073-pegzo.json](./78073-pegzo.json) |
 | Peh Pai | 91361 | [91361-peh-pai.json](./91361-peh-pai.json) |
 | Pèi'ěrluó Dàlù Jìshì: -Being | 394191 | [394191-peierluo-dalu-jishi-being.json](./394191-peierluo-dalu-jishi-being.json) |
+| Pèi'ěrluó Dàlù Jìshì: -Transmigration of the Soul | 394190 | [394190-peierluo-dalu-jishi-transmigration-of-the-soul.json](./394190-peierluo-dalu-jishi-transmigration-of-the-soul.json) |
 | Pejes vs. Zombies | 158578 | [158578-pejes-vs-zombies.json](./158578-pejes-vs-zombies.json) |
 | Peki Manor | 212464 | [212464-peki-manor.json](./212464-peki-manor.json) |
 | Pekin Express - La Route de l'Himalaya | 145698 | [145698-pekin-express-la-route-de-lhimalaya.json](./145698-pekin-express-la-route-de-lhimalaya.json) |
@@ -11033,6 +11034,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plasticalypse: TrashSub Adventures | 144025 | [144025-plasticalypse-trashsub-adventures.json](./144025-plasticalypse-trashsub-adventures.json) |
 | PlasticFighter | 310738 | [310738-plasticfighter.json](./310738-plasticfighter.json) |
 | Plasticity | 119192 | [119192-plasticity.json](./119192-plasticity.json) |
+| Plastilinovyi Son | 392365 | [392365-plastilinovyi-son.json](./392365-plastilinovyi-son.json) |
 | Plastomorphosis | 259123 | [259123-plastomorphosis.json](./259123-plastomorphosis.json) |
 | Plastris | 130263 | [130263-plastris.json](./130263-plastris.json) |
 | Plastron | 92939 | [92939-plastron.json](./92939-plastron.json) |
@@ -12978,6 +12980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Kart 64 | 354745 | [354745-pokemon-kart-64.json](./354745-pokemon-kart-64.json) |
 | Pokémon Keishou | 312313 | [312313-pokemon-keishou.json](./312313-pokemon-keishou.json) |
 | Pokémon Korosu | 210137 | [210137-pokemon-korosu.json](./210137-pokemon-korosu.json) |
+| Pokémon La Joya de Arceus | 391910 | [391910-pokemon-la-joya-de-arceus.json](./391910-pokemon-la-joya-de-arceus.json) |
 | Pokémon Lazarus | 337439 | [337439-pokemon-lazarus.json](./337439-pokemon-lazarus.json) |
 | Pokémon Lazy Green | 343374 | [343374-pokemon-lazy-green.json](./343374-pokemon-lazy-green.json) |
 | Pokémon Leaf Green Randomizer | 329886 | [329886-pokemon-leaf-green-randomizer.json](./329886-pokemon-leaf-green-randomizer.json) |
