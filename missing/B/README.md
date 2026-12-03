@@ -1086,7 +1086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bad Santa | 281946 | [281946-bad-santa.json](./281946-bad-santa.json) |
 | Bad School Boy | 81160 | [81160-bad-school-boy.json](./81160-bad-school-boy.json) |
 | Bad Sector 3 | 371265 | [371265-bad-sector-3.json](./371265-bad-sector-3.json) |
-| Bad Sector HDD | 31203 | [31203-bad-sector-hdd.json](./31203-bad-sector-hdd.json) |
 | Bad Slime | 415832 | [415832-bad-slime.json](./415832-bad-slime.json) |
 | Bad Smell | 62083 | [62083-bad-smell.json](./62083-bad-smell.json) |
 | Bad Soccer Manager | 197235 | [197235-bad-soccer-manager.json](./197235-bad-soccer-manager.json) |
@@ -1866,7 +1865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ballistic M.A.D.ness | 156887 | [156887-ballistic-m-a-d-ness.json](./156887-ballistic-m-a-d-ness.json) |
 | Ballistic Machines | 152680 | [152680-ballistic-machines.json](./152680-ballistic-machines.json) |
 | Ballistic Overkill | 17320 | [17320-ballistic-overkill.json](./17320-ballistic-overkill.json) |
-| Ballistic Protection | 30995 | [30995-ballistic-protection.json](./30995-ballistic-protection.json) |
 | Ballistic Showdown | 259933 | [259933-ballistic-showdown.json](./259933-ballistic-showdown.json) |
 | Ballistic Tanks | 32327 | [32327-ballistic-tanks.json](./32327-ballistic-tanks.json) |
 | Ballistic Tilt | 363667 | [363667-ballistic-tilt.json](./363667-ballistic-tilt.json) |
@@ -5065,7 +5063,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battles of Cardista | 356653 | [356653-battles-of-cardista.json](./356653-battles-of-cardista.json) |
 | Battles of Destiny | 19704 | [19704-battles-of-destiny.json](./19704-battles-of-destiny.json) |
 | Battles of Kursk: Southern Flank | 59312 | [59312-battles-of-kursk-southern-flank.json](./59312-battles-of-kursk-southern-flank.json) |
-| Battles of Norghan | 31233 | [31233-battles-of-norghan.json](./31233-battles-of-norghan.json) |
 | Battles of Normandy | 59319 | [59319-battles-of-normandy.json](./59319-battles-of-normandy.json) |
 | Battles of North Africa 1941 | 127481 | [127481-battles-of-north-africa-1941.json](./127481-battles-of-north-africa-1941.json) |
 | Battles of Prince of Persia | 20485 | [20485-battles-of-prince-of-persia.json](./20485-battles-of-prince-of-persia.json) |
@@ -7050,7 +7047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Behold Battle | 247918 | [247918-behold-battle.json](./247918-behold-battle.json) |
 | Behold the Dark | 151470 | [151470-behold-the-dark.json](./151470-behold-the-dark.json) |
 | Behold the Horde | 382830 | [382830-behold-the-horde.json](./382830-behold-the-horde.json) |
-| Behold! | 31071 | [31071-behold.json](./31071-behold.json) |
 | Beholder 2 | 78536 | [78536-beholder-2.json](./78536-beholder-2.json) |
 | Beholder 2: Big Brother Edition | 146131 | [146131-beholder-2-big-brother-edition.json](./146131-beholder-2-big-brother-edition.json) |
 | Beholder 3 | 186882 | [186882-beholder-3.json](./186882-beholder-3.json) |
@@ -8109,7 +8105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Pearl Harbor: Pacific Warriors | 37289 | [37289-beyond-pearl-harbor-pacific-warriors.json](./37289-beyond-pearl-harbor-pacific-warriors.json) |
 | Beyond Perception | 108845 | [108845-beyond-perception.json](./108845-beyond-perception.json) |
 | Beyond Polaris Guardian | 161589 | [161589-beyond-polaris-guardian.json](./161589-beyond-polaris-guardian.json) |
-| Beyond Power VR | 31245 | [31245-beyond-power-vr.json](./31245-beyond-power-vr.json) |
 | Beyond Protocol | 72646 | [72646-beyond-protocol.json](./72646-beyond-protocol.json) |
 | Beyond R'proach | 407643 | [407643-beyond-rproach.json](./407643-beyond-rproach.json) |
 | Beyond Reach | 316725 | [316725-beyond-reach.json](./316725-beyond-reach.json) |
@@ -12039,7 +12034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Block Jam | 323702 | [323702-block-jam.json](./323702-block-jam.json) |
 | Block Jam: Cute Edition | 332516 | [332516-block-jam-cute-edition.json](./332516-block-jam-cute-edition.json) |
 | Block Jumper | 230961 | [230961-block-jumper.json](./230961-block-jumper.json) |
-| Block King | 31131 | [31131-block-king.json](./31131-block-king.json) |
 | Block King Demands Red Squares | 347088 | [347088-block-king-demands-red-squares.json](./347088-block-king-demands-red-squares.json) |
 | Block Koala | 318468 | [318468-block-koala.json](./318468-block-koala.json) |
 | Block Kuzushi | 197298 | [197298-block-kuzushi.json](./197298-block-kuzushi.json) |
@@ -15201,7 +15195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoomSweeper VR | 232970 | [232970-boomsweeper-vr.json](./232970-boomsweeper-vr.json) |
 | BoomTown | 134797 | [134797-boomtown.json](./134797-boomtown.json) |
 | Boomtown Takedown | 52483 | [52483-boomtown-takedown.json](./52483-boomtown-takedown.json) |
-| BoomTown! Deluxe | 31119 | [31119-boomtown-deluxe.json](./31119-boomtown-deluxe.json) |
 | BoomTris | 120963 | [120963-boomtris.json](./120963-boomtris.json) |
 | BoomXR | 154891 | [154891-boomxr.json](./154891-boomxr.json) |
 | Boomy the Cat | 58784 | [58784-boomy-the-cat.json](./58784-boomy-the-cat.json) |
@@ -16478,7 +16471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boxing Pun | 183843 | [183843-boxing-pun.json](./183843-boxing-pun.json) |
 | Boxing Revolution: Boxing Games - Knock Out | 104434 | [104434-boxing-revolution-boxing-games-knock-out.json](./104434-boxing-revolution-boxing-games-knock-out.json) |
 | Boxing Room | 318911 | [318911-boxing-room.json](./318911-boxing-room.json) |
-| Boxing Saga | 31364 | [31364-boxing-saga.json](./31364-boxing-saga.json) |
 | Boxing School | 110119 | [110119-boxing-school.json](./110119-boxing-school.json) |
 | Boxing School II | 342182 | [342182-boxing-school-ii.json](./342182-boxing-school-ii.json) |
 | Boxing School: Solo Career Mode | 276688 | [276688-boxing-school-solo-career-mode.json](./276688-boxing-school-solo-career-mode.json) |
@@ -17655,7 +17647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breathedge 2 | 252870 | [252870-breathedge-2.json](./252870-breathedge-2.json) |
 | Breathedge: Cosmic Cluck | 286571 | [286571-breathedge-cosmic-cluck.json](./286571-breathedge-cosmic-cluck.json) |
 | BreathePeace.World | 111722 | [111722-breathepeace-world.json](./111722-breathepeace-world.json) |
-| Breathing Fear | 31135 | [31135-breathing-fear.json](./31135-breathing-fear.json) |
 | Breathless | 14346 | [14346-breathless.json](./14346-breathless.json) |
 | Breathless | 222638 | [222638-breathless.json](./222638-breathless.json) |
 | Breathless Bliss | 88916 | [88916-breathless-bliss.json](./88916-breathless-bliss.json) |
@@ -19046,7 +19037,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Jam | 331366 | [331366-bubble-jam.json](./331366-bubble-jam.json) |
 | Bubble Jcat | 183950 | [183950-bubble-jcat.json](./183950-bubble-jcat.json) |
 | Bubble Jungle | 31209 | [31209-bubble-jungle.json](./31209-bubble-jungle.json) |
-| Bubble Labs VR | 31324 | [31324-bubble-labs-vr.json](./31324-bubble-labs-vr.json) |
 | Bubble Land | 119141 | [119141-bubble-land.json](./119141-bubble-land.json) |
 | Bubble Lead | 359371 | [359371-bubble-lead.json](./359371-bubble-lead.json) |
 | Bubble Mags | 90388 | [90388-bubble-mags.json](./90388-bubble-mags.json) |
@@ -19959,7 +19949,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bullets | 157864 | [157864-bullets.json](./157864-bullets.json) |
 | Bullets | 368483 | [368483-bullets.json](./368483-bullets.json) |
 | Bullets & Brains | 261552 | [261552-bullets-and-brains.json](./261552-bullets-and-brains.json) |
-| Bullets and More VR: BAM VR | 31401 | [31401-bullets-and-more-vr-bam-vr.json](./31401-bullets-and-more-vr-bam-vr.json) |
 | Bullets Are Fatal! | 144819 | [144819-bullets-are-fatal.json](./144819-bullets-are-fatal.json) |
 | Bullets in the Space | 106626 | [106626-bullets-in-the-space.json](./106626-bullets-in-the-space.json) |
 | Bullets Squared | 146527 | [146527-bullets-squared.json](./146527-bullets-squared.json) |
