@@ -334,7 +334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valentines Cafe | 114977 | [114977-valentines-cafe.json](./114977-valentines-cafe.json) |
 | Valentines Desire: Steam Edition | 130956 | [130956-valentines-desire-steam-edition.json](./130956-valentines-desire-steam-edition.json) |
 | Valentines Otome | 125411 | [125411-valentines-otome.json](./125411-valentines-otome.json) |
-| Valentino Rossi the Game Compact | 31978 | [31978-valentino-rossi-the-game-compact.json](./31978-valentino-rossi-the-game-compact.json) |
 | Valentino Rossi: The Game | 24681 | [24681-valentino-rossi-the-game.json](./24681-valentino-rossi-the-game.json) |
 | Valentino Rossi: The Game - Digital Deluxe | 118943 | [118943-valentino-rossi-the-game-digital-deluxe.json](./118943-valentino-rossi-the-game-digital-deluxe.json) |
 | Valentino Rossi: The Game - MotoGP Legendary Bikes | 167849 | [167849-valentino-rossi-the-game-motogp-legendary-bikes.json](./167849-valentino-rossi-the-game-motogp-legendary-bikes.json) |
@@ -583,6 +582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valley of the Crescent Mountain | 56160 | [56160-valley-of-the-crescent-mountain.json](./56160-valley-of-the-crescent-mountain.json) |
 | Valley of the Dead: MalnaZidos | 193287 | [193287-valley-of-the-dead-malnazidos.json](./193287-valley-of-the-dead-malnazidos.json) |
 | Valley of the foxes | 86633 | [86633-valley-of-the-foxes.json](./86633-valley-of-the-foxes.json) |
+| Valley of the Lost | 428255 | [428255-valley-of-the-lost.json](./428255-valley-of-the-lost.json) |
 | Valley of the Moon | 116505 | [116505-valley-of-the-moon.json](./116505-valley-of-the-moon.json) |
 | Valley of the Moon | 184485 | [184485-valley-of-the-moon.json](./184485-valley-of-the-moon.json) |
 | Valley of the Old Masters | 236448 | [236448-valley-of-the-old-masters.json](./236448-valley-of-the-old-masters.json) |
@@ -3259,7 +3259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Walk English 1: Travel-hen | 230507 | [230507-virtual-walk-english-1-travel-hen.json](./230507-virtual-walk-english-1-travel-hen.json) |
 | Virtual Walk English 2: Travel-hen | 230523 | [230523-virtual-walk-english-2-travel-hen.json](./230523-virtual-walk-english-2-travel-hen.json) |
 | Virtual Walk English 3: Travel-hen | 230524 | [230524-virtual-walk-english-3-travel-hen.json](./230524-virtual-walk-english-3-travel-hen.json) |
-| Virtual Warfighter | 31621 | [31621-virtual-warfighter.json](./31621-virtual-warfighter.json) |
 | Virtual WarZone | 255850 | [255850-virtual-warzone.json](./255850-virtual-warzone.json) |
 | Virtual Wave | 115262 | [115262-virtual-wave.json](./115262-virtual-wave.json) |
 | Virtual World | 311302 | [311302-virtual-world.json](./311302-virtual-world.json) |
@@ -4465,7 +4464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Enigma | 105130 | [105130-vr-enigma.json](./105130-vr-enigma.json) |
 | VR Escape From Jurassic Island | 372072 | [372072-vr-escape-from-jurassic-island.json](./372072-vr-escape-from-jurassic-island.json) |
 | VR Escape the Puzzle Room | 81182 | [81182-vr-escape-the-puzzle-room.json](./81182-vr-escape-the-puzzle-room.json) |
-| VR Escape the space station | 31782 | [31782-vr-escape-the-space-station.json](./31782-vr-escape-the-space-station.json) |
 | VR Europe Tour | 148258 | [148258-vr-europe-tour.json](./148258-vr-europe-tour.json) |
 | VR Fantasy | 395540 | [395540-vr-fantasy.json](./395540-vr-fantasy.json) |
 | VR Fantasy Island | 128137 | [128137-vr-fantasy-island.json](./128137-vr-fantasy-island.json) |
