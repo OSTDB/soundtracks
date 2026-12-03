@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-02T16:05:54.459Z",
-  "total_soundtracks": 4018,
+  "generated_at": "2026-12-03T06:26:02.563Z",
+  "total_soundtracks": 4019,
   "games": [
     {
       "igdb_id": 292844,
@@ -43805,6 +43805,20 @@
         {
           "album_name": "The Company Man (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4eUPPCBtIqRN7Qul4Wuziq",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 32134,
+      "game_name": "The Cooking Game",
+      "game_url": "https://ostdb.net/games/the-cooking-game",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e927ef99af7036592adc7dca",
+      "albums": [
+        {
+          "album_name": "THE COOKING GAME (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6WMWmRr6CcKyrgkvt14IyG",
           "apple_music_url": "",
           "album_link_url": ""
         }
