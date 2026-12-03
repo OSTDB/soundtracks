@@ -5310,6 +5310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rehabbers | 127596 | [127596-rehabbers.json](./127596-rehabbers.json) |
 | ReHack | 84031 | [84031-rehack.json](./84031-rehack.json) |
 | RehAIbilitation | 257561 | [257561-rehaibilitation.json](./257561-rehaibilitation.json) |
+| Rehang: A Museum Sorting Game | 432686 | [432686-rehang-a-museum-sorting-game.json](./432686-rehang-a-museum-sorting-game.json) |
 | ReHarmony | 277457 | [277457-reharmony.json](./277457-reharmony.json) |
 | Rehaunted | 410924 | [410924-rehaunted.json](./410924-rehaunted.json) |
 | Rehearsal Unheard | 397472 | [397472-rehearsal-unheard.json](./397472-rehearsal-unheard.json) |
