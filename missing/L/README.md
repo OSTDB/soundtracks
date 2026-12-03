@@ -7308,6 +7308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little World | 247153 | [247153-little-world.json](./247153-little-world.json) |
 | Little World | 310031 | [310031-little-world.json](./310031-little-world.json) |
 | Little World of Creatures | 109384 | [109384-little-world-of-creatures.json](./109384-little-world-of-creatures.json) |
+| Little Writer Desktop Companion | 432376 | [432376-little-writer-desktop-companion.json](./432376-little-writer-desktop-companion.json) |
 | Little Wu Chang | 216797 | [216797-little-wu-chang.json](./216797-little-wu-chang.json) |
 | Little Yellow Submarine | 104689 | [104689-little-yellow-submarine.json](./104689-little-yellow-submarine.json) |
 | Little-Known Galaxy | 273654 | [273654-little-known-galaxy.json](./273654-little-known-galaxy.json) |
@@ -10893,6 +10894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lucrezia | 401168 | [401168-lucrezia.json](./401168-lucrezia.json) |
 | Luctus | 263781 | [263781-luctus.json](./263781-luctus.json) |
 | Lucy | 175119 | [175119-lucy.json](./175119-lucy.json) |
+| Lucy | 432427 | [432427-lucy.json](./432427-lucy.json) |
 | Lucy and the Talking Cat: The Secret Cat Kingdom | 342425 | [342425-lucy-and-the-talking-cat-the-secret-cat-kingdom.json](./342425-lucy-and-the-talking-cat-the-secret-cat-kingdom.json) |
 | Lucy Dreaming | 144920 | [144920-lucy-dreaming.json](./144920-lucy-dreaming.json) |
 | Lucy Gorbalm Is Missing | 393163 | [393163-lucy-gorbalm-is-missing.json](./393163-lucy-gorbalm-is-missing.json) |
