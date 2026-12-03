@@ -2432,6 +2432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nekura na Classmate ga Ore no Ibukuro wo Tsukande Hanashite Kurenai | 326642 | [326642-nekura-na-classmate-ga-ore-no-ibukuro-wo-tsukande-hanashite-kurenai.json](./326642-nekura-na-classmate-ga-ore-no-ibukuro-wo-tsukande-hanashite-kurenai.json) |
 | Nekura na Classmate ga Ore no Ibukuro wo Tsukande Hanashite Kurenai: Nekura na Classmate to Issho ni Gohan Set | 411406 | [411406-nekura-na-classmate-ga-ore-no-ibukuro-wo-tsukande-hanashite-kurenai-nekura-na-classmate-to-issho-ni-gohan-set.json](./411406-nekura-na-classmate-ga-ore-no-ibukuro-wo-tsukande-hanashite-kurenai-nekura-na-classmate-to-issho-ni-gohan-set.json) |
 | Nekurogahara: Psycho Ronins | 359067 | [359067-nekurogahara-psycho-ronins.json](./359067-nekurogahara-psycho-ronins.json) |
+| Nel mondo di Ayon | 405507 | [405507-nel-mondo-di-ayon.json](./405507-nel-mondo-di-ayon.json) |
 | Nelda Nockbladder's Anatomy Lesson | 73284 | [73284-nelda-nockbladders-anatomy-lesson.json](./73284-nelda-nockbladders-anatomy-lesson.json) |
 | Nelke & the Legendary Alchemists: Ateliers of a New World - Premium Box | 136794 | [136794-nelke-and-the-legendary-alchemists-ateliers-of-a-new-world-premium-box.json](./136794-nelke-and-the-legendary-alchemists-ateliers-of-a-new-world-premium-box.json) |
 | Nelke & the Legendary Alchemists: Ateliers of the New World | 103335 | [103335-nelke-and-the-legendary-alchemists-ateliers-of-the-new-world.json](./103335-nelke-and-the-legendary-alchemists-ateliers-of-the-new-world.json) |
@@ -2555,6 +2556,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neo Geo Cup '98: The Road to the Victory | 39529 | [39529-neo-geo-cup-98-the-road-to-the-victory.json](./39529-neo-geo-cup-98-the-road-to-the-victory.json) |
 | Neo Geo Mini | 215427 | [215427-neo-geo-mini.json](./215427-neo-geo-mini.json) |
 | Neo Geo Mini International | 213554 | [213554-neo-geo-mini-international.json](./213554-neo-geo-mini-international.json) |
+| Neo Geo X Classics Volume 3 | 405009 | [405009-neo-geo-x-classics-volume-3.json](./405009-neo-geo-x-classics-volume-3.json) |
 | Neo Golden Logres | 218154 | [218154-neo-golden-logres.json](./218154-neo-golden-logres.json) |
 | Neo Ha_Bits | 311493 | [311493-neo-ha-bits.json](./311493-neo-ha-bits.json) |
 | Neo Harbor Rescue Squad | 312760 | [312760-neo-harbor-rescue-squad.json](./312760-neo-harbor-rescue-squad.json) |
