@@ -16014,6 +16014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mirage: Illusion of Wish | 25057 | [25057-the-mirage-illusion-of-wish.json](./25057-the-mirage-illusion-of-wish.json) |
 | The Mirrion | 345104 | [345104-the-mirrion.json](./345104-the-mirrion.json) |
 | The Mirror | 124488 | [124488-the-mirror.json](./124488-the-mirror.json) |
+| The Mirror | 432447 | [432447-the-mirror.json](./432447-the-mirror.json) |
 | The Mirror Between Us | 191535 | [191535-the-mirror-between-us.json](./191535-the-mirror-between-us.json) |
 | The Mirror Circle | 382746 | [382746-the-mirror-circle.json](./382746-the-mirror-circle.json) |
 | The Mirror Dimension | 260655 | [260655-the-mirror-dimension.json](./260655-the-mirror-dimension.json) |
