@@ -3263,6 +3263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mambo | 66938 | [66938-mambo.json](./66938-mambo.json) |
 | Mambo a Go Go | 273975 | [273975-mambo-a-go-go.json](./273975-mambo-a-go-go.json) |
 | Mambo Wave | 142261 | [142261-mambo-wave.json](./142261-mambo-wave.json) |
+| Mame Game de Hakken!! Tamagotchi | 402040 | [402040-mame-game-de-hakken-tamagotchi.json](./402040-mame-game-de-hakken-tamagotchi.json) |
 | Mamegoma 2: Uchi no Ko ga Ichiban! | 241032 | [241032-mamegoma-2-uchi-no-ko-ga-ichiban.json](./241032-mamegoma-2-uchi-no-ko-ga-ichiban.json) |
 | Mamegoma 3: Kawaii ga Ippai! | 241043 | [241043-mamegoma-3-kawaii-ga-ippai.json](./241043-mamegoma-3-kawaii-ga-ippai.json) |
 | Mamegoma Yoi Ko Marui Ko Genki na Ko! | 148652 | [148652-mamegoma-yoi-ko-marui-ko-genki-na-ko.json](./148652-mamegoma-yoi-ko-marui-ko-genki-na-ko.json) |
