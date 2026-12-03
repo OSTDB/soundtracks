@@ -1535,7 +1535,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Handball | 18391 | [18391-handball.json](./18391-handball.json) |
 | Handball | 287286 | [287286-handball.json](./287286-handball.json) |
 | Handball 16 | 34927 | [34927-handball-16.json](./34927-handball-16.json) |
-| Handball 17 | 31316 | [31316-handball-17.json](./31316-handball-17.json) |
 | Handball 21 | 138631 | [138631-handball-21.json](./138631-handball-21.json) |
 | Handball Action Total | 76617 | [76617-handball-action-total.json](./76617-handball-action-total.json) |
 | Handball for Plants! | 297408 | [297408-handball-for-plants.json](./297408-handball-for-plants.json) |
@@ -2336,7 +2335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardstrike: The Fall | 344083 | [344083-hardstrike-the-fall.json](./344083-hardstrike-the-fall.json) |
 | Hardwar | 19566 | [19566-hardwar.json](./19566-hardwar.json) |
 | Hardwar | 80278 | [80278-hardwar.json](./80278-hardwar.json) |
-| Hardware Engineering | 31400 | [31400-hardware-engineering.json](./31400-hardware-engineering.json) |
 | Hardware Engineers | 32457 | [32457-hardware-engineers.json](./32457-hardware-engineers.json) |
 | Hardware Excalibur | 301632 | [301632-hardware-excalibur.json](./301632-hardware-excalibur.json) |
 | Hardware Hustle | 289115 | [289115-hardware-hustle.json](./289115-hardware-hustle.json) |
@@ -3690,7 +3688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HeadCount | 144944 | [144944-headcount.json](./144944-headcount.json) |
 | Headcrab Frenzy! | 127926 | [127926-headcrab-frenzy.json](./127926-headcrab-frenzy.json) |
 | Headcrab Invasion | 102008 | [102008-headcrab-invasion.json](./102008-headcrab-invasion.json) |
-| Header Goal VR: Being Axel Rix | 31177 | [31177-header-goal-vr-being-axel-rix.json](./31177-header-goal-vr-being-axel-rix.json) |
 | HeadHorse Legacy | 249908 | [249908-headhorse-legacy.json](./249908-headhorse-legacy.json) |
 | Headhunter | 4350 | [4350-headhunter.json](./4350-headhunter.json) |
 | HeadHunters | 373751 | [373751-headhunters.json](./373751-headhunters.json) |
@@ -5473,7 +5470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Help Me | 190038 | [190038-help-me.json](./190038-help-me.json) |
 | Help me Braveman! | 212484 | [212484-help-me-braveman.json](./212484-help-me-braveman.json) |
 | Help me Cleaner Sama!: I Got Isekai'd to Clean Monster Girl Basements | 402756 | [402756-help-me-cleaner-sama-i-got-isekaid-to-clean-monster-girl-basements.json](./402756-help-me-cleaner-sama-i-got-isekaid-to-clean-monster-girl-basements.json) |
-| Help Me Doctor | 31010 | [31010-help-me-doctor.json](./31010-help-me-doctor.json) |
 | Help Me Escape! The Puzzle Maker's Office | 108438 | [108438-help-me-escape-the-puzzle-makers-office.json](./108438-help-me-escape-the-puzzle-makers-office.json) |
 | Help Me Fly | 240832 | [240832-help-me-fly.json](./240832-help-me-fly.json) |
 | Help Me Jack: Save the Dogs | 175731 | [175731-help-me-jack-save-the-dogs.json](./175731-help-me-jack-save-the-dogs.json) |
@@ -13322,7 +13318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoyle Official Book of Games: Volume 1 | 57604 | [57604-hoyle-official-book-of-games-volume-1.json](./57604-hoyle-official-book-of-games-volume-1.json) |
 | Hoyle Official Book of Games: Volume 2 | 73331 | [73331-hoyle-official-book-of-games-volume-2.json](./73331-hoyle-official-book-of-games-volume-2.json) |
 | Hoyle Official Book of Games: Volume 3 | 50273 | [50273-hoyle-official-book-of-games-volume-3.json](./50273-hoyle-official-book-of-games-volume-3.json) |
-| Hoyle Official Casino Games | 31062 | [31062-hoyle-official-casino-games.json](./31062-hoyle-official-casino-games.json) |
 | Hoyle Poker | 73147 | [73147-hoyle-poker.json](./73147-hoyle-poker.json) |
 | Hoyle Poker and More | 88343 | [88343-hoyle-poker-and-more.json](./88343-hoyle-poker-and-more.json) |
 | Hoyle Poker Series | 210074 | [210074-hoyle-poker-series.json](./210074-hoyle-poker-series.json) |
