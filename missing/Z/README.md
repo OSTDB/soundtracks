@@ -1187,7 +1187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero-G Gunfight | 150931 | [150931-zero-g-gunfight.json](./150931-zero-g-gunfight.json) |
 | Zero-G MMO | 396231 | [396231-zero-g-mmo.json](./396231-zero-g-mmo.json) |
 | Zero-G Revolution | 151124 | [151124-zero-g-revolution.json](./151124-zero-g-revolution.json) |
-| Zero-G VR | 32828 | [32828-zero-g-vr.json](./32828-zero-g-vr.json) |
 | Zero-G-Racer | 235554 | [235554-zero-g-racer.json](./235554-zero-g-racer.json) |
 | Zero-K | 13360 | [13360-zero-k.json](./13360-zero-k.json) |
 | Zero-Point | 149253 | [149253-zero-point.json](./149253-zero-point.json) |
