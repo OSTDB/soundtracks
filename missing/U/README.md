@@ -1507,7 +1507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbreachable | 399831 | [399831-unbreachable.json](./399831-unbreachable.json) |
 | Unbreaded | 295731 | [295731-unbreaded.json](./295731-unbreaded.json) |
 | Unbreakable Kimmy Schmidt: Kimmy vs. the Reverend | 256848 | [256848-unbreakable-kimmy-schmidt-kimmy-vs-the-reverend.json](./256848-unbreakable-kimmy-schmidt-kimmy-vs-the-reverend.json) |
-| Unbreakable Vr Runner | 32314 | [32314-unbreakable-vr-runner.json](./32314-unbreakable-vr-runner.json) |
 | Unbridled Dungeon | 140702 | [140702-unbridled-dungeon.json](./140702-unbridled-dungeon.json) |
 | Unbridled Horror | 181896 | [181896-unbridled-horror.json](./181896-unbridled-horror.json) |
 | Unbridled: An Untameable Story | 313801 | [313801-unbridled-an-untameable-story.json](./313801-unbridled-an-untameable-story.json) |
@@ -1677,7 +1676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncraft World | 36042 | [36042-uncraft-world.json](./36042-uncraft-world.json) |
 | Uncrashed: FPV Drone Simulator | 165627 | [165627-uncrashed-fpv-drone-simulator.json](./165627-uncrashed-fpv-drone-simulator.json) |
 | Uncredited | 430218 | [430218-uncredited.json](./430218-uncredited.json) |
-| Uncrewed | 32607 | [32607-uncrewed.json](./32607-uncrewed.json) |
 | Uncrossed | 122539 | [122539-uncrossed.json](./122539-uncrossed.json) |
 | Uncrowded | 26825 | [26825-uncrowded.json](./26825-uncrowded.json) |
 | Uncrowned | 214329 | [214329-uncrowned.json](./214329-uncrowned.json) |
