@@ -444,6 +444,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Like Walking Very Much | 126447 | [126447-i-like-walking-very-much.json](./126447-i-like-walking-very-much.json) |
 | I Live Under Your House. | 219862 | [219862-i-live-under-your-house.json](./219862-i-live-under-your-house.json) |
 | I Looked Out | 355801 | [355801-i-looked-out.json](./355801-i-looked-out.json) |
+| I Lost My Cookies | 432384 | [432384-i-lost-my-cookies.json](./432384-i-lost-my-cookies.json) |
 | I Lost My Eggs: Easter | 387329 | [387329-i-lost-my-eggs-easter.json](./387329-i-lost-my-eggs-easter.json) |
 | I Lost My Luggage | 155653 | [155653-i-lost-my-luggage.json](./155653-i-lost-my-luggage.json) |
 | I Lost My Wife | 379144 | [379144-i-lost-my-wife.json](./379144-i-lost-my-wife.json) |
