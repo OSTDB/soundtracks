@@ -1606,6 +1606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rainbow Story Global | 197637 | [197637-rainbow-story-global.json](./197637-rainbow-story-global.json) |
 | Rainbow Tap | 203307 | [203307-rainbow-tap.json](./203307-rainbow-tap.json) |
 | Rainbow Tower Defense | 416287 | [416287-rainbow-tower-defense.json](./416287-rainbow-tower-defense.json) |
+| Rainbow Treasure | 394199 | [394199-rainbow-treasure.json](./394199-rainbow-treasure.json) |
 | Rainbow Tunnel | 182940 | [182940-rainbow-tunnel.json](./182940-rainbow-tunnel.json) |
 | Rainbow Unicorn Candy Salon | 102515 | [102515-rainbow-unicorn-candy-salon.json](./102515-rainbow-unicorn-candy-salon.json) |
 | Rainbow Unicorn Nail Salon | 90353 | [90353-rainbow-unicorn-nail-salon.json](./90353-rainbow-unicorn-nail-salon.json) |
@@ -2947,6 +2948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RC-AirSim | 68521 | [68521-rc-airsim.json](./68521-rc-airsim.json) |
 | RC-AirSim - RC Model Airplane Flight Simulator | 31868 | [31868-rc-airsim-rc-model-airplane-flight-simulator.json](./31868-rc-airsim-rc-model-airplane-flight-simulator.json) |
 | RC: Car Maniacs | 311130 | [311130-rc-car-maniacs.json](./311130-rc-car-maniacs.json) |
+| RCE Poker | 430476 | [430476-rce-poker.json](./430476-rce-poker.json) |
 | RCPG | 220799 | [220799-rcpg.json](./220799-rcpg.json) |
 | RCRacer VR | 112463 | [112463-rcracer-vr.json](./112463-rcracer-vr.json) |
 | Rd Mars | 173343 | [173343-rd-mars.json](./173343-rd-mars.json) |
@@ -2995,6 +2997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re;Lord 3: The Demon Lord of Groessen and The Final Witch | 305390 | [305390-re-lord-3-the-demon-lord-of-groessen-and-the-final-witch.json](./305390-re-lord-3-the-demon-lord-of-groessen-and-the-final-witch.json) |
 | Re;member | 145461 | [145461-re-member.json](./145461-re-member.json) |
 | Re;quartz Reido | 211948 | [211948-re-quartz-reido.json](./211948-re-quartz-reido.json) |
+| Re: | 393552 | [393552-re.json](./393552-re.json) |
 | Re: Aetatis | 174769 | [174769-re-aetatis.json](./174769-re-aetatis.json) |
 | RE: Alistair++ | 46942 | [46942-re-alistair.json](./46942-re-alistair.json) |
 | Re: Ashesz | 175016 | [175016-re-ashesz.json](./175016-re-ashesz.json) |
@@ -14129,6 +14132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Ninja Run | 190074 | [190074-run-ninja-run.json](./190074-run-ninja-run.json) |
 | Run Ninja Run | 394143 | [394143-run-ninja-run.json](./394143-run-ninja-run.json) |
 | Run Ninja Run 2 | 394144 | [394144-run-ninja-run-2.json](./394144-run-ninja-run-2.json) |
+| Run Ninja Run 3: Unexpected Road | 394146 | [394146-run-ninja-run-3-unexpected-road.json](./394146-run-ninja-run-3-unexpected-road.json) |
 | Run On | 253086 | [253086-run-on.json](./253086-run-on.json) |
 | Run On Home | 242333 | [242333-run-on-home.json](./242333-run-on-home.json) |
 | Run on the Beat | 232598 | [232598-run-on-the-beat.json](./232598-run-on-the-beat.json) |
