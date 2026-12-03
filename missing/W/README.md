@@ -2332,7 +2332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warriors: Legends of Troy | 7244 | [7244-warriors-legends-of-troy.json](./7244-warriors-legends-of-troy.json) |
 | Warriors: Rise to Glory! | 82148 | [82148-warriors-rise-to-glory.json](./82148-warriors-rise-to-glory.json) |
 | Warriors' Market Mayhem VIP | 102532 | [102532-warriors-market-mayhem-vip.json](./102532-warriors-market-mayhem-vip.json) |
-| Warriors' Wrath | 32743 | [32743-warriors-wrath.json](./32743-warriors-wrath.json) |
 | Warroid | 41784 | [41784-warroid.json](./41784-warroid.json) |
 | Wars Across the World: Agathocles 312 | 193190 | [193190-wars-across-the-world-agathocles-312.json](./193190-wars-across-the-world-agathocles-312.json) |
 | Wars Across the World: Armada 1588 | 159620 | [159620-wars-across-the-world-armada-1588.json](./159620-wars-across-the-world-armada-1588.json) |
@@ -5004,7 +5003,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where's my Futa Deck? | 367164 | [367164-wheres-my-futa-deck.json](./367164-wheres-my-futa-deck.json) |
 | Where’s My Futa Deck? Bonekeep | 393376 | [393376-where-s-my-futa-deck-bonekeep.json](./393376-where-s-my-futa-deck-bonekeep.json) |
 | Where's my geek? | 197230 | [197230-wheres-my-geek.json](./197230-wheres-my-geek.json) |
-| Where's My Helmet? | 32650 | [32650-wheres-my-helmet.json](./32650-wheres-my-helmet.json) |
 | Where's my Hentai Deck? | 370463 | [370463-wheres-my-hentai-deck.json](./370463-wheres-my-hentai-deck.json) |
 | Where's My Hentai Deck? Castle Hunt | 389621 | [389621-wheres-my-hentai-deck-castle-hunt.json](./389621-wheres-my-hentai-deck-castle-hunt.json) |
 | Where's My Horse? An Escape the Room Adventure | 187036 | [187036-wheres-my-horse-an-escape-the-room-adventure.json](./187036-wheres-my-horse-an-escape-the-room-adventure.json) |
@@ -6747,7 +6745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winged Gear | 266653 | [266653-winged-gear.json](./266653-winged-gear.json) |
 | Winged Knights: Penetration | 57765 | [57765-winged-knights-penetration.json](./57765-winged-knights-penetration.json) |
 | Winged Raider | 216837 | [216837-winged-raider.json](./216837-winged-raider.json) |
-| Winged Sakura: Demon Civil War | 32648 | [32648-winged-sakura-demon-civil-war.json](./32648-winged-sakura-demon-civil-war.json) |
 | Winged Sakura: Mindy's Arc | 36172 | [36172-winged-sakura-mindys-arc.json](./36172-winged-sakura-mindys-arc.json) |
 | Winged Sakura: Mindy's Arc 2 | 111049 | [111049-winged-sakura-mindys-arc-2.json](./111049-winged-sakura-mindys-arc-2.json) |
 | Winged Warrior | 365219 | [365219-winged-warrior.json](./365219-winged-warrior.json) |
@@ -7333,7 +7330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wissen Heroes | 123501 | [123501-wissen-heroes.json](./123501-wissen-heroes.json) |
 | Wit and Dice | 284838 | [284838-wit-and-dice.json](./284838-wit-and-dice.json) |
 | Wit's | 40549 | [40549-wits.json](./40549-wits.json) |
-| Witan | 32425 | [32425-witan.json](./32425-witan.json) |
 | Witanlore: Dreamtime | 27309 | [27309-witanlore-dreamtime.json](./27309-witanlore-dreamtime.json) |
 | Witch | 120153 | [120153-witch.json](./120153-witch.json) |
 | Witch | 299159 | [299159-witch.json](./299159-witch.json) |
@@ -8550,7 +8546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woodle Tree 2: Deluxe | 120186 | [120186-woodle-tree-2-deluxe.json](./120186-woodle-tree-2-deluxe.json) |
 | Woodle Tree 2: Deluxe Plus | 194438 | [194438-woodle-tree-2-deluxe-plus.json](./194438-woodle-tree-2-deluxe-plus.json) |
 | Woodle Tree 2: Deluxe+ | 127629 | [127629-woodle-tree-2-deluxe.json](./127629-woodle-tree-2-deluxe.json) |
-| Woodle Tree 2: Worlds | 32250 | [32250-woodle-tree-2-worlds.json](./32250-woodle-tree-2-worlds.json) |
 | Woodle Tree Adventures | 15325 | [15325-woodle-tree-adventures.json](./15325-woodle-tree-adventures.json) |
 | Woodle Tree Adventures Deluxe | 122354 | [122354-woodle-tree-adventures-deluxe.json](./122354-woodle-tree-adventures-deluxe.json) |
 | Woodle Tree Bundle | 173795 | [173795-woodle-tree-bundle.json](./173795-woodle-tree-bundle.json) |
@@ -10359,7 +10354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WoundWake | 422456 | [422456-woundwake.json](./422456-woundwake.json) |
 | Woute | 152673 | [152673-woute.json](./152673-woute.json) |
 | Wove | 369024 | [369024-wove.json](./369024-wove.json) |
-| Woven | 32150 | [32150-woven.json](./32150-woven.json) |
 | Woven Horizons | 365731 | [365731-woven-horizons.json](./365731-woven-horizons.json) |
 | Woven Words | 243317 | [243317-woven-words.json](./243317-woven-words.json) |
 | WoW Hentai 2! | 366542 | [366542-wow-hentai-2.json](./366542-wow-hentai-2.json) |
