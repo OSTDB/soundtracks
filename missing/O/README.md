@@ -1348,7 +1348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oh no, u have to make a game | 179868 | [179868-oh-no-u-have-to-make-a-game.json](./179868-oh-no-u-have-to-make-a-game.json) |
 | Oh No! | 100080 | [100080-oh-no.json](./100080-oh-no.json) |
 | Oh No! | 57306 | [57306-oh-no.json](./57306-oh-no.json) |
-| Oh No! Bugs! | 31708 | [31708-oh-no-bugs.json](./31708-oh-no-bugs.json) |
 | Oh No! I Died and Woke Up a Greek God! | 296692 | [296692-oh-no-i-died-and-woke-up-a-greek-god.json](./296692-oh-no-i-died-and-woke-up-a-greek-god.json) |
 | Oh no! I'm about to fall in love! | 303326 | [303326-oh-no-im-about-to-fall-in-love.json](./303326-oh-no-im-about-to-fall-in-love.json) |
 | Oh No! It's An Alien Invasion: Turret Alert | 197643 | [197643-oh-no-its-an-alien-invasion-turret-alert.json](./197643-oh-no-its-an-alien-invasion-turret-alert.json) |
@@ -6103,6 +6102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outpost X | 273223 | [273223-outpost-x.json](./273223-outpost-x.json) |
 | Outpost Zero | 81207 | [81207-outpost-zero.json](./81207-outpost-zero.json) |
 | Outpost: Glacier | 137705 | [137705-outpost-glacier.json](./137705-outpost-glacier.json) |
+| Outpost: Haven | 387945 | [387945-outpost-haven.json](./387945-outpost-haven.json) |
 | Outpost: Infinity Siege | 199218 | [199218-outpost-infinity-siege.json](./199218-outpost-infinity-siege.json) |
 | Outpost: Save Yourselves | 61697 | [61697-outpost-save-yourselves.json](./61697-outpost-save-yourselves.json) |
 | Outpost: Vikings | 158616 | [158616-outpost-vikings.json](./158616-outpost-vikings.json) |
