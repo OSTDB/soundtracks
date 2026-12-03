@@ -1844,7 +1844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eggies | 233770 | [233770-eggies.json](./233770-eggies.json) |
 | Eggineer | 169767 | [169767-eggineer.json](./169767-eggineer.json) |
 | Egging On | 294270 | [294270-egging-on.json](./294270-egging-on.json) |
-| EggK47 | 31089 | [31089-eggk47.json](./31089-eggk47.json) |
 | Egglets: The Long 10 Days | 372022 | [372022-egglets-the-long-10-days.json](./372022-egglets-the-long-10-days.json) |
 | Egglia Rebirth | 187474 | [187474-egglia-rebirth.json](./187474-egglia-rebirth.json) |
 | Egglia: Legend of the Redcap | 48018 | [48018-egglia-legend-of-the-redcap.json](./48018-egglia-legend-of-the-redcap.json) |
@@ -3362,7 +3361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Em-8ER | 27056 | [27056-em-8er.json](./27056-em-8er.json) |
 | Em-A-Li | 127793 | [127793-em-a-li.json](./127793-em-a-li.json) |
 | Em-A-Zurvival | 143970 | [143970-em-a-zurvival.json](./143970-em-a-zurvival.json) |
-| EM: Shader Attack | 31354 | [31354-em-shader-attack.json](./31354-em-shader-attack.json) |
 | Em.Path | 320020 | [320020-em-path.json](./320020-em-path.json) |
 | EmagineWorld | 213402 | [213402-emagineworld.json](./213402-emagineworld.json) |
 | Emagon | 60783 | [60783-emagon.json](./60783-emagon.json) |
@@ -4449,7 +4447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Road | 98866 | [98866-endless-road.json](./98866-endless-road.json) |
 | Endless Road Runner | 289125 | [289125-endless-road-runner.json](./289125-endless-road-runner.json) |
 | Endless Robot Dash | 344403 | [344403-endless-robot-dash.json](./344403-endless-robot-dash.json) |
-| Endless Room | 31107 | [31107-endless-room.json](./31107-endless-room.json) |
 | Endless RPG: Untold Tales | 265800 | [265800-endless-rpg-untold-tales.json](./265800-endless-rpg-untold-tales.json) |
 | Endless Ruin Chapter I: Toward the Endless Ruin | 200542 | [200542-endless-ruin-chapter-i-toward-the-endless-ruin.json](./200542-endless-ruin-chapter-i-toward-the-endless-ruin.json) |
 | Endless Ruin Chapter II: Hall of Spores | 228946 | [228946-endless-ruin-chapter-ii-hall-of-spores.json](./228946-endless-ruin-chapter-ii-hall-of-spores.json) |
@@ -4928,7 +4925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entaku no Seito 2 | 74156 | [74156-entaku-no-seito-2.json](./74156-entaku-no-seito-2.json) |
 | Entaku no Seito: DRPG Selection | 268852 | [268852-entaku-no-seito-drpg-selection.json](./268852-entaku-no-seito-drpg-selection.json) |
 | Entaku no Seito: The Eternal Legend | 13216 | [13216-entaku-no-seito-the-eternal-legend.json](./13216-entaku-no-seito-the-eternal-legend.json) |
-| Entangle | 31080 | [31080-entangle.json](./31080-entangle.json) |
 | Entangled | 105321 | [105321-entangled.json](./105321-entangled.json) |
 | Entangled | 212158 | [212158-entangled.json](./212158-entangled.json) |
 | Entangled | 263320 | [263320-entangled.json](./263320-entangled.json) |
@@ -7657,7 +7653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eve of Calamity | 224623 | [224623-eve-of-calamity.json](./224623-eve-of-calamity.json) |
 | Eve of Cultivation | 390199 | [390199-eve-of-cultivation.json](./390199-eve-of-cultivation.json) |
 | Eve of Destruction | 290946 | [290946-eve-of-destruction.json](./290946-eve-of-destruction.json) |
-| Eve of Destruction: Redux | 31255 | [31255-eve-of-destruction-redux.json](./31255-eve-of-destruction-redux.json) |
 | Eve of the Genesis | 38500 | [38500-eve-of-the-genesis.json](./38500-eve-of-the-genesis.json) |
 | Eve of the Storm | 265558 | [265558-eve-of-the-storm.json](./265558-eve-of-the-storm.json) |
 | Eve Online | 2584 | [2584-eve-online.json](./2584-eve-online.json) |
@@ -8820,7 +8815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exista! | 317467 | [317467-exista.json](./317467-exista.json) |
 | Existence | 113056 | [113056-existence.json](./113056-existence.json) |
 | Existence = !Existence; | 110168 | [110168-existence-existence.json](./110168-existence-existence.json) |
-| Existence speed | 30985 | [30985-existence-speed.json](./30985-existence-speed.json) |
 | Existence: The Outer Reach | 239369 | [239369-existence-the-outer-reach.json](./239369-existence-the-outer-reach.json) |
 | Existensis | 149445 | [149445-existensis.json](./149445-existensis.json) |
 | Existential | 193503 | [193503-existential.json](./193503-existential.json) |
