@@ -4875,6 +4875,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pente Grammai | 384138 | [384138-pente-grammai.json](./384138-pente-grammai.json) |
 | Pente Grammai | 384140 | [384140-pente-grammai.json](./384140-pente-grammai.json) |
 | Penthos | 178070 | [178070-penthos.json](./178070-penthos.json) |
+| Penthos | 431798 | [431798-penthos.json](./431798-penthos.json) |
 | Penthouse Electric Jigsaw | 119301 | [119301-penthouse-electric-jigsaw.json](./119301-penthouse-electric-jigsaw.json) |
 | Penthouse Interactive: Virtual Photo Shoot Vol. 1 | 254498 | [254498-penthouse-interactive-virtual-photo-shoot-vol-1.json](./254498-penthouse-interactive-virtual-photo-shoot-vol-1.json) |
 | Pentimento | 391022 | [391022-pentimento.json](./391022-pentimento.json) |
@@ -10967,6 +10968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies: Original Edition | 310568 | [310568-plants-vs-zombies-original-edition.json](./310568-plants-vs-zombies-original-edition.json) |
 | Plants vs. Zombies: Project Hot Tub | 284391 | [284391-plants-vs-zombies-project-hot-tub.json](./284391-plants-vs-zombies-project-hot-tub.json) |
 | Plants vs. Zombies: Replanted | 358529 | [358529-plants-vs-zombies-replanted.json](./358529-plants-vs-zombies-replanted.json) |
+| Plants vs. Zombies: Road Trip | 431782 | [431782-plants-vs-zombies-road-trip.json](./431782-plants-vs-zombies-road-trip.json) |
 | Plants vs. Zombies: The Last Stand | 124429 | [124429-plants-vs-zombies-the-last-stand.json](./124429-plants-vs-zombies-the-last-stand.json) |
 | Plants vs. Zombies: Ultimate | 375744 | [375744-plants-vs-zombies-ultimate.json](./375744-plants-vs-zombies-ultimate.json) |
 | Plants War | 65331 | [65331-plants-war.json](./65331-plants-war.json) |
@@ -12768,6 +12770,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Colosseum Double Battle Card e+: Green Pack | 355875 | [355875-pokemon-colosseum-double-battle-card-e-green-pack.json](./355875-pokemon-colosseum-double-battle-card-e-green-pack.json) |
 | Pokémon Colosseum Double Battle Card e+: Red Pack | 355872 | [355872-pokemon-colosseum-double-battle-card-e-red-pack.json](./355872-pokemon-colosseum-double-battle-card-e-red-pack.json) |
 | Pokémon Colosseum Double Battle Card e+: Yellow Pack | 355874 | [355874-pokemon-colosseum-double-battle-card-e-yellow-pack.json](./355874-pokemon-colosseum-double-battle-card-e-yellow-pack.json) |
+| Pokémon Colosseum: Dustborn | 405756 | [405756-pokemon-colosseum-dustborn.json](./405756-pokemon-colosseum-dustborn.json) |
 | Pokémon Comet | 334017 | [334017-pokemon-comet.json](./334017-pokemon-comet.json) |
 | Pokémon Compass | 329417 | [329417-pokemon-compass.json](./329417-pokemon-compass.json) |
 | Pokémon Conquerors | 314727 | [314727-pokemon-conquerors.json](./314727-pokemon-conquerors.json) |
@@ -14231,6 +14234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pon Para and the Great Southern Labyrinth | 118259 | [118259-pon-para-and-the-great-southern-labyrinth.json](./118259-pon-para-and-the-great-southern-labyrinth.json) |
 | Pon Para and the Great Southern Labyrinth: Love and Shadows | 156067 | [156067-pon-para-and-the-great-southern-labyrinth-love-and-shadows.json](./156067-pon-para-and-the-great-southern-labyrinth-love-and-shadows.json) |
 | Pon Para and the Unconquerable Scorpion | 151515 | [151515-pon-para-and-the-unconquerable-scorpion.json](./151515-pon-para-and-the-unconquerable-scorpion.json) |
+| Pon-Pon Land | 404335 | [404335-pon-pon-land.json](./404335-pon-pon-land.json) |
 | PoN!: The Armadillo Island | 227789 | [227789-pon-the-armadillo-island.json](./227789-pon-the-armadillo-island.json) |
 | Ponchoman | 193073 | [193073-ponchoman.json](./193073-ponchoman.json) |
 | Ponchorado | 391593 | [391593-ponchorado.json](./391593-ponchorado.json) |
