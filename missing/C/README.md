@@ -1447,6 +1447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Can't Stop Running | 391080 | [391080-cant-stop-running.json](./391080-cant-stop-running.json) |
 | Can't You Run? | 343850 | [343850-cant-you-run.json](./343850-cant-you-run.json) |
 | Canaan Online | 293256 | [293256-canaan-online.json](./293256-canaan-online.json) |
+| Canaan: Yakusoku no Chi | 393272 | [393272-canaan-yakusoku-no-chi.json](./393272-canaan-yakusoku-no-chi.json) |
 | Canabalt | 2270 | [2270-canabalt.json](./2270-canabalt.json) |
 | Canabalt | 267570 | [267570-canabalt.json](./267570-canabalt.json) |
 | Canada 150 Trivia Quiz | 54544 | [54544-canada-150-trivia-quiz.json](./54544-canada-150-trivia-quiz.json) |
@@ -5092,6 +5093,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catch a Falling Star | 33285 | [33285-catch-a-falling-star.json](./33285-catch-a-falling-star.json) |
 | Catch a Lover | 29543 | [29543-catch-a-lover.json](./29543-catch-a-lover.json) |
 | Catch a Pack: Incremental Card Game | 425847 | [425847-catch-a-pack-incremental-card-game.json](./425847-catch-a-pack-incremental-card-game.json) |
+| Catch a Thief | 392474 | [392474-catch-a-thief.json](./392474-catch-a-thief.json) |
 | Catch Beshi!! Scooping Game | 322666 | [322666-catch-beshi-scooping-game.json](./322666-catch-beshi-scooping-game.json) |
 | Catch Bus | 232033 | [232033-catch-bus.json](./232033-catch-bus.json) |
 | Catch Driver | 112145 | [112145-catch-driver.json](./112145-catch-driver.json) |
@@ -5707,6 +5709,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cave Hopper | 139468 | [139468-cave-hopper.json](./139468-cave-hopper.json) |
 | Cave In | 303399 | [303399-cave-in.json](./303399-cave-in.json) |
 | Cave Looters | 410829 | [410829-cave-looters.json](./410829-cave-looters.json) |
+| Cave Master Wiskers | 393157 | [393157-cave-master-wiskers.json](./393157-cave-master-wiskers.json) |
 | Cave Maze | 344619 | [344619-cave-maze.json](./344619-cave-maze.json) |
 | Cave Nightmare | 161620 | [161620-cave-nightmare.json](./161620-cave-nightmare.json) |
 | Cave Noire | 49076 | [49076-cave-noire.json](./49076-cave-noire.json) |
@@ -18298,6 +18301,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cow Project 1986 | 401643 | [401643-cow-project-1986.json](./401643-cow-project-1986.json) |
 | Cow Rush: Water Adventure | 211302 | [211302-cow-rush-water-adventure.json](./211302-cow-rush-water-adventure.json) |
 | Cow V: The Great Egg Quest | 71060 | [71060-cow-v-the-great-egg-quest.json](./71060-cow-v-the-great-egg-quest.json) |
+| Cowaboom! | 393566 | [393566-cowaboom.json](./393566-cowaboom.json) |
 | Cowabunga | 72436 | [72436-cowabunga.json](./72436-cowabunga.json) |
 | CowaCowa: Jinmenken | 339328 | [339328-cowacowa-jinmenken.json](./339328-cowacowa-jinmenken.json) |
 | Coward | 132664 | [132664-coward.json](./132664-coward.json) |
@@ -19698,6 +19702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Traffic Racer | 208558 | [208558-crazy-traffic-racer.json](./208558-crazy-traffic-racer.json) |
 | Crazy Traffic: City Parking Simulator | 317925 | [317925-crazy-traffic-city-parking-simulator.json](./317925-crazy-traffic-city-parking-simulator.json) |
 | Crazy Train | 41759 | [41759-crazy-train.json](./41759-crazy-train.json) |
+| Crazy Tribes | 391921 | [391921-crazy-tribes.json](./391921-crazy-tribes.json) |
 | Crazy Trip | 254813 | [254813-crazy-trip.json](./254813-crazy-trip.json) |
 | Crazy Truck | 189092 | [189092-crazy-truck.json](./189092-crazy-truck.json) |
 | Crazy Trucker | 104772 | [104772-crazy-trucker.json](./104772-crazy-trucker.json) |
@@ -21001,6 +21006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crow Boss | 351271 | [351271-crow-boss.json](./351271-crow-boss.json) |
 | Crow Crime: A Murder Mystery | 129534 | [129534-crow-crime-a-murder-mystery.json](./129534-crow-crime-a-murder-mystery.json) |
 | Crow Heist | 401039 | [401039-crow-heist.json](./401039-crow-heist.json) |
+| Crow in Hell: Affliction | 394148 | [394148-crow-in-hell-affliction.json](./394148-crow-in-hell-affliction.json) |
 | Crow Quest | 218063 | [218063-crow-quest.json](./218063-crow-quest.json) |
 | Crow Sign | 412614 | [412614-crow-sign.json](./412614-crow-sign.json) |
 | Crow Sketch | 138364 | [138364-crow-sketch.json](./138364-crow-sketch.json) |
@@ -22409,6 +22415,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubikill 3 | 393859 | [393859-cubikill-3.json](./393859-cubikill-3.json) |
 | Cubikill 4 | 393860 | [393860-cubikill-4.json](./393860-cubikill-4.json) |
 | Cubikill 5 | 393861 | [393861-cubikill-5.json](./393861-cubikill-5.json) |
+| Cubikill 6: The Rise of the I.T. Guy | 393862 | [393862-cubikill-6-the-rise-of-the-i-t-guy.json](./393862-cubikill-6-the-rise-of-the-i-t-guy.json) |
 | Cubin | 299744 | [299744-cubin.json](./299744-cubin.json) |
 | Cubin II | 368485 | [368485-cubin-ii.json](./368485-cubin-ii.json) |
 | Cubinko | 234066 | [234066-cubinko.json](./234066-cubinko.json) |
@@ -24044,6 +24051,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CyberThreat | 253326 | [253326-cyberthreat.json](./253326-cyberthreat.json) |
 | CyberThreat | 31603 | [31603-cyberthreat.json](./31603-cyberthreat.json) |
 | CyberTitans | 221631 | [221631-cybertitans.json](./221631-cybertitans.json) |
+| Cybertown | 393088 | [393088-cybertown.json](./393088-cybertown.json) |
 | CyberTown | 157733 | [157733-cybertown.json](./157733-cybertown.json) |
 | Cybertrash Statyx | 258390 | [258390-cybertrash-statyx.json](./258390-cybertrash-statyx.json) |
 | Cybertruck Sim | 192631 | [192631-cybertruck-sim.json](./192631-cybertruck-sim.json) |
