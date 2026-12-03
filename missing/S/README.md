@@ -10965,6 +10965,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shortstop by the Sea | 411302 | [411302-shortstop-by-the-sea.json](./411302-shortstop-by-the-sea.json) |
 | Shoshin Test | 316866 | [316866-shoshin-test.json](./316866-shoshin-test.json) |
 | Shot | 425922 | [425922-shot.json](./425922-shot.json) |
+| Shot | 432449 | [432449-shot.json](./432449-shot.json) |
 | Shot & Dread Online | 293214 | [293214-shot-and-dread-online.json](./293214-shot-and-dread-online.json) |
 | Shot Aground | 429876 | [429876-shot-aground.json](./429876-shot-aground.json) |
 | Shot Block | 280056 | [280056-shot-block.json](./280056-shot-block.json) |
@@ -14595,6 +14596,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skulls Skulls Skulls | 415367 | [415367-skulls-skulls-skulls.json](./415367-skulls-skulls-skulls.json) |
 | SkullSP | 329973 | [329973-skullsp.json](./329973-skullsp.json) |
 | Skullstone | 26885 | [26885-skullstone.json](./26885-skullstone.json) |
+| SkullStrike | 432445 | [432445-skullstrike.json](./432445-skullstrike.json) |
 | Skulltide | 292756 | [292756-skulltide.json](./292756-skulltide.json) |
 | Skulltiverse | 259662 | [259662-skulltiverse.json](./259662-skulltiverse.json) |
 | Skulltiverse II | 388719 | [388719-skulltiverse-ii.json](./388719-skulltiverse-ii.json) |
@@ -25971,6 +25973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Split Times | 368502 | [368502-split-times.json](./368502-split-times.json) |
 | Split-Second Samurai | 183670 | [183670-split-second-samurai.json](./183670-split-second-samurai.json) |
 | Split/Second | 2150 | [2150-split-second.json](./2150-split-second.json) |
+| SplitChip | 432414 | [432414-splitchip.json](./432414-splitchip.json) |
 | Splitfire | 149132 | [149132-splitfire.json](./149132-splitfire.json) |
 | Splitgate | 114684 | [114684-splitgate.json](./114684-splitgate.json) |
 | Splitgate 2: Aeros Founder's Pack | 373468 | [373468-splitgate-2-aeros-founders-pack.json](./373468-splitgate-2-aeros-founders-pack.json) |
@@ -39922,6 +39925,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survivor Day | 195599 | [195599-survivor-day.json](./195599-survivor-day.json) |
 | Survivor Dieland | 160257 | [160257-survivor-dieland.json](./160257-survivor-dieland.json) |
 | Survivor Fantasia | 284605 | [284605-survivor-fantasia.json](./284605-survivor-fantasia.json) |
+| Survivor Files: 571 | 432357 | [432357-survivor-files-571.json](./432357-survivor-files-571.json) |
 | Survivor Girls | 277367 | [277367-survivor-girls.json](./277367-survivor-girls.json) |
 | Survivor Girls of Monster Dungeon | 417813 | [417813-survivor-girls-of-monster-dungeon.json](./417813-survivor-girls-of-monster-dungeon.json) |
 | Survivor Girls Sanctuary | 418842 | [418842-survivor-girls-sanctuary.json](./418842-survivor-girls-sanctuary.json) |
@@ -40946,6 +40950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swish and Flick: Tidy Up Together | 427223 | [427223-swish-and-flick-tidy-up-together.json](./427223-swish-and-flick-tidy-up-together.json) |
 | Swish Ball Clicker | 405591 | [405591-swish-ball-clicker.json](./405591-swish-ball-clicker.json) |
 | Swish Ball! | 238934 | [238934-swish-ball.json](./238934-swish-ball.json) |
+| Swishby: One-Tap Sky Dash | 432397 | [432397-swishby-one-tap-sky-dash.json](./432397-swishby-one-tap-sky-dash.json) |
 | Swiss Alps Jigsaw Puzzles | 158529 | [158529-swiss-alps-jigsaw-puzzles.json](./158529-swiss-alps-jigsaw-puzzles.json) |
 | Swiss Family Robinson | 7732 | [7732-swiss-family-robinson.json](./7732-swiss-family-robinson.json) |
 | Swiss Knife | 126358 | [126358-swiss-knife.json](./126358-swiss-knife.json) |
