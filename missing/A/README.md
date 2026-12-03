@@ -1376,6 +1376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Shelter | 179874 | [179874-a-shelter.json](./179874-a-shelter.json) |
 | A Shelter Full of Cats | 314113 | [314113-a-shelter-full-of-cats.json](./314113-a-shelter-full-of-cats.json) |
 | A Shiba Story | 144692 | [144692-a-shiba-story.json](./144692-a-shiba-story.json) |
+| A Shield's Journey | 432481 | [432481-a-shields-journey.json](./432481-a-shields-journey.json) |
 | A Shiver in Time | 177853 | [177853-a-shiver-in-time.json](./177853-a-shiver-in-time.json) |
 | A Shlong Adventure | 372122 | [372122-a-shlong-adventure.json](./372122-a-shlong-adventure.json) |
 | A Shock of Dimension | 422154 | [422154-a-shock-of-dimension.json](./422154-a-shock-of-dimension.json) |
@@ -8400,6 +8401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Transporter | 409887 | [409887-alien-transporter.json](./409887-alien-transporter.json) |
 | Alien Tribe 2 | 97309 | [97309-alien-tribe-2.json](./97309-alien-tribe-2.json) |
 | Alien Trilogy | 6825 | [6825-alien-trilogy.json](./6825-alien-trilogy.json) |
+| Alien Trilogy: Definitive Edition | 432863 | [432863-alien-trilogy-definitive-edition.json](./432863-alien-trilogy-definitive-edition.json) |
 | Alien Typhoon | 25246 | [25246-alien-typhoon.json](./25246-alien-typhoon.json) |
 | Alien Up | 230963 | [230963-alien-up.json](./230963-alien-up.json) |
 | Alien Vendetta | 134559 | [134559-alien-vendetta.json](./134559-alien-vendetta.json) |
@@ -15789,6 +15791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Are You Human? | 377110 | [377110-are-you-human.json](./377110-are-you-human.json) |
 | Are You Kidding Me? | 324922 | [324922-are-you-kidding-me.json](./324922-are-you-kidding-me.json) |
 | Are You Ok? | 179054 | [179054-are-you-ok.json](./179054-are-you-ok.json) |
+| Are You Okay? | 432796 | [432796-are-you-okay.json](./432796-are-you-okay.json) |
 | Are you Ready VR | 143955 | [143955-are-you-ready-vr.json](./143955-are-you-ready-vr.json) |
 | Are You Ready? | 30600 | [30600-are-you-ready.json](./30600-are-you-ready.json) |
 | Are You Smarter Than a 5th Grader | 35440 | [35440-are-you-smarter-than-a-5th-grader.json](./35440-are-you-smarter-than-a-5th-grader.json) |
@@ -16933,6 +16936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrowpoint | 76304 | [76304-arrowpoint.json](./76304-arrowpoint.json) |
 | Arrows | 189337 | [189337-arrows.json](./189337-arrows.json) |
 | Arrows and Antiquity | 274377 | [274377-arrows-and-antiquity.json](./274377-arrows-and-antiquity.json) |
+| Arrows at Dusk | 432846 | [432846-arrows-at-dusk.json](./432846-arrows-at-dusk.json) |
 | Arrows Left | 242505 | [242505-arrows-left.json](./242505-arrows-left.json) |
 | Arrows Puzzle | 425841 | [425841-arrows-puzzle.json](./425841-arrows-puzzle.json) |
 | Arrows-Hearts | 389029 | [389029-arrows-hearts.json](./389029-arrows-hearts.json) |
@@ -17262,6 +17266,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Artillery Blast | 279985 | [279985-artillery-blast.json](./279985-artillery-blast.json) |
 | Artillery Brigade | 64997 | [64997-artillery-brigade.json](./64997-artillery-brigade.json) |
 | Artillery Cats | 102926 | [102926-artillery-cats.json](./102926-artillery-cats.json) |
+| Artillery Crush | 432811 | [432811-artillery-crush.json](./432811-artillery-crush.json) |
 | Artillery Duel | 12241 | [12241-artillery-duel.json](./12241-artillery-duel.json) |
 | Artillery Globe | 112696 | [112696-artillery-globe.json](./112696-artillery-globe.json) |
 | Artillery Live | 234693 | [234693-artillery-live.json](./234693-artillery-live.json) |
@@ -17505,6 +17510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascent | 185340 | [185340-ascent.json](./185340-ascent.json) |
 | Ascent | 248342 | [248342-ascent.json](./248342-ascent.json) |
 | Ascent | 330540 | [330540-ascent.json](./330540-ascent.json) |
+| Ascent | 432565 | [432565-ascent.json](./432565-ascent.json) |
 | Ascent DX | 336896 | [336896-ascent-dx.json](./336896-ascent-dx.json) |
 | Ascent Free-Roaming VR Experience | 129415 | [129415-ascent-free-roaming-vr-experience.json](./129415-ascent-free-roaming-vr-experience.json) |
 | Ascent of Ashes | 226229 | [226229-ascent-of-ashes.json](./226229-ascent-of-ashes.json) |
@@ -19051,6 +19057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astronaut: The Best | 57947 | [57947-astronaut-the-best.json](./57947-astronaut-the-best.json) |
 | Astronaut: The Moon Eclipse | 110475 | [110475-astronaut-the-moon-eclipse.json](./110475-astronaut-the-moon-eclipse.json) |
 | Astronauters | 252690 | [252690-astronauters.json](./252690-astronauters.json) |
+| Astronautic Plan | 432800 | [432800-astronautic-plan.json](./432800-astronautic-plan.json) |
 | Astronautilus | 191142 | [191142-astronautilus.json](./191142-astronautilus.json) |
 | Astronave | 292265 | [292265-astronave.json](./292265-astronave.json) |
 | Astroneer: Athlesiure Bundle | 280146 | [280146-astroneer-athlesiure-bundle.json](./280146-astroneer-athlesiure-bundle.json) |
@@ -21247,6 +21254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Away: Shuffle Dungeon | 21332 | [21332-away-shuffle-dungeon.json](./21332-away-shuffle-dungeon.json) |
 | Awayleg | 430777 | [430777-awayleg.json](./430777-awayleg.json) |
 | Awaysis | 348231 | [348231-awaysis.json](./348231-awaysis.json) |
+| AWD Industries: ELE-6 | 432859 | [432859-awd-industries-ele-6.json](./432859-awd-industries-ele-6.json) |
 | Awe | 284564 | [284564-awe.json](./284564-awe.json) |
 | Awe of Despair | 75811 | [75811-awe-of-despair.json](./75811-awe-of-despair.json) |
 | Awekening of Cthulhu | 187674 | [187674-awekening-of-cthulhu.json](./187674-awekening-of-cthulhu.json) |
