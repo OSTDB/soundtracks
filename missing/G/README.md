@@ -2777,7 +2777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geargrave Outlands | 428172 | [428172-geargrave-outlands.json](./428172-geargrave-outlands.json) |
 | Geargrid Tile Match | 363639 | [363639-geargrid-tile-match.json](./363639-geargrid-tile-match.json) |
 | GearGrit | 292410 | [292410-geargrit.json](./292410-geargrit.json) |
-| Gearguns: Tank Offensive | 31375 | [31375-gearguns-tank-offensive.json](./31375-gearguns-tank-offensive.json) |
 | GearHead | 57789 | [57789-gearhead.json](./57789-gearhead.json) |
 | GearHead 2 | 183288 | [183288-gearhead-2.json](./183288-gearhead-2.json) |
 | GearHead Caramel | 176061 | [176061-gearhead-caramel.json](./176061-gearhead-caramel.json) |
@@ -5467,7 +5466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gladiator School | 284329 | [284329-gladiator-school.json](./284329-gladiator-school.json) |
 | Gladiator School | 30486 | [30486-gladiator-school.json](./30486-gladiator-school.json) |
 | Gladiator Survivors | 432554 | [432554-gladiator-survivors.json](./432554-gladiator-survivors.json) |
-| Gladiator Trainer | 31289 | [31289-gladiator-trainer.json](./31289-gladiator-trainer.json) |
 | Gladiator Vs. | 137521 | [137521-gladiator-vs.json](./137521-gladiator-vs.json) |
 | Gladiator Warrior | 390849 | [390849-gladiator-warrior.json](./390849-gladiator-warrior.json) |
 | Gladiator X | 130795 | [130795-gladiator-x.json](./130795-gladiator-x.json) |
@@ -7956,7 +7954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gone Viral | 90535 | [90535-gone-viral.json](./90535-gone-viral.json) |
 | Gone Wandering | 215061 | [215061-gone-wandering.json](./215061-gone-wandering.json) |
 | Gone with Hideyoshi | 64636 | [64636-gone-with-hideyoshi.json](./64636-gone-with-hideyoshi.json) |
-| Gone with the Demon | 31244 | [31244-gone-with-the-demon.json](./31244-gone-with-the-demon.json) |
 | GONE: Game of Necromancy Education | 364989 | [364989-gone-game-of-necromancy-education.json](./364989-gone-game-of-necromancy-education.json) |
 | Gone: Survival | 132473 | [132473-gone-survival.json](./132473-gone-survival.json) |
 | Goner | 155808 | [155808-goner.json](./155808-goner.json) |
