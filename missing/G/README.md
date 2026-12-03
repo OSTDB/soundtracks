@@ -3896,7 +3896,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gertie Goose | 319151 | [319151-gertie-goose.json](./319151-gertie-goose.json) |
 | Gertrude's Secrets | 73521 | [73521-gertrudes-secrets.json](./73521-gertrudes-secrets.json) |
 | Gerty | 110587 | [110587-gerty.json](./110587-gerty.json) |
-| Gerty: Robots In Love | 31638 | [31638-gerty-robots-in-love.json](./31638-gerty-robots-in-love.json) |
 | Gerztron | 78350 | [78350-gerztron.json](./78350-gerztron.json) |
 | Gespalten | 2339 | [2339-gespalten.json](./2339-gespalten.json) |
 | Gesshizu: Gajigaji Nakama wo Sodateyou | 109258 | [109258-gesshizu-gajigaji-nakama-wo-sodateyou.json](./109258-gesshizu-gajigaji-nakama-wo-sodateyou.json) |
@@ -5516,7 +5515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GlagStone | 396946 | [396946-glagstone.json](./396946-glagstone.json) |
 | Glais Gawizt | 266765 | [266765-glais-gawizt.json](./266765-glais-gawizt.json) |
 | Glaive | 262009 | [262009-glaive.json](./262009-glaive.json) |
-| Glaive | 31965 | [31965-glaive.json](./31965-glaive.json) |
 | Glaive 2 | 262010 | [262010-glaive-2.json](./262010-glaive-2.json) |
 | Glaive 3 | 262011 | [262011-glaive-3.json](./262011-glaive-3.json) |
 | Glaive: Brick Breaker | 95216 | [95216-glaive-brick-breaker.json](./95216-glaive-brick-breaker.json) |
@@ -5643,7 +5641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glider | 88366 | [88366-glider.json](./88366-glider.json) |
 | Glider 4.0 | 72313 | [72313-glider-4-0.json](./72313-glider-4-0.json) |
 | Glider Classic | 128791 | [128791-glider-classic.json](./128791-glider-classic.json) |
-| Glider Island | 32109 | [32109-glider-island.json](./32109-glider-island.json) |
 | Glider Nut | 430827 | [430827-glider-nut.json](./430827-glider-nut.json) |
 | Glider Pilot | 262115 | [262115-glider-pilot.json](./262115-glider-pilot.json) |
 | Glider Pro | 92749 | [92749-glider-pro.json](./92749-glider-pro.json) |
@@ -6820,7 +6817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GOC-Streetz | 342311 | [342311-goc-streetz.json](./342311-goc-streetz.json) |
 | Gocco | 212769 | [212769-gocco.json](./212769-gocco.json) |
 | Gochachiru | 166562 | [166562-gochachiru.json](./166562-gochachiru.json) |
-| Gochi-Show! | 31730 | [31730-gochi-show.json](./31730-gochi-show.json) |
 | Gochi-Show! for Girls | 31731 | [31731-gochi-show-for-girls.json](./31731-gochi-show-for-girls.json) |
 | God as a Fat Woman Sitting in the Bath | 206580 | [206580-god-as-a-fat-woman-sitting-in-the-bath.json](./206580-god-as-a-fat-woman-sitting-in-the-bath.json) |
 | God Awefull Clicker | 101753 | [101753-god-awefull-clicker.json](./101753-god-awefull-clicker.json) |
@@ -6948,7 +6944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God Save Us | 193247 | [193247-god-save-us.json](./193247-god-save-us.json) |
 | God Shot | 399852 | [399852-god-shot.json](./399852-god-shot.json) |
 | God Simulator | 191570 | [191570-god-simulator.json](./191570-god-simulator.json) |
-| God Simulator | 31883 | [31883-god-simulator.json](./31883-god-simulator.json) |
 | God Sisters | 109161 | [109161-god-sisters.json](./109161-god-sisters.json) |
 | God Souls | 226056 | [226056-god-souls.json](./226056-god-souls.json) |
 | God Starfighter | 76956 | [76956-god-starfighter.json](./76956-god-starfighter.json) |
@@ -12407,7 +12402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gun Bro | 325001 | [325001-gun-bro.json](./325001-gun-bro.json) |
 | Gun Bros | 94169 | [94169-gun-bros.json](./94169-gun-bros.json) |
 | Gun Bros 2 | 343798 | [343798-gun-bros-2.json](./343798-gun-bros-2.json) |
-| Gun Brothers | 31674 | [31674-gun-brothers.json](./31674-gun-brothers.json) |
 | Gun Builder Elite HD | 351036 | [351036-gun-builder-elite-hd.json](./351036-gun-builder-elite-hd.json) |
 | Gun Building 3 | 351042 | [351042-gun-building-3.json](./351042-gun-building-3.json) |
 | Gun Buster | 40316 | [40316-gun-buster.json](./40316-gun-buster.json) |
