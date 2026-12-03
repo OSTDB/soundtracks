@@ -6341,6 +6341,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deepak Chopra's Leela | 20244 | [20244-deepak-chopras-leela.json](./20244-deepak-chopras-leela.json) |
 | Deepak Fights Robots | 65661 | [65661-deepak-fights-robots.json](./65661-deepak-fights-robots.json) |
 | DeepBubbles | 358890 | [358890-deepbubbles.json](./358890-deepbubbles.json) |
+| DeepCo | 403176 | [403176-deepco.json](./403176-deepco.json) |
 | DeepCover | 317998 | [317998-deepcover.json](./317998-deepcover.json) |
 | Deepcut | 275386 | [275386-deepcut.json](./275386-deepcut.json) |
 | Deepdive | 177118 | [177118-deepdive.json](./177118-deepdive.json) |
@@ -9921,7 +9922,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dibaro: CryptoHunter Dice Battle Royal | 423273 | [423273-dibaro-cryptohunter-dice-battle-royal.json](./423273-dibaro-cryptohunter-dice-battle-royal.json) |
 | Dibbles 2: Winter Woes | 403112 | [403112-dibbles-2-winter-woes.json](./403112-dibbles-2-winter-woes.json) |
 | Dibbles 3: Desert Despair | 403113 | [403113-dibbles-3-desert-despair.json](./403113-dibbles-3-desert-despair.json) |
+| Dibbles IV: A Christmas Crisis | 403115 | [403115-dibbles-iv-a-christmas-crisis.json](./403115-dibbles-iv-a-christmas-crisis.json) |
 | Dibbles Pro Pack | 403114 | [403114-dibbles-pro-pack.json](./403114-dibbles-pro-pack.json) |
+| Dibbles: For the Greater Good | 403111 | [403111-dibbles-for-the-greater-good.json](./403111-dibbles-for-the-greater-good.json) |
 | Dicast: Rules of Chaos | 133686 | [133686-dicast-rules-of-chaos.json](./133686-dicast-rules-of-chaos.json) |
 | Dice | 288365 | [288365-dice.json](./288365-dice.json) |
 | Dice | 309457 | [309457-dice.json](./309457-dice.json) |
@@ -16634,6 +16637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dr. Stone Battle Craft | 278451 | [278451-dr-stone-battle-craft.json](./278451-dr-stone-battle-craft.json) |
 | Dr. Stop! | 68730 | [68730-dr-stop.json](./68730-dr-stop.json) |
 | Dr. Sudoku | 49273 | [49273-dr-sudoku.json](./49273-dr-sudoku.json) |
+| Dr. Sulfur's Night Lab | 404007 | [404007-dr-sulfurs-night-lab.json](./404007-dr-sulfurs-night-lab.json) |
 | Dr. Suun | 339701 | [339701-dr-suun.json](./339701-dr-suun.json) |
 | Dr. Tacocat | 120362 | [120362-dr-tacocat.json](./120362-dr-tacocat.json) |
 | Dr. Tomy | 40117 | [40117-dr-tomy.json](./40117-dr-tomy.json) |
