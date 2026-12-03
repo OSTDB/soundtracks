@@ -1384,7 +1384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warcraft Rumble | 199925 | [199925-warcraft-rumble.json](./199925-warcraft-rumble.json) |
 | Warcraft Rumble: Season 1 | 275173 | [275173-warcraft-rumble-season-1.json](./275173-warcraft-rumble-season-1.json) |
 | Warcraft: Guardians of Azeroth 2 | 356033 | [356033-warcraft-guardians-of-azeroth-2.json](./356033-warcraft-guardians-of-azeroth-2.json) |
-| Warcube | 31973 | [31973-warcube.json](./31973-warcube.json) |
 | Ward 107: Silence | 392822 | [392822-ward-107-silence.json](./392822-ward-107-silence.json) |
 | Ward 13 | 399722 | [399722-ward-13.json](./399722-ward-13.json) |
 | Ward 777 | 357460 | [357460-ward-777.json](./357460-ward-777.json) |
@@ -2299,7 +2298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warriors of the Sword | 402525 | [402525-warriors-of-the-sword.json](./402525-warriors-of-the-sword.json) |
 | Warriors of the Universe | 247129 | [247129-warriors-of-the-universe.json](./247129-warriors-of-the-universe.json) |
 | Warriors of Titus | 93749 | [93749-warriors-of-titus.json](./93749-warriors-of-titus.json) |
-| Warriors of Vilvatikta | 31628 | [31628-warriors-of-vilvatikta.json](./31628-warriors-of-vilvatikta.json) |
 | Warriors of Waterdeep | 87685 | [87685-warriors-of-waterdeep.json](./87685-warriors-of-waterdeep.json) |
 | Warriors Orochi | 7242 | [7242-warriors-orochi.json](./7242-warriors-orochi.json) |
 | Warriors Orochi 2 | 7243 | [7243-warriors-orochi-2.json](./7243-warriors-orochi-2.json) |
@@ -2953,7 +2951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wave Gods: Ammo Night | 395781 | [395781-wave-gods-ammo-night.json](./395781-wave-gods-ammo-night.json) |
 | Wave Jumper | 189839 | [189839-wave-jumper.json](./189839-wave-jumper.json) |
 | Wave Machine | 179602 | [179602-wave-machine.json](./179602-wave-machine.json) |
-| Wave Magic VR | 31723 | [31723-wave-magic-vr.json](./31723-wave-magic-vr.json) |
 | Wave of Color | 389942 | [389942-wave-of-color.json](./389942-wave-of-color.json) |
 | Wave of Darkness | 17704 | [17704-wave-of-darkness.json](./17704-wave-of-darkness.json) |
 | Wave of Elms | 244927 | [244927-wave-of-elms.json](./244927-wave-of-elms.json) |
@@ -8281,7 +8278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Women's Volleyball | 24325 | [24325-womens-volleyball.json](./24325-womens-volleyball.json) |
 | Women's Volleyball Championship | 72838 | [72838-womens-volleyball-championship.json](./72838-womens-volleyball-championship.json) |
 | Womp The Abyssal | 349771 | [349771-womp-the-abyssal.json](./349771-womp-the-abyssal.json) |
-| Won't You Be My Laser? | 31899 | [31899-wont-you-be-my-laser.json](./31899-wont-you-be-my-laser.json) |
 | Won't you come knocking | 183357 | [183357-wont-you-come-knocking.json](./183357-wont-you-come-knocking.json) |
 | Wondee | 30722 | [30722-wondee.json](./30722-wondee.json) |
 | Wonder Air: Lunara's Adventure | 422220 | [422220-wonder-air-lunaras-adventure.json](./422220-wonder-air-lunaras-adventure.json) |
@@ -9484,7 +9480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Fundo | 164083 | [164083-world-of-fundo.json](./164083-world-of-fundo.json) |
 | World of Gibbets | 344827 | [344827-world-of-gibbets.json](./344827-world-of-gibbets.json) |
 | World of Glue | 63397 | [63397-world-of-glue.json](./63397-world-of-glue.json) |
-| World of Golf | 31814 | [31814-world-of-golf.json](./31814-world-of-golf.json) |
 | World of Goo Packs | 428759 | [428759-world-of-goo-packs.json](./428759-world-of-goo-packs.json) |
 | World of Goo Remastered | 250935 | [250935-world-of-goo-remastered.json](./250935-world-of-goo-remastered.json) |
 | World of Grimm | 254248 | [254248-world-of-grimm.json](./254248-world-of-grimm.json) |
