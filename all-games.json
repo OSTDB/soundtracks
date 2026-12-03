@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-03T10:05:56.182Z",
-  "total_soundtracks": 4023,
+  "generated_at": "2026-12-03T11:45:57.550Z",
+  "total_soundtracks": 4024,
   "games": [
     {
       "igdb_id": 292844,
@@ -2005,6 +2005,20 @@
         {
           "album_name": "Ancient Amuletor (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2lhDqf9TLIacwY8PqefS9A",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 31479,
+      "game_name": "Ancient Frontier",
+      "game_url": "https://ostdb.net/games/ancient-frontier",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273664c9dff17150bfde1f20945",
+      "albums": [
+        {
+          "album_name": "Ancient Frontier (Original Score)",
+          "spotify_url": "https://open.spotify.com/album/5Ck6JyV21XcXoj5Bakhm1M",
           "apple_music_url": "",
           "album_link_url": ""
         }
