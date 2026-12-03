@@ -1037,7 +1037,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Take the Veil | 201638 | [201638-take-the-veil.json](./201638-take-the-veil.json) |
 | Take the Wheels! | 216897 | [216897-take-the-wheels.json](./216897-take-the-wheels.json) |
 | Take Them Down | 344041 | [344041-take-them-down.json](./344041-take-them-down.json) |
-| Take Thy Throne | 32819 | [32819-take-thy-throne.json](./32819-take-thy-throne.json) |
 | Take town | 163402 | [163402-take-town.json](./163402-take-town.json) |
 | Take Us North | 325216 | [325216-take-us-north.json](./325216-take-us-north.json) |
 | Take You Home | 391991 | [391991-take-you-home.json](./391991-take-you-home.json) |
