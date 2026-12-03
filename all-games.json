@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-03T08:45:55.717Z",
-  "total_soundtracks": 4022,
+  "generated_at": "2026-12-03T10:05:56.182Z",
+  "total_soundtracks": 4023,
   "games": [
     {
       "igdb_id": 292844,
@@ -30191,6 +30191,20 @@
         {
           "album_name": "Oh Jeez Oh No My Rabbits Are Gone (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0mb7KbY1tz2HR7xiL5quco",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 31708,
+      "game_name": "Oh No! Bugs!",
+      "game_url": "https://ostdb.net/games/oh-no-bugs",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27314a221edcfb9a3ca2d50cc65",
+      "albums": [
+        {
+          "album_name": "Oh No! Bugs! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1AU3nEKpP9MCR9BLWgXYHF",
           "apple_music_url": "",
           "album_link_url": ""
         }
