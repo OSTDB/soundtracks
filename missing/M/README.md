@@ -329,6 +329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Macro-TV | 278071 | [278071-macro-tv.json](./278071-macro-tv.json) |
 | Macroboy Y | 106019 | [106019-macroboy-y.json](./106019-macroboy-y.json) |
 | Macrocosm | 200180 | [200180-macrocosm.json](./200180-macrocosm.json) |
+| Macrolens: The Slimes | 432483 | [432483-macrolens-the-slimes.json](./432483-macrolens-the-slimes.json) |
 | Macron Dissolution | 421569 | [421569-macron-dissolution.json](./421569-macron-dissolution.json) |
 | Macross - Eternal Love Song | 41994 | [41994-macross-eternal-love-song.json](./41994-macross-eternal-love-song.json) |
 | Macross 30: Voices across the Galaxy | 79292 | [79292-macross-30-voices-across-the-galaxy.json](./79292-macross-30-voices-across-the-galaxy.json) |
@@ -14467,6 +14468,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minemadness | 201155 | [201155-minemadness.json](./201155-minemadness.json) |
 | Minemaze | 196281 | [196281-minemaze.json](./196281-minemaze.json) |
 | MineMogul | 357512 | [357512-minemogul.json](./357512-minemogul.json) |
+| Minenumbing | 432474 | [432474-minenumbing.json](./432474-minenumbing.json) |
 | Minepull | 186554 | [186554-minepull.json](./186554-minepull.json) |
 | MinePuzzle5020 | 363587 | [363587-minepuzzle5020.json](./363587-minepuzzle5020.json) |
 | Miner | 113273 | [113273-miner.json](./113273-miner.json) |
@@ -16515,6 +16517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MMA Championship | 189178 | [189178-mma-championship.json](./189178-mma-championship.json) |
 | MMA Empire | 389147 | [389147-mma-empire.json](./389147-mma-empire.json) |
 | MMA Federation | 116394 | [116394-mma-federation.json](./116394-mma-federation.json) |
+| MMA Guess | 432855 | [432855-mma-guess.json](./432855-mma-guess.json) |
 | MMA Life Simulator | 274692 | [274692-mma-life-simulator.json](./274692-mma-life-simulator.json) |
 | MMA Manager | 175306 | [175306-mma-manager.json](./175306-mma-manager.json) |
 | MMA Manager 2: Ultimate Fight | 174811 | [174811-mma-manager-2-ultimate-fight.json](./174811-mma-manager-2-ultimate-fight.json) |
@@ -21494,6 +21497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mr. Gray and the Island Invasion | 177729 | [177729-mr-gray-and-the-island-invasion.json](./177729-mr-gray-and-the-island-invasion.json) |
 | Mr. Grayscale | 110441 | [110441-mr-grayscale.json](./110441-mr-grayscale.json) |
 | Mr. Grin's Final Act | 382591 | [382591-mr-grins-final-act.json](./382591-mr-grins-final-act.json) |
+| Mr. Grudge: Off the Chain! | 432810 | [432810-mr-grudge-off-the-chain.json](./432810-mr-grudge-off-the-chain.json) |
 | Mr. Grumpy | 125622 | [125622-mr-grumpy.json](./125622-mr-grumpy.json) |
 | Mr. Healer | 223271 | [223271-mr-healer.json](./223271-mr-healer.json) |
 | Mr. Heli | 10446 | [10446-mr-heli.json](./10446-mr-heli.json) |
