@@ -8039,6 +8039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Castle Wolfenstein | 307296 | [307296-beyond-castle-wolfenstein.json](./307296-beyond-castle-wolfenstein.json) |
 | Beyond Castle Wolfenstein | 317532 | [317532-beyond-castle-wolfenstein.json](./317532-beyond-castle-wolfenstein.json) |
 | Beyond Castle Wolfenstein | 317535 | [317535-beyond-castle-wolfenstein.json](./317535-beyond-castle-wolfenstein.json) |
+| Beyond Chaos: The Card Game | 431159 | [431159-beyond-chaos-the-card-game.json](./431159-beyond-chaos-the-card-game.json) |
 | Beyond Chess | 232379 | [232379-beyond-chess.json](./232379-beyond-chess.json) |
 | Beyond Citadel | 322842 | [322842-beyond-citadel.json](./322842-beyond-citadel.json) |
 | Beyond Clouds | 74479 | [74479-beyond-clouds.json](./74479-beyond-clouds.json) |
@@ -10526,7 +10527,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Sails | 289384 | [289384-black-sails.json](./289384-black-sails.json) |
 | Black Sails: The Ghost Ship | 12692 | [12692-black-sails-the-ghost-ship.json](./12692-black-sails-the-ghost-ship.json) |
 | Black Salt Coreuption | 113815 | [113815-black-salt-coreuption.json](./113815-black-salt-coreuption.json) |
-| Black Sand Drift | 31911 | [31911-black-sand-drift.json](./31911-black-sand-drift.json) |
 | Black Sand Drift: Collector's Edition | 52627 | [52627-black-sand-drift-collectors-edition.json](./52627-black-sand-drift-collectors-edition.json) |
 | Black Screen | 303367 | [303367-black-screen.json](./303367-black-screen.json) |
 | Black Screen | 377179 | [377179-black-screen.json](./377179-black-screen.json) |
