@@ -2587,7 +2587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One for the Road / Mutations | 300558 | [300558-one-for-the-road-mutations.json](./300558-one-for-the-road-mutations.json) |
 | One For Two | 226033 | [226033-one-for-two.json](./226033-one-for-two.json) |
 | One Giant Hole | 371869 | [371869-one-giant-hole.json](./371869-one-giant-hole.json) |
-| One Giant Leap | 31735 | [31735-one-giant-leap.json](./31735-one-giant-leap.json) |
 | One Girl Army | 324699 | [324699-one-girl-army.json](./324699-one-girl-army.json) |
 | One Girl's Trash | 332127 | [332127-one-girls-trash.json](./332127-one-girls-trash.json) |
 | One Goal Spirit | 80493 | [80493-one-goal-spirit.json](./80493-one-goal-spirit.json) |
@@ -2817,7 +2816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Night on the Road | 81948 | [81948-one-night-on-the-road.json](./81948-one-night-on-the-road.json) |
 | One Night Stand | 25776 | [25776-one-night-stand.json](./25776-one-night-stand.json) |
 | One Night Too Many | 182805 | [182805-one-night-too-many.json](./182805-one-night-too-many.json) |
-| One Night Two Crazies | 31876 | [31876-one-night-two-crazies.json](./31876-one-night-two-crazies.json) |
 | One Night With Baba Yaga: A Gnosis Tale | 297994 | [297994-one-night-with-baba-yaga-a-gnosis-tale.json](./297994-one-night-with-baba-yaga-a-gnosis-tale.json) |
 | One Night with Clara | 171003 | [171003-one-night-with-clara.json](./171003-one-night-with-clara.json) |
 | One Night With Haro | 163507 | [163507-one-night-with-haro.json](./163507-one-night-with-haro.json) |
@@ -4423,7 +4421,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Strike VR | 136464 | [136464-orbital-strike-vr.json](./136464-orbital-strike-vr.json) |
 | Orbital Survivor | 378680 | [378680-orbital-survivor.json](./378680-orbital-survivor.json) |
 | Orbital Traffic Controller | 399778 | [399778-orbital-traffic-controller.json](./399778-orbital-traffic-controller.json) |
-| Orbital X | 31797 | [31797-orbital-x.json](./31797-orbital-x.json) |
 | Orbitality | 81007 | [81007-orbitality.json](./81007-orbitality.json) |
 | Orbitals | 133119 | [133119-orbitals.json](./133119-orbitals.json) |
 | Orbitals: Deluxe Edition | 407108 | [407108-orbitals-deluxe-edition.json](./407108-orbitals-deluxe-edition.json) |
