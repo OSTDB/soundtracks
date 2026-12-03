@@ -2431,6 +2431,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fantasy Tactics | 334923 | [334923-fantasy-tactics.json](./334923-fantasy-tactics.json) |
 | Fantasy Tales Online | 33546 | [33546-fantasy-tales-online.json](./33546-fantasy-tales-online.json) |
 | Fantasy Tavern Sextet -Vol.3 Postlude Days- | 147402 | [147402-fantasy-tavern-sextet-vol-3-postlude-days.json](./147402-fantasy-tavern-sextet-vol-3-postlude-days.json) |
+| Fantasy Tavern Sextet Vol. 1-3 Trilogy Pack | 404465 | [404465-fantasy-tavern-sextet-vol-1-3-trilogy-pack.json](./404465-fantasy-tavern-sextet-vol-1-3-trilogy-pack.json) |
 | Fantasy Tavern Sextet Vol. 2: Adventurer's Days | 144071 | [144071-fantasy-tavern-sextet-vol-2-adventurers-days.json](./144071-fantasy-tavern-sextet-vol-2-adventurers-days.json) |
 | Fantasy Tavern Sextet: Vol.1 New World Days | 143857 | [143857-fantasy-tavern-sextet-vol-1-new-world-days.json](./143857-fantasy-tavern-sextet-vol-1-new-world-days.json) |
 | Fantasy Tavern Simulator | 237088 | [237088-fantasy-tavern-simulator.json](./237088-fantasy-tavern-simulator.json) |
@@ -12048,6 +12049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortnite Festival: He Gets Me So High | 407012 | [407012-fortnite-festival-he-gets-me-so-high.json](./407012-fortnite-festival-he-gets-me-so-high.json) |
 | Fortnite Festival: Heartbreaker | 372150 | [372150-fortnite-festival-heartbreaker.json](./372150-fortnite-festival-heartbreaker.json) |
 | Fortnite Festival: High Hopes | 366808 | [366808-fortnite-festival-high-hopes.json](./366808-fortnite-festival-high-hopes.json) |
+| Fortnite Festival: I Miss You, I'm Sorry | 407011 | [407011-fortnite-festival-i-miss-you-im-sorry.json](./407011-fortnite-festival-i-miss-you-im-sorry.json) |
 | Fortnite Festival: I Wish | 369067 | [369067-fortnite-festival-i-wish.json](./369067-fortnite-festival-i-wish.json) |
 | Fortnite Festival: Instant Crush | 370570 | [370570-fortnite-festival-instant-crush.json](./370570-fortnite-festival-instant-crush.json) |
 | Fortnite Festival: Lean Back | 366196 | [366196-fortnite-festival-lean-back.json](./366196-fortnite-festival-lean-back.json) |
@@ -12117,6 +12119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortnite Festival: Wildberry Lillet | 369069 | [369069-fortnite-festival-wildberry-lillet.json](./369069-fortnite-festival-wildberry-lillet.json) |
 | Fortnite Festival: Wolves | 376171 | [376171-fortnite-festival-wolves.json](./376171-fortnite-festival-wolves.json) |
 | Fortnite Festival: World Is Mine | 370574 | [370574-fortnite-festival-world-is-mine.json](./370574-fortnite-festival-world-is-mine.json) |
+| Fortnite Festival: Zero to Hero | 407010 | [407010-fortnite-festival-zero-to-hero.json](./407010-fortnite-festival-zero-to-hero.json) |
 | Fortnite Festival: Zombie | 366397 | [366397-fortnite-festival-zombie.json](./366397-fortnite-festival-zombie.json) |
 | Fortnite Festval: March of the pigs | 370633 | [370633-fortnite-festval-march-of-the-pigs.json](./370633-fortnite-festval-march-of-the-pigs.json) |
 | Fortnite Infinite | 432144 | [432144-fortnite-infinite.json](./432144-fortnite-infinite.json) |
@@ -12970,6 +12973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fractured Dream | 360841 | [360841-fractured-dream.json](./360841-fractured-dream.json) |
 | Fractured Dreams | 229646 | [229646-fractured-dreams.json](./229646-fractured-dreams.json) |
 | Fractured Fairy Tales: The Frog Prince | 91798 | [91798-fractured-fairy-tales-the-frog-prince.json](./91798-fractured-fairy-tales-the-frog-prince.json) |
+| Fractured Front | 431855 | [431855-fractured-front.json](./431855-fractured-front.json) |
 | Fractured Fury | 244216 | [244216-fractured-fury.json](./244216-fractured-fury.json) |
 | Fractured Horizon | 285648 | [285648-fractured-horizon.json](./285648-fractured-horizon.json) |
 | Fractured Library | 366699 | [366699-fractured-library.json](./366699-fractured-library.json) |
@@ -13907,6 +13911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friday Night Funkin': vs. Hex | 314512 | [314512-friday-night-funkin-vs-hex.json](./314512-friday-night-funkin-vs-hex.json) |
 | Friday Night Funkin': vs. Homr | 298721 | [298721-friday-night-funkin-vs-homr.json](./298721-friday-night-funkin-vs-homr.json) |
 | Friday Night Funkin': vs. Impostor - Human Hijinks | 274892 | [274892-friday-night-funkin-vs-impostor-human-hijinks.json](./274892-friday-night-funkin-vs-impostor-human-hijinks.json) |
+| Friday Night Funkin': Vs. Impostor - Security DLC | 406945 | [406945-friday-night-funkin-vs-impostor-security-dlc.json](./406945-friday-night-funkin-vs-impostor-security-dlc.json) |
 | Friday Night Funkin': vs. Kapi - Arcade Showdown | 180206 | [180206-friday-night-funkin-vs-kapi-arcade-showdown.json](./180206-friday-night-funkin-vs-kapi-arcade-showdown.json) |
 | Friday Night Funkin': Vs. Nekomata Okayu | 226421 | [226421-friday-night-funkin-vs-nekomata-okayu.json](./226421-friday-night-funkin-vs-nekomata-okayu.json) |
 | Friday Night Funkin': vs. Reggie the Rat | 198491 | [198491-friday-night-funkin-vs-reggie-the-rat.json](./198491-friday-night-funkin-vs-reggie-the-rat.json) |
