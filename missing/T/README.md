@@ -541,6 +541,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tai-Pan | 37297 | [37297-tai-pan.json](./37297-tai-pan.json) |
 | Taichi Panda | 69338 | [69338-taichi-panda.json](./69338-taichi-panda.json) |
 | Taichi Panda | 95039 | [95039-taichi-panda.json](./95039-taichi-panda.json) |
+| Tàichū Yìwénlù | 396294 | [396294-taichu-yiwenlu.json](./396294-taichu-yiwenlu.json) |
 | Taiga | 153347 | [153347-taiga.json](./153347-taiga.json) |
 | Taiga | 199514 | [199514-taiga.json](./199514-taiga.json) |
 | Taigenchi: The Eternal Eclipse | 177926 | [177926-taigenchi-the-eternal-eclipse.json](./177926-taigenchi-the-eternal-eclipse.json) |
@@ -23286,6 +23287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This Is the ... Ultimate Loyalty Bundle | 430396 | [430396-this-is-the-ultimate-loyalty-bundle.json](./430396-this-is-the-ultimate-loyalty-bundle.json) |
 | This is the last time | 337550 | [337550-this-is-the-last-time.json](./337550-this-is-the-last-time.json) |
 | This is the Only Level | 121726 | [121726-this-is-the-only-level.json](./121726-this-is-the-only-level.json) |
+| This Is the Only Level | 395938 | [395938-this-is-the-only-level.json](./395938-this-is-the-only-level.json) |
 | This is the Only Level 3 | 141673 | [141673-this-is-the-only-level-3.json](./141673-this-is-the-only-level-3.json) |
 | This is the Only Level Too | 198112 | [198112-this-is-the-only-level-too.json](./198112-this-is-the-only-level-too.json) |
 | This Is the Police 2 | 84486 | [84486-this-is-the-police-2.json](./84486-this-is-the-police-2.json) |
@@ -23308,6 +23310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This Magical Girl is a B*tch | 270370 | [270370-this-magical-girl-is-a-b-tch.json](./270370-this-magical-girl-is-a-b-tch.json) |
 | This Means War! | 69931 | [69931-this-means-war.json](./69931-this-means-war.json) |
 | This Means Warp | 132443 | [132443-this-means-warp.json](./132443-this-means-warp.json) |
+| This Might Be a Drill | 396202 | [396202-this-might-be-a-drill.json](./396202-this-might-be-a-drill.json) |
 | This Morning I Decided to Die | 258695 | [258695-this-morning-i-decided-to-die.json](./258695-this-morning-i-decided-to-die.json) |
 | This Next Time | 197272 | [197272-this-next-time.json](./197272-this-next-time.json) |
 | This One's From Santa | 399352 | [399352-this-ones-from-santa.json](./399352-this-ones-from-santa.json) |
