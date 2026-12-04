@@ -6562,6 +6562,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mathable | 232533 | [232533-mathable.json](./232533-mathable.json) |
 | Mathbits | 360568 | [360568-mathbits.json](./360568-mathbits.json) |
 | MathCar | 235517 | [235517-mathcar.json](./235517-mathcar.json) |
+| Mathdice | 408344 | [408344-mathdice.json](./408344-mathdice.json) |
 | Mathe für Zwerge 1 | 92004 | [92004-mathe-fur-zwerge-1.json](./92004-mathe-fur-zwerge-1.json) |
 | Mathe für Zwerge 2 | 92005 | [92005-mathe-fur-zwerge-2.json](./92005-mathe-fur-zwerge-2.json) |
 | Mathe Pfiffikus | 85859 | [85859-mathe-pfiffikus.json](./85859-mathe-pfiffikus.json) |
@@ -13538,6 +13539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Milfy City: Final Edition | 265575 | [265575-milfy-city-final-edition.json](./265575-milfy-city-final-edition.json) |
 | Milfy Way: Space Orgasm | 417762 | [417762-milfy-way-space-orgasm.json](./417762-milfy-way-space-orgasm.json) |
 | Milgram | 89213 | [89213-milgram.json](./89213-milgram.json) |
+| Milieu | 408610 | [408610-milieu.json](./408610-milieu.json) |
 | Milinda Wind - Geheimnis des Zephyros | 91810 | [91810-milinda-wind-geheimnis-des-zephyros.json](./91810-milinda-wind-geheimnis-des-zephyros.json) |
 | Milinda Wind - Geheimnis des Zephyros | 92283 | [92283-milinda-wind-geheimnis-des-zephyros.json](./92283-milinda-wind-geheimnis-des-zephyros.json) |
 | MilioNESy | 195511 | [195511-milionesy.json](./195511-milionesy.json) |
@@ -15669,6 +15671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Misadventures in Piracy | 176755 | [176755-misadventures-in-piracy.json](./176755-misadventures-in-piracy.json) |
 | Misadventures of Laura Silver | 116285 | [116285-misadventures-of-laura-silver.json](./116285-misadventures-of-laura-silver.json) |
 | Misadventures of Laura Silver - Chapter II | 121771 | [121771-misadventures-of-laura-silver-chapter-ii.json](./121771-misadventures-of-laura-silver-chapter-ii.json) |
+| Misaki Aggressive! | 408221 | [408221-misaki-aggressive.json](./408221-misaki-aggressive.json) |
 | Misaki's Deduction 2: The Sweet Island Murder Case | 404265 | [404265-misakis-deduction-2-the-sweet-island-murder-case.json](./404265-misakis-deduction-2-the-sweet-island-murder-case.json) |
 | Misako 37-sai: Doutei Daigakusei x Futsuu no Shufu | 82998 | [82998-misako-37-sai-doutei-daigakusei-x-futsuu-no-shufu.json](./82998-misako-37-sai-doutei-daigakusei-x-futsuu-no-shufu.json) |
 | Misaligned | 239698 | [239698-misaligned.json](./239698-misaligned.json) |
@@ -21649,6 +21652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mr. Splash | 48913 | [48913-mr-splash.json](./48913-mr-splash.json) |
 | Mr. Splibox | 409144 | [409144-mr-splibox.json](./409144-mr-splibox.json) |
 | Mr. Splibox 2 | 409146 | [409146-mr-splibox-2.json](./409146-mr-splibox-2.json) |
+| Mr. Splibox: The Christmas Story | 409148 | [409148-mr-splibox-the-christmas-story.json](./409148-mr-splibox-the-christmas-story.json) |
 | Mr. Stackman | 395215 | [395215-mr-stackman.json](./395215-mr-stackman.json) |
 | Mr. Steal Yo Wifi | 107200 | [107200-mr-steal-yo-wifi.json](./107200-mr-steal-yo-wifi.json) |
 | Mr. Stretch and the Stolen Fortune | 249228 | [249228-mr-stretch-and-the-stolen-fortune.json](./249228-mr-stretch-and-the-stolen-fortune.json) |
