@@ -17982,6 +17982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monstania | 42486 | [42486-monstania.json](./42486-monstania.json) |
 | Monstapals | 106482 | [106482-monstapals.json](./106482-monstapals.json) |
 | MonStar | 193971 | [193971-monstar.json](./193971-monstar.json) |
+| Monstarium | 432643 | [432643-monstarium.json](./432643-monstarium.json) |
 | MonStars: Karaoke Party | 404532 | [404532-monstars-karaoke-party.json](./404532-monstars-karaoke-party.json) |
 | Monsteca Corral | 67095 | [67095-monsteca-corral.json](./67095-monsteca-corral.json) |
 | Monster | 137772 | [137772-monster.json](./137772-monster.json) |
