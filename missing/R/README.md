@@ -5531,6 +5531,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relaxjong | 368677 | [368677-relaxjong.json](./368677-relaxjong.json) |
 | Relay | 179989 | [179989-relay.json](./179989-relay.json) |
 | Relay | 376814 | [376814-relay.json](./376814-relay.json) |
+| Relay (Kari) | 413061 | [413061-relay-kari.json](./413061-relay-kari.json) |
 | RelayCars | 113521 | [113521-relaycars.json](./113521-relaycars.json) |
 | Relayer | 113594 | [113594-relayer.json](./113594-relayer.json) |
 | Relayer Advanced | 221481 | [221481-relayer-advanced.json](./221481-relayer-advanced.json) |
@@ -10689,6 +10690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock Paper Everything | 312010 | [312010-rock-paper-everything.json](./312010-rock-paper-everything.json) |
 | Rock Paper Kill | 412545 | [412545-rock-paper-kill.json](./412545-rock-paper-kill.json) |
 | Rock Paper Scissors 2! | 178621 | [178621-rock-paper-scissors-2.json](./178621-rock-paper-scissors-2.json) |
+| Rock Paper Scissors Boom | 412487 | [412487-rock-paper-scissors-boom.json](./412487-rock-paper-scissors-boom.json) |
 | Rock Paper Scissors Champion | 33322 | [33322-rock-paper-scissors-champion.json](./33322-rock-paper-scissors-champion.json) |
 | Rock Paper Scissors Party | 391732 | [391732-rock-paper-scissors-party.json](./391732-rock-paper-scissors-party.json) |
 | Rock Paper Scissors Ultimate | 217440 | [217440-rock-paper-scissors-ultimate.json](./217440-rock-paper-scissors-ultimate.json) |
