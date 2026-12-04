@@ -898,6 +898,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kanojo ha Boku ni Kietehoshii | 221588 | [221588-kanojo-ha-boku-ni-kietehoshii.json](./221588-kanojo-ha-boku-ni-kietehoshii.json) |
 | Kanojo ha Ira-ira Jirai Girl | 251613 | [251613-kanojo-ha-ira-ira-jirai-girl.json](./251613-kanojo-ha-ira-ira-jirai-girl.json) |
 | Kanojo ha Sensei no Model | 97697 | [97697-kanojo-ha-sensei-no-model.json](./97697-kanojo-ha-sensei-no-model.json) |
+| Kanojo ha Toki no Neji wo Gyakumuki ni Mawashita | 396627 | [396627-kanojo-ha-toki-no-neji-wo-gyakumuki-ni-mawashita.json](./396627-kanojo-ha-toki-no-neji-wo-gyakumuki-ni-mawashita.json) |
 | Kanojo no Imouto no Azato Yuuwaku: Junai Nante Gomi desu yo Senpai | 414276 | [414276-kanojo-no-imouto-no-azato-yuuwaku-junai-nante-gomi-desu-yo-senpai.json](./414276-kanojo-no-imouto-no-azato-yuuwaku-junai-nante-gomi-desu-yo-senpai.json) |
 | Kanojo no Negau Koto. Boku no Omou Koto | 112528 | [112528-kanojo-no-negau-koto-boku-no-omou-koto.json](./112528-kanojo-no-negau-koto-boku-no-omou-koto.json) |
 | Kanojo no Seiiki | 59879 | [59879-kanojo-no-seiiki.json](./59879-kanojo-no-seiiki.json) |
@@ -2979,6 +2980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kill the Witch | 291098 | [291098-kill-the-witch.json](./291098-kill-the-witch.json) |
 | Kill Them All | 345399 | [345399-kill-them-all.json](./345399-kill-them-all.json) |
 | Kill Them With Cuteness | 152863 | [152863-kill-them-with-cuteness.json](./152863-kill-them-with-cuteness.json) |
+| Kill Thy Neighbor | 397360 | [397360-kill-thy-neighbor.json](./397360-kill-thy-neighbor.json) |
 | Kill Tiger | 113538 | [113538-kill-tiger.json](./113538-kill-tiger.json) |
 | Kill to Live | 187405 | [187405-kill-to-live.json](./187405-kill-to-live.json) |
 | Kill to Survive | 235167 | [235167-kill-to-survive.json](./235167-kill-to-survive.json) |
@@ -5584,6 +5586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Know Your Ánima | 425013 | [425013-know-your-anima.json](./425013-know-your-anima.json) |
 | Know Your Friends | 60627 | [60627-know-your-friends.json](./60627-know-your-friends.json) |
 | Know Your Limits | 272248 | [272248-know-your-limits.json](./272248-know-your-limits.json) |
+| Know Your Nemesis | 396064 | [396064-know-your-nemesis.json](./396064-know-your-nemesis.json) |
 | Knowledge | 410931 | [410931-knowledge.json](./410931-knowledge.json) |
 | Knowledge Challenge | 204278 | [204278-knowledge-challenge.json](./204278-knowledge-challenge.json) |
 | Knowledge Domination | 301239 | [301239-knowledge-domination.json](./301239-knowledge-domination.json) |
@@ -7471,6 +7474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyuukyoku Tiger II Plus | 66146 | [66146-kyuukyoku-tiger-ii-plus.json](./66146-kyuukyoku-tiger-ii-plus.json) |
 | Kyuukyuu Enshi | 411330 | [411330-kyuukyuu-enshi.json](./411330-kyuukyuu-enshi.json) |
 | Kyuukyuu Sosei | 108134 | [108134-kyuukyuu-sosei.json](./108134-kyuukyuu-sosei.json) |
+| Kyuusei Megalomania | 396939 | [396939-kyuusei-megalomania.json](./396939-kyuusei-megalomania.json) |
 | Kyuusei Senjutsu Niyoru Heisei Kaiun Koyomi | 268510 | [268510-kyuusei-senjutsu-niyoru-heisei-kaiun-koyomi.json](./268510-kyuusei-senjutsu-niyoru-heisei-kaiun-koyomi.json) |
 | Kyuutenkai: Fantasic Pinball | 71332 | [71332-kyuutenkai-fantasic-pinball.json](./71332-kyuutenkai-fantasic-pinball.json) |
 | Kyuuyaku Megami Tensei | 23880 | [23880-kyuuyaku-megami-tensei.json](./23880-kyuuyaku-megami-tensei.json) |
