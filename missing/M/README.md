@@ -3916,6 +3916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marathon: Red | 153809 | [153809-marathon-red.json](./153809-marathon-red.json) |
 | Marathon: Resurrection | 256152 | [256152-marathon-resurrection.json](./256152-marathon-resurrection.json) |
 | Marathon: Rubicon X | 140942 | [140942-marathon-rubicon-x.json](./140942-marathon-rubicon-x.json) |
+| Marathon: Season 1 - Death Is the First Step | 412368 | [412368-marathon-season-1-death-is-the-first-step.json](./412368-marathon-season-1-death-is-the-first-step.json) |
 | Marathon: Season 2 - Nightfall | 404051 | [404051-marathon-season-2-nightfall.json](./404051-marathon-season-2-nightfall.json) |
 | Marathon: Symbiosis | 429131 | [429131-marathon-symbiosis.json](./429131-marathon-symbiosis.json) |
 | Maratoma do Faustão | 242648 | [242648-maratoma-do-faustao.json](./242648-maratoma-do-faustao.json) |
@@ -5825,6 +5826,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Massmouthmas | 294516 | [294516-massmouthmas.json](./294516-massmouthmas.json) |
 | Mastaba Snoopy | 221788 | [221788-mastaba-snoopy.json](./221788-mastaba-snoopy.json) |
 | Mastema: Out of Hell | 29424 | [29424-mastema-out-of-hell.json](./29424-mastema-out-of-hell.json) |
+| Master 13: Tien Len | 411702 | [411702-master-13-tien-len.json](./411702-master-13-tien-len.json) |
 | Master Alchemist Simulator | 396522 | [396522-master-alchemist-simulator.json](./396522-master-alchemist-simulator.json) |
 | Master Archer | 185544 | [185544-master-archer.json](./185544-master-archer.json) |
 | Master Arena | 97280 | [97280-master-arena.json](./97280-master-arena.json) |
@@ -14239,6 +14241,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Armored Paws | 299217 | [299217-minecraft-armored-paws.json](./299217-minecraft-armored-paws.json) |
 | Minecraft: Armored Paws | 299218 | [299218-minecraft-armored-paws.json](./299218-minecraft-armored-paws.json) |
 | Minecraft: Astronaut Training Center | 316751 | [316751-minecraft-astronaut-training-center.json](./316751-minecraft-astronaut-training-center.json) |
+| Minecraft: Authentic Adventure | 412733 | [412733-minecraft-authentic-adventure.json](./412733-minecraft-authentic-adventure.json) |
 | Minecraft: Avatar Legends | 254268 | [254268-minecraft-avatar-legends.json](./254268-minecraft-avatar-legends.json) |
 | Minecraft: Batman | 254266 | [254266-minecraft-batman.json](./254266-minecraft-batman.json) |
 | Minecraft: Battle and Beasts Skin Pack | 322958 | [322958-minecraft-battle-and-beasts-skin-pack.json](./322958-minecraft-battle-and-beasts-skin-pack.json) |
@@ -14681,6 +14684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Blaster | 175611 | [175611-mini-blaster.json](./175611-mini-blaster.json) |
 | Mini Blocks | 414523 | [414523-mini-blocks.json](./414523-mini-blocks.json) |
 | Mini Boxing | 243721 | [243721-mini-boxing.json](./243721-mini-boxing.json) |
+| Mini Bubbles | 412423 | [412423-mini-bubbles.json](./412423-mini-bubbles.json) |
 | Mini Car Coin Collector | 390609 | [390609-mini-car-coin-collector.json](./390609-mini-car-coin-collector.json) |
 | Mini Car Money Chase | 156768 | [156768-mini-car-money-chase.json](./156768-mini-car-money-chase.json) |
 | Mini Car Racing | 109100 | [109100-mini-car-racing.json](./109100-mini-car-racing.json) |
@@ -14729,6 +14733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Fighter | 359192 | [359192-mini-fighter.json](./359192-mini-fighter.json) |
 | Mini Fighters: Quest & Battle | 378404 | [378404-mini-fighters-quest-and-battle.json](./378404-mini-fighters-quest-and-battle.json) |
 | Mini Fish | 61482 | [61482-mini-fish.json](./61482-mini-fish.json) |
+| Mini Flips | 412329 | [412329-mini-flips.json](./412329-mini-flips.json) |
 | Mini Football | 322563 | [322563-mini-football.json](./322563-mini-football.json) |
 | Mini Football Cup | 334101 | [334101-mini-football-cup.json](./334101-mini-football-cup.json) |
 | Mini Football Legends | 405195 | [405195-mini-football-legends.json](./405195-mini-football-legends.json) |
