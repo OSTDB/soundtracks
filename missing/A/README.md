@@ -677,6 +677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Great Hunger | 303120 | [303120-a-great-hunger.json](./303120-a-great-hunger.json) |
 | A Grim Chase | 407948 | [407948-a-grim-chase.json](./407948-a-grim-chase.json) |
 | A Grim Granny | 407959 | [407959-a-grim-granny.json](./407959-a-grim-granny.json) |
+| A Grim Love Tale | 407929 | [407929-a-grim-love-tale.json](./407929-a-grim-love-tale.json) |
 | A Grim Tale of Vices | 115389 | [115389-a-grim-tale-of-vices.json](./115389-a-grim-tale-of-vices.json) |
 | A group of beauties surrounded me | 278176 | [278176-a-group-of-beauties-surrounded-me.json](./278176-a-group-of-beauties-surrounded-me.json) |
 | A Growing Adventure | 305129 | [305129-a-growing-adventure.json](./305129-a-growing-adventure.json) |
@@ -2113,6 +2114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aaaaxy | 249319 | [249319-aaaaxy.json](./249319-aaaaxy.json) |
 | Aaahh!!! Real Monsters | 5339 | [5339-aaahh-real-monsters.json](./5339-aaahh-real-monsters.json) |
 | Aaargh! | 11883 | [11883-aaargh.json](./11883-aaargh.json) |
+| Aaargh! Condor | 407085 | [407085-aaargh-condor.json](./407085-aaargh-condor.json) |
 | Aaargh! Condor | 71679 | [71679-aaargh-condor.json](./71679-aaargh-condor.json) |
 | Aaarghpocalypse | 273874 | [273874-aaarghpocalypse.json](./273874-aaarghpocalypse.json) |
 | Aaattack | 396993 | [396993-aaattack.json](./396993-aaattack.json) |
@@ -2342,9 +2344,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abenteuer Weltraum | 123246 | [123246-abenteuer-weltraum.json](./123246-abenteuer-weltraum.json) |
 | Abermore | 191621 | [191621-abermore.json](./191621-abermore.json) |
 | Aberoth | 35662 | [35662-aberoth.json](./35662-aberoth.json) |
+| Aberrant | 408183 | [408183-aberrant.json](./408183-aberrant.json) |
 | Aberrant Domain: Fog City | 420951 | [420951-aberrant-domain-fog-city.json](./420951-aberrant-domain-fog-city.json) |
 | Aberrant Nights | 304671 | [304671-aberrant-nights.json](./304671-aberrant-nights.json) |
 | Aberrant Rift | 214241 | [214241-aberrant-rift.json](./214241-aberrant-rift.json) |
+| Aberrant2 | 408451 | [408451-aberrant2.json](./408451-aberrant2.json) |
 | Aberrate Inc. | 377431 | [377431-aberrate-inc.json](./377431-aberrate-inc.json) |
 | Aberration | 187259 | [187259-aberration.json](./187259-aberration.json) |
 | Aberration Analyst | 167393 | [167393-aberration-analyst.json](./167393-aberration-analyst.json) |
@@ -3269,6 +3273,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AceSpeeder2 | 248369 | [248369-acespeeder2.json](./248369-acespeeder2.json) |
 | AceSpeeder3 | 104910 | [104910-acespeeder3.json](./104910-acespeeder3.json) |
 | AceSurvivor | 379465 | [379465-acesurvivor.json](./379465-acesurvivor.json) |
+| Acey Deucy | 408426 | [408426-acey-deucy.json](./408426-acey-deucy.json) |
+| Acey Duecey | 409053 | [409053-acey-duecey.json](./409053-acey-duecey.json) |
 | Achaea, Dreams of Divine Lands | 11820 | [11820-achaea-dreams-of-divine-lands.json](./11820-achaea-dreams-of-divine-lands.json) |
 | Achaem | 104680 | [104680-achaem.json](./104680-achaem.json) |
 | Achar Chronicles: Oblitus | 58068 | [58068-achar-chronicles-oblitus.json](./58068-achar-chronicles-oblitus.json) |
@@ -8855,6 +8861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Stars Racing Cup | 81591 | [81591-all-stars-racing-cup.json](./81591-all-stars-racing-cup.json) |
 | All Stars Racing Jumper | 252934 | [252934-all-stars-racing-jumper.json](./252934-all-stars-racing-jumper.json) |
 | All strings attached | 177677 | [177677-all-strings-attached.json](./177677-all-strings-attached.json) |
+| All Super Robot Wars Electronic Encyclopedia | 408406 | [408406-all-super-robot-wars-electronic-encyclopedia.json](./408406-all-super-robot-wars-electronic-encyclopedia.json) |
 | All Systems Dance | 305067 | [305067-all-systems-dance.json](./305067-all-systems-dance.json) |
 | All Systems Operational | 121541 | [121541-all-systems-operational.json](./121541-all-systems-operational.json) |
 | All that Glitters | 336600 | [336600-all-that-glitters.json](./336600-all-that-glitters.json) |
@@ -11561,6 +11568,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Birds Hatchery Island | 280801 | [280801-angry-birds-hatchery-island.json](./280801-angry-birds-hatchery-island.json) |
 | Angry Birds Heikki | 408794 | [408794-angry-birds-heikki.json](./408794-angry-birds-heikki.json) |
 | Angry Birds Hot Wheels Smashup | 195093 | [195093-angry-birds-hot-wheels-smashup.json](./195093-angry-birds-hot-wheels-smashup.json) |
+| Angry Birds in the Hunt for the Golden Pistachio | 408798 | [408798-angry-birds-in-the-hunt-for-the-golden-pistachio.json](./408798-angry-birds-in-the-hunt-for-the-golden-pistachio.json) |
 | Angry Birds in Ultrabook Adventure | 408781 | [408781-angry-birds-in-ultrabook-adventure.json](./408781-angry-birds-in-ultrabook-adventure.json) |
 | Angry Birds Journey | 185229 | [185229-angry-birds-journey.json](./185229-angry-birds-journey.json) |
 | Angry Birds Kingdom | 240247 | [240247-angry-birds-kingdom.json](./240247-angry-birds-kingdom.json) |
@@ -11759,6 +11767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animahjong V3 | 412128 | [412128-animahjong-v3.json](./412128-animahjong-v3.json) |
 | Animahjong X | 331189 | [331189-animahjong-x.json](./331189-animahjong-x.json) |
 | Animal | 2309 | [2309-animal.json](./2309-animal.json) |
+| Animal | 409058 | [409058-animal.json](./409058-animal.json) |
 | Animal Academy | 237806 | [237806-animal-academy.json](./237806-animal-academy.json) |
 | Animal Across: Afrika | 236964 | [236964-animal-across-afrika.json](./236964-animal-across-afrika.json) |
 | Animal Adventure | 337813 | [337813-animal-adventure.json](./337813-animal-adventure.json) |
@@ -21242,6 +21251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Awareness | 244880 | [244880-awareness.json](./244880-awareness.json) |
 | Awareness Rooms | 19751 | [19751-awareness-rooms.json](./19751-awareness-rooms.json) |
 | Awareness Test: The Robot Bar | 179572 | [179572-awareness-test-the-robot-bar.json](./179572-awareness-test-the-robot-bar.json) |
+| Awari | 408428 | [408428-awari.json](./408428-awari.json) |
 | Awari | 56068 | [56068-awari.json](./56068-awari.json) |
 | Away | 137713 | [137713-away.json](./137713-away.json) |
 | Away from beauty | 115077 | [115077-away-from-beauty.json](./115077-away-from-beauty.json) |
