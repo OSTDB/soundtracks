@@ -2317,7 +2317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unearthed | 323765 | [323765-unearthed.json](./323765-unearthed.json) |
 | Unearthed | 75400 | [75400-unearthed.json](./75400-unearthed.json) |
 | Unearthed Arsenal | 80237 | [80237-unearthed-arsenal.json](./80237-unearthed-arsenal.json) |
-| Unearthed Inc: The Lost Temple | 30644 | [30644-unearthed-inc-the-lost-temple.json](./30644-unearthed-inc-the-lost-temple.json) |
 | Unearthed Memoirs | 419094 | [419094-unearthed-memoirs.json](./419094-unearthed-memoirs.json) |
 | Unearthed VR | 293379 | [293379-unearthed-vr.json](./293379-unearthed-vr.json) |
 | Unearthed: Trail of Ibn Battuta - Episode 1: Gold Edition | 30256 | [30256-unearthed-trail-of-ibn-battuta-episode-1-gold-edition.json](./30256-unearthed-trail-of-ibn-battuta-episode-1-gold-edition.json) |
@@ -2405,7 +2404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unforgettable You | 147231 | [147231-unforgettable-you.json](./147231-unforgettable-you.json) |
 | Unforgivable | 341116 | [341116-unforgivable.json](./341116-unforgivable.json) |
 | Unforgivable? | 325966 | [325966-unforgivable.json](./325966-unforgivable.json) |
-| Unforgiven VR | 30870 | [30870-unforgiven-vr.json](./30870-unforgiven-vr.json) |
 | Unforgiven: Carry The Pain | 242498 | [242498-unforgiven-carry-the-pain.json](./242498-unforgiven-carry-the-pain.json) |
 | Unforgiven: Shattered Souls | 139357 | [139357-unforgiven-shattered-souls.json](./139357-unforgiven-shattered-souls.json) |
 | Unforgiven: Shattered Souls Portable | 139358 | [139358-unforgiven-shattered-souls-portable.json](./139358-unforgiven-shattered-souls-portable.json) |
@@ -2452,7 +2450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unhallowed: The Cabin | 96235 | [96235-unhallowed-the-cabin.json](./96235-unhallowed-the-cabin.json) |
 | Unhappening | 397909 | [397909-unhappening.json](./397909-unhappening.json) |
 | Unhappy Cinderella | 257186 | [257186-unhappy-cinderella.json](./257186-unhappy-cinderella.json) |
-| Unhappy Ever After | 30617 | [30617-unhappy-ever-after.json](./30617-unhappy-ever-after.json) |
 | Unhappy Ever After: Blood Tales | 170692 | [170692-unhappy-ever-after-blood-tales.json](./170692-unhappy-ever-after-blood-tales.json) |
 | Unhappy Hour | 197106 | [197106-unhappy-hour.json](./197106-unhappy-hour.json) |
 | UnHappy Place | 213781 | [213781-unhappy-place.json](./213781-unhappy-place.json) |
