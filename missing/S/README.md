@@ -14109,6 +14109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skeleton+ | 79512 | [79512-skeleton.json](./79512-skeleton.json) |
 | Skeletons | 207431 | [207431-skeletons.json](./207431-skeletons.json) |
 | Skeletons and Skulls | 232237 | [232237-skeletons-and-skulls.json](./232237-skeletons-and-skulls.json) |
+| Skeletons Go Through Walls | 408081 | [408081-skeletons-go-through-walls.json](./408081-skeletons-go-through-walls.json) |
 | Skeletons Uprising | 265153 | [265153-skeletons-uprising.json](./265153-skeletons-uprising.json) |
 | Skeletons vs Nadia | 203756 | [203756-skeletons-vs-nadia.json](./203756-skeletons-vs-nadia.json) |
 | Skeletoon: Forgotten Memories | 170621 | [170621-skeletoon-forgotten-memories.json](./170621-skeletoon-forgotten-memories.json) |
@@ -15187,6 +15188,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slalom | 14589 | [14589-slalom.json](./14589-slalom.json) |
 | Slalom | 245138 | [245138-slalom.json](./245138-slalom.json) |
 | Slalom | 378177 | [378177-slalom.json](./378177-slalom.json) |
+| Slalom | 409052 | [409052-slalom.json](./409052-slalom.json) |
 | Slam | 407639 | [407639-slam.json](./407639-slam.json) |
 | Slam 'n Jam '96 Featuring Magic & Kareem | 44904 | [44904-slam-n-jam-96-featuring-magic-and-kareem.json](./44904-slam-n-jam-96-featuring-magic-and-kareem.json) |
 | Slam 'n Jam 95 | 39017 | [39017-slam-n-jam-95.json](./39017-slam-n-jam-95.json) |
@@ -16315,6 +16317,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slotpark | 360765 | [360765-slotpark.json](./360765-slotpark.json) |
 | Slotracers VR | 144007 | [144007-slotracers-vr.json](./144007-slotracers-vr.json) |
 | Slots | 287558 | [287558-slots.json](./287558-slots.json) |
+| Slots | 408663 | [408663-slots.json](./408663-slots.json) |
 | Slots - Pharaoh's Riches | 85386 | [85386-slots-pharaohs-riches.json](./85386-slots-pharaohs-riches.json) |
 | Slots & Daggers | 356904 | [356904-slots-and-daggers.json](./356904-slots-and-daggers.json) |
 | Slots & Diapers | 392541 | [392541-slots-and-diapers.json](./392541-slots-and-diapers.json) |
@@ -19340,6 +19343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitaire Card Game Classic | 89621 | [89621-solitaire-card-game-classic.json](./89621-solitaire-card-game-classic.json) |
 | Solitaire Card Games | 147883 | [147883-solitaire-card-games.json](./147883-solitaire-card-games.json) |
 | Solitaire Central | 384790 | [384790-solitaire-central.json](./384790-solitaire-central.json) |
+| Solitaire Checker Puzzle | 409062 | [409062-solitaire-checker-puzzle.json](./409062-solitaire-checker-puzzle.json) |
 | Solitaire Chronicles: Wild Guns | 179278 | [179278-solitaire-chronicles-wild-guns.json](./179278-solitaire-chronicles-wild-guns.json) |
 | Solitaire City Classic | 99103 | [99103-solitaire-city-classic.json](./99103-solitaire-city-classic.json) |
 | Solitaire Classic | 277564 | [277564-solitaire-classic.json](./277564-solitaire-classic.json) |
@@ -25174,6 +25178,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider-Man and the X-Men in Arcade's Revenge | 4389 | [4389-spider-man-and-the-x-men-in-arcades-revenge.json](./4389-spider-man-and-the-x-men-in-arcades-revenge.json) |
 | Spider-Man and Venom: Maximum Carnage | 18125 | [18125-spider-man-and-venom-maximum-carnage.json](./18125-spider-man-and-venom-maximum-carnage.json) |
 | Spider-Man Cartoon Maker | 63702 | [63702-spider-man-cartoon-maker.json](./63702-spider-man-cartoon-maker.json) |
+| Spider-Man Super TV Air Jet | 407620 | [407620-spider-man-super-tv-air-jet.json](./407620-spider-man-super-tv-air-jet.json) |
 | Spider-Man Ultimate Avenger | 383437 | [383437-spider-man-ultimate-avenger.json](./383437-spider-man-ultimate-avenger.json) |
 | Spider-Man vs. Doc Ock | 23542 | [23542-spider-man-vs-doc-ock.json](./23542-spider-man-vs-doc-ock.json) |
 | Spider-Man: 001 - Character: Spider-Man | 363267 | [363267-spider-man-001-character-spider-man.json](./363267-spider-man-001-character-spider-man.json) |
@@ -26072,6 +26077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Battle for Bikini Bottom Deluxe | 358255 | [358255-spongebob-squarepants-battle-for-bikini-bottom-deluxe.json](./358255-spongebob-squarepants-battle-for-bikini-bottom-deluxe.json) |
 | SpongeBob SquarePants: Bikini Bottom 500 | 220117 | [220117-spongebob-squarepants-bikini-bottom-500.json](./220117-spongebob-squarepants-bikini-bottom-500.json) |
 | SpongeBob SquarePants: Bikini Bottom Bust Up | 403626 | [403626-spongebob-squarepants-bikini-bottom-bust-up.json](./403626-spongebob-squarepants-bikini-bottom-bust-up.json) |
+| SpongeBob SquarePants: Bikini Bottom Carnival | 404244 | [404244-spongebob-squarepants-bikini-bottom-carnival.json](./404244-spongebob-squarepants-bikini-bottom-carnival.json) |
 | SpongeBob SquarePants: Bikini Bottom Chess | 148224 | [148224-spongebob-squarepants-bikini-bottom-chess.json](./148224-spongebob-squarepants-bikini-bottom-chess.json) |
 | SpongeBob SquarePants: Bundle | 286514 | [286514-spongebob-squarepants-bundle.json](./286514-spongebob-squarepants-bundle.json) |
 | SpongeBob SquarePants: Chop Chef | 396173 | [396173-spongebob-squarepants-chop-chef.json](./396173-spongebob-squarepants-chop-chef.json) |
@@ -26353,6 +26359,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sport & Fun: Swimming: Definitive Edition | 256635 | [256635-sport-and-fun-swimming-definitive-edition.json](./256635-sport-and-fun-swimming-definitive-edition.json) |
 | Sport 1 Live: Duel | 17397 | [17397-sport-1-live-duel.json](./17397-sport-1-live-duel.json) |
 | Sport 10 Pack | 131264 | [131264-sport-10-pack.json](./131264-sport-10-pack.json) |
+| Sport Center | 408751 | [408751-sport-center.json](./408751-sport-center.json) |
 | Sport Clubs Collection | 293373 | [293373-sport-clubs-collection.json](./293373-sport-clubs-collection.json) |
 | Sport Freaks | 45906 | [45906-sport-freaks.json](./45906-sport-freaks.json) |
 | Sport Games | 45603 | [45603-sport-games.json](./45603-sport-games.json) |
@@ -32637,6 +32644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Street Fighter X Tekken: Balrog (Swap Costume) | 388827 | [388827-street-fighter-x-tekken-balrog-swap-costume.json](./388827-street-fighter-x-tekken-balrog-swap-costume.json) |
 | Street Fighter X Tekken: Blanka (Swap Costume) | 388838 | [388838-street-fighter-x-tekken-blanka-swap-costume.json](./388838-street-fighter-x-tekken-blanka-swap-costume.json) |
 | Street Fighter X Tekken: Cammy (Swap Costume) | 388545 | [388545-street-fighter-x-tekken-cammy-swap-costume.json](./388545-street-fighter-x-tekken-cammy-swap-costume.json) |
+| Street Fighter X Tekken: Christie (Alternate Costume) | 408820 | [408820-street-fighter-x-tekken-christie-alternate-costume.json](./408820-street-fighter-x-tekken-christie-alternate-costume.json) |
 | Street Fighter X Tekken: Christie (Swap Costume) | 388611 | [388611-street-fighter-x-tekken-christie-swap-costume.json](./388611-street-fighter-x-tekken-christie-swap-costume.json) |
 | Street Fighter X Tekken: Chun-Li (Swap Costume) | 388832 | [388832-street-fighter-x-tekken-chun-li-swap-costume.json](./388832-street-fighter-x-tekken-chun-li-swap-costume.json) |
 | Street Fighter X Tekken: Dhalsim (Swap Costume) | 388524 | [388524-street-fighter-x-tekken-dhalsim-swap-costume.json](./388524-street-fighter-x-tekken-dhalsim-swap-costume.json) |
