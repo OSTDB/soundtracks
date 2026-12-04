@@ -2784,6 +2784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dash Cats | 316936 | [316936-dash-cats.json](./316936-dash-cats.json) |
 | Dash Connect 2 | 368577 | [368577-dash-connect-2.json](./368577-dash-connect-2.json) |
 | Dash Cup Kickers | 190333 | [190333-dash-cup-kickers.json](./190333-dash-cup-kickers.json) |
+| Dash Dash | 407680 | [407680-dash-dash.json](./407680-dash-dash.json) |
 | Dash Dash Attack | 177666 | [177666-dash-dash-attack.json](./177666-dash-dash-attack.json) |
 | Dash Dash Dead | 361455 | [361455-dash-dash-dead.json](./361455-dash-dash-dead.json) |
 | Dash Dash Delivery | 160264 | [160264-dash-dash-delivery.json](./160264-dash-dash-delivery.json) |
@@ -6048,6 +6049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Breath | 259388 | [259388-deep-breath.json](./259388-deep-breath.json) |
 | Deep Breath | 380248 | [380248-deep-breath.json](./380248-deep-breath.json) |
 | Deep Cave | 190273 | [190273-deep-cave.json](./190273-deep-cave.json) |
+| Deep Chalk 4 | 404194 | [404194-deep-chalk-4.json](./404194-deep-chalk-4.json) |
 | Deep Chalk Dive | 123613 | [123613-deep-chalk-dive.json](./123613-deep-chalk-dive.json) |
 | Deep Chalk: First Phase | 404081 | [404081-deep-chalk-first-phase.json](./404081-deep-chalk-first-phase.json) |
 | Deep Chalk: Second Phase | 404175 | [404175-deep-chalk-second-phase.json](./404175-deep-chalk-second-phase.json) |
@@ -8321,6 +8323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desert Fighting | 29318 | [29318-desert-fighting.json](./29318-desert-fighting.json) |
 | Desert Force: Rescue Mission | 259072 | [259072-desert-force-rescue-mission.json](./259072-desert-force-rescue-mission.json) |
 | Desert Fox | 26235 | [26235-desert-fox.json](./26235-desert-fox.json) |
+| Desert Fox | 408189 | [408189-desert-fox.json](./408189-desert-fox.json) |
 | Desert Fox: The Battle of El Alamein | 22261 | [22261-desert-fox-the-battle-of-el-alamein.json](./22261-desert-fox-the-battle-of-el-alamein.json) |
 | Desert Golfing | 22262 | [22262-desert-golfing.json](./22262-desert-golfing.json) |
 | Desert Gun | 18610 | [18610-desert-gun.json](./18610-desert-gun.json) |
@@ -9846,6 +9849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diamond love | 111496 | [111496-diamond-love.json](./111496-diamond-love.json) |
 | Diamond Mind Baseball 8.0 | 94249 | [94249-diamond-mind-baseball-8-0.json](./94249-diamond-mind-baseball-8-0.json) |
 | Diamond Mind Baseball 9 | 23802 | [23802-diamond-mind-baseball-9.json](./23802-diamond-mind-baseball-9.json) |
+| Diamond Mine | 408523 | [408523-diamond-mine.json](./408523-diamond-mine.json) |
 | Diamond Mine | 72531 | [72531-diamond-mine.json](./72531-diamond-mine.json) |
 | Diamond Mine II | 65149 | [65149-diamond-mine-ii.json](./65149-diamond-mine-ii.json) |
 | Diamond Mirage | 151587 | [151587-diamond-mirage.json](./151587-diamond-mirage.json) |
