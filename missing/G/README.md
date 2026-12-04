@@ -7900,6 +7900,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goman: Stuck in the Avici Hell | 214184 | [214184-goman-stuck-in-the-avici-hell.json](./214184-goman-stuck-in-the-avici-hell.json) |
 | Gombo | 277616 | [277616-gombo.json](./277616-gombo.json) |
 | Gomenne Angel: Yokohama Monogatari | 271463 | [271463-gomenne-angel-yokohama-monogatari.json](./271463-gomenne-angel-yokohama-monogatari.json) |
+| Gomesu no Saishuu Kougi | 411531 | [411531-gomesu-no-saishuu-kougi.json](./411531-gomesu-no-saishuu-kougi.json) |
 | Gomi | 360614 | [360614-gomi.json](./360614-gomi.json) |
 | Gomi x Chou Trash x Talk | 350959 | [350959-gomi-x-chou-trash-x-talk.json](./350959-gomi-x-chou-trash-x-talk.json) |
 | Gomiboru | 333017 | [333017-gomiboru.json](./333017-gomiboru.json) |
