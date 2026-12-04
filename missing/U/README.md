@@ -29,7 +29,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | U.A.S | 323196 | [323196-u-a-s.json](./323196-u-a-s.json) |
 | U.B. Funkeys | 66744 | [66744-u-b-funkeys.json](./66744-u-b-funkeys.json) |
 | U.F.F.C: Ultra Fuckin' Fuckable Championship | 411058 | [411058-u-f-f-c-ultra-fuckin-fuckable-championship.json](./411058-u-f-f-c-ultra-fuckin-fuckable-championship.json) |
-| U.F.O: Unfortunately Fortunate Organisms | 29630 | [29630-u-f-o-unfortunately-fortunate-organisms.json](./29630-u-f-o-unfortunately-fortunate-organisms.json) |
 | U.F.O. | 41034 | [41034-u-f-o.json](./41034-u-f-o.json) |
 | U.F.O. K.O. Tower Defense | 152907 | [152907-u-f-o-k-o-tower-defense.json](./152907-u-f-o-k-o-tower-defense.json) |
 | U.F.O. Kamen Yakisoban: Kettler no Kuroi Inbou | 44445 | [44445-u-f-o-kamen-yakisoban-kettler-no-kuroi-inbou.json](./44445-u-f-o-kamen-yakisoban-kettler-no-kuroi-inbou.json) |
@@ -1427,7 +1426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unakis | 338593 | [338593-unakis.json](./338593-unakis.json) |
 | Unaligned | 177480 | [177480-unaligned.json](./177480-unaligned.json) |
 | UnAligned: 21 Days, 27 Maps, Zero Texture Alignment | 383412 | [383412-unaligned-21-days-27-maps-zero-texture-alignment.json](./383412-unaligned-21-days-27-maps-zero-texture-alignment.json) |
-| Unalive | 29969 | [29969-unalive.json](./29969-unalive.json) |
 | Unalive 010 | 247441 | [247441-unalive-010.json](./247441-unalive-010.json) |
 | Unanchored Spaceshooting | 390226 | [390226-unanchored-spaceshooting.json](./390226-unanchored-spaceshooting.json) |
 | Unanimy | 211756 | [211756-unanimy.json](./211756-unanimy.json) |
@@ -1650,7 +1648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncommon Time | 177456 | [177456-uncommon-time.json](./177456-uncommon-time.json) |
 | Uncommon Valor: Campaign for the South Pacific | 69881 | [69881-uncommon-valor-campaign-for-the-south-pacific.json](./69881-uncommon-valor-campaign-for-the-south-pacific.json) |
 | Uncompromising Mode | 294684 | [294684-uncompromising-mode.json](./294684-uncompromising-mode.json) |
-| Uncompromising Trash | 29570 | [29570-uncompromising-trash.json](./29570-uncompromising-trash.json) |
 | Unconditional Fate's Season 1 Wrap Up! | 300001 | [300001-unconditional-fates-season-1-wrap-up.json](./300001-unconditional-fates-season-1-wrap-up.json) |
 | Unconquered Castle | 109632 | [109632-unconquered-castle.json](./109632-unconquered-castle.json) |
 | Uncontained | 270305 | [270305-uncontained.json](./270305-uncontained.json) |
@@ -2346,7 +2343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unexpected 2 | 420182 | [420182-unexpected-2.json](./420182-unexpected-2.json) |
 | Unexpected Circumstances | 108007 | [108007-unexpected-circumstances.json](./108007-unexpected-circumstances.json) |
 | Unexpected Consequences | 268218 | [268218-unexpected-consequences.json](./268218-unexpected-consequences.json) |
-| Unexpected Day | 29553 | [29553-unexpected-day.json](./29553-unexpected-day.json) |
 | Unexpected End | 75807 | [75807-unexpected-end.json](./75807-unexpected-end.json) |
 | Unexpected Futa Corruption | 236123 | [236123-unexpected-futa-corruption.json](./236123-unexpected-futa-corruption.json) |
 | Unexpected Journey | 103613 | [103613-unexpected-journey.json](./103613-unexpected-journey.json) |
