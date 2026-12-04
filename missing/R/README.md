@@ -4331,7 +4331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Baron / Panzer Attack | 169267 | [169267-red-baron-panzer-attack.json](./169267-red-baron-panzer-attack.json) |
 | Red Baron 3D | 50124 | [50124-red-baron-3d.json](./50124-red-baron-3d.json) |
 | Red Baron History | 9411 | [9411-red-baron-history.json](./9411-red-baron-history.json) |
-| Red Baron Pack | 30255 | [30255-red-baron-pack.json](./30255-red-baron-pack.json) |
 | Red Baron Squadron | 209253 | [209253-red-baron-squadron.json](./209253-red-baron-squadron.json) |
 | Red Baron: Mission Builder | 9224 | [9224-red-baron-mission-builder.json](./9224-red-baron-mission-builder.json) |
 | Red Barrels Go Boom | 268250 | [268250-red-barrels-go-boom.json](./268250-red-barrels-go-boom.json) |
@@ -5508,7 +5507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relax Scramble: Endless Word Puzzle | 357992 | [357992-relax-scramble-endless-word-puzzle.json](./357992-relax-scramble-endless-word-puzzle.json) |
 | Relax Simulator | 129359 | [129359-relax-simulator.json](./129359-relax-simulator.json) |
 | Relax: Mow Some Grass | 180178 | [180178-relax-mow-some-grass.json](./180178-relax-mow-some-grass.json) |
-| Relaxation balls | 30765 | [30765-relaxation-balls.json](./30765-relaxation-balls.json) |
 | Relaxe | 346928 | [346928-relaxe.json](./346928-relaxe.json) |
 | Relaxicon | 90833 | [90833-relaxicon.json](./90833-relaxicon.json) |
 | Relaxing Art Bundle | 231052 | [231052-relaxing-art-bundle.json](./231052-relaxing-art-bundle.json) |
@@ -5903,6 +5901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rendering Ranger: R2 - Rewind | 203774 | [203774-rendering-ranger-r2-rewind.json](./203774-rendering-ranger-r2-rewind.json) |
 | RenderOrgan | 150221 | [150221-renderorgan.json](./150221-renderorgan.json) |
 | Rendezvous | 144977 | [144977-rendezvous.json](./144977-rendezvous.json) |
+| Rendezvous | 394872 | [394872-rendezvous.json](./394872-rendezvous.json) |
 | Rendezvous Delano | 323295 | [323295-rendezvous-delano.json](./323295-rendezvous-delano.json) |
 | Rendezvous with a Stranger Girl | 57623 | [57623-rendezvous-with-a-stranger-girl.json](./57623-rendezvous-with-a-stranger-girl.json) |
 | Rendezvous With Rama | 24670 | [24670-rendezvous-with-rama.json](./24670-rendezvous-with-rama.json) |
@@ -6124,7 +6123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reptile Silhouette | 361344 | [361344-reptile-silhouette.json](./361344-reptile-silhouette.json) |
 | Reptiles: In Hunt | 105171 | [105171-reptiles-in-hunt.json](./105171-reptiles-in-hunt.json) |
 | Reptilian Rising | 153846 | [153846-reptilian-rising.json](./153846-reptilian-rising.json) |
-| Reptilians Must Die! | 30509 | [30509-reptilians-must-die.json](./30509-reptilians-must-die.json) |
 | Reptillian Rebellion | 123610 | [123610-reptillian-rebellion.json](./123610-reptillian-rebellion.json) |
 | Reptiloids 2 | 334831 | [334831-reptiloids-2.json](./334831-reptiloids-2.json) |
 | Reptomom | 113807 | [113807-reptomom.json](./113807-reptomom.json) |
@@ -6331,7 +6329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rescue Troopers | 190901 | [190901-rescue-troopers.json](./190901-rescue-troopers.json) |
 | Rescue Wings | 308172 | [308172-rescue-wings.json](./308172-rescue-wings.json) |
 | Rescue Yoshi! | 227655 | [227655-rescue-yoshi.json](./227655-rescue-yoshi.json) |
-| Rescue your chickens | 30672 | [30672-rescue-your-chickens.json](./30672-rescue-your-chickens.json) |
 | Rescue Zone | 138616 | [138616-rescue-zone.json](./138616-rescue-zone.json) |
 | Rescue: Everyday Heroes | 16690 | [16690-rescue-everyday-heroes.json](./16690-rescue-everyday-heroes.json) |
 | Rescue: Heroes in Action | 76718 | [76718-rescue-heroes-in-action.json](./76718-rescue-heroes-in-action.json) |
@@ -8399,7 +8396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rider's Spirits | 38214 | [38214-riders-spirits.json](./38214-riders-spirits.json) |
 | Rider's World: I Want to Ride! | 163942 | [163942-riders-world-i-want-to-ride.json](./163942-riders-world-i-want-to-ride.json) |
 | Riders 2491 | 158706 | [158706-riders-2491.json](./158706-riders-2491.json) |
-| Riders of Asgard | 30618 | [30618-riders-of-asgard.json](./30618-riders-of-asgard.json) |
 | Riders of Asgard: Deluxe Edition | 53508 | [53508-riders-of-asgard-deluxe-edition.json](./53508-riders-of-asgard-deluxe-edition.json) |
 | Riders of Icarus | 19012 | [19012-riders-of-icarus.json](./19012-riders-of-icarus.json) |
 | Riders of Rhea | 182645 | [182645-riders-of-rhea.json](./182645-riders-of-rhea.json) |
@@ -10316,7 +10312,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot Chase | 106149 | [106149-robot-chase.json](./106149-robot-chase.json) |
 | Robot City | 165250 | [165250-robot-city.json](./165250-robot-city.json) |
 | Robot City | 47287 | [47287-robot-city.json](./47287-robot-city.json) |
-| Robot City Stadium | 30528 | [30528-robot-city-stadium.json](./30528-robot-city-stadium.json) |
 | Robot Clash Run | 233113 | [233113-robot-clash-run.json](./233113-robot-clash-run.json) |
 | Robot Daycare | 136019 | [136019-robot-daycare.json](./136019-robot-daycare.json) |
 | Robot Detective | 370735 | [370735-robot-detective.json](./370735-robot-detective.json) |
@@ -13397,7 +13392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RPG Developer Bakin | 228016 | [228016-rpg-developer-bakin.json](./228016-rpg-developer-bakin.json) |
 | RPG Dice: Heroes of Whitestone | 188294 | [188294-rpg-dice-heroes-of-whitestone.json](./188294-rpg-dice-heroes-of-whitestone.json) |
 | RPG Driver | 126560 | [126560-rpg-driver.json](./126560-rpg-driver.json) |
-| RPG Fighter League | 30700 | [30700-rpg-fighter-league.json](./30700-rpg-fighter-league.json) |
 | RPG Fitness VR | 388900 | [388900-rpg-fitness-vr.json](./388900-rpg-fitness-vr.json) |
 | RPG Golf with Vampires | 263759 | [263759-rpg-golf-with-vampires.json](./263759-rpg-golf-with-vampires.json) |
 | RPG Idle | 169796 | [169796-rpg-idle.json](./169796-rpg-idle.json) |
@@ -13900,7 +13894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rule the Waves 3: Expanded Battles | 324928 | [324928-rule-the-waves-3-expanded-battles.json](./324928-rule-the-waves-3-expanded-battles.json) |
 | Rule the Waves II | 147020 | [147020-rule-the-waves-ii.json](./147020-rule-the-waves-ii.json) |
 | Rule the World in Peace | 53559 | [53559-rule-the-world-in-peace.json](./53559-rule-the-world-in-peace.json) |
-| Rule Your School | 30165 | [30165-rule-your-school.json](./30165-rule-your-school.json) |
 | Rule: After Waking Up, Please Don't Call Me | 415848 | [415848-rule-after-waking-up-please-dont-call-me.json](./415848-rule-after-waking-up-please-dont-call-me.json) |
 | Rule34dle | 361573 | [361573-rule34dle.json](./361573-rule34dle.json) |
 | Rulebound | 413492 | [413492-rulebound.json](./413492-rulebound.json) |
