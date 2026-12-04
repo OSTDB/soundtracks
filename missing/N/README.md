@@ -5141,6 +5141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightflite | 98957 | [98957-nightflite.json](./98957-nightflite.json) |
 | Nightgate | 57737 | [57737-nightgate.json](./57737-nightgate.json) |
 | NightGhast | 293366 | [293366-nightghast.json](./293366-nightghast.json) |
+| Nightglass Works | 432943 | [432943-nightglass-works.json](./432943-nightglass-works.json) |
 | Nighthaw-X3000 | 29181 | [29181-nighthaw-x3000.json](./29181-nighthaw-x3000.json) |
 | Nighthawk | 334329 | [334329-nighthawk.json](./334329-nighthawk.json) |
 | NightHawk F-117A Stealth Fighter 2.0 | 10292 | [10292-nighthawk-f-117a-stealth-fighter-2-0.json](./10292-nighthawk-f-117a-stealth-fighter-2-0.json) |
