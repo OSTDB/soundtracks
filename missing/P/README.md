@@ -1860,6 +1860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper Dominoes | 251486 | [251486-paper-dominoes.json](./251486-paper-dominoes.json) |
 | Paper Drifter | 236826 | [236826-paper-drifter.json](./236826-paper-drifter.json) |
 | Paper Dungeons | 10654 | [10654-paper-dungeons.json](./10654-paper-dungeons.json) |
+| Paper Dungeons | 432997 | [432997-paper-dungeons.json](./432997-paper-dungeons.json) |
 | Paper Enchantress | 192742 | [192742-paper-enchantress.json](./192742-paper-enchantress.json) |
 | Paper Fire Rookie Arcade | 116550 | [116550-paper-fire-rookie-arcade.json](./116550-paper-fire-rookie-arcade.json) |
 | Paper Flight: Beyond Time | 236130 | [236130-paper-flight-beyond-time.json](./236130-paper-flight-beyond-time.json) |
@@ -3054,6 +3055,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party Host 85 | 153009 | [153009-party-host-85.json](./153009-party-host-85.json) |
 | Party House | 318729 | [318729-party-house.json](./318729-party-house.json) |
 | Party House | 357735 | [357735-party-house.json](./357735-party-house.json) |
+| Party Jam | 432956 | [432956-party-jam.json](./432956-party-jam.json) |
 | Party Jousting | 33608 | [33608-party-jousting.json](./33608-party-jousting.json) |
 | Party Killer | 177458 | [177458-party-killer.json](./177458-party-killer.json) |
 | Party Madness | 370323 | [370323-party-madness.json](./370323-party-madness.json) |
@@ -4244,6 +4246,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peach & Daisy: The Royal Games | 48569 | [48569-peach-and-daisy-the-royal-games.json](./48569-peach-and-daisy-the-royal-games.json) |
 | Peach Blood | 112239 | [112239-peach-blood.json](./112239-peach-blood.json) |
 | Peach Clicker | 312761 | [312761-peach-clicker.json](./312761-peach-clicker.json) |
+| Peach Farmer | 432957 | [432957-peach-farmer.json](./432957-peach-farmer.json) |
 | Peach Garden Survivors | 418470 | [418470-peach-garden-survivors.json](./418470-peach-garden-survivors.json) |
 | Peach Hills Division | 297179 | [297179-peach-hills-division.json](./297179-peach-hills-division.json) |
 | Peach In Space! | 323610 | [323610-peach-in-space.json](./323610-peach-in-space.json) |
@@ -7964,6 +7967,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball Arena | 255953 | [255953-pinball-arena.json](./255953-pinball-arena.json) |
 | Pinball Big Splash | 147692 | [147692-pinball-big-splash.json](./147692-pinball-big-splash.json) |
 | Pinball Blitz | 289147 | [289147-pinball-blitz.json](./289147-pinball-blitz.json) |
+| Pinball Boss Quest | 432949 | [432949-pinball-boss-quest.json](./432949-pinball-boss-quest.json) |
 | Pinball Brain Damage | 69591 | [69591-pinball-brain-damage.json](./69591-pinball-brain-damage.json) |
 | Pinball Breaker | 115334 | [115334-pinball-breaker.json](./115334-pinball-breaker.json) |
 | Pinball Breaker 2 | 124281 | [124281-pinball-breaker-2.json](./124281-pinball-breaker-2.json) |
@@ -16525,6 +16529,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primal Rift | 250810 | [250810-primal-rift.json](./250810-primal-rift.json) |
 | Primal Roar: Jurassic Dinosaur Era | 220652 | [220652-primal-roar-jurassic-dinosaur-era.json](./220652-primal-roar-jurassic-dinosaur-era.json) |
 | Primal Rumble | 377654 | [377654-primal-rumble.json](./377654-primal-rumble.json) |
+| Primal Rush | 432978 | [432978-primal-rush.json](./432978-primal-rush.json) |
 | Primal Slideee | 336669 | [336669-primal-slideee.json](./336669-primal-slideee.json) |
 | Primal Survival | 391773 | [391773-primal-survival.json](./391773-primal-survival.json) |
 | Primal Survival Wars | 310150 | [310150-primal-survival-wars.json](./310150-primal-survival-wars.json) |
