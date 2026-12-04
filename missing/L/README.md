@@ -1467,7 +1467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Days Motel | 114598 | [114598-last-days-motel.json](./114598-last-days-motel.json) |
 | Last Days of Future | 226446 | [226446-last-days-of-future.json](./226446-last-days-of-future.json) |
 | Last Days of Snow | 95363 | [95363-last-days-of-snow.json](./95363-last-days-of-snow.json) |
-| Last Days of Spring 2 | 30682 | [30682-last-days-of-spring-2.json](./30682-last-days-of-spring-2.json) |
 | Last Days of Spring 2: Deluxe Edition | 53264 | [53264-last-days-of-spring-2-deluxe-edition.json](./53264-last-days-of-spring-2-deluxe-edition.json) |
 | Last Days of Tsufana | 421551 | [421551-last-days-of-tsufana.json](./421551-last-days-of-tsufana.json) |
 | Last Days: Survival | 95759 | [95759-last-days-survival.json](./95759-last-days-survival.json) |
@@ -3104,7 +3103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Master 2 | 63396 | [63396-legend-of-master-2.json](./63396-legend-of-master-2.json) |
 | Legend of Master 3 | 63395 | [63395-legend-of-master-3.json](./63395-legend-of-master-3.json) |
 | Legend of Max | 61261 | [61261-legend-of-max.json](./61261-legend-of-max.json) |
-| Legend of Merchant | 30756 | [30756-legend-of-merchant.json](./30756-legend-of-merchant.json) |
 | Legend of Merchant 2 | 306387 | [306387-legend-of-merchant-2.json](./306387-legend-of-merchant-2.json) |
 | Legend of Mir | 62774 | [62774-legend-of-mir.json](./62774-legend-of-mir.json) |
 | Legend of Mir 2 | 67644 | [67644-legend-of-mir-2.json](./67644-legend-of-mir-2.json) |
@@ -5776,7 +5774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lightspeed Bit Bit | 259069 | [259069-lightspeed-bit-bit.json](./259069-lightspeed-bit-bit.json) |
 | Lightspeed Dating | 211009 | [211009-lightspeed-dating.json](./211009-lightspeed-dating.json) |
 | Lightspeed Dating: Deluxe | 227873 | [227873-lightspeed-dating-deluxe.json](./227873-lightspeed-dating-deluxe.json) |
-| Lightspeed Frontier | 30708 | [30708-lightspeed-frontier.json](./30708-lightspeed-frontier.json) |
 | LightSpeed is Overrated | 220803 | [220803-lightspeed-is-overrated.json](./220803-lightspeed-is-overrated.json) |
 | Lightspeed Lina | 417659 | [417659-lightspeed-lina.json](./417659-lightspeed-lina.json) |
 | Lightspeer | 137759 | [137759-lightspeer.json](./137759-lightspeer.json) |
@@ -6581,7 +6578,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liquid Metal: Alien Attack | 56565 | [56565-liquid-metal-alien-attack.json](./56565-liquid-metal-alien-attack.json) |
 | Liquid Metal: Arena | 184830 | [184830-liquid-metal-arena.json](./184830-liquid-metal-arena.json) |
 | Liquid Peak: Offroad | 349743 | [349743-liquid-peak-offroad.json](./349743-liquid-peak-offroad.json) |
-| Liquid Pinball | 30357 | [30357-liquid-pinball.json](./30357-liquid-pinball.json) |
 | Liquid Rhythm | 16826 | [16826-liquid-rhythm.json](./16826-liquid-rhythm.json) |
 | Liquid Sort Puzzle | 393176 | [393176-liquid-sort-puzzle.json](./393176-liquid-sort-puzzle.json) |
 | Liquid Space | 127078 | [127078-liquid-space.json](./127078-liquid-space.json) |
@@ -7475,6 +7471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liverpool Club Football | 267878 | [267878-liverpool-club-football.json](./267878-liverpool-club-football.json) |
 | Liverpool Club Football 2005 | 267899 | [267899-liverpool-club-football-2005.json](./267899-liverpool-club-football-2005.json) |
 | Liverpool: the Computer Game | 71397 | [71397-liverpool-the-computer-game.json](./71397-liverpool-the-computer-game.json) |
+| Liverpooldle | 394841 | [394841-liverpooldle.json](./394841-liverpooldle.json) |
 | Livers Ikusei Card Game | 320815 | [320815-livers-ikusei-card-game.json](./320815-livers-ikusei-card-game.json) |
 | Lives and Death | 65341 | [65341-lives-and-death.json](./65341-lives-and-death.json) |
 | Lives so Sweet | 124199 | [124199-lives-so-sweet.json](./124199-lives-so-sweet.json) |
@@ -7847,7 +7844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locked Arcadia | 261824 | [261824-locked-arcadia.json](./261824-locked-arcadia.json) |
 | Locked at Freddy's | 387568 | [387568-locked-at-freddys.json](./387568-locked-at-freddys.json) |
 | Locked Bunker | 185334 | [185334-locked-bunker.json](./185334-locked-bunker.json) |
-| Locked Fears | 30696 | [30696-locked-fears.json](./30696-locked-fears.json) |
 | Locked Heart | 183441 | [183441-locked-heart.json](./183441-locked-heart.json) |
 | Locked Heart | 347104 | [347104-locked-heart.json](./347104-locked-heart.json) |
 | Locked in a Room While: Visiting an Old Castle | 288922 | [288922-locked-in-a-room-while-visiting-an-old-castle.json](./288922-locked-in-a-room-while-visiting-an-old-castle.json) |
@@ -7857,7 +7853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locked in my Darkness | 212025 | [212025-locked-in-my-darkness.json](./212025-locked-in-my-darkness.json) |
 | Locked in my Darkness 2: The Room | 327368 | [327368-locked-in-my-darkness-2-the-room.json](./327368-locked-in-my-darkness-2-the-room.json) |
 | Locked in Temptation | 385810 | [385810-locked-in-temptation.json](./385810-locked-in-temptation.json) |
-| Locked In VR | 30342 | [30342-locked-in-vr.json](./30342-locked-in-vr.json) |
 | Locked Inside | 430880 | [430880-locked-inside.json](./430880-locked-inside.json) |
 | Locked Inside: Rebirth | 177396 | [177396-locked-inside-rebirth.json](./177396-locked-inside-rebirth.json) |
 | Locked Room on Rails | 314014 | [314014-locked-room-on-rails.json](./314014-locked-room-on-rails.json) |
@@ -8889,7 +8884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord and Maiden | 404869 | [404869-lord-and-maiden.json](./404869-lord-and-maiden.json) |
 | Lord BullFrog | 149941 | [149941-lord-bullfrog.json](./149941-lord-bullfrog.json) |
 | Lord Clicker | 183555 | [183555-lord-clicker.json](./183555-lord-clicker.json) |
-| Lord Darydikilkil | 30677 | [30677-lord-darydikilkil.json](./30677-lord-darydikilkil.json) |
 | Lord Democrat Strikes Out! | 116314 | [116314-lord-democrat-strikes-out.json](./116314-lord-democrat-strikes-out.json) |
 | Lord Legend: Match Brawl | 196585 | [196585-lord-legend-match-brawl.json](./196585-lord-legend-match-brawl.json) |
 | Lord Liberty Quest II: Pure White | 416022 | [416022-lord-liberty-quest-ii-pure-white.json](./416022-lord-liberty-quest-ii-pure-white.json) |
@@ -9039,6 +9033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lords of the Realm III | 7322 | [7322-lords-of-the-realm-iii.json](./7322-lords-of-the-realm-iii.json) |
 | Lords of the Realm: Royal Edition | 51841 | [51841-lords-of-the-realm-royal-edition.json](./51841-lords-of-the-realm-royal-edition.json) |
 | Lords of the Rising Sun | 8669 | [8669-lords-of-the-rising-sun.json](./8669-lords-of-the-rising-sun.json) |
+| Lords of the Seas | 395310 | [395310-lords-of-the-seas.json](./395310-lords-of-the-seas.json) |
 | Lords of the Shattered Kingdom | 133787 | [133787-lords-of-the-shattered-kingdom.json](./133787-lords-of-the-shattered-kingdom.json) |
 | Lords of the Void | 328183 | [328183-lords-of-the-void.json](./328183-lords-of-the-void.json) |
 | Lords of Thunder | 5400 | [5400-lords-of-thunder.json](./5400-lords-of-thunder.json) |
@@ -11439,7 +11434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Rover Patrol | 69734 | [69734-lunar-rover-patrol.json](./69734-lunar-rover-patrol.json) |
 | Lunar Siege | 236115 | [236115-lunar-siege.json](./236115-lunar-siege.json) |
 | Lunar Soil | 93776 | [93776-lunar-soil.json](./93776-lunar-soil.json) |
-| Lunar Stone: Origin of Blood | 30578 | [30578-lunar-stone-origin-of-blood.json](./30578-lunar-stone-origin-of-blood.json) |
 | Lunar Strain | 306866 | [306866-lunar-strain.json](./306866-lunar-strain.json) |
 | Lunar Timepiece: Shadow of Twelve | 121343 | [121343-lunar-timepiece-shadow-of-twelve.json](./121343-lunar-timepiece-shadow-of-twelve.json) |
 | Lunar Wing: Toki wo Koeta Seisen | 138970 | [138970-lunar-wing-toki-wo-koeta-seisen.json](./138970-lunar-wing-toki-wo-koeta-seisen.json) |
