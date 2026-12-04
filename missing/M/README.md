@@ -6618,6 +6618,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Matias Candia: Lord Doomer | 159491 | [159491-matias-candia-lord-doomer.json](./159491-matias-candia-lord-doomer.json) |
 | Matilda | 406546 | [406546-matilda.json](./406546-matilda.json) |
 | Matilda 2 | 409609 | [409609-matilda-2.json](./409609-matilda-2.json) |
+| Matilda's Monopoly for Two | 409566 | [409566-matildas-monopoly-for-two.json](./409566-matildas-monopoly-for-two.json) |
 | Mating Zone | 59888 | [59888-mating-zone.json](./59888-mating-zone.json) |
 | Matinta | 253463 | [253463-matinta.json](./253463-matinta.json) |
 | Matisse's 3D World | 215313 | [215313-matisses-3d-world.json](./215313-matisses-3d-world.json) |
@@ -9187,6 +9188,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Man: Dual Override | 381249 | [381249-mega-man-dual-override.json](./381249-mega-man-dual-override.json) |
 | Mega Man: Four Hounds | 215172 | [215172-mega-man-four-hounds.json](./215172-mega-man-four-hounds.json) |
 | Mega Man: Indonesian Artifact | 210506 | [210506-mega-man-indonesian-artifact.json](./210506-mega-man-indonesian-artifact.json) |
+| Mega Man: Law of Justice | 409899 | [409899-mega-man-law-of-justice.json](./409899-mega-man-law-of-justice.json) |
 | Mega Man: Limbo Edition | 269871 | [269871-mega-man-limbo-edition.json](./269871-mega-man-limbo-edition.json) |
 | Mega Man: Maverick Hunter X | 24275 | [24275-mega-man-maverick-hunter-x.json](./24275-mega-man-maverick-hunter-x.json) |
 | Mega Man: Micro World! | 335153 | [335153-mega-man-micro-world.json](./335153-mega-man-micro-world.json) |
@@ -11827,6 +11829,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metroid: Dark Alliance | 298938 | [298938-metroid-dark-alliance.json](./298938-metroid-dark-alliance.json) |
 | Metroid: Deep Freeze | 173106 | [173106-metroid-deep-freeze.json](./173106-metroid-deep-freeze.json) |
 | Metroid: Desolation | 255381 | [255381-metroid-desolation.json](./255381-metroid-desolation.json) |
+| Metroid: Dive | 409786 | [409786-metroid-dive.json](./409786-metroid-dive.json) |
 | Metroid: Eternal | 266932 | [266932-metroid-eternal.json](./266932-metroid-eternal.json) |
 | Metroid: Falling | 213757 | [213757-metroid-falling.json](./213757-metroid-falling.json) |
 | Metroid: Father Hunt | 323032 | [323032-metroid-father-hunt.json](./323032-metroid-father-hunt.json) |
@@ -19051,6 +19054,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moo Lander | 118528 | [118528-moo-lander.json](./118528-moo-lander.json) |
 | Moo Moo Move | 124251 | [124251-moo-moo-move.json](./124251-moo-moo-move.json) |
 | Moo Moo: Liar's Dice | 286156 | [286156-moo-moo-liars-dice.json](./286156-moo-moo-liars-dice.json) |
+| Moo no Tabi | 410590 | [410590-moo-no-tabi.json](./410590-moo-no-tabi.json) |
 | Moo Who | 415097 | [415097-moo-who.json](./415097-moo-who.json) |
 | Moo Who? | 414543 | [414543-moo-who.json](./414543-moo-who.json) |
 | Moo-A-Doodle-Doo | 415055 | [415055-moo-a-doodle-doo.json](./415055-moo-a-doodle-doo.json) |
@@ -22239,6 +22243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mungyodance 2 | 251286 | [251286-mungyodance-2.json](./251286-mungyodance-2.json) |
 | Mungyodance 3: The Third Rave | 251287 | [251287-mungyodance-3-the-third-rave.json](./251287-mungyodance-3-the-third-rave.json) |
 | Mungyodance Final | 251288 | [251288-mungyodance-final.json](./251288-mungyodance-final.json) |
+| Munica: Cry of Pluto | 410319 | [410319-munica-cry-of-pluto.json](./410319-munica-cry-of-pluto.json) |
 | Munin | 17123 | [17123-munin.json](./17123-munin.json) |
 | Munkiki's Castles | 111740 | [111740-munkikis-castles.json](./111740-munkikis-castles.json) |
 | Munlay Online | 271682 | [271682-munlay-online.json](./271682-munlay-online.json) |
