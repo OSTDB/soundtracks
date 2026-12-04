@@ -60,6 +60,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | F-22: Air Dominance Fighter | 392370 | [392370-f-22-air-dominance-fighter.json](./392370-f-22-air-dominance-fighter.json) |
 | F-4 Phantom II: Sky Defender | 253358 | [253358-f-4-phantom-ii-sky-defender.json](./253358-f-4-phantom-ii-sky-defender.json) |
 | F-out | 291616 | [291616-f-out.json](./291616-f-out.json) |
+| F-Racer | 394667 | [394667-f-racer.json](./394667-f-racer.json) |
 | F-Rank Hero Story | 186323 | [186323-f-rank-hero-story.json](./186323-f-rank-hero-story.json) |
 | F-Sim: Space Shuttle 2 | 170081 | [170081-f-sim-space-shuttle-2.json](./170081-f-sim-space-shuttle-2.json) |
 | F-Stop Museum | 362288 | [362288-f-stop-museum.json](./362288-f-stop-museum.json) |
@@ -4213,6 +4214,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Februus Depth | 271185 | [271185-februus-depth.json](./271185-februus-depth.json) |
 | Fecal Freighter | 346888 | [346888-fecal-freighter.json](./346888-fecal-freighter.json) |
 | Fech the Ferret | 156607 | [156607-fech-the-ferret.json](./156607-fech-the-ferret.json) |
+| Fechi | 394862 | [394862-fechi.json](./394862-fechi.json) |
 | FED Chairman | 391733 | [391733-fed-chairman.json](./391733-fed-chairman.json) |
 | Feda 2: White Surge the Platoon | 43840 | [43840-feda-2-white-surge-the-platoon.json](./43840-feda-2-white-surge-the-platoon.json) |
 | Feda: The Emblem of Justice | 42555 | [42555-feda-the-emblem-of-justice.json](./42555-feda-the-emblem-of-justice.json) |
@@ -6151,7 +6153,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Sim | 116109 | [116109-final-sim.json](./116109-final-sim.json) |
 | Final Sky | 59819 | [59819-final-sky.json](./59819-final-sky.json) |
 | Final Slam II | 61494 | [61494-final-slam-ii.json](./61494-final-slam-ii.json) |
-| Final Soccer VR - Previously Final Goalie | 30552 | [30552-final-soccer-vr-previously-final-goalie.json](./30552-final-soccer-vr-previously-final-goalie.json) |
 | Final Soldier | 37712 | [37712-final-soldier.json](./37712-final-soldier.json) |
 | Final Soldier: Special Version | 42026 | [42026-final-soldier-special-version.json](./42026-final-soldier-special-version.json) |
 | Final Soul | 57634 | [57634-final-soul.json](./57634-final-soul.json) |
@@ -13761,13 +13762,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frequency: Chernobyl | 140681 | [140681-frequency-chernobyl.json](./140681-frequency-chernobyl.json) |
 | Frequency: Chernobyl - First Signal | 148853 | [148853-frequency-chernobyl-first-signal.json](./148853-frequency-chernobyl-first-signal.json) |
 | Frequency. | 200291 | [200291-frequency.json](./200291-frequency.json) |
-| Frequent Flyer | 30585 | [30585-frequent-flyer.json](./30585-frequent-flyer.json) |
 | Frequent Flyer: A Long Distance Love Story | 88089 | [88089-frequent-flyer-a-long-distance-love-story.json](./88089-frequent-flyer-a-long-distance-love-story.json) |
 | Frequenting Brothel | 82603 | [82603-frequenting-brothel.json](./82603-frequenting-brothel.json) |
 | Frequon Invaders | 73186 | [73186-frequon-invaders.json](./73186-frequon-invaders.json) |
 | Fres Fighter II Turbo | 39088 | [39088-fres-fighter-ii-turbo.json](./39088-fres-fighter-ii-turbo.json) |
 | Fresco | 26238 | [26238-fresco.json](./26238-fresco.json) |
-| Fresh Body | 30666 | [30666-fresh-body.json](./30666-fresh-body.json) |
 | Fresh Catch! | 346712 | [346712-fresh-catch.json](./346712-fresh-catch.json) |
 | Fresh Craft : Survival & Creative | 101292 | [101292-fresh-craft-survival-and-creative.json](./101292-fresh-craft-survival-and-creative.json) |
 | Fresh Deck Poker: Mafia World | 323129 | [323129-fresh-deck-poker-mafia-world.json](./323129-fresh-deck-poker-mafia-world.json) |
