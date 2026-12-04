@@ -1248,6 +1248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VectorBall | 161454 | [161454-vectorball.json](./161454-vectorball.json) |
 | VectorBall | 263720 | [263720-vectorball.json](./263720-vectorball.json) |
 | Vectored | 395662 | [395662-vectored.json](./395662-vectored.json) |
+| Vectorfall | 432834 | [432834-vectorfall.json](./432834-vectorfall.json) |
 | VectorField | 181524 | [181524-vectorfield.json](./181524-vectorfield.json) |
 | Vectorgeddon | 64191 | [64191-vectorgeddon.json](./64191-vectorgeddon.json) |
 | Vectorial Rush | 365762 | [365762-vectorial-rush.json](./365762-vectorial-rush.json) |
@@ -3647,6 +3648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VM Japan: Vantage Master - Mystic Far East | 66218 | [66218-vm-japan-vantage-master-mystic-far-east.json](./66218-vm-japan-vantage-master-mystic-far-east.json) |
 | vMigo | 220275 | [220275-vmigo.json](./220275-vmigo.json) |
 | VMod | 129164 | [129164-vmod.json](./129164-vmod.json) |
+| Vmogile | 396951 | [396951-vmogile.json](./396951-vmogile.json) |
 | VMX | 334205 | [334205-vmx.json](./334205-vmx.json) |
 | VMX Racing | 44930 | [44930-vmx-racing.json](./44930-vmx-racing.json) |
 | VN Dating Sims: Masa SMA | 214623 | [214623-vn-dating-sims-masa-sma.json](./214623-vn-dating-sims-masa-sma.json) |
