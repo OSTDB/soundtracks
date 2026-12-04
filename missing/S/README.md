@@ -1270,6 +1270,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saltwater | 299583 | [299583-saltwater.json](./299583-saltwater.json) |
 | Saltwater | 384517 | [384517-saltwater.json](./384517-saltwater.json) |
 | Saltwater Bodies | 325645 | [325645-saltwater-bodies.json](./325645-saltwater-bodies.json) |
+| Saltwater Cache | 432981 | [432981-saltwater-cache.json](./432981-saltwater-cache.json) |
 | Saltwater Shells | 250642 | [250642-saltwater-shells.json](./250642-saltwater-shells.json) |
 | Saltwater Sportfishing | 44970 | [44970-saltwater-sportfishing.json](./44970-saltwater-sportfishing.json) |
 | Salty Dogs | 401476 | [401476-salty-dogs.json](./401476-salty-dogs.json) |
@@ -21408,6 +21409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Them Cats | 428408 | [428408-sort-them-cats.json](./428408-sort-them-cats.json) |
 | Sort Them Dogs | 426756 | [426756-sort-them-dogs.json](./426756-sort-them-dogs.json) |
 | Sort Them Ducks | 412357 | [412357-sort-them-ducks.json](./412357-sort-them-ducks.json) |
+| Sort Them Fish | 432927 | [432927-sort-them-fish.json](./432927-sort-them-fish.json) |
 | Sort Tiles | 364023 | [364023-sort-tiles.json](./364023-sort-tiles.json) |
 | Sort Till You Sleep | 428930 | [428930-sort-till-you-sleep.json](./428930-sort-till-you-sleep.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
@@ -24836,6 +24838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpellPunk VR | 132543 | [132543-spellpunk-vr.json](./132543-spellpunk-vr.json) |
 | Spellrain | 235498 | [235498-spellrain.json](./235498-spellrain.json) |
 | Spellrazor | 177340 | [177340-spellrazor.json](./177340-spellrazor.json) |
+| Spellreign | 432998 | [432998-spellreign.json](./432998-spellreign.json) |
 | SpellRogue | 203427 | [203427-spellrogue.json](./203427-spellrogue.json) |
 | SpellRogue: Supporter Pack | 310094 | [310094-spellrogue-supporter-pack.json](./310094-spellrogue-supporter-pack.json) |
 | Spells 'n' Stuff | 33365 | [33365-spells-n-stuff.json](./33365-spells-n-stuff.json) |
@@ -25432,6 +25435,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spingun | 30803 | [30803-spingun.json](./30803-spingun.json) |
 | Spinheads | 112844 | [112844-spinheads.json](./112844-spinheads.json) |
 | Spinmaster | 15469 | [15469-spinmaster.json](./15469-spinmaster.json) |
+| Spinnacle | 432970 | [432970-spinnacle.json](./432970-spinnacle.json) |
 | Spinneous | 419071 | [419071-spinneous.json](./419071-spinneous.json) |
 | Spinner | 184716 | [184716-spinner.json](./184716-spinner.json) |
 | Spinner Breaker | 158388 | [158388-spinner-breaker.json](./158388-spinner-breaker.json) |
@@ -40020,6 +40024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sushi Fun | 219111 | [219111-sushi-fun.json](./219111-sushi-fun.json) |
 | Sushi Gacha: Auto Battler | 417047 | [417047-sushi-gacha-auto-battler.json](./417047-sushi-gacha-auto-battler.json) |
 | Sushi girlfriend | 129718 | [129718-sushi-girlfriend.json](./129718-sushi-girlfriend.json) |
+| Sushi Go Party! | 432944 | [432944-sushi-go-party.json](./432944-sushi-go-party.json) |
 | Sushi Go Round | 22861 | [22861-sushi-go-round.json](./22861-sushi-go-round.json) |
 | Sushi Go! | 99894 | [99894-sushi-go.json](./99894-sushi-go.json) |
 | Sushi Gun | 181867 | [181867-sushi-gun.json](./181867-sushi-gun.json) |
