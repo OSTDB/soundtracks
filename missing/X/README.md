@@ -820,6 +820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xevious: Scramble Mission | 243829 | [243829-xevious-scramble-mission.json](./243829-xevious-scramble-mission.json) |
 | Xevious: The Avenger | 288845 | [288845-xevious-the-avenger.json](./288845-xevious-the-avenger.json) |
 | Xevorel: The Way Of The Feather | 129215 | [129215-xevorel-the-way-of-the-feather.json](./129215-xevorel-the-way-of-the-feather.json) |
+| Xevoz Showdown | 408054 | [408054-xevoz-showdown.json](./408054-xevoz-showdown.json) |
 | Xexex | 28052 | [28052-xexex.json](./28052-xexex.json) |
 | Xexis | 312903 | [312903-xexis.json](./312903-xexis.json) |
 | Xexyz | 14413 | [14413-xexyz.json](./14413-xexyz.json) |
