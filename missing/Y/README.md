@@ -608,6 +608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yes! PreCure 5 GoGo!: LoveLove Hiragana Lesson | 327604 | [327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json](./327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json) |
 | Yes! PreCure 5: Asonde Oboeyou Hiragana! | 327605 | [327605-yes-precure-5-asonde-oboeyou-hiragana.json](./327605-yes-precure-5-asonde-oboeyou-hiragana.json) |
 | Yes. A Bottle Flip Game. In 2026. | 419078 | [419078-yes-a-bottle-flip-game-in-2026.json](./419078-yes-a-bottle-flip-game-in-2026.json) |
+| Yèsè zhī xià, Shàonǚ yǔ Wūnǚ | 394991 | [394991-yese-zhi-xia-shaonu-yu-wunu.json](./394991-yese-zhi-xia-shaonu-yu-wunu.json) |
 | Yesterday | 7647 | [7647-yesterday.json](./7647-yesterday.json) |
 | Yesterday | 81188 | [81188-yesterday.json](./81188-yesterday.json) |
 | Yesterday the D-Gate | 165497 | [165497-yesterday-the-d-gate.json](./165497-yesterday-the-d-gate.json) |
@@ -1197,7 +1198,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are Empty | 54651 | [54651-you-are-empty.json](./54651-you-are-empty.json) |
 | You Are Empty: Absolute Edition | 414126 | [414126-you-are-empty-absolute-edition.json](./414126-you-are-empty-absolute-edition.json) |
 | You Are Family | 418531 | [418531-you-are-family.json](./418531-you-are-family.json) |
-| You Are God | 29435 | [29435-you-are-god.json](./29435-you-are-god.json) |
 | You Are Grounded | 370191 | [370191-you-are-grounded.json](./370191-you-are-grounded.json) |
 | You are Grounded! | 272062 | [272062-you-are-grounded.json](./272062-you-are-grounded.json) |
 | You Are Here | 114169 | [114169-you-are-here.json](./114169-you-are-here.json) |
