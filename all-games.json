@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-04T12:35:59.563Z",
-  "total_soundtracks": 4029,
+  "generated_at": "2026-12-04T16:05:56.344Z",
+  "total_soundtracks": 4030,
   "games": [
     {
       "igdb_id": 292844,
@@ -24613,6 +24613,20 @@
         {
           "album_name": "Lila's Sky Ark (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5rYkdcNl4FtVc87m59Aexz",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 28639,
+      "game_name": "Lily of the Valley",
+      "game_url": "https://ostdb.net/games/lily-of-the-valley",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736624a15e4de363a16391cf16",
+      "albums": [
+        {
+          "album_name": "Lily of the Valley (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/221tQ2k9Uso9YWY2iiqZxX",
           "apple_music_url": "",
           "album_link_url": ""
         }
