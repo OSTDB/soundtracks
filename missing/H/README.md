@@ -8890,6 +8890,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High School of the Dead Day 0 | 402943 | [402943-high-school-of-the-dead-day-0.json](./402943-high-school-of-the-dead-day-0.json) |
 | High School Otome | 126832 | [126832-high-school-otome.json](./126832-high-school-otome.json) |
 | High School Private Tutor | 280988 | [280988-high-school-private-tutor.json](./280988-high-school-private-tutor.json) |
+| High School Revenge | 407439 | [407439-high-school-revenge.json](./407439-high-school-revenge.json) |
 | High School Secret Romance | 298920 | [298920-high-school-secret-romance.json](./298920-high-school-secret-romance.json) |
 | High School Simulator 2017 | 286757 | [286757-high-school-simulator-2017.json](./286757-high-school-simulator-2017.json) |
 | High School Simulator 2018 | 80997 | [80997-high-school-simulator-2018.json](./80997-high-school-simulator-2018.json) |
@@ -9718,6 +9719,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HitagiDrops | 286601 | [286601-hitagidrops.json](./286601-hitagidrops.json) |
 | Hitalick Challenge | 257576 | [257576-hitalick-challenge.json](./257576-hitalick-challenge.json) |
 | HitBox | 21982 | [21982-hitbox.json](./21982-hitbox.json) |
+| HitBox | 409256 | [409256-hitbox.json](./409256-hitbox.json) |
 | Hitboxer | 214418 | [214418-hitboxer.json](./214418-hitboxer.json) |
 | Hitchhike Wars | 261565 | [261565-hitchhike-wars.json](./261565-hitchhike-wars.json) |
 | Hitchhiker | 117408 | [117408-hitchhiker.json](./117408-hitchhiker.json) |
@@ -11250,6 +11252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Honki de Manabu LEC de Goukakuru: Takuchi Tatemono Torihiki Shuninsha Portable | 67325 | [67325-honki-de-manabu-lec-de-goukakuru-takuchi-tatemono-torihiki-shuninsha-portable.json](./67325-honki-de-manabu-lec-de-goukakuru-takuchi-tatemono-torihiki-shuninsha-portable.json) |
 | Honko's World | 304153 | [304153-honkos-world.json](./304153-honkos-world.json) |
 | Honkstory 2: There was No 1 | 168702 | [168702-honkstory-2-there-was-no-1.json](./168702-honkstory-2-there-was-no-1.json) |
+| Honoguraki Toki no Hate Yori | 408511 | [408511-honoguraki-toki-no-hate-yori.json](./408511-honoguraki-toki-no-hate-yori.json) |
 | Honoo no Ryourijin: Cooking Fighter Hao | 70338 | [70338-honoo-no-ryourijin-cooking-fighter-hao.json](./70338-honoo-no-ryourijin-cooking-fighter-hao.json) |
 | Honoo no Takkyubin | 138839 | [138839-honoo-no-takkyubin.json](./138839-honoo-no-takkyubin.json) |
 | Honoo no Takuhaibin | 140100 | [140100-honoo-no-takuhaibin.json](./140100-honoo-no-takuhaibin.json) |
@@ -13194,6 +13197,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Make a Killing | 151370 | [151370-how-to-make-a-killing.json](./151370-how-to-make-a-killing.json) |
 | How to Make a Sequel | 407831 | [407831-how-to-make-a-sequel.json](./407831-how-to-make-a-sequel.json) |
 | How to Make an Atomic Bomb in Your Garden | 391727 | [391727-how-to-make-an-atomic-bomb-in-your-garden.json](./391727-how-to-make-an-atomic-bomb-in-your-garden.json) |
+| How to Make Chocolate Cinnamon Crunchies | 407832 | [407832-how-to-make-chocolate-cinnamon-crunchies.json](./407832-how-to-make-chocolate-cinnamon-crunchies.json) |
 | How to Make Slime: DIY Slime Making for Kids | 90838 | [90838-how-to-make-slime-diy-slime-making-for-kids.json](./90838-how-to-make-slime-diy-slime-making-for-kids.json) |
 | How to Make Your Grandpa Happy | 31469 | [31469-how-to-make-your-grandpa-happy.json](./31469-how-to-make-your-grandpa-happy.json) |
 | How to Meat People | 75265 | [75265-how-to-meat-people.json](./75265-how-to-meat-people.json) |
@@ -14230,6 +14234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hurdle Turtle Forever | 58262 | [58262-hurdle-turtle-forever.json](./58262-hurdle-turtle-forever.json) |
 | Hurdles | 192295 | [192295-hurdles.json](./192295-hurdles.json) |
 | Hureemu Adventure | 137818 | [137818-hureemu-adventure.json](./137818-hureemu-adventure.json) |
+| Hurkle | 409055 | [409055-hurkle.json](./409055-hurkle.json) |
 | Hurlements | 174634 | [174634-hurlements.json](./174634-hurlements.json) |
 | Hurling Herman | 392252 | [392252-hurling-herman.json](./392252-hurling-herman.json) |
 | Hurm's Odyssey | 341708 | [341708-hurms-odyssey.json](./341708-hurms-odyssey.json) |
