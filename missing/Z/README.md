@@ -274,6 +274,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zài Mòrì Qiánxī Děngdài Fàngqíng | 115346 | [115346-zai-mori-qianxi-dengdai-fangqing.json](./115346-zai-mori-qianxi-dengdai-fangqing.json) |
 | Zaibaly | 414164 | [414164-zaibaly.json](./414164-zaibaly.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: KanKen DS | 288658 | [288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json](./288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json) |
+| Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: Kanken DS 2 + Jouyou Kanji Jiten | 414611 | [414611-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds-2-jouyou-kanji-jiten.json](./414611-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds-2-jouyou-kanji-jiten.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kyouryoku: Kanken DS Training | 123032 | [123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json](./123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json) |
 | Zàijiàn Duàn Dāo | 395912 | [395912-zaijian-duan-dao.json](./395912-zaijian-duan-dao.json) |
 | Zaijian Eurydice | 403638 | [403638-zaijian-eurydice.json](./403638-zaijian-eurydice.json) |
@@ -282,6 +283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zak | 125835 | [125835-zak.json](./125835-zak.json) |
 | Zak McKracken and the Alien Mindbenders | 106 | [106-zak-mckracken-and-the-alien-mindbenders.json](./106-zak-mckracken-and-the-alien-mindbenders.json) |
 | Zak McKracken and the Alien Mindbenders Enhanced | 2280 | [2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json](./2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json) |
+| Zak McKracken Goes Looking for Hot Coffee (In Several Wrong Places) | 431970 | [431970-zak-mckracken-goes-looking-for-hot-coffee-in-several-wrong-places.json](./431970-zak-mckracken-goes-looking-for-hot-coffee-in-several-wrong-places.json) |
 | Zak McKracken: A Mansion, a Meteor and the Alien Mindbenders | 328014 | [328014-zak-mckracken-a-mansion-a-meteor-and-the-alien-mindbenders.json](./328014-zak-mckracken-a-mansion-a-meteor-and-the-alien-mindbenders.json) |
 | Zak McKracken: Between Time and Space | 50192 | [50192-zak-mckracken-between-time-and-space.json](./50192-zak-mckracken-between-time-and-space.json) |
 | Zak's Son | 94673 | [94673-zaks-son.json](./94673-zaks-son.json) |
