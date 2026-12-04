@@ -440,6 +440,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hajwala Of Riyadh | 366215 | [366215-hajwala-of-riyadh.json](./366215-hajwala-of-riyadh.json) |
 | Hajwala Qatar | 370432 | [370432-hajwala-qatar.json](./370432-hajwala-qatar.json) |
 | Hakabyou: Kuwabiyau | 108146 | [108146-hakabyou-kuwabiyau.json](./108146-hakabyou-kuwabiyau.json) |
+| Hakagi Taisen F | 410073 | [410073-hakagi-taisen-f.json](./410073-hakagi-taisen-f.json) |
 | Hakai | 286482 | [286482-hakai.json](./286482-hakai.json) |
 | Hakai-ou: King of Crusher | 65147 | [65147-hakai-ou-king-of-crusher.json](./65147-hakai-ou-king-of-crusher.json) |
 | Håkan Bråkan | 399387 | [399387-hakan-brakan.json](./399387-hakan-brakan.json) |
@@ -12082,6 +12083,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoshi Ori Yume Mirai: Perfect Edition | 150036 | [150036-hoshi-ori-yume-mirai-perfect-edition.json](./150036-hoshi-ori-yume-mirai-perfect-edition.json) |
 | Hoshi Ori Yume Mirai: Rikka to Anata no 1-Shuunen Kinen, Icha Love Birthday | 408145 | [408145-hoshi-ori-yume-mirai-rikka-to-anata-no-1-shuunen-kinen-icha-love-birthday.json](./408145-hoshi-ori-yume-mirai-rikka-to-anata-no-1-shuunen-kinen-icha-love-birthday.json) |
 | Hoshi Saga | 100678 | [100678-hoshi-saga.json](./100678-hoshi-saga.json) |
+| Hoshi Saga 10: Minnano Hoshisaga 2 | 410675 | [410675-hoshi-saga-10-minnano-hoshisaga-2.json](./410675-hoshi-saga-10-minnano-hoshisaga-2.json) |
 | Hoshi Saga 2 | 100679 | [100679-hoshi-saga-2.json](./100679-hoshi-saga-2.json) |
 | Hoshi Saga 3 | 377220 | [377220-hoshi-saga-3.json](./377220-hoshi-saga-3.json) |
 | Hoshi Saga 4: Ringo | 242823 | [242823-hoshi-saga-4-ringo.json](./242823-hoshi-saga-4-ringo.json) |
@@ -12725,6 +12727,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houkago Cinderella 2 Mini Fandisk: Kimi to Odoru Hajimete no Happy Halloween | 377773 | [377773-houkago-cinderella-2-mini-fandisk-kimi-to-odoru-hajimete-no-happy-halloween.json](./377773-houkago-cinderella-2-mini-fandisk-kimi-to-odoru-hajimete-no-happy-halloween.json) |
 | Houkago Cinderella Mini Fandisk: Anata to Kaeru Saigo no Gekoudou | 377772 | [377772-houkago-cinderella-mini-fandisk-anata-to-kaeru-saigo-no-gekoudou.json](./377772-houkago-cinderella-mini-fandisk-anata-to-kaeru-saigo-no-gekoudou.json) |
 | Houkago Cinderella: Complete Limited Edition | 182479 | [182479-houkago-cinderella-complete-limited-edition.json](./182479-houkago-cinderella-complete-limited-edition.json) |
+| Houkago Education!: Sensei to Hajimeru Miwaku no Lesson | 410136 | [410136-houkago-education-sensei-to-hajimeru-miwaku-no-lesson.json](./410136-houkago-education-sensei-to-hajimeru-miwaku-no-lesson.json) |
 | Houkago Fight Club | 299633 | [299633-houkago-fight-club.json](./299633-houkago-fight-club.json) |
 | Houkago Girls Tribe | 55928 | [55928-houkago-girls-tribe.json](./55928-houkago-girls-tribe.json) |
 | Houkago in Beppin Jogakuin | 37982 | [37982-houkago-in-beppin-jogakuin.json](./37982-houkago-in-beppin-jogakuin.json) |
