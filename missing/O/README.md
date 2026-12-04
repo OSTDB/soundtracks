@@ -184,7 +184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obby Sprunki Towers | 415721 | [415721-obby-sprunki-towers.json](./415721-obby-sprunki-towers.json) |
 | Obby Sword Master | 420701 | [420701-obby-sword-master.json](./420701-obby-sword-master.json) |
 | Obby: Build a 3D Amusement Park! | 402303 | [402303-obby-build-a-3d-amusement-park.json](./402303-obby-build-a-3d-amusement-park.json) |
-| Obcidian Legacy | 30004 | [30004-obcidian-legacy.json](./30004-obcidian-legacy.json) |
 | Obduracy | 316561 | [316561-obduracy.json](./316561-obduracy.json) |
 | Obec | 349397 | [349397-obec.json](./349397-obec.json) |
 | Obedient Servant | 213442 | [213442-obedient-servant.json](./213442-obedient-servant.json) |
@@ -1639,7 +1638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Old Edge II | 117336 | [117336-old-edge-ii.json](./117336-old-edge-ii.json) |
 | Old Evil | 151110 | [151110-old-evil.json](./151110-old-evil.json) |
 | Old Forest Ranch | 240829 | [240829-old-forest-ranch.json](./240829-old-forest-ranch.json) |
-| Old Friend | 30092 | [30092-old-friend.json](./30092-old-friend.json) |
 | Old Friend | 342934 | [342934-old-friend.json](./342934-old-friend.json) |
 | Old Friends Dog Game | 159311 | [159311-old-friends-dog-game.json](./159311-old-friends-dog-game.json) |
 | Old Future: Post-Apocalyptic Times | 196882 | [196882-old-future-post-apocalyptic-times.json](./196882-old-future-post-apocalyptic-times.json) |
@@ -2391,7 +2389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once in Yaissor 3 | 212027 | [212027-once-in-yaissor-3.json](./212027-once-in-yaissor-3.json) |
 | Once Inside | 181368 | [181368-once-inside.json](./181368-once-inside.json) |
 | Once More | 127806 | [127806-once-more.json](./127806-once-more.json) |
-| Once On a Windswept Night | 29631 | [29631-once-on-a-windswept-night.json](./29631-once-on-a-windswept-night.json) |
 | Once Twice Thrice | 92882 | [92882-once-twice-thrice.json](./92882-once-twice-thrice.json) |
 | Once Up | 345005 | [345005-once-up.json](./345005-once-up.json) |
 | Once Upon | 398141 | [398141-once-upon.json](./398141-once-upon.json) |
@@ -4056,7 +4053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Spruance: The Naval Warfare Simulation | 75527 | [75527-operation-spruance-the-naval-warfare-simulation.json](./75527-operation-spruance-the-naval-warfare-simulation.json) |
 | Operation Steel | 151732 | [151732-operation-steel.json](./151732-operation-steel.json) |
 | Operation Stutter | 406888 | [406888-operation-stutter.json](./406888-operation-stutter.json) |
-| Operation Swat | 29656 | [29656-operation-swat.json](./29656-operation-swat.json) |
 | Operation Teddy Bear | 137505 | [137505-operation-teddy-bear.json](./137505-operation-teddy-bear.json) |
 | Operation Temple | 293874 | [293874-operation-temple.json](./293874-operation-temple.json) |
 | Operation Terra | 268277 | [268277-operation-terra.json](./268277-operation-terra.json) |
