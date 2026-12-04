@@ -3795,6 +3795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mànyóu Wǔ Qiānnián | 367660 | [367660-manyou-wu-qiannian.json](./367660-manyou-wu-qiannian.json) |
 | Manzaka | 288757 | [288757-manzaka.json](./288757-manzaka.json) |
 | Mao Tan | 137606 | [137606-mao-tan.json](./137606-mao-tan.json) |
+| Māoguǎn | 414918 | [414918-maoguan.json](./414918-maoguan.json) |
 | Maoh Maker the Future with You | 97505 | [97505-maoh-maker-the-future-with-you.json](./97505-maoh-maker-the-future-with-you.json) |
 | Maokatsu!: Maou to Yuusha no Idol Seikatsu | 402495 | [402495-maokatsu-maou-to-yuusha-no-idol-seikatsu.json](./402495-maokatsu-maou-to-yuusha-no-idol-seikatsu.json) |
 | MaoMaoMao | 392300 | [392300-maomaomao.json](./392300-maomaomao.json) |
@@ -7096,6 +7097,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mayhemers | 262842 | [262842-mayhemers.json](./262842-mayhemers.json) |
 | Mayjasmine Episode 01: What is God? | 34059 | [34059-mayjasmine-episode-01-what-is-god.json](./34059-mayjasmine-episode-01-what-is-god.json) |
 | Mayo Mayo | 321605 | [321605-mayo-mayo.json](./321605-mayo-mayo.json) |
+| Mayoeru Futari to Sekai no Subete | 415138 | [415138-mayoeru-futari-to-sekai-no-subete.json](./415138-mayoeru-futari-to-sekai-no-subete.json) |
 | Mayohiga | 151530 | [151530-mayohiga.json](./151530-mayohiga.json) |
 | Mayoi Shopping Street | 365861 | [365861-mayoi-shopping-street.json](./365861-mayoi-shopping-street.json) |
 | Mayonaka 10 Chome | 301093 | [301093-mayonaka-10-chome.json](./301093-mayonaka-10-chome.json) |
@@ -9788,6 +9790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Měishàonǚ Mahjong Jiēlóng | 106442 | [106442-meishaonu-mahjong-jielong.json](./106442-meishaonu-mahjong-jielong.json) |
 | Měishàonǚ Xiàrì Huānlè! | 101255 | [101255-meishaonu-xiari-huanle.json](./101255-meishaonu-xiari-huanle.json) |
 | Měishí Dàzhàn Lǎoshǔ | 387831 | [387831-meishi-dazhan-laoshu.json](./387831-meishi-dazhan-laoshu.json) |
+| Meissa Moon | 414835 | [414835-meissa-moon.json](./414835-meissa-moon.json) |
 | Meister | 113670 | [113670-meister.json](./113670-meister.json) |
 | Meister2 | 192639 | [192639-meister2.json](./192639-meister2.json) |
 | MeisterPower | 383980 | [383980-meisterpower.json](./383980-meisterpower.json) |
@@ -14676,6 +14679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Battle Ground | 191033 | [191033-mini-battle-ground.json](./191033-mini-battle-ground.json) |
 | Mini Bike Challenge | 409119 | [409119-mini-bike-challenge.json](./409119-mini-bike-challenge.json) |
 | Mini Blaster | 175611 | [175611-mini-blaster.json](./175611-mini-blaster.json) |
+| Mini Blocks | 414523 | [414523-mini-blocks.json](./414523-mini-blocks.json) |
 | Mini Boxing | 243721 | [243721-mini-boxing.json](./243721-mini-boxing.json) |
 | Mini Car Coin Collector | 390609 | [390609-mini-car-coin-collector.json](./390609-mini-car-coin-collector.json) |
 | Mini Car Money Chase | 156768 | [156768-mini-car-money-chase.json](./156768-mini-car-money-chase.json) |
@@ -17081,6 +17085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moetan DS | 94002 | [94002-moetan-ds.json](./94002-moetan-ds.json) |
 | Moeyo Butaman!? | 305987 | [305987-moeyo-butaman.json](./305987-moeyo-butaman.json) |
 | Mófǎ Kǎohé Màoxiǎn | 159928 | [159928-mofa-kaohe-maoxian.json](./159928-mofa-kaohe-maoxian.json) |
+| Mófǎ Shàonǚ Zhǔnzé | 414661 | [414661-mofa-shaonu-zhunze.json](./414661-mofa-shaonu-zhunze.json) |
 | Mòfǎ Xiānlù | 117391 | [117391-mofa-xianlu.json](./117391-mofa-xianlu.json) |
 | Moff Pac-Man | 214362 | [214362-moff-pac-man.json](./214362-moff-pac-man.json) |
 | Mofina Island | 230889 | [230889-mofina-island.json](./230889-mofina-island.json) |
@@ -21523,6 +21528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mr. K.I.S.S. | 266047 | [266047-mr-k-i-s-s.json](./266047-mr-k-i-s-s.json) |
 | Mr. Kicker - Perfect Kick Soccer Game | 104583 | [104583-mr-kicker-perfect-kick-soccer-game.json](./104583-mr-kicker-perfect-kick-soccer-game.json) |
 | Mr. Kougar | 285863 | [285863-mr-kougar.json](./285863-mr-kougar.json) |
+| Mr. Krabs Commits Arson | 431969 | [431969-mr-krabs-commits-arson.json](./431969-mr-krabs-commits-arson.json) |
 | Mr. Krabs Overdoses on Ketamine | 141101 | [141101-mr-krabs-overdoses-on-ketamine.json](./141101-mr-krabs-overdoses-on-ketamine.json) |
 | Mr. Krabs Tax Evasion | 166526 | [166526-mr-krabs-tax-evasion.json](./166526-mr-krabs-tax-evasion.json) |
 | Mr. Krabs's Night of Terror | 411308 | [411308-mr-krabss-night-of-terror.json](./411308-mr-krabss-night-of-terror.json) |
@@ -21988,6 +21994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mujun's Casefile: The Mystery Mansion | 394431 | [394431-mujuns-casefile-the-mystery-mansion.json](./394431-mujuns-casefile-the-mystery-mansion.json) |
 | Mukaeute Uchuu Gundan Galack | 66130 | [66130-mukaeute-uchuu-gundan-galack.json](./66130-mukaeute-uchuu-gundan-galack.json) |
 | Mukbang 3D | 240883 | [240883-mukbang-3d.json](./240883-mukbang-3d.json) |
+| Mukbang Idol | 431899 | [431899-mukbang-idol.json](./431899-mukbang-idol.json) |
 | Mukimuki Nyankos | 426032 | [426032-mukimuki-nyankos.json](./426032-mukimuki-nyankos.json) |
 | Mukiz | 350361 | [350361-mukiz.json](./350361-mukiz.json) |
 | Mukke | 267053 | [267053-mukke.json](./267053-mukke.json) |
@@ -22706,6 +22713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Music Inc | 232906 | [232906-music-inc.json](./232906-music-inc.json) |
 | Music Intro Pro 68K | 265972 | [265972-music-intro-pro-68k.json](./265972-music-intro-pro-68k.json) |
 | Music Kingdom | 108690 | [108690-music-kingdom.json](./108690-music-kingdom.json) |
+| Music LiDAR | 431968 | [431968-music-lidar.json](./431968-music-lidar.json) |
 | Music Maker | 100265 | [100265-music-maker.json](./100265-music-maker.json) |
 | Music Man | 204601 | [204601-music-man.json](./204601-music-man.json) |
 | Music Man 2: New land | 259707 | [259707-music-man-2-new-land.json](./259707-music-man-2-new-land.json) |
