@@ -25,6 +25,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | N-Sub | 6120 | [6120-n-sub.json](./6120-n-sub.json) |
 | N-Warp Daisakusen | 37735 | [37735-n-warp-daisakusen.json](./37735-n-warp-daisakusen.json) |
 | N?na, Ha?e F?aith | 128757 | [128757-n-na-ha-e-f-aith.json](./128757-n-na-ha-e-f-aith.json) |
+| N. F. U. Football | 409567 | [409567-n-f-u-football.json](./409567-n-f-u-football.json) |
 | N.a.N Industry VR | 123559 | [123559-n-a-n-industry-vr.json](./123559-n-a-n-industry-vr.json) |
 | N.E.O | 125092 | [125092-n-e-o.json](./125092-n-e-o.json) |
 | N.E.O.N.: Never-Ending Onslaught of Nerds | 152922 | [152922-n-e-o-n-never-ending-onslaught-of-nerds.json](./152922-n-e-o-n-never-ending-onslaught-of-nerds.json) |
@@ -3027,6 +3028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neos VR | 125161 | [125161-neos-vr.json](./125161-neos-vr.json) |
 | Neosaurs | 197659 | [197659-neosaurs.json](./197659-neosaurs.json) |
 | Neospace | 230945 | [230945-neospace.json](./230945-neospace.json) |
+| Neosphere of the Deep-Blue Sky: Legacy | 410694 | [410694-neosphere-of-the-deep-blue-sky-legacy.json](./410694-neosphere-of-the-deep-blue-sky-legacy.json) |
 | NeoSprint | 295286 | [295286-neosprint.json](./295286-neosprint.json) |
 | Neostalker | 432802 | [432802-neostalker.json](./432802-neostalker.json) |
 | NeoSticks | 97086 | [97086-neosticks.json](./97086-neosticks.json) |
@@ -5867,6 +5869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Gaiden III: The Ancient Ship of Doom | 239928 | [239928-ninja-gaiden-iii-the-ancient-ship-of-doom.json](./239928-ninja-gaiden-iii-the-ancient-ship-of-doom.json) |
 | Ninja Gaiden III: The Ancient Ship of Doom | 40853 | [40853-ninja-gaiden-iii-the-ancient-ship-of-doom.json](./40853-ninja-gaiden-iii-the-ancient-ship-of-doom.json) |
 | Ninja Gaiden Shadow | 48929 | [48929-ninja-gaiden-shadow.json](./48929-ninja-gaiden-shadow.json) |
+| Ninja Gaiden Shadow DX | 409776 | [409776-ninja-gaiden-shadow-dx.json](./409776-ninja-gaiden-shadow-dx.json) |
 | Ninja Gaiden Sigma | 5974 | [5974-ninja-gaiden-sigma.json](./5974-ninja-gaiden-sigma.json) |
 | Ninja Gaiden Sigma 2 | 7385 | [7385-ninja-gaiden-sigma-2.json](./7385-ninja-gaiden-sigma-2.json) |
 | Ninja Gaiden Sigma 2 Black | 243917 | [243917-ninja-gaiden-sigma-2-black.json](./243917-ninja-gaiden-sigma-2-black.json) |
@@ -8730,6 +8733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Number Factory | 385027 | [385027-number-factory.json](./385027-number-factory.json) |
 | Number Fields | 325904 | [325904-number-fields.json](./325904-number-fields.json) |
 | Number Gacha | 402241 | [402241-number-gacha.json](./402241-number-gacha.json) |
+| Number Game | 409568 | [409568-number-game.json](./409568-number-game.json) |
 | Number Game: 24 Points | 369736 | [369736-number-game-24-points.json](./369736-number-game-24-points.json) |
 | Number Guesser | 97905 | [97905-number-guesser.json](./97905-number-guesser.json) |
 | Number Hunt | 101319 | [101319-number-hunt.json](./101319-number-hunt.json) |
