@@ -3238,6 +3238,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taylordle | 330295 | [330295-taylordle.json](./330295-taylordle.json) |
 | Tayto Runner | 330348 | [330348-tayto-runner.json](./330348-tayto-runner.json) |
 | Tayto Says | 330349 | [330349-tayto-says.json](./330349-tayto-says.json) |
+| Tayumi. | 397979 | [397979-tayumi.json](./397979-tayumi.json) |
 | Tayutama 2-you're the only one- ENG ver. | 82046 | [82046-tayutama-2-youre-the-only-one-eng-ver.json](./82046-tayutama-2-youre-the-only-one-eng-ver.json) |
 | Tayutama 2: You're the only one | 153694 | [153694-tayutama-2-youre-the-only-one.json](./153694-tayutama-2-youre-the-only-one.json) |
 | Tayutama 2: You're the only one | 30612 | [30612-tayutama-2-youre-the-only-one.json](./30612-tayutama-2-youre-the-only-one.json) |
@@ -7362,6 +7363,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bell of Time | 303940 | [303940-the-bell-of-time.json](./303940-the-bell-of-time.json) |
 | The Bell Tolls | 426493 | [426493-the-bell-tolls.json](./426493-the-bell-tolls.json) |
 | The Belligerence | 290051 | [290051-the-belligerence.json](./290051-the-belligerence.json) |
+| The BellKnight Series Act1: Naitoharuto no Maken | 398183 | [398183-the-bellknight-series-act1-naitoharuto-no-maken.json](./398183-the-bellknight-series-act1-naitoharuto-no-maken.json) |
+| The BellKnight Series Act2: BellKnight to Luna no Kishi | 398189 | [398189-the-bellknight-series-act2-bellknight-to-luna-no-kishi.json](./398189-the-bellknight-series-act2-bellknight-to-luna-no-kishi.json) |
+| The BellKnight Series Gaiden: Christ Rose | 398208 | [398208-the-bellknight-series-gaiden-christ-rose.json](./398208-the-bellknight-series-gaiden-christ-rose.json) |
 | The Bellows | 31238 | [31238-the-bellows.json](./31238-the-bellows.json) |
 | The Bells | 13392 | [13392-the-bells.json](./13392-the-bells.json) |
 | The Bells' Arietta | 313334 | [313334-the-bells-arietta.json](./313334-the-bells-arietta.json) |
@@ -7507,6 +7511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Biorift | 376550 | [376550-the-biorift.json](./376550-the-biorift.json) |
 | The BioWare Bundle | 178402 | [178402-the-bioware-bundle.json](./178402-the-bioware-bundle.json) |
 | The Bird and the Bicycle | 298780 | [298780-the-bird-and-the-bicycle.json](./298780-the-bird-and-the-bicycle.json) |
+| The Bird and the Sea | 397832 | [397832-the-bird-and-the-sea.json](./397832-the-bird-and-the-sea.json) |
 | The Bird Museum | 182545 | [182545-the-bird-museum.json](./182545-the-bird-museum.json) |
 | The Bird of a Thousand Voices | 330469 | [330469-the-bird-of-a-thousand-voices.json](./330469-the-bird-of-a-thousand-voices.json) |
 | The Bird of the North | 403905 | [403905-the-bird-of-the-north.json](./403905-the-bird-of-the-north.json) |
@@ -18489,6 +18494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sandbox | 407681 | [407681-the-sandbox.json](./407681-the-sandbox.json) |
 | The Sandbox - Building & Craft | 90705 | [90705-the-sandbox-building-and-craft.json](./90705-the-sandbox-building-and-craft.json) |
 | The Sandbox Evolution | 25943 | [25943-the-sandbox-evolution.json](./25943-the-sandbox-evolution.json) |
+| The Sandbox of God | 399682 | [399682-the-sandbox-of-god.json](./399682-the-sandbox-of-god.json) |
 | The Sandbox of God: Remastered Edition | 57590 | [57590-the-sandbox-of-god-remastered-edition.json](./57590-the-sandbox-of-god-remastered-edition.json) |
 | The Sandbox: The Humans | 170569 | [170569-the-sandbox-the-humans.json](./170569-the-sandbox-the-humans.json) |
 | The Sands of Egypt | 23688 | [23688-the-sands-of-egypt.json](./23688-the-sands-of-egypt.json) |
@@ -22397,6 +22403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The_Painther | 410884 | [410884-the-painther.json](./410884-the-painther.json) |
 | The_Right_Song_Now.mp3 | 138334 | [138334-the-right-song-now-mp3.json](./138334-the-right-song-now-mp3.json) |
 | The.Thend.End | 112992 | [112992-the-thend-end.json](./112992-the-thend-end.json) |
+| The"BellKnight series"Act3: Past Gallery | 398214 | [398214-the-bellknight-series-act3-past-gallery.json](./398214-the-bellknight-series-act3-past-gallery.json) |
 | The400 Mini | 286590 | [286590-the400-mini.json](./286590-the400-mini.json) |
 | Thea 2: Rat Tales & More | 249721 | [249721-thea-2-rat-tales-and-more.json](./249721-thea-2-rat-tales-and-more.json) |
 | Thea 2: The Shattering | 110415 | [110415-thea-2-the-shattering.json](./110415-thea-2-the-shattering.json) |
@@ -34645,6 +34652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trapped | 148725 | [148725-trapped.json](./148725-trapped.json) |
 | Trapped | 305360 | [305360-trapped.json](./305360-trapped.json) |
 | Trapped | 360621 | [360621-trapped.json](./360621-trapped.json) |
+| Trapped | 399468 | [399468-trapped.json](./399468-trapped.json) |
 | Trapped | 99675 | [99675-trapped.json](./99675-trapped.json) |
 | Trapped 2 | 84296 | [84296-trapped-2.json](./84296-trapped-2.json) |
 | Trapped 2: Pirates | 311648 | [311648-trapped-2-pirates.json](./311648-trapped-2-pirates.json) |
@@ -34816,6 +34824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trauma Record | 347577 | [347577-trauma-record.json](./347577-trauma-record.json) |
 | Trauma Simulator | 125728 | [125728-trauma-simulator.json](./125728-trauma-simulator.json) |
 | Trauma Squad | 253818 | [253818-trauma-squad.json](./253818-trauma-squad.json) |
+| Trauma Traum: Suigan no Ningyou | 400263 | [400263-trauma-traum-suigan-no-ningyou.json](./400263-trauma-traum-suigan-no-ningyou.json) |
 | Trauma: Broken Paradise | 238494 | [238494-trauma-broken-paradise.json](./238494-trauma-broken-paradise.json) |
 | Trauma: Pro Wrestling | 288565 | [288565-trauma-pro-wrestling.json](./288565-trauma-pro-wrestling.json) |
 | TraumaCore Violence | 236518 | [236518-traumacore-violence.json](./236518-traumacore-violence.json) |
