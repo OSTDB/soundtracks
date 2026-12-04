@@ -177,7 +177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacay Volley | 422765 | [422765-vacay-volley.json](./422765-vacay-volley.json) |
 | VacBot Simulator | 389716 | [389716-vacbot-simulator.json](./389716-vacbot-simulator.json) |
 | Vaccine | 147168 | [147168-vaccine.json](./147168-vaccine.json) |
-| Vaccine | 30698 | [30698-vaccine.json](./30698-vaccine.json) |
 | Vaccine A | 166880 | [166880-vaccine-a.json](./166880-vaccine-a.json) |
 | Vaccine Case | 237959 | [237959-vaccine-case.json](./237959-vaccine-case.json) |
 | Vaccine Delivery Adventure | 187079 | [187079-vaccine-delivery-adventure.json](./187079-vaccine-delivery-adventure.json) |
@@ -2591,7 +2590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viktaram | 30343 | [30343-viktaram.json](./30343-viktaram.json) |
 | Viktor | 17328 | [17328-viktor.json](./17328-viktor.json) |
 | Viktor Crysworth | 132731 | [132731-viktor-crysworth.json](./132731-viktor-crysworth.json) |
-| Viktor, a Steampunk Adventure | 30670 | [30670-viktor-a-steampunk-adventure.json](./30670-viktor-a-steampunk-adventure.json) |
 | Viktor: Enforcer Edition | 53871 | [53871-viktor-enforcer-edition.json](./53871-viktor-enforcer-edition.json) |
 | Vila do Nevoeiro R.E.L.I.D.O | 261300 | [261300-vila-do-nevoeiro-r-e-l-i-d-o.json](./261300-vila-do-nevoeiro-r-e-l-i-d-o.json) |
 | Vila Mágica | 262211 | [262211-vila-magica.json](./262211-vila-magica.json) |
@@ -4483,7 +4481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Galactic Roller Coaster | 156196 | [156196-vr-galactic-roller-coaster.json](./156196-vr-galactic-roller-coaster.json) |
 | VR Game: Brick of War | 100431 | [100431-vr-game-brick-of-war.json](./100431-vr-game-brick-of-war.json) |
 | VR Giants | 107183 | [107183-vr-giants.json](./107183-vr-giants.json) |
-| VR GirlFriend | 30291 | [30291-vr-girlfriend.json](./30291-vr-girlfriend.json) |
 | VR Girls' Room in Darkness | 160139 | [160139-vr-girls-room-in-darkness.json](./160139-vr-girls-room-in-darkness.json) |
 | VR Gorodki | 313980 | [313980-vr-gorodki.json](./313980-vr-gorodki.json) |
 | VR Graffiti World | 151371 | [151371-vr-graffiti-world.json](./151371-vr-graffiti-world.json) |
@@ -4548,7 +4545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Mini World Roller Coaster | 192238 | [192238-vr-mini-world-roller-coaster.json](./192238-vr-mini-world-roller-coaster.json) |
 | VR Modern Wars: Advance Under Air Raid | 159408 | [159408-vr-modern-wars-advance-under-air-raid.json](./159408-vr-modern-wars-advance-under-air-raid.json) |
 | VR Monkey King | 152524 | [152524-vr-monkey-king.json](./152524-vr-monkey-king.json) |
-| VR Monster Awakens | 30176 | [30176-vr-monster-awakens.json](./30176-vr-monster-awakens.json) |
 | VR Multi-Games | 32119 | [32119-vr-multi-games.json](./32119-vr-multi-games.json) |
 | VR Mummy Girl | 206287 | [206287-vr-mummy-girl.json](./206287-vr-mummy-girl.json) |
 | VR New York Story | 369756 | [369756-vr-new-york-story.json](./369756-vr-new-york-story.json) |
