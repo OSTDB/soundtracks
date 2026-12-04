@@ -248,7 +248,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | =10 | 79794 | [79794-10.json](./79794-10.json) |
 | =7 | 197674 | [197674-7.json](./197674-7.json) |
 | > Terminal | 383380 | [383380-terminal.json](./383380-terminal.json) |
-| >//:System.Hack | 30473 | [30473-system-hack.json](./30473-system-hack.json) |
 | >Connect | 124224 | [124224-connect.json](./124224-connect.json) |
 | >Delivery | 397010 | [397010-delivery.json](./397010-delivery.json) |
 | >Meow | 315386 | [315386-meow.json](./315386-meow.json) |
@@ -262,6 +261,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 0 = 0 = 0 | 249535 | [249535-0-0-0.json](./249535-0-0-0.json) |
 | 0 Day | 30555 | [30555-0-day.json](./30555-0-day.json) |
 | 0 Day Attack on Earth | 6172 | [6172-0-day-attack-on-earth.json](./6172-0-day-attack-on-earth.json) |
+| 0 Day Attack on Earth: London Map Pack | 395130 | [395130-0-day-attack-on-earth-london-map-pack.json](./395130-0-day-attack-on-earth-london-map-pack.json) |
+| 0 Day Attack on Earth: Night Missions Map Pack | 395131 | [395131-0-day-attack-on-earth-night-missions-map-pack.json](./395131-0-day-attack-on-earth-night-missions-map-pack.json) |
 | 0 de Waru Kinou | 376633 | [376633-0-de-waru-kinou.json](./376633-0-de-waru-kinou.json) |
 | 0 Degrees | 148083 | [148083-0-degrees.json](./148083-0-degrees.json) |
 | 0 Gravity Y3030 | 59721 | [59721-0-gravity-y3030.json](./59721-0-gravity-y3030.json) |
@@ -324,6 +325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 03.04 | 113188 | [113188-03-04.json](./113188-03-04.json) |
 | 07Gorillas | 325492 | [325492-07gorillas.json](./325492-07gorillas.json) |
 | 07th Theater | 258995 | [258995-07th-theater.json](./258995-07th-theater.json) |
+| 08:46 | 394948 | [394948-08-46.json](./394948-08-46.json) |
 | 0818 Petrichor Lane | 421061 | [421061-0818-petrichor-lane.json](./421061-0818-petrichor-lane.json) |
 | 0927 | 316429 | [316429-0927.json](./316429-0927.json) |
 | 0Gravity | 120001 | [120001-0gravity.json](./120001-0gravity.json) |
