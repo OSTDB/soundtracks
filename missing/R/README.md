@@ -1768,6 +1768,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RalliSport Challenge 2 | 5997 | [5997-rallisport-challenge-2.json](./5997-rallisport-challenge-2.json) |
 | Rallo Gump | 73148 | [73148-rallo-gump.json](./73148-rallo-gump.json) |
 | Rally | 197381 | [197381-rally.json](./197381-rally.json) |
+| Rally | 409050 | [409050-rally.json](./409050-rally.json) |
 | Rally 3D | 261078 | [261078-rally-3d.json](./261078-rally-3d.json) |
 | Rally 9000 | 212041 | [212041-rally-9000.json](./212041-rally-9000.json) |
 | Rally Ar | 266843 | [266843-rally-ar.json](./266843-rally-ar.json) |
@@ -3904,6 +3905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebellion Corporation | 230970 | [230970-rebellion-corporation.json](./230970-rebellion-corporation.json) |
 | Rebellion Gaia | 164165 | [164165-rebellion-gaia.json](./164165-rebellion-gaia.json) |
 | Rebellion Godsoul: Awakening | 173896 | [173896-rebellion-godsoul-awakening.json](./173896-rebellion-godsoul-awakening.json) |
+| Rebellion Istuooll | 409138 | [409138-rebellion-istuooll.json](./409138-rebellion-istuooll.json) |
 | Rebellion Princess | 391330 | [391330-rebellion-princess.json](./391330-rebellion-princess.json) |
 | Rebellion Saga | 334282 | [334282-rebellion-saga.json](./334282-rebellion-saga.json) |
 | Rebellion Stryker | 316471 | [316471-rebellion-stryker.json](./316471-rebellion-stryker.json) |
@@ -5532,6 +5534,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relay | 179989 | [179989-relay.json](./179989-relay.json) |
 | Relay | 376814 | [376814-relay.json](./376814-relay.json) |
 | Relay (Kari) | 413061 | [413061-relay-kari.json](./413061-relay-kari.json) |
+| Relay Moe | 407572 | [407572-relay-moe.json](./407572-relay-moe.json) |
 | RelayCars | 113521 | [113521-relaycars.json](./113521-relaycars.json) |
 | Relayer | 113594 | [113594-relayer.json](./113594-relayer.json) |
 | Relayer Advanced | 221481 | [221481-relayer-advanced.json](./221481-relayer-advanced.json) |
@@ -7529,6 +7532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reversal of Deck | 283717 | [283717-reversal-of-deck.json](./283717-reversal-of-deck.json) |
 | Reversary | 204197 | [204197-reversary.json](./204197-reversary.json) |
 | Reverse | 153147 | [153147-reverse.json](./153147-reverse.json) |
+| Reverse | 409059 | [409059-reverse.json](./409059-reverse.json) |
 | Reverse 1999: 1987 Cosmic Overture | 351500 | [351500-reverse-1999-1987-cosmic-overture.json](./351500-reverse-1999-1987-cosmic-overture.json) |
 | Reverse 1999: A Flowing Feast | 384575 | [384575-reverse-1999-a-flowing-feast.json](./384575-reverse-1999-a-flowing-feast.json) |
 | Reverse 1999: A Long Long Way | 374300 | [374300-reverse-1999-a-long-long-way.json](./374300-reverse-1999-a-long-long-way.json) |
