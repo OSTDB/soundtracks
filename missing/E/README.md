@@ -4014,6 +4014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enchant Farm | 287329 | [287329-enchant-farm.json](./287329-enchant-farm.json) |
 | Enchant the East | 391392 | [391392-enchant-the-east.json](./391392-enchant-the-east.json) |
 | Enchant U | 133712 | [133712-enchant-u.json](./133712-enchant-u.json) |
+| Enchant Worldle | 414806 | [414806-enchant-worldle.json](./414806-enchant-worldle.json) |
 | Enchantasy: The Quest for the Eternal Grimoire | 356657 | [356657-enchantasy-the-quest-for-the-eternal-grimoire.json](./356657-enchantasy-the-quest-for-the-eternal-grimoire.json) |
 | Enchanted | 13641 | [13641-enchanted.json](./13641-enchanted.json) |
 | Enchanted | 67757 | [67757-enchanted.json](./67757-enchanted.json) |
@@ -7707,6 +7708,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eve: Ghost Enemies | 183658 | [183658-eve-ghost-enemies.json](./183658-eve-ghost-enemies.json) |
 | Eve: Ghost Enemies - Limited Edition | 183659 | [183659-eve-ghost-enemies-limited-edition.json](./183659-eve-ghost-enemies-limited-edition.json) |
 | EVE: New Generation | 70779 | [70779-eve-new-generation.json](./70779-eve-new-generation.json) |
+| EVE: New Generation - DX Pack | 415669 | [415669-eve-new-generation-dx-pack.json](./415669-eve-new-generation-dx-pack.json) |
 | Eve: Rebirth Terror | 112911 | [112911-eve-rebirth-terror.json](./112911-eve-rebirth-terror.json) |
 | Eve: The Fatal Attraction | 44730 | [44730-eve-the-fatal-attraction.json](./44730-eve-the-fatal-attraction.json) |
 | EVE: The Lost One | 45388 | [45388-eve-the-lost-one.json](./45388-eve-the-lost-one.json) |
@@ -8574,6 +8576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EX-802 | 330942 | [330942-ex-802.json](./330942-ex-802.json) |
 | Ex-Argent: Menes no Sairyuu | 206566 | [206566-ex-argent-menes-no-sairyuu.json](./206566-ex-argent-menes-no-sairyuu.json) |
 | Ex-Fraktion | 181370 | [181370-ex-fraktion.json](./181370-ex-fraktion.json) |
+| Ex-Libris | 431893 | [431893-ex-libris.json](./431893-ex-libris.json) |
 | Ex-Master, Zombie | 419260 | [419260-ex-master-zombie.json](./419260-ex-master-zombie.json) |
 | Ex-Mutants | 36738 | [36738-ex-mutants.json](./36738-ex-mutants.json) |
 | Ex-Wife Demon Hunter | 421127 | [421127-ex-wife-demon-hunter.json](./421127-ex-wife-demon-hunter.json) |
