@@ -2152,7 +2152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tank De La Muerta | 178796 | [178796-tank-de-la-muerta.json](./178796-tank-de-la-muerta.json) |
 | Tank Defender | 187895 | [187895-tank-defender.json](./187895-tank-defender.json) |
 | Tank Defense Division | 31760 | [31760-tank-defense-division.json](./31760-tank-defense-division.json) |
-| Tank Destroyer | 29293 | [29293-tank-destroyer.json](./29293-tank-destroyer.json) |
 | Tank Domination | 343877 | [343877-tank-domination.json](./343877-tank-domination.json) |
 | Tank Duel 3D | 219770 | [219770-tank-duel-3d.json](./219770-tank-duel-3d.json) |
 | Tank Elite | 82130 | [82130-tank-elite.json](./82130-tank-elite.json) |
@@ -2208,7 +2207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tank Of The Kayra | 279912 | [279912-tank-of-the-kayra.json](./279912-tank-of-the-kayra.json) |
 | Tank of War-VR | 81051 | [81051-tank-of-war-vr.json](./81051-tank-of-war-vr.json) |
 | Tank Off | 137554 | [137554-tank-off.json](./137554-tank-off.json) |
-| Tank On Tank Digital - West Front | 29011 | [29011-tank-on-tank-digital-west-front.json](./29011-tank-on-tank-digital-west-front.json) |
 | Tank on Tank Digital: Bundle West - East Front | 53720 | [53720-tank-on-tank-digital-bundle-west-east-front.json](./53720-tank-on-tank-digital-bundle-west-east-front.json) |
 | Tank Online: War Shooting Simulator | 240094 | [240094-tank-online-war-shooting-simulator.json](./240094-tank-online-war-shooting-simulator.json) |
 | Tank Onslaught | 147811 | [147811-tank-onslaught.json](./147811-tank-onslaught.json) |
@@ -2907,7 +2905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tarot Tokens | 417282 | [417282-tarot-tokens.json](./417282-tarot-tokens.json) |
 | Tarot Uranai | 254587 | [254587-tarot-uranai.json](./254587-tarot-uranai.json) |
 | Tarot: Theo's Quest | 190416 | [190416-tarot-theos-quest.json](./190416-tarot-theos-quest.json) |
-| Tarotica Voo Doo | 28737 | [28737-tarotica-voo-doo.json](./28737-tarotica-voo-doo.json) |
 | Tarr Chronicles | 66757 | [66757-tarr-chronicles.json](./66757-tarr-chronicles.json) |
 | Tarragona 1+2: Escipions Tower/Escipions Caves | 315547 | [315547-tarragona-1-2-escipions-tower-escipions-caves.json](./315547-tarragona-1-2-escipions-tower-escipions-caves.json) |
 | Tarragona 3: Devil's Bridge | 315549 | [315549-tarragona-3-devils-bridge.json](./315549-tarragona-3-devils-bridge.json) |
@@ -8920,7 +8917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Crow: City of Angels | 8538 | [8538-the-crow-city-of-angels.json](./8538-the-crow-city-of-angels.json) |
 | The Crow's Eye | 6730 | [6730-the-crows-eye.json](./6730-the-crows-eye.json) |
 | The Crow's Eye: Deluxe Edition | 187854 | [187854-the-crows-eye-deluxe-edition.json](./187854-the-crows-eye-deluxe-edition.json) |
-| The Crowded party game collection | 28887 | [28887-the-crowded-party-game-collection.json](./28887-the-crowded-party-game-collection.json) |
 | The Crown & The Flame: Book 1 | 313634 | [313634-the-crown-and-the-flame-book-1.json](./313634-the-crown-and-the-flame-book-1.json) |
 | The Crown & The Flame: Book 2 | 313635 | [313635-the-crown-and-the-flame-book-2.json](./313635-the-crown-and-the-flame-book-2.json) |
 | The Crown & The Flame: Book 3 | 313637 | [313637-the-crown-and-the-flame-book-3.json](./313637-the-crown-and-the-flame-book-3.json) |
@@ -10875,7 +10871,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fighting Cubes | 181748 | [181748-the-fighting-cubes.json](./181748-the-fighting-cubes.json) |
 | The Fighting Wolf AT | 268897 | [268897-the-fighting-wolf-at.json](./268897-the-fighting-wolf-at.json) |
 | The Filfth of Us | 284280 | [284280-the-filfth-of-us.json](./284280-the-filfth-of-us.json) |
-| The Filmmaker - A Text Adventure | 29409 | [29409-the-filmmaker-a-text-adventure.json](./29409-the-filmmaker-a-text-adventure.json) |
 | The Final Act | 324280 | [324280-the-final-act.json](./324280-the-final-act.json) |
 | The Final Answer | 211114 | [211114-the-final-answer.json](./211114-the-final-answer.json) |
 | The Final Ascent | 408826 | [408826-the-final-ascent.json](./408826-the-final-ascent.json) |
@@ -12053,7 +12048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Growth Project | 26614 | [26614-the-growth-project.json](./26614-the-growth-project.json) |
 | The Grugs: Origins | 262969 | [262969-the-grugs-origins.json](./262969-the-grugs-origins.json) |
 | The Guard | 238686 | [238686-the-guard.json](./238686-the-guard.json) |
-| The Guard of the Dungeon | 29297 | [29297-the-guard-of-the-dungeon.json](./29297-the-guard-of-the-dungeon.json) |
 | The Guardhouse | 271321 | [271321-the-guardhouse.json](./271321-the-guardhouse.json) |
 | The Guardian | 149495 | [149495-the-guardian.json](./149495-the-guardian.json) |
 | The Guardian | 219967 | [219967-the-guardian.json](./219967-the-guardian.json) |
@@ -19575,7 +19569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Snare Below | 415470 | [415470-the-snare-below.json](./415470-the-snare-below.json) |
 | The Sniper | 349841 | [349841-the-sniper.json](./349841-the-sniper.json) |
 | The Sniper 2 | 44625 | [44625-the-sniper-2.json](./44625-the-sniper-2.json) |
-| The Sniper VR | 28936 | [28936-the-sniper-vr.json](./28936-the-sniper-vr.json) |
 | The Snow Fable | 54293 | [54293-the-snow-fable.json](./54293-the-snow-fable.json) |
 | The Snow Fable: Mystery of the Flame | 207515 | [207515-the-snow-fable-mystery-of-the-flame.json](./207515-the-snow-fable-mystery-of-the-flame.json) |
 | The Snow Fable: Mystery of the Flame - Collector's Edition | 416238 | [416238-the-snow-fable-mystery-of-the-flame-collectors-edition.json](./416238-the-snow-fable-mystery-of-the-flame-collectors-edition.json) |
@@ -22647,7 +22640,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Théoros | 412185 | [412185-theoros.json](./412185-theoros.json) |
 | Theory | 288813 | [288813-theory.json](./288813-theory.json) |
 | Theory | 383893 | [383893-theory.json](./383893-theory.json) |
-| Theory of Fear | 29225 | [29225-theory-of-fear.json](./29225-theory-of-fear.json) |
 | Theory of Poltaran | 186314 | [186314-theory-of-poltaran.json](./186314-theory-of-poltaran.json) |
 | Theory Works: Your Friends Don’t | 423198 | [423198-theory-works-your-friends-don-t.json](./423198-theory-works-your-friends-don-t.json) |
 | Theos: Cities of Myth | 403819 | [403819-theos-cities-of-myth.json](./403819-theos-cities-of-myth.json) |
@@ -23099,7 +23091,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Think Tank | 245598 | [245598-think-tank.json](./245598-think-tank.json) |
 | Think Tap Turn | 100815 | [100815-think-tap-turn.json](./100815-think-tap-turn.json) |
 | Think to Die | 31084 | [31084-think-to-die.json](./31084-think-to-die.json) |
-| Think to Die 3 | 29071 | [29071-think-to-die-3.json](./29071-think-to-die-3.json) |
 | Think_ | 121057 | [121057-think.json](./121057-think.json) |
 | THiNK-X | 94539 | [94539-think-x.json](./94539-think-x.json) |
 | Think: Logik Trainer | 70447 | [70447-think-logik-trainer.json](./70447-think-logik-trainer.json) |
@@ -31208,7 +31199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower Defender Jet Mech | 417130 | [417130-tower-defender-jet-mech.json](./417130-tower-defender-jet-mech.json) |
 | Tower Defender: Hero Wars | 207270 | [207270-tower-defender-hero-wars.json](./207270-tower-defender-hero-wars.json) |
 | Tower Defense | 213813 | [213813-tower-defense.json](./213813-tower-defense.json) |
-| Tower Defense - Fantasy Tower Game | 29352 | [29352-tower-defense-fantasy-tower-game.json](./29352-tower-defense-fantasy-tower-game.json) |
 | Tower Defense 3D Fusion | 270832 | [270832-tower-defense-3d-fusion.json](./270832-tower-defense-3d-fusion.json) |
 | Tower Defense Bundle | 199779 | [199779-tower-defense-bundle.json](./199779-tower-defense-bundle.json) |
 | Tower Defense for Virus | 418405 | [418405-tower-defense-for-virus.json](./418405-tower-defense-for-virus.json) |
@@ -37884,7 +37874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turret Sector | 55394 | [55394-turret-sector.json](./55394-turret-sector.json) |
 | Turret Syndrome | 81596 | [81596-turret-syndrome.json](./81596-turret-syndrome.json) |
 | Turret Tech | 106155 | [106155-turret-tech.json](./106155-turret-tech.json) |
-| Turret Terminator | 29364 | [29364-turret-terminator.json](./29364-turret-terminator.json) |
 | Turret Tower | 413730 | [413730-turret-tower.json](./413730-turret-tower.json) |
 | TurretCraft | 34272 | [34272-turretcraft.json](./34272-turretcraft.json) |
 | TurretGirls | 347243 | [347243-turretgirls.json](./347243-turretgirls.json) |
