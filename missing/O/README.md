@@ -5549,6 +5549,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Our Life: Beginnings & Always - Baxter's Story | 248049 | [248049-our-life-beginnings-and-always-baxters-story.json](./248049-our-life-beginnings-and-always-baxters-story.json) |
 | Our Life: Beginnings & Always - Derek's Story | 216140 | [216140-our-life-beginnings-and-always-dereks-story.json](./216140-our-life-beginnings-and-always-dereks-story.json) |
 | Our Life: Now & Forever | 187392 | [187392-our-life-now-and-forever.json](./187392-our-life-now-and-forever.json) |
+| Our Life: Now & Forever - Step 1 Expansion | 432635 | [432635-our-life-now-and-forever-step-1-expansion.json](./432635-our-life-now-and-forever-step-1-expansion.json) |
+| Our Life: Now & Forever - Step 2 Expansion | 432639 | [432639-our-life-now-and-forever-step-2-expansion.json](./432639-our-life-now-and-forever-step-2-expansion.json) |
 | Our Light Affliction: Spider's Covenant | 408537 | [408537-our-light-affliction-spiders-covenant.json](./408537-our-light-affliction-spiders-covenant.json) |
 | Our Little Chase | 231702 | [231702-our-little-chase.json](./231702-our-little-chase.json) |
 | Our Little Friend | 310770 | [310770-our-little-friend.json](./310770-our-little-friend.json) |
