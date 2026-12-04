@@ -89,7 +89,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wacky Waiters | 92370 | [92370-wacky-waiters.json](./92370-wacky-waiters.json) |
 | Wacky Weapons | 244346 | [244346-wacky-weapons.json](./244346-wacky-weapons.json) |
 | Wacky West | 332992 | [332992-wacky-west.json](./332992-wacky-west.json) |
-| Wacky Wings VR | 30162 | [30162-wacky-wings-vr.json](./30162-wacky-wings-vr.json) |
 | Wacky Winter | 124415 | [124415-wacky-winter.json](./124415-wacky-winter.json) |
 | Wacky Wizard | 70751 | [70751-wacky-wizard.json](./70751-wacky-wizard.json) |
 | Wacky Wizarding Dungeon | 169653 | [169653-wacky-wizarding-dungeon.json](./169653-wacky-wizarding-dungeon.json) |
@@ -2065,7 +2064,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warm Village | 80949 | [80949-warm-village.json](./80949-warm-village.json) |
 | Warmace: Miniature Shop Simulator | 423203 | [423203-warmace-miniature-shop-simulator.json](./423203-warmace-miniature-shop-simulator.json) |
 | Warmachine: Rogue-Scout | 425198 | [425198-warmachine-rogue-scout.json](./425198-warmachine-rogue-scout.json) |
-| Warmada | 30798 | [30798-warmada.json](./30798-warmada.json) |
 | Warmage | 280234 | [280234-warmage.json](./280234-warmage.json) |
 | WarMage | 26542 | [26542-warmage.json](./26542-warmage.json) |
 | WarMages | 68676 | [68676-warmages.json](./68676-warmages.json) |
@@ -3773,7 +3771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Welcome Home | 327352 | [327352-welcome-home.json](./327352-welcome-home.json) |
 | Welcome Home 2 | 181062 | [181062-welcome-home-2.json](./181062-welcome-home-2.json) |
 | Welcome Home Jacob | 232211 | [232211-welcome-home-jacob.json](./232211-welcome-home-jacob.json) |
-| Welcome Home, Love | 30594 | [30594-welcome-home-love.json](./30594-welcome-home-love.json) |
 | Welcome Home, Sweetie | 363079 | [363079-welcome-home-sweetie.json](./363079-welcome-home-sweetie.json) |
 | Welcome House | 62987 | [62987-welcome-house.json](./62987-welcome-house.json) |
 | Welcome House 2: Keaton and His Uncle | 62985 | [62985-welcome-house-2-keaton-and-his-uncle.json](./62985-welcome-house-2-keaton-and-his-uncle.json) |
@@ -4435,7 +4432,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What the Golf? Sporty Sports! | 135804 | [135804-what-the-golf-sporty-sports.json](./135804-what-the-golf-sporty-sports.json) |
 | What The Gravity | 266013 | [266013-what-the-gravity.json](./266013-what-the-gravity.json) |
 | What The Hack! | 351278 | [351278-what-the-hack.json](./351278-what-the-hack.json) |
-| What the Heck, Dude? | 30662 | [30662-what-the-heck-dude.json](./30662-what-the-heck-dude.json) |
 | What the Hell | 263096 | [263096-what-the-hell.json](./263096-what-the-hell.json) |
 | What the hen! | 120244 | [120244-what-the-hen.json](./120244-what-the-hen.json) |
 | What the K-Drama?! | 428141 | [428141-what-the-k-drama.json](./428141-what-the-k-drama.json) |
@@ -5126,7 +5122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whiplash | 411608 | [411608-whiplash.json](./411608-whiplash.json) |
 | Whiplash | 6233 | [6233-whiplash.json](./6233-whiplash.json) |
 | Whiplash | 95503 | [95503-whiplash.json](./95503-whiplash.json) |
-| Whiplash - Crash Valley | 30652 | [30652-whiplash-crash-valley.json](./30652-whiplash-crash-valley.json) |
 | Whiplash Taxi Co | 293768 | [293768-whiplash-taxi-co.json](./293768-whiplash-taxi-co.json) |
 | Whipped and Steamy: Cosplay Café | 134807 | [134807-whipped-and-steamy-cosplay-cafe.json](./134807-whipped-and-steamy-cosplay-cafe.json) |
 | Whippet At Large | 395728 | [395728-whippet-at-large.json](./395728-whippet-at-large.json) |
@@ -9204,7 +9199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Boss | 189872 | [189872-world-boss.json](./189872-world-boss.json) |
 | World Boxing | 48599 | [48599-world-boxing.json](./48599-world-boxing.json) |
 | World Boxing Challenge | 237372 | [237372-world-boxing-challenge.json](./237372-world-boxing-challenge.json) |
-| World Boxing Manager | 30292 | [30292-world-boxing-manager.json](./30292-world-boxing-manager.json) |
 | World Builder | 29518 | [29518-world-builder.json](./29518-world-builder.json) |
 | World Bus Driving Simulator | 174613 | [174613-world-bus-driving-simulator.json](./174613-world-bus-driving-simulator.json) |
 | World Challenge Golf | 385844 | [385844-world-challenge-golf.json](./385844-world-challenge-golf.json) |
@@ -9391,7 +9385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Jockey | 37650 | [37650-world-jockey.json](./37650-world-jockey.json) |
 | World Jongg | 205875 | [205875-world-jongg.json](./205875-world-jongg.json) |
 | World Karate Championship | 79620 | [79620-world-karate-championship.json](./79620-world-karate-championship.json) |
-| World Keepers: Last Resort | 30380 | [30380-world-keepers-last-resort.json](./30380-world-keepers-last-resort.json) |
 | World Kicks | 311379 | [311379-world-kicks.json](./311379-world-kicks.json) |
 | World Kitchen Fever Cooking | 88635 | [88635-world-kitchen-fever-cooking.json](./88635-world-kitchen-fever-cooking.json) |
 | World Leader Card Game | 119779 | [119779-world-leader-card-game.json](./119779-world-leader-card-game.json) |
