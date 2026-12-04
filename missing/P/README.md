@@ -13000,6 +13000,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Legends: Arceus - Daybreak | 221843 | [221843-pokemon-legends-arceus-daybreak.json](./221843-pokemon-legends-arceus-daybreak.json) |
 | Pokémon Legends: Z-A - Mega Dimension | 366894 | [366894-pokemon-legends-z-a-mega-dimension.json](./366894-pokemon-legends-z-a-mega-dimension.json) |
 | Pokémon Legends: Z-A - Nintendo Switch 2 Edition + Mega Dimension | 430023 | [430023-pokemon-legends-z-a-nintendo-switch-2-edition-mega-dimension.json](./430023-pokemon-legends-z-a-nintendo-switch-2-edition-mega-dimension.json) |
+| Pokémon Let's Go: Peerless Pikachu & Exquisite Eevee Plus | 410408 | [410408-pokemon-lets-go-peerless-pikachu-and-exquisite-eevee-plus.json](./410408-pokemon-lets-go-peerless-pikachu-and-exquisite-eevee-plus.json) |
 | Pokémon Light Platinum | 129821 | [129821-pokemon-light-platinum.json](./129821-pokemon-light-platinum.json) |
 | Pokemon Lightning Yellow | 365745 | [365745-pokemon-lightning-yellow.json](./365745-pokemon-lightning-yellow.json) |
 | Pokémon Lime Version | 359917 | [359917-pokemon-lime-version.json](./359917-pokemon-lime-version.json) |
@@ -13481,6 +13482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PokeQuest VR | 201764 | [201764-pokequest-vr.json](./201764-pokequest-vr.json) |
 | Pokequizz | 430229 | [430229-pokequizz.json](./430229-pokequizz.json) |
 | Poker | 366922 | [366922-poker.json](./366922-poker.json) |
+| Poker | 409570 | [409570-poker.json](./409570-poker.json) |
 | Poker 1 | 86065 | [86065-poker-1.json](./86065-poker-1.json) |
 | Poker Academy: Texas Hold 'Em Version | 209349 | [209349-poker-academy-texas-hold-em-version.json](./209349-poker-academy-texas-hold-em-version.json) |
 | Poker Academy: Texas Hold'em 2 | 209350 | [209350-poker-academy-texas-holdem-2.json](./209350-poker-academy-texas-holdem-2.json) |
