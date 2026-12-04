@@ -3194,6 +3194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Passage 4 | 30012 | [30012-passage-4.json](./30012-passage-4.json) |
 | Passage 4: Christmas Edition | 97132 | [97132-passage-4-christmas-edition.json](./97132-passage-4-christmas-edition.json) |
 | Passage IV: Race to the Grave | 342183 | [342183-passage-iv-race-to-the-grave.json](./342183-passage-iv-race-to-the-grave.json) |
+| Passage to Demarr | 395980 | [395980-passage-to-demarr.json](./395980-passage-to-demarr.json) |
 | Passage to Malkuth | 132744 | [132744-passage-to-malkuth.json](./132744-passage-to-malkuth.json) |
 | Passage Zero | 416540 | [416540-passage-zero.json](./416540-passage-zero.json) |
 | Passage: A Job Interview Simulator! | 237360 | [237360-passage-a-job-interview-simulator.json](./237360-passage-a-job-interview-simulator.json) |
@@ -8908,6 +8909,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirates of the Caribbean: The Curse of the Black Pearl | 19218 | [19218-pirates-of-the-caribbean-the-curse-of-the-black-pearl.json](./19218-pirates-of-the-caribbean-the-curse-of-the-black-pearl.json) |
 | Pirates of the Caribbean: The Legend of Jack Sparrow | 23138 | [23138-pirates-of-the-caribbean-the-legend-of-jack-sparrow.json](./23138-pirates-of-the-caribbean-the-legend-of-jack-sparrow.json) |
 | Pirates of the Caribbean: Tides of War | 97500 | [97500-pirates-of-the-caribbean-tides-of-war.json](./97500-pirates-of-the-caribbean-tides-of-war.json) |
+| Pirates of the Carob Bean | 396447 | [396447-pirates-of-the-carob-bean.json](./396447-pirates-of-the-carob-bean.json) |
 | Pirates of the Maverta | 187731 | [187731-pirates-of-the-maverta.json](./187731-pirates-of-the-maverta.json) |
 | Pirates of the Sea | 165770 | [165770-pirates-of-the-sea.json](./165770-pirates-of-the-sea.json) |
 | Pirates of the Seven Seas | 264256 | [264256-pirates-of-the-seven-seas.json](./264256-pirates-of-the-seven-seas.json) |
@@ -13117,6 +13119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Platinum Randomizer | 329890 | [329890-pokemon-platinum-randomizer.json](./329890-pokemon-platinum-randomizer.json) |
 | Pokémon Platinum Redux​ | 337416 | [337416-pokemon-platinum-redux.json](./337416-pokemon-platinum-redux.json) |
 | Pokémon Platinum Version PC Port | 403089 | [403089-pokemon-platinum-version-pc-port.json](./403089-pokemon-platinum-version-pc-port.json) |
+| Pokémon PlatinumQoL | 396184 | [396184-pokemon-platinumqol.json](./396184-pokemon-platinumqol.json) |
 | Pokémon Play It! | 80213 | [80213-pokemon-play-it.json](./80213-pokemon-play-it.json) |
 | Pokémon Play It! Version 2 | 24959 | [24959-pokemon-play-it-version-2.json](./24959-pokemon-play-it-version-2.json) |
 | Pokémon Playhouse | 68380 | [68380-pokemon-playhouse.json](./68380-pokemon-playhouse.json) |
@@ -16560,6 +16563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prime Arena | 67874 | [67874-prime-arena.json](./67874-prime-arena.json) |
 | Prime Directive | 212676 | [212676-prime-directive.json](./212676-prime-directive.json) |
 | Prime Elements | 99403 | [99403-prime-elements.json](./99403-prime-elements.json) |
+| Prime Girl | 396784 | [396784-prime-girl.json](./396784-prime-girl.json) |
 | Prime Horror II | 215328 | [215328-prime-horror-ii.json](./215328-prime-horror-ii.json) |
 | Prime Jump | 245642 | [245642-prime-jump.json](./245642-prime-jump.json) |
 | Prime Minister's Questions: The Game | 64218 | [64218-prime-ministers-questions-the-game.json](./64218-prime-ministers-questions-the-game.json) |
@@ -21287,6 +21291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Quest: Galactrix | 8980 | [8980-puzzle-quest-galactrix.json](./8980-puzzle-quest-galactrix.json) |
 | Puzzle Quest: The Legend Returns | 122246 | [122246-puzzle-quest-the-legend-returns.json](./122246-puzzle-quest-the-legend-returns.json) |
 | Puzzle RailRoad | 94447 | [94447-puzzle-railroad.json](./94447-puzzle-railroad.json) |
+| Puzzle Rescue: Prime | 396745 | [396745-puzzle-rescue-prime.json](./396745-puzzle-rescue-prime.json) |
 | Puzzle Retreat | 38867 | [38867-puzzle-retreat.json](./38867-puzzle-retreat.json) |
 | Puzzle Rocks | 85356 | [85356-puzzle-rocks.json](./85356-puzzle-rocks.json) |
 | Puzzle Rogue | 379782 | [379782-puzzle-rogue.json](./379782-puzzle-rogue.json) |
