@@ -93,7 +93,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | O7 | 389116 | [389116-o7.json](./389116-o7.json) |
 | OA Family | 264751 | [264751-oa-family.json](./264751-oa-family.json) |
 | OA: Other Age | 249618 | [249618-oa-other-age.json](./249618-oa-other-age.json) |
-| Oafmatch | 30586 | [30586-oafmatch.json](./30586-oafmatch.json) |
 | Oak | 137580 | [137580-oak.json](./137580-oak.json) |
 | Oak Adventure the Maze | 235473 | [235473-oak-adventure-the-maze.json](./235473-oak-adventure-the-maze.json) |
 | Oak Beats | 306754 | [306754-oak-beats.json](./306754-oak-beats.json) |
@@ -1046,11 +1045,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Off-Road Drive | 16274 | [16274-off-road-drive.json](./16274-off-road-drive.json) |
 | Off-Road Farming | 188679 | [188679-off-road-farming.json](./188679-off-road-farming.json) |
 | Off-Road Kings | 98993 | [98993-off-road-kings.json](./98993-off-road-kings.json) |
-| Off-Road Paradise: Trial 4x4 | 30504 | [30504-off-road-paradise-trial-4x4.json](./30504-off-road-paradise-trial-4x4.json) |
 | Off-Road Rally | 103162 | [103162-off-road-rally.json](./103162-off-road-rally.json) |
 | Off-Road Redneck Racing | 92364 | [92364-off-road-redneck-racing.json](./92364-off-road-redneck-racing.json) |
 | Off-Road Rides | 262779 | [262779-off-road-rides.json](./262779-off-road-rides.json) |
-| Off-Road Super Racing | 30483 | [30483-off-road-super-racing.json](./30483-off-road-super-racing.json) |
 | Off-Road Velociraptor Safari | 72644 | [72644-off-road-velociraptor-safari.json](./72644-off-road-velociraptor-safari.json) |
 | Off-Road With Your Friends | 426904 | [426904-off-road-with-your-friends.json](./426904-off-road-with-your-friends.json) |
 | Off-Road: Redneck Racing - Off-Road | 289319 | [289319-off-road-redneck-racing-off-road.json](./289319-off-road-redneck-racing-off-road.json) |
@@ -2390,7 +2387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once in Hell | 304440 | [304440-once-in-hell.json](./304440-once-in-hell.json) |
 | Once in my Head | 192966 | [192966-once-in-my-head.json](./192966-once-in-my-head.json) |
 | Once in the Evening | 379924 | [379924-once-in-the-evening.json](./379924-once-in-the-evening.json) |
-| Once in Yaissor | 30577 | [30577-once-in-yaissor.json](./30577-once-in-yaissor.json) |
 | Once in Yaissor 2 | 81763 | [81763-once-in-yaissor-2.json](./81763-once-in-yaissor-2.json) |
 | Once in Yaissor 3 | 212027 | [212027-once-in-yaissor-3.json](./212027-once-in-yaissor-3.json) |
 | Once Inside | 181368 | [181368-once-inside.json](./181368-once-inside.json) |
@@ -3628,7 +3624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OnSpace | 111076 | [111076-onspace.json](./111076-onspace.json) |
 | Onsui | 278256 | [278256-onsui.json](./278256-onsui.json) |
 | Ontei no Ein: Mahou Shikake no Chouritsushi | 151905 | [151905-ontei-no-ein-mahou-shikake-no-chouritsushi.json](./151905-ontei-no-ein-mahou-shikake-no-chouritsushi.json) |
-| OnTheFrontLine | 30734 | [30734-onthefrontline.json](./30734-onthefrontline.json) |
 | Onto Maizilind Unto Infinity | 372176 | [372176-onto-maizilind-unto-infinity.json](./372176-onto-maizilind-unto-infinity.json) |
 | Onto Maizilind Unto Infinity: Act I - Destruction's Wake | 252536 | [252536-onto-maizilind-unto-infinity-act-i-destructions-wake.json](./252536-onto-maizilind-unto-infinity-act-i-destructions-wake.json) |
 | Ontos | 381219 | [381219-ontos.json](./381219-ontos.json) |
@@ -5227,7 +5222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Other Spheres | 388316 | [388316-other-spheres.json](./388316-other-spheres.json) |
 | Other Submarine | 124143 | [124143-other-submarine.json](./124143-other-submarine.json) |
 | Other Super Mario Bros. U | 302761 | [302761-other-super-mario-bros-u.json](./302761-other-super-mario-bros-u.json) |
-| Other Tanks | 30777 | [30777-other-tanks.json](./30777-other-tanks.json) |
 | Other Tower | 412405 | [412405-other-tower.json](./412405-other-tower.json) |
 | Other World | 154360 | [154360-other-world.json](./154360-other-world.json) |
 | Other World Survivors | 235742 | [235742-other-world-survivors.json](./235742-other-world-survivors.json) |
