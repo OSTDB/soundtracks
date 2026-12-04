@@ -1318,6 +1318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daniel Pintado's Land of Silence | 284999 | [284999-daniel-pintados-land-of-silence.json](./284999-daniel-pintados-land-of-silence.json) |
 | Daniel X: The Ultimate Power | 67188 | [67188-daniel-x-the-ultimate-power.json](./67188-daniel-x-the-ultimate-power.json) |
 | Daniel's Jetpack Flight | 331755 | [331755-daniels-jetpack-flight.json](./331755-daniels-jetpack-flight.json) |
+| Daniel’s Nightmare | 431903 | [431903-daniel-s-nightmare.json](./431903-daniel-s-nightmare.json) |
 | Daniel's Violent Doom | 355049 | [355049-daniels-violent-doom.json](./355049-daniels-violent-doom.json) |
 | Danielle's Plant Game | 337380 | [337380-danielles-plant-game.json](./337380-danielles-plant-game.json) |
 | Danjigoku | 276122 | [276122-danjigoku.json](./276122-danjigoku.json) |
@@ -6949,6 +6950,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delia: The Traveling Witch | 252410 | [252410-delia-the-traveling-witch.json](./252410-delia-the-traveling-witch.json) |
 | Delia's Adventure | 191652 | [191652-delias-adventure.json](./191652-delias-adventure.json) |
 | Deliberate | 309956 | [309956-deliberate.json](./309956-deliberate.json) |
+| Deliberate Distortion | 411950 | [411950-deliberate-distortion.json](./411950-deliberate-distortion.json) |
+| Deliberate Distortion: Dissonance | 411952 | [411952-deliberate-distortion-dissonance.json](./411952-deliberate-distortion-dissonance.json) |
+| Deliberate Distortion: Synesthesia | 411953 | [411953-deliberate-distortion-synesthesia.json](./411953-deliberate-distortion-synesthesia.json) |
 | Delic | 301094 | [301094-delic.json](./301094-delic.json) |
 | Delicards: A Delicious Card Game | 265379 | [265379-delicards-a-delicious-card-game.json](./265379-delicards-a-delicious-card-game.json) |
 | DeliCat | 256533 | [256533-delicat.json](./256533-delicat.json) |
@@ -7235,6 +7239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deluxe Flame Party Pack | 295446 | [295446-deluxe-flame-party-pack.json](./295446-deluxe-flame-party-pack.json) |
 | Deluxe Galaga | 39026 | [39026-deluxe-galaga.json](./39026-deluxe-galaga.json) |
 | Deluxe Hotel Imperium | 10179 | [10179-deluxe-hotel-imperium.json](./10179-deluxe-hotel-imperium.json) |
+| Deluxe Pacman | 412554 | [412554-deluxe-pacman.json](./412554-deluxe-pacman.json) |
 | Deluxe Scrabble for Windows | 78722 | [78722-deluxe-scrabble-for-windows.json](./78722-deluxe-scrabble-for-windows.json) |
 | Deluxe Ski Jump | 94597 | [94597-deluxe-ski-jump.json](./94597-deluxe-ski-jump.json) |
 | Deluxe Ski Jump 2 | 11676 | [11676-deluxe-ski-jump-2.json](./11676-deluxe-ski-jump-2.json) |
@@ -8906,6 +8911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Destructamundo | 17842 | [17842-destructamundo.json](./17842-destructamundo.json) |
 | Destruction | 112124 | [112124-destruction.json](./112124-destruction.json) |
 | Destruction | 115987 | [115987-destruction.json](./115987-destruction.json) |
+| Destruction AllStars: Digital Deluxe Edition | 412366 | [412366-destruction-allstars-digital-deluxe-edition.json](./412366-destruction-allstars-digital-deluxe-edition.json) |
 | Destruction AllStars: Season 1 - Hotshots | 412362 | [412362-destruction-allstars-season-1-hotshots.json](./412362-destruction-allstars-season-1-hotshots.json) |
 | Destruction Darius | 121430 | [121430-destruction-darius.json](./121430-destruction-darius.json) |
 | Destruction Darius 2 | 121432 | [121432-destruction-darius-2.json](./121432-destruction-darius-2.json) |
@@ -9429,6 +9435,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devil Summoner: Kuzunoha Raidou tai Abaddon Ou Plus | 77075 | [77075-devil-summoner-kuzunoha-raidou-tai-abaddon-ou-plus.json](./77075-devil-summoner-kuzunoha-raidou-tai-abaddon-ou-plus.json) |
 | Devil Summoner: Soul Hackers | 6883 | [6883-devil-summoner-soul-hackers.json](./6883-devil-summoner-soul-hackers.json) |
 | Devil Summoner: Soul Hackers - Akuma Zensho | 145852 | [145852-devil-summoner-soul-hackers-akuma-zensho.json](./145852-devil-summoner-soul-hackers-akuma-zensho.json) |
+| Devil Summoner: Soul Hackers - Extra Dungeon | 413268 | [413268-devil-summoner-soul-hackers-extra-dungeon.json](./413268-devil-summoner-soul-hackers-extra-dungeon.json) |
 | Devil Summoner: Soul Hackers Intruder | 139069 | [139069-devil-summoner-soul-hackers-intruder.json](./139069-devil-summoner-soul-hackers-intruder.json) |
 | Devil Summoner: Soul Hackers New Generation | 139091 | [139091-devil-summoner-soul-hackers-new-generation.json](./139091-devil-summoner-soul-hackers-new-generation.json) |
 | Devil Survivor 2: The Extra World | 139136 | [139136-devil-survivor-2-the-extra-world.json](./139136-devil-survivor-2-the-extra-world.json) |
@@ -21855,6 +21862,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DuolBots | 201427 | [201427-duolbots.json](./201427-duolbots.json) |
 | Duolingo | 321884 | [321884-duolingo.json](./321884-duolingo.json) |
 | Duolingo (Don't Sue Me) | 430448 | [430448-duolingo-dont-sue-me.json](./430448-duolingo-dont-sue-me.json) |
+| Duolingo ABC | 420384 | [420384-duolingo-abc.json](./420384-duolingo-abc.json) |
 | Duolingo: Chess | 373509 | [373509-duolingo-chess.json](./373509-duolingo-chess.json) |
 | Duolty | 382740 | [382740-duolty.json](./382740-duolty.json) |
 | DuoQ | 343225 | [343225-duoq.json](./343225-duoq.json) |
