@@ -1957,7 +1957,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warja | 277295 | [277295-warja.json](./277295-warja.json) |
 | WarJetz | 45072 | [45072-warjetz.json](./45072-warjetz.json) |
 | Wark & Wimble | 151493 | [151493-wark-and-wimble.json](./151493-wark-and-wimble.json) |
-| Warka Flarka Flim Flam | 29942 | [29942-warka-flarka-flim-flam.json](./29942-warka-flarka-flim-flam.json) |
 | Warkanoid | 61429 | [61429-warkanoid.json](./61429-warkanoid.json) |
 | Warkanoid II: Wildlife | 122851 | [122851-warkanoid-ii-wildlife.json](./122851-warkanoid-ii-wildlife.json) |
 | Warkestra | 275336 | [275336-warkestra.json](./275336-warkestra.json) |
@@ -3052,7 +3051,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Way of Boy | 125099 | [125099-way-of-boy.json](./125099-way-of-boy.json) |
 | Way of Boy: Another Way | 132672 | [132672-way-of-boy-another-way.json](./132672-way-of-boy-another-way.json) |
 | Way of Defector: Kim Eun-sim | 159599 | [159599-way-of-defector-kim-eun-sim.json](./159599-way-of-defector-kim-eun-sim.json) |
-| Way of Hero | 29722 | [29722-way-of-hero.json](./29722-way-of-hero.json) |
 | Way of Heroes | 159839 | [159839-way-of-heroes.json](./159839-way-of-heroes.json) |
 | Way of Madness | 371261 | [371261-way-of-madness.json](./371261-way-of-madness.json) |
 | Way of Redemption | 58744 | [58744-way-of-redemption.json](./58744-way-of-redemption.json) |
@@ -5312,7 +5310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispers of Yashan | 278803 | [278803-whispers-of-yashan.json](./278803-whispers-of-yashan.json) |
 | Whispers Within: Halloween Terror | 427648 | [427648-whispers-within-halloween-terror.json](./427648-whispers-within-halloween-terror.json) |
 | Whispers: Interactive Stories | 223892 | [223892-whispers-interactive-stories.json](./223892-whispers-interactive-stories.json) |
-| Whispers: Last Hope | 29720 | [29720-whispers-last-hope.json](./29720-whispers-last-hope.json) |
 | Whisperstring | 329970 | [329970-whisperstring.json](./329970-whisperstring.json) |
 | Whisperwind | 150284 | [150284-whisperwind.json](./150284-whisperwind.json) |
 | Whisperwood | 405847 | [405847-whisperwood.json](./405847-whisperwood.json) |
@@ -7939,7 +7936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizards 2: Better Dead Than Red | 105813 | [105813-wizards-2-better-dead-than-red.json](./105813-wizards-2-better-dead-than-red.json) |
 | Wizards and Knights | 337314 | [337314-wizards-and-knights.json](./337314-wizards-and-knights.json) |
 | Wizards and Wagons | 105705 | [105705-wizards-and-wagons.json](./105705-wizards-and-wagons.json) |
-| Wizards and Warlords | 30132 | [30132-wizards-and-warlords.json](./30132-wizards-and-warlords.json) |
 | Wizards and Warp Drives | 63538 | [63538-wizards-and-warp-drives.json](./63538-wizards-and-warp-drives.json) |
 | Wizards Complex | 83030 | [83030-wizards-complex.json](./83030-wizards-complex.json) |
 | Wizards Home | 37381 | [37381-wizards-home.json](./37381-wizards-home.json) |
@@ -8750,8 +8746,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Invasion | 44363 | [44363-word-invasion.json](./44363-word-invasion.json) |
 | Word Island | 205887 | [205887-word-island.json](./205887-word-island.json) |
 | Word Jong | 47715 | [47715-word-jong.json](./47715-word-jong.json) |
-| Word Killer: Revolution | 29968 | [29968-word-killer-revolution.json](./29968-word-killer-revolution.json) |
-| Word Killer: Zorgilonian Chronicles | 29967 | [29967-word-killer-zorgilonian-chronicles.json](./29967-word-killer-zorgilonian-chronicles.json) |
 | Word Krispies | 71497 | [71497-word-krispies.json](./71497-word-krispies.json) |
 | Word Laces | 125820 | [125820-word-laces.json](./125820-word-laces.json) |
 | Word Ladders | 73094 | [73094-word-ladders.json](./73094-word-ladders.json) |
