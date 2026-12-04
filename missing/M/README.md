@@ -11628,6 +11628,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meteor World Actor: Badge & Dagger | 252088 | [252088-meteor-world-actor-badge-and-dagger.json](./252088-meteor-world-actor-badge-and-dagger.json) |
 | Meteor World Actor: Gaslight Bullet | 375055 | [375055-meteor-world-actor-gaslight-bullet.json](./375055-meteor-world-actor-gaslight-bullet.json) |
 | Meteora | 149823 | [149823-meteora.json](./149823-meteora.json) |
+| Meteora Galatic Battle | 396892 | [396892-meteora-galatic-battle.json](./396892-meteora-galatic-battle.json) |
 | Meteora's Mystic Merge | 285146 | [285146-meteoras-mystic-merge.json](./285146-meteoras-mystic-merge.json) |
 | MeteoRain | 290244 | [290244-meteorain.json](./290244-meteorain.json) |
 | Meteorder | 317977 | [317977-meteorder.json](./317977-meteorder.json) |
@@ -13448,6 +13449,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miko Sniper | 302335 | [302335-miko-sniper.json](./302335-miko-sniper.json) |
 | Miko to Akemi no Jungle Adventures | 137855 | [137855-miko-to-akemi-no-jungle-adventures.json](./137855-miko-to-akemi-no-jungle-adventures.json) |
 | Miko x Miko Sisters: Kagura-kei no Miko to Akuryou | 333522 | [333522-miko-x-miko-sisters-kagura-kei-no-miko-to-akuryou.json](./333522-miko-x-miko-sisters-kagura-kei-no-miko-to-akuryou.json) |
+| Miko-san Fight | 395890 | [395890-miko-san-fight.json](./395890-miko-san-fight.json) |
 | Miko-san Fighter! Ryouko-chan | 395756 | [395756-miko-san-fighter-ryouko-chan.json](./395756-miko-san-fighter-ryouko-chan.json) |
 | Miko-san no Miracle Board | 374956 | [374956-miko-san-no-miracle-board.json](./374956-miko-san-no-miracle-board.json) |
 | Mikone Douchuu | 206037 | [206037-mikone-douchuu.json](./206037-mikone-douchuu.json) |
