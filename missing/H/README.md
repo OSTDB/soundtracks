@@ -3820,7 +3820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heart Abyss | 197240 | [197240-heart-abyss.json](./197240-heart-abyss.json) |
 | Heart Agency | 185191 | [185191-heart-agency.json](./185191-heart-agency.json) |
 | Heart and Core | 295598 | [295598-heart-and-core.json](./295598-heart-and-core.json) |
-| Heart and Seoul | 30833 | [30833-heart-and-seoul.json](./30833-heart-and-seoul.json) |
 | Heart attack | 195820 | [195820-heart-attack.json](./195820-heart-attack.json) |
 | Heart Attack | 252376 | [252376-heart-attack.json](./252376-heart-attack.json) |
 | Heart Attack | 264916 | [264916-heart-attack.json](./264916-heart-attack.json) |
@@ -8836,7 +8835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Pines | 377676 | [377676-high-pines.json](./377676-high-pines.json) |
 | High Poly: Rise of the Machines | 217418 | [217418-high-poly-rise-of-the-machines.json](./217418-high-poly-rise-of-the-machines.json) |
 | High Pressure | 142061 | [142061-high-pressure.json](./142061-high-pressure.json) |
-| High Profits | 30896 | [30896-high-profits.json](./30896-high-profits.json) |
 | High Quality Funkin' | 405006 | [405006-high-quality-funkin.json](./405006-high-quality-funkin.json) |
 | High Rise | 229051 | [229051-high-rise.json](./229051-high-rise.json) |
 | High Rise | 330538 | [330538-high-rise.json](./330538-high-rise.json) |
@@ -9631,7 +9629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HistoriCity: Florence | 262859 | [262859-historicity-florence.json](./262859-historicity-florence.json) |
 | Historiker | 424897 | [424897-historiker.json](./424897-historiker.json) |
 | Historion: Babylons Fluch | 418224 | [418224-historion-babylons-fluch.json](./418224-historion-babylons-fluch.json) |
-| Historium VR - Relive the history of Bruges | 30290 | [30290-historium-vr-relive-the-history-of-bruges.json](./30290-historium-vr-relive-the-history-of-bruges.json) |
 | History 2048 | 115749 | [115749-history-2048.json](./115749-history-2048.json) |
 | History Civil War: Secret Missions | 7010 | [7010-history-civil-war-secret-missions.json](./7010-history-civil-war-secret-missions.json) |
 | History in Letters - The Eternal Alchemist | 36226 | [36226-history-in-letters-the-eternal-alchemist.json](./36226-history-in-letters-the-eternal-alchemist.json) |
@@ -10520,7 +10517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holo Dungeon | 180144 | [180144-holo-dungeon.json](./180144-holo-dungeon.json) |
 | Holo EN Rhythm Game | 179623 | [179623-holo-en-rhythm-game.json](./179623-holo-en-rhythm-game.json) |
 | Holo Hidden: My Lovely Fans Can't Be This Hidden | 361081 | [361081-holo-hidden-my-lovely-fans-cant-be-this-hidden.json](./361081-holo-hidden-my-lovely-fans-cant-be-this-hidden.json) |
-| Holo Impact : Prologue | 30769 | [30769-holo-impact-prologue.json](./30769-holo-impact-prologue.json) |
 | Holo no Suika | 314982 | [314982-holo-no-suika.json](./314982-holo-no-suika.json) |
 | Holo Pop | 316870 | [316870-holo-pop.json](./316870-holo-pop.json) |
 | Holo vs. Robo | 386362 | [386362-holo-vs-robo.json](./386362-holo-vs-robo.json) |
@@ -12302,7 +12298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hot Pinball | 398447 | [398447-hot-pinball.json](./398447-hot-pinball.json) |
 | Hot Pinball Thrills | 35134 | [35134-hot-pinball-thrills.json](./35134-hot-pinball-thrills.json) |
 | Hot Pixel | 23096 | [23096-hot-pixel.json](./23096-hot-pixel.json) |
-| Hot Plates | 30366 | [30366-hot-plates.json](./30366-hot-plates.json) |
 | Hot Pool | 74454 | [74454-hot-pool.json](./74454-hot-pool.json) |
 | Hot Pot | 182817 | [182817-hot-pot.json](./182817-hot-pot.json) |
 | Hot Pot For One | 139811 | [139811-hot-pot-for-one.json](./139811-hot-pot-for-one.json) |
@@ -12745,7 +12740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houma Hunter Lime: Special Collection Vol. 1 | 117026 | [117026-houma-hunter-lime-special-collection-vol-1.json](./117026-houma-hunter-lime-special-collection-vol-1.json) |
 | Houma Hunter Lime: Special Collection Vol.2 | 166538 | [166538-houma-hunter-lime-special-collection-vol-2.json](./166538-houma-hunter-lime-special-collection-vol-2.json) |
 | Houmatsu Tunnel | 314848 | [314848-houmatsu-tunnel.json](./314848-houmatsu-tunnel.json) |
-| Hound | 30316 | [30316-hound.json](./30316-hound.json) |
 | Hound Riders | 415780 | [415780-hound-riders.json](./415780-hound-riders.json) |
 | Hound: Automaton | 320145 | [320145-hound-automaton.json](./320145-hound-automaton.json) |
 | Hounded | 347083 | [347083-hounded.json](./347083-hounded.json) |
@@ -12985,7 +12979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Household Budget Management | 42197 | [42197-household-budget-management.json](./42197-household-budget-management.json) |
 | Housekeeper: Anomaly | 350532 | [350532-housekeeper-anomaly.json](./350532-housekeeper-anomaly.json) |
 | Housekeeping to Room 501 | 325267 | [325267-housekeeping-to-room-501.json](./325267-housekeeping-to-room-501.json) |
-| Housekeeping VR | 30497 | [30497-housekeeping-vr.json](./30497-housekeeping-vr.json) |
 | Housemates | 291063 | [291063-housemates.json](./291063-housemates.json) |
 | Houserot | 176484 | [176484-houserot.json](./176484-houserot.json) |
 | HouseWarming | 408388 | [408388-housewarming.json](./408388-housewarming.json) |
@@ -13024,7 +13017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hover Runners | 343538 | [343538-hover-runners.json](./343538-hover-runners.json) |
 | Hover Ship | 171944 | [171944-hover-ship.json](./171944-hover-ship.json) |
 | Hover Shooting Defence | 265151 | [265151-hover-shooting-defence.json](./265151-hover-shooting-defence.json) |
-| Hover Skate VR | 30167 | [30167-hover-skate-vr.json](./30167-hover-skate-vr.json) |
 | Hover Sprint | 91664 | [91664-hover-sprint.json](./91664-hover-sprint.json) |
 | Hover Strike | 40812 | [40812-hover-strike.json](./40812-hover-strike.json) |
 | Hover Strike: Unconquered Lands | 46924 | [46924-hover-strike-unconquered-lands.json](./46924-hover-strike-unconquered-lands.json) |
@@ -14200,7 +14192,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunting Unlimited 2 | 24100 | [24100-hunting-unlimited-2.json](./24100-hunting-unlimited-2.json) |
 | Hunting Unlimited 2009 | 30860 | [30860-hunting-unlimited-2009.json](./30860-hunting-unlimited-2009.json) |
 | Hunting Unlimited 2010 | 14865 | [14865-hunting-unlimited-2010.json](./14865-hunting-unlimited-2010.json) |
-| Hunting Unlimited 2011 | 30859 | [30859-hunting-unlimited-2011.json](./30859-hunting-unlimited-2011.json) |
 | Hunting Unlimited 3 | 73952 | [73952-hunting-unlimited-3.json](./73952-hunting-unlimited-3.json) |
 | Hunting Unlimited 4 | 24491 | [24491-hunting-unlimited-4.json](./24491-hunting-unlimited-4.json) |
 | Hunting Unlimited 4 | 69145 | [69145-hunting-unlimited-4.json](./69145-hunting-unlimited-4.json) |
