@@ -5195,7 +5195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Before Disney 3 | 387808 | [387808-nightmare-before-disney-3.json](./387808-nightmare-before-disney-3.json) |
 | Nightmare Before Disney: Halloween Edition | 270751 | [270751-nightmare-before-disney-halloween-edition.json](./270751-nightmare-before-disney-halloween-edition.json) |
 | Nightmare Below Disney | 270671 | [270671-nightmare-below-disney.json](./270671-nightmare-below-disney.json) |
-| Nightmare Boy | 29384 | [29384-nightmare-boy.json](./29384-nightmare-boy.json) |
 | Nightmare Boy: Mongano's Edition | 167047 | [167047-nightmare-boy-monganos-edition.json](./167047-nightmare-boy-monganos-edition.json) |
 | Nightmare Boy: Special Edition | 140167 | [140167-nightmare-boy-special-edition.json](./140167-nightmare-boy-special-edition.json) |
 | Nightmare Break | 340550 | [340550-nightmare-break.json](./340550-nightmare-break.json) |
