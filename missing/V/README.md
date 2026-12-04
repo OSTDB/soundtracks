@@ -4796,6 +4796,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VS Cartoon Cat | 305063 | [305063-vs-cartoon-cat.json](./305063-vs-cartoon-cat.json) |
 | Vs Chat Pack | 218762 | [218762-vs-chat-pack.json](./218762-vs-chat-pack.json) |
 | VS Mahjong: Otome Ryouran | 310348 | [310348-vs-mahjong-otome-ryouran.json](./310348-vs-mahjong-otome-ryouran.json) |
+| VS Million | 415303 | [415303-vs-million.json](./415303-vs-million.json) |
 | VS Round 1 | 76059 | [76059-vs-round-1.json](./76059-vs-round-1.json) |
 | VS Sonic: Dash & Spin | 223136 | [223136-vs-sonic-dash-and-spin.json](./223136-vs-sonic-dash-and-spin.json) |
 | Vs Starecrown: Definitive Edition | 420986 | [420986-vs-starecrown-definitive-edition.json](./420986-vs-starecrown-definitive-edition.json) |
