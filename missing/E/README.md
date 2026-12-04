@@ -503,6 +503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earthshine | 345762 | [345762-earthshine.json](./345762-earthshine.json) |
 | Earthsiege 2 | 11229 | [11229-earthsiege-2.json](./11229-earthsiege-2.json) |
 | Earthtia Saga: Larthur's Legend | 242223 | [242223-earthtia-saga-larthurs-legend.json](./242223-earthtia-saga-larthurs-legend.json) |
+| Earthworm | 432986 | [432986-earthworm.json](./432986-earthworm.json) |
 | Earthworm Jim | 242349 | [242349-earthworm-jim.json](./242349-earthworm-jim.json) |
 | Earthworm Jim | 242350 | [242350-earthworm-jim.json](./242350-earthworm-jim.json) |
 | Earthworm Jim | 282759 | [282759-earthworm-jim.json](./282759-earthworm-jim.json) |
@@ -6895,6 +6896,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ESWAT: Cyber Police | 39869 | [39869-eswat-cyber-police.json](./39869-eswat-cyber-police.json) |
 | Eswoosh | 108708 | [108708-eswoosh.json](./108708-eswoosh.json) |
 | Esylium MMORPG | 250885 | [250885-esylium-mmorpg.json](./250885-esylium-mmorpg.json) |
+| Et le grain mourut | 432935 | [432935-et-le-grain-mourut.json](./432935-et-le-grain-mourut.json) |
 | ET Superman: Wrath of Tyrannosaurus Rex | 195258 | [195258-et-superman-wrath-of-tyrannosaurus-rex.json](./195258-et-superman-wrath-of-tyrannosaurus-rex.json) |
 | ET Varginha | 223758 | [223758-et-varginha.json](./223758-et-varginha.json) |
 | ET: Legacy | 142954 | [142954-et-legacy.json](./142954-et-legacy.json) |
@@ -6907,6 +6909,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ETC: Earthquake Test Centre | 221661 | [221661-etc-earthquake-test-centre.json](./221661-etc-earthquake-test-centre.json) |
 | ETC: Earthquake Test Centre 2 | 221662 | [221662-etc-earthquake-test-centre-2.json](./221662-etc-earthquake-test-centre-2.json) |
 | Etcetera | 255000 | [255000-etcetera.json](./255000-etcetera.json) |
+| Etch | 432947 | [432947-etch.json](./432947-etch.json) |
 | Etch a Sketch | 51398 | [51398-etch-a-sketch.json](./51398-etch-a-sketch.json) |
 | Etch-a-Sketch Sand | 152037 | [152037-etch-a-sketch-sand.json](./152037-etch-a-sketch-sand.json) |
 | Etched Memories | 382765 | [382765-etched-memories.json](./382765-etched-memories.json) |
@@ -8209,6 +8212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil | 34874 | [34874-evil.json](./34874-evil.json) |
 | Evil | 360492 | [360492-evil.json](./360492-evil.json) |
 | Evil Advisor Verdict | 359995 | [359995-evil-advisor-verdict.json](./359995-evil-advisor-verdict.json) |
+| Evil Among Shadows: Hollow Creek | 432963 | [432963-evil-among-shadows-hollow-creek.json](./432963-evil-among-shadows-hollow-creek.json) |
 | Evil Apples: Dirty as ____. | 86996 | [86996-evil-apples-dirty-as.json](./86996-evil-apples-dirty-as.json) |
 | Evil Awaits | 224596 | [224596-evil-awaits.json](./224596-evil-awaits.json) |
 | Evil Bane | 137711 | [137711-evil-bane.json](./137711-evil-bane.json) |
