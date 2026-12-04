@@ -1637,6 +1637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoku Hatsukoi Monogatari ~Shuugaku Ryokou~ | 330103 | [330103-zoku-hatsukoi-monogatari-shuugaku-ryokou.json](./330103-zoku-hatsukoi-monogatari-shuugaku-ryokou.json) |
 | Zoku Mikagura Shoujo Tanteidan: Kanketsuhen | 60574 | [60574-zoku-mikagura-shoujo-tanteidan-kanketsuhen.json](./60574-zoku-mikagura-shoujo-tanteidan-kanketsuhen.json) |
 | Zoku Ougon no Haka: Sphinx no Nazo - Golden Grave II | 67361 | [67361-zoku-ougon-no-haka-sphinx-no-nazo-golden-grave-ii.json](./67361-zoku-ougon-no-haka-sphinx-no-nazo-golden-grave-ii.json) |
+| Zoku San Baka Douchuuki | 396890 | [396890-zoku-san-baka-douchuuki.json](./396890-zoku-san-baka-douchuuki.json) |
 | Zoku Segare Ijiri | 98644 | [98644-zoku-segare-ijiri.json](./98644-zoku-segare-ijiri.json) |
 | Zoku Sono Higurashi vs Touhou Universe 2 | 135659 | [135659-zoku-sono-higurashi-vs-touhou-universe-2.json](./135659-zoku-sono-higurashi-vs-touhou-universe-2.json) |
 | Zoku: The Legend of Bishin | 38239 | [38239-zoku-the-legend-of-bishin.json](./38239-zoku-the-legend-of-bishin.json) |
