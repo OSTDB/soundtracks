@@ -4968,6 +4968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gigolo | 40777 | [40777-gigolo.json](./40777-gigolo.json) |
 | Gigolo Assassin | 397359 | [397359-gigolo-assassin.json](./397359-gigolo-assassin.json) |
 | Gigycube | 165203 | [165203-gigycube.json](./165203-gigycube.json) |
+| Gil | 407069 | [407069-gil.json](./407069-gil.json) |
 | Gil's Lucid Dreams | 56688 | [56688-gils-lucid-dreams.json](./56688-gils-lucid-dreams.json) |
 | Gilbert and the chemystical island | 319364 | [319364-gilbert-and-the-chemystical-island.json](./319364-gilbert-and-the-chemystical-island.json) |
 | Gilbert: Escape from Drill | 69159 | [69159-gilbert-escape-from-drill.json](./69159-gilbert-escape-from-drill.json) |
@@ -7905,6 +7906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gomi x Chou Trash x Talk | 350959 | [350959-gomi-x-chou-trash-x-talk.json](./350959-gomi-x-chou-trash-x-talk.json) |
 | Gomiboru | 333017 | [333017-gomiboru.json](./333017-gomiboru.json) |
 | Gomo | 7552 | [7552-gomo.json](./7552-gomo.json) |
+| Gomoko | 408484 | [408484-gomoko.json](./408484-gomoko.json) |
 | Gomoku | 274865 | [274865-gomoku.json](./274865-gomoku.json) |
 | Gomoku | 413065 | [413065-gomoku.json](./413065-gomoku.json) |
 | Gomoku | 88700 | [88700-gomoku.json](./88700-gomoku.json) |
