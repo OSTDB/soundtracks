@@ -5987,7 +5987,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cedric: L'Anniversaire de Chen | 269794 | [269794-cedric-lanniversaire-de-chen.json](./269794-cedric-lanniversaire-de-chen.json) |
 | CeeBot-A | 94574 | [94574-ceebot-a.json](./94574-ceebot-a.json) |
 | CeeBot3 Educational Programming Software | 131131 | [131131-ceebot3-educational-programming-software.json](./131131-ceebot3-educational-programming-software.json) |
-| Cefore | 28647 | [28647-cefore.json](./28647-cefore.json) |
 | Ceggtcher VR | 31426 | [31426-ceggtcher-vr.json](./31426-ceggtcher-vr.json) |
 | Ceiba | 248967 | [248967-ceiba.json](./248967-ceiba.json) |
 | Ceiling Mounted Sprinkler | 358439 | [358439-ceiling-mounted-sprinkler.json](./358439-ceiling-mounted-sprinkler.json) |
@@ -7436,7 +7435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cheap Car Repair | 296409 | [296409-cheap-car-repair.json](./296409-cheap-car-repair.json) |
 | Cheap Game | 157516 | [157516-cheap-game.json](./157516-cheap-game.json) |
 | Cheap Game 3 | 153984 | [153984-cheap-game-3.json](./153984-cheap-game-3.json) |
-| Cheap Golf | 28948 | [28948-cheap-golf.json](./28948-cheap-golf.json) |
 | Cheap Screamer | 405887 | [405887-cheap-screamer.json](./405887-cheap-screamer.json) |
 | Cheap Tattoo | 414764 | [414764-cheap-tattoo.json](./414764-cheap-tattoo.json) |
 | Cheaphaven | 203247 | [203247-cheaphaven.json](./203247-cheaphaven.json) |
@@ -18359,7 +18357,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cowboy War | 237627 | [237627-cowboy-war.json](./237627-cowboy-war.json) |
 | Cowboy with a Gatling Gun | 184106 | [184106-cowboy-with-a-gatling-gun.json](./184106-cowboy-with-a-gatling-gun.json) |
 | Cowboy Yakuza | 130240 | [130240-cowboy-yakuza.json](./130240-cowboy-yakuza.json) |
-| Cowboy zombie | 29252 | [29252-cowboy-zombie.json](./29252-cowboy-zombie.json) |
 | Cowboyana | 72896 | [72896-cowboyana.json](./72896-cowboyana.json) |
 | Cowboys | 387462 | [387462-cowboys.json](./387462-cowboys.json) |
 | Cowboys & Aliens | 344313 | [344313-cowboys-and-aliens.json](./344313-cowboys-and-aliens.json) |
@@ -19731,7 +19728,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Valet | 394351 | [394351-crazy-valet.json](./394351-crazy-valet.json) |
 | Crazy Valet | 40719 | [40719-crazy-valet.json](./40719-crazy-valet.json) |
 | Crazy Valet CGE | 70749 | [70749-crazy-valet-cge.json](./70749-crazy-valet-cge.json) |
-| Crazy Veggies | 28787 | [28787-crazy-veggies.json](./28787-crazy-veggies.json) |
 | Crazy Voyage | 324289 | [324289-crazy-voyage.json](./324289-crazy-voyage.json) |
 | Crazy War | 283555 | [283555-crazy-war.json](./283555-crazy-war.json) |
 | Crazy Washing Machine | 110563 | [110563-crazy-washing-machine.json](./110563-crazy-washing-machine.json) |
@@ -20294,7 +20290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Devotion | 375065 | [375065-crimson-devotion.json](./375065-crimson-devotion.json) |
 | Crimson Dragon | 4757 | [4757-crimson-dragon.json](./4757-crimson-dragon.json) |
 | Crimson Dragon Side Story | 79815 | [79815-crimson-dragon-side-story.json](./79815-crimson-dragon-side-story.json) |
-| Crimson Earth | 28945 | [28945-crimson-earth.json](./28945-crimson-earth.json) |
 | Crimson Echoes | 369318 | [369318-crimson-echoes.json](./369318-crimson-echoes.json) |
 | Crimson Empire: Circumstances to Serve a Noble | 58056 | [58056-crimson-empire-circumstances-to-serve-a-noble.json](./58056-crimson-empire-circumstances-to-serve-a-noble.json) |
 | Crimson Eve | 393152 | [393152-crimson-eve.json](./393152-crimson-eve.json) |
@@ -21081,7 +21076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowhille: Detective Case Files VR | 151064 | [151064-crowhille-detective-case-files-vr.json](./151064-crowhille-detective-case-files-vr.json) |
 | CrowKart | 165443 | [165443-crowkart.json](./165443-crowkart.json) |
 | Crowley Hotel: The JH Chronicles | 343020 | [343020-crowley-hotel-the-jh-chronicles.json](./343020-crowley-hotel-the-jh-chronicles.json) |
-| Crowman & Wolfboy | 28575 | [28575-crowman-and-wolfboy.json](./28575-crowman-and-wolfboy.json) |
 | Crown | 12415 | [12415-crown.json](./12415-crown.json) |
 | Crown | 146111 | [146111-crown.json](./146111-crown.json) |
 | Crown & Applause | 421110 | [421110-crown-and-applause.json](./421110-crown-and-applause.json) |
@@ -22582,6 +22576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cuffed | 341794 | [341794-cuffed.json](./341794-cuffed.json) |
 | Cuffed | 406659 | [406659-cuffed.json](./406659-cuffed.json) |
 | Cufflinks & Cages | 275872 | [275872-cufflinks-and-cages.json](./275872-cufflinks-and-cages.json) |
+| Cuǐcàn Shíkè | 395323 | [395323-cuican-shike.json](./395323-cuican-shike.json) |
 | Cuisine Dimension | 112049 | [112049-cuisine-dimension.json](./112049-cuisine-dimension.json) |
 | Cuisine Master VR | 358883 | [358883-cuisine-master-vr.json](./358883-cuisine-master-vr.json) |
 | Cuit | 28331 | [28331-cuit.json](./28331-cuit.json) |
@@ -24120,7 +24115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyborg Ninja vs. The Third Reich | 115585 | [115585-cyborg-ninja-vs-the-third-reich.json](./115585-cyborg-ninja-vs-the-third-reich.json) |
 | Cyborg Rage | 33861 | [33861-cyborg-rage.json](./33861-cyborg-rage.json) |
 | Cyborg Runner | 297822 | [297822-cyborg-runner.json](./297822-cyborg-runner.json) |
-| Cyborg Tower Defense | 29169 | [29169-cyborg-tower-defense.json](./29169-cyborg-tower-defense.json) |
 | Cyborg Z | 45634 | [45634-cyborg-z.json](./45634-cyborg-z.json) |
 | Cyborg_Lab | 111569 | [111569-cyborg-lab.json](./111569-cyborg-lab.json) |
 | Cyborg-Prototype | 309646 | [309646-cyborg-prototype.json](./309646-cyborg-prototype.json) |
