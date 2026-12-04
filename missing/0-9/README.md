@@ -777,6 +777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Los Angeles Cats | 334125 | [334125-100-los-angeles-cats.json](./334125-100-los-angeles-cats.json) |
 | 100 Madagascar Cats | 387774 | [387774-100-madagascar-cats.json](./387774-100-madagascar-cats.json) |
 | 100 Man-Yen Quiz Hunter | 265908 | [265908-100-man-yen-quiz-hunter.json](./265908-100-man-yen-quiz-hunter.json) |
+| 100 Mankai Shinda Windy | 412809 | [412809-100-mankai-shinda-windy.json](./412809-100-mankai-shinda-windy.json) |
 | 100 Manri no Winning Post | 57801 | [57801-100-manri-no-winning-post.json](./57801-100-manri-no-winning-post.json) |
 | 100 March Cats | 288728 | [288728-100-march-cats.json](./288728-100-march-cats.json) |
 | 100 March Cats: Extra Content | 289333 | [289333-100-march-cats-extra-content.json](./289333-100-march-cats-extra-content.json) |
