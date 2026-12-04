@@ -574,6 +574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I See a Butterfly | 431482 | [431482-i-see-a-butterfly.json](./431482-i-see-a-butterfly.json) |
 | I See Me | 348563 | [348563-i-see-me.json](./348563-i-see-me.json) |
 | I See Red | 149625 | [149625-i-see-red.json](./149625-i-see-red.json) |
+| I See Sue ... The T. Rex | 409614 | [409614-i-see-sue-the-t-rex.json](./409614-i-see-sue-the-t-rex.json) |
 | I See You | 113642 | [113642-i-see-you.json](./113642-i-see-you.json) |
 | I See You | 135609 | [135609-i-see-you.json](./135609-i-see-you.json) |
 | I See You | 259630 | [259630-i-see-you.json](./259630-i-see-you.json) |
@@ -665,6 +666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wanna Fuck My Mom's Best Friend | 313004 | [313004-i-wanna-fuck-my-moms-best-friend.json](./313004-i-wanna-fuck-my-moms-best-friend.json) |
 | I Wanna Go for a Walk | 381767 | [381767-i-wanna-go-for-a-walk.json](./381767-i-wanna-go-for-a-walk.json) |
 | I Wanna Go Home | 220043 | [220043-i-wanna-go-home.json](./220043-i-wanna-go-home.json) |
+| I Wanna Go Up to the Sky | 410115 | [410115-i-wanna-go-up-to-the-sky.json](./410115-i-wanna-go-up-to-the-sky.json) |
 | I Wanna How Many Bottles of Coke Zero Can Badlands Chug in 3 Minutes? Watch & See! | 210657 | [210657-i-wanna-how-many-bottles-of-coke-zero-can-badlands-chug-in-3-minutes-watch-and-see.json](./210657-i-wanna-how-many-bottles-of-coke-zero-can-badlands-chug-in-3-minutes-watch-and-see.json) |
 | I Wanna Kill Stink Terios | 325193 | [325193-i-wanna-kill-stink-terios.json](./325193-i-wanna-kill-stink-terios.json) |
 | I Wanna Kill the Guy | 80532 | [80532-i-wanna-kill-the-guy.json](./80532-i-wanna-kill-the-guy.json) |
@@ -2353,6 +2355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ikemen Live: Koi no Uta wo Kimi ni | 175002 | [175002-ikemen-live-koi-no-uta-wo-kimi-ni.json](./175002-ikemen-live-koi-no-uta-wo-kimi-ni.json) |
 | Ikemen Oukoku Joou to Shinjitsu no Kiss | 229030 | [229030-ikemen-oukoku-joou-to-shinjitsu-no-kiss.json](./229030-ikemen-oukoku-joou-to-shinjitsu-no-kiss.json) |
 | Ikemen Prince: Beauty and Her Beast | 229032 | [229032-ikemen-prince-beauty-and-her-beast.json](./229032-ikemen-prince-beauty-and-her-beast.json) |
+| Ikemen Quest | 410754 | [410754-ikemen-quest.json](./410754-ikemen-quest.json) |
 | Ikemen Rensen: Taira no Kiyomori | 227422 | [227422-ikemen-rensen-taira-no-kiyomori.json](./227422-ikemen-rensen-taira-no-kiyomori.json) |
 | Ikemen Revolution: Love & Magic in Wonderland | 103124 | [103124-ikemen-revolution-love-and-magic-in-wonderland.json](./103124-ikemen-revolution-love-and-magic-in-wonderland.json) |
 | Ikemen Sengoku: Romances Across Time | 145953 | [145953-ikemen-sengoku-romances-across-time.json](./145953-ikemen-sengoku-romances-across-time.json) |
