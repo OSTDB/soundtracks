@@ -6980,7 +6980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delicious: Cooking and Romance | 270063 | [270063-delicious-cooking-and-romance.json](./270063-delicious-cooking-and-romance.json) |
 | Delicious: Emily's Big Surprise | 322569 | [322569-delicious-emilys-big-surprise.json](./322569-delicious-emilys-big-surprise.json) |
 | Delicious: Emily's Childhood Memories | 177070 | [177070-delicious-emilys-childhood-memories.json](./177070-delicious-emilys-childhood-memories.json) |
-| Delicious: Emily's Christmas Carol | 30914 | [30914-delicious-emilys-christmas-carol.json](./30914-delicious-emilys-christmas-carol.json) |
 | Delicious: Emily's Festival of Dreams | 417601 | [417601-delicious-emilys-festival-of-dreams.json](./417601-delicious-emilys-festival-of-dreams.json) |
 | Delicious: Emily's Holiday Season | 89536 | [89536-delicious-emilys-holiday-season.json](./89536-delicious-emilys-holiday-season.json) |
 | Delicious: Emily's Home Sweet Home | 30387 | [30387-delicious-emilys-home-sweet-home.json](./30387-delicious-emilys-home-sweet-home.json) |
