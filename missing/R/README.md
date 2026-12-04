@@ -3131,6 +3131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re≒Connect Exit Loop | 288224 | [288224-re-connect-exit-loop.json](./288224-re-connect-exit-loop.json) |
 | RE0: VTuber Life | 370680 | [370680-re0-vtuber-life.json](./370680-re0-vtuber-life.json) |
 | Re2: I Rise Alone | 430569 | [430569-re2-i-rise-alone.json](./430569-re2-i-rise-alone.json) |
+| re3 | 415689 | [415689-re3.json](./415689-re3.json) |
 | Reach | 129315 | [129315-reach.json](./129315-reach.json) |
 | Reach | 130790 | [130790-reach.json](./130790-reach.json) |
 | Reach | 212563 | [212563-reach.json](./212563-reach.json) |
@@ -5453,6 +5454,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rekindled Trails | 342079 | [342079-rekindled-trails.json](./342079-rekindled-trails.json) |
 | Rekindling | 117059 | [117059-rekindling.json](./117059-rekindling.json) |
 | Rekindling The Flame | 276833 | [276833-rekindling-the-flame.json](./276833-rekindling-the-flame.json) |
+| Rekishi Nouryoku Kentei Kyoukai Kounin: Yamakawa Shuppansha Kanshuu: Rekiken DS | 414608 | [414608-rekishi-nouryoku-kentei-kyoukai-kounin-yamakawa-shuppansha-kanshuu-rekiken-ds.json](./414608-rekishi-nouryoku-kentei-kyoukai-kounin-yamakawa-shuppansha-kanshuu-rekiken-ds.json) |
 | Rekkr | 105118 | [105118-rekkr.json](./105118-rekkr.json) |
 | Rekkr: Sunken Land | 167786 | [167786-rekkr-sunken-land.json](./167786-rekkr-sunken-land.json) |
 | Reknum | 130401 | [130401-reknum.json](./130401-reknum.json) |
