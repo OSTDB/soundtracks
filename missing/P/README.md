@@ -702,6 +702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paddle Together | 366244 | [366244-paddle-together.json](./366244-paddle-together.json) |
 | Paddle vs Paddle | 413015 | [413015-paddle-vs-paddle.json](./413015-paddle-vs-paddle.json) |
 | Paddle Vs. Paddle | 99741 | [99741-paddle-vs-paddle.json](./99741-paddle-vs-paddle.json) |
+| Paddle-Ball | 408568 | [408568-paddle-ball.json](./408568-paddle-ball.json) |
 | Paddle! Shimmyoumal! | 272113 | [272113-paddle-shimmyoumal.json](./272113-paddle-shimmyoumal.json) |
 | Paddleground | 153553 | [153553-paddleground.json](./153553-paddleground.json) |
 | Paddlenoid | 381377 | [381377-paddlenoid.json](./381377-paddlenoid.json) |
@@ -10192,6 +10193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piyotan Oyashiki Sennyuu Daisakusen! | 204656 | [204656-piyotan-oyashiki-sennyuu-daisakusen.json](./204656-piyotan-oyashiki-sennyuu-daisakusen.json) |
 | Pizz.Uno | 141909 | [141909-pizz-uno.json](./141909-pizz-uno.json) |
 | Pizz'Amore | 304233 | [304233-pizzamore.json](./304233-pizzamore.json) |
+| Pizza | 408659 | [408659-pizza.json](./408659-pizza.json) |
 | Pizza Agent | 379948 | [379948-pizza-agent.json](./379948-pizza-agent.json) |
 | Pizza Apocalypse | 169748 | [169748-pizza-apocalypse.json](./169748-pizza-apocalypse.json) |
 | Pizza Arena | 192481 | [192481-pizza-arena.json](./192481-pizza-arena.json) |
@@ -12741,6 +12743,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokemon Charged Red | 317477 | [317477-pokemon-charged-red.json](./317477-pokemon-charged-red.json) |
 | Pokémon Chasm Crosser | 55011 | [55011-pokemon-chasm-crosser.json](./55011-pokemon-chasm-crosser.json) |
 | Pokémon Chess | 249112 | [249112-pokemon-chess.json](./249112-pokemon-chess.json) |
+| Pokémon Chronicles | 406988 | [406988-pokemon-chronicles.json](./406988-pokemon-chronicles.json) |
 | Pokémon Cinnabar Sword | 428239 | [428239-pokemon-cinnabar-sword.json](./428239-pokemon-cinnabar-sword.json) |
 | Pokemon Classic | 409748 | [409748-pokemon-classic.json](./409748-pokemon-classic.json) |
 | Pokémon Clockwork | 142918 | [142918-pokemon-clockwork.json](./142918-pokemon-clockwork.json) |
@@ -13591,6 +13594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PokéROM: Psyduck | 218524 | [218524-pokerom-psyduck.json](./218524-pokerom-psyduck.json) |
 | PokéROM: Sunflora | 221054 | [221054-pokerom-sunflora.json](./221054-pokerom-sunflora.json) |
 | Pokerrrr 2 | 320179 | [320179-pokerrrr-2.json](./320179-pokerrrr-2.json) |
+| PokerSAM | 408553 | [408553-pokersam.json](./408553-pokersam.json) |
 | PokerTH | 250379 | [250379-pokerth.json](./250379-pokerth.json) |
 | Pokertown: Cheater's Paradise | 348164 | [348164-pokertown-cheaters-paradise.json](./348164-pokertown-cheaters-paradise.json) |
 | PokéScape | 342832 | [342832-pokescape.json](./342832-pokescape.json) |
@@ -16279,6 +16283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Press Paws: Idle Clicker | 315415 | [315415-press-paws-idle-clicker.json](./315415-press-paws-idle-clicker.json) |
 | Press Play | 229568 | [229568-press-play.json](./229568-press-play.json) |
 | Press the alphabetically first letter | 207222 | [207222-press-the-alphabetically-first-letter.json](./207222-press-the-alphabetically-first-letter.json) |
+| Press the Button | 408743 | [408743-press-the-button.json](./408743-press-the-button.json) |
 | Press W to Move Forward | 222823 | [222823-press-w-to-move-forward.json](./222823-press-w-to-move-forward.json) |
 | Press X to Not Die | 13619 | [13619-press-x-to-not-die.json](./13619-press-x-to-not-die.json) |
 | Press X to Not Die: Special Edition | 53472 | [53472-press-x-to-not-die-special-edition.json](./53472-press-x-to-not-die-special-edition.json) |
@@ -17513,6 +17518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Striker: Final Stage | 4550 | [4550-pro-striker-final-stage.json](./4550-pro-striker-final-stage.json) |
 | Pro Student G | 63427 | [63427-pro-student-g.json](./63427-pro-student-g.json) |
 | Pro Table Tennis VR | 159872 | [159872-pro-table-tennis-vr.json](./159872-pro-table-tennis-vr.json) |
+| Pro Tennis | 408660 | [408660-pro-tennis.json](./408660-pro-tennis.json) |
 | Pro Tennis | 421217 | [421217-pro-tennis.json](./421217-pro-tennis.json) |
 | Pro Tennis | 83704 | [83704-pro-tennis.json](./83704-pro-tennis.json) |
 | Pro Tennis Simulator | 12724 | [12724-pro-tennis-simulator.json](./12724-pro-tennis-simulator.json) |
@@ -17590,6 +17596,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Zombie Soccer | 14715 | [14715-pro-zombie-soccer.json](./14715-pro-zombie-soccer.json) |
 | Pro Zombie Soccer AE | 90347 | [90347-pro-zombie-soccer-ae.json](./90347-pro-zombie-soccer-ae.json) |
 | Pro-Am 64 | 279439 | [279439-pro-am-64.json](./279439-pro-am-64.json) |
+| Pro-Hockey | 408662 | [408662-pro-hockey.json](./408662-pro-hockey.json) |
 | Pro-Logic Mah-Jong Hai-Shin | 290976 | [290976-pro-logic-mah-jong-hai-shin.json](./290976-pro-logic-mah-jong-hai-shin.json) |
 | Pro-Mahjong Kiwame Next | 97873 | [97873-pro-mahjong-kiwame-next.json](./97873-pro-mahjong-kiwame-next.json) |
 | Pro-Putt Domo | 68059 | [68059-pro-putt-domo.json](./68059-pro-putt-domo.json) |
@@ -17800,6 +17807,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Profitania | 85755 | [85755-profitania.json](./85755-profitania.json) |
 | Profiteer | 311858 | [311858-profiteer.json](./311858-profiteer.json) |
 | PROFITS 2167: Planetary Resource Optimization & Freight Infrastructure Technician Simulator | 397201 | [397201-profits-2167-planetary-resource-optimization-and-freight-infrastructure-technician-simulator.json](./397201-profits-2167-planetary-resource-optimization-and-freight-infrastructure-technician-simulator.json) |
+| Profits Warning | 408382 | [408382-profits-warning.json](./408382-profits-warning.json) |
 | Profitville | 146497 | [146497-profitville.json](./146497-profitville.json) |
 | ProFlight | 79060 | [79060-proflight.json](./79060-proflight.json) |
 | Profound | 277594 | [277594-profound.json](./277594-profound.json) |
