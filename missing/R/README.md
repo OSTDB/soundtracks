@@ -2157,7 +2157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RangBi | 297720 | [297720-rangbi.json](./297720-rangbi.json) |
 | Range | 338982 | [338982-range.json](./338982-range.json) |
 | Range Ball | 104056 | [104056-range-ball.json](./104056-range-ball.json) |
-| Range Day VR | 29303 | [29303-range-day-vr.json](./29303-range-day-vr.json) |
 | Range Game | 125837 | [125837-range-game.json](./125837-range-game.json) |
 | Range is HOT! | 146230 | [146230-range-is-hot.json](./146230-range-is-hot.json) |
 | Range Master: Sniper Academy | 263849 | [263849-range-master-sniper-academy.json](./263849-range-master-sniper-academy.json) |
@@ -4040,7 +4039,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebus Rush | 332334 | [332334-rebus-rush.json](./332334-rebus-rush.json) |
 | Rebut! | 389003 | [389003-rebut.json](./389003-rebut.json) |
 | Rec | 322669 | [322669-rec.json](./322669-rec.json) |
-| Rec Center Tycoon | 28694 | [28694-rec-center-tycoon.json](./28694-rec-center-tycoon.json) |
 | Rec in Peace | 390458 | [390458-rec-in-peace.json](./390458-rec-in-peace.json) |
 | Rec Room | 32617 | [32617-rec-room.json](./32617-rec-room.json) |
 | Rec Room Games | 84360 | [84360-rec-room-games.json](./84360-rec-room-games.json) |
@@ -4402,7 +4400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Crucible: Able Archer | 154061 | [154061-red-crucible-able-archer.json](./154061-red-crucible-able-archer.json) |
 | Red Crucible: Assault | 347991 | [347991-red-crucible-assault.json](./347991-red-crucible-assault.json) |
 | Red Crucible: Phoenix Rising | 240786 | [240786-red-crucible-phoenix-rising.json](./240786-red-crucible-phoenix-rising.json) |
-| Red Cube VR | 29013 | [29013-red-cube-vr.json](./29013-red-cube-vr.json) |
 | Red Dawn | 373799 | [373799-red-dawn.json](./373799-red-dawn.json) |
 | Red Dead Online | 141338 | [141338-red-dead-online.json](./141338-red-dead-online.json) |
 | Red Dead Pixel Man | 113242 | [113242-red-dead-pixel-man.json](./113242-red-dead-pixel-man.json) |
@@ -4580,7 +4577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red November | 94031 | [94031-red-november.json](./94031-red-november.json) |
 | Red Number: Prologue | 55419 | [55419-red-number-prologue.json](./55419-red-number-prologue.json) |
 | Red Oath: The Forsaken One | 391528 | [391528-red-oath-the-forsaken-one.json](./391528-red-oath-the-forsaken-one.json) |
-| Red Obsidian Remnant | 29070 | [29070-red-obsidian-remnant.json](./29070-red-obsidian-remnant.json) |
 | Red Ocean | 50918 | [50918-red-ocean.json](./50918-red-ocean.json) |
 | Red October | 316119 | [316119-red-october.json](./316119-red-october.json) |
 | Red Oddities | 239155 | [239155-red-oddities.json](./239155-red-oddities.json) |
@@ -7990,7 +7986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rhythm Rewind | 177995 | [177995-rhythm-rewind.json](./177995-rhythm-rewind.json) |
 | Rhythm Road | 180540 | [180540-rhythm-road.json](./180540-rhythm-road.json) |
 | Rhythm Roll | 420646 | [420646-rhythm-roll.json](./420646-rhythm-roll.json) |
-| Rhythm Rush! | 29019 | [29019-rhythm-rush.json](./29019-rhythm-rush.json) |
 | Rhythm Slice | 417971 | [417971-rhythm-slice.json](./417971-rhythm-slice.json) |
 | Rhythm Spirit | 66486 | [66486-rhythm-spirit.json](./66486-rhythm-spirit.json) |
 | Rhythm Sprout | 186297 | [186297-rhythm-sprout.json](./186297-rhythm-sprout.json) |
@@ -10363,7 +10358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot Legions Reborn | 21629 | [21629-robot-legions-reborn.json](./21629-robot-legions-reborn.json) |
 | Robot Lord Rising | 158349 | [158349-robot-lord-rising.json](./158349-robot-lord-rising.json) |
 | Robot Maker | 385335 | [385335-robot-maker.json](./385335-robot-maker.json) |
-| Robot Master | 28788 | [28788-robot-master.json](./28788-robot-master.json) |
 | Robot Messiah | 73953 | [73953-robot-messiah.json](./73953-robot-messiah.json) |
 | Robot Mil | 387341 | [387341-robot-mil.json](./387341-robot-mil.json) |
 | Robot Multitool | 293868 | [293868-robot-multitool.json](./293868-robot-multitool.json) |
@@ -11535,6 +11529,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Knight: Infested Lands | 193684 | [193684-rogue-knight-infested-lands.json](./193684-rogue-knight-infested-lands.json) |
 | Rogue Labyrinth | 249195 | [249195-rogue-labyrinth.json](./249195-rogue-labyrinth.json) |
 | Rogue Legacy 2 | 132058 | [132058-rogue-legacy-2.json](./132058-rogue-legacy-2.json) |
+| Rogue Legacy: The Lament of Zors | 401491 | [401491-rogue-legacy-the-lament-of-zors.json](./401491-rogue-legacy-the-lament-of-zors.json) |
 | Rogue Legacy: Wanderer Edition | 140073 | [140073-rogue-legacy-wanderer-edition.json](./140073-rogue-legacy-wanderer-edition.json) |
 | Rogue Legend: Tame the Wild | 102048 | [102048-rogue-legend-tame-the-wild.json](./102048-rogue-legend-tame-the-wild.json) |
 | Rogue Light Deck Builder | 300049 | [300049-rogue-light-deck-builder.json](./300049-rogue-light-deck-builder.json) |
@@ -14493,7 +14488,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runic Curse | 207851 | [207851-runic-curse.json](./207851-runic-curse.json) |
 | Runic Defenders: Trials of Ascension | 246800 | [246800-runic-defenders-trials-of-ascension.json](./246800-runic-defenders-trials-of-ascension.json) |
 | Runic Prophecy | 359170 | [359170-runic-prophecy.json](./359170-runic-prophecy.json) |
-| Runic Rampage | 28997 | [28997-runic-rampage.json](./28997-runic-rampage.json) |
 | Runic Recycling | 271368 | [271368-runic-recycling.json](./271368-runic-recycling.json) |
 | Runic Relay: The Trials | 159121 | [159121-runic-relay-the-trials.json](./159121-runic-relay-the-trials.json) |
 | Runic Rogues | 413052 | [413052-runic-rogues.json](./413052-runic-rogues.json) |
@@ -14587,7 +14581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Running Riot | 240743 | [240743-running-riot.json](./240743-running-riot.json) |
 | Running Robot Man 4 | 235534 | [235534-running-robot-man-4.json](./235534-running-robot-man-4.json) |
 | Running Rogue | 139371 | [139371-running-rogue.json](./139371-running-rogue.json) |
-| Running Sausage | 29214 | [29214-running-sausage.json](./29214-running-sausage.json) |
 | Running Shadow | 17985 | [17985-running-shadow.json](./17985-running-shadow.json) |
 | Running Shadow - RPG Runner | 38718 | [38718-running-shadow-rpg-runner.json](./38718-running-shadow-rpg-runner.json) |
 | Running Sheep | 25480 | [25480-running-sheep.json](./25480-running-sheep.json) |
@@ -14691,7 +14684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rush Commander | 265564 | [265564-rush-commander.json](./265564-rush-commander.json) |
 | Rush Delivery | 304850 | [304850-rush-delivery.json](./304850-rush-delivery.json) |
 | Rush for Berlin | 16110 | [16110-rush-for-berlin.json](./16110-rush-for-berlin.json) |
-| Rush for Berlin: Gold Edition | 29210 | [29210-rush-for-berlin-gold-edition.json](./29210-rush-for-berlin-gold-edition.json) |
 | Rush For Glory | 10803 | [10803-rush-for-glory.json](./10803-rush-for-glory.json) |
 | Rush for Gold: Alaska | 33707 | [33707-rush-for-gold-alaska.json](./33707-rush-for-gold-alaska.json) |
 | Rush for Gold: California | 33345 | [33345-rush-for-gold-california.json](./33345-rush-for-gold-california.json) |
