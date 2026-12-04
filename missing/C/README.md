@@ -4330,6 +4330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CastleDefense: RaiseArcher | 239141 | [239141-castledefense-raisearcher.json](./239141-castledefense-raisearcher.json) |
 | Castlehold | 144146 | [144146-castlehold.json](./144146-castlehold.json) |
 | Castlemancer | 258610 | [258610-castlemancer.json](./258610-castlemancer.json) |
+| Castlemania | 414200 | [414200-castlemania.json](./414200-castlemania.json) |
 | Castlemaze: Ojou-sama kara no Chousen | 214007 | [214007-castlemaze-ojou-sama-kara-no-chousen.json](./214007-castlemaze-ojou-sama-kara-no-chousen.json) |
 | CastleMine | 24548 | [24548-castlemine.json](./24548-castlemine.json) |
 | CastleMiner | 94849 | [94849-castleminer.json](./94849-castleminer.json) |
@@ -12573,6 +12574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Club Manager 2016 | 34337 | [34337-club-manager-2016.json](./34337-club-manager-2016.json) |
 | Club Manager 2017 | 31957 | [31957-club-manager-2017.json](./31957-club-manager-2017.json) |
 | Club Marian | 167031 | [167031-club-marian.json](./167031-club-marian.json) |
+| Club Night | 431990 | [431990-club-night.json](./431990-club-night.json) |
 | Club Nintendo Picross | 119237 | [119237-club-nintendo-picross.json](./119237-club-nintendo-picross.json) |
 | Club Nintendo Picross Plus | 165121 | [165121-club-nintendo-picross-plus.json](./165121-club-nintendo-picross-plus.json) |
 | Club of fighters | 86537 | [86537-club-of-fighters.json](./86537-club-of-fighters.json) |
@@ -16375,6 +16377,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Contract Wars | 77472 | [77472-contract-wars.json](./77472-contract-wars.json) |
 | Contract with the Devil | 34285 | [34285-contract-with-the-devil.json](./34285-contract-with-the-devil.json) |
 | Contract Work | 126513 | [126513-contract-work.json](./126513-contract-work.json) |
+| Contract x Love | 432003 | [432003-contract-x-love.json](./432003-contract-x-love.json) |
 | Contracted | 29363 | [29363-contracted.json](./29363-contracted.json) |
 | Contractor | 235980 | [235980-contractor.json](./235980-contractor.json) |
 | Contractor: The Clean Up Part II | 430270 | [430270-contractor-the-clean-up-part-ii.json](./430270-contractor-the-clean-up-part-ii.json) |
@@ -17859,6 +17862,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cossacks: European Wars | 242 | [242-cossacks-european-wars.json](./242-cossacks-european-wars.json) |
 | Cossacks: The Art of War | 9362 | [9362-cossacks-the-art-of-war.json](./9362-cossacks-the-art-of-war.json) |
 | Cossanox | 117845 | [117845-cossanox.json](./117845-cossanox.json) |
+| Cost of Trust | 431897 | [431897-cost-of-trust.json](./431897-cost-of-trust.json) |
 | Costa Capers | 13522 | [13522-costa-capers.json](./13522-costa-capers.json) |
 | Costa Verde Transport Department | 249204 | [249204-costa-verde-transport-department.json](./249204-costa-verde-transport-department.json) |
 | Costa's Classic Cosmic Pizzas | 156137 | [156137-costas-classic-cosmic-pizzas.json](./156137-costas-classic-cosmic-pizzas.json) |
@@ -18911,6 +18915,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash + Spyro Triple Play Bundle | 218970 | [218970-crash-spyro-triple-play-bundle.json](./218970-crash-spyro-triple-play-bundle.json) |
 | Crash Advance IV | 269950 | [269950-crash-advance-iv.json](./269950-crash-advance-iv.json) |
 | Crash Adventure | 415212 | [415212-crash-adventure.json](./415212-crash-adventure.json) |
+| Crash Adventure 2: Nanuu!? Sekai ga Futatabi Pinch!! | 415214 | [415214-crash-adventure-2-nanuu-sekai-ga-futatabi-pinch.json](./415214-crash-adventure-2-nanuu-sekai-ga-futatabi-pinch.json) |
+| Crash Adventure 3: Von Clutch MotorWorld de Oosawagi!! | 415217 | [415217-crash-adventure-3-von-clutch-motorworld-de-oosawagi.json](./415217-crash-adventure-3-von-clutch-motorworld-de-oosawagi.json) |
 | Crash and Burn Racing | 10110 | [10110-crash-and-burn-racing.json](./10110-crash-and-burn-racing.json) |
 | Crash and Run | 238481 | [238481-crash-and-run.json](./238481-crash-and-run.json) |
 | Crash Bandicoot | 135449 | [135449-crash-bandicoot.json](./135449-crash-bandicoot.json) |
@@ -20361,6 +20367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimsonworld | 94796 | [94796-crimsonworld.json](./94796-crimsonworld.json) |
 | Crimsooon Sun | 400077 | [400077-crimsooon-sun.json](./400077-crimsooon-sun.json) |
 | Crimzon Clover | 137065 | [137065-crimzon-clover.json](./137065-crimzon-clover.json) |
+| Crimzon Clover for NESiCAxLive | 414458 | [414458-crimzon-clover-for-nesicaxlive.json](./414458-crimzon-clover-for-nesicaxlive.json) |
 | Crimzon Clover: World EXplosion | 140395 | [140395-crimzon-clover-world-explosion.json](./140395-crimzon-clover-world-explosion.json) |
 | Crimzon Clover: World Ignition | 8763 | [8763-crimzon-clover-world-ignition.json](./8763-crimzon-clover-world-ignition.json) |
 | Crinchure Collector | 349799 | [349799-crinchure-collector.json](./349799-crinchure-collector.json) |
