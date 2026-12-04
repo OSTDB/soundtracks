@@ -7592,6 +7592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Berlin no Kabe GG2SMS | 369494 | [369494-berlin-no-kabe-gg2sms.json](./369494-berlin-no-kabe-gg2sms.json) |
 | Berlin Wall | 421192 | [421192-berlin-wall.json](./421192-berlin-wall.json) |
 | Berlitz* French Translator | 94168 | [94168-berlitz-french-translator.json](./94168-berlitz-french-translator.json) |
+| Bermel | 431973 | [431973-bermel.json](./431973-bermel.json) |
 | Bermuda | 36048 | [36048-bermuda.json](./36048-bermuda.json) |
 | Bermuda | 380011 | [380011-bermuda.json](./380011-bermuda.json) |
 | Bermuda Adventures | 216414 | [216414-bermuda-adventures.json](./216414-bermuda-adventures.json) |
@@ -12654,6 +12655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood Oath: When the Sword Rises | 138409 | [138409-blood-oath-when-the-sword-rises.json](./138409-blood-oath-when-the-sword-rises.json) |
 | Blood of a Demon | 387703 | [387703-blood-of-a-demon.json](./387703-blood-of-a-demon.json) |
 | Blood of Bahamut | 70641 | [70641-blood-of-bahamut.json](./70641-blood-of-bahamut.json) |
+| Blood of Bin Laden | 414479 | [414479-blood-of-bin-laden.json](./414479-blood-of-bin-laden.json) |
 | Blood of Calamity | 319375 | [319375-blood-of-calamity.json](./319375-blood-of-calamity.json) |
 | Blood of Darkness | 153434 | [153434-blood-of-darkness.json](./153434-blood-of-darkness.json) |
 | Blood of Heroes | 146880 | [146880-blood-of-heroes.json](./146880-blood-of-heroes.json) |
@@ -13709,6 +13711,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boarder Zone | 288071 | [288071-boarder-zone.json](./288071-boarder-zone.json) |
 | Boardfall | 375945 | [375945-boardfall.json](./375945-boardfall.json) |
 | Boardfall Zero | 376408 | [376408-boardfall-zero.json](./376408-boardfall-zero.json) |
+| Boardgame Nights | 431646 | [431646-boardgame-nights.json](./431646-boardgame-nights.json) |
 | Boardgammon | 424102 | [424102-boardgammon.json](./424102-boardgammon.json) |
 | Boarding Denied | 422118 | [422118-boarding-denied.json](./422118-boarding-denied.json) |
 | Boardland | 285914 | [285914-boardland.json](./285914-boardland.json) |
@@ -18942,6 +18945,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Blasters | 257703 | [257703-bubble-blasters.json](./257703-bubble-blasters.json) |
 | Bubble Blaze | 323092 | [323092-bubble-blaze.json](./323092-bubble-blaze.json) |
 | Bubble Blobb | 386703 | [386703-bubble-blobb.json](./386703-bubble-blobb.json) |
+| Bubble Blobb II | 415685 | [415685-bubble-blobb-ii.json](./415685-bubble-blobb-ii.json) |
 | Bubble Blow | 419835 | [419835-bubble-blow.json](./419835-bubble-blow.json) |
 | Bubble Blowout | 25704 | [25704-bubble-blowout.json](./25704-bubble-blowout.json) |
 | Bubble Bobble | 194439 | [194439-bubble-bobble.json](./194439-bubble-bobble.json) |
@@ -20374,6 +20378,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buran | 13455 | [13455-buran.json](./13455-buran.json) |
 | Burari Sekai Untei | 295914 | [295914-burari-sekai-untei.json](./295914-burari-sekai-untei.json) |
 | Burasagatte Iru Kiji | 261809 | [261809-burasagatte-iru-kiji.json](./261809-burasagatte-iru-kiji.json) |
+| Burasan-rahen 2025 Natsu no Jin | 425208 | [425208-burasan-rahen-2025-natsu-no-jin.json](./425208-burasan-rahen-2025-natsu-no-jin.json) |
 | Buratino | 149734 | [149734-buratino.json](./149734-buratino.json) |
 | Burd. | 184836 | [184836-burd.json](./184836-burd.json) |
 | Burden 2: Remnants | 229643 | [229643-burden-2-remnants.json](./229643-burden-2-remnants.json) |
