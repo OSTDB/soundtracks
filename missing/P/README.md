@@ -2706,6 +2706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parfait Station | 67795 | [67795-parfait-station.json](./67795-parfait-station.json) |
 | Parfait: Chocolat Second Brew | 79168 | [79168-parfait-chocolat-second-brew.json](./79168-parfait-chocolat-second-brew.json) |
 | Parfum Nostalgique | 259057 | [259057-parfum-nostalgique.json](./259057-parfum-nostalgique.json) |
+| Parhedros: The Tunnels of Sethir | 411939 | [411939-parhedros-the-tunnels-of-sethir.json](./411939-parhedros-the-tunnels-of-sethir.json) |
 | Parhelion | 292215 | [292215-parhelion.json](./292215-parhelion.json) |
 | Pari Delicto | 384531 | [384531-pari-delicto.json](./384531-pari-delicto.json) |
 | Parigami | 256182 | [256182-parigami.json](./256182-parigami.json) |
@@ -12952,6 +12953,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon GS Vitro | 424149 | [424149-pokemon-gs-vitro.json](./424149-pokemon-gs-vitro.json) |
 | Pokemon GSC Card Flip | 335533 | [335533-pokemon-gsc-card-flip.json](./335533-pokemon-gsc-card-flip.json) |
 | Pokémon Happy Meal Digital Experience | 428481 | [428481-pokemon-happy-meal-digital-experience.json](./428481-pokemon-happy-meal-digital-experience.json) |
+| Pokémon Hardlove Gold | 412873 | [412873-pokemon-hardlove-gold.json](./412873-pokemon-hardlove-gold.json) |
 | Pokemon Heads & Tails | 240006 | [240006-pokemon-heads-and-tails.json](./240006-pokemon-heads-and-tails.json) |
 | Pokémon Heart & Soul | 376212 | [376212-pokemon-heart-and-soul.json](./376212-pokemon-heart-and-soul.json) |
 | Pokémon Heart Gold Randomizer | 329891 | [329891-pokemon-heart-gold-randomizer.json](./329891-pokemon-heart-gold-randomizer.json) |
