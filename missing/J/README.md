@@ -4860,6 +4860,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juufuutei Raden's Guide for Pixel Museum | 324609 | [324609-juufuutei-radens-guide-for-pixel-museum.json](./324609-juufuutei-radens-guide-for-pixel-museum.json) |
 | Juuken Sentai Gekiranger: Niki-niki! Kazu Katachi ni Challenge! | 327594 | [327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json](./327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json) |
 | Juukou Senki: Bullet Battlers | 228567 | [228567-juukou-senki-bullet-battlers.json](./228567-juukou-senki-bullet-battlers.json) |
+| Juuni Kokuki: Guren no Shirube, Koujin no Michi | 414494 | [414494-juuni-kokuki-guren-no-shirube-koujin-no-michi.json](./414494-juuni-kokuki-guren-no-shirube-koujin-no-michi.json) |
+| Juuni Kokuki: Kakukakutaru Oudou Kouryoku no Uka | 414495 | [414495-juuni-kokuki-kakukakutaru-oudou-kouryoku-no-uka.json](./414495-juuni-kokuki-kakukakutaru-oudou-kouryoku-no-uka.json) |
 | Juuni-ban-me ni Warui Yume no Sachi | 320793 | [320793-juuni-ban-me-ni-warui-yume-no-sachi.json](./320793-juuni-ban-me-ni-warui-yume-no-sachi.json) |
 | Juuouki | 38073 | [38073-juuouki.json](./38073-juuouki.json) |
 | Juuouki | 86410 | [86410-juuouki.json](./86410-juuouki.json) |
