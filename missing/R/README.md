@@ -2479,6 +2479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rated Mutant | 190121 | [190121-rated-mutant.json](./190121-rated-mutant.json) |
 | Rated Sudoku | 278397 | [278397-rated-sudoku.json](./278397-rated-sudoku.json) |
 | Rated. | 382386 | [382386-rated.json](./382386-rated.json) |
+| Rateguessr | 396573 | [396573-rateguessr.json](./396573-rateguessr.json) |
 | Ratergy | 90532 | [90532-ratergy.json](./90532-ratergy.json) |
 | Rathe: The Beginning | 158379 | [158379-rathe-the-beginning.json](./158379-rathe-the-beginning.json) |
 | Ratico Puzzle Adventure | 357993 | [357993-ratico-puzzle-adventure.json](./357993-ratico-puzzle-adventure.json) |
@@ -4108,6 +4109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reclaiming the Lost | 340716 | [340716-reclaiming-the-lost.json](./340716-reclaiming-the-lost.json) |
 | Reclamation | 268463 | [268463-reclamation.json](./268463-reclamation.json) |
 | Reclamation of Xanthros | 298177 | [298177-reclamation-of-xanthros.json](./298177-reclamation-of-xanthros.json) |
+| Reclamation: Reclaim the World! | 396932 | [396932-reclamation-reclaim-the-world.json](./396932-reclamation-reclaim-the-world.json) |
 | Reclaym the Kingdom | 301899 | [301899-reclaym-the-kingdom.json](./301899-reclaym-the-kingdom.json) |
 | Reclock | 382495 | [382495-reclock.json](./382495-reclock.json) |
 | Recluses | 128250 | [128250-recluses.json](./128250-recluses.json) |
@@ -7463,6 +7465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenge of the Toys | 209196 | [209196-revenge-of-the-toys.json](./209196-revenge-of-the-toys.json) |
 | Revenge of the Walrus | 322891 | [322891-revenge-of-the-walrus.json](./322891-revenge-of-the-walrus.json) |
 | Revenge of the Wounded Dragons | 21770 | [21770-revenge-of-the-wounded-dragons.json](./21770-revenge-of-the-wounded-dragons.json) |
+| Revenge of the Zombees | 396747 | [396747-revenge-of-the-zombees.json](./396747-revenge-of-the-zombees.json) |
 | Revenge of Trasmoz | 311953 | [311953-revenge-of-trasmoz.json](./311953-revenge-of-trasmoz.json) |
 | Revenge on Bad Guy | 220316 | [220316-revenge-on-bad-guy.json](./220316-revenge-on-bad-guy.json) |
 | Revenge On Gold Diggers | 372482 | [372482-revenge-on-gold-diggers.json](./372482-revenge-on-gold-diggers.json) |
