@@ -647,6 +647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laika 2.0 | 57037 | [57037-laika-2-0.json](./57037-laika-2-0.json) |
 | Laika: A Space-Dog Oddyssey | 401033 | [401033-laika-a-space-dog-oddyssey.json](./401033-laika-a-space-dog-oddyssey.json) |
 | Laila | 270993 | [270993-laila.json](./270993-laila.json) |
+| Lain: Protocol 7 | 414000 | [414000-lain-protocol-7.json](./414000-lain-protocol-7.json) |
 | LainTSX | 248784 | [248784-laintsx.json](./248784-laintsx.json) |
 | Lair | 7362 | [7362-lair.json](./7362-lair.json) |
 | Lair Defense: Dungeon | 127893 | [127893-lair-defense-dungeon.json](./127893-lair-defense-dungeon.json) |
@@ -4229,6 +4230,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let Me In | 342726 | [342726-let-me-in.json](./342726-let-me-in.json) |
 | Let Me In | 379885 | [379885-let-me-in.json](./379885-let-me-in.json) |
 | Let Me Inside | 376486 | [376486-let-me-inside.json](./376486-let-me-inside.json) |
+| Let Me Inside!!! | 431890 | [431890-let-me-inside.json](./431890-let-me-inside.json) |
 | Let Me Leave Corona Zone | 218310 | [218310-let-me-leave-corona-zone.json](./218310-let-me-leave-corona-zone.json) |
 | Let Me Out | 156017 | [156017-let-me-out.json](./156017-let-me-out.json) |
 | Let Me Out | 215644 | [215644-let-me-out.json](./215644-let-me-out.json) |
@@ -8898,6 +8900,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord of Arcana | 21736 | [21736-lord-of-arcana.json](./21736-lord-of-arcana.json) |
 | Lord of Bones | 236265 | [236265-lord-of-bones.json](./236265-lord-of-bones.json) |
 | Lord of Chaos | 232212 | [232212-lord-of-chaos.json](./232212-lord-of-chaos.json) |
+| Lord of Chaos | 431900 | [431900-lord-of-chaos.json](./431900-lord-of-chaos.json) |
 | Lord of Darkness | 42586 | [42586-lord-of-darkness.json](./42586-lord-of-darkness.json) |
 | Lord of Darkness: Aftermath | 279014 | [279014-lord-of-darkness-aftermath.json](./279014-lord-of-darkness-aftermath.json) |
 | Lord of Darkness: Prologue | 203845 | [203845-lord-of-darkness-prologue.json](./203845-lord-of-darkness-prologue.json) |
@@ -9204,6 +9207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Between | 232914 | [232914-lost-between.json](./232914-lost-between.json) |
 | Lost Between the Lines | 224849 | [224849-lost-between-the-lines.json](./224849-lost-between-the-lines.json) |
 | Lost Beyond | 213542 | [213542-lost-beyond.json](./213542-lost-beyond.json) |
+| Lost Bitcoin | 430776 | [430776-lost-bitcoin.json](./430776-lost-bitcoin.json) |
 | Lost Bits | 204127 | [204127-lost-bits.json](./204127-lost-bits.json) |
 | Lost Bits | 256702 | [256702-lost-bits.json](./256702-lost-bits.json) |
 | Lost Blade | 208171 | [208171-lost-blade.json](./208171-lost-blade.json) |
@@ -10995,6 +10999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luggage | 214795 | [214795-luggage.json](./214795-luggage.json) |
 | Luggage Lane | 314474 | [314474-luggage-lane.json](./314474-luggage-lane.json) |
 | Luggage Retrieval Officer | 242147 | [242147-luggage-retrieval-officer.json](./242147-luggage-retrieval-officer.json) |
+| Luggnagg no Hitsugi/Chishiryou | 414040 | [414040-luggnagg-no-hitsugi-chishiryou.json](./414040-luggnagg-no-hitsugi-chishiryou.json) |
 | Lugh World | 267171 | [267171-lugh-world.json](./267171-lugh-world.json) |
 | Lugubrious | 404599 | [404599-lugubrious.json](./404599-lugubrious.json) |
 | Luhor's Memory | 393748 | [393748-luhors-memory.json](./393748-luhors-memory.json) |
