@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-04T11:55:57.002Z",
-  "total_soundtracks": 4028,
+  "generated_at": "2026-12-04T12:35:59.563Z",
+  "total_soundtracks": 4029,
   "games": [
     {
       "igdb_id": 292844,
@@ -29543,6 +29543,20 @@
         {
           "album_name": "Night of the Blood Moon (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5yUs9RGJVLySKaLjOEjNIm",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 29384,
+      "game_name": "Nightmare Boy",
+      "game_url": "https://ostdb.net/games/nightmare-boy",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27391215528139b154541d3f756",
+      "albums": [
+        {
+          "album_name": "Nightmare Boy (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0tUE7bHJVlr7DztJUxulno",
           "apple_music_url": "",
           "album_link_url": ""
         }
