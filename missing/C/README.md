@@ -12281,6 +12281,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clonk Rage | 26429 | [26429-clonk-rage.json](./26429-clonk-rage.json) |
 | Clony | 303413 | [303413-clony.json](./303413-clony.json) |
 | Clop | 64819 | [64819-clop.json](./64819-clop.json) |
+| Clorox 2 Mahjongg | 399309 | [399309-clorox-2-mahjongg.json](./399309-clorox-2-mahjongg.json) |
 | Clorox: Disinfector Protector | 307452 | [307452-clorox-disinfector-protector.json](./307452-clorox-disinfector-protector.json) |
 | Clorox: Sparkling Sudoku | 263433 | [263433-clorox-sparkling-sudoku.json](./263433-clorox-sparkling-sudoku.json) |
 | Close Air Support Hero | 100504 | [100504-close-air-support-hero.json](./100504-close-air-support-hero.json) |
