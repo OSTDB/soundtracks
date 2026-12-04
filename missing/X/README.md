@@ -767,6 +767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenosphere | 183709 | [183709-xenosphere.json](./183709-xenosphere.json) |
 | Xenosphere | 301956 | [301956-xenosphere.json](./301956-xenosphere.json) |
 | Xenospore | 312524 | [312524-xenospore.json](./312524-xenospore.json) |
+| XenoSquad | 388113 | [388113-xenosquad.json](./388113-xenosquad.json) |
 | Xenostar | 73192 | [73192-xenostar.json](./73192-xenostar.json) |
 | Xenotech Arena | 318085 | [318085-xenotech-arena.json](./318085-xenotech-arena.json) |
 | Xenoterrestrial | 270532 | [270532-xenoterrestrial.json](./270532-xenoterrestrial.json) |
@@ -848,6 +849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XI Sai Jumbo | 165156 | [165156-xi-sai-jumbo.json](./165156-xi-sai-jumbo.json) |
 | Xī Yóujì | 64043 | [64043-xi-youji.json](./64043-xi-youji.json) |
 | Xi-Portal | 302333 | [302333-xi-portal.json](./302333-xi-portal.json) |
+| Xià Chán: Repent Too Late | 394212 | [394212-xia-chan-repent-too-late.json](./394212-xia-chan-repent-too-late.json) |
 | Xia-Xia | 9745 | [9745-xia-xia.json](./9745-xia-xia.json) |
 | Xiákè Yīngxióng Zhuán | 86019 | [86019-xiake-yingxiong-zhuan.json](./86019-xiake-yingxiong-zhuan.json) |
 | Xialuo: Kill All Flowers | 284613 | [284613-xialuo-kill-all-flowers.json](./284613-xialuo-kill-all-flowers.json) |
@@ -892,6 +894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiàozhǎng Mónǐqì | 415515 | [415515-xiaozhang-moniqi.json](./415515-xiaozhang-moniqi.json) |
 | Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
 | Xiàrì de Huíyì | 163905 | [163905-xiari-de-huiyi.json](./163905-xiari-de-huiyi.json) |
+| Xiàrì Wùyǔ | 397625 | [397625-xiari-wuyu.json](./397625-xiari-wuyu.json) |
 | Xiàyīzhàn Jiānghú II | 150380 | [150380-xiayizhan-jianghu-ii.json](./150380-xiayizhan-jianghu-ii.json) |
 | Xibalba | 287599 | [287599-xibalba.json](./287599-xibalba.json) |
 | Xibalba | 61156 | [61156-xibalba.json](./61156-xibalba.json) |
