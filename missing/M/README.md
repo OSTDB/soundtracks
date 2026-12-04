@@ -16262,6 +16262,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mittelamerika-Krise | 125589 | [125589-mittelamerika-krise.json](./125589-mittelamerika-krise.json) |
 | Mittelland AD | 375707 | [375707-mittelland-ad.json](./375707-mittelland-ad.json) |
 | Mittelland AD: Origins | 408533 | [408533-mittelland-ad-origins.json](./408533-mittelland-ad-origins.json) |
+| Mitten | 432989 | [432989-mitten.json](./432989-mitten.json) |
 | Mittin | 222286 | [222286-mittin.json](./222286-mittin.json) |
 | Mítú | 156684 | [156684-mitu.json](./156684-mitu.json) |
 | Miuma | 217180 | [217180-miuma.json](./217180-miuma.json) |
