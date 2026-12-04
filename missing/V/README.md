@@ -405,7 +405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valiant Force 2 | 228039 | [228039-valiant-force-2.json](./228039-valiant-force-2.json) |
 | Valiant Gears | 130226 | [130226-valiant-gears.json](./130226-valiant-gears.json) |
 | Valiant Hearts: The Collection | 290111 | [290111-valiant-hearts-the-collection.json](./290111-valiant-hearts-the-collection.json) |
-| Valiant Knights: Typing Battle | 29053 | [29053-valiant-knights-typing-battle.json](./29053-valiant-knights-typing-battle.json) |
 | Valiant Rooster | 262413 | [262413-valiant-rooster.json](./262413-valiant-rooster.json) |
 | Valiant Saga | 336470 | [336470-valiant-saga.json](./336470-valiant-saga.json) |
 | Valiant Tactics | 137277 | [137277-valiant-tactics.json](./137277-valiant-tactics.json) |
@@ -2646,7 +2645,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Village Quest | 416150 | [416150-village-quest.json](./416150-village-quest.json) |
 | Village RPG | 188438 | [188438-village-rpg.json](./188438-village-rpg.json) |
 | Village Slut Transformation | 306433 | [306433-village-slut-transformation.json](./306433-village-slut-transformation.json) |
-| Village Story | 29336 | [29336-village-story.json](./29336-village-story.json) |
 | Village Supermarket Simulator: Old Times Edition | 370800 | [370800-village-supermarket-simulator-old-times-edition.json](./370800-village-supermarket-simulator-old-times-edition.json) |
 | Village Tale | 346698 | [346698-village-tale.json](./346698-village-tale.json) |
 | Village Tale: Supporter Pack | 357509 | [357509-village-tale-supporter-pack.json](./357509-village-tale-supporter-pack.json) |
@@ -3272,7 +3270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtualis World | 277679 | [277679-virtualis-world.json](./277679-virtualis-world.json) |
 | Virtuality | 182776 | [182776-virtuality.json](./182776-virtuality.json) |
 | Virtually Board Snowboarding 2 | 202947 | [202947-virtually-board-snowboarding-2.json](./202947-virtually-board-snowboarding-2.json) |
-| Virtually Impossible | 28702 | [28702-virtually-impossible.json](./28702-virtually-impossible.json) |
 | Virtually Real Life | 128316 | [128316-virtually-real-life.json](./128316-virtually-real-life.json) |
 | VirtualSociety | 413192 | [413192-virtualsociety.json](./413192-virtualsociety.json) |
 | VirtualSociety Online | 142328 | [142328-virtualsociety-online.json](./142328-virtualsociety-online.json) |
@@ -4423,7 +4420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Catgirl Isle 2100 | 325508 | [325508-vr-catgirl-isle-2100.json](./325508-vr-catgirl-isle-2100.json) |
 | VR Chair Games | 29227 | [29227-vr-chair-games.json](./29227-vr-chair-games.json) |
 | VR Chess Kingdom | 165779 | [165779-vr-chess-kingdom.json](./165779-vr-chess-kingdom.json) |
-| VR Coaster Extreme | 28994 | [28994-vr-coaster-extreme.json](./28994-vr-coaster-extreme.json) |
 | VR Coaster Madness | 123173 | [123173-vr-coaster-madness.json](./123173-vr-coaster-madness.json) |
 | VR Cop Simulator | 286323 | [286323-vr-cop-simulator.json](./286323-vr-cop-simulator.json) |
 | VR Cops | 253019 | [253019-vr-cops.json](./253019-vr-cops.json) |
@@ -4785,7 +4781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VRSailing by BeTomorrow | 29781 | [29781-vrsailing-by-betomorrow.json](./29781-vrsailing-by-betomorrow.json) |
 | VRSO: Bare Knuckle Fighting | 274551 | [274551-vrso-bare-knuckle-fighting.json](./274551-vrso-bare-knuckle-fighting.json) |
 | Vrsus Dead | 306080 | [306080-vrsus-dead.json](./306080-vrsus-dead.json) |
-| VRtender | 28655 | [28655-vrtender.json](./28655-vrtender.json) |
 | Vrtillery | 179486 | [179486-vrtillery.json](./179486-vrtillery.json) |
 | VRun | 36984 | [36984-vrun.json](./36984-vrun.json) |
 | Vrun Corrupt The World | 404631 | [404631-vrun-corrupt-the-world.json](./404631-vrun-corrupt-the-world.json) |
