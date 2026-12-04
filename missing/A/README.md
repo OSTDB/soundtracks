@@ -245,7 +245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Cosmic Forest | 145672 | [145672-a-cosmic-forest.json](./145672-a-cosmic-forest.json) |
 | A Cottage Story | 178774 | [178774-a-cottage-story.json](./178774-a-cottage-story.json) |
 | A Country Named Hunger | 423374 | [423374-a-country-named-hunger.json](./423374-a-country-named-hunger.json) |
-| A Country of One | 29368 | [29368-a-country-of-one.json](./29368-a-country-of-one.json) |
 | A Couple Nights at the Chud House | 414402 | [414402-a-couple-nights-at-the-chud-house.json](./414402-a-couple-nights-at-the-chud-house.json) |
 | A Couple of Cubes | 153409 | [153409-a-couple-of-cubes.json](./153409-a-couple-of-cubes.json) |
 | A Courtesan of Rome | 313819 | [313819-a-courtesan-of-rome.json](./313819-a-courtesan-of-rome.json) |
@@ -9600,7 +9599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alvin the Android | 70001 | [70001-alvin-the-android.json](./70001-alvin-the-android.json) |
 | Alvin's Chipmunk Nut Goody Bars | 320993 | [320993-alvins-chipmunk-nut-goody-bars.json](./320993-alvins-chipmunk-nut-goody-bars.json) |
 | Alvo | 75119 | [75119-alvo.json](./75119-alvo.json) |
-| Alvora Tactics | 28771 | [28771-alvora-tactics.json](./28771-alvora-tactics.json) |
 | Alwa's Awakening & Cathedral | 214532 | [214532-alwas-awakening-and-cathedral.json](./214532-alwas-awakening-and-cathedral.json) |
 | Alwa's Awakening: The 8-Bit Edition | 207274 | [207274-alwas-awakening-the-8-bit-edition.json](./207274-alwas-awakening-the-8-bit-edition.json) |
 | Alwa's Collection | 171547 | [171547-alwas-collection.json](./171547-alwas-collection.json) |
@@ -15320,7 +15318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Legacy | 109354 | [109354-arcane-legacy.json](./109354-arcane-legacy.json) |
 | Arcane Legends | 60078 | [60078-arcane-legends.json](./60078-arcane-legends.json) |
 | Arcane Maelstrom | 29765 | [29765-arcane-maelstrom.json](./29765-arcane-maelstrom.json) |
-| Arcane Mapper | 29374 | [29374-arcane-mapper.json](./29374-arcane-mapper.json) |
 | Arcane Mayhem | 388424 | [388424-arcane-mayhem.json](./388424-arcane-mayhem.json) |
 | Arcane Merchant | 380788 | [380788-arcane-merchant.json](./380788-arcane-merchant.json) |
 | Arcane Nectar | 432663 | [432663-arcane-nectar.json](./432663-arcane-nectar.json) |
@@ -15338,7 +15335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Quest HD | 129598 | [129598-arcane-quest-hd.json](./129598-arcane-quest-hd.json) |
 | Arcane Quest Legends | 129600 | [129600-arcane-quest-legends.json](./129600-arcane-quest-legends.json) |
 | Arcane Raiders | 337967 | [337967-arcane-raiders.json](./337967-arcane-raiders.json) |
-| Arcane Raise | 29257 | [29257-arcane-raise.json](./29257-arcane-raise.json) |
 | Arcane Raise: Deluxe Edition | 52595 | [52595-arcane-raise-deluxe-edition.json](./52595-arcane-raise-deluxe-edition.json) |
 | Arcane Re-Raise | 29258 | [29258-arcane-re-raise.json](./29258-arcane-re-raise.json) |
 | Arcane ReRaise: Deluxe Edition | 52594 | [52594-arcane-reraise-deluxe-edition.json](./52594-arcane-reraise-deluxe-edition.json) |
@@ -20841,7 +20837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Avalon Jewels 2: Collector's Edition | 337222 | [337222-avalon-jewels-2-collectors-edition.json](./337222-avalon-jewels-2-collectors-edition.json) |
 | Avalon Jewels 3: Collector's Edition | 381256 | [381256-avalon-jewels-3-collectors-edition.json](./381256-avalon-jewels-3-collectors-edition.json) |
 | Avalon Legends | 80195 | [80195-avalon-legends.json](./80195-avalon-legends.json) |
-| Avalon Legends Solitaire | 29372 | [29372-avalon-legends-solitaire.json](./29372-avalon-legends-solitaire.json) |
 | Avalon Lords | 137012 | [137012-avalon-lords.json](./137012-avalon-lords.json) |
 | Avalon Lords: Dawn Rises | 20464 | [20464-avalon-lords-dawn-rises.json](./20464-avalon-lords-dawn-rises.json) |
 | Avalon Online | 78961 | [78961-avalon-online.json](./78961-avalon-online.json) |
