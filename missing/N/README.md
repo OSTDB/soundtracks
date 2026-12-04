@@ -7924,6 +7924,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nostalgiallo | 414720 | [414720-nostalgiallo.json](./414720-nostalgiallo.json) |
 | Nostalgiarian | 127375 | [127375-nostalgiarian.json](./127375-nostalgiarian.json) |
 | NostAlgic | 166463 | [166463-nostalgic.json](./166463-nostalgic.json) |
+| Nostalgic Chainsaws From Hell | 396428 | [396428-nostalgic-chainsaws-from-hell.json](./396428-nostalgic-chainsaws-from-hell.json) |
 | Nostalgic Entropy | 313906 | [313906-nostalgic-entropy.json](./313906-nostalgic-entropy.json) |
 | Nostalgic Entropy: Neo Retro | 312899 | [312899-nostalgic-entropy-neo-retro.json](./312899-nostalgic-entropy-neo-retro.json) |
 | Nostalgic Nights at Freddy's | 228153 | [228153-nostalgic-nights-at-freddys.json](./228153-nostalgic-nights-at-freddys.json) |
