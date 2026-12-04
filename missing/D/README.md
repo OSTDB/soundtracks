@@ -7190,6 +7190,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deltarune: Hummer Jevil | 352215 | [352215-deltarune-hummer-jevil.json](./352215-deltarune-hummer-jevil.json) |
 | Deltarune: Hypothesis | 329606 | [329606-deltarune-hypothesis.json](./329606-deltarune-hypothesis.json) |
 | Deltarune: Internal Demons | 330253 | [330253-deltarune-internal-demons.json](./330253-deltarune-internal-demons.json) |
+| Deltarune: Lightners Live Plus - V1.4: Chapter 3 Maps and Tabs/Map Packs | 432590 | [432590-deltarune-lightners-live-plus-v1-4-chapter-3-maps-and-tabs-map-packs.json](./432590-deltarune-lightners-live-plus-v1-4-chapter-3-maps-and-tabs-map-packs.json) |
+| Deltarune: Lightners Live Plus - V1.7 | 432595 | [432595-deltarune-lightners-live-plus-v1-7.json](./432595-deltarune-lightners-live-plus-v1-7.json) |
 | Deltarune: Master Mode | 336354 | [336354-deltarune-master-mode.json](./336354-deltarune-master-mode.json) |
 | Deltarune: Plugged Dream | 371755 | [371755-deltarune-plugged-dream.json](./371755-deltarune-plugged-dream.json) |
 | Deltarune: Reimagined - Angelic Altercation | 351779 | [351779-deltarune-reimagined-angelic-altercation.json](./351779-deltarune-reimagined-angelic-altercation.json) |
@@ -10745,6 +10747,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Digital ez LG | 238912 | [238912-digital-ez-lg.json](./238912-digital-ez-lg.json) |
 | Digital Figure Iina | 414553 | [414553-digital-figure-iina.json](./414553-digital-figure-iina.json) |
 | Digital Football League | 327525 | [327525-digital-football-league.json](./327525-digital-football-league.json) |
+| Digital Footprint | 432618 | [432618-digital-footprint.json](./432618-digital-footprint.json) |
 | Digital Frida | 226513 | [226513-digital-frida.json](./226513-digital-frida.json) |
 | Digital Girlfriend | 384841 | [384841-digital-girlfriend.json](./384841-digital-girlfriend.json) |
 | Digital Glider Airman | 143655 | [143655-digital-glider-airman.json](./143655-digital-glider-airman.json) |
@@ -13195,6 +13198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Do It With Hay | 151084 | [151084-do-it-with-hay.json](./151084-do-it-with-hay.json) |
 | Do No Harm | 324687 | [324687-do-no-harm.json](./324687-do-no-harm.json) |
 | Do No Harm | 324874 | [324874-do-no-harm.json](./324874-do-no-harm.json) |
+| Do No Harm | 432623 | [432623-do-no-harm.json](./432623-do-no-harm.json) |
 | Do Noob Corporate-slave Dream of Boss's Ass? | 367930 | [367930-do-noob-corporate-slave-dream-of-bosss-ass.json](./367930-do-noob-corporate-slave-dream-of-bosss-ass.json) |
 | Do Not | 326878 | [326878-do-not.json](./326878-do-not.json) |
 | Do Not Believe His Lies | 116254 | [116254-do-not-believe-his-lies.json](./116254-do-not-believe-his-lies.json) |
