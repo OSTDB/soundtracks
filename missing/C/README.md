@@ -7287,6 +7287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Charrua Soccer: Pro Edition | 277310 | [277310-charrua-soccer-pro-edition.json](./277310-charrua-soccer-pro-edition.json) |
 | Charset Crossfire | 195459 | [195459-charset-crossfire.json](./195459-charset-crossfire.json) |
 | Chart Attack | 94340 | [94340-chart-attack.json](./94340-chart-attack.json) |
+| Chart Raiders | 432627 | [432627-chart-raiders.json](./432627-chart-raiders.json) |
 | Chart Wars | 80124 | [80124-chart-wars.json](./80124-chart-wars.json) |
 | Chart Wars 2 | 84393 | [84393-chart-wars-2.json](./84393-chart-wars-2.json) |
 | Chart Wars 3 | 78094 | [78094-chart-wars-3.json](./78094-chart-wars-3.json) |
@@ -10669,6 +10670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cities: Skylines II - Creator Pack: Urban Promenades | 293453 | [293453-cities-skylines-ii-creator-pack-urban-promenades.json](./293453-cities-skylines-ii-creator-pack-urban-promenades.json) |
 | Cities: Skylines II - Day 1 Edition | 254212 | [254212-cities-skylines-ii-day-1-edition.json](./254212-cities-skylines-ii-day-1-edition.json) |
 | Cities: Skylines II - Deluxe Relax Station | 292636 | [292636-cities-skylines-ii-deluxe-relax-station.json](./292636-cities-skylines-ii-deluxe-relax-station.json) |
+| Cities: Skylines II - Park Adventures | 432622 | [432622-cities-skylines-ii-park-adventures.json](./432622-cities-skylines-ii-park-adventures.json) |
 | Cities: Skylines II - Premium Edition | 254213 | [254213-cities-skylines-ii-premium-edition.json](./254213-cities-skylines-ii-premium-edition.json) |
 | Cities: Skylines II - San Francisco Set | 294380 | [294380-cities-skylines-ii-san-francisco-set.json](./294380-cities-skylines-ii-san-francisco-set.json) |
 | Cities: Skylines II - Ultimate Edition | 273942 | [273942-cities-skylines-ii-ultimate-edition.json](./273942-cities-skylines-ii-ultimate-edition.json) |
@@ -12956,6 +12958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coconut Simulator 2 | 374019 | [374019-coconut-simulator-2.json](./374019-coconut-simulator-2.json) |
 | Coconuts | 40622 | [40622-coconuts.json](./40622-coconuts.json) |
 | Coconuts versus Bananas: The Invasion of Carl CocoPalm | 97456 | [97456-coconuts-versus-bananas-the-invasion-of-carl-cocopalm.json](./97456-coconuts-versus-bananas-the-invasion-of-carl-cocopalm.json) |
+| Cocoon Heart | 432616 | [432616-cocoon-heart.json](./432616-cocoon-heart.json) |
 | Cocoppa Play | 175034 | [175034-cocoppa-play.json](./175034-cocoppa-play.json) |
 | CocoRally Ultimate | 220824 | [220824-cocorally-ultimate.json](./220824-cocorally-ultimate.json) |
 | Cocoricó: Brincando de Pega-Pega | 417542 | [417542-cocorico-brincando-de-pega-pega.json](./417542-cocorico-brincando-de-pega-pega.json) |
@@ -14781,6 +14784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ComboChain Pulse | 408712 | [408712-combochain-pulse.json](./408712-combochain-pulse.json) |
 | Combohead | 167368 | [167368-combohead.json](./167368-combohead.json) |
 | Comboio Espacial | 247354 | [247354-comboio-espacial.json](./247354-comboio-espacial.json) |
+| Combola | 432626 | [432626-combola.json](./432626-combola.json) |
 | Combolite | 338675 | [338675-combolite.json](./338675-combolite.json) |
 | Combos | 37290 | [37290-combos.json](./37290-combos.json) |
 | Combotronica | 373093 | [373093-combotronica.json](./373093-combotronica.json) |
@@ -14792,6 +14796,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Come Back Home Please | 163141 | [163141-come-back-home-please.json](./163141-come-back-home-please.json) |
 | Come Back: Chapter 1 | 120426 | [120426-come-back-chapter-1.json](./120426-come-back-chapter-1.json) |
 | Come Dine at Valhalla | 180762 | [180762-come-dine-at-valhalla.json](./180762-come-dine-at-valhalla.json) |
+| Come Find Me | 432613 | [432613-come-find-me.json](./432613-come-find-me.json) |
 | Come for a Drink | 180159 | [180159-come-for-a-drink.json](./180159-come-for-a-drink.json) |
 | Come Home: Ghost Stories from Bangladesh | 304636 | [304636-come-home-ghost-stories-from-bangladesh.json](./304636-come-home-ghost-stories-from-bangladesh.json) |
 | Come Home: Premium Edition | 238762 | [238762-come-home-premium-edition.json](./238762-come-home-premium-edition.json) |
@@ -17005,6 +17010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cordial Minuet | 97298 | [97298-cordial-minuet.json](./97298-cordial-minuet.json) |
 | Cordillera | 287878 | [287878-cordillera.json](./287878-cordillera.json) |
 | Córdoba Court | 398659 | [398659-cordoba-court.json](./398659-cordoba-court.json) |
+| Cordonfall | 432607 | [432607-cordonfall.json](./432607-cordonfall.json) |
 | Cordura | 394664 | [394664-cordura.json](./394664-cordura.json) |
 | Corduroy Hollow | 236476 | [236476-corduroy-hollow.json](./236476-corduroy-hollow.json) |
 | Cordway | 430274 | [430274-cordway.json](./430274-cordway.json) |
@@ -18047,6 +18053,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countersnipe | 127186 | [127186-countersnipe.json](./127186-countersnipe.json) |
 | Counterspell | 226388 | [226388-counterspell.json](./226388-counterspell.json) |
 | CounterSpy | 7612 | [7612-counterspy.json](./7612-counterspy.json) |
+| Countersun | 432644 | [432644-countersun.json](./432644-countersun.json) |
 | Counterweight | 412316 | [412316-counterweight.json](./412316-counterweight.json) |
 | Countess in Crimson | 169458 | [169458-countess-in-crimson.json](./169458-countess-in-crimson.json) |
 | Countess in Crimson: The Black Dawn | 318076 | [318076-countess-in-crimson-the-black-dawn.json](./318076-countess-in-crimson-the-black-dawn.json) |
