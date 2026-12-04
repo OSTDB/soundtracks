@@ -1576,6 +1576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pantheion | 346326 | [346326-pantheion.json](./346326-pantheion.json) |
 | Pantheon | 128470 | [128470-pantheon.json](./128470-pantheon.json) |
 | Pantheon | 228624 | [228624-pantheon.json](./228624-pantheon.json) |
+| Pantheon | 431996 | [431996-pantheon.json](./431996-pantheon.json) |
 | Pantheon of War | 268874 | [268874-pantheon-of-war.json](./268874-pantheon-of-war.json) |
 | Pantheon Rift | 336794 | [336794-pantheon-rift.json](./336794-pantheon-rift.json) |
 | Pantheon: Card Game of Hentai - Part 1 | 267091 | [267091-pantheon-card-game-of-hentai-part-1.json](./267091-pantheon-card-game-of-hentai-part-1.json) |
@@ -3197,6 +3198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Passage Zero | 416540 | [416540-passage-zero.json](./416540-passage-zero.json) |
 | Passage: A Job Interview Simulator! | 237360 | [237360-passage-a-job-interview-simulator.json](./237360-passage-a-job-interview-simulator.json) |
 | Passage: Path of Betrayal | 70958 | [70958-passage-path-of-betrayal.json](./70958-passage-path-of-betrayal.json) |
+| Passage!: Passage of Life | 415197 | [415197-passage-passage-of-life.json](./415197-passage-passage-of-life.json) |
 | Passagebalt | 307465 | [307465-passagebalt.json](./307465-passagebalt.json) |
 | Passageway of the Ancients | 258490 | [258490-passageway-of-the-ancients.json](./258490-passageway-of-the-ancients.json) |
 | Passant: A Chess Roguelike | 323192 | [323192-passant-a-chess-roguelike.json](./323192-passant-a-chess-roguelike.json) |
@@ -5627,6 +5629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Lands | 313919 | [313919-pet-lands.json](./313919-pet-lands.json) |
 | Pet Luv Spa and Resort Tycoon | 254594 | [254594-pet-luv-spa-and-resort-tycoon.json](./254594-pet-luv-spa-and-resort-tycoon.json) |
 | Pet Mania | 262214 | [262214-pet-mania.json](./262214-pet-mania.json) |
+| Pet Monster: Tasmania no Chinjuu-tachi | 415221 | [415221-pet-monster-tasmania-no-chinjuu-tachi.json](./415221-pet-monster-tasmania-no-chinjuu-tachi.json) |
 | Pet Monsters | 55936 | [55936-pet-monsters.json](./55936-pet-monsters.json) |
 | Pet Oddities: Desktop Shelter | 372461 | [372461-pet-oddities-desktop-shelter.json](./372461-pet-oddities-desktop-shelter.json) |
 | Pet Pad | 243423 | [243423-pet-pad.json](./243423-pet-pad.json) |
@@ -7436,6 +7439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigs and Luig | 398154 | [398154-pigs-and-luig.json](./398154-pigs-and-luig.json) |
 | Pigs Can Fly | 265736 | [265736-pigs-can-fly.json](./265736-pigs-can-fly.json) |
 | Pigs in Space | 40575 | [40575-pigs-in-space.json](./40575-pigs-in-space.json) |
+| Pigs in Space | 414251 | [414251-pigs-in-space.json](./414251-pigs-in-space.json) |
 | Pigs in Trees | 92567 | [92567-pigs-in-trees.json](./92567-pigs-in-trees.json) |
 | Pigs on Head | 203043 | [203043-pigs-on-head.json](./203043-pigs-on-head.json) |
 | Pigsaw | 177269 | [177269-pigsaw.json](./177269-pigsaw.json) |
@@ -11417,6 +11421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PlayStation Home Arcade | 80197 | [80197-playstation-home-arcade.json](./80197-playstation-home-arcade.json) |
 | PlayStation Network Collection: Power Pack | 79651 | [79651-playstation-network-collection-power-pack.json](./79651-playstation-network-collection-power-pack.json) |
 | PlayStation Network Collection: Puzzle Pack | 80160 | [80160-playstation-network-collection-puzzle-pack.json](./80160-playstation-network-collection-puzzle-pack.json) |
+| PlayStation Underground Jampack: Summer 2002 | 415053 | [415053-playstation-underground-jampack-summer-2002.json](./415053-playstation-underground-jampack-summer-2002.json) |
 | PlayStation Vita Pets | 63011 | [63011-playstation-vita-pets.json](./63011-playstation-vita-pets.json) |
 | PlayStation VR Worlds | 24781 | [24781-playstation-vr-worlds.json](./24781-playstation-vr-worlds.json) |
 | Plaything | 142827 | [142827-plaything.json](./142827-plaything.json) |
@@ -18236,6 +18241,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project G.A.E.A. | 155864 | [155864-project-g-a-e-a.json](./155864-project-g-a-e-a.json) |
 | Project G.G. | 131708 | [131708-project-g-g.json](./131708-project-g-g.json) |
 | Project Gaiaray | 71022 | [71022-project-gaiaray.json](./71022-project-gaiaray.json) |
+| Project Gaiden Final Conflict | 415398 | [415398-project-gaiden-final-conflict.json](./415398-project-gaiden-final-conflict.json) |
 | Project Galaxy | 286997 | [286997-project-galaxy.json](./286997-project-galaxy.json) |
 | Project Genesis | 114409 | [114409-project-genesis.json](./114409-project-genesis.json) |
 | Project Genom | 24907 | [24907-project-genom.json](./24907-project-genom.json) |
