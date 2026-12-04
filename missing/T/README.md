@@ -6974,6 +6974,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Automaton of Second London | 355602 | [355602-the-automaton-of-second-london.json](./355602-the-automaton-of-second-london.json) |
 | The Avatar Legends | 76003 | [76003-the-avatar-legends.json](./76003-the-avatar-legends.json) |
 | The Avaunting | 15609 | [15609-the-avaunting.json](./15609-the-avaunting.json) |
+| The Avenger | 414577 | [414577-the-avenger.json](./414577-the-avenger.json) |
 | The Avengers | 86108 | [86108-the-avengers.json](./86108-the-avengers.json) |
 | The Avengers Pinball | 314916 | [314916-the-avengers-pinball.json](./314916-the-avengers-pinball.json) |
 | The Avengers United Battle Force | 297544 | [297544-the-avengers-united-battle-force.json](./297544-the-avengers-united-battle-force.json) |
@@ -12541,6 +12542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The House of Hikmah | 380426 | [380426-the-house-of-hikmah.json](./380426-the-house-of-hikmah.json) |
 | The House of Mr Chocolate | 142963 | [142963-the-house-of-mr-chocolate.json](./142963-the-house-of-mr-chocolate.json) |
 | The House of Rats | 248829 | [248829-the-house-of-rats.json](./248829-the-house-of-rats.json) |
+| The House of Seven Gables | 415485 | [415485-the-house-of-seven-gables.json](./415485-the-house-of-seven-gables.json) |
 | The House of Silence | 299514 | [299514-the-house-of-silence.json](./299514-the-house-of-silence.json) |
 | The House of Tesla: Definitive Edition | 286340 | [286340-the-house-of-tesla-definitive-edition.json](./286340-the-house-of-tesla-definitive-edition.json) |
 | The House of the Dead | 2469 | [2469-the-house-of-the-dead.json](./2469-the-house-of-the-dead.json) |
@@ -13533,6 +13535,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The King of Fighters XV: Team Garou | 195801 | [195801-the-king-of-fighters-xv-team-garou.json](./195801-the-king-of-fighters-xv-team-garou.json) |
 | The King of Fighters XV: Team Samurai | 219886 | [219886-the-king-of-fighters-xv-team-samurai.json](./219886-the-king-of-fighters-xv-team-samurai.json) |
 | The King of Fighters XV: Ultimate Edition | 331253 | [331253-the-king-of-fighters-xv-ultimate-edition.json](./331253-the-king-of-fighters-xv-ultimate-edition.json) |
+| The King of Fighters Zillion | 415343 | [415343-the-king-of-fighters-zillion.json](./415343-the-king-of-fighters-zillion.json) |
 | The King of Fighters-A 2012 | 38737 | [38737-the-king-of-fighters-a-2012.json](./38737-the-king-of-fighters-a-2012.json) |
 | The King of Fighters: AFK | 364038 | [364038-the-king-of-fighters-afk.json](./364038-the-king-of-fighters-afk.json) |
 | The King of Fighters: Battle de Paradise | 70518 | [70518-the-king-of-fighters-battle-de-paradise.json](./70518-the-king-of-fighters-battle-de-paradise.json) |
@@ -21043,6 +21046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Trump | 124087 | [124087-the-trump.json](./124087-the-trump.json) |
 | The Truth About 9th Company | 158978 | [158978-the-truth-about-9th-company.json](./158978-the-truth-about-9th-company.json) |
 | The Truth About Game Development | 72221 | [72221-the-truth-about-game-development.json](./72221-the-truth-about-game-development.json) |
+| The Truth About the Darkness | 431901 | [431901-the-truth-about-the-darkness.json](./431901-the-truth-about-the-darkness.json) |
 | The Truth is Out There - Mystery Adventure Pack | 146441 | [146441-the-truth-is-out-there-mystery-adventure-pack.json](./146441-the-truth-is-out-there-mystery-adventure-pack.json) |
 | The Truth Is Up There | 397424 | [397424-the-truth-is-up-there.json](./397424-the-truth-is-up-there.json) |
 | The Truth of a Snowy Night | 340955 | [340955-the-truth-of-a-snowy-night.json](./340955-the-truth-of-a-snowy-night.json) |
@@ -22139,6 +22143,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wolf's Girl | 160070 | [160070-the-wolfs-girl.json](./160070-the-wolfs-girl.json) |
 | The Wolf's Hunt | 288619 | [288619-the-wolfs-hunt.json](./288619-the-wolfs-hunt.json) |
 | The Wolf's Shepherd | 184680 | [184680-the-wolfs-shepherd.json](./184680-the-wolfs-shepherd.json) |
+| The Wolfman | 431911 | [431911-the-wolfman.json](./431911-the-wolfman.json) |
 | The Woman Above | 398476 | [398476-the-woman-above.json](./398476-the-woman-above.json) |
 | The Wombles | 416929 | [416929-the-wombles.json](./416929-the-wombles.json) |
 | The Wonder Pets!: Save the Animals! | 124088 | [124088-the-wonder-pets-save-the-animals.json](./124088-the-wonder-pets-save-the-animals.json) |
@@ -23939,6 +23944,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thunder Force | 415621 | [415621-thunder-force.json](./415621-thunder-force.json) |
 | Thunder Force | 55055 | [55055-thunder-force.json](./55055-thunder-force.json) |
 | Thunder Force | 74905 | [74905-thunder-force.json](./74905-thunder-force.json) |
+| Thunder Force 2: Rebirth | 415619 | [415619-thunder-force-2-rebirth.json](./415619-thunder-force-2-rebirth.json) |
 | Thunder Force AC | 287460 | [287460-thunder-force-ac.json](./287460-thunder-force-ac.json) |
 | Thunder Force II | 287461 | [287461-thunder-force-ii.json](./287461-thunder-force-ii.json) |
 | Thunder Force II | 6033 | [6033-thunder-force-ii.json](./6033-thunder-force-ii.json) |
@@ -31892,6 +31898,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toymaker | 10941 | [10941-toymaker.json](./10941-toymaker.json) |
 | ToyMaker | 259495 | [259495-toymaker.json](./259495-toymaker.json) |
 | Toymaker: Threads of Joy | 388917 | [388917-toymaker-threads-of-joy.json](./388917-toymaker-threads-of-joy.json) |
+| Toymakers Doll | 431902 | [431902-toymakers-doll.json](./431902-toymakers-doll.json) |
 | Toynip | 219545 | [219545-toynip.json](./219545-toynip.json) |
 | Toyota Celica GT Rally | 69772 | [69772-toyota-celica-gt-rally.json](./69772-toyota-celica-gt-rally.json) |
 | Toypunk | 403575 | [403575-toypunk.json](./403575-toypunk.json) |
