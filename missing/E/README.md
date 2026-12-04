@@ -819,7 +819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ecchi Secrets: Romantic Edition | 317258 | [317258-ecchi-secrets-romantic-edition.json](./317258-ecchi-secrets-romantic-edition.json) |
 | Ecchi Secrets: Steamy Class | 308844 | [308844-ecchi-secrets-steamy-class.json](./308844-ecchi-secrets-steamy-class.json) |
 | Ecchi Secrets: Wet & Wild Edition | 404276 | [404276-ecchi-secrets-wet-and-wild-edition.json](./404276-ecchi-secrets-wet-and-wild-edition.json) |
-| Ecchi Sketch: Draw Cute Girls Every Day! | 29175 | [29175-ecchi-sketch-draw-cute-girls-every-day.json](./29175-ecchi-sketch-draw-cute-girls-every-day.json) |
 | Ecchi Sky | 379326 | [379326-ecchi-sky.json](./379326-ecchi-sky.json) |
 | Ecchi Spirit | 147393 | [147393-ecchi-spirit.json](./147393-ecchi-spirit.json) |
 | Ecchi Time: Mia | 308848 | [308848-ecchi-time-mia.json](./308848-ecchi-time-mia.json) |
@@ -2884,6 +2883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eleven's Quest | 245183 | [245183-elevens-quest.json](./245183-elevens-quest.json) |
 | Elevenses | 228178 | [228178-elevenses.json](./228178-elevenses.json) |
 | Elevenses: The Flask | 123974 | [123974-elevenses-the-flask.json](./123974-elevenses-the-flask.json) |
+| Eleventh Hour | 408830 | [408830-eleventh-hour.json](./408830-eleventh-hour.json) |
 | Eleventh: Unsacred | 255165 | [255165-eleventh-unsacred.json](./255165-eleventh-unsacred.json) |
 | Elevral | 393044 | [393044-elevral.json](./393044-elevral.json) |
 | Elewar: Fused Survivors | 258285 | [258285-elewar-fused-survivors.json](./258285-elewar-fused-survivors.json) |
@@ -3790,8 +3790,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire Hike | 395767 | [395767-empire-hike.json](./395767-empire-hike.json) |
 | Empire I: World Builders | 24892 | [24892-empire-i-world-builders.json](./24892-empire-i-world-builders.json) |
 | Empire Idle | 339745 | [339745-empire-idle.json](./339745-empire-idle.json) |
+| Empire II | 408465 | [408465-empire-ii.json](./408465-empire-ii.json) |
 | Empire II: Interstellar Sharks | 24893 | [24893-empire-ii-interstellar-sharks.json](./24893-empire-ii-interstellar-sharks.json) |
 | Empire II: The Art of War | 70484 | [70484-empire-ii-the-art-of-war.json](./70484-empire-ii-the-art-of-war.json) |
+| Empire III | 408473 | [408473-empire-iii.json](./408473-empire-iii.json) |
 | Empire III: Armageddon | 24894 | [24894-empire-iii-armageddon.json](./24894-empire-iii-armageddon.json) |
 | Empire in Decay | 352199 | [352199-empire-in-decay.json](./352199-empire-in-decay.json) |
 | Empire Invasion | 147135 | [147135-empire-invasion.json](./147135-empire-invasion.json) |
@@ -3861,7 +3863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire: Wargame of the Century | 12583 | [12583-empire-wargame-of-the-century.json](./12583-empire-wargame-of-the-century.json) |
 | Empire! | 13640 | [13640-empire.json](./13640-empire.json) |
 | Empire's Order | 254713 | [254713-empires-order.json](./254713-empires-order.json) |
-| Empires | 29123 | [29123-empires.json](./29123-empires.json) |
 | Empires & Allies | 257272 | [257272-empires-and-allies.json](./257272-empires-and-allies.json) |
 | Empires & Allies | 60553 | [60553-empires-and-allies.json](./60553-empires-and-allies.json) |
 | Empires & Dungeons 2: The Sultanate | 54001 | [54001-empires-and-dungeons-2-the-sultanate.json](./54001-empires-and-dungeons-2-the-sultanate.json) |
@@ -8334,7 +8335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Origin | 348814 | [348814-evil-origin.json](./348814-evil-origin.json) |
 | Evil Plays Dice | 381370 | [381370-evil-plays-dice.json](./381370-evil-plays-dice.json) |
 | Evil Pongon Game | 376158 | [376158-evil-pongon-game.json](./376158-evil-pongon-game.json) |
-| Evil Possession | 28796 | [28796-evil-possession.json](./28796-evil-possession.json) |
 | Evil Pumpkin: The Lost Halloween | 17387 | [17387-evil-pumpkin-the-lost-halloween.json](./17387-evil-pumpkin-the-lost-halloween.json) |
 | Evil Reap | 196170 | [196170-evil-reap.json](./196170-evil-reap.json) |
 | Evil Resistance: Morning of the Dead | 55183 | [55183-evil-resistance-morning-of-the-dead.json](./55183-evil-resistance-morning-of-the-dead.json) |
@@ -8361,7 +8361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Superhero Simulator | 364054 | [364054-evil-superhero-simulator.json](./364054-evil-superhero-simulator.json) |
 | Evil Superhero VR: Superhero Simulator | 370884 | [370884-evil-superhero-vr-superhero-simulator.json](./370884-evil-superhero-vr-superhero-simulator.json) |
 | Evil Tactics | 236018 | [236018-evil-tactics.json](./236018-evil-tactics.json) |
-| Evil Tag | 29072 | [29072-evil-tag.json](./29072-evil-tag.json) |
 | Evil Timefall | 324162 | [324162-evil-timefall.json](./324162-evil-timefall.json) |
 | Evil Twin | 22045 | [22045-evil-twin.json](./22045-evil-twin.json) |
 | Evil Twin | 352319 | [352319-evil-twin.json](./352319-evil-twin.json) |
