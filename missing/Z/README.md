@@ -2286,6 +2286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Watch Part II | 241629 | [241629-zombie-watch-part-ii.json](./241629-zombie-watch-part-ii.json) |
 | Zombie Waves | 234419 | [234419-zombie-waves.json](./234419-zombie-waves.json) |
 | Zombie Within | 240615 | [240615-zombie-within.json](./240615-zombie-within.json) |
+| Zombie Wonderland 2: Outta Time! | 408003 | [408003-zombie-wonderland-2-outta-time.json](./408003-zombie-wonderland-2-outta-time.json) |
 | Zombie Woods | 283859 | [283859-zombie-woods.json](./283859-zombie-woods.json) |
 | Zombie World | 284283 | [284283-zombie-world.json](./284283-zombie-world.json) |
 | Zombie World | 93791 | [93791-zombie-world.json](./93791-zombie-world.json) |
