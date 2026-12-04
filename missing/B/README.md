@@ -2203,6 +2203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Banana Ragdoll | 336750 | [336750-banana-ragdoll.json](./336750-banana-ragdoll.json) |
 | Banana Ranch | 303267 | [303267-banana-ranch.json](./303267-banana-ranch.json) |
 | Banana Republic | 416053 | [416053-banana-republic.json](./416053-banana-republic.json) |
+| Banana Sale | 432612 | [432612-banana-sale.json](./432612-banana-sale.json) |
 | Banana Sbang | 271179 | [271179-banana-sbang.json](./271179-banana-sbang.json) |
 | Banana Shooter | 195285 | [195285-banana-shooter.json](./195285-banana-shooter.json) |
 | Banana Shop | 143534 | [143534-banana-shop.json](./143534-banana-shop.json) |
@@ -8469,6 +8470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Bad John | 13967 | [13967-big-bad-john.json](./13967-big-bad-john.json) |
 | Big Bad Pharma | 412656 | [412656-big-bad-pharma.json](./412656-big-bad-pharma.json) |
 | Big Bad Sudoku Book | 267334 | [267334-big-bad-sudoku-book.json](./267334-big-bad-sudoku-book.json) |
+| Big Bad Wool | 432638 | [432638-big-bad-wool.json](./432638-big-bad-wool.json) |
 | Big Ball Sports | 275876 | [275876-big-ball-sports.json](./275876-big-ball-sports.json) |
 | Big Ballers VR | 277509 | [277509-big-ballers-vr.json](./277509-big-ballers-vr.json) |
 | Big Balls | 387701 | [387701-big-balls.json](./387701-big-balls.json) |
@@ -10795,6 +10797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackstar Ranger | 426651 | [426651-blackstar-ranger.json](./426651-blackstar-ranger.json) |
 | Blackstar, Agent of Justice | 71334 | [71334-blackstar-agent-of-justice.json](./71334-blackstar-agent-of-justice.json) |
 | BlackStar: Theater Starless | 215169 | [215169-blackstar-theater-starless.json](./215169-blackstar-theater-starless.json) |
+| Blackstart | 432647 | [432647-blackstart.json](./432647-blackstart.json) |
 | Blackstead | 217828 | [217828-blackstead.json](./217828-blackstead.json) |
 | BlackSteel | 105301 | [105301-blacksteel.json](./105301-blacksteel.json) |
 | Blackstone | 67147 | [67147-blackstone.json](./67147-blackstone.json) |
