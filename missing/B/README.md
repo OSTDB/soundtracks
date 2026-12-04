@@ -2702,6 +2702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barbie Dance Party | 421385 | [421385-barbie-dance-party.json](./421385-barbie-dance-party.json) |
 | Barbie Dreamhouse Adventures | 255335 | [255335-barbie-dreamhouse-adventures.json](./255335-barbie-dreamhouse-adventures.json) |
 | Barbie Epic Road Trip | 228355 | [228355-barbie-epic-road-trip.json](./228355-barbie-epic-road-trip.json) |
+| Barbie Fairytopia: Mermaidia | 395593 | [395593-barbie-fairytopia-mermaidia.json](./395593-barbie-fairytopia-mermaidia.json) |
 | Barbie Fashion Closet | 103905 | [103905-barbie-fashion-closet.json](./103905-barbie-fashion-closet.json) |
 | Barbie Fashion Show | 200592 | [200592-barbie-fashion-show.json](./200592-barbie-fashion-show.json) |
 | Barbie Fashion Show: Eye for Style | 261399 | [261399-barbie-fashion-show-eye-for-style.json](./261399-barbie-fashion-show-eye-for-style.json) |
@@ -5100,7 +5101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battleship Apollo | 143669 | [143669-battleship-apollo.json](./143669-battleship-apollo.json) |
 | Battleship Athena | 310496 | [310496-battleship-athena.json](./310496-battleship-athena.json) |
 | Battleship Avalon | 309539 | [309539-battleship-avalon.json](./309539-battleship-avalon.json) |
-| Battleship Bishojo | 29021 | [29021-battleship-bishojo.json](./29021-battleship-bishojo.json) |
 | Battleship Bismarck: Operation Rhine - May 1941 | 329859 | [329859-battleship-bismarck-operation-rhine-may-1941.json](./329859-battleship-bismarck-operation-rhine-may-1941.json) |
 | Battleship Blitz | 374103 | [374103-battleship-blitz.json](./374103-battleship-blitz.json) |
 | Battleship Command | 403062 | [403062-battleship-command.json](./403062-battleship-command.json) |
@@ -5307,7 +5307,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bayonetta: Nonstop Climax Edition | 136898 | [136898-bayonetta-nonstop-climax-edition.json](./136898-bayonetta-nonstop-climax-edition.json) |
 | Bayonetta: Special Edition | 136077 | [136077-bayonetta-special-edition.json](./136077-bayonetta-special-edition.json) |
 | Bayou Boats | 387711 | [387711-bayou-boats.json](./387711-bayou-boats.json) |
-| Bayou Island: Point and Click Adventure | 29412 | [29412-bayou-island-point-and-click-adventure.json](./29412-bayou-island-point-and-click-adventure.json) |
 | Bazaar Simulator | 312155 | [312155-bazaar-simulator.json](./312155-bazaar-simulator.json) |
 | Bazair | 84415 | [84415-bazair.json](./84415-bazair.json) |
 | Bazar Don JC | 404447 | [404447-bazar-don-jc.json](./404447-bazar-don-jc.json) |
@@ -5361,7 +5360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BBTan2 | 250192 | [250192-bbtan2.json](./250192-bbtan2.json) |
 | Bburago Rally | 362414 | [362414-bburago-rally.json](./362414-bburago-rally.json) |
 | Bby don't hurt me | 383011 | [383011-bby-dont-hurt-me.json](./383011-bby-dont-hurt-me.json) |
-| BC Kings | 29193 | [29193-bc-kings.json](./29193-bc-kings.json) |
 | BC Project | 110046 | [110046-bc-project.json](./110046-bc-project.json) |
 | BC Racers | 5362 | [5362-bc-racers.json](./5362-bc-racers.json) |
 | BCBasic | 313457 | [313457-bcbasic.json](./313457-bcbasic.json) |
@@ -5515,7 +5513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beach Girls: Don't Lie in Summer | 203709 | [203709-beach-girls-dont-lie-in-summer.json](./203709-beach-girls-dont-lie-in-summer.json) |
 | Beach Head 2000 | 17451 | [17451-beach-head-2000.json](./17451-beach-head-2000.json) |
 | Beach Head 2002 | 27660 | [27660-beach-head-2002.json](./27660-beach-head-2002.json) |
-| Beach Head: Desert War | 29003 | [29003-beach-head-desert-war.json](./29003-beach-head-desert-war.json) |
 | Beach Invasion 1915: Gallipoli | 347341 | [347341-beach-invasion-1915-gallipoli.json](./347341-beach-invasion-1915-gallipoli.json) |
 | Beach Invasion 1944 | 228204 | [228204-beach-invasion-1944.json](./228204-beach-invasion-1944.json) |
 | Beach Invasion 1945: Pacific | 247785 | [247785-beach-invasion-1945-pacific.json](./247785-beach-invasion-1945-pacific.json) |
@@ -5664,7 +5661,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beans Dash | 256255 | [256255-beans-dash.json](./256255-beans-dash.json) |
 | Beans Of Production | 318465 | [318465-beans-of-production.json](./318465-beans-of-production.json) |
 | Beans or Bones | 253775 | [253775-beans-or-bones.json](./253775-beans-or-bones.json) |
-| Beans: The Coffee Shop Simulator | 28866 | [28866-beans-the-coffee-shop-simulator.json](./28866-beans-the-coffee-shop-simulator.json) |
 | BeanShooter | 256359 | [256359-beanshooter.json](./256359-beanshooter.json) |
 | Beanstalk | 201424 | [201424-beanstalk.json](./201424-beanstalk.json) |
 | Beanstalker | 94648 | [94648-beanstalker.json](./94648-beanstalker.json) |
@@ -8657,7 +8653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Hero 6: Battle in the Bay | 44025 | [44025-big-hero-6-battle-in-the-bay.json](./44025-big-hero-6-battle-in-the-bay.json) |
 | Big Hero 6: Bot Fight | 60832 | [60832-big-hero-6-bot-fight.json](./60832-big-hero-6-bot-fight.json) |
 | Big Hit Football 23 | 264846 | [264846-big-hit-football-23.json](./264846-big-hit-football-23.json) |
-| Big Hit VR Baseball | 28789 | [28789-big-hit-vr-baseball.json](./28789-big-hit-vr-baseball.json) |
 | Big Honour | 299820 | [299820-big-honour.json](./299820-big-honour.json) |
 | Big Hops | 217390 | [217390-big-hops.json](./217390-big-hops.json) |
 | Big Huggin' | 63113 | [63113-big-huggin.json](./63113-big-huggin.json) |
@@ -13931,6 +13926,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoBoiBoy: Adudu Attacks! | 61998 | [61998-boboiboy-adudu-attacks.json](./61998-boboiboy-adudu-attacks.json) |
 | BoboInvasion | 287777 | [287777-boboinvasion.json](./287777-boboinvasion.json) |
 | Bobok | 181068 | [181068-bobok.json](./181068-bobok.json) |
+| Boboli the Mighty Knight | 402595 | [402595-boboli-the-mighty-knight.json](./402595-boboli-the-mighty-knight.json) |
 | Bobos FunZone | 278557 | [278557-bobos-funzone.json](./278557-bobos-funzone.json) |
 | Bobr Kurwa | 297241 | [297241-bobr-kurwa.json](./297241-bobr-kurwa.json) |
 | Bobrix | 415199 | [415199-bobrix.json](./415199-bobrix.json) |
@@ -18301,7 +18297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brocante Game: Blister Hunter | 263020 | [263020-brocante-game-blister-hunter.json](./263020-brocante-game-blister-hunter.json) |
 | Brocat: the B Game | 111769 | [111769-brocat-the-b-game.json](./111769-brocat-the-b-game.json) |
 | Broccoli | 310240 | [310240-broccoli.json](./310240-broccoli.json) |
-| Broccoli Bob | 29244 | [29244-broccoli-bob.json](./29244-broccoli-bob.json) |
 | Broccoli Quest | 176873 | [176873-broccoli-quest.json](./176873-broccoli-quest.json) |
 | Broccoli Quest II: The Dark Sacrament | 176874 | [176874-broccoli-quest-ii-the-dark-sacrament.json](./176874-broccoli-quest-ii-the-dark-sacrament.json) |
 | BroChicken | 253806 | [253806-brochicken.json](./253806-brochicken.json) |
