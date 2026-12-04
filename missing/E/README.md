@@ -404,7 +404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth Invasion 99 | 354641 | [354641-earth-invasion-99.json](./354641-earth-invasion-99.json) |
 | Earth is a 3D Planet | 50374 | [50374-earth-is-a-3d-planet.json](./50374-earth-is-a-3d-planet.json) |
 | Earth is too small for me | 192266 | [192266-earth-is-too-small-for-me.json](./192266-earth-is-too-small-for-me.json) |
-| Earth Liberation | 30301 | [30301-earth-liberation.json](./30301-earth-liberation.json) |
 | Earth Light | 42248 | [42248-earth-light.json](./42248-earth-light.json) |
 | Earth Light: Luna Strike | 42247 | [42247-earth-light-luna-strike.json](./42247-earth-light-luna-strike.json) |
 | Earth Marines | 153862 | [153862-earth-marines.json](./153862-earth-marines.json) |
@@ -2072,7 +2071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Einherjar | 181122 | [181122-einherjar.json](./181122-einherjar.json) |
 | Einherjar | 193615 | [193615-einherjar.json](./193615-einherjar.json) |
 | Einherjar's Ascent | 352501 | [352501-einherjars-ascent.json](./352501-einherjars-ascent.json) |
-| Einlanzer | 30575 | [30575-einlanzer.json](./30575-einlanzer.json) |
 | Einn | 120832 | [120832-einn.json](./120832-einn.json) |
 | Eins Ring | 204319 | [204319-eins-ring.json](./204319-eins-ring.json) |
 | Einstein | 92731 | [92731-einstein.json](./92731-einstein.json) |
@@ -3735,6 +3733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emoticon Swirl | 209205 | [209205-emoticon-swirl.json](./209205-emoticon-swirl.json) |
 | Emoticons | 209204 | [209204-emoticons.json](./209204-emoticons.json) |
 | Emotion | 169766 | [169766-emotion.json](./169766-emotion.json) |
+| Emotion | 394673 | [394673-emotion.json](./394673-emotion.json) |
 | Emotional flow | 278958 | [278958-emotional-flow.json](./278958-emotional-flow.json) |
 | Emotionless: The Last Ticket | 345425 | [345425-emotionless-the-last-ticket.json](./345425-emotionless-the-last-ticket.json) |
 | Emotions | 114856 | [114856-emotions.json](./114856-emotions.json) |
@@ -3946,7 +3945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empyre: Lords of the Sea Gates | 47518 | [47518-empyre-lords-of-the-sea-gates.json](./47518-empyre-lords-of-the-sea-gates.json) |
 | Empyreal | 324588 | [324588-empyreal.json](./324588-empyreal.json) |
 | Empyreal Dawn | 224311 | [224311-empyreal-dawn.json](./224311-empyreal-dawn.json) |
-| Empyrean | 30464 | [30464-empyrean.json](./30464-empyrean.json) |
 | Empyrean Frontier | 29576 | [29576-empyrean-frontier.json](./29576-empyrean-frontier.json) |
 | Empyrean League: Hex Tactics | 421140 | [421140-empyrean-league-hex-tactics.json](./421140-empyrean-league-hex-tactics.json) |
 | Empyrean Scout | 211874 | [211874-empyrean-scout.json](./211874-empyrean-scout.json) |
@@ -5503,14 +5501,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Equilibrium 3D | 102212 | [102212-equilibrium-3d.json](./102212-equilibrium-3d.json) |
 | Equilibrium Blue | 107037 | [107037-equilibrium-blue.json](./107037-equilibrium-blue.json) |
 | Equilibrium Ocean | 107161 | [107161-equilibrium-ocean.json](./107161-equilibrium-ocean.json) |
-| Equilibrium of Divinity | 30489 | [30489-equilibrium-of-divinity.json](./30489-equilibrium-of-divinity.json) |
 | Equilibrium Point | 388742 | [388742-equilibrium-point.json](./388742-equilibrium-point.json) |
 | Equilibrium Realms | 120075 | [120075-equilibrium-realms.json](./120075-equilibrium-realms.json) |
 | Equilibrium Space | 106486 | [106486-equilibrium-space.json](./106486-equilibrium-space.json) |
 | Equilibrium VR | 29941 | [29941-equilibrium-vr.json](./29941-equilibrium-vr.json) |
 | EquiMagic: Galashow of Horses | 76988 | [76988-equimagic-galashow-of-horses.json](./76988-equimagic-galashow-of-horses.json) |
 | Equin 2: The Warren Peace | 153939 | [153939-equin-2-the-warren-peace.json](./153939-equin-2-the-warren-peace.json) |
-| Equin: The Lantern | 30796 | [30796-equin-the-lantern.json](./30796-equin-the-lantern.json) |
 | Equinox | 100180 | [100180-equinox.json](./100180-equinox.json) |
 | Equinox | 13644 | [13644-equinox.json](./13644-equinox.json) |
 | Equinox | 197403 | [197403-equinox.json](./197403-equinox.json) |
@@ -5878,7 +5874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Architect VR | 121477 | [121477-escape-architect-vr.json](./121477-escape-architect-vr.json) |
 | Escape Area 51 | 135597 | [135597-escape-area-51.json](./135597-escape-area-51.json) |
 | Escape Artist | 386136 | [386136-escape-artist.json](./386136-escape-artist.json) |
-| Escape Artist: The Trial | 30591 | [30591-escape-artist-the-trial.json](./30591-escape-artist-the-trial.json) |
 | Escape Asylum | 96936 | [96936-escape-asylum.json](./96936-escape-asylum.json) |
 | Escape Baba Yaga | 298000 | [298000-escape-baba-yaga.json](./298000-escape-baba-yaga.json) |
 | Escape Backrooms Collection | 415388 | [415388-escape-backrooms-collection.json](./415388-escape-backrooms-collection.json) |
@@ -5889,7 +5884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Black Orion VR | 107408 | [107408-escape-black-orion-vr.json](./107408-escape-black-orion-vr.json) |
 | Escape Block King | 402311 | [402311-escape-block-king.json](./402311-escape-block-king.json) |
 | Escape Blocks | 295269 | [295269-escape-blocks.json](./295269-escape-blocks.json) |
-| Escape Bloody Mary | 30911 | [30911-escape-bloody-mary.json](./30911-escape-bloody-mary.json) |
 | Escape Blythe Castle | 250412 | [250412-escape-blythe-castle.json](./250412-escape-blythe-castle.json) |
 | Escape By Spoon | 396421 | [396421-escape-by-spoon.json](./396421-escape-by-spoon.json) |
 | Escape Camp Waddalooh | 75641 | [75641-escape-camp-waddalooh.json](./75641-escape-camp-waddalooh.json) |
@@ -8052,7 +8046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evertown | 33782 | [33782-evertown.json](./33782-evertown.json) |
 | Evertrail | 420409 | [420409-evertrail.json](./420409-evertrail.json) |
 | Evertrail Idle | 431675 | [431675-evertrail-idle.json](./431675-evertrail-idle.json) |
-| Evertree Inn | 30187 | [30187-evertree-inn.json](./30187-evertree-inn.json) |
 | Evertried | 142081 | [142081-evertried.json](./142081-evertried.json) |
 | Evertwine | 206877 | [206877-evertwine.json](./206877-evertwine.json) |
 | Everwarder | 275578 | [275578-everwarder.json](./275578-everwarder.json) |
@@ -8390,7 +8383,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eville: Little Acora Brother Pack | 263268 | [263268-eville-little-acora-brother-pack.json](./263268-eville-little-acora-brother-pack.json) |
 | Eville: Mr. Peterson | 221423 | [221423-eville-mr-peterson.json](./221423-eville-mr-peterson.json) |
 | Eville: Star Gazer Pack | 263230 | [263230-eville-star-gazer-pack.json](./263230-eville-star-gazer-pack.json) |
-| EvilMorph | 30333 | [30333-evilmorph.json](./30333-evilmorph.json) |
 | Evilmun | 191298 | [191298-evilmun.json](./191298-evilmun.json) |
 | Evilmun 2 | 187057 | [187057-evilmun-2.json](./187057-evilmun-2.json) |
 | Evilmun Biennial Holiday Editeon | 217575 | [217575-evilmun-biennial-holiday-editeon.json](./217575-evilmun-biennial-holiday-editeon.json) |
@@ -8495,7 +8487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evolution Survival | 271638 | [271638-evolution-survival.json](./271638-evolution-survival.json) |
 | Evolution Tag 2 | 172886 | [172886-evolution-tag-2.json](./172886-evolution-tag-2.json) |
 | Evolution Tale | 236900 | [236900-evolution-tale.json](./236900-evolution-tale.json) |
-| Evolution VR | 30688 | [30688-evolution-vr.json](./30688-evolution-vr.json) |
 | Evolution Worlds | 3910 | [3910-evolution-worlds.json](./3910-evolution-worlds.json) |
 | Evolution: Battle for Utopia | 131458 | [131458-evolution-battle-for-utopia.json](./131458-evolution-battle-for-utopia.json) |
 | Evolution: Dino Dudes | 40801 | [40801-evolution-dino-dudes.json](./40801-evolution-dino-dudes.json) |
