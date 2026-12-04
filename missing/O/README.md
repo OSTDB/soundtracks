@@ -2344,6 +2344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On Your Notebook | 365845 | [365845-on-your-notebook.json](./365845-on-your-notebook.json) |
 | On Your Own: Survival Inventory | 422030 | [422030-on-your-own-survival-inventory.json](./422030-on-your-own-survival-inventory.json) |
 | On-Court Tennis | 26244 | [26244-on-court-tennis.json](./26244-on-court-tennis.json) |
+| On-Field Football | 414111 | [414111-on-field-football.json](./414111-on-field-football.json) |
 | On-looker | 129203 | [129203-on-looker.json](./129203-on-looker.json) |
 | On-Together | 347835 | [347835-on-together.json](./347835-on-together.json) |
 | On-Together: Summer Studies | 404484 | [404484-on-together-summer-studies.json](./404484-on-together-summer-studies.json) |
@@ -2568,6 +2569,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Epic Game | 52641 | [52641-one-epic-game.json](./52641-one-epic-game.json) |
 | One Epic Knight | 63137 | [63137-one-epic-knight.json](./63137-one-epic-knight.json) |
 | One Escape | 146041 | [146041-one-escape.json](./146041-one-escape.json) |
+| One Fairway Golf | 423099 | [423099-one-fairway-golf.json](./423099-one-fairway-golf.json) |
 | One False Move | 276629 | [276629-one-false-move.json](./276629-one-false-move.json) |
 | One Fantasy Shooter | 121840 | [121840-one-fantasy-shooter.json](./121840-one-fantasy-shooter.json) |
 | One Fateful Night | 171875 | [171875-one-fateful-night.json](./171875-one-fateful-night.json) |
