@@ -6458,6 +6458,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Willow Guard | 265256 | [265256-willow-guard.json](./265256-willow-guard.json) |
 | Willow Guard: Frostreign | 398430 | [398430-willow-guard-frostreign.json](./398430-willow-guard-frostreign.json) |
 | Willow Pattern | 26453 | [26453-willow-pattern.json](./26453-willow-pattern.json) |
+| Willow Stiletto: Amateur Ninja | 397406 | [397406-willow-stiletto-amateur-ninja.json](./397406-willow-stiletto-amateur-ninja.json) |
 | Willow: The Last Archivist | 402509 | [402509-willow-the-last-archivist.json](./402509-willow-the-last-archivist.json) |
 | Willow’s Descent: Into the Under | 374760 | [374760-willow-s-descent-into-the-under.json](./374760-willow-s-descent-into-the-under.json) |
 | Willowisp VR | 74957 | [74957-willowisp-vr.json](./74957-willowisp-vr.json) |
