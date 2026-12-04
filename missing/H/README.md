@@ -85,6 +85,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Habbo | 27522 | [27522-habbo.json](./27522-habbo.json) |
 | Habbo Hotel: Origins | 306033 | [306033-habbo-hotel-origins.json](./306033-habbo-hotel-origins.json) |
 | Habbo Islands | 61225 | [61225-habbo-islands.json](./61225-habbo-islands.json) |
+| Habeas Dorkus | 400804 | [400804-habeas-dorkus.json](./400804-habeas-dorkus.json) |
 | HaberDashers | 155907 | [155907-haberdashers.json](./155907-haberdashers.json) |
 | Habet | 426474 | [426474-habet.json](./426474-habet.json) |
 | Habilis | 313898 | [313898-habilis.json](./313898-habilis.json) |
@@ -9737,6 +9738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hitman | 218314 | [218314-hitman.json](./218314-hitman.json) |
 | Hitman 2 Christmas Game | 336886 | [336886-hitman-2-christmas-game.json](./336886-hitman-2-christmas-game.json) |
 | HITMAN 2: Collector's Edition | 136111 | [136111-hitman-2-collectors-edition.json](./136111-hitman-2-collectors-edition.json) |
+| Hitman 2: Executive Pack | 399978 | [399978-hitman-2-executive-pack.json](./399978-hitman-2-executive-pack.json) |
 | Hitman 2: Gold Edition | 112643 | [112643-hitman-2-gold-edition.json](./112643-hitman-2-gold-edition.json) |
 | Hitman 2: GOTY Legacy Pack | 167968 | [167968-hitman-2-goty-legacy-pack.json](./167968-hitman-2-goty-legacy-pack.json) |
 | Hitman 2: Haven Island | 122645 | [122645-hitman-2-haven-island.json](./122645-hitman-2-haven-island.json) |
@@ -13389,6 +13391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hua Manlou | 421983 | [421983-hua-manlou.json](./421983-hua-manlou.json) |
 | Hua Mulan | 94491 | [94491-hua-mulan.json](./94491-hua-mulan.json) |
 | Hua Mulan: A Chinese Learning Adventure | 193569 | [193569-hua-mulan-a-chinese-learning-adventure.json](./193569-hua-mulan-a-chinese-learning-adventure.json) |
+| Huā Yuèxī | 400717 | [400717-hua-yuexi.json](./400717-hua-yuexi.json) |
 | Hua-Z | 397788 | [397788-hua-z.json](./397788-hua-z.json) |
 | HuaBing | 236583 | [236583-huabing.json](./236583-huabing.json) |
 | Huáijiù Bǎn Sānguózhì Idle RPG | 369188 | [369188-huaijiu-ban-sanguozhi-idle-rpg.json](./369188-huaijiu-ban-sanguozhi-idle-rpg.json) |
