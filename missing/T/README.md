@@ -589,6 +589,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taiko no Tatsujin: Appare Sandaime | 123432 | [123432-taiko-no-tatsujin-appare-sandaime.json](./123432-taiko-no-tatsujin-appare-sandaime.json) |
 | Taiko no Tatsujin: Atsumare! Matsuri da!! Yondaime | 123415 | [123415-taiko-no-tatsujin-atsumare-matsuri-da-yondaime.json](./123415-taiko-no-tatsujin-atsumare-matsuri-da-yondaime.json) |
 | Taiko no Tatsujin: Atsumete - Tomodachi Daisakusen! | 59914 | [59914-taiko-no-tatsujin-atsumete-tomodachi-daisakusen.json](./59914-taiko-no-tatsujin-atsumete-tomodachi-daisakusen.json) |
+| Taiko no Tatsujin: Blue Version | 409255 | [409255-taiko-no-tatsujin-blue-version.json](./409255-taiko-no-tatsujin-blue-version.json) |
 | Taiko no Tatsujin: Chibi Dragon to Fushigi na Orb | 63850 | [63850-taiko-no-tatsujin-chibi-dragon-to-fushigi-na-orb.json](./63850-taiko-no-tatsujin-chibi-dragon-to-fushigi-na-orb.json) |
 | Taiko no Tatsujin: Chougoukaban | 63848 | [63848-taiko-no-tatsujin-chougoukaban.json](./63848-taiko-no-tatsujin-chougoukaban.json) |
 | Taiko no Tatsujin: Doka! to Oomori Nanadaime | 123418 | [123418-taiko-no-tatsujin-doka-to-oomori-nanadaime.json](./123418-taiko-no-tatsujin-doka-to-oomori-nanadaime.json) |
@@ -599,6 +600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taiko no Tatsujin: Drum Session | 76643 | [76643-taiko-no-tatsujin-drum-session.json](./76643-taiko-no-tatsujin-drum-session.json) |
 | Taiko No Tatsujin: Drum Session! - Deluxe Edition | 118719 | [118719-taiko-no-tatsujin-drum-session-deluxe-edition.json](./118719-taiko-no-tatsujin-drum-session-deluxe-edition.json) |
 | Taiko no Tatsujin: Go! Go! Godaime | 123416 | [123416-taiko-no-tatsujin-go-go-godaime.json](./123416-taiko-no-tatsujin-go-go-godaime.json) |
+| Taiko no Tatsujin: Green Version | 409253 | [409253-taiko-no-tatsujin-green-version.json](./409253-taiko-no-tatsujin-green-version.json) |
 | Taiko no Tatsujin: Niji-iro Version | 319924 | [319924-taiko-no-tatsujin-niji-iro-version.json](./319924-taiko-no-tatsujin-niji-iro-version.json) |
 | Taiko no Tatsujin: Ongaku Lesson | 123620 | [123620-taiko-no-tatsujin-ongaku-lesson.json](./123620-taiko-no-tatsujin-ongaku-lesson.json) |
 | Taiko no Tatsujin: Pop Tap Beat | 145443 | [145443-taiko-no-tatsujin-pop-tap-beat.json](./145443-taiko-no-tatsujin-pop-tap-beat.json) |
@@ -7389,6 +7391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Berlin Wall | 39615 | [39615-the-berlin-wall.json](./39615-the-berlin-wall.json) |
 | The Berlin Wall | 97910 | [97910-the-berlin-wall.json](./97910-the-berlin-wall.json) |
 | The Bermuda Triangle | 58843 | [58843-the-bermuda-triangle.json](./58843-the-bermuda-triangle.json) |
+| The Bernstein Chess Program | 407577 | [407577-the-bernstein-chess-program.json](./407577-the-bernstein-chess-program.json) |
 | The Best BJ | 156973 | [156973-the-best-bj.json](./156973-the-best-bj.json) |
 | The Best Duck Clicker | 312025 | [312025-the-best-duck-clicker.json](./312025-the-best-duck-clicker.json) |
 | The Best Eroge Ever | 353655 | [353655-the-best-eroge-ever.json](./353655-the-best-eroge-ever.json) |
@@ -11421,6 +11424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Game Maker | 64485 | [64485-the-game-maker.json](./64485-the-game-maker.json) |
 | The Game of Annie | 246003 | [246003-the-game-of-annie.json](./246003-the-game-of-annie.json) |
 | The Game of Bionic Goat | 339099 | [339099-the-game-of-bionic-goat.json](./339099-the-game-of-bionic-goat.json) |
+| The Game of Chomp | 409043 | [409043-the-game-of-chomp.json](./409043-the-game-of-chomp.json) |
 | The Game Of Death | 276156 | [276156-the-game-of-death.json](./276156-the-game-of-death.json) |
 | The Game of Dots. | 239427 | [239427-the-game-of-dots.json](./239427-the-game-of-dots.json) |
 | The Game of Dungeons | 146632 | [146632-the-game-of-dungeons.json](./146632-the-game-of-dungeons.json) |
@@ -15275,6 +15279,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lord of the Rings: Journeys in Middle-earth | 115329 | [115329-the-lord-of-the-rings-journeys-in-middle-earth.json](./115329-the-lord-of-the-rings-journeys-in-middle-earth.json) |
 | The Lord of the Rings: Journeys in Middle-earth - Haunting of Dale | 174416 | [174416-the-lord-of-the-rings-journeys-in-middle-earth-haunting-of-dale.json](./174416-the-lord-of-the-rings-journeys-in-middle-earth-haunting-of-dale.json) |
 | The Lord of the Rings: Legends | 353610 | [353610-the-lord-of-the-rings-legends.json](./353610-the-lord-of-the-rings-legends.json) |
+| The Lord of the Rings: Middle-earth Defense | 407971 | [407971-the-lord-of-the-rings-middle-earth-defense.json](./407971-the-lord-of-the-rings-middle-earth-defense.json) |
 | The Lord of the Rings: Return to Moria - Collector's Edition | 413270 | [413270-the-lord-of-the-rings-return-to-moria-collectors-edition.json](./413270-the-lord-of-the-rings-return-to-moria-collectors-edition.json) |
 | The Lord of the Rings: Return to Moria - Durin's Folk Expansion | 357520 | [357520-the-lord-of-the-rings-return-to-moria-durins-folk-expansion.json](./357520-the-lord-of-the-rings-return-to-moria-durins-folk-expansion.json) |
 | The Lord of the Rings: Return to Moria - Ent-craft Pack | 336898 | [336898-the-lord-of-the-rings-return-to-moria-ent-craft-pack.json](./336898-the-lord-of-the-rings-return-to-moria-ent-craft-pack.json) |
@@ -17155,6 +17160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Pay Off | 54629 | [54629-the-pay-off.json](./54629-the-pay-off.json) |
 | The Payphone | 398484 | [398484-the-payphone.json](./398484-the-payphone.json) |
 | The Pazaak Battles | 403391 | [403391-the-pazaak-battles.json](./403391-the-pazaak-battles.json) |
+| The PDP-10 Timesharing World Series | 407631 | [407631-the-pdp-10-timesharing-world-series.json](./407631-the-pdp-10-timesharing-world-series.json) |
 | The Peace Keepers | 44465 | [44465-the-peace-keepers.json](./44465-the-peace-keepers.json) |
 | The Peacekeeper | 307300 | [307300-the-peacekeeper.json](./307300-the-peacekeeper.json) |
 | The Peacemakers | 334379 | [334379-the-peacemakers.json](./334379-the-peacemakers.json) |
@@ -17263,6 +17269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Pharaoh's Labyrinth | 236133 | [236133-the-pharaohs-labyrinth.json](./236133-the-pharaohs-labyrinth.json) |
 | The Pharaoh's Tomb | 143468 | [143468-the-pharaohs-tomb.json](./143468-the-pharaohs-tomb.json) |
 | The Pharaoh's Tomb | 290306 | [290306-the-pharaohs-tomb.json](./290306-the-pharaohs-tomb.json) |
+| The Pharaoh's Tomb | 407386 | [407386-the-pharaohs-tomb.json](./407386-the-pharaohs-tomb.json) |
 | The Pharody | 334222 | [334222-the-pharody.json](./334222-the-pharody.json) |
 | The Phenomenon | 269391 | [269391-the-phenomenon.json](./269391-the-phenomenon.json) |
 | The Phenomenon of Edgar Allan Poe 1/2 | 155465 | [155465-the-phenomenon-of-edgar-allan-poe-1-2.json](./155465-the-phenomenon-of-edgar-allan-poe-1-2.json) |
@@ -19158,6 +19165,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sims 3: Ambitions | 13098 | [13098-the-sims-3-ambitions.json](./13098-the-sims-3-ambitions.json) |
 | The Sims 3: Aurora Skies | 14583 | [14583-the-sims-3-aurora-skies.json](./14583-the-sims-3-aurora-skies.json) |
 | The Sims 3: Barnacle Bay | 14561 | [14561-the-sims-3-barnacle-bay.json](./14561-the-sims-3-barnacle-bay.json) |
+| The Sims 3: Deluxe | 408656 | [408656-the-sims-3-deluxe.json](./408656-the-sims-3-deluxe.json) |
 | The Sims 3: Diesel Stuff | 13123 | [13123-the-sims-3-diesel-stuff.json](./13123-the-sims-3-diesel-stuff.json) |
 | The Sims 3: Dragon Valley | 10982 | [10982-the-sims-3-dragon-valley.json](./10982-the-sims-3-dragon-valley.json) |
 | The Sims 3: Expansion Bundle | 136301 | [136301-the-sims-3-expansion-bundle.json](./136301-the-sims-3-expansion-bundle.json) |
@@ -24168,6 +24176,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tic-Tac-Matrix | 180748 | [180748-tic-tac-matrix.json](./180748-tic-tac-matrix.json) |
 | Tic-Tac-Tanks | 195214 | [195214-tic-tac-tanks.json](./195214-tic-tac-tanks.json) |
 | Tic-Tac-Toast | 233078 | [233078-tic-tac-toast.json](./233078-tic-tac-toast.json) |
+| Tic-Tac-Toe | 407581 | [407581-tic-tac-toe.json](./407581-tic-tac-toe.json) |
 | Tic-Tac-Toe | 409677 | [409677-tic-tac-toe.json](./409677-tic-tac-toe.json) |
 | Tic-Tac-Toe | 421407 | [421407-tic-tac-toe.json](./421407-tic-tac-toe.json) |
 | Tic-Tac-Toe | 88434 | [88434-tic-tac-toe.json](./88434-tic-tac-toe.json) |
@@ -34595,6 +34604,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trantor: The Last Stormtrooper | 39097 | [39097-trantor-the-last-stormtrooper.json](./39097-trantor-the-last-stormtrooper.json) |
 | Tranz Am | 45358 | [45358-tranz-am.json](./45358-tranz-am.json) |
 | Tranzient | 119095 | [119095-tranzient.json](./119095-tranzient.json) |
+| Trap | 408352 | [408352-trap.json](./408352-trap.json) |
 | Trap | 416426 | [416426-trap.json](./416426-trap.json) |
 | Trap | 98772 | [98772-trap.json](./98772-trap.json) |
 | Trap Adventure | 153040 | [153040-trap-adventure.json](./153040-trap-adventure.json) |
@@ -37995,12 +38005,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TV Giant | 128761 | [128761-tv-giant.json](./128761-tv-giant.json) |
 | TV Guide | 135699 | [135699-tv-guide.json](./135699-tv-guide.json) |
 | TV Head: Eight Pages | 252513 | [252513-tv-head-eight-pages.json](./252513-tv-head-eight-pages.json) |
+| TV Hockey | 408758 | [408758-tv-hockey.json](./408758-tv-hockey.json) |
 | TV Kamishibai Vol. 1 | 273256 | [273256-tv-kamishibai-vol-1.json](./273256-tv-kamishibai-vol-1.json) |
 | TV Kid | 155416 | [155416-tv-kid.json](./155416-tv-kid.json) |
 | TV Manager 2: Premium version | 24733 | [24733-tv-manager-2-premium-version.json](./24733-tv-manager-2-premium-version.json) |
 | TV Night | 177800 | [177800-tv-night.json](./177800-tv-night.json) |
 | TV no Himitsu: Gyoukai Aruaru wo Sagase! | 251627 | [251627-tv-no-himitsu-gyoukai-aruaru-wo-sagase.json](./251627-tv-no-himitsu-gyoukai-aruaru-wo-sagase.json) |
 | TV Pinball | 171267 | [171267-tv-pinball.json](./171267-tv-pinball.json) |
+| TV Ping Pong | 409033 | [409033-tv-ping-pong.json](./409033-tv-ping-pong.json) |
+| TV Ping Pong | 409035 | [409035-tv-ping-pong.json](./409035-tv-ping-pong.json) |
 | TV Pingame | 257603 | [257603-tv-pingame.json](./257603-tv-pingame.json) |
 | TV School House I | 93916 | [93916-tv-school-house-i.json](./93916-tv-school-house-i.json) |
 | TV School House II: Math Fun | 94125 | [94125-tv-school-house-ii-math-fun.json](./94125-tv-school-house-ii-math-fun.json) |
@@ -38015,6 +38028,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TV Station Tycoon | 424621 | [424621-tv-station-tycoon.json](./424621-tv-station-tycoon.json) |
 | TV Studio Story | 282014 | [282014-tv-studio-story.json](./282014-tv-studio-story.json) |
 | TV Superstars | 26754 | [26754-tv-superstars.json](./26754-tv-superstars.json) |
+| TV Table Tennis | 409036 | [409036-tv-table-tennis.json](./409036-tv-table-tennis.json) |
+| TV Tennis | 409037 | [409037-tv-tennis.json](./409037-tv-tennis.json) |
+| TV Tennis | 409038 | [409038-tv-tennis.json](./409038-tv-tennis.json) |
 | TV Thief | 190748 | [190748-tv-thief.json](./190748-tv-thief.json) |
 | TV Total Events | 50998 | [50998-tv-total-events.json](./50998-tv-total-events.json) |
 | TV Trouble | 31015 | [31015-tv-trouble.json](./31015-tv-trouble.json) |
