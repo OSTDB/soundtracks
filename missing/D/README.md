@@ -20076,6 +20076,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dry School | 217791 | [217791-dry-school.json](./217791-dry-school.json) |
 | Dry Sorrow | 271783 | [271783-dry-sorrow.json](./271783-dry-sorrow.json) |
 | Dry Voices: who are you? | 128746 | [128746-dry-voices-who-are-you.json](./128746-dry-voices-who-are-you.json) |
+| Dry Wells: Legion Expansion | 410530 | [410530-dry-wells-legion-expansion.json](./410530-dry-wells-legion-expansion.json) |
 | Dryad | 164163 | [164163-dryad.json](./164163-dryad.json) |
 | DryadDash | 423918 | [423918-dryaddash.json](./423918-dryaddash.json) |
 | Drybreed | 180715 | [180715-drybreed.json](./180715-drybreed.json) |
