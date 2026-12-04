@@ -767,7 +767,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pain of War | 74987 | [74987-pain-of-war.json](./74987-pain-of-war.json) |
 | Pain Pain Go Away! | 368738 | [368738-pain-pain-go-away.json](./368738-pain-pain-go-away.json) |
 | Pain Party | 164077 | [164077-pain-party.json](./164077-pain-party.json) |
-| Pain Train | 29911 | [29911-pain-train.json](./29911-pain-train.json) |
 | Pain Train 2 | 29262 | [29262-pain-train-2.json](./29262-pain-train-2.json) |
 | Pain-T | 361288 | [361288-pain-t.json](./361288-pain-t.json) |
 | Pain-to-win | 83972 | [83972-pain-to-win.json](./83972-pain-to-win.json) |
@@ -1109,7 +1108,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pale Luna | 393080 | [393080-pale-luna.json](./393080-pale-luna.json) |
 | Pale Machine | 128809 | [128809-pale-machine.json](./128809-pale-machine.json) |
 | Pale Man! | 113894 | [113894-pale-man.json](./113894-pale-man.json) |
-| Pale Moon Crisis | 29977 | [29977-pale-moon-crisis.json](./29977-pale-moon-crisis.json) |
 | Pale Night | 142811 | [142811-pale-night.json](./142811-pale-night.json) |
 | Pale Peril | 277091 | [277091-pale-peril.json](./277091-pale-peril.json) |
 | Pale Roots | 172888 | [172888-pale-roots.json](./172888-pale-roots.json) |
@@ -3296,7 +3294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pastoral | 395721 | [395721-pastoral.json](./395721-pastoral.json) |
 | PastoralPainting | 270078 | [270078-pastoralpainting.json](./270078-pastoralpainting.json) |
 | Pastry Cranker | 353788 | [353788-pastry-cranker.json](./353788-pastry-cranker.json) |
-| Pastry Lovers | 30029 | [30029-pastry-lovers.json](./30029-pastry-lovers.json) |
 | Pastry Paradise | 58918 | [58918-pastry-paradise.json](./58918-pastry-paradise.json) |
 | Pastry Passion | 177069 | [177069-pastry-passion.json](./177069-pastry-passion.json) |
 | Pastry Pile Up | 396620 | [396620-pastry-pile-up.json](./396620-pastry-pile-up.json) |
@@ -15854,7 +15851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Powerstation 17 | 337433 | [337433-powerstation-17.json](./337433-powerstation-17.json) |
 | Powerstation 64 | 273249 | [273249-powerstation-64.json](./273249-powerstation-64.json) |
 | Powerstyx | 123245 | [123245-powerstyx.json](./123245-powerstyx.json) |
-| PowersVR | 29540 | [29540-powersvr.json](./29540-powersvr.json) |
 | Powertrip | 167998 | [167998-powertrip.json](./167998-powertrip.json) |
 | Powertris | 147136 | [147136-powertris.json](./147136-powertris.json) |
 | Powerup | 327194 | [327194-powerup.json](./327194-powerup.json) |
@@ -16386,7 +16382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pretz'l Land | 105554 | [105554-pretzl-land.json](./105554-pretzl-land.json) |
 | Pretzel Pete | 209904 | [209904-pretzel-pete.json](./209904-pretzel-pete.json) |
 | Pretzel Rides VR | 258253 | [258253-pretzel-rides-vr.json](./258253-pretzel-rides-vr.json) |
-| Prevent the Fall | 29455 | [29455-prevent-the-fall.json](./29455-prevent-the-fall.json) |
 | Previous Tenant | 152208 | [152208-previous-tenant.json](./152208-previous-tenant.json) |
 | Prey 2 | 525 | [525-prey-2.json](./525-prey-2.json) |
 | Prey at the Altar | 300360 | [300360-prey-at-the-altar.json](./300360-prey-at-the-altar.json) |
@@ -21372,7 +21367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Wars: Heroes | 261422 | [261422-puzzle-wars-heroes.json](./261422-puzzle-wars-heroes.json) |
 | Puzzle Wild Cats | 427513 | [427513-puzzle-wild-cats.json](./427513-puzzle-wild-cats.json) |
 | Puzzle Wings | 174921 | [174921-puzzle-wings.json](./174921-puzzle-wings.json) |
-| Puzzle Wishes | 29910 | [29910-puzzle-wishes.json](./29910-puzzle-wishes.json) |
 | Puzzle Wiz | 58174 | [58174-puzzle-wiz.json](./58174-puzzle-wiz.json) |
 | Puzzle Wizards | 243266 | [243266-puzzle-wizards.json](./243266-puzzle-wizards.json) |
 | Puzzle Words | 304170 | [304170-puzzle-words.json](./304170-puzzle-words.json) |
@@ -21768,7 +21762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pyro Jump Rescue | 293149 | [293149-pyro-jump-rescue.json](./293149-pyro-jump-rescue.json) |
 | Pyro Sand | 146670 | [146670-pyro-sand.json](./146670-pyro-sand.json) |
 | Pyro the Exterminator | 130092 | [130092-pyro-the-exterminator.json](./130092-pyro-the-exterminator.json) |
-| Pyro VR | 29602 | [29602-pyro-vr.json](./29602-pyro-vr.json) |
 | Pyrocast | 288762 | [288762-pyrocast.json](./288762-pyrocast.json) |
 | Pyroclysm | 54271 | [54271-pyroclysm.json](./54271-pyroclysm.json) |
 | PyroKite | 397325 | [397325-pyrokite.json](./397325-pyrokite.json) |
