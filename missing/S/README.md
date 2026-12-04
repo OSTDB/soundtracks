@@ -354,7 +354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sacred 3: Orc of Thrones | 168443 | [168443-sacred-3-orc-of-thrones.json](./168443-sacred-3-orc-of-thrones.json) |
 | Sacred 3: Underworld Story | 168445 | [168445-sacred-3-underworld-story.json](./168445-sacred-3-underworld-story.json) |
 | Sacred Adventure Group: Shining Stars | 181987 | [181987-sacred-adventure-group-shining-stars.json](./181987-sacred-adventure-group-shining-stars.json) |
-| Sacred Almanac Traces of Greed | 30915 | [30915-sacred-almanac-traces-of-greed.json](./30915-sacred-almanac-traces-of-greed.json) |
 | Sacred Blade | 53568 | [53568-sacred-blade.json](./53568-sacred-blade.json) |
 | Sacred Blaze | 69407 | [69407-sacred-blaze.json](./69407-sacred-blaze.json) |
 | Sacred Chasm: Silent Utopia | 297814 | [297814-sacred-chasm-silent-utopia.json](./297814-sacred-chasm-silent-utopia.json) |
