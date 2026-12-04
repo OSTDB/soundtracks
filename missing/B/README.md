@@ -222,6 +222,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babol the Walking Box | 154820 | [154820-babol-the-walking-box.json](./154820-babol-the-walking-box.json) |
 | Baboon | 8659 | [8659-baboon.json](./8659-baboon.json) |
 | Baboon! | 42894 | [42894-baboon.json](./42894-baboon.json) |
+| Baboon! | 432964 | [432964-baboon.json](./432964-baboon.json) |
 | Babs' Potion Shop | 238449 | [238449-babs-potion-shop.json](./238449-babs-potion-shop.json) |
 | Babsi Bullet | 297335 | [297335-babsi-bullet.json](./297335-babsi-bullet.json) |
 | Babu Me Baby! | 412764 | [412764-babu-me-baby.json](./412764-babu-me-baby.json) |
@@ -18457,6 +18458,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Broken World | 170244 | [170244-broken-world.json](./170244-broken-world.json) |
 | Broken World | 287280 | [287280-broken-world.json](./287280-broken-world.json) |
 | Broken World: Save Your Children | 345407 | [345407-broken-world-save-your-children.json](./345407-broken-world-save-your-children.json) |
+| Broken, Repair! | 432990 | [432990-broken-repair.json](./432990-broken-repair.json) |
 | Broken: Paranormal Investigation | 205728 | [205728-broken-paranormal-investigation.json](./205728-broken-paranormal-investigation.json) |
 | BrokenEarth | 62973 | [62973-brokenearth.json](./62973-brokenearth.json) |
 | BrokenFolx | 176642 | [176642-brokenfolx.json](./176642-brokenfolx.json) |
