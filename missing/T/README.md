@@ -2755,7 +2755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TapMazing | 372046 | [372046-tapmazing.json](./372046-tapmazing.json) |
 | TapMon Battle | 200257 | [200257-tapmon-battle.json](./200257-tapmon-battle.json) |
 | Tapnimals | 102687 | [102687-tapnimals.json](./102687-tapnimals.json) |
-| Tapocalypse | 30141 | [30141-tapocalypse.json](./30141-tapocalypse.json) |
 | Tapophone | 90044 | [90044-tapophone.json](./90044-tapophone.json) |
 | TapOut | 62896 | [62896-tapout.json](./62896-tapout.json) |
 | Tapper | 307534 | [307534-tapper.json](./307534-tapper.json) |
@@ -6933,7 +6932,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Asteroid Field | 280884 | [280884-the-asteroid-field.json](./280884-the-asteroid-field.json) |
 | The Astonishing Adventures of Mr. Weems and the She Vampires | 80097 | [80097-the-astonishing-adventures-of-mr-weems-and-the-she-vampires.json](./80097-the-astonishing-adventures-of-mr-weems-and-the-she-vampires.json) |
 | The Astonishing Captain Skull | 238862 | [238862-the-astonishing-captain-skull.json](./238862-the-astonishing-captain-skull.json) |
-| The Astonishing Game | 29687 | [29687-the-astonishing-game.json](./29687-the-astonishing-game.json) |
 | The Astra Protocol | 409714 | [409714-the-astra-protocol.json](./409714-the-astra-protocol.json) |
 | The Astral Hero | 29719 | [29719-the-astral-hero.json](./29719-the-astral-hero.json) |
 | The Astro Parcel Service | 131663 | [131663-the-astro-parcel-service.json](./131663-the-astro-parcel-service.json) |
@@ -9403,7 +9401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Deadly Tower of Monsters | 14740 | [14740-the-deadly-tower-of-monsters.json](./14740-the-deadly-tower-of-monsters.json) |
 | The Deadseat | 343226 | [343226-the-deadseat.json](./343226-the-deadseat.json) |
 | The Deal | 292893 | [292893-the-deal.json](./292893-the-deal.json) |
-| The Deal | 30118 | [30118-the-deal.json](./30118-the-deal.json) |
 | The Deal | 371149 | [371149-the-deal.json](./371149-the-deal.json) |
 | The Dealer | 121899 | [121899-the-dealer.json](./121899-the-dealer.json) |
 | The Dealer | 234805 | [234805-the-dealer.json](./234805-the-dealer.json) |
@@ -10922,7 +10919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Final Round | 139245 | [139245-the-final-round.json](./139245-the-final-round.json) |
 | The Final Round | 19709 | [19709-the-final-round.json](./19709-the-final-round.json) |
 | The Final Shuffle | 410275 | [410275-the-final-shuffle.json](./410275-the-final-shuffle.json) |
-| The Final Specimen: Arrival | 30037 | [30037-the-final-specimen-arrival.json](./30037-the-final-specimen-arrival.json) |
 | The Final Stand: Breakout | 128302 | [128302-the-final-stand-breakout.json](./128302-the-final-stand-breakout.json) |
 | The Final Station | 16136 | [16136-the-final-station.json](./16136-the-final-station.json) |
 | The Final Station: Collector's Edition | 53737 | [53737-the-final-station-collectors-edition.json](./53737-the-final-station-collectors-edition.json) |
@@ -13795,7 +13791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Campfire | 113115 | [113115-the-last-campfire.json](./113115-the-last-campfire.json) |
 | The Last Captain | 352474 | [352474-the-last-captain.json](./352474-the-last-captain.json) |
 | The Last Caretaker | 333443 | [333443-the-last-caretaker.json](./333443-the-last-caretaker.json) |
-| The Last Cargo | 29461 | [29461-the-last-cargo.json](./29461-the-last-cargo.json) |
 | The Last Case | 422389 | [422389-the-last-case.json](./422389-the-last-case.json) |
 | The Last Case of Benedict Fox: Definitive Edition | 292897 | [292897-the-last-case-of-benedict-fox-definitive-edition.json](./292897-the-last-case-of-benedict-fox-definitive-edition.json) |
 | The Last Case of John Morley | 366598 | [366598-the-last-case-of-john-morley.json](./366598-the-last-case-of-john-morley.json) |
@@ -14094,7 +14089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Orgasm | 392897 | [392897-the-last-orgasm.json](./392897-the-last-orgasm.json) |
 | The Last Oricru | 152073 | [152073-the-last-oricru.json](./152073-the-last-oricru.json) |
 | The Last Orpheus | 276758 | [276758-the-last-orpheus.json](./276758-the-last-orpheus.json) |
-| The Last Patient | 29442 | [29442-the-last-patient.json](./29442-the-last-patient.json) |
 | The Last Phoenix | 375447 | [375447-the-last-phoenix.json](./375447-the-last-phoenix.json) |
 | The Last Phoenix | 64572 | [64572-the-last-phoenix.json](./64572-the-last-phoenix.json) |
 | The Last Photon | 33050 | [33050-the-last-photon.json](./33050-the-last-photon.json) |
@@ -16162,7 +16156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Moonlighters | 62993 | [62993-the-moonlighters.json](./62993-the-moonlighters.json) |
 | The Moonlit Oath | 424269 | [424269-the-moonlit-oath.json](./424269-the-moonlit-oath.json) |
 | The Moonlit Tower | 216324 | [216324-the-moonlit-tower.json](./216324-the-moonlit-tower.json) |
-| The Moonstone Equation | 29532 | [29532-the-moonstone-equation.json](./29532-the-moonstone-equation.json) |
 | The Mooseman | 27358 | [27358-the-mooseman.json](./27358-the-mooseman.json) |
 | The Mooseman: Mythic Edition | 53762 | [53762-the-mooseman-mythic-edition.json](./53762-the-mooseman-mythic-edition.json) |
 | The Morane Crisis | 417970 | [417970-the-morane-crisis.json](./417970-the-morane-crisis.json) |
@@ -18370,7 +18363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ruins of Machi Itcza | 182520 | [182520-the-ruins-of-machi-itcza.json](./182520-the-ruins-of-machi-itcza.json) |
 | The Ruins of Shanhai Labyrinth | 358482 | [358482-the-ruins-of-shanhai-labyrinth.json](./358482-the-ruins-of-shanhai-labyrinth.json) |
 | The Ruins of the Lost Kingdom: Chronicle | 77960 | [77960-the-ruins-of-the-lost-kingdom-chronicle.json](./77960-the-ruins-of-the-lost-kingdom-chronicle.json) |
-| The Ruins: VR Escape the Room | 29480 | [29480-the-ruins-vr-escape-the-room.json](./29480-the-ruins-vr-escape-the-room.json) |
 | The Rule of Land: Pioneers | 130112 | [130112-the-rule-of-land-pioneers.json](./130112-the-rule-of-land-pioneers.json) |
 | The Rule of She | 303841 | [303841-the-rule-of-she.json](./303841-the-rule-of-she.json) |
 | The Rules | 224762 | [224762-the-rules.json](./224762-the-rules.json) |
@@ -20476,7 +20468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Thing in the Lake | 131752 | [131752-the-thing-in-the-lake.json](./131752-the-thing-in-the-lake.json) |
 | The Thing in the Lake | 391889 | [391889-the-thing-in-the-lake.json](./391889-the-thing-in-the-lake.json) |
 | The Thing That Happened | 294284 | [294284-the-thing-that-happened.json](./294284-the-thing-that-happened.json) |
-| The Thing With Mistletoes | 29589 | [29589-the-thing-with-mistletoes.json](./29589-the-thing-with-mistletoes.json) |
 | The Thing You Can't Defeat | 251239 | [251239-the-thing-you-cant-defeat.json](./251239-the-thing-you-cant-defeat.json) |
 | The Thing: Remastered | 305004 | [305004-the-thing-remastered.json](./305004-the-thing-remastered.json) |
 | The Thing: Remastered - Deluxe Edition | 383010 | [383010-the-thing-remastered-deluxe-edition.json](./383010-the-thing-remastered-deluxe-edition.json) |
@@ -26272,7 +26263,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiler More | 232501 | [232501-tiler-more.json](./232501-tiler-more.json) |
 | TileRogue | 94295 | [94295-tilerogue.json](./94295-tilerogue.json) |
 | Tiles | 104574 | [104574-tiles.json](./104574-tiles.json) |
-| Tiles | 29450 | [29450-tiles.json](./29450-tiles.json) |
 | Tiles & Vials | 420817 | [420817-tiles-and-vials.json](./420817-tiles-and-vials.json) |
 | Tiles 4 Perfect Music | 350203 | [350203-tiles-4-perfect-music.json](./350203-tiles-4-perfect-music.json) |
 | Tiles and Towers TD | 216503 | [216503-tiles-and-towers-td.json](./216503-tiles-and-towers-td.json) |
@@ -28059,7 +28049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toasted! | 188101 | [188101-toasted.json](./188101-toasted.json) |
 | Toaster Arena | 235579 | [235579-toaster-arena.json](./235579-toaster-arena.json) |
 | Toaster Defense | 157144 | [157144-toaster-defense.json](./157144-toaster-defense.json) |
-| Toaster Jam | 29524 | [29524-toaster-jam.json](./29524-toaster-jam.json) |
 | Toasterball | 111301 | [111301-toasterball.json](./111301-toasterball.json) |
 | Toasterball + Buissons Bundle | 276951 | [276951-toasterball-buissons-bundle.json](./276951-toasterball-buissons-bundle.json) |
 | Toastercide | 288595 | [288595-toastercide.json](./288595-toastercide.json) |
@@ -31484,7 +31473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower!2011:SE - Toronto CYYZ Airport | 168195 | [168195-tower-2011-se-toronto-cyyz-airport.json](./168195-tower-2011-se-toronto-cyyz-airport.json) |
 | Tower!2011:SE - Washington KIAD Airport | 168197 | [168197-tower-2011-se-washington-kiad-airport.json](./168197-tower-2011-se-washington-kiad-airport.json) |
 | Tower!3D | 33091 | [33091-tower-3d.json](./33091-tower-3d.json) |
-| Tower!3D Pro | 29566 | [29566-tower-3d-pro.json](./29566-tower-3d-pro.json) |
 | Tower!3D Pro: CYVR Airport | 162293 | [162293-tower-3d-pro-cyvr-airport.json](./162293-tower-3d-pro-cyvr-airport.json) |
 | Tower!3D Pro: EDDF Airport | 162304 | [162304-tower-3d-pro-eddf-airport.json](./162304-tower-3d-pro-eddf-airport.json) |
 | Tower!3D Pro: EDDM Airport | 162284 | [162284-tower-3d-pro-eddm-airport.json](./162284-tower-3d-pro-eddm-airport.json) |
@@ -34681,7 +34669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trapped: Wayne's Chamber | 311597 | [311597-trapped-waynes-chamber.json](./311597-trapped-waynes-chamber.json) |
 | Trapper | 118030 | [118030-trapper.json](./118030-trapper.json) |
 | Trapper | 426415 | [426415-trapper.json](./426415-trapper.json) |
-| Trapper Knight, Sharpshooter Princess | 29534 | [29534-trapper-knight-sharpshooter-princess.json](./29534-trapper-knight-sharpshooter-princess.json) |
 | Trapper Simulator | 122369 | [122369-trapper-simulator.json](./122369-trapper-simulator.json) |
 | Trapper: Drug Dealing RPG | 192182 | [192182-trapper-drug-dealing-rpg.json](./192182-trapper-drug-dealing-rpg.json) |
 | Trapper's Delight | 32701 | [32701-trappers-delight.json](./32701-trappers-delight.json) |
@@ -34783,7 +34770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trashmania Trilogy | 61060 | [61060-trashmania-trilogy.json](./61060-trashmania-trilogy.json) |
 | Trashmorfers | 241986 | [241986-trashmorfers.json](./241986-trashmorfers.json) |
 | Trashpunk | 132687 | [132687-trashpunk.json](./132687-trashpunk.json) |
-| Trashville | 29546 | [29546-trashville.json](./29546-trashville.json) |
 | Trashworld Chaos | 323480 | [323480-trashworld-chaos.json](./323480-trashworld-chaos.json) |
 | Trashyard | 163192 | [163192-trashyard.json](./163192-trashyard.json) |
 | Trasmoz Legends | 305648 | [305648-trasmoz-legends.json](./305648-trasmoz-legends.json) |
@@ -36771,7 +36757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | True of Voice: A Duat Deckbuilder | 410693 | [410693-true-of-voice-a-duat-deckbuilder.json](./410693-true-of-voice-a-duat-deckbuilder.json) |
 | True or False | 31483 | [31483-true-or-false.json](./31483-true-or-false.json) |
 | True or False | 96483 | [96483-true-or-false.json](./96483-true-or-false.json) |
-| True or False 2 | 29717 | [29717-true-or-false-2.json](./29717-true-or-false-2.json) |
 | True or False Universe | 54861 | [54861-true-or-false-universe.json](./54861-true-or-false-universe.json) |
 | True or False: Owl Rescue | 172364 | [172364-true-or-false-owl-rescue.json](./172364-true-or-false-owl-rescue.json) |
 | True or False: The World | 407276 | [407276-true-or-false-the-world.json](./407276-true-or-false-the-world.json) |
@@ -37728,7 +37713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turn | 85676 | [85676-turn.json](./85676-turn.json) |
 | Turn and Burn: No-Fly Zone | 42438 | [42438-turn-and-burn-no-fly-zone.json](./42438-turn-and-burn-no-fly-zone.json) |
 | Turn and Burn: The F-14 Dogfight Simulator | 49058 | [49058-turn-and-burn-the-f-14-dogfight-simulator.json](./49058-turn-and-burn-the-f-14-dogfight-simulator.json) |
-| Turn Around | 29420 | [29420-turn-around.json](./29420-turn-around.json) |
 | Turn Around | 344858 | [344858-turn-around.json](./344858-turn-around.json) |
 | Turn Around Turtle: Show and Tell | 206648 | [206648-turn-around-turtle-show-and-tell.json](./206648-turn-around-turtle-show-and-tell.json) |
 | Turn Back Now | 405844 | [405844-turn-back-now.json](./405844-turn-back-now.json) |
