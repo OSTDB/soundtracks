@@ -368,7 +368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jade's Adventure | 214637 | [214637-jades-adventure.json](./214637-jades-adventure.json) |
 | Jade's Ascension | 120741 | [120741-jades-ascension.json](./120741-jades-ascension.json) |
 | Jade's Dungeon Descent | 103758 | [103758-jades-dungeon-descent.json](./103758-jades-dungeon-descent.json) |
-| Jade's Journey | 30624 | [30624-jades-journey.json](./30624-jades-journey.json) |
 | Jade's Journey 2 | 29166 | [29166-jades-journey-2.json](./29166-jades-journey-2.json) |
 | Jadecairn | 430795 | [430795-jadecairn.json](./430795-jadecairn.json) |
 | Jaded | 197962 | [197962-jaded.json](./197962-jaded.json) |
@@ -3952,7 +3951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumppass | 425009 | [425009-jumppass.json](./425009-jumppass.json) |
 | Jumppass 2 | 411277 | [411277-jumppass-2.json](./411277-jumppass-2.json) |
 | Jumppy Egg | 27152 | [27152-jumppy-egg.json](./27152-jumppy-egg.json) |
-| Jumps | 30790 | [30790-jumps.json](./30790-jumps.json) |
 | Jumps VR | 156041 | [156041-jumps-vr.json](./156041-jumps-vr.json) |
 | Jumpscare Scare Jump | 407180 | [407180-jumpscare-scare-jump.json](./407180-jumpscare-scare-jump.json) |
 | Jumpscare Simulator | 337568 | [337568-jumpscare-simulator.json](./337568-jumpscare-simulator.json) |
