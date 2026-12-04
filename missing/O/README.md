@@ -1148,6 +1148,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office7 | 292460 | [292460-office7.json](./292460-office7.json) |
 | OfficeBotsVR | 90952 | [90952-officebotsvr.json](./90952-officebotsvr.json) |
 | OfficeEscape | 116903 | [116903-officeescape.json](./116903-officeescape.json) |
+| OfficeLove: Cool na Senpai-Kanojo to Himitsu no "Iki-nuki" | 402716 | [402716-officelove-cool-na-senpai-kanojo-to-himitsu-no-iki-nuki.json](./402716-officelove-cool-na-senpai-kanojo-to-himitsu-no-iki-nuki.json) |
 | Officers and Crime | 179351 | [179351-officers-and-crime.json](./179351-officers-and-crime.json) |
 | Officers: World War II - Operation Overlord | 27585 | [27585-officers-world-war-ii-operation-overlord.json](./27585-officers-world-war-ii-operation-overlord.json) |
 | Officespace | 161163 | [161163-officespace.json](./161163-officespace.json) |
@@ -1454,7 +1455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oiia The Game | 346198 | [346198-oiia-the-game.json](./346198-oiia-the-game.json) |
 | Oiiai Typing Challenge | 401899 | [401899-oiiai-typing-challenge.json](./401899-oiiai-typing-challenge.json) |
 | Oik | 27338 | [27338-oik.json](./27338-oik.json) |
-| Oik 2 | 29078 | [29078-oik-2.json](./29078-oik-2.json) |
 | Oik 3D | 139619 | [139619-oik-3d.json](./139619-oik-3d.json) |
 | Oik 5: DLC | 171626 | [171626-oik-5-dlc.json](./171626-oik-5-dlc.json) |
 | Oik Memory 3 | 114976 | [114976-oik-memory-3.json](./114976-oik-memory-3.json) |
@@ -1540,7 +1540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ojou-sama, Chijoku no hate ni Warau. | 108940 | [108940-ojou-sama-chijoku-no-hate-ni-warau.json](./108940-ojou-sama-chijoku-no-hate-ni-warau.json) |
 | Ojousama Sousamou | 70400 | [70400-ojousama-sousamou.json](./70400-ojousama-sousamou.json) |
 | Ojyoku: Hokago no Ryojyokuki | 97634 | [97634-ojyoku-hokago-no-ryojyokuki.json](./97634-ojyoku-hokago-no-ryojyokuki.json) |
-| OK Bob | 29332 | [29332-ok-bob.json](./29332-ok-bob.json) |
 | OK Boomer | 127160 | [127160-ok-boomer.json](./127160-ok-boomer.json) |
 | Ok I Pull Up | 228770 | [228770-ok-i-pull-up.json](./228770-ok-i-pull-up.json) |
 | OK K.O.! Let's Play Heroes | 80012 | [80012-ok-k-o-lets-play-heroes.json](./80012-ok-k-o-lets-play-heroes.json) |
@@ -3047,7 +3046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Song, One Life | 395278 | [395278-one-song-one-life.json](./395278-one-song-one-life.json) |
 | One Soul | 243526 | [243526-one-soul.json](./243526-one-soul.json) |
 | One Spirit | 158371 | [158371-one-spirit.json](./158371-one-spirit.json) |
-| One Star | 28700 | [28700-one-star.json](./28700-one-star.json) |
 | One Step After Fall | 193617 | [193617-one-step-after-fall.json](./193617-one-step-after-fall.json) |
 | One Step Away | 207588 | [207588-one-step-away.json](./207588-one-step-away.json) |
 | One Step Back | 242833 | [242833-one-step-back.json](./242833-one-step-back.json) |
@@ -4725,7 +4723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Organ Failure | 383385 | [383385-organ-failure.json](./383385-organ-failure.json) |
 | Organ Game: Merge Puzzle | 313521 | [313521-organ-game-merge-puzzle.json](./313521-organ-game-merge-puzzle.json) |
 | Organ of Eden | 263002 | [263002-organ-of-eden.json](./263002-organ-of-eden.json) |
-| Organ Quarter | 29188 | [29188-organ-quarter.json](./29188-organ-quarter.json) |
 | Organ Quarter Pre-Alpha Demo | 30909 | [30909-organ-quarter-pre-alpha-demo.json](./30909-organ-quarter-pre-alpha-demo.json) |
 | Organ Trail | 65257 | [65257-organ-trail.json](./65257-organ-trail.json) |
 | Organ Trail: Complete Edition | 99765 | [99765-organ-trail-complete-edition.json](./99765-organ-trail-complete-edition.json) |
@@ -5340,7 +5337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otome no Himitsu | 188526 | [188526-otome-no-himitsu.json](./188526-otome-no-himitsu.json) |
 | Otome Riron to Sono Shuuhen Bon Voyage | 144177 | [144177-otome-riron-to-sono-shuuhen-bon-voyage.json](./144177-otome-riron-to-sono-shuuhen-bon-voyage.json) |
 | Otome Riron to Sono Shuuhen: Ecole de Paris | 60483 | [60483-otome-riron-to-sono-shuuhen-ecole-de-paris.json](./60483-otome-riron-to-sono-shuuhen-ecole-de-paris.json) |
-| Otome Romance Jigsaws - Midnight Cinderella & Destined to Love | 29370 | [29370-otome-romance-jigsaws-midnight-cinderella-and-destined-to-love.json](./29370-otome-romance-jigsaws-midnight-cinderella-and-destined-to-love.json) |
 | Otome Sekai no Arukikata | 305837 | [305837-otome-sekai-no-arukikata.json](./305837-otome-sekai-no-arukikata.json) |
 | Otome Senki | 304733 | [304733-otome-senki.json](./304733-otome-senki.json) |
 | Otome the Exorcist | 158045 | [158045-otome-the-exorcist.json](./158045-otome-the-exorcist.json) |
