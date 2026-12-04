@@ -1777,7 +1777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Balloon Heads | 234132 | [234132-zombie-balloon-heads.json](./234132-zombie-balloon-heads.json) |
 | Zombie Balloon Heads 2 | 234141 | [234141-zombie-balloon-heads-2.json](./234141-zombie-balloon-heads-2.json) |
 | Zombie Balloon Heads 3 | 234143 | [234143-zombie-balloon-heads-3.json](./234143-zombie-balloon-heads-3.json) |
-| Zombie Ballz | 29709 | [29709-zombie-ballz.json](./29709-zombie-ballz.json) |
 | Zombie Bar Simulator VR | 300718 | [300718-zombie-bar-simulator-vr.json](./300718-zombie-bar-simulator-vr.json) |
 | Zombie Barricades | 103424 | [103424-zombie-barricades.json](./103424-zombie-barricades.json) |
 | Zombie Battle | 298279 | [298279-zombie-battle.json](./298279-zombie-battle.json) |
@@ -2306,7 +2305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombiecraftt!!1 Sampler | 94160 | [94160-zombiecraftt-1-sampler.json](./94160-zombiecraftt-1-sampler.json) |
 | Zombieeee! | 151718 | [151718-zombieeee.json](./151718-zombieeee.json) |
 | Zombiefield | 336751 | [336751-zombiefield.json](./336751-zombiefield.json) |
-| ZombieFight VR | 30061 | [30061-zombiefight-vr.json](./30061-zombiefight-vr.json) |
 | Zombiegal Kawaii | 60099 | [60099-zombiegal-kawaii.json](./60099-zombiegal-kawaii.json) |
 | ZombieGirl | 137334 | [137334-zombiegirl.json](./137334-zombiegirl.json) |
 | ZombieGirl 2: The Lovers | 137335 | [137335-zombiegirl-2-the-lovers.json](./137335-zombiegirl-2-the-lovers.json) |
