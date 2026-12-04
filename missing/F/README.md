@@ -414,6 +414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Face Your Faces | 72763 | [72763-face-your-faces.json](./72763-face-your-faces.json) |
 | Face Your Fears 2 | 180954 | [180954-face-your-fears-2.json](./180954-face-your-fears-2.json) |
 | Face-Off | 84180 | [84180-face-off.json](./84180-face-off.json) |
+| Face2 | 396765 | [396765-face2.json](./396765-face2.json) |
 | Faceball | 140879 | [140879-faceball.json](./140879-faceball.json) |
 | Faceball 2000 | 19701 | [19701-faceball-2000.json](./19701-faceball-2000.json) |
 | Faceball 2000 | 299462 | [299462-faceball-2000.json](./299462-faceball-2000.json) |
@@ -7441,6 +7442,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Idle 2: Underwater Mystery | 304607 | [304607-fish-idle-2-underwater-mystery.json](./304607-fish-idle-2-underwater-mystery.json) |
 | Fish Idle 2: Underwater Mystery - Welcome Pack | 340082 | [340082-fish-idle-2-underwater-mystery-welcome-pack.json](./340082-fish-idle-2-underwater-mystery-welcome-pack.json) |
 | Fish In | 402572 | [402572-fish-in.json](./402572-fish-in.json) |
+| Fish Island: Fishing Paradise | 395952 | [395952-fish-island-fishing-paradise.json](./395952-fish-island-fishing-paradise.json) |
 | Fish It!: Sort the Aquarium Shop | 430953 | [430953-fish-it-sort-the-aquarium-shop.json](./430953-fish-it-sort-the-aquarium-shop.json) |
 | Fish Kermesse | 131791 | [131791-fish-kermesse.json](./131791-fish-kermesse.json) |
 | Fish Kingdoms | 231938 | [231938-fish-kingdoms.json](./231938-fish-kingdoms.json) |
@@ -8574,6 +8576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flappy Bird | 339269 | [339269-flappy-bird.json](./339269-flappy-bird.json) |
 | Flappy Bird | 7671 | [7671-flappy-bird.json](./7671-flappy-bird.json) |
 | Flappy Bird Flash | 319547 | [319547-flappy-bird-flash.json](./319547-flappy-bird-flash.json) |
+| Flappy Bird for Dinner | 396160 | [396160-flappy-bird-for-dinner.json](./396160-flappy-bird-for-dinner.json) |
 | Flappy Bird GB | 297596 | [297596-flappy-bird-gb.json](./297596-flappy-bird-gb.json) |
 | Flappy Bird NX | 400525 | [400525-flappy-bird-nx.json](./400525-flappy-bird-nx.json) |
 | Flappy Bird Ultra | 368522 | [368522-flappy-bird-ultra.json](./368522-flappy-bird-ultra.json) |
@@ -12039,6 +12042,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortnite Festival: Fade to Black | 367589 | [367589-fortnite-festival-fade-to-black.json](./367589-fortnite-festival-fade-to-black.json) |
 | Fortnite Festival: Feel Good Inc | 366198 | [366198-fortnite-festival-feel-good-inc.json](./366198-fortnite-festival-feel-good-inc.json) |
 | Fortnite Festival: Feel It Still | 371639 | [371639-fortnite-festival-feel-it-still.json](./371639-fortnite-festival-feel-it-still.json) |
+| Fortnite Festival: Fire and Steel | 396272 | [396272-fortnite-festival-fire-and-steel.json](./396272-fortnite-festival-fire-and-steel.json) |
 | Fortnite Festival: Fireball | 368450 | [368450-fortnite-festival-fireball.json](./368450-fortnite-festival-fireball.json) |
 | Fortnite Festival: Fuel | 368799 | [368799-fortnite-festival-fuel.json](./368799-fortnite-festival-fuel.json) |
 | Fortnite Festival: Funny Song | 368449 | [368449-fortnite-festival-funny-song.json](./368449-fortnite-festival-funny-song.json) |
@@ -13914,6 +13918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friday Night Funkin': vs. Impostor - Human Hijinks | 274892 | [274892-friday-night-funkin-vs-impostor-human-hijinks.json](./274892-friday-night-funkin-vs-impostor-human-hijinks.json) |
 | Friday Night Funkin': Vs. Impostor - Security DLC | 406945 | [406945-friday-night-funkin-vs-impostor-security-dlc.json](./406945-friday-night-funkin-vs-impostor-security-dlc.json) |
 | Friday Night Funkin': vs. Kapi - Arcade Showdown | 180206 | [180206-friday-night-funkin-vs-kapi-arcade-showdown.json](./180206-friday-night-funkin-vs-kapi-arcade-showdown.json) |
+| Friday Night Funkin': Vs. Meat Boy | 396779 | [396779-friday-night-funkin-vs-meat-boy.json](./396779-friday-night-funkin-vs-meat-boy.json) |
 | Friday Night Funkin': Vs. Nekomata Okayu | 226421 | [226421-friday-night-funkin-vs-nekomata-okayu.json](./226421-friday-night-funkin-vs-nekomata-okayu.json) |
 | Friday Night Funkin': vs. Reggie the Rat | 198491 | [198491-friday-night-funkin-vs-reggie-the-rat.json](./198491-friday-night-funkin-vs-reggie-the-rat.json) |
 | Friday Night Funkin': Vs. Selever | 285247 | [285247-friday-night-funkin-vs-selever.json](./285247-friday-night-funkin-vs-selever.json) |
