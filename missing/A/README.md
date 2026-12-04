@@ -11908,7 +11908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animal Life: Eurasia | 269553 | [269553-animal-life-eurasia.json](./269553-animal-life-eurasia.json) |
 | Animal Life: North America | 269554 | [269554-animal-life-north-america.json](./269554-animal-life-north-america.json) |
 | Animal Links | 52404 | [52404-animal-links.json](./52404-animal-links.json) |
-| Animal Lover | 30938 | [30938-animal-lover.json](./30938-animal-lover.json) |
 | Animal Magnetism: Pochi no Daisuki | 214434 | [214434-animal-magnetism-pochi-no-daisuki.json](./214434-animal-magnetism-pochi-no-daisuki.json) |
 | Animal Maid! | 97768 | [97768-animal-maid.json](./97768-animal-maid.json) |
 | Animal Mania: Doki-doki Aishou Check | 49442 | [49442-animal-mania-doki-doki-aishou-check.json](./49442-animal-mania-doki-doki-aishou-check.json) |
