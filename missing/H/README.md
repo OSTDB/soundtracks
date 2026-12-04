@@ -2899,6 +2899,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hat World: New Testament | 229186 | [229186-hat-world-new-testament.json](./229186-hat-world-new-testament.json) |
 | Hat'venture | 244636 | [244636-hatventure.json](./244636-hatventure.json) |
 | Hata Kokoro Danmarku-ren | 254228 | [254228-hata-kokoro-danmarku-ren.json](./254228-hata-kokoro-danmarku-ren.json) |
+| Hatarake!: Working Hard! Even though I getting isekai'd! | 432586 | [432586-hatarake-working-hard-even-though-i-getting-isekaid.json](./432586-hatarake-working-hard-even-though-i-getting-isekaid.json) |
 | Hataraku Chocobo | 22899 | [22899-hataraku-chocobo.json](./22899-hataraku-chocobo.json) |
 | Hataraku Otona no Renai Jijou | 329642 | [329642-hataraku-otona-no-renai-jijou.json](./329642-hataraku-otona-no-renai-jijou.json) |
 | Hataraku Shoujo: Tekipaki Working Love FX | 281928 | [281928-hataraku-shoujo-tekipaki-working-love-fx.json](./281928-hataraku-shoujo-tekipaki-working-love-fx.json) |
@@ -6833,6 +6834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Forces | 19141 | [19141-hero-forces.json](./19141-hero-forces.json) |
 | Hero Generations | 17301 | [17301-hero-generations.json](./17301-hero-generations.json) |
 | Hero Go | 100480 | [100480-hero-go.json](./100480-hero-go.json) |
+| Hero Gone Mad | 432603 | [432603-hero-gone-mad.json](./432603-hero-gone-mad.json) |
 | Hero Great Wars | 252131 | [252131-hero-great-wars.json](./252131-hero-great-wars.json) |
 | Hero Guider | 316030 | [316030-hero-guider.json](./316030-hero-guider.json) |
 | Hero Hawk | 195042 | [195042-hero-hawk.json](./195042-hero-hawk.json) |
