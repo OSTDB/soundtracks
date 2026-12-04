@@ -1099,7 +1099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Icarus Proudbottom's Typing Party | 142078 | [142078-icarus-proudbottoms-typing-party.json](./142078-icarus-proudbottoms-typing-party.json) |
 | Icarus Proudbottom's World of Typing Weekly! | 61865 | [61865-icarus-proudbottoms-world-of-typing-weekly.json](./61865-icarus-proudbottoms-world-of-typing-weekly.json) |
 | Icarus Six Sixty Six | 81119 | [81119-icarus-six-sixty-six.json](./81119-icarus-six-sixty-six.json) |
-| Icarus Starship Command Simulator | 28799 | [28799-icarus-starship-command-simulator.json](./28799-icarus-starship-command-simulator.json) |
 | Icarus-Bolt | 398113 | [398113-icarus-bolt.json](./398113-icarus-bolt.json) |
 | Icarus-X | 341074 | [341074-icarus-x.json](./341074-icarus-x.json) |
 | Icarus-X: Tides of Fire | 35112 | [35112-icarus-x-tides-of-fire.json](./35112-icarus-x-tides-of-fire.json) |
@@ -1352,6 +1351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ichiro Shounen Kitan | 150557 | [150557-ichiro-shounen-kitan.json](./150557-ichiro-shounen-kitan.json) |
 | Ichiya Kitan | 407563 | [407563-ichiya-kitan.json](./407563-ichiya-kitan.json) |
 | Ichizu na Kanojo to Koi Shitai | 402486 | [402486-ichizu-na-kanojo-to-koi-shitai.json](./402486-ichizu-na-kanojo-to-koi-shitai.json) |
+| Ichizu na Kanojo to Koi Shitai ver. Hirohashi Runa | 402488 | [402488-ichizu-na-kanojo-to-koi-shitai-ver-hirohashi-runa.json](./402488-ichizu-na-kanojo-to-koi-shitai-ver-hirohashi-runa.json) |
 | Ichor | 122398 | [122398-ichor.json](./122398-ichor.json) |
 | Ichor Burns | 358958 | [358958-ichor-burns.json](./358958-ichor-burns.json) |
 | Ichor: Blood of the Gods | 268868 | [268868-ichor-blood-of-the-gods.json](./268868-ichor-blood-of-the-gods.json) |
@@ -6883,7 +6883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ironcast: The Stirling Pack | 170296 | [170296-ironcast-the-stirling-pack.json](./170296-ironcast-the-stirling-pack.json) |
 | Ironclad | 66823 | [66823-ironclad.json](./66823-ironclad.json) |
 | Ironclad Tactics: Deluxe Edition | 51849 | [51849-ironclad-tactics-deluxe-edition.json](./51849-ironclad-tactics-deluxe-edition.json) |
-| Ironclads 2: Boshin War | 29289 | [29289-ironclads-2-boshin-war.json](./29289-ironclads-2-boshin-war.json) |
 | Ironclads 2: Caroline Islands War 1885 | 51941 | [51941-ironclads-2-caroline-islands-war-1885.json](./51941-ironclads-2-caroline-islands-war-1885.json) |
 | Ironclads Anthology | 50855 | [50855-ironclads-anthology.json](./50855-ironclads-anthology.json) |
 | Ironclads: American Civil War | 16150 | [16150-ironclads-american-civil-war.json](./16150-ironclads-american-civil-war.json) |
@@ -7415,6 +7414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isoball | 243779 | [243779-isoball.json](./243779-isoball.json) |
 | Isoball 2 | 409157 | [409157-isoball-2.json](./409157-isoball-2.json) |
 | Isoball 3 | 409239 | [409239-isoball-3.json](./409239-isoball-3.json) |
+| Isoball X1 | 409240 | [409240-isoball-x1.json](./409240-isoball-x1.json) |
 | IsoBoom | 55504 | [55504-isoboom.json](./55504-isoboom.json) |
 | IsoChess | 236779 | [236779-isochess.json](./236779-isochess.json) |
 | Isochronism | 222123 | [222123-isochronism.json](./222123-isochronism.json) |
