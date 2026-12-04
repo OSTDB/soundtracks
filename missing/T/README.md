@@ -2834,6 +2834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Targeosity Horror | 287916 | [287916-targeosity-horror.json](./287916-targeosity-horror.json) |
 | Target | 190705 | [190705-target.json](./190705-target.json) |
 | Target | 250424 | [250424-target.json](./250424-target.json) |
+| Target | 409675 | [409675-target.json](./409675-target.json) |
 | Target | 68146 | [68146-target.json](./68146-target.json) |
 | Target | 68150 | [68150-target.json](./68150-target.json) |
 | Target | 88186 | [88186-target.json](./88186-target.json) |
@@ -24167,6 +24168,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tic-Tac-Matrix | 180748 | [180748-tic-tac-matrix.json](./180748-tic-tac-matrix.json) |
 | Tic-Tac-Tanks | 195214 | [195214-tic-tac-tanks.json](./195214-tic-tac-tanks.json) |
 | Tic-Tac-Toast | 233078 | [233078-tic-tac-toast.json](./233078-tic-tac-toast.json) |
+| Tic-Tac-Toe | 409677 | [409677-tic-tac-toe.json](./409677-tic-tac-toe.json) |
 | Tic-Tac-Toe | 421407 | [421407-tic-tac-toe.json](./421407-tic-tac-toe.json) |
 | Tic-Tac-Toe | 88434 | [88434-tic-tac-toe.json](./88434-tic-tac-toe.json) |
 | Tic-Tac-Toe - Two Players | 95561 | [95561-tic-tac-toe-two-players.json](./95561-tic-tac-toe-two-players.json) |
