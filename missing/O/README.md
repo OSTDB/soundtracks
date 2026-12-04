@@ -1843,6 +1843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Olympic 2024 Journey | 315925 | [315925-olympic-2024-journey.json](./315925-olympic-2024-journey.json) |
 | Olympic Basketball | 147463 | [147463-olympic-basketball.json](./147463-olympic-basketball.json) |
 | Olympic Boxing | 147751 | [147751-olympic-boxing.json](./147751-olympic-boxing.json) |
+| Olympic Boxing | 409569 | [409569-olympic-boxing.json](./409569-olympic-boxing.json) |
 | Olympic Decathlon | 178060 | [178060-olympic-decathlon.json](./178060-olympic-decathlon.json) |
 | Olympic Decathlon | 78618 | [78618-olympic-decathlon.json](./78618-olympic-decathlon.json) |
 | Olympic Games Jam Beijing 2022 | 232084 | [232084-olympic-games-jam-beijing-2022.json](./232084-olympic-games-jam-beijing-2022.json) |
