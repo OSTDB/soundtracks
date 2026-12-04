@@ -3272,7 +3272,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elven Legacy: Magic | 10274 | [10274-elven-legacy-magic.json](./10274-elven-legacy-magic.json) |
 | Elven Legacy: Ranger | 10275 | [10275-elven-legacy-ranger.json](./10275-elven-legacy-ranger.json) |
 | Elven Legacy: Siege | 16121 | [16121-elven-legacy-siege.json](./16121-elven-legacy-siege.json) |
-| Elven Legend | 29458 | [29458-elven-legend.json](./29458-elven-legend.json) |
 | Elven Legend 2: The Bewitched Tree | 28739 | [28739-elven-legend-2-the-bewitched-tree.json](./28739-elven-legend-2-the-bewitched-tree.json) |
 | Elven Legend 3: The New Menace - Collector's Edition | 416382 | [416382-elven-legend-3-the-new-menace-collectors-edition.json](./416382-elven-legend-3-the-new-menace-collectors-edition.json) |
 | Elven Magic: The Witch, The Elf & The Fairy | 107798 | [107798-elven-magic-the-witch-the-elf-and-the-fairy.json](./107798-elven-magic-the-witch-the-elf-and-the-fairy.json) |
@@ -3759,7 +3758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire | 272474 | [272474-empire.json](./272474-empire.json) |
 | Empire | 383339 | [383339-empire.json](./383339-empire.json) |
 | Empire Above All | 63674 | [63674-empire-above-all.json](./63674-empire-above-all.json) |
-| Empire Architect | 29459 | [29459-empire-architect.json](./29459-empire-architect.json) |
 | Empire at Risk | 389139 | [389139-empire-at-risk.json](./389139-empire-at-risk.json) |
 | Empire Builder: Ancient Egypt | 146482 | [146482-empire-builder-ancient-egypt.json](./146482-empire-builder-ancient-egypt.json) |
 | Empire Builder: Europe | 322708 | [322708-empire-builder-europe.json](./322708-empire-builder-europe.json) |
@@ -6430,7 +6428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Barn | 169509 | [169509-escape-the-barn.json](./169509-escape-the-barn.json) |
 | Escape the Beach | 363600 | [363600-escape-the-beach.json](./363600-escape-the-beach.json) |
 | Escape the Boardgame | 336719 | [336719-escape-the-boardgame.json](./336719-escape-the-boardgame.json) |
-| Escape the Bunker | 30086 | [30086-escape-the-bunker.json](./30086-escape-the-bunker.json) |
 | Escape the Challenge | 120973 | [120973-escape-the-challenge.json](./120973-escape-the-challenge.json) |
 | Escape the Chambers | 294762 | [294762-escape-the-chambers.json](./294762-escape-the-chambers.json) |
 | Escape The Charon | 268293 | [268293-escape-the-charon.json](./268293-escape-the-charon.json) |
