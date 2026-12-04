@@ -9062,6 +9062,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alma | 200795 | [200795-alma.json](./200795-alma.json) |
 | Alma | 80915 | [80915-alma.json](./80915-alma.json) |
 | Alma and the Fragments of Cursed Memories | 328178 | [328178-alma-and-the-fragments-of-cursed-memories.json](./328178-alma-and-the-fragments-of-cursed-memories.json) |
+| Alma Karma | 414856 | [414856-alma-karma.json](./414856-alma-karma.json) |
 | Alma the Captive | 318106 | [318106-alma-the-captive.json](./318106-alma-the-captive.json) |
 | Alma's Search | 416563 | [416563-almas-search.json](./416563-almas-search.json) |
 | Almace | 184807 | [184807-almace.json](./184807-almace.json) |
@@ -14045,6 +14046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | April 8th | 320422 | [320422-april-8th.json](./320422-april-8th.json) |
 | April Freebee | 324819 | [324819-april-freebee.json](./324819-april-freebee.json) |
 | April Grove | 339401 | [339401-april-grove.json](./339401-april-grove.json) |
+| April Tantei Jimusho | 414901 | [414901-april-tantei-jimusho.json](./414901-april-tantei-jimusho.json) |
 | April Was A Fool | 199052 | [199052-april-was-a-fool.json](./199052-april-was-a-fool.json) |
 | April: Fall of Faith | 184014 | [184014-april-fall-of-faith.json](./184014-april-fall-of-faith.json) |
 | April's Diary | 249014 | [249014-aprils-diary.json](./249014-aprils-diary.json) |
@@ -17326,6 +17328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aru Kanrinin no Koi: Spring + Summer | 246938 | [246938-aru-kanrinin-no-koi-spring-summer.json](./246938-aru-kanrinin-no-koi-spring-summer.json) |
 | Aru Kanrinin no Koi: Spring + Summer Complete Edition | 246941 | [246941-aru-kanrinin-no-koi-spring-summer-complete-edition.json](./246941-aru-kanrinin-no-koi-spring-summer-complete-edition.json) |
 | Aru Kanrinin no Koi: Spring + Summer Free Edition | 246939 | [246939-aru-kanrinin-no-koi-spring-summer-free-edition.json](./246939-aru-kanrinin-no-koi-spring-summer-free-edition.json) |
+| Aru Kyoudai no Hyouhaku | 414354 | [414354-aru-kyoudai-no-hyouhaku.json](./414354-aru-kyoudai-no-hyouhaku.json) |
 | AruaRose | 144322 | [144322-aruarose.json](./144322-aruarose.json) |
 | Aruaru xx-san wo Sagase! | 251605 | [251605-aruaru-xx-san-wo-sagase.json](./251605-aruaru-xx-san-wo-sagase.json) |
 | Arubarea no Otome | 94628 | [94628-arubarea-no-otome.json](./94628-arubarea-no-otome.json) |
@@ -19475,6 +19478,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings - New Area: Claudel Prairie | 174414 | [174414-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-area-claudel-prairie.json](./174414-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-area-claudel-prairie.json) |
 | Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings - New Quest: Loads of Exp Quest | 238143 | [238143-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-quest-loads-of-exp-quest.json](./238143-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-quest-loads-of-exp-quest.json) |
 | Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings - New Quest: Piles of Coll Quest | 238142 | [238142-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-quest-piles-of-coll-quest.json](./238142-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-new-quest-piles-of-coll-quest.json) |
+| Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings - Premium Box | 414662 | [414662-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-premium-box.json](./414662-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-premium-box.json) |
 | Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings DX | 143279 | [143279-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-dx.json](./143279-atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings-dx.json) |
 | Atelier Marie | 329384 | [329384-atelier-marie.json](./329384-atelier-marie.json) |
 | Atelier Marie & Elie: The Alchemist of Salburg | 329357 | [329357-atelier-marie-and-elie-the-alchemist-of-salburg.json](./329357-atelier-marie-and-elie-the-alchemist-of-salburg.json) |
