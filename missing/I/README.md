@@ -540,6 +540,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Offered You the Crown | 355016 | [355016-i-offered-you-the-crown.json](./355016-i-offered-you-the-crown.json) |
 | I Only Moved My Mouse | 431862 | [431862-i-only-moved-my-mouse.json](./431862-i-only-moved-my-mouse.json) |
 | I open the harem in the last days | 154267 | [154267-i-open-the-harem-in-the-last-days.json](./154267-i-open-the-harem-in-the-last-days.json) |
+| I Opened an Idle Bar So I Can Goon to Hot Girls | 432950 | [432950-i-opened-an-idle-bar-so-i-can-goon-to-hot-girls.json](./432950-i-opened-an-idle-bar-so-i-can-goon-to-hot-girls.json) |
 | I Opened the Walls and Found Something Beautiful | 177498 | [177498-i-opened-the-walls-and-found-something-beautiful.json](./177498-i-opened-the-walls-and-found-something-beautiful.json) |
 | I Pay No Rent | 100389 | [100389-i-pay-no-rent.json](./100389-i-pay-no-rent.json) |
 | I Pick Skills | 271006 | [271006-i-pick-skills.json](./271006-i-pick-skills.json) |
@@ -2049,6 +2050,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol Masters | 110012 | [110012-idol-masters.json](./110012-idol-masters.json) |
 | Idol Mystic Knightess Fyllia: Downfall Life Filled With Humiliation | 98600 | [98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json](./98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json) |
 | Idol of Fear | 414400 | [414400-idol-of-fear.json](./414400-idol-of-fear.json) |
+| Idol Office | 432942 | [432942-idol-office.json](./432942-idol-office.json) |
 | Idol Party | 309834 | [309834-idol-party.json](./309834-idol-party.json) |
 | Idol Party II | 372253 | [372253-idol-party-ii.json](./372253-idol-party-ii.json) |
 | Idol Planet | 297013 | [297013-idol-planet.json](./297013-idol-planet.json) |
@@ -2147,6 +2149,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If You Joined the Rugby Club... | 82698 | [82698-if-you-joined-the-rugby-club.json](./82698-if-you-joined-the-rugby-club.json) |
 | If you know what I mean | 88004 | [88004-if-you-know-what-i-mean.json](./88004-if-you-know-what-i-mean.json) |
 | If You Let Me In | 276760 | [276760-if-you-let-me-in.json](./276760-if-you-let-me-in.json) |
+| If You Love Me | 432987 | [432987-if-you-love-me.json](./432987-if-you-love-me.json) |
 | If You Stay | 396455 | [396455-if-you-stay.json](./396455-if-you-stay.json) |
 | If You Stay | 413853 | [413853-if-you-stay.json](./413853-if-you-stay.json) |
 | If You Touch Me, I Will Marry You. | 307221 | [307221-if-you-touch-me-i-will-marry-you.json](./307221-if-you-touch-me-i-will-marry-you.json) |
