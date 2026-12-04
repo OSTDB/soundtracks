@@ -5569,6 +5569,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intellivision Rocks | 73321 | [73321-intellivision-rocks.json](./73321-intellivision-rocks.json) |
 | Intellivision Shark! Shark! Gen2 | 61858 | [61858-intellivision-shark-shark-gen2.json](./61858-intellivision-shark-shark-gen2.json) |
 | Intellivision Skiing | 228882 | [228882-intellivision-skiing.json](./228882-intellivision-skiing.json) |
+| Intellivision Sprint | 400125 | [400125-intellivision-sprint.json](./400125-intellivision-sprint.json) |
 | Intelroach | 410013 | [410013-intelroach.json](./410013-intelroach.json) |
 | Intemporel | 132537 | [132537-intemporel.json](./132537-intemporel.json) |
 | Intense Love Shot | 186514 | [186514-intense-love-shot.json](./186514-intense-love-shot.json) |
@@ -6982,6 +6983,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Is it OK to pick up Anomalies at a University? | 301946 | [301946-is-it-ok-to-pick-up-anomalies-at-a-university.json](./301946-is-it-ok-to-pick-up-anomalies-at-a-university.json) |
 | Is It Okay for Me to Live | 321003 | [321003-is-it-okay-for-me-to-live.json](./321003-is-it-okay-for-me-to-live.json) |
 | Is It Okay to Trust a Talkative Turtle? | 419091 | [419091-is-it-okay-to-trust-a-talkative-turtle.json](./419091-is-it-okay-to-trust-a-talkative-turtle.json) |
+| Is It Possible With Accurate Hitboxes? | 399415 | [399415-is-it-possible-with-accurate-hitboxes.json](./399415-is-it-possible-with-accurate-hitboxes.json) |
 | Is It That Deep, Bro? | 141982 | [141982-is-it-that-deep-bro.json](./141982-is-it-that-deep-bro.json) |
 | Is it True? Castle True-or-False Quiz | 385096 | [385096-is-it-true-castle-true-or-false-quiz.json](./385096-is-it-true-castle-true-or-false-quiz.json) |
 | Is It Woke? | 316581 | [316581-is-it-woke.json](./316581-is-it-woke.json) |
