@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-03T14:26:00.134Z",
-  "total_soundtracks": 4025,
+  "generated_at": "2026-12-04T00:35:56.312Z",
+  "total_soundtracks": 4026,
   "games": [
     {
       "igdb_id": 292844,
@@ -4941,6 +4941,20 @@
         {
           "album_name": "Beat Slayer (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3MfWLyb5awbk4eBfeLIhy2",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 30889,
+      "game_name": "Bedfellows Frenzy",
+      "game_url": "https://ostdb.net/games/bedfellows-frenzy",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733b1dd022f75c808a74b8e5aa",
+      "albums": [
+        {
+          "album_name": "Bedfellows Frenzy Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2bcxiRgQbFGEKPssYPIu61",
           "apple_music_url": "",
           "album_link_url": ""
         }
