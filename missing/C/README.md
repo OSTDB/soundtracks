@@ -1825,6 +1825,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Canvas Quest | 44290 | [44290-canvas-quest.json](./44290-canvas-quest.json) |
 | Canvas Street | 347904 | [347904-canvas-street.json](./347904-canvas-street.json) |
 | Canvas the Gallery | 29515 | [29515-canvas-the-gallery.json](./29515-canvas-the-gallery.json) |
+| Canvas: Sepia-iro no Motif | 396589 | [396589-canvas-sepia-iro-no-motif.json](./396589-canvas-sepia-iro-no-motif.json) |
 | Canvas: The Board Game | 364786 | [364786-canvas-the-board-game.json](./364786-canvas-the-board-game.json) |
 | CanvasCraft | 332241 | [332241-canvascraft.json](./332241-canvascraft.json) |
 | Canvasmount | 341635 | [341635-canvasmount.json](./341635-canvasmount.json) |
@@ -8369,6 +8370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicken vs. Road | 319873 | [319873-chicken-vs-road.json](./319873-chicken-vs-road.json) |
 | Chicken Wars | 48001 | [48001-chicken-wars.json](./48001-chicken-wars.json) |
 | Chicken Wiggle | 54656 | [54656-chicken-wiggle.json](./54656-chicken-wiggle.json) |
+| Chicken Wings Are Not for Flying! | 397431 | [397431-chicken-wings-are-not-for-flying.json](./397431-chicken-wings-are-not-for-flying.json) |
 | Chicken with Chainguns | 74664 | [74664-chicken-with-chainguns.json](./74664-chicken-with-chainguns.json) |
 | Chicken with Dynamites | 174570 | [174570-chicken-with-dynamites.json](./174570-chicken-with-dynamites.json) |
 | Chicken with Robot Legs | 306297 | [306297-chicken-with-robot-legs.json](./306297-chicken-with-robot-legs.json) |
@@ -9999,6 +10001,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chuck E. Cheese's Arcade Room | 65324 | [65324-chuck-e-cheeses-arcade-room.json](./65324-chuck-e-cheeses-arcade-room.json) |
 | Chuck E. Cheese's Gameroom | 55902 | [55902-chuck-e-cheeses-gameroom.json](./55902-chuck-e-cheeses-gameroom.json) |
 | Chuck E. Cheese's Party Games | 50933 | [50933-chuck-e-cheeses-party-games.json](./50933-chuck-e-cheeses-party-games.json) |
+| Chuck E. Cheese's Pizza Panic! | 396161 | [396161-chuck-e-cheeses-pizza-panic.json](./396161-chuck-e-cheeses-pizza-panic.json) |
 | Chuck E. Cheese's Playhouse | 55904 | [55904-chuck-e-cheeses-playhouse.json](./55904-chuck-e-cheeses-playhouse.json) |
 | Chuck E. Cheese's Racing World | 103522 | [103522-chuck-e-cheeses-racing-world.json](./103522-chuck-e-cheeses-racing-world.json) |
 | Chuck E. Cheese's Sports Games | 51043 | [51043-chuck-e-cheeses-sports-games.json](./51043-chuck-e-cheeses-sports-games.json) |
