@@ -3224,7 +3224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Soccer | 46005 | [46005-virtual-soccer.json](./46005-virtual-soccer.json) |
 | Virtual Soccer Zone | 111238 | [111238-virtual-soccer-zone.json](./111238-virtual-soccer-zone.json) |
 | Virtual Soldiers | 150246 | [150246-virtual-soldiers.json](./150246-virtual-soldiers.json) |
-| Virtual Sports | 29569 | [29569-virtual-sports.json](./29569-virtual-sports.json) |
 | Virtual Succubus | 194447 | [194447-virtual-succubus.json](./194447-virtual-succubus.json) |
 | Virtual Surgeon: Open Heart | 69239 | [69239-virtual-surgeon-open-heart.json](./69239-virtual-surgeon-open-heart.json) |
 | Virtual Table Tennis | 241193 | [241193-virtual-table-tennis.json](./241193-virtual-table-tennis.json) |
@@ -4688,7 +4687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR-Kanojo | 322615 | [322615-vr-kanojo.json](./322615-vr-kanojo.json) |
 | VR-Xterminator | 32992 | [32992-vr-xterminator.json](./32992-vr-xterminator.json) |
 | VR: Killing Town | 94767 | [94767-vr-killing-town.json](./94767-vr-killing-town.json) |
-| VR: The Puzzle Room | 29909 | [29909-vr-the-puzzle-room.json](./29909-vr-the-puzzle-room.json) |
 | VR: Vacate the Room | 32281 | [32281-vr-vacate-the-room.json](./32281-vr-vacate-the-room.json) |
 | VR0GU3 | 33151 | [33151-vr0gu3.json](./33151-vr0gu3.json) |
 | VR2: Vacate 2 Rooms | 99191 | [99191-vr2-vacate-2-rooms.json](./99191-vr2-vacate-2-rooms.json) |
@@ -4759,7 +4757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VRNinja | 22041 | [22041-vrninja.json](./22041-vrninja.json) |
 | VRnoid | 154165 | [154165-vrnoid.json](./154165-vrnoid.json) |
 | VRobot | 90002 | [90002-vrobot.json](./90002-vrobot.json) |
-| VRobot: VR Giant Robot Destruction Simulator | 29572 | [29572-vrobot-vr-giant-robot-destruction-simulator.json](./29572-vrobot-vr-giant-robot-destruction-simulator.json) |
 | VRock | 187439 | [187439-vrock.json](./187439-vrock.json) |
 | VRog | 29545 | [29545-vrog.json](./29545-vrog.json) |
 | VRogue | 264211 | [264211-vrogue.json](./264211-vrogue.json) |
@@ -4880,7 +4877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VT Tennis | 53015 | [53015-vt-tennis.json](./53015-vt-tennis.json) |
 | VTB Basketball League | 116911 | [116911-vtb-basketball-league.json](./116911-vtb-basketball-league.json) |
 | Vterm ATC Simulator | 326306 | [326306-vterm-atc-simulator.json](./326306-vterm-atc-simulator.json) |
-| VThree | 30130 | [30130-vthree.json](./30130-vthree.json) |
 | VTOL VR | 47128 | [47128-vtol-vr.json](./47128-vtol-vr.json) |
 | VTOL VR: AH-94 Attack Helicopter | 319396 | [319396-vtol-vr-ah-94-attack-helicopter.json](./319396-vtol-vr-ah-94-attack-helicopter.json) |
 | Vtoraya Mirovaya: Izdanie Vtoroe | 84277 | [84277-vtoraya-mirovaya-izdanie-vtoroe.json](./84277-vtoraya-mirovaya-izdanie-vtoroe.json) |
