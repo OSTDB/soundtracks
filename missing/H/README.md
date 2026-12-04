@@ -1878,7 +1878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Day | 158165 | [158165-happy-day.json](./158165-happy-day.json) |
 | Happy Day | 388974 | [388974-happy-day.json](./388974-happy-day.json) |
 | Happy Diet | 194352 | [194352-happy-diet.json](./194352-happy-diet.json) |
-| Happy Drummer VR | 29993 | [29993-happy-drummer-vr.json](./29993-happy-drummer-vr.json) |
 | Happy Dungeons | 52238 | [52238-happy-dungeons.json](./52238-happy-dungeons.json) |
 | Happy Easter | 311383 | [311383-happy-easter.json](./311383-happy-easter.json) |
 | Happy Empire - The Marriage Voyage | 105650 | [105650-happy-empire-the-marriage-voyage.json](./105650-happy-empire-the-marriage-voyage.json) |
@@ -2324,7 +2323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardlight | 138829 | [138829-hardlight.json](./138829-hardlight.json) |
 | Hardline | 94221 | [94221-hardline.json](./94221-hardline.json) |
 | Hardly Workin' | 352289 | [352289-hardly-workin.json](./352289-hardly-workin.json) |
-| Hardnoid | 29976 | [29976-hardnoid.json](./29976-hardnoid.json) |
 | Hardpack Rally | 427991 | [427991-hardpack-rally.json](./427991-hardpack-rally.json) |
 | Hardpan | 426582 | [426582-hardpan.json](./426582-hardpan.json) |
 | Hardpoint | 372187 | [372187-hardpoint.json](./372187-hardpoint.json) |
@@ -7127,7 +7125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Agora | 190321 | [190321-heroes-of-agora.json](./190321-heroes-of-agora.json) |
 | Heroes of Anirea | 349910 | [349910-heroes-of-anirea.json](./349910-heroes-of-anirea.json) |
 | Heroes of Annihilated Empires | 14824 | [14824-heroes-of-annihilated-empires.json](./14824-heroes-of-annihilated-empires.json) |
-| Heroes of Arca | 29575 | [29575-heroes-of-arca.json](./29575-heroes-of-arca.json) |
 | Heroes of Arcana | 211759 | [211759-heroes-of-arcana.json](./211759-heroes-of-arcana.json) |
 | Heroes of Ark | 56853 | [56853-heroes-of-ark.json](./56853-heroes-of-ark.json) |
 | Heroes of Artadis | 378340 | [378340-heroes-of-artadis.json](./378340-heroes-of-artadis.json) |
@@ -11852,7 +11849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horror Golf | 423871 | [423871-horror-golf.json](./423871-horror-golf.json) |
 | Horror haze | 196936 | [196936-horror-haze.json](./196936-horror-haze.json) |
 | Horror High | 321289 | [321289-horror-high.json](./321289-horror-high.json) |
-| Horror Hospital | 29915 | [29915-horror-hospital.json](./29915-horror-hospital.json) |
 | Horror Hospital 2: Survival | 294536 | [294536-horror-hospital-2-survival.json](./294536-horror-hospital-2-survival.json) |
 | Horror Hotel | 222734 | [222734-horror-hotel.json](./222734-horror-hotel.json) |
 | Horror Hotel: Mystery Quest | 206726 | [206726-horror-hotel-mystery-quest.json](./206726-horror-hotel-mystery-quest.json) |
@@ -11882,7 +11878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horror Nightmare Collection | 290626 | [290626-horror-nightmare-collection.json](./290626-horror-nightmare-collection.json) |
 | Horror of Cridewell | 228662 | [228662-horror-of-cridewell.json](./228662-horror-of-cridewell.json) |
 | Horror of Minos | 178346 | [178346-horror-of-minos.json](./178346-horror-of-minos.json) |
-| Horror of the Deep | 30127 | [30127-horror-of-the-deep.json](./30127-horror-of-the-deep.json) |
 | Horror of the High Seas: Episode 4 - Pirate Ship of Fools | 299638 | [299638-horror-of-the-high-seas-episode-4-pirate-ship-of-fools.json](./299638-horror-of-the-high-seas-episode-4-pirate-ship-of-fools.json) |
 | Horror of Victim | 293484 | [293484-horror-of-victim.json](./293484-horror-of-victim.json) |
 | Horror Office | 319232 | [319232-horror-office.json](./319232-horror-office.json) |
@@ -13828,7 +13823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hungry Ducks | 177291 | [177291-hungry-ducks.json](./177291-hungry-ducks.json) |
 | Hungry Fish | 167389 | [167389-hungry-fish.json](./167389-hungry-fish.json) |
 | Hungry Fish Evolution | 96629 | [96629-hungry-fish-evolution.json](./96629-hungry-fish-evolution.json) |
-| Hungry Flame | 29579 | [29579-hungry-flame.json](./29579-hungry-flame.json) |
 | Hungry for Applez | 350896 | [350896-hungry-for-applez.json](./350896-hungry-for-applez.json) |
 | Hungry for Home: A Cat's Tail | 242703 | [242703-hungry-for-home-a-cats-tail.json](./242703-hungry-for-home-a-cats-tail.json) |
 | Hungry Fox | 181393 | [181393-hungry-fox.json](./181393-hungry-fox.json) |
@@ -14303,7 +14297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hvor | 132895 | [132895-hvor.json](./132895-hvor.json) |
 | Hvor: Confrontation | 169641 | [169641-hvor-confrontation.json](./169641-hvor-confrontation.json) |
 | HVR | 91099 | [91099-hvr.json](./91099-hvr.json) |
-| HVRGun | 29707 | [29707-hvrgun.json](./29707-hvrgun.json) |
 | Hwaet! The Vercelli Book Saga | 403085 | [403085-hwaet-the-vercelli-book-saga.json](./403085-hwaet-the-vercelli-book-saga.json) |
 | Hwajilguji | 219147 | [219147-hwajilguji.json](./219147-hwajilguji.json) |
 | HWTC: Happy Worker Tool Company | 394427 | [394427-hwtc-happy-worker-tool-company.json](./394427-hwtc-happy-worker-tool-company.json) |
