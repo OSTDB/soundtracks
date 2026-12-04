@@ -14397,6 +14397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aracnidium | 193462 | [193462-aracnidium.json](./193462-aracnidium.json) |
 | Aracore Astromining Ventures | 337661 | [337661-aracore-astromining-ventures.json](./337661-aracore-astromining-ventures.json) |
 | Aractaur | 58008 | [58008-aractaur.json](./58008-aractaur.json) |
+| Aradama Hunter | 397383 | [397383-aradama-hunter.json](./397383-aradama-hunter.json) |
 | Aradena: Battlegrounds | 266121 | [266121-aradena-battlegrounds.json](./266121-aradena-battlegrounds.json) |
 | Aradia's Journey | 318241 | [318241-aradias-journey.json](./318241-aradias-journey.json) |
 | Arae: Requiem of a Lonely Spirit | 133784 | [133784-arae-requiem-of-a-lonely-spirit.json](./133784-arae-requiem-of-a-lonely-spirit.json) |
