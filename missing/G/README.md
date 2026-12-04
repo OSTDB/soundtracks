@@ -1790,7 +1790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Games People Play: Hearts, Spades, and Euchre | 78910 | [78910-games-people-play-hearts-spades-and-euchre.json](./78910-games-people-play-hearts-spades-and-euchre.json) |
 | Games Sampler 2 for Windows 95 | 194772 | [194772-games-sampler-2-for-windows-95.json](./194772-games-sampler-2-for-windows-95.json) |
 | Games Tycoon | 399355 | [399355-games-tycoon.json](./399355-games-tycoon.json) |
-| Games&Girls | 29106 | [29106-games-and-girls.json](./29106-games-and-girls.json) |
 | Games8x8 | 376022 | [376022-games8x8.json](./376022-games8x8.json) |
 | GameShop Tycoon | 385105 | [385105-gameshop-tycoon.json](./385105-gameshop-tycoon.json) |
 | GamesMom | 422363 | [422363-gamesmom.json](./422363-gamesmom.json) |
@@ -4097,7 +4096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Getaway Girls | 313876 | [313876-getaway-girls.json](./313876-getaway-girls.json) |
 | Getaway Golf | 414298 | [414298-getaway-golf.json](./414298-getaway-golf.json) |
 | Getaway Grand Prix | 310158 | [310158-getaway-grand-prix.json](./310158-getaway-grand-prix.json) |
-| Getaway Island | 29224 | [29224-getaway-island.json](./29224-getaway-island.json) |
 | Getaway Mayhem | 128965 | [128965-getaway-mayhem.json](./128965-getaway-mayhem.json) |
 | Getaway Shootout | 107328 | [107328-getaway-shootout.json](./107328-getaway-shootout.json) |
 | Getaway! | 78981 | [78981-getaway.json](./78981-getaway.json) |
@@ -5824,7 +5822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Global Resistance | 304273 | [304273-global-resistance.json](./304273-global-resistance.json) |
 | Global Shipping Simulator | 326414 | [326414-global-shipping-simulator.json](./326414-global-shipping-simulator.json) |
 | Global Soccer Manager 2015 | 98428 | [98428-global-soccer-manager-2015.json](./98428-global-soccer-manager-2015.json) |
-| Global Soccer Manager 2017 | 28646 | [28646-global-soccer-manager-2017.json](./28646-global-soccer-manager-2017.json) |
 | Global Soccer Manager 2018 | 89413 | [89413-global-soccer-manager-2018.json](./89413-global-soccer-manager-2018.json) |
 | Global Soccer Manager 2019 | 116870 | [116870-global-soccer-manager-2019.json](./116870-global-soccer-manager-2019.json) |
 | Global Soldiers | 266563 | [266563-global-soldiers.json](./266563-global-soldiers.json) |
@@ -8015,7 +8012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GooCubelets: The Void | 31961 | [31961-goocubelets-the-void.json](./31961-goocubelets-the-void.json) |
 | Good | 365035 | [365035-good.json](./365035-good.json) |
 | Good & Bad Driver | 302106 | [302106-good-and-bad-driver.json](./302106-good-and-bad-driver.json) |
-| Good Archer | 29285 | [29285-good-archer.json](./29285-good-archer.json) |
 | Good Bear | 219803 | [219803-good-bear.json](./219803-good-bear.json) |
 | Good Bones | 196973 | [196973-good-bones.json](./196973-good-bones.json) |
 | Good Boy | 229329 | [229329-good-boy.json](./229329-good-boy.json) |
@@ -8498,6 +8494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gormiti: The Lords of Nature! | 188105 | [188105-gormiti-the-lords-of-nature.json](./188105-gormiti-the-lords-of-nature.json) |
 | Gormiti: The Lords of Nature! | 51032 | [51032-gormiti-the-lords-of-nature.json](./51032-gormiti-the-lords-of-nature.json) |
 | Gormiti: The Masters of the Gorm Island | 137260 | [137260-gormiti-the-masters-of-the-gorm-island.json](./137260-gormiti-the-masters-of-the-gorm-island.json) |
+| Gormiti: The Supreme Luminos vs. Devilfenix | 402783 | [402783-gormiti-the-supreme-luminos-vs-devilfenix.json](./402783-gormiti-the-supreme-luminos-vs-devilfenix.json) |
 | Gorn | 41047 | [41047-gorn.json](./41047-gorn.json) |
 | GoRogue | 199795 | [199795-gorogue.json](./199795-gorogue.json) |
 | Goronyan Puzzle: Nyanpi | 243267 | [243267-goronyan-puzzle-nyanpi.json](./243267-goronyan-puzzle-nyanpi.json) |
@@ -10997,7 +10994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimoire | 296800 | [296800-grimoire.json](./296800-grimoire.json) |
 | Grimoire | 86187 | [86187-grimoire.json](./86187-grimoire.json) |
 | Grimoire Arena | 125328 | [125328-grimoire-arena.json](./125328-grimoire-arena.json) |
-| Grimoire Chronicles | 29165 | [29165-grimoire-chronicles.json](./29165-grimoire-chronicles.json) |
 | Grimoire Grapple | 386084 | [386084-grimoire-grapple.json](./386084-grimoire-grapple.json) |
 | Grimoire Groves | 193034 | [193034-grimoire-groves.json](./193034-grimoire-groves.json) |
 | Grimoire Limbo | 416334 | [416334-grimoire-limbo.json](./416334-grimoire-limbo.json) |
@@ -11610,7 +11606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gruntz | 427677 | [427677-gruntz.json](./427677-gruntz.json) |
 | Gruta | 247126 | [247126-gruta.json](./247126-gruta.json) |
 | Gruta | 367186 | [367186-gruta.json](./367186-gruta.json) |
-| Gruzchik | 29248 | [29248-gruzchik.json](./29248-gruzchik.json) |
 | Gruzchik1101 | 98489 | [98489-gruzchik1101.json](./98489-gruzchik1101.json) |
 | Grym Wonder | 286956 | [286956-grym-wonder.json](./286956-grym-wonder.json) |
 | Grym: Knights in the Garden | 334534 | [334534-grym-knights-in-the-garden.json](./334534-grym-knights-in-the-garden.json) |
