@@ -1156,6 +1156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultraman: Ultraman Chinou UP Dai Sakusen | 63941 | [63941-ultraman-ultraman-chinou-up-dai-sakusen.json](./63941-ultraman-ultraman-chinou-up-dai-sakusen.json) |
 | Ultramarine | 270843 | [270843-ultramarine.json](./270843-ultramarine.json) |
 | Ultramarine | 393561 | [393561-ultramarine.json](./393561-ultramarine.json) |
+| Ultramarine Blossoms | 431975 | [431975-ultramarine-blossoms.json](./431975-ultramarine-blossoms.json) |
 | Ultramarine: The Retro Game | 400450 | [400450-ultramarine-the-retro-game.json](./400450-ultramarine-the-retro-game.json) |
 | Ultramarinos Simulator | 431464 | [431464-ultramarinos-simulator.json](./431464-ultramarinos-simulator.json) |
 | Ultramassive | 263978 | [263978-ultramassive.json](./263978-ultramassive.json) |
@@ -1404,6 +1405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Un-Dead Raids V.R. | 116477 | [116477-un-dead-raids-v-r.json](./116477-un-dead-raids-v-r.json) |
 | Un-Matching Game | 307293 | [307293-un-matching-game.json](./307293-un-matching-game.json) |
 | Un-Usual Hotline | 352520 | [352520-un-usual-hotline.json](./352520-un-usual-hotline.json) |
+| Un, Dos, Tres Responda Otra Vez | 413987 | [413987-un-dos-tres-responda-otra-vez.json](./413987-un-dos-tres-responda-otra-vez.json) |
 | Un:Birthday Song ~Ai wo Utau Shinigami~ | 54919 | [54919-un-birthday-song-ai-wo-utau-shinigami.json](./54919-un-birthday-song-ai-wo-utau-shinigami.json) |
 | Un:Birthday Song: Ai wo Utau Shinigami - Another Record | 199219 | [199219-un-birthday-song-ai-wo-utau-shinigami-another-record.json](./199219-un-birthday-song-ai-wo-utau-shinigami-another-record.json) |
 | Un:logical | 320393 | [320393-un-logical.json](./320393-un-logical.json) |
