@@ -1920,6 +1920,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ego Joe the Idiot Mall Cop | 181199 | [181199-ego-joe-the-idiot-mall-cop.json](./181199-ego-joe-the-idiot-mall-cop.json) |
 | Ego League | 373768 | [373768-ego-league.json](./373768-ego-league.json) |
 | Ego Lifting Simulator | 429306 | [429306-ego-lifting-simulator.json](./429306-ego-lifting-simulator.json) |
+| Ego Paradox | 432601 | [432601-ego-paradox.json](./432601-ego-paradox.json) |
 | Ego Protocol | 33930 | [33930-ego-protocol.json](./33930-ego-protocol.json) |
 | Ego Protocol: Remastered | 144688 | [144688-ego-protocol-remastered.json](./144688-ego-protocol-remastered.json) |
 | Ego's Spark | 280158 | [280158-egos-spark.json](./280158-egos-spark.json) |
@@ -6599,6 +6600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape! | 89659 | [89659-escape.json](./89659-escape.json) |
 | Escape! Skeleton.J | 254409 | [254409-escape-skeleton-j.json](./254409-escape-skeleton-j.json) |
 | Escape! Sloths and Palm Trees Island | 174625 | [174625-escape-sloths-and-palm-trees-island.json](./174625-escape-sloths-and-palm-trees-island.json) |
+| Escape! The Game Dev | 432608 | [432608-escape-the-game-dev.json](./432608-escape-the-game-dev.json) |
 | Escape! Zombie City | 85649 | [85649-escape-zombie-city.json](./85649-escape-zombie-city.json) |
 | Escape!! | 237219 | [237219-escape.json](./237219-escape.json) |
 | Escape!!! | 213526 | [213526-escape.json](./213526-escape.json) |
