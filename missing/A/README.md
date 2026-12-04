@@ -3230,6 +3230,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Acephalic | 323622 | [323622-acephalic.json](./323622-acephalic.json) |
 | Acephalus | 139167 | [139167-acephalus.json](./139167-acephalus.json) |
 | AceRace | 259802 | [259802-acerace.json](./259802-acerace.json) |
+| Acerte a Conta ou Caia na Lama | 413251 | [413251-acerte-a-conta-ou-caia-na-lama.json](./413251-acerte-a-conta-ou-caia-na-lama.json) |
 | Acerte o alvo | 230636 | [230636-acerte-o-alvo.json](./230636-acerte-o-alvo.json) |
 | Aces & Adventures | 203609 | [203609-aces-and-adventures.json](./203609-aces-and-adventures.json) |
 | Aces & Adventures: Luck of the Paw | 247706 | [247706-aces-and-adventures-luck-of-the-paw.json](./247706-aces-and-adventures-luck-of-the-paw.json) |
@@ -7296,6 +7297,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akuma Ouji to Ayatsuri Ningyou | 242068 | [242068-akuma-ouji-to-ayatsuri-ningyou.json](./242068-akuma-ouji-to-ayatsuri-ningyou.json) |
 | Akuma Rise | 395965 | [395965-akuma-rise.json](./395965-akuma-rise.json) |
 | Akuma Shitsuji to Kuroi Neko | 367762 | [367762-akuma-shitsuji-to-kuroi-neko.json](./367762-akuma-shitsuji-to-kuroi-neko.json) |
+| Akuma Shoukan Program | 413272 | [413272-akuma-shoukan-program.json](./413272-akuma-shoukan-program.json) |
 | Akuma-kun: Makai no Wana | 48605 | [48605-akuma-kun-makai-no-wana.json](./48605-akuma-kun-makai-no-wana.json) |
 | Akuma-kun: Taose! Cerberus | 385756 | [385756-akuma-kun-taose-cerberus.json](./385756-akuma-kun-taose-cerberus.json) |
 | Akuma: Cyberpunk Rhythm Action | 192636 | [192636-akuma-cyberpunk-rhythm-action.json](./192636-akuma-cyberpunk-rhythm-action.json) |
@@ -15230,6 +15232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcana | 347736 | [347736-arcana.json](./347736-arcana.json) |
 | Arcana | 3652 | [3652-arcana.json](./3652-arcana.json) |
 | Arcana | 377106 | [377106-arcana.json](./377106-arcana.json) |
+| Arcana | 411695 | [411695-arcana.json](./411695-arcana.json) |
 | Arcana | 67701 | [67701-arcana.json](./67701-arcana.json) |
 | Arcana Academy | 367968 | [367968-arcana-academy.json](./367968-arcana-academy.json) |
 | Arcana Alchemia | 307643 | [307643-arcana-alchemia.json](./307643-arcana-alchemia.json) |
@@ -21563,6 +21566,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Azalea | 140830 | [140830-azalea.json](./140830-azalea.json) |
 | AzAlice | 398078 | [398078-azalice.json](./398078-azalice.json) |
 | Azalta | 165515 | [165515-azalta.json](./165515-azalta.json) |
+| Azanaeru Chinmoku he no Kumotsu | 412813 | [412813-azanaeru-chinmoku-he-no-kumotsu.json](./412813-azanaeru-chinmoku-he-no-kumotsu.json) |
 | Azangara | 77375 | [77375-azangara.json](./77375-azangara.json) |
 | Azar | 186767 | [186767-azar.json](./186767-azar.json) |
 | Azaran: Islands of the Jinn | 303904 | [303904-azaran-islands-of-the-jinn.json](./303904-azaran-islands-of-the-jinn.json) |
