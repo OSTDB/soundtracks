@@ -8084,6 +8084,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not Your Mama's Autobattler | 212079 | [212079-not-your-mamas-autobattler.json](./212079-not-your-mamas-autobattler.json) |
 | Not Your Mind | 201104 | [201104-not-your-mind.json](./201104-not-your-mind.json) |
 | Notakto | 233722 | [233722-notakto.json](./233722-notakto.json) |
+| Notch | 411601 | [411601-notch.json](./411601-notch.json) |
 | Notch - The Innocent LunA Collection | 53424 | [53424-notch-the-innocent-luna-collection.json](./53424-notch-the-innocent-luna-collection.json) |
 | NotChess | 362748 | [362748-notchess.json](./362748-notchess.json) |
 | Note 2 | 200409 | [200409-note-2.json](./200409-note-2.json) |
