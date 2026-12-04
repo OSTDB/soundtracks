@@ -9253,6 +9253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk of Rain 2: Alloyed Collective | 343014 | [343014-risk-of-rain-2-alloyed-collective.json](./343014-risk-of-rain-2-alloyed-collective.json) |
 | Risk of Rain 2: Devotion | 296833 | [296833-risk-of-rain-2-devotion.json](./296833-risk-of-rain-2-devotion.json) |
 | Risk of Rain 2: Devotion Update | 306700 | [306700-risk-of-rain-2-devotion-update.json](./306700-risk-of-rain-2-devotion-update.json) |
+| Risk of Rain 2: Forlorn Wreckage | 410935 | [410935-risk-of-rain-2-forlorn-wreckage.json](./410935-risk-of-rain-2-forlorn-wreckage.json) |
 | Risk of Rain 2: Hallowed Concepts | 397819 | [397819-risk-of-rain-2-hallowed-concepts.json](./397819-risk-of-rain-2-hallowed-concepts.json) |
 | Risk of Rain 2: Seekers of the Storm | 276287 | [276287-risk-of-rain-2-seekers-of-the-storm.json](./276287-risk-of-rain-2-seekers-of-the-storm.json) |
 | Risk of Rain 2: Stagnant Pipeworks | 410940 | [410940-risk-of-rain-2-stagnant-pipeworks.json](./410940-risk-of-rain-2-stagnant-pipeworks.json) |
@@ -10764,6 +10765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RockBuster | 104851 | [104851-rockbuster.json](./104851-rockbuster.json) |
 | Rockefeller: The Black Gold | 10781 | [10781-rockefeller-the-black-gold.json](./10781-rockefeller-the-black-gold.json) |
 | RockerBox Tycoon | 101863 | [101863-rockerbox-tycoon.json](./101863-rockerbox-tycoon.json) |
+| Rocket | 409571 | [409571-rocket.json](./409571-rocket.json) |
 | Rocket Adventure | 111448 | [111448-rocket-adventure.json](./111448-rocket-adventure.json) |
 | Rocket Adventures | 417194 | [417194-rocket-adventures.json](./417194-rocket-adventures.json) |
 | Rocket Angels Inc | 239770 | [239770-rocket-angels-inc.json](./239770-rocket-angels-inc.json) |
@@ -11184,6 +11186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocks N' Rockets | 84849 | [84849-rocks-n-rockets.json](./84849-rocks-n-rockets.json) |
 | Rocks Rider | 262059 | [262059-rocks-rider.json](./262059-rocks-rider.json) |
 | Rocks Tools Hordes | 391009 | [391009-rocks-tools-hordes.json](./391009-rocks-tools-hordes.json) |
+| Rocks, Paper, and Scissors | 409572 | [409572-rocks-paper-and-scissors.json](./409572-rocks-paper-and-scissors.json) |
 | Rocks'n'Gems | 169451 | [169451-rocksngems.json](./169451-rocksngems.json) |
 | RockShot | 74731 | [74731-rockshot.json](./74731-rockshot.json) |
 | RockSlide | 212798 | [212798-rockslide.json](./212798-rockslide.json) |
@@ -13039,6 +13042,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roulette | 11521 | [11521-roulette.json](./11521-roulette.json) |
 | Roulette | 147900 | [147900-roulette.json](./147900-roulette.json) |
 | Roulette | 366926 | [366926-roulette.json](./366926-roulette.json) |
+| Roulette | 409573 | [409573-roulette.json](./409573-roulette.json) |
 | Roulette at Aces Casino | 147867 | [147867-roulette-at-aces-casino.json](./147867-roulette-at-aces-casino.json) |
 | Roulette Club | 368547 | [368547-roulette-club.json](./368547-roulette-club.json) |
 | Roulette Dungeon | 330004 | [330004-roulette-dungeon.json](./330004-roulette-dungeon.json) |
