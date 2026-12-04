@@ -363,6 +363,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obsession | 15327 | [15327-obsession.json](./15327-obsession.json) |
 | Obsession | 184056 | [184056-obsession.json](./184056-obsession.json) |
 | Obsession | 268658 | [268658-obsession.json](./268658-obsession.json) |
+| Obsession Experience | 413196 | [413196-obsession-experience.json](./413196-obsession-experience.json) |
 | Obsessive Love Adventure Utsuro's Diary | 151680 | [151680-obsessive-love-adventure-utsuros-diary.json](./151680-obsessive-love-adventure-utsuros-diary.json) |
 | Obsessive Revenge | 195284 | [195284-obsessive-revenge.json](./195284-obsessive-revenge.json) |
 | Obsideo | 163148 | [163148-obsideo.json](./163148-obsideo.json) |
@@ -1447,6 +1448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OIC: Obviously Inappropriate Content | 177695 | [177695-oic-obviously-inappropriate-content.json](./177695-oic-obviously-inappropriate-content.json) |
 | Oiche Mhaith | 142248 | [142248-oiche-mhaith.json](./142248-oiche-mhaith.json) |
 | Oide Rascal | 125422 | [125422-oide-rascal.json](./125422-oide-rascal.json) |
+| Oide yo Jisatsusha no Mori | 411796 | [411796-oide-yo-jisatsusha-no-mori.json](./411796-oide-yo-jisatsusha-no-mori.json) |
 | Oids | 15328 | [15328-oids.json](./15328-oids.json) |
 | Oiia | 371196 | [371196-oiia.json](./371196-oiia.json) |
 | Oiia The Game | 346198 | [346198-oiia-the-game.json](./346198-oiia-the-game.json) |
