@@ -1299,6 +1299,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KartRider: Drift | 125626 | [125626-kartrider-drift.json](./125626-kartrider-drift.json) |
 | Karts With Chat | 345505 | [345505-karts-with-chat.json](./345505-karts-with-chat.json) |
 | Kartuga | 63607 | [63607-kartuga.json](./63607-kartuga.json) |
+| KartWorld | 402398 | [402398-kartworld.json](./402398-kartworld.json) |
 | KaRu | 195552 | [195552-karu.json](./195552-karu.json) |
 | Karugamo | 130590 | [130590-karugamo.json](./130590-karugamo.json) |
 | Karuizawa Yuukai Annai | 79793 | [79793-karuizawa-yuukai-annai.json](./79793-karuizawa-yuukai-annai.json) |
@@ -2389,7 +2390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KGB | 3362 | [3362-kgb.json](./3362-kgb.json) |
 | KGB Super Spy | 92633 | [92633-kgb-super-spy.json](./92633-kgb-super-spy.json) |
 | KGoldrunner | 275786 | [275786-kgoldrunner.json](./275786-kgoldrunner.json) |
-| Khaba | 28581 | [28581-khaba.json](./28581-khaba.json) |
 | Khalaan | 15239 | [15239-khalaan.json](./15239-khalaan.json) |
 | Khalco Farm | 414505 | [414505-khalco-farm.json](./414505-khalco-farm.json) |
 | Khaldun | 184866 | [184866-khaldun.json](./184866-khaldun.json) |
@@ -3672,7 +3672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of the Times | 269225 | [269225-king-of-the-times.json](./269225-king-of-the-times.json) |
 | King of the Universe | 188878 | [188878-king-of-the-universe.json](./188878-king-of-the-universe.json) |
 | King of the West | 231986 | [231986-king-of-the-west.json](./231986-king-of-the-west.json) |
-| King of the World | 28996 | [28996-king-of-the-world.json](./28996-king-of-the-world.json) |
 | King of Throwing | 277441 | [277441-king-of-throwing.json](./277441-king-of-throwing.json) |
 | King of Tokyo | 391281 | [391281-king-of-tokyo.json](./391281-king-of-tokyo.json) |
 | King of Unblock | 101524 | [101524-king-of-unblock.json](./101524-king-of-unblock.json) |
