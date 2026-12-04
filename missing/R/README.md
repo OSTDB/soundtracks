@@ -14181,6 +14181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Sausage Run!: Honey, Light and Poison | 353595 | [353595-run-sausage-run-honey-light-and-poison.json](./353595-run-sausage-run-honey-light-and-poison.json) |
 | Run Sausage Run!: Old, Ancient and Fossil | 353594 | [353594-run-sausage-run-old-ancient-and-fossil.json](./353594-run-sausage-run-old-ancient-and-fossil.json) |
 | Run Sausage Run!: Poison Edition | 396928 | [396928-run-sausage-run-poison-edition.json](./396928-run-sausage-run-poison-edition.json) |
+| Run Shelby Run! | 397686 | [397686-run-shelby-run.json](./397686-run-shelby-run.json) |
 | Run Sheldon | 388670 | [388670-run-sheldon.json](./388670-run-sheldon.json) |
 | Run Shiba Run! | 395917 | [395917-run-shiba-run.json](./395917-run-shiba-run.json) |
 | Run Show Quest | 280359 | [280359-run-show-quest.json](./280359-run-show-quest.json) |
