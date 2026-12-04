@@ -273,7 +273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gabby's Dollhouse: A-meow-zing Moves | 421393 | [421393-gabbys-dollhouse-a-meow-zing-moves.json](./421393-gabbys-dollhouse-a-meow-zing-moves.json) |
 | Gabby's Dollhouse: Ready to Party | 355923 | [355923-gabbys-dollhouse-ready-to-party.json](./355923-gabbys-dollhouse-ready-to-party.json) |
 | Gabe Newell Simulator | 13618 | [13618-gabe-newell-simulator.json](./13618-gabe-newell-simulator.json) |
-| Gaben Kingdom | 29457 | [29457-gaben-kingdom.json](./29457-gaben-kingdom.json) |
 | GabeN: The Final Decision | 34448 | [34448-gaben-the-final-decision.json](./34448-gaben-the-final-decision.json) |
 | Gabenwood 2: 99 Hidden Euros | 296513 | [296513-gabenwood-2-99-hidden-euros.json](./296513-gabenwood-2-99-hidden-euros.json) |
 | Gabenwood 3: 99 Hidden Yen | 316965 | [316965-gabenwood-3-99-hidden-yen.json](./316965-gabenwood-3-99-hidden-yen.json) |
@@ -569,7 +568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Center VR | 131610 | [131610-galactic-center-vr.json](./131610-galactic-center-vr.json) |
 | Galactic Chase | 24826 | [24826-galactic-chase.json](./24826-galactic-chase.json) |
 | Galactic Civilizations | 10344 | [10344-galactic-civilizations.json](./10344-galactic-civilizations.json) |
-| Galactic Civilizations I: Ultimate Edition | 29769 | [29769-galactic-civilizations-i-ultimate-edition.json](./29769-galactic-civilizations-i-ultimate-edition.json) |
 | Galactic Civilizations II: Endless Universe | 21353 | [21353-galactic-civilizations-ii-endless-universe.json](./21353-galactic-civilizations-ii-endless-universe.json) |
 | Galactic Civilizations II: Twilight of the Arnor | 723 | [723-galactic-civilizations-ii-twilight-of-the-arnor.json](./723-galactic-civilizations-ii-twilight-of-the-arnor.json) |
 | Galactic Civilizations II: Ultimate Edition | 154946 | [154946-galactic-civilizations-ii-ultimate-edition.json](./154946-galactic-civilizations-ii-ultimate-edition.json) |
@@ -619,7 +617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Conquest | 94918 | [94918-galactic-conquest.json](./94918-galactic-conquest.json) |
 | Galactic Conquest Battle Infinity | 249572 | [249572-galactic-conquest-battle-infinity.json](./249572-galactic-conquest-battle-infinity.json) |
 | Galactic Core | 278601 | [278601-galactic-core.json](./278601-galactic-core.json) |
-| Galactic Core: The Lost Fleet | 30100 | [30100-galactic-core-the-lost-fleet.json](./30100-galactic-core-the-lost-fleet.json) |
 | Galactic Corsairs | 273618 | [273618-galactic-corsairs.json](./273618-galactic-corsairs.json) |
 | Galactic Counselors | 292245 | [292245-galactic-counselors.json](./292245-galactic-counselors.json) |
 | Galactic Crew II | 150994 | [150994-galactic-crew-ii.json](./150994-galactic-crew-ii.json) |
@@ -686,7 +683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Invasion | 66809 | [66809-galactic-invasion.json](./66809-galactic-invasion.json) |
 | Galactic Jack | 100424 | [100424-galactic-jack.json](./100424-galactic-jack.json) |
 | Galactic Junk League | 26782 | [26782-galactic-junk-league.json](./26782-galactic-junk-league.json) |
-| Galactic Keep | 29594 | [29594-galactic-keep.json](./29594-galactic-keep.json) |
 | Galactic Lander | 109676 | [109676-galactic-lander.json](./109676-galactic-lander.json) |
 | Galactic Landing | 30523 | [30523-galactic-landing.json](./30523-galactic-landing.json) |
 | Galactic Liberation | 201480 | [201480-galactic-liberation.json](./201480-galactic-liberation.json) |
@@ -3297,7 +3293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Generic RPG Idle | 189316 | [189316-generic-rpg-idle.json](./189316-generic-rpg-idle.json) |
 | Generic Space Shooter | 35369 | [35369-generic-space-shooter.json](./35369-generic-space-shooter.json) |
 | Gênese | 173325 | [173325-genese.json](./173325-genese.json) |
-| Genesia Legacy: Ultimate Domain | 29493 | [29493-genesia-legacy-ultimate-domain.json](./29493-genesia-legacy-ultimate-domain.json) |
 | Genesis | 112652 | [112652-genesis.json](./112652-genesis.json) |
 | Genesis | 115984 | [115984-genesis.json](./115984-genesis.json) |
 | Genesis | 127265 | [127265-genesis.json](./127265-genesis.json) |
@@ -6559,7 +6554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goal92 | 40125 | [40125-goal92.json](./40125-goal92.json) |
 | Goalgetter | 159803 | [159803-goalgetter.json](./159803-goalgetter.json) |
 | Goalie | 182171 | [182171-goalie.json](./182171-goalie.json) |
-| Goalie Challenge VR | 29567 | [29567-goalie-challenge-vr.json](./29567-goalie-challenge-vr.json) |
 | Goalie Game | 328670 | [328670-goalie-game.json](./328670-goalie-game.json) |
 | Goalie Ghost | 25882 | [25882-goalie-ghost.json](./25882-goalie-ghost.json) |
 | Goalie Madness | 226712 | [226712-goalie-madness.json](./226712-goalie-madness.json) |
@@ -6570,7 +6564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goalkeeper Legend | 107996 | [107996-goalkeeper-legend.json](./107996-goalkeeper-legend.json) |
 | Goalkeeper Training VR | 183643 | [183643-goalkeeper-training-vr.json](./183643-goalkeeper-training-vr.json) |
 | Goalkeeper VR Challenge | 112499 | [112499-goalkeeper-vr-challenge.json](./112499-goalkeeper-vr-challenge.json) |
-| GoalkeepVr | 29946 | [29946-goalkeepvr.json](./29946-goalkeepvr.json) |
 | Goals | 289602 | [289602-goals.json](./289602-goals.json) |
 | Goaltender VR | 30422 | [30422-goaltender-vr.json](./30422-goaltender-vr.json) |
 | goalunited PRO | 29778 | [29778-goalunited-pro.json](./29778-goalunited-pro.json) |
@@ -7717,7 +7710,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golf Extreme | 81941 | [81941-golf-extreme.json](./81941-golf-extreme.json) |
 | Golf For Fun | 160005 | [160005-golf-for-fun.json](./160005-golf-for-fun.json) |
 | Golf For Fun in Ice | 173229 | [173229-golf-for-fun-in-ice.json](./173229-golf-for-fun-in-ice.json) |
-| Golf for Workgroups | 30109 | [30109-golf-for-workgroups.json](./30109-golf-for-workgroups.json) |
 | Golf Gambit | 332908 | [332908-golf-gambit.json](./332908-golf-gambit.json) |
 | Golf Gaming | 181721 | [181721-golf-gaming.json](./181721-golf-gaming.json) |
 | Golf Gang | 142998 | [142998-golf-gang.json](./142998-golf-gang.json) |
@@ -12673,7 +12665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunfire Reborn: Realm of Frost and Inkwash | 316833 | [316833-gunfire-reborn-realm-of-frost-and-inkwash.json](./316833-gunfire-reborn-realm-of-frost-and-inkwash.json) |
 | Gunfire Reborn: Visitors of Spirit Realm | 213979 | [213979-gunfire-reborn-visitors-of-spirit-realm.json](./213979-gunfire-reborn-visitors-of-spirit-realm.json) |
 | Gunflare Epoch | 372968 | [372968-gunflare-epoch.json](./372968-gunflare-epoch.json) |
-| GunFleet | 30023 | [30023-gunfleet.json](./30023-gunfleet.json) |
 | Gunflow | 302087 | [302087-gunflow.json](./302087-gunflow.json) |
 | Gunforce | 10449 | [10449-gunforce.json](./10449-gunforce.json) |
 | Gunforged | 235632 | [235632-gunforged.json](./235632-gunforged.json) |
