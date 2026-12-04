@@ -4652,6 +4652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letris 4 | 233103 | [233103-letris-4.json](./233103-letris-4.json) |
 | Letris Power: Word puzzle game | 89239 | [89239-letris-power-word-puzzle-game.json](./89239-letris-power-word-puzzle-game.json) |
 | Letroso | 344678 | [344678-letroso.json](./344678-letroso.json) |
+| Lets Bail | 433010 | [433010-lets-bail.json](./433010-lets-bail.json) |
 | Lets call my game slippery!suberu | 391925 | [391925-lets-call-my-game-slippery-suberu.json](./391925-lets-call-my-game-slippery-suberu.json) |
 | Lets Castle | 317559 | [317559-lets-castle.json](./317559-lets-castle.json) |
 | Lets fall | 103022 | [103022-lets-fall.json](./103022-lets-fall.json) |
