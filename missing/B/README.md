@@ -11636,7 +11636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blind Hope | 258074 | [258074-blind-hope.json](./258074-blind-hope.json) |
 | Blind Jump | 304638 | [304638-blind-jump.json](./304638-blind-jump.json) |
 | Blind Justice | 2432 | [2432-blind-justice.json](./2432-blind-justice.json) |
-| Blind Love | 30009 | [30009-blind-love.json](./30009-blind-love.json) |
 | Blind Man's Sun | 369330 | [369330-blind-mans-sun.json](./369330-blind-mans-sun.json) |
 | Blind Men | 44176 | [44176-blind-men.json](./44176-blind-men.json) |
 | Blind Mind | 96877 | [96877-blind-mind.json](./96877-blind-mind.json) |
