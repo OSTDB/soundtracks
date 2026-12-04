@@ -677,6 +677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faily Skater | 90787 | [90787-faily-skater.json](./90787-faily-skater.json) |
 | Faily Skater: Street Racer | 413695 | [413695-faily-skater-street-racer.json](./413695-faily-skater-street-racer.json) |
 | Faily Tumbler | 90351 | [90351-faily-tumbler.json](./90351-faily-tumbler.json) |
+| Fainara Fantasy | 409049 | [409049-fainara-fantasy.json](./409049-fainara-fantasy.json) |
 | Faint | 426975 | [426975-faint.json](./426975-faint.json) |
 | Faint Call | 301699 | [301699-faint-call.json](./301699-faint-call.json) |
 | Fair | 57508 | [57508-fair.json](./57508-fair.json) |
@@ -966,6 +967,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fake Signals | 236273 | [236273-fake-signals.json](./236273-fake-signals.json) |
 | Fake World | 55270 | [55270-fake-world.json](./55270-fake-world.json) |
 | Fake: Geinoujin wa Zen'in Usotsuki? | 240530 | [240530-fake-geinoujin-wa-zenin-usotsuki.json](./240530-fake-geinoujin-wa-zenin-usotsuki.json) |
+| Fake/Ever Since | 408004 | [408004-fake-ever-since.json](./408004-fake-ever-since.json) |
 | Fake/SuperSonia | 59233 | [59233-fake-supersonia.json](./59233-fake-supersonia.json) |
 | Fakebook | 359701 | [359701-fakebook.json](./359701-fakebook.json) |
 | Fakemon FireRed | 324145 | [324145-fakemon-firered.json](./324145-fakemon-firered.json) |
@@ -4030,6 +4032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fear Calibration | 303072 | [303072-fear-calibration.json](./303072-fear-calibration.json) |
 | Fear Corporation | 165767 | [165767-fear-corporation.json](./165767-fear-corporation.json) |
 | Fear Dog The Bolota Escape | 379159 | [379159-fear-dog-the-bolota-escape.json](./379159-fear-dog-the-bolota-escape.json) |
+| Fear Drive | 408843 | [408843-fear-drive.json](./408843-fear-drive.json) |
 | Fear Effect | 320361 | [320361-fear-effect.json](./320361-fear-effect.json) |
 | Fear Effect | 8600 | [8600-fear-effect.json](./8600-fear-effect.json) |
 | Fear Effect 2: Retro Helix | 375601 | [375601-fear-effect-2-retro-helix.json](./375601-fear-effect-2-retro-helix.json) |
@@ -9223,6 +9226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flip-Flip Jigsaw Girls | 410383 | [410383-flip-flip-jigsaw-girls.json](./410383-flip-flip-jigsaw-girls.json) |
 | Flip-Flip plus | 304067 | [304067-flip-flip-plus.json](./304067-flip-flip-plus.json) |
 | Flip-Flop Fury | 402521 | [402521-flip-flop-fury.json](./402521-flip-flop-fury.json) |
+| Flip-Flop Game | 408474 | [408474-flip-flop-game.json](./408474-flip-flop-game.json) |
 | Flip-It | 159167 | [159167-flip-it.json](./159167-flip-it.json) |
 | Flip-it & Magnose | 79067 | [79067-flip-it-and-magnose.json](./79067-flip-it-and-magnose.json) |
 | Flip-Out! | 128031 | [128031-flip-out.json](./128031-flip-out.json) |
@@ -13722,6 +13726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | French Baker | 245075 | [245075-french-baker.json](./245075-french-baker.json) |
 | French Crime | 132048 | [132048-french-crime.json](./132048-french-crime.json) |
 | French Fries Pusher Friends | 285937 | [285937-french-fries-pusher-friends.json](./285937-french-fries-pusher-friends.json) |
+| French Fur Trader | 408478 | [408478-french-fur-trader.json](./408478-french-fur-trader.json) |
 | French Meat | 143290 | [143290-french-meat.json](./143290-french-meat.json) |
 | French Meat 2 | 143838 | [143838-french-meat-2.json](./143838-french-meat-2.json) |
 | French Tarot | 100488 | [100488-french-tarot.json](./100488-french-tarot.json) |
