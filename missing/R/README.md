@@ -871,6 +871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raft Wars 2 | 220138 | [220138-raft-wars-2.json](./220138-raft-wars-2.json) |
 | Raft Wars: Against Pirates | 234462 | [234462-raft-wars-against-pirates.json](./234462-raft-wars-against-pirates.json) |
 | Raft: Original Survival Game | 102538 | [102538-raft-original-survival-game.json](./102538-raft-original-survival-game.json) |
+| Raftcraft | 432951 | [432951-raftcraft.json](./432951-raftcraft.json) |
 | Rafting Frenzy | 253367 | [253367-rafting-frenzy.json](./253367-rafting-frenzy.json) |
 | Rag Doll | 348139 | [348139-rag-doll.json](./348139-rag-doll.json) |
 | Rag Doll Kung Fu | 19349 | [19349-rag-doll-kung-fu.json](./19349-rag-doll-kung-fu.json) |
@@ -9907,6 +9908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ROAM: Wild Horse Simulator | 326365 | [326365-roam-wild-horse-simulator.json](./326365-roam-wild-horse-simulator.json) |
 | Roamaor | 249314 | [249314-roamaor.json](./249314-roamaor.json) |
 | Roamer | 431095 | [431095-roamer.json](./431095-roamer.json) |
+| Roamigo: Open City Adventure | 432932 | [432932-roamigo-open-city-adventure.json](./432932-roamigo-open-city-adventure.json) |
 | Roaming Backrooms | 265156 | [265156-roaming-backrooms.json](./265156-roaming-backrooms.json) |
 | Roaming Fortress | 17841 | [17841-roaming-fortress.json](./17841-roaming-fortress.json) |
 | Roaming the Stars | 196970 | [196970-roaming-the-stars.json](./196970-roaming-the-stars.json) |
@@ -11017,6 +11019,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockets | 108514 | [108514-rockets.json](./108514-rockets.json) |
 | Rockets Defender | 106054 | [106054-rockets-defender.json](./106054-rockets-defender.json) |
 | Rockets Fucking Everywhere | 62322 | [62322-rockets-fucking-everywhere.json](./62322-rockets-fucking-everywhere.json) |
+| Rockets on Stream | 432948 | [432948-rockets-on-stream.json](./432948-rockets-on-stream.json) |
 | Rockets, Planes, Soldiers | 267014 | [267014-rockets-planes-soldiers.json](./267014-rockets-planes-soldiers.json) |
 | Rockets.com | 415449 | [415449-rockets-com.json](./415449-rockets-com.json) |
 | RocketShip Go Up | 373347 | [373347-rocketship-go-up.json](./373347-rocketship-go-up.json) |
