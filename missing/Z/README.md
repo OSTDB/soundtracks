@@ -2784,6 +2784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoria: Age of Shattering | 123928 | [123928-zoria-age-of-shattering.json](./123928-zoria-age-of-shattering.json) |
 | Zoria: Age of Shattering - Ancestors' Weapon Pack | 402944 | [402944-zoria-age-of-shattering-ancestors-weapon-pack.json](./402944-zoria-age-of-shattering-ancestors-weapon-pack.json) |
 | Zork | 1944 | [1944-zork.json](./1944-zork.json) |
+| Zork AI | 399072 | [399072-zork-ai.json](./399072-zork-ai.json) |
 | Zork Classics: Interactive Fiction | 71755 | [71755-zork-classics-interactive-fiction.json](./71755-zork-classics-interactive-fiction.json) |
 | Zork Collection | 137464 | [137464-zork-collection.json](./137464-zork-collection.json) |
 | Zork II: The Wizard of Frobozz | 1945 | [1945-zork-ii-the-wizard-of-frobozz.json](./1945-zork-ii-the-wizard-of-frobozz.json) |
