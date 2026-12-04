@@ -9225,6 +9225,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Theft Auto: Episodes from Liberty City | 7003 | [7003-grand-theft-auto-episodes-from-liberty-city.json](./7003-grand-theft-auto-episodes-from-liberty-city.json) |
 | Grand Theft Auto: Forelli Redemption | 268042 | [268042-grand-theft-auto-forelli-redemption.json](./268042-grand-theft-auto-forelli-redemption.json) |
 | Grand Theft Auto: Frosted Winter | 410239 | [410239-grand-theft-auto-frosted-winter.json](./410239-grand-theft-auto-frosted-winter.json) |
+| Grand Theft Auto: Frosted Winter Remastered | 415793 | [415793-grand-theft-auto-frosted-winter-remastered.json](./415793-grand-theft-auto-frosted-winter-remastered.json) |
 | Grand Theft Auto: Generations | 345237 | [345237-grand-theft-auto-generations.json](./345237-grand-theft-auto-generations.json) |
 | Grand Theft Auto: iFruit | 62701 | [62701-grand-theft-auto-ifruit.json](./62701-grand-theft-auto-ifruit.json) |
 | Grand Theft Auto: Kurdi | 281239 | [281239-grand-theft-auto-kurdi.json](./281239-grand-theft-auto-kurdi.json) |
@@ -11646,6 +11647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GT Racing: Motor Academy | 372779 | [372779-gt-racing-motor-academy.json](./372779-gt-racing-motor-academy.json) |
 | GT Ride | 233749 | [233749-gt-ride.json](./233749-gt-ride.json) |
 | GT Rivals | 410437 | [410437-gt-rivals.json](./410437-gt-rivals.json) |
+| GT Straight Victory: Hoshino Kazuyoshi he no Chousen | 414483 | [414483-gt-straight-victory-hoshino-kazuyoshi-he-no-chousen.json](./414483-gt-straight-victory-hoshino-kazuyoshi-he-no-chousen.json) |
 | GT-R 400 | 25287 | [25287-gt-r-400.json](./25287-gt-r-400.json) |
 | Gt-r Car Simulator | 254184 | [254184-gt-r-car-simulator.json](./254184-gt-r-car-simulator.json) |
 | GT-R Touring | 232412 | [232412-gt-r-touring.json](./232412-gt-r-touring.json) |
