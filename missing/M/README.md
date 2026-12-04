@@ -3148,7 +3148,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mall Control | 358898 | [358898-mall-control.json](./358898-mall-control.json) |
 | Mall Corp | 424385 | [424385-mall-corp.json](./424385-mall-corp.json) |
 | Mall Craze | 129090 | [129090-mall-craze.json](./129090-mall-craze.json) |
-| Mall Empire | 29478 | [29478-mall-empire.json](./29478-mall-empire.json) |
 | Mall Girl: Dressup, Shop & Spa | 99361 | [99361-mall-girl-dressup-shop-and-spa.json](./99361-mall-girl-dressup-shop-and-spa.json) |
 | Mall Heist | 277123 | [277123-mall-heist.json](./277123-mall-heist.json) |
 | Mall Manager | 291255 | [291255-mall-manager.json](./291255-mall-manager.json) |
@@ -13257,7 +13256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mighty Miners | 345815 | [345815-mighty-miners.json](./345815-mighty-miners.json) |
 | Mighty Mini Golf | 276212 | [276212-mighty-mini-golf.json](./276212-mighty-mini-golf.json) |
 | Mighty Monkey | 40389 | [40389-mighty-monkey.json](./40389-mighty-monkey.json) |
-| Mighty Monster Mayhem | 29622 | [29622-mighty-monster-mayhem.json](./29622-mighty-monster-mayhem.json) |
 | Mighty Monster Truck | 103943 | [103943-mighty-monster-truck.json](./103943-mighty-monster-truck.json) |
 | Mighty Monsters | 176867 | [176867-mighty-monsters.json](./176867-mighty-monsters.json) |
 | Mighty Morphin Power Rangers | 198870 | [198870-mighty-morphin-power-rangers.json](./198870-mighty-morphin-power-rangers.json) |
@@ -16178,7 +16176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mistwater | 428107 | [428107-mistwater.json](./428107-mistwater.json) |
 | Mistwilds | 349306 | [349306-mistwilds.json](./349306-mistwilds.json) |
 | Mistwinter Bay | 227026 | [227026-mistwinter-bay.json](./227026-mistwinter-bay.json) |
-| Mistwood Heroes | 29936 | [29936-mistwood-heroes.json](./29936-mistwood-heroes.json) |
 | Mistworld | 399996 | [399996-mistworld.json](./399996-mistworld.json) |
 | MistWorld the after | 215277 | [215277-mistworld-the-after.json](./215277-mistworld-the-after.json) |
 | MistWorld the after2 | 215367 | [215367-mistworld-the-after2.json](./215367-mistworld-the-after2.json) |
@@ -16807,7 +16804,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moby's Revenge | 243093 | [243093-mobys-revenge.json](./243093-mobys-revenge.json) |
 | Mocap Boxing | 61667 | [61667-mocap-boxing.json](./61667-mocap-boxing.json) |
 | Mocaverse | 244773 | [244773-mocaverse.json](./244773-mocaverse.json) |
-| Moccasin | 29462 | [29462-moccasin.json](./29462-moccasin.json) |
 | Mocchiri Toraneko | 175008 | [175008-mocchiri-toraneko.json](./175008-mocchiri-toraneko.json) |
 | Moccoletti | 302381 | [302381-moccoletti.json](./302381-moccoletti.json) |
 | Mochi A Girl | 159371 | [159371-mochi-a-girl.json](./159371-mochi-a-girl.json) |
@@ -20976,7 +20972,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mouse House | 66984 | [66984-mouse-house.json](./66984-mouse-house.json) |
 | Mouse Hunter | 152565 | [152565-mouse-hunter.json](./152565-mouse-hunter.json) |
 | Mouse in a Stew | 54227 | [54227-mouse-in-a-stew.json](./54227-mouse-in-a-stew.json) |
-| Mouse in Lab | 29584 | [29584-mouse-in-lab.json](./29584-mouse-in-lab.json) |
 | Mouse in the Maze | 66991 | [66991-mouse-in-the-maze.json](./66991-mouse-in-the-maze.json) |
 | Mouse Killer | 302805 | [302805-mouse-killer.json](./302805-mouse-killer.json) |
 | Mouse Knight: A hero's rising | 315628 | [315628-mouse-knight-a-heros-rising.json](./315628-mouse-knight-a-heros-rising.json) |
@@ -22119,7 +22114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Multipuck | 134945 | [134945-multipuck.json](./134945-multipuck.json) |
 | Multirotor Sim 2 | 81234 | [81234-multirotor-sim-2.json](./81234-multirotor-sim-2.json) |
 | MultiScope Air Traffic Control | 428810 | [428810-multiscope-air-traffic-control.json](./428810-multiscope-air-traffic-control.json) |
-| Multishop Tycoon Deluxe | 30031 | [30031-multishop-tycoon-deluxe.json](./30031-multishop-tycoon-deluxe.json) |
 | Multishot | 258107 | [258107-multishot.json](./258107-multishot.json) |
 | Multispy | 386958 | [386958-multispy.json](./386958-multispy.json) |
 | Multitales | 251956 | [251956-multitales.json](./251956-multitales.json) |
@@ -24822,7 +24816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Myrmica | 321907 | [321907-myrmica.json](./321907-myrmica.json) |
 | Myrmidon | 333501 | [333501-myrmidon.json](./333501-myrmidon.json) |
 | Myrne 6313 | 379826 | [379826-myrne-6313.json](./379826-myrne-6313.json) |
-| Myrne: The Quest | 29551 | [29551-myrne-the-quest.json](./29551-myrne-the-quest.json) |
 | MyrnEscapes | 200033 | [200033-myrnescapes.json](./200033-myrnescapes.json) |
 | MyRobot | 324597 | [324597-myrobot.json](./324597-myrobot.json) |
 | Myror i Brallan | 305867 | [305867-myror-i-brallan.json](./305867-myror-i-brallan.json) |
@@ -25122,7 +25115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Masters: Wicked Worlds Collection | 201860 | [201860-mystery-masters-wicked-worlds-collection.json](./201860-mystery-masters-wicked-worlds-collection.json) |
 | Mystery Maze of Balthasar Castle | 25389 | [25389-mystery-maze-of-balthasar-castle.json](./25389-mystery-maze-of-balthasar-castle.json) |
 | Mystery Mercs | 426859 | [426859-mystery-mercs.json](./426859-mystery-mercs.json) |
-| Mystery Mine | 30134 | [30134-mystery-mine.json](./30134-mystery-mine.json) |
 | Mystery Miniaturist | 183266 | [183266-mystery-miniaturist.json](./183266-mystery-miniaturist.json) |
 | Mystery Mosaics | 87894 | [87894-mystery-mosaics.json](./87894-mystery-mosaics.json) |
 | Mystery Murders: Jack the Ripper | 84703 | [84703-mystery-murders-jack-the-ripper.json](./84703-mystery-murders-jack-the-ripper.json) |
