@@ -12742,7 +12742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood Sunset | 244657 | [244657-blood-sunset.json](./244657-blood-sunset.json) |
 | Blood Sword | 340348 | [340348-blood-sword.json](./340348-blood-sword.json) |
 | Blood Tender | 184770 | [184770-blood-tender.json](./184770-blood-tender.json) |
-| Blood Ties | 30921 | [30921-blood-ties.json](./30921-blood-ties.json) |
 | Blood Ties | 78714 | [78714-blood-ties.json](./78714-blood-ties.json) |
 | Blood Ties: A Hidden Object Game with a Bite | 206143 | [206143-blood-ties-a-hidden-object-game-with-a-bite.json](./206143-blood-ties-a-hidden-object-game-with-a-bite.json) |
 | Blood to Bone | 281382 | [281382-blood-to-bone.json](./281382-blood-to-bone.json) |
