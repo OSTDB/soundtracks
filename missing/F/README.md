@@ -2656,7 +2656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Far Side Moon: Chikyuu Boueigun II | 400832 | [400832-far-side-moon-chikyuu-boueigun-ii.json](./400832-far-side-moon-chikyuu-boueigun-ii.json) |
 | Far Side of the Mirror | 368511 | [368511-far-side-of-the-mirror.json](./368511-far-side-of-the-mirror.json) |
 | Far Space | 91005 | [91005-far-space.json](./91005-far-space.json) |
-| Far Space VR | 29449 | [29449-far-space-vr.json](./29449-far-space-vr.json) |
 | Far Star | 197044 | [197044-far-star.json](./197044-far-star.json) |
 | Far Starlight | 355219 | [355219-far-starlight.json](./355219-far-starlight.json) |
 | Far Tale | 248020 | [248020-far-tale.json](./248020-far-tale.json) |
@@ -3995,7 +3994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FBG Arcade Machine | 169761 | [169761-fbg-arcade-machine.json](./169761-fbg-arcade-machine.json) |
 | FBI Agent Simulator | 155898 | [155898-fbi-agent-simulator.json](./155898-fbi-agent-simulator.json) |
 | FBI Hostage Rescue | 46458 | [46458-fbi-hostage-rescue.json](./46458-fbi-hostage-rescue.json) |
-| FBI Mania | 30065 | [30065-fbi-mania.json](./30065-fbi-mania.json) |
 | FBI-13 | 299697 | [299697-fbi-13.json](./299697-fbi-13.json) |
 | FBI: Paranormal Case | 122102 | [122102-fbi-paranormal-case.json](./122102-fbi-paranormal-case.json) |
 | FBI: Paranormal Case - Extended Edition | 54020 | [54020-fbi-paranormal-case-extended-edition.json](./54020-fbi-paranormal-case-extended-edition.json) |
@@ -4411,7 +4409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Feline Sweet | 165430 | [165430-feline-sweet.json](./165430-feline-sweet.json) |
 | Felinea Tales | 328532 | [328532-felinea-tales.json](./328532-felinea-tales.json) |
 | Felis | 56275 | [56275-felis.json](./56275-felis.json) |
-| Felis: Cat Saving Platformer | 30106 | [30106-felis-cat-saving-platformer.json](./30106-felis-cat-saving-platformer.json) |
 | FelisBelus | 308016 | [308016-felisbelus.json](./308016-felisbelus.json) |
 | Felisomnia: Behind a Cat's Eyes | 425309 | [425309-felisomnia-behind-a-cats-eyes.json](./425309-felisomnia-behind-a-cats-eyes.json) |
 | Felix in the Factory | 13713 | [13713-felix-in-the-factory.json](./13713-felix-in-the-factory.json) |
@@ -4602,7 +4599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ferd | 226144 | [226144-ferd.json](./226144-ferd.json) |
 | Ferdinand Fox tries Ecoterrorism | 344675 | [344675-ferdinand-fox-tries-ecoterrorism.json](./344675-ferdinand-fox-tries-ecoterrorism.json) |
 | Ferdinand: Unstoppabull | 114680 | [114680-ferdinand-unstoppabull.json](./114680-ferdinand-unstoppabull.json) |
-| Fergus the Fly | 29641 | [29641-fergus-the-fly.json](./29641-fergus-the-fly.json) |
 | Feria 3000 | 391057 | [391057-feria-3000.json](./391057-feria-3000.json) |
 | Feria d'Arles | 126394 | [126394-feria-darles.json](./126394-feria-darles.json) |
 | Férias Imobiliárias | 431927 | [431927-ferias-imobiliarias.json](./431927-ferias-imobiliarias.json) |
@@ -5294,7 +5290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fight of Animals: Arena | 151668 | [151668-fight-of-animals-arena.json](./151668-fight-of-animals-arena.json) |
 | Fight of Animals: Legend of the Strongest Creature | 125376 | [125376-fight-of-animals-legend-of-the-strongest-creature.json](./125376-fight-of-animals-legend-of-the-strongest-creature.json) |
 | Fight of Steel: Infinity Warrior | 197157 | [197157-fight-of-steel-infinity-warrior.json](./197157-fight-of-steel-infinity-warrior.json) |
-| Fight or Die | 29974 | [29974-fight-or-die.json](./29974-fight-or-die.json) |
 | Fight or Die 2 | 40544 | [40544-fight-or-die-2.json](./40544-fight-or-die-2.json) |
 | Fight or Flight | 113046 | [113046-fight-or-flight.json](./113046-fight-or-flight.json) |
 | Fight or Flight VR | 272266 | [272266-fight-or-flight-vr.json](./272266-fight-or-flight-vr.json) |
@@ -8453,7 +8448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flain: Tao force & Cubes | 153433 | [153433-flain-tao-force-and-cubes.json](./153433-flain-tao-force-and-cubes.json) |
 | Flair | 391197 | [391197-flair.json](./391197-flair.json) |
 | Flair the Hedgehog | 316305 | [316305-flair-the-hedgehog.json](./316305-flair-the-hedgehog.json) |
-| Flairtender | 29635 | [29635-flairtender.json](./29635-flairtender.json) |
 | Flaiser | 183449 | [183449-flaiser.json](./183449-flaiser.json) |
 | Flak | 14073 | [14073-flak.json](./14073-flak.json) |
 | Flak | 170893 | [170893-flak.json](./170893-flak.json) |
@@ -11398,7 +11392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forestless | 351275 | [351275-forestless.json](./351275-forestless.json) |
 | Forestress Shade | 397495 | [397495-forestress-shade.json](./397495-forestress-shade.json) |
 | Forestrike | 310694 | [310694-forestrike.json](./310694-forestrike.json) |
-| Forestry | 29950 | [29950-forestry.json](./29950-forestry.json) |
 | Forestry 2017: The Simulation | 24718 | [24718-forestry-2017-the-simulation.json](./24718-forestry-2017-the-simulation.json) |
 | Forestry: The Simulation | 147858 | [147858-forestry-the-simulation.json](./147858-forestry-the-simulation.json) |
 | Forests Are For Trees | 107021 | [107021-forests-are-for-trees.json](./107021-forests-are-for-trees.json) |
@@ -11570,7 +11563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forgotten but Unbroken | 223293 | [223293-forgotten-but-unbroken.json](./223293-forgotten-but-unbroken.json) |
 | Forgotten Castle | 113891 | [113891-forgotten-castle.json](./113891-forgotten-castle.json) |
 | Forgotten Chain | 172659 | [172659-forgotten-chain.json](./172659-forgotten-chain.json) |
-| Forgotten Chambers | 29978 | [29978-forgotten-chambers.json](./29978-forgotten-chambers.json) |
 | Forgotten Depths | 135946 | [135946-forgotten-depths.json](./135946-forgotten-depths.json) |
 | Forgotten Depths | 381034 | [381034-forgotten-depths.json](./381034-forgotten-depths.json) |
 | Forgotten Depths | 401982 | [401982-forgotten-depths.json](./401982-forgotten-depths.json) |
