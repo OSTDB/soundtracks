@@ -264,6 +264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack's House | 88314 | [88314-jacks-house.json](./88314-jacks-house.json) |
 | Jack's Labyrinth | 159969 | [159969-jacks-labyrinth.json](./159969-jacks-labyrinth.json) |
 | Jack's Pea | 230694 | [230694-jacks-pea.json](./230694-jacks-pea.json) |
+| Jack's Quest: Akuma Otasuke-tai | 413282 | [413282-jacks-quest-akuma-otasuke-tai.json](./413282-jacks-quest-akuma-otasuke-tai.json) |
 | Jack*Bot | 92155 | [92155-jack-bot.json](./92155-jack-bot.json) |
 | Jackal | 14133 | [14133-jackal.json](./14133-jackal.json) |
 | Jackal | 25334 | [25334-jackal.json](./25334-jackal.json) |
@@ -2293,6 +2294,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jikkyou Power Pro Wrestling '96: Max Voltage | 42415 | [42415-jikkyou-power-pro-wrestling-96-max-voltage.json](./42415-jikkyou-power-pro-wrestling-96-max-voltage.json) |
 | Jikkyou Powerful Soccer | 212513 | [212513-jikkyou-powerful-soccer.json](./212513-jikkyou-powerful-soccer.json) |
 | Jikkyou World Soccer 2000: Final Edition | 168136 | [168136-jikkyou-world-soccer-2000-final-edition.json](./168136-jikkyou-world-soccer-2000-final-edition.json) |
+| Jikkyousha to Yandere-chan | 411502 | [411502-jikkyousha-to-yandere-chan.json](./411502-jikkyousha-to-yandere-chan.json) |
 | Jikoronpa: Laments of Isolation | 341073 | [341073-jikoronpa-laments-of-isolation.json](./341073-jikoronpa-laments-of-isolation.json) |
 | Jikuu Boukenki Zentrix | 210683 | [210683-jikuu-boukenki-zentrix.json](./210683-jikuu-boukenki-zentrix.json) |
 | Jikuu Sasatsukan Hayate: Inspector | 350194 | [350194-jikuu-sasatsukan-hayate-inspector.json](./350194-jikuu-sasatsukan-hayate-inspector.json) |
