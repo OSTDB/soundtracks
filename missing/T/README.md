@@ -11197,6 +11197,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Forest of Black Eden | 348146 | [348146-the-forest-of-black-eden.json](./348146-the-forest-of-black-eden.json) |
 | The Forest of Conx | 258056 | [258056-the-forest-of-conx.json](./258056-the-forest-of-conx.json) |
 | The Forest of Doom | 231461 | [231461-the-forest-of-doom.json](./231461-the-forest-of-doom.json) |
+| The Forest of Doom | 413231 | [413231-the-forest-of-doom.json](./413231-the-forest-of-doom.json) |
 | The Forest of Drizzling Rain | 214209 | [214209-the-forest-of-drizzling-rain.json](./214209-the-forest-of-drizzling-rain.json) |
 | The Forest of Love | 207455 | [207455-the-forest-of-love.json](./207455-the-forest-of-love.json) |
 | The Forest of Noise | 362798 | [362798-the-forest-of-noise.json](./362798-the-forest-of-noise.json) |
@@ -28857,6 +28858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom Clancy's The Division 2: Fang Pack | 408900 | [408900-tom-clancys-the-division-2-fang-pack.json](./408900-tom-clancys-the-division-2-fang-pack.json) |
 | Tom Clancy's The Division 2: Gold Edition | 112648 | [112648-tom-clancys-the-division-2-gold-edition.json](./112648-tom-clancys-the-division-2-gold-edition.json) |
 | Tom Clancy's The Division 2: Gold Steelbook Edition | 79862 | [79862-tom-clancys-the-division-2-gold-steelbook-edition.json](./79862-tom-clancys-the-division-2-gold-steelbook-edition.json) |
+| Tom Clancy's The Division 2: Into the Dark | 412802 | [412802-tom-clancys-the-division-2-into-the-dark.json](./412802-tom-clancys-the-division-2-into-the-dark.json) |
 | Tom Clancy’s The Division 2: Into the Dark Bundle | 408897 | [408897-tom-clancy-s-the-division-2-into-the-dark-bundle.json](./408897-tom-clancy-s-the-division-2-into-the-dark-bundle.json) |
 | Tom Clancy's The Division 2: Limited Edition | 134236 | [134236-tom-clancys-the-division-2-limited-edition.json](./134236-tom-clancys-the-division-2-limited-edition.json) |
 | Tom Clancy's The Division 2: New York DLC Bundle | 377722 | [377722-tom-clancys-the-division-2-new-york-dlc-bundle.json](./377722-tom-clancys-the-division-2-new-york-dlc-bundle.json) |
