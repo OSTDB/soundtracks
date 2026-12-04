@@ -9259,6 +9259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Theft Auto: The Trilogy - The Definitive Edition | 53070 | [53070-grand-theft-auto-the-trilogy-the-definitive-edition.json](./53070-grand-theft-auto-the-trilogy-the-definitive-edition.json) |
 | Grand Theft Auto: Torcidas | 358395 | [358395-grand-theft-auto-torcidas.json](./358395-grand-theft-auto-torcidas.json) |
 | Grand Theft Auto: Underground | 126178 | [126178-grand-theft-auto-underground.json](./126178-grand-theft-auto-underground.json) |
+| Grand Theft Auto: Vasya Gorod | 400034 | [400034-grand-theft-auto-vasya-gorod.json](./400034-grand-theft-auto-vasya-gorod.json) |
 | Grand Theft Auto: Vice City | 215550 | [215550-grand-theft-auto-vice-city.json](./215550-grand-theft-auto-vice-city.json) |
 | Grand Theft Auto: Vice City - 10th Anniversary Edition | 215549 | [215549-grand-theft-auto-vice-city-10th-anniversary-edition.json](./215549-grand-theft-auto-vice-city-10th-anniversary-edition.json) |
 | Grand Theft Auto: Vice City - The Definitive Edition | 178125 | [178125-grand-theft-auto-vice-city-the-definitive-edition.json](./178125-grand-theft-auto-vice-city-the-definitive-edition.json) |
