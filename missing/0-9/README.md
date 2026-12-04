@@ -1859,7 +1859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 Minutes 16 Seconds | 367672 | [367672-2-minutes-16-seconds.json](./367672-2-minutes-16-seconds.json) |
 | 2 Minutes in Space | 311679 | [311679-2-minutes-in-space.json](./311679-2-minutes-in-space.json) |
 | 2 Minutes to Die | 358081 | [358081-2-minutes-to-die.json](./358081-2-minutes-to-die.json) |
-| 2 Ninjas 1 Cup | 29898 | [29898-2-ninjas-1-cup.json](./29898-2-ninjas-1-cup.json) |
 | 2 of Me | 221177 | [221177-2-of-me.json](./221177-2-of-me.json) |
 | 2 on 2 Open Ice Challenge | 39657 | [39657-2-on-2-open-ice-challenge.json](./39657-2-on-2-open-ice-challenge.json) |
 | 2 Pak Special | 97513 | [97513-2-pak-special.json](./97513-2-pak-special.json) |
@@ -3366,7 +3365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4X4 Progress: Civilization Pack III | 377388 | [377388-4x4-progress-civilization-pack-iii.json](./377388-4x4-progress-civilization-pack-iii.json) |
 | 4X4 Progress: Civilization Pack IV | 377389 | [377389-4x4-progress-civilization-pack-iv.json](./377389-4x4-progress-civilization-pack-iv.json) |
 | 4x4 Real Off Road | 255763 | [255763-4x4-real-off-road.json](./255763-4x4-real-off-road.json) |
-| 4x4 Road Race | 29556 | [29556-4x4-road-race.json](./29556-4x4-road-race.json) |
 | 4x4 Russian SUVs Off-Road | 348958 | [348958-4x4-russian-suvs-off-road.json](./348958-4x4-russian-suvs-off-road.json) |
 | 4x4 Truck Offroad Car Driver | 356525 | [356525-4x4-truck-offroad-car-driver.json](./356525-4x4-truck-offroad-car-driver.json) |
 | 4xM | 269841 | [269841-4xm.json](./269841-4xm.json) |
