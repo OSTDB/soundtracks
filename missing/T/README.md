@@ -9771,6 +9771,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dope Game: Android Edition | 109202 | [109202-the-dope-game-android-edition.json](./109202-the-dope-game-android-edition.json) |
 | The Dope Game: Dope Fiend Edition | 53726 | [53726-the-dope-game-dope-fiend-edition.json](./53726-the-dope-game-dope-fiend-edition.json) |
 | The Doppel | 372705 | [372705-the-doppel.json](./372705-the-doppel.json) |
+| The Dorm Room Shelf | 432633 | [432633-the-dorm-room-shelf.json](./432633-the-dorm-room-shelf.json) |
 | The Dormant Knight | 190356 | [190356-the-dormant-knight.json](./190356-the-dormant-knight.json) |
 | The Dot | 226205 | [226205-the-dot.json](./226205-the-dot.json) |
 | The Double | 394086 | [394086-the-double.json](./394086-the-double.json) |
@@ -12951,6 +12952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Inn | 133384 | [133384-the-inn.json](./133384-the-inn.json) |
 | The Inn at Nightfall | 279840 | [279840-the-inn-at-nightfall.json](./279840-the-inn-at-nightfall.json) |
 | The Inn Between | 183091 | [183091-the-inn-between.json](./183091-the-inn-between.json) |
+| The Inn Guard | 432648 | [432648-the-inn-guard.json](./432648-the-inn-guard.json) |
 | The Inn-Sanity | 279266 | [279266-the-inn-sanity.json](./279266-the-inn-sanity.json) |
 | The Inner Darkness | 27919 | [27919-the-inner-darkness.json](./27919-the-inner-darkness.json) |
 | The Inner Demons | 262785 | [262785-the-inner-demons.json](./262785-the-inner-demons.json) |
@@ -16041,6 +16043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Misfortunes of a Nekomimi Catgirl Sorceress | 82914 | [82914-the-misfortunes-of-a-nekomimi-catgirl-sorceress.json](./82914-the-misfortunes-of-a-nekomimi-catgirl-sorceress.json) |
 | The Mishka Effect | 393274 | [393274-the-mishka-effect.json](./393274-the-mishka-effect.json) |
 | The Miskatonic | 59833 | [59833-the-miskatonic.json](./59833-the-miskatonic.json) |
+| The Misprint: One in a Million Words | 432584 | [432584-the-misprint-one-in-a-million-words.json](./432584-the-misprint-one-in-a-million-words.json) |
 | The Misshitsu kara no Dasshutsu 2 | 125774 | [125774-the-misshitsu-kara-no-dasshutsu-2.json](./125774-the-misshitsu-kara-no-dasshutsu-2.json) |
 | The Misshitsu kara no Dasshutsu: Asobi no Tengoku Kumadonaru Bowl-hen | 222034 | [222034-the-misshitsu-kara-no-dasshutsu-asobi-no-tengoku-kumadonaru-bowl-hen.json](./222034-the-misshitsu-kara-no-dasshutsu-asobi-no-tengoku-kumadonaru-bowl-hen.json) |
 | The Misshitsu kara no Dasshutsu: Celeb na Goutei-hen | 222045 | [222045-the-misshitsu-kara-no-dasshutsu-celeb-na-goutei-hen.json](./222045-the-misshitsu-kara-no-dasshutsu-celeb-na-goutei-hen.json) |
@@ -22622,6 +22625,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Theology | 128956 | [128956-theology.json](./128956-theology.json) |
 | Theomachia | 187428 | [187428-theomachia.json](./187428-theomachia.json) |
 | Theomachiae | 172159 | [172159-theomachiae.json](./172159-theomachiae.json) |
+| Theophobia | 432614 | [432614-theophobia.json](./432614-theophobia.json) |
 | Theorem | 96968 | [96968-theorem.json](./96968-theorem.json) |
 | Theoria: A God Simulator | 421137 | [421137-theoria-a-god-simulator.json](./421137-theoria-a-god-simulator.json) |
 | Theorists | 261185 | [261185-theorists.json](./261185-theorists.json) |
@@ -24315,6 +24319,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Up Bukkos! | 432683 | [432683-tidy-up-bukkos.json](./432683-tidy-up-bukkos.json) |
 | Tidy Up History | 412000 | [412000-tidy-up-history.json](./412000-tidy-up-history.json) |
 | Tidy Up Ltd. | 431140 | [431140-tidy-up-ltd.json](./431140-tidy-up-ltd.json) |
+| Tidy Up the Ark | 432617 | [432617-tidy-up-the-ark.json](./432617-tidy-up-the-ark.json) |
 | Tidy up the Backrooms | 420916 | [420916-tidy-up-the-backrooms.json](./420916-tidy-up-the-backrooms.json) |
 | Tidy Up the Backrooms | 419519 | [419519-tidy-up-the-backrooms.json](./419519-tidy-up-the-backrooms.json) |
 | Tidy Up the Chocolate Factory | 431395 | [431395-tidy-up-the-chocolate-factory.json](./431395-tidy-up-the-chocolate-factory.json) |
@@ -27689,6 +27694,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Titus: Politics is not a game | 223618 | [223618-titus-politics-is-not-a-game.json](./223618-titus-politics-is-not-a-game.json) |
 | Tivick'ing! Chronicles | 220698 | [220698-tivicking-chronicles.json](./220698-tivicking-chronicles.json) |
 | Tivits: Math Game | 108967 | [108967-tivits-math-game.json](./108967-tivits-math-game.json) |
+| tix.tax | 432611 | [432611-tix-tax.json](./432611-tix-tax.json) |
 | TIZ: Tokyo Insect Zoo | 148436 | [148436-tiz-tokyo-insect-zoo.json](./148436-tiz-tokyo-insect-zoo.json) |
 | Tizahl's Quest | 152738 | [152738-tizahls-quest.json](./152738-tizahls-quest.json) |
 | Tizi Airport | 299219 | [299219-tizi-airport.json](./299219-tizi-airport.json) |
@@ -36029,6 +36035,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trireme Commander | 81738 | [81738-trireme-commander.json](./81738-trireme-commander.json) |
 | Tris | 69769 | [69769-tris.json](./69769-tris.json) |
 | Trisector | 62382 | [62382-trisector.json](./62382-trisector.json) |
+| Trisfera | 432592 | [432592-trisfera.json](./432592-trisfera.json) |
 | Trishu-Drift | 256930 | [256930-trishu-drift.json](./256930-trishu-drift.json) |
 | Trisker | 130647 | [130647-trisker.json](./130647-trisker.json) |
 | Trism | 29043 | [29043-trism.json](./29043-trism.json) |
@@ -36082,6 +36089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia Deal | 288551 | [288551-trivia-deal.json](./288551-trivia-deal.json) |
 | Trivia Fantasy | 370767 | [370767-trivia-fantasy.json](./370767-trivia-fantasy.json) |
 | Trivia for Dummies | 187456 | [187456-trivia-for-dummies.json](./187456-trivia-for-dummies.json) |
+| Trivia for You | 432670 | [432670-trivia-for-you.json](./432670-trivia-for-you.json) |
 | Trivia Genius | 358215 | [358215-trivia-genius.json](./358215-trivia-genius.json) |
 | Trivia Live | 229420 | [229420-trivia-live.json](./229420-trivia-live.json) |
 | Trivia Machine | 53956 | [53956-trivia-machine.json](./53956-trivia-machine.json) |
@@ -37906,6 +37914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turtle Rush | 122368 | [122368-turtle-rush.json](./122368-turtle-rush.json) |
 | Turtle Rush | 254386 | [254386-turtle-rush.json](./254386-turtle-rush.json) |
 | Turtle Ship | 38554 | [38554-turtle-ship.json](./38554-turtle-ship.json) |
+| Turtle Soup | 432629 | [432629-turtle-soup.json](./432629-turtle-soup.json) |
 | Turtle Swing | 104285 | [104285-turtle-swing.json](./104285-turtle-swing.json) |
 | Turtle Tale | 79280 | [79280-turtle-tale.json](./79280-turtle-tale.json) |
 | Turtle VR | 128448 | [128448-turtle-vr.json](./128448-turtle-vr.json) |
