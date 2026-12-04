@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,030" src="https://img.shields.io/badge/soundtracks-4%2C030-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,547" src="https://img.shields.io/badge/games-3%2C547-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 368,881" src="https://img.shields.io/badge/missing-368%2C881-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,155" src="https://img.shields.io/badge/missing-369%2C155-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lily-of-the-valley"><img src="https://i.scdn.co/image/ab67616d0000b2736624a15e4de363a16391cf16" width="120" height="120" alt="" /></a><br /><sub><b>Lily of the Valley</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nightmare-boy"><img src="https://i.scdn.co/image/ab67616d0000b27391215528139b154541d3f756" width="120" height="120" alt="" /></a><br /><sub><b>Nightmare Boy</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cthon"><img src="https://i.scdn.co/image/ab67616d0000b273ef3ac94011cb5f1e567e3649" width="120" height="120" alt="" /></a><br /><sub><b>Cthon</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blind-love"><img src="https://i.scdn.co/image/ab67616d0000b273ce76ecc1403f2501d7865956" width="120" height="120" alt="" /></a><br /><sub><b>Blind Love</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bedfellows-frenzy"><img src="https://i.scdn.co/image/ab67616d0000b2733b1dd022f75c808a74b8e5aa" width="120" height="120" alt="" /></a><br /><sub><b>Bedfellows Frenzy</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/3d-arcade-fishing"><img src="https://i.scdn.co/image/ab67616d0000b2739f76850a300b3cdb3ea20e37" width="120" height="120" alt="" /></a><br /><sub><b>3D Arcade Fishing</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ancient-frontier"><img src="https://i.scdn.co/image/ab67616d0000b273664c9dff17150bfde1f20945" width="120" height="120" alt="" /></a><br /><sub><b>Ancient Frontier</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ancient-frontier"><img src="https://i.scdn.co/image/ab67616d0000b273664c9dff17150bfde1f20945" width="120" height="120" alt="" /></a><br /><sub><b>Ancient Frontier</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oh-no-bugs"><img src="https://i.scdn.co/image/ab67616d0000b27314a221edcfb9a3ca2d50cc65" width="120" height="120" alt="" /></a><br /><sub><b>Oh No! Bugs!</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gebubs-adventure"><img src="https://i.scdn.co/image/ab67616d0000b2731fd72ed683f57feeb8861e0a" width="120" height="120" alt="" /></a><br /><sub><b>Gebub's Adventure</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/black-sand-drift"><img src="https://i.scdn.co/image/ab67616d0000b2736063b80e21f597cd3764a743" width="120" height="120" alt="" /></a><br /><sub><b>Black Sand Drift</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/patterna"><img src="https://i.scdn.co/image/ab67616d0000b273f0d625c9ad71604c1d8adb94" width="120" height="120" alt="" /></a><br /><sub><b>Patterna</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-cooking-game"><img src="https://i.scdn.co/image/ab67616d0000b273e927ef99af7036592adc7dca" width="120" height="120" alt="" /></a><br /><sub><b>The Cooking Game</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/quell-zen"><img src="https://i.scdn.co/image/ab67616d0000b27383dab44c085e0f81bac92c97" width="120" height="120" alt="" /></a><br /><sub><b>Quell Zen</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (368,881 games).
+More in **[missing/](missing/README.md)** (369,155 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,030 soundtracks &middot; last updated 2026-12-04T16:05:50.416Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,030 soundtracks &middot; last updated 2026-12-04T18:41:10.061Z</sub>
