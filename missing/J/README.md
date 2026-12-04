@@ -1823,6 +1823,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jiangshi x Daoshi: Episode III - Lady Hexers | 170576 | [170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json](./170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json) |
 | Jianling: The Chosen Soul | 327519 | [327519-jianling-the-chosen-soul.json](./327519-jianling-the-chosen-soul.json) |
 | JianLong Mountain in Chongzuo City | 377041 | [377041-jianlong-mountain-in-chongzuo-city.json](./377041-jianlong-mountain-in-chongzuo-city.json) |
+| Jiànpán Xiá | 399176 | [399176-jianpan-xia.json](./399176-jianpan-xia.json) |
 | Jiànxí Sǐshén | 374622 | [374622-jianxi-sishen.json](./374622-jianxi-sishen.json) |
 | Jiànxiá Qíngyuán Èr | 350553 | [350553-jianxia-qingyuan-er.json](./350553-jianxia-qingyuan-er.json) |
 | Jiànxiá Tú | 157674 | [157674-jianxia-tu.json](./157674-jianxia-tu.json) |
