@@ -2077,6 +2077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eins Ring | 204319 | [204319-eins-ring.json](./204319-eins-ring.json) |
 | Einstein | 92731 | [92731-einstein.json](./92731-einstein.json) |
 | Einstein Riddle Island Puzzle | 388272 | [388272-einstein-riddle-island-puzzle.json](./388272-einstein-riddle-island-puzzle.json) |
+| Einstein Touch Sudoku | 413262 | [413262-einstein-touch-sudoku.json](./413262-einstein-touch-sudoku.json) |
 | Einstein Yori Ai wo Komete | 425032 | [425032-einstein-yori-ai-wo-komete.json](./425032-einstein-yori-ai-wo-komete.json) |
 | Einstein Yori Ai wo Komete: Apollo Crisis | 425037 | [425037-einstein-yori-ai-wo-komete-apollo-crisis.json](./425037-einstein-yori-ai-wo-komete-apollo-crisis.json) |
 | Einstein Yori Ai wo Komete: Deluxe Limited Edition | 425034 | [425034-einstein-yori-ai-wo-komete-deluxe-limited-edition.json](./425034-einstein-yori-ai-wo-komete-deluxe-limited-edition.json) |
@@ -2523,6 +2524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electronic Football | 225531 | [225531-electronic-football.json](./225531-electronic-football.json) |
 | Electronic Hand-Held Connect Four | 233610 | [233610-electronic-hand-held-connect-four.json](./233610-electronic-hand-held-connect-four.json) |
 | Electronic Hand-Held Monopoly | 233988 | [233988-electronic-hand-held-monopoly.json](./233988-electronic-hand-held-monopoly.json) |
+| Electronic Hand-Held Yahtzee | 411600 | [411600-electronic-hand-held-yahtzee.json](./411600-electronic-hand-held-yahtzee.json) |
 | Electronic Hockey | 245498 | [245498-electronic-hockey.json](./245498-electronic-hockey.json) |
 | Electronic Hockey 2 | 245497 | [245497-electronic-hockey-2.json](./245497-electronic-hockey-2.json) |
 | Electronic Market Simulator | 312456 | [312456-electronic-market-simulator.json](./312456-electronic-market-simulator.json) |
