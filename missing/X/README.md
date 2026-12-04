@@ -725,7 +725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenon Racer | 110585 | [110585-xenon-racer.json](./110585-xenon-racer.json) |
 | Xenon Ranger | 60608 | [60608-xenon-ranger.json](./60608-xenon-ranger.json) |
 | Xenon Runner | 247443 | [247443-xenon-runner.json](./247443-xenon-runner.json) |
-| Xenon Valkyrie | 29949 | [29949-xenon-valkyrie.json](./29949-xenon-valkyrie.json) |
 | Xenon: Mugen no Shitai | 65259 | [65259-xenon-mugen-no-shitai.json](./65259-xenon-mugen-no-shitai.json) |
 | Xenonauts | 8508 | [8508-xenonauts.json](./8508-xenonauts.json) |
 | Xenopathy | 183043 | [183043-xenopathy.json](./183043-xenopathy.json) |
@@ -978,7 +977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Survivors | 382876 | [382876-xmas-survivors.json](./382876-xmas-survivors.json) |
 | XMas Toy Merge | 279982 | [279982-xmas-toy-merge.json](./279982-xmas-toy-merge.json) |
 | Xmas Tripeaks | 95661 | [95661-xmas-tripeaks.json](./95661-xmas-tripeaks.json) |
-| Xmas Zombie Rampage | 30079 | [30079-xmas-zombie-rampage.json](./30079-xmas-zombie-rampage.json) |
 | Xmas Zombie Rampage 2 | 81802 | [81802-xmas-zombie-rampage-2.json](./81802-xmas-zombie-rampage-2.json) |
 | Xmas, Super Puzzles Dream | 358013 | [358013-xmas-super-puzzles-dream.json](./358013-xmas-super-puzzles-dream.json) |
 | Xmasss Terror | 184503 | [184503-xmasss-terror.json](./184503-xmasss-terror.json) |
