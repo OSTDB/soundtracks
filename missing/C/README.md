@@ -26,6 +26,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | C-War 2 | 119010 | [119010-c-war-2.json](./119010-c-war-2.json) |
 | C-Wars | 16658 | [16658-c-wars.json](./16658-c-wars.json) |
 | C: The Contra Adventure | 45010 | [45010-c-the-contra-adventure.json](./45010-c-the-contra-adventure.json) |
+| C:\For\Ever | 404185 | [404185-c-for-ever.json](./404185-c-for-ever.json) |
 | C.A.G.E. | 414376 | [414376-c-a-g-e.json](./414376-c-a-g-e.json) |
 | C.A.L.O.R.I.E.S. 9000 | 183492 | [183492-c-a-l-o-r-i-e-s-9000.json](./183492-c-a-l-o-r-i-e-s-9000.json) |
 | C.A.P.I | 307422 | [307422-c-a-p-i.json](./307422-c-a-p-i.json) |
@@ -1431,6 +1432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Can Your Pet | 215086 | [215086-can-your-pet.json](./215086-can-your-pet.json) |
 | Can Your Pet 2: Returns | 240842 | [240842-can-your-pet-2-returns.json](./240842-can-your-pet-2-returns.json) |
 | Can Your Talking? | 248269 | [248269-can-your-talking.json](./248269-can-your-talking.json) |
+| Can-Am | 409109 | [409109-can-am.json](./409109-can-am.json) |
 | Can't Be Touched | 252892 | [252892-cant-be-touched.json](./252892-cant-be-touched.json) |
 | Can't buy me love! | 363940 | [363940-cant-buy-me-love.json](./363940-cant-buy-me-love.json) |
 | Can't Drive This | 27097 | [27097-cant-drive-this.json](./27097-cant-drive-this.json) |
@@ -6517,6 +6519,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chained Cucumber | 270541 | [270541-chained-cucumber.json](./270541-chained-cucumber.json) |
 | Chained Drivers | 417890 | [417890-chained-drivers.json](./417890-chained-drivers.json) |
 | Chained Echoes: Ashes of Elrant | 324936 | [324936-chained-echoes-ashes-of-elrant.json](./324936-chained-echoes-ashes-of-elrant.json) |
+| Chained Echoes: Complete Edition | 408410 | [408410-chained-echoes-complete-edition.json](./408410-chained-echoes-complete-edition.json) |
 | Chained Heroes | 322435 | [322435-chained-heroes.json](./322435-chained-heroes.json) |
 | Chained Horror Experiences | 258980 | [258980-chained-horror-experiences.json](./258980-chained-horror-experiences.json) |
 | Chained in Hell | 322434 | [322434-chained-in-hell.json](./322434-chained-in-hell.json) |
@@ -6738,6 +6741,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Champion of Turnabouts | 306618 | [306618-champion-of-turnabouts.json](./306618-champion-of-turnabouts.json) |
 | Champion of Venus | 196636 | [196636-champion-of-venus.json](./196636-champion-of-venus.json) |
 | Champion of Venus: Tayla's Big Adventure | 277752 | [277752-champion-of-venus-taylas-big-adventure.json](./277752-champion-of-venus-taylas-big-adventure.json) |
+| Champion Ping-Pong | 408461 | [408461-champion-ping-pong.json](./408461-champion-ping-pong.json) |
 | Champion Pro Wrestling | 6090 | [6090-champion-pro-wrestling.json](./6090-champion-pro-wrestling.json) |
 | Champion ProWres Special | 125978 | [125978-champion-prowres-special.json](./125978-champion-prowres-special.json) |
 | Champion Road | 277454 | [277454-champion-road.json](./277454-champion-road.json) |
@@ -7485,6 +7489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Checkers | 11151 | [11151-checkers.json](./11151-checkers.json) |
 | Checkers | 131515 | [131515-checkers.json](./131515-checkers.json) |
 | Checkers | 172406 | [172406-checkers.json](./172406-checkers.json) |
+| Checkers | 409111 | [409111-checkers.json](./409111-checkers.json) |
 | Checkers | 88367 | [88367-checkers.json](./88367-checkers.json) |
 | Checkers & Pawns | 368211 | [368211-checkers-and-pawns.json](./368211-checkers-and-pawns.json) |
 | Checkers 3D | 146515 | [146515-checkers-3d.json](./146515-checkers-3d.json) |
@@ -8419,6 +8424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicory: A Colorful Tale | 117266 | [117266-chicory-a-colorful-tale.json](./117266-chicory-a-colorful-tale.json) |
 | ChicScape | 152777 | [152777-chicscape.json](./152777-chicscape.json) |
 | Chiebura | 130585 | [130585-chiebura.json](./130585-chiebura.json) |
+| Chief | 409145 | [409145-chief.json](./409145-chief.json) |
 | Chief Almighty | 231959 | [231959-chief-almighty.json](./231959-chief-almighty.json) |
 | Chief Bubble Officer | 413163 | [413163-chief-bubble-officer.json](./413163-chief-bubble-officer.json) |
 | Chief Cenab: Şahmaran | 391347 | [391347-chief-cenab-sahmaran.json](./391347-chief-cenab-sahmaran.json) |
@@ -9075,6 +9081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chompy Chomp Chomp Party | 223508 | [223508-chompy-chomp-chomp-party.json](./223508-chompy-chomp-chomp-party.json) |
 | Chompy Chomp Chomp Party | 58675 | [58675-chompy-chomp-chomp-party.json](./58675-chompy-chomp-chomp-party.json) |
 | Chompy Party | 416515 | [416515-chompy-party.json](./416515-chompy-party.json) |
+| Chompy the Great | 407068 | [407068-chompy-the-great.json](./407068-chompy-the-great.json) |
 | Chompy: The Greedy Crocodile | 138626 | [138626-chompy-the-greedy-crocodile.json](./138626-chompy-the-greedy-crocodile.json) |
 | Chondriatic | 258572 | [258572-chondriatic.json](./258572-chondriatic.json) |
 | Chóngshēng Zhànshì | 158537 | [158537-chongsheng-zhanshi.json](./158537-chongsheng-zhanshi.json) |
@@ -9339,6 +9346,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chousoku Shoujo: Hypersonic Speed Girl - Over the Speedz | 204785 | [204785-chousoku-shoujo-hypersonic-speed-girl-over-the-speedz.json](./204785-chousoku-shoujo-hypersonic-speed-girl-over-the-speedz.json) |
 | Chousoku Spinner | 66073 | [66073-chousoku-spinner.json](./66073-chousoku-spinner.json) |
 | Chowder: Bookin' Cook | 318111 | [318111-chowder-bookin-cook.json](./318111-chowder-bookin-cook.json) |
+| Chowder: Give Trees a Chance | 407316 | [407316-chowder-give-trees-a-chance.json](./407316-chowder-give-trees-a-chance.json) |
 | Chowder: Rump-A-Thump | 194844 | [194844-chowder-rump-a-thump.json](./194844-chowder-rump-a-thump.json) |
 | Chowderchu | 33815 | [33815-chowderchu.json](./33815-chowderchu.json) |
 | Chowdertwo | 29644 | [29644-chowdertwo.json](./29644-chowdertwo.json) |
@@ -14964,12 +14972,16 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command & Conquer Remastered Collection | 112104 | [112104-command-and-conquer-remastered-collection.json](./112104-command-and-conquer-remastered-collection.json) |
 | Command & Conquer Remastered Collection: 25th Anniversary Edition | 404115 | [404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json](./404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json) |
 | Command & Conquer Remastered Collection: Special Edition | 404116 | [404116-command-and-conquer-remastered-collection-special-edition.json](./404116-command-and-conquer-remastered-collection-special-edition.json) |
+| Command & Conquer: Attack Copter | 404183 | [404183-command-and-conquer-attack-copter.json](./404183-command-and-conquer-attack-copter.json) |
+| Command & Conquer: Collected | 404193 | [404193-command-and-conquer-collected.json](./404193-command-and-conquer-collected.json) |
 | Command & Conquer: Commemorative Edition | 403047 | [403047-command-and-conquer-commemorative-edition.json](./403047-command-and-conquer-commemorative-edition.json) |
+| Command & Conquer: Generals - Combat Cards | 404188 | [404188-command-and-conquer-generals-combat-cards.json](./404188-command-and-conquer-generals-combat-cards.json) |
 | Command & Conquer: Generals - Deluxe Edition | 87190 | [87190-command-and-conquer-generals-deluxe-edition.json](./87190-command-and-conquer-generals-deluxe-edition.json) |
 | Command & Conquer: Generals - Zero Hour | 650 | [650-command-and-conquer-generals-zero-hour.json](./650-command-and-conquer-generals-zero-hour.json) |
 | Command & Conquer: Generals Evolution | 268711 | [268711-command-and-conquer-generals-evolution.json](./268711-command-and-conquer-generals-evolution.json) |
 | Command & Conquer: Legions | 256912 | [256912-command-and-conquer-legions.json](./256912-command-and-conquer-legions.json) |
 | Command & Conquer: Legions - Season Red Alert | 314404 | [314404-command-and-conquer-legions-season-red-alert.json](./314404-command-and-conquer-legions-season-red-alert.json) |
+| Command & Conquer: Mania Pack | 404199 | [404199-command-and-conquer-mania-pack.json](./404199-command-and-conquer-mania-pack.json) |
 | Command & Conquer: Mission CD - Gegenangriff - Limited Edition | 403845 | [403845-command-and-conquer-mission-cd-gegenangriff-limited-edition.json](./403845-command-and-conquer-mission-cd-gegenangriff-limited-edition.json) |
 | Command & Conquer: Red Alert - Counterstrike | 676 | [676-command-and-conquer-red-alert-counterstrike.json](./676-command-and-conquer-red-alert-counterstrike.json) |
 | Command & Conquer: Red Alert - Retaliation | 18785 | [18785-command-and-conquer-red-alert-retaliation.json](./18785-command-and-conquer-red-alert-retaliation.json) |
@@ -15220,7 +15232,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commuter Connector | 179440 | [179440-commuter-connector.json](./179440-commuter-connector.json) |
 | Commuting | 185325 | [185325-commuting.json](./185325-commuting.json) |
 | Comp IV | 245533 | [245533-comp-iv.json](./245533-comp-iv.json) |
+| Compact Cyber Arcade: Cars | 407191 | [407191-compact-cyber-arcade-cars.json](./407191-compact-cyber-arcade-cars.json) |
 | Compact Cyber Arcade: Disney Frozen Elsa | 246551 | [246551-compact-cyber-arcade-disney-frozen-elsa.json](./246551-compact-cyber-arcade-disney-frozen-elsa.json) |
+| Compact Cyber Arcade: Paw Patrol | 407165 | [407165-compact-cyber-arcade-paw-patrol.json](./407165-compact-cyber-arcade-paw-patrol.json) |
+| Compact Cyber Arcade: PJ Masks | 407301 | [407301-compact-cyber-arcade-pj-masks.json](./407301-compact-cyber-arcade-pj-masks.json) |
+| Compact Cyber Arcade: Star Wars Rebels | 407719 | [407719-compact-cyber-arcade-star-wars-rebels.json](./407719-compact-cyber-arcade-star-wars-rebels.json) |
 | Compact Cyber Arcade: Ultimate Spider-Man | 277799 | [277799-compact-cyber-arcade-ultimate-spider-man.json](./277799-compact-cyber-arcade-ultimate-spider-man.json) |
 | Compact Plasma Gears | 430418 | [430418-compact-plasma-gears.json](./430418-compact-plasma-gears.json) |
 | Compacted | 427241 | [427241-compacted.json](./427241-compacted.json) |
@@ -19595,6 +19611,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Open Car | 242198 | [242198-crazy-open-car.json](./242198-crazy-open-car.json) |
 | Crazy Otto | 208322 | [208322-crazy-otto.json](./208322-crazy-otto.json) |
 | Crazy Otto | 32506 | [32506-crazy-otto.json](./32506-crazy-otto.json) |
+| Crazy Over Goo | 407697 | [407697-crazy-over-goo.json](./407697-crazy-over-goo.json) |
 | Crazy Painter | 37219 | [37219-crazy-painter.json](./37219-crazy-painter.json) |
 | Crazy Pancake | 206412 | [206412-crazy-pancake.json](./206412-crazy-pancake.json) |
 | Crazy Penguin Catapult | 93922 | [93922-crazy-penguin-catapult.json](./93922-crazy-penguin-catapult.json) |
