@@ -1560,7 +1560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panoplia: The Full Armor of God | 68205 | [68205-panoplia-the-full-armor-of-god.json](./68205-panoplia-the-full-armor-of-god.json) |
 | Panoptes | 57262 | [57262-panoptes.json](./57262-panoptes.json) |
 | Panoptia | 270959 | [270959-panoptia.json](./270959-panoptia.json) |
-| Panoptic | 30932 | [30932-panoptic.json](./30932-panoptic.json) |
 | Panoptic II | 396152 | [396152-panoptic-ii.json](./396152-panoptic-ii.json) |
 | Panopticon | 371242 | [371242-panopticon.json](./371242-panopticon.json) |
 | Panoptique | 274279 | [274279-panoptique.json](./274279-panoptique.json) |
@@ -10850,7 +10849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plank Road | 202558 | [202558-plank-road.json](./202558-plank-road.json) |
 | Plank! | 105913 | [105913-plank.json](./105913-plank.json) |
 | Planks Wars | 404161 | [404161-planks-wars.json](./404161-planks-wars.json) |
-| Plankton | 30953 | [30953-plankton.json](./30953-plankton.json) |
 | Plankton Gang: Sponge Neighbor | 326701 | [326701-plankton-gang-sponge-neighbor.json](./326701-plankton-gang-sponge-neighbor.json) |
 | planktOs | 36200 | [36200-planktos.json](./36200-planktos.json) |
 | Plannes | 26168 | [26168-plannes.json](./26168-plannes.json) |
