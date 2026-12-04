@@ -10621,6 +10621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy Heroes | 309758 | [309758-holy-heroes.json](./309758-holy-heroes.json) |
 | Holy Horror Mansion | 317593 | [317593-holy-horror-mansion.json](./317593-holy-horror-mansion.json) |
 | Holy Intentions | 369081 | [369081-holy-intentions.json](./369081-holy-intentions.json) |
+| Holy Island | 413148 | [413148-holy-island.json](./413148-holy-island.json) |
 | Holy Journey of Salvation | 249801 | [249801-holy-journey-of-salvation.json](./249801-holy-journey-of-salvation.json) |
 | Holy Justice: Galaxy Outcast | 372442 | [372442-holy-justice-galaxy-outcast.json](./372442-holy-justice-galaxy-outcast.json) |
 | Holy Knight Bitch | 82902 | [82902-holy-knight-bitch.json](./82902-holy-knight-bitch.json) |
@@ -13504,6 +13505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hugo 2 1/2 | 64504 | [64504-hugo-2-1-2.json](./64504-hugo-2-1-2.json) |
 | Hugo 2 in 1 | 94142 | [94142-hugo-2-in-1.json](./94142-hugo-2-in-1.json) |
 | Hugo and the Animals of the Ocean | 286610 | [286610-hugo-and-the-animals-of-the-ocean.json](./286610-hugo-and-the-animals-of-the-ocean.json) |
+| Hugo Classic #1 | 412687 | [412687-hugo-classic-1.json](./412687-hugo-classic-1.json) |
 | Hugo Classic #3 | 391907 | [391907-hugo-classic-3.json](./391907-hugo-classic-3.json) |
 | Hugo Gold | 265969 | [265969-hugo-gold.json](./265969-hugo-gold.json) |
 | Hugo Hound's Vowel Sounds | 285866 | [285866-hugo-hounds-vowel-sounds.json](./285866-hugo-hounds-vowel-sounds.json) |
