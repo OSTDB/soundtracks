@@ -1849,6 +1849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Raid | 147245 | [147245-idle-raid.json](./147245-idle-raid.json) |
 | Idle Raiders: Second Run | 423291 | [423291-idle-raiders-second-run.json](./423291-idle-raiders-second-run.json) |
 | Idle Rat: Island Digger | 390562 | [390562-idle-rat-island-digger.json](./390562-idle-rat-island-digger.json) |
+| Idle Realms: Rise | 432642 | [432642-idle-realms-rise.json](./432642-idle-realms-rise.json) |
 | Idle Realms: The Eternal Spire | 403657 | [403657-idle-realms-the-eternal-spire.json](./403657-idle-realms-the-eternal-spire.json) |
 | Idle Regenerator | 408041 | [408041-idle-regenerator.json](./408041-idle-regenerator.json) |
 | Idle Research | 190065 | [190065-idle-research.json](./190065-idle-research.json) |
@@ -4822,6 +4823,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Initial Drift Online: Car Pack | 243067 | [243067-initial-drift-online-car-pack.json](./243067-initial-drift-online-car-pack.json) |
 | Initial Prospect | 178844 | [178844-initial-prospect.json](./178844-initial-prospect.json) |
 | Initial Unity | 342282 | [342282-initial-unity.json](./342282-initial-unity.json) |
+| Initial Unity Sorcery | 432587 | [432587-initial-unity-sorcery.json](./432587-initial-unity-sorcery.json) |
 | Initial Wave | 176565 | [176565-initial-wave.json](./176565-initial-wave.json) |
 | Initializing Maintenance Run: We're Good to Go. | 187049 | [187049-initializing-maintenance-run-were-good-to-go.json](./187049-initializing-maintenance-run-were-good-to-go.json) |
 | Initiate | 180890 | [180890-initiate.json](./180890-initiate.json) |
