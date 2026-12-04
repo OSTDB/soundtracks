@@ -3526,7 +3526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real-Time General | 251846 | [251846-real-time-general.json](./251846-real-time-general.json) |
 | Real-time Tactical 2D | 162054 | [162054-real-time-tactical-2d.json](./162054-real-time-tactical-2d.json) |
 | Real: Zero | 425515 | [425515-real-zero.json](./425515-real-zero.json) |
-| RealBX VR | 29481 | [29481-realbx-vr.json](./29481-realbx-vr.json) |
 | RealDol | 384336 | [384336-realdol.json](./384336-realdol.json) |
 | RealDoom | 291986 | [291986-realdoom.json](./291986-realdoom.json) |
 | RealEscape | 425978 | [425978-realescape.json](./425978-realescape.json) |
@@ -4275,7 +4274,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red | 194873 | [194873-red.json](./194873-red.json) |
 | Red | 196139 | [196139-red.json](./196139-red.json) |
 | Red | 256661 | [256661-red.json](./256661-red.json) |
-| Red | 29948 | [29948-red.json](./29948-red.json) |
 | Red | 75084 | [75084-red.json](./75084-red.json) |
 | Red & Kiwi: Snow Party | 429313 | [429313-red-and-kiwi-snow-party.json](./429313-red-and-kiwi-snow-party.json) |
 | Red 7 | 175986 | [175986-red-7.json](./175986-red-7.json) |
@@ -12741,7 +12739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ropelike | 76435 | [76435-ropelike.json](./76435-ropelike.json) |
 | Ropeman | 403110 | [403110-ropeman.json](./403110-ropeman.json) |
 | Roperunner | 397525 | [397525-roperunner.json](./397525-roperunner.json) |
-| Ropes and Dragons VR | 29901 | [29901-ropes-and-dragons-vr.json](./29901-ropes-and-dragons-vr.json) |
 | Ropin' Ranch | 279425 | [279425-ropin-ranch.json](./279425-ropin-ranch.json) |
 | Ropoko | 370822 | [370822-ropoko.json](./370822-ropoko.json) |
 | Roppongi Hunters | 202746 | [202746-roppongi-hunters.json](./202746-roppongi-hunters.json) |
@@ -14792,7 +14789,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Russian Anime | 156034 | [156034-russian-anime.json](./156034-russian-anime.json) |
 | Russian AYE Race | 86678 | [86678-russian-aye-race.json](./86678-russian-aye-race.json) |
 | Russian bank - card game | 106568 | [106568-russian-bank-card-game.json](./106568-russian-bank-card-game.json) |
-| Russian Car Driver | 30142 | [30142-russian-car-driver.json](./30142-russian-car-driver.json) |
 | Russian Car Driver: UAZ Hunter | 255752 | [255752-russian-car-driver-uaz-hunter.json](./255752-russian-car-driver-uaz-hunter.json) |
 | Russian Cat Simulator | 340814 | [340814-russian-cat-simulator.json](./340814-russian-cat-simulator.json) |
 | Russian City Sim | 154244 | [154244-russian-city-sim.json](./154244-russian-city-sim.json) |
