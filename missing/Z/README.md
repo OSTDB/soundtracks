@@ -332,7 +332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zanerdin: The Unbound | 391286 | [391286-zanerdin-the-unbound.json](./391286-zanerdin-the-unbound.json) |
 | Zanfium Tower | 173838 | [173838-zanfium-tower.json](./173838-zanfium-tower.json) |
 | Zangeki no Reginleiv | 22965 | [22965-zangeki-no-reginleiv.json](./22965-zangeki-no-reginleiv.json) |
-| Zangeki Warp | 30287 | [30287-zangeki-warp.json](./30287-zangeki-warp.json) |
 | Zango's Shark Adventure | 150708 | [150708-zangos-shark-adventure.json](./150708-zangos-shark-adventure.json) |
 | Zangus | 313249 | [313249-zangus.json](./313249-zangus.json) |
 | Zangyura | 138717 | [138717-zangyura.json](./138717-zangyura.json) |
@@ -1132,7 +1131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Pixel Dawn | 353620 | [353620-zero-pixel-dawn.json](./353620-zero-pixel-dawn.json) |
 | Zero Plan | 161428 | [161428-zero-plan.json](./161428-zero-plan.json) |
 | Zero Players Online | 417097 | [417097-zero-players-online.json](./417097-zero-players-online.json) |
-| Zero Point | 30378 | [30378-zero-point.json](./30378-zero-point.json) |
 | Zero point 2 | 39815 | [39815-zero-point-2.json](./39815-zero-point-2.json) |
 | Zero Point Survivor | 371308 | [371308-zero-point-survivor.json](./371308-zero-point-survivor.json) |
 | Zero Protocol | 289338 | [289338-zero-protocol.json](./289338-zero-protocol.json) |
@@ -1910,7 +1908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Escape: The Driving Dead | 213589 | [213589-zombie-escape-the-driving-dead.json](./213589-zombie-escape-the-driving-dead.json) |
 | Zombie Estate | 66378 | [66378-zombie-estate.json](./66378-zombie-estate.json) |
 | Zombie Estate 2 | 31727 | [31727-zombie-estate-2.json](./31727-zombie-estate-2.json) |
-| Zombie Exodus: Safe Haven | 30783 | [30783-zombie-exodus-safe-haven.json](./30783-zombie-exodus-safe-haven.json) |
 | Zombie Exodus: Safe Haven - Part Four | 388743 | [388743-zombie-exodus-safe-haven-part-four.json](./388743-zombie-exodus-safe-haven-part-four.json) |
 | Zombie Exodus: Safe Haven - Part Three | 192242 | [192242-zombie-exodus-safe-haven-part-three.json](./192242-zombie-exodus-safe-haven-part-three.json) |
 | Zombie Exodus: Safe Haven - Part Two | 171336 | [171336-zombie-exodus-safe-haven-part-two.json](./171336-zombie-exodus-safe-haven-part-two.json) |
@@ -2193,6 +2190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Society Dead Detective: Graves & Secrets | 395070 | [395070-zombie-society-dead-detective-graves-and-secrets.json](./395070-zombie-society-dead-detective-graves-and-secrets.json) |
 | Zombie Society Dead Detective: Murder Case | 395069 | [395069-zombie-society-dead-detective-murder-case.json](./395069-zombie-society-dead-detective-murder-case.json) |
 | Zombie Society Dead Detective: Pumpkin Dead | 395072 | [395072-zombie-society-dead-detective-pumpkin-dead.json](./395072-zombie-society-dead-detective-pumpkin-dead.json) |
+| Zombie Society Dead Detective: Rats in a Hole | 395071 | [395071-zombie-society-dead-detective-rats-in-a-hole.json](./395071-zombie-society-dead-detective-rats-in-a-hole.json) |
 | Zombie Society Dead Detective: Roving Eyes | 395068 | [395068-zombie-society-dead-detective-roving-eyes.json](./395068-zombie-society-dead-detective-roving-eyes.json) |
 | Zombie Society Dead Detective: Walls can Bleed | 95954 | [95954-zombie-society-dead-detective-walls-can-bleed.json](./95954-zombie-society-dead-detective-walls-can-bleed.json) |
 | Zombie Society: Dead Detective | 28019 | [28019-zombie-society-dead-detective.json](./28019-zombie-society-dead-detective.json) |
