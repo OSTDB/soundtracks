@@ -3318,6 +3318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barty's Adventure | 379941 | [379941-bartys-adventure.json](./379941-bartys-adventure.json) |
 | Baru and the Spirit Prince | 29984 | [29984-baru-and-the-spirit-prince.json](./29984-baru-and-the-spirit-prince.json) |
 | Barunba | 42087 | [42087-barunba.json](./42087-barunba.json) |
+| Baruusa no Fukushuu | 397608 | [397608-baruusa-no-fukushuu.json](./397608-baruusa-no-fukushuu.json) |
 | Baryoland | 269483 | [269483-baryoland.json](./269483-baryoland.json) |
 | Baryon | 39915 | [39915-baryon.json](./39915-baryon.json) |
 | BAS | 287363 | [287363-bas.json](./287363-bas.json) |
@@ -10130,6 +10131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bivoj | 232263 | [232263-bivoj.json](./232263-bivoj.json) |
 | Biwar: Legend of Dragon Slayer | 204713 | [204713-biwar-legend-of-dragon-slayer.json](./204713-biwar-legend-of-dragon-slayer.json) |
 | Biwenger | 146361 | [146361-biwenger.json](./146361-biwenger.json) |
+| Bìwú Lóu Gùmèng | 396355 | [396355-biwu-lou-gumeng.json](./396355-biwu-lou-gumeng.json) |
 | Biyoushi Debut Monogatari: Top Sutairisuto wo Mezasou! | 222546 | [222546-biyoushi-debut-monogatari-top-sutairisuto-wo-mezasou.json](./222546-biyoushi-debut-monogatari-top-sutairisuto-wo-mezasou.json) |
 | Biz Builder Delux | 147773 | [147773-biz-builder-delux.json](./147773-biz-builder-delux.json) |
 | Biz Nouryoku DS Series: Wagokoro no Moto | 269723 | [269723-biz-nouryoku-ds-series-wagokoro-no-moto.json](./269723-biz-nouryoku-ds-series-wagokoro-no-moto.json) |
@@ -13871,6 +13873,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bobbies Evolution | 346850 | [346850-bobbies-evolution.json](./346850-bobbies-evolution.json) |
 | Bobbin's Quest | 67985 | [67985-bobbins-quest.json](./67985-bobbins-quest.json) |
 | Bobble Bash | 265657 | [265657-bobble-bash.json](./265657-bobble-bash.json) |
+| Bobble Bots Bustle! | 397670 | [397670-bobble-bots-bustle.json](./397670-bobble-bots-bustle.json) |
 | Bobble Bunch: Ultimate Pet Adventure | 236994 | [236994-bobble-bunch-ultimate-pet-adventure.json](./236994-bobble-bunch-ultimate-pet-adventure.json) |
 | Bobble League | 254430 | [254430-bobble-league.json](./254430-bobble-league.json) |
 | Bobble Shop Simulator | 386240 | [386240-bobble-shop-simulator.json](./386240-bobble-shop-simulator.json) |
@@ -20166,6 +20169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bundle: Monster Dynamite + Ultimate Runner | 330432 | [330432-bundle-monster-dynamite-ultimate-runner.json](./330432-bundle-monster-dynamite-ultimate-runner.json) |
 | Bunflower | 205014 | [205014-bunflower.json](./205014-bunflower.json) |
 | Bung Ball | 252808 | [252808-bung-ball.json](./252808-bung-ball.json) |
+| Bungee Bear | 397444 | [397444-bungee-bear.json](./397444-bungee-bear.json) |
 | Bungee Ferret Tossing | 334421 | [334421-bungee-ferret-tossing.json](./334421-bungee-ferret-tossing.json) |
 | Bungee Jumping Simulator | 10066 | [10066-bungee-jumping-simulator.json](./10066-bungee-jumping-simulator.json) |
 | Bungee Run | 295472 | [295472-bungee-run.json](./295472-bungee-run.json) |
