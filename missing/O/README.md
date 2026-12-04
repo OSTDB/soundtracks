@@ -1860,7 +1860,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Olympic Summer Games: Atlanta '96 | 43735 | [43735-olympic-summer-games-atlanta-96.json](./43735-olympic-summer-games-atlanta-96.json) |
 | Olympic Table Tennis | 142530 | [142530-olympic-table-tennis.json](./142530-olympic-table-tennis.json) |
 | Olympic Team | 83713 | [83713-olympic-team.json](./83713-olympic-team.json) |
+| Olympic Tennis | 408565 | [408565-olympic-tennis.json](./408565-olympic-tennis.json) |
 | Olympic Trials | 71184 | [71184-olympic-trials.json](./71184-olympic-trials.json) |
+| Olympic TV Hockey | 408567 | [408567-olympic-tv-hockey.json](./408567-olympic-tv-hockey.json) |
 | Olympics Go! Paris 2024 | 305715 | [305715-olympics-go-paris-2024.json](./305715-olympics-go-paris-2024.json) |
 | Olympics VR | 75942 | [75942-olympics-vr.json](./75942-olympics-vr.json) |
 | Olympimania | 354592 | [354592-olympimania.json](./354592-olympimania.json) |
@@ -6245,6 +6247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oval Racer Series: Sandbox | 170830 | [170830-oval-racer-series-sandbox.json](./170830-oval-racer-series-sandbox.json) |
 | Ovation | 392461 | [392461-ovation.json](./392461-ovation.json) |
 | Ove: The Sword of Liberation | 237561 | [237561-ove-the-sword-of-liberation.json](./237561-ove-the-sword-of-liberation.json) |
+| Ovels no Tsubasa | 407952 | [407952-ovels-no-tsubasa.json](./407952-ovels-no-tsubasa.json) |
 | Oven Dodgers | 281395 | [281395-oven-dodgers.json](./281395-oven-dodgers.json) |
 | OvenBreak | 284436 | [284436-ovenbreak.json](./284436-ovenbreak.json) |
 | OvenBreak 2 | 198314 | [198314-ovenbreak-2.json](./198314-ovenbreak-2.json) |
