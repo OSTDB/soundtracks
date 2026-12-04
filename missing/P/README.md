@@ -2300,6 +2300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paradise Quest | 68408 | [68408-paradise-quest.json](./68408-paradise-quest.json) |
 | Paradise Rescue | 230750 | [230750-paradise-rescue.json](./230750-paradise-rescue.json) |
 | Paradise Road | 272608 | [272608-paradise-road.json](./272608-paradise-road.json) |
+| Paradise Roadkill | 432599 | [432599-paradise-roadkill.json](./432599-paradise-roadkill.json) |
 | Paradise Sea | 406743 | [406743-paradise-sea.json](./406743-paradise-sea.json) |
 | Paradise Sex | 245764 | [245764-paradise-sex.json](./245764-paradise-sex.json) |
 | Paradise Shooting 2!! | 311808 | [311808-paradise-shooting-2.json](./311808-paradise-shooting-2.json) |
@@ -3950,6 +3951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Payback | 387404 | [387404-payback.json](./387404-payback.json) |
 | Payback | 6531 | [6531-payback.json](./6531-payback.json) |
 | Payback 2 | 212494 | [212494-payback-2.json](./212494-payback-2.json) |
+| Payback III | 432624 | [432624-payback-iii.json](./432624-payback-iii.json) |
 | Payback Showdown | 174876 | [174876-payback-showdown.json](./174876-payback-showdown.json) |
 | Payback time | 154106 | [154106-payback-time.json](./154106-payback-time.json) |
 | Payblood | 177588 | [177588-payblood.json](./177588-payblood.json) |
@@ -5161,6 +5163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfect Porcelain | 391135 | [391135-perfect-porcelain.json](./391135-perfect-porcelain.json) |
 | Perfect Poses | 286018 | [286018-perfect-poses.json](./286018-perfect-poses.json) |
 | Perfect Push | 419305 | [419305-perfect-push.json](./419305-perfect-push.json) |
+| Perfect Reincarnation, Destroyed Existence, Bunny Girls on the Moon | 432596 | [432596-perfect-reincarnation-destroyed-existence-bunny-girls-on-the-moon.json](./432596-perfect-reincarnation-destroyed-existence-bunny-girls-on-the-moon.json) |
 | Perfect Round Disc Golf | 118583 | [118583-perfect-round-disc-golf.json](./118583-perfect-round-disc-golf.json) |
 | Perfect Run | 377313 | [377313-perfect-run.json](./377313-perfect-run.json) |
 | Perfect Shift | 57399 | [57399-perfect-shift.json](./57399-perfect-shift.json) |
@@ -10362,6 +10365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Place of Decay | 318354 | [318354-place-of-decay.json](./318354-place-of-decay.json) |
 | Place of Power | 101782 | [101782-place-of-power.json](./101782-place-of-power.json) |
 | Place Place | 185300 | [185300-place-place.json](./185300-place-place.json) |
+| Place to Fit | 432641 | [432641-place-to-fit.json](./432641-place-to-fit.json) |
 | Place: Weapon Workshop | 411079 | [411079-place-weapon-workshop.json](./411079-place-weapon-workshop.json) |
 | Placebo Effect | 95115 | [95115-placebo-effect.json](./95115-placebo-effect.json) |
 | Placebo Love | 150074 | [150074-placebo-love.json](./150074-placebo-love.json) |
@@ -13848,6 +13852,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Police Stories: The Academy | 211037 | [211037-police-stories-the-academy.json](./211037-police-stories-the-academy.json) |
 | Police Stories: Zombie Case | 195756 | [195756-police-stories-zombie-case.json](./195756-police-stories-zombie-case.json) |
 | Police Story | 95788 | [95788-police-story.json](./95788-police-story.json) |
+| Police Strategy 3D | 432609 | [432609-police-strategy-3d.json](./432609-police-strategy-3d.json) |
 | Police Stunt Cars | 121116 | [121116-police-stunt-cars.json](./121116-police-stunt-cars.json) |
 | Police Tactical Training | 57657 | [57657-police-tactical-training.json](./57657-police-tactical-training.json) |
 | Police Tactics: Imperio | 24210 | [24210-police-tactics-imperio.json](./24210-police-tactics-imperio.json) |
