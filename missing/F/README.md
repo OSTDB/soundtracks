@@ -7583,6 +7583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fisherman's Palace | 286022 | [286022-fishermans-palace.json](./286022-fishermans-palace.json) |
 | Fisherman's Paradise II | 209430 | [209430-fishermans-paradise-ii.json](./209430-fishermans-paradise-ii.json) |
 | Fisherman's Peril | 143492 | [143492-fishermans-peril.json](./143492-fishermans-peril.json) |
+| Fisherman's Tragedy | 431895 | [431895-fishermans-tragedy.json](./431895-fishermans-tragedy.json) |
 | Fisherman's Trap | 397219 | [397219-fishermans-trap.json](./397219-fishermans-trap.json) |
 | Fisherman'sWorld | 288049 | [288049-fishermansworld.json](./288049-fishermansworld.json) |
 | Fishermans Life | 241609 | [241609-fishermans-life.json](./241609-fishermans-life.json) |
@@ -13898,6 +13899,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friday Night Funkin': VS Spider-Man - Volume II | 225302 | [225302-friday-night-funkin-vs-spider-man-volume-ii.json](./225302-friday-night-funkin-vs-spider-man-volume-ii.json) |
 | Friday Night Funkin': Vs Tree | 228613 | [228613-friday-night-funkin-vs-tree.json](./228613-friday-night-funkin-vs-tree.json) |
 | Friday Night Funkin': vs. /v/ | 235329 | [235329-friday-night-funkin-vs-v.json](./235329-friday-night-funkin-vs-v.json) |
+| Friday Night Funkin': Vs. Auditor - Gateway to Hell | 414006 | [414006-friday-night-funkin-vs-auditor-gateway-to-hell.json](./414006-friday-night-funkin-vs-auditor-gateway-to-hell.json) |
 | Friday Night Funkin': Vs. Camellia | 321707 | [321707-friday-night-funkin-vs-camellia.json](./321707-friday-night-funkin-vs-camellia.json) |
 | Friday Night Funkin': VS. Cassette Girl | 199045 | [199045-friday-night-funkin-vs-cassette-girl.json](./199045-friday-night-funkin-vs-cassette-girl.json) |
 | Friday Night Funkin': Vs. Chara | 259298 | [259298-friday-night-funkin-vs-chara.json](./259298-friday-night-funkin-vs-chara.json) |
