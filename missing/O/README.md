@@ -3575,6 +3575,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onmyoudou Origins | 277944 | [277944-onmyoudou-origins.json](./277944-onmyoudou-origins.json) |
 | Onmyoudou: Arcade Edition | 170223 | [170223-onmyoudou-arcade-edition.json](./170223-onmyoudou-arcade-edition.json) |
 | Onmyouji Emaki | 335701 | [335701-onmyouji-emaki.json](./335701-onmyouji-emaki.json) |
+| Onna Heishi 30 Fun | 396722 | [396722-onna-heishi-30-fun.json](./396722-onna-heishi-30-fun.json) |
+| Onna Heishi-san Funtouki Et cetera | 396858 | [396858-onna-heishi-san-funtouki-et-cetera.json](./396858-onna-heishi-san-funtouki-et-cetera.json) |
+| Onna Heishi-san Funtouki Gaiden Dai Ni Bu: Ankokuryuu to Hikari no Senshi | 396844 | [396844-onna-heishi-san-funtouki-gaiden-dai-ni-bu-ankokuryuu-to-hikari-no-senshi.json](./396844-onna-heishi-san-funtouki-gaiden-dai-ni-bu-ankokuryuu-to-hikari-no-senshi.json) |
+| Onna Heishi-san Funtouki Gaiden: Yumemiru Oukoku | 396778 | [396778-onna-heishi-san-funtouki-gaiden-yumemiru-oukoku.json](./396778-onna-heishi-san-funtouki-gaiden-yumemiru-oukoku.json) |
+| Onna Heishi-san Funtouki: Boukyaku no Shoujo | 396739 | [396739-onna-heishi-san-funtouki-boukyaku-no-shoujo.json](./396739-onna-heishi-san-funtouki-boukyaku-no-shoujo.json) |
 | Onna Katei Kyoushi Jitka-sensei to Misshitsu ni Itara Maru-maru Shichau Kamoshirenai | 221510 | [221510-onna-katei-kyoushi-jitka-sensei-to-misshitsu-ni-itara-maru-maru-shichau-kamoshirenai.json](./221510-onna-katei-kyoushi-jitka-sensei-to-misshitsu-ni-itara-maru-maru-shichau-kamoshirenai.json) |
 | Onna no Ko Keeper 3 | 193060 | [193060-onna-no-ko-keeper-3.json](./193060-onna-no-ko-keeper-3.json) |
 | Onna no Ko to Misshitsu ni Itara **shichau Kamoshirenai | 143385 | [143385-onna-no-ko-to-misshitsu-ni-itara-shichau-kamoshirenai.json](./143385-onna-no-ko-to-misshitsu-ni-itara-shichau-kamoshirenai.json) |
@@ -5291,6 +5296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otiiz's adventure 2 | 118531 | [118531-otiizs-adventure-2.json](./118531-otiizs-adventure-2.json) |
 | Otis | 64428 | [64428-otis.json](./64428-otis.json) |
 | Otisdub Tag Plus | 417651 | [417651-otisdub-tag-plus.json](./417651-otisdub-tag-plus.json) |
+| Oto Naki Sekai Sono Kawari | 396546 | [396546-oto-naki-sekai-sono-kawari.json](./396546-oto-naki-sekai-sono-kawari.json) |
 | Oto-hime | 319640 | [319640-oto-hime.json](./319640-oto-hime.json) |
 | Otoboke Ninja Colosseum | 38118 | [38118-otoboke-ninja-colosseum.json](./38118-otoboke-ninja-colosseum.json) |
 | Otoca D'or | 395764 | [395764-otoca-dor.json](./395764-otoca-dor.json) |
