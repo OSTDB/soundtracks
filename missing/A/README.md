@@ -11573,6 +11573,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Birds Philadelphia Eagles | 408808 | [408808-angry-birds-philadelphia-eagles.json](./408808-angry-birds-philadelphia-eagles.json) |
 | Angry Birds POP 2 | 122716 | [122716-angry-birds-pop-2.json](./122716-angry-birds-pop-2.json) |
 | Angry Birds Power Trouble | 253715 | [253715-angry-birds-power-trouble.json](./253715-angry-birds-power-trouble.json) |
+| Angry Birds Project R | 409639 | [409639-angry-birds-project-r.json](./409639-angry-birds-project-r.json) |
 | Angry Birds Racing | 226776 | [226776-angry-birds-racing.json](./226776-angry-birds-racing.json) |
 | Angry Birds Refresh | 357348 | [357348-angry-birds-refresh.json](./357348-angry-birds-refresh.json) |
 | Angry Birds Reloaded | 159024 | [159024-angry-birds-reloaded.json](./159024-angry-birds-reloaded.json) |
@@ -11587,6 +11588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Birds Star Wars HD | 102600 | [102600-angry-birds-star-wars-hd.json](./102600-angry-birds-star-wars-hd.json) |
 | Angry Birds Star Wars II | 19272 | [19272-angry-birds-star-wars-ii.json](./19272-angry-birds-star-wars-ii.json) |
 | Angry Birds Starburst | 215948 | [215948-angry-birds-starburst.json](./215948-angry-birds-starburst.json) |
+| Angry Birds Tales | 409687 | [409687-angry-birds-tales.json](./409687-angry-birds-tales.json) |
 | Angry Birds Telepizza | 408817 | [408817-angry-birds-telepizza.json](./408817-angry-birds-telepizza.json) |
 | Angry Birds Tennis | 199901 | [199901-angry-birds-tennis.json](./199901-angry-birds-tennis.json) |
 | Angry Birds Time Travel | 195453 | [195453-angry-birds-time-travel.json](./195453-angry-birds-time-travel.json) |
@@ -15034,6 +15036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Classics | 4502 | [4502-arcade-classics.json](./4502-arcade-classics.json) |
 | Arcade Classics | 77144 | [77144-arcade-classics.json](./77144-arcade-classics.json) |
 | Arcade Classics 3D | 76085 | [76085-arcade-classics-3d.json](./76085-arcade-classics-3d.json) |
+| Arcade Classics: Galaga | 409587 | [409587-arcade-classics-galaga.json](./409587-arcade-classics-galaga.json) |
 | Arcade Classics: Ms. Pac-Man | 219386 | [219386-arcade-classics-ms-pac-man.json](./219386-arcade-classics-ms-pac-man.json) |
 | Arcade Classics: Pac-Man | 219343 | [219343-arcade-classics-pac-man.json](./219343-arcade-classics-pac-man.json) |
 | Arcade Classics: Seawolf II and Gun Fight | 130282 | [130282-arcade-classics-seawolf-ii-and-gun-fight.json](./130282-arcade-classics-seawolf-ii-and-gun-fight.json) |
