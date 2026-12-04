@@ -47,6 +47,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | S.E.X. Z.O.N.E. | 340604 | [340604-s-e-x-z-o-n-e.json](./340604-s-e-x-z-o-n-e.json) |
 | S.F.77 | 104838 | [104838-s-f-77.json](./104838-s-f-77.json) |
 | S.H.E. | 183800 | [183800-s-h-e.json](./183800-s-h-e.json) |
+| S.H.I.F.T.: Standard Handling International Freight Transpor | 432636 | [432636-s-h-i-f-t-standard-handling-international-freight-transpor.json](./432636-s-h-i-f-t-standard-handling-international-freight-transpor.json) |
 | S.I.M.I.S. | 71618 | [71618-s-i-m-i-s.json](./71618-s-i-m-i-s.json) |
 | S.I.N | 282962 | [282962-s-i-n.json](./282962-s-i-n.json) |
 | S.I.N. Unit: Ghost Investigation & Removal | 165528 | [165528-s-i-n-unit-ghost-investigation-and-removal.json](./165528-s-i-n-unit-ghost-investigation-and-removal.json) |
@@ -3011,6 +3012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sazameki ha Seijaku he | 413259 | [413259-sazameki-ha-seijaku-he.json](./413259-sazameki-ha-seijaku-he.json) |
 | Saziri | 243912 | [243912-saziri.json](./243912-saziri.json) |
 | Sbaceball | 197700 | [197700-sbaceball.json](./197700-sbaceball.json) |
+| Sbegi ot Destiop i Mamy | 432589 | [432589-sbegi-ot-destiop-i-mamy.json](./432589-sbegi-ot-destiop-i-mamy.json) |
 | Sbeve | 380928 | [380928-sbeve.json](./380928-sbeve.json) |
 | SBK 09: Superbike World Championship | 7179 | [7179-sbk-09-superbike-world-championship.json](./7179-sbk-09-superbike-world-championship.json) |
 | SBK 14: Official Mobile Game | 238673 | [238673-sbk-14-official-mobile-game.json](./238673-sbk-14-official-mobile-game.json) |
@@ -8772,6 +8774,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shards the Deckbuilder | 97413 | [97413-shards-the-deckbuilder.json](./97413-shards-the-deckbuilder.json) |
 | Shardwatch Dominion | 425386 | [425386-shardwatch-dominion.json](./425386-shardwatch-dominion.json) |
 | Share | 33417 | [33417-share.json](./33417-share.json) |
+| Share Before They Delete | 432646 | [432646-share-before-they-delete.json](./432646-share-before-they-delete.json) |
 | Sharecare You | 150840 | [150840-sharecare-you.json](./150840-sharecare-you.json) |
 | Shared Beauty | 270760 | [270760-shared-beauty.json](./270760-shared-beauty.json) |
 | Shared Custody | 424304 | [424304-shared-custody.json](./424304-shared-custody.json) |
