@@ -1250,7 +1250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kart Attack | 52533 | [52533-kart-attack.json](./52533-kart-attack.json) |
 | Kart Bros | 347246 | [347246-kart-bros.json](./347246-kart-bros.json) |
 | Kart Challenge | 45057 | [45057-kart-challenge.json](./45057-kart-challenge.json) |
-| Kart Chaser: The Boost VR | 29686 | [29686-kart-chaser-the-boost-vr.json](./29686-kart-chaser-the-boost-vr.json) |
 | Kart Crazy Race Simulator Game | 264118 | [264118-kart-crazy-race-simulator-game.json](./264118-kart-crazy-race-simulator-game.json) |
 | Kart Drift | 36879 | [36879-kart-drift.json](./36879-kart-drift.json) |
 | Kart Duel | 382663 | [382663-kart-duel.json](./382663-kart-duel.json) |
@@ -3560,7 +3559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of Dead | 106735 | [106735-king-of-dead.json](./106735-king-of-dead.json) |
 | King of Defense 2: Epic TD | 227512 | [227512-king-of-defense-2-epic-td.json](./227512-king-of-defense-2-epic-td.json) |
 | King of Defense: Merge TD | 239046 | [239046-king-of-defense-merge-td.json](./239046-king-of-defense-merge-td.json) |
-| King of Dirt | 29574 | [29574-king-of-dirt.json](./29574-king-of-dirt.json) |
 | King of Dirt: BMX | 175007 | [175007-king-of-dirt-bmx.json](./175007-king-of-dirt-bmx.json) |
 | King of Dragon Balls | 120735 | [120735-king-of-dragon-balls.json](./120735-king-of-dragon-balls.json) |
 | King of Dragon Pass | 7636 | [7636-king-of-dragon-pass.json](./7636-king-of-dragon-pass.json) |
