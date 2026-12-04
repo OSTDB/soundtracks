@@ -21685,6 +21685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crysis Remastered | 132164 | [132164-crysis-remastered.json](./132164-crysis-remastered.json) |
 | Crysis Remastered Trilogy | 150564 | [150564-crysis-remastered-trilogy.json](./150564-crysis-remastered-trilogy.json) |
 | Crysis Trilogy | 52852 | [52852-crysis-trilogy.json](./52852-crysis-trilogy.json) |
+| Crysis VR Mod | 413376 | [413376-crysis-vr-mod.json](./413376-crysis-vr-mod.json) |
 | Crysis Warhead | 336 | [336-crysis-warhead.json](./336-crysis-warhead.json) |
 | Crysis Wars | 28034 | [28034-crysis-wars.json](./28034-crysis-wars.json) |
 | Crysis Wreckage | 51292 | [51292-crysis-wreckage.json](./51292-crysis-wreckage.json) |
@@ -23402,6 +23403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cute Ice! | 277958 | [277958-cute-ice.json](./277958-cute-ice.json) |
 | Cute Invaders | 172808 | [172808-cute-invaders.json](./172808-cute-invaders.json) |
 | Cute Jump | 214088 | [214088-cute-jump.json](./214088-cute-jump.json) |
+| Cute Jump | 411606 | [411606-cute-jump.json](./411606-cute-jump.json) |
 | Cute Kaizo World | 208401 | [208401-cute-kaizo-world.json](./208401-cute-kaizo-world.json) |
 | Cute Kitty | 251127 | [251127-cute-kitty.json](./251127-cute-kitty.json) |
 | Cute Knight | 72589 | [72589-cute-knight.json](./72589-cute-knight.json) |
