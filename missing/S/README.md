@@ -15614,6 +15614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slender Man: Chapter 2 - Survive | 62629 | [62629-slender-man-chapter-2-survive.json](./62629-slender-man-chapter-2-survive.json) |
 | Slender Man: Chapter 3 - Dreams | 59787 | [59787-slender-man-chapter-3-dreams.json](./59787-slender-man-chapter-3-dreams.json) |
 | Slender Man: Downpour | 321322 | [321322-slender-man-downpour.json](./321322-slender-man-downpour.json) |
+| Slender Man: Possession | 399169 | [399169-slender-man-possession.json](./399169-slender-man-possession.json) |
 | Slender Man: Rise Again | 323972 | [323972-slender-man-rise-again.json](./323972-slender-man-rise-again.json) |
 | Slender Multiplayer | 270731 | [270731-slender-multiplayer.json](./270731-slender-multiplayer.json) |
 | Slender Myth | 220665 | [220665-slender-myth.json](./220665-slender-myth.json) |
@@ -16802,6 +16803,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Out 2 | 389378 | [389378-smash-out-2.json](./389378-smash-out-2.json) |
 | Smash Out Colony | 373130 | [373130-smash-out-colony.json](./373130-smash-out-colony.json) |
 | Smash Out! | 81175 | [81175-smash-out.json](./81175-smash-out.json) |
+| Smash Palace | 398227 | [398227-smash-palace.json](./398227-smash-palace.json) |
 | Smash Party VR | 30027 | [30027-smash-party-vr.json](./30027-smash-party-vr.json) |
 | Smash Pixel Racing | 33154 | [33154-smash-pixel-racing.json](./33154-smash-pixel-racing.json) |
 | Smash Point | 228824 | [228824-smash-point.json](./228824-smash-point.json) |
@@ -28086,6 +28088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Platinum | 234564 | [234564-star-platinum.json](./234564-star-platinum.json) |
 | Star Point Explorer | 150563 | [150563-star-point-explorer.json](./150563-star-point-explorer.json) |
 | Star Police | 126962 | [126962-star-police.json](./126962-star-police.json) |
+| Star Ponies | 397680 | [397680-star-ponies.json](./397680-star-ponies.json) |
 | Star Pool | 131012 | [131012-star-pool.json](./131012-star-pool.json) |
 | Star Post | 47253 | [47253-star-post.json](./47253-star-post.json) |
 | Star Prince Dress up game | 184061 | [184061-star-prince-dress-up-game.json](./184061-star-prince-dress-up-game.json) |
@@ -31485,6 +31488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stonehenge VR | 33137 | [33137-stonehenge-vr.json](./33137-stonehenge-vr.json) |
 | Stonehold | 354950 | [354950-stonehold.json](./354950-stonehold.json) |
 | Stonekeep | 253 | [253-stonekeep.json](./253-stonekeep.json) |
+| Stonekeep II: Godmaker | 400342 | [400342-stonekeep-ii-godmaker.json](./400342-stonekeep-ii-godmaker.json) |
 | Stonekeep: Bones of the Ancestors | 50994 | [50994-stonekeep-bones-of-the-ancestors.json](./50994-stonekeep-bones-of-the-ancestors.json) |
 | StoneLoops! of Jurassica | 67810 | [67810-stoneloops-of-jurassica.json](./67810-stoneloops-of-jurassica.json) |
 | Stonemachia | 300028 | [300028-stonemachia.json](./300028-stonemachia.json) |
@@ -41002,6 +41006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Switcheroo | 59686 | [59686-switcheroo.json](./59686-switcheroo.json) |
 | Switcheroo! | 179325 | [179325-switcheroo.json](./179325-switcheroo.json) |
 | Switcheroom | 399919 | [399919-switcheroom.json](./399919-switcheroom.json) |
+| Switcheroom II | 399920 | [399920-switcheroom-ii.json](./399920-switcheroom-ii.json) |
 | Switchfire | 54418 | [54418-switchfire.json](./54418-switchfire.json) |
 | Switching Heroes | 395295 | [395295-switching-heroes.json](./395295-switching-heroes.json) |
 | Switchquiz | 71302 | [71302-switchquiz.json](./71302-switchquiz.json) |
