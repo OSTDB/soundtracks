@@ -6135,6 +6135,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The 4 Masters of Melody | 259767 | [259767-the-4-masters-of-melody.json](./259767-the-4-masters-of-melody.json) |
 | The 4 Masters of Melody Ex | 259774 | [259774-the-4-masters-of-melody-ex.json](./259774-the-4-masters-of-melody-ex.json) |
 | The 4 Sins | 286656 | [286656-the-4-sins.json](./286656-the-4-sins.json) |
+| The 404 Society | 432992 | [432992-the-404-society.json](./432992-the-404-society.json) |
 | The 46th | 143463 | [143463-the-46th.json](./143463-the-46th.json) |
 | The 4th Coming | 1986 | [1986-the-4th-coming.json](./1986-the-4th-coming.json) |
 | The 4th Unit | 78724 | [78724-the-4th-unit.json](./78724-the-4th-unit.json) |
@@ -6888,6 +6889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Art of Murder | 91354 | [91354-the-art-of-murder.json](./91354-the-art-of-murder.json) |
 | The Art of Tortoise Walking | 403187 | [403187-the-art-of-tortoise-walking.json](./403187-the-art-of-tortoise-walking.json) |
 | The Art of War: Card Game | 231128 | [231128-the-art-of-war-card-game.json](./231128-the-art-of-war-card-game.json) |
+| The Art Shop: The Dream | 432941 | [432941-the-art-shop-the-dream.json](./432941-the-art-shop-the-dream.json) |
 | The Art Theft by Jay Doherty | 113131 | [113131-the-art-theft-by-jay-doherty.json](./113131-the-art-theft-by-jay-doherty.json) |
 | THE ART: Metamorphosis | 123492 | [123492-the-art-metamorphosis.json](./123492-the-art-metamorphosis.json) |
 | The Artefacts lost in the Galaxy | 128158 | [128158-the-artefacts-lost-in-the-galaxy.json](./128158-the-artefacts-lost-in-the-galaxy.json) |
@@ -22025,6 +22027,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Witch's Cauldron: Supporter Pack | 309647 | [309647-the-witchs-cauldron-supporter-pack.json](./309647-the-witchs-cauldron-supporter-pack.json) |
 | The Witch's Cookbook | 257995 | [257995-the-witchs-cookbook.json](./257995-the-witchs-cookbook.json) |
 | The Witch's Disciples | 395828 | [395828-the-witchs-disciples.json](./395828-the-witchs-disciples.json) |
+| The Witch’s Errand | 432959 | [432959-the-witch-s-errand.json](./432959-the-witch-s-errand.json) |
 | The Witch's Fabulous Cracker Show | 381873 | [381873-the-witchs-fabulous-cracker-show.json](./381873-the-witchs-fabulous-cracker-show.json) |
 | The Witch's Fairy Tale | 318428 | [318428-the-witchs-fairy-tale.json](./318428-the-witchs-fairy-tale.json) |
 | The Witch's Garden | 200764 | [200764-the-witchs-garden.json](./200764-the-witchs-garden.json) |
@@ -24170,6 +24173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tichu | 156643 | [156643-tichu.json](./156643-tichu.json) |
 | Tichu | 377164 | [377164-tichu.json](./377164-tichu.json) |
 | Tick | 193135 | [193135-tick.json](./193135-tick.json) |
+| Tick | 432940 | [432940-tick.json](./432940-tick.json) |
 | Tick & Tired | 421083 | [421083-tick-and-tired.json](./421083-tick-and-tired.json) |
 | Tick Hop | 332889 | [332889-tick-hop.json](./332889-tick-hop.json) |
 | Tick Hop 2 | 391186 | [391186-tick-hop-2.json](./391186-tick-hop-2.json) |
@@ -26726,6 +26730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Walker: Dark World | 220520 | [220520-time-walker-dark-world.json](./220520-time-walker-dark-world.json) |
 | Time Warp | 116770 | [116770-time-warp.json](./116770-time-warp.json) |
 | Time Warp | 40597 | [40597-time-warp.json](./40597-time-warp.json) |
+| Time Warp | 432984 | [432984-time-warp.json](./432984-time-warp.json) |
 | Time Warp Infinite | 286180 | [286180-time-warp-infinite.json](./286180-time-warp-infinite.json) |
 | Time Warp Tickers | 245108 | [245108-time-warp-tickers.json](./245108-time-warp-tickers.json) |
 | Time Warpers | 110073 | [110073-time-warpers.json](./110073-time-warpers.json) |
@@ -27095,6 +27100,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Connections | 286964 | [286964-tiny-connections.json](./286964-tiny-connections.json) |
 | Tiny Crate | 177568 | [177568-tiny-crate.json](./177568-tiny-crate.json) |
 | Tiny Crown | 401562 | [401562-tiny-crown.json](./401562-tiny-crown.json) |
+| Tiny Crusade: A Real Game | 432993 | [432993-tiny-crusade-a-real-game.json](./432993-tiny-crusade-a-real-game.json) |
 | Tiny Crypts | 346387 | [346387-tiny-crypts.json](./346387-tiny-crypts.json) |
 | Tiny Dangerous Dungeons | 114972 | [114972-tiny-dangerous-dungeons.json](./114972-tiny-dangerous-dungeons.json) |
 | Tiny Dangerous Dungeons Remake | 333369 | [333369-tiny-dangerous-dungeons-remake.json](./333369-tiny-dangerous-dungeons-remake.json) |
