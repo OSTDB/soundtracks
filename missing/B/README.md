@@ -1119,7 +1119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Badaboom | 233203 | [233203-badaboom.json](./233203-badaboom.json) |
 | Badaboom: Deluxe Edition | 281948 | [281948-badaboom-deluxe-edition.json](./281948-badaboom-deluxe-edition.json) |
 | Badanamu First Step | 201094 | [201094-badanamu-first-step.json](./201094-badanamu-first-step.json) |
-| Badass | 29536 | [29536-badass.json](./29536-badass.json) |
 | Badass Banger | 77533 | [77533-badass-banger.json](./77533-badass-banger.json) |
 | Badass Brad | 424716 | [424716-badass-brad.json](./424716-badass-brad.json) |
 | Badass Brigade | 376209 | [376209-badass-brigade.json](./376209-badass-brigade.json) |
@@ -2343,7 +2342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bang Bang Bang! | 31427 | [31427-bang-bang-bang.json](./31427-bang-bang-bang.json) |
 | Bang Bang Barrage | 313190 | [313190-bang-bang-barrage.json](./313190-bang-bang-barrage.json) |
 | Bang Bang Car | 29466 | [29466-bang-bang-car.json](./29466-bang-bang-car.json) |
-| Bang Bang Fruit | 29557 | [29557-bang-bang-fruit.json](./29557-bang-bang-fruit.json) |
 | Bang Bang Fruit 2 | 74373 | [74373-bang-bang-fruit-2.json](./74373-bang-bang-fruit-2.json) |
 | Bang Bang Fruit 3 | 105661 | [105661-bang-bang-fruit-3.json](./105661-bang-bang-fruit-3.json) |
 | Bang Bang Girls: Moe Panic | 376757 | [376757-bang-bang-girls-moe-panic.json](./376757-bang-bang-girls-moe-panic.json) |
@@ -10499,7 +10497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Reliquary | 241882 | [241882-black-reliquary.json](./241882-black-reliquary.json) |
 | Black Resin | 142278 | [142278-black-resin.json](./142278-black-resin.json) |
 | Black Rims Wanted | 113370 | [113370-black-rims-wanted.json](./113370-black-rims-wanted.json) |
-| Black River | 29661 | [29661-black-river.json](./29661-black-river.json) |
 | Black Robinia | 59420 | [59420-black-robinia.json](./59420-black-robinia.json) |
 | Black Rock City | 57517 | [57517-black-rock-city.json](./57517-black-rock-city.json) |
 | Black Rock Shooter: Fragment | 193806 | [193806-black-rock-shooter-fragment.json](./193806-black-rock-shooter-fragment.json) |
@@ -12594,7 +12591,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood Gear | 42020 | [42020-blood-gear.json](./42020-blood-gear.json) |
 | Blood girl | 177854 | [177854-blood-girl.json](./177854-blood-girl.json) |
 | Blood Golf | 264083 | [264083-blood-golf.json](./264083-blood-golf.json) |
-| Blood Harvest | 29565 | [29565-blood-harvest.json](./29565-blood-harvest.json) |
 | Blood Harvest 2 | 76343 | [76343-blood-harvest-2.json](./76343-blood-harvest-2.json) |
 | Blood High! | 376865 | [376865-blood-high.json](./376865-blood-high.json) |
 | Blood Hospital | 210992 | [210992-blood-hospital.json](./210992-blood-hospital.json) |
@@ -17280,7 +17276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breach 3 | 57650 | [57650-breach-3.json](./57650-breach-3.json) |
 | Breach and Clean | 124364 | [124364-breach-and-clean.json](./124364-breach-and-clean.json) |
 | Breach in Space | 245820 | [245820-breach-in-space.json](./245820-breach-in-space.json) |
-| Breach It | 29494 | [29494-breach-it.json](./29494-breach-it.json) |
 | Breach of Contract Online | 51606 | [51606-breach-of-contract-online.json](./51606-breach-of-contract-online.json) |
 | Breach of Contract Reloaded | 89947 | [89947-breach-of-contract-reloaded.json](./89947-breach-of-contract-reloaded.json) |
 | Breach Point | 118823 | [118823-breach-point.json](./118823-breach-point.json) |
@@ -20186,7 +20181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunker 2322 | 196263 | [196263-bunker-2322.json](./196263-bunker-2322.json) |
 | Bunker 3D | 323655 | [323655-bunker-3d.json](./323655-bunker-3d.json) |
 | Bunker 56 | 128184 | [128184-bunker-56.json](./128184-bunker-56.json) |
-| Bunker 58 | 29638 | [29638-bunker-58.json](./29638-bunker-58.json) |
 | Bunker 73 | 415238 | [415238-bunker-73.json](./415238-bunker-73.json) |
 | Bunker Bound | 183163 | [183163-bunker-bound.json](./183163-bunker-bound.json) |
 | Bunker Builder & Construction Simulator | 328562 | [328562-bunker-builder-and-construction-simulator.json](./328562-bunker-builder-and-construction-simulator.json) |
