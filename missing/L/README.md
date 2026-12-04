@@ -1366,7 +1366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Alive | 104823 | [104823-last-alive.json](./104823-last-alive.json) |
 | Last Alive | 37363 | [37363-last-alive.json](./37363-last-alive.json) |
 | Last Alliance: Total War | 356251 | [356251-last-alliance-total-war.json](./356251-last-alliance-total-war.json) |
-| Last Answer | 30062 | [30062-last-answer.json](./30062-last-answer.json) |
 | Last Antagonist | 361885 | [361885-last-antagonist.json](./361885-last-antagonist.json) |
 | Last Archmage Journey of Light | 168010 | [168010-last-archmage-journey-of-light.json](./168010-last-archmage-journey-of-light.json) |
 | Last Armageddon | 48436 | [48436-last-armageddon.json](./48436-last-armageddon.json) |
@@ -1651,7 +1650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Luminary | 418448 | [418448-last-luminary.json](./418448-last-luminary.json) |
 | Last Mage | 370978 | [370978-last-mage.json](./370978-last-mage.json) |
 | Last Mage Standing | 141498 | [141498-last-mage-standing.json](./141498-last-mage-standing.json) |
-| Last Mage Standing | 30008 | [30008-last-mage-standing.json](./30008-last-mage-standing.json) |
 | Last Mage Survivors | 257498 | [257498-last-mage-survivors.json](./257498-last-mage-survivors.json) |
 | Last Man | 149160 | [149160-last-man.json](./149160-last-man.json) |
 | Last Man | 273462 | [273462-last-man.json](./273462-last-man.json) |
@@ -5457,7 +5455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Light 'em Up | 204495 | [204495-light-em-up.json](./204495-light-em-up.json) |
 | Light & Glory | 414412 | [414412-light-and-glory.json](./414412-light-and-glory.json) |
 | Light & Shadow | 226425 | [226425-light-and-shadow.json](./226425-light-and-shadow.json) |
-| Light and Dance VR | 29904 | [29904-light-and-dance-vr.json](./29904-light-and-dance-vr.json) |
 | Light and Embers | 168660 | [168660-light-and-embers.json](./168660-light-and-embers.json) |
 | Light and Night | 199955 | [199955-light-and-night.json](./199955-light-and-night.json) |
 | Light and Shadow | 335739 | [335739-light-and-shadow.json](./335739-light-and-shadow.json) |
@@ -6947,7 +6944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Island | 373998 | [373998-little-island.json](./373998-little-island.json) |
 | Little Island Adventure | 202134 | [202134-little-island-adventure.json](./202134-little-island-adventure.json) |
 | Little Islanders | 211251 | [211251-little-islanders.json](./211251-little-islanders.json) |
-| Little Jack's Adventures | 30101 | [30101-little-jacks-adventures.json](./30101-little-jacks-adventures.json) |
 | Little Jigs ABC Puzzles | 108732 | [108732-little-jigs-abc-puzzles.json](./108732-little-jigs-abc-puzzles.json) |
 | Little Jimmy´s Nightmare | 415340 | [415340-little-jimmy-s-nightmare.json](./415340-little-jimmy-s-nightmare.json) |
 | Little Journeys | 213836 | [213836-little-journeys.json](./213836-little-journeys.json) |
@@ -7269,7 +7265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Traveler | 146429 | [146429-little-traveler.json](./146429-little-traveler.json) |
 | Little Treasures | 383639 | [383639-little-treasures.json](./383639-little-treasures.json) |
 | Little Tree Kingdom | 381625 | [381625-little-tree-kingdom.json](./381625-little-tree-kingdom.json) |
-| Little Triangle | 29985 | [29985-little-triangle.json](./29985-little-triangle.json) |
 | Little Trouble on Tribuda Island | 236281 | [236281-little-trouble-on-tribuda-island.json](./236281-little-trouble-on-tribuda-island.json) |
 | Little Troubles in Spooky Town | 416076 | [416076-little-troubles-in-spooky-town.json](./416076-little-troubles-in-spooky-town.json) |
 | Little Trus Man | 62412 | [62412-little-trus-man.json](./62412-little-trus-man.json) |
@@ -11833,7 +11828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lyra's Melody | 191339 | [191339-lyras-melody.json](./191339-lyras-melody.json) |
 | Lyrane | 62103 | [62103-lyrane.json](./62103-lyrane.json) |
 | Lyratha: Labyrinth - Survival Escape | 115682 | [115682-lyratha-labyrinth-survival-escape.json](./115682-lyratha-labyrinth-survival-escape.json) |
-| LyraVR | 29923 | [29923-lyravr.json](./29923-lyravr.json) |
 | Lyre | 182275 | [182275-lyre.json](./182275-lyre.json) |
 | Lyre | 377592 | [377592-lyre.json](./377592-lyre.json) |
 | Lyrestruck | 316353 | [316353-lyrestruck.json](./316353-lyrestruck.json) |
