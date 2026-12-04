@@ -1883,7 +1883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Easter | 311383 | [311383-happy-easter.json](./311383-happy-easter.json) |
 | Happy Empire - The Marriage Voyage | 105650 | [105650-happy-empire-the-marriage-voyage.json](./105650-happy-empire-the-marriage-voyage.json) |
 | Happy Empire 2: The Lost Relic | 105989 | [105989-happy-empire-2-the-lost-relic.json](./105989-happy-empire-2-the-lost-relic.json) |
-| Happy Empire: A Bouquet for the Princess | 30918 | [30918-happy-empire-a-bouquet-for-the-princess.json](./30918-happy-empire-a-bouquet-for-the-princess.json) |
 | Happy Endings | 418081 | [418081-happy-endings.json](./418081-happy-endings.json) |
 | Happy Endings | 82209 | [82209-happy-endings.json](./82209-happy-endings.json) |
 | Happy Engine | 392529 | [392529-happy-engine.json](./392529-happy-engine.json) |
