@@ -1423,6 +1423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Katei de Dekiru! Chomeijin Yuumei Ryourinin no Original Recipe - Shokusai Roman | 269824 | [269824-katei-de-dekiru-chomeijin-yuumei-ryourinin-no-original-recipe-shokusai-roman.json](./269824-katei-de-dekiru-chomeijin-yuumei-ryourinin-no-original-recipe-shokusai-roman.json) |
 | Katei Kyoushi no Onee-san: H no Hensachi Agechaimasu | 413844 | [413844-katei-kyoushi-no-onee-san-h-no-hensachi-agechaimasu.json](./413844-katei-kyoushi-no-onee-san-h-no-hensachi-agechaimasu.json) |
 | Katei no Igaku: DS de Kitaeru Shokuzai Kenkou Training | 269586 | [269586-katei-no-igaku-ds-de-kitaeru-shokuzai-kenkou-training.json](./269586-katei-no-igaku-ds-de-kitaeru-shokuzai-kenkou-training.json) |
+| Katekyo: Akaruku Tanoshiku Koku Ecchi | 394873 | [394873-katekyo-akaruku-tanoshiku-koku-ecchi.json](./394873-katekyo-akaruku-tanoshiku-koku-ecchi.json) |
 | Katekyou Hitman Reborn! Battle Arena | 65217 | [65217-katekyou-hitman-reborn-battle-arena.json](./65217-katekyou-hitman-reborn-battle-arena.json) |
 | Katekyou Hitman Reborn! Battle Arena 2: Spirit Burst | 65216 | [65216-katekyou-hitman-reborn-battle-arena-2-spirit-burst.json](./65216-katekyou-hitman-reborn-battle-arena-2-spirit-burst.json) |
 | Katekyou Hitman Reborn! Dream Hyper Battle Wii | 78339 | [78339-katekyou-hitman-reborn-dream-hyper-battle-wii.json](./78339-katekyou-hitman-reborn-dream-hyper-battle-wii.json) |
@@ -3970,7 +3971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom of Assetia: The Clicker Game | 166621 | [166621-kingdom-of-assetia-the-clicker-game.json](./166621-kingdom-of-assetia-the-clicker-game.json) |
 | Kingdom of Asteborg | 330227 | [330227-kingdom-of-asteborg.json](./330227-kingdom-of-asteborg.json) |
 | Kingdom of Atham: Crown of the Champions | 166715 | [166715-kingdom-of-atham-crown-of-the-champions.json](./166715-kingdom-of-atham-crown-of-the-champions.json) |
-| Kingdom of Aurelia: Mystery of the Poisoned Dagger | 30683 | [30683-kingdom-of-aurelia-mystery-of-the-poisoned-dagger.json](./30683-kingdom-of-aurelia-mystery-of-the-poisoned-dagger.json) |
 | Kingdom of Aurelia: Mystery of the Poisoned Dagger - Premium Edition | 426163 | [426163-kingdom-of-aurelia-mystery-of-the-poisoned-dagger-premium-edition.json](./426163-kingdom-of-aurelia-mystery-of-the-poisoned-dagger-premium-edition.json) |
 | Kingdom of Bärn | 279129 | [279129-kingdom-of-barn.json](./279129-kingdom-of-barn.json) |
 | Kingdom of Bees | 158602 | [158602-kingdom-of-bees.json](./158602-kingdom-of-bees.json) |
