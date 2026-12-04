@@ -811,6 +811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naruto x Boruto: Ultimate NInja Storm Connections - DLC Pack 5 | 317957 | [317957-naruto-x-boruto-ultimate-ninja-storm-connections-dlc-pack-5.json](./317957-naruto-x-boruto-ultimate-ninja-storm-connections-dlc-pack-5.json) |
 | Naruto X Boruto: Ultimate Ninja Storm Connections - Pre-Order Pack | 415046 | [415046-naruto-x-boruto-ultimate-ninja-storm-connections-pre-order-pack.json](./415046-naruto-x-boruto-ultimate-ninja-storm-connections-pre-order-pack.json) |
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Sound Ultimate Edition | 267240 | [267240-naruto-x-boruto-ultimate-ninja-storm-connections-sound-ultimate-edition.json](./267240-naruto-x-boruto-ultimate-ninja-storm-connections-sound-ultimate-edition.json) |
+| Naruto x Boruto: Ultimate Ninja Storm Connections - Uchiha Nanashi | 414519 | [414519-naruto-x-boruto-ultimate-ninja-storm-connections-uchiha-nanashi.json](./414519-naruto-x-boruto-ultimate-ninja-storm-connections-uchiha-nanashi.json) |
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Ultimate Edition | 268549 | [268549-naruto-x-boruto-ultimate-ninja-storm-connections-ultimate-edition.json](./268549-naruto-x-boruto-ultimate-ninja-storm-connections-ultimate-edition.json) |
 | Naruto: Clash of Ninja | 4026 | [4026-naruto-clash-of-ninja.json](./4026-naruto-clash-of-ninja.json) |
 | Naruto: Clash of Ninja 2 | 24289 | [24289-naruto-clash-of-ninja-2.json](./24289-naruto-clash-of-ninja-2.json) |
