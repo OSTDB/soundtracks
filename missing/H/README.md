@@ -4495,6 +4495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heian City Story | 299388 | [299388-heian-city-story.json](./299388-heian-city-story.json) |
 | Heian Love Wars | 181512 | [181512-heian-love-wars.json](./181512-heian-love-wars.json) |
 | Heian Onshijo Koi Emaki | 181520 | [181520-heian-onshijo-koi-emaki.json](./181520-heian-onshijo-koi-emaki.json) |
+| Hēiàn Shèngjiàn Chuánshuō | 413970 | [413970-heian-shengjian-chuanshuo.json](./413970-heian-shengjian-chuanshuo.json) |
 | Heiankyo Alien | 118758 | [118758-heiankyo-alien.json](./118758-heiankyo-alien.json) |
 | Heiankyo Alien | 40001 | [40001-heiankyo-alien.json](./40001-heiankyo-alien.json) |
 | Heiankyo Alien | 75136 | [75136-heiankyo-alien.json](./75136-heiankyo-alien.json) |
@@ -5412,6 +5413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellslave: Project Z-Treme | 321282 | [321282-hellslave-project-z-treme.json](./321282-hellslave-project-z-treme.json) |
 | Hellslinger | 217976 | [217976-hellslinger.json](./217976-hellslinger.json) |
 | Hellspawn | 244204 | [244204-hellspawn.json](./244204-hellspawn.json) |
+| Hellspin | 431892 | [431892-hellspin.json](./431892-hellspin.json) |
 | Hellsplit: Arena | 117599 | [117599-hellsplit-arena.json](./117599-hellsplit-arena.json) |
 | Hellsplit: Labyrinth | 410965 | [410965-hellsplit-labyrinth.json](./410965-hellsplit-labyrinth.json) |
 | Hellspresso | 285068 | [285068-hellspresso.json](./285068-hellspresso.json) |
@@ -9885,6 +9887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hitstick: Silence Is Over | 393404 | [393404-hitstick-silence-is-over.json](./393404-hitstick-silence-is-over.json) |
 | Hitstream | 268454 | [268454-hitstream.json](./268454-hitstream.json) |
 | Hitstun | 242446 | [242446-hitstun.json](./242446-hitstun.json) |
+| Hitsugi ni Chinkonka wo | 414569 | [414569-hitsugi-ni-chinkonka-wo.json](./414569-hitsugi-ni-chinkonka-wo.json) |
 | Hitsuji no Hakobune | 408308 | [408308-hitsuji-no-hakobune.json](./408308-hitsuji-no-hakobune.json) |
 | Hitsuji Shitsuji | 207041 | [207041-hitsuji-shitsuji.json](./207041-hitsuji-shitsuji.json) |
 | Hitsuji Yaai! | 141398 | [141398-hitsuji-yaai.json](./141398-hitsuji-yaai.json) |
@@ -10839,6 +10842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home:Ward | 429233 | [429233-home-ward.json](./429233-home-ward.json) |
 | Home's Embrace | 177403 | [177403-homes-embrace.json](./177403-homes-embrace.json) |
 | Homebase | 69720 | [69720-homebase.json](./69720-homebase.json) |
+| Homebodies | 432000 | [432000-homebodies.json](./432000-homebodies.json) |
 | Homebody | 202698 | [202698-homebody.json](./202698-homebody.json) |
 | Homebound | 154317 | [154317-homebound.json](./154317-homebound.json) |
 | Homebound | 176709 | [176709-homebound.json](./176709-homebound.json) |
@@ -12730,6 +12734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houkago Yuri Ecchi | 428352 | [428352-houkago-yuri-ecchi.json](./428352-houkago-yuri-ecchi.json) |
 | Houkagou Colorful Step: Bunka-bu! | 202597 | [202597-houkagou-colorful-step-bunka-bu.json](./202597-houkagou-colorful-step-bunka-bu.json) |
 | Houkagou Colorful Step: Undou-bu! | 202596 | [202596-houkagou-colorful-step-undou-bu.json](./202596-houkagou-colorful-step-undou-bu.json) |
+| Houkai Sanpukutsui | 414609 | [414609-houkai-sanpukutsui.json](./414609-houkai-sanpukutsui.json) |
 | Houkai-mura | 405250 | [405250-houkai-mura.json](./405250-houkai-mura.json) |
 | Houm | 417430 | [417430-houm.json](./417430-houm.json) |
 | Houma Hunter Lime | 117027 | [117027-houma-hunter-lime.json](./117027-houma-hunter-lime.json) |
