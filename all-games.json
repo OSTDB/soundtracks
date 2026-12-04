@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-04T00:35:56.312Z",
-  "total_soundtracks": 4026,
+  "generated_at": "2026-12-04T07:25:55.030Z",
+  "total_soundtracks": 4027,
   "games": [
     {
       "igdb_id": 292844,
@@ -5711,6 +5711,20 @@
         {
           "album_name": "Blind Fate Edo No Yami (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6wJ1DEM5Hso9Y70wpLUv0G",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 30009,
+      "game_name": "Blind Love",
+      "game_url": "https://ostdb.net/games/blind-love",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ce76ecc1403f2501d7865956",
+      "albums": [
+        {
+          "album_name": "Blind Love (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0oC8oN9jV4FlHR04zPu6JW",
           "apple_music_url": "",
           "album_link_url": ""
         }
