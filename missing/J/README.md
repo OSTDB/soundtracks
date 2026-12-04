@@ -1149,7 +1149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jelly Fruits Adventure: Magic Match 3 Puzzle | 262099 | [262099-jelly-fruits-adventure-magic-match-3-puzzle.json](./262099-jelly-fruits-adventure-magic-match-3-puzzle.json) |
 | Jelly God | 221721 | [221721-jelly-god.json](./221721-jelly-god.json) |
 | Jelly in the Dark | 215587 | [215587-jelly-in-the-dark.json](./215587-jelly-in-the-dark.json) |
-| Jelly in the sky | 29460 | [29460-jelly-in-the-sky.json](./29460-jelly-in-the-sky.json) |
 | Jelly Is Sticky | 158142 | [158142-jelly-is-sticky.json](./158142-jelly-is-sticky.json) |
 | Jelly Jam Blast | 105882 | [105882-jelly-jam-blast.json](./105882-jelly-jam-blast.json) |
 | Jelly Jellies | 108788 | [108788-jelly-jellies.json](./108788-jelly-jellies.json) |
@@ -1414,9 +1413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jet Girls | 130477 | [130477-jet-girls.json](./130477-jet-girls.json) |
 | Jet Grind Radio | 145186 | [145186-jet-grind-radio.json](./145186-jet-grind-radio.json) |
 | Jet Gunner: Refueled | 373316 | [373316-jet-gunner-refueled.json](./373316-jet-gunner-refueled.json) |
-| Jet Hero | 29636 | [29636-jet-hero.json](./29636-jet-hero.json) |
 | Jet Impulse | 72952 | [72952-jet-impulse.json](./72952-jet-impulse.json) |
-| Jet Island | 29588 | [29588-jet-island.json](./29588-jet-island.json) |
 | Jet Kave Adventure | 120288 | [120288-jet-kave-adventure.json](./120288-jet-kave-adventure.json) |
 | Jet Li: Rise to Honor | 22281 | [22281-jet-li-rise-to-honor.json](./22281-jet-li-rise-to-honor.json) |
 | Jet Moto | 198779 | [198779-jet-moto.json](./198779-jet-moto.json) |
@@ -3394,7 +3391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juda | 120780 | [120780-juda.json](./120780-juda.json) |
 | Judah Knight: Knights & Demons - Chapter 1 | 348135 | [348135-judah-knight-knights-and-demons-chapter-1.json](./348135-judah-knight-knights-and-demons-chapter-1.json) |
 | Judas | 228527 | [228527-judas.json](./228527-judas.json) |
-| Judas | 29714 | [29714-judas.json](./29714-judas.json) |
 | Judas Code | 61290 | [61290-judas-code.json](./61290-judas-code.json) |
 | Judas Priest: Road to Valhalla | 175162 | [175162-judas-priest-road-to-valhalla.json](./175162-judas-priest-road-to-valhalla.json) |
 | Jude | 172141 | [172141-jude.json](./172141-jude.json) |
