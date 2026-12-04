@@ -1720,6 +1720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SamuTale | 56897 | [56897-samutale.json](./56897-samutale.json) |
 | Samuza | 287215 | [287215-samuza.json](./287215-samuza.json) |
 | San Andreas Multiplayer | 199038 | [199038-san-andreas-multiplayer.json](./199038-san-andreas-multiplayer.json) |
+| San Baka Douchuuki | 396889 | [396889-san-baka-douchuuki.json](./396889-san-baka-douchuuki.json) |
 | San Bernardino | 414713 | [414713-san-bernardino.json](./414713-san-bernardino.json) |
 | San Camillo II | 108338 | [108338-san-camillo-ii.json](./108338-san-camillo-ii.json) |
 | San Diablos | 156995 | [156995-san-diablos.json](./156995-san-diablos.json) |
@@ -13002,6 +13003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Simple DS Series Vol.16: The Sagasou - Fushigi na Konchuu no Mori | 98679 | [98679-simple-ds-series-vol-16-the-sagasou-fushigi-na-konchuu-no-mori.json](./98679-simple-ds-series-vol-16-the-sagasou-fushigi-na-konchuu-no-mori.json) |
 | Simple DS Series Vol.48: The Saibanin - 1-tsu no Shinjitsu, 6-tsu no Kotae | 63622 | [63622-simple-ds-series-vol-48-the-saibanin-1-tsu-no-shinjitsu-6-tsu-no-kotae.json](./63622-simple-ds-series-vol-48-the-saibanin-1-tsu-no-shinjitsu-6-tsu-no-kotae.json) |
 | Simple Duel | 336976 | [336976-simple-duel.json](./336976-simple-duel.json) |
+| Simple Excavators | 397214 | [397214-simple-excavators.json](./397214-simple-excavators.json) |
 | Simple Farm | 143982 | [143982-simple-farm.json](./143982-simple-farm.json) |
 | Simple Fear | 157046 | [157046-simple-fear.json](./157046-simple-fear.json) |
 | Simple Fight 2 | 310135 | [310135-simple-fight-2.json](./310135-simple-fight-2.json) |
@@ -26078,6 +26080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Bikini Bottom Bust Up | 403626 | [403626-spongebob-squarepants-bikini-bottom-bust-up.json](./403626-spongebob-squarepants-bikini-bottom-bust-up.json) |
 | SpongeBob SquarePants: Bikini Bottom Chess | 148224 | [148224-spongebob-squarepants-bikini-bottom-chess.json](./148224-spongebob-squarepants-bikini-bottom-chess.json) |
 | SpongeBob SquarePants: Bundle | 286514 | [286514-spongebob-squarepants-bundle.json](./286514-spongebob-squarepants-bundle.json) |
+| SpongeBob SquarePants: Chop Chef | 396173 | [396173-spongebob-squarepants-chop-chef.json](./396173-spongebob-squarepants-chop-chef.json) |
 | Spongebob Squarepants: Clash of Triton | 285586 | [285586-spongebob-squarepants-clash-of-triton.json](./285586-spongebob-squarepants-clash-of-triton.json) |
 | SpongeBob SquarePants: Creature From the Krusty Krab | 248482 | [248482-spongebob-squarepants-creature-from-the-krusty-krab.json](./248482-spongebob-squarepants-creature-from-the-krusty-krab.json) |
 | SpongeBob SquarePants: Creature From the Krusty Krab | 248483 | [248483-spongebob-squarepants-creature-from-the-krusty-krab.json](./248483-spongebob-squarepants-creature-from-the-krusty-krab.json) |
