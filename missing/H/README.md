@@ -2827,6 +2827,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harvey Birdman: Attorney at Law | 4907 | [4907-harvey-birdman-attorney-at-law.json](./4907-harvey-birdman-attorney-at-law.json) |
 | Harvey Birdman: File Frenzy | 396381 | [396381-harvey-birdman-file-frenzy.json](./396381-harvey-birdman-file-frenzy.json) |
 | Harvey Birdman: I Object! | 397347 | [397347-harvey-birdman-i-object.json](./397347-harvey-birdman-i-object.json) |
+| Harvey Birdman: Stop That Sandwich | 396382 | [396382-harvey-birdman-stop-that-sandwich.json](./396382-harvey-birdman-stop-that-sandwich.json) |
 | Harvey Headbanger | 14106 | [14106-harvey-headbanger.json](./14106-harvey-headbanger.json) |
 | Harvey Norman: Windsor Queensland - Super Shareware: Games Volume 1 | 333858 | [333858-harvey-norman-windsor-queensland-super-shareware-games-volume-1.json](./333858-harvey-norman-windsor-queensland-super-shareware-games-volume-1.json) |
 | Harvey's Hundreds | 329310 | [329310-harveys-hundreds.json](./329310-harveys-hundreds.json) |
@@ -7442,6 +7443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Het Labyrint van Toetanchamon | 69901 | [69901-het-labyrint-van-toetanchamon.json](./69901-het-labyrint-van-toetanchamon.json) |
 | Hetai Age Urban | 385817 | [385817-hetai-age-urban.json](./385817-hetai-age-urban.json) |
 | HetaOni | 151950 | [151950-hetaoni.json](./151950-hetaoni.json) |
+| HetaOni (Cookie's Version) | 397216 | [397216-hetaoni-cookies-version.json](./397216-hetaoni-cookies-version.json) |
 | Hetepheres Tomb: Secrets of the Lost Queen | 367991 | [367991-hetepheres-tomb-secrets-of-the-lost-queen.json](./367991-hetepheres-tomb-secrets-of-the-lost-queen.json) |
 | Heterodox | 147484 | [147484-heterodox.json](./147484-heterodox.json) |
 | Heterotopias: In the 1989 Future | 125911 | [125911-heterotopias-in-the-1989-future.json](./125911-heterotopias-in-the-1989-future.json) |
@@ -10208,6 +10210,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold the Mine | 362284 | [362284-hold-the-mine.json](./362284-hold-the-mine.json) |
 | Hold The Noise | 292286 | [292286-hold-the-noise.json](./292286-hold-the-noise.json) |
 | Hold the Plates | 170073 | [170073-hold-the-plates.json](./170073-hold-the-plates.json) |
+| Hold the Rope | 397416 | [397416-hold-the-rope.json](./397416-hold-the-rope.json) |
 | Hold Up | 385504 | [385504-hold-up.json](./385504-hold-up.json) |
 | Hold Your Breadth DX | 374640 | [374640-hold-your-breadth-dx.json](./374640-hold-your-breadth-dx.json) |
 | Hold Your Breath | 421078 | [421078-hold-your-breath.json](./421078-hold-your-breath.json) |
