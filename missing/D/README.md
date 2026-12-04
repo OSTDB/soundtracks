@@ -10491,6 +10491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig to Escape: Obby | 393059 | [393059-dig-to-escape-obby.json](./393059-dig-to-escape-obby.json) |
 | Dig to the Stars | 113408 | [113408-dig-to-the-stars.json](./113408-dig-to-the-stars.json) |
 | Dig Too Deep | 402553 | [402553-dig-too-deep.json](./402553-dig-too-deep.json) |
+| Dig Up | 433012 | [433012-dig-up.json](./433012-dig-up.json) |
 | Dig VR | 299295 | [299295-dig-vr.json](./299295-dig-vr.json) |
 | Dig-N-Rig | 51309 | [51309-dig-n-rig.json](./51309-dig-n-rig.json) |
 | Dig-Rock: Documentary of Youthful Sounds | 225387 | [225387-dig-rock-documentary-of-youthful-sounds.json](./225387-dig-rock-documentary-of-youthful-sounds.json) |
@@ -12805,6 +12806,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divilethion | 176299 | [176299-divilethion.json](./176299-divilethion.json) |
 | Divilixa | 149456 | [149456-divilixa.json](./149456-divilixa.json) |
 | Divina | 293259 | [293259-divina.json](./293259-divina.json) |
+| Divina Comoedia: Vestibulum | 432931 | [432931-divina-comoedia-vestibulum.json](./432931-divina-comoedia-vestibulum.json) |
 | Divinastros | 306577 | [306577-divinastros.json](./306577-divinastros.json) |
 | Divination | 339102 | [339102-divination.json](./339102-divination.json) |
 | Divine | 229587 | [229587-divine.json](./229587-divine.json) |
@@ -12890,6 +12892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divinest Light | 151409 | [151409-divinest-light.json](./151409-divinest-light.json) |
 | Diving Bell | 184722 | [184722-diving-bell.json](./184722-diving-bell.json) |
 | Diving City | 142184 | [142184-diving-city.json](./142184-diving-city.json) |
+| Diving Club | 432972 | [432972-diving-club.json](./432972-diving-club.json) |
 | Diving Corsola | 71567 | [71567-diving-corsola.json](./71567-diving-corsola.json) |
 | Diving Disorder | 157567 | [157567-diving-disorder.json](./157567-diving-disorder.json) |
 | Diving Focus | 348368 | [348368-diving-focus.json](./348368-diving-focus.json) |
