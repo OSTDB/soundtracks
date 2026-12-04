@@ -1317,9 +1317,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salvatorem | 298714 | [298714-salvatorem.json](./298714-salvatorem.json) |
 | Salve a Fantasia | 387619 | [387619-salve-a-fantasia.json](./387619-salve-a-fantasia.json) |
 | Salvo | 184497 | [184497-salvo.json](./184497-salvo.json) |
+| Salvo | 409574 | [409574-salvo.json](./409574-salvo.json) |
 | Salvo Shuffle | 268952 | [268952-salvo-shuffle.json](./268952-salvo-shuffle.json) |
 | Salvo Subs | 316386 | [316386-salvo-subs.json](./316386-salvo-subs.json) |
 | Salvo! | 80055 | [80055-salvo.json](./80055-salvo.json) |
+| Salvo1 | 409575 | [409575-salvo1.json](./409575-salvo1.json) |
 | Salvus: Aries | 221278 | [221278-salvus-aries.json](./221278-salvus-aries.json) |
 | Salyut π | 157803 | [157803-salyut.json](./157803-salyut.json) |
 | Salzburg no Majo: The Witch of Salzburg | 80148 | [80148-salzburg-no-majo-the-witch-of-salzburg.json](./80148-salzburg-no-majo-the-witch-of-salzburg.json) |
@@ -7154,6 +7156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sevencore | 64622 | [64622-sevencore.json](./64622-sevencore.json) |
 | Sevenfall | 387540 | [387540-sevenfall.json](./387540-sevenfall.json) |
 | Sevens Card Game | 296554 | [296554-sevens-card-game.json](./296554-sevens-card-game.json) |
+| Seventeen no Kugiuchi Game | 410809 | [410809-seventeen-no-kugiuchi-game.json](./410809-seventeen-no-kugiuchi-game.json) |
 | Seventh | 344632 | [344632-seventh.json](./344632-seventh.json) |
 | Seventh Angel | 189129 | [189129-seventh-angel.json](./189129-seventh-angel.json) |
 | Seventh Cavalry | 60220 | [60220-seventh-cavalry.json](./60220-seventh-cavalry.json) |
@@ -9994,6 +9997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shinkan Senshi Eris no Bouken | 97379 | [97379-shinkan-senshi-eris-no-bouken.json](./97379-shinkan-senshi-eris-no-bouken.json) |
 | Shinkansen 0 | 292568 | [292568-shinkansen-0.json](./292568-shinkansen-0.json) |
 | Shinkansen Card Pull Simulator | 399783 | [399783-shinkansen-card-pull-simulator.json](./399783-shinkansen-card-pull-simulator.json) |
+| Shinkei Suijaku Tou | 410812 | [410812-shinkei-suijaku-tou.json](./410812-shinkei-suijaku-tou.json) |
 | Shinkei Suijaku: Indo-hen | 233409 | [233409-shinkei-suijaku-indo-hen.json](./233409-shinkei-suijaku-indo-hen.json) |
 | Shinkendo | 177241 | [177241-shinkendo.json](./177241-shinkendo.json) |
 | Shinki Kakusei Valcross | 412944 | [412944-shinki-kakusei-valcross.json](./412944-shinki-kakusei-valcross.json) |
@@ -10333,6 +10337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ShiroKuro: Shiroi Kokoro to Kuroi Tsurugi | 300444 | [300444-shirokuro-shiroi-kokoro-to-kuroi-tsurugi.json](./300444-shirokuro-shiroi-kokoro-to-kuroi-tsurugi.json) |
 | ShiroKuro's Adventure | 165787 | [165787-shirokuros-adventure.json](./165787-shirokuros-adventure.json) |
 | Shiromasu | 426526 | [426526-shiromasu.json](./426526-shiromasu.json) |
+| Shiromino | 410417 | [410417-shiromino.json](./410417-shiromino.json) |
 | Shirone: the Dragon Girl | 192782 | [192782-shirone-the-dragon-girl.json](./192782-shirone-the-dragon-girl.json) |
 | Shironeko Project Infinity | 105054 | [105054-shironeko-project-infinity.json](./105054-shironeko-project-infinity.json) |
 | Shirotsume Souwa Bangai-hen: Tsunakawa-sanchi no Christmas | 376706 | [376706-shirotsume-souwa-bangai-hen-tsunakawa-sanchi-no-christmas.json](./376706-shirotsume-souwa-bangai-hen-tsunakawa-sanchi-no-christmas.json) |
@@ -11411,6 +11416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shugo Chara! Spirit! Chara Formation-Rhythm | 124276 | [124276-shugo-chara-spirit-chara-formation-rhythm.json](./124276-shugo-chara-spirit-chara-formation-rhythm.json) |
 | Shǔguāng zhī Shī | 157116 | [157116-shuguang-zhi-shi.json](./157116-shuguang-zhi-shi.json) |
 | Shui's Odyssey | 296312 | [296312-shuis-odyssey.json](./296312-shuis-odyssey.json) |
+| Shuǐhǔ Shénshòu | 409621 | [409621-shuihu-shenshou.json](./409621-shuihu-shenshou.json) |
 | Shuǐhǔ Zhuàn | 138098 | [138098-shuihu-zhuan.json](./138098-shuihu-zhuan.json) |
 | Shuǐhǔ Zhuàn | 78259 | [78259-shuihu-zhuan.json](./78259-shuihu-zhuan.json) |
 | Shuǐhǔ Zhuàn zhī Qúnmó Fēngyún Lù | 295447 | [295447-shuihu-zhuan-zhi-qunmo-fengyun-lu.json](./295447-shuihu-zhuan-zhi-qunmo-fengyun-lu.json) |
@@ -23549,6 +23555,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Walk: Memory Games for Adults | 232538 | [232538-space-walk-memory-games-for-adults.json](./232538-space-walk-memory-games-for-adults.json) |
 | Space War | 171888 | [171888-space-war.json](./171888-space-war.json) |
 | Space War | 232222 | [232222-space-war.json](./232222-space-war.json) |
+| Space War | 409576 | [409576-space-war.json](./409576-space-war.json) |
 | Space War | 54792 | [54792-space-war.json](./54792-space-war.json) |
 | Space War - Retro Shooter | 96596 | [96596-space-war-retro-shooter.json](./96596-space-war-retro-shooter.json) |
 | Space War 2000 | 40831 | [40831-space-war-2000.json](./40831-space-war-2000.json) |
@@ -28807,6 +28814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starbirds | 73292 | [73292-starbirds.json](./73292-starbirds.json) |
 | Starbites | 235475 | [235475-starbites.json](./235475-starbites.json) |
 | Starblade | 138827 | [138827-starblade.json](./138827-starblade.json) |
+| Starblade | 409698 | [409698-starblade.json](./409698-starblade.json) |
 | StarBlade | 4244 | [4244-starblade.json](./4244-starblade.json) |
 | StarBlade Alpha | 59118 | [59118-starblade-alpha.json](./59118-starblade-alpha.json) |
 | Starblast | 68515 | [68515-starblast.json](./68515-starblast.json) |
@@ -29523,6 +29531,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starryard | 243501 | [243501-starryard.json](./243501-starryard.json) |
 | StarryMonogatari: Student's Terminal | 302103 | [302103-starrymonogatari-students-terminal.json](./302103-starrymonogatari-students-terminal.json) |
 | Stars | 32056 | [32056-stars.json](./32056-stars.json) |
+| Stars | 409634 | [409634-stars.json](./409634-stars.json) |
 | Stars and Empires: Colony Defense | 317078 | [317078-stars-and-empires-colony-defense.json](./317078-stars-and-empires-colony-defense.json) |
 | Stars and Ghosts | 90398 | [90398-stars-and-ghosts.json](./90398-stars-and-ghosts.json) |
 | Stars and Snowdrops | 115379 | [115379-stars-and-snowdrops.json](./115379-stars-and-snowdrops.json) |
@@ -31333,6 +31342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stock Stack | 312205 | [312205-stock-stack.json](./312205-stock-stack.json) |
 | Stock the Shelves | 357369 | [357369-stock-the-shelves.json](./357369-stock-the-shelves.json) |
 | Stock: Retail investors | 295542 | [295542-stock-retail-investors.json](./295542-stock-retail-investors.json) |
+| Stock: Stock Market Simulation | 409635 | [409635-stock-stock-market-simulation.json](./409635-stock-stock-market-simulation.json) |
 | Stockboy | 98318 | [98318-stockboy.json](./98318-stockboy.json) |
 | Stockcars Unleashed 2 | 95758 | [95758-stockcars-unleashed-2.json](./95758-stockcars-unleashed-2.json) |
 | Stocker | 40441 | [40441-stocker.json](./40441-stocker.json) |
@@ -37240,6 +37250,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario: Blue Twilight DX | 134746 | [134746-super-mario-blue-twilight-dx.json](./134746-super-mario-blue-twilight-dx.json) |
 | Super Mario: Bob-omb Blast | 313419 | [313419-super-mario-bob-omb-blast.json](./313419-super-mario-bob-omb-blast.json) |
 | Super Mario: Christmas Season | 268396 | [268396-super-mario-christmas-season.json](./268396-super-mario-christmas-season.json) |
+| Super Mario: Crimson Memories | 409757 | [409757-super-mario-crimson-memories.json](./409757-super-mario-crimson-memories.json) |
 | Super Mario: Dark Depths | 314105 | [314105-super-mario-dark-depths.json](./314105-super-mario-dark-depths.json) |
 | Super Mario: Endless Earth | 135177 | [135177-super-mario-endless-earth.json](./135177-super-mario-endless-earth.json) |
 | Super Mario: Fushigi no Janjanland | 230171 | [230171-super-mario-fushigi-no-janjanland.json](./230171-super-mario-fushigi-no-janjanland.json) |
@@ -41658,6 +41669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Synnergist | 2227 | [2227-synnergist.json](./2227-synnergist.json) |
 | Synnergy Games Bundle | 331474 | [331474-synnergy-games-bundle.json](./331474-synnergy-games-bundle.json) |
 | Synonym | 161587 | [161587-synonym.json](./161587-synonym.json) |
+| Synonym | 409674 | [409674-synonym.json](./409674-synonym.json) |
 | Synonym Match | 105759 | [105759-synonym-match.json](./105759-synonym-match.json) |
 | Synopsis Quest | 66166 | [66166-synopsis-quest.json](./66166-synopsis-quest.json) |
 | Synopsle | 265056 | [265056-synopsle.json](./265056-synopsle.json) |
