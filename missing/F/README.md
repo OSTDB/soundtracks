@@ -8447,7 +8447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flagship | 61563 | [61563-flagship.json](./61563-flagship.json) |
 | Flagships | 184876 | [184876-flagships.json](./184876-flagships.json) |
 | Flagsplosion | 38763 | [38763-flagsplosion.json](./38763-flagsplosion.json) |
-| Flagster | 29073 | [29073-flagster.json](./29073-flagster.json) |
 | Flail | 402415 | [402415-flail.json](./402415-flail.json) |
 | Flail Faster | 211823 | [211823-flail-faster.json](./211823-flail-faster.json) |
 | Flail Rider | 58365 | [58365-flail-rider.json](./58365-flail-rider.json) |
@@ -9087,7 +9086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flight Sim 2019 | 147704 | [147704-flight-sim-2019.json](./147704-flight-sim-2019.json) |
 | Flight Sim 2025 | 364802 | [364802-flight-sim-2025.json](./364802-flight-sim-2025.json) |
 | Flight Sim Toolkit | 79065 | [79065-flight-sim-toolkit.json](./79065-flight-sim-toolkit.json) |
-| Flight Sim World | 28453 | [28453-flight-sim-world.json](./28453-flight-sim-world.json) |
 | Flight Sims Air Cavalry Pilots | 175336 | [175336-flight-sims-air-cavalry-pilots.json](./175336-flight-sims-air-cavalry-pilots.json) |
 | Flight Simulation | 23062 | [23062-flight-simulation.json](./23062-flight-simulation.json) |
 | Flight Simulator | 69838 | [69838-flight-simulator.json](./69838-flight-simulator.json) |
@@ -9107,7 +9105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flight Simulator: VR | 30047 | [30047-flight-simulator-vr.json](./30047-flight-simulator-vr.json) |
 | Flight Squadron | 69887 | [69887-flight-squadron.json](./69887-flight-squadron.json) |
 | Flight Time | 347681 | [347681-flight-time.json](./347681-flight-time.json) |
-| Flight to Eternity | 28969 | [28969-flight-to-eternity.json](./28969-flight-to-eternity.json) |
 | Flight Unlimited | 3352 | [3352-flight-unlimited.json](./3352-flight-unlimited.json) |
 | Flight Unlimited 2K16 | 77440 | [77440-flight-unlimited-2k16.json](./77440-flight-unlimited-2k16.json) |
 | Flight Unlimited Helicopter | 174488 | [174488-flight-unlimited-helicopter.json](./174488-flight-unlimited-helicopter.json) |
@@ -9908,6 +9905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flutterfield | 367126 | [367126-flutterfield.json](./367126-flutterfield.json) |
 | Flutterly Floored | 415576 | [415576-flutterly-floored.json](./415576-flutterly-floored.json) |
 | Fluttershy Piano Tiles | 202388 | [202388-fluttershy-piano-tiles.json](./202388-fluttershy-piano-tiles.json) |
+| Fluttershy's Bunny Rescue | 402708 | [402708-fluttershys-bunny-rescue.json](./402708-fluttershys-bunny-rescue.json) |
 | Fluvsies: A Fluff to Luv | 227527 | [227527-fluvsies-a-fluff-to-luv.json](./227527-fluvsies-a-fluff-to-luv.json) |
 | Fluvstruck | 151372 | [151372-fluvstruck.json](./151372-fluvstruck.json) |
 | Flux | 140475 | [140475-flux.json](./140475-flux.json) |
