@@ -1672,6 +1672,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1984 Locospotter | 83110 | [83110-1984-locospotter.json](./83110-1984-locospotter.json) |
 | 1984 Rewired | 123940 | [123940-1984-rewired.json](./123940-1984-rewired.json) |
 | 1984: A Game of Government Management | 83716 | [83716-1984-a-game-of-government-management.json](./83716-1984-a-game-of-government-management.json) |
+| 1985 | 409895 | [409895-1985.json](./409895-1985.json) |
 | 1985: The Day After | 26150 | [26150-1985-the-day-after.json](./26150-1985-the-day-after.json) |
 | 1986 A Long Five Days | 301032 | [301032-1986-a-long-five-days.json](./301032-1986-a-long-five-days.json) |
 | 1986 Scary Mr. Chainsaw Escape | 314699 | [314699-1986-scary-mr-chainsaw-escape.json](./314699-1986-scary-mr-chainsaw-escape.json) |
