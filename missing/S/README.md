@@ -6086,6 +6086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seiso Bitch na Hitozuma Haruka-san to no Musabori Koubi Nisshi | 58977 | [58977-seiso-bitch-na-hitozuma-haruka-san-to-no-musabori-koubi-nisshi.json](./58977-seiso-bitch-na-hitozuma-haruka-san-to-no-musabori-koubi-nisshi.json) |
 | Seiso Master KEN | 155388 | [155388-seiso-master-ken.json](./155388-seiso-master-ken.json) |
 | Seisou no Amazones | 47649 | [47649-seisou-no-amazones.json](./47649-seisou-no-amazones.json) |
+| Seisou no Kaikou | 413080 | [413080-seisou-no-kaikou.json](./413080-seisou-no-kaikou.json) |
 | Seiteki na Ijime Desu ka? Iie, Gohoubi Desu! Gakuen no Idol-tachi ni Niku Vibe Atsukai de Sukikatte Seieki o Shiboritorareru Seikatsu | 59021 | [59021-seiteki-na-ijime-desu-ka-iie-gohoubi-desu-gakuen-no-idol-tachi-ni-niku-vibe-atsukai-de-sukikatte-seieki-o-shiboritorareru-seikatsu.json](./59021-seiteki-na-ijime-desu-ka-iie-gohoubi-desu-gakuen-no-idol-tachi-ni-niku-vibe-atsukai-de-sukikatte-seieki-o-shiboritorareru-seikatsu.json) |
 | Seito Kaichou de Amaenbou na Onee-chan ha Suki Desu ka? | 399191 | [399191-seito-kaichou-de-amaenbou-na-onee-chan-ha-suki-desu-ka.json](./399191-seito-kaichou-de-amaenbou-na-onee-chan-ha-suki-desu-ka.json) |
 | Seitokai no Ichizon: DS Suru Seitokai | 330008 | [330008-seitokai-no-ichizon-ds-suru-seitokai.json](./330008-seitokai-no-ichizon-ds-suru-seitokai.json) |
@@ -9764,6 +9765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shin Megami Tensei: Deep Strange Journey - 25th Anniversary Special Box | 136903 | [136903-shin-megami-tensei-deep-strange-journey-25th-anniversary-special-box.json](./136903-shin-megami-tensei-deep-strange-journey-25th-anniversary-special-box.json) |
 | Shin Megami Tensei: Devil Children | 413279 | [413279-shin-megami-tensei-devil-children.json](./413279-shin-megami-tensei-devil-children.json) |
 | Shin Megami Tensei: Devil Children - Aka no Sho | 71306 | [71306-shin-megami-tensei-devil-children-aka-no-sho.json](./71306-shin-megami-tensei-devil-children-aka-no-sho.json) |
+| Shin Megami Tensei: Devil Children - Appli de Call! | 413277 | [413277-shin-megami-tensei-devil-children-appli-de-call.json](./413277-shin-megami-tensei-devil-children-appli-de-call.json) |
 | Shin Megami Tensei: Devil Children - Black/Red Book | 77958 | [77958-shin-megami-tensei-devil-children-black-red-book.json](./77958-shin-megami-tensei-devil-children-black-red-book.json) |
 | Shin Megami Tensei: Devil Children - Honoo no Sho | 65864 | [65864-shin-megami-tensei-devil-children-honoo-no-sho.json](./65864-shin-megami-tensei-devil-children-honoo-no-sho.json) |
 | Shin Megami Tensei: Devil Children - Koori no Sho | 92475 | [92475-shin-megami-tensei-devil-children-koori-no-sho.json](./92475-shin-megami-tensei-devil-children-koori-no-sho.json) |
@@ -12368,6 +12370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silenus | 301875 | [301875-silenus.json](./301875-silenus.json) |
 | Sileo: Tales of a New Dawn | 140917 | [140917-sileo-tales-of-a-new-dawn.json](./140917-sileo-tales-of-a-new-dawn.json) |
 | Silfade Gensoutan | 249769 | [249769-silfade-gensoutan.json](./249769-silfade-gensoutan.json) |
+| Silfade Kenbunroku | 412824 | [412824-silfade-kenbunroku.json](./412824-silfade-kenbunroku.json) |
 | Silhouette | 132061 | [132061-silhouette.json](./132061-silhouette.json) |
 | Silhouette | 233673 | [233673-silhouette.json](./233673-silhouette.json) |
 | Silhouette Mirage | 1356 | [1356-silhouette-mirage.json](./1356-silhouette-mirage.json) |
@@ -28912,6 +28915,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stardate 20X7 | 139093 | [139093-stardate-20x7.json](./139093-stardate-20x7.json) |
 | Stardawn Heroes | 270900 | [270900-stardawn-heroes.json](./270900-stardawn-heroes.json) |
 | Stardeus | 139453 | [139453-stardeus.json](./139453-stardeus.json) |
+| Stardew 3DVR | 411558 | [411558-stardew-3dvr.json](./411558-stardew-3dvr.json) |
 | Stardew Valley Expanded | 210537 | [210537-stardew-valley-expanded.json](./210537-stardew-valley-expanded.json) |
 | Stardew Valley: Collector's Edition | 42895 | [42895-stardew-valley-collectors-edition.json](./42895-stardew-valley-collectors-edition.json) |
 | Stardiver | 150279 | [150279-stardiver.json](./150279-stardiver.json) |
@@ -33494,6 +33498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Styx: Vertical Platformer | 181535 | [181535-styx-vertical-platformer.json](./181535-styx-vertical-platformer.json) |
 | Su and the Quest for meaning | 27532 | [27532-su-and-the-quest-for-meaning.json](./27532-su-and-the-quest-for-meaning.json) |
 | Su Doku Classic 2 | 410435 | [410435-su-doku-classic-2.json](./410435-su-doku-classic-2.json) |
+| Su Doku Plus | 412665 | [412665-su-doku-plus.json](./412665-su-doku-plus.json) |
 | Su Hack | 111002 | [111002-su-hack.json](./111002-su-hack.json) |
 | SU the Son of Gaia | 211795 | [211795-su-the-son-of-gaia.json](./211795-su-the-son-of-gaia.json) |
 | Su-27 Flanker | 22621 | [22621-su-27-flanker.json](./22621-su-27-flanker.json) |
@@ -34060,6 +34065,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sudoku Companion | 103543 | [103543-sudoku-companion.json](./103543-sudoku-companion.json) |
 | Sudoku Constellation | 292281 | [292281-sudoku-constellation.json](./292281-sudoku-constellation.json) |
 | Sudoku Daily | 87424 | [87424-sudoku-daily.json](./87424-sudoku-daily.json) |
+| Sudoku Deluxe Handheld | 413095 | [413095-sudoku-deluxe-handheld.json](./413095-sudoku-deluxe-handheld.json) |
 | Sudoku Dreams | 149919 | [149919-sudoku-dreams.json](./149919-sudoku-dreams.json) |
 | Sudoku Dreams | 379021 | [379021-sudoku-dreams.json](./379021-sudoku-dreams.json) |
 | Sudoku Dreams: Hints Pack | 379020 | [379020-sudoku-dreams-hints-pack.json](./379020-sudoku-dreams-hints-pack.json) |
