@@ -10782,7 +10782,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fast and the Furious: Tokyo Drift | 23083 | [23083-the-fast-and-the-furious-tokyo-drift.json](./23083-the-fast-and-the-furious-tokyo-drift.json) |
 | The Fast Food Nation Game | 396165 | [396165-the-fast-food-nation-game.json](./396165-the-fast-food-nation-game.json) |
 | The Fast Journey | 276309 | [276309-the-fast-journey.json](./276309-the-fast-journey.json) |
-| The Fastest Fist | 30912 | [30912-the-fastest-fist.json](./30912-the-fastest-fist.json) |
 | The Fat Cat Fest | 332317 | [332317-the-fat-cat-fest.json](./332317-the-fat-cat-fest.json) |
 | The Fate | 27618 | [27618-the-fate.json](./27618-the-fate.json) |
 | The Fate of Baldr | 211209 | [211209-the-fate-of-baldr.json](./211209-the-fate-of-baldr.json) |
