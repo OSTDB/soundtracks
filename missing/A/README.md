@@ -352,7 +352,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Deep Rest | 253539 | [253539-a-deep-rest.json](./253539-a-deep-rest.json) |
 | A Deep World | 377489 | [377489-a-deep-world.json](./377489-a-deep-world.json) |
 | A Delver Dreams Their Own Demise | 333845 | [333845-a-delver-dreams-their-own-demise.json](./333845-a-delver-dreams-their-own-demise.json) |
-| A Demon's Game: Episode 1 | 30053 | [30053-a-demons-game-episode-1.json](./30053-a-demons-game-episode-1.json) |
 | A Description of the Newest Sculpture in the Gallery | 401255 | [401255-a-description-of-the-newest-sculpture-in-the-gallery.json](./401255-a-description-of-the-newest-sculpture-in-the-gallery.json) |
 | A Desert Christmas Story | 235974 | [235974-a-desert-christmas-story.json](./235974-a-desert-christmas-story.json) |
 | A Desert Dusk | 280226 | [280226-a-desert-dusk.json](./280226-a-desert-dusk.json) |
@@ -6901,7 +6900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airport Mania: First Flight HD | 175282 | [175282-airport-mania-first-flight-hd.json](./175282-airport-mania-first-flight-hd.json) |
 | Airport Mania: Non-Stop Flights | 63985 | [63985-airport-mania-non-stop-flights.json](./63985-airport-mania-non-stop-flights.json) |
 | Airport Master | 208904 | [208904-airport-master.json](./208904-airport-master.json) |
-| Airport Master | 29649 | [29649-airport-master.json](./29649-airport-master.json) |
 | Airport Panic | 367886 | [367886-airport-panic.json](./367886-airport-panic.json) |
 | Airport Police Contraband Simulator: Border Patrol | 324982 | [324982-airport-police-contraband-simulator-border-patrol.json](./324982-airport-police-contraband-simulator-border-patrol.json) |
 | Airport Police Simulator | 374416 | [374416-airport-police-simulator.json](./374416-airport-police-simulator.json) |
@@ -7490,7 +7488,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alcatraz Harry | 13943 | [13943-alcatraz-harry.json](./13943-alcatraz-harry.json) |
 | Alcatraz: A Fuga Impossível | 218835 | [218835-alcatraz-a-fuga-impossivel.json](./218835-alcatraz-a-fuga-impossivel.json) |
 | Alcatraz: Prison Escape | 27452 | [27452-alcatraz-prison-escape.json](./27452-alcatraz-prison-escape.json) |
-| Alcatraz: VR Escape Room | 29938 | [29938-alcatraz-vr-escape-room.json](./29938-alcatraz-vr-escape-room.json) |
 | Alcazar | 375782 | [375782-alcazar.json](./375782-alcazar.json) |
 | Alcazar | 86184 | [86184-alcazar.json](./86184-alcazar.json) |
 | Alcazar: The Forgotten Fortress | 12248 | [12248-alcazar-the-forgotten-fortress.json](./12248-alcazar-the-forgotten-fortress.json) |
@@ -15527,7 +15524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Archery Land | 214036 | [214036-archery-land.json](./214036-archery-land.json) |
 | Archery Legend | 319942 | [319942-archery-legend.json](./319942-archery-legend.json) |
 | Archery Physics Objects Destruction Apple shooter | 100824 | [100824-archery-physics-objects-destruction-apple-shooter.json](./100824-archery-physics-objects-destruction-apple-shooter.json) |
-| Archery Practice VR | 29558 | [29558-archery-practice-vr.json](./29558-archery-practice-vr.json) |
 | Archery Pro | 311606 | [311606-archery-pro.json](./311606-archery-pro.json) |
 | Archery Pro with James Jean Trickshots | 425831 | [425831-archery-pro-with-james-jean-trickshots.json](./425831-archery-pro-with-james-jean-trickshots.json) |
 | Archery Red | 272199 | [272199-archery-red.json](./272199-archery-red.json) |
@@ -15862,7 +15858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arena 8 | 100469 | [100469-arena-8.json](./100469-arena-8.json) |
 | Arena 9th | 266071 | [266071-arena-9th.json](./266071-arena-9th.json) |
 | Arena Allstars | 125172 | [125172-arena-allstars.json](./125172-arena-allstars.json) |
-| Arena an Age of Barbarians story | 30077 | [30077-arena-an-age-of-barbarians-story.json](./30077-arena-an-age-of-barbarians-story.json) |
 | Arena Battle | 230960 | [230960-arena-battle.json](./230960-arena-battle.json) |
 | Arena Battle Champions | 228754 | [228754-arena-battle-champions.json](./228754-arena-battle-champions.json) |
 | Arena Blues: Requiem for 35 | 416113 | [416113-arena-blues-requiem-for-35.json](./416113-arena-blues-requiem-for-35.json) |
@@ -16687,7 +16682,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arms of Telos | 65839 | [65839-arms-of-telos.json](./65839-arms-of-telos.json) |
 | Arms Race | 425844 | [425844-arms-race.json](./425844-arms-race.json) |
 | Arms Race 2 | 236420 | [236420-arms-race-2.json](./236420-arms-race-2.json) |
-| Arms Race: TCWE | 29691 | [29691-arms-race-tcwe.json](./29691-arms-race-tcwe.json) |
 | Arms Race: TCWE - Industrialization | 172191 | [172191-arms-race-tcwe-industrialization.json](./172191-arms-race-tcwe-industrialization.json) |
 | Arms Race: TCWE - Politics | 170914 | [170914-arms-race-tcwe-politics.json](./170914-arms-race-tcwe-politics.json) |
 | Arms Remix | 294549 | [294549-arms-remix.json](./294549-arms-remix.json) |
@@ -20722,7 +20716,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Autumn Leaves | 176920 | [176920-autumn-leaves.json](./176920-autumn-leaves.json) |
 | Autumn Leaves | 216345 | [216345-autumn-leaves.json](./216345-autumn-leaves.json) |
 | Autumn Leaves II | 179870 | [179870-autumn-leaves-ii.json](./179870-autumn-leaves-ii.json) |
-| Autumn Night 3D Shooter | 29723 | [29723-autumn-night-3d-shooter.json](./29723-autumn-night-3d-shooter.json) |
 | Autumn Rail | 374326 | [374326-autumn-rail.json](./374326-autumn-rail.json) |
 | Autumn Romance | 191039 | [191039-autumn-romance.json](./191039-autumn-romance.json) |
 | Autumn Soil | 184998 | [184998-autumn-soil.json](./184998-autumn-soil.json) |
