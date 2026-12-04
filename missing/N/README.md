@@ -109,7 +109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NadeRevo! Nadeshiko Revolution | 145084 | [145084-naderevo-nadeshiko-revolution.json](./145084-naderevo-nadeshiko-revolution.json) |
 | Nadeshiko's Dollhouse | 294628 | [294628-nadeshikos-dollhouse.json](./294628-nadeshikos-dollhouse.json) |
 | Nadia Training Plan | 97726 | [97726-nadia-training-plan.json](./97726-nadia-training-plan.json) |
-| Nadia Was Here | 28491 | [28491-nadia-was-here.json](./28491-nadia-was-here.json) |
 | Nadine in: Diamond in the Grave | 279725 | [279725-nadine-in-diamond-in-the-grave.json](./279725-nadine-in-diamond-in-the-grave.json) |
 | Nadir: A Grimdark Deckbuilder | 142956 | [142956-nadir-a-grimdark-deckbuilder.json](./142956-nadir-a-grimdark-deckbuilder.json) |
 | Nadir: Giant Hunter | 312958 | [312958-nadir-giant-hunter.json](./312958-nadir-giant-hunter.json) |
