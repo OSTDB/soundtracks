@@ -388,7 +388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mad Crash Racing | 234323 | [234323-mad-crash-racing.json](./234323-mad-crash-racing.json) |
 | Mad Crasher | 40078 | [40078-mad-crasher.json](./40078-mad-crasher.json) |
 | Mad Daedalus | 218160 | [218160-mad-daedalus.json](./218160-mad-daedalus.json) |
-| Mad Dagger | 29148 | [29148-mad-dagger.json](./29148-mad-dagger.json) |
 | Mad Dagger 2 | 100597 | [100597-mad-dagger-2.json](./100597-mad-dagger-2.json) |
 | Mad Defense | 213583 | [213583-mad-defense.json](./213583-mad-defense.json) |
 | Mad Devils | 142621 | [142621-mad-devils.json](./142621-mad-devils.json) |
@@ -1333,7 +1332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Hentai Puzzle | 378817 | [378817-magic-hentai-puzzle.json](./378817-magic-hentai-puzzle.json) |
 | Magic Hero Incremental | 386446 | [386446-magic-hero-incremental.json](./386446-magic-hero-incremental.json) |
 | Magic Heroes | 120261 | [120261-magic-heroes.json](./120261-magic-heroes.json) |
-| Magic Heroes: Save Our Park | 28911 | [28911-magic-heroes-save-our-park.json](./28911-magic-heroes-save-our-park.json) |
 | Magic Hop | 221354 | [221354-magic-hop.json](./221354-magic-hop.json) |
 | Magic Hour | 30093 | [30093-magic-hour.json](./30093-magic-hour.json) |
 | Magic Inn | 258799 | [258799-magic-inn.json](./258799-magic-inn.json) |
@@ -2300,7 +2298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Party Pack | 268203 | [268203-mahjong-party-pack.json](./268203-mahjong-party-pack.json) |
 | Mahjong Pirate Journey | 213212 | [213212-mahjong-pirate-journey.json](./213212-mahjong-pirate-journey.json) |
 | Mahjong Police | 57397 | [57397-mahjong-police.json](./57397-mahjong-police.json) |
-| Mahjong Pretty Girls Battle | 28584 | [28584-mahjong-pretty-girls-battle.json](./28584-mahjong-pretty-girls-battle.json) |
 | Mahjong Quest | 228610 | [228610-mahjong-quest.json](./228610-mahjong-quest.json) |
 | Mahjong Quest | 286435 | [286435-mahjong-quest.json](./286435-mahjong-quest.json) |
 | Mahjong Quest Collection | 27850 | [27850-mahjong-quest-collection.json](./27850-mahjong-quest-collection.json) |
@@ -3961,7 +3958,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marble Crownfall | 419280 | [419280-marble-crownfall.json](./419280-marble-crownfall.json) |
 | Marble Drop | 360629 | [360629-marble-drop.json](./360629-marble-drop.json) |
 | Marble Drop | 69994 | [69994-marble-drop.json](./69994-marble-drop.json) |
-| Marble Duel | 28582 | [28582-marble-duel.json](./28582-marble-duel.json) |
 | Marble Evolution | 419960 | [419960-marble-evolution.json](./419960-marble-evolution.json) |
 | Marble Flow | 319311 | [319311-marble-flow.json](./319311-marble-flow.json) |
 | Marble FX | 428284 | [428284-marble-fx.json](./428284-marble-fx.json) |
@@ -6964,6 +6960,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | May I Take Your Order? | 123025 | [123025-may-i-take-your-order.json](./123025-may-i-take-your-order.json) |
 | May Sky | 350362 | [350362-may-sky.json](./350362-may-sky.json) |
 | May the Cards Lay Out a Straight | 390989 | [390989-may-the-cards-lay-out-a-straight.json](./390989-may-the-cards-lay-out-a-straight.json) |
+| May Your Knives Be Sharp and Your Bullets Sharper | 401252 | [401252-may-your-knives-be-sharp-and-your-bullets-sharper.json](./401252-may-your-knives-be-sharp-and-your-bullets-sharper.json) |
 | May Your Memory Be a Blessing | 308422 | [308422-may-your-memory-be-a-blessing.json](./308422-may-your-memory-be-a-blessing.json) |
 | May's Journey | 320058 | [320058-mays-journey.json](./320058-mays-journey.json) |
 | May's Mysteries: The Secret of Dragonville | 17928 | [17928-mays-mysteries-the-secret-of-dragonville.json](./17928-mays-mysteries-the-secret-of-dragonville.json) |
@@ -9241,7 +9238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Motion | 422632 | [422632-mega-motion.json](./422632-mega-motion.json) |
 | Mega Museum | 108294 | [108294-mega-museum.json](./108294-mega-museum.json) |
 | Mega Mutant Escape: Hulk Edition | 187070 | [187070-mega-mutant-escape-hulk-edition.json](./187070-mega-mutant-escape-hulk-edition.json) |
-| Mega Overload | 29060 | [29060-mega-overload.json](./29060-mega-overload.json) |
 | Mega Party a Tootuff Adventure | 126339 | [126339-mega-party-a-tootuff-adventure.json](./126339-mega-party-a-tootuff-adventure.json) |
 | Mega Pede | 78990 | [78990-mega-pede.json](./78990-mega-pede.json) |
 | Mega Phoenix | 41158 | [41158-mega-phoenix.json](./41158-mega-phoenix.json) |
@@ -17279,7 +17275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Molekraft | 388353 | [388353-molekraft.json](./388353-molekraft.json) |
 | Molekular: Puzzle Adventure | 259889 | [259889-molekular-puzzle-adventure.json](./259889-molekular-puzzle-adventure.json) |
 | Molemania | 354735 | [354735-molemania.json](./354735-molemania.json) |
-| Molemen Must Die! | 29316 | [29316-molemen-must-die.json](./29316-molemen-must-die.json) |
 | Molementum | 296721 | [296721-molementum.json](./296721-molementum.json) |
 | Moleshine Cooking Simulator | 237057 | [237057-moleshine-cooking-simulator.json](./237057-moleshine-cooking-simulator.json) |
 | Molest | 384332 | [384332-molest.json](./384332-molest.json) |
@@ -23730,6 +23725,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Girlfriends | 306289 | [306289-my-girlfriends.json](./306289-my-girlfriends.json) |
 | My Girls’ Secrets | 277480 | [277480-my-girls-secrets.json](./277480-my-girls-secrets.json) |
 | My Gnome Wife Left Me | 278459 | [278459-my-gnome-wife-left-me.json](./278459-my-gnome-wife-left-me.json) |
+| My God Is the Sun | 401226 | [401226-my-god-is-the-sun.json](./401226-my-god-is-the-sun.json) |
 | My Goddess Girlfriend | 229875 | [229875-my-goddess-girlfriend.json](./229875-my-goddess-girlfriend.json) |
 | My Goddess of Love | 114406 | [114406-my-goddess-of-love.json](./114406-my-goddess-of-love.json) |
 | My Golf | 282738 | [282738-my-golf.json](./282738-my-golf.json) |
@@ -25217,7 +25213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Quest | 369818 | [369818-mystery-quest.json](./369818-mystery-quest.json) |
 | Mystery Quest | 48195 | [48195-mystery-quest.json](./48195-mystery-quest.json) |
 | Mystery Quest: Curse of the Ancient Spirits | 65918 | [65918-mystery-quest-curse-of-the-ancient-spirits.json](./65918-mystery-quest-curse-of-the-ancient-spirits.json) |
-| Mystery Riddles | 29371 | [29371-mystery-riddles.json](./29371-mystery-riddles.json) |
 | Mystery Science Theater 3000 Presents: Detective | 310680 | [310680-mystery-science-theater-3000-presents-detective.json](./310680-mystery-science-theater-3000-presents-detective.json) |
 | Mystery Series: A Vampire Tale | 54244 | [54244-mystery-series-a-vampire-tale.json](./54244-mystery-series-a-vampire-tale.json) |
 | Mystery Society 2: Hidden Puzzles | 250954 | [250954-mystery-society-2-hidden-puzzles.json](./250954-mystery-society-2-hidden-puzzles.json) |
