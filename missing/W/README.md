@@ -411,6 +411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walk | 407731 | [407731-walk.json](./407731-walk.json) |
 | Walk and Stroll | 239728 | [239728-walk-and-stroll.json](./239728-walk-and-stroll.json) |
 | Walk Around And Do Nothing | 392358 | [392358-walk-around-and-do-nothing.json](./392358-walk-around-and-do-nothing.json) |
+| Walk Around and Do Nothing 2 | 432637 | [432637-walk-around-and-do-nothing-2.json](./432637-walk-around-and-do-nothing-2.json) |
 | Walk Around the World | 414532 | [414532-walk-around-the-world.json](./414532-walk-around-the-world.json) |
 | Walk Around this Place | 229096 | [229096-walk-around-this-place.json](./229096-walk-around-this-place.json) |
 | Walk Hero | 199747 | [199747-walk-hero.json](./199747-walk-hero.json) |
@@ -8601,6 +8602,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woof Blaster | 34553 | [34553-woof-blaster.json](./34553-woof-blaster.json) |
 | WoofChat | 268158 | [268158-woofchat.json](./268158-woofchat.json) |
 | Woofice Chair! | 183525 | [183525-woofice-chair.json](./183525-woofice-chair.json) |
+| Woofstmas | 432621 | [432621-woofstmas.json](./432621-woofstmas.json) |
 | WoofWatch | 396644 | [396644-woofwatch.json](./396644-woofwatch.json) |
 | Woofy Run | 373017 | [373017-woofy-run.json](./373017-woofy-run.json) |
 | Woogles | 321119 | [321119-woogles.json](./321119-woogles.json) |
