@@ -1297,7 +1297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naval War: Arctic Circle - Operation Tarnhelm | 10590 | [10590-naval-war-arctic-circle-operation-tarnhelm.json](./10590-naval-war-arctic-circle-operation-tarnhelm.json) |
 | Naval Warfare | 16245 | [16245-naval-warfare.json](./16245-naval-warfare.json) |
 | Naval Warfare Multi-shot | 344919 | [344919-naval-warfare-multi-shot.json](./344919-naval-warfare-multi-shot.json) |
-| Navalia | 30639 | [30639-navalia.json](./30639-navalia.json) |
 | Navalny: A Nightmare of Corrupt | 123572 | [123572-navalny-a-nightmare-of-corrupt.json](./123572-navalny-a-nightmare-of-corrupt.json) |
 | Navalny: Posledniy miting | 111016 | [111016-navalny-posledniy-miting.json](./111016-navalny-posledniy-miting.json) |
 | Navarone | 69478 | [69478-navarone.json](./69478-navarone.json) |
@@ -2687,7 +2686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Aileron | 110736 | [110736-neon-aileron.json](./110736-neon-aileron.json) |
 | Neon Apex: Beyond the Limit | 332863 | [332863-neon-apex-beyond-the-limit.json](./332863-neon-apex-beyond-the-limit.json) |
 | Neon Arena | 171309 | [171309-neon-arena.json](./171309-neon-arena.json) |
-| Neon Arena | 30516 | [30516-neon-arena.json](./30516-neon-arena.json) |
 | Neon Ascending | 337018 | [337018-neon-ascending.json](./337018-neon-ascending.json) |
 | Neon Auto Party | 285103 | [285103-neon-auto-party.json](./285103-neon-auto-party.json) |
 | Neon Baller 0.1 | 151706 | [151706-neon-baller-0-1.json](./151706-neon-baller-0-1.json) |
@@ -3067,7 +3065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neptune Have Mercy | 59758 | [59758-neptune-have-mercy.json](./59758-neptune-have-mercy.json) |
 | Neptune Island | 319796 | [319796-neptune-island.json](./319796-neptune-island.json) |
 | Neptune Spear | 371424 | [371424-neptune-spear.json](./371424-neptune-spear.json) |
-| Neptune: Arena FPS | 30468 | [30468-neptune-arena-fps.json](./30468-neptune-arena-fps.json) |
 | Neptune's Daughters | 40958 | [40958-neptunes-daughters.json](./40958-neptunes-daughters.json) |
 | Neptune's Garden | 231340 | [231340-neptunes-garden.json](./231340-neptunes-garden.json) |
 | Neptune's Nasties | 72545 | [72545-neptunes-nasties.json](./72545-neptunes-nasties.json) |
@@ -3467,7 +3464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Never Forget to Nausicaä Game Forever | 253695 | [253695-never-forget-to-nausicaa-game-forever.json](./253695-never-forget-to-nausicaa-game-forever.json) |
 | Never Forgotten | 239639 | [239639-never-forgotten.json](./239639-never-forgotten.json) |
 | Never Give Up | 81183 | [81183-never-give-up.json](./81183-never-give-up.json) |
-| Never give up! | 30540 | [30540-never-give-up.json](./30540-never-give-up.json) |
 | Never Gives Up Her Dead | 290350 | [290350-never-gives-up-her-dead.json](./290350-never-gives-up-her-dead.json) |
 | Never Go Home | 120880 | [120880-never-go-home.json](./120880-never-go-home.json) |
 | Never Going Home | 142299 | [142299-never-going-home.json](./142299-never-going-home.json) |
@@ -4120,7 +4116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Next Station: Zombies | 255278 | [255278-next-station-zombies.json](./255278-next-station-zombies.json) |
 | Next Step | 178655 | [178655-next-step.json](./178655-next-step.json) |
 | Next Stop | 87314 | [87314-next-stop.json](./87314-next-stop.json) |
-| Next Stop 2 | 30906 | [30906-next-stop-2.json](./30906-next-stop-2.json) |
 | Next Stop 3 | 115593 | [115593-next-stop-3.json](./115593-next-stop-3.json) |
 | Next Stop Mobile | 197855 | [197855-next-stop-mobile.json](./197855-next-stop-mobile.json) |
 | Next Stop Nowhere | 136743 | [136743-next-stop-nowhere.json](./136743-next-stop-nowhere.json) |
@@ -5480,7 +5475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightwater | 386296 | [386296-nightwater.json](./386296-nightwater.json) |
 | Nightway | 236585 | [236585-nightway.json](./236585-nightway.json) |
 | Nightwolf: Survive the Megadome | 68995 | [68995-nightwolf-survive-the-megadome.json](./68995-nightwolf-survive-the-megadome.json) |
-| NightZ | 30711 | [30711-nightz.json](./30711-nightz.json) |
 | NightZero:Mistiltein | 125356 | [125356-nightzero-mistiltein.json](./125356-nightzero-mistiltein.json) |
 | Nightzoid | 260637 | [260637-nightzoid.json](./260637-nightzoid.json) |
 | Nigredo | 346143 | [346143-nigredo.json](./346143-nigredo.json) |
@@ -6045,7 +6039,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Shuriken Master | 300855 | [300855-ninja-shuriken-master.json](./300855-ninja-shuriken-master.json) |
 | Ninja Simulator | 136592 | [136592-ninja-simulator.json](./136592-ninja-simulator.json) |
 | Ninja Slayer: Neo-Saitama In Flames | 298395 | [298395-ninja-slayer-neo-saitama-in-flames.json](./298395-ninja-slayer-neo-saitama-in-flames.json) |
-| Ninja Smasher! | 30625 | [30625-ninja-smasher.json](./30625-ninja-smasher.json) |
 | Ninja Sneaking R | 201533 | [201533-ninja-sneaking-r.json](./201533-ninja-sneaking-r.json) |
 | Ninja Sneaking VS | 244892 | [244892-ninja-sneaking-vs.json](./244892-ninja-sneaking-vs.json) |
 | Ninja Soldier | 96154 | [96154-ninja-soldier.json](./96154-ninja-soldier.json) |
