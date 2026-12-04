@@ -806,6 +806,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madoka Etoile | 82570 | [82570-madoka-etoile.json](./82570-madoka-etoile.json) |
 | Madoka Magica Grief Syndrome | 27361 | [27361-madoka-magica-grief-syndrome.json](./27361-madoka-magica-grief-syndrome.json) |
 | Madoka Magica Magia Exedra | 307774 | [307774-madoka-magica-magia-exedra.json](./307774-madoka-magica-magia-exedra.json) |
+| Madoka Magica: Try Another Story | 398104 | [398104-madoka-magica-try-another-story.json](./398104-madoka-magica-try-another-story.json) |
 | Madolica | 101168 | [101168-madolica.json](./101168-madolica.json) |
 | Madonna Simulator | 176379 | [176379-madonna-simulator.json](./176379-madonna-simulator.json) |
 | Madora | 333340 | [333340-madora.json](./333340-madora.json) |
@@ -3585,6 +3586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manhole | 231719 | [231719-manhole.json](./231719-manhole.json) |
 | Manhole | 232789 | [232789-manhole.json](./232789-manhole.json) |
 | Manhole-e: Classic Version | 92847 | [92847-manhole-e-classic-version.json](./92847-manhole-e-classic-version.json) |
+| Mànhuà Chánzú | 398563 | [398563-manhua-chanzu.json](./398563-manhua-chanzu.json) |
 | Manhunt | 1971 | [1971-manhunt.json](./1971-manhunt.json) |
 | Manhunt 2 | 1972 | [1972-manhunt-2.json](./1972-manhunt-2.json) |
 | Manhunt 2: Uncut Version | 138336 | [138336-manhunt-2-uncut-version.json](./138336-manhunt-2-uncut-version.json) |
@@ -4659,6 +4661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario no Photopi: Illustrations - Postal Cards 1 | 350656 | [350656-mario-no-photopi-illustrations-postal-cards-1.json](./350656-mario-no-photopi-illustrations-postal-cards-1.json) |
 | Mario Noir | 323924 | [323924-mario-noir.json](./323924-mario-noir.json) |
 | Mario on Indigo Island | 218092 | [218092-mario-on-indigo-island.json](./218092-mario-on-indigo-island.json) |
+| Mario Open Golf | 400912 | [400912-mario-open-golf.json](./400912-mario-open-golf.json) |
 | Mario Paint | 8203 | [8203-mario-paint.json](./8203-mario-paint.json) |
 | Mario Paint 64 | 175957 | [175957-mario-paint-64.json](./175957-mario-paint-64.json) |
 | Mario Paint BS Ban | 65974 | [65974-mario-paint-bs-ban.json](./65974-mario-paint-bs-ban.json) |
@@ -14863,6 +14866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini MSX | 273531 | [273531-mini-msx.json](./273531-mini-msx.json) |
 | Mini Murder Mysteries | 405019 | [405019-mini-murder-mysteries.json](./405019-mini-murder-mysteries.json) |
 | Mini Ninjas | 2192 | [2192-mini-ninjas.json](./2192-mini-ninjas.json) |
+| Mini Ninjas | 398389 | [398389-mini-ninjas.json](./398389-mini-ninjas.json) |
 | Mini Ninjas | 419516 | [419516-mini-ninjas.json](./419516-mini-ninjas.json) |
 | Mini Nuts | 61481 | [61481-mini-nuts.json](./61481-mini-nuts.json) |
 | Mini Party | 83857 | [83857-mini-party.json](./83857-mini-party.json) |
@@ -20246,6 +20250,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moshcave | 216709 | [216709-moshcave.json](./216709-moshcave.json) |
 | Móshén zhī Zhàn | 131627 | [131627-moshen-zhi-zhan.json](./131627-moshen-zhi-zhan.json) |
 | Moshi Color with Fluttercup | 381912 | [381912-moshi-color-with-fluttercup.json](./381912-moshi-color-with-fluttercup.json) |
+| Moshi Cupcakes | 397685 | [397685-moshi-cupcakes.json](./397685-moshi-cupcakes.json) |
 | Moshi Karts | 381929 | [381929-moshi-karts.json](./381929-moshi-karts.json) |
 | Moshi Kids | 381916 | [381916-moshi-kids.json](./381916-moshi-kids.json) |
 | Moshi Monsters | 349990 | [349990-moshi-monsters.json](./349990-moshi-monsters.json) |
@@ -25057,6 +25062,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Chronicles: One Way Heroics | 124745 | [124745-mystery-chronicles-one-way-heroics.json](./124745-mystery-chronicles-one-way-heroics.json) |
 | Mystery Circle | 37916 | [37916-mystery-circle.json](./37916-mystery-circle.json) |
 | Mystery Coin | 195557 | [195557-mystery-coin.json](./195557-mystery-coin.json) |
+| Mystery Combat Man 1: Gold Edition | 398263 | [398263-mystery-combat-man-1-gold-edition.json](./398263-mystery-combat-man-1-gold-edition.json) |
 | Mystery Combat Man 3 | 293956 | [293956-mystery-combat-man-3.json](./293956-mystery-combat-man-3.json) |
 | Mystery Combat Man 4: The End of Time | 299493 | [299493-mystery-combat-man-4-the-end-of-time.json](./299493-mystery-combat-man-4-the-end-of-time.json) |
 | Mystery Cookbook | 209058 | [209058-mystery-cookbook.json](./209058-mystery-cookbook.json) |
