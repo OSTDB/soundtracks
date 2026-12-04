@@ -1106,6 +1106,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Danganronpa Dreamland: Hymn of the Sea and Whales | 304351 | [304351-danganronpa-dreamland-hymn-of-the-sea-and-whales.json](./304351-danganronpa-dreamland-hymn-of-the-sea-and-whales.json) |
 | Danganronpa Forge:Re | 182465 | [182465-danganronpa-forge-re.json](./182465-danganronpa-forge-re.json) |
 | Danganronpa Hope Recreation | 304341 | [304341-danganronpa-hope-recreation.json](./304341-danganronpa-hope-recreation.json) |
+| Danganronpa Kaizen Re;Birth1 | 399519 | [399519-danganronpa-kaizen-re-birth1.json](./399519-danganronpa-kaizen-re-birth1.json) |
 | Danganronpa Mauve | 304336 | [304336-danganronpa-mauve.json](./304336-danganronpa-mauve.json) |
 | Danganronpa Minus | 335774 | [335774-danganronpa-minus.json](./335774-danganronpa-minus.json) |
 | Danganronpa O: Sea of Despair | 411328 | [411328-danganronpa-o-sea-of-despair.json](./411328-danganronpa-o-sea-of-despair.json) |
@@ -1143,6 +1144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Danganronpa: High Expectations | 411337 | [411337-danganronpa-high-expectations.json](./411337-danganronpa-high-expectations.json) |
 | Danganronpa: Hope Recration+ | 339558 | [339558-danganronpa-hope-recration.json](./339558-danganronpa-hope-recration.json) |
 | Danganronpa: Hope Restoration | 341105 | [341105-danganronpa-hope-restoration.json](./341105-danganronpa-hope-restoration.json) |
+| Danganronpa: Hope's End | 399513 | [399513-danganronpa-hopes-end.json](./399513-danganronpa-hopes-end.json) |
 | Danganronpa: Interstellar Despair | 411324 | [411324-danganronpa-interstellar-despair.json](./411324-danganronpa-interstellar-despair.json) |
 | DanganRonpa: It's Showtime! | 337574 | [337574-danganronpa-its-showtime.json](./337574-danganronpa-its-showtime.json) |
 | Danganronpa: Lapse | 243221 | [243221-danganronpa-lapse.json](./243221-danganronpa-lapse.json) |
@@ -1153,6 +1155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Danganronpa: Post-Mortem Memories | 411322 | [411322-danganronpa-post-mortem-memories.json](./411322-danganronpa-post-mortem-memories.json) |
 | Danganronpa: Resort Killing | 228264 | [228264-danganronpa-resort-killing.json](./228264-danganronpa-resort-killing.json) |
 | Danganronpa: Salvation's Fears | 338840 | [338840-danganronpa-salvations-fears.json](./338840-danganronpa-salvations-fears.json) |
+| Danganronpa: Siren’s Ark | 399505 | [399505-danganronpa-siren-s-ark.json](./399505-danganronpa-siren-s-ark.json) |
 | Danganronpa: Slurpsoul | 411327 | [411327-danganronpa-slurpsoul.json](./411327-danganronpa-slurpsoul.json) |
 | Danganronpa: Streamers Despair | 411339 | [411339-danganronpa-streamers-despair.json](./411339-danganronpa-streamers-despair.json) |
 | Danganronpa: Survivor's Guilt | 341080 | [341080-danganronpa-survivors-guilt.json](./341080-danganronpa-survivors-guilt.json) |
