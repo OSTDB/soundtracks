@@ -5854,6 +5854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape | 35380 | [35380-escape.json](./35380-escape.json) |
 | Escape | 356667 | [356667-escape.json](./356667-escape.json) |
 | Escape | 380754 | [380754-escape.json](./380754-escape.json) |
+| Escape | 399479 | [399479-escape.json](./399479-escape.json) |
 | Escape | 80938 | [80938-escape.json](./80938-escape.json) |
 | Escape | 98433 | [98433-escape.json](./98433-escape.json) |
 | Escape - Norm's World XL | 76176 | [76176-escape-norms-world-xl.json](./76176-escape-norms-world-xl.json) |
