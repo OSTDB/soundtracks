@@ -2690,6 +2690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kidou Senshi V-Gundam | 42518 | [42518-kidou-senshi-v-gundam.json](./42518-kidou-senshi-v-gundam.json) |
 | Kidou Senshi Z Gundam: Gryps no Koubou | 385760 | [385760-kidou-senshi-z-gundam-gryps-no-koubou.json](./385760-kidou-senshi-z-gundam-gryps-no-koubou.json) |
 | Kidou Senshi Z Gundam: Hot Scramble | 48423 | [48423-kidou-senshi-z-gundam-hot-scramble.json](./48423-kidou-senshi-z-gundam-hot-scramble.json) |
+| Kidou Senshi Z Gundam: Kouhen Sora wo Kakeru | 409763 | [409763-kidou-senshi-z-gundam-kouhen-sora-wo-kakeru.json](./409763-kidou-senshi-z-gundam-kouhen-sora-wo-kakeru.json) |
 | Kidou Senshi Z-Gundam: Away to the NewType | 42517 | [42517-kidou-senshi-z-gundam-away-to-the-newtype.json](./42517-kidou-senshi-z-gundam-away-to-the-newtype.json) |
 | Kidou Shinsengumi: Moeyo Ken | 370867 | [370867-kidou-shinsengumi-moeyo-ken.json](./370867-kidou-shinsengumi-moeyo-ken.json) |
 | Kidou Tenshi Angelic Layer | 49643 | [49643-kidou-tenshi-angelic-layer.json](./49643-kidou-tenshi-angelic-layer.json) |
@@ -6503,6 +6504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kǒudài Guàishòu Lǜyè Bǎn I | 341936 | [341936-koudai-guaishou-luye-ban-i.json](./341936-koudai-guaishou-luye-ban-i.json) |
 | Kǒudài Guàishòu Lǜyè Bǎn II | 341937 | [341937-koudai-guaishou-luye-ban-ii.json](./341937-koudai-guaishou-luye-ban-ii.json) |
 | Kǒudài Guàishòu Lǜyè Bǎn III | 341938 | [341938-koudai-guaishou-luye-ban-iii.json](./341938-koudai-guaishou-luye-ban-iii.json) |
+| Kǒudài Jīnglíng: Hóng | 410691 | [410691-koudai-jingling-hong.json](./410691-koudai-jingling-hong.json) |
 | Kǒudài Yāoguài Báijīn Bǎn | 342989 | [342989-koudai-yaoguai-baijin-ban.json](./342989-koudai-yaoguai-baijin-ban.json) |
 | Koudelka | 4169 | [4169-koudelka.json](./4169-koudelka.json) |
 | Kouei no Tou | 206373 | [206373-kouei-no-tou.json](./206373-kouei-no-tou.json) |
