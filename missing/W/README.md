@@ -492,6 +492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walking | 186108 | [186108-walking.json](./186108-walking.json) |
 | Walking Girl: Dead Parking | 149130 | [149130-walking-girl-dead-parking.json](./149130-walking-girl-dead-parking.json) |
 | Walking Heavy | 61597 | [61597-walking-heavy.json](./61597-walking-heavy.json) |
+| Walking Home Alone | 431898 | [431898-walking-home-alone.json](./431898-walking-home-alone.json) |
 | Walking In | 407810 | [407810-walking-in.json](./407810-walking-in.json) |
 | Walking in Circles | 268168 | [268168-walking-in-circles.json](./268168-walking-in-circles.json) |
 | Walking in Fog | 338422 | [338422-walking-in-fog.json](./338422-walking-in-fog.json) |
@@ -916,6 +917,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War | 54931 | [54931-war.json](./54931-war.json) |
 | War - Card War | 90726 | [90726-war-card-war.json](./90726-war-card-war.json) |
 | War & Romance | 188187 | [188187-war-and-romance.json](./188187-war-and-romance.json) |
+| War 2 | 409679 | [409679-war-2.json](./409679-war-2.json) |
 | War 2: Victory | 254168 | [254168-war-2-victory.json](./254168-war-2-victory.json) |
 | War 2020: A Fight Against CoronaVirus | 178451 | [178451-war-2020-a-fight-against-coronavirus.json](./178451-war-2020-a-fight-against-coronavirus.json) |
 | War 2410 | 38398 | [38398-war-2410.json](./38398-war-2410.json) |
@@ -3210,6 +3212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WD-40 Game | 250203 | [250203-wd-40-game.json](./250203-wd-40-game.json) |
 | WDF | 332942 | [332942-wdf.json](./332942-wdf.json) |
 | WDYK? 3: Urban Lingo | 234689 | [234689-wdyk-3-urban-lingo.json](./234689-wdyk-3-urban-lingo.json) |
+| We Accept Lives | 431896 | [431896-we-accept-lives.json](./431896-we-accept-lives.json) |
 | We All End Up Alone | 180932 | [180932-we-all-end-up-alone.json](./180932-we-all-end-up-alone.json) |
 | We Are Alive | 327516 | [327516-we-are-alive.json](./327516-we-are-alive.json) |
 | We Are All but Bones and Dust | 165049 | [165049-we-are-all-but-bones-and-dust.json](./165049-we-are-all-but-bones-and-dust.json) |
@@ -8659,6 +8662,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WOR: World of Riders | 175030 | [175030-wor-world-of-riders.json](./175030-wor-world-of-riders.json) |
 | Worcle Worlds | 84965 | [84965-worcle-worlds.json](./84965-worcle-worlds.json) |
 | Word | 369619 | [369619-word.json](./369619-word.json) |
+| Word | 409680 | [409680-word.json](./409680-word.json) |
 | Word 2 | 175755 | [175755-word-2.json](./175755-word-2.json) |
 | Word Ace | 61032 | [61032-word-ace.json](./61032-word-ace.json) |
 | Word Across | 104481 | [104481-word-across.json](./104481-word-across.json) |
