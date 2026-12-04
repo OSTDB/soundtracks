@@ -1115,6 +1115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karate Warrior | 134424 | [134424-karate-warrior.json](./134424-karate-warrior.json) |
 | Karateka | 27551 | [27551-karateka.json](./27551-karateka.json) |
 | Karateka | 4602 | [4602-karateka.json](./4602-karateka.json) |
+| Karateka Mania | 414315 | [414315-karateka-mania.json](./414315-karateka-mania.json) |
 | Karawan | 180232 | [180232-karawan.json](./180232-karawan.json) |
 | Karazakushiki | 330648 | [330648-karazakushiki.json](./330648-karazakushiki.json) |
 | KarBoom | 62667 | [62667-karboom.json](./62667-karboom.json) |
@@ -3519,6 +3520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King K Roller 2 | 250228 | [250228-king-k-roller-2.json](./250228-king-k-roller-2.json) |
 | King Kaiju | 25924 | [25924-king-kaiju.json](./25924-king-kaiju.json) |
 | King Kitty Saves The Animals | 271615 | [271615-king-kitty-saves-the-animals.json](./271615-king-kitty-saves-the-animals.json) |
+| King Kluck -The Video Game- XIII: Revelations | 414876 | [414876-king-kluck-the-video-game-xiii-revelations.json](./414876-king-kluck-the-video-game-xiii-revelations.json) |
 | King Kong | 198793 | [198793-king-kong.json](./198793-king-kong.json) |
 | King Kong | 198794 | [198794-king-kong.json](./198794-king-kong.json) |
 | King Kong | 200320 | [200320-king-kong.json](./200320-king-kong.json) |
