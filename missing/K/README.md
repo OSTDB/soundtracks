@@ -416,6 +416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KaiWorld | 174048 | [174048-kaiworld.json](./174048-kaiworld.json) |
 | Kaiyo's Castle | 347182 | [347182-kaiyos-castle.json](./347182-kaiyos-castle.json) |
 | Kaiyou Resutoran Uminekotei | 137445 | [137445-kaiyou-resutoran-uminekotei.json](./137445-kaiyou-resutoran-uminekotei.json) |
+| Kāiyuán Yíshì | 398926 | [398926-kaiyuan-yishi.json](./398926-kaiyuan-yishi.json) |
 | Kaizen Channel Mars TV | 109048 | [109048-kaizen-channel-mars-tv.json](./109048-kaizen-channel-mars-tv.json) |
 | Kaizen: A Factory Story | 333883 | [333883-kaizen-a-factory-story.json](./333883-kaizen-a-factory-story.json) |
 | Kaizo Block | 267455 | [267455-kaizo-block.json](./267455-kaizo-block.json) |
@@ -1076,6 +1077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karaoke Studio | 79252 | [79252-karaoke-studio.json](./79252-karaoke-studio.json) |
 | Karaoke Studio Senyou Cassette Vol. 1 | 267750 | [267750-karaoke-studio-senyou-cassette-vol-1.json](./267750-karaoke-studio-senyou-cassette-vol-1.json) |
 | Karaoke Studio Senyou Cassette Vol. 2 | 267751 | [267751-karaoke-studio-senyou-cassette-vol-2.json](./267751-karaoke-studio-senyou-cassette-vol-2.json) |
+| Karaoke@DAM for PlayStation 4 | 398286 | [398286-karaoke-dam-for-playstation-4.json](./398286-karaoke-dam-for-playstation-4.json) |
 | Karapath | 217091 | [217091-karapath.json](./217091-karapath.json) |
 | Karapuchi | 82581 | [82581-karapuchi.json](./82581-karapuchi.json) |
 | Karasu Meltdown! | 277166 | [277166-karasu-meltdown.json](./277166-karasu-meltdown.json) |
@@ -1307,6 +1309,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karvan | 217187 | [217187-karvan.json](./217187-karvan.json) |
 | Karvaros | 167507 | [167507-karvaros.json](./167507-karvaros.json) |
 | Kary | 286958 | [286958-kary.json](./286958-kary.json) |
+| Karyssia: Queen of Diamonds | 398833 | [398833-karyssia-queen-of-diamonds.json](./398833-karyssia-queen-of-diamonds.json) |
 | Karyuu Jyou | 62982 | [62982-karyuu-jyou.json](./62982-karyuu-jyou.json) |
 | Karza Football Man 2017 | 233159 | [233159-karza-football-man-2017.json](./233159-karza-football-man-2017.json) |
 | Kas Mind | 418261 | [418261-kas-mind.json](./418261-kas-mind.json) |
