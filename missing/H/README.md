@@ -1861,7 +1861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Burger | 257780 | [257780-happy-burger.json](./257780-happy-burger.json) |
 | Happy Bushman | 386311 | [386311-happy-bushman.json](./386311-happy-bushman.json) |
 | Happy Camper | 241159 | [241159-happy-camper.json](./241159-happy-camper.json) |
-| Happy Campers | 29292 | [29292-happy-campers.json](./29292-happy-campers.json) |
 | Happy Cat Tavern | 209603 | [209603-happy-cat-tavern.json](./209603-happy-cat-tavern.json) |
 | Happy Challenger Yamada | 313312 | [313312-happy-challenger-yamada.json](./313312-happy-challenger-yamada.json) |
 | Happy Chef 3 | 294803 | [294803-happy-chef-3.json](./294803-happy-chef-3.json) |
@@ -1981,7 +1980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Oshare Time | 161509 | [161509-happy-oshare-time.json](./161509-happy-oshare-time.json) |
 | Happy Pairs | 267512 | [267512-happy-pairs.json](./267512-happy-pairs.json) |
 | Happy Pairs | 71185 | [71185-happy-pairs.json](./71185-happy-pairs.json) |
-| Happy Penguin VR | 28930 | [28930-happy-penguin-vr.json](./28930-happy-penguin-vr.json) |
 | Happy Pet Balance: Which is the heaviest? | 233538 | [233538-happy-pet-balance-which-is-the-heaviest.json](./233538-happy-pet-balance-which-is-the-heaviest.json) |
 | Happy Pet Island | 322174 | [322174-happy-pet-island.json](./322174-happy-pet-island.json) |
 | Happy Pets | 200631 | [200631-happy-pets.json](./200631-happy-pets.json) |
@@ -3308,7 +3306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haunted: Dungeons of Herwood | 114748 | [114748-haunted-dungeons-of-herwood.json](./114748-haunted-dungeons-of-herwood.json) |
 | Haunted: Escape the Dollhouse | 422779 | [422779-haunted-escape-the-dollhouse.json](./422779-haunted-escape-the-dollhouse.json) |
 | Haunted: Halloween '85 | 31003 | [31003-haunted-halloween-85.json](./31003-haunted-halloween-85.json) |
-| Haunted: Halloween '86 - The Curse of Possum Hollow | 29156 | [29156-haunted-halloween-86-the-curse-of-possum-hollow.json](./29156-haunted-halloween-86-the-curse-of-possum-hollow.json) |
 | Haunted: Live | 220868 | [220868-haunted-live.json](./220868-haunted-live.json) |
 | Haunted: Poppy's Nightmare | 126186 | [126186-haunted-poppys-nightmare.json](./126186-haunted-poppys-nightmare.json) |
 | Haunted: The Chronicles | 249211 | [249211-haunted-the-chronicles.json](./249211-haunted-the-chronicles.json) |
@@ -5099,7 +5096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellgate: Tokyo | 67279 | [67279-hellgate-tokyo.json](./67279-hellgate-tokyo.json) |
 | Hellgineers | 242753 | [242753-hellgineers.json](./242753-hellgineers.json) |
 | Hellgrinder | 236110 | [236110-hellgrinder.json](./236110-hellgrinder.json) |
-| HellGunner | 28765 | [28765-hellgunner.json](./28765-hellgunner.json) |
 | HellHeart Breaker | 351687 | [351687-hellheart-breaker.json](./351687-hellheart-breaker.json) |
 | Hellheim: A Norse Saga | 270487 | [270487-hellheim-a-norse-saga.json](./270487-hellheim-a-norse-saga.json) |
 | Hellhog XP | 71874 | [71874-hellhog-xp.json](./71874-hellhog-xp.json) |
@@ -7543,7 +7539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexa World 3D | 348193 | [348193-hexa-world-3d.json](./348193-hexa-world-3d.json) |
 | Hexa-6 Puzzle | 101675 | [101675-hexa-6-puzzle.json](./101675-hexa-6-puzzle.json) |
 | Hexa's Gone | 393499 | [393499-hexas-gone.json](./393499-hexas-gone.json) |
-| Hexaball | 29282 | [29282-hexaball.json](./29282-hexaball.json) |
 | HexaBeat! | 340467 | [340467-hexabeat.json](./340467-hexabeat.json) |
 | Hexachampions | 316186 | [316186-hexachampions.json](./316186-hexachampions.json) |
 | Hexachess | 374634 | [374634-hexachess.json](./374634-hexachess.json) |
@@ -12182,6 +12177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hosting Simulator: RGB Rack Szekrény | 426139 | [426139-hosting-simulator-rgb-rack-szekreny.json](./426139-hosting-simulator-rgb-rack-szekreny.json) |
 | Hostlight | 197465 | [197465-hostlight.json](./197465-hostlight.json) |
 | Hostyle | 397700 | [397700-hostyle.json](./397700-hostyle.json) |
+| Hosuse of Stair | 401518 | [401518-hosuse-of-stair.json](./401518-hosuse-of-stair.json) |
 | Hot & Hentai | 317548 | [317548-hot-and-hentai.json](./317548-hot-and-hentai.json) |
 | Hot & Hentai: Beach Yui | 324490 | [324490-hot-and-hentai-beach-yui.json](./324490-hot-and-hentai-beach-yui.json) |
 | Hot & Hentai: Deluxe Edition | 320687 | [320687-hot-and-hentai-deluxe-edition.json](./320687-hot-and-hentai-deluxe-edition.json) |
@@ -13558,6 +13554,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hugs & Cuddles | 82206 | [82206-hugs-and-cuddles.json](./82206-hugs-and-cuddles.json) |
 | Hugungui Beopchik | 212858 | [212858-hugungui-beopchik.json](./212858-hugungui-beopchik.json) |
 | Huh?: and the Adventures of Something | 367123 | [367123-huh-and-the-adventures-of-something.json](./367123-huh-and-the-adventures-of-something.json) |
+| Huí Jiā | 401312 | [401312-hui-jia.json](./401312-hui-jia.json) |
 | Hui-shuo | 349081 | [349081-hui-shuo.json](./349081-hui-shuo.json) |
 | Huījìn: Nánxīng | 427894 | [427894-huijin-nanxing.json](./427894-huijin-nanxing.json) |
 | Huíwén Píngtái Tiàoyuè | 156136 | [156136-huiwen-pingtai-tiaoyue.json](./156136-huiwen-pingtai-tiaoyue.json) |
@@ -13606,7 +13603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Human Errors | 136505 | [136505-human-errors.json](./136505-human-errors.json) |
 | Human Evolution Clicker Game: Rise of Mankind | 100889 | [100889-human-evolution-clicker-game-rise-of-mankind.json](./100889-human-evolution-clicker-game-rise-of-mankind.json) |
 | Human Expenditure Program | 368739 | [368739-human-expenditure-program.json](./368739-human-expenditure-program.json) |
-| Human Extinction Simulator | 28588 | [28588-human-extinction-simulator.json](./28588-human-extinction-simulator.json) |
 | Human Factory | 127540 | [127540-human-factory.json](./127540-human-factory.json) |
 | Human Fall Flat 2 | 252503 | [252503-human-fall-flat-2.json](./252503-human-fall-flat-2.json) |
 | Human Fall Flat VR | 320499 | [320499-human-fall-flat-vr.json](./320499-human-fall-flat-vr.json) |
