@@ -2256,11 +2256,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumeiro Cast | 57271 | [57271-yumeiro-cast.json](./57271-yumeiro-cast.json) |
 | Yumeiro Cast: Take a Curtain Call | 315365 | [315365-yumeiro-cast-take-a-curtain-call.json](./315365-yumeiro-cast-take-a-curtain-call.json) |
 | Yumeiro Patisserie: My Sweets Cooking | 394778 | [394778-yumeiro-patisserie-my-sweets-cooking.json](./394778-yumeiro-patisserie-my-sweets-cooking.json) |
+| Yumemi Hakusho: Second Dream | 421683 | [421683-yumemi-hakusho-second-dream.json](./421683-yumemi-hakusho-second-dream.json) |
 | Yumemi Melancholy | 222994 | [222994-yumemi-melancholy.json](./222994-yumemi-melancholy.json) |
 | Yumemidori Nostalgia | 147272 | [147272-yumemidori-nostalgia.json](./147272-yumemidori-nostalgia.json) |
 | Yumemiru Kairou | 395293 | [395293-yumemiru-kairou.json](./395293-yumemiru-kairou.json) |
 | Yumemiru Pyon-pyon Land | 206442 | [206442-yumemiru-pyon-pyon-land.json](./206442-yumemiru-pyon-pyon-land.json) |
 | Yumemiru Sepia | 383609 | [383609-yumemiru-sepia.json](./383609-yumemiru-sepia.json) |
+| Yumemishi | 421694 | [421694-yumemishi.json](./421694-yumemishi.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
 | Yumemori | 238561 | [238561-yumemori.json](./238561-yumemori.json) |
 | YumeNoka | 405978 | [405978-yumenoka.json](./405978-yumenoka.json) |
