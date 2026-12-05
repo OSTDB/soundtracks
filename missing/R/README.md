@@ -1494,6 +1494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rain's Love Memory | 117087 | [117087-rains-love-memory.json](./117087-rains-love-memory.json) |
 | Rain98 | 339805 | [339805-rain98.json](./339805-rain98.json) |
 | Rainblocks | 212297 | [212297-rainblocks.json](./212297-rainblocks.json) |
+| Rainblood 2: City of Flame | 430054 | [430054-rainblood-2-city-of-flame.json](./430054-rainblood-2-city-of-flame.json) |
 | Rainblood: Town of Death | 51341 | [51341-rainblood-town-of-death.json](./51341-rainblood-town-of-death.json) |
 | Rainbocorns | 147722 | [147722-rainbocorns.json](./147722-rainbocorns.json) |
 | Rainbound | 369265 | [369265-rainbound.json](./369265-rainbound.json) |
@@ -3487,6 +3488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real Time Battle Shogi | 119586 | [119586-real-time-battle-shogi.json](./119586-real-time-battle-shogi.json) |
 | Real Time Battle Shogi Online | 147185 | [147185-real-time-battle-shogi-online.json](./147185-real-time-battle-shogi-online.json) |
 | Real Time Shields | 175668 | [175668-real-time-shields.json](./175668-real-time-shields.json) |
+| Real Tournament | 430273 | [430273-real-tournament.json](./430273-real-tournament.json) |
 | Real Truck Driver Simulator USA | 256054 | [256054-real-truck-driver-simulator-usa.json](./256054-real-truck-driver-simulator-usa.json) |
 | Real Truck Simulator 2022 | 219283 | [219283-real-truck-simulator-2022.json](./219283-real-truck-simulator-2022.json) |
 | Real Truck Simulator USA & Ultimate 4x4 Offroad & Real Car Driving Simulator Bundle | 385130 | [385130-real-truck-simulator-usa-and-ultimate-4x4-offroad-and-real-car-driving-simulator-bundle.json](./385130-real-truck-simulator-usa-and-ultimate-4x4-offroad-and-real-car-driving-simulator-bundle.json) |
@@ -7393,6 +7395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenant | 283101 | [283101-revenant.json](./283101-revenant.json) |
 | Revenant | 307755 | [307755-revenant.json](./307755-revenant.json) |
 | Revenant | 376823 | [376823-revenant.json](./376823-revenant.json) |
+| Revenant Bus | 430131 | [430131-revenant-bus.json](./430131-revenant-bus.json) |
 | Revenant Dawn | 419687 | [419687-revenant-dawn.json](./419687-revenant-dawn.json) |
 | Revenant Dogma | 38505 | [38505-revenant-dogma.json](./38505-revenant-dogma.json) |
 | Revenant Hill | 250625 | [250625-revenant-hill.json](./250625-revenant-hill.json) |
@@ -14378,6 +14381,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rune of Eternity | 194372 | [194372-rune-of-eternity.json](./194372-rune-of-eternity.json) |
 | Rune of Fate | 70753 | [70753-rune-of-fate.json](./70753-rune-of-fate.json) |
 | Rune of Tauro | 179343 | [179343-rune-of-tauro.json](./179343-rune-of-tauro.json) |
+| Rune Princess | 430356 | [430356-rune-princess.json](./430356-rune-princess.json) |
 | Rune Raiders | 22327 | [22327-rune-raiders.json](./22327-rune-raiders.json) |
 | Rune Ranker | 197722 | [197722-rune-ranker.json](./197722-rune-ranker.json) |
 | Rune Rhetoric | 280902 | [280902-rune-rhetoric.json](./280902-rune-rhetoric.json) |
