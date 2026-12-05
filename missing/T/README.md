@@ -5233,6 +5233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terraria: Mod of Redemption | 223036 | [223036-terraria-mod-of-redemption.json](./223036-terraria-mod-of-redemption.json) |
 | Terraria: Old Chinese Version | 401801 | [401801-terraria-old-chinese-version.json](./401801-terraria-old-chinese-version.json) |
 | Terraria: Otherworld | 25677 | [25677-terraria-otherworld.json](./25677-terraria-otherworld.json) |
+| Terraria: Secrets of the Shadows | 417335 | [417335-terraria-secrets-of-the-shadows.json](./417335-terraria-secrets-of-the-shadows.json) |
 | Terraria: Spirit Mod | 222686 | [222686-terraria-spirit-mod.json](./222686-terraria-spirit-mod.json) |
 | Terraria: Split Mod | 223035 | [223035-terraria-split-mod.json](./223035-terraria-split-mod.json) |
 | Terraria: The Stars Above | 223034 | [223034-terraria-the-stars-above.json](./223034-terraria-the-stars-above.json) |
@@ -12009,6 +12010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Grim Adventures of Billy & Mandy | 248521 | [248521-the-grim-adventures-of-billy-and-mandy.json](./248521-the-grim-adventures-of-billy-and-mandy.json) |
 | The Grim Adventures of Billy & Mandy: Billy the Kid | 333844 | [333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json](./333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json) |
 | The Grim Adventures of Billy & Mandy: Freaky Freezeday | 98632 | [98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json](./98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json) |
+| The Grim Adventures of Billy & Mandy: Solar Wind | 416038 | [416038-the-grim-adventures-of-billy-and-mandy-solar-wind.json](./416038-the-grim-adventures-of-billy-and-mandy-solar-wind.json) |
 | The Grim and I | 120837 | [120837-the-grim-and-i.json](./120837-the-grim-and-i.json) |
 | The Grim Ending | 148919 | [148919-the-grim-ending.json](./148919-the-grim-ending.json) |
 | The Grim Nightmare of Nibras | 207792 | [207792-the-grim-nightmare-of-nibras.json](./207792-the-grim-nightmare-of-nibras.json) |
@@ -28872,6 +28874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom Clancy’s The Division - Definitive Edition | 394852 | [394852-tom-clancy-s-the-division-definitive-edition.json](./394852-tom-clancy-s-the-division-definitive-edition.json) |
 | Tom Clancy's The Division 2 - Bedlam Pack | 408973 | [408973-tom-clancys-the-division-2-bedlam-pack.json](./408973-tom-clancys-the-division-2-bedlam-pack.json) |
 | Tom Clancy's The Division 2 - Washington D.C. Edition | 422378 | [422378-tom-clancys-the-division-2-washington-d-c-edition.json](./422378-tom-clancys-the-division-2-washington-d-c-edition.json) |
+| Tom Clancy's The Division 2: Broken Rain Incursion | 417203 | [417203-tom-clancys-the-division-2-broken-rain-incursion.json](./417203-tom-clancys-the-division-2-broken-rain-incursion.json) |
 | Tom Clancy's The Division 2: Clawed Pack | 409086 | [409086-tom-clancys-the-division-2-clawed-pack.json](./409086-tom-clancys-the-division-2-clawed-pack.json) |
 | Tom Clancy's The Division 2: Dark Zone Edition | 112646 | [112646-tom-clancys-the-division-2-dark-zone-edition.json](./112646-tom-clancys-the-division-2-dark-zone-edition.json) |
 | Tom Clancy's The Division 2: Episode 1 - D.C. Outskirts: Expeditions | 120553 | [120553-tom-clancys-the-division-2-episode-1-d-c-outskirts-expeditions.json](./120553-tom-clancys-the-division-2-episode-1-d-c-outskirts-expeditions.json) |
@@ -37783,6 +37786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turn it! | 371430 | [371430-turn-it.json](./371430-turn-it.json) |
 | Turn Me On | 121399 | [121399-turn-me-on.json](./121399-turn-me-on.json) |
 | Turn N Run | 106267 | [106267-turn-n-run.json](./106267-turn-n-run.json) |
+| Turn n' Burn | 417725 | [417725-turn-n-burn.json](./417725-turn-n-burn.json) |
 | Turn off the light | 188707 | [188707-turn-off-the-light.json](./188707-turn-off-the-light.json) |
 | Turn on All the Lights | 149830 | [149830-turn-on-all-the-lights.json](./149830-turn-on-all-the-lights.json) |
 | Turn on the Light | 137283 | [137283-turn-on-the-light.json](./137283-turn-on-the-light.json) |
