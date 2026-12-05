@@ -9585,6 +9585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rizz Dungeon: Skeleton Key to My Heart | 377662 | [377662-rizz-dungeon-skeleton-key-to-my-heart.json](./377662-rizz-dungeon-skeleton-key-to-my-heart.json) |
 | Rizzoli and Isles: The Boston Butcher | 57370 | [57370-rizzoli-and-isles-the-boston-butcher.json](./57370-rizzoli-and-isles-the-boston-butcher.json) |
 | Rizzoli and Isles: The Masterpiece Murders | 57369 | [57369-rizzoli-and-isles-the-masterpiece-murders.json](./57369-rizzoli-and-isles-the-masterpiece-murders.json) |
+| RJ Simulator | 421533 | [421533-rj-simulator.json](./421533-rj-simulator.json) |
 | RKGK | 296838 | [296838-rkgk.json](./296838-rkgk.json) |
 | RKN - Roskomnadzor banned the Internet | 100596 | [100596-rkn-roskomnadzor-banned-the-internet.json](./100596-rkn-roskomnadzor-banned-the-internet.json) |
 | RKN Block Me: Telegram | 292740 | [292740-rkn-block-me-telegram.json](./292740-rkn-block-me-telegram.json) |
@@ -14737,6 +14738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rush Rover | 33625 | [33625-rush-rover.json](./33625-rush-rover.json) |
 | Rush Royale | 141464 | [141464-rush-royale.json](./141464-rush-royale.json) |
 | Rush Rush Rally Racing | 4357 | [4357-rush-rush-rally-racing.json](./4357-rush-rush-rally-racing.json) |
+| Rush Rush Rally Racing DX | 421508 | [421508-rush-rush-rally-racing-dx.json](./421508-rush-rush-rally-racing-dx.json) |
 | Rush Rush Rally Reloaded | 56424 | [56424-rush-rush-rally-reloaded.json](./56424-rush-rush-rally-reloaded.json) |
 | Rush Rush Red Shoes | 418033 | [418033-rush-rush-red-shoes.json](./418033-rush-rush-red-shoes.json) |
 | Rush Team | 57953 | [57953-rush-team.json](./57953-rush-team.json) |
