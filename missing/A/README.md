@@ -11560,6 +11560,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Birds Double Crossed | 240248 | [240248-angry-birds-double-crossed.json](./240248-angry-birds-double-crossed.json) |
 | Angry Birds Dream Blast | 114424 | [114424-angry-birds-dream-blast.json](./114424-angry-birds-dream-blast.json) |
 | Angry Birds Electronic Handheld Game | 246306 | [246306-angry-birds-electronic-handheld-game.json](./246306-angry-birds-electronic-handheld-game.json) |
+| Angry Birds Epic: All Stars | 420448 | [420448-angry-birds-epic-all-stars.json](./420448-angry-birds-epic-all-stars.json) |
 | Angry Birds Evolution | 37184 | [37184-angry-birds-evolution.json](./37184-angry-birds-evolution.json) |
 | Angry Birds Explore | 398679 | [398679-angry-birds-explore.json](./398679-angry-birds-explore.json) |
 | Angry Birds Fight! | 60226 | [60226-angry-birds-fight.json](./60226-angry-birds-fight.json) |
@@ -16100,6 +16101,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aria and the Secret of the Labyrinth | 385837 | [385837-aria-and-the-secret-of-the-labyrinth.json](./385837-aria-and-the-secret-of-the-labyrinth.json) |
 | Aria at the Funeraria | 179873 | [179873-aria-at-the-funeraria.json](./179873-aria-at-the-funeraria.json) |
 | Aria Blue I: Natsuoto | 417312 | [417312-aria-blue-i-natsuoto.json](./417312-aria-blue-i-natsuoto.json) |
+| Aria Blue I: Natsuoto - Famitsu DX Pack | 419921 | [419921-aria-blue-i-natsuoto-famitsu-dx-pack.json](./419921-aria-blue-i-natsuoto-famitsu-dx-pack.json) |
+| Aria Blue I: Natsuoto - WonderGOO Original Limited Set | 419922 | [419922-aria-blue-i-natsuoto-wondergoo-original-limited-set.json](./419922-aria-blue-i-natsuoto-wondergoo-original-limited-set.json) |
 | Aria Chronicle | 135749 | [135749-aria-chronicle.json](./135749-aria-chronicle.json) |
 | Aria Chronicle: Necroknight | 172386 | [172386-aria-chronicle-necroknight.json](./172386-aria-chronicle-necroknight.json) |
 | Aria Chronicle: Necroknight Amazon Bundle | 199888 | [199888-aria-chronicle-necroknight-amazon-bundle.json](./199888-aria-chronicle-necroknight-amazon-bundle.json) |
@@ -19591,6 +19594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atelier Sophie: The Alchemist of the Mysterious Book DX | 143280 | [143280-atelier-sophie-the-alchemist-of-the-mysterious-book-dx.json](./143280-atelier-sophie-the-alchemist-of-the-mysterious-book-dx.json) |
 | Atelier Tia | 169739 | [169739-atelier-tia.json](./169739-atelier-tia.json) |
 | Atelier Totori Plus: The Adventurer of Arland | 42704 | [42704-atelier-totori-plus-the-adventurer-of-arland.json](./42704-atelier-totori-plus-the-adventurer-of-arland.json) |
+| Atelier Totori Plus: The Adventurer of Arland - Premium Box | 419936 | [419936-atelier-totori-plus-the-adventurer-of-arland-premium-box.json](./419936-atelier-totori-plus-the-adventurer-of-arland-premium-box.json) |
 | Atelier Totori: The Adventurer of Arland | 7276 | [7276-atelier-totori-the-adventurer-of-arland.json](./7276-atelier-totori-the-adventurer-of-arland.json) |
 | Atelier Totori: The Adventurer of Arland DX | 105030 | [105030-atelier-totori-the-adventurer-of-arland-dx.json](./105030-atelier-totori-the-adventurer-of-arland-dx.json) |
 | Atelier Violet: The Alchemist of Gramnad 2 - The Memories of Ultramarine | 42755 | [42755-atelier-violet-the-alchemist-of-gramnad-2-the-memories-of-ultramarine.json](./42755-atelier-violet-the-alchemist-of-gramnad-2-the-memories-of-ultramarine.json) |
