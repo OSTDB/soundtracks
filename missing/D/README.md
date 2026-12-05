@@ -4347,6 +4347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead or Alive 2: Hardcore | 77986 | [77986-dead-or-alive-2-hardcore.json](./77986-dead-or-alive-2-hardcore.json) |
 | Dead or Alive 2: Limited Edition | 46362 | [46362-dead-or-alive-2-limited-edition.json](./46362-dead-or-alive-2-limited-edition.json) |
 | Dead or Alive 3 | 1389 | [1389-dead-or-alive-3.json](./1389-dead-or-alive-3.json) |
+| Dead or Alive 3 Recomp | 428793 | [428793-dead-or-alive-3-recomp.json](./428793-dead-or-alive-3-recomp.json) |
 | Dead or Alive 3++ | 182485 | [182485-dead-or-alive-3.json](./182485-dead-or-alive-3.json) |
 | Dead or Alive 5 Last Round | 8211 | [8211-dead-or-alive-5-last-round.json](./8211-dead-or-alive-5-last-round.json) |
 | Dead or Alive 5 Last Round: Core Fighters | 82548 | [82548-dead-or-alive-5-last-round-core-fighters.json](./82548-dead-or-alive-5-last-round-core-fighters.json) |
@@ -8091,6 +8092,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Der Wanderer über dem Säuremeer | 271231 | [271231-der-wanderer-uber-dem-sauremeer.json](./271231-der-wanderer-uber-dem-sauremeer.json) |
 | Der Weichensteller: Odyssey Live | 309108 | [309108-der-weichensteller-odyssey-live.json](./309108-der-weichensteller-odyssey-live.json) |
 | Der Zorn Gottes | 308241 | [308241-der-zorn-gottes.json](./308241-der-zorn-gottes.json) |
+| Dera | 427909 | [427909-dera.json](./427909-dera.json) |
 | Derace | 393602 | [393602-derace.json](./393602-derace.json) |
 | Déraciné | 103332 | [103332-deracine.json](./103332-deracine.json) |
 | Déraciné: Collector's Edition | 136701 | [136701-deracine-collectors-edition.json](./136701-deracine-collectors-edition.json) |
@@ -17047,6 +17049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Ball Z II: Gekishin Frieza!! | 48682 | [48682-dragon-ball-z-ii-gekishin-frieza.json](./48682-dragon-ball-z-ii-gekishin-frieza.json) |
 | Dragon Ball Z III: Ressen Jinzou Ningen | 48680 | [48680-dragon-ball-z-iii-ressen-jinzou-ningen.json](./48680-dragon-ball-z-iii-ressen-jinzou-ningen.json) |
 | Dragon Ball Z Life | 328039 | [328039-dragon-ball-z-life.json](./328039-dragon-ball-z-life.json) |
+| Dragon Ball Z Mugen Edition 2 | 429366 | [429366-dragon-ball-z-mugen-edition-2.json](./429366-dragon-ball-z-mugen-edition-2.json) |
 | Dragon Ball Z Pong | 396069 | [396069-dragon-ball-z-pong.json](./396069-dragon-ball-z-pong.json) |
 | Dragon Ball Z Taisen-gata Search Battle | 225254 | [225254-dragon-ball-z-taisen-gata-search-battle.json](./225254-dragon-ball-z-taisen-gata-search-battle.json) |
 | Dragon Ball Z Tournament | 141526 | [141526-dragon-ball-z-tournament.json](./141526-dragon-ball-z-tournament.json) |
@@ -20478,6 +20481,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duel Masters 2: Invincible Advance | 49584 | [49584-duel-masters-2-invincible-advance.json](./49584-duel-masters-2-invincible-advance.json) |
 | Duel Masters 3 | 412221 | [412221-duel-masters-3.json](./412221-duel-masters-3.json) |
 | Duel Masters Play's | 130561 | [130561-duel-masters-plays.json](./130561-duel-masters-plays.json) |
+| Duel Masters: Birth of Super Dragon | 429301 | [429301-duel-masters-birth-of-super-dragon.json](./429301-duel-masters-birth-of-super-dragon.json) |
 | Duel Masters: Kaijudo Showdown | 24257 | [24257-duel-masters-kaijudo-showdown.json](./24257-duel-masters-kaijudo-showdown.json) |
 | Duel Masters: Netto! Battle Arena | 123116 | [123116-duel-masters-netto-battle-arena.json](./123116-duel-masters-netto-battle-arena.json) |
 | Duel Masters: Sempai Legends | 49198 | [49198-duel-masters-sempai-legends.json](./49198-duel-masters-sempai-legends.json) |
