@@ -397,6 +397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaia 2200 | 50530 | [50530-gaia-2200.json](./50530-gaia-2200.json) |
 | Gaia Attack 4 | 64962 | [64962-gaia-attack-4.json](./64962-gaia-attack-4.json) |
 | Gaia Aura | 327266 | [327266-gaia-aura.json](./327266-gaia-aura.json) |
+| Gaia Blade | 429921 | [429921-gaia-blade.json](./429921-gaia-blade.json) |
 | Gaia Breeder | 130467 | [130467-gaia-breeder.json](./130467-gaia-breeder.json) |
 | Gaia Crusaders | 39550 | [39550-gaia-crusaders.json](./39550-gaia-crusaders.json) |
 | Gaia Eternal | 56175 | [56175-gaia-eternal.json](./56175-gaia-eternal.json) |
@@ -2380,6 +2381,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gary Lineker's Hot-Shot! | 107607 | [107607-gary-linekers-hot-shot.json](./107607-gary-linekers-hot-shot.json) |
 | Gary Lineker's Superskills | 418476 | [418476-gary-linekers-superskills.json](./418476-gary-linekers-superskills.json) |
 | Gary the Gull | 33169 | [33169-gary-the-gull.json](./33169-gary-the-gull.json) |
+| Gary the Swamp Frog's Great Geometry Adventure | 430433 | [430433-gary-the-swamp-frogs-great-geometry-adventure.json](./430433-gary-the-swamp-frogs-great-geometry-adventure.json) |
 | Gary: Dark Secrets | 376172 | [376172-gary-dark-secrets.json](./376172-gary-dark-secrets.json) |
 | Gary's Fortune Telling Tent | 318643 | [318643-garys-fortune-telling-tent.json](./318643-garys-fortune-telling-tent.json) |
 | Gary's Wild Adventure | 103920 | [103920-garys-wild-adventure.json](./103920-garys-wild-adventure.json) |
@@ -5964,6 +5966,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glory | 59015 | [59015-glory.json](./59015-glory.json) |
 | Glory & Honor | 105263 | [105263-glory-and-honor.json](./105263-glory-and-honor.json) |
 | Glory Ages - Samurais | 112650 | [112650-glory-ages-samurais.json](./112650-glory-ages-samurais.json) |
+| Glory Arrow | 430146 | [430146-glory-arrow.json](./430146-glory-arrow.json) |
 | Glory by Example | 31640 | [31640-glory-by-example.json](./31640-glory-by-example.json) |
 | Glory Days 2 | 21230 | [21230-glory-days-2.json](./21230-glory-days-2.json) |
 | Glory Days 2: Brotherhood of Men | 23074 | [23074-glory-days-2-brotherhood-of-men.json](./23074-glory-days-2-brotherhood-of-men.json) |
@@ -7420,6 +7423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Ryoushi | 348548 | [348548-gold-ryoushi.json](./348548-gold-ryoushi.json) |
 | Gold Scrapping Simulator | 289528 | [289528-gold-scrapping-simulator.json](./289528-gold-scrapping-simulator.json) |
 | Gold Seeker | 285490 | [285490-gold-seeker.json](./285490-gold-seeker.json) |
+| Gold Star Mountain | 429922 | [429922-gold-star-mountain.json](./429922-gold-star-mountain.json) |
 | Gold Taker | 239112 | [239112-gold-taker.json](./239112-gold-taker.json) |
 | Gold Up | 405619 | [405619-gold-up.json](./405619-gold-up.json) |
 | Gold Wiper | 197966 | [197966-gold-wiper.json](./197966-gold-wiper.json) |
@@ -11797,6 +11801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guardians | 340155 | [340155-guardians.json](./340155-guardians.json) |
 | Guardians Frontline | 144110 | [144110-guardians-frontline.json](./144110-guardians-frontline.json) |
 | Guardians of Altarris: The Sinless Blade | 322213 | [322213-guardians-of-altarris-the-sinless-blade.json](./322213-guardians-of-altarris-the-sinless-blade.json) |
+| Guardians of Ancora | 430199 | [430199-guardians-of-ancora.json](./430199-guardians-of-ancora.json) |
 | Guardians of Arcadia - Episode 1 | 27173 | [27173-guardians-of-arcadia-episode-1.json](./27173-guardians-of-arcadia-episode-1.json) |
 | Guardians of Atlas | 46726 | [46726-guardians-of-atlas.json](./46726-guardians-of-atlas.json) |
 | Guardians of Cloudia | 150083 | [150083-guardians-of-cloudia.json](./150083-guardians-of-cloudia.json) |
