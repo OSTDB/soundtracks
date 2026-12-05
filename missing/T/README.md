@@ -1056,6 +1056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Takeda Nobuhiro no Super League Soccer | 42355 | [42355-takeda-nobuhiro-no-super-league-soccer.json](./42355-takeda-nobuhiro-no-super-league-soccer.json) |
 | Takeda Shingen | 37729 | [37729-takeda-shingen.json](./37729-takeda-shingen.json) |
 | Takeda Shingen | 81334 | [81334-takeda-shingen.json](./81334-takeda-shingen.json) |
+| Takedawn | 424598 | [424598-takedawn.json](./424598-takedawn.json) |
 | TakeDogs | 337715 | [337715-takedogs.json](./337715-takedogs.json) |
 | Takedown Legends | 325735 | [325735-takedown-legends.json](./325735-takedown-legends.json) |
 | Takedown: Extermination | 141641 | [141641-takedown-extermination.json](./141641-takedown-extermination.json) |
@@ -4599,6 +4600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tenkaichi Bushi: Keru Naguuru | 48389 | [48389-tenkaichi-bushi-keru-naguuru.json](./48389-tenkaichi-bushi-keru-naguuru.json) |
 | Tenkaichi: Sengoku Lovers | 206022 | [206022-tenkaichi-sengoku-lovers.json](./206022-tenkaichi-sengoku-lovers.json) |
 | Tenkaichi: Sengoku Lovers DS | 206023 | [206023-tenkaichi-sengoku-lovers-ds.json](./206023-tenkaichi-sengoku-lovers-ds.json) |
+| Tenkaichi3Decomp | 424121 | [424121-tenkaichi3decomp.json](./424121-tenkaichi3decomp.json) |
 | Tenkemo | 354932 | [354932-tenkemo.json](./354932-tenkemo.json) |
 | Tenko's Magical Sword Quest | 194991 | [194991-tenkos-magical-sword-quest.json](./194991-tenkos-magical-sword-quest.json) |
 | Tenkomori Shooting | 59909 | [59909-tenkomori-shooting.json](./59909-tenkomori-shooting.json) |
@@ -27557,6 +27559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Titan Attack: Wall Defense FPS | 175716 | [175716-titan-attack-wall-defense-fps.json](./175716-titan-attack-wall-defense-fps.json) |
 | Titan Attacks! | 11460 | [11460-titan-attacks.json](./11460-titan-attacks.json) |
 | Titan Bash | 427594 | [427594-titan-bash.json](./427594-titan-bash.json) |
+| Titan Boueisen | 422921 | [422921-titan-boueisen.json](./422921-titan-boueisen.json) |
 | Titan Brawl | 57544 | [57544-titan-brawl.json](./57544-titan-brawl.json) |
 | Titan Charge | 57785 | [57785-titan-charge.json](./57785-titan-charge.json) |
 | Titan Chaser | 132513 | [132513-titan-chaser.json](./132513-titan-chaser.json) |
