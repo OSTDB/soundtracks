@@ -2668,7 +2668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ParaWorld | 9926 | [9926-paraworld.json](./9926-paraworld.json) |
 | Parawyrm | 424510 | [424510-parawyrm.json](./424510-parawyrm.json) |
 | Paraxima | 399304 | [399304-paraxima.json](./399304-paraxima.json) |
-| Parcel | 17699 | [17699-parcel.json](./17699-parcel.json) |
 | Parcel Corps | 252860 | [252860-parcel-corps.json](./252860-parcel-corps.json) |
 | Parcel Dash | 350444 | [350444-parcel-dash.json](./350444-parcel-dash.json) |
 | Parcel Delivery Simulator | 377066 | [377066-parcel-delivery-simulator.json](./377066-parcel-delivery-simulator.json) |
