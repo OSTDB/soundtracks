@@ -679,7 +679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JanduSoft Games Bundle Vol. 1 | 247493 | [247493-jandusoft-games-bundle-vol-1.json](./247493-jandusoft-games-bundle-vol-1.json) |
 | Jane & John | 208571 | [208571-jane-and-john.json](./208571-jane-and-john.json) |
 | Jane Angel 2: Fallen Heaven | 156606 | [156606-jane-angel-2-fallen-heaven.json](./156606-jane-angel-2-fallen-heaven.json) |
-| Jane Angel: Templar Mystery | 17845 | [17845-jane-angel-templar-mystery.json](./17845-jane-angel-templar-mystery.json) |
 | Jane Austen Simulator: Pride and Prejudice | 372611 | [372611-jane-austen-simulator-pride-and-prejudice.json](./372611-jane-austen-simulator-pride-and-prejudice.json) |
 | Jane Austen's 8-bit Adventure | 246823 | [246823-jane-austens-8-bit-adventure.json](./246823-jane-austens-8-bit-adventure.json) |
 | Jane Doe | 395351 | [395351-jane-doe.json](./395351-jane-doe.json) |
@@ -2720,7 +2719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | John Citizen | 388040 | [388040-john-citizen.json](./388040-john-citizen.json) |
 | John Clicker | 394705 | [394705-john-clicker.json](./394705-john-clicker.json) |
 | John Conway's Game of Life | 311354 | [311354-john-conways-game-of-life.json](./311354-john-conways-game-of-life.json) |
-| John Daly's ProStroke Golf | 21738 | [21738-john-dalys-prostroke-golf.json](./21738-john-dalys-prostroke-golf.json) |
 | John Deere American Farmer: Deluxe Edition | 210132 | [210132-john-deere-american-farmer-deluxe-edition.json](./210132-john-deere-american-farmer-deluxe-edition.json) |
 | John Deere: American Builder Deluxe | 79589 | [79589-john-deere-american-builder-deluxe.json](./79589-john-deere-american-builder-deluxe.json) |
 | John Deere: American Farmer | 71284 | [71284-john-deere-american-farmer.json](./71284-john-deere-american-farmer.json) |
@@ -3120,7 +3118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey into the Brain | 370726 | [370726-journey-into-the-brain.json](./370726-journey-into-the-brain.json) |
 | Journey North | 335377 | [335377-journey-north.json](./335377-journey-north.json) |
 | Journey of a Roach | 9000 | [9000-journey-of-a-roach.json](./9000-journey-of-a-roach.json) |
-| Journey of a Special Average Balloon | 19616 | [19616-journey-of-a-special-average-balloon.json](./19616-journey-of-a-special-average-balloon.json) |
 | Journey of a Sprite | 179403 | [179403-journey-of-a-sprite.json](./179403-journey-of-a-sprite.json) |
 | Journey of Carrying Light | 369575 | [369575-journey-of-carrying-light.json](./369575-journey-of-carrying-light.json) |
 | Journey of Destiny | 404520 | [404520-journey-of-destiny.json](./404520-journey-of-destiny.json) |
@@ -3602,7 +3599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumbot | 364782 | [364782-jumbot.json](./364782-jumbot.json) |
 | Jumfrog | 318762 | [318762-jumfrog.json](./318762-jumfrog.json) |
 | Jump | 152140 | [152140-jump.json](./152140-jump.json) |
-| Jump | 19050 | [19050-jump.json](./19050-jump.json) |
 | Jump | 271775 | [271775-jump.json](./271775-jump.json) |
 | Jump | 272304 | [272304-jump.json](./272304-jump.json) |
 | Jump | 306229 | [306229-jump.json](./306229-jump.json) |
