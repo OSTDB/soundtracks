@@ -1510,6 +1510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallout 76: Gleaming Depths - Deluxe Edition | 331817 | [331817-fallout-76-gleaming-depths-deluxe-edition.json](./331817-fallout-76-gleaming-depths-deluxe-edition.json) |
 | Fallout 76: Gone Fission | 347166 | [347166-fallout-76-gone-fission.json](./347166-fallout-76-gone-fission.json) |
 | Fallout 76: Infestations | 405074 | [405074-fallout-76-infestations.json](./405074-fallout-76-infestations.json) |
+| Fallout 76: Locked & Loaded | 430853 | [430853-fallout-76-locked-and-loaded.json](./430853-fallout-76-locked-and-loaded.json) |
 | Fallout 76: Milepost Zero | 314486 | [314486-fallout-76-milepost-zero.json](./314486-fallout-76-milepost-zero.json) |
 | Fallout 76: Nuclear Winter | 132140 | [132140-fallout-76-nuclear-winter.json](./132140-fallout-76-nuclear-winter.json) |
 | Fallout 76: Once in a Blue Moon | 253107 | [253107-fallout-76-once-in-a-blue-moon.json](./253107-fallout-76-once-in-a-blue-moon.json) |
@@ -7497,6 +7498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Tank Live | 230849 | [230849-fish-tank-live.json](./230849-fish-tank-live.json) |
 | Fish Tank Simulator | 383958 | [383958-fish-tank-simulator.json](./383958-fish-tank-simulator.json) |
 | Fish Tanks | 144795 | [144795-fish-tanks.json](./144795-fish-tanks.json) |
+| Fish Tart Tycoon | 430823 | [430823-fish-tart-tycoon.json](./430823-fish-tart-tycoon.json) |
 | Fish the Detective! | 219675 | [219675-fish-the-detective.json](./219675-fish-the-detective.json) |
 | Fish the Web | 425170 | [425170-fish-the-web.json](./425170-fish-the-web.json) |
 | Fish Them All! | 415988 | [415988-fish-them-all.json](./415988-fish-them-all.json) |
@@ -7570,6 +7572,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fisher-Price: Learning in Toyland | 69612 | [69612-fisher-price-learning-in-toyland.json](./69612-fisher-price-learning-in-toyland.json) |
 | Fisher-Price: Little People Discovery Airport | 144860 | [144860-fisher-price-little-people-discovery-airport.json](./144860-fisher-price-little-people-discovery-airport.json) |
 | Fisher-Price: Perfect Fit | 48275 | [48275-fisher-price-perfect-fit.json](./48275-fisher-price-perfect-fit.json) |
+| Fisher-Price: Ready for School - 1st Grade | 430631 | [430631-fisher-price-ready-for-school-1st-grade.json](./430631-fisher-price-ready-for-school-1st-grade.json) |
 | Fisher-Price: Ready for School - Kindergarten | 77007 | [77007-fisher-price-ready-for-school-kindergarten.json](./77007-fisher-price-ready-for-school-kindergarten.json) |
 | Fisher-Price: Time To Play - Dollhouse | 324626 | [324626-fisher-price-time-to-play-dollhouse.json](./324626-fisher-price-time-to-play-dollhouse.json) |
 | Fisher-Price: Time To Play - Pet Shop | 283677 | [283677-fisher-price-time-to-play-pet-shop.json](./283677-fisher-price-time-to-play-pet-shop.json) |
@@ -11512,6 +11515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forged Into History: Speedway Odyssey | 349013 | [349013-forged-into-history-speedway-odyssey.json](./349013-forged-into-history-speedway-odyssey.json) |
 | Forged Isles | 275866 | [275866-forged-isles.json](./275866-forged-isles.json) |
 | Forged of Blood | 27954 | [27954-forged-of-blood.json](./27954-forged-of-blood.json) |
+| Forged Realms | 430684 | [430684-forged-realms.json](./430684-forged-realms.json) |
 | Forged: Reconquest | 392706 | [392706-forged-reconquest.json](./392706-forged-reconquest.json) |
 | Forgekeepers | 332542 | [332542-forgekeepers.json](./332542-forgekeepers.json) |
 | Forgenator | 260363 | [260363-forgenator.json](./260363-forgenator.json) |
@@ -16245,6 +16249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Futari no Tabi no Kiroku | 421436 | [421436-futari-no-tabi-no-kiroku.json](./421436-futari-no-tabi-no-kiroku.json) |
 | Futari wa Precure Max Heart: Danzen! DS de Precure - Chikara wo Awasete Dai Battle | 130571 | [130571-futari-wa-precure-max-heart-danzen-ds-de-precure-chikara-wo-awasete-dai-battle.json](./130571-futari-wa-precure-max-heart-danzen-ds-de-precure-chikara-wo-awasete-dai-battle.json) |
 | Futari wa Precure Max Heart: Maji? Maji!? Fight de IN Janai | 49568 | [49568-futari-wa-precure-max-heart-maji-maji-fight-de-in-janai.json](./49568-futari-wa-precure-max-heart-maji-maji-fight-de-in-janai.json) |
+| Futaribocchi no Umi | 430997 | [430997-futaribocchi-no-umi.json](./430997-futaribocchi-no-umi.json) |
 | Futariuum's Gate | 310210 | [310210-futariuums-gate.json](./310210-futariuums-gate.json) |
 | Fútbol | 86007 | [86007-futbol.json](./86007-futbol.json) |
 | Futbol Argentino 96 | 38187 | [38187-futbol-argentino-96.json](./38187-futbol-argentino-96.json) |
