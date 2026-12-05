@@ -3607,6 +3607,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inch by Inch | 106011 | [106011-inch-by-inch.json](./106011-inch-by-inch.json) |
 | Inch By Inch | 266540 | [266540-inch-by-inch.json](./266540-inch-by-inch.json) |
 | Inching Along | 403271 | [403271-inching-along.json](./403271-inching-along.json) |
+| Incident 1 | 420985 | [420985-incident-1.json](./420985-incident-1.json) |
 | Incident 24 | 423724 | [423724-incident-24.json](./423724-incident-24.json) |
 | Incident 370-B | 284156 | [284156-incident-370-b.json](./284156-incident-370-b.json) |
 | Incident Archives: Flight 882 | 413820 | [413820-incident-archives-flight-882.json](./413820-incident-archives-flight-882.json) |
