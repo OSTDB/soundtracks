@@ -3594,6 +3594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gensou Koro-koro | 428898 | [428898-gensou-koro-koro.json](./428898-gensou-koro-koro.json) |
 | Gensou Maden Saiyuuki Retribution: Hi no Ataru Basho De | 37444 | [37444-gensou-maden-saiyuuki-retribution-hi-no-ataru-basho-de.json](./37444-gensou-maden-saiyuuki-retribution-hi-no-ataru-basho-de.json) |
 | Gensou Maden Saiyuuki: Hangyaku no Toshin Taishi | 49606 | [49606-gensou-maden-saiyuuki-hangyaku-no-toshin-taishi.json](./49606-gensou-maden-saiyuuki-hangyaku-no-toshin-taishi.json) |
+| Gensou Maden Saiyuuki: Harukanaru Nishi He | 419396 | [419396-gensou-maden-saiyuuki-harukanaru-nishi-he.json](./419396-gensou-maden-saiyuuki-harukanaru-nishi-he.json) |
 | Gensou Makyou Kitan | 388734 | [388734-gensou-makyou-kitan.json](./388734-gensou-makyou-kitan.json) |
 | Gensou Ningyou Embu Gaiden: Yuki-chan no Shugyou | 312327 | [312327-gensou-ningyou-embu-gaiden-yuki-chan-no-shugyou.json](./312327-gensou-ningyou-embu-gaiden-yuki-chan-no-shugyou.json) |
 | Gensou no Artemis: Actress School Mystery Adventure | 138960 | [138960-gensou-no-artemis-actress-school-mystery-adventure.json](./138960-gensou-no-artemis-actress-school-mystery-adventure.json) |
@@ -4402,6 +4403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost of Tsushima: Special Edition | 135957 | [135957-ghost-of-tsushima-special-edition.json](./135957-ghost-of-tsushima-special-edition.json) |
 | Ghost of Viyk | 295846 | [295846-ghost-of-viyk.json](./295846-ghost-of-viyk.json) |
 | Ghost Of Wynlow | 285410 | [285410-ghost-of-wynlow.json](./285410-ghost-of-wynlow.json) |
+| Ghost of Yotei: Collector’s Edition | 419421 | [419421-ghost-of-yotei-collector-s-edition.json](./419421-ghost-of-yotei-collector-s-edition.json) |
 | Ghost of Yotei: Complete Edition | 413275 | [413275-ghost-of-yotei-complete-edition.json](./413275-ghost-of-yotei-complete-edition.json) |
 | Ghost of Yotei: Digital Deluxe Edition | 403394 | [403394-ghost-of-yotei-digital-deluxe-edition.json](./403394-ghost-of-yotei-digital-deluxe-edition.json) |
 | Ghost on the Shore | 129064 | [129064-ghost-on-the-shore.json](./129064-ghost-on-the-shore.json) |
@@ -5108,6 +5110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gintama: Yorozuya Chuubu | 51458 | [51458-gintama-yorozuya-chuubu.json](./51458-gintama-yorozuya-chuubu.json) |
 | Gion Corridor | 394285 | [394285-gion-corridor.json](./394285-gion-corridor.json) |
 | Gionbana | 38014 | [38014-gionbana.json](./38014-gionbana.json) |
+| Gionbana 2: Kanazawa Bunko-hen | 419399 | [419399-gionbana-2-kanazawa-bunko-hen.json](./419399-gionbana-2-kanazawa-bunko-hen.json) |
 | Giovanni's Level Pack 2 | 361661 | [361661-giovannis-level-pack-2.json](./361661-giovannis-level-pack-2.json) |
 | Gioventù Ribelle | 316757 | [316757-gioventu-ribelle.json](./316757-gioventu-ribelle.json) |
 | Giphy World VR | 368242 | [368242-giphy-world-vr.json](./368242-giphy-world-vr.json) |
