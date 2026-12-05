@@ -291,6 +291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jackie Chan's Action Kung Fu | 12522 | [12522-jackie-chans-action-kung-fu.json](./12522-jackie-chans-action-kung-fu.json) |
 | Jackie’s Forest: Outsourced | 396716 | [396716-jackie-s-forest-outsourced.json](./396716-jackie-s-forest-outsourced.json) |
 | Jackie's Tapes | 339402 | [339402-jackies-tapes.json](./339402-jackies-tapes.json) |
+| Jackknife | 433277 | [433277-jackknife.json](./433277-jackknife.json) |
 | Jacknark | 425401 | [425401-jacknark.json](./425401-jacknark.json) |
 | Jacko in Hell | 393911 | [393911-jacko-in-hell.json](./393911-jacko-in-hell.json) |
 | Jacko in Hell 2 | 393912 | [393912-jacko-in-hell-2.json](./393912-jacko-in-hell-2.json) |
@@ -2702,6 +2703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Johan: The Archer & The Witch | 133116 | [133116-johan-the-archer-and-the-witch.json](./133116-johan-the-archer-and-the-witch.json) |
 | Johann Sebastian Joust | 65370 | [65370-johann-sebastian-joust.json](./65370-johann-sebastian-joust.json) |
 | Johann Weiss | 133483 | [133483-johann-weiss.json](./133483-johann-weiss.json) |
+| Johanniter Christmas Trucker | 433243 | [433243-johanniter-christmas-trucker.json](./433243-johanniter-christmas-trucker.json) |
 | John Adventure | 63574 | [63574-john-adventure.json](./63574-john-adventure.json) |
 | John Adventure | 63575 | [63575-john-adventure.json](./63575-john-adventure.json) |
 | John Anderson's Rally Speedway | 46914 | [46914-john-andersons-rally-speedway.json](./46914-john-andersons-rally-speedway.json) |
