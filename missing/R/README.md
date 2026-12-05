@@ -5588,6 +5588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relic Rush | 304253 | [304253-relic-rush.json](./304253-relic-rush.json) |
 | Relic Space | 158326 | [158326-relic-space.json](./158326-relic-space.json) |
 | Relic Splatter | 154239 | [154239-relic-splatter.json](./154239-relic-splatter.json) |
+| Relic Survivors | 431020 | [431020-relic-survivors.json](./431020-relic-survivors.json) |
 | Relicborn | 197212 | [197212-relicborn.json](./197212-relicborn.json) |
 | Relicbound | 342933 | [342933-relicbound.json](./342933-relicbound.json) |
 | Relicfall | 415078 | [415078-relicfall.json](./415078-relicfall.json) |
@@ -13887,6 +13888,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruinsmagus: Complete | 265713 | [265713-ruinsmagus-complete.json](./265713-ruinsmagus-complete.json) |
 | Ruinsmagus: The Warrior and the Tailor | 265762 | [265762-ruinsmagus-the-warrior-and-the-tailor.json](./265762-ruinsmagus-the-warrior-and-the-tailor.json) |
 | RuinsStory | 339075 | [339075-ruinsstory.json](./339075-ruinsstory.json) |
+| Ruinswald | 430672 | [430672-ruinswald.json](./430672-ruinswald.json) |
 | Ruinverse | 145316 | [145316-ruinverse.json](./145316-ruinverse.json) |
 | Ruinwaker | 226377 | [226377-ruinwaker.json](./226377-ruinwaker.json) |
 | Ruka | 176899 | [176899-ruka.json](./176899-ruka.json) |
