@@ -1863,6 +1863,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necromage | 305706 | [305706-necromage.json](./305706-necromage.json) |
 | Necromance | 347935 | [347935-necromance.json](./347935-necromance.json) |
 | Necromance-chan | 151791 | [151791-necromance-chan.json](./151791-necromance-chan.json) |
+| Necromanceers | 432769 | [432769-necromanceers.json](./432769-necromanceers.json) |
 | Necromancer | 145147 | [145147-necromancer.json](./145147-necromancer.json) |
 | Necromancer | 18661 | [18661-necromancer.json](./18661-necromancer.json) |
 | Necromancer | 313953 | [313953-necromancer.json](./313953-necromancer.json) |
