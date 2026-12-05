@@ -1717,6 +1717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanjuku Hero: Aa Sekai yo Hanjuku Nare | 37441 | [37441-hanjuku-hero-aa-sekai-yo-hanjuku-nare.json](./37441-hanjuku-hero-aa-sekai-yo-hanjuku-nare.json) |
 | Hank | 271027 | [271027-hank.json](./271027-hank.json) |
 | Hank | 70118 | [70118-hank.json](./70118-hank.json) |
+| Hank Goes to Hell | 423513 | [423513-hank-goes-to-hell.json](./423513-hank-goes-to-hell.json) |
 | Hank Haney World Golf | 209790 | [209790-hank-haney-world-golf.json](./209790-hank-haney-world-golf.json) |
 | Hank Hazard | 22869 | [22869-hank-hazard.json](./22869-hank-hazard.json) |
 | Hank Hill Smokes Marijuana | 335727 | [335727-hank-hill-smokes-marijuana.json](./335727-hank-hill-smokes-marijuana.json) |
@@ -2745,6 +2746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harvest Moon 2 GBC | 3379 | [3379-harvest-moon-2-gbc.json](./3379-harvest-moon-2-gbc.json) |
 | Harvest Moon 3 GBC | 3381 | [3381-harvest-moon-3-gbc.json](./3381-harvest-moon-3-gbc.json) |
 | Harvest Moon 64 | 3378 | [3378-harvest-moon-64.json](./3378-harvest-moon-64.json) |
+| Harvest Moon 64: Recompiled | 424618 | [424618-harvest-moon-64-recompiled.json](./424618-harvest-moon-64-recompiled.json) |
 | Harvest Moon Cozy Bundle | 329763 | [329763-harvest-moon-cozy-bundle.json](./329763-harvest-moon-cozy-bundle.json) |
 | Harvest Moon DS | 3385 | [3385-harvest-moon-ds.json](./3385-harvest-moon-ds.json) |
 | Harvest Moon DS Cute | 47699 | [47699-harvest-moon-ds-cute.json](./47699-harvest-moon-ds-cute.json) |
