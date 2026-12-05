@@ -10462,6 +10462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amnesia: Final Revelations | 116950 | [116950-amnesia-final-revelations.json](./116950-amnesia-final-revelations.json) |
 | Amnesia: Fleeing Brennenburg | 232742 | [232742-amnesia-fleeing-brennenburg.json](./232742-amnesia-fleeing-brennenburg.json) |
 | Amnesia: Justine | 15534 | [15534-amnesia-justine.json](./15534-amnesia-justine.json) |
+| Amnesia: Limited Edition | 416430 | [416430-amnesia-limited-edition.json](./416430-amnesia-limited-edition.json) |
 | Amnesia: Memories | 13199 | [13199-amnesia-memories.json](./13199-amnesia-memories.json) |
 | Amnesia: Rain | 376173 | [376173-amnesia-rain.json](./376173-amnesia-rain.json) |
 | Amnesia: Rebirth | 131785 | [131785-amnesia-rebirth.json](./131785-amnesia-rebirth.json) |
