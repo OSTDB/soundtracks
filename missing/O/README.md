@@ -278,7 +278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oblivion Override | 223718 | [223718-oblivion-override.json](./223718-oblivion-override.json) |
 | Oblivion Tesseract VR | 29708 | [29708-oblivion-tesseract-vr.json](./29708-oblivion-tesseract-vr.json) |
 | Oblivion's Edge | 30673 | [30673-oblivions-edge.json](./30673-oblivions-edge.json) |
-| Oblivious Garden: Carmina Burana | 17850 | [17850-oblivious-garden-carmina-burana.json](./17850-oblivious-garden-carmina-burana.json) |
 | Oblivious Garden: Carmina Burana - Oblivious Garden: White Day | 171914 | [171914-oblivious-garden-carmina-burana-oblivious-garden-white-day.json](./171914-oblivious-garden-carmina-burana-oblivious-garden-white-day.json) |
 | Oblivistar | 264674 | [264674-oblivistar.json](./264674-oblivistar.json) |
 | Oblivity: Find your perfect Sensitivity | 171743 | [171743-oblivity-find-your-perfect-sensitivity.json](./171743-oblivity-find-your-perfect-sensitivity.json) |
@@ -1917,7 +1916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omega | 336352 | [336352-omega.json](./336352-omega.json) |
 | Omega 13 | 250434 | [250434-omega-13.json](./250434-omega-13.json) |
 | Omega 6 The Triangle Stars | 325201 | [325201-omega-6-the-triangle-stars.json](./325201-omega-6-the-triangle-stars.json) |
-| Omega Agent | 19057 | [19057-omega-agent.json](./19057-omega-agent.json) |
 | Omega Assault | 94867 | [94867-omega-assault.json](./94867-omega-assault.json) |
 | Omega Blade | 149885 | [149885-omega-blade.json](./149885-omega-blade.json) |
 | Omega Blast | 270632 | [270632-omega-blast.json](./270632-omega-blast.json) |
@@ -2644,7 +2642,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Last Chance | 33057 | [33057-one-last-chance.json](./33057-one-last-chance.json) |
 | One Last Clip | 347599 | [347599-one-last-clip.json](./347599-one-last-clip.json) |
 | One Last Crane | 95330 | [95330-one-last-crane.json](./95330-one-last-crane.json) |
-| One Last Day | 17941 | [17941-one-last-day.json](./17941-one-last-day.json) |
 | One Last Dinner | 295605 | [295605-one-last-dinner.json](./295605-one-last-dinner.json) |
 | One Last Dungeon | 170586 | [170586-one-last-dungeon.json](./170586-one-last-dungeon.json) |
 | One Last Game | 143742 | [143742-one-last-game.json](./143742-one-last-game.json) |
@@ -5707,7 +5704,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of Place: Origin | 376136 | [376136-out-of-place-origin.json](./376136-out-of-place-origin.json) |
 | Out of Print | 294425 | [294425-out-of-print.json](./294425-out-of-print.json) |
 | Out of Range | 403204 | [403204-out-of-range.json](./403204-out-of-range.json) |
-| Out of Reach | 17915 | [17915-out-of-reach.json](./17915-out-of-reach.json) |
 | Out of Reach | 181805 | [181805-out-of-reach.json](./181805-out-of-reach.json) |
 | Out of Reach: Treasure Royale | 113333 | [113333-out-of-reach-treasure-royale.json](./113333-out-of-reach-treasure-royale.json) |
 | Out of Scale: A Kurzgesagt Adventure | 272338 | [272338-out-of-scale-a-kurzgesagt-adventure.json](./272338-out-of-scale-a-kurzgesagt-adventure.json) |
@@ -6321,7 +6317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Over the Top: The World Arm Wrestling Championship | 94563 | [94563-over-the-top-the-world-arm-wrestling-championship.json](./94563-over-the-top-the-world-arm-wrestling-championship.json) |
 | Over The Top: WWI | 291749 | [291749-over-the-top-wwi.json](./291749-over-the-top-wwi.json) |
 | Over the Tower | 387305 | [387305-over-the-tower.json](./387305-over-the-tower.json) |
-| Over the Void | 17979 | [17979-over-the-void.json](./17979-over-the-void.json) |
 | Over Tooned | 311743 | [311743-over-tooned.json](./311743-over-tooned.json) |
 | Over Top | 64011 | [64011-over-top.json](./64011-over-top.json) |
 | Over-Run | 220618 | [220618-over-run.json](./220618-over-run.json) |
@@ -6389,7 +6384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overdose Delusion | 277493 | [277493-overdose-delusion.json](./277493-overdose-delusion.json) |
 | Overdose WW2 | 197522 | [197522-overdose-ww2.json](./197522-overdose-ww2.json) |
 | Overdosed VR | 152992 | [152992-overdosed-vr.json](./152992-overdosed-vr.json) |
-| Overdosed: A Trip to Hell | 19881 | [19881-overdosed-a-trip-to-hell.json](./19881-overdosed-a-trip-to-hell.json) |
 | Overdox | 130682 | [130682-overdox.json](./130682-overdox.json) |
 | Overdrawn | 361108 | [361108-overdrawn.json](./361108-overdrawn.json) |
 | OverDrift Festival | 155984 | [155984-overdrift-festival.json](./155984-overdrift-festival.json) |
