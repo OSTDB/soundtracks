@@ -811,6 +811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Deluxe Edition | 267239 | [267239-naruto-x-boruto-ultimate-ninja-storm-connections-deluxe-edition.json](./267239-naruto-x-boruto-ultimate-ninja-storm-connections-deluxe-edition.json) |
 | Naruto x Boruto: Ultimate NInja Storm Connections - DLC Pack 5 | 317957 | [317957-naruto-x-boruto-ultimate-ninja-storm-connections-dlc-pack-5.json](./317957-naruto-x-boruto-ultimate-ninja-storm-connections-dlc-pack-5.json) |
 | Naruto X Boruto: Ultimate Ninja Storm Connections - Pre-Order Pack | 415046 | [415046-naruto-x-boruto-ultimate-ninja-storm-connections-pre-order-pack.json](./415046-naruto-x-boruto-ultimate-ninja-storm-connections-pre-order-pack.json) |
+| Naruto x Boruto: Ultimate Ninja Storm Connections - Season Pass | 422916 | [422916-naruto-x-boruto-ultimate-ninja-storm-connections-season-pass.json](./422916-naruto-x-boruto-ultimate-ninja-storm-connections-season-pass.json) |
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Sound Ultimate Edition | 267240 | [267240-naruto-x-boruto-ultimate-ninja-storm-connections-sound-ultimate-edition.json](./267240-naruto-x-boruto-ultimate-ninja-storm-connections-sound-ultimate-edition.json) |
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Uchiha Nanashi | 414519 | [414519-naruto-x-boruto-ultimate-ninja-storm-connections-uchiha-nanashi.json](./414519-naruto-x-boruto-ultimate-ninja-storm-connections-uchiha-nanashi.json) |
 | Naruto x Boruto: Ultimate Ninja Storm Connections - Ultimate Edition | 268549 | [268549-naruto-x-boruto-ultimate-ninja-storm-connections-ultimate-edition.json](./268549-naruto-x-boruto-ultimate-ninja-storm-connections-ultimate-edition.json) |
@@ -5499,6 +5500,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nihilum | 300635 | [300635-nihilum.json](./300635-nihilum.json) |
 | Nihmory | 211711 | [211711-nihmory.json](./211711-nihmory.json) |
 | Nihon Daihyou Team no Kantoku ni Narou! Sekaihatsu, Soccer RPG | 176133 | [176133-nihon-daihyou-team-no-kantoku-ni-narou-sekaihatsu-soccer-rpg.json](./176133-nihon-daihyou-team-no-kantoku-ni-narou-sekaihatsu-soccer-rpg.json) |
+| Nihon Keizai Shinbunsha Kanshuu: Shiranai Mama de ha Son wo Suru Mono ya Okane no Shikumi DS | 423536 | [423536-nihon-keizai-shinbunsha-kanshuu-shiranai-mama-de-ha-son-wo-suru-mono-ya-okane-no-shikumi-ds.json](./423536-nihon-keizai-shinbunsha-kanshuu-shiranai-mama-de-ha-son-wo-suru-mono-ya-okane-no-shikumi-ds.json) |
 | Nihon Pro Golf Double Eagle | 143673 | [143673-nihon-pro-golf-double-eagle.json](./143673-nihon-pro-golf-double-eagle.json) |
 | Nihon Pro Mahjong Kishikai Kanshuu: Pro ni naru Mahjong DS | 131600 | [131600-nihon-pro-mahjong-kishikai-kanshuu-pro-ni-naru-mahjong-ds.json](./131600-nihon-pro-mahjong-kishikai-kanshuu-pro-ni-naru-mahjong-ds.json) |
 | Nihon Pro Mahjong Renmei Kounin: Honkaku Pro Mahjong: Shin Tetsuman | 369122 | [369122-nihon-pro-mahjong-renmei-kounin-honkaku-pro-mahjong-shin-tetsuman.json](./369122-nihon-pro-mahjong-renmei-kounin-honkaku-pro-mahjong-shin-tetsuman.json) |
