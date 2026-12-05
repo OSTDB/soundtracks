@@ -6897,6 +6897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maximum Frustration 2 | 339164 | [339164-maximum-frustration-2.json](./339164-maximum-frustration-2.json) |
 | Maximum G-Force Coasters | 209537 | [209537-maximum-g-force-coasters.json](./209537-maximum-g-force-coasters.json) |
 | Maximum Gas! | 292469 | [292469-maximum-gas.json](./292469-maximum-gas.json) |
+| Maximum Historic Rival Action VN Overdrive | 433135 | [433135-maximum-historic-rival-action-vn-overdrive.json](./433135-maximum-historic-rival-action-vn-overdrive.json) |
 | Maximum Momentum | 127167 | [127167-maximum-momentum.json](./127167-maximum-momentum.json) |
 | Maximum Pool | 45815 | [45815-maximum-pool.json](./45815-maximum-pool.json) |
 | Maximum Racing | 73680 | [73680-maximum-racing.json](./73680-maximum-racing.json) |
