@@ -1002,6 +1002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halo 2600 | 18286 | [18286-halo-2600.json](./18286-halo-2600.json) |
 | Halo 3 & Fable II Double Pack | 141865 | [141865-halo-3-and-fable-ii-double-pack.json](./141865-halo-3-and-fable-ii-double-pack.json) |
 | Halo 3 + Halo Wars | 163108 | [163108-halo-3-halo-wars.json](./163108-halo-3-halo-wars.json) |
+| Halo 3 PC Port | 431986 | [431986-halo-3-pc-port.json](./431986-halo-3-pc-port.json) |
 | Halo 3: Combat Evolved | 289597 | [289597-halo-3-combat-evolved.json](./289597-halo-3-combat-evolved.json) |
 | Halo 3: Heroic Map Pack | 334016 | [334016-halo-3-heroic-map-pack.json](./334016-halo-3-heroic-map-pack.json) |
 | Halo 3: Legendary Edition | 43955 | [43955-halo-3-legendary-edition.json](./43955-halo-3-legendary-edition.json) |
@@ -7712,6 +7713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexen: Beyond Heretic | 93643 | [93643-hexen-beyond-heretic.json](./93643-hexen-beyond-heretic.json) |
 | Hexen: Deathkings of the Dark Citadel | 360253 | [360253-hexen-deathkings-of-the-dark-citadel.json](./360253-hexen-deathkings-of-the-dark-citadel.json) |
 | Hexen: Deathkings of the Dark Citadel | 8851 | [8851-hexen-deathkings-of-the-dark-citadel.json](./8851-hexen-deathkings-of-the-dark-citadel.json) |
+| Hexen: Mists of Mauristen | 432260 | [432260-hexen-mists-of-mauristen.json](./432260-hexen-mists-of-mauristen.json) |
 | Hexen: Veil of Darkness | 298754 | [298754-hexen-veil-of-darkness.json](./298754-hexen-veil-of-darkness.json) |
 | Hexen: Vestiges of Grandeur | 360254 | [360254-hexen-vestiges-of-grandeur.json](./360254-hexen-vestiges-of-grandeur.json) |
 | HexenHold | 340469 | [340469-hexenhold.json](./340469-hexenhold.json) |
@@ -10471,6 +10473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holly: A Christmas Tale | 177046 | [177046-holly-a-christmas-tale.json](./177046-holly-a-christmas-tale.json) |
 | Holly: A Christmas Tale Deluxe | 54086 | [54086-holly-a-christmas-tale-deluxe.json](./54086-holly-a-christmas-tale-deluxe.json) |
 | Holly's Hunt | 342960 | [342960-hollys-hunt.json](./342960-hollys-hunt.json) |
+| Holly’s Splendid Sugar Rush Rally | 432074 | [432074-holly-s-splendid-sugar-rush-rally.json](./432074-holly-s-splendid-sugar-rush-rally.json) |
 | Holly's Wedding Salon 2 | 97062 | [97062-hollys-wedding-salon-2.json](./97062-hollys-wedding-salon-2.json) |
 | Hollybound | 262653 | [262653-hollybound.json](./262653-hollybound.json) |
 | Hollywhoot | 107011 | [107011-hollywhoot.json](./107011-hollywhoot.json) |
@@ -12122,6 +12125,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hospital 9: Mai's Report | 174174 | [174174-hospital-9-mais-report.json](./174174-hospital-9-mais-report.json) |
 | Hospital 9: Puzzles | 163417 | [163417-hospital-9-puzzles.json](./163417-hospital-9-puzzles.json) |
 | Hospital Black River | 184961 | [184961-hospital-black-river.json](./184961-hospital-black-river.json) |
+| Hospital Days | 432006 | [432006-hospital-days.json](./432006-hospital-days.json) |
 | Hospital Doctor: Fix me up for Kids (Boys & Girls) | 257881 | [257881-hospital-doctor-fix-me-up-for-kids-boys-and-girls.json](./257881-hospital-doctor-fix-me-up-for-kids-boys-and-girls.json) |
 | Hospital Empire Tycoon | 196435 | [196435-hospital-empire-tycoon.json](./196435-hospital-empire-tycoon.json) |
 | Hospital Escape | 228030 | [228030-hospital-escape.json](./228030-hospital-escape.json) |
