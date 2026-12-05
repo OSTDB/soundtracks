@@ -4670,6 +4670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pengo | 218267 | [218267-pengo.json](./218267-pengo.json) |
 | Pengo | 270415 | [270415-pengo.json](./270415-pengo.json) |
 | Pengo | 282071 | [282071-pengo.json](./282071-pengo.json) |
+| Pengo | 418935 | [418935-pengo.json](./418935-pengo.json) |
 | Pengo! | 91857 | [91857-pengo.json](./91857-pengo.json) |
 | Pengon | 79230 | [79230-pengon.json](./79230-pengon.json) |
 | PengoRoyale | 193274 | [193274-pengoroyale.json](./193274-pengoroyale.json) |
@@ -8994,6 +8995,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pisswolf 19 | 139052 | [139052-pisswolf-19.json](./139052-pisswolf-19.json) |
 | PISTA Motorsport | 251855 | [251855-pista-motorsport.json](./251855-pista-motorsport.json) |
 | Pistara | 431414 | [431414-pistara.json](./431414-pistara.json) |
+| Pisto y el Catálogo Cataluña | 418579 | [418579-pisto-y-el-catalogo-cataluna.json](./418579-pisto-y-el-catalogo-cataluna.json) |
 | Pistol Cat | 404895 | [404895-pistol-cat.json](./404895-pistol-cat.json) |
 | Pistol Daimyo no Bouken | 40089 | [40089-pistol-daimyo-no-bouken.json](./40089-pistol-daimyo-no-bouken.json) |
 | Pistol Dancer | 158824 | [158824-pistol-dancer.json](./158824-pistol-dancer.json) |
@@ -20181,6 +20183,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pungo | 355522 | [355522-pungo.json](./355522-pungo.json) |
 | Pungolo: A Prickly Adventure | 247964 | [247964-pungolo-a-prickly-adventure.json](./247964-pungolo-a-prickly-adventure.json) |
 | Puni the Florist | 347831 | [347831-puni-the-florist.json](./347831-puni-the-florist.json) |
+| Puni-puni Battle Plus | 418980 | [418980-puni-puni-battle-plus.json](./418980-puni-puni-battle-plus.json) |
 | Punihi Loader | 195983 | [195983-punihi-loader.json](./195983-punihi-loader.json) |
 | Punihi Loader 2 | 214985 | [214985-punihi-loader-2.json](./214985-punihi-loader-2.json) |
 | Puniru ha Kawaii Slime no Game wo "Ano Game" de Tsukuttemita Keredo, Hatashite Anata ha Clear Dekirunoka? | 326577 | [326577-puniru-ha-kawaii-slime-no-game-wo-ano-game-de-tsukuttemita-keredo-hatashite-anata-ha-clear-dekirunoka.json](./326577-puniru-ha-kawaii-slime-no-game-wo-ano-game-de-tsukuttemita-keredo-hatashite-anata-ha-clear-dekirunoka.json) |
