@@ -8858,6 +8858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graham Taylors Soccer Challenge | 12604 | [12604-graham-taylors-soccer-challenge.json](./12604-graham-taylors-soccer-challenge.json) |
 | Grail | 364214 | [364214-grail.json](./364214-grail.json) |
 | Grail of the Gods | 418959 | [418959-grail-of-the-gods.json](./418959-grail-of-the-gods.json) |
+| Grail of the Gods | 418960 | [418960-grail-of-the-gods.json](./418960-grail-of-the-gods.json) |
 | Grail Tale | 231945 | [231945-grail-tale.json](./231945-grail-tale.json) |
 | Grail to the Thief | 35169 | [35169-grail-to-the-thief.json](./35169-grail-to-the-thief.json) |
 | Grailquest | 92846 | [92846-grailquest.json](./92846-grailquest.json) |
