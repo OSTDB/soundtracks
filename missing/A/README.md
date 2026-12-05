@@ -8514,6 +8514,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aliens Versus Predator 2: Gold Edition | 256362 | [256362-aliens-versus-predator-2-gold-edition.json](./256362-aliens-versus-predator-2-gold-edition.json) |
 | Aliens Versus Predator 2: Primal Hunt | 19214 | [19214-aliens-versus-predator-2-primal-hunt.json](./19214-aliens-versus-predator-2-primal-hunt.json) |
 | Aliens Versus Predator Classic 2000 | 14818 | [14818-aliens-versus-predator-classic-2000.json](./14818-aliens-versus-predator-classic-2000.json) |
+| Aliens Versus Predator VR | 421832 | [421832-aliens-versus-predator-vr.json](./421832-aliens-versus-predator-vr.json) |
 | Aliens Versus Predator: Extinction | 5720 | [5720-aliens-versus-predator-extinction.json](./5720-aliens-versus-predator-extinction.json) |
 | Aliens Versus Predator: Gold Edition | 80034 | [80034-aliens-versus-predator-gold-edition.json](./80034-aliens-versus-predator-gold-edition.json) |
 | Aliens versus Predator: Millennium | 80035 | [80035-aliens-versus-predator-millennium.json](./80035-aliens-versus-predator-millennium.json) |
@@ -9567,6 +9568,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Altorius | 121859 | [121859-altorius.json](./121859-altorius.json) |
 | Altruism | 147451 | [147451-altruism.json](./147451-altruism.json) |
 | Altruistic | 349453 | [349453-altruistic.json](./349453-altruistic.json) |
+| AltShift | 421054 | [421054-altshift.json](./421054-altshift.json) |
 | AltspaceVR | 34369 | [34369-altspacevr.json](./34369-altspacevr.json) |
 | Altstadt | 426278 | [426278-altstadt.json](./426278-altstadt.json) |
 | Altus 24 | 22168 | [22168-altus-24.json](./22168-altus-24.json) |
@@ -13680,6 +13682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apex-07 | 431880 | [431880-apex-07.json](./431880-apex-07.json) |
 | Apexaris Tower | 313558 | [313558-apexaris-tower.json](./313558-apexaris-tower.json) |
 | Apez | 74150 | [74150-apez.json](./74150-apez.json) |
+| Apfelmännchen | 421425 | [421425-apfelmannchen.json](./421425-apfelmannchen.json) |
 | Aphantasia | 379921 | [379921-aphantasia.json](./379921-aphantasia.json) |
 | Aphasia | 422086 | [422086-aphasia.json](./422086-aphasia.json) |
 | Aphelion | 171599 | [171599-aphelion.json](./171599-aphelion.json) |
@@ -18046,6 +18049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Assassin's Creed IV: Black Flag - Jackdaw Edition | 100553 | [100553-assassins-creed-iv-black-flag-jackdaw-edition.json](./100553-assassins-creed-iv-black-flag-jackdaw-edition.json) |
 | Assassin's Creed IV: Black Flag - Limited Edition | 42911 | [42911-assassins-creed-iv-black-flag-limited-edition.json](./42911-assassins-creed-iv-black-flag-limited-edition.json) |
 | Assassin's Creed IV: Black Flag - Skull Edition | 44665 | [44665-assassins-creed-iv-black-flag-skull-edition.json](./44665-assassins-creed-iv-black-flag-skull-edition.json) |
+| Assassin's Creed IV: Black Flag - Special Edition | 421830 | [421830-assassins-creed-iv-black-flag-special-edition.json](./421830-assassins-creed-iv-black-flag-special-edition.json) |
 | Assassin's Creed Jade | 216319 | [216319-assassins-creed-jade.json](./216319-assassins-creed-jade.json) |
 | Assassin's Creed Legendary Collection | 164778 | [164778-assassins-creed-legendary-collection.json](./164778-assassins-creed-legendary-collection.json) |
 | Assassin's Creed Mirage & Assassin's Creed Valhalla Bundle | 271474 | [271474-assassins-creed-mirage-and-assassins-creed-valhalla-bundle.json](./271474-assassins-creed-mirage-and-assassins-creed-valhalla-bundle.json) |
