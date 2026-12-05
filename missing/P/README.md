@@ -9930,6 +9930,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixelbit Snooker & Pool | 76173 | [76173-pixelbit-snooker-and-pool.json](./76173-pixelbit-snooker-and-pool.json) |
 | Pixelbit World | 419792 | [419792-pixelbit-world.json](./419792-pixelbit-world.json) |
 | Pixelborn | 280985 | [280985-pixelborn.json](./280985-pixelborn.json) |
+| PixelBowl.io | 432872 | [432872-pixelbowl-io.json](./432872-pixelbowl-io.json) |
 | Pixelburg | 345055 | [345055-pixelburg.json](./345055-pixelburg.json) |
 | Pixelcalypse: Pixel Art Game | 145128 | [145128-pixelcalypse-pixel-art-game.json](./145128-pixelcalypse-pixel-art-game.json) |
 | PixelCanvas.io | 79413 | [79413-pixelcanvas-io.json](./79413-pixelcanvas-io.json) |
@@ -12044,6 +12045,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Pool | 225877 | [225877-pocket-pool.json](./225877-pocket-pool.json) |
 | Pocket Pool: Adventure | 248724 | [248724-pocket-pool-adventure.json](./248724-pocket-pool-adventure.json) |
 | Pocket Pool: Complete Edition | 248723 | [248723-pocket-pool-complete-edition.json](./248723-pocket-pool-complete-edition.json) |
+| Pocket Power | 432791 | [432791-pocket-power.json](./432791-pocket-power.json) |
 | Pocket Pro Wrestling: Perfect Wrestler | 50036 | [50036-pocket-pro-wrestling-perfect-wrestler.json](./50036-pocket-pro-wrestling-perfect-wrestler.json) |
 | Pocket Pro Yakyuu | 270080 | [270080-pocket-pro-yakyuu.json](./270080-pocket-pro-yakyuu.json) |
 | Pocket Professor: Kwik Notes Volume 1 | 300979 | [300979-pocket-professor-kwik-notes-volume-1.json](./300979-pocket-professor-kwik-notes-volume-1.json) |
@@ -16363,6 +16365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pretty Kitty Fuzzy | 216949 | [216949-pretty-kitty-fuzzy.json](./216949-pretty-kitty-fuzzy.json) |
 | Pretty Liars: Secret Forbidden Love Story Games | 95815 | [95815-pretty-liars-secret-forbidden-love-story-games.json](./95815-pretty-liars-secret-forbidden-love-story-games.json) |
 | Pretty Magicle: Miracle Heart | 399945 | [399945-pretty-magicle-miracle-heart.json](./399945-pretty-magicle-miracle-heart.json) |
+| Pretty Mahjong Soldier Mu | 432841 | [432841-pretty-mahjong-soldier-mu.json](./432841-pretty-mahjong-soldier-mu.json) |
 | Pretty Neko | 159243 | [159243-pretty-neko.json](./159243-pretty-neko.json) |
 | Pretty Ninja Himekage | 220327 | [220327-pretty-ninja-himekage.json](./220327-pretty-ninja-himekage.json) |
 | Pretty Overseer | 232964 | [232964-pretty-overseer.json](./232964-pretty-overseer.json) |
@@ -17126,6 +17129,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prison Survival: Architect of Crime Simulator | 259052 | [259052-prison-survival-architect-of-crime-simulator.json](./259052-prison-survival-architect-of-crime-simulator.json) |
 | Prison Survival: Inmate Life Simulator | 317437 | [317437-prison-survival-inmate-life-simulator.json](./317437-prison-survival-inmate-life-simulator.json) |
 | Prison Test | 102369 | [102369-prison-test.json](./102369-prison-test.json) |
+| Prison Trade | 432771 | [432771-prison-trade.json](./432771-prison-trade.json) |
 | Prison Tycoon | 14880 | [14880-prison-tycoon.json](./14880-prison-tycoon.json) |
 | Prison Tycoon 2: Maximum Security | 14881 | [14881-prison-tycoon-2-maximum-security.json](./14881-prison-tycoon-2-maximum-security.json) |
 | Prison Tycoon 4: Supermax | 14882 | [14882-prison-tycoon-4-supermax.json](./14882-prison-tycoon-4-supermax.json) |
