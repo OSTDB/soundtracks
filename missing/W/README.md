@@ -8271,6 +8271,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonder Air: Lunara's Adventure | 422220 | [422220-wonder-air-lunaras-adventure.json](./422220-wonder-air-lunaras-adventure.json) |
 | Wonder Ball | 305858 | [305858-wonder-ball.json](./305858-wonder-ball.json) |
 | Wonder Blade | 107015 | [107015-wonder-blade.json](./107015-wonder-blade.json) |
+| Wonder Blocks | 432036 | [432036-wonder-blocks.json](./432036-wonder-blocks.json) |
 | Wonder Boy | 212862 | [212862-wonder-boy.json](./212862-wonder-boy.json) |
 | Wonder Boy | 212864 | [212864-wonder-boy.json](./212864-wonder-boy.json) |
 | Wonder Boy | 212865 | [212865-wonder-boy.json](./212865-wonder-boy.json) |
