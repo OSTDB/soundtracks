@@ -6527,6 +6527,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil Village: Winters' Expansion | 204721 | [204721-resident-evil-village-winters-expansion.json](./204721-resident-evil-village-winters-expansion.json) |
 | Resident Evil Village: Winters' Expansion - Cloud Version | 222561 | [222561-resident-evil-village-winters-expansion-cloud-version.json](./222561-resident-evil-village-winters-expansion-cloud-version.json) |
 | Resident Evil Zero | 970 | [970-resident-evil-zero.json](./970-resident-evil-zero.json) |
+| Resident Evil: Ada's Mod | 432953 | [432953-resident-evil-adas-mod.json](./432953-resident-evil-adas-mod.json) |
 | Resident Evil: Barry's Mod | 404003 | [404003-resident-evil-barrys-mod.json](./404003-resident-evil-barrys-mod.json) |
 | Resident Evil: Code - Madman | 387029 | [387029-resident-evil-code-madman.json](./387029-resident-evil-code-madman.json) |
 | Resident Evil: Cold Blood | 222311 | [222311-resident-evil-cold-blood.json](./222311-resident-evil-cold-blood.json) |
@@ -10347,6 +10348,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot Fighter: Epic Battles | 378407 | [378407-robot-fighter-epic-battles.json](./378407-robot-fighter-epic-battles.json) |
 | Robot Fighting | 86417 | [86417-robot-fighting.json](./86417-robot-fighting.json) |
 | Robot Fighting 2: Minibots | 104498 | [104498-robot-fighting-2-minibots.json](./104498-robot-fighting-2-minibots.json) |
+| Robot Fisher | 433030 | [433030-robot-fisher.json](./433030-robot-fisher.json) |
 | Robot Fishing | 151991 | [151991-robot-fishing.json](./151991-robot-fishing.json) |
 | Robot Fury: Mech Combat Simulator | 326366 | [326366-robot-fury-mech-combat-simulator.json](./326366-robot-fury-mech-combat-simulator.json) |
 | Robot Girl's Dream: Robot Battle Championship | 291794 | [291794-robot-girls-dream-robot-battle-championship.json](./291794-robot-girls-dream-robot-battle-championship.json) |
