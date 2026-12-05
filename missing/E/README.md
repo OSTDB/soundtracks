@@ -8486,7 +8486,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evolution Merge: Eat and Grow | 221378 | [221378-evolution-merge-eat-and-grow.json](./221378-evolution-merge-eat-and-grow.json) |
 | Evolution of a Mini World: Physics Wonderland | 153429 | [153429-evolution-of-a-mini-world-physics-wonderland.json](./153429-evolution-of-a-mini-world-physics-wonderland.json) |
 | Evolution of War | 173023 | [173023-evolution-of-war.json](./173023-evolution-of-war.json) |
-| Evolution Pinball VR: The Summoning | 28428 | [28428-evolution-pinball-vr-the-summoning.json](./28428-evolution-pinball-vr-the-summoning.json) |
 | Evolution RTS | 36359 | [36359-evolution-rts.json](./36359-evolution-rts.json) |
 | Evolution Skateboarding | 3908 | [3908-evolution-skateboarding.json](./3908-evolution-skateboarding.json) |
 | Evolution Soccer | 137690 | [137690-evolution-soccer.json](./137690-evolution-soccer.json) |
