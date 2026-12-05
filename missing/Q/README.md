@@ -178,7 +178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qoosh | 418460 | [418460-qoosh.json](./418460-qoosh.json) |
 | Qop 2 | 76379 | [76379-qop-2.json](./76379-qop-2.json) |
 | qop: DLC | 171435 | [171435-qop-dlc.json](./171435-qop-dlc.json) |
-| Qora | 17492 | [17492-qora.json](./17492-qora.json) |
 | Qorbit | 213181 | [213181-qorbit.json](./213181-qorbit.json) |
 | Qorena | 211931 | [211931-qorena.json](./211931-qorena.json) |
 | QotU | 308538 | [308538-qotu.json](./308538-qotu.json) |
