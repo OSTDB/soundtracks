@@ -3190,6 +3190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baroque FPS | 410811 | [410811-baroque-fps.json](./410811-baroque-fps.json) |
 | Baroque Maniac Quiz | 410807 | [410807-baroque-maniac-quiz.json](./410807-baroque-maniac-quiz.json) |
 | Baroque Online | 410813 | [410813-baroque-online.json](./410813-baroque-online.json) |
+| Baroque Pure | 429931 | [429931-baroque-pure.json](./429931-baroque-pure.json) |
 | Baroque Shooting | 73368 | [73368-baroque-shooting.json](./73368-baroque-shooting.json) |
 | Baroque Shooting: Reversed | 378350 | [378350-baroque-shooting-reversed.json](./378350-baroque-shooting-reversed.json) |
 | Baroque Syndrome | 73872 | [73872-baroque-syndrome.json](./73872-baroque-syndrome.json) |
@@ -9675,6 +9676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Birdcage (Oda al Pájaro) | 325262 | [325262-birdcage-oda-al-pajaro.json](./325262-birdcage-oda-al-pajaro.json) |
 | Birdcage Yard | 297695 | [297695-birdcage-yard.json](./297695-birdcage-yard.json) |
 | Birdcakes | 89452 | [89452-birdcakes.json](./89452-birdcakes.json) |
+| Birdey | 430317 | [430317-birdey.json](./430317-birdey.json) |
 | Birdfight | 303371 | [303371-birdfight.json](./303371-birdfight.json) |
 | Birdfull | 333567 | [333567-birdfull.json](./333567-birdfull.json) |
 | BirdGut | 117873 | [117873-birdgut.json](./117873-birdgut.json) |
