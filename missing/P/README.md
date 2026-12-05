@@ -11248,6 +11248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Play with the Teletubbies | 67183 | [67183-play-with-the-teletubbies.json](./67183-play-with-the-teletubbies.json) |
 | Play-Doh Create ABCs | 19161 | [19161-play-doh-create-abcs.json](./19161-play-doh-create-abcs.json) |
 | Play-Doh Creations | 270611 | [270611-play-doh-creations.json](./270611-play-doh-creations.json) |
+| Play-Doh Touch | 420933 | [420933-play-doh-touch.json](./420933-play-doh-touch.json) |
 | Play-Doh World | 355853 | [355853-play-doh-world.json](./355853-play-doh-world.json) |
 | Play-Yan | 49765 | [49765-play-yan.json](./49765-play-yan.json) |
 | Play: An Interactive Piece | 193068 | [193068-play-an-interactive-piece.json](./193068-play-an-interactive-piece.json) |
@@ -16957,6 +16958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PRiO | 33877 | [33877-prio.json](./33877-prio.json) |
 | Prion: Infection | 280390 | [280390-prion-infection.json](./280390-prion-infection.json) |
 | PriOne | 192530 | [192530-prione.json](./192530-prione.json) |
+| Prior | 421378 | [421378-prior.json](./421378-prior.json) |
 | Priority Realignment | 234900 | [234900-priority-realignment.json](./234900-priority-realignment.json) |
 | PriPara | 76849 | [76849-pripara.json](./76849-pripara.json) |
 | PriPara & Pretty Rhythm: PriPara de Tsukaeru Oshare Item 1450! | 177578 | [177578-pripara-and-pretty-rhythm-pripara-de-tsukaeru-oshare-item-1450.json](./177578-pripara-and-pretty-rhythm-pripara-de-tsukaeru-oshare-item-1450.json) |
