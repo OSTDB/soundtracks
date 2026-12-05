@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T02:15:56.245Z",
-  "total_soundtracks": 4032,
+  "generated_at": "2026-12-05T02:26:00.173Z",
+  "total_soundtracks": 4033,
   "games": [
     {
       "igdb_id": 292844,
@@ -20425,6 +20425,20 @@
         {
           "album_name": "High Hell Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6lbjCIfLLNDXWuc38aJcaE",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 27197,
+      "game_name": "High Noon Revolver",
+      "game_url": "https://ostdb.net/games/high-noon-revolver",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27317b88f28a92ed043aa7bb500",
+      "albums": [
+        {
+          "album_name": "High Noon Revolver (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6FMgkXnTURg0DS5eh17nOR",
           "apple_music_url": "",
           "album_link_url": ""
         }
