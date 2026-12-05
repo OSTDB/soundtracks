@@ -13456,6 +13456,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huecube | 272967 | [272967-huecube.json](./272967-huecube.json) |
 | Huedango | 55370 | [55370-huedango.json](./55370-huedango.json) |
 | Huedini | 292185 | [292185-huedini.json](./292185-huedini.json) |
+| HueJinx | 432780 | [432780-huejinx.json](./432780-huejinx.json) |
 | Huemon | 420871 | [420871-huemon.json](./420871-huemon.json) |
 | Huenison | 34253 | [34253-huenison.json](./34253-huenison.json) |
 | Hueor | 127365 | [127365-hueor.json](./127365-hueor.json) |
