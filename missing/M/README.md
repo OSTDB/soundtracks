@@ -3585,6 +3585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manhunt | 1971 | [1971-manhunt.json](./1971-manhunt.json) |
 | Manhunt 2 | 1972 | [1972-manhunt-2.json](./1972-manhunt-2.json) |
 | Manhunt 2: Uncut Version | 138336 | [138336-manhunt-2-uncut-version.json](./138336-manhunt-2-uncut-version.json) |
+| Manhunt: The Hunt Begins | 419872 | [419872-manhunt-the-hunt-begins.json](./419872-manhunt-the-hunt-begins.json) |
 | Manhunter | 17415 | [17415-manhunter.json](./17415-manhunter.json) |
 | Manhunter | 360618 | [360618-manhunter.json](./360618-manhunter.json) |
 | Manhunter: New York | 7696 | [7696-manhunter-new-york.json](./7696-manhunter-new-york.json) |
@@ -8541,6 +8542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Man 42 | 322284 | [322284-mega-man-42.json](./322284-mega-man-42.json) |
 | Mega Man 5 | 1718 | [1718-mega-man-5.json](./1718-mega-man-5.json) |
 | Mega Man 5 Mobile | 171826 | [171826-mega-man-5-mobile.json](./171826-mega-man-5-mobile.json) |
+| Mega Man 5: Protoman Edition | 419441 | [419441-mega-man-5-protoman-edition.json](./419441-mega-man-5-protoman-edition.json) |
 | Mega Man 6 Mobile | 103490 | [103490-mega-man-6-mobile.json](./103490-mega-man-6-mobile.json) |
 | Mega Man 64 | 10614 | [10614-mega-man-64.json](./10614-mega-man-64.json) |
 | Mega Man 64: Recompiled | 400965 | [400965-mega-man-64-recompiled.json](./400965-mega-man-64-recompiled.json) |
@@ -13852,6 +13854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mimir's Recruit | 166822 | [166822-mimirs-recruit.json](./166822-mimirs-recruit.json) |
 | Mimizu Panzer | 267645 | [267645-mimizu-panzer.json](./267645-mimizu-panzer.json) |
 | Mimo | 178448 | [178448-mimo.json](./178448-mimo.json) |
+| Mimoff | 420738 | [420738-mimoff.json](./420738-mimoff.json) |
 | Mimpi | 20353 | [20353-mimpi.json](./20353-mimpi.json) |
 | Mimpi Dreams | 33507 | [33507-mimpi-dreams.json](./33507-mimpi-dreams.json) |
 | Mimpi Dreams: Factory | 171640 | [171640-mimpi-dreams-factory.json](./171640-mimpi-dreams-factory.json) |
@@ -14445,6 +14448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Update Aquatic | 221879 | [221879-minecraft-update-aquatic.json](./221879-minecraft-update-aquatic.json) |
 | Minecraft: Vault-Tec Mash-up | 235319 | [235319-minecraft-vault-tec-mash-up.json](./235319-minecraft-vault-tec-mash-up.json) |
 | Minecraft: Village & Pillage | 221919 | [221919-minecraft-village-and-pillage.json](./221919-minecraft-village-and-pillage.json) |
+| Minecraft: Villager News Add-On | 420277 | [420277-minecraft-villager-news-add-on.json](./420277-minecraft-villager-news-add-on.json) |
 | Minecraft: Villains Skin Pack | 308746 | [308746-minecraft-villains-skin-pack.json](./308746-minecraft-villains-skin-pack.json) |
 | Minecraft: Walt Disney World Magic Kingdom Adventure | 254261 | [254261-minecraft-walt-disney-world-magic-kingdom-adventure.json](./254261-minecraft-walt-disney-world-magic-kingdom-adventure.json) |
 | MInecraft: Weapon Fusion 2 | 333585 | [333585-minecraft-weapon-fusion-2.json](./333585-minecraft-weapon-fusion-2.json) |
@@ -15345,6 +15349,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minnie's Pearls | 246515 | [246515-minnies-pearls.json](./246515-minnies-pearls.json) |
 | Minnnni-Golf | 70263 | [70263-minnnni-golf.json](./70263-minnnni-golf.json) |
 | Minnow | 405757 | [405757-minnow.json](./405757-minnow.json) |
+| Minnya de Ghost Hunter | 419619 | [419619-minnya-de-ghost-hunter.json](./419619-minnya-de-ghost-hunter.json) |
 | Mino Monsters | 176697 | [176697-mino-monsters.json](./176697-mino-monsters.json) |
 | Mino Monsters 2: Evolution | 38735 | [38735-mino-monsters-2-evolution.json](./38735-mino-monsters-2-evolution.json) |
 | Mino Saga | 81040 | [81040-mino-saga.json](./81040-mino-saga.json) |
