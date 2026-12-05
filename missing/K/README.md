@@ -1958,7 +1958,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kekkon Zenya | 216419 | [216419-kekkon-zenya.json](./216419-kekkon-zenya.json) |
 | Kekkyoku Nankyoku Daibouken | 218918 | [218918-kekkyoku-nankyoku-daibouken.json](./218918-kekkyoku-nankyoku-daibouken.json) |
 | Keko & the NightShard | 429175 | [429175-keko-and-the-nightshard.json](./429175-keko-and-the-nightshard.json) |
-| KEL Reaper of Entropy | 17737 | [17737-kel-reaper-of-entropy.json](./17737-kel-reaper-of-entropy.json) |
 | Kelder | 311185 | [311185-kelder.json](./311185-kelder.json) |
 | Kelime Oyunu | 332694 | [332694-kelime-oyunu.json](./332694-kelime-oyunu.json) |
 | Kelime Oyunu | 356692 | [356692-kelime-oyunu.json](./356692-kelime-oyunu.json) |
