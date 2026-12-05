@@ -943,6 +943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xióng Chuǎng Tiānxià | 325062 | [325062-xiong-chuang-tianxia.json](./325062-xiong-chuang-tianxia.json) |
 | Xiongguan Mandao, Yi Meng Wan Li | 386760 | [386760-xiongguan-mandao-yi-meng-wan-li.json](./386760-xiongguan-mandao-yi-meng-wan-li.json) |
 | Xiphos | 72242 | [72242-xiphos.json](./72242-xiphos.json) |
+| XIRA Echoes of the Outlands | 420990 | [420990-xira-echoes-of-the-outlands.json](./420990-xira-echoes-of-the-outlands.json) |
 | Xite | 278477 | [278477-xite.json](./278477-xite.json) |
 | Xiu's SuperMarket | 119816 | [119816-xius-supermarket.json](./119816-xius-supermarket.json) |
 | Xiuhcuetzin | 395166 | [395166-xiuhcuetzin.json](./395166-xiuhcuetzin.json) |
