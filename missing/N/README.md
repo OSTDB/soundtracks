@@ -1187,7 +1187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nature's Element | 270972 | [270972-natures-element.json](./270972-natures-element.json) |
 | Nature's Habit | 195103 | [195103-natures-habit.json](./195103-natures-habit.json) |
 | Nature's Wrath VR | 31038 | [31038-natures-wrath-vr.json](./31038-natures-wrath-vr.json) |
-| Nature's Zombie Apocalypse | 24993 | [24993-natures-zombie-apocalypse.json](./24993-natures-zombie-apocalypse.json) |
 | NatureFly | 86534 | [86534-naturefly.json](./86534-naturefly.json) |
 | Natures Ascendancy | 301237 | [301237-natures-ascendancy.json](./301237-natures-ascendancy.json) |
 | Naturix | 159182 | [159182-naturix.json](./159182-naturix.json) |
@@ -3622,7 +3621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neves | 21523 | [21523-neves.json](./21523-neves.json) |
 | Neves Plus | 79730 | [79730-neves-plus.json](./79730-neves-plus.json) |
 | NevoMove | 401917 | [401917-nevomove.json](./401917-nevomove.json) |
-| Nevrosa: Prelude | 27446 | [27446-nevrosa-prelude.json](./27446-nevrosa-prelude.json) |
 | Nevryon | 261332 | [261332-nevryon.json](./261332-nevryon.json) |
 | Nevsky Run | 110389 | [110389-nevsky-run.json](./110389-nevsky-run.json) |
 | Nevsky Titbit | 250597 | [250597-nevsky-titbit.json](./250597-nevsky-titbit.json) |
@@ -3669,7 +3667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Cycle | 226008 | [226008-new-cycle.json](./226008-new-cycle.json) |
 | New Danganronpa: Paint the Town Nude | 411318 | [411318-new-danganronpa-paint-the-town-nude.json](./411318-new-danganronpa-paint-the-town-nude.json) |
 | New Dawn | 168074 | [168074-new-dawn.json](./168074-new-dawn.json) |
-| New Dawn | 25819 | [25819-new-dawn.json](./25819-new-dawn.json) |
 | New Dawn Protocol | 416562 | [416562-new-dawn-protocol.json](./416562-new-dawn-protocol.json) |
 | New Day | 244352 | [244352-new-day.json](./244352-new-day.json) |
 | New Day | 249973 | [249973-new-day.json](./249973-new-day.json) |
@@ -5762,7 +5759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Assassin | 228138 | [228138-ninja-assassin.json](./228138-ninja-assassin.json) |
 | Ninja Assault | 245110 | [245110-ninja-assault.json](./245110-ninja-assault.json) |
 | Ninja Attack | 280152 | [280152-ninja-attack.json](./280152-ninja-attack.json) |
-| Ninja Avenger Dragon Blade | 27119 | [27119-ninja-avenger-dragon-blade.json](./27119-ninja-avenger-dragon-blade.json) |
 | Ninja Ball | 100192 | [100192-ninja-ball.json](./100192-ninja-ball.json) |
 | Ninja Ball | 310133 | [310133-ninja-ball.json](./310133-ninja-ball.json) |
 | Ninja Baseball Bat Man | 11124 | [11124-ninja-baseball-bat-man.json](./11124-ninja-baseball-bat-man.json) |
@@ -5905,7 +5901,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Golf | 11121 | [11121-ninja-golf.json](./11121-ninja-golf.json) |
 | Ninja Golf 2 | 244969 | [244969-ninja-golf-2.json](./244969-ninja-golf-2.json) |
 | Ninja Grannies | 70859 | [70859-ninja-grannies.json](./70859-ninja-grannies.json) |
-| Ninja Guy | 27582 | [27582-ninja-guy.json](./27582-ninja-guy.json) |
 | Ninja Hagakure | 215621 | [215621-ninja-hagakure.json](./215621-ninja-hagakure.json) |
 | Ninja Hamster | 39150 | [39150-ninja-hamster.json](./39150-ninja-hamster.json) |
 | Ninja Hands | 266254 | [266254-ninja-hands.json](./266254-ninja-hands.json) |
@@ -8451,7 +8446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NS-Tower | 62059 | [62059-ns-tower.json](./62059-ns-tower.json) |
 | NSFW Solitaire | 231572 | [231572-nsfw-solitaire.json](./231572-nsfw-solitaire.json) |
 | NSFW Studio | 197419 | [197419-nsfw-studio.json](./197419-nsfw-studio.json) |
-| NSFW: Not a Simulator for Working | 25606 | [25606-nsfw-not-a-simulator-for-working.json](./25606-nsfw-not-a-simulator-for-working.json) |
 | NSFWare | 125879 | [125879-nsfware.json](./125879-nsfware.json) |
 | NSG | 220458 | [220458-nsg.json](./220458-nsg.json) |
 | NSG: Missing Tales | 262871 | [262871-nsg-missing-tales.json](./262871-nsg-missing-tales.json) |
