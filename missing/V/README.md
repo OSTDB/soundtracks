@@ -2684,6 +2684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Villainy | 370562 | [370562-villainy.json](./370562-villainy.json) |
 | VilleTown | 31322 | [31322-villetown.json](./31322-villetown.json) |
 | Villion:Code | 387425 | [387425-villion-code.json](./387425-villion-code.json) |
+| Villion:Code - Special Edition | 417362 | [417362-villion-code-special-edition.json](./417362-villion-code-special-edition.json) |
 | Villnoire | 143562 | [143562-villnoire.json](./143562-villnoire.json) |
 | Villwars | 203575 | [203575-villwars.json](./203575-villwars.json) |
 | Vilomah | 215672 | [215672-vilomah.json](./215672-vilomah.json) |
