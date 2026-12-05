@@ -9815,6 +9815,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fluffy Autumn | 342157 | [342157-fluffy-autumn.json](./342157-fluffy-autumn.json) |
 | Fluffy Bastards | 167456 | [167456-fluffy-bastards.json](./167456-fluffy-bastards.json) |
 | Fluffy Bear | 79308 | [79308-fluffy-bear.json](./79308-fluffy-bear.json) |
+| Fluffy Business | 433113 | [433113-fluffy-business.json](./433113-fluffy-business.json) |
 | Fluffy Chef | 382889 | [382889-fluffy-chef.json](./382889-fluffy-chef.json) |
 | Fluffy Creatures vs. The World | 28808 | [28808-fluffy-creatures-vs-the-world.json](./28808-fluffy-creatures-vs-the-world.json) |
 | Fluffy Cubed | 152762 | [152762-fluffy-cubed.json](./152762-fluffy-cubed.json) |
