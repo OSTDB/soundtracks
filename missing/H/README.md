@@ -9353,6 +9353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Himawari | 59462 | [59462-himawari.json](./59462-himawari.json) |
 | Himawari Catastrophe! | 333912 | [333912-himawari-catastrophe.json](./333912-himawari-catastrophe.json) |
 | Himawari no Kyoukai to Nagai Natsuyasumi | 137108 | [137108-himawari-no-kyoukai-to-nagai-natsuyasumi.json](./137108-himawari-no-kyoukai-to-nagai-natsuyasumi.json) |
+| Himawari no Kyoukai to Nagai Natsuyasumi: Extra Vacation - First Press Limited Edition | 417745 | [417745-himawari-no-kyoukai-to-nagai-natsuyasumi-extra-vacation-first-press-limited-edition.json](./417745-himawari-no-kyoukai-to-nagai-natsuyasumi-extra-vacation-first-press-limited-edition.json) |
 | Himawari to Koi no Kioku | 194574 | [194574-himawari-to-koi-no-kioku.json](./194574-himawari-to-koi-no-kioku.json) |
 | Himawari: The Sunflower | 30588 | [30588-himawari-the-sunflower.json](./30588-himawari-the-sunflower.json) |
 | Himawari's Garden | 91042 | [91042-himawaris-garden.json](./91042-himawaris-garden.json) |
@@ -9363,6 +9364,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hime to Boin | 77669 | [77669-hime-to-boin.json](./77669-hime-to-boin.json) |
 | Hime to Inyoku no Testament | 328121 | [328121-hime-to-inyoku-no-testament.json](./328121-hime-to-inyoku-no-testament.json) |
 | Hime to Otome no Yakimochi Love | 416692 | [416692-hime-to-otome-no-yakimochi-love.json](./416692-hime-to-otome-no-yakimochi-love.json) |
+| Hime to Otome no Yakimochi Love: Kirameki Natsu Monogatari! | 416693 | [416693-hime-to-otome-no-yakimochi-love-kirameki-natsu-monogatari.json](./416693-hime-to-otome-no-yakimochi-love-kirameki-natsu-monogatari.json) |
 | Hime's Blossom | 249473 | [249473-himes-blossom.json](./249473-himes-blossom.json) |
 | Hime's Quest | 227435 | [227435-himes-quest.json](./227435-himes-quest.json) |
 | Himegashima Island | 311555 | [311555-himegashima-island.json](./311555-himegashima-island.json) |
