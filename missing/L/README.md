@@ -218,6 +218,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Perlas | 314560 | [314560-la-perlas.json](./314560-la-perlas.json) |
 | La pesadilla de Illojuan | 302719 | [302719-la-pesadilla-de-illojuan.json](./302719-la-pesadilla-de-illojuan.json) |
 | La Prision | 221595 | [221595-la-prision.json](./221595-la-prision.json) |
+| La Prova del Cuoco | 433298 | [433298-la-prova-del-cuoco.json](./433298-la-prova-del-cuoco.json) |
 | La Pucelle Tactics | 6760 | [6760-la-pucelle-tactics.json](./6760-la-pucelle-tactics.json) |
 | La Pucelle: Ragnarok | 197537 | [197537-la-pucelle-ragnarok.json](./197537-la-pucelle-ragnarok.json) |
 | La Pucelle: Ragnarok | 42741 | [42741-la-pucelle-ragnarok.json](./42741-la-pucelle-ragnarok.json) |
@@ -3024,6 +3025,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Cozar | 334475 | [334475-legend-of-cozar.json](./334475-legend-of-cozar.json) |
 | Legend of Deck | 366971 | [366971-legend-of-deck.json](./366971-legend-of-deck.json) |
 | Legend of Deepshade: The Shattered Seal | 420248 | [420248-legend-of-deepshade-the-shattered-seal.json](./420248-legend-of-deepshade-the-shattered-seal.json) |
+| Legend of Defenders | 433273 | [433273-legend-of-defenders.json](./433273-legend-of-defenders.json) |
 | Legend of Djel | 12176 | [12176-legend-of-djel.json](./12176-legend-of-djel.json) |
 | Legend of Dragon Knight | 221894 | [221894-legend-of-dragon-knight.json](./221894-legend-of-dragon-knight.json) |
 | Legend of Dragon Labyrinth | 110721 | [110721-legend-of-dragon-labyrinth.json](./110721-legend-of-dragon-labyrinth.json) |
@@ -3696,6 +3698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Friends Heartlake Rush | 106939 | [106939-lego-friends-heartlake-rush.json](./106939-lego-friends-heartlake-rush.json) |
 | LEGO Fun Pack | 279031 | [279031-lego-fun-pack.json](./279031-lego-fun-pack.json) |
 | Lego Fun to Build | 312405 | [312405-lego-fun-to-build.json](./312405-lego-fun-to-build.json) |
+| LEGO Go Build | 433283 | [433283-lego-go-build.json](./433283-lego-go-build.json) |
 | LEGO Harry Potter Collection | 25083 | [25083-lego-harry-potter-collection.json](./25083-lego-harry-potter-collection.json) |
 | LEGO Harry Potter Collection | 315367 | [315367-lego-harry-potter-collection.json](./315367-lego-harry-potter-collection.json) |
 | LEGO Harry Potter Collection: Years 5-7 | 237550 | [237550-lego-harry-potter-collection-years-5-7.json](./237550-lego-harry-potter-collection-years-5-7.json) |
@@ -3795,6 +3798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Pirates of the Caribbean: The Video Game | 284142 | [284142-lego-pirates-of-the-caribbean-the-video-game.json](./284142-lego-pirates-of-the-caribbean-the-video-game.json) |
 | LEGO Pirates of the Caribbean: The Video Game | 542 | [542-lego-pirates-of-the-caribbean-the-video-game.json](./542-lego-pirates-of-the-caribbean-the-video-game.json) |
 | LEGO Portal Racers | 388580 | [388580-lego-portal-racers.json](./388580-lego-portal-racers.json) |
+| LEGO Pull-Back Racers 2.0 | 433285 | [433285-lego-pull-back-racers-2-0.json](./433285-lego-pull-back-racers-2-0.json) |
 | LEGO Racers | 248764 | [248764-lego-racers.json](./248764-lego-racers.json) |
 | LEGO Racers | 343274 | [343274-lego-racers.json](./343274-lego-racers.json) |
 | LEGO Racers | 422 | [422-lego-racers.json](./422-lego-racers.json) |
@@ -11416,6 +11420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Mirror | 371624 | [371624-lunar-mirror.json](./371624-lunar-mirror.json) |
 | Lunar Mirror: Moon Night Without Light | 296964 | [296964-lunar-mirror-moon-night-without-light.json](./296964-lunar-mirror-moon-night-without-light.json) |
 | Lunar Mission | 418949 | [418949-lunar-mission.json](./418949-lunar-mission.json) |
+| Lunar Mission | 433293 | [433293-lunar-mission.json](./433293-lunar-mission.json) |
 | Lunar Mission 2 | 418950 | [418950-lunar-mission-2.json](./418950-lunar-mission-2.json) |
 | Lunar Mountain | 236923 | [236923-lunar-mountain.json](./236923-lunar-mountain.json) |
 | Lunar Mystery 2103 | 387480 | [387480-lunar-mystery-2103.json](./387480-lunar-mystery-2103.json) |
