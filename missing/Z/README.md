@@ -2853,6 +2853,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZPF | 308919 | [308919-zpf.json](./308919-zpf.json) |
 | ZPlague | 188981 | [188981-zplague.json](./188981-zplague.json) |
 | Zquirrels Jump | 111245 | [111245-zquirrels-jump.json](./111245-zquirrels-jump.json) |
+| ZQX-One | 418922 | [418922-zqx-one.json](./418922-zqx-one.json) |
 | Zra Stories | 267041 | [267041-zra-stories.json](./267041-zra-stories.json) |
 | Zragg | 428046 | [428046-zragg.json](./428046-zragg.json) |
 | Zrist | 383314 | [383314-zrist.json](./383314-zrist.json) |
