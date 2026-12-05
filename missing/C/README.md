@@ -13201,6 +13201,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Codename: Iceman | 1929 | [1929-codename-iceman.json](./1929-codename-iceman.json) |
 | Codename: Kids Next Door - Escape Mission | 241122 | [241122-codename-kids-next-door-escape-mission.json](./241122-codename-kids-next-door-escape-mission.json) |
 | Codename: Kids Next Door - Flight of the Hamsters | 234535 | [234535-codename-kids-next-door-flight-of-the-hamsters.json](./234535-codename-kids-next-door-flight-of-the-hamsters.json) |
+| Codename: Kids Next Door - Grounded | 416037 | [416037-codename-kids-next-door-grounded.json](./416037-codename-kids-next-door-grounded.json) |
 | Codename: Kids Next Door - Ice Creamed | 185822 | [185822-codename-kids-next-door-ice-creamed.json](./185822-codename-kids-next-door-ice-creamed.json) |
 | Codename: Kids Next Door - Numbuh Generator | 185823 | [185823-codename-kids-next-door-numbuh-generator.json](./185823-codename-kids-next-door-numbuh-generator.json) |
 | Codename: Kids Next Door - Operation R.A.I.L. | 241124 | [241124-codename-kids-next-door-operation-r-a-i-l.json](./241124-codename-kids-next-door-operation-r-a-i-l.json) |
@@ -13211,6 +13212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Codename: Kids Next Door - Operation: G.R.A.D.U.A.T.E.S. | 242161 | [242161-codename-kids-next-door-operation-g-r-a-d-u-a-t-e-s.json](./242161-codename-kids-next-door-operation-g-r-a-d-u-a-t-e-s.json) |
 | Codename: Kids Next Door - Operation: V.I.D.E.O.G.A.M.E. | 2812 | [2812-codename-kids-next-door-operation-v-i-d-e-o-g-a-m-e.json](./2812-codename-kids-next-door-operation-v-i-d-e-o-g-a-m-e.json) |
 | Codename: Kids Next Door - Protect and Swerve | 397339 | [397339-codename-kids-next-door-protect-and-swerve.json](./397339-codename-kids-next-door-protect-and-swerve.json) |
+| Codename: Kids Next Door - Rainbow Monkey Rundown | 416035 | [416035-codename-kids-next-door-rainbow-monkey-rundown.json](./416035-codename-kids-next-door-rainbow-monkey-rundown.json) |
 | Codename: Lovania | 384246 | [384246-codename-lovania.json](./384246-codename-lovania.json) |
 | Codename: Mystery Babylon | 157154 | [157154-codename-mystery-babylon.json](./157154-codename-mystery-babylon.json) |
 | Codename: Nanxiangzi | 288826 | [288826-codename-nanxiangzi.json](./288826-codename-nanxiangzi.json) |
@@ -19092,6 +19094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash Team Racing Nitro-Fueled: Winter Festival Grand Prix | 324841 | [324841-crash-team-racing-nitro-fueled-winter-festival-grand-prix.json](./324841-crash-team-racing-nitro-fueled-winter-festival-grand-prix.json) |
 | Crash Team Racing Nitro-Fueled: Xfinity Flash Kart | 325134 | [325134-crash-team-racing-nitro-fueled-xfinity-flash-kart.json](./325134-crash-team-racing-nitro-fueled-xfinity-flash-kart.json) |
 | Crash Team Racing: Christmas Team Racing | 408977 | [408977-crash-team-racing-christmas-team-racing.json](./408977-crash-team-racing-christmas-team-racing.json) |
+| Crash Team Racing: High Octane | 416845 | [416845-crash-team-racing-high-octane.json](./416845-crash-team-racing-high-octane.json) |
 | Crash Team Racing: Lockbox Adventure | 428200 | [428200-crash-team-racing-lockbox-adventure.json](./428200-crash-team-racing-lockbox-adventure.json) |
 | Crash Team Racing: Lolo Racing GP | 405189 | [405189-crash-team-racing-lolo-racing-gp.json](./405189-crash-team-racing-lolo-racing-gp.json) |
 | Crash Team Racing: Retro-Fueled | 262407 | [262407-crash-team-racing-retro-fueled.json](./262407-crash-team-racing-retro-fueled.json) |
