@@ -9858,6 +9858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shin Tennis no Ouji-sama: RisingBeat | 77812 | [77812-shin-tennis-no-ouji-sama-risingbeat.json](./77812-shin-tennis-no-ouji-sama-risingbeat.json) |
 | Shin Togenkyo | 38252 | [38252-shin-togenkyo.json](./38252-shin-togenkyo.json) |
 | Shin Toudai Shogi | 43049 | [43049-shin-toudai-shogi.json](./43049-shin-toudai-shogi.json) |
+| Shin Touhou Musou | 424013 | [424013-shin-touhou-musou.json](./424013-shin-touhou-musou.json) |
 | Shin XALX no Monshou 98 | 92124 | [92124-shin-xalx-no-monshou-98.json](./92124-shin-xalx-no-monshou-98.json) |
 | Shin-chan: Bundle | 324125 | [324125-shin-chan-bundle.json](./324125-shin-chan-bundle.json) |
 | Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey | 143621 | [143621-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey.json](./143621-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey.json) |
@@ -14567,6 +14568,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skullborn | 192615 | [192615-skullborn.json](./192615-skullborn.json) |
 | Skullboy Master | 237574 | [237574-skullboy-master.json](./237574-skullboy-master.json) |
 | Skullbreaker | 370341 | [370341-skullbreaker.json](./370341-skullbreaker.json) |
+| Skullburglar | 424605 | [424605-skullburglar.json](./424605-skullburglar.json) |
 | Skullcaps | 153609 | [153609-skullcaps.json](./153609-skullcaps.json) |
 | Skullchef | 408786 | [408786-skullchef.json](./408786-skullchef.json) |
 | SkullCracker | 66446 | [66446-skullcracker.json](./66446-skullcracker.json) |
@@ -21815,6 +21817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soulbound Roguelike | 348115 | [348115-soulbound-roguelike.json](./348115-soulbound-roguelike.json) |
 | Soulbound Steel | 159791 | [159791-soulbound-steel.json](./159791-soulbound-steel.json) |
 | Soulbound: Online | 274057 | [274057-soulbound-online.json](./274057-soulbound-online.json) |
+| Soulbrandt | 424588 | [424588-soulbrandt.json](./424588-soulbrandt.json) |
 | Soulbringer | 9281 | [9281-soulbringer.json](./9281-soulbringer.json) |
 | Soulcake | 428540 | [428540-soulcake.json](./428540-soulcake.json) |
 | SoulCalibur | 1564 | [1564-soulcalibur.json](./1564-soulcalibur.json) |
