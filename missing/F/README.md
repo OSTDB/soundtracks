@@ -364,7 +364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fabricationist DeWit Remakes the World | 259204 | [259204-fabricationist-dewit-remakes-the-world.json](./259204-fabricationist-dewit-remakes-the-world.json) |
 | Fabrika Mortis | 313373 | [313373-fabrika-mortis.json](./313373-fabrika-mortis.json) |
 | FabStyle | 185897 | [185897-fabstyle.json](./185897-fabstyle.json) |
-| Fabula Mortis | 17792 | [17792-fabula-mortis.json](./17792-fabula-mortis.json) |
 | Fabular: Once upon a Spacetime | 116429 | [116429-fabular-once-upon-a-spacetime.json](./116429-fabular-once-upon-a-spacetime.json) |
 | Fábulas Porteñas | 316123 | [316123-fabulas-portenas.json](./316123-fabulas-portenas.json) |
 | Fabuloso's Fantastic Flight | 343380 | [343380-fabulosos-fantastic-flight.json](./343380-fabulosos-fantastic-flight.json) |
@@ -727,7 +726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fairly Nude | 75575 | [75575-fairly-nude.json](./75575-fairly-nude.json) |
 | Fairly Nude | 75576 | [75576-fairly-nude.json](./75576-fairly-nude.json) |
 | Fairmoon Museum | 210964 | [210964-fairmoon-museum.json](./210964-fairmoon-museum.json) |
-| Fairspace | 17803 | [17803-fairspace.json](./17803-fairspace.json) |
 | Fairtravel Battle | 128023 | [128023-fairtravel-battle.json](./128023-fairtravel-battle.json) |
 | Fairune | 386353 | [386353-fairune.json](./386353-fairune.json) |
 | Fairune | 59123 | [59123-fairune.json](./59123-fairune.json) |
@@ -1375,7 +1373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallen World | 213101 | [213101-fallen-world.json](./213101-fallen-world.json) |
 | Fallen Worlds | 199749 | [199749-fallen-worlds.json](./199749-fallen-worlds.json) |
 | Fallen, the last light | 164267 | [164267-fallen-the-last-light.json](./164267-fallen-the-last-light.json) |
-| Fallen: A2P Protocol | 17890 | [17890-fallen-a2p-protocol.json](./17890-fallen-a2p-protocol.json) |
 | Fallen: Fatal Force | 298476 | [298476-fallen-fatal-force.json](./298476-fallen-fatal-force.json) |
 | Fallen: Into the Darkness | 326182 | [326182-fallen-into-the-darkness.json](./326182-fallen-into-the-darkness.json) |
 | Fallen: Makina and the City of Ruins | 86299 | [86299-fallen-makina-and-the-city-of-ruins.json](./86299-fallen-makina-and-the-city-of-ruins.json) |
@@ -5635,7 +5632,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final 5: Survival! | 234332 | [234332-final-5-survival.json](./234332-final-5-survival.json) |
 | Final Alone in the Dark | 276361 | [276361-final-alone-in-the-dark.json](./276361-final-alone-in-the-dark.json) |
 | Final Apex | 289268 | [289268-final-apex.json](./289268-final-apex.json) |
-| Final Approach | 18973 | [18973-final-approach.json](./18973-final-approach.json) |
+| Final Approach | 404176 | [404176-final-approach.json](./404176-final-approach.json) |
 | Final Approach | 95485 | [95485-final-approach.json](./95485-final-approach.json) |
 | Final Armada | 43297 | [43297-final-armada.json](./43297-final-armada.json) |
 | Final Assault | 39115 | [39115-final-assault.json](./39115-final-assault.json) |
@@ -6178,7 +6175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Strategy | 390997 | [390997-final-strategy.json](./390997-final-strategy.json) |
 | Final Stretch | 42277 | [42277-final-stretch.json](./42277-final-stretch.json) |
 | Final Stretch: Horse Racing Sim | 73972 | [73972-final-stretch-horse-racing-sim.json](./73972-final-stretch-horse-racing-sim.json) |
-| Final Strike | 19059 | [19059-final-strike.json](./19059-final-strike.json) |
 | Final Strikyu | 379266 | [379266-final-strikyu.json](./379266-final-strikyu.json) |
 | Final Sword | 135636 | [135636-final-sword.json](./135636-final-sword.json) |
 | Final Sword: Definitive Edition | 147999 | [147999-final-sword-definitive-edition.json](./147999-final-sword-definitive-edition.json) |
@@ -7244,7 +7240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fireworks Mania | 126512 | [126512-fireworks-mania.json](./126512-fireworks-mania.json) |
 | Fireworks Show A | 354392 | [354392-fireworks-show-a.json](./354392-fireworks-show-a.json) |
 | Fireworks Show B | 354393 | [354393-fireworks-show-b.json](./354393-fireworks-show-b.json) |
-| Fireworks Simulator | 17856 | [17856-fireworks-simulator.json](./17856-fireworks-simulator.json) |
 | Fireworks Simulator: Realistic | 169400 | [169400-fireworks-simulator-realistic.json](./169400-fireworks-simulator-realistic.json) |
 | Firey's Candy Bar Adventure | 296227 | [296227-fireys-candy-bar-adventure.json](./296227-fireys-candy-bar-adventure.json) |
 | Firezone | 74397 | [74397-firezone.json](./74397-firezone.json) |
@@ -8482,7 +8477,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flam the Purge of the Century | 201088 | [201088-flam-the-purge-of-the-century.json](./201088-flam-the-purge-of-the-century.json) |
 | Flamango | 180034 | [180034-flamango.json](./180034-flamango.json) |
 | Flambeau: Deluxxx Edition | 274700 | [274700-flambeau-deluxxx-edition.json](./274700-flambeau-deluxxx-edition.json) |
-| Flamberge | 18359 | [18359-flamberge.json](./18359-flamberge.json) |
 | Flamberge no Seirei | 383086 | [383086-flamberge-no-seirei.json](./383086-flamberge-no-seirei.json) |
 | Flambo's Inferno | 196164 | [196164-flambos-inferno.json](./196164-flambos-inferno.json) |
 | Flame | 312847 | [312847-flame.json](./312847-flame.json) |
@@ -8890,7 +8884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleet Commander: Pacific | 192560 | [192560-fleet-commander-pacific.json](./192560-fleet-commander-pacific.json) |
 | Fleet Conquest | 410277 | [410277-fleet-conquest.json](./410277-fleet-conquest.json) |
 | Fleet Defender Gold | 12320 | [12320-fleet-defender-gold.json](./12320-fleet-defender-gold.json) |
-| Fleet Defender: The F-14 Tomcat Simulation | 17951 | [17951-fleet-defender-the-f-14-tomcat-simulation.json](./17951-fleet-defender-the-f-14-tomcat-simulation.json) |
 | Fleet Force | 102098 | [102098-fleet-force.json](./102098-fleet-force.json) |
 | Fleet Scrapper | 98217 | [98217-fleet-scrapper.json](./98217-fleet-scrapper.json) |
 | Fleet Star V | 110747 | [110747-fleet-star-v.json](./110747-fleet-star-v.json) |
@@ -9996,7 +9989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fly Me To The Moon | 369462 | [369462-fly-me-to-the-moon.json](./369462-fly-me-to-the-moon.json) |
 | Fly Me to the Stars | 241443 | [241443-fly-me-to-the-stars.json](./241443-fly-me-to-the-stars.json) |
 | Fly Missions | 219313 | [219313-fly-missions.json](./219313-fly-missions.json) |
-| Fly O'Clock | 20400 | [20400-fly-oclock.json](./20400-fly-oclock.json) |
 | Fly O'Clock: VS Edition | 220928 | [220928-fly-oclock-vs-edition.json](./220928-fly-oclock-vs-edition.json) |
 | Fly of butterfly | 107944 | [107944-fly-of-butterfly.json](./107944-fly-of-butterfly.json) |
 | Fly Or Die | 367058 | [367058-fly-or-die.json](./367058-fly-or-die.json) |
@@ -14657,7 +14649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fronteeland | 366347 | [366347-fronteeland.json](./366347-fronteeland.json) |
 | Frontera | 253568 | [253568-frontera.json](./253568-frontera.json) |
 | Frontier | 162905 | [162905-frontier.json](./162905-frontier.json) |
-| Frontier | 18177 | [18177-frontier.json](./18177-frontier.json) |
 | Frontier | 201407 | [201407-frontier.json](./201407-frontier.json) |
 | Frontier | 345638 | [345638-frontier.json](./345638-frontier.json) |
 | Frontier | 362171 | [362171-frontier.json](./362171-frontier.json) |
