@@ -2727,6 +2727,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farewells Clicker | 408431 | [408431-farewells-clicker.json](./408431-farewells-clicker.json) |
 | Farfalla | 91442 | [91442-farfalla.json](./91442-farfalla.json) |
 | Farfalle OS | 166456 | [166456-farfalle-os.json](./166456-farfalle-os.json) |
+| Farflung | 431366 | [431366-farflung.json](./431366-farflung.json) |
 | Fargone | 228935 | [228935-fargone.json](./228935-fargone.json) |
 | Farhaven | 421181 | [421181-farhaven.json](./421181-farhaven.json) |
 | Farhome | 95162 | [95162-farhome.json](./95162-farhome.json) |
