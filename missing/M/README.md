@@ -16544,7 +16544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MMM | 343815 | [343815-mmm.json](./343815-mmm.json) |
 | Mmm Fingers | 117752 | [117752-mmm-fingers.json](./117752-mmm-fingers.json) |
 | Mmm Fingers 2 | 89777 | [89777-mmm-fingers-2.json](./89777-mmm-fingers-2.json) |
-| MMM: Murder Most Misfortunate | 28425 | [28425-mmm-murder-most-misfortunate.json](./28425-mmm-murder-most-misfortunate.json) |
 | Mmmmm Donuts Arhhh...... | 286754 | [286754-mmmmm-donuts-arhhh.json](./286754-mmmmm-donuts-arhhh.json) |
 | Mmmmmm | 207138 | [207138-mmmmmm.json](./207138-mmmmmm.json) |
 | Mmnana | 388644 | [388644-mmnana.json](./388644-mmnana.json) |
