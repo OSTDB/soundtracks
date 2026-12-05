@@ -339,6 +339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haha Doodle | 194271 | [194271-haha-doodle.json](./194271-haha-doodle.json) |
 | Hahakigami Sweep | 386105 | [386105-hahakigami-sweep.json](./386105-hahakigami-sweep.json) |
 | Hahakigami Sweep | 386106 | [386106-hahakigami-sweep.json](./386106-hahakigami-sweep.json) |
+| Hahakogusa | 430670 | [430670-hahakogusa.json](./430670-hahakogusa.json) |
 | Hahana Kingdom | 335732 | [335732-hahana-kingdom.json](./335732-hahana-kingdom.json) |
 | Hai Byouin Tansaku | 261547 | [261547-hai-byouin-tansaku.json](./261547-hai-byouin-tansaku.json) |
 | Hai no Majutsushi | 137900 | [137900-hai-no-majutsushi.json](./137900-hai-no-majutsushi.json) |
@@ -1868,6 +1869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Chef 3 | 294803 | [294803-happy-chef-3.json](./294803-happy-chef-3.json) |
 | Happy Chess | 56569 | [56569-happy-chess.json](./56569-happy-chess.json) |
 | Happy Circus | 84490 | [84490-happy-circus.json](./84490-happy-circus.json) |
+| Happy Class | 430668 | [430668-happy-class.json](./430668-happy-class.json) |
 | Happy Claus Christmas Edition | 113244 | [113244-happy-claus-christmas-edition.json](./113244-happy-claus-christmas-edition.json) |
 | Happy Clinic | 294802 | [294802-happy-clinic.json](./294802-happy-clinic.json) |
 | Happy Color | 187630 | [187630-happy-color.json](./187630-happy-color.json) |
@@ -2978,6 +2980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatsujou Sprinkle | 107270 | [107270-hatsujou-sprinkle.json](./107270-hatsujou-sprinkle.json) |
 | Hatsujousei | 108856 | [108856-hatsujousei.json](./108856-hatsujousei.json) |
 | Hatsuka | 367652 | [367652-hatsuka.json](./367652-hatsuka.json) |
+| Hatsukare Ecchi: Visual Drama - Satoru-hen | 430669 | [430669-hatsukare-ecchi-visual-drama-satoru-hen.json](./430669-hatsukare-ecchi-visual-drama-satoru-hen.json) |
 | HatsuKare Renai Debut Sengen! | 59151 | [59151-hatsukare-renai-debut-sengen.json](./59151-hatsukare-renai-debut-sengen.json) |
 | Hatsukoi Bloom | 345245 | [345245-hatsukoi-bloom.json](./345245-hatsukoi-bloom.json) |
 | Hatsukoi Crash | 388393 | [388393-hatsukoi-crash.json](./388393-hatsukoi-crash.json) |
