@@ -260,7 +260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obliterator | 25563 | [25563-obliterator.json](./25563-obliterator.json) |
 | Obliterator-x | 346861 | [346861-obliterator-x.json](./346861-obliterator-x.json) |
 | Obliteroids | 51682 | [51682-obliteroids.json](./51682-obliteroids.json) |
-| Oblitus | 17523 | [17523-oblitus.json](./17523-oblitus.json) |
 | Oblitus Casa | 231425 | [231425-oblitus-casa.json](./231425-oblitus-casa.json) |
 | Oblitus Mortis | 336918 | [336918-oblitus-mortis.json](./336918-oblitus-mortis.json) |
 | Oblivio | 182771 | [182771-oblivio.json](./182771-oblivio.json) |
