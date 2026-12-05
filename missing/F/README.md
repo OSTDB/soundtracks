@@ -8756,6 +8756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flashpoint Campaigns: Red Storm | 139724 | [139724-flashpoint-campaigns-red-storm.json](./139724-flashpoint-campaigns-red-storm.json) |
 | Flashpoint Campaigns: Red Storm - Player's Edition | 36202 | [36202-flashpoint-campaigns-red-storm-players-edition.json](./36202-flashpoint-campaigns-red-storm-players-edition.json) |
 | Flashpoint Campaigns: Southern Storm | 143429 | [143429-flashpoint-campaigns-southern-storm.json](./143429-flashpoint-campaigns-southern-storm.json) |
+| Flashpoint Germany | 430333 | [430333-flashpoint-germany.json](./430333-flashpoint-germany.json) |
 | Flashtrek | 344052 | [344052-flashtrek.json](./344052-flashtrek.json) |
 | Flashy Maze | 130742 | [130742-flashy-maze.json](./130742-flashy-maze.json) |
 | Flask | 366367 | [366367-flask.json](./366367-flask.json) |
@@ -14248,6 +14249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Knight | 381175 | [381175-frog-knight.json](./381175-frog-knight.json) |
 | Frog lands | 202501 | [202501-frog-lands.json](./202501-frog-lands.json) |
 | Frog Legs | 337730 | [337730-frog-legs.json](./337730-frog-legs.json) |
+| Frog Minutes | 429948 | [429948-frog-minutes.json](./429948-frog-minutes.json) |
 | Frog Minutes | 66061 | [66061-frog-minutes.json](./66061-frog-minutes.json) |
 | Frog Odyssey | 369622 | [369622-frog-odyssey.json](./369622-frog-odyssey.json) |
 | Frog on a Log? | 103159 | [103159-frog-on-a-log.json](./103159-frog-on-a-log.json) |
