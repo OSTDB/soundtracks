@@ -9139,6 +9139,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bimini Run | 4436 | [4436-bimini-run.json](./4436-bimini-run.json) |
 | Bimous | 186845 | [186845-bimous.json](./186845-bimous.json) |
 | Bimsy Dreams | 183419 | [183419-bimsy-dreams.json](./183419-bimsy-dreams.json) |
+| Bin Kings | 433091 | [433091-bin-kings.json](./433091-bin-kings.json) |
 | Bin Weevils | 126020 | [126020-bin-weevils.json](./126020-bin-weevils.json) |
 | Bin Weevils Arty Arcade | 10045 | [10045-bin-weevils-arty-arcade.json](./10045-bin-weevils-arty-arcade.json) |
 | Binairo | 291971 | [291971-binairo.json](./291971-binairo.json) |
@@ -18163,6 +18164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brimstone Manor | 189304 | [189304-brimstone-manor.json](./189304-brimstone-manor.json) |
 | Brimvahl Crown | 403342 | [403342-brimvahl-crown.json](./403342-brimvahl-crown.json) |
 | Brincando com Ariê | 341885 | [341885-brincando-com-arie.json](./341885-brincando-com-arie.json) |
+| Brindlelode | 433155 | [433155-brindlelode.json](./433155-brindlelode.json) |
 | Brine | 116564 | [116564-brine.json](./116564-brine.json) |
 | Brine Flow | 222869 | [222869-brine-flow.json](./222869-brine-flow.json) |
 | Brinefall | 190220 | [190220-brinefall.json](./190220-brinefall.json) |
@@ -20240,6 +20242,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunny Adventure | 147918 | [147918-bunny-adventure.json](./147918-bunny-adventure.json) |
 | Bunny Adventure | 86397 | [86397-bunny-adventure.json](./86397-bunny-adventure.json) |
 | Bunny Alice in Wonderland | 302913 | [302913-bunny-alice-in-wonderland.json](./302913-bunny-alice-in-wonderland.json) |
+| Bunny and Genie Escape the Animal Testing Lab | 433099 | [433099-bunny-and-genie-escape-the-animal-testing-lab.json](./433099-bunny-and-genie-escape-the-animal-testing-lab.json) |
 | Bunny Bash | 35973 | [35973-bunny-bash.json](./35973-bunny-bash.json) |
 | Bunny Bastion | 419379 | [419379-bunny-bastion.json](./419379-bunny-bastion.json) |
 | Bunny Battle | 367638 | [367638-bunny-battle.json](./367638-bunny-battle.json) |
@@ -20572,6 +20575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burn It Down | 47991 | [47991-burn-it-down.json](./47991-burn-it-down.json) |
 | Burn Me Alive | 165929 | [165929-burn-me-alive.json](./165929-burn-me-alive.json) |
 | Burn Me Twice | 132057 | [132057-burn-me-twice.json](./132057-burn-me-twice.json) |
+| Burn Nor Blaze | 433088 | [433088-burn-nor-blaze.json](./433088-burn-nor-blaze.json) |
 | Burn Pixel Wood | 419304 | [419304-burn-pixel-wood.json](./419304-burn-pixel-wood.json) |
 | Burn the City | 254344 | [254344-burn-the-city.json](./254344-burn-the-city.json) |
 | Burn the Corn | 254345 | [254345-burn-the-corn.json](./254345-burn-the-corn.json) |
