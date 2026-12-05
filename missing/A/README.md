@@ -10365,6 +10365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ami's Pearl Dive | 423730 | [423730-amis-pearl-dive.json](./423730-amis-pearl-dive.json) |
 | Ami's Room | 216211 | [216211-amis-room.json](./216211-amis-room.json) |
 | Amicade | 254027 | [254027-amicade.json](./254027-amicade.json) |
+| Amici | 433257 | [433257-amici.json](./433257-amici.json) |
 | Amicusia | 394123 | [394123-amicusia.json](./394123-amicusia.json) |
 | Amid Evil VR | 198154 | [198154-amid-evil-vr.json](./198154-amid-evil-vr.json) |
 | Amid Evil: Champion Edition | 263589 | [263589-amid-evil-champion-edition.json](./263589-amid-evil-champion-edition.json) |
@@ -13981,6 +13982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apple Sauce Western | 239067 | [239067-apple-sauce-western.json](./239067-apple-sauce-western.json) |
 | Apple Sauce X mas | 239070 | [239070-apple-sauce-x-mas.json](./239070-apple-sauce-x-mas.json) |
 | Apple Season | 397413 | [397413-apple-season.json](./397413-apple-season.json) |
+| Apple Seed | 433275 | [433275-apple-seed.json](./433275-apple-seed.json) |
 | Apple Shooter | 202248 | [202248-apple-shooter.json](./202248-apple-shooter.json) |
 | Apple Slash | 128463 | [128463-apple-slash.json](./128463-apple-slash.json) |
 | Apple Town Monogatari: Little Computer People | 41281 | [41281-apple-town-monogatari-little-computer-people.json](./41281-apple-town-monogatari-little-computer-people.json) |
