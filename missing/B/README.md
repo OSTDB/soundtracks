@@ -7868,6 +7868,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Betroyal | 245839 | [245839-betroyal.json](./245839-betroyal.json) |
 | Bets | 131094 | [131094-bets.json](./131094-bets.json) |
 | Bets on Pets | 278170 | [278170-bets-on-pets.json](./278170-bets-on-pets.json) |
+| Betsy Goes to Preschool | 429628 | [429628-betsy-goes-to-preschool.json](./429628-betsy-goes-to-preschool.json) |
 | Betsy's Hospital | 159067 | [159067-betsys-hospital.json](./159067-betsys-hospital.json) |
 | Better Boyfriend | 130234 | [130234-better-boyfriend.json](./130234-better-boyfriend.json) |
 | Better Call Saul | 221831 | [221831-better-call-saul.json](./221831-better-call-saul.json) |
@@ -8201,6 +8202,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond the Pitch | 349512 | [349512-beyond-the-pitch.json](./349512-beyond-the-pitch.json) |
 | Beyond the Plastic Wall | 249901 | [249901-beyond-the-plastic-wall.json](./249901-beyond-the-plastic-wall.json) |
 | Beyond the Portal: Island's Salvation | 296605 | [296605-beyond-the-portal-islands-salvation.json](./296605-beyond-the-portal-islands-salvation.json) |
+| Beyond the Quota | 427183 | [427183-beyond-the-quota.json](./427183-beyond-the-quota.json) |
 | Beyond the Red Line | 69185 | [69185-beyond-the-red-line.json](./69185-beyond-the-red-line.json) |
 | Beyond the Room | 315371 | [315371-beyond-the-room.json](./315371-beyond-the-room.json) |
 | Beyond the Rust | 362895 | [362895-beyond-the-rust.json](./362895-beyond-the-rust.json) |
@@ -9341,6 +9343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bio-Ship Paladin | 39877 | [39877-bio-ship-paladin.json](./39877-bio-ship-paladin.json) |
 | Bio-Submariner DX | 404980 | [404980-bio-submariner-dx.json](./404980-bio-submariner-dx.json) |
 | Bio-Synthetica | 235199 | [235199-bio-synthetica.json](./235199-bio-synthetica.json) |
+| BioBattler | 429241 | [429241-biobattler.json](./429241-biobattler.json) |
 | BioBeasts | 112226 | [112226-biobeasts.json](./112226-biobeasts.json) |
 | Biocatalyst | 300359 | [300359-biocatalyst.json](./300359-biocatalyst.json) |
 | BioChaos | 292202 | [292202-biochaos.json](./292202-biochaos.json) |
@@ -18606,6 +18609,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Browning | 41980 | [41980-browning.json](./41980-browning.json) |
 | Browning African Safari Deluxe | 206686 | [206686-browning-african-safari-deluxe.json](./206686-browning-african-safari-deluxe.json) |
 | Browning Turkey Hunt Deluxe | 206687 | [206687-browning-turkey-hunt-deluxe.json](./206687-browning-turkey-hunt-deluxe.json) |
+| Browser Boxing | 428410 | [428410-browser-boxing.json](./428410-browser-boxing.json) |
 | BrowserQuest | 114674 | [114674-browserquest.json](./114674-browserquest.json) |
 | Brox | 276808 | [276808-brox.json](./276808-brox.json) |
 | Brrrainz | 58474 | [58474-brrrainz.json](./58474-brrrainz.json) |
@@ -18650,6 +18654,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bruneva | 329052 | [329052-bruneva.json](./329052-bruneva.json) |
 | Brunilda | 182334 | [182334-brunilda.json](./182334-brunilda.json) |
 | Bruno Mars Revenge | 92373 | [92373-bruno-mars-revenge.json](./92373-bruno-mars-revenge.json) |
+| Bruno: Das Spiel | 428264 | [428264-bruno-das-spiel.json](./428264-bruno-das-spiel.json) |
 | Bruno: Lost In Nightmares | 301080 | [301080-bruno-lost-in-nightmares.json](./301080-bruno-lost-in-nightmares.json) |
 | Brunswick Circuit Pro Bowling | 10607 | [10607-brunswick-circuit-pro-bowling.json](./10607-brunswick-circuit-pro-bowling.json) |
 | Brunswick Circuit Pro Bowling 2 | 66023 | [66023-brunswick-circuit-pro-bowling-2.json](./66023-brunswick-circuit-pro-bowling-2.json) |
@@ -19784,6 +19789,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bulkado | 148031 | [148031-bulkado.json](./148031-bulkado.json) |
 | Bulken | 273826 | [273826-bulken.json](./273826-bulken.json) |
 | Bulkhead | 152676 | [152676-bulkhead.json](./152676-bulkhead.json) |
+| Bulkhead | 428699 | [428699-bulkhead.json](./428699-bulkhead.json) |
 | BULKHEAD Survival | 428694 | [428694-bulkhead-survival.json](./428694-bulkhead-survival.json) |
 | Bulky Head: Use your head to smash nasty objects! | 26751 | [26751-bulky-head-use-your-head-to-smash-nasty-objects.json](./26751-bulky-head-use-your-head-to-smash-nasty-objects.json) |
 | Bull | 408447 | [408447-bull.json](./408447-bull.json) |
@@ -20721,8 +20727,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burnout Paradise Remastered | 78153 | [78153-burnout-paradise-remastered.json](./78153-burnout-paradise-remastered.json) |
 | Burnout Paradise: Big Surf Island | 117267 | [117267-burnout-paradise-big-surf-island.json](./117267-burnout-paradise-big-surf-island.json) |
 | Burnout Paradise: Bikes Pack | 23041 | [23041-burnout-paradise-bikes-pack.json](./23041-burnout-paradise-bikes-pack.json) |
+| Burnout Paradise: Boost Specials Collection | 428503 | [428503-burnout-paradise-boost-specials-collection.json](./428503-burnout-paradise-boost-specials-collection.json) |
 | Burnout Paradise: Cops and Robbers | 118274 | [118274-burnout-paradise-cops-and-robbers.json](./118274-burnout-paradise-cops-and-robbers.json) |
+| Burnout Paradise: Legendary Cars Collection | 428502 | [428502-burnout-paradise-legendary-cars-collection.json](./428502-burnout-paradise-legendary-cars-collection.json) |
+| Burnout Paradise: Party Pack | 428501 | [428501-burnout-paradise-party-pack.json](./428501-burnout-paradise-party-pack.json) |
 | Burnout Paradise: The Ultimate Box | 10067 | [10067-burnout-paradise-the-ultimate-box.json](./10067-burnout-paradise-the-ultimate-box.json) |
+| Burnout Paradise: Toys | 428498 | [428498-burnout-paradise-toys.json](./428498-burnout-paradise-toys.json) |
 | Burnout Revenge | 2626 | [2626-burnout-revenge.json](./2626-burnout-revenge.json) |
 | Burnout: Championship Drag Racing | 2404 | [2404-burnout-championship-drag-racing.json](./2404-burnout-championship-drag-racing.json) |
 | Burnouts | 111640 | [111640-burnouts.json](./111640-burnouts.json) |
