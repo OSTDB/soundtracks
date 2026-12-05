@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T02:26:00.173Z",
-  "total_soundtracks": 4033,
+  "generated_at": "2026-12-05T03:05:56.962Z",
+  "total_soundtracks": 4034,
   "games": [
     {
       "igdb_id": 292844,
@@ -38825,6 +38825,20 @@
         {
           "album_name": "Sniper Ghost Warrior 3 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1poBYbc3r8vZ6QmGYtItYA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 26592,
+      "game_name": "Snow Fortress",
+      "game_url": "https://ostdb.net/games/snow-fortress",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27365bf1c3ae0c7a8dc16401999",
+      "albums": [
+        {
+          "album_name": "Snow Fortress (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1fNy8zxV8vd0TgbVlmgR74",
           "apple_music_url": "",
           "album_link_url": ""
         }
