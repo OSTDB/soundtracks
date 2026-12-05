@@ -2999,7 +2999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neonverse Defenders | 150933 | [150933-neonverse-defenders.json](./150933-neonverse-defenders.json) |
 | Neonwall | 83535 | [83535-neonwall.json](./83535-neonwall.json) |
 | Neonwall VR | 110033 | [110033-neonwall-vr.json](./110033-neonwall-vr.json) |
-| NeonXSZ | 17314 | [17314-neonxsz.json](./17314-neonxsz.json) |
 | Neopets Browser | 131370 | [131370-neopets-browser.json](./131370-neopets-browser.json) |
 | Neopets Mobile | 401100 | [401100-neopets-mobile.json](./401100-neopets-mobile.json) |
 | Neopets Petpet Adventures: The Wand of Wishing | 78340 | [78340-neopets-petpet-adventures-the-wand-of-wishing.json](./78340-neopets-petpet-adventures-the-wand-of-wishing.json) |
