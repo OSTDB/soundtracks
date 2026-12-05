@@ -330,6 +330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sacra Terra: Angelic Night - Collector's Edition | 25475 | [25475-sacra-terra-angelic-night-collectors-edition.json](./25475-sacra-terra-angelic-night-collectors-edition.json) |
 | Sacra Terra: Kiss of Death | 52810 | [52810-sacra-terra-kiss-of-death.json](./52810-sacra-terra-kiss-of-death.json) |
 | Sacra: Falling of Myrd | 331692 | [331692-sacra-falling-of-myrd.json](./331692-sacra-falling-of-myrd.json) |
+| Sacrae | 433282 | [433282-sacrae.json](./433282-sacrae.json) |
 | Sacrament | 263363 | [263363-sacrament.json](./263363-sacrament.json) |
 | Sacrament | 285930 | [285930-sacrament.json](./285930-sacrament.json) |
 | Sacrament | 74647 | [74647-sacrament.json](./74647-sacrament.json) |
@@ -2226,12 +2227,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa's Last Stand | 370049 | [370049-santas-last-stand.json](./370049-santas-last-stand.json) |
 | Santa's Legacy | 391114 | [391114-santas-legacy.json](./391114-santas-legacy.json) |
 | Santa's Letters VR | 257066 | [257066-santas-letters-vr.json](./257066-santas-letters-vr.json) |
+| Santa's Little Helper | 433244 | [433244-santas-little-helper.json](./433244-santas-little-helper.json) |
 | Santa's Monster Shootout | 250135 | [250135-santas-monster-shootout.json](./250135-santas-monster-shootout.json) |
 | Santa's Outback Bender | 257169 | [257169-santas-outback-bender.json](./257169-santas-outback-bender.json) |
 | Santa's Reindeer Run | 106367 | [106367-santas-reindeer-run.json](./106367-santas-reindeer-run.json) |
 | Santa's Salvation | 200040 | [200040-santas-salvation.json](./200040-santas-salvation.json) |
 | Santa's Secret Valley | 215791 | [215791-santas-secret-valley.json](./215791-santas-secret-valley.json) |
 | Santa's Shop | 396682 | [396682-santas-shop.json](./396682-santas-shop.json) |
+| Santa's Shop Tidy Up | 433291 | [433291-santas-shop-tidy-up.json](./433291-santas-shop-tidy-up.json) |
 | Santa's Silent Night | 183912 | [183912-santas-silent-night.json](./183912-santas-silent-night.json) |
 | Santa's Slippery Slope Ski Stunts | 370957 | [370957-santas-slippery-slope-ski-stunts.json](./370957-santas-slippery-slope-ski-stunts.json) |
 | Santa's Special Delivery | 30281 | [30281-santas-special-delivery.json](./30281-santas-special-delivery.json) |
@@ -11083,6 +11086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shounen Kininden Tsumuji | 67608 | [67608-shounen-kininden-tsumuji.json](./67608-shounen-kininden-tsumuji.json) |
 | Shounen Ninja Sasuke | 38232 | [38232-shounen-ninja-sasuke.json](./38232-shounen-ninja-sasuke.json) |
 | Shounen Onmyouji: Tsubasa yo Ima, Sora he Kaere | 181523 | [181523-shounen-onmyouji-tsubasa-yo-ima-sora-he-kaere.json](./181523-shounen-onmyouji-tsubasa-yo-ima-sora-he-kaere.json) |
+| Shounen Shoujo no Soushi Souai: No Time Like the Presents | 433245 | [433245-shounen-shoujo-no-soushi-souai-no-time-like-the-presents.json](./433245-shounen-shoujo-no-soushi-souai-no-time-like-the-presents.json) |
 | Shounen Tantei-dan to Oka no Ue no Kimyou na Karakuri Yashiki | 251623 | [251623-shounen-tantei-dan-to-oka-no-ue-no-kimyou-na-karakuri-yashiki.json](./251623-shounen-tantei-dan-to-oka-no-ue-no-kimyou-na-karakuri-yashiki.json) |
 | Shounen to Tenkiame | 397943 | [397943-shounen-to-tenkiame.json](./397943-shounen-to-tenkiame.json) |
 | Shounin yo, Taishi wo Idake!! | 42380 | [42380-shounin-yo-taishi-wo-idake.json](./42380-shounin-yo-taishi-wo-idake.json) |
@@ -14512,6 +14516,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skuf Simulator | 276968 | [276968-skuf-simulator.json](./276968-skuf-simulator.json) |
 | Skuf vs Beer Bottle Party | 368195 | [368195-skuf-vs-beer-bottle-party.json](./368195-skuf-vs-beer-bottle-party.json) |
 | Skuf's Day | 294114 | [294114-skufs-day.json](./294114-skufs-day.json) |
+| Skuforityanin | 433272 | [433272-skuforityanin.json](./433272-skuforityanin.json) |
 | Skufs and Alt-Girls | 298067 | [298067-skufs-and-alt-girls.json](./298067-skufs-and-alt-girls.json) |
 | Skufs vs. Quadrobers | 329881 | [329881-skufs-vs-quadrobers.json](./329881-skufs-vs-quadrobers.json) |
 | Skuiggle | 202945 | [202945-skuiggle.json](./202945-skuiggle.json) |
@@ -17115,6 +17120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smosh Fighter | 325567 | [325567-smosh-fighter.json](./325567-smosh-fighter.json) |
 | Smothered Hope | 273549 | [273549-smothered-hope.json](./273549-smothered-hope.json) |
 | Smove | 58502 | [58502-smove.json](./58502-smove.json) |
+| SMRPG Recomp | 433247 | [433247-smrpg-recomp.json](./433247-smrpg-recomp.json) |
 | SmRPG: The Basic | 213820 | [213820-smrpg-the-basic.json](./213820-smrpg-the-basic.json) |
 | SMS | 393174 | [393174-sms.json](./393174-sms.json) |
 | SMS 207 | 420490 | [420490-sms-207.json](./420490-sms-207.json) |
@@ -26456,6 +26462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sports Illustrated: Championship Football & Baseball | 273410 | [273410-sports-illustrated-championship-football-and-baseball.json](./273410-sports-illustrated-championship-football-and-baseball.json) |
 | Sports Illustrated: Championship Football & Baseball | 49013 | [49013-sports-illustrated-championship-football-and-baseball.json](./49013-sports-illustrated-championship-football-and-baseball.json) |
 | Sports Illustrated: Golf Classic | 49086 | [49086-sports-illustrated-golf-classic.json](./49086-sports-illustrated-golf-classic.json) |
+| Sports in Motion | 433261 | [433261-sports-in-motion.json](./433261-sports-in-motion.json) |
 | Sports Jam | 45841 | [45841-sports-jam.json](./45841-sports-jam.json) |
 | Sports Mix | 83685 | [83685-sports-mix.json](./83685-sports-mix.json) |
 | Sports Pad Football | 46122 | [46122-sports-pad-football.json](./46122-sports-pad-football.json) |
@@ -34947,6 +34954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suna | 87948 | [87948-suna.json](./87948-suna.json) |
 | Suna no Embrace: Eden no Sato no Never | 138930 | [138930-suna-no-embrace-eden-no-sato-no-never.json](./138930-suna-no-embrace-eden-no-sato-no-never.json) |
 | Sunaba | 274339 | [274339-sunaba.json](./274339-sunaba.json) |
+| Sunadokei to Kanyou Shokubutsu no Aru Fuukei | 433263 | [433263-sunadokei-to-kanyou-shokubutsu-no-aru-fuukei.json](./433263-sunadokei-to-kanyou-shokubutsu-no-aru-fuukei.json) |
 | SunAge | 21496 | [21496-sunage.json](./21496-sunage.json) |
 | SunAge: Battle for Elysium | 17750 | [17750-sunage-battle-for-elysium.json](./17750-sunage-battle-for-elysium.json) |
 | Sunbay City Stories: Tina from the Grand Auto Workshop | 400408 | [400408-sunbay-city-stories-tina-from-the-grand-auto-workshop.json](./400408-sunbay-city-stories-tina-from-the-grand-auto-workshop.json) |
@@ -39329,6 +39337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Supervive | 255078 | [255078-supervive.json](./255078-supervive.json) |
 | Supervoid | 287185 | [287185-supervoid.json](./287185-supervoid.json) |
 | SuperWeird | 353883 | [353883-superweird.json](./353883-superweird.json) |
+| SuperWonders | 433258 | [433258-superwonders.json](./433258-superwonders.json) |
 | SuperWurfels | 59577 | [59577-superwurfels.json](./59577-superwurfels.json) |
 | Superzgun | 211571 | [211571-superzgun.json](./211571-superzgun.json) |
 | Supesu | 103445 | [103445-supesu.json](./103445-supesu.json) |
