@@ -8039,6 +8039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alice's World | 303135 | [303135-alices-world.json](./303135-alices-world.json) |
 | Alice=Alice | 240565 | [240565-alice-alice.json](./240565-alice-alice.json) |
 | Alice＝Alice ＆ Bad Medicine 2 in 1 Pack for Nintendo Switch | 413715 | [413715-alice-alice-and-bad-medicine-2-in-1-pack-for-nintendo-switch.json](./413715-alice-alice-and-bad-medicine-2-in-1-pack-for-nintendo-switch.json) |
+| Alice=Null | 433022 | [433022-alice-null.json](./433022-alice-null.json) |
 | Alicemare | 26138 | [26138-alicemare.json](./26138-alicemare.json) |
 | Alicia Griffith: Lakeside Murder | 30050 | [30050-alicia-griffith-lakeside-murder.json](./30050-alicia-griffith-lakeside-murder.json) |
 | Alicia Griffith: Lakeside Murder - Collector's Edition | 246612 | [246612-alicia-griffith-lakeside-murder-collectors-edition.json](./246612-alicia-griffith-lakeside-murder-collectors-edition.json) |
@@ -9203,6 +9204,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AloneGuy | 267480 | [267480-aloneguy.json](./267480-aloneguy.json) |
 | Aloners | 168677 | [168677-aloners.json](./168677-aloners.json) |
 | Aloners Redux | 169272 | [169272-aloners-redux.json](./169272-aloners-redux.json) |
+| Along an Extremity | 433025 | [433025-along-an-extremity.json](./433025-along-an-extremity.json) |
 | Along Came a Dragonfly | 272356 | [272356-along-came-a-dragonfly.json](./272356-along-came-a-dragonfly.json) |
 | Along Came a Spider | 225345 | [225345-along-came-a-spider.json](./225345-along-came-a-spider.json) |
 | Along Came A Spider | 163364 | [163364-along-came-a-spider.json](./163364-along-came-a-spider.json) |
