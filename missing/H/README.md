@@ -3484,6 +3484,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hayate no Gotoku! Nightmare Paradise | 203996 | [203996-hayate-no-gotoku-nightmare-paradise.json](./203996-hayate-no-gotoku-nightmare-paradise.json) |
 | Hayate no Gotoku! Ojousama Produce Daisakusen Boku Iro ni Somare! | 72684 | [72684-hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare.json](./72684-hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare.json) |
 | Hayate the Battle: Hyper Real Battle Action | 350193 | [350193-hayate-the-battle-hyper-real-battle-action.json](./350193-hayate-the-battle-hyper-real-battle-action.json) |
+| Hayati: Life Simulator | 422133 | [422133-hayati-life-simulator.json](./422133-hayati-life-simulator.json) |
 | Hayato's Journey | 310652 | [310652-hayatos-journey.json](./310652-hayatos-journey.json) |
 | Hayatsubasa | 376872 | [376872-hayatsubasa.json](./376872-hayatsubasa.json) |
 | Hayauchi Super Igo | 48329 | [48329-hayauchi-super-igo.json](./48329-hayauchi-super-igo.json) |
@@ -7258,6 +7259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Shaola | 57770 | [57770-heroes-of-shaola.json](./57770-heroes-of-shaola.json) |
 | Heroes of Sokoban | 381991 | [381991-heroes-of-sokoban.json](./381991-heroes-of-sokoban.json) |
 | Heroes of Sokoban II: Monsters | 421256 | [421256-heroes-of-sokoban-ii-monsters.json](./421256-heroes-of-sokoban-ii-monsters.json) |
+| Heroes of Sokoban III: The Bard and the Druid | 421257 | [421257-heroes-of-sokoban-iii-the-bard-and-the-druid.json](./421257-heroes-of-sokoban-iii-the-bard-and-the-druid.json) |
 | Heroes of Solitairea | 294862 | [294862-heroes-of-solitairea.json](./294862-heroes-of-solitairea.json) |
 | Heroes of SoulCraft | 17770 | [17770-heroes-of-soulcraft.json](./17770-heroes-of-soulcraft.json) |
 | Heroes of Spyria | 250462 | [250462-heroes-of-spyria.json](./250462-heroes-of-spyria.json) |
@@ -11630,6 +11632,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hopshot | 331129 | [331129-hopshot.json](./331129-hopshot.json) |
 | HopSlide | 177469 | [177469-hopslide.json](./177469-hopslide.json) |
 | HopSquash! | 115806 | [115806-hopsquash.json](./115806-hopsquash.json) |
+| HopStar | 421096 | [421096-hopstar.json](./421096-hopstar.json) |
 | HopStepHotspring | 289834 | [289834-hopstephotspring.json](./289834-hopstephotspring.json) |
 | Hoptale | 369762 | [369762-hoptale.json](./369762-hoptale.json) |
 | Hoptix | 261575 | [261575-hoptix.json](./261575-hoptix.json) |
