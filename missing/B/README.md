@@ -2355,6 +2355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bang Bang Racing | 15286 | [15286-bang-bang-racing.json](./15286-bang-bang-racing.json) |
 | Bang Bang Simulations | 266288 | [266288-bang-bang-simulations.json](./266288-bang-bang-simulations.json) |
 | Bang Bang Streaming | 416970 | [416970-bang-bang-streaming.json](./416970-bang-bang-streaming.json) |
+| Bang Bang Sub | 420905 | [420905-bang-bang-sub.json](./420905-bang-bang-sub.json) |
 | Bang Bang Tank | 377921 | [377921-bang-bang-tank.json](./377921-bang-bang-tank.json) |
 | Bang Bang Tennis | 242191 | [242191-bang-bang-tennis.json](./242191-bang-bang-tennis.json) |
 | Bang Banger! Aim Trainer | 398101 | [398101-bang-banger-aim-trainer.json](./398101-bang-banger-aim-trainer.json) |
@@ -5351,6 +5352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BBOnline Remastered | 130315 | [130315-bbonline-remastered.json](./130315-bbonline-remastered.json) |
 | BBOnline the Real | 130314 | [130314-bbonline-the-real.json](./130314-bbonline-the-real.json) |
 | Bbosong | 295601 | [295601-bbosong.json](./295601-bbosong.json) |
+| BBport | 421959 | [421959-bbport.json](./421959-bbport.json) |
 | BBQ Dad | 137565 | [137565-bbq-dad.json](./137565-bbq-dad.json) |
 | BBQ Eater | 175352 | [175352-bbq-eater.json](./175352-bbq-eater.json) |
 | BBQ Master | 364029 | [364029-bbq-master.json](./364029-bbq-master.json) |
@@ -8299,6 +8301,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bhop up! | 292478 | [292478-bhop-up.json](./292478-bhop-up.json) |
 | BHU | 60309 | [60309-bhu.json](./60309-bhu.json) |
 | BHunter | 78521 | [78521-bhunter.json](./78521-bhunter.json) |
+| BHXP1 Experimental Aircraft | 421410 | [421410-bhxp1-experimental-aircraft.json](./421410-bhxp1-experimental-aircraft.json) |
 | Bi-Color | 176381 | [176381-bi-color.json](./176381-bi-color.json) |
 | Bi-Fi Roll: Action in Hollywood | 144399 | [144399-bi-fi-roll-action-in-hollywood.json](./144399-bi-fi-roll-action-in-hollywood.json) |
 | Bi-Fi Roll: Snackzone | 144398 | [144398-bi-fi-roll-snackzone.json](./144398-bi-fi-roll-snackzone.json) |
@@ -16398,6 +16401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Box: The Game | 103805 | [103805-box-the-game.json](./103805-box-the-game.json) |
 | Box's Dream | 186741 | [186741-boxs-dream.json](./186741-boxs-dream.json) |
 | Box2Glory | 110241 | [110241-box2glory.json](./110241-box2glory.json) |
+| Boxart Games | 421226 | [421226-boxart-games.json](./421226-boxart-games.json) |
 | BoxBoxBoy! | 19598 | [19598-boxboxboy.json](./19598-boxboxboy.json) |
 | Boxboy! | 15654 | [15654-boxboy.json](./15654-boxboy.json) |
 | Boxboyman | 350681 | [350681-boxboyman.json](./350681-boxboyman.json) |
@@ -18722,6 +18726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brutal Nature | 61747 | [61747-brutal-nature.json](./61747-brutal-nature.json) |
 | Brutal Orchestra | 185849 | [185849-brutal-orchestra.json](./185849-brutal-orchestra.json) |
 | Brutal Pico Race | 176608 | [176608-brutal-pico-race.json](./176608-brutal-pico-race.json) |
+| Brutal Quake Arena | 422152 | [422152-brutal-quake-arena.json](./422152-brutal-quake-arena.json) |
 | Brutal Rage | 132657 | [132657-brutal-rage.json](./132657-brutal-rage.json) |
 | Brutal Rifters | 193005 | [193005-brutal-rifters.json](./193005-brutal-rifters.json) |
 | Brutal Scales | 119704 | [119704-brutal-scales.json](./119704-brutal-scales.json) |
