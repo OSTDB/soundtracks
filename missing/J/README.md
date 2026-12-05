@@ -664,7 +664,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jamping | 102342 | [102342-jamping.json](./102342-jamping.json) |
 | Jamping Fish | 201628 | [201628-jamping-fish.json](./201628-jamping-fish.json) |
 | Jams | 340765 | [340765-jams.json](./340765-jams.json) |
-| Jamsouls | 17662 | [17662-jamsouls.json](./17662-jamsouls.json) |
 | Jamster Allstars | 333561 | [333561-jamster-allstars.json](./333561-jamster-allstars.json) |
 | Jamsterdam | 119269 | [119269-jamsterdam.json](./119269-jamsterdam.json) |
 | Jan Friend | 84230 | [84230-jan-friend.json](./84230-jan-friend.json) |
