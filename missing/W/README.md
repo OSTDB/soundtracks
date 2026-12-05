@@ -6782,6 +6782,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wings of Endless | 284586 | [284586-wings-of-endless.json](./284586-wings-of-endless.json) |
 | Wings of Fire | 418877 | [418877-wings-of-fire.json](./418877-wings-of-fire.json) |
 | Wings of Fury | 12828 | [12828-wings-of-fury.json](./12828-wings-of-fury.json) |
+| Wings of Ge.ne.sis | 430689 | [430689-wings-of-ge-ne-sis.json](./430689-wings-of-ge-ne-sis.json) |
 | Wings of Glory | 212247 | [212247-wings-of-glory.json](./212247-wings-of-glory.json) |
 | Wings of Glory | 46717 | [46717-wings-of-glory.json](./46717-wings-of-glory.json) |
 | Wings of Heroes | 273679 | [273679-wings-of-heroes.json](./273679-wings-of-heroes.json) |
@@ -10099,6 +10100,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worlds Best Freaking Card Game | 65416 | [65416-worlds-best-freaking-card-game.json](./65416-worlds-best-freaking-card-game.json) |
 | Worlds Builder | 189343 | [189343-worlds-builder.json](./189343-worlds-builder.json) |
 | Worlds Explorers | 398332 | [398332-worlds-explorers.json](./398332-worlds-explorers.json) |
+| Worlds Literally Collide | 431002 | [431002-worlds-literally-collide.json](./431002-worlds-literally-collide.json) |
 | Worlds of Aria | 211944 | [211944-worlds-of-aria.json](./211944-worlds-of-aria.json) |
 | Worlds of Billy 2 | 205831 | [205831-worlds-of-billy-2.json](./205831-worlds-of-billy-2.json) |
 | Worlds of Chaos: Invasion | 33678 | [33678-worlds-of-chaos-invasion.json](./33678-worlds-of-chaos-invasion.json) |
