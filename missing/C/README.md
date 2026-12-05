@@ -1352,6 +1352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Campus Confidential | 384175 | [384175-campus-confidential.json](./384175-campus-confidential.json) |
 | Campus Fantasy | 329338 | [329338-campus-fantasy.json](./329338-campus-fantasy.json) |
 | Campus Life | 176675 | [176675-campus-life.json](./176675-campus-life.json) |
+| Campus Love Story | 431413 | [431413-campus-love-story.json](./431413-campus-love-story.json) |
 | Campus Notes: Forget Me Not. | 33710 | [33710-campus-notes-forget-me-not.json](./33710-campus-notes-forget-me-not.json) |
 | Campus Romance 101 | 232851 | [232851-campus-romance-101.json](./232851-campus-romance-101.json) |
 | Campus Shock Night | 282172 | [282172-campus-shock-night.json](./282172-campus-shock-night.json) |
@@ -2850,6 +2851,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Homestead | 404614 | [404614-card-homestead.json](./404614-card-homestead.json) |
 | Card Hunter | 17231 | [17231-card-hunter.json](./17231-card-hunter.json) |
 | Card Killer | 158089 | [158089-card-killer.json](./158089-card-killer.json) |
+| Card King: Dragon Wars | 431549 | [431549-card-king-dragon-wars.json](./431549-card-king-dragon-wars.json) |
 | Card Linker | 333341 | [333341-card-linker.json](./333341-card-linker.json) |
 | Card Lords | 251203 | [251203-card-lords.json](./251203-card-lords.json) |
 | Card Make Arena | 414129 | [414129-card-make-arena.json](./414129-card-make-arena.json) |
@@ -6046,6 +6048,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Celeste Mario's Zap & Dash! | 255899 | [255899-celeste-marios-zap-and-dash.json](./255899-celeste-marios-zap-and-dash.json) |
 | Celeste Strawberry Jam | 235102 | [235102-celeste-strawberry-jam.json](./235102-celeste-strawberry-jam.json) |
 | Celeste Witch | 76427 | [76427-celeste-witch.json](./76427-celeste-witch.json) |
+| Celeste: Collector's Edition | 431630 | [431630-celeste-collectors-edition.json](./431630-celeste-collectors-edition.json) |
+| Celeste: Deluxe Edition | 431581 | [431581-celeste-deluxe-edition.json](./431581-celeste-deluxe-edition.json) |
 | Celeste: Into The Jungle | 353715 | [353715-celeste-into-the-jungle.json](./353715-celeste-into-the-jungle.json) |
 | Celeste: The D-Sides Pack | 281897 | [281897-celeste-the-d-sides-pack.json](./281897-celeste-the-d-sides-pack.json) |
 | Celeste.smc | 249550 | [249550-celeste-smc.json](./249550-celeste-smc.json) |
@@ -15455,6 +15459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Comrade-in-Arms | 130169 | [130169-comrade-in-arms.json](./130169-comrade-in-arms.json) |
 | Comrade, Secrets Escape! | 424625 | [424625-comrade-secrets-escape.json](./424625-comrade-secrets-escape.json) |
 | Comrades and Barons: Gates of Freedom | 152820 | [152820-comrades-and-barons-gates-of-freedom.json](./152820-comrades-and-barons-gates-of-freedom.json) |
+| Comsight | 431472 | [431472-comsight.json](./431472-comsight.json) |
 | Comune 0-41 | 400837 | [400837-comune-0-41.json](./400837-comune-0-41.json) |
 | Comuni Non Comuni | 299158 | [299158-comuni-non-comuni.json](./299158-comuni-non-comuni.json) |
 | Comunidad de Zombis | 431468 | [431468-comunidad-de-zombis.json](./431468-comunidad-de-zombis.json) |
@@ -18393,6 +18398,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coxeta | 351303 | [351303-coxeta.json](./351303-coxeta.json) |
 | Coyote | 163796 | [163796-coyote.json](./163796-coyote.json) |
 | Coyote: An Old West Vignette | 292443 | [292443-coyote-an-old-west-vignette.json](./292443-coyote-an-old-west-vignette.json) |
+| Cozee | 431393 | [431393-cozee.json](./431393-cozee.json) |
 | Cozmic Fantasy 2: Bouken Shounen Pan | 251628 | [251628-cozmic-fantasy-2-bouken-shounen-pan.json](./251628-cozmic-fantasy-2-bouken-shounen-pan.json) |
 | Cozmic Fantasy: Bouken Shounen Yuu | 251495 | [251495-cozmic-fantasy-bouken-shounen-yuu.json](./251495-cozmic-fantasy-bouken-shounen-yuu.json) |
 | Cozy | 179745 | [179745-cozy.json](./179745-cozy.json) |
