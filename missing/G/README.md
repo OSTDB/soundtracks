@@ -9248,6 +9248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Theft Auto: Liberty City 2001 | 327430 | [327430-grand-theft-auto-liberty-city-2001.json](./327430-grand-theft-auto-liberty-city-2001.json) |
 | Grand Theft Auto: Liberty City Stories | 309110 | [309110-grand-theft-auto-liberty-city-stories.json](./309110-grand-theft-auto-liberty-city-stories.json) |
 | Grand Theft Auto: Liberty City Stories | 3263 | [3263-grand-theft-auto-liberty-city-stories.json](./3263-grand-theft-auto-liberty-city-stories.json) |
+| Grand Theft Auto: Liberty City Stories / Vice City Stories | 416611 | [416611-grand-theft-auto-liberty-city-stories-vice-city-stories.json](./416611-grand-theft-auto-liberty-city-stories-vice-city-stories.json) |
 | Grand Theft Auto: London 1961 | 13233 | [13233-grand-theft-auto-london-1961.json](./13233-grand-theft-auto-london-1961.json) |
 | Grand Theft Auto: London Special Edition | 43687 | [43687-grand-theft-auto-london-special-edition.json](./43687-grand-theft-auto-london-special-edition.json) |
 | Grand Theft Auto: Misterix | 253324 | [253324-grand-theft-auto-misterix.json](./253324-grand-theft-auto-misterix.json) |
@@ -12246,6 +12247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guitar Hero III Mobile: Song Pack 1 | 265027 | [265027-guitar-hero-iii-mobile-song-pack-1.json](./265027-guitar-hero-iii-mobile-song-pack-1.json) |
 | Guitar Hero III Suicide | 310672 | [310672-guitar-hero-iii-suicide.json](./310672-guitar-hero-iii-suicide.json) |
 | Guitar Hero III: Game Hits | 360102 | [360102-guitar-hero-iii-game-hits.json](./360102-guitar-hero-iii-game-hits.json) |
+| Guitar Hero III: Legends of Rock + Guitar Hero: Aerosmith Dual Pack | 417826 | [417826-guitar-hero-iii-legends-of-rock-guitar-hero-aerosmith-dual-pack.json](./417826-guitar-hero-iii-legends-of-rock-guitar-hero-aerosmith-dual-pack.json) |
 | Guitar Hero III: ZV K-ON! 10th Anniversary - 2nd Version | 343370 | [343370-guitar-hero-iii-zv-k-on-10th-anniversary-2nd-version.json](./343370-guitar-hero-iii-zv-k-on-10th-anniversary-2nd-version.json) |
 | Guitar Hero Live | 9741 | [9741-guitar-hero-live.json](./9741-guitar-hero-live.json) |
 | Guitar Hero Live: Supreme Party Edition | 136352 | [136352-guitar-hero-live-supreme-party-edition.json](./136352-guitar-hero-live-supreme-party-edition.json) |
@@ -12293,6 +12295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GuitarFreaks V & DrumMania V | 78691 | [78691-guitarfreaks-v-and-drummania-v.json](./78691-guitarfreaks-v-and-drummania-v.json) |
 | GuitarFreaks V7 & DrumMania V7 | 383024 | [383024-guitarfreaks-v7-and-drummania-v7.json](./383024-guitarfreaks-v7-and-drummania-v7.json) |
 | GuitarFreaks V8 & DrumMania V8 | 360266 | [360266-guitarfreaks-v8-and-drummania-v8.json](./360266-guitarfreaks-v8-and-drummania-v8.json) |
+| GuitarFreaksXG2 & DrumManiaXG2 Groove to Live | 417260 | [417260-guitarfreaksxg2-and-drummaniaxg2-groove-to-live.json](./417260-guitarfreaksxg2-and-drummaniaxg2-groove-to-live.json) |
 | Guītú | 156699 | [156699-guitu.json](./156699-guitu.json) |
 | Guītú | 414118 | [414118-guitu.json](./414118-guitu.json) |
 | Guivo | 409193 | [409193-guivo.json](./409193-guivo.json) |
