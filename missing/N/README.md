@@ -2915,6 +2915,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Runners | 288831 | [288831-neon-runners.json](./288831-neon-runners.json) |
 | Neon Rush | 290554 | [290554-neon-rush.json](./290554-neon-rush.json) |
 | Neon Rush 3D Endless Speed Challenge | 402106 | [402106-neon-rush-3d-endless-speed-challenge.json](./402106-neon-rush-3d-endless-speed-challenge.json) |
+| Neon Scatter | 433250 | [433250-neon-scatter.json](./433250-neon-scatter.json) |
 | Neon Seoul: Outrun | 76933 | [76933-neon-seoul-outrun.json](./76933-neon-seoul-outrun.json) |
 | Neon Sex Dream | 231352 | [231352-neon-sex-dream.json](./231352-neon-sex-dream.json) |
 | Neon Shadow Mobile | 85679 | [85679-neon-shadow-mobile.json](./85679-neon-shadow-mobile.json) |
@@ -4547,6 +4548,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nichijou: Uchuujin | 63077 | [63077-nichijou-uchuujin.json](./63077-nichijou-uchuujin.json) |
 | Nichiyoubi ni Uchuujin ga…? | 77544 | [77544-nichiyoubi-ni-uchuujin-ga.json](./77544-nichiyoubi-ni-uchuujin-ga.json) |
 | Nicholas' Weird Adventure | 387941 | [387941-nicholas-weird-adventure.json](./387941-nicholas-weird-adventure.json) |
+| Nicholas' Weird Adventure 2 | 433295 | [433295-nicholas-weird-adventure-2.json](./433295-nicholas-weird-adventure-2.json) |
 | Nick | 29921 | [29921-nick.json](./29921-nick.json) |
 | Nick Beard: The Fedora of Destiny | 104880 | [104880-nick-beard-the-fedora-of-destiny.json](./104880-nick-beard-the-fedora-of-destiny.json) |
 | Nick Bounty: A Case of the Crabs | 219150 | [219150-nick-bounty-a-case-of-the-crabs.json](./219150-nick-bounty-a-case-of-the-crabs.json) |
