@@ -8,6 +8,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 |---|---|---|
 | W Goblins L Humans | 395230 | [395230-w-goblins-l-humans.json](./395230-w-goblins-l-humans.json) |
 | W Ring: The Double Rings | 64746 | [64746-w-ring-the-double-rings.json](./64746-w-ring-the-double-rings.json) |
+| W Wish | 430365 | [430365-w-wish.json](./430365-w-wish.json) |
 | W. L. O. Sekai Renai Kikou | 7239 | [7239-w-l-o-sekai-renai-kikou.json](./7239-w-l-o-sekai-renai-kikou.json) |
 | W. T. B. | 106436 | [106436-w-t-b.json](./106436-w-t-b.json) |
 | W.A.N.D. Project | 266782 | [266782-w-a-n-d-project.json](./266782-w-a-n-d-project.json) |
@@ -2658,6 +2659,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Watashi Dake Ireba Mondainai Yo Ne | 222066 | [222066-watashi-dake-ireba-mondainai-yo-ne.json](./222066-watashi-dake-ireba-mondainai-yo-ne.json) |
 | Watashi ga Sekai wo Sukutta Hi | 408584 | [408584-watashi-ga-sekai-wo-sukutta-hi.json](./408584-watashi-ga-sekai-wo-sukutta-hi.json) |
 | Watashi ha Joyuu ni Naritai no | 202137 | [202137-watashi-ha-joyuu-ni-naritai-no.json](./202137-watashi-ha-joyuu-ni-naritai-no.json) |
+| Watashi ha Kyou Koko de Shinimasu | 430173 | [430173-watashi-ha-kyou-koko-de-shinimasu.json](./430173-watashi-ha-kyou-koko-de-shinimasu.json) |
 | Watashi Koso ga Gakuen no Joou-sama | 296192 | [296192-watashi-koso-ga-gakuen-no-joou-sama.json](./296192-watashi-koso-ga-gakuen-no-joou-sama.json) |
 | Watashi no Arika. | 77758 | [77758-watashi-no-arika.json](./77758-watashi-no-arika.json) |
 | Watashi no Happy Manner Book | 287631 | [287631-watashi-no-happy-manner-book.json](./287631-watashi-no-happy-manner-book.json) |
