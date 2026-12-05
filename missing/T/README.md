@@ -3353,6 +3353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tea Time | 58894 | [58894-tea-time.json](./58894-tea-time.json) |
 | Tea With Embalming Fluid | 179016 | [179016-tea-with-embalming-fluid.json](./179016-tea-with-embalming-fluid.json) |
 | Tea, Please! | 347905 | [347905-tea-please.json](./347905-tea-please.json) |
+| TeaBag Slayer | 432342 | [432342-teabag-slayer.json](./432342-teabag-slayer.json) |
 | Teabat! | 153220 | [153220-teabat.json](./153220-teabat.json) |
 | Teacade | 424584 | [424584-teacade.json](./424584-teacade.json) |
 | Teach Kids Games | 339413 | [339413-teach-kids-games.json](./339413-teach-kids-games.json) |
@@ -4552,6 +4553,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tenebrum | 268458 | [268458-tenebrum.json](./268458-tenebrum.json) |
 | Tenebrum II | 429978 | [429978-tenebrum-ii.json](./429978-tenebrum-ii.json) |
 | Tenebyss | 341096 | [341096-tenebyss.json](./341096-tenebyss.json) |
+| Tenegrad | 432350 | [432350-tenegrad.json](./432350-tenegrad.json) |
 | Tenement | 279041 | [279041-tenement.json](./279041-tenement.json) |
 | Tenerezza | 92888 | [92888-tenerezza.json](./92888-tenerezza.json) |
 | Tenet | 54808 | [54808-tenet.json](./54808-tenet.json) |
@@ -10609,6 +10611,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fairly OddParents: Clash With the Anti-World | 18256 | [18256-the-fairly-oddparents-clash-with-the-anti-world.json](./18256-the-fairly-oddparents-clash-with-the-anti-world.json) |
 | The Fairly OddParents: Enter the Cleft | 18257 | [18257-the-fairly-oddparents-enter-the-cleft.json](./18257-the-fairly-oddparents-enter-the-cleft.json) |
 | The Fairly OddParents: Fairies of Fury | 325004 | [325004-the-fairly-oddparents-fairies-of-fury.json](./325004-the-fairly-oddparents-fairies-of-fury.json) |
+| The Fairly OddParents: Power Surge | 431985 | [431985-the-fairly-oddparents-power-surge.json](./431985-the-fairly-oddparents-power-surge.json) |
 | The Fairly OddParents: Shadow Showdown | 248497 | [248497-the-fairly-oddparents-shadow-showdown.json](./248497-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Shadow Showdown | 332836 | [332836-the-fairly-oddparents-shadow-showdown.json](./332836-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Shadow Showdown | 3912 | [3912-the-fairly-oddparents-shadow-showdown.json](./3912-the-fairly-oddparents-shadow-showdown.json) |
@@ -16817,6 +16820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Only One Girl 1stQ | 184049 | [184049-the-only-one-girl-1stq.json](./184049-the-only-one-girl-1stq.json) |
 | The Only Outlaw | 181811 | [181811-the-only-outlaw.json](./181811-the-only-outlaw.json) |
 | The Only Survivor: Open world | 231887 | [231887-the-only-survivor-open-world.json](./231887-the-only-survivor-open-world.json) |
+| The Only Way Out Is Through | 432377 | [432377-the-only-way-out-is-through.json](./432377-the-only-way-out-is-through.json) |
 | The Only Wise | 157977 | [157977-the-only-wise.json](./157977-the-only-wise.json) |
 | The Oogieloves: Milkshake Mayhem | 307511 | [307511-the-oogieloves-milkshake-mayhem.json](./307511-the-oogieloves-milkshake-mayhem.json) |
 | The Oort Cloud 2020 | 159923 | [159923-the-oort-cloud-2020.json](./159923-the-oort-cloud-2020.json) |
@@ -20384,6 +20388,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Terrifying Carnival of Fear | 286712 | [286712-the-terrifying-carnival-of-fear.json](./286712-the-terrifying-carnival-of-fear.json) |
 | The Territory of Egg | 242415 | [242415-the-territory-of-egg.json](./242415-the-territory-of-egg.json) |
 | The Territory of Egg 2 | 309559 | [309559-the-territory-of-egg-2.json](./309559-the-territory-of-egg-2.json) |
+| The Terror Aboard the Speedwell | 432283 | [432283-the-terror-aboard-the-speedwell.json](./432283-the-terror-aboard-the-speedwell.json) |
 | The Terror At Freddy's | 338912 | [338912-the-terror-at-freddys.json](./338912-the-terror-at-freddys.json) |
 | The Terror Room | 376491 | [376491-the-terror-room.json](./376491-the-terror-room.json) |
 | The Terrors of Trantoss | 232557 | [232557-the-terrors-of-trantoss.json](./232557-the-terrors-of-trantoss.json) |
@@ -21206,6 +21211,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Undead Lawyer | 402843 | [402843-the-undead-lawyer.json](./402843-the-undead-lawyer.json) |
 | The Under | 75708 | [75708-the-under.json](./75708-the-under.json) |
 | The Under Presents | 132208 | [132208-the-under-presents.json](./132208-the-under-presents.json) |
+| The Undercity: Last Light | 432344 | [432344-the-undercity-last-light.json](./432344-the-undercity-last-light.json) |
 | The Undercroft 12 | 177734 | [177734-the-undercroft-12.json](./177734-the-undercroft-12.json) |
 | The Underdog | 373013 | [373013-the-underdog.json](./373013-the-underdog.json) |
 | The Underdog Tycoon | 366121 | [366121-the-underdog-tycoon.json](./366121-the-underdog-tycoon.json) |
@@ -21475,6 +21481,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Vision | 401826 | [401826-the-vision.json](./401826-the-vision.json) |
 | The Vision of Escaflowne | 65406 | [65406-the-vision-of-escaflowne.json](./65406-the-vision-of-escaflowne.json) |
 | The Vision of the Ant | 186682 | [186682-the-vision-of-the-ant.json](./186682-the-vision-of-the-ant.json) |
+| The Vision Test | 431942 | [431942-the-vision-test.json](./431942-the-vision-test.json) |
+| The Vision Test 2 | 431946 | [431946-the-vision-test-2.json](./431946-the-vision-test-2.json) |
 | The Visit | 128660 | [128660-the-visit.json](./128660-the-visit.json) |
 | The Visit | 201289 | [201289-the-visit.json](./201289-the-visit.json) |
 | The Visit | 212153 | [212153-the-visit.json](./212153-the-visit.json) |
@@ -26219,6 +26227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Til Nord | 145905 | [145905-til-nord.json](./145905-til-nord.json) |
 | Tilcolity Eyes | 127390 | [127390-tilcolity-eyes.json](./127390-tilcolity-eyes.json) |
 | Tilde and the 9 Mystical Glorbos | 394834 | [394834-tilde-and-the-9-mystical-glorbos.json](./394834-tilde-and-the-9-mystical-glorbos.json) |
+| Tildown | 431959 | [431959-tildown.json](./431959-tildown.json) |
 | Tile | 30139 | [30139-tile.json](./30139-tile.json) |
 | Tile & Error | 103896 | [103896-tile-and-error.json](./103896-tile-and-error.json) |
 | Tile & Error | 413899 | [413899-tile-and-error.json](./413899-tile-and-error.json) |
