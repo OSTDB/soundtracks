@@ -3420,6 +3420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Embergarde | 14737 | [14737-embergarde.json](./14737-embergarde.json) |
 | Emberglade | 415895 | [415895-emberglade.json](./415895-emberglade.json) |
 | Emberglass | 154983 | [154983-emberglass.json](./154983-emberglass.json) |
+| Emberhall | 433112 | [433112-emberhall.json](./433112-emberhall.json) |
 | Emberhold | 379876 | [379876-emberhold.json](./379876-emberhold.json) |
 | Emberhold | 380317 | [380317-emberhold.json](./380317-emberhold.json) |
 | Emberlight | 118207 | [118207-emberlight.json](./118207-emberlight.json) |
@@ -6031,6 +6032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Khoshima | 12994 | [12994-escape-from-khoshima.json](./12994-escape-from-khoshima.json) |
 | Escape From Kiss | 348896 | [348896-escape-from-kiss.json](./348896-escape-from-kiss.json) |
 | Escape from Kyoto House | 155271 | [155271-escape-from-kyoto-house.json](./155271-escape-from-kyoto-house.json) |
+| Escape from La Plume | 433131 | [433131-escape-from-la-plume.json](./433131-escape-from-la-plume.json) |
 | Escape from Labyrinth | 121457 | [121457-escape-from-labyrinth.json](./121457-escape-from-labyrinth.json) |
 | Escape From Lava | 343051 | [343051-escape-from-lava.json](./343051-escape-from-lava.json) |
 | Escape From Lavender Island | 235991 | [235991-escape-from-lavender-island.json](./235991-escape-from-lavender-island.json) |
@@ -7235,6 +7237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ethernia | 371979 | [371979-ethernia.json](./371979-ethernia.json) |
 | EtherOrcs | 199204 | [199204-etherorcs.json](./199204-etherorcs.json) |
 | Etherrealm | 292248 | [292248-etherrealm.json](./292248-etherrealm.json) |
+| Etherskies | 433116 | [433116-etherskies.json](./433116-etherskies.json) |
 | Etherwind | 392387 | [392387-etherwind.json](./392387-etherwind.json) |
 | Ethics Empire | 374008 | [374008-ethics-empire.json](./374008-ethics-empire.json) |
 | Ethics: Journalist's Way | 113939 | [113939-ethics-journalists-way.json](./113939-ethics-journalists-way.json) |
