@@ -368,7 +368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hail the Devourer | 392600 | [392600-hail-the-devourer.json](./392600-hail-the-devourer.json) |
 | Hail to the Chimp | 7005 | [7005-hail-to-the-chimp.json](./7005-hail-to-the-chimp.json) |
 | Hail to the King | 114265 | [114265-hail-to-the-king.json](./114265-hail-to-the-king.json) |
-| Hail to the King: Deathbat | 17921 | [17921-hail-to-the-king-deathbat.json](./17921-hail-to-the-king-deathbat.json) |
 | Hailborn: UFO Stole My Egg! | 337292 | [337292-hailborn-ufo-stole-my-egg.json](./337292-hailborn-ufo-stole-my-egg.json) |
 | Hailey | 109738 | [109738-hailey.json](./109738-hailey.json) |
 | Hailey's Aesop | 303696 | [303696-haileys-aesop.json](./303696-haileys-aesop.json) |
@@ -7621,6 +7620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexanaut.io | 261027 | [261027-hexanaut-io.json](./261027-hexanaut-io.json) |
 | Hexane | 214367 | [214367-hexane.json](./214367-hexane.json) |
 | Hexanome | 110601 | [110601-hexanome.json](./110601-hexanome.json) |
+| Hexapawn | 409456 | [409456-hexapawn.json](./409456-hexapawn.json) |
 | HexaPlunge | 68806 | [68806-hexaplunge.json](./68806-hexaplunge.json) |
 | HexaPlunge 2 | 68808 | [68808-hexaplunge-2.json](./68808-hexaplunge-2.json) |
 | Hexapoda | 244427 | [244427-hexapoda.json](./244427-hexapoda.json) |
@@ -7925,8 +7925,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hi-iro no Kakera Aizou-ban: Akane-iro no Tsuioku | 45287 | [45287-hi-iro-no-kakera-aizou-ban-akane-iro-no-tsuioku.json](./45287-hi-iro-no-kakera-aizou-ban-akane-iro-no-tsuioku.json) |
 | Hi-iro no Kakera Aizou-ban: Akane-iro no Tsuioku - Limited Edition | 254439 | [254439-hi-iro-no-kakera-aizou-ban-akane-iro-no-tsuioku-limited-edition.json](./254439-hi-iro-no-kakera-aizou-ban-akane-iro-no-tsuioku-limited-edition.json) |
 | Hi-Leg Fantasy | 250188 | [250188-hi-leg-fantasy.json](./250188-hi-leg-fantasy.json) |
+| Hi-Lo | 409457 | [409457-hi-lo.json](./409457-hi-lo.json) |
 | Hi-mi-tsu | 77704 | [77704-hi-mi-tsu.json](./77704-hi-mi-tsu.json) |
 | Hi-Octane | 12434 | [12434-hi-octane.json](./12434-hi-octane.json) |
+| Hi-Q | 409458 | [409458-hi-q.json](./409458-hi-q.json) |
 | Hi-Res Brazil | 406093 | [406093-hi-res-brazil.json](./406093-hi-res-brazil.json) |
 | Hi-Res Cribbage | 66708 | [66708-hi-res-cribbage.json](./66708-hi-res-cribbage.json) |
 | Hi-Roller Battle | 72439 | [72439-hi-roller-battle.json](./72439-hi-roller-battle.json) |
@@ -12011,6 +12013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horse Park Tycoon 2 | 116445 | [116445-horse-park-tycoon-2.json](./116445-horse-park-tycoon-2.json) |
 | Horse Plinko | 357855 | [357855-horse-plinko.json](./357855-horse-plinko.json) |
 | Horse Race | 202001 | [202001-horse-race.json](./202001-horse-race.json) |
+| Horse Race | 409459 | [409459-horse-race.json](./409459-horse-race.json) |
 | Horse Race Starter | 76958 | [76958-horse-race-starter.json](./76958-horse-race-starter.json) |
 | Horse Race Tests: Life is Pain | 424799 | [424799-horse-race-tests-life-is-pain.json](./424799-horse-race-tests-life-is-pain.json) |
 | Horse Races | 315464 | [315464-horse-races.json](./315464-horse-races.json) |
@@ -13300,6 +13303,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Howrse | 152750 | [152750-howrse.json](./152750-howrse.json) |
 | Howz-it! | 109520 | [109520-howz-it.json](./109520-howz-it.json) |
 | Howzat | 262008 | [262008-howzat.json](./262008-howzat.json) |
+| Hoyau Kamuy | 411307 | [411307-hoyau-kamuy.json](./411307-hoyau-kamuy.json) |
 | Hoyeonjigi | 111251 | [111251-hoyeonjigi.json](./111251-hoyeonjigi.json) |
 | Hoyle Backgammon | 54105 | [54105-hoyle-backgammon.json](./54105-hoyle-backgammon.json) |
 | Hoyle Blackjack | 62395 | [62395-hoyle-blackjack.json](./62395-hoyle-blackjack.json) |
