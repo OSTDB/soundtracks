@@ -4086,6 +4086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enchantment: Secret Hideaway - Collector's Edition | 395948 | [395948-enchantment-secret-hideaway-collectors-edition.json](./395948-enchantment-secret-hideaway-collectors-edition.json) |
 | Enchantress | 159462 | [159462-enchantress.json](./159462-enchantress.json) |
 | Enchantress of the Sea | 322014 | [322014-enchantress-of-the-sea.json](./322014-enchantress-of-the-sea.json) |
+| Enchr.io | 422356 | [422356-enchr-io.json](./422356-enchr-io.json) |
 | Enci's Solution | 287821 | [287821-encis-solution.json](./287821-encis-solution.json) |
 | Encircled | 319977 | [319977-encircled.json](./319977-encircled.json) |
 | Enclave HD | 169240 | [169240-enclave-hd.json](./169240-enclave-hd.json) |
@@ -8827,6 +8828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Existential | 193503 | [193503-existential.json](./193503-existential.json) |
 | Existential Dilogy | 199819 | [199819-existential-dilogy.json](./199819-existential-dilogy.json) |
 | Existential Dread | 265996 | [265996-existential-dread.json](./265996-existential-dread.json) |
+| Existlist | 421205 | [421205-existlist.json](./421205-existlist.json) |
 | Exit | 21938 | [21938-exit.json](./21938-exit.json) |
 | Exit | 380337 | [380337-exit.json](./380337-exit.json) |
 | Exit 13 Gallery Escape | 291243 | [291243-exit-13-gallery-escape.json](./291243-exit-13-gallery-escape.json) |
