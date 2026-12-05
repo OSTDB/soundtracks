@@ -18023,7 +18023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow Fighters | 151562 | [151562-snow-fighters.json](./151562-snow-fighters.json) |
 | Snow Folks | 236063 | [236063-snow-folks.json](./236063-snow-folks.json) |
 | Snow Forest | 352295 | [352295-snow-forest.json](./352295-snow-forest.json) |
-| Snow Fortress | 26592 | [26592-snow-fortress.json](./26592-snow-fortress.json) |
 | Snow Fortress 2 | 258592 | [258592-snow-fortress-2.json](./258592-snow-fortress-2.json) |
 | Snow Games VR | 29782 | [29782-snow-games-vr.json](./29782-snow-games-vr.json) |
 | Snow Globe Panic | 431844 | [431844-snow-globe-panic.json](./431844-snow-globe-panic.json) |
