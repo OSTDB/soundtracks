@@ -1812,6 +1812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Canvas | 326568 | [326568-canvas.json](./326568-canvas.json) |
 | Canvas 2: Niji-iro no Sketch | 269410 | [269410-canvas-2-niji-iro-no-sketch.json](./269410-canvas-2-niji-iro-no-sketch.json) |
 | Canvas 3: Tanshoku no Pastel | 269411 | [269411-canvas-3-tanshoku-no-pastel.json](./269411-canvas-3-tanshoku-no-pastel.json) |
+| Canvas 3: Tanshoku no Pastel - Limited Edition | 430930 | [430930-canvas-3-tanshoku-no-pastel-limited-edition.json](./430930-canvas-3-tanshoku-no-pastel-limited-edition.json) |
 | Canvas Attack! | 397295 | [397295-canvas-attack.json](./397295-canvas-attack.json) |
 | Canvas City | 379938 | [379938-canvas-city.json](./379938-canvas-city.json) |
 | Canvas Colors: In the Moving City | 161156 | [161156-canvas-colors-in-the-moving-city.json](./161156-canvas-colors-in-the-moving-city.json) |
@@ -13520,6 +13521,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Col:Verse | 293830 | [293830-col-verse.json](./293830-col-verse.json) |
 | Cola | 372202 | [372202-cola.json](./372202-cola.json) |
 | Cola Riders | 308303 | [308303-cola-riders.json](./308303-cola-riders.json) |
+| Cola Skunkette: A Bit of Cleanup | 431001 | [431001-cola-skunkette-a-bit-of-cleanup.json](./431001-cola-skunkette-a-bit-of-cleanup.json) |
 | CoLab | 31943 | [31943-colab.json](./31943-colab.json) |
 | CoLane | 405666 | [405666-colane.json](./405666-colane.json) |
 | Colby | 47156 | [47156-colby.json](./47156-colby.json) |
@@ -18504,6 +18506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Night | 337709 | [337709-cozy-night.json](./337709-cozy-night.json) |
 | Cozy Offroad Simulator Together | 405571 | [405571-cozy-offroad-simulator-together.json](./405571-cozy-offroad-simulator-together.json) |
 | Cozy Organizer | 333419 | [333419-cozy-organizer.json](./333419-cozy-organizer.json) |
+| Cozy Packing | 430919 | [430919-cozy-packing.json](./430919-cozy-packing.json) |
 | Cozy Paintings | 389858 | [389858-cozy-paintings.json](./389858-cozy-paintings.json) |
 | Cozy Pets and Friends | 386544 | [386544-cozy-pets-and-friends.json](./386544-cozy-pets-and-friends.json) |
 | Cozy Places | 82176 | [82176-cozy-places.json](./82176-cozy-places.json) |
@@ -24102,6 +24105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cybo War | 99898 | [99898-cybo-war.json](./99898-cybo-war.json) |
 | Cyborg | 18748 | [18748-cyborg.json](./18748-cyborg.json) |
 | Cyborg | 36554 | [36554-cyborg.json](./36554-cyborg.json) |
+| Cyborg | 430771 | [430771-cyborg.json](./430771-cyborg.json) |
 | Cyborg 009 | 45871 | [45871-cyborg-009.json](./45871-cyborg-009.json) |
 | Cyborg 009 | 84111 | [84111-cyborg-009.json](./84111-cyborg-009.json) |
 | Cyborg Arena 2 | 368432 | [368432-cyborg-arena-2.json](./368432-cyborg-arena-2.json) |
