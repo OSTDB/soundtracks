@@ -5791,6 +5791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tetsumi Mahjong | 266004 | [266004-tetsumi-mahjong.json](./266004-tetsumi-mahjong.json) |
 | Tetsumo Party | 119554 | [119554-tetsumo-party.json](./119554-tetsumo-party.json) |
 | Tetsunasubi | 421377 | [421377-tetsunasubi.json](./421377-tetsunasubi.json) |
+| Tetsunasubi II Nasubi Hammer | 421572 | [421572-tetsunasubi-ii-nasubi-hammer.json](./421572-tetsunasubi-ii-nasubi-hammer.json) |
 | Tetsuo Gaiden | 46565 | [46565-tetsuo-gaiden.json](./46565-tetsuo-gaiden.json) |
 | Tetsuwan Atom | 186707 | [186707-tetsuwan-atom.json](./186707-tetsuwan-atom.json) |
 | Tetword | 414756 | [414756-tetword.json](./414756-tetword.json) |
@@ -15034,6 +15035,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Line Zen | 295977 | [295977-the-line-zen.json](./295977-the-line-zen.json) |
 | The Line: The Other Path | 171345 | [171345-the-line-the-other-path.json](./171345-the-line-the-other-path.json) |
 | The Linear RPG | 242870 | [242870-the-linear-rpg.json](./242870-the-linear-rpg.json) |
+| The Lines We Draw | 421067 | [421067-the-lines-we-draw.json](./421067-the-lines-we-draw.json) |
 | The Lingering: Graveyard Visit | 350804 | [350804-the-lingering-graveyard-visit.json](./350804-the-lingering-graveyard-visit.json) |
 | The Lingering: Last Customer | 336532 | [336532-the-lingering-last-customer.json](./336532-the-lingering-last-customer.json) |
 | The Links at Spanish Bay: PGA Tour 96 Championship Course | 206632 | [206632-the-links-at-spanish-bay-pga-tour-96-championship-course.json](./206632-the-links-at-spanish-bay-pga-tour-96-championship-course.json) |
@@ -15994,6 +15996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mine | 267117 | [267117-the-mine.json](./267117-the-mine.json) |
 | The Mine | 343769 | [343769-the-mine.json](./343769-the-mine.json) |
 | The Mine | 360736 | [360736-the-mine.json](./360736-the-mine.json) |
+| The Mine | 420945 | [420945-the-mine.json](./420945-the-mine.json) |
 | The Mine Room | 375528 | [375528-the-mine-room.json](./375528-the-mine-room.json) |
 | The Mine Song But It's In A Playable Doom WAD | 331156 | [331156-the-mine-song-but-its-in-a-playable-doom-wad.json](./331156-the-mine-song-but-its-in-a-playable-doom-wad.json) |
 | The Minecraft tribute game | 46077 | [46077-the-minecraft-tribute-game.json](./46077-the-minecraft-tribute-game.json) |
@@ -34675,6 +34678,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trapped In Stone | 192207 | [192207-trapped-in-stone.json](./192207-trapped-in-stone.json) |
 | Trapped in the Backrooms | 404793 | [404793-trapped-in-the-backrooms.json](./404793-trapped-in-the-backrooms.json) |
 | Trapped in the Dim Mansion | 263248 | [263248-trapped-in-the-dim-mansion.json](./263248-trapped-in-the-dim-mansion.json) |
+| Trapped in the Dollhouse | 421119 | [421119-trapped-in-the-dollhouse.json](./421119-trapped-in-the-dollhouse.json) |
 | Trapped in the Forest | 190055 | [190055-trapped-in-the-forest.json](./190055-trapped-in-the-forest.json) |
 | Trapped in the Kanal | 259538 | [259538-trapped-in-the-kanal.json](./259538-trapped-in-the-kanal.json) |
 | Trapped in The Kanal | 259706 | [259706-trapped-in-the-kanal.json](./259706-trapped-in-the-kanal.json) |
