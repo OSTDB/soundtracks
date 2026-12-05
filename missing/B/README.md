@@ -4045,7 +4045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Academy | 200206 | [200206-battle-academy.json](./200206-battle-academy.json) |
 | Battle Academy | 328037 | [328037-battle-academy.json](./328037-battle-academy.json) |
 | Battle Academy 2: Battle of Kursk | 168438 | [168438-battle-academy-2-battle-of-kursk.json](./168438-battle-academy-2-battle-of-kursk.json) |
-| Battle Academy 2: Eastern Front | 17528 | [17528-battle-academy-2-eastern-front.json](./17528-battle-academy-2-eastern-front.json) |
 | Battle Academy: Blitzkrieg France | 168439 | [168439-battle-academy-blitzkrieg-france.json](./168439-battle-academy-blitzkrieg-france.json) |
 | Battle Academy: Fortress Metz | 168440 | [168440-battle-academy-fortress-metz.json](./168440-battle-academy-fortress-metz.json) |
 | Battle Academy: Operation Husky | 168436 | [168436-battle-academy-operation-husky.json](./168436-battle-academy-operation-husky.json) |
@@ -4414,7 +4413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Lust | 152615 | [152615-battle-lust.json](./152615-battle-lust.json) |
 | Battle Mage | 236729 | [236729-battle-mage.json](./236729-battle-mage.json) |
 | Battle Mage : Card Caster | 127166 | [127166-battle-mage-card-caster.json](./127166-battle-mage-card-caster.json) |
-| Battle Mages: Sign of Darkness | 17577 | [17577-battle-mages-sign-of-darkness.json](./17577-battle-mages-sign-of-darkness.json) |
 | Battle Magi | 402899 | [402899-battle-magi.json](./402899-battle-magi.json) |
 | Battle Mania Daiginjou | 45734 | [45734-battle-mania-daiginjou.json](./45734-battle-mania-daiginjou.json) |
 | Battle Map 2 | 207995 | [207995-battle-map-2.json](./207995-battle-map-2.json) |
@@ -8874,7 +8872,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BigHardSun | 122804 | [122804-bighardsun.json](./122804-bighardsun.json) |
 | Bighead | 300592 | [300592-bighead.json](./300592-bighead.json) |
 | Bighorn Ramone | 422134 | [422134-bighorn-ramone.json](./422134-bighorn-ramone.json) |
-| Biglands: A Game Made By Kids | 17710 | [17710-biglands-a-game-made-by-kids.json](./17710-biglands-a-game-made-by-kids.json) |
 | Bigley's Revenge | 59283 | [59283-bigleys-revenge.json](./59283-bigleys-revenge.json) |
 | BigMcGee | 309202 | [309202-bigmcgee.json](./309202-bigmcgee.json) |
 | Bigroom Escape | 151727 | [151727-bigroom-escape.json](./151727-bigroom-escape.json) |
@@ -9606,7 +9603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bird and Beans | 201999 | [201999-bird-and-beans.json](./201999-bird-and-beans.json) |
 | Bird and Beast Fantasy | 195003 | [195003-bird-and-beast-fantasy.json](./195003-bird-and-beast-fantasy.json) |
 | Bird And Words: Find Word | 256149 | [256149-bird-and-words-find-word.json](./256149-bird-and-words-find-word.json) |
-| Bird Assassin | 17596 | [17596-bird-assassin.json](./17596-bird-assassin.json) |
 | Bird Bakery | 135239 | [135239-bird-bakery.json](./135239-bird-bakery.json) |
 | Bird Ball | 257378 | [257378-bird-ball.json](./257378-bird-ball.json) |
 | Bird BnB | 137971 | [137971-bird-bnb.json](./137971-bird-bnb.json) |
@@ -11740,7 +11736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blips | 320157 | [320157-blips.json](./320157-blips.json) |
 | Blipz | 189050 | [189050-blipz.json](./189050-blipz.json) |
 | Bliss | 148891 | [148891-bliss.json](./148891-bliss.json) |
-| Bliss | 17685 | [17685-bliss.json](./17685-bliss.json) |
 | Bliss | 430153 | [430153-bliss.json](./430153-bliss.json) |
 | Bliss Island | 23102 | [23102-bliss-island.json](./23102-bliss-island.json) |
 | Bliss Maze | 110658 | [110658-bliss-maze.json](./110658-bliss-maze.json) |
@@ -16977,7 +16972,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bratz: Super Babyz | 67804 | [67804-bratz-super-babyz.json](./67804-bratz-super-babyz.json) |
 | Bratz: The Movie | 248612 | [248612-bratz-the-movie.json](./248612-bratz-the-movie.json) |
 | Bratz: The Movie | 4728 | [4728-bratz-the-movie.json](./4728-bratz-the-movie.json) |
-| Bravada | 17695 | [17695-bravada.json](./17695-bravada.json) |
 | Bravado | 111273 | [111273-bravado.json](./111273-bravado.json) |
 | Brave | 216126 | [216126-brave.json](./216126-brave.json) |
 | Brave | 229231 | [229231-brave.json](./229231-brave.json) |
@@ -20743,7 +20737,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burnout Revenge | 2626 | [2626-burnout-revenge.json](./2626-burnout-revenge.json) |
 | Burnout: Championship Drag Racing | 2404 | [2404-burnout-championship-drag-racing.json](./2404-burnout-championship-drag-racing.json) |
 | Burnouts | 111640 | [111640-burnouts.json](./111640-burnouts.json) |
-| Burnstar | 17747 | [17747-burnstar.json](./17747-burnstar.json) |
 | Burnstation | 405338 | [405338-burnstation.json](./405338-burnstation.json) |
 | Burnt | 273137 | [273137-burnt.json](./273137-burnt.json) |
 | Burnt Ashes | 151454 | [151454-burnt-ashes.json](./151454-burnt-ashes.json) |
