@@ -12762,6 +12762,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Idolmaster: Shiny Colors - Itsuka Kaze ga Yamu Sono Hi made | 415460 | [415460-the-idolmaster-shiny-colors-itsuka-kaze-ga-yamu-sono-hi-made.json](./415460-the-idolmaster-shiny-colors-itsuka-kaze-ga-yamu-sono-hi-made.json) |
 | The Idolmaster: Shiny Colors - Moshimo, L'Antica ja Nakattara | 420792 | [420792-the-idolmaster-shiny-colors-moshimo-lantica-ja-nakattara.json](./420792-the-idolmaster-shiny-colors-moshimo-lantica-ja-nakattara.json) |
 | The Idolmaster: Shiny Colors - Song for Prism | 248115 | [248115-the-idolmaster-shiny-colors-song-for-prism.json](./248115-the-idolmaster-shiny-colors-song-for-prism.json) |
+| The Idolmaster: Shiny Colors - Song for Prism: Amiawai | 429228 | [429228-the-idolmaster-shiny-colors-song-for-prism-amiawai.json](./429228-the-idolmaster-shiny-colors-song-for-prism-amiawai.json) |
 | The Idolmaster: Shiny Colors - Song for Prism: Honjitsu Haishin! Illumine Renaigaku Josetsu | 413515 | [413515-the-idolmaster-shiny-colors-song-for-prism-honjitsu-haishin-illumine-renaigaku-josetsu.json](./413515-the-idolmaster-shiny-colors-song-for-prism-honjitsu-haishin-illumine-renaigaku-josetsu.json) |
 | The Idolmaster: Shiny Colors - Tomarikaze no Haru-tachi ha | 430347 | [430347-the-idolmaster-shiny-colors-tomarikaze-no-haru-tachi-ha.json](./430347-the-idolmaster-shiny-colors-tomarikaze-no-haru-tachi-ha.json) |
 | The Idolmaster: Shiny Colors - With Open() | 413755 | [413755-the-idolmaster-shiny-colors-with-open.json](./413755-the-idolmaster-shiny-colors-with-open.json) |
@@ -14210,6 +14211,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Station: Baku | 422426 | [422426-the-last-station-baku.json](./422426-the-last-station-baku.json) |
 | The Last Stop | 290001 | [290001-the-last-stop.json](./290001-the-last-stop.json) |
 | The Last Story | 4966 | [4966-the-last-story.json](./4966-the-last-story.json) |
+| The Last Story: Limited Edition | 427423 | [427423-the-last-story-limited-edition.json](./427423-the-last-story-limited-edition.json) |
 | The Last Strand | 318621 | [318621-the-last-strand.json](./318621-the-last-strand.json) |
 | The last strategist | 74641 | [74641-the-last-strategist.json](./74641-the-last-strategist.json) |
 | The Last Summer | 367078 | [367078-the-last-summer.json](./367078-the-last-summer.json) |
@@ -31846,6 +31848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Story: Retro Roundup! | 404006 | [404006-toy-story-retro-roundup.json](./404006-toy-story-retro-roundup.json) |
 | Toy Story: Retro Roundup! + Toy Story 3: Complete Edition Double Pack | 404114 | [404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json](./404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json) |
 | Toy Story: Smash It! | 98638 | [98638-toy-story-smash-it.json](./98638-toy-story-smash-it.json) |
+| Toy Stunt Bike | 428705 | [428705-toy-stunt-bike.json](./428705-toy-stunt-bike.json) |
 | Toy Stunt Bike 2 | 65396 | [65396-toy-stunt-bike-2.json](./65396-toy-stunt-bike-2.json) |
 | Toy Stunt Bike: Tiptop's Trials | 106979 | [106979-toy-stunt-bike-tiptops-trials.json](./106979-toy-stunt-bike-tiptops-trials.json) |
 | Toy Stunt Bike: Tiptop's Trials | 108249 | [108249-toy-stunt-bike-tiptops-trials.json](./108249-toy-stunt-bike-tiptops-trials.json) |
