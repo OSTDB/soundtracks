@@ -10416,6 +10416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plague of Days | 118322 | [118322-plague-of-days.json](./118322-plague-of-days.json) |
 | Plague of the Moon | 254269 | [254269-plague-of-the-moon.json](./254269-plague-of-the-moon.json) |
 | Plague of Yamorn | 237230 | [237230-plague-of-yamorn.json](./237230-plague-of-yamorn.json) |
+| Plague Planet | 429556 | [429556-plague-planet.json](./429556-plague-planet.json) |
 | Plague Road | 180338 | [180338-plague-road.json](./180338-plague-road.json) |
 | Plague Squad | 113873 | [113873-plague-squad.json](./113873-plague-squad.json) |
 | Plague Universe | 246884 | [246884-plague-universe.json](./246884-plague-universe.json) |
@@ -12373,6 +12374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poke646: Anniversary Edition | 136386 | [136386-poke646-anniversary-edition.json](./136386-poke646-anniversary-edition.json) |
 | Poke646: Vendetta | 217567 | [217567-poke646-vendetta.json](./217567-poke646-vendetta.json) |
 | PokéBonk | 424141 | [424141-pokebonk.json](./424141-pokebonk.json) |
+| Pokeborne | 428706 | [428706-pokeborne.json](./428706-pokeborne.json) |
 | Pokechill | 390153 | [390153-pokechill.json](./390153-pokechill.json) |
 | PokéClicker | 191508 | [191508-pokeclicker.json](./191508-pokeclicker.json) |
 | Pokecolo | 269069 | [269069-pokecolo.json](./269069-pokecolo.json) |
@@ -14161,7 +14163,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polymega Collection Vol. 14: Astyanax | 380380 | [380380-polymega-collection-vol-14-astyanax.json](./380380-polymega-collection-vol-14-astyanax.json) |
 | Polymega Collection Vol. 15: Body Harvest | 380381 | [380381-polymega-collection-vol-15-body-harvest.json](./380381-polymega-collection-vol-15-body-harvest.json) |
 | Polymega Collection Vol. 16: A Boy and His Blob | 380382 | [380382-polymega-collection-vol-16-a-boy-and-his-blob.json](./380382-polymega-collection-vol-16-a-boy-and-his-blob.json) |
+| Polymega Collection Vol. 19: Batsugun | 429504 | [429504-polymega-collection-vol-19-batsugun.json](./429504-polymega-collection-vol-19-batsugun.json) |
 | Polymega Collection Vol. 2: Karate Champ | 324512 | [324512-polymega-collection-vol-2-karate-champ.json](./324512-polymega-collection-vol-2-karate-champ.json) |
+| Polymega Collection Vol. 20: Truxton | 429505 | [429505-polymega-collection-vol-20-truxton.json](./429505-polymega-collection-vol-20-truxton.json) |
+| Polymega Collection Vol. 21: FixEight | 429506 | [429506-polymega-collection-vol-21-fixeight.json](./429506-polymega-collection-vol-21-fixeight.json) |
 | Polymega Collection Vol. 23: City Connection | 429508 | [429508-polymega-collection-vol-23-city-connection.json](./429508-polymega-collection-vol-23-city-connection.json) |
 | Polymega Collection Vol. 3: Tiger-Heli | 331642 | [331642-polymega-collection-vol-3-tiger-heli.json](./331642-polymega-collection-vol-3-tiger-heli.json) |
 | Polymega Collection Vol. 4: Drift Out | 331644 | [331644-polymega-collection-vol-4-drift-out.json](./331644-polymega-collection-vol-4-drift-out.json) |
