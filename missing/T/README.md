@@ -5159,7 +5159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terraform Inc | 169030 | [169030-terraform-inc.json](./169030-terraform-inc.json) |
 | Terraforma | 238605 | [238605-terraforma.json](./238605-terraforma.json) |
 | Terraformental | 360919 | [360919-terraformental.json](./360919-terraformental.json) |
-| Terraformer Expedition to Mars | 17352 | [17352-terraformer-expedition-to-mars.json](./17352-terraformer-expedition-to-mars.json) |
 | Terraformers & Moonshine Inc.: Mars and Moon Bundle | 273006 | [273006-terraformers-and-moonshine-inc-mars-and-moon-bundle.json](./273006-terraformers-and-moonshine-inc-mars-and-moon-bundle.json) |
 | Terraformers + Starward Rogue: Mechs and Colonizers Bundle | 292614 | [292614-terraformers-starward-rogue-mechs-and-colonizers-bundle.json](./292614-terraformers-starward-rogue-mechs-and-colonizers-bundle.json) |
 | Terraformers + Starward Rogue: Mechs and Colonizers Deluxe Bundle | 292616 | [292616-terraformers-starward-rogue-mechs-and-colonizers-deluxe-bundle.json](./292616-terraformers-starward-rogue-mechs-and-colonizers-deluxe-bundle.json) |
@@ -5392,7 +5391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tesera | 353756 | [353756-tesera.json](./353756-tesera.json) |
 | Tesla Asteroids | 178643 | [178643-tesla-asteroids.json](./178643-tesla-asteroids.json) |
 | Tesla Boy: Robot Time Traveller | 241826 | [241826-tesla-boy-robot-time-traveller.json](./241826-tesla-boy-robot-time-traveller.json) |
-| Tesla Breaks the World! | 17652 | [17652-tesla-breaks-the-world.json](./17652-tesla-breaks-the-world.json) |
 | Tesla Effect: A Tex Murphy Adventure | 5542 | [5542-tesla-effect-a-tex-murphy-adventure.json](./5542-tesla-effect-a-tex-murphy-adventure.json) |
 | Tesla Legacy | 209190 | [209190-tesla-legacy.json](./209190-tesla-legacy.json) |
 | Tesla Motors Simulator | 182954 | [182954-tesla-motors-simulator.json](./182954-tesla-motors-simulator.json) |
@@ -10828,7 +10826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Feud: Wild West Tactics | 36335 | [36335-the-feud-wild-west-tactics.json](./36335-the-feud-wild-west-tactics.json) |
 | The Feudal | 251879 | [251879-the-feudal.json](./251879-the-feudal.json) |
 | The Fever | 141745 | [141745-the-fever.json](./141745-the-fever.json) |
-| The Few | 17385 | [17385-the-few.json](./17385-the-few.json) |
 | The Few | 211932 | [211932-the-few.json](./211932-the-few.json) |
 | The Few | 407334 | [407334-the-few.json](./407334-the-few.json) |
 | The Fey Lands | 109107 | [109107-the-fey-lands.json](./109107-the-fey-lands.json) |
@@ -10854,7 +10851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fifth Ark | 175701 | [175701-the-fifth-ark.json](./175701-the-fifth-ark.json) |
 | The Fifth Axis | 13278 | [13278-the-fifth-axis.json](./13278-the-fifth-axis.json) |
 | The Fifth Bell | 370770 | [370770-the-fifth-bell.json](./370770-the-fifth-bell.json) |
-| The Fifth Day | 17599 | [17599-the-fifth-day.json](./17599-the-fifth-day.json) |
 | The Fifth Disciple | 73185 | [73185-the-fifth-disciple.json](./73185-the-fifth-disciple.json) |
 | The Fifth Element | 50805 | [50805-the-fifth-element.json](./50805-the-fifth-element.json) |
 | The Fifth Expedition | 33260 | [33260-the-fifth-expedition.json](./33260-the-fifth-expedition.json) |
@@ -20358,7 +20354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Tenth Minute | 400243 | [400243-the-tenth-minute.json](./400243-the-tenth-minute.json) |
 | The Terminal | 176818 | [176818-the-terminal.json](./176818-the-terminal.json) |
 | The Terminal 1 | 103731 | [103731-the-terminal-1.json](./103731-the-terminal-1.json) |
-| The Terminal 2 | 17635 | [17635-the-terminal-2.json](./17635-the-terminal-2.json) |
 | The Termination | 167344 | [167344-the-termination.json](./167344-the-termination.json) |
 | The Terminator | 198940 | [198940-the-terminator.json](./198940-the-terminator.json) |
 | The Terminator | 234211 | [234211-the-terminator.json](./234211-the-terminator.json) |
@@ -26602,7 +26597,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time of Ashes | 220521 | [220521-time-of-ashes.json](./220521-time-of-ashes.json) |
 | Time of Defiance | 24258 | [24258-time-of-defiance.json](./24258-time-of-defiance.json) |
 | Time of Dragons | 17029 | [17029-time-of-dragons.json](./17029-time-of-dragons.json) |
-| Time of Fury | 17486 | [17486-time-of-fury.json](./17486-time-of-fury.json) |
 | Time of Heroes | 341087 | [341087-time-of-heroes.json](./341087-time-of-heroes.json) |
 | Time of Heroes | 341375 | [341375-time-of-heroes.json](./341375-time-of-heroes.json) |
 | Time of Piracy | 158882 | [158882-time-of-piracy.json](./158882-time-of-piracy.json) |
@@ -27852,7 +27846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | To Duel List | 151704 | [151704-to-duel-list.json](./151704-to-duel-list.json) |
 | To Dust | 259824 | [259824-to-dust.json](./259824-to-dust.json) |
 | To Eat A God | 326143 | [326143-to-eat-a-god.json](./326143-to-eat-a-god.json) |
-| To End All Wars | 17608 | [17608-to-end-all-wars.json](./17608-to-end-all-wars.json) |
 | To End All Wars: Breaking the Deadlock | 171955 | [171955-to-end-all-wars-breaking-the-deadlock.json](./171955-to-end-all-wars-breaking-the-deadlock.json) |
 | To Eternity | 219639 | [219639-to-eternity.json](./219639-to-eternity.json) |
 | To Farm Lands | 361353 | [361353-to-farm-lands.json](./361353-to-farm-lands.json) |
@@ -28073,7 +28066,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toast Shooter | 260199 | [260199-toast-shooter.json](./260199-toast-shooter.json) |
 | Toast the Chicken: Hard Puzzle Game Unique Brain Teaser | 232534 | [232534-toast-the-chicken-hard-puzzle-game-unique-brain-teaser.json](./232534-toast-the-chicken-hard-puzzle-game-unique-brain-teaser.json) |
 | Toast the Ghost | 220146 | [220146-toast-the-ghost.json](./220146-toast-the-ghost.json) |
-| Toast Time | 17708 | [17708-toast-time.json](./17708-toast-time.json) |
 | Toast Time: Smash Up! | 112079 | [112079-toast-time-smash-up.json](./112079-toast-time-smash-up.json) |
 | Toast! | 23987 | [23987-toast.json](./23987-toast.json) |
 | Toasted! | 188101 | [188101-toasted.json](./188101-toasted.json) |
@@ -31681,7 +31673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Town With No Name | 69874 | [69874-town-with-no-name.json](./69874-town-with-no-name.json) |
 | Town's Tale with Ebichu | 208098 | [208098-towns-tale-with-ebichu.json](./208098-towns-tale-with-ebichu.json) |
 | Townbox | 347829 | [347829-townbox.json](./347829-townbox.json) |
-| TownCraft | 17319 | [17319-towncraft.json](./17319-towncraft.json) |
 | Towne of Gringle | 319178 | [319178-towne-of-gringle.json](./319178-towne-of-gringle.json) |
 | Townframe | 199128 | [199128-townframe.json](./199128-townframe.json) |
 | Townkins | 103524 | [103524-townkins.json](./103524-townkins.json) |
@@ -36077,7 +36068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tristia: Legacy | 231522 | [231522-tristia-legacy.json](./231522-tristia-legacy.json) |
 | Tristia: Restore | 232642 | [232642-tristia-restore.json](./232642-tristia-restore.json) |
 | Tristone | 112314 | [112314-tristone.json](./112314-tristone.json) |
-| Tristoy | 17443 | [17443-tristoy.json](./17443-tristoy.json) |
 | Triteckka: The pure shooter | 109842 | [109842-triteckka-the-pure-shooter.json](./109842-triteckka-the-pure-shooter.json) |
 | Tritime Space | 310718 | [310718-tritime-space.json](./310718-tritime-space.json) |
 | Tritium | 132897 | [132897-tritium.json](./132897-tritium.json) |
@@ -36831,7 +36821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truem | 427716 | [427716-truem.json](./427716-truem.json) |
 | Truer than You | 223316 | [223316-truer-than-you.json](./223316-truer-than-you.json) |
 | Truffle Hogs | 159651 | [159651-truffle-hogs.json](./159651-truffle-hogs.json) |
-| Truffle Saga | 17416 | [17416-truffle-saga.json](./17416-truffle-saga.json) |
 | Truffle: Classic | 186509 | [186509-truffle-classic.json](./186509-truffle-classic.json) |
 | Trulon | 197766 | [197766-trulon.json](./197766-trulon.json) |
 | Trulon: The Shadow Engine | 20344 | [20344-trulon-the-shadow-engine.json](./20344-trulon-the-shadow-engine.json) |
