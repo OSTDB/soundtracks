@@ -11830,6 +11830,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blizzard Blowout 64 | 177563 | [177563-blizzard-blowout-64.json](./177563-blizzard-blowout-64.json) |
 | Blizzard of Faith & Revenge | 142928 | [142928-blizzard-of-faith-and-revenge.json](./142928-blizzard-of-faith-and-revenge.json) |
 | Blizzard Pass | 93400 | [93400-blizzard-pass.json](./93400-blizzard-pass.json) |
+| Blizzard RTS Battle Chest | 418875 | [418875-blizzard-rts-battle-chest.json](./418875-blizzard-rts-battle-chest.json) |
 | Blizzard World | 175276 | [175276-blizzard-world.json](./175276-blizzard-world.json) |
 | Blkjac | 409103 | [409103-blkjac.json](./409103-blkjac.json) |
 | Blkjak | 409104 | [409104-blkjak.json](./409104-blkjak.json) |
@@ -15562,6 +15563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Borussia Dortmund Club Football 2005 | 267893 | [267893-borussia-dortmund-club-football-2005.json](./267893-borussia-dortmund-club-football-2005.json) |
 | Borzoi | 333839 | [333839-borzoi.json](./333839-borzoi.json) |
 | Borzoi Adventure | 284783 | [284783-borzoi-adventure.json](./284783-borzoi-adventure.json) |
+| Borzork | 418939 | [418939-borzork.json](./418939-borzork.json) |
 | Bos Wars | 153760 | [153760-bos-wars.json](./153760-bos-wars.json) |
 | Bosch's Damnation | 36095 | [36095-boschs-damnation.json](./36095-boschs-damnation.json) |
 | Bosconian '87 | 13425 | [13425-bosconian-87.json](./13425-bosconian-87.json) |
