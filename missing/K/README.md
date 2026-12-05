@@ -2457,6 +2457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kibu | 252779 | [252779-kibu.json](./252779-kibu.json) |
 | Kibus Moon Rock | 357146 | [357146-kibus-moon-rock.json](./357146-kibus-moon-rock.json) |
 | Kichi Guy | 393482 | [393482-kichi-guy.json](./393482-kichi-guy.json) |
+| Kichigai Fuusen: Crazy Baloon | 422799 | [422799-kichigai-fuusen-crazy-baloon.json](./422799-kichigai-fuusen-crazy-baloon.json) |
 | Kichiku Megane | 142451 | [142451-kichiku-megane.json](./142451-kichiku-megane.json) |
 | Kichikuou Rance | 132645 | [132645-kichikuou-rance.json](./132645-kichikuou-rance.json) |
 | Kick & Fennick | 24534 | [24534-kick-and-fennick.json](./24534-kick-and-fennick.json) |
@@ -5858,6 +5859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KoiGig: Devil x Angel | 202373 | [202373-koigig-devil-x-angel.json](./202373-koigig-devil-x-angel.json) |
 | Koigoromo: Mazu ha Kore Kite! | 412256 | [412256-koigoromo-mazu-ha-kore-kite.json](./412256-koigoromo-mazu-ha-kore-kite.json) |
 | Koihana Bakumeiroku | 229034 | [229034-koihana-bakumeiroku.json](./229034-koihana-bakumeiroku.json) |
+| Koiharu Adolescence | 422796 | [422796-koiharu-adolescence.json](./422796-koiharu-adolescence.json) |
 | Koihime Enbu | 13198 | [13198-koihime-enbu.json](./13198-koihime-enbu.json) |
 | Koihime Enbu RyoRaiRai | 104257 | [104257-koihime-enbu-ryorairai.json](./104257-koihime-enbu-ryorairai.json) |
 | Koihime Enbu RyoRaiRai Version 3 | 146203 | [146203-koihime-enbu-ryorairai-version-3.json](./146203-koihime-enbu-ryorairai-version-3.json) |
