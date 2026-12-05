@@ -2944,6 +2944,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gekirido | 40327 | [40327-gekirido.json](./40327-gekirido.json) |
 | Gekirin | 137349 | [137349-gekirin.json](./137349-gekirin.json) |
 | Gekirindan | 39973 | [39973-gekirindan.json](./39973-gekirindan.json) |
+| Gekisen! Minami Taiheiyou | 423346 | [423346-gekisen-minami-taiheiyou.json](./423346-gekisen-minami-taiheiyou.json) |
 | Gekisou Sentai Carranger: Tatakae! Hiragana Racer | 76905 | [76905-gekisou-sentai-carranger-tatakae-hiragana-racer.json](./76905-gekisou-sentai-carranger-tatakae-hiragana-racer.json) |
 | Gekisou Sentai Carranger: Zenkai! Racer Senshi | 3285 | [3285-gekisou-sentai-carranger-zenkai-racer-senshi.json](./3285-gekisou-sentai-carranger-zenkai-racer-senshi.json) |
 | Gekisou TomaRunner | 70665 | [70665-gekisou-tomarunner.json](./70665-gekisou-tomarunner.json) |
