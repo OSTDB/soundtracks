@@ -5459,6 +5459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Be-Bop High School: Koukousei Gokuraku Densetsu | 48546 | [48546-be-bop-high-school-koukousei-gokuraku-densetsu.json](./48546-be-bop-high-school-koukousei-gokuraku-densetsu.json) |
 | Be-Yond: Kurodaishou ni Mirareteru | 256643 | [256643-be-yond-kurodaishou-ni-mirareteru.json](./256643-be-yond-kurodaishou-ni-mirareteru.json) |
 | Be: Twin | 155712 | [155712-be-twin.json](./155712-be-twin.json) |
+| BE@RBRICK Heroes | 432284 | [432284-be-rbrick-heroes.json](./432284-be-rbrick-heroes.json) |
 | Be4-Ver-1 | 364363 | [364363-be4-ver-1.json](./364363-be4-ver-1.json) |
 | Beach anime day | 130238 | [130238-beach-anime-day.json](./130238-beach-anime-day.json) |
 | Beach Badminton | 241710 | [241710-beach-badminton.json](./241710-beach-badminton.json) |
@@ -5928,6 +5929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beat Breaker | 27401 | [27401-beat-breaker.json](./27401-beat-breaker.json) |
 | Beat Bricks | 243605 | [243605-beat-bricks.json](./243605-beat-bricks.json) |
 | Beat Bros | 52633 | [52633-beat-bros.json](./52633-beat-bros.json) |
+| Beat Brush: Draw Music | 432348 | [432348-beat-brush-draw-music.json](./432348-beat-brush-draw-music.json) |
 | Beat Bulwark | 351179 | [351179-beat-bulwark.json](./351179-beat-bulwark.json) |
 | Beat Champion | 109847 | [109847-beat-champion.json](./109847-beat-champion.json) |
 | Beat Craft | 320151 | [320151-beat-craft.json](./320151-beat-craft.json) |
