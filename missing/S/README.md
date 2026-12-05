@@ -551,7 +551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Safe Zone | 412608 | [412608-safe-zone.json](./412608-safe-zone.json) |
 | Safebreaker | 296373 | [296373-safebreaker.json](./296373-safebreaker.json) |
 | Safebuster | 145223 | [145223-safebuster.json](./145223-safebuster.json) |
-| Safecracker | 24002 | [24002-safecracker.json](./24002-safecracker.json) |
 | Safecracker | 326988 | [326988-safecracker.json](./326988-safecracker.json) |
 | Safecracker | 94850 | [94850-safecracker.json](./94850-safecracker.json) |
 | Safecracker: The Ultimate Puzzle Adventure | 5135 | [5135-safecracker-the-ultimate-puzzle-adventure.json](./5135-safecracker-the-ultimate-puzzle-adventure.json) |
@@ -1212,7 +1211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sally's House | 331063 | [331063-sallys-house.json](./331063-sallys-house.json) |
 | Sally's Law | 24197 | [24197-sallys-law.json](./24197-sallys-law.json) |
 | Sally's Quick Clips | 53574 | [53574-sallys-quick-clips.json](./53574-sallys-quick-clips.json) |
-| Sally's Salon | 24328 | [24328-sallys-salon.json](./24328-sallys-salon.json) |
 | Sally's Salon | 315369 | [315369-sallys-salon.json](./315369-sallys-salon.json) |
 | Sally's Salon: Beauty Secrets | 177061 | [177061-sallys-salon-beauty-secrets.json](./177061-sallys-salon-beauty-secrets.json) |
 | Sally's Salon: Kiss & Make-Up 💋 | 104453 | [104453-sallys-salon-kiss-and-make-up.json](./104453-sallys-salon-kiss-and-make-up.json) |
@@ -6598,7 +6596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sentinel: Mars Defense | 63201 | [63201-sentinel-mars-defense.json](./63201-sentinel-mars-defense.json) |
 | Sentinel: Stones of Disruption | 267797 | [267797-sentinel-stones-of-disruption.json](./267797-sentinel-stones-of-disruption.json) |
 | Sentinels | 258334 | [258334-sentinels.json](./258334-sentinels.json) |
-| Sentinels | 27293 | [27293-sentinels.json](./27293-sentinels.json) |
 | Sentinels Inc. | 279255 | [279255-sentinels-inc.json](./279255-sentinels-inc.json) |
 | Sentinels of Earth-Prime | 244019 | [244019-sentinels-of-earth-prime.json](./244019-sentinels-of-earth-prime.json) |
 | Sentinels of Earth-Prime: Magical Mysteries Mini-Pack | 273672 | [273672-sentinels-of-earth-prime-magical-mysteries-mini-pack.json](./273672-sentinels-of-earth-prime-magical-mysteries-mini-pack.json) |
@@ -6632,7 +6629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sentry City | 197082 | [197082-sentry-city.json](./197082-sentry-city.json) |
 | Sentry Knight | 416915 | [416915-sentry-knight.json](./416915-sentry-knight.json) |
 | Sentry Knight 2 | 102032 | [102032-sentry-knight-2.json](./102032-sentry-knight-2.json) |
-| Sentry Knight Tactics | 24824 | [24824-sentry-knight-tactics.json](./24824-sentry-knight-tactics.json) |
 | Sentry Knight: Conquest | 416916 | [416916-sentry-knight-conquest.json](./416916-sentry-knight-conquest.json) |
 | Sentry Paragon | 238921 | [238921-sentry-paragon.json](./238921-sentry-paragon.json) |
 | Sentry System | 303956 | [303956-sentry-system.json](./303956-sentry-system.json) |
@@ -8233,7 +8229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadows of Her Past | 86648 | [86648-shadows-of-her-past.json](./86648-shadows-of-her-past.json) |
 | Shadows of Imalor | 420077 | [420077-shadows-of-imalor.json](./420077-shadows-of-imalor.json) |
 | Shadows of Kepler | 125390 | [125390-shadows-of-kepler.json](./125390-shadows-of-kepler.json) |
-| Shadows of Kurgansk | 26581 | [26581-shadows-of-kurgansk.json](./26581-shadows-of-kurgansk.json) |
 | Shadows of Larth | 121884 | [121884-shadows-of-larth.json](./121884-shadows-of-larth.json) |
 | Shadows of Memory Ll | 348912 | [348912-shadows-of-memory-ll.json](./348912-shadows-of-memory-ll.json) |
 | Shadows of Midnight: They Watch Me Sleep | 347366 | [347366-shadows-of-midnight-they-watch-me-sleep.json](./347366-shadows-of-midnight-they-watch-me-sleep.json) |
@@ -10219,7 +10214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ship Simulator Extremes: Sigita Pack | 10829 | [10829-ship-simulator-extremes-sigita-pack.json](./10829-ship-simulator-extremes-sigita-pack.json) |
 | Ship Simulator Professional | 78080 | [78080-ship-simulator-professional.json](./78080-ship-simulator-professional.json) |
 | Ship Simulator Realistic | 173056 | [173056-ship-simulator-realistic.json](./173056-ship-simulator-realistic.json) |
-| Ship Simulator: Maritime Search and Rescue | 27185 | [27185-ship-simulator-maritime-search-and-rescue.json](./27185-ship-simulator-maritime-search-and-rescue.json) |
 | Ship Smash | 264216 | [264216-ship-smash.json](./264216-ship-smash.json) |
 | Ship Surveyor Through the Ages: VR | 170324 | [170324-ship-surveyor-through-the-ages-vr.json](./170324-ship-surveyor-through-the-ages-vr.json) |
 | Ship Tycoon | 106829 | [106829-ship-tycoon.json](./106829-ship-tycoon.json) |
@@ -14777,7 +14771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sky Kid: Enhanced | 355605 | [355605-sky-kid-enhanced.json](./355605-sky-kid-enhanced.json) |
 | Sky Kingdoms | 54366 | [54366-sky-kingdoms.json](./54366-sky-kingdoms.json) |
 | Sky Kingdoms - Castle Siege | 100747 | [100747-sky-kingdoms-castle-siege.json](./100747-sky-kingdoms-castle-siege.json) |
-| Sky Knights | 26633 | [26633-sky-knights.json](./26633-sky-knights.json) |
 | Sky Labyrinth | 114922 | [114922-sky-labyrinth.json](./114922-sky-labyrinth.json) |
 | Sky Lance | 418135 | [418135-sky-lance.json](./418135-sky-lance.json) |
 | Sky Lancer | 23933 | [23933-sky-lancer.json](./23933-sky-lancer.json) |
@@ -15076,7 +15069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skylost | 201710 | [201710-skylost.json](./201710-skylost.json) |
 | SkyMatch | 277136 | [277136-skymatch.json](./277136-skymatch.json) |
 | Skymote | 417612 | [417612-skymote.json](./417612-skymote.json) |
-| Skynet Rising : Portal to the Past | 25738 | [25738-skynet-rising-portal-to-the-past.json](./25738-skynet-rising-portal-to-the-past.json) |
 | Skynet Simulator | 177429 | [177429-skynet-simulator.json](./177429-skynet-simulator.json) |
 | SkyNuggets | 304553 | [304553-skynuggets.json](./304553-skynuggets.json) |
 | SkyOfSteel | 177017 | [177017-skyofsteel.json](./177017-skyofsteel.json) |
@@ -17101,7 +17093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smoots Summer Games | 120795 | [120795-smoots-summer-games.json](./120795-smoots-summer-games.json) |
 | Smoots Summer Games II | 324054 | [324054-smoots-summer-games-ii.json](./324054-smoots-summer-games-ii.json) |
 | Smoots Tennis Survival Zombie | 30269 | [30269-smoots-tennis-survival-zombie.json](./30269-smoots-tennis-survival-zombie.json) |
-| Smoots World Cup Tennis | 24720 | [24720-smoots-world-cup-tennis.json](./24720-smoots-world-cup-tennis.json) |
 | Smoq Games 25 | 396361 | [396361-smoq-games-25.json](./396361-smoq-games-25.json) |
 | Smorca | 363627 | [363627-smorca.json](./363627-smorca.json) |
 | Smorgasbord Earth | 297419 | [297419-smorgasbord-earth.json](./297419-smorgasbord-earth.json) |
@@ -18210,7 +18201,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowlike | 409290 | [409290-snowlike.json](./409290-snowlike.json) |
 | Snowlord | 273264 | [273264-snowlord.json](./273264-snowlord.json) |
 | Snowmageddon | 314174 | [314174-snowmageddon.json](./314174-snowmageddon.json) |
-| Snowman | 25012 | [25012-snowman.json](./25012-snowman.json) |
 | Snowman | 85686 | [85686-snowman.json](./85686-snowman.json) |
 | Snowman Adventure | 186265 | [186265-snowman-adventure.json](./186265-snowman-adventure.json) |
 | Snowman Arena | 184236 | [184236-snowman-arena.json](./184236-snowman-arena.json) |
@@ -19513,7 +19503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitude: Escape of Head | 102939 | [102939-solitude-escape-of-head.json](./102939-solitude-escape-of-head.json) |
 | Solitude: UTSS-4005 | 407608 | [407608-solitude-utss-4005.json](./407608-solitude-utss-4005.json) |
 | Solitudo | 223651 | [223651-solitudo.json](./223651-solitudo.json) |
-| Solitune | 28266 | [28266-solitune.json](./28266-solitune.json) |
 | Solium Infernum | 220883 | [220883-solium-infernum.json](./220883-solium-infernum.json) |
 | Solium Infernum: Belphegor, Paragon of Impiety | 298101 | [298101-solium-infernum-belphegor-paragon-of-impiety.json](./298101-solium-infernum-belphegor-paragon-of-impiety.json) |
 | Solium Infernum: Rectification | 238837 | [238837-solium-infernum-rectification.json](./238837-solium-infernum-rectification.json) |
@@ -19881,7 +19870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Song of Swords | 56302 | [56302-song-of-swords.json](./56302-song-of-swords.json) |
 | Song of the Deep | 16998 | [16998-song-of-the-deep.json](./16998-song-of-the-deep.json) |
 | Song of the Firefly | 14315 | [14315-song-of-the-firefly.json](./14315-song-of-the-firefly.json) |
-| Song of the Myrne: What Lies Beneath | 26824 | [26824-song-of-the-myrne-what-lies-beneath.json](./26824-song-of-the-myrne-what-lies-beneath.json) |
 | Song of the Prairie | 169714 | [169714-song-of-the-prairie.json](./169714-song-of-the-prairie.json) |
 | Song of the Sea VR | 242718 | [242718-song-of-the-sea-vr.json](./242718-song-of-the-sea-vr.json) |
 | Song of the Tides | 158172 | [158172-song-of-the-tides.json](./158172-song-of-the-tides.json) |
@@ -22062,7 +22050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soundscape VR | 28879 | [28879-soundscape-vr.json](./28879-soundscape-vr.json) |
 | Soundscapes | 389911 | [389911-soundscapes.json](./389911-soundscapes.json) |
 | Soundsphere | 176885 | [176885-soundsphere.json](./176885-soundsphere.json) |
-| SoundStage | 27777 | [27777-soundstage.json](./27777-soundstage.json) |
 | SoundStorm | 233804 | [233804-soundstorm.json](./233804-soundstorm.json) |
 | soundStrider | 134872 | [134872-soundstrider.json](./134872-soundstrider.json) |
 | Soundsxworld | 193063 | [193063-soundsxworld.json](./193063-soundsxworld.json) |
@@ -25705,7 +25692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spiritfarer: Lily Update | 218758 | [218758-spiritfarer-lily-update.json](./218758-spiritfarer-lily-update.json) |
 | Spiritfarer: Netflix Edition | 375281 | [375281-spiritfarer-netflix-edition.json](./375281-spiritfarer-netflix-edition.json) |
 | Spiritgrapher: The Asylum 99 | 312737 | [312737-spiritgrapher-the-asylum-99.json](./312737-spiritgrapher-the-asylum-99.json) |
-| Spiritlands | 28253 | [28253-spiritlands.json](./28253-spiritlands.json) |
 | Spiritle | 151731 | [151731-spiritle.json](./151731-spiritle.json) |
 | Spiritless Ltd. | 247883 | [247883-spiritless-ltd.json](./247883-spiritless-ltd.json) |
 | Spiritlink Tactics | 191737 | [191737-spiritlink-tactics.json](./191737-spiritlink-tactics.json) |
@@ -25769,7 +25755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spiritual Soul 2 | 275633 | [275633-spiritual-soul-2.json](./275633-spiritual-soul-2.json) |
 | Spiritual Successor | 401194 | [401194-spiritual-successor.json](./401194-spiritual-successor.json) |
 | Spiritual Warfare | 73369 | [73369-spiritual-warfare.json](./73369-spiritual-warfare.json) |
-| Spiritual Warfare & Wisdom Tree Collection | 28267 | [28267-spiritual-warfare-and-wisdom-tree-collection.json](./28267-spiritual-warfare-and-wisdom-tree-collection.json) |
 | Spiritually Unemployed | 375832 | [375832-spiritually-unemployed.json](./375832-spiritually-unemployed.json) |
 | Spiritus | 200017 | [200017-spiritus.json](./200017-spiritus.json) |
 | Spiritus | 203783 | [203783-spiritus.json](./203783-spiritus.json) |
@@ -29037,7 +29022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starfighter General | 96350 | [96350-starfighter-general.json](./96350-starfighter-general.json) |
 | Starfighter Inc. | 56301 | [56301-starfighter-inc.json](./56301-starfighter-inc.json) |
 | Starfighter Neon | 76442 | [76442-starfighter-neon.json](./76442-starfighter-neon.json) |
-| Starfighter Origins | 28262 | [28262-starfighter-origins.json](./28262-starfighter-origins.json) |
 | Starfighter Overkill | 261160 | [261160-starfighter-overkill.json](./261160-starfighter-overkill.json) |
 | StarFighter R&D HD Edition | 134689 | [134689-starfighter-r-and-d-hd-edition.json](./134689-starfighter-r-and-d-hd-edition.json) |
 | Starfighter Renegade | 149226 | [149226-starfighter-renegade.json](./149226-starfighter-renegade.json) |
@@ -33731,7 +33715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Subserial Network | 109136 | [109136-subserial-network.json](./109136-subserial-network.json) |
 | Subside | 265550 | [265550-subside.json](./265550-subside.json) |
 | Subsideria | 86591 | [86591-subsideria.json](./86591-subsideria.json) |
-| Subsiege | 26677 | [26677-subsiege.json](./26677-subsiege.json) |
 | Subsist: Apocalypse Survival | 296453 | [296453-subsist-apocalypse-survival.json](./296453-subsist-apocalypse-survival.json) |
 | Subsistence | 34071 | [34071-subsistence.json](./34071-subsistence.json) |
 | Subsomnia | 430429 | [430429-subsomnia.json](./430429-subsomnia.json) |
@@ -36569,7 +36552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Loopz | 42357 | [42357-super-loopz.json](./42357-super-loopz.json) |
 | Super Loot Bros | 179096 | [179096-super-loot-bros.json](./179096-super-loot-bros.json) |
 | Super Lotsa Added Stuff Hack | 19777 | [19777-super-lotsa-added-stuff-hack.json](./19777-super-lotsa-added-stuff-hack.json) |
-| Super Lovely Planet | 27321 | [27321-super-lovely-planet.json](./27321-super-lovely-planet.json) |
 | Super LSG World | 268356 | [268356-super-lsg-world.json](./268356-super-lsg-world.json) |
 | Super Lucky's Tale | 37024 | [37024-super-luckys-tale.json](./37024-super-luckys-tale.json) |
 | Super Lucky's Tale Guardian Trials | 413962 | [413962-super-luckys-tale-guardian-trials.json](./413962-super-luckys-tale-guardian-trials.json) |
@@ -36593,7 +36575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Luigi! The Forgotten Adventure! | 254946 | [254946-super-luigi-the-forgotten-adventure.json](./254946-super-luigi-the-forgotten-adventure.json) |
 | Super Luke Kart | 243910 | [243910-super-luke-kart.json](./243910-super-luke-kart.json) |
 | Super Lumberjack | 371341 | [371341-super-lumberjack.json](./371341-super-lumberjack.json) |
-| Super Lumi Live | 27490 | [27490-super-lumi-live.json](./27490-super-lumi-live.json) |
 | Super Lunch-Out 2 Turbo | 371530 | [371530-super-lunch-out-2-turbo.json](./371530-super-lunch-out-2-turbo.json) |
 | Super M | 416933 | [416933-super-m.json](./416933-super-m.json) |
 | Super Mabus Mania | 223160 | [223160-super-mabus-mania.json](./223160-super-mabus-mania.json) |
@@ -38008,7 +37989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Seeker | 111568 | [111568-super-seeker.json](./111568-super-seeker.json) |
 | Super Sellout | 134802 | [134802-super-sellout.json](./134802-super-sellout.json) |
 | Super Senseless Soccer | 327126 | [327126-super-senseless-soccer.json](./327126-super-senseless-soccer.json) |
-| Super Senso | 26626 | [26626-super-senso.json](./26626-super-senso.json) |
 | Super Sentai Battle: Dice-O | 59823 | [59823-super-sentai-battle-dice-o.json](./59823-super-sentai-battle-dice-o.json) |
 | Super Sentai Battle: Ranger Cross | 65897 | [65897-super-sentai-battle-ranger-cross.json](./65897-super-sentai-battle-ranger-cross.json) |
 | Super Sentai Legend Wars | 223901 | [223901-super-sentai-legend-wars.json](./223901-super-sentai-legend-wars.json) |
@@ -39759,7 +39739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SurvivalIsLand | 195902 | [195902-survivalisland.json](./195902-survivalisland.json) |
 | Survivalist | 35994 | [35994-survivalist.json](./35994-survivalist.json) |
 | Survivalist: Invisible Strain | 117233 | [117233-survivalist-invisible-strain.json](./117233-survivalist-invisible-strain.json) |
-| Survivalizm - The Animal Simulator | 28082 | [28082-survivalizm-the-animal-simulator.json](./28082-survivalizm-the-animal-simulator.json) |
 | Survivalo | 337059 | [337059-survivalo.json](./337059-survivalo.json) |
 | Survivals Unknown | 148240 | [148240-survivals-unknown.json](./148240-survivals-unknown.json) |
 | Survivals: Battle Royale | 103974 | [103974-survivals-battle-royale.json](./103974-survivals-battle-royale.json) |
@@ -40256,7 +40235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SVG-001 Puzzle | 312687 | [312687-svg-001-puzzle.json](./312687-svg-001-puzzle.json) |
 | Svoboda | 100101 | [100101-svoboda.json](./100101-svoboda.json) |
 | Svoboda 1945: Liberation | 119798 | [119798-svoboda-1945-liberation.json](./119798-svoboda-1945-liberation.json) |
-| Svrvive: The Deus Helix | 26121 | [26121-svrvive-the-deus-helix.json](./26121-svrvive-the-deus-helix.json) |
 | Swabby | 312224 | [312224-swabby.json](./312224-swabby.json) |
 | Swaddle | 408318 | [408318-swaddle.json](./408318-swaddle.json) |
 | Swag | 428737 | [428737-swag.json](./428737-swag.json) |
@@ -41484,7 +41462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sylvie Wasn't Feeling Well Today so She Went on an Adventure to Meet Different Kittens. | 422758 | [422758-sylvie-wasnt-feeling-well-today-so-she-went-on-an-adventure-to-meet-different-kittens.json](./422758-sylvie-wasnt-feeling-well-today-so-she-went-on-an-adventure-to-meet-different-kittens.json) |
 | Sylvie's Fruit Day | 401330 | [401330-sylvies-fruit-day.json](./401330-sylvies-fruit-day.json) |
 | Sylvio | 26779 | [26779-sylvio.json](./26779-sylvio.json) |
-| Sylvio 2 | 28216 | [28216-sylvio-2.json](./28216-sylvio-2.json) |
 | Sylvio and the Mountains Giants | 236536 | [236536-sylvio-and-the-mountains-giants.json](./236536-sylvio-and-the-mountains-giants.json) |
 | Sylvio: Black Waters | 272825 | [272825-sylvio-black-waters.json](./272825-sylvio-black-waters.json) |
 | Sym | 11424 | [11424-sym.json](./11424-sym.json) |
