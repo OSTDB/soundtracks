@@ -7764,6 +7764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rewrite the Romance: The Golden Lotus | 346567 | [346567-rewrite-the-romance-the-golden-lotus.json](./346567-rewrite-the-romance-the-golden-lotus.json) |
 | Rewrite: Cradles Tale | 424218 | [424218-rewrite-cradles-tale.json](./424218-rewrite-cradles-tale.json) |
 | Rewrite+ | 172548 | [172548-rewrite.json](./172548-rewrite.json) |
+| Rewrite+ Salvation Project | 433137 | [433137-rewrite-salvation-project.json](./433137-rewrite-salvation-project.json) |
 | Rewriter | 181632 | [181632-rewriter.json](./181632-rewriter.json) |
 | Rewritten | 294552 | [294552-rewritten.json](./294552-rewritten.json) |
 | Rewritten Recalls | 269182 | [269182-rewritten-recalls.json](./269182-rewritten-recalls.json) |
@@ -9743,6 +9744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Stones | 223409 | [223409-road-stones.json](./223409-road-stones.json) |
 | Road Storm | 335525 | [335525-road-storm.json](./335525-road-storm.json) |
 | Road Story | 241819 | [241819-road-story.json](./241819-road-story.json) |
+| Road Survival: Bigger on the Inside | 433158 | [433158-road-survival-bigger-on-the-inside.json](./433158-road-survival-bigger-on-the-inside.json) |
 | Road Thrills | 74012 | [74012-road-thrills.json](./74012-road-thrills.json) |
 | Road to Adventure! | 143747 | [143747-road-to-adventure.json](./143747-road-to-adventure.json) |
 | Road to Ballhalla | 16994 | [16994-road-to-ballhalla.json](./16994-road-to-ballhalla.json) |
@@ -11151,6 +11153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockman X: New Year 2023 | 282079 | [282079-rockman-x-new-year-2023.json](./282079-rockman-x-new-year-2023.json) |
 | Rockman X3 | 256302 | [256302-rockman-x3.json](./256302-rockman-x3.json) |
 | Rockman X3 Buster Battle | 225258 | [225258-rockman-x3-buster-battle.json](./225258-rockman-x3-buster-battle.json) |
+| Rockman X3: Anti-Tasverick | 433136 | [433136-rockman-x3-anti-tasverick.json](./433136-rockman-x3-anti-tasverick.json) |
 | Rockman X3: Damage Boost | 268408 | [268408-rockman-x3-damage-boost.json](./268408-rockman-x3-damage-boost.json) |
 | Rockman X3: New Year 2021 | 282077 | [282077-rockman-x3-new-year-2021.json](./282077-rockman-x3-new-year-2021.json) |
 | Rockman X3: New Year 2022 | 282078 | [282078-rockman-x3-new-year-2022.json](./282078-rockman-x3-new-year-2022.json) |
