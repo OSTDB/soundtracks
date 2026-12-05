@@ -2148,6 +2148,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Randy & Manilla | 291327 | [291327-randy-and-manilla.json](./291327-randy-and-manilla.json) |
 | Randy and Teddy Adventure Road | 173336 | [173336-randy-and-teddy-adventure-road.json](./173336-randy-and-teddy-adventure-road.json) |
 | Randy Blaster 3D | 220480 | [220480-randy-blaster-3d.json](./220480-randy-blaster-3d.json) |
+| Randy Cunningham: 9th Grade Ninja - Punchocalypse | 432176 | [432176-randy-cunningham-9th-grade-ninja-punchocalypse.json](./432176-randy-cunningham-9th-grade-ninja-punchocalypse.json) |
 | Randy in Sokobanland | 364357 | [364357-randy-in-sokobanland.json](./364357-randy-in-sokobanland.json) |
 | Randy the Racoon | 345061 | [345061-randy-the-racoon.json](./345061-randy-the-racoon.json) |
 | Randy's Adventure | 146621 | [146621-randys-adventure.json](./146621-randys-adventure.json) |
@@ -3125,6 +3126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re.Poly | 120675 | [120675-re-poly.json](./120675-re-poly.json) |
 | Re.Surs | 159959 | [159959-re-surs.json](./159959-re-surs.json) |
 | Re.wired | 270937 | [270937-re-wired.json](./270937-re-wired.json) |
+| Re[in]comp | 431991 | [431991-re-in-comp.json](./431991-re-in-comp.json) |
 | Re[Map] | 117999 | [117999-re-map.json](./117999-re-map.json) |
 | Re/sub | 398085 | [398085-re-sub.json](./398085-re-sub.json) |
 | Re/terra | 259049 | [259049-re-terra.json](./259049-re-terra.json) |
@@ -11466,6 +11468,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Company: Season 5 - Neochrome Battle Pass | 405099 | [405099-rogue-company-season-5-neochrome-battle-pass.json](./405099-rogue-company-season-5-neochrome-battle-pass.json) |
 | Rogue Company: Season 6 - Covert Ops Battle Pass | 405106 | [405106-rogue-company-season-6-covert-ops-battle-pass.json](./405106-rogue-company-season-6-covert-ops-battle-pass.json) |
 | Rogue Company: Season 7 - Wasteland Wilds Battle Pass | 405315 | [405315-rogue-company-season-7-wasteland-wilds-battle-pass.json](./405315-rogue-company-season-7-wasteland-wilds-battle-pass.json) |
+| Rogue Company: Season 8 - Party Crashers | 432207 | [432207-rogue-company-season-8-party-crashers.json](./432207-rogue-company-season-8-party-crashers.json) |
 | Rogue Company: Season 9 - Mad Mercenaries | 406725 | [406725-rogue-company-season-9-mad-mercenaries.json](./406725-rogue-company-season-9-mad-mercenaries.json) |
 | Rogue Company: Season Four Starter Pack | 406768 | [406768-rogue-company-season-four-starter-pack.json](./406768-rogue-company-season-four-starter-pack.json) |
 | Rogue Company: Season Three Starter Pack | 406821 | [406821-rogue-company-season-three-starter-pack.json](./406821-rogue-company-season-three-starter-pack.json) |
