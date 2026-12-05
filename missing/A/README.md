@@ -16622,7 +16622,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armored Core 3 | 19414 | [19414-armored-core-3.json](./19414-armored-core-3.json) |
 | Armored Core 3 Portable | 38453 | [38453-armored-core-3-portable.json](./38453-armored-core-3-portable.json) |
 | Armored Core 4 | 5491 | [5491-armored-core-4.json](./5491-armored-core-4.json) |
+| Armored Core Mobile 2 | 425509 | [425509-armored-core-mobile-2.json](./425509-armored-core-mobile-2.json) |
+| Armored Core Mobile 3 | 425511 | [425511-armored-core-mobile-3.json](./425511-armored-core-mobile-3.json) |
 | Armored Core Mobile 4 | 411899 | [411899-armored-core-mobile-4.json](./411899-armored-core-mobile-4.json) |
+| Armored Core Mobile Online | 425510 | [425510-armored-core-mobile-online.json](./425510-armored-core-mobile-online.json) |
 | Armored Core V | 5492 | [5492-armored-core-v.json](./5492-armored-core-v.json) |
 | Armored Core VI Fires of Rubicon: Deluxe Edition | 263511 | [263511-armored-core-vi-fires-of-rubicon-deluxe-edition.json](./263511-armored-core-vi-fires-of-rubicon-deluxe-edition.json) |
 | Armored Core VI: Fires of Rubicon | 228542 | [228542-armored-core-vi-fires-of-rubicon.json](./228542-armored-core-vi-fires-of-rubicon.json) |
@@ -16637,6 +16640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armored Core: Machine Side Box | 382351 | [382351-armored-core-machine-side-box.json](./382351-armored-core-machine-side-box.json) |
 | Armored Core: Master of Arena | 19424 | [19424-armored-core-master-of-arena.json](./19424-armored-core-master-of-arena.json) |
 | Armored Core: Master of Arena | 331210 | [331210-armored-core-master-of-arena.json](./331210-armored-core-master-of-arena.json) |
+| Armored Core: Mobile Mission | 425508 | [425508-armored-core-mobile-mission.json](./425508-armored-core-mobile-mission.json) |
 | Armored Core: Nexus | 19412 | [19412-armored-core-nexus.json](./19412-armored-core-nexus.json) |
 | Armored Core: Nine Breaker | 23146 | [23146-armored-core-nine-breaker.json](./23146-armored-core-nine-breaker.json) |
 | Armored Core: Project Phantasma | 19428 | [19428-armored-core-project-phantasma.json](./19428-armored-core-project-phantasma.json) |
