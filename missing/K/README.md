@@ -121,6 +121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaboom! | 172030 | [172030-kaboom.json](./172030-kaboom.json) |
 | Kaboom! | 198790 | [198790-kaboom.json](./198790-kaboom.json) |
 | Kaboom! | 234092 | [234092-kaboom.json](./234092-kaboom.json) |
+| Kaboom! | 419467 | [419467-kaboom.json](./419467-kaboom.json) |
 | KaBoom! | 211555 | [211555-kaboom.json](./211555-kaboom.json) |
 | Kaboom!: The Mad Doctor's Revenge | 214889 | [214889-kaboom-the-mad-doctors-revenge.json](./214889-kaboom-the-mad-doctors-revenge.json) |
 | Kabounce | 33812 | [33812-kabounce.json](./33812-kabounce.json) |
@@ -3251,6 +3252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kim Possible: Legend of the Monkey's Eye | 8153 | [8153-kim-possible-legend-of-the-monkeys-eye.json](./8153-kim-possible-legend-of-the-monkeys-eye.json) |
 | Kim Shooter | 116319 | [116319-kim-shooter.json](./116319-kim-shooter.json) |
 | Kim the Avenger Cow | 98598 | [98598-kim-the-avenger-cow.json](./98598-kim-the-avenger-cow.json) |
+| Kimagure My Baby: Musume no Sugoroku Seichouki | 419531 | [419531-kimagure-my-baby-musume-no-sugoroku-seichouki.json](./419531-kimagure-my-baby-musume-no-sugoroku-seichouki.json) |
 | Kimagure Orange Road: Natsu no Mirage | 91765 | [91765-kimagure-orange-road-natsu-no-mirage.json](./91765-kimagure-orange-road-natsu-no-mirage.json) |
 | Kimagure Strawberry Café | 203323 | [203323-kimagure-strawberry-cafe.json](./203323-kimagure-strawberry-cafe.json) |
 | Kimagure Temptation | 182389 | [182389-kimagure-temptation.json](./182389-kimagure-temptation.json) |
@@ -4929,6 +4931,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kizuna Kirameku Koi Iroha | 339373 | [339373-kizuna-kirameku-koi-iroha.json](./339373-kizuna-kirameku-koi-iroha.json) |
 | Kizuna Kirameku Koi Iroha | 77659 | [77659-kizuna-kirameku-koi-iroha.json](./77659-kizuna-kirameku-koi-iroha.json) |
 | Kizuna Kirameku Koi Iroha: Tsubaki Renka | 194529 | [194529-kizuna-kirameku-koi-iroha-tsubaki-renka.json](./194529-kizuna-kirameku-koi-iroha-tsubaki-renka.json) |
+| Kizuna to Iu Na no Pendant with Toybox Stories | 419537 | [419537-kizuna-to-iu-na-no-pendant-with-toybox-stories.json](./419537-kizuna-to-iu-na-no-pendant-with-toybox-stories.json) |
 | Kizunare Fable | 336865 | [336865-kizunare-fable.json](./336865-kizunare-fable.json) |
 | Kizutsuke | 431922 | [431922-kizutsuke.json](./431922-kizutsuke.json) |
 | Kizuyami | 267009 | [267009-kizuyami.json](./267009-kizuyami.json) |
