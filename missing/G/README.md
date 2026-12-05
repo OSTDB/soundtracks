@@ -2456,6 +2456,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaslamp Cases XIII: The Crimson Portrait | 393710 | [393710-gaslamp-cases-xiii-the-crimson-portrait.json](./393710-gaslamp-cases-xiii-the-crimson-portrait.json) |
 | Gaslamp Cases: The Deadly Machine | 171648 | [171648-gaslamp-cases-the-deadly-machine.json](./171648-gaslamp-cases-the-deadly-machine.json) |
 | Gaslift: A Chair Horror | 414311 | [414311-gaslift-a-chair-horror.json](./414311-gaslift-a-chair-horror.json) |
+| Gaslight | 431527 | [431527-gaslight.json](./431527-gaslight.json) |
 | Gaslighters | 348668 | [348668-gaslighters.json](./348668-gaslighters.json) |
 | Gaslit Bay | 405686 | [405686-gaslit-bay.json](./405686-gaslit-bay.json) |
 | Gasnator | 229796 | [229796-gasnator.json](./229796-gasnator.json) |
@@ -12344,6 +12345,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gumdrop Lost in Thyme | 423435 | [423435-gumdrop-lost-in-thyme.json](./423435-gumdrop-lost-in-thyme.json) |
 | Gumdrops | 185331 | [185331-gumdrops.json](./185331-gumdrops.json) |
 | Gumgem | 134792 | [134792-gumgem.json](./134792-gumgem.json) |
+| Gummibär & Friends VR | 431406 | [431406-gummibar-and-friends-vr.json](./431406-gummibar-and-friends-vr.json) |
 | Gummibär Mobile Game | 321276 | [321276-gummibar-mobile-game.json](./321276-gummibar-mobile-game.json) |
 | Gummy Bear Aqua Park | 200777 | [200777-gummy-bear-aqua-park.json](./200777-gummy-bear-aqua-park.json) |
 | Gummy Bear Idle: No Job, Just Jelly | 369160 | [369160-gummy-bear-idle-no-job-just-jelly.json](./369160-gummy-bear-idle-no-job-just-jelly.json) |
@@ -12887,6 +12889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guns of Survivor | 193829 | [193829-guns-of-survivor.json](./193829-guns-of-survivor.json) |
 | Guns on Wheels | 343618 | [343618-guns-on-wheels.json](./343618-guns-on-wheels.json) |
 | Guns Royale | 77522 | [77522-guns-royale.json](./77522-guns-royale.json) |
+| Guns Rush | 431556 | [431556-guns-rush.json](./431556-guns-rush.json) |
 | Guns That Go Ribbit! | 420113 | [420113-guns-that-go-ribbit.json](./420113-guns-that-go-ribbit.json) |
 | Guns Undarkness | 211618 | [211618-guns-undarkness.json](./211618-guns-undarkness.json) |
 | Guns Up! | 11200 | [11200-guns-up.json](./11200-guns-up.json) |
