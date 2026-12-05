@@ -1225,7 +1225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dangerbots | 58499 | [58499-dangerbots.json](./58499-dangerbots.json) |
 | Dangeresque Roomisode 1: Behind the Dangerdesque | 135845 | [135845-dangeresque-roomisode-1-behind-the-dangerdesque.json](./135845-dangeresque-roomisode-1-behind-the-dangerdesque.json) |
 | Dangeresque: The Roomisode Triungulate | 250906 | [250906-dangeresque-the-roomisode-triungulate.json](./250906-dangeresque-the-roomisode-triungulate.json) |
-| Dangerous | 17429 | [17429-dangerous.json](./17429-dangerous.json) |
 | Dangerous | 197646 | [197646-dangerous.json](./197646-dangerous.json) |
 | Dangerous adventure | 284996 | [284996-dangerous-adventure.json](./284996-dangerous-adventure.json) |
 | Dangerous Adventure 2 | 56078 | [56078-dangerous-adventure-2.json](./56078-dangerous-adventure-2.json) |
@@ -6336,7 +6335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Trouble | 421978 | [421978-deep-trouble.json](./421978-deep-trouble.json) |
 | Deep Trouble 2 | 73571 | [73571-deep-trouble-2.json](./73571-deep-trouble-2.json) |
 | Deep Under | 260302 | [260302-deep-under.json](./260302-deep-under.json) |
-| Deep Under the Sky | 17688 | [17688-deep-under-the-sky.json](./17688-deep-under-the-sky.json) |
 | Deep Vault 69 | 281431 | [281431-deep-vault-69.json](./281431-deep-vault-69.json) |
 | Deep Voyage | 96040 | [96040-deep-voyage.json](./96040-deep-voyage.json) |
 | Deep Voyage | 97244 | [97244-deep-voyage.json](./97244-deep-voyage.json) |
@@ -6739,7 +6737,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defense Warfare | 76387 | [76387-defense-warfare.json](./76387-defense-warfare.json) |
 | Defense Witches | 199787 | [199787-defense-witches.json](./199787-defense-witches.json) |
 | Defense X | 366130 | [366130-defense-x.json](./366130-defense-x.json) |
-| Defense Zone | 17611 | [17611-defense-zone.json](./17611-defense-zone.json) |
 | Defense Zone 3 | 181979 | [181979-defense-zone-3.json](./181979-defense-zone-3.json) |
 | DefenseCraft | 261758 | [261758-defensecraft.json](./261758-defensecraft.json) |
 | Defensia | 165935 | [165935-defensia.json](./165935-defensia.json) |
@@ -10103,7 +10100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DiceRogue | 400333 | [400333-dicerogue.json](./400333-dicerogue.json) |
 | Dices Golf | 428483 | [428483-dices-golf.json](./428483-dices-golf.json) |
 | Dices Toss: The Falling Eight Count | 232537 | [232537-dices-toss-the-falling-eight-count.json](./232537-dices-toss-the-falling-eight-count.json) |
-| Dicetiny: The Lord of the Dice | 17739 | [17739-dicetiny-the-lord-of-the-dice.json](./17739-dicetiny-the-lord-of-the-dice.json) |
 | Dicetris | 403370 | [403370-dicetris.json](./403370-dicetris.json) |
 | Dicevaders | 386448 | [386448-dicevaders.json](./386448-dicevaders.json) |
 | Diceville | 360326 | [360326-diceville.json](./360326-diceville.json) |
@@ -10488,7 +10484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig In | 399207 | [399207-dig-in.json](./399207-dig-in.json) |
 | Dig Island | 372930 | [372930-dig-island.json](./372930-dig-island.json) |
 | Dig It! | 14490 | [14490-dig-it.json](./14490-dig-it.json) |
-| DIG IT! - A Digger Simulator | 17593 | [17593-dig-it-a-digger-simulator.json](./17593-dig-it-a-digger-simulator.json) |
 | Dig Mania | 129200 | [129200-dig-mania.json](./129200-dig-mania.json) |
 | Dig Master | 239036 | [239036-dig-master.json](./239036-dig-master.json) |
 | Dig Mines | 287501 | [287501-dig-mines.json](./287501-dig-mines.json) |
@@ -11496,7 +11491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Direct | 70706 | [70706-direct.json](./70706-direct.json) |
 | Direct Contact | 211504 | [211504-direct-contact.json](./211504-direct-contact.json) |
 | Direct Drive | 151992 | [151992-direct-drive.json](./151992-direct-drive.json) |
-| Direct Hit: Missile War | 17671 | [17671-direct-hit-missile-war.json](./17671-direct-hit-missile-war.json) |
 | Direct Line | 308695 | [308695-direct-line.json](./308695-direct-line.json) |
 | Direct Shot | 152957 | [152957-direct-shot.json](./152957-direct-shot.json) |
 | Direct-X | 292146 | [292146-direct-x.json](./292146-direct-x.json) |
@@ -12914,7 +12908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diving Into Abyss | 379093 | [379093-diving-into-abyss.json](./379093-diving-into-abyss.json) |
 | Diving Through Hell | 418556 | [418556-diving-through-hell.json](./418556-diving-through-hell.json) |
 | Diving Trunks | 44292 | [44292-diving-trunks.json](./44292-diving-trunks.json) |
-| Divinia Chronicles: Relics of Gan-Ti | 17437 | [17437-divinia-chronicles-relics-of-gan-ti.json](./17437-divinia-chronicles-relics-of-gan-ti.json) |
 | Divinity | 223256 | [223256-divinity.json](./223256-divinity.json) |
 | Divinity | 381216 | [381216-divinity.json](./381216-divinity.json) |
 | Divinity | 401196 | [401196-divinity.json](./401196-divinity.json) |
@@ -16710,7 +16703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draconia Saga | 309216 | [309216-draconia-saga.json](./309216-draconia-saga.json) |
 | Draconian | 228152 | [228152-draconian.json](./228152-draconian.json) |
 | Draconian | 416868 | [416868-draconian.json](./416868-draconian.json) |
-| Draconian Wars | 17324 | [17324-draconian-wars.json](./17324-draconian-wars.json) |
 | Draconian: Conquest of Dawnbird | 363141 | [363141-draconian-conquest-of-dawnbird.json](./363141-draconian-conquest-of-dawnbird.json) |
 | Draconiano | 255316 | [255316-draconiano.json](./255316-draconiano.json) |
 | Draconic Date | 324889 | [324889-draconic-date.json](./324889-draconic-date.json) |
@@ -21213,7 +21205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon of Doom Puzzle | 30993 | [30993-dungeon-of-doom-puzzle.json](./30993-dungeon-of-doom-puzzle.json) |
 | Dungeon of Dragon Knight | 113402 | [113402-dungeon-of-dragon-knight.json](./113402-dungeon-of-dragon-knight.json) |
 | Dungeon Of Dragon Knight Remake | 412556 | [412556-dungeon-of-dragon-knight-remake.json](./412556-dungeon-of-dragon-knight-remake.json) |
-| Dungeon of Elements | 17419 | [17419-dungeon-of-elements.json](./17419-dungeon-of-elements.json) |
 | Dungeon of Erotic Master Plus | 307265 | [307265-dungeon-of-erotic-master-plus.json](./307265-dungeon-of-erotic-master-plus.json) |
 | Dungeon of Erotic Master Reboot | 374614 | [374614-dungeon-of-erotic-master-reboot.json](./374614-dungeon-of-erotic-master-reboot.json) |
 | Dungeon of Eyden | 155943 | [155943-dungeon-of-eyden.json](./155943-dungeon-of-eyden.json) |
@@ -21766,7 +21757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeons: Into the Dark | 10266 | [10266-dungeons-into-the-dark.json](./10266-dungeons-into-the-dark.json) |
 | Dungeons: Map Pack | 138049 | [138049-dungeons-map-pack.json](./138049-dungeons-map-pack.json) |
 | Dungeons: Steam Special Edition | 90477 | [90477-dungeons-steam-special-edition.json](./90477-dungeons-steam-special-edition.json) |
-| Dungeons: The Eye of Draconus | 17444 | [17444-dungeons-the-eye-of-draconus.json](./17444-dungeons-the-eye-of-draconus.json) |
 | DungeonScape | 181261 | [181261-dungeonscape.json](./181261-dungeonscape.json) |
 | DungeonSlime | 195708 | [195708-dungeonslime.json](./195708-dungeonslime.json) |
 | DungeonSmash | 247157 | [247157-dungeonsmash.json](./247157-dungeonsmash.json) |
