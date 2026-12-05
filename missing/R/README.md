@@ -13493,7 +13493,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RPG Tsukuuru DS+: Create the New World | 63508 | [63508-rpg-tsukuuru-ds-create-the-new-world.json](./63508-rpg-tsukuuru-ds-create-the-new-world.json) |
 | RPG Tsukuuru GB | 63506 | [63506-rpg-tsukuuru-gb.json](./63506-rpg-tsukuuru-gb.json) |
 | RPG Tsukuuru: Super Dante | 63509 | [63509-rpg-tsukuuru-super-dante.json](./63509-rpg-tsukuuru-super-dante.json) |
-| RPG Tycoon | 17654 | [17654-rpg-tycoon.json](./17654-rpg-tycoon.json) |
 | RPG Tycoon: Deluxe Edition | 53557 | [53557-rpg-tycoon-deluxe-edition.json](./53557-rpg-tycoon-deluxe-edition.json) |
 | RPG Tycoon: Gold Edition | 53558 | [53558-rpg-tycoon-gold-edition.json](./53558-rpg-tycoon-gold-edition.json) |
 | RPG Tycoon: Supply & Demand | 164507 | [164507-rpg-tycoon-supply-and-demand.json](./164507-rpg-tycoon-supply-and-demand.json) |
