@@ -7253,6 +7253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akita: King Pig Thinks Pink | 178098 | [178098-akita-king-pig-thinks-pink.json](./178098-akita-king-pig-thinks-pink.json) |
 | Akita: Legends Squad | 399611 | [399611-akita-legends-squad.json](./399611-akita-legends-squad.json) |
 | Akiya | 284926 | [284926-akiya.json](./284926-akiya.json) |
+| Akiyama Jin no Suugaku Mystery: Hihou "Indo no Honoo" wo Shishu Seyo! | 418885 | [418885-akiyama-jin-no-suugaku-mystery-hihou-indo-no-honoo-wo-shishu-seyo.json](./418885-akiyama-jin-no-suugaku-mystery-hihou-indo-no-honoo-wo-shishu-seyo.json) |
 | Akizora Memories: Horizon of Fate | 272444 | [272444-akizora-memories-horizon-of-fate.json](./272444-akizora-memories-horizon-of-fate.json) |
 | Akizora ni Mau Confetti | 406444 | [406444-akizora-ni-mau-confetti.json](./406444-akizora-ni-mau-confetti.json) |
 | Akıllı Çay Bardağı | 304736 | [304736-ak-ll-cay-bardag.json](./304736-ak-ll-cay-bardag.json) |
@@ -15649,6 +15650,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Archomni | 360838 | [360838-archomni.json](./360838-archomni.json) |
 | Archon | 273032 | [273032-archon.json](./273032-archon.json) |
 | Archon | 375399 | [375399-archon.json](./375399-archon.json) |
+| Archon | 418915 | [418915-archon.json](./418915-archon.json) |
 | Archon | 5539 | [5539-archon.json](./5539-archon.json) |
 | Archon Classic | 16208 | [16208-archon-classic.json](./16208-archon-classic.json) |
 | Archon II: Adept | 11912 | [11912-archon-ii-adept.json](./11912-archon-ii-adept.json) |
@@ -19702,6 +19704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Athyra: Rock, Paper, Scissors | 345025 | [345025-athyra-rock-paper-scissors.json](./345025-athyra-rock-paper-scissors.json) |
 | Atic Atac | 13693 | [13693-atic-atac.json](./13693-atic-atac.json) |
 | Atic Atac | 213614 | [213614-atic-atac.json](./213614-atic-atac.json) |
+| Atic Atac | 418914 | [418914-atic-atac.json](./418914-atic-atac.json) |
 | Ativeil | 27050 | [27050-ativeil.json](./27050-ativeil.json) |
 | Atlaga | 109122 | [109122-atlaga.json](./109122-atlaga.json) |
 | Atlanta 1864 | 224624 | [224624-atlanta-1864.json](./224624-atlanta-1864.json) |
