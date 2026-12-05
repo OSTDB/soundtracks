@@ -3987,6 +3987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Went: One Alive | 114915 | [114915-went-one-alive.json](./114915-went-one-alive.json) |
 | Went: Zero | 115412 | [115412-went-zero.json](./115412-went-zero.json) |
 | Went.ai | 140963 | [140963-went-ai.json](./140963-went-ai.json) |
+| WenWare | 414916 | [414916-wenware.json](./414916-wenware.json) |
 | Wénzìyù | 115626 | [115626-wenziyu.json](./115626-wenziyu.json) |
 | Wequer | 116036 | [116036-wequer.json](./116036-wequer.json) |
 | Wer Weiß Denn Sowas? | 110499 | [110499-wer-wei-denn-sowas.json](./110499-wer-wei-denn-sowas.json) |
@@ -4542,6 +4543,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whatta Horrible Year | 182695 | [182695-whatta-horrible-year.json](./182695-whatta-horrible-year.json) |
 | WHC: The Game About Witch Hunter's Moving Castle You've Been So Long Waiting For | 87984 | [87984-whc-the-game-about-witch-hunters-moving-castle-youve-been-so-long-waiting-for.json](./87984-whc-the-game-about-witch-hunters-moving-castle-youve-been-so-long-waiting-for.json) |
 | Wheat and Wrath | 400319 | [400319-wheat-and-wrath.json](./400319-wheat-and-wrath.json) |
+| Wheat Death of the Universe | 417306 | [417306-wheat-death-of-the-universe.json](./417306-wheat-death-of-the-universe.json) |
 | Wheat Fairy of Daya | 249752 | [249752-wheat-fairy-of-daya.json](./249752-wheat-fairy-of-daya.json) |
 | Wheat Harvest Paradox | 257409 | [257409-wheat-harvest-paradox.json](./257409-wheat-harvest-paradox.json) |
 | Wheatley's Reprisal: The Collection | 416369 | [416369-wheatleys-reprisal-the-collection.json](./416369-wheatleys-reprisal-the-collection.json) |
