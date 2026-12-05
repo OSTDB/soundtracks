@@ -6721,6 +6721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krila | 260943 | [260943-krila.json](./260943-krila.json) |
 | Krillion | 414051 | [414051-krillion.json](./414051-krillion.json) |
 | Krillion Space | 429156 | [429156-krillion-space.json](./429156-krillion-space.json) |
+| Krillion UFC | 432785 | [432785-krillion-ufc.json](./432785-krillion-ufc.json) |
 | Krim: The Music Bot | 102383 | [102383-krim-the-music-bot.json](./102383-krim-the-music-bot.json) |
 | Krim: The War in the Crimea 1941-42 | 173984 | [173984-krim-the-war-in-the-crimea-1941-42.json](./173984-krim-the-war-in-the-crimea-1941-42.json) |
 | Krimson | 177262 | [177262-krimson.json](./177262-krimson.json) |
