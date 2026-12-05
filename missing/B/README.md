@@ -3919,6 +3919,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Batman: Arkham Origins - Knightfall Pack | 75541 | [75541-batman-arkham-origins-knightfall-pack.json](./75541-batman-arkham-origins-knightfall-pack.json) |
 | Batman: Arkham Origins - New Millennium Skins Pack | 75532 | [75532-batman-arkham-origins-new-millennium-skins-pack.json](./75532-batman-arkham-origins-new-millennium-skins-pack.json) |
 | Batman: Arkham Origins - Season Pass | 75529 | [75529-batman-arkham-origins-season-pass.json](./75529-batman-arkham-origins-season-pass.json) |
+| Batman: Arkham Origins - The Complete Edition | 422912 | [422912-batman-arkham-origins-the-complete-edition.json](./422912-batman-arkham-origins-the-complete-edition.json) |
 | Batman: Arkham Origins Blackgate | 7689 | [7689-batman-arkham-origins-blackgate.json](./7689-batman-arkham-origins-blackgate.json) |
 | Batman: Arkham Trilogy | 254329 | [254329-batman-arkham-trilogy.json](./254329-batman-arkham-trilogy.json) |
 | Batman: Arkham Underworld | 54606 | [54606-batman-arkham-underworld.json](./54606-batman-arkham-underworld.json) |
@@ -10480,6 +10481,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Paradox Reloaded | 349393 | [349393-black-paradox-reloaded.json](./349393-black-paradox-reloaded.json) |
 | Black Parallax | 395206 | [395206-black-parallax.json](./395206-black-parallax.json) |
 | Black Parodius | 400638 | [400638-black-parodius.json](./400638-black-parodius.json) |
+| Black PC | 423704 | [423704-black-pc.json](./423704-black-pc.json) |
 | Black Pellet | 377784 | [377784-black-pellet.json](./377784-black-pellet.json) |
 | Black Pencil | 417944 | [417944-black-pencil.json](./417944-black-pencil.json) |
 | Black Penguin | 92958 | [92958-black-penguin.json](./92958-black-penguin.json) |
@@ -13037,6 +13039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloody Roar 4 | 24104 | [24104-bloody-roar-4.json](./24104-bloody-roar-4.json) |
 | Bloody Roar Extreme | 225826 | [225826-bloody-roar-extreme.json](./225826-bloody-roar-extreme.json) |
 | Bloody Roar Extreme: Recomp | 424596 | [424596-bloody-roar-extreme-recomp.json](./424596-bloody-roar-extreme-recomp.json) |
+| Bloody Roar II: Recompiled | 424094 | [424094-bloody-roar-ii-recompiled.json](./424094-bloody-roar-ii-recompiled.json) |
 | Bloody Roar: Primal Fury | 18054 | [18054-bloody-roar-primal-fury.json](./18054-bloody-roar-primal-fury.json) |
 | Bloody Roses | 306261 | [306261-bloody-roses.json](./306261-bloody-roses.json) |
 | Bloody Rune | 320433 | [320433-bloody-rune.json](./320433-bloody-rune.json) |
