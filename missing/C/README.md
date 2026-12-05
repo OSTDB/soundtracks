@@ -6560,7 +6560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chainsaw Maniac | 289402 | [289402-chainsaw-maniac.json](./289402-chainsaw-maniac.json) |
 | Chainsaw Snuff Shots | 349477 | [349477-chainsaw-snuff-shots.json](./349477-chainsaw-snuff-shots.json) |
 | Chainsaw the Children | 393085 | [393085-chainsaw-the-children.json](./393085-chainsaw-the-children.json) |
-| Chainsaw Warrior: Lords of the Night | 17543 | [17543-chainsaw-warrior-lords-of-the-night.json](./17543-chainsaw-warrior-lords-of-the-night.json) |
 | Chainsaw Warrior: Total Darkness Edition | 52709 | [52709-chainsaw-warrior-total-darkness-edition.json](./52709-chainsaw-warrior-total-darkness-edition.json) |
 | ChainSki | 215505 | [215505-chainski.json](./215505-chainski.json) |
 | ChainSlayer | 428533 | [428533-chainslayer.json](./428533-chainslayer.json) |
@@ -10939,7 +10938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Police Car Driver Game | 88506 | [88506-city-police-car-driver-game.json](./88506-city-police-car-driver-game.json) |
 | City Police Helicopter Flight Simulator | 100995 | [100995-city-police-helicopter-flight-simulator.json](./100995-city-police-helicopter-flight-simulator.json) |
 | City Police Simulator: Cop Car Games & Shooter | 266527 | [266527-city-police-simulator-cop-car-games-and-shooter.json](./266527-city-police-simulator-cop-car-games-and-shooter.json) |
-| City Quest | 17565 | [17565-city-quest.json](./17565-city-quest.json) |
 | City Racing | 159173 | [159173-city-racing.json](./159173-city-racing.json) |
 | City Racing 2 | 181309 | [181309-city-racing-2.json](./181309-city-racing-2.json) |
 | City Rain | 25497 | [25497-city-rain.json](./25497-city-rain.json) |
@@ -12293,7 +12291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Close Combat: A Bridge Too Far | 639 | [639-close-combat-a-bridge-too-far.json](./639-close-combat-a-bridge-too-far.json) |
 | Close Combat: Cross of Iron | 63189 | [63189-close-combat-cross-of-iron.json](./63189-close-combat-cross-of-iron.json) |
 | Close Combat: First to Fight | 5779 | [5779-close-combat-first-to-fight.json](./5779-close-combat-first-to-fight.json) |
-| Close Combat: Gateway to Caen | 17346 | [17346-close-combat-gateway-to-caen.json](./17346-close-combat-gateway-to-caen.json) |
 | Close Combat: RAF Regiment | 63190 | [63190-close-combat-raf-regiment.json](./63190-close-combat-raf-regiment.json) |
 | Close Combat: The Longest Day | 63186 | [63186-close-combat-the-longest-day.json](./63186-close-combat-the-longest-day.json) |
 | Close Combat: Wacht am Rhein | 63187 | [63187-close-combat-wacht-am-rhein.json](./63187-close-combat-wacht-am-rhein.json) |
@@ -15114,7 +15111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commander: Conquest of the Americas - Pirate Treasure Chest | 10102 | [10102-commander-conquest-of-the-americas-pirate-treasure-chest.json](./10102-commander-conquest-of-the-americas-pirate-treasure-chest.json) |
 | Commander: Europe at War | 324929 | [324929-commander-europe-at-war.json](./324929-commander-europe-at-war.json) |
 | Commander: Modern War | 234017 | [234017-commander-modern-war.json](./234017-commander-modern-war.json) |
-| Commander: The Great War | 17607 | [17607-commander-the-great-war.json](./17607-commander-the-great-war.json) |
 | Commander: World War II | 247417 | [247417-commander-world-war-ii.json](./247417-commander-world-war-ii.json) |
 | Commander: Zombie Wars | 258969 | [258969-commander-zombie-wars.json](./258969-commander-zombie-wars.json) |
 | Commander.io | 208914 | [208914-commander-io.json](./208914-commander-io.json) |
@@ -22269,7 +22265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CubeGate | 266178 | [266178-cubegate.json](./266178-cubegate.json) |
 | CubeGod | 291371 | [291371-cubegod.json](./291371-cubegod.json) |
 | Cubegrid | 199722 | [199722-cubegrid.json](./199722-cubegrid.json) |
-| CubeGun | 17372 | [17372-cubegun.json](./17372-cubegun.json) |
 | CubeHook VR | 186499 | [186499-cubehook-vr.json](./186499-cubehook-vr.json) |
 | Cubeism 2: Baroque Edition | 218149 | [218149-cubeism-2-baroque-edition.json](./218149-cubeism-2-baroque-edition.json) |
 | Cubeka | 129626 | [129626-cubeka.json](./129626-cubeka.json) |
