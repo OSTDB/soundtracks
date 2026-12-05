@@ -4783,6 +4783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penile Devastation | 271059 | [271059-penile-devastation.json](./271059-penile-devastation.json) |
 | Penimorta | 166954 | [166954-penimorta.json](./166954-penimorta.json) |
 | Penis Bird | 418629 | [418629-penis-bird.json](./418629-penis-bird.json) |
+| Penis Bird: The Peckered Flag | 432085 | [432085-penis-bird-the-peckered-flag.json](./432085-penis-bird-the-peckered-flag.json) |
 | Penis Simulator | 403024 | [403024-penis-simulator.json](./403024-penis-simulator.json) |
 | Penitence | 201684 | [201684-penitence.json](./201684-penitence.json) |
 | Penitent Dead | 246139 | [246139-penitent-dead.json](./246139-penitent-dead.json) |
@@ -5737,6 +5738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pete's Peril | 215697 | [215697-petes-peril.json](./215697-petes-peril.json) |
 | Pete's World | 375575 | [375575-petes-world.json](./375575-petes-world.json) |
 | Peter and the Wolf | 72455 | [72455-peter-and-the-wolf.json](./72455-peter-and-the-wolf.json) |
+| Peter and the Wolf: The Case of the Artifact of Adventure | 432345 | [432345-peter-and-the-wolf-the-case-of-the-artifact-of-adventure.json](./432345-peter-and-the-wolf-the-case-of-the-artifact-of-adventure.json) |
 | Peter Beardsley's International Football | 15339 | [15339-peter-beardsleys-international-football.json](./15339-peter-beardsleys-international-football.json) |
 | Peter Flat's Inflatable Adventures | 356997 | [356997-peter-flats-inflatable-adventures.json](./356997-peter-flats-inflatable-adventures.json) |
 | Peter Frankl: Puzzle no Tou | 254499 | [254499-peter-frankl-puzzle-no-tou.json](./254499-peter-frankl-puzzle-no-tou.json) |
@@ -18261,6 +18263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Gaiaray | 71022 | [71022-project-gaiaray.json](./71022-project-gaiaray.json) |
 | Project Gaiden Final Conflict | 415398 | [415398-project-gaiden-final-conflict.json](./415398-project-gaiden-final-conflict.json) |
 | Project Galaxy | 286997 | [286997-project-galaxy.json](./286997-project-galaxy.json) |
+| Project Gears | 432356 | [432356-project-gears.json](./432356-project-gears.json) |
 | Project Genesis | 114409 | [114409-project-genesis.json](./114409-project-genesis.json) |
 | Project Genom: Gold Avalon Pack | 225569 | [225569-project-genom-gold-avalon-pack.json](./225569-project-genom-gold-avalon-pack.json) |
 | Project Genom: Silver Avalon Pack | 225570 | [225570-project-genom-silver-avalon-pack.json](./225570-project-genom-silver-avalon-pack.json) |
@@ -20598,6 +20601,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pursuit of the Pink Panther | 282735 | [282735-pursuit-of-the-pink-panther.json](./282735-pursuit-of-the-pink-panther.json) |
 | Puru-Chara Friends: Hoppe-chan to Sanrio Characters | 115185 | [115185-puru-chara-friends-hoppe-chan-to-sanrio-characters.json](./115185-puru-chara-friends-hoppe-chan-to-sanrio-characters.json) |
 | Purumui Purumui | 143677 | [143677-purumui-purumui.json](./143677-purumui-purumui.json) |
+| Pururun Pose Show | 432331 | [432331-pururun-pose-show.json](./432331-pururun-pose-show.json) |
 | Pururun! Shizuku-chan: Asonde Tanoshiku Nouryoku Up | 327618 | [327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json](./327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json) |
 | Push | 266965 | [266965-push.json](./266965-push.json) |
 | Push | 55799 | [55799-push.json](./55799-push.json) |
