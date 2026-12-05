@@ -3101,6 +3101,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tau Defense | 120859 | [120859-tau-defense.json](./120859-tau-defense.json) |
 | TAU-09 | 392942 | [392942-tau-09.json](./392942-tau-09.json) |
 | TauCeti Unknown Origin | 130911 | [130911-tauceti-unknown-origin.json](./130911-tauceti-unknown-origin.json) |
+| Taulu | 432072 | [432072-taulu.json](./432072-taulu.json) |
 | Taur | 128799 | [128799-taur.json](./128799-taur.json) |
 | Tauren maze | 164057 | [164057-tauren-maze.json](./164057-tauren-maze.json) |
 | Taurian Defense | 283433 | [283433-taurian-defense.json](./283433-taurian-defense.json) |
@@ -3246,6 +3247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taz | 100183 | [100183-taz.json](./100183-taz.json) |
 | Taz Cebula's Brides of Vampira: The Circle of Seven | 273402 | [273402-taz-cebulas-brides-of-vampira-the-circle-of-seven.json](./273402-taz-cebulas-brides-of-vampira-the-circle-of-seven.json) |
 | Taz Express | 3345 | [3345-taz-express.json](./3345-taz-express.json) |
+| Taz in Escape From Mars | 432092 | [432092-taz-in-escape-from-mars.json](./432092-taz-in-escape-from-mars.json) |
 | Taz in Escape From Mars | 8065 | [8065-taz-in-escape-from-mars.json](./8065-taz-in-escape-from-mars.json) |
 | Taz-Mania | 158990 | [158990-taz-mania.json](./158990-taz-mania.json) |
 | Taz-Mania | 19137 | [19137-taz-mania.json](./19137-taz-mania.json) |
@@ -14488,6 +14490,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Heroes: Trails of Cold Steel IV - Eternal Preservation Edition | 167068 | [167068-the-legend-of-heroes-trails-of-cold-steel-iv-eternal-preservation-edition.json](./167068-the-legend-of-heroes-trails-of-cold-steel-iv-eternal-preservation-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Frontline Edition | 136014 | [136014-the-legend-of-heroes-trails-of-cold-steel-iv-frontline-edition.json](./136014-the-legend-of-heroes-trails-of-cold-steel-iv-frontline-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Juna's "Crossbell Resistance" Costume | 432216 | [432216-the-legend-of-heroes-trails-of-cold-steel-iv-junas-crossbell-resistance-costume.json](./432216-the-legend-of-heroes-trails-of-cold-steel-iv-junas-crossbell-resistance-costume.json) |
+| The Legend of Heroes: Trails of Cold Steel IV - Launch Anniversary Set | 432057 | [432057-the-legend-of-heroes-trails-of-cold-steel-iv-launch-anniversary-set.json](./432057-the-legend-of-heroes-trails-of-cold-steel-iv-launch-anniversary-set.json) |
+| The Legend of Heroes: Trails of Cold Steel IV - Musse's "Qilin Dress" Costume | 432058 | [432058-the-legend-of-heroes-trails-of-cold-steel-iv-musses-qilin-dress-costume.json](./432058-the-legend-of-heroes-trails-of-cold-steel-iv-musses-qilin-dress-costume.json) |
+| The Legend of Heroes: Trails of Cold Steel IV - Rean's "True Dark Prince Rean" Costume | 432056 | [432056-the-legend-of-heroes-trails-of-cold-steel-iv-reans-true-dark-prince-rean-costume.json](./432056-the-legend-of-heroes-trails-of-cold-steel-iv-reans-true-dark-prince-rean-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Standard Costume Bundle | 227335 | [227335-the-legend-of-heroes-trails-of-cold-steel-iv-standard-costume-bundle.json](./227335-the-legend-of-heroes-trails-of-cold-steel-iv-standard-costume-bundle.json) |
 | The Legend of Heroes: Trails Through Daybreak | 141833 | [141833-the-legend-of-heroes-trails-through-daybreak.json](./141833-the-legend-of-heroes-trails-through-daybreak.json) |
 | The Legend of Heroes: Trails through Daybreak - Accessories Set | 300909 | [300909-the-legend-of-heroes-trails-through-daybreak-accessories-set.json](./300909-the-legend-of-heroes-trails-through-daybreak-accessories-set.json) |
@@ -21958,6 +21963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Windows Are Gone | 267093 | [267093-the-windows-are-gone.json](./267093-the-windows-are-gone.json) |
 | The Windows Satan Game | 418168 | [418168-the-windows-satan-game.json](./418168-the-windows-satan-game.json) |
 | The Winds Rising | 259875 | [259875-the-winds-rising.json](./259875-the-winds-rising.json) |
+| The Windzen Legend | 432253 | [432253-the-windzen-legend.json](./432253-the-windzen-legend.json) |
 | The Wine Hunt: Aim Fidelity | 257975 | [257975-the-wine-hunt-aim-fidelity.json](./257975-the-wine-hunt-aim-fidelity.json) |
 | The Wine Story | 203685 | [203685-the-wine-story.json](./203685-the-wine-story.json) |
 | The Wing of Madoola | 65699 | [65699-the-wing-of-madoola.json](./65699-the-wing-of-madoola.json) |
@@ -23183,6 +23189,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This City at Night | 232779 | [232779-this-city-at-night.json](./232779-this-city-at-night.json) |
 | This Company of Mine | 309355 | [309355-this-company-of-mine.json](./309355-this-company-of-mine.json) |
 | This Dead Winter | 124928 | [124928-this-dead-winter.json](./124928-this-dead-winter.json) |
+| This Desert Won't Vacuum Itself | 432077 | [432077-this-desert-wont-vacuum-itself.json](./432077-this-desert-wont-vacuum-itself.json) |
 | This Discord Has Ghosts in it | 134647 | [134647-this-discord-has-ghosts-in-it.json](./134647-this-discord-has-ghosts-in-it.json) |
 | This Emptiness | 229598 | [229598-this-emptiness.json](./229598-this-emptiness.json) |
 | This Floor Is Mine | 428646 | [428646-this-floor-is-mine.json](./428646-this-floor-is-mine.json) |
