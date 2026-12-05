@@ -1576,7 +1576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Helion | 317863 | [317863-last-helion.json](./317863-last-helion.json) |
 | Last Hero | 196430 | [196430-last-hero.json](./196430-last-hero.json) |
 | Last Heroes | 35248 | [35248-last-heroes.json](./35248-last-heroes.json) |
-| Last Heroes 3 | 18643 | [18643-last-heroes-3.json](./18643-last-heroes-3.json) |
 | Last Heroes 4 | 29167 | [29167-last-heroes-4.json](./29167-last-heroes-4.json) |
 | Last Hit Titan | 337476 | [337476-last-hit-titan.json](./337476-last-hit-titan.json) |
 | Last Holiday | 224568 | [224568-last-holiday.json](./224568-last-holiday.json) |
@@ -3535,7 +3534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legions of Tyrandel | 31123 | [31123-legions-of-tyrandel.json](./31123-legions-of-tyrandel.json) |
 | Legions: Overdrive | 72933 | [72933-legions-overdrive.json](./72933-legions-overdrive.json) |
 | Legionwood 1: Tale of the Two Swords | 83073 | [83073-legionwood-1-tale-of-the-two-swords.json](./83073-legionwood-1-tale-of-the-two-swords.json) |
-| Legionwood 2: Rise of the Eternal's Realm | 19146 | [19146-legionwood-2-rise-of-the-eternals-realm.json](./19146-legionwood-2-rise-of-the-eternals-realm.json) |
 | Legionwood: Tale of the Two Swords | 33016 | [33016-legionwood-tale-of-the-two-swords.json](./33016-legionwood-tale-of-the-two-swords.json) |
 | Legitimate Space Corp Simulator LLC | 347291 | [347291-legitimate-space-corp-simulator-llc.json](./347291-legitimate-space-corp-simulator-llc.json) |
 | Legna Tactica | 26666 | [26666-legna-tactica.json](./26666-legna-tactica.json) |
@@ -3948,6 +3946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leksi | 361909 | [361909-leksi.json](./361909-leksi.json) |
 | Lelie Navigation! | 156057 | [156057-lelie-navigation.json](./156057-lelie-navigation.json) |
 | Lelu | 321877 | [321877-lelu.json](./321877-lelu.json) |
+| LEM | 409461 | [409461-lem.json](./409461-lem.json) |
 | Lem-Amaze! | 126570 | [126570-lem-amaze.json](./126570-lem-amaze.json) |
 | Lema Sabachthani | 323721 | [323721-lema-sabachthani.json](./323721-lema-sabachthani.json) |
 | Leman | 172254 | [172254-leman.json](./172254-leman.json) |
@@ -4717,6 +4716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letter Wizard Arcade | 233201 | [233201-letter-wizard-arcade.json](./233201-letter-wizard-arcade.json) |
 | Letter Zap! | 70430 | [70430-letter-zap.json](./70430-letter-zap.json) |
 | Letter-Setter | 55452 | [55452-letter-setter.json](./55452-letter-setter.json) |
+| Letter: A Letter Guessing Game | 409463 | [409463-letter-a-letter-guessing-game.json](./409463-letter-a-letter-guessing-game.json) |
 | Letteral | 242795 | [242795-letteral.json](./242795-letteral.json) |
 | Letterally | 400861 | [400861-letterally.json](./400861-letterally.json) |
 | Letterary | 232122 | [232122-letterary.json](./232122-letterary.json) |
@@ -5146,6 +5146,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lieve Oma | 27648 | [27648-lieve-oma.json](./27648-lieve-oma.json) |
 | Lièyàn Chuánqí | 154348 | [154348-lieyan-chuanqi.json](./154348-lieyan-chuanqi.json) |
 | Lif | 35869 | [35869-lif.json](./35869-lif.json) |
+| Life | 409464 | [409464-life.json](./409464-life.json) |
 | Life // Blood | 293679 | [293679-life-blood.json](./293679-life-blood.json) |
 | Life & Crimes | 280732 | [280732-life-and-crimes.json](./280732-life-and-crimes.json) |
 | Life & Death | 12177 | [12177-life-and-death.json](./12177-life-and-death.json) |
@@ -5206,6 +5207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life Gallery | 154326 | [154326-life-gallery.json](./154326-life-gallery.json) |
 | Life Goals | 102144 | [102144-life-goals.json](./102144-life-goals.json) |
 | Life Hutch VR | 121610 | [121610-life-hutch-vr.json](./121610-life-hutch-vr.json) |
+| Life II | 409465 | [409465-life-ii.json](./409465-life-ii.json) |
 | Life in Adventure | 208079 | [208079-life-in-adventure.json](./208079-life-in-adventure.json) |
 | Life in Bunker | 34451 | [34451-life-in-bunker.json](./34451-life-in-bunker.json) |
 | Life In Captivity | 135321 | [135321-life-in-captivity.json](./135321-life-in-captivity.json) |
@@ -8169,7 +8171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Logistical: USA - Oregon | 59231 | [59231-logistical-usa-oregon.json](./59231-logistical-usa-oregon.json) |
 | Logistical: USA - Wisconsin | 74488 | [74488-logistical-usa-wisconsin.json](./74488-logistical-usa-wisconsin.json) |
 | Logistics Central | 271720 | [271720-logistics-central.json](./271720-logistics-central.json) |
-| Logistics Company | 17936 | [17936-logistics-company.json](./17936-logistics-company.json) |
 | Logistics Expert | 120040 | [120040-logistics-expert.json](./120040-logistics-expert.json) |
 | Logistics Inc | 183877 | [183877-logistics-inc.json](./183877-logistics-inc.json) |
 | Logistics Simulator | 161346 | [161346-logistics-simulator.json](./161346-logistics-simulator.json) |
@@ -10588,7 +10589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lower to Higher | 102072 | [102072-lower-to-higher.json](./102072-lower-to-higher.json) |
 | Lower? Higher! | 303640 | [303640-lower-higher.json](./303640-lower-higher.json) |
 | Lower? Higher!: Buy or Bye | 341186 | [341186-lower-higher-buy-or-bye.json](./341186-lower-higher-buy-or-bye.json) |
-| Lowglow | 18190 | [18190-lowglow.json](./18190-lowglow.json) |
 | Lowland Keepers | 328956 | [328956-lowland-keepers.json](./328956-lowland-keepers.json) |
 | Lowlander II: Lowerlander | 104706 | [104706-lowlander-ii-lowerlander.json](./104706-lowlander-ii-lowerlander.json) |
 | Lowlife | 208016 | [208016-lowlife.json](./208016-lowlife.json) |
