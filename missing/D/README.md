@@ -13841,6 +13841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doink! | 227626 | [227626-doink.json](./227626-doink.json) |
 | Dojagi: The Korean Pottery | 112371 | [112371-dojagi-the-korean-pottery.json](./112371-dojagi-the-korean-pottery.json) |
 | Dojini | 108041 | [108041-dojini.json](./108041-dojini.json) |
+| Dojo | 431307 | [431307-dojo.json](./431307-dojo.json) |
 | Dojo Assault | 249847 | [249847-dojo-assault.json](./249847-dojo-assault.json) |
 | Dojo City | 311155 | [311155-dojo-city.json](./311155-dojo-city.json) |
 | Dojo Corridor | 147350 | [147350-dojo-corridor.json](./147350-dojo-corridor.json) |
@@ -18192,6 +18193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draw to Collect: Sorting Line | 231965 | [231965-draw-to-collect-sorting-line.json](./231965-draw-to-collect-sorting-line.json) |
 | Draw to Smash: Logic Puzzle | 372148 | [372148-draw-to-smash-logic-puzzle.json](./372148-draw-to-smash-logic-puzzle.json) |
 | Draw Two Save: Save the man | 197363 | [197363-draw-two-save-save-the-man.json](./197363-draw-two-save-save-the-man.json) |
+| Draw Until Dead | 431524 | [431524-draw-until-dead.json](./431524-draw-until-dead.json) |
 | Draw Wario | 328684 | [328684-draw-wario.json](./328684-draw-wario.json) |
 | Draw World | 346538 | [346538-draw-world.json](./346538-draw-world.json) |
 | Draw Your Game | 52068 | [52068-draw-your-game.json](./52068-draw-your-game.json) |
@@ -19558,6 +19560,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DROD: Smitemaster's Selection Expansions 9+10 | 321314 | [321314-drod-smitemasters-selection-expansions-9-10.json](./321314-drod-smitemasters-selection-expansions-9-10.json) |
 | DROD: The City Beneath | 9086 | [9086-drod-the-city-beneath.json](./9086-drod-the-city-beneath.json) |
 | Drogna | 13709 | [13709-drogna.json](./13709-drogna.json) |
+| Droheawen | 431396 | [431396-droheawen.json](./431396-droheawen.json) |
 | Droian | 319220 | [319220-droian.json](./319220-droian.json) |
 | Droid Assault | 9704 | [9704-droid-assault.json](./9704-droid-assault.json) |
 | Droid Death VR | 219762 | [219762-droid-death-vr.json](./219762-droid-death-vr.json) |
