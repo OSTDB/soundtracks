@@ -17313,6 +17313,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Molly: Can You Survive 100 Nights? | 117211 | [117211-molly-can-you-survive-100-nights.json](./117211-molly-can-you-survive-100-nights.json) |
 | Molly: fear of clowns | 126613 | [126613-molly-fear-of-clowns.json](./126613-molly-fear-of-clowns.json) |
 | Molly: The Near Mint Hero | 385355 | [385355-molly-the-near-mint-hero.json](./385355-molly-the-near-mint-hero.json) |
+| Molly's Marvelous Photos | 433274 | [433274-mollys-marvelous-photos.json](./433274-mollys-marvelous-photos.json) |
 | Mollycoddle Mayhem | 149318 | [149318-mollycoddle-mayhem.json](./149318-mollycoddle-mayhem.json) |
 | Molnspelet | 19813 | [19813-molnspelet.json](./19813-molnspelet.json) |
 | Molo's Revenge | 323255 | [323255-molos-revenge.json](./323255-molos-revenge.json) |
@@ -18691,6 +18692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Survivors: Echo Edition | 347329 | [347329-monster-survivors-echo-edition.json](./347329-monster-survivors-echo-edition.json) |
 | Monster Survivors: Rootsy Edition | 357017 | [357017-monster-survivors-rootsy-edition.json](./357017-monster-survivors-rootsy-edition.json) |
 | Monster Sweethearts | 177959 | [177959-monster-sweethearts.json](./177959-monster-sweethearts.json) |
+| Monster Sweethearts Recut | 433279 | [433279-monster-sweethearts-recut.json](./433279-monster-sweethearts-recut.json) |
 | Monster Sweetie | 232173 | [232173-monster-sweetie.json](./232173-monster-sweetie.json) |
 | Monster Tale | 21078 | [21078-monster-tale.json](./21078-monster-tale.json) |
 | Monster Tale Ultimate | 60450 | [60450-monster-tale-ultimate.json](./60450-monster-tale-ultimate.json) |
@@ -20601,6 +20603,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moto Rush GT: Ultra Edition | 332512 | [332512-moto-rush-gt-ultra-edition.json](./332512-moto-rush-gt-ultra-edition.json) |
 | Moto Rush Reborn | 302969 | [302969-moto-rush-reborn.json](./302969-moto-rush-reborn.json) |
 | Moto Shachiku no Ore ga Bishoujo JK ni Hirowarete Amaama Iyasare Ero Dousei Seikatsu | 409826 | [409826-moto-shachiku-no-ore-ga-bishoujo-jk-ni-hirowarete-amaama-iyasare-ero-dousei-seikatsu.json](./409826-moto-shachiku-no-ore-ga-bishoujo-jk-ni-hirowarete-amaama-iyasare-ero-dousei-seikatsu.json) |
+| Moto Traffic Race 2 | 433296 | [433296-moto-traffic-race-2.json](./433296-moto-traffic-race-2.json) |
 | Moto Trial Turbo | 402674 | [402674-moto-trial-turbo.json](./402674-moto-trial-turbo.json) |
 | Moto Trophy VR | 226147 | [226147-moto-trophy-vr.json](./226147-moto-trophy-vr.json) |
 | Moto Vlog Brasil | 257137 | [257137-moto-vlog-brasil.json](./257137-moto-vlog-brasil.json) |
