@@ -4500,6 +4500,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Green Donkey | 278286 | [278286-red-green-donkey.json](./278286-red-green-donkey.json) |
 | Red Grimly Tale | 397131 | [397131-red-grimly-tale.json](./397131-red-grimly-tale.json) |
 | Red Gun | 196609 | [196609-red-gun.json](./196609-red-gun.json) |
+| Red Hair Larry | 431455 | [431455-red-hair-larry.json](./431455-red-hair-larry.json) |
 | Red Hallways: Horror | 413953 | [413953-red-hallways-horror.json](./413953-red-hallways-horror.json) |
 | Red Handed | 144544 | [144544-red-handed.json](./144544-red-handed.json) |
 | Red Hands: 2-Player Game | 174002 | [174002-red-hands-2-player-game.json](./174002-red-hands-2-player-game.json) |
@@ -12184,6 +12185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roman Empire Simulator | 280610 | [280610-roman-empire-simulator.json](./280610-roman-empire-simulator.json) |
 | Roman Empire vs. Barbarians | 235734 | [235734-roman-empire-vs-barbarians.json](./235734-roman-empire-vs-barbarians.json) |
 | Roman Empire Wars | 158644 | [158644-roman-empire-wars.json](./158644-roman-empire-wars.json) |
+| Roman Reine | 431457 | [431457-roman-reine.json](./431457-roman-reine.json) |
 | Roman Rumble | 374815 | [374815-roman-rumble.json](./374815-roman-rumble.json) |
 | Roman Sacrifice in Córdoba | 74447 | [74447-roman-sacrifice-in-cordoba.json](./74447-roman-sacrifice-in-cordoba.json) |
 | Roman Sands | 124748 | [124748-roman-sands.json](./124748-roman-sands.json) |
@@ -12819,6 +12821,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rose Guns Days: The Best | 274250 | [274250-rose-guns-days-the-best.json](./274250-rose-guns-days-the-best.json) |
 | Rose Hips | 395037 | [395037-rose-hips.json](./395037-rose-hips.json) |
 | Rose in the Embers | 238910 | [238910-rose-in-the-embers.json](./238910-rose-in-the-embers.json) |
+| Rose Knight | 431447 | [431447-rose-knight.json](./431447-rose-knight.json) |
 | Rose Knight and Thorn Witch | 166359 | [166359-rose-knight-and-thorn-witch.json](./166359-rose-knight-and-thorn-witch.json) |
 | Rose O'Neill Kewpie Bomberman | 198036 | [198036-rose-oneill-kewpie-bomberman.json](./198036-rose-oneill-kewpie-bomberman.json) |
 | Rose of Dragontail | 420421 | [420421-rose-of-dragontail.json](./420421-rose-of-dragontail.json) |
