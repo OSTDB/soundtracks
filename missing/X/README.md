@@ -795,6 +795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xera: Survival | 103538 | [103538-xera-survival.json](./103538-xera-survival.json) |
 | Xerd no Densetsu | 298848 | [298848-xerd-no-densetsu.json](./298848-xerd-no-densetsu.json) |
 | Xerd no Densetsu 2: Xerd!! Gishin no Ryouiki | 298851 | [298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json](./298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json) |
+| Xerenge | 424582 | [424582-xerenge.json](./424582-xerenge.json) |
 | Xerix | 93458 | [93458-xerix.json](./93458-xerix.json) |
 | Xermatt Redux | 196089 | [196089-xermatt-redux.json](./196089-xermatt-redux.json) |
 | Xerme | 264517 | [264517-xerme.json](./264517-xerme.json) |
