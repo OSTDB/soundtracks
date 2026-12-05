@@ -4577,6 +4577,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pelican Harbor | 302057 | [302057-pelican-harbor.json](./302057-pelican-harbor.json) |
 | Pelican Post | 338966 | [338966-pelican-post.json](./338966-pelican-post.json) |
 | Pelikeeper | 381193 | [381193-pelikeeper.json](./381193-pelikeeper.json) |
+| Pelipper Town | 417808 | [417808-pelipper-town.json](./417808-pelipper-town.json) |
 | Pellet Dodge | 232782 | [232782-pellet-dodge.json](./232782-pellet-dodge.json) |
 | Pellet Packer: Cookie Crunch | 270965 | [270965-pellet-packer-cookie-crunch.json](./270965-pellet-packer-cookie-crunch.json) |
 | Pellet Packer: Micro Munch | 270956 | [270956-pellet-packer-micro-munch.json](./270956-pellet-packer-micro-munch.json) |
@@ -13375,6 +13376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Unite: Season 1 | 194419 | [194419-pokemon-unite-season-1.json](./194419-pokemon-unite-season-1.json) |
 | Pokémon Unite: Season 2 | 194418 | [194418-pokemon-unite-season-2.json](./194418-pokemon-unite-season-2.json) |
 | Pokémon Unite: Season 3 | 194420 | [194420-pokemon-unite-season-3.json](./194420-pokemon-unite-season-3.json) |
+| Pokémon Unknown | 413927 | [413927-pokemon-unknown.json](./413927-pokemon-unknown.json) |
 | Pokémon Unova Red | 296827 | [296827-pokemon-unova-red.json](./296827-pokemon-unova-red.json) |
 | Pokémon Uranium | 24949 | [24949-pokemon-uranium.json](./24949-pokemon-uranium.json) |
 | Pokémon Vanguard | 242897 | [242897-pokemon-vanguard.json](./242897-pokemon-vanguard.json) |
@@ -14250,6 +14252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pomelo & Friends: Sevilla | 373137 | [373137-pomelo-and-friends-sevilla.json](./373137-pomelo-and-friends-sevilla.json) |
 | Pomeraider | 316381 | [316381-pomeraider.json](./316381-pomeraider.json) |
 | Pomeron no Senshi Tachi 2 | 392992 | [392992-pomeron-no-senshi-tachi-2.json](./392992-pomeron-no-senshi-tachi-2.json) |
+| Pomme.gg | 417797 | [417797-pomme-gg.json](./417797-pomme-gg.json) |
 | Pommy | 86103 | [86103-pommy.json](./86103-pommy.json) |
 | Pomo Post | 319389 | [319389-pomo-post.json](./319389-pomo-post.json) |
 | PomoFarm | 207089 | [207089-pomofarm.json](./207089-pomofarm.json) |
@@ -16675,6 +16678,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prince Naseem Boxing | 50024 | [50024-prince-naseem-boxing.json](./50024-prince-naseem-boxing.json) |
 | Prince Nikolai and the Vampires | 192602 | [192602-prince-nikolai-and-the-vampires.json](./192602-prince-nikolai-and-the-vampires.json) |
 | Prince of Arabia | 375916 | [375916-prince-of-arabia.json](./375916-prince-of-arabia.json) |
+| Prince of Cricket | 417599 | [417599-prince-of-cricket.json](./417599-prince-of-cricket.json) |
 | Prince of Darkness Jr. | 371973 | [371973-prince-of-darkness-jr.json](./371973-prince-of-darkness-jr.json) |
 | Prince of Destruction | 171528 | [171528-prince-of-destruction.json](./171528-prince-of-destruction.json) |
 | Prince of Egypt | 404332 | [404332-prince-of-egypt.json](./404332-prince-of-egypt.json) |
