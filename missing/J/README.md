@@ -1837,7 +1837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jibi Land: Princess Town | 299212 | [299212-jibi-land-princess-town.json](./299212-jibi-land-princess-town.json) |
 | Jice | 183978 | [183978-jice.json](./183978-jice.json) |
 | Jida Chronicle Chaos frontier | 76407 | [76407-jida-chronicle-chaos-frontier.json](./76407-jida-chronicle-chaos-frontier.json) |
-| Jidousha Shakai | 28419 | [28419-jidousha-shakai.json](./28419-jidousha-shakai.json) |
 | Jieitai World | 254449 | [254449-jieitai-world.json](./254449-jieitai-world.json) |
 | Jiēxiànyuán de Shǐmìng | 161164 | [161164-jiexianyuan-de-shiming.json](./161164-jiexianyuan-de-shiming.json) |
 | Jiffy | 142690 | [142690-jiffy.json](./142690-jiffy.json) |
@@ -2727,6 +2726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | John Deere: Drive Green | 139805 | [139805-john-deere-drive-green.json](./139805-john-deere-drive-green.json) |
 | John Deere: Harvest in the Heartland | 20896 | [20896-john-deere-harvest-in-the-heartland.json](./20896-john-deere-harvest-in-the-heartland.json) |
 | John Deere: North American Farmer | 210130 | [210130-john-deere-north-american-farmer.json](./210130-john-deere-north-american-farmer.json) |
+| John Delivery | 401520 | [401520-john-delivery.json](./401520-john-delivery.json) |
 | John Doe | 217606 | [217606-john-doe.json](./217606-john-doe.json) |
 | John Doe + | 217607 | [217607-john-doe.json](./217607-john-doe.json) |
 | John Elway in Space | 332214 | [332214-john-elway-in-space.json](./332214-john-elway-in-space.json) |
@@ -2756,6 +2756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | John Mambo | 101268 | [101268-john-mambo.json](./101268-john-mambo.json) |
 | John Man | 299348 | [299348-john-man.json](./299348-john-man.json) |
 | John Novak | 270552 | [270552-john-novak.json](./270552-john-novak.json) |
+| John Packadge | 401519 | [401519-john-packadge.json](./401519-john-packadge.json) |
 | John Parkour | 345254 | [345254-john-parkour.json](./345254-john-parkour.json) |
 | John Ray Space Adventure | 200210 | [200210-john-ray-space-adventure.json](./200210-john-ray-space-adventure.json) |
 | John Saul's Blackstone Chronicles | 3223 | [3223-john-sauls-blackstone-chronicles.json](./3223-john-sauls-blackstone-chronicles.json) |
@@ -3782,6 +3783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump You+ | 332351 | [332351-jump-you.json](./332351-jump-you.json) |
 | Jump Yuusha | 222423 | [222423-jump-yuusha.json](./222423-jump-yuusha.json) |
 | Jump-Jump | 212018 | [212018-jump-jump.json](./212018-jump-jump.json) |
+| Jump-Man | 409131 | [409131-jump-man.json](./409131-jump-man.json) |
 | Jump, challenge 100 floors | 247662 | [247662-jump-challenge-100-floors.json](./247662-jump-challenge-100-floors.json) |
 | Jump, Dodge, Die, Repeat | 246821 | [246821-jump-dodge-die-repeat.json](./246821-jump-dodge-die-repeat.json) |
 | Jump, Froggy! Jump! | 286016 | [286016-jump-froggy-jump.json](./286016-jump-froggy-jump.json) |
