@@ -695,6 +695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yggdrasil Defenders | 358279 | [358279-yggdrasil-defenders.json](./358279-yggdrasil-defenders.json) |
 | Yggdrasil Jigsaw Puzzle | 116825 | [116825-yggdrasil-jigsaw-puzzle.json](./116825-yggdrasil-jigsaw-puzzle.json) |
 | Yggdrasill | 251851 | [251851-yggdrasill.json](./251851-yggdrasill.json) |
+| YGO Duel Origins | 431934 | [431934-ygo-duel-origins.json](./431934-ygo-duel-origins.json) |
 | YGO Omega | 139411 | [139411-ygo-omega.json](./139411-ygo-omega.json) |
 | Yī Jiàn Zhǎn Xiān | 165724 | [165724-yi-jian-zhan-xian.json](./165724-yi-jian-zhan-xian.json) |
 | Yī Rén zhī Xià zhī Xún Qì Mízōng | 431266 | [431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json](./431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json) |
