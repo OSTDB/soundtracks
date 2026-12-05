@@ -855,7 +855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echelon | 55093 | [55093-echelon.json](./55093-echelon.json) |
 | Echelon 2D | 24460 | [24460-echelon-2d.json](./24460-echelon-2d.json) |
 | Echelon: Explore, Discover and Eliminate | 61837 | [61837-echelon-explore-discover-and-eliminate.json](./61837-echelon-explore-discover-and-eliminate.json) |
-| Echelon: Wind Warriors | 17578 | [17578-echelon-wind-warriors.json](./17578-echelon-wind-warriors.json) |
 | Echeross | 430763 | [430763-echeross.json](./430763-echeross.json) |
 | Echidna Wars DX | 382894 | [382894-echidna-wars-dx.json](./382894-echidna-wars-dx.json) |
 | Echo | 136715 | [136715-echo.json](./136715-echo.json) |
@@ -911,7 +910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echo of the Last Light | 226812 | [226812-echo-of-the-last-light.json](./226812-echo-of-the-last-light.json) |
 | Echo of the Walls | 379179 | [379179-echo-of-the-walls.json](./379179-echo-of-the-walls.json) |
 | Echo of the Waves | 263815 | [263815-echo-of-the-waves.json](./263815-echo-of-the-waves.json) |
-| Echo of the Wilds | 17514 | [17514-echo-of-the-wilds.json](./17514-echo-of-the-wilds.json) |
 | Echo Pandemic | 404333 | [404333-echo-pandemic.json](./404333-echo-pandemic.json) |
 | Echo Point Nova | 243932 | [243932-echo-point-nova.json](./243932-echo-point-nova.json) |
 | Echo Point Nova: Under the Clouds | 364276 | [364276-echo-point-nova-under-the-clouds.json](./364276-echo-point-nova-under-the-clouds.json) |
@@ -3915,7 +3913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empower | 159478 | [159478-empower.json](./159478-empower.json) |
 | Empower Your Intent | 347188 | [347188-empower-your-intent.json](./347188-empower-your-intent.json) |
 | Empress of Gold | 74568 | [74568-empress-of-gold.json](./74568-empress-of-gold.json) |
-| Empress of The Deep 2: Song of The Blue Whale | 17369 | [17369-empress-of-the-deep-2-song-of-the-blue-whale.json](./17369-empress-of-the-deep-2-song-of-the-blue-whale.json) |
 | Empress of the Deep 3: Legacy of the Phoenix | 294209 | [294209-empress-of-the-deep-3-legacy-of-the-phoenix.json](./294209-empress-of-the-deep-3-legacy-of-the-phoenix.json) |
 | Empress of the Deep 3: Legacy of the Phoenix - Collector's Edition | 426072 | [426072-empress-of-the-deep-3-legacy-of-the-phoenix-collectors-edition.json](./426072-empress-of-the-deep-3-legacy-of-the-phoenix-collectors-edition.json) |
 | Empress's Choice | 245047 | [245047-empresss-choice.json](./245047-empresss-choice.json) |
@@ -6490,7 +6487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Laser Trap | 332926 | [332926-escape-the-laser-trap.json](./332926-escape-the-laser-trap.json) |
 | Escape the Living Nebula | 188709 | [188709-escape-the-living-nebula.json](./188709-escape-the-living-nebula.json) |
 | Escape the Loop | 30183 | [30183-escape-the-loop.json](./30183-escape-the-loop.json) |
-| Escape The Lost Kingdom: The Forgotten Pharaoh | 17293 | [17293-escape-the-lost-kingdom-the-forgotten-pharaoh.json](./17293-escape-the-lost-kingdom-the-forgotten-pharaoh.json) |
 | Escape the Lost Pyramid | 111830 | [111830-escape-the-lost-pyramid.json](./111830-escape-the-lost-pyramid.json) |
 | Escape the Mad Empire | 217233 | [217233-escape-the-mad-empire.json](./217233-escape-the-mad-empire.json) |
 | Escape the Manor | 128840 | [128840-escape-the-manor.json](./128840-escape-the-manor.json) |
@@ -8347,7 +8343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Origin | 348814 | [348814-evil-origin.json](./348814-evil-origin.json) |
 | Evil Plays Dice | 381370 | [381370-evil-plays-dice.json](./381370-evil-plays-dice.json) |
 | Evil Pongon Game | 376158 | [376158-evil-pongon-game.json](./376158-evil-pongon-game.json) |
-| Evil Pumpkin: The Lost Halloween | 17387 | [17387-evil-pumpkin-the-lost-halloween.json](./17387-evil-pumpkin-the-lost-halloween.json) |
 | Evil Reap | 196170 | [196170-evil-reap.json](./196170-evil-reap.json) |
 | Evil Resistance: Morning of the Dead | 55183 | [55183-evil-resistance-morning-of-the-dead.json](./55183-evil-resistance-morning-of-the-dead.json) |
 | Evil Returns | 299768 | [299768-evil-returns.json](./299768-evil-returns.json) |
@@ -8541,7 +8536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evony: The King's Return | 197880 | [197880-evony-the-kings-return.json](./197880-evony-the-kings-return.json) |
 | EvoPet | 250563 | [250563-evopet.json](./250563-evopet.json) |
 | Evoplasm | 309859 | [309859-evoplasm.json](./309859-evoplasm.json) |
-| Evopollution | 17313 | [17313-evopollution.json](./17313-evopollution.json) |
 | Evorales | 163020 | [163020-evorales.json](./163020-evorales.json) |
 | Evorevo | 236839 | [236839-evorevo.json](./236839-evorevo.json) |
 | Evoruption | 422584 | [422584-evoruption.json](./422584-evoruption.json) |
@@ -8958,7 +8952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ExoDomia | 394911 | [394911-exodomia.json](./394911-exodomia.json) |
 | Exodos | 297069 | [297069-exodos.json](./297069-exodos.json) |
 | Exodus | 108663 | [108663-exodus.json](./108663-exodus.json) |
-| Exodus | 17643 | [17643-exodus.json](./17643-exodus.json) |
 | Exodus | 212237 | [212237-exodus.json](./212237-exodus.json) |
 | Exodus | 244831 | [244831-exodus.json](./244831-exodus.json) |
 | Exodus | 265369 | [265369-exodus.json](./265369-exodus.json) |
