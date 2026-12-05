@@ -6478,6 +6478,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go, Diego, Go!: Diego's Underwater Adventure | 413701 | [413701-go-diego-go-diegos-underwater-adventure.json](./413701-go-diego-go-diegos-underwater-adventure.json) |
 | Go, Go Cowboy | 149669 | [149669-go-go-cowboy.json](./149669-go-go-cowboy.json) |
 | Go, Go, Knight! | 195004 | [195004-go-go-knight.json](./195004-go-go-knight.json) |
+| Go, My Pretties! | 432079 | [432079-go-my-pretties.json](./432079-go-my-pretties.json) |
 | Go, Poliwrath! | 79385 | [79385-go-poliwrath.json](./79385-go-poliwrath.json) |
 | Go, Smile | 246336 | [246336-go-smile.json](./246336-go-smile.json) |
 | Go, Sprout! | 200397 | [200397-go-sprout.json](./200397-go-sprout.json) |
@@ -10145,6 +10146,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Great Traveler | 294013 | [294013-great-traveler.json](./294013-great-traveler.json) |
 | Great User Wars | 56098 | [56098-great-user-wars.json](./56098-great-user-wars.json) |
 | Great Utopia | 129016 | [129016-great-utopia.json](./129016-great-utopia.json) |
+| Great Vehicle Embezzlement | 432019 | [432019-great-vehicle-embezzlement.json](./432019-great-vehicle-embezzlement.json) |
 | Great Volleyball | 46150 | [46150-great-volleyball.json](./46150-great-volleyball.json) |
 | Great Wall March | 265212 | [265212-great-wall-march.json](./265212-great-wall-march.json) |
 | Great Wall Street Fortune Hunt | 41545 | [41545-great-wall-street-fortune-hunt.json](./41545-great-wall-street-fortune-hunt.json) |
