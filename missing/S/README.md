@@ -11812,6 +11812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sidecar Evolution 2024 | 254900 | [254900-sidecar-evolution-2024.json](./254900-sidecar-evolution-2024.json) |
 | Sidecar Evolution 2025 | 385834 | [385834-sidecar-evolution-2025.json](./385834-sidecar-evolution-2025.json) |
 | Sidechain | 430425 | [430425-sidechain.json](./430425-sidechain.json) |
+| Sidehand | 433115 | [433115-sidehand.json](./433115-sidehand.json) |
 | Sidekick Cycle | 238929 | [238929-sidekick-cycle.json](./238929-sidekick-cycle.json) |
 | Sidekick High | 185070 | [185070-sidekick-high.json](./185070-sidekick-high.json) |
 | SideLine | 243796 | [243796-sideline.json](./243796-sideline.json) |
@@ -21404,6 +21405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Red Pandas: Tidy Up & Shelve | 427926 | [427926-sort-the-red-pandas-tidy-up-and-shelve.json](./427926-sort-the-red-pandas-tidy-up-and-shelve.json) |
 | Sort the Roost | 430652 | [430652-sort-the-roost.json](./430652-sort-the-roost.json) |
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
+| Sort the Toys | 433103 | [433103-sort-the-toys.json](./433103-sort-the-toys.json) |
 | Sort The Toys | 419887 | [419887-sort-the-toys.json](./419887-sort-the-toys.json) |
 | Sort Them Alpacas: Overload! | 426934 | [426934-sort-them-alpacas-overload.json](./426934-sort-them-alpacas-overload.json) |
 | Sort Them Cats | 428408 | [428408-sort-them-cats.json](./428408-sort-them-cats.json) |
@@ -22449,6 +22451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Castle | 59796 | [59796-space-castle.json](./59796-space-castle.json) |
 | Space Casual | 220625 | [220625-space-casual.json](./220625-space-casual.json) |
 | Space Cat Digger | 418287 | [418287-space-cat-digger.json](./418287-space-cat-digger.json) |
+| Space Cat Forever | 433142 | [433142-space-cat-forever.json](./433142-space-cat-forever.json) |
 | Space Cat Solitaire | 368471 | [368471-space-cat-solitaire.json](./368471-space-cat-solitaire.json) |
 | Space Cats | 293527 | [293527-space-cats.json](./293527-space-cats.json) |
 | Space Cats In Space! | 54603 | [54603-space-cats-in-space.json](./54603-space-cats-in-space.json) |
@@ -37417,6 +37420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Monkey Ball 2 | 387793 | [387793-super-monkey-ball-2.json](./387793-super-monkey-ball-2.json) |
 | Super Monkey Ball 2-Pack | 206509 | [206509-super-monkey-ball-2-pack.json](./206509-super-monkey-ball-2-pack.json) |
 | Super Monkey Ball 3D | 6893 | [6893-super-monkey-ball-3d.json](./6893-super-monkey-ball-3d.json) |
+| Super Monkey Ball 651 | 433139 | [433139-super-monkey-ball-651.json](./433139-super-monkey-ball-651.json) |
 | Super Monkey Ball Adventure | 248530 | [248530-super-monkey-ball-adventure.json](./248530-super-monkey-ball-adventure.json) |
 | Super Monkey Ball Adventure | 4188 | [4188-super-monkey-ball-adventure.json](./4188-super-monkey-ball-adventure.json) |
 | Super Monkey Ball Bounce | 316004 | [316004-super-monkey-ball-bounce.json](./316004-super-monkey-ball-bounce.json) |
@@ -40091,6 +40095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suspects Room: Keishichou Monzensho Torishirabe-han | 301143 | [301143-suspects-room-keishichou-monzensho-torishirabe-han.json](./301143-suspects-room-keishichou-monzensho-torishirabe-han.json) |
 | Suspects: Mobile Detective | 218056 | [218056-suspects-mobile-detective.json](./218056-suspects-mobile-detective.json) |
 | Suspects: Mystery Mansion | 143591 | [143591-suspects-mystery-mansion.json](./143591-suspects-mystery-mansion.json) |
+| Suspencil | 433134 | [433134-suspencil.json](./433134-suspencil.json) |
 | Suspended | 12626 | [12626-suspended.json](./12626-suspended.json) |
 | Suspended Animation | 292403 | [292403-suspended-animation.json](./292403-suspended-animation.json) |
 | Suspended in Dusk | 256814 | [256814-suspended-in-dusk.json](./256814-suspended-in-dusk.json) |
