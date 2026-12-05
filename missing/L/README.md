@@ -3141,6 +3141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Scheherazade: Golden Empire | 214886 | [214886-legend-of-scheherazade-golden-empire.json](./214886-legend-of-scheherazade-golden-empire.json) |
 | Legend of Serigel | 180648 | [180648-legend-of-serigel.json](./180648-legend-of-serigel.json) |
 | Legend of Shadow | 403147 | [403147-legend-of-shadow.json](./403147-legend-of-shadow.json) |
+| Legend of Shawy Cat: Mafia Prepack | 433011 | [433011-legend-of-shawy-cat-mafia-prepack.json](./433011-legend-of-shawy-cat-mafia-prepack.json) |
 | Legend of Silkroad | 23625 | [23625-legend-of-silkroad.json](./23625-legend-of-silkroad.json) |
 | Legend of Slime: Idle RPG | 237529 | [237529-legend-of-slime-idle-rpg.json](./237529-legend-of-slime-idle-rpg.json) |
 | Legend of Snake | 215645 | [215645-legend-of-snake.json](./215645-legend-of-snake.json) |
@@ -8638,6 +8639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loonyland 2: Winter Woods - Collector's Edition | 400735 | [400735-loonyland-2-winter-woods-collectors-edition.json](./400735-loonyland-2-winter-woods-collectors-edition.json) |
 | Loonyland: Halloween Hill | 74154 | [74154-loonyland-halloween-hill.json](./74154-loonyland-halloween-hill.json) |
 | Loonz | 256222 | [256222-loonz.json](./256222-loonz.json) |
+| Looooong Trip | 432918 | [432918-looooong-trip.json](./432918-looooong-trip.json) |
 | Loop | 157568 | [157568-loop.json](./157568-loop.json) |
 | Loop | 207803 | [207803-loop.json](./207803-loop.json) |
 | Loop | 244954 | [244954-loop.json](./244954-loop.json) |
