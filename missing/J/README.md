@@ -447,6 +447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JailBreaker | 274775 | [274775-jailbreaker.json](./274775-jailbreaker.json) |
 | JailBreaker | 98478 | [98478-jailbreaker.json](./98478-jailbreaker.json) |
 | Jaja-Kun Jr. Denshouki | 49612 | [49612-jaja-kun-jr-denshouki.json](./49612-jaja-kun-jr-denshouki.json) |
+| Jaja-Uma Quartet: Mega Dream Destruction+ | 419522 | [419522-jaja-uma-quartet-mega-dream-destruction.json](./419522-jaja-uma-quartet-mega-dream-destruction.json) |
 | JaJaMaru Gekimaden: Maboroshi no Kinmajou | 48458 | [48458-jajamaru-gekimaden-maboroshi-no-kinmajou.json](./48458-jajamaru-gekimaden-maboroshi-no-kinmajou.json) |
 | JaJaMaru Jr: Denshouki Jaleco Memorial | 122912 | [122912-jajamaru-jr-denshouki-jaleco-memorial.json](./122912-jajamaru-jr-denshouki-jaleco-memorial.json) |
 | JaJaMaru Ninpouchou | 48456 | [48456-jajamaru-ninpouchou.json](./48456-jajamaru-ninpouchou.json) |
