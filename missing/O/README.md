@@ -159,6 +159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obake no Q-Taro: Boku Kiechatta! | 218263 | [218263-obake-no-q-taro-boku-kiechatta.json](./218263-obake-no-q-taro-boku-kiechatta.json) |
 | Obake no Q-Taro: Oba Q Channel | 293908 | [293908-obake-no-q-taro-oba-q-channel.json](./293908-obake-no-q-taro-oba-q-channel.json) |
 | Obake no Q-Taro: Wan-wan Panic | 215139 | [215139-obake-no-q-taro-wan-wan-panic.json](./215139-obake-no-q-taro-wan-wan-panic.json) |
+| Obake Oujo ha Haka no Shita | 430962 | [430962-obake-oujo-ha-haka-no-shita.json](./430962-obake-oujo-ha-haka-no-shita.json) |
 | Obakeidoro 2: Chase & Seek | 338107 | [338107-obakeidoro-2-chase-and-seek.json](./338107-obakeidoro-2-chase-and-seek.json) |
 | Obakeidoro!: Castlevania Collaboration Character DLC Bundle | 223806 | [223806-obakeidoro-castlevania-collaboration-character-dlc-bundle.json](./223806-obakeidoro-castlevania-collaboration-character-dlc-bundle.json) |
 | Obakeidoro!: Character DLC Bundle | 238271 | [238271-obakeidoro-character-dlc-bundle.json](./238271-obakeidoro-character-dlc-bundle.json) |
@@ -4667,6 +4668,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ore no Imouto ga Konnani Kawaii Wake ga Nai. HappyenD | 62803 | [62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json](./62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json) |
 | Ore no Imouto Maker EX: Imouto to Koi Shiyo? Portable | 197947 | [197947-ore-no-imouto-maker-ex-imouto-to-koi-shiyo-portable.json](./197947-ore-no-imouto-maker-ex-imouto-to-koi-shiyo-portable.json) |
 | Ore no Kanojo ga Gachi Hentai Sugiru | 97480 | [97480-ore-no-kanojo-ga-gachi-hentai-sugiru.json](./97480-ore-no-kanojo-ga-gachi-hentai-sugiru.json) |
+| Ore no Osananajimi ga Renai Lesson wo Shomou Shiteiru | 430720 | [430720-ore-no-osananajimi-ga-renai-lesson-wo-shomou-shiteiru.json](./430720-ore-no-osananajimi-ga-renai-lesson-wo-shomou-shiteiru.json) |
 | Ore no Ryomi 2 | 240535 | [240535-ore-no-ryomi-2.json](./240535-ore-no-ryomi-2.json) |
 | Ore no Ryouri | 44880 | [44880-ore-no-ryouri.json](./44880-ore-no-ryouri.json) |
 | Ore no Sentai Oranger | 290383 | [290383-ore-no-sentai-oranger.json](./290383-ore-no-sentai-oranger.json) |
