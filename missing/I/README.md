@@ -5618,6 +5618,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interblocked | 257529 | [257529-interblocked.json](./257529-interblocked.json) |
 | Intercarrotal | 430192 | [430192-intercarrotal.json](./430192-intercarrotal.json) |
 | Intercept | 234087 | [234087-intercept.json](./234087-intercept.json) |
+| Intercept | 418988 | [418988-intercept.json](./418988-intercept.json) |
 | Intercept 2 | 215346 | [215346-intercept-2.json](./215346-intercept-2.json) |
 | Intercept Course | 422229 | [422229-intercept-course.json](./422229-intercept-course.json) |
 | Intercept Line | 423628 | [423628-intercept-line.json](./423628-intercept-line.json) |
