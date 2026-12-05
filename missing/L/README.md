@@ -1296,6 +1296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laser Shield | 334082 | [334082-laser-shield.json](./334082-laser-shield.json) |
 | Laser Skirmish | 205059 | [205059-laser-skirmish.json](./205059-laser-skirmish.json) |
 | Laser Snaker | 85743 | [85743-laser-snaker.json](./85743-laser-snaker.json) |
+| Laser Soft Visual Collection Volume 1: Cosmic Fantasy Visual Shuu | 418892 | [418892-laser-soft-visual-collection-volume-1-cosmic-fantasy-visual-shuu.json](./418892-laser-soft-visual-collection-volume-1-cosmic-fantasy-visual-shuu.json) |
 | Laser Sounds | 309384 | [309384-laser-sounds.json](./309384-laser-sounds.json) |
 | Laser Space | 219917 | [219917-laser-space.json](./219917-laser-space.json) |
 | Laser Sphere | 291632 | [291632-laser-sphere.json](./291632-laser-sphere.json) |
@@ -11417,6 +11418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Manor | 113619 | [113619-lunar-manor.json](./113619-lunar-manor.json) |
 | Lunar Mirror | 371624 | [371624-lunar-mirror.json](./371624-lunar-mirror.json) |
 | Lunar Mirror: Moon Night Without Light | 296964 | [296964-lunar-mirror-moon-night-without-light.json](./296964-lunar-mirror-moon-night-without-light.json) |
+| Lunar Mission | 418949 | [418949-lunar-mission.json](./418949-lunar-mission.json) |
 | Lunar Mission 2 | 418950 | [418950-lunar-mission-2.json](./418950-lunar-mission-2.json) |
 | Lunar Mountain | 236923 | [236923-lunar-mountain.json](./236923-lunar-mountain.json) |
 | Lunar Mystery 2103 | 387480 | [387480-lunar-mystery-2103.json](./387480-lunar-mystery-2103.json) |
