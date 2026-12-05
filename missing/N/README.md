@@ -8866,6 +8866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nura's Wish | 165275 | [165275-nuras-wish.json](./165275-nuras-wish.json) |
 | Nurarihyon no Mago: Hyakki Ryouran Taisen | 47426 | [47426-nurarihyon-no-mago-hyakki-ryouran-taisen.json](./47426-nurarihyon-no-mago-hyakki-ryouran-taisen.json) |
 | Nuravil Conflict | 134200 | [134200-nuravil-conflict.json](./134200-nuravil-conflict.json) |
+| Nurba! | 420447 | [420447-nurba.json](./420447-nurba.json) |
 | Nurbits | 41902 | [41902-nurbits.json](./41902-nurbits.json) |
 | Nurburgring-1 | 238207 | [238207-nurburgring-1.json](./238207-nurburgring-1.json) |
 | Nuremberg: VRdict of Nations | 171877 | [171877-nuremberg-vrdict-of-nations.json](./171877-nuremberg-vrdict-of-nations.json) |
