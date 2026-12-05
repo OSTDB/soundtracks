@@ -3230,6 +3230,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haunted Ice Cream | 375940 | [375940-haunted-ice-cream.json](./375940-haunted-ice-cream.json) |
 | Haunted Investigation | 248840 | [248840-haunted-investigation.json](./248840-haunted-investigation.json) |
 | Haunted Jail: Alcatas | 116980 | [116980-haunted-jail-alcatas.json](./116980-haunted-jail-alcatas.json) |
+| Haunted Junction: Seitokai Badge wo Oe! | 419409 | [419409-haunted-junction-seitokai-badge-wo-oe.json](./419409-haunted-junction-seitokai-badge-wo-oe.json) |
 | Haunted Laia | 193881 | [193881-haunted-laia.json](./193881-haunted-laia.json) |
 | Haunted Lands | 178701 | [178701-haunted-lands.json](./178701-haunted-lands.json) |
 | Haunted Lands: Burial Grounds | 240502 | [240502-haunted-lands-burial-grounds.json](./240502-haunted-lands-burial-grounds.json) |
