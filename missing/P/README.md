@@ -9840,7 +9840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Run and Gun | 402342 | [402342-pixel-run-and-gun.json](./402342-pixel-run-and-gun.json) |
 | Pixel Run! | 252203 | [252203-pixel-run.json](./252203-pixel-run.json) |
 | Pixel Samurai | 204812 | [204812-pixel-samurai.json](./204812-pixel-samurai.json) |
-| Pixel Sand | 28378 | [28378-pixel-sand.json](./28378-pixel-sand.json) |
 | Pixel Sangokushi | 200730 | [200730-pixel-sangokushi.json](./200730-pixel-sangokushi.json) |
 | Pixel Sentry | 367639 | [367639-pixel-sentry.json](./367639-pixel-sentry.json) |
 | Pixel Session Vol. 1 | 134204 | [134204-pixel-session-vol-1.json](./134204-pixel-session-vol-1.json) |
