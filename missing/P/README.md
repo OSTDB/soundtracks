@@ -3665,6 +3665,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Patricide | 366246 | [366246-patricide.json](./366246-patricide.json) |
 | Patrick | 135836 | [135836-patrick.json](./135836-patrick.json) |
 | Patrick and the Maze | 245705 | [245705-patrick-and-the-maze.json](./245705-patrick-and-the-maze.json) |
+| Patrick Star Cowboy | 425640 | [425640-patrick-star-cowboy.json](./425640-patrick-star-cowboy.json) |
 | Patrick's Parabox | 133227 | [133227-patricks-parabox.json](./133227-patricks-parabox.json) |
 | Patriot | 92792 | [92792-patriot.json](./92792-patriot.json) |
 | Patriot: Democratization | 351302 | [351302-patriot-democratization.json](./351302-patriot-democratization.json) |
@@ -5741,6 +5742,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peter Frankl: Puzzle no Tou | 254499 | [254499-peter-frankl-puzzle-no-tou.json](./254499-peter-frankl-puzzle-no-tou.json) |
 | Peter Gabriel: Eve | 73631 | [73631-peter-gabriel-eve.json](./73631-peter-gabriel-eve.json) |
 | Peter Griffin Bike | 343930 | [343930-peter-griffin-bike.json](./343930-peter-griffin-bike.json) |
+| Peter Griffin Jeep Trip | 425588 | [425588-peter-griffin-jeep-trip.json](./425588-peter-griffin-jeep-trip.json) |
 | Peter Griffin: Toilet Scrubbing Simulator | 411124 | [411124-peter-griffin-toilet-scrubbing-simulator.json](./411124-peter-griffin-toilet-scrubbing-simulator.json) |
 | Peter Jackson's King Kong: The Official Game of the Movie | 248541 | [248541-peter-jacksons-king-kong-the-official-game-of-the-movie.json](./248541-peter-jacksons-king-kong-the-official-game-of-the-movie.json) |
 | Peter Jackson's King Kong: The Official Game of the Movie | 248542 | [248542-peter-jacksons-king-kong-the-official-game-of-the-movie.json](./248542-peter-jacksons-king-kong-the-official-game-of-the-movie.json) |
@@ -13189,6 +13191,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon RenHERgade Platinum | 387603 | [387603-pokemon-renhergade-platinum.json](./387603-pokemon-renhergade-platinum.json) |
 | Pokémon Resolute | 165254 | [165254-pokemon-resolute.json](./165254-pokemon-resolute.json) |
 | Pokémon Revelation | 226211 | [226211-pokemon-revelation.json](./226211-pokemon-revelation.json) |
+| Pokémon Revival | 426010 | [426010-pokemon-revival.json](./426010-pokemon-revival.json) |
 | Pokémon Revolution Online | 129561 | [129561-pokemon-revolution-online.json](./129561-pokemon-revolution-online.json) |
 | Pokémon Rising Ruby | 309184 | [309184-pokemon-rising-ruby.json](./309184-pokemon-rising-ruby.json) |
 | Pokémon Roaming Red | 430011 | [430011-pokemon-roaming-red.json](./430011-pokemon-roaming-red.json) |
@@ -16598,6 +16601,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PriMemory | 79135 | [79135-primemory.json](./79135-primemory.json) |
 | PrimeOrbial | 120073 | [120073-primeorbial.json](./120073-primeorbial.json) |
 | Primer | 247086 | [247086-primer.json](./247086-primer.json) |
+| PrimeRecomp | 425756 | [425756-primerecomp.json](./425756-primerecomp.json) |
 | Primest Evil | 310887 | [310887-primest-evil.json](./310887-primest-evil.json) |
 | Primeval | 158688 | [158688-primeval.json](./158688-primeval.json) |
 | Primeval | 164116 | [164116-primeval.json](./164116-primeval.json) |
@@ -18265,6 +18269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Gold | 141018 | [141018-project-gold.json](./141018-project-gold.json) |
 | Project Golem | 36768 | [36768-project-golem.json](./36768-project-golem.json) |
 | Project Gotham Racing 2 | 3321 | [3321-project-gotham-racing-2.json](./3321-project-gotham-racing-2.json) |
+| Project Gotham Racing 2: XBE Recomp | 425078 | [425078-project-gotham-racing-2-xbe-recomp.json](./425078-project-gotham-racing-2-xbe-recomp.json) |
 | Project Gotham Racing 3 | 3322 | [3322-project-gotham-racing-3.json](./3322-project-gotham-racing-3.json) |
 | Project Gotham Racing 4 | 2540 | [2540-project-gotham-racing-4.json](./2540-project-gotham-racing-4.json) |
 | Project Gotham Racing 4: Recompiled | 414601 | [414601-project-gotham-racing-4-recompiled.json](./414601-project-gotham-racing-4-recompiled.json) |
