@@ -38,6 +38,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | E-Startup 2: Business Tycoon | 292488 | [292488-e-startup-2-business-tycoon.json](./292488-e-startup-2-business-tycoon.json) |
 | E-Tech Simulator | 308960 | [308960-e-tech-simulator.json](./308960-e-tech-simulator.json) |
 | E-Type | 61749 | [61749-e-type.json](./61749-e-type.json) |
+| E: Tokyo Kyonyuu Story | 432854 | [432854-e-tokyo-kyonyuu-story.json](./432854-e-tokyo-kyonyuu-story.json) |
 | E.B. | 129049 | [129049-e-b.json](./129049-e-b.json) |
 | E.C.H.O.S | 400266 | [400266-e-c-h-o-s.json](./400266-e-c-h-o-s.json) |
 | E.E.R.I.E | 148838 | [148838-e-e-r-i-e.json](./148838-e-e-r-i-e.json) |
