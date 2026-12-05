@@ -4506,6 +4506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tenchu Kurenai Portable | 148204 | [148204-tenchu-kurenai-portable.json](./148204-tenchu-kurenai-portable.json) |
 | Tenchu Shinobi no Hyoho | 411932 | [411932-tenchu-shinobi-no-hyoho.json](./411932-tenchu-shinobi-no-hyoho.json) |
 | Tenchu Z | 7213 | [7213-tenchu-z.json](./7213-tenchu-z.json) |
+| Tenchu Z Recomp | 433249 | [433249-tenchu-z-recomp.json](./433249-tenchu-z-recomp.json) |
 | Tenchu: Ayame's Tale 3D | 411936 | [411936-tenchu-ayames-tale-3d.json](./411936-tenchu-ayames-tale-3d.json) |
 | Tenchu: Dark Secret | 20557 | [20557-tenchu-dark-secret.json](./20557-tenchu-dark-secret.json) |
 | Tenchu: Fatal Shadows | 19266 | [19266-tenchu-fatal-shadows.json](./19266-tenchu-fatal-shadows.json) |
@@ -19984,6 +19985,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Street 10 | 282031 | [282031-the-street-10.json](./282031-the-street-10.json) |
 | The Street 10 VR | 308600 | [308600-the-street-10-vr.json](./308600-the-street-10-vr.json) |
 | The Street King | 413727 | [413727-the-street-king.json](./413727-the-street-king.json) |
+| The Street Remembers | 433302 | [433302-the-street-remembers.json](./433302-the-street-remembers.json) |
 | The Stretchers | 125286 | [125286-the-stretchers.json](./125286-the-stretchers.json) |
 | The Stroke of Midnight | 99611 | [99611-the-stroke-of-midnight.json](./99611-the-stroke-of-midnight.json) |
 | The Strong High School | 301224 | [301224-the-strong-high-school.json](./301224-the-strong-high-school.json) |
@@ -22027,6 +22029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Witch of Sherdorne Forest | 248112 | [248112-the-witch-of-sherdorne-forest.json](./248112-the-witch-of-sherdorne-forest.json) |
 | The Witch of Shunrald | 258279 | [258279-the-witch-of-shunrald.json](./258279-the-witch-of-shunrald.json) |
 | The Witch of the Wake | 320008 | [320008-the-witch-of-the-wake.json](./320008-the-witch-of-the-wake.json) |
+| The Witch Simulator | 433251 | [433251-the-witch-simulator.json](./433251-the-witch-simulator.json) |
 | The Witch Veils: The Mansion | 288622 | [288622-the-witch-veils-the-mansion.json](./288622-the-witch-veils-the-mansion.json) |
 | The Witch-in-Training and the Magic Seal | 191619 | [191619-the-witch-in-training-and-the-magic-seal.json](./191619-the-witch-in-training-and-the-magic-seal.json) |
 | The Witch, the Ghost and the Snake | 315971 | [315971-the-witch-the-ghost-and-the-snake.json](./315971-the-witch-the-ghost-and-the-snake.json) |
@@ -27454,6 +27457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny-Doc | 352347 | [352347-tiny-doc.json](./352347-tiny-doc.json) |
 | Tiny-Fi | 311553 | [311553-tiny-fi.json](./311553-tiny-fi.json) |
 | Tiny: The Last Wayfinder | 373143 | [373143-tiny-the-last-wayfinder.json](./373143-tiny-the-last-wayfinder.json) |
+| TinyArc | 433256 | [433256-tinyarc.json](./433256-tinyarc.json) |
 | TinyArmored | 209937 | [209937-tinyarmored.json](./209937-tinyarmored.json) |
 | TinyAttack | 217434 | [217434-tinyattack.json](./217434-tinyattack.json) |
 | TinyCrack | 169869 | [169869-tinycrack.json](./169869-tinycrack.json) |
@@ -29453,6 +29457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Me | 11011 | [11011-too-many-me.json](./11011-too-many-me.json) |
 | Too Many Nights | 315475 | [315475-too-many-nights.json](./315475-too-many-nights.json) |
 | Too Many Ninjas! | 342165 | [342165-too-many-ninjas.json](./342165-too-many-ninjas.json) |
+| Too Many Roaches | 433286 | [433286-too-many-roaches.json](./433286-too-many-roaches.json) |
 | Too Many Santas! | 185763 | [185763-too-many-santas.json](./185763-too-many-santas.json) |
 | Too Many Sheep | 249838 | [249838-too-many-sheep.json](./249838-too-many-sheep.json) |
 | Too Many Snakes | 233082 | [233082-too-many-snakes.json](./233082-too-many-snakes.json) |
@@ -34648,6 +34653,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TrapLane | 430673 | [430673-traplane.json](./430673-traplane.json) |
 | Trapmania | 151152 | [151152-trapmania.json](./151152-trapmania.json) |
 | Trapnoid 2 | 109743 | [109743-trapnoid-2.json](./109743-trapnoid-2.json) |
+| Trapout: Dungeon Run | 433253 | [433253-trapout-dungeon-run.json](./433253-trapout-dungeon-run.json) |
 | Trapped | 128055 | [128055-trapped.json](./128055-trapped.json) |
 | Trapped | 148725 | [148725-trapped.json](./148725-trapped.json) |
 | Trapped | 305360 | [305360-trapped.json](./305360-trapped.json) |
@@ -36730,6 +36736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | True Backrooms | 288557 | [288557-true-backrooms.json](./288557-true-backrooms.json) |
 | True Beauty | 242019 | [242019-true-beauty.json](./242019-true-beauty.json) |
 | True Blood: The Karthanian Ultimatum | 312810 | [312810-true-blood-the-karthanian-ultimatum.json](./312810-true-blood-the-karthanian-ultimatum.json) |
+| True Blue | 433266 | [433266-true-blue.json](./433266-true-blue.json) |
 | True Boxing VR | 263732 | [263732-true-boxing-vr.json](./263732-true-boxing-vr.json) |
 | True Bum Simulator | 189816 | [189816-true-bum-simulator.json](./189816-true-bum-simulator.json) |
 | True Colors | 120714 | [120714-true-colors.json](./120714-true-colors.json) |
@@ -37091,6 +37098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tsetseg's Adventure | 242183 | [242183-tsetsegs-adventure.json](./242183-tsetsegs-adventure.json) |
 | TShip Online | 414509 | [414509-tship-online.json](./414509-tship-online.json) |
 | TSI Cycles | 125274 | [125274-tsi-cycles.json](./125274-tsi-cycles.json) |
+| Tsikl Proshlogo | 433269 | [433269-tsikl-proshlogo.json](./433269-tsikl-proshlogo.json) |
 | Tsioque | 34700 | [34700-tsioque.json](./34700-tsioque.json) |
 | Tsjost's Heroic Soup Bazooka | 222902 | [222902-tsjosts-heroic-soup-bazooka.json](./222902-tsjosts-heroic-soup-bazooka.json) |
 | Tsos | 191580 | [191580-tsos.json](./191580-tsos.json) |
