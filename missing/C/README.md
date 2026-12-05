@@ -1600,7 +1600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candy Lattice | 245830 | [245830-candy-lattice.json](./245830-candy-lattice.json) |
 | Candy Legend | 105784 | [105784-candy-legend.json](./105784-candy-legend.json) |
 | Candy Luna Park | 387478 | [387478-candy-luna-park.json](./387478-candy-luna-park.json) |
-| Candy Machine | 28333 | [28333-candy-machine.json](./28333-candy-machine.json) |
 | Candy Magic | 384568 | [384568-candy-magic.json](./384568-candy-magic.json) |
 | Candy Maid | 224777 | [224777-candy-maid.json](./224777-candy-maid.json) |
 | Candy Maker | 192583 | [192583-candy-maker.json](./192583-candy-maker.json) |
