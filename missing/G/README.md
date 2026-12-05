@@ -4409,6 +4409,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Party | 304863 | [304863-ghost-party.json](./304863-ghost-party.json) |
 | Ghost Party Nyanbaba | 187846 | [187846-ghost-party-nyanbaba.json](./187846-ghost-party-nyanbaba.json) |
 | Ghost Party: Nemuri-hime | 308873 | [308873-ghost-party-nemuri-hime.json](./308873-ghost-party-nemuri-hime.json) |
+| Ghost Path | 430573 | [430573-ghost-path.json](./430573-ghost-path.json) |
+| Ghost Path 2 | 430608 | [430608-ghost-path-2.json](./430608-ghost-path-2.json) |
 | Ghost Patrol VR | 135117 | [135117-ghost-patrol-vr.json](./135117-ghost-patrol-vr.json) |
 | Ghost Pilots | 39734 | [39734-ghost-pilots.json](./39734-ghost-pilots.json) |
 | Ghost Pirates of Vooju Island | 35917 | [35917-ghost-pirates-of-vooju-island.json](./35917-ghost-pirates-of-vooju-island.json) |
@@ -8183,6 +8185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goodnight, Sun | 419900 | [419900-goodnight-sun.json](./419900-goodnight-sun.json) |
 | Goodnight, Sweetie | 313647 | [313647-goodnight-sweetie.json](./313647-goodnight-sweetie.json) |
 | GoodNightGirls | 395643 | [395643-goodnightgirls.json](./395643-goodnightgirls.json) |
+| GoodRunes | 430915 | [430915-goodrunes.json](./430915-goodrunes.json) |
 | Goods Puzzle | 406165 | [406165-goods-puzzle.json](./406165-goods-puzzle.json) |
 | Goods Sort | 254737 | [254737-goods-sort.json](./254737-goods-sort.json) |
 | Goods Sorting 3 Match | 296746 | [296746-goods-sorting-3-match.json](./296746-goods-sorting-3-match.json) |
