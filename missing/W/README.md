@@ -5897,6 +5897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WikiArena | 194710 | [194710-wikiarena.json](./194710-wikiarena.json) |
 | WikiAsteroids | 386928 | [386928-wikiasteroids.json](./386928-wikiasteroids.json) |
 | Wikicards | 429058 | [429058-wikicards.json](./429058-wikicards.json) |
+| WikiFighters | 428890 | [428890-wikifighters.json](./428890-wikifighters.json) |
 | WikiGame | 318710 | [318710-wikigame.json](./318710-wikigame.json) |
 | WikiMasters | 419615 | [419615-wikimasters.json](./419615-wikimasters.json) |
 | Wikimon | 424274 | [424274-wikimon.json](./424274-wikimon.json) |
