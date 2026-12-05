@@ -565,6 +565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Christmas Puzzler 2 | 195429 | [195429-ultimate-christmas-puzzler-2.json](./195429-ultimate-christmas-puzzler-2.json) |
 | Ultimate Chump | 259851 | [259851-ultimate-chump.json](./259851-ultimate-chump.json) |
 | Ultimate Civil War Battles: Robert E. Lee vs. Ulysses S. Grant | 69057 | [69057-ultimate-civil-war-battles-robert-e-lee-vs-ulysses-s-grant.json](./69057-ultimate-civil-war-battles-robert-e-lee-vs-ulysses-s-grant.json) |
+| Ultimate Classic Car Racing 2 | 433268 | [433268-ultimate-classic-car-racing-2.json](./433268-ultimate-classic-car-racing-2.json) |
 | Ultimate Coaster X | 115536 | [115536-ultimate-coaster-x.json](./115536-ultimate-coaster-x.json) |
 | Ultimate Combat Fighting | 323317 | [323317-ultimate-combat-fighting.json](./323317-ultimate-combat-fighting.json) |
 | Ultimate Control Machine | 391429 | [391429-ultimate-control-machine.json](./391429-ultimate-control-machine.json) |
@@ -3547,6 +3548,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Up Down All-a-Round | 301871 | [301871-up-down-all-a-round.json](./301871-up-down-all-a-round.json) |
 | Up Down Z | 136235 | [136235-up-down-z.json](./136235-up-down-z.json) |
 | Up for Grabs | 268025 | [268025-up-for-grabs.json](./268025-up-for-grabs.json) |
+| Up for Treasure! | 433267 | [433267-up-for-treasure.json](./433267-up-for-treasure.json) |
 | Up Golf | 96137 | [96137-up-golf.json](./96137-up-golf.json) |
 | Up Hike | 286992 | [286992-up-hike.json](./286992-up-hike.json) |
 | Up in the Air | 129931 | [129931-up-in-the-air.json](./129931-up-in-the-air.json) |
