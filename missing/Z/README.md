@@ -1393,7 +1393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ziggi's First ABCs | 70044 | [70044-ziggis-first-abcs.json](./70044-ziggis-first-abcs.json) |
 | Zigglox | 157378 | [157378-zigglox.json](./157378-zigglox.json) |
 | Ziggurat | 11646 | [11646-ziggurat.json](./11646-ziggurat.json) |
-| Ziggurat | 23876 | [23876-ziggurat.json](./23876-ziggurat.json) |
 | Ziggurat | 81517 | [81517-ziggurat.json](./81517-ziggurat.json) |
 | Ziggurat 2 | 139416 | [139416-ziggurat-2.json](./139416-ziggurat-2.json) |
 | Ziggurat 3D Chess | 52088 | [52088-ziggurat-3d-chess.json](./52088-ziggurat-3d-chess.json) |
