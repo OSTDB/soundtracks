@@ -3124,6 +3124,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4 Elements II: Special Edition | 106038 | [106038-4-elements-ii-special-edition.json](./106038-4-elements-ii-special-edition.json) |
 | 4 En Raya | 249251 | [249251-4-en-raya.json](./249251-4-en-raya.json) |
 | 4 for the Money Demo | 93687 | [93687-4-for-the-money-demo.json](./93687-4-for-the-money-demo.json) |
+| 4 Fun in 1 | 418896 | [418896-4-fun-in-1.json](./418896-4-fun-in-1.json) |
 | 4 Game in One | 268570 | [268570-4-game-in-one.json](./268570-4-game-in-one.json) |
 | 4 Games in 1 Cartridge | 281290 | [281290-4-games-in-1-cartridge.json](./281290-4-games-in-1-cartridge.json) |
 | 4 Games on One Game Pak | 78800 | [78800-4-games-on-one-game-pak.json](./78800-4-games-on-one-game-pak.json) |
