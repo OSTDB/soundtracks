@@ -1790,6 +1790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sanctuary VR | 30182 | [30182-sanctuary-vr.json](./30182-sanctuary-vr.json) |
 | Sanctuary: Iovela | 432506 | [432506-sanctuary-iovela.json](./432506-sanctuary-iovela.json) |
 | Sanctuary: Shattered Sun | 235668 | [235668-sanctuary-shattered-sun.json](./235668-sanctuary-shattered-sun.json) |
+| SanctuaryPort | 429277 | [429277-sanctuaryport.json](./429277-sanctuaryport.json) |
 | SanctuaryRPG: Black Edition | 25549 | [25549-sanctuaryrpg-black-edition.json](./25549-sanctuaryrpg-black-edition.json) |
 | Sanctum | 236690 | [236690-sanctum.json](./236690-sanctum.json) |
 | Sanctum | 3183 | [3183-sanctum.json](./3183-sanctum.json) |
@@ -4170,6 +4171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Metal | 393472 | [393472-scrap-metal.json](./393472-scrap-metal.json) |
 | Scrap Metal Factory | 208945 | [208945-scrap-metal-factory.json](./208945-scrap-metal-factory.json) |
 | Scrap Metal Heroes Rebuilt | 286305 | [286305-scrap-metal-heroes-rebuilt.json](./286305-scrap-metal-heroes-rebuilt.json) |
+| Scrap Parade | 428727 | [428727-scrap-parade.json](./428727-scrap-parade.json) |
 | Scrap Protocol | 389847 | [389847-scrap-protocol.json](./389847-scrap-protocol.json) |
 | Scrap Race | 181331 | [181331-scrap-race.json](./181331-scrap-race.json) |
 | Scrap Riders | 152647 | [152647-scrap-riders.json](./152647-scrap-riders.json) |
@@ -6111,6 +6113,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sekai de Ichiban Dame na Koi | 413382 | [413382-sekai-de-ichiban-dame-na-koi.json](./413382-sekai-de-ichiban-dame-na-koi.json) |
 | Sekai de Ichiban Kanashii Egao | 357525 | [357525-sekai-de-ichiban-kanashii-egao.json](./357525-sekai-de-ichiban-kanashii-egao.json) |
 | Sekai de Ichiban Kimi ga Suki! | 270691 | [270691-sekai-de-ichiban-kimi-ga-suki.json](./270691-sekai-de-ichiban-kimi-ga-suki.json) |
+| Sekai Fushigi Hakken! Troia | 427402 | [427402-sekai-fushigi-hakken-troia.json](./427402-sekai-fushigi-hakken-troia.json) |
 | Sekai no Chuushin de Mawaru | 260687 | [260687-sekai-no-chuushin-de-mawaru.json](./260687-sekai-no-chuushin-de-mawaru.json) |
 | Sekai no Chuushin de, AI ha Tatakau | 187622 | [187622-sekai-no-chuushin-de-ai-ha-tatakau.json](./187622-sekai-no-chuushin-de-ai-ha-tatakau.json) |
 | Sekai no Gohan Shaberu! DS O-Ryouri Navi | 81255 | [81255-sekai-no-gohan-shaberu-ds-o-ryouri-navi.json](./81255-sekai-no-gohan-shaberu-ds-o-ryouri-navi.json) |
@@ -18320,6 +18323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowy Memories | 333424 | [333424-snowy-memories.json](./333424-snowy-memories.json) |
 | Snowy Mountain | 235744 | [235744-snowy-mountain.json](./235744-snowy-mountain.json) |
 | Snowy Path | 185309 | [185309-snowy-path.json](./185309-snowy-path.json) |
+| Snowy Summit | 428011 | [428011-snowy-summit.json](./428011-snowy-summit.json) |
 | Snowy: Fish Frenzy | 71519 | [71519-snowy-fish-frenzy.json](./71519-snowy-fish-frenzy.json) |
 | Snowy: Lunch Rush | 73289 | [73289-snowy-lunch-rush.json](./73289-snowy-lunch-rush.json) |
 | Snowy: Puzzle Islands | 73911 | [73911-snowy-puzzle-islands.json](./73911-snowy-puzzle-islands.json) |
@@ -21715,6 +21719,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Ryder RPG | 348284 | [348284-soul-ryder-rpg.json](./348284-soul-ryder-rpg.json) |
 | Soul Sacrifice | 19912 | [19912-soul-sacrifice.json](./19912-soul-sacrifice.json) |
 | Soul Sacrifice Delta | 6061 | [6061-soul-sacrifice-delta.json](./6061-soul-sacrifice-delta.json) |
+| Soul Sacrifice Delta Recomp | 428982 | [428982-soul-sacrifice-delta-recomp.json](./428982-soul-sacrifice-delta-recomp.json) |
 | Soul Sader | 285982 | [285982-soul-sader.json](./285982-soul-sader.json) |
 | Soul Saga | 63252 | [63252-soul-saga.json](./63252-soul-saga.json) |
 | Soul Saga: Episode 1 | 8174 | [8174-soul-saga-episode-1.json](./8174-soul-saga-episode-1.json) |
@@ -36303,6 +36308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Jelly Troopers | 103737 | [103737-super-jelly-troopers.json](./103737-super-jelly-troopers.json) |
 | Super Jeopardy! | 48698 | [48698-super-jeopardy.json](./48698-super-jeopardy.json) |
 | Super Jet Juck | 111685 | [111685-super-jet-juck.json](./111685-super-jet-juck.json) |
+| Super Jetpack Penguin | 429254 | [429254-super-jetpack-penguin.json](./429254-super-jetpack-penguin.json) |
 | Super Jetpak DX | 141618 | [141618-super-jetpak-dx.json](./141618-super-jetpak-dx.json) |
 | Super Jigsaw Puzzle | 86304 | [86304-super-jigsaw-puzzle.json](./86304-super-jigsaw-puzzle.json) |
 | Super Jigsaw Puzzle: Anime | 111622 | [111622-super-jigsaw-puzzle-anime.json](./111622-super-jigsaw-puzzle-anime.json) |
@@ -38727,6 +38733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super VHS | 244683 | [244683-super-vhs.json](./244683-super-vhs.json) |
 | Super Video Golf | 249343 | [249343-super-video-golf.json](./249343-super-video-golf.json) |
 | Super Vili | 160167 | [160167-super-vili.json](./160167-super-vili.json) |
+| Super Villain Face-Off | 428027 | [428027-super-villain-face-off.json](./428027-super-villain-face-off.json) |
 | Super Virus Defense | 250775 | [250775-super-virus-defense.json](./250775-super-virus-defense.json) |
 | Super Visual Football European Sega Cup | 40457 | [40457-super-visual-football-european-sega-cup.json](./40457-super-visual-football-european-sega-cup.json) |
 | Super Visual Soccer | 125980 | [125980-super-visual-soccer.json](./125980-super-visual-soccer.json) |
