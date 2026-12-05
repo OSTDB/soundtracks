@@ -6621,6 +6621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overtime Syndrome: A Late Night Shift Story | 385984 | [385984-overtime-syndrome-a-late-night-shift-story.json](./385984-overtime-syndrome-a-late-night-shift-story.json) |
 | Overtime: Development Hell | 429808 | [429808-overtime-development-hell.json](./429808-overtime-development-hell.json) |
 | Overtime: Paper Trail | 404426 | [404426-overtime-paper-trail.json](./404426-overtime-paper-trail.json) |
+| Overtime! Nightmare | 433026 | [433026-overtime-nightmare.json](./433026-overtime-nightmare.json) |
 | OvertimeGM: Hockey Manager | 407080 | [407080-overtimegm-hockey-manager.json](./407080-overtimegm-hockey-manager.json) |
 | Overtop | 212580 | [212580-overtop.json](./212580-overtop.json) |
 | Overtrick | 379623 | [379623-overtrick.json](./379623-overtrick.json) |
