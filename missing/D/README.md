@@ -1403,6 +1403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dāo Qūqū | 374621 | [374621-dao-ququ.json](./374621-dao-ququ.json) |
 | Dao Zhi Hua Yin | 415767 | [415767-dao-zhi-hua-yin.json](./415767-dao-zhi-hua-yin.json) |
 | Dào zhī Zhàn | 367570 | [367570-dao-zhi-zhan.json](./367570-dao-zhi-zhan.json) |
+| Dāojiàn Yǎnwǔ | 432336 | [432336-daojian-yanwu.json](./432336-daojian-yanwu.json) |
 | Daoker: A Banished Tiger | 101311 | [101311-daoker-a-banished-tiger.json](./101311-daoker-a-banished-tiger.json) |
 | Daomei Village | 217044 | [217044-daomei-village.json](./217044-daomei-village.json) |
 | Dap | 143326 | [143326-dap.json](./143326-dap.json) |
@@ -17901,6 +17902,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragonlord Chronicles MMO | 145962 | [145962-dragonlord-chronicles-mmo.json](./145962-dragonlord-chronicles-mmo.json) |
 | DragonMirrored with Hyoga & Magma | 305769 | [305769-dragonmirrored-with-hyoga-and-magma.json](./305769-dragonmirrored-with-hyoga-and-magma.json) |
 | Dragonnet Havoc | 361725 | [361725-dragonnet-havoc.json](./361725-dragonnet-havoc.json) |
+| Dragonoscopy | 432279 | [432279-dragonoscopy.json](./432279-dragonoscopy.json) |
 | Dragonpaw | 293800 | [293800-dragonpaw.json](./293800-dragonpaw.json) |
 | DragonRealms | 66380 | [66380-dragonrealms.json](./66380-dragonrealms.json) |
 | DragonRide VR | 128176 | [128176-dragonride-vr.json](./128176-dragonride-vr.json) |
@@ -19208,6 +19210,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drift Out | 39674 | [39674-drift-out.json](./39674-drift-out.json) |
 | Drift Out '94 - The Hard Order | 39826 | [39826-drift-out-94-the-hard-order.json](./39826-drift-out-94-the-hard-order.json) |
 | Drift Phonk 666 | 153325 | [153325-drift-phonk-666.json](./153325-drift-phonk-666.json) |
+| Drift Race | 432298 | [432298-drift-race.json](./432298-drift-race.json) |
 | Drift Racer | 157399 | [157399-drift-racer.json](./157399-drift-racer.json) |
 | Drift racing car | 219759 | [219759-drift-racing-car.json](./219759-drift-racing-car.json) |
 | Drift Racing Madness | 147747 | [147747-drift-racing-madness.json](./147747-drift-racing-madness.json) |
