@@ -31970,7 +31970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trace Memory | 18595 | [18595-trace-memory.json](./18595-trace-memory.json) |
 | Trace of the past | 121559 | [121559-trace-of-the-past.json](./121559-trace-of-the-past.json) |
 | Trace of Time | 284337 | [284337-trace-of-time.json](./284337-trace-of-time.json) |
-| Trace Vector | 17341 | [17341-trace-vector.json](./17341-trace-vector.json) |
 | Trace: A Story | 112698 | [112698-trace-a-story.json](./112698-trace-a-story.json) |
 | Trace: Definitive Edition | 361638 | [361638-trace-definitive-edition.json](./361638-trace-definitive-edition.json) |
 | Tracebound | 381360 | [381360-tracebound.json](./381360-tracebound.json) |
