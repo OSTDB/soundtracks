@@ -3094,6 +3094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joumee the Hedgehog | 75828 | [75828-joumee-the-hedgehog.json](./75828-joumee-the-hedgehog.json) |
 | Journal | 16808 | [16808-journal.json](./16808-journal.json) |
 | Journal Nikki | 202294 | [202294-journal-nikki.json](./202294-journal-nikki.json) |
+| Journalière | 428226 | [428226-journaliere.json](./428226-journaliere.json) |
 | Journalism class | 108047 | [108047-journalism-class.json](./108047-journalism-class.json) |
 | Journalism Class: Hot Part 3 | 109890 | [109890-journalism-class-hot-part-3.json](./109890-journalism-class-hot-part-3.json) |
 | Journalism Class: Part 2 | 107708 | [107708-journalism-class-part-2.json](./107708-journalism-class-part-2.json) |
