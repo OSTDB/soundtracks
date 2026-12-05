@@ -88,6 +88,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | D.C.5 to 4: Luminous Memories - First Press Edition | 408139 | [408139-d-c-5-to-4-luminous-memories-first-press-edition.json](./408139-d-c-5-to-4-luminous-memories-first-press-edition.json) |
 | D.C.5: Da Capo 5 | 270353 | [270353-d-c-5-da-capo-5.json](./270353-d-c-5-da-capo-5.json) |
 | D.C.5: Da Capo 5 Future Link | 283543 | [283543-d-c-5-da-capo-5-future-link.json](./283543-d-c-5-da-capo-5-future-link.json) |
+| D.C.5: Da Capo 5 Future Link - Complete Limited Edition | 430961 | [430961-d-c-5-da-capo-5-future-link-complete-limited-edition.json](./430961-d-c-5-da-capo-5-future-link-complete-limited-edition.json) |
+| D.C.5: Da Capo 5 Future Link - Deluxe Limited Edition | 430960 | [430960-d-c-5-da-capo-5-future-link-deluxe-limited-edition.json](./430960-d-c-5-da-capo-5-future-link-deluxe-limited-edition.json) |
 | D.C.F.S.: Da Capo Four Seasons | 371577 | [371577-d-c-f-s-da-capo-four-seasons.json](./371577-d-c-f-s-da-capo-four-seasons.json) |
 | D.C.K.: Dock Chess King | 244251 | [244251-d-c-k-dock-chess-king.json](./244251-d-c-k-dock-chess-king.json) |
 | D.E.A.T.H. | 360802 | [360802-d-e-a-t-h.json](./360802-d-e-a-t-h.json) |
