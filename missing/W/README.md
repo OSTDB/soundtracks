@@ -1013,7 +1013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War Hospital: X-ray | 286157 | [286157-war-hospital-x-ray.json](./286157-war-hospital-x-ray.json) |
 | War Hunter | 96903 | [96903-war-hunter.json](./96903-war-hunter.json) |
 | War Identity | 139454 | [139454-war-identity.json](./139454-war-identity.json) |
-| War in a Box: Paper Tanks | 17563 | [17563-war-in-a-box-paper-tanks.json](./17563-war-in-a-box-paper-tanks.json) |
 | War In Box | 59324 | [59324-war-in-box.json](./59324-war-in-box.json) |
 | War in Europe: 1940 | 201517 | [201517-war-in-europe-1940.json](./201517-war-in-europe-1940.json) |
 | War In Heaven | 216487 | [216487-war-in-heaven.json](./216487-war-in-heaven.json) |
@@ -1169,7 +1168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War on Wheels | 394910 | [394910-war-on-wheels.json](./394910-war-on-wheels.json) |
 | War Online Pacific | 113122 | [113122-war-online-pacific.json](./113122-war-online-pacific.json) |
 | War Operation: Full Contact | 220530 | [220530-war-operation-full-contact.json](./220530-war-operation-full-contact.json) |
-| War Operations | 17715 | [17715-war-operations.json](./17715-war-operations.json) |
 | War Over the Mideast | 59309 | [59309-war-over-the-mideast.json](./59309-war-over-the-mideast.json) |
 | War Over Vietnam | 59306 | [59306-war-over-vietnam.json](./59306-war-over-vietnam.json) |
 | War Party | 81634 | [81634-war-party.json](./81634-war-party.json) |
@@ -2953,7 +2951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wave Jumper | 189839 | [189839-wave-jumper.json](./189839-wave-jumper.json) |
 | Wave Machine | 179602 | [179602-wave-machine.json](./179602-wave-machine.json) |
 | Wave of Color | 389942 | [389942-wave-of-color.json](./389942-wave-of-color.json) |
-| Wave of Darkness | 17704 | [17704-wave-of-darkness.json](./17704-wave-of-darkness.json) |
 | Wave of Elms | 244927 | [244927-wave-of-elms.json](./244927-wave-of-elms.json) |
 | Wave of Time | 151318 | [151318-wave-of-time.json](./151318-wave-of-time.json) |
 | Wave of Vengeance | 240606 | [240606-wave-of-vengeance.json](./240606-wave-of-vengeance.json) |
@@ -6282,13 +6279,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildlife Park | 17591 | [17591-wildlife-park.json](./17591-wildlife-park.json) |
 | Wildlife Park 2 | 17491 | [17491-wildlife-park-2.json](./17491-wildlife-park-2.json) |
 | Wildlife Park 2: Crazy Zoo | 17524 | [17524-wildlife-park-2-crazy-zoo.json](./17524-wildlife-park-2-crazy-zoo.json) |
-| Wildlife Park 2: Dino World | 17551 | [17551-wildlife-park-2-dino-world.json](./17551-wildlife-park-2-dino-world.json) |
 | Wildlife Park 2: Domestic Animals | 163273 | [163273-wildlife-park-2-domestic-animals.json](./163273-wildlife-park-2-domestic-animals.json) |
-| Wildlife Park 2: Fantasy | 17553 | [17553-wildlife-park-2-fantasy.json](./17553-wildlife-park-2-fantasy.json) |
-| Wildlife Park 2: Farm World | 17550 | [17550-wildlife-park-2-farm-world.json](./17550-wildlife-park-2-farm-world.json) |
 | Wildlife Park 2: Horses | 17547 | [17547-wildlife-park-2-horses.json](./17547-wildlife-park-2-horses.json) |
 | Wildlife Park 2: Kitz (fawn) | 163274 | [163274-wildlife-park-2-kitz-fawn.json](./163274-wildlife-park-2-kitz-fawn.json) |
-| Wildlife Park 2: Marine World | 17549 | [17549-wildlife-park-2-marine-world.json](./17549-wildlife-park-2-marine-world.json) |
 | Wildlife Park 2: Ultimate Edition | 53913 | [53913-wildlife-park-2-ultimate-edition.json](./53913-wildlife-park-2-ultimate-edition.json) |
 | Wildlife Park 3: Africa | 168950 | [168950-wildlife-park-3-africa.json](./168950-wildlife-park-3-africa.json) |
 | Wildlife Park 3: Alaska | 156153 | [156153-wildlife-park-3-alaska.json](./156153-wildlife-park-3-alaska.json) |
@@ -9904,7 +9897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World War 2: Operation Husky | 154592 | [154592-world-war-2-operation-husky.json](./154592-world-war-2-operation-husky.json) |
 | World War 2: Pacific Heroes | 24746 | [24746-world-war-2-pacific-heroes.json](./24746-world-war-2-pacific-heroes.json) |
 | World War 2: Strategy Simulator | 186797 | [186797-world-war-2-strategy-simulator.json](./186797-world-war-2-strategy-simulator.json) |
-| World War 2: Time of Wrath | 17505 | [17505-world-war-2-time-of-wrath.json](./17505-world-war-2-time-of-wrath.json) |
 | World War 2: WW2 Strategy Games | 261633 | [261633-world-war-2-ww2-strategy-games.json](./261633-world-war-2-ww2-strategy-games.json) |
 | World War 2: Zombie Attack - VR Simulator | 128091 | [128091-world-war-2-zombie-attack-vr-simulator.json](./128091-world-war-2-zombie-attack-vr-simulator.json) |
 | World War 3 | 102868 | [102868-world-war-3.json](./102868-world-war-3.json) |
