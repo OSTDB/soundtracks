@@ -7485,6 +7485,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beneath The Rooftop Sky | 337696 | [337696-beneath-the-rooftop-sky.json](./337696-beneath-the-rooftop-sky.json) |
 | Beneath the shadows | 178377 | [178377-beneath-the-shadows.json](./178377-beneath-the-shadows.json) |
 | Beneath The Six | 360474 | [360474-beneath-the-six.json](./360474-beneath-the-six.json) |
+| Beneath the Stars | 419474 | [419474-beneath-the-stars.json](./419474-beneath-the-stars.json) |
 | Beneath the Surface | 111630 | [111630-beneath-the-surface.json](./111630-beneath-the-surface.json) |
 | Beneath the Surface | 385401 | [385401-beneath-the-surface.json](./385401-beneath-the-surface.json) |
 | Beneath The Surface | 380012 | [380012-beneath-the-surface.json](./380012-beneath-the-surface.json) |
@@ -8601,6 +8602,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big City Adventure: Tokyo | 294742 | [294742-big-city-adventure-tokyo.json](./294742-big-city-adventure-tokyo.json) |
 | Big City Adventure: Vancouver | 65203 | [65203-big-city-adventure-vancouver.json](./65203-big-city-adventure-vancouver.json) |
 | Big City Adventure: Vancouver - Collector's Edition | 417626 | [417626-big-city-adventure-vancouver-collectors-edition.json](./417626-big-city-adventure-vancouver-collectors-edition.json) |
+| Big City Battle! | 419938 | [419938-big-city-battle.json](./419938-big-city-battle.json) |
 | Big City Dreaming | 312042 | [312042-big-city-dreaming.json](./312042-big-city-dreaming.json) |
 | Big City Driver: Truck Parking Simulator | 317901 | [317901-big-city-driver-truck-parking-simulator.json](./317901-big-city-driver-truck-parking-simulator.json) |
 | Big City Rigs: Bus Driver | 25456 | [25456-big-city-rigs-bus-driver.json](./25456-big-city-rigs-bus-driver.json) |
