@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T08:05:57.474Z",
-  "total_soundtracks": 4038,
+  "generated_at": "2026-12-05T10:25:54.291Z",
+  "total_soundtracks": 4039,
   "games": [
     {
       "igdb_id": 292844,
@@ -25393,6 +25393,20 @@
         {
           "album_name": "Lumines Remastered (Original Score)",
           "spotify_url": "https://open.spotify.com/album/43Tq0z1GJOyHCig85q3ffI",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 18209,
+      "game_name": "Lumini",
+      "game_url": "https://ostdb.net/games/lumini",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e8bdd5ce8c22fbbe1ceb51d7",
+      "albums": [
+        {
+          "album_name": "Lumini (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4mDNDvLoG5GfBcAcQzX0pm",
           "apple_music_url": "",
           "album_link_url": ""
         }
