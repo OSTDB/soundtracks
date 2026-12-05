@@ -2650,6 +2650,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darkula | 119481 | [119481-darkula.json](./119481-darkula.json) |
 | Darkwaronline | 191658 | [191658-darkwaronline.json](./191658-darkwaronline.json) |
 | Darkwatch | 304490 | [304490-darkwatch.json](./304490-darkwatch.json) |
+| Darkwatch: Darker Edition | 424586 | [424586-darkwatch-darker-edition.json](./424586-darkwatch-darker-edition.json) |
 | Darkwater | 311201 | [311201-darkwater.json](./311201-darkwater.json) |
 | Darkway: Murder of King Mere | 355984 | [355984-darkway-murder-of-king-mere.json](./355984-darkway-murder-of-king-mere.json) |
 | DarkwebStreamer | 278604 | [278604-darkwebstreamer.json](./278604-darkwebstreamer.json) |
@@ -6491,6 +6492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Def Jam Fight for NY Mobile | 209012 | [209012-def-jam-fight-for-ny-mobile.json](./209012-def-jam-fight-for-ny-mobile.json) |
 | Def Jam Rapstar | 4803 | [4803-def-jam-rapstar.json](./4803-def-jam-rapstar.json) |
 | Def Jam Vendetta | 3874 | [3874-def-jam-vendetta.json](./3874-def-jam-vendetta.json) |
+| Def Jam Vendetta Recompiled | 424184 | [424184-def-jam-vendetta-recompiled.json](./424184-def-jam-vendetta-recompiled.json) |
 | Def Jam: Icon | 6964 | [6964-def-jam-icon.json](./6964-def-jam-icon.json) |
 | Def Leppard: Let's Rock It! | 254164 | [254164-def-leppard-lets-rock-it.json](./254164-def-leppard-lets-rock-it.json) |
 | Defaced | 236312 | [236312-defaced.json](./236312-defaced.json) |
@@ -6961,6 +6963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delic | 301094 | [301094-delic.json](./301094-delic.json) |
 | Delicards: A Delicious Card Game | 265379 | [265379-delicards-a-delicious-card-game.json](./265379-delicards-a-delicious-card-game.json) |
 | DeliCat | 256533 | [256533-delicat.json](./256533-delicat.json) |
+| Delicatessen: Mado Kara Miru Sensou ni Tsuite | 423519 | [423519-delicatessen-mado-kara-miru-sensou-ni-tsuite.json](./423519-delicatessen-mado-kara-miru-sensou-ni-tsuite.json) |
 | Delicatte | 151575 | [151575-delicatte.json](./151575-delicatte.json) |
 | Delicious | 126050 | [126050-delicious.json](./126050-delicious.json) |
 | Delicious 2 | 177111 | [177111-delicious-2.json](./177111-delicious-2.json) |
@@ -9883,6 +9886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diamond Trail | 14032 | [14032-diamond-trail.json](./14032-diamond-trail.json) |
 | Diamond Trust of London | 9138 | [9138-diamond-trust-of-london.json](./9138-diamond-trust-of-london.json) |
 | Diamond Twister | 64599 | [64599-diamond-twister.json](./64599-diamond-twister.json) |
+| Diamond Twister 2 | 423589 | [423589-diamond-twister-2.json](./423589-diamond-twister-2.json) |
 | Diamond Word | 325524 | [325524-diamond-word.json](./325524-diamond-word.json) |
 | DiamondFalls | 68578 | [68578-diamondfalls.json](./68578-diamondfalls.json) |
 | Diamonds | 119547 | [119547-diamonds.json](./119547-diamonds.json) |
