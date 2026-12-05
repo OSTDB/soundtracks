@@ -4204,7 +4204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PDI Check | 119520 | [119520-pdi-check.json](./119520-pdi-check.json) |
 | PDP 10 Timesharing Basketball | 388374 | [388374-pdp-10-timesharing-basketball.json](./388374-pdp-10-timesharing-basketball.json) |
 | PdTour | 339176 | [339176-pdtour.json](./339176-pdtour.json) |
-| Pe-2: Dive Bomber | 17672 | [17672-pe-2-dive-bomber.json](./17672-pe-2-dive-bomber.json) |
 | Pea Pod Power | 264668 | [264668-pea-pod-power.json](./264668-pea-pod-power.json) |
 | Pea Shootin' Pete | 70481 | [70481-pea-shootin-pete.json](./70481-pea-shootin-pete.json) |
 | Pea-Guy: Vengeance... or bust | 63081 | [63081-pea-guy-vengeance-or-bust.json](./63081-pea-guy-vengeance-or-bust.json) |
@@ -9089,7 +9088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pitfall! | 5411 | [5411-pitfall.json](./5411-pitfall.json) |
 | Pitfalls 64 | 411707 | [411707-pitfalls-64.json](./411707-pitfalls-64.json) |
 | Pithorox Gear | 145022 | [145022-pithorox-gear.json](./145022-pithorox-gear.json) |
-| Pitiri 1977 | 17513 | [17513-pitiri-1977.json](./17513-pitiri-1977.json) |
 | Pitit Bac | 191505 | [191505-pitit-bac.json](./191505-pitit-bac.json) |
 | Pitman | 311948 | [311948-pitman.json](./311948-pitman.json) |
 | Pitman | 76178 | [76178-pitman.json](./76178-pitman.json) |
@@ -14661,7 +14659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop-up Pilgrams | 87677 | [87677-pop-up-pilgrams.json](./87677-pop-up-pilgrams.json) |
 | Pop-Up Pilgrims | 90094 | [90094-pop-up-pilgrims.json](./90094-pop-up-pilgrims.json) |
 | Pop-Up Purgatory | 428652 | [428652-pop-up-purgatory.json](./428652-pop-up-purgatory.json) |
-| POP: Methodology Experiment One | 17515 | [17515-pop-methodology-experiment-one.json](./17515-pop-methodology-experiment-one.json) |
 | Pop! | 122281 | [122281-pop.json](./122281-pop.json) |
 | Pop! | 147195 | [147195-pop.json](./147195-pop.json) |
 | Pop! Jelly PangPang | 431323 | [431323-pop-jelly-pangpang.json](./431323-pop-jelly-pangpang.json) |
@@ -17544,7 +17541,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Wrestling Sengokuden: Hyper Tag Match | 45107 | [45107-pro-wrestling-sengokuden-hyper-tag-match.json](./45107-pro-wrestling-sengokuden-hyper-tag-match.json) |
 | Pro Wrestling Sim | 151459 | [151459-pro-wrestling-sim.json](./151459-pro-wrestling-sim.json) |
 | Pro Wrestling Tycoon | 413165 | [413165-pro-wrestling-tycoon.json](./413165-pro-wrestling-tycoon.json) |
-| Pro Wrestling X | 17337 | [17337-pro-wrestling-x.json](./17337-pro-wrestling-x.json) |
 | Pro Yakyuu Dream Nine Superstars | 220313 | [220313-pro-yakyuu-dream-nine-superstars.json](./220313-pro-yakyuu-dream-nine-superstars.json) |
 | Pro Yakyuu Family Stadium | 218385 | [218385-pro-yakyuu-family-stadium.json](./218385-pro-yakyuu-family-stadium.json) |
 | Pro Yakyuu Family Stadium | 94844 | [94844-pro-yakyuu-family-stadium.json](./94844-pro-yakyuu-family-stadium.json) |
@@ -19106,7 +19102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prophet | 357677 | [357677-prophet.json](./357677-prophet.json) |
 | Prophet Margin | 376537 | [376537-prophet-margin.json](./376537-prophet-margin.json) |
 | Prophétie | 345202 | [345202-prophetie.json](./345202-prophetie.json) |
-| Prophour23 | 17731 | [17731-prophour23.json](./17731-prophour23.json) |
 | Prophunt | 153467 | [153467-prophunt.json](./153467-prophunt.json) |
 | PropHunter | 165107 | [165107-prophunter.json](./165107-prophunter.json) |
 | Propis | 194290 | [194290-propis.json](./194290-propis.json) |
@@ -19365,7 +19360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Proxy Adventure: Small Test | 308676 | [308676-proxy-adventure-small-test.json](./308676-proxy-adventure-small-test.json) |
 | Proxy Air Force | 133108 | [133108-proxy-air-force.json](./133108-proxy-air-force.json) |
 | Proxy Blade | 62825 | [62825-proxy-blade.json](./62825-proxy-blade.json) |
-| Proxy Blade Zero | 17644 | [17644-proxy-blade-zero.json](./17644-proxy-blade-zero.json) |
 | Proxy Comics HD | 62252 | [62252-proxy-comics-hd.json](./62252-proxy-comics-hd.json) |
 | Proxy Training Corp | 371178 | [371178-proxy-training-corp.json](./371178-proxy-training-corp.json) |
 | Proxy: Ultimate Hacker | 31260 | [31260-proxy-ultimate-hacker.json](./31260-proxy-ultimate-hacker.json) |
@@ -19431,7 +19425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PSI: Pressure Climbing | 276964 | [276964-psi-pressure-climbing.json](./276964-psi-pressure-climbing.json) |
 | PSI: Syberian Conflict | 209865 | [209865-psi-syberian-conflict.json](./209865-psi-syberian-conflict.json) |
 | Psibo | 85352 | [85352-psibo.json](./85352-psibo.json) |
-| Psichodelya | 17406 | [17406-psichodelya.json](./17406-psichodelya.json) |
 | Psicose? | 129235 | [129235-psicose.json](./129235-psicose.json) |
 | Psicosis | 328938 | [328938-psicosis.json](./328938-psicosis.json) |
 | Psihanul | 126793 | [126793-psihanul.json](./126793-psihanul.json) |
