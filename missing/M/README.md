@@ -792,6 +792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madnessarum | 285318 | [285318-madnessarum.json](./285318-madnessarum.json) |
 | MadnessMadnessMadness | 283738 | [283738-madnessmadnessmadness.json](./283738-madnessmadnessmadness.json) |
 | Mado | 364841 | [364841-mado.json](./364841-mado.json) |
+| Mado kara Mieru | 418821 | [418821-mado-kara-mieru.json](./418821-mado-kara-mieru.json) |
 | Mado Marks | 414617 | [414617-mado-marks.json](./414617-mado-marks.json) |
 | Mado Monogatari: Fia and the Wondrous Academy | 270480 | [270480-mado-monogatari-fia-and-the-wondrous-academy.json](./270480-mado-monogatari-fia-and-the-wondrous-academy.json) |
 | Mado Monogatari: Fia and the Wondrous Academy - Deluxe Edition | 351236 | [351236-mado-monogatari-fia-and-the-wondrous-academy-deluxe-edition.json](./351236-mado-monogatari-fia-and-the-wondrous-academy-deluxe-edition.json) |
@@ -9762,6 +9763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meikyuu Jiin Dababa | 41290 | [41290-meikyuu-jiin-dababa.json](./41290-meikyuu-jiin-dababa.json) |
 | Meikyuu Machi no Grace | 212893 | [212893-meikyuu-machi-no-grace.json](./212893-meikyuu-machi-no-grace.json) |
 | Meikyuu no Dollpolis | 268926 | [268926-meikyuu-no-dollpolis.json](./268926-meikyuu-no-dollpolis.json) |
+| Meikyuu no Elfeene | 419019 | [419019-meikyuu-no-elfeene.json](./419019-meikyuu-no-elfeene.json) |
 | Meikyuu Ryuuki | 284319 | [284319-meikyuu-ryuuki.json](./284319-meikyuu-ryuuki.json) |
 | Meikyuu Xross Blood | 25664 | [25664-meikyuu-xross-blood.json](./25664-meikyuu-xross-blood.json) |
 | Meiling to Cirno no Yokai no Yama Daibouken | 214138 | [214138-meiling-to-cirno-no-yokai-no-yama-daibouken.json](./214138-meiling-to-cirno-no-yokai-no-yama-daibouken.json) |
@@ -13427,6 +13429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mike's Monstrous Adventure | 202087 | [202087-mikes-monstrous-adventure.json](./202087-mikes-monstrous-adventure.json) |
 | Mike's Paper Mario Adventure | 324110 | [324110-mikes-paper-mario-adventure.json](./324110-mikes-paper-mario-adventure.json) |
 | Mikene's Aspects | 267440 | [267440-mikenes-aspects.json](./267440-mikenes-aspects.json) |
+| Mikeneko Holmes no Kishidou | 418578 | [418578-mikeneko-holmes-no-kishidou.json](./418578-mikeneko-holmes-no-kishidou.json) |
 | Mikeneko Holmes: Ghost Panic | 37360 | [37360-mikeneko-holmes-ghost-panic.json](./37360-mikeneko-holmes-ghost-panic.json) |
 | Mikey & Grover's Unexpected Adventures | 220417 | [220417-mikey-and-grovers-unexpected-adventures.json](./220417-mikey-and-grovers-unexpected-adventures.json) |
 | Mikey Boots | 140610 | [140610-mikey-boots.json](./140610-mikey-boots.json) |
@@ -20289,6 +20292,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moshi Play | 381913 | [381913-moshi-play.json](./381913-moshi-play.json) |
 | Moshi, Kono Sekai ni Kami-sama ga Iru to Suru Naraba. | 131914 | [131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json](./131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json) |
 | Moshikashite? Obake no Shatekiya | 148186 | [148186-moshikashite-obake-no-shatekiya.json](./148186-moshikashite-obake-no-shatekiya.json) |
+| Moshimo Collection 9 | 418625 | [418625-moshimo-collection-9.json](./418625-moshimo-collection-9.json) |
 | Moshimo Kioku wo Ushinatte Ijigen he Tobasaretemo | 430349 | [430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json](./430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json) |
 | Moshimo Tremors Dattara | 422020 | [422020-moshimo-tremors-dattara.json](./422020-moshimo-tremors-dattara.json) |
 | Moshinken Monogatari | 410898 | [410898-moshinken-monogatari.json](./410898-moshinken-monogatari.json) |
@@ -22293,6 +22297,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mur | 133560 | [133560-mur.json](./133560-mur.json) |
 | Mura World | 267912 | [267912-mura-world.json](./267912-mura-world.json) |
 | Mura World 2 | 267913 | [267913-mura-world-2.json](./267913-mura-world-2.json) |
+| Murakoshi Seikai no Bakuchou Nippon Rettou: Tsuricon Taiouban | 418612 | [418612-murakoshi-seikai-no-bakuchou-nippon-rettou-tsuricon-taiouban.json](./418612-murakoshi-seikai-no-bakuchou-nippon-rettou-tsuricon-taiouban.json) |
 | Murakumo | 411908 | [411908-murakumo.json](./411908-murakumo.json) |
 | Mural | 118814 | [118814-mural.json](./118814-mural.json) |
 | Muramasa Burden | 341344 | [341344-muramasa-burden.json](./341344-muramasa-burden.json) |
