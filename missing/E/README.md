@@ -2931,6 +2931,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elf Survivor | 320830 | [320830-elf-survivor.json](./320830-elf-survivor.json) |
 | Elf Tennis Club | 419881 | [419881-elf-tennis-club.json](./419881-elf-tennis-club.json) |
 | Elf Wives Cheat to Ride my Meat | 210394 | [210394-elf-wives-cheat-to-ride-my-meat.json](./210394-elf-wives-cheat-to-ride-my-meat.json) |
+| Elf wo Karu Mono-tachi II | 419381 | [419381-elf-wo-karu-mono-tachi-ii.json](./419381-elf-wo-karu-mono-tachi-ii.json) |
 | Elf World Adventure | 339736 | [339736-elf-world-adventure.json](./339736-elf-world-adventure.json) |
 | Elf World Adventure 11: Halloween Episode! | 389802 | [389802-elf-world-adventure-11-halloween-episode.json](./389802-elf-world-adventure-11-halloween-episode.json) |
 | Elf World Adventure 2 | 339737 | [339737-elf-world-adventure-2.json](./339737-elf-world-adventure-2.json) |
@@ -4258,6 +4259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endgame: Survival | 213651 | [213651-endgame-survival.json](./213651-endgame-survival.json) |
 | Endheld | 425664 | [425664-endheld.json](./425664-endheld.json) |
 | Endhop | 383631 | [383631-endhop.json](./383631-endhop.json) |
+| ENDI Tank Battle | 419569 | [419569-endi-tank-battle.json](./419569-endi-tank-battle.json) |
 | Ending | 63174 | [63174-ending.json](./63174-ending.json) |
 | Ending ha Naindesuka!? | 405243 | [405243-ending-ha-naindesuka.json](./405243-ending-ha-naindesuka.json) |
 | Ending It Today | 355536 | [355536-ending-it-today.json](./355536-ending-it-today.json) |
