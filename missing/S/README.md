@@ -12524,6 +12524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silver Eagle | 48733 | [48733-silver-eagle.json](./48733-silver-eagle.json) |
 | Silver Edge | 261107 | [261107-silver-edge.json](./261107-silver-edge.json) |
 | Silver Falls Episode Prelude | 187620 | [187620-silver-falls-episode-prelude.json](./187620-silver-falls-episode-prelude.json) |
+| Silver Falls Gaiden: Deathly Delusion Destroyers | 430265 | [430265-silver-falls-gaiden-deathly-delusion-destroyers.json](./430265-silver-falls-gaiden-deathly-delusion-destroyers.json) |
 | Silver Falls Mini: Monsters In North Island | 307177 | [307177-silver-falls-mini-monsters-in-north-island.json](./307177-silver-falls-mini-monsters-in-north-island.json) |
 | Silver Falls Miracle Makeout Mania | 307179 | [307179-silver-falls-miracle-makeout-mania.json](./307179-silver-falls-miracle-makeout-mania.json) |
 | Silver Falls: 3 Down Stars | 129511 | [129511-silver-falls-3-down-stars.json](./129511-silver-falls-3-down-stars.json) |
@@ -24184,6 +24185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Special Forces War: Zombie Attack | 275538 | [275538-special-forces-war-zombie-attack.json](./275538-special-forces-war-zombie-attack.json) |
 | Special Forces-S | 233183 | [233183-special-forces-s.json](./233183-special-forces-s.json) |
 | Special Forces: Blackout | 417280 | [417280-special-forces-blackout.json](./417280-special-forces-blackout.json) |
+| Special Forces: Elite Training | 430335 | [430335-special-forces-elite-training.json](./430335-special-forces-elite-training.json) |
 | Special Forces: Operation Blood II | 137424 | [137424-special-forces-operation-blood-ii.json](./137424-special-forces-operation-blood-ii.json) |
 | Special girls | 178512 | [178512-special-girls.json](./178512-special-girls.json) |
 | Special Gulag Rescue Operation | 207669 | [207669-special-gulag-rescue-operation.json](./207669-special-gulag-rescue-operation.json) |
@@ -27338,6 +27340,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SS.Archives | 253433 | [253433-ss-archives.json](./253433-ss-archives.json) |
 | SSB Scene Creator | 328342 | [328342-ssb-scene-creator.json](./328342-ssb-scene-creator.json) |
 | SSC 2019 | 119213 | [119213-ssc-2019.json](./119213-ssc-2019.json) |
+| SSD Ore no Gakkou Seikatsu ha Kanojo ni Shihai Sarete Iru | 430048 | [430048-ssd-ore-no-gakkou-seikatsu-ha-kanojo-ni-shihai-sarete-iru.json](./430048-ssd-ore-no-gakkou-seikatsu-ha-kanojo-ni-shihai-sarete-iru.json) |
 | Ssen | 286329 | [286329-ssen.json](./286329-ssen.json) |
 | SSGN Covert Cruise Special Attack Strategy | 112159 | [112159-ssgn-covert-cruise-special-attack-strategy.json](./112159-ssgn-covert-cruise-special-attack-strategy.json) |
 | SShield Reborn | 90176 | [90176-sshield-reborn.json](./90176-sshield-reborn.json) |
@@ -27420,6 +27423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stack Buddies | 259970 | [259970-stack-buddies.json](./259970-stack-buddies.json) |
 | Stack by Stack | 204137 | [204137-stack-by-stack.json](./204137-stack-by-stack.json) |
 | Stack Challenge | 402018 | [402018-stack-challenge.json](./402018-stack-challenge.json) |
+| Stack City | 430137 | [430137-stack-city.json](./430137-stack-city.json) |
 | Stack Columns | 63129 | [63129-stack-columns.json](./63129-stack-columns.json) |
 | Stack Dango | 108734 | [108734-stack-dango.json](./108734-stack-dango.json) |
 | Stack Defense | 156906 | [156906-stack-defense.json](./156906-stack-defense.json) |
