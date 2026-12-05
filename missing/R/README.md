@@ -3567,6 +3567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RealFlight Trainer Edition | 162755 | [162755-realflight-trainer-edition.json](./162755-realflight-trainer-edition.json) |
 | Realife Simulator | 211323 | [211323-realife-simulator.json](./211323-realife-simulator.json) |
 | Realindustry | 396996 | [396996-realindustry.json](./396996-realindustry.json) |
+| Realism Invictus | 420407 | [420407-realism-invictus.json](./420407-realism-invictus.json) |
 | Realistic Battle Tank | 216153 | [216153-realistic-battle-tank.json](./216153-realistic-battle-tank.json) |
 | Realistic Illusion | 97193 | [97193-realistic-illusion.json](./97193-realistic-illusion.json) |
 | Realistic Internet Simulator | 387932 | [387932-realistic-internet-simulator.json](./387932-realistic-internet-simulator.json) |
@@ -6072,6 +6073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Replay Value: Second Hand Games | 347748 | [347748-replay-value-second-hand-games.json](./347748-replay-value-second-hand-games.json) |
 | Replay: A Puzzle Game | 157200 | [157200-replay-a-puzzle-game.json](./157200-replay-a-puzzle-game.json) |
 | Replay: VHS Is Not Dead | 22671 | [22671-replay-vhs-is-not-dead.json](./22671-replay-vhs-is-not-dead.json) |
+| Replay! The Musical | 420711 | [420711-replay-the-musical.json](./420711-replay-the-musical.json) |
 | Replaying: The Game | 191568 | [191568-replaying-the-game.json](./191568-replaying-the-game.json) |
 | Replica | 20125 | [20125-replica.json](./20125-replica.json) |
 | Replica : A Little Temporary Safety | 98846 | [98846-replica-a-little-temporary-safety.json](./98846-replica-a-little-temporary-safety.json) |
@@ -7472,6 +7474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenge of the Speeddemons! | 305812 | [305812-revenge-of-the-speeddemons.json](./305812-revenge-of-the-speeddemons.json) |
 | Revenge of the Spirit: Rite of Resurrection | 32854 | [32854-revenge-of-the-spirit-rite-of-resurrection.json](./32854-revenge-of-the-spirit-rite-of-resurrection.json) |
 | Revenge of the Sunfish | 18084 | [18084-revenge-of-the-sunfish.json](./18084-revenge-of-the-sunfish.json) |
+| Revenge of the Sunfish 2 | 419431 | [419431-revenge-of-the-sunfish-2.json](./419431-revenge-of-the-sunfish-2.json) |
 | Revenge of the Sus | 177268 | [177268-revenge-of-the-sus.json](./177268-revenge-of-the-sus.json) |
 | Revenge of the Titans | 9588 | [9588-revenge-of-the-titans.json](./9588-revenge-of-the-titans.json) |
 | Revenge of the Toys | 209196 | [209196-revenge-of-the-toys.json](./209196-revenge-of-the-toys.json) |
@@ -11183,6 +11186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockman: Claw | 269885 | [269885-rockman-claw.json](./269885-rockman-claw.json) |
 | Rockman: New Year 2020 | 269887 | [269887-rockman-new-year-2020.json](./269887-rockman-new-year-2020.json) |
 | Rockman: Power Battle Fighters | 57232 | [57232-rockman-power-battle-fighters.json](./57232-rockman-power-battle-fighters.json) |
+| Rockman: Spirits of Hackers | 419440 | [419440-rockman-spirits-of-hackers.json](./419440-rockman-spirits-of-hackers.json) |
 | Rockman.EXE Operate Shooting Star | 1774 | [1774-rockman-exe-operate-shooting-star.json](./1774-rockman-exe-operate-shooting-star.json) |
 | Rockmen R: Dr. Wily no Gyakushuu | 80225 | [80225-rockmen-r-dr-wily-no-gyakushuu.json](./80225-rockmen-r-dr-wily-no-gyakushuu.json) |
 | Rockmen R2: Dr. W*ly no Saiki!! | 137941 | [137941-rockmen-r2-dr-w-ly-no-saiki.json](./137941-rockmen-r2-dr-w-ly-no-saiki.json) |
@@ -12219,6 +12223,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Romance Detective | 108884 | [108884-romance-detective.json](./108884-romance-detective.json) |
 | Romance Detective 2 | 146524 | [146524-romance-detective-2.json](./146524-romance-detective-2.json) |
 | Romance Fantasy | 292204 | [292204-romance-fantasy.json](./292204-romance-fantasy.json) |
+| Romance ha Tsurugi no Kagayaki II | 419724 | [419724-romance-ha-tsurugi-no-kagayaki-ii.json](./419724-romance-ha-tsurugi-no-kagayaki-ii.json) |
 | Romance in the Cityscape | 297208 | [297208-romance-in-the-cityscape.json](./297208-romance-in-the-cityscape.json) |
 | Romance is Dead | 273098 | [273098-romance-is-dead.json](./273098-romance-is-dead.json) |
 | Romance is Dead | 377326 | [377326-romance-is-dead.json](./377326-romance-is-dead.json) |
@@ -12624,6 +12629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roommate Complete Box | 71078 | [71078-roommate-complete-box.json](./71078-roommate-complete-box.json) |
 | Roommate: Asami - Oku-sama wa Joshikousei | 330582 | [330582-roommate-asami-oku-sama-wa-joshikousei.json](./330582-roommate-asami-oku-sama-wa-joshikousei.json) |
 | Roommate: Inoue Ryoko | 62361 | [62361-roommate-inoue-ryoko.json](./62361-roommate-inoue-ryoko.json) |
+| Roommate: Ryouko in Summer Vacation | 420463 | [420463-roommate-ryouko-in-summer-vacation.json](./420463-roommate-ryouko-in-summer-vacation.json) |
 | Roommates | 297205 | [297205-roommates.json](./297205-roommates.json) |
 | Roommates | 9885 | [9885-roommates.json](./9885-roommates.json) |
 | Roommates with Benefits | 313802 | [313802-roommates-with-benefits.json](./313802-roommates-with-benefits.json) |
@@ -13331,6 +13337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Jigsaw 4 | 103595 | [103595-royal-jigsaw-4.json](./103595-royal-jigsaw-4.json) |
 | Royal Karate Training Kings: Kung Fu Fighting 2018 | 103681 | [103681-royal-karate-training-kings-kung-fu-fighting-2018.json](./103681-royal-karate-training-kings-kung-fu-fighting-2018.json) |
 | Royal Kingdom | 327955 | [327955-royal-kingdom.json](./327955-royal-kingdom.json) |
+| Royal Knight Academy | 420735 | [420735-royal-knight-academy.json](./420735-royal-knight-academy.json) |
 | Royal Legends: Marshes Curse - Collector's Edition | 186331 | [186331-royal-legends-marshes-curse-collectors-edition.json](./186331-royal-legends-marshes-curse-collectors-edition.json) |
 | Royal Legends: Raised in Exile - Collector's Edition | 201395 | [201395-royal-legends-raised-in-exile-collectors-edition.json](./201395-royal-legends-raised-in-exile-collectors-edition.json) |
 | Royal Life: Hard to be a Queen | 120410 | [120410-royal-life-hard-to-be-a-queen.json](./120410-royal-life-hard-to-be-a-queen.json) |
