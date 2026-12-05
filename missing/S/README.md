@@ -2370,6 +2370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sargon 4 | 68874 | [68874-sargon-4.json](./68874-sargon-4.json) |
 | Sargon 5: World Class Chess | 93305 | [93305-sargon-5-world-class-chess.json](./93305-sargon-5-world-class-chess.json) |
 | Sargon Chess | 46568 | [46568-sargon-chess.json](./46568-sargon-chess.json) |
+| Sargon I | 420943 | [420943-sargon-i.json](./420943-sargon-i.json) |
 | Sargon I | 83263 | [83263-sargon-i.json](./83263-sargon-i.json) |
 | Sargon II | 47209 | [47209-sargon-ii.json](./47209-sargon-ii.json) |
 | Sargon III | 70171 | [70171-sargon-iii.json](./70171-sargon-iii.json) |
@@ -5117,6 +5118,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seaways | 432188 | [432188-seaways.json](./432188-seaways.json) |
 | Seaweed Assault | 65080 | [65080-seaweed-assault.json](./65080-seaweed-assault.json) |
 | Seawitch | 62064 | [62064-seawitch.json](./62064-seawitch.json) |
+| Seawolf | 421405 | [421405-seawolf.json](./421405-seawolf.json) |
 | Seawolf | 78987 | [78987-seawolf.json](./78987-seawolf.json) |
 | Seawolf + Missile | 139470 | [139470-seawolf-missile.json](./139470-seawolf-missile.json) |
 | SeaWolf VR | 196676 | [196676-seawolf-vr.json](./196676-seawolf-vr.json) |
@@ -12676,6 +12678,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SimCity: Cities of Tomorrow | 20106 | [20106-simcity-cities-of-tomorrow.json](./20106-simcity-cities-of-tomorrow.json) |
 | SimCity: Enhanced CD-Rom | 208991 | [208991-simcity-enhanced-cd-rom.json](./208991-simcity-enhanced-cd-rom.json) |
 | SimCity: Limited Edition | 50870 | [50870-simcity-limited-edition.json](./50870-simcity-limited-edition.json) |
+| SimCity: Plus Edition | 422237 | [422237-simcity-plus-edition.json](./422237-simcity-plus-edition.json) |
 | SimCity: Terrain Editor | 69584 | [69584-simcity-terrain-editor.json](./69584-simcity-terrain-editor.json) |
 | SimClassics: 3 in 1 Pack | 86030 | [86030-simclassics-3-in-1-pack.json](./86030-simclassics-3-in-1-pack.json) |
 | SimClassics: Maxis Collections 2 | 69711 | [69711-simclassics-maxis-collections-2.json](./69711-simclassics-maxis-collections-2.json) |
@@ -16883,6 +16886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smasher | 349462 | [349462-smasher.json](./349462-smasher.json) |
 | Smasher and the Will o' the Thiccs | 165633 | [165633-smasher-and-the-will-o-the-thiccs.json](./165633-smasher-and-the-will-o-the-thiccs.json) |
 | smashET | 110034 | [110034-smashet.json](./110034-smashet.json) |
+| Smashfest | 421357 | [421357-smashfest.json](./421357-smashfest.json) |
 | Smashfruit | 285898 | [285898-smashfruit.json](./285898-smashfruit.json) |
 | Smashie | 23952 | [23952-smashie.json](./23952-smashie.json) |
 | Smashing | 259765 | [259765-smashing.json](./259765-smashing.json) |
@@ -20090,6 +20094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonic Adventure 2 | 192192 | [192192-sonic-adventure-2.json](./192192-sonic-adventure-2.json) |
 | Sonic Adventure 2: Battle | 192194 | [192194-sonic-adventure-2-battle.json](./192194-sonic-adventure-2-battle.json) |
 | Sonic Adventure 2: Battle | 7862 | [7862-sonic-adventure-2-battle.json](./7862-sonic-adventure-2-battle.json) |
+| Sonic Adventure 2: Birthday Pack | 421512 | [421512-sonic-adventure-2-birthday-pack.json](./421512-sonic-adventure-2-birthday-pack.json) |
 | Sonic Adventure 2: Super Hard Mode | 333695 | [333695-sonic-adventure-2-super-hard-mode.json](./333695-sonic-adventure-2-super-hard-mode.json) |
 | Sonic Adventure 2D | 334733 | [334733-sonic-adventure-2d.json](./334733-sonic-adventure-2d.json) |
 | Sonic Adventure 3 | 324955 | [324955-sonic-adventure-3.json](./324955-sonic-adventure-3.json) |
@@ -23624,6 +23629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Yandere | 174062 | [174062-space-yandere.json](./174062-space-yandere.json) |
 | Space Yugoslav 2D | 358618 | [358618-space-yugoslav-2d.json](./358618-space-yugoslav-2d.json) |
 | Space Zap | 23244 | [23244-space-zap.json](./23244-space-zap.json) |
+| Space Zap Deluxe | 421404 | [421404-space-zap-deluxe.json](./421404-space-zap-deluxe.json) |
 | Space Zero | 37185 | [37185-space-zero.json](./37185-space-zero.json) |
 | Space Zombies Invasion | 88243 | [88243-space-zombies-invasion.json](./88243-space-zombies-invasion.json) |
 | Space Zone | 310161 | [310161-space-zone.json](./310161-space-zone.json) |
@@ -23884,6 +23890,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spacious Snake | 178274 | [178274-spacious-snake.json](./178274-spacious-snake.json) |
 | Spacky's Nightshift | 137235 | [137235-spackys-nightshift.json](./137235-spackys-nightshift.json) |
 | Spacy Shuffle Puck | 91520 | [91520-spacy-shuffle-puck.json](./91520-spacy-shuffle-puck.json) |
+| SPAD XIII Flight Simulator | 421033 | [421033-spad-xiii-flight-simulator.json](./421033-spad-xiii-flight-simulator.json) |
 | Spade no Kuni no Alice: Wonderful Black World | 218783 | [218783-spade-no-kuni-no-alice-wonderful-black-world.json](./218783-spade-no-kuni-no-alice-wonderful-black-world.json) |
 | Spade no Kuni no Alice: Wonderful White World | 148840 | [148840-spade-no-kuni-no-alice-wonderful-white-world.json](./148840-spade-no-kuni-no-alice-wonderful-white-world.json) |
 | Spadegrave | 426943 | [426943-spadegrave.json](./426943-spadegrave.json) |
@@ -26074,6 +26081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants Street Crime | 343173 | [343173-spongebob-squarepants-street-crime.json](./343173-spongebob-squarepants-street-crime.json) |
 | SpongeBob SquarePants Talking Heads | 382919 | [382919-spongebob-squarepants-talking-heads.json](./382919-spongebob-squarepants-talking-heads.json) |
 | SpongeBob SquarePants Typing | 46444 | [46444-spongebob-squarepants-typing.json](./46444-spongebob-squarepants-typing.json) |
+| SpongeBob SquarePants V2 | 421059 | [421059-spongebob-squarepants-v2.json](./421059-spongebob-squarepants-v2.json) |
 | Spongebob Squarepants x One Piece | 414109 | [414109-spongebob-squarepants-x-one-piece.json](./414109-spongebob-squarepants-x-one-piece.json) |
 | SpongeBob SquarePants: A Day in the Life of a Sponge | 73000 | [73000-spongebob-squarepants-a-day-in-the-life-of-a-sponge.json](./73000-spongebob-squarepants-a-day-in-the-life-of-a-sponge.json) |
 | SpongeBob SquarePants: Anchovy Assault | 432091 | [432091-spongebob-squarepants-anchovy-assault.json](./432091-spongebob-squarepants-anchovy-assault.json) |
