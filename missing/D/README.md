@@ -4518,7 +4518,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Sale | 339369 | [339369-dead-sale.json](./339369-dead-sale.json) |
 | Dead Scope | 130511 | [130511-dead-scope.json](./130511-dead-scope.json) |
 | Dead Scrap | 303466 | [303466-dead-scrap.json](./303466-dead-scrap.json) |
-| Dead Sea | 25514 | [25514-dead-sea.json](./25514-dead-sea.json) |
 | Dead Sea Scrolls | 356382 | [356382-dead-sea-scrolls.json](./356382-dead-sea-scrolls.json) |
 | Dead Season | 295207 | [295207-dead-season.json](./295207-dead-season.json) |
 | Dead Seater | 145174 | [145174-dead-seater.json](./145174-dead-seater.json) |
@@ -8681,7 +8680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Destinata | 128186 | [128186-destinata.json](./128186-destinata.json) |
 | Destinata: Full Red Edition | 171675 | [171675-destinata-full-red-edition.json](./171675-destinata-full-red-edition.json) |
 | Destination | 322576 | [322576-destination.json](./322576-destination.json) |
-| Destination Ares | 25813 | [25813-destination-ares.json](./25813-destination-ares.json) |
 | Destination Bangkok | 214756 | [214756-destination-bangkok.json](./214756-destination-bangkok.json) |
 | Destination Dungeon: Crypts of Warthallow | 55631 | [55631-destination-dungeon-crypts-of-warthallow.json](./55631-destination-dungeon-crypts-of-warthallow.json) |
 | Destination Dungeon: Tomb of Repentance | 109795 | [109795-destination-dungeon-tomb-of-repentance.json](./109795-destination-dungeon-tomb-of-repentance.json) |
@@ -10926,7 +10924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dimension Warrior | 334232 | [334232-dimension-warrior.json](./334232-dimension-warrior.json) |
 | Dimension X | 18662 | [18662-dimension-x.json](./18662-dimension-x.json) |
 | Dimension X | 246067 | [246067-dimension-x.json](./246067-dimension-x.json) |
-| Dimensional | 26578 | [26578-dimensional.json](./26578-dimensional.json) |
 | Dimensional Animals | 244160 | [244160-dimensional-animals.json](./244160-dimensional-animals.json) |
 | Dimensional Breach | 432404 | [432404-dimensional-breach.json](./432404-dimensional-breach.json) |
 | Dimensional Dexterity | 252179 | [252179-dimensional-dexterity.json](./252179-dimensional-dexterity.json) |
@@ -12532,7 +12529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dispel | 272251 | [272251-dispel.json](./272251-dispel.json) |
 | Dispel | 63981 | [63981-dispel.json](./63981-dispel.json) |
 | Dispersal Vectors | 364364 | [364364-dispersal-vectors.json](./364364-dispersal-vectors.json) |
-| Dispersio | 26489 | [26489-dispersio.json](./26489-dispersio.json) |
 | Dispersio 2 | 143652 | [143652-dispersio-2.json](./143652-dispersio-2.json) |
 | Dispersio 3 | 376189 | [376189-dispersio-3.json](./376189-dispersio-3.json) |
 | Dispersion | 167443 | [167443-dispersion.json](./167443-dispersion.json) |
@@ -13777,7 +13773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dogman95 | 354944 | [354944-dogman95.json](./354944-dogman95.json) |
 | Dogness | 144242 | [144242-dogness.json](./144242-dogness.json) |
 | Dogo | 52029 | [52029-dogo.json](./52029-dogo.json) |
-| Dogolrax | 28074 | [28074-dogolrax.json](./28074-dogolrax.json) |
 | Dogot Games | 148783 | [148783-dogot-games.json](./148783-dogot-games.json) |
 | Dogotchi: Virtual Pet | 251632 | [251632-dogotchi-virtual-pet.json](./251632-dogotchi-virtual-pet.json) |
 | Dogotchi: Virtual Pet - Deluxe Edition | 256265 | [256265-dogotchi-virtual-pet-deluxe-edition.json](./256265-dogotchi-virtual-pet-deluxe-edition.json) |
@@ -14516,7 +14511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Get Fired! | 242156 | [242156-dont-get-fired.json](./242156-dont-get-fired.json) |
 | Don't Get Fired! | 406825 | [406825-dont-get-fired.json](./406825-dont-get-fired.json) |
 | Don't Get Got | 329216 | [329216-dont-get-got.json](./329216-dont-get-got.json) |
-| Don't Get Hit in the Face | 28263 | [28263-dont-get-hit-in-the-face.json](./28263-dont-get-hit-in-the-face.json) |
 | Don't Get Lost | 233890 | [233890-dont-get-lost.json](./233890-dont-get-lost.json) |
 | Don't Get Pinned | 26306 | [26306-dont-get-pinned.json](./26306-dont-get-pinned.json) |
 | Don't Get Six | 424380 | [424380-dont-get-six.json](./424380-dont-get-six.json) |
@@ -21456,7 +21450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeonborne: Mithril Satchel | 382563 | [382563-dungeonborne-mithril-satchel.json](./382563-dungeonborne-mithril-satchel.json) |
 | Dungeonbound | 422022 | [422022-dungeonbound.json](./422022-dungeonbound.json) |
 | Dungeonbowl | 10251 | [10251-dungeonbowl.json](./10251-dungeonbowl.json) |
-| Dungeonbowl: Knockout Edition | 28084 | [28084-dungeonbowl-knockout-edition.json](./28084-dungeonbowl-knockout-edition.json) |
 | DungeonBox | 355028 | [355028-dungeonbox.json](./355028-dungeonbox.json) |
 | Dungeoncraft | 35249 | [35249-dungeoncraft.json](./35249-dungeoncraft.json) |
 | DungeonCrawlers | 363008 | [363008-dungeoncrawlers.json](./363008-dungeoncrawlers.json) |
@@ -22090,7 +22083,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DVD Screensaver Simulator Rebirth Reimagined Definitive Reloaded Special Intergrade Ultimate HD Legacy Collection Remastered (2027 Edition) | 408785 | [408785-dvd-screensaver-simulator-rebirth-reimagined-definitive-reloaded-special-intergrade-ultimate-hd-legacy-collection-remastered-2027-edition.json](./408785-dvd-screensaver-simulator-rebirth-reimagined-definitive-reloaded-special-intergrade-ultimate-hd-legacy-collection-remastered-2027-edition.json) |
 | DVD Store Simulator | 349071 | [349071-dvd-store-simulator.json](./349071-dvd-store-simulator.json) |
 | DVD Survivors | 395479 | [395479-dvd-survivors.json](./395479-dvd-survivors.json) |
-| DvDrum, Ultimate Drum Simulator! | 27206 | [27206-dvdrum-ultimate-drum-simulator.json](./27206-dvdrum-ultimate-drum-simulator.json) |
 | Dvergatal: Thorin's Quest | 178420 | [178420-dvergatal-thorins-quest.json](./178420-dvergatal-thorins-quest.json) |
 | Dverghold | 380832 | [380832-dverghold.json](./380832-dverghold.json) |
 | DVG Survivors | 391975 | [391975-dvg-survivors.json](./391975-dvg-survivors.json) |
@@ -22419,7 +22411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dynasty Blades | 58102 | [58102-dynasty-blades.json](./58102-dynasty-blades.json) |
 | Dynasty Detective | 249943 | [249943-dynasty-detective.json](./249943-dynasty-detective.json) |
 | Dynasty Divided: A Three Kingdoms Saga | 431226 | [431226-dynasty-divided-a-three-kingdoms-saga.json](./431226-dynasty-divided-a-three-kingdoms-saga.json) |
-| Dynasty Feud | 27080 | [27080-dynasty-feud.json](./27080-dynasty-feud.json) |
 | Dynasty Feud: The Night Party | 171406 | [171406-dynasty-feud-the-night-party.json](./171406-dynasty-feud-the-night-party.json) |
 | Dynasty Heroes: Romance Samkok | 194061 | [194061-dynasty-heroes-romance-samkok.json](./194061-dynasty-heroes-romance-samkok.json) |
 | Dynasty Legends 2 | 194048 | [194048-dynasty-legends-2.json](./194048-dynasty-legends-2.json) |
