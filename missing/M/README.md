@@ -3014,6 +3014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MakerKing | 153379 | [153379-makerking.json](./153379-makerking.json) |
 | MakeRoom | 235552 | [235552-makeroom.json](./235552-makeroom.json) |
 | Makeruna! Makendo 2: Kimero Yokai Souri | 38265 | [38265-makeruna-makendo-2-kimero-yokai-souri.json](./38265-makeruna-makendo-2-kimero-yokai-souri.json) |
+| Makeruna! Makendou 1&2 | 431241 | [431241-makeruna-makendou-1-and-2.json](./431241-makeruna-makendou-1-and-2.json) |
 | Makeruna! Makendou Z | 64091 | [64091-makeruna-makendou-z.json](./64091-makeruna-makendou-z.json) |
 | MakeShift Mayhem | 427837 | [427837-makeshift-mayhem.json](./427837-makeshift-mayhem.json) |
 | Makeup Artist | 400056 | [400056-makeup-artist.json](./400056-makeup-artist.json) |
@@ -9709,6 +9710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Megpoid the Music Sharp | 38484 | [38484-megpoid-the-music-sharp.json](./38484-megpoid-the-music-sharp.json) |
 | Megumi Rescue | 46139 | [46139-megumi-rescue.json](./46139-megumi-rescue.json) |
 | Megumichan Ijiwaru? Soretomo Kawaigaru? | 98041 | [98041-megumichan-ijiwaru-soretomo-kawaigaru.json](./98041-megumichan-ijiwaru-soretomo-kawaigaru.json) |
+| Meguri Aishite | 431452 | [431452-meguri-aishite.json](./431452-meguri-aishite.json) |
 | Meguri Meguru. | 396368 | [396368-meguri-meguru.json](./396368-meguri-meguru.json) |
 | Megurine Luka no Jikenbo | 264358 | [264358-megurine-luka-no-jikenbo.json](./264358-megurine-luka-no-jikenbo.json) |
 | Meguru Dungeon | 282167 | [282167-meguru-dungeon.json](./282167-meguru-dungeon.json) |
