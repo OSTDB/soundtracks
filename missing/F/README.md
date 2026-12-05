@@ -8110,12 +8110,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Freddy's 2 | 305746 | [305746-five-nights-at-freddys-2.json](./305746-five-nights-at-freddys-2.json) |
 | Five Nights at Freddy's 2 | 339238 | [339238-five-nights-at-freddys-2.json](./339238-five-nights-at-freddys-2.json) |
 | Five Nights at Freddy's 2 | 9195 | [9195-five-nights-at-freddys-2.json](./9195-five-nights-at-freddys-2.json) |
+| Five Nights at Freddy's 2: Deluxe Edition | 432867 | [432867-five-nights-at-freddys-2-deluxe-edition.json](./432867-five-nights-at-freddys-2-deluxe-edition.json) |
 | Five Nights at Freddy's 2: Redux | 417432 | [417432-five-nights-at-freddys-2-redux.json](./417432-five-nights-at-freddys-2-redux.json) |
 | Five Nights at Freddy's 3 | 230775 | [230775-five-nights-at-freddys-3.json](./230775-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 241177 | [241177-five-nights-at-freddys-3.json](./241177-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 265913 | [265913-five-nights-at-freddys-3.json](./265913-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 312229 | [312229-five-nights-at-freddys-3.json](./312229-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 9196 | [9196-five-nights-at-freddys-3.json](./9196-five-nights-at-freddys-3.json) |
+| Five Nights at Freddy's 3: Deluxe Edition | 432874 | [432874-five-nights-at-freddys-3-deluxe-edition.json](./432874-five-nights-at-freddys-3-deluxe-edition.json) |
 | Five Nights at Freddy's 3D | 271944 | [271944-five-nights-at-freddys-3d.json](./271944-five-nights-at-freddys-3d.json) |
 | Five Nights at Freddy's 4 | 11583 | [11583-five-nights-at-freddys-4.json](./11583-five-nights-at-freddys-4.json) |
 | Five Nights at Freddy's 4 | 241192 | [241192-five-nights-at-freddys-4.json](./241192-five-nights-at-freddys-4.json) |
