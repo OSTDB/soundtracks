@@ -254,7 +254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rabbit Samurai | 374523 | [374523-rabbit-samurai.json](./374523-rabbit-samurai.json) |
 | Rabbit Simulator | 143939 | [143939-rabbit-simulator.json](./143939-rabbit-simulator.json) |
 | Rabbit Simulator | 248389 | [248389-rabbit-simulator.json](./248389-rabbit-simulator.json) |
-| Rabbit Story | 28162 | [28162-rabbit-story.json](./28162-rabbit-story.json) |
 | Rabbit Trail | 333492 | [333492-rabbit-trail.json](./333492-rabbit-trail.json) |
 | Rabbit Trail | 42180 | [42180-rabbit-trail.json](./42180-rabbit-trail.json) |
 | Rabbit Transit | 24468 | [24468-rabbit-transit.json](./24468-rabbit-transit.json) |
@@ -2620,7 +2619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ravens Battle Fields | 174849 | [174849-ravens-battle-fields.json](./174849-ravens-battle-fields.json) |
 | Ravensburger Kinderwelt | 288067 | [288067-ravensburger-kinderwelt.json](./288067-ravensburger-kinderwelt.json) |
 | Ravensburger Labyrinth | 200049 | [200049-ravensburger-labyrinth.json](./200049-ravensburger-labyrinth.json) |
-| Ravensburger Puzzle | 25495 | [25495-ravensburger-puzzle.json](./25495-ravensburger-puzzle.json) |
 | Ravensburger Puzzles | 209309 | [209309-ravensburger-puzzles.json](./209309-ravensburger-puzzles.json) |
 | Ravensdale | 47424 | [47424-ravensdale.json](./47424-ravensdale.json) |
 | Ravensgard Arena | 110454 | [110454-ravensgard-arena.json](./110454-ravensgard-arena.json) |
@@ -5781,7 +5779,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remnants of Calandria | 325223 | [325223-remnants-of-calandria.json](./325223-remnants-of-calandria.json) |
 | Remnants of Dawn | 258273 | [258273-remnants-of-dawn.json](./258273-remnants-of-dawn.json) |
 | Remnants of Flesh | 322608 | [322608-remnants-of-flesh.json](./322608-remnants-of-flesh.json) |
-| Remnants of Isolation | 28032 | [28032-remnants-of-isolation.json](./28032-remnants-of-isolation.json) |
 | Remnants of Naezith | 29520 | [29520-remnants-of-naezith.json](./29520-remnants-of-naezith.json) |
 | Remnants Of Nightfall | 301688 | [301688-remnants-of-nightfall.json](./301688-remnants-of-nightfall.json) |
 | Remnants of R'lyeh | 195825 | [195825-remnants-of-rlyeh.json](./195825-remnants-of-rlyeh.json) |
@@ -6426,7 +6423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil 4: A Nightmare of Evil | 351585 | [351585-resident-evil-4-a-nightmare-of-evil.json](./351585-resident-evil-4-a-nightmare-of-evil.json) |
 | Resident Evil 4: Berserker | 356696 | [356696-resident-evil-4-berserker.json](./356696-resident-evil-4-berserker.json) |
 | Resident Evil 4: Collector's Edition | 222558 | [222558-resident-evil-4-collectors-edition.json](./222558-resident-evil-4-collectors-edition.json) |
-| Resident Evil 4: Collector's Edition | 24211 | [24211-resident-evil-4-collectors-edition.json](./24211-resident-evil-4-collectors-edition.json) |
 | Resident Evil 4: Deluxe Edition | 222557 | [222557-resident-evil-4-deluxe-edition.json](./222557-resident-evil-4-deluxe-edition.json) |
 | Resident Evil 4: Extra DLC Pack | 266401 | [266401-resident-evil-4-extra-dlc-pack.json](./266401-resident-evil-4-extra-dlc-pack.json) |
 | Resident Evil 4: GameStop Special Edition | 9668 | [9668-resident-evil-4-gamestop-special-edition.json](./9668-resident-evil-4-gamestop-special-edition.json) |
@@ -11733,7 +11729,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RogueLive | 291769 | [291769-roguelive.json](./291769-roguelive.json) |
 | Roguely | 153519 | [153519-roguely.json](./153519-roguely.json) |
 | Roguelyte | 383991 | [383991-roguelyte.json](./383991-roguelyte.json) |
-| Roguemance | 27198 | [27198-roguemance.json](./27198-roguemance.json) |
 | Roguematch: The Extraplanar Invasion | 217273 | [217273-roguematch-the-extraplanar-invasion.json](./217273-roguematch-the-extraplanar-invasion.json) |
 | Roguemon | 374728 | [374728-roguemon.json](./374728-roguemon.json) |
 | RogueMusk | 272942 | [272942-roguemusk.json](./272942-roguemusk.json) |
@@ -12163,7 +12158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ROM Check Fail | 79311 | [79311-rom-check-fail.json](./79311-rom-check-fail.json) |
 | ROM Check Panic! | 419497 | [419497-rom-check-panic.json](./419497-rom-check-panic.json) |
 | Rom Rom Stadium | 64377 | [64377-rom-rom-stadium.json](./64377-rom-rom-stadium.json) |
-| ROM: Extraction | 26549 | [26549-rom-extraction.json](./26549-rom-extraction.json) |
 | ROM: Remember of Majesty | 288993 | [288993-rom-remember-of-majesty.json](./288993-rom-remember-of-majesty.json) |
 | Rom's Truffle Trail | 56587 | [56587-roms-truffle-trail.json](./56587-roms-truffle-trail.json) |
 | Roma Incognita | 248034 | [248034-roma-incognita.json](./248034-roma-incognita.json) |
@@ -13612,7 +13606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rube-like Gold-berger | 364606 | [364606-rube-like-gold-berger.json](./364606-rube-like-gold-berger.json) |
 | Rube's Lab | 96571 | [96571-rubes-lab.json](./96571-rubes-lab.json) |
 | Rubedo: The Occult Dawn | 303910 | [303910-rubedo-the-occult-dawn.json](./303910-rubedo-the-occult-dawn.json) |
-| Rubek | 25069 | [25069-rubek.json](./25069-rubek.json) |
 | Rubelike | 176377 | [176377-rubelike.json](./176377-rubelike.json) |
 | Rubi: The Wayward Mira | 55180 | [55180-rubi-the-wayward-mira.json](./55180-rubi-the-wayward-mira.json) |
 | Rubi's Room | 26882 | [26882-rubis-room.json](./26882-rubis-room.json) |
@@ -14401,7 +14394,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RuneCipher | 402866 | [402866-runecipher.json](./402866-runecipher.json) |
 | Runecraft | 304644 | [304644-runecraft.json](./304644-runecraft.json) |
 | RuneEra | 422487 | [422487-runeera.json](./422487-runeera.json) |
-| Runefall | 27184 | [27184-runefall.json](./27184-runefall.json) |
 | Runefall 2: Collector's Edition | 221696 | [221696-runefall-2-collectors-edition.json](./221696-runefall-2-collectors-edition.json) |
 | Runeflame | 303991 | [303991-runeflame.json](./303991-runeflame.json) |
 | Runeflame: Legacy of the Druids | 340558 | [340558-runeflame-legacy-of-the-druids.json](./340558-runeflame-legacy-of-the-druids.json) |
