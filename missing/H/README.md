@@ -1022,6 +1022,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halo 5: Guardians - Limited Edition | 45145 | [45145-halo-5-guardians-limited-edition.json](./45145-halo-5-guardians-limited-edition.json) |
 | Halo and Pixy | 392735 | [392735-halo-and-pixy.json](./392735-halo-and-pixy.json) |
 | Halo Beats! | 129018 | [129018-halo-beats.json](./129018-halo-beats.json) |
+| Halo CE Decomp Remix | 425935 | [425935-halo-ce-decomp-remix.json](./425935-halo-ce-decomp-remix.json) |
 | Halo CE+ | 276775 | [276775-halo-ce.json](./276775-halo-ce.json) |
 | Halo Chaotic Edition | 271760 | [271760-halo-chaotic-edition.json](./271760-halo-chaotic-edition.json) |
 | Halo DS | 228921 | [228921-halo-ds.json](./228921-halo-ds.json) |
