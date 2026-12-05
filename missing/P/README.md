@@ -7640,6 +7640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piko-Taro Official: Ppap Run! | 56778 | [56778-piko-taro-official-ppap-run.json](./56778-piko-taro-official-ppap-run.json) |
 | Pikot: Stream Chat Games | 141738 | [141738-pikot-stream-chat-games.json](./141738-pikot-stream-chat-games.json) |
 | Piksels | 225287 | [225287-piksels.json](./225287-piksels.json) |
+| Piku-piku Sentarou: Puzzle de Gohan! | 419713 | [419713-piku-piku-sentarou-puzzle-de-gohan.json](./419713-piku-piku-sentarou-puzzle-de-gohan.json) |
 | Pikubo | 302681 | [302681-pikubo.json](./302681-pikubo.json) |
 | Pikuniku | 55190 | [55190-pikuniku.json](./55190-pikuniku.json) |
 | Pikuniku 2 | 405455 | [405455-pikuniku-2.json](./405455-pikuniku-2.json) |
@@ -11815,6 +11816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ply | 178950 | [178950-ply.json](./178950-ply.json) |
 | Plylbl | 333977 | [333977-plylbl.json](./333977-plylbl.json) |
 | Plyte | 428078 | [428078-plyte.json](./428078-plyte.json) |
+| Plyuk | 420432 | [420432-plyuk.json](./420432-plyuk.json) |
 | Plyxo Games | 393446 | [393446-plyxo-games.json](./393446-plyxo-games.json) |
 | PM-1 Inverse Universe | 126382 | [126382-pm-1-inverse-universe.json](./126382-pm-1-inverse-universe.json) |
 | PMC Promiscuity | 296307 | [296307-pmc-promiscuity.json](./296307-pmc-promiscuity.json) |
