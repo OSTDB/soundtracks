@@ -8675,6 +8675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Cafe 21 | 232065 | [232065-word-cafe-21.json](./232065-word-cafe-21.json) |
 | Word Carnivale | 112210 | [112210-word-carnivale.json](./112210-word-carnivale.json) |
 | Word Cats | 241195 | [241195-word-cats.json](./241195-word-cats.json) |
+| Word Chain Daily | 433303 | [433303-word-chain-daily.json](./433303-word-chain-daily.json) |
 | Word Challenge | 342250 | [342250-word-challenge.json](./342250-word-challenge.json) |
 | Word Champion! | 102637 | [102637-word-champion.json](./102637-word-champion.json) |
 | Word Chaos | 217984 | [217984-word-chaos.json](./217984-word-chaos.json) |
