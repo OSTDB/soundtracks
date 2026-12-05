@@ -711,7 +711,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wander | 80032 | [80032-wander.json](./80032-wander.json) |
 | Wander Hero | 173009 | [173009-wander-hero.json](./173009-wander-hero.json) |
 | Wander in Wonder | 272494 | [272494-wander-in-wonder.json](./272494-wander-in-wonder.json) |
-| Wander No More | 19259 | [19259-wander-no-more.json](./19259-wander-no-more.json) |
 | Wander Scoop | 384335 | [384335-wander-scoop.json](./384335-wander-scoop.json) |
 | Wander Stars | 211607 | [211607-wander-stars.json](./211607-wander-stars.json) |
 | Wander the Cosmos | 151955 | [151955-wander-the-cosmos.json](./151955-wander-the-cosmos.json) |
@@ -1401,7 +1400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warden of the Coast | 243124 | [243124-warden-of-the-coast.json](./243124-warden-of-the-coast.json) |
 | Warden of the Crypt | 336297 | [336297-warden-of-the-crypt.json](./336297-warden-of-the-crypt.json) |
 | Warden of the Sunken Keep | 420881 | [420881-warden-of-the-sunken-keep.json](./420881-warden-of-the-sunken-keep.json) |
-| Warden: Melody of the Undergrowth | 18796 | [18796-warden-melody-of-the-undergrowth.json](./18796-warden-melody-of-the-undergrowth.json) |
 | Warden's Ascent | 320104 | [320104-wardens-ascent.json](./320104-wardens-ascent.json) |
 | Warden's Will | 190730 | [190730-wardens-will.json](./190730-wardens-will.json) |
 | Wardenmark | 420326 | [420326-wardenmark.json](./420326-wardenmark.json) |
@@ -1480,7 +1478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warfare Chess 2 | 97265 | [97265-warfare-chess-2.json](./97265-warfare-chess-2.json) |
 | Warfare Incorporated | 23602 | [23602-warfare-incorporated.json](./23602-warfare-incorporated.json) |
 | Warfare Legacy Collection | 287786 | [287786-warfare-legacy-collection.json](./287786-warfare-legacy-collection.json) |
-| Warfare Online | 19140 | [19140-warfare-online.json](./19140-warfare-online.json) |
 | Warfare Reloaded | 25472 | [25472-warfare-reloaded.json](./25472-warfare-reloaded.json) |
 | Warfare Transporter | 387854 | [387854-warfare-transporter.json](./387854-warfare-transporter.json) |
 | Warfare Ultimatum | 295606 | [295606-warfare-ultimatum.json](./295606-warfare-ultimatum.json) |
@@ -5393,7 +5390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Knight Chronicles | 7482 | [7482-white-knight-chronicles.json](./7482-white-knight-chronicles.json) |
 | White Knight Chronicles II | 314050 | [314050-white-knight-chronicles-ii.json](./314050-white-knight-chronicles-ii.json) |
 | White Knight Chronicles II | 7483 | [7483-white-knight-chronicles-ii.json](./7483-white-knight-chronicles-ii.json) |
-| White Knight Chronicles: International Edition | 21761 | [21761-white-knight-chronicles-international-edition.json](./21761-white-knight-chronicles-international-edition.json) |
 | White Knight Chronicles: International EX Edition | 268742 | [268742-white-knight-chronicles-international-ex-edition.json](./268742-white-knight-chronicles-international-ex-edition.json) |
 | White Knight Chronicles: Origins | 42811 | [42811-white-knight-chronicles-origins.json](./42811-white-knight-chronicles-origins.json) |
 | White Knuckle | 320734 | [320734-white-knuckle.json](./320734-white-knuckle.json) |
@@ -6059,7 +6055,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wild Marble Beats | 181351 | [181351-wild-marble-beats.json](./181351-wild-marble-beats.json) |
 | Wild Mars | 297984 | [297984-wild-mars.json](./297984-wild-mars.json) |
 | Wild Metal | 80092 | [80092-wild-metal.json](./80092-wild-metal.json) |
-| Wild Metal Country | 20132 | [20132-wild-metal-country.json](./20132-wild-metal-country.json) |
 | Wild Monkehs | 424227 | [424227-wild-monkehs.json](./424227-wild-monkehs.json) |
 | Wild Mutation | 257927 | [257927-wild-mutation.json](./257927-wild-mutation.json) |
 | Wild N Chill | 403353 | [403353-wild-n-chill.json](./403353-wild-n-chill.json) |
@@ -7342,7 +7337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch & Fieriness | 314190 | [314190-witch-and-fieriness.json](./314190-witch-and-fieriness.json) |
 | Witch & Hero | 21924 | [21924-witch-and-hero.json](./21924-witch-and-hero.json) |
 | Witch & Hero | 33741 | [33741-witch-and-hero.json](./33741-witch-and-hero.json) |
-| Witch & Hero 2 | 21925 | [21925-witch-and-hero-2.json](./21925-witch-and-hero-2.json) |
 | Witch & Hero II | 221447 | [221447-witch-and-hero-ii.json](./221447-witch-and-hero-ii.json) |
 | Witch & Hero III | 68449 | [68449-witch-and-hero-iii.json](./68449-witch-and-hero-iii.json) |
 | Witch & Lilies | 222784 | [222784-witch-and-lilies.json](./222784-witch-and-lilies.json) |
@@ -9570,7 +9564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Submarines | 255764 | [255764-world-of-submarines.json](./255764-world-of-submarines.json) |
 | World of Subways Vol.3: Circle Line | 79924 | [79924-world-of-subways-vol-3-circle-line.json](./79924-world-of-subways-vol-3-circle-line.json) |
 | World of Subways: Volume 1 - The Path | 36284 | [36284-world-of-subways-volume-1-the-path.json](./36284-world-of-subways-volume-1-the-path.json) |
-| World of Subways: Volume 4 - New York Line 7 | 18001 | [18001-world-of-subways-volume-4-new-york-line-7.json](./18001-world-of-subways-volume-4-new-york-line-7.json) |
 | World of Sword 2 | 174985 | [174985-world-of-sword-2.json](./174985-world-of-sword-2.json) |
 | World of Sword 3 | 174527 | [174527-world-of-sword-3.json](./174527-world-of-sword-3.json) |
 | World of Swordia | 83014 | [83014-world-of-swordia.json](./83014-world-of-swordia.json) |
