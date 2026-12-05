@@ -6641,6 +6641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Air Star | 239759 | [239759-air-star.json](./239759-air-star.json) |
 | Air Strike | 170068 | [170068-air-strike.json](./170068-air-strike.json) |
 | Air Strike | 41481 | [41481-air-strike.json](./41481-air-strike.json) |
+| Air Strike 1944: Flight for Freedom | 430136 | [430136-air-strike-1944-flight-for-freedom.json](./430136-air-strike-1944-flight-for-freedom.json) |
 | Air Strike HD | 88501 | [88501-air-strike-hd.json](./88501-air-strike-hd.json) |
 | Air Strike USA | 47029 | [47029-air-strike-usa.json](./47029-air-strike-usa.json) |
 | Air Strike: 3D Combat | 99315 | [99315-air-strike-3d-combat.json](./99315-air-strike-3d-combat.json) |
@@ -15436,6 +15437,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcfall | 28686 | [28686-arcfall.json](./28686-arcfall.json) |
 | Arcflame Frontiers | 413099 | [413099-arcflame-frontiers.json](./413099-arcflame-frontiers.json) |
 | Arcforce | 193793 | [193793-arcforce.json](./193793-arcforce.json) |
+| Arch Angel | 430224 | [430224-arch-angel.json](./430224-arch-angel.json) |
 | Arch Drift | 114543 | [114543-arch-drift.json](./114543-arch-drift.json) |
 | Arch Legends | 312776 | [312776-arch-legends.json](./312776-arch-legends.json) |
 | Arch Rivals | 215083 | [215083-arch-rivals.json](./215083-arch-rivals.json) |
