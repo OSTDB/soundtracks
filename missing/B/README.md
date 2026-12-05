@@ -11125,6 +11125,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blast Bots | 194022 | [194022-blast-bots.json](./194022-blast-bots.json) |
 | Blast Breaker Online | 79363 | [79363-blast-breaker-online.json](./79363-blast-breaker-online.json) |
 | Blast Brigade vs. the Evil Legion of Dr. Cread | 146722 | [146722-blast-brigade-vs-the-evil-legion-of-dr-cread.json](./146722-blast-brigade-vs-the-evil-legion-of-dr-cread.json) |
+| Blast Busters | 431341 | [431341-blast-busters.json](./431341-blast-busters.json) |
 | Blast Cats | 211468 | [211468-blast-cats.json](./211468-blast-cats.json) |
 | Blast Chamber | 47014 | [47014-blast-chamber.json](./47014-blast-chamber.json) |
 | Blast Circus | 306899 | [306899-blast-circus.json](./306899-blast-circus.json) |
@@ -15027,6 +15028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bookers: Underground Chapter | 104085 | [104085-bookers-underground-chapter.json](./104085-bookers-underground-chapter.json) |
 | Bookey Manor | 333915 | [333915-bookey-manor.json](./333915-bookey-manor.json) |
 | Bookie | 359696 | [359696-bookie.json](./359696-bookie.json) |
+| Booking Man: Man & Woman | 431437 | [431437-booking-man-man-and-woman.json](./431437-booking-man-man-and-woman.json) |
 | Booking Revolution | 76991 | [76991-booking-revolution.json](./76991-booking-revolution.json) |
 | Booking Revolution HD | 89018 | [89018-booking-revolution-hd.json](./89018-booking-revolution-hd.json) |
 | Booklet's Big Story | 359697 | [359697-booklets-big-story.json](./359697-booklets-big-story.json) |
