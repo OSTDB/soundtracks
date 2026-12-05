@@ -4157,6 +4157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Margaret's Sin | 332149 | [332149-margarets-sin.json](./332149-margarets-sin.json) |
 | Margareta | 182810 | [182810-margareta.json](./182810-margareta.json) |
 | Margaritari | 225206 | [225206-margaritari.json](./225206-margaritari.json) |
+| Marge Simpson in... Herman Hunt | 425638 | [425638-marge-simpson-in-herman-hunt.json](./425638-marge-simpson-in-herman-hunt.json) |
 | Margery | 388408 | [388408-margery.json](./388408-margery.json) |
 | Margikarman ItoA | 180084 | [180084-margikarman-itoa.json](./180084-margikarman-itoa.json) |
 | Margin of Error | 351544 | [351544-margin-of-error.json](./351544-margin-of-error.json) |
@@ -11971,6 +11972,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MGSLeisure1000 | 29470 | [29470-mgsleisure1000.json](./29470-mgsleisure1000.json) |
 | MH-Zombie | 194866 | [194866-mh-zombie.json](./194866-mh-zombie.json) |
 | MH17 Strikes Back | 329375 | [329375-mh17-strikes-back.json](./329375-mh17-strikes-back.json) |
+| MHForever: Monster Hunter Freedom Unite | 425086 | [425086-mhforever-monster-hunter-freedom-unite.json](./425086-mhforever-monster-hunter-freedom-unite.json) |
 | MHL | 129458 | [129458-mhl.json](./129458-mhl.json) |
 | MHRD | 29883 | [29883-mhrd.json](./29883-mhrd.json) |
 | MHS Pack | 130984 | [130984-mhs-pack.json](./130984-mhs-pack.json) |
