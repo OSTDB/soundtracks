@@ -1868,6 +1868,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SandDog | 422644 | [422644-sanddog.json](./422644-sanddog.json) |
 | SandEEE | 399845 | [399845-sandeee.json](./399845-sandeee.json) |
 | Sandfall | 172923 | [172923-sandfall.json](./172923-sandfall.json) |
+| Sandgrave | 431275 | [431275-sandgrave.json](./431275-sandgrave.json) |
 | Sandhill Architectures | 106407 | [106407-sandhill-architectures.json](./106407-sandhill-architectures.json) |
 | Sandiego Inc. | 98120 | [98120-sandiego-inc.json](./98120-sandiego-inc.json) |
 | Sandloop | 347920 | [347920-sandloop.json](./347920-sandloop.json) |
@@ -6575,6 +6576,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sentimental Graffiti | 124264 | [124264-sentimental-graffiti.json](./124264-sentimental-graffiti.json) |
 | Sentimental Graffiti 2 | 130632 | [130632-sentimental-graffiti-2.json](./130632-sentimental-graffiti-2.json) |
 | Sentimental Graffiti Re | 408386 | [408386-sentimental-graffiti-re.json](./408386-sentimental-graffiti-re.json) |
+| Sentimental Graffiti Re: Animate Limited Set | 431536 | [431536-sentimental-graffiti-re-animate-limited-set.json](./431536-sentimental-graffiti-re-animate-limited-set.json) |
+| Sentimental Graffiti Re: Famitsu DX Pack | 431533 | [431533-sentimental-graffiti-re-famitsu-dx-pack.json](./431533-sentimental-graffiti-re-famitsu-dx-pack.json) |
+| Sentimental Graffiti Re: Melonbooks Limited Edition | 431535 | [431535-sentimental-graffiti-re-melonbooks-limited-edition.json](./431535-sentimental-graffiti-re-melonbooks-limited-edition.json) |
+| Sentimental Graffiti Re: WonderGOO Original Limited Set | 431534 | [431534-sentimental-graffiti-re-wondergoo-original-limited-set.json](./431534-sentimental-graffiti-re-wondergoo-original-limited-set.json) |
 | Sentimental Graffiti: Yakusoku | 419769 | [419769-sentimental-graffiti-yakusoku.json](./419769-sentimental-graffiti-yakusoku.json) |
 | Sentimental Journey | 268036 | [268036-sentimental-journey.json](./268036-sentimental-journey.json) |
 | Sentimental K | 132567 | [132567-sentimental-k.json](./132567-sentimental-k.json) |
@@ -25129,6 +25134,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider-Man | 4500 | [4500-spider-man.json](./4500-spider-man.json) |
 | Spider-Man | 80483 | [80483-spider-man.json](./80483-spider-man.json) |
 | Spider-Man / X-Men: Arcade's Redux | 219274 | [219274-spider-man-x-men-arcades-redux.json](./219274-spider-man-x-men-arcades-redux.json) |
+| Spider-Man & Friends | 431601 | [431601-spider-man-and-friends.json](./431601-spider-man-and-friends.json) |
 | Spider-Man & Friends: Doc Ock's Challenge | 72999 | [72999-spider-man-and-friends-doc-ocks-challenge.json](./72999-spider-man-and-friends-doc-ocks-challenge.json) |
 | Spider-Man & Friends: Secret Missions | 73001 | [73001-spider-man-and-friends-secret-missions.json](./73001-spider-man-and-friends-secret-missions.json) |
 | Spider-Man & Friends: Where is Hulk? | 366204 | [366204-spider-man-and-friends-where-is-hulk.json](./366204-spider-man-and-friends-where-is-hulk.json) |
@@ -25832,6 +25838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Splash: O Bichinho Virtual | 300533 | [300533-splash-o-bichinho-virtual.json](./300533-splash-o-bichinho-virtual.json) |
 | Splash: Ocean Sanctuary | 122902 | [122902-splash-ocean-sanctuary.json](./122902-splash-ocean-sanctuary.json) |
 | Splash: Paintball | 373771 | [373771-splash-paintball.json](./373771-splash-paintball.json) |
+| SplashChaos | 431278 | [431278-splashchaos.json](./431278-splashchaos.json) |
 | Splashdown | 6149 | [6149-splashdown.json](./6149-splashdown.json) |
 | Splashdown: Rides Gone Wild | 6150 | [6150-splashdown-rides-gone-wild.json](./6150-splashdown-rides-gone-wild.json) |
 | Splasher | 26363 | [26363-splasher.json](./26363-splasher.json) |
@@ -32859,6 +32866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Streets of Rogue: Collector's Edition | 53680 | [53680-streets-of-rogue-collectors-edition.json](./53680-streets-of-rogue-collectors-edition.json) |
 | Streets of SimCity | 1497 | [1497-streets-of-simcity.json](./1497-streets-of-simcity.json) |
 | Streets of Slender-Man | 267952 | [267952-streets-of-slender-man.json](./267952-streets-of-slender-man.json) |
+| Streets of Southend | 431578 | [431578-streets-of-southend.json](./431578-streets-of-southend.json) |
 | Streetsad | 348285 | [348285-streetsad.json](./348285-streetsad.json) |
 | StreetStep: 21st Century Basketball | 244930 | [244930-streetstep-21st-century-basketball.json](./244930-streetstep-21st-century-basketball.json) |
 | StreetSync | 332983 | [332983-streetsync.json](./332983-streetsync.json) |
@@ -33993,6 +34001,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suddenly Meow Christmas | 362317 | [362317-suddenly-meow-christmas.json](./362317-suddenly-meow-christmas.json) |
 | Suddenly My Stepsister!? | 299076 | [299076-suddenly-my-stepsister.json](./299076-suddenly-my-stepsister.json) |
 | Suddenly She's Here | 179363 | [179363-suddenly-shes-here.json](./179363-suddenly-shes-here.json) |
+| Sude ni Watashi-tachi ha Jigoku no Mattadanaka Deshita. | 431379 | [431379-sude-ni-watashi-tachi-ha-jigoku-no-mattadanaka-deshita.json](./431379-sude-ni-watashi-tachi-ha-jigoku-no-mattadanaka-deshita.json) |
 | Sudeki | 6179 | [6179-sudeki.json](./6179-sudeki.json) |
 | Sudice | 27127 | [27127-sudice.json](./27127-sudice.json) |
 | Sudo Cats | 221263 | [221263-sudo-cats.json](./221263-sudo-cats.json) |
@@ -35266,6 +35275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Action Hero | 303129 | [303129-super-action-hero.json](./303129-super-action-hero.json) |
 | Super Action Pak | 56452 | [56452-super-action-pak.json](./56452-super-action-pak.json) |
 | Super Action Soccer | 40907 | [40907-super-action-soccer.json](./40907-super-action-soccer.json) |
+| Super Adri Attack | 431237 | [431237-super-adri-attack.json](./431237-super-adri-attack.json) |
 | Super Adventure | 295492 | [295492-super-adventure.json](./295492-super-adventure.json) |
 | Super Adventure | 336286 | [336286-super-adventure.json](./336286-super-adventure.json) |
 | Super Adventure Hand | 216520 | [216520-super-adventure-hand.json](./216520-super-adventure-hand.json) |
