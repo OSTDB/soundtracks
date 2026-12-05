@@ -264,6 +264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamizome Liberator | 327834 | [327834-yamizome-liberator.json](./327834-yamizome-liberator.json) |
 | Yammix: Bubble Smash | 109988 | [109988-yammix-bubble-smash.json](./109988-yammix-bubble-smash.json) |
 | YamYam | 37760 | [37760-yamyam.json](./37760-yamyam.json) |
+| Yan Loong Legend: The Fighting Legend | 416941 | [416941-yan-loong-legend-the-fighting-legend.json](./416941-yan-loong-legend-the-fighting-legend.json) |
 | Yan Love Remake | 296727 | [296727-yan-love-remake.json](./296727-yan-love-remake.json) |
 | Yan's World | 322103 | [322103-yans-world.json](./322103-yans-world.json) |
 | Yanchat | 333080 | [333080-yanchat.json](./333080-yanchat.json) |
@@ -674,6 +675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YetiSports | 202185 | [202185-yetisports.json](./202185-yetisports.json) |
 | Yetisports Arctic Adventure | 43239 | [43239-yetisports-arctic-adventure.json](./43239-yetisports-arctic-adventure.json) |
 | Yetisports Deluxe | 44774 | [44774-yetisports-deluxe.json](./44774-yetisports-deluxe.json) |
+| Yetisports: Flamingo Drive | 416953 | [416953-yetisports-flamingo-drive.json](./416953-yetisports-flamingo-drive.json) |
 | Yetisports: Penguin Party Island | 50932 | [50932-yetisports-penguin-party-island.json](./50932-yetisports-penguin-party-island.json) |
 | Yetisports: World Tour | 279227 | [279227-yetisports-world-tour.json](./279227-yetisports-world-tour.json) |
 | Yewdow | 289586 | [289586-yewdow.json](./289586-yewdow.json) |
@@ -721,6 +723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yindy | 357150 | [357150-yindy.json](./357150-yindy.json) |
 | Yìnéng Chóngzǔ | 373704 | [373704-yineng-chongzu.json](./373704-yineng-chongzu.json) |
 | Yìnéng Dūshì | 368464 | [368464-yineng-dushi.json](./368464-yineng-dushi.json) |
+| Yīngtáo Xiǎowánzi | 417877 | [417877-yingtao-xiaowanzi.json](./417877-yingtao-xiaowanzi.json) |
 | Yīngxióng Qúnxiá Zhuàn | 120088 | [120088-yingxiong-qunxia-zhuan.json](./120088-yingxiong-qunxia-zhuan.json) |
 | Yīngxióng Tánshuō X: Guīlái | 156641 | [156641-yingxiong-tanshuo-x-guilai.json](./156641-yingxiong-tanshuo-x-guilai.json) |
 | Yīngyǔ Shā | 164237 | [164237-yingyu-sha.json](./164237-yingyu-sha.json) |
@@ -804,6 +807,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-Kai Watch Gerapo Rhythm | 337940 | [337940-yo-kai-watch-gerapo-rhythm.json](./337940-yo-kai-watch-gerapo-rhythm.json) |
 | Yo-kai Watch Land | 137418 | [137418-yo-kai-watch-land.json](./137418-yo-kai-watch-land.json) |
 | Yo-Kai Watch Wibble Wobble | 79191 | [79191-yo-kai-watch-wibble-wobble.json](./79191-yo-kai-watch-wibble-wobble.json) |
+| Yo-Kai Watch Wibble Wobble Mini | 417267 | [417267-yo-kai-watch-wibble-wobble-mini.json](./417267-yo-kai-watch-wibble-wobble-mini.json) |
 | Yo-Kai Watch Wibble Wobble: The Great Detective Nekomata | 397922 | [397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json](./397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json) |
 | Yo-kai Watch World | 104254 | [104254-yo-kai-watch-world.json](./104254-yo-kai-watch-world.json) |
 | Yo-kai Watch: Medal Wars | 109272 | [109272-yo-kai-watch-medal-wars.json](./109272-yo-kai-watch-medal-wars.json) |
