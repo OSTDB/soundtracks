@@ -2167,6 +2167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Chavo | 331122 | [331122-el-chavo.json](./331122-el-chavo.json) |
 | El Chavo | 79918 | [79918-el-chavo.json](./79918-el-chavo.json) |
 | El Chavo kart | 62461 | [62461-el-chavo-kart.json](./62461-el-chavo-kart.json) |
+| El Chavo: La Fiesta de Don Ramón | 418477 | [418477-el-chavo-la-fiesta-de-don-ramon.json](./418477-el-chavo-la-fiesta-de-don-ramon.json) |
 | El Chupacabra | 63608 | [63608-el-chupacabra.json](./63608-el-chupacabra.json) |
 | El Cid | 13629 | [13629-el-cid.json](./13629-el-cid.json) |
 | El Coco | 353884 | [353884-el-coco.json](./353884-el-coco.json) |
@@ -3164,8 +3165,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elminage Gothic 3D Remix: Ulm Zakir to Yami no Gishiki | 21030 | [21030-elminage-gothic-3d-remix-ulm-zakir-to-yami-no-gishiki.json](./21030-elminage-gothic-3d-remix-ulm-zakir-to-yami-no-gishiki.json) |
 | Elminage Gothic: Ulm Zakir to Yami no Gishiki | 21029 | [21029-elminage-gothic-ulm-zakir-to-yami-no-gishiki.json](./21029-elminage-gothic-ulm-zakir-to-yami-no-gishiki.json) |
 | Elminage Ibun: Ame no Mihashira | 21031 | [21031-elminage-ibun-ame-no-mihashira.json](./21031-elminage-ibun-ame-no-mihashira.json) |
+| Elminage Ibun: Ame no Mihashira Kai | 418787 | [418787-elminage-ibun-ame-no-mihashira-kai.json](./418787-elminage-ibun-ame-no-mihashira-kai.json) |
 | Elminage II DS Remix: Sousei no Megami to Unmei no Daichi | 21028 | [21028-elminage-ii-ds-remix-sousei-no-megami-to-unmei-no-daichi.json](./21028-elminage-ii-ds-remix-sousei-no-megami-to-unmei-no-daichi.json) |
 | Elminage II: Sousei no Megami to Unmei no Daichi | 21027 | [21027-elminage-ii-sousei-no-megami-to-unmei-no-daichi.json](./21027-elminage-ii-sousei-no-megami-to-unmei-no-daichi.json) |
+| Elminage II: Sousei no Megami to Unmei no Daichi | 418789 | [418789-elminage-ii-sousei-no-megami-to-unmei-no-daichi.json](./418789-elminage-ii-sousei-no-megami-to-unmei-no-daichi.json) |
 | Elminage III: Ankoku no Shito to Taiyou no Kyuuden | 38468 | [38468-elminage-iii-ankoku-no-shito-to-taiyou-no-kyuuden.json](./38468-elminage-iii-ankoku-no-shito-to-taiyou-no-kyuuden.json) |
 | Elminage Mobile: Fukkatsu no Majo to Seinaru Hana | 418788 | [418788-elminage-mobile-fukkatsu-no-majo-to-seinaru-hana.json](./418788-elminage-mobile-fukkatsu-no-majo-to-seinaru-hana.json) |
 | Elminage: Yami no Miko to Kamigami no Yubiwa | 21025 | [21025-elminage-yami-no-miko-to-kamigami-no-yubiwa.json](./21025-elminage-yami-no-miko-to-kamigami-no-yubiwa.json) |
@@ -5631,6 +5634,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eric & Yannik X | 318519 | [318519-eric-and-yannik-x.json](./318519-eric-and-yannik-x.json) |
 | Eric and the Floaters | 45324 | [45324-eric-and-the-floaters.json](./45324-eric-and-the-floaters.json) |
 | Eric Cantona Football Challenge | 42402 | [42402-eric-cantona-football-challenge.json](./42402-eric-cantona-football-challenge.json) |
+| Eric in Monster Land | 418958 | [418958-eric-in-monster-land.json](./418958-eric-in-monster-land.json) |
 | Eric the Unready | 12426 | [12426-eric-the-unready.json](./12426-eric-the-unready.json) |
 | Eric Young's Squad Assault: West Front | 73379 | [73379-eric-youngs-squad-assault-west-front.json](./73379-eric-youngs-squad-assault-west-front.json) |
 | Eric's Klondike Solitaire Pack | 95675 | [95675-erics-klondike-solitaire-pack.json](./95675-erics-klondike-solitaire-pack.json) |
