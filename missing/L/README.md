@@ -11571,6 +11571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lurid Land | 124369 | [124369-lurid-land.json](./124369-lurid-land.json) |
 | Lurk | 89821 | [89821-lurk.json](./89821-lurk.json) |
 | Lurk and Rouse | 217316 | [217316-lurk-and-rouse.json](./217316-lurk-and-rouse.json) |
+| Lurk Fishing | 432869 | [432869-lurk-fishing.json](./432869-lurk-fishing.json) |
 | Lurk in Abyss | 390141 | [390141-lurk-in-abyss.json](./390141-lurk-in-abyss.json) |
 | Lurk in the Dark | 125086 | [125086-lurk-in-the-dark.json](./125086-lurk-in-the-dark.json) |
 | LurkBait Twitch Fishing | 288010 | [288010-lurkbait-twitch-fishing.json](./288010-lurkbait-twitch-fishing.json) |
