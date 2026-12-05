@@ -5431,7 +5431,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epithymía | 352759 | [352759-epithymia.json](./352759-epithymia.json) |
 | Epitome | 386631 | [386631-epitome.json](./386631-epitome.json) |
 | Epoch | 16939 | [16939-epoch.json](./16939-epoch.json) |
-| Epoch | 19304 | [19304-epoch.json](./19304-epoch.json) |
 | Epoch | 24889 | [24889-epoch.json](./24889-epoch.json) |
 | Epoch | 339758 | [339758-epoch.json](./339758-epoch.json) |
 | Epoch | 369120 | [369120-epoch.json](./369120-epoch.json) |
@@ -6591,7 +6590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Zombies At Night | 150498 | [150498-escape-zombies-at-night.json](./150498-escape-zombies-at-night.json) |
 | Escape: Backrooms Horror | 313226 | [313226-escape-backrooms-horror.json](./313226-escape-backrooms-horror.json) |
 | Escape: Backrooms Horror VR | 391175 | [391175-escape-backrooms-horror-vr.json](./391175-escape-backrooms-horror-vr.json) |
-| Escape: Close Call | 19035 | [19035-escape-close-call.json](./19035-escape-close-call.json) |
 | Escape: Escape Spaceman | 175539 | [175539-escape-escape-spaceman.json](./175539-escape-escape-spaceman.json) |
 | Escape: Forced Overtime | 153010 | [153010-escape-forced-overtime.json](./153010-escape-forced-overtime.json) |
 | Escape: Immersion | 391205 | [391205-escape-immersion.json](./391205-escape-immersion.json) |
@@ -7756,6 +7754,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Even Some More Tales from Castle Balderstone | 329528 | [329528-even-some-more-tales-from-castle-balderstone.json](./329528-even-some-more-tales-from-castle-balderstone.json) |
 | Even the Ocean | 16477 | [16477-even-the-ocean.json](./16477-even-the-ocean.json) |
 | Even the Stars | 136865 | [136865-even-the-stars.json](./136865-even-the-stars.json) |
+| Even Wins | 409443 | [409443-even-wins.json](./409443-even-wins.json) |
+| Even Wins: Cybernetic Version | 409445 | [409445-even-wins-cybernetic-version.json](./409445-even-wins-cybernetic-version.json) |
 | Even20: The Interference of Parallels | 373096 | [373096-even20-the-interference-of-parallels.json](./373096-even20-the-interference-of-parallels.json) |
 | Evenfall | 362328 | [362328-evenfall.json](./362328-evenfall.json) |
 | EvenFlo | 58111 | [58111-evenflo.json](./58111-evenflo.json) |
