@@ -21927,7 +21927,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wild Case | 126639 | [126639-the-wild-case.json](./126639-the-wild-case.json) |
 | The Wild Darkness | 212474 | [212474-the-wild-darkness.json](./212474-the-wild-darkness.json) |
 | The Wild Eight | 17479 | [17479-the-wild-eight.json](./17479-the-wild-eight.json) |
-| The Wild Eternal | 20991 | [20991-the-wild-eternal.json](./20991-the-wild-eternal.json) |
 | The Wild Hunter | 87712 | [87712-the-wild-hunter.json](./87712-the-wild-hunter.json) |
 | The Wild Life - The Game | 106874 | [106874-the-wild-life-the-game.json](./106874-the-wild-life-the-game.json) |
 | The Wild Outback | 338990 | [338990-the-wild-outback.json](./338990-the-wild-outback.json) |
@@ -36603,6 +36602,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truck Racer | 81537 | [81537-truck-racer.json](./81537-truck-racer.json) |
 | Truck Racing | 89072 | [89072-truck-racing.json](./89072-truck-racing.json) |
 | Truck Racing 2 | 43540 | [43540-truck-racing-2.json](./43540-truck-racing-2.json) |
+| Truck Racing by Renault Trucks | 430863 | [430863-truck-racing-by-renault-trucks.json](./430863-truck-racing-by-renault-trucks.json) |
 | Truck Racing Simulator | 391348 | [391348-truck-racing-simulator.json](./391348-truck-racing-simulator.json) |
 | Truck Raid | 252816 | [252816-truck-raid.json](./252816-truck-raid.json) |
 | Truck Rally | 342608 | [342608-truck-rally.json](./342608-truck-rally.json) |
