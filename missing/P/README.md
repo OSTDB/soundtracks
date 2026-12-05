@@ -6961,6 +6961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Picking Wheat | 208650 | [208650-picking-wheat.json](./208650-picking-wheat.json) |
 | Pickle | 314264 | [314264-pickle.json](./314264-pickle.json) |
 | Pickle | 314284 | [314284-pickle.json](./314284-pickle.json) |
+| Pickle & Biscuit | 433248 | [433248-pickle-and-biscuit.json](./433248-pickle-and-biscuit.json) |
 | Pickle Clicker | 212592 | [212592-pickle-clicker.json](./212592-pickle-clicker.json) |
 | Pickle Factory | 430903 | [430903-pickle-factory.json](./430903-pickle-factory.json) |
 | Pickle Frickle | 211717 | [211717-pickle-frickle.json](./211717-pickle-frickle.json) |
@@ -12114,6 +12115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Tarneeb | 317051 | [317051-pocket-tarneeb.json](./317051-pocket-tarneeb.json) |
 | Pocket Tennis | 47601 | [47601-pocket-tennis.json](./47601-pocket-tennis.json) |
 | Pocket Tennis Color | 47609 | [47609-pocket-tennis-color.json](./47609-pocket-tennis-color.json) |
+| Pocket Tetris | 433289 | [433289-pocket-tetris.json](./433289-pocket-tetris.json) |
 | Pocket Thief | 337501 | [337501-pocket-thief.json](./337501-pocket-thief.json) |
 | Pocket Tour | 413388 | [413388-pocket-tour.json](./413388-pocket-tour.json) |
 | Pocket Trains | 62883 | [62883-pocket-trains.json](./62883-pocket-trains.json) |
@@ -19042,6 +19044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ProMods Europe | 375788 | [375788-promods-europe.json](./375788-promods-europe.json) |
 | Promoted | 427687 | [427687-promoted.json](./427687-promoted.json) |
 | Promotion | 377610 | [377610-promotion.json](./377610-promotion.json) |
+| Promptables: Das KI-Duell | 433255 | [433255-promptables-das-ki-duell.json](./433255-promptables-das-ki-duell.json) |
 | PromptCrafter | 297912 | [297912-promptcrafter.json](./297912-promptcrafter.json) |
 | Pröng | 183003 | [183003-prong.json](./183003-prong.json) |
 | Pronoun Palace | 379066 | [379066-pronoun-palace.json](./379066-pronoun-palace.json) |
@@ -20020,6 +20023,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pump It Up: Exceed Portable | 60087 | [60087-pump-it-up-exceed-portable.json](./60087-pump-it-up-exceed-portable.json) |
 | Pump King | 190284 | [190284-pump-king.json](./190284-pump-king.json) |
 | Pump Press | 277299 | [277299-pump-press.json](./277299-pump-press.json) |
+| Pumpdemonium | 433252 | [433252-pumpdemonium.json](./433252-pumpdemonium.json) |
 | Pumped BMX Flow | 174894 | [174894-pumped-bmx-flow.json](./174894-pumped-bmx-flow.json) |
 | Pumped BMX Pro | 114796 | [114796-pumped-bmx-pro.json](./114796-pumped-bmx-pro.json) |
 | Pumped: BMX | 59752 | [59752-pumped-bmx.json](./59752-pumped-bmx.json) |
