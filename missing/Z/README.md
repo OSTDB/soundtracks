@@ -95,6 +95,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z9 Star | 98506 | [98506-z9-star.json](./98506-z9-star.json) |
 | Za Bee Avoid Game | 96934 | [96934-za-bee-avoid-game.json](./96934-za-bee-avoid-game.json) |
 | Za češtiny ve hrách! | 282187 | [282187-za-cestiny-ve-hrach.json](./282187-za-cestiny-ve-hrach.json) |
+| ZA Recomp | 425277 | [425277-za-recomp.json](./425277-za-recomp.json) |
 | Zaa-zaa. | 408710 | [408710-zaa-zaa.json](./408710-zaa-zaa.json) |
 | Zaacar | 169377 | [169377-zaacar.json](./169377-zaacar.json) |
 | Zaag | 335529 | [335529-zaag.json](./335529-zaag.json) |
