@@ -2821,7 +2821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Pipes | 104092 | [104092-water-pipes.json](./104092-water-pipes.json) |
 | Water Pipes 3 | 102842 | [102842-water-pipes-3.json](./102842-water-pipes-3.json) |
 | Water Pipes: Plumber | 108571 | [108571-water-pipes-plumber.json](./108571-water-pipes-plumber.json) |
-| Water Planet | 27297 | [27297-water-planet.json](./27297-water-planet.json) |
 | Water Polo | 308141 | [308141-water-polo.json](./308141-water-polo.json) |
 | Water Polo | 346104 | [346104-water-polo.json](./346104-water-polo.json) |
 | Water Polo | 83684 | [83684-water-polo.json](./83684-water-polo.json) |
@@ -3153,7 +3152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wayne's World | 7646 | [7646-waynes-world.json](./7646-waynes-world.json) |
 | Wayout | 18706 | [18706-wayout.json](./18706-wayout.json) |
 | WayOut | 25716 | [25716-wayout.json](./25716-wayout.json) |
-| WayOut 2: Hex | 27334 | [27334-wayout-2-hex.json](./27334-wayout-2-hex.json) |
 | WayPoint | 335228 | [335228-waypoint.json](./335228-waypoint.json) |
 | Ways | 287594 | [287594-ways.json](./287594-ways.json) |
 | Ways | 323521 | [323521-ways.json](./323521-ways.json) |
@@ -4077,7 +4075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Westale: Peelgrimage | 356828 | [356828-westale-peelgrimage.json](./356828-westale-peelgrimage.json) |
 | Westard | 336807 | [336807-westard.json](./336807-westard.json) |
 | Westard | 82258 | [82258-westard.json](./82258-westard.json) |
-| Westboro | 28296 | [28296-westboro.json](./28296-westboro.json) |
 | Westbound: Perils Ranch | 323325 | [323325-westbound-perils-ranch.json](./323325-westbound-perils-ranch.json) |
 | Westbound: Pioneer Adventure | 39170 | [39170-westbound-pioneer-adventure.json](./39170-westbound-pioneer-adventure.json) |
 | Westen House | 311945 | [311945-westen-house.json](./311945-westen-house.json) |
@@ -4085,7 +4082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Westerado Poker | 397140 | [397140-westerado-poker.json](./397140-westerado-poker.json) |
 | Westerado: Double Barreled | 8904 | [8904-westerado-double-barreled.json](./8904-westerado-double-barreled.json) |
 | Westerlands: Girly runaways story | 147247 | [147247-westerlands-girly-runaways-story.json](./147247-westerlands-girly-runaways-story.json) |
-| Western 1849 Reloaded | 27335 | [27335-western-1849-reloaded.json](./27335-western-1849-reloaded.json) |
 | Western Adventure | 30320 | [30320-western-adventure.json](./30320-western-adventure.json) |
 | Western Adventure - Cowboy Revenge 3D | 99186 | [99186-western-adventure-cowboy-revenge-3d.json](./99186-western-adventure-cowboy-revenge-3d.json) |
 | Western Bank VR | 76678 | [76678-western-bank-vr.json](./76678-western-bank-vr.json) |
@@ -5248,7 +5244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispering Shadows | 279856 | [279856-whispering-shadows.json](./279856-whispering-shadows.json) |
 | Whispering Stacks | 348429 | [348429-whispering-stacks.json](./348429-whispering-stacks.json) |
 | Whispering Willows: Deluxe Edition | 53915 | [53915-whispering-willows-deluxe-edition.json](./53915-whispering-willows-deluxe-edition.json) |
-| Whispers | 25335 | [25335-whispers.json](./25335-whispers.json) |
 | Whispers | 299154 | [299154-whispers.json](./299154-whispers.json) |
 | Whispers Among the Poppies | 372753 | [372753-whispers-among-the-poppies.json](./372753-whispers-among-the-poppies.json) |
 | Whispers Between Worlds | 384869 | [384869-whispers-between-worlds.json](./384869-whispers-between-worlds.json) |
@@ -7329,7 +7324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wissen Heroes | 123501 | [123501-wissen-heroes.json](./123501-wissen-heroes.json) |
 | Wit and Dice | 284838 | [284838-wit-and-dice.json](./284838-wit-and-dice.json) |
 | Wit's | 40549 | [40549-wits.json](./40549-wits.json) |
-| Witanlore: Dreamtime | 27309 | [27309-witanlore-dreamtime.json](./27309-witanlore-dreamtime.json) |
 | Witch | 120153 | [120153-witch.json](./120153-witch.json) |
 | Witch | 299159 | [299159-witch.json](./299159-witch.json) |
 | Witch & Bun Cats | 367552 | [367552-witch-and-bun-cats.json](./367552-witch-and-bun-cats.json) |
@@ -8513,7 +8507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wooden Floor | 24613 | [24613-wooden-floor.json](./24613-wooden-floor.json) |
 | Wooden Floor 2 - Resurrection | 33769 | [33769-wooden-floor-2-resurrection.json](./33769-wooden-floor-2-resurrection.json) |
 | Wooden Hearts | 134999 | [134999-wooden-hearts.json](./134999-wooden-hearts.json) |
-| Wooden House | 23726 | [23726-wooden-house.json](./23726-wooden-house.json) |
 | Wooden Labyrinth 3D | 175169 | [175169-wooden-labyrinth-3d.json](./175169-wooden-labyrinth-3d.json) |
 | Wooden Nickel | 115663 | [115663-wooden-nickel.json](./115663-wooden-nickel.json) |
 | Wooden Ocean | 55232 | [55232-wooden-ocean.json](./55232-wooden-ocean.json) |
@@ -10577,7 +10570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wrestling Revolution 2D | 76990 | [76990-wrestling-revolution-2d.json](./76990-wrestling-revolution-2d.json) |
 | Wrestling Revolution 3D | 44186 | [44186-wrestling-revolution-3d.json](./44186-wrestling-revolution-3d.json) |
 | Wrestling Revolution Pro | 91987 | [91987-wrestling-revolution-pro.json](./91987-wrestling-revolution-pro.json) |
-| Wrestling Spirit 3 | 24755 | [24755-wrestling-spirit-3.json](./24755-wrestling-spirit-3.json) |
 | Wrestling Superstars | 125616 | [125616-wrestling-superstars.json](./125616-wrestling-superstars.json) |
 | Wrestling Trivia | 303201 | [303201-wrestling-trivia.json](./303201-wrestling-trivia.json) |
 | Wrestling Universe: Fire Pro Joshi Dome Choujo Taisen - Zenjo vs JWP | 64545 | [64545-wrestling-universe-fire-pro-joshi-dome-choujo-taisen-zenjo-vs-jwp.json](./64545-wrestling-universe-fire-pro-joshi-dome-choujo-taisen-zenjo-vs-jwp.json) |
