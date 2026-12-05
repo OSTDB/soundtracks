@@ -6292,10 +6292,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Space Exodus | 384511 | [384511-deep-space-exodus.json](./384511-deep-space-exodus.json) |
 | Deep Space Expedition 47 | 190895 | [190895-deep-space-expedition-47.json](./190895-deep-space-expedition-47.json) |
 | Deep Space Exploitation | 346545 | [346545-deep-space-exploitation.json](./346545-deep-space-exploitation.json) |
+| Deep Space Extraction Authority | 432792 | [432792-deep-space-extraction-authority.json](./432792-deep-space-extraction-authority.json) |
 | Deep Space Gardening | 157817 | [157817-deep-space-gardening.json](./157817-deep-space-gardening.json) |
 | Deep Space Indemnity | 427615 | [427615-deep-space-indemnity.json](./427615-deep-space-indemnity.json) |
 | Deep Space Invaders | 101146 | [101146-deep-space-invaders.json](./101146-deep-space-invaders.json) |
 | Deep Space Miner | 429580 | [429580-deep-space-miner.json](./429580-deep-space-miner.json) |
+| Deep Space Observatory | 432868 | [432868-deep-space-observatory.json](./432868-deep-space-observatory.json) |
 | Deep Space Outpost | 192347 | [192347-deep-space-outpost.json](./192347-deep-space-outpost.json) |
 | Deep Space Reflections | 116398 | [116398-deep-space-reflections.json](./116398-deep-space-reflections.json) |
 | Deep Space RPG: Origins | 110502 | [110502-deep-space-rpg-origins.json](./110502-deep-space-rpg-origins.json) |
@@ -7791,6 +7793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dengeki Bunko: Fighting Climax | 11448 | [11448-dengeki-bunko-fighting-climax.json](./11448-dengeki-bunko-fighting-climax.json) |
 | Dengeki Bunko: Fighting Climax Ignition | 13550 | [13550-dengeki-bunko-fighting-climax-ignition.json](./13550-dengeki-bunko-fighting-climax-ignition.json) |
 | Dengeki Bunko: Fighting Climax Ignition - Mobile Version | 52139 | [52139-dengeki-bunko-fighting-climax-ignition-mobile-version.json](./52139-dengeki-bunko-fighting-climax-ignition-mobile-version.json) |
+| Dengeki Division | 432856 | [432856-dengeki-division.json](./432856-dengeki-division.json) |
 | Dengeki Gakuen RPG: Cross of Venus | 70697 | [70697-dengeki-gakuen-rpg-cross-of-venus.json](./70697-dengeki-gakuen-rpg-cross-of-venus.json) |
 | Dengeki Gakuen RPG: Cross of Venus Special | 105066 | [105066-dengeki-gakuen-rpg-cross-of-venus-special.json](./105066-dengeki-gakuen-rpg-cross-of-venus-special.json) |
 | Dengeki no Pilot: Tenkuu no Kizuna | 213835 | [213835-dengeki-no-pilot-tenkuu-no-kizuna.json](./213835-dengeki-no-pilot-tenkuu-no-kizuna.json) |
@@ -12515,6 +12518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dispatch | 181267 | [181267-dispatch.json](./181267-dispatch.json) |
 | Dispatch | 339997 | [339997-dispatch.json](./339997-dispatch.json) |
 | Dispatch Madness | 289262 | [289262-dispatch-madness.json](./289262-dispatch-madness.json) |
+| Dispatch Nord | 432774 | [432774-dispatch-nord.json](./432774-dispatch-nord.json) |
 | Dispatch Simulator | 431120 | [431120-dispatch-simulator.json](./431120-dispatch-simulator.json) |
 | Dispatch: Episode 1 - Pivot | 376768 | [376768-dispatch-episode-1-pivot.json](./376768-dispatch-episode-1-pivot.json) |
 | Dispatch: Episode 2 - Onboard | 376771 | [376771-dispatch-episode-2-onboard.json](./376771-dispatch-episode-2-onboard.json) |
