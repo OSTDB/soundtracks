@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T12:45:55.001Z",
-  "total_soundtracks": 4043,
+  "generated_at": "2026-12-05T13:05:55.259Z",
+  "total_soundtracks": 4044,
   "games": [
     {
       "igdb_id": 292844,
@@ -36217,6 +36217,20 @@
         {
           "album_name": "Rounds (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2BgeyU7HV1iOjKKeMvYChh",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 17654,
+      "game_name": "RPG Tycoon",
+      "game_url": "https://ostdb.net/games/rpg-tycoon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d676a3721f914ae805f9a0c9",
+      "albums": [
+        {
+          "album_name": "RPG Tycoon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/16RdS1bOGXLZsjgrJlFGSQ",
           "apple_music_url": "",
           "album_link_url": ""
         }
