@@ -7078,6 +7078,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Backyardigans | 47879 | [47879-the-backyardigans.json](./47879-the-backyardigans.json) |
 | The Backyardigans: Big Backyard Adventure | 326585 | [326585-the-backyardigans-big-backyard-adventure.json](./326585-the-backyardigans-big-backyard-adventure.json) |
 | The Backyardigans: Mission to Mars | 72530 | [72530-the-backyardigans-mission-to-mars.json](./72530-the-backyardigans-mission-to-mars.json) |
+| The Backyardigans: Racing Adventure | 419408 | [419408-the-backyardigans-racing-adventure.json](./419408-the-backyardigans-racing-adventure.json) |
+| The Backyardigans: Super Spy Adventure | 419515 | [419515-the-backyardigans-super-spy-adventure.json](./419515-the-backyardigans-super-spy-adventure.json) |
 | The Backyardigans: Viking Voyage | 72998 | [72998-the-backyardigans-viking-voyage.json](./72998-the-backyardigans-viking-voyage.json) |
 | The Baconing | 2251 | [2251-the-baconing.json](./2251-the-baconing.json) |
 | The Bad Boy's Cars | 310504 | [310504-the-bad-boys-cars.json](./310504-the-bad-boys-cars.json) |
@@ -10635,6 +10637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fall | 9547 | [9547-the-fall.json](./9547-the-fall.json) |
 | The Fall and Rise of Sadcock-upon-Avon | 272057 | [272057-the-fall-and-rise-of-sadcock-upon-avon.json](./272057-the-fall-and-rise-of-sadcock-upon-avon.json) |
 | The Fall Bundle | 331491 | [331491-the-fall-bundle.json](./331491-the-fall-bundle.json) |
+| The Fall Guy | 419472 | [419472-the-fall-guy.json](./419472-the-fall-guy.json) |
 | The Fall of Aether Station | 240700 | [240700-the-fall-of-aether-station.json](./240700-the-fall-of-aether-station.json) |
 | The Fall of April | 198102 | [198102-the-fall-of-april.json](./198102-the-fall-of-april.json) |
 | The Fall of Balance | 192385 | [192385-the-fall-of-balance.json](./192385-the-fall-of-balance.json) |
@@ -24102,6 +24105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TI Lander | 421401 | [421401-ti-lander.json](./421401-ti-lander.json) |
 | TI Puck | 421222 | [421222-ti-puck.json](./421222-ti-puck.json) |
 | TI Runner | 419116 | [419116-ti-runner.json](./419116-ti-runner.json) |
+| TI-Keno | 419896 | [419896-ti-keno.json](./419896-ti-keno.json) |
 | TI-Pei | 419895 | [419895-ti-pei.json](./419895-ti-pei.json) |
 | TI-Rex | 418948 | [418948-ti-rex.json](./418948-ti-rex.json) |
 | TI-Sweeper | 421191 | [421191-ti-sweeper.json](./421191-ti-sweeper.json) |
