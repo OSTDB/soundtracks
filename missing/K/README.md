@@ -1368,6 +1368,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Katakoi Contrast: Way of Parting Vol.1 | 116380 | [116380-katakoi-contrast-way-of-parting-vol-1.json](./116380-katakoi-contrast-way-of-parting-vol-1.json) |
 | Katakoi Contrast: Way of Parting Vol.2 | 240475 | [240475-katakoi-contrast-way-of-parting-vol-2.json](./240475-katakoi-contrast-way-of-parting-vol-2.json) |
 | Katakoi Contrast: Way of Parting Vol.3 | 240477 | [240477-katakoi-contrast-way-of-parting-vol-3.json](./240477-katakoi-contrast-way-of-parting-vol-3.json) |
+| Katakoi no Tsuki | 416448 | [416448-katakoi-no-tsuki.json](./416448-katakoi-no-tsuki.json) |
 | Katakoi no Tsuki Extra | 416453 | [416453-katakoi-no-tsuki-extra.json](./416453-katakoi-no-tsuki-extra.json) |
 | Katalyst | 163959 | [163959-katalyst.json](./163959-katalyst.json) |
 | Katamar1k | 284302 | [284302-katamar1k.json](./284302-katamar1k.json) |
@@ -5042,6 +5043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klonoa Phantasy Reverie Series: Digital Deluxe Edition | 218506 | [218506-klonoa-phantasy-reverie-series-digital-deluxe-edition.json](./218506-klonoa-phantasy-reverie-series-digital-deluxe-edition.json) |
 | Klonoa Phantasy Reverie Series: Special Edition | 201032 | [201032-klonoa-phantasy-reverie-series-special-edition.json](./201032-klonoa-phantasy-reverie-series-special-edition.json) |
 | Klonoa: Door to Phantomile | 270725 | [270725-klonoa-door-to-phantomile.json](./270725-klonoa-door-to-phantomile.json) |
+| Klonoa: Door to Phantomile - Recompiled | 417038 | [417038-klonoa-door-to-phantomile-recompiled.json](./417038-klonoa-door-to-phantomile-recompiled.json) |
 | Klonoa: Empire of Dreams | 6492 | [6492-klonoa-empire-of-dreams.json](./6492-klonoa-empire-of-dreams.json) |
 | Klonoa: Project Moonlight | 316309 | [316309-klonoa-project-moonlight.json](./316309-klonoa-project-moonlight.json) |
 | Klonoa: The Dream Chapter | 326551 | [326551-klonoa-the-dream-chapter.json](./326551-klonoa-the-dream-chapter.json) |
