@@ -27583,7 +27583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Titan Shield | 118065 | [118065-titan-shield.json](./118065-titan-shield.json) |
 | Titan Siege | 58930 | [58930-titan-siege.json](./58930-titan-siege.json) |
 | Titan Slayer | 193956 | [193956-titan-slayer.json](./193956-titan-slayer.json) |
-| Titan Slayer | 28324 | [28324-titan-slayer.json](./28324-titan-slayer.json) |
 | Titan Souls | 9559 | [9559-titan-souls.json](./9559-titan-souls.json) |
 | Titan Souls: Digital Special Edition | 53807 | [53807-titan-souls-digital-special-edition.json](./53807-titan-souls-digital-special-edition.json) |
 | Titan Star | 392112 | [392112-titan-star.json](./392112-titan-star.json) |
