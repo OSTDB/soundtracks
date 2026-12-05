@@ -318,6 +318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fable II: Knothole Island | 23026 | [23026-fable-ii-knothole-island.json](./23026-fable-ii-knothole-island.json) |
 | Fable II: Limited Collector's Edition | 47415 | [47415-fable-ii-limited-collectors-edition.json](./47415-fable-ii-limited-collectors-edition.json) |
 | Fable II: Pub Games | 21328 | [21328-fable-ii-pub-games.json](./21328-fable-ii-pub-games.json) |
+| Fable II: Recompiled | 419435 | [419435-fable-ii-recompiled.json](./419435-fable-ii-recompiled.json) |
 | Fable II: See the Future | 22997 | [22997-fable-ii-see-the-future.json](./22997-fable-ii-see-the-future.json) |
 | Fable III: Limited Collector's Edition | 43958 | [43958-fable-iii-limited-collectors-edition.json](./43958-fable-iii-limited-collectors-edition.json) |
 | Fable Legends | 5624 | [5624-fable-legends.json](./5624-fable-legends.json) |
@@ -1932,6 +1933,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Famine | 422728 | [422728-famine.json](./422728-famine.json) |
 | Famine in Wonderland | 410272 | [410272-famine-in-wonderland.json](./410272-famine-in-wonderland.json) |
 | Famine Way | 277437 | [277437-famine-way.json](./277437-famine-way.json) |
+| FamiRes he Youkoso! | 419389 | [419389-famires-he-youkoso.json](./419389-famires-he-youkoso.json) |
 | Famished Zombies: Decisive Extermination | 203988 | [203988-famished-zombies-decisive-extermination.json](./203988-famished-zombies-decisive-extermination.json) |
 | Famista '89: Kaimaku-ban!! | 48495 | [48495-famista-89-kaimaku-ban.json](./48495-famista-89-kaimaku-ban.json) |
 | Famista '90 | 77770 | [77770-famista-90.json](./77770-famista-90.json) |
@@ -14026,6 +14028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FriendlyWare P.C. Arcade | 70091 | [70091-friendlyware-p-c-arcade.json](./70091-friendlyware-p-c-arcade.json) |
 | FriendOS | 374604 | [374604-friendos.json](./374604-friendos.json) |
 | Friends | 397611 | [397611-friends.json](./397611-friends.json) |
+| Friends | 420569 | [420569-friends.json](./420569-friends.json) |
 | Friends & Dragons | 146504 | [146504-friends-and-dragons.json](./146504-friends-and-dragons.json) |
 | Friends & Fables | 375703 | [375703-friends-and-fables.json](./375703-friends-and-fables.json) |
 | Friends & Foes | 333991 | [333991-friends-and-foes.json](./333991-friends-and-foes.json) |
