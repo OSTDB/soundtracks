@@ -2202,7 +2202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neighborhood Watch | 133484 | [133484-neighborhood-watch.json](./133484-neighborhood-watch.json) |
 | Neighborhood Watchers | 424054 | [424054-neighborhood-watchers.json](./424054-neighborhood-watchers.json) |
 | Neighborhoods | 403820 | [403820-neighborhoods.json](./403820-neighborhoods.json) |
-| Neighboring Islands | 28423 | [28423-neighboring-islands.json](./28423-neighboring-islands.json) |
 | Neighborly Love | 431340 | [431340-neighborly-love.json](./431340-neighborly-love.json) |
 | Neighbors | 192653 | [192653-neighbors.json](./192653-neighbors.json) |
 | Neighbors | 312128 | [312128-neighbors.json](./312128-neighbors.json) |
