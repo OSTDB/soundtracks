@@ -17682,6 +17682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breeders' Cup World Thoroughbred Championships | 47339 | [47339-breeders-cup-world-thoroughbred-championships.json](./47339-breeders-cup-world-thoroughbred-championships.json) |
 | Breeding City Welcomes you | 383916 | [383916-breeding-city-welcomes-you.json](./383916-breeding-city-welcomes-you.json) |
 | Breeding Grounds | 397451 | [397451-breeding-grounds.json](./397451-breeding-grounds.json) |
+| Breeding Stud: Bokujou de Aimashou | 426592 | [426592-breeding-stud-bokujou-de-aimashou.json](./426592-breeding-stud-bokujou-de-aimashou.json) |
 | Breeding Village | 427786 | [427786-breeding-village.json](./427786-breeding-village.json) |
 | Breekha | 278274 | [278274-breekha.json](./278274-breekha.json) |
 | Breenstein | 252103 | [252103-breenstein.json](./252103-breenstein.json) |
@@ -19058,6 +19059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Jungle | 31209 | [31209-bubble-jungle.json](./31209-bubble-jungle.json) |
 | Bubble Land | 119141 | [119141-bubble-land.json](./119141-bubble-land.json) |
 | Bubble Lead | 359371 | [359371-bubble-lead.json](./359371-bubble-lead.json) |
+| Bubble Magician's Journey | 425810 | [425810-bubble-magicians-journey.json](./425810-bubble-magicians-journey.json) |
 | Bubble Mags | 90388 | [90388-bubble-mags.json](./90388-bubble-mags.json) |
 | Bubble Mania | 88515 | [88515-bubble-mania.json](./88515-bubble-mania.json) |
 | Bubble Melody | 254410 | [254410-bubble-melody.json](./254410-bubble-melody.json) |
