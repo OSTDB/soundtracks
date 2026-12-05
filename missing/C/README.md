@@ -1573,6 +1573,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candy Cube Blast | 104751 | [104751-candy-cube-blast.json](./104751-candy-cube-blast.json) |
 | Candy Cubz | 57009 | [57009-candy-cubz.json](./57009-candy-cubz.json) |
 | Candy Cutter | 176775 | [176775-candy-cutter.json](./176775-candy-cutter.json) |
+| Candy Diggers | 433040 | [433040-candy-diggers.json](./433040-candy-diggers.json) |
 | Candy Disaster | 129334 | [129334-candy-disaster.json](./129334-candy-disaster.json) |
 | Candy Eaters Tournament | 202660 | [202660-candy-eaters-tournament.json](./202660-candy-eaters-tournament.json) |
 | Candy Factory | 122477 | [122477-candy-factory.json](./122477-candy-factory.json) |
@@ -10231,6 +10232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cinderella's Fairy Tale | 69027 | [69027-cinderellas-fairy-tale.json](./69027-cinderellas-fairy-tale.json) |
 | Cinderella's Fairy Tale | 69032 | [69032-cinderellas-fairy-tale.json](./69032-cinderellas-fairy-tale.json) |
 | Cinderella's Spark | 184037 | [184037-cinderellas-spark.json](./184037-cinderellas-spark.json) |
+| Cinderfall | 433028 | [433028-cinderfall.json](./433028-cinderfall.json) |
 | Cinderia | 345962 | [345962-cinderia.json](./345962-cinderia.json) |
 | Cinderline | 392394 | [392394-cinderline.json](./392394-cinderline.json) |
 | Cinders | 196163 | [196163-cinders.json](./196163-cinders.json) |
@@ -12280,6 +12282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clorox: Disinfector Protector | 307452 | [307452-clorox-disinfector-protector.json](./307452-clorox-disinfector-protector.json) |
 | Clorox: Sparkling Sudoku | 263433 | [263433-clorox-sparkling-sudoku.json](./263433-clorox-sparkling-sudoku.json) |
 | Close Air Support Hero | 100504 | [100504-close-air-support-hero.json](./100504-close-air-support-hero.json) |
+| Close Approach | 432982 | [432982-close-approach.json](./432982-close-approach.json) |
 | Close Assault | 21923 | [21923-close-assault.json](./21923-close-assault.json) |
 | Close Call Extreme | 81003 | [81003-close-call-extreme.json](./81003-close-call-extreme.json) |
 | Close Castles | 61157 | [61157-close-castles.json](./61157-close-castles.json) |
@@ -14462,6 +14465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colormeleons | 127703 | [127703-colormeleons.json](./127703-colormeleons.json) |
 | Colormitation | 256023 | [256023-colormitation.json](./256023-colormitation.json) |
 | Colornova | 390888 | [390888-colornova.json](./390888-colornova.json) |
+| ColoRogue | 433005 | [433005-colorogue.json](./433005-colorogue.json) |
 | Coloropus | 415758 | [415758-coloropus.json](./415758-coloropus.json) |
 | Colorpicker | 304866 | [304866-colorpicker.json](./304866-colorpicker.json) |
 | ColorPixel: Color by Number, Pixel Art | 101658 | [101658-colorpixel-color-by-number-pixel-art.json](./101658-colorpixel-color-by-number-pixel-art.json) |
