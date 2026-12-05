@@ -634,6 +634,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wally wo Sagase! Ehon no Kuni no Daibouken! | 37769 | [37769-wally-wo-sagase-ehon-no-kuni-no-daibouken.json](./37769-wally-wo-sagase-ehon-no-kuni-no-daibouken.json) |
 | Wally: Land of the Wallows | 399684 | [399684-wally-land-of-the-wallows.json](./399684-wally-land-of-the-wallows.json) |
 | Wallykazam: Enchanted Adventures | 230410 | [230410-wallykazam-enchanted-adventures.json](./230410-wallykazam-enchanted-adventures.json) |
+| Walmart: Make Your List! | 425597 | [425597-walmart-make-your-list.json](./425597-walmart-make-your-list.json) |
 | Walpurgis | 199415 | [199415-walpurgis.json](./199415-walpurgis.json) |
 | Walpurgis Night: Unmyeong-ui Gil 2 | 145620 | [145620-walpurgis-night-unmyeong-ui-gil-2.json](./145620-walpurgis-night-unmyeong-ui-gil-2.json) |
 | Walpurgis no Uta: Walpurgisgedichte | 130028 | [130028-walpurgis-no-uta-walpurgisgedichte.json](./130028-walpurgis-no-uta-walpurgisgedichte.json) |
@@ -3548,6 +3549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weben Blocks | 204998 | [204998-weben-blocks.json](./204998-weben-blocks.json) |
 | Weben Blocks 2 | 210926 | [210926-weben-blocks-2.json](./210926-weben-blocks-2.json) |
 | Webfishing | 319271 | [319271-webfishing.json](./319271-webfishing.json) |
+| WebFPV | 426726 | [426726-webfpv.json](./426726-webfpv.json) |
 | Webgeon Speedrun Edition | 213393 | [213393-webgeon-speedrun-edition.json](./213393-webgeon-speedrun-edition.json) |
 | Webkinz Classic | 137951 | [137951-webkinz-classic.json](./137951-webkinz-classic.json) |
 | Webkinz Friends | 246163 | [246163-webkinz-friends.json](./246163-webkinz-friends.json) |
@@ -4242,6 +4244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whack Your Zombie Neighbour: Sports Edition | 214321 | [214321-whack-your-zombie-neighbour-sports-edition.json](./214321-whack-your-zombie-neighbour-sports-edition.json) |
 | Whack-A-Dalek | 239583 | [239583-whack-a-dalek.json](./239583-whack-a-dalek.json) |
 | Whack-A-Friend | 85486 | [85486-whack-a-friend.json](./85486-whack-a-friend.json) |
+| Whack-a-Lois | 425587 | [425587-whack-a-lois.json](./425587-whack-a-lois.json) |
 | Whack-a-Mole | 288363 | [288363-whack-a-mole.json](./288363-whack-a-mole.json) |
 | Whack-A-Monster | 410919 | [410919-whack-a-monster.json](./410919-whack-a-monster.json) |
 | Whack-A-Wolf | 230711 | [230711-whack-a-wolf.json](./230711-whack-a-wolf.json) |
