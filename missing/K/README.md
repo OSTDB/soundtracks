@@ -5647,6 +5647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knytt Stories | 51317 | [51317-knytt-stories.json](./51317-knytt-stories.json) |
 | Knytt Underground | 16633 | [16633-knytt-underground.json](./16633-knytt-underground.json) |
 | KO Chaos | 285456 | [285456-ko-chaos.json](./285456-ko-chaos.json) |
+| Ko de Kraker | 430780 | [430780-ko-de-kraker.json](./430780-ko-de-kraker.json) |
 | Ko Ima ni Ari | 357166 | [357166-ko-ima-ni-ari.json](./357166-ko-ima-ni-ari.json) |
 | Ko Ko Ro... | 278022 | [278022-ko-ko-ro.json](./278022-ko-ko-ro.json) |
 | KO Legends | 239475 | [239475-ko-legends.json](./239475-ko-legends.json) |
@@ -6382,6 +6383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koropokkur in Love: A Little Fairy's Tale | 107769 | [107769-koropokkur-in-love-a-little-fairys-tale.json](./107769-koropokkur-in-love-a-little-fairys-tale.json) |
 | Kororinpa: Marble Mania | 50610 | [50610-kororinpa-marble-mania.json](./50610-kororinpa-marble-mania.json) |
 | Koroshi no Dress | 230235 | [230235-koroshi-no-dress.json](./230235-koroshi-no-dress.json) |
+| Koroshi no Dress 3 | 430901 | [430901-koroshi-no-dress-3.json](./430901-koroshi-no-dress-3.json) |
 | Koroshiya to Strawberry | 144643 | [144643-koroshiya-to-strawberry.json](./144643-koroshiya-to-strawberry.json) |
 | Korosuke Roller | 40225 | [40225-korosuke-roller.json](./40225-korosuke-roller.json) |
 | Korovany | 345997 | [345997-korovany.json](./345997-korovany.json) |
