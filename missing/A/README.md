@@ -6955,7 +6955,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airship Combat 3D | 378107 | [378107-airship-combat-3d.json](./378107-airship-combat-3d.json) |
 | Airship Commander | 31432 | [31432-airship-commander.json](./31432-airship-commander.json) |
 | Airship Defender | 270326 | [270326-airship-defender.json](./270326-airship-defender.json) |
-| Airship Dragoon | 17561 | [17561-airship-dragoon.json](./17561-airship-dragoon.json) |
 | Airship Killer | 181086 | [181086-airship-killer.json](./181086-airship-killer.json) |
 | Airship Knights | 231980 | [231980-airship-knights.json](./231980-airship-knights.json) |
 | Airship: Kingdoms Adrift | 231336 | [231336-airship-kingdoms-adrift.json](./231336-airship-kingdoms-adrift.json) |
@@ -7658,7 +7657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alea | 376853 | [376853-alea.json](./376853-alea.json) |
 | Alea | 379145 | [379145-alea.json](./379145-alea.json) |
 | Alea | 86551 | [86551-alea.json](./86551-alea.json) |
-| Alea Jacta Est | 17637 | [17637-alea-jacta-est.json](./17637-alea-jacta-est.json) |
 | Alea Jacta Est: Birth of Rome | 169292 | [169292-alea-jacta-est-birth-of-rome.json](./169292-alea-jacta-est-birth-of-rome.json) |
 | Alea Jacta Est: Cantabrian Wars | 169291 | [169291-alea-jacta-est-cantabrian-wars.json](./169291-alea-jacta-est-cantabrian-wars.json) |
 | Alea Jacta Est: Hannibal Terror of Rome | 169289 | [169289-alea-jacta-est-hannibal-terror-of-rome.json](./169289-alea-jacta-est-hannibal-terror-of-rome.json) |
@@ -9319,7 +9317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alpha Zen | 232476 | [232476-alpha-zen.json](./232476-alpha-zen.json) |
 | Alpha Zone 3D | 153633 | [153633-alpha-zone-3d.json](./153633-alpha-zone-3d.json) |
 | Alpha Zoo | 190246 | [190246-alpha-zoo.json](./190246-alpha-zoo.json) |
-| Alpha Zylon | 17629 | [17629-alpha-zylon.json](./17629-alpha-zylon.json) |
 | Alpha-1 | 14250 | [14250-alpha-1.json](./14250-alpha-1.json) |
 | Alpha-Major | 222678 | [222678-alpha-major.json](./222678-alpha-major.json) |
 | Alpha-Nighthawk | 222841 | [222841-alpha-nighthawk.json](./222841-alpha-nighthawk.json) |
@@ -9554,7 +9551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Altitude Adjustment | 279077 | [279077-altitude-adjustment.json](./279077-altitude-adjustment.json) |
 | Altitude Zero | 425764 | [425764-altitude-zero.json](./425764-altitude-zero.json) |
 | Altitude's Toll | 280091 | [280091-altitudes-toll.json](./280091-altitudes-toll.json) |
-| Altitude0: Lower & Faster | 17556 | [17556-altitude0-lower-and-faster.json](./17556-altitude0-lower-and-faster.json) |
 | Altitudes | 141173 | [141173-altitudes.json](./141173-altitudes.json) |
 | Altiverse | 266809 | [266809-altiverse.json](./266809-altiverse.json) |
 | AltLife | 331148 | [331148-altlife.json](./331148-altlife.json) |
@@ -14026,7 +14022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apploid: Ballfare | 231687 | [231687-apploid-ballfare.json](./231687-apploid-ballfare.json) |
 | Apploval | 249512 | [249512-apploval.json](./249512-apploval.json) |
 | Appointment with Death | 316831 | [316831-appointment-with-death.json](./316831-appointment-with-death.json) |
-| Appointment With FEAR | 17700 | [17700-appointment-with-fear.json](./17700-appointment-with-fear.json) |
 | Appoooh | 39845 | [39845-appoooh.json](./39845-appoooh.json) |
 | AppPack | 131261 | [131261-apppack.json](./131261-apppack.json) |
 | Apprehend | 313649 | [313649-apprehend.json](./313649-apprehend.json) |
@@ -15205,7 +15200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade's Greatest Hits: The Midway Collection 2 | 43924 | [43924-arcades-greatest-hits-the-midway-collection-2.json](./43924-arcades-greatest-hits-the-midway-collection-2.json) |
 | Arcadea | 183089 | [183089-arcadea.json](./183089-arcadea.json) |
 | Arcadebnb | 187220 | [187220-arcadebnb.json](./187220-arcadebnb.json) |
-| Arcadecraft | 17338 | [17338-arcadecraft.json](./17338-arcadecraft.json) |
 | Arcadegeddon | 154814 | [154814-arcadegeddon.json](./154814-arcadegeddon.json) |
 | Arcadeon VR | 148826 | [148826-arcadeon-vr.json](./148826-arcadeon-vr.json) |
 | Arcadeous | 433129 | [433129-arcadeous.json](./433129-arcadeous.json) |
@@ -18387,7 +18381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asterelis | 118404 | [118404-asterelis.json](./118404-asterelis.json) |
 | Asterfel | 360763 | [360763-asterfel.json](./360763-asterfel.json) |
 | Asterhythm | 420176 | [420176-asterhythm.json](./420176-asterhythm.json) |
-| Asteria | 17536 | [17536-asteria.json](./17536-asteria.json) |
 | Asteria | 377500 | [377500-asteria.json](./377500-asteria.json) |
 | Asteria: Fate of the Fallen | 411530 | [411530-asteria-fate-of-the-fallen.json](./411530-asteria-fate-of-the-fallen.json) |
 | Asterigos: Curse of the Stars | 169994 | [169994-asterigos-curse-of-the-stars.json](./169994-asterigos-curse-of-the-stars.json) |
