@@ -19429,6 +19429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Climber | 281166 | [281166-crazy-climber.json](./281166-crazy-climber.json) |
 | Crazy Climber | 307266 | [307266-crazy-climber.json](./307266-crazy-climber.json) |
 | Crazy Climber | 347695 | [347695-crazy-climber.json](./347695-crazy-climber.json) |
+| Crazy Climber | 418926 | [418926-crazy-climber.json](./418926-crazy-climber.json) |
 | Crazy Climber | 4611 | [4611-crazy-climber.json](./4611-crazy-climber.json) |
 | Crazy Climber 2 | 39808 | [39808-crazy-climber-2.json](./39808-crazy-climber-2.json) |
 | Crazy Climber 2000 | 77399 | [77399-crazy-climber-2000.json](./77399-crazy-climber-2000.json) |
