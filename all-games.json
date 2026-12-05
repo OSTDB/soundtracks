@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T03:45:53.836Z",
-  "total_soundtracks": 4036,
+  "generated_at": "2026-12-05T06:35:54.188Z",
+  "total_soundtracks": 4037,
   "games": [
     {
       "igdb_id": 292844,
@@ -2739,6 +2739,20 @@
         {
           "album_name": "Army of Two: The Devil's Cartel (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5o1yVIt9uwAlb4mUkrNHO5",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 22392,
+      "game_name": "Arrow Heads",
+      "game_url": "https://ostdb.net/games/arrow-heads",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c91d2e828f812d4d7297e0b",
+      "albums": [
+        {
+          "album_name": "Arrow Heads (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6SVf4p7IFcKjlItaCUrasz",
           "apple_music_url": "",
           "album_link_url": ""
         }
