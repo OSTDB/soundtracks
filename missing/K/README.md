@@ -7323,6 +7323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kuusou Kagaku Sekai Gulliver Boy: Kuusou Kagaku Puzzle Puritto Pon | 228604 | [228604-kuusou-kagaku-sekai-gulliver-boy-kuusou-kagaku-puzzle-puritto-pon.json](./228604-kuusou-kagaku-sekai-gulliver-boy-kuusou-kagaku-puzzle-puritto-pon.json) |
 | Kuusou Sakaba: A Great Banquet Of Liars | 288361 | [288361-kuusou-sakaba-a-great-banquet-of-liars.json](./288361-kuusou-sakaba-a-great-banquet-of-liars.json) |
 | Kuwagata Tsumami: Kuttsuke! Tsumami Hako | 130478 | [130478-kuwagata-tsumami-kuttsuke-tsumami-hako.json](./130478-kuwagata-tsumami-kuttsuke-tsumami-hako.json) |
+| Kuzark | 422179 | [422179-kuzark.json](./422179-kuzark.json) |
 | Kuzbass | 194112 | [194112-kuzbass.json](./194112-kuzbass.json) |
 | Kuzgakai's Dungeon | 215794 | [215794-kuzgakais-dungeon.json](./215794-kuzgakais-dungeon.json) |
 | Kuznetsk 1997: Detective Visual Novel | 419701 | [419701-kuznetsk-1997-detective-visual-novel.json](./419701-kuznetsk-1997-detective-visual-novel.json) |
