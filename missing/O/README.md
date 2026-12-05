@@ -3907,6 +3907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OpenQuiz | 246110 | [246110-openquiz.json](./246110-openquiz.json) |
 | OpenRA | 57205 | [57205-openra.json](./57205-openra.json) |
 | OpenRAC: Ratchet & Clank | 426056 | [426056-openrac-ratchet-and-clank.json](./426056-openrac-ratchet-and-clank.json) |
+| OpenRAC: Ratchet & Clank - Going Commando | 426057 | [426057-openrac-ratchet-and-clank-going-commando.json](./426057-openrac-ratchet-and-clank-going-commando.json) |
 | OpenRCT2 | 80720 | [80720-openrct2.json](./80720-openrct2.json) |
 | OpenSandbox | 354902 | [354902-opensandbox.json](./354902-opensandbox.json) |
 | OpenSeason | 279154 | [279154-openseason.json](./279154-openseason.json) |
