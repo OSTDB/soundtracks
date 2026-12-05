@@ -1949,6 +1949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnderBackrooms | 235054 | [235054-underbackrooms.json](./235054-underbackrooms.json) |
 | Underbloom | 431248 | [431248-underbloom.json](./431248-underbloom.json) |
 | Underboard | 245819 | [245819-underboard.json](./245819-underboard.json) |
+| Underburrow | 432847 | [432847-underburrow.json](./432847-underburrow.json) |
 | Undercards | 57109 | [57109-undercards.json](./57109-undercards.json) |
 | Undercat | 158579 | [158579-undercat.json](./158579-undercat.json) |
 | Underchoice | 386844 | [386844-underchoice.json](./386844-underchoice.json) |
@@ -4092,6 +4093,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uta Pri Island | 56316 | [56316-uta-pri-island.json](./56316-uta-pri-island.json) |
 | Uta Quta | 404450 | [404450-uta-quta.json](./404450-uta-quta.json) |
 | Utacchi | 80482 | [80482-utacchi.json](./80482-utacchi.json) |
+| Utagoe | 432829 | [432829-utagoe.json](./432829-utagoe.json) |
+| Utagoe 2: Dance Mix | 432830 | [432830-utagoe-2-dance-mix.json](./432830-utagoe-2-dance-mix.json) |
+| Utagoe W Harmony | 432835 | [432835-utagoe-w-harmony.json](./432835-utagoe-w-harmony.json) |
 | Utaho no Tatari | 194829 | [194829-utaho-no-tatari.json](./194829-utaho-no-tatari.json) |
 | Utaho no Tatari 2 | 209812 | [209812-utaho-no-tatari-2.json](./209812-utaho-no-tatari-2.json) |
 | Utakata | 411930 | [411930-utakata.json](./411930-utakata.json) |
