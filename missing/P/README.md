@@ -8362,7 +8362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ping 1.5+ | 35557 | [35557-ping-1-5.json](./35557-ping-1-5.json) |
 | Ping Bomb | 179593 | [179593-ping-bomb.json](./179593-ping-bomb.json) |
 | Ping Of Death: Odyssey Live | 375862 | [375862-ping-of-death-odyssey-live.json](./375862-ping-of-death-odyssey-live.json) |
-| Ping Pals | 18274 | [18274-ping-pals.json](./18274-ping-pals.json) |
 | Ping Phonk | 179980 | [179980-ping-phonk.json](./179980-ping-phonk.json) |
 | Ping Ping | 32605 | [32605-ping-ping.json](./32605-ping-ping.json) |
 | Ping Pong | 246180 | [246180-ping-pong.json](./246180-ping-pong.json) |
@@ -10631,7 +10630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Miner | 158899 | [158899-planet-miner.json](./158899-planet-miner.json) |
 | Planet Miners | 24808 | [24808-planet-miners.json](./24808-planet-miners.json) |
 | Planet Miners | 323141 | [323141-planet-miners.json](./323141-planet-miners.json) |
-| Planet Minigolf | 21575 | [21575-planet-minigolf.json](./21575-planet-minigolf.json) |
 | Planet Minigolf: Stronghold Island | 21756 | [21756-planet-minigolf-stronghold-island.json](./21756-planet-minigolf-stronghold-island.json) |
 | Planet Modular Tower Defense. Sci-Fi TD Strategy | 126597 | [126597-planet-modular-tower-defense-sci-fi-td-strategy.json](./126597-planet-modular-tower-defense-sci-fi-td-strategy.json) |
 | Planet Monsters | 49359 | [49359-planet-monsters.json](./49359-planet-monsters.json) |
@@ -10709,7 +10707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Squirrel | 106743 | [106743-planet-squirrel.json](./106743-planet-squirrel.json) |
 | Planet Station | 140679 | [140679-planet-station.json](./140679-planet-station.json) |
 | Planet Strike | 317767 | [317767-planet-strike.json](./317767-planet-strike.json) |
-| Planet Stronghold: Colonial Defense | 19142 | [19142-planet-stronghold-colonial-defense.json](./19142-planet-stronghold-colonial-defense.json) |
 | Planet Suika | 277732 | [277732-planet-suika.json](./277732-planet-suika.json) |
 | Planet Surf | 295738 | [295738-planet-surf.json](./295738-planet-surf.json) |
 | Planet Surf: The Last Wave | 158672 | [158672-planet-surf-the-last-wave.json](./158672-planet-surf-the-last-wave.json) |
@@ -13379,6 +13376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Unknown | 413927 | [413927-pokemon-unknown.json](./413927-pokemon-unknown.json) |
 | Pokémon Unova Red | 296827 | [296827-pokemon-unova-red.json](./296827-pokemon-unova-red.json) |
 | Pokémon Uranium | 24949 | [24949-pokemon-uranium.json](./24949-pokemon-uranium.json) |
+| Pokémon V-Trainer | 411099 | [411099-pokemon-v-trainer.json](./411099-pokemon-v-trainer.json) |
 | Pokémon Vanguard | 242897 | [242897-pokemon-vanguard.json](./242897-pokemon-vanguard.json) |
 | Pokémon Vanishing Point | 318563 | [318563-pokemon-vanishing-point.json](./318563-pokemon-vanishing-point.json) |
 | Pokémon Vega | 129828 | [129828-pokemon-vega.json](./129828-pokemon-vega.json) |
@@ -13678,7 +13676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polar Golfer: Pineapple Cup | 83298 | [83298-polar-golfer-pineapple-cup.json](./83298-polar-golfer-pineapple-cup.json) |
 | Polar Jump | 120592 | [120592-polar-jump.json](./120592-polar-jump.json) |
 | Polar Jump | 386921 | [386921-polar-jump.json](./386921-polar-jump.json) |
-| Polar Panic | 21768 | [21768-polar-panic.json](./21768-polar-panic.json) |
 | Polar Panic | 275603 | [275603-polar-panic.json](./275603-polar-panic.json) |
 | Polar Paradise | 216342 | [216342-polar-paradise.json](./216342-polar-paradise.json) |
 | Polar Pathways | 295386 | [295386-polar-pathways.json](./295386-polar-pathways.json) |
@@ -17351,8 +17348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Cycling Manager 2012 | 10721 | [10721-pro-cycling-manager-2012.json](./10721-pro-cycling-manager-2012.json) |
 | Pro Cycling Manager 2013 | 10722 | [10722-pro-cycling-manager-2013.json](./10722-pro-cycling-manager-2013.json) |
 | Pro Cycling Manager 2014 | 8251 | [8251-pro-cycling-manager-2014.json](./8251-pro-cycling-manager-2014.json) |
-| Pro Cycling Manager 2015 | 17837 | [17837-pro-cycling-manager-2015.json](./17837-pro-cycling-manager-2015.json) |
-| Pro Cycling Manager 2016 | 19787 | [19787-pro-cycling-manager-2016.json](./19787-pro-cycling-manager-2016.json) |
 | Pro Cycling Manager 2017 | 37385 | [37385-pro-cycling-manager-2017.json](./37385-pro-cycling-manager-2017.json) |
 | Pro Cycling Manager 2018 | 103062 | [103062-pro-cycling-manager-2018.json](./103062-pro-cycling-manager-2018.json) |
 | Pro Cycling Manager 2020 | 132335 | [132335-pro-cycling-manager-2020.json](./132335-pro-cycling-manager-2020.json) |
