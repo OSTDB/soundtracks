@@ -22216,7 +22216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dyana Moto | 74671 | [74671-dyana-moto.json](./74671-dyana-moto.json) |
 | Dyar Beach | 225404 | [225404-dyar-beach.json](./225404-dyar-beach.json) |
 | Dyatlov Canyon | 264393 | [264393-dyatlov-canyon.json](./264393-dyatlov-canyon.json) |
-| Dye | 27288 | [27288-dye.json](./27288-dye.json) |
 | Dye Hard | 211512 | [211512-dye-hard.json](./211512-dye-hard.json) |
 | Dye the Bunny | 245979 | [245979-dye-the-bunny.json](./245979-dye-the-bunny.json) |
 | Dye The Bunny 2 | 290826 | [290826-dye-the-bunny-2.json](./290826-dye-the-bunny-2.json) |
