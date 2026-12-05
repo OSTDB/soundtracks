@@ -1486,6 +1486,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candellum | 401706 | [401706-candellum.json](./401706-candellum.json) |
 | Candera: The Forgotten Realm | 127809 | [127809-candera-the-forgotten-realm.json](./127809-candera-the-forgotten-realm.json) |
 | Candice DeBebe's Tantalising Tricks | 223396 | [223396-candice-debebes-tantalising-tricks.json](./223396-candice-debebes-tantalising-tricks.json) |
+| Candidex | 420358 | [420358-candidex.json](./420358-candidex.json) |
 | Candidus Caves | 297429 | [297429-candidus-caves.json](./297429-candidus-caves.json) |
 | Candied Carols | 177343 | [177343-candied-carols.json](./177343-candied-carols.json) |
 | Candied Violets | 178527 | [178527-candied-violets.json](./178527-candied-violets.json) |
@@ -7420,6 +7421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Château Royale Jigsaw: Expansion Pack 3 | 357878 | [357878-chateau-royale-jigsaw-expansion-pack-3.json](./357878-chateau-royale-jigsaw-expansion-pack-3.json) |
 | ChatFight! | 220544 | [220544-chatfight.json](./220544-chatfight.json) |
 | Chatfox Tax Evasion Adventure | 297420 | [297420-chatfox-tax-evasion-adventure.json](./297420-chatfox-tax-evasion-adventure.json) |
+| ChatGames | 419359 | [419359-chatgames.json](./419359-chatgames.json) |
 | ChatGladiators | 411104 | [411104-chatgladiators.json](./411104-chatgladiators.json) |
 | ChatGuessr | 432499 | [432499-chatguessr.json](./432499-chatguessr.json) |
 | Chatle | 415433 | [415433-chatle.json](./415433-chatle.json) |
@@ -15117,6 +15119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commander of Battlefront | 333941 | [333941-commander-of-battlefront.json](./333941-commander-of-battlefront.json) |
 | Commander Quest | 294032 | [294032-commander-quest.json](./294032-commander-quest.json) |
 | Commander Tiberius Troubleson | 244340 | [244340-commander-tiberius-troubleson.json](./244340-commander-tiberius-troubleson.json) |
+| Commander Wars | 420530 | [420530-commander-wars.json](./420530-commander-wars.json) |
 | Commander: Conquest of the Americas | 2010 | [2010-commander-conquest-of-the-americas.json](./2010-commander-conquest-of-the-americas.json) |
 | Commander: Conquest of the Americas - Colonial Navy | 170860 | [170860-commander-conquest-of-the-americas-colonial-navy.json](./170860-commander-conquest-of-the-americas-colonial-navy.json) |
 | Commander: Conquest of the Americas - Gold Edition | 46997 | [46997-commander-conquest-of-the-americas-gold-edition.json](./46997-commander-conquest-of-the-americas-gold-edition.json) |
