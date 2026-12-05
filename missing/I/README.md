@@ -757,7 +757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Will Definitely Be the CEO! | 400969 | [400969-i-will-definitely-be-the-ceo.json](./400969-i-will-definitely-be-the-ceo.json) |
 | I Will Do It Soon Maybe Later Tomorrow | 410682 | [410682-i-will-do-it-soon-maybe-later-tomorrow.json](./410682-i-will-do-it-soon-maybe-later-tomorrow.json) |
 | I Will Drown A Guy | 385891 | [385891-i-will-drown-a-guy.json](./385891-i-will-drown-a-guy.json) |
-| I Will Escape | 17862 | [17862-i-will-escape.json](./17862-i-will-escape.json) |
 | I Will Find Her. | 413859 | [413859-i-will-find-her.json](./413859-i-will-find-her.json) |
 | I Will Make You Scared of This Red Box. | 291439 | [291439-i-will-make-you-scared-of-this-red-box.json](./291439-i-will-make-you-scared-of-this-red-box.json) |
 | I Will Never Fall for My Tsundere Classmate, so I Will Just Date a Background Character Instead! | 372598 | [372598-i-will-never-fall-for-my-tsundere-classmate-so-i-will-just-date-a-background-character-instead.json](./372598-i-will-never-fall-for-my-tsundere-classmate-so-i-will-just-date-a-background-character-instead.json) |
@@ -2261,7 +2260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | iGP Manager | 59353 | [59353-igp-manager.json](./59353-igp-manager.json) |
 | IGPX | 338690 | [338690-igpx.json](./338690-igpx.json) |
 | Igrerea: The Land Above the Stars | 217483 | [217483-igrerea-the-land-above-the-stars.json](./217483-igrerea-the-land-above-the-stars.json) |
-| iGrow Game | 21986 | [21986-igrow-game.json](./21986-igrow-game.json) |
 | IGS Classic Arcade Collection | 245916 | [245916-igs-classic-arcade-collection.json](./245916-igs-classic-arcade-collection.json) |
 | IGT Aztec Temple | 25064 | [25064-igt-aztec-temple.json](./25064-igt-aztec-temple.json) |
 | IGT Slots 100 Wolves | 25386 | [25386-igt-slots-100-wolves.json](./25386-igt-slots-100-wolves.json) |
@@ -2467,7 +2465,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IL-2 Sturmovik: Birds of Prey | 7016 | [7016-il-2-sturmovik-birds-of-prey.json](./7016-il-2-sturmovik-birds-of-prey.json) |
 | IL-2 Sturmovik: CG-4A Collector Plane | 285552 | [285552-il-2-sturmovik-cg-4a-collector-plane.json](./285552-il-2-sturmovik-cg-4a-collector-plane.json) |
 | IL-2 Sturmovik: Cliffs of Dover | 27471 | [27471-il-2-sturmovik-cliffs-of-dover.json](./27471-il-2-sturmovik-cliffs-of-dover.json) |
-| IL-2 Sturmovik: Cliffs of Dover - Blitz Edition | 20651 | [20651-il-2-sturmovik-cliffs-of-dover-blitz-edition.json](./20651-il-2-sturmovik-cliffs-of-dover-blitz-edition.json) |
 | IL-2 Sturmovik: Complete Edition | 23004 | [23004-il-2-sturmovik-complete-edition.json](./23004-il-2-sturmovik-complete-edition.json) |
 | IL-2 Sturmovik: Flying Circus - Volume III | 285554 | [285554-il-2-sturmovik-flying-circus-volume-iii.json](./285554-il-2-sturmovik-flying-circus-volume-iii.json) |
 | IL-2 Sturmovik: Forgotten Battles | 755 | [755-il-2-sturmovik-forgotten-battles.json](./755-il-2-sturmovik-forgotten-battles.json) |
@@ -5161,7 +5158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insane Bundle with 21 Games | 376778 | [376778-insane-bundle-with-21-games.json](./376778-insane-bundle-with-21-games.json) |
 | Insane Cold: Back to the Ice Age | 76664 | [76664-insane-cold-back-to-the-ice-age.json](./76664-insane-cold-back-to-the-ice-age.json) |
 | Insane Creations | 149528 | [149528-insane-creations.json](./149528-insane-creations.json) |
-| Insane Decay of Mind | 19044 | [19044-insane-decay-of-mind.json](./19044-insane-decay-of-mind.json) |
 | Insane Escape | 244322 | [244322-insane-escape.json](./244322-insane-escape.json) |
 | Insane Forest | 342886 | [342886-insane-forest.json](./342886-insane-forest.json) |
 | Insane Insects: The Inception | 33554 | [33554-insane-insects-the-inception.json](./33554-insane-insects-the-inception.json) |
@@ -6172,7 +6168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Introvert | 80096 | [80096-introvert.json](./80096-introvert.json) |
 | Introvert: A Teenager Simulator | 144397 | [144397-introvert-a-teenager-simulator.json](./144397-introvert-a-teenager-simulator.json) |
 | Introvert: Consequences | 192727 | [192727-introvert-consequences.json](./192727-introvert-consequences.json) |
-| Intrude | 20469 | [20469-intrude.json](./20469-intrude.json) |
 | Intruder | 245134 | [245134-intruder.json](./245134-intruder.json) |
 | Intruder | 292079 | [292079-intruder.json](./292079-intruder.json) |
 | Intruder | 313504 | [313504-intruder.json](./313504-intruder.json) |
@@ -6528,7 +6523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Io. Lava Cleaning Base | 309282 | [309282-io-lava-cleaning-base.json](./309282-io-lava-cleaning-base.json) |
 | Io. Loki Patera. | 309280 | [309280-io-loki-patera.json](./309280-io-loki-patera.json) |
 | IOI Collection | 154503 | [154503-ioi-collection.json](./154503-ioi-collection.json) |
-| iOMoon | 19037 | [19037-iomoon.json](./19037-iomoon.json) |
 | Ion | 11136 | [11136-ion.json](./11136-ion.json) |
 | Ion Assault | 10442 | [10442-ion-assault.json](./10442-ion-assault.json) |
 | Ion Assault HD | 52244 | [52244-ion-assault-hd.json](./52244-ion-assault-hd.json) |
