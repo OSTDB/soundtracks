@@ -1783,6 +1783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tall Trails | 252784 | [252784-tall-trails.json](./252784-tall-trails.json) |
 | Tall Twins Tower | 62547 | [62547-tall-twins-tower.json](./62547-tall-twins-tower.json) |
 | Tallawa Game Nights | 415894 | [415894-tallawa-game-nights.json](./415894-tallawa-game-nights.json) |
+| Tallow: Ad Extremum | 433086 | [433086-tallow-ad-extremum.json](./433086-tallow-ad-extremum.json) |
 | Tallowmere | 9677 | [9677-tallowmere.json](./9677-tallowmere.json) |
 | Tallowmere 2: Curse of the Kittens | 139584 | [139584-tallowmere-2-curse-of-the-kittens.json](./139584-tallowmere-2-curse-of-the-kittens.json) |
 | Tally | 363154 | [363154-tally.json](./363154-tally.json) |
@@ -35244,6 +35245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tree Strike | 151612 | [151612-tree-strike.json](./151612-tree-strike.json) |
 | Tree Trunk Brook | 140067 | [140067-tree-trunk-brook.json](./140067-tree-trunk-brook.json) |
 | Tree World | 225749 | [225749-tree-world.json](./225749-tree-world.json) |
+| Tree-mendous Xmas | 433093 | [433093-tree-mendous-xmas.json](./433093-tree-mendous-xmas.json) |
 | Tree's Love Crossing Above | 346571 | [346571-trees-love-crossing-above.json](./346571-trees-love-crossing-above.json) |
 | TreeConnect | 92140 | [92140-treeconnect.json](./92140-treeconnect.json) |
 | Treefender | 204263 | [204263-treefender.json](./204263-treefender.json) |
@@ -37431,6 +37433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tung Tung Tung Sahur Report | 356817 | [356817-tung-tung-tung-sahur-report.json](./356817-tung-tung-tung-sahur-report.json) |
 | Tung Tung Tung Sahur Runner | 344286 | [344286-tung-tung-tung-sahur-runner.json](./344286-tung-tung-tung-sahur-runner.json) |
 | Tungrooms: Escape Sahur | 349582 | [349582-tungrooms-escape-sahur.json](./349582-tungrooms-escape-sahur.json) |
+| Tungsteel | 433107 | [433107-tungsteel.json](./433107-tungsteel.json) |
 | Tungsten Orbital Destroyer | 180700 | [180700-tungsten-orbital-destroyer.json](./180700-tungsten-orbital-destroyer.json) |
 | Tungtung's Nightmare | 375934 | [375934-tungtungs-nightmare.json](./375934-tungtungs-nightmare.json) |
 | Tunguska 2: Whitefall | 337376 | [337376-tunguska-2-whitefall.json](./337376-tunguska-2-whitefall.json) |
