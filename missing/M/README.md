@@ -3003,6 +3003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Make-Up and Style | 80689 | [80689-make-up-and-style.json](./80689-make-up-and-style.json) |
 | Make-Up Touch 2 | 98831 | [98831-make-up-touch-2.json](./98831-make-up-touch-2.json) |
 | MakeBridge | 93438 | [93438-makebridge.json](./93438-makebridge.json) |
+| Makeinu no Uta | 429714 | [429714-makeinu-no-uta.json](./429714-makeinu-no-uta.json) |
 | Maken Shao: Demon Sword | 43421 | [43421-maken-shao-demon-sword.json](./43421-maken-shao-demon-sword.json) |
 | Maken Shao: Demon Sword - First Press Limited Edition | 392493 | [392493-maken-shao-demon-sword-first-press-limited-edition.json](./392493-maken-shao-demon-sword-first-press-limited-edition.json) |
 | Maken X | 46378 | [46378-maken-x.json](./46378-maken-x.json) |
@@ -11854,6 +11855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metroid: Samus Returns - Special Edition | 136292 | [136292-metroid-samus-returns-special-edition.json](./136292-metroid-samus-returns-special-edition.json) |
 | Metroid: Scrolls 6 | 213151 | [213151-metroid-scrolls-6.json](./213151-metroid-scrolls-6.json) |
 | Metroid: Spooky Mission | 213825 | [213825-metroid-spooky-mission.json](./213825-metroid-spooky-mission.json) |
+| Metroid: Spring Break | 428658 | [428658-metroid-spring-break.json](./428658-metroid-spring-break.json) |
 | Metroid: SR387 | 213761 | [213761-metroid-sr387.json](./213761-metroid-sr387.json) |
 | Metroid: SR388 | 324000 | [324000-metroid-sr388.json](./324000-metroid-sr388.json) |
 | Metroid: Subzero | 220777 | [220777-metroid-subzero.json](./220777-metroid-subzero.json) |
@@ -16800,6 +16802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mobo Hide and Seek | 200128 | [200128-mobo-hide-and-seek.json](./200128-mobo-hide-and-seek.json) |
 | Mobocratic | 164279 | [164279-mobocratic.json](./164279-mobocratic.json) |
 | Mobocratic Union | 269229 | [269229-mobocratic-union.json](./269229-mobocratic-union.json) |
+| Moboria | 428261 | [428261-moboria.json](./428261-moboria.json) |
 | MobOS | 350566 | [350566-mobos.json](./350566-mobos.json) |
 | Mobs 'n Gunners | 112250 | [112250-mobs-n-gunners.json](./112250-mobs-n-gunners.json) |
 | Mobs 'N Monsters | 321379 | [321379-mobs-n-monsters.json](./321379-mobs-n-monsters.json) |
@@ -18718,6 +18721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Truck Drive | 96518 | [96518-monster-truck-drive.json](./96518-monster-truck-drive.json) |
 | Monster Truck Freestyle | 283279 | [283279-monster-truck-freestyle.json](./283279-monster-truck-freestyle.json) |
 | Monster Truck Fury | 70032 | [70032-monster-truck-fury.json](./70032-monster-truck-fury.json) |
+| Monster Truck in Heaven | 428801 | [428801-monster-truck-in-heaven.json](./428801-monster-truck-in-heaven.json) |
 | Monster Truck Journey | 227691 | [227691-monster-truck-journey.json](./227691-monster-truck-journey.json) |
 | Monster Truck Journey: Nitro | 227710 | [227710-monster-truck-journey-nitro.json](./227710-monster-truck-journey-nitro.json) |
 | Monster Truck Madness | 146887 | [146887-monster-truck-madness.json](./146887-monster-truck-madness.json) |
