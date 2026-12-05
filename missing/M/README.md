@@ -290,7 +290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MachineGunner2: Bullet Transcending | 365270 | [365270-machinegunner2-bullet-transcending.json](./365270-machinegunner2-bullet-transcending.json) |
 | MachineryWorld | 158118 | [158118-machineryworld.json](./158118-machineryworld.json) |
 | Machines | 22821 | [22821-machines.json](./22821-machines.json) |
-| Machines at War 3 | 17485 | [17485-machines-at-war-3.json](./17485-machines-at-war-3.json) |
 | Machines Have Lucid Dreams | 210334 | [210334-machines-have-lucid-dreams.json](./210334-machines-have-lucid-dreams.json) |
 | Machines of Madness | 263032 | [263032-machines-of-madness.json](./263032-machines-of-madness.json) |
 | Machinicide | 196962 | [196962-machinicide.json](./196962-machinicide.json) |
@@ -10741,7 +10740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merchant's Rise | 393964 | [393964-merchants-rise.json](./393964-merchants-rise.json) |
 | Merchant's Rush | 220414 | [220414-merchants-rush.json](./220414-merchants-rush.json) |
 | Merchants & Mercenaries | 30846 | [30846-merchants-and-mercenaries.json](./30846-merchants-and-mercenaries.json) |
-| Merchants of Kaidan | 17288 | [17288-merchants-of-kaidan.json](./17288-merchants-of-kaidan.json) |
 | Merchants of Sol | 207380 | [207380-merchants-of-sol.json](./207380-merchants-of-sol.json) |
 | Merchants of the Caribbean | 160182 | [160182-merchants-of-the-caribbean.json](./160182-merchants-of-the-caribbean.json) |
 | Merchants of the Caribbean: Collector's Edition | 177102 | [177102-merchants-of-the-caribbean-collectors-edition.json](./177102-merchants-of-the-caribbean-collectors-edition.json) |
@@ -15146,7 +15144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minimized | 31457 | [31457-minimized.json](./31457-minimized.json) |
 | Minimized II | 54340 | [54340-minimized-ii.json](./54340-minimized-ii.json) |
 | Minimo | 401502 | [401502-minimo.json](./401502-minimo.json) |
-| Minimon | 17564 | [17564-minimon.json](./17564-minimon.json) |
 | Minimon: Tiny Idle Tactics | 418641 | [418641-minimon-tiny-idle-tactics.json](./418641-minimon-tiny-idle-tactics.json) |
 | MiniMoni: Mika no Happy Morning Chatty | 49686 | [49686-minimoni-mika-no-happy-morning-chatty.json](./49686-minimoni-mika-no-happy-morning-chatty.json) |
 | MiniMoni: Onegaio Hoshisama! | 49685 | [49685-minimoni-onegaio-hoshisama.json](./49685-minimoni-onegaio-hoshisama.json) |
@@ -17907,7 +17904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monomagia Cantabile | 214539 | [214539-monomagia-cantabile.json](./214539-monomagia-cantabile.json) |
 | Monomals | 117017 | [117017-monomals.json](./117017-monomals.json) |
 | Monomals | 175809 | [175809-monomals.json](./175809-monomals.json) |
-| Monomino | 17483 | [17483-monomino.json](./17483-monomino.json) |
 | Monomon: The Black Sun | 190908 | [190908-monomon-the-black-sun.json](./190908-monomon-the-black-sun.json) |
 | Monomoon | 360260 | [360260-monomoon.json](./360260-monomoon.json) |
 | Monomyth | 112491 | [112491-monomyth.json](./112491-monomyth.json) |
@@ -18095,7 +18091,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Care Simulator | 326387 | [326387-monster-care-simulator.json](./326387-monster-care-simulator.json) |
 | Monster Castle | 24606 | [24606-monster-castle.json](./24606-monster-castle.json) |
 | Monster Catch | 118475 | [118475-monster-catch.json](./118475-monster-catch.json) |
-| Monster Challenge Circus | 17395 | [17395-monster-challenge-circus.json](./17395-monster-challenge-circus.json) |
 | Monster Charmer | 310724 | [310724-monster-charmer.json](./310724-monster-charmer.json) |
 | Monster Chase | 60566 | [60566-monster-chase.json](./60566-monster-chase.json) |
 | Monster Chef | 371556 | [371556-monster-chef.json](./371556-monster-chef.json) |
@@ -19342,7 +19337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moonlight Mansion | 132525 | [132525-moonlight-mansion.json](./132525-moonlight-mansion.json) |
 | Moonlight Mayhem | 257993 | [257993-moonlight-mayhem.json](./257993-moonlight-mayhem.json) |
 | Moonlight maze | 121734 | [121734-moonlight-maze.json](./121734-moonlight-maze.json) |
-| Moonlight Minions | 17581 | [17581-moonlight-minions.json](./17581-moonlight-minions.json) |
 | Moonlight Moggy | 229769 | [229769-moonlight-moggy.json](./229769-moonlight-moggy.json) |
 | Moonlight Mori | 183308 | [183308-moonlight-mori.json](./183308-moonlight-mori.json) |
 | Moonlight Motel | 403091 | [403091-moonlight-motel.json](./403091-moonlight-motel.json) |
@@ -20823,7 +20817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Motorsport Manager: Challenge Pack | 163647 | [163647-motorsport-manager-challenge-pack.json](./163647-motorsport-manager-challenge-pack.json) |
 | Motorsport Manager: Create Your Own Team | 163648 | [163648-motorsport-manager-create-your-own-team.json](./163648-motorsport-manager-create-your-own-team.json) |
 | Motorsport Manager: Endurance Series | 163649 | [163649-motorsport-manager-endurance-series.json](./163649-motorsport-manager-endurance-series.json) |
-| MotorSport Revolution | 17718 | [17718-motorsport-revolution.json](./17718-motorsport-revolution.json) |
 | MotorStorm | 2553 | [2553-motorstorm.json](./2553-motorstorm.json) |
 | MotorStorm Complete | 43016 | [43016-motorstorm-complete.json](./43016-motorstorm-complete.json) |
 | Motorstorm Pacific Rift: Adrenaline Expansion | 277234 | [277234-motorstorm-pacific-rift-adrenaline-expansion.json](./277234-motorstorm-pacific-rift-adrenaline-expansion.json) |
@@ -23562,7 +23555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Evil Clones | 285492 | [285492-my-evil-clones.json](./285492-my-evil-clones.json) |
 | My evil magician boss suddenly loves me?! | 385053 | [385053-my-evil-magician-boss-suddenly-loves-me.json](./385053-my-evil-magician-boss-suddenly-loves-me.json) |
 | My Ex is a Ghost | 132612 | [132612-my-ex-is-a-ghost.json](./132612-my-ex-is-a-ghost.json) |
-| My Ex-Boyfriend the Space Tyrant | 17624 | [17624-my-ex-boyfriend-the-space-tyrant.json](./17624-my-ex-boyfriend-the-space-tyrant.json) |
 | My Ex-future Family | 224813 | [224813-my-ex-future-family.json](./224813-my-ex-future-family.json) |
 | My Ex-future Family: Premium Edition | 266989 | [266989-my-ex-future-family-premium-edition.json](./266989-my-ex-future-family-premium-edition.json) |
 | My Exercise | 138033 | [138033-my-exercise.json](./138033-my-exercise.json) |
