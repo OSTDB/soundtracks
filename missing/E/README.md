@@ -3184,6 +3184,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elohim Eternal: Exodus | 339741 | [339741-elohim-eternal-exodus.json](./339741-elohim-eternal-exodus.json) |
 | Elohim Eternal: Prologue | 209228 | [209228-elohim-eternal-prologue.json](./209228-elohim-eternal-prologue.json) |
 | Elohim Eternal: The Babel Code | 190358 | [190358-elohim-eternal-the-babel-code.json](./190358-elohim-eternal-the-babel-code.json) |
+| Elomental | 432147 | [432147-elomental.json](./432147-elomental.json) |
 | Elon | 193572 | [193572-elon.json](./193572-elon.json) |
 | Elon and Friends: Easter Pack | 340737 | [340737-elon-and-friends-easter-pack.json](./340737-elon-and-friends-easter-pack.json) |
 | Elon and the Divine Proof | 326066 | [326066-elon-and-the-divine-proof.json](./326066-elon-and-the-divine-proof.json) |
@@ -7910,6 +7911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everhood 2 | 253100 | [253100-everhood-2.json](./253100-everhood-2.json) |
 | Everhood Hunters | 393729 | [393729-everhood-hunters.json](./393729-everhood-hunters.json) |
 | Everhood: Eternity Edition | 267154 | [267154-everhood-eternity-edition.json](./267154-everhood-eternity-edition.json) |
+| EveriaTown | 432027 | [432027-everiatown.json](./432027-everiatown.json) |
 | Evering | 182386 | [182386-evering.json](./182386-evering.json) |
 | Everise | 388980 | [388980-everise.json](./388980-everise.json) |
 | Everland | 38669 | [38669-everland.json](./38669-everland.json) |
