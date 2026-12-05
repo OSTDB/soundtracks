@@ -14151,6 +14151,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sketch of a job that you had | 184090 | [184090-sketch-of-a-job-that-you-had.json](./184090-sketch-of-a-job-that-you-had.json) |
 | Sketch Quest | 382171 | [382171-sketch-quest.json](./382171-sketch-quest.json) |
 | Sketch Rider | 235246 | [235246-sketch-rider.json](./235246-sketch-rider.json) |
+| Sketch Rush | 432782 | [432782-sketch-rush.json](./432782-sketch-rush.json) |
 | Sketch Switch | 430708 | [430708-sketch-switch.json](./430708-sketch-switch.json) |
 | Sketch Wars | 36849 | [36849-sketch-wars.json](./36849-sketch-wars.json) |
 | Sketch, Share, Solve | 198164 | [198164-sketch-share-solve.json](./198164-sketch-share-solve.json) |
@@ -18057,6 +18058,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow Resort Simulator | 326346 | [326346-snow-resort-simulator.json](./326346-snow-resort-simulator.json) |
 | Snow Rider | 43336 | [43336-snow-rider.json](./43336-snow-rider.json) |
 | Snow Rider 3D | 353507 | [353507-snow-rider-3d.json](./353507-snow-rider-3d.json) |
+| Snow Route 2 | 432784 | [432784-snow-route-2.json](./432784-snow-route-2.json) |
 | Snow Scout | 189331 | [189331-snow-scout.json](./189331-snow-scout.json) |
 | Snow Shovelers | 254738 | [254738-snow-shovelers.json](./254738-snow-shovelers.json) |
 | Snow Steam Trail | 372132 | [372132-snow-steam-trail.json](./372132-snow-steam-trail.json) |
@@ -19477,6 +19479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitaire. Dragon Light | 113246 | [113246-solitaire-dragon-light.json](./113246-solitaire-dragon-light.json) |
 | Solitaire.com: Classic Cards | 418291 | [418291-solitaire-com-classic-cards.json](./418291-solitaire-com-classic-cards.json) |
 | Solitaire's Journey | 47022 | [47022-solitaires-journey.json](./47022-solitaires-journey.json) |
+| Solitaire(ish) | 432783 | [432783-solitaire-ish.json](./432783-solitaire-ish.json) |
 | SolitaireX | 388039 | [388039-solitairex.json](./388039-solitairex.json) |
 | Solitairica | 24464 | [24464-solitairica.json](./24464-solitairica.json) |
 | Solitairithmetic | 85729 | [85729-solitairithmetic.json](./85729-solitairithmetic.json) |
@@ -34180,6 +34183,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sudokuro: Sudoku & Kakuro Games | 337677 | [337677-sudokuro-sudoku-and-kakuro-games.json](./337677-sudokuro-sudoku-and-kakuro-games.json) |
 | Sudokuvania: Digits of Despair | 388413 | [388413-sudokuvania-digits-of-despair.json](./388413-sudokuvania-digits-of-despair.json) |
 | Sudoky | 142586 | [142586-sudoky.json](./142586-sudoky.json) |
+| Sudomancer | 432778 | [432778-sudomancer.json](./432778-sudomancer.json) |
 | SudoQi | 241557 | [241557-sudoqi.json](./241557-sudoqi.json) |
 | Sudoqube | 204853 | [204853-sudoqube.json](./204853-sudoqube.json) |
 | Suds | 247656 | [247656-suds.json](./247656-suds.json) |
