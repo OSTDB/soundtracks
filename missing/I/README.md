@@ -5163,6 +5163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insane Kart Wii | 250325 | [250325-insane-kart-wii.json](./250325-insane-kart-wii.json) |
 | Insane Maze | 217208 | [217208-insane-maze.json](./217208-insane-maze.json) |
 | Insane Orb | 234394 | [234394-insane-orb.json](./234394-insane-orb.json) |
+| Insane Orb EX | 432262 | [432262-insane-orb-ex.json](./432262-insane-orb-ex.json) |
 | Insane Road | 37404 | [37404-insane-road.json](./37404-insane-road.json) |
 | Insane Robots | 31647 | [31647-insane-robots.json](./31647-insane-robots.json) |
 | Insane Rules | 284615 | [284615-insane-rules.json](./284615-insane-rules.json) |
