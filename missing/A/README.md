@@ -8897,6 +8897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Those Dungeons in Alva's Head | 423747 | [423747-all-those-dungeons-in-alvas-head.json](./423747-all-those-dungeons-in-alvas-head.json) |
 | All to Get Her | 176529 | [176529-all-to-get-her.json](./176529-all-to-get-her.json) |
 | All to Race | 192705 | [192705-all-to-race.json](./192705-all-to-race.json) |
+| All Ultimate Selection | 428366 | [428366-all-ultimate-selection.json](./428366-all-ultimate-selection.json) |
 | All Under Control | 335069 | [335069-all-under-control.json](./335069-all-under-control.json) |
 | All Valentine Pairs Memory Game | 180101 | [180101-all-valentine-pairs-memory-game.json](./180101-all-valentine-pairs-memory-game.json) |
 | All Walls Must Fall | 27793 | [27793-all-walls-must-fall.json](./27793-all-walls-must-fall.json) |
@@ -14470,6 +14471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arc Defence | 155785 | [155785-arc-defence.json](./155785-arc-defence.json) |
 | Arc Doors | 281344 | [281344-arc-doors.json](./281344-arc-doors.json) |
 | Arc Intelligence | 212905 | [212905-arc-intelligence.json](./212905-arc-intelligence.json) |
+| Arc MMO RPG | 427675 | [427675-arc-mmo-rpg.json](./427675-arc-mmo-rpg.json) |
 | Arc Nova Base | 308358 | [308358-arc-nova-base.json](./308358-arc-nova-base.json) |
 | Arc of Alchemist | 106684 | [106684-arc-of-alchemist.json](./106684-arc-of-alchemist.json) |
 | Arc of Alchemist: Limited Edition | 167040 | [167040-arc-of-alchemist-limited-edition.json](./167040-arc-of-alchemist-limited-edition.json) |
