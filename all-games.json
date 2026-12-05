@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T06:35:54.188Z",
-  "total_soundtracks": 4037,
+  "generated_at": "2026-12-05T08:05:57.474Z",
+  "total_soundtracks": 4038,
   "games": [
     {
       "igdb_id": 292844,
@@ -46469,6 +46469,20 @@
         {
           "album_name": "The Wild at Heart (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1RxWF1Zvhrk63pqvqIIcFK",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 20991,
+      "game_name": "The Wild Eternal",
+      "game_url": "https://ostdb.net/games/the-wild-eternal",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dff3f2ce1f5f90d34ad41376",
+      "albums": [
+        {
+          "album_name": "The Wild Eternal (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Pjo92D9LZH6Ozzqyoq327",
           "apple_music_url": "",
           "album_link_url": ""
         }
