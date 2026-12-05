@@ -196,6 +196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cable Capers 2 | 273683 | [273683-cable-capers-2.json](./273683-cable-capers-2.json) |
 | Cable City | 404017 | [404017-cable-city.json](./404017-cable-city.json) |
 | Cable Clutter | 211255 | [211255-cable-clutter.json](./211255-cable-clutter.json) |
+| Cable Management Simulator | 433118 | [433118-cable-management-simulator.json](./433118-cable-management-simulator.json) |
 | Cable Manager | 423545 | [423545-cable-manager.json](./423545-cable-manager.json) |
 | Cable Swiper | 22363 | [22363-cable-swiper.json](./22363-cable-swiper.json) |
 | Cable Time hero vs Dual Sword Superhero Combat | 96346 | [96346-cable-time-hero-vs-dual-sword-superhero-combat.json](./96346-cable-time-hero-vs-dual-sword-superhero-combat.json) |
@@ -4157,6 +4158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castle Golgotha | 274268 | [274268-castle-golgotha.json](./274268-castle-golgotha.json) |
 | Castle Greyrot | 202442 | [202442-castle-greyrot.json](./202442-castle-greyrot.json) |
 | Castle Grimholt | 142252 | [142252-castle-grimholt.json](./142252-castle-grimholt.json) |
+| Castle GROM | 433100 | [433100-castle-grom.json](./433100-castle-grom.json) |
 | Castle Guard | 42152 | [42152-castle-guard.json](./42152-castle-guard.json) |
 | Castle Guard: Tower Defence | 212637 | [212637-castle-guard-tower-defence.json](./212637-castle-guard-tower-defence.json) |
 | Castle Guardian | 264785 | [264785-castle-guardian.json](./264785-castle-guardian.json) |
@@ -9404,6 +9406,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Country | 45938 | [45938-christmas-country.json](./45938-christmas-country.json) |
 | Christmas Crimes Bundle | 284701 | [284701-christmas-crimes-bundle.json](./284701-christmas-crimes-bundle.json) |
 | Christmas Crisis | 45937 | [45937-christmas-crisis.json](./45937-christmas-crisis.json) |
+| Christmas Crush | 433098 | [433098-christmas-crush.json](./433098-christmas-crush.json) |
 | Christmas Day | 150359 | [150359-christmas-day.json](./150359-christmas-day.json) |
 | Christmas Defence | 112774 | [112774-christmas-defence.json](./112774-christmas-defence.json) |
 | Christmas Delivery | 82512 | [82512-christmas-delivery.json](./82512-christmas-delivery.json) |
@@ -9434,6 +9437,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Girls | 279522 | [279522-christmas-girls.json](./279522-christmas-girls.json) |
 | Christmas Griddlers | 168903 | [168903-christmas-griddlers.json](./168903-christmas-griddlers.json) |
 | Christmas Griddlers: Journey to Santa | 88653 | [88653-christmas-griddlers-journey-to-santa.json](./88653-christmas-griddlers-journey-to-santa.json) |
+| Christmas Hack | 433128 | [433128-christmas-hack.json](./433128-christmas-hack.json) |
 | Christmas Hair Salon | 96837 | [96837-christmas-hair-salon.json](./96837-christmas-hair-salon.json) |
 | Christmas Hentai Party | 418859 | [418859-christmas-hentai-party.json](./418859-christmas-hentai-party.json) |
 | Christmas Hidden Objects | 102729 | [102729-christmas-hidden-objects.json](./102729-christmas-hidden-objects.json) |
@@ -19148,6 +19152,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crat Strat's Sonic 1 Hack | 332648 | [332648-crat-strats-sonic-1-hack.json](./332648-crat-strats-sonic-1-hack.json) |
 | Crate Beyond | 402860 | [402860-crate-beyond.json](./402860-crate-beyond.json) |
 | Crate Escape | 269283 | [269283-crate-escape.json](./269283-crate-escape.json) |
+| Crate Escape: Program & Deliver | 433148 | [433148-crate-escape-program-and-deliver.json](./433148-crate-escape-program-and-deliver.json) |
 | Crate Expectations | 299446 | [299446-crate-expectations.json](./299446-crate-expectations.json) |
 | Crate Fang | 349830 | [349830-crate-fang.json](./349830-crate-fang.json) |
 | Crate Knight | 207532 | [207532-crate-knight.json](./207532-crate-knight.json) |
@@ -21009,6 +21014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crouching Tiger, Hidden Dragon | 5794 | [5794-crouching-tiger-hidden-dragon.json](./5794-crouching-tiger-hidden-dragon.json) |
 | Crow Boss | 351271 | [351271-crow-boss.json](./351271-crow-boss.json) |
 | Crow Crime: A Murder Mystery | 129534 | [129534-crow-crime-a-murder-mystery.json](./129534-crow-crime-a-murder-mystery.json) |
+| Crow Estates | 433101 | [433101-crow-estates.json](./433101-crow-estates.json) |
 | Crow Heist | 401039 | [401039-crow-heist.json](./401039-crow-heist.json) |
 | Crow in Hell: Affliction | 394148 | [394148-crow-in-hell-affliction.json](./394148-crow-in-hell-affliction.json) |
 | Crow Quest | 218063 | [218063-crow-quest.json](./218063-crow-quest.json) |
@@ -22822,6 +22828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curiosity | 108949 | [108949-curiosity.json](./108949-curiosity.json) |
 | Curiosity | 171329 | [171329-curiosity.json](./171329-curiosity.json) |
 | Curiosity | 318392 | [318392-curiosity.json](./318392-curiosity.json) |
+| Curiosity | 433102 | [433102-curiosity.json](./433102-curiosity.json) |
 | Curiosity Killed the Explorer | 277541 | [277541-curiosity-killed-the-explorer.json](./277541-curiosity-killed-the-explorer.json) |
 | Curiosity of a Turnabout | 310423 | [310423-curiosity-of-a-turnabout.json](./310423-curiosity-of-a-turnabout.json) |
 | Curiosity Queller | 184392 | [184392-curiosity-queller.json](./184392-curiosity-queller.json) |
