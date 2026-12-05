@@ -121,6 +121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Boîte à Bidules de l'Oncle Ernest | 285881 | [285881-la-boite-a-bidules-de-loncle-ernest.json](./285881-la-boite-a-bidules-de-loncle-ernest.json) |
 | La Bola Negra | 379309 | [379309-la-bola-negra.json](./379309-la-bola-negra.json) |
 | La Búsqueda del Dilmun: La Tabla de Rawls | 280058 | [280058-la-busqueda-del-dilmun-la-tabla-de-rawls.json](./280058-la-busqueda-del-dilmun-la-tabla-de-rawls.json) |
+| LA by Night | 428392 | [428392-la-by-night.json](./428392-la-by-night.json) |
 | La Caja de los Sueños | 298741 | [298741-la-caja-de-los-suenos.json](./298741-la-caja-de-los-suenos.json) |
 | La Camila : A VR Experience | 81616 | [81616-la-camila-a-vr-experience.json](./81616-la-camila-a-vr-experience.json) |
 | La Carbonara | 323172 | [323172-la-carbonara.json](./323172-la-carbonara.json) |
