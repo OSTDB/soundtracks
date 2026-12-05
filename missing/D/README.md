@@ -11098,6 +11098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Crisis | 329772 | [329772-dino-crisis.json](./329772-dino-crisis.json) |
 | Dino Crisis 2 | 329776 | [329776-dino-crisis-2.json](./329776-dino-crisis-2.json) |
 | Dino Crisis 2 | 416083 | [416083-dino-crisis-2.json](./416083-dino-crisis-2.json) |
+| Dino Crisis 2 Recompiled | 426932 | [426932-dino-crisis-2-recompiled.json](./426932-dino-crisis-2-recompiled.json) |
 | Dino Crisis 3 | 5813 | [5813-dino-crisis-3.json](./5813-dino-crisis-3.json) |
 | Dino Crisis 3 Classic REbirth | 427180 | [427180-dino-crisis-3-classic-rebirth.json](./427180-dino-crisis-3-classic-rebirth.json) |
 | Dino Crisis Bundle | 329777 | [329777-dino-crisis-bundle.json](./329777-dino-crisis-bundle.json) |
@@ -14966,6 +14967,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donkey Kong Returns | 191438 | [191438-donkey-kong-returns.json](./191438-donkey-kong-returns.json) |
 | Donkey Kong RNDMZR | 308716 | [308716-donkey-kong-rndmzr.json](./308716-donkey-kong-rndmzr.json) |
 | Donkey Kong Twisted Jungle | 308718 | [308718-donkey-kong-twisted-jungle.json](./308718-donkey-kong-twisted-jungle.json) |
+| Donkey Kong Typing | 425593 | [425593-donkey-kong-typing.json](./425593-donkey-kong-typing.json) |
 | Donkey Kong vs. K. Rool Challenge | 307722 | [307722-donkey-kong-vs-k-rool-challenge.json](./307722-donkey-kong-vs-k-rool-challenge.json) |
 | Donkey Kong-e | 170011 | [170011-donkey-kong-e.json](./170011-donkey-kong-e.json) |
 | Donkey Kong: Coconut Crackers | 131903 | [131903-donkey-kong-coconut-crackers.json](./131903-donkey-kong-coconut-crackers.json) |
@@ -17062,6 +17064,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Ball Z: Budokai 3 | 2566 | [2566-dragon-ball-z-budokai-3.json](./2566-dragon-ball-z-budokai-3.json) |
 | Dragon Ball Z: Budokai 3 - Collector's Edition | 291591 | [291591-dragon-ball-z-budokai-3-collectors-edition.json](./291591-dragon-ball-z-budokai-3-collectors-edition.json) |
 | Dragon Ball Z: Budokai 3 HD | 288870 | [288870-dragon-ball-z-budokai-3-hd.json](./288870-dragon-ball-z-budokai-3-hd.json) |
+| Dragon Ball Z: Budokai 3 HD - Recompiled | 425711 | [425711-dragon-ball-z-budokai-3-hd-recompiled.json](./425711-dragon-ball-z-budokai-3-hd-recompiled.json) |
 | Dragon Ball Z: Budokai HD | 288866 | [288866-dragon-ball-z-budokai-hd.json](./288866-dragon-ball-z-budokai-hd.json) |
 | Dragon Ball Z: Budokai HD Collection | 21701 | [21701-dragon-ball-z-budokai-hd-collection.json](./21701-dragon-ball-z-budokai-hd-collection.json) |
 | Dragon Ball Z: Budokai Tenkaichi | 2253 | [2253-dragon-ball-z-budokai-tenkaichi.json](./2253-dragon-ball-z-budokai-tenkaichi.json) |
