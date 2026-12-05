@@ -6170,6 +6170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Madness | 177109 | [177109-deep-madness.json](./177109-deep-madness.json) |
 | Deep Maze | 262832 | [262832-deep-maze.json](./262832-deep-maze.json) |
 | Deep Mine | 274024 | [274024-deep-mine.json](./274024-deep-mine.json) |
+| Deep Mine | 432024 | [432024-deep-mine.json](./432024-deep-mine.json) |
 | Deep miner | 417894 | [417894-deep-miner.json](./417894-deep-miner.json) |
 | Deep Nest | 262950 | [262950-deep-nest.json](./262950-deep-nest.json) |
 | Deep Night Detective | 165440 | [165440-deep-night-detective.json](./165440-deep-night-detective.json) |
