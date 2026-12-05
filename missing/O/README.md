@@ -4997,6 +4997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osada | 63472 | [63472-osada.json](./63472-osada.json) |
 | Osaka Gitayuu | 394334 | [394334-osaka-gitayuu.json](./394334-osaka-gitayuu.json) |
 | Osaka Kowloonjo | 394451 | [394451-osaka-kowloonjo.json](./394451-osaka-kowloonjo.json) |
+| Osaka Naniwa Matenrou | 419712 | [419712-osaka-naniwa-matenrou.json](./419712-osaka-naniwa-matenrou.json) |
 | Osaka's Dream | 325667 | [325667-osakas-dream.json](./325667-osakas-dream.json) |
 | Osakabe | 159144 | [159144-osakabe.json](./159144-osakabe.json) |
 | Osamuraisann | 401758 | [401758-osamuraisann.json](./401758-osamuraisann.json) |
