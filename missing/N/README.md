@@ -1349,6 +1349,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nayati River | 165404 | [165404-nayati-river.json](./165404-nayati-river.json) |
 | Nayla's Castle | 260025 | [260025-naylas-castle.json](./260025-naylas-castle.json) |
 | Nayra's Popstactic Adventures in Cadiz | 114752 | [114752-nayras-popstactic-adventures-in-cadiz.json](./114752-nayras-popstactic-adventures-in-cadiz.json) |
+| Nays Nice Hack | 433141 | [433141-nays-nice-hack.json](./433141-nays-nice-hack.json) |
 | Nayuta no Kiseki | 284431 | [284431-nayuta-no-kiseki.json](./284431-nayuta-no-kiseki.json) |
 | Nayuta no Kiseki: Kai | 146036 | [146036-nayuta-no-kiseki-kai.json](./146036-nayuta-no-kiseki-kai.json) |
 | Nayuta no Kiseki: Limited Edition | 284434 | [284434-nayuta-no-kiseki-limited-edition.json](./284434-nayuta-no-kiseki-limited-edition.json) |
@@ -8054,6 +8055,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not so Simple Sonic Advance 2 Worlds | 294405 | [294405-not-so-simple-sonic-advance-2-worlds.json](./294405-not-so-simple-sonic-advance-2-worlds.json) |
 | Not Sonic Flash | 330525 | [330525-not-sonic-flash.json](./330525-not-sonic-flash.json) |
 | Not Spooky: But Good Enough For Me | 197117 | [197117-not-spooky-but-good-enough-for-me.json](./197117-not-spooky-but-good-enough-for-me.json) |
+| Not Sunk Yet! | 433149 | [433149-not-sunk-yet.json](./433149-not-sunk-yet.json) |
 | Not Sure About That | 360292 | [360292-not-sure-about-that.json](./360292-not-sure-about-that.json) |
 | Not Survivors | 374556 | [374556-not-survivors.json](./374556-not-survivors.json) |
 | Not Tetris 2 | 8727 | [8727-not-tetris-2.json](./8727-not-tetris-2.json) |
