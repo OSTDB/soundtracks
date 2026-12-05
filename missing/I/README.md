@@ -7151,7 +7151,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isla Mosa Adventure: The Secret of the Southern Capital | 265606 | [265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json](./265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json) |
 | Isla Sinaloa | 212838 | [212838-isla-sinaloa.json](./212838-isla-sinaloa.json) |
 | ISLA test | 123573 | [123573-isla-test.json](./123573-isla-test.json) |
+| Islamic Charades | 433020 | [433020-islamic-charades.json](./433020-islamic-charades.json) |
 | Islamic Fun | 318628 | [318628-islamic-fun.json](./318628-islamic-fun.json) |
+| Islamic Tabu | 433034 | [433034-islamic-tabu.json](./433034-islamic-tabu.json) |
 | Island | 247281 | [247281-island.json](./247281-island.json) |
 | Island | 260380 | [260380-island.json](./260380-island.json) |
 | Island | 346060 | [346060-island.json](./346060-island.json) |
