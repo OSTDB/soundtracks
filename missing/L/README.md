@@ -6274,8 +6274,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lineage II Classic | 109600 | [109600-lineage-ii-classic.json](./109600-lineage-ii-classic.json) |
 | Lineage II: Chronicle 1 - Harbingers of War | 411496 | [411496-lineage-ii-chronicle-1-harbingers-of-war.json](./411496-lineage-ii-chronicle-1-harbingers-of-war.json) |
 | Lineage II: Grand Crusade | 56276 | [56276-lineage-ii-grand-crusade.json](./56276-lineage-ii-grand-crusade.json) |
+| Lineage II: Power of Chaos | 423458 | [423458-lineage-ii-power-of-chaos.json](./423458-lineage-ii-power-of-chaos.json) |
 | Lineage II: Salvation | 98631 | [98631-lineage-ii-salvation.json](./98631-lineage-ii-salvation.json) |
+| Lineage II: Samurai Crow | 423456 | [423456-lineage-ii-samurai-crow.json](./423456-lineage-ii-samurai-crow.json) |
+| Lineage II: Superion | 423459 | [423459-lineage-ii-superion.json](./423459-lineage-ii-superion.json) |
 | Lineage II: The Chaotic Chronicle | 102485 | [102485-lineage-ii-the-chaotic-chronicle.json](./102485-lineage-ii-the-chaotic-chronicle.json) |
+| Lineage II: Throne | 423460 | [423460-lineage-ii-throne.json](./423460-lineage-ii-throne.json) |
+| Lineage II: Wolf Waker | 423457 | [423457-lineage-ii-wolf-waker.json](./423457-lineage-ii-wolf-waker.json) |
 | Lineage M | 78248 | [78248-lineage-m.json](./78248-lineage-m.json) |
 | Lineage W | 165362 | [165362-lineage-w.json](./165362-lineage-w.json) |
 | Lineage: The Blood Pledge | 78247 | [78247-lineage-the-blood-pledge.json](./78247-lineage-the-blood-pledge.json) |
