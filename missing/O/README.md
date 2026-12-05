@@ -177,6 +177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obama Kiss | 325798 | [325798-obama-kiss.json](./325798-obama-kiss.json) |
 | Obama Maze | 188759 | [188759-obama-maze.json](./188759-obama-maze.json) |
 | Obama Narnia: El Retorno de la Bruja | 325795 | [325795-obama-narnia-el-retorno-de-la-bruja.json](./325795-obama-narnia-el-retorno-de-la-bruja.json) |
+| Obama Saw Game | 422733 | [422733-obama-saw-game.json](./422733-obama-saw-game.json) |
 | Obandia | 124626 | [124626-obandia.json](./124626-obandia.json) |
 | Obara no Kiritsu: UAV Practical Simulator | 355206 | [355206-obara-no-kiritsu-uav-practical-simulator.json](./355206-obara-no-kiritsu-uav-practical-simulator.json) |
 | Obby | 260005 | [260005-obby.json](./260005-obby.json) |
@@ -3669,6 +3670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ooga Booga Battle | 341512 | [341512-ooga-booga-battle.json](./341512-ooga-booga-battle.json) |
 | Ooga Booga: Troubles in Time | 309965 | [309965-ooga-booga-troubles-in-time.json](./309965-ooga-booga-troubles-in-time.json) |
 | Ooga Ooga! | 199919 | [199919-ooga-ooga.json](./199919-ooga-ooga.json) |
+| Oogeloo | 423710 | [423710-oogeloo.json](./423710-oogeloo.json) |
 | Oogies Chicken Quest | 399170 | [399170-oogies-chicken-quest.json](./399170-oogies-chicken-quest.json) |
 | Ooglians | 223715 | [223715-ooglians.json](./223715-ooglians.json) |
 | OoglyBoogly | 396278 | [396278-ooglyboogly.json](./396278-ooglyboogly.json) |
@@ -3911,6 +3913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OpenRCT2 | 80720 | [80720-openrct2.json](./80720-openrct2.json) |
 | OpenSandbox | 354902 | [354902-opensandbox.json](./354902-opensandbox.json) |
 | OpenSeason | 279154 | [279154-openseason.json](./279154-openseason.json) |
+| OpenShao | 424210 | [424210-openshao.json](./424210-openshao.json) |
 | OpenSpades | 98371 | [98371-openspades.json](./98371-openspades.json) |
 | OpenTaiko | 323888 | [323888-opentaiko.json](./323888-opentaiko.json) |
 | OpenTricky | 421470 | [421470-opentricky.json](./421470-opentricky.json) |
