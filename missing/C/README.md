@@ -11435,6 +11435,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Classic Card Games Collection | 367702 | [367702-classic-card-games-collection.json](./367702-classic-card-games-collection.json) |
 | Classic Casino | 195034 | [195034-classic-casino.json](./195034-classic-casino.json) |
 | Classic Checkers | 147860 | [147860-classic-checkers.json](./147860-classic-checkers.json) |
+| Classic Checkers | 420962 | [420962-classic-checkers.json](./420962-classic-checkers.json) |
 | Classic Collection | 52848 | [52848-classic-collection.json](./52848-classic-collection.json) |
 | Classic Collection: Adventure/Fantasy | 79531 | [79531-classic-collection-adventure-fantasy.json](./79531-classic-collection-adventure-fantasy.json) |
 | Classic Collection: Lucasfilm | 137504 | [137504-classic-collection-lucasfilm.json](./137504-classic-collection-lucasfilm.json) |
@@ -12550,6 +12551,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clownfield 6 | 383451 | [383451-clownfield-6.json](./383451-clownfield-6.json) |
 | Clownout | 373792 | [373792-clownout.json](./373792-clownout.json) |
 | Clowns | 165915 | [165915-clowns.json](./165915-clowns.json) |
+| Clowns | 420946 | [420946-clowns.json](./420946-clowns.json) |
 | Clowns | 429084 | [429084-clowns.json](./429084-clowns.json) |
 | Clowns and Balloons | 40781 | [40781-clowns-and-balloons.json](./40781-clowns-and-balloons.json) |
 | ClownScapades Rally | 257924 | [257924-clownscapades-rally.json](./257924-clownscapades-rally.json) |
@@ -24170,6 +24172,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cycle Warriors | 39828 | [39828-cycle-warriors.json](./39828-cycle-warriors.json) |
 | Cycle Warz | 93204 | [93204-cycle-warz.json](./93204-cycle-warz.json) |
 | Cycle01 | 414912 | [414912-cycle01.json](./414912-cycle01.json) |
+| CycleArena.io | 422358 | [422358-cyclearena-io.json](./422358-cyclearena-io.json) |
 | Cycled | 151337 | [151337-cycled.json](./151337-cycled.json) |
 | Cyclemania | 71912 | [71912-cyclemania.json](./71912-cyclemania.json) |
 | CycleQuest | 393747 | [393747-cyclequest.json](./393747-cyclequest.json) |
