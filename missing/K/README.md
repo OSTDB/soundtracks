@@ -3280,6 +3280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kimi no Arika | 410618 | [410618-kimi-no-arika.json](./410618-kimi-no-arika.json) |
 | Kimi no Hitomi ni Hit Me | 372774 | [372774-kimi-no-hitomi-ni-hit-me.json](./372774-kimi-no-hitomi-ni-hit-me.json) |
 | Kimi no Hitomi ni Hit Me | 82803 | [82803-kimi-no-hitomi-ni-hit-me.json](./82803-kimi-no-hitomi-ni-hit-me.json) |
+| Kimi no Kimochi, Boku no Kokoro | 431469 | [431469-kimi-no-kimochi-boku-no-kokoro.json](./431469-kimi-no-kimochi-boku-no-kokoro.json) |
 | Kimi no Koto ga Dai-dai-dai-dai-daisuki na 100-nin no Kanojo Bibiin!! to Buzzle | 344106 | [344106-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo-bibiin-to-buzzle.json](./344106-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo-bibiin-to-buzzle.json) |
 | Kimi no Mirai | 251537 | [251537-kimi-no-mirai.json](./251537-kimi-no-mirai.json) |
 | Kimi no Nisemono ni Koi wo Suru | 366458 | [366458-kimi-no-nisemono-ni-koi-wo-suru.json](./366458-kimi-no-nisemono-ni-koi-wo-suru.json) |
@@ -4917,6 +4918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kiyo: Bunny Tyranny | 356562 | [356562-kiyo-bunny-tyranny.json](./356562-kiyo-bunny-tyranny.json) |
 | Kizi Adventures | 56911 | [56911-kizi-adventures.json](./56911-kizi-adventures.json) |
 | Kiziland | 403121 | [403121-kiziland.json](./403121-kiziland.json) |
+| KizQuest | 431451 | [431451-kizquest.json](./431451-kizquest.json) |
 | Kizu Darake no Chou ga Tobu Toki | 422698 | [422698-kizu-darake-no-chou-ga-tobu-toki.json](./422698-kizu-darake-no-chou-ga-tobu-toki.json) |
 | Kizuchida Quiz da Gen-San Da! | 62597 | [62597-kizuchida-quiz-da-gen-san-da.json](./62597-kizuchida-quiz-da-gen-san-da.json) |
 | Kizumonogatari VR | 28367 | [28367-kizumonogatari-vr.json](./28367-kizumonogatari-vr.json) |
