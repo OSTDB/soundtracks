@@ -6153,7 +6153,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninjas: Stolen Scrolls | 196647 | [196647-ninjas-stolen-scrolls.json](./196647-ninjas-stolen-scrolls.json) |
 | NinjaThea 2 | 341479 | [341479-ninjathea-2.json](./341479-ninjathea-2.json) |
 | Ninjatown | 2825 | [2825-ninjatown.json](./2825-ninjatown.json) |
-| Ninjatown: Trees of Doom! | 21755 | [21755-ninjatown-trees-of-doom.json](./21755-ninjatown-trees-of-doom.json) |
 | Ninjin: Clash of Carrots | 60534 | [60534-ninjin-clash-of-carrots.json](./60534-ninjin-clash-of-carrots.json) |
 | Ninjish Guy in Low-Res World | 269163 | [269163-ninjish-guy-in-low-res-world.json](./269163-ninjish-guy-in-low-res-world.json) |
 | Ninjora Echoes | 391120 | [391120-ninjora-echoes.json](./391120-ninjora-echoes.json) |
