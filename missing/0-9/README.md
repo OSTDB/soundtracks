@@ -429,6 +429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1-ppun Miru dake! Meiga de Kioku-ryoku Test Art de Nou-tra! | 268620 | [268620-1-ppun-miru-dake-meiga-de-kioku-ryoku-test-art-de-nou-tra.json](./268620-1-ppun-miru-dake-meiga-de-kioku-ryoku-test-art-de-nou-tra.json) |
 | 1, 2 Blame! | 146107 | [146107-1-2-blame.json](./146107-1-2-blame.json) |
 | 1, 2, 3... Bruegel! | 118319 | [118319-1-2-3-bruegel.json](./118319-1-2-3-bruegel.json) |
+| 1,000,000 Potatoes | 432199 | [432199-1-000-000-potatoes.json](./432199-1-000-000-potatoes.json) |
 | 1,000,000,000 Spells | 403530 | [403530-1-000-000-000-spells.json](./403530-1-000-000-000-spells.json) |
 | 1... 2... 3... Kick It!: Drop That Beat Like an Ugly Baby | 15938 | [15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json](./15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json) |
 | 1.44MB Rescue | 424686 | [424686-1-44mb-rescue.json](./424686-1-44mb-rescue.json) |
