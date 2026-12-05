@@ -13406,6 +13406,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freddi Fish's One Stop Fun Shop | 50296 | [50296-freddi-fishs-one-stop-fun-shop.json](./50296-freddi-fishs-one-stop-fun-shop.json) |
 | Freddie Flintoff's Power Play Cricket | 85155 | [85155-freddie-flintoffs-power-play-cricket.json](./85155-freddie-flintoffs-power-play-cricket.json) |
 | Freddy | 280774 | [280774-freddy.json](./280774-freddy.json) |
+| Freddy | 421051 | [421051-freddy.json](./421051-freddy.json) |
 | Freddy Farmer | 324186 | [324186-freddy-farmer.json](./324186-freddy-farmer.json) |
 | Freddy Fazbear's Pizza Massacre | 272297 | [272297-freddy-fazbears-pizza-massacre.json](./272297-freddy-fazbears-pizza-massacre.json) |
 | Freddy Fazbear's Pizzeria Simulator | 265918 | [265918-freddy-fazbears-pizzeria-simulator.json](./265918-freddy-fazbears-pizzeria-simulator.json) |
