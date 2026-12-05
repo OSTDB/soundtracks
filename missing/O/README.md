@@ -1318,6 +1318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oh Jellies! | 398442 | [398442-oh-jellies.json](./398442-oh-jellies.json) |
 | Oh Joes! (A Proto Man Adventure) | 209268 | [209268-oh-joes-a-proto-man-adventure.json](./209268-oh-joes-a-proto-man-adventure.json) |
 | Oh Mummy | 13022 | [13022-oh-mummy.json](./13022-oh-mummy.json) |
+| Oh Mummy | 420967 | [420967-oh-mummy.json](./420967-oh-mummy.json) |
 | Oh Mummy Genesis | 46160 | [46160-oh-mummy-genesis.json](./46160-oh-mummy-genesis.json) |
 | Oh My Anne | 296555 | [296555-oh-my-anne.json](./296555-oh-my-anne.json) |
 | Oh My Cod!!: We Mer-Made For Each Other! | 302119 | [302119-oh-my-cod-we-mer-made-for-each-other.json](./302119-oh-my-cod-we-mer-made-for-each-other.json) |
@@ -5452,6 +5453,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ouka Sabaki | 52137 | [52137-ouka-sabaki.json](./52137-ouka-sabaki.json) |
 | Ouka Sabaki Zan | 52138 | [52138-ouka-sabaki-zan.json](./52138-ouka-sabaki-zan.json) |
 | Ouka: Kokoro Kagayakaseru Sakura | 421346 | [421346-ouka-kokoro-kagayakaseru-sakura.json](./421346-ouka-kokoro-kagayakaseru-sakura.json) |
+| Ouka: Kokoro Kagayakaseru Sakura - Special Pack Edition | 421347 | [421347-ouka-kokoro-kagayakaseru-sakura-special-pack-edition.json](./421347-ouka-kokoro-kagayakaseru-sakura-special-pack-edition.json) |
 | Oukahouzin: Ouka Sakishi Toki | 77528 | [77528-oukahouzin-ouka-sakishi-toki.json](./77528-oukahouzin-ouka-sakishi-toki.json) |
 | Oukaranman | 59408 | [59408-oukaranman.json](./59408-oukaranman.json) |
 | Oukoku Kishi Brian | 429311 | [429311-oukoku-kishi-brian.json](./429311-oukoku-kishi-brian.json) |
