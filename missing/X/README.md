@@ -546,7 +546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XBall | 337927 | [337927-xball.json](./337927-xball.json) |
 | XBall Champion | 86232 | [86232-xball-champion.json](./86232-xball-champion.json) |
 | XBattle | 192104 | [192104-xbattle.json](./192104-xbattle.json) |
-| Xbird | 28424 | [28424-xbird.json](./28424-xbird.json) |
 | XBlast | 425538 | [425538-xblast.json](./425538-xblast.json) |
 | XBlaze Code: Embryo | 11636 | [11636-xblaze-code-embryo.json](./11636-xblaze-code-embryo.json) |
 | XBlaze Lost: Memories | 11637 | [11637-xblaze-lost-memories.json](./11637-xblaze-lost-memories.json) |
