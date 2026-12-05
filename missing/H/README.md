@@ -2163,6 +2163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Drivin' | 217740 | [217740-hard-drivin.json](./217740-hard-drivin.json) |
 | Hard Drivin' | 308121 | [308121-hard-drivin.json](./308121-hard-drivin.json) |
 | Hard Drivin' II: Drive Harder | 12135 | [12135-hard-drivin-ii-drive-harder.json](./12135-hard-drivin-ii-drive-harder.json) |
+| Hard Drivin's Airborne | 431547 | [431547-hard-drivins-airborne.json](./431547-hard-drivins-airborne.json) |
 | Hard Dunk | 40350 | [40350-hard-dunk.json](./40350-hard-dunk.json) |
 | Hard Edge: War Zone | 399313 | [399313-hard-edge-war-zone.json](./399313-hard-edge-war-zone.json) |
 | Hard Era: The Fantasy Defence | 55572 | [55572-hard-era-the-fantasy-defence.json](./55572-hard-era-the-fantasy-defence.json) |
@@ -7040,6 +7041,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herod's Lost Tomb | 10409 | [10409-herods-lost-tomb.json](./10409-herods-lost-tomb.json) |
 | Herodes | 203244 | [203244-herodes.json](./203244-herodes.json) |
 | Heroes | 235506 | [235506-heroes.json](./235506-heroes.json) |
+| Heroes | 431606 | [431606-heroes.json](./431606-heroes.json) |
 | Heroes & Dice | 348833 | [348833-heroes-and-dice.json](./348833-heroes-and-dice.json) |
 | Heroes & Dragons | 362013 | [362013-heroes-and-dragons.json](./362013-heroes-and-dragons.json) |
 | Heroes & Generals | 7435 | [7435-heroes-and-generals.json](./7435-heroes-and-generals.json) |
@@ -10201,6 +10203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold the Dots! | 153044 | [153044-hold-the-dots.json](./153044-hold-the-dots.json) |
 | Hold the Levee | 423840 | [423840-hold-the-levee.json](./423840-hold-the-levee.json) |
 | Hold the Line | 220377 | [220377-hold-the-line.json](./220377-hold-the-line.json) |
+| Hold the Line | 431475 | [431475-hold-the-line.json](./431475-hold-the-line.json) |
 | Hold The Line | 395363 | [395363-hold-the-line.json](./395363-hold-the-line.json) |
 | Hold The Line | 408209 | [408209-hold-the-line.json](./408209-hold-the-line.json) |
 | Hold the Line: The American Revolution | 55518 | [55518-hold-the-line-the-american-revolution.json](./55518-hold-the-line-the-american-revolution.json) |
