@@ -470,6 +470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hakoniwa Company Works | 27992 | [27992-hakoniwa-company-works.json](./27992-hakoniwa-company-works.json) |
 | Hakoniwa Electric | 399739 | [399739-hakoniwa-electric.json](./399739-hakoniwa-electric.json) |
 | Hakoniwa Explorer | 205170 | [205170-hakoniwa-explorer.json](./205170-hakoniwa-explorer.json) |
+| Hakoniwa Shotou | 418978 | [418978-hakoniwa-shotou.json](./418978-hakoniwa-shotou.json) |
 | Hakoniwa Shou-ekiden 2 | 297749 | [297749-hakoniwa-shou-ekiden-2.json](./297749-hakoniwa-shou-ekiden-2.json) |
 | Hakoniwa Sumo | 161615 | [161615-hakoniwa-sumo.json](./161615-hakoniwa-sumo.json) |
 | Hakosan | 228336 | [228336-hakosan.json](./228336-hakosan.json) |
@@ -2911,6 +2912,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatarake!: Working Hard! Even though I getting isekai'd! | 432586 | [432586-hatarake-working-hard-even-though-i-getting-isekaid.json](./432586-hatarake-working-hard-even-though-i-getting-isekaid.json) |
 | Hataraku Chocobo | 22899 | [22899-hataraku-chocobo.json](./22899-hataraku-chocobo.json) |
 | Hataraku Otona no Renai Jijou | 329642 | [329642-hataraku-otona-no-renai-jijou.json](./329642-hataraku-otona-no-renai-jijou.json) |
+| Hataraku Shoujo: Tekipaki Working Love | 419062 | [419062-hataraku-shoujo-tekipaki-working-love.json](./419062-hataraku-shoujo-tekipaki-working-love.json) |
 | Hataraku Shoujo: Tekipaki Working Love FX | 281928 | [281928-hataraku-shoujo-tekipaki-working-love-fx.json](./281928-hataraku-shoujo-tekipaki-working-love-fx.json) |
 | Hatastrophe | 359914 | [359914-hatastrophe.json](./359914-hatastrophe.json) |
 | Hatate-chan no Joshi Ryoku Training! | 403040 | [403040-hatate-chan-no-joshi-ryoku-training.json](./403040-hatate-chan-no-joshi-ryoku-training.json) |
