@@ -3725,7 +3725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void | 31994 | [31994-void.json](./31994-void.json) |
 | Void | 344436 | [344436-void.json](./344436-void.json) |
 | Void & Nothingness | 30762 | [30762-void-and-nothingness.json](./30762-void-and-nothingness.json) |
-| Void 21 | 18187 | [18187-void-21.json](./18187-void-21.json) |
 | Void and Meddler | 25941 | [25941-void-and-meddler.json](./25941-void-and-meddler.json) |
 | Void And Rainbow | 256875 | [256875-void-and-rainbow.json](./256875-void-and-rainbow.json) |
 | Void Arena | 155844 | [155844-void-arena.json](./155844-void-arena.json) |
@@ -3830,7 +3829,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Racer: Extreme | 174561 | [174561-void-racer-extreme.json](./174561-void-racer-extreme.json) |
 | Void Raid | 384043 | [384043-void-raid.json](./384043-void-raid.json) |
 | Void Raider | 362041 | [362041-void-raider.json](./362041-void-raider.json) |
-| Void Raiders | 19105 | [19105-void-raiders.json](./19105-void-raiders.json) |
 | Void Raiders | 335962 | [335962-void-raiders.json](./335962-void-raiders.json) |
 | Void Reaper | 280129 | [280129-void-reaper.json](./280129-void-reaper.json) |
 | Void Reaver | 390730 | [390730-void-reaver.json](./390730-void-reaver.json) |
@@ -4765,7 +4763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vroom Room | 421081 | [421081-vroom-room.json](./421081-vroom-room.json) |
 | Vroom Vroom Bundle! | 96360 | [96360-vroom-vroom-bundle.json](./96360-vroom-vroom-bundle.json) |
 | Vroom Vroom Valley | 253444 | [253444-vroom-vroom-valley.json](./253444-vroom-vroom-valley.json) |
-| Vroom: Aerie | 19052 | [19052-vroom-aerie.json](./19052-vroom-aerie.json) |
 | Vroom! | 165215 | [165215-vroom.json](./165215-vroom.json) |
 | Vroomies | 296734 | [296734-vroomies.json](./296734-vroomies.json) |
 | Vroomity Loops | 429592 | [429592-vroomity-loops.json](./429592-vroomity-loops.json) |
