@@ -6631,7 +6631,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sentou Yousei Yukikaze: Yousei no Mau Sora | 153607 | [153607-sentou-yousei-yukikaze-yousei-no-mau-sora.json](./153607-sentou-yousei-yukikaze-yousei-no-mau-sora.json) |
 | Sentouin: Yamada Hajime | 49785 | [49785-sentouin-yamada-hajime.json](./49785-sentouin-yamada-hajime.json) |
 | Sentree | 18281 | [18281-sentree.json](./18281-sentree.json) |
-| Sentris | 17445 | [17445-sentris.json](./17445-sentris.json) |
 | Sentry | 172054 | [172054-sentry.json](./172054-sentry.json) |
 | Sentry | 215424 | [215424-sentry.json](./215424-sentry.json) |
 | Sentry | 218164 | [218164-sentry.json](./218164-sentry.json) |
@@ -6921,7 +6920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ServiceIT | 225996 | [225996-serviceit.json](./225996-serviceit.json) |
 | ServiceIT: Microcontroller DLC | 403116 | [403116-serviceit-microcontroller-dlc.json](./403116-serviceit-microcontroller-dlc.json) |
 | ServiceIT: Phone Service DLC | 378681 | [378681-serviceit-phone-service-dlc.json](./378681-serviceit-phone-service-dlc.json) |
-| Servo | 17509 | [17509-servo.json](./17509-servo.json) |
 | Servo | 377519 | [377519-servo.json](./377519-servo.json) |
 | Servonauts | 260339 | [260339-servonauts.json](./260339-servonauts.json) |
 | Servus 64 | 260835 | [260835-servus-64.json](./260835-servus-64.json) |
@@ -8117,7 +8115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadowcaster | 268461 | [268461-shadowcaster.json](./268461-shadowcaster.json) |
 | ShadowCaster | 8691 | [8691-shadowcaster.json](./8691-shadowcaster.json) |
 | ShadowComm. Associate Studio: Enterprise Edition | 421199 | [421199-shadowcomm-associate-studio-enterprise-edition.json](./421199-shadowcomm-associate-studio-enterprise-edition.json) |
-| Shadowcrypt | 17711 | [17711-shadowcrypt.json](./17711-shadowcrypt.json) |
 | Shadowcut | 134898 | [134898-shadowcut.json](./134898-shadowcut.json) |
 | Shadowdeep | 420054 | [420054-shadowdeep.json](./420054-shadowdeep.json) |
 | Shadowed Descent | 304838 | [304838-shadowed-descent.json](./304838-shadowed-descent.json) |
@@ -8430,7 +8427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shallow Blue | 340599 | [340599-shallow-blue.json](./340599-shallow-blue.json) |
 | Shallow End | 293752 | [293752-shallow-end.json](./293752-shallow-end.json) |
 | Shallow Sea Roaming | 298187 | [298187-shallow-sea-roaming.json](./298187-shallow-sea-roaming.json) |
-| Shallow Space | 17516 | [17516-shallow-space.json](./17516-shallow-space.json) |
 | Shallow Swing | 83801 | [83801-shallow-swing.json](./83801-shallow-swing.json) |
 | Shallow World | 269458 | [269458-shallow-world.json](./269458-shallow-world.json) |
 | Shalnor Legends 2: Trials of Thunder | 232702 | [232702-shalnor-legends-2-trials-of-thunder.json](./232702-shalnor-legends-2-trials-of-thunder.json) |
@@ -14810,7 +14806,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sky Meadow | 399788 | [399788-sky-meadow.json](./399788-sky-meadow.json) |
 | Sky Mercenaries Redux | 147901 | [147901-sky-mercenaries-redux.json](./147901-sky-mercenaries-redux.json) |
 | Sky Mirror: Strolling | 170799 | [170799-sky-mirror-strolling.json](./170799-sky-mirror-strolling.json) |
-| Sky Nations | 17572 | [17572-sky-nations.json](./17572-sky-nations.json) |
 | Sky Noon | 30056 | [30056-sky-noon.json](./30056-sky-noon.json) |
 | Sky Oceans: Wings for Hire | 238559 | [238559-sky-oceans-wings-for-hire.json](./238559-sky-oceans-wings-for-hire.json) |
 | Sky Odyssey | 43662 | [43662-sky-odyssey.json](./43662-sky-odyssey.json) |
@@ -24310,7 +24305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spectralia | 312735 | [312735-spectralia.json](./312735-spectralia.json) |
 | Spectre | 159226 | [159226-spectre.json](./159226-spectre.json) |
 | Spectre | 173990 | [173990-spectre.json](./173990-spectre.json) |
-| Spectre | 17674 | [17674-spectre.json](./17674-spectre.json) |
 | Spectre | 59846 | [59846-spectre.json](./59846-spectre.json) |
 | Spectre | 79676 | [79676-spectre.json](./79676-spectre.json) |
 | Spectre Divide | 311967 | [311967-spectre-divide.json](./311967-spectre-divide.json) |
@@ -24793,7 +24787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellcorked! | 151980 | [151980-spellcorked.json](./151980-spellcorked.json) |
 | Spellcraft | 209279 | [209279-spellcraft.json](./209279-spellcraft.json) |
 | Spellcraft: Aspects of Valor | 38438 | [38438-spellcraft-aspects-of-valor.json](./38438-spellcraft-aspects-of-valor.json) |
-| Spellcrafter | 17690 | [17690-spellcrafter.json](./17690-spellcrafter.json) |
 | Spellcrafter: The Path of Magic | 200298 | [200298-spellcrafter-the-path-of-magic.json](./200298-spellcrafter-the-path-of-magic.json) |
 | Spellcross: The Last Battle | 93405 | [93405-spellcross-the-last-battle.json](./93405-spellcross-the-last-battle.json) |
 | Spelldash | 197149 | [197149-spelldash.json](./197149-spelldash.json) |
@@ -25060,7 +25053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spice Odyssey | 310492 | [310492-spice-odyssey.json](./310492-spice-odyssey.json) |
 | Spice Pirates in Space: A Retro RPG | 112623 | [112623-spice-pirates-in-space-a-retro-rpg.json](./112623-spice-pirates-in-space-a-retro-rpg.json) |
 | Spice Pound | 423405 | [423405-spice-pound.json](./423405-spice-pound.json) |
-| Spice Road | 17287 | [17287-spice-road.json](./17287-spice-road.json) |
 | Spice Trade | 302903 | [302903-spice-trade.json](./302903-spice-trade.json) |
 | Spice World | 44907 | [44907-spice-world.json](./44907-spice-world.json) |
 | Spiceshifter | 189798 | [189798-spiceshifter.json](./189798-spiceshifter.json) |
@@ -26777,7 +26769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spud Keeper | 406489 | [406489-spud-keeper.json](./406489-spud-keeper.json) |
 | Spud! | 35649 | [35649-spud.json](./35649-spud.json) |
 | Spud's Adventure | 48970 | [48970-spuds-adventure.json](./48970-spuds-adventure.json) |
-| Spud's Quest | 17687 | [17687-spuds-quest.json](./17687-spuds-quest.json) |
 | Spuds | 54421 | [54421-spuds.json](./54421-spuds.json) |
 | Spuds Unearthed | 113161 | [113161-spuds-unearthed.json](./113161-spuds-unearthed.json) |
 | Spuk im Wirtshaus | 92257 | [92257-spuk-im-wirtshaus.json](./92257-spuk-im-wirtshaus.json) |
@@ -27269,7 +27260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squingle Arcade | 397933 | [397933-squingle-arcade.json](./397933-squingle-arcade.json) |
 | Squinkies | 8679 | [8679-squinkies.json](./8679-squinkies.json) |
 | Squinkies 2: Adventure Mall Surprize! | 8910 | [8910-squinkies-2-adventure-mall-surprize.json](./8910-squinkies-2-adventure-mall-surprize.json) |
-| Squirbs | 17455 | [17455-squirbs.json](./17455-squirbs.json) |
 | Squirdle | 194654 | [194654-squirdle.json](./194654-squirdle.json) |
 | Squire of Time | 271224 | [271224-squire-of-time.json](./271224-squire-of-time.json) |
 | Squirgle | 104033 | [104033-squirgle.json](./104033-squirgle.json) |
@@ -31710,7 +31700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Storm of Jigsaw Puzzles | 109654 | [109654-storm-of-jigsaw-puzzles.json](./109654-storm-of-jigsaw-puzzles.json) |
 | Storm of Wars | 181969 | [181969-storm-of-wars.json](./181969-storm-of-wars.json) |
 | Storm Over the Desert | 245095 | [245095-storm-over-the-desert.json](./245095-storm-over-the-desert.json) |
-| Storm over the Pacific | 17420 | [17420-storm-over-the-pacific.json](./17420-storm-over-the-pacific.json) |
 | Storm over Thyrion | 386849 | [386849-storm-over-thyrion.json](./386849-storm-over-thyrion.json) |
 | Storm Racer G | 125823 | [125823-storm-racer-g.json](./125823-storm-racer-g.json) |
 | Storm Rider | 125842 | [125842-storm-rider.json](./125842-storm-rider.json) |
@@ -39440,7 +39429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Supreme Warrior | 298560 | [298560-supreme-warrior.json](./298560-supreme-warrior.json) |
 | Supreme Warrior | 423719 | [423719-supreme-warrior.json](./423719-supreme-warrior.json) |
 | Supreme Warrior | 4291 | [4291-supreme-warrior.json](./4291-supreme-warrior.json) |
-| Supreme: Pizza Empire | 17742 | [17742-supreme-pizza-empire.json](./17742-supreme-pizza-empire.json) |
 | Suprotyv | 402376 | [402376-suprotyv.json](./402376-suprotyv.json) |
 | Supurr Cat Cafe: Sandwich Rush | 275378 | [275378-supurr-cat-cafe-sandwich-rush.json](./275378-supurr-cat-cafe-sandwich-rush.json) |
 | Suqare: Hired Gun | 333171 | [333171-suqare-hired-gun.json](./333171-suqare-hired-gun.json) |
@@ -40833,7 +40821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweety Prince 2 | 431943 | [431943-sweety-prince-2.json](./431943-sweety-prince-2.json) |
 | Sweety Sweets | 259024 | [259024-sweety-sweets.json](./259024-sweety-sweets.json) |
 | Sweevo's World | 26343 | [26343-sweevos-world.json](./26343-sweevos-world.json) |
-| Sweezy Gunner | 17306 | [17306-sweezy-gunner.json](./17306-sweezy-gunner.json) |
 | Swell | 262974 | [262974-swell.json](./262974-swell.json) |
 | Swelldone | 280900 | [280900-swelldone.json](./280900-swelldone.json) |
 | Swelter | 210972 | [210972-swelter.json](./210972-swelter.json) |
