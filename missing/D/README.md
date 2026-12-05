@@ -8460,6 +8460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desk Deck Heroes | 303472 | [303472-desk-deck-heroes.json](./303472-desk-deck-heroes.json) |
 | Desk Dino | 387591 | [387591-desk-dino.json](./387591-desk-dino.json) |
 | Desk Garden | 346817 | [346817-desk-garden.json](./346817-desk-garden.json) |
+| Desk Hive | 433089 | [433089-desk-hive.json](./433089-desk-hive.json) |
 | Desk of Desires: VR Office Sex | 275755 | [275755-desk-of-desires-vr-office-sex.json](./275755-desk-of-desires-vr-office-sex.json) |
 | Desk Paws | 348883 | [348883-desk-paws.json](./348883-desk-paws.json) |
 | Desk Rumble | 425173 | [425173-desk-rumble.json](./425173-desk-rumble.json) |
