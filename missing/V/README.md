@@ -2996,6 +2996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Striker 2002 | 50567 | [50567-virtua-striker-2002.json](./50567-virtua-striker-2002.json) |
 | Virtua Striker 3 | 39789 | [39789-virtua-striker-3.json](./39789-virtua-striker-3.json) |
 | Virtua Striker 4 | 56016 | [56016-virtua-striker-4.json](./56016-virtua-striker-4.json) |
+| Virtua Striker 4 Ver. 2006 | 430905 | [430905-virtua-striker-4-ver-2006.json](./430905-virtua-striker-4-ver-2006.json) |
 | Virtua Tennis | 205980 | [205980-virtua-tennis.json](./205980-virtua-tennis.json) |
 | Virtua Tennis 2009 | 344146 | [344146-virtua-tennis-2009.json](./344146-virtua-tennis-2009.json) |
 | Virtua Tennis 2009 | 5257 | [5257-virtua-tennis-2009.json](./5257-virtua-tennis-2009.json) |
