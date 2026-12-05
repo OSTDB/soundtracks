@@ -2652,7 +2652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Learn Japanese Kana & Vocab with Sushi | 368886 | [368886-learn-japanese-kana-and-vocab-with-sushi.json](./368886-learn-japanese-kana-and-vocab-with-sushi.json) |
 | Learn Japanese RPG: Hiragana Forbidden Speech | 204153 | [204153-learn-japanese-rpg-hiragana-forbidden-speech.json](./204153-learn-japanese-rpg-hiragana-forbidden-speech.json) |
 | Learn Japanese to Survive! Hiragana Battle | 33622 | [33622-learn-japanese-to-survive-hiragana-battle.json](./33622-learn-japanese-to-survive-hiragana-battle.json) |
-| Learn Japanese to Survive! Katakana War | 27684 | [27684-learn-japanese-to-survive-katakana-war.json](./27684-learn-japanese-to-survive-katakana-war.json) |
 | Learn Japanese: Yuke and the Book of Yokai | 282190 | [282190-learn-japanese-yuke-and-the-book-of-yokai.json](./282190-learn-japanese-yuke-and-the-book-of-yokai.json) |
 | Learn Kana the Fun Way! | 65805 | [65805-learn-kana-the-fun-way.json](./65805-learn-kana-the-fun-way.json) |
 | Learn Katakana!! | 252697 | [252697-learn-katakana.json](./252697-learn-katakana.json) |
@@ -8997,7 +8996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lords of Magic: Special Edition | 23151 | [23151-lords-of-magic-special-edition.json](./23151-lords-of-magic-special-edition.json) |
 | Lords of Midnight: The Citadel | 69178 | [69178-lords-of-midnight-the-citadel.json](./69178-lords-of-midnight-the-citadel.json) |
 | Lords of Nether | 166949 | [166949-lords-of-nether.json](./166949-lords-of-nether.json) |
-| Lords of New York | 26850 | [26850-lords-of-new-york.json](./26850-lords-of-new-york.json) |
 | Lords of Nysera | 276633 | [276633-lords-of-nysera.json](./276633-lords-of-nysera.json) |
 | Lords of Ravage | 204714 | [204714-lords-of-ravage.json](./204714-lords-of-ravage.json) |
 | Lords of Solgrund | 190090 | [190090-lords-of-solgrund.json](./190090-lords-of-solgrund.json) |
@@ -9668,7 +9666,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Recipes | 194717 | [194717-lost-recipes.json](./194717-lost-recipes.json) |
 | Lost Records: Bloom & Rage - Tape 1 | 314260 | [314260-lost-records-bloom-and-rage-tape-1.json](./314260-lost-records-bloom-and-rage-tape-1.json) |
 | Lost Records: Bloom & Rage - Tape 2 | 314261 | [314261-lost-records-bloom-and-rage-tape-2.json](./314261-lost-records-bloom-and-rage-tape-2.json) |
-| Lost Region | 27107 | [27107-lost-region.json](./27107-lost-region.json) |
 | Lost Relics | 135578 | [135578-lost-relics.json](./135578-lost-relics.json) |
 | Lost Relics | 351384 | [351384-lost-relics.json](./351384-lost-relics.json) |
 | Lost Remnant: Roaches to Riches | 158056 | [158056-lost-remnant-roaches-to-riches.json](./158056-lost-remnant-roaches-to-riches.json) |
@@ -10385,7 +10382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LoveHacks: Book 2 | 313625 | [313625-lovehacks-book-2.json](./313625-lovehacks-book-2.json) |
 | Lovehammer 400 000: The Buttlerian Crusade | 131831 | [131831-lovehammer-400-000-the-buttlerian-crusade.json](./131831-lovehammer-400-000-the-buttlerian-crusade.json) |
 | Lovejuiced!: Hi Neighbor, meet Gamer | 392989 | [392989-lovejuiced-hi-neighbor-meet-gamer.json](./392989-lovejuiced-hi-neighbor-meet-gamer.json) |
-| LoveKami -Divinity Stage- | 26541 | [26541-lovekami-divinity-stage.json](./26541-lovekami-divinity-stage.json) |
 | LoveKami Trilogy | 381756 | [381756-lovekami-trilogy.json](./381756-lovekami-trilogy.json) |
 | Loveland | 144917 | [144917-loveland.json](./144917-loveland.json) |
 | Loveland's Leap | 341183 | [341183-lovelands-leap.json](./341183-lovelands-leap.json) |
@@ -10706,7 +10702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lucid Path | 108065 | [108065-lucid-path.json](./108065-lucid-path.json) |
 | Lucid Soul | 153488 | [153488-lucid-soul.json](./153488-lucid-soul.json) |
 | Lucid Steam | 158599 | [158599-lucid-steam.json](./158599-lucid-steam.json) |
-| Lucid Trips | 26803 | [26803-lucid-trips.json](./26803-lucid-trips.json) |
 | Lucid: A Game About Dreams | 161471 | [161471-lucid-a-game-about-dreams.json](./161471-lucid-a-game-about-dreams.json) |
 | Lucid: Parables of the Ubermensch | 151384 | [151384-lucid-parables-of-the-ubermensch.json](./151384-lucid-parables-of-the-ubermensch.json) |
 | Lucid9: Inciting Incident | 80553 | [80553-lucid9-inciting-incident.json](./80553-lucid9-inciting-incident.json) |
