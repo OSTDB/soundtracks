@@ -2094,6 +2094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KenKen: Train Your Brain | 68022 | [68022-kenken-train-your-brain.json](./68022-kenken-train-your-brain.json) |
 | Kenki Ippatsu! Crane Master ni Narou! | 410604 | [410604-kenki-ippatsu-crane-master-ni-narou.json](./410604-kenki-ippatsu-crane-master-ni-narou.json) |
 | Kenkoku no Shokudou | 222367 | [222367-kenkoku-no-shokudou.json](./222367-kenkoku-no-shokudou.json) |
+| Kenkou Ouen Recipe 1000: DS Kondate Zenshuu | 418807 | [418807-kenkou-ouen-recipe-1000-ds-kondate-zenshuu.json](./418807-kenkou-ouen-recipe-1000-ds-kondate-zenshuu.json) |
 | Kennan Simulator | 177166 | [177166-kennan-simulator.json](./177166-kennan-simulator.json) |
 | Kennedy Approach | 25920 | [25920-kennedy-approach.json](./25920-kennedy-approach.json) |
 | Kennel Chaos: Daycare Simulator | 418898 | [418898-kennel-chaos-daycare-simulator.json](./418898-kennel-chaos-daycare-simulator.json) |
@@ -5167,6 +5168,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knight Lore | 12359 | [12359-knight-lore.json](./12359-knight-lore.json) |
 | Knight Lore | 214831 | [214831-knight-lore.json](./214831-knight-lore.json) |
 | Knight Lore | 309338 | [309338-knight-lore.json](./309338-knight-lore.json) |
+| Knight Lore | 418957 | [418957-knight-lore.json](./418957-knight-lore.json) |
 | Knight Lore Remake | 214830 | [214830-knight-lore-remake.json](./214830-knight-lore-remake.json) |
 | Knight Maker | 175741 | [175741-knight-maker.json](./175741-knight-maker.json) |
 | Knight Move | 339229 | [339229-knight-move.json](./339229-knight-move.json) |
