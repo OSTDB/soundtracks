@@ -724,6 +724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radiant Tale: Special Edition | 253678 | [253678-radiant-tale-special-edition.json](./253678-radiant-tale-special-edition.json) |
 | Radiant: Guardians of Light | 258102 | [258102-radiant-guardians-of-light.json](./258102-radiant-guardians-of-light.json) |
 | RadianVR | 41979 | [41979-radianvr.json](./41979-radianvr.json) |
+| Radiata | 423596 | [423596-radiata.json](./423596-radiata.json) |
 | Radiata Stories | 19160 | [19160-radiata-stories.json](./19160-radiata-stories.json) |
 | Radiated Life | 247714 | [247714-radiated-life.json](./247714-radiated-life.json) |
 | Radiation Age | 49516 | [49516-radiation-age.json](./49516-radiation-age.json) |
@@ -3226,6 +3227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reader Rabbit's Interactive Reading Journey 2 | 411094 | [411094-reader-rabbits-interactive-reading-journey-2.json](./411094-reader-rabbits-interactive-reading-journey-2.json) |
 | Reader Rabbit's Math Ages 6-9 | 209739 | [209739-reader-rabbits-math-ages-6-9.json](./209739-reader-rabbits-math-ages-6-9.json) |
 | Reader Rabbit's Preschool | 59067 | [59067-reader-rabbits-preschool.json](./59067-reader-rabbits-preschool.json) |
+| Reader Rabbit's Reading 2 | 423054 | [423054-reader-rabbits-reading-2.json](./423054-reader-rabbits-reading-2.json) |
 | Reader Rabbit's Toddler | 73297 | [73297-reader-rabbits-toddler.json](./73297-reader-rabbits-toddler.json) |
 | Readerpet | 428036 | [428036-readerpet.json](./428036-readerpet.json) |
 | Readerpet: Garden Décor Pack | 428039 | [428039-readerpet-garden-decor-pack.json](./428039-readerpet-garden-decor-pack.json) |
