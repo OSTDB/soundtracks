@@ -46,6 +46,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | E.G.L: Elephant Gay League | 243852 | [243852-e-g-l-elephant-gay-league.json](./243852-e-g-l-elephant-gay-league.json) |
 | E.G.O. Software Suite | 426695 | [426695-e-g-o-software-suite.json](./426695-e-g-o-software-suite.json) |
 | E.Hack//G.U. Vol1 | 124282 | [124282-e-hack-g-u-vol1.json](./124282-e-hack-g-u-vol1.json) |
+| E.On Energy Champions | 425584 | [425584-e-on-energy-champions.json](./425584-e-on-energy-champions.json) |
 | E.R. Mania | 91748 | [91748-e-r-mania.json](./91748-e-r-mania.json) |
 | E.R.: The Game | 19857 | [19857-e-r-the-game.json](./19857-e-r-the-game.json) |
 | E.S.C.A.P.E. | 425529 | [425529-e-s-c-a-p-e.json](./425529-e-s-c-a-p-e.json) |
