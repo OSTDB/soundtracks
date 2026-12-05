@@ -6420,6 +6420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aimlabs | 67902 | [67902-aimlabs.json](./67902-aimlabs.json) |
 | Aimlabs: Elite Edition | 308587 | [308587-aimlabs-elite-edition.json](./308587-aimlabs-elite-edition.json) |
 | Aimlabs: Professional Edition | 308588 | [308588-aimlabs-professional-edition.json](./308588-aimlabs-professional-edition.json) |
+| Aimon: Battle Tower | 433087 | [433087-aimon-battle-tower.json](./433087-aimon-battle-tower.json) |
 | AimRogue | 288747 | [288747-aimrogue.json](./288747-aimrogue.json) |
 | Aimstar.gg | 125882 | [125882-aimstar-gg.json](./125882-aimstar-gg.json) |
 | Aimtastic | 81607 | [81607-aimtastic.json](./81607-aimtastic.json) |
@@ -15191,6 +15192,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcadecraft | 17338 | [17338-arcadecraft.json](./17338-arcadecraft.json) |
 | Arcadegeddon | 154814 | [154814-arcadegeddon.json](./154814-arcadegeddon.json) |
 | Arcadeon VR | 148826 | [148826-arcadeon-vr.json](./148826-arcadeon-vr.json) |
+| Arcadeous | 433129 | [433129-arcadeous.json](./433129-arcadeous.json) |
 | ArcadeSearch | 124337 | [124337-arcadesearch.json](./124337-arcadesearch.json) |
 | Arcadia | 202654 | [202654-arcadia.json](./202654-arcadia.json) |
 | Arcadia | 236852 | [236852-arcadia.json](./236852-arcadia.json) |
