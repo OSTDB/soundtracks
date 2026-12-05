@@ -15190,6 +15190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commoners | 164038 | [164038-commoners.json](./164038-commoners.json) |
 | Commonplace | 205594 | [205594-commonplace.json](./205594-commonplace.json) |
 | Commonwealth Games | 13705 | [13705-commonwealth-games.json](./13705-commonwealth-games.json) |
+| CommuDeck | 432168 | [432168-commudeck.json](./432168-commudeck.json) |
 | Commune Corvidae | 142399 | [142399-commune-corvidae.json](./142399-commune-corvidae.json) |
 | Communication Breakdown | 266294 | [266294-communication-breakdown.json](./266294-communication-breakdown.json) |
 | Communication Game | 312918 | [312918-communication-game.json](./312918-communication-game.json) |
@@ -16441,6 +16442,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Control Over | 150437 | [150437-control-over.json](./150437-control-over.json) |
 | Control Resonant: Digital Deluxe Edition | 418570 | [418570-control-resonant-digital-deluxe-edition.json](./418570-control-resonant-digital-deluxe-edition.json) |
 | Control Resonant: Special Edition | 423091 | [423091-control-resonant-special-edition.json](./423091-control-resonant-special-edition.json) |
+| Control Resonant: SteelBook Edition | 432247 | [432247-control-resonant-steelbook-edition.json](./432247-control-resonant-steelbook-edition.json) |
 | Control Room | 183502 | [183502-control-room.json](./183502-control-room.json) |
 | Control Room | 333794 | [333794-control-room.json](./333794-control-room.json) |
 | Control Room Alpha | 207816 | [207816-control-room-alpha.json](./207816-control-room-alpha.json) |
@@ -22469,6 +22471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubix Worlds | 215002 | [215002-cubix-worlds.json](./215002-cubix-worlds.json) |
 | Cubix: Match-3 | 197727 | [197727-cubix-match-3.json](./197727-cubix-match-3.json) |
 | Cubix: Robots for Everyone - Clash 'n Bash | 49156 | [49156-cubix-robots-for-everyone-clash-n-bash.json](./49156-cubix-robots-for-everyone-clash-n-bash.json) |
+| Cubix: Robots for Everyone - Race 'n Robots | 432094 | [432094-cubix-robots-for-everyone-race-n-robots.json](./432094-cubix-robots-for-everyone-race-n-robots.json) |
 | Cubix: Robots For Everyone - Race 'N Robots | 49897 | [49897-cubix-robots-for-everyone-race-n-robots.json](./49897-cubix-robots-for-everyone-race-n-robots.json) |
 | Cubixx | 377995 | [377995-cubixx.json](./377995-cubixx.json) |
 | Cubixx HD | 20632 | [20632-cubixx-hd.json](./20632-cubixx-hd.json) |
