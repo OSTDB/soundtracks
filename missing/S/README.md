@@ -6810,7 +6810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Serious DOOM: 2016 | 364860 | [364860-serious-doom-2016.json](./364860-serious-doom-2016.json) |
 | Serious Fun Football | 156202 | [156202-serious-fun-football.json](./156202-serious-fun-football.json) |
 | Serious Lord of the Rings Bros | 336456 | [336456-serious-lord-of-the-rings-bros.json](./336456-serious-lord-of-the-rings-bros.json) |
-| Serious Metal Detecting | 28376 | [28376-serious-metal-detecting.json](./28376-serious-metal-detecting.json) |
 | Serious Office | 81950 | [81950-serious-office.json](./81950-serious-office.json) |
 | Serious Sally | 216535 | [216535-serious-sally.json](./216535-serious-sally.json) |
 | Serious Sam | 198137 | [198137-serious-sam.json](./198137-serious-sam.json) |
