@@ -7926,6 +7926,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alice Gear Aegis CS: Concerto of Simulatrix - Limited Edition | 198386 | [198386-alice-gear-aegis-cs-concerto-of-simulatrix-limited-edition.json](./198386-alice-gear-aegis-cs-concerto-of-simulatrix-limited-edition.json) |
 | Alice Greenfingers | 71081 | [71081-alice-greenfingers.json](./71081-alice-greenfingers.json) |
 | Alice Greenfingers 2 | 64732 | [64732-alice-greenfingers-2.json](./64732-alice-greenfingers-2.json) |
+| Alice Hole | 430644 | [430644-alice-hole.json](./430644-alice-hole.json) |
 | Alice in CyberCity | 118594 | [118594-alice-in-cybercity.json](./118594-alice-in-cybercity.json) |
 | Alice in Cyberland | 69003 | [69003-alice-in-cyberland.json](./69003-alice-in-cyberland.json) |
 | Alice in Dinerland | 257962 | [257962-alice-in-dinerland.json](./257962-alice-in-dinerland.json) |
@@ -8165,6 +8166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Crusader | 89385 | [89385-alien-crusader.json](./89385-alien-crusader.json) |
 | Alien Crush | 12492 | [12492-alien-crush.json](./12492-alien-crush.json) |
 | Alien Crush Returns | 51097 | [51097-alien-crush-returns.json](./51097-alien-crush-returns.json) |
+| Alien Crusher | 430552 | [430552-alien-crusher.json](./430552-alien-crusher.json) |
 | Alien Cube | 254779 | [254779-alien-cube.json](./254779-alien-cube.json) |
 | Alien Dawn | 141582 | [141582-alien-dawn.json](./141582-alien-dawn.json) |
 | Alien Dead | 229715 | [229715-alien-dead.json](./229715-alien-dead.json) |
@@ -8715,6 +8717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Eyes on Me | 423240 | [423240-all-eyes-on-me.json](./423240-all-eyes-on-me.json) |
 | All Eyes on Me | 424800 | [424800-all-eyes-on-me.json](./424800-all-eyes-on-me.json) |
 | All Fall Down | 34675 | [34675-all-fall-down.json](./34675-all-fall-down.json) |
+| All for a Night's Sleep | 430968 | [430968-all-for-a-nights-sleep.json](./430968-all-for-a-nights-sleep.json) |
 | All For Nought: Tic Tac Toe | 155662 | [155662-all-for-nought-tic-tac-toe.json](./155662-all-for-nought-tic-tac-toe.json) |
 | All For One | 111201 | [111201-all-for-one.json](./111201-all-for-one.json) |
 | All Fridges are Psychotic | 298608 | [298608-all-fridges-are-psychotic.json](./298608-all-fridges-are-psychotic.json) |
@@ -10399,6 +10402,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amigo pancho | 19498 | [19498-amigo-pancho.json](./19498-amigo-pancho.json) |
 | Amigo Pancho | 428984 | [428984-amigo-pancho.json](./428984-amigo-pancho.json) |
 | Amigo Pancho 2 | 331149 | [331149-amigo-pancho-2.json](./331149-amigo-pancho-2.json) |
+| Amigo Pancho 2: New York Party | 430682 | [430682-amigo-pancho-2-new-york-party.json](./430682-amigo-pancho-2-new-york-party.json) |
+| Amigo Pancho 3: Sheriff Sancho | 430683 | [430683-amigo-pancho-3-sheriff-sancho.json](./430683-amigo-pancho-3-sheriff-sancho.json) |
+| Amigo Pancho 5: Arctic & Peru | 430995 | [430995-amigo-pancho-5-arctic-and-peru.json](./430995-amigo-pancho-5-arctic-and-peru.json) |
 | Amigo VR | 28675 | [28675-amigo-vr.json](./28675-amigo-vr.json) |
 | Amigo: Kebab Simulator | 243141 | [243141-amigo-kebab-simulator.json](./243141-amigo-kebab-simulator.json) |
 | Amigo: The Broken Loop | 387789 | [387789-amigo-the-broken-loop.json](./387789-amigo-the-broken-loop.json) |
@@ -13363,6 +13369,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anyone's Diary | 118160 | [118160-anyones-diary.json](./118160-anyones-diary.json) |
 | Anything but a Gun | 413019 | [413019-anything-but-a-gun.json](./413019-anything-but-a-gun.json) |
 | Anything For You | 182129 | [182129-anything-for-you.json](./182129-anything-for-you.json) |
+| Anything Goes Derby | 430571 | [430571-anything-goes-derby.json](./430571-anything-goes-derby.json) |
 | Anything Grid | 389132 | [389132-anything-grid.json](./389132-anything-grid.json) |
 | Anything Simulator | 391181 | [391181-anything-simulator.json](./391181-anything-simulator.json) |
 | Anytime Pool | 65488 | [65488-anytime-pool.json](./65488-anytime-pool.json) |
