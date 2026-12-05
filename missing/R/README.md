@@ -4263,7 +4263,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recursor | 182274 | [182274-recursor.json](./182274-recursor.json) |
 | Recursudoku | 413194 | [413194-recursudoku.json](./413194-recursudoku.json) |
 | Recyclamation | 380201 | [380201-recyclamation.json](./380201-recyclamation.json) |
-| Recycle | 17300 | [17300-recycle.json](./17300-recycle.json) |
 | Recycle Bin Battle | 259103 | [259103-recycle-bin-battle.json](./259103-recycle-bin-battle.json) |
 | Recycle City | 228659 | [228659-recycle-city.json](./228659-recycle-city.json) |
 | Recycle Design | 195055 | [195055-recycle-design.json](./195055-recycle-design.json) |
@@ -7602,7 +7601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reversed Rebecca | 235682 | [235682-reversed-rebecca.json](./235682-reversed-rebecca.json) |
 | ReverseRoom | 238511 | [238511-reverseroom.json](./238511-reverseroom.json) |
 | ReversEstory | 149156 | [149156-reversestory.json](./149156-reversestory.json) |
-| Reversi | 17541 | [17541-reversi.json](./17541-reversi.json) |
 | Reversi | 18817 | [18817-reversi.json](./18817-reversi.json) |
 | Reversi | 230720 | [230720-reversi.json](./230720-reversi.json) |
 | Reversi | 288835 | [288835-reversi.json](./288835-reversi.json) |
@@ -8703,7 +8701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rimal Game | 290535 | [290535-rimal-game.json](./290535-rimal-game.json) |
 | Rimba: Keeper of Borneo | 431343 | [431343-rimba-keeper-of-borneo.json](./431343-rimba-keeper-of-borneo.json) |
 | Rime | 299319 | [299319-rime.json](./299319-rime.json) |
-| Rime Berta | 17616 | [17616-rime-berta.json](./17616-rime-berta.json) |
 | Rime's Quest | 293015 | [293015-rimes-quest.json](./293015-rimes-quest.json) |
 | Rimebeard | 153974 | [153974-rimebeard.json](./153974-rimebeard.json) |
 | Rimelands: Hammer of Thor | 123404 | [123404-rimelands-hammer-of-thor.json](./123404-rimelands-hammer-of-thor.json) |
@@ -11187,7 +11184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockmorse | 181367 | [181367-rockmorse.json](./181367-rockmorse.json) |
 | Rocko's Modern Life Slider | 312952 | [312952-rockos-modern-life-slider.json](./312952-rockos-modern-life-slider.json) |
 | Rocko's Modern Life: Match-Master | 273876 | [273876-rockos-modern-life-match-master.json](./273876-rockos-modern-life-match-master.json) |
-| Rocko's Quest | 17345 | [17345-rockos-quest.json](./17345-rockos-quest.json) |
 | Rocko's Quest | 72464 | [72464-rockos-quest.json](./72464-rockos-quest.json) |
 | Rockochet | 93905 | [93905-rockochet.json](./93905-rockochet.json) |
 | RockRobin | 57542 | [57542-rockrobin.json](./57542-rockrobin.json) |
@@ -11625,7 +11621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Shift | 139630 | [139630-rogue-shift.json](./139630-rogue-shift.json) |
 | Rogue Shift | 75367 | [75367-rogue-shift.json](./75367-rogue-shift.json) |
 | Rogue Ship | 231148 | [231148-rogue-ship.json](./231148-rogue-ship.json) |
-| Rogue Shooter: The FPS Roguelike | 17307 | [17307-rogue-shooter-the-fps-roguelike.json](./17307-rogue-shooter-the-fps-roguelike.json) |
 | Rogue Signal Protocol | 383894 | [383894-rogue-signal-protocol.json](./383894-rogue-signal-protocol.json) |
 | Rogue Singularity | 34048 | [34048-rogue-singularity.json](./34048-rogue-singularity.json) |
 | Rogue Skies | 366869 | [366869-rogue-skies.json](./366869-rogue-skies.json) |
@@ -12500,7 +12495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rookie Rook | 425439 | [425439-rookie-rook.json](./425439-rookie-rook.json) |
 | Rookie Table Tennis | 328445 | [328445-rookie-table-tennis.json](./328445-rookie-table-tennis.json) |
 | Rookie Tank | 116357 | [116357-rookie-tank.json](./116357-rookie-tank.json) |
-| Rooks Keep | 17373 | [17373-rooks-keep.json](./17373-rooks-keep.json) |
 | RookStar | 264220 | [264220-rookstar.json](./264220-rookstar.json) |
 | Rooky Moves | 208264 | [208264-rooky-moves.json](./208264-rooky-moves.json) |
 | Room | 276984 | [276984-room.json](./276984-room.json) |
@@ -12595,7 +12589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Room Zero | 424604 | [424604-room-zero.json](./424604-room-zero.json) |
 | Room Zoom: Race for Impact | 66540 | [66540-room-zoom-race-for-impact.json](./66540-room-zoom-race-for-impact.json) |
 | Room.txt | 408703 | [408703-room-txt.json](./408703-room-txt.json) |
-| Room13 | 17669 | [17669-room13.json](./17669-room13.json) |
 | Room231 | 297206 | [297206-room231.json](./297206-room231.json) |
 | Room2Room | 310814 | [310814-room2room.json](./310814-room2room.json) |
 | Room301 No.6 | 217749 | [217749-room301-no-6.json](./217749-room301-no-6.json) |
