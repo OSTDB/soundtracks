@@ -52,7 +52,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z-Collapse | 190464 | [190464-z-collapse.json](./190464-z-collapse.json) |
 | Z-Company | 147566 | [147566-z-company.json](./147566-z-company.json) |
 | Z-End | 74691 | [74691-z-end.json](./74691-z-end.json) |
-| Z-Exemplar | 26010 | [26010-z-exemplar.json](./26010-z-exemplar.json) |
 | Z-Factor | 305933 | [305933-z-factor.json](./305933-z-factor.json) |
 | Z-Grav: Clash | 263222 | [263222-z-grav-clash.json](./263222-z-grav-clash.json) |
 | Z-Lestial | 395894 | [395894-z-lestial.json](./395894-z-lestial.json) |
