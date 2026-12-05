@@ -881,6 +881,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maelstrom: Undertow Bundle | 167908 | [167908-maelstrom-undertow-bundle.json](./167908-maelstrom-undertow-bundle.json) |
 | Maenhir | 163885 | [163885-maenhir.json](./163885-maenhir.json) |
 | Maenovan | 168123 | [168123-maenovan.json](./168123-maenovan.json) |
+| Maere: When Lights Die | 430266 | [430266-maere-when-lights-die.json](./430266-maere-when-lights-die.json) |
 | Maerl Bay | 248578 | [248578-maerl-bay.json](./248578-maerl-bay.json) |
 | Maestia | 46948 | [46948-maestia.json](./46948-maestia.json) |
 | Maestria | 207841 | [207841-maestria.json](./207841-maestria.json) |
@@ -2660,6 +2661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mainichi | 144226 | [144226-mainichi.json](./144226-mainichi.json) |
 | Mainichi Danjo Irekawari Seikatsu?! My Body Your Body | 312483 | [312483-mainichi-danjo-irekawari-seikatsu-my-body-your-body.json](./312483-mainichi-danjo-irekawari-seikatsu-my-body-your-body.json) |
 | Mainichi ga Ecchi | 356055 | [356055-mainichi-ga-ecchi.json](./356055-mainichi-ga-ecchi.json) |
+| Mainichi ga Harem Sugite Ore ha Yome wo Kimerarenai! | 430345 | [430345-mainichi-ga-harem-sugite-ore-ha-yome-wo-kimerarenai.json](./430345-mainichi-ga-harem-sugite-ore-ha-yome-wo-kimerarenai.json) |
 | Mainichi Issho | 72566 | [72566-mainichi-issho.json](./72566-mainichi-issho.json) |
 | Mainichi Issho Portable | 246065 | [246065-mainichi-issho-portable.json](./246065-mainichi-issho-portable.json) |
 | Mainichi Kedamono!! Love Ero Momoiro School Life | 77925 | [77925-mainichi-kedamono-love-ero-momoiro-school-life.json](./77925-mainichi-kedamono-love-ero-momoiro-school-life.json) |
@@ -2774,6 +2776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Majo'ou | 218950 | [218950-majoou.json](./218950-majoou.json) |
 | Majodou: Ano Chirigiwa no Utsukushisa | 70695 | [70695-majodou-ano-chirigiwa-no-utsukushisa.json](./70695-majodou-ano-chirigiwa-no-utsukushisa.json) |
 | Majogami | 354209 | [354209-majogami.json](./354209-majogami.json) |
+| Majokko a la Mode | 430068 | [430068-majokko-a-la-mode.json](./430068-majokko-a-la-mode.json) |
 | Majokko Cream-Chan Gokko Series 1: Wan Nyon Idol Gakuen | 49702 | [49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json](./49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json) |
 | Majokko Cream-Chan Gokko Series 2: Kisekae Angel | 49701 | [49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json](./49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json) |
 | Majokko Daisakusen: Little Witching Mischiefs | 122570 | [122570-majokko-daisakusen-little-witching-mischiefs.json](./122570-majokko-daisakusen-little-witching-mischiefs.json) |
@@ -6113,6 +6116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Masters '98: Harukanaru Augusta | 47744 | [47744-masters-98-harukanaru-augusta.json](./47744-masters-98-harukanaru-augusta.json) |
 | Masters & Heroes | 225586 | [225586-masters-and-heroes.json](./225586-masters-and-heroes.json) |
 | Masters Bowling HD | 339053 | [339053-masters-bowling-hd.json](./339053-masters-bowling-hd.json) |
+| Masters League | 430288 | [430288-masters-league.json](./430288-masters-league.json) |
 | Masters of Albion | 314272 | [314272-masters-of-albion.json](./314272-masters-of-albion.json) |
 | Masters of Anima | 28286 | [28286-masters-of-anima.json](./28286-masters-of-anima.json) |
 | Masters of Cards | 322585 | [322585-masters-of-cards.json](./322585-masters-of-cards.json) |
@@ -20269,6 +20273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moshi Play | 381913 | [381913-moshi-play.json](./381913-moshi-play.json) |
 | Moshi, Kono Sekai ni Kami-sama ga Iru to Suru Naraba. | 131914 | [131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json](./131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json) |
 | Moshikashite? Obake no Shatekiya | 148186 | [148186-moshikashite-obake-no-shatekiya.json](./148186-moshikashite-obake-no-shatekiya.json) |
+| Moshimo Kioku wo Ushinatte Ijigen he Tobasaretemo | 430349 | [430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json](./430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json) |
 | Moshinken Monogatari | 410898 | [410898-moshinken-monogatari.json](./410898-moshinken-monogatari.json) |
 | Moshling Boshling | 395530 | [395530-moshling-boshling.json](./395530-moshling-boshling.json) |
 | Moshling Rescue! | 395487 | [395487-moshling-rescue.json](./395487-moshling-rescue.json) |
@@ -25710,6 +25715,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mythstal: Shadow of the Sun | 268996 | [268996-mythstal-shadow-of-the-sun.json](./268996-mythstal-shadow-of-the-sun.json) |
 | Mythterra | 411538 | [411538-mythterra.json](./411538-mythterra.json) |
 | Mythvale | 419967 | [419967-mythvale.json](./419967-mythvale.json) |
+| Mythwake | 429998 | [429998-mythwake.json](./429998-mythwake.json) |
 | MythWalker | 322747 | [322747-mythwalker.json](./322747-mythwalker.json) |
 | MythWars & Puzzles | 277556 | [277556-mythwars-and-puzzles.json](./277556-mythwars-and-puzzles.json) |
 | Mythwrecked: Ambrosia Island | 223097 | [223097-mythwrecked-ambrosia-island.json](./223097-mythwrecked-ambrosia-island.json) |
