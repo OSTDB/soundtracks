@@ -2777,6 +2777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Majokko Cream-Chan Gokko Series 1: Wan Nyon Idol Gakuen | 49702 | [49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json](./49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json) |
 | Majokko Cream-Chan Gokko Series 2: Kisekae Angel | 49701 | [49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json](./49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json) |
 | Majokko Daisakusen: Little Witching Mischiefs | 122570 | [122570-majokko-daisakusen-little-witching-mischiefs.json](./122570-majokko-daisakusen-little-witching-mischiefs.json) |
+| Majokko Paradise | 430646 | [430646-majokko-paradise.json](./430646-majokko-paradise.json) |
 | Majoneko | 252398 | [252398-majoneko.json](./252398-majoneko.json) |
 | Majong | 138732 | [138732-majong.json](./138732-majong.json) |
 | Majong | 195047 | [195047-majong.json](./195047-majong.json) |
