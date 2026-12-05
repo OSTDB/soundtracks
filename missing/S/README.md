@@ -2114,6 +2114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sanrio Timenet World | 302682 | [302682-sanrio-timenet-world.json](./302682-sanrio-timenet-world.json) |
 | Sanrio TimeNet: Kako-hen | 97415 | [97415-sanrio-timenet-kako-hen.json](./97415-sanrio-timenet-kako-hen.json) |
 | Sanrio TimeNet: Mirai-hen | 229080 | [229080-sanrio-timenet-mirai-hen.json](./229080-sanrio-timenet-mirai-hen.json) |
+| Sanrio Tiny Park | 418970 | [418970-sanrio-tiny-park.json](./418970-sanrio-tiny-park.json) |
 | Sanrio Uranai Party | 97414 | [97414-sanrio-uranai-party.json](./97414-sanrio-uranai-party.json) |
 | Sanrio World Smash Ball! | 3692 | [3692-sanrio-world-smash-ball.json](./3692-sanrio-world-smash-ball.json) |
 | Sanrio World: Kero Kero Keroppi no Bouken Nikki | 37964 | [37964-sanrio-world-kero-kero-keroppi-no-bouken-nikki.json](./37964-sanrio-world-kero-kero-keroppi-no-bouken-nikki.json) |
@@ -13909,6 +13910,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skade | 258975 | [258975-skade.json](./258975-skade.json) |
 | Skader | 224626 | [224626-skader.json](./224626-skader.json) |
 | Skadonk Showdown | 74718 | [74718-skadonk-showdown.json](./74718-skadonk-showdown.json) |
+| Skærmtrolden Hugo | 418662 | [418662-sk-rmtrolden-hugo.json](./418662-sk-rmtrolden-hugo.json) |
 | Skala | 217395 | [217395-skala.json](./217395-skala.json) |
 | Skald: Against the Black Priory | 125250 | [125250-skald-against-the-black-priory.json](./125250-skald-against-the-black-priory.json) |
 | Skald: Against the Black Priory - Deluxe Edition | 380152 | [380152-skald-against-the-black-priory-deluxe-edition.json](./380152-skald-against-the-black-priory-deluxe-edition.json) |
@@ -17402,6 +17404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snake Pit | 188996 | [188996-snake-pit.json](./188996-snake-pit.json) |
 | Snake Pit | 24011 | [24011-snake-pit.json](./24011-snake-pit.json) |
 | Snake Pit | 415634 | [415634-snake-pit.json](./415634-snake-pit.json) |
+| Snake Plissken | 418985 | [418985-snake-plissken.json](./418985-snake-plissken.json) |
 | Snake Plissken's Escape | 67295 | [67295-snake-plisskens-escape.json](./67295-snake-plisskens-escape.json) |
 | Snake Princess | 350536 | [350536-snake-princess.json](./350536-snake-princess.json) |
 | Snake Puzzle: Slither to Eat | 397970 | [397970-snake-puzzle-slither-to-eat.json](./397970-snake-puzzle-slither-to-eat.json) |
@@ -17931,6 +17934,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snooker Loopy Pro | 159646 | [159646-snooker-loopy-pro.json](./159646-snooker-loopy-pro.json) |
 | Snooker Nation Championship | 33123 | [33123-snooker-nation-championship.json](./33123-snooker-nation-championship.json) |
 | Snooker Stars | 121613 | [121613-snooker-stars.json](./121613-snooker-stars.json) |
+| SnookerSim | 418706 | [418706-snookersim.json](./418706-snookersim.json) |
 | SnookerWorld | 31475 | [31475-snookerworld.json](./31475-snookerworld.json) |
 | Snookicker | 224190 | [224190-snookicker.json](./224190-snookicker.json) |
 | Snoop Dogg Boxing | 224503 | [224503-snoop-dogg-boxing.json](./224503-snoop-dogg-boxing.json) |
@@ -23237,6 +23241,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Quest III: The Pirates Of Pestulon | 30 | [30-space-quest-iii-the-pirates-of-pestulon.json](./30-space-quest-iii-the-pirates-of-pestulon.json) |
 | Space Quest V: The Next Mutation | 32 | [32-space-quest-v-the-next-mutation.json](./32-space-quest-v-the-next-mutation.json) |
 | Space Quest: 2099 | 179814 | [179814-space-quest-2099.json](./179814-space-quest-2099.json) |
+| Space Quest: Chapter I - The Sarien Encounter | 418925 | [418925-space-quest-chapter-i-the-sarien-encounter.json](./418925-space-quest-chapter-i-the-sarien-encounter.json) |
 | Space Quest: Collector's Edition | 213260 | [213260-space-quest-collectors-edition.json](./213260-space-quest-collectors-edition.json) |
 | Space Quest: Incinerations | 265067 | [265067-space-quest-incinerations.json](./265067-space-quest-incinerations.json) |
 | Space Quest: The Lost Chapter | 349896 | [349896-space-quest-the-lost-chapter.json](./349896-space-quest-the-lost-chapter.json) |
@@ -23992,6 +23997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sparkball | 152427 | [152427-sparkball.json](./152427-sparkball.json) |
 | SparkBlast | 301507 | [301507-sparkblast.json](./301507-sparkblast.json) |
 | SparkChess | 110728 | [110728-sparkchess.json](./110728-sparkchess.json) |
+| Sparkdrummer's Challenge: Rescue at AtariAge | 418956 | [418956-sparkdrummers-challenge-rescue-at-atariage.json](./418956-sparkdrummers-challenge-rescue-at-atariage.json) |
 | Sparked | 382199 | [382199-sparked.json](./382199-sparked.json) |
 | SparkFyre | 373478 | [373478-sparkfyre.json](./373478-sparkfyre.json) |
 | Sparkhunt | 270153 | [270153-sparkhunt.json](./270153-sparkhunt.json) |
