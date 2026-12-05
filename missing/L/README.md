@@ -7997,6 +7997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lofi Witch Hatch | 407096 | [407096-lofi-witch-hatch.json](./407096-lofi-witch-hatch.json) |
 | Lofi Witch Hatch: Deluxe Edition | 409972 | [409972-lofi-witch-hatch-deluxe-edition.json](./409972-lofi-witch-hatch-deluxe-edition.json) |
 | Lofi: A Year to Fulfill my Dream.mp3 | 214260 | [214260-lofi-a-year-to-fulfill-my-dream-mp3.json](./214260-lofi-a-year-to-fulfill-my-dream-mp3.json) |
+| lofi.town | 430058 | [430058-lofi-town.json](./430058-lofi-town.json) |
 | LofiDrop | 427283 | [427283-lofidrop.json](./427283-lofidrop.json) |
 | Lofirunner | 332844 | [332844-lofirunner.json](./332844-lofirunner.json) |
 | Lofsöng | 399232 | [399232-lofsong.json](./399232-lofsong.json) |
