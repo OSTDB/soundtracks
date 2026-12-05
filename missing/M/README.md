@@ -2437,6 +2437,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahoromatic: Moetto! Kira Kira Maid-san | 72579 | [72579-mahoromatic-moetto-kira-kira-maid-san.json](./72579-mahoromatic-moetto-kira-kira-maid-san.json) |
 | Mahou Arms | 96114 | [96114-mahou-arms.json](./96114-mahou-arms.json) |
 | Mahou City | 268524 | [268524-mahou-city.json](./268524-mahou-city.json) |
+| Mahou Collection | 417736 | [417736-mahou-collection.json](./417736-mahou-collection.json) |
 | Mahou Gakuen Lunar! | 13906 | [13906-mahou-gakuen-lunar.json](./13906-mahou-gakuen-lunar.json) |
 | Mahou Kishi Rayearth 2nd: The Missing Colors | 105046 | [105046-mahou-kishi-rayearth-2nd-the-missing-colors.json](./105046-mahou-kishi-rayearth-2nd-the-missing-colors.json) |
 | Mahou Mating | 128014 | [128014-mahou-mating.json](./128014-mahou-mating.json) |
@@ -3586,6 +3587,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manhunt | 1971 | [1971-manhunt.json](./1971-manhunt.json) |
 | Manhunt 2 | 1972 | [1972-manhunt-2.json](./1972-manhunt-2.json) |
 | Manhunt 2: Uncut Version | 138336 | [138336-manhunt-2-uncut-version.json](./138336-manhunt-2-uncut-version.json) |
+| Manhunt: The Final Cut Remastered | 415930 | [415930-manhunt-the-final-cut-remastered.json](./415930-manhunt-the-final-cut-remastered.json) |
 | Manhunt: The Hunt Begins | 419872 | [419872-manhunt-the-hunt-begins.json](./419872-manhunt-the-hunt-begins.json) |
 | Manhunter | 17415 | [17415-manhunter.json](./17415-manhunter.json) |
 | Manhunter | 360618 | [360618-manhunter.json](./360618-manhunter.json) |
@@ -4619,6 +4621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Kart Wii: CTGP Revolution | 145732 | [145732-mario-kart-wii-ctgp-revolution.json](./145732-mario-kart-wii-ctgp-revolution.json) |
 | Mario Kart Wiicompiled | 421526 | [421526-mario-kart-wiicompiled.json](./421526-mario-kart-wiicompiled.json) |
 | Mario Kart World | 338067 | [338067-mario-kart-world.json](./338067-mario-kart-world.json) |
+| Mario Kart World: Update 1.8.0 | 417854 | [417854-mario-kart-world-update-1-8-0.json](./417854-mario-kart-world-update-1-8-0.json) |
 | Mario Kart XXL | 146289 | [146289-mario-kart-xxl.json](./146289-mario-kart-xxl.json) |
 | Mario Kart Zero | 231822 | [231822-mario-kart-zero.json](./231822-mario-kart-zero.json) |
 | Mario Kart: Blazing Wheels | 174622 | [174622-mario-kart-blazing-wheels.json](./174622-mario-kart-blazing-wheels.json) |
@@ -20292,6 +20295,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moshi Play | 381913 | [381913-moshi-play.json](./381913-moshi-play.json) |
 | Moshi, Kono Sekai ni Kami-sama ga Iru to Suru Naraba. | 131914 | [131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json](./131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json) |
 | Moshikashite? Obake no Shatekiya | 148186 | [148186-moshikashite-obake-no-shatekiya.json](./148186-moshikashite-obake-no-shatekiya.json) |
+| Moshimo Collection | 416438 | [416438-moshimo-collection.json](./416438-moshimo-collection.json) |
+| Moshimo Collection 2 | 416560 | [416560-moshimo-collection-2.json](./416560-moshimo-collection-2.json) |
+| Moshimo Collection 3 | 416740 | [416740-moshimo-collection-3.json](./416740-moshimo-collection-3.json) |
+| Moshimo Collection 4 | 416945 | [416945-moshimo-collection-4.json](./416945-moshimo-collection-4.json) |
+| Moshimo Collection 5 | 417251 | [417251-moshimo-collection-5.json](./417251-moshimo-collection-5.json) |
+| Moshimo Collection 6 | 417420 | [417420-moshimo-collection-6.json](./417420-moshimo-collection-6.json) |
+| Moshimo Collection 7 | 417549 | [417549-moshimo-collection-7.json](./417549-moshimo-collection-7.json) |
 | Moshimo Collection 9 | 418625 | [418625-moshimo-collection-9.json](./418625-moshimo-collection-9.json) |
 | Moshimo Kioku wo Ushinatte Ijigen he Tobasaretemo | 430349 | [430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json](./430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json) |
 | Moshimo Tremors Dattara | 422020 | [422020-moshimo-tremors-dattara.json](./422020-moshimo-tremors-dattara.json) |
@@ -20758,6 +20768,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Motorbike Simulator MX Driving | 312446 | [312446-motorbike-simulator-mx-driving.json](./312446-motorbike-simulator-mx-driving.json) |
 | Motorbike Traffic Splash | 190258 | [190258-motorbike-traffic-splash.json](./190258-motorbike-traffic-splash.json) |
 | Motorbike Video Puzzle | 368384 | [368384-motorbike-video-puzzle.json](./368384-motorbike-video-puzzle.json) |
+| Motorbike vs. Police | 416343 | [416343-motorbike-vs-police.json](./416343-motorbike-vs-police.json) |
 | Motorbikes Pro 2025 | 328737 | [328737-motorbikes-pro-2025.json](./328737-motorbikes-pro-2025.json) |
 | Motorbikes Pro 2025: Discovery Edition | 399822 | [399822-motorbikes-pro-2025-discovery-edition.json](./399822-motorbikes-pro-2025-discovery-edition.json) |
 | Motorbikes Pro 2025: Prime Edition | 404281 | [404281-motorbikes-pro-2025-prime-edition.json](./404281-motorbikes-pro-2025-prime-edition.json) |
