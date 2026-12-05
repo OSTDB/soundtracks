@@ -9254,6 +9254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk | 16458 | [16458-risk.json](./16458-risk.json) |
 | Risk | 201906 | [201906-risk.json](./201906-risk.json) |
 | Risk | 273189 | [273189-risk.json](./273189-risk.json) |
+| Risk | 418993 | [418993-risk.json](./418993-risk.json) |
 | Risk | 81575 | [81575-risk.json](./81575-risk.json) |
 | Risk | 82434 | [82434-risk.json](./82434-risk.json) |
 | Risk & Riches | 333646 | [333646-risk-and-riches.json](./333646-risk-and-riches.json) |
