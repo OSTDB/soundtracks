@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T03:05:56.962Z",
-  "total_soundtracks": 4034,
+  "generated_at": "2026-12-05T03:35:56.298Z",
+  "total_soundtracks": 4035,
   "games": [
     {
       "igdb_id": 292844,
@@ -37245,6 +37245,20 @@
         {
           "album_name": "Servant of the Lake (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5SHB4Wm4fcdAFT2BWGldim",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 26160,
+      "game_name": "Sethian",
+      "game_url": "https://ostdb.net/games/sethian",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732f3b92ace3e9e5ad9e1409d0",
+      "albums": [
+        {
+          "album_name": "Sethian Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/04grGqtWFsgKzcfZ2rAWh3",
           "apple_music_url": "",
           "album_link_url": ""
         }
