@@ -2601,6 +2601,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kid Icarus: Infinite Underworld | 379930 | [379930-kid-icarus-infinite-underworld.json](./379930-kid-icarus-infinite-underworld.json) |
 | Kid Icarus: Of Myths and Monsters | 3664 | [3664-kid-icarus-of-myths-and-monsters.json](./3664-kid-icarus-of-myths-and-monsters.json) |
 | Kid Icarus: Uprising | 3665 | [3665-kid-icarus-uprising.json](./3665-kid-icarus-uprising.json) |
+| Kid Icarus: Uprising - PC | 431983 | [431983-kid-icarus-uprising-pc.json](./431983-kid-icarus-uprising-pc.json) |
 | Kid Kharagma | 344323 | [344323-kid-kharagma.json](./344323-kid-kharagma.json) |
 | Kid Kirby | 176042 | [176042-kid-kirby.json](./176042-kid-kirby.json) |
 | Kid Kirby Recreated | 417293 | [417293-kid-kirby-recreated.json](./417293-kid-kirby-recreated.json) |
