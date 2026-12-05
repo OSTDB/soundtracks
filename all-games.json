@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T10:25:54.291Z",
-  "total_soundtracks": 4039,
+  "generated_at": "2026-12-05T11:15:54.289Z",
+  "total_soundtracks": 4040,
   "games": [
     {
       "igdb_id": 292844,
@@ -19272,6 +19272,20 @@
           "album_name": "Hades II (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57mGfvVFvAuGhzS1RlNzvm",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 17921,
+      "game_name": "Hail to the King: Deathbat",
+      "game_url": "https://ostdb.net/games/hail-to-the-king-deathbat",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bb3b10ab9c78f1614a207298",
+      "albums": [
+        {
+          "album_name": "Hail to the King: Deathbat (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Qm2vu5VZp2MKLb6yTxSgT",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
