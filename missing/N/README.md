@@ -740,6 +740,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naruto Quick Teleport | 304953 | [304953-naruto-quick-teleport.json](./304953-naruto-quick-teleport.json) |
 | Naruto RPG 2: Chidori vs. Rasengan | 21373 | [21373-naruto-rpg-2-chidori-vs-rasengan.json](./21373-naruto-rpg-2-chidori-vs-rasengan.json) |
 | Naruto RPG: Uketsugareshi Hi no Ishi | 49751 | [49751-naruto-rpg-uketsugareshi-hi-no-ishi.json](./49751-naruto-rpg-uketsugareshi-hi-no-ishi.json) |
+| Naruto Senki | 431531 | [431531-naruto-senki.json](./431531-naruto-senki.json) |
 | Naruto Shinobi Breakdown | 243415 | [243415-naruto-shinobi-breakdown.json](./243415-naruto-shinobi-breakdown.json) |
 | Naruto Shippuden 3D: The New Era | 6847 | [6847-naruto-shippuden-3d-the-new-era.json](./6847-naruto-shippuden-3d-the-new-era.json) |
 | Naruto Shippuden: Clash of Ninja Revolution 3 | 19656 | [19656-naruto-shippuden-clash-of-ninja-revolution-3.json](./19656-naruto-shippuden-clash-of-ninja-revolution-3.json) |
@@ -974,6 +975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nasty Nines | 103843 | [103843-nasty-nines.json](./103843-nasty-nines.json) |
 | Nasty Rogue | 127573 | [127573-nasty-rogue.json](./127573-nasty-rogue.json) |
 | Nasty Rogue 2 | 264695 | [264695-nasty-rogue-2.json](./264695-nasty-rogue-2.json) |
+| Nasty Sniper | 431526 | [431526-nasty-sniper.json](./431526-nasty-sniper.json) |
 | Nasty Zombies | 290063 | [290063-nasty-zombies.json](./290063-nasty-zombies.json) |
 | Nasu Pinball | 225438 | [225438-nasu-pinball.json](./225438-nasu-pinball.json) |
 | Nasu Plus | 227597 | [227597-nasu-plus.json](./227597-nasu-plus.json) |
@@ -4013,6 +4015,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newgrounds Rumble | 92467 | [92467-newgrounds-rumble.json](./92467-newgrounds-rumble.json) |
 | NewHrdGame | 367715 | [367715-newhrdgame.json](./367715-newhrdgame.json) |
 | Newly Wed AV Debut - Cuckoldry Honeymoon- | 279449 | [279449-newly-wed-av-debut-cuckoldry-honeymoon.json](./279449-newly-wed-av-debut-cuckoldry-honeymoon.json) |
+| Newly Weds | 431390 | [431390-newly-weds.json](./431390-newly-weds.json) |
 | Newly-wedded Woman Stealing Life | 279603 | [279603-newly-wedded-woman-stealing-life.json](./279603-newly-wedded-woman-stealing-life.json) |
 | Newlywed Happy Couple Family | 296751 | [296751-newlywed-happy-couple-family.json](./296751-newlywed-happy-couple-family.json) |
 | Newman/Haas IndyCar featuring Nigel Mansell | 22841 | [22841-newman-haas-indycar-featuring-nigel-mansell.json](./22841-newman-haas-indycar-featuring-nigel-mansell.json) |
@@ -4627,6 +4630,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nickelodeon Splat Pack | 368169 | [368169-nickelodeon-splat-pack.json](./368169-nickelodeon-splat-pack.json) |
 | Nickelodeon Toon Twister 3D | 61204 | [61204-nickelodeon-toon-twister-3d.json](./61204-nickelodeon-toon-twister-3d.json) |
 | Nickelodeon: All-Star Brawl 2 - Rocksteady Brawl Pack | 308825 | [308825-nickelodeon-all-star-brawl-2-rocksteady-brawl-pack.json](./308825-nickelodeon-all-star-brawl-2-rocksteady-brawl-pack.json) |
+| Nickelodeon: Power Packed | 431543 | [431543-nickelodeon-power-packed.json](./431543-nickelodeon-power-packed.json) |
 | Nicki Minaj: The Empire | 266546 | [266546-nicki-minaj-the-empire.json](./266546-nicki-minaj-the-empire.json) |
 | NickProject | 88142 | [88142-nickproject.json](./88142-nickproject.json) |
 | Nicktoons | 220098 | [220098-nicktoons.json](./220098-nicktoons.json) |
