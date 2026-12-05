@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,042" src="https://img.shields.io/badge/soundtracks-4%2C042-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,559" src="https://img.shields.io/badge/games-3%2C559-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 368,964" src="https://img.shields.io/badge/missing-368%2C964-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,462" src="https://img.shields.io/badge/missing-369%2C462-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-collider"><img src="https://i.scdn.co/image/ab67616d0000b273e6d7c5c55684b328395ecbda" width="120" height="120" alt="" /></a><br /><sub><b>The Collider</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crystal-catacombs"><img src="https://i.scdn.co/image/ab67616d0000b273d7f542e987adf6767d44f48b" width="120" height="120" alt="" /></a><br /><sub><b>Crystal Catacombs</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hail-to-the-king-deathbat"><img src="https://i.scdn.co/image/ab67616d0000b273bb3b10ab9c78f1614a207298" width="120" height="120" alt="" /></a><br /><sub><b>Hail to the King: Deathbat</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lumini"><img src="https://i.scdn.co/image/ab67616d0000b273e8bdd5ce8c22fbbe1ceb51d7" width="120" height="120" alt="" /></a><br /><sub><b>Lumini</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-wild-eternal"><img src="https://i.scdn.co/image/ab67616d0000b273dff3f2ce1f5f90d34ad41376" width="120" height="120" alt="" /></a><br /><sub><b>The Wild Eternal</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arrow-heads"><img src="https://i.scdn.co/image/ab67616d0000b2734c91d2e828f812d4d7297e0b" width="120" height="120" alt="" /></a><br /><sub><b>Arrow Heads</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/z-exemplar"><img src="https://i.scdn.co/image/ab67616d0000b2737ce023399f3cbbc171c73eea" width="120" height="120" alt="" /></a><br /><sub><b>Z-Exemplar</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sethian"><img src="https://i.scdn.co/image/ab67616d0000b2732f3b92ace3e9e5ad9e1409d0" width="120" height="120" alt="" /></a><br /><sub><b>Sethian</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/snow-fortress"><img src="https://i.scdn.co/image/ab67616d0000b27365bf1c3ae0c7a8dc16401999" width="120" height="120" alt="" /></a><br /><sub><b>Snow Fortress</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/high-noon-revolver"><img src="https://i.scdn.co/image/ab67616d0000b27317b88f28a92ed043aa7bb500" width="120" height="120" alt="" /></a><br /><sub><b>High Noon Revolver</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dye"><img src="https://i.scdn.co/image/ab67616d0000b273a10c71d651508667a2b6091d" width="120" height="120" alt="" /></a><br /><sub><b>Dye</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/planetoid-pioneers"><img src="https://i.scdn.co/image/ab67616d0000b273957206fa6efc105b73bdda2b" width="120" height="120" alt="" /></a><br /><sub><b>Planetoid Pioneers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lily-of-the-valley"><img src="https://i.scdn.co/image/ab67616d0000b2736624a15e4de363a16391cf16" width="120" height="120" alt="" /></a><br /><sub><b>Lily of the Valley</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nightmare-boy"><img src="https://i.scdn.co/image/ab67616d0000b27391215528139b154541d3f756" width="120" height="120" alt="" /></a><br /><sub><b>Nightmare Boy</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cthon"><img src="https://i.scdn.co/image/ab67616d0000b273ef3ac94011cb5f1e567e3649" width="120" height="120" alt="" /></a><br /><sub><b>Cthon</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blind-love"><img src="https://i.scdn.co/image/ab67616d0000b273ce76ecc1403f2501d7865956" width="120" height="120" alt="" /></a><br /><sub><b>Blind Love</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bedfellows-frenzy"><img src="https://i.scdn.co/image/ab67616d0000b2733b1dd022f75c808a74b8e5aa" width="120" height="120" alt="" /></a><br /><sub><b>Bedfellows Frenzy</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (368,964 games).
+More in **[missing/](missing/README.md)** (369,462 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,042 soundtracks &middot; last updated 2026-12-05T12:15:54.491Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,042 soundtracks &middot; last updated 2026-12-05T12:41:06.889Z</sub>
