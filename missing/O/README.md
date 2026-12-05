@@ -1454,7 +1454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oiia | 371196 | [371196-oiia.json](./371196-oiia.json) |
 | Oiia The Game | 346198 | [346198-oiia-the-game.json](./346198-oiia-the-game.json) |
 | Oiiai Typing Challenge | 401899 | [401899-oiiai-typing-challenge.json](./401899-oiiai-typing-challenge.json) |
-| Oik | 27338 | [27338-oik.json](./27338-oik.json) |
 | Oik 3D | 139619 | [139619-oik-3d.json](./139619-oik-3d.json) |
 | Oik 5: DLC | 171626 | [171626-oik-5-dlc.json](./171626-oik-5-dlc.json) |
 | Oik Memory 3 | 114976 | [114976-oik-memory-3.json](./114976-oik-memory-3.json) |
@@ -6466,7 +6465,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overkill Apache | 416877 | [416877-overkill-apache.json](./416877-overkill-apache.json) |
 | Overkill Mafia | 22138 | [22138-overkill-mafia.json](./22138-overkill-mafia.json) |
 | Overkill Squad | 374932 | [374932-overkill-squad.json](./374932-overkill-squad.json) |
-| Overkill VR | 25946 | [25946-overkill-vr.json](./25946-overkill-vr.json) |
 | Overkill's The Walking Dead | 7631 | [7631-overkills-the-walking-dead.json](./7631-overkills-the-walking-dead.json) |
 | Overkings | 218398 | [218398-overkings.json](./218398-overkings.json) |
 | Overknight Dungeon | 223980 | [223980-overknight-dungeon.json](./223980-overknight-dungeon.json) |
