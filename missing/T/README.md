@@ -19095,6 +19095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Simpsons Arcade Game | 2826 | [2826-the-simpsons-arcade-game.json](./2826-the-simpsons-arcade-game.json) |
 | The Simpsons Bart-Shooter | 365246 | [365246-the-simpsons-bart-shooter.json](./365246-the-simpsons-bart-shooter.json) |
 | The Simpsons Bowling | 39415 | [39415-the-simpsons-bowling.json](./39415-the-simpsons-bowling.json) |
+| The Simpsons Don’t Drop That Donut!!! | 425632 | [425632-the-simpsons-don-t-drop-that-donut.json](./425632-the-simpsons-don-t-drop-that-donut.json) |
 | The Simpsons Game | 259329 | [259329-the-simpsons-game.json](./259329-the-simpsons-game.json) |
 | The Simpsons Game | 259330 | [259330-the-simpsons-game.json](./259330-the-simpsons-game.json) |
 | The Simpsons Game | 259331 | [259331-the-simpsons-game.json](./259331-the-simpsons-game.json) |
@@ -19104,6 +19105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Simpsons Pacman | 334956 | [334956-the-simpsons-pacman.json](./334956-the-simpsons-pacman.json) |
 | The Simpsons Skateboarding | 2843 | [2843-the-simpsons-skateboarding.json](./2843-the-simpsons-skateboarding.json) |
 | The Simpsons Trivia | 221270 | [221270-the-simpsons-trivia.json](./221270-the-simpsons-trivia.json) |
+| The Simpsons: Ballon Invasion | 425634 | [425634-the-simpsons-ballon-invasion.json](./425634-the-simpsons-ballon-invasion.json) |
 | The Simpsons: Bart & the Beanstalk | 2837 | [2837-the-simpsons-bart-and-the-beanstalk.json](./2837-the-simpsons-bart-and-the-beanstalk.json) |
 | The Simpsons: Bart vs. The Juggernauts | 2831 | [2831-the-simpsons-bart-vs-the-juggernauts.json](./2831-the-simpsons-bart-vs-the-juggernauts.json) |
 | The Simpsons: Bart vs. The Space Mutants | 218327 | [218327-the-simpsons-bart-vs-the-space-mutants.json](./218327-the-simpsons-bart-vs-the-space-mutants.json) |
@@ -28211,6 +28213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Todo Ryunosuke Tantei Nikki: Ogon no Rashinban | 386389 | [386389-todo-ryunosuke-tantei-nikki-ogon-no-rashinban.json](./386389-todo-ryunosuke-tantei-nikki-ogon-no-rashinban.json) |
 | Todo Ryuunosuke Tantei Nikki: Kohaku-iro no Yuigon | 281257 | [281257-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json](./281257-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json) |
 | Todo Ryuunosuke Tantei Nikki: Kohaku-iro no Yuigon | 65304 | [65304-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json](./65304-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json) |
+| Todo Ryuunosuke Tantei Nikki: Kohakuiro no Yuigon | 425494 | [425494-todo-ryuunosuke-tantei-nikki-kohakuiro-no-yuigon.json](./425494-todo-ryuunosuke-tantei-nikki-kohakuiro-no-yuigon.json) |
 | Todomiro | 288594 | [288594-todomiro.json](./288594-todomiro.json) |
 | Todos Contra Tcheco | 321780 | [321780-todos-contra-tcheco.json](./321780-todos-contra-tcheco.json) |
 | Toe II Toe | 235097 | [235097-toe-ii-toe.json](./235097-toe-ii-toe.json) |
@@ -29513,6 +29516,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toon Shooters the Freelancers | 57193 | [57193-toon-shooters-the-freelancers.json](./57193-toon-shooters-the-freelancers.json) |
 | Toon Siege | 348038 | [348038-toon-siege.json](./348038-toon-siege.json) |
 | Toon Skate: True Freedom Racing | 232577 | [232577-toon-skate-true-freedom-racing.json](./232577-toon-skate-true-freedom-racing.json) |
+| Toon Sniper | 425642 | [425642-toon-sniper.json](./425642-toon-sniper.json) |
 | Toon Tanks | 84947 | [84947-toon-tanks.json](./84947-toon-tanks.json) |
 | Toon Tastic | 359205 | [359205-toon-tastic.json](./359205-toon-tastic.json) |
 | Toon TD | 394079 | [394079-toon-td.json](./394079-toon-td.json) |
@@ -31844,6 +31848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Story Racer / Toy Story 2: Woody and Buzz Bundle | 424421 | [424421-toy-story-racer-toy-story-2-woody-and-buzz-bundle.json](./424421-toy-story-racer-toy-story-2-woody-and-buzz-bundle.json) |
 | Toy Story Survivor | 231890 | [231890-toy-story-survivor.json](./231890-toy-story-survivor.json) |
 | Toy Story Tamagotchi | 230076 | [230076-toy-story-tamagotchi.json](./230076-toy-story-tamagotchi.json) |
+| Toy Story Truck | 425589 | [425589-toy-story-truck.json](./425589-toy-story-truck.json) |
 | Toy Story: Free! Interactive DVD-ROM | 325573 | [325573-toy-story-free-interactive-dvd-rom.json](./325573-toy-story-free-interactive-dvd-rom.json) |
 | Toy Story: Retro Roundup! | 404006 | [404006-toy-story-retro-roundup.json](./404006-toy-story-retro-roundup.json) |
 | Toy Story: Retro Roundup! + Toy Story 3: Complete Edition Double Pack | 404114 | [404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json](./404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json) |
@@ -37275,6 +37280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TTPP | 274926 | [274926-ttpp.json](./274926-ttpp.json) |
 | TTT Classic | 374211 | [374211-ttt-classic.json](./374211-ttt-classic.json) |
 | TTT: The Torrential Turnabout | 306621 | [306621-ttt-the-torrential-turnabout.json](./306621-ttt-the-torrential-turnabout.json) |
+| TTT2 Recomp | 425614 | [425614-ttt2-recomp.json](./425614-ttt2-recomp.json) |
 | TTV!Zone Collection 1 | 315171 | [315171-ttv-zone-collection-1.json](./315171-ttv-zone-collection-1.json) |
 | TTV4 | 206865 | [206865-ttv4.json](./206865-ttv4.json) |
 | Tu cara me suena: El videojuego | 332817 | [332817-tu-cara-me-suena-el-videojuego.json](./332817-tu-cara-me-suena-el-videojuego.json) |
