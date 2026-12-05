@@ -217,6 +217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babies vs. Monsters | 304174 | [304174-babies-vs-monsters.json](./304174-babies-vs-monsters.json) |
 | Babitonga: Puzzle Attack | 432318 | [432318-babitonga-puzzle-attack.json](./432318-babitonga-puzzle-attack.json) |
 | Babka | 343254 | [343254-babka.json](./343254-babka.json) |
+| Babka-Terror | 432032 | [432032-babka-terror.json](./432032-babka-terror.json) |
 | Babo & Luda Adventure | 421215 | [421215-babo-and-luda-adventure.json](./421215-babo-and-luda-adventure.json) |
 | Babo Violent 2 | 72760 | [72760-babo-violent-2.json](./72760-babo-violent-2.json) |
 | Babol the Walking Box | 154820 | [154820-babol-the-walking-box.json](./154820-babol-the-walking-box.json) |
@@ -13679,6 +13680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Board | 204894 | [204894-board.json](./204894-board.json) |
 | Board 2 Death | 175484 | [175484-board-2-death.json](./175484-board-2-death.json) |
 | Board Battlefield | 83186 | [83186-board-battlefield.json](./83186-board-battlefield.json) |
+| Board Capitalism | 432250 | [432250-board-capitalism.json](./432250-board-capitalism.json) |
 | Board Defenders | 31648 | [31648-board-defenders.json](./31648-board-defenders.json) |
 | Board Fight | 169314 | [169314-board-fight.json](./169314-board-fight.json) |
 | Board Forge | 400645 | [400645-board-forge.json](./400645-board-forge.json) |
@@ -19569,6 +19571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bugs Bunny: Crazy Castle 3 | 8723 | [8723-bugs-bunny-crazy-castle-3.json](./8723-bugs-bunny-crazy-castle-3.json) |
 | Bugs Bunny: Lost in Time | 3053 | [3053-bugs-bunny-lost-in-time.json](./3053-bugs-bunny-lost-in-time.json) |
 | Bugs Bunny: Private Eye | 67270 | [67270-bugs-bunny-private-eye.json](./67270-bugs-bunny-private-eye.json) |
+| Bugs Bunny: The Island of Dr. Moron | 431993 | [431993-bugs-bunny-the-island-of-dr-moron.json](./431993-bugs-bunny-the-island-of-dr-moron.json) |
 | Bugs Bunny's Birthday Ball | 81361 | [81361-bugs-bunnys-birthday-ball.json](./81361-bugs-bunnys-birthday-ball.json) |
 | Bugs From Space | 188417 | [188417-bugs-from-space.json](./188417-bugs-from-space.json) |
 | Bugs make fine snacks | 246703 | [246703-bugs-make-fine-snacks.json](./246703-bugs-make-fine-snacks.json) |
