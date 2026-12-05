@@ -2721,6 +2721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Minute To Close | 310005 | [310005-one-minute-to-close.json](./310005-one-minute-to-close.json) |
 | One Mistake | 418245 | [418245-one-mistake.json](./418245-one-mistake.json) |
 | One Monster RPG: Running out of slime | 121819 | [121819-one-monster-rpg-running-out-of-slime.json](./121819-one-monster-rpg-running-out-of-slime.json) |
+| One More | 432312 | [432312-one-more.json](./432312-one-more.json) |
 | One More Adventure | 423307 | [423307-one-more-adventure.json](./423307-one-more-adventure.json) |
 | One More Ball | 420250 | [420250-one-more-ball.json](./420250-one-more-ball.json) |
 | One More Bounce | 260107 | [260107-one-more-bounce.json](./260107-one-more-bounce.json) |
