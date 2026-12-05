@@ -7784,6 +7784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pilots of Darsalon | 133452 | [133452-pilots-of-darsalon.json](./133452-pilots-of-darsalon.json) |
 | Pilotwings | 9619 | [9619-pilotwings.json](./9619-pilotwings.json) |
 | Pilotwings 64 | 3573 | [3573-pilotwings-64.json](./3573-pilotwings-64.json) |
+| Pilotwings 64: Recompiled | 423113 | [423113-pilotwings-64-recompiled.json](./423113-pilotwings-64-recompiled.json) |
 | Pilotwings Resort | 6862 | [6862-pilotwings-resort.json](./6862-pilotwings-resort.json) |
 | PilotXross | 123757 | [123757-pilotxross.json](./123757-pilotxross.json) |
 | Pilou Games | 414004 | [414004-pilou-games.json](./414004-pilou-games.json) |
@@ -13089,6 +13090,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Parallel Emerald | 397762 | [397762-pokemon-parallel-emerald.json](./397762-pokemon-parallel-emerald.json) |
 | Pokémon Party Mini | 66031 | [66031-pokemon-party-mini.json](./66031-pokemon-party-mini.json) |
 | Pokémon Party Mini 2 | 282376 | [282376-pokemon-party-mini-2.json](./282376-pokemon-party-mini-2.json) |
+| Pokémon Paso al Mañana | 424152 | [424152-pokemon-paso-al-manana.json](./424152-pokemon-paso-al-manana.json) |
 | Pokémon Pathways | 154415 | [154415-pokemon-pathways.json](./154415-pokemon-pathways.json) |
 | Pokémon PC Master | 181508 | [181508-pokemon-pc-master.json](./181508-pokemon-pc-master.json) |
 | Pokémon Peach Version | 359916 | [359916-pokemon-peach-version.json](./359916-pokemon-peach-version.json) |
@@ -17940,6 +17942,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project 1v1 (working title) | 131448 | [131448-project-1v1-working-title.json](./131448-project-1v1-working-title.json) |
 | Project 2/3 | 322933 | [322933-project-2-3.json](./322933-project-2-3.json) |
 | Project 2008 | 427612 | [427612-project-2008.json](./427612-project-2008.json) |
+| Project 2099 | 424191 | [424191-project-2099.json](./424191-project-2099.json) |
 | Project 24/36 | 175040 | [175040-project-24-36.json](./175040-project-24-36.json) |
 | Project 3 VR | 98586 | [98586-project-3-vr.json](./98586-project-3-vr.json) |
 | Project 32X: Sonic Mars | 264909 | [264909-project-32x-sonic-mars.json](./264909-project-32x-sonic-mars.json) |
@@ -20429,6 +20432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pure-hearted Gyaru and the Shape of Happiness | 221700 | [221700-pure-hearted-gyaru-and-the-shape-of-happiness.json](./221700-pure-hearted-gyaru-and-the-shape-of-happiness.json) |
 | Purelove Monologue: Xiaoxiao | 371763 | [371763-purelove-monologue-xiaoxiao.json](./371763-purelove-monologue-xiaoxiao.json) |
 | Purely x Cation | 396498 | [396498-purely-x-cation.json](./396498-purely-x-cation.json) |
+| Purely: Sono Semai Aozora wo Miagete | 423738 | [423738-purely-sono-semai-aozora-wo-miagete.json](./423738-purely-sono-semai-aozora-wo-miagete.json) |
 | Purenista | 309597 | [309597-purenista.json](./309597-purenista.json) |
 | Purepuri Niizuma wa Boku no Tannin | 97543 | [97543-purepuri-niizuma-wa-boku-no-tannin.json](./97543-purepuri-niizuma-wa-boku-no-tannin.json) |
 | PureSim Baseball | 61820 | [61820-puresim-baseball.json](./61820-puresim-baseball.json) |
