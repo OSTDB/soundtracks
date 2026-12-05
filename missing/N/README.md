@@ -3722,6 +3722,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Horizon | 197295 | [197295-new-horizon.json](./197295-new-horizon.json) |
 | New Horizons Remastered | 176654 | [176654-new-horizons-remastered.json](./176654-new-horizons-remastered.json) |
 | New HR Job | 301465 | [301465-new-hr-job.json](./301465-new-hr-job.json) |
+| New Hyper Man | 418897 | [418897-new-hyper-man.json](./418897-new-hyper-man.json) |
 | New Hyu Stone | 60549 | [60549-new-hyu-stone.json](./60549-new-hyu-stone.json) |
 | New Ice York | 104435 | [104435-new-ice-york.json](./104435-new-ice-york.json) |
 | New Immortal | 283049 | [283049-new-immortal.json](./283049-new-immortal.json) |
@@ -5026,6 +5027,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Slave | 45974 | [45974-night-slave.json](./45974-night-slave.json) |
 | Night Society | 414877 | [414877-night-society.json](./414877-night-society.json) |
 | Night Spasm | 133049 | [133049-night-spasm.json](./133049-night-spasm.json) |
+| Night Stalker | 418947 | [418947-night-stalker.json](./418947-night-stalker.json) |
 | Night Stalker | 5690 | [5690-night-stalker.json](./5690-night-stalker.json) |
 | Night Stalkers | 190128 | [190128-night-stalkers.json](./190128-night-stalkers.json) |
 | Night Star | 83349 | [83349-night-star.json](./83349-night-star.json) |
@@ -6351,6 +6353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nishijin Pachinko Monogatari 2 | 37902 | [37902-nishijin-pachinko-monogatari-2.json](./37902-nishijin-pachinko-monogatari-2.json) |
 | Nishijin Pachinko Tengoku EX | 387123 | [387123-nishijin-pachinko-tengoku-ex.json](./387123-nishijin-pachinko-tengoku-ex.json) |
 | Nishimura Kyoutarou Mystery: Blue Train Satsujin Jiken | 48802 | [48802-nishimura-kyoutarou-mystery-blue-train-satsujin-jiken.json](./48802-nishimura-kyoutarou-mystery-blue-train-satsujin-jiken.json) |
+| Nishimura Kyoutarou Mystery: Hokutosei no Onna | 419029 | [419029-nishimura-kyoutarou-mystery-hokutosei-no-onna.json](./419029-nishimura-kyoutarou-mystery-hokutosei-no-onna.json) |
 | Nishimura Kyoutarou Mystery: Super Express Satsujin Jiken | 48801 | [48801-nishimura-kyoutarou-mystery-super-express-satsujin-jiken.json](./48801-nishimura-kyoutarou-mystery-super-express-satsujin-jiken.json) |
 | Nishimura Kyoutarou Travel Mystery: Akugyaku no Kisetsu | 198691 | [198691-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu.json](./198691-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu.json) |
 | Nissan Presents Over Drivin' GT-R | 45454 | [45454-nissan-presents-over-drivin-gt-r.json](./45454-nissan-presents-over-drivin-gt-r.json) |
@@ -8805,6 +8808,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Numbers on the Run: Counting on Zero | 230443 | [230443-numbers-on-the-run-counting-on-zero.json](./230443-numbers-on-the-run-counting-on-zero.json) |
 | Numbers Paradise | 44399 | [44399-numbers-paradise.json](./44399-numbers-paradise.json) |
 | Numbers Planet: Games and Puzzles | 116555 | [116555-numbers-planet-games-and-puzzles.json](./116555-numbers-planet-games-and-puzzles.json) |
+| Numbers Up! Baggin' the Dragon | 418979 | [418979-numbers-up-baggin-the-dragon.json](./418979-numbers-up-baggin-the-dragon.json) |
+| Numbers Up! Volcanic Panic | 418977 | [418977-numbers-up-volcanic-panic.json](./418977-numbers-up-volcanic-panic.json) |
 | Numbers with Dally Dino - Preschool Kids Learn Counting with A Fun Dinosaur Friend | 88852 | [88852-numbers-with-dally-dino-preschool-kids-learn-counting-with-a-fun-dinosaur-friend.json](./88852-numbers-with-dally-dino-preschool-kids-learn-counting-with-a-fun-dinosaur-friend.json) |
 | Numbers.io | 310070 | [310070-numbers-io.json](./310070-numbers-io.json) |
 | Numbershark 5 | 286602 | [286602-numbershark-5.json](./286602-numbershark-5.json) |
