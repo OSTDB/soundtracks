@@ -10363,6 +10363,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foldit | 92609 | [92609-foldit.json](./92609-foldit.json) |
 | Foldlock | 428752 | [428752-foldlock.json](./428752-foldlock.json) |
 | Folds of a Separation | 218609 | [218609-folds-of-a-separation.json](./218609-folds-of-a-separation.json) |
+| Foldvalley | 432401 | [432401-foldvalley.json](./432401-foldvalley.json) |
 | Foldy Bird | 393408 | [393408-foldy-bird.json](./393408-foldy-bird.json) |
 | Foldy's OS Quest | 335865 | [335865-foldys-os-quest.json](./335865-foldys-os-quest.json) |
 | Foley's Escape | 53037 | [53037-foleys-escape.json](./53037-foleys-escape.json) |
@@ -14982,6 +14983,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruit Master | 105852 | [105852-fruit-master.json](./105852-fruit-master.json) |
 | Fruit Mazes | 319521 | [319521-fruit-mazes.json](./319521-fruit-mazes.json) |
 | Fruit Merge | 322806 | [322806-fruit-merge.json](./322806-fruit-merge.json) |
+| Fruit Merge Drop | 432292 | [432292-fruit-merge-drop.json](./432292-fruit-merge-drop.json) |
 | Fruit Mess | 264386 | [264386-fruit-mess.json](./264386-fruit-mess.json) |
 | Fruit Mountain Party | 334302 | [334302-fruit-mountain-party.json](./334302-fruit-mountain-party.json) |
 | Fruit Nibblers | 140735 | [140735-fruit-nibblers.json](./140735-fruit-nibblers.json) |
@@ -15019,6 +15021,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruit Slash | 328678 | [328678-fruit-slash.json](./328678-fruit-slash.json) |
 | Fruit Slice | 249270 | [249270-fruit-slice.json](./249270-fruit-slice.json) |
 | Fruit Slice by Motion Capture | 289261 | [289261-fruit-slice-by-motion-capture.json](./289261-fruit-slice-by-motion-capture.json) |
+| Fruit Slice Frenzy | 432299 | [432299-fruit-slice-frenzy.json](./432299-fruit-slice-frenzy.json) |
 | Fruit Slide | 359993 | [359993-fruit-slide.json](./359993-fruit-slide.json) |
 | Fruit Smash | 174775 | [174775-fruit-smash.json](./174775-fruit-smash.json) |
 | Fruit Smash Lite | 416741 | [416741-fruit-smash-lite.json](./416741-fruit-smash-lite.json) |
