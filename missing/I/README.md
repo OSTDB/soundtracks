@@ -644,12 +644,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wanna Be the Co-op | 108829 | [108829-i-wanna-be-the-co-op.json](./108829-i-wanna-be-the-co-op.json) |
 | I Wanna Be the Creator | 110912 | [110912-i-wanna-be-the-creator.json](./110912-i-wanna-be-the-creator.json) |
 | I Wanna Be The Crimson Needle | 243038 | [243038-i-wanna-be-the-crimson-needle.json](./243038-i-wanna-be-the-crimson-needle.json) |
+| I Wanna Be the Destruction State | 424233 | [424233-i-wanna-be-the-destruction-state.json](./424233-i-wanna-be-the-destruction-state.json) |
 | I Wanna Be the Guy | 14143 | [14143-i-wanna-be-the-guy.json](./14143-i-wanna-be-the-guy.json) |
 | I Wanna Be The Guy Remastered | 328426 | [328426-i-wanna-be-the-guy-remastered.json](./328426-i-wanna-be-the-guy-remastered.json) |
 | I Wanna Be the Guy: Gaiden | 80531 | [80531-i-wanna-be-the-guy-gaiden.json](./80531-i-wanna-be-the-guy-gaiden.json) |
 | I Wanna Be the Hedgehog | 417434 | [417434-i-wanna-be-the-hedgehog.json](./417434-i-wanna-be-the-hedgehog.json) |
 | I Wanna be the Justice Guy | 139074 | [139074-i-wanna-be-the-justice-guy.json](./139074-i-wanna-be-the-justice-guy.json) |
 | I Wanna Be the King! | 367960 | [367960-i-wanna-be-the-king.json](./367960-i-wanna-be-the-king.json) |
+| I Wanna Be the Last TIS | 424238 | [424238-i-wanna-be-the-last-tis.json](./424238-i-wanna-be-the-last-tis.json) |
 | I Wanna Be the President! | 421498 | [421498-i-wanna-be-the-president.json](./421498-i-wanna-be-the-president.json) |
 | I Wanna Be The ROM Hack: Prototype | 339023 | [339023-i-wanna-be-the-rom-hack-prototype.json](./339023-i-wanna-be-the-rom-hack-prototype.json) |
 | I Wanna Be The SuperTux | 240946 | [240946-i-wanna-be-the-supertux.json](./240946-i-wanna-be-the-supertux.json) |
@@ -660,6 +662,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wanna Commit Crimes So I Can Go to Prison Then Commit Super Crimes So I Can Go to Super Prison 64 | 266416 | [266416-i-wanna-commit-crimes-so-i-can-go-to-prison-then-commit-super-crimes-so-i-can-go-to-super-prison-64.json](./266416-i-wanna-commit-crimes-so-i-can-go-to-prison-then-commit-super-crimes-so-i-can-go-to-super-prison-64.json) |
 | I Wanna Eat the Lemon | 191263 | [191263-i-wanna-eat-the-lemon.json](./191263-i-wanna-eat-the-lemon.json) |
 | I Wanna Escape Into My Mind | 355175 | [355175-i-wanna-escape-into-my-mind.json](./355175-i-wanna-escape-into-my-mind.json) |
+| I Wanna eXceed | 424232 | [424232-i-wanna-exceed.json](./424232-i-wanna-exceed.json) |
 | I Wanna Flip the Sky | 195506 | [195506-i-wanna-flip-the-sky.json](./195506-i-wanna-flip-the-sky.json) |
 | I Wanna Fly | 115451 | [115451-i-wanna-fly.json](./115451-i-wanna-fly.json) |
 | I Wanna Fuck My Busty Boss | 369163 | [369163-i-wanna-fuck-my-busty-boss.json](./369163-i-wanna-fuck-my-busty-boss.json) |
@@ -6090,6 +6093,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into The Net | 343844 | [343844-into-the-net.json](./343844-into-the-net.json) |
 | Into the Nightmare | 212120 | [212120-into-the-nightmare.json](./212120-into-the-nightmare.json) |
 | Into The Noid | 276651 | [276651-into-the-noid.json](./276651-into-the-noid.json) |
+| Into the Odd | 423759 | [423759-into-the-odd.json](./423759-into-the-odd.json) |
 | Into the Planet's Flesh | 401626 | [401626-into-the-planets-flesh.json](./401626-into-the-planets-flesh.json) |
 | Into the Pyramid | 155262 | [155262-into-the-pyramid.json](./155262-into-the-pyramid.json) |
 | Into the Radius 2 | 279128 | [279128-into-the-radius-2.json](./279128-into-the-radius-2.json) |
