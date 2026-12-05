@@ -17120,6 +17120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mogura de Pon! | 342739 | [342739-mogura-de-pon.json](./342739-mogura-de-pon.json) |
 | Mogura Reverse | 71117 | [71117-mogura-reverse.json](./71117-mogura-reverse.json) |
 | Mogure Kegooru Doukutsu | 411954 | [411954-mogure-kegooru-doukutsu.json](./411954-mogure-kegooru-doukutsu.json) |
+| Moguri Mod | 432059 | [432059-moguri-mod.json](./432059-moguri-mod.json) |
 | Mogutte Nanbo | 366907 | [366907-mogutte-nanbo.json](./366907-mogutte-nanbo.json) |
 | MoGuuRu Dabas | 227819 | [227819-moguuru-dabas.json](./227819-moguuru-dabas.json) |
 | Moha | 411288 | [411288-moha.json](./411288-moha.json) |
@@ -19447,6 +19448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoonWar | 178924 | [178924-moonwar.json](./178924-moonwar.json) |
 | Moonwave Overdrive | 163131 | [163131-moonwave-overdrive.json](./163131-moonwave-overdrive.json) |
 | MoonWhite | 292576 | [292576-moonwhite.json](./292576-moonwhite.json) |
+| Moonwitch | 432069 | [432069-moonwitch.json](./432069-moonwitch.json) |
 | MoonWool | 249980 | [249980-moonwool.json](./249980-moonwool.json) |
 | Moony Mayhem: Cheeks Unleashed | 406818 | [406818-moony-mayhem-cheeks-unleashed.json](./406818-moony-mayhem-cheeks-unleashed.json) |
 | Moony: Black_Lotus | 326226 | [326226-moony-black-lotus.json](./326226-moony-black-lotus.json) |
@@ -20860,6 +20862,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Motus 2004 | 131043 | [131043-motus-2004.json](./131043-motus-2004.json) |
 | Motus Paintball VR | 336593 | [336593-motus-paintball-vr.json](./336593-motus-paintball-vr.json) |
 | Motus: Endless Run | 17448 | [17448-motus-endless-run.json](./17448-motus-endless-run.json) |
+| Mǒu Yī Nián Sìjì | 432044 | [432044-mou-yi-nian-siji.json](./432044-mou-yi-nian-siji.json) |
 | Mou, Sou Suru Shika Nai!! | 428783 | [428783-mou-sou-suru-shika-nai.json](./428783-mou-sou-suru-shika-nai.json) |
 | Moubootaur Legends | 177425 | [177425-moubootaur-legends.json](./177425-moubootaur-legends.json) |
 | Mouja | 197958 | [197958-mouja.json](./197958-mouja.json) |
