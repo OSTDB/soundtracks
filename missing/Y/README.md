@@ -1144,6 +1144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoshimoto Mahjong Club | 382990 | [382990-yoshimoto-mahjong-club.json](./382990-yoshimoto-mahjong-club.json) |
 | Yoshinoya | 43426 | [43426-yoshinoya.json](./43426-yoshinoya.json) |
 | Yoshitsune Densetsu | 264304 | [264304-yoshitsune-densetsu.json](./264304-yoshitsune-densetsu.json) |
+| Yoshitsune Eiyuden Shura | 430811 | [430811-yoshitsune-eiyuden-shura.json](./430811-yoshitsune-eiyuden-shura.json) |
 | Yoshitsune Eiyuu-den: The Story of Hero Yoshitsune | 141968 | [141968-yoshitsune-eiyuu-den-the-story-of-hero-yoshitsune.json](./141968-yoshitsune-eiyuu-den-the-story-of-hero-yoshitsune.json) |
 | Yoshitsune-ki | 263951 | [263951-yoshitsune-ki.json](./263951-yoshitsune-ki.json) |
 | Yoshiwara | 328615 | [328615-yoshiwara.json](./328615-yoshiwara.json) |
@@ -1490,6 +1491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YouCanDoIt? | 163806 | [163806-youcandoit.json](./163806-youcandoit.json) |
 | Youchien Gaiden: Kareinaru Casino Club - Double Draw | 307844 | [307844-youchien-gaiden-kareinaru-casino-club-double-draw.json](./307844-youchien-gaiden-kareinaru-casino-club-double-draw.json) |
 | Youchosis | 385025 | [385025-youchosis.json](./385025-youchosis.json) |
+| YouCult | 430821 | [430821-youcult.json](./430821-youcult.json) |
 | Youda Fairy | 52784 | [52784-youda-fairy.json](./52784-youda-fairy.json) |
 | Youda Farmer | 9315 | [9315-youda-farmer.json](./9315-youda-farmer.json) |
 | Youda Farmer 2 | 9314 | [9314-youda-farmer-2.json](./9314-youda-farmer-2.json) |
