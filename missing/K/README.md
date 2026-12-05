@@ -251,7 +251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kai Yuen's Overlapped Universe | 111068 | [111068-kai-yuens-overlapped-universe.json](./111068-kai-yuens-overlapped-universe.json) |
 | Kai-ri-Sei Million Arthur | 137066 | [137066-kai-ri-sei-million-arthur.json](./137066-kai-ri-sei-million-arthur.json) |
 | Kai-ri-Sei Million Arthur | 174836 | [174836-kai-ri-sei-million-arthur.json](./174836-kai-ri-sei-million-arthur.json) |
-| Kai-ri-Sei Million Arthur VR | 26642 | [26642-kai-ri-sei-million-arthur-vr.json](./26642-kai-ri-sei-million-arthur-vr.json) |
 | Kai-Ri-Sei Million Arthur: Ring | 318432 | [318432-kai-ri-sei-million-arthur-ring.json](./318432-kai-ri-sei-million-arthur-ring.json) |
 | Kai.Ren | 174877 | [174877-kai-ren.json](./174877-kai-ren.json) |
 | Kai's Bird Game, by Kai | 329303 | [329303-kais-bird-game-by-kai.json](./329303-kais-bird-game-by-kai.json) |
@@ -3521,7 +3520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Jister 3 | 249237 | [249237-king-jister-3.json](./249237-king-jister-3.json) |
 | King K Roller | 250227 | [250227-king-k-roller.json](./250227-king-k-roller.json) |
 | King K Roller 2 | 250228 | [250228-king-k-roller-2.json](./250228-king-k-roller-2.json) |
-| King Kaiju | 25924 | [25924-king-kaiju.json](./25924-king-kaiju.json) |
 | King Kitty Saves The Animals | 271615 | [271615-king-kitty-saves-the-animals.json](./271615-king-kitty-saves-the-animals.json) |
 | King Kluck -The Video Game- XIII: Revelations | 414876 | [414876-king-kluck-the-video-game-xiii-revelations.json](./414876-king-kluck-the-video-game-xiii-revelations.json) |
 | King Kong | 198793 | [198793-king-kong.json](./198793-king-kong.json) |
@@ -3537,7 +3535,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Kong: The Official Mobile Game of the Movie | 227627 | [227627-king-kong-the-official-mobile-game-of-the-movie.json](./227627-king-kong-the-official-mobile-game-of-the-movie.json) |
 | King Krieg Survivors | 295683 | [295683-king-krieg-survivors.json](./295683-king-krieg-survivors.json) |
 | King Leo | 178782 | [178782-king-leo.json](./178782-king-leo.json) |
-| King Lucas | 26371 | [26371-king-lucas.json](./26371-king-lucas.json) |
 | King Machine | 31514 | [31514-king-machine.json](./31514-king-machine.json) |
 | King Must Survive | 290201 | [290201-king-must-survive.json](./290201-king-must-survive.json) |
 | King Neptune's Adventure | 48149 | [48149-king-neptunes-adventure.json](./48149-king-neptunes-adventure.json) |
@@ -4238,7 +4235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingso | 161634 | [161634-kingso.json](./161634-kingso.json) |
 | Kingspath | 397999 | [397999-kingspath.json](./397999-kingspath.json) |
 | Kingsport Festival | 193685 | [193685-kingsport-festival.json](./193685-kingsport-festival.json) |
-| Kingspray Graffiti | 26358 | [26358-kingspray-graffiti.json](./26358-kingspray-graffiti.json) |
 | KingsRoad | 23620 | [23620-kingsroad.json](./23620-kingsroad.json) |
 | Kingster | 382808 | [382808-kingster.json](./382808-kingster.json) |
 | Kingsvein | 243670 | [243670-kingsvein.json](./243670-kingsvein.json) |
