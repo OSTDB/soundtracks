@@ -2419,7 +2419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Khemia | 136460 | [136460-khemia.json](./136460-khemia.json) |
 | Khemia | 378556 | [378556-khemia.json](./378556-khemia.json) |
 | Kheshig Treasure Empires Fight | 240865 | [240865-kheshig-treasure-empires-fight.json](./240865-kheshig-treasure-empires-fight.json) |
-| Khet 2.0 | 18191 | [18191-khet-2-0.json](./18191-khet-2-0.json) |
 | Khimera: Destroy All Monster Girls | 32763 | [32763-khimera-destroy-all-monster-girls.json](./32763-khimera-destroy-all-monster-girls.json) |
 | Khimera: Puzzle Island | 146205 | [146205-khimera-puzzle-island.json](./146205-khimera-puzzle-island.json) |
 | Khio | 136458 | [136458-khio.json](./136458-khio.json) |
@@ -4184,7 +4183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings and Catapults | 215647 | [215647-kings-and-catapults.json](./215647-kings-and-catapults.json) |
 | Kings and Generals: A Divided Loyalty | 60249 | [60249-kings-and-generals-a-divided-loyalty.json](./60249-kings-and-generals-a-divided-loyalty.json) |
 | Kings And Goblins | 294323 | [294323-kings-and-goblins.json](./294323-kings-and-goblins.json) |
-| Kings and Heroes | 18552 | [18552-kings-and-heroes.json](./18552-kings-and-heroes.json) |
 | Kings and Legends | 62791 | [62791-kings-and-legends.json](./62791-kings-and-legends.json) |
 | Kings and Pigs | 152937 | [152937-kings-and-pigs.json](./152937-kings-and-pigs.json) |
 | Kings and Queens: Solitaire Tripeaks | 207949 | [207949-kings-and-queens-solitaire-tripeaks.json](./207949-kings-and-queens-solitaire-tripeaks.json) |
@@ -4982,7 +4980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kleks Academy | 348718 | [348718-kleks-academy.json](./348718-kleks-academy.json) |
 | Klendathu | 44349 | [44349-klendathu.json](./44349-klendathu.json) |
 | Kleopatra | 213968 | [213968-kleopatra.json](./213968-kleopatra.json) |
-| Klepto | 19061 | [19061-klepto.json](./19061-klepto.json) |
 | Klepto | 297476 | [297476-klepto.json](./297476-klepto.json) |
 | Klepto Planet Attack | 176473 | [176473-klepto-planet-attack.json](./176473-klepto-planet-attack.json) |
 | KleptoCats | 77480 | [77480-kleptocats.json](./77480-kleptocats.json) |
