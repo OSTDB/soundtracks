@@ -3112,6 +3112,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey From Darkness: Strider Returns | 46334 | [46334-journey-from-darkness-strider-returns.json](./46334-journey-from-darkness-strider-returns.json) |
 | Journey From Darkness: Strider Returns | 72621 | [72621-journey-from-darkness-strider-returns.json](./72621-journey-from-darkness-strider-returns.json) |
 | Journey Home | 229528 | [229528-journey-home.json](./229528-journey-home.json) |
+| Journey II Eternity | 430899 | [430899-journey-ii-eternity.json](./430899-journey-ii-eternity.json) |
 | Journey Into Darkness | 243122 | [243122-journey-into-darkness.json](./243122-journey-into-darkness.json) |
 | Journey into the Brain | 370726 | [370726-journey-into-the-brain.json](./370726-journey-into-the-brain.json) |
 | Journey North | 335377 | [335377-journey-north.json](./335377-journey-north.json) |
