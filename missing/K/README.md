@@ -532,6 +532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaleidoscope of Phantasm Prison: Limited Edition | 121611 | [121611-kaleidoscope-of-phantasm-prison-limited-edition.json](./121611-kaleidoscope-of-phantasm-prison-limited-edition.json) |
 | Kaleidoscope: 7 Man Kounen no Houshi-tachi | 66149 | [66149-kaleidoscope-7-man-kounen-no-houshi-tachi.json](./66149-kaleidoscope-7-man-kounen-no-houshi-tachi.json) |
 | Kaleidoscope: Hakkan Wakusei | 79792 | [79792-kaleidoscope-hakkan-wakusei.json](./79792-kaleidoscope-hakkan-wakusei.json) |
+| Kalendor Online | 432063 | [432063-kalendor-online.json](./432063-kalendor-online.json) |
 | Kalevala | 184437 | [184437-kalevala.json](./184437-kalevala.json) |
 | Kalevala: Where Heroes Go to Die | 293293 | [293293-kalevala-where-heroes-go-to-die.json](./293293-kalevala-where-heroes-go-to-die.json) |
 | Kalevania | 247825 | [247825-kalevania.json](./247825-kalevania.json) |
