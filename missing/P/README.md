@@ -13703,6 +13703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polaris Sector: Lumens | 172277 | [172277-polaris-sector-lumens.json](./172277-polaris-sector-lumens.json) |
 | Polaris SnoCross | 249122 | [249122-polaris-snocross.json](./249122-polaris-snocross.json) |
 | Polaris SnoCross | 3575 | [3575-polaris-snocross.json](./3575-polaris-snocross.json) |
+| Polaris: Test Ride '05 Challenge | 431598 | [431598-polaris-test-ride-05-challenge.json](./431598-polaris-test-ride-05-challenge.json) |
 | Polarities | 133177 | [133177-polarities.json](./133177-polarities.json) |
 | Polarity | 17683 | [17683-polarity.json](./17683-polarity.json) |
 | Polarity Remastered | 336401 | [336401-polarity-remastered.json](./336401-polarity-remastered.json) |
@@ -20206,6 +20207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punt | 239675 | [239675-punt.json](./239675-punt.json) |
 | Punt | 363301 | [363301-punt.json](./363301-punt.json) |
 | Punt: Rebirth | 401486 | [401486-punt-rebirth.json](./401486-punt-rebirth.json) |
+| Punta Salina | 431313 | [431313-punta-salina.json](./431313-punta-salina.json) |
 | Puntar: The Somtum of Rememories | 419959 | [419959-puntar-the-somtum-of-rememories.json](./419959-puntar-the-somtum-of-rememories.json) |
 | Puny BOB | 221131 | [221131-puny-bob.json](./221131-puny-bob.json) |
 | Punyan | 328738 | [328738-punyan.json](./328738-punyan.json) |
