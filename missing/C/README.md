@@ -560,6 +560,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Calc+- | 361459 | [361459-calc.json](./361459-calc.json) |
 | Calcification | 330037 | [330037-calcification.json](./330037-calcification.json) |
 | Calcio Championship | 69630 | [69630-calcio-championship.json](./69630-calcio-championship.json) |
+| Calcio88: La Guerra delle Curve | 426095 | [426095-calcio88-la-guerra-delle-curve.json](./426095-calcio88-la-guerra-delle-curve.json) |
 | Calciobit | 49522 | [49522-calciobit.json](./49522-calciobit.json) |
 | Calcium Chaos | 199353 | [199353-calcium-chaos.json](./199353-calcium-chaos.json) |
 | Calcium Contract | 251814 | [251814-calcium-contract.json](./251814-calcium-contract.json) |
@@ -13373,6 +13374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | COG: Back to the 80s | 192928 | [192928-cog-back-to-the-80s.json](./192928-cog-back-to-the-80s.json) |
 | Cog: The Rogue Machine | 270857 | [270857-cog-the-rogue-machine.json](./270857-cog-the-rogue-machine.json) |
 | Cogan's Run | 113992 | [113992-cogans-run.json](./113992-cogans-run.json) |
+| COGBox: Gears of War - Judgment | 426920 | [426920-cogbox-gears-of-war-judgment.json](./426920-cogbox-gears-of-war-judgment.json) |
 | COGBox: Gears of War 2 | 426918 | [426918-cogbox-gears-of-war-2.json](./426918-cogbox-gears-of-war-2.json) |
 | COGBox: Gears of War 3 | 426919 | [426919-cogbox-gears-of-war-3.json](./426919-cogbox-gears-of-war-3.json) |
 | Cogen: Sword of Rewind | 142598 | [142598-cogen-sword-of-rewind.json](./142598-cogen-sword-of-rewind.json) |
