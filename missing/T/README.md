@@ -21039,6 +21039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The True | 147498 | [147498-the-true.json](./147498-the-true.json) |
 | The True Arena | 271412 | [271412-the-true-arena.json](./271412-the-true-arena.json) |
 | The True Ingredients | 229885 | [229885-the-true-ingredients.json](./229885-the-true-ingredients.json) |
+| The True Legend of Tails Prower | 431619 | [431619-the-true-legend-of-tails-prower.json](./431619-the-true-legend-of-tails-prower.json) |
 | The True Love Rings | 220514 | [220514-the-true-love-rings.json](./220514-the-true-love-rings.json) |
 | The True Slime King | 97974 | [97974-the-true-slime-king.json](./97974-the-true-slime-king.json) |
 | The True Tales of Bloodstreet 13 | 112848 | [112848-the-true-tales-of-bloodstreet-13.json](./112848-the-true-tales-of-bloodstreet-13.json) |
@@ -34797,6 +34798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trasta | 128978 | [128978-trasta.json](./128978-trasta.json) |
 | Tratel64 | 75207 | [75207-tratel64.json](./75207-tratel64.json) |
 | Tratritle | 199674 | [199674-tratritle.json](./199674-tratritle.json) |
+| Tratto Live | 431585 | [431585-tratto-live.json](./431585-tratto-live.json) |
 | Traulian: O Ultimo General | 293900 | [293900-traulian-o-ultimo-general.json](./293900-traulian-o-ultimo-general.json) |
 | Traum | 108888 | [108888-traum.json](./108888-traum.json) |
 | Traum | 89421 | [89421-traum.json](./89421-traum.json) |
@@ -36100,6 +36102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trivia for You | 432670 | [432670-trivia-for-you.json](./432670-trivia-for-you.json) |
 | Trivia Genius | 358215 | [358215-trivia-genius.json](./358215-trivia-genius.json) |
 | Trivia Live | 229420 | [229420-trivia-live.json](./229420-trivia-live.json) |
+| Trivia Live | 431586 | [431586-trivia-live.json](./431586-trivia-live.json) |
 | Trivia Machine | 53956 | [53956-trivia-machine.json](./53956-trivia-machine.json) |
 | Trivia Machine Reloaded | 416179 | [416179-trivia-machine-reloaded.json](./416179-trivia-machine-reloaded.json) |
 | Trivia Munchers Deluxe | 113908 | [113908-trivia-munchers-deluxe.json](./113908-trivia-munchers-deluxe.json) |
