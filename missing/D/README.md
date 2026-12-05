@@ -2375,6 +2375,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Zone Defense | 125439 | [125439-dark-zone-defense.json](./125439-dark-zone-defense.json) |
 | Dark: Cult of the Dead | 10138 | [10138-dark-cult-of-the-dead.json](./10138-dark-cult-of-the-dead.json) |
 | Dark: Frontier | 94998 | [94998-dark-frontier.json](./94998-dark-frontier.json) |
+| Dark.Out | 422444 | [422444-dark-out.json](./422444-dark-out.json) |
 | DarkAir | 160094 | [160094-darkair.json](./160094-darkair.json) |
 | Darkan | 428711 | [428711-darkan.json](./428711-darkan.json) |
 | DarkAndLight | 280362 | [280362-darkandlight.json](./280362-darkandlight.json) |
@@ -13468,6 +13469,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dodge & Roll | 267327 | [267327-dodge-and-roll.json](./267327-dodge-and-roll.json) |
 | Dodge & Weave | 196097 | [196097-dodge-and-weave.json](./196097-dodge-and-weave.json) |
 | Dodge 2 | 312985 | [312985-dodge-2.json](./312985-dodge-2.json) |
+| Dodge and Run! | 422395 | [422395-dodge-and-run.json](./422395-dodge-and-run.json) |
 | Dodge Barrage | 296369 | [296369-dodge-barrage.json](./296369-dodge-barrage.json) |
 | Dodge Blast | 412976 | [412976-dodge-blast.json](./412976-dodge-blast.json) |
 | Dodge Boy | 48954 | [48954-dodge-boy.json](./48954-dodge-boy.json) |
