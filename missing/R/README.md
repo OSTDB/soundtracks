@@ -2453,6 +2453,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ratatouille | 281844 | [281844-ratatouille.json](./281844-ratatouille.json) |
 | Ratatouille | 4081 | [4081-ratatouille.json](./4081-ratatouille.json) |
 | Ratatouille | 78482 | [78482-ratatouille.json](./78482-ratatouille.json) |
+| Ratatouille: Dinner Is Served | 425596 | [425596-ratatouille-dinner-is-served.json](./425596-ratatouille-dinner-is-served.json) |
 | Ratatouille: Food Frenzy | 18296 | [18296-ratatouille-food-frenzy.json](./18296-ratatouille-food-frenzy.json) |
 | Ratatouille: Remy's New Recipes | 70688 | [70688-ratatouille-remys-new-recipes.json](./70688-ratatouille-remys-new-recipes.json) |
 | Ratchet & Clank | 416114 | [416114-ratchet-and-clank.json](./416114-ratchet-and-clank.json) |
@@ -4541,6 +4542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Land | 372671 | [372671-red-land.json](./372671-red-land.json) |
 | Red Lands | 244679 | [244679-red-lands.json](./244679-red-lands.json) |
 | Red Laser Z | 146647 | [146647-red-laser-z.json](./146647-red-laser-z.json) |
+| Red Lead | 425585 | [425585-red-lead.json](./425585-red-lead.json) |
 | Red Leaves | 343285 | [343285-red-leaves.json](./343285-red-leaves.json) |
 | Red Letter Day 2 | 253043 | [253043-red-letter-day-2.json](./253043-red-letter-day-2.json) |
 | Red Light | 345432 | [345432-red-light.json](./345432-red-light.json) |
@@ -5950,6 +5952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Renegade: Arena Shooter | 150679 | [150679-renegade-arena-shooter.json](./150679-renegade-arena-shooter.json) |
 | Renegade: The Battle for Jacob's Star | 69562 | [69562-renegade-the-battle-for-jacobs-star.json](./69562-renegade-the-battle-for-jacobs-star.json) |
 | Renegades | 423328 | [423328-renegades.json](./423328-renegades.json) |
+| Renew | 425822 | [425822-renew.json](./425822-renew.json) |
 | RenewEd3D | 340705 | [340705-renewed3d.json](./340705-renewed3d.json) |
 | Renex III | 73884 | [73884-renex-iii.json](./73884-renex-iii.json) |
 | Renfield | 82885 | [82885-renfield.json](./82885-renfield.json) |
