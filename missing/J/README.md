@@ -754,6 +754,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Janken Shogi | 216223 | [216223-janken-shogi.json](./216223-janken-shogi.json) |
 | JankenSoko | 401923 | [401923-jankensoko.json](./401923-jankensoko.json) |
 | JanKenUP! | 180199 | [180199-jankenup.json](./180199-jankenup.json) |
+| Janki: Ladies Mahjong League | 432828 | [432828-janki-ladies-mahjong-league.json](./432828-janki-ladies-mahjong-league.json) |
 | Jankirou | 210782 | [210782-jankirou.json](./210782-jankirou.json) |
 | Janklady | 368184 | [368184-janklady.json](./368184-janklady.json) |
 | Janko | 306365 | [306365-janko.json](./306365-janko.json) |
