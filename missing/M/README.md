@@ -11413,6 +11413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metal Slug Ultimate Collection | 417177 | [417177-metal-slug-ultimate-collection.json](./417177-metal-slug-ultimate-collection.json) |
 | Metal Slug X | 18840 | [18840-metal-slug-x.json](./18840-metal-slug-x.json) |
 | Metal Slug X | 191478 | [191478-metal-slug-x.json](./191478-metal-slug-x.json) |
+| Metal Slug X: Recompiled | 424093 | [424093-metal-slug-x-recompiled.json](./424093-metal-slug-x-recompiled.json) |
 | Metal Slug XX | 21760 | [21760-metal-slug-xx.json](./21760-metal-slug-xx.json) |
 | Metal Slug XX: Recompiled | 408842 | [408842-metal-slug-xx-recompiled.json](./408842-metal-slug-xx-recompiled.json) |
 | Metal Slug Zero Online | 137929 | [137929-metal-slug-zero-online.json](./137929-metal-slug-zero-online.json) |
@@ -13243,6 +13244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mighty Gunvolt Burst: Character Set - Heroines | 225922 | [225922-mighty-gunvolt-burst-character-set-heroines.json](./225922-mighty-gunvolt-burst-character-set-heroines.json) |
 | Mighty Gunvolt Burst: Character Set - Rivals | 225906 | [225906-mighty-gunvolt-burst-character-set-rivals.json](./225906-mighty-gunvolt-burst-character-set-rivals.json) |
 | Mighty Guy | 205720 | [205720-mighty-guy.json](./205720-mighty-guy.json) |
+| Mighty Guy | 424673 | [424673-mighty-guy.json](./424673-mighty-guy.json) |
 | Mighty Heroes | 125995 | [125995-mighty-heroes.json](./125995-mighty-heroes.json) |
 | Mighty Hits | 45487 | [45487-mighty-hits.json](./45487-mighty-hits.json) |
 | Mighty Hits Special | 80172 | [80172-mighty-hits-special.json](./80172-mighty-hits-special.json) |
