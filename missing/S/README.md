@@ -26834,6 +26834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spy Intrigue | 59687 | [59687-spy-intrigue.json](./59687-spy-intrigue.json) |
 | Spy Kids 2: Mega Mission Zone | 9207 | [9207-spy-kids-2-mega-mission-zone.json](./9207-spy-kids-2-mega-mission-zone.json) |
 | Spy Kids 3-D: Game Over | 23693 | [23693-spy-kids-3-d-game-over.json](./23693-spy-kids-3-d-game-over.json) |
+| Spy Kids 3-D: Game Over | 431009 | [431009-spy-kids-3-d-game-over.json](./431009-spy-kids-3-d-game-over.json) |
 | Spy Kids Challenger | 49385 | [49385-spy-kids-challenger.json](./49385-spy-kids-challenger.json) |
 | Spy Kids Learning Adventures: Mission - Man in the Moon | 73833 | [73833-spy-kids-learning-adventures-mission-man-in-the-moon.json](./73833-spy-kids-learning-adventures-mission-man-in-the-moon.json) |
 | Spy Kids Learning Adventures: Mission - The Candy Conspiracy | 71266 | [71266-spy-kids-learning-adventures-mission-the-candy-conspiracy.json](./71266-spy-kids-learning-adventures-mission-the-candy-conspiracy.json) |
@@ -27236,6 +27237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squidy Journey | 235023 | [235023-squidy-journey.json](./235023-squidy-journey.json) |
 | Squiggle Drop | 234099 | [234099-squiggle-drop.json](./234099-squiggle-drop.json) |
 | Squiggle Football | 347943 | [347943-squiggle-football.json](./347943-squiggle-football.json) |
+| Squiggy Pop | 430828 | [430828-squiggy-pop.json](./430828-squiggy-pop.json) |
 | Squigley | 291724 | [291724-squigley.json](./291724-squigley.json) |
 | Squigs | 79750 | [79750-squigs.json](./79750-squigs.json) |
 | Squiigee | 260304 | [260304-squiigee.json](./260304-squiigee.json) |
@@ -31179,6 +31181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sticky Monsters | 147082 | [147082-sticky-monsters.json](./147082-sticky-monsters.json) |
 | Sticky Ninja Academy | 286647 | [286647-sticky-ninja-academy.json](./286647-sticky-ninja-academy.json) |
 | Sticky Pigeons | 177023 | [177023-sticky-pigeons.json](./177023-sticky-pigeons.json) |
+| Sticky Sam | 430958 | [430958-sticky-sam.json](./430958-sticky-sam.json) |
 | Sticky Situations | 273404 | [273404-sticky-situations.json](./273404-sticky-situations.json) |
 | Sticky Slimes | 183224 | [183224-sticky-slimes.json](./183224-sticky-slimes.json) |
 | Sticky Splats Matchup | 359437 | [359437-sticky-splats-matchup.json](./359437-sticky-splats-matchup.json) |
