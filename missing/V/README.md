@@ -2431,6 +2431,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viewpoint | 321578 | [321578-viewpoint.json](./321578-viewpoint.json) |
 | Viewpoint 2064 | 225296 | [225296-viewpoint-2064.json](./225296-viewpoint-2064.json) |
 | Viewport: The A.R.K. Protocol | 349759 | [349759-viewport-the-a-r-k-protocol.json](./349759-viewport-the-a-r-k-protocol.json) |
+| Views of You | 433246 | [433246-views-of-you.json](./433246-views-of-you.json) |
 | ViewSelect the Game | 140588 | [140588-viewselect-the-game.json](./140588-viewselect-the-game.json) |
 | Viewtiful Joe | 341259 | [341259-viewtiful-joe.json](./341259-viewtiful-joe.json) |
 | Viewtiful Joe | 4229 | [4229-viewtiful-joe.json](./4229-viewtiful-joe.json) |
@@ -4309,6 +4310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoxelMaker | 85481 | [85481-voxelmaker.json](./85481-voxelmaker.json) |
 | VoxelMancy | 194942 | [194942-voxelmancy.json](./194942-voxelmancy.json) |
 | VoxelMaze | 58923 | [58923-voxelmaze.json](./58923-voxelmaze.json) |
+| VoxelMind | 433262 | [433262-voxelmind.json](./433262-voxelmind.json) |
 | Voxelony | 385358 | [385358-voxelony.json](./385358-voxelony.json) |
 | Voxelotl Garden | 149101 | [149101-voxelotl-garden.json](./149101-voxelotl-garden.json) |
 | Voxels.Place | 398436 | [398436-voxels-place.json](./398436-voxels-place.json) |
