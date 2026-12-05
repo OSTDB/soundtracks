@@ -11061,6 +11061,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ancient Tower | 112396 | [112396-ancient-tower.json](./112396-ancient-tower.json) |
 | Ancient Trader | 22956 | [22956-ancient-trader.json](./22956-ancient-trader.json) |
 | Ancient Treasure | 76806 | [76806-ancient-treasure.json](./76806-ancient-treasure.json) |
+| Ancient Treasure, Secret Spider | 432765 | [432765-ancient-treasure-secret-spider.json](./432765-ancient-treasure-secret-spider.json) |
 | Ancient Tribe | 84886 | [84886-ancient-tribe.json](./84886-ancient-tribe.json) |
 | Ancient TriPeaks | 202099 | [202099-ancient-tripeaks.json](./202099-ancient-tripeaks.json) |
 | Ancient TriPeaks & Ancient Spiders | 202056 | [202056-ancient-tripeaks-and-ancient-spiders.json](./202056-ancient-tripeaks-and-ancient-spiders.json) |
@@ -19130,6 +19131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astroswarm | 276701 | [276701-astroswarm.json](./276701-astroswarm.json) |
 | Astrosweeper Mini | 205105 | [205105-astrosweeper-mini.json](./205105-astrosweeper-mini.json) |
 | AstroTechs | 394674 | [394674-astrotechs.json](./394674-astrotechs.json) |
+| AstroTennis | 432879 | [432879-astrotennis.json](./432879-astrotennis.json) |
 | Astrotester | 258016 | [258016-astrotester.json](./258016-astrotester.json) |
 | Astrotit | 93074 | [93074-astrotit.json](./93074-astrotit.json) |
 | Astrotour VR | 148822 | [148822-astrotour-vr.json](./148822-astrotour-vr.json) |
