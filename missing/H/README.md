@@ -1657,7 +1657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hangar Valley | 424291 | [424291-hangar-valley.json](./424291-hangar-valley.json) |
 | Hangaroo | 225814 | [225814-hangaroo.json](./225814-hangaroo.json) |
 | Hangcliff | 252598 | [252598-hangcliff.json](./252598-hangcliff.json) |
-| Hangeki | 17697 | [17697-hangeki.json](./17697-hangeki.json) |
 | Hanger | 238858 | [238858-hanger.json](./238858-hanger.json) |
 | Hanger 2 | 340158 | [340158-hanger-2.json](./340158-hanger-2.json) |
 | Hanger World | 32504 | [32504-hanger-world.json](./32504-hanger-world.json) |
@@ -4518,7 +4517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heidi's Legacy: Mountains Calling | 347825 | [347825-heidis-legacy-mountains-calling.json](./347825-heidis-legacy-mountains-calling.json) |
 | Height | 380987 | [380987-height.json](./380987-height.json) |
 | Heileen | 63528 | [63528-heileen.json](./63528-heileen.json) |
-| Heileen 2: The Hands Of Fate | 17507 | [17507-heileen-2-the-hands-of-fate.json](./17507-heileen-2-the-hands-of-fate.json) |
 | Heileen: Sail Away | 50442 | [50442-heileen-sail-away.json](./50442-heileen-sail-away.json) |
 | Heiligenstadt no Uta | 131908 | [131908-heiligenstadt-no-uta.json](./131908-heiligenstadt-no-uta.json) |
 | Heim | 131959 | [131959-heim.json](./131959-heim.json) |
@@ -4760,7 +4758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helix: Descent N Ascent | 284906 | [284906-helix-descent-n-ascent.json](./284906-helix-descent-n-ascent.json) |
 | Helixian | 158154 | [158154-helixian.json](./158154-helixian.json) |
 | Helixteus 3 | 180934 | [180934-helixteus-3.json](./180934-helixteus-3.json) |
-| Hell | 17612 | [17612-hell.json](./17612-hell.json) |
 | Hell | 184834 | [184834-hell.json](./184834-hell.json) |
 | Hell | 287523 | [287523-hell.json](./287523-hell.json) |
 | Hell Above | 408376 | [408376-hell-above.json](./408376-hell-above.json) |
@@ -6893,7 +6890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero of Legend | 121863 | [121863-hero-of-legend.json](./121863-hero-of-legend.json) |
 | Hero of Luxuria | 259105 | [259105-hero-of-luxuria.json](./259105-hero-of-luxuria.json) |
 | Hero of Magic | 254267 | [254267-hero-of-magic.json](./254267-hero-of-magic.json) |
-| Hero of Many | 17339 | [17339-hero-of-many.json](./17339-hero-of-many.json) |
 | Hero of Memory | 177227 | [177227-hero-of-memory.json](./177227-hero-of-memory.json) |
 | Hero Of Metal: Episode 01 | 367316 | [367316-hero-of-metal-episode-01.json](./367316-hero-of-metal-episode-01.json) |
 | Hero of Minotaurs | 283540 | [283540-hero-of-minotaurs.json](./283540-hero-of-minotaurs.json) |
@@ -9467,7 +9463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hippo Teeth | 47259 | [47259-hippo-teeth.json](./47259-hippo-teeth.json) |
 | Hippo: Little Red Riding Hood | 233007 | [233007-hippo-little-red-riding-hood.json](./233007-hippo-little-red-riding-hood.json) |
 | Hippoboar Rancher | 127177 | [127177-hippoboar-rancher.json](./127177-hippoboar-rancher.json) |
-| Hippocampal: The White Sofa | 17394 | [17394-hippocampal-the-white-sofa.json](./17394-hippocampal-the-white-sofa.json) |
 | Hippocampus | 118034 | [118034-hippocampus.json](./118034-hippocampus.json) |
 | Hippodrom | 68565 | [68565-hippodrom.json](./68565-hippodrom.json) |
 | Hippodrome | 39680 | [39680-hippodrome.json](./39680-hippodrome.json) |
@@ -14163,7 +14158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunters Music World | 389059 | [389059-hunters-music-world.json](./389059-hunters-music-world.json) |
 | Hunters of Idlearth | 348371 | [348371-hunters-of-idlearth.json](./348371-hunters-of-idlearth.json) |
 | Hunters of Ralk | 291016 | [291016-hunters-of-ralk.json](./291016-hunters-of-ralk.json) |
-| Hunters of the Dead | 17749 | [17749-hunters-of-the-dead.json](./17749-hunters-of-the-dead.json) |
 | Hunters On-Chain | 287483 | [287483-hunters-on-chain.json](./287483-hunters-on-chain.json) |
 | Hunters War | 124592 | [124592-hunters-war.json](./124592-hunters-war.json) |
 | Hunters: Episode One | 63800 | [63800-hunters-episode-one.json](./63800-hunters-episode-one.json) |
