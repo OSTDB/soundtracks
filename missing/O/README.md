@@ -6074,6 +6074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outliver: Tribulation | 129234 | [129234-outliver-tribulation.json](./129234-outliver-tribulation.json) |
 | Outlol | 420625 | [420625-outlol.json](./420625-outlol.json) |
 | Outlying Islands | 349120 | [349120-outlying-islands.json](./349120-outlying-islands.json) |
+| Outmarbled | 433117 | [433117-outmarbled.json](./433117-outmarbled.json) |
 | Outminer | 272605 | [272605-outminer.json](./272605-outminer.json) |
 | Outmode | 195582 | [195582-outmode.json](./195582-outmode.json) |
 | Outnumbered | 201566 | [201566-outnumbered.json](./201566-outnumbered.json) |
