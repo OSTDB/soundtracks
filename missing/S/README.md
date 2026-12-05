@@ -6412,6 +6412,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Senjyo | 40018 | [40018-senjyo.json](./40018-senjyo.json) |
 | Senkai Ibunroku Juntei Taisen | 282610 | [282610-senkai-ibunroku-juntei-taisen.json](./282610-senkai-ibunroku-juntei-taisen.json) |
 | Senkai Livin' | 392345 | [392345-senkai-livin.json](./392345-senkai-livin.json) |
+| Senkai Taisen: TV Animation Senkaiden Houshin Engi Yori | 419766 | [419766-senkai-taisen-tv-animation-senkaiden-houshin-engi-yori.json](./419766-senkai-taisen-tv-animation-senkaiden-houshin-engi-yori.json) |
 | Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori | 37313 | [37313-senkaiden-ni-tv-animation-senkaiden-houshin-engi-yori.json](./37313-senkaiden-ni-tv-animation-senkaiden-houshin-engi-yori.json) |
 | Senkaiden: TV Animation Senkaiden Houshin Engi Yori | 37489 | [37489-senkaiden-tv-animation-senkaiden-houshin-engi-yori.json](./37489-senkaiden-tv-animation-senkaiden-houshin-engi-yori.json) |
 | Senki Zesshou Symphogear XD Unlimited | 142616 | [142616-senki-zesshou-symphogear-xd-unlimited.json](./142616-senki-zesshou-symphogear-xd-unlimited.json) |
@@ -13704,6 +13705,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sister Other Paranoia | 383129 | [383129-sister-other-paranoia.json](./383129-sister-other-paranoia.json) |
 | Sister Princess | 58446 | [58446-sister-princess.json](./58446-sister-princess.json) |
 | Sister Princess 2 | 58437 | [58437-sister-princess-2.json](./58437-sister-princess-2.json) |
+| Sister Princess: Pure Stories | 419781 | [419781-sister-princess-pure-stories.json](./419781-sister-princess-pure-stories.json) |
 | Sister Princess: Re Pure | 49815 | [49815-sister-princess-re-pure.json](./49815-sister-princess-re-pure.json) |
 | Sister Ray | 327245 | [327245-sister-ray.json](./327245-sister-ray.json) |
 | Sister Red | 385867 | [385867-sister-red.json](./385867-sister-red.json) |
@@ -36026,6 +36028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Fancy Pants Adventure | 51485 | [51485-super-fancy-pants-adventure.json](./51485-super-fancy-pants-adventure.json) |
 | Super Fancy Pants Adventure: Chapter 2 | 143367 | [143367-super-fancy-pants-adventure-chapter-2.json](./143367-super-fancy-pants-adventure-chapter-2.json) |
 | Super Fangame Maker | 322607 | [322607-super-fangame-maker.json](./322607-super-fangame-maker.json) |
+| Super Fanger | 420441 | [420441-super-fanger.json](./420441-super-fanger.json) |
 | Super Fantasy Kingdom | 235823 | [235823-super-fantasy-kingdom.json](./235823-super-fantasy-kingdom.json) |
 | Super Fantasy Zone | 18278 | [18278-super-fantasy-zone.json](./18278-super-fantasy-zone.json) |
 | Super Farm | 43290 | [43290-super-farm.json](./43290-super-farm.json) |
