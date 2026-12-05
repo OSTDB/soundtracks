@@ -2846,6 +2846,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Save the Shapes | 380604 | [380604-save-the-shapes.json](./380604-save-the-shapes.json) |
 | Save the Sheep | 368995 | [368995-save-the-sheep.json](./368995-save-the-sheep.json) |
 | Save the Sheriff | 416913 | [416913-save-the-sheriff.json](./416913-save-the-sheriff.json) |
+| Save the Simpsons | 425636 | [425636-save-the-simpsons.json](./425636-save-the-simpsons.json) |
 | Save the Teenies | 256227 | [256227-save-the-teenies.json](./256227-save-the-teenies.json) |
 | Save the throne | 285527 | [285527-save-the-throne.json](./285527-save-the-throne.json) |
 | Save the Titanic | 22106 | [22106-save-the-titanic.json](./22106-save-the-titanic.json) |
@@ -13122,6 +13123,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SimPocalypse | 145846 | [145846-simpocalypse.json](./145846-simpocalypse.json) |
 | SimPoly Drive | 243522 | [243522-simpoly-drive.json](./243522-simpoly-drive.json) |
 | Simpson's Car Parking | 334958 | [334958-simpsons-car-parking.json](./334958-simpsons-car-parking.json) |
+| Simpsons 3D: Save Springfield | 425635 | [425635-simpsons-3d-save-springfield.json](./425635-simpsons-3d-save-springfield.json) |
+| Simpsons Donuteria Factory | 425639 | [425639-simpsons-donuteria-factory.json](./425639-simpsons-donuteria-factory.json) |
 | Simpsons Millionaire | 334951 | [334951-simpsons-millionaire.json](./334951-simpsons-millionaire.json) |
 | Simpsons Must Die | 334953 | [334953-simpsons-must-die.json](./334953-simpsons-must-die.json) |
 | Simpsons Treehouse of horror | 102715 | [102715-simpsons-treehouse-of-horror.json](./102715-simpsons-treehouse-of-horror.json) |
@@ -18678,6 +18681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sockventure | 128924 | [128924-sockventure.json](./128924-sockventure.json) |
 | SOCOM 3: U.S. Navy SEALs | 8241 | [8241-socom-3-u-s-navy-seals.json](./8241-socom-3-u-s-navy-seals.json) |
 | SOCOM 4: U.S. Navy SEALs | 7459 | [7459-socom-4-u-s-navy-seals.json](./7459-socom-4-u-s-navy-seals.json) |
+| SOCOM Classic | 426590 | [426590-socom-classic.json](./426590-socom-classic.json) |
 | SOCOM II: U.S. Navy SEALs | 8240 | [8240-socom-ii-u-s-navy-seals.json](./8240-socom-ii-u-s-navy-seals.json) |
 | SOCOM: U.S. Navy SEALs - Combined Assault | 8242 | [8242-socom-u-s-navy-seals-combined-assault.json](./8242-socom-u-s-navy-seals-combined-assault.json) |
 | SOCOM: U.S. Navy SEALs Confrontation | 7460 | [7460-socom-u-s-navy-seals-confrontation.json](./7460-socom-u-s-navy-seals-confrontation.json) |
@@ -19151,6 +19155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SolChicks | 210557 | [210557-solchicks.json](./210557-solchicks.json) |
 | Solcialists | 272581 | [272581-solcialists.json](./272581-solcialists.json) |
 | SolCycle | 349993 | [349993-solcycle.json](./349993-solcycle.json) |
+| Sold As-Is | 426687 | [426687-sold-as-is.json](./426687-sold-as-is.json) |
 | Sold Out | 253337 | [253337-sold-out.json](./253337-sold-out.json) |
 | Sold Out | 62861 | [62861-sold-out.json](./62861-sold-out.json) |
 | Sold Soul | 261437 | [261437-sold-soul.json](./261437-sold-soul.json) |
@@ -25872,6 +25877,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Splatformer | 191166 | [191166-splatformer.json](./191166-splatformer.json) |
 | SplatooD | 195524 | [195524-splatood.json](./195524-splatood.json) |
 | Splatoon | 7335 | [7335-splatoon.json](./7335-splatoon.json) |
+| Splatoon 1 PC Port | 425722 | [425722-splatoon-1-pc-port.json](./425722-splatoon-1-pc-port.json) |
 | Splatoon 2 | 26761 | [26761-splatoon-2.json](./26761-splatoon-2.json) |
 | Splatoon 2 + Splatoon 2 Octo Expansion Bundle | 136382 | [136382-splatoon-2-splatoon-2-octo-expansion-bundle.json](./136382-splatoon-2-splatoon-2-octo-expansion-bundle.json) |
 | Splatoon 2: Octo Expansion | 103364 | [103364-splatoon-2-octo-expansion.json](./103364-splatoon-2-octo-expansion.json) |
@@ -30887,6 +30893,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stewart the Fox | 231552 | [231552-stewart-the-fox.json](./231552-stewart-the-fox.json) |
 | Stewie Kills the Griffins! | 327490 | [327490-stewie-kills-the-griffins.json](./327490-stewie-kills-the-griffins.json) |
 | Stewie Talking Electronic Pinball | 218441 | [218441-stewie-talking-electronic-pinball.json](./218441-stewie-talking-electronic-pinball.json) |
+| Stewie's Candle Blaster | 425586 | [425586-stewies-candle-blaster.json](./425586-stewies-candle-blaster.json) |
 | STG Become on Immortal: Opening Chapter | 155788 | [155788-stg-become-on-immortal-opening-chapter.json](./155788-stg-become-on-immortal-opening-chapter.json) |
 | STG Football | 222769 | [222769-stg-football.json](./222769-stg-football.json) |
 | STG01 | 296004 | [296004-stg01.json](./296004-stg01.json) |
@@ -37373,6 +37380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Metroid Eleven | 324514 | [324514-super-metroid-eleven.json](./324514-super-metroid-eleven.json) |
 | Super Metroid HOTA | 257624 | [257624-super-metroid-hota.json](./257624-super-metroid-hota.json) |
 | Super Metroid Kaizo Possible | 381397 | [381397-super-metroid-kaizo-possible.json](./381397-super-metroid-kaizo-possible.json) |
+| Super Metroid Recomp | 425623 | [425623-super-metroid-recomp.json](./425623-super-metroid-recomp.json) |
 | Super Metroid World | 323293 | [323293-super-metroid-world.json](./323293-super-metroid-world.json) |
 | Super Metroid YPX | 257623 | [257623-super-metroid-ypx.json](./257623-super-metroid-ypx.json) |
 | Super Metroid-Revamp | 377257 | [377257-super-metroid-revamp.json](./377257-super-metroid-revamp.json) |
