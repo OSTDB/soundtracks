@@ -5073,6 +5073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Witch: 588 | 127245 | [127245-night-witch-588.json](./127245-night-witch-588.json) |
 | Night with Timber | 377795 | [377795-night-with-timber.json](./377795-night-with-timber.json) |
 | Night Wizard: The Video Game - Denial of the World | 62403 | [62403-night-wizard-the-video-game-denial-of-the-world.json](./62403-night-wizard-the-video-game-denial-of-the-world.json) |
+| Night Work | 430083 | [430083-night-work.json](./430083-night-work.json) |
 | Night World | 178057 | [178057-night-world.json](./178057-night-world.json) |
 | Night Z: Definitely Not Worth It | 428289 | [428289-night-z-definitely-not-worth-it.json](./428289-night-z-definitely-not-worth-it.json) |
 | Night-Runners Prologue | 281485 | [281485-night-runners-prologue.json](./281485-night-runners-prologue.json) |
@@ -6703,9 +6704,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No More Heroes III | 119387 | [119387-no-more-heroes-iii.json](./119387-no-more-heroes-iii.json) |
 | No More Heroes III: Day 1 Edition | 198394 | [198394-no-more-heroes-iii-day-1-edition.json](./198394-no-more-heroes-iii-day-1-edition.json) |
 | No More Heroes III: Digital Deluxe Edition | 221460 | [221460-no-more-heroes-iii-digital-deluxe-edition.json](./221460-no-more-heroes-iii-digital-deluxe-edition.json) |
+| No More Heroes: Glastonbury-hen | 429944 | [429944-no-more-heroes-glastonbury-hen.json](./429944-no-more-heroes-glastonbury-hen.json) |
 | No More Heroes: Heroes' Paradise | 7124 | [7124-no-more-heroes-heroes-paradise.json](./7124-no-more-heroes-heroes-paradise.json) |
 | No More Heroes: Naomi Hook | 355548 | [355548-no-more-heroes-naomi-hook.json](./355548-no-more-heroes-naomi-hook.json) |
 | No More Heroes: Red Zone Edition | 116373 | [116373-no-more-heroes-red-zone-edition.json](./116373-no-more-heroes-red-zone-edition.json) |
+| No More Heroes: Schpeltiger-hen | 429943 | [429943-no-more-heroes-schpeltiger-hen.json](./429943-no-more-heroes-schpeltiger-hen.json) |
+| No More Heroes: Travis-hen | 429942 | [429942-no-more-heroes-travis-hen.json](./429942-no-more-heroes-travis-hen.json) |
 | No More Heroes: World Ranker | 78199 | [78199-no-more-heroes-world-ranker.json](./78199-no-more-heroes-world-ranker.json) |
 | No More Home | 157921 | [157921-no-more-home.json](./157921-no-more-home.json) |
 | No More Humans | 306406 | [306406-no-more-humans.json](./306406-no-more-humans.json) |
