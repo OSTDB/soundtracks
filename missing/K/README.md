@@ -4999,6 +4999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klim:S21 | 374397 | [374397-klim-s21.json](./374397-klim-s21.json) |
 | Klimatspelet | 421867 | [421867-klimatspelet.json](./421867-klimatspelet.json) |
 | Klinok Doblesti 2 | 71791 | [71791-klinok-doblesti-2.json](./71791-klinok-doblesti-2.json) |
+| KlipZi City | 430314 | [430314-klipzi-city.json](./430314-klipzi-city.json) |
 | Klitorax | 221173 | [221173-klitorax.json](./221173-klitorax.json) |
 | Klitter | 390473 | [390473-klitter.json](./390473-klitter.json) |
 | Klix | 91512 | [91512-klix.json](./91512-klix.json) |
