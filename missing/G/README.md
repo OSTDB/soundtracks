@@ -4528,6 +4528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Yantra | 290746 | [290746-ghost-yantra.json](./290746-ghost-yantra.json) |
 | Ghost: AC-130 Close Air Support | 239368 | [239368-ghost-ac-130-close-air-support.json](./239368-ghost-ac-130-close-air-support.json) |
 | Ghost: Elisa Cameron | 146929 | [146929-ghost-elisa-cameron.json](./146929-ghost-elisa-cameron.json) |
+| Ghost: The 7 Kingdoms | 433304 | [433304-ghost-the-7-kingdoms.json](./433304-ghost-the-7-kingdoms.json) |
 | Ghost? | 228987 | [228987-ghost.json](./228987-ghost.json) |
 | Ghost'Inn | 421104 | [421104-ghostinn.json](./421104-ghostinn.json) |
 | Ghost'n Brothers | 166301 | [166301-ghostn-brothers.json](./166301-ghostn-brothers.json) |
@@ -6304,6 +6305,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Cheetah Go | 142556 | [142556-go-cheetah-go.json](./142556-go-cheetah-go.json) |
 | Go Clubbing | 148012 | [148012-go-clubbing.json](./148012-go-clubbing.json) |
 | Go Cycling | 364056 | [364056-go-cycling.json](./364056-go-cycling.json) |
+| Go Deep | 433301 | [433301-go-deep.json](./433301-go-deep.json) |
 | Go Deep Or Go Home | 285484 | [285484-go-deep-or-go-home.json](./285484-go-deep-or-go-home.json) |
 | Go Diego! Go: Save the Animal Families! | 72997 | [72997-go-diego-go-save-the-animal-families.json](./72997-go-diego-go-save-the-animal-families.json) |
 | Go Domino | 232271 | [232271-go-domino.json](./232271-go-domino.json) |
