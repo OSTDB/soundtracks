@@ -7021,7 +7021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero's Quest: Lost Memories | 251836 | [251836-heros-quest-lost-memories.json](./251836-heros-quest-lost-memories.json) |
 | Hero's Realm | 122883 | [122883-heros-realm.json](./122883-heros-realm.json) |
 | Hero's Saga Laevatein Tactics | 21034 | [21034-heros-saga-laevatein-tactics.json](./21034-heros-saga-laevatein-tactics.json) |
-| Hero's Song | 25870 | [25870-heros-song.json](./25870-heros-song.json) |
 | Hero's Spirit | 141380 | [141380-heros-spirit.json](./141380-heros-spirit.json) |
 | Hero's Story | 91220 | [91220-heros-story.json](./91220-heros-story.json) |
 | Hero's Table | 431005 | [431005-heros-table.json](./431005-heros-table.json) |
@@ -7139,7 +7138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Camelot | 7449 | [7449-heroes-of-camelot.json](./7449-heroes-of-camelot.json) |
 | Heroes of Civilizations | 52266 | [52266-heroes-of-civilizations.json](./52266-heroes-of-civilizations.json) |
 | Heroes of Crown | 214100 | [214100-heroes-of-crown.json](./214100-heroes-of-crown.json) |
-| Heroes of Delum | 27408 | [27408-heroes-of-delum.json](./27408-heroes-of-delum.json) |
 | Heroes of Destiny | 63384 | [63384-heroes-of-destiny.json](./63384-heroes-of-destiny.json) |
 | Heroes of Dire | 27524 | [27524-heroes-of-dire.json](./27524-heroes-of-dire.json) |
 | Heroes of Dragon Age | 22258 | [22258-heroes-of-dragon-age.json](./22258-heroes-of-dragon-age.json) |
@@ -7164,7 +7162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Hammerwatch: Pyramid of Prophecy | 125001 | [125001-heroes-of-hammerwatch-pyramid-of-prophecy.json](./125001-heroes-of-hammerwatch-pyramid-of-prophecy.json) |
 | Heroes of Hammerwatch: Ultimate Edition | 143185 | [143185-heroes-of-hammerwatch-ultimate-edition.json](./143185-heroes-of-hammerwatch-ultimate-edition.json) |
 | Heroes of Hammerwatch: Witch Hunter | 124902 | [124902-heroes-of-hammerwatch-witch-hunter.json](./124902-heroes-of-hammerwatch-witch-hunter.json) |
-| Heroes of Havoc: Idle Adventures | 26171 | [26171-heroes-of-havoc-idle-adventures.json](./26171-heroes-of-havoc-idle-adventures.json) |
 | Heroes of Hellas | 54097 | [54097-heroes-of-hellas.json](./54097-heroes-of-hellas.json) |
 | Heroes of Hellas 2: Olympia | 54096 | [54096-heroes-of-hellas-2-olympia.json](./54096-heroes-of-hellas-2-olympia.json) |
 | Heroes of Hellas 4: Birth of Legend | 86449 | [86449-heroes-of-hellas-4-birth-of-legend.json](./86449-heroes-of-hellas-4-birth-of-legend.json) |
@@ -12953,7 +12950,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Usher | 125339 | [125339-house-of-usher.json](./125339-house-of-usher.json) |
 | House of Usher | 14560 | [14560-house-of-usher.json](./14560-house-of-usher.json) |
 | House of Usher | 25721 | [25721-house-of-usher.json](./25721-house-of-usher.json) |
-| House of Velez | 27087 | [27087-house-of-velez.json](./27087-house-of-velez.json) |
 | House of Velez: Part 2 | 171505 | [171505-house-of-velez-part-2.json](./171505-house-of-velez-part-2.json) |
 | House of Wardians: Unchained | 430563 | [430563-house-of-wardians-unchained.json](./430563-house-of-wardians-unchained.json) |
 | House of Weirdos | 197214 | [197214-house-of-weirdos.json](./197214-house-of-weirdos.json) |
@@ -13334,7 +13330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoyle Poker and More | 88343 | [88343-hoyle-poker-and-more.json](./88343-hoyle-poker-and-more.json) |
 | Hoyle Poker Series | 210074 | [210074-hoyle-poker-series.json](./210074-hoyle-poker-series.json) |
 | Hoyle Puzzle & Board Game 2012 | 61015 | [61015-hoyle-puzzle-and-board-game-2012.json](./61015-hoyle-puzzle-and-board-game-2012.json) |
-| Hoyle Puzzle & Board Games | 25013 | [25013-hoyle-puzzle-and-board-games.json](./25013-hoyle-puzzle-and-board-games.json) |
 | Hoyle Puzzle & Board Games 2005 | 97127 | [97127-hoyle-puzzle-and-board-games-2005.json](./97127-hoyle-puzzle-and-board-games-2005.json) |
 | Hoyle Puzzle & Board Games 2007 | 97129 | [97129-hoyle-puzzle-and-board-games-2007.json](./97129-hoyle-puzzle-and-board-games-2007.json) |
 | Hoyle Puzzle & Board Games 2008 | 97128 | [97128-hoyle-puzzle-and-board-games-2008.json](./97128-hoyle-puzzle-and-board-games-2008.json) |
@@ -13796,7 +13791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunger Apartment | 113677 | [113677-hunger-apartment.json](./113677-hunger-apartment.json) |
 | Hunger Crunch | 233210 | [233210-hunger-crunch.json](./233210-hunger-crunch.json) |
 | Hunger Daemon | 60130 | [60130-hunger-daemon.json](./60130-hunger-daemon.json) |
-| Hunger Dungeon | 25850 | [25850-hunger-dungeon.json](./25850-hunger-dungeon.json) |
 | Hunger Dungeon: Deluxe Edition | 53193 | [53193-hunger-dungeon-deluxe-edition.json](./53193-hunger-dungeon-deluxe-edition.json) |
 | Hunger Dungeon: New Challenger Pack | 170319 | [170319-hunger-dungeon-new-challenger-pack.json](./170319-hunger-dungeon-new-challenger-pack.json) |
 | Hunger in Paradise | 152798 | [152798-hunger-in-paradise.json](./152798-hunger-in-paradise.json) |
@@ -14015,7 +14009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunted Within: The Walls | 346351 | [346351-hunted-within-the-walls.json](./346351-hunted-within-the-walls.json) |
 | Hunted: Kalevala | 235889 | [235889-hunted-kalevala.json](./235889-hunted-kalevala.json) |
 | Hunted: Kobayashi Tower | 160082 | [160082-hunted-kobayashi-tower.json](./160082-hunted-kobayashi-tower.json) |
-| Hunted: One Step Too Far | 25874 | [25874-hunted-one-step-too-far.json](./25874-hunted-one-step-too-far.json) |
 | Hunted: Survive the Night | 211787 | [211787-hunted-survive-the-night.json](./211787-hunted-survive-the-night.json) |
 | Hunted: The Demon's Forge | 505 | [505-hunted-the-demons-forge.json](./505-hunted-the-demons-forge.json) |
 | Hunter | 112716 | [112716-hunter.json](./112716-hunter.json) |
