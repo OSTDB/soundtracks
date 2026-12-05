@@ -7003,6 +7003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chaos Faction Legacy Collection | 333776 | [333776-chaos-faction-legacy-collection.json](./333776-chaos-faction-legacy-collection.json) |
 | Chaos Field | 124006 | [124006-chaos-field.json](./124006-chaos-field.json) |
 | Chaos Field: New Order | 43458 | [43458-chaos-field-new-order.json](./43458-chaos-field-new-order.json) |
+| Chaos Football Club | 432880 | [432880-chaos-football-club.json](./432880-chaos-football-club.json) |
 | Chaos Frenzy | 295347 | [295347-chaos-frenzy.json](./295347-chaos-frenzy.json) |
 | Chaos Front | 291490 | [291490-chaos-front.json](./291490-chaos-front.json) |
 | Chaos Galaxy | 126953 | [126953-chaos-galaxy.json](./126953-chaos-galaxy.json) |
@@ -11049,6 +11050,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CityDriver: Autobahn Nord | 272188 | [272188-citydriver-autobahn-nord.json](./272188-citydriver-autobahn-nord.json) |
 | CityDriver: Ferdinand Habanero Turbo | 252237 | [252237-citydriver-ferdinand-habanero-turbo.json](./252237-citydriver-ferdinand-habanero-turbo.json) |
 | CityDriver: Moruga Turbo | 315619 | [315619-citydriver-moruga-turbo.json](./315619-citydriver-moruga-turbo.json) |
+| CityGenesis | 432768 | [432768-citygenesis.json](./432768-citygenesis.json) |
 | Cityglitch | 86747 | [86747-cityglitch.json](./86747-cityglitch.json) |
 | CityInc | 307902 | [307902-cityinc.json](./307902-cityinc.json) |
 | CityLights - San Francisco | 112904 | [112904-citylights-san-francisco.json](./112904-citylights-san-francisco.json) |
@@ -15525,6 +15527,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ConcernedApe's Haunted Chocolatier | 178101 | [178101-concernedapes-haunted-chocolatier.json](./178101-concernedapes-haunted-chocolatier.json) |
 | Concert | 247542 | [247542-concert.json](./247542-concert.json) |
 | Concert Kings: Music Tycoon | 234502 | [234502-concert-kings-music-tycoon.json](./234502-concert-kings-music-tycoon.json) |
+| Concerto | 432838 | [432838-concerto.json](./432838-concerto.json) |
 | Concerto Gate | 94709 | [94709-concerto-gate.json](./94709-concerto-gate.json) |
 | Concerto Note | 60053 | [60053-concerto-note.json](./60053-concerto-note.json) |
 | Concerto on White | 189029 | [189029-concerto-on-white.json](./189029-concerto-on-white.json) |
@@ -23430,6 +23433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cute Space Bosses | 114687 | [114687-cute-space-bosses.json](./114687-cute-space-bosses.json) |
 | Cute Star Heroes | 349471 | [349471-cute-star-heroes.json](./349471-cute-star-heroes.json) |
 | Cute Suika: Big Watermelon | 284722 | [284722-cute-suika-big-watermelon.json](./284722-cute-suika-big-watermelon.json) |
+| Cute Survivors Zero | 432776 | [432776-cute-survivors-zero.json](./432776-cute-survivors-zero.json) |
 | Cute Techno Slayer: Re Seele | 379700 | [379700-cute-techno-slayer-re-seele.json](./379700-cute-techno-slayer-re-seele.json) |
 | Cute Things Dying Violently | 12394 | [12394-cute-things-dying-violently.json](./12394-cute-things-dying-violently.json) |
 | Cute Train | 203148 | [203148-cute-train.json](./203148-cute-train.json) |
