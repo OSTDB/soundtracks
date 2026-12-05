@@ -15333,6 +15333,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bop It! The Video Game | 368758 | [368758-bop-it-the-video-game.json](./368758-bop-it-the-video-game.json) |
 | Bop the Blox | 102265 | [102265-bop-the-blox.json](./102265-bop-the-blox.json) |
 | Bop'n Rumble | 47219 | [47219-bopn-rumble.json](./47219-bopn-rumble.json) |
+| BopCity | 413888 | [413888-bopcity.json](./413888-bopcity.json) |
 | Bopimo! | 325696 | [325696-bopimo.json](./325696-bopimo.json) |
 | Bopp File | 309537 | [309537-bopp-file.json](./309537-bopp-file.json) |
 | Boppin' | 14333 | [14333-boppin.json](./14333-boppin.json) |
