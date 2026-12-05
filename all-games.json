@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T11:25:59.920Z",
-  "total_soundtracks": 4041,
+  "generated_at": "2026-12-05T12:16:02.149Z",
+  "total_soundtracks": 4042,
   "games": [
     {
       "igdb_id": 292844,
@@ -44043,6 +44043,20 @@
         {
           "album_name": "The Centennial Case: A Shijima Story Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2XnCjmIXhzJjMSMLjd1BKh",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 17769,
+      "game_name": "The Collider",
+      "game_url": "https://ostdb.net/games/the-collider",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e6d7c5c55684b328395ecbda",
+      "albums": [
+        {
+          "album_name": "The Collider Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3qJyBXy23XRgjpI2953uNV",
           "apple_music_url": "",
           "album_link_url": ""
         }
