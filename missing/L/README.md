@@ -62,6 +62,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | L.O.L. Surprise!: Laptop Divertido | 297739 | [297739-l-o-l-surprise-laptop-divertido.json](./297739-l-o-l-surprise-laptop-divertido.json) |
 | L.O.L. Surprise!: Laptop Tech | 297742 | [297742-l-o-l-surprise-laptop-tech.json](./297742-l-o-l-surprise-laptop-tech.json) |
 | L.O.L.: Lack of Love | 45799 | [45799-l-o-l-lack-of-love.json](./45799-l-o-l-lack-of-love.json) |
+| L.O.V.E ~Promise With Me~ | 431461 | [431461-l-o-v-e-promise-with-me.json](./431461-l-o-v-e-promise-with-me.json) |
+| L.O.V.E. 2 Parfe | 431462 | [431462-l-o-v-e-2-parfe.json](./431462-l-o-v-e-2-parfe.json) |
 | L.OD | 281253 | [281253-l-od.json](./281253-l-od.json) |
 | L.S.D.: Lasting Spiritual Derangement | 174018 | [174018-l-s-d-lasting-spiritual-derangement.json](./174018-l-s-d-lasting-spiritual-derangement.json) |
 | L.S.S II | 220836 | [220836-l-s-s-ii.json](./220836-l-s-s-ii.json) |
@@ -5035,6 +5037,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liberty Castle: Home of the Free | 199666 | [199666-liberty-castle-home-of-the-free.json](./199666-liberty-castle-home-of-the-free.json) |
 | Liberty City | 196522 | [196522-liberty-city.json](./196522-liberty-city.json) |
 | Liberty City Preservation Project | 334671 | [334671-liberty-city-preservation-project.json](./334671-liberty-city-preservation-project.json) |
+| Liberty City VR | 431458 | [431458-liberty-city-vr.json](./431458-liberty-city-vr.json) |
 | Liberty Extended | 414988 | [414988-liberty-extended.json](./414988-liberty-extended.json) |
 | Liberty Fighters | 155685 | [155685-liberty-fighters.json](./155685-liberty-fighters.json) |
 | Liberty or Death | 45776 | [45776-liberty-or-death.json](./45776-liberty-or-death.json) |
@@ -7668,6 +7671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LMNO | 79788 | [79788-lmno.json](./79788-lmno.json) |
 | LN of Zombies | 206434 | [206434-ln-of-zombies.json](./206434-ln-of-zombies.json) |
 | Lo and Behold | 371874 | [371874-lo-and-behold.json](./371874-lo-and-behold.json) |
+| Lo que aún brilla | 431435 | [431435-lo-que-aun-brilla.json](./431435-lo-que-aun-brilla.json) |
 | Lo Wang's Last Island: Uncut | 416807 | [416807-lo-wangs-last-island-uncut.json](./416807-lo-wangs-last-island-uncut.json) |
 | Lo-fi | 179620 | [179620-lo-fi.json](./179620-lo-fi.json) |
 | Lo-Fi Golf | 360684 | [360684-lo-fi-golf.json](./360684-lo-fi-golf.json) |
