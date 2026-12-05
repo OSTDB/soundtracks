@@ -951,6 +951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halloweens | 282396 | [282396-halloweens.json](./282396-halloweens.json) |
 | HalloweenStory | 121893 | [121893-halloweenstory.json](./121893-halloweenstory.json) |
 | Hallowlands | 203674 | [203674-hallowlands.json](./203674-hallowlands.json) |
+| Hallowmere: Squad Battler | 427712 | [427712-hallowmere-squad-battler.json](./427712-hallowmere-squad-battler.json) |
 | Hallows Hill | 407385 | [407385-hallows-hill.json](./407385-hallows-hill.json) |
 | Hallows' Eve | 74961 | [74961-hallows-eve.json](./74961-hallows-eve.json) |
 | Hallrunner | 135866 | [135866-hallrunner.json](./135866-hallrunner.json) |
@@ -1131,6 +1132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ham's Kitchen | 323822 | [323822-hams-kitchen.json](./323822-hams-kitchen.json) |
 | Hamachi the Psychotic Killer | 223655 | [223655-hamachi-the-psychotic-killer.json](./223655-hamachi-the-psychotic-killer.json) |
 | Hamam: The Steaming Backrooms | 387445 | [387445-hamam-the-steaming-backrooms.json](./387445-hamam-the-steaming-backrooms.json) |
+| Hamamatsu Gyouza Game | 428812 | [428812-hamamatsu-gyouza-game.json](./428812-hamamatsu-gyouza-game.json) |
 | Hamatora: Look at Smoking World | 60542 | [60542-hamatora-look-at-smoking-world.json](./60542-hamatora-look-at-smoking-world.json) |
 | Hamayumishi: The Night Parade of a Hundred Yokai | 416271 | [416271-hamayumishi-the-night-parade-of-a-hundred-yokai.json](./416271-hamayumishi-the-night-parade-of-a-hundred-yokai.json) |
 | Hamb: Rotari | 402916 | [402916-hamb-rotari.json](./402916-hamb-rotari.json) |
@@ -3002,6 +3004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatsune Miku Connecting Puzzle Tamagotori: Deluxe | 425219 | [425219-hatsune-miku-connecting-puzzle-tamagotori-deluxe.json](./425219-hatsune-miku-connecting-puzzle-tamagotori-deluxe.json) |
 | Hatsune Miku Connecting Puzzle Tamagotori: Kagamine Rin / Len Happy 14th Birthday | 213300 | [213300-hatsune-miku-connecting-puzzle-tamagotori-kagamine-rin-len-happy-14th-birthday.json](./213300-hatsune-miku-connecting-puzzle-tamagotori-kagamine-rin-len-happy-14th-birthday.json) |
 | Hatsune Miku Connecting Puzzle Tamagotori: Snow Miku 2022 | 213223 | [213223-hatsune-miku-connecting-puzzle-tamagotori-snow-miku-2022.json](./213223-hatsune-miku-connecting-puzzle-tamagotori-snow-miku-2022.json) |
+| Hatsune Miku in Sonic 1 | 427628 | [427628-hatsune-miku-in-sonic-1.json](./427628-hatsune-miku-in-sonic-1.json) |
 | Hatsune Miku Jigsaw Puzzle | 194617 | [194617-hatsune-miku-jigsaw-puzzle.json](./194617-hatsune-miku-jigsaw-puzzle.json) |
 | Hatsune Miku Logic Paint | 144758 | [144758-hatsune-miku-logic-paint.json](./144758-hatsune-miku-logic-paint.json) |
 | Hatsune Miku Logic Paint S | 144759 | [144759-hatsune-miku-logic-paint-s.json](./144759-hatsune-miku-logic-paint-s.json) |
@@ -14259,6 +14262,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hurt | 144157 | [144157-hurt.json](./144157-hurt.json) |
 | Hurt Me Plenty | 20248 | [20248-hurt-me-plenty.json](./20248-hurt-me-plenty.json) |
 | Hurtbreak Wonderland | 428336 | [428336-hurtbreak-wonderland.json](./428336-hurtbreak-wonderland.json) |
+| Hurtbreak Wonderland + | 428339 | [428339-hurtbreak-wonderland.json](./428339-hurtbreak-wonderland.json) |
 | Hurtful Tower | 178223 | [178223-hurtful-tower.json](./178223-hurtful-tower.json) |
 | Hurtworld | 15443 | [15443-hurtworld.json](./15443-hurtworld.json) |
 | Huru Beach Party | 24769 | [24769-huru-beach-party.json](./24769-huru-beach-party.json) |
