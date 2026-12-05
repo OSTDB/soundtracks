@@ -1997,7 +1997,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fancy Skiing 2: Online | 105312 | [105312-fancy-skiing-2-online.json](./105312-fancy-skiing-2-online.json) |
 | Fancy Skiing III Pro | 150408 | [150408-fancy-skiing-iii-pro.json](./150408-fancy-skiing-iii-pro.json) |
 | Fancy Skiing: Speed | 119866 | [119866-fancy-skiing-speed.json](./119866-fancy-skiing-speed.json) |
-| Fancy Skulls | 17535 | [17535-fancy-skulls.json](./17535-fancy-skulls.json) |
 | Fancy Slingshot VR | 31670 | [31670-fancy-slingshot-vr.json](./31670-fancy-slingshot-vr.json) |
 | Fancy Snowboarding | 102010 | [102010-fancy-snowboarding.json](./102010-fancy-snowboarding.json) |
 | Fancy Solitaire | 147422 | [147422-fancy-solitaire.json](./147422-fancy-solitaire.json) |
@@ -8742,7 +8741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flashloft's Slots | 232268 | [232268-flashlofts-slots.json](./232268-flashlofts-slots.json) |
 | Flashloop | 348337 | [348337-flashloop.json](./348337-flashloop.json) |
 | Flashman Gold | 275380 | [275380-flashman-gold.json](./275380-flashman-gold.json) |
-| Flashout 2 | 17357 | [17357-flashout-2.json](./17357-flashout-2.json) |
 | Flashout 3D | 39206 | [39206-flashout-3d.json](./39206-flashout-3d.json) |
 | Flashout 3D: Enhanced Edition | 214676 | [214676-flashout-3d-enhanced-edition.json](./214676-flashout-3d-enhanced-edition.json) |
 | Flashout III | 199568 | [199568-flashout-iii.json](./199568-flashout-iii.json) |
@@ -13290,7 +13288,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fray in Magical Adventure CD: Xak Gaiden | 65273 | [65273-fray-in-magical-adventure-cd-xak-gaiden.json](./65273-fray-in-magical-adventure-cd-xak-gaiden.json) |
 | Fray: Shugyou-hen | 130763 | [130763-fray-shugyou-hen.json](./130763-fray-shugyou-hen.json) |
 | Frayed | 292314 | [292314-frayed.json](./292314-frayed.json) |
-| Frayed Knights: The Skull of S'makh-Daon | 17649 | [17649-frayed-knights-the-skull-of-smakh-daon.json](./17649-frayed-knights-the-skull-of-smakh-daon.json) |
 | Frayhem | 146723 | [146723-frayhem.json](./146723-frayhem.json) |
 | Fraymakers | 141090 | [141090-fraymakers.json](./141090-fraymakers.json) |
 | Fraymakers: Mickey's Speedway USA | 331015 | [331015-fraymakers-mickeys-speedway-usa.json](./331015-fraymakers-mickeys-speedway-usa.json) |
@@ -13319,7 +13316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freakland | 216722 | [216722-freakland.json](./216722-freakland.json) |
 | Freakout | 228929 | [228929-freakout.json](./228929-freakout.json) |
 | Freakout: Calamity TV Show | 102150 | [102150-freakout-calamity-tv-show.json](./102150-freakout-calamity-tv-show.json) |
-| FreakOut: Extreme Freeride | 17493 | [17493-freakout-extreme-freeride.json](./17493-freakout-extreme-freeride.json) |
 | Freaks! | 113549 | [113549-freaks.json](./113549-freaks.json) |
 | Freakshow | 348840 | [348840-freakshow.json](./348840-freakshow.json) |
 | Freakshow: Anniversary | 99575 | [99575-freakshow-anniversary.json](./99575-freakshow-anniversary.json) |
@@ -14737,7 +14733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frontline: Assault Corps WW2 | 340264 | [340264-frontline-assault-corps-ww2.json](./340264-frontline-assault-corps-ww2.json) |
 | Frontline: Panzer Blitzkrieg! | 131650 | [131650-frontline-panzer-blitzkrieg.json](./131650-frontline-panzer-blitzkrieg.json) |
 | Frontline: Panzers & Generals Vol. I | 378608 | [378608-frontline-panzers-and-generals-vol-i.json](./378608-frontline-panzers-and-generals-vol-i.json) |
-| Frontline: Road to Moscow | 17526 | [17526-frontline-road-to-moscow.json](./17526-frontline-road-to-moscow.json) |
 | Frontline: The Great Patriotic War | 127577 | [127577-frontline-the-great-patriotic-war.json](./127577-frontline-the-great-patriotic-war.json) |
 | Frontline: The Longest Day | 175270 | [175270-frontline-the-longest-day.json](./175270-frontline-the-longest-day.json) |
 | Frontline: The Longest Day | 17610 | [17610-frontline-the-longest-day.json](./17610-frontline-the-longest-day.json) |
