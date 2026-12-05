@@ -5424,6 +5424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Be My Princess: Party | 238420 | [238420-be-my-princess-party.json](./238420-be-my-princess-party.json) |
 | Be my sword! | 225385 | [225385-be-my-sword.json](./225385-be-my-sword.json) |
 | Be My Valentine | 101865 | [101865-be-my-valentine.json](./101865-be-my-valentine.json) |
+| Be Normal | 433292 | [433292-be-normal.json](./433292-be-normal.json) |
 | Be Not Afraid A.K.A. Seraphim Horror Show!? | 143552 | [143552-be-not-afraid-a-k-a-seraphim-horror-show.json](./143552-be-not-afraid-a-k-a-seraphim-horror-show.json) |
 | Be Not Afraid, But Run | 283990 | [283990-be-not-afraid-but-run.json](./283990-be-not-afraid-but-run.json) |
 | Be Not Afraid: Threads of Light | 383098 | [383098-be-not-afraid-threads-of-light.json](./383098-be-not-afraid-threads-of-light.json) |
@@ -7538,6 +7539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bento Bugs | 329354 | [329354-bento-bugs.json](./329354-bento-bugs.json) |
 | Bento Fujiyama Tamagoyaki | 233301 | [233301-bento-fujiyama-tamagoyaki.json](./233301-bento-fujiyama-tamagoyaki.json) |
 | Bento no Subarashisa wo Ano 2-do 3-do: Nama-ham to Yaki-udon Hen | 336179 | [336179-bento-no-subarashisa-wo-ano-2-do-3-do-nama-ham-to-yaki-udon-hen.json](./336179-bento-no-subarashisa-wo-ano-2-do-3-do-nama-ham-to-yaki-udon-hen.json) |
+| Bento Story | 433241 | [433241-bento-story.json](./433241-bento-story.json) |
 | BentoBlox | 108913 | [108913-bentoblox.json](./108913-bentoblox.json) |
 | BentoBot | 102084 | [102084-bentobot.json](./102084-bentobot.json) |
 | Beodara | 178128 | [178128-beodara.json](./178128-beodara.json) |
@@ -8661,6 +8663,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Hunt | 329021 | [329021-big-hunt.json](./329021-big-hunt.json) |
 | Big Hunt: Paint Town Black Red | 107009 | [107009-big-hunt-paint-town-black-red.json](./107009-big-hunt-paint-town-black-red.json) |
 | Big Hunter | 133028 | [133028-big-hunter.json](./133028-big-hunter.json) |
+| Big Ice | 433276 | [433276-big-ice.json](./433276-big-ice.json) |
 | Big Ice Tower Tiny Square | 212887 | [212887-big-ice-tower-tiny-square.json](./212887-big-ice-tower-tiny-square.json) |
 | Big Ichigeki! Pachi-Slot Daikouryaku | 38158 | [38158-big-ichigeki-pachi-slot-daikouryaku.json](./38158-big-ichigeki-pachi-slot-daikouryaku.json) |
 | Big Ichigeki! Pachi-Slot Daikouryaku 2: Universal Collection | 38157 | [38157-big-ichigeki-pachi-slot-daikouryaku-2-universal-collection.json](./38157-big-ichigeki-pachi-slot-daikouryaku-2-universal-collection.json) |
