@@ -13116,6 +13116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Code: Dead Ends | 254612 | [254612-code-dead-ends.json](./254612-code-dead-ends.json) |
 | Code: Dino-H | 144159 | [144159-code-dino-h.json](./144159-code-dino-h.json) |
 | Code: Europe | 73848 | [73848-code-europe.json](./73848-code-europe.json) |
+| Code: Inferno | 429920 | [429920-code-inferno.json](./429920-code-inferno.json) |
 | Code: Lunch-13 | 103066 | [103066-code-lunch-13.json](./103066-code-lunch-13.json) |
 | Code: Mirage | 193817 | [193817-code-mirage.json](./193817-code-mirage.json) |
 | Code: OOC | 413828 | [413828-code-ooc.json](./413828-code-ooc.json) |
@@ -15468,6 +15469,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Con 10 Sedi | 267163 | [267163-con-10-sedi.json](./267163-con-10-sedi.json) |
 | Con Man: The Game | 76571 | [76571-con-man-the-game.json](./76571-con-man-the-game.json) |
 | Con Rồng Cháu Tiên | 151876 | [151876-con-rong-chau-tien.json](./151876-con-rong-chau-tien.json) |
+| Con-Cafe Concerto | 430013 | [430013-con-cafe-concerto.json](./430013-con-cafe-concerto.json) |
 | Con-Quest | 13512 | [13512-con-quest.json](./13512-con-quest.json) |
 | Con-Quest | 140569 | [140569-con-quest.json](./140569-con-quest.json) |
 | Con-Quest! Poké-con | 282956 | [282956-con-quest-poke-con.json](./282956-con-quest-poke-con.json) |
@@ -16054,6 +16056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conspiracy Field: Snow Trap | 368389 | [368389-conspiracy-field-snow-trap.json](./368389-conspiracy-field-snow-trap.json) |
 | Conspiracy Girls | 158534 | [158534-conspiracy-girls.json](./158534-conspiracy-girls.json) |
 | Conspiracy Girls: The Madness of Madison Delaroux | 219228 | [219228-conspiracy-girls-the-madness-of-madison-delaroux.json](./219228-conspiracy-girls-the-madness-of-madison-delaroux.json) |
+| Conspiracy: Below-Zero | 430105 | [430105-conspiracy-below-zero.json](./430105-conspiracy-below-zero.json) |
 | Conspiracy: Tower Defense | 236594 | [236594-conspiracy-tower-defense.json](./236594-conspiracy-tower-defense.json) |
 | Conspiracy: Weapons of Mass Destruction | 22310 | [22310-conspiracy-weapons-of-mass-destruction.json](./22310-conspiracy-weapons-of-mass-destruction.json) |
 | Conspiracy! | 151638 | [151638-conspiracy.json](./151638-conspiracy.json) |
