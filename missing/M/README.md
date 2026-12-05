@@ -7124,6 +7124,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mayu | 242712 | [242712-mayu.json](./242712-mayu.json) |
 | Mayu no Ori kara Mieru Sora | 407562 | [407562-mayu-no-ori-kara-mieru-sora.json](./407562-mayu-no-ori-kara-mieru-sora.json) |
 | Mayu: Last of the Yaksha | 197128 | [197128-mayu-last-of-the-yaksha.json](./197128-mayu-last-of-the-yaksha.json) |
+| Mayumi | 421481 | [421481-mayumi.json](./421481-mayumi.json) |
 | MayuShoot | 185960 | [185960-mayushoot.json](./185960-mayushoot.json) |
 | Maza | 276241 | [276241-maza.json](./276241-maza.json) |
 | Mazaica | 304598 | [304598-mazaica.json](./304598-mazaica.json) |
@@ -11864,6 +11865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metroid: Super Zero Mission | 42205 | [42205-metroid-super-zero-mission.json](./42205-metroid-super-zero-mission.json) |
 | Metroid: Takeover | 255384 | [255384-metroid-takeover.json](./255384-metroid-takeover.json) |
 | Metroid: The Blue Plague | 220779 | [220779-metroid-the-blue-plague.json](./220779-metroid-the-blue-plague.json) |
+| Metroid: The Threat Never Ends | 421286 | [421286-metroid-the-threat-never-ends.json](./421286-metroid-the-threat-never-ends.json) |
 | Metroidvania Bundle | 268482 | [268482-metroidvania-bundle.json](./268482-metroidvania-bundle.json) |
 | Metroidvania Maker | 407169 | [407169-metroidvania-maker.json](./407169-metroidvania-maker.json) |
 | Metroland | 201688 | [201688-metroland.json](./201688-metroland.json) |
@@ -16050,6 +16052,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mission Whilkas | 415754 | [415754-mission-whilkas.json](./415754-mission-whilkas.json) |
 | Mission X | 18648 | [18648-mission-x.json](./18648-mission-x.json) |
 | Mission X | 389795 | [389795-mission-x.json](./389795-mission-x.json) |
+| Mission X | 420941 | [420941-mission-x.json](./420941-mission-x.json) |
 | Mission XAM | 117224 | [117224-mission-xam.json](./117224-mission-xam.json) |
 | Mission Z | 157035 | [157035-mission-z.json](./157035-mission-z.json) |
 | Mission Zero | 208159 | [208159-mission-zero.json](./208159-mission-zero.json) |
@@ -20282,6 +20285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moshi, Kono Sekai ni Kami-sama ga Iru to Suru Naraba. | 131914 | [131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json](./131914-moshi-kono-sekai-ni-kami-sama-ga-iru-to-suru-naraba.json) |
 | Moshikashite? Obake no Shatekiya | 148186 | [148186-moshikashite-obake-no-shatekiya.json](./148186-moshikashite-obake-no-shatekiya.json) |
 | Moshimo Kioku wo Ushinatte Ijigen he Tobasaretemo | 430349 | [430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json](./430349-moshimo-kioku-wo-ushinatte-ijigen-he-tobasaretemo.json) |
+| Moshimo Tremors Dattara | 422020 | [422020-moshimo-tremors-dattara.json](./422020-moshimo-tremors-dattara.json) |
 | Moshinken Monogatari | 410898 | [410898-moshinken-monogatari.json](./410898-moshinken-monogatari.json) |
 | Moshling Boshling | 395530 | [395530-moshling-boshling.json](./395530-moshling-boshling.json) |
 | Moshling Rescue! | 395487 | [395487-moshling-rescue.json](./395487-moshling-rescue.json) |
