@@ -316,6 +316,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yanderella | 125858 | [125858-yanderella.json](./125858-yanderella.json) |
 | Yanderella Death Harem | 314805 | [314805-yanderella-death-harem.json](./314805-yanderella-death-harem.json) |
 | Yanderetale | 145771 | [145771-yanderetale.json](./145771-yanderetale.json) |
+| Yaneura no Kanojo | 430047 | [430047-yaneura-no-kanojo.json](./430047-yaneura-no-kanojo.json) |
 | YangBo Adventure | 81622 | [81622-yangbo-adventure.json](./81622-yangbo-adventure.json) |
 | Yangshuo Invasion | 321368 | [321368-yangshuo-invasion.json](./321368-yangshuo-invasion.json) |
 | Yánhuáng Dàlù | 130150 | [130150-yanhuang-dalu.json](./130150-yanhuang-dalu.json) |
