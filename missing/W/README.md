@@ -4172,6 +4172,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wet Girls | 338383 | [338383-wet-girls.json](./338383-wet-girls.json) |
 | Wet Nightmares | 158560 | [158560-wet-nightmares.json](./158560-wet-nightmares.json) |
 | Wet Passion | 338382 | [338382-wet-passion.json](./338382-wet-passion.json) |
+| Wet Recomp | 419572 | [419572-wet-recomp.json](./419572-wet-recomp.json) |
 | Wet Robot Dreams | 142351 | [142351-wet-robot-dreams.json](./142351-wet-robot-dreams.json) |
 | Wet Sand | 235587 | [235587-wet-sand.json](./235587-wet-sand.json) |
 | Wet Slits | 349277 | [349277-wet-slits.json](./349277-wet-slits.json) |
