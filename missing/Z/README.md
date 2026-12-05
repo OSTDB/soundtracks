@@ -2622,7 +2622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Park Tycoon | 52301 | [52301-zoo-park-tycoon.json](./52301-zoo-park-tycoon.json) |
 | Zoo Protocol | 411359 | [411359-zoo-protocol.json](./411359-zoo-protocol.json) |
 | Zoo Puzzle | 43236 | [43236-zoo-puzzle.json](./43236-zoo-puzzle.json) |
-| Zoo Rampage | 17622 | [17622-zoo-rampage.json](./17622-zoo-rampage.json) |
 | Zoo Rescue | 92301 | [92301-zoo-rescue.json](./92301-zoo-rescue.json) |
 | Zoo Rescue: Match 3 & Animals | 317878 | [317878-zoo-rescue-match-3-and-animals.json](./317878-zoo-rescue-match-3-and-animals.json) |
 | Zoo Resort 3D | 80281 | [80281-zoo-resort-3d.json](./80281-zoo-resort-3d.json) |
