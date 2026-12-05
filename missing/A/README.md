@@ -16338,6 +16338,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arkheim: Realms at War | 195110 | [195110-arkheim-realms-at-war.json](./195110-arkheim-realms-at-war.json) |
 | Arkhelom 3D | 35178 | [35178-arkhelom-3d.json](./35178-arkhelom-3d.json) |
 | Arkin | 35057 | [35057-arkin.json](./35057-arkin.json) |
+| Arkista's Ring | 432102 | [432102-arkistas-ring.json](./432102-arkistas-ring.json) |
+| Arkista's Ring: Damn Dirty Dwarves | 432103 | [432103-arkistas-ring-damn-dirty-dwarves.json](./432103-arkistas-ring-damn-dirty-dwarves.json) |
+| Arkista's Ring: Martyrs of Mayhem | 432104 | [432104-arkistas-ring-martyrs-of-mayhem.json](./432104-arkistas-ring-martyrs-of-mayhem.json) |
 | ArkLight | 52406 | [52406-arklight.json](./52406-arklight.json) |
 | Arkney: The Bone Road | 410059 | [410059-arkney-the-bone-road.json](./410059-arkney-the-bone-road.json) |
 | Arknights | 123395 | [123395-arknights.json](./123395-arknights.json) |
