@@ -14982,6 +14982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command & Conquer Remastered Collection | 112104 | [112104-command-and-conquer-remastered-collection.json](./112104-command-and-conquer-remastered-collection.json) |
 | Command & Conquer Remastered Collection: 25th Anniversary Edition | 404115 | [404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json](./404115-command-and-conquer-remastered-collection-25th-anniversary-edition.json) |
 | Command & Conquer Remastered Collection: Special Edition | 404116 | [404116-command-and-conquer-remastered-collection-special-edition.json](./404116-command-and-conquer-remastered-collection-special-edition.json) |
+| Command & Conquer: Armored Attack | 404180 | [404180-command-and-conquer-armored-attack.json](./404180-command-and-conquer-armored-attack.json) |
 | Command & Conquer: Attack Copter | 404183 | [404183-command-and-conquer-attack-copter.json](./404183-command-and-conquer-attack-copter.json) |
 | Command & Conquer: Collected | 404193 | [404193-command-and-conquer-collected.json](./404193-command-and-conquer-collected.json) |
 | Command & Conquer: Commemorative Edition | 403047 | [403047-command-and-conquer-commemorative-edition.json](./403047-command-and-conquer-commemorative-edition.json) |
@@ -17168,6 +17169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corndog | 215520 | [215520-corndog.json](./215520-corndog.json) |
 | Cornelius Cat in: How the Cat Saved Christmas | 421423 | [421423-cornelius-cat-in-how-the-cat-saved-christmas.json](./421423-cornelius-cat-in-how-the-cat-saved-christmas.json) |
 | Cornelius Cat in: The Uncontrollable Pest | 320099 | [320099-cornelius-cat-in-the-uncontrollable-pest.json](./320099-cornelius-cat-in-the-uncontrollable-pest.json) |
+| Cornell U. Hockey | 409439 | [409439-cornell-u-hockey.json](./409439-cornell-u-hockey.json) |
 | Corner BookShop | 359700 | [359700-corner-bookshop.json](./359700-corner-bookshop.json) |
 | Corner Cards | 374557 | [374557-corner-cards.json](./374557-corner-cards.json) |
 | Corner Clash | 390520 | [390520-corner-clash.json](./390520-corner-clash.json) |
@@ -21743,7 +21745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crystal Captor: Memory Chronicle Finale | 176760 | [176760-crystal-captor-memory-chronicle-finale.json](./176760-crystal-captor-memory-chronicle-finale.json) |
 | Crystal Castles | 11207 | [11207-crystal-castles.json](./11207-crystal-castles.json) |
 | Crystal Castles | 172792 | [172792-crystal-castles.json](./172792-crystal-castles.json) |
-| Crystal Catacombs | 17893 | [17893-crystal-catacombs.json](./17893-crystal-catacombs.json) |
 | Crystal Cave | 339343 | [339343-crystal-cave.json](./339343-crystal-cave.json) |
 | Crystal Cave Classic | 142326 | [142326-crystal-cave-classic.json](./142326-crystal-cave-classic.json) |
 | Crystal Cave Gold | 142325 | [142325-crystal-cave-gold.json](./142325-crystal-cave-gold.json) |
