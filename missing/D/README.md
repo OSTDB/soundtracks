@@ -4482,7 +4482,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Rising | 4797 | [4797-dead-rising.json](./4797-dead-rising.json) |
 | Dead Rising 2 | 496 | [496-dead-rising-2.json](./496-dead-rising-2.json) |
 | Dead Rising 2: Case West | 21764 | [21764-dead-rising-2-case-west.json](./21764-dead-rising-2-case-west.json) |
+| Dead Rising 2: Case West - Recompiled | 416731 | [416731-dead-rising-2-case-west-recompiled.json](./416731-dead-rising-2-case-west-recompiled.json) |
 | Dead Rising 2: Case Zero | 20409 | [20409-dead-rising-2-case-zero.json](./20409-dead-rising-2-case-zero.json) |
+| Dead Rising 2: Case Zero - Recompiled | 416730 | [416730-dead-rising-2-case-zero-recompiled.json](./416730-dead-rising-2-case-zero-recompiled.json) |
 | Dead Rising 2: Off the Record | 5924 | [5924-dead-rising-2-off-the-record.json](./5924-dead-rising-2-off-the-record.json) |
 | Dead Rising 2: Off the Record Plus - A Fan-Made Expansion | 398148 | [398148-dead-rising-2-off-the-record-plus-a-fan-made-expansion.json](./398148-dead-rising-2-off-the-record-plus-a-fan-made-expansion.json) |
 | Dead Rising 2: Zombrex Edition | 47369 | [47369-dead-rising-2-zombrex-edition.json](./47369-dead-rising-2-zombrex-edition.json) |
@@ -6993,6 +6995,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delicious: Emily's New Beginning | 30917 | [30917-delicious-emilys-new-beginning.json](./30917-delicious-emilys-new-beginning.json) |
 | Delicious: Emily's Road Trip - Collector's Edition | 358097 | [358097-delicious-emilys-road-trip-collectors-edition.json](./358097-delicious-emilys-road-trip-collectors-edition.json) |
 | Delicious: Emily's Taste of Fame | 89222 | [89222-delicious-emilys-taste-of-fame.json](./89222-delicious-emilys-taste-of-fame.json) |
+| Delicious: Emily's Taste of Truth | 417598 | [417598-delicious-emilys-taste-of-truth.json](./417598-delicious-emilys-taste-of-truth.json) |
 | Delicious: Emily's Tea Garden | 102692 | [102692-delicious-emilys-tea-garden.json](./102692-delicious-emilys-tea-garden.json) |
 | Delicious: Emily's True Love | 68946 | [68946-delicious-emilys-true-love.json](./68946-delicious-emilys-true-love.json) |
 | Delicious: Emily's Wonder Wedding | 88825 | [88825-delicious-emilys-wonder-wedding.json](./88825-delicious-emilys-wonder-wedding.json) |
