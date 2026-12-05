@@ -6456,6 +6456,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nkodice | 150587 | [150587-nkodice.json](./150587-nkodice.json) |
 | Nl | 178434 | [178434-nl.json](./178434-nl.json) |
 | NL Community | 334420 | [334420-nl-community.json](./334420-nl-community.json) |
+| NLC 7 | 426068 | [426068-nlc-7.json](./426068-nlc-7.json) |
 | NLC 7: Hard Edition | 324628 | [324628-nlc-7-hard-edition.json](./324628-nlc-7-hard-edition.json) |
 | NLdle | 342051 | [342051-nldle.json](./342051-nldle.json) |
 | NLL 11 | 62793 | [62793-nll-11.json](./62793-nll-11.json) |
@@ -7404,6 +7405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nom Nom | 225965 | [225965-nom-nom.json](./225965-nom-nom.json) |
 | Nom Nom Apocalypse | 104901 | [104901-nom-nom-apocalypse.json](./104901-nom-nom-apocalypse.json) |
 | Nom Nom Nom | 209650 | [209650-nom-nom-nom.json](./209650-nom-nom-nom.json) |
+| Nom Nom Nom 4 Fud: Dogs! | 425599 | [425599-nom-nom-nom-4-fud-dogs.json](./425599-nom-nom-nom-4-fud-dogs.json) |
 | Nom Nom: Cozy Forest Café | 258535 | [258535-nom-nom-cozy-forest-cafe.json](./258535-nom-nom-cozy-forest-cafe.json) |
 | Nom Plant | 328943 | [328943-nom-plant.json](./328943-nom-plant.json) |
 | Nom: Billion Year Timequest | 343566 | [343566-nom-billion-year-timequest.json](./343566-nom-billion-year-timequest.json) |
@@ -8468,6 +8470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NSMB Mario Vs Luigi: KKT's Gooffy little Mod | 328407 | [328407-nsmb-mario-vs-luigi-kkts-gooffy-little-mod.json](./328407-nsmb-mario-vs-luigi-kkts-gooffy-little-mod.json) |
 | NSMB: Mario vs. Luigi Online | 212845 | [212845-nsmb-mario-vs-luigi-online.json](./212845-nsmb-mario-vs-luigi-online.json) |
 | NSMB2: Mushroom Madness | 314097 | [314097-nsmb2-mushroom-madness.json](./314097-nsmb2-mushroom-madness.json) |
+| NSMBU Recomp | 425705 | [425705-nsmbu-recomp.json](./425705-nsmbu-recomp.json) |
 | NSMBW Superstar Mode | 327072 | [327072-nsmbw-superstar-mode.json](./327072-nsmbw-superstar-mode.json) |
 | NSMBWiicompiled | 428799 | [428799-nsmbwiicompiled.json](./428799-nsmbwiicompiled.json) |
 | NSR: Night Street Racing | 397954 | [397954-nsr-night-street-racing.json](./397954-nsr-night-street-racing.json) |
