@@ -2909,6 +2909,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geico Pinball | 264446 | [264446-geico-pinball.json](./264446-geico-pinball.json) |
 | Geimos | 64012 | [64012-geimos.json](./64012-geimos.json) |
 | Geimu Chagama Monogatari | 368721 | [368721-geimu-chagama-monogatari.json](./368721-geimu-chagama-monogatari.json) |
+| Geimu Kyoujin no Uchuu Ryokou | 425799 | [425799-geimu-kyoujin-no-uchuu-ryokou.json](./425799-geimu-kyoujin-no-uchuu-ryokou.json) |
 | Geisha | 12116 | [12116-geisha.json](./12116-geisha.json) |
 | Geisha Novia | 64058 | [64058-geisha-novia.json](./64058-geisha-novia.json) |
 | Geisha World | 292710 | [292710-geisha-world.json](./292710-geisha-world.json) |
