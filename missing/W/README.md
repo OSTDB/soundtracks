@@ -8992,7 +8992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordland 2 | 151265 | [151265-wordland-2.json](./151265-wordland-2.json) |
 | Wordland 3 | 153072 | [153072-wordland-3.json](./153072-wordland-3.json) |
 | Wordland: Let's Travel | 204928 | [204928-wordland-lets-travel.json](./204928-wordland-lets-travel.json) |
-| Wordlase | 28429 | [28429-wordlase.json](./28429-wordlase.json) |
 | Wordle | 265847 | [265847-wordle.json](./265847-wordle.json) |
 | Wordle | 311030 | [311030-wordle.json](./311030-wordle.json) |
 | Wordle 2 | 157751 | [157751-wordle-2.json](./157751-wordle-2.json) |
@@ -11053,7 +11052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wyrmspace Tactics | 380963 | [380963-wyrmspace-tactics.json](./380963-wyrmspace-tactics.json) |
 | Wyrmspan | 402644 | [402644-wyrmspan.json](./402644-wyrmspan.json) |
 | Wyrmstooth | 313267 | [313267-wyrmstooth.json](./313267-wyrmstooth.json) |
-| Wyrmsun | 28362 | [28362-wyrmsun.json](./28362-wyrmsun.json) |
 | Wyrmsun: Brising Faction Flair Pack | 224390 | [224390-wyrmsun-brising-faction-flair-pack.json](./224390-wyrmsun-brising-faction-flair-pack.json) |
 | Wyrmsun: Frankish Faction Flair Pack | 224389 | [224389-wyrmsun-frankish-faction-flair-pack.json](./224389-wyrmsun-frankish-faction-flair-pack.json) |
 | Wyrmsun: Joruvellir Faction Flair Pack | 224388 | [224388-wyrmsun-joruvellir-faction-flair-pack.json](./224388-wyrmsun-joruvellir-faction-flair-pack.json) |
