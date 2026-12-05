@@ -7012,7 +7012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seth Johnson's Sink or Skim | 82144 | [82144-seth-johnsons-sink-or-skim.json](./82144-seth-johnsons-sink-or-skim.json) |
 | Setheria: A Quest for Moonaris | 251974 | [251974-setheria-a-quest-for-moonaris.json](./251974-setheria-a-quest-for-moonaris.json) |
 | Sethi and the Inca Wizard | 321857 | [321857-sethi-and-the-inca-wizard.json](./321857-sethi-and-the-inca-wizard.json) |
-| Sethian | 26160 | [26160-sethian.json](./26160-sethian.json) |
 | Sethtek Driving Simulator | 121122 | [121122-sethtek-driving-simulator.json](./121122-sethtek-driving-simulator.json) |
 | Setlist | 431049 | [431049-setlist.json](./431049-setlist.json) |
 | SetPoint Volleyball | 422498 | [422498-setpoint-volleyball.json](./422498-setpoint-volleyball.json) |
