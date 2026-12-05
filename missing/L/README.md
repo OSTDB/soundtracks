@@ -4760,6 +4760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letux Game | 199469 | [199469-letux-game.json](./199469-letux-game.json) |
 | Letzte Worte VR | 111587 | [111587-letzte-worte-vr.json](./111587-letzte-worte-vr.json) |
 | Leucanthemum Eyes | 322889 | [322889-leucanthemum-eyes.json](./322889-leucanthemum-eyes.json) |
+| Leucanthemum Eyes: Reprise | 433143 | [433143-leucanthemum-eyes-reprise.json](./433143-leucanthemum-eyes-reprise.json) |
 | Leucistic Wyvern | 266657 | [266657-leucistic-wyvern.json](./266657-leucistic-wyvern.json) |
 | LeukoBlast! | 179295 | [179295-leukoblast.json](./179295-leukoblast.json) |
 | Levaluhta | 155380 | [155380-levaluhta.json](./155380-levaluhta.json) |
