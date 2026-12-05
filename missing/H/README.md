@@ -4167,7 +4167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heartwood Online | 258374 | [258374-heartwood-online.json](./258374-heartwood-online.json) |
 | Heartwood Village | 426628 | [426628-heartwood-village.json](./426628-heartwood-village.json) |
 | Hearty Haven: Amalgamated | 422867 | [422867-hearty-haven-amalgamated.json](./422867-hearty-haven-amalgamated.json) |
-| HeartZ | 18578 | [18578-heartz.json](./18578-heartz.json) |
 | HeartZ: Co-Hope Puzzles | 35803 | [35803-heartz-co-hope-puzzles.json](./35803-heartz-co-hope-puzzles.json) |
 | Heat | 113542 | [113542-heat.json](./113542-heat.json) |
 | Heat | 183400 | [183400-heat.json](./183400-heat.json) |
@@ -9732,7 +9731,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hit! Spin! Watermelon Party | 358658 | [358658-hit-spin-watermelon-party.json](./358658-hit-spin-watermelon-party.json) |
 | HitagiDrops | 286601 | [286601-hitagidrops.json](./286601-hitagidrops.json) |
 | Hitalick Challenge | 257576 | [257576-hitalick-challenge.json](./257576-hitalick-challenge.json) |
-| HitBox | 21982 | [21982-hitbox.json](./21982-hitbox.json) |
 | HitBox | 409256 | [409256-hitbox.json](./409256-hitbox.json) |
 | Hitboxer | 214418 | [214418-hitboxer.json](./214418-hitboxer.json) |
 | Hitchhike Wars | 261565 | [261565-hitchhike-wars.json](./261565-hitchhike-wars.json) |
@@ -14868,7 +14866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyperrail Detective | 272762 | [272762-hyperrail-detective.json](./272762-hyperrail-detective.json) |
 | HyperRogue | 35931 | [35931-hyperrogue.json](./35931-hyperrogue.json) |
 | Hyperscale | 410398 | [410398-hyperscale.json](./410398-hyperscale.json) |
-| Hypersensitive Bob | 18126 | [18126-hypersensitive-bob.json](./18126-hypersensitive-bob.json) |
 | HyperShift | 56238 | [56238-hypershift.json](./56238-hypershift.json) |
 | Hypership Out of Control | 35659 | [35659-hypership-out-of-control.json](./35659-hypership-out-of-control.json) |
 | HyperShip Out of Control 2 | 113291 | [113291-hypership-out-of-control-2.json](./113291-hypership-out-of-control-2.json) |
