@@ -736,7 +736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenopunch | 177990 | [177990-xenopunch.json](./177990-xenopunch.json) |
 | Xenopurge | 345292 | [345292-xenopurge.json](./345292-xenopurge.json) |
 | Xenoraid | 24028 | [24028-xenoraid.json](./24028-xenoraid.json) |
-| XenoRaptor | 17355 | [17355-xenoraptor.json](./17355-xenoraptor.json) |
 | Xenos Defense | 121480 | [121480-xenos-defense.json](./121480-xenos-defense.json) |
 | Xenos Hunters | 302411 | [302411-xenos-hunters.json](./302411-xenos-hunters.json) |
 | Xenos: Cartoon Creature Catcher | 272890 | [272890-xenos-cartoon-creature-catcher.json](./272890-xenos-cartoon-creature-catcher.json) |
@@ -1097,7 +1096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XSpeed | 211773 | [211773-xspeed.json](./211773-xspeed.json) |
 | XSpelunker | 360106 | [360106-xspelunker.json](./360106-xspelunker.json) |
 | XStoryPlayer | 79398 | [79398-xstoryplayer.json](./79398-xstoryplayer.json) |
-| Xsyon: Prelude | 17342 | [17342-xsyon-prelude.json](./17342-xsyon-prelude.json) |
 | Xterium: War of Alliances | 195922 | [195922-xterium-war-of-alliances.json](./195922-xterium-war-of-alliances.json) |
 | XThrust | 130046 | [130046-xthrust.json](./130046-xthrust.json) |
 | Xtodie | 62991 | [62991-xtodie.json](./62991-xtodie.json) |
