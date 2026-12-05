@@ -10222,6 +10222,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold The Noise | 292286 | [292286-hold-the-noise.json](./292286-hold-the-noise.json) |
 | Hold the Plates | 170073 | [170073-hold-the-plates.json](./170073-hold-the-plates.json) |
 | Hold the Rope | 397416 | [397416-hold-the-rope.json](./397416-hold-the-rope.json) |
+| Hold the Swarm | 433024 | [433024-hold-the-swarm.json](./433024-hold-the-swarm.json) |
 | Hold Up | 385504 | [385504-hold-up.json](./385504-hold-up.json) |
 | Hold Your Breadth DX | 374640 | [374640-hold-your-breadth-dx.json](./374640-hold-your-breadth-dx.json) |
 | Hold Your Breath | 421078 | [421078-hold-your-breath.json](./421078-hold-your-breath.json) |
@@ -11390,6 +11391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hookshot Runner | 341615 | [341615-hookshot-runner.json](./341615-hookshot-runner.json) |
 | HookShotVR | 143934 | [143934-hookshotvr.json](./143934-hookshotvr.json) |
 | Hooky McPegleg, Pirate Postman | 70813 | [70813-hooky-mcpegleg-pirate-postman.json](./70813-hooky-mcpegleg-pirate-postman.json) |
+| Hooligan | 433038 | [433038-hooligan.json](./433038-hooligan.json) |
 | Hooligan Crusoe | 283841 | [283841-hooligan-crusoe.json](./283841-hooligan-crusoe.json) |
 | Hooligan Fighters | 58963 | [58963-hooligan-fighters.json](./58963-hooligan-fighters.json) |
 | Hooligan James | 215342 | [215342-hooligan-james.json](./215342-hooligan-james.json) |
@@ -13099,6 +13101,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How 2 Escape | 237741 | [237741-how-2-escape.json](./237741-how-2-escape.json) |
 | How 2 Escape Collection | 351230 | [351230-how-2-escape-collection.json](./351230-how-2-escape-collection.json) |
 | How 2 Escape: Lost Submarine | 335838 | [335838-how-2-escape-lost-submarine.json](./335838-how-2-escape-lost-submarine.json) |
+| How 2D Girl Ends Up in Siberia | 433021 | [433021-how-2d-girl-ends-up-in-siberia.json](./433021-how-2d-girl-ends-up-in-siberia.json) |
 | How a Body Sounds | 338646 | [338646-how-a-body-sounds.json](./338646-how-a-body-sounds.json) |
 | How a Healthy Hentai Administers Public Service | 207261 | [207261-how-a-healthy-hentai-administers-public-service.json](./207261-how-a-healthy-hentai-administers-public-service.json) |
 | How a Retired Strategist Saved the Country | 221199 | [221199-how-a-retired-strategist-saved-the-country.json](./221199-how-a-retired-strategist-saved-the-country.json) |
