@@ -4212,6 +4212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heathen's Forge | 176658 | [176658-heathens-forge.json](./176658-heathens-forge.json) |
 | Heather The Smither | 297961 | [297961-heather-the-smither.json](./297961-heather-the-smither.json) |
 | Heather Wreath: The Reporter | 340423 | [340423-heather-wreath-the-reporter.json](./340423-heather-wreath-the-reporter.json) |
+| Heather's Haunted House Party | 432326 | [432326-heathers-haunted-house-party.json](./432326-heathers-haunted-house-party.json) |
 | Heathkit DND | 2881 | [2881-heathkit-dnd.json](./2881-heathkit-dnd.json) |
 | Heathrow | 92752 | [92752-heathrow.json](./92752-heathrow.json) |
 | Heathrow International Air Traffic Control | 133440 | [133440-heathrow-international-air-traffic-control.json](./133440-heathrow-international-air-traffic-control.json) |
@@ -7489,6 +7490,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hex Mahjong 3D | 200133 | [200133-hex-mahjong-3d.json](./200133-hex-mahjong-3d.json) |
 | Hex Mech Ball | 417126 | [417126-hex-mech-ball.json](./417126-hex-mech-ball.json) |
 | Hex Mechs | 103555 | [103555-hex-mechs.json](./103555-hex-mechs.json) |
+| Hex Merge Puzzle | 432289 | [432289-hex-merge-puzzle.json](./432289-hex-merge-puzzle.json) |
 | Hex of Steel | 147277 | [147277-hex-of-steel.json](./147277-hex-of-steel.json) |
 | Hex of the Lich | 164889 | [164889-hex-of-the-lich.json](./164889-hex-of-the-lich.json) |
 | Hex Park | 380134 | [380134-hex-park.json](./380134-hex-park.json) |
@@ -7811,6 +7813,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HexRoller | 253015 | [253015-hexroller.json](./253015-hexroller.json) |
 | Hexseeker | 289285 | [289285-hexseeker.json](./289285-hexseeker.json) |
 | Hexsequence | 176153 | [176153-hexsequence.json](./176153-hexsequence.json) |
+| Hexstead | 432276 | [432276-hexstead.json](./432276-hexstead.json) |
 | HexSwarm: Hostile Worlds | 389721 | [389721-hexswarm-hostile-worlds.json](./389721-hexswarm-hostile-worlds.json) |
 | Hextalia | 353966 | [353966-hextalia.json](./353966-hextalia.json) |
 | HexTD | 212834 | [212834-hextd.json](./212834-hextd.json) |
@@ -10686,6 +10689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy War | 273484 | [273484-holy-war.json](./273484-holy-war.json) |
 | Holy Warrior | 121574 | [121574-holy-warrior.json](./121574-holy-warrior.json) |
 | Holy Wars: Sons of Enoch | 329501 | [329501-holy-wars-sons-of-enoch.json](./329501-holy-wars-sons-of-enoch.json) |
+| Holy_Denpa_Girl.cult | 432351 | [432351-holy-denpa-girl-cult.json](./432351-holy-denpa-girl-cult.json) |
 | Holyday City | 101933 | [101933-holyday-city.json](./101933-holyday-city.json) |
 | Holyday City: Reloaded | 76536 | [76536-holyday-city-reloaded.json](./76536-holyday-city-reloaded.json) |
 | HolyHunt | 241791 | [241791-holyhunt.json](./241791-holyhunt.json) |
