@@ -2054,6 +2054,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol Mystic Knightess Fyllia: Downfall Life Filled With Humiliation | 98600 | [98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json](./98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json) |
 | Idol of Fear | 414400 | [414400-idol-of-fear.json](./414400-idol-of-fear.json) |
 | Idol Office | 432942 | [432942-idol-office.json](./432942-idol-office.json) |
+| Idol on Duty | 433144 | [433144-idol-on-duty.json](./433144-idol-on-duty.json) |
 | Idol Party | 309834 | [309834-idol-party.json](./309834-idol-party.json) |
 | Idol Party II | 372253 | [372253-idol-party-ii.json](./372253-idol-party-ii.json) |
 | Idol Planet | 297013 | [297013-idol-planet.json](./297013-idol-planet.json) |
@@ -4452,6 +4453,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Monkeys | 57095 | [57095-infinite-monkeys.json](./57095-infinite-monkeys.json) |
 | Infinite Museum | 405804 | [405804-infinite-museum.json](./405804-infinite-museum.json) |
 | Infinite Onslaught | 332295 | [332295-infinite-onslaught.json](./332295-infinite-onslaught.json) |
+| Infinite Orienteering: The Hiker's Path | 433147 | [433147-infinite-orienteering-the-hikers-path.json](./433147-infinite-orienteering-the-hikers-path.json) |
 | Infinite Origin | 348825 | [348825-infinite-origin.json](./348825-infinite-origin.json) |
 | Infinite Passengers | 88161 | [88161-infinite-passengers.json](./88161-infinite-passengers.json) |
 | Infinite Patience | 113909 | [113909-infinite-patience.json](./113909-infinite-patience.json) |
