@@ -8433,6 +8433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flagaroo | 321201 | [321201-flagaroo.json](./321201-flagaroo.json) |
 | Flagdashers | 289871 | [289871-flagdashers.json](./289871-flagdashers.json) |
 | Flagdle | 280456 | [280456-flagdle.json](./280456-flagdle.json) |
+| Flagdle | 432026 | [432026-flagdle.json](./432026-flagdle.json) |
 | Flagdoku | 333550 | [333550-flagdoku.json](./333550-flagdoku.json) |
 | Flagfights | 127721 | [127721-flagfights.json](./127721-flagfights.json) |
 | Flagged Down | 297076 | [297076-flagged-down.json](./297076-flagged-down.json) |
