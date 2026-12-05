@@ -15973,6 +15973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bouncy Bob | 53092 | [53092-bouncy-bob.json](./53092-bouncy-bob.json) |
 | Bouncy Bob 2 | 125663 | [125663-bouncy-bob-2.json](./125663-bouncy-bob-2.json) |
 | Bouncy Brain | 388273 | [388273-bouncy-brain.json](./388273-bouncy-brain.json) |
+| Bouncy Brawl | 432889 | [432889-bouncy-brawl.json](./432889-bouncy-brawl.json) |
 | Bouncy Bread | 338014 | [338014-bouncy-bread.json](./338014-bouncy-bread.json) |
 | Bouncy Bullets | 119889 | [119889-bouncy-bullets.json](./119889-bouncy-bullets.json) |
 | Bouncy Bullets 2 | 172842 | [172842-bouncy-bullets-2.json](./172842-bouncy-bullets-2.json) |
