@@ -1832,6 +1832,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamma Zero | 332923 | [332923-gamma-zero.json](./332923-gamma-zero.json) |
 | Gamma-Attack | 40667 | [40667-gamma-attack.json](./40667-gamma-attack.json) |
 | Gamma64 | 221989 | [221989-gamma64.json](./221989-gamma64.json) |
+| Gammon42 | 433008 | [433008-gammon42.json](./433008-gammon42.json) |
 | Gamocracy One: Legend of Robo7 | 354719 | [354719-gamocracy-one-legend-of-robo7.json](./354719-gamocracy-one-legend-of-robo7.json) |
 | Gamp | 25717 | [25717-gamp.json](./25717-gamp.json) |
 | Gamshal: The Forsaken Monk | 184156 | [184156-gamshal-the-forsaken-monk.json](./184156-gamshal-the-forsaken-monk.json) |
@@ -8665,6 +8666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goudall | 350616 | [350616-goudall.json](./350616-goudall.json) |
 | Gǒudàn Shénmàoxiǎn: Hěn Shǎ Hěn Tiānzhēn | 153336 | [153336-goudan-shenmaoxian-hen-sha-hen-tianzhen.json](./153336-goudan-shenmaoxian-hen-sha-hen-tianzhen.json) |
 | Goudou Manif | 333077 | [333077-goudou-manif.json](./333077-goudou-manif.json) |
+| Gouen no Soleil VS Shirogane no Soleil Crossover | 432999 | [432999-gouen-no-soleil-vs-shirogane-no-soleil-crossover.json](./432999-gouen-no-soleil-vs-shirogane-no-soleil-crossover.json) |
 | Goukaku Boy Series: Z Kai Kyuukyoku no Eigo Koubun 285 | 354904 | [354904-goukaku-boy-series-z-kai-kyuukyoku-no-eigo-koubun-285.json](./354904-goukaku-boy-series-z-kai-kyuukyoku-no-eigo-koubun-285.json) |
 | Gouketsuji Ichizoku 2: Chottodake Saikyou Densetsu | 39573 | [39573-gouketsuji-ichizoku-2-chottodake-saikyou-densetsu.json](./39573-gouketsuji-ichizoku-2-chottodake-saikyou-densetsu.json) |
 | Gouketsuji Ichizoku Matsuri Senzo Kuyou | 65593 | [65593-gouketsuji-ichizoku-matsuri-senzo-kuyou.json](./65593-gouketsuji-ichizoku-matsuri-senzo-kuyou.json) |
@@ -9172,6 +9174,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Slam Tennis 2 | 7002 | [7002-grand-slam-tennis-2.json](./7002-grand-slam-tennis-2.json) |
 | Grand Slam Turkey Hunt | 46951 | [46951-grand-slam-turkey-hunt.json](./46951-grand-slam-turkey-hunt.json) |
 | Grand Soul Saga | 292629 | [292629-grand-soul-saga.json](./292629-grand-soul-saga.json) |
+| Grand Spectacle: Tidy up Together | 432920 | [432920-grand-spectacle-tidy-up-together.json](./432920-grand-spectacle-tidy-up-together.json) |
 | Grand Sphere | 59177 | [59177-grand-sphere.json](./59177-grand-sphere.json) |
 | Grand Story | 182554 | [182554-grand-story.json](./182554-grand-story.json) |
 | Grand Strategy | 110940 | [110940-grand-strategy.json](./110940-grand-strategy.json) |
