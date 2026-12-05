@@ -3546,6 +3546,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Genshin Impact: The Immovable God and the Eternal Euthymia | 257027 | [257027-genshin-impact-the-immovable-god-and-the-eternal-euthymia.json](./257027-genshin-impact-the-immovable-god-and-the-eternal-euthymia.json) |
 | Genshin Impact: The Morn a Thousand Roses Brings | 257449 | [257449-genshin-impact-the-morn-a-thousand-roses-brings.json](./257449-genshin-impact-the-morn-a-thousand-roses-brings.json) |
 | Genshin Impact: The Rainbow Destined to Burn | 316892 | [316892-genshin-impact-the-rainbow-destined-to-burn.json](./316892-genshin-impact-the-rainbow-destined-to-burn.json) |
+| Genshin Impact: The World She Loves | 433106 | [433106-genshin-impact-the-world-she-loves.json](./433106-genshin-impact-the-world-she-loves.json) |
 | Genshin Impact: To the Stars Shining in the Depths | 266492 | [266492-genshin-impact-to-the-stars-shining-in-the-depths.json](./266492-genshin-impact-to-the-stars-shining-in-the-depths.json) |
 | Genshin Impact: Truth Amongst the Pages of Purana | 400877 | [400877-genshin-impact-truth-amongst-the-pages-of-purana.json](./400877-genshin-impact-truth-amongst-the-pages-of-purana.json) |
 | Genshin Impact: Two Worlds Aflame, the Crimson Night Fades | 296820 | [296820-genshin-impact-two-worlds-aflame-the-crimson-night-fades.json](./296820-genshin-impact-two-worlds-aflame-the-crimson-night-fades.json) |
@@ -13228,6 +13229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GYATM: Dragon Edition | 130999 | [130999-gyatm-dragon-edition.json](./130999-gyatm-dragon-edition.json) |
 | Gyee | 198074 | [198074-gyee.json](./198074-gyee.json) |
 | Gyelfars | 188818 | [188818-gyelfars.json](./188818-gyelfars.json) |
+| Gyeonwoo's Love | 433157 | [433157-gyeonwoos-love.json](./433157-gyeonwoos-love.json) |
 | Gylt | 119247 | [119247-gylt.json](./119247-gylt.json) |
 | Gylt: Collector's Edition | 256177 | [256177-gylt-collectors-edition.json](./256177-gylt-collectors-edition.json) |
 | Gym Buddies | 352461 | [352461-gym-buddies.json](./352461-gym-buddies.json) |
