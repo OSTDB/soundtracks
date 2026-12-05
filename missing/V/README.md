@@ -236,7 +236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vagnerun | 324339 | [324339-vagnerun.json](./324339-vagnerun.json) |
 | Vagrant Fighter FX | 98259 | [98259-vagrant-fighter-fx.json](./98259-vagrant-fighter-fx.json) |
 | Vagrant Fury | 109831 | [109831-vagrant-fury.json](./109831-vagrant-fury.json) |
-| Vagrant Hearts | 25470 | [25470-vagrant-hearts.json](./25470-vagrant-hearts.json) |
 | Vagrant Hearts 2 | 35480 | [35480-vagrant-hearts-2.json](./35480-vagrant-hearts-2.json) |
 | Vagrant Hearts Zero | 28938 | [28938-vagrant-hearts-zero.json](./28938-vagrant-hearts-zero.json) |
 | Vagrant Knight | 238806 | [238806-vagrant-knight.json](./238806-vagrant-knight.json) |
@@ -1392,7 +1391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veil | 399914 | [399914-veil.json](./399914-veil.json) |
 | Veil of Ashes | 350025 | [350025-veil-of-ashes.json](./350025-veil-of-ashes.json) |
 | Veil of Clay | 262951 | [262951-veil-of-clay.json](./262951-veil-of-clay.json) |
-| Veil of Crows | 28292 | [28292-veil-of-crows.json](./28292-veil-of-crows.json) |
 | Veil of Darkness | 14450 | [14450-veil-of-darkness.json](./14450-veil-of-darkness.json) |
 | Veil of Darkness | 272498 | [272498-veil-of-darkness.json](./272498-veil-of-darkness.json) |
 | Veil of Dust: A Homesteading Game | 157104 | [157104-veil-of-dust-a-homesteading-game.json](./157104-veil-of-dust-a-homesteading-game.json) |
@@ -2463,7 +2461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vigilante 8: Arcade | 23035 | [23035-vigilante-8-arcade.json](./23035-vigilante-8-arcade.json) |
 | Vigilante Racer | 265262 | [265262-vigilante-racer.json](./265262-vigilante-racer.json) |
 | Vigilante Ranger | 315942 | [315942-vigilante-ranger.json](./315942-vigilante-ranger.json) |
-| Vigilantes | 25597 | [25597-vigilantes.json](./25597-vigilantes.json) |
 | Vigna's Stereo Switch | 296094 | [296094-vignas-stereo-switch.json](./296094-vignas-stereo-switch.json) |
 | Vignette: Memories of Baruu | 236737 | [236737-vignette-memories-of-baruu.json](./236737-vignette-memories-of-baruu.json) |
 | Vignettes | 333509 | [333509-vignettes.json](./333509-vignettes.json) |
@@ -4499,7 +4496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Hero Sentry | 110715 | [110715-vr-hero-sentry.json](./110715-vr-hero-sentry.json) |
 | VR Hiroshima 1945 | 160140 | [160140-vr-hiroshima-1945.json](./160140-vr-hiroshima-1945.json) |
 | VR Hockey League | 72515 | [72515-vr-hockey-league.json](./72515-vr-hockey-league.json) |
-| VR Home | 27352 | [27352-vr-home.json](./27352-vr-home.json) |
 | VR Horror | 99273 | [99273-vr-horror.json](./99273-vr-horror.json) |
 | VR Horror Hospital Ultimate | 106029 | [106029-vr-horror-hospital-ultimate.json](./106029-vr-horror-hospital-ultimate.json) |
 | VR Horror Survival Zombie Battle | 169261 | [169261-vr-horror-survival-zombie-battle.json](./169261-vr-horror-survival-zombie-battle.json) |
