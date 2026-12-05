@@ -19785,6 +19785,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Droplitz | 10250 | [10250-droplitz.json](./10250-droplitz.json) |
 | Droplitz Delight | 65295 | [65295-droplitz-delight.json](./65295-droplitz-delight.json) |
 | DropMix | 71592 | [71592-dropmix.json](./71592-dropmix.json) |
+| Dropnauts | 433290 | [433290-dropnauts.json](./433290-dropnauts.json) |
 | Dropoff | 410269 | [410269-dropoff.json](./410269-dropoff.json) |
 | Dropoff Dealer | 236444 | [236444-dropoff-dealer.json](./236444-dropoff-dealer.json) |
 | Dropped into the Modern World: Surviving the Red-Light District | 311623 | [311623-dropped-into-the-modern-world-surviving-the-red-light-district.json](./311623-dropped-into-the-modern-world-surviving-the-red-light-district.json) |
