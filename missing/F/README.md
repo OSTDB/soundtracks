@@ -7427,6 +7427,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Fight! | 332998 | [332998-fish-fight.json](./332998-fish-fight.json) |
 | Fish Fighter | 277422 | [277422-fish-fighter.json](./277422-fish-fighter.json) |
 | Fish Fillets | 27521 | [27521-fish-fillets.json](./27521-fish-fillets.json) |
+| Fish Fish Pop | 433042 | [433042-fish-fish-pop.json](./433042-fish-fish-pop.json) |
 | Fish Flash | 310798 | [310798-fish-flash.json](./310798-fish-flash.json) |
 | Fish Flop | 272770 | [272770-fish-flop.json](./272770-fish-flop.json) |
 | Fish Fly Fever | 134685 | [134685-fish-fly-fever.json](./134685-fish-fly-fever.json) |
@@ -16326,6 +16327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Future Reality | 177302 | [177302-future-reality.json](./177302-future-reality.json) |
 | Future Reality: Racing League | 217364 | [217364-future-reality-racing-league.json](./217364-future-reality-racing-league.json) |
 | Future Sauce Dispenser | 407297 | [407297-future-sauce-dispenser.json](./407297-future-sauce-dispenser.json) |
+| Future Scout | 433035 | [433035-future-scout.json](./433035-future-scout.json) |
 | Future Sense | 242202 | [242202-future-sense.json](./242202-future-sense.json) |
 | Future Shock | 13718 | [13718-future-shock.json](./13718-future-shock.json) |
 | Future Simulation World | 123937 | [123937-future-simulation-world.json](./123937-future-simulation-world.json) |
