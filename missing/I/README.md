@@ -2820,7 +2820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortal Coil | 411722 | [411722-immortal-coil.json](./411722-immortal-coil.json) |
 | Immortal Conquest | 174830 | [174830-immortal-conquest.json](./174830-immortal-conquest.json) |
 | Immortal Darkness: Curse of The Pale King | 104874 | [104874-immortal-darkness-curse-of-the-pale-king.json](./104874-immortal-darkness-curse-of-the-pale-king.json) |
-| Immortal Defense | 17358 | [17358-immortal-defense.json](./17358-immortal-defense.json) |
 | Immortal Desire | 245535 | [245535-immortal-desire.json](./245535-immortal-desire.json) |
 | Immortal Desires | 313735 | [313735-immortal-desires.json](./313735-immortal-desires.json) |
 | Immortal Desires: Book 2 | 313736 | [313736-immortal-desires-book-2.json](./313736-immortal-desires-book-2.json) |
@@ -4084,7 +4083,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inertial Drift: Twilight Rivals Edition | 203517 | [203517-inertial-drift-twilight-rivals-edition.json](./203517-inertial-drift-twilight-rivals-edition.json) |
 | Inertix | 264974 | [264974-inertix.json](./264974-inertix.json) |
 | Ines | 340925 | [340925-ines.json](./340925-ines.json) |
-| Inescapable | 17302 | [17302-inescapable.json](./17302-inescapable.json) |
 | Inescapable: No Rules, No Rescue | 244764 | [244764-inescapable-no-rules-no-rescue.json](./244764-inescapable-no-rules-no-rescue.json) |
 | Inescaped | 290730 | [290730-inescaped.json](./290730-inescaped.json) |
 | Ineth | 217280 | [217280-ineth.json](./217280-ineth.json) |
@@ -4137,7 +4135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infantry Online | 110884 | [110884-infantry-online.json](./110884-infantry-online.json) |
 | InfantryWar | 125552 | [125552-infantrywar.json](./125552-infantrywar.json) |
 | Infasia | 260190 | [260190-infasia.json](./260190-infasia.json) |
-| Infect and Destroy | 17511 | [17511-infect-and-destroy.json](./17511-infect-and-destroy.json) |
 | Infect Cam | 328847 | [328847-infect-cam.json](./328847-infect-cam.json) |
 | Infect Them All 2 : Zombies | 90048 | [90048-infect-them-all-2-zombies.json](./90048-infect-them-all-2-zombies.json) |
 | Infect Them All: Vampires | 175131 | [175131-infect-them-all-vampires.json](./175131-infect-them-all-vampires.json) |
@@ -7456,7 +7453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isolationist Nightclub Simulator | 148523 | [148523-isolationist-nightclub-simulator.json](./148523-isolationist-nightclub-simulator.json) |
 | Isoleur | 72258 | [72258-isoleur.json](./72258-isoleur.json) |
 | Isolomus | 141814 | [141814-isolomus.json](./141814-isolomus.json) |
-| Isomer | 17595 | [17595-isomer.json](./17595-isomer.json) |
 | Isometria | 266430 | [266430-isometria.json](./266430-isometria.json) |
 | Isometric & Karate Exercise: Wii de Kotsuban Fitness | 134478 | [134478-isometric-and-karate-exercise-wii-de-kotsuban-fitness.json](./134478-isometric-and-karate-exercise-wii-de-kotsuban-fitness.json) |
 | Isometric Epilepsy | 108775 | [108775-isometric-epilepsy.json](./108775-isometric-epilepsy.json) |
