@@ -17538,6 +17538,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cosmic Crusader | 14494 | [14494-cosmic-crusader.json](./14494-cosmic-crusader.json) |
 | Cosmic Crusader | 413237 | [413237-cosmic-crusader.json](./413237-cosmic-crusader.json) |
 | Cosmic Crush | 111922 | [111922-cosmic-crush.json](./111922-cosmic-crush.json) |
+| Cosmic Crush | 432389 | [432389-cosmic-crush.json](./432389-cosmic-crush.json) |
 | Cosmic Cube | 174439 | [174439-cosmic-cube.json](./174439-cosmic-cube.json) |
 | Cosmic Cube: DLC Free | 174398 | [174398-cosmic-cube-dlc-free.json](./174398-cosmic-cube-dlc-free.json) |
 | Cosmic Cursor | 272781 | [272781-cosmic-cursor.json](./272781-cosmic-cursor.json) |
