@@ -4915,7 +4915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redneck Joe vs The Swamp Zombies | 261749 | [261749-redneck-joe-vs-the-swamp-zombies.json](./261749-redneck-joe-vs-the-swamp-zombies.json) |
 | Redneck Kentucky | 25447 | [25447-redneck-kentucky.json](./25447-redneck-kentucky.json) |
 | Redneck Party | 151026 | [151026-redneck-party.json](./151026-redneck-party.json) |
-| Redneck Racers | 17199 | [17199-redneck-racers.json](./17199-redneck-racers.json) |
 | Redneck Rampage | 9002 | [9002-redneck-rampage.json](./9002-redneck-rampage.json) |
 | Redneck Rampage Collection | 51877 | [51877-redneck-rampage-collection.json](./51877-redneck-rampage-collection.json) |
 | Redneck Rampage Rides Again | 9004 | [9004-redneck-rampage-rides-again.json](./9004-redneck-rampage-rides-again.json) |
