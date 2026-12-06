@@ -8187,6 +8187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolfgirls in Love | 145731 | [145731-wolfgirls-in-love.json](./145731-wolfgirls-in-love.json) |
 | Wolfgun | 180777 | [180777-wolfgun.json](./180777-wolfgun.json) |
 | Wolfhound | 305000 | [305000-wolfhound.json](./305000-wolfhound.json) |
+| Wolfhound Strike: Battle for Europe | 431770 | [431770-wolfhound-strike-battle-for-europe.json](./431770-wolfhound-strike-battle-for-europe.json) |
 | Wolfhound: The Last of the Grey Dogs | 250522 | [250522-wolfhound-the-last-of-the-grey-dogs.json](./250522-wolfhound-the-last-of-the-grey-dogs.json) |
 | Wolfhound: The Way of the Warrior | 250521 | [250521-wolfhound-the-way-of-the-warrior.json](./250521-wolfhound-the-way-of-the-warrior.json) |
 | Wolfie's Break Out | 161535 | [161535-wolfies-break-out.json](./161535-wolfies-break-out.json) |
