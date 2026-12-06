@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-05T15:25:55.701Z",
-  "total_soundtracks": 4045,
+  "generated_at": "2026-12-06T00:35:55.603Z",
+  "total_soundtracks": 4046,
   "games": [
     {
       "igdb_id": 292844,
@@ -13949,6 +13949,20 @@
         {
           "album_name": "Endzone: A World Apart (Original Game Soundtrack) Composer Selection",
           "spotify_url": "https://open.spotify.com/album/4Ilhdnnuu4ajbN4xFe7sqo",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 17157,
+      "game_name": "Enemy Mind",
+      "game_url": "https://ostdb.net/games/enemy-mind",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b4ac4214e75ca30c658b142f",
+      "albums": [
+        {
+          "album_name": "Enemy Mind Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2Q8hEAllRPd5LpDWvBChOV",
           "apple_music_url": "",
           "album_link_url": ""
         }
