@@ -1461,6 +1461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanagane Kanade Gram: Chapter 2 - Hananoka Sumire | 396459 | [396459-hanagane-kanade-gram-chapter-2-hananoka-sumire.json](./396459-hanagane-kanade-gram-chapter-2-hananoka-sumire.json) |
 | Hanagane Kanade Gram: Chapter 3 - Hoshiizumi Kotona | 396460 | [396460-hanagane-kanade-gram-chapter-3-hoshiizumi-kotona.json](./396460-hanagane-kanade-gram-chapter-3-hoshiizumi-kotona.json) |
 | Hanagane Kanade Gram: Chapter 4 - Ayase Kanade: Saishuushou | 396462 | [396462-hanagane-kanade-gram-chapter-4-ayase-kanade-saishuushou.json](./396462-hanagane-kanade-gram-chapter-4-ayase-kanade-saishuushou.json) |
+| Hanagane Kanade Gram: Chapter 5 - EX | 433069 | [433069-hanagane-kanade-gram-chapter-5-ex.json](./433069-hanagane-kanade-gram-chapter-5-ex.json) |
 | Hanage Nuki! Nuki! - Nose Hair Master | 342652 | [342652-hanage-nuki-nuki-nose-hair-master.json](./342652-hanage-nuki-nuki-nose-hair-master.json) |
 | Hanagumi Taisen Columns | 69307 | [69307-hanagumi-taisen-columns.json](./69307-hanagumi-taisen-columns.json) |
 | Hanagumi Taisen Columns 2 | 81567 | [81567-hanagumi-taisen-columns-2.json](./81567-hanagumi-taisen-columns-2.json) |
@@ -3712,6 +3713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Headhunting | 345130 | [345130-headhunting.json](./345130-headhunting.json) |
 | Heading Home | 278954 | [278954-heading-home.json](./278954-heading-home.json) |
 | Heading Over It with The Twins | 334367 | [334367-heading-over-it-with-the-twins.json](./334367-heading-over-it-with-the-twins.json) |
+| HeadKeeper | 432902 | [432902-headkeeper.json](./432902-headkeeper.json) |
 | Headkicker II: The Final Kick | 397332 | [397332-headkicker-ii-the-final-kick.json](./397332-headkicker-ii-the-final-kick.json) |
 | Headland | 100440 | [100440-headland.json](./100440-headland.json) |
 | Headlander | 15857 | [15857-headlander.json](./15857-headlander.json) |
@@ -10637,6 +10639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy Knight Luviria | 123907 | [123907-holy-knight-luviria.json](./123907-holy-knight-luviria.json) |
 | Holy Light | 305966 | [305966-holy-light.json](./305966-holy-light.json) |
 | Holy Maid Academy | 277479 | [277479-holy-maid-academy.json](./277479-holy-maid-academy.json) |
+| Holy Mayhem | 433049 | [433049-holy-mayhem.json](./433049-holy-mayhem.json) |
 | Holy Moly | 185816 | [185816-holy-moly.json](./185816-holy-moly.json) |
 | Holy Moonlight | 401454 | [401454-holy-moonlight.json](./401454-holy-moonlight.json) |
 | Holy Nest | 431293 | [431293-holy-nest.json](./431293-holy-nest.json) |
@@ -11791,6 +11794,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horny Kingdom: Cum Delivery | 332782 | [332782-horny-kingdom-cum-delivery.json](./332782-horny-kingdom-cum-delivery.json) |
 | Horny Mage Chronicles | 298464 | [298464-horny-mage-chronicles.json](./298464-horny-mage-chronicles.json) |
 | Horny Massage Clinic | 411063 | [411063-horny-massage-clinic.json](./411063-horny-massage-clinic.json) |
+| Horny Orc Alchemist | 432910 | [432910-horny-orc-alchemist.json](./432910-horny-orc-alchemist.json) |
 | Horny Pixels | 192541 | [192541-horny-pixels.json](./192541-horny-pixels.json) |
 | Horny Punishment | 212182 | [212182-horny-punishment.json](./212182-horny-punishment.json) |
 | Horny Recruiter | 368046 | [368046-horny-recruiter.json](./368046-horny-recruiter.json) |
@@ -13198,6 +13202,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Grow a Man: 7-Character Epilogue DLC | 430851 | [430851-how-to-grow-a-man-7-character-epilogue-dlc.json](./430851-how-to-grow-a-man-7-character-epilogue-dlc.json) |
 | How to Grow Your Sausage | 404405 | [404405-how-to-grow-your-sausage.json](./404405-how-to-grow-your-sausage.json) |
 | How to Hack in? | 128057 | [128057-how-to-hack-in.json](./128057-how-to-hack-in.json) |
+| How to Hunt | 433048 | [433048-how-to-hunt.json](./433048-how-to-hunt.json) |
 | How to Kill a Fly | 397986 | [397986-how-to-kill-a-fly.json](./397986-how-to-kill-a-fly.json) |
 | How to Live a Healthy Hentai Lifestyle! | 200645 | [200645-how-to-live-a-healthy-hentai-lifestyle.json](./200645-how-to-live-a-healthy-hentai-lifestyle.json) |
 | How to Loot | 145703 | [145703-how-to-loot.json](./145703-how-to-loot.json) |
