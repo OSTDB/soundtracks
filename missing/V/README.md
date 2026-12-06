@@ -2177,7 +2177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victim Cache: The RPG | 54973 | [54973-victim-cache-the-rpg.json](./54973-victim-cache-the-rpg.json) |
 | Victim Complex | 289916 | [289916-victim-complex.json](./289916-victim-complex.json) |
 | Victim Doll | 239195 | [239195-victim-doll.json](./239195-victim-doll.json) |
-| Victim of Xen | 8348 | [8348-victim-of-xen.json](./8348-victim-of-xen.json) |
 | Victim.exe | 335344 | [335344-victim-exe.json](./335344-victim-exe.json) |
 | Victim's Tongue | 397765 | [397765-victims-tongue.json](./397765-victims-tongue.json) |
 | Victor | 172887 | [172887-victor.json](./172887-victor.json) |
@@ -2248,7 +2247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victory 7 | 207452 | [207452-victory-7.json](./207452-victory-7.json) |
 | Victory and Glory: Napoleon | 33552 | [33552-victory-and-glory-napoleon.json](./33552-victory-and-glory-napoleon.json) |
 | Victory and Glory: The American Civil War | 132487 | [132487-victory-and-glory-the-american-civil-war.json](./132487-victory-and-glory-the-american-civil-war.json) |
-| Victory at Sea | 9395 | [9395-victory-at-sea.json](./9395-victory-at-sea.json) |
 | Victory at Sea Atlantic | 261743 | [261743-victory-at-sea-atlantic.json](./261743-victory-at-sea-atlantic.json) |
 | Victory At Sea Ironclad | 171417 | [171417-victory-at-sea-ironclad.json](./171417-victory-at-sea-ironclad.json) |
 | Victory Away: Three Kingdoms | 295058 | [295058-victory-away-three-kingdoms.json](./295058-victory-away-three-kingdoms.json) |
@@ -4307,7 +4305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoxelMaker | 85481 | [85481-voxelmaker.json](./85481-voxelmaker.json) |
 | VoxelMancy | 194942 | [194942-voxelmancy.json](./194942-voxelmancy.json) |
 | VoxelMaze | 58923 | [58923-voxelmaze.json](./58923-voxelmaze.json) |
-| VoxelMind | 433262 | [433262-voxelmind.json](./433262-voxelmind.json) |
 | Voxelony | 385358 | [385358-voxelony.json](./385358-voxelony.json) |
 | Voxelotl Garden | 149101 | [149101-voxelotl-garden.json](./149101-voxelotl-garden.json) |
 | Voxels.Place | 398436 | [398436-voxels-place.json](./398436-voxels-place.json) |
