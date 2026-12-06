@@ -3276,7 +3276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nethercard Kingdom | 182870 | [182870-nethercard-kingdom.json](./182870-nethercard-kingdom.json) |
 | NetherEx | 232726 | [232726-netherex.json](./232726-netherex.json) |
 | Nethergate | 94652 | [94652-nethergate.json](./94652-nethergate.json) |
-| Nethergate: Resurrection | 16405 | [16405-nethergate-resurrection.json](./16405-nethergate-resurrection.json) |
 | Netherguild | 194769 | [194769-netherguild.json](./194769-netherguild.json) |
 | Nethermage | 349227 | [349227-nethermage.json](./349227-nethermage.json) |
 | Nethernovel | 259992 | [259992-nethernovel.json](./259992-nethernovel.json) |
@@ -3395,6 +3394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neuropathic | 204818 | [204818-neuropathic.json](./204818-neuropathic.json) |
 | Neurophobia | 173950 | [173950-neurophobia.json](./173950-neurophobia.json) |
 | NeuroReal VR | 100819 | [100819-neuroreal-vr.json](./100819-neuroreal-vr.json) |
+| NeuroRush | 418178 | [418178-neurorush.json](./418178-neurorush.json) |
 | Neurose Neurones | 310766 | [310766-neurose-neurones.json](./310766-neurose-neurones.json) |
 | Neuroshima Convoy | 175511 | [175511-neuroshima-convoy.json](./175511-neuroshima-convoy.json) |
 | Neuroshima Hex | 22276 | [22276-neuroshima-hex.json](./22276-neuroshima-hex.json) |
@@ -4186,6 +4186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nexus War: Civilization | 259624 | [259624-nexus-war-civilization.json](./259624-nexus-war-civilization.json) |
 | Nexus Wars | 295081 | [295081-nexus-wars.json](./295081-nexus-wars.json) |
 | Nexus: Eternal Ruin | 424971 | [424971-nexus-eternal-ruin.json](./424971-nexus-eternal-ruin.json) |
+| Nexus: Les Archives du Multivers | 429899 | [429899-nexus-les-archives-du-multivers.json](./429899-nexus-les-archives-du-multivers.json) |
 | NeXus: One Core | 10596 | [10596-nexus-one-core.json](./10596-nexus-one-core.json) |
 | Nexus: Quantum Industries | 414080 | [414080-nexus-quantum-industries.json](./414080-nexus-quantum-industries.json) |
 | Nexus: The Jupiter Incident | 14828 | [14828-nexus-the-jupiter-incident.json](./14828-nexus-the-jupiter-incident.json) |
@@ -4498,6 +4499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nibble: Pizza Delivery | 254997 | [254997-nibble-pizza-delivery.json](./254997-nibble-pizza-delivery.json) |
 | Nibblemen | 281189 | [281189-nibblemen.json](./281189-nibblemen.json) |
 | Nibbler | 24063 | [24063-nibbler.json](./24063-nibbler.json) |
+| Nibbler | 419127 | [419127-nibbler.json](./419127-nibbler.json) |
 | Nibbles | 11721 | [11721-nibbles.json](./11721-nibbles.json) |
 | Nibbles | 88657 | [88657-nibbles.json](./88657-nibbles.json) |
 | Nibblet | 256709 | [256709-nibblet.json](./256709-nibblet.json) |
@@ -5455,7 +5457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightshift Nightmares | 320060 | [320060-nightshift-nightmares.json](./320060-nightshift-nightmares.json) |
 | Nightshift Survival | 258314 | [258314-nightshift-survival.json](./258314-nightshift-survival.json) |
 | Nightshift; Nowhere | 422870 | [422870-nightshift-nowhere.json](./422870-nightshift-nowhere.json) |
-| Nightside | 11586 | [11586-nightside.json](./11586-nightside.json) |
 | NightSky | 15128 | [15128-nightsky.json](./15128-nightsky.json) |
 | Nightsky Blue Magical Girl | 308912 | [308912-nightsky-blue-magical-girl.json](./308912-nightsky-blue-magical-girl.json) |
 | Nightslink | 165643 | [165643-nightslink.json](./165643-nightslink.json) |
@@ -5800,7 +5801,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Castle Escape | 156939 | [156939-ninja-castle-escape.json](./156939-ninja-castle-escape.json) |
 | Ninja Cat Remewstered | 406931 | [406931-ninja-cat-remewstered.json](./406931-ninja-cat-remewstered.json) |
 | Ninja Cats | 299192 | [299192-ninja-cats.json](./299192-ninja-cats.json) |
-| Ninja Cats vs Samurai Dogs | 16795 | [16795-ninja-cats-vs-samurai-dogs.json](./16795-ninja-cats-vs-samurai-dogs.json) |
 | Ninja Cats: Tactics | 361799 | [361799-ninja-cats-tactics.json](./361799-ninja-cats-tactics.json) |
 | Ninja Chicken 2 | 233763 | [233763-ninja-chicken-2.json](./233763-ninja-chicken-2.json) |
 | Ninja Chicken 3: The World's Hardest Game | 247433 | [247433-ninja-chicken-3-the-worlds-hardest-game.json](./247433-ninja-chicken-3-the-worlds-hardest-game.json) |
@@ -6128,6 +6128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja? | 113900 | [113900-ninja.json](./113900-ninja.json) |
 | Ninja.io | 125563 | [125563-ninja-io.json](./125563-ninja-io.json) |
 | Ninja's Creed | 227473 | [227473-ninjas-creed.json](./227473-ninjas-creed.json) |
+| Ninja's Dawn | 418288 | [418288-ninjas-dawn.json](./418288-ninjas-dawn.json) |
 | Ninjabread Man | 5077 | [5077-ninjabread-man.json](./5077-ninjabread-man.json) |
 | Ninjabread Man: Blades of Fury | 307782 | [307782-ninjabread-man-blades-of-fury.json](./307782-ninjabread-man-blades-of-fury.json) |
 | Ninjabun | 322626 | [322626-ninjabun.json](./322626-ninjabun.json) |
@@ -6359,6 +6360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nishimura Kyoutarou Mystery: Hokutosei no Onna | 419029 | [419029-nishimura-kyoutarou-mystery-hokutosei-no-onna.json](./419029-nishimura-kyoutarou-mystery-hokutosei-no-onna.json) |
 | Nishimura Kyoutarou Mystery: Super Express Satsujin Jiken | 48801 | [48801-nishimura-kyoutarou-mystery-super-express-satsujin-jiken.json](./48801-nishimura-kyoutarou-mystery-super-express-satsujin-jiken.json) |
 | Nishimura Kyoutarou Travel Mystery: Akugyaku no Kisetsu | 198691 | [198691-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu.json](./198691-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu.json) |
+| Nishimura Kyoutarou Travel Mystery: Akugyaku no Kisetsu: Tokyo~Nanki-Shirahama Renzoku Satsujin Jiken | 419233 | [419233-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu-tokyo-nanki-shirahama-renzoku-satsujin-jiken.json](./419233-nishimura-kyoutarou-travel-mystery-akugyaku-no-kisetsu-tokyo-nanki-shirahama-renzoku-satsujin-jiken.json) |
 | Nissan Presents Over Drivin' GT-R | 45454 | [45454-nissan-presents-over-drivin-gt-r.json](./45454-nissan-presents-over-drivin-gt-r.json) |
 | Nissan Presents: Over Drivin' Skyline Memorial | 200009 | [200009-nissan-presents-over-drivin-skyline-memorial.json](./200009-nissan-presents-over-drivin-skyline-memorial.json) |
 | Nissebanden i Grønland | 288107 | [288107-nissebanden-i-gr-nland.json](./288107-nissebanden-i-gr-nland.json) |
@@ -6787,7 +6789,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Paper! | 240224 | [240224-no-paper.json](./240224-no-paper.json) |
 | No Parachute | 149296 | [149296-no-parachute.json](./149296-no-parachute.json) |
 | No Party In Paradise | 395808 | [395808-no-party-in-paradise.json](./395808-no-party-in-paradise.json) |
-| No Pineapple Left Behind | 11419 | [11419-no-pineapple-left-behind.json](./11419-no-pineapple-left-behind.json) |
 | No Place For Bravery | 23690 | [23690-no-place-for-bravery.json](./23690-no-place-for-bravery.json) |
 | No Place for the Dissident | 141136 | [141136-no-place-for-the-dissident.json](./141136-no-place-for-the-dissident.json) |
 | No Place Like | 215430 | [215430-no-place-like.json](./215430-no-place-like.json) |
@@ -7170,7 +7171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noclip | 297970 | [297970-noclip.json](./297970-noclip.json) |
 | Noclip VR | 242984 | [242984-noclip-vr.json](./242984-noclip-vr.json) |
 | Noclipped | 212080 | [212080-noclipped.json](./212080-noclipped.json) |
-| Noct | 12978 | [12978-noct.json](./12978-noct.json) |
 | Noctambulant | 150289 | [150289-noctambulant.json](./150289-noctambulant.json) |
 | Noctambulo | 363279 | [363279-noctambulo.json](./363279-noctambulo.json) |
 | Noctem | 169754 | [169754-noctem.json](./169754-noctem.json) |
@@ -7493,6 +7493,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nonestory P1 | 155395 | [155395-nonestory-p1.json](./155395-nonestory-p1.json) |
 | Nonet Concerto | 137984 | [137984-nonet-concerto.json](./137984-nonet-concerto.json) |
 | Nonet Concerto Distortion | 137992 | [137992-nonet-concerto-distortion.json](./137992-nonet-concerto-distortion.json) |
+| Nonet Concerto Distortion ♯ | 429844 | [429844-nonet-concerto-distortion.json](./429844-nonet-concerto-distortion.json) |
 | Nonet Concerto R | 429450 | [429450-nonet-concerto-r.json](./429450-nonet-concerto-r.json) |
 | Nonet Ensemble: Magicwork Labyrinth | 129289 | [129289-nonet-ensemble-magicwork-labyrinth.json](./129289-nonet-ensemble-magicwork-labyrinth.json) |
 | Nonet Overture | 429722 | [429722-nonet-overture.json](./429722-nonet-overture.json) |
