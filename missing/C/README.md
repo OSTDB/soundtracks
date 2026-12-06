@@ -18225,6 +18225,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Covenant Tower | 429768 | [429768-covenant-tower.json](./429768-covenant-tower.json) |
 | Covenant: Project Zero | 236368 | [236368-covenant-project-zero.json](./236368-covenant-project-zero.json) |
 | Covenanted | 157155 | [157155-covenanted.json](./157155-covenanted.json) |
+| Covenantum | 433387 | [433387-covenantum.json](./433387-covenantum.json) |
 | Coveneth | 151373 | [151373-coveneth.json](./151373-coveneth.json) |
 | Coveny Town | 386061 | [386061-coveny-town.json](./386061-coveny-town.json) |
 | Cover Fire | 38954 | [38954-cover-fire.json](./38954-cover-fire.json) |
@@ -19963,6 +19964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Creepy Redneck Dinosaur Mansion 1 Re-Raptored | 356682 | [356682-creepy-redneck-dinosaur-mansion-1-re-raptored.json](./356682-creepy-redneck-dinosaur-mansion-1-re-raptored.json) |
 | Creepy Redneck Dinosaur Mansion 3 | 333174 | [333174-creepy-redneck-dinosaur-mansion-3.json](./333174-creepy-redneck-dinosaur-mansion-3.json) |
 | Creepy Road | 86255 | [86255-creepy-road.json](./86255-creepy-road.json) |
+| Creepy Scary | 433349 | [433349-creepy-scary.json](./433349-creepy-scary.json) |
 | Creepy Shift: Deer Farm | 405778 | [405778-creepy-shift-deer-farm.json](./405778-creepy-shift-deer-farm.json) |
 | Creepy Shift: House For Sale | 334639 | [334639-creepy-shift-house-for-sale.json](./334639-creepy-shift-house-for-sale.json) |
 | Creepy Shift: Roadside Diner | 319869 | [319869-creepy-shift-roadside-diner.json](./319869-creepy-shift-roadside-diner.json) |
