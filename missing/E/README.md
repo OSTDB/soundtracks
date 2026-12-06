@@ -562,7 +562,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | East Trapper | 189032 | [189032-east-trapper.json](./189032-east-trapper.json) |
 | east van EP | 134510 | [134510-east-van-ep.json](./134510-east-van-ep.json) |
 | east van EP | 230795 | [230795-east-van-ep.json](./230795-east-van-ep.json) |
-| East vs. West: A Hearts of Iron Game | 2007 | [2007-east-vs-west-a-hearts-of-iron-game.json](./2007-east-vs-west-a-hearts-of-iron-game.json) |
 | East Wind | 226811 | [226811-east-wind.json](./226811-east-wind.json) |
 | East Wood Carnival | 308037 | [308037-east-wood-carnival.json](./308037-east-wood-carnival.json) |
 | Eastasiasoft Indie Shmup Bundle | 165856 | [165856-eastasiasoft-indie-shmup-bundle.json](./165856-eastasiasoft-indie-shmup-bundle.json) |
@@ -1464,7 +1463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edge of Time: Recompiled | 421795 | [421795-edge-of-time-recompiled.json](./421795-edge-of-time-recompiled.json) |
 | Edge of Time: Rise of the Aeus | 120091 | [120091-edge-of-time-rise-of-the-aeus.json](./120091-edge-of-time-rise-of-the-aeus.json) |
 | Edge of Tomorrow | 152002 | [152002-edge-of-tomorrow.json](./152002-edge-of-tomorrow.json) |
-| Edge of Twilight: Return to Glory | 6986 | [6986-edge-of-twilight-return-to-glory.json](./6986-edge-of-twilight-return-to-glory.json) |
 | Edge of War | 262885 | [262885-edge-of-war.json](./262885-edge-of-war.json) |
 | Edge on Truth | 397008 | [397008-edge-on-truth.json](./397008-edge-on-truth.json) |
 | Edge Out : Escape Game | 90891 | [90891-edge-out-escape-game.json](./90891-edge-out-escape-game.json) |
@@ -6748,7 +6746,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Esperia ~ Uprising of the Scarlet Witch ~ | 126925 | [126925-esperia-uprising-of-the-scarlet-witch.json](./126925-esperia-uprising-of-the-scarlet-witch.json) |
 | Espgaluda | 83808 | [83808-espgaluda.json](./83808-espgaluda.json) |
 | Espgaluda II | 152403 | [152403-espgaluda-ii.json](./152403-espgaluda-ii.json) |
-| Espgaluda II | 6989 | [6989-espgaluda-ii.json](./6989-espgaluda-ii.json) |
 | Espgaluda II: Black Label | 80457 | [80457-espgaluda-ii-black-label.json](./80457-espgaluda-ii-black-label.json) |
 | Espial | 23932 | [23932-espial.json](./23932-espial.json) |
 | Espina | 355592 | [355592-espina.json](./355592-espina.json) |
@@ -7209,7 +7206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ether Quest | 97283 | [97283-ether-quest.json](./97283-ether-quest.json) |
 | Ether Saga Online | 51195 | [51195-ether-saga-online.json](./51195-ether-saga-online.json) |
 | Ether Vapor | 72588 | [72588-ether-vapor.json](./72588-ether-vapor.json) |
-| Ether Vapor Remaster | 10280 | [10280-ether-vapor-remaster.json](./10280-ether-vapor-remaster.json) |
 | Ether Versus | 262831 | [262831-ether-versus.json](./262831-ether-versus.json) |
 | Ether Void | 384030 | [384030-ether-void.json](./384030-ether-void.json) |
 | Etheral | 292971 | [292971-etheral.json](./292971-etheral.json) |
@@ -7436,7 +7432,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EuroDrive Albania | 419510 | [419510-eurodrive-albania.json](./419510-eurodrive-albania.json) |
 | EuroDrive: Bosnia And Herzegovina | 413823 | [413823-eurodrive-bosnia-and-herzegovina.json](./413823-eurodrive-bosnia-and-herzegovina.json) |
 | EuroDrive: Greece | 413822 | [413822-eurodrive-greece.json](./413822-eurodrive-greece.json) |
-| Eurofighter Typhoon | 10281 | [10281-eurofighter-typhoon.json](./10281-eurofighter-typhoon.json) |
 | EuroGoal 2012 | 343818 | [343818-eurogoal-2012.json](./343818-eurogoal-2012.json) |
 | Euroleague Basketball Manager | 54007 | [54007-euroleague-basketball-manager.json](./54007-euroleague-basketball-manager.json) |
 | EuroLeague Football | 24130 | [24130-euroleague-football.json](./24130-euroleague-football.json) |
@@ -9252,7 +9247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Explobers | 130489 | [130489-explobers.json](./130489-explobers.json) |
 | Explode Bricks | 89530 | [89530-explode-bricks.json](./89530-explode-bricks.json) |
 | Explode on Contact | 148546 | [148546-explode-on-contact.json](./148546-explode-on-contact.json) |
-| Explodemon! | 10291 | [10291-explodemon.json](./10291-explodemon.json) |
 | Explodera | 388218 | [388218-explodera.json](./388218-explodera.json) |
 | Explodey | 104916 | [104916-explodey.json](./104916-explodey.json) |
 | Exploding Babies | 120165 | [120165-exploding-babies.json](./120165-exploding-babies.json) |
