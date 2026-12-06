@@ -2271,7 +2271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ihatovo Monogatari | 42289 | [42289-ihatovo-monogatari.json](./42289-ihatovo-monogatari.json) |
 | iHearts | 90340 | [90340-ihearts.json](./90340-ihearts.json) |
 | IHF Handball Challenge 13 | 64748 | [64748-ihf-handball-challenge-13.json](./64748-ihf-handball-challenge-13.json) |
-| IHF Handball Challenge 14 | 17088 | [17088-ihf-handball-challenge-14.json](./17088-ihf-handball-challenge-14.json) |
 | Ihin | 325070 | [325070-ihin.json](./325070-ihin.json) |
 | iHooy! | 79857 | [79857-ihooy.json](./79857-ihooy.json) |
 | iHorse G1 Leading Sire | 427896 | [427896-ihorse-g1-leading-sire.json](./427896-ihorse-g1-leading-sire.json) |
@@ -2535,7 +2534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Illumina! | 63762 | [63762-illumina.json](./63762-illumina.json) |
 | Illuminaria | 180285 | [180285-illuminaria.json](./180285-illuminaria.json) |
 | Illuminary | 265479 | [265479-illuminary.json](./265479-illuminary.json) |
-| Illuminascii | 11662 | [11662-illuminascii.json](./11662-illuminascii.json) |
 | Illuminate | 306757 | [306757-illuminate.json](./306757-illuminate.json) |
 | Illuminate Frame | 267457 | [267457-illuminate-frame.json](./267457-illuminate-frame.json) |
 | Illuminati | 231135 | [231135-illuminati.json](./231135-illuminati.json) |
@@ -4494,7 +4492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Slice | 246128 | [246128-infinite-slice.json](./246128-infinite-slice.json) |
 | Infinite Soul | 361919 | [361919-infinite-soul.json](./361919-infinite-soul.json) |
 | Infinite Space | 11683 | [11683-infinite-space.json](./11683-infinite-space.json) |
-| Infinite Space III: Sea of Stars | 16930 | [16930-infinite-space-iii-sea-of-stars.json](./16930-infinite-space-iii-sea-of-stars.json) |
 | Infinite Sparkles | 125415 | [125415-infinite-sparkles.json](./125415-infinite-sparkles.json) |
 | Infinite Stairs | 231940 | [231940-infinite-stairs.json](./231940-infinite-stairs.json) |
 | Infinite Stars | 137271 | [137271-infinite-stars.json](./137271-infinite-stars.json) |
