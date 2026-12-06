@@ -6347,6 +6347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aikatsu! | 177612 | [177612-aikatsu.json](./177612-aikatsu.json) |
 | Aikatsu! 365 Idol Days | 177559 | [177559-aikatsu-365-idol-days.json](./177559-aikatsu-365-idol-days.json) |
 | Aikatsu! Cinderella Lesson | 220359 | [220359-aikatsu-cinderella-lesson.json](./220359-aikatsu-cinderella-lesson.json) |
+| Aikatsu! Encore | 431080 | [431080-aikatsu-encore.json](./431080-aikatsu-encore.json) |
 | Aikatsu! Futari no My Princess | 222496 | [222496-aikatsu-futari-no-my-princess.json](./222496-aikatsu-futari-no-my-princess.json) |
 | Aikatsu! My No. 1 Stage | 165144 | [165144-aikatsu-my-no-1-stage.json](./165144-aikatsu-my-no-1-stage.json) |
 | Aikatsu! Photo on Stage!! | 58935 | [58935-aikatsu-photo-on-stage.json](./58935-aikatsu-photo-on-stage.json) |
@@ -11277,6 +11278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angel Code | 52405 | [52405-angel-code.json](./52405-angel-code.json) |
 | Angel Collection 2: Pichimo Ni Narou | 49449 | [49449-angel-collection-2-pichimo-ni-narou.json](./49449-angel-collection-2-pichimo-ni-narou.json) |
 | Angel Collection: Mezase! Gakuen no Fashion Leader | 49448 | [49448-angel-collection-mezase-gakuen-no-fashion-leader.json](./49448-angel-collection-mezase-gakuen-no-fashion-leader.json) |
+| Angel Dive | 431193 | [431193-angel-dive.json](./431193-angel-dive.json) |
 | Angel Droid | 221193 | [221193-angel-droid.json](./221193-angel-droid.json) |
 | Angel Egg | 94423 | [94423-angel-egg.json](./94423-angel-egg.json) |
 | Angel Egg: This Is Not My Body | 430108 | [430108-angel-egg-this-is-not-my-body.json](./430108-angel-egg-this-is-not-my-body.json) |
@@ -12271,6 +12273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anime Land | 91914 | [91914-anime-land.json](./91914-anime-land.json) |
 | Anime Love Chat Girls | 380394 | [380394-anime-love-chat-girls.json](./380394-anime-love-chat-girls.json) |
 | Anime Love Life | 301216 | [301216-anime-love-life.json](./301216-anime-love-life.json) |
+| Anime Love Story Games: Shadowtime | 431109 | [431109-anime-love-story-games-shadowtime.json](./431109-anime-love-story-games-shadowtime.json) |
 | Anime Manga Style Girl: Color By Number Pixel Art Coloring | 370758 | [370758-anime-manga-style-girl-color-by-number-pixel-art-coloring.json](./370758-anime-manga-style-girl-color-by-number-pixel-art-coloring.json) |
 | Anime Match | 157816 | [157816-anime-match.json](./157816-anime-match.json) |
 | Anime Melee | 78202 | [78202-anime-melee.json](./78202-anime-melee.json) |
@@ -12387,6 +12390,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anipang | 412781 | [412781-anipang.json](./412781-anipang.json) |
 | Anipang Matchlike | 319436 | [319436-anipang-matchlike.json](./319436-anipang-matchlike.json) |
 | Anipocalypse | 238655 | [238655-anipocalypse.json](./238655-anipocalypse.json) |
+| Anipop | 431683 | [431683-anipop.json](./431683-anipop.json) |
 | Aniquilation | 132152 | [132152-aniquilation.json](./132152-aniquilation.json) |
 | Aniquiz | 409619 | [409619-aniquiz.json](./409619-aniquiz.json) |
 | Anise Flowers | 185129 | [185129-anise-flowers.json](./185129-anise-flowers.json) |
