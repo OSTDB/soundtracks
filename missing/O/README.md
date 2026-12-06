@@ -1532,6 +1532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ojingeo Project | 393658 | [393658-ojingeo-project.json](./393658-ojingeo-project.json) |
 | Ojiv | 235379 | [235379-ojiv.json](./235379-ojiv.json) |
 | Ojo Por Ojo | 301893 | [301893-ojo-por-ojo.json](./301893-ojo-por-ojo.json) |
+| Ojol The Game | 431116 | [431116-ojol-the-game.json](./431116-ojol-the-game.json) |
 | Ojou-sama Express | 270746 | [270746-ojou-sama-express.json](./270746-ojou-sama-express.json) |
 | Ojou-sama ha Gokigen Naname | 422520 | [422520-ojou-sama-ha-gokigen-naname.json](./422520-ojou-sama-ha-gokigen-naname.json) |
 | Ojou-sama no Doki-doki Daisakusen: Norowareta Kurenai no Yakata | 204251 | [204251-ojou-sama-no-doki-doki-daisakusen-norowareta-kurenai-no-yakata.json](./204251-ojou-sama-no-doki-doki-daisakusen-norowareta-kurenai-no-yakata.json) |
@@ -2016,6 +2017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omerta: City of Gangsters Bundle | 154701 | [154701-omerta-city-of-gangsters-bundle.json](./154701-omerta-city-of-gangsters-bundle.json) |
 | Omerta: City of Gangsters Gold Edition | 51863 | [51863-omerta-city-of-gangsters-gold-edition.json](./51863-omerta-city-of-gangsters-gold-edition.json) |
 | Omertà: Mafia Novel | 373539 | [373539-omerta-mafia-novel.json](./373539-omerta-mafia-novel.json) |
+| Omertane | 431130 | [431130-omertane.json](./431130-omertane.json) |
 | Omexyan | 418737 | [418737-omexyan.json](./418737-omexyan.json) |
 | OMFG: One Million Fatal Guns | 145435 | [145435-omfg-one-million-fatal-guns.json](./145435-omfg-one-million-fatal-guns.json) |
 | OMG HD Zombies! | 52643 | [52643-omg-hd-zombies.json](./52643-omg-hd-zombies.json) |
@@ -3236,6 +3238,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OneOne Mahjong | 98067 | [98067-oneone-mahjong.json](./98067-oneone-mahjong.json) |
 | Oneons: Prisoners | 159643 | [159643-oneons-prisoners.json](./159643-oneons-prisoners.json) |
 | OnePiece Puzzles | 118887 | [118887-onepiece-puzzles.json](./118887-onepiece-puzzles.json) |
+| Onepiecedle | 431055 | [431055-onepiecedle.json](./431055-onepiecedle.json) |
 | OnePunch | 285073 | [285073-onepunch.json](./285073-onepunch.json) |
 | OneRoom | 375930 | [375930-oneroom.json](./375930-oneroom.json) |
 | Ones and Zeroes | 104813 | [104813-ones-and-zeroes.json](./104813-ones-and-zeroes.json) |
