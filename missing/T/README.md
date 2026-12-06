@@ -39,7 +39,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | T.A.R.S | 129330 | [129330-t-a-r-s.json](./129330-t-a-r-s.json) |
 | T.B.M: The Blueppers Mayhem | 362385 | [362385-t-b-m-the-blueppers-mayhem.json](./362385-t-b-m-the-blueppers-mayhem.json) |
 | T.D.Z. 3: Dark Way of Stalker | 242671 | [242671-t-d-z-3-dark-way-of-stalker.json](./242671-t-d-z-3-dark-way-of-stalker.json) |
-| T.E.C. 3001 | 14646 | [14646-t-e-c-3001.json](./14646-t-e-c-3001.json) |
 | T.G.I.F. | 292131 | [292131-t-g-i-f.json](./292131-t-g-i-f.json) |
 | T.H.I.S. | 57405 | [57405-t-h-i-s.json](./57405-t-h-i-s.json) |
 | T.I. Toad | 377832 | [377832-t-i-toad.json](./377832-t-i-toad.json) |
@@ -1240,7 +1239,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales From the Dark Manor | 414324 | [414324-tales-from-the-dark-manor.json](./414324-tales-from-the-dark-manor.json) |
 | Tales from the Dragon Mountain 2: The Lair | 10951 | [10951-tales-from-the-dragon-mountain-2-the-lair.json](./10951-tales-from-the-dragon-mountain-2-the-lair.json) |
 | Tales from the Dragon Mountain: the Lair | 89102 | [89102-tales-from-the-dragon-mountain-the-lair.json](./89102-tales-from-the-dragon-mountain-the-lair.json) |
-| Tales From The Dragon Mountain: The Strix | 17060 | [17060-tales-from-the-dragon-mountain-the-strix.json](./17060-tales-from-the-dragon-mountain-the-strix.json) |
 | Tales From the Herd | 277296 | [277296-tales-from-the-herd.json](./277296-tales-from-the-herd.json) |
 | Tales From The Other Side | 293970 | [293970-tales-from-the-other-side.json](./293970-tales-from-the-other-side.json) |
 | Tales from the Outer Zone: Cyborg Seppuku | 182765 | [182765-tales-from-the-outer-zone-cyborg-seppuku.json](./182765-tales-from-the-outer-zone-cyborg-seppuku.json) |
@@ -3594,7 +3592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tech Deck Skateboarding | 49995 | [49995-tech-deck-skateboarding.json](./49995-tech-deck-skateboarding.json) |
 | Tech Deck Snowboarding | 206611 | [206611-tech-deck-snowboarding.json](./206611-tech-deck-snowboarding.json) |
 | Tech Disorder | 291258 | [291258-tech-disorder.json](./291258-tech-disorder.json) |
-| Tech Executive Tycoon | 17036 | [17036-tech-executive-tycoon.json](./17036-tech-executive-tycoon.json) |
 | Tech Glitch | 140949 | [140949-tech-glitch.json](./140949-tech-glitch.json) |
 | Tech Gone Bad | 138958 | [138958-tech-gone-bad.json](./138958-tech-gone-bad.json) |
 | Tech Invaders TD | 219568 | [219568-tech-invaders-td.json](./219568-tech-invaders-td.json) |
@@ -3636,6 +3633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Technicolor Antichrist Box | 410523 | [410523-technicolor-antichrist-box.json](./410523-technicolor-antichrist-box.json) |
 | Technicolor Difficulties | 427112 | [427112-technicolor-difficulties.json](./427112-technicolor-difficulties.json) |
 | Technictix | 69252 | [69252-technictix.json](./69252-technictix.json) |
+| Technicus: 10 Hours Left | 418231 | [418231-technicus-10-hours-left.json](./418231-technicus-10-hours-left.json) |
 | Technikiller | 219567 | [219567-technikiller.json](./219567-technikiller.json) |
 | Technitive | 196997 | [196997-technitive.json](./196997-technitive.json) |
 | Techno Banter | 250795 | [250795-techno-banter.json](./250795-techno-banter.json) |
@@ -14548,6 +14546,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Legacy HD Remastered: Deluxe Edition | 270259 | [270259-the-legend-of-legacy-hd-remastered-deluxe-edition.json](./270259-the-legend-of-legacy-hd-remastered-deluxe-edition.json) |
 | The Legend of Legacy: HD Remastered | 268421 | [268421-the-legend-of-legacy-hd-remastered.json](./268421-the-legend-of-legacy-hd-remastered.json) |
 | The Legend of Legacy: Launch Edition | 44020 | [44020-the-legend-of-legacy-launch-edition.json](./44020-the-legend-of-legacy-launch-edition.json) |
+| The Legend of Legendaria: Where Legends Are Born | 427129 | [427129-the-legend-of-legendaria-where-legends-are-born.json](./427129-the-legend-of-legendaria-where-legends-are-born.json) |
 | The Legend of Liu Bei of the Three Kingdoms | 282184 | [282184-the-legend-of-liu-bei-of-the-three-kingdoms.json](./282184-the-legend-of-liu-bei-of-the-three-kingdoms.json) |
 | The Legend of Lobodestroyo vs. La Liga de Los Villanos | 79199 | [79199-the-legend-of-lobodestroyo-vs-la-liga-de-los-villanos.json](./79199-the-legend-of-lobodestroyo-vs-la-liga-de-los-villanos.json) |
 | The Legend of Lorosity | 241267 | [241267-the-legend-of-lorosity.json](./241267-the-legend-of-lorosity.json) |
@@ -15886,7 +15885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Memories That Shape Us | 327371 | [327371-the-memories-that-shape-us.json](./327371-the-memories-that-shape-us.json) |
 | The Memory In Walden Pond | 319256 | [319256-the-memory-in-walden-pond.json](./319256-the-memory-in-walden-pond.json) |
 | The Memory Library | 414404 | [414404-the-memory-library.json](./414404-the-memory-library.json) |
-| The Memory of Eldurim | 16905 | [16905-the-memory-of-eldurim.json](./16905-the-memory-of-eldurim.json) |
 | The Memory of Mallet | 310119 | [310119-the-memory-of-mallet.json](./310119-the-memory-of-mallet.json) |
 | The Memory Thieves | 321599 | [321599-the-memory-thieves.json](./321599-the-memory-thieves.json) |
 | The Memphis Chronicles | 405199 | [405199-the-memphis-chronicles.json](./405199-the-memphis-chronicles.json) |
@@ -18849,7 +18847,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Seven Spells of Destruction | 124359 | [124359-the-seven-spells-of-destruction.json](./124359-the-seven-spells-of-destruction.json) |
 | The Seven Spirits of Ra | 2893 | [2893-the-seven-spirits-of-ra.json](./2893-the-seven-spirits-of-ra.json) |
 | The Seven Stages | 105026 | [105026-the-seven-stages.json](./105026-the-seven-stages.json) |
-| The Seven Years War (1756-1763) | 13666 | [13666-the-seven-years-war-1756-1763.json](./13666-the-seven-years-war-1756-1763.json) |
 | The Seven Years War (1756-1763): Pomeranian War | 171610 | [171610-the-seven-years-war-1756-1763-pomeranian-war.json](./171610-the-seven-years-war-1756-1763-pomeranian-war.json) |
 | The Seventh Floor | 337152 | [337152-the-seventh-floor.json](./337152-the-seventh-floor.json) |
 | The Seventh Link | 356863 | [356863-the-seventh-link.json](./356863-the-seventh-link.json) |
@@ -23306,7 +23303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This Is the President | 182644 | [182644-this-is-the-president.json](./182644-this-is-the-president.json) |
 | This is Timmy | 189171 | [189171-this-is-timmy.json](./189171-this-is-timmy.json) |
 | This is Torture Together | 196963 | [196963-this-is-torture-together.json](./196963-this-is-torture-together.json) |
-| This is Vegas | 14521 | [14521-this-is-vegas.json](./14521-this-is-vegas.json) |
 | This Is Where I Want To Die | 378205 | [378205-this-is-where-i-want-to-die.json](./378205-this-is-where-i-want-to-die.json) |
 | This Is Why We Don't Play Golf | 371932 | [371932-this-is-why-we-dont-play-golf.json](./371932-this-is-why-we-dont-play-golf.json) |
 | This is Your Laser | 183455 | [183455-this-is-your-laser.json](./183455-this-is-your-laser.json) |
@@ -24112,6 +24108,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TI Lander | 421401 | [421401-ti-lander.json](./421401-ti-lander.json) |
 | TI Puck | 421222 | [421222-ti-puck.json](./421222-ti-puck.json) |
 | TI Runner | 419116 | [419116-ti-runner.json](./419116-ti-runner.json) |
+| TI Scramble | 419112 | [419112-ti-scramble.json](./419112-ti-scramble.json) |
 | TI-Keno | 419896 | [419896-ti-keno.json](./419896-ti-keno.json) |
 | TI-Pei | 419895 | [419895-ti-pei.json](./419895-ti-pei.json) |
 | TI-Pong 2022 | 418918 | [418918-ti-pong-2022.json](./418918-ti-pong-2022.json) |
@@ -30173,7 +30170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Total Pinball 3D | 62398 | [62398-total-pinball-3d.json](./62398-total-pinball-3d.json) |
 | Total Pro Basketball | 61739 | [61739-total-pro-basketball.json](./61739-total-pro-basketball.json) |
 | Total Pro Football | 61738 | [61738-total-pro-football.json](./61738-total-pro-football.json) |
-| Total Recall | 12500 | [12500-total-recall.json](./12500-total-recall.json) |
 | Total Recall | 218324 | [218324-total-recall.json](./218324-total-recall.json) |
 | Total Recall Mobile | 86194 | [86194-total-recall-mobile.json](./86194-total-recall-mobile.json) |
 | Total Recoil | 42695 | [42695-total-recoil.json](./42695-total-recoil.json) |
