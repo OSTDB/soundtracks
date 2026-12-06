@@ -1349,7 +1349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nayati River | 165404 | [165404-nayati-river.json](./165404-nayati-river.json) |
 | Nayla's Castle | 260025 | [260025-naylas-castle.json](./260025-naylas-castle.json) |
 | Nayra's Popstactic Adventures in Cadiz | 114752 | [114752-nayras-popstactic-adventures-in-cadiz.json](./114752-nayras-popstactic-adventures-in-cadiz.json) |
-| Nays Nice Hack | 433141 | [433141-nays-nice-hack.json](./433141-nays-nice-hack.json) |
 | Nayuta no Kiseki | 284431 | [284431-nayuta-no-kiseki.json](./284431-nayuta-no-kiseki.json) |
 | Nayuta no Kiseki: Kai | 146036 | [146036-nayuta-no-kiseki-kai.json](./146036-nayuta-no-kiseki-kai.json) |
 | Nayuta no Kiseki: Limited Edition | 284434 | [284434-nayuta-no-kiseki-limited-edition.json](./284434-nayuta-no-kiseki-limited-edition.json) |
@@ -2911,7 +2910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Runners | 288831 | [288831-neon-runners.json](./288831-neon-runners.json) |
 | Neon Rush | 290554 | [290554-neon-rush.json](./290554-neon-rush.json) |
 | Neon Rush 3D Endless Speed Challenge | 402106 | [402106-neon-rush-3d-endless-speed-challenge.json](./402106-neon-rush-3d-endless-speed-challenge.json) |
-| Neon Scatter | 433250 | [433250-neon-scatter.json](./433250-neon-scatter.json) |
 | Neon Seoul: Outrun | 76933 | [76933-neon-seoul-outrun.json](./76933-neon-seoul-outrun.json) |
 | Neon Sex Dream | 231352 | [231352-neon-sex-dream.json](./231352-neon-sex-dream.json) |
 | Neon Shadow Mobile | 85679 | [85679-neon-shadow-mobile.json](./85679-neon-shadow-mobile.json) |
@@ -3244,6 +3242,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NetEscape | 334961 | [334961-netescape.json](./334961-netescape.json) |
 | Netflix Infinite Runner | 76873 | [76873-netflix-infinite-runner.json](./76873-netflix-infinite-runner.json) |
 | Netflix Minigolf | 427044 | [427044-netflix-minigolf.json](./427044-netflix-minigolf.json) |
+| Netflix Minigolf: KPop Demon Hunters | 430481 | [430481-netflix-minigolf-kpop-demon-hunters.json](./430481-netflix-minigolf-kpop-demon-hunters.json) |
 | Netflix Puzzled | 364819 | [364819-netflix-puzzled.json](./364819-netflix-puzzled.json) |
 | Netflix Stories | 358569 | [358569-netflix-stories.json](./358569-netflix-stories.json) |
 | Netflix Stories: Emily in Paris | 305101 | [305101-netflix-stories-emily-in-paris.json](./305101-netflix-stories-emily-in-paris.json) |
@@ -5152,7 +5151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightflite | 98957 | [98957-nightflite.json](./98957-nightflite.json) |
 | Nightgate | 57737 | [57737-nightgate.json](./57737-nightgate.json) |
 | NightGhast | 293366 | [293366-nightghast.json](./293366-nightghast.json) |
-| Nightglass Works | 432943 | [432943-nightglass-works.json](./432943-nightglass-works.json) |
 | Nighthaw-X3000 | 29181 | [29181-nighthaw-x3000.json](./29181-nighthaw-x3000.json) |
 | Nighthawk | 334329 | [334329-nighthawk.json](./334329-nighthawk.json) |
 | NightHawk F-117A Stealth Fighter 2.0 | 10292 | [10292-nighthawk-f-117a-stealth-fighter-2-0.json](./10292-nighthawk-f-117a-stealth-fighter-2-0.json) |
@@ -8075,7 +8073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not so Simple Sonic Advance 2 Worlds | 294405 | [294405-not-so-simple-sonic-advance-2-worlds.json](./294405-not-so-simple-sonic-advance-2-worlds.json) |
 | Not Sonic Flash | 330525 | [330525-not-sonic-flash.json](./330525-not-sonic-flash.json) |
 | Not Spooky: But Good Enough For Me | 197117 | [197117-not-spooky-but-good-enough-for-me.json](./197117-not-spooky-but-good-enough-for-me.json) |
-| Not Sunk Yet! | 433149 | [433149-not-sunk-yet.json](./433149-not-sunk-yet.json) |
 | Not Sure About That | 360292 | [360292-not-sure-about-that.json](./360292-not-sure-about-that.json) |
 | Not Survivors | 374556 | [374556-not-survivors.json](./374556-not-survivors.json) |
 | Not Tetris 2 | 8727 | [8727-not-tetris-2.json](./8727-not-tetris-2.json) |
