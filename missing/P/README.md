@@ -1862,7 +1862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper Dolls Original | 116732 | [116732-paper-dolls-original.json](./116732-paper-dolls-original.json) |
 | Paper Dominoes | 251486 | [251486-paper-dominoes.json](./251486-paper-dominoes.json) |
 | Paper Drifter | 236826 | [236826-paper-drifter.json](./236826-paper-drifter.json) |
-| Paper Dungeons | 10654 | [10654-paper-dungeons.json](./10654-paper-dungeons.json) |
 | Paper Dungeons | 432997 | [432997-paper-dungeons.json](./432997-paper-dungeons.json) |
 | Paper Enchantress | 192742 | [192742-paper-enchantress.json](./192742-paper-enchantress.json) |
 | Paper Fire Rookie Arcade | 116550 | [116550-paper-fire-rookie-arcade.json](./116550-paper-fire-rookie-arcade.json) |
@@ -3891,7 +3890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paws & Plates: Cozy Cat Cafe | 427276 | [427276-paws-and-plates-cozy-cat-cafe.json](./427276-paws-and-plates-cozy-cat-cafe.json) |
 | Paws & Potions | 337301 | [337301-paws-and-potions.json](./337301-paws-and-potions.json) |
 | Paws Against the World | 345380 | [345380-paws-against-the-world.json](./345380-paws-against-the-world.json) |
-| Paws and Claws: Pet Vet | 5091 | [5091-paws-and-claws-pet-vet.json](./5091-paws-and-claws-pet-vet.json) |
 | Paws and Claws: Pet Vet 2 | 123380 | [123380-paws-and-claws-pet-vet-2.json](./123380-paws-and-claws-pet-vet-2.json) |
 | Paws and Leaves: A Last Tale | 211234 | [211234-paws-and-leaves-a-last-tale.json](./211234-paws-and-leaves-a-last-tale.json) |
 | Paws and Whiskers | 333287 | [333287-paws-and-whiskers.json](./333287-paws-and-whiskers.json) |
@@ -9522,7 +9520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Puzzler | 69693 | [69693-pixel-puzzler.json](./69693-pixel-puzzler.json) |
 | Pixel Puzzles | 243639 | [243639-pixel-puzzles.json](./243639-pixel-puzzles.json) |
 | Pixel Puzzles 2: Anime | 35740 | [35740-pixel-puzzles-2-anime.json](./35740-pixel-puzzles-2-anime.json) |
-| Pixel Puzzles 2: Birds | 10701 | [10701-pixel-puzzles-2-birds.json](./10701-pixel-puzzles-2-birds.json) |
 | Pixel Puzzles 2: Christmas | 112743 | [112743-pixel-puzzles-2-christmas.json](./112743-pixel-puzzles-2-christmas.json) |
 | Pixel Puzzles 2: Halloween | 125736 | [125736-pixel-puzzles-2-halloween.json](./125736-pixel-puzzles-2-halloween.json) |
 | Pixel Puzzles 2: Paintings | 116762 | [116762-pixel-puzzles-2-paintings.json](./116762-pixel-puzzles-2-paintings.json) |
@@ -12117,7 +12114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Tarneeb | 317051 | [317051-pocket-tarneeb.json](./317051-pocket-tarneeb.json) |
 | Pocket Tennis | 47601 | [47601-pocket-tennis.json](./47601-pocket-tennis.json) |
 | Pocket Tennis Color | 47609 | [47609-pocket-tennis-color.json](./47609-pocket-tennis-color.json) |
-| Pocket Tetris | 433289 | [433289-pocket-tetris.json](./433289-pocket-tetris.json) |
 | Pocket Thief | 337501 | [337501-pocket-thief.json](./337501-pocket-thief.json) |
 | Pocket Tour | 413388 | [413388-pocket-tour.json](./413388-pocket-tour.json) |
 | Pocket Trains | 62883 | [62883-pocket-trains.json](./62883-pocket-trains.json) |
@@ -15220,7 +15216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Post Human W.A.R | 28256 | [28256-post-human-w-a-r.json](./28256-post-human-w-a-r.json) |
 | Post Impact | 395188 | [395188-post-impact.json](./395188-post-impact.json) |
 | Post Industrial Renovator | 217069 | [217069-post-industrial-renovator.json](./217069-post-industrial-renovator.json) |
-| Post Master | 10714 | [10714-post-master.json](./10714-post-master.json) |
 | Post Memory | 318530 | [318530-post-memory.json](./318530-post-memory.json) |
 | Post Mortem | 14359 | [14359-post-mortem.json](./14359-post-mortem.json) |
 | Post Office Simulator | 326373 | [326373-post-office-simulator.json](./326373-post-office-simulator.json) |
@@ -16311,7 +16306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pressure Protocol | 390341 | [390341-pressure-protocol.json](./390341-pressure-protocol.json) |
 | Pressure Washer | 251912 | [251912-pressure-washer.json](./251912-pressure-washer.json) |
 | Pressure Within | 225215 | [225215-pressure-within.json](./225215-pressure-within.json) |
-| Pressured | 9008 | [9008-pressured.json](./9008-pressured.json) |
 | Prestar!: Precious Star's Festival | 427201 | [427201-prestar-precious-stars-festival.json](./427201-prestar-precious-stars-festival.json) |
 | Prestige Tree | 213278 | [213278-prestige-tree.json](./213278-prestige-tree.json) |
 | Prestigious Passions | 299045 | [299045-prestigious-passions.json](./299045-prestigious-passions.json) |
@@ -17498,11 +17492,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Racer | 172529 | [172529-pro-racer.json](./172529-pro-racer.json) |
 | Pro Rally | 92812 | [92812-pro-rally.json](./92812-pro-rally.json) |
 | Pro Rally 2001 | 123184 | [123184-pro-rally-2001.json](./123184-pro-rally-2001.json) |
-| Pro Rally 2002 | 4074 | [4074-pro-rally-2002.json](./4074-pro-rally-2002.json) |
 | Pro Riders Snowboard Extreme Edition | 10726 | [10726-pro-riders-snowboard-extreme-edition.json](./10726-pro-riders-snowboard-extreme-edition.json) |
 | Pro Rugby Manager | 94388 | [94388-pro-rugby-manager.json](./94388-pro-rugby-manager.json) |
 | Pro Rugby Manager 2 | 67949 | [67949-pro-rugby-manager-2.json](./67949-pro-rugby-manager-2.json) |
-| Pro Rugby Manager 2015 | 10727 | [10727-pro-rugby-manager-2015.json](./10727-pro-rugby-manager-2015.json) |
 | Pro Series Drag Racing | 91081 | [91081-pro-series-drag-racing.json](./91081-pro-series-drag-racing.json) |
 | Pro Shooter VR | 266589 | [266589-pro-shooter-vr.json](./266589-pro-shooter-vr.json) |
 | Pro Skateboard Simulator | 69867 | [69867-pro-skateboard-simulator.json](./69867-pro-skateboard-simulator.json) |
@@ -17707,7 +17699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Professional Chef | 411492 | [411492-professional-chef.json](./411492-professional-chef.json) |
 | Professional Construction: The Simulation | 32045 | [32045-professional-construction-the-simulation.json](./32045-professional-construction-the-simulation.json) |
 | Professional Darts Championship | 197887 | [197887-professional-darts-championship.json](./197887-professional-darts-championship.json) |
-| Professional Farmer 2014 | 10723 | [10723-professional-farmer-2014.json](./10723-professional-farmer-2014.json) |
 | Professional Farmer 2014 America | 53476 | [53476-professional-farmer-2014-america.json](./53476-professional-farmer-2014-america.json) |
 | Professional Farmer 2014: America | 170733 | [170733-professional-farmer-2014-america.json](./170733-professional-farmer-2014-america.json) |
 | Professional Farmer 2014: Collector's Edition | 53477 | [53477-professional-farmer-2014-collectors-edition.json](./53477-professional-farmer-2014-collectors-edition.json) |
@@ -17723,7 +17714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Professional Fisherman's Tour: Northern Hemisphere | 61352 | [61352-professional-fishermans-tour-northern-hemisphere.json](./61352-professional-fishermans-tour-northern-hemisphere.json) |
 | Professional Fishing | 141801 | [141801-professional-fishing.json](./141801-professional-fishing.json) |
 | Professional Fishing 2 | 255695 | [255695-professional-fishing-2.json](./255695-professional-fishing-2.json) |
-| Professional Lumberjack 2015 | 9213 | [9213-professional-lumberjack-2015.json](./9213-professional-lumberjack-2015.json) |
 | Professional Lumberjack 2016 | 84807 | [84807-professional-lumberjack-2016.json](./84807-professional-lumberjack-2016.json) |
 | Professional Mahjong | 82274 | [82274-professional-mahjong.json](./82274-professional-mahjong.json) |
 | Professional Mahjong Gokuu | 41394 | [41394-professional-mahjong-gokuu.json](./41394-professional-mahjong-gokuu.json) |
@@ -19044,7 +19034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ProMods Europe | 375788 | [375788-promods-europe.json](./375788-promods-europe.json) |
 | Promoted | 427687 | [427687-promoted.json](./427687-promoted.json) |
 | Promotion | 377610 | [377610-promotion.json](./377610-promotion.json) |
-| Promptables: Das KI-Duell | 433255 | [433255-promptables-das-ki-duell.json](./433255-promptables-das-ki-duell.json) |
 | PromptCrafter | 297912 | [297912-promptcrafter.json](./297912-promptcrafter.json) |
 | Pröng | 183003 | [183003-prong.json](./183003-prong.json) |
 | Pronoun Palace | 379066 | [379066-pronoun-palace.json](./379066-pronoun-palace.json) |
@@ -20023,7 +20012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pump It Up: Exceed Portable | 60087 | [60087-pump-it-up-exceed-portable.json](./60087-pump-it-up-exceed-portable.json) |
 | Pump King | 190284 | [190284-pump-king.json](./190284-pump-king.json) |
 | Pump Press | 277299 | [277299-pump-press.json](./277299-pump-press.json) |
-| Pumpdemonium | 433252 | [433252-pumpdemonium.json](./433252-pumpdemonium.json) |
 | Pumped BMX Flow | 174894 | [174894-pumped-bmx-flow.json](./174894-pumped-bmx-flow.json) |
 | Pumped BMX Pro | 114796 | [114796-pumped-bmx-pro.json](./114796-pumped-bmx-pro.json) |
 | Pumped: BMX | 59752 | [59752-pumped-bmx.json](./59752-pumped-bmx.json) |
