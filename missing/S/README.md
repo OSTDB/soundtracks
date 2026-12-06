@@ -3236,6 +3236,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scarlet Survivors | 432922 | [432922-scarlet-survivors.json](./432922-scarlet-survivors.json) |
 | Scarlet Tale | 216930 | [216930-scarlet-tale.json](./216930-scarlet-tale.json) |
 | Scarlet Thread | 290714 | [290714-scarlet-thread.json](./290714-scarlet-thread.json) |
+| Scarlet Tide: ZeroERA | 431815 | [431815-scarlet-tide-zeroera.json](./431815-scarlet-tide-zeroera.json) |
 | Scarlet Tower | 223093 | [223093-scarlet-tower.json](./223093-scarlet-tower.json) |
 | Scarlet Wolf | 352841 | [352841-scarlet-wolf.json](./352841-scarlet-wolf.json) |
 | Scarlet: City of Devils | 332367 | [332367-scarlet-city-of-devils.json](./332367-scarlet-city-of-devils.json) |
@@ -8750,6 +8751,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shardlight | 16478 | [16478-shardlight.json](./16478-shardlight.json) |
 | Shardlight: Deluxe | 53601 | [53601-shardlight-deluxe.json](./53601-shardlight-deluxe.json) |
 | Shardlight: Special Edition | 51912 | [51912-shardlight-special-edition.json](./51912-shardlight-special-edition.json) |
+| Shardmoon | 431655 | [431655-shardmoon.json](./431655-shardmoon.json) |
 | Shardpunk | 129926 | [129926-shardpunk.json](./129926-shardpunk.json) |
 | Shardpunk 2 | 378128 | [378128-shardpunk-2.json](./378128-shardpunk-2.json) |
 | Shardpunk: Deluxe Edition | 246038 | [246038-shardpunk-deluxe-edition.json](./246038-shardpunk-deluxe-edition.json) |
@@ -12987,6 +12989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Simple DS Series Vol. 1: The Mahjong | 82134 | [82134-simple-ds-series-vol-1-the-mahjong.json](./82134-simple-ds-series-vol-1-the-mahjong.json) |
 | Simple DS Series Vol. 10: The Doko Demo Kanji Quiz | 203404 | [203404-simple-ds-series-vol-10-the-doko-demo-kanji-quiz.json](./203404-simple-ds-series-vol-10-the-doko-demo-kanji-quiz.json) |
 | Simple DS Series Vol. 11: Mou Ichido Kayoeru - The Otona no Shougakkou | 203405 | [203405-simple-ds-series-vol-11-mou-ichido-kayoeru-the-otona-no-shougakkou.json](./203405-simple-ds-series-vol-11-mou-ichido-kayoeru-the-otona-no-shougakkou.json) |
+| Simple DS Series Vol. 12: The Party Unou Quiz | 431791 | [431791-simple-ds-series-vol-12-the-party-unou-quiz.json](./431791-simple-ds-series-vol-12-the-party-unou-quiz.json) |
 | Simple DS Series Vol. 14: The Jidousha Kyoushuujo DS | 203406 | [203406-simple-ds-series-vol-14-the-jidousha-kyoushuujo-ds.json](./203406-simple-ds-series-vol-14-the-jidousha-kyoushuujo-ds.json) |
 | Simple DS Series Vol. 15: The Kanshikikan 2 - Aratanaru 8-tsu no Jiken wo Touch seyo | 130426 | [130426-simple-ds-series-vol-15-the-kanshikikan-2-aratanaru-8-tsu-no-jiken-wo-touch-seyo.json](./130426-simple-ds-series-vol-15-the-kanshikikan-2-aratanaru-8-tsu-no-jiken-wo-touch-seyo.json) |
 | Simple DS Series Vol. 18: The Soukou Kihei Gun Ground | 124411 | [124411-simple-ds-series-vol-18-the-soukou-kihei-gun-ground.json](./124411-simple-ds-series-vol-18-the-soukou-kihei-gun-ground.json) |
@@ -17974,6 +17977,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snooze: A Choice | 361936 | [361936-snooze-a-choice.json](./361936-snooze-a-choice.json) |
 | Snooze: A Sleeping Adventure | 196399 | [196399-snooze-a-sleeping-adventure.json](./196399-snooze-a-sleeping-adventure.json) |
 | Snops Attack! Zombie Defense | 240495 | [240495-snops-attack-zombie-defense.json](./240495-snops-attack-zombie-defense.json) |
+| Snørið | 431063 | [431063-sn-ri.json](./431063-sn-ri.json) |
 | Snoring | 408057 | [408057-snoring.json](./408057-snoring.json) |
 | Snot | 195351 | [195351-snot.json](./195351-snot.json) |
 | Snot and Fluff | 110002 | [110002-snot-and-fluff.json](./110002-snot-and-fluff.json) |
@@ -21415,6 +21419,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Hexa Tiles | 364022 | [364022-sort-hexa-tiles.json](./364022-sort-hexa-tiles.json) |
 | Sort in Silence | 429797 | [429797-sort-in-silence.json](./429797-sort-in-silence.json) |
 | Sort Inc. | 423077 | [423077-sort-inc.json](./423077-sort-inc.json) |
+| Sort It Together | 431781 | [431781-sort-it-together.json](./431781-sort-it-together.json) |
 | Sort It! | 268528 | [268528-sort-it.json](./268528-sort-it.json) |
 | Sort Items | 364024 | [364024-sort-items.json](./364024-sort-items.json) |
 | Sort Labs | 420319 | [420319-sort-labs.json](./420319-sort-labs.json) |
@@ -29566,6 +29571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starry Sky: in Winter | 203782 | [203782-starry-sky-in-winter.json](./203782-starry-sky-in-winter.json) |
 | Starry Sky: in Winter 3D | 203791 | [203791-starry-sky-in-winter-3d.json](./203791-starry-sky-in-winter-3d.json) |
 | Starry Sky: in Winter Portable | 203789 | [203789-starry-sky-in-winter-portable.json](./203789-starry-sky-in-winter-portable.json) |
+| Starry Sky: Spring Memories | 431101 | [431101-starry-sky-spring-memories.json](./431101-starry-sky-spring-memories.json) |
 | Starry Sky: Spring Stories | 202374 | [202374-starry-sky-spring-stories.json](./202374-starry-sky-spring-stories.json) |
 | Starry Sky: Summer Stories | 202827 | [202827-starry-sky-summer-stories.json](./202827-starry-sky-summer-stories.json) |
 | Starry Sky: Winter Stories | 203814 | [203814-starry-sky-winter-stories.json](./203814-starry-sky-winter-stories.json) |
