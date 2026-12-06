@@ -1111,6 +1111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karate Master Knock Down Blow | 50457 | [50457-karate-master-knock-down-blow.json](./50457-karate-master-knock-down-blow.json) |
 | Karate Panda | 54158 | [54158-karate-panda.json](./54158-karate-panda.json) |
 | Karate Phants: Gloves of Glory | 68633 | [68633-karate-phants-gloves-of-glory.json](./68633-karate-phants-gloves-of-glory.json) |
+| Karate Punk | 433051 | [433051-karate-punk.json](./433051-karate-punk.json) |
 | Karate Rogue | 375997 | [375997-karate-rogue.json](./375997-karate-rogue.json) |
 | Karate Survivor | 307796 | [307796-karate-survivor.json](./307796-karate-survivor.json) |
 | Karate Warrior | 134424 | [134424-karate-warrior.json](./134424-karate-warrior.json) |
