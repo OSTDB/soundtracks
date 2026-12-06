@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-06T10:45:58.998Z",
-  "total_soundtracks": 4051,
+  "generated_at": "2026-12-06T15:35:56.214Z",
+  "total_soundtracks": 4052,
   "games": [
     {
       "igdb_id": 292844,
@@ -3865,6 +3865,20 @@
         {
           "album_name": "Aztech Forgotten Gods (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2AuW3pYRszfhbEtWcKO8Cm",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 432964,
+      "game_name": "Baboon!",
+      "game_url": "https://ostdb.net/games/baboon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273549d7ce1162401091bdfc871",
+      "albums": [
+        {
+          "album_name": "Baboon! (Original Soundtrack from the Video Game)",
+          "spotify_url": "https://open.spotify.com/album/29H1ZMOBxM7itr3jOxeu7c",
           "apple_music_url": "",
           "album_link_url": ""
         }
