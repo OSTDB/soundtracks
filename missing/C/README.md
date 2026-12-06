@@ -2127,6 +2127,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Captain America: Super Soldier | 203432 | [203432-captain-america-super-soldier.json](./203432-captain-america-super-soldier.json) |
 | Captain America: Super Soldier | 248739 | [248739-captain-america-super-soldier.json](./248739-captain-america-super-soldier.json) |
 | Captain America: Super Soldier | 4745 | [4745-captain-america-super-soldier.json](./4745-captain-america-super-soldier.json) |
+| Captain America: Super Soldier PC | 429887 | [429887-captain-america-super-soldier-pc.json](./429887-captain-america-super-soldier-pc.json) |
 | Captain Backwater | 54870 | [54870-captain-backwater.json](./54870-captain-backwater.json) |
 | Captain Barrel | 320453 | [320453-captain-barrel.json](./320453-captain-barrel.json) |
 | Captain Beeble | 294722 | [294722-captain-beeble.json](./294722-captain-beeble.json) |
@@ -11769,6 +11770,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clear Vision Elite | 272793 | [272793-clear-vision-elite.json](./272793-clear-vision-elite.json) |
 | Clear Vision Online | 90297 | [90297-clear-vision-online.json](./90297-clear-vision-online.json) |
 | Clear: Atarashii Kaze no Fuku Oka de | 133909 | [133909-clear-atarashii-kaze-no-fuku-oka-de.json](./133909-clear-atarashii-kaze-no-fuku-oka-de.json) |
+| Clear: Atarashii Kaze no Fuku Oka de - First Press Limited Edition | 429879 | [429879-clear-atarashii-kaze-no-fuku-oka-de-first-press-limited-edition.json](./429879-clear-atarashii-kaze-no-fuku-oka-de-first-press-limited-edition.json) |
 | Clearance Sale | 248794 | [248794-clearance-sale.json](./248794-clearance-sale.json) |
 | Clearcutting | 195361 | [195361-clearcutting.json](./195361-clearcutting.json) |
 | Clearence Sale | 278315 | [278315-clearence-sale.json](./278315-clearence-sale.json) |
@@ -19633,7 +19635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Pizza Boy | 242214 | [242214-crazy-pizza-boy.json](./242214-crazy-pizza-boy.json) |
 | Crazy Plane Landing | 208460 | [208460-crazy-plane-landing.json](./208460-crazy-plane-landing.json) |
 | Crazy Planets | 182210 | [182210-crazy-planets.json](./182210-crazy-planets.json) |
-| Crazy Plant Shop | 17214 | [17214-crazy-plant-shop.json](./17214-crazy-plant-shop.json) |
 | Crazy Plinko | 431936 | [431936-crazy-plinko.json](./431936-crazy-plinko.json) |
 | Crazy Plus | 264781 | [264781-crazy-plus.json](./264781-crazy-plus.json) |
 | Crazy Pocket | 413613 | [413613-crazy-pocket.json](./413613-crazy-pocket.json) |
@@ -23939,6 +23940,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cybernator | 28388 | [28388-cybernator.json](./28388-cybernator.json) |
 | CyberNeon | 171753 | [171753-cyberneon.json](./171753-cyberneon.json) |
 | CyberNet Duel | 258525 | [258525-cybernet-duel.json](./258525-cybernet-duel.json) |
+| Cybernetic Attack: Final Mission | 429853 | [429853-cybernetic-attack-final-mission.json](./429853-cybernetic-attack-final-mission.json) |
 | Cybernetic Empire | 69001 | [69001-cybernetic-empire.json](./69001-cybernetic-empire.json) |
 | Cybernetic Fault | 161369 | [161369-cybernetic-fault.json](./161369-cybernetic-fault.json) |
 | Cybernetic Hi-School | 73628 | [73628-cybernetic-hi-school.json](./73628-cybernetic-hi-school.json) |
