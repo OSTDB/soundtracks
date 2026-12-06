@@ -7011,6 +7011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro Pixel Castles | 138064 | [138064-retro-pixel-castles.json](./138064-retro-pixel-castles.json) |
 | Retro Pixel Racers | 117835 | [117835-retro-pixel-racers.json](./117835-retro-pixel-racers.json) |
 | Retro Pocket Rocket | 208459 | [208459-retro-pocket-rocket.json](./208459-retro-pocket-rocket.json) |
+| Retro Pond | 433364 | [433364-retro-pond.json](./433364-retro-pond.json) |
 | Retro Quiz Tower | 251378 | [251378-retro-quiz-tower.json](./251378-retro-quiz-tower.json) |
 | Retro Racer | 148469 | [148469-retro-racer.json](./148469-retro-racer.json) |
 | Retro Racers | 180039 | [180039-retro-racers.json](./180039-retro-racers.json) |
@@ -7635,6 +7636,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rêves: Lettres et Ciel | 228423 | [228423-reves-lettres-et-ciel.json](./228423-reves-lettres-et-ciel.json) |
 | Revhead: Turbo | 170958 | [170958-revhead-turbo.json](./170958-revhead-turbo.json) |
 | Revila | 350700 | [350700-revila.json](./350700-revila.json) |
+| Revir: Tactical Hunting | 433378 | [433378-revir-tactical-hunting.json](./433378-revir-tactical-hunting.json) |
 | Reviser | 125103 | [125103-reviser.json](./125103-reviser.json) |
 | Revisitor | 148832 | [148832-revisitor.json](./148832-revisitor.json) |
 | Revival | 399205 | [399205-revival.json](./399205-revival.json) |
