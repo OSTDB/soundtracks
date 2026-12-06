@@ -3989,6 +3989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Zombie | 274473 | [274473-new-zombie.json](./274473-new-zombie.json) |
 | New! SMW2 Yoshi's Island | 186135 | [186135-new-smw2-yoshis-island.json](./186135-new-smw2-yoshis-island.json) |
 | Newbery Winners: Bridge to Terabithia | 339677 | [339677-newbery-winners-bridge-to-terabithia.json](./339677-newbery-winners-bridge-to-terabithia.json) |
+| Newbie Dentist Simulator | 433056 | [433056-newbie-dentist-simulator.json](./433056-newbie-dentist-simulator.json) |
 | Newbie Kaizo World | 268348 | [268348-newbie-kaizo-world.json](./268348-newbie-kaizo-world.json) |
 | Newbie Life | 262384 | [262384-newbie-life.json](./262384-newbie-life.json) |
 | Newbie: Become a Skateboarder | 410001 | [410001-newbie-become-a-skateboarder.json](./410001-newbie-become-a-skateboarder.json) |
@@ -6506,6 +6507,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No C1ip | 213710 | [213710-no-c1ip.json](./213710-no-c1ip.json) |
 | No Caddie Included | 317169 | [317169-no-caddie-included.json](./317169-no-caddie-included.json) |
 | No Captain Allowed! | 130039 | [130039-no-captain-allowed.json](./130039-no-captain-allowed.json) |
+| No Card Feelings | 433044 | [433044-no-card-feelings.json](./433044-no-card-feelings.json) |
 | No Cat Fights Here | 199247 | [199247-no-cat-fights-here.json](./199247-no-cat-fights-here.json) |
 | No Chance | 146866 | [146866-no-chance.json](./146866-no-chance.json) |
 | No Clean Start | 430839 | [430839-no-clean-start.json](./430839-no-clean-start.json) |
