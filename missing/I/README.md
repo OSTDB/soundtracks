@@ -540,7 +540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Offered You the Crown | 355016 | [355016-i-offered-you-the-crown.json](./355016-i-offered-you-the-crown.json) |
 | I Only Moved My Mouse | 431862 | [431862-i-only-moved-my-mouse.json](./431862-i-only-moved-my-mouse.json) |
 | I open the harem in the last days | 154267 | [154267-i-open-the-harem-in-the-last-days.json](./154267-i-open-the-harem-in-the-last-days.json) |
-| I Opened an Idle Bar So I Can Goon to Hot Girls | 432950 | [432950-i-opened-an-idle-bar-so-i-can-goon-to-hot-girls.json](./432950-i-opened-an-idle-bar-so-i-can-goon-to-hot-girls.json) |
 | I Opened the Walls and Found Something Beautiful | 177498 | [177498-i-opened-the-walls-and-found-something-beautiful.json](./177498-i-opened-the-walls-and-found-something-beautiful.json) |
 | I Pay No Rent | 100389 | [100389-i-pay-no-rent.json](./100389-i-pay-no-rent.json) |
 | I Pick Skills | 271006 | [271006-i-pick-skills.json](./271006-i-pick-skills.json) |
@@ -2053,8 +2052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol Masters | 110012 | [110012-idol-masters.json](./110012-idol-masters.json) |
 | Idol Mystic Knightess Fyllia: Downfall Life Filled With Humiliation | 98600 | [98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json](./98600-idol-mystic-knightess-fyllia-downfall-life-filled-with-humiliation.json) |
 | Idol of Fear | 414400 | [414400-idol-of-fear.json](./414400-idol-of-fear.json) |
-| Idol Office | 432942 | [432942-idol-office.json](./432942-idol-office.json) |
-| Idol on Duty | 433144 | [433144-idol-on-duty.json](./433144-idol-on-duty.json) |
 | Idol Party | 309834 | [309834-idol-party.json](./309834-idol-party.json) |
 | Idol Party II | 372253 | [372253-idol-party-ii.json](./372253-idol-party-ii.json) |
 | Idol Planet | 297013 | [297013-idol-planet.json](./297013-idol-planet.json) |
@@ -2153,7 +2150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If You Joined the Rugby Club... | 82698 | [82698-if-you-joined-the-rugby-club.json](./82698-if-you-joined-the-rugby-club.json) |
 | If you know what I mean | 88004 | [88004-if-you-know-what-i-mean.json](./88004-if-you-know-what-i-mean.json) |
 | If You Let Me In | 276760 | [276760-if-you-let-me-in.json](./276760-if-you-let-me-in.json) |
-| If You Love Me | 432987 | [432987-if-you-love-me.json](./432987-if-you-love-me.json) |
 | If You Stay | 396455 | [396455-if-you-stay.json](./396455-if-you-stay.json) |
 | If You Stay | 413853 | [413853-if-you-stay.json](./413853-if-you-stay.json) |
 | If You Touch Me, I Will Marry You. | 307221 | [307221-if-you-touch-me-i-will-marry-you.json](./307221-if-you-touch-me-i-will-marry-you.json) |
@@ -4448,7 +4444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Monkeys | 57095 | [57095-infinite-monkeys.json](./57095-infinite-monkeys.json) |
 | Infinite Museum | 405804 | [405804-infinite-museum.json](./405804-infinite-museum.json) |
 | Infinite Onslaught | 332295 | [332295-infinite-onslaught.json](./332295-infinite-onslaught.json) |
-| Infinite Orienteering: The Hiker's Path | 433147 | [433147-infinite-orienteering-the-hikers-path.json](./433147-infinite-orienteering-the-hikers-path.json) |
 | Infinite Origin | 348825 | [348825-infinite-origin.json](./348825-infinite-origin.json) |
 | Infinite Passengers | 88161 | [88161-infinite-passengers.json](./88161-infinite-passengers.json) |
 | Infinite Patience | 113909 | [113909-infinite-patience.json](./113909-infinite-patience.json) |
@@ -7147,9 +7142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isla Mosa Adventure: The Secret of the Southern Capital | 265606 | [265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json](./265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json) |
 | Isla Sinaloa | 212838 | [212838-isla-sinaloa.json](./212838-isla-sinaloa.json) |
 | ISLA test | 123573 | [123573-isla-test.json](./123573-isla-test.json) |
-| Islamic Charades | 433020 | [433020-islamic-charades.json](./433020-islamic-charades.json) |
 | Islamic Fun | 318628 | [318628-islamic-fun.json](./318628-islamic-fun.json) |
-| Islamic Tabu | 433034 | [433034-islamic-tabu.json](./433034-islamic-tabu.json) |
 | Island | 247281 | [247281-island.json](./247281-island.json) |
 | Island | 260380 | [260380-island.json](./260380-island.json) |
 | Island | 346060 | [346060-island.json](./346060-island.json) |
