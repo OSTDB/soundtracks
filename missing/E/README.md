@@ -1226,6 +1226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ECommerce '99 | 396604 | [396604-ecommerce-99.json](./396604-ecommerce-99.json) |
 | ECON | 112470 | [112470-econ.json](./112470-econ.json) |
 | Econia: Crypto Idle Tycoon! | 232376 | [232376-econia-crypto-idle-tycoon.json](./232376-econia-crypto-idle-tycoon.json) |
+| Econo Kids: Ta ga Tame ni Kane ha Naru | 419261 | [419261-econo-kids-ta-ga-tame-ni-kane-ha-naru.json](./419261-econo-kids-ta-ga-tame-ni-kane-ha-naru.json) |
 | Economia: Millennium | 284834 | [284834-economia-millennium.json](./284834-economia-millennium.json) |
 | Economic Conquest | 29894 | [29894-economic-conquest.json](./29894-economic-conquest.json) |
 | Economic Miracle | 361486 | [361486-economic-miracle.json](./361486-economic-miracle.json) |
@@ -1341,7 +1342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eden Reverse | 125883 | [125883-eden-reverse.json](./125883-eden-reverse.json) |
 | Eden Rising: Ascendant Expansion | 169326 | [169326-eden-rising-ascendant-expansion.json](./169326-eden-rising-ascendant-expansion.json) |
 | Eden Salvage | 404588 | [404588-eden-salvage.json](./404588-eden-salvage.json) |
-| Eden Star | 14377 | [14377-eden-star.json](./14377-eden-star.json) |
 | Eden Survivors | 339300 | [339300-eden-survivors.json](./339300-eden-survivors.json) |
 | Eden Tactics | 325448 | [325448-eden-tactics.json](./325448-eden-tactics.json) |
 | Eden to Greeeen | 65183 | [65183-eden-to-greeeen.json](./65183-eden-to-greeeen.json) |
@@ -6929,7 +6929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Etched Memories | 382765 | [382765-etched-memories.json](./382765-etched-memories.json) |
 | ETea | 319066 | [319066-etea.json](./319066-etea.json) |
 | Etera | 306237 | [306237-etera.json](./306237-etera.json) |
-| Eterium | 17102 | [17102-eterium.json](./17102-eterium.json) |
 | Eterna | 137198 | [137198-eterna.json](./137198-eterna.json) |
 | Eterna: Heroes Fall | 139639 | [139639-eterna-heroes-fall.json](./139639-eterna-heroes-fall.json) |
 | Eternal | 203983 | [203983-eternal.json](./203983-eternal.json) |
@@ -7127,7 +7126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Starlight | 174548 | [174548-eternal-starlight.json](./174548-eternal-starlight.json) |
 | Eternal Starlight VR | 113944 | [113944-eternal-starlight-vr.json](./113944-eternal-starlight-vr.json) |
 | Eternal Starshine | 182370 | [182370-eternal-starshine.json](./182370-eternal-starshine.json) |
-| Eternal Step | 14388 | [14388-eternal-step.json](./14388-eternal-step.json) |
 | Eternal Struggle | 280081 | [280081-eternal-struggle.json](./280081-eternal-struggle.json) |
 | Eternal Summer | 264145 | [264145-eternal-summer.json](./264145-eternal-summer.json) |
 | Eternal Sunrise | 384295 | [384295-eternal-sunrise.json](./384295-eternal-sunrise.json) |
@@ -9587,7 +9585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Extreme Riding 2 | 278155 | [278155-extreme-riding-2.json](./278155-extreme-riding-2.json) |
 | Extreme Riverboat Racing | 146733 | [146733-extreme-riverboat-racing.json](./146733-extreme-riverboat-racing.json) |
 | Extreme Road Trip 2 | 64275 | [64275-extreme-road-trip-2.json](./64275-extreme-road-trip-2.json) |
-| Extreme Roads USA | 16962 | [16962-extreme-roads-usa.json](./16962-extreme-roads-usa.json) |
 | Extreme Rock Climbing | 72823 | [72823-extreme-rock-climbing.json](./72823-extreme-rock-climbing.json) |
 | Extreme Skate Boarder 3D | 87635 | [87635-extreme-skate-boarder-3d.json](./87635-extreme-skate-boarder-3d.json) |
 | Extreme Skater | 200200 | [200200-extreme-skater.json](./200200-extreme-skater.json) |
