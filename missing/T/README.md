@@ -9843,6 +9843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dream Machine: The Definitive Edition | 400858 | [400858-the-dream-machine-the-definitive-edition.json](./400858-the-dream-machine-the-definitive-edition.json) |
 | The Dream Observatory | 318148 | [318148-the-dream-observatory.json](./318148-the-dream-observatory.json) |
 | The Dream Of A Cockspur | 276570 | [276570-the-dream-of-a-cockspur.json](./276570-the-dream-of-a-cockspur.json) |
+| The Dream of Allansia | 431196 | [431196-the-dream-of-allansia.json](./431196-the-dream-of-allansia.json) |
 | The Dream of Cocoon | 242881 | [242881-the-dream-of-cocoon.json](./242881-the-dream-of-cocoon.json) |
 | The Dream of Jacob | 383887 | [383887-the-dream-of-jacob.json](./383887-the-dream-of-jacob.json) |
 | The Dream of Shadowlands | 142170 | [142170-the-dream-of-shadowlands.json](./142170-the-dream-of-shadowlands.json) |
@@ -16579,6 +16580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Nightmare Accord | 289976 | [289976-the-nightmare-accord.json](./289976-the-nightmare-accord.json) |
 | The Nightmare Before Christmas: Oogie's Revenge | 6200 | [6200-the-nightmare-before-christmas-oogies-revenge.json](./6200-the-nightmare-before-christmas-oogies-revenge.json) |
 | The Nightmare Begins | 361405 | [361405-the-nightmare-begins.json](./361405-the-nightmare-begins.json) |
+| The Nightmare Box Vol I | 431729 | [431729-the-nightmare-box-vol-i.json](./431729-the-nightmare-box-vol-i.json) |
 | The Nightmare Catcher | 196038 | [196038-the-nightmare-catcher.json](./196038-the-nightmare-catcher.json) |
 | The Nightmare Chronicles: Horror In Da Hood | 309107 | [309107-the-nightmare-chronicles-horror-in-da-hood.json](./309107-the-nightmare-chronicles-horror-in-da-hood.json) |
 | The Nightmare Cooperative | 9373 | [9373-the-nightmare-cooperative.json](./9373-the-nightmare-cooperative.json) |
@@ -16841,6 +16843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Oracle | 71372 | [71372-the-oracle.json](./71372-the-oracle.json) |
 | The Oracle Land | 197911 | [197911-the-oracle-land.json](./197911-the-oracle-land.json) |
 | The Oracle's Cave | 312556 | [312556-the-oracles-cave.json](./312556-the-oracles-cave.json) |
+| The orAIgone Trail | 431722 | [431722-the-oraigone-trail.json](./431722-the-oraigone-trail.json) |
 | The Orange | 302783 | [302783-the-orange.json](./302783-the-orange.json) |
 | The Orange of Tomorrow | 348275 | [348275-the-orange-of-tomorrow.json](./348275-the-orange-of-tomorrow.json) |
 | The OrangeRice | 149099 | [149099-the-orangerice.json](./149099-the-orangerice.json) |
@@ -17799,6 +17802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Question | 170529 | [170529-the-question.json](./170529-the-question.json) |
 | The Question Rooms | 407655 | [407655-the-question-rooms.json](./407655-the-question-rooms.json) |
 | The Question's Quest of Sin | 322370 | [322370-the-questions-quest-of-sin.json](./322370-the-questions-quest-of-sin.json) |
+| The Questions Are Power | 431059 | [431059-the-questions-are-power.json](./431059-the-questions-are-power.json) |
 | The Quiet After | 378086 | [378086-the-quiet-after.json](./378086-the-quiet-after.json) |
 | The Quiet Apocalypse | 181087 | [181087-the-quiet-apocalypse.json](./181087-the-quiet-apocalypse.json) |
 | The Quiet Cabinet | 432254 | [432254-the-quiet-cabinet.json](./432254-the-quiet-cabinet.json) |
@@ -21165,6 +21169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ultimate Might and Magic Archives | 206778 | [206778-the-ultimate-might-and-magic-archives.json](./206778-the-ultimate-might-and-magic-archives.json) |
 | The Ultimate Nerd Game | 182086 | [182086-the-ultimate-nerd-game.json](./182086-the-ultimate-nerd-game.json) |
 | The Ultimate Red Ball Challenge | 67210 | [67210-the-ultimate-red-ball-challenge.json](./67210-the-ultimate-red-ball-challenge.json) |
+| The Ultimate Return to Hadron | 431666 | [431666-the-ultimate-return-to-hadron.json](./431666-the-ultimate-return-to-hadron.json) |
 | The ultimate secret of the universe: Soul | 169922 | [169922-the-ultimate-secret-of-the-universe-soul.json](./169922-the-ultimate-secret-of-the-universe-soul.json) |
 | The Ultimate Shot | 195535 | [195535-the-ultimate-shot.json](./195535-the-ultimate-shot.json) |
 | The Ultimate Showdown | 34428 | [34428-the-ultimate-showdown.json](./34428-the-ultimate-showdown.json) |
@@ -36224,6 +36229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trogdor! | 124317 | [124317-trogdor.json](./124317-trogdor.json) |
 | Troggle Trouble Math | 93191 | [93191-troggle-trouble-math.json](./93191-troggle-trouble-math.json) |
 | Trogloxene | 178256 | [178256-trogloxene.json](./178256-trogloxene.json) |
+| Troia | 431145 | [431145-troia.json](./431145-troia.json) |
 | Troid Blaster | 25121 | [25121-troid-blaster.json](./25121-troid-blaster.json) |
 | Troid Blaster 2 | 430208 | [430208-troid-blaster-2.json](./430208-troid-blaster-2.json) |
 | Troika | 78847 | [78847-troika.json](./78847-troika.json) |
@@ -38476,6 +38482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Twisted Metal: Small Brawl | 5417 | [5417-twisted-metal-small-brawl.json](./5417-twisted-metal-small-brawl.json) |
 | Twisted Mettle | 246725 | [246725-twisted-mettle.json](./246725-twisted-mettle.json) |
 | Twisted Mini Golf | 93033 | [93033-twisted-mini-golf.json](./93033-twisted-mini-golf.json) |
+| Twisted Nitro Stunt Racing | 431806 | [431806-twisted-nitro-stunt-racing.json](./431806-twisted-nitro-stunt-racing.json) |
 | Twisted Party | 411873 | [411873-twisted-party.json](./411873-twisted-party.json) |
 | Twisted Reality | 268894 | [268894-twisted-reality.json](./268894-twisted-reality.json) |
 | Twisted Sails | 93663 | [93663-twisted-sails.json](./93663-twisted-sails.json) |
@@ -38670,6 +38677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two Sides: Voyage to the Mainland | 348134 | [348134-two-sides-voyage-to-the-mainland.json](./348134-two-sides-voyage-to-the-mainland.json) |
 | Two Sisters | 212076 | [212076-two-sisters.json](./212076-two-sisters.json) |
 | Two Skateboards Driving Simulator | 224566 | [224566-two-skateboards-driving-simulator.json](./224566-two-skateboards-driving-simulator.json) |
+| Two Skies: Aevora | 431105 | [431105-two-skies-aevora.json](./431105-two-skies-aevora.json) |
 | Two Slices of Love | 254986 | [254986-two-slices-of-love.json](./254986-two-slices-of-love.json) |
 | Two Smudges In Infrared | 178921 | [178921-two-smudges-in-infrared.json](./178921-two-smudges-in-infrared.json) |
 | Two Souls | 288543 | [288543-two-souls.json](./288543-two-souls.json) |
