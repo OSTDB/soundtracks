@@ -4567,6 +4567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventures at the North Pole | 203865 | [203865-adventures-at-the-north-pole.json](./203865-adventures-at-the-north-pole.json) |
 | Adventures Continue | 427023 | [427023-adventures-continue.json](./427023-adventures-continue.json) |
 | Adventures Diary of Merchant | 115579 | [115579-adventures-diary-of-merchant.json](./115579-adventures-diary-of-merchant.json) |
+| Adventures from the Crocodile Guy | 418158 | [418158-adventures-from-the-crocodile-guy.json](./418158-adventures-from-the-crocodile-guy.json) |
 | Adventures in Adventureland | 98320 | [98320-adventures-in-adventureland.json](./98320-adventures-in-adventureland.json) |
 | Adventures in Anglonia | 276708 | [276708-adventures-in-anglonia.json](./276708-adventures-in-anglonia.json) |
 | Adventures in Calculon | 357781 | [357781-adventures-in-calculon.json](./357781-adventures-in-calculon.json) |
@@ -6453,7 +6454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aiphobia | 379520 | [379520-aiphobia.json](./379520-aiphobia.json) |
 | Aipom's Great Pirate Adventure | 414465 | [414465-aipoms-great-pirate-adventure.json](./414465-aipoms-great-pirate-adventure.json) |
 | AiPri Verse | 284922 | [284922-aipri-verse.json](./284922-aipri-verse.json) |
-| Air | 11411 | [11411-air.json](./11411-air.json) |
 | Air | 123715 | [123715-air.json](./123715-air.json) |
 | Air | 270385 | [270385-air.json](./270385-air.json) |
 | Air | 270403 | [270403-air.json](./270403-air.json) |
