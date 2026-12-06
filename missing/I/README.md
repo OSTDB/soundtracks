@@ -2379,6 +2379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ikkaku Senkin | 206542 | [206542-ikkaku-senkin.json](./206542-ikkaku-senkin.json) |
 | Ikkarus and the Prince of Sin | 211804 | [211804-ikkarus-and-the-prince-of-sin.json](./211804-ikkarus-and-the-prince-of-sin.json) |
 | Ikki | 12915 | [12915-ikki.json](./12915-ikki.json) |
+| Ikki | 432907 | [432907-ikki.json](./432907-ikki.json) |
 | Ikki Online | 92367 | [92367-ikki-online.json](./92367-ikki-online.json) |
 | Ikki Tousen: Eloquent Fist | 38475 | [38475-ikki-tousen-eloquent-fist.json](./38475-ikki-tousen-eloquent-fist.json) |
 | Ikki Tousen: Xross Impact | 38470 | [38470-ikki-tousen-xross-impact.json](./38470-ikki-tousen-xross-impact.json) |
@@ -5827,6 +5828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Internet Reversi | 230732 | [230732-internet-reversi.json](./230732-internet-reversi.json) |
 | Internet Scrabble Club | 157528 | [157528-internet-scrabble-club.json](./157528-internet-scrabble-club.json) |
 | Internet Simulator | 98241 | [98241-internet-simulator.json](./98241-internet-simulator.json) |
+| Internet Solitaire | 433057 | [433057-internet-solitaire.json](./433057-internet-solitaire.json) |
 | Internet Spades | 298733 | [298733-internet-spades.json](./298733-internet-spades.json) |
 | Internet Spades | 63068 | [63068-internet-spades.json](./63068-internet-spades.json) |
 | Internet Survivor Survivors | 413626 | [413626-internet-survivor-survivors.json](./413626-internet-survivor-survivors.json) |
