@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-06T02:35:59.823Z",
-  "total_soundtracks": 4047,
+  "generated_at": "2026-12-06T03:45:56.865Z",
+  "total_soundtracks": 4048,
   "games": [
     {
       "igdb_id": 292844,
@@ -37218,6 +37218,20 @@
           "album_name": "Senua's Saga: Hellblade II (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/43zMvhlfOFGNYN25w5QM2t",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 15904,
+      "game_name": "Sepia Tears",
+      "game_url": "https://ostdb.net/games/sepia-tears",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e6127166db6e2a49ea82f4dd",
+      "albums": [
+        {
+          "album_name": "Sepia Tears (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/15nl19EYN2PYG5tmkKZnEM",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
