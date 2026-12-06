@@ -631,6 +631,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacman Cube | 230500 | [230500-pacman-cube.json](./230500-pacman-cube.json) |
 | Pacman for GEM | 70052 | [70052-pacman-for-gem.json](./70052-pacman-for-gem.json) |
 | PacMan Platform 2 | 338064 | [338064-pacman-platform-2.json](./338064-pacman-platform-2.json) |
+| PacMan War | 431807 | [431807-pacman-war.json](./431807-pacman-war.json) |
 | Pacman Worlds | 321645 | [321645-pacman-worlds.json](./321645-pacman-worlds.json) |
 | Pacman: Google Maps | 364410 | [364410-pacman-google-maps.json](./364410-pacman-google-maps.json) |
 | Pacman2 | 62686 | [62686-pacman2.json](./62686-pacman2.json) |
@@ -5022,6 +5023,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perception | 271498 | [271498-perception.json](./271498-perception.json) |
 | Perception: Heart and Mind | 361981 | [361981-perception-heart-and-mind.json](./361981-perception-heart-and-mind.json) |
 | Perceptions of the Dead | 75312 | [75312-perceptions-of-the-dead.json](./75312-perceptions-of-the-dead.json) |
+| Perceptle | 430497 | [430497-perceptle.json](./430497-perceptle.json) |
 | Percepts | 18392 | [18392-percepts.json](./18392-percepts.json) |
 | Perceptum | 386968 | [386968-perceptum.json](./386968-perceptum.json) |
 | Perch | 29944 | [29944-perch.json](./29944-perch.json) |
@@ -13106,6 +13108,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Periwinkle Version: Special Blobbos Edition | 290234 | [290234-pokemon-periwinkle-version-special-blobbos-edition.json](./290234-pokemon-periwinkle-version-special-blobbos-edition.json) |
 | Pokémon Pesadilla | 254529 | [254529-pokemon-pesadilla.json](./254529-pokemon-pesadilla.json) |
 | Pokémon Pesadilla Eterna | 390623 | [390623-pokemon-pesadilla-eterna.json](./390623-pokemon-pesadilla-eterna.json) |
+| Pokémon Petalburg Dynasty | 430496 | [430496-pokemon-petalburg-dynasty.json](./430496-pokemon-petalburg-dynasty.json) |
 | Pokémon Phoenix Red | 397755 | [397755-pokemon-phoenix-red.json](./397755-pokemon-phoenix-red.json) |
 | Pokémon Photon | 361346 | [361346-pokemon-photon.json](./361346-pokemon-photon.json) |
 | Pokémon Photonic Sun | 214739 | [214739-pokemon-photonic-sun.json](./214739-pokemon-photonic-sun.json) |
