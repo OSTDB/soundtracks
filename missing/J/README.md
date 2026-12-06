@@ -291,7 +291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jackie Chan's Action Kung Fu | 12522 | [12522-jackie-chans-action-kung-fu.json](./12522-jackie-chans-action-kung-fu.json) |
 | Jackie’s Forest: Outsourced | 396716 | [396716-jackie-s-forest-outsourced.json](./396716-jackie-s-forest-outsourced.json) |
 | Jackie's Tapes | 339402 | [339402-jackies-tapes.json](./339402-jackies-tapes.json) |
-| Jackknife | 433277 | [433277-jackknife.json](./433277-jackknife.json) |
 | Jacknark | 425401 | [425401-jacknark.json](./425401-jacknark.json) |
 | Jacko in Hell | 393911 | [393911-jacko-in-hell.json](./393911-jacko-in-hell.json) |
 | Jacko in Hell 2 | 393912 | [393912-jacko-in-hell-2.json](./393912-jacko-in-hell-2.json) |
@@ -1708,7 +1707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewel Quest Mysteries: Curse of the Emerald Tear | 10474 | [10474-jewel-quest-mysteries-curse-of-the-emerald-tear.json](./10474-jewel-quest-mysteries-curse-of-the-emerald-tear.json) |
 | Jewel Quest Mysteries: The Seventh Gate - Collector's Edition | 426161 | [426161-jewel-quest-mysteries-the-seventh-gate-collectors-edition.json](./426161-jewel-quest-mysteries-the-seventh-gate-collectors-edition.json) |
 | Jewel Quest Pack | 29206 | [29206-jewel-quest-pack.json](./29206-jewel-quest-pack.json) |
-| Jewel Quest Solitaire 1 | 10475 | [10475-jewel-quest-solitaire-1.json](./10475-jewel-quest-solitaire-1.json) |
 | Jewel Quest Solitaire 3 | 10476 | [10476-jewel-quest-solitaire-3.json](./10476-jewel-quest-solitaire-3.json) |
 | Jewel Quest Solitaire II | 53250 | [53250-jewel-quest-solitaire-ii.json](./53250-jewel-quest-solitaire-ii.json) |
 | Jewel Quest Solitaire III | 67120 | [67120-jewel-quest-solitaire-iii.json](./67120-jewel-quest-solitaire-iii.json) |
@@ -4600,7 +4598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Dance East | 350103 | [350103-just-dance-east.json](./350103-just-dance-east.json) |
 | Just Dance Kids | 3299 | [3299-just-dance-kids.json](./3299-just-dance-kids.json) |
 | Just Dance Kids 2 | 3300 | [3300-just-dance-kids-2.json](./3300-just-dance-kids-2.json) |
-| Just Dance Kids 2014 | 3301 | [3301-just-dance-kids-2014.json](./3301-just-dance-kids-2014.json) |
 | Just Dance VR | 241442 | [241442-just-dance-vr.json](./241442-just-dance-vr.json) |
 | Just Dance Wii 2 | 3298 | [3298-just-dance-wii-2.json](./3298-just-dance-wii-2.json) |
 | Just Dance Wii U | 15560 | [15560-just-dance-wii-u.json](./15560-just-dance-wii-u.json) |
