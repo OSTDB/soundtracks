@@ -728,7 +728,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wanderer 2: The Seas of Fortune | 305549 | [305549-wanderer-2-the-seas-of-fortune.json](./305549-wanderer-2-the-seas-of-fortune.json) |
 | Wanderer of Lifetimes | 134151 | [134151-wanderer-of-lifetimes.json](./134151-wanderer-of-lifetimes.json) |
 | Wanderer of Teandria | 32553 | [32553-wanderer-of-teandria.json](./32553-wanderer-of-teandria.json) |
-| Wanderer Wheels: A Road Trip Trading Game | 432962 | [432962-wanderer-wheels-a-road-trip-trading-game.json](./432962-wanderer-wheels-a-road-trip-trading-game.json) |
 | Wanderer: Broken Bed | 260327 | [260327-wanderer-broken-bed.json](./260327-wanderer-broken-bed.json) |
 | Wanderer: The Fragments of Fate | 253728 | [253728-wanderer-the-fragments-of-fate.json](./253728-wanderer-the-fragments-of-fate.json) |
 | Wanderer: The Rebirth | 30000 | [30000-wanderer-the-rebirth.json](./30000-wanderer-the-rebirth.json) |
@@ -4959,7 +4958,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where the Water Waits | 402747 | [402747-where-the-water-waits.json](./402747-where-the-water-waits.json) |
 | Where the Wild Things Are | 200809 | [200809-where-the-wild-things-are.json](./200809-where-the-wild-things-are.json) |
 | Where the Wild Things Are | 5278 | [5278-where-the-wild-things-are.json](./5278-where-the-wild-things-are.json) |
-| Where There Are No Angels | 433017 | [433017-where-there-are-no-angels.json](./433017-where-there-are-no-angels.json) |
 | Where there once was sand | 315802 | [315802-where-there-once-was-sand.json](./315802-where-there-once-was-sand.json) |
 | Where There's a Mask | 423234 | [423234-where-theres-a-mask.json](./423234-where-theres-a-mask.json) |
 | Where They Cremate the Roadkill | 68184 | [68184-where-they-cremate-the-roadkill.json](./68184-where-they-cremate-the-roadkill.json) |
@@ -6971,7 +6969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winter Challenge: World Class Competition | 70724 | [70724-winter-challenge-world-class-competition.json](./70724-winter-challenge-world-class-competition.json) |
 | Winter Clothing | 333968 | [333968-winter-clothing.json](./333968-winter-clothing.json) |
 | Winter Cometh | 122400 | [122400-winter-cometh.json](./122400-winter-cometh.json) |
-| Winter Creatures | 433032 | [433032-winter-creatures.json](./433032-winter-creatures.json) |
 | Winter Dream | 179264 | [179264-winter-dream.json](./179264-winter-dream.json) |
 | Winter Ember | 124002 | [124002-winter-ember.json](./124002-winter-ember.json) |
 | Winter Events | 41012 | [41012-winter-events.json](./41012-winter-events.json) |
@@ -10763,7 +10760,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wuthering Waves: In the Turquoise Moonglow | 314735 | [314735-wuthering-waves-in-the-turquoise-moonglow.json](./314735-wuthering-waves-in-the-turquoise-moonglow.json) |
 | Wuthering Waves: Lamplight in Mirage, Sword’s Resolve in Heart | 412694 | [412694-wuthering-waves-lamplight-in-mirage-sword-s-resolve-in-heart.json](./412694-wuthering-waves-lamplight-in-mirage-sword-s-resolve-in-heart.json) |
 | Wuthering Waves: Lightly We Toss the Crown | 346182 | [346182-wuthering-waves-lightly-we-toss-the-crown.json](./346182-wuthering-waves-lightly-we-toss-the-crown.json) |
-| Wuthering Waves: Lilies in a Dying Dream | 433004 | [433004-wuthering-waves-lilies-in-a-dying-dream.json](./433004-wuthering-waves-lilies-in-a-dying-dream.json) |
 | Wuthering Waves: Prism's Illusion, Heart's Illumination | 423062 | [423062-wuthering-waves-prisms-illusion-hearts-illumination.json](./423062-wuthering-waves-prisms-illusion-hearts-illumination.json) |
 | Wuthering Waves: Resolution to Illuminate the Shadows | 394857 | [394857-wuthering-waves-resolution-to-illuminate-the-shadows.json](./394857-wuthering-waves-resolution-to-illuminate-the-shadows.json) |
 | Wuthering Waves: Reverbs From the End of Galaxies | 400641 | [400641-wuthering-waves-reverbs-from-the-end-of-galaxies.json](./400641-wuthering-waves-reverbs-from-the-end-of-galaxies.json) |
