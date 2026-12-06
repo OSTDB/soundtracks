@@ -968,6 +968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jawed | 408909 | [408909-jawed.json](./408909-jawed.json) |
 | Jawlah | 374522 | [374522-jawlah.json](./374522-jawlah.json) |
 | Jawless Fishtank | 348440 | [348440-jawless-fishtank.json](./348440-jawless-fishtank.json) |
+| Jawna | 433061 | [433061-jawna.json](./433061-jawna.json) |
 | Jawns | 87813 | [87813-jawns.json](./87813-jawns.json) |
 | Jaws | 346093 | [346093-jaws.json](./346093-jaws.json) |
 | Jaws | 419555 | [419555-jaws.json](./419555-jaws.json) |
@@ -4215,6 +4216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkbot Undercover | 244005 | [244005-junkbot-undercover.json](./244005-junkbot-undercover.json) |
 | Junkcity Factory Simulator | 326397 | [326397-junkcity-factory-simulator.json](./326397-junkcity-factory-simulator.json) |
 | JunkerBot | 75337 | [75337-junkerbot.json](./75337-junkerbot.json) |
+| Junkers | 432912 | [432912-junkers.json](./432912-junkers.json) |
 | Junkfood | 261958 | [261958-junkfood.json](./261958-junkfood.json) |
 | Junkfood 2: Summertime Slotter | 296185 | [296185-junkfood-2-summertime-slotter.json](./296185-junkfood-2-summertime-slotter.json) |
 | Junkfood 3: Wow Wow West | 307812 | [307812-junkfood-3-wow-wow-west.json](./307812-junkfood-3-wow-wow-west.json) |
