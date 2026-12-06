@@ -4147,7 +4147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voodoo Strikers | 320439 | [320439-voodoo-strikers.json](./320439-voodoo-strikers.json) |
 | Voodoo Vince | 5466 | [5466-voodoo-vince.json](./5466-voodoo-vince.json) |
 | Voodoo Vince: Remastered | 25649 | [25649-voodoo-vince-remastered.json](./25649-voodoo-vince-remastered.json) |
-| Voodoo Whisperer Curse of a Legend | 17202 | [17202-voodoo-whisperer-curse-of-a-legend.json](./17202-voodoo-whisperer-curse-of-a-legend.json) |
 | Voodoom | 312561 | [312561-voodoom.json](./312561-voodoom.json) |
 | Voody Hex | 391326 | [391326-voody-hex.json](./391326-voody-hex.json) |
 | Voor de Kroon | 193251 | [193251-voor-de-kroon.json](./193251-voor-de-kroon.json) |
