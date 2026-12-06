@@ -7451,6 +7451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Live Maze | 210874 | [210874-live-maze.json](./210874-live-maze.json) |
 | live Mince | 114595 | [114595-live-mince.json](./114595-live-mince.json) |
 | Live Mystery: The Worst Behind the Scenes in History | 316146 | [316146-live-mystery-the-worst-behind-the-scenes-in-history.json](./316146-live-mystery-the-worst-behind-the-scenes-in-history.json) |
+| Live on TV! | 433082 | [433082-live-on-tv.json](./433082-live-on-tv.json) |
 | Live or Die | 191091 | [191091-live-or-die.json](./191091-live-or-die.json) |
 | Live or Die | 213850 | [213850-live-or-die.json](./213850-live-or-die.json) |
 | Live or Die | 277238 | [277238-live-or-die.json](./277238-live-or-die.json) |
