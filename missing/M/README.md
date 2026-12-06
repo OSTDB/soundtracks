@@ -11010,6 +11010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merry Go Round | 287636 | [287636-merry-go-round.json](./287636-merry-go-round.json) |
 | Merry Go Wrong | 181323 | [181323-merry-go-wrong.json](./181323-merry-go-wrong.json) |
 | Merry Nightmares | 432137 | [432137-merry-nightmares.json](./432137-merry-nightmares.json) |
+| Merry X'mas You, for Your Closed World, and You… | 431682 | [431682-merry-xmas-you-for-your-closed-world-and-you.json](./431682-merry-xmas-you-for-your-closed-world-and-you.json) |
 | Merry Xmas Santa | 57170 | [57170-merry-xmas-santa.json](./57170-merry-xmas-santa.json) |
 | Merry XMerge | 280128 | [280128-merry-xmerge.json](./280128-merry-xmerge.json) |
 | Merry's Errands | 208221 | [208221-merrys-errands.json](./208221-merrys-errands.json) |
