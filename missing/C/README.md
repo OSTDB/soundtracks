@@ -7142,6 +7142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Character House: Desktop Companion | 420153 | [420153-character-house-desktop-companion.json](./420153-character-house-desktop-companion.json) |
 | Character Limit | 406637 | [406637-character-limit.json](./406637-character-limit.json) |
 | Character Sheets, Please | 209941 | [209941-character-sheets-please.json](./209941-character-sheets-please.json) |
+| Charade | 432903 | [432903-charade.json](./432903-charade.json) |
 | Charade Maniacs | 69343 | [69343-charade-maniacs.json](./69343-charade-maniacs.json) |
 | Charade Maniacs for Nintendo Switch | 201618 | [201618-charade-maniacs-for-nintendo-switch.json](./201618-charade-maniacs-for-nintendo-switch.json) |
 | Charade Maniacs: Day One Edition | 241717 | [241717-charade-maniacs-day-one-edition.json](./241717-charade-maniacs-day-one-edition.json) |
@@ -12069,6 +12070,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Climb to the Top of the Castle | 65117 | [65117-climb-to-the-top-of-the-castle.json](./65117-climb-to-the-top-of-the-castle.json) |
 | Climb Up the Down | 158498 | [158498-climb-up-the-down.json](./158498-climb-up-the-down.json) |
 | Climb Up To The Sky | 303417 | [303417-climb-up-to-the-sky.json](./303417-climb-up-to-the-sky.json) |
+| Climb Up Together | 433059 | [433059-climb-up-together.json](./433059-climb-up-together.json) |
 | Climb With Wheelbarrow | 120724 | [120724-climb-with-wheelbarrow.json](./120724-climb-with-wheelbarrow.json) |
 | Climb-It | 13499 | [13499-climb-it.json](./13499-climb-it.json) |
 | Climb, Cube, Climb! | 414596 | [414596-climb-cube-climb.json](./414596-climb-cube-climb.json) |
