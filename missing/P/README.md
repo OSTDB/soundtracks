@@ -2984,7 +2984,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Particul | 389175 | [389175-particul.json](./389175-particul.json) |
 | Particula | 18179 | [18179-particula.json](./18179-particula.json) |
 | Particular | 23189 | [23189-particular.json](./23189-particular.json) |
-| Particulars | 5578 | [5578-particulars.json](./5578-particulars.json) |
 | Particulate | 127244 | [127244-particulate.json](./127244-particulate.json) |
 | Particulitix | 390515 | [390515-particulitix.json](./390515-particulitix.json) |
 | Parting Shadows | 397750 | [397750-parting-shadows.json](./397750-parting-shadows.json) |
