@@ -331,7 +331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jacob Jazz's The Bus | 250503 | [250503-jacob-jazzs-the-bus.json](./250503-jacob-jazzs-the-bus.json) |
 | Jacob Jones and the Bigfoot Mystery | 99814 | [99814-jacob-jones-and-the-bigfoot-mystery.json](./99814-jacob-jones-and-the-bigfoot-mystery.json) |
 | Jacob Jones and the Bigfoot Mystery: Episode 1 | 12377 | [12377-jacob-jones-and-the-bigfoot-mystery-episode-1.json](./12377-jacob-jones-and-the-bigfoot-mystery-episode-1.json) |
-| Jacob Jones and the Bigfoot Mystery: Episode 2 | 12378 | [12378-jacob-jones-and-the-bigfoot-mystery-episode-2.json](./12378-jacob-jones-and-the-bigfoot-mystery-episode-2.json) |
 | Jacob Jones and the Bigfoot Mystery: Episode 2 | 36289 | [36289-jacob-jones-and-the-bigfoot-mystery-episode-2.json](./36289-jacob-jones-and-the-bigfoot-mystery-episode-2.json) |
 | Jacob Jones and the Bigfoot Mystery: Episode One - A Bump in the Night | 84153 | [84153-jacob-jones-and-the-bigfoot-mystery-episode-one-a-bump-in-the-night.json](./84153-jacob-jones-and-the-bigfoot-mystery-episode-one-a-bump-in-the-night.json) |
 | Jacob Larkin's Wild Europe | 201215 | [201215-jacob-larkins-wild-europe.json](./201215-jacob-larkins-wild-europe.json) |
@@ -4335,7 +4334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jurassic Island VR | 105702 | [105702-jurassic-island-vr.json](./105702-jurassic-island-vr.json) |
 | Jurassic Island: Little Dinosaur Park | 332358 | [332358-jurassic-island-little-dinosaur-park.json](./332358-jurassic-island-little-dinosaur-park.json) |
 | Jurassic Island: Lost Ark Survival | 194149 | [194149-jurassic-island-lost-ark-survival.json](./194149-jurassic-island-lost-ark-survival.json) |
-| Jurassic Island: The Dinosaur Zoo | 14745 | [14745-jurassic-island-the-dinosaur-zoo.json](./14745-jurassic-island-the-dinosaur-zoo.json) |
 | Jurassic Island: The Legend of Makumaku | 373968 | [373968-jurassic-island-the-legend-of-makumaku.json](./373968-jurassic-island-the-legend-of-makumaku.json) |
 | Jurassic Knights: Tactics | 311898 | [311898-jurassic-knights-tactics.json](./311898-jurassic-knights-tactics.json) |
 | Jurassic Lab: Dinosarium DNA | 211780 | [211780-jurassic-lab-dinosarium-dna.json](./211780-jurassic-lab-dinosarium-dna.json) |
