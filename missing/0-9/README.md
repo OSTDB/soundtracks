@@ -443,6 +443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1/2 Halfway | 141267 | [141267-1-2-halfway.json](./141267-1-2-halfway.json) |
 | 1/2 Red Riding Hood | 190045 | [190045-1-2-red-riding-hood.json](./190045-1-2-red-riding-hood.json) |
 | 1/2 Summer | 98415 | [98415-1-2-summer.json](./98415-1-2-summer.json) |
+| 1/4 | 429919 | [429919-1-4.json](./429919-1-4.json) |
 | 1/8192 | 304534 | [304534-1-8192.json](./304534-1-8192.json) |
 | 1% Survival Escape | 210836 | [210836-1-survival-escape.json](./210836-1-survival-escape.json) |
 | 1+1=？ | 333480 | [333480-1-1.json](./333480-1-1.json) |
@@ -1726,7 +1727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1Dimensional Desperado | 103033 | [103033-1dimensional-desperado.json](./103033-1dimensional-desperado.json) |
 | 1Dreamboy | 266154 | [266154-1dreamboy.json](./266154-1dreamboy.json) |
 | 1Dreamboy 2 | 264978 | [264978-1dreamboy-2.json](./264978-1dreamboy-2.json) |
-| 1Heart | 16316 | [16316-1heart.json](./16316-1heart.json) |
 | 1HourPet | 180347 | [180347-1hourpet.json](./180347-1hourpet.json) |
 | 1K Games | 319533 | [319533-1k-games.json](./319533-1k-games.json) |
 | 1K Othello | 83130 | [83130-1k-othello.json](./83130-1k-othello.json) |
@@ -2853,7 +2853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Mine Storm | 41982 | [41982-3d-mine-storm.json](./41982-3d-mine-storm.json) |
 | 3D Miner | 242978 | [242978-3d-miner.json](./242978-3d-miner.json) |
 | 3D Minesweeper | 384102 | [384102-3d-minesweeper.json](./384102-3d-minesweeper.json) |
-| 3D MiniGolf | 11434 | [11434-3d-minigolf.json](./11434-3d-minigolf.json) |
 | 3D MiniGolf | 143059 | [143059-3d-minigolf.json](./143059-3d-minigolf.json) |
 | 3D MiniGolf | 147887 | [147887-3d-minigolf.json](./147887-3d-minigolf.json) |
 | 3D MiniGolf Remastered | 187270 | [187270-3d-minigolf-remastered.json](./187270-3d-minigolf-remastered.json) |
@@ -4222,7 +4221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9PM Football Managers | 243078 | [243078-9pm-football-managers.json](./243078-9pm-football-managers.json) |
 | 9Shot | 301034 | [301034-9shot.json](./301034-9shot.json) |
 | 9Squares | 94273 | [94273-9squares.json](./94273-9squares.json) |
-| 9th Company: Roots of Terror | 11440 | [11440-9th-company-roots-of-terror.json](./11440-9th-company-roots-of-terror.json) |
 | 9th Dawn | 50404 | [50404-9th-dawn.json](./50404-9th-dawn.json) |
 | 9th Dawn Classic | 55684 | [55684-9th-dawn-classic.json](./55684-9th-dawn-classic.json) |
 | 9th Dawn III | 139323 | [139323-9th-dawn-iii.json](./139323-9th-dawn-iii.json) |
