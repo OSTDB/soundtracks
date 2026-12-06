@@ -6,9 +6,9 @@
 <p align="center"><b>The open database of official video game soundtracks.</b><br />Every game, its OST, and where to stream it: Spotify, Apple Music and album.link.</p>
 
 <p align="center">
-<a href="https://ostdb.net"><img alt="soundtracks: 4,046" src="https://img.shields.io/badge/soundtracks-4%2C046-E2B714?style=for-the-badge&labelColor=161718" /></a>
-<a href="games/README.md"><img alt="games: 3,563" src="https://img.shields.io/badge/games-3%2C563-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 369,340" src="https://img.shields.io/badge/missing-369%2C340-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="https://ostdb.net"><img alt="soundtracks: 4,047" src="https://img.shields.io/badge/soundtracks-4%2C047-E2B714?style=for-the-badge&labelColor=161718" /></a>
+<a href="games/README.md"><img alt="games: 3,564" src="https://img.shields.io/badge/games-3%2C564-ECECEE?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,561" src="https://img.shields.io/badge/missing-369%2C561-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -21,26 +21,26 @@
   <a href="games/README.md"><b>Browse all games</b></a>
 </p>
 
-<p align="center"><img src="assets/progress.svg" alt="4,046 soundtracks, next milestone 5,000" width="760" /></p>
+<p align="center"><img src="assets/progress.svg" alt="4,047 soundtracks, next milestone 5,000" width="760" /></p>
 
 ## 🆕 Recently added
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/enemy-mind"><img src="https://i.scdn.co/image/ab67616d0000b273b4ac4214e75ca30c658b142f" width="120" height="120" alt="" /></a><br /><sub><b>Enemy Mind</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trace-vector"><img src="https://i.scdn.co/image/ab67616d0000b27359a65d84a85cffe799f6c2e8" width="120" height="120" alt="" /></a><br /><sub><b>Trace Vector</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rpg-tycoon"><img src="https://i.scdn.co/image/ab67616d0000b273d676a3721f914ae805f9a0c9" width="120" height="120" alt="" /></a><br /><sub><b>RPG Tycoon</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parcel"><img src="https://i.scdn.co/image/ab67616d0000b273f174ab63d58aa8d1b814862d" width="120" height="120" alt="" /></a><br /><sub><b>Parcel</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-collider"><img src="https://i.scdn.co/image/ab67616d0000b273e6d7c5c55684b328395ecbda" width="120" height="120" alt="" /></a><br /><sub><b>The Collider</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crystal-catacombs"><img src="https://i.scdn.co/image/ab67616d0000b273d7f542e987adf6767d44f48b" width="120" height="120" alt="" /></a><br /><sub><b>Crystal Catacombs</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hail-to-the-king-deathbat"><img src="https://i.scdn.co/image/ab67616d0000b273bb3b10ab9c78f1614a207298" width="120" height="120" alt="" /></a><br /><sub><b>Hail to the King: Deathbat</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hail-to-the-king-deathbat"><img src="https://i.scdn.co/image/ab67616d0000b273bb3b10ab9c78f1614a207298" width="120" height="120" alt="" /></a><br /><sub><b>Hail to the King: Deathbat</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lumini"><img src="https://i.scdn.co/image/ab67616d0000b273e8bdd5ce8c22fbbe1ceb51d7" width="120" height="120" alt="" /></a><br /><sub><b>Lumini</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-wild-eternal"><img src="https://i.scdn.co/image/ab67616d0000b273dff3f2ce1f5f90d34ad41376" width="120" height="120" alt="" /></a><br /><sub><b>The Wild Eternal</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arrow-heads"><img src="https://i.scdn.co/image/ab67616d0000b2734c91d2e828f812d4d7297e0b" width="120" height="120" alt="" /></a><br /><sub><b>Arrow Heads</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/z-exemplar"><img src="https://i.scdn.co/image/ab67616d0000b2737ce023399f3cbbc171c73eea" width="120" height="120" alt="" /></a><br /><sub><b>Z-Exemplar</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sethian"><img src="https://i.scdn.co/image/ab67616d0000b2732f3b92ace3e9e5ad9e1409d0" width="120" height="120" alt="" /></a><br /><sub><b>Sethian</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/snow-fortress"><img src="https://i.scdn.co/image/ab67616d0000b27365bf1c3ae0c7a8dc16401999" width="120" height="120" alt="" /></a><br /><sub><b>Snow Fortress</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (369,340 games).
+More in **[missing/](missing/README.md)** (369,561 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -91,7 +91,7 @@ Weekly snapshots are on the **[Releases](https://github.com/OSTDB/soundtracks/re
 
 ## 📚 Browse
 
-All 3,563 games with a soundtrack, by letter: **[games/](games/README.md)**.
+All 3,564 games with a soundtrack, by letter: **[games/](games/README.md)**.
 
 ## License & credit
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,046 soundtracks &middot; last updated 2026-12-06T00:35:48.788Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,047 soundtracks &middot; last updated 2026-12-06T02:35:54.171Z</sub>
