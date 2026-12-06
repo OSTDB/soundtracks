@@ -2653,6 +2653,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haru no Oto ha Marude Kimi ni Nitete | 323821 | [323821-haru-no-oto-ha-marude-kimi-ni-nitete.json](./323821-haru-no-oto-ha-marude-kimi-ni-nitete.json) |
 | Haru to Kaiya | 362164 | [362164-haru-to-kaiya.json](./362164-haru-to-kaiya.json) |
 | Haru to Shura | 148699 | [148699-haru-to-shura.json](./148699-haru-to-shura.json) |
+| Haru to Yuki, | 419218 | [419218-haru-to-yuki.json](./419218-haru-to-yuki.json) |
 | Haru Uso: Passing Memories | 77857 | [77857-haru-uso-passing-memories.json](./77857-haru-uso-passing-memories.json) |
 | Haru: The Armada of the Astral Void | 238784 | [238784-haru-the-armada-of-the-astral-void.json](./238784-haru-the-armada-of-the-astral-void.json) |
 | Haruharu Yukiyuki: Visual Novel | 97421 | [97421-haruharu-yukiyuki-visual-novel.json](./97421-haruharu-yukiyuki-visual-novel.json) |
@@ -3104,7 +3105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haunt the House: Terrortown | 16942 | [16942-haunt-the-house-terrortown.json](./16942-haunt-the-house-terrortown.json) |
 | Hauntasy | 412730 | [412730-hauntasy.json](./412730-hauntasy.json) |
 | HaunTD | 173364 | [173364-hauntd.json](./173364-hauntd.json) |
-| Haunted | 16799 | [16799-haunted.json](./16799-haunted.json) |
 | Haunted | 377571 | [377571-haunted.json](./377571-haunted.json) |
 | Haunted Abbey | 13725 | [13725-haunted-abbey.json](./13725-haunted-abbey.json) |
 | Haunted Adventure II - Redemption | 279667 | [279667-haunted-adventure-ii-redemption.json](./279667-haunted-adventure-ii-redemption.json) |
@@ -7130,7 +7130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes Never Die | 40511 | [40511-heroes-never-die.json](./40511-heroes-never-die.json) |
 | Heroes Never Die | 425887 | [425887-heroes-never-die.json](./425887-heroes-never-die.json) |
 | Heroes Never Die! | 227523 | [227523-heroes-never-die.json](./227523-heroes-never-die.json) |
-| Heroes Never Lose: Professor Puzzler's Perplexing Ploy | 11330 | [11330-heroes-never-lose-professor-puzzlers-perplexing-ploy.json](./11330-heroes-never-lose-professor-puzzlers-perplexing-ploy.json) |
 | Heroes Never Rest | 428451 | [428451-heroes-never-rest.json](./428451-heroes-never-rest.json) |
 | Heroes of 71: Retaliation | 196358 | [196358-heroes-of-71-retaliation.json](./196358-heroes-of-71-retaliation.json) |
 | Heroes of a Broken Land | 17663 | [17663-heroes-of-a-broken-land.json](./17663-heroes-of-a-broken-land.json) |
@@ -7192,7 +7191,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Karn | 13876 | [13876-heroes-of-karn.json](./13876-heroes-of-karn.json) |
 | Heroes of Larkwood | 107602 | [107602-heroes-of-larkwood.json](./107602-heroes-of-larkwood.json) |
 | Heroes of Latera | 295863 | [295863-heroes-of-latera.json](./295863-heroes-of-latera.json) |
-| Heroes of Legionwood | 17078 | [17078-heroes-of-legionwood.json](./17078-heroes-of-legionwood.json) |
 | Heroes of Legionwood: Episode 2 | 171561 | [171561-heroes-of-legionwood-episode-2.json](./171561-heroes-of-legionwood-episode-2.json) |
 | Heroes of Legionwood: Episode 3 | 171562 | [171562-heroes-of-legionwood-episode-3.json](./171562-heroes-of-legionwood-episode-3.json) |
 | Heroes of Loot | 13624 | [13624-heroes-of-loot.json](./13624-heroes-of-loot.json) |
@@ -7783,7 +7781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HeXO | 404794 | [404794-hexo.json](./404794-hexo.json) |
 | Hexoboy | 423409 | [423409-hexoboy.json](./423409-hexoboy.json) |
 | HexoCity | 291590 | [291590-hexocity.json](./291590-hexocity.json) |
-| Hexodius | 16517 | [16517-hexodius.json](./16517-hexodius.json) |
 | Hexogin | 127865 | [127865-hexogin.json](./127865-hexogin.json) |
 | HexoJago | 286772 | [286772-hexojago.json](./286772-hexojago.json) |
 | Hexologic | 86323 | [86323-hexologic.json](./86323-hexologic.json) |
@@ -10775,7 +10772,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home Game 3 | 243397 | [243397-home-game-3.json](./243397-home-game-3.json) |
 | Home Garden Lulu | 394461 | [394461-home-garden-lulu.json](./394461-home-garden-lulu.json) |
 | Home Improvement: Power Tool Pursuit! | 11541 | [11541-home-improvement-power-tool-pursuit.json](./11541-home-improvement-power-tool-pursuit.json) |
-| Home Improvisation: Furniture Sandbox | 16301 | [16301-home-improvisation-furniture-sandbox.json](./16301-home-improvisation-furniture-sandbox.json) |
 | Home In Alien | 285566 | [285566-home-in-alien.json](./285566-home-in-alien.json) |
 | Home Invaders | 393975 | [393975-home-invaders.json](./393975-home-invaders.json) |
 | Home Invasion | 415491 | [415491-home-invasion.json](./415491-home-invasion.json) |
@@ -12589,7 +12585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotel City | 182312 | [182312-hotel-city.json](./182312-hotel-city.json) |
 | Hotel Clover | 263984 | [263984-hotel-clover.json](./263984-hotel-clover.json) |
 | Hotel Dash Deluxe | 96724 | [96724-hotel-dash-deluxe.json](./96724-hotel-dash-deluxe.json) |
-| Hotel Dash Suite Success | 16171 | [16171-hotel-dash-suite-success.json](./16171-hotel-dash-suite-success.json) |
 | Hotel Dash: Suite Success Deluxe | 175305 | [175305-hotel-dash-suite-success-deluxe.json](./175305-hotel-dash-suite-success-deluxe.json) |
 | Hotel Detective | 71468 | [71468-hotel-detective.json](./71468-hotel-detective.json) |
 | Hotel Dracula | 81139 | [81139-hotel-dracula.json](./81139-hotel-dracula.json) |
@@ -12757,6 +12752,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houkago in Beppin Jogakuin | 37982 | [37982-houkago-in-beppin-jogakuin.json](./37982-houkago-in-beppin-jogakuin.json) |
 | Houkago no Futekikakusha | 375768 | [375768-houkago-no-futekikakusha.json](./375768-houkago-no-futekikakusha.json) |
 | Houkago no Senpai | 127961 | [127961-houkago-no-senpai.json](./127961-houkago-no-senpai.json) |
+| Houkago no Yuurei-tachi | 427176 | [427176-houkago-no-yuurei-tachi.json](./427176-houkago-no-yuurei-tachi.json) |
 | Houkago Shounen | 109060 | [109060-houkago-shounen.json](./109060-houkago-shounen.json) |
 | Houkago wa Gin no Shirabe | 218475 | [218475-houkago-wa-gin-no-shirabe.json](./218475-houkago-wa-gin-no-shirabe.json) |
 | Houkago Yuri Ecchi | 428352 | [428352-houkago-yuri-ecchi.json](./428352-houkago-yuri-ecchi.json) |
