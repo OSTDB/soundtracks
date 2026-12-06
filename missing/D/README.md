@@ -1987,6 +1987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Offering | 420303 | [420303-dark-offering.json](./420303-dark-offering.json) |
 | Dark Old Sun | 81112 | [81112-dark-old-sun.json](./81112-dark-old-sun.json) |
 | Dark Old Sun II: Unspace | 217005 | [217005-dark-old-sun-ii-unspace.json](./217005-dark-old-sun-ii-unspace.json) |
+| Dark Omega: Lace Protocol | 433391 | [433391-dark-omega-lace-protocol.json](./433391-dark-omega-lace-protocol.json) |
 | Dark Orbit | 125371 | [125371-dark-orbit.json](./125371-dark-orbit.json) |
 | Dark Origins | 343196 | [343196-dark-origins.json](./343196-dark-origins.json) |
 | Dark Pact | 291849 | [291849-dark-pact.json](./291849-dark-pact.json) |
@@ -12240,6 +12241,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disney Sing It: Party Hits | 4811 | [4811-disney-sing-it-party-hits.json](./4811-disney-sing-it-party-hits.json) |
 | Disney Sing It: Pop Hits | 4812 | [4812-disney-sing-it-pop-hits.json](./4812-disney-sing-it-pop-hits.json) |
 | Disney Sorcerer's Arena | 124644 | [124644-disney-sorcerers-arena.json](./124644-disney-sorcerers-arena.json) |
+| Disney Sparklink Stars | 433382 | [433382-disney-sparklink-stars.json](./433382-disney-sparklink-stars.json) |
 | Disney Speedstorm: Aladdin Pack | 366993 | [366993-disney-speedstorm-aladdin-pack.json](./366993-disney-speedstorm-aladdin-pack.json) |
 | Disney Speedstorm: Baloo Pack | 366994 | [366994-disney-speedstorm-baloo-pack.json](./366994-disney-speedstorm-baloo-pack.json) |
 | Disney Speedstorm: Buzz Lightyear Pack | 366995 | [366995-disney-speedstorm-buzz-lightyear-pack.json](./366995-disney-speedstorm-buzz-lightyear-pack.json) |
