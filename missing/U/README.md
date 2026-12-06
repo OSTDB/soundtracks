@@ -3440,7 +3440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untold Love Stories | 240135 | [240135-untold-love-stories.json](./240135-untold-love-stories.json) |
 | Untold Memories: Grandma's House | 429810 | [429810-untold-memories-grandmas-house.json](./429810-untold-memories-grandmas-house.json) |
 | Untold Memories: Potter's Field | 391311 | [391311-untold-memories-potters-field.json](./391311-untold-memories-potters-field.json) |
-| Untold Mystery: Angel’s Cry | 17061 | [17061-untold-mystery-angel-s-cry.json](./17061-untold-mystery-angel-s-cry.json) |
 | Untold Riches | 59673 | [59673-untold-riches.json](./59673-untold-riches.json) |
 | Untold Secrets: Lost in Time | 206608 | [206608-untold-secrets-lost-in-time.json](./206608-untold-secrets-lost-in-time.json) |
 | Untold Stories 01: Goliath | 406718 | [406718-untold-stories-01-goliath.json](./406718-untold-stories-01-goliath.json) |
