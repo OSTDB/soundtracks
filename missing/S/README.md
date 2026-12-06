@@ -6024,6 +6024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seifuku Kanojo 2.5 | 375361 | [375361-seifuku-kanojo-2-5.json](./375361-seifuku-kanojo-2-5.json) |
 | Seifuku Kanojo 3 | 375360 | [375360-seifuku-kanojo-3.json](./375360-seifuku-kanojo-3.json) |
 | Seifuku Kanojo 3: Free DLC Act.5 - Igisu Meika | 429870 | [429870-seifuku-kanojo-3-free-dlc-act-5-igisu-meika.json](./429870-seifuku-kanojo-3-free-dlc-act-5-igisu-meika.json) |
+| Seifuku Kanojo 3: Free DLC Act.6 - Yahiro Misa | 429871 | [429871-seifuku-kanojo-3-free-dlc-act-6-yahiro-misa.json](./429871-seifuku-kanojo-3-free-dlc-act-6-yahiro-misa.json) |
 | Seifuku Kanojo: Mayoigo Engage | 318255 | [318255-seifuku-kanojo-mayoigo-engage.json](./318255-seifuku-kanojo-mayoigo-engage.json) |
 | Seifuku Kanojo: School Girlfriend | 288018 | [288018-seifuku-kanojo-school-girlfriend.json](./288018-seifuku-kanojo-school-girlfriend.json) |
 | Seifuku: High School Countdown | 234180 | [234180-seifuku-high-school-countdown.json](./234180-seifuku-high-school-countdown.json) |
@@ -9939,6 +9940,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shining Force | 3041 | [3041-shining-force.json](./3041-shining-force.json) |
 | Shining Force Alternate | 314212 | [314212-shining-force-alternate.json](./314212-shining-force-alternate.json) |
 | Shining Force CD | 3198 | [3198-shining-force-cd.json](./3198-shining-force-cd.json) |
+| Shining Force Chronicle I | 429880 | [429880-shining-force-chronicle-i.json](./429880-shining-force-chronicle-i.json) |
+| Shining Force Chronicle II | 429881 | [429881-shining-force-chronicle-ii.json](./429881-shining-force-chronicle-ii.json) |
 | Shining Force Classics | 112181 | [112181-shining-force-classics.json](./112181-shining-force-classics.json) |
 | Shining Force Cross | 65251 | [65251-shining-force-cross.json](./65251-shining-force-cross.json) |
 | Shining Force Cross Elysion | 62094 | [62094-shining-force-cross-elysion.json](./62094-shining-force-cross-elysion.json) |
@@ -12029,6 +12032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sigil II | 275462 | [275462-sigil-ii.json](./275462-sigil-ii.json) |
 | Sigil of Chaos | 309553 | [309553-sigil-of-chaos.json](./309553-sigil-of-chaos.json) |
 | Sigil of Kings | 235722 | [235722-sigil-of-kings.json](./235722-sigil-of-kings.json) |
+| Sigil of the Fallen | 419354 | [419354-sigil-of-the-fallen.json](./419354-sigil-of-the-fallen.json) |
 | Sigil of the Magi | 199255 | [199255-sigil-of-the-magi.json](./199255-sigil-of-the-magi.json) |
 | Sigil Reader (Field) | 74279 | [74279-sigil-reader-field.json](./74279-sigil-reader-field.json) |
 | Sigil Valley | 272456 | [272456-sigil-valley.json](./272456-sigil-valley.json) |
@@ -23446,6 +23450,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Station Designer | 211518 | [211518-space-station-designer.json](./211518-space-station-designer.json) |
 | Space Station Escape | 282636 | [282636-space-station-escape.json](./282636-space-station-escape.json) |
 | Space Station Escape | 293963 | [293963-space-station-escape.json](./293963-space-station-escape.json) |
+| Space Station I | 420903 | [420903-space-station-i.json](./420903-space-station-i.json) |
 | Space Station Invader VR | 127711 | [127711-space-station-invader-vr.json](./127711-space-station-invader-vr.json) |
 | Space Station Loma: Operations | 29841 | [29841-space-station-loma-operations.json](./29841-space-station-loma-operations.json) |
 | Space Station Manager | 132301 | [132301-space-station-manager.json](./132301-space-station-manager.json) |
@@ -25107,6 +25112,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider Fighter: Superhero Revenge | 196535 | [196535-spider-fighter-superhero-revenge.json](./196535-spider-fighter-superhero-revenge.json) |
 | Spider Fire | 181117 | [181117-spider-fire.json](./181117-spider-fire.json) |
 | Spider Fox | 254558 | [254558-spider-fox.json](./254558-spider-fox.json) |
+| Spider Fuser | 422605 | [422605-spider-fuser.json](./422605-spider-fuser.json) |
 | Spider Go Solitaire | 370351 | [370351-spider-go-solitaire.json](./370351-spider-go-solitaire.json) |
 | Spider Hero | 407886 | [407886-spider-hero.json](./407886-spider-hero.json) |
 | Spider Hero Lava Floor 2: Craft Exploration | 99360 | [99360-spider-hero-lava-floor-2-craft-exploration.json](./99360-spider-hero-lava-floor-2-craft-exploration.json) |
@@ -25279,6 +25285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider-Man: Homecoming - Virtual Reality Experience | 43066 | [43066-spider-man-homecoming-virtual-reality-experience.json](./43066-spider-man-homecoming-virtual-reality-experience.json) |
 | Spider-Man: Minigame Laptop | 294479 | [294479-spider-man-minigame-laptop.json](./294479-spider-man-minigame-laptop.json) |
 | Spider-Man: Mysterio's Menace | 6605 | [6605-spider-man-mysterios-menace.json](./6605-spider-man-mysterios-menace.json) |
+| Spider-Man: Recompiled | 418284 | [418284-spider-man-recompiled.json](./418284-spider-man-recompiled.json) |
 | Spider-Man: Return of the Sinister Six | 46123 | [46123-spider-man-return-of-the-sinister-six.json](./46123-spider-man-return-of-the-sinister-six.json) |
 | Spider-Man: Revenge of the Spider-Slayers | 198901 | [198901-spider-man-revenge-of-the-spider-slayers.json](./198901-spider-man-revenge-of-the-spider-slayers.json) |
 | Spider-Man: Shattered Dimensions | 142254 | [142254-spider-man-shattered-dimensions.json](./142254-spider-man-shattered-dimensions.json) |
@@ -29222,7 +29229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starlight Explorers | 179204 | [179204-starlight-explorers.json](./179204-starlight-explorers.json) |
 | Starlight Glimmer Dress Up | 145837 | [145837-starlight-glimmer-dress-up.json](./145837-starlight-glimmer-dress-up.json) |
 | Starlight Idol: Colorful Top Stage! | 194586 | [194586-starlight-idol-colorful-top-stage.json](./194586-starlight-idol-colorful-top-stage.json) |
-| Starlight Inception | 16662 | [16662-starlight-inception.json](./16662-starlight-inception.json) |
 | Starlight Isle | 303191 | [303191-starlight-isle.json](./303191-starlight-isle.json) |
 | Starlight Legacy | 277465 | [277465-starlight-legacy.json](./277465-starlight-legacy.json) |
 | Starlight Mario | 225551 | [225551-starlight-mario.json](./225551-starlight-mario.json) |
@@ -32442,6 +32448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Streamline | 171512 | [171512-streamline.json](./171512-streamline.json) |
 | Streamline | 177552 | [177552-streamline.json](./177552-streamline.json) |
 | Streamline | 81180 | [81180-streamline.json](./81180-streamline.json) |
+| StreamLive | 419234 | [419234-streamlive.json](./419234-streamlive.json) |
 | Streamonaire | 215310 | [215310-streamonaire.json](./215310-streamonaire.json) |
 | StreamQuiz | 421859 | [421859-streamquiz.json](./421859-streamquiz.json) |
 | Streams Masters | 422471 | [422471-streams-masters.json](./422471-streams-masters.json) |
