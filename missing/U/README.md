@@ -68,6 +68,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uayeb | 29539 | [29539-uayeb.json](./29539-uayeb.json) |
 | Ubai 0 | 425703 | [425703-ubai-0.json](./425703-ubai-0.json) |
 | Ubai Ending | 417218 | [417218-ubai-ending.json](./417218-ubai-ending.json) |
+| Ubai Hospital | 433393 | [433393-ubai-hospital.json](./433393-ubai-hospital.json) |
 | Ubai: To Take Another Man's Property | 384000 | [384000-ubai-to-take-another-mans-property.json](./384000-ubai-to-take-another-mans-property.json) |
 | Ubaste | 218474 | [218474-ubaste.json](./218474-ubaste.json) |
 | Ubasute | 360458 | [360458-ubasute.json](./360458-ubasute.json) |
@@ -3691,6 +3692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upside Town | 243863 | [243863-upside-town.json](./243863-upside-town.json) |
 | Upside-Down Dimensions | 52009 | [52009-upside-down-dimensions.json](./52009-upside-down-dimensions.json) |
 | Upsidedownsky | 368508 | [368508-upsidedownsky.json](./368508-upsidedownsky.json) |
+| Upsidye | 433392 | [433392-upsidye.json](./433392-upsidye.json) |
 | Upsilon Circuit | 12977 | [12977-upsilon-circuit.json](./12977-upsilon-circuit.json) |
 | Upsolom | 46730 | [46730-upsolom.json](./46730-upsolom.json) |
 | Upsquid | 177579 | [177579-upsquid.json](./177579-upsquid.json) |
