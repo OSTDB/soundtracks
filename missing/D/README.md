@@ -4753,7 +4753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadlivery Night | 375130 | [375130-deadlivery-night.json](./375130-deadlivery-night.json) |
 | Deadlock | 31699 | [31699-deadlock.json](./31699-deadlock.json) |
 | DeadLock | 166073 | [166073-deadlock.json](./166073-deadlock.json) |
-| Deadlock II: Shrine Wars | 10172 | [10172-deadlock-ii-shrine-wars.json](./10172-deadlock-ii-shrine-wars.json) |
 | Deadlock Station | 240598 | [240598-deadlock-station.json](./240598-deadlock-station.json) |
 | Deadlock: Planetary Conquest | 10171 | [10171-deadlock-planetary-conquest.json](./10171-deadlock-planetary-conquest.json) |
 | Deadlocked | 177277 | [177277-deadlocked.json](./177277-deadlocked.json) |
@@ -9818,7 +9817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diamond Caves II | 122631 | [122631-diamond-caves-ii.json](./122631-diamond-caves-ii.json) |
 | Diamond Craze | 248817 | [248817-diamond-craze.json](./248817-diamond-craze.json) |
 | Diamond Crush 2 | 343975 | [343975-diamond-crush-2.json](./343975-diamond-crush-2.json) |
-| Diamond Dan | 9821 | [9821-diamond-dan.json](./9821-diamond-dan.json) |
 | Diamond Dan and the Towers of Treasure | 51345 | [51345-diamond-dan-and-the-towers-of-treasure.json](./51345-diamond-dan-and-the-towers-of-treasure.json) |
 | Diamond Dash | 72688 | [72688-diamond-dash.json](./72688-diamond-dash.json) |
 | Diamond Dash: Plaid Peril | 276224 | [276224-diamond-dash-plaid-peril.json](./276224-diamond-dash-plaid-peril.json) |
@@ -18947,7 +18945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreams: Dragons, Dungeons & Templates | 344458 | [344458-dreams-dragons-dungeons-and-templates.json](./344458-dreams-dragons-dungeons-and-templates.json) |
 | Dreams: Unlimited links | 266422 | [266422-dreams-unlimited-links.json](./266422-dreams-unlimited-links.json) |
 | Dreams: VR | 344447 | [344447-dreams-vr.json](./344447-dreams-vr.json) |
-| Dreamscape | 10245 | [10245-dreamscape.json](./10245-dreamscape.json) |
 | Dreamscape 2 | 188311 | [188311-dreamscape-2.json](./188311-dreamscape-2.json) |
 | Dreamscape 64 | 240460 | [240460-dreamscape-64.json](./240460-dreamscape-64.json) |
 | Dreamscape Abyss | 258732 | [258732-dreamscape-abyss.json](./258732-dreamscape-abyss.json) |
@@ -19024,7 +19021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreamworks Interactive DVD Game | 364523 | [364523-dreamworks-interactive-dvd-game.json](./364523-dreamworks-interactive-dvd-game.json) |
 | DreamWorks Kids Bundle | 263243 | [263243-dreamworks-kids-bundle.json](./263243-dreamworks-kids-bundle.json) |
 | DreamWorks Movie Night | 228916 | [228916-dreamworks-movie-night.json](./228916-dreamworks-movie-night.json) |
-| DreamWorks Super Star Kartz | 3672 | [3672-dreamworks-super-star-kartz.json](./3672-dreamworks-super-star-kartz.json) |
 | DreamWorks Super Star Kartz | 47435 | [47435-dreamworks-super-star-kartz.json](./47435-dreamworks-super-star-kartz.json) |
 | DreamWorks Tap-Dragon-Drop | 61381 | [61381-dreamworks-tap-dragon-drop.json](./61381-dreamworks-tap-dragon-drop.json) |
 | DreamWorks Trolls Remix Rescue Deluxe Edition | 274420 | [274420-dreamworks-trolls-remix-rescue-deluxe-edition.json](./274420-dreamworks-trolls-remix-rescue-deluxe-edition.json) |
@@ -19515,7 +19511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Driving School Original | 120065 | [120065-driving-school-original.json](./120065-driving-school-original.json) |
 | Driving School Sim | 159393 | [159393-driving-school-sim.json](./159393-driving-school-sim.json) |
 | Driving School Sim | 410826 | [410826-driving-school-sim.json](./410826-driving-school-sim.json) |
-| Driving School Simulator | 10248 | [10248-driving-school-simulator.json](./10248-driving-school-simulator.json) |
 | Driving School Simulator: EVO | 383520 | [383520-driving-school-simulator-evo.json](./383520-driving-school-simulator-evo.json) |
 | Driving Simulations Collection | 145121 | [145121-driving-simulations-collection.json](./145121-driving-simulations-collection.json) |
 | Driving Simulator | 159645 | [159645-driving-simulator.json](./159645-driving-simulator.json) |
@@ -19550,7 +19545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drmwrldgrl | 277660 | [277660-drmwrldgrl.json](./277660-drmwrldgrl.json) |
 | Drod 1+2+3 | 124914 | [124914-drod-1-2-3.json](./124914-drod-1-2-3.json) |
 | Drod RPG 2 | 363048 | [363048-drod-rpg-2.json](./363048-drod-rpg-2.json) |
-| DROD RPG: Tendry's Tale | 8991 | [8991-drod-rpg-tendrys-tale.json](./8991-drod-rpg-tendrys-tale.json) |
 | Drod: All the Smitemaster's Selections | 52942 | [52942-drod-all-the-smitemasters-selections.json](./52942-drod-all-the-smitemasters-selections.json) |
 | DROD: Journey to Rooted Hold | 9085 | [9085-drod-journey-to-rooted-hold.json](./9085-drod-journey-to-rooted-hold.json) |
 | DROD: King Dugan's Dungeon | 9084 | [9084-drod-king-dugans-dungeon.json](./9084-drod-king-dugans-dungeon.json) |
@@ -19787,7 +19781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Droplitz | 10250 | [10250-droplitz.json](./10250-droplitz.json) |
 | Droplitz Delight | 65295 | [65295-droplitz-delight.json](./65295-droplitz-delight.json) |
 | DropMix | 71592 | [71592-dropmix.json](./71592-dropmix.json) |
-| Dropnauts | 433290 | [433290-dropnauts.json](./433290-dropnauts.json) |
 | Dropoff | 410269 | [410269-dropoff.json](./410269-dropoff.json) |
 | Dropoff Dealer | 236444 | [236444-dropoff-dealer.json](./236444-dropoff-dealer.json) |
 | Dropped into the Modern World: Surviving the Red-Light District | 311623 | [311623-dropped-into-the-modern-world-surviving-the-red-light-district.json](./311623-dropped-into-the-modern-world-surviving-the-red-light-district.json) |
@@ -22527,7 +22520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dyrocraft 2: Reborn | 394107 | [394107-dyrocraft-2-reborn.json](./394107-dyrocraft-2-reborn.json) |
 | Dys: Eternal Space Jail RPG | 142362 | [142362-dys-eternal-space-jail-rpg.json](./142362-dys-eternal-space-jail-rpg.json) |
 | Dys4ia | 15850 | [15850-dys4ia.json](./15850-dys4ia.json) |
-| Dysan the Shapeshifter | 8703 | [8703-dysan-the-shapeshifter.json](./8703-dysan-the-shapeshifter.json) |
 | Dysarmia | 304896 | [304896-dysarmia.json](./304896-dysarmia.json) |
 | Dyschronia: Chronos Alternate | 178825 | [178825-dyschronia-chronos-alternate.json](./178825-dyschronia-chronos-alternate.json) |
 | Dyschronia: Chronos Alternate - Definitive Edition | 273326 | [273326-dyschronia-chronos-alternate-definitive-edition.json](./273326-dyschronia-chronos-alternate-definitive-edition.json) |
