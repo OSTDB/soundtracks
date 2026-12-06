@@ -4180,6 +4180,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Feast | 364224 | [364224-feast.json](./364224-feast.json) |
 | Feast Manor | 258141 | [258141-feast-manor.json](./258141-feast-manor.json) |
 | Feast of Fools | 375870 | [375870-feast-of-fools.json](./375870-feast-of-fools.json) |
+| Feast of Pilgrims | 433077 | [433077-feast-of-pilgrims.json](./433077-feast-of-pilgrims.json) |
 | Feast of the Beast | 342512 | [342512-feast-of-the-beast.json](./342512-feast-of-the-beast.json) |
 | Feast of the Beast: Unleashed | 381697 | [381697-feast-of-the-beast-unleashed.json](./381697-feast-of-the-beast-unleashed.json) |
 | Feast or Fracture | 274459 | [274459-feast-or-fracture.json](./274459-feast-or-fracture.json) |
