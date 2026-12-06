@@ -1508,7 +1508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oily Tower | 386982 | [386982-oily-tower.json](./386982-oily-tower.json) |
 | Oimostfonwy | 326562 | [326562-oimostfonwy.json](./326562-oimostfonwy.json) |
 | Oinari Origami | 181171 | [181171-oinari-origami.json](./181171-oinari-origami.json) |
-| Oink & Coin | 432985 | [432985-oink-and-coin.json](./432985-oink-and-coin.json) |
 | Oink Royale | 185600 | [185600-oink-royale.json](./185600-oink-royale.json) |
 | Oink Splash Party | 422522 | [422522-oink-splash-party.json](./422522-oink-splash-party.json) |
 | Oink! | 18580 | [18580-oink.json](./18580-oink.json) |
@@ -2095,7 +2094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omnichess | 207303 | [207303-omnichess.json](./207303-omnichess.json) |
 | Omnicron Conspiracy | 12708 | [12708-omnicron-conspiracy.json](./12708-omnicron-conspiracy.json) |
 | Omnicube | 99598 | [99598-omnicube.json](./99598-omnicube.json) |
-| OmniFall | 432969 | [432969-omnifall.json](./432969-omnifall.json) |
 | Omnifate | 367643 | [367643-omnifate.json](./367643-omnifate.json) |
 | Omnigon | 245909 | [245909-omnigon.json](./245909-omnigon.json) |
 | OmniGrav | 155937 | [155937-omnigrav.json](./155937-omnigrav.json) |
@@ -6087,7 +6085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outliver: Tribulation | 129234 | [129234-outliver-tribulation.json](./129234-outliver-tribulation.json) |
 | Outlol | 420625 | [420625-outlol.json](./420625-outlol.json) |
 | Outlying Islands | 349120 | [349120-outlying-islands.json](./349120-outlying-islands.json) |
-| Outmarbled | 433117 | [433117-outmarbled.json](./433117-outmarbled.json) |
 | Outminer | 272605 | [272605-outminer.json](./272605-outminer.json) |
 | Outmode | 195582 | [195582-outmode.json](./195582-outmode.json) |
 | Outnumbered | 201566 | [201566-outnumbered.json](./201566-outnumbered.json) |
@@ -6629,7 +6626,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overtime Syndrome: A Late Night Shift Story | 385984 | [385984-overtime-syndrome-a-late-night-shift-story.json](./385984-overtime-syndrome-a-late-night-shift-story.json) |
 | Overtime: Development Hell | 429808 | [429808-overtime-development-hell.json](./429808-overtime-development-hell.json) |
 | Overtime: Paper Trail | 404426 | [404426-overtime-paper-trail.json](./404426-overtime-paper-trail.json) |
-| Overtime! Nightmare | 433026 | [433026-overtime-nightmare.json](./433026-overtime-nightmare.json) |
 | OvertimeGM: Hockey Manager | 407080 | [407080-overtimegm-hockey-manager.json](./407080-overtimegm-hockey-manager.json) |
 | Overtop | 212580 | [212580-overtop.json](./212580-overtop.json) |
 | Overtrick | 379623 | [379623-overtrick.json](./379623-overtrick.json) |
