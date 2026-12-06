@@ -7083,7 +7083,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Firefighter Simulator 911: Car Fire Truck Driver | 258255 | [258255-firefighter-simulator-911-car-fire-truck-driver.json](./258255-firefighter-simulator-911-car-fire-truck-driver.json) |
 | Firefighter Wizard: The Elemental Order | 319431 | [319431-firefighter-wizard-the-elemental-order.json](./319431-firefighter-wizard-the-elemental-order.json) |
 | Firefighter: Car Fire Truck Sim Driving 2022 Simulator | 208839 | [208839-firefighter-car-fire-truck-sim-driving-2022-simulator.json](./208839-firefighter-car-fire-truck-sim-driving-2022-simulator.json) |
-| Firefighters 2014 | 17208 | [17208-firefighters-2014.json](./17208-firefighters-2014.json) |
 | Firefighters Code Red | 410889 | [410889-firefighters-code-red.json](./410889-firefighters-code-red.json) |
 | Firefighters Simulator 2026 | 393626 | [393626-firefighters-simulator-2026.json](./393626-firefighters-simulator-2026.json) |
 | Firefighters Together | 331941 | [331941-firefighters-together.json](./331941-firefighters-together.json) |
