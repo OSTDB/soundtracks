@@ -16334,6 +16334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mystery Fountain in Space | 192878 | [192878-the-mystery-fountain-in-space.json](./192878-the-mystery-fountain-in-space.json) |
 | The Mystery Mist | 325156 | [325156-the-mystery-mist.json](./325156-the-mystery-mist.json) |
 | The Mystery of Arkham Manor | 232516 | [232516-the-mystery-of-arkham-manor.json](./232516-the-mystery-of-arkham-manor.json) |
+| The Mystery of Atlantis | 432899 | [432899-the-mystery-of-atlantis.json](./432899-the-mystery-of-atlantis.json) |
 | The Mystery of Bikini Island | 286519 | [286519-the-mystery-of-bikini-island.json](./286519-the-mystery-of-bikini-island.json) |
 | The Mystery of Blackthorn Castle 2 | 289974 | [289974-the-mystery-of-blackthorn-castle-2.json](./289974-the-mystery-of-blackthorn-castle-2.json) |
 | The Mystery of Caketropolis | 157738 | [157738-the-mystery-of-caketropolis.json](./157738-the-mystery-of-caketropolis.json) |
@@ -23729,6 +23730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Throne and Liberty | 117294 | [117294-throne-and-liberty.json](./117294-throne-and-liberty.json) |
 | Throne Digger | 425249 | [425249-throne-digger.json](./425249-throne-digger.json) |
 | Throne of Ages | 349119 | [349119-throne-of-ages.json](./349119-throne-of-ages.json) |
+| Throne of Ashes | 432905 | [432905-throne-of-ashes.json](./432905-throne-of-ashes.json) |
 | Throne of Belial | 299851 | [299851-throne-of-belial.json](./299851-throne-of-belial.json) |
 | Throne of Blood | 358823 | [358823-throne-of-blood.json](./358823-throne-of-blood.json) |
 | Throne of Bone | 207355 | [207355-throne-of-bone.json](./207355-throne-of-bone.json) |
@@ -26427,6 +26429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time | 130947 | [130947-time.json](./130947-time.json) |
 | Time | 273219 | [273219-time.json](./273219-time.json) |
 | Time | 74873 | [74873-time.json](./74873-time.json) |
+| Time 2 Tarot | 433130 | [433130-time-2-tarot.json](./433130-time-2-tarot.json) |
 | Time Ace | 21545 | [21545-time-ace.json](./21545-time-ace.json) |
 | Time Agent | 156945 | [156945-time-agent.json](./156945-time-agent.json) |
 | Time Alive | 186099 | [186099-time-alive.json](./186099-time-alive.json) |
@@ -31929,6 +31932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toytank | 115256 | [115256-toytank.json](./115256-toytank.json) |
 | Toytles | 355818 | [355818-toytles.json](./355818-toytles.json) |
 | Toytopia | 273291 | [273291-toytopia.json](./273291-toytopia.json) |
+| Toyworks | 433055 | [433055-toyworks.json](./433055-toyworks.json) |
 | Toz | 124200 | [124200-toz.json](./124200-toz.json) |
 | Tozerath in Ruins | 261968 | [261968-tozerath-in-ruins.json](./261968-tozerath-in-ruins.json) |
 | Toziuha Night: Dracula's Revenge | 192635 | [192635-toziuha-night-draculas-revenge.json](./192635-toziuha-night-draculas-revenge.json) |
