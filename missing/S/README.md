@@ -12128,6 +12128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SiIvaGunner: King for a Day Tournament - Playable Credits Minigame!! | 326974 | [326974-siivagunner-king-for-a-day-tournament-playable-credits-minigame.json](./326974-siivagunner-king-for-a-day-tournament-playable-credits-minigame.json) |
 | SIK Space Invader Kreature | 174034 | [174034-sik-space-invader-kreature.json](./174034-sik-space-invader-kreature.json) |
 | Sika: Tribe's salvation | 184985 | [184985-sika-tribes-salvation.json](./184985-sika-tribes-salvation.json) |
+| Sikai Opérateur : Poste 17 | 433389 | [433389-sikai-operateur-poste-17.json](./433389-sikai-operateur-poste-17.json) |
 | Sikanda | 108380 | [108380-sikanda.json](./108380-sikanda.json) |
 | Sikhl | 308266 | [308266-sikhl.json](./308266-sikhl.json) |
 | SiKoRa | 415752 | [415752-sikora.json](./415752-sikora.json) |
@@ -17687,6 +17688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snekromancy | 387969 | [387969-snekromancy.json](./387969-snekromancy.json) |
 | Sneks Fiend | 184977 | [184977-sneks-fiend.json](./184977-sneks-fiend.json) |
 | Snekteks | 365232 | [365232-snekteks.json](./365232-snekteks.json) |
+| Snemovna | 433360 | [433360-snemovna.json](./433360-snemovna.json) |
 | Snepzhen Solitaire | 339682 | [339682-snepzhen-solitaire.json](./339682-snepzhen-solitaire.json) |
 | Snezhinka: Sentinel Girls 2 | 284892 | [284892-snezhinka-sentinel-girls-2.json](./284892-snezhinka-sentinel-girls-2.json) |
 | Snezhnaja Koroleva | 197956 | [197956-snezhnaja-koroleva.json](./197956-snezhnaja-koroleva.json) |
@@ -18230,6 +18232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowman Arena | 184236 | [184236-snowman-arena.json](./184236-snowman-arena.json) |
 | Snowman Attack | 262078 | [262078-snowman-attack.json](./262078-snowman-attack.json) |
 | Snowman from Russia | 54735 | [54735-snowman-from-russia.json](./54735-snowman-from-russia.json) |
+| Snowman Left Behind | 433375 | [433375-snowman-left-behind.json](./433375-snowman-left-behind.json) |
 | Snowman Legend | 56835 | [56835-snowman-legend.json](./56835-snowman-legend.json) |
 | Snowman Mo | 333154 | [333154-snowman-mo.json](./333154-snowman-mo.json) |
 | Snowman Saves Christmas | 169853 | [169853-snowman-saves-christmas.json](./169853-snowman-saves-christmas.json) |
@@ -21437,6 +21440,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
 | Sort the Toys | 433103 | [433103-sort-the-toys.json](./433103-sort-the-toys.json) |
 | Sort The Toys | 419887 | [419887-sort-the-toys.json](./419887-sort-the-toys.json) |
+| Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
 | Sort Them Alpacas: Overload! | 426934 | [426934-sort-them-alpacas-overload.json](./426934-sort-them-alpacas-overload.json) |
 | Sort Them Cats | 428408 | [428408-sort-them-cats.json](./428408-sort-them-cats.json) |
 | Sort Them Dogs | 426756 | [426756-sort-them-dogs.json](./426756-sort-them-dogs.json) |
@@ -22161,9 +22165,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | South Park Let's Go Tower Defense Play! | 1260 | [1260-south-park-lets-go-tower-defense-play.json](./1260-south-park-lets-go-tower-defense-play.json) |
 | South Park Mega Millionaire | 65752 | [65752-south-park-mega-millionaire.json](./65752-south-park-mega-millionaire.json) |
 | South Park Rally | 1259 | [1259-south-park-rally.json](./1259-south-park-rally.json) |
+| South Park: Cartman vs. Evil Cartman | 433379 | [433379-south-park-cartman-vs-evil-cartman.json](./433379-south-park-cartman-vs-evil-cartman.json) |
 | South Park: Cartman's Authoritah | 144780 | [144780-south-park-cartmans-authoritah.json](./144780-south-park-cartmans-authoritah.json) |
+| South Park: Cheesy Poofs | 433395 | [433395-south-park-cheesy-poofs.json](./433395-south-park-cheesy-poofs.json) |
 | South Park: Chef's Luv Shack | 1258 | [1258-south-park-chefs-luv-shack.json](./1258-south-park-chefs-luv-shack.json) |
+| South Park: Jimbo's Shooting Gallery | 433373 | [433373-south-park-jimbos-shooting-gallery.json](./433373-south-park-jimbos-shooting-gallery.json) |
+| South Park: Mecha-Smash | 433368 | [433368-south-park-mecha-smash.json](./433368-south-park-mecha-smash.json) |
 | South Park: Quest for the Holy Thong | 356263 | [356263-south-park-quest-for-the-holy-thong.json](./356263-south-park-quest-for-the-holy-thong.json) |
+| South Park: Rainforest Rescue | 433409 | [433409-south-park-rainforest-rescue.json](./433409-south-park-rainforest-rescue.json) |
 | South Park: Save Kenny | 57934 | [57934-south-park-save-kenny.json](./57934-south-park-save-kenny.json) |
 | South Park: Snow Day! | 261145 | [261145-south-park-snow-day.json](./261145-south-park-snow-day.json) |
 | South Park: Snow Day! - 420 Pack | 298710 | [298710-south-park-snow-day-420-pack.json](./298710-south-park-snow-day-420-pack.json) |
@@ -39015,6 +39024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Superior Soldiers | 10457 | [10457-superior-soldiers.json](./10457-superior-soldiers.json) |
 | Superior Wizards | 110134 | [110134-superior-wizards.json](./110134-superior-wizards.json) |
 | Superior: Vengeance | 256979 | [256979-superior-vengeance.json](./256979-superior-vengeance.json) |
+| Superiot | 433359 | [433359-superiot.json](./433359-superiot.json) |
 | Superjueves | 377524 | [377524-superjueves.json](./377524-superjueves.json) |
 | SuperJumpWorld Rage | 391299 | [391299-superjumpworld-rage.json](./391299-superjumpworld-rage.json) |
 | SuperKarts | 74017 | [74017-superkarts.json](./74017-superkarts.json) |
