@@ -465,7 +465,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Labyrinthian: Lost 'til Dawn | 238512 | [238512-labyrinthian-lost-til-dawn.json](./238512-labyrinthian-lost-til-dawn.json) |
 | Labyrinthine | 133409 | [133409-labyrinthine.json](./133409-labyrinthine.json) |
 | Labyrinthine Dread | 342789 | [342789-labyrinthine-dread.json](./342789-labyrinthine-dread.json) |
-| Labyrinthine Dreams | 17077 | [17077-labyrinthine-dreams.json](./17077-labyrinthine-dreams.json) |
 | Labyrinthion | 92848 | [92848-labyrinthion.json](./92848-labyrinthion.json) |
 | Labyrinthos: The Depths Want You | 408764 | [408764-labyrinthos-the-depths-want-you.json](./408764-labyrinthos-the-depths-want-you.json) |
 | Labyrinths 2 | 27188 | [27188-labyrinths-2.json](./27188-labyrinths-2.json) |
@@ -3049,7 +3048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Ertugrul | 428057 | [428057-legend-of-ertugrul.json](./428057-legend-of-ertugrul.json) |
 | Legend of Etad | 208211 | [208211-legend-of-etad.json](./208211-legend-of-etad.json) |
 | Legend of Everything | 126827 | [126827-legend-of-everything.json](./126827-legend-of-everything.json) |
-| Legend of Fae | 16262 | [16262-legend-of-fae.json](./16262-legend-of-fae.json) |
 | Legend of Faerghail | 12664 | [12664-legend-of-faerghail.json](./12664-legend-of-faerghail.json) |
 | Legend of Fairies | 73814 | [73814-legend-of-fairies.json](./73814-legend-of-fairies.json) |
 | Legend of Feather | 227659 | [227659-legend-of-feather.json](./227659-legend-of-feather.json) |
@@ -3551,6 +3549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO 2K Drive: Premium Drive Pass Season 3 | 280581 | [280581-lego-2k-drive-premium-drive-pass-season-3.json](./280581-lego-2k-drive-premium-drive-pass-season-3.json) |
 | LEGO 2K Drive: Premium Drive Pass Season 4 | 291671 | [291671-lego-2k-drive-premium-drive-pass-season-4.json](./291671-lego-2k-drive-premium-drive-pass-season-4.json) |
 | LEGO 2K Drive: Year 1 Drive Pass | 255217 | [255217-lego-2k-drive-year-1-drive-pass.json](./255217-lego-2k-drive-year-1-drive-pass.json) |
+| LEGO 3 Games: Racers 2 + Stunt Rally + Creator Knights Kingdom | 427158 | [427158-lego-3-games-racers-2-stunt-rally-creator-knights-kingdom.json](./427158-lego-3-games-racers-2-stunt-rally-creator-knights-kingdom.json) |
 | LEGO Agents: Mission X | 314853 | [314853-lego-agents-mission-x.json](./314853-lego-agents-mission-x.json) |
 | LEGO Alpha Team | 372839 | [372839-lego-alpha-team.json](./372839-lego-alpha-team.json) |
 | LEGO Alpha Team | 80638 | [80638-lego-alpha-team.json](./80638-lego-alpha-team.json) |
@@ -3900,6 +3899,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lego Worlds: Agents Pack | 264426 | [264426-lego-worlds-agents-pack.json](./264426-lego-worlds-agents-pack.json) |
 | LEGO Worlds: Classic Space | 52110 | [52110-lego-worlds-classic-space.json](./52110-lego-worlds-classic-space.json) |
 | LEGO Worlds: Monster Pack | 205608 | [205608-lego-worlds-monster-pack.json](./205608-lego-worlds-monster-pack.json) |
+| LEGO: 3 Games - Creator + Legoland + Loco | 427160 | [427160-lego-3-games-creator-legoland-loco.json](./427160-lego-3-games-creator-legoland-loco.json) |
 | LEGO: City Builder | 318792 | [318792-lego-city-builder.json](./318792-lego-city-builder.json) |
 | LEGO: Nexo Knights - Merlok 2.0 | 101021 | [101021-lego-nexo-knights-merlok-2-0.json](./101021-lego-nexo-knights-merlok-2-0.json) |
 | Legofaction | 305288 | [305288-legofaction.json](./305288-legofaction.json) |
@@ -5667,7 +5667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lightfield Hyper Edition | 118577 | [118577-lightfield-hyper-edition.json](./118577-lightfield-hyper-edition.json) |
 | Lightfield: Kartridge Edition | 186350 | [186350-lightfield-kartridge-edition.json](./186350-lightfield-kartridge-edition.json) |
 | Lightfire Defense | 207585 | [207585-lightfire-defense.json](./207585-lightfire-defense.json) |
-| Lightfish | 16271 | [16271-lightfish.json](./16271-lightfish.json) |
 | Lightforce | 28823 | [28823-lightforce.json](./28823-lightforce.json) |
 | Lightforce Ninja | 218193 | [218193-lightforce-ninja.json](./218193-lightforce-ninja.json) |
 | Lightform | 81633 | [81633-lightform.json](./81633-lightform.json) |
@@ -8477,7 +8476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Long Loot the King | 127416 | [127416-long-loot-the-king.json](./127416-long-loot-the-king.json) |
 | Long Lost | 277321 | [277321-long-lost.json](./277321-long-lost.json) |
 | Long Nardy | 264362 | [264362-long-nardy.json](./264362-long-nardy.json) |
-| Long Night | 16941 | [16941-long-night.json](./16941-long-night.json) |
 | Long Nights | 177732 | [177732-long-nights.json](./177732-long-nights.json) |
 | Long Nose Dog | 239425 | [239425-long-nose-dog.json](./239425-long-nose-dog.json) |
 | Long Puppy | 340855 | [340855-long-puppy.json](./340855-long-puppy.json) |
