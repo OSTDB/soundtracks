@@ -82,7 +82,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | M.S. Salmon | 211236 | [211236-m-s-salmon.json](./211236-m-s-salmon.json) |
 | M.Stain | 147298 | [147298-m-stain.json](./147298-m-stain.json) |
 | M.U.D. Rally | 233244 | [233244-m-u-d-rally.json](./233244-m-u-d-rally.json) |
-| M.U.D. TV | 9199 | [9199-m-u-d-tv.json](./9199-m-u-d-tv.json) |
 | M.U.D.S.: Mean Ugly Dirty Sport | 70199 | [70199-m-u-d-s-mean-ugly-dirty-sport.json](./70199-m-u-d-s-mean-ugly-dirty-sport.json) |
 | M.U.G.E.N | 22850 | [22850-m-u-g-e-n.json](./22850-m-u-g-e-n.json) |
 | M.U.L.E. | 23895 | [23895-m-u-l-e.json](./23895-m-u-l-e.json) |
@@ -10216,7 +10215,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memories Off: Sorekara | 64806 | [64806-memories-off-sorekara.json](./64806-memories-off-sorekara.json) |
 | Memories Off: Sorekara Again | 64802 | [64802-memories-off-sorekara-again.json](./64802-memories-off-sorekara-again.json) |
 | Memories Off: Yubikiri no Kioku | 288769 | [288769-memories-off-yubikiri-no-kioku.json](./288769-memories-off-yubikiri-no-kioku.json) |
-| Memories Off: Yubikiri no Kioku | 7067 | [7067-memories-off-yubikiri-no-kioku.json](./7067-memories-off-yubikiri-no-kioku.json) |
 | Memories Off: Yubikiri no Kioku - Futari no Fuuryuuan | 413656 | [413656-memories-off-yubikiri-no-kioku-futari-no-fuuryuuan.json](./413656-memories-off-yubikiri-no-kioku-futari-no-fuuryuuan.json) |
 | Memories Off: Yubikiri no Kioku - Limited Edition | 413661 | [413661-memories-off-yubikiri-no-kioku-limited-edition.json](./413661-memories-off-yubikiri-no-kioku-limited-edition.json) |
 | Memories Off: Yubikiri no Kioku + Sweets Pack - Limited Edition | 413666 | [413666-memories-off-yubikiri-no-kioku-sweets-pack-limited-edition.json](./413666-memories-off-yubikiri-no-kioku-sweets-pack-limited-edition.json) |
@@ -11762,7 +11760,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metro: Last Light - Limited Edition | 47429 | [47429-metro-last-light-limited-edition.json](./47429-metro-last-light-limited-edition.json) |
 | Metro: Last Light - Tower Pack | 128648 | [128648-metro-last-light-tower-pack.json](./128648-metro-last-light-tower-pack.json) |
 | Metro.Siberia | 283743 | [283743-metro-siberia.json](./283743-metro-siberia.json) |
-| Metrocide | 8757 | [8757-metrocide.json](./8757-metrocide.json) |
 | Metrocity | 392102 | [392102-metrocity.json](./392102-metrocity.json) |
 | Metrocraft | 399674 | [399674-metrocraft.json](./399674-metrocraft.json) |
 | Metrocraft 2036 | 399676 | [399676-metrocraft-2036.json](./399676-metrocraft-2036.json) |
@@ -13576,7 +13573,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Military Escape | 376399 | [376399-military-escape.json](./376399-military-escape.json) |
 | Military History Commander: Europe at War | 22999 | [22999-military-history-commander-europe-at-war.json](./22999-military-history-commander-europe-at-war.json) |
 | Military Incremental Complex | 330099 | [330099-military-incremental-complex.json](./330099-military-incremental-complex.json) |
-| Military Life: Tank Simulator | 9458 | [9458-military-life-tank-simulator.json](./9458-military-life-tank-simulator.json) |
 | Military Logistics Simulator | 347415 | [347415-military-logistics-simulator.json](./347415-military-logistics-simulator.json) |
 | Military Madness | 270701 | [270701-military-madness.json](./270701-military-madness.json) |
 | Military Madness | 44334 | [44334-military-madness.json](./44334-military-madness.json) |
@@ -13692,7 +13688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Millia -The ending- | 33912 | [33912-millia-the-ending.json](./33912-millia-the-ending.json) |
 | MilliBilli Slots | 232540 | [232540-millibilli-slots.json](./232540-millibilli-slots.json) |
 | Millidor | 81670 | [81670-millidor.json](./81670-millidor.json) |
-| Millie | 8957 | [8957-millie.json](./8957-millie.json) |
 | Millie and Friends: Hidden Object Puzzles | 358024 | [358024-millie-and-friends-hidden-object-puzzles.json](./358024-millie-and-friends-hidden-object-puzzles.json) |
 | Millie and Molly | 179661 | [179661-millie-and-molly.json](./179661-millie-and-molly.json) |
 | Millie Megavolte 8: Millie and the Mole King | 295091 | [295091-millie-megavolte-8-millie-and-the-mole-king.json](./295091-millie-megavolte-8-millie-and-the-mole-king.json) |
@@ -15154,7 +15149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minimum Wage: Influence the Election | 169580 | [169580-minimum-wage-influence-the-election.json](./169580-minimum-wage-influence-the-election.json) |
 | MiniNatura | 185243 | [185243-mininatura.json](./185243-mininatura.json) |
 | Mining | 341240 | [341240-mining.json](./341240-mining.json) |
-| Mining & Tunneling Simulator | 10552 | [10552-mining-and-tunneling-simulator.json](./10552-mining-and-tunneling-simulator.json) |
 | Mining And Achievements | 370179 | [370179-mining-and-achievements.json](./370179-mining-and-achievements.json) |
 | Mining and Dwarves | 405321 | [405321-mining-and-dwarves.json](./405321-mining-and-dwarves.json) |
 | Mining Away! | 408242 | [408242-mining-away.json](./408242-mining-away.json) |
@@ -17311,7 +17305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Molly: Can You Survive 100 Nights? | 117211 | [117211-molly-can-you-survive-100-nights.json](./117211-molly-can-you-survive-100-nights.json) |
 | Molly: fear of clowns | 126613 | [126613-molly-fear-of-clowns.json](./126613-molly-fear-of-clowns.json) |
 | Molly: The Near Mint Hero | 385355 | [385355-molly-the-near-mint-hero.json](./385355-molly-the-near-mint-hero.json) |
-| Molly's Marvelous Photos | 433274 | [433274-mollys-marvelous-photos.json](./433274-mollys-marvelous-photos.json) |
 | Mollycoddle Mayhem | 149318 | [149318-mollycoddle-mayhem.json](./149318-mollycoddle-mayhem.json) |
 | Molnspelet | 19813 | [19813-molnspelet.json](./19813-molnspelet.json) |
 | Molo's Revenge | 323255 | [323255-molos-revenge.json](./323255-molos-revenge.json) |
@@ -18690,7 +18683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Survivors: Echo Edition | 347329 | [347329-monster-survivors-echo-edition.json](./347329-monster-survivors-echo-edition.json) |
 | Monster Survivors: Rootsy Edition | 357017 | [357017-monster-survivors-rootsy-edition.json](./357017-monster-survivors-rootsy-edition.json) |
 | Monster Sweethearts | 177959 | [177959-monster-sweethearts.json](./177959-monster-sweethearts.json) |
-| Monster Sweethearts Recut | 433279 | [433279-monster-sweethearts-recut.json](./433279-monster-sweethearts-recut.json) |
 | Monster Sweetie | 232173 | [232173-monster-sweetie.json](./232173-monster-sweetie.json) |
 | Monster Tale | 21078 | [21078-monster-tale.json](./21078-monster-tale.json) |
 | Monster Tale Ultimate | 60450 | [60450-monster-tale-ultimate.json](./60450-monster-tale-ultimate.json) |
@@ -18728,7 +18720,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Truck Championship: Rebel Hunter Edition | 164784 | [164784-monster-truck-championship-rebel-hunter-edition.json](./164784-monster-truck-championship-rebel-hunter-edition.json) |
 | Monster Truck Demolition | 106910 | [106910-monster-truck-demolition.json](./106910-monster-truck-demolition.json) |
 | Monster Truck Demolition Derby | 394803 | [394803-monster-truck-demolition-derby.json](./394803-monster-truck-demolition-derby.json) |
-| Monster Truck Destruction | 10553 | [10553-monster-truck-destruction.json](./10553-monster-truck-destruction.json) |
 | Monster Truck Doodle | 102633 | [102633-monster-truck-doodle.json](./102633-monster-truck-doodle.json) |
 | Monster Truck Drive | 96518 | [96518-monster-truck-drive.json](./96518-monster-truck-drive.json) |
 | Monster Truck Freestyle | 283279 | [283279-monster-truck-freestyle.json](./283279-monster-truck-freestyle.json) |
@@ -20182,7 +20173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortimer and the Enchanted Castle | 69697 | [69697-mortimer-and-the-enchanted-castle.json](./69697-mortimer-and-the-enchanted-castle.json) |
 | Mortimer and the Riddles of the Medallion | 194 | [194-mortimer-and-the-riddles-of-the-medallion.json](./194-mortimer-and-the-riddles-of-the-medallion.json) |
 | Mortimer Beckett and the Book of Gold | 177063 | [177063-mortimer-beckett-and-the-book-of-gold.json](./177063-mortimer-beckett-and-the-book-of-gold.json) |
-| Mortimer Beckett and the Crimson Thief | 8329 | [8329-mortimer-beckett-and-the-crimson-thief.json](./8329-mortimer-beckett-and-the-crimson-thief.json) |
 | Mortimer Beckett and the Lost King | 8328 | [8328-mortimer-beckett-and-the-lost-king.json](./8328-mortimer-beckett-and-the-lost-king.json) |
 | Mortimer Beckett and the Secrets of Spooky Manor | 8326 | [8326-mortimer-beckett-and-the-secrets-of-spooky-manor.json](./8326-mortimer-beckett-and-the-secrets-of-spooky-manor.json) |
 | Mortimer Beckett and the Time Paradox | 8327 | [8327-mortimer-beckett-and-the-time-paradox.json](./8327-mortimer-beckett-and-the-time-paradox.json) |
@@ -20602,7 +20592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moto Rush GT: Ultra Edition | 332512 | [332512-moto-rush-gt-ultra-edition.json](./332512-moto-rush-gt-ultra-edition.json) |
 | Moto Rush Reborn | 302969 | [302969-moto-rush-reborn.json](./302969-moto-rush-reborn.json) |
 | Moto Shachiku no Ore ga Bishoujo JK ni Hirowarete Amaama Iyasare Ero Dousei Seikatsu | 409826 | [409826-moto-shachiku-no-ore-ga-bishoujo-jk-ni-hirowarete-amaama-iyasare-ero-dousei-seikatsu.json](./409826-moto-shachiku-no-ore-ga-bishoujo-jk-ni-hirowarete-amaama-iyasare-ero-dousei-seikatsu.json) |
-| Moto Traffic Race 2 | 433296 | [433296-moto-traffic-race-2.json](./433296-moto-traffic-race-2.json) |
 | Moto Trial Turbo | 402674 | [402674-moto-trial-turbo.json](./402674-moto-trial-turbo.json) |
 | Moto Trophy VR | 226147 | [226147-moto-trophy-vr.json](./226147-moto-trophy-vr.json) |
 | Moto Vlog Brasil | 257137 | [257137-moto-vlog-brasil.json](./257137-moto-vlog-brasil.json) |
@@ -25703,7 +25692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Myths are 100% True | 307806 | [307806-myths-are-100-true.json](./307806-myths-are-100-true.json) |
 | Myths of Gallantium | 193244 | [193244-myths-of-gallantium.json](./193244-myths-of-gallantium.json) |
 | Myths of Moonrise | 214170 | [214170-myths-of-moonrise.json](./214170-myths-of-moonrise.json) |
-| Myths of Orion: Light from the North | 10578 | [10578-myths-of-orion-light-from-the-north.json](./10578-myths-of-orion-light-from-the-north.json) |
 | Myths of Rules | 262452 | [262452-myths-of-rules.json](./262452-myths-of-rules.json) |
 | Myths of Switzerland | 370429 | [370429-myths-of-switzerland.json](./370429-myths-of-switzerland.json) |
 | Myths of the World: Behind the Veil | 140241 | [140241-myths-of-the-world-behind-the-veil.json](./140241-myths-of-the-world-behind-the-veil.json) |
