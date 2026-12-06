@@ -4474,6 +4474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Reckoning: The Long Drift | 405793 | [405793-dead-reckoning-the-long-drift.json](./405793-dead-reckoning-the-long-drift.json) |
 | Dead Reefs | 50284 | [50284-dead-reefs.json](./50284-dead-reefs.json) |
 | Dead Reset | 346233 | [346233-dead-reset.json](./346233-dead-reset.json) |
+| Dead Ride | 432913 | [432913-dead-ride.json](./432913-dead-ride.json) |
 | Dead Rig | 402729 | [402729-dead-rig.json](./402729-dead-rig.json) |
 | Dead Ringer | 374852 | [374852-dead-ringer.json](./374852-dead-ringer.json) |
 | Dead Rising | 4797 | [4797-dead-rising.json](./4797-dead-rising.json) |
@@ -10577,6 +10578,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Digging a Hole... with a Spoon... Escape from Alcatraz | 383483 | [383483-digging-a-hole-with-a-spoon-escape-from-alcatraz.json](./383483-digging-a-hole-with-a-spoon-escape-from-alcatraz.json) |
 | Digging And Selling: Simulator 2025 | 385118 | [385118-digging-and-selling-simulator-2025.json](./385118-digging-and-selling-simulator-2025.json) |
 | Digging Day | 122920 | [122920-digging-day.json](./122920-digging-day.json) |
+| Digging Deep 2 | 433065 | [433065-digging-deep-2.json](./433065-digging-deep-2.json) |
 | Digging Dogs | 357862 | [357862-digging-dogs.json](./357862-digging-dogs.json) |
 | Digging Down | 384532 | [384532-digging-down.json](./384532-digging-down.json) |
 | Digging Dragon | 113851 | [113851-digging-dragon.json](./113851-digging-dragon.json) |
