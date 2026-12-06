@@ -8517,6 +8517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gosdooma | 292427 | [292427-gosdooma.json](./292427-gosdooma.json) |
 | Gosen-sou | 221413 | [221413-gosen-sou.json](./221413-gosen-sou.json) |
 | Gosh A Ghost | 188872 | [188872-gosh-a-ghost.json](./188872-gosh-a-ghost.json) |
+| Goshiwon | 433084 | [433084-goshiwon.json](./433084-goshiwon.json) |
 | Goshujin-sama, Maid Fuku wo Nugasanaide. | 194489 | [194489-goshujin-sama-maid-fuku-wo-nugasanaide.json](./194489-goshujin-sama-maid-fuku-wo-nugasanaide.json) |
 | Goshzilla Is In Love | 319540 | [319540-goshzilla-is-in-love.json](./319540-goshzilla-is-in-love.json) |
 | Gosick Rogue | 341909 | [341909-gosick-rogue.json](./341909-gosick-rogue.json) |
@@ -10999,6 +11000,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimmy Tales | 240675 | [240675-grimmy-tales.json](./240675-grimmy-tales.json) |
 | Grimnight Heroes: Survivors | 212533 | [212533-grimnight-heroes-survivors.json](./212533-grimnight-heroes-survivors.json) |
 | Grimo | 109819 | [109819-grimo.json](./109819-grimo.json) |
+| Grimo | 433054 | [433054-grimo.json](./433054-grimo.json) |
 | Grimoire | 296799 | [296799-grimoire.json](./296799-grimoire.json) |
 | Grimoire | 296800 | [296800-grimoire.json](./296800-grimoire.json) |
 | Grimoire | 86187 | [86187-grimoire.json](./86187-grimoire.json) |
@@ -12203,6 +12205,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guinea-Pig | 81879 | [81879-guinea-pig.json](./81879-guinea-pig.json) |
 | Guinevere | 313874 | [313874-guinevere.json](./313874-guinevere.json) |
 | Guisard Revolution: Bokura wa Omoi wo Mi ni Matou | 289361 | [289361-guisard-revolution-bokura-wa-omoi-wo-mi-ni-matou.json](./289361-guisard-revolution-bokura-wa-omoi-wo-mi-ni-matou.json) |
+| Guisard Shuffle: Bokura ha Omoi wo Tokihanatsu | 433085 | [433085-guisard-shuffle-bokura-ha-omoi-wo-tokihanatsu.json](./433085-guisard-shuffle-bokura-ha-omoi-wo-tokihanatsu.json) |
+| Guisard: Bokura ha Omoi wo Mi ni Matou | 433081 | [433081-guisard-bokura-ha-omoi-wo-mi-ni-matou.json](./433081-guisard-bokura-ha-omoi-wo-mi-ni-matou.json) |
 | Guise of the Wolf | 7669 | [7669-guise-of-the-wolf.json](./7669-guise-of-the-wolf.json) |
 | Guitar Band Battle | 175729 | [175729-guitar-band-battle.json](./175729-guitar-band-battle.json) |
 | Guitar Band: Rock Battle | 299999 | [299999-guitar-band-rock-battle.json](./299999-guitar-band-rock-battle.json) |
@@ -12950,6 +12954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunslinger | 131389 | [131389-gunslinger.json](./131389-gunslinger.json) |
 | Gunslinger | 249050 | [249050-gunslinger.json](./249050-gunslinger.json) |
 | Gunslinger | 36695 | [36695-gunslinger.json](./36695-gunslinger.json) |
+| Gunslinger | 433078 | [433078-gunslinger.json](./433078-gunslinger.json) |
 | Gunslinger | 81337 | [81337-gunslinger.json](./81337-gunslinger.json) |
 | Gunslinger Collection | 37120 | [37120-gunslinger-collection.json](./37120-gunslinger-collection.json) |
 | Gunslinger Duel | 270050 | [270050-gunslinger-duel.json](./270050-gunslinger-duel.json) |
