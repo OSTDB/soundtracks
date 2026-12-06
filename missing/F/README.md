@@ -3929,6 +3929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faun Town | 333265 | [333265-faun-town.json](./333265-faun-town.json) |
 | Fauna | 376503 | [376503-fauna.json](./376503-fauna.json) |
 | Faunamorph | 257965 | [257965-faunamorph.json](./257965-faunamorph.json) |
+| Faunasphere | 431210 | [431210-faunasphere.json](./431210-faunasphere.json) |
 | Fauneroes | 348541 | [348541-fauneroes.json](./348541-fauneroes.json) |
 | Fausse Commune | 387788 | [387788-fausse-commune.json](./387788-fausse-commune.json) |
 | Fausseté Amour | 37628 | [37628-faussete-amour.json](./37628-faussete-amour.json) |
@@ -12497,6 +12498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forza Motorsport 2019: McLaren #03 720S GT3 | 277790 | [277790-forza-motorsport-2019-mclaren-03-720s-gt3.json](./277790-forza-motorsport-2019-mclaren-03-720s-gt3.json) |
 | Forza Motorsport 3 | 3069 | [3069-forza-motorsport-3.json](./3069-forza-motorsport-3.json) |
 | Forza Motorsport 3: Limited Collector's Edition | 47471 | [47471-forza-motorsport-3-limited-collectors-edition.json](./47471-forza-motorsport-3-limited-collectors-edition.json) |
+| Forza Motorsport 3: Ultimate Collection | 431695 | [431695-forza-motorsport-3-ultimate-collection.json](./431695-forza-motorsport-3-ultimate-collection.json) |
 | Forza Motorsport 4 | 3068 | [3068-forza-motorsport-4.json](./3068-forza-motorsport-4.json) |
 | Forza Motorsport 4: Essentials Edition | 47395 | [47395-forza-motorsport-4-essentials-edition.json](./47395-forza-motorsport-4-essentials-edition.json) |
 | Forza Motorsport 4: Limited Collector's Edition | 41600 | [41600-forza-motorsport-4-limited-collectors-edition.json](./41600-forza-motorsport-4-limited-collectors-edition.json) |
