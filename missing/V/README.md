@@ -3203,6 +3203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Robots: Robot Programming Simulator | 74518 | [74518-virtual-robots-robot-programming-simulator.json](./74518-virtual-robots-robot-programming-simulator.json) |
 | Virtual Rogue | 33375 | [33375-virtual-rogue.json](./33375-virtual-rogue.json) |
 | Virtual Safari | 205979 | [205979-virtual-safari.json](./205979-virtual-safari.json) |
+| Virtual Sail Lab | 432892 | [432892-virtual-sail-lab.json](./432892-virtual-sail-lab.json) |
 | Virtual Sailor 6 | 70255 | [70255-virtual-sailor-6.json](./70255-virtual-sailor-6.json) |
 | Virtual Sailor NG | 220717 | [220717-virtual-sailor-ng.json](./220717-virtual-sailor-ng.json) |
 | Virtual Shock | 182584 | [182584-virtual-shock.json](./182584-virtual-shock.json) |
