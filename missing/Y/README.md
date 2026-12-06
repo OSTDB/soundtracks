@@ -908,6 +908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yohane the Pathelion: Change set "Nightwicked Night" | 302301 | [302301-yohane-the-pathelion-change-set-nightwicked-night.json](./302301-yohane-the-pathelion-change-set-nightwicked-night.json) |
 | Yohjo Simulator | 34201 | [34201-yohjo-simulator.json](./34201-yohjo-simulator.json) |
 | YoHoHo.io | 322511 | [322511-yohoho-io.json](./322511-yohoho-io.json) |
+| Yoikano: Horoyoi Kanojo to Campus Life | 431202 | [431202-yoikano-horoyoi-kanojo-to-campus-life.json](./431202-yoikano-horoyoi-kanojo-to-campus-life.json) |
 | Yoiks! | 202173 | [202173-yoiks.json](./202173-yoiks.json) |
 | Yoiyami Biscuit | 307308 | [307308-yoiyami-biscuit.json](./307308-yoiyami-biscuit.json) |
 | Yoiyami Dancers | 100556 | [100556-yoiyami-dancers.json](./100556-yoiyami-dancers.json) |
