@@ -137,7 +137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cabela's 4x4 Off-Road Adventure | 94238 | [94238-cabelas-4x4-off-road-adventure.json](./94238-cabelas-4x4-off-road-adventure.json) |
 | Cabela's 4x4 Off-Road Adventure 2 | 92531 | [92531-cabelas-4x4-off-road-adventure-2.json](./92531-cabelas-4x4-off-road-adventure-2.json) |
 | Cabela's 4X4 Off-Road Adventure 3 | 23702 | [23702-cabelas-4x4-off-road-adventure-3.json](./23702-cabelas-4x4-off-road-adventure-3.json) |
-| Cabela's African Adventures | 7807 | [7807-cabelas-african-adventures.json](./7807-cabelas-african-adventures.json) |
 | Cabela's African Safari | 6931 | [6931-cabelas-african-safari.json](./6931-cabelas-african-safari.json) |
 | Cabela's Big Game Hunter | 100218 | [100218-cabelas-big-game-hunter.json](./100218-cabelas-big-game-hunter.json) |
 | Cabela's Big Game Hunter | 43250 | [43250-cabelas-big-game-hunter.json](./43250-cabelas-big-game-hunter.json) |
@@ -170,7 +169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cabela's Legendary Adventures | 51037 | [51037-cabelas-legendary-adventures.json](./51037-cabelas-legendary-adventures.json) |
 | Cabela's Monster Bass | 43219 | [43219-cabelas-monster-bass.json](./43219-cabelas-monster-bass.json) |
 | Cabela's Monster Buck Hunter | 24345 | [24345-cabelas-monster-buck-hunter.json](./24345-cabelas-monster-buck-hunter.json) |
-| Cabela's North American Adventures | 7809 | [7809-cabelas-north-american-adventures.json](./7809-cabelas-north-american-adventures.json) |
 | Cabela's Outdoor Adventures | 3844 | [3844-cabelas-outdoor-adventures.json](./3844-cabelas-outdoor-adventures.json) |
 | Cabela's Outdoor Adventures | 95007 | [95007-cabelas-outdoor-adventures.json](./95007-cabelas-outdoor-adventures.json) |
 | Cabela's Sportman's Challenge | 93435 | [93435-cabelas-sportmans-challenge.json](./93435-cabelas-sportmans-challenge.json) |
@@ -801,7 +799,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Call of Duty: Black Ops I & II Combo Pack | 136028 | [136028-call-of-duty-black-ops-i-and-ii-combo-pack.json](./136028-call-of-duty-black-ops-i-and-ii-combo-pack.json) |
 | Call of Duty: Black Ops II - Apocalypse | 21686 | [21686-call-of-duty-black-ops-ii-apocalypse.json](./21686-call-of-duty-black-ops-ii-apocalypse.json) |
 | Call of Duty: Black Ops II - Care Package | 18352 | [18352-call-of-duty-black-ops-ii-care-package.json](./18352-call-of-duty-black-ops-ii-care-package.json) |
-| Call of Duty: Black Ops II - Digital Deluxe Edition | 11202 | [11202-call-of-duty-black-ops-ii-digital-deluxe-edition.json](./11202-call-of-duty-black-ops-ii-digital-deluxe-edition.json) |
 | Call of Duty: Black Ops II - Hardened Edition | 27955 | [27955-call-of-duty-black-ops-ii-hardened-edition.json](./27955-call-of-duty-black-ops-ii-hardened-edition.json) |
 | Call of Duty: Black Ops II - Nuketown 2025 | 295256 | [295256-call-of-duty-black-ops-ii-nuketown-2025.json](./295256-call-of-duty-black-ops-ii-nuketown-2025.json) |
 | Call of Duty: Black Ops II - Nuketown 2025 Edition | 136074 | [136074-call-of-duty-black-ops-ii-nuketown-2025-edition.json](./136074-call-of-duty-black-ops-ii-nuketown-2025-edition.json) |
@@ -3444,7 +3441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carpet Capers | 379613 | [379613-carpet-capers.json](./379613-carpet-capers.json) |
 | Carpet Cleaning Master | 409989 | [409989-carpet-cleaning-master.json](./409989-carpet-cleaning-master.json) |
 | Carpet Cleaning Simulator | 407474 | [407474-carpet-cleaning-simulator.json](./407474-carpet-cleaning-simulator.json) |
-| Carpet Combat | 433259 | [433259-carpet-combat.json](./433259-carpet-combat.json) |
 | Carpet Daddy | 423913 | [423913-carpet-daddy.json](./423913-carpet-daddy.json) |
 | Carpet Diem | 176604 | [176604-carpet-diem.json](./176604-carpet-diem.json) |
 | Carpet Gallery | 320314 | [320314-carpet-gallery.json](./320314-carpet-gallery.json) |
@@ -5240,7 +5236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catfall | 326873 | [326873-catfall.json](./326873-catfall.json) |
 | Catfender | 109871 | [109871-catfender.json](./109871-catfender.json) |
 | Catffee Time! | 303727 | [303727-catffee-time.json](./303727-catffee-time.json) |
-| CatFight: The Ultimate Female Fighting Game | 8537 | [8537-catfight-the-ultimate-female-fighting-game.json](./8537-catfight-the-ultimate-female-fighting-game.json) |
 | Catfighter, In the Lands of Sinners | 374059 | [374059-catfighter-in-the-lands-of-sinners.json](./374059-catfighter-in-the-lands-of-sinners.json) |
 | CatFish - gotta fish them all! | 101110 | [101110-catfish-gotta-fish-them-all.json](./101110-catfish-gotta-fish-them-all.json) |
 | Catfishing | 340353 | [340353-catfishing.json](./340353-catfishing.json) |
@@ -5823,7 +5818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cavern Crumblers | 43073 | [43073-cavern-crumblers.json](./43073-cavern-crumblers.json) |
 | Cavern Crusader | 73303 | [73303-cavern-crusader.json](./73303-cavern-crusader.json) |
 | Cavern Fighter | 69706 | [69706-cavern-fighter.json](./69706-cavern-fighter.json) |
-| Cavern Kings | 7874 | [7874-cavern-kings.json](./7874-cavern-kings.json) |
 | Cavern of Mourning | 397254 | [397254-cavern-of-mourning.json](./397254-cavern-of-mourning.json) |
 | Cavern Sweeper | 328334 | [328334-cavern-sweeper.json](./328334-cavern-sweeper.json) |
 | Caverna | 372829 | [372829-caverna.json](./372829-caverna.json) |
@@ -9709,7 +9703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronescher | 203929 | [203929-chronescher.json](./203929-chronescher.json) |
 | Chronia: The Rotcore | 391437 | [391437-chronia-the-rotcore.json](./391437-chronia-the-rotcore.json) |
 | Chronical | 276695 | [276695-chronical.json](./276695-chronical.json) |
-| Chronicle Keepers: The Dreaming Garden | 10084 | [10084-chronicle-keepers-the-dreaming-garden.json](./10084-chronicle-keepers-the-dreaming-garden.json) |
 | Chronicle Keepers: The Dreaming Garden - Collector's Edition | 52510 | [52510-chronicle-keepers-the-dreaming-garden-collectors-edition.json](./52510-chronicle-keepers-the-dreaming-garden-collectors-edition.json) |
 | Chronicle of Daneya | 156969 | [156969-chronicle-of-daneya.json](./156969-chronicle-of-daneya.json) |
 | Chronicle of Ekan | 169980 | [169980-chronicle-of-ekan.json](./169980-chronicle-of-ekan.json) |
@@ -10763,7 +10756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Bus Simulator 2026 | 378696 | [378696-city-bus-simulator-2026.json](./378696-city-bus-simulator-2026.json) |
 | City Bus Simulator Munich | 52506 | [52506-city-bus-simulator-munich.json](./52506-city-bus-simulator-munich.json) |
 | City Bus Simulator New York | 52505 | [52505-city-bus-simulator-new-york.json](./52505-city-bus-simulator-new-york.json) |
-| City Bus Simulator: New York | 10594 | [10594-city-bus-simulator-new-york.json](./10594-city-bus-simulator-new-york.json) |
 | City Car Driving 2.0 | 403690 | [403690-city-car-driving-2-0.json](./403690-city-car-driving-2-0.json) |
 | City Car Parking Simulator | 256336 | [256336-city-car-parking-simulator.json](./256336-city-car-parking-simulator.json) |
 | City Centurian | 73737 | [73737-city-centurian.json](./73737-city-centurian.json) |
@@ -11580,7 +11572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Claustrophobia | 320290 | [320290-claustrophobia.json](./320290-claustrophobia.json) |
 | Claustrophobia 1024 | 260947 | [260947-claustrophobia-1024.json](./260947-claustrophobia-1024.json) |
 | Claustrophobia 1024 2: The Mystery of Too Many Maps | 260949 | [260949-claustrophobia-1024-2-the-mystery-of-too-many-maps.json](./260949-claustrophobia-1024-2-the-mystery-of-too-many-maps.json) |
-| Claustrophobia: The Downward Struggle | 9797 | [9797-claustrophobia-the-downward-struggle.json](./9797-claustrophobia-the-downward-struggle.json) |
 | Claustrophobic Nights | 267548 | [267548-claustrophobic-nights.json](./267548-claustrophobic-nights.json) |
 | ClaustrophobicCrypt | 311504 | [311504-claustrophobiccrypt.json](./311504-claustrophobiccrypt.json) |
 | Claustrorush | 269790 | [269790-claustrorush.json](./269790-claustrorush.json) |
@@ -13626,7 +13617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ColdBurn | 431421 | [431421-coldburn.json](./431421-coldburn.json) |
 | Colddigger | 118996 | [118996-colddigger.json](./118996-colddigger.json) |
 | Coldfall | 113005 | [113005-coldfall.json](./113005-coldfall.json) |
-| Coldfire Keep | 9799 | [9799-coldfire-keep.json](./9799-coldfire-keep.json) |
 | ColdFortune | 204231 | [204231-coldfortune.json](./204231-coldfortune.json) |
 | Coldline | 227913 | [227913-coldline.json](./227913-coldline.json) |
 | Coldline: Disconnect | 422240 | [422240-coldline-disconnect.json](./422240-coldline-disconnect.json) |
@@ -16102,7 +16092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Construction Helper | 303424 | [303424-construction-helper.json](./303424-construction-helper.json) |
 | Construction Machine Simulator 2023: Hard Truck Work Job | 259233 | [259233-construction-machine-simulator-2023-hard-truck-work-job.json](./259233-construction-machine-simulator-2023-hard-truck-work-job.json) |
 | Construction Machine Simulator: Premium Edition | 328753 | [328753-construction-machine-simulator-premium-edition.json](./328753-construction-machine-simulator-premium-edition.json) |
-| Construction Machines 2014 | 10105 | [10105-construction-machines-2014.json](./10105-construction-machines-2014.json) |
 | Construction Machines Sim | 201141 | [201141-construction-machines-sim.json](./201141-construction-machines-sim.json) |
 | Construction Machines SIM: Bridges, buildings and constructor trucks simulator | 201086 | [201086-construction-machines-sim-bridges-buildings-and-constructor-trucks-simulator.json](./201086-construction-machines-sim-bridges-buildings-and-constructor-trucks-simulator.json) |
 | Construction Machines Simulator | 117934 | [117934-construction-machines-simulator.json](./117934-construction-machines-simulator.json) |
@@ -18933,7 +18922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash Adventure | 415212 | [415212-crash-adventure.json](./415212-crash-adventure.json) |
 | Crash Adventure 2: Nanuu!? Sekai ga Futatabi Pinch!! | 415214 | [415214-crash-adventure-2-nanuu-sekai-ga-futatabi-pinch.json](./415214-crash-adventure-2-nanuu-sekai-ga-futatabi-pinch.json) |
 | Crash Adventure 3: Von Clutch MotorWorld de Oosawagi!! | 415217 | [415217-crash-adventure-3-von-clutch-motorworld-de-oosawagi.json](./415217-crash-adventure-3-von-clutch-motorworld-de-oosawagi.json) |
-| Crash and Burn Racing | 10110 | [10110-crash-and-burn-racing.json](./10110-crash-and-burn-racing.json) |
 | Crash and Run | 238481 | [238481-crash-and-run.json](./238481-crash-and-run.json) |
 | Crash Bandicoot | 135449 | [135449-crash-bandicoot.json](./135449-crash-bandicoot.json) |
 | Crash Bandicoot | 148195 | [148195-crash-bandicoot.json](./148195-crash-bandicoot.json) |
@@ -20083,7 +20071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cricket 97: Ashes Tour Edition | 69163 | [69163-cricket-97-ashes-tour-edition.json](./69163-cricket-97-ashes-tour-edition.json) |
 | Cricket Captain | 13532 | [13532-cricket-captain.json](./13532-cricket-captain.json) |
 | Cricket Captain | 95430 | [95430-cricket-captain.json](./95430-cricket-captain.json) |
-| Cricket Captain 2014 | 10113 | [10113-cricket-captain-2014.json](./10113-cricket-captain-2014.json) |
 | Cricket Captain 2020 | 137914 | [137914-cricket-captain-2020.json](./137914-cricket-captain-2020.json) |
 | Cricket Captain 2021 | 156212 | [156212-cricket-captain-2021.json](./156212-cricket-captain-2021.json) |
 | Cricket Captain 2022 | 203601 | [203601-cricket-captain-2022.json](./203601-cricket-captain-2022.json) |
@@ -22654,7 +22641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cult of the Mask | 226039 | [226039-cult-of-the-mask.json](./226039-cult-of-the-mask.json) |
 | Cult of the Red Heifer | 423955 | [423955-cult-of-the-red-heifer.json](./423955-cult-of-the-red-heifer.json) |
 | Cult of the Sons | 211865 | [211865-cult-of-the-sons.json](./211865-cult-of-the-sons.json) |
-| Cult of the Wind | 9816 | [9816-cult-of-the-wind.json](./9816-cult-of-the-wind.json) |
 | Cult Trials: Incarnation | 348009 | [348009-cult-trials-incarnation.json](./348009-cult-trials-incarnation.json) |
 | Cult Vacui | 364848 | [364848-cult-vacui.json](./364848-cult-vacui.json) |
 | Cult: Chapter One | 221140 | [221140-cult-chapter-one.json](./221140-cult-chapter-one.json) |
