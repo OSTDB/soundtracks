@@ -3062,6 +3062,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Summer Holiday | 383300 | [383300-one-summer-holiday.json](./383300-one-summer-holiday.json) |
 | One Synth | 114059 | [114059-one-synth.json](./114059-one-synth.json) |
 | One Tank Army | 223717 | [223717-one-tank-army.json](./223717-one-tank-army.json) |
+| One Tank Trip | 432914 | [432914-one-tank-trip.json](./432914-one-tank-trip.json) |
 | One Tap | 265239 | [265239-one-tap.json](./265239-one-tap.json) |
 | One Tap Golf VR | 235566 | [235566-one-tap-golf-vr.json](./235566-one-tap-golf-vr.json) |
 | One Tap Hero | 100245 | [100245-one-tap-hero.json](./100245-one-tap-hero.json) |
