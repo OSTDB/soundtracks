@@ -15,7 +15,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | G String | 140064 | [140064-g-string.json](./140064-g-string.json) |
 | G Warrior | 278666 | [278666-g-warrior.json](./278666-g-warrior.json) |
 | G-Astro | 346327 | [346327-g-astro.json](./346327-g-astro.json) |
-| G-Ball | 9238 | [9238-g-ball.json](./9238-g-ball.json) |
 | G-Darius | 39691 | [39691-g-darius.json](./39691-g-darius.json) |
 | G-Darius HD | 159018 | [159018-g-darius-hd.json](./159018-g-darius-hd.json) |
 | G-Darius Ver.2 | 145879 | [145879-g-darius-ver-2.json](./145879-g-darius-ver-2.json) |
@@ -2713,7 +2712,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geamana Village | 360252 | [360252-geamana-village.json](./360252-geamana-village.json) |
 | Géants Disparus VR | 368282 | [368282-geants-disparus-vr.json](./368282-geants-disparus-vr.json) |
 | Gear | 117687 | [117687-gear.json](./117687-gear.json) |
-| Gear City | 10355 | [10355-gear-city.json](./10355-gear-city.json) |
 | Gear City Against Chaos | 117917 | [117917-gear-city-against-chaos.json](./117917-gear-city-against-chaos.json) |
 | Gear Combination | 367536 | [367536-gear-combination.json](./367536-gear-combination.json) |
 | Gear for Heroes | 243072 | [243072-gear-for-heroes.json](./243072-gear-for-heroes.json) |
@@ -3082,7 +3080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gemini Rue | 6325 | [6325-gemini-rue.json](./6325-gemini-rue.json) |
 | Gemini Rush | 383863 | [383863-gemini-rush.json](./383863-gemini-rush.json) |
 | Gemini Strategy Origin | 156893 | [156893-gemini-strategy-origin.json](./156893-gemini-strategy-origin.json) |
-| Gemini Wars | 10357 | [10357-gemini-wars.json](./10357-gemini-wars.json) |
 | Gemini Wing | 12117 | [12117-gemini-wing.json](./12117-gemini-wing.json) |
 | Gemini X | 404926 | [404926-gemini-x.json](./404926-gemini-x.json) |
 | Gemini_X | 27279 | [27279-gemini-x.json](./27279-gemini-x.json) |
@@ -4527,7 +4524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Yantra | 290746 | [290746-ghost-yantra.json](./290746-ghost-yantra.json) |
 | Ghost: AC-130 Close Air Support | 239368 | [239368-ghost-ac-130-close-air-support.json](./239368-ghost-ac-130-close-air-support.json) |
 | Ghost: Elisa Cameron | 146929 | [146929-ghost-elisa-cameron.json](./146929-ghost-elisa-cameron.json) |
-| Ghost: The 7 Kingdoms | 433304 | [433304-ghost-the-7-kingdoms.json](./433304-ghost-the-7-kingdoms.json) |
 | Ghost? | 228987 | [228987-ghost.json](./228987-ghost.json) |
 | Ghost'Inn | 421104 | [421104-ghostinn.json](./421104-ghostinn.json) |
 | Ghost'n Brothers | 166301 | [166301-ghostn-brothers.json](./166301-ghostn-brothers.json) |
@@ -6302,7 +6298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Cheetah Go | 142556 | [142556-go-cheetah-go.json](./142556-go-cheetah-go.json) |
 | Go Clubbing | 148012 | [148012-go-clubbing.json](./148012-go-clubbing.json) |
 | Go Cycling | 364056 | [364056-go-cycling.json](./364056-go-cycling.json) |
-| Go Deep | 433301 | [433301-go-deep.json](./433301-go-deep.json) |
 | Go Deep Or Go Home | 285484 | [285484-go-deep-or-go-home.json](./285484-go-deep-or-go-home.json) |
 | Go Diego! Go: Save the Animal Families! | 72997 | [72997-go-diego-go-save-the-animal-families.json](./72997-go-diego-go-save-the-animal-families.json) |
 | Go Domino | 232271 | [232271-go-domino.json](./232271-go-domino.json) |
@@ -7115,7 +7110,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gods Rush | 60823 | [60823-gods-rush.json](./60823-gods-rush.json) |
 | Gods Unchained | 109087 | [109087-gods-unchained.json](./109087-gods-unchained.json) |
 | Gods vs. Horrors | 306901 | [306901-gods-vs-horrors.json](./306901-gods-vs-horrors.json) |
-| Gods vs. Humans | 10369 | [10369-gods-vs-humans.json](./10369-gods-vs-humans.json) |
 | Gods Wars Ex: Vampire | 194011 | [194011-gods-wars-ex-vampire.json](./194011-gods-wars-ex-vampire.json) |
 | Gods Wars: Infinity Epic | 267462 | [267462-gods-wars-infinity-epic.json](./267462-gods-wars-infinity-epic.json) |
 | Gods Will Be Watching: Special Edition | 51832 | [51832-gods-will-be-watching-special-edition.json](./51832-gods-will-be-watching-special-edition.json) |
@@ -11017,7 +11011,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimoire of Syvnta | 264745 | [264745-grimoire-of-syvnta.json](./264745-grimoire-of-syvnta.json) |
 | Grimoire Organizer | 282146 | [282146-grimoire-organizer.json](./282146-grimoire-organizer.json) |
 | Grimoire: Heralds of the Winged Exemplar | 43487 | [43487-grimoire-heralds-of-the-winged-exemplar.json](./43487-grimoire-heralds-of-the-winged-exemplar.json) |
-| Grimoire: Manastorm | 9904 | [9904-grimoire-manastorm.json](./9904-grimoire-manastorm.json) |
 | Grimoire: Manastorm - Earth Class | 170331 | [170331-grimoire-manastorm-earth-class.json](./170331-grimoire-manastorm-earth-class.json) |
 | Grimoire: Manastorm - Fire Class | 170329 | [170329-grimoire-manastorm-fire-class.json](./170329-grimoire-manastorm-fire-class.json) |
 | Grimoire: Manastorm - Ice Class | 155257 | [155257-grimoire-manastorm-ice-class.json](./155257-grimoire-manastorm-ice-class.json) |
@@ -12946,7 +12939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunship War Total Battle | 296780 | [296780-gunship-war-total-battle.json](./296780-gunship-war-total-battle.json) |
 | Gunship X | 52240 | [52240-gunship-x.json](./52240-gunship-x.json) |
 | Gunship: Zombie | 340100 | [340100-gunship-zombie.json](./340100-gunship-zombie.json) |
-| Gunship! | 10383 | [10383-gunship.json](./10383-gunship.json) |
 | Gunshoot | 76614 | [76614-gunshoot.json](./76614-gunshoot.json) |
 | Gunshot Arcade | 407339 | [407339-gunshot-arcade.json](./407339-gunshot-arcade.json) |
 | Gunshot Bride | 394799 | [394799-gunshot-bride.json](./394799-gunshot-bride.json) |
