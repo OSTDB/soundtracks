@@ -1282,7 +1282,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gambit Shifter | 244462 | [244462-gambit-shifter.json](./244462-gambit-shifter.json) |
 | Gambit Shifter: Surrealm | 322718 | [322718-gambit-shifter-surrealm.json](./322718-gambit-shifter-surrealm.json) |
 | Gambit! | 193173 | [193173-gambit.json](./193173-gambit.json) |
-| Gamble Care | 432960 | [432960-gamble-care.json](./432960-gamble-care.json) |
 | Gamble Hourouki | 56928 | [56928-gamble-hourouki.json](./56928-gamble-hourouki.json) |
 | Gamble Hunters | 422253 | [422253-gamble-hunters.json](./422253-gamble-hunters.json) |
 | Gamble Lair | 348755 | [348755-gamble-lair.json](./348755-gamble-lair.json) |
@@ -1829,7 +1828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamma Zero | 332923 | [332923-gamma-zero.json](./332923-gamma-zero.json) |
 | Gamma-Attack | 40667 | [40667-gamma-attack.json](./40667-gamma-attack.json) |
 | Gamma64 | 221989 | [221989-gamma64.json](./221989-gamma64.json) |
-| Gammon42 | 433008 | [433008-gammon42.json](./433008-gammon42.json) |
 | Gamocracy One: Legend of Robo7 | 354719 | [354719-gamocracy-one-legend-of-robo7.json](./354719-gamocracy-one-legend-of-robo7.json) |
 | Gamp | 25717 | [25717-gamp.json](./25717-gamp.json) |
 | Gamshal: The Forsaken Monk | 184156 | [184156-gamshal-the-forsaken-monk.json](./184156-gamshal-the-forsaken-monk.json) |
@@ -3547,7 +3545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Genshin Impact: The Immovable God and the Eternal Euthymia | 257027 | [257027-genshin-impact-the-immovable-god-and-the-eternal-euthymia.json](./257027-genshin-impact-the-immovable-god-and-the-eternal-euthymia.json) |
 | Genshin Impact: The Morn a Thousand Roses Brings | 257449 | [257449-genshin-impact-the-morn-a-thousand-roses-brings.json](./257449-genshin-impact-the-morn-a-thousand-roses-brings.json) |
 | Genshin Impact: The Rainbow Destined to Burn | 316892 | [316892-genshin-impact-the-rainbow-destined-to-burn.json](./316892-genshin-impact-the-rainbow-destined-to-burn.json) |
-| Genshin Impact: The World She Loves | 433106 | [433106-genshin-impact-the-world-she-loves.json](./433106-genshin-impact-the-world-she-loves.json) |
 | Genshin Impact: To the Stars Shining in the Depths | 266492 | [266492-genshin-impact-to-the-stars-shining-in-the-depths.json](./266492-genshin-impact-to-the-stars-shining-in-the-depths.json) |
 | Genshin Impact: Truth Amongst the Pages of Purana | 400877 | [400877-genshin-impact-truth-amongst-the-pages-of-purana.json](./400877-genshin-impact-truth-amongst-the-pages-of-purana.json) |
 | Genshin Impact: Two Worlds Aflame, the Crimson Night Fades | 296820 | [296820-genshin-impact-two-worlds-aflame-the-crimson-night-fades.json](./296820-genshin-impact-two-worlds-aflame-the-crimson-night-fades.json) |
@@ -4083,7 +4080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Get_the_Key | 180124 | [180124-get-the-key.json](./180124-get-the-key.json) |
 | Get-'em-All Bundle | 136351 | [136351-get-em-all-bundle.json](./136351-get-em-all-bundle.json) |
 | Get-A-Grip Chip and the Body Bugs | 194722 | [194722-get-a-grip-chip-and-the-body-bugs.json](./194722-get-a-grip-chip-and-the-body-bugs.json) |
-| Get-Out-Hoomanz | 432991 | [432991-get-out-hoomanz.json](./432991-get-out-hoomanz.json) |
 | GET! Boku no Mushi Tsukamaete | 49603 | [49603-get-boku-no-mushi-tsukamaete.json](./49603-get-boku-no-mushi-tsukamaete.json) |
 | Get! Monster | 240110 | [240110-get-monster.json](./240110-get-monster.json) |
 | Get!! Colonies | 67082 | [67082-get-colonies.json](./67082-get-colonies.json) |
@@ -8659,7 +8655,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goudall | 350616 | [350616-goudall.json](./350616-goudall.json) |
 | Gǒudàn Shénmàoxiǎn: Hěn Shǎ Hěn Tiānzhēn | 153336 | [153336-goudan-shenmaoxian-hen-sha-hen-tianzhen.json](./153336-goudan-shenmaoxian-hen-sha-hen-tianzhen.json) |
 | Goudou Manif | 333077 | [333077-goudou-manif.json](./333077-goudou-manif.json) |
-| Gouen no Soleil VS Shirogane no Soleil Crossover | 432999 | [432999-gouen-no-soleil-vs-shirogane-no-soleil-crossover.json](./432999-gouen-no-soleil-vs-shirogane-no-soleil-crossover.json) |
 | Goukaku Boy Series: Z Kai Kyuukyoku no Eigo Koubun 285 | 354904 | [354904-goukaku-boy-series-z-kai-kyuukyoku-no-eigo-koubun-285.json](./354904-goukaku-boy-series-z-kai-kyuukyoku-no-eigo-koubun-285.json) |
 | Gouketsuji Ichizoku 2: Chottodake Saikyou Densetsu | 39573 | [39573-gouketsuji-ichizoku-2-chottodake-saikyou-densetsu.json](./39573-gouketsuji-ichizoku-2-chottodake-saikyou-densetsu.json) |
 | Gouketsuji Ichizoku Matsuri Senzo Kuyou | 65593 | [65593-gouketsuji-ichizoku-matsuri-senzo-kuyou.json](./65593-gouketsuji-ichizoku-matsuri-senzo-kuyou.json) |
@@ -13246,7 +13241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GYATM: Dragon Edition | 130999 | [130999-gyatm-dragon-edition.json](./130999-gyatm-dragon-edition.json) |
 | Gyee | 198074 | [198074-gyee.json](./198074-gyee.json) |
 | Gyelfars | 188818 | [188818-gyelfars.json](./188818-gyelfars.json) |
-| Gyeonwoo's Love | 433157 | [433157-gyeonwoos-love.json](./433157-gyeonwoos-love.json) |
 | Gylt | 119247 | [119247-gylt.json](./119247-gylt.json) |
 | Gylt: Collector's Edition | 256177 | [256177-gylt-collectors-edition.json](./256177-gylt-collectors-edition.json) |
 | Gym Buddies | 352461 | [352461-gym-buddies.json](./352461-gym-buddies.json) |
