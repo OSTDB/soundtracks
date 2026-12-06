@@ -4133,13 +4133,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WestSlingers | 53313 | [53313-westslingers.json](./53313-westslingers.json) |
 | Westurn | 209460 | [209460-westurn.json](./209460-westurn.json) |
 | Westview Academy | 360797 | [360797-westview-academy.json](./360797-westview-academy.json) |
-| Westward | 7503 | [7503-westward.json](./7503-westward.json) |
 | Westward 2 | 106210 | [106210-westward-2.json](./106210-westward-2.json) |
 | Westward 3 | 7530 | [7530-westward-3.json](./7530-westward-3.json) |
 | Westward Dash | 425023 | [425023-westward-dash.json](./425023-westward-dash.json) |
 | Westward II: Heroes of the Frontier | 7529 | [7529-westward-ii-heroes-of-the-frontier.json](./7529-westward-ii-heroes-of-the-frontier.json) |
 | Westward III: Gold Rush | 59436 | [59436-westward-iii-gold-rush.json](./59436-westward-iii-gold-rush.json) |
-| Westward IV: All Aboard | 7531 | [7531-westward-iv-all-aboard.json](./7531-westward-iv-all-aboard.json) |
 | Westward Journey Online | 62181 | [62181-westward-journey-online.json](./62181-westward-journey-online.json) |
 | Westward Kingdoms | 7532 | [7532-westward-kingdoms.json](./7532-westward-kingdoms.json) |
 | Westwich Castle | 273537 | [273537-westwich-castle.json](./273537-westwich-castle.json) |
@@ -5184,7 +5182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whisper Forest | 304611 | [304611-whisper-forest.json](./304611-whisper-forest.json) |
 | Whisper in the Dark | 177349 | [177349-whisper-in-the-dark.json](./177349-whisper-in-the-dark.json) |
 | Whisper Mountain Outbreak | 236169 | [236169-whisper-mountain-outbreak.json](./236169-whisper-mountain-outbreak.json) |
-| Whisper of a Rose | 11041 | [11041-whisper-of-a-rose.json](./11041-whisper-of-a-rose.json) |
 | Whisper Of The Curse | 287706 | [287706-whisper-of-the-curse.json](./287706-whisper-of-the-curse.json) |
 | Whisper of the House | 312555 | [312555-whisper-of-the-house.json](./312555-whisper-of-the-house.json) |
 | Whisper of the Shade: Gray | 338372 | [338372-whisper-of-the-shade-gray.json](./338372-whisper-of-the-shade-gray.json) |
@@ -8675,7 +8672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Cafe 21 | 232065 | [232065-word-cafe-21.json](./232065-word-cafe-21.json) |
 | Word Carnivale | 112210 | [112210-word-carnivale.json](./112210-word-carnivale.json) |
 | Word Cats | 241195 | [241195-word-cats.json](./241195-word-cats.json) |
-| Word Chain Daily | 433303 | [433303-word-chain-daily.json](./433303-word-chain-daily.json) |
 | Word Challenge | 342250 | [342250-word-challenge.json](./342250-word-challenge.json) |
 | Word Champion! | 102637 | [102637-word-champion.json](./102637-word-champion.json) |
 | Word Chaos | 217984 | [217984-word-chaos.json](./217984-word-chaos.json) |
@@ -9439,7 +9435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of DASM: DASM Spell Quest | 36637 | [36637-world-of-dasm-dasm-spell-quest.json](./36637-world-of-dasm-dasm-spell-quest.json) |
 | World of Deadliest Catch | 219456 | [219456-world-of-deadliest-catch.json](./219456-world-of-deadliest-catch.json) |
 | World of Deadliest Catch: 2024 Premium Edition | 304778 | [304778-world-of-deadliest-catch-2024-premium-edition.json](./304778-world-of-deadliest-catch-2024-premium-edition.json) |
-| World of Diving | 9337 | [9337-world-of-diving.json](./9337-world-of-diving.json) |
 | World of Dogs | 342991 | [342991-world-of-dogs.json](./342991-world-of-dogs.json) |
 | World of Dragon Nest | 130532 | [130532-world-of-dragon-nest.json](./130532-world-of-dragon-nest.json) |
 | World of Dragon Warrior: Torneko - The Last Hope | 44922 | [44922-world-of-dragon-warrior-torneko-the-last-hope.json](./44922-world-of-dragon-warrior-torneko-the-last-hope.json) |
@@ -9551,7 +9546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Solaria: MMORPG 2D | 282339 | [282339-world-of-solaria-mmorpg-2d.json](./282339-world-of-solaria-mmorpg-2d.json) |
 | World of Solitaire | 139966 | [139966-world-of-solitaire.json](./139966-world-of-solitaire.json) |
 | World of Solitaire: Deluxe Edition | 304777 | [304777-world-of-solitaire-deluxe-edition.json](./304777-world-of-solitaire-deluxe-edition.json) |
-| World of Speed | 8733 | [8733-world-of-speed.json](./8733-world-of-speed.json) |
 | World Of Sports | 370756 | [370756-world-of-sports.json](./370756-world-of-sports.json) |
 | World of Squares | 317499 | [317499-world-of-squares.json](./317499-world-of-squares.json) |
 | World Of Stalkers | 173331 | [173331-world-of-stalkers.json](./173331-world-of-stalkers.json) |
@@ -9879,7 +9873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Trigger: Smash Borders | 27029 | [27029-world-trigger-smash-borders.json](./27029-world-trigger-smash-borders.json) |
 | World Trophy Soccer | 4390 | [4390-world-trophy-soccer.json](./4390-world-trophy-soccer.json) |
 | World Truck Driving Simulator | 103891 | [103891-world-truck-driving-simulator.json](./103891-world-truck-driving-simulator.json) |
-| World Truck Racing | 9364 | [9364-world-truck-racing.json](./9364-world-truck-racing.json) |
 | World Turtles | 185714 | [185714-world-turtles.json](./185714-world-turtles.json) |
 | World Ultimate Mafia | 323546 | [323546-world-ultimate-mafia.json](./323546-world-ultimate-mafia.json) |
 | World Voyage | 53109 | [53109-world-voyage.json](./53109-world-voyage.json) |
