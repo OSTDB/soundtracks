@@ -437,7 +437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Race Time | 347696 | [347696-race-time.json](./347696-race-time.json) |
 | Race Time! | 245015 | [245015-race-time.json](./245015-race-time.json) |
 | Race to Kyiv | 392804 | [392804-race-to-kyiv.json](./392804-race-to-kyiv.json) |
-| Race to Mars | 16737 | [16737-race-to-mars.json](./16737-race-to-mars.json) |
 | Race to Sanity | 150746 | [150746-race-to-sanity.json](./150746-race-to-sanity.json) |
 | Race to the Line | 85362 | [85362-race-to-the-line.json](./85362-race-to-the-line.json) |
 | Race To The Sea | 372479 | [372479-race-to-the-sea.json](./372479-race-to-the-sea.json) |
@@ -1363,7 +1362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Railroad Tycoon II Platinum | 27823 | [27823-railroad-tycoon-ii-platinum.json](./27823-railroad-tycoon-ii-platinum.json) |
 | Railroad Tycoon II: Gold Edition | 45834 | [45834-railroad-tycoon-ii-gold-edition.json](./45834-railroad-tycoon-ii-gold-edition.json) |
 | Railroad Tycoon II: The Second Century | 71480 | [71480-railroad-tycoon-ii-the-second-century.json](./71480-railroad-tycoon-ii-the-second-century.json) |
-| Railroad X | 16663 | [16663-railroad-x.json](./16663-railroad-x.json) |
 | Railroad X: Berlin S-Bahn BR 481 | 161724 | [161724-railroad-x-berlin-s-bahn-br-481.json](./161724-railroad-x-berlin-s-bahn-br-481.json) |
 | Railroad X: Car-set Porsche and Mercedes | 170430 | [170430-railroad-x-car-set-porsche-and-mercedes.json](./170430-railroad-x-car-set-porsche-and-mercedes.json) |
 | Railroad X: Trans Europ Express VT 11.5 | 171026 | [171026-railroad-x-trans-europ-express-vt-11-5.json](./171026-railroad-x-trans-europ-express-vt-11-5.json) |
@@ -4235,7 +4233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recrew! | 176823 | [176823-recrew.json](./176823-recrew.json) |
 | Recruit & Adventure | 380614 | [380614-recruit-and-adventure.json](./380614-recruit-and-adventure.json) |
 | Recruit One | 157707 | [157707-recruit-one.json](./157707-recruit-one.json) |
-| Recruits | 16626 | [16626-recruits.json](./16626-recruits.json) |
 | Recruta Zero | 274148 | [274148-recruta-zero.json](./274148-recruta-zero.json) |
 | Rectangle Battle | 65365 | [65365-rectangle-battle.json](./65365-rectangle-battle.json) |
 | Rectangle Guy | 215905 | [215905-rectangle-guy.json](./215905-rectangle-guy.json) |
@@ -5364,7 +5361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reign Over | 210981 | [210981-reign-over.json](./210981-reign-over.json) |
 | Reigning | 153849 | [153849-reigning.json](./153849-reigning.json) |
 | Reigning Cats | 34556 | [34556-reigning-cats.json](./34556-reigning-cats.json) |
-| ReignMaker | 17162 | [17162-reignmaker.json](./17162-reignmaker.json) |
 | Reignman | 99033 | [99033-reignman.json](./99033-reignman.json) |
 | Reigns | 22436 | [22436-reigns.json](./22436-reigns.json) |
 | Reigns of Samosbor | 152973 | [152973-reigns-of-samosbor.json](./152973-reigns-of-samosbor.json) |
@@ -7392,7 +7388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revelation of Decay | 301606 | [301606-revelation-of-decay.json](./301606-revelation-of-decay.json) |
 | Revelation One Trivia Quiz Game | 99374 | [99374-revelation-one-trivia-quiz-game.json](./99374-revelation-one-trivia-quiz-game.json) |
 | Revelation Trestan | 110507 | [110507-revelation-trestan.json](./110507-revelation-trestan.json) |
-| Revelations 2012 | 16279 | [16279-revelations-2012.json](./16279-revelations-2012.json) |
 | Revelations: Persona | 11452 | [11452-revelations-persona.json](./11452-revelations-persona.json) |
 | Revelations: The Demon Slayer | 265052 | [265052-revelations-the-demon-slayer.json](./265052-revelations-the-demon-slayer.json) |
 | Revella | 344368 | [344368-revella.json](./344368-revella.json) |
@@ -8489,7 +8484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Riding Spirits | 23761 | [23761-riding-spirits.json](./23761-riding-spirits.json) |
 | Riding Spirits II | 43371 | [43371-riding-spirits-ii.json](./43371-riding-spirits-ii.json) |
 | Riding Stables 3D | 84840 | [84840-riding-stables-3d.json](./84840-riding-stables-3d.json) |
-| Riding Star | 17047 | [17047-riding-star.json](./17047-riding-star.json) |
 | Riding Star | 71780 | [71780-riding-star.json](./71780-riding-star.json) |
 | Riding Star 3D: Champion in Sattle | 84839 | [84839-riding-star-3d-champion-in-sattle.json](./84839-riding-star-3d-champion-in-sattle.json) |
 | Riding the Rapids | 367178 | [367178-riding-the-rapids.json](./367178-riding-the-rapids.json) |
@@ -9021,7 +9015,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rise of Eros: Desire | 325742 | [325742-rise-of-eros-desire.json](./325742-rise-of-eros-desire.json) |
 | Rise of Fati | 345213 | [345213-rise-of-fati.json](./345213-rise-of-fati.json) |
 | Rise of Fearless | 345218 | [345218-rise-of-fearless.json](./345218-rise-of-fearless.json) |
-| Rise of Flight United | 16573 | [16573-rise-of-flight-united.json](./16573-rise-of-flight-united.json) |
 | Rise of Flight United: Battle of Saint-Mihiel | 162751 | [162751-rise-of-flight-united-battle-of-saint-mihiel.json](./162751-rise-of-flight-united-battle-of-saint-mihiel.json) |
 | Rise of Flight United: Birth of Warbirds | 162750 | [162750-rise-of-flight-united-birth-of-warbirds.json](./162750-rise-of-flight-united-birth-of-warbirds.json) |
 | Rise of Flight United: ILYA Muromets | 162752 | [162752-rise-of-flight-united-ilya-muromets.json](./162752-rise-of-flight-united-ilya-muromets.json) |
@@ -11705,7 +11698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue's Light - The Greedy Cave | 95929 | [95929-rogues-light-the-greedy-cave.json](./95929-rogues-light-the-greedy-cave.json) |
 | Rogue's Odyssey | 382399 | [382399-rogues-odyssey.json](./382399-rogues-odyssey.json) |
 | Rogue's Realm: The Old God | 306360 | [306360-rogues-realm-the-old-god.json](./306360-rogues-realm-the-old-god.json) |
-| Rogue's Tale | 16875 | [16875-rogues-tale.json](./16875-rogues-tale.json) |
 | Rogue's Tale: Bloodlines | 171160 | [171160-rogues-tale-bloodlines.json](./171160-rogues-tale-bloodlines.json) |
 | Rogue64 | 192316 | [192316-rogue64.json](./192316-rogue64.json) |
 | RogueAlongWay | 106419 | [106419-roguealongway.json](./106419-roguealongway.json) |
@@ -11968,7 +11960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roller Coaster Mania 2 | 54327 | [54327-roller-coaster-mania-2.json](./54327-roller-coaster-mania-2.json) |
 | Roller Coaster Mania 3 | 54328 | [54328-roller-coaster-mania-3.json](./54328-roller-coaster-mania-3.json) |
 | Roller Coaster Park Simulator | 425485 | [425485-roller-coaster-park-simulator.json](./425485-roller-coaster-park-simulator.json) |
-| Roller Coaster Rampage | 16359 | [16359-roller-coaster-rampage.json](./16359-roller-coaster-rampage.json) |
 | Roller Coaster Rumbler | 73129 | [73129-roller-coaster-rumbler.json](./73129-roller-coaster-rumbler.json) |
 | Roller Coaster: Amazing Island Visit | 108210 | [108210-roller-coaster-amazing-island-visit.json](./108210-roller-coaster-amazing-island-visit.json) |
 | Roller Crash | 114722 | [114722-roller-crash.json](./114722-roller-crash.json) |
