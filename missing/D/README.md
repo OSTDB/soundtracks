@@ -15936,6 +15936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DotQuest | 264967 | [264967-dotquest.json](./264967-dotquest.json) |
 | Dotra | 95080 | [95080-dotra.json](./95080-dotra.json) |
 | Dots | 27045 | [27045-dots.json](./27045-dots.json) |
+| Dots | 431700 | [431700-dots.json](./431700-dots.json) |
 | Dots & Boxes | 256165 | [256165-dots-and-boxes.json](./256165-dots-and-boxes.json) |
 | Dots & Co | 186459 | [186459-dots-and-co.json](./186459-dots-and-co.json) |
 | Dots & Co: A Puzzle Adventure | 57149 | [57149-dots-and-co-a-puzzle-adventure.json](./57149-dots-and-co-a-puzzle-adventure.json) |
