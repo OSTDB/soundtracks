@@ -3517,7 +3517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real War | 27595 | [27595-real-war.json](./27595-real-war.json) |
 | Real War: Rogue States | 72294 | [72294-real-war-rogue-states.json](./72294-real-war-rogue-states.json) |
 | Real WarBots | 24459 | [24459-real-warbots.json](./24459-real-warbots.json) |
-| Real Warfare 2: Northern Crusades | 9414 | [9414-real-warfare-2-northern-crusades.json](./9414-real-warfare-2-northern-crusades.json) |
 | Real Web Legends: Carter's Quest | 249987 | [249987-real-web-legends-carters-quest.json](./249987-real-web-legends-carters-quest.json) |
 | Real Winners | 105547 | [105547-real-winners.json](./105547-real-winners.json) |
 | Real Winners: Victoryball | 109659 | [109659-real-winners-victoryball.json](./109659-real-winners-victoryball.json) |
@@ -3859,7 +3858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaver | 194429 | [194429-reaver.json](./194429-reaver.json) |
 | Reavers of New Rome | 138133 | [138133-reavers-of-new-rome.json](./138133-reavers-of-new-rome.json) |
 | Reawait | 410490 | [410490-reawait.json](./410490-reawait.json) |
-| Reaxxion | 9413 | [9413-reaxxion.json](./9413-reaxxion.json) |
 | Rebadge | 397096 | [397096-rebadge.json](./397096-rebadge.json) |
 | Rebaixados Elite Brasil | 282828 | [282828-rebaixados-elite-brasil.json](./282828-rebaixados-elite-brasil.json) |
 | Rebaixados Elite Brasil Clássicos | 282837 | [282837-rebaixados-elite-brasil-classicos.json](./282837-rebaixados-elite-brasil-classicos.json) |
@@ -4223,7 +4221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recovering Stolen | 336683 | [336683-recovering-stolen.json](./336683-recovering-stolen.json) |
 | Recovery Dog | 345211 | [345211-recovery-dog.json](./345211-recovery-dog.json) |
 | Recovery Phrase | 320580 | [320580-recovery-phrase.json](./320580-recovery-phrase.json) |
-| Recovery Search and Rescue Simulation | 9412 | [9412-recovery-search-and-rescue-simulation.json](./9412-recovery-search-and-rescue-simulation.json) |
 | Recovery Syndicate | 235868 | [235868-recovery-syndicate.json](./235868-recovery-syndicate.json) |
 | Recovery Team | 301625 | [301625-recovery-team.json](./301625-recovery-team.json) |
 | Recovery: Search & Rescue | 53493 | [53493-recovery-search-and-rescue.json](./53493-recovery-search-and-rescue.json) |
@@ -6436,7 +6433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil 4: Collector's Edition | 222558 | [222558-resident-evil-4-collectors-edition.json](./222558-resident-evil-4-collectors-edition.json) |
 | Resident Evil 4: Deluxe Edition | 222557 | [222557-resident-evil-4-deluxe-edition.json](./222557-resident-evil-4-deluxe-edition.json) |
 | Resident Evil 4: Extra DLC Pack | 266401 | [266401-resident-evil-4-extra-dlc-pack.json](./266401-resident-evil-4-extra-dlc-pack.json) |
-| Resident Evil 4: GameStop Special Edition | 9668 | [9668-resident-evil-4-gamestop-special-edition.json](./9668-resident-evil-4-gamestop-special-edition.json) |
 | Resident Evil 4: Gold Edition | 284920 | [284920-resident-evil-4-gold-edition.json](./284920-resident-evil-4-gold-edition.json) |
 | Resident Evil 4: Lenticular Edition | 223106 | [223106-resident-evil-4-lenticular-edition.json](./223106-resident-evil-4-lenticular-edition.json) |
 | Resident Evil 4: Limited Edition | 145054 | [145054-resident-evil-4-limited-edition.json](./145054-resident-evil-4-limited-edition.json) |
@@ -12652,7 +12648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rooster Rampage | 150285 | [150285-rooster-rampage.json](./150285-rooster-rampage.json) |
 | Rooster Saga: I Believe I Can Fly | 393529 | [393529-rooster-saga-i-believe-i-can-fly.json](./393529-rooster-saga-i-believe-i-can-fly.json) |
 | Rooster Tale | 236157 | [236157-rooster-tale.json](./236157-rooster-tale.json) |
-| Rooster Teeth vs. Zombiens | 11248 | [11248-rooster-teeth-vs-zombiens.json](./11248-rooster-teeth-vs-zombiens.json) |
 | Rooster Teeth vs. Zombiens: Remember the Bungalow | 174541 | [174541-rooster-teeth-vs-zombiens-remember-the-bungalow.json](./174541-rooster-teeth-vs-zombiens-remember-the-bungalow.json) |
 | Rooster Wars Tactic | 120235 | [120235-rooster-wars-tactic.json](./120235-rooster-wars-tactic.json) |
 | Rooster: Princess Rescue | 409558 | [409558-rooster-princess-rescue.json](./409558-rooster-princess-rescue.json) |
@@ -13576,7 +13571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rubato | 222115 | [222115-rubato.json](./222115-rubato.json) |
 | Rubbadubbers | 335108 | [335108-rubbadubbers.json](./335108-rubbadubbers.json) |
 | Rubber | 217272 | [217272-rubber.json](./217272-rubber.json) |
-| Rubber & Lead | 10351 | [10351-rubber-and-lead.json](./10351-rubber-and-lead.json) |
 | Rubber & Smoke | 425956 | [425956-rubber-and-smoke.json](./425956-rubber-and-smoke.json) |
 | Rubber Ball VR | 29254 | [29254-rubber-ball-vr.json](./29254-rubber-ball-vr.json) |
 | Rubber Bandits | 139684 | [139684-rubber-bandits.json](./139684-rubber-bandits.json) |
@@ -13925,7 +13919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruler's Reign | 201636 | [201636-rulers-reign.json](./201636-rulers-reign.json) |
 | Rulers of Aden | 272592 | [272592-rulers-of-aden.json](./272592-rulers-of-aden.json) |
 | Rulers of Cospaia | 379719 | [379719-rulers-of-cospaia.json](./379719-rulers-of-cospaia.json) |
-| Rulers of Nations | 10789 | [10789-rulers-of-nations.json](./10789-rulers-of-nations.json) |
 | Rules & Rodents | 337435 | [337435-rules-and-rodents.json](./337435-rules-and-rodents.json) |
 | Rules of Alchemy | 165917 | [165917-rules-of-alchemy.json](./165917-rules-of-alchemy.json) |
 | Rules of Destruction | 55679 | [55679-rules-of-destruction.json](./55679-rules-of-destruction.json) |
@@ -14283,7 +14276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runaway Bride | 288240 | [288240-runaway-bride.json](./288240-runaway-bride.json) |
 | Runaway Cheater | 370272 | [370272-runaway-cheater.json](./370272-runaway-cheater.json) |
 | Runaway Demon Bride | 136260 | [136260-runaway-demon-bride.json](./136260-runaway-demon-bride.json) |
-| Runaway Express Mystery | 10790 | [10790-runaway-express-mystery.json](./10790-runaway-express-mystery.json) |
 | Runaway Farm | 249896 | [249896-runaway-farm.json](./249896-runaway-farm.json) |
 | Runaway from Vampire | 83403 | [83403-runaway-from-vampire.json](./83403-runaway-from-vampire.json) |
 | Runaway Girl: Picked up a Girl | 298724 | [298724-runaway-girl-picked-up-a-girl.json](./298724-runaway-girl-picked-up-a-girl.json) |
