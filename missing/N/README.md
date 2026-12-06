@@ -3039,6 +3039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoTokyo | 19676 | [19676-neotokyo.json](./19676-neotokyo.json) |
 | NeoTrap | 184112 | [184112-neotrap.json](./184112-neotrap.json) |
 | Neotrie VR | 112706 | [112706-neotrie-vr.json](./112706-neotrie-vr.json) |
+| Neotris | 431148 | [431148-neotris.json](./431148-neotris.json) |
 | Neotrogla | 246692 | [246692-neotrogla.json](./246692-neotrogla.json) |
 | Neoverse | 113750 | [113750-neoverse.json](./113750-neoverse.json) |
 | Neoverse Trinity Edition | 144451 | [144451-neoverse-trinity-edition.json](./144451-neoverse-trinity-edition.json) |
@@ -3487,6 +3488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Never Rain | 221103 | [221103-never-rain.json](./221103-never-rain.json) |
 | Never Really Alone | 307199 | [307199-never-really-alone.json](./307199-never-really-alone.json) |
 | Never Return | 165122 | [165122-never-return.json](./165122-never-return.json) |
+| Never Run Straight | 431792 | [431792-never-run-straight.json](./431792-never-run-straight.json) |
 | Never Safe in Delaware | 386647 | [386647-never-safe-in-delaware.json](./386647-never-safe-in-delaware.json) |
 | Never Second in Rome | 334259 | [334259-never-second-in-rome.json](./334259-never-second-in-rome.json) |
 | Never Secure | 389717 | [389717-never-secure.json](./389717-never-secure.json) |
