@@ -21621,6 +21621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Azrael | 192457 | [192457-azrael.json](./192457-azrael.json) |
 | Azrael | 206572 | [206572-azrael.json](./206572-azrael.json) |
 | Azrael | 209697 | [209697-azrael.json](./209697-azrael.json) |
+| Azrael | 433067 | [433067-azrael.json](./433067-azrael.json) |
 | Azrael on the Boundary of Life or Death | 309284 | [309284-azrael-on-the-boundary-of-life-or-death.json](./309284-azrael-on-the-boundary-of-life-or-death.json) |
 | Azrael's Tear | 2210 | [2210-azraels-tear.json](./2210-azraels-tear.json) |
 | Aztaka | 16067 | [16067-aztaka.json](./16067-aztaka.json) |
