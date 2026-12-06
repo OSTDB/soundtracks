@@ -638,7 +638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FAFO Executive Order Simulator | 390877 | [390877-fafo-executive-order-simulator.json](./390877-fafo-executive-order-simulator.json) |
 | Fahrenheit | 298554 | [298554-fahrenheit.json](./298554-fahrenheit.json) |
 | Fahrenheit | 298555 | [298555-fahrenheit.json](./298555-fahrenheit.json) |
-| Fahrenheit | 6612 | [6612-fahrenheit.json](./6612-fahrenheit.json) |
 | Fahrenheit 451 | 24669 | [24669-fahrenheit-451.json](./24669-fahrenheit-451.json) |
 | Fahrenheit: Indigo Prophecy - Director's Cut | 138337 | [138337-fahrenheit-indigo-prophecy-directors-cut.json](./138337-fahrenheit-indigo-prophecy-directors-cut.json) |
 | Fahrenheit: Indigo Prophecy Remastered | 25009 | [25009-fahrenheit-indigo-prophecy-remastered.json](./25009-fahrenheit-indigo-prophecy-remastered.json) |
@@ -2573,7 +2572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Far Cry 4: Overrun | 168585 | [168585-far-cry-4-overrun.json](./168585-far-cry-4-overrun.json) |
 | Far Cry 4: Season Pass | 142907 | [142907-far-cry-4-season-pass.json](./142907-far-cry-4-season-pass.json) |
 | Far Cry 4: Steelbook Edition | 51531 | [51531-far-cry-4-steelbook-edition.json](./51531-far-cry-4-steelbook-edition.json) |
-| Far Cry 4: Ultimate Kyrat Edition | 7829 | [7829-far-cry-4-ultimate-kyrat-edition.json](./7829-far-cry-4-ultimate-kyrat-edition.json) |
 | Far Cry 4: Valley of The Yetis | 23383 | [23383-far-cry-4-valley-of-the-yetis.json](./23383-far-cry-4-valley-of-the-yetis.json) |
 | Far Cry 5 + Far Cry New Dawn Deluxe Edition Bundle | 164613 | [164613-far-cry-5-far-cry-new-dawn-deluxe-edition-bundle.json](./164613-far-cry-5-far-cry-new-dawn-deluxe-edition-bundle.json) |
 | Far Cry 5 + Far Cry: New Dawn Double Pack | 146032 | [146032-far-cry-5-far-cry-new-dawn-double-pack.json](./146032-far-cry-5-far-cry-new-dawn-double-pack.json) |
@@ -2899,7 +2897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Love Legend: Transform your Animals into Anime Girls | 380709 | [380709-farm-love-legend-transform-your-animals-into-anime-girls.json](./380709-farm-love-legend-transform-your-animals-into-anime-girls.json) |
 | Farm Machine Championships 2013 | 54025 | [54025-farm-machine-championships-2013.json](./54025-farm-machine-championships-2013.json) |
 | Farm Machines Championships 2013 | 10314 | [10314-farm-machines-championships-2013.json](./10314-farm-machines-championships-2013.json) |
-| Farm Machines Championships 2014 | 10315 | [10315-farm-machines-championships-2014.json](./10315-farm-machines-championships-2014.json) |
 | Farm Manager | 394602 | [394602-farm-manager.json](./394602-farm-manager.json) |
 | Farm Manager 2018 | 55308 | [55308-farm-manager-2018.json](./55308-farm-manager-2018.json) |
 | Farm Manager 2018: Brewing & Winemaking DLC | 164652 | [164652-farm-manager-2018-brewing-and-winemaking-dlc.json](./164652-farm-manager-2018-brewing-and-winemaking-dlc.json) |
@@ -3056,7 +3053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farming Engine | 151070 | [151070-farming-engine.json](./151070-farming-engine.json) |
 | Farming Fever | 234148 | [234148-farming-fever.json](./234148-farming-fever.json) |
 | Farming Fever 2 | 355806 | [355806-farming-fever-2.json](./355806-farming-fever-2.json) |
-| Farming Giant | 10310 | [10310-farming-giant.json](./10310-farming-giant.json) |
 | Farming Harvester Simulator 2025: Deluxe Edition | 324206 | [324206-farming-harvester-simulator-2025-deluxe-edition.json](./324206-farming-harvester-simulator-2025-deluxe-edition.json) |
 | Farming Homestead | 411570 | [411570-farming-homestead.json](./411570-farming-homestead.json) |
 | Farming Isles | 340060 | [340060-farming-isles.json](./340060-farming-isles.json) |
@@ -3181,9 +3177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farming TriPeaks Solitaire | 395966 | [395966-farming-tripeaks-solitaire.json](./395966-farming-tripeaks-solitaire.json) |
 | Farming Village | 121491 | [121491-farming-village.json](./121491-farming-village.json) |
 | Farming With Lasers | 389365 | [389365-farming-with-lasers.json](./389365-farming-with-lasers.json) |
-| Farming World | 10313 | [10313-farming-world.json](./10313-farming-world.json) |
 | Farming World: Jam Factory | 238724 | [238724-farming-world-jam-factory.json](./238724-farming-world-jam-factory.json) |
-| Farming-Simulator 2008 | 3168 | [3168-farming-simulator-2008.json](./3168-farming-simulator-2008.json) |
 | Farming-Simulator 2009 | 3169 | [3169-farming-simulator-2009.json](./3169-farming-simulator-2009.json) |
 | Farming-Simulator: Gold Edition | 3170 | [3170-farming-simulator-gold-edition.json](./3170-farming-simulator-gold-edition.json) |
 | FarmingCat | 204369 | [204369-farmingcat.json](./204369-farmingcat.json) |
@@ -9894,7 +9888,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flute of Gobelin | 368420 | [368420-flute-of-gobelin.json](./368420-flute-of-gobelin.json) |
 | Flute Person Symphony | 423714 | [423714-flute-person-symphony.json](./423714-flute-person-symphony.json) |
 | Flute The Snake Charmer | 295465 | [295465-flute-the-snake-charmer.json](./295465-flute-the-snake-charmer.json) |
-| Fluttabyes | 10325 | [10325-fluttabyes.json](./10325-fluttabyes.json) |
 | Flutter | 395923 | [395923-flutter.json](./395923-flutter.json) |
 | Flutter Away | 235957 | [235957-flutter-away.json](./235957-flutter-away.json) |
 | Flutter Bombs | 118515 | [118515-flutter-bombs.json](./118515-flutter-bombs.json) |
@@ -9976,7 +9969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fly High | 273713 | [273713-fly-high.json](./273713-fly-high.json) |
 | Fly High Collection | 386787 | [386787-fly-high-collection.json](./386787-fly-high-collection.json) |
 | Fly High Runners | 391575 | [391575-fly-high-runners.json](./391575-fly-high-runners.json) |
-| Fly in the House | 10326 | [10326-fly-in-the-house.json](./10326-fly-in-the-house.json) |
 | Fly Killer VR | 102222 | [102222-fly-killer-vr.json](./102222-fly-killer-vr.json) |
 | Fly Light | 361497 | [361497-fly-light.json](./361497-fly-light.json) |
 | Fly Like a Bird | 286917 | [286917-fly-like-a-bird.json](./286917-fly-like-a-bird.json) |
@@ -13314,7 +13306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freakhunter | 281487 | [281487-freakhunter.json](./281487-freakhunter.json) |
 | FreaKick | 68626 | [68626-freakick.json](./68626-freakick.json) |
 | Freakin' Funky Fuzzballs | 15515 | [15515-freakin-funky-fuzzballs.json](./15515-freakin-funky-fuzzballs.json) |
-| Freaking Meatbags | 10334 | [10334-freaking-meatbags.json](./10334-freaking-meatbags.json) |
 | Freakland | 216722 | [216722-freakland.json](./216722-freakland.json) |
 | Freakout | 228929 | [228929-freakout.json](./228929-freakout.json) |
 | Freakout: Calamity TV Show | 102150 | [102150-freakout-calamity-tv-show.json](./102150-freakout-calamity-tv-show.json) |
