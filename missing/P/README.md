@@ -9938,6 +9938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixelbit Snooker & Pool | 76173 | [76173-pixelbit-snooker-and-pool.json](./76173-pixelbit-snooker-and-pool.json) |
 | Pixelbit World | 419792 | [419792-pixelbit-world.json](./419792-pixelbit-world.json) |
 | Pixelborn | 280985 | [280985-pixelborn.json](./280985-pixelborn.json) |
+| PixelBoss: Shattered Depths | 433365 | [433365-pixelboss-shattered-depths.json](./433365-pixelboss-shattered-depths.json) |
 | PixelBowl.io | 432872 | [432872-pixelbowl-io.json](./432872-pixelbowl-io.json) |
 | Pixelburg | 345055 | [345055-pixelburg.json](./345055-pixelburg.json) |
 | Pixelcalypse: Pixel Art Game | 145128 | [145128-pixelcalypse-pixel-art-game.json](./145128-pixelcalypse-pixel-art-game.json) |
@@ -11471,6 +11472,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Please close the doors | 81639 | [81639-please-close-the-doors.json](./81639-please-close-the-doors.json) |
 | Please Come to The Castle | 349906 | [349906-please-come-to-the-castle.json](./349906-please-come-to-the-castle.json) |
 | Please Confirm the Deceased | 422893 | [422893-please-confirm-the-deceased.json](./422893-please-confirm-the-deceased.json) |
+| Please Do Not Call It a Trash Game Streamer: Happy Nanaru | 433386 | [433386-please-do-not-call-it-a-trash-game-streamer-happy-nanaru.json](./433386-please-do-not-call-it-a-trash-game-streamer-happy-nanaru.json) |
 | Please Do Not Climb on the Dinosaurs | 383970 | [383970-please-do-not-climb-on-the-dinosaurs.json](./383970-please-do-not-climb-on-the-dinosaurs.json) |
 | Please Don't Bring Me Back to Reality! Sinfonia Stage | 142293 | [142293-please-dont-bring-me-back-to-reality-sinfonia-stage.json](./142293-please-dont-bring-me-back-to-reality-sinfonia-stage.json) |
 | Please Don't Feed the Creatures of the Deep | 323272 | [323272-please-dont-feed-the-creatures-of-the-deep.json](./323272-please-dont-feed-the-creatures-of-the-deep.json) |
@@ -15678,6 +15680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Power Rangers S.P.D. | 3292 | [3292-power-rangers-s-p-d.json](./3292-power-rangers-s-p-d.json) |
 | Power Rangers S.P.D.: Escape of the Five Fugitives | 220103 | [220103-power-rangers-s-p-d-escape-of-the-five-fugitives.json](./220103-power-rangers-s-p-d-escape-of-the-five-fugitives.json) |
 | Power Rangers Samurai | 25181 | [25181-power-rangers-samurai.json](./25181-power-rangers-samurai.json) |
+| Power Rangers Samurai: Super Samurai | 433358 | [433358-power-rangers-samurai-super-samurai.json](./433358-power-rangers-samurai-super-samurai.json) |
 | Power Rangers Super Legends | 3294 | [3294-power-rangers-super-legends.json](./3294-power-rangers-super-legends.json) |
 | Power Rangers Super Megaforce | 20099 | [20099-power-rangers-super-megaforce.json](./20099-power-rangers-super-megaforce.json) |
 | Power Rangers Super Samurai | 25162 | [25162-power-rangers-super-samurai.json](./25162-power-rangers-super-samurai.json) |
@@ -16808,6 +16811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Princess Home | 227243 | [227243-princess-home.json](./227243-princess-home.json) |
 | Princess Horse Racing | 99832 | [99832-princess-horse-racing.json](./99832-princess-horse-racing.json) |
 | Princess hunter | 216544 | [216544-princess-hunter.json](./216544-princess-hunter.json) |
+| Princess Ilyana: Night of Falling Grace | 433372 | [433372-princess-ilyana-night-of-falling-grace.json](./433372-princess-ilyana-night-of-falling-grace.json) |
 | Princess in Airiness | 160161 | [160161-princess-in-airiness.json](./160161-princess-in-airiness.json) |
 | Princess in Love | 67663 | [67663-princess-in-love.json](./67663-princess-in-love.json) |
 | Princess in the Mirror | 238902 | [238902-princess-in-the-mirror.json](./238902-princess-in-the-mirror.json) |
@@ -18654,6 +18658,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Spikepig | 326997 | [326997-project-spikepig.json](./326997-project-spikepig.json) |
 | Project ST | 260356 | [260356-project-st.json](./260356-project-st.json) |
 | Project Stack | 311786 | [311786-project-stack.json](./311786-project-stack.json) |
+| Project Stampede | 433384 | [433384-project-stampede.json](./433384-project-stampede.json) |
 | Project Star | 272347 | [272347-project-star.json](./272347-project-star.json) |
 | Project Star: Makeover Story | 227983 | [227983-project-star-makeover-story.json](./227983-project-star-makeover-story.json) |
 | Project Starblade | 391151 | [391151-project-starblade.json](./391151-project-starblade.json) |
