@@ -2402,7 +2402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darken Derek: The Last Fallen | 223243 | [223243-darken-derek-the-last-fallen.json](./223243-darken-derek-the-last-fallen.json) |
 | Darken VR | 106334 | [106334-darken-vr.json](./106334-darken-vr.json) |
 | Darkend | 331684 | [331684-darkend.json](./331684-darkend.json) |
-| DarkEnd | 17217 | [17217-darkend.json](./17217-darkend.json) |
 | Darkened Glory | 172269 | [172269-darkened-glory.json](./172269-darkened-glory.json) |
 | Darkened Skye | 3870 | [3870-darkened-skye.json](./3870-darkened-skye.json) |
 | Darkenstein 3D | 235996 | [235996-darkenstein-3d.json](./235996-darkenstein-3d.json) |
@@ -8505,6 +8504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Dodgeball 2 | 317224 | [317224-desktop-dodgeball-2.json](./317224-desktop-dodgeball-2.json) |
 | Desktop Drill | 423426 | [423426-desktop-drill.json](./423426-desktop-drill.json) |
 | Desktop Driller | 410454 | [410454-desktop-driller.json](./410454-desktop-driller.json) |
+| Desktop Duck | 429821 | [429821-desktop-duck.json](./429821-desktop-duck.json) |
 | Desktop Dungeons Goatperson | 124916 | [124916-desktop-dungeons-goatperson.json](./124916-desktop-dungeons-goatperson.json) |
 | Desktop Dungeons: Enhanced Edition | 51752 | [51752-desktop-dungeons-enhanced-edition.json](./51752-desktop-dungeons-enhanced-edition.json) |
 | Desktop Dungeons: Rewind | 213510 | [213510-desktop-dungeons-rewind.json](./213510-desktop-dungeons-rewind.json) |
