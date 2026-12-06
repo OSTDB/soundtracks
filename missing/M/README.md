@@ -1652,7 +1652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magical Battle Arena Next | 144729 | [144729-magical-battle-arena-next.json](./144729-magical-battle-arena-next.json) |
 | Magical Battle Arena: Complete Form | 61320 | [61320-magical-battle-arena-complete-form.json](./61320-magical-battle-arena-complete-form.json) |
 | Magical Battle Cry | 169901 | [169901-magical-battle-cry.json](./169901-magical-battle-cry.json) |
-| Magical Battle Festa | 17218 | [17218-magical-battle-festa.json](./17218-magical-battle-festa.json) |
 | Magical Beat | 52549 | [52549-magical-beat.json](./52549-magical-beat.json) |
 | Magical Blaster | 151741 | [151741-magical-blaster.json](./151741-magical-blaster.json) |
 | Magical Blush | 378222 | [378222-magical-blush.json](./378222-magical-blush.json) |
