@@ -308,7 +308,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zalozhnik | 367007 | [367007-zalozhnik.json](./367007-zalozhnik.json) |
 | Zamakan | 253483 | [253483-zamakan.json](./253483-zamakan.json) |
 | Zamarian | 33860 | [33860-zamarian.json](./33860-zamarian.json) |
-| Zamb! Biomutant Extermination | 9299 | [9299-zamb-biomutant-extermination.json](./9299-zamb-biomutant-extermination.json) |
 | Zamb! Redux | 101181 | [101181-zamb-redux.json](./101181-zamb-redux.json) |
 | Zamba y San Martín | 83338 | [83338-zamba-y-san-martin.json](./83338-zamba-y-san-martin.json) |
 | Zambi 2 Kil | 55598 | [55598-zambi-2-kil.json](./55598-zambi-2-kil.json) |
@@ -1499,7 +1498,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ziria | 106091 | [106091-ziria.json](./106091-ziria.json) |
 | Ziriax | 80305 | [80305-ziriax.json](./80305-ziriax.json) |
 | Zirkus-Simulator 2013 | 52781 | [52781-zirkus-simulator-2013.json](./52781-zirkus-simulator-2013.json) |
-| Ziro | 9298 | [9298-ziro.json](./9298-ziro.json) |
 | Zirquitz | 333803 | [333803-zirquitz.json](./333803-zirquitz.json) |
 | Zitifono | 362715 | [362715-zitifono.json](./362715-zitifono.json) |
 | Zitrax | 106305 | [106305-zitrax.json](./106305-zitrax.json) |
@@ -2019,7 +2017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie jokers 2 | 243877 | [243877-zombie-jokers-2.json](./243877-zombie-jokers-2.json) |
 | Zombie Kill | 28591 | [28591-zombie-kill.json](./28591-zombie-kill.json) |
 | Zombie Kill | 373670 | [373670-zombie-kill.json](./373670-zombie-kill.json) |
-| Zombie Kill of the Week: Reborn | 9307 | [9307-zombie-kill-of-the-week-reborn.json](./9307-zombie-kill-of-the-week-reborn.json) |
 | Zombie Killer | 181776 | [181776-zombie-killer.json](./181776-zombie-killer.json) |
 | Zombie Killer | 213816 | [213816-zombie-killer.json](./213816-zombie-killer.json) |
 | Zombie Killer | 301636 | [301636-zombie-killer.json](./301636-zombie-killer.json) |
@@ -2707,7 +2704,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zool: Ninja of the Nth Dimension | 2547 | [2547-zool-ninja-of-the-nth-dimension.json](./2547-zool-ninja-of-the-nth-dimension.json) |
 | Zoolax Nights: Evil Clowns | 69356 | [69356-zoolax-nights-evil-clowns.json](./69356-zoolax-nights-evil-clowns.json) |
 | Zoological Era | 110546 | [110546-zoological-era.json](./110546-zoological-era.json) |
-| Zooloretto | 9292 | [9292-zooloretto.json](./9292-zooloretto.json) |
 | Zoolovelogy | 236504 | [236504-zoolovelogy.json](./236504-zoolovelogy.json) |
 | Zoom | 356025 | [356025-zoom.json](./356025-zoom.json) |
 | Zoom | 80351 | [80351-zoom.json](./80351-zoom.json) |
@@ -2917,7 +2913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba Blitz | 214661 | [214661-zumba-blitz.json](./214661-zumba-blitz.json) |
 | Zumba Fitness | 3705 | [3705-zumba-fitness.json](./3705-zumba-fitness.json) |
 | Zumba Fitness 2 | 5306 | [5306-zumba-fitness-2.json](./5306-zumba-fitness-2.json) |
-| Zumba Fitness Core | 5307 | [5307-zumba-fitness-core.json](./5307-zumba-fitness-core.json) |
 | Zumba Fitness Party | 421399 | [421399-zumba-fitness-party.json](./421399-zumba-fitness-party.json) |
 | Zumba Fitness Rush | 47389 | [47389-zumba-fitness-rush.json](./47389-zumba-fitness-rush.json) |
 | Zumba Fitness World Party | 5308 | [5308-zumba-fitness-world-party.json](./5308-zumba-fitness-world-party.json) |
