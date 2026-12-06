@@ -2122,6 +2122,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Understanding, the Game | 155758 | [155758-understanding-the-game.json](./155758-understanding-the-game.json) |
 | Understar | 423669 | [423669-understar.json](./423669-understar.json) |
 | Understeel | 382204 | [382204-understeel.json](./382204-understeel.json) |
+| Understory | 433058 | [433058-understory.json](./433058-understory.json) |
 | Underswap: Distrust the Game 2 | 331930 | [331930-underswap-distrust-the-game-2.json](./331930-underswap-distrust-the-game-2.json) |
 | Underswap: Echoed | 329656 | [329656-underswap-echoed.json](./329656-underswap-echoed.json) |
 | Underswap: Nuts in Bolts Don't Actually | 183991 | [183991-underswap-nuts-in-bolts-dont-actually.json](./183991-underswap-nuts-in-bolts-dont-actually.json) |
