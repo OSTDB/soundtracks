@@ -2326,7 +2326,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardhat Wombat | 244511 | [244511-hardhat-wombat.json](./244511-hardhat-wombat.json) |
 | Hardkill System | 370926 | [370926-hardkill-system.json](./370926-hardkill-system.json) |
 | Hardknock Nights Live | 130432 | [130432-hardknock-nights-live.json](./130432-hardknock-nights-live.json) |
-| Hardland | 9549 | [9549-hardland.json](./9549-hardland.json) |
 | HardLander | 95327 | [95327-hardlander.json](./95327-hardlander.json) |
 | Hardlight | 138829 | [138829-hardlight.json](./138829-hardlight.json) |
 | Hardline | 94221 | [94221-hardline.json](./94221-hardline.json) |
@@ -4492,7 +4491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hegemony III: Isle of Giants | 142896 | [142896-hegemony-iii-isle-of-giants.json](./142896-hegemony-iii-isle-of-giants.json) |
 | Hegemony III: The Eagle King | 142895 | [142895-hegemony-iii-the-eagle-king.json](./142895-hegemony-iii-the-eagle-king.json) |
 | Hegemony Rome: Rise of Caesar | 54099 | [54099-hegemony-rome-rise-of-caesar.json](./54099-hegemony-rome-rise-of-caesar.json) |
-| Hegemony Rome: The Rise of Caesar | 10406 | [10406-hegemony-rome-the-rise-of-caesar.json](./10406-hegemony-rome-the-rise-of-caesar.json) |
 | Hegemony Rome: The Rise of Caesar - Bannermen Pack | 265250 | [265250-hegemony-rome-the-rise-of-caesar-bannermen-pack.json](./265250-hegemony-rome-the-rise-of-caesar-bannermen-pack.json) |
 | Hegemony: Philip of Macedon | 11523 | [11523-hegemony-philip-of-macedon.json](./11523-hegemony-philip-of-macedon.json) |
 | Heggo | 356022 | [356022-heggo.json](./356022-heggo.json) |
@@ -4690,7 +4688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helicopter Sim - Hellfire Squadron | 88439 | [88439-helicopter-sim-hellfire-squadron.json](./88439-helicopter-sim-hellfire-squadron.json) |
 | Helicopter Sim Pro Hellfire | 101537 | [101537-helicopter-sim-pro-hellfire.json](./101537-helicopter-sim-pro-hellfire.json) |
 | Helicopter Simulator | 158621 | [158621-helicopter-simulator.json](./158621-helicopter-simulator.json) |
-| Helicopter Simulator 2014: Search and Rescue | 10407 | [10407-helicopter-simulator-2014-search-and-rescue.json](./10407-helicopter-simulator-2014-search-and-rescue.json) |
 | Helicopter Simulator 2015 | 95914 | [95914-helicopter-simulator-2015.json](./95914-helicopter-simulator-2015.json) |
 | Helicopter Simulator 2017 Premium | 87538 | [87538-helicopter-simulator-2017-premium.json](./87538-helicopter-simulator-2017-premium.json) |
 | Helicopter Simulator 2021 | 175003 | [175003-helicopter-simulator-2021.json](./175003-helicopter-simulator-2021.json) |
@@ -7832,7 +7829,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexuma | 265422 | [265422-hexuma.json](./265422-hexuma.json) |
 | Hexuma: Das Auge des Kal | 84271 | [84271-hexuma-das-auge-des-kal.json](./84271-hexuma-das-auge-des-kal.json) |
 | Hexurb | 158858 | [158858-hexurb.json](./158858-hexurb.json) |
-| Hexus | 10410 | [10410-hexus.json](./10410-hexus.json) |
 | Hexvade | 75903 | [75903-hexvade.json](./75903-hexvade.json) |
 | Hexwell | 418573 | [418573-hexwell.json](./418573-hexwell.json) |
 | HexWind | 365690 | [365690-hexwind.json](./365690-hexwind.json) |
@@ -8940,7 +8936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Stakes on the Vegas Strip: Poker Edition | 52236 | [52236-high-stakes-on-the-vegas-strip-poker-edition.json](./52236-high-stakes-on-the-vegas-strip-poker-edition.json) |
 | High Stakes: Texas Hold'Em | 67219 | [67219-high-stakes-texas-holdem.json](./67219-high-stakes-texas-holdem.json) |
 | High Steel | 12610 | [12610-high-steel.json](./12610-high-steel.json) |
-| High Strangeness | 10093 | [10093-high-strangeness.json](./10093-high-strangeness.json) |
 | High Strategy: Oradros | 258154 | [258154-high-strategy-oradros.json](./258154-high-strategy-oradros.json) |
 | High Strategy: Urukon | 132585 | [132585-high-strategy-urukon.json](./132585-high-strategy-urukon.json) |
 | High Tail Hall | 130045 | [130045-high-tail-hall.json](./130045-high-tail-hall.json) |
@@ -9643,7 +9638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Historiker | 424897 | [424897-historiker.json](./424897-historiker.json) |
 | Historion: Babylons Fluch | 418224 | [418224-historion-babylons-fluch.json](./418224-historion-babylons-fluch.json) |
 | History 2048 | 115749 | [115749-history-2048.json](./115749-history-2048.json) |
-| History Civil War: Secret Missions | 7010 | [7010-history-civil-war-secret-missions.json](./7010-history-civil-war-secret-missions.json) |
 | History in Letters - The Eternal Alchemist | 36226 | [36226-history-in-letters-the-eternal-alchemist.json](./36226-history-in-letters-the-eternal-alchemist.json) |
 | History Lesson | 139388 | [139388-history-lesson.json](./139388-history-lesson.json) |
 | History Mosaics: Ancient Greece | 415879 | [415879-history-mosaics-ancient-greece.json](./415879-history-mosaics-ancient-greece.json) |
@@ -10142,7 +10136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hogwarts Legacy: Digital Deluxe Edition | 214440 | [214440-hogwarts-legacy-digital-deluxe-edition.json](./214440-hogwarts-legacy-digital-deluxe-edition.json) |
 | Hogwarts Legacy: Onyx Hippogriff Mount | 304809 | [304809-hogwarts-legacy-onyx-hippogriff-mount.json](./304809-hogwarts-legacy-onyx-hippogriff-mount.json) |
 | Hogwash | 125386 | [125386-hogwash.json](./125386-hogwash.json) |
-| Hogworld: Gnart's Adventure | 7203 | [7203-hogworld-gnarts-adventure.json](./7203-hogworld-gnarts-adventure.json) |
 | Hohenheim: Skywards | 220430 | [220430-hohenheim-skywards.json](./220430-hohenheim-skywards.json) |
 | Hoi | 79765 | [79765-hoi.json](./79765-hoi.json) |
 | Hoi An Heritage | 214705 | [214705-hoi-an-heritage.json](./214705-hoi-an-heritage.json) |
@@ -10967,7 +10960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hometown Poker Hero | 54085 | [54085-hometown-poker-hero.json](./54085-hometown-poker-hero.json) |
 | Hometown Poker Hero: Platinum Edition | 177105 | [177105-hometown-poker-hero-platinum-edition.json](./177105-hometown-poker-hero-platinum-edition.json) |
 | Hometown Store | 385637 | [385637-hometown-store.json](./385637-hometown-store.json) |
-| Hometown Story | 6808 | [6808-hometown-story.json](./6808-hometown-story.json) |
 | Hometown U.S.A. | 73912 | [73912-hometown-u-s-a.json](./73912-hometown-u-s-a.json) |
 | Hometown War | 140833 | [140833-hometown-war.json](./140833-hometown-war.json) |
 | Homeward | 188126 | [188126-homeward.json](./188126-homeward.json) |
