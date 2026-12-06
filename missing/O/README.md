@@ -614,6 +614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Octave | 180675 | [180675-octave.json](./180675-octave.json) |
 | Octave | 30991 | [30991-octave.json](./30991-octave.json) |
 | Octave Bar Clock | 65066 | [65066-octave-bar-clock.json](./65066-octave-bar-clock.json) |
+| Octavia in the Underworld's Cello | 419342 | [419342-octavia-in-the-underworlds-cello.json](./419342-octavia-in-the-underworlds-cello.json) |
 | Octavian | 169153 | [169153-octavian.json](./169153-octavian.json) |
 | Octavio Camacho | 247537 | [247537-octavio-camacho.json](./247537-octavio-camacho.json) |
 | Octbuster: Video Rental Store Cleanup | 414500 | [414500-octbuster-video-rental-store-cleanup.json](./414500-octbuster-video-rental-store-cleanup.json) |
@@ -2622,7 +2623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Hundred and Eighty | 73928 | [73928-one-hundred-and-eighty.json](./73928-one-hundred-and-eighty.json) |
 | One Hundred Courage | 133509 | [133509-one-hundred-courage.json](./133509-one-hundred-courage.json) |
 | One Hundred Times Me | 114818 | [114818-one-hundred-times-me.json](./114818-one-hundred-times-me.json) |
-| One Hundred Ways | 13218 | [13218-one-hundred-ways.json](./13218-one-hundred-ways.json) |
 | One Hunt | 105149 | [105149-one-hunt.json](./105149-one-hunt.json) |
 | One Iced Latte With Your Breast Milk, Please! | 296688 | [296688-one-iced-latte-with-your-breast-milk-please.json](./296688-one-iced-latte-with-your-breast-milk-please.json) |
 | One Iced Latte: Milk Song | 387052 | [387052-one-iced-latte-milk-song.json](./387052-one-iced-latte-milk-song.json) |
@@ -3901,6 +3901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Openlid | 257193 | [257193-openlid.json](./257193-openlid.json) |
 | OpenLoco | 138233 | [138233-openloco.json](./138233-openloco.json) |
 | OpenMadoola | 403283 | [403283-openmadoola.json](./403283-openmadoola.json) |
+| OpenMerc | 427074 | [427074-openmerc.json](./427074-openmerc.json) |
 | OpenMinded | 28223 | [28223-openminded.json](./28223-openminded.json) |
 | OpenMMO | 410878 | [410878-openmmo.json](./410878-openmmo.json) |
 | OpenMoHAA | 429472 | [429472-openmohaa.json](./429472-openmohaa.json) |
