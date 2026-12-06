@@ -3473,6 +3473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baseline | 295218 | [295218-baseline.json](./295218-baseline.json) |
 | Basement | 19376 | [19376-basement.json](./19376-basement.json) |
 | Basement | 348383 | [348383-basement.json](./348383-basement.json) |
+| Basement | 433075 | [433075-basement.json](./433075-basement.json) |
 | Basement | 68654 | [68654-basement.json](./68654-basement.json) |
 | Basement Breakout | 399857 | [399857-basement-breakout.json](./399857-basement-breakout.json) |
 | Basement Crawl | 19916 | [19916-basement-crawl.json](./19916-basement-crawl.json) |
@@ -5703,6 +5704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bear vs. Wolf Jigsaw Puzzle: Expansion Pack 4 | 357869 | [357869-bear-vs-wolf-jigsaw-puzzle-expansion-pack-4.json](./357869-bear-vs-wolf-jigsaw-puzzle-expansion-pack-4.json) |
 | Bear vs. Wolf Jigsaw Puzzle: Expansion Pack 5 | 357870 | [357870-bear-vs-wolf-jigsaw-puzzle-expansion-pack-5.json](./357870-bear-vs-wolf-jigsaw-puzzle-expansion-pack-5.json) |
 | Bear Warrior | 306813 | [306813-bear-warrior.json](./306813-bear-warrior.json) |
+| Bear Wars | 433062 | [433062-bear-wars.json](./433062-bear-wars.json) |
 | Bear Winter | 60170 | [60170-bear-winter.json](./60170-bear-winter.json) |
 | Bear With Me | 22397 | [22397-bear-with-me.json](./22397-bear-with-me.json) |
 | Bear With Me: Collector's Edition | 84023 | [84023-bear-with-me-collectors-edition.json](./84023-bear-with-me-collectors-edition.json) |
@@ -13624,6 +13626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BMP Puzzle | 217997 | [217997-bmp-puzzle.json](./217997-bmp-puzzle.json) |
 | BMPES | 319899 | [319899-bmpes.json](./319899-bmpes.json) |
 | BMW M3 Challenge | 27466 | [27466-bmw-m3-challenge.json](./27466-bmw-m3-challenge.json) |
+| BMW X3 Adventure | 433083 | [433083-bmw-x3-adventure.json](./433083-bmw-x3-adventure.json) |
 | BMX Air Master | 40588 | [40588-bmx-air-master.json](./40588-bmx-air-master.json) |
 | BMX Backflip King | 255173 | [255173-bmx-backflip-king.json](./255173-bmx-backflip-king.json) |
 | BMX Bastards | 273834 | [273834-bmx-bastards.json](./273834-bmx-bastards.json) |
@@ -20142,6 +20145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunbun Shinbunbu EX: Bunbunmaru Shinbun vs. Kakashi Nenpou | 402847 | [402847-bunbun-shinbunbu-ex-bunbunmaru-shinbun-vs-kakashi-nenpou.json](./402847-bunbun-shinbunbu-ex-bunbunmaru-shinbun-vs-kakashi-nenpou.json) |
 | Bunbun Shinbunbu: You are Newspaper! | 402707 | [402707-bunbun-shinbunbu-you-are-newspaper.json](./402707-bunbun-shinbunbu-you-are-newspaper.json) |
 | Bunbun Tower | 179365 | [179365-bunbun-tower.json](./179365-bunbun-tower.json) |
+| Buncărul | 432904 | [432904-buncarul.json](./432904-buncarul.json) |
 | Bunce | 189903 | [189903-bunce.json](./189903-bunce.json) |
 | Bunch of Games | 170067 | [170067-bunch-of-games.json](./170067-bunch-of-games.json) |
 | Bunch of Heroes | 23274 | [23274-bunch-of-heroes.json](./23274-bunch-of-heroes.json) |
