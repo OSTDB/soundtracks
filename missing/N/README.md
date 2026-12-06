@@ -2513,6 +2513,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nemzeti Közpénzkereső | 430041 | [430041-nemzeti-kozpenzkereso.json](./430041-nemzeti-kozpenzkereso.json) |
 | Nena | 140660 | [140660-nena.json](./140660-nena.json) |
 | Nend.io | 183231 | [183231-nend-io.json](./183231-nend-io.json) |
+| Nendo Battle | 433399 | [433399-nendo-battle.json](./433399-nendo-battle.json) |
 | Nendoroid Generation | 44485 | [44485-nendoroid-generation.json](./44485-nendoroid-generation.json) |
 | Nene Interactive Suicide | 393304 | [393304-nene-interactive-suicide.json](./393304-nene-interactive-suicide.json) |
 | Neneko Neko Hako Neko Puzzle Game | 151776 | [151776-neneko-neko-hako-neko-puzzle-game.json](./151776-neneko-neko-hako-neko-puzzle-game.json) |
