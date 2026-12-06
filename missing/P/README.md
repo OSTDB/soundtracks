@@ -5583,6 +5583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pest Quest | 178855 | [178855-pest-quest.json](./178855-pest-quest.json) |
 | Pest Quest | 426439 | [426439-pest-quest.json](./426439-pest-quest.json) |
 | Pest'Off | 396672 | [396672-pestoff.json](./396672-pestoff.json) |
+| Pestbound | 422558 | [422558-pestbound.json](./422558-pestbound.json) |
 | Pesten | 94531 | [94531-pesten.json](./94531-pesten.json) |
 | Pesterminator: The Western Exterminator | 48080 | [48080-pesterminator-the-western-exterminator.json](./48080-pesterminator-the-western-exterminator.json) |
 | Pesterquest | 122062 | [122062-pesterquest.json](./122062-pesterquest.json) |
@@ -6772,6 +6773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Physics: Optics Table | 151349 | [151349-physics-optics-table.json](./151349-physics-optics-table.json) |
 | Physics! Fun | 297236 | [297236-physics-fun.json](./297236-physics-fun.json) |
 | PhysicsN | 74941 | [74941-physicsn.json](./74941-physicsn.json) |
+| Physicus: Die Rückkehr | 418221 | [418221-physicus-die-ruckkehr.json](./418221-physicus-die-ruckkehr.json) |
 | Physicus: Save the World with Science! | 79825 | [79825-physicus-save-the-world-with-science.json](./79825-physicus-save-the-world-with-science.json) |
 | Physint | 285050 | [285050-physint.json](./285050-physint.json) |
 | Physio | 386960 | [386960-physio.json](./386960-physio.json) |
@@ -9192,7 +9194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Box: Zombie Revolution | 102457 | [102457-pixel-box-zombie-revolution.json](./102457-pixel-box-zombie-revolution.json) |
 | Pixel Boy | 62783 | [62783-pixel-boy.json](./62783-pixel-boy.json) |
 | Pixel Boy 2: The Castle Revenge | 315090 | [315090-pixel-boy-2-the-castle-revenge.json](./315090-pixel-boy-2-the-castle-revenge.json) |
-| Pixel Boy and the Ever Expanding Dungeon | 16836 | [16836-pixel-boy-and-the-ever-expanding-dungeon.json](./16836-pixel-boy-and-the-ever-expanding-dungeon.json) |
 | Pixel Boy: Lost in the Castle | 231250 | [231250-pixel-boy-lost-in-the-castle.json](./231250-pixel-boy-lost-in-the-castle.json) |
 | Pixel Boy: The Legend of Tain | 219674 | [219674-pixel-boy-the-legend-of-tain.json](./219674-pixel-boy-the-legend-of-tain.json) |
 | Pixel Brave | 396944 | [396944-pixel-brave.json](./396944-pixel-brave.json) |
@@ -10640,7 +10641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Nine | 113694 | [113694-planet-nine.json](./113694-planet-nine.json) |
 | Planet Nine | 417290 | [417290-planet-nine.json](./417290-planet-nine.json) |
 | Planet No More | 422218 | [422218-planet-no-more.json](./422218-planet-no-more.json) |
-| Planet Nomads | 11350 | [11350-planet-nomads.json](./11350-planet-nomads.json) |
 | Planet of a Poisoned Past | 141750 | [141750-planet-of-a-poisoned-past.json](./141750-planet-of-a-poisoned-past.json) |
 | Planet of Blood Thirsty Santa | 125261 | [125261-planet-of-blood-thirsty-santa.json](./125261-planet-of-blood-thirsty-santa.json) |
 | Planet of Carrots | 311254 | [311254-planet-of-carrots.json](./311254-planet-of-carrots.json) |
@@ -10816,7 +10816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planetiny | 351168 | [351168-planetiny.json](./351168-planetiny.json) |
 | Planetka | 292972 | [292972-planetka.json](./292972-planetka.json) |
 | Planetkillerz: Death of a world in five acts. | 188429 | [188429-planetkillerz-death-of-a-world-in-five-acts.json](./188429-planetkillerz-death-of-a-world-in-five-acts.json) |
-| Planetoid | 13747 | [13747-planetoid.json](./13747-planetoid.json) |
 | Planetoid | 330907 | [330907-planetoid.json](./330907-planetoid.json) |
 | Planetoid Evasion | 310141 | [310141-planetoid-evasion.json](./310141-planetoid-evasion.json) |
 | Planetoidas | 178630 | [178630-planetoidas.json](./178630-planetoidas.json) |
@@ -11352,7 +11351,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Playing God | 319817 | [319817-playing-god.json](./319817-playing-god.json) |
 | Playing God VR | 179923 | [179923-playing-god-vr.json](./179923-playing-god-vr.json) |
 | Playing History - The Plague | 34628 | [34628-playing-history-the-plague.json](./34628-playing-history-the-plague.json) |
-| Playing History 2 - Slave Trade | 12073 | [12073-playing-history-2-slave-trade.json](./12073-playing-history-2-slave-trade.json) |
 | Playing History 3 - Vikings | 35290 | [35290-playing-history-3-vikings.json](./35290-playing-history-3-vikings.json) |
 | Playing History: Vikings | 12074 | [12074-playing-history-vikings.json](./12074-playing-history-vikings.json) |
 | Playing House | 335262 | [335262-playing-house.json](./335262-playing-house.json) |
@@ -12016,6 +12014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Monsters Advanced Generation: Minna de Pico Pokémon Waiwai Battle! | 63048 | [63048-pocket-monsters-advanced-generation-minna-de-pico-pokemon-waiwai-battle.json](./63048-pocket-monsters-advanced-generation-minna-de-pico-pokemon-waiwai-battle.json) |
 | Pocket Monsters Advanced Generation: Pokémon Suuji Battle!! | 181505 | [181505-pocket-monsters-advanced-generation-pokemon-suuji-battle.json](./181505-pocket-monsters-advanced-generation-pokemon-suuji-battle.json) |
 | Pocket Monsters Best Wishes!: Chinou Ikusei - Pokémon Daiundoukai | 181507 | [181507-pocket-monsters-best-wishes-chinou-ikusei-pokemon-daiundoukai.json](./181507-pocket-monsters-best-wishes-chinou-ikusei-pokemon-daiundoukai.json) |
+| Pocket Monsters Blue Version | 424846 | [424846-pocket-monsters-blue-version.json](./424846-pocket-monsters-blue-version.json) |
 | Pocket Monsters Diamond & Pearl: Pokémon wo Sagase! Meiro de Daibouken! | 125325 | [125325-pocket-monsters-diamond-and-pearl-pokemon-wo-sagase-meiro-de-daibouken.json](./125325-pocket-monsters-diamond-and-pearl-pokemon-wo-sagase-meiro-de-daibouken.json) |
 | Pocket Monsters RPG | 130335 | [130335-pocket-monsters-rpg.json](./130335-pocket-monsters-rpg.json) |
 | Pocket Monsters Stadium | 47734 | [47734-pocket-monsters-stadium.json](./47734-pocket-monsters-stadium.json) |
@@ -12971,6 +12970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Hidden Place | 308100 | [308100-pokemon-hidden-place.json](./308100-pokemon-hidden-place.json) |
 | Pokémon Hoenn's Last Wish | 396514 | [396514-pokemon-hoenns-last-wish.json](./396514-pokemon-hoenns-last-wish.json) |
 | Pokémon Home | 141960 | [141960-pokemon-home.json](./141960-pokemon-home.json) |
+| Pokémon Homestead | 419244 | [419244-pokemon-homestead.json](./419244-pokemon-homestead.json) |
 | Pokémon Hyper Emerald | 397757 | [397757-pokemon-hyper-emerald.json](./397757-pokemon-hyper-emerald.json) |
 | Pokémon I Choose You Challenge | 198863 | [198863-pokemon-i-choose-you-challenge.json](./198863-pokemon-i-choose-you-challenge.json) |
 | Pokémon Iberia | 145370 | [145370-pokemon-iberia.json](./145370-pokemon-iberia.json) |
@@ -12981,6 +12981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Infinite Heardle | 283399 | [283399-pokemon-infinite-heardle.json](./283399-pokemon-infinite-heardle.json) |
 | Pokémon Infinity | 186130 | [186130-pokemon-infinity.json](./186130-pokemon-infinity.json) |
 | Pokémon Insurgence | 18989 | [18989-pokemon-insurgence.json](./18989-pokemon-insurgence.json) |
+| Pokémon Investigations: Turnabout at Sea | 419246 | [419246-pokemon-investigations-turnabout-at-sea.json](./419246-pokemon-investigations-turnabout-at-sea.json) |
 | Pokémon Island | 202405 | [202405-pokemon-island.json](./202405-pokemon-island.json) |
 | Pokémon Island | 324004 | [324004-pokemon-island.json](./324004-pokemon-island.json) |
 | Pokémon Jade | 163100 | [163100-pokemon-jade.json](./163100-pokemon-jade.json) |
@@ -17157,8 +17158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prison Trade | 432771 | [432771-prison-trade.json](./432771-prison-trade.json) |
 | Prison Tycoon | 14880 | [14880-prison-tycoon.json](./14880-prison-tycoon.json) |
 | Prison Tycoon 2: Maximum Security | 14881 | [14881-prison-tycoon-2-maximum-security.json](./14881-prison-tycoon-2-maximum-security.json) |
-| Prison Tycoon 4: Supermax | 14882 | [14882-prison-tycoon-4-supermax.json](./14882-prison-tycoon-4-supermax.json) |
-| Prison Tycoon: Alcatraz | 14883 | [14883-prison-tycoon-alcatraz.json](./14883-prison-tycoon-alcatraz.json) |
 | Prison Tycoon: Under New Management | 152405 | [152405-prison-tycoon-under-new-management.json](./152405-prison-tycoon-under-new-management.json) |
 | Prison Tycoon: Under New Management - Bundle 1 | 214680 | [214680-prison-tycoon-under-new-management-bundle-1.json](./214680-prison-tycoon-under-new-management-bundle-1.json) |
 | Prison Tycoon: Under New Management - Maximum Security | 195848 | [195848-prison-tycoon-under-new-management-maximum-security.json](./195848-prison-tycoon-under-new-management-maximum-security.json) |
@@ -17609,7 +17608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro-Logic Mah-Jong Hai-Shin | 290976 | [290976-pro-logic-mah-jong-hai-shin.json](./290976-pro-logic-mah-jong-hai-shin.json) |
 | Pro-Mahjong Kiwame Next | 97873 | [97873-pro-mahjong-kiwame-next.json](./97873-pro-mahjong-kiwame-next.json) |
 | Pro-Putt Domo | 68059 | [68059-pro-putt-domo.json](./68059-pro-putt-domo.json) |
-| Probability 0 | 16739 | [16739-probability-0.json](./16739-probability-0.json) |
 | Probability King | 403962 | [403962-probability-king.json](./403962-probability-king.json) |
 | Probability Race | 157327 | [157327-probability-race.json](./157327-probability-race.json) |
 | Probable | 268687 | [268687-probable.json](./268687-probable.json) |
@@ -17666,7 +17664,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ProcrastiTyper | 202805 | [202805-procrastityper.json](./202805-procrastityper.json) |
 | Procuring Estrogen for Your Toxic Slime Girlfriend | 397074 | [397074-procuring-estrogen-for-your-toxic-slime-girlfriend.json](./397074-procuring-estrogen-for-your-toxic-slime-girlfriend.json) |
 | ProcW | 364734 | [364734-procw.json](./364734-procw.json) |
-| Procyon | 16884 | [16884-procyon.json](./16884-procyon.json) |
 | Procyon | 218130 | [218130-procyon.json](./218130-procyon.json) |
 | Prodeus | 112613 | [112613-prodeus.json](./112613-prodeus.json) |
 | Prodeus: The Elder Veil | 276509 | [276509-prodeus-the-elder-veil.json](./276509-prodeus-the-elder-veil.json) |
@@ -17748,7 +17745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Professor Crackbrain: And the Awakening of the Weredog | 170308 | [170308-professor-crackbrain-and-the-awakening-of-the-weredog.json](./170308-professor-crackbrain-and-the-awakening-of-the-weredog.json) |
 | Professor Doctor Jetpack | 301268 | [301268-professor-doctor-jetpack.json](./301268-professor-doctor-jetpack.json) |
 | Professor Fizzwizzle | 78943 | [78943-professor-fizzwizzle.json](./78943-professor-fizzwizzle.json) |
-| Professor Fizzwizzle and the Molten Mystery | 16175 | [16175-professor-fizzwizzle-and-the-molten-mystery.json](./16175-professor-fizzwizzle-and-the-molten-mystery.json) |
 | Professor Fuji's Kakuro | 209877 | [209877-professor-fujis-kakuro.json](./209877-professor-fujis-kakuro.json) |
 | Professor Fuji's Sudoku | 209876 | [209876-professor-fujis-sudoku.json](./209876-professor-fujis-sudoku.json) |
 | Professor Fuji's Sudoku Deluxe | 209875 | [209875-professor-fujis-sudoku-deluxe.json](./209875-professor-fujis-sudoku-deluxe.json) |
