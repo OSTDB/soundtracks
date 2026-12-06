@@ -3140,7 +3140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Scheherazade: Golden Empire | 214886 | [214886-legend-of-scheherazade-golden-empire.json](./214886-legend-of-scheherazade-golden-empire.json) |
 | Legend of Serigel | 180648 | [180648-legend-of-serigel.json](./180648-legend-of-serigel.json) |
 | Legend of Shadow | 403147 | [403147-legend-of-shadow.json](./403147-legend-of-shadow.json) |
-| Legend of Shawy Cat: Mafia Prepack | 433011 | [433011-legend-of-shawy-cat-mafia-prepack.json](./433011-legend-of-shawy-cat-mafia-prepack.json) |
 | Legend of Silkroad | 23625 | [23625-legend-of-silkroad.json](./23625-legend-of-silkroad.json) |
 | Legend of Slime: Idle RPG | 237529 | [237529-legend-of-slime-idle-rpg.json](./237529-legend-of-slime-idle-rpg.json) |
 | Legend of Snake | 215645 | [215645-legend-of-snake.json](./215645-legend-of-snake.json) |
@@ -4663,7 +4662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letris 4 | 233103 | [233103-letris-4.json](./233103-letris-4.json) |
 | Letris Power: Word puzzle game | 89239 | [89239-letris-power-word-puzzle-game.json](./89239-letris-power-word-puzzle-game.json) |
 | Letroso | 344678 | [344678-letroso.json](./344678-letroso.json) |
-| Lets Bail | 433010 | [433010-lets-bail.json](./433010-lets-bail.json) |
 | Lets call my game slippery!suberu | 391925 | [391925-lets-call-my-game-slippery-suberu.json](./391925-lets-call-my-game-slippery-suberu.json) |
 | Lets Castle | 317559 | [317559-lets-castle.json](./317559-lets-castle.json) |
 | Lets fall | 103022 | [103022-lets-fall.json](./103022-lets-fall.json) |
@@ -4773,7 +4771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letux Game | 199469 | [199469-letux-game.json](./199469-letux-game.json) |
 | Letzte Worte VR | 111587 | [111587-letzte-worte-vr.json](./111587-letzte-worte-vr.json) |
 | Leucanthemum Eyes | 322889 | [322889-leucanthemum-eyes.json](./322889-leucanthemum-eyes.json) |
-| Leucanthemum Eyes: Reprise | 433143 | [433143-leucanthemum-eyes-reprise.json](./433143-leucanthemum-eyes-reprise.json) |
 | Leucistic Wyvern | 266657 | [266657-leucistic-wyvern.json](./266657-leucistic-wyvern.json) |
 | LeukoBlast! | 179295 | [179295-leukoblast.json](./179295-leukoblast.json) |
 | Levaluhta | 155380 | [155380-levaluhta.json](./155380-levaluhta.json) |
@@ -11515,6 +11512,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunch-Out 3: Waste Disposal 20XX | 371531 | [371531-lunch-out-3-waste-disposal-20xx.json](./371531-lunch-out-3-waste-disposal-20xx.json) |
 | Lunchbreak Tactics | 370349 | [370349-lunchbreak-tactics.json](./370349-lunchbreak-tactics.json) |
 | Lunchtime at Lilly's | 229266 | [229266-lunchtime-at-lillys.json](./229266-lunchtime-at-lillys.json) |
+| Lunchtime Cozy Create and Cooking | 431905 | [431905-lunchtime-cozy-create-and-cooking.json](./431905-lunchtime-cozy-create-and-cooking.json) |
 | Lunchtime of the Damned | 70838 | [70838-lunchtime-of-the-damned.json](./70838-lunchtime-of-the-damned.json) |
 | Lunchy | 320401 | [320401-lunchy.json](./320401-lunchy.json) |
 | Lunebug | 361916 | [361916-lunebug.json](./361916-lunebug.json) |
