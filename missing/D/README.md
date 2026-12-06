@@ -4924,7 +4924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadrop | 210684 | [210684-deadrop.json](./210684-deadrop.json) |
 | Deads On The Road: Shoot Zombie Hunting 2024 | 319784 | [319784-deads-on-the-road-shoot-zombie-hunting-2024.json](./319784-deads-on-the-road-shoot-zombie-hunting-2024.json) |
 | DeadShare | 429963 | [429963-deadshare.json](./429963-deadshare.json) |
-| Deadshift | 433015 | [433015-deadshift.json](./433015-deadshift.json) |
 | Deadship Protocol | 414086 | [414086-deadship-protocol.json](./414086-deadship-protocol.json) |
 | DeadShore | 356641 | [356641-deadshore.json](./356641-deadshore.json) |
 | Deadshot | 215784 | [215784-deadshot.json](./215784-deadshot.json) |
@@ -8466,7 +8465,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desk Deck Heroes | 303472 | [303472-desk-deck-heroes.json](./303472-desk-deck-heroes.json) |
 | Desk Dino | 387591 | [387591-desk-dino.json](./387591-desk-dino.json) |
 | Desk Garden | 346817 | [346817-desk-garden.json](./346817-desk-garden.json) |
-| Desk Hive | 433089 | [433089-desk-hive.json](./433089-desk-hive.json) |
 | Desk of Desires: VR Office Sex | 275755 | [275755-desk-of-desires-vr-office-sex.json](./275755-desk-of-desires-vr-office-sex.json) |
 | Desk Paws | 348883 | [348883-desk-paws.json](./348883-desk-paws.json) |
 | Desk Rumble | 425173 | [425173-desk-rumble.json](./425173-desk-rumble.json) |
@@ -10504,7 +10502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig to Escape: Obby | 393059 | [393059-dig-to-escape-obby.json](./393059-dig-to-escape-obby.json) |
 | Dig to the Stars | 113408 | [113408-dig-to-the-stars.json](./113408-dig-to-the-stars.json) |
 | Dig Too Deep | 402553 | [402553-dig-too-deep.json](./402553-dig-too-deep.json) |
-| Dig Up | 433012 | [433012-dig-up.json](./433012-dig-up.json) |
 | Dig VR | 299295 | [299295-dig-vr.json](./299295-dig-vr.json) |
 | Dig-N-Rig | 51309 | [51309-dig-n-rig.json](./51309-dig-n-rig.json) |
 | Dig-Rock: Documentary of Youthful Sounds | 225387 | [225387-dig-rock-documentary-of-youthful-sounds.json](./225387-dig-rock-documentary-of-youthful-sounds.json) |
@@ -12529,7 +12526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dispatch: Episode 7 - Retrospective | 376963 | [376963-dispatch-episode-7-retrospective.json](./376963-dispatch-episode-7-retrospective.json) |
 | Dispatch: Episode 8 - Synergy | 376964 | [376964-dispatch-episode-8-synergy.json](./376964-dispatch-episode-8-synergy.json) |
 | Dispatch: HR Violations Pack | 417758 | [417758-dispatch-hr-violations-pack.json](./417758-dispatch-hr-violations-pack.json) |
-| Dispatch: Season 2 | 433018 | [433018-dispatch-season-2.json](./433018-dispatch-season-2.json) |
 | Dispatched | 415504 | [415504-dispatched.json](./415504-dispatched.json) |
 | Dispatcher | 11348 | [11348-dispatcher.json](./11348-dispatcher.json) |
 | Dispatches 1940 | 422756 | [422756-dispatches-1940.json](./422756-dispatches-1940.json) |
@@ -12903,7 +12899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divinest Light | 151409 | [151409-divinest-light.json](./151409-divinest-light.json) |
 | Diving Bell | 184722 | [184722-diving-bell.json](./184722-diving-bell.json) |
 | Diving City | 142184 | [142184-diving-city.json](./142184-diving-city.json) |
-| Diving Club | 432972 | [432972-diving-club.json](./432972-diving-club.json) |
 | Diving Corsola | 71567 | [71567-diving-corsola.json](./71567-diving-corsola.json) |
 | Diving Disorder | 157567 | [157567-diving-disorder.json](./157567-diving-disorder.json) |
 | Diving Focus | 348368 | [348368-diving-focus.json](./348368-diving-focus.json) |
