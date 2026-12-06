@@ -2275,6 +2275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victory Wings: Zero Pilot Series | 59351 | [59351-victory-wings-zero-pilot-series.json](./59351-victory-wings-zero-pilot-series.json) |
 | Victory Zone: Real Pachinko Simulator | 255086 | [255086-victory-zone-real-pachinko-simulator.json](./255086-victory-zone-real-pachinko-simulator.json) |
 | Victory: The Age of Racing | 16850 | [16850-victory-the-age-of-racing.json](./16850-victory-the-age-of-racing.json) |
+| Victris Arena | 431231 | [431231-victris-arena.json](./431231-victris-arena.json) |
 | Vid Grid | 71297 | [71297-vid-grid.json](./71297-vid-grid.json) |
 | Vida | 327710 | [327710-vida.json](./327710-vida.json) |
 | Vida | 332783 | [332783-vida.json](./332783-vida.json) |
