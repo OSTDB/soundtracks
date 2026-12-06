@@ -506,7 +506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earthshine | 345762 | [345762-earthshine.json](./345762-earthshine.json) |
 | Earthsiege 2 | 11229 | [11229-earthsiege-2.json](./11229-earthsiege-2.json) |
 | Earthtia Saga: Larthur's Legend | 242223 | [242223-earthtia-saga-larthurs-legend.json](./242223-earthtia-saga-larthurs-legend.json) |
-| Earthworm | 432986 | [432986-earthworm.json](./432986-earthworm.json) |
 | Earthworm Jim | 242349 | [242349-earthworm-jim.json](./242349-earthworm-jim.json) |
 | Earthworm Jim | 242350 | [242350-earthworm-jim.json](./242350-earthworm-jim.json) |
 | Earthworm Jim | 282759 | [282759-earthworm-jim.json](./282759-earthworm-jim.json) |
@@ -3426,7 +3425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Embergarde | 14737 | [14737-embergarde.json](./14737-embergarde.json) |
 | Emberglade | 415895 | [415895-emberglade.json](./415895-emberglade.json) |
 | Emberglass | 154983 | [154983-emberglass.json](./154983-emberglass.json) |
-| Emberhall | 433112 | [433112-emberhall.json](./433112-emberhall.json) |
 | Emberhold | 379876 | [379876-emberhold.json](./379876-emberhold.json) |
 | Emberhold | 380317 | [380317-emberhold.json](./380317-emberhold.json) |
 | Emberlight | 118207 | [118207-emberlight.json](./118207-emberlight.json) |
@@ -4459,7 +4457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Road | 98866 | [98866-endless-road.json](./98866-endless-road.json) |
 | Endless Road Runner | 289125 | [289125-endless-road-runner.json](./289125-endless-road-runner.json) |
 | Endless Robot Dash | 344403 | [344403-endless-robot-dash.json](./344403-endless-robot-dash.json) |
-| Endless Roll | 432945 | [432945-endless-roll.json](./432945-endless-roll.json) |
 | Endless RPG: Untold Tales | 265800 | [265800-endless-rpg-untold-tales.json](./265800-endless-rpg-untold-tales.json) |
 | Endless Ruin Chapter I: Toward the Endless Ruin | 200542 | [200542-endless-ruin-chapter-i-toward-the-endless-ruin.json](./200542-endless-ruin-chapter-i-toward-the-endless-ruin.json) |
 | Endless Ruin Chapter II: Hall of Spores | 228946 | [228946-endless-ruin-chapter-ii-hall-of-spores.json](./228946-endless-ruin-chapter-ii-hall-of-spores.json) |
@@ -6040,7 +6037,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Khoshima | 12994 | [12994-escape-from-khoshima.json](./12994-escape-from-khoshima.json) |
 | Escape From Kiss | 348896 | [348896-escape-from-kiss.json](./348896-escape-from-kiss.json) |
 | Escape from Kyoto House | 155271 | [155271-escape-from-kyoto-house.json](./155271-escape-from-kyoto-house.json) |
-| Escape from La Plume | 433131 | [433131-escape-from-la-plume.json](./433131-escape-from-la-plume.json) |
 | Escape from Labyrinth | 121457 | [121457-escape-from-labyrinth.json](./121457-escape-from-labyrinth.json) |
 | Escape From Lava | 343051 | [343051-escape-from-lava.json](./343051-escape-from-lava.json) |
 | Escape From Lavender Island | 235991 | [235991-escape-from-lavender-island.json](./235991-escape-from-lavender-island.json) |
@@ -6920,7 +6916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ETC: Earthquake Test Centre | 221661 | [221661-etc-earthquake-test-centre.json](./221661-etc-earthquake-test-centre.json) |
 | ETC: Earthquake Test Centre 2 | 221662 | [221662-etc-earthquake-test-centre-2.json](./221662-etc-earthquake-test-centre-2.json) |
 | Etcetera | 255000 | [255000-etcetera.json](./255000-etcetera.json) |
-| Etch | 432947 | [432947-etch.json](./432947-etch.json) |
 | Etch a Sketch | 51398 | [51398-etch-a-sketch.json](./51398-etch-a-sketch.json) |
 | Etch-a-Sketch Sand | 152037 | [152037-etch-a-sketch-sand.json](./152037-etch-a-sketch-sand.json) |
 | Etched Memories | 382765 | [382765-etched-memories.json](./382765-etched-memories.json) |
@@ -7240,7 +7235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ethernia | 371979 | [371979-ethernia.json](./371979-ethernia.json) |
 | EtherOrcs | 199204 | [199204-etherorcs.json](./199204-etherorcs.json) |
 | Etherrealm | 292248 | [292248-etherrealm.json](./292248-etherrealm.json) |
-| Etherskies | 433116 | [433116-etherskies.json](./433116-etherskies.json) |
 | Etherwind | 392387 | [392387-etherwind.json](./392387-etherwind.json) |
 | Ethics Empire | 374008 | [374008-ethics-empire.json](./374008-ethics-empire.json) |
 | Ethics: Journalist's Way | 113939 | [113939-ethics-journalists-way.json](./113939-ethics-journalists-way.json) |
@@ -8224,7 +8218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil | 34874 | [34874-evil.json](./34874-evil.json) |
 | Evil | 360492 | [360492-evil.json](./360492-evil.json) |
 | Evil Advisor Verdict | 359995 | [359995-evil-advisor-verdict.json](./359995-evil-advisor-verdict.json) |
-| Evil Among Shadows: Hollow Creek | 432963 | [432963-evil-among-shadows-hollow-creek.json](./432963-evil-among-shadows-hollow-creek.json) |
 | Evil Apples: Dirty as ____. | 86996 | [86996-evil-apples-dirty-as.json](./86996-evil-apples-dirty-as.json) |
 | Evil Awaits | 224596 | [224596-evil-awaits.json](./224596-evil-awaits.json) |
 | Evil Bane | 137711 | [137711-evil-bane.json](./137711-evil-bane.json) |
