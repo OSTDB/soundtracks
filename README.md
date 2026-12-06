@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,050" src="https://img.shields.io/badge/soundtracks-4%2C050-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,567" src="https://img.shields.io/badge/games-3%2C567-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 369,561" src="https://img.shields.io/badge/missing-369%2C561-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 369,433" src="https://img.shields.io/badge/missing-369%2C433-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/air"><img src="https://i.scdn.co/image/ab67616d0000b2730e5966a1f47096543ff65a6f" width="120" height="120" alt="" /></a><br /><sub><b>Air</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/run-or-die"><img src="https://i.scdn.co/image/ab67616d0000b27369223e45844b6b48f5c4df71" width="120" height="120" alt="" /></a><br /><sub><b>Run or Die</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sepia-tears"><img src="https://i.scdn.co/image/ab67616d0000b273e6127166db6e2a49ea82f4dd" width="120" height="120" alt="" /></a><br /><sub><b>Sepia Tears</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starlight-inception"><img src="https://i.scdn.co/image/ab67616d0000b2737e027479f8e9c3ab721c2f80" width="120" height="120" alt="" /></a><br /><sub><b>Starlight Inception</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/enemy-mind"><img src="https://i.scdn.co/image/ab67616d0000b273b4ac4214e75ca30c658b142f" width="120" height="120" alt="" /></a><br /><sub><b>Enemy Mind</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trace-vector"><img src="https://i.scdn.co/image/ab67616d0000b27359a65d84a85cffe799f6c2e8" width="120" height="120" alt="" /></a><br /><sub><b>Trace Vector</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rpg-tycoon"><img src="https://i.scdn.co/image/ab67616d0000b273d676a3721f914ae805f9a0c9" width="120" height="120" alt="" /></a><br /><sub><b>RPG Tycoon</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parcel"><img src="https://i.scdn.co/image/ab67616d0000b273f174ab63d58aa8d1b814862d" width="120" height="120" alt="" /></a><br /><sub><b>Parcel</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-collider"><img src="https://i.scdn.co/image/ab67616d0000b273e6d7c5c55684b328395ecbda" width="120" height="120" alt="" /></a><br /><sub><b>The Collider</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crystal-catacombs"><img src="https://i.scdn.co/image/ab67616d0000b273d7f542e987adf6767d44f48b" width="120" height="120" alt="" /></a><br /><sub><b>Crystal Catacombs</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hail-to-the-king-deathbat"><img src="https://i.scdn.co/image/ab67616d0000b273bb3b10ab9c78f1614a207298" width="120" height="120" alt="" /></a><br /><sub><b>Hail to the King: Deathbat</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lumini"><img src="https://i.scdn.co/image/ab67616d0000b273e8bdd5ce8c22fbbe1ceb51d7" width="120" height="120" alt="" /></a><br /><sub><b>Lumini</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-wild-eternal"><img src="https://i.scdn.co/image/ab67616d0000b273dff3f2ce1f5f90d34ad41376" width="120" height="120" alt="" /></a><br /><sub><b>The Wild Eternal</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arrow-heads"><img src="https://i.scdn.co/image/ab67616d0000b2734c91d2e828f812d4d7297e0b" width="120" height="120" alt="" /></a><br /><sub><b>Arrow Heads</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/z-exemplar"><img src="https://i.scdn.co/image/ab67616d0000b2737ce023399f3cbbc171c73eea" width="120" height="120" alt="" /></a><br /><sub><b>Z-Exemplar</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sethian"><img src="https://i.scdn.co/image/ab67616d0000b2732f3b92ace3e9e5ad9e1409d0" width="120" height="120" alt="" /></a><br /><sub><b>Sethian</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (369,561 games).
+More in **[missing/](missing/README.md)** (369,433 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,050 soundtracks &middot; last updated 2026-12-06T06:15:49.060Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,050 soundtracks &middot; last updated 2026-12-06T06:41:04.817Z</sub>
