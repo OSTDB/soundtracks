@@ -4,6 +4,7 @@
 
 | Cover | Game | Albums |
 |---|---|---|
+| <img src="https://i.scdn.co/image/ab67616d0000b273549d7ce1162401091bdfc871" width="60" /> | [Baboon!](https://ostdb.net/games/baboon) | **Baboon! (Original Soundtrack from the Video Game)** · [Spotify](https://open.spotify.com/album/29H1ZMOBxM7itr3jOxeu7c) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ff/5d/06/ff5d06e1-f8ab-c580-5cb4-45394ff834fb/SQEX-10925-1_3000x3000.jpg/600x600bb.jpg" width="60" /> | [Babylon's Fall](https://ostdb.net/games/babylons-fall) | **BABYLON'S FALL ORIGINAL SOUNDTRACK** · [Apple Music](https://music.apple.com/us/album/babylons-fall-original-soundtrack/1610985916?uo=4) · [Album](https://album.link/i/1610985916) |
 | <img src="https://i.scdn.co/image/ab67616d0000b273f7827dada5ea701853bc1df3" width="60" /> | [BackfireWall](https://ostdb.net/games/backfirewall) | **Backfirewall (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/0QJcQdc8GPPjdgPwDbQ2md) |
 | <img src="https://i.scdn.co/image/ab67616d0000b27390b835a6dca8627e8ada2bbf" width="60" /> | [Backspace Bouken](https://ostdb.net/games/backspace-bouken) | **Backspace Bouken (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/5yuvYqGi3lHu92OSwLLR4B) |
