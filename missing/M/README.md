@@ -2151,6 +2151,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mah-Jong Club Nagata-cho: Sousaisen | 48790 | [48790-mah-jong-club-nagata-cho-sousaisen.json](./48790-mah-jong-club-nagata-cho-sousaisen.json) |
 | Mah-jongg Puzzle Pai-Sen | 124787 | [124787-mah-jongg-puzzle-pai-sen.json](./124787-mah-jongg-puzzle-pai-sen.json) |
 | Mah~Jomino Deluxe | 146197 | [146197-mah-jomino-deluxe.json](./146197-mah-jomino-deluxe.json) |
+| Maharaja | 432895 | [432895-maharaja.json](./432895-maharaja.json) |
 | Maharaja | 64197 | [64197-maharaja.json](./64197-maharaja.json) |
 | Mahasona | 149100 | [149100-mahasona.json](./149100-mahasona.json) |
 | Mahiru no Ankoku | 383421 | [383421-mahiru-no-ankoku.json](./383421-mahiru-no-ankoku.json) |
@@ -7850,6 +7851,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mecharashi | 302230 | [302230-mecharashi.json](./302230-mecharashi.json) |
 | Mecharise | 297140 | [297140-mecharise.json](./297140-mecharise.json) |
 | Mechasaur vs Punchatron | 364744 | [364744-mechasaur-vs-punchatron.json](./364744-mechasaur-vs-punchatron.json) |
+| Mechasis | 433133 | [433133-mechasis.json](./433133-mechasis.json) |
 | MechAssault | 5910 | [5910-mechassault.json](./5910-mechassault.json) |
 | MechAssault 2: Lone Wolf | 5911 | [5911-mechassault-2-lone-wolf.json](./5911-mechassault-2-lone-wolf.json) |
 | MechAssault 2: Lone Wolf Limited Edition | 47315 | [47315-mechassault-2-lone-wolf-limited-edition.json](./47315-mechassault-2-lone-wolf-limited-edition.json) |
@@ -20822,6 +20824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MotorStorm: Pacific Rift - Voodoo Signature Livery | 278294 | [278294-motorstorm-pacific-rift-voodoo-signature-livery.json](./278294-motorstorm-pacific-rift-voodoo-signature-livery.json) |
 | MotorStorm: RC | 2556 | [2556-motorstorm-rc.json](./2556-motorstorm-rc.json) |
 | MotoRun | 166739 | [166739-motorun.json](./166739-motorun.json) |
+| Motorway Mayhem | 433080 | [433080-motorway-mayhem.json](./433080-motorway-mayhem.json) |
 | Motos | 21692 | [21692-motos.json](./21692-motos.json) |
 | Motos Arrangement | 229448 | [229448-motos-arrangement.json](./229448-motos-arrangement.json) |
 | Motoscafo | 376546 | [376546-motoscafo.json](./376546-motoscafo.json) |
