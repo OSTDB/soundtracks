@@ -355,6 +355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fables of the Kingdom Remastered: Collector's Edition | 425961 | [425961-fables-of-the-kingdom-remastered-collectors-edition.json](./425961-fables-of-the-kingdom-remastered-collectors-edition.json) |
 | Fables of the Kingdom V: Collector's Edition | 337250 | [337250-fables-of-the-kingdom-v-collectors-edition.json](./337250-fables-of-the-kingdom-v-collectors-edition.json) |
 | Fables of the Kingdom VI: Collector's Edition | 425962 | [425962-fables-of-the-kingdom-vi-collectors-edition.json](./425962-fables-of-the-kingdom-vi-collectors-edition.json) |
+| Fables of the Penitent Thief | 426976 | [426976-fables-of-the-penitent-thief.json](./426976-fables-of-the-penitent-thief.json) |
 | Fablewood Chronicles | 413112 | [413112-fablewood-chronicles.json](./413112-fablewood-chronicles.json) |
 | Fablia | 431245 | [431245-fablia.json](./431245-fablia.json) |
 | Fabraz Presents Vol. 1 | 241719 | [241719-fabraz-presents-vol-1.json](./241719-fabraz-presents-vol-1.json) |
@@ -592,7 +593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fading Faith | 312218 | [312218-fading-faith.json](./312218-fading-faith.json) |
 | Fading Five | 395963 | [395963-fading-five.json](./395963-fading-five.json) |
 | Fading Haven | 402260 | [402260-fading-haven.json](./402260-fading-haven.json) |
-| Fading Hearts | 16778 | [16778-fading-hearts.json](./16778-fading-hearts.json) |
 | Fading Light and Summer's Shadow | 411769 | [411769-fading-light-and-summers-shadow.json](./411769-fading-light-and-summers-shadow.json) |
 | Fading Light: Antiworld | 223425 | [223425-fading-light-antiworld.json](./223425-fading-light-antiworld.json) |
 | Fading of Zarya 7 | 46466 | [46466-fading-of-zarya-7.json](./46466-fading-of-zarya-7.json) |
@@ -3711,6 +3711,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fate Startrail | 420417 | [420417-fate-startrail.json](./420417-fate-startrail.json) |
 | Fate U.C.P | 42868 | [42868-fate-u-c-p.json](./42868-fate-u-c-p.json) |
 | Fate War | 360916 | [360916-fate-war.json](./360916-fate-war.json) |
+| Fate: A Doom Total Conversion | 418266 | [418266-fate-a-doom-total-conversion.json](./418266-fate-a-doom-total-conversion.json) |
 | Fate: Gates of Dawn | 73057 | [73057-fate-gates-of-dawn.json](./73057-fate-gates-of-dawn.json) |
 | Fate: Reawakened | 319819 | [319819-fate-reawakened.json](./319819-fate-reawakened.json) |
 | Fate: The Complete Adventure | 155231 | [155231-fate-the-complete-adventure.json](./155231-fate-the-complete-adventure.json) |
@@ -7997,7 +7998,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FitXR | 142345 | [142345-fitxr.json](./142345-fitxr.json) |
 | Fitz 2 | 243090 | [243090-fitz-2.json](./243090-fitz-2.json) |
 | Fitz Packerton | 431097 | [431097-fitz-packerton.json](./431097-fitz-packerton.json) |
-| Fitz the Fox | 12891 | [12891-fitz-the-fox.json](./12891-fitz-the-fox.json) |
 | Fitzzle Adorable Puppies | 334783 | [334783-fitzzle-adorable-puppies.json](./334783-fitzzle-adorable-puppies.json) |
 | Fitzzle Cute Kittens | 109409 | [109409-fitzzle-cute-kittens.json](./109409-fitzzle-cute-kittens.json) |
 | Fitzzle Fearless Sharks | 334811 | [334811-fitzzle-fearless-sharks.json](./334811-fitzzle-fearless-sharks.json) |
@@ -10602,7 +10602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foonda | 196172 | [196172-foonda.json](./196172-foonda.json) |
 | Foos | 356932 | [356932-foos.json](./356932-foos.json) |
 | Foosball | 95332 | [95332-foosball.json](./95332-foosball.json) |
-| Foosball - Street Edition | 17113 | [17113-foosball-street-edition.json](./17113-foosball-street-edition.json) |
 | Foosball 2012 | 52219 | [52219-foosball-2012.json](./52219-foosball-2012.json) |
 | Foosball Champ 3D | 146415 | [146415-foosball-champ-3d.json](./146415-foosball-champ-3d.json) |
 | Foosball Cup World | 237957 | [237957-foosball-cup-world.json](./237957-foosball-cup-world.json) |
@@ -11493,7 +11492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forge of the Fae | 242336 | [242336-forge-of-the-fae.json](./242336-forge-of-the-fae.json) |
 | Forge of Titans | 120223 | [120223-forge-of-titans.json](./120223-forge-of-titans.json) |
 | Forge Party | 185270 | [185270-forge-party.json](./185270-forge-party.json) |
-| Forge Quest | 16652 | [16652-forge-quest.json](./16652-forge-quest.json) |
 | Forge Shop | 404492 | [404492-forge-shop.json](./404492-forge-shop.json) |
 | Forge Simulator | 302811 | [302811-forge-simulator.json](./302811-forge-simulator.json) |
 | Forge Squad | 157748 | [157748-forge-squad.json](./157748-forge-squad.json) |
@@ -12501,6 +12499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forza Motorsport 4 | 3068 | [3068-forza-motorsport-4.json](./3068-forza-motorsport-4.json) |
 | Forza Motorsport 4: Essentials Edition | 47395 | [47395-forza-motorsport-4-essentials-edition.json](./47395-forza-motorsport-4-essentials-edition.json) |
 | Forza Motorsport 4: Limited Collector's Edition | 41600 | [41600-forza-motorsport-4-limited-collectors-edition.json](./41600-forza-motorsport-4-limited-collectors-edition.json) |
+| Forza Motorsport 4: Native PC Port | 427079 | [427079-forza-motorsport-4-native-pc-port.json](./427079-forza-motorsport-4-native-pc-port.json) |
 | Forza Motorsport 5 | 2131 | [2131-forza-motorsport-5.json](./2131-forza-motorsport-5.json) |
 | Forza Motorsport 5: Game of the Year Edition | 136175 | [136175-forza-motorsport-5-game-of-the-year-edition.json](./136175-forza-motorsport-5-game-of-the-year-edition.json) |
 | Forza Motorsport 6 and Forza Horizon 2 Bundle | 311355 | [311355-forza-motorsport-6-and-forza-horizon-2-bundle.json](./311355-forza-motorsport-6-and-forza-horizon-2-bundle.json) |
@@ -13562,7 +13561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freedom Bomber | 362929 | [362929-freedom-bomber.json](./362929-freedom-bomber.json) |
 | Freedom Bridge | 115034 | [115034-freedom-bridge.json](./115034-freedom-bridge.json) |
 | Freedom Drive | 220023 | [220023-freedom-drive.json](./220023-freedom-drive.json) |
-| Freedom Fall | 16829 | [16829-freedom-fall.json](./16829-freedom-fall.json) |
 | Freedom Farming: The American Way | 226723 | [226723-freedom-farming-the-american-way.json](./226723-freedom-farming-the-american-way.json) |
 | Freedom Fighter | 14078 | [14078-freedom-fighter.json](./14078-freedom-fighter.json) |
 | Freedom Fighter | 202852 | [202852-freedom-fighter.json](./202852-freedom-fighter.json) |
@@ -13601,7 +13599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freedome Farmers | 358586 | [358586-freedome-farmers.json](./358586-freedome-farmers.json) |
 | Freedoom | 109266 | [109266-freedoom.json](./109266-freedoom.json) |
 | FreedroidRPG | 121934 | [121934-freedroidrpg.json](./121934-freedroidrpg.json) |
-| Freefall | 11297 | [11297-freefall.json](./11297-freefall.json) |
 | Freefall '95 | 376412 | [376412-freefall-95.json](./376412-freefall-95.json) |
 | Freefall 3050 A.D. | 51180 | [51180-freefall-3050-a-d.json](./51180-freefall-3050-a-d.json) |
 | Freefall by MSX Murcia | 267563 | [267563-freefall-by-msx-murcia.json](./267563-freefall-by-msx-murcia.json) |
@@ -14144,7 +14141,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fritz Chess | 4874 | [4874-fritz-chess.json](./4874-fritz-chess.json) |
 | Fritz Chess 10 | 25429 | [25429-fritz-chess-10.json](./25429-fritz-chess-10.json) |
 | Fritz Chess 13 | 25054 | [25054-fritz-chess-13.json](./25054-fritz-chess-13.json) |
-| Fritz Chess 14 | 17050 | [17050-fritz-chess-14.json](./17050-fritz-chess-14.json) |
 | Fritz Chess 17 Steam Edition | 162708 | [162708-fritz-chess-17-steam-edition.json](./162708-fritz-chess-17-steam-edition.json) |
 | Fritz Chess Twelfth Edition | 209576 | [209576-fritz-chess-twelfth-edition.json](./209576-fritz-chess-twelfth-edition.json) |
 | Fritz Chess: Grandmaster 11 | 209573 | [209573-fritz-chess-grandmaster-11.json](./209573-fritz-chess-grandmaster-11.json) |
@@ -14300,7 +14296,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FrogFlop | 313295 | [313295-frogflop.json](./313295-frogflop.json) |
 | Froggee | 93020 | [93020-froggee.json](./93020-froggee.json) |
 | Frogger | 11465 | [11465-frogger.json](./11465-frogger.json) |
-| Frogger | 11475 | [11475-frogger.json](./11475-frogger.json) |
 | Frogger | 198743 | [198743-frogger.json](./198743-frogger.json) |
 | Frogger | 198744 | [198744-frogger.json](./198744-frogger.json) |
 | Frogger | 199426 | [199426-frogger.json](./199426-frogger.json) |
@@ -14691,7 +14686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frontier: Elite II | 2953 | [2953-frontier-elite-ii.json](./2953-frontier-elite-ii.json) |
 | Frontier: First Encounters | 2954 | [2954-frontier-first-encounters.json](./2954-frontier-first-encounters.json) |
 | Frontier: Path of Shadows | 383868 | [383868-frontier-path-of-shadows.json](./383868-frontier-path-of-shadows.json) |
-| Frontiers | 14081 | [14081-frontiers.json](./14081-frontiers.json) |
 | Frontiers | 357731 | [357731-frontiers.json](./357731-frontiers.json) |
 | Frontiers | 63353 | [63353-frontiers.json](./63353-frontiers.json) |
 | Frontiers of the Mind | 315519 | [315519-frontiers-of-the-mind.json](./315519-frontiers-of-the-mind.json) |
