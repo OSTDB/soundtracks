@@ -110,7 +110,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B.U.D.D. | 265677 | [265677-b-u-d-d.json](./265677-b-u-d-d.json) |
 | B.U.G. Force | 166725 | [166725-b-u-g-force.json](./166725-b-u-g-force.json) |
 | B.U.G.S. | 59919 | [59919-b-u-g-s.json](./59919-b-u-g-s.json) |
-| B.U.T.T.O.N. | 16235 | [16235-b-u-t-t-o-n.json](./16235-b-u-t-t-o-n.json) |
 | B.U.T.T.O.N. (Brutally Unfair Tactics Totally OK Now) | 92526 | [92526-b-u-t-t-o-n-brutally-unfair-tactics-totally-ok-now.json](./92526-b-u-t-t-o-n-brutally-unfair-tactics-totally-ok-now.json) |
 | B.Y.O.O.L.: Best Years of Our Lives | 169538 | [169538-b-y-o-o-l-best-years-of-our-lives.json](./169538-b-y-o-o-l-best-years-of-our-lives.json) |
 | B's-LOG Party | 45989 | [45989-bs-log-party.json](./45989-bs-log-party.json) |
@@ -5788,7 +5787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beast Blaster | 33407 | [33407-beast-blaster.json](./33407-beast-blaster.json) |
 | Beast Blasters | 255263 | [255263-beast-blasters.json](./255263-beast-blasters.json) |
 | Beast Boxing 3D | 175381 | [175381-beast-boxing-3d.json](./175381-beast-boxing-3d.json) |
-| Beast Boxing Turbo | 14837 | [14837-beast-boxing-turbo.json](./14837-beast-boxing-turbo.json) |
 | Beast Brawl | 338200 | [338200-beast-brawl.json](./338200-beast-brawl.json) |
 | Beast Brawlers | 97293 | [97293-beast-brawlers.json](./97293-beast-brawlers.json) |
 | Beast Breaker | 145426 | [145426-beast-breaker.json](./145426-beast-breaker.json) |
@@ -7887,7 +7885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Better Half | 176801 | [176801-better-half.json](./176801-better-half.json) |
 | Better Homes and Gardens Cool Crafts | 289731 | [289731-better-homes-and-gardens-cool-crafts.json](./289731-better-homes-and-gardens-cool-crafts.json) |
 | Better in Dreams | 327251 | [327251-better-in-dreams.json](./327251-better-in-dreams.json) |
-| Better Late Than Dead | 16291 | [16291-better-late-than-dead.json](./16291-better-late-than-dead.json) |
 | Better Letter | 334028 | [334028-better-letter.json](./334028-better-letter.json) |
 | Better Mart Simulator | 332148 | [332148-better-mart-simulator.json](./332148-better-mart-simulator.json) |
 | Better Me Tree | 238764 | [238764-better-me-tree.json](./238764-better-me-tree.json) |
@@ -8201,6 +8198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond The Mist: Beginnings | 327908 | [327908-beyond-the-mist-beginnings.json](./327908-beyond-the-mist-beginnings.json) |
 | Beyond the Mountains | 244201 | [244201-beyond-the-mountains.json](./244201-beyond-the-mountains.json) |
 | Beyond the Oaks | 270019 | [270019-beyond-the-oaks.json](./270019-beyond-the-oaks.json) |
+| Beyond the Oasis | 429873 | [429873-beyond-the-oasis.json](./429873-beyond-the-oasis.json) |
 | Beyond the Phone Screen | 169886 | [169886-beyond-the-phone-screen.json](./169886-beyond-the-phone-screen.json) |
 | Beyond the Pines | 219723 | [219723-beyond-the-pines.json](./219723-beyond-the-pines.json) |
 | Beyond the Pitch | 349512 | [349512-beyond-the-pitch.json](./349512-beyond-the-pitch.json) |
@@ -10493,7 +10491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Powder | 101590 | [101590-black-powder.json](./101590-black-powder.json) |
 | Black Powder Desolation | 260539 | [260539-black-powder-desolation.json](./260539-black-powder-desolation.json) |
 | Black Powder Magic | 401212 | [401212-black-powder-magic.json](./401212-black-powder-magic.json) |
-| Black Prophecy | 11509 | [11509-black-prophecy.json](./11509-black-prophecy.json) |
 | Black Prophecy | 280361 | [280361-black-prophecy.json](./280361-black-prophecy.json) |
 | Black Queen | 13697 | [13697-black-queen.json](./13697-black-queen.json) |
 | Black Rain | 345445 | [345445-black-rain.json](./345445-black-rain.json) |
@@ -12857,7 +12854,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloodlust | 338255 | [338255-bloodlust.json](./338255-bloodlust.json) |
 | Bloodlust Online | 157015 | [157015-bloodlust-online.json](./157015-bloodlust-online.json) |
 | Bloodlust Rebellion | 298907 | [298907-bloodlust-rebellion.json](./298907-bloodlust-rebellion.json) |
-| BloodLust Shadowhunter | 17108 | [17108-bloodlust-shadowhunter.json](./17108-bloodlust-shadowhunter.json) |
 | Bloodlust: Santa Monica | 184751 | [184751-bloodlust-santa-monica.json](./184751-bloodlust-santa-monica.json) |
 | Bloodlust.exe | 370871 | [370871-bloodlust-exe.json](./370871-bloodlust-exe.json) |
 | BloodMasque | 62956 | [62956-bloodmasque.json](./62956-bloodmasque.json) |
@@ -14149,6 +14145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boku ha Kimi dake wo Mitsumeru: I Gaze at Only You | 335996 | [335996-boku-ha-kimi-dake-wo-mitsumeru-i-gaze-at-only-you.json](./335996-boku-ha-kimi-dake-wo-mitsumeru-i-gaze-at-only-you.json) |
 | Boku ha Kimi dake wo Mitsumeru: I Gaze at Only You | 83105 | [83105-boku-ha-kimi-dake-wo-mitsumeru-i-gaze-at-only-you.json](./83105-boku-ha-kimi-dake-wo-mitsumeru-i-gaze-at-only-you.json) |
 | Boku ha Kimi to Koi ni Ochiru | 394940 | [394940-boku-ha-kimi-to-koi-ni-ochiru.json](./394940-boku-ha-kimi-to-koi-ni-ochiru.json) |
+| Boku ha Kouhaku ni Nani wo Dasu noka | 424886 | [424886-boku-ha-kouhaku-ni-nani-wo-dasu-noka.json](./424886-boku-ha-kouhaku-ni-nani-wo-dasu-noka.json) |
 | Boku ha Koukuu Kanseikan | 49529 | [49529-boku-ha-koukuu-kanseikan.json](./49529-boku-ha-koukuu-kanseikan.json) |
 | Boku ha Koukuu Kanseikan: Airport Hero 3D - Haneda All Stars | 222492 | [222492-boku-ha-koukuu-kanseikan-airport-hero-3d-haneda-all-stars.json](./222492-boku-ha-koukuu-kanseikan-airport-hero-3d-haneda-all-stars.json) |
 | Boku ha Koukuu Kanseikan: Airport Hero 3D - Honolulu | 64695 | [64695-boku-ha-koukuu-kanseikan-airport-hero-3d-honolulu.json](./64695-boku-ha-koukuu-kanseikan-airport-hero-3d-honolulu.json) |
@@ -15624,7 +15621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bot Battles | 116835 | [116835-bot-battles.json](./116835-bot-battles.json) |
 | Bot Beats | 322619 | [322619-bot-beats.json](./322619-bot-beats.json) |
 | Bot Brigade | 202552 | [202552-bot-brigade.json](./202552-bot-brigade.json) |
-| Bot Colony | 16835 | [16835-bot-colony.json](./16835-bot-colony.json) |
 | Bot Colony _redux | 349075 | [349075-bot-colony-redux.json](./349075-bot-colony-redux.json) |
 | Bot Crafter | 253584 | [253584-bot-crafter.json](./253584-bot-crafter.json) |
 | Bot Crisis | 261572 | [261572-bot-crisis.json](./261572-bot-crisis.json) |
@@ -20076,7 +20072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bumblebee: Little Bee Adventure | 219215 | [219215-bumblebee-little-bee-adventure.json](./219215-bumblebee-little-bee-adventure.json) |
 | Bumblebee: Search for Happiness | 330398 | [330398-bumblebee-search-for-happiness.json](./330398-bumblebee-search-for-happiness.json) |
 | Bumblebee: Storm of Friendship | 345691 | [345691-bumblebee-storm-of-friendship.json](./345691-bumblebee-storm-of-friendship.json) |
-| Bumbledore | 16348 | [16348-bumbledore.json](./16348-bumbledore.json) |
 | Bumblepig | 94735 | [94735-bumblepig.json](./94735-bumblepig.json) |
 | BumbleTales | 294740 | [294740-bumbletales.json](./294740-bumbletales.json) |
 | Bumbling Builders | 176971 | [176971-bumbling-builders.json](./176971-bumbling-builders.json) |
@@ -20715,7 +20710,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BurningBridges VR | 93738 | [93738-burningbridges-vr.json](./93738-burningbridges-vr.json) |
 | Burnit Quest | 195178 | [195178-burnit-quest.json](./195178-burnit-quest.json) |
 | Burnogue | 377090 | [377090-burnogue.json](./377090-burnogue.json) |
-| Burnout | 14355 | [14355-burnout.json](./14355-burnout.json) |
 | Burnout | 275040 | [275040-burnout.json](./275040-burnout.json) |
 | Burnout | 3838 | [3838-burnout.json](./3838-burnout.json) |
 | Burnout | 410457 | [410457-burnout.json](./410457-burnout.json) |
