@@ -22,7 +22,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | H to Maid to Mujintou | 416728 | [416728-h-to-maid-to-mujintou.json](./416728-h-to-maid-to-mujintou.json) |
 | H to Maid to My Home | 413760 | [413760-h-to-maid-to-my-home.json](./413760-h-to-maid-to-my-home.json) |
 | H-Craft Championship | 116412 | [116412-h-craft-championship.json](./116412-h-craft-championship.json) |
-| H-E-LL | 432983 | [432983-h-e-ll.json](./432983-h-e-ll.json) |
 | H-Isekai Loves | 164091 | [164091-h-isekai-loves.json](./164091-h-isekai-loves.json) |
 | H-Rescue | 227667 | [227667-h-rescue.json](./227667-h-rescue.json) |
 | H-Sniper: World War II | 173992 | [173992-h-sniper-world-war-ii.json](./173992-h-sniper-world-war-ii.json) |
@@ -771,7 +770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halfway to Dawn | 249362 | [249362-halfway-to-dawn.json](./249362-halfway-to-dawn.json) |
 | Haligen Zero | 405135 | [405135-haligen-zero.json](./405135-haligen-zero.json) |
 | Halite AI | 77817 | [77817-halite-ai.json](./77817-halite-ai.json) |
-| Halive | 433151 | [433151-halive.json](./433151-halive.json) |
 | Hall Infinite | 197275 | [197275-hall-infinite.json](./197275-hall-infinite.json) |
 | Hall of Mirrors | 417030 | [417030-hall-of-mirrors.json](./417030-hall-of-mirrors.json) |
 | Hall of the Art Thieves | 122271 | [122271-hall-of-the-art-thieves.json](./122271-hall-of-the-art-thieves.json) |
@@ -1815,7 +1813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happening Journey | 108904 | [108904-happening-journey.json](./108904-happening-journey.json) |
 | Happenlance | 153811 | [153811-happenlance.json](./153811-happenlance.json) |
 | Happi Basudei | 197323 | [197323-happi-basudei.json](./197323-happi-basudei.json) |
-| Happi Basudei 2: The Deviled Egg | 432958 | [432958-happi-basudei-2-the-deviled-egg.json](./432958-happi-basudei-2-the-deviled-egg.json) |
 | Happily Ever After | 48024 | [48024-happily-ever-after.json](./48024-happily-ever-after.json) |
 | Happily Ever After Vol. 1 | 205932 | [205932-happily-ever-after-vol-1.json](./205932-happily-ever-after-vol-1.json) |
 | Happily Ever After Vol. 2 | 205933 | [205933-happily-ever-after-vol-2.json](./205933-happily-ever-after-vol-2.json) |
@@ -10219,7 +10216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold The Noise | 292286 | [292286-hold-the-noise.json](./292286-hold-the-noise.json) |
 | Hold the Plates | 170073 | [170073-hold-the-plates.json](./170073-hold-the-plates.json) |
 | Hold the Rope | 397416 | [397416-hold-the-rope.json](./397416-hold-the-rope.json) |
-| Hold the Swarm | 433024 | [433024-hold-the-swarm.json](./433024-hold-the-swarm.json) |
 | Hold Up | 385504 | [385504-hold-up.json](./385504-hold-up.json) |
 | Hold Your Breadth DX | 374640 | [374640-hold-your-breadth-dx.json](./374640-hold-your-breadth-dx.json) |
 | Hold Your Breath | 421078 | [421078-hold-your-breath.json](./421078-hold-your-breath.json) |
@@ -10406,7 +10402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow Floor | 296617 | [296617-hollow-floor.json](./296617-hollow-floor.json) |
 | Hollow Floor | 355154 | [355154-hollow-floor.json](./355154-hollow-floor.json) |
 | Hollow Flowers | 305089 | [305089-hollow-flowers.json](./305089-hollow-flowers.json) |
-| Hollow Galley | 433090 | [433090-hollow-galley.json](./433090-hollow-galley.json) |
 | Hollow Ghost | 144779 | [144779-hollow-ghost.json](./144779-hollow-ghost.json) |
 | Hollow Ground | 365295 | [365295-hollow-ground.json](./365295-hollow-ground.json) |
 | Hollow Halls | 29905 | [29905-hollow-halls.json](./29905-hollow-halls.json) |
@@ -11132,6 +11127,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Honk of Heroes | 293641 | [293641-honk-of-heroes.json](./293641-honk-of-heroes.json) |
 | Honkai Impact 3rd | 96032 | [96032-honkai-impact-3rd.json](./96032-honkai-impact-3rd.json) |
 | Honkai Impact 3rd: A Lightful Love | 374675 | [374675-honkai-impact-3rd-a-lightful-love.json](./374675-honkai-impact-3rd-a-lightful-love.json) |
+| Honkai Impact 3rd: A New Page in Time | 431925 | [431925-honkai-impact-3rd-a-new-page-in-time.json](./431925-honkai-impact-3rd-a-new-page-in-time.json) |
 | Honkai Impact 3rd: Adrift in the Sea of Data | 400082 | [400082-honkai-impact-3rd-adrift-in-the-sea-of-data.json](./400082-honkai-impact-3rd-adrift-in-the-sea-of-data.json) |
 | Honkai Impact 3rd: Anniversary Rave | 281583 | [281583-honkai-impact-3rd-anniversary-rave.json](./281583-honkai-impact-3rd-anniversary-rave.json) |
 | Honkai Impact 3rd: Arrow of Novae | 276426 | [276426-honkai-impact-3rd-arrow-of-novae.json](./276426-honkai-impact-3rd-arrow-of-novae.json) |
@@ -11388,7 +11384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hookshot Runner | 341615 | [341615-hookshot-runner.json](./341615-hookshot-runner.json) |
 | HookShotVR | 143934 | [143934-hookshotvr.json](./143934-hookshotvr.json) |
 | Hooky McPegleg, Pirate Postman | 70813 | [70813-hooky-mcpegleg-pirate-postman.json](./70813-hooky-mcpegleg-pirate-postman.json) |
-| Hooligan | 433038 | [433038-hooligan.json](./433038-hooligan.json) |
 | Hooligan Crusoe | 283841 | [283841-hooligan-crusoe.json](./283841-hooligan-crusoe.json) |
 | Hooligan Fighters | 58963 | [58963-hooligan-fighters.json](./58963-hooligan-fighters.json) |
 | Hooligan James | 215342 | [215342-hooligan-james.json](./215342-hooligan-james.json) |
@@ -11884,7 +11879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horror Hunt | 121600 | [121600-horror-hunt.json](./121600-horror-hunt.json) |
 | Horror Hunt: Until Daylight | 208070 | [208070-horror-hunt-until-daylight.json](./208070-horror-hunt-until-daylight.json) |
 | Horror In Hongdae | 303570 | [303570-horror-in-hongdae.json](./303570-horror-in-hongdae.json) |
-| Horror in Santa Land | 433242 | [433242-horror-in-santa-land.json](./433242-horror-in-santa-land.json) |
 | Horror in the Forest | 365258 | [365258-horror-in-the-forest.json](./365258-horror-in-the-forest.json) |
 | Horror In Valkeala | 192951 | [192951-horror-in-valkeala.json](./192951-horror-in-valkeala.json) |
 | Horror Inside the Forest | 266441 | [266441-horror-inside-the-forest.json](./266441-horror-inside-the-forest.json) |
@@ -13099,7 +13093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How 2 Escape | 237741 | [237741-how-2-escape.json](./237741-how-2-escape.json) |
 | How 2 Escape Collection | 351230 | [351230-how-2-escape-collection.json](./351230-how-2-escape-collection.json) |
 | How 2 Escape: Lost Submarine | 335838 | [335838-how-2-escape-lost-submarine.json](./335838-how-2-escape-lost-submarine.json) |
-| How 2D Girl Ends Up in Siberia | 433021 | [433021-how-2d-girl-ends-up-in-siberia.json](./433021-how-2d-girl-ends-up-in-siberia.json) |
 | How a Body Sounds | 338646 | [338646-how-a-body-sounds.json](./338646-how-a-body-sounds.json) |
 | How a Healthy Hentai Administers Public Service | 207261 | [207261-how-a-healthy-hentai-administers-public-service.json](./207261-how-a-healthy-hentai-administers-public-service.json) |
 | How a Retired Strategist Saved the Country | 221199 | [221199-how-a-retired-strategist-saved-the-country.json](./221199-how-a-retired-strategist-saved-the-country.json) |
