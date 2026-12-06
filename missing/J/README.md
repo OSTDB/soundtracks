@@ -2702,7 +2702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Johan: The Archer & The Witch | 133116 | [133116-johan-the-archer-and-the-witch.json](./133116-johan-the-archer-and-the-witch.json) |
 | Johann Sebastian Joust | 65370 | [65370-johann-sebastian-joust.json](./65370-johann-sebastian-joust.json) |
 | Johann Weiss | 133483 | [133483-johann-weiss.json](./133483-johann-weiss.json) |
-| Johanniter Christmas Trucker | 433243 | [433243-johanniter-christmas-trucker.json](./433243-johanniter-christmas-trucker.json) |
 | John Adventure | 63574 | [63574-john-adventure.json](./63574-john-adventure.json) |
 | John Adventure | 63575 | [63575-john-adventure.json](./63575-john-adventure.json) |
 | John Anderson's Rally Speedway | 46914 | [46914-john-andersons-rally-speedway.json](./46914-john-andersons-rally-speedway.json) |
