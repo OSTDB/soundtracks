@@ -6669,6 +6669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resort Island Simulator | 374441 | [374441-resort-island-simulator.json](./374441-resort-island-simulator.json) |
 | Resort Simulator | 407373 | [407373-resort-simulator.json](./407373-resort-simulator.json) |
 | Resortopia | 287627 | [287627-resortopia.json](./287627-resortopia.json) |
+| ReSOT | 424861 | [424861-resot.json](./424861-resot.json) |
 | ReSoul: Jack | 374443 | [374443-resoul-jack.json](./374443-resoul-jack.json) |
 | Resource Recon | 295352 | [295352-resource-recon.json](./295352-resource-recon.json) |
 | Resource War | 214314 | [214314-resource-war.json](./214314-resource-war.json) |
@@ -7753,6 +7754,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rewarding Community Bundle | 212579 | [212579-rewarding-community-bundle.json](./212579-rewarding-community-bundle.json) |
 | Rewild | 317762 | [317762-rewild.json](./317762-rewild.json) |
 | Rewilder | 303782 | [303782-rewilder.json](./303782-rewilder.json) |
+| Rewin | 425027 | [425027-rewin.json](./425027-rewin.json) |
 | Rewind | 409829 | [409829-rewind.json](./409829-rewind.json) |
 | Rewind 99 | 374207 | [374207-rewind-99.json](./374207-rewind-99.json) |
 | Rewind And Reclaim | 274821 | [274821-rewind-and-reclaim.json](./274821-rewind-and-reclaim.json) |
@@ -8411,6 +8413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rider of Justice | 238924 | [238924-rider-of-justice.json](./238924-rider-of-justice.json) |
 | Rider Worlds | 256748 | [256748-rider-worlds.json](./256748-rider-worlds.json) |
 | Rider Worlds | 256932 | [256932-rider-worlds.json](./256932-rider-worlds.json) |
+| Rider-san no Chain Tengoku Danmaku Jigoku | 422684 | [422684-rider-san-no-chain-tengoku-danmaku-jigoku.json](./422684-rider-san-no-chain-tengoku-danmaku-jigoku.json) |
 | Rider's Spirits | 38214 | [38214-riders-spirits.json](./38214-riders-spirits.json) |
 | Rider's World: I Want to Ride! | 163942 | [163942-riders-world-i-want-to-ride.json](./163942-riders-world-i-want-to-ride.json) |
 | Riders 2491 | 158706 | [158706-riders-2491.json](./158706-riders-2491.json) |
@@ -14153,7 +14156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run On Home | 242333 | [242333-run-on-home.json](./242333-run-on-home.json) |
 | Run on the Beat | 232598 | [232598-run-on-the-beat.json](./232598-run-on-the-beat.json) |
 | Run or Boom | 215927 | [215927-run-or-boom.json](./215927-run-or-boom.json) |
-| Run or Die | 14721 | [14721-run-or-die.json](./14721-run-or-die.json) |
 | Run or Die | 260998 | [260998-run-or-die.json](./260998-run-or-die.json) |
 | Run or Die | 378405 | [378405-run-or-die.json](./378405-run-or-die.json) |
 | Run or Die VR | 283838 | [283838-run-or-die-vr.json](./283838-run-or-die-vr.json) |
