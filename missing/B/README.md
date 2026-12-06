@@ -222,7 +222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babol the Walking Box | 154820 | [154820-babol-the-walking-box.json](./154820-babol-the-walking-box.json) |
 | Baboon | 8659 | [8659-baboon.json](./8659-baboon.json) |
 | Baboon! | 42894 | [42894-baboon.json](./42894-baboon.json) |
-| Baboon! | 432964 | [432964-baboon.json](./432964-baboon.json) |
 | Babs' Potion Shop | 238449 | [238449-babs-potion-shop.json](./238449-babs-potion-shop.json) |
 | Babsi Bullet | 297335 | [297335-babsi-bullet.json](./297335-babsi-bullet.json) |
 | Babu Me Baby! | 412764 | [412764-babu-me-baby.json](./412764-babu-me-baby.json) |
@@ -12884,6 +12883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BloodRealm: War of Gods | 341055 | [341055-bloodrealm-war-of-gods.json](./341055-bloodrealm-war-of-gods.json) |
 | Bloodreaper | 308959 | [308959-bloodreaper.json](./308959-bloodreaper.json) |
 | Bloodright | 365822 | [365822-bloodright.json](./365822-bloodright.json) |
+| Bloodrights | 432374 | [432374-bloodrights.json](./432374-bloodrights.json) |
 | BloodRivals | 431106 | [431106-bloodrivals.json](./431106-bloodrivals.json) |
 | Bloodroot | 296107 | [296107-bloodroot.json](./296107-bloodroot.json) |
 | Bloodrun | 304196 | [304196-bloodrun.json](./304196-bloodrun.json) |
