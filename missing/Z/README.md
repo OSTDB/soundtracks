@@ -1024,7 +1024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeramida | 274018 | [274018-zeramida.json](./274018-zeramida.json) |
 | Zereoton Hauntings | 360662 | [360662-zereoton-hauntings.json](./360662-zereoton-hauntings.json) |
 | Zereoton Hauntings 2 | 403649 | [403649-zereoton-hauntings-2.json](./403649-zereoton-hauntings-2.json) |
-| Zereoton Hauntings 3 | 433027 | [433027-zereoton-hauntings-3.json](./433027-zereoton-hauntings-3.json) |
 | Zeri Factory | 393534 | [393534-zeri-factory.json](./393534-zeri-factory.json) |
 | Zeriliah Chronicles | 153924 | [153924-zeriliah-chronicles.json](./153924-zeriliah-chronicles.json) |
 | Zerion 12 | 371506 | [371506-zerion-12.json](./371506-zerion-12.json) |
