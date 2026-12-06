@@ -4369,6 +4369,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tempo | 45881 | [45881-tempo.json](./45881-tempo.json) |
 | Tempo | 74385 | [74385-tempo.json](./74385-tempo.json) |
 | Tempo Cube | 279916 | [279916-tempo-cube.json](./279916-tempo-cube.json) |
+| Tempo Foot | 433397 | [433397-tempo-foot.json](./433397-tempo-foot.json) |
 | Tempo Jr. | 19761 | [19761-tempo-jr.json](./19761-tempo-jr.json) |
 | Tempo Mayhem | 255290 | [255290-tempo-mayhem.json](./255290-tempo-mayhem.json) |
 | Tempo Nuts | 256542 | [256542-tempo-nuts.json](./256542-tempo-nuts.json) |
@@ -27281,6 +27282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Plushie Story | 356597 | [356597-tiny-plushie-story.json](./356597-tiny-plushie-story.json) |
 | Tiny Pods Rescue: 2D Board Game Edition | 319274 | [319274-tiny-pods-rescue-2d-board-game-edition.json](./319274-tiny-pods-rescue-2d-board-game-edition.json) |
 | Tiny Poker | 150603 | [150603-tiny-poker.json](./150603-tiny-poker.json) |
+| Tiny POV | 433407 | [433407-tiny-pov.json](./433407-tiny-pov.json) |
 | Tiny Racer | 147567 | [147567-tiny-racer.json](./147567-tiny-racer.json) |
 | Tiny Racing | 101963 | [101963-tiny-racing.json](./101963-tiny-racing.json) |
 | Tiny Racing | 332885 | [332885-tiny-racing.json](./332885-tiny-racing.json) |
