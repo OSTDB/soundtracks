@@ -2242,7 +2242,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On a Rainy Day | 68731 | [68731-on-a-rainy-day.json](./68731-on-a-rainy-day.json) |
 | On a Roll | 174491 | [174491-on-a-roll.json](./174491-on-a-roll.json) |
 | On a Roll | 71017 | [71017-on-a-roll.json](./71017-on-a-roll.json) |
-| On A Roll | 9247 | [9247-on-a-roll.json](./9247-on-a-roll.json) |
 | On a Roll 3D: Levels 7 - 9 | 197382 | [197382-on-a-roll-3d-levels-7-9.json](./197382-on-a-roll-3d-levels-7-9.json) |
 | On a Summer Night | 263773 | [263773-on-a-summer-night.json](./263773-on-a-summer-night.json) |
 | On Air | 122173 | [122173-on-air.json](./122173-on-air.json) |
@@ -3896,7 +3895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OpenJade: Prince of Persia - The Sands of Time | 426035 | [426035-openjade-prince-of-persia-the-sands-of-time.json](./426035-openjade-prince-of-persia-the-sands-of-time.json) |
 | OpenJade: Prince of Persia - The Two Thrones | 426037 | [426037-openjade-prince-of-persia-the-two-thrones.json](./426037-openjade-prince-of-persia-the-two-thrones.json) |
 | OpenJade: Prince of Persia - Warrior Within | 426036 | [426036-openjade-prince-of-persia-warrior-within.json](./426036-openjade-prince-of-persia-warrior-within.json) |
-| OpenKKND3D | 433299 | [433299-openkknd3d.json](./433299-openkknd3d.json) |
 | OpenLara | 428028 | [428028-openlara.json](./428028-openlara.json) |
 | Openlid | 257193 | [257193-openlid.json](./257193-openlid.json) |
 | OpenLoco | 138233 | [138233-openloco.json](./138233-openloco.json) |
