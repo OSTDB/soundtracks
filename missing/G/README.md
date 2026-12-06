@@ -6194,6 +6194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome More War | 147684 | [147684-gnome-more-war.json](./147684-gnome-more-war.json) |
 | Gnome Nations | 106595 | [106595-gnome-nations.json](./106595-gnome-nations.json) |
 | Gnome Nibbles | 122778 | [122778-gnome-nibbles.json](./122778-gnome-nibbles.json) |
+| Gnome Nook | 433405 | [433405-gnome-nook.json](./433405-gnome-nook.json) |
 | Gnome Online | 199503 | [199503-gnome-online.json](./199503-gnome-online.json) |
 | Gnome Rampage | 126243 | [126243-gnome-rampage.json](./126243-gnome-rampage.json) |
 | Gnome Ranger | 15492 | [15492-gnome-ranger.json](./15492-gnome-ranger.json) |
@@ -6689,6 +6690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Conqueror | 248956 | [248956-goblin-conqueror.json](./248956-goblin-conqueror.json) |
 | Goblin Corrosion | 328913 | [328913-goblin-corrosion.json](./328913-goblin-corrosion.json) |
 | Goblin Creed: Origins | 259946 | [259946-goblin-creed-origins.json](./259946-goblin-creed-origins.json) |
+| Goblin Crew | 433376 | [433376-goblin-crew.json](./433376-goblin-crew.json) |
 | Goblin Crusher | 14096 | [14096-goblin-crusher.json](./14096-goblin-crusher.json) |
 | Goblin Daily Life | 263131 | [263131-goblin-daily-life.json](./263131-goblin-daily-life.json) |
 | Goblin Dash | 235042 | [235042-goblin-dash.json](./235042-goblin-dash.json) |
@@ -9697,6 +9699,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graveyard404 | 365260 | [365260-graveyard404.json](./365260-graveyard404.json) |
 | GraveyardGambit | 308969 | [308969-graveyardgambit.json](./308969-graveyardgambit.json) |
 | Gravezone Arena | 382827 | [382827-gravezone-arena.json](./382827-gravezone-arena.json) |
+| Gravhold | 433363 | [433363-gravhold.json](./433363-gravhold.json) |
 | Gravi | 10135 | [10135-gravi.json](./10135-gravi.json) |
 | Gravi Dot | 91909 | [91909-gravi-dot.json](./91909-gravi-dot.json) |
 | Gravia | 106428 | [106428-gravia.json](./106428-gravia.json) |
