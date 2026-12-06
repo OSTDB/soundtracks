@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-06T05:05:55.403Z",
-  "total_soundtracks": 4049,
+  "generated_at": "2026-12-06T06:15:54.834Z",
+  "total_soundtracks": 4050,
   "games": [
     {
       "igdb_id": 292844,
@@ -1365,6 +1365,20 @@
         {
           "album_name": "AIPD (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1JDEP0vcZRmh2cm3r58XXS",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 11411,
+      "game_name": "Air",
+      "game_url": "https://ostdb.net/games/air",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e5966a1f47096543ff65a6f",
+      "albums": [
+        {
+          "album_name": "AIR ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/3pNbDt65RVYgmuexc6Ai43",
           "apple_music_url": "",
           "album_link_url": ""
         }
