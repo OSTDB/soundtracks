@@ -5427,6 +5427,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secrets by Episode | 332434 | [332434-secrets-by-episode.json](./332434-secrets-by-episode.json) |
 | Secrets for Taking | 337332 | [337332-secrets-for-taking.json](./337332-secrets-for-taking.json) |
 | Secrets in Green | 326006 | [326006-secrets-in-green.json](./326006-secrets-in-green.json) |
+| Secrets in Stone | 433047 | [433047-secrets-in-stone.json](./433047-secrets-in-stone.json) |
 | Secrets of a Campfire | 156072 | [156072-secrets-of-a-campfire.json](./156072-secrets-of-a-campfire.json) |
 | Secrets of Ailzylia | 234680 | [234680-secrets-of-ailzylia.json](./234680-secrets-of-ailzylia.json) |
 | Secrets of Arcadia | 59566 | [59566-secrets-of-arcadia.json](./59566-secrets-of-arcadia.json) |
@@ -17300,6 +17301,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snails vs. Humans | 326076 | [326076-snails-vs-humans.json](./326076-snails-vs-humans.json) |
 | Snailshell | 386352 | [386352-snailshell.json](./386352-snailshell.json) |
 | SnailShock Grand Supreme Tournament | 338413 | [338413-snailshock-grand-supreme-tournament.json](./338413-snailshock-grand-supreme-tournament.json) |
+| Snailshock: Grand Supreme Tournament | 432897 | [432897-snailshock-grand-supreme-tournament.json](./432897-snailshock-grand-supreme-tournament.json) |
 | Snaily | 420440 | [420440-snaily.json](./420440-snaily.json) |
 | Snaip of Doomsday | 412902 | [412902-snaip-of-doomsday.json](./412902-snaip-of-doomsday.json) |
 | Snak | 151979 | [151979-snak.json](./151979-snak.json) |
@@ -26140,6 +26142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Model Sponge | 228488 | [228488-spongebob-squarepants-model-sponge.json](./228488-spongebob-squarepants-model-sponge.json) |
 | SpongeBob SquarePants: Nighty Nightmare | 18301 | [18301-spongebob-squarepants-nighty-nightmare.json](./18301-spongebob-squarepants-nighty-nightmare.json) |
 | SpongeBob SquarePants: Operation Krabby Patty | 2759 | [2759-spongebob-squarepants-operation-krabby-patty.json](./2759-spongebob-squarepants-operation-krabby-patty.json) |
+| SpongeBob SquarePants: Patty Panic | 433053 | [433053-spongebob-squarepants-patty-panic.json](./433053-spongebob-squarepants-patty-panic.json) |
 | SpongeBob SquarePants: Patty Pursuit | 134492 | [134492-spongebob-squarepants-patty-pursuit.json](./134492-spongebob-squarepants-patty-pursuit.json) |
 | SpongeBob SquarePants: Plankton's Robotic Revenge | 194951 | [194951-spongebob-squarepants-planktons-robotic-revenge.json](./194951-spongebob-squarepants-planktons-robotic-revenge.json) |
 | SpongeBob SquarePants: Reef Rumble | 230891 | [230891-spongebob-squarepants-reef-rumble.json](./230891-spongebob-squarepants-reef-rumble.json) |
@@ -35361,6 +35364,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Ant Art Tycoon | 391603 | [391603-super-ant-art-tycoon.json](./391603-super-ant-art-tycoon.json) |
 | Super Anthony's Joltzsi | 266581 | [266581-super-anthonys-joltzsi.json](./266581-super-anthonys-joltzsi.json) |
 | Super Antonio | 313180 | [313180-super-antonio.json](./313180-super-antonio.json) |
+| Super Arabian | 432901 | [432901-super-arabian.json](./432901-super-arabian.json) |
 | Super Arabian | 48665 | [48665-super-arabian.json](./48665-super-arabian.json) |
 | Super Arc Light | 96413 | [96413-super-arc-light.json](./96413-super-arc-light.json) |
 | Super Arcade Boy in Defender of Planet Earth | 74123 | [74123-super-arcade-boy-in-defender-of-planet-earth.json](./74123-super-arcade-boy-in-defender-of-planet-earth.json) |
@@ -39642,6 +39646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survi.io | 176636 | [176636-survi-io.json](./176636-survi-io.json) |
 | Survial | 274577 | [274577-survial.json](./274577-survial.json) |
 | SurviBall | 339473 | [339473-surviball.json](./339473-surviball.json) |
+| Survie Apocalyptique: Europe 2100 | 433076 | [433076-survie-apocalyptique-europe-2100.json](./433076-survie-apocalyptique-europe-2100.json) |
 | SurviRail: Deep Space | 412193 | [412193-survirail-deep-space.json](./412193-survirail-deep-space.json) |
 | Survirus | 116885 | [116885-survirus.json](./116885-survirus.json) |
 | Survirus | 345527 | [345527-survirus.json](./345527-survirus.json) |
@@ -40672,6 +40677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweet Jewels | 359404 | [359404-sweet-jewels.json](./359404-sweet-jewels.json) |
 | Sweet Kimono | 367311 | [367311-sweet-kimono.json](./367311-sweet-kimono.json) |
 | Sweet Land Survival | 417908 | [417908-sweet-land-survival.json](./417908-sweet-land-survival.json) |
+| Sweet Legacy | 433063 | [433063-sweet-legacy.json](./433063-sweet-legacy.json) |
 | Sweet Love | 165027 | [165027-sweet-love.json](./165027-sweet-love.json) |
 | Sweet Love Bite | 299652 | [299652-sweet-love-bite.json](./299652-sweet-love-bite.json) |
 | Sweet Lyoria: Cozy Homes | 364125 | [364125-sweet-lyoria-cozy-homes.json](./364125-sweet-lyoria-cozy-homes.json) |
