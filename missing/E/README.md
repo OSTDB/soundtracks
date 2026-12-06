@@ -7003,6 +7003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal End | 295369 | [295369-eternal-end.json](./295369-eternal-end.json) |
 | Eternal Escape: Castle of Shadows | 307108 | [307108-eternal-escape-castle-of-shadows.json](./307108-eternal-escape-castle-of-shadows.json) |
 | Eternal Essence | 126383 | [126383-eternal-essence.json](./126383-eternal-essence.json) |
+| Eternal Etude: Canvas 4 | 430935 | [430935-eternal-etude-canvas-4.json](./430935-eternal-etude-canvas-4.json) |
 | Eternal Evil | 173337 | [173337-eternal-evil.json](./173337-eternal-evil.json) |
 | Eternal Evolution | 197358 | [197358-eternal-evolution.json](./197358-eternal-evolution.json) |
 | Eternal Ex Machina: Hawz Krarace | 369309 | [369309-eternal-ex-machina-hawz-krarace.json](./369309-eternal-ex-machina-hawz-krarace.json) |
