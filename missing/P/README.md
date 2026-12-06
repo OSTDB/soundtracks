@@ -16820,7 +16820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Princess in the Tower Block | 183284 | [183284-princess-in-the-tower-block.json](./183284-princess-in-the-tower-block.json) |
 | Princess Isabella | 36318 | [36318-princess-isabella.json](./36318-princess-isabella.json) |
 | Princess Isabella: A Witch's Curse | 51002 | [51002-princess-isabella-a-witchs-curse.json](./51002-princess-isabella-a-witchs-curse.json) |
-| Princess Isabella: Return of the Curse | 17220 | [17220-princess-isabella-return-of-the-curse.json](./17220-princess-isabella-return-of-the-curse.json) |
 | Princess Isabella: The Rise of an Heir - Collector's Edition | 426250 | [426250-princess-isabella-the-rise-of-an-heir-collectors-edition.json](./426250-princess-isabella-the-rise-of-an-heir-collectors-edition.json) |
 | Princess Jigsaw Bundle | 319310 | [319310-princess-jigsaw-bundle.json](./319310-princess-jigsaw-bundle.json) |
 | Princess Kidnapper 2 - VR | 29430 | [29430-princess-kidnapper-2-vr.json](./29430-princess-kidnapper-2-vr.json) |
