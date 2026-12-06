@@ -13706,6 +13706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boardlike | 376538 | [376538-boardlike.json](./376538-boardlike.json) |
 | Boardmancer | 395866 | [395866-boardmancer.json](./395866-boardmancer.json) |
 | Boardquest: Tales of Liria | 244207 | [244207-boardquest-tales-of-liria.json](./244207-boardquest-tales-of-liria.json) |
+| Boardroom | 433352 | [433352-boardroom.json](./433352-boardroom.json) |
 | Boardroom Alpha | 324688 | [324688-boardroom-alpha.json](./324688-boardroom-alpha.json) |
 | Boards and Blades 2 | 92401 | [92401-boards-and-blades-2.json](./92401-boards-and-blades-2.json) |
 | Boardwalk Arcade 2 | 292144 | [292144-boardwalk-arcade-2.json](./292144-boardwalk-arcade-2.json) |
@@ -19130,6 +19131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Tanks TD 2 | 342251 | [342251-bubble-tanks-td-2.json](./342251-bubble-tanks-td-2.json) |
 | Bubble Tanks Tower Defense | 234700 | [234700-bubble-tanks-tower-defense.json](./234700-bubble-tanks-tower-defense.json) |
 | Bubble Tanks Tower Defense 1.5 | 234703 | [234703-bubble-tanks-tower-defense-1-5.json](./234703-bubble-tanks-tower-defense-1-5.json) |
+| Bubble Tea Simulator | 433374 | [433374-bubble-tea-simulator.json](./433374-bubble-tea-simulator.json) |
 | Bubble Tea Tycoon | 296855 | [296855-bubble-tea-tycoon.json](./296855-bubble-tea-tycoon.json) |
 | Bubble Tea: Game for Thinking and Imagination | 151024 | [151024-bubble-tea-game-for-thinking-and-imagination.json](./151024-bubble-tea-game-for-thinking-and-imagination.json) |
 | Bubble Tea: Game for Thinking and Imagination - Escape | 168246 | [168246-bubble-tea-game-for-thinking-and-imagination-escape.json](./168246-bubble-tea-game-for-thinking-and-imagination-escape.json) |
@@ -20088,6 +20090,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bump.io: Arena of Bumper | 106960 | [106960-bump-io-arena-of-bumper.json](./106960-bump-io-arena-of-bumper.json) |
 | Bump+Smack | 38762 | [38762-bump-smack.json](./38762-bump-smack.json) |
 | Bumparound | 181673 | [181673-bumparound.json](./181673-bumparound.json) |
+| BumpBall | 433385 | [433385-bumpball.json](./433385-bumpball.json) |
 | Bumper | 31845 | [31845-bumper.json](./31845-bumper.json) |
 | Bumper 7 | 319574 | [319574-bumper-7.json](./319574-bumper-7.json) |
 | Bumper Arena | 258355 | [258355-bumper-arena.json](./258355-bumper-arena.json) |
