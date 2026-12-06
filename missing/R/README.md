@@ -1087,6 +1087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragnarok V: Returns | 188299 | [188299-ragnarok-v-returns.json](./188299-ragnarok-v-returns.json) |
 | Ragnarok Violet | 63653 | [63653-ragnarok-violet.json](./63653-ragnarok-violet.json) |
 | Ragnarok X: Next Generation | 153631 | [153631-ragnarok-x-next-generation.json](./153631-ragnarok-x-next-generation.json) |
+| Ragnarok Zero: Americas | 431744 | [431744-ragnarok-zero-americas.json](./431744-ragnarok-zero-americas.json) |
 | Ragnarok Zero: Global | 411187 | [411187-ragnarok-zero-global.json](./411187-ragnarok-zero-global.json) |
 | Ragnarok: Back to Glory | 338348 | [338348-ragnarok-back-to-glory.json](./338348-ragnarok-back-to-glory.json) |
 | Ragnarok: Fallen Legends | 227932 | [227932-ragnarok-fallen-legends.json](./227932-ragnarok-fallen-legends.json) |
@@ -2497,6 +2498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ratman | 230090 | [230090-ratman.json](./230090-ratman.json) |
 | Ratman | 358548 | [358548-ratman.json](./358548-ratman.json) |
 | Ratman! | 321612 | [321612-ratman.json](./321612-ratman.json) |
+| Ratmaze 2 | 431814 | [431814-ratmaze-2.json](./431814-ratmaze-2.json) |
 | Ratmaze Nightmare | 416891 | [416891-ratmaze-nightmare.json](./416891-ratmaze-nightmare.json) |
 | Ratocalypse | 381137 | [381137-ratocalypse.json](./381137-ratocalypse.json) |
 | Ratocalypse | 381543 | [381543-ratocalypse.json](./381543-ratocalypse.json) |
@@ -7277,6 +7279,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Return to Genesis | 15356 | [15356-return-to-genesis.json](./15356-return-to-genesis.json) |
 | Return to Grace | 249477 | [249477-return-to-grace.json](./249477-return-to-grace.json) |
 | Return to Hadron | 142599 | [142599-return-to-hadron.json](./142599-return-to-hadron.json) |
+| Return to Hadron Episode 2: The Collider's New Clothes | 431665 | [431665-return-to-hadron-episode-2-the-colliders-new-clothes.json](./431665-return-to-hadron-episode-2-the-colliders-new-clothes.json) |
+| Return to Hadron Episode 3: Slayers Swansong | 431664 | [431664-return-to-hadron-episode-3-slayers-swansong.json](./431664-return-to-hadron-episode-3-slayers-swansong.json) |
 | Return to Haunted House | 63993 | [63993-return-to-haunted-house.json](./63993-return-to-haunted-house.json) |
 | Return to Heartbreak Land | 334430 | [334430-return-to-heartbreak-land.json](./334430-return-to-heartbreak-land.json) |
 | Return to Krondor | 8827 | [8827-return-to-krondor.json](./8827-return-to-krondor.json) |
