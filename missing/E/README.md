@@ -4644,7 +4644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enemy Infestation | 52526 | [52526-enemy-infestation.json](./52526-enemy-infestation.json) |
 | Enemy Inside | 297089 | [297089-enemy-inside.json](./297089-enemy-inside.json) |
 | Enemy Metal | 296367 | [296367-enemy-metal.json](./296367-enemy-metal.json) |
-| Enemy Mind | 17157 | [17157-enemy-mind.json](./17157-enemy-mind.json) |
 | Enemy Nations | 70174 | [70174-enemy-nations.json](./70174-enemy-nations.json) |
 | Enemy of the State | 204545 | [204545-enemy-of-the-state.json](./204545-enemy-of-the-state.json) |
 | Enemy on Board | 113918 | [113918-enemy-on-board.json](./113918-enemy-on-board.json) |
@@ -4940,6 +4939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entaku no Seito | 13201 | [13201-entaku-no-seito.json](./13201-entaku-no-seito.json) |
 | Entaku no Seito 2 | 74156 | [74156-entaku-no-seito-2.json](./74156-entaku-no-seito-2.json) |
 | Entaku no Seito: DRPG Selection | 268852 | [268852-entaku-no-seito-drpg-selection.json](./268852-entaku-no-seito-drpg-selection.json) |
+| Entaku no Seito: Students of Round | 429884 | [429884-entaku-no-seito-students-of-round.json](./429884-entaku-no-seito-students-of-round.json) |
 | Entaku no Seito: The Eternal Legend | 13216 | [13216-entaku-no-seito-the-eternal-legend.json](./13216-entaku-no-seito-the-eternal-legend.json) |
 | Entangled | 105321 | [105321-entangled.json](./105321-entangled.json) |
 | Entangled | 212158 | [212158-entangled.json](./212158-entangled.json) |
@@ -8724,6 +8724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Excycle | 266864 | [266864-excycle.json](./266864-excycle.json) |
 | EXD: Extra Dimensional | 380540 | [380540-exd-extra-dimensional.json](./380540-exd-extra-dimensional.json) |
 | ExE | 304991 | [304991-exe.json](./304991-exe.json) |
+| Exe Arena | 427003 | [427003-exe-arena.json](./427003-exe-arena.json) |
 | EXE Clash | 265874 | [265874-exe-clash.json](./265874-exe-clash.json) |
 | Exe Tries to Save the Holidays | 375748 | [375748-exe-tries-to-save-the-holidays.json](./375748-exe-tries-to-save-the-holidays.json) |
 | EXE: Mainframe | 111760 | [111760-exe-mainframe.json](./111760-exe-mainframe.json) |
