@@ -10633,6 +10633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wrong Number | 298353 | [298353-wrong-number.json](./298353-wrong-number.json) |
 | Wrong train | 186383 | [186383-wrong-train.json](./186383-wrong-train.json) |
 | Wrong Treatment | 392543 | [392543-wrong-treatment.json](./392543-wrong-treatment.json) |
+| Wrong Turn: Welcome to Dark City | 433377 | [433377-wrong-turn-welcome-to-dark-city.json](./433377-wrong-turn-welcome-to-dark-city.json) |
 | Wrong Way | 383859 | [383859-wrong-way.json](./383859-wrong-way.json) |
 | Wronged Us | 190482 | [190482-wronged-us.json](./190482-wronged-us.json) |
 | WrongKynd | 232223 | [232223-wrongkynd.json](./232223-wrongkynd.json) |
