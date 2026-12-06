@@ -7423,7 +7423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Fight! | 332998 | [332998-fish-fight.json](./332998-fish-fight.json) |
 | Fish Fighter | 277422 | [277422-fish-fighter.json](./277422-fish-fighter.json) |
 | Fish Fillets | 27521 | [27521-fish-fillets.json](./27521-fish-fillets.json) |
-| Fish Fish Pop | 433042 | [433042-fish-fish-pop.json](./433042-fish-fish-pop.json) |
 | Fish Flash | 310798 | [310798-fish-flash.json](./310798-fish-flash.json) |
 | Fish Flop | 272770 | [272770-fish-flop.json](./272770-fish-flop.json) |
 | Fish Fly Fever | 134685 | [134685-fish-fly-fever.json](./134685-fish-fly-fever.json) |
@@ -7461,7 +7460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish On | 93930 | [93930-fish-on.json](./93930-fish-on.json) |
 | Fish on 3D | 85635 | [85635-fish-on-3d.json](./85635-fish-on-3d.json) |
 | Fish on Sale | 426855 | [426855-fish-on-sale.json](./426855-fish-on-sale.json) |
-| Fish on the Floor | 433001 | [433001-fish-on-the-floor.json](./433001-fish-on-the-floor.json) |
 | Fish On! Bass | 313045 | [313045-fish-on-bass.json](./313045-fish-on-bass.json) |
 | Fish or Chicken | 250254 | [250254-fish-or-chicken.json](./250254-fish-or-chicken.json) |
 | Fish or Die | 34778 | [34778-fish-or-die.json](./34778-fish-or-die.json) |
@@ -9814,7 +9812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fluffy Autumn | 342157 | [342157-fluffy-autumn.json](./342157-fluffy-autumn.json) |
 | Fluffy Bastards | 167456 | [167456-fluffy-bastards.json](./167456-fluffy-bastards.json) |
 | Fluffy Bear | 79308 | [79308-fluffy-bear.json](./79308-fluffy-bear.json) |
-| Fluffy Business | 433113 | [433113-fluffy-business.json](./433113-fluffy-business.json) |
 | Fluffy Chef | 382889 | [382889-fluffy-chef.json](./382889-fluffy-chef.json) |
 | Fluffy Creatures vs. The World | 28808 | [28808-fluffy-creatures-vs-the-world.json](./28808-fluffy-creatures-vs-the-world.json) |
 | Fluffy Cubed | 152762 | [152762-fluffy-cubed.json](./152762-fluffy-cubed.json) |
@@ -15650,6 +15647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Funko Fusion: Yuletide Pack | 332471 | [332471-funko-fusion-yuletide-pack.json](./332471-funko-fusion-yuletide-pack.json) |
 | Funko Pop! Blitz | 124356 | [124356-funko-pop-blitz.json](./124356-funko-pop-blitz.json) |
 | Funkscop | 230023 | [230023-funkscop.json](./230023-funkscop.json) |
+| Funkspiel Kronhafen | 431818 | [431818-funkspiel-kronhafen.json](./431818-funkspiel-kronhafen.json) |
 | Funky Ball | 39914 | [39914-funky-ball.json](./39914-funky-ball.json) |
 | Funky Barn | 21698 | [21698-funky-barn.json](./21698-funky-barn.json) |
 | Funky Barn 3D | 65333 | [65333-funky-barn-3d.json](./65333-funky-barn-3d.json) |
@@ -16317,7 +16315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Future Reality | 177302 | [177302-future-reality.json](./177302-future-reality.json) |
 | Future Reality: Racing League | 217364 | [217364-future-reality-racing-league.json](./217364-future-reality-racing-league.json) |
 | Future Sauce Dispenser | 407297 | [407297-future-sauce-dispenser.json](./407297-future-sauce-dispenser.json) |
-| Future Scout | 433035 | [433035-future-scout.json](./433035-future-scout.json) |
 | Future Sense | 242202 | [242202-future-sense.json](./242202-future-sense.json) |
 | Future Shock | 13718 | [13718-future-shock.json](./13718-future-shock.json) |
 | Future Simulation World | 123937 | [123937-future-simulation-world.json](./123937-future-simulation-world.json) |
