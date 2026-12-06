@@ -73,6 +73,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yager | 6255 | [6255-yager.json](./6255-yager.json) |
 | Yago, the Coquerrestrial | 75323 | [75323-yago-the-coquerrestrial.json](./75323-yago-the-coquerrestrial.json) |
 | YAGS: Falling For You | 228069 | [228069-yags-falling-for-you.json](./228069-yags-falling-for-you.json) |
+| Yagyuu Zanmaroku: Call of the Grimodar | 429866 | [429866-yagyuu-zanmaroku-call-of-the-grimodar.json](./429866-yagyuu-zanmaroku-call-of-the-grimodar.json) |
 | Yagzz! | 343336 | [343336-yagzz.json](./343336-yagzz.json) |
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. | 11741 | [11741-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru.json](./11741-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru.json) |
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. & Zoku Omatome Set | 77499 | [77499-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-and-zoku-omatome-set.json](./77499-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-and-zoku-omatome-set.json) |
@@ -794,7 +795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-kai Watch 3 | 113249 | [113249-yo-kai-watch-3.json](./113249-yo-kai-watch-3.json) |
 | Yo-kai Watch 3: Sukiyaki | 113248 | [113248-yo-kai-watch-3-sukiyaki.json](./113248-yo-kai-watch-3-sukiyaki.json) |
 | Yo-Kai Watch 3: Sushi | 136889 | [136889-yo-kai-watch-3-sushi.json](./136889-yo-kai-watch-3-sushi.json) |
-| Yo-Kai Watch 3: Sushi/Tempura Busters T Pack | 11660 | [11660-yo-kai-watch-3-sushi-tempura-busters-t-pack.json](./11660-yo-kai-watch-3-sushi-tempura-busters-t-pack.json) |
 | Yo-Kai Watch 3: Tempura | 222295 | [222295-yo-kai-watch-3-tempura.json](./222295-yo-kai-watch-3-tempura.json) |
 | Yo-kai Watch 4 | 96246 | [96246-yo-kai-watch-4.json](./96246-yo-kai-watch-4.json) |
 | Yo-kai Watch 4++ | 127255 | [127255-yo-kai-watch-4.json](./127255-yo-kai-watch-4.json) |
@@ -1010,7 +1010,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yomawari: The Long Night Collection | 103052 | [103052-yomawari-the-long-night-collection.json](./103052-yomawari-the-long-night-collection.json) |
 | Yomegami: My Sweet Goddess | 361980 | [361980-yomegami-my-sweet-goddess.json](./361980-yomegami-my-sweet-goddess.json) |
 | Yomesou de Yomenai Kanji DS | 287632 | [287632-yomesou-de-yomenai-kanji-ds.json](./287632-yomesou-de-yomenai-kanji-ds.json) |
-| Yomi | 17189 | [17189-yomi.json](./17189-yomi.json) |
 | Yomi 2 | 223376 | [223376-yomi-2.json](./223376-yomi-2.json) |
 | Yomi 2: Complete edition | 399830 | [399830-yomi-2-complete-edition.json](./399830-yomi-2-complete-edition.json) |
 | Yomi 2: Renegades | 289877 | [289877-yomi-2-renegades.json](./289877-yomi-2-renegades.json) |
@@ -1230,7 +1229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are Not Alone | 182839 | [182839-you-are-not-alone.json](./182839-you-are-not-alone.json) |
 | You Are Not Bunnygirl | 192815 | [192815-you-are-not-bunnygirl.json](./192815-you-are-not-bunnygirl.json) |
 | You Are Not Immune to Lava | 59605 | [59605-you-are-not-immune-to-lava.json](./59605-you-are-not-immune-to-lava.json) |
-| You Are Not the Hero | 16909 | [16909-you-are-not-the-hero.json](./16909-you-are-not-the-hero.json) |
 | You are now Possessed | 219099 | [219099-you-are-now-possessed.json](./219099-you-are-now-possessed.json) |
 | You Are Peter Shorts | 248919 | [248919-you-are-peter-shorts.json](./248919-you-are-peter-shorts.json) |
 | You are Pig Sitter | 126682 | [126682-you-are-pig-sitter.json](./126682-you-are-pig-sitter.json) |
@@ -1299,13 +1297,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Don't Know Jack | 144785 | [144785-you-dont-know-jack.json](./144785-you-dont-know-jack.json) |
 | You Don't Know Jack | 198993 | [198993-you-dont-know-jack.json](./198993-you-dont-know-jack.json) |
 | You Don't Know Jack | 5304 | [5304-you-dont-know-jack.json](./5304-you-dont-know-jack.json) |
-| You Don't Know Jack Movies | 16785 | [16785-you-dont-know-jack-movies.json](./16785-you-dont-know-jack-movies.json) |
 | You Don't Know Jack Presented by Masatoshi Hamada | 391562 | [391562-you-dont-know-jack-presented-by-masatoshi-hamada.json](./391562-you-dont-know-jack-presented-by-masatoshi-hamada.json) |
 | You Don't Know Jack Sports | 16786 | [16786-you-dont-know-jack-sports.json](./16786-you-dont-know-jack-sports.json) |
-| You Don't Know Jack Television | 16787 | [16787-you-dont-know-jack-television.json](./16787-you-dont-know-jack-television.json) |
-| You Don't Know Jack Vol. 2 | 16782 | [16782-you-dont-know-jack-vol-2.json](./16782-you-dont-know-jack-vol-2.json) |
 | You Don't Know Jack Vol. 4: The Ride | 16784 | [16784-you-dont-know-jack-vol-4-the-ride.json](./16784-you-dont-know-jack-vol-4-the-ride.json) |
-| You Don't Know Jack Vol. 6: The Lost Gold | 16789 | [16789-you-dont-know-jack-vol-6-the-lost-gold.json](./16789-you-dont-know-jack-vol-6-the-lost-gold.json) |
 | You Don't Know Jack: 5th Dementia | 73383 | [73383-you-dont-know-jack-5th-dementia.json](./73383-you-dont-know-jack-5th-dementia.json) |
 | You Don't Know Jack: Censored | 200609 | [200609-you-dont-know-jack-censored.json](./200609-you-dont-know-jack-censored.json) |
 | You Don't Know Jack: Jumbo | 205804 | [205804-you-dont-know-jack-jumbo.json](./205804-you-dont-know-jack-jumbo.json) |
