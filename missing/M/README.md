@@ -3282,6 +3282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mammon: Devil Help | 216637 | [216637-mammon-devil-help.json](./216637-mammon-devil-help.json) |
 | Mammon’s Wager | 405820 | [405820-mammon-s-wager.json](./405820-mammon-s-wager.json) |
 | Mammoth | 141979 | [141979-mammoth.json](./141979-mammoth.json) |
+| Mammoth Hunt | 433355 | [433355-mammoth-hunt.json](./433355-mammoth-hunt.json) |
 | Mammoth Mini Golf AR | 87202 | [87202-mammoth-mini-golf-ar.json](./87202-mammoth-mini-golf-ar.json) |
 | Mammy Talk DS | 130391 | [130391-mammy-talk-ds.json](./130391-mammy-talk-ds.json) |
 | MamoBall | 208365 | [208365-mamoball.json](./208365-mamoball.json) |
@@ -9357,6 +9358,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Megafortress: Operation Skymaster | 245175 | [245175-megafortress-operation-skymaster.json](./245175-megafortress-operation-skymaster.json) |
 | Megafortress: Operation Sledgehammer | 245174 | [245174-megafortress-operation-sledgehammer.json](./245174-megafortress-operation-sledgehammer.json) |
 | MegaGlest | 29772 | [29772-megaglest.json](./29772-megaglest.json) |
+| MegaGo | 433400 | [433400-megago.json](./433400-megago.json) |
 | MegaGum | 403810 | [403810-megagum.json](./403810-megagum.json) |
 | Megagun | 408538 | [408538-megagun.json](./408538-megagun.json) |
 | Megajump | 174077 | [174077-megajump.json](./174077-megajump.json) |
@@ -13503,6 +13505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MildTini | 196405 | [196405-mildtini.json](./196405-mildtini.json) |
 | Mile 27 | 413767 | [413767-mile-27.json](./413767-mile-27.json) |
 | Mile Bones | 83480 | [83480-mile-bones.json](./83480-mile-bones.json) |
+| Mile High Club | 433357 | [433357-mile-high-club.json](./433357-mile-high-club.json) |
 | Mile High Pinball | 6266 | [6266-mile-high-pinball.json](./6266-mile-high-pinball.json) |
 | Mile High Taxi | 217387 | [217387-mile-high-taxi.json](./217387-mile-high-taxi.json) |
 | Mile High Taxi: Race Mode | 260931 | [260931-mile-high-taxi-race-mode.json](./260931-mile-high-taxi-race-mode.json) |
