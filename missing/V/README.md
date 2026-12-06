@@ -1232,7 +1232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vector Surge | 414181 | [414181-vector-surge.json](./414181-vector-surge.json) |
 | Vector TD | 42804 | [42804-vector-td.json](./42804-vector-td.json) |
 | Vector the Crocodile in Sonic the Hedgehog | 198530 | [198530-vector-the-crocodile-in-sonic-the-hedgehog.json](./198530-vector-the-crocodile-in-sonic-the-hedgehog.json) |
-| Vector Thrust | 16557 | [16557-vector-thrust.json](./16557-vector-thrust.json) |
 | Vector Vaders | 41983 | [41983-vector-vaders.json](./41983-vector-vaders.json) |
 | Vector Vaders Remix | 37536 | [37536-vector-vaders-remix.json](./37536-vector-vaders-remix.json) |
 | Vector Velocity | 75771 | [75771-vector-velocity.json](./75771-vector-velocity.json) |
@@ -3693,7 +3692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voice of Flowers | 274503 | [274503-voice-of-flowers.json](./274503-voice-of-flowers.json) |
 | Voice of God | 181349 | [181349-voice-of-god.json](./181349-voice-of-god.json) |
 | Voice of Nature | 386708 | [386708-voice-of-nature.json](./386708-voice-of-nature.json) |
-| Voice of Pripyat | 16920 | [16920-voice-of-pripyat.json](./16920-voice-of-pripyat.json) |
 | Voice of Steel | 216067 | [216067-voice-of-steel.json](./216067-voice-of-steel.json) |
 | Voice of the Killer | 150094 | [150094-voice-of-the-killer.json](./150094-voice-of-the-killer.json) |
 | Voice of the Ocean | 354004 | [354004-voice-of-the-ocean.json](./354004-voice-of-the-ocean.json) |
@@ -4229,7 +4227,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vowel Movements | 201364 | [201364-vowel-movements.json](./201364-vowel-movements.json) |
 | Vowelkit | 425717 | [425717-vowelkit.json](./425717-vowelkit.json) |
 | Vows of Eternity | 298872 | [298872-vows-of-eternity.json](./298872-vows-of-eternity.json) |
-| Vox | 16686 | [16686-vox.json](./16686-vox.json) |
 | Vox Battles | 282026 | [282026-vox-battles.json](./282026-vox-battles.json) |
 | Vox in Tenebris | 349314 | [349314-vox-in-tenebris.json](./349314-vox-in-tenebris.json) |
 | Vox Manipuli | 365319 | [365319-vox-manipuli.json](./365319-vox-manipuli.json) |
