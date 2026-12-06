@@ -4221,7 +4221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scraps and Patches | 111726 | [111726-scraps-and-patches.json](./111726-scraps-and-patches.json) |
 | Scraps of the Machine | 377683 | [377683-scraps-of-the-machine.json](./377683-scraps-of-the-machine.json) |
 | Scraps: Hellmouth Creek | 391580 | [391580-scraps-hellmouth-creek.json](./391580-scraps-hellmouth-creek.json) |
-| Scraps: Modular Vehicle Combat | 12816 | [12816-scraps-modular-vehicle-combat.json](./12816-scraps-modular-vehicle-combat.json) |
 | Scrapscrap | 432343 | [432343-scrapscrap.json](./432343-scrapscrap.json) |
 | Scrapshoot | 190840 | [190840-scrapshoot.json](./190840-scrapshoot.json) |
 | Scrapstorm | 429991 | [429991-scrapstorm.json](./429991-scrapstorm.json) |
@@ -12091,7 +12090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Signal Lost | 327358 | [327358-signal-lost.json](./327358-signal-lost.json) |
 | Signal Lost | 377331 | [377331-signal-lost.json](./377331-signal-lost.json) |
 | Signal Maze | 231821 | [231821-signal-maze.json](./231821-signal-maze.json) |
-| Signal Ops | 16734 | [16734-signal-ops.json](./16734-signal-ops.json) |
 | Signal Pit | 402651 | [402651-signal-pit.json](./402651-signal-pit.json) |
 | Signal Simulator | 99625 | [99625-signal-simulator.json](./99625-signal-simulator.json) |
 | Signal Snow | 421680 | [421680-signal-snow.json](./421680-signal-snow.json) |
@@ -13931,7 +13929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skar: The Hammer Returns | 64054 | [64054-skar-the-hammer-returns.json](./64054-skar-the-hammer-returns.json) |
 | Skara | 10833 | [10833-skara.json](./10833-skara.json) |
 | Skara | 398020 | [398020-skara.json](./398020-skara.json) |
-| Skara: The Blade Remains | 14379 | [14379-skara-the-blade-remains.json](./14379-skara-the-blade-remains.json) |
 | Skarab | 336034 | [336034-skarab.json](./336034-skarab.json) |
 | Skaramazuzu | 217029 | [217029-skaramazuzu.json](./217029-skaramazuzu.json) |
 | Skarbnik | 92968 | [92968-skarbnik.json](./92968-skarbnik.json) |
@@ -23741,7 +23738,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spaceflux | 137421 | [137421-spaceflux.json](./137421-spaceflux.json) |
 | SpaceFoes | 132931 | [132931-spacefoes.json](./132931-spacefoes.json) |
 | Spacefolk City | 178285 | [178285-spacefolk-city.json](./178285-spacefolk-city.json) |
-| Spaceforce Constellations | 16846 | [16846-spaceforce-constellations.json](./16846-spaceforce-constellations.json) |
 | Spaceforce Homeworld | 17081 | [17081-spaceforce-homeworld.json](./17081-spaceforce-homeworld.json) |
 | SpaceForce: Rogue Universe | 84145 | [84145-spaceforce-rogue-universe.json](./84145-spaceforce-rogue-universe.json) |
 | SpaceFrog VR | 113844 | [113844-spacefrog-vr.json](./113844-spacefrog-vr.json) |
@@ -29273,7 +29269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starlit World | 400322 | [400322-starlit-world.json](./400322-starlit-world.json) |
 | Starlit: Colony | 116198 | [116198-starlit-colony.json](./116198-starlit-colony.json) |
 | Starlite | 137057 | [137057-starlite.json](./137057-starlite.json) |
-| Starlite: Astronaut Rescue | 16879 | [16879-starlite-astronaut-rescue.json](./16879-starlite-astronaut-rescue.json) |
 | Starlite: Defender of Justice | 156687 | [156687-starlite-defender-of-justice.json](./156687-starlite-defender-of-justice.json) |
 | Starlite: Defender of Justice Ultimate HD Edition | 232982 | [232982-starlite-defender-of-justice-ultimate-hd-edition.json](./232982-starlite-defender-of-justice-ultimate-hd-edition.json) |
 | Starlock Arcana | 426839 | [426839-starlock-arcana.json](./426839-starlock-arcana.json) |
@@ -31382,7 +31377,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stock Car | 228833 | [228833-stock-car.json](./228833-stock-car.json) |
 | Stock Car Club | 429348 | [429348-stock-car-club.json](./429348-stock-car-club.json) |
 | Stock Car Crash | 43523 | [43523-stock-car-crash.json](./43523-stock-car-crash.json) |
-| Stock Car Extreme | 16966 | [16966-stock-car-extreme.json](./16966-stock-car-extreme.json) |
 | Stock Car Racer | 279216 | [279216-stock-car-racer.json](./279216-stock-car-racer.json) |
 | Stock Car Racing | 217978 | [217978-stock-car-racing.json](./217978-stock-car-racing.json) |
 | Stock Car Racing | 87867 | [87867-stock-car-racing.json](./87867-stock-car-racing.json) |
@@ -33593,7 +33587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sub Ninja | 228186 | [228186-sub-ninja.json](./228186-sub-ninja.json) |
 | Sub Optimal Co. | 345047 | [345047-sub-optimal-co.json](./345047-sub-optimal-co.json) |
 | Sub Rebellion | 43329 | [43329-sub-rebellion.json](./43329-sub-rebellion.json) |
-| Sub Rosa | 16951 | [16951-sub-rosa.json](./16951-sub-rosa.json) |
 | Sub Rosa | 81535 | [81535-sub-rosa.json](./81535-sub-rosa.json) |
 | Sub Rosa Tournament | 418293 | [418293-sub-rosa-tournament.json](./418293-sub-rosa-tournament.json) |
 | Sub Scan | 24466 | [24466-sub-scan.json](./24466-sub-scan.json) |
@@ -39447,7 +39440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Supreme OS | 211771 | [211771-supreme-os.json](./211771-supreme-os.json) |
 | Supreme Race on Highway | 195586 | [195586-supreme-race-on-highway.json](./195586-supreme-race-on-highway.json) |
 | Supreme Ruler | 15105 | [15105-supreme-ruler.json](./15105-supreme-ruler.json) |
-| Supreme Ruler 1936 | 16574 | [16574-supreme-ruler-1936.json](./16574-supreme-ruler-1936.json) |
 | Supreme Ruler 2020 Gold | 25062 | [25062-supreme-ruler-2020-gold.json](./25062-supreme-ruler-2020-gold.json) |
 | Supreme Ruler 2020: Global Crisis | 26931 | [26931-supreme-ruler-2020-global-crisis.json](./26931-supreme-ruler-2020-global-crisis.json) |
 | Supreme Ruler 2020: Gold Edition | 51934 | [51934-supreme-ruler-2020-gold-edition.json](./51934-supreme-ruler-2020-gold-edition.json) |
