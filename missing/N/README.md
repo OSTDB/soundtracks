@@ -49,7 +49,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | N.O.V.A. Near Orbit Vanguard Alliance | 141713 | [141713-n-o-v-a-near-orbit-vanguard-alliance.json](./141713-n-o-v-a-near-orbit-vanguard-alliance.json) |
 | N.O.V.A.: Near Orbit Vanguard Alliance | 19316 | [19316-n-o-v-a-near-orbit-vanguard-alliance.json](./19316-n-o-v-a-near-orbit-vanguard-alliance.json) |
 | N.O.X. | 369872 | [369872-n-o-x.json](./369872-n-o-x.json) |
-| N.P.P.D. Rush: The Milk of Ultraviolet | 9770 | [9770-n-p-p-d-rush-the-milk-of-ultraviolet.json](./9770-n-p-p-d-rush-the-milk-of-ultraviolet.json) |
 | N.R.V | 378223 | [378223-n-r-v.json](./378223-n-r-v.json) |
 | N.U.D.E.@ Natural Ultimate Digital Experiment | 5940 | [5940-n-u-d-e-natural-ultimate-digital-experiment.json](./5940-n-u-d-e-natural-ultimate-digital-experiment.json) |
 | N.U.T.Z. | 99490 | [99490-n-u-t-z.json](./99490-n-u-t-z.json) |
@@ -92,7 +91,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nacah | 71348 | [71348-nacah.json](./71348-nacah.json) |
 | Nachkriegsratten Punk-Rock Puzzle | 203300 | [203300-nachkriegsratten-punk-rock-puzzle.json](./203300-nachkriegsratten-punk-rock-puzzle.json) |
 | Nacho Chihuahua: The Movie - The Game | 411877 | [411877-nacho-chihuahua-the-movie-the-game.json](./411877-nacho-chihuahua-the-movie-the-game.json) |
-| Nacho Libre | 7997 | [7997-nacho-libre.json](./7997-nacho-libre.json) |
 | Nacho Trave vs. Joako Tronico | 323357 | [323357-nacho-trave-vs-joako-tronico.json](./323357-nacho-trave-vs-joako-tronico.json) |
 | NachoCado | 246084 | [246084-nachocado.json](./246084-nachocado.json) |
 | Nacht-sama is quitting being the demon king! | 262788 | [262788-nacht-sama-is-quitting-being-the-demon-king.json](./262788-nacht-sama-is-quitting-being-the-demon-king.json) |
@@ -1128,7 +1126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Natural Selection 2 - Deluxe DLC | 93808 | [93808-natural-selection-2-deluxe-dlc.json](./93808-natural-selection-2-deluxe-dlc.json) |
 | Natural Selection 2: Combat | 17566 | [17566-natural-selection-2-combat.json](./17566-natural-selection-2-combat.json) |
 | Natural Selection University | 335390 | [335390-natural-selection-university.json](./335390-natural-selection-university.json) |
-| Natural Soccer | 10589 | [10589-natural-soccer.json](./10589-natural-soccer.json) |
 | Natural Spirit | 217192 | [217192-natural-spirit.json](./217192-natural-spirit.json) |
 | Natural Threat 2 | 53401 | [53401-natural-threat-2.json](./53401-natural-threat-2.json) |
 | Natural Threat: Ominous Shores | 54248 | [54248-natural-threat-ominous-shores.json](./54248-natural-threat-ominous-shores.json) |
@@ -1505,7 +1502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NBA Baller Beats | 47414 | [47414-nba-baller-beats.json](./47414-nba-baller-beats.json) |
 | NBA Ballers | 5948 | [5948-nba-ballers.json](./5948-nba-ballers.json) |
 | NBA Ballers: Chosen One | 7106 | [7106-nba-ballers-chosen-one.json](./7106-nba-ballers-chosen-one.json) |
-| NBA Ballers: Phenom | 5949 | [5949-nba-ballers-phenom.json](./5949-nba-ballers-phenom.json) |
 | NBA Ballers: Rebound | 72721 | [72721-nba-ballers-rebound.json](./72721-nba-ballers-rebound.json) |
 | NBA Basketball 2000 | 24114 | [24114-nba-basketball-2000.json](./24114-nba-basketball-2000.json) |
 | NBA Bounce | 358532 | [358532-nba-bounce.json](./358532-nba-bounce.json) |
@@ -2627,7 +2623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neoclip | 259675 | [259675-neoclip.json](./259675-neoclip.json) |
 | Neoclyps | 297438 | [297438-neoclyps.json](./297438-neoclyps.json) |
 | NeoCoins | 362268 | [362268-neocoins.json](./362268-neocoins.json) |
-| Neocolonialism | 9884 | [9884-neocolonialism.json](./9884-neocolonialism.json) |
 | Neocon Tower Defence 3 | 297157 | [297157-neocon-tower-defence-3.json](./297157-neocon-tower-defence-3.json) |
 | NeoCore: Dark Depths | 140877 | [140877-neocore-dark-depths.json](./140877-neocore-dark-depths.json) |
 | Neocron | 19706 | [19706-neocron.json](./19706-neocron.json) |
@@ -4552,7 +4547,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nichijou: Uchuujin | 63077 | [63077-nichijou-uchuujin.json](./63077-nichijou-uchuujin.json) |
 | Nichiyoubi ni Uchuujin ga…? | 77544 | [77544-nichiyoubi-ni-uchuujin-ga.json](./77544-nichiyoubi-ni-uchuujin-ga.json) |
 | Nicholas' Weird Adventure | 387941 | [387941-nicholas-weird-adventure.json](./387941-nicholas-weird-adventure.json) |
-| Nicholas' Weird Adventure 2 | 433295 | [433295-nicholas-weird-adventure-2.json](./433295-nicholas-weird-adventure-2.json) |
 | Nick | 29921 | [29921-nick.json](./29921-nick.json) |
 | Nick Beard: The Fedora of Destiny | 104880 | [104880-nick-beard-the-fedora-of-destiny.json](./104880-nick-beard-the-fedora-of-destiny.json) |
 | Nick Bounty: A Case of the Crabs | 219150 | [219150-nick-bounty-a-case-of-the-crabs.json](./219150-nick-bounty-a-case-of-the-crabs.json) |
@@ -8728,7 +8722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Numb Nimbus | 271183 | [271183-numb-nimbus.json](./271183-numb-nimbus.json) |
 | Numb: Just Don't Think About It | 255103 | [255103-numb-just-dont-think-about-it.json](./255103-numb-just-dont-think-about-it.json) |
 | Numb3r Catch3r | 256164 | [256164-numb3r-catch3r.json](./256164-numb3r-catch3r.json) |
-| Numba Deluxe | 10603 | [10603-numba-deluxe.json](./10603-numba-deluxe.json) |
 | Numbako | 419190 | [419190-numbako.json](./419190-numbako.json) |
 | Numbala | 111453 | [111453-numbala.json](./111453-numbala.json) |
 | Number | 127587 | [127587-number.json](./127587-number.json) |
