@@ -1556,7 +1556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kawaii Hentai Sexy Girls | 286738 | [286738-kawaii-hentai-sexy-girls.json](./286738-kawaii-hentai-sexy-girls.json) |
 | Kawaii Home Design | 118754 | [118754-kawaii-home-design.json](./118754-kawaii-home-design.json) |
 | Kawaii Islands | 176880 | [176880-kawaii-islands.json](./176880-kawaii-islands.json) |
-| Kawaii Kaiju: Beam! | 433127 | [433127-kawaii-kaiju-beam.json](./433127-kawaii-kaiju-beam.json) |
 | Kawaii Killer | 121929 | [121929-kawaii-killer.json](./121929-kawaii-killer.json) |
 | Kawaii Kingdom | 255890 | [255890-kawaii-kingdom.json](./255890-kawaii-kingdom.json) |
 | Kawaii Kitchen | 326492 | [326492-kawaii-kitchen.json](./326492-kawaii-kitchen.json) |
@@ -4220,7 +4219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings of Wings | 129831 | [129831-kings-of-wings.json](./129831-kings-of-wings.json) |
 | Kings on the Corner | 411290 | [411290-kings-on-the-corner.json](./411290-kings-on-the-corner.json) |
 | Kings Origin | 375714 | [375714-kings-origin.json](./375714-kings-origin.json) |
-| Kings Rift | 433153 | [433153-kings-rift.json](./433153-kings-rift.json) |
 | Kings Shire | 237073 | [237073-kings-shire.json](./237073-kings-shire.json) |
 | Kings Town | 157361 | [157361-kings-town.json](./157361-kings-town.json) |
 | Kings' Cross | 112354 | [112354-kings-cross.json](./112354-kings-cross.json) |
@@ -4325,7 +4323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KiNoKoe: Tree's Voice | 217259 | [217259-kinokoe-trees-voice.json](./217259-kinokoe-trees-voice.json) |
 | Kinophobia | 375931 | [375931-kinophobia.json](./375931-kinophobia.json) |
 | KinPath | 354897 | [354897-kinpath.json](./354897-kinpath.json) |
-| Kins | 433108 | [433108-kins.json](./433108-kins.json) |
 | Kinshin Ingo Doteigari | 108945 | [108945-kinshin-ingo-doteigari.json](./108945-kinshin-ingo-doteigari.json) |
 | Kinsoku Ryokan | 426561 | [426561-kinsoku-ryokan.json](./426561-kinsoku-ryokan.json) |
 | Kinstrife | 277774 | [277774-kinstrife.json](./277774-kinstrife.json) |
@@ -5275,7 +5272,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knightcore Kingdom | 227514 | [227514-knightcore-kingdom.json](./227514-knightcore-kingdom.json) |
 | Knightcore Universal | 188257 | [188257-knightcore-universal.json](./188257-knightcore-universal.json) |
 | Knightczech: The beginning | 145446 | [145446-knightczech-the-beginning.json](./145446-knightczech-the-beginning.json) |
-| KnighTD | 433092 | [433092-knightd.json](./433092-knightd.json) |
 | Knighted | 148079 | [148079-knighted.json](./148079-knighted.json) |
 | Knightess | 262943 | [262943-knightess.json](./262943-knightess.json) |
 | Knightess in Debt | 272973 | [272973-knightess-in-debt.json](./272973-knightess-in-debt.json) |
@@ -6979,6 +6975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kumamaru Adventure | 297638 | [297638-kumamaru-adventure.json](./297638-kumamaru-adventure.json) |
 | Kumamon Bomber Puzzle de Kumamon Taisou | 222441 | [222441-kumamon-bomber-puzzle-de-kumamon-taisou.json](./222441-kumamon-bomber-puzzle-de-kumamon-taisou.json) |
 | Kumamon Run | 283275 | [283275-kumamon-run.json](./283275-kumamon-run.json) |
+| Kumanchu Royale | 430450 | [430450-kumanchu-royale.json](./430450-kumanchu-royale.json) |
 | Kumari Samsara: The Living Goddess | 402909 | [402909-kumari-samsara-the-living-goddess.json](./402909-kumari-samsara-the-living-goddess.json) |
 | Kumarn: The Wandering Spirit | 360910 | [360910-kumarn-the-wandering-spirit.json](./360910-kumarn-the-wandering-spirit.json) |
 | Kumasama | 382730 | [382730-kumasama.json](./382730-kumasama.json) |
