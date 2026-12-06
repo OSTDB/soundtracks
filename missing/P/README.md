@@ -578,6 +578,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pack Per Duck | 157092 | [157092-pack-per-duck.json](./157092-pack-per-duck.json) |
 | Pack Playlink That's You! + Knowledge is Power + Singstar Celebration + Hidden Agenda | 145334 | [145334-pack-playlink-thats-you-knowledge-is-power-singstar-celebration-hidden-agenda.json](./145334-pack-playlink-thats-you-knowledge-is-power-singstar-celebration-hidden-agenda.json) |
 | Pack Powersports | 112892 | [112892-pack-powersports.json](./112892-pack-powersports.json) |
+| Pack Ripper | 433052 | [433052-pack-ripper.json](./433052-pack-ripper.json) |
 | Pack-a-Boom | 397515 | [397515-pack-a-boom.json](./397515-pack-a-boom.json) |
 | Pack'n Boy | 138652 | [138652-packn-boy.json](./138652-packn-boy.json) |
 | Package | 234402 | [234402-package.json](./234402-package.json) |
@@ -717,6 +718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Padel Pro World Tour | 409553 | [409553-padel-pro-world-tour.json](./409553-padel-pro-world-tour.json) |
 | PadlessBox | 432275 | [432275-padlessbox.json](./432275-padlessbox.json) |
 | Padria Online | 55553 | [55553-padria-online.json](./55553-padria-online.json) |
+| PAEBactory | 433064 | [433064-paebactory.json](./433064-paebactory.json) |
 | PafuPafu | 310844 | [310844-pafupafu.json](./310844-pafupafu.json) |
 | Pagan Age | 167465 | [167465-pagan-age.json](./167465-pagan-age.json) |
 | Pagan Gods | 293350 | [293350-pagan-gods.json](./293350-pagan-gods.json) |
@@ -11276,6 +11278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Playboy Manager | 68309 | [68309-playboy-manager.json](./68309-playboy-manager.json) |
 | Playboy: The Mansion - Gold Edition | 209367 | [209367-playboy-the-mansion-gold-edition.json](./209367-playboy-the-mansion-gold-edition.json) |
 | Playboy: The Mansion - Private Party | 68037 | [68037-playboy-the-mansion-private-party.json](./68037-playboy-the-mansion-private-party.json) |
+| PlayCard Football | 432900 | [432900-playcard-football.json](./432900-playcard-football.json) |
 | PlayChapas | 177934 | [177934-playchapas.json](./177934-playchapas.json) |
 | PlayCOQ: The Coop Defender | 317309 | [317309-playcoq-the-coop-defender.json](./317309-playcoq-the-coop-defender.json) |
 | Playcraft | 103960 | [103960-playcraft.json](./103960-playcraft.json) |
@@ -15965,6 +15968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pragmata: Shelter Variety Pack | 385179 | [385179-pragmata-shelter-variety-pack.json](./385179-pragmata-shelter-variety-pack.json) |
 | Pragmatics | 326068 | [326068-pragmatics.json](./326068-pragmatics.json) |
 | Prague Metro Simulator: Passenger Transport | 207813 | [207813-prague-metro-simulator-passenger-transport.json](./207813-prague-metro-simulator-passenger-transport.json) |
+| Prague Tram Simulator | 433079 | [433079-prague-tram-simulator.json](./433079-prague-tram-simulator.json) |
 | Prairie Dog Hunt | 319120 | [319120-prairie-dog-hunt.json](./319120-prairie-dog-hunt.json) |
 | Prairie Survival | 170629 | [170629-prairie-survival.json](./170629-prairie-survival.json) |
 | Praise Be Evangeline | 420963 | [420963-praise-be-evangeline.json](./420963-praise-be-evangeline.json) |
