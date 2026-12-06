@@ -5375,7 +5375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Forest | 363580 | [363580-white-forest.json](./363580-white-forest.json) |
 | White Girl | 165598 | [165598-white-girl.json](./165598-white-girl.json) |
 | White Hat | 267112 | [267112-white-hat.json](./267112-white-hat.json) |
-| White Haven Mysteries | 17201 | [17201-white-haven-mysteries.json](./17201-white-haven-mysteries.json) |
 | White Heart Baekgu | 209290 | [209290-white-heart-baekgu.json](./209290-white-heart-baekgu.json) |
 | White Heart Baekgu 3 | 209292 | [209292-white-heart-baekgu-3.json](./209292-white-heart-baekgu-3.json) |
 | White Heart Baekgu's Second Story | 209291 | [209291-white-heart-baekgus-second-story.json](./209291-white-heart-baekgus-second-story.json) |
