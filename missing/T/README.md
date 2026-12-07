@@ -11815,6 +11815,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Gray Man | 226599 | [226599-the-gray-man.json](./226599-the-gray-man.json) |
 | The Gray Painter | 396848 | [396848-the-gray-painter.json](./396848-the-gray-painter.json) |
 | The Gray Wolf and The Little Lamb | 245003 | [245003-the-gray-wolf-and-the-little-lamb.json](./245003-the-gray-wolf-and-the-little-lamb.json) |
+| The Gray-Crowned Reincarnate | 433506 | [433506-the-gray-crowned-reincarnate.json](./433506-the-gray-crowned-reincarnate.json) |
 | The Great | 211959 | [211959-the-great.json](./211959-the-great.json) |
 | The Great 48 | 424037 | [424037-the-great-48.json](./424037-the-great-48.json) |
 | The Great Ace Attorney 2: Resolve | 146081 | [146081-the-great-ace-attorney-2-resolve.json](./146081-the-great-ace-attorney-2-resolve.json) |
@@ -13743,6 +13744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lands of Eldyn | 140960 | [140960-the-lands-of-eldyn.json](./140960-the-lands-of-eldyn.json) |
 | The Lands of Hyberian | 289996 | [289996-the-lands-of-hyberian.json](./289996-the-lands-of-hyberian.json) |
 | The Lantern of the Laughless Saint | 387817 | [387817-the-lantern-of-the-laughless-saint.json](./387817-the-lantern-of-the-laughless-saint.json) |
+| The Lantern Spirits | 433476 | [433476-the-lantern-spirits.json](./433476-the-lantern-spirits.json) |
 | The Lar | 118380 | [118380-the-lar.json](./118380-the-lar.json) |
 | The Lara Croft Collection | 253646 | [253646-the-lara-croft-collection.json](./253646-the-lara-croft-collection.json) |
 | The Larper | 402988 | [402988-the-larper.json](./402988-the-larper.json) |
@@ -21579,6 +21581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Walking Dead: All-Stars | 208122 | [208122-the-walking-dead-all-stars.json](./208122-the-walking-dead-all-stars.json) |
 | The Walking Dead: Assault | 22173 | [22173-the-walking-dead-assault.json](./22173-the-walking-dead-assault.json) |
 | The Walking Dead: Betrayal | 259748 | [259748-the-walking-dead-betrayal.json](./259748-the-walking-dead-betrayal.json) |
+| The Walking Dead: Dead Reckoning | 433521 | [433521-the-walking-dead-dead-reckoning.json](./433521-the-walking-dead-dead-reckoning.json) |
 | The Walking Dead: Destinies | 262261 | [262261-the-walking-dead-destinies.json](./262261-the-walking-dead-destinies.json) |
 | The Walking Dead: Empires | 277170 | [277170-the-walking-dead-empires.json](./277170-the-walking-dead-empires.json) |
 | The Walking Dead: Game of the Year Edition | 407756 | [407756-the-walking-dead-game-of-the-year-edition.json](./407756-the-walking-dead-game-of-the-year-edition.json) |
