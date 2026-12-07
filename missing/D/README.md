@@ -12813,7 +12813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divilethion | 176299 | [176299-divilethion.json](./176299-divilethion.json) |
 | Divilixa | 149456 | [149456-divilixa.json](./149456-divilixa.json) |
 | Divina | 293259 | [293259-divina.json](./293259-divina.json) |
-| Divina Comoedia: Vestibulum | 432931 | [432931-divina-comoedia-vestibulum.json](./432931-divina-comoedia-vestibulum.json) |
 | Divinastros | 306577 | [306577-divinastros.json](./306577-divinastros.json) |
 | Divination | 339102 | [339102-divination.json](./339102-divination.json) |
 | Divine | 229587 | [229587-divine.json](./229587-divine.json) |
