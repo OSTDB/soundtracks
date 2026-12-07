@@ -8378,6 +8378,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ping Pong Trick Shot 2 | 84823 | [84823-ping-pong-trick-shot-2.json](./84823-ping-pong-trick-shot-2.json) |
 | Ping Pong Trick Shot Evolution | 115059 | [115059-ping-pong-trick-shot-evolution.json](./115059-ping-pong-trick-shot-evolution.json) |
 | Ping Pong Up | 343711 | [343711-ping-pong-up.json](./343711-ping-pong-up.json) |
+| Ping Pong with Augments | 433623 | [433623-ping-pong-with-augments.json](./433623-ping-pong-with-augments.json) |
 | Ping Pong! | 199152 | [199152-ping-pong.json](./199152-ping-pong.json) |
 | Ping Profit: Internet Tycoon | 345646 | [345646-ping-profit-internet-tycoon.json](./345646-ping-profit-internet-tycoon.json) |
 | Ping Race | 300923 | [300923-ping-race.json](./300923-ping-race.json) |
@@ -11817,6 +11818,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PO'ed: Definitive Edition | 294706 | [294706-poed-definitive-edition.json](./294706-poed-definitive-edition.json) |
 | Poached : Hunt The Hunter | 163965 | [163965-poached-hunt-the-hunter.json](./163965-poached-hunt-the-hunter.json) |
 | Poacher | 93546 | [93546-poacher.json](./93546-poacher.json) |
+| Poarker | 433606 | [433606-poarker.json](./433606-poarker.json) |
 | Pobeg ot X1no i Frez1 | 420570 | [420570-pobeg-ot-x1no-i-frez1.json](./420570-pobeg-ot-x1no-i-frez1.json) |
 | Poca Mate | 381790 | [381790-poca-mate.json](./381790-poca-mate.json) |
 | Pocahontas | 209354 | [209354-pocahontas.json](./209354-pocahontas.json) |
