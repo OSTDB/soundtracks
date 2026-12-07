@@ -1471,7 +1471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You're My Favorite Person | 368409 | [368409-youre-my-favorite-person.json](./368409-youre-my-favorite-person.json) |
 | You're My Hero | 55934 | [55934-youre-my-hero.json](./55934-youre-my-hero.json) |
 | You're My Penguin | 254650 | [254650-youre-my-penguin.json](./254650-youre-my-penguin.json) |
-| You're My Poison | 432805 | [432805-youre-my-poison.json](./432805-youre-my-poison.json) |
 | You're Not a Rogue | 141657 | [141657-youre-not-a-rogue.json](./141657-youre-not-a-rogue.json) |
 | You're Not Actually Supposed To Die (At The Tournament Of Death) | 259365 | [259365-youre-not-actually-supposed-to-die-at-the-tournament-of-death.json](./259365-youre-not-actually-supposed-to-die-at-the-tournament-of-death.json) |
 | You're Not Family | 264515 | [264515-youre-not-family.json](./264515-youre-not-family.json) |
