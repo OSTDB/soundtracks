@@ -18495,6 +18495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soccer Bros | 325227 | [325227-soccer-bros.json](./325227-soccer-bros.json) |
 | Soccer But Different | 209666 | [209666-soccer-but-different.json](./209666-soccer-but-different.json) |
 | Soccer Cards | 93113 | [93113-soccer-cards.json](./93113-soccer-cards.json) |
+| Soccer Career Sim | 433188 | [433188-soccer-career-sim.json](./433188-soccer-career-sim.json) |
 | Soccer Challenge | 354674 | [354674-soccer-challenge.json](./354674-soccer-challenge.json) |
 | Soccer Challenge | 361111 | [361111-soccer-challenge.json](./361111-soccer-challenge.json) |
 | Soccer Champion | 123134 | [123134-soccer-champion.json](./123134-soccer-champion.json) |
@@ -21410,6 +21411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort in Silence | 429797 | [429797-sort-in-silence.json](./429797-sort-in-silence.json) |
 | Sort Inc. | 423077 | [423077-sort-inc.json](./423077-sort-inc.json) |
 | Sort It Together | 431781 | [431781-sort-it-together.json](./431781-sort-it-together.json) |
+| Sort It Together: The Cool Pack | 433201 | [433201-sort-it-together-the-cool-pack.json](./433201-sort-it-together-the-cool-pack.json) |
 | Sort It! | 268528 | [268528-sort-it.json](./268528-sort-it.json) |
 | Sort Items | 364024 | [364024-sort-items.json](./364024-sort-items.json) |
 | Sort Labs | 420319 | [420319-sort-labs.json](./420319-sort-labs.json) |
@@ -24086,6 +24088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spasms of Stupidity | 265725 | [265725-spasms-of-stupidity.json](./265725-spasms-of-stupidity.json) |
 | Spaß Taxi | 128396 | [128396-spa-taxi.json](./128396-spa-taxi.json) |
 | Spatial Anomaly | 372358 | [372358-spatial-anomaly.json](./372358-spatial-anomaly.json) |
+| Spatial Awareness | 433224 | [433224-spatial-awareness.json](./433224-spatial-awareness.json) |
 | Spatial Dip | 356317 | [356317-spatial-dip.json](./356317-spatial-dip.json) |
 | Spatial Ops | 324913 | [324913-spatial-ops.json](./324913-spatial-ops.json) |
 | Spatium Inter Nos | 184271 | [184271-spatium-inter-nos.json](./184271-spatium-inter-nos.json) |
@@ -27399,6 +27402,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | St. Chicken | 63759 | [63759-st-chicken.json](./63759-st-chicken.json) |
 | St. Luminous Jogakuin | 274401 | [274401-st-luminous-jogakuin.json](./274401-st-luminous-jogakuin.json) |
 | St. Maria Village | 295315 | [295315-st-maria-village.json](./295315-st-maria-village.json) |
+| St. Mary's 1985 | 433205 | [433205-st-marys-1985.json](./433205-st-marys-1985.json) |
 | St. Nick | 42198 | [42198-st-nick.json](./42198-st-nick.json) |
 | St. Nick's: Dash Away All! | 184931 | [184931-st-nicks-dash-away-all.json](./184931-st-nicks-dash-away-all.json) |
 | St. Nozomi | 418120 | [418120-st-nozomi.json](./418120-st-nozomi.json) |
@@ -27722,6 +27726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Apprentice: Magical Murder Mystery | 153909 | [153909-star-apprentice-magical-murder-mystery.json](./153909-star-apprentice-magical-murder-mystery.json) |
 | Star Aquarium | 348803 | [348803-star-aquarium.json](./348803-star-aquarium.json) |
 | Star Archer | 337982 | [337982-star-archer.json](./337982-star-archer.json) |
+| Star Archive: Tidying Up Is a Kind of Magic | 433180 | [433180-star-archive-tidying-up-is-a-kind-of-magic.json](./433180-star-archive-tidying-up-is-a-kind-of-magic.json) |
 | Star Armada | 261595 | [261595-star-armada.json](./261595-star-armada.json) |
 | Star Arthur Densetsu I: Wakusei Mephius | 65513 | [65513-star-arthur-densetsu-i-wakusei-mephius.json](./65513-star-arthur-densetsu-i-wakusei-mephius.json) |
 | Star Arthur Densetsu II: Ankoku Seiun | 67418 | [67418-star-arthur-densetsu-ii-ankoku-seiun.json](./67418-star-arthur-densetsu-ii-ankoku-seiun.json) |
@@ -33384,6 +33389,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stuffo the Puzzle Bot | 236848 | [236848-stuffo-the-puzzle-bot.json](./236848-stuffo-the-puzzle-bot.json) |
 | Stufft TD | 358604 | [358604-stufft-td.json](./358604-stufft-td.json) |
 | Stug | 180219 | [180219-stug.json](./180219-stug.json) |
+| Stugna | 433220 | [433220-stugna.json](./433220-stugna.json) |
 | Stumble And Fall | 310388 | [310388-stumble-and-fall.json](./310388-stumble-and-fall.json) |
 | Stumble Guys: Astro Sagittarius | 331565 | [331565-stumble-guys-astro-sagittarius.json](./331565-stumble-guys-astro-sagittarius.json) |
 | Stumble Guys: Bacon | 331572 | [331572-stumble-guys-bacon.json](./331572-stumble-guys-bacon.json) |
