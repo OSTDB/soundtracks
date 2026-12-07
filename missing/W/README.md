@@ -7765,6 +7765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizard Mike | 195484 | [195484-wizard-mike.json](./195484-wizard-mike.json) |
 | Wizard Mukbang: The Game | 289898 | [289898-wizard-mukbang-the-game.json](./289898-wizard-mukbang-the-game.json) |
 | Wizard of foam Magic | 282192 | [282192-wizard-of-foam-magic.json](./282192-wizard-of-foam-magic.json) |
+| Wizard of Hunting Life | 433635 | [433635-wizard-of-hunting-life.json](./433635-wizard-of-hunting-life.json) |
 | Wizard of Id's WizType | 94614 | [94614-wizard-of-ids-wiztype.json](./94614-wizard-of-ids-wiztype.json) |
 | Wizard of Legend | 19935 | [19935-wizard-of-legend.json](./19935-wizard-of-legend.json) |
 | Wizard of Legend 2 | 250160 | [250160-wizard-of-legend-2.json](./250160-wizard-of-legend-2.json) |
