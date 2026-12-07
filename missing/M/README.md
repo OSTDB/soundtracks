@@ -1728,6 +1728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magical Girl Sae Vol.1 | 97778 | [97778-magical-girl-sae-vol-1.json](./97778-magical-girl-sae-vol-1.json) |
 | Magical Girl Sarah: Her Dark Skin Clouded White With Cum | 82794 | [82794-magical-girl-sarah-her-dark-skin-clouded-white-with-cum.json](./82794-magical-girl-sarah-her-dark-skin-clouded-white-with-cum.json) |
 | Magical girl story | 193811 | [193811-magical-girl-story.json](./193811-magical-girl-story.json) |
+| Magical Girl Sweetheart | 433494 | [433494-magical-girl-sweetheart.json](./433494-magical-girl-sweetheart.json) |
 | Magical Girl Witch Trials | 324791 | [324791-magical-girl-witch-trials.json](./324791-magical-girl-witch-trials.json) |
 | Magical Girl Witch Trials: Famitsu DX Pack | 403787 | [403787-magical-girl-witch-trials-famitsu-dx-pack.json](./403787-magical-girl-witch-trials-famitsu-dx-pack.json) |
 | Magical Girl Yusya-chan and the Labyrinth of Lust | 406694 | [406694-magical-girl-yusya-chan-and-the-labyrinth-of-lust.json](./406694-magical-girl-yusya-chan-and-the-labyrinth-of-lust.json) |
@@ -17216,6 +17217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moki: The Escape | 238725 | [238725-moki-the-escape.json](./238725-moki-the-escape.json) |
 | Mokis | 412678 | [412678-mokis.json](./412678-mokis.json) |
 | MokMok | 54492 | [54492-mokmok.json](./54492-mokmok.json) |
+| Moko Water Rescue | 433505 | [433505-moko-water-rescue.json](./433505-moko-water-rescue.json) |
 | Moko's Advice | 127079 | [127079-mokos-advice.json](./127079-mokos-advice.json) |
 | MokoFied | 423797 | [423797-mokofied.json](./423797-mokofied.json) |
 | Mokoko | 127005 | [127005-mokoko.json](./127005-mokoko.json) |
@@ -19248,6 +19250,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moonblood | 257418 | [257418-moonblood.json](./257418-moonblood.json) |
 | Moonblood Mountain | 423221 | [423221-moonblood-mountain.json](./423221-moonblood-mountain.json) |
 | Moonbound | 186550 | [186550-moonbound.json](./186550-moonbound.json) |
+| Moonbound | 433527 | [433527-moonbound.json](./433527-moonbound.json) |
 | Moonbow Idle: Dark Fantasy Auto Battler | 428262 | [428262-moonbow-idle-dark-fantasy-auto-battler.json](./428262-moonbow-idle-dark-fantasy-auto-battler.json) |
 | Moonbreaker | 214405 | [214405-moonbreaker.json](./214405-moonbreaker.json) |
 | Moonbreaker: Cosmetic Pack | 289523 | [289523-moonbreaker-cosmetic-pack.json](./289523-moonbreaker-cosmetic-pack.json) |
@@ -20380,6 +20383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moth Manor | 229771 | [229771-moth-manor.json](./229771-moth-manor.json) |
 | Moth Planet | 254585 | [254585-moth-planet.json](./254585-moth-planet.json) |
 | Moth Senses | 420000 | [420000-moth-senses.json](./420000-moth-senses.json) |
+| Moth Tea | 433528 | [433528-moth-tea.json](./433528-moth-tea.json) |
 | Moth Terra | 376457 | [376457-moth-terra.json](./376457-moth-terra.json) |
 | Moth to a Matchstick | 297563 | [297563-moth-to-a-matchstick.json](./297563-moth-to-a-matchstick.json) |
 | Moth-Kubit Grimes | 202777 | [202777-moth-kubit-grimes.json](./202777-moth-kubit-grimes.json) |
@@ -24784,6 +24788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mycelium Heaven | 272965 | [272965-mycelium-heaven.json](./272965-mycelium-heaven.json) |
 | Mycelium Mayhem | 364634 | [364634-mycelium-mayhem.json](./364634-mycelium-mayhem.json) |
 | Mycelium Protocol | 416000 | [416000-mycelium-protocol.json](./416000-mycelium-protocol.json) |
+| Mycelium Protocol: Prologue | 433499 | [433499-mycelium-protocol-prologue.json](./433499-mycelium-protocol-prologue.json) |
 | Mycelium: The Silent Contract | 343357 | [343357-mycelium-the-silent-contract.json](./343357-mycelium-the-silent-contract.json) |
 | Mychess | 73301 | [73301-mychess.json](./73301-mychess.json) |
 | Mychess II | 59886 | [59886-mychess-ii.json](./59886-mychess-ii.json) |
