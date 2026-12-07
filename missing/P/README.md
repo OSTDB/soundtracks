@@ -716,7 +716,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paddock Note '95 | 268522 | [268522-paddock-note-95.json](./268522-paddock-note-95.json) |
 | Paddy the Penguin | 358622 | [358622-paddy-the-penguin.json](./358622-paddy-the-penguin.json) |
 | Padel Pro World Tour | 409553 | [409553-padel-pro-world-tour.json](./409553-padel-pro-world-tour.json) |
-| PadlessBox | 432275 | [432275-padlessbox.json](./432275-padlessbox.json) |
 | Padria Online | 55553 | [55553-padria-online.json](./55553-padria-online.json) |
 | PAEBactory | 433064 | [433064-paebactory.json](./433064-paebactory.json) |
 | PafuPafu | 310844 | [310844-pafupafu.json](./310844-pafupafu.json) |
@@ -4366,7 +4365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pebble Witch | 151022 | [151022-pebble-witch.json](./151022-pebble-witch.json) |
 | Pebble's Bakery | 180714 | [180714-pebbles-bakery.json](./180714-pebbles-bakery.json) |
 | PebbleDash | 252448 | [252448-pebbledash.json](./252448-pebbledash.json) |
-| Pebblehold | 432306 | [432306-pebblehold.json](./432306-pebblehold.json) |
 | Pebbles | 419869 | [419869-pebbles.json](./419869-pebbles.json) |
 | Pebbles | 420199 | [420199-pebbles.json](./420199-pebbles.json) |
 | Pebbles Quest | 324337 | [324337-pebbles-quest.json](./324337-pebbles-quest.json) |
@@ -9411,7 +9409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Jumper | 192040 | [192040-pixel-jumper.json](./192040-pixel-jumper.json) |
 | Pixel Kane | 273439 | [273439-pixel-kane.json](./273439-pixel-kane.json) |
 | Pixel Killers - The Showdown | 56646 | [56646-pixel-killers-the-showdown.json](./56646-pixel-killers-the-showdown.json) |
-| Pixel Kingdom | 432232 | [432232-pixel-kingdom.json](./432232-pixel-kingdom.json) |
 | Pixel Knight | 252675 | [252675-pixel-knight.json](./252675-pixel-knight.json) |
 | Pixel Knight: Nation War | 428917 | [428917-pixel-knight-nation-war.json](./428917-pixel-knight-nation-war.json) |
 | Pixel Knights Online | 227375 | [227375-pixel-knights-online.json](./227375-pixel-knights-online.json) |
@@ -11617,7 +11614,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plotwords | 394116 | [394116-plotwords.json](./394116-plotwords.json) |
 | Plover | 180432 | [180432-plover.json](./180432-plover.json) |
 | Plow the Snow! | 217105 | [217105-plow-the-snow.json](./217105-plow-the-snow.json) |
-| Plow-a-Lot | 432330 | [432330-plow-a-lot.json](./432330-plow-a-lot.json) |
 | Plowing | 276190 | [276190-plowing.json](./276190-plowing.json) |
 | Plowing Through | 271806 | [271806-plowing-through.json](./271806-plowing-through.json) |
 | Plox Neon | 80963 | [80963-plox-neon.json](./80963-plox-neon.json) |
@@ -16979,7 +16975,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prism Indigo DX | 298242 | [298242-prism-indigo-dx.json](./298242-prism-indigo-dx.json) |
 | Prism Panic | 396707 | [396707-prism-panic.json](./396707-prism-panic.json) |
 | Prism Pets | 85349 | [85349-prism-pets.json](./85349-prism-pets.json) |
-| Prism Planet | 432157 | [432157-prism-planet.json](./432157-prism-planet.json) |
 | Prism Queen's Heroine | 83934 | [83934-prism-queens-heroine.json](./83934-prism-queens-heroine.json) |
 | Prism Shift | 347090 | [347090-prism-shift.json](./347090-prism-shift.json) |
 | Prism TCG | 422865 | [422865-prism-tcg.json](./422865-prism-tcg.json) |
@@ -19044,7 +19039,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Propeller King | 207674 | [207674-propeller-king.json](./207674-propeller-king.json) |
 | Propeller Pete | 334178 | [334178-propeller-pete.json](./334178-propeller-pete.json) |
 | Propeller Rat | 318333 | [318333-propeller-rat.json](./318333-propeller-rat.json) |
-| Proper Football Boss | 432204 | [432204-proper-football-boss.json](./432204-proper-football-boss.json) |
 | Proper Tosser | 413493 | [413493-proper-tosser.json](./413493-proper-tosser.json) |
 | Property | 83593 | [83593-property.json](./83593-property.json) |
 | Property Brothers Home Design | 187801 | [187801-property-brothers-home-design.json](./187801-property-brothers-home-design.json) |
@@ -20058,7 +20052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PunBall | 226779 | [226779-punball.json](./226779-punball.json) |
 | Punch & Judy | 354584 | [354584-punch-and-judy.json](./354584-punch-and-judy.json) |
 | Punch A Bunch | 164128 | [164128-punch-a-bunch.json](./164128-punch-a-bunch.json) |
-| Punch a Hole Into My Chest | 432224 | [432224-punch-a-hole-into-my-chest.json](./432224-punch-a-hole-into-my-chest.json) |
 | Punch A Plant! | 306431 | [306431-punch-a-plant.json](./306431-punch-a-plant.json) |
 | Punch Arena | 390726 | [390726-punch-arena.json](./390726-punch-arena.json) |
 | Punch Ball Antonball | 313052 | [313052-punch-ball-antonball.json](./313052-punch-ball-antonball.json) |
@@ -20562,7 +20555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pursuit of the Pink Panther | 282735 | [282735-pursuit-of-the-pink-panther.json](./282735-pursuit-of-the-pink-panther.json) |
 | Puru-Chara Friends: Hoppe-chan to Sanrio Characters | 115185 | [115185-puru-chara-friends-hoppe-chan-to-sanrio-characters.json](./115185-puru-chara-friends-hoppe-chan-to-sanrio-characters.json) |
 | Purumui Purumui | 143677 | [143677-purumui-purumui.json](./143677-purumui-purumui.json) |
-| Pururun Pose Show | 432331 | [432331-pururun-pose-show.json](./432331-pururun-pose-show.json) |
 | Pururun! Shizuku-chan: Asonde Tanoshiku Nouryoku Up | 327618 | [327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json](./327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json) |
 | Push | 266965 | [266965-push.json](./266965-push.json) |
 | Push | 55799 | [55799-push.json](./55799-push.json) |
@@ -21236,7 +21228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Party VR | 246948 | [246948-puzzle-party-vr.json](./246948-puzzle-party-vr.json) |
 | Puzzle Party: 10 Games | 100175 | [100175-puzzle-party-10-games.json](./100175-puzzle-party-10-games.json) |
 | Puzzle Patrol | 126796 | [126796-puzzle-patrol.json](./126796-puzzle-patrol.json) |
-| Puzzle Peace | 432317 | [432317-puzzle-peace.json](./432317-puzzle-peace.json) |
 | Puzzle Pedestrians | 144276 | [144276-puzzle-pedestrians.json](./144276-puzzle-pedestrians.json) |
 | Puzzle Pedestrians | 147840 | [147840-puzzle-pedestrians.json](./147840-puzzle-pedestrians.json) |
 | Puzzle Pelago | 117200 | [117200-puzzle-pelago.json](./117200-puzzle-pelago.json) |
