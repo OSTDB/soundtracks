@@ -905,7 +905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Land of Zombies | 302387 | [302387-land-of-zombies.json](./302387-land-of-zombies.json) |
 | Land of Zympaia | 132761 | [132761-land-of-zympaia.json](./132761-land-of-zympaia.json) |
 | Land of Zympaia: The New Light | 191047 | [191047-land-of-zympaia-the-new-light.json](./191047-land-of-zympaia-the-new-light.json) |
-| Land Rush | 432272 | [432272-land-rush.json](./432272-land-rush.json) |
 | Land Sea Air Squad | 40085 | [40085-land-sea-air-squad.json](./40085-land-sea-air-squad.json) |
 | Land Sliders | 56094 | [56094-land-sliders.json](./56094-land-sliders.json) |
 | Land War | 115639 | [115639-land-war.json](./115639-land-war.json) |
@@ -8846,7 +8845,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lootfest Wars | 83945 | [83945-lootfest-wars.json](./83945-lootfest-wars.json) |
 | Lootfest2 | 233348 | [233348-lootfest2.json](./233348-lootfest2.json) |
 | Lootimals | 369547 | [369547-lootimals.json](./369547-lootimals.json) |
-| Looting Frogs | 432322 | [432322-looting-frogs.json](./432322-looting-frogs.json) |
 | Lootist | 316735 | [316735-lootist.json](./316735-lootist.json) |
 | Lootkeeper: Tidy Up the Loot | 423872 | [423872-lootkeeper-tidy-up-the-loot.json](./423872-lootkeeper-tidy-up-the-loot.json) |
 | LootLite | 144919 | [144919-lootlite.json](./144919-lootlite.json) |
@@ -9596,7 +9594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Lost Lost | 330507 | [330507-lost-lost-lost.json](./330507-lost-lost-lost.json) |
 | Lost Love Island | 278148 | [278148-lost-love-island.json](./278148-lost-love-island.json) |
 | Lost Luggage | 18501 | [18501-lost-luggage.json](./18501-lost-luggage.json) |
-| Lost Luggage | 432169 | [432169-lost-luggage.json](./432169-lost-luggage.json) |
 | Lost Lullabies: The Orphanage Chronicles | 304530 | [304530-lost-lullabies-the-orphanage-chronicles.json](./304530-lost-lullabies-the-orphanage-chronicles.json) |
 | Lost Lures | 387302 | [387302-lost-lures.json](./387302-lost-lures.json) |
 | Lost Luxury | 268896 | [268896-lost-luxury.json](./268896-lost-luxury.json) |
