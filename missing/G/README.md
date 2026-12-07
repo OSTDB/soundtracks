@@ -2052,6 +2052,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garbage Pail Kids Game | 102453 | [102453-garbage-pail-kids-game.json](./102453-garbage-pail-kids-game.json) |
 | Garbage Pail Kids: Mad Mike and the Quest for Stale Gum | 221146 | [221146-garbage-pail-kids-mad-mike-and-the-quest-for-stale-gum.json](./221146-garbage-pail-kids-mad-mike-and-the-quest-for-stale-gum.json) |
 | Garbage Pail Kids: The Game | 110049 | [110049-garbage-pail-kids-the-game.json](./110049-garbage-pail-kids-the-game.json) |
+| Garbage Payday | 433222 | [433222-garbage-payday.json](./433222-garbage-payday.json) |
 | Garbage Scow Captain | 317813 | [317813-garbage-scow-captain.json](./317813-garbage-scow-captain.json) |
 | Garbage Take Out Day | 353942 | [353942-garbage-take-out-day.json](./353942-garbage-take-out-day.json) |
 | Garbage Truck City Tycoon | 232257 | [232257-garbage-truck-city-tycoon.json](./232257-garbage-truck-city-tycoon.json) |
@@ -5619,6 +5620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glen Hoddle Soccer | 85907 | [85907-glen-hoddle-soccer.json](./85907-glen-hoddle-soccer.json) |
 | Glen-moril | 373831 | [373831-glen-moril.json](./373831-glen-moril.json) |
 | Glen: A Dull Journey into the Unremarkable | 306242 | [306242-glen-a-dull-journey-into-the-unremarkable.json](./306242-glen-a-dull-journey-into-the-unremarkable.json) |
+| Glenmara: Still Life Artist | 433239 | [433239-glenmara-still-life-artist.json](./433239-glenmara-still-life-artist.json) |
 | Glennhaven | 185540 | [185540-glennhaven.json](./185540-glennhaven.json) |
 | Glenwich Idle MMO | 397790 | [397790-glenwich-idle-mmo.json](./397790-glenwich-idle-mmo.json) |
 | Glest | 70145 | [70145-glest.json](./70145-glest.json) |
@@ -6351,6 +6353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Gold Castle | 156879 | [156879-go-gold-castle.json](./156879-go-gold-castle.json) |
 | Go Green! | 224050 | [224050-go-green.json](./224050-go-green.json) |
 | Go Guess | 89981 | [89981-go-guess.json](./89981-go-guess.json) |
+| Go Helicopter | 433214 | [433214-go-helicopter.json](./433214-go-helicopter.json) |
 | Go Hell Go Gou: Tsukiotoshitego | 378910 | [378910-go-hell-go-gou-tsukiotoshitego.json](./378910-go-hell-go-gou-tsukiotoshitego.json) |
 | Go Hell Go: Tsukiotoshiteko | 268002 | [268002-go-hell-go-tsukiotoshiteko.json](./268002-go-hell-go-tsukiotoshiteko.json) |
 | Go Hell Go: Tsukiotoshiteko - Limited Edition | 330079 | [330079-go-hell-go-tsukiotoshiteko-limited-edition.json](./330079-go-hell-go-tsukiotoshiteko-limited-edition.json) |
@@ -9714,6 +9717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravinoid | 128933 | [128933-gravinoid.json](./128933-gravinoid.json) |
 | Gravinull | 79159 | [79159-gravinull.json](./79159-gravinull.json) |
 | Gravion Orbital Drift | 422744 | [422744-gravion-orbital-drift.json](./422744-gravion-orbital-drift.json) |
+| Gravion Warp Racing | 433181 | [433181-gravion-warp-racing.json](./433181-gravion-warp-racing.json) |
 | Graviscape | 356011 | [356011-graviscape.json](./356011-graviscape.json) |
 | GraviSound | 109701 | [109701-gravisound.json](./109701-gravisound.json) |
 | Gravit | 365754 | [365754-gravit.json](./365754-gravit.json) |
