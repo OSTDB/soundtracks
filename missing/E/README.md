@@ -5035,7 +5035,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entropic Float | 203979 | [203979-entropic-float.json](./203979-entropic-float.json) |
 | Entropic Fracture | 369035 | [369035-entropic-fracture.json](./369035-entropic-fracture.json) |
 | Entropic Shop VR | 82036 | [82036-entropic-shop-vr.json](./82036-entropic-shop-vr.json) |
-| Entropic Signal | 432167 | [432167-entropic-signal.json](./432167-entropic-signal.json) |
 | Entropoly | 236738 | [236738-entropoly.json](./236738-entropoly.json) |
 | Entropy | 10277 | [10277-entropy.json](./10277-entropy.json) |
 | Entropy | 188667 | [188667-entropy.json](./188667-entropy.json) |
