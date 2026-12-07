@@ -5599,7 +5599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | See How the Cat Jumps | 379668 | [379668-see-how-the-cat-jumps.json](./379668-see-how-the-cat-jumps.json) |
 | See Light | 29088 | [29088-see-light.json](./29088-see-light.json) |
 | See Me | 97903 | [97903-see-me.json](./97903-see-me.json) |
-| See No Evil | 17642 | [17642-see-no-evil.json](./17642-see-no-evil.json) |
 | See No Fear | 243046 | [243046-see-no-fear.json](./243046-see-no-fear.json) |
 | See The Sky | 297707 | [297707-see-the-sky.json](./297707-see-the-sky.json) |
 | See Thru: Need a Friend? | 305333 | [305333-see-thru-need-a-friend.json](./305333-see-thru-need-a-friend.json) |
@@ -8627,7 +8626,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shape Theory | 244486 | [244486-shape-theory.json](./244486-shape-theory.json) |
 | Shape Together | 402374 | [402374-shape-together.json](./402374-shape-together.json) |
 | Shape Tunnel | 274306 | [274306-shape-tunnel.json](./274306-shape-tunnel.json) |
-| Shape Up | 20312 | [20312-shape-up.json](./20312-shape-up.json) |
 | Shape Up Battle Run | 364454 | [364454-shape-up-battle-run.json](./364454-shape-up-battle-run.json) |
 | Shape Up: Gold Edition | 227178 | [227178-shape-up-gold-edition.json](./227178-shape-up-gold-edition.json) |
 | Shape Up! | 427317 | [427317-shape-up.json](./427317-shape-up.json) |
@@ -21062,6 +21060,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonic.2017 | 313550 | [313550-sonic-2017.json](./313550-sonic-2017.json) |
 | Sonic.EXE | 45556 | [45556-sonic-exe.json](./45556-sonic-exe.json) |
 | Sonic.Exe 2: The Game | 341904 | [341904-sonic-exe-2-the-game.json](./341904-sonic-exe-2-the-game.json) |
+| Sonic.EXE Forever | 427164 | [427164-sonic-exe-forever.json](./427164-sonic-exe-forever.json) |
 | Sonic.EXE One Last Round | 307226 | [307226-sonic-exe-one-last-round.json](./307226-sonic-exe-one-last-round.json) |
 | Sonic.exe Plus! | 412839 | [412839-sonic-exe-plus.json](./412839-sonic-exe-plus.json) |
 | Sonic.Exe The Destiny | 360307 | [360307-sonic-exe-the-destiny.json](./360307-sonic-exe-the-destiny.json) |
@@ -28596,6 +28595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars: Galactic Battlegrounds Saga | 35596 | [35596-star-wars-galactic-battlegrounds-saga.json](./35596-star-wars-galactic-battlegrounds-saga.json) |
 | Star Wars: Galactic Defense | 75565 | [75565-star-wars-galactic-defense.json](./75565-star-wars-galactic-defense.json) |
 | Star Wars: Galactic Laser Pinball Game | 205709 | [205709-star-wars-galactic-laser-pinball-game.json](./205709-star-wars-galactic-laser-pinball-game.json) |
+| Star Wars: Galactic Racer - Deluxe Edition | 431489 | [431489-star-wars-galactic-racer-deluxe-edition.json](./431489-star-wars-galactic-racer-deluxe-edition.json) |
 | Star Wars: Galaxies - Starter Kit | 77212 | [77212-star-wars-galaxies-starter-kit.json](./77212-star-wars-galaxies-starter-kit.json) |
 | Star Wars: Galaxy of Heroes | 19577 | [19577-star-wars-galaxy-of-heroes.json](./19577-star-wars-galaxy-of-heroes.json) |
 | Star Wars: Grand Collection | 343557 | [343557-star-wars-grand-collection.json](./343557-star-wars-grand-collection.json) |
@@ -29869,6 +29869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | State.io | 304954 | [304954-state-io.json](./304954-state-io.json) |
 | Statecraft | 365852 | [365852-statecraft.json](./365852-statecraft.json) |
 | Statecraft: Corrupted Democracy | 289660 | [289660-statecraft-corrupted-democracy.json](./289660-statecraft-corrupted-democracy.json) |
+| Statefall | 432711 | [432711-statefall.json](./432711-statefall.json) |
 | Statele | 246240 | [246240-statele.json](./246240-statele.json) |
 | StateOS: The Political Sandbox | 417262 | [417262-stateos-the-political-sandbox.json](./417262-stateos-the-political-sandbox.json) |
 | Statera: Aurum | 275955 | [275955-statera-aurum.json](./275955-statera-aurum.json) |
