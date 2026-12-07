@@ -5400,6 +5400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nights in Pizzeria | 96815 | [96815-nights-in-pizzeria.json](./96815-nights-in-pizzeria.json) |
 | Nights into Dreams | 199025 | [199025-nights-into-dreams.json](./199025-nights-into-dreams.json) |
 | Nights Into Dreams | 19903 | [19903-nights-into-dreams.json](./19903-nights-into-dreams.json) |
+| Nights Into Dreams Shockwave | 433615 | [433615-nights-into-dreams-shockwave.json](./433615-nights-into-dreams-shockwave.json) |
 | Nights into Dreams: Pizza Tower | 265072 | [265072-nights-into-dreams-pizza-tower.json](./265072-nights-into-dreams-pizza-tower.json) |
 | Nights Into Dreams: Score Attack | 309017 | [309017-nights-into-dreams-score-attack.json](./309017-nights-into-dreams-score-attack.json) |
 | Nights into Dreams... | 198640 | [198640-nights-into-dreams.json](./198640-nights-into-dreams.json) |
@@ -6406,6 +6407,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitroplus Blasterz: Heroines Infinite Duel - Additional Color Variation 1 | 389467 | [389467-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-1.json](./389467-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-1.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Additional Color Variation 2 | 389468 | [389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json](./389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Limited Edition | 167134 | [167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json](./167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json) |
+| NitroStreet Racing | 433586 | [433586-nitrostreet-racing.json](./433586-nitrostreet-racing.json) |
 | Nitrous Firetruck | 236458 | [236458-nitrous-firetruck.json](./236458-nitrous-firetruck.json) |
 | Nitrous Fury | 385085 | [385085-nitrous-fury.json](./385085-nitrous-fury.json) |
 | Nitroverse | 189806 | [189806-nitroverse.json](./189806-nitroverse.json) |
@@ -6981,6 +6983,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nobelia | 224950 | [224950-nobelia.json](./224950-nobelia.json) |
 | Nobetsu Maku Nashi | 222693 | [222693-nobetsu-maku-nashi.json](./222693-nobetsu-maku-nashi.json) |
 | Nobility Simulator | 344621 | [344621-nobility-simulator.json](./344621-nobility-simulator.json) |
+| Nobiru Imouto | 433599 | [433599-nobiru-imouto.json](./433599-nobiru-imouto.json) |
 | Nobk Overlay | 314199 | [314199-nobk-overlay.json](./314199-nobk-overlay.json) |
 | Noble | 176975 | [176975-noble.json](./176975-noble.json) |
 | Noble & Knightess: Episode 1 | 110442 | [110442-noble-and-knightess-episode-1.json](./110442-noble-and-knightess-episode-1.json) |
