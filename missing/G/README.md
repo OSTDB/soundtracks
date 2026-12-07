@@ -9318,6 +9318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grandma Left Me A Building | 410584 | [410584-grandma-left-me-a-building.json](./410584-grandma-left-me-a-building.json) |
 | Grandma With A Gun | 335276 | [335276-grandma-with-a-gun.json](./335276-grandma-with-a-gun.json) |
 | Grandma, No! | 328915 | [328915-grandma-no.json](./328915-grandma-no.json) |
+| Grandma: Black Sea | 433517 | [433517-grandma-black-sea.json](./433517-grandma-black-sea.json) |
 | Grandma's Cane | 256044 | [256044-grandmas-cane.json](./256044-grandmas-cane.json) |
 | Grandma's Cheese | 246836 | [246836-grandmas-cheese.json](./246836-grandmas-cheese.json) |
 | GrandMa’s Delicious Cakes: A Forgotten Hill Tale | 388677 | [388677-grandma-s-delicious-cakes-a-forgotten-hill-tale.json](./388677-grandma-s-delicious-cakes-a-forgotten-hill-tale.json) |
@@ -9373,6 +9374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GrandTraveler | 227660 | [227660-grandtraveler.json](./227660-grandtraveler.json) |
 | Granduck | 154119 | [154119-granduck.json](./154119-granduck.json) |
 | Grandzenka | 208972 | [208972-grandzenka.json](./208972-grandzenka.json) |
+| GranEnde:Saga | 433514 | [433514-granende-saga.json](./433514-granende-saga.json) |
 | Granew-Tou! Daibouken | 269940 | [269940-granew-tou-daibouken.json](./269940-granew-tou-daibouken.json) |
 | Grange Hill | 37299 | [37299-grange-hill.json](./37299-grange-hill.json) |
 | Granhistoria: Genshi Sekaiki | 38223 | [38223-granhistoria-genshi-sekaiki.json](./38223-granhistoria-genshi-sekaiki.json) |
@@ -10644,6 +10646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridbug | 67680 | [67680-gridbug.json](./67680-gridbug.json) |
 | Gridbusters | 382494 | [382494-gridbusters.json](./382494-gridbusters.json) |
 | Gridcannon Evolution | 123946 | [123946-gridcannon-evolution.json](./123946-gridcannon-evolution.json) |
+| GridController | 433523 | [433523-gridcontroller.json](./433523-gridcontroller.json) |
 | gridCrack | 89250 | [89250-gridcrack.json](./89250-gridcrack.json) |
 | Gridders | 4249 | [4249-gridders.json](./4249-gridders.json) |
 | Griddle | 373739 | [373739-griddle.json](./373739-griddle.json) |
@@ -11983,6 +11986,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guild Dungeons II | 393147 | [393147-guild-dungeons-ii.json](./393147-guild-dungeons-ii.json) |
 | Guild Encounters | 377623 | [377623-guild-encounters.json](./377623-guild-encounters.json) |
 | Guild Hall Adventures | 152803 | [152803-guild-hall-adventures.json](./152803-guild-hall-adventures.json) |
+| Guild Idle | 433489 | [433489-guild-idle.json](./433489-guild-idle.json) |
 | Guild Keeper | 247842 | [247842-guild-keeper.json](./247842-guild-keeper.json) |
 | Guild Loot | 120239 | [120239-guild-loot.json](./120239-guild-loot.json) |
 | Guild Master | 293605 | [293605-guild-master.json](./293605-guild-master.json) |
