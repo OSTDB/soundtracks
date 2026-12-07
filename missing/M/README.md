@@ -8286,6 +8286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medusa's Labyrinth | 33661 | [33661-medusas-labyrinth.json](./33661-medusas-labyrinth.json) |
 | Medusa's Labyrinth VR | 28178 | [28178-medusas-labyrinth-vr.json](./28178-medusas-labyrinth-vr.json) |
 | Medusa's Mini Mystery | 177513 | [177513-medusas-mini-mystery.json](./177513-medusas-mini-mystery.json) |
+| Medusus! | 433264 | [433264-medusus.json](./433264-medusus.json) |
 | Meduziak | 247659 | [247659-meduziak.json](./247659-meduziak.json) |
 | Medved Hellraiser | 241279 | [241279-medved-hellraiser.json](./241279-medved-hellraiser.json) |
 | Medved Hellraiser 2 | 256604 | [256604-medved-hellraiser-2.json](./256604-medved-hellraiser-2.json) |
