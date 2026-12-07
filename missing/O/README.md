@@ -3438,6 +3438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Only After | 117129 | [117129-only-after.json](./117129-only-after.json) |
 | Only an Alien Going Up! | 272260 | [272260-only-an-alien-going-up.json](./272260-only-an-alien-going-up.json) |
 | Only Animals | 374151 | [374151-only-animals.json](./374151-only-animals.json) |
+| Only Arms: Grab, Sometimes Fall | 433513 | [433513-only-arms-grab-sometimes-fall.json](./433513-only-arms-grab-sometimes-fall.json) |
 | Only Arrows | 323513 | [323513-only-arrows.json](./323513-only-arrows.json) |
 | Only Axolotls | 429840 | [429840-only-axolotls.json](./429840-only-axolotls.json) |
 | Only Ban! | 258699 | [258699-only-ban.json](./258699-only-ban.json) |
@@ -5063,6 +5064,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oshare Princess DS: Oshare ni Koishite! 2 Plus | 214430 | [214430-oshare-princess-ds-oshare-ni-koishite-2-plus.json](./214430-oshare-princess-ds-oshare-ni-koishite-2-plus.json) |
 | Osher Bli Gvulot | 144152 | [144152-osher-bli-gvulot.json](./144152-osher-bli-gvulot.json) |
 | Oshi Dorei no Tane | 97783 | [97783-oshi-dorei-no-tane.json](./97783-oshi-dorei-no-tane.json) |
+| Oshi Knockout! | 433508 | [433508-oshi-knockout.json](./433508-oshi-knockout.json) |
 | Oshi no Ko Match Star | 331864 | [331864-oshi-no-ko-match-star.json](./331864-oshi-no-ko-match-star.json) |
 | Oshi to Hanaseru! Hangul Kiso Phrase | 276468 | [276468-oshi-to-hanaseru-hangul-kiso-phrase.json](./276468-oshi-to-hanaseru-hangul-kiso-phrase.json) |
 | Oshidashi Zintrick | 130369 | [130369-oshidashi-zintrick.json](./130369-oshidashi-zintrick.json) |
