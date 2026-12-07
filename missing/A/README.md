@@ -2692,6 +2692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abyss Expedition | 424301 | [424301-abyss-expedition.json](./424301-abyss-expedition.json) |
 | Abyss Fantasia | 207601 | [207601-abyss-fantasia.json](./207601-abyss-fantasia.json) |
 | Abyss Forge | 424959 | [424959-abyss-forge.json](./424959-abyss-forge.json) |
+| Abyss Haul | 432726 | [432726-abyss-haul.json](./432726-abyss-haul.json) |
 | Abyss Horde | 429540 | [429540-abyss-horde.json](./429540-abyss-horde.json) |
 | Abyss Horizon | 97453 | [97453-abyss-horizon.json](./97453-abyss-horizon.json) |
 | Abyss Infection | 157152 | [157152-abyss-infection.json](./157152-abyss-infection.json) |
@@ -11350,6 +11351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angel's Present: A Marl Kingdom Story | 76591 | [76591-angels-present-a-marl-kingdom-story.json](./76591-angels-present-a-marl-kingdom-story.json) |
 | Angel's Punishment | 165599 | [165599-angels-punishment.json](./165599-angels-punishment.json) |
 | Angel's Return | 401524 | [401524-angels-return.json](./401524-angels-return.json) |
+| Angel's Sword Rumble | 430879 | [430879-angels-sword-rumble.json](./430879-angels-sword-rumble.json) |
 | Angel's Tale: An extraordinary love story | 166054 | [166054-angels-tale-an-extraordinary-love-story.json](./166054-angels-tale-an-extraordinary-love-story.json) |
 | Angela Knife | 198325 | [198325-angela-knife.json](./198325-angela-knife.json) |
 | Angela Light: Ace Attorney | 309996 | [309996-angela-light-ace-attorney.json](./309996-angela-light-ace-attorney.json) |
@@ -19772,7 +19774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atomfall: Wicked Isle | 344476 | [344476-atomfall-wicked-isle.json](./344476-atomfall-wicked-isle.json) |
 | AtomHex | 67943 | [67943-atomhex.json](./67943-atomhex.json) |
 | Atomic | 324958 | [324958-atomic.json](./324958-atomic.json) |
-| Atomic 79 | 30119 | [30119-atomic-79.json](./30119-atomic-79.json) |
 | Atomic Adam: Episode 1 | 79801 | [79801-atomic-adam-episode-1.json](./79801-atomic-adam-episode-1.json) |
 | Atomic Age | 372913 | [372913-atomic-age.json](./372913-atomic-age.json) |
 | Atomic Arena | 293568 | [293568-atomic-arena.json](./293568-atomic-arena.json) |
@@ -20087,6 +20088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AttackNoids | 116478 | [116478-attacknoids.json](./116478-attacknoids.json) |
 | Attactics | 318310 | [318310-attactics.json](./318310-attactics.json) |
 | Attank! | 90902 | [90902-attank.json](./90902-attank.json) |
+| Attempt at a Normal Hack | 432721 | [432721-attempt-at-a-normal-hack.json](./432721-attempt-at-a-normal-hack.json) |
 | Attempt[42] | 30331 | [30331-attempt-42.json](./30331-attempt-42.json) |
 | Attenborough's Antarctic: An Exploration of Life in the Freezer | 262253 | [262253-attenboroughs-antarctic-an-exploration-of-life-in-the-freezer.json](./262253-attenboroughs-antarctic-an-exploration-of-life-in-the-freezer.json) |
 | Attention Addicted Neet | 430169 | [430169-attention-addicted-neet.json](./430169-attention-addicted-neet.json) |
