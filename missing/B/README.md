@@ -5255,6 +5255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Batty Zabella 2 XOXO XMAS | 347084 | [347084-batty-zabella-2-xoxo-xmas.json](./347084-batty-zabella-2-xoxo-xmas.json) |
 | Batu Ta Batu | 138646 | [138646-batu-ta-batu.json](./138646-batu-ta-batu.json) |
 | Batya | 126638 | [126638-batya.json](./126638-batya.json) |
+| Batya in the Building: 10 Years Later | 433195 | [433195-batya-in-the-building-10-years-later.json](./433195-batya-in-the-building-10-years-later.json) |
 | Batyr: The Tale of the Brave | 293295 | [293295-batyr-the-tale-of-the-brave.json](./293295-batyr-the-tale-of-the-brave.json) |
 | Bauer | 189133 | [189133-bauer.json](./189133-bauer.json) |
 | Baugarten | 274325 | [274325-baugarten.json](./274325-baugarten.json) |
@@ -8184,6 +8185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond the Long Night | 175804 | [175804-beyond-the-long-night.json](./175804-beyond-the-long-night.json) |
 | Beyond the Map | 332913 | [332913-beyond-the-map.json](./332913-beyond-the-map.json) |
 | Beyond the Marion | 338233 | [338233-beyond-the-marion.json](./338233-beyond-the-marion.json) |
+| Beyond the Masque of the Red Death | 433231 | [433231-beyond-the-masque-of-the-red-death.json](./433231-beyond-the-masque-of-the-red-death.json) |
 | Beyond the Mind | 103837 | [103837-beyond-the-mind.json](./103837-beyond-the-mind.json) |
 | Beyond the Mist | 426119 | [426119-beyond-the-mist.json](./426119-beyond-the-mist.json) |
 | Beyond The Mist: Beginnings | 327908 | [327908-beyond-the-mist-beginnings.json](./327908-beyond-the-mist-beginnings.json) |
@@ -8906,6 +8908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bike Racer 2018 | 105866 | [105866-bike-racer-2018.json](./105866-bike-racer-2018.json) |
 | Bike Racing | 234695 | [234695-bike-racing.json](./234695-bike-racing.json) |
 | Bike Racing | 91109 | [91109-bike-racing.json](./91109-bike-racing.json) |
+| Bike Racing 3D | 433196 | [433196-bike-racing-3d.json](./433196-bike-racing-3d.json) |
 | Bike Racing Moto Bike Games | 296768 | [296768-bike-racing-moto-bike-games.json](./296768-bike-racing-moto-bike-games.json) |
 | Bike Racing: Moto 2018 | 107102 | [107102-bike-racing-moto-2018.json](./107102-bike-racing-moto-2018.json) |
 | Bike Rampage! | 313776 | [313776-bike-rampage.json](./313776-bike-rampage.json) |
@@ -10892,6 +10895,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blade Man's Less Successful Business Ventures | 421196 | [421196-blade-mans-less-successful-business-ventures.json](./421196-blade-mans-less-successful-business-ventures.json) |
 | Blade Master | 10458 | [10458-blade-master.json](./10458-blade-master.json) |
 | Blade Master | 414470 | [414470-blade-master.json](./414470-blade-master.json) |
+| Blade Master | 433207 | [433207-blade-master.json](./433207-blade-master.json) |
 | Blade Mistress | 57888 | [57888-blade-mistress.json](./57888-blade-mistress.json) |
 | Blade of Acrimony | 114222 | [114222-blade-of-acrimony.json](./114222-blade-of-acrimony.json) |
 | Blade of Agony | 146593 | [146593-blade-of-agony.json](./146593-blade-of-agony.json) |
