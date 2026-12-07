@@ -2190,6 +2190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Souls II: Collector's Edition | 42988 | [42988-dark-souls-ii-collectors-edition.json](./42988-dark-souls-ii-collectors-edition.json) |
 | Dark Souls II: Crown of the Old Iron King | 22502 | [22502-dark-souls-ii-crown-of-the-old-iron-king.json](./22502-dark-souls-ii-crown-of-the-old-iron-king.json) |
 | Dark Souls II: Crown of the Sunken King | 19924 | [19924-dark-souls-ii-crown-of-the-sunken-king.json](./19924-dark-souls-ii-crown-of-the-sunken-king.json) |
+| Dark Souls II: Scholar of the First Sin - Limited Edition | 433221 | [433221-dark-souls-ii-scholar-of-the-first-sin-limited-edition.json](./433221-dark-souls-ii-scholar-of-the-first-sin-limited-edition.json) |
 | Dark Souls II: Season Pass | 425730 | [425730-dark-souls-ii-season-pass.json](./425730-dark-souls-ii-season-pass.json) |
 | Dark Souls II: Seeker of Fire | 238899 | [238899-dark-souls-ii-seeker-of-fire.json](./238899-dark-souls-ii-seeker-of-fire.json) |
 | Dark Souls II: Webhallen Edition | 42996 | [42996-dark-souls-ii-webhallen-edition.json](./42996-dark-souls-ii-webhallen-edition.json) |
@@ -5431,6 +5432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Star | 12949 | [12949-death-star.json](./12949-death-star.json) |
 | Death Star Interceptor | 45334 | [45334-death-star-interceptor.json](./45334-death-star-interceptor.json) |
 | Death Star Prison Break | 178618 | [178618-death-star-prison-break.json](./178618-death-star-prison-break.json) |
+| Death Star Wars Clicker | 433211 | [433211-death-star-wars-clicker.json](./433211-death-star-wars-clicker.json) |
 | Death Stare | 176220 | [176220-death-stare.json](./176220-death-stare.json) |
 | Death Stranding 2: On the Beach - Collector’s Edition | 412680 | [412680-death-stranding-2-on-the-beach-collector-s-edition.json](./412680-death-stranding-2-on-the-beach-collector-s-edition.json) |
 | Death Stranding 2: On The Beach - Digital Deluxe Edition | 350752 | [350752-death-stranding-2-on-the-beach-digital-deluxe-edition.json](./350752-death-stranding-2-on-the-beach-digital-deluxe-edition.json) |
@@ -17354,6 +17356,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Genesis: Seisen no Kizuna | 193910 | [193910-dragon-genesis-seisen-no-kizuna.json](./193910-dragon-genesis-seisen-no-kizuna.json) |
 | Dragon Girl | 328416 | [328416-dragon-girl.json](./328416-dragon-girl.json) |
 | Dragon Glory | 68571 | [68571-dragon-glory.json](./68571-dragon-glory.json) |
+| Dragon Gold | 433204 | [433204-dragon-gold.json](./433204-dragon-gold.json) |
 | Dragon Guardians | 389958 | [389958-dragon-guardians.json](./389958-dragon-guardians.json) |
 | Dragon Guide | 121182 | [121182-dragon-guide.json](./121182-dragon-guide.json) |
 | Dragon Gun | 40307 | [40307-dragon-gun.json](./40307-dragon-gun.json) |
@@ -19106,6 +19109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dressing Room | 361320 | [361320-dressing-room.json](./361320-dressing-room.json) |
 | DressMaker | 168654 | [168654-dressmaker.json](./168654-dressmaker.json) |
 | Dressmaker Simulator | 421422 | [421422-dressmaker-simulator.json](./421422-dressmaker-simulator.json) |
+| Dressmaker: Wholesome Snack Update | 433237 | [433237-dressmaker-wholesome-snack-update.json](./433237-dressmaker-wholesome-snack-update.json) |
 | Drevepsina | 256005 | [256005-drevepsina.json](./256005-drevepsina.json) |
 | Drew | 176747 | [176747-drew.json](./176747-drew.json) |
 | Drew and the Floating Labyrinth | 35867 | [35867-drew-and-the-floating-labyrinth.json](./35867-drew-and-the-floating-labyrinth.json) |
