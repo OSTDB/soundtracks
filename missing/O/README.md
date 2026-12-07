@@ -2709,6 +2709,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Military Camp: Multiplayer Mode | 277370 | [277370-one-military-camp-multiplayer-mode.json](./277370-one-military-camp-multiplayer-mode.json) |
 | One Million Checkboxes | 307172 | [307172-one-million-checkboxes.json](./307172-one-million-checkboxes.json) |
 | One Million Coins | 424284 | [424284-one-million-coins.json](./424284-one-million-coins.json) |
+| One Million Cubes | 433238 | [433238-one-million-cubes.json](./433238-one-million-cubes.json) |
 | One Million Kisses | 417967 | [417967-one-million-kisses.json](./417967-one-million-kisses.json) |
 | One Million Miles | 223610 | [223610-one-million-miles.json](./223610-one-million-miles.json) |
 | One Million Skeletons | 427601 | [427601-one-million-skeletons.json](./427601-one-million-skeletons.json) |
