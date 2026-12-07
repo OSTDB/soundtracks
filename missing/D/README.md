@@ -581,6 +581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daisy Flies to the Moon | 160237 | [160237-daisy-flies-to-the-moon.json](./160237-daisy-flies-to-the-moon.json) |
 | Daisy Fuentes Pilates | 6657 | [6657-daisy-fuentes-pilates.json](./6657-daisy-fuentes-pilates.json) |
 | Daisy Grotto | 264647 | [264647-daisy-grotto.json](./264647-daisy-grotto.json) |
+| Daisy la Fleur | 433333 | [433333-daisy-la-fleur.json](./433333-daisy-la-fleur.json) |
 | Daisy Mae's Alien Buffet | 78422 | [78422-daisy-maes-alien-buffet.json](./78422-daisy-maes-alien-buffet.json) |
 | Daisy The Swimmer | 296882 | [296882-daisy-the-swimmer.json](./296882-daisy-the-swimmer.json) |
 | Daisy's Crazy Adventure | 314712 | [314712-daisys-crazy-adventure.json](./314712-daisys-crazy-adventure.json) |
@@ -3906,6 +3907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Air | 380241 | [380241-dead-air.json](./380241-dead-air.json) |
 | Dead Air | 380242 | [380242-dead-air.json](./380242-dead-air.json) |
 | Dead Air | 429518 | [429518-dead-air.json](./429518-dead-air.json) |
+| Dead Air | 433161 | [433161-dead-air.json](./433161-dead-air.json) |
 | Dead Alliance | 36781 | [36781-dead-alliance.json](./36781-dead-alliance.json) |
 | Dead Alliance: Day One Edition | 103376 | [103376-dead-alliance-day-one-edition.json](./103376-dead-alliance-day-one-edition.json) |
 | Dead Alliance: Multiplayer Edition | 106232 | [106232-dead-alliance-multiplayer-edition.json](./106232-dead-alliance-multiplayer-edition.json) |
@@ -4434,6 +4436,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Pixels | 5448 | [5448-dead-pixels.json](./5448-dead-pixels.json) |
 | Dead Pixels II: Straight to Video | 18362 | [18362-dead-pixels-ii-straight-to-video.json](./18362-dead-pixels-ii-straight-to-video.json) |
 | Dead Plate | 275460 | [275460-dead-plate.json](./275460-dead-plate.json) |
+| Dead Plate: Table for One | 433310 | [433310-dead-plate-table-for-one.json](./433310-dead-plate-table-for-one.json) |
 | Dead Position | 421162 | [421162-dead-position.json](./421162-dead-position.json) |
 | Dead Prints | 422415 | [422415-dead-prints.json](./422415-dead-prints.json) |
 | Dead Prison | 107460 | [107460-dead-prison.json](./107460-dead-prison.json) |
@@ -7993,6 +7996,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depth Loop | 317854 | [317854-depth-loop.json](./317854-depth-loop.json) |
 | Depth of Consciousness | 114315 | [114315-depth-of-consciousness.json](./114315-depth-of-consciousness.json) |
 | Depth of Extinction: Definitive Edition | 222236 | [222236-depth-of-extinction-definitive-edition.json](./222236-depth-of-extinction-definitive-edition.json) |
+| Depth of Extinction: Mutants Attack! | 433168 | [433168-depth-of-extinction-mutants-attack.json](./433168-depth-of-extinction-mutants-attack.json) |
 | Depth of Mind | 372394 | [372394-depth-of-mind.json](./372394-depth-of-mind.json) |
 | Depth Overload | 387812 | [387812-depth-overload.json](./387812-depth-overload.json) |
 | Depth Siege Atlantis | 96521 | [96521-depth-siege-atlantis.json](./96521-depth-siege-atlantis.json) |
