@@ -1473,6 +1473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idiom | 425429 | [425429-idiom.json](./425429-idiom.json) |
 | Idiom Royale | 392929 | [392929-idiom-royale.json](./392929-idiom-royale.json) |
 | Idiomas que no hablo. | 421500 | [421500-idiomas-que-no-hablo.json](./421500-idiomas-que-no-hablo.json) |
+| Idiomix | 432574 | [432574-idiomix.json](./432574-idiomix.json) |
 | Idiot | 158656 | [158656-idiot.json](./158656-idiot.json) |
 | Idiot Brain Evolution | 368013 | [368013-idiot-brain-evolution.json](./368013-idiot-brain-evolution.json) |
 | Idiot Maiden | 249619 | [249619-idiot-maiden.json](./249619-idiot-maiden.json) |
@@ -1851,7 +1852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Raid | 147245 | [147245-idle-raid.json](./147245-idle-raid.json) |
 | Idle Raiders: Second Run | 423291 | [423291-idle-raiders-second-run.json](./423291-idle-raiders-second-run.json) |
 | Idle Rat: Island Digger | 390562 | [390562-idle-rat-island-digger.json](./390562-idle-rat-island-digger.json) |
-| Idle Realms: Rise | 432642 | [432642-idle-realms-rise.json](./432642-idle-realms-rise.json) |
 | Idle Realms: The Eternal Spire | 403657 | [403657-idle-realms-the-eternal-spire.json](./403657-idle-realms-the-eternal-spire.json) |
 | Idle Regenerator | 408041 | [408041-idle-regenerator.json](./408041-idle-regenerator.json) |
 | Idle Research | 190065 | [190065-idle-research.json](./190065-idle-research.json) |
@@ -2375,7 +2375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ikkaku Senkin | 206542 | [206542-ikkaku-senkin.json](./206542-ikkaku-senkin.json) |
 | Ikkarus and the Prince of Sin | 211804 | [211804-ikkarus-and-the-prince-of-sin.json](./211804-ikkarus-and-the-prince-of-sin.json) |
 | Ikki | 12915 | [12915-ikki.json](./12915-ikki.json) |
-| Ikki | 432907 | [432907-ikki.json](./432907-ikki.json) |
 | Ikki Online | 92367 | [92367-ikki-online.json](./92367-ikki-online.json) |
 | Ikki Tousen: Eloquent Fist | 38475 | [38475-ikki-tousen-eloquent-fist.json](./38475-ikki-tousen-eloquent-fist.json) |
 | Ikki Tousen: Xross Impact | 38470 | [38470-ikki-tousen-xross-impact.json](./38470-ikki-tousen-xross-impact.json) |
@@ -5039,7 +5038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inner Rain | 334402 | [334402-inner-rain.json](./334402-inner-rain.json) |
 | Inner Riddle | 96669 | [96669-inner-riddle.json](./96669-inner-riddle.json) |
 | Inner Rooms | 405938 | [405938-inner-rooms.json](./405938-inner-rooms.json) |
-| Inner Scales I: Choice | 432799 | [432799-inner-scales-i-choice.json](./432799-inner-scales-i-choice.json) |
 | Inner Seasons | 258964 | [258964-inner-seasons.json](./258964-inner-seasons.json) |
 | Inner silence | 29869 | [29869-inner-silence.json](./29869-inner-silence.json) |
 | Inner Space | 417484 | [417484-inner-space.json](./417484-inner-space.json) |
