@@ -24316,6 +24316,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Garage | 432680 | [432680-tidy-garage.json](./432680-tidy-garage.json) |
 | Tidy Mall Together | 427305 | [427305-tidy-mall-together.json](./427305-tidy-mall-together.json) |
 | Tidy Mart | 411999 | [411999-tidy-mart.json](./411999-tidy-mart.json) |
+| Tidy Master | 433198 | [433198-tidy-master.json](./433198-tidy-master.json) |
 | Tidy or Treat | 419560 | [419560-tidy-or-treat.json](./419560-tidy-or-treat.json) |
 | Tidy Pills | 426936 | [426936-tidy-pills.json](./426936-tidy-pills.json) |
 | Tidy Shadows | 412004 | [412004-tidy-shadows.json](./412004-tidy-shadows.json) |
@@ -27080,6 +27081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Blues vs. Mini Reds | 219768 | [219768-tiny-blues-vs-mini-reds.json](./219768-tiny-blues-vs-mini-reds.json) |
 | Tiny Bomber | 346876 | [346876-tiny-bomber.json](./346876-tiny-bomber.json) |
 | Tiny Bookshop | 216718 | [216718-tiny-bookshop.json](./216718-tiny-bookshop.json) |
+| Tiny Bookshop: Arts & Crafts | 433232 | [433232-tiny-bookshop-arts-and-crafts.json](./433232-tiny-bookshop-arts-and-crafts.json) |
 | Tiny Boxes | 368574 | [368574-tiny-boxes.json](./368574-tiny-boxes.json) |
 | Tiny Brains | 7649 | [7649-tiny-brains.json](./7649-tiny-brains.json) |
 | Tiny Breakers Camp | 270005 | [270005-tiny-breakers-camp.json](./270005-tiny-breakers-camp.json) |
