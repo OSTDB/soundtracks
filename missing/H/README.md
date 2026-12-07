@@ -3711,7 +3711,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Headhunting | 345130 | [345130-headhunting.json](./345130-headhunting.json) |
 | Heading Home | 278954 | [278954-heading-home.json](./278954-heading-home.json) |
 | Heading Over It with The Twins | 334367 | [334367-heading-over-it-with-the-twins.json](./334367-heading-over-it-with-the-twins.json) |
-| HeadKeeper | 432902 | [432902-headkeeper.json](./432902-headkeeper.json) |
 | Headkicker II: The Final Kick | 397332 | [397332-headkicker-ii-the-final-kick.json](./397332-headkicker-ii-the-final-kick.json) |
 | Headland | 100440 | [100440-headland.json](./100440-headland.json) |
 | Headlander | 15857 | [15857-headlander.json](./15857-headlander.json) |
@@ -3771,7 +3770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HeadStart Fun Pac | 78891 | [78891-headstart-fun-pac.json](./78891-headstart-fun-pac.json) |
 | Headup Adventure Bundle | 192411 | [192411-headup-adventure-bundle.json](./192411-headup-adventure-bundle.json) |
 | Headup Multiplayer Bundle | 308620 | [308620-headup-multiplayer-bundle.json](./308620-headup-multiplayer-bundle.json) |
-| Headwater | 432657 | [432657-headwater.json](./432657-headwater.json) |
 | Headwaters | 288768 | [288768-headwaters.json](./288768-headwaters.json) |
 | HeadWorms | 141555 | [141555-headworms.json](./141555-headworms.json) |
 | Headz Go Racing | 216601 | [216601-headz-go-racing.json](./216601-headz-go-racing.json) |
@@ -6844,7 +6842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Forces | 19141 | [19141-hero-forces.json](./19141-hero-forces.json) |
 | Hero Generations | 17301 | [17301-hero-generations.json](./17301-hero-generations.json) |
 | Hero Go | 100480 | [100480-hero-go.json](./100480-hero-go.json) |
-| Hero Gone Mad | 432603 | [432603-hero-gone-mad.json](./432603-hero-gone-mad.json) |
 | Hero Great Wars | 252131 | [252131-hero-great-wars.json](./252131-hero-great-wars.json) |
 | Hero Guider | 316030 | [316030-hero-guider.json](./316030-hero-guider.json) |
 | Hero Hawk | 195042 | [195042-hero-hawk.json](./195042-hero-hawk.json) |
@@ -8976,7 +8973,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highgrounds | 179824 | [179824-highgrounds.json](./179824-highgrounds.json) |
 | HighKing | 320036 | [320036-highking.json](./320036-highking.json) |
 | Highland Games | 417472 | [417472-highland-games.json](./417472-highland-games.json) |
-| Highland Gods | 432865 | [432865-highland-gods.json](./432865-highland-gods.json) |
 | Highland Haven | 402725 | [402725-highland-haven.json](./402725-highland-haven.json) |
 | Highland Huntress | 302079 | [302079-highland-huntress.json](./302079-highland-huntress.json) |
 | Highland Panic | 248077 | [248077-highland-panic.json](./248077-highland-panic.json) |
@@ -9964,7 +9960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hiveswap: Act 2 | 125164 | [125164-hiveswap-act-2.json](./125164-hiveswap-act-2.json) |
 | Hiveswap: Act 3 | 406451 | [406451-hiveswap-act-3.json](./406451-hiveswap-act-3.json) |
 | Hivetide | 423983 | [423983-hivetide.json](./423983-hivetide.json) |
-| Hivetide | 432651 | [432651-hivetide.json](./432651-hivetide.json) |
 | Hivex | 409246 | [409246-hivex.json](./409246-hivex.json) |
 | Hix: Puzzle Islands | 146842 | [146842-hix-puzzle-islands.json](./146842-hix-puzzle-islands.json) |
 | HiYah! | 322832 | [322832-hiyah.json](./322832-hiyah.json) |
@@ -10287,7 +10282,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hole Land | 40348 | [40348-hole-land.json](./40348-hole-land.json) |
 | Hole of the Legend Monster - Monster Complete World Ver.2 | 141287 | [141287-hole-of-the-legend-monster-monster-complete-world-ver-2.json](./141287-hole-of-the-legend-monster-monster-complete-world-ver-2.json) |
 | Hole Punch | 142634 | [142634-hole-punch.json](./142634-hole-punch.json) |
-| Hole Squad | 432694 | [432694-hole-squad.json](./432694-hole-squad.json) |
 | Hole Switch | 267492 | [267492-hole-switch.json](./267492-hole-switch.json) |
 | Hole Theory | 308512 | [308512-hole-theory.json](./308512-hole-theory.json) |
 | Hole War: The Abyss | 347732 | [347732-hole-war-the-abyss.json](./347732-hole-war-the-abyss.json) |
@@ -11465,7 +11459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hop N' Swap | 340481 | [340481-hop-n-swap.json](./340481-hop-n-swap.json) |
 | Hop Off | 184958 | [184958-hop-off.json](./184958-hop-off.json) |
 | Hop on It | 332890 | [332890-hop-on-it.json](./332890-hop-on-it.json) |
-| Hop or Plop! | 432804 | [432804-hop-or-plop.json](./432804-hop-or-plop.json) |
 | Hop Owl | 255544 | [255544-hop-owl.json](./255544-hop-owl.json) |
 | Hop Rocket | 384806 | [384806-hop-rocket.json](./384806-hop-rocket.json) |
 | Hop Skip and Thump | 187257 | [187257-hop-skip-and-thump.json](./187257-hop-skip-and-thump.json) |
@@ -11791,7 +11784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horny Kingdom: Cum Delivery | 332782 | [332782-horny-kingdom-cum-delivery.json](./332782-horny-kingdom-cum-delivery.json) |
 | Horny Mage Chronicles | 298464 | [298464-horny-mage-chronicles.json](./298464-horny-mage-chronicles.json) |
 | Horny Massage Clinic | 411063 | [411063-horny-massage-clinic.json](./411063-horny-massage-clinic.json) |
-| Horny Orc Alchemist | 432910 | [432910-horny-orc-alchemist.json](./432910-horny-orc-alchemist.json) |
 | Horny Pixels | 192541 | [192541-horny-pixels.json](./192541-horny-pixels.json) |
 | Horny Punishment | 212182 | [212182-horny-punishment.json](./212182-horny-punishment.json) |
 | Horny Recruiter | 368046 | [368046-horny-recruiter.json](./368046-horny-recruiter.json) |
@@ -13167,7 +13159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Be a Tree | 177185 | [177185-how-to-be-a-tree.json](./177185-how-to-be-a-tree.json) |
 | How to be Best Russian Game Developer | 292739 | [292739-how-to-be-best-russian-game-developer.json](./292739-how-to-be-best-russian-game-developer.json) |
 | How to be Happy | 128706 | [128706-how-to-be-happy.json](./128706-how-to-be-happy.json) |
-| How to Be Human | 432708 | [432708-how-to-be-human.json](./432708-how-to-be-human.json) |
 | How to Become a Ninja: Part 1 | 126353 | [126353-how-to-become-a-ninja-part-1.json](./126353-how-to-become-a-ninja-part-1.json) |
 | How to Blorrble-Blobble | 179007 | [179007-how-to-blorrble-blobble.json](./179007-how-to-blorrble-blobble.json) |
 | How to Build a Flying City | 321746 | [321746-how-to-build-a-flying-city.json](./321746-how-to-build-a-flying-city.json) |
@@ -13475,7 +13466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huecube | 272967 | [272967-huecube.json](./272967-huecube.json) |
 | Huedango | 55370 | [55370-huedango.json](./55370-huedango.json) |
 | Huedini | 292185 | [292185-huedini.json](./292185-huedini.json) |
-| HueJinx | 432780 | [432780-huejinx.json](./432780-huejinx.json) |
 | Huemon | 420871 | [420871-huemon.json](./420871-huemon.json) |
 | Huenison | 34253 | [34253-huenison.json](./34253-huenison.json) |
 | Hueor | 127365 | [127365-hueor.json](./127365-hueor.json) |
@@ -14949,7 +14939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hypnosis Microphone: Alternative Rap Battle | 132016 | [132016-hypnosis-microphone-alternative-rap-battle.json](./132016-hypnosis-microphone-alternative-rap-battle.json) |
 | Hypnosis Microphone: Dream Rap Battle | 323566 | [323566-hypnosis-microphone-dream-rap-battle.json](./323566-hypnosis-microphone-dream-rap-battle.json) |
 | Hypnosis of Corruption | 331124 | [331124-hypnosis-of-corruption.json](./331124-hypnosis-of-corruption.json) |
-| Hypnosis of Corruption: After Story | 432706 | [432706-hypnosis-of-corruption-after-story.json](./432706-hypnosis-of-corruption-after-story.json) |
 | Hypnosis Reveries | 199720 | [199720-hypnosis-reveries.json](./199720-hypnosis-reveries.json) |
 | Hypnosis: Quiet Nights | 352744 | [352744-hypnosis-quiet-nights.json](./352744-hypnosis-quiet-nights.json) |
 | Hypnospace Enforcer | 216271 | [216271-hypnospace-enforcer.json](./216271-hypnospace-enforcer.json) |
