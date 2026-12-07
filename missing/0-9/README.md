@@ -4291,6 +4291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Şükür | 223297 | [223297-sukur.json](./223297-sukur.json) |
 | Świrus | 330017 | [330017-swirus.json](./330017-swirus.json) |
 | ​The Ninja Saviors: Return of the Warriors | 123354 | [123354-the-ninja-saviors-return-of-the-warriors.json](./123354-the-ninja-saviors-return-of-the-warriors.json) |
+| ‌Tidy Up the Bookstore | 433199 | [433199-tidy-up-the-bookstore.json](./433199-tidy-up-the-bookstore.json) |
 | Übercat Overdrive | 315649 | [315649-ubercat-overdrive.json](./315649-ubercat-overdrive.json) |
 | Última Mensagem 2 | 316171 | [316171-ultima-mensagem-2.json](./316171-ultima-mensagem-2.json) |
 | Ürs | 300433 | [300433-urs.json](./300433-urs.json) |
