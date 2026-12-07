@@ -1151,7 +1151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in New Delhi | 407531 | [407531-101-dogs-hidden-in-new-delhi.json](./407531-101-dogs-hidden-in-new-delhi.json) |
 | 101 Dogs Hidden in New York | 407536 | [407536-101-dogs-hidden-in-new-york.json](./407536-101-dogs-hidden-in-new-york.json) |
 | 101 Dogs Hidden in Orlando | 420883 | [420883-101-dogs-hidden-in-orlando.json](./420883-101-dogs-hidden-in-orlando.json) |
-| 101 Dogs Hidden in Paris | 432567 | [432567-101-dogs-hidden-in-paris.json](./432567-101-dogs-hidden-in-paris.json) |
 | 101 Dogs Hidden in Rome | 408801 | [408801-101-dogs-hidden-in-rome.json](./408801-101-dogs-hidden-in-rome.json) |
 | 101 Dogs Hidden in Shanghai | 374136 | [374136-101-dogs-hidden-in-shanghai.json](./374136-101-dogs-hidden-in-shanghai.json) |
 | 101 Dogs Hidden in Singapore | 407181 | [407181-101-dogs-hidden-in-singapore.json](./407181-101-dogs-hidden-in-singapore.json) |
@@ -3775,7 +3774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 70's Robot Anime Geppy-X | 79588 | [79588-70s-robot-anime-geppy-x.json](./79588-70s-robot-anime-geppy-x.json) |
 | 700,000 Games | 79223 | [79223-700-000-games.json](./79223-700-000-games.json) |
 | 700MB | 427460 | [427460-700mb.json](./427460-700mb.json) |
-| 707 The Reunion | 432479 | [432479-707-the-reunion.json](./432479-707-the-reunion.json) |
 | 70s-style Robot Anime Geppy-X | 392917 | [392917-70s-style-robot-anime-geppy-x.json](./392917-70s-style-robot-anime-geppy-x.json) |
 | 72 Seconds | 424841 | [424841-72-seconds.json](./424841-72-seconds.json) |
 | 720 Degrees | 388317 | [388317-720-degrees.json](./388317-720-degrees.json) |
