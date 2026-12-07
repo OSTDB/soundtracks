@@ -1862,7 +1862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rally Shift | 93356 | [93356-rally-shift.json](./93356-rally-shift.json) |
 | Rally Speedway | 47213 | [47213-rally-speedway.json](./47213-rally-speedway.json) |
 | Rally Sport | 113446 | [113446-rally-sport.json](./113446-rally-sport.json) |
-| Rally the Parties | 432259 | [432259-rally-the-parties.json](./432259-rally-the-parties.json) |
 | Rally TS | 406194 | [406194-rally-ts.json](./406194-rally-ts.json) |
 | Rally-X | 18620 | [18620-rally-x.json](./18620-rally-x.json) |
 | Rally-X Arrangement | 229440 | [229440-rally-x-arrangement.json](./229440-rally-x-arrangement.json) |
@@ -2148,7 +2147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Randy & Manilla | 291327 | [291327-randy-and-manilla.json](./291327-randy-and-manilla.json) |
 | Randy and Teddy Adventure Road | 173336 | [173336-randy-and-teddy-adventure-road.json](./173336-randy-and-teddy-adventure-road.json) |
 | Randy Blaster 3D | 220480 | [220480-randy-blaster-3d.json](./220480-randy-blaster-3d.json) |
-| Randy Cunningham: 9th Grade Ninja - Punchocalypse | 432176 | [432176-randy-cunningham-9th-grade-ninja-punchocalypse.json](./432176-randy-cunningham-9th-grade-ninja-punchocalypse.json) |
 | Randy in Sokobanland | 364357 | [364357-randy-in-sokobanland.json](./364357-randy-in-sokobanland.json) |
 | Randy the Racoon | 345061 | [345061-randy-the-racoon.json](./345061-randy-the-racoon.json) |
 | Randy's Adventure | 146621 | [146621-randys-adventure.json](./146621-randys-adventure.json) |
@@ -4124,7 +4122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reco Love: Blue Ocean | 136761 | [136761-reco-love-blue-ocean.json](./136761-reco-love-blue-ocean.json) |
 | Reco Love: Blue Ocean/Gold Beach | 77423 | [77423-reco-love-blue-ocean-gold-beach.json](./77423-reco-love-blue-ocean-gold-beach.json) |
 | Reco Love: Gold Beach | 136759 | [136759-reco-love-gold-beach.json](./136759-reco-love-gold-beach.json) |
-| Recognition | 432315 | [432315-recognition.json](./432315-recognition.json) |
 | Recognition Test 23 | 246676 | [246676-recognition-test-23.json](./246676-recognition-test-23.json) |
 | Recoil | 117276 | [117276-recoil.json](./117276-recoil.json) |
 | Recoil | 277347 | [277347-recoil.json](./277347-recoil.json) |
@@ -6161,7 +6158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Repunk | 255675 | [255675-repunk.json](./255675-repunk.json) |
 | Repurpose | 163138 | [163138-repurpose.json](./163138-repurpose.json) |
 | ReqeustP | 376504 | [376504-reqeustp.json](./376504-reqeustp.json) |
-| Request Stop | 432267 | [432267-request-stop.json](./432267-request-stop.json) |
 | Requeue | 183972 | [183972-requeue.json](./183972-requeue.json) |
 | Requia Online | 175329 | [175329-requia-online.json](./175329-requia-online.json) |
 | Requie-mu | 292859 | [292859-requie-mu.json](./292859-requie-mu.json) |
@@ -9517,7 +9513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | River Raid: Mission of No Return | 214888 | [214888-river-raid-mission-of-no-return.json](./214888-river-raid-mission-of-no-return.json) |
 | River Relaxation VR | 110701 | [110701-river-relaxation-vr.json](./110701-river-relaxation-vr.json) |
 | River Rescue | 23897 | [23897-river-rescue.json](./23897-river-rescue.json) |
-| River Royale | 432174 | [432174-river-royale.json](./432174-river-royale.json) |
 | River Run | 390704 | [390704-river-run.json](./390704-river-run.json) |
 | River Runners | 384510 | [384510-river-runners.json](./384510-river-runners.json) |
 | River Rush | 199488 | [199488-river-rush.json](./199488-river-rush.json) |
@@ -9760,7 +9755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road to Fame | 367408 | [367408-road-to-fame.json](./367408-road-to-fame.json) |
 | Road to Fame | 54326 | [54326-road-to-fame.json](./54326-road-to-fame.json) |
 | Road to Glory | 416572 | [416572-road-to-glory.json](./416572-road-to-glory.json) |
-| Road to Group One | 432286 | [432286-road-to-group-one.json](./432286-road-to-group-one.json) |
 | Road to Guangdong | 114520 | [114520-road-to-guangdong.json](./114520-road-to-guangdong.json) |
 | Road to Hades | 306867 | [306867-road-to-hades.json](./306867-road-to-hades.json) |
 | Road To Heaven | 400566 | [400566-road-to-heaven.json](./400566-road-to-heaven.json) |
@@ -11457,7 +11451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Company: Season 5 - Neochrome Battle Pass | 405099 | [405099-rogue-company-season-5-neochrome-battle-pass.json](./405099-rogue-company-season-5-neochrome-battle-pass.json) |
 | Rogue Company: Season 6 - Covert Ops Battle Pass | 405106 | [405106-rogue-company-season-6-covert-ops-battle-pass.json](./405106-rogue-company-season-6-covert-ops-battle-pass.json) |
 | Rogue Company: Season 7 - Wasteland Wilds Battle Pass | 405315 | [405315-rogue-company-season-7-wasteland-wilds-battle-pass.json](./405315-rogue-company-season-7-wasteland-wilds-battle-pass.json) |
-| Rogue Company: Season 8 - Party Crashers | 432207 | [432207-rogue-company-season-8-party-crashers.json](./432207-rogue-company-season-8-party-crashers.json) |
 | Rogue Company: Season 9 - Mad Mercenaries | 406725 | [406725-rogue-company-season-9-mad-mercenaries.json](./406725-rogue-company-season-9-mad-mercenaries.json) |
 | Rogue Company: Season Four Starter Pack | 406768 | [406768-rogue-company-season-four-starter-pack.json](./406768-rogue-company-season-four-starter-pack.json) |
 | Rogue Company: Season Three Starter Pack | 406821 | [406821-rogue-company-season-three-starter-pack.json](./406821-rogue-company-season-three-starter-pack.json) |
@@ -13755,7 +13748,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugrats Go Wild Wildlife Rescue | 333250 | [333250-rugrats-go-wild-wildlife-rescue.json](./333250-rugrats-go-wild-wildlife-rescue.json) |
 | Rugrats Go Wild! | 248691 | [248691-rugrats-go-wild.json](./248691-rugrats-go-wild.json) |
 | Rugrats Go Wild! | 7999 | [7999-rugrats-go-wild.json](./7999-rugrats-go-wild.json) |
-| Rugrats in Paris: Escape From Ooey-Gooey World! | 432302 | [432302-rugrats-in-paris-escape-from-ooey-gooey-world.json](./432302-rugrats-in-paris-escape-from-ooey-gooey-world.json) |
 | Rugrats in Paris: The Movie | 249130 | [249130-rugrats-in-paris-the-movie.json](./249130-rugrats-in-paris-the-movie.json) |
 | Rugrats in Paris: The Movie | 2792 | [2792-rugrats-in-paris-the-movie.json](./2792-rugrats-in-paris-the-movie.json) |
 | Rugrats in Paris: The Movie | 421511 | [421511-rugrats-in-paris-the-movie.json](./421511-rugrats-in-paris-the-movie.json) |
