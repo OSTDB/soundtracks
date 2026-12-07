@@ -717,6 +717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fairies Praying To Heaven 2: Great Devil's Return Match | 285541 | [285541-fairies-praying-to-heaven-2-great-devils-return-match.json](./285541-fairies-praying-to-heaven-2-great-devils-return-match.json) |
 | Fairies vs Bugs | 369148 | [369148-fairies-vs-bugs.json](./369148-fairies-vs-bugs.json) |
 | Fairies vs. Darklings: Arcane Edition | 33744 | [33744-fairies-vs-darklings-arcane-edition.json](./33744-fairies-vs-darklings-arcane-edition.json) |
+| Fairies' Mansion | 433488 | [433488-fairies-mansion.json](./433488-fairies-mansion.json) |
 | FairiTeller | 272203 | [272203-fairiteller.json](./272203-fairiteller.json) |
 | Fairlight II: Trail of Darkness | 26444 | [26444-fairlight-ii-trail-of-darkness.json](./26444-fairlight-ii-trail-of-darkness.json) |
 | Fairlight: A Prelude | 40962 | [40962-fairlight-a-prelude.json](./40962-fairlight-a-prelude.json) |
@@ -8408,6 +8409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fl337 | 34361 | [34361-fl337.json](./34361-fl337.json) |
 | Flaak TD | 384326 | [384326-flaak-td.json](./384326-flaak-td.json) |
 | Flabby Santa | 249368 | [249368-flabby-santa.json](./249368-flabby-santa.json) |
+| Flag Boom! Chronicles | 433490 | [433490-flag-boom-chronicles.json](./433490-flag-boom-chronicles.json) |
 | Flag Capture | 17024 | [17024-flag-capture.json](./17024-flag-capture.json) |
 | Flag Clicker | 304375 | [304375-flag-clicker.json](./304375-flag-clicker.json) |
 | Flag Collection | 284541 | [284541-flag-collection.json](./284541-flag-collection.json) |
@@ -11486,6 +11488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forge Simulator | 302811 | [302811-forge-simulator.json](./302811-forge-simulator.json) |
 | Forge Squad | 157748 | [157748-forge-squad.json](./157748-forge-squad.json) |
 | Forge the Fates | 361765 | [361765-forge-the-fates.json](./361765-forge-the-fates.json) |
+| Forge, Craft, Shinious | 433481 | [433481-forge-craft-shinious.json](./433481-forge-craft-shinious.json) |
 | Forgebeast | 244506 | [244506-forgebeast.json](./244506-forgebeast.json) |
 | Forgebound | 429652 | [429652-forgebound.json](./429652-forgebound.json) |
 | Forged Adventure | 29277 | [29277-forged-adventure.json](./29277-forged-adventure.json) |
@@ -13389,6 +13392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freddie Flintoff's Power Play Cricket | 85155 | [85155-freddie-flintoffs-power-play-cricket.json](./85155-freddie-flintoffs-power-play-cricket.json) |
 | Freddy | 280774 | [280774-freddy.json](./280774-freddy.json) |
 | Freddy | 421051 | [421051-freddy.json](./421051-freddy.json) |
+| Freddy | 433486 | [433486-freddy.json](./433486-freddy.json) |
 | Freddy Farmer | 324186 | [324186-freddy-farmer.json](./324186-freddy-farmer.json) |
 | Freddy Fazbear's Pizza Massacre | 272297 | [272297-freddy-fazbears-pizza-massacre.json](./272297-freddy-fazbears-pizza-massacre.json) |
 | Freddy Fazbear's Pizzeria Simulator | 265918 | [265918-freddy-fazbears-pizzeria-simulator.json](./265918-freddy-fazbears-pizzeria-simulator.json) |
