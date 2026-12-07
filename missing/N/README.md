@@ -5533,7 +5533,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nijiiro Twinkle: Guru-guru Daisakusen | 378171 | [378171-nijiiro-twinkle-guru-guru-daisakusen.json](./378171-nijiiro-twinkle-guru-guru-daisakusen.json) |
 | Nijikoi no Houkakou | 129248 | [129248-nijikoi-no-houkakou.json](./129248-nijikoi-no-houkakou.json) |
 | Nijisanji no Type Shindan | 198856 | [198856-nijisanji-no-type-shindan.json](./198856-nijisanji-no-type-shindan.json) |
-| Nijoaju | 432923 | [432923-nijoaju.json](./432923-nijoaju.json) |
 | Nijowari: Where Angels Fall | 126262 | [126262-nijowari-where-angels-fall.json](./126262-nijowari-where-angels-fall.json) |
 | Nijuu Yuumu | 167127 | [167127-nijuu-yuumu.json](./167127-nijuu-yuumu.json) |
 | Nijuubako | 246718 | [246718-nijuubako.json](./246718-nijuubako.json) |
