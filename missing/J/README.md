@@ -3724,7 +3724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump Protocol | 411816 | [411816-jump-protocol.json](./411816-jump-protocol.json) |
 | Jump Puzzle | 244369 | [244369-jump-puzzle.json](./244369-jump-puzzle.json) |
 | Jump Queen | 266119 | [266119-jump-queen.json](./266119-jump-queen.json) |
-| Jump Quest | 432303 | [432303-jump-quest.json](./432303-jump-quest.json) |
 | Jump Race | 324998 | [324998-jump-race.json](./324998-jump-race.json) |
 | Jump Raven | 85783 | [85783-jump-raven.json](./85783-jump-raven.json) |
 | Jump Room | 261164 | [261164-jump-room.json](./261164-jump-room.json) |
