@@ -6365,7 +6365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LingeriesOffice | 334786 | [334786-lingeriesoffice.json](./334786-lingeriesoffice.json) |
 | Lingering | 171965 | [171965-lingering.json](./171965-lingering.json) |
 | Lingering Legacy | 156086 | [156086-lingering-legacy.json](./156086-lingering-legacy.json) |
-| Lingering Shadow | 432714 | [432714-lingering-shadow.json](./432714-lingering-shadow.json) |
 | Lingering Shadows | 352320 | [352320-lingering-shadows.json](./352320-lingering-shadows.json) |
 | Lingering Souls | 285412 | [285412-lingering-souls.json](./285412-lingering-souls.json) |
 | Lingering Torment | 430095 | [430095-lingering-torment.json](./430095-lingering-torment.json) |
@@ -8637,7 +8636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loonyland 2: Winter Woods - Collector's Edition | 400735 | [400735-loonyland-2-winter-woods-collectors-edition.json](./400735-loonyland-2-winter-woods-collectors-edition.json) |
 | Loonyland: Halloween Hill | 74154 | [74154-loonyland-halloween-hill.json](./74154-loonyland-halloween-hill.json) |
 | Loonz | 256222 | [256222-loonz.json](./256222-loonz.json) |
-| Looooong Trip | 432918 | [432918-looooong-trip.json](./432918-looooong-trip.json) |
 | Loop | 157568 | [157568-loop.json](./157568-loop.json) |
 | Loop | 207803 | [207803-loop.json](./207803-loop.json) |
 | Loop | 244954 | [244954-loop.json](./244954-loop.json) |
@@ -9297,7 +9295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Dimension | 19099 | [19099-lost-dimension.json](./19099-lost-dimension.json) |
 | Lost Direction | 229765 | [229765-lost-direction.json](./229765-lost-direction.json) |
 | Lost Diskettes Vol. 1 | 318327 | [318327-lost-diskettes-vol-1.json](./318327-lost-diskettes-vol-1.json) |
-| Lost Diver | 432659 | [432659-lost-diver.json](./432659-lost-diver.json) |
 | Lost Dooors | 383641 | [383641-lost-dooors.json](./383641-lost-dooors.json) |
 | Lost Dream | 169473 | [169473-lost-dream.json](./169473-lost-dream.json) |
 | Lost Dream 1 | 365236 | [365236-lost-dream-1.json](./365236-lost-dream-1.json) |
@@ -11279,6 +11276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumo Idle Park | 400291 | [400291-lumo-idle-park.json](./400291-lumo-idle-park.json) |
 | Lumo: Deluxe Edition | 51839 | [51839-lumo-deluxe-edition.json](./51839-lumo-deluxe-edition.json) |
 | Lumo's Cat | 14303 | [14303-lumos-cat.json](./14303-lumos-cat.json) |
+| Lumora: Mistbreakers | 432546 | [432546-lumora-mistbreakers.json](./432546-lumora-mistbreakers.json) |
 | LumoraVR | 426456 | [426456-lumoravr.json](./426456-lumoravr.json) |
 | Lumos | 295613 | [295613-lumos.json](./295613-lumos.json) |
 | Lumote: Digital Deluxe Edition | 199189 | [199189-lumote-digital-deluxe-edition.json](./199189-lumote-digital-deluxe-edition.json) |
@@ -11590,7 +11588,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lurid Land | 124369 | [124369-lurid-land.json](./124369-lurid-land.json) |
 | Lurk | 89821 | [89821-lurk.json](./89821-lurk.json) |
 | Lurk and Rouse | 217316 | [217316-lurk-and-rouse.json](./217316-lurk-and-rouse.json) |
-| Lurk Fishing | 432869 | [432869-lurk-fishing.json](./432869-lurk-fishing.json) |
 | Lurk in Abyss | 390141 | [390141-lurk-in-abyss.json](./390141-lurk-in-abyss.json) |
 | Lurk in the Dark | 125086 | [125086-lurk-in-the-dark.json](./125086-lurk-in-the-dark.json) |
 | LurkBait Twitch Fishing | 288010 | [288010-lurkbait-twitch-fishing.json](./288010-lurkbait-twitch-fishing.json) |
