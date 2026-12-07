@@ -1879,6 +1879,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Bridge | 177885 | [177885-under-the-bridge.json](./177885-under-the-bridge.json) |
 | Under the Bridge | 221982 | [221982-under-the-bridge.json](./221982-under-the-bridge.json) |
 | Under the Brine | 233135 | [233135-under-the-brine.json](./233135-under-the-brine.json) |
+| Under the Cap | 433184 | [433184-under-the-cap.json](./433184-under-the-cap.json) |
 | Under the Castle | 275663 | [275663-under-the-castle.json](./275663-under-the-castle.json) |
 | Under The Concrete Wave | 306068 | [306068-under-the-concrete-wave.json](./306068-under-the-concrete-wave.json) |
 | Under the Counter | 149686 | [149686-under-the-counter.json](./149686-under-the-counter.json) |
