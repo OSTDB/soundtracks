@@ -14205,7 +14205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft Create: Above and Beyond | 326827 | [326827-minecraft-create-above-and-beyond.json](./326827-minecraft-create-above-and-beyond.json) |
 | Minecraft Dungeons Arcade | 210757 | [210757-minecraft-dungeons-arcade.json](./210757-minecraft-dungeons-arcade.json) |
 | Minecraft Dungeons II: Deluxe Edition | 407111 | [407111-minecraft-dungeons-ii-deluxe-edition.json](./407111-minecraft-dungeons-ii-deluxe-edition.json) |
-| Minecraft Dungeons II: The Humblers Awaken | 432396 | [432396-minecraft-dungeons-ii-the-humblers-awaken.json](./432396-minecraft-dungeons-ii-the-humblers-awaken.json) |
 | Minecraft Dungeons: Creeping Winter | 137133 | [137133-minecraft-dungeons-creeping-winter.json](./137133-minecraft-dungeons-creeping-winter.json) |
 | Minecraft Dungeons: Echoing Void | 164849 | [164849-minecraft-dungeons-echoing-void.json](./164849-minecraft-dungeons-echoing-void.json) |
 | Minecraft Dungeons: Flames of the Nether | 146161 | [146161-minecraft-dungeons-flames-of-the-nether.json](./146161-minecraft-dungeons-flames-of-the-nether.json) |
