@@ -3382,7 +3382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onion Detective 2 | 320423 | [320423-onion-detective-2.json](./320423-onion-detective-2.json) |
 | Onion House | 384920 | [384920-onion-house.json](./384920-onion-house.json) |
 | Onion Knight | 24562 | [24562-onion-knight.json](./24562-onion-knight.json) |
-| Onirarium | 432346 | [432346-onirarium.json](./432346-onirarium.json) |
 | Oniria | 262176 | [262176-oniria.json](./262176-oniria.json) |
 | Oniria | 366610 | [366610-oniria.json](./366610-oniria.json) |
 | Oniria Crimes | 116677 | [116677-oniria-crimes.json](./116677-oniria-crimes.json) |
@@ -4381,7 +4380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit Puzzle | 312691 | [312691-orbit-puzzle.json](./312691-orbit-puzzle.json) |
 | Orbit Quest | 107201 | [107201-orbit-quest.json](./107201-orbit-quest.json) |
 | Orbit Salvager | 267556 | [267556-orbit-salvager.json](./267556-orbit-salvager.json) |
-| Orbit Sort | 432575 | [432575-orbit-sort.json](./432575-orbit-sort.json) |
 | Orbit VR | 199320 | [199320-orbit-vr.json](./199320-orbit-vr.json) |
 | Orbit Zero | 260593 | [260593-orbit-zero.json](./260593-orbit-zero.json) |
 | Orbit-Hopper | 210791 | [210791-orbit-hopper.json](./210791-orbit-hopper.json) |
@@ -6525,7 +6523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overnight | 340122 | [340122-overnight.json](./340122-overnight.json) |
 | OverNight | 207512 | [207512-overnight.json](./207512-overnight.json) |
 | Overnight 2: Reboot | 370084 | [370084-overnight-2-reboot.json](./370084-overnight-2-reboot.json) |
-| Overnight Cleaning Duty | 432491 | [432491-overnight-cleaning-duty.json](./432491-overnight-cleaning-duty.json) |
 | Overnight Interview | 376024 | [376024-overnight-interview.json](./376024-overnight-interview.json) |
 | Overnight Tea | 314819 | [314819-overnight-tea.json](./314819-overnight-tea.json) |
 | Overnight Watch | 311589 | [311589-overnight-watch.json](./311589-overnight-watch.json) |
