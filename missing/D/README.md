@@ -369,7 +369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dagdrom | 183468 | [183468-dagdrom.json](./183468-dagdrom.json) |
 | Dagdrøm | 223260 | [223260-dagdr-m.json](./223260-dagdr-m.json) |
 | DaGeDar | 47924 | [47924-dagedar.json](./47924-dagedar.json) |
-| Dagesh | 432552 | [432552-dagesh.json](./432552-dagesh.json) |
 | Dagestan Technology Anthology | 52844 | [52844-dagestan-technology-anthology.json](./52844-dagestan-technology-anthology.json) |
 | Dagga | 329462 | [329462-dagga.json](./329462-dagga.json) |
 | Daggan | 173377 | [173377-daggan.json](./173377-daggan.json) |
@@ -930,7 +929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dance of Elements | 430679 | [430679-dance-of-elements.json](./430679-dance-of-elements.json) |
 | Dance of the Butterflies | 412278 | [412278-dance-of-the-butterflies.json](./412278-dance-of-the-butterflies.json) |
 | Dance of the Damned | 85066 | [85066-dance-of-the-damned.json](./85066-dance-of-the-damned.json) |
-| Dance of the Flock | 432425 | [432425-dance-of-the-flock.json](./432425-dance-of-the-flock.json) |
 | Dance of the Stereomancer | 364692 | [364692-dance-of-the-stereomancer.json](./364692-dance-of-the-stereomancer.json) |
 | Dance of the Vampires | 168323 | [168323-dance-of-the-vampires.json](./168323-dance-of-the-vampires.json) |
 | Dance of Theseus | 393986 | [393986-dance-of-theseus.json](./393986-dance-of-theseus.json) |
@@ -1402,7 +1400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dāo Qūqū | 374621 | [374621-dao-ququ.json](./374621-dao-ququ.json) |
 | Dao Zhi Hua Yin | 415767 | [415767-dao-zhi-hua-yin.json](./415767-dao-zhi-hua-yin.json) |
 | Dào zhī Zhàn | 367570 | [367570-dao-zhi-zhan.json](./367570-dao-zhi-zhan.json) |
-| Dāojiàn Yǎnwǔ | 432336 | [432336-daojian-yanwu.json](./432336-daojian-yanwu.json) |
 | Daoker: A Banished Tiger | 101311 | [101311-daoker-a-banished-tiger.json](./101311-daoker-a-banished-tiger.json) |
 | Daomei Village | 217044 | [217044-daomei-village.json](./217044-daomei-village.json) |
 | Dap | 143326 | [143326-dap.json](./143326-dap.json) |
@@ -2395,7 +2392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darkcean | 284188 | [284188-darkcean.json](./284188-darkcean.json) |
 | Darkchaser: Battletide | 296660 | [296660-darkchaser-battletide.json](./296660-darkchaser-battletide.json) |
 | DarkCoating | 163397 | [163397-darkcoating.json](./163397-darkcoating.json) |
-| DarkCrown | 432430 | [432430-darkcrown.json](./432430-darkcrown.json) |
 | Darkdire | 112954 | [112954-darkdire.json](./112954-darkdire.json) |
 | Darkdire: The Advanced Set - Greencastle Expansion | 224125 | [224125-darkdire-the-advanced-set-greencastle-expansion.json](./224125-darkdire-the-advanced-set-greencastle-expansion.json) |
 | Darke: Haunting Hours | 424760 | [424760-darke-haunting-hours.json](./424760-darke-haunting-hours.json) |
@@ -3461,7 +3457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daylight District | 287307 | [287307-daylight-district.json](./287307-daylight-district.json) |
 | Daylight Dread | 317214 | [317214-daylight-dread.json](./317214-daylight-dread.json) |
 | Daylight Savings | 178837 | [178837-daylight-savings.json](./178837-daylight-savings.json) |
-| Daylo Games | 432399 | [432399-daylo-games.json](./432399-daylo-games.json) |
 | Daymaker: Release From Doomsday | 265654 | [265654-daymaker-release-from-doomsday.json](./265654-daymaker-release-from-doomsday.json) |
 | Daymare 1998: Black Edition | 135970 | [135970-daymare-1998-black-edition.json](./135970-daymare-1998-black-edition.json) |
 | Daymare Cat | 129557 | [129557-daymare-cat.json](./129557-daymare-cat.json) |
@@ -5023,7 +5018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dear Agent | 185739 | [185739-dear-agent.json](./185739-dear-agent.json) |
 | Dear Agony Aunt | 173073 | [173073-dear-agony-aunt.json](./173073-dear-agony-aunt.json) |
 | Dear Althea | 150488 | [150488-dear-althea.json](./150488-dear-althea.json) |
-| Dear Ancestor | 432435 | [432435-dear-ancestor.json](./432435-dear-ancestor.json) |
 | Dear Apothecary | 112391 | [112391-dear-apothecary.json](./112391-dear-apothecary.json) |
 | Dear Blue | 297470 | [297470-dear-blue.json](./297470-dear-blue.json) |
 | Dear Boys | 44419 | [44419-dear-boys.json](./44419-dear-boys.json) |
@@ -7195,8 +7189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deltarune: Hummer Jevil | 352215 | [352215-deltarune-hummer-jevil.json](./352215-deltarune-hummer-jevil.json) |
 | Deltarune: Hypothesis | 329606 | [329606-deltarune-hypothesis.json](./329606-deltarune-hypothesis.json) |
 | Deltarune: Internal Demons | 330253 | [330253-deltarune-internal-demons.json](./330253-deltarune-internal-demons.json) |
-| Deltarune: Lightners Live Plus - V1.4: Chapter 3 Maps and Tabs/Map Packs | 432590 | [432590-deltarune-lightners-live-plus-v1-4-chapter-3-maps-and-tabs-map-packs.json](./432590-deltarune-lightners-live-plus-v1-4-chapter-3-maps-and-tabs-map-packs.json) |
-| Deltarune: Lightners Live Plus - V1.7 | 432595 | [432595-deltarune-lightners-live-plus-v1-7.json](./432595-deltarune-lightners-live-plus-v1-7.json) |
 | Deltarune: Master Mode | 336354 | [336354-deltarune-master-mode.json](./336354-deltarune-master-mode.json) |
 | Deltarune: Plugged Dream | 371755 | [371755-deltarune-plugged-dream.json](./371755-deltarune-plugged-dream.json) |
 | Deltarune: Reimagined - Angelic Altercation | 351779 | [351779-deltarune-reimagined-angelic-altercation.json](./351779-deltarune-reimagined-angelic-altercation.json) |
@@ -9587,7 +9579,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoul: Curse of the Soulless | 157273 | [157273-devoul-curse-of-the-soulless.json](./157273-devoul-curse-of-the-soulless.json) |
 | Devour | 139708 | [139708-devour.json](./139708-devour.json) |
 | Devour | 181916 | [181916-devour.json](./181916-devour.json) |
-| Devour & Evolve | 432497 | [432497-devour-and-evolve.json](./432497-devour-and-evolve.json) |
 | Devour the Elixir | 390151 | [390151-devour-the-elixir.json](./390151-devour-the-elixir.json) |
 | Devour Them All | 72510 | [72510-devour-them-all.json](./72510-devour-them-all.json) |
 | Devour: The Carnival | 375085 | [375085-devour-the-carnival.json](./375085-devour-the-carnival.json) |
@@ -10919,7 +10910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dimension X | 18662 | [18662-dimension-x.json](./18662-dimension-x.json) |
 | Dimension X | 246067 | [246067-dimension-x.json](./246067-dimension-x.json) |
 | Dimensional Animals | 244160 | [244160-dimensional-animals.json](./244160-dimensional-animals.json) |
-| Dimensional Breach | 432404 | [432404-dimensional-breach.json](./432404-dimensional-breach.json) |
 | Dimensional Dexterity | 252179 | [252179-dimensional-dexterity.json](./252179-dimensional-dexterity.json) |
 | Dimensional Dilemma | 330506 | [330506-dimensional-dilemma.json](./330506-dimensional-dilemma.json) |
 | Dimensional Double Shift | 317856 | [317856-dimensional-double-shift.json](./317856-dimensional-double-shift.json) |
@@ -14545,7 +14535,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Knock Again, Sabrina! | 417215 | [417215-dont-knock-again-sabrina.json](./417215-dont-knock-again-sabrina.json) |
 | Don't Knock Twice | 25646 | [25646-dont-knock-twice.json](./25646-dont-knock-twice.json) |
 | Don't Leave | 285439 | [285439-dont-leave.json](./285439-dont-leave.json) |
-| Don't Leave Us | 432450 | [432450-dont-leave-us.json](./432450-dont-leave-us.json) |
 | Don't Let Her In | 305990 | [305990-dont-let-her-in.json](./305990-dont-let-her-in.json) |
 | Don't Let Him In | 254231 | [254231-dont-let-him-in.json](./254231-dont-let-him-in.json) |
 | Don't Let It Die | 295227 | [295227-dont-let-it-die.json](./295227-dont-let-it-die.json) |
@@ -14641,7 +14630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Screw Up! | 233636 | [233636-dont-screw-up.json](./233636-dont-screw-up.json) |
 | Don't Shit on My #!$@& Roof | 216308 | [216308-dont-shit-on-my-and-roof.json](./216308-dont-shit-on-my-and-roof.json) |
 | Don't Shit Your Pants | 11537 | [11537-dont-shit-your-pants.json](./11537-dont-shit-your-pants.json) |
-| Don't Shoot (I'm a Man) | 432545 | [432545-dont-shoot-im-a-man.json](./432545-dont-shoot-im-a-man.json) |
 | Don't Shoot First! | 336575 | [336575-dont-shoot-first.json](./336575-dont-shoot-first.json) |
 | Don't Shoot Politics | 339540 | [339540-dont-shoot-politics.json](./339540-dont-shoot-politics.json) |
 | Don't Shoot Rabbit | 113165 | [113165-dont-shoot-rabbit.json](./113165-dont-shoot-rabbit.json) |
@@ -15878,7 +15866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dot Pull | 71153 | [71153-dot-pull.json](./71153-dot-pull.json) |
 | Dot Runner: Complete Edition | 56907 | [56907-dot-runner-complete-edition.json](./56907-dot-runner-complete-edition.json) |
 | Dot Scape | 379510 | [379510-dot-scape.json](./379510-dot-scape.json) |
-| Dot Shooter | 432572 | [432572-dot-shooter.json](./432572-dot-shooter.json) |
 | Dot Spinner | 348736 | [348736-dot-spinner.json](./348736-dot-spinner.json) |
 | Dot Tanki | 222940 | [222940-dot-tanki.json](./222940-dot-tanki.json) |
 | Dot to Dot Puzzles | 104897 | [104897-dot-to-dot-puzzles.json](./104897-dot-to-dot-puzzles.json) |
@@ -19776,7 +19763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dropped into the Modern World: Surviving the Red-Light District | 311623 | [311623-dropped-into-the-modern-world-surviving-the-red-light-district.json](./311623-dropped-into-the-modern-world-surviving-the-red-light-district.json) |
 | Dropper | 135551 | [135551-dropper.json](./135551-dropper.json) |
 | Droppy Ball | 359121 | [359121-droppy-ball.json](./359121-droppy-ball.json) |
-| Droppy Dog | 432473 | [432473-droppy-dog.json](./432473-droppy-dog.json) |
 | Drops of Death | 139501 | [139501-drops-of-death.json](./139501-drops-of-death.json) |
 | Drops of God: Creating your Ambrosia | 291378 | [291378-drops-of-god-creating-your-ambrosia.json](./291378-drops-of-god-creating-your-ambrosia.json) |
 | Drops: Rhythm Garden | 102403 | [102403-drops-rhythm-garden.json](./102403-drops-rhythm-garden.json) |
@@ -21040,7 +21026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Fighter Online: Dynasty Guardian Pack | 155267 | [155267-dungeon-fighter-online-dynasty-guardian-pack.json](./155267-dungeon-fighter-online-dynasty-guardian-pack.json) |
 | Dungeon Flowy | 320612 | [320612-dungeon-flowy.json](./320612-dungeon-flowy.json) |
 | Dungeon Forge | 373181 | [373181-dungeon-forge.json](./373181-dungeon-forge.json) |
-| Dungeon Forge | 432568 | [432568-dungeon-forge.json](./432568-dungeon-forge.json) |
 | Dungeon Fray | 53978 | [53978-dungeon-fray.json](./53978-dungeon-fray.json) |
 | Dungeon Frontier | 130294 | [130294-dungeon-frontier.json](./130294-dungeon-frontier.json) |
 | Dungeon Full Dive | 253189 | [253189-dungeon-full-dive.json](./253189-dungeon-full-dive.json) |
