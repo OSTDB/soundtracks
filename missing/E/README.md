@@ -6903,7 +6903,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ESWAT: Cyber Police | 39869 | [39869-eswat-cyber-police.json](./39869-eswat-cyber-police.json) |
 | Eswoosh | 108708 | [108708-eswoosh.json](./108708-eswoosh.json) |
 | Esylium MMORPG | 250885 | [250885-esylium-mmorpg.json](./250885-esylium-mmorpg.json) |
-| Et le grain mourut | 432935 | [432935-et-le-grain-mourut.json](./432935-et-le-grain-mourut.json) |
 | ET Superman: Wrath of Tyrannosaurus Rex | 195258 | [195258-et-superman-wrath-of-tyrannosaurus-rex.json](./195258-et-superman-wrath-of-tyrannosaurus-rex.json) |
 | ET Varginha | 223758 | [223758-et-varginha.json](./223758-et-varginha.json) |
 | ET: Legacy | 142954 | [142954-et-legacy.json](./142954-et-legacy.json) |
