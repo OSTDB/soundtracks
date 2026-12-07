@@ -520,6 +520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walkure Romanze Re:tell | 194625 | [194625-walkure-romanze-re-tell.json](./194625-walkure-romanze-re-tell.json) |
 | Walkure Romanze Re:tell II | 194626 | [194626-walkure-romanze-re-tell-ii.json](./194626-walkure-romanze-re-tell-ii.json) |
 | Walkure Romanze: Shoujo Kishi Monogatari | 194591 | [194591-walkure-romanze-shoujo-kishi-monogatari.json](./194591-walkure-romanze-shoujo-kishi-monogatari.json) |
+| Walkvale | 433209 | [433209-walkvale.json](./433209-walkvale.json) |
 | Wall | 426310 | [426310-wall.json](./426310-wall.json) |
 | Wall Ball | 282244 | [282244-wall-ball.json](./282244-wall-ball.json) |
 | Wall Ball | 40681 | [40681-wall-ball.json](./40681-wall-ball.json) |
@@ -3673,6 +3674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weezer: End of the Game Game | 295365 | [295365-weezer-end-of-the-game-game.json](./295365-weezer-end-of-the-game-game.json) |
 | Weezle | 237495 | [237495-weezle.json](./237495-weezle.json) |
 | WeFly | 310594 | [310594-wefly.json](./310594-wefly.json) |
+| Weft | 433176 | [433176-weft.json](./433176-weft.json) |
 | Wega & The Lost Media | 358293 | [358293-wega-and-the-lost-media.json](./358293-wega-and-the-lost-media.json) |
 | Wega: Lost in the Outer Reaches | 213406 | [213406-wega-lost-in-the-outer-reaches.json](./213406-wega-lost-in-the-outer-reaches.json) |
 | Wega's Challenge 64 | 431786 | [431786-wegas-challenge-64.json](./431786-wegas-challenge-64.json) |
