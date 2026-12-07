@@ -8458,7 +8458,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flaiser | 183449 | [183449-flaiser.json](./183449-flaiser.json) |
 | Flak | 14073 | [14073-flak.json](./14073-flak.json) |
 | Flak | 170893 | [170893-flak.json](./170893-flak.json) |
-| Flak Happy | 432210 | [432210-flak-happy.json](./432210-flak-happy.json) |
 | Flak Simulator | 426469 | [426469-flak-simulator.json](./426469-flak-simulator.json) |
 | Flakboy | 264480 | [264480-flakboy.json](./264480-flakboy.json) |
 | Flakboy 2 | 265903 | [265903-flakboy-2.json](./265903-flakboy-2.json) |
@@ -14966,7 +14965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruit Master | 105852 | [105852-fruit-master.json](./105852-fruit-master.json) |
 | Fruit Mazes | 319521 | [319521-fruit-mazes.json](./319521-fruit-mazes.json) |
 | Fruit Merge | 322806 | [322806-fruit-merge.json](./322806-fruit-merge.json) |
-| Fruit Merge Drop | 432292 | [432292-fruit-merge-drop.json](./432292-fruit-merge-drop.json) |
 | Fruit Mess | 264386 | [264386-fruit-mess.json](./264386-fruit-mess.json) |
 | Fruit Mountain Party | 334302 | [334302-fruit-mountain-party.json](./334302-fruit-mountain-party.json) |
 | Fruit Nibblers | 140735 | [140735-fruit-nibblers.json](./140735-fruit-nibblers.json) |
@@ -15004,7 +15002,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruit Slash | 328678 | [328678-fruit-slash.json](./328678-fruit-slash.json) |
 | Fruit Slice | 249270 | [249270-fruit-slice.json](./249270-fruit-slice.json) |
 | Fruit Slice by Motion Capture | 289261 | [289261-fruit-slice-by-motion-capture.json](./289261-fruit-slice-by-motion-capture.json) |
-| Fruit Slice Frenzy | 432299 | [432299-fruit-slice-frenzy.json](./432299-fruit-slice-frenzy.json) |
 | Fruit Slide | 359993 | [359993-fruit-slide.json](./359993-fruit-slide.json) |
 | Fruit Smash | 174775 | [174775-fruit-smash.json](./174775-fruit-smash.json) |
 | Fruit Smash Lite | 416741 | [416741-fruit-smash-lite.json](./416741-fruit-smash-lite.json) |
@@ -15580,7 +15577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fungal Fiefdom | 293567 | [293567-fungal-fiefdom.json](./293567-fungal-fiefdom.json) |
 | FungEye | 291235 | [291235-fungeye.json](./291235-fungeye.json) |
 | Funghi Explosion | 112100 | [112100-funghi-explosion.json](./112100-funghi-explosion.json) |
-| Funghi's Den | 432264 | [432264-funghis-den.json](./432264-funghis-den.json) |
 | Fungi | 127590 | [127590-fungi.json](./127590-fungi.json) |
 | Fungi Crossing | 333157 | [333157-fungi-crossing.json](./333157-fungi-crossing.json) |
 | Fungi Fantastico | 333013 | [333013-fungi-fantastico.json](./333013-fungi-fantastico.json) |
