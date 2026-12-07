@@ -2680,6 +2680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gazzel Quest: The Five Magic Stones | 32110 | [32110-gazzel-quest-the-five-magic-stones.json](./32110-gazzel-quest-the-five-magic-stones.json) |
 | Gazzlers | 173897 | [173897-gazzlers.json](./173897-gazzlers.json) |
 | GB Basketball | 49084 | [49084-gb-basketball.json](./49084-gb-basketball.json) |
+| GB Chess | 433600 | [433600-gb-chess.json](./433600-gb-chess.json) |
 | GB Corp. | 218086 | [218086-gb-corp.json](./218086-gb-corp.json) |
 | GB Dash | 393094 | [393094-gb-dash.json](./393094-gb-dash.json) |
 | GB Doom | 181832 | [181832-gb-doom.json](./181832-gb-doom.json) |
@@ -9857,6 +9858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Falls: Legend of the Gnome Gemulets | 44014 | [44014-gravity-falls-legend-of-the-gnome-gemulets.json](./44014-gravity-falls-legend-of-the-gnome-gemulets.json) |
 | Gravity Falls: Mystery Shack Attack | 123677 | [123677-gravity-falls-mystery-shack-attack.json](./123677-gravity-falls-mystery-shack-attack.json) |
 | Gravity Falls: PinesQuest | 262126 | [262126-gravity-falls-pinesquest.json](./262126-gravity-falls-pinesquest.json) |
+| Gravity Falls: Rumble's Revenge | 433582 | [433582-gravity-falls-rumbles-revenge.json](./433582-gravity-falls-rumbles-revenge.json) |
 | Gravity Field | 155951 | [155951-gravity-field.json](./155951-gravity-field.json) |
 | Gravity Fight | 73476 | [73476-gravity-fight.json](./73476-gravity-fight.json) |
 | Gravity Fighters | 98213 | [98213-gravity-fighters.json](./98213-gravity-fighters.json) |
