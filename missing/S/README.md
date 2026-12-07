@@ -16460,6 +16460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slut Nurses | 371398 | [371398-slut-nurses.json](./371398-slut-nurses.json) |
 | Slut Squad | 385808 | [385808-slut-squad.json](./385808-slut-squad.json) |
 | SlutWitch's Atelier | 83163 | [83163-slutwitchs-atelier.json](./83163-slutwitchs-atelier.json) |
+| Sly 2 New Game Plus | 433492 | [433492-sly-2-new-game-plus.json](./433492-sly-2-new-game-plus.json) |
 | Sly 2: Band of Thieves | 1799 | [1799-sly-2-band-of-thieves.json](./1799-sly-2-band-of-thieves.json) |
 | Sly 2: Band of Thieves | 325150 | [325150-sly-2-band-of-thieves.json](./325150-sly-2-band-of-thieves.json) |
 | Sly 3: Honor Among Thieves | 1800 | [1800-sly-3-honor-among-thieves.json](./1800-sly-3-honor-among-thieves.json) |
@@ -28874,6 +28875,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starbot: Asvertichaos | 316539 | [316539-starbot-asvertichaos.json](./316539-starbot-asvertichaos.json) |
 | Starbound | 3019 | [3019-starbound.json](./3019-starbound.json) |
 | Starbound Settlers | 421302 | [421302-starbound-settlers.json](./421302-starbound-settlers.json) |
+| Starbow Labyrinth | 433502 | [433502-starbow-labyrinth.json](./433502-starbow-labyrinth.json) |
 | Starboy | 111843 | [111843-starboy.json](./111843-starboy.json) |
 | StarBoy | 153800 | [153800-starboy.json](./153800-starboy.json) |
 | Starboy Adventures | 153532 | [153532-starboy-adventures.json](./153532-starboy-adventures.json) |
@@ -29857,9 +29859,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stash: A Card Looter | 367473 | [367473-stash-a-card-looter.json](./367473-stash-a-card-looter.json) |
 | Stasis | 223055 | [223055-stasis.json](./223055-stasis.json) |
 | Stasis Bundle | 353984 | [353984-stasis-bundle.json](./353984-stasis-bundle.json) |
+| Stasis Last Rail | 433501 | [433501-stasis-last-rail.json](./433501-stasis-last-rail.json) |
 | Stasis Map Pack | 416365 | [416365-stasis-map-pack.json](./416365-stasis-map-pack.json) |
 | Stasis Protocol | 428755 | [428755-stasis-protocol.json](./428755-stasis-protocol.json) |
 | Stasis Valley | 211351 | [211351-stasis-valley.json](./211351-stasis-valley.json) |
+| Stasis Voxel | 433500 | [433500-stasis-voxel.json](./433500-stasis-voxel.json) |
 | Stasis: Bone Totem | 140866 | [140866-stasis-bone-totem.json](./140866-stasis-bone-totem.json) |
 | Stasis: Deluxe Edition | 51894 | [51894-stasis-deluxe-edition.json](./51894-stasis-deluxe-edition.json) |
 | Stasis: Special Edition | 53658 | [53658-stasis-special-edition.json](./53658-stasis-special-edition.json) |
@@ -31504,6 +31508,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stonefeather | 421894 | [421894-stonefeather.json](./421894-stonefeather.json) |
 | Stonefly: Collector's Edition | 254225 | [254225-stonefly-collectors-edition.json](./254225-stonefly-collectors-edition.json) |
 | Stonegate | 270213 | [270213-stonegate.json](./270213-stonegate.json) |
+| Stonegate | 433472 | [433472-stonegate.json](./433472-stonegate.json) |
 | Stonegeon | 200872 | [200872-stonegeon.json](./200872-stonegeon.json) |
 | Stoneguard | 285983 | [285983-stoneguard.json](./285983-stoneguard.json) |
 | Stoneheart | 172957 | [172957-stoneheart.json](./172957-stoneheart.json) |
@@ -33336,6 +33341,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stuck in Time | 185744 | [185744-stuck-in-time.json](./185744-stuck-in-time.json) |
 | Stuck Inside | 329404 | [329404-stuck-inside.json](./329404-stuck-inside.json) |
 | Stuck Like a Stone | 276731 | [276731-stuck-like-a-stone.json](./276731-stuck-like-a-stone.json) |
+| Stuck on Me | 433475 | [433475-stuck-on-me.json](./433475-stuck-on-me.json) |
 | Stuck Recoil | 181428 | [181428-stuck-recoil.json](./181428-stuck-recoil.json) |
 | Stuck Together | 159562 | [159562-stuck-together.json](./159562-stuck-together.json) |
 | Stuck with Bob | 426856 | [426856-stuck-with-bob.json](./426856-stuck-with-bob.json) |
@@ -33954,6 +33960,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suchie-Pai Adventure: Doki-doki Nightmare | 92137 | [92137-suchie-pai-adventure-doki-doki-nightmare.json](./92137-suchie-pai-adventure-doki-doki-nightmare.json) |
 | SuchInheritance | 187182 | [187182-suchinheritance.json](./187182-suchinheritance.json) |
 | Suck Eggs! | 257788 | [257788-suck-eggs.json](./257788-suck-eggs.json) |
+| Suck It Dry! with Your Friends | 433478 | [433478-suck-it-dry-with-your-friends.json](./433478-suck-it-dry-with-your-friends.json) |
 | Suck It Up | 391318 | [391318-suck-it-up.json](./391318-suck-it-up.json) |
 | Suck It Up! | 335209 | [335209-suck-it-up.json](./335209-suck-it-up.json) |
 | Suck It Up! | 403775 | [403775-suck-it-up.json](./403775-suck-it-up.json) |
