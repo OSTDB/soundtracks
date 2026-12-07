@@ -1609,6 +1609,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Crown Is Mine | 332580 | [332580-your-crown-is-mine.json](./332580-your-crown-is-mine.json) |
 | Your Cute Wife | 401265 | [401265-your-cute-wife.json](./401265-your-cute-wife.json) |
 | Your Dead Majesty | 149021 | [149021-your-dead-majesty.json](./149021-your-dead-majesty.json) |
+| Your Dead Weight | 433474 | [433474-your-dead-weight.json](./433474-your-dead-weight.json) |
 | Your Debt Is Paid | 422098 | [422098-your-debt-is-paid.json](./422098-your-debt-is-paid.json) |
 | Your Diary | 77683 | [77683-your-diary.json](./77683-your-diary.json) |
 | Your Digital Cookbook | 365738 | [365738-your-digital-cookbook.json](./365738-your-digital-cookbook.json) |
@@ -2284,6 +2285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yummimons | 363015 | [363015-yummimons.json](./363015-yummimons.json) |
 | Yummy | 156590 | [156590-yummy.json](./156590-yummy.json) |
 | Yummy | 246375 | [246375-yummy.json](./246375-yummy.json) |
+| Yummy Chicken Dragon | 433516 | [433516-yummy-chicken-dragon.json](./433516-yummy-chicken-dragon.json) |
 | Yummy Drink Factory | 295930 | [295930-yummy-drink-factory.json](./295930-yummy-drink-factory.json) |
 | Yummy Girl | 147537 | [147537-yummy-girl.json](./147537-yummy-girl.json) |
 | Yummy Girl 2 | 195243 | [195243-yummy-girl-2.json](./195243-yummy-girl-2.json) |
