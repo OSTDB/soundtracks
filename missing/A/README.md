@@ -5260,6 +5260,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Hours | 307401 | [307401-after-hours.json](./307401-after-hours.json) |
 | After Hours Athletes | 44603 | [44603-after-hours-athletes.json](./44603-after-hours-athletes.json) |
 | After Hours: Library | 367860 | [367860-after-hours-library.json](./367860-after-hours-library.json) |
+| After Hours: Lost and Found | 433624 | [433624-after-hours-lost-and-found.json](./433624-after-hours-lost-and-found.json) |
 | After Hue | 401467 | [401467-after-hue.json](./401467-after-hue.json) |
 | After I Met That Catgirl, My Questlist Got Too Long! | 117631 | [117631-after-i-met-that-catgirl-my-questlist-got-too-long.json](./117631-after-i-met-that-catgirl-my-questlist-got-too-long.json) |
 | After Inc: Revival | 344549 | [344549-after-inc-revival.json](./344549-after-inc-revival.json) |
