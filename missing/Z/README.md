@@ -387,7 +387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zapper | 202182 | [202182-zapper.json](./202182-zapper.json) |
 | Zapper: One Wicked Cricket! | 4583 | [4583-zapper-one-wicked-cricket.json](./4583-zapper-one-wicked-cricket.json) |
 | Zapping "Satsui" | 307991 | [307991-zapping-satsui.json](./307991-zapping-satsui.json) |
-| Zappito | 432442 | [432442-zappito.json](./432442-zappito.json) |
 | Zaque's Game | 295712 | [295712-zaques-game.json](./295712-zaques-game.json) |
 | ZAR | 161374 | [161374-zar.json](./161374-zar.json) |
 | Zara the Fastest Fairy | 117959 | [117959-zara-the-fastest-fairy.json](./117959-zara-the-fastest-fairy.json) |
