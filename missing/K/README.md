@@ -2226,6 +2226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kestrel | 152386 | [152386-kestrel.json](./152386-kestrel.json) |
 | Kesu-Ji | 413324 | [413324-kesu-ji.json](./413324-kesu-ji.json) |
 | Ketamina | 249848 | [249848-ketamina.json](./249848-ketamina.json) |
+| Ketchapp Basketball | 433229 | [433229-ketchapp-basketball.json](./433229-ketchapp-basketball.json) |
 | Ketchapp Soccer | 241575 | [241575-ketchapp-soccer.json](./241575-ketchapp-soccer.json) |
 | Ketchapp Summer Sports | 246960 | [246960-ketchapp-summer-sports.json](./246960-ketchapp-summer-sports.json) |
 | Ketchapp Tennis | 257877 | [257877-ketchapp-tennis.json](./257877-ketchapp-tennis.json) |
@@ -3842,6 +3843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Ascension | 323145 | [323145-kingdom-ascension.json](./323145-kingdom-ascension.json) |
 | Kingdom at War | 84254 | [84254-kingdom-at-war.json](./84254-kingdom-at-war.json) |
 | Kingdom Bash | 58076 | [58076-kingdom-bash.json](./58076-kingdom-bash.json) |
+| Kingdom Blade | 433203 | [433203-kingdom-blade.json](./433203-kingdom-blade.json) |
 | Kingdom Builder | 61049 | [61049-kingdom-builder.json](./61049-kingdom-builder.json) |
 | Kingdom Builders | 143884 | [143884-kingdom-builders.json](./143884-kingdom-builders.json) |
 | Kingdom Chess | 163691 | [163691-kingdom-chess.json](./163691-kingdom-chess.json) |
