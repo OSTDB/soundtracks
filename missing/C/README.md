@@ -3852,7 +3852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cash Wash Simulator | 351092 | [351092-cash-wash-simulator.json](./351092-cash-wash-simulator.json) |
 | Cash, Inc. Fame & Fortune Game | 87656 | [87656-cash-inc-fame-and-fortune-game.json](./87656-cash-inc-fame-and-fortune-game.json) |
 | Cashand Case | 183822 | [183822-cashand-case.json](./183822-cashand-case.json) |
-| CashCities | 432937 | [432937-cashcities.json](./432937-cashcities.json) |
 | Cashew Clicker | 338493 | [338493-cashew-clicker.json](./338493-cashew-clicker.json) |
 | Cashgrab | 418216 | [418216-cashgrab.json](./418216-cashgrab.json) |
 | CashGrab | 368686 | [368686-cashgrab.json](./368686-cashgrab.json) |
@@ -5006,7 +5005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catan | 196701 | [196701-catan.json](./196701-catan.json) |
 | Catan | 21830 | [21830-catan.json](./21830-catan.json) |
 | Catan | 248839 | [248839-catan.json](./248839-catan.json) |
-| Catan | 432938 | [432938-catan.json](./432938-catan.json) |
 | Catan Universe | 28278 | [28278-catan-universe.json](./28278-catan-universe.json) |
 | Catan: Cities & Knights | 238213 | [238213-catan-cities-and-knights.json](./238213-catan-cities-and-knights.json) |
 | Catan: Console Edition | 220832 | [220832-catan-console-edition.json](./220832-catan-console-edition.json) |
