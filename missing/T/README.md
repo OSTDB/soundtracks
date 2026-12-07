@@ -14079,6 +14079,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last One | 327036 | [327036-the-last-one.json](./327036-the-last-one.json) |
 | The Last One and Then Another | 318206 | [318206-the-last-one-and-then-another.json](./318206-the-last-one-and-then-another.json) |
 | The Last One Month | 180307 | [180307-the-last-one-month.json](./180307-the-last-one-month.json) |
+| The Last One: From Ashby | 432757 | [432757-the-last-one-from-ashby.json](./432757-the-last-one-from-ashby.json) |
 | The Last Ones Left | 150606 | [150606-the-last-ones-left.json](./150606-the-last-ones-left.json) |
 | The Last Opening | 396902 | [396902-the-last-opening.json](./396902-the-last-opening.json) |
 | The Last Order: Dungeons | 155826 | [155826-the-last-order-dungeons.json](./155826-the-last-order-dungeons.json) |
@@ -15747,6 +15748,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Martian: Official Game | 102771 | [102771-the-martian-official-game.json](./102771-the-martian-official-game.json) |
 | The Marvellous Machine | 150540 | [150540-the-marvellous-machine.json](./150540-the-marvellous-machine.json) |
 | The Marvellous Miss Take | 8780 | [8780-the-marvellous-miss-take.json](./8780-the-marvellous-miss-take.json) |
+| The Marvelous Misadventures of Flapjack: Adventure Bound | 432741 | [432741-the-marvelous-misadventures-of-flapjack-adventure-bound.json](./432741-the-marvelous-misadventures-of-flapjack-adventure-bound.json) |
 | The Marvelous Misadventures of Flapjack: Bottle Cap'n | 259724 | [259724-the-marvelous-misadventures-of-flapjack-bottle-capn.json](./259724-the-marvelous-misadventures-of-flapjack-bottle-capn.json) |
 | The Marvelous Misadventures of Flapjack: Journey to Plague Island | 403660 | [403660-the-marvelous-misadventures-of-flapjack-journey-to-plague-island.json](./403660-the-marvelous-misadventures-of-flapjack-journey-to-plague-island.json) |
 | The Marvelous Raincaster of Yell Holler | 402520 | [402520-the-marvelous-raincaster-of-yell-holler.json](./402520-the-marvelous-raincaster-of-yell-holler.json) |
@@ -19430,7 +19432,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Slasher Camp Massacre | 218738 | [218738-the-slasher-camp-massacre.json](./218738-the-slasher-camp-massacre.json) |
 | The Slater | 104815 | [104815-the-slater.json](./104815-the-slater.json) |
 | The Slaughter Spectrum | 224873 | [224873-the-slaughter-spectrum.json](./224873-the-slaughter-spectrum.json) |
-| The Slaughter: Act One | 16995 | [16995-the-slaughter-act-one.json](./16995-the-slaughter-act-one.json) |
 | The Slaughter: Magdalene | 151272 | [151272-the-slaughter-magdalene.json](./151272-the-slaughter-magdalene.json) |
 | The Slaughtering Grounds | 13374 | [13374-the-slaughtering-grounds.json](./13374-the-slaughtering-grounds.json) |
 | The Slave Contract | 97788 | [97788-the-slave-contract.json](./97788-the-slave-contract.json) |
@@ -31983,7 +31984,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tracker | 121906 | [121906-tracker.json](./121906-tracker.json) |
 | Tracker | 36842 | [36842-tracker.json](./36842-tracker.json) |
 | Tracking Killer | 343050 | [343050-tracking-killer.json](./343050-tracking-killer.json) |
-| Trackless | 28322 | [28322-trackless.json](./28322-trackless.json) |
 | Trackline Express | 244341 | [244341-trackline-express.json](./244341-trackline-express.json) |
 | Trackmania | 133807 | [133807-trackmania.json](./133807-trackmania.json) |
 | TrackMania 2: Canyon | 508 | [508-trackmania-2-canyon.json](./508-trackmania-2-canyon.json) |
