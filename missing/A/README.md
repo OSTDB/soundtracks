@@ -10784,6 +10784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anal Club | 368972 | [368972-anal-club.json](./368972-anal-club.json) |
 | Analemma | 68767 | [68767-analemma.json](./68767-analemma.json) |
 | Analistica Academy | 89937 | [89937-analistica-academy.json](./89937-analistica-academy.json) |
+| Analog Aisle | 433202 | [433202-analog-aisle.json](./433202-analog-aisle.json) |
 | Analog Party Sim | 160246 | [160246-analog-party-sim.json](./160246-analog-party-sim.json) |
 | Analog: Skin off | 354739 | [354739-analog-skin-off.json](./354739-analog-skin-off.json) |
 | Analogic | 11506 | [11506-analogic.json](./11506-analogic.json) |
