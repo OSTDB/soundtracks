@@ -2860,6 +2860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waterflow | 377533 | [377533-waterflow.json](./377533-waterflow.json) |
 | Waterful | 404861 | [404861-waterful.json](./404861-waterful.json) |
 | Watergate Xtreme | 52090 | [52090-watergate-xtreme.json](./52090-watergate-xtreme.json) |
+| Waterhead | 433497 | [433497-waterhead.json](./433497-waterhead.json) |
 | Watering a Flower | 183907 | [183907-watering-a-flower.json](./183907-watering-a-flower.json) |
 | Watering The Plant Girl: Roots & Rehydrated | 411343 | [411343-watering-the-plant-girl-roots-and-rehydrated.json](./411343-watering-the-plant-girl-roots-and-rehydrated.json) |
 | Waterjacked! | 362330 | [362330-waterjacked.json](./362330-waterjacked.json) |
@@ -8626,6 +8627,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WooLoop: Space Pack | 253805 | [253805-wooloop-space-pack.json](./253805-wooloop-space-pack.json) |
 | WooLoop: Urban Pack | 257774 | [257774-wooloop-urban-pack.json](./257774-wooloop-urban-pack.json) |
 | WooLoop: Video Games Pack | 301829 | [301829-wooloop-video-games-pack.json](./301829-wooloop-video-games-pack.json) |
+| Woolwind | 433520 | [433520-woolwind.json](./433520-woolwind.json) |
 | Wooly Blast: Adorable Riddles | 101517 | [101517-wooly-blast-adorable-riddles.json](./101517-wooly-blast-adorable-riddles.json) |
 | Wooly Rockbottom and the Quest for the Golden Beard of Thor! | 325254 | [325254-wooly-rockbottom-and-the-quest-for-the-golden-beard-of-thor.json](./325254-wooly-rockbottom-and-the-quest-for-the-golden-beard-of-thor.json) |
 | Woom | 168666 | [168666-woom.json](./168666-woom.json) |
