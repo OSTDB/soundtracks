@@ -1849,6 +1849,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rally Race Car Simulator Poly: World Driver Arcade Real Driving Games Sim | 242016 | [242016-rally-race-car-simulator-poly-world-driver-arcade-real-driving-games-sim.json](./242016-rally-race-car-simulator-poly-world-driver-arcade-real-driving-games-sim.json) |
 | Rally Race: Offroad Simulator | 277727 | [277727-rally-race-offroad-simulator.json](./277727-rally-race-offroad-simulator.json) |
 | Rally Racer | 346763 | [346763-rally-racer.json](./346763-rally-racer.json) |
+| Rally Racer Dirt | 433309 | [433309-rally-racer-dirt.json](./433309-rally-racer-dirt.json) |
+| Rally Racer EVO | 433311 | [433311-rally-racer-evo.json](./433311-rally-racer-evo.json) |
 | Rally Racer: Offroad Racing Car Game | 153822 | [153822-rally-racer-offroad-racing-car-game.json](./153822-rally-racer-offroad-racing-car-game.json) |
 | Rally Racers | 76648 | [76648-rally-racers.json](./76648-rally-racers.json) |
 | Rally Racing | 186867 | [186867-rally-racing.json](./186867-rally-racing.json) |
@@ -11396,6 +11398,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RoGlass | 271603 | [271603-roglass.json](./271603-roglass.json) |
 | Rogo | 112922 | [112922-rogo.json](./112922-rogo.json) |
 | Rogolf | 358468 | [358468-rogolf.json](./358468-rogolf.json) |
+| Rogoz Fishing | 433166 | [433166-rogoz-fishing.json](./433166-rogoz-fishing.json) |
 | Rogualik | 390024 | [390024-rogualik.json](./390024-rogualik.json) |
 | Rogue | 126478 | [126478-rogue.json](./126478-rogue.json) |
 | Rogue | 183032 | [183032-rogue.json](./183032-rogue.json) |
@@ -11460,6 +11463,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Company: Season 7 - Wasteland Wilds Battle Pass | 405315 | [405315-rogue-company-season-7-wasteland-wilds-battle-pass.json](./405315-rogue-company-season-7-wasteland-wilds-battle-pass.json) |
 | Rogue Company: Season 9 - Mad Mercenaries | 406725 | [406725-rogue-company-season-9-mad-mercenaries.json](./406725-rogue-company-season-9-mad-mercenaries.json) |
 | Rogue Company: Season Four Starter Pack | 406768 | [406768-rogue-company-season-four-starter-pack.json](./406768-rogue-company-season-four-starter-pack.json) |
+| Rogue Company: Season Three PlayStation Plus Pack | 433169 | [433169-rogue-company-season-three-playstation-plus-pack.json](./433169-rogue-company-season-three-playstation-plus-pack.json) |
 | Rogue Company: Season Three Starter Pack | 406821 | [406821-rogue-company-season-three-starter-pack.json](./406821-rogue-company-season-three-starter-pack.json) |
 | Rogue Company: Season Two Starter Pack | 406822 | [406822-rogue-company-season-two-starter-pack.json](./406822-rogue-company-season-two-starter-pack.json) |
 | Rogue Company: Second Sight Starter Pack | 406758 | [406758-rogue-company-second-sight-starter-pack.json](./406758-rogue-company-second-sight-starter-pack.json) |
@@ -11705,6 +11709,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogueformer | 336300 | [336300-rogueformer.json](./336300-rogueformer.json) |
 | Roguefort | 396405 | [396405-roguefort.json](./396405-roguefort.json) |
 | Roguegg: Hardboiled Survivors | 390798 | [390798-roguegg-hardboiled-survivors.json](./390798-roguegg-hardboiled-survivors.json) |
+| RogueGods | 433312 | [433312-roguegods.json](./433312-roguegods.json) |
 | RogueJack: Roguelike Blackjack | 133370 | [133370-roguejack-roguelike-blackjack.json](./133370-roguejack-roguelike-blackjack.json) |
 | RogueJack21 | 342713 | [342713-roguejack21.json](./342713-roguejack21.json) |
 | RoguekiniZ | 171507 | [171507-roguekiniz.json](./171507-roguekiniz.json) |
