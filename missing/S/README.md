@@ -4171,6 +4171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Slot Arena | 428904 | [428904-scrap-slot-arena.json](./428904-scrap-slot-arena.json) |
 | Scrap Squadrons | 393459 | [393459-scrap-squadrons.json](./393459-scrap-squadrons.json) |
 | Scrap Story | 113595 | [113595-scrap-story.json](./113595-scrap-story.json) |
+| Scrap the Giant | 433171 | [433171-scrap-the-giant.json](./433171-scrap-the-giant.json) |
 | Scrap Warden | 258752 | [258752-scrap-warden.json](./258752-scrap-warden.json) |
 | Scrap Wars: Td | 348797 | [348797-scrap-wars-td.json](./348797-scrap-wars-td.json) |
 | Scrap Yard Idle | 406496 | [406496-scrap-yard-idle.json](./406496-scrap-yard-idle.json) |
@@ -7991,6 +7992,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadow Skimmer | 37186 | [37186-shadow-skimmer.json](./37186-shadow-skimmer.json) |
 | Shadow Slayer | 299345 | [299345-shadow-slayer.json](./299345-shadow-slayer.json) |
 | Shadow Slayer: Demon Hunter | 299349 | [299349-shadow-slayer-demon-hunter.json](./299349-shadow-slayer-demon-hunter.json) |
+| Shadow Snare | 433165 | [433165-shadow-snare.json](./433165-shadow-snare.json) |
 | Shadow Sorcerer | 12764 | [12764-shadow-sorcerer.json](./12764-shadow-sorcerer.json) |
 | Shadow Sovereign | 420059 | [420059-shadow-sovereign.json](./420059-shadow-sovereign.json) |
 | Shadow Spell Saga: The Winds of Fate | 369320 | [369320-shadow-spell-saga-the-winds-of-fate.json](./369320-shadow-spell-saga-the-winds-of-fate.json) |
@@ -15140,6 +15142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skywire 2 | 280333 | [280333-skywire-2.json](./280333-skywire-2.json) |
 | Skywire VIP | 276425 | [276425-skywire-vip.json](./276425-skywire-vip.json) |
 | Skyworker | 73586 | [73586-skyworker.json](./73586-skyworker.json) |
+| Skyworks Lanes | 433406 | [433406-skyworks-lanes.json](./433406-skyworks-lanes.json) |
 | Skyworld: Kingdom Brawl - Fresh Meat | 296040 | [296040-skyworld-kingdom-brawl-fresh-meat.json](./296040-skyworld-kingdom-brawl-fresh-meat.json) |
 | Skywriter | 108073 | [108073-skywriter.json](./108073-skywriter.json) |
 | Skyx | 317531 | [317531-skyx.json](./317531-skyx.json) |
@@ -17462,6 +17465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snakes On A Cartesian Plane | 272307 | [272307-snakes-on-a-cartesian-plane.json](./272307-snakes-on-a-cartesian-plane.json) |
 | Snakes on an Extradimensional Plane | 33299 | [33299-snakes-on-an-extradimensional-plane.json](./33299-snakes-on-an-extradimensional-plane.json) |
 | Snakes Subsonic | 133871 | [133871-snakes-subsonic.json](./133871-snakes-subsonic.json) |
+| Snakes vs. Tanks | 433318 | [433318-snakes-vs-tanks.json](./433318-snakes-vs-tanks.json) |
 | Snakes with Fists! | 343271 | [343271-snakes-with-fists.json](./343271-snakes-with-fists.json) |
 | Snakes, Ladders & Chaos! | 431499 | [431499-snakes-ladders-and-chaos.json](./431499-snakes-ladders-and-chaos.json) |
 | SnakEscape | 34278 | [34278-snakescape.json](./34278-snakescape.json) |
@@ -17990,6 +17994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow Cones: Episode 1 | 182831 | [182831-snow-cones-episode-1.json](./182831-snow-cones-episode-1.json) |
 | Snow Cones: Episode 2 | 177331 | [177331-snow-cones-episode-2.json](./177331-snow-cones-episode-2.json) |
 | Snow Day | 281269 | [281269-snow-day.json](./281269-snow-day.json) |
+| Snow Day Warfare | 433337 | [433337-snow-day-warfare.json](./433337-snow-day-warfare.json) |
 | Snow Day: The GapKids Quest | 73548 | [73548-snow-day-the-gapkids-quest.json](./73548-snow-day-the-gapkids-quest.json) |
 | Snow Daze: Redaze | 224822 | [224822-snow-daze-redaze.json](./224822-snow-daze-redaze.json) |
 | Snow Drift | 289145 | [289145-snow-drift.json](./289145-snow-drift.json) |
@@ -18102,6 +18107,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowball Saves Summer | 109822 | [109822-snowball-saves-summer.json](./109822-snowball-saves-summer.json) |
 | Snowball Showdown | 184703 | [184703-snowball-showdown.json](./184703-snowball-showdown.json) |
 | Snowball Sunday | 57810 | [57810-snowball-sunday.json](./57810-snowball-sunday.json) |
+| Snowball VR: Capture the Star | 433334 | [433334-snowball-vr-capture-the-star.json](./433334-snowball-vr-capture-the-star.json) |
 | Snowball Warfare | 359284 | [359284-snowball-warfare.json](./359284-snowball-warfare.json) |
 | Snowball! | 30835 | [30835-snowball.json](./30835-snowball.json) |
 | Snowball.io | 231898 | [231898-snowball-io.json](./231898-snowball-io.json) |
@@ -32744,6 +32750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Street Racers | 233863 | [233863-street-racers.json](./233863-street-racers.json) |
 | Street Racers: Hot Asphalt | 316837 | [316837-street-racers-hot-asphalt.json](./316837-street-racers-hot-asphalt.json) |
 | Street Racing | 108558 | [108558-street-racing.json](./108558-street-racing.json) |
+| Street Racing | 433320 | [433320-street-racing.json](./433320-street-racing.json) |
 | Street Racing 3D | 95736 | [95736-street-racing-3d.json](./95736-street-racing-3d.json) |
 | Street Racing EVO: Car & Moto | 383519 | [383519-street-racing-evo-car-and-moto.json](./383519-street-racing-evo-car-and-moto.json) |
 | Street Racing Pinball | 97001 | [97001-street-racing-pinball.json](./97001-street-racing-pinball.json) |
@@ -33993,6 +34000,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SudoBlock | 36509 | [36509-sudoblock.json](./36509-sudoblock.json) |
 | Sudocats | 193466 | [193466-sudocats.json](./193466-sudocats.json) |
 | Sudocity | 216866 | [216866-sudocity.json](./216866-sudocity.json) |
+| SudoCrawler | 433348 | [433348-sudocrawler.json](./433348-sudocrawler.json) |
 | SudoKats | 164995 | [164995-sudokats.json](./164995-sudokats.json) |
 | Sudoki | 219089 | [219089-sudoki.json](./219089-sudoki.json) |
 | Sudokiller | 417211 | [417211-sudokiller.json](./417211-sudokiller.json) |
@@ -39599,6 +39607,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survival | 148766 | [148766-survival.json](./148766-survival.json) |
 | Survival | 235263 | [235263-survival.json](./235263-survival.json) |
 | Survival | 24910 | [24910-survival.json](./24910-survival.json) |
+| Survival | 433170 | [433170-survival.json](./433170-survival.json) |
 | Survival & Horror: Hangman's Rope | 244273 | [244273-survival-and-horror-hangmans-rope.json](./244273-survival-and-horror-hangmans-rope.json) |
 | Survival & Horror: Mortanis Prisoners Prologue | 253422 | [253422-survival-and-horror-mortanis-prisoners-prologue.json](./253422-survival-and-horror-mortanis-prisoners-prologue.json) |
 | Survival & Horror: The Damned City | 244750 | [244750-survival-and-horror-the-damned-city.json](./244750-survival-and-horror-the-damned-city.json) |
@@ -40385,6 +40394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swarmsign | 304904 | [304904-swarmsign.json](./304904-swarmsign.json) |
 | Swarmslam | 410678 | [410678-swarmslam.json](./410678-swarmslam.json) |
 | SwarmsurgE | 258411 | [258411-swarmsurge.json](./258411-swarmsurge.json) |
+| Swarmtide | 433330 | [433330-swarmtide.json](./433330-swarmtide.json) |
 | Swarmvore | 428931 | [428931-swarmvore.json](./428931-swarmvore.json) |
 | Swarog | 92950 | [92950-swarog.json](./92950-swarog.json) |
 | Swashbuckler | 23233 | [23233-swashbuckler.json](./23233-swashbuckler.json) |
@@ -41348,6 +41358,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swords of Legends Online | 145522 | [145522-swords-of-legends-online.json](./145522-swords-of-legends-online.json) |
 | Swords of Legends Online: Collector's Edition | 219720 | [219720-swords-of-legends-online-collectors-edition.json](./219720-swords-of-legends-online-collectors-edition.json) |
 | Swords of Legends Online: Deluxe Edition | 219721 | [219721-swords-of-legends-online-deluxe-edition.json](./219721-swords-of-legends-online-deluxe-edition.json) |
+| Swords of the Savage Coast | 433164 | [433164-swords-of-the-savage-coast.json](./433164-swords-of-the-savage-coast.json) |
 | Swords of Time | 166761 | [166761-swords-of-time.json](./166761-swords-of-time.json) |
 | Swords of Twilight | 12791 | [12791-swords-of-twilight.json](./12791-swords-of-twilight.json) |
 | Swords of Valdgir | 425863 | [425863-swords-of-valdgir.json](./425863-swords-of-valdgir.json) |
