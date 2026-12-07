@@ -21651,7 +21651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Azu-Race Taisen Battle He-Cho | 222563 | [222563-azu-race-taisen-battle-he-cho.json](./222563-azu-race-taisen-battle-he-cho.json) |
 | Azu-Tama | 222183 | [222183-azu-tama.json](./222183-azu-tama.json) |
 | AzuFight: Taisen Shiyo | 222541 | [222541-azufight-taisen-shiyo.json](./222541-azufight-taisen-shiyo.json) |
-| Azul | 432939 | [432939-azul.json](./432939-azul.json) |
 | Azul Baronis | 331992 | [331992-azul-baronis.json](./331992-azul-baronis.json) |
 | Azumanga Daioh Advance | 49444 | [49444-azumanga-daioh-advance.json](./49444-azumanga-daioh-advance.json) |
 | Azumanga Daioh Puzzle Bobble | 39646 | [39646-azumanga-daioh-puzzle-bobble.json](./39646-azumanga-daioh-puzzle-bobble.json) |
