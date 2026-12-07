@@ -13153,6 +13153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How To Build Your Igloo | 253931 | [253931-how-to-build-your-igloo.json](./253931-how-to-build-your-igloo.json) |
 | How to Catch Fish | 422692 | [422692-how-to-catch-fish.json](./422692-how-to-catch-fish.json) |
 | How to Chicken 101 | 181399 | [181399-how-to-chicken-101.json](./181399-how-to-chicken-101.json) |
+| How to Christmas | 433604 | [433604-how-to-christmas.json](./433604-how-to-christmas.json) |
 | How to Color LOL Surprise Dolls | 96980 | [96980-how-to-color-lol-surprise-dolls.json](./96980-how-to-color-lol-surprise-dolls.json) |
 | How to Cope with Boredom and Loneliness | 91280 | [91280-how-to-cope-with-boredom-and-loneliness.json](./91280-how-to-cope-with-boredom-and-loneliness.json) |
 | How to create a witch | 380544 | [380544-how-to-create-a-witch.json](./380544-how-to-create-a-witch.json) |
