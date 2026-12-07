@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-07T11:05:56.623Z",
-  "total_soundtracks": 4055,
+  "generated_at": "2026-12-07T21:56:47.632Z",
+  "total_soundtracks": 4064,
   "games": [
     {
       "igdb_id": 292844,
@@ -3577,6 +3577,20 @@
         {
           "album_name": "Atmocity (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/51kOwU8bVPi6KRfI7Bio13",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 30119,
+      "game_name": "Atomic 79",
+      "game_url": "https://ostdb.net/games/atomic-79",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27369d489ac929f227eaf4b487e",
+      "albums": [
+        {
+          "album_name": "Atomic 79 Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/63Z0ChGb8YcbeIhcTeNwir",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -7347,6 +7361,20 @@
       ]
     },
     {
+      "igdb_id": 17752,
+      "game_name": "Cargo 3",
+      "game_url": "https://ostdb.net/games/cargo-3",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27303245f705eeb2716e8ffbc1d",
+      "albums": [
+        {
+          "album_name": "Cargo 3 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6dsoReEOxjpjP3KQHvCKX9",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 7880,
       "game_name": "Cargo Commander",
       "game_url": "https://ostdb.net/games/cargo-commander",
@@ -10293,6 +10321,20 @@
       ]
     },
     {
+      "igdb_id": 30105,
+      "game_name": "Darwin's Demons",
+      "game_url": "https://ostdb.net/games/darwins-demons",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27373dcb50c7e6703321c6d3925",
+      "albums": [
+        {
+          "album_name": "Darwin's Demons (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6oShL7NIk3PfNiDANwWh0v",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 331202,
       "game_name": "Darwin's Paradox!",
       "game_url": "https://ostdb.net/games/darwins-paradox",
@@ -10993,6 +11035,20 @@
         {
           "album_name": "Deiland (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/53pi04S09cndCjrNNJPVWz",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 26366,
+      "game_name": "Deios II: Deidia",
+      "game_url": "https://ostdb.net/games/deios-ii-deidia",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273089d859d6539cc14710f853e",
+      "albums": [
+        {
+          "album_name": "Deios II // Deidia (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2tHDWGrlNOhJ0qpKGUr7Re",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -15365,6 +15421,20 @@
         {
           "album_name": "Filament Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5n3toVcl9RDxiVW9hPM8I5",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 33101,
+      "game_name": "Final Days",
+      "game_url": "https://ostdb.net/games/final-days",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732d98435533b6e63fda7da5c4",
+      "albums": [
+        {
+          "album_name": "Final Days (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0EfYdbl9PbaPi6r7MhT5Ex",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -37237,6 +37307,20 @@
       ]
     },
     {
+      "igdb_id": 17642,
+      "game_name": "See No Evil",
+      "game_url": "https://ostdb.net/games/see-no-evil",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27343088c81f8c327d46beb9c5c",
+      "albums": [
+        {
+          "album_name": "See No Evil (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4SROVNWhEcaXYpvmAZgQLu",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 301111,
       "game_name": "Seekl",
       "game_url": "https://ostdb.net/games/seekl",
@@ -37735,6 +37819,20 @@
         {
           "album_name": "Shape of the World (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0wJBdF5HmLXdEnIZi6iPZb",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 20312,
+      "game_name": "Shape Up",
+      "game_url": "https://ostdb.net/games/shape-up",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731c7e9e6cf6c43f0d6a23d310",
+      "albums": [
+        {
+          "album_name": "Shape Up (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/12ISWyXlQhM4UIF0eg3bI9",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -46377,6 +46475,20 @@
       ]
     },
     {
+      "igdb_id": 16995,
+      "game_name": "The Slaughter: Act One",
+      "game_url": "https://ostdb.net/games/the-slaughter-act-one",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730dbf00d44c22dc3ca0cfbae1",
+      "albums": [
+        {
+          "album_name": "The Slaughter: Act One (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1xQzNpJzjM7vAK6fS1N7GB",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 106120,
       "game_name": "The Sojourn",
       "game_url": "https://ostdb.net/games/the-sojourn",
@@ -48005,6 +48117,20 @@
         {
           "album_name": "Trace Vector OST",
           "spotify_url": "https://open.spotify.com/album/68negzBs0jY931dPlaH619",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 28322,
+      "game_name": "Trackless",
+      "game_url": "https://ostdb.net/games/trackless",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731548808ff1c885dc9bfce416",
+      "albums": [
+        {
+          "album_name": "Trackless (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1MJkvQplMyQYHNeVb7D86I",
           "apple_music_url": "",
           "album_link_url": ""
         }
