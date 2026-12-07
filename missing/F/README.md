@@ -2025,6 +2025,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fangs to Fields | 372443 | [372443-fangs-to-fields.json](./372443-fangs-to-fields.json) |
 | Fangs: The Saga of Wolf Blood | 221965 | [221965-fangs-the-saga-of-wolf-blood.json](./221965-fangs-the-saga-of-wolf-blood.json) |
 | Fangtopia | 349380 | [349380-fangtopia.json](./349380-fangtopia.json) |
+| Fangtopia: Winter Celebrations | 433236 | [433236-fangtopia-winter-celebrations.json](./433236-fangtopia-winter-celebrations.json) |
 | Fangun | 243570 | [243570-fangun.json](./243570-fangun.json) |
 | Fania | 258471 | [258471-fania.json](./258471-fania.json) |
 | Fanite | 195108 | [195108-fanite.json](./195108-fanite.json) |
@@ -11092,6 +11093,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Zekyll | 368814 | [368814-for-zekyll.json](./368814-for-zekyll.json) |
 | Foragarden | 412095 | [412095-foragarden.json](./412095-foragarden.json) |
 | Forager | 25580 | [25580-forager.json](./25580-forager.json) |
+| Forager: Kingdoms | 433234 | [433234-forager-kingdoms.json](./433234-forager-kingdoms.json) |
 | Forager: Pocket Edition | 193903 | [193903-forager-pocket-edition.json](./193903-forager-pocket-edition.json) |
 | Forager's Finds | 391421 | [391421-foragers-finds.json](./391421-foragers-finds.json) |
 | Foragery | 286307 | [286307-foragery.json](./286307-foragery.json) |
