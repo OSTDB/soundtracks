@@ -8756,7 +8756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grabber | 354656 | [354656-grabber.json](./354656-grabber.json) |
 | Grabbers in the Woods | 294426 | [294426-grabbers-in-the-woods.json](./294426-grabbers-in-the-woods.json) |
 | Grabbles | 61741 | [61741-grabbles.json](./61741-grabbles.json) |
-| Grabbus | 432797 | [432797-grabbus.json](./432797-grabbus.json) |
 | Grabe 4x4 | 233310 | [233310-grabe-4x4.json](./233310-grabe-4x4.json) |
 | Grabit | 412373 | [412373-grabit.json](./412373-grabit.json) |
 | Grabitoons | 231049 | [231049-grabitoons.json](./231049-grabitoons.json) |
