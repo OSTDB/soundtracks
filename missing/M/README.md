@@ -10929,6 +10929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merk Mayhem | 291696 | [291696-merk-mayhem.json](./291696-merk-mayhem.json) |
 | Merkava Avalance | 74541 | [74541-merkava-avalance.json](./74541-merkava-avalance.json) |
 | Merkava: The Sacred Armour of Meirav | 355966 | [355966-merkava-the-sacred-armour-of-meirav.json](./355966-merkava-the-sacred-armour-of-meirav.json) |
+| Merky Bay | 433240 | [433240-merky-bay.json](./433240-merky-bay.json) |
 | Merlin | 362581 | [362581-merlin.json](./362581-merlin.json) |
 | Merlin | 50034 | [50034-merlin.json](./50034-merlin.json) |
 | Merlin 64 | 47242 | [47242-merlin-64.json](./47242-merlin-64.json) |
@@ -15460,6 +15461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mira's Mirage Mirror | 361691 | [361691-miras-mirage-mirror.json](./361691-miras-mirage-mirror.json) |
 | Mira's Tale | 129088 | [129088-miras-tale.json](./129088-miras-tale.json) |
 | Mira's Workshop | 169724 | [169724-miras-workshop.json](./169724-miras-workshop.json) |
+| Mirabelki. Episode 1 | 433213 | [433213-mirabelki-episode-1.json](./433213-mirabelki-episode-1.json) |
 | Mirabelle | 424748 | [424748-mirabelle.json](./424748-mirabelle.json) |
 | Miracle | 386063 | [386063-miracle.json](./386063-miracle.json) |
 | Miracle Adventure Esparks | 49130 | [49130-miracle-adventure-esparks.json](./49130-miracle-adventure-esparks.json) |
@@ -17912,6 +17914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mononofu Battle Princess of White Lily | 98507 | [98507-mononofu-battle-princess-of-white-lily.json](./98507-mononofu-battle-princess-of-white-lily.json) |
 | Mononoke Chigiri | 343948 | [343948-mononoke-chigiri.json](./343948-mononoke-chigiri.json) |
 | Mononoke Forest | 84601 | [84601-mononoke-forest.json](./84601-mononoke-forest.json) |
+| Mononoke Inn | 433233 | [433233-mononoke-inn.json](./433233-mononoke-inn.json) |
 | Mononoke no Kuni | 270069 | [270069-mononoke-no-kuni.json](./270069-mononoke-no-kuni.json) |
 | Mononoke Slashdown | 125737 | [125737-mononoke-slashdown.json](./125737-mononoke-slashdown.json) |
 | Mononoke Tantei: Nobuta no Ayakashi Jikenbo | 222361 | [222361-mononoke-tantei-nobuta-no-ayakashi-jikenbo.json](./222361-mononoke-tantei-nobuta-no-ayakashi-jikenbo.json) |
@@ -24793,6 +24796,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mychess | 73301 | [73301-mychess.json](./73301-mychess.json) |
 | Mychess II | 59886 | [59886-mychess-ii.json](./59886-mychess-ii.json) |
 | myChristmas | 92043 | [92043-mychristmas.json](./92043-mychristmas.json) |
+| Mycka Amalia Chronicles | 433183 | [433183-mycka-amalia-chronicles.json](./433183-mycka-amalia-chronicles.json) |
 | Mycocosm | 350559 | [350559-mycocosm.json](./350559-mycocosm.json) |
 | Mycofall | 391726 | [391726-mycofall.json](./391726-mycofall.json) |
 | MyCoke | 64136 | [64136-mycoke.json](./64136-mycoke.json) |
