@@ -463,7 +463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ocean City Killer | 353978 | [353978-ocean-city-killer.json](./353978-ocean-city-killer.json) |
 | Ocean City Racing | 10636 | [10636-ocean-city-racing.json](./10636-ocean-city-racing.json) |
 | Ocean Classics Volume 1 | 109909 | [109909-ocean-classics-volume-1.json](./109909-ocean-classics-volume-1.json) |
-| Ocean Cleaner Idle | 432277 | [432277-ocean-cleaner-idle.json](./432277-ocean-cleaner-idle.json) |
 | Ocean Commander | 51016 | [51016-ocean-commander.json](./51016-ocean-commander.json) |
 | Ocean Conqueror | 54625 | [54625-ocean-conqueror.json](./54625-ocean-conqueror.json) |
 | Ocean Current Punk | 190845 | [190845-ocean-current-punk.json](./190845-ocean-current-punk.json) |
@@ -2721,7 +2720,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Minute To Close | 310005 | [310005-one-minute-to-close.json](./310005-one-minute-to-close.json) |
 | One Mistake | 418245 | [418245-one-mistake.json](./418245-one-mistake.json) |
 | One Monster RPG: Running out of slime | 121819 | [121819-one-monster-rpg-running-out-of-slime.json](./121819-one-monster-rpg-running-out-of-slime.json) |
-| One More | 432312 | [432312-one-more.json](./432312-one-more.json) |
 | One More Adventure | 423307 | [423307-one-more-adventure.json](./423307-one-more-adventure.json) |
 | One More Ball | 420250 | [420250-one-more-ball.json](./420250-one-more-ball.json) |
 | One More Bounce | 260107 | [260107-one-more-bounce.json](./260107-one-more-bounce.json) |
@@ -3659,7 +3657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oodee's Passion | 249407 | [249407-oodees-passion.json](./249407-oodees-passion.json) |
 | Oodlescape - The Apocalypse | 29598 | [29598-oodlescape-the-apocalypse.json](./29598-oodlescape-the-apocalypse.json) |
 | Ooe | 166397 | [166397-ooe.json](./166397-ooe.json) |
-| Ooe | 432235 | [432235-ooe.json](./432235-ooe.json) |
 | Ooedo Blacksmith | 143445 | [143445-ooedo-blacksmith.json](./143445-ooedo-blacksmith.json) |
 | Ooedo Huusui Ingaritsu: Hanabi 2 | 386064 | [386064-ooedo-huusui-ingaritsu-hanabi-2.json](./386064-ooedo-huusui-ingaritsu-hanabi-2.json) |
 | Ooedo Senryoubako | 269521 | [269521-ooedo-senryoubako.json](./269521-ooedo-senryoubako.json) |
@@ -4639,7 +4636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ordinary Heroes | 347937 | [347937-ordinary-heroes.json](./347937-ordinary-heroes.json) |
 | Ordinary Human Game | 164653 | [164653-ordinary-human-game.json](./164653-ordinary-human-game.json) |
 | Ordinary Oddness | 425220 | [425220-ordinary-oddness.json](./425220-ordinary-oddness.json) |
-| Ordinary People | 432278 | [432278-ordinary-people.json](./432278-ordinary-people.json) |
 | Ordinary Rooms | 253237 | [253237-ordinary-rooms.json](./253237-ordinary-rooms.json) |
 | Ordinary Stickman Goes For A Walk | 289245 | [289245-ordinary-stickman-goes-for-a-walk.json](./289245-ordinary-stickman-goes-for-a-walk.json) |
 | Ordinary Suspects | 418211 | [418211-ordinary-suspects.json](./418211-ordinary-suspects.json) |
@@ -5188,7 +5184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otaku's Adventure | 118355 | [118355-otakus-adventure.json](./118355-otakus-adventure.json) |
 | Otaku's Adventure: The World Just Keeps Turning | 299119 | [299119-otakus-adventure-the-world-just-keeps-turning.json](./299119-otakus-adventure-the-world-just-keeps-turning.json) |
 | Otaku's Challenge | 367628 | [367628-otakus-challenge.json](./367628-otakus-challenge.json) |
-| Otaku's Dream: Tidy Up | 432270 | [432270-otakus-dream-tidy-up.json](./432270-otakus-dream-tidy-up.json) |
 | Otaku's Rage: Waifu Strikes Back | 144368 | [144368-otakus-rage-waifu-strikes-back.json](./144368-otakus-rage-waifu-strikes-back.json) |
 | Otakus Don't Want to Fall in Love | 303295 | [303295-otakus-dont-want-to-fall-in-love.json](./303295-otakus-dont-want-to-fall-in-love.json) |
 | Otar Island | 380769 | [380769-otar-island.json](./380769-otar-island.json) |
