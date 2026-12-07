@@ -5570,7 +5570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fill Up the Hole | 346799 | [346799-fill-up-the-hole.json](./346799-fill-up-the-hole.json) |
 | Fill Up! | 34379 | [34379-fill-up.json](./34379-fill-up.json) |
 | Fill-a-Pix: Phil's Epic Adventure | 84693 | [84693-fill-a-pix-phils-epic-adventure.json](./84693-fill-a-pix-phils-epic-adventure.json) |
-| Fillbloom | 432578 | [432578-fillbloom.json](./432578-fillbloom.json) |
 | Fille Fatale Compassion | 388211 | [388211-fille-fatale-compassion.json](./388211-fille-fatale-compassion.json) |
 | Filled to the Limit | 266113 | [266113-filled-to-the-limit.json](./266113-filled-to-the-limit.json) |
 | Filler | 261210 | [261210-filler.json](./261210-filler.json) |
@@ -9007,7 +9006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flicker | 381024 | [381024-flicker.json](./381024-flicker.json) |
 | Flicker of Hope | 138345 | [138345-flicker-of-hope.json](./138345-flicker-of-hope.json) |
 | Flickers | 50200 | [50200-flickers.json](./50200-flickers.json) |
-| FlickFit | 432563 | [432563-flickfit.json](./432563-flickfit.json) |
 | Flicklash | 259540 | [259540-flicklash.json](./259540-flicklash.json) |
 | Flickle | 383393 | [383393-flickle.json](./383393-flickle.json) |
 | FlickSync - Mad Hatter VR | 95260 | [95260-flicksync-mad-hatter-vr.json](./95260-flicksync-mad-hatter-vr.json) |
@@ -10353,7 +10351,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foldit | 92609 | [92609-foldit.json](./92609-foldit.json) |
 | Foldlock | 428752 | [428752-foldlock.json](./428752-foldlock.json) |
 | Folds of a Separation | 218609 | [218609-folds-of-a-separation.json](./218609-folds-of-a-separation.json) |
-| Foldvalley | 432401 | [432401-foldvalley.json](./432401-foldvalley.json) |
 | Foldy Bird | 393408 | [393408-foldy-bird.json](./393408-foldy-bird.json) |
 | Foldy's OS Quest | 335865 | [335865-foldys-os-quest.json](./335865-foldys-os-quest.json) |
 | Foley's Escape | 53037 | [53037-foleys-escape.json](./53037-foleys-escape.json) |
@@ -12735,7 +12732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foviki Empieria | 258636 | [258636-foviki-empieria.json](./258636-foviki-empieria.json) |
 | Fovos VR | 29907 | [29907-fovos-vr.json](./29907-fovos-vr.json) |
 | Fowl Damage | 271874 | [271874-fowl-damage.json](./271874-fowl-damage.json) |
-| Fowl Finding Adventure | 432470 | [432470-fowl-finding-adventure.json](./432470-fowl-finding-adventure.json) |
 | Fowl Goods | 181411 | [181411-fowl-goods.json](./181411-fowl-goods.json) |
 | Fowl Lane | 430460 | [430460-fowl-lane.json](./430460-fowl-lane.json) |
 | Fowl Magic | 121543 | [121543-fowl-magic.json](./121543-fowl-magic.json) |
