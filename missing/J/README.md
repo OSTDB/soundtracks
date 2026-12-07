@@ -752,7 +752,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Janken Shogi | 216223 | [216223-janken-shogi.json](./216223-janken-shogi.json) |
 | JankenSoko | 401923 | [401923-jankensoko.json](./401923-jankensoko.json) |
 | JanKenUP! | 180199 | [180199-jankenup.json](./180199-jankenup.json) |
-| Janki: Ladies Mahjong League | 432828 | [432828-janki-ladies-mahjong-league.json](./432828-janki-ladies-mahjong-league.json) |
 | Jankirou | 210782 | [210782-jankirou.json](./210782-jankirou.json) |
 | Janklady | 368184 | [368184-janklady.json](./368184-janklady.json) |
 | Janko | 306365 | [306365-janko.json](./306365-janko.json) |
@@ -3592,6 +3591,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumbo Airport Story | 219930 | [219930-jumbo-airport-story.json](./219930-jumbo-airport-story.json) |
 | Jumbo Egg Hunt (Fun Easter Egg Hunting Adventure) | 91051 | [91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json](./91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json) |
 | Jumbo Jet Pilot | 60676 | [60676-jumbo-jet-pilot.json](./60676-jumbo-jet-pilot.json) |
+| Jumbo Jimmy's Juke Joint | 431384 | [431384-jumbo-jimmys-juke-joint.json](./431384-jumbo-jimmys-juke-joint.json) |
 | Jumbo Mario | 411368 | [411368-jumbo-mario.json](./411368-jumbo-mario.json) |
 | Jumbo Ozaki no Hole in One Professional | 48340 | [48340-jumbo-ozaki-no-hole-in-one-professional.json](./48340-jumbo-ozaki-no-hole-in-one-professional.json) |
 | Jumbo Pumbo | 341471 | [341471-jumbo-pumbo.json](./341471-jumbo-pumbo.json) |
@@ -4216,7 +4216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkbot Undercover | 244005 | [244005-junkbot-undercover.json](./244005-junkbot-undercover.json) |
 | Junkcity Factory Simulator | 326397 | [326397-junkcity-factory-simulator.json](./326397-junkcity-factory-simulator.json) |
 | JunkerBot | 75337 | [75337-junkerbot.json](./75337-junkerbot.json) |
-| Junkers | 432912 | [432912-junkers.json](./432912-junkers.json) |
 | Junkfood | 261958 | [261958-junkfood.json](./261958-junkfood.json) |
 | Junkfood 2: Summertime Slotter | 296185 | [296185-junkfood-2-summertime-slotter.json](./296185-junkfood-2-summertime-slotter.json) |
 | Junkfood 3: Wow Wow West | 307812 | [307812-junkfood-3-wow-wow-west.json](./307812-junkfood-3-wow-wow-west.json) |
