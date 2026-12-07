@@ -2086,6 +2086,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tank 51 | 81649 | [81649-tank-51.json](./81649-tank-51.json) |
 | Tank 8 | 113933 | [113933-tank-8.json](./113933-tank-8.json) |
 | Tank Ace | 91852 | [91852-tank-ace.json](./91852-tank-ace.json) |
+| Tank Ace 1944 | 433321 | [433321-tank-ace-1944.json](./433321-tank-ace-1944.json) |
+| Tank Ace Reloaded | 433323 | [433323-tank-ace-reloaded.json](./433323-tank-ace-reloaded.json) |
 | Tank and Roll | 252508 | [252508-tank-and-roll.json](./252508-tank-and-roll.json) |
 | Tank Arena: Total Operation | 326208 | [326208-tank-arena-total-operation.json](./326208-tank-arena-total-operation.json) |
 | Tank Arkade | 24849 | [24849-tank-arkade.json](./24849-tank-arkade.json) |
@@ -22114,6 +22116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wolf Is Dead | 188972 | [188972-the-wolf-is-dead.json](./188972-the-wolf-is-dead.json) |
 | The Wolf of Derevnya | 226459 | [226459-the-wolf-of-derevnya.json](./226459-the-wolf-of-derevnya.json) |
 | The Wolf Wears Red | 409844 | [409844-the-wolf-wears-red.json](./409844-the-wolf-wears-red.json) |
+| The Wolf Who Cried Bunny | 433340 | [433340-the-wolf-who-cried-bunny.json](./433340-the-wolf-who-cried-bunny.json) |
 | The Wolf Within | 224979 | [224979-the-wolf-within.json](./224979-the-wolf-within.json) |
 | The Wolf's Bite | 28215 | [28215-the-wolfs-bite.json](./28215-the-wolfs-bite.json) |
 | The Wolf's Den | 154082 | [154082-the-wolfs-den.json](./154082-the-wolfs-den.json) |
@@ -23392,6 +23395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thorner | 410353 | [410353-thorner.json](./410353-thorner.json) |
 | Thornetica | 394665 | [394665-thornetica.json](./394665-thornetica.json) |
 | Thornewood | 418661 | [418661-thornewood.json](./418661-thornewood.json) |
+| Thornguard: Chronicles of Thalvane | 433216 | [433216-thornguard-chronicles-of-thalvane.json](./433216-thornguard-chronicles-of-thalvane.json) |
 | Thornhold | 402592 | [402592-thornhold.json](./402592-thornhold.json) |
 | Thornkin | 401439 | [401439-thornkin.json](./401439-thornkin.json) |
 | Thorns & Spells | 47299 | [47299-thorns-and-spells.json](./47299-thorns-and-spells.json) |
@@ -24087,6 +24091,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiānrén zhī Xuè: Ancient Relic | 394213 | [394213-tianren-zhi-xue-ancient-relic.json](./394213-tianren-zhi-xue-ancient-relic.json) |
 | Tiāntiān Tuōlājī | 96041 | [96041-tiantian-tuolaji.json](./96041-tiantian-tuolaji.json) |
 | Tianxia | 110023 | [110023-tianxia.json](./110023-tianxia.json) |
+| Tianxia Escort Agency | 433315 | [433315-tianxia-escort-agency.json](./433315-tianxia-escort-agency.json) |
 | Tiānxiān Biàn | 156131 | [156131-tianxian-bian.json](./156131-tianxian-bian.json) |
 | Tianzi 76 | 343157 | [343157-tianzi-76.json](./343157-tianzi-76.json) |
 | Tiào Tiào Xiǎo Miánmián | 359470 | [359470-tiao-tiao-xiao-mianmian.json](./359470-tiao-tiao-xiao-mianmian.json) |
@@ -24198,6 +24203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ticket to Ride: USA 1910 | 154473 | [154473-ticket-to-ride-usa-1910.json](./154473-ticket-to-ride-usa-1910.json) |
 | Ticket to Ride: USA 1910 Ticket Pack | 311992 | [311992-ticket-to-ride-usa-1910-ticket-pack.json](./311992-ticket-to-ride-usa-1910-ticket-pack.json) |
 | Ticket to Ride: Winter | 375176 | [375176-ticket-to-ride-winter.json](./375176-ticket-to-ride-winter.json) |
+| TicketRot: A Carnival Incremental Game | 433332 | [433332-ticketrot-a-carnival-incremental-game.json](./433332-ticketrot-a-carnival-incremental-game.json) |
 | Tickets 4Love | 310588 | [310588-tickets-4love.json](./310588-tickets-4love.json) |
 | Tickets, Please! | 364668 | [364668-tickets-please.json](./364668-tickets-please.json) |
 | Tickets, Please! | 406202 | [406202-tickets-please.json](./406202-tickets-please.json) |
@@ -28148,6 +28154,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Today, I'm Harvesting You | 344615 | [344615-today-im-harvesting-you.json](./344615-today-im-harvesting-you.json) |
 | Today's Ako-chan | 83688 | [83688-todays-ako-chan.json](./83688-todays-ako-chan.json) |
 | Today's Menu | 389111 | [389111-todays-menu.json](./389111-todays-menu.json) |
+| Today's Sky | 433342 | [433342-todays-sky.json](./433342-todays-sky.json) |
 | Todd is Late | 383583 | [383583-todd-is-late.json](./383583-todd-is-late.json) |
 | Todd McFarlane's Spawn: The Video Game | 42580 | [42580-todd-mcfarlanes-spawn-the-video-game.json](./42580-todd-mcfarlanes-spawn-the-video-game.json) |
 | Todd The Technician | 423467 | [423467-todd-the-technician.json](./423467-todd-the-technician.json) |
@@ -31608,6 +31615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Town of Machine | 145049 | [145049-town-of-machine.json](./145049-town-of-machine.json) |
 | Town of Night | 30852 | [30852-town-of-night.json](./30852-town-of-night.json) |
 | Town of Passion | 127633 | [127633-town-of-passion.json](./127633-town-of-passion.json) |
+| Town of Puzzles | 433338 | [433338-town-of-puzzles.json](./433338-town-of-puzzles.json) |
 | Town of Salem | 9658 | [9658-town-of-salem.json](./9658-town-of-salem.json) |
 | Town of Salem 2 | 247531 | [247531-town-of-salem-2.json](./247531-town-of-salem-2.json) |
 | Town of Salem 2: Mafia Pack | 370314 | [370314-town-of-salem-2-mafia-pack.json](./370314-town-of-salem-2-mafia-pack.json) |
@@ -32336,6 +32344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Reaction | 373791 | [373791-train-reaction.json](./373791-train-reaction.json) |
 | Train Ride Simulator | 149709 | [149709-train-ride-simulator.json](./149709-train-ride-simulator.json) |
 | Train Robbers | 59643 | [59643-train-robbers.json](./59643-train-robbers.json) |
+| Train Runner | 433325 | [433325-train-runner.json](./433325-train-runner.json) |
 | Train Runner VR | 75632 | [75632-train-runner-vr.json](./75632-train-runner-vr.json) |
 | Train Rush | 220049 | [220049-train-rush.json](./220049-train-rush.json) |
 | Train Set Code | 407755 | [407755-train-set-code.json](./407755-train-set-code.json) |
