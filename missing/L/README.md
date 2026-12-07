@@ -3736,6 +3736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Legacy: Heroes Unboxed | 119112 | [119112-lego-legacy-heroes-unboxed.json](./119112-lego-legacy-heroes-unboxed.json) |
 | LEGO Legends of Chima Online | 233277 | [233277-lego-legends-of-chima-online.json](./233277-lego-legends-of-chima-online.json) |
 | LEGO Legends of Chima: Laval's Journey | 6839 | [6839-lego-legends-of-chima-lavals-journey.json](./6839-lego-legends-of-chima-lavals-journey.json) |
+| LEGO Legends of Chima: Tribe Fighters | 433230 | [433230-lego-legends-of-chima-tribe-fighters.json](./433230-lego-legends-of-chima-tribe-fighters.json) |
 | LEGO Lord of the Rings: Elrond Edition | 89924 | [89924-lego-lord-of-the-rings-elrond-edition.json](./89924-lego-lord-of-the-rings-elrond-edition.json) |
 | LEGO Mario 64 | 172833 | [172833-lego-mario-64.json](./172833-lego-mario-64.json) |
 | LEGO Mars Mission: CrystAlien Conflict | 153692 | [153692-lego-mars-mission-crystalien-conflict.json](./153692-lego-mars-mission-crystalien-conflict.json) |
@@ -7045,6 +7046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Memories | 109741 | [109741-little-memories.json](./109741-little-memories.json) |
 | Little Memory | 93025 | [93025-little-memory.json](./93025-little-memory.json) |
 | Little Mermaid Interactive Fairy Tale | 335063 | [335063-little-mermaid-interactive-fairy-tale.json](./335063-little-mermaid-interactive-fairy-tale.json) |
+| Little Mess: Tidy a Toyshop | 433197 | [433197-little-mess-tidy-a-toyshop.json](./433197-little-mess-tidy-a-toyshop.json) |
 | Little Misfortune | 108778 | [108778-little-misfortune.json](./108778-little-misfortune.json) |
 | Little Misfortune: Fancy Edition | 154213 | [154213-little-misfortune-fancy-edition.json](./154213-little-misfortune-fancy-edition.json) |
 | Little Miss Lonely | 43885 | [43885-little-miss-lonely.json](./43885-little-miss-lonely.json) |
