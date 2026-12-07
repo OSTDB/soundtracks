@@ -18078,6 +18078,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow World | 176972 | [176972-snow-world.json](./176972-snow-world.json) |
 | Snow Worries! | 425544 | [425544-snow-worries.json](./425544-snow-worries.json) |
 | Snow x Hime | 393701 | [393701-snow-x-hime.json](./393701-snow-x-hime.json) |
+| Snow Yard | 433579 | [433579-snow-yard.json](./433579-snow-yard.json) |
 | Snow-Swept Quest | 192548 | [192548-snow-swept-quest.json](./192548-snow-swept-quest.json) |
 | Snow! | 180771 | [180771-snow.json](./180771-snow.json) |
 | Snow! | 376566 | [376566-snow.json](./376566-snow.json) |
@@ -34699,6 +34700,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summer times Afternoon | 30032 | [30032-summer-times-afternoon.json](./30032-summer-times-afternoon.json) |
 | Summer Tri-Peaks Solitaire | 319300 | [319300-summer-tri-peaks-solitaire.json](./319300-summer-tri-peaks-solitaire.json) |
 | Summer Trip Cruise | 212823 | [212823-summer-trip-cruise.json](./212823-summer-trip-cruise.json) |
+| Summer Under the Aurora | 433588 | [433588-summer-under-the-aurora.json](./433588-summer-under-the-aurora.json) |
 | Summer Unpacked | 376232 | [376232-summer-unpacked.json](./376232-summer-unpacked.json) |
 | Summer Vacation | 101438 | [101438-summer-vacation.json](./101438-summer-vacation.json) |
 | Summer Vacation | 221405 | [221405-summer-vacation.json](./221405-summer-vacation.json) |
@@ -41350,6 +41352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swords of Twilight | 12791 | [12791-swords-of-twilight.json](./12791-swords-of-twilight.json) |
 | Swords of Valdgir | 425863 | [425863-swords-of-valdgir.json](./425863-swords-of-valdgir.json) |
 | Swords of Valdgir II | 425865 | [425865-swords-of-valdgir-ii.json](./425865-swords-of-valdgir-ii.json) |
+| Swords Tomb | 433633 | [433633-swords-tomb.json](./433633-swords-tomb.json) |
 | Swords with spice | 108437 | [108437-swords-with-spice.json](./108437-swords-with-spice.json) |
 | Swordship | 182118 | [182118-swordship.json](./182118-swordship.json) |
 | Swordshot | 132755 | [132755-swordshot.json](./132755-swordshot.json) |
