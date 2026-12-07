@@ -4731,6 +4731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infra: Underground | 255360 | [255360-infra-underground.json](./255360-infra-underground.json) |
 | Inframundo | 428104 | [428104-inframundo.json](./428104-inframundo.json) |
 | Infrared | 271631 | [271631-infrared.json](./271631-infrared.json) |
+| InfraSim | 433219 | [433219-infrasim.json](./433219-infrasim.json) |
 | Infraspace | 149691 | [149691-infraspace.json](./149691-infraspace.json) |
 | Infraworld: Coma Moonlight | 256832 | [256832-infraworld-coma-moonlight.json](./256832-infraworld-coma-moonlight.json) |
 | Infraworld: The Hatehammer | 261457 | [261457-infraworld-the-hatehammer.json](./261457-infraworld-the-hatehammer.json) |
@@ -5333,6 +5334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insiders | 377952 | [377952-insiders.json](./377952-insiders.json) |
 | Insiders 2: Eve ga Inai | 377953 | [377953-insiders-2-eve-ga-inai.json](./377953-insiders-2-eve-ga-inai.json) |
 | Insidia | 55570 | [55570-insidia.json](./55570-insidia.json) |
+| Insieme | 433206 | [433206-insieme.json](./433206-insieme.json) |
 | Insight | 175657 | [175657-insight.json](./175657-insight.json) |
 | Insight | 302670 | [302670-insight.json](./302670-insight.json) |
 | InSight | 302955 | [302955-insight.json](./302955-insight.json) |
@@ -5980,6 +5982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into Hell | 261179 | [261179-into-hell.json](./261179-into-hell.json) |
 | Into King Rabbit's Mansion | 185295 | [185295-into-king-rabbits-mansion.json](./185295-into-king-rabbits-mansion.json) |
 | Into Magicland | 45342 | [45342-into-magicland.json](./45342-into-magicland.json) |
+| Into Mirror | 433228 | [433228-into-mirror.json](./433228-into-mirror.json) |
 | Into Oblivion | 301586 | [301586-into-oblivion.json](./301586-into-oblivion.json) |
 | Into Oblivion | 46748 | [46748-into-oblivion.json](./46748-into-oblivion.json) |
 | Into Outer Bass | 184713 | [184713-into-outer-bass.json](./184713-into-outer-bass.json) |
