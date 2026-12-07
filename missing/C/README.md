@@ -3863,7 +3863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cashier Sim | 296450 | [296450-cashier-sim.json](./296450-cashier-sim.json) |
 | Cashier Simulator | 261723 | [261723-cashier-simulator.json](./261723-cashier-simulator.json) |
 | Cashier Simulator | 332312 | [332312-cashier-simulator.json](./332312-cashier-simulator.json) |
-| Cashket | 432172 | [432172-cashket.json](./432172-cashket.json) |
 | Cashrooms | 338494 | [338494-cashrooms.json](./338494-cashrooms.json) |
 | Casina: A Visual Novel set in Ancient Greece | 144016 | [144016-casina-a-visual-novel-set-in-ancient-greece.json](./144016-casina-a-visual-novel-set-in-ancient-greece.json) |
 | Casino | 206887 | [206887-casino.json](./206887-casino.json) |
@@ -9569,7 +9568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christminster | 60021 | [60021-christminster.json](./60021-christminster.json) |
 | Christopher Columbus | 221865 | [221865-christopher-columbus.json](./221865-christopher-columbus.json) |
 | Christopher Columbus is an Idiot | 57436 | [57436-christopher-columbus-is-an-idiot.json](./57436-christopher-columbus-is-an-idiot.json) |
-| Christopher Ledger: Corporate Auditor | 432228 | [432228-christopher-ledger-corporate-auditor.json](./432228-christopher-ledger-corporate-auditor.json) |
 | Chrith: Ai no Tabidachi | 137980 | [137980-chrith-ai-no-tabidachi.json](./137980-chrith-ai-no-tabidachi.json) |
 | Chroam | 349858 | [349858-chroam.json](./349858-chroam.json) |
 | Chroisen 2 | 188388 | [188388-chroisen-2.json](./188388-chroisen-2.json) |
@@ -11191,7 +11189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clang | 85956 | [85956-clang.json](./85956-clang.json) |
 | Clank-Robotics | 407028 | [407028-clank-robotics.json](./407028-clank-robotics.json) |
 | Clank! | 307437 | [307437-clank.json](./307437-clank.json) |
-| Clanker Town | 432186 | [432186-clanker-town.json](./432186-clanker-town.json) |
 | Clankers! | 376050 | [376050-clankers.json](./376050-clankers.json) |
 | Clannad | 262473 | [262473-clannad.json](./262473-clannad.json) |
 | Clannad | 262492 | [262492-clannad.json](./262492-clannad.json) |
@@ -13396,7 +13393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin and Contract: Brackenmarch | 425720 | [425720-coin-and-contract-brackenmarch.json](./425720-coin-and-contract-brackenmarch.json) |
 | Coin Blitz | 369527 | [369527-coin-blitz.json](./369527-coin-blitz.json) |
 | Coin Cascade | 323124 | [323124-coin-cascade.json](./323124-coin-cascade.json) |
-| Coin Clicker Empire | 432293 | [432293-coin-clicker-empire.json](./432293-coin-clicker-empire.json) |
 | Coin Coliseum | 184851 | [184851-coin-coliseum.json](./184851-coin-coliseum.json) |
 | Coin Collection Challenge | 379904 | [379904-coin-collection-challenge.json](./379904-coin-collection-challenge.json) |
 | Coin Commander | 128349 | [128349-coin-commander.json](./128349-coin-commander.json) |
@@ -13465,7 +13461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coindle | 376642 | [376642-coindle.json](./376642-coindle.json) |
 | Coinfields | 378751 | [378751-coinfields.json](./378751-coinfields.json) |
 | Coinflate!! | 345135 | [345135-coinflate.json](./345135-coinflate.json) |
-| Coinflict | 432239 | [432239-coinflict.json](./432239-coinflict.json) |
 | CoinForge | 338874 | [338874-coinforge.json](./338874-coinforge.json) |
 | CoinLife | 133824 | [133824-coinlife.json](./133824-coinlife.json) |
 | Coinon | 104014 | [104014-coinon.json](./104014-coinon.json) |
@@ -15161,7 +15156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commoners | 164038 | [164038-commoners.json](./164038-commoners.json) |
 | Commonplace | 205594 | [205594-commonplace.json](./205594-commonplace.json) |
 | Commonwealth Games | 13705 | [13705-commonwealth-games.json](./13705-commonwealth-games.json) |
-| CommuDeck | 432168 | [432168-commudeck.json](./432168-commudeck.json) |
 | Commune Corvidae | 142399 | [142399-commune-corvidae.json](./142399-commune-corvidae.json) |
 | Communication Breakdown | 266294 | [266294-communication-breakdown.json](./266294-communication-breakdown.json) |
 | Communication Game | 312918 | [312918-communication-game.json](./312918-communication-game.json) |
@@ -16409,7 +16403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Control Over | 150437 | [150437-control-over.json](./150437-control-over.json) |
 | Control Resonant: Digital Deluxe Edition | 418570 | [418570-control-resonant-digital-deluxe-edition.json](./418570-control-resonant-digital-deluxe-edition.json) |
 | Control Resonant: Special Edition | 423091 | [423091-control-resonant-special-edition.json](./423091-control-resonant-special-edition.json) |
-| Control Resonant: SteelBook Edition | 432247 | [432247-control-resonant-steelbook-edition.json](./432247-control-resonant-steelbook-edition.json) |
 | Control Room | 183502 | [183502-control-room.json](./183502-control-room.json) |
 | Control Room | 333794 | [333794-control-room.json](./333794-control-room.json) |
 | Control Room Alpha | 207816 | [207816-control-room-alpha.json](./207816-control-room-alpha.json) |
@@ -17945,7 +17938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countdown 1: The Body | 229147 | [229147-countdown-1-the-body.json](./229147-countdown-1-the-body.json) |
 | Countdown 2: The Soul | 229148 | [229148-countdown-2-the-soul.json](./229148-countdown-2-the-soul.json) |
 | Countdown 3: The Mind | 229149 | [229149-countdown-3-the-mind.json](./229149-countdown-3-the-mind.json) |
-| Countdown Cavern | 432237 | [432237-countdown-cavern.json](./432237-countdown-cavern.json) |
 | Countdown Final Zone | 157934 | [157934-countdown-final-zone.json](./157934-countdown-final-zone.json) |
 | Countdown to Christmas | 273153 | [273153-countdown-to-christmas.json](./273153-countdown-to-christmas.json) |
 | Countdown To Death | 315707 | [315707-countdown-to-death.json](./315707-countdown-to-death.json) |
@@ -18345,7 +18337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cowhop | 239631 | [239631-cowhop.json](./239631-cowhop.json) |
 | CowHunter | 73146 | [73146-cowhunter.json](./73146-cowhunter.json) |
 | Cowlifters: Clash for Cows | 174714 | [174714-cowlifters-clash-for-cows.json](./174714-cowlifters-clash-for-cows.json) |
-| Cowmouflage | 432191 | [432191-cowmouflage.json](./432191-cowmouflage.json) |
 | CoWorker | 192766 | [192766-coworker.json](./192766-coworker.json) |
 | Cowpocalypse | 118382 | [118382-cowpocalypse.json](./118382-cowpocalypse.json) |
 | Cowpocalypse | 274776 | [274776-cowpocalypse.json](./274776-cowpocalypse.json) |
@@ -22780,7 +22771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curfuffles | 255036 | [255036-curfuffles.json](./255036-curfuffles.json) |
 | Curilemu | 305090 | [305090-curilemu.json](./305090-curilemu.json) |
 | Curing Covid | 159913 | [159913-curing-covid.json](./159913-curing-covid.json) |
-| Curio | 432196 | [432196-curio.json](./432196-curio.json) |
 | Curio Compendium | 358643 | [358643-curio-compendium.json](./358643-curio-compendium.json) |
 | Curio Quest | 102027 | [102027-curio-quest.json](./102027-curio-quest.json) |
 | Curio Shop | 400821 | [400821-curio-shop.json](./400821-curio-shop.json) |
