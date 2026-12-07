@@ -1656,6 +1656,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1953: KGB Unleashed | 9771 | [9771-1953-kgb-unleashed.json](./9771-1953-kgb-unleashed.json) |
 | 1955: The Secret Mission | 80075 | [80075-1955-the-secret-mission.json](./80075-1955-the-secret-mission.json) |
 | 1958: Dancing with Fear | 216434 | [216434-1958-dancing-with-fear.json](./216434-1958-dancing-with-fear.json) |
+| 1960: What Was Left Behind | 433346 | [433346-1960-what-was-left-behind.json](./433346-1960-what-was-left-behind.json) |
 | 1960s Locospotter | 83109 | [83109-1960s-locospotter.json](./83109-1960s-locospotter.json) |
 | 1964: Echos of the Past | 402830 | [402830-1964-echos-of-the-past.json](./402830-1964-echos-of-the-past.json) |
 | 1968 | 141731 | [141731-1968.json](./141731-1968.json) |
