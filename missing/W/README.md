@@ -1521,7 +1521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: Sisters of Parvos Riptid Pack | 223710 | [223710-warframe-sisters-of-parvos-riptid-pack.json](./223710-warframe-sisters-of-parvos-riptid-pack.json) |
 | Warframe: Sisters of Parvos Waverider Pack | 227081 | [227081-warframe-sisters-of-parvos-waverider-pack.json](./227081-warframe-sisters-of-parvos-waverider-pack.json) |
 | Warframe: Starter Weapon Pack | 353309 | [353309-warframe-starter-weapon-pack.json](./353309-warframe-starter-weapon-pack.json) |
-| Warframe: Tau | 432185 | [432185-warframe-tau.json](./432185-warframe-tau.json) |
 | Warframe: TennoCon 2024 Digital Pack | 294972 | [294972-warframe-tennocon-2024-digital-pack.json](./294972-warframe-tennocon-2024-digital-pack.json) |
 | Warframe: The Deadlock Protocol | 198578 | [198578-warframe-the-deadlock-protocol.json](./198578-warframe-the-deadlock-protocol.json) |
 | Warframe: The Duviri Paradox | 204361 | [204361-warframe-the-duviri-paradox.json](./204361-warframe-the-duviri-paradox.json) |
@@ -6436,7 +6435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Willow Stiletto: Amateur Ninja | 397406 | [397406-willow-stiletto-amateur-ninja.json](./397406-willow-stiletto-amateur-ninja.json) |
 | Willow: The Last Archivist | 402509 | [402509-willow-the-last-archivist.json](./402509-willow-the-last-archivist.json) |
 | Willow’s Descent: Into the Under | 374760 | [374760-willow-s-descent-into-the-under.json](./374760-willow-s-descent-into-the-under.json) |
-| Willow's Trail | 432334 | [432334-willows-trail.json](./432334-willows-trail.json) |
 | Willowisp VR | 74957 | [74957-willowisp-vr.json](./74957-willowisp-vr.json) |
 | Willows: A Dream of Shadows | 385330 | [385330-willows-a-dream-of-shadows.json](./385330-willows-a-dream-of-shadows.json) |
 | Wills and Wonders | 26360 | [26360-wills-and-wonders.json](./26360-wills-and-wonders.json) |
@@ -8774,7 +8772,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Puzzles by Powgi: Deluxe Edition | 140414 | [140414-word-puzzles-by-powgi-deluxe-edition.json](./140414-word-puzzles-by-powgi-deluxe-edition.json) |
 | Word Quest | 266062 | [266062-word-quest.json](./266062-word-quest.json) |
 | Word Quest | 374098 | [374098-word-quest.json](./374098-word-quest.json) |
-| Word Quest Daily | 432294 | [432294-word-quest-daily.json](./432294-word-quest-daily.json) |
 | Word Quest Fantasy | 385067 | [385067-word-quest-fantasy.json](./385067-word-quest-fantasy.json) |
 | Word Quest Nature | 414890 | [414890-word-quest-nature.json](./414890-word-quest-nature.json) |
 | Word Quest Space | 378773 | [378773-word-quest-space.json](./378773-word-quest-space.json) |
