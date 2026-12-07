@@ -143,7 +143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | (Don't) Open Your Eyes | 123188 | [123188-dont-open-your-eyes.json](./123188-dont-open-your-eyes.json) |
 | (heart) Sudoku | 86731 | [86731-heart-sudoku.json](./86731-heart-sudoku.json) |
 | (I see) Nothing | 275478 | [275478-i-see-nothing.json](./275478-i-see-nothing.json) |
-| (I Wanna Be) Go! | 432664 | [432664-i-wanna-be-go.json](./432664-i-wanna-be-go.json) |
 | (Neg)Entropic Wandering | 309451 | [309451-neg-entropic-wandering.json](./309451-neg-entropic-wandering.json) |
 | (Non)human Desires | 413200 | [413200-non-human-desires.json](./413200-non-human-desires.json) |
 | (Not) Just another Space Shooter | 71931 | [71931-not-just-another-space-shooter.json](./71931-not-just-another-space-shooter.json) |
@@ -4151,7 +4150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 94 Super World Cup Soccer | 45635 | [45635-94-super-world-cup-soccer.json](./45635-94-super-world-cup-soccer.json) |
 | 94% | 27784 | [27784-94.json](./27784-94.json) |
 | 94%: Quiz, Trivia & Logic | 104342 | [104342-94-quiz-trivia-and-logic.json](./104342-94-quiz-trivia-and-logic.json) |
-| 94339 | 432661 | [432661-94339.json](./432661-94339.json) |
 | 96 | 180215 | [180215-96.json](./180215-96.json) |
 | 96 Mill | 25810 | [25810-96-mill.json](./25810-96-mill.json) |
 | 96: Another Story | 224877 | [224877-96-another-story.json](./224877-96-another-story.json) |
