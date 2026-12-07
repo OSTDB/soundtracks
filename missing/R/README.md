@@ -338,6 +338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raccoon Rascal | 38262 | [38262-raccoon-rascal.json](./38262-raccoon-rascal.json) |
 | Raccoon Rascals | 230211 | [230211-raccoon-rascals.json](./230211-raccoon-rascals.json) |
 | Raccoon Rascals | 244107 | [244107-raccoon-rascals.json](./244107-raccoon-rascals.json) |
+| Raccoon Retail | 433225 | [433225-raccoon-retail.json](./433225-raccoon-retail.json) |
 | Raccoon Revenge | 394681 | [394681-raccoon-revenge.json](./394681-raccoon-revenge.json) |
 | Raccoon Roller | 211218 | [211218-raccoon-roller.json](./211218-raccoon-roller.json) |
 | Raccoon Run | 210784 | [210784-raccoon-run.json](./210784-raccoon-run.json) |
