@@ -8083,6 +8083,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medic: Pacific War | 155428 | [155428-medic-pacific-war.json](./155428-medic-pacific-war.json) |
 | Medical 91 | 122571 | [122571-medical-91.json](./122571-medical-91.json) |
 | Medical Diagnostic Simulator | 298468 | [298468-medical-diagnostic-simulator.json](./298468-medical-diagnostic-simulator.json) |
+| Medical Loss: A Health Insurance Game | 433595 | [433595-medical-loss-a-health-insurance-game.json](./433595-medical-loss-a-health-insurance-game.json) |
 | Medical Record Sheet | 253003 | [253003-medical-record-sheet.json](./253003-medical-record-sheet.json) |
 | Medical verdict | 107913 | [107913-medical-verdict.json](./107913-medical-verdict.json) |
 | Medicalat | 125780 | [125780-medicalat.json](./125780-medicalat.json) |
@@ -9118,6 +9119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Man X5 | 1745 | [1745-mega-man-x5.json](./1745-mega-man-x5.json) |
 | Mega Man X5 Improvement Project | 196256 | [196256-mega-man-x5-improvement-project.json](./196256-mega-man-x5-improvement-project.json) |
 | Mega Man X5: Improvement Project Addendum | 308384 | [308384-mega-man-x5-improvement-project-addendum.json](./308384-mega-man-x5-improvement-project-addendum.json) |
+| Mega Man X5: N's Edition | 433580 | [433580-mega-man-x5-ns-edition.json](./433580-mega-man-x5-ns-edition.json) |
 | Mega Man X5: Recompiled | 413319 | [413319-mega-man-x5-recompiled.json](./413319-mega-man-x5-recompiled.json) |
 | Mega Man X6 | 1746 | [1746-mega-man-x6.json](./1746-mega-man-x6.json) |
 | Mega Man X6 Tweaks | 187363 | [187363-mega-man-x6-tweaks.json](./187363-mega-man-x6-tweaks.json) |
