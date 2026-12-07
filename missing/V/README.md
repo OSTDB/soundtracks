@@ -2256,7 +2256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victory Command: Battle Arena | 60262 | [60262-victory-command-battle-arena.json](./60262-victory-command-battle-arena.json) |
 | Victory Day | 226742 | [226742-victory-day.json](./226742-victory-day.json) |
 | Victory Garden | 397194 | [397194-victory-garden.json](./397194-victory-garden.json) |
-| Victory Girls | 432171 | [432171-victory-girls.json](./432171-victory-girls.json) |
 | Victory Goal | 46052 | [46052-victory-goal.json](./46052-victory-goal.json) |
 | Victory Heat Rally | 142489 | [142489-victory-heat-rally.json](./142489-victory-heat-rally.json) |
 | Victory is Justice! | 117092 | [117092-victory-is-justice.json](./117092-victory-is-justice.json) |
@@ -3602,7 +3601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viy: Retold Story | 190142 | [190142-viy-retold-story.json](./190142-viy-retold-story.json) |
 | Viz: The Game | 37209 | [37209-viz-the-game.json](./37209-viz-the-game.json) |
 | Viz: The Soft Floppy One | 67993 | [67993-viz-the-soft-floppy-one.json](./67993-viz-the-soft-floppy-one.json) |
-| Vizard | 432241 | [432241-vizard.json](./432241-vizard.json) |
 | Vizati | 53156 | [53156-vizati.json](./53156-vizati.json) |
 | Vizier | 425866 | [425866-vizier.json](./425866-vizier.json) |
 | Vizul | 301951 | [301951-vizul.json](./301951-vizul.json) |
