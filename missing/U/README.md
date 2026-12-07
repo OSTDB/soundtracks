@@ -1497,7 +1497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbound Eternity | 338592 | [338592-unbound-eternity.json](./338592-unbound-eternity.json) |
 | Unbounded | 396496 | [396496-unbounded.json](./396496-unbounded.json) |
 | Unbox | 19001 | [19001-unbox.json](./19001-unbox.json) |
-| Unbox Super Card | 432243 | [432243-unbox-super-card.json](./432243-unbox-super-card.json) |
 | Unbox The Cats | 337009 | [337009-unbox-the-cats.json](./337009-unbox-the-cats.json) |
 | Unbox the Room | 304642 | [304642-unbox-the-room.json](./304642-unbox-the-room.json) |
 | Unbox your Workspace | 398308 | [398308-unbox-your-workspace.json](./398308-unbox-your-workspace.json) |
@@ -1887,7 +1886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under The Crisis: Dárlia Island Remaster | 350716 | [350716-under-the-crisis-darlia-island-remaster.json](./350716-under-the-crisis-darlia-island-remaster.json) |
 | Under the Disco Lights: 80's Bar Simulator | 348678 | [348678-under-the-disco-lights-80s-bar-simulator.json](./348678-under-the-disco-lights-80s-bar-simulator.json) |
 | Under the Earth | 428550 | [428550-under-the-earth.json](./428550-under-the-earth.json) |
-| Under the Elm | 432155 | [432155-under-the-elm.json](./432155-under-the-elm.json) |
 | Under the Fallen Snow | 119116 | [119116-under-the-fallen-snow.json](./119116-under-the-fallen-snow.json) |
 | Under the Farm | 184648 | [184648-under-the-farm.json](./184648-under-the-farm.json) |
 | Under The Floor | 367865 | [367865-under-the-floor.json](./367865-under-the-floor.json) |
