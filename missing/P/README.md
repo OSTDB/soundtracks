@@ -20726,6 +20726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puszka Pandory | 93586 | [93586-puszka-pandory.json](./93586-puszka-pandory.json) |
 | Put Back Stuff | 415627 | [415627-put-back-stuff.json](./415627-put-back-stuff.json) |
 | Put In Bad | 131330 | [131330-put-in-bad.json](./131330-put-in-bad.json) |
+| Put It Back | 433200 | [433200-put-it-back.json](./433200-put-it-back.json) |
 | Put it here | 291498 | [291498-put-it-here.json](./291498-put-it-here.json) |
 | Put My Gun Down! | 419021 | [419021-put-my-gun-down.json](./419021-put-my-gun-down.json) |
 | Put One In for Johnny Minn | 366710 | [366710-put-one-in-for-johnny-minn.json](./366710-put-one-in-for-johnny-minn.json) |
