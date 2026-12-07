@@ -13603,6 +13603,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dog Brew | 292170 | [292170-dog-brew.json](./292170-dog-brew.json) |
 | Dog Cafe Tycoon | 226771 | [226771-dog-cafe-tycoon.json](./226771-dog-cafe-tycoon.json) |
 | Dog Chaos | 397732 | [397732-dog-chaos.json](./397732-dog-chaos.json) |
+| Dog Chase: Mail Run | 433532 | [433532-dog-chase-mail-run.json](./433532-dog-chase-mail-run.json) |
 | Dog Clicker | 190203 | [190203-dog-clicker.json](./190203-dog-clicker.json) |
 | Dog Collab | 288080 | [288080-dog-collab.json](./288080-dog-collab.json) |
 | Dog Couple | 334803 | [334803-dog-couple.json](./334803-dog-couple.json) |
