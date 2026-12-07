@@ -4759,6 +4759,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tensai Bakabon | 46110 | [46110-tensai-bakabon.json](./46110-tensai-bakabon.json) |
 | Tense | 260286 | [260286-tense.json](./260286-tense.json) |
 | Tense Parking | 392755 | [392755-tense-parking.json](./392755-tense-parking.json) |
+| Tense Parking 2 | 433630 | [433630-tense-parking-2.json](./433630-tense-parking-2.json) |
 | Tense Reflection | 120505 | [120505-tense-reflection.json](./120505-tense-reflection.json) |
 | Tensei | 264610 | [264610-tensei.json](./264610-tensei.json) |
 | Tensei Brave | 259109 | [259109-tensei-brave.json](./259109-tensei-brave.json) |
@@ -5284,6 +5285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Territory | 190998 | [190998-territory.json](./190998-territory.json) |
 | Territory | 377624 | [377624-territory.json](./377624-territory.json) |
 | Territory | 57897 | [57897-territory.json](./57897-territory.json) |
+| Territory Battle | 433628 | [433628-territory-battle.json](./433628-territory-battle.json) |
 | Territory Control 2 | 204844 | [204844-territory-control-2.json](./204844-territory-control-2.json) |
 | Territory Idle | 123284 | [123284-territory-idle.json](./123284-territory-idle.json) |
 | Territory War | 194846 | [194846-territory-war.json](./194846-territory-war.json) |
@@ -5508,6 +5510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tether & Talon | 426472 | [426472-tether-and-talon.json](./426472-tether-and-talon.json) |
 | Tether Brawl | 266583 | [266583-tether-brawl.json](./266583-tether-brawl.json) |
 | Tethered | 25336 | [25336-tethered.json](./25336-tethered.json) |
+| Tethered Dread: The Blind Spot | 433574 | [433574-tethered-dread-the-blind-spot.json](./433574-tethered-dread-the-blind-spot.json) |
 | Tethered: Deluxe Edition | 53715 | [53715-tethered-deluxe-edition.json](./53715-tethered-deluxe-edition.json) |
 | TetherGeist | 260343 | [260343-tethergeist.json](./260343-tethergeist.json) |
 | Tetherlure | 262143 | [262143-tetherlure.json](./262143-tetherlure.json) |
@@ -10586,8 +10589,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fairly OddParents: Breakin' da Rules | 332195 | [332195-the-fairly-oddparents-breakin-da-rules.json](./332195-the-fairly-oddparents-breakin-da-rules.json) |
 | The Fairly OddParents: Breakin' da Rules | 3911 | [3911-the-fairly-oddparents-breakin-da-rules.json](./3911-the-fairly-oddparents-breakin-da-rules.json) |
 | The Fairly OddParents: Clash With the Anti-World | 18256 | [18256-the-fairly-oddparents-clash-with-the-anti-world.json](./18256-the-fairly-oddparents-clash-with-the-anti-world.json) |
+| The Fairly OddParents: Cyberspace Chase | 433622 | [433622-the-fairly-oddparents-cyberspace-chase.json](./433622-the-fairly-oddparents-cyberspace-chase.json) |
 | The Fairly OddParents: Enter the Cleft | 18257 | [18257-the-fairly-oddparents-enter-the-cleft.json](./18257-the-fairly-oddparents-enter-the-cleft.json) |
 | The Fairly OddParents: Fairies of Fury | 325004 | [325004-the-fairly-oddparents-fairies-of-fury.json](./325004-the-fairly-oddparents-fairies-of-fury.json) |
+| The Fairly OddParents: Information Stupor Highway | 433632 | [433632-the-fairly-oddparents-information-stupor-highway.json](./433632-the-fairly-oddparents-information-stupor-highway.json) |
 | The Fairly OddParents: Power Surge | 431985 | [431985-the-fairly-oddparents-power-surge.json](./431985-the-fairly-oddparents-power-surge.json) |
 | The Fairly OddParents: Shadow Showdown | 248497 | [248497-the-fairly-oddparents-shadow-showdown.json](./248497-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Shadow Showdown | 332836 | [332836-the-fairly-oddparents-shadow-showdown.json](./332836-the-fairly-oddparents-shadow-showdown.json) |
@@ -14079,6 +14084,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Orgasm | 392897 | [392897-the-last-orgasm.json](./392897-the-last-orgasm.json) |
 | The Last Oricru | 152073 | [152073-the-last-oricru.json](./152073-the-last-oricru.json) |
 | The Last Orpheus | 276758 | [276758-the-last-orpheus.json](./276758-the-last-orpheus.json) |
+| The Last Paycheck | 433589 | [433589-the-last-paycheck.json](./433589-the-last-paycheck.json) |
 | The Last Phoenix | 375447 | [375447-the-last-phoenix.json](./375447-the-last-phoenix.json) |
 | The Last Phoenix | 64572 | [64572-the-last-phoenix.json](./64572-the-last-phoenix.json) |
 | The Last Photon | 33050 | [33050-the-last-photon.json](./33050-the-last-photon.json) |
@@ -21225,6 +21231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Universe According to Virgil Reality | 136510 | [136510-the-universe-according-to-virgil-reality.json](./136510-the-universe-according-to-virgil-reality.json) |
 | The Universe of Red Hope | 294377 | [294377-the-universe-of-red-hope.json](./294377-the-universe-of-red-hope.json) |
 | The Universe Soldiers | 48323 | [48323-the-universe-soldiers.json](./48323-the-universe-soldiers.json) |
+| The Universe Won't Pause | 433594 | [433594-the-universe-wont-pause.json](./433594-the-universe-wont-pause.json) |
 | The Universim | 9943 | [9943-the-universim.json](./9943-the-universim.json) |
 | The Unknown | 237257 | [237257-the-unknown.json](./237257-the-unknown.json) |
 | The Unknown | 272893 | [272893-the-unknown.json](./272893-the-unknown.json) |
@@ -21944,6 +21951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Winter Games | 264346 | [264346-the-winter-games.json](./264346-the-winter-games.json) |
 | The Winter Mind | 366160 | [366160-the-winter-mind.json](./366160-the-winter-mind.json) |
 | The Winter Rose | 233336 | [233336-the-winter-rose.json](./233336-the-winter-rose.json) |
+| The Winter Solstice | 433581 | [433581-the-winter-solstice.json](./433581-the-winter-solstice.json) |
 | The Winter Solstice | 70917 | [70917-the-winter-solstice.json](./70917-the-winter-solstice.json) |
 | The Winter Tower | 226439 | [226439-the-winter-tower.json](./226439-the-winter-tower.json) |
 | The Winter Wedding | 367680 | [367680-the-winter-wedding.json](./367680-the-winter-wedding.json) |
@@ -23132,6 +23140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thirty Cycles | 200710 | [200710-thirty-cycles.json](./200710-thirty-cycles.json) |
 | Thirty Days & Seven Seas: Pirate Battle Board Game Starring Clarence, Jeff and Sumo | 212404 | [212404-thirty-days-and-seven-seas-pirate-battle-board-game-starring-clarence-jeff-and-sumo.json](./212404-thirty-days-and-seven-seas-pirate-battle-board-game-starring-clarence-jeff-and-sumo.json) |
 | Thirty Eternal Days | 187153 | [187153-thirty-eternal-days.json](./187153-thirty-eternal-days.json) |
+| Thirty Floors: A Private Equity Game | 433593 | [433593-thirty-floors-a-private-equity-game.json](./433593-thirty-floors-a-private-equity-game.json) |
 | Thirty Minute Nightmare | 152549 | [152549-thirty-minute-nightmare.json](./152549-thirty-minute-nightmare.json) |
 | Thirty Monsters Challenge | 260506 | [260506-thirty-monsters-challenge.json](./260506-thirty-monsters-challenge.json) |
 | Thirty Monsters Challenge 2: Thirty Aliens | 313964 | [313964-thirty-monsters-challenge-2-thirty-aliens.json](./313964-thirty-monsters-challenge-2-thirty-aliens.json) |
