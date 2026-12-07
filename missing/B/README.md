@@ -20141,6 +20141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bundle Cats + Dog | 199886 | [199886-bundle-cats-dog.json](./199886-bundle-cats-dog.json) |
 | Bundle Epopeia Puzzle Games | 164722 | [164722-bundle-epopeia-puzzle-games.json](./164722-bundle-epopeia-puzzle-games.json) |
 | Bundle Kitt | 126680 | [126680-bundle-kitt.json](./126680-bundle-kitt.json) |
+| Bundle of Hers | 433316 | [433316-bundle-of-hers.json](./433316-bundle-of-hers.json) |
 | Bundle of Joy | 317526 | [317526-bundle-of-joy.json](./317526-bundle-of-joy.json) |
 | Bundle with 19 Games | 390903 | [390903-bundle-with-19-games.json](./390903-bundle-with-19-games.json) |
 | Bundle: Journey of the Broken Circle + Cosmic Top Secret | 218468 | [218468-bundle-journey-of-the-broken-circle-cosmic-top-secret.json](./218468-bundle-journey-of-the-broken-circle-cosmic-top-secret.json) |
