@@ -2697,7 +2697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harukoharu | 389951 | [389951-harukoharu.json](./389951-harukoharu.json) |
 | Harukoi Otome: Greetings from the Maidens' Garden | 23432 | [23432-harukoi-otome-greetings-from-the-maidens-garden.json](./23432-harukoi-otome-greetings-from-the-maidens-garden.json) |
 | Harukuru: Spring has Come True? | 332633 | [332633-harukuru-spring-has-come-true.json](./332633-harukuru-spring-has-come-true.json) |
-| Harukuru: Spring Has Come True? | 432381 | [432381-harukuru-spring-has-come-true.json](./432381-harukuru-spring-has-come-true.json) |
 | Harum Scarum | 138992 | [138992-harum-scarum.json](./138992-harum-scarum.json) |
 | Haruna: Spring | 398513 | [398513-haruna-spring.json](./398513-haruna-spring.json) |
 | Haruoto Alice Gram: Snow Drop | 113585 | [113585-haruoto-alice-gram-snow-drop.json](./113585-haruoto-alice-gram-snow-drop.json) |
@@ -2906,7 +2905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hat World: New Testament | 229186 | [229186-hat-world-new-testament.json](./229186-hat-world-new-testament.json) |
 | Hat'venture | 244636 | [244636-hatventure.json](./244636-hatventure.json) |
 | Hata Kokoro Danmarku-ren | 254228 | [254228-hata-kokoro-danmarku-ren.json](./254228-hata-kokoro-danmarku-ren.json) |
-| Hatarake!: Working Hard! Even though I getting isekai'd! | 432586 | [432586-hatarake-working-hard-even-though-i-getting-isekaid.json](./432586-hatarake-working-hard-even-though-i-getting-isekaid.json) |
 | Hataraku Chocobo | 22899 | [22899-hataraku-chocobo.json](./22899-hataraku-chocobo.json) |
 | Hataraku Otona no Renai Jijou | 329642 | [329642-hataraku-otona-no-renai-jijou.json](./329642-hataraku-otona-no-renai-jijou.json) |
 | Hataraku Shoujo: Tekipaki Working Love | 419062 | [419062-hataraku-shoujo-tekipaki-working-love.json](./419062-hataraku-shoujo-tekipaki-working-love.json) |
@@ -6085,14 +6083,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hentai Madness | 365446 | [365446-hentai-madness.json](./365446-hentai-madness.json) |
 | Hentai Magic | 371366 | [371366-hentai-magic.json](./371366-hentai-magic.json) |
 | Hentai Magic Academy | 368625 | [368625-hentai-magic-academy.json](./368625-hentai-magic-academy.json) |
-| Hentai Magic Helena | 432503 | [432503-hentai-magic-helena.json](./432503-hentai-magic-helena.json) |
 | Hentai Magic Milf | 389174 | [389174-hentai-magic-milf.json](./389174-hentai-magic-milf.json) |
 | Hentai MagicalGirl | 237403 | [237403-hentai-magicalgirl.json](./237403-hentai-magicalgirl.json) |
 | Hentai Mahjong: Long Day | 365447 | [365447-hentai-mahjong-long-day.json](./365447-hentai-mahjong-long-day.json) |
 | Hentai Maid Club | 149429 | [149429-hentai-maid-club.json](./149429-hentai-maid-club.json) |
 | Hentai Maid Memories | 246840 | [246840-hentai-maid-memories.json](./246840-hentai-maid-memories.json) |
 | Hentai Maid Momoka | 294019 | [294019-hentai-maid-momoka.json](./294019-hentai-maid-momoka.json) |
-| Hentai Maid Shira | 432502 | [432502-hentai-maid-shira.json](./432502-hentai-maid-shira.json) |
 | Hentai Maido | 366496 | [366496-hentai-maido.json](./366496-hentai-maido.json) |
 | Hentai Mania | 302293 | [302293-hentai-mania.json](./302293-hentai-mania.json) |
 | Hentai Marina | 411200 | [411200-hentai-marina.json](./411200-hentai-marina.json) |
@@ -9646,7 +9642,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | History of Meme Essence | 278025 | [278025-history-of-meme-essence.json](./278025-history-of-meme-essence.json) |
 | History of Space | 267702 | [267702-history-of-space.json](./267702-history-of-space.json) |
 | History Racers 2 | 127691 | [127691-history-racers-2.json](./127691-history-racers-2.json) |
-| History Repeat | 432429 | [432429-history-repeat.json](./432429-history-repeat.json) |
 | History Table: Lore & Quiz | 173254 | [173254-history-table-lore-and-quiz.json](./173254-history-table-lore-and-quiz.json) |
 | History Trivia: Ancient-Modern | 87236 | [87236-history-trivia-ancient-modern.json](./87236-history-trivia-ancient-modern.json) |
 | History Warriors | 126238 | [126238-history-warriors.json](./126238-history-warriors.json) |
@@ -10676,7 +10671,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy War | 273484 | [273484-holy-war.json](./273484-holy-war.json) |
 | Holy Warrior | 121574 | [121574-holy-warrior.json](./121574-holy-warrior.json) |
 | Holy Wars: Sons of Enoch | 329501 | [329501-holy-wars-sons-of-enoch.json](./329501-holy-wars-sons-of-enoch.json) |
-| Holy_Denpa_Girl.cult | 432351 | [432351-holy-denpa-girl-cult.json](./432351-holy-denpa-girl-cult.json) |
 | Holyday City | 101933 | [101933-holyday-city.json](./101933-holyday-city.json) |
 | Holyday City: Reloaded | 76536 | [76536-holyday-city-reloaded.json](./76536-holyday-city-reloaded.json) |
 | HolyHunt | 241791 | [241791-holyhunt.json](./241791-holyhunt.json) |
@@ -14300,7 +14294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hustler 2055 | 84425 | [84425-hustler-2055.json](./84425-hustler-2055.json) |
 | Hustlerix | 260277 | [260277-hustlerix.json](./260277-hustlerix.json) |
 | Hustomten | 167564 | [167564-hustomten.json](./167564-hustomten.json) |
-| HUSTory Keeper | 432457 | [432457-hustory-keeper.json](./432457-hustory-keeper.json) |
 | Hutaoriji: Emoji Girl Menhera | 188360 | [188360-hutaoriji-emoji-girl-menhera.json](./188360-hutaoriji-emoji-girl-menhera.json) |
 | Huts | 129575 | [129575-huts.json](./129575-huts.json) |
 | Hutspiel | 367456 | [367456-hutspiel.json](./367456-hutspiel.json) |
