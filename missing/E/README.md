@@ -38,7 +38,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | E-Startup 2: Business Tycoon | 292488 | [292488-e-startup-2-business-tycoon.json](./292488-e-startup-2-business-tycoon.json) |
 | E-Tech Simulator | 308960 | [308960-e-tech-simulator.json](./308960-e-tech-simulator.json) |
 | E-Type | 61749 | [61749-e-type.json](./61749-e-type.json) |
-| E: Tokyo Kyonyuu Story | 432854 | [432854-e-tokyo-kyonyuu-story.json](./432854-e-tokyo-kyonyuu-story.json) |
 | E.B. | 129049 | [129049-e-b.json](./129049-e-b.json) |
 | E.C.H.O.S | 400266 | [400266-e-c-h-o-s.json](./400266-e-c-h-o-s.json) |
 | E.E.R.I.E | 148838 | [148838-e-e-r-i-e.json](./148838-e-e-r-i-e.json) |
@@ -438,7 +437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth Vs Moon | 63206 | [63206-earth-vs-moon.json](./63206-earth-vs-moon.json) |
 | Earth vs. Mars | 333779 | [333779-earth-vs-mars.json](./333779-earth-vs-mars.json) |
 | Earth Warrior | 155853 | [155853-earth-warrior.json](./155853-earth-warrior.json) |
-| Earth-ish | 432916 | [432916-earth-ish.json](./432916-earth-ish.json) |
 | Earth-Quack | 339586 | [339586-earth-quack.json](./339586-earth-quack.json) |
 | Earth, Fire, And Wind | 286044 | [286044-earth-fire-and-wind.json](./286044-earth-fire-and-wind.json) |
 | Earth: 3000 | 311442 | [311442-earth-3000.json](./311442-earth-3000.json) |
@@ -1114,7 +1112,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echolocaution | 145171 | [145171-echolocaution.json](./145171-echolocaution.json) |
 | Echomnesia | 346537 | [346537-echomnesia.json](./346537-echomnesia.json) |
 | EchoMon: Pack & Stack | 430514 | [430514-echomon-pack-and-stack.json](./430514-echomon-pack-and-stack.json) |
-| Echoranch | 432885 | [432885-echoranch.json](./432885-echoranch.json) |
 | Echoria: Ancient Echoes | 125115 | [125115-echoria-ancient-echoes.json](./125115-echoria-ancient-echoes.json) |
 | Echoris | 423810 | [423810-echoris.json](./423810-echoris.json) |
 | Echos in the Dark | 266621 | [266621-echos-in-the-dark.json](./266621-echos-in-the-dark.json) |
@@ -1918,7 +1915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ego Joe the Idiot Mall Cop | 181199 | [181199-ego-joe-the-idiot-mall-cop.json](./181199-ego-joe-the-idiot-mall-cop.json) |
 | Ego League | 373768 | [373768-ego-league.json](./373768-ego-league.json) |
 | Ego Lifting Simulator | 429306 | [429306-ego-lifting-simulator.json](./429306-ego-lifting-simulator.json) |
-| Ego Paradox | 432601 | [432601-ego-paradox.json](./432601-ego-paradox.json) |
 | Ego Protocol | 33930 | [33930-ego-protocol.json](./33930-ego-protocol.json) |
 | Ego Protocol: Remastered | 144688 | [144688-ego-protocol-remastered.json](./144688-ego-protocol-remastered.json) |
 | Ego's Spark | 280158 | [280158-egos-spark.json](./280158-egos-spark.json) |
@@ -4866,7 +4862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enlightenment: Druid II | 12585 | [12585-enlightenment-druid-ii.json](./12585-enlightenment-druid-ii.json) |
 | Enlightenus | 100251 | [100251-enlightenus.json](./100251-enlightenus.json) |
 | Enlil: Rise Of the End | 387486 | [387486-enlil-rise-of-the-end.json](./387486-enlil-rise-of-the-end.json) |
-| Enlil's Enigma | 432818 | [432818-enlils-enigma.json](./432818-enlils-enigma.json) |
 | Enlisted | 26431 | [26431-enlisted.json](./26431-enlisted.json) |
 | Enlisted: "Firestorm" Bundle | 331553 | [331553-enlisted-firestorm-bundle.json](./331553-enlisted-firestorm-bundle.json) |
 | Enlisted: "Guerrilla Warfare" Bundle | 331554 | [331554-enlisted-guerrilla-warfare-bundle.json](./331554-enlisted-guerrilla-warfare-bundle.json) |
@@ -6607,7 +6602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape! | 89659 | [89659-escape.json](./89659-escape.json) |
 | Escape! Skeleton.J | 254409 | [254409-escape-skeleton-j.json](./254409-escape-skeleton-j.json) |
 | Escape! Sloths and Palm Trees Island | 174625 | [174625-escape-sloths-and-palm-trees-island.json](./174625-escape-sloths-and-palm-trees-island.json) |
-| Escape! The Game Dev | 432608 | [432608-escape-the-game-dev.json](./432608-escape-the-game-dev.json) |
 | Escape! Zombie City | 85649 | [85649-escape-zombie-city.json](./85649-escape-zombie-city.json) |
 | Escape!! | 237219 | [237219-escape.json](./237219-escape.json) |
 | Escape!!! | 213526 | [213526-escape.json](./213526-escape.json) |
