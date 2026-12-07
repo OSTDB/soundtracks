@@ -487,6 +487,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cake Mania 2 | 15045 | [15045-cake-mania-2.json](./15045-cake-mania-2.json) |
 | Cake Mania 3 | 15046 | [15046-cake-mania-3.json](./15046-cake-mania-3.json) |
 | Cake Mania: Back to the Bakery | 15044 | [15044-cake-mania-back-to-the-bakery.json](./15044-cake-mania-back-to-the-bakery.json) |
+| Cake Mania: Celebrity Chef | 433190 | [433190-cake-mania-celebrity-chef.json](./433190-cake-mania-celebrity-chef.json) |
 | Cake Mania: In the Mix | 24297 | [24297-cake-mania-in-the-mix.json](./24297-cake-mania-in-the-mix.json) |
 | Cake Mania: Lights, Camera, Action! | 15047 | [15047-cake-mania-lights-camera-action.json](./15047-cake-mania-lights-camera-action.json) |
 | Cake Mania: To the Max! | 15048 | [15048-cake-mania-to-the-max.json](./15048-cake-mania-to-the-max.json) |
@@ -1524,6 +1525,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candles | 341411 | [341411-candles.json](./341411-candles.json) |
 | Candles Aren't Eternal | 386385 | [386385-candles-arent-eternal.json](./386385-candles-arent-eternal.json) |
 | Candles of the Damned | 271491 | [271491-candles-of-the-damned.json](./271491-candles-of-the-damned.json) |
+| Candletales | 433218 | [433218-candletales.json](./433218-candletales.json) |
 | Candoo Ninja | 97808 | [97808-candoo-ninja.json](./97808-candoo-ninja.json) |
 | Candy | 104011 | [104011-candy.json](./104011-candy.json) |
 | Candy & Clyde | 284723 | [284723-candy-and-clyde.json](./284723-candy-and-clyde.json) |
@@ -2384,6 +2386,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Captures II | 170550 | [170550-captures-ii.json](./170550-captures-ii.json) |
 | Capuchin | 338491 | [338491-capuchin.json](./338491-capuchin.json) |
 | Caput Mortum | 341136 | [341136-caput-mortum.json](./341136-caput-mortum.json) |
+| CapWired | 433215 | [433215-capwired.json](./433215-capwired.json) |
 | Capy Cakes | 398293 | [398293-capy-cakes.json](./398293-capy-cakes.json) |
 | Capy Castaway | 325171 | [325171-capy-castaway.json](./325171-capy-castaway.json) |
 | Capy Farm | 407389 | [407389-capy-farm.json](./407389-capy-farm.json) |
@@ -16847,6 +16850,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cool Spot | 307083 | [307083-cool-spot.json](./307083-cool-spot.json) |
 | Cool Spot | 307084 | [307084-cool-spot.json](./307084-cool-spot.json) |
 | Cool Thief Guy | 398316 | [398316-cool-thief-guy.json](./398316-cool-thief-guy.json) |
+| Cool Us | 433235 | [433235-cool-us.json](./433235-cool-us.json) |
 | Cool World | 307071 | [307071-cool-world.json](./307071-cool-world.json) |
 | Cool World | 307072 | [307072-cool-world.json](./307072-cool-world.json) |
 | Cool World | 7825 | [7825-cool-world.json](./7825-cool-world.json) |
