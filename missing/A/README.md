@@ -5781,6 +5781,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Age of Sail | 9430 | [9430-age-of-sail.json](./9430-age-of-sail.json) |
 | Age of Sail II | 9428 | [9428-age-of-sail-ii.json](./9428-age-of-sail-ii.json) |
 | Age of Sail II: Privateer's Bounty | 9429 | [9429-age-of-sail-ii-privateers-bounty.json](./9429-age-of-sail-ii-privateers-bounty.json) |
+| Age of Sailing | 433479 | [433479-age-of-sailing.json](./433479-age-of-sailing.json) |
 | Age of seas | 76395 | [76395-age-of-seas.json](./76395-age-of-seas.json) |
 | Age of Siege | 212524 | [212524-age-of-siege.json](./212524-age-of-siege.json) |
 | Age of Sokoban | 152157 | [152157-age-of-sokoban.json](./152157-age-of-sokoban.json) |
@@ -11178,6 +11179,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Android Runner | 100820 | [100820-android-runner.json](./100820-android-runner.json) |
 | Android Simulator | 203753 | [203753-android-simulator.json](./203753-android-simulator.json) |
 | Android Two | 13320 | [13320-android-two.json](./13320-android-two.json) |
+| Android Who Dreams of Stars | 433507 | [433507-android-who-dreams-of-stars.json](./433507-android-who-dreams-of-stars.json) |
 | AndroMan on the Moon | 268573 | [268573-androman-on-the-moon.json](./268573-androman-on-the-moon.json) |
 | Andromeda | 260482 | [260482-andromeda.json](./260482-andromeda.json) |
 | Andromeda | 86149 | [86149-andromeda.json](./86149-andromeda.json) |
