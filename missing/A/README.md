@@ -1372,7 +1372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Shelter | 179874 | [179874-a-shelter.json](./179874-a-shelter.json) |
 | A Shelter Full of Cats | 314113 | [314113-a-shelter-full-of-cats.json](./314113-a-shelter-full-of-cats.json) |
 | A Shiba Story | 144692 | [144692-a-shiba-story.json](./144692-a-shiba-story.json) |
-| A Shield's Journey | 432481 | [432481-a-shields-journey.json](./432481-a-shields-journey.json) |
 | A Shiver in Time | 177853 | [177853-a-shiver-in-time.json](./177853-a-shiver-in-time.json) |
 | A Shlong Adventure | 372122 | [372122-a-shlong-adventure.json](./372122-a-shlong-adventure.json) |
 | A Shock of Dimension | 422154 | [422154-a-shock-of-dimension.json](./422154-a-shock-of-dimension.json) |
@@ -1998,7 +1997,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A.J.'s World of Discovery | 73176 | [73176-a-j-s-world-of-discovery.json](./73176-a-j-s-world-of-discovery.json) |
 | A.L.A.N. | 76272 | [76272-a-l-a-n.json](./76272-a-l-a-n.json) |
 | A.L.A.N.: Rift Breakers | 120158 | [120158-a-l-a-n-rift-breakers.json](./120158-a-l-a-n-rift-breakers.json) |
-| A.L.A.R.M.: Autistic Lovely Assassins Rise of the Matriarchy | 432355 | [432355-a-l-a-r-m-autistic-lovely-assassins-rise-of-the-matriarchy.json](./432355-a-l-a-r-m-autistic-lovely-assassins-rise-of-the-matriarchy.json) |
 | A.L.B. | 165906 | [165906-a-l-b.json](./165906-a-l-b.json) |
 | A.L.I.G.N.E.D | 317168 | [317168-a-l-i-g-n-e-d.json](./317168-a-l-i-g-n-e-d.json) |
 | A.L.T. | 239590 | [239590-a-l-t.json](./239590-a-l-t.json) |
@@ -6023,7 +6021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Agnostiko Origins | 305986 | [305986-agnostiko-origins.json](./305986-agnostiko-origins.json) |
 | Agnostiko X NedMapagmahal Bundle | 308654 | [308654-agnostiko-x-nedmapagmahal-bundle.json](./308654-agnostiko-x-nedmapagmahal-bundle.json) |
 | Agnry Faic 2 | 407670 | [407670-agnry-faic-2.json](./407670-agnry-faic-2.json) |
-| AGON: The Creed Keeper | 432398 | [432398-agon-the-creed-keeper.json](./432398-agon-the-creed-keeper.json) |
 | Agon: The Mysterious Codex | 24272 | [24272-agon-the-mysterious-codex.json](./24272-agon-the-mysterious-codex.json) |
 | Agon: The Mysterious Codex - Episode 1: London Scene | 79052 | [79052-agon-the-mysterious-codex-episode-1-london-scene.json](./79052-agon-the-mysterious-codex-episode-1-london-scene.json) |
 | Agon: The Mysterious Codex - Episode 2: Adventures in Lapland | 70238 | [70238-agon-the-mysterious-codex-episode-2-adventures-in-lapland.json](./70238-agon-the-mysterious-codex-episode-2-adventures-in-lapland.json) |
@@ -7004,7 +7001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aisu Kuriimu Simulator | 186730 | [186730-aisu-kuriimu-simulator.json](./186730-aisu-kuriimu-simulator.json) |
 | AISZplus | 201416 | [201416-aiszplus.json](./201416-aiszplus.json) |
 | AIT | 235523 | [235523-ait.json](./235523-ait.json) |
-| Aita: The Dark Domain | 432515 | [432515-aita-the-dark-domain.json](./432515-aita-the-dark-domain.json) |
 | Aitakute... Your smiles in my heart | 148298 | [148298-aitakute-your-smiles-in-my-heart.json](./148298-aitakute-your-smiles-in-my-heart.json) |
 | Aiten Eishi: Blue Guardians | 252408 | [252408-aiten-eishi-blue-guardians.json](./252408-aiten-eishi-blue-guardians.json) |
 | Aitsu ni Choukyou Sareru to Do-M na Watashi wa Kanjichau | 194486 | [194486-aitsu-ni-choukyou-sareru-to-do-m-na-watashi-wa-kanjichau.json](./194486-aitsu-ni-choukyou-sareru-to-do-m-na-watashi-wa-kanjichau.json) |
@@ -7560,7 +7556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alchemy 1000 | 134383 | [134383-alchemy-1000.json](./134383-alchemy-1000.json) |
 | Alchemy Absorption: Melody | 157940 | [157940-alchemy-absorption-melody.json](./157940-alchemy-absorption-melody.json) |
 | Alchemy Academy | 337810 | [337810-alchemy-academy.json](./337810-alchemy-academy.json) |
-| Alchemy and Weldcraft | 432358 | [432358-alchemy-and-weldcraft.json](./432358-alchemy-and-weldcraft.json) |
 | Alchemy Classic | 111035 | [111035-alchemy-classic.json](./111035-alchemy-classic.json) |
 | Alchemy Deck | 262801 | [262801-alchemy-deck.json](./262801-alchemy-deck.json) |
 | Alchemy Deluxe | 93157 | [93157-alchemy-deluxe.json](./93157-alchemy-deluxe.json) |
@@ -9124,7 +9119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alone Among the Stars: Twine Edition | 179773 | [179773-alone-among-the-stars-twine-edition.json](./179773-alone-among-the-stars-twine-edition.json) |
 | Alone and Dangerous | 274323 | [274323-alone-and-dangerous.json](./274323-alone-and-dangerous.json) |
 | Alone at School: Christmas | 431380 | [431380-alone-at-school-christmas.json](./431380-alone-at-school-christmas.json) |
-| Alone at Sea | 432407 | [432407-alone-at-sea.json](./432407-alone-at-sea.json) |
 | Alone but Strong | 369625 | [369625-alone-but-strong.json](./369625-alone-but-strong.json) |
 | Alone Girl | 411281 | [411281-alone-girl.json](./411281-alone-girl.json) |
 | Alone House | 419949 | [419949-alone-house.json](./419949-alone-house.json) |
@@ -12467,7 +12461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Annihilation | 84748 | [84748-annihilation.json](./84748-annihilation.json) |
 | Annihilation Mobile | 173408 | [173408-annihilation-mobile.json](./173408-annihilation-mobile.json) |
 | Annihilation Plan | 308866 | [308866-annihilation-plan.json](./308866-annihilation-plan.json) |
-| Annihilation: 12 | 432438 | [432438-annihilation-12.json](./432438-annihilation-12.json) |
 | Annihilation: Space Tycoon | 255794 | [255794-annihilation-space-tycoon.json](./255794-annihilation-space-tycoon.json) |
 | Annihilator | 25332 | [25332-annihilator.json](./25332-annihilator.json) |
 | Annihilator | 277486 | [277486-annihilator.json](./277486-annihilator.json) |
@@ -13483,7 +13476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apartment 606 | 317710 | [317710-apartment-606.json](./317710-apartment-606.json) |
 | Apartment 666 | 35083 | [35083-apartment-666.json](./35083-apartment-666.json) |
 | Apartment 69 | 427532 | [427532-apartment-69.json](./427532-apartment-69.json) |
-| Apartment 808 | 432385 | [432385-apartment-808.json](./432385-apartment-808.json) |
 | Apartment Complex | 362869 | [362869-apartment-complex.json](./362869-apartment-complex.json) |
 | Apartment Dream | 332462 | [332462-apartment-dream.json](./332462-apartment-dream.json) |
 | Apartment Escape | 337956 | [337956-apartment-escape.json](./337956-apartment-escape.json) |
@@ -15813,7 +15805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Area 51: Defence | 391044 | [391044-area-51-defence.json](./391044-area-51-defence.json) |
 | Area 51: Running Ninja Raid | 184087 | [184087-area-51-running-ninja-raid.json](./184087-area-51-running-ninja-raid.json) |
 | Area 51: Site 4 | 39836 | [39836-area-51-site-4.json](./39836-area-51-site-4.json) |
-| Area 51: The Awakening | 432364 | [432364-area-51-the-awakening.json](./432364-area-51-the-awakening.json) |
 | Area 51/Maximum Force Duo | 39597 | [39597-area-51-maximum-force-duo.json](./39597-area-51-maximum-force-duo.json) |
 | Area 75 | 389177 | [389177-area-75.json](./389177-area-75.json) |
 | Area 86 | 89601 | [89601-area-86.json](./89601-area-86.json) |
@@ -17722,7 +17713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes to Ashes | 247903 | [247903-ashes-to-ashes.json](./247903-ashes-to-ashes.json) |
 | Ashes to Ashes | 258104 | [258104-ashes-to-ashes.json](./258104-ashes-to-ashes.json) |
 | Ashes to Ashes | 69776 | [69776-ashes-to-ashes.json](./69776-ashes-to-ashes.json) |
-| Ashes to Stars: Desktop Idler | 432375 | [432375-ashes-to-stars-desktop-idler.json](./432375-ashes-to-stars-desktop-idler.json) |
 | Ashes: 2063 | 141485 | [141485-ashes-2063.json](./141485-ashes-2063.json) |
 | Ashes: 2063 - Enriched Edition | 184100 | [184100-ashes-2063-enriched-edition.json](./184100-ashes-2063-enriched-edition.json) |
 | Ashes: Afterglow | 184280 | [184280-ashes-afterglow.json](./184280-ashes-afterglow.json) |
@@ -18255,7 +18245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Assembly Planter | 160176 | [160176-assembly-planter.json](./160176-assembly-planter.json) |
 | Assembly Required | 96496 | [96496-assembly-required.json](./96496-assembly-required.json) |
 | Assembly RTS | 293524 | [293524-assembly-rts.json](./293524-assembly-rts.json) |
-| Assembly Run | 432393 | [432393-assembly-run.json](./432393-assembly-run.json) |
 | Assenizator | 355116 | [355116-assenizator.json](./355116-assenizator.json) |
 | Assenzio | 267166 | [267166-assenzio.json](./267166-assenzio.json) |
 | Asses.Masses | 425252 | [425252-asses-masses.json](./425252-asses-masses.json) |
