@@ -4057,6 +4057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castle Adventure | 46645 | [46645-castle-adventure.json](./46645-castle-adventure.json) |
 | Castle Age HD | 109065 | [109065-castle-age-hd.json](./109065-castle-age-hd.json) |
 | Castle Agony | 343579 | [343579-castle-agony.json](./343579-castle-agony.json) |
+| Castle and Adventure | 433629 | [433629-castle-and-adventure.json](./433629-castle-and-adventure.json) |
 | Castle and Cursor | 374818 | [374818-castle-and-cursor.json](./374818-castle-and-cursor.json) |
 | Castle Arena | 397322 | [397322-castle-arena.json](./397322-castle-arena.json) |
 | Castle Assault | 13465 | [13465-castle-assault.json](./13465-castle-assault.json) |
@@ -5059,6 +5060,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CatBox | 273761 | [273761-catbox.json](./273761-catbox.json) |
 | Catboy Aim Trainer | 338497 | [338497-catboy-aim-trainer.json](./338497-catboy-aim-trainer.json) |
 | Catboy Crazy | 211489 | [211489-catboy-crazy.json](./211489-catboy-crazy.json) |
+| Catboy Sorcery | 433613 | [433613-catboy-sorcery.json](./433613-catboy-sorcery.json) |
 | CatboyZoom | 301078 | [301078-catboyzoom.json](./301078-catboyzoom.json) |
 | CatBun Idle | 405625 | [405625-catbun-idle.json](./405625-catbun-idle.json) |
 | Catburglar | 110894 | [110894-catburglar.json](./110894-catburglar.json) |
@@ -13441,6 +13443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin Slot | 355181 | [355181-coin-slot.json](./355181-coin-slot.json) |
 | Coin Slots Live | 386856 | [386856-coin-slots-live.json](./386856-coin-slots-live.json) |
 | Coin Smith | 337067 | [337067-coin-smith.json](./337067-coin-smith.json) |
+| Coin Stacker | 433596 | [433596-coin-stacker.json](./433596-coin-stacker.json) |
 | Coin Tavern | 411316 | [411316-coin-tavern.json](./411316-coin-tavern.json) |
 | Coin Toss Rainbow Simulator | 272871 | [272871-coin-toss-rainbow-simulator.json](./272871-coin-toss-rainbow-simulator.json) |
 | Coin Trader Simulator | 236578 | [236578-coin-trader-simulator.json](./236578-coin-trader-simulator.json) |
@@ -16780,6 +16783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cool Go | 301282 | [301282-cool-go.json](./301282-cool-go.json) |
 | Cool Headed | 107307 | [107307-cool-headed.json](./107307-cool-headed.json) |
 | Cool Herders | 45813 | [45813-cool-herders.json](./45813-cool-herders.json) |
+| Cool It | 433612 | [433612-cool-it.json](./433612-cool-it.json) |
 | Cool Kid Cody | 195175 | [195175-cool-kid-cody.json](./195175-cool-kid-cody.json) |
 | Cool Kid Cody: Season 1 - Episode 02 | 318834 | [318834-cool-kid-cody-season-1-episode-02.json](./318834-cool-kid-cody-season-1-episode-02.json) |
 | Cool Kid Cody: Season 1 - Episode 03 | 318835 | [318835-cool-kid-cody-season-1-episode-03.json](./318835-cool-kid-cody-season-1-episode-03.json) |
