@@ -1660,6 +1660,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewel Match Solitaire Fantasy: Collector's Edition | 348894 | [348894-jewel-match-solitaire-fantasy-collectors-edition.json](./348894-jewel-match-solitaire-fantasy-collectors-edition.json) |
 | Jewel Match Solitaire Winterscapes 2: Collector's Edition | 275860 | [275860-jewel-match-solitaire-winterscapes-2-collectors-edition.json](./275860-jewel-match-solitaire-winterscapes-2-collectors-edition.json) |
 | Jewel Match Solitaire Winterscapes 3: Collector's Edition | 362851 | [362851-jewel-match-solitaire-winterscapes-3-collectors-edition.json](./362851-jewel-match-solitaire-winterscapes-3-collectors-edition.json) |
+| Jewel Match Solitaire Winterscapes 4: Collector's Edition | 433616 | [433616-jewel-match-solitaire-winterscapes-4-collectors-edition.json](./433616-jewel-match-solitaire-winterscapes-4-collectors-edition.json) |
 | Jewel Match Solitaire X | 397877 | [397877-jewel-match-solitaire-x.json](./397877-jewel-match-solitaire-x.json) |
 | Jewel Match Solitaire X: Collector's Edition | 201697 | [201697-jewel-match-solitaire-x-collectors-edition.json](./201697-jewel-match-solitaire-x-collectors-edition.json) |
 | Jewel Match Solitaire: Cats and Cards - Collector's Edition | 416482 | [416482-jewel-match-solitaire-cats-and-cards-collectors-edition.json](./416482-jewel-match-solitaire-cats-and-cards-collectors-edition.json) |
