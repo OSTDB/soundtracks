@@ -5570,6 +5570,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fill Up the Hole | 346799 | [346799-fill-up-the-hole.json](./346799-fill-up-the-hole.json) |
 | Fill Up! | 34379 | [34379-fill-up.json](./34379-fill-up.json) |
 | Fill-a-Pix: Phil's Epic Adventure | 84693 | [84693-fill-a-pix-phils-epic-adventure.json](./84693-fill-a-pix-phils-epic-adventure.json) |
+| Fillbloom | 432578 | [432578-fillbloom.json](./432578-fillbloom.json) |
 | Fille Fatale Compassion | 388211 | [388211-fille-fatale-compassion.json](./388211-fille-fatale-compassion.json) |
 | Filled to the Limit | 266113 | [266113-filled-to-the-limit.json](./266113-filled-to-the-limit.json) |
 | Filler | 261210 | [261210-filler.json](./261210-filler.json) |
@@ -8107,14 +8108,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Freddy's 2 | 305746 | [305746-five-nights-at-freddys-2.json](./305746-five-nights-at-freddys-2.json) |
 | Five Nights at Freddy's 2 | 339238 | [339238-five-nights-at-freddys-2.json](./339238-five-nights-at-freddys-2.json) |
 | Five Nights at Freddy's 2 | 9195 | [9195-five-nights-at-freddys-2.json](./9195-five-nights-at-freddys-2.json) |
-| Five Nights at Freddy's 2: Deluxe Edition | 432867 | [432867-five-nights-at-freddys-2-deluxe-edition.json](./432867-five-nights-at-freddys-2-deluxe-edition.json) |
 | Five Nights at Freddy's 2: Redux | 417432 | [417432-five-nights-at-freddys-2-redux.json](./417432-five-nights-at-freddys-2-redux.json) |
 | Five Nights at Freddy's 3 | 230775 | [230775-five-nights-at-freddys-3.json](./230775-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 241177 | [241177-five-nights-at-freddys-3.json](./241177-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 265913 | [265913-five-nights-at-freddys-3.json](./265913-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 312229 | [312229-five-nights-at-freddys-3.json](./312229-five-nights-at-freddys-3.json) |
 | Five Nights at Freddy's 3 | 9196 | [9196-five-nights-at-freddys-3.json](./9196-five-nights-at-freddys-3.json) |
-| Five Nights at Freddy's 3: Deluxe Edition | 432874 | [432874-five-nights-at-freddys-3-deluxe-edition.json](./432874-five-nights-at-freddys-3-deluxe-edition.json) |
 | Five Nights at Freddy's 3D | 271944 | [271944-five-nights-at-freddys-3d.json](./271944-five-nights-at-freddys-3d.json) |
 | Five Nights at Freddy's 4 | 11583 | [11583-five-nights-at-freddys-4.json](./11583-five-nights-at-freddys-4.json) |
 | Five Nights at Freddy's 4 | 241192 | [241192-five-nights-at-freddys-4.json](./241192-five-nights-at-freddys-4.json) |
@@ -8460,7 +8459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flaiser | 183449 | [183449-flaiser.json](./183449-flaiser.json) |
 | Flak | 14073 | [14073-flak.json](./14073-flak.json) |
 | Flak | 170893 | [170893-flak.json](./170893-flak.json) |
-| Flak | 432801 | [432801-flak.json](./432801-flak.json) |
 | Flak Happy | 432210 | [432210-flak-happy.json](./432210-flak-happy.json) |
 | Flak Simulator | 426469 | [426469-flak-simulator.json](./426469-flak-simulator.json) |
 | Flakboy | 264480 | [264480-flakboy.json](./264480-flakboy.json) |
@@ -8902,7 +8900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleets of Heroes | 113384 | [113384-fleets-of-heroes.json](./113384-fleets-of-heroes.json) |
 | Fleish & Cherry in Crazy Hotel | 62054 | [62054-fleish-and-cherry-in-crazy-hotel.json](./62054-fleish-and-cherry-in-crazy-hotel.json) |
 | Flekkia | 415300 | [415300-flekkia.json](./415300-flekkia.json) |
-| Flemenco | 432713 | [432713-flemenco.json](./432713-flemenco.json) |
 | Flempire | 224248 | [224248-flempire.json](./224248-flempire.json) |
 | Flerp | 215575 | [215575-flerp.json](./215575-flerp.json) |
 | Flesh | 169095 | [169095-flesh.json](./169095-flesh.json) |
