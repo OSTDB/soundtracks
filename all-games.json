@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-07T02:55:54.982Z",
-  "total_soundtracks": 4053,
+  "generated_at": "2026-12-07T08:35:55.267Z",
+  "total_soundtracks": 4054,
   "games": [
     {
       "igdb_id": 292844,
@@ -21465,6 +21465,20 @@
         {
           "album_name": "I Wanna Be the Cat (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1rXCnzsp7HWkEB9rqHCfR2",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 432501,
+      "game_name": "I Wish You Weren't Here",
+      "game_url": "https://ostdb.net/games/i-wish-you-werent-here",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732741a67aced14cbbe62ee81b",
+      "albums": [
+        {
+          "album_name": "I Wish You Weren't Here (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Skc8VcOTAiMiJelJN4iT0",
           "apple_music_url": "",
           "album_link_url": ""
         }
