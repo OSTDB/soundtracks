@@ -4961,7 +4961,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klash | 62697 | [62697-klash.json](./62697-klash.json) |
 | KlashBall | 67941 | [67941-klashball.json](./67941-klashball.json) |
 | Klass of '99 | 120660 | [120660-klass-of-99.json](./120660-klass-of-99.json) |
-| Klastoti | 432606 | [432606-klastoti.json](./432606-klastoti.json) |
 | Klasztor: Das Kloster | 398813 | [398813-klasztor-das-kloster.json](./398813-klasztor-das-kloster.json) |
 | Klątwa | 78573 | [78573-klatwa.json](./78573-klatwa.json) |
 | Klaus | 15488 | [15488-klaus.json](./15488-klaus.json) |
@@ -5282,7 +5281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knightfall | 387936 | [387936-knightfall.json](./387936-knightfall.json) |
 | Knightfall | 56059 | [56059-knightfall.json](./56059-knightfall.json) |
 | Knightfall 2 | 128659 | [128659-knightfall-2.json](./128659-knightfall-2.json) |
-| Knightfall Idle | 432717 | [432717-knightfall-idle.json](./432717-knightfall-idle.json) |
 | Knightfall Showdown | 322969 | [322969-knightfall-showdown.json](./322969-knightfall-showdown.json) |
 | Knightfall: A Daring Journey | 195019 | [195019-knightfall-a-daring-journey.json](./195019-knightfall-a-daring-journey.json) |
 | Knightfall: Death and Taxes | 80730 | [80730-knightfall-death-and-taxes.json](./80730-knightfall-death-and-taxes.json) |
@@ -6659,6 +6657,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kraken Skulls | 110228 | [110228-kraken-skulls.json](./110228-kraken-skulls.json) |
 | Kraken Smash: Volleyball | 169587 | [169587-kraken-smash-volleyball.json](./169587-kraken-smash-volleyball.json) |
 | Kraken's Curse | 129429 | [129429-krakens-curse.json](./129429-krakens-curse.json) |
+| Krakosia Strike Arena | 432610 | [432610-krakosia-strike-arena.json](./432610-krakosia-strike-arena.json) |
 | Krakout | 37171 | [37171-krakout.json](./37171-krakout.json) |
 | Krakout challenge | 132981 | [132981-krakout-challenge.json](./132981-krakout-challenge.json) |
 | Krakout Unlimited | 91576 | [91576-krakout-unlimited.json](./91576-krakout-unlimited.json) |
@@ -6734,7 +6733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krila | 260943 | [260943-krila.json](./260943-krila.json) |
 | Krillion | 414051 | [414051-krillion.json](./414051-krillion.json) |
 | Krillion Space | 429156 | [429156-krillion-space.json](./429156-krillion-space.json) |
-| Krillion UFC | 432785 | [432785-krillion-ufc.json](./432785-krillion-ufc.json) |
 | Krim: The Music Bot | 102383 | [102383-krim-the-music-bot.json](./102383-krim-the-music-bot.json) |
 | Krim: The War in the Crimea 1941-42 | 173984 | [173984-krim-the-war-in-the-crimea-1941-42.json](./173984-krim-the-war-in-the-crimea-1941-42.json) |
 | Krimson | 177262 | [177262-krimson.json](./177262-krimson.json) |
