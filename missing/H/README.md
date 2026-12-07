@@ -3389,6 +3389,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haven: The Leader | 298292 | [298292-haven-the-leader.json](./298292-haven-the-leader.json) |
 | Haven's Compass | 259161 | [259161-havens-compass.json](./259161-havens-compass.json) |
 | Haven's Embers | 190970 | [190970-havens-embers.json](./190970-havens-embers.json) |
+| Havenbrook | 433336 | [433336-havenbrook.json](./433336-havenbrook.json) |
 | Havendock | 208652 | [208652-havendock.json](./208652-havendock.json) |
 | Havenfall is for Lovers | 402579 | [402579-havenfall-is-for-lovers.json](./402579-havenfall-is-for-lovers.json) |
 | HavenFlower: Regrets Of | 380219 | [380219-havenflower-regrets-of.json](./380219-havenflower-regrets-of.json) |
@@ -5099,6 +5100,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellgate: Redemption | 294051 | [294051-hellgate-redemption.json](./294051-hellgate-redemption.json) |
 | Hellgate: Tokyo | 67279 | [67279-hellgate-tokyo.json](./67279-hellgate-tokyo.json) |
 | Hellgineers | 242753 | [242753-hellgineers.json](./242753-hellgineers.json) |
+| HellGrid | 433322 | [433322-hellgrid.json](./433322-hellgrid.json) |
 | Hellgrinder | 236110 | [236110-hellgrinder.json](./236110-hellgrinder.json) |
 | HellHeart Breaker | 351687 | [351687-hellheart-breaker.json](./351687-hellheart-breaker.json) |
 | Hellheim: A Norse Saga | 270487 | [270487-hellheim-a-norse-saga.json](./270487-hellheim-a-norse-saga.json) |
