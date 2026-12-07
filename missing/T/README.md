@@ -11622,7 +11622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Gladiator: Road of the Sword | 39853 | [39853-the-gladiator-road-of-the-sword.json](./39853-the-gladiator-road-of-the-sword.json) |
 | The Gladiators of Rome | 27619 | [27619-the-gladiators-of-rome.json](./27619-the-gladiators-of-rome.json) |
 | The Gladiators: Galactic Circus Games | 71740 | [71740-the-gladiators-galactic-circus-games.json](./71740-the-gladiators-galactic-circus-games.json) |
-| The Glass Perimeter | 432248 | [432248-the-glass-perimeter.json](./432248-the-glass-perimeter.json) |
 | The Glass Sea | 369883 | [369883-the-glass-sea.json](./369883-the-glass-sea.json) |
 | The Glass Staircase | 116968 | [116968-the-glass-staircase.json](./116968-the-glass-staircase.json) |
 | The Glassfire Amulet | 166941 | [166941-the-glassfire-amulet.json](./166941-the-glassfire-amulet.json) |
@@ -14463,23 +14462,17 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Heroes: Trails of Cold Steel III - Digital Limited Edition | 169217 | [169217-the-legend-of-heroes-trails-of-cold-steel-iii-digital-limited-edition.json](./169217-the-legend-of-heroes-trails-of-cold-steel-iii-digital-limited-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel III - Early Enrollment Edition | 136071 | [136071-the-legend-of-heroes-trails-of-cold-steel-iii-early-enrollment-edition.json](./136071-the-legend-of-heroes-trails-of-cold-steel-iii-early-enrollment-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel III - Extracurricular Edition | 134107 | [134107-the-legend-of-heroes-trails-of-cold-steel-iii-extracurricular-edition.json](./134107-the-legend-of-heroes-trails-of-cold-steel-iii-extracurricular-edition.json) |
-| The Legend of Heroes: Trails of Cold Steel III - Faculty Swimsuit Set | 432219 | [432219-the-legend-of-heroes-trails-of-cold-steel-iii-faculty-swimsuit-set.json](./432219-the-legend-of-heroes-trails-of-cold-steel-iii-faculty-swimsuit-set.json) |
-| The Legend of Heroes: Trails of Cold Steel III - Juna's 'Lloyd Bannings' Costume | 432221 | [432221-the-legend-of-heroes-trails-of-cold-steel-iii-junas-lloyd-bannings-costume.json](./432221-the-legend-of-heroes-trails-of-cold-steel-iii-junas-lloyd-bannings-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel III - Kiseki Box | 136744 | [136744-the-legend-of-heroes-trails-of-cold-steel-iii-kiseki-box.json](./136744-the-legend-of-heroes-trails-of-cold-steel-iii-kiseki-box.json) |
 | The Legend of Heroes: Trails of Cold Steel III - Limited Kiseki Box | 167067 | [167067-the-legend-of-heroes-trails-of-cold-steel-iii-limited-kiseki-box.json](./167067-the-legend-of-heroes-trails-of-cold-steel-iii-limited-kiseki-box.json) |
 | The Legend of Heroes: Trails of Cold Steel III - Premium Cosmetic Set | 430599 | [430599-the-legend-of-heroes-trails-of-cold-steel-iii-premium-cosmetic-set.json](./430599-the-legend-of-heroes-trails-of-cold-steel-iii-premium-cosmetic-set.json) |
-| The Legend of Heroes: Trails of Cold Steel III - Rean's Unspeakable Costume | 432218 | [432218-the-legend-of-heroes-trails-of-cold-steel-iii-reans-unspeakable-costume.json](./432218-the-legend-of-heroes-trails-of-cold-steel-iii-reans-unspeakable-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel III / The Legend of Heroes: Trails of Cold Steel IV | 267628 | [267628-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv.json](./267628-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv.json) |
 | The Legend of Heroes: Trails of Cold Steel III / The Legend of Heroes: Trails of Cold Steel IV - Deluxe Edition | 267634 | [267634-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv-deluxe-edition.json](./267634-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv-deluxe-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel III / The Legend of Heroes: Trails of Cold Steel IV - Limited Edition | 267632 | [267632-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv-limited-edition.json](./267632-the-legend-of-heroes-trails-of-cold-steel-iii-the-legend-of-heroes-trails-of-cold-steel-iv-limited-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel IV | 78115 | [78115-the-legend-of-heroes-trails-of-cold-steel-iv.json](./78115-the-legend-of-heroes-trails-of-cold-steel-iv.json) |
-| The Legend of Heroes: Trails of Cold Steel IV - Altina's "Magical Girl Allie" Costume | 432217 | [432217-the-legend-of-heroes-trails-of-cold-steel-iv-altinas-magical-girl-allie-costume.json](./432217-the-legend-of-heroes-trails-of-cold-steel-iv-altinas-magical-girl-allie-costume.json) |
-| The Legend of Heroes: Trails of Cold Steel IV - Altina's "Millium Orion" Costume | 432222 | [432222-the-legend-of-heroes-trails-of-cold-steel-iv-altinas-millium-orion-costume.json](./432222-the-legend-of-heroes-trails-of-cold-steel-iv-altinas-millium-orion-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Attachment Set | 224426 | [224426-the-legend-of-heroes-trails-of-cold-steel-iv-attachment-set.json](./224426-the-legend-of-heroes-trails-of-cold-steel-iv-attachment-set.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Digital Deluxe Edition | 169218 | [169218-the-legend-of-heroes-trails-of-cold-steel-iv-digital-deluxe-edition.json](./169218-the-legend-of-heroes-trails-of-cold-steel-iv-digital-deluxe-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Eternal Preservation Edition | 167068 | [167068-the-legend-of-heroes-trails-of-cold-steel-iv-eternal-preservation-edition.json](./167068-the-legend-of-heroes-trails-of-cold-steel-iv-eternal-preservation-edition.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Frontline Edition | 136014 | [136014-the-legend-of-heroes-trails-of-cold-steel-iv-frontline-edition.json](./136014-the-legend-of-heroes-trails-of-cold-steel-iv-frontline-edition.json) |
-| The Legend of Heroes: Trails of Cold Steel IV - Juna's "Crossbell Resistance" Costume | 432216 | [432216-the-legend-of-heroes-trails-of-cold-steel-iv-junas-crossbell-resistance-costume.json](./432216-the-legend-of-heroes-trails-of-cold-steel-iv-junas-crossbell-resistance-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Launch Anniversary Set | 432057 | [432057-the-legend-of-heroes-trails-of-cold-steel-iv-launch-anniversary-set.json](./432057-the-legend-of-heroes-trails-of-cold-steel-iv-launch-anniversary-set.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Musse's "Qilin Dress" Costume | 432058 | [432058-the-legend-of-heroes-trails-of-cold-steel-iv-musses-qilin-dress-costume.json](./432058-the-legend-of-heroes-trails-of-cold-steel-iv-musses-qilin-dress-costume.json) |
 | The Legend of Heroes: Trails of Cold Steel IV - Rean's "True Dark Prince Rean" Costume | 432056 | [432056-the-legend-of-heroes-trails-of-cold-steel-iv-reans-true-dark-prince-rean-costume.json](./432056-the-legend-of-heroes-trails-of-cold-steel-iv-reans-true-dark-prince-rean-costume.json) |
@@ -15177,7 +15170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Long Survival | 414793 | [414793-the-long-survival.json](./414793-the-long-survival.json) |
 | The Long Tale | 342144 | [342144-the-long-tale.json](./342144-the-long-tale.json) |
 | The Long Trek Back Home | 224878 | [224878-the-long-trek-back-home.json](./224878-the-long-trek-back-home.json) |
-| The Long Wake: What Remains Observed | 432295 | [432295-the-long-wake-what-remains-observed.json](./432295-the-long-wake-what-remains-observed.json) |
 | The Long Way | 249684 | [249684-the-long-way.json](./249684-the-long-way.json) |
 | The Long Way Home | 390118 | [390118-the-long-way-home.json](./390118-the-long-way-home.json) |
 | The Long Winter: I Am Not an Animal | 390646 | [390646-the-long-winter-i-am-not-an-animal.json](./390646-the-long-winter-i-am-not-an-animal.json) |
@@ -15679,7 +15671,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Man Who Calls the Shots | 114630 | [114630-the-man-who-calls-the-shots.json](./114630-the-man-who-calls-the-shots.json) |
 | The Man Who Killed Time | 59681 | [59681-the-man-who-killed-time.json](./59681-the-man-who-killed-time.json) |
 | The Man Who Walked | 374051 | [374051-the-man-who-walked.json](./374051-the-man-who-walked.json) |
-| The Man with the Bag: Naughty or Nice | 432201 | [432201-the-man-with-the-bag-naughty-or-nice.json](./432201-the-man-with-the-bag-naughty-or-nice.json) |
 | The Man with the Dog | 111126 | [111126-the-man-with-the-dog.json](./111126-the-man-with-the-dog.json) |
 | The Man With the Invisible Trousers | 388098 | [388098-the-man-with-the-invisible-trousers.json](./388098-the-man-with-the-invisible-trousers.json) |
 | The Man with the Ivory Cane | 121339 | [121339-the-man-with-the-ivory-cane.json](./121339-the-man-with-the-ivory-cane.json) |
@@ -17777,7 +17768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Questions Are Power | 431059 | [431059-the-questions-are-power.json](./431059-the-questions-are-power.json) |
 | The Quiet After | 378086 | [378086-the-quiet-after.json](./378086-the-quiet-after.json) |
 | The Quiet Apocalypse | 181087 | [181087-the-quiet-apocalypse.json](./181087-the-quiet-apocalypse.json) |
-| The Quiet Cabinet | 432254 | [432254-the-quiet-cabinet.json](./432254-the-quiet-cabinet.json) |
 | The Quiet Collection | 59887 | [59887-the-quiet-collection.json](./59887-the-quiet-collection.json) |
 | The Quiet Days of Dorothy | 391324 | [391324-the-quiet-days-of-dorothy.json](./391324-the-quiet-days-of-dorothy.json) |
 | The Quiet Execution | 275411 | [275411-the-quiet-execution.json](./275411-the-quiet-execution.json) |
@@ -18512,7 +18502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Scene of the Crime: Golden Doll | 392733 | [392733-the-scene-of-the-crime-golden-doll.json](./392733-the-scene-of-the-crime-golden-doll.json) |
 | The Scenic Treasures - Japanese Learning Visual Novel | 112927 | [112927-the-scenic-treasures-japanese-learning-visual-novel.json](./112927-the-scenic-treasures-japanese-learning-visual-novel.json) |
 | The Scent of Home | 181729 | [181729-the-scent-of-home.json](./181729-the-scent-of-home.json) |
-| The Scent of Home | 432163 | [432163-the-scent-of-home.json](./432163-the-scent-of-home.json) |
 | The Scent of Summer | 81983 | [81983-the-scent-of-summer.json](./81983-the-scent-of-summer.json) |
 | The Scheme | 62582 | [62582-the-scheme.json](./62582-the-scheme.json) |
 | The Schism | 291358 | [291358-the-schism.json](./291358-the-schism.json) |
@@ -18822,7 +18811,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Seven Years War (1756-1763): Pomeranian War | 171610 | [171610-the-seven-years-war-1756-1763-pomeranian-war.json](./171610-the-seven-years-war-1756-1763-pomeranian-war.json) |
 | The Seventh Floor | 337152 | [337152-the-seventh-floor.json](./337152-the-seventh-floor.json) |
 | The Seventh Link | 356863 | [356863-the-seventh-link.json](./356863-the-seventh-link.json) |
-| The Seventh Night Funeral | 432223 | [432223-the-seventh-night-funeral.json](./432223-the-seventh-night-funeral.json) |
 | The Seventh Screening | 424528 | [424528-the-seventh-screening.json](./424528-the-seventh-screening.json) |
 | The Seventh Seal | 389595 | [389595-the-seventh-seal.json](./389595-the-seventh-seal.json) |
 | The Seventh Seal: Resurrection of the Dark Lord | 112016 | [112016-the-seventh-seal-resurrection-of-the-dark-lord.json](./112016-the-seventh-seal-resurrection-of-the-dark-lord.json) |
@@ -20356,7 +20344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Terrifying Carnival of Fear | 286712 | [286712-the-terrifying-carnival-of-fear.json](./286712-the-terrifying-carnival-of-fear.json) |
 | The Territory of Egg | 242415 | [242415-the-territory-of-egg.json](./242415-the-territory-of-egg.json) |
 | The Territory of Egg 2 | 309559 | [309559-the-territory-of-egg-2.json](./309559-the-territory-of-egg-2.json) |
-| The Terror Aboard the Speedwell | 432283 | [432283-the-terror-aboard-the-speedwell.json](./432283-the-terror-aboard-the-speedwell.json) |
 | The Terror At Freddy's | 338912 | [338912-the-terror-at-freddys.json](./338912-the-terror-at-freddys.json) |
 | The Terror Room | 376491 | [376491-the-terror-room.json](./376491-the-terror-room.json) |
 | The Terrors of Trantoss | 232557 | [232557-the-terrors-of-trantoss.json](./232557-the-terrors-of-trantoss.json) |
@@ -21947,7 +21934,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Windows Are Gone | 267093 | [267093-the-windows-are-gone.json](./267093-the-windows-are-gone.json) |
 | The Windows Satan Game | 418168 | [418168-the-windows-satan-game.json](./418168-the-windows-satan-game.json) |
 | The Winds Rising | 259875 | [259875-the-winds-rising.json](./259875-the-winds-rising.json) |
-| The Windzen Legend | 432253 | [432253-the-windzen-legend.json](./432253-the-windzen-legend.json) |
 | The Wine Hunt: Aim Fidelity | 257975 | [257975-the-wine-hunt-aim-fidelity.json](./257975-the-wine-hunt-aim-fidelity.json) |
 | The Wine Story | 203685 | [203685-the-wine-story.json](./203685-the-wine-story.json) |
 | The Wing of Madoola | 65699 | [65699-the-wing-of-madoola.json](./65699-the-wing-of-madoola.json) |
@@ -22448,7 +22434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TheBootCamp | 195219 | [195219-thebootcamp.json](./195219-thebootcamp.json) |
 | THEC64 Mini | 215425 | [215425-thec64-mini.json](./215425-thec64-mini.json) |
 | TheC64 Mini: Black Edition | 360591 | [360591-thec64-mini-black-edition.json](./360591-thec64-mini-black-edition.json) |
-| Thecatcher | 432252 | [432252-thecatcher.json](./432252-thecatcher.json) |
 | TheCube | 224935 | [224935-thecube.json](./224935-thecube.json) |
 | TheCube | 380904 | [380904-thecube.json](./380904-thecube.json) |
 | TheDawn | 141735 | [141735-thedawn.json](./141735-thedawn.json) |
@@ -28027,7 +28012,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toast Clicker | 395630 | [395630-toast-clicker.json](./395630-toast-clicker.json) |
 | Toast Defense | 150977 | [150977-toast-defense.json](./150977-toast-defense.json) |
 | Toast Factory | 380512 | [380512-toast-factory.json](./380512-toast-factory.json) |
-| Toast Flipper | 432173 | [432173-toast-flipper.json](./432173-toast-flipper.json) |
 | Toast Ghost | 307739 | [307739-toast-ghost.json](./307739-toast-ghost.json) |
 | Toast Girl | 82577 | [82577-toast-girl.json](./82577-toast-girl.json) |
 | Toast Hell | 350556 | [350556-toast-hell.json](./350556-toast-hell.json) |
@@ -31663,7 +31647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Townsmen: A Kingdom Rebuilt - Complete Edition | 220919 | [220919-townsmen-a-kingdom-rebuilt-complete-edition.json](./220919-townsmen-a-kingdom-rebuilt-complete-edition.json) |
 | Townsmen: A Kingdom Rebuilt - The Seaside Empire | 155067 | [155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json](./155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json) |
 | Townville, the Show | 132178 | [132178-townville-the-show.json](./132178-townville-the-show.json) |
-| Townworks | 432202 | [432202-townworks.json](./432202-townworks.json) |
 | Towny Bar | 325516 | [325516-towny-bar.json](./325516-towny-bar.json) |
 | TowOrbs | 413726 | [413726-toworbs.json](./413726-toworbs.json) |
 | Tox-17 | 423169 | [423169-tox-17.json](./423169-tox-17.json) |
@@ -37795,7 +37778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TurnOn | 19606 | [19606-turnon.json](./19606-turnon.json) |
 | Turnout | 337760 | [337760-turnout.json](./337760-turnout.json) |
 | Turnpike | 308463 | [308463-turnpike.json](./308463-turnpike.json) |
-| Turnpike | 432160 | [432160-turnpike.json](./432160-turnpike.json) |
 | TurnSkull | 280436 | [280436-turnskull.json](./280436-turnskull.json) |
 | Turntablist: DJ Battle | 37527 | [37527-turntablist-dj-battle.json](./37527-turntablist-dj-battle.json) |
 | TurnTack | 113084 | [113084-turntack.json](./113084-turntack.json) |
