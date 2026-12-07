@@ -63,7 +63,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | N00b.gg | 412053 | [412053-n00b-gg.json](./412053-n00b-gg.json) |
 | N00b's Guide | 404956 | [404956-n00bs-guide.json](./404956-n00bs-guide.json) |
 | N0de: Machina Omega | 82470 | [82470-n0de-machina-omega.json](./82470-n0de-machina-omega.json) |
-| N0thing... | 432472 | [432472-n0thing.json](./432472-n0thing.json) |
 | N1NE: The Splintered Mind | 120535 | [120535-n1ne-the-splintered-mind.json](./120535-n1ne-the-splintered-mind.json) |
 | N1NE: The Splintered Mind Part 1 | 154424 | [154424-n1ne-the-splintered-mind-part-1.json](./154424-n1ne-the-splintered-mind-part-1.json) |
 | N1RV Ann-A: Cyberpunk Bartender Action | 109582 | [109582-n1rv-ann-a-cyberpunk-bartender-action.json](./109582-n1rv-ann-a-cyberpunk-bartender-action.json) |
@@ -286,7 +285,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Namco Gallery Vol. 2 | 64028 | [64028-namco-gallery-vol-2.json](./64028-namco-gallery-vol-2.json) |
 | Namco Gallery Vol. 3 | 64029 | [64029-namco-gallery-vol-3.json](./64029-namco-gallery-vol-3.json) |
 | Namco Games Portal | 220254 | [220254-namco-games-portal.json](./220254-namco-games-portal.json) |
-| Namco Heritage Bundle | 432522 | [432522-namco-heritage-bundle.json](./432522-namco-heritage-bundle.json) |
 | Namco High | 62502 | [62502-namco-high.json](./62502-namco-high.json) |
 | Namco History Vol. 1 | 220150 | [220150-namco-history-vol-1.json](./220150-namco-history-vol-1.json) |
 | Namco History Vol. 2 | 220151 | [220151-namco-history-vol-2.json](./220151-namco-history-vol-2.json) |
@@ -716,7 +714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Narrative Adventure | 192293 | [192293-narrative-adventure.json](./192293-narrative-adventure.json) |
 | Narrative Nightmares: Trilogy of Terror | 282594 | [282594-narrative-nightmares-trilogy-of-terror.json](./282594-narrative-nightmares-trilogy-of-terror.json) |
 | Narrenschiff | 261985 | [261985-narrenschiff.json](./261985-narrenschiff.json) |
-| Narrow | 432394 | [432394-narrow.json](./432394-narrow.json) |
 | Narrow Escape | 166422 | [166422-narrow-escape.json](./166422-narrow-escape.json) |
 | Narrow Escape | 41986 | [41986-narrow-escape.json](./41986-narrow-escape.json) |
 | Narrow Holes | 417817 | [417817-narrow-holes.json](./417817-narrow-holes.json) |
@@ -1305,7 +1302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Navigating the Labyrinth | 274549 | [274549-navigating-the-labyrinth.json](./274549-navigating-the-labyrinth.json) |
 | Navigator | 105612 | [105612-navigator.json](./105612-navigator.json) |
 | Navigator | 377348 | [377348-navigator.json](./377348-navigator.json) |
-| Navigator Project | 432537 | [432537-navigator-project.json](./432537-navigator-project.json) |
 | Navigatris | 94666 | [94666-navigatris.json](./94666-navigatris.json) |
 | Navigavia: Kirka's Island | 267107 | [267107-navigavia-kirkas-island.json](./267107-navigavia-kirkas-island.json) |
 | Navin: In Search of the Light | 157462 | [157462-navin-in-search-of-the-light.json](./157462-navin-in-search-of-the-light.json) |
@@ -2978,7 +2974,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoNomicon | 37005 | [37005-neonomicon.json](./37005-neonomicon.json) |
 | Neonova | 313646 | [313646-neonova.json](./313646-neonova.json) |
 | Neonova Puzzle: Orange | 431410 | [431410-neonova-puzzle-orange.json](./431410-neonova-puzzle-orange.json) |
-| Neonova Puzzle: Pink | 432511 | [432511-neonova-puzzle-pink.json](./432511-neonova-puzzle-pink.json) |
 | NeonPlat | 61930 | [61930-neonplat.json](./61930-neonplat.json) |
 | NeonPlat Adventures | 61929 | [61929-neonplat-adventures.json](./61929-neonplat-adventures.json) |
 | NeonPlat Extreme | 61951 | [61951-neonplat-extreme.json](./61951-neonplat-extreme.json) |
@@ -3582,7 +3577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevertales: The Abomination | 187941 | [187941-nevertales-the-abomination.json](./187941-nevertales-the-abomination.json) |
 | Nevertales: The Beauty Within | 140203 | [140203-nevertales-the-beauty-within.json](./140203-nevertales-the-beauty-within.json) |
 | Nevertales: The Beauty Within - Collector's Edition | 32786 | [32786-nevertales-the-beauty-within-collectors-edition.json](./32786-nevertales-the-beauty-within-collectors-edition.json) |
-| Neverwake | 432496 | [432496-neverwake.json](./432496-neverwake.json) |
 | Neverwards | 342159 | [342159-neverwards.json](./342159-neverwards.json) |
 | Neverway | 339608 | [339608-neverway.json](./339608-neverway.json) |
 | Neverwinter Nights | 216 | [216-neverwinter-nights.json](./216-neverwinter-nights.json) |
@@ -4326,7 +4320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NGU Idle | 124926 | [124926-ngu-idle.json](./124926-ngu-idle.json) |
 | NGU Industries | 143451 | [143451-ngu-industries.json](./143451-ngu-industries.json) |
 | Nguoi La Part 1 | 181824 | [181824-nguoi-la-part-1.json](./181824-nguoi-la-part-1.json) |
-| Người ở lại ngày Tết | 432467 | [432467-nguoi-o-lai-ngay-tet.json](./432467-nguoi-o-lai-ngay-tet.json) |
 | NH Bid at MSCYPAA: The Game | 391940 | [391940-nh-bid-at-mscypaa-the-game.json](./391940-nh-bid-at-mscypaa-the-game.json) |
 | NHB Escape | 427664 | [427664-nhb-escape.json](./427664-nhb-escape.json) |
 | Nhero2 | 225723 | [225723-nhero2.json](./225723-nhero2.json) |
@@ -5007,7 +5000,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Shift Dissonance | 297349 | [297349-night-shift-dissonance.json](./297349-night-shift-dissonance.json) |
 | Night Shift Nightmare | 395794 | [395794-night-shift-nightmare.json](./395794-night-shift-nightmare.json) |
 | Night Shift Nurses | 320234 | [320234-night-shift-nurses.json](./320234-night-shift-nurses.json) |
-| Night Shift Rules | 432484 | [432484-night-shift-rules.json](./432484-night-shift-rules.json) |
 | Night Shift: 1999 | 366829 | [366829-night-shift-1999.json](./366829-night-shift-1999.json) |
 | Night Shift: Laundry | 328253 | [328253-night-shift-laundry.json](./328253-night-shift-laundry.json) |
 | Night Shift: Remade | 181792 | [181792-night-shift-remade.json](./181792-night-shift-remade.json) |
@@ -5312,7 +5304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Puppeteer | 138563 | [138563-nightmare-puppeteer.json](./138563-nightmare-puppeteer.json) |
 | Nightmare Pursuit | 313915 | [313915-nightmare-pursuit.json](./313915-nightmare-pursuit.json) |
 | Nightmare Puzzles: The Unknown | 351553 | [351553-nightmare-puzzles-the-unknown.json](./351553-nightmare-puzzles-the-unknown.json) |
-| Nightmare Raid: Blood Card Storm | 432337 | [432337-nightmare-raid-blood-card-storm.json](./432337-nightmare-raid-blood-card-storm.json) |
 | Nightmare Rally | 36540 | [36540-nightmare-rally.json](./36540-nightmare-rally.json) |
 | Nightmare Reaper | 117281 | [117281-nightmare-reaper.json](./117281-nightmare-reaper.json) |
 | Nightmare Reaper: Multiplayer Update | 369777 | [369777-nightmare-reaper-multiplayer-update.json](./369777-nightmare-reaper-multiplayer-update.json) |
@@ -8149,7 +8140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nothing Exists Outside of This House | 335590 | [335590-nothing-exists-outside-of-this-house.json](./335590-nothing-exists-outside-of-this-house.json) |
 | Nothing Goes Right: Bad Business | 412603 | [412603-nothing-goes-right-bad-business.json](./412603-nothing-goes-right-bad-business.json) |
 | Nothing Good Can Come Of This | 297161 | [297161-nothing-good-can-come-of-this.json](./297161-nothing-good-can-come-of-this.json) |
-| Nothing Here | 432477 | [432477-nothing-here.json](./432477-nothing-here.json) |
 | Nothing in Sight | 418873 | [418873-nothing-in-sight.json](./418873-nothing-in-sight.json) |
 | Nothing is Known: The Innocents | 364575 | [364575-nothing-is-known-the-innocents.json](./364575-nothing-is-known-the-innocents.json) |
 | Nothing Left: Give Up | 268278 | [268278-nothing-left-give-up.json](./268278-nothing-left-give-up.json) |
@@ -8654,7 +8644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Null | 245655 | [245655-null.json](./245655-null.json) |
 | Null | 279802 | [279802-null.json](./279802-null.json) |
 | Null | 401139 | [401139-null.json](./401139-null.json) |
-| Null | 432475 | [432475-null.json](./432475-null.json) |
 | Null & Peta -Invasion of the Queen Bug- | 127372 | [127372-null-and-peta-invasion-of-the-queen-bug.json](./127372-null-and-peta-invasion-of-the-queen-bug.json) |
 | Null Battles | 64585 | [64585-null-battles.json](./64585-null-battles.json) |
 | Null Bearing Redux | 309273 | [309273-null-bearing-redux.json](./309273-null-bearing-redux.json) |
