@@ -1081,6 +1081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Gravity Heroes | 417179 | [417179-zero-gravity-heroes.json](./417179-zero-gravity-heroes.json) |
 | Zero Gravity Pool | 81990 | [81990-zero-gravity-pool.json](./81990-zero-gravity-pool.json) |
 | Zero Grounds | 249073 | [249073-zero-grounds.json](./249073-zero-grounds.json) |
+| Zero Gumbit | 433477 | [433477-zero-gumbit.json](./433477-zero-gumbit.json) |
 | Zero Gunner | 10447 | [10447-zero-gunner.json](./10447-zero-gunner.json) |
 | Zero Gunner 2 | 21014 | [21014-zero-gunner-2.json](./21014-zero-gunner-2.json) |
 | Zero Hero | 287678 | [287678-zero-hero.json](./287678-zero-hero.json) |
