@@ -17494,6 +17494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Striker: Final Stage | 4550 | [4550-pro-striker-final-stage.json](./4550-pro-striker-final-stage.json) |
 | Pro Student G | 63427 | [63427-pro-student-g.json](./63427-pro-student-g.json) |
 | Pro Table Tennis VR | 159872 | [159872-pro-table-tennis-vr.json](./159872-pro-table-tennis-vr.json) |
+| Pro Tag | 433344 | [433344-pro-tag.json](./433344-pro-tag.json) |
 | Pro Tennis | 408660 | [408660-pro-tennis.json](./408660-pro-tennis.json) |
 | Pro Tennis | 421217 | [421217-pro-tennis.json](./421217-pro-tennis.json) |
 | Pro Tennis | 83704 | [83704-pro-tennis.json](./83704-pro-tennis.json) |
