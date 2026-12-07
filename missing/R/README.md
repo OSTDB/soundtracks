@@ -608,6 +608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rack and Slay | 245289 | [245289-rack-and-slay.json](./245289-rack-and-slay.json) |
 | Rack Attack! | 342613 | [342613-rack-attack.json](./342613-rack-attack.json) |
 | Rack N Ruin | 12216 | [12216-rack-n-ruin.json](./12216-rack-n-ruin.json) |
+| Rack Room: Billiards Management Simulation | 433485 | [433485-rack-room-billiards-management-simulation.json](./433485-rack-room-billiards-management-simulation.json) |
 | Rack-Up | 110189 | [110189-rack-up.json](./110189-rack-up.json) |
 | Racket Attack | 48214 | [48214-racket-attack.json](./48214-racket-attack.json) |
 | Racket Club | 251558 | [251558-racket-club.json](./251558-racket-club.json) |
@@ -3041,6 +3042,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re:Award | 171460 | [171460-re-award.json](./171460-re-award.json) |
 | Re:Award - More Corridor 1 | 191074 | [191074-re-award-more-corridor-1.json](./191074-re-award-more-corridor-1.json) |
 | Re:Bf | 193405 | [193405-re-bf.json](./193405-re-bf.json) |
+| Re:Bf Gaiden | 433519 | [433519-re-bf-gaiden.json](./433519-re-bf-gaiden.json) |
 | Re:birth Colony -Lost Azurite- | 60049 | [60049-re-birth-colony-lost-azurite.json](./60049-re-birth-colony-lost-azurite.json) |
 | Re:Birth Online | 133728 | [133728-re-birth-online.json](./133728-re-birth-online.json) |
 | Re:Birthday Song - Koi wo Utau Shinigami | 54920 | [54920-re-birthday-song-koi-wo-utau-shinigami.json](./54920-re-birthday-song-koi-wo-utau-shinigami.json) |
@@ -5667,6 +5669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | REM-9: The Yume Nikki Randomizer | 229704 | [229704-rem-9-the-yume-nikki-randomizer.json](./229704-rem-9-the-yume-nikki-randomizer.json) |
 | Rem: The Dreamer | 368653 | [368653-rem-the-dreamer.json](./368653-rem-the-dreamer.json) |
 | Rema the Truth | 111887 | [111887-rema-the-truth.json](./111887-rema-the-truth.json) |
+| Remache | 433483 | [433483-remache.json](./433483-remache.json) |
 | Remagotchi | 401300 | [401300-remagotchi.json](./401300-remagotchi.json) |
 | Remain | 30054 | [30054-remain.json](./30054-remain.json) |
 | Remain | 347979 | [347979-remain.json](./347979-remain.json) |
@@ -12971,6 +12974,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rotor Rescue Choplifter | 413851 | [413851-rotor-rescue-choplifter.json](./413851-rotor-rescue-choplifter.json) |
 | Rotor Rush | 77805 | [77805-rotor-rush.json](./77805-rotor-rush.json) |
 | Rotorize | 92084 | [92084-rotorize.json](./92084-rotorize.json) |
+| ROTORORA Drone Racing | 433503 | [433503-rotorora-drone-racing.json](./433503-rotorora-drone-racing.json) |
 | RotorScape | 311495 | [311495-rotorscape.json](./311495-rotorscape.json) |
 | Rotorsim: Helicopter Simulator | 348878 | [348878-rotorsim-helicopter-simulator.json](./348878-rotorsim-helicopter-simulator.json) |
 | Rotosaurus Adventure | 306285 | [306285-rotosaurus-adventure.json](./306285-rotosaurus-adventure.json) |
