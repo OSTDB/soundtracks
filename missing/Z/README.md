@@ -1399,7 +1399,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ziggy | 157325 | [157325-ziggy.json](./157325-ziggy.json) |
 | Ziggy | 251302 | [251302-ziggy.json](./251302-ziggy.json) |
 | Ziggy | 253461 | [253461-ziggy.json](./253461-ziggy.json) |
-| Ziggy in a Balloon | 432803 | [432803-ziggy-in-a-balloon.json](./432803-ziggy-in-a-balloon.json) |
 | Ziggy Kids Racing | 246971 | [246971-ziggy-kids-racing.json](./246971-ziggy-kids-racing.json) |
 | Ziggy Putts | 58188 | [58188-ziggy-putts.json](./58188-ziggy-putts.json) |
 | Ziggy Road | 235136 | [235136-ziggy-road.json](./235136-ziggy-road.json) |
