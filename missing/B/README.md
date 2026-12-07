@@ -212,7 +212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babette | 318874 | [318874-babette.json](./318874-babette.json) |
 | Babies Dream of Dead Worlds | 279742 | [279742-babies-dream-of-dead-worlds.json](./279742-babies-dream-of-dead-worlds.json) |
 | Babies vs. Monsters | 304174 | [304174-babies-vs-monsters.json](./304174-babies-vs-monsters.json) |
-| Babitonga: Puzzle Attack | 432318 | [432318-babitonga-puzzle-attack.json](./432318-babitonga-puzzle-attack.json) |
 | Babka | 343254 | [343254-babka.json](./343254-babka.json) |
 | Babka-Terror | 432032 | [432032-babka-terror.json](./432032-babka-terror.json) |
 | Babo & Luda Adventure | 421215 | [421215-babo-and-luda-adventure.json](./421215-babo-and-luda-adventure.json) |
@@ -512,7 +511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Back to the Scene | 369609 | [369609-back-to-the-scene.json](./369609-back-to-the-scene.json) |
 | Back to the Village | 395244 | [395244-back-to-the-village.json](./395244-back-to-the-village.json) |
 | Back to the War | 355225 | [355225-back-to-the-war.json](./355225-back-to-the-war.json) |
-| Back to Work | 432308 | [432308-back-to-work.json](./432308-back-to-work.json) |
 | Back Together | 425448 | [425448-back-together.json](./425448-back-together.json) |
 | Back Track | 49165 | [49165-back-track.json](./49165-back-track.json) |
 | Back Wars | 105726 | [105726-back-wars.json](./105726-back-wars.json) |
@@ -5447,7 +5445,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Be-Bop High School: Koukousei Gokuraku Densetsu | 48546 | [48546-be-bop-high-school-koukousei-gokuraku-densetsu.json](./48546-be-bop-high-school-koukousei-gokuraku-densetsu.json) |
 | Be-Yond: Kurodaishou ni Mirareteru | 256643 | [256643-be-yond-kurodaishou-ni-mirareteru.json](./256643-be-yond-kurodaishou-ni-mirareteru.json) |
 | Be: Twin | 155712 | [155712-be-twin.json](./155712-be-twin.json) |
-| BE@RBRICK Heroes | 432284 | [432284-be-rbrick-heroes.json](./432284-be-rbrick-heroes.json) |
 | Be4-Ver-1 | 364363 | [364363-be4-ver-1.json](./364363-be4-ver-1.json) |
 | Beach anime day | 130238 | [130238-beach-anime-day.json](./130238-beach-anime-day.json) |
 | Beach Badminton | 241710 | [241710-beach-badminton.json](./241710-beach-badminton.json) |
@@ -6939,7 +6936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Before You Disappear | 395971 | [395971-before-you-disappear.json](./395971-before-you-disappear.json) |
 | Before You Forget | 261447 | [261447-before-you-forget.json](./261447-before-you-forget.json) |
 | Before You Get Trapped in the Black Lilies. | 361948 | [361948-before-you-get-trapped-in-the-black-lilies.json](./361948-before-you-get-trapped-in-the-black-lilies.json) |
-| Before You Melt | 432240 | [432240-before-you-melt.json](./432240-before-you-melt.json) |
 | Before Your Eyes | 305472 | [305472-before-your-eyes.json](./305472-before-your-eyes.json) |
 | BeforeDisaster | 368224 | [368224-beforedisaster.json](./368224-beforedisaster.json) |
 | Befriended Curse | 314321 | [314321-befriended-curse.json](./314321-befriended-curse.json) |
@@ -9949,7 +9945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bit Reverse | 256665 | [256665-bit-reverse.json](./256665-bit-reverse.json) |
 | Bit Shifter | 34699 | [34699-bit-shifter.json](./34699-bit-shifter.json) |
 | Bit Siege | 60679 | [60679-bit-siege.json](./60679-bit-siege.json) |
-| Bit Souls: Demastered | 432236 | [432236-bit-souls-demastered.json](./432236-bit-souls-demastered.json) |
 | Bit Storm VR: First Loop | 74192 | [74192-bit-storm-vr-first-loop.json](./74192-bit-storm-vr-first-loop.json) |
 | Bit Sword | 190032 | [190032-bit-sword.json](./190032-bit-sword.json) |
 | Bit the Apple, So What? | 249069 | [249069-bit-the-apple-so-what.json](./249069-bit-the-apple-so-what.json) |
@@ -13665,7 +13660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Board | 204894 | [204894-board.json](./204894-board.json) |
 | Board 2 Death | 175484 | [175484-board-2-death.json](./175484-board-2-death.json) |
 | Board Battlefield | 83186 | [83186-board-battlefield.json](./83186-board-battlefield.json) |
-| Board Capitalism | 432250 | [432250-board-capitalism.json](./432250-board-capitalism.json) |
 | Board Defenders | 31648 | [31648-board-defenders.json](./31648-board-defenders.json) |
 | Board Fight | 169314 | [169314-board-fight.json](./169314-board-fight.json) |
 | Board Forge | 400645 | [400645-board-forge.json](./400645-board-forge.json) |
@@ -17251,7 +17245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brazil Fencing Club VR | 275100 | [275100-brazil-fencing-club-vr.json](./275100-brazil-fencing-club-vr.json) |
 | Brazilian Adventure | 81710 | [81710-brazilian-adventure.json](./81710-brazilian-adventure.json) |
 | Brazilian Drug Dealer 3: I Opened a Portal to Hell in the Favela Trying To Revive Mit Aia I Need to Close It | 317175 | [317175-brazilian-drug-dealer-3-i-opened-a-portal-to-hell-in-the-favela-trying-to-revive-mit-aia-i-need-to-close-it.json](./317175-brazilian-drug-dealer-3-i-opened-a-portal-to-hell-in-the-favela-trying-to-revive-mit-aia-i-need-to-close-it.json) |
-| Brazilian Drug Dealer Zero: I Stole the Golden Golly Jetpack From the Drug Lord and Now All the Thugs Wanna Kill Me | 432233 | [432233-brazilian-drug-dealer-zero-i-stole-the-golden-golly-jetpack-from-the-drug-lord-and-now-all-the-thugs-wanna-kill-me.json](./432233-brazilian-drug-dealer-zero-i-stole-the-golden-golly-jetpack-from-the-drug-lord-and-now-all-the-thugs-wanna-kill-me.json) |
 | Brazilian Root | 93709 | [93709-brazilian-root.json](./93709-brazilian-root.json) |
 | Brazilian Street Food Simulator | 215482 | [215482-brazilian-street-food-simulator.json](./215482-brazilian-street-food-simulator.json) |
 | BrazSonic 20XX | 265039 | [265039-brazsonic-20xx.json](./265039-brazsonic-20xx.json) |
@@ -19805,7 +19798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bullet Audyssey | 320253 | [320253-bullet-audyssey.json](./320253-bullet-audyssey.json) |
 | Bullet Ball | 182170 | [182170-bullet-ball.json](./182170-bullet-ball.json) |
 | Bullet Ballet | 348186 | [348186-bullet-ballet.json](./348186-bullet-ballet.json) |
-| Bullet Banshee | 432175 | [432175-bullet-banshee.json](./432175-bullet-banshee.json) |
 | Bullet Barrage Basketball | 417367 | [417367-bullet-barrage-basketball.json](./417367-bullet-barrage-basketball.json) |
 | Bullet Bash | 205246 | [205246-bullet-bash.json](./205246-bullet-bash.json) |
 | Bullet Battle | 174721 | [174721-bullet-battle.json](./174721-bullet-battle.json) |
@@ -20797,7 +20789,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bus Driving Simulator 24: City Roads - School Bus | 284960 | [284960-bus-driving-simulator-24-city-roads-school-bus.json](./284960-bus-driving-simulator-24-city-roads-school-bus.json) |
 | Bus Driving Simulator: EVO | 315928 | [315928-bus-driving-simulator-evo.json](./315928-bus-driving-simulator-evo.json) |
 | Bus Escape: Traffic Jam | 357384 | [357384-bus-escape-traffic-jam.json](./357384-bus-escape-traffic-jam.json) |
-| Bus Fever Party: The Original | 432269 | [432269-bus-fever-party-the-original.json](./432269-bus-fever-party-the-original.json) |
 | Bus Fix 2019 | 120179 | [120179-bus-fix-2019.json](./120179-bus-fix-2019.json) |
 | Bus Flipper Simulator | 326464 | [326464-bus-flipper-simulator.json](./326464-bus-flipper-simulator.json) |
 | Bus Manager 26 | 396948 | [396948-bus-manager-26.json](./396948-bus-manager-26.json) |
@@ -21043,7 +21034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Busy Streets | 324269 | [324269-busy-streets.json](./324269-busy-streets.json) |
 | Busy Sweets Factory | 44499 | [44499-busy-sweets-factory.json](./44499-busy-sweets-factory.json) |
 | Busy With Holes | 365561 | [365561-busy-with-holes.json](./365561-busy-with-holes.json) |
-| But in Briefs | 432245 | [432245-but-in-briefs.json](./432245-but-in-briefs.json) |
 | But That Was [Yesterday] | 203353 | [203353-but-that-was-yesterday.json](./203353-but-that-was-yesterday.json) |
 | But to Paint a Universe | 36080 | [36080-but-to-paint-a-universe.json](./36080-but-to-paint-a-universe.json) |
 | But to Paint a Universe Deluxe | 52698 | [52698-but-to-paint-a-universe-deluxe.json](./52698-but-to-paint-a-universe-deluxe.json) |
