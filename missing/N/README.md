@@ -3459,6 +3459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Never Give Up | 81183 | [81183-never-give-up.json](./81183-never-give-up.json) |
 | Never Gives Up Her Dead | 290350 | [290350-never-gives-up-her-dead.json](./290350-never-gives-up-her-dead.json) |
 | Never Go Home | 120880 | [120880-never-go-home.json](./120880-never-go-home.json) |
+| Never Go to a Party at Midnight | 433175 | [433175-never-go-to-a-party-at-midnight.json](./433175-never-go-to-a-party-at-midnight.json) |
 | Never Going Home | 142299 | [142299-never-going-home.json](./142299-never-going-home.json) |
 | Never Gone | 110211 | [110211-never-gone.json](./110211-never-gone.json) |
 | Never Grave: The Witch and the Curse | 250291 | [250291-never-grave-the-witch-and-the-curse.json](./250291-never-grave-the-witch-and-the-curse.json) |
