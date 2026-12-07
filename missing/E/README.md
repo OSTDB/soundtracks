@@ -2399,7 +2399,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ele-Mental | 149082 | [149082-ele-mental.json](./149082-ele-mental.json) |
 | Elea | 17469 | [17469-elea.json](./17469-elea.json) |
 | Elea Eluanda: Das verschwundene Tröstereulenbuch | 364822 | [364822-elea-eluanda-das-verschwundene-trostereulenbuch.json](./364822-elea-eluanda-das-verschwundene-trostereulenbuch.json) |
-| Elea: Deluxe Edition | 432516 | [432516-elea-deluxe-edition.json](./432516-elea-deluxe-edition.json) |
 | Eleanor | 381290 | [381290-eleanor.json](./381290-eleanor.json) |
 | Eleanor 3 | 286502 | [286502-eleanor-3.json](./286502-eleanor-3.json) |
 | Eleanor in Miami | 369772 | [369772-eleanor-in-miami.json](./369772-eleanor-in-miami.json) |
