@@ -3724,6 +3724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emojis Battle | 346863 | [346863-emojis-battle.json](./346863-emojis-battle.json) |
 | Emojis vs. Zombies | 425017 | [425017-emojis-vs-zombies.json](./425017-emojis-vs-zombies.json) |
 | EmojiShooter | 337878 | [337878-emojishooter.json](./337878-emojishooter.json) |
+| Emojix | 433533 | [433533-emojix.json](./433533-emojix.json) |
 | Emojly: Emoji Logic Puzzles | 232120 | [232120-emojly-emoji-logic-puzzles.json](./232120-emojly-emoji-logic-puzzles.json) |
 | Emokunai Kiss | 214344 | [214344-emokunai-kiss.json](./214344-emokunai-kiss.json) |
 | Emolga and the Mail Trials | 340959 | [340959-emolga-and-the-mail-trials.json](./340959-emolga-and-the-mail-trials.json) |
