@@ -1861,7 +1861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necromage | 305706 | [305706-necromage.json](./305706-necromage.json) |
 | Necromance | 347935 | [347935-necromance.json](./347935-necromance.json) |
 | Necromance-chan | 151791 | [151791-necromance-chan.json](./151791-necromance-chan.json) |
-| Necromanceers | 432769 | [432769-necromanceers.json](./432769-necromanceers.json) |
 | Necromancer | 145147 | [145147-necromancer.json](./145147-necromancer.json) |
 | Necromancer | 18661 | [18661-necromancer.json](./18661-necromancer.json) |
 | Necromancer | 313953 | [313953-necromancer.json](./313953-necromancer.json) |
@@ -1931,7 +1930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necros no Yousai | 332213 | [332213-necros-no-yousai.json](./332213-necros-no-yousai.json) |
 | Necroscope | 58889 | [58889-necroscope.json](./58889-necroscope.json) |
 | Necrosis: Dawn of Dread | 330038 | [330038-necrosis-dawn-of-dread.json](./330038-necrosis-dawn-of-dread.json) |
-| Necrosis: Last Dispatch | 432666 | [432666-necrosis-last-dispatch.json](./432666-necrosis-last-dispatch.json) |
 | Necrosis: Reconfigurated | 138551 | [138551-necrosis-reconfigurated.json](./138551-necrosis-reconfigurated.json) |
 | Necroslayer | 265818 | [265818-necroslayer.json](./265818-necroslayer.json) |
 | Necrosmith | 204262 | [204262-necrosmith.json](./204262-necrosmith.json) |
@@ -3027,7 +3025,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neospace | 230945 | [230945-neospace.json](./230945-neospace.json) |
 | Neosphere of the Deep-Blue Sky: Legacy | 410694 | [410694-neosphere-of-the-deep-blue-sky-legacy.json](./410694-neosphere-of-the-deep-blue-sky-legacy.json) |
 | NeoSprint | 295286 | [295286-neosprint.json](./295286-neosprint.json) |
-| Neostalker | 432802 | [432802-neostalker.json](./432802-neostalker.json) |
 | NeoSticks | 97086 | [97086-neosticks.json](./97086-neosticks.json) |
 | Neotag League | 215629 | [215629-neotag-league.json](./215629-neotag-league.json) |
 | Neoteria | 61111 | [61111-neoteria.json](./61111-neoteria.json) |
@@ -5567,7 +5564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Niko | 410351 | [410351-niko.json](./410351-niko.json) |
 | Niko and the Cubic Curse | 169339 | [169339-niko-and-the-cubic-curse.json](./169339-niko-and-the-cubic-curse.json) |
 | Niko Niko Pun | 42057 | [42057-niko-niko-pun.json](./42057-niko-niko-pun.json) |
-| Niko: Catch the Bug! | 432808 | [432808-niko-catch-the-bug.json](./432808-niko-catch-the-bug.json) |
 | Niko: Through the Dream | 17323 | [17323-niko-through-the-dream.json](./17323-niko-through-the-dream.json) |
 | Nikoderiko: The Magical World | 305108 | [305108-nikoderiko-the-magical-world.json](./305108-nikoderiko-the-magical-world.json) |
 | Nikoderiko: The Magical World - Director’s Cut | 340988 | [340988-nikoderiko-the-magical-world-director-s-cut.json](./340988-nikoderiko-the-magical-world-director-s-cut.json) |
