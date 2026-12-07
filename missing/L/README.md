@@ -98,6 +98,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | L'Île Archéo | 285119 | [285119-lile-archeo.json](./285119-lile-archeo.json) |
 | L'Impiccato in Italiano | 96042 | [96042-limpiccato-in-italiano.json](./96042-limpiccato-in-italiano.json) |
 | L'intrépide: Le Futur de L'imparfait | 145320 | [145320-lintrepide-le-futur-de-limparfait.json](./145320-lintrepide-le-futur-de-limparfait.json) |
+| L'Isola dei Famosi | 433306 | [433306-lisola-dei-famosi.json](./433306-lisola-dei-famosi.json) |
 | L'Odyssée Sibérienne: Le Rêve Utile de Nicolas Vanier | 321859 | [321859-lodyssee-siberienne-le-reve-utile-de-nicolas-vanier.json](./321859-lodyssee-siberienne-le-reve-utile-de-nicolas-vanier.json) |
 | L'Oeil de Set | 378734 | [378734-loeil-de-set.json](./378734-loeil-de-set.json) |
 | L'Onza the Bounty Hunter | 159908 | [159908-lonza-the-bounty-hunter.json](./159908-lonza-the-bounty-hunter.json) |
@@ -9103,6 +9104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Los Reinos de Aethermoor | 396577 | [396577-los-reinos-de-aethermoor.json](./396577-los-reinos-de-aethermoor.json) |
 | Los Rostros del Bosque | 241258 | [241258-los-rostros-del-bosque.json](./241258-los-rostros-del-bosque.json) |
 | Los Secretos de Altura | 323849 | [323849-los-secretos-de-altura.json](./323849-los-secretos-de-altura.json) |
+| Los Soles Rotos | 433331 | [433331-los-soles-rotos.json](./433331-los-soles-rotos.json) |
 | Los Templos Sagrados | 93266 | [93266-los-templos-sagrados.json](./93266-los-templos-sagrados.json) |
 | Lose 95 | 201112 | [201112-lose-95.json](./201112-lose-95.json) |
 | Lose Control | 178632 | [178632-lose-control.json](./178632-lose-control.json) |
