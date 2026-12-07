@@ -21439,7 +21439,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Them Cats | 428408 | [428408-sort-them-cats.json](./428408-sort-them-cats.json) |
 | Sort Them Dogs | 426756 | [426756-sort-them-dogs.json](./426756-sort-them-dogs.json) |
 | Sort Them Ducks | 412357 | [412357-sort-them-ducks.json](./412357-sort-them-ducks.json) |
-| Sort Them Fish | 432927 | [432927-sort-them-fish.json](./432927-sort-them-fish.json) |
 | Sort Tiles | 364023 | [364023-sort-tiles.json](./364023-sort-tiles.json) |
 | Sort Till You Sleep | 428930 | [428930-sort-till-you-sleep.json](./428930-sort-till-you-sleep.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
@@ -26943,7 +26942,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spyro the Dragon 8 | 253357 | [253357-spyro-the-dragon-8.json](./253357-spyro-the-dragon-8.json) |
 | Spyro the Dragon: Cavern Escape | 350059 | [350059-spyro-the-dragon-cavern-escape.json](./350059-spyro-the-dragon-cavern-escape.json) |
 | Spyro the Dragon: Grim Garden | 413941 | [413941-spyro-the-dragon-grim-garden.json](./413941-spyro-the-dragon-grim-garden.json) |
-| Spyro the Dragon: Spyroids | 432934 | [432934-spyro-the-dragon-spyroids.json](./432934-spyro-the-dragon-spyroids.json) |
 | Spyro the Dragon: Wings of Fury | 61505 | [61505-spyro-the-dragon-wings-of-fury.json](./61505-spyro-the-dragon-wings-of-fury.json) |
 | Spyro: A Hero's Tail | 1580 | [1580-spyro-a-heros-tail.json](./1580-spyro-a-heros-tail.json) |
 | Spyro: A Realm Beyond | 405090 | [405090-spyro-a-realm-beyond.json](./405090-spyro-a-realm-beyond.json) |
