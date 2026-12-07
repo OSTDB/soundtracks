@@ -1555,6 +1555,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baldr Sky | 127153 | [127153-baldr-sky.json](./127153-baldr-sky.json) |
 | Baldr Sky "Zero" | 54941 | [54941-baldr-sky-zero.json](./54941-baldr-sky-zero.json) |
 | Baldr Sky "Zero" Extreme | 182150 | [182150-baldr-sky-zero-extreme.json](./182150-baldr-sky-zero-extreme.json) |
+| Baldr Sky Dive1: Lost Memory | 433576 | [433576-baldr-sky-dive1-lost-memory.json](./433576-baldr-sky-dive1-lost-memory.json) |
 | Baldr Sky Dive2: Recordare | 396298 | [396298-baldr-sky-dive2-recordare.json](./396298-baldr-sky-dive2-recordare.json) |
 | Baldr Sky DiveX "Dream World" | 56027 | [56027-baldr-sky-divex-dream-world.json](./56027-baldr-sky-divex-dream-world.json) |
 | Baldr Sky: Zero 2 | 54744 | [54744-baldr-sky-zero-2.json](./54744-baldr-sky-zero-2.json) |
@@ -20192,6 +20193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunker Life | 220870 | [220870-bunker-life.json](./220870-bunker-life.json) |
 | Bunker of Barzai | 271460 | [271460-bunker-of-barzai.json](./271460-bunker-of-barzai.json) |
 | Bunker Protection | 281973 | [281973-bunker-protection.json](./281973-bunker-protection.json) |
+| Bunker Rats | 433590 | [433590-bunker-rats.json](./433590-bunker-rats.json) |
 | Bunker Renovator | 216649 | [216649-bunker-renovator.json](./216649-bunker-renovator.json) |
 | Bunker Survival | 176098 | [176098-bunker-survival.json](./176098-bunker-survival.json) |
 | Bunker Theory | 180367 | [180367-bunker-theory.json](./180367-bunker-theory.json) |
