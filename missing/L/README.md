@@ -2580,6 +2580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | League Star | 100870 | [100870-league-star.json](./100870-league-star.json) |
 | League TD | 261746 | [261746-league-td.json](./261746-league-td.json) |
 | Leak | 235532 | [235532-leak.json](./235532-leak.json) |
+| Leak | 433577 | [433577-leak.json](./433577-leak.json) |
 | Leak Elite | 136385 | [136385-leak-elite.json](./136385-leak-elite.json) |
 | Leak or Die! | 176391 | [176391-leak-or-die.json](./176391-leak-or-die.json) |
 | Leaks In Space | 369563 | [369563-leaks-in-space.json](./369563-leaks-in-space.json) |
@@ -11157,6 +11158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
 | Lumenfall | 424259 | [424259-lumenfall.json](./424259-lumenfall.json) |
 | Lumenfall | 428572 | [428572-lumenfall.json](./428572-lumenfall.json) |
+| Lumenia: Malakor's Void | 433584 | [433584-lumenia-malakors-void.json](./433584-lumenia-malakors-void.json) |
 | Lumenile: Found Footage | 274313 | [274313-lumenile-found-footage.json](./274313-lumenile-found-footage.json) |
 | LumenTale: Memories of Trey | 231484 | [231484-lumentale-memories-of-trey.json](./231484-lumentale-memories-of-trey.json) |
 | Lumenvale | 429895 | [429895-lumenvale.json](./429895-lumenvale.json) |
@@ -11363,6 +11365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Drifter | 333701 | [333701-lunar-drifter.json](./333701-lunar-drifter.json) |
 | Lunar Echoes | 332875 | [332875-lunar-echoes.json](./332875-lunar-echoes.json) |
 | Lunar Eclipse | 305691 | [305691-lunar-eclipse.json](./305691-lunar-eclipse.json) |
+| Lunar Eclipse: Vol. 0 | 433620 | [433620-lunar-eclipse-vol-0.json](./433620-lunar-eclipse-vol-0.json) |
 | Lunar Elixer | 337339 | [337339-lunar-elixer.json](./337339-lunar-elixer.json) |
 | Lunar Escape | 178642 | [178642-lunar-escape.json](./178642-lunar-escape.json) |
 | Lunar Explorer | 28715 | [28715-lunar-explorer.json](./28715-lunar-explorer.json) |
