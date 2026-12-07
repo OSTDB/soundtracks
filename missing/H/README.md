@@ -4225,6 +4225,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heatwave | 145752 | [145752-heatwave.json](./145752-heatwave.json) |
 | Heatwave | 169894 | [169894-heatwave.json](./169894-heatwave.json) |
 | HeatWave | 137366 | [137366-heatwave.json](./137366-heatwave.json) |
+| Heatwave Elegy | 433518 | [433518-heatwave-elegy.json](./433518-heatwave-elegy.json) |
 | Heave Ho | 116685 | [116685-heave-ho.json](./116685-heave-ho.json) |
 | Heave Ho + Heave Ho 2 Bundle | 412952 | [412952-heave-ho-heave-ho-2-bundle.json](./412952-heave-ho-heave-ho-2-bundle.json) |
 | Heave Ho 2 | 393563 | [393563-heave-ho-2.json](./393563-heave-ho-2.json) |
