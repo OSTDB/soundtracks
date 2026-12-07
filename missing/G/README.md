@@ -928,7 +928,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy | 24000 | [24000-galaxy.json](./24000-galaxy.json) |
 | Galaxy | 381043 | [381043-galaxy.json](./381043-galaxy.json) |
 | Galaxy 5000 | 48120 | [48120-galaxy-5000.json](./48120-galaxy-5000.json) |
-| Galaxy Adventures 3D | 432786 | [432786-galaxy-adventures-3d.json](./432786-galaxy-adventures-3d.json) |
 | Galaxy Angel | 70414 | [70414-galaxy-angel.json](./70414-galaxy-angel.json) |
 | Galaxy Angel Ex | 203462 | [203462-galaxy-angel-ex.json](./203462-galaxy-angel-ex.json) |
 | Galaxy Angel Game Boy Advance: Moridakusan Tenshi no Full Course Okawari Jiyuu | 49562 | [49562-galaxy-angel-game-boy-advance-moridakusan-tenshi-no-full-course-okawari-jiyuu.json](./49562-galaxy-angel-game-boy-advance-moridakusan-tenshi-no-full-course-okawari-jiyuu.json) |
@@ -2094,7 +2093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Circuit | 185006 | [185006-garden-circuit.json](./185006-garden-circuit.json) |
 | Garden City | 151118 | [151118-garden-city.json](./151118-garden-city.json) |
 | Garden City Bundle | 295257 | [295257-garden-city-bundle.json](./295257-garden-city-bundle.json) |
-| Garden Cleaner: Cozy Grass Simulator | 432812 | [432812-garden-cleaner-cozy-grass-simulator.json](./432812-garden-cleaner-cozy-grass-simulator.json) |
 | Garden Cleanup Simulator | 407366 | [407366-garden-cleanup-simulator.json](./407366-garden-cleanup-simulator.json) |
 | Garden Defense | 53086 | [53086-garden-defense.json](./53086-garden-defense.json) |
 | Garden Designer Simulator | 404529 | [404529-garden-designer-simulator.json](./404529-garden-designer-simulator.json) |
@@ -5473,7 +5471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gladiator's Glory: Salvation | 170651 | [170651-gladiators-glory-salvation.json](./170651-gladiators-glory-salvation.json) |
 | Gladiatorerna | 400040 | [400040-gladiatorerna.json](./400040-gladiatorerna.json) |
 | Gladiatori | 188893 | [188893-gladiatori.json](./188893-gladiatori.json) |
-| Gladiatoria | 432893 | [432893-gladiatoria.json](./432893-gladiatoria.json) |
 | Gladiatorial Conquest: Battle Arena of Legends | 283266 | [283266-gladiatorial-conquest-battle-arena-of-legends.json](./283266-gladiatorial-conquest-battle-arena-of-legends.json) |
 | Gladiators | 418479 | [418479-gladiators.json](./418479-gladiators.json) |
 | Gladiators and Glory | 226567 | [226567-gladiators-and-glory.json](./226567-gladiators-and-glory.json) |
@@ -6721,7 +6718,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Keeper | 23558 | [23558-goblin-keeper.json](./23558-goblin-keeper.json) |
 | Goblin Lands | 367736 | [367736-goblin-lands.json](./367736-goblin-lands.json) |
 | Goblin Museum | 404346 | [404346-goblin-museum.json](./404346-goblin-museum.json) |
-| Goblin Must Clean | 432631 | [432631-goblin-must-clean.json](./432631-goblin-must-clean.json) |
 | Goblin Party | 237199 | [237199-goblin-party.json](./237199-goblin-party.json) |
 | Goblin Pass | 304547 | [304547-goblin-pass.json](./304547-goblin-pass.json) |
 | Goblin Path | 382446 | [382446-goblin-path.json](./382446-goblin-path.json) |
@@ -7383,6 +7379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Miner Joe | 94580 | [94580-gold-miner-joe.json](./94580-gold-miner-joe.json) |
 | Gold Miner World Tour | 373899 | [373899-gold-miner-world-tour.json](./373899-gold-miner-world-tour.json) |
 | Gold Miner: Classic Edition | 360579 | [360579-gold-miner-classic-edition.json](./360579-gold-miner-classic-edition.json) |
+| Gold Miner: Party Rush | 432598 | [432598-gold-miner-party-rush.json](./432598-gold-miner-party-rush.json) |
 | Gold Miner: Return to Glory | 384298 | [384298-gold-miner-return-to-glory.json](./384298-gold-miner-return-to-glory.json) |
 | Gold Miner: Special Edition | 194799 | [194799-gold-miner-special-edition.json](./194799-gold-miner-special-edition.json) |
 | Gold Miner: Vegas | 188566 | [188566-gold-miner-vegas.json](./188566-gold-miner-vegas.json) |
@@ -8020,6 +8017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Good Bear | 219803 | [219803-good-bear.json](./219803-good-bear.json) |
 | Good Bones | 196973 | [196973-good-bones.json](./196973-good-bones.json) |
 | Good Boy | 229329 | [229329-good-boy.json](./229329-good-boy.json) |
+| Good Boy | 432573 | [432573-good-boy.json](./432573-good-boy.json) |
 | Good Boy 2 | 229330 | [229330-good-boy-2.json](./229330-good-boy-2.json) |
 | Good Boy Simulator | 323424 | [323424-good-boy-simulator.json](./323424-good-boy-simulator.json) |
 | Good Boy The Long Night | 356888 | [356888-good-boy-the-long-night.json](./356888-good-boy-the-long-night.json) |
@@ -9164,7 +9162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Slam Tennis 2 | 7002 | [7002-grand-slam-tennis-2.json](./7002-grand-slam-tennis-2.json) |
 | Grand Slam Turkey Hunt | 46951 | [46951-grand-slam-turkey-hunt.json](./46951-grand-slam-turkey-hunt.json) |
 | Grand Soul Saga | 292629 | [292629-grand-soul-saga.json](./292629-grand-soul-saga.json) |
-| Grand Spectacle: Tidy up Together | 432920 | [432920-grand-spectacle-tidy-up-together.json](./432920-grand-spectacle-tidy-up-together.json) |
 | Grand Sphere | 59177 | [59177-grand-sphere.json](./59177-grand-sphere.json) |
 | Grand Story | 182554 | [182554-grand-story.json](./182554-grand-story.json) |
 | Grand Strategy | 110940 | [110940-grand-strategy.json](./110940-grand-strategy.json) |
@@ -9562,7 +9559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave | 62500 | [62500-grave.json](./62500-grave.json) |
 | Grave | 7411 | [7411-grave.json](./7411-grave.json) |
 | Grave Apologies | 137137 | [137137-grave-apologies.json](./137137-grave-apologies.json) |
-| Grave Bros | 432662 | [432662-grave-bros.json](./432662-grave-bros.json) |
 | Grave Complex | 148087 | [148087-grave-complex.json](./148087-grave-complex.json) |
 | Grave Danger | 26585 | [26585-grave-danger.json](./26585-grave-danger.json) |
 | Grave Danger: Ultimate Edition | 84531 | [84531-grave-danger-ultimate-edition.json](./84531-grave-danger-ultimate-edition.json) |
@@ -10676,7 +10672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
 | Gridiron Fight | 39731 | [39731-gridiron-fight.json](./39731-gridiron-fight.json) |
 | Gridiron Football League | 416118 | [416118-gridiron-football-league.json](./416118-gridiron-football-league.json) |
-| Gridiron Gore | 432712 | [432712-gridiron-gore.json](./432712-gridiron-gore.json) |
 | Gridiron Masters '98 | 401535 | [401535-gridiron-masters-98.json](./401535-gridiron-masters-98.json) |
 | Gridiron Thunder | 51171 | [51171-gridiron-thunder.json](./51171-gridiron-thunder.json) |
 | Gridiron! | 137091 | [137091-gridiron.json](./137091-gridiron.json) |
@@ -11434,7 +11429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Groundhog Life | 183241 | [183241-groundhog-life.json](./183241-groundhog-life.json) |
 | GroundInFlames | 431617 | [431617-groundinflames.json](./431617-groundinflames.json) |
 | Groundless | 105455 | [105455-groundless.json](./105455-groundless.json) |
-| Groundmend: Last Bot on Earth | 432674 | [432674-groundmend-last-bot-on-earth.json](./432674-groundmend-last-bot-on-earth.json) |
 | Grounds of Glory | 114873 | [114873-grounds-of-glory.json](./114873-grounds-of-glory.json) |
 | Groundskeeper | 183402 | [183402-groundskeeper.json](./183402-groundskeeper.json) |
 | Groundskeeper | 399329 | [399329-groundskeeper.json](./399329-groundskeeper.json) |
