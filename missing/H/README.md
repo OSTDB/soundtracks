@@ -11339,7 +11339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hook | 8704 | [8704-hook.json](./8704-hook.json) |
 | Hook & Go | 213776 | [213776-hook-and-go.json](./213776-hook-and-go.json) |
 | Hook & Kaiju | 266729 | [266729-hook-and-kaiju.json](./266729-hook-and-kaiju.json) |
-| Hook & Loot | 432928 | [432928-hook-and-loot.json](./432928-hook-and-loot.json) |
 | Hook & Roll | 401738 | [401738-hook-and-roll.json](./401738-hook-and-roll.json) |
 | Hook 2 | 192626 | [192626-hook-2.json](./192626-hook-2.json) |
 | Hook Adventure | 260438 | [260438-hook-adventure.json](./260438-hook-adventure.json) |
