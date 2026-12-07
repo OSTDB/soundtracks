@@ -186,6 +186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cabin of Shadows: Dueling Impostors | 258391 | [258391-cabin-of-shadows-dueling-impostors.json](./258391-cabin-of-shadows-dueling-impostors.json) |
 | Cabin of Souls | 254002 | [254002-cabin-of-souls.json](./254002-cabin-of-souls.json) |
 | Cabin Rush | 248004 | [248004-cabin-rush.json](./248004-cabin-rush.json) |
+| Cabin Trouble | 433173 | [433173-cabin-trouble.json](./433173-cabin-trouble.json) |
 | Cabinet of Curiosities VR | 201691 | [201691-cabinet-of-curiosities-vr.json](./201691-cabinet-of-curiosities-vr.json) |
 | Cabins: Jigsaw Puzzles | 103465 | [103465-cabins-jigsaw-puzzles.json](./103465-cabins-jigsaw-puzzles.json) |
 | Cable 2 | 11363 | [11363-cable-2.json](./11363-cable-2.json) |
@@ -4549,6 +4550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat | 309516 | [309516-cat.json](./309516-cat.json) |
 | Cat 'S' Trophy | 91045 | [91045-cat-s-trophy.json](./91045-cat-s-trophy.json) |
 | Cat & Butterfly | 303725 | [303725-cat-and-butterfly.json](./303725-cat-and-butterfly.json) |
+| Cat & Caro | 433341 | [433341-cat-and-caro.json](./433341-cat-and-caro.json) |
 | Cat & Farm Pals | 341294 | [341294-cat-and-farm-pals.json](./341294-cat-and-farm-pals.json) |
 | Cat & Friends Memory | 379975 | [379975-cat-and-friends-memory.json](./379975-cat-and-friends-memory.json) |
 | Cat & Friends: Purrfect Jump | 397733 | [397733-cat-and-friends-purrfect-jump.json](./397733-cat-and-friends-purrfect-jump.json) |
@@ -12535,6 +12537,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Club Backgammon | 270745 | [270745-club-backgammon.json](./270745-club-backgammon.json) |
 | Club Bear | 425792 | [425792-club-bear.json](./425792-club-bear.json) |
 | Club Boss | 264962 | [264962-club-boss.json](./264962-club-boss.json) |
+| Club Boss '94 | 433308 | [433308-club-boss-94.json](./433308-club-boss-94.json) |
 | Club Caribe | 92227 | [92227-club-caribe.json](./92227-club-caribe.json) |
 | Club Dance Party VR | 100455 | [100455-club-dance-party-vr.json](./100455-club-dance-party-vr.json) |
 | Club de Detectives: Caso 01 | 180629 | [180629-club-de-detectives-caso-01.json](./180629-club-de-detectives-caso-01.json) |
@@ -21959,6 +21962,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cthulhu: The Cosmic Abyss - Sanity Skin Pack | 402540 | [402540-cthulhu-the-cosmic-abyss-sanity-skin-pack.json](./402540-cthulhu-the-cosmic-abyss-sanity-skin-pack.json) |
 | Cthulhu: The Cosmic Abyss - Shining Trapezohedron Quest | 402623 | [402623-cthulhu-the-cosmic-abyss-shining-trapezohedron-quest.json](./402623-cthulhu-the-cosmic-abyss-shining-trapezohedron-quest.json) |
 | Cthulhu's Catharsis | 120008 | [120008-cthulhus-catharsis.json](./120008-cthulhus-catharsis.json) |
+| Cthulhu's Cleanup Crew | 433398 | [433398-cthulhus-cleanup-crew.json](./433398-cthulhus-cleanup-crew.json) |
 | Cthulhu's Eldritch Kitchen | 417045 | [417045-cthulhus-eldritch-kitchen.json](./417045-cthulhus-eldritch-kitchen.json) |
 | Cthulhu's Reach: Devil Reef | 258013 | [258013-cthulhus-reach-devil-reef.json](./258013-cthulhus-reach-devil-reef.json) |
 | Cthulhu's Spelling Bee | 183813 | [183813-cthulhus-spelling-bee.json](./183813-cthulhus-spelling-bee.json) |
