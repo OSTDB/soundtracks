@@ -56,6 +56,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Clash | 409603 | [409603-x-clash.json](./409603-x-clash.json) |
 | X-COM Alliance | 85869 | [85869-x-com-alliance.json](./85869-x-com-alliance.json) |
 | X-COM: Apocalypse | 26 | [26-x-com-apocalypse.json](./26-x-com-apocalypse.json) |
+| X-COM: Collector's Edition | 419231 | [419231-x-com-collectors-edition.json](./419231-x-com-collectors-edition.json) |
 | X-COM: em@il Games | 96507 | [96507-x-com-em-il-games.json](./96507-x-com-em-il-games.json) |
 | X-COM: Enforcer | 9322 | [9322-x-com-enforcer.json](./9322-x-com-enforcer.json) |
 | X-Com: From The Ashes | 278079 | [278079-x-com-from-the-ashes.json](./278079-x-com-from-the-ashes.json) |
@@ -790,7 +791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeodrifter: Special Edition | 52117 | [52117-xeodrifter-special-edition.json](./52117-xeodrifter-special-edition.json) |
 | Xeonjia | 368915 | [368915-xeonjia.json](./368915-xeonjia.json) |
 | XeonMass | 256217 | [256217-xeonmass.json](./256217-xeonmass.json) |
-| Xếp Gạch Việt Nam | 432249 | [432249-xep-gach-viet-nam.json](./432249-xep-gach-viet-nam.json) |
 | Xera: Survival | 103538 | [103538-xera-survival.json](./103538-xera-survival.json) |
 | Xerd no Densetsu | 298848 | [298848-xerd-no-densetsu.json](./298848-xerd-no-densetsu.json) |
 | Xerd no Densetsu 2: Xerd!! Gishin no Ryouiki | 298851 | [298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json](./298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json) |
