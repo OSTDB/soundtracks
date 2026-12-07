@@ -3222,7 +3222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Character | 128781 | [128781-in-character.json](./128781-in-character.json) |
 | In Cold Blood | 9680 | [9680-in-cold-blood.json](./9680-in-cold-blood.json) |
 | In Cold Dark | 166937 | [166937-in-cold-dark.json](./166937-in-cold-dark.json) |
-| In Control: Rocketry | 432180 | [432180-in-control-rocketry.json](./432180-in-control-rocketry.json) |
 | In Corporeal | 287220 | [287220-in-corporeal.json](./287220-in-corporeal.json) |
 | In Cubation | 73715 | [73715-in-cubation.json](./73715-in-cubation.json) |
 | In Darkness | 83570 | [83570-in-darkness.json](./83570-in-darkness.json) |
@@ -5143,7 +5142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insane Kart Wii | 250325 | [250325-insane-kart-wii.json](./250325-insane-kart-wii.json) |
 | Insane Maze | 217208 | [217208-insane-maze.json](./217208-insane-maze.json) |
 | Insane Orb | 234394 | [234394-insane-orb.json](./234394-insane-orb.json) |
-| Insane Orb EX | 432262 | [432262-insane-orb-ex.json](./432262-insane-orb-ex.json) |
 | Insane Road | 37404 | [37404-insane-road.json](./37404-insane-road.json) |
 | Insane Robots | 31647 | [31647-insane-robots.json](./31647-insane-robots.json) |
 | Insane Rules | 284615 | [284615-insane-rules.json](./284615-insane-rules.json) |
