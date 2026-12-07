@@ -1028,7 +1028,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War in the South Pacific | 26397 | [26397-war-in-the-south-pacific.json](./26397-war-in-the-south-pacific.json) |
 | War In Zone | 408053 | [408053-war-in-zone.json](./408053-war-in-zone.json) |
 | War Inc InfantryZone | 125841 | [125841-war-inc-infantryzone.json](./125841-war-inc-infantryzone.json) |
-| War Inc: Rising | 432524 | [432524-war-inc-rising.json](./432524-war-inc-rising.json) |
 | War Inc. | 94459 | [94459-war-inc.json](./94459-war-inc.json) |
 | War Inc. Battlezone | 16261 | [16261-war-inc-battlezone.json](./16261-war-inc-battlezone.json) |
 | War is Hare | 274523 | [274523-war-is-hare.json](./274523-war-is-hare.json) |
@@ -2067,7 +2066,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warman | 106142 | [106142-warman.json](./106142-warman.json) |
 | Warmancers of the Aether | 184846 | [184846-warmancers-of-the-aether.json](./184846-warmancers-of-the-aether.json) |
 | WarMen Tactics | 85496 | [85496-warmen-tactics.json](./85496-warmen-tactics.json) |
-| Warmer Warmer | 432371 | [432371-warmer-warmer.json](./432371-warmer-warmer.json) |
 | Warmerise | 363053 | [363053-warmerise.json](./363053-warmerise.json) |
 | Warmle | 210589 | [210589-warmle.json](./210589-warmle.json) |
 | Warmode | 34735 | [34735-warmode.json](./34735-warmode.json) |
@@ -3275,7 +3273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Build Below | 361760 | [361760-we-build-below.json](./361760-we-build-below.json) |
 | We Build Cabins | 414715 | [414715-we-build-cabins.json](./414715-we-build-cabins.json) |
 | We Can Make It | 216485 | [216485-we-can-make-it.json](./216485-we-can-make-it.json) |
-| We Can Make the World Better! | 432448 | [432448-we-can-make-the-world-better.json](./432448-we-can-make-the-world-better.json) |
 | We Can Smell It (maybe) | 376632 | [376632-we-can-smell-it-maybe.json](./376632-we-can-smell-it-maybe.json) |
 | We can't get through the zombies | 81720 | [81720-we-cant-get-through-the-zombies.json](./81720-we-cant-get-through-the-zombies.json) |
 | We Carry the Fire | 257321 | [257321-we-carry-the-fire.json](./257321-we-carry-the-fire.json) |
@@ -4257,7 +4254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whale Fall | 255458 | [255458-whale-fall.json](./255458-whale-fall.json) |
 | Whale Flesh | 331053 | [331053-whale-flesh.json](./331053-whale-flesh.json) |
 | Whale Game Online | 274529 | [274529-whale-game-online.json](./274529-whale-game-online.json) |
-| Whale Game Online O-ceans | 432582 | [432582-whale-game-online-o-ceans.json](./432582-whale-game-online-o-ceans.json) |
 | Whale Island | 105724 | [105724-whale-island.json](./105724-whale-island.json) |
 | Whale Left: Part 1 | 367942 | [367942-whale-left-part-1.json](./367942-whale-left-part-1.json) |
 | Whale Life Simulator | 421106 | [421106-whale-life-simulator.json](./421106-whale-life-simulator.json) |
@@ -4769,7 +4765,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where Adabanas Grow: An Asian Sim Date | 423251 | [423251-where-adabanas-grow-an-asian-sim-date.json](./423251-where-adabanas-grow-an-asian-sim-date.json) |
 | Where Ages Go | 179885 | [179885-where-ages-go.json](./179885-where-ages-go.json) |
 | Where am I? | 61819 | [61819-where-am-i.json](./61819-where-am-i.json) |
-| Where Am I? | 432437 | [432437-where-am-i.json](./432437-where-am-i.json) |
 | Where Am I?: GeoGuess Game | 333996 | [333996-where-am-i-geoguess-game.json](./333996-where-am-i-geoguess-game.json) |
 | Where Angels Cry: Hell Broke Loose | 22084 | [22084-where-angels-cry-hell-broke-loose.json](./22084-where-angels-cry-hell-broke-loose.json) |
 | Where Angels Cry: Tears of the Fallen | 140144 | [140144-where-angels-cry-tears-of-the-fallen.json](./140144-where-angels-cry-tears-of-the-fallen.json) |
@@ -5504,7 +5499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Who Are You!? | 256522 | [256522-who-are-you.json](./256522-who-are-you.json) |
 | Who Are You? | 148253 | [148253-who-are-you.json](./148253-who-are-you.json) |
 | Who Are You? | 169439 | [169439-who-are-you.json](./169439-who-are-you.json) |
-| Who Ate My Birthday Cake? | 432463 | [432463-who-ate-my-birthday-cake.json](./432463-who-ate-my-birthday-cake.json) |
 | Who Axed You? | 298506 | [298506-who-axed-you.json](./298506-who-axed-you.json) |
 | Who Could That Be? | 119098 | [119098-who-could-that-be.json](./119098-who-could-that-be.json) |
 | Who Dares Wins | 26280 | [26280-who-dares-wins.json](./26280-who-dares-wins.json) |
@@ -7450,7 +7444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch's Reign | 153858 | [153858-witchs-reign.json](./153858-witchs-reign.json) |
 | Witch's Rhythm Puzzle | 244594 | [244594-witchs-rhythm-puzzle.json](./244594-witchs-rhythm-puzzle.json) |
 | Witch's Tales | 104743 | [104743-witchs-tales.json](./104743-witchs-tales.json) |
-| Witch’s Tidy-Up | 432548 | [432548-witch-s-tidy-up.json](./432548-witch-s-tidy-up.json) |
 | Witch's Tower | 355199 | [355199-witchs-tower.json](./355199-witchs-tower.json) |
 | Witch's Weapon | 196331 | [196331-witchs-weapon.json](./196331-witchs-weapon.json) |
 | Witch's Wish | 47703 | [47703-witchs-wish.json](./47703-witchs-wish.json) |
