@@ -5676,7 +5676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Cut: The True Escapade - Collector's Edition | 96942 | [96942-final-cut-the-true-escapade-collectors-edition.json](./96942-final-cut-the-true-escapade-collectors-edition.json) |
 | Final Dash | 290855 | [290855-final-dash.json](./290855-final-dash.json) |
 | Final Dawn | 227259 | [227259-final-dawn.json](./227259-final-dawn.json) |
-| Final Days | 33101 | [33101-final-days.json](./33101-final-days.json) |
 | Final Desolation | 287309 | [287309-final-desolation.json](./287309-final-desolation.json) |
 | Final Destiny | 307244 | [307244-final-destiny.json](./307244-final-destiny.json) |
 | Final District | 345045 | [345045-final-district.json](./345045-final-district.json) |
@@ -5725,6 +5724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Fantasy Blackmoon Prophecy Remake | 398468 | [398468-final-fantasy-blackmoon-prophecy-remake.json](./398468-final-fantasy-blackmoon-prophecy-remake.json) |
 | Final Fantasy Brave Exvius Chocobo Run! | 123476 | [123476-final-fantasy-brave-exvius-chocobo-run.json](./123476-final-fantasy-brave-exvius-chocobo-run.json) |
 | Final Fantasy Chronicles | 420 | [420-final-fantasy-chronicles.json](./420-final-fantasy-chronicles.json) |
+| Final Fantasy CII | 432412 | [432412-final-fantasy-cii.json](./432412-final-fantasy-cii.json) |
 | Final Fantasy Collection | 41855 | [41855-final-fantasy-collection.json](./41855-final-fantasy-collection.json) |
 | Final Fantasy Digital Card Game | 113632 | [113632-final-fantasy-digital-card-game.json](./113632-final-fantasy-digital-card-game.json) |
 | Final Fantasy Dimensions | 19080 | [19080-final-fantasy-dimensions.json](./19080-final-fantasy-dimensions.json) |
@@ -9392,6 +9392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floating Cuboid | 261931 | [261931-floating-cuboid.json](./261931-floating-cuboid.json) |
 | Floating Farmer | 196180 | [196180-floating-farmer.json](./196180-floating-farmer.json) |
 | Floating Farmer: Logic Puzzle | 165808 | [165808-floating-farmer-logic-puzzle.json](./165808-floating-farmer-logic-puzzle.json) |
+| Floating Fortress | 432028 | [432028-floating-fortress.json](./432028-floating-fortress.json) |
 | Floating Frontiers | 390988 | [390988-floating-frontiers.json](./390988-floating-frontiers.json) |
 | Floating Girl | 147391 | [147391-floating-girl.json](./147391-floating-girl.json) |
 | Floating Girl | 270156 | [270156-floating-girl.json](./270156-floating-girl.json) |
@@ -10307,6 +10308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fog & Silver | 214144 | [214144-fog-and-silver.json](./214144-fog-and-silver.json) |
 | Fog and Sea | 215419 | [215419-fog-and-sea.json](./215419-fog-and-sea.json) |
 | Fog and Sea | 304478 | [304478-fog-and-sea.json](./304478-fog-and-sea.json) |
+| Fog Harbor Echoes | 432753 | [432753-fog-harbor-echoes.json](./432753-fog-harbor-echoes.json) |
 | Fog Horror | 235892 | [235892-fog-horror.json](./235892-fog-horror.json) |
 | Fog of Life | 176403 | [176403-fog-of-life.json](./176403-fog-of-life.json) |
 | Fog of War: Book One | 278264 | [278264-fog-of-war-book-one.json](./278264-fog-of-war-book-one.json) |
