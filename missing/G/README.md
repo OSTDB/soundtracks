@@ -1808,7 +1808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamit: The Skyward Voyage | 321281 | [321281-gamit-the-skyward-voyage.json](./321281-gamit-the-skyward-voyage.json) |
 | Gamitate the Meditation Game | 147374 | [147374-gamitate-the-meditation-game.json](./147374-gamitate-the-meditation-game.json) |
 | Gamius Type IV | 51175 | [51175-gamius-type-iv.json](./51175-gamius-type-iv.json) |
-| Gamixo | 432553 | [432553-gamixo.json](./432553-gamixo.json) |
 | Gamlet | 146109 | [146109-gamlet.json](./146109-gamlet.json) |
 | Gamma 19 | 213480 | [213480-gamma-19.json](./213480-gamma-19.json) |
 | Gamma Blast | 86412 | [86412-gamma-blast.json](./86412-gamma-blast.json) |
@@ -5458,7 +5457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gladiator Rumble | 340303 | [340303-gladiator-rumble.json](./340303-gladiator-rumble.json) |
 | Gladiator School | 284329 | [284329-gladiator-school.json](./284329-gladiator-school.json) |
 | Gladiator School | 30486 | [30486-gladiator-school.json](./30486-gladiator-school.json) |
-| Gladiator Survivors | 432554 | [432554-gladiator-survivors.json](./432554-gladiator-survivors.json) |
 | Gladiator Vs. | 137521 | [137521-gladiator-vs.json](./137521-gladiator-vs.json) |
 | Gladiator Warrior | 390849 | [390849-gladiator-warrior.json](./390849-gladiator-warrior.json) |
 | Gladiator X | 130795 | [130795-gladiator-x.json](./130795-gladiator-x.json) |
@@ -6393,7 +6391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go North | 319058 | [319058-go-north.json](./319058-go-north.json) |
 | Go Nutz | 217271 | [217271-go-nutz.json](./217271-go-nutz.json) |
 | Go on Forever | 179322 | [179322-go-on-forever.json](./179322-go-on-forever.json) |
-| Go Oopi | 432453 | [432453-go-oopi.json](./432453-go-oopi.json) |
 | Go or Leave | 131695 | [131695-go-or-leave.json](./131695-go-or-leave.json) |
 | Go Outside Simulator | 111491 | [111491-go-outside-simulator.json](./111491-go-outside-simulator.json) |
 | Go Over the Edge | 235755 | [235755-go-over-the-edge.json](./235755-go-over-the-edge.json) |
@@ -7379,7 +7376,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Miner Joe | 94580 | [94580-gold-miner-joe.json](./94580-gold-miner-joe.json) |
 | Gold Miner World Tour | 373899 | [373899-gold-miner-world-tour.json](./373899-gold-miner-world-tour.json) |
 | Gold Miner: Classic Edition | 360579 | [360579-gold-miner-classic-edition.json](./360579-gold-miner-classic-edition.json) |
-| Gold Miner: Party Rush | 432598 | [432598-gold-miner-party-rush.json](./432598-gold-miner-party-rush.json) |
 | Gold Miner: Return to Glory | 384298 | [384298-gold-miner-return-to-glory.json](./384298-gold-miner-return-to-glory.json) |
 | Gold Miner: Special Edition | 194799 | [194799-gold-miner-special-edition.json](./194799-gold-miner-special-edition.json) |
 | Gold Miner: Vegas | 188566 | [188566-gold-miner-vegas.json](./188566-gold-miner-vegas.json) |
@@ -8017,7 +8013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Good Bear | 219803 | [219803-good-bear.json](./219803-good-bear.json) |
 | Good Bones | 196973 | [196973-good-bones.json](./196973-good-bones.json) |
 | Good Boy | 229329 | [229329-good-boy.json](./229329-good-boy.json) |
-| Good Boy | 432573 | [432573-good-boy.json](./432573-good-boy.json) |
 | Good Boy 2 | 229330 | [229330-good-boy-2.json](./229330-good-boy-2.json) |
 | Good Boy Simulator | 323424 | [323424-good-boy-simulator.json](./323424-good-boy-simulator.json) |
 | Good Boy The Long Night | 356888 | [356888-good-boy-the-long-night.json](./356888-good-boy-the-long-night.json) |
@@ -8853,7 +8848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grain Rot | 400575 | [400575-grain-rot.json](./400575-grain-rot.json) |
 | Grain Sling | 273916 | [273916-grain-sling.json](./273916-grain-sling.json) |
 | Grainhold | 390256 | [390256-grainhold.json](./390256-grainhold.json) |
-| Grainlock: New Rift | 432415 | [432415-grainlock-new-rift.json](./432415-grainlock-new-rift.json) |
 | Grainwind Incident 77 | 229358 | [229358-grainwind-incident-77.json](./229358-grainwind-incident-77.json) |
 | Gral | 101295 | [101295-gral.json](./101295-gral.json) |
 | Gramik Paint Roller | 253223 | [253223-gramik-paint-roller.json](./253223-gramik-paint-roller.json) |
@@ -9582,7 +9576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave Odds | 424537 | [424537-grave-odds.json](./424537-grave-odds.json) |
 | Grave of Stars | 431494 | [431494-grave-of-stars.json](./431494-grave-of-stars.json) |
 | Grave of the Petrified | 132476 | [132476-grave-of-the-petrified.json](./132476-grave-of-the-petrified.json) |
-| Grave of the Unheard | 432426 | [432426-grave-of-the-unheard.json](./432426-grave-of-the-unheard.json) |
 | Grave of Träumerei | 229414 | [229414-grave-of-traumerei.json](./229414-grave-of-traumerei.json) |
 | Grave of Voices | 375610 | [375610-grave-of-voices.json](./375610-grave-of-voices.json) |
 | Grave Orbit | 419081 | [419081-grave-orbit.json](./419081-grave-orbit.json) |
@@ -10212,7 +10205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greed Series | 289186 | [289186-greed-series.json](./289186-greed-series.json) |
 | Greed Slash | 399334 | [399334-greed-slash.json](./399334-greed-slash.json) |
 | Greed Stays Home | 325971 | [325971-greed-stays-home.json](./325971-greed-stays-home.json) |
-| Greed, the Dice Game | 432359 | [432359-greed-the-dice-game.json](./432359-greed-the-dice-game.json) |
 | Greed: Abandoned Dogs | 167343 | [167343-greed-abandoned-dogs.json](./167343-greed-abandoned-dogs.json) |
 | Greed: Black Border | 10377 | [10377-greed-black-border.json](./10377-greed-black-border.json) |
 | Greed's Grub | 349365 | [349365-greeds-grub.json](./349365-greeds-grub.json) |
