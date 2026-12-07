@@ -1951,7 +1951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnderBackrooms | 235054 | [235054-underbackrooms.json](./235054-underbackrooms.json) |
 | Underbloom | 431248 | [431248-underbloom.json](./431248-underbloom.json) |
 | Underboard | 245819 | [245819-underboard.json](./245819-underboard.json) |
-| Underburrow | 432847 | [432847-underburrow.json](./432847-underburrow.json) |
 | Undercards | 57109 | [57109-undercards.json](./57109-undercards.json) |
 | Undercat | 158579 | [158579-undercat.json](./158579-undercat.json) |
 | Underchoice | 386844 | [386844-underchoice.json](./386844-underchoice.json) |
@@ -2032,7 +2031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Underground Defense Force: Sword and Sorcery and Swarm of Insects | 270108 | [270108-underground-defense-force-sword-and-sorcery-and-swarm-of-insects.json](./270108-underground-defense-force-sword-and-sorcery-and-swarm-of-insects.json) |
 | Underground Dungeon | 192418 | [192418-underground-dungeon.json](./192418-underground-dungeon.json) |
 | Underground Ernie: International Fun Station | 328423 | [328423-underground-ernie-international-fun-station.json](./328423-underground-ernie-international-fun-station.json) |
-| Underground Escape | 432794 | [432794-underground-escape.json](./432794-underground-escape.json) |
 | Underground Fortress | 308360 | [308360-underground-fortress.json](./308360-underground-fortress.json) |
 | Underground Garage | 156087 | [156087-underground-garage.json](./156087-underground-garage.json) |
 | Underground Gnome | 264986 | [264986-underground-gnome.json](./264986-underground-gnome.json) |
@@ -3582,7 +3580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Up Words | 200370 | [200370-up-words.json](./200370-up-words.json) |
 | Up Yours | 93093 | [93093-up-yours.json](./93093-up-yours.json) |
 | Up-Beat!! | 414561 | [414561-up-beat.json](./414561-up-beat.json) |
-| Up, Up! Neon Stairs | 432716 | [432716-up-up-neon-stairs.json](./432716-up-up-neon-stairs.json) |
 | Up! The Floor Is Lava | 303705 | [303705-up-the-floor-is-lava.json](./303705-up-the-floor-is-lava.json) |
 | Up'n Down | 40091 | [40091-upn-down.json](./40091-upn-down.json) |
 | Upaon: A Snake's Journey | 153754 | [153754-upaon-a-snakes-journey.json](./153754-upaon-a-snakes-journey.json) |
@@ -4098,9 +4095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uta Pri Island | 56316 | [56316-uta-pri-island.json](./56316-uta-pri-island.json) |
 | Uta Quta | 404450 | [404450-uta-quta.json](./404450-uta-quta.json) |
 | Utacchi | 80482 | [80482-utacchi.json](./80482-utacchi.json) |
-| Utagoe | 432829 | [432829-utagoe.json](./432829-utagoe.json) |
-| Utagoe 2: Dance Mix | 432830 | [432830-utagoe-2-dance-mix.json](./432830-utagoe-2-dance-mix.json) |
-| Utagoe W Harmony | 432835 | [432835-utagoe-w-harmony.json](./432835-utagoe-w-harmony.json) |
 | Utaho no Tatari | 194829 | [194829-utaho-no-tatari.json](./194829-utaho-no-tatari.json) |
 | Utaho no Tatari 2 | 209812 | [209812-utaho-no-tatari-2.json](./209812-utaho-no-tatari-2.json) |
 | Utakata | 411930 | [411930-utakata.json](./411930-utakata.json) |
