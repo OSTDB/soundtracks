@@ -7275,6 +7275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Going Up | 31946 | [31946-going-up.json](./31946-going-up.json) |
 | Going Up | 327138 | [327138-going-up.json](./327138-going-up.json) |
 | Going Up? | 120124 | [120124-going-up.json](./120124-going-up.json) |
+| Going Up? | 433339 | [433339-going-up.json](./433339-going-up.json) |
 | Going Up?? | 282789 | [282789-going-up.json](./282789-going-up.json) |
 | Going Upstream | 290907 | [290907-going-upstream.json](./290907-going-upstream.json) |
 | Going Viral | 357113 | [357113-going-viral.json](./357113-going-viral.json) |
@@ -7647,6 +7648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golem Rage | 96378 | [96378-golem-rage.json](./96378-golem-rage.json) |
 | Golem Wars | 58752 | [58752-golem-wars.json](./58752-golem-wars.json) |
 | Golembert | 258017 | [258017-golembert.json](./258017-golembert.json) |
+| Golemental | 433163 | [433163-golemental.json](./433163-golemental.json) |
 | GolemRush | 105219 | [105219-golemrush.json](./105219-golemrush.json) |
 | Golems and Gnomes | 273802 | [273802-golems-and-gnomes.json](./273802-golems-and-gnomes.json) |
 | Golems TD | 164244 | [164244-golems-td.json](./164244-golems-td.json) |
