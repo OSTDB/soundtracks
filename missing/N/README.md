@@ -2698,7 +2698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Boost | 117682 | [117682-neon-boost.json](./117682-neon-boost.json) |
 | Neon Breaker | 208531 | [208531-neon-breaker.json](./208531-neon-breaker.json) |
 | Neon Breaker: Endless Arcade | 424615 | [424615-neon-breaker-endless-arcade.json](./424615-neon-breaker-endless-arcade.json) |
-| Neon Brick Breaker | 432297 | [432297-neon-brick-breaker.json](./432297-neon-brick-breaker.json) |
 | Neon Bricks | 189786 | [189786-neon-bricks.json](./189786-neon-bricks.json) |
 | Neon Brood | 99599 | [99599-neon-brood.json](./99599-neon-brood.json) |
 | Neon Cat Tickler | 116792 | [116792-neon-cat-tickler.json](./116792-neon-cat-tickler.json) |
@@ -8157,7 +8156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nothing to Lose | 237620 | [237620-nothing-to-lose.json](./237620-nothing-to-lose.json) |
 | Nothing to Remember | 150703 | [150703-nothing-to-remember.json](./150703-nothing-to-remember.json) |
 | Nothing to Say | 178748 | [178748-nothing-to-say.json](./178748-nothing-to-say.json) |
-| Nothing to See Here | 432159 | [432159-nothing-to-see-here.json](./432159-nothing-to-see-here.json) |
 | Nothing Together | 285162 | [285162-nothing-together.json](./285162-nothing-together.json) |
 | Nothing Together: Banana Theme | 290219 | [290219-nothing-together-banana-theme.json](./290219-nothing-together-banana-theme.json) |
 | Nothing Together: Cute Theme | 290224 | [290224-nothing-together-cute-theme.json](./290224-nothing-together-cute-theme.json) |
@@ -8171,7 +8169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nothing! | 162451 | [162451-nothing.json](./162451-nothing.json) |
 | Nothing!: Impossible puzzle | 162450 | [162450-nothing-impossible-puzzle.json](./162450-nothing-impossible-puzzle.json) |
 | Nothing.SeriOS | 319035 | [319035-nothing-serios.json](./319035-nothing-serios.json) |
-| Nothing's Ever Really Dead | 432209 | [432209-nothings-ever-really-dead.json](./432209-nothings-ever-really-dead.json) |
 | NothingElse | 90315 | [90315-nothingelse.json](./90315-nothingelse.json) |
 | Nothmere | 387715 | [387715-nothmere.json](./387715-nothmere.json) |
 | NotHog | 275673 | [275673-nothog.json](./275673-nothog.json) |
@@ -8183,7 +8180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notified | 107728 | [107728-notified.json](./107728-notified.json) |
 | Notmads | 211700 | [211700-notmads.json](./211700-notmads.json) |
 | Notmycar | 85834 | [85834-notmycar.json](./85834-notmycar.json) |
-| Notoris 2: Warlords | 432206 | [432206-notoris-2-warlords.json](./432206-notoris-2-warlords.json) |
 | Notoris: The Goblin War | 191174 | [191174-notoris-the-goblin-war.json](./191174-notoris-the-goblin-war.json) |
 | Notpron | 202394 | [202394-notpron.json](./202394-notpron.json) |
 | Notre-Dame de Paris: Journey Back in Time | 151074 | [151074-notre-dame-de-paris-journey-back-in-time.json](./151074-notre-dame-de-paris-journey-back-in-time.json) |
