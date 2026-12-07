@@ -1736,7 +1736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Very Splendid Otome Game | 321555 | [321555-a-very-splendid-otome-game.json](./321555-a-very-splendid-otome-game.json) |
 | A Very Super Mario World | 260811 | [260811-a-very-super-mario-world.json](./260811-a-very-super-mario-world.json) |
 | A Very Thiefy Christmas Special | 326875 | [326875-a-very-thiefy-christmas-special.json](./326875-a-very-thiefy-christmas-special.json) |
-| A Very Very VERY Scary House | 432309 | [432309-a-very-very-very-scary-house.json](./432309-a-very-very-very-scary-house.json) |
 | A Vessel of Frustration | 398569 | [398569-a-vessel-of-frustration.json](./398569-a-vessel-of-frustration.json) |
 | A Viagem de Vasco da Gama à Índia | 405497 | [405497-a-viagem-de-vasco-da-gama-a-india.json](./405497-a-viagem-de-vasco-da-gama-a-india.json) |
 | A View to a Kill: The Computer Game | 26117 | [26117-a-view-to-a-kill-the-computer-game.json](./26117-a-view-to-a-kill-the-computer-game.json) |
@@ -4405,7 +4404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventure of Great Wolf | 118813 | [118813-adventure-of-great-wolf.json](./118813-adventure-of-great-wolf.json) |
 | Adventure of Kanjiro Chapter 1 | 410401 | [410401-adventure-of-kanjiro-chapter-1.json](./410401-adventure-of-kanjiro-chapter-1.json) |
 | Adventure of Kanjiro Chapter 2 | 417893 | [417893-adventure-of-kanjiro-chapter-2.json](./417893-adventure-of-kanjiro-chapter-2.json) |
-| Adventure of Kanjiro Chapter 3 | 432328 | [432328-adventure-of-kanjiro-chapter-3.json](./432328-adventure-of-kanjiro-chapter-3.json) |
 | Adventure of Leek | 191068 | [191068-adventure-of-leek.json](./191068-adventure-of-leek.json) |
 | Adventure of Mak | 184910 | [184910-adventure-of-mak.json](./184910-adventure-of-mak.json) |
 | Adventure of Masters | 107277 | [107277-adventure-of-masters.json](./107277-adventure-of-masters.json) |
@@ -5546,7 +5544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AgarZ | 165455 | [165455-agarz.json](./165455-agarz.json) |
 | Agassi Tennis Generation | 248735 | [248735-agassi-tennis-generation.json](./248735-agassi-tennis-generation.json) |
 | Agassi Tennis Generation | 6301 | [6301-agassi-tennis-generation.json](./6301-agassi-tennis-generation.json) |
-| Agastache Rugosa | 432256 | [432256-agastache-rugosa.json](./432256-agastache-rugosa.json) |
 | Agatha Christie Collection | 214003 | [214003-agatha-christie-collection.json](./214003-agatha-christie-collection.json) |
 | Agatha Christie Collection 2 | 324202 | [324202-agatha-christie-collection-2.json](./324202-agatha-christie-collection-2.json) |
 | Agatha Christie Hidden Object Collection | 198087 | [198087-agatha-christie-hidden-object-collection.json](./198087-agatha-christie-hidden-object-collection.json) |
@@ -15923,7 +15920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arena Wars 2 | 15289 | [15289-arena-wars-2.json](./15289-arena-wars-2.json) |
 | Arena Wars Reloaded | 73493 | [73493-arena-wars-reloaded.json](./73493-arena-wars-reloaded.json) |
 | Arena Worker | 292780 | [292780-arena-worker.json](./292780-arena-worker.json) |
-| Arena Zumbi | 432238 | [432238-arena-zumbi.json](./432238-arena-zumbi.json) |
 | Arena: Blood on the Sand VR | 29795 | [29795-arena-blood-on-the-sand-vr.json](./29795-arena-blood-on-the-sand-vr.json) |
 | Arena: Gameboy Edition | 280296 | [280296-arena-gameboy-edition.json](./280296-arena-gameboy-edition.json) |
 | Arena: Maze of Death | 19694 | [19694-arena-maze-of-death.json](./19694-arena-maze-of-death.json) |
@@ -16881,7 +16877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrow Dungeon | 351720 | [351720-arrow-dungeon.json](./351720-arrow-dungeon.json) |
 | Arrow Flash | 46522 | [46522-arrow-flash.json](./46522-arrow-flash.json) |
 | Arrow Flick | 262463 | [262463-arrow-flick.json](./262463-arrow-flick.json) |
-| Arrow Grid Escape | 432304 | [432304-arrow-grid-escape.json](./432304-arrow-grid-escape.json) |
 | Arrow Hell | 425842 | [425842-arrow-hell.json](./425842-arrow-hell.json) |
 | Arrow Match | 201987 | [201987-arrow-match.json](./201987-arrow-match.json) |
 | Arrow of Death: Part 1 | 24688 | [24688-arrow-of-death-part-1.json](./24688-arrow-of-death-part-1.json) |
@@ -18336,7 +18331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astera | 304678 | [304678-astera.json](./304678-astera.json) |
 | Asteraiser | 425667 | [425667-asteraiser.json](./425667-asteraiser.json) |
 | Asterball | 290883 | [290883-asterball.json](./290883-asterball.json) |
-| Astercord | 432288 | [432288-astercord.json](./432288-astercord.json) |
 | Astercys | 307875 | [307875-astercys.json](./307875-astercys.json) |
 | Asterelis | 118404 | [118404-asterelis.json](./118404-asterelis.json) |
 | Asterfel | 360763 | [360763-asterfel.json](./360763-asterfel.json) |
@@ -19716,7 +19710,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlas: Groundbreaking Adventures | 109478 | [109478-atlas-groundbreaking-adventures.json](./109478-atlas-groundbreaking-adventures.json) |
 | Atlas: The Gift of Aramai | 169902 | [169902-atlas-the-gift-of-aramai.json](./169902-atlas-the-gift-of-aramai.json) |
 | Atlas' Fate: Between Light & Darkness | 182767 | [182767-atlas-fate-between-light-and-darkness.json](./182767-atlas-fate-between-light-and-darkness.json) |
-| AtlasWiki | 432287 | [432287-atlaswiki.json](./432287-atlaswiki.json) |
 | Atled: Everlasting Song | 194540 | [194540-atled-everlasting-song.json](./194540-atled-everlasting-song.json) |
 | Atlus Collaboration Costume Set | 333387 | [333387-atlus-collaboration-costume-set.json](./333387-atlus-collaboration-costume-set.json) |
 | Atma | 120569 | [120569-atma.json](./120569-atma.json) |
