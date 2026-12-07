@@ -769,7 +769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wish it Was Morning All the Time | 237193 | [237193-i-wish-it-was-morning-all-the-time.json](./237193-i-wish-it-was-morning-all-the-time.json) |
 | I Wish Michael Phantomino Were Here | 158244 | [158244-i-wish-michael-phantomino-were-here.json](./158244-i-wish-michael-phantomino-were-here.json) |
 | I Wish You Rain | 23884 | [23884-i-wish-you-rain.json](./23884-i-wish-you-rain.json) |
-| I Wish You Weren't Here | 432501 | [432501-i-wish-you-werent-here.json](./432501-i-wish-you-werent-here.json) |
 | I Wish... Todoke, Kono Omoi | 77940 | [77940-i-wish-todoke-kono-omoi.json](./77940-i-wish-todoke-kono-omoi.json) |
 | I Witness | 298139 | [298139-i-witness.json](./298139-i-witness.json) |
 | I woke up and now I'm a knight?! | 210519 | [210519-i-woke-up-and-now-im-a-knight.json](./210519-i-woke-up-and-now-im-a-knight.json) |
