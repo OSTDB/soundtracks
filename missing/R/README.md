@@ -1724,6 +1724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rakhem | 416200 | [416200-rakhem.json](./416200-rakhem.json) |
 | Rakion | 92762 | [92762-rakion.json](./92762-rakion.json) |
 | Rakion Chaos Force | 132390 | [132390-rakion-chaos-force.json](./132390-rakion-chaos-force.json) |
+| Rakka no Memoria | 433601 | [433601-rakka-no-memoria.json](./433601-rakka-no-memoria.json) |
 | Rakka: Wake 01 - Soot | 341302 | [341302-rakka-wake-01-soot.json](./341302-rakka-wake-01-soot.json) |
 | Rakker and the Sinking Cities | 69569 | [69569-rakker-and-the-sinking-cities.json](./69569-rakker-and-the-sinking-cities.json) |
 | Raklem: War on Earth | 73456 | [73456-raklem-war-on-earth.json](./73456-raklem-war-on-earth.json) |
@@ -2284,6 +2285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RapidFire | 337869 | [337869-rapidfire.json](./337869-rapidfire.json) |
 | Rapidfire 2 | 263355 | [263355-rapidfire-2.json](./263355-rapidfire-2.json) |
 | Rapidfire 3 | 263356 | [263356-rapidfire-3.json](./263356-rapidfire-3.json) |
+| Rapira | 433583 | [433583-rapira.json](./433583-rapira.json) |
 | Rapis the Bullet | 260621 | [260621-rapis-the-bullet.json](./260621-rapis-the-bullet.json) |
 | Rappelz | 26534 | [26534-rappelz.json](./26534-rappelz.json) |
 | Rappelz Online | 193819 | [193819-rappelz-online.json](./193819-rappelz-online.json) |
@@ -2371,6 +2373,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raspberry's Berry Match | 405923 | [405923-raspberrys-berry-match.json](./405923-raspberrys-berry-match.json) |
 | Rasputin | 26351 | [26351-rasputin.json](./26351-rasputin.json) |
 | Rasta Rainbow | 88099 | [88099-rasta-rainbow.json](./88099-rasta-rainbow.json) |
+| Rasta Santa | 433607 | [433607-rasta-santa.json](./433607-rasta-santa.json) |
 | Rastan | 6875 | [6875-rastan.json](./6875-rastan.json) |
 | Rastan Saga II | 4466 | [4466-rastan-saga-ii.json](./4466-rastan-saga-ii.json) |
 | Raster | 270175 | [270175-raster.json](./270175-raster.json) |
@@ -2508,6 +2511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rats! | 49087 | [49087-rats.json](./49087-rats.json) |
 | Rats! | 61662 | [61662-rats.json](./61662-rats.json) |
 | Rats! | 94105 | [94105-rats.json](./94105-rats.json) |
+| Ratsbane | 433627 | [433627-ratsbane.json](./433627-ratsbane.json) |
 | RatScrew | 106865 | [106865-ratscrew.json](./106865-ratscrew.json) |
 | RatScum | 364248 | [364248-ratscum.json](./364248-ratscum.json) |
 | Rätsel & Denkspiele | 91604 | [91604-ratsel-and-denkspiele.json](./91604-ratsel-and-denkspiele.json) |
@@ -4934,6 +4938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ReDrawn: The Painted Tower | 188035 | [188035-redrawn-the-painted-tower.json](./188035-redrawn-the-painted-tower.json) |
 | ReDrawn: The Painted Tower - Collector's Edition | 193231 | [193231-redrawn-the-painted-tower-collectors-edition.json](./193231-redrawn-the-painted-tower-collectors-edition.json) |
 | ReDrawn: The Tower | 232104 | [232104-redrawn-the-tower.json](./232104-redrawn-the-tower.json) |
+| Redressement | 433597 | [433597-redressement.json](./433597-redressement.json) |
 | RedRive | 123286 | [123286-redrive.json](./123286-redrive.json) |
 | Redriver 2 | 232854 | [232854-redriver-2.json](./232854-redriver-2.json) |
 | Redrock | 270721 | [270721-redrock.json](./270721-redrock.json) |
@@ -5357,6 +5362,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reigns: Kings & Queens | 94983 | [94983-reigns-kings-and-queens.json](./94983-reigns-kings-and-queens.json) |
 | Reigns: The Council | 122844 | [122844-reigns-the-council.json](./122844-reigns-the-council.json) |
 | Reigns: Three Kingdoms | 204453 | [204453-reigns-three-kingdoms.json](./204453-reigns-three-kingdoms.json) |
+| Reiji Ichijo Is Literally a Line! | 433598 | [433598-reiji-ichijo-is-literally-a-line.json](./433598-reiji-ichijo-is-literally-a-line.json) |
 | Reijou Tantei: Office Love Jikenbo | 203342 | [203342-reijou-tantei-office-love-jikenbo.json](./203342-reijou-tantei-office-love-jikenbo.json) |
 | Reikai Doushi | 40390 | [40390-reikai-doushi.json](./40390-reikai-doushi.json) |
 | Reikai Nikki | 269900 | [269900-reikai-nikki.json](./269900-reikai-nikki.json) |
@@ -8607,6 +8613,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rig Score | 158255 | [158255-rig-score.json](./158255-rig-score.json) |
 | Rig'n' Roll: Cut-Throat Highway | 209162 | [209162-rign-roll-cut-throat-highway.json](./209162-rign-roll-cut-throat-highway.json) |
 | Rig'n'Roll | 10769 | [10769-rignroll.json](./10769-rignroll.json) |
+| Rig'n'Roll: Gold | 433592 | [433592-rignroll-gold.json](./433592-rignroll-gold.json) |
 | Rig's Dream 3D | 28102 | [28102-rigs-dream-3d.json](./28102-rigs-dream-3d.json) |
 | Rigby Saw Game | 384923 | [384923-rigby-saw-game.json](./384923-rigby-saw-game.json) |
 | Rigel's Revenge | 55084 | [55084-rigels-revenge.json](./55084-rigels-revenge.json) |
