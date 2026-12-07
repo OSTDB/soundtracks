@@ -11907,6 +11907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Click: Commute Control | 199036 | [199036-click-commute-control.json](./199036-click-commute-control.json) |
 | Click: Control Your Game | 199037 | [199037-click-control-your-game.json](./199037-click-control-your-game.json) |
 | Click! | 94731 | [94731-click.json](./94731-click.json) |
+| Click! Make Zombie! | 433522 | [433522-click-make-zombie.json](./433522-click-make-zombie.json) |
 | Click! Safari | 90447 | [90447-click-safari.json](./90447-click-safari.json) |
 | Click.O.Fast | 100400 | [100400-click-o-fast.json](./100400-click-o-fast.json) |
 | Click&Fight | 81795 | [81795-click-and-fight.json](./81795-click-and-fight.json) |
@@ -13942,6 +13943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Capsules | 423073 | [423073-color-capsules.json](./423073-color-capsules.json) |
 | Color Catch | 24817 | [24817-color-catch.json](./24817-color-catch.json) |
 | Color Chain | 111488 | [111488-color-chain.json](./111488-color-chain.json) |
+| Color Chain Clash | 433504 | [433504-color-chain-clash.json](./433504-color-chain-clash.json) |
 | Color Chains | 227905 | [227905-color-chains.json](./227905-color-chains.json) |
 | Color Chaos | 33943 | [33943-color-chaos.json](./33943-color-chaos.json) |
 | Color Chemistry | 33821 | [33821-color-chemistry.json](./33821-color-chemistry.json) |
@@ -20278,6 +20280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Frontier: Youth | 420879 | [420879-crimson-frontier-youth.json](./420879-crimson-frontier-youth.json) |
 | Crimson Furnace | 381626 | [381626-crimson-furnace.json](./381626-crimson-furnace.json) |
 | Crimson Glaive Sigma | 161601 | [161601-crimson-glaive-sigma.json](./161601-crimson-glaive-sigma.json) |
+| Crimson Grace | 433498 | [433498-crimson-grace.json](./433498-crimson-grace.json) |
 | Crimson Gray | 43141 | [43141-crimson-gray.json](./43141-crimson-gray.json) |
 | Crimson Gray: Dusk and Dawn | 105368 | [105368-crimson-gray-dusk-and-dawn.json](./105368-crimson-gray-dusk-and-dawn.json) |
 | Crimson Hell | 293512 | [293512-crimson-hell.json](./293512-crimson-hell.json) |
@@ -23946,6 +23949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyberpunk 2077 Edgerunners 2 Update | 426005 | [426005-cyberpunk-2077-edgerunners-2-update.json](./426005-cyberpunk-2077-edgerunners-2-update.json) |
 | Cyberpunk 2077: 2.0 Update | 263463 | [263463-cyberpunk-2077-2-0-update.json](./263463-cyberpunk-2077-2-0-update.json) |
 | Cyberpunk 2077: Collector's Edition | 119328 | [119328-cyberpunk-2077-collectors-edition.json](./119328-cyberpunk-2077-collectors-edition.json) |
+| Cyberpunk 2077: Complete Third-Person Overhaul | 433482 | [433482-cyberpunk-2077-complete-third-person-overhaul.json](./433482-cyberpunk-2077-complete-third-person-overhaul.json) |
 | Cyberpunk 2077: Day One Edition | 284480 | [284480-cyberpunk-2077-day-one-edition.json](./284480-cyberpunk-2077-day-one-edition.json) |
 | Cyberpunk 2077: Edgerunners Update | 222969 | [222969-cyberpunk-2077-edgerunners-update.json](./222969-cyberpunk-2077-edgerunners-update.json) |
 | Cyberpunk 2077: Turf Wars | 397607 | [397607-cyberpunk-2077-turf-wars.json](./397607-cyberpunk-2077-turf-wars.json) |
