@@ -512,6 +512,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daily Thread: The Sewing of Discontent | 270121 | [270121-daily-thread-the-sewing-of-discontent.json](./270121-daily-thread-the-sewing-of-discontent.json) |
 | Daily Vrai | 413610 | [413610-daily-vrai.json](./413610-daily-vrai.json) |
 | Daily War Online | 415554 | [415554-daily-war-online.json](./415554-daily-war-online.json) |
+| DailyClue | 433578 | [433578-dailyclue.json](./433578-dailyclue.json) |
 | Daimadou Senryaku Monogatari '95 | 253714 | [253714-daimadou-senryaku-monogatari-95.json](./253714-daimadou-senryaku-monogatari-95.json) |
 | Daimakaimura | 213187 | [213187-daimakaimura.json](./213187-daimakaimura.json) |
 | Daimaou no Bijutsukan to Kaitoudan | 140003 | [140003-daimaou-no-bijutsukan-to-kaitoudan.json](./140003-daimaou-no-bijutsukan-to-kaitoudan.json) |
@@ -12764,6 +12765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diversant | 180294 | [180294-diversant.json](./180294-diversant.json) |
 | Diverse Defenders | 308913 | [308913-diverse-defenders.json](./308913-diverse-defenders.json) |
 | Diverse Order | 183160 | [183160-diverse-order.json](./183160-diverse-order.json) |
+| Diversion | 433605 | [433605-diversion.json](./433605-diversion.json) |
 | Diversion | 97217 | [97217-diversion.json](./97217-diversion.json) |
 | Divertron | 290091 | [290091-divertron.json](./290091-divertron.json) |
 | Divi-Dead | 12420 | [12420-divi-dead.json](./12420-divi-dead.json) |
@@ -15235,6 +15237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DOOM Abort | 202841 | [202841-doom-abort.json](./202841-doom-abort.json) |
 | Doom Absolution | 225487 | [225487-doom-absolution.json](./225487-doom-absolution.json) |
 | Doom Anthology | 332005 | [332005-doom-anthology.json](./332005-doom-anthology.json) |
+| Doom Breaker | 433602 | [433602-doom-breaker.json](./433602-doom-breaker.json) |
 | Doom Brutalist Community Project | 401338 | [401338-doom-brutalist-community-project.json](./401338-doom-brutalist-community-project.json) |
 | Doom Castle | 268867 | [268867-doom-castle.json](./268867-doom-castle.json) |
 | Doom CE | 195432 | [195432-doom-ce.json](./195432-doom-ce.json) |
