@@ -412,7 +412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walk | 407731 | [407731-walk.json](./407731-walk.json) |
 | Walk and Stroll | 239728 | [239728-walk-and-stroll.json](./239728-walk-and-stroll.json) |
 | Walk Around And Do Nothing | 392358 | [392358-walk-around-and-do-nothing.json](./392358-walk-around-and-do-nothing.json) |
-| Walk Around and Do Nothing 2 | 432637 | [432637-walk-around-and-do-nothing-2.json](./432637-walk-around-and-do-nothing-2.json) |
 | Walk Around the World | 414532 | [414532-walk-around-the-world.json](./414532-walk-around-the-world.json) |
 | Walk Around this Place | 229096 | [229096-walk-around-this-place.json](./229096-walk-around-this-place.json) |
 | Walk Hero | 199747 | [199747-walk-hero.json](./199747-walk-hero.json) |
@@ -2639,7 +2638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wasure Yuki | 283804 | [283804-wasure-yuki.json](./283804-wasure-yuki.json) |
 | Wasurenagusa | 112529 | [112529-wasurenagusa.json](./112529-wasurenagusa.json) |
 | Wat A Life | 129023 | [129023-wat-a-life.json](./129023-wat-a-life.json) |
-| Wat Tambors Fishing Jamboree | 432695 | [432695-wat-tambors-fishing-jamboree.json](./432695-wat-tambors-fishing-jamboree.json) |
 | Wat? | 244277 | [244277-wat.json](./244277-wat.json) |
 | Wataju: My Super Fulfilling Real Life | 216786 | [216786-wataju-my-super-fulfilling-real-life.json](./216786-wataju-my-super-fulfilling-real-life.json) |
 | Watamari Part2: A Fake Marriage? | 375295 | [375295-watamari-part2-a-fake-marriage.json](./375295-watamari-part2-a-fake-marriage.json) |
@@ -3532,7 +3530,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WebbVR: The James Webb Space Telescope Virtual Experience | 111631 | [111631-webbvr-the-james-webb-space-telescope-virtual-experience.json](./111631-webbvr-the-james-webb-space-telescope-virtual-experience.json) |
 | Webcam Love | 338387 | [338387-webcam-love.json](./338387-webcam-love.json) |
 | Webcam Sex | 236062 | [236062-webcam-sex.json](./236062-webcam-sex.json) |
-| Webcam Strained | 432917 | [432917-webcam-strained.json](./432917-webcam-strained.json) |
 | WebConfessional | 422150 | [422150-webconfessional.json](./422150-webconfessional.json) |
 | Webcott Dungeon | 244326 | [244326-webcott-dungeon.json](./244326-webcott-dungeon.json) |
 | WebCraft | 282219 | [282219-webcraft.json](./282219-webcraft.json) |
@@ -4260,6 +4257,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whale Fall | 255458 | [255458-whale-fall.json](./255458-whale-fall.json) |
 | Whale Flesh | 331053 | [331053-whale-flesh.json](./331053-whale-flesh.json) |
 | Whale Game Online | 274529 | [274529-whale-game-online.json](./274529-whale-game-online.json) |
+| Whale Game Online O-ceans | 432582 | [432582-whale-game-online-o-ceans.json](./432582-whale-game-online-o-ceans.json) |
 | Whale Island | 105724 | [105724-whale-island.json](./105724-whale-island.json) |
 | Whale Left: Part 1 | 367942 | [367942-whale-left-part-1.json](./367942-whale-left-part-1.json) |
 | Whale Life Simulator | 421106 | [421106-whale-life-simulator.json](./421106-whale-life-simulator.json) |
@@ -8589,7 +8587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woof Blaster | 34553 | [34553-woof-blaster.json](./34553-woof-blaster.json) |
 | WoofChat | 268158 | [268158-woofchat.json](./268158-woofchat.json) |
 | Woofice Chair! | 183525 | [183525-woofice-chair.json](./183525-woofice-chair.json) |
-| Woofstmas | 432621 | [432621-woofstmas.json](./432621-woofstmas.json) |
 | WoofWatch | 396644 | [396644-woofwatch.json](./396644-woofwatch.json) |
 | Woofy Run | 373017 | [373017-woofy-run.json](./373017-woofy-run.json) |
 | Woogles | 321119 | [321119-woogles.json](./321119-woogles.json) |
