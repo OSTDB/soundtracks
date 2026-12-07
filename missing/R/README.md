@@ -894,7 +894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragdoll Blaster | 67691 | [67691-ragdoll-blaster.json](./67691-ragdoll-blaster.json) |
 | Ragdoll Blaster 2 | 66775 | [66775-ragdoll-blaster-2.json](./66775-ragdoll-blaster-2.json) |
 | Ragdoll Blaster 3 | 22857 | [22857-ragdoll-blaster-3.json](./22857-ragdoll-blaster-3.json) |
-| Ragdoll Box | 432779 | [432779-ragdoll-box.json](./432779-ragdoll-box.json) |
 | Ragdoll Boxing Multiplayer | 360670 | [360670-ragdoll-boxing-multiplayer.json](./360670-ragdoll-boxing-multiplayer.json) |
 | Ragdoll Boxing: Match of the Century | 106833 | [106833-ragdoll-boxing-match-of-the-century.json](./106833-ragdoll-boxing-match-of-the-century.json) |
 | Ragdoll Cannon | 316711 | [316711-ragdoll-cannon.json](./316711-ragdoll-cannon.json) |
@@ -2399,7 +2398,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rat Catcher | 257862 | [257862-rat-catcher.json](./257862-rat-catcher.json) |
 | Rat Chaos | 173423 | [173423-rat-chaos.json](./173423-rat-chaos.json) |
 | Rat Chef | 207597 | [207597-rat-chef.json](./207597-rat-chef.json) |
-| Rat Cleaning Crew | 432650 | [432650-rat-cleaning-crew.json](./432650-rat-cleaning-crew.json) |
 | Rat Climber | 330135 | [330135-rat-climber.json](./330135-rat-climber.json) |
 | Rat Dreams | 354731 | [354731-rat-dreams.json](./354731-rat-dreams.json) |
 | Rat Farm | 414418 | [414418-rat-farm.json](./414418-rat-farm.json) |
@@ -2417,7 +2415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rat on a Skateboard | 90439 | [90439-rat-on-a-skateboard.json](./90439-rat-on-a-skateboard.json) |
 | Rat on a Snowboard | 88516 | [88516-rat-on-a-snowboard.json](./88516-rat-on-a-snowboard.json) |
 | Rat on the Run | 78607 | [78607-rat-on-the-run.json](./78607-rat-on-the-run.json) |
-| Rat Overflow | 432883 | [432883-rat-overflow.json](./432883-rat-overflow.json) |
 | Rat Prison | 169584 | [169584-rat-prison.json](./169584-rat-prison.json) |
 | Rat Protocol | 402614 | [402614-rat-protocol.json](./402614-rat-protocol.json) |
 | Rat Quest | 302814 | [302814-rat-quest.json](./302814-rat-quest.json) |
@@ -3261,7 +3258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ready or Not: Dark Waters | 324580 | [324580-ready-or-not-dark-waters.json](./324580-ready-or-not-dark-waters.json) |
 | Ready or Not: Home Invasion | 308700 | [308700-ready-or-not-home-invasion.json](./308700-ready-or-not-home-invasion.json) |
 | Ready or Not: The Deadline is Coming! | 409095 | [409095-ready-or-not-the-deadline-is-coming.json](./409095-ready-or-not-the-deadline-is-coming.json) |
-| Ready or Not: The Fifth Gate | 432870 | [432870-ready-or-not-the-fifth-gate.json](./432870-ready-or-not-the-fifth-gate.json) |
 | Ready or Not: VRO Mod | 360775 | [360775-ready-or-not-vro-mod.json](./360775-ready-or-not-vro-mod.json) |
 | Ready or Nowhere | 413370 | [413370-ready-or-nowhere.json](./413370-ready-or-nowhere.json) |
 | Ready Player Fuck | 97689 | [97689-ready-player-fuck.json](./97689-ready-player-fuck.json) |
@@ -3973,7 +3969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebolt | 360062 | [360062-rebolt.json](./360062-rebolt.json) |
 | Rebons | 68890 | [68890-rebons.json](./68890-rebons.json) |
 | Rebooker | 377415 | [377415-rebooker.json](./377415-rebooker.json) |
-| Reboop | 432873 | [432873-reboop.json](./432873-reboop.json) |
 | Reboot | 171611 | [171611-reboot.json](./171611-reboot.json) |
 | ReBoot | 219015 | [219015-reboot.json](./219015-reboot.json) |
 | ReBoot | 31091 | [31091-reboot.json](./31091-reboot.json) |
@@ -4550,7 +4545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Lightning | 265451 | [265451-red-lightning.json](./265451-red-lightning.json) |
 | Red Lightning | 57630 | [57630-red-lightning.json](./57630-red-lightning.json) |
 | Red Line | 272888 | [272888-red-line.json](./272888-red-line.json) |
-| Red Lines: Modern Grand Strategy | 432649 | [432649-red-lines-modern-grand-strategy.json](./432649-red-lines-modern-grand-strategy.json) |
 | Red List Girls: Andean Flamingo | 236314 | [236314-red-list-girls-andean-flamingo.json](./236314-red-list-girls-andean-flamingo.json) |
 | Red Lucy | 208283 | [208283-red-lucy.json](./208283-red-lucy.json) |
 | Red Machina Teaser: ThoughtJudger | 270939 | [270939-red-machina-teaser-thoughtjudger.json](./270939-red-machina-teaser-thoughtjudger.json) |
@@ -5137,7 +5131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reflection: Puzzle Game | 88170 | [88170-reflection-puzzle-game.json](./88170-reflection-puzzle-game.json) |
 | Reflection: The Greed | 211712 | [211712-reflection-the-greed.json](./211712-reflection-the-greed.json) |
 | Reflections | 22506 | [22506-reflections.json](./22506-reflections.json) |
-| Reflections at Frostkorn | 432762 | [432762-reflections-at-frostkorn.json](./432762-reflections-at-frostkorn.json) |
 | Reflections in Amber | 399672 | [399672-reflections-in-amber.json](./399672-reflections-in-amber.json) |
 | Reflections in Red | 423757 | [423757-reflections-in-red.json](./423757-reflections-in-red.json) |
 | Reflections Life: Equilibrium | 106451 | [106451-reflections-life-equilibrium.json](./106451-reflections-life-equilibrium.json) |
@@ -5325,7 +5318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rehabbers | 127596 | [127596-rehabbers.json](./127596-rehabbers.json) |
 | ReHack | 84031 | [84031-rehack.json](./84031-rehack.json) |
 | RehAIbilitation | 257561 | [257561-rehaibilitation.json](./257561-rehaibilitation.json) |
-| Rehang: A Museum Sorting Game | 432686 | [432686-rehang-a-museum-sorting-game.json](./432686-rehang-a-museum-sorting-game.json) |
 | ReHarmony | 277457 | [277457-reharmony.json](./277457-reharmony.json) |
 | Rehaunted | 410924 | [410924-rehaunted.json](./410924-rehaunted.json) |
 | Rehearsal Unheard | 397472 | [397472-rehearsal-unheard.json](./397472-rehearsal-unheard.json) |
@@ -6019,7 +6011,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reouija Sleepover | 214436 | [214436-reouija-sleepover.json](./214436-reouija-sleepover.json) |
 | Reoxia | 399240 | [399240-reoxia.json](./399240-reoxia.json) |
 | Repair Adventure | 265531 | [265531-repair-adventure.json](./265531-repair-adventure.json) |
-| Repair Guru | 432858 | [432858-repair-guru.json](./432858-repair-guru.json) |
 | Repair Plane | 303790 | [303790-repair-plane.json](./303790-repair-plane.json) |
 | Repair Programming | 181140 | [181140-repair-programming.json](./181140-repair-programming.json) |
 | Repair Shop | 181317 | [181317-repair-shop.json](./181317-repair-shop.json) |
@@ -9861,7 +9852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RoadKill | 4089 | [4089-roadkill.json](./4089-roadkill.json) |
 | Roadkill Agora | 331804 | [331804-roadkill-agora.json](./331804-roadkill-agora.json) |
 | Roadkill Raceway | 235176 | [235176-roadkill-raceway.json](./235176-roadkill-raceway.json) |
-| Roadless | 432888 | [432888-roadless.json](./432888-roadless.json) |
 | Roadlike | 311547 | [311547-roadlike.json](./311547-roadlike.json) |
 | RoadOut | 140794 | [140794-roadout.json](./140794-roadout.json) |
 | RoadPipe | 261604 | [261604-roadpipe.json](./261604-roadpipe.json) |
@@ -14823,7 +14813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Russian Hut Simulator | 292181 | [292181-russian-hut-simulator.json](./292181-russian-hut-simulator.json) |
 | Russian Life Simulator | 118022 | [118022-russian-life-simulator.json](./118022-russian-life-simulator.json) |
 | Russian Love Story | 104552 | [104552-russian-love-story.json](./104552-russian-love-story.json) |
-| Russian Mahjong Khorosho! | 432848 | [432848-russian-mahjong-khorosho.json](./432848-russian-mahjong-khorosho.json) |
 | Russian Mailman Simulator | 157496 | [157496-russian-mailman-simulator.json](./157496-russian-mailman-simulator.json) |
 | Russian Overkill | 134501 | [134501-russian-overkill.json](./134501-russian-overkill.json) |
 | Russian Pawn Store | 211749 | [211749-russian-pawn-store.json](./211749-russian-pawn-store.json) |
