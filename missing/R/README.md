@@ -9922,7 +9922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ROAM: Wild Horse Simulator | 326365 | [326365-roam-wild-horse-simulator.json](./326365-roam-wild-horse-simulator.json) |
 | Roamaor | 249314 | [249314-roamaor.json](./249314-roamaor.json) |
 | Roamer | 431095 | [431095-roamer.json](./431095-roamer.json) |
-| Roamigo: Open City Adventure | 432932 | [432932-roamigo-open-city-adventure.json](./432932-roamigo-open-city-adventure.json) |
 | Roaming Backrooms | 265156 | [265156-roaming-backrooms.json](./265156-roaming-backrooms.json) |
 | Roaming the Stars | 196970 | [196970-roaming-the-stars.json](./196970-roaming-the-stars.json) |
 | Roaming through the Rivers | 214731 | [214731-roaming-through-the-rivers.json](./214731-roaming-through-the-rivers.json) |
