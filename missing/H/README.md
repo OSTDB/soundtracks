@@ -2967,7 +2967,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatoful Boyfriend: Holiday Star | 14397 | [14397-hatoful-boyfriend-holiday-star.json](./14397-hatoful-boyfriend-holiday-star.json) |
 | Hatomo Battles the Yomi Demons | 281316 | [281316-hatomo-battles-the-yomi-demons.json](./281316-hatomo-battles-the-yomi-demons.json) |
 | Hatone | 260620 | [260620-hatone.json](./260620-hatone.json) |
-| Hatrallot | 432184 | [432184-hatrallot.json](./432184-hatrallot.json) |
 | Hatred | 7857 | [7857-hatred.json](./7857-hatred.json) |
 | Hatred and Blood | 371769 | [371769-hatred-and-blood.json](./371769-hatred-and-blood.json) |
 | Hatris | 265016 | [265016-hatris.json](./265016-hatris.json) |
@@ -3527,7 +3526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hazard Protocol | 280335 | [280335-hazard-protocol.json](./280335-hazard-protocol.json) |
 | Hazard Run | 25805 | [25805-hazard-run.json](./25805-hazard-run.json) |
 | Hazard School: Bully Fight | 234430 | [234430-hazard-school-bully-fight.json](./234430-hazard-school-bully-fight.json) |
-| Hazard Suits | 432198 | [432198-hazard-suits.json](./432198-hazard-suits.json) |
 | Hazard Versus | 353393 | [353393-hazard-versus.json](./353393-hazard-versus.json) |
 | Hazard Voyage | 420491 | [420491-hazard-voyage.json](./420491-hazard-voyage.json) |
 | Hazard: Let Us Out! | 346336 | [346336-hazard-let-us-out.json](./346336-hazard-let-us-out.json) |
@@ -4208,7 +4206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heathen's Forge | 176658 | [176658-heathens-forge.json](./176658-heathens-forge.json) |
 | Heather The Smither | 297961 | [297961-heather-the-smither.json](./297961-heather-the-smither.json) |
 | Heather Wreath: The Reporter | 340423 | [340423-heather-wreath-the-reporter.json](./340423-heather-wreath-the-reporter.json) |
-| Heather's Haunted House Party | 432326 | [432326-heathers-haunted-house-party.json](./432326-heathers-haunted-house-party.json) |
 | Heathkit DND | 2881 | [2881-heathkit-dnd.json](./2881-heathkit-dnd.json) |
 | Heathrow | 92752 | [92752-heathrow.json](./92752-heathrow.json) |
 | Heathrow International Air Traffic Control | 133440 | [133440-heathrow-international-air-traffic-control.json](./133440-heathrow-international-air-traffic-control.json) |
@@ -7481,7 +7478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hex Mahjong 3D | 200133 | [200133-hex-mahjong-3d.json](./200133-hex-mahjong-3d.json) |
 | Hex Mech Ball | 417126 | [417126-hex-mech-ball.json](./417126-hex-mech-ball.json) |
 | Hex Mechs | 103555 | [103555-hex-mechs.json](./103555-hex-mechs.json) |
-| Hex Merge Puzzle | 432289 | [432289-hex-merge-puzzle.json](./432289-hex-merge-puzzle.json) |
 | Hex of Steel | 147277 | [147277-hex-of-steel.json](./147277-hex-of-steel.json) |
 | Hex of the Lich | 164889 | [164889-hex-of-the-lich.json](./164889-hex-of-the-lich.json) |
 | Hex Park | 380134 | [380134-hex-park.json](./380134-hex-park.json) |
@@ -7717,7 +7713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexen: Beyond Heretic | 93643 | [93643-hexen-beyond-heretic.json](./93643-hexen-beyond-heretic.json) |
 | Hexen: Deathkings of the Dark Citadel | 360253 | [360253-hexen-deathkings-of-the-dark-citadel.json](./360253-hexen-deathkings-of-the-dark-citadel.json) |
 | Hexen: Deathkings of the Dark Citadel | 8851 | [8851-hexen-deathkings-of-the-dark-citadel.json](./8851-hexen-deathkings-of-the-dark-citadel.json) |
-| Hexen: Mists of Mauristen | 432260 | [432260-hexen-mists-of-mauristen.json](./432260-hexen-mists-of-mauristen.json) |
 | Hexen: Veil of Darkness | 298754 | [298754-hexen-veil-of-darkness.json](./298754-hexen-veil-of-darkness.json) |
 | Hexen: Vestiges of Grandeur | 360254 | [360254-hexen-vestiges-of-grandeur.json](./360254-hexen-vestiges-of-grandeur.json) |
 | HexenHold | 340469 | [340469-hexenhold.json](./340469-hexenhold.json) |
@@ -7803,7 +7798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HexRoller | 253015 | [253015-hexroller.json](./253015-hexroller.json) |
 | Hexseeker | 289285 | [289285-hexseeker.json](./289285-hexseeker.json) |
 | Hexsequence | 176153 | [176153-hexsequence.json](./176153-hexsequence.json) |
-| Hexstead | 432276 | [432276-hexstead.json](./432276-hexstead.json) |
 | HexSwarm: Hostile Worlds | 389721 | [389721-hexswarm-hostile-worlds.json](./389721-hexswarm-hostile-worlds.json) |
 | Hextalia | 353966 | [353966-hextalia.json](./353966-hextalia.json) |
 | HexTD | 212834 | [212834-hextd.json](./212834-hextd.json) |
@@ -8696,7 +8690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hide and Shriek | 25341 | [25341-hide-and-shriek.json](./25341-hide-and-shriek.json) |
 | Hide and Sink | 410928 | [410928-hide-and-sink.json](./410928-hide-and-sink.json) |
 | Hide for Cat: All for the Best | 269993 | [269993-hide-for-cat-all-for-the-best.json](./269993-hide-for-cat-all-for-the-best.json) |
-| Hide Game | 432194 | [432194-hide-game.json](./432194-hide-game.json) |
 | Hide In Dummy | 335233 | [335233-hide-in-dummy.json](./335233-hide-in-dummy.json) |
 | Hide N Seek : Mini Games | 104724 | [104724-hide-n-seek-mini-games.json](./104724-hide-n-seek-mini-games.json) |
 | Hide N Seek VR | 74938 | [74938-hide-n-seek-vr.json](./74938-hide-n-seek-vr.json) |
@@ -11397,7 +11390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoop Dynasty: Rise of a Legend | 411682 | [411682-hoop-dynasty-rise-of-a-legend.json](./411682-hoop-dynasty-rise-of-a-legend.json) |
 | Hoop Fever | 90691 | [90691-hoop-fever.json](./90691-hoop-fever.json) |
 | Hoop Fighters | 236724 | [236724-hoop-fighters.json](./236724-hoop-fighters.json) |
-| Hoop Flick | 432296 | [432296-hoop-flick.json](./432296-hoop-flick.json) |
 | Hoop Gawds | 143899 | [143899-hoop-gawds.json](./143899-hoop-gawds.json) |
 | Hoop Land | 250996 | [250996-hoop-land.json](./250996-hoop-land.json) |
 | Hoop League Tactics | 237604 | [237604-hoop-league-tactics.json](./237604-hoop-league-tactics.json) |
