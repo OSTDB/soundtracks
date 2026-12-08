@@ -634,7 +634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacman for GEM | 70052 | [70052-pacman-for-gem.json](./70052-pacman-for-gem.json) |
 | PacMan Platform | 432755 | [432755-pacman-platform.json](./432755-pacman-platform.json) |
 | PacMan Platform 2 | 338064 | [338064-pacman-platform-2.json](./338064-pacman-platform-2.json) |
-| PacMan War | 431807 | [431807-pacman-war.json](./431807-pacman-war.json) |
 | Pacman Worlds | 321645 | [321645-pacman-worlds.json](./321645-pacman-worlds.json) |
 | Pacman: Google Maps | 364410 | [364410-pacman-google-maps.json](./364410-pacman-google-maps.json) |
 | Pacman2 | 62686 | [62686-pacman2.json](./62686-pacman2.json) |
@@ -1521,7 +1520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panic Park | 62238 | [62238-panic-park.json](./62238-panic-park.json) |
 | Panic Party | 134631 | [134631-panic-party.json](./134631-panic-party.json) |
 | Panic Party | 183675 | [183675-panic-party.json](./183675-panic-party.json) |
-| Panic Point | 431728 | [431728-panic-point.json](./431728-panic-point.json) |
 | Panic Porcupine | 197510 | [197510-panic-porcupine.json](./197510-panic-porcupine.json) |
 | Panic Protocol | 390769 | [390769-panic-protocol.json](./390769-panic-protocol.json) |
 | Panic Pump - Can you save them ALL? | 76069 | [76069-panic-pump-can-you-save-them-all.json](./76069-panic-pump-can-you-save-them-all.json) |
@@ -2938,7 +2936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parry Counter | 414476 | [414476-parry-counter.json](./414476-parry-counter.json) |
 | Parry de Bougai! Dual Runner | 355190 | [355190-parry-de-bougai-dual-runner.json](./355190-parry-de-bougai-dual-runner.json) |
 | Parry King | 263044 | [263044-parry-king.json](./263044-parry-king.json) |
-| Parry the Bullet | 431866 | [431866-parry-the-bullet.json](./431866-parry-the-bullet.json) |
 | Parrydox: Battle of the Alamo | 389930 | [389930-parrydox-battle-of-the-alamo.json](./389930-parrydox-battle-of-the-alamo.json) |
 | Parrygon | 424656 | [424656-parrygon.json](./424656-parrygon.json) |
 | ParryMaster | 374810 | [374810-parrymaster.json](./374810-parrymaster.json) |
@@ -4868,7 +4865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pente Grammai | 384138 | [384138-pente-grammai.json](./384138-pente-grammai.json) |
 | Pente Grammai | 384140 | [384140-pente-grammai.json](./384140-pente-grammai.json) |
 | Penthos | 178070 | [178070-penthos.json](./178070-penthos.json) |
-| Penthos | 431798 | [431798-penthos.json](./431798-penthos.json) |
 | Penthouse Electric Jigsaw | 119301 | [119301-penthouse-electric-jigsaw.json](./119301-penthouse-electric-jigsaw.json) |
 | Penthouse Interactive: Virtual Photo Shoot Vol. 1 | 254498 | [254498-penthouse-interactive-virtual-photo-shoot-vol-1.json](./254498-penthouse-interactive-virtual-photo-shoot-vol-1.json) |
 | Pentimento | 391022 | [391022-pentimento.json](./391022-pentimento.json) |
@@ -10677,7 +10673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Sea | 306189 | [306189-planet-sea.json](./306189-planet-sea.json) |
 | Planet Sheen: Been There, Sheen That! | 334937 | [334937-planet-sheen-been-there-sheen-that.json](./334937-planet-sheen-been-there-sheen-that.json) |
 | Planet Shield | 426537 | [426537-planet-shield.json](./426537-planet-shield.json) |
-| Planet Sim | 431768 | [431768-planet-sim.json](./431768-planet-sim.json) |
 | Planet Simulation | 63207 | [63207-planet-simulation.json](./63207-planet-simulation.json) |
 | Planet Smash | 220235 | [220235-planet-smash.json](./220235-planet-smash.json) |
 | Planet Smasher | 31434 | [31434-planet-smasher.json](./31434-planet-smasher.json) |
@@ -10953,7 +10948,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies: Original Edition | 310568 | [310568-plants-vs-zombies-original-edition.json](./310568-plants-vs-zombies-original-edition.json) |
 | Plants vs. Zombies: Project Hot Tub | 284391 | [284391-plants-vs-zombies-project-hot-tub.json](./284391-plants-vs-zombies-project-hot-tub.json) |
 | Plants vs. Zombies: Replanted | 358529 | [358529-plants-vs-zombies-replanted.json](./358529-plants-vs-zombies-replanted.json) |
-| Plants vs. Zombies: Road Trip | 431782 | [431782-plants-vs-zombies-road-trip.json](./431782-plants-vs-zombies-road-trip.json) |
 | Plants vs. Zombies: The Last Stand | 124429 | [124429-plants-vs-zombies-the-last-stand.json](./124429-plants-vs-zombies-the-last-stand.json) |
 | Plants vs. Zombies: Ultimate | 375744 | [375744-plants-vs-zombies-ultimate.json](./375744-plants-vs-zombies-ultimate.json) |
 | Plants War | 65331 | [65331-plants-war.json](./65331-plants-war.json) |
@@ -10997,7 +10991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plasmorphosis | 329537 | [329537-plasmorphosis.json](./329537-plasmorphosis.json) |
 | Plaster World | 57067 | [57067-plaster-world.json](./57067-plaster-world.json) |
 | Plastic | 236568 | [236568-plastic.json](./236568-plastic.json) |
-| Plastic Bag Inc. | 431615 | [431615-plastic-bag-inc.json](./431615-plastic-bag-inc.json) |
 | Plastic Battlegrounds | 363959 | [363959-plastic-battlegrounds.json](./363959-plastic-battlegrounds.json) |
 | Plastic Beach | 285599 | [285599-plastic-beach.json](./285599-plastic-beach.json) |
 | Plastic Blue: lofi beats to study and sleep to | 174013 | [174013-plastic-blue-lofi-beats-to-study-and-sleep-to.json](./174013-plastic-blue-lofi-beats-to-study-and-sleep-to.json) |
@@ -12313,7 +12306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Point Zero: Victoria | 390084 | [390084-point-zero-victoria.json](./390084-point-zero-victoria.json) |
 | Point'n'Click Lovers: Daedalic Adventure Bundle | 283723 | [283723-pointnclick-lovers-daedalic-adventure-bundle.json](./283723-pointnclick-lovers-daedalic-adventure-bundle.json) |
 | Point4Point | 292195 | [292195-point4point.json](./292195-point4point.json) |
-| Pointaway | 431641 | [431641-pointaway.json](./431641-pointaway.json) |
 | Pointblank | 131216 | [131216-pointblank.json](./131216-pointblank.json) |
 | Pointless Climb | 425019 | [425019-pointless-climb.json](./425019-pointless-climb.json) |
 | Pointless Fighting | 360129 | [360129-pointless-fighting.json](./360129-pointless-fighting.json) |
@@ -17067,7 +17059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prison Breaker | 386091 | [386091-prison-breaker.json](./386091-prison-breaker.json) |
 | Prison Bros | 184957 | [184957-prison-bros.json](./184957-prison-bros.json) |
 | Prison Chainball Massacre | 75170 | [75170-prison-chainball-massacre.json](./75170-prison-chainball-massacre.json) |
-| Prison Chef Simulator | 431754 | [431754-prison-chef-simulator.json](./431754-prison-chef-simulator.json) |
 | Prison City | 226729 | [226729-prison-city.json](./226729-prison-city.json) |
 | Prison Colony: A Convict's Tale | 260554 | [260554-prison-colony-a-convicts-tale.json](./260554-prison-colony-a-convicts-tale.json) |
 | Prison Control: Idle Prison Tycoon | 424063 | [424063-prison-control-idle-prison-tycoon.json](./424063-prison-control-idle-prison-tycoon.json) |
@@ -18031,7 +18022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Bloom | 249706 | [249706-project-bloom.json](./249706-project-bloom.json) |
 | Project Blue | 137766 | [137766-project-blue.json](./137766-project-blue.json) |
 | Project Blue Book: Hidden Mysteries | 157917 | [157917-project-blue-book-hidden-mysteries.json](./157917-project-blue-book-hidden-mysteries.json) |
-| Project Blue Files: Classified | 431618 | [431618-project-blue-files-classified.json](./431618-project-blue-files-classified.json) |
 | Project Blur | 372086 | [372086-project-blur.json](./372086-project-blur.json) |
 | Project Bob | 293013 | [293013-project-bob.json](./293013-project-bob.json) |
 | Project Bonfire | 264299 | [264299-project-bonfire.json](./264299-project-bonfire.json) |
@@ -20257,7 +20247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puppets Party: Friendship Destroyer | 164143 | [164143-puppets-party-friendship-destroyer.json](./164143-puppets-party-friendship-destroyer.json) |
 | Puppets' Dream TD | 261639 | [261639-puppets-dream-td.json](./261639-puppets-dream-td.json) |
 | PuppetShow: Arrogance Effect | 106843 | [106843-puppetshow-arrogance-effect.json](./106843-puppetshow-arrogance-effect.json) |
-| PuppetShow: Arrogance Effect - Collector's Edition | 431637 | [431637-puppetshow-arrogance-effect-collectors-edition.json](./431637-puppetshow-arrogance-effect-collectors-edition.json) |
 | PuppetShow: Bloody Rosie - Collector's Edition | 369276 | [369276-puppetshow-bloody-rosie-collectors-edition.json](./369276-puppetshow-bloody-rosie-collectors-edition.json) |
 | PuppetShow: Destiny Undone | 63571 | [63571-puppetshow-destiny-undone.json](./63571-puppetshow-destiny-undone.json) |
 | PuppetShow: Destiny Undone - Collector's Edition | 105749 | [105749-puppetshow-destiny-undone-collectors-edition.json](./105749-puppetshow-destiny-undone-collectors-edition.json) |
@@ -20269,7 +20258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PuppetShow: Lightning Strikes - Collector's Edition | 115259 | [115259-puppetshow-lightning-strikes-collectors-edition.json](./115259-puppetshow-lightning-strikes-collectors-edition.json) |
 | PuppetShow: Mystery of Joyville | 25926 | [25926-puppetshow-mystery-of-joyville.json](./25926-puppetshow-mystery-of-joyville.json) |
 | PuppetShow: Poetic Justice | 187912 | [187912-puppetshow-poetic-justice.json](./187912-puppetshow-poetic-justice.json) |
-| PuppetShow: Poetic Justice - Collector's Edition | 431636 | [431636-puppetshow-poetic-justice-collectors-edition.json](./431636-puppetshow-poetic-justice-collectors-edition.json) |
 | PuppetShow: Porcelain Smile | 140277 | [140277-puppetshow-porcelain-smile.json](./140277-puppetshow-porcelain-smile.json) |
 | PuppetShow: Porcelain Smile - Collector's Edition | 115526 | [115526-puppetshow-porcelain-smile-collectors-edition.json](./115526-puppetshow-porcelain-smile-collectors-edition.json) |
 | PuppetShow: Return to Joyville | 140278 | [140278-puppetshow-return-to-joyville.json](./140278-puppetshow-return-to-joyville.json) |
