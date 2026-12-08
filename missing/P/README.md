@@ -4070,7 +4070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Payday: The Heist - Wolfpack | 167701 | [167701-payday-the-heist-wolfpack.json](./167701-payday-the-heist-wolfpack.json) |
 | Payday: Wolf Pack | 240931 | [240931-payday-wolf-pack.json](./240931-payday-wolf-pack.json) |
 | Paydirt | 387036 | [387036-paydirt.json](./387036-paydirt.json) |
-| Paydirt | 431984 | [431984-paydirt.json](./431984-paydirt.json) |
 | PayGame | 347563 | [347563-paygame.json](./347563-paygame.json) |
 | Payload | 174454 | [174454-payload.json](./174454-payload.json) |
 | Payload | 175919 | [175919-payload.json](./175919-payload.json) |
@@ -4237,7 +4236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peacemaker: Protect, Search & Destroy | 382364 | [382364-peacemaker-protect-search-and-destroy.json](./382364-peacemaker-protect-search-and-destroy.json) |
 | Peacemaker: The Die Is Cast | 419314 | [419314-peacemaker-the-die-is-cast.json](./419314-peacemaker-the-die-is-cast.json) |
 | Peacequarium | 312707 | [312707-peacequarium.json](./312707-peacequarium.json) |
-| Peaceward Chronicles | 432121 | [432121-peaceward-chronicles.json](./432121-peaceward-chronicles.json) |
 | Peach | 313650 | [313650-peach.json](./313650-peach.json) |
 | Peach & Daisy: The Royal Games | 48569 | [48569-peach-and-daisy-the-royal-games.json](./48569-peach-and-daisy-the-royal-games.json) |
 | Peach Blood | 112239 | [112239-peach-blood.json](./112239-peach-blood.json) |
@@ -4772,7 +4770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penile Devastation | 271059 | [271059-penile-devastation.json](./271059-penile-devastation.json) |
 | Penimorta | 166954 | [166954-penimorta.json](./166954-penimorta.json) |
 | Penis Bird | 418629 | [418629-penis-bird.json](./418629-penis-bird.json) |
-| Penis Bird: The Peckered Flag | 432085 | [432085-penis-bird-the-peckered-flag.json](./432085-penis-bird-the-peckered-flag.json) |
 | Penis Simulator | 403024 | [403024-penis-simulator.json](./403024-penis-simulator.json) |
 | Penitence | 201684 | [201684-penitence.json](./201684-penitence.json) |
 | Penitent Dead | 246139 | [246139-penitent-dead.json](./246139-penitent-dead.json) |
@@ -10948,7 +10945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies: Garden Warfare 2 - Deluxe Edition | 81997 | [81997-plants-vs-zombies-garden-warfare-2-deluxe-edition.json](./81997-plants-vs-zombies-garden-warfare-2-deluxe-edition.json) |
 | Plants vs. Zombies: Garden Warfare 2 - No-Brainerz Upgrade | 225460 | [225460-plants-vs-zombies-garden-warfare-2-no-brainerz-upgrade.json](./225460-plants-vs-zombies-garden-warfare-2-no-brainerz-upgrade.json) |
 | Plants vs. Zombies: GOTY Edition | 20546 | [20546-plants-vs-zombies-goty-edition.json](./20546-plants-vs-zombies-goty-edition.json) |
-| Plants vs. Zombies: Harvest Season | 432086 | [432086-plants-vs-zombies-harvest-season.json](./432086-plants-vs-zombies-harvest-season.json) |
 | Plants vs. Zombies: Heroes | 25230 | [25230-plants-vs-zombies-heroes.json](./25230-plants-vs-zombies-heroes.json) |
 | Plants vs. Zombies: Match | 287877 | [287877-plants-vs-zombies-match.json](./287877-plants-vs-zombies-match.json) |
 | Plants vs. Zombies: Original Edition | 310568 | [310568-plants-vs-zombies-original-edition.json](./310568-plants-vs-zombies-original-edition.json) |
@@ -12689,7 +12685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Blue Kaizo | 268065 | [268065-pokemon-blue-kaizo.json](./268065-pokemon-blue-kaizo.json) |
 | Pokémon Blue Randomizer | 329874 | [329874-pokemon-blue-randomizer.json](./329874-pokemon-blue-randomizer.json) |
 | Pokemon Bois | 250467 | [250467-pokemon-bois.json](./250467-pokemon-bois.json) |
-| Pokémon Boundless Black 2 | 432055 | [432055-pokemon-boundless-black-2.json](./432055-pokemon-boundless-black-2.json) |
 | Pokémon Box: Ruby & Sapphire | 93046 | [93046-pokemon-box-ruby-and-sapphire.json](./93046-pokemon-box-ruby-and-sapphire.json) |
 | Pokemon Breeder | 196863 | [196863-pokemon-breeder.json](./196863-pokemon-breeder.json) |
 | Pokémon Brilliant Diamond | 144051 | [144051-pokemon-brilliant-diamond.json](./144051-pokemon-brilliant-diamond.json) |
@@ -14187,7 +14182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PolyRoyale | 364034 | [364034-polyroyale.json](./364034-polyroyale.json) |
 | Polyrun | 120960 | [120960-polyrun.json](./120960-polyrun.json) |
 | Polysemy‌ | 326187 | [326187-polysemy.json](./326187-polysemy.json) |
-| Polyshape: Morph Run | 431889 | [431889-polyshape-morph-run.json](./431889-polyshape-morph-run.json) |
 | PolyShot | 190831 | [190831-polyshot.json](./190831-polyshot.json) |
 | Polyslime | 173230 | [173230-polyslime.json](./173230-polyslime.json) |
 | PolySouls | 348017 | [348017-polysouls.json](./348017-polysouls.json) |
@@ -14908,7 +14902,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Porcelain Panic | 86643 | [86643-porcelain-panic.json](./86643-porcelain-panic.json) |
 | Porcelain Tales | 186031 | [186031-porcelain-tales.json](./186031-porcelain-tales.json) |
 | Porcelana | 187557 | [187557-porcelana.json](./187557-porcelana.json) |
-| Porchlight | 432115 | [432115-porchlight.json](./432115-porchlight.json) |
 | Porcini | 148999 | [148999-porcini.json](./148999-porcini.json) |
 | Porcuball | 96122 | [96122-porcuball.json](./96122-porcuball.json) |
 | Porcunipine | 35684 | [35684-porcunipine.json](./35684-porcunipine.json) |
