@@ -632,6 +632,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacman Club | 289882 | [289882-pacman-club.json](./289882-pacman-club.json) |
 | Pacman Cube | 230500 | [230500-pacman-cube.json](./230500-pacman-cube.json) |
 | Pacman for GEM | 70052 | [70052-pacman-for-gem.json](./70052-pacman-for-gem.json) |
+| PacMan Platform | 432755 | [432755-pacman-platform.json](./432755-pacman-platform.json) |
 | PacMan Platform 2 | 338064 | [338064-pacman-platform-2.json](./338064-pacman-platform-2.json) |
 | PacMan War | 431807 | [431807-pacman-war.json](./431807-pacman-war.json) |
 | Pacman Worlds | 321645 | [321645-pacman-worlds.json](./321645-pacman-worlds.json) |
@@ -1029,7 +1030,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pakistan Quiz | 329411 | [329411-pakistan-quiz.json](./329411-pakistan-quiz.json) |
 | Pakka Pets Village | 230212 | [230212-pakka-pets-village.json](./230212-pakka-pets-village.json) |
 | Pakku Pony | 374671 | [374671-pakku-pony.json](./374671-pakku-pony.json) |
-| Paklonk! | 432153 | [432153-paklonk.json](./432153-paklonk.json) |
 | Paklyx | 382809 | [382809-paklyx.json](./382809-paklyx.json) |
 | Pako | 9568 | [9568-pako.json](./9568-pako.json) |
 | Pako 3 | 188261 | [188261-pako-3.json](./188261-pako-3.json) |
@@ -1183,6 +1183,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palmora | 348679 | [348679-palmora.json](./348679-palmora.json) |
 | PalmRide | 166785 | [166785-palmride.json](./166785-palmride.json) |
 | PalmRide: After Flight | 288754 | [288754-palmride-after-flight.json](./288754-palmride-after-flight.json) |
+| Palmsear Sands | 432698 | [432698-palmsear-sands.json](./432698-palmsear-sands.json) |
 | Palmvil Haunted Villa | 371142 | [371142-palmvil-haunted-villa.json](./371142-palmvil-haunted-villa.json) |
 | Palmyra Orphanage | 120719 | [120719-palmyra-orphanage.json](./120719-palmyra-orphanage.json) |
 | Palmyra: Nessa no Umi to Binaru Senki | 194924 | [194924-palmyra-nessa-no-umi-to-binaru-senki.json](./194924-palmyra-nessa-no-umi-to-binaru-senki.json) |
@@ -6429,6 +6430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phil's Contract | 312184 | [312184-phils-contract.json](./312184-phils-contract.json) |
 | Philana and the Elixir of Life | 154041 | [154041-philana-and-the-elixir-of-life.json](./154041-philana-and-the-elixir-of-life.json) |
 | Philatelist | 314206 | [314206-philatelist.json](./314206-philatelist.json) |
+| Philateloids | 432759 | [432759-philateloids.json](./432759-philateloids.json) |
 | Phileas Fogg's Balloon Battles | 98235 | [98235-phileas-foggs-balloon-battles.json](./98235-phileas-foggs-balloon-battles.json) |
 | PhilGood | 121189 | [121189-philgood.json](./121189-philgood.json) |
 | Philia: the Sequel to Elansar | 33706 | [33706-philia-the-sequel-to-elansar.json](./33706-philia-the-sequel-to-elansar.json) |
@@ -12830,6 +12832,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Emerald Imperium | 329650 | [329650-pokemon-emerald-imperium.json](./329650-pokemon-emerald-imperium.json) |
 | Pokémon Emerald Kaizo | 172744 | [172744-pokemon-emerald-kaizo.json](./172744-pokemon-emerald-kaizo.json) |
 | Pokémon Emerald Legacy | 323041 | [323041-pokemon-emerald-legacy.json](./323041-pokemon-emerald-legacy.json) |
+| Pokémon Emerald Omega | 432684 | [432684-pokemon-emerald-omega.json](./432684-pokemon-emerald-omega.json) |
 | Pokémon Emerald Randomizer | 243999 | [243999-pokemon-emerald-randomizer.json](./243999-pokemon-emerald-randomizer.json) |
 | Pokémon Emerald Rogue | 221244 | [221244-pokemon-emerald-rogue.json](./221244-pokemon-emerald-rogue.json) |
 | Pokémon Emerald Rogue V2 | 308386 | [308386-pokemon-emerald-rogue-v2.json](./308386-pokemon-emerald-rogue-v2.json) |
@@ -13041,6 +13044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Myth | 266156 | [266156-pokemon-myth.json](./266156-pokemon-myth.json) |
 | Pokémon Myth 2 | 415745 | [415745-pokemon-myth-2.json](./415745-pokemon-myth-2.json) |
 | Pokémon Mythic Silver | 337425 | [337425-pokemon-mythic-silver.json](./337425-pokemon-mythic-silver.json) |
+| Pokémon Mythics Arceus | 432679 | [432679-pokemon-mythics-arceus.json](./432679-pokemon-mythics-arceus.json) |
 | Pokémon Nameless FireRed Project | 213034 | [213034-pokemon-nameless-firered-project.json](./213034-pokemon-nameless-firered-project.json) |
 | Pokémon Nameless Version | 381791 | [381791-pokemon-nameless-version.json](./381791-pokemon-nameless-version.json) |
 | Pokémon Naranja | 241669 | [241669-pokemon-naranja.json](./241669-pokemon-naranja.json) |
