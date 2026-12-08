@@ -7209,6 +7209,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Firewall | 230955 | [230955-firewall.json](./230955-firewall.json) |
 | Firewall Zero Hour | 76966 | [76966-firewall-zero-hour.json](./76966-firewall-zero-hour.json) |
 | Firewall: Cyber Defense | 295152 | [295152-firewall-cyber-defense.json](./295152-firewall-cyber-defense.json) |
+| Firewall: Defend the Grid | 433423 | [433423-firewall-defend-the-grid.json](./433423-firewall-defend-the-grid.json) |
 | Firewall: Man vs. Machine | 217880 | [217880-firewall-man-vs-machine.json](./217880-firewall-man-vs-machine.json) |
 | Firewar | 146989 | [146989-firewar.json](./146989-firewar.json) |
 | Firewatch: Audio Tour | 251228 | [251228-firewatch-audio-tour.json](./251228-firewatch-audio-tour.json) |
