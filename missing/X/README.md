@@ -1169,7 +1169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xump Jump | 211373 | [211373-xump-jump.json](./211373-xump-jump.json) |
 | Xump: The Final Run | 138434 | [138434-xump-the-final-run.json](./138434-xump-the-final-run.json) |
 | Xump: The Final Run | 153828 | [153828-xump-the-final-run.json](./153828-xump-the-final-run.json) |
-| Xùn Lóng Wùyǔ | 432046 | [432046-xun-long-wuyu.json](./432046-xun-long-wuyu.json) |
 | Xurb | 292382 | [292382-xurb.json](./292382-xurb.json) |
 | Xuxa | 245613 | [245613-xuxa.json](./245613-xuxa.json) |
 | Xuxa | 281455 | [281455-xuxa.json](./281455-xuxa.json) |
