@@ -3367,6 +3367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scavengers of the Mutant World | 70185 | [70185-scavengers-of-the-mutant-world.json](./70185-scavengers-of-the-mutant-world.json) |
 | Scavland | 339674 | [339674-scavland.json](./339674-scavland.json) |
 | Scawy Game | 414867 | [414867-scawy-game.json](./414867-scawy-game.json) |
+| SCDA V1 Recomp | 433428 | [433428-scda-v1-recomp.json](./433428-scda-v1-recomp.json) |
 | SCE_2 | 392835 | [392835-sce-2.json](./392835-sce-2.json) |
 | Scéal | 31951 | [31951-sceal.json](./31951-sceal.json) |
 | Scelestum | 175922 | [175922-scelestum.json](./175922-scelestum.json) |
@@ -8793,6 +8794,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shark Attack: Fish Predator Ocean Sea Adventure Survival | 233794 | [233794-shark-attack-fish-predator-ocean-sea-adventure-survival.json](./233794-shark-attack-fish-predator-ocean-sea-adventure-survival.json) |
 | Shark Bridge Card Game | 87120 | [87120-shark-bridge-card-game.json](./87120-shark-bridge-card-game.json) |
 | Shark Castle | 123556 | [123556-shark-castle.json](./123556-shark-castle.json) |
+| Shark Cave | 433469 | [433469-shark-cave.json](./433469-shark-cave.json) |
 | Shark Coin Party | 337630 | [337630-shark-coin-party.json](./337630-shark-coin-party.json) |
 | Shark Copter vs. Zombie Dancers | 147976 | [147976-shark-copter-vs-zombie-dancers.json](./147976-shark-copter-vs-zombie-dancers.json) |
 | Shark Dash | 65169 | [65169-shark-dash.json](./65169-shark-dash.json) |
@@ -22118,6 +22120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | South Park Let's Go Tower Defense Play! | 1260 | [1260-south-park-lets-go-tower-defense-play.json](./1260-south-park-lets-go-tower-defense-play.json) |
 | South Park Mega Millionaire | 65752 | [65752-south-park-mega-millionaire.json](./65752-south-park-mega-millionaire.json) |
 | South Park Rally | 1259 | [1259-south-park-rally.json](./1259-south-park-rally.json) |
+| South Park: Big Wheel Death Rally | 433414 | [433414-south-park-big-wheel-death-rally.json](./433414-south-park-big-wheel-death-rally.json) |
 | South Park: Cartman vs. Evil Cartman | 433379 | [433379-south-park-cartman-vs-evil-cartman.json](./433379-south-park-cartman-vs-evil-cartman.json) |
 | South Park: Cartman's Authoritah | 144780 | [144780-south-park-cartmans-authoritah.json](./144780-south-park-cartmans-authoritah.json) |
 | South Park: Cheesy Poofs | 433395 | [433395-south-park-cheesy-poofs.json](./433395-south-park-cheesy-poofs.json) |
@@ -24473,6 +24476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Speedball 2: Brutal Deluxe | 295045 | [295045-speedball-2-brutal-deluxe.json](./295045-speedball-2-brutal-deluxe.json) |
 | Speedball 2: Evolution | 42844 | [42844-speedball-2-evolution.json](./42844-speedball-2-evolution.json) |
 | Speedball Arena | 75972 | [75972-speedball-arena.json](./75972-speedball-arena.json) |
+| SpeedBall Legends | 433467 | [433467-speedball-legends.json](./433467-speedball-legends.json) |
 | SpeedBall! | 105788 | [105788-speedball.json](./105788-speedball.json) |
 | Speedboat Alchemy | 180828 | [180828-speedboat-alchemy.json](./180828-speedboat-alchemy.json) |
 | Speedboat Assassins | 13080 | [13080-speedboat-assassins.json](./13080-speedboat-assassins.json) |
@@ -26127,6 +26131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob's Big Adventures | 286879 | [286879-spongebobs-big-adventures.json](./286879-spongebobs-big-adventures.json) |
 | SpongeBob's Boating Bash | 284106 | [284106-spongebobs-boating-bash.json](./284106-spongebobs-boating-bash.json) |
 | SpongeBob's Boating Bash | 5189 | [5189-spongebobs-boating-bash.json](./5189-spongebobs-boating-bash.json) |
+| SpongeBob's Bumper Subs | 433362 | [433362-spongebobs-bumper-subs.json](./433362-spongebobs-bumper-subs.json) |
 | SpongeBob's Crossword | 242342 | [242342-spongebobs-crossword.json](./242342-spongebobs-crossword.json) |
 | SpongeBob's Game Frenzy | 88949 | [88949-spongebobs-game-frenzy.json](./88949-spongebobs-game-frenzy.json) |
 | SpongeBob’s Idle Adventures | 266907 | [266907-spongebob-s-idle-adventures.json](./266907-spongebob-s-idle-adventures.json) |
@@ -26889,6 +26894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spyro the Dragon 8 | 253357 | [253357-spyro-the-dragon-8.json](./253357-spyro-the-dragon-8.json) |
 | Spyro the Dragon: Cavern Escape | 350059 | [350059-spyro-the-dragon-cavern-escape.json](./350059-spyro-the-dragon-cavern-escape.json) |
 | Spyro the Dragon: Grim Garden | 413941 | [413941-spyro-the-dragon-grim-garden.json](./413941-spyro-the-dragon-grim-garden.json) |
+| Spyro the Dragon: Match Game | 433458 | [433458-spyro-the-dragon-match-game.json](./433458-spyro-the-dragon-match-game.json) |
 | Spyro the Dragon: Wings of Fury | 61505 | [61505-spyro-the-dragon-wings-of-fury.json](./61505-spyro-the-dragon-wings-of-fury.json) |
 | Spyro: A Hero's Tail | 1580 | [1580-spyro-a-heros-tail.json](./1580-spyro-a-heros-tail.json) |
 | Spyro: A Realm Beyond | 405090 | [405090-spyro-a-realm-beyond.json](./405090-spyro-a-realm-beyond.json) |
@@ -28665,6 +28671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars: The Clone Wars | 230403 | [230403-star-wars-the-clone-wars.json](./230403-star-wars-the-clone-wars.json) |
 | Star Wars: The Clone Wars | 320344 | [320344-star-wars-the-clone-wars.json](./320344-star-wars-the-clone-wars.json) |
 | Star Wars: The Clone Wars | 3760 | [3760-star-wars-the-clone-wars.json](./3760-star-wars-the-clone-wars.json) |
+| Star Wars: The Clone Wars | 433436 | [433436-star-wars-the-clone-wars.json](./433436-star-wars-the-clone-wars.json) |
 | Star Wars: The Clone Wars | 78357 | [78357-star-wars-the-clone-wars.json](./78357-star-wars-the-clone-wars.json) |
 | Star Wars: The Clone Wars - Jedi Alliance | 21335 | [21335-star-wars-the-clone-wars-jedi-alliance.json](./21335-star-wars-the-clone-wars-jedi-alliance.json) |
 | Star Wars: The Clone Wars - Lightsaber Duels | 5194 | [5194-star-wars-the-clone-wars-lightsaber-duels.json](./5194-star-wars-the-clone-wars-lightsaber-duels.json) |
@@ -40767,6 +40774,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swell | 262974 | [262974-swell.json](./262974-swell.json) |
 | Swelldone | 280900 | [280900-swelldone.json](./280900-swelldone.json) |
 | Swelter | 210972 | [210972-swelter.json](./210972-swelter.json) |
+| Swept Under | 433412 | [433412-swept-under.json](./433412-swept-under.json) |
 | Swervle | 413686 | [413686-swervle.json](./413686-swervle.json) |
 | Swettibitz in Space | 354665 | [354665-swettibitz-in-space.json](./354665-swettibitz-in-space.json) |
 | Sweven | 28683 | [28683-sweven.json](./28683-sweven.json) |
