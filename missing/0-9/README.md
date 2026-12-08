@@ -429,6 +429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1-ppun Miru dake! Meiga de Kioku-ryoku Test Art de Nou-tra! | 268620 | [268620-1-ppun-miru-dake-meiga-de-kioku-ryoku-test-art-de-nou-tra.json](./268620-1-ppun-miru-dake-meiga-de-kioku-ryoku-test-art-de-nou-tra.json) |
 | 1, 2 Blame! | 146107 | [146107-1-2-blame.json](./146107-1-2-blame.json) |
 | 1, 2, 3... Bruegel! | 118319 | [118319-1-2-3-bruegel.json](./118319-1-2-3-bruegel.json) |
+| 1,000,000 Zombies | 433733 | [433733-1-000-000-zombies.json](./433733-1-000-000-zombies.json) |
 | 1,000,000,000 Spells | 403530 | [403530-1-000-000-000-spells.json](./403530-1-000-000-000-spells.json) |
 | 1... 2... 3... Kick It!: Drop That Beat Like an Ugly Baby | 15938 | [15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json](./15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json) |
 | 1.44MB Rescue | 424686 | [424686-1-44mb-rescue.json](./424686-1-44mb-rescue.json) |
@@ -634,6 +635,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Cats Lost in Poland Find & Color | 352495 | [352495-100-cats-lost-in-poland-find-and-color.json](./352495-100-cats-lost-in-poland-find-and-color.json) |
 | 100 Cats Lost In Poland: Extra Content | 359562 | [359562-100-cats-lost-in-poland-extra-content.json](./359562-100-cats-lost-in-poland-extra-content.json) |
 | 100 Cats Lost in Russia | 349283 | [349283-100-cats-lost-in-russia.json](./349283-100-cats-lost-in-russia.json) |
+| 100 Cats Lost in Russia Find & Color | 433571 | [433571-100-cats-lost-in-russia-find-and-color.json](./433571-100-cats-lost-in-russia-find-and-color.json) |
 | 100 Cats Lost in South Africa | 349286 | [349286-100-cats-lost-in-south-africa.json](./349286-100-cats-lost-in-south-africa.json) |
 | 100 Cats Lost in Space Find & Color | 352500 | [352500-100-cats-lost-in-space-find-and-color.json](./352500-100-cats-lost-in-space-find-and-color.json) |
 | 100 Cats Lost in Surreal Dreamscape | 359032 | [359032-100-cats-lost-in-surreal-dreamscape.json](./359032-100-cats-lost-in-surreal-dreamscape.json) |
@@ -2257,6 +2259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 256 cosas en común entre una cama, un libro y una cerveza | 331972 | [331972-256-cosas-en-comun-entre-una-cama-un-libro-y-una-cerveza.json](./331972-256-cosas-en-comun-entre-una-cama-un-libro-y-una-cerveza.json) |
 | 256 vs. 256 | 284786 | [284786-256-vs-256.json](./284786-256-vs-256.json) |
 | 25920 | 337614 | [337614-25920.json](./337614-25920.json) |
+| 25Finz Adventure | 433651 | [433651-25finz-adventure.json](./433651-25finz-adventure.json) |
 | 25th Anniversary Super Mario Bros. | 202413 | [202413-25th-anniversary-super-mario-bros.json](./202413-25th-anniversary-super-mario-bros.json) |
 | 25th Century Duke | 273131 | [273131-25th-century-duke.json](./273131-25th-century-duke.json) |
 | 26 Moves: The Queen's Plot | 422959 | [422959-26-moves-the-queens-plot.json](./422959-26-moves-the-queens-plot.json) |
@@ -2558,6 +2561,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 30 Days in Red Army | 204425 | [204425-30-days-in-red-army.json](./204425-30-days-in-red-army.json) |
 | 30 Days of Tower | 290955 | [290955-30-days-of-tower.json](./290955-30-days-of-tower.json) |
 | 30 Days on Ship | 288402 | [288402-30-days-on-ship.json](./288402-30-days-on-ship.json) |
+| 30 Days on Ship: Castaway - The First Days | 429500 | [429500-30-days-on-ship-castaway-the-first-days.json](./429500-30-days-on-ship-castaway-the-first-days.json) |
 | 30 Days to be the Best | 211389 | [211389-30-days-to-be-the-best.json](./211389-30-days-to-be-the-best.json) |
 | 30 days to Defence | 126267 | [126267-30-days-to-defence.json](./126267-30-days-to-defence.json) |
 | 30 Days to Survive | 89775 | [89775-30-days-to-survive.json](./89775-30-days-to-survive.json) |
