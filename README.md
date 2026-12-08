@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,064" src="https://img.shields.io/badge/soundtracks-4%2C064-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,581" src="https://img.shields.io/badge/games-3%2C581-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 368,731" src="https://img.shields.io/badge/missing-368%2C731-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 368,858" src="https://img.shields.io/badge/missing-368%2C858-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/final-days"><img src="https://i.scdn.co/image/ab67616d0000b2732d98435533b6e63fda7da5c4" width="120" height="120" alt="" /></a><br /><sub><b>Final Days</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/atomic-79"><img src="https://i.scdn.co/image/ab67616d0000b27369d489ac929f227eaf4b487e" width="120" height="120" alt="" /></a><br /><sub><b>Atomic 79</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/darwins-demons"><img src="https://i.scdn.co/image/ab67616d0000b27373dcb50c7e6703321c6d3925" width="120" height="120" alt="" /></a><br /><sub><b>Darwin's Demons</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trackless"><img src="https://i.scdn.co/image/ab67616d0000b2731548808ff1c885dc9bfce416" width="120" height="120" alt="" /></a><br /><sub><b>Trackless</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/deios-ii-deidia"><img src="https://i.scdn.co/image/ab67616d0000b273089d859d6539cc14710f853e" width="120" height="120" alt="" /></a><br /><sub><b>Deios II: Deidia</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/shape-up"><img src="https://i.scdn.co/image/ab67616d0000b2731c7e9e6cf6c43f0d6a23d310" width="120" height="120" alt="" /></a><br /><sub><b>Shape Up</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cargo-3"><img src="https://i.scdn.co/image/ab67616d0000b27303245f705eeb2716e8ffbc1d" width="120" height="120" alt="" /></a><br /><sub><b>Cargo 3</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/see-no-evil"><img src="https://i.scdn.co/image/ab67616d0000b27343088c81f8c327d46beb9c5c" width="120" height="120" alt="" /></a><br /><sub><b>See No Evil</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-slaughter-act-one"><img src="https://i.scdn.co/image/ab67616d0000b2730dbf00d44c22dc3ca0cfbae1" width="120" height="120" alt="" /></a><br /><sub><b>The Slaughter: Act One</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/minecraft-dungeons-ii-the-humblers-awaken"><img src="https://i.scdn.co/image/ab67616d0000b2730d9445818d9c71b5a7b85c7b" width="120" height="120" alt="" /></a><br /><sub><b>Minecraft Dungeons II: The Humblers Awaken</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/i-wish-you-werent-here"><img src="https://i.scdn.co/image/ab67616d0000b2732741a67aced14cbbe62ee81b" width="120" height="120" alt="" /></a><br /><sub><b>I Wish You Weren't Here</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/grabbus"><img src="https://i.scdn.co/image/ab67616d0000b2730e0ae4dab888949b2cf32fbe" width="120" height="120" alt="" /></a><br /><sub><b>Grabbus</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/baboon"><img src="https://i.scdn.co/image/ab67616d0000b273549d7ce1162401091bdfc871" width="120" height="120" alt="" /></a><br /><sub><b>Baboon!</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/particulars"><img src="https://i.scdn.co/image/ab67616d0000b273f405722571a0f8d0bb82370d" width="120" height="120" alt="" /></a><br /><sub><b>Particulars</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/air"><img src="https://i.scdn.co/image/ab67616d0000b2730e5966a1f47096543ff65a6f" width="120" height="120" alt="" /></a><br /><sub><b>Air</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/run-or-die"><img src="https://i.scdn.co/image/ab67616d0000b27369223e45844b6b48f5c4df71" width="120" height="120" alt="" /></a><br /><sub><b>Run or Die</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sepia-tears"><img src="https://i.scdn.co/image/ab67616d0000b273e6127166db6e2a49ea82f4dd" width="120" height="120" alt="" /></a><br /><sub><b>Sepia Tears</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starlight-inception"><img src="https://i.scdn.co/image/ab67616d0000b2737e027479f8e9c3ab721c2f80" width="120" height="120" alt="" /></a><br /><sub><b>Starlight Inception</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/enemy-mind"><img src="https://i.scdn.co/image/ab67616d0000b273b4ac4214e75ca30c658b142f" width="120" height="120" alt="" /></a><br /><sub><b>Enemy Mind</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trace-vector"><img src="https://i.scdn.co/image/ab67616d0000b27359a65d84a85cffe799f6c2e8" width="120" height="120" alt="" /></a><br /><sub><b>Trace Vector</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rpg-tycoon"><img src="https://i.scdn.co/image/ab67616d0000b273d676a3721f914ae805f9a0c9" width="120" height="120" alt="" /></a><br /><sub><b>RPG Tycoon</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (368,731 games).
+More in **[missing/](missing/README.md)** (368,858 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,064 soundtracks &middot; last updated 2026-12-07T21:56:40.517Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,064 soundtracks &middot; last updated 2026-12-08T00:41:04.889Z</sub>
