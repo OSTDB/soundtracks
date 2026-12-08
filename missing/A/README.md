@@ -116,7 +116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Bug's Life | 247330 | [247330-a-bugs-life.json](./247330-a-bugs-life.json) |
 | A Bug's Life | 2847 | [2847-a-bugs-life.json](./2847-a-bugs-life.json) |
 | A Bug's Life | 49841 | [49841-a-bugs-life.json](./49841-a-bugs-life.json) |
-| A Bug's Life / Monsters, Inc.: Scare Island | 431910 | [431910-a-bugs-life-monsters-inc-scare-island.json](./431910-a-bugs-life-monsters-inc-scare-island.json) |
 | A Bug's Life: Active Play | 311677 | [311677-a-bugs-life-active-play.json](./311677-a-bugs-life-active-play.json) |
 | A buggy Adventure | 143353 | [143353-a-buggy-adventure.json](./143353-a-buggy-adventure.json) |
 | A Building Full of Cats | 199237 | [199237-a-building-full-of-cats.json](./199237-a-building-full-of-cats.json) |
@@ -2797,7 +2796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abysswalkers | 260646 | [260646-abysswalkers.json](./260646-abysswalkers.json) |
 | Abysus Arena | 303751 | [303751-abysus-arena.json](./303751-abysus-arena.json) |
 | Abyzou Rituals: The Manson Case | 423600 | [423600-abyzou-rituals-the-manson-case.json](./423600-abyzou-rituals-the-manson-case.json) |
-| Abyzz | 431960 | [431960-abyzz.json](./431960-abyzz.json) |
 | ABZoo | 14203 | [14203-abzoo.json](./14203-abzoo.json) |
 | Abzorb | 134247 | [134247-abzorb.json](./134247-abzorb.json) |
 | Abzu: Deluxe Edition | 52553 | [52553-abzu-deluxe-edition.json](./52553-abzu-deluxe-edition.json) |
@@ -7532,7 +7530,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alchemist: The Potion Monger | 219987 | [219987-alchemist-the-potion-monger.json](./219987-alchemist-the-potion-monger.json) |
 | Alchemist's Alcove | 372798 | [372798-alchemists-alcove.json](./372798-alchemists-alcove.json) |
 | Alchemist's Apprentice | 341889 | [341889-alchemists-apprentice.json](./341889-alchemists-apprentice.json) |
-| Alchemist's Apprentice | 432107 | [432107-alchemists-apprentice.json](./432107-alchemists-apprentice.json) |
 | Alchemist's Apprentice 2: Strength of Stones | 341901 | [341901-alchemists-apprentice-2-strength-of-stones.json](./341901-alchemists-apprentice-2-strength-of-stones.json) |
 | Alchemist's Castle | 74449 | [74449-alchemists-castle.json](./74449-alchemists-castle.json) |
 | Alchemist's Fantasy R: A Girl's Alchemic Furnace | 247665 | [247665-alchemists-fantasy-r-a-girls-alchemic-furnace.json](./247665-alchemists-fantasy-r-a-girls-alchemic-furnace.json) |
@@ -12989,7 +12986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ant Smasher | 390999 | [390999-ant-smasher.json](./390999-ant-smasher.json) |
 | Ant Smasher Christmas | 352174 | [352174-ant-smasher-christmas.json](./352174-ant-smasher-christmas.json) |
 | Ant Soldiers | 56720 | [56720-ant-soldiers.json](./56720-ant-soldiers.json) |
-| Ant Tribe | 432131 | [432131-ant-tribe.json](./432131-ant-tribe.json) |
 | Ant War Simulator: Ant Survival Game | 107091 | [107091-ant-war-simulator-ant-survival-game.json](./107091-ant-war-simulator-ant-survival-game.json) |
 | Ant War: Kingdom Battles | 255722 | [255722-ant-war-kingdom-battles.json](./255722-ant-war-kingdom-battles.json) |
 | Ant Work | 269337 | [269337-ant-work.json](./269337-ant-work.json) |
@@ -15252,7 +15248,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcanbreak | 139662 | [139662-arcanbreak.json](./139662-arcanbreak.json) |
 | Arcane | 271797 | [271797-arcane.json](./271797-arcane.json) |
 | Arcane | 31163 | [31163-arcane.json](./31163-arcane.json) |
-| Arcane Abyss | 432068 | [432068-arcane-abyss.json](./432068-arcane-abyss.json) |
 | Arcane Afterfall | 328902 | [328902-arcane-afterfall.json](./328902-arcane-afterfall.json) |
 | Arcane Angler | 400238 | [400238-arcane-angler.json](./400238-arcane-angler.json) |
 | Arcane Archer | 347429 | [347429-arcane-archer.json](./347429-arcane-archer.json) |
@@ -15417,7 +15412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Archa | 342117 | [342117-archa.json](./342117-archa.json) |
 | Archaelund | 127438 | [127438-archaelund.json](./127438-archaelund.json) |
 | Archaeogem | 219060 | [219060-archaeogem.json](./219060-archaeogem.json) |
-| Archaeologist Diary: The Lost Zodiac Gem - Collector's Edition | 431957 | [431957-archaeologist-diary-the-lost-zodiac-gem-collectors-edition.json](./431957-archaeologist-diary-the-lost-zodiac-gem-collectors-edition.json) |
 | Archaeology | 262514 | [262514-archaeology.json](./262514-archaeology.json) |
 | Archaeology: Egypt | 371480 | [371480-archaeology-egypt.json](./371480-archaeology-egypt.json) |
 | Archaeology: Frozen Knights | 337969 | [337969-archaeology-frozen-knights.json](./337969-archaeology-frozen-knights.json) |
@@ -16316,9 +16310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arkheim: Realms at War | 195110 | [195110-arkheim-realms-at-war.json](./195110-arkheim-realms-at-war.json) |
 | Arkhelom 3D | 35178 | [35178-arkhelom-3d.json](./35178-arkhelom-3d.json) |
 | Arkin | 35057 | [35057-arkin.json](./35057-arkin.json) |
-| Arkista's Ring | 432102 | [432102-arkistas-ring.json](./432102-arkistas-ring.json) |
-| Arkista's Ring: Damn Dirty Dwarves | 432103 | [432103-arkistas-ring-damn-dirty-dwarves.json](./432103-arkistas-ring-damn-dirty-dwarves.json) |
-| Arkista's Ring: Martyrs of Mayhem | 432104 | [432104-arkistas-ring-martyrs-of-mayhem.json](./432104-arkistas-ring-martyrs-of-mayhem.json) |
 | ArkLight | 52406 | [52406-arklight.json](./52406-arklight.json) |
 | Arkney: The Bone Road | 410059 | [410059-arkney-the-bone-road.json](./410059-arkney-the-bone-road.json) |
 | Arknights | 123395 | [123395-arknights.json](./123395-arknights.json) |
@@ -17514,7 +17505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ASCII Game Series: Pinball | 379539 | [379539-ascii-game-series-pinball.json](./379539-ascii-game-series-pinball.json) |
 | ASCII Game Series: Snake | 334776 | [334776-ascii-game-series-snake.json](./334776-ascii-game-series-snake.json) |
 | ASCII Pacman | 312936 | [312936-ascii-pacman.json](./312936-ascii-pacman.json) |
-| ASCII Realms | 432083 | [432083-ascii-realms.json](./432083-ascii-realms.json) |
 | Ascii Sector | 289583 | [289583-ascii-sector.json](./289583-ascii-sector.json) |
 | ASCII Survivors | 398448 | [398448-ascii-survivors.json](./398448-ascii-survivors.json) |
 | Ascii the Brave Cat | 143752 | [143752-ascii-the-brave-cat.json](./143752-ascii-the-brave-cat.json) |
@@ -17630,7 +17620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashen World | 379451 | [379451-ashen-world.json](./379451-ashen-world.json) |
 | Ashen: Definitive Edition | 165871 | [165871-ashen-definitive-edition.json](./165871-ashen-definitive-edition.json) |
 | Ashen: Nightstorm Isle | 133044 | [133044-ashen-nightstorm-isle.json](./133044-ashen-nightstorm-isle.json) |
-| Ashenreign | 432005 | [432005-ashenreign.json](./432005-ashenreign.json) |
 | Ashentia Hauntings | 386822 | [386822-ashentia-hauntings.json](./386822-ashentia-hauntings.json) |
 | Asher | 184726 | [184726-asher.json](./184726-asher.json) |
 | Asher Descent | 405612 | [405612-asher-descent.json](./405612-asher-descent.json) |
@@ -18665,7 +18654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Bounty | 415830 | [415830-astral-bounty.json](./415830-astral-bounty.json) |
 | Astral Break | 326916 | [326916-astral-break.json](./326916-astral-break.json) |
 | Astral Chain | 115283 | [115283-astral-chain.json](./115283-astral-chain.json) |
-| Astral Chain Recomp | 431987 | [431987-astral-chain-recomp.json](./431987-astral-chain-recomp.json) |
 | Astral Chain: Collector's Edition | 136273 | [136273-astral-chain-collectors-edition.json](./136273-astral-chain-collectors-edition.json) |
 | Astral Chain: Limited Edition | 136025 | [136025-astral-chain-limited-edition.json](./136025-astral-chain-limited-edition.json) |
 | Astral Chronicles | 124444 | [124444-astral-chronicles.json](./124444-astral-chronicles.json) |
@@ -21601,7 +21589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aztec Ride | 184829 | [184829-aztec-ride.json](./184829-aztec-ride.json) |
 | Aztec Solitaire | 91345 | [91345-aztec-solitaire.json](./91345-aztec-solitaire.json) |
 | Aztec Stones | 101771 | [101771-aztec-stones.json](./101771-aztec-stones.json) |
-| Aztec Temple Quest | 432100 | [432100-aztec-temple-quest.json](./432100-aztec-temple-quest.json) |
 | Aztec Tiki Talisman | 273357 | [273357-aztec-tiki-talisman.json](./273357-aztec-tiki-talisman.json) |
 | Aztec Tomb Adventure | 25853 | [25853-aztec-tomb-adventure.json](./25853-aztec-tomb-adventure.json) |
 | Aztec Tower | 114332 | [114332-aztec-tower.json](./114332-aztec-tower.json) |
