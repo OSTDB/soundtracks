@@ -283,7 +283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zak | 125835 | [125835-zak.json](./125835-zak.json) |
 | Zak McKracken and the Alien Mindbenders | 106 | [106-zak-mckracken-and-the-alien-mindbenders.json](./106-zak-mckracken-and-the-alien-mindbenders.json) |
 | Zak McKracken and the Alien Mindbenders Enhanced | 2280 | [2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json](./2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json) |
-| Zak McKracken Goes Looking for Hot Coffee (In Several Wrong Places) | 431970 | [431970-zak-mckracken-goes-looking-for-hot-coffee-in-several-wrong-places.json](./431970-zak-mckracken-goes-looking-for-hot-coffee-in-several-wrong-places.json) |
 | Zak McKracken: A Mansion, a Meteor and the Alien Mindbenders | 328014 | [328014-zak-mckracken-a-mansion-a-meteor-and-the-alien-mindbenders.json](./328014-zak-mckracken-a-mansion-a-meteor-and-the-alien-mindbenders.json) |
 | Zak McKracken: Between Time and Space | 50192 | [50192-zak-mckracken-between-time-and-space.json](./50192-zak-mckracken-between-time-and-space.json) |
 | Zak's Son | 94673 | [94673-zaks-son.json](./94673-zaks-son.json) |
@@ -1792,7 +1791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Boom | 31608 | [31608-zombie-boom.json](./31608-zombie-boom.json) |
 | Zombie Bowl-O-Rama | 9308 | [9308-zombie-bowl-o-rama.json](./9308-zombie-bowl-o-rama.json) |
 | Zombie Bowl-O-Rama HD | 175226 | [175226-zombie-bowl-o-rama-hd.json](./175226-zombie-bowl-o-rama-hd.json) |
-| Zombie Brain | 432035 | [432035-zombie-brain.json](./432035-zombie-brain.json) |
 | Zombie Brains | 233040 | [233040-zombie-brains.json](./233040-zombie-brains.json) |
 | Zombie Breakdown | 230900 | [230900-zombie-breakdown.json](./230900-zombie-breakdown.json) |
 | Zombie Brigade: No Brain No Gain | 84931 | [84931-zombie-brigade-no-brain-no-gain.json](./84931-zombie-brigade-no-brain-no-gain.json) |
