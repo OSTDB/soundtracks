@@ -8049,7 +8049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evertile: Battle Arena | 122463 | [122463-evertile-battle-arena.json](./122463-evertile-battle-arena.json) |
 | Evertown | 33782 | [33782-evertown.json](./33782-evertown.json) |
 | Evertrail | 420409 | [420409-evertrail.json](./420409-evertrail.json) |
-| Evertrail Idle | 431675 | [431675-evertrail-idle.json](./431675-evertrail-idle.json) |
 | Evertried | 142081 | [142081-evertried.json](./142081-evertried.json) |
 | Evertwine | 206877 | [206877-evertwine.json](./206877-evertwine.json) |
 | Everwarder | 275578 | [275578-everwarder.json](./275578-everwarder.json) |
@@ -9050,7 +9049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exorcism Express | 181153 | [181153-exorcism-express.json](./181153-exorcism-express.json) |
 | Exorcism Ritual | 231177 | [231177-exorcism-ritual.json](./231177-exorcism-ritual.json) |
 | Exorcism:Nuo Rituals | 390564 | [390564-exorcism-nuo-rituals.json](./390564-exorcism-nuo-rituals.json) |
-| Exorcismus: Vade Retro Satana | 431719 | [431719-exorcismus-vade-retro-satana.json](./431719-exorcismus-vade-retro-satana.json) |
 | Exorcist | 200360 | [200360-exorcist.json](./200360-exorcist.json) |
 | Exorcist | 380339 | [380339-exorcist.json](./380339-exorcist.json) |
 | Exorcist | 411051 | [411051-exorcist.json](./411051-exorcist.json) |
