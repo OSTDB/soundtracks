@@ -4607,7 +4607,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ferdinand: Unstoppabull | 114680 | [114680-ferdinand-unstoppabull.json](./114680-ferdinand-unstoppabull.json) |
 | Feria 3000 | 391057 | [391057-feria-3000.json](./391057-feria-3000.json) |
 | Feria d'Arles | 126394 | [126394-feria-darles.json](./126394-feria-darles.json) |
-| Férias Imobiliárias | 431927 | [431927-ferias-imobiliarias.json](./431927-ferias-imobiliarias.json) |
 | Fermata on the Pithos | 208234 | [208234-fermata-on-the-pithos.json](./208234-fermata-on-the-pithos.json) |
 | Fermi.gg | 429447 | [429447-fermi-gg.json](./429447-fermi-gg.json) |
 | Fermion: Mirai kara no Houmonsha | 387532 | [387532-fermion-mirai-kara-no-houmonsha.json](./387532-fermion-mirai-kara-no-houmonsha.json) |
@@ -5009,7 +5008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FIFA 09 | 240317 | [240317-fifa-09.json](./240317-fifa-09.json) |
 | FIFA 09 PC | 424849 | [424849-fifa-09-pc.json](./424849-fifa-09-pc.json) |
 | FIFA 09: Ultimate Team | 23015 | [23015-fifa-09-ultimate-team.json](./23015-fifa-09-ultimate-team.json) |
-| FIFA 10 PC | 432052 | [432052-fifa-10-pc.json](./432052-fifa-10-pc.json) |
 | FIFA 10: Ultimate Team | 22973 | [22973-fifa-10-ultimate-team.json](./22973-fifa-10-ultimate-team.json) |
 | FIFA 12: UEFA Euro 2012 | 22265 | [22265-fifa-12-uefa-euro-2012.json](./22265-fifa-12-uefa-euro-2012.json) |
 | FIFA 13 | 240394 | [240394-fifa-13.json](./240394-fifa-13.json) |
@@ -6600,7 +6598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fingercrafts | 216259 | [216259-fingercrafts.json](./216259-fingercrafts.json) |
 | Fingerdance | 346840 | [346840-fingerdance.json](./346840-fingerdance.json) |
 | FingerLaserX | 420913 | [420913-fingerlaserx.json](./420913-fingerlaserx.json) |
-| Fingerletics | 432078 | [432078-fingerletics.json](./432078-fingerletics.json) |
 | Fingernail Floss | 257917 | [257917-fingernail-floss.json](./257917-fingernail-floss.json) |
 | Fingers Malone | 330014 | [330014-fingers-malone.json](./330014-fingers-malone.json) |
 | Fingers of Fury | 195508 | [195508-fingers-of-fury.json](./195508-fingers-of-fury.json) |
@@ -7590,7 +7587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fisherman's Palace | 286022 | [286022-fishermans-palace.json](./286022-fishermans-palace.json) |
 | Fisherman's Paradise II | 209430 | [209430-fishermans-paradise-ii.json](./209430-fishermans-paradise-ii.json) |
 | Fisherman's Peril | 143492 | [143492-fishermans-peril.json](./143492-fishermans-peril.json) |
-| Fisherman's Tragedy | 431895 | [431895-fishermans-tragedy.json](./431895-fishermans-tragedy.json) |
 | Fisherman's Trap | 397219 | [397219-fishermans-trap.json](./397219-fishermans-trap.json) |
 | Fisherman'sWorld | 288049 | [288049-fishermansworld.json](./288049-fishermansworld.json) |
 | Fishermans Life | 241609 | [241609-fishermans-life.json](./241609-fishermans-life.json) |
@@ -8399,7 +8395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fizzy Wizzy | 14072 | [14072-fizzy-wizzy.json](./14072-fizzy-wizzy.json) |
 | Fjall | 34524 | [34524-fjall.json](./34524-fjall.json) |
 | Fjellward | 407735 | [407735-fjellward.json](./407735-fjellward.json) |
-| FJN Roulette Cup | 432075 | [432075-fjn-roulette-cup.json](./432075-fjn-roulette-cup.json) |
 | Fjong | 55556 | [55556-fjong.json](./55556-fjong.json) |
 | Fjord battle racing | 50523 | [50523-fjord-battle-racing.json](./50523-fjord-battle-racing.json) |
 | Fjordal | 416225 | [416225-fjordal.json](./416225-fjordal.json) |
@@ -8431,7 +8426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flagaroo | 321201 | [321201-flagaroo.json](./321201-flagaroo.json) |
 | Flagdashers | 289871 | [289871-flagdashers.json](./289871-flagdashers.json) |
 | Flagdle | 280456 | [280456-flagdle.json](./280456-flagdle.json) |
-| Flagdle | 432026 | [432026-flagdle.json](./432026-flagdle.json) |
 | Flagdoku | 333550 | [333550-flagdoku.json](./333550-flagdoku.json) |
 | Flagfights | 127721 | [127721-flagfights.json](./127721-flagfights.json) |
 | Flagged Down | 297076 | [297076-flagged-down.json](./297076-flagged-down.json) |
@@ -8442,7 +8436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flagle | 246246 | [246246-flagle.json](./246246-flagle.json) |
 | Flagman | 232792 | [232792-flagman.json](./232792-flagman.json) |
 | Flagman | 76972 | [76972-flagman.json](./76972-flagman.json) |
-| Flagmate vs. Flagpostor | 432132 | [432132-flagmate-vs-flagpostor.json](./432132-flagmate-vs-flagpostor.json) |
 | Flags For Friends | 177882 | [177882-flags-for-friends.json](./177882-flags-for-friends.json) |
 | Flagship | 61563 | [61563-flagship.json](./61563-flagship.json) |
 | Flagships | 184876 | [184876-flagships.json](./184876-flagships.json) |
@@ -9391,7 +9384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floating Cuboid | 261931 | [261931-floating-cuboid.json](./261931-floating-cuboid.json) |
 | Floating Farmer | 196180 | [196180-floating-farmer.json](./196180-floating-farmer.json) |
 | Floating Farmer: Logic Puzzle | 165808 | [165808-floating-farmer-logic-puzzle.json](./165808-floating-farmer-logic-puzzle.json) |
-| Floating Fortress | 432028 | [432028-floating-fortress.json](./432028-floating-fortress.json) |
 | Floating Frontiers | 390988 | [390988-floating-frontiers.json](./390988-floating-frontiers.json) |
 | Floating Girl | 147391 | [147391-floating-girl.json](./147391-floating-girl.json) |
 | Floating Girl | 270156 | [270156-floating-girl.json](./270156-floating-girl.json) |
@@ -15056,7 +15048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruity Freddy | 347833 | [347833-fruity-freddy.json](./347833-fruity-freddy.json) |
 | Fruity Friendz Adventurez | 340266 | [340266-fruity-friendz-adventurez.json](./340266-fruity-friendz-adventurez.json) |
 | Fruity Game | 400565 | [400565-fruity-game.json](./400565-fruity-game.json) |
-| Fruity Gardens | 432122 | [432122-fruity-gardens.json](./432122-fruity-gardens.json) |
 | Fruity Puzzler | 293368 | [293368-fruity-puzzler.json](./293368-fruity-puzzler.json) |
 | Fruity Rogue | 327702 | [327702-fruity-rogue.json](./327702-fruity-rogue.json) |
 | Fruity Smoothie | 76789 | [76789-fruity-smoothie.json](./76789-fruity-smoothie.json) |
