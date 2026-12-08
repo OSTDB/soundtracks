@@ -2154,7 +2154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Negima! Magister Negi Magi: Private Lesson - Dame Desu Toshokan | 49705 | [49705-negima-magister-negi-magi-private-lesson-dame-desu-toshokan.json](./49705-negima-magister-negi-magi-private-lesson-dame-desu-toshokan.json) |
 | Negima! Magister Negi Magi: Private Lesson 2 - Ojama Shimasu Parasite de Chu | 49704 | [49704-negima-magister-negi-magi-private-lesson-2-ojama-shimasu-parasite-de-chu.json](./49704-negima-magister-negi-magi-private-lesson-2-ojama-shimasu-parasite-de-chu.json) |
 | Negima!? Chou Mahora Taisen Chuu: Check-iin Zenin Shuugou! Yappari Onsen Kichaimashitaa | 276088 | [276088-negima-chou-mahora-taisen-chuu-check-iin-zenin-shuugou-yappari-onsen-kichaimashitaa.json](./276088-negima-chou-mahora-taisen-chuu-check-iin-zenin-shuugou-yappari-onsen-kichaimashitaa.json) |
-| Negima!? Magister Negi Magi: 3 Jikan-me - Koi to Mahou to Sekaiju Densetsu! | 431820 | [431820-negima-magister-negi-magi-3-jikan-me-koi-to-mahou-to-sekaiju-densetsu.json](./431820-negima-magister-negi-magi-3-jikan-me-koi-to-mahou-to-sekaiju-densetsu.json) |
 | Negima!? Magister Negi Magi: Chou Mahora Taisen Cut-iin, Keiyaku Shikkou Dechai-masuu | 79524 | [79524-negima-magister-negi-magi-chou-mahora-taisen-cut-iin-keiyaku-shikkou-dechai-masuu.json](./79524-negima-magister-negi-magi-chou-mahora-taisen-cut-iin-keiyaku-shikkou-dechai-masuu.json) |
 | Negima!? Magister Negi Magi: Dream Tactic Yumemiru Otome Princess | 276089 | [276089-negima-magister-negi-magi-dream-tactic-yumemiru-otome-princess.json](./276089-negima-magister-negi-magi-dream-tactic-yumemiru-otome-princess.json) |
 | Negima!? Magister Negi Magi: Neo-Pactio Fight!! | 72653 | [72653-negima-magister-negi-magi-neo-pactio-fight.json](./72653-negima-magister-negi-magi-neo-pactio-fight.json) |
@@ -3477,7 +3476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Never Rain | 221103 | [221103-never-rain.json](./221103-never-rain.json) |
 | Never Really Alone | 307199 | [307199-never-really-alone.json](./307199-never-really-alone.json) |
 | Never Return | 165122 | [165122-never-return.json](./165122-never-return.json) |
-| Never Run Straight | 431792 | [431792-never-run-straight.json](./431792-never-run-straight.json) |
 | Never Safe in Delaware | 386647 | [386647-never-safe-in-delaware.json](./386647-never-safe-in-delaware.json) |
 | Never Second in Rome | 334259 | [334259-never-second-in-rome.json](./334259-never-second-in-rome.json) |
 | Never Secure | 389717 | [389717-never-secure.json](./389717-never-secure.json) |
@@ -6876,7 +6874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Time to Live | 34550 | [34550-no-time-to-live.json](./34550-no-time-to-live.json) |
 | No toilet paper!! | 151682 | [151682-no-toilet-paper.json](./151682-no-toilet-paper.json) |
 | No Tomorrow | 297162 | [297162-no-tomorrow.json](./297162-no-tomorrow.json) |
-| No Touch. | 431868 | [431868-no-touch.json](./431868-no-touch.json) |
 | No Trace | 36754 | [36754-no-trace.json](./36754-no-trace.json) |
 | No Transmission | 183070 | [183070-no-transmission.json](./183070-no-transmission.json) |
 | No Truce With The Groceries | 419229 | [419229-no-truce-with-the-groceries.json](./419229-no-truce-with-the-groceries.json) |
@@ -8235,7 +8232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nova Fleet | 430213 | [430213-nova-fleet.json](./430213-nova-fleet.json) |
 | Nova Flow | 95049 | [95049-nova-flow.json](./95049-nova-flow.json) |
 | Nova Force | 60583 | [60583-nova-force.json](./60583-nova-force.json) |
-| Nova Forever | 431714 | [431714-nova-forever.json](./431714-nova-forever.json) |
 | Nova Genetics | 160073 | [160073-nova-genetics.json](./160073-nova-genetics.json) |
 | Nova Hearts | 280389 | [280389-nova-hearts.json](./280389-nova-hearts.json) |
 | Nova Hunter | 385520 | [385520-nova-hunter.json](./385520-nova-hunter.json) |
@@ -8399,6 +8395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NOX: Chapter 1 | 229626 | [229626-nox-chapter-1.json](./229626-nox-chapter-1.json) |
 | Nox: Escape Adventure | 241049 | [241049-nox-escape-adventure.json](./241049-nox-escape-adventure.json) |
 | Noxcode | 404413 | [404413-noxcode.json](./404413-noxcode.json) |
+| Noxherd: Lead Them Home | 433724 | [433724-noxherd-lead-them-home.json](./433724-noxherd-lead-them-home.json) |
 | Noxia Somnia | 235888 | [235888-noxia-somnia.json](./235888-noxia-somnia.json) |
 | Noxiam: Miserable Sinners | 126407 | [126407-noxiam-miserable-sinners.json](./126407-noxiam-miserable-sinners.json) |
 | Noxious Weeds | 251962 | [251962-noxious-weeds.json](./251962-noxious-weeds.json) |
