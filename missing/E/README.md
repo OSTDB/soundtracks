@@ -1276,12 +1276,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ed, Edd n Eddy: Cul-de-Sac Smash | 374686 | [374686-ed-edd-n-eddy-cul-de-sac-smash.json](./374686-ed-edd-n-eddy-cul-de-sac-smash.json) |
 | Ed, Edd n Eddy: Dunk & Dine | 433587 | [433587-ed-edd-n-eddy-dunk-and-dine.json](./433587-ed-edd-n-eddy-dunk-and-dine.json) |
 | Ed, Edd n Eddy: Ed Over Heels | 203093 | [203093-ed-edd-n-eddy-ed-over-heels.json](./203093-ed-edd-n-eddy-ed-over-heels.json) |
+| Ed, Edd n Eddy: Go-Cart Rally | 433429 | [433429-ed-edd-n-eddy-go-cart-rally.json](./433429-ed-edd-n-eddy-go-cart-rally.json) |
 | Ed, Edd n Eddy: Gob, Gobb n Gobby | 433564 | [433564-ed-edd-n-eddy-gob-gobb-n-gobby.json](./433564-ed-edd-n-eddy-gob-gobb-n-gobby.json) |
+| Ed, Edd n Eddy: Jawbreaker Mine | 433452 | [433452-ed-edd-n-eddy-jawbreaker-mine.json](./433452-ed-edd-n-eddy-jawbreaker-mine.json) |
 | Ed, Edd n Eddy: Jawbreakers! | 2816 | [2816-ed-edd-n-eddy-jawbreakers.json](./2816-ed-edd-n-eddy-jawbreakers.json) |
 | Ed, Edd n Eddy: Kart Attack! | 433563 | [433563-ed-edd-n-eddy-kart-attack.json](./433563-ed-edd-n-eddy-kart-attack.json) |
 | Ed, Edd n Eddy: Lunchroom Rumble | 203096 | [203096-ed-edd-n-eddy-lunchroom-rumble.json](./203096-ed-edd-n-eddy-lunchroom-rumble.json) |
 | Ed, Edd n Eddy: Pursuit of Jawbreakers | 428710 | [428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json](./428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json) |
 | Ed, Edd n Eddy: Scam of the Century | 2817 | [2817-ed-edd-n-eddy-scam-of-the-century.json](./2817-ed-edd-n-eddy-scam-of-the-century.json) |
+| Ed, Edd n Eddy: Sewer Rat Balloon Bash | 433439 | [433439-ed-edd-n-eddy-sewer-rat-balloon-bash.json](./433439-ed-edd-n-eddy-sewer-rat-balloon-bash.json) |
 | Ed, Edd n Eddy: Spin Stadium | 142288 | [142288-ed-edd-n-eddy-spin-stadium.json](./142288-ed-edd-n-eddy-spin-stadium.json) |
 | Ed, Edd n Eddy: The Mis-Edventures | 248473 | [248473-ed-edd-n-eddy-the-mis-edventures.json](./248473-ed-edd-n-eddy-the-mis-edventures.json) |
 | Ed, Edd n Eddy: The Mis-Edventures | 2722 | [2722-ed-edd-n-eddy-the-mis-edventures.json](./2722-ed-edd-n-eddy-the-mis-edventures.json) |
@@ -2736,6 +2739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elementia | 133636 | [133636-elementia.json](./133636-elementia.json) |
 | Elementia | 312775 | [312775-elementia.json](./312775-elementia.json) |
 | Elementico | 177789 | [177789-elementico.json](./177789-elementico.json) |
+| Elementiles | 433434 | [433434-elementiles.json](./433434-elementiles.json) |
 | Elementis | 138737 | [138737-elementis.json](./138737-elementis.json) |
 | Elementis TD | 411721 | [411721-elementis-td.json](./411721-elementis-td.json) |
 | Elementite | 187391 | [187391-elementite.json](./187391-elementite.json) |
