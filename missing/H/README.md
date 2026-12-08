@@ -7625,6 +7625,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexawar | 97259 | [97259-hexawar.json](./97259-hexawar.json) |
 | HexaWars | 260151 | [260151-hexawars.json](./260151-hexawars.json) |
 | Hexaword | 386725 | [386725-hexaword.json](./386725-hexaword.json) |
+| Hexbane: The Last Delivery | 433425 | [433425-hexbane-the-last-delivery.json](./433425-hexbane-the-last-delivery.json) |
 | HexBat | 250814 | [250814-hexbat.json](./250814-hexbat.json) |
 | Hexblade | 183150 | [183150-hexblade.json](./183150-hexblade.json) |
 | Hexborn | 366729 | [366729-hexborn.json](./366729-hexborn.json) |
