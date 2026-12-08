@@ -14397,7 +14397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skip's Sanity | 99072 | [99072-skips-sanity.json](./99072-skips-sanity.json) |
 | Skiplit | 27799 | [27799-skiplit.json](./27799-skiplit.json) |
 | Skipp and Friends: Unexpected Journey | 134285 | [134285-skipp-and-friends-unexpected-journey.json](./134285-skipp-and-friends-unexpected-journey.json) |
-| Skipper | 432154 | [432154-skipper.json](./432154-skipper.json) |
 | Skipper | 61299 | [61299-skipper.json](./61299-skipper.json) |
 | Skipper | 83786 | [83786-skipper.json](./83786-skipper.json) |
 | Skipper & Skeeto: Den Store Legedag | 285638 | [285638-skipper-and-skeeto-den-store-legedag.json](./285638-skipper-and-skeeto-den-store-legedag.json) |
