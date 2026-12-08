@@ -75,7 +75,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | L'Affaire Santa Fe | 39050 | [39050-laffaire-santa-fe.json](./39050-laffaire-santa-fe.json) |
 | L'Affaire... | 53925 | [53925-laffaire.json](./53925-laffaire.json) |
 | L'Agonie Finale | 274115 | [274115-lagonie-finale.json](./274115-lagonie-finale.json) |
-| L'Aigle d'Or | 431753 | [431753-laigle-dor.json](./431753-laigle-dor.json) |
 | L'Albero Azzurro | 317281 | [317281-lalbero-azzurro.json](./317281-lalbero-azzurro.json) |
 | L'Ange de Cristal | 39049 | [39049-lange-de-cristal.json](./39049-lange-de-cristal.json) |
 | L'Ange et le Demon | 202682 | [202682-lange-et-le-demon.json](./202682-lange-et-le-demon.json) |
@@ -1610,7 +1609,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Journal | 363122 | [363122-last-journal.json](./363122-last-journal.json) |
 | Last Joy | 126591 | [126591-last-joy.json](./126591-last-joy.json) |
 | Last Judgment: VR | 173965 | [173965-last-judgment-vr.json](./173965-last-judgment-vr.json) |
-| Last Keep: Banner of War | 431764 | [431764-last-keep-banner-of-war.json](./431764-last-keep-banner-of-war.json) |
 | Last Kid on the Bus | 409712 | [409712-last-kid-on-the-bus.json](./409712-last-kid-on-the-bus.json) |
 | Last Kids on Earth: Hit the Deck! | 223330 | [223330-last-kids-on-earth-hit-the-deck.json](./223330-last-kids-on-earth-hit-the-deck.json) |
 | Last King of Africa | 47883 | [47883-last-king-of-africa.json](./47883-last-king-of-africa.json) |
@@ -2420,7 +2418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Tour de France | 22941 | [22941-le-tour-de-france.json](./22941-le-tour-de-france.json) |
 | Le Tour de France: Centenary Edition | 43449 | [43449-le-tour-de-france-centenary-edition.json](./43449-le-tour-de-france-centenary-edition.json) |
 | Le Trésor d'ali Gator | 336174 | [336174-le-tresor-dali-gator.json](./336174-le-tresor-dali-gator.json) |
-| Le Vampire Fou | 431750 | [431750-le-vampire-fou.json](./431750-le-vampire-fou.json) |
 | Le Vilain Petit Canard | 139064 | [139064-le-vilain-petit-canard.json](./139064-le-vilain-petit-canard.json) |
 | Le Voyage de Plume | 410561 | [410561-le-voyage-de-plume.json](./410561-le-voyage-de-plume.json) |
 | Le Voyage de Toki | 142809 | [142809-le-voyage-de-toki.json](./142809-le-voyage-de-toki.json) |
@@ -3698,7 +3695,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Harry Potter Collection | 315367 | [315367-lego-harry-potter-collection.json](./315367-lego-harry-potter-collection.json) |
 | LEGO Harry Potter Collection: Years 5-7 | 237550 | [237550-lego-harry-potter-collection-years-5-7.json](./237550-lego-harry-potter-collection-years-5-7.json) |
 | Lego Harry Potter Years 5-7: Character pack | 255376 | [255376-lego-harry-potter-years-5-7-character-pack.json](./255376-lego-harry-potter-years-5-7-character-pack.json) |
-| LEGO Harry Potter: Marauder's Map Game | 431808 | [431808-lego-harry-potter-marauders-map-game.json](./431808-lego-harry-potter-marauders-map-game.json) |
 | LEGO Harry Potter: The Battle for Hogwarts | 242439 | [242439-lego-harry-potter-the-battle-for-hogwarts.json](./242439-lego-harry-potter-the-battle-for-hogwarts.json) |
 | LEGO Harry Potter: Years 1-4 | 237596 | [237596-lego-harry-potter-years-1-4.json](./237596-lego-harry-potter-years-1-4.json) |
 | LEGO Harry Potter: Years 1-4 | 3149 | [3149-lego-harry-potter-years-1-4.json](./3149-lego-harry-potter-years-1-4.json) |
@@ -4758,7 +4754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LettersFall 110% | 392794 | [392794-lettersfall-110.json](./392794-lettersfall-110.json) |
 | LetterStealth | 250171 | [250171-letterstealth.json](./250171-letterstealth.json) |
 | Letterswirl | 236972 | [236972-letterswirl.json](./236972-letterswirl.json) |
-| Lettres de Port-Lanterne | 431685 | [431685-lettres-de-port-lanterne.json](./431685-lettres-de-port-lanterne.json) |
 | Lettriq: Evaluez Votre QI Lettrique | 154733 | [154733-lettriq-evaluez-votre-qi-lettrique.json](./154733-lettriq-evaluez-votre-qi-lettrique.json) |
 | Lettro | 410579 | [410579-lettro.json](./410579-lettro.json) |
 | Lettters | 340564 | [340564-lettters.json](./340564-lettters.json) |
@@ -5155,7 +5150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life After End | 233957 | [233957-life-after-end.json](./233957-life-after-end.json) |
 | Life After Magic | 215863 | [215863-life-after-magic.json](./215863-life-after-magic.json) |
 | Life After the Living | 105144 | [105144-life-after-the-living.json](./105144-life-after-the-living.json) |
-| Life Altered | 431873 | [431873-life-altered.json](./431873-life-altered.json) |
 | Life and Death 2 | 187804 | [187804-life-and-death-2.json](./187804-life-and-death-2.json) |
 | Life And Death Are Predetermined by Heaven | 330555 | [330555-life-and-death-are-predetermined-by-heaven.json](./330555-life-and-death-are-predetermined-by-heaven.json) |
 | Life and Death: A Journey of Star-Crossed Lovers | 314296 | [314296-life-and-death-a-journey-of-star-crossed-lovers.json](./314296-life-and-death-a-journey-of-star-crossed-lovers.json) |
@@ -9879,7 +9873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lotus: The Self-Made Witch | 226674 | [226674-lotus-the-self-made-witch.json](./226674-lotus-the-self-made-witch.json) |
 | LotusMeditation | 403193 | [403193-lotusmeditation.json](./403193-lotusmeditation.json) |
 | Lotwick Hill | 422109 | [422109-lotwick-hill.json](./422109-lotwick-hill.json) |
-| Lotyas | 431772 | [431772-lotyas.json](./431772-lotyas.json) |
 | Lotzo and The Ray of Light | 391251 | [391251-lotzo-and-the-ray-of-light.json](./391251-lotzo-and-the-ray-of-light.json) |
 | Lou's Lagoon | 214706 | [214706-lous-lagoon.json](./214706-lous-lagoon.json) |
 | Lou's Revenge | 164850 | [164850-lous-revenge.json](./164850-lous-revenge.json) |
@@ -10721,7 +10714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lucie's Potager | 199261 | [199261-lucies-potager.json](./199261-lucies-potager.json) |
 | Luciel Angel Mission | 314060 | [314060-luciel-angel-mission.json](./314060-luciel-angel-mission.json) |
 | Lucienne's Quest | 4300 | [4300-luciennes-quest.json](./4300-luciennes-quest.json) |
-| Luciérnaga | 431741 | [431741-luciernaga.json](./431741-luciernaga.json) |
 | Lucifaria | 426273 | [426273-lucifaria.json](./426273-lucifaria.json) |
 | Lucifer Lives in Lower Manhattan | 285723 | [285723-lucifer-lives-in-lower-manhattan.json](./285723-lucifer-lives-in-lower-manhattan.json) |
 | Lucifer Ring | 43873 | [43873-lucifer-ring.json](./43873-lucifer-ring.json) |
