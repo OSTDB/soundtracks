@@ -7622,6 +7622,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reverthion | 266333 | [266333-reverthion.json](./266333-reverthion.json) |
 | Revertia | 114049 | [114049-revertia.json](./114049-revertia.json) |
 | Revertices | 415420 | [415420-revertices.json](./415420-revertices.json) |
+| Revery Realm | 433685 | [433685-revery-realm.json](./433685-revery-realm.json) |
 | Revery Rebirth | 121619 | [121619-revery-rebirth.json](./121619-revery-rebirth.json) |
 | Rêves: Lettres et Ciel | 228423 | [228423-reves-lettres-et-ciel.json](./228423-reves-lettres-et-ciel.json) |
 | Revhead: Turbo | 170958 | [170958-revhead-turbo.json](./170958-revhead-turbo.json) |
@@ -9736,6 +9737,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Runner | 282628 | [282628-road-runner.json](./282628-road-runner.json) |
 | Road Runner | 8097 | [8097-road-runner.json](./8097-road-runner.json) |
 | Road Runner and Wile E. Coyote | 71438 | [71438-road-runner-and-wile-e-coyote.json](./71438-road-runner-and-wile-e-coyote.json) |
+| Road Runner: Some Assembly Required | 433667 | [433667-road-runner-some-assembly-required.json](./433667-road-runner-some-assembly-required.json) |
 | Road Runner's Death Valley Rally | 8099 | [8099-road-runners-death-valley-rally.json](./8099-road-runners-death-valley-rally.json) |
 | Road Rush Racer | 235125 | [235125-road-rush-racer.json](./235125-road-rush-racer.json) |
 | Road Spirits | 41998 | [41998-road-spirits.json](./41998-road-spirits.json) |
@@ -9904,6 +9906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roam | 324521 | [324521-roam.json](./324521-roam.json) |
 | Roam | 431192 | [431192-roam.json](./431192-roam.json) |
 | Roam | 63893 | [63893-roam.json](./63893-roam.json) |
+| Roam Across | 433653 | [433653-roam-across.json](./433653-roam-across.json) |
 | Roam Survival | 215728 | [215728-roam-survival.json](./215728-roam-survival.json) |
 | ROAM: Wild Horse Simulator | 326365 | [326365-roam-wild-horse-simulator.json](./326365-roam-wild-horse-simulator.json) |
 | Roamaor | 249314 | [249314-roamaor.json](./249314-roamaor.json) |
