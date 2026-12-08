@@ -21068,7 +21068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Island | 137550 | [137550-dungeon-island.json](./137550-dungeon-island.json) |
 | Dungeon Janitor | 345605 | [345605-dungeon-janitor.json](./345605-dungeon-janitor.json) |
 | Dungeon Janitor | 345607 | [345607-dungeon-janitor.json](./345607-dungeon-janitor.json) |
-| Dungeon Janitor | 432148 | [432148-dungeon-janitor.json](./432148-dungeon-janitor.json) |
 | Dungeon Jinrou | 308914 | [308914-dungeon-jinrou.json](./308914-dungeon-jinrou.json) |
 | Dungeon Journey | 253964 | [253964-dungeon-journey.json](./253964-dungeon-journey.json) |
 | Dungeon Juice | 421655 | [421655-dungeon-juice.json](./421655-dungeon-juice.json) |
