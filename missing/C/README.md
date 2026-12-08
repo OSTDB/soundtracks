@@ -7367,6 +7367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chasing the Unseen | 223414 | [223414-chasing-the-unseen.json](./223414-chasing-the-unseen.json) |
 | Chasing the wind | 150697 | [150697-chasing-the-wind.json](./150697-chasing-the-wind.json) |
 | Chasing Whiskers | 403617 | [403617-chasing-whiskers.json](./403617-chasing-whiskers.json) |
+| Chasing Winter | 433462 | [433462-chasing-winter.json](./433462-chasing-winter.json) |
 | ChasingCube | 243083 | [243083-chasingcube.json](./243083-chasingcube.json) |
 | Chasm | 255661 | [255661-chasm.json](./255661-chasm.json) |
 | Chasm | 313020 | [313020-chasm.json](./313020-chasm.json) |
@@ -13341,6 +13342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | COG: Back to the 80s | 192928 | [192928-cog-back-to-the-80s.json](./192928-cog-back-to-the-80s.json) |
 | Cog: The Rogue Machine | 270857 | [270857-cog-the-rogue-machine.json](./270857-cog-the-rogue-machine.json) |
 | Cogan's Run | 113992 | [113992-cogans-run.json](./113992-cogans-run.json) |
+| COGBox: Gears of War | 433422 | [433422-cogbox-gears-of-war.json](./433422-cogbox-gears-of-war.json) |
 | COGBox: Gears of War - Judgment | 426920 | [426920-cogbox-gears-of-war-judgment.json](./426920-cogbox-gears-of-war-judgment.json) |
 | COGBox: Gears of War 2 | 426918 | [426918-cogbox-gears-of-war-2.json](./426918-cogbox-gears-of-war-2.json) |
 | COGBox: Gears of War 3 | 426919 | [426919-cogbox-gears-of-war-3.json](./426919-cogbox-gears-of-war-3.json) |
@@ -22293,6 +22295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubeverse | 109397 | [109397-cubeverse.json](./109397-cubeverse.json) |
 | CubeWorks | 61890 | [61890-cubeworks.json](./61890-cubeworks.json) |
 | Cubex | 361575 | [361575-cubex.json](./361575-cubex.json) |
+| CubeX | 433457 | [433457-cubex.json](./433457-cubex.json) |
 | Cubey | 143850 | [143850-cubey.json](./143850-cubey.json) |
 | Cubey Cove | 426471 | [426471-cubey-cove.json](./426471-cubey-cove.json) |
 | Cubey Quarry | 339352 | [339352-cubey-quarry.json](./339352-cubey-quarry.json) |
