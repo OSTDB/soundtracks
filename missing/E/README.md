@@ -1276,7 +1276,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ed, Edd n Eddy: Cul-de-Sac Smash | 374686 | [374686-ed-edd-n-eddy-cul-de-sac-smash.json](./374686-ed-edd-n-eddy-cul-de-sac-smash.json) |
 | Ed, Edd n Eddy: Dunk & Dine | 433587 | [433587-ed-edd-n-eddy-dunk-and-dine.json](./433587-ed-edd-n-eddy-dunk-and-dine.json) |
 | Ed, Edd n Eddy: Ed Over Heels | 203093 | [203093-ed-edd-n-eddy-ed-over-heels.json](./203093-ed-edd-n-eddy-ed-over-heels.json) |
+| Ed, Edd n Eddy: Gob, Gobb n Gobby | 433564 | [433564-ed-edd-n-eddy-gob-gobb-n-gobby.json](./433564-ed-edd-n-eddy-gob-gobb-n-gobby.json) |
 | Ed, Edd n Eddy: Jawbreakers! | 2816 | [2816-ed-edd-n-eddy-jawbreakers.json](./2816-ed-edd-n-eddy-jawbreakers.json) |
+| Ed, Edd n Eddy: Kart Attack! | 433563 | [433563-ed-edd-n-eddy-kart-attack.json](./433563-ed-edd-n-eddy-kart-attack.json) |
 | Ed, Edd n Eddy: Lunchroom Rumble | 203096 | [203096-ed-edd-n-eddy-lunchroom-rumble.json](./203096-ed-edd-n-eddy-lunchroom-rumble.json) |
 | Ed, Edd n Eddy: Pursuit of Jawbreakers | 428710 | [428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json](./428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json) |
 | Ed, Edd n Eddy: Scam of the Century | 2817 | [2817-ed-edd-n-eddy-scam-of-the-century.json](./2817-ed-edd-n-eddy-scam-of-the-century.json) |
@@ -9494,6 +9496,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Extreme Dash | 262468 | [262468-extreme-dash.json](./262468-extreme-dash.json) |
 | Extreme Dash: Reloaded | 99453 | [99453-extreme-dash-reloaded.json](./99453-extreme-dash-reloaded.json) |
 | Extreme Demolition | 78541 | [78541-extreme-demolition.json](./78541-extreme-demolition.json) |
+| Extreme Demon Packs | 433706 | [433706-extreme-demon-packs.json](./433706-extreme-demon-packs.json) |
 | Extreme Downhill | 39898 | [39898-extreme-downhill.json](./39898-extreme-downhill.json) |
 | Extreme Drift Car Driving | 108226 | [108226-extreme-drift-car-driving.json](./108226-extreme-drift-car-driving.json) |
 | Extreme Drifters | 105161 | [105161-extreme-drifters.json](./105161-extreme-drifters.json) |
