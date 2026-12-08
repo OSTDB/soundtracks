@@ -6576,7 +6576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Hope | 149685 | [149685-no-hope.json](./149685-no-hope.json) |
 | No Hope For Us | 356389 | [356389-no-hope-for-us.json](./356389-no-hope-for-us.json) |
 | No Horizon | 109572 | [109572-no-horizon.json](./109572-no-horizon.json) |
-| No Human Shall Pass | 431563 | [431563-no-human-shall-pass.json](./431563-no-human-shall-pass.json) |
 | No Humanity | 152015 | [152015-no-humanity.json](./152015-no-humanity.json) |
 | No Humanity 2: Swing'Em Up | 192608 | [192608-no-humanity-2-swingem-up.json](./192608-no-humanity-2-swingem-up.json) |
 | No Internet | 292053 | [292053-no-internet.json](./292053-no-internet.json) |
