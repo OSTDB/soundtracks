@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-08T01:05:56.157Z",
-  "total_soundtracks": 4065,
+  "generated_at": "2026-12-08T03:06:01.623Z",
+  "total_soundtracks": 4066,
   "games": [
     {
       "igdb_id": 292844,
@@ -45799,6 +45799,20 @@
         {
           "album_name": "The Mighty Quest for Epic Loot (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/73fjTSI7KOkMhAZRYcEiAI",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 432025,
+      "game_name": "The Miner Was Replaced",
+      "game_url": "https://ostdb.net/games/the-miner-was-replaced",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273fbd24ba5334bfbd07b8c6913",
+      "albums": [
+        {
+          "album_name": "The Miner Was Replaced (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/04mgE3rW6ujy09NEFfVC0a",
           "apple_music_url": "",
           "album_link_url": ""
         }
