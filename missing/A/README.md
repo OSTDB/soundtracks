@@ -2624,6 +2624,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abstractism | 81877 | [81877-abstractism.json](./81877-abstractism.json) |
 | Abstracto | 283874 | [283874-abstracto.json](./283874-abstracto.json) |
 | Abstractpunk | 346283 | [346283-abstractpunk.json](./346283-abstractpunk.json) |
+| Abstractus | 433662 | [433662-abstractus.json](./433662-abstractus.json) |
 | Abstrrkt Explorers | 143607 | [143607-abstrrkt-explorers.json](./143607-abstrrkt-explorers.json) |
 | Absum | 366999 | [366999-absum.json](./366999-absum.json) |
 | Absurbia: A Trashy Satire of Suburban Outcries | 159858 | [159858-absurbia-a-trashy-satire-of-suburban-outcries.json](./159858-absurbia-a-trashy-satire-of-suburban-outcries.json) |
@@ -8349,6 +8350,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Spidy: Easy Breezy | 9967 | [9967-alien-spidy-easy-breezy.json](./9967-alien-spidy-easy-breezy.json) |
 | Alien Splatter Redux | 50534 | [50534-alien-splatter-redux.json](./50534-alien-splatter-redux.json) |
 | Alien Stars | 25535 | [25535-alien-stars.json](./25535-alien-stars.json) |
+| Alien Storm | 433735 | [433735-alien-storm.json](./433735-alien-storm.json) |
 | Alien Storm | 9969 | [9969-alien-storm.json](./9969-alien-storm.json) |
 | Alien Story: Fairy tale with games for kids | 89809 | [89809-alien-story-fairy-tale-with-games-for-kids.json](./89809-alien-story-fairy-tale-with-games-for-kids.json) |
 | Alien Story: Games for kids | 91074 | [91074-alien-story-games-for-kids.json](./91074-alien-story-games-for-kids.json) |
@@ -9120,6 +9122,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alone but Strong | 369625 | [369625-alone-but-strong.json](./369625-alone-but-strong.json) |
 | Alone Girl | 411281 | [411281-alone-girl.json](./411281-alone-girl.json) |
 | Alone House | 419949 | [419949-alone-house.json](./419949-alone-house.json) |
+| Alone House | 433639 | [433639-alone-house.json](./433639-alone-house.json) |
 | Alone In a Dream | 156665 | [156665-alone-in-a-dream.json](./156665-alone-in-a-dream.json) |
 | Alone In Hell | 217852 | [217852-alone-in-hell.json](./217852-alone-in-hell.json) |
 | Alone in Pico | 180163 | [180163-alone-in-pico.json](./180163-alone-in-pico.json) |
@@ -13784,6 +13787,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apogea | 311753 | [311753-apogea.json](./311753-apogea.json) |
 | Apogee | 387719 | [387719-apogee.json](./387719-apogee.json) |
 | Apogee Games: Companion CD-ROM | 119059 | [119059-apogee-games-companion-cd-rom.json](./119059-apogee-games-companion-cd-rom.json) |
+| Apok-Lips | 433664 | [433664-apok-lips.json](./433664-apok-lips.json) |
 | Apokalipso | 133105 | [133105-apokalipso.json](./133105-apokalipso.json) |
 | Apokalypsis | 30817 | [30817-apokalypsis.json](./30817-apokalypsis.json) |
 | Apokerlypse | 348672 | [348672-apokerlypse.json](./348672-apokerlypse.json) |
