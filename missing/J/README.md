@@ -617,7 +617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | James Pond: Codename Robocod | 197941 | [197941-james-pond-codename-robocod.json](./197941-james-pond-codename-robocod.json) |
 | James Pond: Codename Robocod | 51468 | [51468-james-pond-codename-robocod.json](./51468-james-pond-codename-robocod.json) |
 | James Town Courier Frog MD | 127820 | [127820-james-town-courier-frog-md.json](./127820-james-town-courier-frog-md.json) |
-| James White Simulator | 431612 | [431612-james-white-simulator.json](./431612-james-white-simulator.json) |
 | James: Masquerade Ball | 313623 | [313623-james-masquerade-ball.json](./313623-james-masquerade-ball.json) |
 | James: The Circus Zebra | 236625 | [236625-james-the-circus-zebra.json](./236625-james-the-circus-zebra.json) |
 | James' Fun House: Episode 1 | 276856 | [276856-james-fun-house-episode-1.json](./276856-james-fun-house-episode-1.json) |
@@ -1609,7 +1608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewel Diamonds | 215396 | [215396-jewel-diamonds.json](./215396-jewel-diamonds.json) |
 | Jewel Dragon | 63149 | [63149-jewel-dragon.json](./63149-jewel-dragon.json) |
 | Jewel Drop! | 209995 | [209995-jewel-drop.json](./209995-jewel-drop.json) |
-| Jewel Drops | 431679 | [431679-jewel-drops.json](./431679-jewel-drops.json) |
 | Jewel Drops 2 - Match three puzzle | 101637 | [101637-jewel-drops-2-match-three-puzzle.json](./101637-jewel-drops-2-match-three-puzzle.json) |
 | Jewel Fever | 246341 | [246341-jewel-fever.json](./246341-jewel-fever.json) |
 | Jewel Fever | 257466 | [257466-jewel-fever.json](./257466-jewel-fever.json) |
@@ -3357,7 +3355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jrago The Demon Hunter | 262914 | [262914-jrago-the-demon-hunter.json](./262914-jrago-the-demon-hunter.json) |
 | JRoguePG | 346657 | [346657-jroguepg.json](./346657-jroguepg.json) |
 | JS Girl Doki-doki Model Challenge | 222462 | [222462-js-girl-doki-doki-model-challenge.json](./222462-js-girl-doki-doki-model-challenge.json) |
-| Jslands | 431863 | [431863-jslands.json](./431863-jslands.json) |
 | Jstris | 137955 | [137955-jstris.json](./137955-jstris.json) |
 | JTAC Beats | 294960 | [294960-jtac-beats.json](./294960-jtac-beats.json) |
 | JTron | 281144 | [281144-jtron.json](./281144-jtron.json) |
@@ -4789,7 +4786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Walk | 303603 | [303603-just-walk.json](./303603-just-walk.json) |
 | Just Want to Eat | 415525 | [415525-just-want-to-eat.json](./415525-just-want-to-eat.json) |
 | Just War Trains | 313752 | [313752-just-war-trains.json](./313752-just-war-trains.json) |
-| Just Weeding | 431647 | [431647-just-weeding.json](./431647-just-weeding.json) |
 | Just Wing It | 294312 | [294312-just-wing-it.json](./294312-just-wing-it.json) |
 | Just Work | 364788 | [364788-just-work.json](./364788-just-work.json) |
 | Just Xiangqi | 235701 | [235701-just-xiangqi.json](./235701-just-xiangqi.json) |
