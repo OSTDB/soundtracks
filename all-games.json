@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-08T08:55:57.778Z",
-  "total_soundtracks": 4068,
+  "generated_at": "2026-12-08T12:55:55.370Z",
+  "total_soundtracks": 4069,
   "games": [
     {
       "igdb_id": 292844,
@@ -30019,6 +30019,20 @@
         {
           "album_name": "No Case Should Remain Unsolved (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1HG3880k5Qiforw4SPy9Gc",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 431563,
+      "game_name": "No Human Shall Pass",
+      "game_url": "https://ostdb.net/games/no-human-shall-pass",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f37f9d103f46fefe63978b27",
+      "albums": [
+        {
+          "album_name": "No Human Shall Pass (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5YYusjtRLd7IOvksx8hcIS",
           "apple_music_url": "",
           "album_link_url": ""
         }
