@@ -354,7 +354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Fought the Lawn | 223478 | [223478-i-fought-the-lawn.json](./223478-i-fought-the-lawn.json) |
 | I Found a Cat in the Rain | 383659 | [383659-i-found-a-cat-in-the-rain.json](./383659-i-found-a-cat-in-the-rain.json) |
 | I Found a New Friend | 202568 | [202568-i-found-a-new-friend.json](./202568-i-found-a-new-friend.json) |
-| I Found A Vault Full Of Gems So Now I'm Stealing Every Single One | 431853 | [431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json](./431853-i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one.json) |
 | I Found Myself in a Strange House and I'm Scared | 368640 | [368640-i-found-myself-in-a-strange-house-and-im-scared.json](./368640-i-found-myself-in-a-strange-house-and-im-scared.json) |
 | I Gooned at My Grandmas Crib at 2 AM While My Mom Wasnt Watching | 383419 | [383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json](./383419-i-gooned-at-my-grandmas-crib-at-2-am-while-my-mom-wasnt-watching.json) |
 | I got a cat maid | 128013 | [128013-i-got-a-cat-maid.json](./128013-i-got-a-cat-maid.json) |
@@ -535,7 +534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I No Longer Fear The Ranger Guarding My Heel | 277090 | [277090-i-no-longer-fear-the-ranger-guarding-my-heel.json](./277090-i-no-longer-fear-the-ranger-guarding-my-heel.json) |
 | I of the Enemy | 222809 | [222809-i-of-the-enemy.json](./222809-i-of-the-enemy.json) |
 | I Offered You the Crown | 355016 | [355016-i-offered-you-the-crown.json](./355016-i-offered-you-the-crown.json) |
-| I Only Moved My Mouse | 431862 | [431862-i-only-moved-my-mouse.json](./431862-i-only-moved-my-mouse.json) |
 | I open the harem in the last days | 154267 | [154267-i-open-the-harem-in-the-last-days.json](./154267-i-open-the-harem-in-the-last-days.json) |
 | I Opened the Walls and Found Something Beautiful | 177498 | [177498-i-opened-the-walls-and-found-something-beautiful.json](./177498-i-opened-the-walls-and-found-something-beautiful.json) |
 | I Pay No Rent | 100389 | [100389-i-pay-no-rent.json](./100389-i-pay-no-rent.json) |
@@ -3822,7 +3820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indiana Jones and the Staff of Kings | 4932 | [4932-indiana-jones-and-the-staff-of-kings.json](./4932-indiana-jones-and-the-staff-of-kings.json) |
 | Indiana Jones and the Temple of Doom | 12156 | [12156-indiana-jones-and-the-temple-of-doom.json](./12156-indiana-jones-and-the-temple-of-doom.json) |
 | Indiana Jones and the Temple of Doom | 290273 | [290273-indiana-jones-and-the-temple-of-doom.json](./290273-indiana-jones-and-the-temple-of-doom.json) |
-| Indiana Jones and the Temple of Doom | 431809 | [431809-indiana-jones-and-the-temple-of-doom.json](./431809-indiana-jones-and-the-temple-of-doom.json) |
 | Indiana Jones and the Temple of the Spheres | 322929 | [322929-indiana-jones-and-the-temple-of-the-spheres.json](./322929-indiana-jones-and-the-temple-of-the-spheres.json) |
 | Indiana Jones in Revenge of the Ancients | 22218 | [22218-indiana-jones-in-revenge-of-the-ancients.json](./22218-indiana-jones-in-revenge-of-the-ancients.json) |
 | Indiana Jones in the Lost Kingdom | 25862 | [25862-indiana-jones-in-the-lost-kingdom.json](./25862-indiana-jones-in-the-lost-kingdom.json) |
@@ -4249,7 +4246,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernovasion | 269663 | [269663-infernovasion.json](./269663-infernovasion.json) |
 | Infernulia | 300973 | [300973-infernulia.json](./300973-infernulia.json) |
 | Infernum | 113799 | [113799-infernum.json](./113799-infernum.json) |
-| Infernum | 431823 | [431823-infernum.json](./431823-infernum.json) |
 | Infernum Bound | 337094 | [337094-infernum-bound.json](./337094-infernum-bound.json) |
 | Infernum Peak | 144527 | [144527-infernum-peak.json](./144527-infernum-peak.json) |
 | Infernum VR | 371181 | [371181-infernum-vr.json](./371181-infernum-vr.json) |
@@ -4609,7 +4605,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Nikki: Golden Dust | 410212 | [410212-infinity-nikki-golden-dust.json](./410212-infinity-nikki-golden-dust.json) |
 | Infinity Nikki: Golden Season | 370959 | [370959-infinity-nikki-golden-season.json](./370959-infinity-nikki-golden-season.json) |
 | Infinity Nikki: Life as a Poem | 383945 | [383945-infinity-nikki-life-as-a-poem.json](./383945-infinity-nikki-life-as-a-poem.json) |
-| Infinity Nikki: Of Yesterday and Tomorrow | 431829 | [431829-infinity-nikki-of-yesterday-and-tomorrow.json](./431829-infinity-nikki-of-yesterday-and-tomorrow.json) |
 | Infinity Nikki: Playful Season | 348488 | [348488-infinity-nikki-playful-season.json](./348488-infinity-nikki-playful-season.json) |
 | Infinity Nikki: Revelry Season | 336160 | [336160-infinity-nikki-revelry-season.json](./336160-infinity-nikki-revelry-season.json) |
 | Infinity Nikki: Shooting Star Season | 327087 | [327087-infinity-nikki-shooting-star-season.json](./327087-infinity-nikki-shooting-star-season.json) |
