@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-07T21:56:47.632Z",
-  "total_soundtracks": 4064,
+  "generated_at": "2026-12-08T01:05:56.157Z",
+  "total_soundtracks": 4065,
   "games": [
     {
       "igdb_id": 292844,
@@ -7467,6 +7467,20 @@
         {
           "album_name": "Cars 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3GJM6mv4riGX4gPM6goLk3",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 432111,
+      "game_name": "Cartastrophe",
+      "game_url": "https://ostdb.net/games/cartastrophe",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d516d67af3c5467c589a3a4f",
+      "albums": [
+        {
+          "album_name": "Cartastrophe (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1U04nhnL8kxEhYkiHmSgW3",
           "apple_music_url": "",
           "album_link_url": ""
         }
