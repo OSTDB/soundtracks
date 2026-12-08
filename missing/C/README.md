@@ -3626,7 +3626,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cartas contra tugas | 343036 | [343036-cartas-contra-tugas.json](./343036-cartas-contra-tugas.json) |
 | Cartas de Coisas | 325623 | [325623-cartas-de-coisas.json](./325623-cartas-de-coisas.json) |
 | Cartastrophe | 236066 | [236066-cartastrophe.json](./236066-cartastrophe.json) |
-| Cartastrophe | 432111 | [432111-cartastrophe.json](./432111-cartastrophe.json) |
 | Carte Blanche | 333559 | [333559-carte-blanche.json](./333559-carte-blanche.json) |
 | Carte Blanche: First Episode - For a Fistful of Teeth | 79388 | [79388-carte-blanche-first-episode-for-a-fistful-of-teeth.json](./79388-carte-blanche-first-episode-for-a-fistful-of-teeth.json) |
 | Carte Primus | 172453 | [172453-carte-primus.json](./172453-carte-primus.json) |
