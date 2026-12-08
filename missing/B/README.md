@@ -551,7 +551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Backgammon | 214045 | [214045-backgammon.json](./214045-backgammon.json) |
 | Backgammon | 339276 | [339276-backgammon.json](./339276-backgammon.json) |
 | Backgammon | 430488 | [430488-backgammon.json](./430488-backgammon.json) |
-| Backgammon | 431561 | [431561-backgammon.json](./431561-backgammon.json) |
 | Backgammon | 54874 | [54874-backgammon.json](./54874-backgammon.json) |
 | Backgammon | 77148 | [77148-backgammon.json](./77148-backgammon.json) |
 | Backgammon | 78530 | [78530-backgammon.json](./78530-backgammon.json) |
@@ -2503,7 +2502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bannerlands | 413683 | [413683-bannerlands.json](./413683-bannerlands.json) |
 | Bannerlings | 419941 | [419941-bannerlings.json](./419941-bannerlings.json) |
 | Banners Begone! | 177153 | [177153-banners-begone.json](./177153-banners-begone.json) |
-| Banners of Asgard | 431564 | [431564-banners-of-asgard.json](./431564-banners-of-asgard.json) |
 | Banners of Ruin | 133408 | [133408-banners-of-ruin.json](./133408-banners-of-ruin.json) |
 | Banners of Ruin: Collection | 324501 | [324501-banners-of-ruin-collection.json](./324501-banners-of-ruin-collection.json) |
 | Banners of Ruin: DLC Pack | 324413 | [324413-banners-of-ruin-dlc-pack.json](./324413-banners-of-ruin-dlc-pack.json) |
@@ -13819,7 +13817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boba Tale | 199622 | [199622-boba-tale.json](./199622-boba-tale.json) |
 | Boba Tea Merge | 356522 | [356522-boba-tea-merge.json](./356522-boba-tea-merge.json) |
 | Boba Tea Shop Simulator | 244236 | [244236-boba-tea-shop-simulator.json](./244236-boba-tea-shop-simulator.json) |
-| Boba:3 | 431539 | [431539-boba-3.json](./431539-boba-3.json) |
 | Bobanook! | 390788 | [390788-bobanook.json](./390788-bobanook.json) |
 | Bobarista: One Cup at a Time | 422216 | [422216-bobarista-one-cup-at-a-time.json](./422216-bobarista-one-cup-at-a-time.json) |
 | BobasQuest | 298180 | [298180-bobasquest.json](./298180-bobasquest.json) |
@@ -14377,7 +14374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bombardiro Crocodilo: The Naked Clue | 368529 | [368529-bombardiro-crocodilo-the-naked-clue.json](./368529-bombardiro-crocodilo-the-naked-clue.json) |
 | Bombarika | 101962 | [101962-bombarika.json](./101962-bombarika.json) |
 | Bombarium | 179129 | [179129-bombarium.json](./179129-bombarium.json) |
-| BomBash | 431525 | [431525-bombash.json](./431525-bombash.json) |
 | Bombasm | 58562 | [58562-bombasm.json](./58562-bombasm.json) |
 | Bombastar | 379008 | [379008-bombastar.json](./379008-bombastar.json) |
 | Bombastic | 178493 | [178493-bombastic.json](./178493-bombastic.json) |
@@ -14997,7 +14993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bookers: Underground Chapter | 104085 | [104085-bookers-underground-chapter.json](./104085-bookers-underground-chapter.json) |
 | Bookey Manor | 333915 | [333915-bookey-manor.json](./333915-bookey-manor.json) |
 | Bookie | 359696 | [359696-bookie.json](./359696-bookie.json) |
-| Booking Man: Man & Woman | 431437 | [431437-booking-man-man-and-woman.json](./431437-booking-man-man-and-woman.json) |
 | Booking Revolution | 76991 | [76991-booking-revolution.json](./76991-booking-revolution.json) |
 | Booking Revolution HD | 89018 | [89018-booking-revolution-hd.json](./89018-booking-revolution-hd.json) |
 | Booklet's Big Story | 359697 | [359697-booklets-big-story.json](./359697-booklets-big-story.json) |
