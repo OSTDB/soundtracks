@@ -14512,6 +14512,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bomberman Collection | 64337 | [64337-bomberman-collection.json](./64337-bomberman-collection.json) |
 | Bomberman Collection Vol. 2 | 64336 | [64336-bomberman-collection-vol-2.json](./64336-bomberman-collection-vol-2.json) |
 | Bomberman Cx | 134531 | [134531-bomberman-cx.json](./134531-bomberman-cx.json) |
+| Bomberman Deluxe | 433437 | [433437-bomberman-deluxe.json](./433437-bomberman-deluxe.json) |
 | Bomberman Dojo | 198059 | [198059-bomberman-dojo.json](./198059-bomberman-dojo.json) |
 | Bomberman Fantasy Race | 22773 | [22773-bomberman-fantasy-race.json](./22773-bomberman-fantasy-race.json) |
 | Bomberman for Gree | 198192 | [198192-bomberman-for-gree.json](./198192-bomberman-for-gree.json) |
