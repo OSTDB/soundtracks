@@ -10524,7 +10524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robotville: Dawn of Robot AI | 327961 | [327961-robotville-dawn-of-robot-ai.json](./327961-robotville-dawn-of-robot-ai.json) |
 | RobotWar | 25129 | [25129-robotwar.json](./25129-robotwar.json) |
 | Robotz | 405876 | [405876-robotz.json](./405876-robotz.json) |
-| RoboVanRush | 432145 | [432145-robovanrush.json](./432145-robovanrush.json) |
 | RoboVDino | 75314 | [75314-robovdino.json](./75314-robovdino.json) |
 | Robovenger | 192421 | [192421-robovenger.json](./192421-robovenger.json) |
 | RoboVirus | 84288 | [84288-robovirus.json](./84288-robovirus.json) |
@@ -12949,6 +12948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rotieer | 35909 | [35909-rotieer.json](./35909-rotieer.json) |
 | Rotii | 29294 | [29294-rotii.json](./29294-rotii.json) |
 | Rotisserie Relapse | 181413 | [181413-rotisserie-relapse.json](./181413-rotisserie-relapse.json) |
+| Rotland | 432748 | [432748-rotland.json](./432748-rotland.json) |
 | ROTN Quiz game 2 | 71168 | [71168-rotn-quiz-game-2.json](./71168-rotn-quiz-game-2.json) |
 | Roto Force | 191870 | [191870-roto-force.json](./191870-roto-force.json) |
 | Roto Pool | 84352 | [84352-roto-pool.json](./84352-roto-pool.json) |
