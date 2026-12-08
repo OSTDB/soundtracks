@@ -8256,6 +8256,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Wario's 2 | 259362 | [259362-five-nights-at-warios-2.json](./259362-five-nights-at-warios-2.json) |
 | Five Nights at Wario's 3 | 259363 | [259363-five-nights-at-warios-3.json](./259363-five-nights-at-warios-3.json) |
 | Five Nights at Wario's 4 | 280770 | [280770-five-nights-at-warios-4.json](./280770-five-nights-at-warios-4.json) |
+| Five Nights at Wario's Deluxe | 388371 | [388371-five-nights-at-warios-deluxe.json](./388371-five-nights-at-warios-deluxe.json) |
 | Five Nights At Your Mom's House | 250125 | [250125-five-nights-at-your-moms-house.json](./250125-five-nights-at-your-moms-house.json) |
 | Five Nights at Youtuber's | 250128 | [250128-five-nights-at-youtubers.json](./250128-five-nights-at-youtubers.json) |
 | Five Nights Before Freddy's | 340119 | [340119-five-nights-before-freddys.json](./340119-five-nights-before-freddys.json) |
@@ -10655,7 +10656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Bus Battle 2021 | 153978 | [153978-football-bus-battle-2021.json](./153978-football-bus-battle-2021.json) |
 | Football Career | 343455 | [343455-football-career.json](./343455-football-career.json) |
 | Football Career Mode 26 | 346582 | [346582-football-career-mode-26.json](./346582-football-career-mode-26.json) |
-| Football Career Sim | 431554 | [431554-football-career-sim.json](./431554-football-career-sim.json) |
 | Football Chairman Pro | 78554 | [78554-football-chairman-pro.json](./78554-football-chairman-pro.json) |
 | Football Chairman Pro 2 | 370322 | [370322-football-chairman-pro-2.json](./370322-football-chairman-pro-2.json) |
 | Football Challenges | 233459 | [233459-football-challenges.json](./233459-football-challenges.json) |
