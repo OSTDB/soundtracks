@@ -49,7 +49,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | C.I.T.Y. 2000 | 70022 | [70022-c-i-t-y-2000.json](./70022-c-i-t-y-2000.json) |
 | C.L.A.S.H: Colonial Life Advancing Self-sustained Hemisphere - Chapter 1 | 406245 | [406245-c-l-a-s-h-colonial-life-advancing-self-sustained-hemisphere-chapter-1.json](./406245-c-l-a-s-h-colonial-life-advancing-self-sustained-hemisphere-chapter-1.json) |
 | C.L.A.Y.: The Last Redemption | 193289 | [193289-c-l-a-y-the-last-redemption.json](./193289-c-l-a-y-the-last-redemption.json) |
-| C.L.T. | 432080 | [432080-c-l-t.json](./432080-c-l-t.json) |
 | C.L.T.: Cheguei Louco no Trabalho | 255390 | [255390-c-l-t-cheguei-louco-no-trabalho.json](./255390-c-l-t-cheguei-louco-no-trabalho.json) |
 | C.L.U.C.K. | 350374 | [350374-c-l-u-c-k.json](./350374-c-l-u-c-k.json) |
 | C.M.Y.K | 135046 | [135046-c-m-y-k.json](./135046-c-m-y-k.json) |
@@ -6963,7 +6962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chaos Breaker | 76597 | [76597-chaos-breaker.json](./76597-chaos-breaker.json) |
 | Chaos Brigade | 190757 | [190757-chaos-brigade.json](./190757-chaos-brigade.json) |
 | Chaos Caster | 314990 | [314990-chaos-caster.json](./314990-chaos-caster.json) |
-| Chaos Cat Cafe | 432066 | [432066-chaos-cat-cafe.json](./432066-chaos-cat-cafe.json) |
 | Chaos Caves | 113680 | [113680-chaos-caves.json](./113680-chaos-caves.json) |
 | Chaos Chain | 188726 | [188726-chaos-chain.json](./188726-chaos-chain.json) |
 | Chaos Chain: Supporter Cosmetic Pack | 261502 | [261502-chaos-chain-supporter-cosmetic-pack.json](./261502-chaos-chain-supporter-cosmetic-pack.json) |
@@ -9477,7 +9475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Puzzle 3 | 76672 | [76672-christmas-puzzle-3.json](./76672-christmas-puzzle-3.json) |
 | Christmas Puzzle 4 | 279001 | [279001-christmas-puzzle-4.json](./279001-christmas-puzzle-4.json) |
 | Christmas Puzzle 5 | 280312 | [280312-christmas-puzzle-5.json](./280312-christmas-puzzle-5.json) |
-| Christmas Puzzle Solitaire | 431919 | [431919-christmas-puzzle-solitaire.json](./431919-christmas-puzzle-solitaire.json) |
 | Christmas Puzzle Story | 328540 | [328540-christmas-puzzle-story.json](./328540-christmas-puzzle-story.json) |
 | Christmas Race | 322983 | [322983-christmas-race.json](./322983-christmas-race.json) |
 | Christmas Race | 76107 | [76107-christmas-race.json](./76107-christmas-race.json) |
@@ -12427,7 +12424,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cloudpunk | 111837 | [111837-cloudpunk.json](./111837-cloudpunk.json) |
 | Cloudpunk: City of Ghosts | 145294 | [145294-cloudpunk-city-of-ghosts.json](./145294-cloudpunk-city-of-ghosts.json) |
 | Cloudpunk: Ultimate Edition | 193737 | [193737-cloudpunk-ultimate-edition.json](./193737-cloudpunk-ultimate-edition.json) |
-| Cloudrift Islands | 432113 | [432113-cloudrift-islands.json](./432113-cloudrift-islands.json) |
 | Cloudrooms | 400618 | [400618-cloudrooms.json](./400618-cloudrooms.json) |
 | Clouds & Sheep | 255732 | [255732-clouds-and-sheep.json](./255732-clouds-and-sheep.json) |
 | Clouds & Sheep 2 | 33595 | [33595-clouds-and-sheep-2.json](./33595-clouds-and-sheep-2.json) |
@@ -12558,7 +12554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Club Manager 2016 | 34337 | [34337-club-manager-2016.json](./34337-club-manager-2016.json) |
 | Club Manager 2017 | 31957 | [31957-club-manager-2017.json](./31957-club-manager-2017.json) |
 | Club Marian | 167031 | [167031-club-marian.json](./167031-club-marian.json) |
-| Club Night | 431990 | [431990-club-night.json](./431990-club-night.json) |
 | Club Nintendo Picross | 119237 | [119237-club-nintendo-picross.json](./119237-club-nintendo-picross.json) |
 | Club Nintendo Picross Plus | 165121 | [165121-club-nintendo-picross-plus.json](./165121-club-nintendo-picross-plus.json) |
 | Club of fighters | 86537 | [86537-club-of-fighters.json](./86537-club-of-fighters.json) |
@@ -12615,7 +12610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cluck Yegger in Escape from the Planet of the Poultroid | 59607 | [59607-cluck-yegger-in-escape-from-the-planet-of-the-poultroid.json](./59607-cluck-yegger-in-escape-from-the-planet-of-the-poultroid.json) |
 | Cluck-a-Thon | 258116 | [258116-cluck-a-thon.json](./258116-cluck-a-thon.json) |
 | Cluck: Hat Pack 3 | 248394 | [248394-cluck-hat-pack-3.json](./248394-cluck-hat-pack-3.json) |
-| Cluckin' Crash | 432061 | [432061-cluckin-crash.json](./432061-cluckin-crash.json) |
 | Clucking Dubbed to Feathers | 268872 | [268872-clucking-dubbed-to-feathers.json](./268872-clucking-dubbed-to-feathers.json) |
 | Cluckles Adventure: Premium Edition | 52802 | [52802-cluckles-adventure-premium-edition.json](./52802-cluckles-adventure-premium-edition.json) |
 | Cluckles' Adventure | 29221 | [29221-cluckles-adventure.json](./29221-cluckles-adventure.json) |
@@ -15264,7 +15258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Company of Heroes 3: Hammer & Shield | 277019 | [277019-company-of-heroes-3-hammer-and-shield.json](./277019-company-of-heroes-3-hammer-and-shield.json) |
 | Company of Heroes 3: Hammer & Shield Battlegroup Pack | 400401 | [400401-company-of-heroes-3-hammer-and-shield-battlegroup-pack.json](./400401-company-of-heroes-3-hammer-and-shield-battlegroup-pack.json) |
 | Company of Heroes 3: Launch Edition | 209837 | [209837-company-of-heroes-3-launch-edition.json](./209837-company-of-heroes-3-launch-edition.json) |
-| Company of Heroes 3: Operation Torch | 432127 | [432127-company-of-heroes-3-operation-torch.json](./432127-company-of-heroes-3-operation-torch.json) |
 | Company of Heroes 3: Premium Edition | 210916 | [210916-company-of-heroes-3-premium-edition.json](./210916-company-of-heroes-3-premium-edition.json) |
 | Company of Heroes Collection | 202052 | [202052-company-of-heroes-collection.json](./202052-company-of-heroes-collection.json) |
 | Company of Heroes Online | 77294 | [77294-company-of-heroes-online.json](./77294-company-of-heroes-online.json) |
@@ -15621,7 +15614,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Confinement Community Project | 312891 | [312891-confinement-community-project.json](./312891-confinement-community-project.json) |
 | Confinio: Reality Prison | 336855 | [336855-confinio-reality-prison.json](./336855-confinio-reality-prison.json) |
 | Confinium | 184336 | [184336-confinium.json](./184336-confinium.json) |
-| Confiscated! | 432023 | [432023-confiscated.json](./432023-confiscated.json) |
 | Confiscator | 292235 | [292235-confiscator.json](./292235-confiscator.json) |
 | Conflagrant Rodent | 271815 | [271815-conflagrant-rodent.json](./271815-conflagrant-rodent.json) |
 | Conflict | 48143 | [48143-conflict.json](./48143-conflict.json) |
@@ -16356,7 +16348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Contract Wars | 77472 | [77472-contract-wars.json](./77472-contract-wars.json) |
 | Contract with the Devil | 34285 | [34285-contract-with-the-devil.json](./34285-contract-with-the-devil.json) |
 | Contract Work | 126513 | [126513-contract-work.json](./126513-contract-work.json) |
-| Contract x Love | 432003 | [432003-contract-x-love.json](./432003-contract-x-love.json) |
 | Contracted | 29363 | [29363-contracted.json](./29363-contracted.json) |
 | Contractor | 235980 | [235980-contractor.json](./235980-contractor.json) |
 | Contractor: The Clean Up Part II | 430270 | [430270-contractor-the-clean-up-part-ii.json](./430270-contractor-the-clean-up-part-ii.json) |
@@ -17839,7 +17830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cossacks: European Wars | 242 | [242-cossacks-european-wars.json](./242-cossacks-european-wars.json) |
 | Cossacks: The Art of War | 9362 | [9362-cossacks-the-art-of-war.json](./9362-cossacks-the-art-of-war.json) |
 | Cossanox | 117845 | [117845-cossanox.json](./117845-cossanox.json) |
-| Cost of Trust | 431897 | [431897-cost-of-trust.json](./431897-cost-of-trust.json) |
 | Costa Capers | 13522 | [13522-costa-capers.json](./13522-costa-capers.json) |
 | Costa Verde Transport Department | 249204 | [249204-costa-verde-transport-department.json](./249204-costa-verde-transport-department.json) |
 | Costa's Classic Cosmic Pizzas | 156137 | [156137-costas-classic-cosmic-pizzas.json](./156137-costas-classic-cosmic-pizzas.json) |
@@ -19587,7 +19577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Pizza Boy | 242214 | [242214-crazy-pizza-boy.json](./242214-crazy-pizza-boy.json) |
 | Crazy Plane Landing | 208460 | [208460-crazy-plane-landing.json](./208460-crazy-plane-landing.json) |
 | Crazy Planets | 182210 | [182210-crazy-planets.json](./182210-crazy-planets.json) |
-| Crazy Plinko | 431936 | [431936-crazy-plinko.json](./431936-crazy-plinko.json) |
 | Crazy Plus | 264781 | [264781-crazy-plus.json](./264781-crazy-plus.json) |
 | Crazy Pocket | 413613 | [413613-crazy-pocket.json](./413613-crazy-pocket.json) |
 | Crazy Pong | 198015 | [198015-crazy-pong.json](./198015-crazy-pong.json) |
@@ -20188,9 +20177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Criminal Case Investigation - Special Squad | 108583 | [108583-criminal-case-investigation-special-squad.json](./108583-criminal-case-investigation-special-squad.json) |
 | Criminal Case: Mysteries | 262385 | [262385-criminal-case-mysteries.json](./262385-criminal-case-mysteries.json) |
 | Criminal Case: Pacific Bay | 96261 | [96261-criminal-case-pacific-bay.json](./96261-criminal-case-pacific-bay.json) |
-| Criminal Case: Paris | 432031 | [432031-criminal-case-paris.json](./432031-criminal-case-paris.json) |
 | Criminal Case: Save the World! | 262383 | [262383-criminal-case-save-the-world.json](./262383-criminal-case-save-the-world.json) |
-| Criminal Case: Supernatural Investigations | 432029 | [432029-criminal-case-supernatural-investigations.json](./432029-criminal-case-supernatural-investigations.json) |
 | Criminal Case: The Conspiracy | 262381 | [262381-criminal-case-the-conspiracy.json](./262381-criminal-case-the-conspiracy.json) |
 | Criminal Case: Travel in Time | 262388 | [262388-criminal-case-travel-in-time.json](./262388-criminal-case-travel-in-time.json) |
 | Criminal Cleaner Simulator | 344238 | [344238-criminal-cleaner-simulator.json](./344238-criminal-cleaner-simulator.json) |
@@ -22413,7 +22400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubiti Dash 'n' Dodge | 308170 | [308170-cubiti-dash-n-dodge.json](./308170-cubiti-dash-n-dodge.json) |
 | Cubiti Parti | 202749 | [202749-cubiti-parti.json](./202749-cubiti-parti.json) |
 | Cubito Mayhem | 101715 | [101715-cubito-mayhem.json](./101715-cubito-mayhem.json) |
-| Cubito World | 432022 | [432022-cubito-world.json](./432022-cubito-world.json) |
 | Cubitrix | 277257 | [277257-cubitrix.json](./277257-cubitrix.json) |
 | Cubium Dreams | 33381 | [33381-cubium-dreams.json](./33381-cubium-dreams.json) |
 | Cubiverse | 108774 | [108774-cubiverse.json](./108774-cubiverse.json) |
@@ -22426,7 +22412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubix Worlds | 215002 | [215002-cubix-worlds.json](./215002-cubix-worlds.json) |
 | Cubix: Match-3 | 197727 | [197727-cubix-match-3.json](./197727-cubix-match-3.json) |
 | Cubix: Robots for Everyone - Clash 'n Bash | 49156 | [49156-cubix-robots-for-everyone-clash-n-bash.json](./49156-cubix-robots-for-everyone-clash-n-bash.json) |
-| Cubix: Robots for Everyone - Race 'n Robots | 432094 | [432094-cubix-robots-for-everyone-race-n-robots.json](./432094-cubix-robots-for-everyone-race-n-robots.json) |
 | Cubix: Robots For Everyone - Race 'N Robots | 49897 | [49897-cubix-robots-for-everyone-race-n-robots.json](./49897-cubix-robots-for-everyone-race-n-robots.json) |
 | Cubixx | 377995 | [377995-cubixx.json](./377995-cubixx.json) |
 | Cubixx HD | 20632 | [20632-cubixx-hd.json](./20632-cubixx-hd.json) |
