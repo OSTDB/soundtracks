@@ -669,7 +669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radar N Rockets | 256209 | [256209-radar-n-rockets.json](./256209-radar-n-rockets.json) |
 | Radar Rat Race | 18798 | [18798-radar-rat-race.json](./18798-radar-rat-race.json) |
 | Radar Scope | 39391 | [39391-radar-scope.json](./39391-radar-scope.json) |
-| Radar Shadow | 432130 | [432130-radar-shadow.json](./432130-radar-shadow.json) |
 | Radar Simulation | 25487 | [25487-radar-simulation.json](./25487-radar-simulation.json) |
 | Radar Warfare | 74131 | [74131-radar-warfare.json](./74131-radar-warfare.json) |
 | Radar Zone | 281861 | [281861-radar-zone.json](./281861-radar-zone.json) |
@@ -3132,7 +3131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re.Poly | 120675 | [120675-re-poly.json](./120675-re-poly.json) |
 | Re.Surs | 159959 | [159959-re-surs.json](./159959-re-surs.json) |
 | Re.wired | 270937 | [270937-re-wired.json](./270937-re-wired.json) |
-| Re[in]comp | 431991 | [431991-re-in-comp.json](./431991-re-in-comp.json) |
 | Re[Map] | 117999 | [117999-re-map.json](./117999-re-map.json) |
 | Re/sub | 398085 | [398085-re-sub.json](./398085-re-sub.json) |
 | Re/terra | 259049 | [259049-re-terra.json](./259049-re-terra.json) |
@@ -5540,7 +5538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relayer: Limited Edition | 172776 | [172776-relayer-limited-edition.json](./172776-relayer-limited-edition.json) |
 | Release Me | 106810 | [106810-release-me.json](./106810-release-me.json) |
 | Release Me | 310173 | [310173-release-me.json](./310173-release-me.json) |
-| Release the Bride | 431974 | [431974-release-the-bride.json](./431974-release-the-bride.json) |
 | Releaseburg | 375471 | [375471-releaseburg.json](./375471-releaseburg.json) |
 | Relentless | 111883 | [111883-relentless.json](./111883-relentless.json) |
 | Relentless | 129699 | [129699-relentless.json](./129699-relentless.json) |
@@ -6178,7 +6175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Requiem Aeternam Eden | 150794 | [150794-requiem-aeternam-eden.json](./150794-requiem-aeternam-eden.json) |
 | Requiem For a Lost World | 319910 | [319910-requiem-for-a-lost-world.json](./319910-requiem-for-a-lost-world.json) |
 | Requiem for an Angel | 285384 | [285384-requiem-for-an-angel.json](./285384-requiem-for-an-angel.json) |
-| Requiem for Noodles | 432136 | [432136-requiem-for-noodles.json](./432136-requiem-for-noodles.json) |
 | Requiem Hurts | 22404 | [22404-requiem-hurts.json](./22404-requiem-hurts.json) |
 | Requiem Hurts: Rainy Escape | 22405 | [22405-requiem-hurts-rainy-escape.json](./22405-requiem-hurts-rainy-escape.json) |
 | Requiem Memory | 265584 | [265584-requiem-memory.json](./265584-requiem-memory.json) |
@@ -7471,7 +7467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenge of Trasmoz | 311953 | [311953-revenge-of-trasmoz.json](./311953-revenge-of-trasmoz.json) |
 | Revenge on Bad Guy | 220316 | [220316-revenge-on-bad-guy.json](./220316-revenge-on-bad-guy.json) |
 | Revenge On Gold Diggers | 372482 | [372482-revenge-on-gold-diggers.json](./372482-revenge-on-gold-diggers.json) |
-| Revenge on the 13th Floor | 432142 | [432142-revenge-on-the-13th-floor.json](./432142-revenge-on-the-13th-floor.json) |
 | Revenge on the Streets | 119726 | [119726-revenge-on-the-streets.json](./119726-revenge-on-the-streets.json) |
 | Revenge on the Streets 2 | 149659 | [149659-revenge-on-the-streets-2.json](./149659-revenge-on-the-streets-2.json) |
 | Revenge on the Streets 3 | 197279 | [197279-revenge-on-the-streets-3.json](./197279-revenge-on-the-streets-3.json) |
@@ -12590,7 +12585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roombo: First Blood | 114015 | [114015-roombo-first-blood.json](./114015-roombo-first-blood.json) |
 | Roomelier | 426376 | [426376-roomelier.json](./426376-roomelier.json) |
 | Roomgaze | 347644 | [347644-roomgaze.json](./347644-roomgaze.json) |
-| Roomies with a Naughty Comic Artist | 432010 | [432010-roomies-with-a-naughty-comic-artist.json](./432010-roomies-with-a-naughty-comic-artist.json) |
 | Roomka | 292231 | [292231-roomka.json](./292231-roomka.json) |
 | Roomli | 203363 | [203363-roomli.json](./203363-roomli.json) |
 | Roommania #203 | 94027 | [94027-roommania-203.json](./94027-roommania-203.json) |
@@ -14659,7 +14653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rush 'Hower | 252322 | [252322-rush-hower.json](./252322-rush-hower.json) |
 | Rush & Command | 137902 | [137902-rush-and-command.json](./137902-rush-and-command.json) |
 | Rush 2: Extreme Racing USA | 3593 | [3593-rush-2-extreme-racing-usa.json](./3593-rush-2-extreme-racing-usa.json) |
-| Rush Against Traffic | 431907 | [431907-rush-against-traffic.json](./431907-rush-against-traffic.json) |
 | Rush and Blush | 333782 | [333782-rush-and-blush.json](./333782-rush-and-blush.json) |
 | Rush Arena | 228127 | [228127-rush-arena.json](./228127-rush-arena.json) |
 | Rush Back | 270680 | [270680-rush-back.json](./270680-rush-back.json) |
