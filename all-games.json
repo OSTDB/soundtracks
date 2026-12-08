@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-08T23:51:03.498Z",
-  "total_soundtracks": 4071,
+  "generated_at": "2026-12-08T23:55:55.394Z",
+  "total_soundtracks": 4072,
   "games": [
     {
       "igdb_id": 292844,
@@ -5445,6 +5445,20 @@
         {
           "album_name": "Bit.Trip Fate Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0fHPoSYYnmjOey0TgTnQua",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 15281,
+      "game_name": "Bit.Trip Flux",
+      "game_url": "https://ostdb.net/games/bit-trip-flux",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273da3521ae0cd129610a7a7981",
+      "albums": [
+        {
+          "album_name": "Bit.Trip Flux Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0OB77oqSNmKQjVtke1FSiD",
           "apple_music_url": "",
           "album_link_url": ""
         }
