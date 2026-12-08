@@ -675,7 +675,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dam Busters | 139494 | [139494-dam-busters.json](./139494-dam-busters.json) |
 | Dam Busters | 245069 | [245069-dam-busters.json](./245069-dam-busters.json) |
 | Dam Dam Stompland | 92317 | [92317-dam-dam-stompland.json](./92317-dam-dam-stompland.json) |
-| Dam Fools | 431819 | [431819-dam-fools.json](./431819-dam-fools.json) |
 | Dam Panic | 346038 | [346038-dam-panic.json](./346038-dam-panic.json) |
 | Dam Rush XD | 397392 | [397392-dam-rush-xd.json](./397392-dam-rush-xd.json) |
 | Dama Gallery | 154977 | [154977-dama-gallery.json](./154977-dama-gallery.json) |
@@ -3952,7 +3951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead by Daylight: Ash vs Evil Dead | 129475 | [129475-dead-by-daylight-ash-vs-evil-dead.json](./129475-dead-by-daylight-ash-vs-evil-dead.json) |
 | Dead by Daylight: Attack on Titan - Armored Pack | 254687 | [254687-dead-by-daylight-attack-on-titan-armored-pack.json](./254687-dead-by-daylight-attack-on-titan-armored-pack.json) |
 | Dead by Daylight: Attack on Titan - Warhammer Pack | 254686 | [254686-dead-by-daylight-attack-on-titan-warhammer-pack.json](./254686-dead-by-daylight-attack-on-titan-warhammer-pack.json) |
-| Dead by Daylight: Buccaneer Buds | 431704 | [431704-dead-by-daylight-buccaneer-buds.json](./431704-dead-by-daylight-buccaneer-buds.json) |
 | Dead by Daylight: Castlevania Chapter | 300809 | [300809-dead-by-daylight-castlevania-chapter.json](./300809-dead-by-daylight-castlevania-chapter.json) |
 | Dead by Daylight: Chains of Hate Chapter | 154343 | [154343-dead-by-daylight-chains-of-hate-chapter.json](./154343-dead-by-daylight-chains-of-hate-chapter.json) |
 | Dead by Daylight: Charity Case | 227409 | [227409-dead-by-daylight-charity-case.json](./227409-dead-by-daylight-charity-case.json) |
@@ -4348,7 +4346,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead or Alive 5 Last Round | 8211 | [8211-dead-or-alive-5-last-round.json](./8211-dead-or-alive-5-last-round.json) |
 | Dead or Alive 5 Last Round: Core Fighters | 82548 | [82548-dead-or-alive-5-last-round-core-fighters.json](./82548-dead-or-alive-5-last-round-core-fighters.json) |
 | Dead or Alive 5 Last Round: Core Fighters - Samurai Warriors Mashup Set | 225905 | [225905-dead-or-alive-5-last-round-core-fighters-samurai-warriors-mashup-set.json](./225905-dead-or-alive-5-last-round-core-fighters-samurai-warriors-mashup-set.json) |
-| Dead or Alive 5 Last Round: Outcast Armor by Tamiki Wakaki Set | 431699 | [431699-dead-or-alive-5-last-round-outcast-armor-by-tamiki-wakaki-set.json](./431699-dead-or-alive-5-last-round-outcast-armor-by-tamiki-wakaki-set.json) |
 | Dead or Alive 5 Plus | 11725 | [11725-dead-or-alive-5-plus.json](./11725-dead-or-alive-5-plus.json) |
 | Dead or Alive 5 Ultimate: Core Fighters | 99957 | [99957-dead-or-alive-5-ultimate-core-fighters.json](./99957-dead-or-alive-5-ultimate-core-fighters.json) |
 | Dead or Alive 5: Catalogue Set | 304738 | [304738-dead-or-alive-5-catalogue-set.json](./304738-dead-or-alive-5-catalogue-set.json) |
@@ -7050,7 +7047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery | 122596 | [122596-delivery.json](./122596-delivery.json) |
 | Delivery & Beyond | 342937 | [342937-delivery-and-beyond.json](./342937-delivery-and-beyond.json) |
 | Delivery Boy | 190214 | [190214-delivery-boy.json](./190214-delivery-boy.json) |
-| Delivery Claus: Santa Saves Christmas | 431882 | [431882-delivery-claus-santa-saves-christmas.json](./431882-delivery-claus-santa-saves-christmas.json) |
 | Delivery Company Clicker | 149303 | [149303-delivery-company-clicker.json](./149303-delivery-company-clicker.json) |
 | Delivery Dash: Battle Couriers | 375885 | [375885-delivery-dash-battle-couriers.json](./375885-delivery-dash-battle-couriers.json) |
 | Delivery Driver Massacre | 380473 | [380473-delivery-driver-massacre.json](./380473-delivery-driver-massacre.json) |
@@ -8554,7 +8550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Volleyball | 147834 | [147834-desktop-volleyball.json](./147834-desktop-volleyball.json) |
 | Desktop Waifu | 350870 | [350870-desktop-waifu.json](./350870-desktop-waifu.json) |
 | Desktop Waifu | 377572 | [377572-desktop-waifu.json](./377572-desktop-waifu.json) |
-| Desktop Waifu Defender | 431795 | [431795-desktop-waifu-defender.json](./431795-desktop-waifu-defender.json) |
 | Desktop Wooden Fish | 350405 | [350405-desktop-wooden-fish.json](./350405-desktop-wooden-fish.json) |
 | Desktop: Null | 425787 | [425787-desktop-null.json](./425787-desktop-null.json) |
 | Desktopia: A Desktop Village Simulator | 212720 | [212720-desktopia-a-desktop-village-simulator.json](./212720-desktopia-a-desktop-village-simulator.json) |
@@ -14422,7 +14417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Dig Down | 269768 | [269768-dont-dig-down.json](./269768-dont-dig-down.json) |
 | Don't Dig Up the Dead | 298781 | [298781-dont-dig-up-the-dead.json](./298781-dont-dig-up-the-dead.json) |
 | Don't Dive Deep | 164043 | [164043-dont-dive-deep.json](./164043-dont-dive-deep.json) |
-| Don't Drain the Lake | 431648 | [431648-dont-drain-the-lake.json](./431648-dont-drain-the-lake.json) |
 | Don't Drink & Drive Simulator 2018 | 182794 | [182794-dont-drink-and-drive-simulator-2018.json](./182794-dont-drink-and-drive-simulator-2018.json) |
 | Don't Drink That! | 364667 | [364667-dont-drink-that.json](./364667-dont-drink-that.json) |
 | Don't Drink the Pink | 307786 | [307786-dont-drink-the-pink.json](./307786-dont-drink-the-pink.json) |
@@ -14517,7 +14511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Go into the Woods | 119847 | [119847-dont-go-into-the-woods.json](./119847-dont-go-into-the-woods.json) |
 | Don't Go Live | 399210 | [399210-dont-go-live.json](./399210-dont-go-live.json) |
 | Don't Go Maki-chan | 82715 | [82715-dont-go-maki-chan.json](./82715-dont-go-maki-chan.json) |
-| Don't Go Offline <3 | 431715 | [431715-dont-go-offline-3.json](./431715-dont-go-offline-3.json) |
 | Don't Go Out | 350300 | [350300-dont-go-out.json](./350300-dont-go-out.json) |
 | Don't Go Up There | 387546 | [387546-dont-go-up-there.json](./387546-dont-go-up-there.json) |
 | Don't Go, Pikachu! | 250496 | [250496-dont-go-pikachu.json](./250496-dont-go-pikachu.json) |
@@ -14645,7 +14638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Smash into Obstacles | 307499 | [307499-dont-smash-into-obstacles.json](./307499-dont-smash-into-obstacles.json) |
 | Don't Spill | 167385 | [167385-dont-spill.json](./167385-dont-spill.json) |
 | Don't Spill Your Coffee! | 176685 | [176685-dont-spill-your-coffee.json](./176685-dont-spill-your-coffee.json) |
-| Don't Splat! | 431767 | [431767-dont-splat.json](./431767-dont-splat.json) |
 | Don't Split the Party | 119164 | [119164-dont-split-the-party.json](./119164-dont-split-the-party.json) |
 | Don't Stare | 153936 | [153936-dont-stare.json](./153936-dont-stare.json) |
 | Don't Stare | 385644 | [385644-dont-stare.json](./385644-dont-stare.json) |
@@ -14865,7 +14857,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donkey Kong Country 3: Dixie Kong's Double Trouble! | 1094 | [1094-donkey-kong-country-3-dixie-kongs-double-trouble.json](./1094-donkey-kong-country-3-dixie-kongs-double-trouble.json) |
 | Donkey Kong Country 3: Tag Team Trouble | 162834 | [162834-donkey-kong-country-3-tag-team-trouble.json](./162834-donkey-kong-country-3-tag-team-trouble.json) |
 | Donkey Kong Country 4 | 186648 | [186648-donkey-kong-country-4.json](./186648-donkey-kong-country-4.json) |
-| Donkey Kong Country 4: The DK Bay | 431876 | [431876-donkey-kong-country-4-the-dk-bay.json](./431876-donkey-kong-country-4-the-dk-bay.json) |
 | Donkey Kong Country Mania | 162831 | [162831-donkey-kong-country-mania.json](./162831-donkey-kong-country-mania.json) |
 | Donkey Kong Country Mirrored | 350715 | [350715-donkey-kong-country-mirrored.json](./350715-donkey-kong-country-mirrored.json) |
 | Donkey Kong Country NES Edition | 338803 | [338803-donkey-kong-country-nes-edition.json](./338803-donkey-kong-country-nes-edition.json) |
@@ -15816,7 +15807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dos-Plan | 271105 | [271105-dos-plan.json](./271105-dos-plan.json) |
 | DOS: Steve Pardo | 289828 | [289828-dos-steve-pardo.json](./289828-dos-steve-pardo.json) |
 | Dose of Order: Pharmacy Tidy Up | 429112 | [429112-dose-of-order-pharmacy-tidy-up.json](./429112-dose-of-order-pharmacy-tidy-up.json) |
-| Dose Rate | 431861 | [431861-dose-rate.json](./431861-dose-rate.json) |
 | Dose Response | 217458 | [217458-dose-response.json](./217458-dose-response.json) |
 | Doshin the Giant | 3894 | [3894-doshin-the-giant.json](./3894-doshin-the-giant.json) |
 | Doshin the Giant 1 | 159279 | [159279-doshin-the-giant-1.json](./159279-doshin-the-giant-1.json) |
@@ -15907,7 +15897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DotQuest | 264967 | [264967-dotquest.json](./264967-dotquest.json) |
 | Dotra | 95080 | [95080-dotra.json](./95080-dotra.json) |
 | Dots | 27045 | [27045-dots.json](./27045-dots.json) |
-| Dots | 431700 | [431700-dots.json](./431700-dots.json) |
 | Dots & Boxes | 256165 | [256165-dots-and-boxes.json](./256165-dots-and-boxes.json) |
 | Dots & Co | 186459 | [186459-dots-and-co.json](./186459-dots-and-co.json) |
 | Dots & Co: A Puzzle Adventure | 57149 | [57149-dots-and-co-a-puzzle-adventure.json](./57149-dots-and-co-a-puzzle-adventure.json) |
@@ -17199,12 +17188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Banner | 130162 | [130162-dragon-banner.json](./130162-dragon-banner.json) |
 | Dragon Battle | 102165 | [102165-dragon-battle.json](./102165-dragon-battle.json) |
 | Dragon Battle | 183945 | [183945-dragon-battle.json](./183945-dragon-battle.json) |
-| Dragon Battler 2: Barcode Fighter - Arisugawa Sakura | 431735 | [431735-dragon-battler-2-barcode-fighter-arisugawa-sakura.json](./431735-dragon-battler-2-barcode-fighter-arisugawa-sakura.json) |
-| Dragon Battler 2: Barcode Fighter - Kakesu Takumi | 431738 | [431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json](./431738-dragon-battler-2-barcode-fighter-kakesu-takumi.json) |
-| Dragon Battler 2: Barcode Fighter - Kodou Retsu | 431737 | [431737-dragon-battler-2-barcode-fighter-kodou-retsu.json](./431737-dragon-battler-2-barcode-fighter-kodou-retsu.json) |
-| Dragon Battler 2: Barcode Fighter - KT-1 | 431748 | [431748-dragon-battler-2-barcode-fighter-kt-1.json](./431748-dragon-battler-2-barcode-fighter-kt-1.json) |
-| Dragon Battler 2: Barcode Fighter - Shoulder Shield | 431624 | [431624-dragon-battler-2-barcode-fighter-shoulder-shield.json](./431624-dragon-battler-2-barcode-fighter-shoulder-shield.json) |
-| Dragon Battler 2: Barcode Fighter - Steve Sequoia | 431736 | [431736-dragon-battler-2-barcode-fighter-steve-sequoia.json](./431736-dragon-battler-2-barcode-fighter-steve-sequoia.json) |
 | Dragon Beat: Legend of Pinball | 73754 | [73754-dragon-beat-legend-of-pinball.json](./73754-dragon-beat-legend-of-pinball.json) |
 | Dragon Blade 2 | 410339 | [410339-dragon-blade-2.json](./410339-dragon-blade-2.json) |
 | Dragon Blast | 107035 | [107035-dragon-blast.json](./107035-dragon-blast.json) |
@@ -21750,7 +21733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungless | 152557 | [152557-dungless.json](./152557-dungless.json) |
 | Dungless 2 | 164512 | [164512-dungless-2.json](./164512-dungless-2.json) |
 | Dungman: The Dungeon Crawler | 214016 | [214016-dungman-the-dungeon-crawler.json](./214016-dungman-the-dungeon-crawler.json) |
-| Dungoku | 431653 | [431653-dungoku.json](./431653-dungoku.json) |
 | Dungreed | 76816 | [76816-dungreed.json](./76816-dungreed.json) |
 | DunHero | 237242 | [237242-dunhero.json](./237242-dunhero.json) |
 | Dunia: Masters | 37406 | [37406-dunia-masters.json](./37406-dunia-masters.json) |
@@ -22231,7 +22213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dying Light: Bad Blood | 76891 | [76891-dying-light-bad-blood.json](./76891-dying-light-bad-blood.json) |
 | Dying Light: Be the Zombie | 136060 | [136060-dying-light-be-the-zombie.json](./136060-dying-light-be-the-zombie.json) |
 | Dying Light: Bozak Horde | 16299 | [16299-dying-light-bozak-horde.json](./16299-dying-light-bozak-horde.json) |
-| Dying Light: Chivalry Weapon Pack | 431698 | [431698-dying-light-chivalry-weapon-pack.json](./431698-dying-light-chivalry-weapon-pack.json) |
 | Dying Light: Classified Operation Bundle | 224130 | [224130-dying-light-classified-operation-bundle.json](./224130-dying-light-classified-operation-bundle.json) |
 | Dying Light: Cuisine & Cargo | 150043 | [150043-dying-light-cuisine-and-cargo.json](./150043-dying-light-cuisine-and-cargo.json) |
 | Dying Light: Definitive Edition | 205006 | [205006-dying-light-definitive-edition.json](./205006-dying-light-definitive-edition.json) |
