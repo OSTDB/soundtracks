@@ -661,7 +661,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Failed State | 98375 | [98375-failed-state.json](./98375-failed-state.json) |
 | Failed Trust | 290558 | [290558-failed-trust.json](./290558-failed-trust.json) |
 | FailFactory | 348515 | [348515-failfactory.json](./348515-failfactory.json) |
-| Failling Capsule | 432146 | [432146-failling-capsule.json](./432146-failling-capsule.json) |
 | Failman | 431337 | [431337-failman.json](./431337-failman.json) |
 | Failover | 420419 | [420419-failover.json](./420419-failover.json) |
 | FailRooms | 417806 | [417806-failrooms.json](./417806-failrooms.json) |
@@ -12127,7 +12126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortnite Festival: Zero to Hero | 407010 | [407010-fortnite-festival-zero-to-hero.json](./407010-fortnite-festival-zero-to-hero.json) |
 | Fortnite Festival: Zombie | 366397 | [366397-fortnite-festival-zombie.json](./366397-fortnite-festival-zombie.json) |
 | Fortnite Festval: March of the pigs | 370633 | [370633-fortnite-festval-march-of-the-pigs.json](./370633-fortnite-festval-march-of-the-pigs.json) |
-| Fortnite Infinite | 432144 | [432144-fortnite-infinite.json](./432144-fortnite-infinite.json) |
 | Fortnite OG | 324915 | [324915-fortnite-og.json](./324915-fortnite-og.json) |
 | Fortnite OG: Chapter 1 Season 1 | 381646 | [381646-fortnite-og-chapter-1-season-1.json](./381646-fortnite-og-chapter-1-season-1.json) |
 | Fortnite OG: Chapter 1 Season 2 | 330838 | [330838-fortnite-og-chapter-1-season-2.json](./330838-fortnite-og-chapter-1-season-2.json) |
