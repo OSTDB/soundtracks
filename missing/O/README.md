@@ -1499,7 +1499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oil.exe | 407889 | [407889-oil-exe.json](./407889-oil-exe.json) |
 | Oil's Well | 24392 | [24392-oils-well.json](./24392-oils-well.json) |
 | Oil's Well | 40901 | [40901-oils-well.json](./40901-oils-well.json) |
-| Oilbird | 431915 | [431915-oilbird.json](./431915-oilbird.json) |
 | Oilcap | 131046 | [131046-oilcap.json](./131046-oilcap.json) |
 | Oiled | 101361 | [101361-oiled.json](./101361-oiled.json) |
 | Oiligarchy | 101735 | [101735-oiligarchy.json](./101735-oiligarchy.json) |
@@ -3266,7 +3265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OneTale | 335690 | [335690-onetale.json](./335690-onetale.json) |
 | Oneteam Soccer | 153358 | [153358-oneteam-soccer.json](./153358-oneteam-soccer.json) |
 | OneTry | 388951 | [388951-onetry.json](./388951-onetry.json) |
-| Oneulbuteo Donggeo 1il Cha | 432007 | [432007-oneulbuteo-donggeo-1il-cha.json](./432007-oneulbuteo-donggeo-1il-cha.json) |
 | Oneway.exe | 244971 | [244971-oneway-exe.json](./244971-oneway-exe.json) |
 | OneyPlays Lost In Kickassia | 316316 | [316316-oneyplays-lost-in-kickassia.json](./316316-oneyplays-lost-in-kickassia.json) |
 | OneyPlays Lost In Kickassia Disc 2 | 316317 | [316317-oneyplays-lost-in-kickassia-disc-2.json](./316317-oneyplays-lost-in-kickassia-disc-2.json) |
@@ -3956,7 +3954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Bodycam | 316848 | [316848-operation-bodycam.json](./316848-operation-bodycam.json) |
 | Operation Breadcrumbs | 291805 | [291805-operation-breadcrumbs.json](./291805-operation-breadcrumbs.json) |
 | Operation Breakout | 30839 | [30839-operation-breakout.json](./30839-operation-breakout.json) |
-| Operation Bust Expansion: Summer Vacation | 431979 | [431979-operation-bust-expansion-summer-vacation.json](./431979-operation-bust-expansion-summer-vacation.json) |
 | Operation C | 11522 | [11522-operation-c.json](./11522-operation-c.json) |
 | Operation Carnage | 72257 | [72257-operation-carnage.json](./72257-operation-carnage.json) |
 | Operation Caucasus | 369475 | [369475-operation-caucasus.json](./369475-operation-caucasus.json) |
@@ -4057,6 +4054,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Shadow | 72916 | [72916-operation-shadow.json](./72916-operation-shadow.json) |
 | Operation Shadow: Theatres of War | 47585 | [47585-operation-shadow-theatres-of-war.json](./47585-operation-shadow-theatres-of-war.json) |
 | Operation Siege | 235716 | [235716-operation-siege.json](./235716-operation-siege.json) |
+| Operation SkyFall UA | 432727 | [432727-operation-skyfall-ua.json](./432727-operation-skyfall-ua.json) |
 | Operation Smash | 58311 | [58311-operation-smash.json](./58311-operation-smash.json) |
 | Operation Snowman | 112473 | [112473-operation-snowman.json](./112473-operation-snowman.json) |
 | Operation Sour Power | 346536 | [346536-operation-sour-power.json](./346536-operation-sour-power.json) |
@@ -4267,7 +4265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orange Adventure | 31860 | [31860-orange-adventure.json](./31860-orange-adventure.json) |
 | Orange Alert | 386661 | [386661-orange-alert.json](./386661-orange-alert.json) |
 | Orange Blossoms | 311755 | [311755-orange-blossoms.json](./311755-orange-blossoms.json) |
-| Orange Braincell | 432039 | [432039-orange-braincell.json](./432039-orange-braincell.json) |
 | Orange Cast | 104986 | [104986-orange-cast.json](./104986-orange-cast.json) |
 | Orange Cast: Prologue | 151198 | [151198-orange-cast-prologue.json](./151198-orange-cast-prologue.json) |
 | Orange County | 140573 | [140573-orange-county.json](./140573-orange-county.json) |
@@ -4702,7 +4699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orebody: Sand Ripples | 304241 | [304241-orebody-sand-ripples.json](./304241-orebody-sand-ripples.json) |
 | Orebound | 316787 | [316787-orebound.json](./316787-orebound.json) |
 | Orecatraz | 431010 | [431010-orecatraz.json](./431010-orecatraz.json) |
-| Oredle | 431992 | [431992-oredle.json](./431992-oredle.json) |
 | Oreflux | 373331 | [373331-oreflux.json](./373331-oreflux.json) |
 | Oregon | 213729 | [213729-oregon.json](./213729-oregon.json) |
 | Oregon Trail II | 47099 | [47099-oregon-trail-ii.json](./47099-oregon-trail-ii.json) |
@@ -6337,7 +6333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overbooked | 413044 | [413044-overbooked.json](./413044-overbooked.json) |
 | Overboss | 214604 | [214604-overboss.json](./214604-overboss.json) |
 | Overbowed | 189098 | [189098-overbowed.json](./189098-overbowed.json) |
-| Overburden | 431887 | [431887-overburden.json](./431887-overburden.json) |
 | Overcast - Walden and the Werewolf | 17228 | [17228-overcast-walden-and-the-werewolf.json](./17228-overcast-walden-and-the-werewolf.json) |
 | Overcast and Light Rain | 185011 | [185011-overcast-and-light-rain.json](./185011-overcast-and-light-rain.json) |
 | Overcat | 373530 | [373530-overcat.json](./373530-overcat.json) |
