@@ -113,7 +113,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaca Bullet | 373789 | [373789-vaca-bullet.json](./373789-vaca-bullet.json) |
 | Vacancy Unlimited | 153956 | [153956-vacancy-unlimited.json](./153956-vacancy-unlimited.json) |
 | Vacant | 414747 | [414747-vacant.json](./414747-vacant.json) |
-| Vacant | 431592 | [431592-vacant.json](./431592-vacant.json) |
 | Vacant | 55554 | [55554-vacant.json](./55554-vacant.json) |
 | Vacant Ark | 266188 | [266188-vacant-ark.json](./266188-vacant-ark.json) |
 | Vacant Kingdom | 189845 | [189845-vacant-kingdom.json](./189845-vacant-kingdom.json) |
@@ -280,7 +279,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaitz Blade | 37469 | [37469-vaitz-blade.json](./37469-vaitz-blade.json) |
 | Vajimon | 145775 | [145775-vajimon.json](./145775-vajimon.json) |
 | Vajont VR | 221141 | [221141-vajont-vr.json](./221141-vajont-vr.json) |
-| Vajra | 431872 | [431872-vajra.json](./431872-vajra.json) |
 | Vajra | 92172 | [92172-vajra.json](./92172-vajra.json) |
 | Vajra Ni | 92174 | [92174-vajra-ni.json](./92174-vajra-ni.json) |
 | Val and Rick | 50411 | [50411-val-and-rick.json](./50411-val-and-rick.json) |
@@ -569,7 +567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valley | 18859 | [18859-valley.json](./18859-valley.json) |
 | Valley | 377295 | [377295-valley.json](./377295-valley.json) |
 | Valley Dash | 194649 | [194649-valley-dash.json](./194649-valley-dash.json) |
-| Valley Hunters | 431620 | [431620-valley-hunters.json](./431620-valley-hunters.json) |
 | Valley Knights | 178258 | [178258-valley-knights.json](./178258-valley-knights.json) |
 | Valley of Decay | 119677 | [119677-valley-of-decay.json](./119677-valley-of-decay.json) |
 | Valley of Dragons | 190430 | [190430-valley-of-dragons.json](./190430-valley-of-dragons.json) |
@@ -777,7 +774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire: Master of Darkness | 8039 | [8039-vampire-master-of-darkness.json](./8039-vampire-master-of-darkness.json) |
 | Vampire: No Survivors | 364597 | [364597-vampire-no-survivors.json](./364597-vampire-no-survivors.json) |
 | Vampire: Super Remix Version | 421874 | [421874-vampire-super-remix-version.json](./421874-vampire-super-remix-version.json) |
-| Vampire: The Masquerade - Beyond Mortal Flesh | 431787 | [431787-vampire-the-masquerade-beyond-mortal-flesh.json](./431787-vampire-the-masquerade-beyond-mortal-flesh.json) |
 | Vampire: The Masquerade - Blood Frontier | 263387 | [263387-vampire-the-masquerade-blood-frontier.json](./263387-vampire-the-masquerade-blood-frontier.json) |
 | Vampire: The Masquerade - Bloodlines 2 - Loose Cannon | 370209 | [370209-vampire-the-masquerade-bloodlines-2-loose-cannon.json](./370209-vampire-the-masquerade-bloodlines-2-loose-cannon.json) |
 | Vampire: The Masquerade - Bloodlines 2 - Santa Monica Memories | 361901 | [361901-vampire-the-masquerade-bloodlines-2-santa-monica-memories.json](./361901-vampire-the-masquerade-bloodlines-2-santa-monica-memories.json) |
@@ -1545,7 +1541,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velucity | 155656 | [155656-velucity.json](./155656-velucity.json) |
 | Velucity: O2Jam Pack 1 | 170381 | [170381-velucity-o2jam-pack-1.json](./170381-velucity-o2jam-pack-1.json) |
 | Velumortis | 123202 | [123202-velumortis.json](./123202-velumortis.json) |
-| Velvet | 431660 | [431660-velvet.json](./431660-velvet.json) |
 | Velvet 89 | 316956 | [316956-velvet-89.json](./316956-velvet-89.json) |
 | Velvet Assassin | 7232 | [7232-velvet-assassin.json](./7232-velvet-assassin.json) |
 | Velvet Bite: Softly, With Teeth | 125538 | [125538-velvet-bite-softly-with-teeth.json](./125538-velvet-bite-softly-with-teeth.json) |
@@ -4297,7 +4292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxelgram: DLC #1 | 306803 | [306803-voxelgram-dlc-1.json](./306803-voxelgram-dlc-1.json) |
 | Voxelia Defenders | 151344 | [151344-voxelia-defenders.json](./151344-voxelia-defenders.json) |
 | Voxeliens | 53153 | [53153-voxeliens.json](./53153-voxeliens.json) |
-| Voxelife | 431632 | [431632-voxelife.json](./431632-voxelife.json) |
 | Voxelized | 35918 | [35918-voxelized.json](./35918-voxelized.json) |
 | Voxella | 186249 | [186249-voxella.json](./186249-voxella.json) |
 | VoxelMaker | 85481 | [85481-voxelmaker.json](./85481-voxelmaker.json) |
