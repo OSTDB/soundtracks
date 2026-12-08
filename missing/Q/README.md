@@ -1203,6 +1203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quilts and Cats of Calico | 228793 | [228793-quilts-and-cats-of-calico.json](./228793-quilts-and-cats-of-calico.json) |
 | Quin | 152813 | [152813-quin.json](./152813-quin.json) |
 | Quinb: 4 Players Reaction Game | 369891 | [369891-quinb-4-players-reaction-game.json](./369891-quinb-4-players-reaction-game.json) |
+| Quinella Derby | 433637 | [433637-quinella-derby.json](./433637-quinella-derby.json) |
 | Quing's Quest VII: The Death of Videogames | 128593 | [128593-quings-quest-vii-the-death-of-videogames.json](./128593-quings-quest-vii-the-death-of-videogames.json) |
 | Quinidiom | 226988 | [226988-quinidiom.json](./226988-quinidiom.json) |
 | Quink | 15353 | [15353-quink.json](./15353-quink.json) |
