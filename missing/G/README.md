@@ -4519,6 +4519,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Yantra | 290746 | [290746-ghost-yantra.json](./290746-ghost-yantra.json) |
 | Ghost: AC-130 Close Air Support | 239368 | [239368-ghost-ac-130-close-air-support.json](./239368-ghost-ac-130-close-air-support.json) |
 | Ghost: Elisa Cameron | 146929 | [146929-ghost-elisa-cameron.json](./146929-ghost-elisa-cameron.json) |
+| Ghost: The 7 Kingdoms Mobile | 433413 | [433413-ghost-the-7-kingdoms-mobile.json](./433413-ghost-the-7-kingdoms-mobile.json) |
 | Ghost? | 228987 | [228987-ghost.json](./228987-ghost.json) |
 | Ghost'Inn | 421104 | [421104-ghostinn.json](./421104-ghostinn.json) |
 | Ghost'n Brothers | 166301 | [166301-ghostn-brothers.json](./166301-ghostn-brothers.json) |
@@ -9492,6 +9493,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grass Cutter 9000: Director's Cut | 414763 | [414763-grass-cutter-9000-directors-cut.json](./414763-grass-cutter-9000-directors-cut.json) |
 | Grass Cutter: Mutated Lawns | 120257 | [120257-grass-cutter-mutated-lawns.json](./120257-grass-cutter-mutated-lawns.json) |
 | Grass Cutters Academy | 155290 | [155290-grass-cutters-academy.json](./155290-grass-cutters-academy.json) |
+| Grass Cutting Game | 433432 | [433432-grass-cutting-game.json](./433432-grass-cutting-game.json) |
 | Grass Cutting Simulator: Lawn Mooving Care | 301181 | [301181-grass-cutting-simulator-lawn-mooving-care.json](./301181-grass-cutting-simulator-lawn-mooving-care.json) |
 | Grass Life Sim | 328450 | [328450-grass-life-sim.json](./328450-grass-life-sim.json) |
 | Grass Life Sim 2 | 374910 | [374910-grass-life-sim-2.json](./374910-grass-life-sim-2.json) |
