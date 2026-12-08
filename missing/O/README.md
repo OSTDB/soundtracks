@@ -975,6 +975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of the Devil: Episode 2 | 379672 | [379672-of-the-devil-episode-2.json](./379672-of-the-devil-episode-2.json) |
 | Of the Devil: Episode 3 | 383566 | [383566-of-the-devil-episode-3.json](./383566-of-the-devil-episode-3.json) |
 | Of The Lilies | 341078 | [341078-of-the-lilies.json](./341078-of-the-lilies.json) |
+| Of the Red Flower | 433659 | [433659-of-the-red-flower.json](./433659-of-the-red-flower.json) |
 | Of the Red, the Light, and the Ayakashi Tsuzuri | 62190 | [62190-of-the-red-the-light-and-the-ayakashi-tsuzuri.json](./62190-of-the-red-the-light-and-the-ayakashi-tsuzuri.json) |
 | Of the World | 431054 | [431054-of-the-world.json](./431054-of-the-world.json) |
 | Of Them That Have a Name | 243457 | [243457-of-them-that-have-a-name.json](./243457-of-them-that-have-a-name.json) |
@@ -2762,6 +2763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Night | 292296 | [292296-one-more-night.json](./292296-one-more-night.json) |
 | One More Night | 57261 | [57261-one-more-night.json](./57261-one-more-night.json) |
 | One More Night: BiO Clinic | 90867 | [90867-one-more-night-bio-clinic.json](./90867-one-more-night-bio-clinic.json) |
+| One More Nugget | 433717 | [433717-one-more-nugget.json](./433717-one-more-nugget.json) |
 | One More Piece | 428910 | [428910-one-more-piece.json](./428910-one-more-piece.json) |
 | One More Planet | 427884 | [427884-one-more-planet.json](./427884-one-more-planet.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
@@ -4428,6 +4430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Racer | 74130 | [74130-orbital-racer.json](./74130-orbital-racer.json) |
 | Orbital Shipyards | 123945 | [123945-orbital-shipyards.json](./123945-orbital-shipyards.json) |
 | Orbital Siege | 365057 | [365057-orbital-siege.json](./365057-orbital-siege.json) |
+| Orbital Sling: Echo-7 | 433666 | [433666-orbital-sling-echo-7.json](./433666-orbital-sling-echo-7.json) |
 | Orbital Strike VR | 136464 | [136464-orbital-strike-vr.json](./136464-orbital-strike-vr.json) |
 | Orbital Survivor | 378680 | [378680-orbital-survivor.json](./378680-orbital-survivor.json) |
 | Orbital Traffic Controller | 399778 | [399778-orbital-traffic-controller.json](./399778-orbital-traffic-controller.json) |
@@ -4438,6 +4441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbitblazers | 127509 | [127509-orbitblazers.json](./127509-orbitblazers.json) |
 | Orbitcore | 408439 | [408439-orbitcore.json](./408439-orbitcore.json) |
 | Orbitect | 156858 | [156858-orbitect.json](./156858-orbitect.json) |
+| Orbiteer: Guerrilla | 433626 | [433626-orbiteer-guerrilla.json](./433626-orbiteer-guerrilla.json) |
 | Orbiteers | 371566 | [371566-orbiteers.json](./371566-orbiteers.json) |
 | Orbiter | 15330 | [15330-orbiter.json](./15330-orbiter.json) |
 | Orbiter 2016 | 139258 | [139258-orbiter-2016.json](./139258-orbiter-2016.json) |
@@ -4743,6 +4747,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Organization Master | 216098 | [216098-organization-master.json](./216098-organization-master.json) |
 | Organize My Drawer | 408270 | [408270-organize-my-drawer.json](./408270-organize-my-drawer.json) |
 | Organize My Shop | 405541 | [405541-organize-my-shop.json](./405541-organize-my-shop.json) |
+| Organize My Shop 2: Pet Shop | 433650 | [433650-organize-my-shop-2-pet-shop.json](./433650-organize-my-shop-2-pet-shop.json) |
 | Organized Inside | 346555 | [346555-organized-inside.json](./346555-organized-inside.json) |
 | Organon | 92359 | [92359-organon.json](./92359-organon.json) |
 | Organosphere | 96117 | [96117-organosphere.json](./96117-organosphere.json) |
