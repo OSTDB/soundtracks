@@ -245,6 +245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vagrant Strider | 272384 | [272384-vagrant-strider.json](./272384-vagrant-strider.json) |
 | Vagrant Sword | 149376 | [149376-vagrant-sword.json](./149376-vagrant-sword.json) |
 | Vagrant.exe | 249638 | [249638-vagrant-exe.json](./249638-vagrant-exe.json) |
+| VagrantCrown | 433433 | [433433-vagrantcrown.json](./433433-vagrantcrown.json) |
 | Vagrient | 276152 | [276152-vagrient.json](./276152-vagrient.json) |
 | Vagrus: The Riven Realms | 106332 | [106332-vagrus-the-riven-realms.json](./106332-vagrus-the-riven-realms.json) |
 | Vagrus: The Riven Realms - At the Heart of Ruin | 375174 | [375174-vagrus-the-riven-realms-at-the-heart-of-ruin.json](./375174-vagrus-the-riven-realms-at-the-heart-of-ruin.json) |
@@ -1351,6 +1352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vegetable Crash | 224854 | [224854-vegetable-crash.json](./224854-vegetable-crash.json) |
 | Vegetable Game | 191569 | [191569-vegetable-game.json](./191569-vegetable-game.json) |
 | Vegetable Valley Nightmare | 216303 | [216303-vegetable-valley-nightmare.json](./216303-vegetable-valley-nightmare.json) |
+| Vegetableau | 433448 | [433448-vegetableau.json](./433448-vegetableau.json) |
 | Vegetables | 427016 | [427016-vegetables.json](./427016-vegetables.json) |
 | Vegetables Deluxe C64 | 135016 | [135016-vegetables-deluxe-c64.json](./135016-vegetables-deluxe-c64.json) |
 | Vegetarian Alliance | 119683 | [119683-vegetarian-alliance.json](./119683-vegetarian-alliance.json) |
