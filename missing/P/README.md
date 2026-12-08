@@ -1990,7 +1990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper Tactics | 427482 | [427482-paper-tactics.json](./427482-paper-tactics.json) |
 | Paper Tales: Catch Up Games | 168486 | [168486-paper-tales-catch-up-games.json](./168486-paper-tales-catch-up-games.json) |
 | Paper Tanks | 127810 | [127810-paper-tanks.json](./127810-paper-tanks.json) |
-| Paper Tanks: Doodle Warzone | 431459 | [431459-paper-tanks-doodle-warzone.json](./431459-paper-tanks-doodle-warzone.json) |
 | Paper Toss | 259632 | [259632-paper-toss.json](./259632-paper-toss.json) |
 | Paper Toss | 67692 | [67692-paper-toss.json](./67692-paper-toss.json) |
 | Paper Toss 2.0 | 60991 | [60991-paper-toss-2-0.json](./60991-paper-toss-2-0.json) |
@@ -4787,7 +4786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penniless Chef | 384145 | [384145-penniless-chef.json](./384145-penniless-chef.json) |
 | Penning: The Tropical Penguin | 61904 | [61904-penning-the-tropical-penguin.json](./61904-penning-the-tropical-penguin.json) |
 | Pennon and Battle | 305919 | [305919-pennon-and-battle.json](./305919-pennon-and-battle.json) |
-| Penny Acres | 431491 | [431491-penny-acres.json](./431491-penny-acres.json) |
 | Penny Arcade Adventures: On the Rain-Slick | 144932 | [144932-penny-arcade-adventures-on-the-rain-slick.json](./144932-penny-arcade-adventures-on-the-rain-slick.json) |
 | Penny Arcade Adventures: On the Rain-Slick Precipice of Darkness - Episode One | 14979 | [14979-penny-arcade-adventures-on-the-rain-slick-precipice-of-darkness-episode-one.json](./14979-penny-arcade-adventures-on-the-rain-slick-precipice-of-darkness-episode-one.json) |
 | Penny Arcade Adventures: On the Rain-Slick Precipice of Darkness - Episode Two | 14917 | [14917-penny-arcade-adventures-on-the-rain-slick-precipice-of-darkness-episode-two.json](./14917-penny-arcade-adventures-on-the-rain-slick-precipice-of-darkness-episode-two.json) |
@@ -17892,7 +17890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project - Labyrinth | 393219 | [393219-project-labyrinth.json](./393219-project-labyrinth.json) |
 | Project '88 | 54281 | [54281-project-88.json](./54281-project-88.json) |
 | Project "Fire" | 31370 | [31370-project-fire.json](./31370-project-fire.json) |
-| Project 10k | 431544 | [431544-project-10k.json](./431544-project-10k.json) |
 | Project 117 | 420551 | [420551-project-117.json](./420551-project-117.json) |
 | Project 13 | 281467 | [281467-project-13.json](./281467-project-13.json) |
 | Project 13 Perception Test | 309693 | [309693-project-13-perception-test.json](./309693-project-13-perception-test.json) |
