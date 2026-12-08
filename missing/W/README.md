@@ -103,7 +103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wadality | 189887 | [189887-wadality.json](./189887-wadality.json) |
 | Wadanohara and the Great Blue Sea | 46614 | [46614-wadanohara-and-the-great-blue-sea.json](./46614-wadanohara-and-the-great-blue-sea.json) |
 | Wadanohara and the Great Blue Sea -Reboot- | 142190 | [142190-wadanohara-and-the-great-blue-sea-reboot.json](./142190-wadanohara-and-the-great-blue-sea-reboot.json) |
-| Waddle Detour | 432018 | [432018-waddle-detour.json](./432018-waddle-detour.json) |
 | Waddle Dev Vs Kirby Dark Dawn | 395700 | [395700-waddle-dev-vs-kirby-dark-dawn.json](./395700-waddle-dev-vs-kirby-dark-dawn.json) |
 | Waddle Doom | 366613 | [366613-waddle-doom.json](./366613-waddle-doom.json) |
 | Waddle Home | 25568 | [25568-waddle-home.json](./25568-waddle-home.json) |
@@ -492,7 +491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walking | 186108 | [186108-walking.json](./186108-walking.json) |
 | Walking Girl: Dead Parking | 149130 | [149130-walking-girl-dead-parking.json](./149130-walking-girl-dead-parking.json) |
 | Walking Heavy | 61597 | [61597-walking-heavy.json](./61597-walking-heavy.json) |
-| Walking Home Alone | 431898 | [431898-walking-home-alone.json](./431898-walking-home-alone.json) |
 | Walking In | 407810 | [407810-walking-in.json](./407810-walking-in.json) |
 | Walking in Circles | 268168 | [268168-walking-in-circles.json](./268168-walking-in-circles.json) |
 | Walking in Fog | 338422 | [338422-walking-in-fog.json](./338422-walking-in-fog.json) |
@@ -3200,7 +3198,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WD-40 Game | 250203 | [250203-wd-40-game.json](./250203-wd-40-game.json) |
 | WDF | 332942 | [332942-wdf.json](./332942-wdf.json) |
 | WDYK? 3: Urban Lingo | 234689 | [234689-wdyk-3-urban-lingo.json](./234689-wdyk-3-urban-lingo.json) |
-| We Accept Lives | 431896 | [431896-we-accept-lives.json](./431896-we-accept-lives.json) |
 | We All End Up Alone | 180932 | [180932-we-all-end-up-alone.json](./180932-we-all-end-up-alone.json) |
 | We Are Alive | 327516 | [327516-we-are-alive.json](./327516-we-are-alive.json) |
 | We Are All but Bones and Dust | 165049 | [165049-we-are-all-but-bones-and-dust.json](./165049-we-are-all-but-bones-and-dust.json) |
@@ -8256,7 +8253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonder Air: Lunara's Adventure | 422220 | [422220-wonder-air-lunaras-adventure.json](./422220-wonder-air-lunaras-adventure.json) |
 | Wonder Ball | 305858 | [305858-wonder-ball.json](./305858-wonder-ball.json) |
 | Wonder Blade | 107015 | [107015-wonder-blade.json](./107015-wonder-blade.json) |
-| Wonder Blocks | 432036 | [432036-wonder-blocks.json](./432036-wonder-blocks.json) |
 | Wonder Boy | 212862 | [212862-wonder-boy.json](./212862-wonder-boy.json) |
 | Wonder Boy | 212864 | [212864-wonder-boy.json](./212864-wonder-boy.json) |
 | Wonder Boy | 212865 | [212865-wonder-boy.json](./212865-wonder-boy.json) |
@@ -9093,7 +9089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Work Inc. | 393821 | [393821-work-inc.json](./393821-work-inc.json) |
 | Work It Out! Job Challenge | 186941 | [186941-work-it-out-job-challenge.json](./186941-work-it-out-job-challenge.json) |
 | Work Life Balance | 372470 | [372470-work-life-balance.json](./372470-work-life-balance.json) |
-| Work Life Balance | 432002 | [432002-work-life-balance.json](./432002-work-life-balance.json) |
 | Work Sucks, Let’s Play Dou Dizhu! | 373315 | [373315-work-sucks-let-s-play-dou-dizhu.json](./373315-work-sucks-let-s-play-dou-dizhu.json) |
 | Work Till Die | 391060 | [391060-work-till-die.json](./391060-work-till-die.json) |
 | Work Trip | 135792 | [135792-work-trip.json](./135792-work-trip.json) |
@@ -9939,7 +9934,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World War Z: Deluxe Edition | 220899 | [220899-world-war-z-deluxe-edition.json](./220899-world-war-z-deluxe-edition.json) |
 | World War Z: Desert Defenders Weapons Pack | 332044 | [332044-world-war-z-desert-defenders-weapons-pack.json](./332044-world-war-z-desert-defenders-weapons-pack.json) |
 | World War Z: Explorer Weapons Pack | 406467 | [406467-world-war-z-explorer-weapons-pack.json](./406467-world-war-z-explorer-weapons-pack.json) |
-| World War Z: Florida Episode | 432128 | [432128-world-war-z-florida-episode.json](./432128-world-war-z-florida-episode.json) |
 | World War Z: Game of the Year Edition | 133945 | [133945-world-war-z-game-of-the-year-edition.json](./133945-world-war-z-game-of-the-year-edition.json) |
 | World War Z: Golden Bloom Weapon Skins Pack | 406454 | [406454-world-war-z-golden-bloom-weapon-skins-pack.json](./406454-world-war-z-golden-bloom-weapon-skins-pack.json) |
 | World War Z: Lunar New Year Skin Pack | 406457 | [406457-world-war-z-lunar-new-year-skin-pack.json](./406457-world-war-z-lunar-new-year-skin-pack.json) |
