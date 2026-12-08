@@ -4867,7 +4867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Jackal: Blood Debt | 352487 | [352487-night-jackal-blood-debt.json](./352487-night-jackal-blood-debt.json) |
 | Night Janitor | 205738 | [205738-night-janitor.json](./205738-night-janitor.json) |
 | Night Keep | 311622 | [311622-night-keep.json](./311622-night-keep.json) |
-| Night Lab | 432011 | [432011-night-lab.json](./432011-night-lab.json) |
 | Night Life | 13562 | [13562-night-life.json](./13562-night-life.json) |
 | Night Light | 206626 | [206626-night-light.json](./206626-night-light.json) |
 | Night Light | 220448 | [220448-night-light.json](./220448-night-light.json) |
@@ -5371,7 +5370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NightmareZ | 31849 | [31849-nightmarez.json](./31849-nightmarez.json) |
 | Nightmarise | 376859 | [376859-nightmarise.json](./376859-nightmarise.json) |
 | Nightmarish Paranoia | 379308 | [379308-nightmarish-paranoia.json](./379308-nightmarish-paranoia.json) |
-| NightMayor | 432120 | [432120-nightmayor.json](./432120-nightmayor.json) |
 | Nightmaze | 400722 | [400722-nightmaze.json](./400722-nightmaze.json) |
 | Nightmere | 412021 | [412021-nightmere.json](./412021-nightmere.json) |
 | NightMetal | 247846 | [247846-nightmetal.json](./247846-nightmetal.json) |
@@ -5685,7 +5683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nine Men's Morris | 94798 | [94798-nine-mens-morris.json](./94798-nine-mens-morris.json) |
 | Nine Men's Morris Multiplayer | 351063 | [351063-nine-mens-morris-multiplayer.json](./351063-nine-mens-morris-multiplayer.json) |
 | Nine Mile Ride | 384473 | [384473-nine-mile-ride.json](./384473-nine-mile-ride.json) |
-| Nine Nests: Cozy Sudoku | 432123 | [432123-nine-nests-cozy-sudoku.json](./432123-nine-nests-cozy-sudoku.json) |
 | Nine Nights | 258262 | [258262-nine-nights.json](./258262-nine-nights.json) |
 | Nine Nights | 289678 | [289678-nine-nights.json](./289678-nine-nights.json) |
 | Nine Nights: Martial Ci Lang Story | 300857 | [300857-nine-nights-martial-ci-lang-story.json](./300857-nine-nights-martial-ci-lang-story.json) |
@@ -7452,7 +7449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Non-Binary | 207964 | [207964-non-binary.json](./207964-non-binary.json) |
 | Non-Compliant | 126575 | [126575-non-compliant.json](./126575-non-compliant.json) |
 | Non-Euclidean | 223722 | [223722-non-euclidean.json](./223722-non-euclidean.json) |
-| Non-Euclidean Chess | 431971 | [431971-non-euclidean-chess.json](./431971-non-euclidean-chess.json) |
 | Non-Euclidean Minesweeper | 398902 | [398902-non-euclidean-minesweeper.json](./398902-non-euclidean-minesweeper.json) |
 | Non-Fellows | 260342 | [260342-non-fellows.json](./260342-non-fellows.json) |
 | Non-League Manager | 419205 | [419205-non-league-manager.json](./419205-non-league-manager.json) |
@@ -8297,7 +8293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Novark | 290510 | [290510-novark.json](./290510-novark.json) |
 | NovaRush | 397483 | [397483-novarush.json](./397483-novarush.json) |
 | Novas Las Aventurietas del Robercleiton o Renascimento do Turbo | 89425 | [89425-novas-las-aventurietas-del-robercleiton-o-renascimento-do-turbo.json](./89425-novas-las-aventurietas-del-robercleiton-o-renascimento-do-turbo.json) |
-| NovaShift: Universe | 431938 | [431938-novashift-universe.json](./431938-novashift-universe.json) |
 | Novastella Island | 221189 | [221189-novastella-island.json](./221189-novastella-island.json) |
 | Novastride | 244688 | [244688-novastride.json](./244688-novastride.json) |
 | Novastrike | 52614 | [52614-novastrike.json](./52614-novastrike.json) |
