@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-08T03:06:01.623Z",
-  "total_soundtracks": 4066,
+  "generated_at": "2026-12-08T08:05:57.073Z",
+  "total_soundtracks": 4067,
   "games": [
     {
       "igdb_id": 292844,
@@ -17077,6 +17077,20 @@
         {
           "album_name": "From Space (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5crRoFhJTCuhZbyLetqoPx",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 431803,
+      "game_name": "Frontline Zero",
+      "game_url": "https://ostdb.net/games/frontline-zero",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273cad21440662dfb769abe22a5",
+      "albums": [
+        {
+          "album_name": "Frontline Zero (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6sWvDBv9wydMzdZX0OTI36",
           "apple_music_url": "",
           "album_link_url": ""
         }
