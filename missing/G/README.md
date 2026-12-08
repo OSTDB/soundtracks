@@ -2176,7 +2176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Wars | 99328 | [99328-garden-wars.json](./99328-garden-wars.json) |
 | Garden Watering | 234452 | [234452-garden-watering.json](./234452-garden-watering.json) |
 | Garden Weeder | 246334 | [246334-garden-weeder.json](./246334-garden-weeder.json) |
-| Garden Whack | 431846 | [431846-garden-whack.json](./431846-garden-whack.json) |
 | Garden Witch Life | 182112 | [182112-garden-witch-life.json](./182112-garden-witch-life.json) |
 | Garden Work Simulator 2026 | 396547 | [396547-garden-work-simulator-2026.json](./396547-garden-work-simulator-2026.json) |
 | Garden's Bane: DG's Quest | 208610 | [208610-gardens-bane-dgs-quest.json](./208610-gardens-bane-dgs-quest.json) |
@@ -2825,7 +2824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gears Tactics | 103291 | [103291-gears-tactics.json](./103291-gears-tactics.json) |
 | Gears Triple Bundle | 161180 | [161180-gears-triple-bundle.json](./161180-gears-triple-bundle.json) |
 | Gears Unchained: The Rise of Revolution | 309380 | [309380-gears-unchained-the-rise-of-revolution.json](./309380-gears-unchained-the-rise-of-revolution.json) |
-| GEARS: Gearing Up for Education, Achieving Real-World Success | 431614 | [431614-gears-gearing-up-for-education-achieving-real-world-success.json](./431614-gears-gearing-up-for-education-achieving-real-world-success.json) |
 | Gearshifters | 157821 | [157821-gearshifters.json](./157821-gearshifters.json) |
 | Gearshifters: Collector's Edition | 159021 | [159021-gearshifters-collectors-edition.json](./159021-gearshifters-collectors-edition.json) |
 | Gearspark | 385450 | [385450-gearspark.json](./385450-gearspark.json) |
@@ -3677,7 +3675,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geoff Capes Strongman | 79164 | [79164-geoff-capes-strongman.json](./79164-geoff-capes-strongman.json) |
 | GeoFlag | 406484 | [406484-geoflag.json](./406484-geoflag.json) |
 | GeoFooty | 426173 | [426173-geofooty.json](./426173-geofooty.json) |
-| GeoFramer | 431838 | [431838-geoframer.json](./431838-geoframer.json) |
 | GeoFS | 142942 | [142942-geofs.json](./142942-geofs.json) |
 | GeoFunGames | 402209 | [402209-geofungames.json](./402209-geofungames.json) |
 | GeoFußball | 422707 | [422707-geofu-ball.json](./422707-geofu-ball.json) |
@@ -6142,7 +6139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnart's Escape | 422973 | [422973-gnarts-escape.json](./422973-gnarts-escape.json) |
 | Gnaughty Gnomes | 346030 | [346030-gnaughty-gnomes.json](./346030-gnaughty-gnomes.json) |
 | Gnaw | 372037 | [372037-gnaw.json](./372037-gnaw.json) |
-| GNI: Ver sin ser visto | 431743 | [431743-gni-ver-sin-ser-visto.json](./431743-gni-ver-sin-ser-visto.json) |
 | Gniffel | 144479 | [144479-gniffel.json](./144479-gniffel.json) |
 | Gnilley | 261307 | [261307-gnilley.json](./261307-gnilley.json) |
 | Gninja Pig | 237129 | [237129-gninja-pig.json](./237129-gninja-pig.json) |
@@ -9086,7 +9082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Mountain Adventure: Wonderlands | 186234 | [186234-grand-mountain-adventure-wonderlands.json](./186234-grand-mountain-adventure-wonderlands.json) |
 | Grand Mountain Adventure: Wonderlands - Limited Edition | 188166 | [188166-grand-mountain-adventure-wonderlands-limited-edition.json](./188166-grand-mountain-adventure-wonderlands-limited-edition.json) |
 | Grand National | 94329 | [94329-grand-national.json](./94329-grand-national.json) |
-| Grand Opening: The Apothecary | 431747 | [431747-grand-opening-the-apothecary.json](./431747-grand-opening-the-apothecary.json) |
 | Grand Order Mahjong | 82292 | [82292-grand-order-mahjong.json](./82292-grand-order-mahjong.json) |
 | Grand Ore Deal | 260103 | [260103-grand-ore-deal.json](./260103-grand-ore-deal.json) |
 | Grand Ouvert | 93106 | [93106-grand-ouvert.json](./93106-grand-ouvert.json) |
@@ -9264,7 +9259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Tour Racing '99 | 91686 | [91686-grand-tour-racing-99.json](./91686-grand-tour-racing-99.json) |
 | Grand Tour Racing: GT-R 400 | 60888 | [60888-grand-tour-racing-gt-r-400.json](./60888-grand-tour-racing-gt-r-400.json) |
 | Grand Touring | 93440 | [93440-grand-touring.json](./93440-grand-touring.json) |
-| Grand Trade Anarchy: Vesper City | 431657 | [431657-grand-trade-anarchy-vesper-city.json](./431657-grand-trade-anarchy-vesper-city.json) |
 | Grand Truck Simulator 2 | 205149 | [205149-grand-truck-simulator-2.json](./205149-grand-truck-simulator-2.json) |
 | Grand Trucker Aniki: Shigoto to Kenka to Koimoyou | 133781 | [133781-grand-trucker-aniki-shigoto-to-kenka-to-koimoyou.json](./133781-grand-trucker-aniki-shigoto-to-kenka-to-koimoyou.json) |
 | Grand Truckismo | 61012 | [61012-grand-truckismo.json](./61012-grand-truckismo.json) |
@@ -11424,7 +11418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grounded: Fully Yoked Edition | 297696 | [297696-grounded-fully-yoked-edition.json](./297696-grounded-fully-yoked-edition.json) |
 | GroundFall | 116928 | [116928-groundfall.json](./116928-groundfall.json) |
 | Groundhog Life | 183241 | [183241-groundhog-life.json](./183241-groundhog-life.json) |
-| GroundInFlames | 431617 | [431617-groundinflames.json](./431617-groundinflames.json) |
 | Groundless | 105455 | [105455-groundless.json](./105455-groundless.json) |
 | Grounds of Glory | 114873 | [114873-grounds-of-glory.json](./114873-grounds-of-glory.json) |
 | Groundskeeper | 183402 | [183402-groundskeeper.json](./183402-groundskeeper.json) |
@@ -11508,7 +11501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GrowBud | 373134 | [373134-growbud.json](./373134-growbud.json) |
 | Growers | 264058 | [264058-growers.json](./264058-growers.json) |
 | Growers | 269971 | [269971-growers.json](./269971-growers.json) |
-| Growing Apart From Yuika | 431797 | [431797-growing-apart-from-yuika.json](./431797-growing-apart-from-yuika.json) |
 | Growing My Grandpa! | 200660 | [200660-growing-my-grandpa.json](./200660-growing-my-grandpa.json) |
 | Growing My Manhole | 404809 | [404809-growing-my-manhole.json](./404809-growing-my-manhole.json) |
 | Growing Pain | 182804 | [182804-growing-pain.json](./182804-growing-pain.json) |
@@ -11652,6 +11644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GT-R Touring | 232412 | [232412-gt-r-touring.json](./232412-gt-r-touring.json) |
 | GTA Long Night | 309592 | [309592-gta-long-night.json](./309592-gta-long-night.json) |
 | GTA: La Heist | 121176 | [121176-gta-la-heist.json](./121176-gta-la-heist.json) |
+| GTA: Rio de Janeiro | 432827 | [432827-gta-rio-de-janeiro.json](./432827-gta-rio-de-janeiro.json) |
 | GtaGuessr | 322025 | [322025-gtaguessr.json](./322025-gtaguessr.json) |
 | GTC: Africa | 43598 | [43598-gtc-africa.json](./43598-gtc-africa.json) |
 | GTFO | 36646 | [36646-gtfo.json](./36646-gtfo.json) |
@@ -12025,7 +12018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guild Wars 2: Visions of Eternity | 355793 | [355793-guild-wars-2-visions-of-eternity.json](./355793-guild-wars-2-visions-of-eternity.json) |
 | Guild Wars 3 | 404694 | [404694-guild-wars-3.json](./404694-guild-wars-3.json) |
 | Guild Wars Trilogy | 27843 | [27843-guild-wars-trilogy.json](./27843-guild-wars-trilogy.json) |
-| Guild Wars: Afterlife | 431850 | [431850-guild-wars-afterlife.json](./431850-guild-wars-afterlife.json) |
 | Guild Wars: Bonus Mission Pack | 97103 | [97103-guild-wars-bonus-mission-pack.json](./97103-guild-wars-bonus-mission-pack.json) |
 | Guild Wars: Collector's Edition | 142287 | [142287-guild-wars-collectors-edition.json](./142287-guild-wars-collectors-edition.json) |
 | Guild Wars: Eye of the North | 8969 | [8969-guild-wars-eye-of-the-north.json](./8969-guild-wars-eye-of-the-north.json) |
@@ -12768,7 +12760,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunman Clive Game Boy Edition | 194831 | [194831-gunman-clive-game-boy-edition.json](./194831-gunman-clive-game-boy-edition.json) |
 | Gunman Clive HD Collection | 60063 | [60063-gunman-clive-hd-collection.json](./60063-gunman-clive-hd-collection.json) |
 | Gunman Contracts: Chapter 1 - The Extraction | 430474 | [430474-gunman-contracts-chapter-1-the-extraction.json](./430474-gunman-contracts-chapter-1-the-extraction.json) |
-| Gunman Contracts: Chapter 2 - Art of War | 431613 | [431613-gunman-contracts-chapter-2-art-of-war.json](./431613-gunman-contracts-chapter-2-art-of-war.json) |
 | Gunman Contracts: Stand Alone | 269009 | [269009-gunman-contracts-stand-alone.json](./269009-gunman-contracts-stand-alone.json) |
 | Gunman Drift | 369525 | [369525-gunman-drift.json](./369525-gunman-drift.json) |
 | Gunmancer | 164963 | [164963-gunmancer.json](./164963-gunmancer.json) |
