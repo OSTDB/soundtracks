@@ -8631,6 +8631,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Game Bundle 10-in-1 | 380189 | [380189-big-game-bundle-10-in-1.json](./380189-big-game-bundle-10-in-1.json) |
 | Big Game Fishing | 12403 | [12403-big-game-fishing.json](./12403-big-game-fishing.json) |
 | Big Game Trophy Hunter | 94208 | [94208-big-game-trophy-hunter.json](./94208-big-game-trophy-hunter.json) |
+| Big Giant Skateboard | 432696 | [432696-big-giant-skateboard.json](./432696-big-giant-skateboard.json) |
 | Big Giant Tanghulu: Tanghulu Legend | 364118 | [364118-big-giant-tanghulu-tanghulu-legend.json](./364118-big-giant-tanghulu-tanghulu-legend.json) |
 | Big Golden Rock | 408713 | [408713-big-golden-rock.json](./408713-big-golden-rock.json) |
 | Big Head Bash | 64331 | [64331-big-head-bash.json](./64331-big-head-bash.json) |
@@ -14953,6 +14954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Book Hunter | 180882 | [180882-book-hunter.json](./180882-book-hunter.json) |
 | Book Hunter | 190930 | [190930-book-hunter.json](./190930-book-hunter.json) |
 | Book Inside | 392921 | [392921-book-inside.json](./392921-book-inside.json) |
+| Book It! | 432736 | [432736-book-it.json](./432736-book-it.json) |
 | Book Nook | 404843 | [404843-book-nook.json](./404843-book-nook.json) |
 | Book of Abominations | 346384 | [346384-book-of-abominations.json](./346384-book-of-abominations.json) |
 | Book of Adventum | 172949 | [172949-book-of-adventum.json](./172949-book-of-adventum.json) |
@@ -15462,7 +15464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Borgo the Cat | 331213 | [331213-borgo-the-cat.json](./331213-borgo-the-cat.json) |
 | BorielZONE | 279734 | [279734-borielzone.json](./279734-borielzone.json) |
 | Boring | 332702 | [332702-boring.json](./332702-boring.json) |
-| Boring Car Stories: Maghrebine des Transports et Logistique | 432152 | [432152-boring-car-stories-maghrebine-des-transports-et-logistique.json](./432152-boring-car-stories-maghrebine-des-transports-et-logistique.json) |
 | Boring Game | 166741 | [166741-boring-game.json](./166741-boring-game.json) |
 | Boring in paradise | 156657 | [156657-boring-in-paradise.json](./156657-boring-in-paradise.json) |
 | Boring Movies | 296382 | [296382-boring-movies.json](./296382-boring-movies.json) |
