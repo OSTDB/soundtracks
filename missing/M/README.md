@@ -12789,6 +12789,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Middle Management | 373251 | [373251-middle-management.json](./373251-middle-management.json) |
 | Middle Manager of Justice | 9133 | [9133-middle-manager-of-justice.json](./9133-middle-manager-of-justice.json) |
 | Middle School Zombie 2 | 297905 | [297905-middle-school-zombie-2.json](./297905-middle-school-zombie-2.json) |
+| Middle Word Game | 433680 | [433680-middle-word-game.json](./433680-middle-word-game.json) |
 | Middle-earth: Shadow of Mordor - Game of the Year Edition | 25773 | [25773-middle-earth-shadow-of-mordor-game-of-the-year-edition.json](./25773-middle-earth-shadow-of-mordor-game-of-the-year-edition.json) |
 | Middle-earth: Shadow of Mordor - Legion Edition | 117985 | [117985-middle-earth-shadow-of-mordor-legion-edition.json](./117985-middle-earth-shadow-of-mordor-legion-edition.json) |
 | Middle-earth: Shadow of Mordor - Lord of the Hunt | 53360 | [53360-middle-earth-shadow-of-mordor-lord-of-the-hunt.json](./53360-middle-earth-shadow-of-mordor-lord-of-the-hunt.json) |
@@ -19215,6 +19216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoonBeam | 250566 | [250566-moonbeam.json](./250566-moonbeam.json) |
 | MoonBeam | 313535 | [313535-moonbeam.json](./313535-moonbeam.json) |
 | Moonbeeps: Fireflies | 99177 | [99177-moonbeeps-fireflies.json](./99177-moonbeeps-fireflies.json) |
+| Moonblade: The Goddess of the Abyss | 433682 | [433682-moonblade-the-goddess-of-the-abyss.json](./433682-moonblade-the-goddess-of-the-abyss.json) |
 | Moonblood | 257418 | [257418-moonblood.json](./257418-moonblood.json) |
 | Moonblood Mountain | 423221 | [423221-moonblood-mountain.json](./423221-moonblood-mountain.json) |
 | Moonbound | 186550 | [186550-moonbound.json](./186550-moonbound.json) |
@@ -24236,6 +24238,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Only | 375859 | [375859-my-only.json](./375859-my-only.json) |
 | My Only Sunshine | 122152 | [122152-my-only-sunshine.json](./122152-my-only-sunshine.json) |
 | My Otaku Academia | 190405 | [190405-my-otaku-academia.json](./190405-my-otaku-academia.json) |
+| My Otaku Girlfriend | 433703 | [433703-my-otaku-girlfriend.json](./433703-my-otaku-girlfriend.json) |
 | My Otter Friends | 403809 | [403809-my-otter-friends.json](./403809-my-otter-friends.json) |
 | My Own Ego | 429434 | [429434-my-own-ego.json](./429434-my-own-ego.json) |
 | My Own Hero Party | 412980 | [412980-my-own-hero-party.json](./412980-my-own-hero-party.json) |
