@@ -1284,7 +1284,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ed, Edd n Eddy: The Mis-Edventures | 248473 | [248473-ed-edd-n-eddy-the-mis-edventures.json](./248473-ed-edd-n-eddy-the-mis-edventures.json) |
 | Ed, Edd n Eddy: The Mis-Edventures | 2722 | [2722-ed-edd-n-eddy-the-mis-edventures.json](./2722-ed-edd-n-eddy-the-mis-edventures.json) |
 | Ed, Edd n Eddy: The Mis-Edventures - Midway Promotional Game | 86460 | [86460-ed-edd-n-eddy-the-mis-edventures-midway-promotional-game.json](./86460-ed-edd-n-eddy-the-mis-edventures-midway-promotional-game.json) |
-| Ed, Edd n Eddy: Toy Twister | 431982 | [431982-ed-edd-n-eddy-toy-twister.json](./431982-ed-edd-n-eddy-toy-twister.json) |
 | Ed, Edd n Eddy's Candy Machine Deluxe | 196798 | [196798-ed-edd-n-eddys-candy-machine-deluxe.json](./196798-ed-edd-n-eddys-candy-machine-deluxe.json) |
 | Ed, Edd, n' Eddy: Night of the Living Ed | 364540 | [364540-ed-edd-n-eddy-night-of-the-living-ed.json](./364540-ed-edd-n-eddy-night-of-the-living-ed.json) |
 | Ed's world story | 246850 | [246850-eds-world-story.json](./246850-eds-world-story.json) |
@@ -2844,7 +2843,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevator Action: Death Parade | 69123 | [69123-elevator-action-death-parade.json](./69123-elevator-action-death-parade.json) |
 | Elevator Action: Old & New | 49284 | [49284-elevator-action-old-and-new.json](./49284-elevator-action-old-and-new.json) |
 | Elevator Action: Returns - S-Tribute | 226807 | [226807-elevator-action-returns-s-tribute.json](./226807-elevator-action-returns-s-tribute.json) |
-| Elevator Button Simulator | 432114 | [432114-elevator-button-simulator.json](./432114-elevator-button-simulator.json) |
 | Elevator Down | 313553 | [313553-elevator-down.json](./313553-elevator-down.json) |
 | Elevator Fight | 83200 | [83200-elevator-fight.json](./83200-elevator-fight.json) |
 | Elevator Game | 141433 | [141433-elevator-game.json](./141433-elevator-game.json) |
@@ -7901,7 +7899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everhood 2 | 253100 | [253100-everhood-2.json](./253100-everhood-2.json) |
 | Everhood Hunters | 393729 | [393729-everhood-hunters.json](./393729-everhood-hunters.json) |
 | Everhood: Eternity Edition | 267154 | [267154-everhood-eternity-edition.json](./267154-everhood-eternity-edition.json) |
-| EveriaTown | 432027 | [432027-everiatown.json](./432027-everiatown.json) |
 | Evering | 182386 | [182386-evering.json](./182386-evering.json) |
 | Everise | 388980 | [388980-everise.json](./388980-everise.json) |
 | Everland | 38669 | [38669-everland.json](./38669-everland.json) |
@@ -8566,7 +8563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EX-802 | 330942 | [330942-ex-802.json](./330942-ex-802.json) |
 | Ex-Argent: Menes no Sairyuu | 206566 | [206566-ex-argent-menes-no-sairyuu.json](./206566-ex-argent-menes-no-sairyuu.json) |
 | Ex-Fraktion | 181370 | [181370-ex-fraktion.json](./181370-ex-fraktion.json) |
-| Ex-Libris | 431893 | [431893-ex-libris.json](./431893-ex-libris.json) |
 | Ex-Master, Zombie | 419260 | [419260-ex-master-zombie.json](./419260-ex-master-zombie.json) |
 | Ex-Mutants | 36738 | [36738-ex-mutants.json](./36738-ex-mutants.json) |
 | Ex-Wife Demon Hunter | 421127 | [421127-ex-wife-demon-hunter.json](./421127-ex-wife-demon-hunter.json) |
@@ -8984,7 +8980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exoide-Z | 41756 | [41756-exoide-z.json](./41756-exoide-z.json) |
 | Exoide-Z Area 5 | 47512 | [47512-exoide-z-area-5.json](./47512-exoide-z-area-5.json) |
 | Exojet + | 41546 | [41546-exojet.json](./41546-exojet.json) |
-| ExoLab Blast | 432109 | [432109-exolab-blast.json](./432109-exolab-blast.json) |
 | Exolon | 12586 | [12586-exolon.json](./12586-exolon.json) |
 | ExolonFX | 298956 | [298956-exolonfx.json](./298956-exolonfx.json) |
 | Exolotl: Zian | 251995 | [251995-exolotl-zian.json](./251995-exolotl-zian.json) |
