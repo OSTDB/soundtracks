@@ -760,6 +760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paign | 388159 | [388159-paign.json](./388159-paign.json) |
 | Pail in the Court of the Demon King | 428748 | [428748-pail-in-the-court-of-the-demon-king.json](./428748-pail-in-the-court-of-the-demon-king.json) |
 | Paimordle | 243974 | [243974-paimordle.json](./243974-paimordle.json) |
+| Paimt Arena | 433730 | [433730-paimt-arena.json](./433730-paimt-arena.json) |
 | Pain | 199771 | [199771-pain.json](./199771-pain.json) |
 | Pain | 231332 | [231332-pain.json](./231332-pain.json) |
 | Pain | 7387 | [7387-pain.json](./7387-pain.json) |
@@ -3860,6 +3861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawnshop Tycoon | 128177 | [128177-pawnshop-tycoon.json](./128177-pawnshop-tycoon.json) |
 | Pawperty Damage | 238571 | [238571-pawperty-damage.json](./238571-pawperty-damage.json) |
 | Pawperty Damage: Free Character Skin Pack | 259679 | [259679-pawperty-damage-free-character-skin-pack.json](./259679-pawperty-damage-free-character-skin-pack.json) |
+| Pawperwork | 433742 | [433742-pawperwork.json](./433742-pawperwork.json) |
 | Pawprints Match | 359410 | [359410-pawprints-match.json](./359410-pawprints-match.json) |
 | PawRebuild | 406698 | [406698-pawrebuild.json](./406698-pawrebuild.json) |
 | Paws | 254901 | [254901-paws.json](./254901-paws.json) |
@@ -12959,6 +12961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Jade | 163100 | [163100-pokemon-jade.json](./163100-pokemon-jade.json) |
 | Pokémon Jade | 229095 | [229095-pokemon-jade.json](./229095-pokemon-jade.json) |
 | Pokémon Jaspe | 180959 | [180959-pokemon-jaspe.json](./180959-pokemon-jaspe.json) |
+| Pokémon Journey | 433573 | [433573-pokemon-journey.json](./433573-pokemon-journey.json) |
 | Pokemon Jupiter | 380985 | [380985-pokemon-jupiter.json](./380985-pokemon-jupiter.json) |
 | Pokemon Kaisen | 384836 | [384836-pokemon-kaisen.json](./384836-pokemon-kaisen.json) |
 | Pokemon Kalos Crystal | 304731 | [304731-pokemon-kalos-crystal.json](./304731-pokemon-kalos-crystal.json) |
@@ -16024,6 +16027,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Precision Sniping: Competitive | 93785 | [93785-precision-sniping-competitive.json](./93785-precision-sniping-competitive.json) |
 | Precognition | 305015 | [305015-precognition.json](./305015-precognition.json) |
 | Precognition Dream's Greenhouse | 392240 | [392240-precognition-dreams-greenhouse.json](./392240-precognition-dreams-greenhouse.json) |
+| PreComputer 2000 | 433721 | [433721-precomputer-2000.json](./433721-precomputer-2000.json) |
 | Precrna Rupa | 408598 | [408598-precrna-rupa.json](./408598-precrna-rupa.json) |
 | PreCure All Stars: Zenin Shuugou - Let's Dance! | 56462 | [56462-precure-all-stars-zenin-shuugou-lets-dance.json](./56462-precure-all-stars-zenin-shuugou-lets-dance.json) |
 | Precursor | 183640 | [183640-precursor.json](./183640-precursor.json) |
@@ -18624,6 +18628,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Speed: Njarovik | 253212 | [253212-project-speed-njarovik.json](./253212-project-speed-njarovik.json) |
 | Project Sphinx | 233665 | [233665-project-sphinx.json](./233665-project-sphinx.json) |
 | Project Spikepig | 326997 | [326997-project-spikepig.json](./326997-project-spikepig.json) |
+| Project Spooky | 433705 | [433705-project-spooky.json](./433705-project-spooky.json) |
 | Project ST | 260356 | [260356-project-st.json](./260356-project-st.json) |
 | Project Stack | 311786 | [311786-project-stack.json](./311786-project-stack.json) |
 | Project Stampede | 433384 | [433384-project-stampede.json](./433384-project-stampede.json) |
@@ -19115,6 +19120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protect Harem City | 220654 | [220654-protect-harem-city.json](./220654-protect-harem-city.json) |
 | Protect Me | 74645 | [74645-protect-me.json](./74645-protect-me.json) |
 | Protect Me Knight | 22479 | [22479-protect-me-knight.json](./22479-protect-me-knight.json) |
+| Protect Mieko | 433567 | [433567-protect-mieko.json](./433567-protect-mieko.json) |
 | Protect Mother | 241631 | [241631-protect-mother.json](./241631-protect-mother.json) |
 | Protect My Cheese | 219642 | [219642-protect-my-cheese.json](./219642-protect-my-cheese.json) |
 | Protect My Love | 205905 | [205905-protect-my-love.json](./205905-protect-my-love.json) |
