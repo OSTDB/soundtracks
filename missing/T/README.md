@@ -267,6 +267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tabula | 376545 | [376545-tabula.json](./376545-tabula.json) |
 | Tabula Rasa | 177739 | [177739-tabula-rasa.json](./177739-tabula-rasa.json) |
 | Tabula Sono | 219563 | [219563-tabula-sono.json](./219563-tabula-sono.json) |
+| Tabulakas: The Roguelike Clicker | 433445 | [433445-tabulakas-the-roguelike-clicker.json](./433445-tabulakas-the-roguelike-clicker.json) |
 | Tabulo | 337994 | [337994-tabulo.json](./337994-tabulo.json) |
 | Tabuto | 389340 | [389340-tabuto.json](./389340-tabuto.json) |
 | Tac Tiles | 38057 | [38057-tac-tiles.json](./38057-tac-tiles.json) |
@@ -3141,6 +3142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tavern: Tidy Up | 433679 | [433679-tavern-tidy-up.json](./433679-tavern-tidy-up.json) |
 | Taverna | 335037 | [335037-taverna.json](./335037-taverna.json) |
 | Tavernacle! | 204131 | [204131-tavernacle.json](./204131-tavernacle.json) |
+| Taverne des Héros | 433464 | [433464-taverne-des-heros.json](./433464-taverne-des-heros.json) |
 | TavernHold | 361685 | [361685-tavernhold.json](./361685-tavernhold.json) |
 | Tavernia | 378102 | [378102-tavernia.json](./378102-tavernia.json) |
 | Tavernia | 391212 | [391212-tavernia.json](./391212-tavernia.json) |
@@ -22179,6 +22181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The World Next Door: Deluxe Edition | 124800 | [124800-the-world-next-door-deluxe-edition.json](./124800-the-world-next-door-deluxe-edition.json) |
 | The World of a Mermaid | 201354 | [201354-the-world-of-a-mermaid.json](./201354-the-world-of-a-mermaid.json) |
 | The World of Animals | 293980 | [293980-the-world-of-animals.json](./293980-the-world-of-animals.json) |
+| The World of Card Games | 433441 | [433441-the-world-of-card-games.json](./433441-the-world-of-card-games.json) |
 | The World of Cars | 245505 | [245505-the-world-of-cars.json](./245505-the-world-of-cars.json) |
 | The World of Cars Online | 70989 | [70989-the-world-of-cars-online.json](./70989-the-world-of-cars-online.json) |
 | The World of Decadence | 53791 | [53791-the-world-of-decadence.json](./53791-the-world-of-decadence.json) |
@@ -22966,6 +22969,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thief: The Dark Project | 2 | [2-thief-the-dark-project.json](./2-thief-the-dark-project.json) |
 | Thief: The Dark Project Remastered | 405156 | [405156-thief-the-dark-project-remastered.json](./405156-thief-the-dark-project-remastered.json) |
 | Thief: The Dark Project Remastered - Digital Deluxe Edition | 428721 | [428721-thief-the-dark-project-remastered-digital-deluxe-edition.json](./428721-thief-the-dark-project-remastered-digital-deluxe-edition.json) |
+| Thief: The Tarnished Mirror | 433152 | [433152-thief-the-tarnished-mirror.json](./433152-thief-the-tarnished-mirror.json) |
 | Thief: The Trail of the Arch-Heretic | 268465 | [268465-thief-the-trail-of-the-arch-heretic.json](./268465-thief-the-trail-of-the-arch-heretic.json) |
 | Thief's Adventure | 372490 | [372490-thiefs-adventure.json](./372490-thiefs-adventure.json) |
 | Thief's Market | 384798 | [384798-thiefs-market.json](./384798-thiefs-market.json) |
@@ -28647,6 +28651,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom Clancy's Ghost Recon 2: 2007 - First Contact | 77977 | [77977-tom-clancys-ghost-recon-2-2007-first-contact.json](./77977-tom-clancys-ghost-recon-2-2007-first-contact.json) |
 | Tom Clancy's Ghost Recon 2: 2011 - Final Assault | 77979 | [77979-tom-clancys-ghost-recon-2-2011-final-assault.json](./77979-tom-clancys-ghost-recon-2-2011-final-assault.json) |
 | Tom Clancy's Ghost Recon 2: Summit Strike | 1299 | [1299-tom-clancys-ghost-recon-2-summit-strike.json](./1299-tom-clancys-ghost-recon-2-summit-strike.json) |
+| Tom Clancy's Ghost Recon 2: Summit Strike - XBE Recomp | 433430 | [433430-tom-clancys-ghost-recon-2-summit-strike-xbe-recomp.json](./433430-tom-clancys-ghost-recon-2-summit-strike-xbe-recomp.json) |
 | Tom Clancy's Ghost Recon 2: XBE Recomp | 432628 | [432628-tom-clancys-ghost-recon-2-xbe-recomp.json](./432628-tom-clancys-ghost-recon-2-xbe-recomp.json) |
 | Tom Clancy's Ghost Recon Advanced Warfighter | 1300 | [1300-tom-clancys-ghost-recon-advanced-warfighter.json](./1300-tom-clancys-ghost-recon-advanced-warfighter.json) |
 | Tom Clancy's Ghost Recon Advanced Warfighter 2 | 1301 | [1301-tom-clancys-ghost-recon-advanced-warfighter-2.json](./1301-tom-clancys-ghost-recon-advanced-warfighter-2.json) |
@@ -31775,6 +31780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Story | 220268 | [220268-toy-story.json](./220268-toy-story.json) |
 | Toy Story | 267538 | [267538-toy-story.json](./267538-toy-story.json) |
 | Toy Story 2 | 165581 | [165581-toy-story-2.json](./165581-toy-story-2.json) |
+| Toy Story 2: Bedtime Bounce | 433463 | [433463-toy-story-2-bedtime-bounce.json](./433463-toy-story-2-bedtime-bounce.json) |
 | Toy Story 2: Buzz Lightyear to the Rescue! | 305791 | [305791-toy-story-2-buzz-lightyear-to-the-rescue.json](./305791-toy-story-2-buzz-lightyear-to-the-rescue.json) |
 | Toy Story 2: Buzz Lightyear to the Rescue! | 3619 | [3619-toy-story-2-buzz-lightyear-to-the-rescue.json](./3619-toy-story-2-buzz-lightyear-to-the-rescue.json) |
 | Toy Story 2: Operation Rescue Woody | 77330 | [77330-toy-story-2-operation-rescue-woody.json](./77330-toy-story-2-operation-rescue-woody.json) |
@@ -32263,6 +32269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trails of the Last Day | 326920 | [326920-trails-of-the-last-day.json](./326920-trails-of-the-last-day.json) |
 | Train | 179451 | [179451-train.json](./179451-train.json) |
 | Train | 179456 | [179456-train.json](./179456-train.json) |
+| Train | 433421 | [433421-train.json](./433421-train.json) |
 | Train 113 | 167455 | [167455-train-113.json](./167455-train-113.json) |
 | Train and Rail Yard Simulator | 266252 | [266252-train-and-rail-yard-simulator.json](./266252-train-and-rail-yard-simulator.json) |
 | Train Cargo: Nightshift | 374159 | [374159-train-cargo-nightshift.json](./374159-train-cargo-nightshift.json) |
@@ -35724,6 +35731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trientank | 322403 | [322403-trientank.json](./322403-trientank.json) |
 | Trif | 131085 | [131085-trif.json](./131085-trif.json) |
 | Trifecta | 309556 | [309556-trifecta.json](./309556-trifecta.json) |
+| Trifecta Adventures | 433449 | [433449-trifecta-adventures.json](./433449-trifecta-adventures.json) |
 | Trifide | 94381 | [94381-trifide.json](./94381-trifide.json) |
 | Trifling | 315531 | [315531-trifling.json](./315531-trifling.json) |
 | Trifoil | 312574 | [312574-trifoil.json](./312574-trifoil.json) |
@@ -36246,6 +36254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tron | 5247 | [5247-tron.json](./5247-tron.json) |
 | Tron | 89933 | [89933-tron.json](./89933-tron.json) |
 | Tron 2.0 | 6217 | [6217-tron-2-0.json](./6217-tron-2-0.json) |
+| Tron 2.0 3D | 433438 | [433438-tron-2-0-3d.json](./433438-tron-2-0-3d.json) |
 | Tron 2.0: Discs of Tron | 23604 | [23604-tron-2-0-discs-of-tron.json](./23604-tron-2-0-discs-of-tron.json) |
 | Tron 2.0: Killer App | 79835 | [79835-tron-2-0-killer-app.json](./79835-tron-2-0-killer-app.json) |
 | Tron 2.0: Killer App Mod | 327416 | [327416-tron-2-0-killer-app-mod.json](./327416-tron-2-0-killer-app-mod.json) |
@@ -38583,6 +38592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two Putt | 265270 | [265270-two-putt.json](./265270-two-putt.json) |
 | Two Realms: Whispers from the Rift | 367734 | [367734-two-realms-whispers-from-the-rift.json](./367734-two-realms-whispers-from-the-rift.json) |
 | Two Rings: Vanquish and Bloom | 394279 | [394279-two-rings-vanquish-and-bloom.json](./394279-two-rings-vanquish-and-bloom.json) |
+| Two Robots: Unleashed | 433159 | [433159-two-robots-unleashed.json](./433159-two-robots-unleashed.json) |
 | Two Sedans Driving Simulator | 195618 | [195618-two-sedans-driving-simulator.json](./195618-two-sedans-driving-simulator.json) |
 | Two Sides of Hell | 301701 | [301701-two-sides-of-hell.json](./301701-two-sides-of-hell.json) |
 | Two Sides of the Same Turnabout | 310420 | [310420-two-sides-of-the-same-turnabout.json](./310420-two-sides-of-the-same-turnabout.json) |
