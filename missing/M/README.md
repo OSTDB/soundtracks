@@ -4283,6 +4283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario & Luigi's Coin Chaos | 318039 | [318039-mario-and-luigis-coin-chaos.json](./318039-mario-and-luigis-coin-chaos.json) |
 | Mario & Luigi's Delightful Adventure | 307725 | [307725-mario-and-luigis-delightful-adventure.json](./307725-mario-and-luigis-delightful-adventure.json) |
 | Mario & Sonic | 324089 | [324089-mario-and-sonic.json](./324089-mario-and-sonic.json) |
+| Mario & Sonic at the 2026 Game Awards | 432750 | [432750-mario-and-sonic-at-the-2026-game-awards.json](./432750-mario-and-sonic-at-the-2026-game-awards.json) |
 | Mario & Sonic at the London 2012 Olympic Games | 132110 | [132110-mario-and-sonic-at-the-london-2012-olympic-games.json](./132110-mario-and-sonic-at-the-london-2012-olympic-games.json) |
 | Mario & Sonic at the London 2012 Olympic Games | 2708 | [2708-mario-and-sonic-at-the-london-2012-olympic-games.json](./2708-mario-and-sonic-at-the-london-2012-olympic-games.json) |
 | Mario & Sonic at the London 2012 Olympic Games: Virtual Card Album | 294652 | [294652-mario-and-sonic-at-the-london-2012-olympic-games-virtual-card-album.json](./294652-mario-and-sonic-at-the-london-2012-olympic-games-virtual-card-album.json) |
@@ -5022,6 +5023,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marmoreal | 148642 | [148642-marmoreal.json](./148642-marmoreal.json) |
 | Marmoset | 189110 | [189110-marmoset.json](./189110-marmoset.json) |
 | Marmot Fight Club | 350195 | [350195-marmot-fight-club.json](./350195-marmot-fight-club.json) |
+| Marmu | 432734 | [432734-marmu.json](./432734-marmu.json) |
 | Maronia | 291403 | [291403-maronia.json](./291403-maronia.json) |
 | Maroon Berets: 2030 | 197518 | [197518-maroon-berets-2030.json](./197518-maroon-berets-2030.json) |
 | Maroon! | 336461 | [336461-maroon.json](./336461-maroon.json) |
@@ -13941,7 +13943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Match | 398615 | [398615-mind-match.json](./398615-mind-match.json) |
 | Mind Maze | 100308 | [100308-mind-maze.json](./100308-mind-maze.json) |
 | Mind Maze | 154978 | [154978-mind-maze.json](./154978-mind-maze.json) |
-| Mind Maze | 432149 | [432149-mind-maze.json](./432149-mind-maze.json) |
 | Mind Maze: Campaign "Triplex" | 170169 | [170169-mind-maze-campaign-triplex.json](./170169-mind-maze-campaign-triplex.json) |
 | Mind Medley | 209509 | [209509-mind-medley.json](./209509-mind-medley.json) |
 | Mind Mirror | 149798 | [149798-mind-mirror.json](./149798-mind-mirror.json) |
@@ -23020,6 +23021,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Muv-Luv: Tactics Kalidasa at Nightmare | 407990 | [407990-muv-luv-tactics-kalidasa-at-nightmare.json](./407990-muv-luv-tactics-kalidasa-at-nightmare.json) |
 | Muv-Luv: Teito Moyu - The Imperial Capital Burns | 273519 | [273519-muv-luv-teito-moyu-the-imperial-capital-burns.json](./273519-muv-luv-teito-moyu-the-imperial-capital-burns.json) |
 | MuX | 76750 | [76750-mux.json](./76750-mux.json) |
+| Muxi: Frostpass | 432754 | [432754-muxi-frostpass.json](./432754-muxi-frostpass.json) |
 | Muyagangho | 224405 | [224405-muyagangho.json](./224405-muyagangho.json) |
 | Muyeon | 121854 | [121854-muyeon.json](./121854-muyeon.json) |
 | Muyuu | 166437 | [166437-muyuu.json](./166437-muyuu.json) |
