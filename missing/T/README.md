@@ -1904,6 +1904,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tamako | 366315 | [366315-tamako.json](./366315-tamako.json) |
 | Tamale Loco: Rumble in the Desert | 173076 | [173076-tamale-loco-rumble-in-the-desert.json](./173076-tamale-loco-rumble-in-the-desert.json) |
 | Tamale Loco: Rumble in the Desert 2 | 174563 | [174563-tamale-loco-rumble-in-the-desert-2.json](./174563-tamale-loco-rumble-in-the-desert-2.json) |
+| Tamam! | 433723 | [433723-tamam.json](./433723-tamam.json) |
 | Tamamoji | 372344 | [372344-tamamoji.json](./372344-tamamoji.json) |
 | Tamamon | 380687 | [380687-tamamon.json](./380687-tamamon.json) |
 | Tamane with Happa and Friends | 82565 | [82565-tamane-with-happa-and-friends.json](./82565-tamane-with-happa-and-friends.json) |
@@ -3137,6 +3138,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tavern Tycoon | 33603 | [33603-tavern-tycoon.json](./33603-tavern-tycoon.json) |
 | Tavern Tycoon: Brew & Brawl | 391758 | [391758-tavern-tycoon-brew-and-brawl.json](./391758-tavern-tycoon-brew-and-brawl.json) |
 | Tavern Ventures: Guilds & Tales | 298163 | [298163-tavern-ventures-guilds-and-tales.json](./298163-tavern-ventures-guilds-and-tales.json) |
+| Tavern: Tidy Up | 433679 | [433679-tavern-tidy-up.json](./433679-tavern-tidy-up.json) |
 | Taverna | 335037 | [335037-taverna.json](./335037-taverna.json) |
 | Tavernacle! | 204131 | [204131-tavernacle.json](./204131-tavernacle.json) |
 | TavernHold | 361685 | [361685-tavernhold.json](./361685-tavernhold.json) |
@@ -7347,6 +7349,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bell | 120254 | [120254-the-bell.json](./120254-the-bell.json) |
 | The Bell Echoes | 304655 | [304655-the-bell-echoes.json](./304655-the-bell-echoes.json) |
 | The Bell of Time | 303940 | [303940-the-bell-of-time.json](./303940-the-bell-of-time.json) |
+| The Bell Shrine | 433719 | [433719-the-bell-shrine.json](./433719-the-bell-shrine.json) |
 | The Bell Tolls | 426493 | [426493-the-bell-tolls.json](./426493-the-bell-tolls.json) |
 | The Belligerence | 290051 | [290051-the-belligerence.json](./290051-the-belligerence.json) |
 | The BellKnight Series Act1: Naitoharuto no Maken | 398183 | [398183-the-bellknight-series-act1-naitoharuto-no-maken.json](./398183-the-bellknight-series-act1-naitoharuto-no-maken.json) |
@@ -8326,6 +8329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Christmas Cackler | 381744 | [381744-the-christmas-cackler.json](./381744-the-christmas-cackler.json) |
 | The Christmas Gifts | 105688 | [105688-the-christmas-gifts.json](./105688-the-christmas-gifts.json) |
 | The Christmas Pickle | 391279 | [391279-the-christmas-pickle.json](./391279-the-christmas-pickle.json) |
+| The Christmas Shift | 433658 | [433658-the-christmas-shift.json](./433658-the-christmas-shift.json) |
 | The Christmas Spirit: Golden Ticket | 187968 | [187968-the-christmas-spirit-golden-ticket.json](./187968-the-christmas-spirit-golden-ticket.json) |
 | The Christmas Spirit: Golden Ticket - Collector's Edition | 193062 | [193062-the-christmas-spirit-golden-ticket-collectors-edition.json](./193062-the-christmas-spirit-golden-ticket-collectors-edition.json) |
 | The Christmas Spirit: Grimm Tales | 139430 | [139430-the-christmas-spirit-grimm-tales.json](./139430-the-christmas-spirit-grimm-tales.json) |
@@ -12485,6 +12489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Hound of Shadow | 12147 | [12147-the-hound-of-shadow.json](./12147-the-hound-of-shadow.json) |
 | The Hour Has Come | 110951 | [110951-the-hour-has-come.json](./110951-the-hour-has-come.json) |
 | The Hour of the Rat | 129444 | [129444-the-hour-of-the-rat.json](./129444-the-hour-of-the-rat.json) |
+| The Hourglass King | 433641 | [433641-the-hourglass-king.json](./433641-the-hourglass-king.json) |
 | The House | 17440 | [17440-the-house.json](./17440-the-house.json) |
 | The House | 195921 | [195921-the-house.json](./195921-the-house.json) |
 | The House | 204651 | [204651-the-house.json](./204651-the-house.json) |
@@ -12931,6 +12936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Initiate 2: The First Interviews | 103611 | [103611-the-initiate-2-the-first-interviews.json](./103611-the-initiate-2-the-first-interviews.json) |
 | The Initiate: The First Interviews | 109555 | [109555-the-initiate-the-first-interviews.json](./109555-the-initiate-the-first-interviews.json) |
 | The Initiation | 345128 | [345128-the-initiation.json](./345128-the-initiation.json) |
+| The Initiation | 433689 | [433689-the-initiation.json](./433689-the-initiation.json) |
 | The Ink Tower | 421315 | [421315-the-ink-tower.json](./421315-the-ink-tower.json) |
 | The Inkspire | 416676 | [416676-the-inkspire.json](./416676-the-inkspire.json) |
 | The Inkwell | 425631 | [425631-the-inkwell.json](./425631-the-inkwell.json) |
@@ -26971,6 +26977,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tinny Strays | 409507 | [409507-tinny-strays.json](./409507-tinny-strays.json) |
 | Tino's Fruit Stand | 327254 | [327254-tinos-fruit-stand.json](./327254-tinos-fruit-stand.json) |
 | Tinsel & Timber | 430250 | [430250-tinsel-and-timber.json](./430250-tinsel-and-timber.json) |
+| Tinsel Gang: Spruce It Up! | 433741 | [433741-tinsel-gang-spruce-it-up.json](./433741-tinsel-gang-spruce-it-up.json) |
 | Tinselfly | 121312 | [121312-tinselfly.json](./121312-tinselfly.json) |
 | Tinseltown Dreams | 54193 | [54193-tinseltown-dreams.json](./54193-tinseltown-dreams.json) |
 | Tinseltown Tycoon | 157889 | [157889-tinseltown-tycoon.json](./157889-tinseltown-tycoon.json) |
@@ -27622,6 +27629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Titeuf: Mission Nadia | 75350 | [75350-titeuf-mission-nadia.json](./75350-titeuf-mission-nadia.json) |
 | Titeuf: Ze Gag Machine | 125558 | [125558-titeuf-ze-gag-machine.json](./125558-titeuf-ze-gag-machine.json) |
 | Tithe | 431652 | [431652-tithe.json](./431652-tithe.json) |
+| Tithe and Steel | 433673 | [433673-tithe-and-steel.json](./433673-tithe-and-steel.json) |
 | Titheborn | 426289 | [426289-titheborn.json](./426289-titheborn.json) |
 | Titi Drop | 356966 | [356966-titi-drop.json](./356966-titi-drop.json) |
 | Titjob Battle | 83363 | [83363-titjob-battle.json](./83363-titjob-battle.json) |
@@ -31640,6 +31648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Townsmen: A Kingdom Rebuilt | 115912 | [115912-townsmen-a-kingdom-rebuilt.json](./115912-townsmen-a-kingdom-rebuilt.json) |
 | Townsmen: A Kingdom Rebuilt - Complete Edition | 220919 | [220919-townsmen-a-kingdom-rebuilt-complete-edition.json](./220919-townsmen-a-kingdom-rebuilt-complete-edition.json) |
 | Townsmen: A Kingdom Rebuilt - The Seaside Empire | 155067 | [155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json](./155067-townsmen-a-kingdom-rebuilt-the-seaside-empire.json) |
+| Townspeople | 433692 | [433692-townspeople.json](./433692-townspeople.json) |
 | Townville, the Show | 132178 | [132178-townville-the-show.json](./132178-townville-the-show.json) |
 | Towny Bar | 325516 | [325516-towny-bar.json](./325516-towny-bar.json) |
 | TowOrbs | 413726 | [413726-toworbs.json](./413726-toworbs.json) |
@@ -35677,7 +35686,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tricky Test 2: Genius Brain? | 88863 | [88863-tricky-test-2-genius-brain.json](./88863-tricky-test-2-genius-brain.json) |
 | Tricky Test 2018 | 105794 | [105794-tricky-test-2018.json](./105794-tricky-test-2018.json) |
 | Tricky Thief | 240180 | [240180-tricky-thief.json](./240180-tricky-thief.json) |
+| Tricky Towers: Candy Bricks | 433738 | [433738-tricky-towers-candy-bricks.json](./433738-tricky-towers-candy-bricks.json) |
 | Tricky Towers: Galaxy Bricks | 403418 | [403418-tricky-towers-galaxy-bricks.json](./403418-tricky-towers-galaxy-bricks.json) |
+| Tricky Towers: Gem Bricks | 433715 | [433715-tricky-towers-gem-bricks.json](./433715-tricky-towers-gem-bricks.json) |
+| Tricky Towers: Holographic Bricks | 433740 | [433740-tricky-towers-holographic-bricks.json](./433740-tricky-towers-holographic-bricks.json) |
 | Tricky Towers: Indie Friends Pack | 227058 | [227058-tricky-towers-indie-friends-pack.json](./227058-tricky-towers-indie-friends-pack.json) |
 | Tricky Tracks | 229335 | [229335-tricky-tracks.json](./229335-tricky-tracks.json) |
 | Tricky Tracks 2010 | 249710 | [249710-tricky-tracks-2010.json](./249710-tricky-tracks-2010.json) |
