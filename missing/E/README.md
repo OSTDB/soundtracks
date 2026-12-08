@@ -3183,7 +3183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elohim Eternal: Exodus | 339741 | [339741-elohim-eternal-exodus.json](./339741-elohim-eternal-exodus.json) |
 | Elohim Eternal: Prologue | 209228 | [209228-elohim-eternal-prologue.json](./209228-elohim-eternal-prologue.json) |
 | Elohim Eternal: The Babel Code | 190358 | [190358-elohim-eternal-the-babel-code.json](./190358-elohim-eternal-the-babel-code.json) |
-| Elomental | 432147 | [432147-elomental.json](./432147-elomental.json) |
 | Elon | 193572 | [193572-elon.json](./193572-elon.json) |
 | Elon and Friends: Easter Pack | 340737 | [340737-elon-and-friends-easter-pack.json](./340737-elon-and-friends-easter-pack.json) |
 | Elon and the Divine Proof | 326066 | [326066-elon-and-the-divine-proof.json](./326066-elon-and-the-divine-proof.json) |
@@ -3271,6 +3270,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elven Dreams | 277835 | [277835-elven-dreams.json](./277835-elven-dreams.json) |
 | Elven Forest | 356610 | [356610-elven-forest.json](./356610-elven-forest.json) |
 | Elven Forest | 369767 | [369767-elven-forest.json](./369767-elven-forest.json) |
+| Elven Huntress: Sunveil | 432756 | [432756-elven-huntress-sunveil.json](./432756-elven-huntress-sunveil.json) |
 | Elven Legacy | 2028 | [2028-elven-legacy.json](./2028-elven-legacy.json) |
 | Elven Legacy Collection | 51764 | [51764-elven-legacy-collection.json](./51764-elven-legacy-collection.json) |
 | Elven Legacy: Magic | 10274 | [10274-elven-legacy-magic.json](./10274-elven-legacy-magic.json) |
@@ -5938,6 +5938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape From Amexs-137 | 289257 | [289257-escape-from-amexs-137.json](./289257-escape-from-amexs-137.json) |
 | Escape From Andromed | 112326 | [112326-escape-from-andromed.json](./112326-escape-from-andromed.json) |
 | Escape from Andromeda | 289733 | [289733-escape-from-andromeda.json](./289733-escape-from-andromeda.json) |
+| Escape from Aperture | 418745 | [418745-escape-from-aperture.json](./418745-escape-from-aperture.json) |
 | Escape from Arcturus | 280948 | [280948-escape-from-arcturus.json](./280948-escape-from-arcturus.json) |
 | Escape From Area 51 | 390439 | [390439-escape-from-area-51.json](./390439-escape-from-area-51.json) |
 | Escape from Area 99 | 284390 | [284390-escape-from-area-99.json](./284390-escape-from-area-99.json) |
@@ -9068,6 +9069,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exorcist: Reviewer of Minds | 308730 | [308730-exorcist-reviewer-of-minds.json](./308730-exorcist-reviewer-of-minds.json) |
 | Exorcist: Survival Horror | 366207 | [366207-exorcist-survival-horror.json](./366207-exorcist-survival-horror.json) |
 | Exorcizamuste | 258537 | [258537-exorcizamuste.json](./258537-exorcizamuste.json) |
+| Exorcize Me | 432747 | [432747-exorcize-me.json](./432747-exorcize-me.json) |
 | Exorder | 69440 | [69440-exorder.json](./69440-exorder.json) |
 | Exoria | 408199 | [408199-exoria.json](./408199-exoria.json) |
 | Exorkízein | 297828 | [297828-exorkizein.json](./297828-exorkizein.json) |
