@@ -8952,6 +8952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highborn: Chapter 2 | 168838 | [168838-highborn-chapter-2.json](./168838-highborn-chapter-2.json) |
 | Highborn: Chapter 3 | 168839 | [168839-highborn-chapter-3.json](./168839-highborn-chapter-3.json) |
 | Higher | 174060 | [174060-higher.json](./174060-higher.json) |
+| Higher Critters | 433656 | [433656-higher-critters.json](./433656-higher-critters.json) |
 | Higher Ground | 105077 | [105077-higher-ground.json](./105077-higher-ground.json) |
 | Higher or Lower: Spotify Edition | 378504 | [378504-higher-or-lower-spotify-edition.json](./378504-higher-or-lower-spotify-edition.json) |
 | Higher Than Mush | 371000 | [371000-higher-than-mush.json](./371000-higher-than-mush.json) |
@@ -12375,6 +12376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hot Tub Simulator | 165373 | [165373-hot-tub-simulator.json](./165373-hot-tub-simulator.json) |
 | Hot Vacation | 173835 | [173835-hot-vacation.json](./173835-hot-vacation.json) |
 | Hot View Ecchi Girls | 384885 | [384885-hot-view-ecchi-girls.json](./384885-hot-view-ecchi-girls.json) |
+| Hot War | 433675 | [433675-hot-war.json](./433675-hot-war.json) |
 | Hot Wave | 40780 | [40780-hot-wave.json](./40780-hot-wave.json) |
 | Hot Wax | 304749 | [304749-hot-wax.json](./304749-hot-wax.json) |
 | Hot Wax | 380688 | [380688-hot-wax.json](./380688-hot-wax.json) |
@@ -13604,6 +13606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Human Madness | 172954 | [172954-human-madness.json](./172954-human-madness.json) |
 | Human Milk Seller | 291467 | [291467-human-milk-seller.json](./291467-human-milk-seller.json) |
 | Human Multiplayer Game | 243558 | [243558-human-multiplayer-game.json](./243558-human-multiplayer-game.json) |
+| Human Observation Diary | 433691 | [433691-human-observation-diary.json](./433691-human-observation-diary.json) |
 | Human or Not | 212126 | [212126-human-or-not.json](./212126-human-or-not.json) |
 | Human or Not? | 251534 | [251534-human-or-not.json](./251534-human-or-not.json) |
 | Human or Virus | 142263 | [142263-human-or-virus.json](./142263-human-or-virus.json) |
