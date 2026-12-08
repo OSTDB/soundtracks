@@ -159,6 +159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Escalera | 290332 | [290332-la-escalera.json](./290332-la-escalera.json) |
 | La Espada Sagrada | 141821 | [141821-la-espada-sagrada.json](./141821-la-espada-sagrada.json) |
 | La Fabbrica Spaziale | 145977 | [145977-la-fabbrica-spaziale.json](./145977-la-fabbrica-spaziale.json) |
+| La Famiglia | 432743 | [432743-la-famiglia.json](./432743-la-famiglia.json) |
 | La Fattoria (Farm Slot) | 232278 | [232278-la-fattoria-farm-slot.json](./232278-la-fattoria-farm-slot.json) |
 | La femme qui ne supportait pas les ordinateurs | 138854 | [138854-la-femme-qui-ne-supportait-pas-les-ordinateurs.json](./138854-la-femme-qui-ne-supportait-pas-les-ordinateurs.json) |
 | La Foire aux Mystères 1 | 425330 | [425330-la-foire-aux-mysteres-1.json](./425330-la-foire-aux-mysteres-1.json) |
@@ -2055,7 +2056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laura of Reigetsu | 258940 | [258940-laura-of-reigetsu.json](./258940-laura-of-reigetsu.json) |
 | Laura's Happy Adventures | 66703 | [66703-lauras-happy-adventures.json](./66703-lauras-happy-adventures.json) |
 | Lauras Tierklinik | 163974 | [163974-lauras-tierklinik.json](./163974-lauras-tierklinik.json) |
-| Laureate | 431994 | [431994-laureate.json](./431994-laureate.json) |
 | Laurel & Hardy | 41115 | [41115-laurel-and-hardy.json](./41115-laurel-and-hardy.json) |
 | Laurel's Day | 393486 | [393486-laurels-day.json](./393486-laurels-day.json) |
 | Laureli: Blood-Dipped Manor | 382183 | [382183-laureli-blood-dipped-manor.json](./382183-laureli-blood-dipped-manor.json) |
@@ -2152,7 +2152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lawn Mowing Simulator VR | 284830 | [284830-lawn-mowing-simulator-vr.json](./284830-lawn-mowing-simulator-vr.json) |
 | Lawn Mowing Simulator: Ancient Britain | 196062 | [196062-lawn-mowing-simulator-ancient-britain.json](./196062-lawn-mowing-simulator-ancient-britain.json) |
 | Lawn Mowing Simulator: Dino Safari | 196154 | [196154-lawn-mowing-simulator-dino-safari.json](./196154-lawn-mowing-simulator-dino-safari.json) |
-| Lawn Mowing Simulator: Heritage Park | 432126 | [432126-lawn-mowing-simulator-heritage-park.json](./432126-lawn-mowing-simulator-heritage-park.json) |
 | Lawn Mowing Simulator: Landmark Edition | 201779 | [201779-lawn-mowing-simulator-landmark-edition.json](./201779-lawn-mowing-simulator-landmark-edition.json) |
 | Lawn of Time: Unicorn Snow | 228676 | [228676-lawn-of-time-unicorn-snow.json](./228676-lawn-of-time-unicorn-snow.json) |
 | Lawn Order | 413028 | [413028-lawn-order.json](./413028-lawn-order.json) |
@@ -2932,7 +2931,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy of Orsinium | 393944 | [393944-legacy-of-orsinium.json](./393944-legacy-of-orsinium.json) |
 | Legacy of Pandora | 365970 | [365970-legacy-of-pandora.json](./365970-legacy-of-pandora.json) |
 | Legacy of Rust | 313118 | [313118-legacy-of-rust.json](./313118-legacy-of-rust.json) |
-| Legacy of Sail | 431945 | [431945-legacy-of-sail.json](./431945-legacy-of-sail.json) |
 | Legacy of Shadows | 376372 | [376372-legacy-of-shadows.json](./376372-legacy-of-shadows.json) |
 | Legacy of Shnaus: Horror Room Escape | 386196 | [386196-legacy-of-shnaus-horror-room-escape.json](./386196-legacy-of-shnaus-horror-room-escape.json) |
 | Legacy of Sin: Blood Oath | 199527 | [199527-legacy-of-sin-blood-oath.json](./199527-legacy-of-sin-blood-oath.json) |
@@ -4235,7 +4233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let Me In | 342726 | [342726-let-me-in.json](./342726-let-me-in.json) |
 | Let Me In | 379885 | [379885-let-me-in.json](./379885-let-me-in.json) |
 | Let Me Inside | 376486 | [376486-let-me-inside.json](./376486-let-me-inside.json) |
-| Let Me Inside!!! | 431890 | [431890-let-me-inside.json](./431890-let-me-inside.json) |
 | Let Me Leave Corona Zone | 218310 | [218310-let-me-leave-corona-zone.json](./218310-let-me-leave-corona-zone.json) |
 | Let Me Out | 156017 | [156017-let-me-out.json](./156017-let-me-out.json) |
 | Let Me Out | 215644 | [215644-let-me-out.json](./215644-let-me-out.json) |
@@ -5073,7 +5070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Library of Souls | 183568 | [183568-library-of-souls.json](./183568-library-of-souls.json) |
 | Libre TrainSim | 184426 | [184426-libre-trainsim.json](./184426-libre-trainsim.json) |
 | LibreCars | 28479 | [28479-librecars.json](./28479-librecars.json) |
-| LibreCorsa | 432119 | [432119-librecorsa.json](./432119-librecorsa.json) |
 | LibreQuake | 383788 | [383788-librequake.json](./383788-librequake.json) |
 | Librerama | 176992 | [176992-librerama.json](./176992-librerama.json) |
 | Libretta | 56129 | [56129-libretta.json](./56129-libretta.json) |
@@ -6696,6 +6692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Literally Just Pixels On A Screen | 340922 | [340922-literally-just-pixels-on-a-screen.json](./340922-literally-just-pixels-on-a-screen.json) |
 | LitGirls: Bookbound Dungeons | 421002 | [421002-litgirls-bookbound-dungeons.json](./421002-litgirls-bookbound-dungeons.json) |
 | Litguy Adventure | 213390 | [213390-litguy-adventure.json](./213390-litguy-adventure.json) |
+| Lith | 432691 | [432691-lith.json](./432691-lith.json) |
 | Litha and the Sunhouse | 220394 | [220394-litha-and-the-sunhouse.json](./220394-litha-and-the-sunhouse.json) |
 | Lithium | 199414 | [199414-lithium.json](./199414-lithium.json) |
 | Lithium | 369813 | [369813-lithium.json](./369813-lithium.json) |
@@ -8053,7 +8050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Logiart Grimoire: Emil's Magic Training, Part 5 | 357390 | [357390-logiart-grimoire-emils-magic-training-part-5.json](./357390-logiart-grimoire-emils-magic-training-part-5.json) |
 | Logic | 264784 | [264784-logic.json](./264784-logic.json) |
 | Logic and Candy | 236125 | [236125-logic-and-candy.json](./236125-logic-and-candy.json) |
-| Logic Arrows | 431965 | [431965-logic-arrows.json](./431965-logic-arrows.json) |
 | Logic Bombs | 353412 | [353412-logic-bombs.json](./353412-logic-bombs.json) |
 | Logic Car | 154257 | [154257-logic-car.json](./154257-logic-car.json) |
 | Logic Circuit: Marble Puzzle | 210854 | [210854-logic-circuit-marble-puzzle.json](./210854-logic-circuit-marble-puzzle.json) |
@@ -8903,7 +8899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord of Arcana | 21736 | [21736-lord-of-arcana.json](./21736-lord-of-arcana.json) |
 | Lord of Bones | 236265 | [236265-lord-of-bones.json](./236265-lord-of-bones.json) |
 | Lord of Chaos | 232212 | [232212-lord-of-chaos.json](./232212-lord-of-chaos.json) |
-| Lord of Chaos | 431900 | [431900-lord-of-chaos.json](./431900-lord-of-chaos.json) |
 | Lord of Darkness | 42586 | [42586-lord-of-darkness.json](./42586-lord-of-darkness.json) |
 | Lord of Darkness: Aftermath | 279014 | [279014-lord-of-darkness-aftermath.json](./279014-lord-of-darkness-aftermath.json) |
 | Lord of Darkness: Prologue | 203845 | [203845-lord-of-darkness-prologue.json](./203845-lord-of-darkness-prologue.json) |
@@ -9069,6 +9064,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lorenzo il Magnifico | 117174 | [117174-lorenzo-il-magnifico.json](./117174-lorenzo-il-magnifico.json) |
 | Lorenzo PC Adventure DX Director's Cut Ultimate New Funky Mode Edition | 377868 | [377868-lorenzo-pc-adventure-dx-directors-cut-ultimate-new-funky-mode-edition.json](./377868-lorenzo-pc-adventure-dx-directors-cut-ultimate-new-funky-mode-edition.json) |
 | Lorenzo the Runner | 274040 | [274040-lorenzo-the-runner.json](./274040-lorenzo-the-runner.json) |
+| Loreon | 432742 | [432742-loreon.json](./432742-loreon.json) |
 | Lorera | 135769 | [135769-lorera.json](./135769-lorera.json) |
 | Lorerim | 383387 | [383387-lorerim.json](./383387-lorerim.json) |
 | Lorethem | 201557 | [201557-lorethem.json](./201557-lorethem.json) |
@@ -10825,6 +10821,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lucky Luna | 204452 | [204452-lucky-luna.json](./204452-lucky-luna.json) |
 | Lucky Mayor | 275360 | [275360-lucky-mayor.json](./275360-lucky-mayor.json) |
 | Lucky Me | 188776 | [188776-lucky-me.json](./188776-lucky-me.json) |
+| Lucky Me | 432724 | [432724-lucky-me.json](./432724-lucky-me.json) |
 | Lucky Me Lucky You | 123996 | [123996-lucky-me-lucky-you.json](./123996-lucky-me-lucky-you.json) |
 | Lucky Morolian | 259827 | [259827-lucky-morolian.json](./259827-lucky-morolian.json) |
 | Lucky Newt | 426806 | [426806-lucky-newt.json](./426806-lucky-newt.json) |
@@ -11501,7 +11498,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunch-Out 3: Waste Disposal 20XX | 371531 | [371531-lunch-out-3-waste-disposal-20xx.json](./371531-lunch-out-3-waste-disposal-20xx.json) |
 | Lunchbreak Tactics | 370349 | [370349-lunchbreak-tactics.json](./370349-lunchbreak-tactics.json) |
 | Lunchtime at Lilly's | 229266 | [229266-lunchtime-at-lillys.json](./229266-lunchtime-at-lillys.json) |
-| Lunchtime Cozy Create and Cooking | 431905 | [431905-lunchtime-cozy-create-and-cooking.json](./431905-lunchtime-cozy-create-and-cooking.json) |
 | Lunchtime of the Damned | 70838 | [70838-lunchtime-of-the-damned.json](./70838-lunchtime-of-the-damned.json) |
 | Lunchy | 320401 | [320401-lunchy.json](./320401-lunchy.json) |
 | Lunebug | 361916 | [361916-lunebug.json](./361916-lunebug.json) |
