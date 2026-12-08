@@ -2165,7 +2165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Drivin' | 217740 | [217740-hard-drivin.json](./217740-hard-drivin.json) |
 | Hard Drivin' | 308121 | [308121-hard-drivin.json](./308121-hard-drivin.json) |
 | Hard Drivin' II: Drive Harder | 12135 | [12135-hard-drivin-ii-drive-harder.json](./12135-hard-drivin-ii-drive-harder.json) |
-| Hard Drivin's Airborne | 431547 | [431547-hard-drivins-airborne.json](./431547-hard-drivins-airborne.json) |
 | Hard Dunk | 40350 | [40350-hard-dunk.json](./40350-hard-dunk.json) |
 | Hard Edge: War Zone | 399313 | [399313-hard-edge-war-zone.json](./399313-hard-edge-war-zone.json) |
 | Hard Era: The Fantasy Defence | 55572 | [55572-hard-era-the-fantasy-defence.json](./55572-hard-era-the-fantasy-defence.json) |
@@ -3361,7 +3360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Have Fun Together | 259605 | [259605-have-fun-together.json](./259605-have-fun-together.json) |
 | Have Fun Together | 259671 | [259671-have-fun-together.json](./259671-have-fun-together.json) |
 | Have It Coming | 391331 | [391331-have-it-coming.json](./391331-have-it-coming.json) |
-| Have Mercy on Me | 431441 | [431441-have-mercy-on-me.json](./431441-have-mercy-on-me.json) |
 | Have Relations With... Maho to Kataho | 97545 | [97545-have-relations-with-maho-to-kataho.json](./97545-have-relations-with-maho-to-kataho.json) |
 | Have You Ever? - Harry Potter Edition | 98832 | [98832-have-you-ever-harry-potter-edition.json](./98832-have-you-ever-harry-potter-edition.json) |
 | Have You Heard | 299263 | [299263-have-you-heard.json](./299263-have-you-heard.json) |
@@ -10549,7 +10547,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hololive Holo's Hanafuda | 339960 | [339960-hololive-holos-hanafuda.json](./339960-hololive-holos-hanafuda.json) |
 | Hololive Horror | 210581 | [210581-hololive-horror.json](./210581-hololive-horror.json) |
 | Hololive Isekai | 182106 | [182106-hololive-isekai.json](./182106-hololive-isekai.json) |
-| Hololive Mahjong: Holo-jong | 431511 | [431511-hololive-mahjong-holo-jong.json](./431511-hololive-mahjong-holo-jong.json) |
 | Hololive Treasure Mountain | 311821 | [311821-hololive-treasure-mountain.json](./311821-hololive-treasure-mountain.json) |
 | Hololive Treasure Mountain MegaPack | 346007 | [346007-hololive-treasure-mountain-megapack.json](./346007-hololive-treasure-mountain-megapack.json) |
 | Hololore: Amethyst | 266868 | [266868-hololore-amethyst.json](./266868-hololore-amethyst.json) |
@@ -10931,7 +10928,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homestuck: Aspect Clash | 419430 | [419430-homestuck-aspect-clash.json](./419430-homestuck-aspect-clash.json) |
 | Homestuck: Strife Project | 392326 | [392326-homestuck-strife-project.json](./392326-homestuck-strife-project.json) |
 | Hometopia | 205732 | [205732-hometopia.json](./205732-hometopia.json) |
-| Hometown | 431456 | [431456-hometown.json](./431456-hometown.json) |
 | Hometown Farm | 208191 | [208191-hometown-farm.json](./208191-hometown-farm.json) |
 | Hometown Hero | 212015 | [212015-hometown-hero.json](./212015-hometown-hero.json) |
 | Hometown Poker Hero | 54085 | [54085-hometown-poker-hero.json](./54085-hometown-poker-hero.json) |
@@ -12869,7 +12865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Evil | 76477 | [76477-house-of-evil.json](./76477-house-of-evil.json) |
 | House of Fate | 184441 | [184441-house-of-fate.json](./184441-house-of-fate.json) |
 | House of Fear | 133178 | [133178-house-of-fear.json](./133178-house-of-fear.json) |
-| House of Fear | 431523 | [431523-house-of-fear.json](./431523-house-of-fear.json) |
 | House of Fear: Cursed Souls | 228686 | [228686-house-of-fear-cursed-souls.json](./228686-house-of-fear-cursed-souls.json) |
 | House of Fun | 311943 | [311943-house-of-fun.json](./311943-house-of-fun.json) |
 | House of Ghosts | 227061 | [227061-house-of-ghosts.json](./227061-house-of-ghosts.json) |
