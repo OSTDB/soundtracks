@@ -3667,7 +3667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weft | 433176 | [433176-weft.json](./433176-weft.json) |
 | Wega & The Lost Media | 358293 | [358293-wega-and-the-lost-media.json](./358293-wega-and-the-lost-media.json) |
 | Wega: Lost in the Outer Reaches | 213406 | [213406-wega-lost-in-the-outer-reaches.json](./213406-wega-lost-in-the-outer-reaches.json) |
-| Wega's Challenge 64 | 431786 | [431786-wegas-challenge-64.json](./431786-wegas-challenge-64.json) |
 | Weggye's Adventures | 240785 | [240785-weggyes-adventures.json](./240785-weggyes-adventures.json) |
 | Wegi | 324638 | [324638-wegi.json](./324638-wegi.json) |
 | WEGO World War II: Overlord | 412244 | [412244-wego-world-war-ii-overlord.json](./412244-wego-world-war-ii-overlord.json) |
@@ -4663,7 +4662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | When A Mimosa Blooms | 98021 | [98021-when-a-mimosa-blooms.json](./98021-when-a-mimosa-blooms.json) |
 | When Aster Falls | 177899 | [177899-when-aster-falls.json](./177899-when-aster-falls.json) |
 | When Bricks Fly | 224534 | [224534-when-bricks-fly.json](./224534-when-bricks-fly.json) |
-| When Chests Rain Tons of Loot | 431828 | [431828-when-chests-rain-tons-of-loot.json](./431828-when-chests-rain-tons-of-loot.json) |
 | When Clones Attack! | 69945 | [69945-when-clones-attack.json](./69945-when-clones-attack.json) |
 | When Day Breaks | 216346 | [216346-when-day-breaks.json](./216346-when-day-breaks.json) |
 | When DEI Won the World | 430251 | [430251-when-dei-won-the-world.json](./430251-when-dei-won-the-world.json) |
@@ -5439,7 +5437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Wolf: Darkside Chronicles | 243483 | [243483-white-wolf-darkside-chronicles.json](./243483-white-wolf-darkside-chronicles.json) |
 | White Wolf: Treasure Hunter | 243612 | [243612-white-wolf-treasure-hunter.json](./243612-white-wolf-treasure-hunter.json) |
 | White Wolf: Treasure Hunter 2 | 273382 | [273382-white-wolf-treasure-hunter-2.json](./273382-white-wolf-treasure-hunter-2.json) |
-| White World's Color Palette | 431755 | [431755-white-worlds-color-palette.json](./431755-white-worlds-color-palette.json) |
 | White-Hot Puyolympic! | 253721 | [253721-white-hot-puyolympic.json](./253721-white-hot-puyolympic.json) |
 | White-Hot! Puyolympic! in Bazaru | 253722 | [253722-white-hot-puyolympic-in-bazaru.json](./253722-white-hot-puyolympic-in-bazaru.json) |
 | White-Water Domo | 68060 | [68060-white-water-domo.json](./68060-white-water-domo.json) |
@@ -8168,7 +8165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolfgirls in Love | 145731 | [145731-wolfgirls-in-love.json](./145731-wolfgirls-in-love.json) |
 | Wolfgun | 180777 | [180777-wolfgun.json](./180777-wolfgun.json) |
 | Wolfhound | 305000 | [305000-wolfhound.json](./305000-wolfhound.json) |
-| Wolfhound Strike: Battle for Europe | 431770 | [431770-wolfhound-strike-battle-for-europe.json](./431770-wolfhound-strike-battle-for-europe.json) |
 | Wolfhound: The Last of the Grey Dogs | 250522 | [250522-wolfhound-the-last-of-the-grey-dogs.json](./250522-wolfhound-the-last-of-the-grey-dogs.json) |
 | Wolfhound: The Way of the Warrior | 250521 | [250521-wolfhound-the-way-of-the-warrior.json](./250521-wolfhound-the-way-of-the-warrior.json) |
 | Wolfie's Break Out | 161535 | [161535-wolfies-break-out.json](./161535-wolfies-break-out.json) |
