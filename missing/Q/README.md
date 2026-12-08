@@ -131,7 +131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qīngmèng Tán: Wèng zhī Piān | 128987 | [128987-qingmeng-tan-weng-zhi-pian.json](./128987-qingmeng-tan-weng-zhi-pian.json) |
 | Qīngniǎo no Xūxiàng | 331944 | [331944-qingniao-no-xuxiang.json](./331944-qingniao-no-xuxiang.json) |
 | Qingping Bookstore | 208231 | [208231-qingping-bookstore.json](./208231-qingping-bookstore.json) |
-| Qíngrén Lèi | 431935 | [431935-qingren-lei.json](./431935-qingren-lei.json) |
 | Qīngwā Tiào Mónǐqì | 114530 | [114530-qingwa-tiao-moniqi.json](./114530-qingwa-tiao-moniqi.json) |
 | Qinoto | 96130 | [96130-qinoto.json](./96130-qinoto.json) |
 | Qipa World-Hello Big Adventure | 111893 | [111893-qipa-world-hello-big-adventure.json](./111893-qipa-world-hello-big-adventure.json) |
@@ -556,7 +555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Rush Champions | 17726 | [17726-quantum-rush-champions.json](./17726-quantum-rush-champions.json) |
 | Quantum Rush Champions: Jump Start Tournament | 172121 | [172121-quantum-rush-champions-jump-start-tournament.json](./172121-quantum-rush-champions-jump-start-tournament.json) |
 | Quantum Rush Online | 212717 | [212717-quantum-rush-online.json](./212717-quantum-rush-online.json) |
-| Quantum Seed | 432067 | [432067-quantum-seed.json](./432067-quantum-seed.json) |
 | Quantum Siege | 54725 | [54725-quantum-siege.json](./54725-quantum-siege.json) |
 | Quantum Sleeper | 318358 | [318358-quantum-sleeper.json](./318358-quantum-sleeper.json) |
 | Quantum Soteriology | 333900 | [333900-quantum-soteriology.json](./333900-quantum-soteriology.json) |
@@ -1116,7 +1114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quick-Change | 176953 | [176953-quick-change.json](./176953-quick-change.json) |
 | Quick, Draw! | 205795 | [205795-quick-draw.json](./205795-quick-draw.json) |
 | Quick, Quack! | 335552 | [335552-quick-quack.json](./335552-quick-quack.json) |
-| Quick! Get Dressed Up! | 431888 | [431888-quick-get-dressed-up.json](./431888-quick-get-dressed-up.json) |
 | Quick! Mom's Home! | 107013 | [107013-quick-moms-home.json](./107013-quick-moms-home.json) |
 | Quick! Save the world | 381623 | [381623-quick-save-the-world.json](./381623-quick-save-the-world.json) |
 | QuickBite Express | 314200 | [314200-quickbite-express.json](./314200-quickbite-express.json) |
@@ -1175,7 +1172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet is the Eyes | 279263 | [279263-quiet-is-the-eyes.json](./279263-quiet-is-the-eyes.json) |
 | Quiet Manor | 229906 | [229906-quiet-manor.json](./229906-quiet-manor.json) |
 | Quiet Maple | 184992 | [184992-quiet-maple.json](./184992-quiet-maple.json) |
-| Quiet Move | 432134 | [432134-quiet-move.json](./432134-quiet-move.json) |
 | Quiet on Set | 266300 | [266300-quiet-on-set.json](./266300-quiet-on-set.json) |
 | Quiet Rehabilitation | 281411 | [281411-quiet-rehabilitation.json](./281411-quiet-rehabilitation.json) |
 | Quiet Sleep | 117250 | [117250-quiet-sleep.json](./117250-quiet-sleep.json) |
