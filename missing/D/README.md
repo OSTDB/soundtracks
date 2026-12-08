@@ -4253,7 +4253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Land VR | 118911 | [118911-dead-land-vr.json](./118911-dead-land-vr.json) |
 | Dead Land: Polygon VR | 324028 | [324028-dead-land-polygon-vr.json](./324028-dead-land-polygon-vr.json) |
 | Dead Lasso: Temple Of Shadows | 398423 | [398423-dead-lasso-temple-of-shadows.json](./398423-dead-lasso-temple-of-shadows.json) |
-| Dead Last | 431450 | [431450-dead-last.json](./431450-dead-last.json) |
 | Dead Letter Dept. | 157024 | [157024-dead-letter-dept.json](./157024-dead-letter-dept.json) |
 | Dead Letters | 276358 | [276358-dead-letters.json](./276358-dead-letters.json) |
 | Dead Like Ants | 216240 | [216240-dead-like-ants.json](./216240-dead-like-ants.json) |
@@ -9182,7 +9181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Detonator | 263477 | [263477-detonator.json](./263477-detonator.json) |
 | Detonator | 92369 | [92369-detonator.json](./92369-detonator.json) |
 | Detonator Orgun | 46693 | [46693-detonator-orgun.json](./46693-detonator-orgun.json) |
-| Detonumber! | 431471 | [431471-detonumber.json](./431471-detonumber.json) |
 | Detour | 372079 | [372079-detour.json](./372079-detour.json) |
 | Detour Bus | 155823 | [155823-detour-bus.json](./155823-detour-bus.json) |
 | Detourist | 278744 | [278744-detourist.json](./278744-detourist.json) |
@@ -18154,7 +18152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draw to Collect: Sorting Line | 231965 | [231965-draw-to-collect-sorting-line.json](./231965-draw-to-collect-sorting-line.json) |
 | Draw to Smash: Logic Puzzle | 372148 | [372148-draw-to-smash-logic-puzzle.json](./372148-draw-to-smash-logic-puzzle.json) |
 | Draw Two Save: Save the man | 197363 | [197363-draw-two-save-save-the-man.json](./197363-draw-two-save-save-the-man.json) |
-| Draw Until Dead | 431524 | [431524-draw-until-dead.json](./431524-draw-until-dead.json) |
 | Draw Wario | 328684 | [328684-draw-wario.json](./328684-draw-wario.json) |
 | Draw World | 346538 | [346538-draw-world.json](./346538-draw-world.json) |
 | Draw Your Game | 52068 | [52068-draw-your-game.json](./52068-draw-your-game.json) |
