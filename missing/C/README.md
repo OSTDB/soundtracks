@@ -13459,7 +13459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin-Op Kingdom | 98766 | [98766-coin-op-kingdom.json](./98766-coin-op-kingdom.json) |
 | Coin-Op Vice | 289816 | [289816-coin-op-vice.json](./289816-coin-op-vice.json) |
 | Coin$ Pusher Ltd | 408089 | [408089-coin-pusher-ltd.json](./408089-coin-pusher-ltd.json) |
-| Coination | 432150 | [432150-coination.json](./432150-coination.json) |
 | CoinBlock Clicker | 274904 | [274904-coinblock-clicker.json](./274904-coinblock-clicker.json) |
 | Coinbox Hero | 294224 | [294224-coinbox-hero.json](./294224-coinbox-hero.json) |
 | Coincidences? | 373043 | [373043-coincidences.json](./373043-coincidences.json) |
@@ -14984,7 +14983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command & Conquer: Tiberian Sun - Platinum Edition | 403338 | [403338-command-and-conquer-tiberian-sun-platinum-edition.json](./403338-command-and-conquer-tiberian-sun-platinum-edition.json) |
 | Command & Conquer: Tiberium Alliances | 23545 | [23545-command-and-conquer-tiberium-alliances.json](./23545-command-and-conquer-tiberium-alliances.json) |
 | Command & Control 3 | 150976 | [150976-command-and-control-3.json](./150976-command-and-control-3.json) |
-| Command 2120 | 432143 | [432143-command-2120.json](./432143-command-2120.json) |
 | Command Adventures: Starship | 11678 | [11678-command-adventures-starship.json](./11678-command-adventures-starship.json) |
 | Command and Conquer Map Pack | 273143 | [273143-command-and-conquer-map-pack.json](./273143-command-and-conquer-map-pack.json) |
 | Command and Destroy | 47887 | [47887-command-and-destroy.json](./47887-command-and-destroy.json) |
