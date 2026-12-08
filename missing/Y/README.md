@@ -473,6 +473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YAYS: Your Adventure Your Story | 295719 | [295719-yays-your-adventure-your-story.json](./295719-yays-your-adventure-your-story.json) |
 | Yaysuu's X-Treme Adventure | 316697 | [316697-yaysuus-x-treme-adventure.json](./316697-yaysuus-x-treme-adventure.json) |
 | Yaz | 263145 | [263145-yaz.json](./263145-yaz.json) |
+| Yazan: Lost Child | 432739 | [432739-yazan-lost-child.json](./432739-yazan-lost-child.json) |
 | Yazuke: Destroy The Halloween | 430160 | [430160-yazuke-destroy-the-halloween.json](./430160-yazuke-destroy-the-halloween.json) |
 | Yazz | 184794 | [184794-yazz.json](./184794-yazz.json) |
 | Yazzie | 141112 | [141112-yazzie.json](./141112-yazzie.json) |
@@ -695,7 +696,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yggdrasil Defenders | 358279 | [358279-yggdrasil-defenders.json](./358279-yggdrasil-defenders.json) |
 | Yggdrasil Jigsaw Puzzle | 116825 | [116825-yggdrasil-jigsaw-puzzle.json](./116825-yggdrasil-jigsaw-puzzle.json) |
 | Yggdrasill | 251851 | [251851-yggdrasill.json](./251851-yggdrasill.json) |
-| YGO Duel Origins | 431934 | [431934-ygo-duel-origins.json](./431934-ygo-duel-origins.json) |
 | YGO Omega | 139411 | [139411-ygo-omega.json](./139411-ygo-omega.json) |
 | Yī Jiàn Zhǎn Xiān | 165724 | [165724-yi-jian-zhan-xian.json](./165724-yi-jian-zhan-xian.json) |
 | Yī Rén zhī Xià zhī Xún Qì Mízōng | 431266 | [431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json](./431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json) |
