@@ -3735,7 +3735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emote Farming Simulator | 173082 | [173082-emote-farming-simulator.json](./173082-emote-farming-simulator.json) |
 | Emote Guesser | 252732 | [252732-emote-guesser.json](./252732-emote-guesser.json) |
 | Emote Search | 217706 | [217706-emote-search.json](./217706-emote-search.json) |
-| Emote Slots Deluxe | 431519 | [431519-emote-slots-deluxe.json](./431519-emote-slots-deluxe.json) |
 | EmoteGuesser | 232687 | [232687-emoteguesser.json](./232687-emoteguesser.json) |
 | Emoticon Defense | 409873 | [409873-emoticon-defense.json](./409873-emoticon-defense.json) |
 | Emoticon Swirl | 209205 | [209205-emoticon-swirl.json](./209205-emoticon-swirl.json) |
@@ -7168,7 +7167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternity Guards | 148488 | [148488-eternity-guards.json](./148488-eternity-guards.json) |
 | Eternity Inn | 170343 | [170343-eternity-inn.json](./170343-eternity-inn.json) |
 | Eternity Legends | 119109 | [119109-eternity-legends.json](./119109-eternity-legends.json) |
-| Eternity Lost: Mystery of Aurum | 431572 | [431572-eternity-lost-mystery-of-aurum.json](./431572-eternity-lost-mystery-of-aurum.json) |
 | Eternity Lost: Mystery of Aurum - Collector's Edition | 416770 | [416770-eternity-lost-mystery-of-aurum-collectors-edition.json](./416770-eternity-lost-mystery-of-aurum-collectors-edition.json) |
 | Eternity Protectors | 157373 | [157373-eternity-protectors.json](./157373-eternity-protectors.json) |
 | Eternity Warriors | 38502 | [38502-eternity-warriors.json](./38502-eternity-warriors.json) |
