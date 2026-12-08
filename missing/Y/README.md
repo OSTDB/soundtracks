@@ -1373,7 +1373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Must Die | 220166 | [220166-you-must-die.json](./220166-you-must-die.json) |
 | You Must Escape | 343870 | [343870-you-must-escape.json](./343870-you-must-escape.json) |
 | You Must Escape 2 | 71197 | [71197-you-must-escape-2.json](./71197-you-must-escape-2.json) |
-| You Must Evolve It! Incremental | 431460 | [431460-you-must-evolve-it-incremental.json](./431460-you-must-evolve-it-incremental.json) |
 | You Must Mop | 318342 | [318342-you-must-mop.json](./318342-you-must-mop.json) |
 | You Must Remember | 412660 | [412660-you-must-remember.json](./412660-you-must-remember.json) |
 | You Must Retry | 312508 | [312508-you-must-retry.json](./312508-you-must-retry.json) |
