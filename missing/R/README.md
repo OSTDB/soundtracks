@@ -8648,6 +8648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rigs: Mechanized Combat League | 11253 | [11253-rigs-mechanized-combat-league.json](./11253-rigs-mechanized-combat-league.json) |
 | Riichi Advanced | 335766 | [335766-riichi-advanced.json](./335766-riichi-advanced.json) |
 | Riichi Mahjong | 403729 | [403729-riichi-mahjong.json](./403729-riichi-mahjong.json) |
+| Riichi Plaza | 433459 | [433459-riichi-plaza.json](./433459-riichi-plaza.json) |
 | RIIIP | 394922 | [394922-riiip.json](./394922-riiip.json) |
 | RiiMajor | 294771 | [294771-riimajor.json](./294771-riimajor.json) |
 | RIIP | 394445 | [394445-riip.json](./394445-riip.json) |
