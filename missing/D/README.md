@@ -2232,6 +2232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Stone: The Lightseeker | 157854 | [157854-dark-stone-the-lightseeker.json](./157854-dark-stone-the-lightseeker.json) |
 | Dark Stones: Card Battle RPG | 422944 | [422944-dark-stones-card-battle-rpg.json](./422944-dark-stones-card-battle-rpg.json) |
 | Dark Stories | 311685 | [311685-dark-stories.json](./311685-dark-stories.json) |
+| Dark Stories: The Workshop | 433672 | [433672-dark-stories-the-workshop.json](./433672-dark-stories-the-workshop.json) |
 | Dark Storm | 61490 | [61490-dark-storm.json](./61490-dark-storm.json) |
 | Dark Storm Ascension | 54585 | [54585-dark-storm-ascension.json](./54585-dark-storm-ascension.json) |
 | Dark Stream | 406849 | [406849-dark-stream.json](./406849-dark-stream.json) |
@@ -6909,6 +6910,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dekoboko Densetsu: Hashiru Wagamanma | 145674 | [145674-dekoboko-densetsu-hashiru-wagamanma.json](./145674-dekoboko-densetsu-hashiru-wagamanma.json) |
 | Dekonstrukt | 148132 | [148132-dekonstrukt.json](./148132-dekonstrukt.json) |
 | Dekorating Blues | 73332 | [73332-dekorating-blues.json](./73332-dekorating-blues.json) |
+| Delalo | 433681 | [433681-delalo.json](./433681-delalo.json) |
 | Delares | 154383 | [154383-delares.json](./154383-delares.json) |
 | Delator | 273503 | [273503-delator.json](./273503-delator.json) |
 | Delaware St. John: Volume 1 - The Curse of Midnight Manor | 73970 | [73970-delaware-st-john-volume-1-the-curse-of-midnight-manor.json](./73970-delaware-st-john-volume-1-the-curse-of-midnight-manor.json) |
@@ -8489,6 +8491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Dungeons Goatperson | 124916 | [124916-desktop-dungeons-goatperson.json](./124916-desktop-dungeons-goatperson.json) |
 | Desktop Dungeons: Enhanced Edition | 51752 | [51752-desktop-dungeons-enhanced-edition.json](./51752-desktop-dungeons-enhanced-edition.json) |
 | Desktop Dungeons: Rewind | 213510 | [213510-desktop-dungeons-rewind.json](./213510-desktop-dungeons-rewind.json) |
+| Desktop Elf: Raising Story | 433708 | [433708-desktop-elf-raising-story.json](./433708-desktop-elf-raising-story.json) |
 | Desktop Explorer | 275251 | [275251-desktop-explorer.json](./275251-desktop-explorer.json) |
 | Desktop Factory | 426790 | [426790-desktop-factory.json](./426790-desktop-factory.json) |
 | Desktop Farm | 150447 | [150447-desktop-farm.json](./150447-desktop-farm.json) |
@@ -9782,6 +9785,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dialoop | 361796 | [361796-dialoop.json](./361796-dialoop.json) |
 | Dialshift | 417466 | [417466-dialshift.json](./417466-dialshift.json) |
 | Dialtown: Phone Dating Sim | 117243 | [117243-dialtown-phone-dating-sim.json](./117243-dialtown-phone-dating-sim.json) |
+| Dialtown: Roger's Route DLC | 433704 | [433704-dialtown-rogers-route-dlc.json](./433704-dialtown-rogers-route-dlc.json) |
 | Diam's | 280869 | [280869-diams.json](./280869-diams.json) |
 | Diamaze | 93311 | [93311-diamaze.json](./93311-diamaze.json) |
 | Diamic Days | 413854 | [413854-diamic-days.json](./413854-diamic-days.json) |
@@ -16134,6 +16138,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DoubleShake | 142481 | [142481-doubleshake.json](./142481-doubleshake.json) |
 | DoubleTake | 69470 | [69470-doubletake.json](./69470-doubletake.json) |
 | DoubleTheSnake | 50278 | [50278-doublethesnake.json](./50278-doublethesnake.json) |
+| Doubloon | 433702 | [433702-doubloon.json](./433702-doubloon.json) |
 | Doubloon Trouble | 421802 | [421802-doubloon-trouble.json](./421802-doubloon-trouble.json) |
 | Doubt: Anata wa Dark na Uso ga Suki? | 240528 | [240528-doubt-anata-wa-dark-na-uso-ga-suki.json](./240528-doubt-anata-wa-dark-na-uso-ga-suki.json) |
 | Doubt: Moteru Otoko wa Konkatsu Appli ni Uso to Hisomu | 240529 | [240529-doubt-moteru-otoko-wa-konkatsu-appli-ni-uso-to-hisomu.json](./240529-doubt-moteru-otoko-wa-konkatsu-appli-ni-uso-to-hisomu.json) |
@@ -18139,6 +18144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draw of Destiny | 391971 | [391971-draw-of-destiny.json](./391971-draw-of-destiny.json) |
 | Draw Physics Line | 291379 | [291379-draw-physics-line.json](./291379-draw-physics-line.json) |
 | Draw Puzzle | 46479 | [46479-draw-puzzle.json](./46479-draw-puzzle.json) |
+| Draw Race | 433562 | [433562-draw-race.json](./433562-draw-race.json) |
 | Draw Race 2: Racing Evolved | 65859 | [65859-draw-race-2-racing-evolved.json](./65859-draw-race-2-racing-evolved.json) |
 | Draw Rider 2 | 29573 | [29573-draw-rider-2.json](./29573-draw-rider-2.json) |
 | Draw Rider 2 Plus | 197236 | [197236-draw-rider-2-plus.json](./197236-draw-rider-2-plus.json) |
@@ -21298,6 +21304,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Shooter V1.1 | 106931 | [106931-dungeon-shooter-v1-1.json](./106931-dungeon-shooter-v1-1.json) |
 | Dungeon Shooter: Dark Temple | 234580 | [234580-dungeon-shooter-dark-temple.json](./234580-dungeon-shooter-dark-temple.json) |
 | Dungeon Shooting | 129516 | [129516-dungeon-shooting.json](./129516-dungeon-shooting.json) |
+| Dungeon Shop Simulator | 433734 | [433734-dungeon-shop-simulator.json](./433734-dungeon-shop-simulator.json) |
 | Dungeon Siege Collection | 154612 | [154612-dungeon-siege-collection.json](./154612-dungeon-siege-collection.json) |
 | Dungeon Siege II | 9269 | [9269-dungeon-siege-ii.json](./9269-dungeon-siege-ii.json) |
 | Dungeon Siege II: Broken World | 9275 | [9275-dungeon-siege-ii-broken-world.json](./9275-dungeon-siege-ii-broken-world.json) |
