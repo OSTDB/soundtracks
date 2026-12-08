@@ -1159,7 +1159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultramarine | 270843 | [270843-ultramarine.json](./270843-ultramarine.json) |
 | Ultramarine | 393561 | [393561-ultramarine.json](./393561-ultramarine.json) |
 | Ultramarine: The Retro Game | 400450 | [400450-ultramarine-the-retro-game.json](./400450-ultramarine-the-retro-game.json) |
-| Ultramarinos Simulator | 431464 | [431464-ultramarinos-simulator.json](./431464-ultramarinos-simulator.json) |
 | Ultramassive | 263978 | [263978-ultramassive.json](./263978-ultramassive.json) |
 | Ultramegon | 30563 | [30563-ultramegon.json](./30563-ultramegon.json) |
 | Ultranatural | 337447 | [337447-ultranatural.json](./337447-ultranatural.json) |
@@ -1854,7 +1853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Pretense of Death | 177334 | [177334-under-pretense-of-death.json](./177334-under-pretense-of-death.json) |
 | Under Princess: Pure Voice | 109005 | [109005-under-princess-pure-voice.json](./109005-under-princess-pure-voice.json) |
 | Under Review | 424283 | [424283-under-review.json](./424283-under-review.json) |
-| Under Ride | 431540 | [431540-under-ride.json](./431540-under-ride.json) |
 | Under Rooms | 349070 | [349070-under-rooms.json](./349070-under-rooms.json) |
 | Under Shelter | 146550 | [146550-under-shelter.json](./146550-under-shelter.json) |
 | Under Siege | 203591 | [203591-under-siege.json](./203591-under-siege.json) |
@@ -2363,7 +2361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnExplored: Unlocked Edition | 98837 | [98837-unexplored-unlocked-edition.json](./98837-unexplored-unlocked-edition.json) |
 | Unexposed: Game of Dragons | 188061 | [188061-unexposed-game-of-dragons.json](./188061-unexposed-game-of-dragons.json) |
 | Unexposed: The Ghost Archives | 188014 | [188014-unexposed-the-ghost-archives.json](./188014-unexposed-the-ghost-archives.json) |
-| Unextinct | 431583 | [431583-unextinct.json](./431583-unextinct.json) |
 | Unextinction | 365862 | [365862-unextinction.json](./365862-unextinction.json) |
 | Unfabled | 180859 | [180859-unfabled.json](./180859-unfabled.json) |
 | Unfabulous | 18306 | [18306-unfabulous.json](./18306-unfabulous.json) |
@@ -3297,7 +3294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untangle | 57401 | [57401-untangle.json](./57401-untangle.json) |
 | Untangle Challenge | 57403 | [57403-untangle-challenge.json](./57403-untangle-challenge.json) |
 | Untangle Goats | 318496 | [318496-untangle-goats.json](./318496-untangle-goats.json) |
-| Untangle the Internet | 431506 | [431506-untangle-the-internet.json](./431506-untangle-the-internet.json) |
 | Untangled: Payback | 168578 | [168578-untangled-payback.json](./168578-untangled-payback.json) |
 | Untapped | 364160 | [364160-untapped.json](./364160-untapped.json) |
 | Untarctica | 422219 | [422219-untarctica.json](./422219-untarctica.json) |
@@ -4186,7 +4182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uwol: Quest for Money | 46675 | [46675-uwol-quest-for-money.json](./46675-uwol-quest-for-money.json) |
 | uWordsmith | 85466 | [85466-uwordsmith.json](./85466-uwordsmith.json) |
 | UwU Hunter | 350697 | [350697-uwu-hunter.json](./350697-uwu-hunter.json) |
-| UwUbUwU | 431507 | [431507-uwubuwu.json](./431507-uwubuwu.json) |
 | Uyar Party | 423190 | [423190-uyar-party.json](./423190-uyar-party.json) |
 | Uyuriih's Perscription | 202600 | [202600-uyuriihs-perscription.json](./202600-uyuriihs-perscription.json) |
 | Uze Feud | 311352 | [311352-uze-feud.json](./311352-uze-feud.json) |
