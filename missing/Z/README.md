@@ -1730,7 +1730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Army 4: Dead War - Left 4 Dead Bundle | 199894 | [199894-zombie-army-4-dead-war-left-4-dead-bundle.json](./199894-zombie-army-4-dead-war-left-4-dead-bundle.json) |
 | Zombie Army 4: Dead War - Left 4 Dead Character Pack 1 | 155449 | [155449-zombie-army-4-dead-war-left-4-dead-character-pack-1.json](./155449-zombie-army-4-dead-war-left-4-dead-character-pack-1.json) |
 | Zombie Army 4: Dead War - Left 4 Dead Character Pack 2 | 224370 | [224370-zombie-army-4-dead-war-left-4-dead-character-pack-2.json](./224370-zombie-army-4-dead-war-left-4-dead-character-pack-2.json) |
-| Zombie Army 4: Dead War - Lone Wolf Jun Outfit | 431762 | [431762-zombie-army-4-dead-war-lone-wolf-jun-outfit.json](./431762-zombie-army-4-dead-war-lone-wolf-jun-outfit.json) |
 | Zombie Army 4: Dead War - M1903 Springfield Rifle Bundle | 224376 | [224376-zombie-army-4-dead-war-m1903-springfield-rifle-bundle.json](./224376-zombie-army-4-dead-war-m1903-springfield-rifle-bundle.json) |
 | Zombie Army 4: Dead War - M1934 Pistol Bundle | 224371 | [224371-zombie-army-4-dead-war-m1934-pistol-bundle.json](./224371-zombie-army-4-dead-war-m1934-pistol-bundle.json) |
 | Zombie Army 4: Dead War - Mission 1: Terror Lab | 141055 | [141055-zombie-army-4-dead-war-mission-1-terror-lab.json](./141055-zombie-army-4-dead-war-mission-1-terror-lab.json) |
@@ -1816,7 +1815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie City Rescue | 274930 | [274930-zombie-city-rescue.json](./274930-zombie-city-rescue.json) |
 | Zombie City Together | 423875 | [423875-zombie-city-together.json](./423875-zombie-city-together.json) |
 | Zombie Claus | 219094 | [219094-zombie-claus.json](./219094-zombie-claus.json) |
-| Zombie Cleaner | 431672 | [431672-zombie-cleaner.json](./431672-zombie-cleaner.json) |
 | Zombie Clicker Defense | 83526 | [83526-zombie-clicker-defense.json](./83526-zombie-clicker-defense.json) |
 | Zombie Clicker RPG | 234425 | [234425-zombie-clicker-rpg.json](./234425-zombie-clicker-rpg.json) |
 | Zombie Colony | 287680 | [287680-zombie-colony.json](./287680-zombie-colony.json) |
@@ -2530,7 +2528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zone Interactive | 246224 | [246224-zone-interactive.json](./246224-zone-interactive.json) |
 | Zone L.O.S.T. | 422885 | [422885-zone-l-o-s-t.json](./422885-zone-l-o-s-t.json) |
 | Zone Mini | 246226 | [246226-zone-mini.json](./246226-zone-mini.json) |
-| Zone Nova | 431758 | [431758-zone-nova.json](./431758-zone-nova.json) |
 | Zone of Action | 138557 | [138557-zone-of-action.json](./138557-zone-of-action.json) |
 | Zone of Death | 164169 | [164169-zone-of-death.json](./164169-zone-of-death.json) |
 | Zone of the Enders | 1472 | [1472-zone-of-the-enders.json](./1472-zone-of-the-enders.json) |
