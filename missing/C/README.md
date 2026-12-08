@@ -5131,6 +5131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catch the Candy: Winter Story! | 294676 | [294676-catch-the-candy-winter-story.json](./294676-catch-the-candy-winter-story.json) |
 | Catch the Chiken | 397599 | [397599-catch-the-chiken.json](./397599-catch-the-chiken.json) |
 | Catch the Clown II | 331897 | [331897-catch-the-clown-ii.json](./331897-catch-the-clown-ii.json) |
+| Catch the Culprit: Detective Charlie & Revenger Sam | 433731 | [433731-catch-the-culprit-detective-charlie-and-revenger-sam.json](./433731-catch-the-culprit-detective-charlie-and-revenger-sam.json) |
 | Catch the Donut | 164276 | [164276-catch-the-donut.json](./164276-catch-the-donut.json) |
 | Catch the Dragon | 228836 | [228836-catch-the-dragon.json](./228836-catch-the-dragon.json) |
 | Catch the Dustling | 329077 | [329077-catch-the-dustling.json](./329077-catch-the-dustling.json) |
@@ -6323,6 +6324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Century of Anticipation | 265481 | [265481-century-of-anticipation.json](./265481-century-of-anticipation.json) |
 | Century of Conquest | 422634 | [422634-century-of-conquest.json](./422634-century-of-conquest.json) |
 | Century of Steam | 260250 | [260250-century-of-steam.json](./260250-century-of-steam.json) |
+| Century Runner | 433729 | [433729-century-runner.json](./433729-century-runner.json) |
 | Century: Age of Ashes - Arisen Pack | 256407 | [256407-century-age-of-ashes-arisen-pack.json](./256407-century-age-of-ashes-arisen-pack.json) |
 | Century: Age of Ashes - Bloodshed Edition | 202760 | [202760-century-age-of-ashes-bloodshed-edition.json](./202760-century-age-of-ashes-bloodshed-edition.json) |
 | Century: Age of Ashes - Colossus Deluxe Edition | 199636 | [199636-century-age-of-ashes-colossus-deluxe-edition.json](./199636-century-age-of-ashes-colossus-deluxe-edition.json) |
@@ -11116,6 +11118,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CJ Elephant Fugitive | 46303 | [46303-cj-elephant-fugitive.json](./46303-cj-elephant-fugitive.json) |
 | CJ in the USA | 12006 | [12006-cj-in-the-usa.json](./12006-cj-in-the-usa.json) |
 | CJ's Elephant Antics | 12007 | [12007-cjs-elephant-antics.json](./12007-cjs-elephant-antics.json) |
+| CKG Crown Run | 433671 | [433671-ckg-crown-run.json](./433671-ckg-crown-run.json) |
 | Clad in Iron Chincha Islands 1866 | 226304 | [226304-clad-in-iron-chincha-islands-1866.json](./226304-clad-in-iron-chincha-islands-1866.json) |
 | Clad in Iron War of the Pacific 1879 | 231022 | [231022-clad-in-iron-war-of-the-pacific-1879.json](./231022-clad-in-iron-war-of-the-pacific-1879.json) |
 | Clad In Iron: Carolines 1885 | 171737 | [171737-clad-in-iron-carolines-1885.json](./171737-clad-in-iron-carolines-1885.json) |
@@ -13819,6 +13822,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colonial Combat | 332651 | [332651-colonial-combat.json](./332651-colonial-combat.json) |
 | Colonial Conquest | 26015 | [26015-colonial-conquest.json](./26015-colonial-conquest.json) |
 | Colonial Conquest | 97307 | [97307-colonial-conquest.json](./97307-colonial-conquest.json) |
+| Colonials | 433663 | [433663-colonials.json](./433663-colonials.json) |
 | Colonials Programme | 142179 | [142179-colonials-programme.json](./142179-colonials-programme.json) |
 | Coloniam | 127737 | [127737-coloniam.json](./127737-coloniam.json) |
 | Coloniam | 426419 | [426419-coloniam.json](./426419-coloniam.json) |
@@ -17106,6 +17110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cornelius Cat in: How the Cat Saved Christmas | 421423 | [421423-cornelius-cat-in-how-the-cat-saved-christmas.json](./421423-cornelius-cat-in-how-the-cat-saved-christmas.json) |
 | Cornelius Cat in: The Uncontrollable Pest | 320099 | [320099-cornelius-cat-in-the-uncontrollable-pest.json](./320099-cornelius-cat-in-the-uncontrollable-pest.json) |
 | Cornell U. Hockey | 409439 | [409439-cornell-u-hockey.json](./409439-cornell-u-hockey.json) |
+| Corner Arcade | 433660 | [433660-corner-arcade.json](./433660-corner-arcade.json) |
 | Corner BookShop | 359700 | [359700-corner-bookshop.json](./359700-corner-bookshop.json) |
 | Corner Cards | 374557 | [374557-corner-cards.json](./374557-corner-cards.json) |
 | Corner Clash | 390520 | [390520-corner-clash.json](./390520-corner-clash.json) |
@@ -19226,6 +19231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crayon Shin-Chan: Uchuu de Achoo!? Yuujou no Oba-Karate!! | 56242 | [56242-crayon-shin-chan-uchuu-de-achoo-yuujou-no-oba-karate.json](./56242-crayon-shin-chan-uchuu-de-achoo-yuujou-no-oba-karate.json) |
 | Crayon Shin-chan: Undoukai ha Oosawagi! | 218268 | [218268-crayon-shin-chan-undoukai-ha-oosawagi.json](./218268-crayon-shin-chan-undoukai-ha-oosawagi.json) |
 | Crayon Shinchan My Sugoroku Great Strategy | 390523 | [390523-crayon-shinchan-my-sugoroku-great-strategy.json](./390523-crayon-shinchan-my-sugoroku-great-strategy.json) |
+| Crayon Sparks | 433687 | [433687-crayon-sparks.json](./433687-crayon-sparks.json) |
 | Crayon Story: Thumbelina | 414884 | [414884-crayon-story-thumbelina.json](./414884-crayon-story-thumbelina.json) |
 | CrayonCore | 324990 | [324990-crayoncore.json](./324990-crayoncore.json) |
 | Crayondle | 409342 | [409342-crayondle.json](./409342-crayondle.json) |
@@ -19910,6 +19916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Creepy Fishing | 370740 | [370740-creepy-fishing.json](./370740-creepy-fishing.json) |
 | Creepy Forest | 224613 | [224613-creepy-forest.json](./224613-creepy-forest.json) |
 | Creepy Girls | 156764 | [156764-creepy-girls.json](./156764-creepy-girls.json) |
+| Creepy Granny Evil Scream | 433640 | [433640-creepy-granny-evil-scream.json](./433640-creepy-granny-evil-scream.json) |
 | Creepy Halloween Differences | 234172 | [234172-creepy-halloween-differences.json](./234172-creepy-halloween-differences.json) |
 | Creepy Horrors: Blood Cult 2 | 421177 | [421177-creepy-horrors-blood-cult-2.json](./421177-creepy-horrors-blood-cult-2.json) |
 | Creepy Mahjong | 179284 | [179284-creepy-mahjong.json](./179284-creepy-mahjong.json) |
@@ -21744,6 +21751,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crystal Kingdom Dizzy 2017 | 45238 | [45238-crystal-kingdom-dizzy-2017.json](./45238-crystal-kingdom-dizzy-2017.json) |
 | Crystal Legends | 342624 | [342624-crystal-legends.json](./342624-crystal-legends.json) |
 | Crystal Lines | 234189 | [234189-crystal-lines.json](./234189-crystal-lines.json) |
+| Crystal Lip First Circle | 433688 | [433688-crystal-lip-first-circle.json](./433688-crystal-lip-first-circle.json) |
 | Crystal Maidens | 112578 | [112578-crystal-maidens.json](./112578-crystal-maidens.json) |
 | Crystal Maidens: Unleashed | 375950 | [375950-crystal-maidens-unleashed.json](./375950-crystal-maidens-unleashed.json) |
 | Crystal Math | 257428 | [257428-crystal-math.json](./257428-crystal-math.json) |
@@ -23251,6 +23259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cut Smash Wrap | 127771 | [127771-cut-smash-wrap.json](./127771-cut-smash-wrap.json) |
 | Cut Strings | 239960 | [239960-cut-strings.json](./239960-cut-strings.json) |
 | Cut That Wire | 368173 | [368173-cut-that-wire.json](./368173-cut-that-wire.json) |
+| Cut the Bands | 433657 | [433657-cut-the-bands.json](./433657-cut-the-bands.json) |
 | Cut the Birch | 309932 | [309932-cut-the-birch.json](./309932-cut-the-birch.json) |
 | Cut the Birds | 65195 | [65195-cut-the-birds.json](./65195-cut-the-birds.json) |
 | Cut the Box | 117724 | [117724-cut-the-box.json](./117724-cut-the-box.json) |
