@@ -8006,6 +8006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depth:Origin | 351787 | [351787-depth-origin.json](./351787-depth-origin.json) |
 | Depthbound Descent | 403793 | [403793-depthbound-descent.json](./403793-depthbound-descent.json) |
 | Depthcharge | 18609 | [18609-depthcharge.json](./18609-depthcharge.json) |
+| DepthChess | 433466 | [433466-depthchess.json](./433466-depthchess.json) |
 | DepthLess | 349450 | [349450-depthless.json](./349450-depthless.json) |
 | DepthMera | 55511 | [55511-depthmera.json](./55511-depthmera.json) |
 | Depthqvr Aqua | 174038 | [174038-depthqvr-aqua.json](./174038-depthqvr-aqua.json) |
@@ -15035,6 +15036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donuts Runner | 251839 | [251839-donuts-runner.json](./251839-donuts-runner.json) |
 | Donuts! | 344801 | [344801-donuts.json](./344801-donuts.json) |
 | Doo-Daa | 413976 | [413976-doo-daa.json](./413976-doo-daa.json) |
+| Doo's Incident | 433447 | [433447-doos-incident.json](./433447-doos-incident.json) |
 | Doobi's Adventure | 227694 | [227694-doobis-adventure.json](./227694-doobis-adventure.json) |
 | Doobie | 341112 | [341112-doobie.json](./341112-doobie.json) |
 | Dooblets | 302657 | [302657-dooblets.json](./302657-dooblets.json) |
