@@ -848,6 +848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaksia Online | 407593 | [407593-galaksia-online.json](./407593-galaksia-online.json) |
 | Galakzions | 14087 | [14087-galakzions.json](./14087-galakzions.json) |
 | Galandrix | 298220 | [298220-galandrix.json](./298220-galandrix.json) |
+| Galanos | 432733 | [432733-galanos.json](./432733-galanos.json) |
 | GalanWarSong | 345966 | [345966-galanwarsong.json](./345966-galanwarsong.json) |
 | Galapago | 70004 | [70004-galapago.json](./70004-galapago.json) |
 | Galapagos: Mendel's Escape | 68993 | [68993-galapagos-mendels-escape.json](./68993-galapagos-mendels-escape.json) |
@@ -1446,7 +1447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game Hatten Tojoukoku II DX | 299637 | [299637-game-hatten-tojoukoku-ii-dx.json](./299637-game-hatten-tojoukoku-ii-dx.json) |
 | Game Hero | 218083 | [218083-game-hero.json](./218083-game-hero.json) |
 | Game Hits! 4 Games in 1 | 209593 | [209593-game-hits-4-games-in-1.json](./209593-game-hits-4-games-in-1.json) |
-| Game Hoesa Pyegeup Sawon Mina Ssi | 432001 | [432001-game-hoesa-pyegeup-sawon-mina-ssi.json](./432001-game-hoesa-pyegeup-sawon-mina-ssi.json) |
 | Game in Game in Game | 259511 | [259511-game-in-game-in-game.json](./259511-game-in-game-in-game.json) |
 | Game Inside a Game | 178475 | [178475-game-inside-a-game.json](./178475-game-inside-a-game.json) |
 | Game is Full of Bugs | 295583 | [295583-game-is-full-of-bugs.json](./295583-game-is-full-of-bugs.json) |
@@ -6472,7 +6472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go, Diego, Go!: Diego's Underwater Adventure | 413701 | [413701-go-diego-go-diegos-underwater-adventure.json](./413701-go-diego-go-diegos-underwater-adventure.json) |
 | Go, Go Cowboy | 149669 | [149669-go-go-cowboy.json](./149669-go-go-cowboy.json) |
 | Go, Go, Knight! | 195004 | [195004-go-go-knight.json](./195004-go-go-knight.json) |
-| Go, My Pretties! | 432079 | [432079-go-my-pretties.json](./432079-go-my-pretties.json) |
 | Go, Poliwrath! | 79385 | [79385-go-poliwrath.json](./79385-go-poliwrath.json) |
 | Go, Smile | 246336 | [246336-go-smile.json](./246336-go-smile.json) |
 | Go, Sprout! | 200397 | [200397-go-sprout.json](./200397-go-sprout.json) |
@@ -6849,7 +6848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God is in the Radio | 269314 | [269314-god-is-in-the-radio.json](./269314-god-is-in-the-radio.json) |
 | God Is Not Here | 411882 | [411882-god-is-not-here.json](./411882-god-is-not-here.json) |
 | God is Watching | 336922 | [336922-god-is-watching.json](./336922-god-is-watching.json) |
-| God Is Watching | 432108 | [432108-god-is-watching.json](./432108-god-is-watching.json) |
 | God Killer Aria | 182473 | [182473-god-killer-aria.json](./182473-god-killer-aria.json) |
 | God Kings | 142246 | [142246-god-kings.json](./142246-god-kings.json) |
 | God Klaw | 368985 | [368985-god-klaw.json](./368985-god-klaw.json) |
@@ -7397,7 +7395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Rush 1898 | 421772 | [421772-gold-rush-1898.json](./421772-gold-rush-1898.json) |
 | Gold Rush 3 | 78164 | [78164-gold-rush-3.json](./78164-gold-rush-3.json) |
 | Gold Rush Clicker | 264658 | [264658-gold-rush-clicker.json](./264658-gold-rush-clicker.json) |
-| Gold Rush Griddlers | 431958 | [431958-gold-rush-griddlers.json](./431958-gold-rush-griddlers.json) |
 | Gold Rush in the Oort Cloud | 44298 | [44298-gold-rush-in-the-oort-cloud.json](./44298-gold-rush-in-the-oort-cloud.json) |
 | Gold Rush Ventures | 398099 | [398099-gold-rush-ventures.json](./398099-gold-rush-ventures.json) |
 | Gold Rush: The Game - Frankenstein Machinery | 172293 | [172293-gold-rush-the-game-frankenstein-machinery.json](./172293-gold-rush-the-game-frankenstein-machinery.json) |
@@ -9769,6 +9766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graviteer: Cosmic Expedition | 24201 | [24201-graviteer-cosmic-expedition.json](./24201-graviteer-cosmic-expedition.json) |
 | Graviter | 131834 | [131834-graviter.json](./131834-graviter.json) |
 | Graviter | 417310 | [417310-graviter.json](./417310-graviter.json) |
+| Gravith | 432730 | [432730-gravith.json](./432730-gravith.json) |
 | Gravitia | 285909 | [285909-gravitia.json](./285909-gravitia.json) |
 | Gravito | 184265 | [184265-gravito.json](./184265-gravito.json) |
 | Gravitoid | 114696 | [114696-gravitoid.json](./114696-gravitoid.json) |
@@ -10142,7 +10140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Great Traveler | 294013 | [294013-great-traveler.json](./294013-great-traveler.json) |
 | Great User Wars | 56098 | [56098-great-user-wars.json](./56098-great-user-wars.json) |
 | Great Utopia | 129016 | [129016-great-utopia.json](./129016-great-utopia.json) |
-| Great Vehicle Embezzlement | 432019 | [432019-great-vehicle-embezzlement.json](./432019-great-vehicle-embezzlement.json) |
 | Great Volleyball | 46150 | [46150-great-volleyball.json](./46150-great-volleyball.json) |
 | Great Wall March | 265212 | [265212-great-wall-march.json](./265212-great-wall-march.json) |
 | Great Wall Street Fortune Hunt | 41545 | [41545-great-wall-street-fortune-hunt.json](./41545-great-wall-street-fortune-hunt.json) |
@@ -11062,6 +11059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grindhouse Games Volume I | 142851 | [142851-grindhouse-games-volume-i.json](./142851-grindhouse-games-volume-i.json) |
 | Grinding Guilds | 369810 | [369810-grinding-guilds.json](./369810-grinding-guilds.json) |
 | Grindless | 426160 | [426160-grindless.json](./426160-grindless.json) |
+| GrindScape | 416328 | [416328-grindscape.json](./416328-grindscape.json) |
 | Grindset T.V. | 330641 | [330641-grindset-t-v.json](./330641-grindset-t-v.json) |
 | Grindshift | 207307 | [207307-grindshift.json](./207307-grindshift.json) |
 | Grindstar | 407722 | [407722-grindstar.json](./407722-grindstar.json) |
@@ -12045,6 +12043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guildmasters | 197990 | [197990-guildmasters.json](./197990-guildmasters.json) |
 | GuildMestar | 276665 | [276665-guildmestar.json](./276665-guildmestar.json) |
 | Guildrun | 410290 | [410290-guildrun.json](./410290-guildrun.json) |
+| Guilds & Blades | 432740 | [432740-guilds-and-blades.json](./432740-guilds-and-blades.json) |
 | Guilds n Glory | 213001 | [213001-guilds-n-glory.json](./213001-guilds-n-glory.json) |
 | Guilds of Destiny | 101820 | [101820-guilds-of-destiny.json](./101820-guilds-of-destiny.json) |
 | Guilds of Gods | 130775 | [130775-guilds-of-gods.json](./130775-guilds-of-gods.json) |
