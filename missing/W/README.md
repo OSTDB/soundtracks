@@ -6505,6 +6505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wind Angel | 150741 | [150741-wind-angel.json](./150741-wind-angel.json) |
 | Wind Angel Challenge | 195253 | [195253-wind-angel-challenge.json](./195253-wind-angel-challenge.json) |
 | Wind Angel III | 195186 | [195186-wind-angel-iii.json](./195186-wind-angel-iii.json) |
+| Wind Away | 433726 | [433726-wind-away.json](./433726-wind-away.json) |
 | Wind Boys! | 172837 | [172837-wind-boys.json](./172837-wind-boys.json) |
 | Wind Breaker: Furyou-tachi no Eiyuutan | 326789 | [326789-wind-breaker-furyou-tachi-no-eiyuutan.json](./326789-wind-breaker-furyou-tachi-no-eiyuutan.json) |
 | Wind Chill | 372904 | [372904-wind-chill.json](./372904-wind-chill.json) |
@@ -7417,6 +7418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch's | 228075 | [228075-witchs.json](./228075-witchs.json) |
 | Witch's Apocalyptic Journey | 391717 | [391717-witchs-apocalyptic-journey.json](./391717-witchs-apocalyptic-journey.json) |
 | Witch's Bananas | 273720 | [273720-witchs-bananas.json](./273720-witchs-bananas.json) |
+| Witch's Binder | 433569 | [433569-witchs-binder.json](./433569-witchs-binder.json) |
 | Witch's Brew: Love and Lattes | 375212 | [375212-witchs-brew-love-and-lattes.json](./375212-witchs-brew-love-and-lattes.json) |
 | Witch's Cat | 56184 | [56184-witchs-cat.json](./56184-witchs-cat.json) |
 | Witch's Cat | 83870 | [83870-witchs-cat.json](./83870-witchs-cat.json) |
