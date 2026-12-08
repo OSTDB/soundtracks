@@ -4065,6 +4065,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Get Up Family Game Sports | 65717 | [65717-get-up-family-game-sports.json](./65717-get-up-family-game-sports.json) |
 | Get Up In The Night | 304510 | [304510-get-up-in-the-night.json](./304510-get-up-in-the-night.json) |
 | Get Up North | 106998 | [106998-get-up-north.json](./106998-get-up-north.json) |
+| Get Up, Man! | 433700 | [433700-get-up-man.json](./433700-get-up-man.json) |
 | Get Up: Family Sports | 50645 | [50645-get-up-family-sports.json](./50645-get-up-family-sports.json) |
 | Get Upstairs | 418080 | [418080-get-upstairs.json](./418080-get-upstairs.json) |
 | Get Witchy | 184696 | [184696-get-witchy.json](./184696-get-witchy.json) |
@@ -5756,6 +5757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glo | 61638 | [61638-glo.json](./61638-glo.json) |
 | Glö Phlox | 110548 | [110548-glo-phlox.json](./110548-glo-phlox.json) |
 | Gloam | 144133 | [144133-gloam.json](./144133-gloam.json) |
+| Gloamfall | 433716 | [433716-gloamfall.json](./433716-gloamfall.json) |
 | Gloaming Comedian Simulator | 259860 | [259860-gloaming-comedian-simulator.json](./259860-gloaming-comedian-simulator.json) |
 | Gloaming Comedian Simulator: Scapegoath Science | 285120 | [285120-gloaming-comedian-simulator-scapegoath-science.json](./285120-gloaming-comedian-simulator-scapegoath-science.json) |
 | Gloamroot | 399850 | [399850-gloamroot.json](./399850-gloamroot.json) |
@@ -6844,6 +6846,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God in a Closet | 360890 | [360890-god-in-a-closet.json](./360890-god-in-a-closet.json) |
 | God is a Cube: Programming Robot Cubes | 110445 | [110445-god-is-a-cube-programming-robot-cubes.json](./110445-god-is-a-cube-programming-robot-cubes.json) |
 | God is a Cube: Programming Robot Cubes | 58110 | [58110-god-is-a-cube-programming-robot-cubes.json](./58110-god-is-a-cube-programming-robot-cubes.json) |
+| God Is Dead & I'm Starving | 433646 | [433646-god-is-dead-and-im-starving.json](./433646-god-is-dead-and-im-starving.json) |
 | God Is Debt | 429159 | [429159-god-is-debt.json](./429159-god-is-debt.json) |
 | God is in the Radio | 269314 | [269314-god-is-in-the-radio.json](./269314-god-is-in-the-radio.json) |
 | God Is Not Here | 411882 | [411882-god-is-not-here.json](./411882-god-is-not-here.json) |
@@ -7642,6 +7645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golem Builder | 235401 | [235401-golem-builder.json](./235401-golem-builder.json) |
 | Golem Epic Adventures | 238297 | [238297-golem-epic-adventures.json](./238297-golem-epic-adventures.json) |
 | Golem no Maigo | 64705 | [64705-golem-no-maigo.json](./64705-golem-no-maigo.json) |
+| Golem Quest | 433727 | [433727-golem-quest.json](./433727-golem-quest.json) |
 | Golem Rage | 96378 | [96378-golem-rage.json](./96378-golem-rage.json) |
 | Golem Wars | 58752 | [58752-golem-wars.json](./58752-golem-wars.json) |
 | Golembert | 258017 | [258017-golembert.json](./258017-golembert.json) |
@@ -9378,6 +9382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Granny in Paradise | 71333 | [71333-granny-in-paradise.json](./71333-granny-in-paradise.json) |
 | Granny Kick Neighbor | 340321 | [340321-granny-kick-neighbor.json](./340321-granny-kick-neighbor.json) |
 | Granny Legend | 245381 | [245381-granny-legend.json](./245381-granny-legend.json) |
+| Granny Origins | 433643 | [433643-granny-origins.json](./433643-granny-origins.json) |
 | Granny Remake | 255022 | [255022-granny-remake.json](./255022-granny-remake.json) |
 | Granny Simulator | 103568 | [103568-granny-simulator.json](./103568-granny-simulator.json) |
 | Granny Smith | 61081 | [61081-granny-smith.json](./61081-granny-smith.json) |
@@ -9385,9 +9390,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Granny Survival Escape | 419832 | [419832-granny-survival-escape.json](./419832-granny-survival-escape.json) |
 | Granny Unleashed | 177561 | [177561-granny-unleashed.json](./177561-granny-unleashed.json) |
 | Granny: Chapter Two | 127767 | [127767-granny-chapter-two.json](./127767-granny-chapter-two.json) |
+| Granny: Chapter Two Remake | 433636 | [433636-granny-chapter-two-remake.json](./433636-granny-chapter-two-remake.json) |
 | Granny: Chapter Two Reworked | 423746 | [423746-granny-chapter-two-reworked.json](./423746-granny-chapter-two-reworked.json) |
 | Granny: Escape Together | 324118 | [324118-granny-escape-together.json](./324118-granny-escape-together.json) |
 | Granny: Legacy | 423737 | [423737-granny-legacy.json](./423737-granny-legacy.json) |
+| Granny: Mod Pack by Lub | 433645 | [433645-granny-mod-pack-by-lub.json](./433645-granny-mod-pack-by-lub.json) |
 | Granny: Recaptured | 423491 | [423491-granny-recaptured.json](./423491-granny-recaptured.json) |
 | Granny's Garden | 11848 | [11848-grannys-garden.json](./11848-grannys-garden.json) |
 | Granny's Gotcha | 343414 | [343414-grannys-gotcha.json](./343414-grannys-gotcha.json) |
@@ -10082,6 +10089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Great Feats of Ancient Russ | 298236 | [298236-great-feats-of-ancient-russ.json](./298236-great-feats-of-ancient-russ.json) |
 | Great Filter | 279838 | [279838-great-filter.json](./279838-great-filter.json) |
 | Great Flame | 273770 | [273770-great-flame.json](./273770-great-flame.json) |
+| Great Fly Invasion! | 433648 | [433648-great-fly-invasion.json](./433648-great-fly-invasion.json) |
 | Great Football | 46144 | [46144-great-football.json](./46144-great-football.json) |
 | Great Game 1/5 | 294439 | [294439-great-game-1-5.json](./294439-great-game-1-5.json) |
 | Great God Grove | 247082 | [247082-great-god-grove.json](./247082-great-god-grove.json) |
