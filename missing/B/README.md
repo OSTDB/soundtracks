@@ -213,7 +213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Babies Dream of Dead Worlds | 279742 | [279742-babies-dream-of-dead-worlds.json](./279742-babies-dream-of-dead-worlds.json) |
 | Babies vs. Monsters | 304174 | [304174-babies-vs-monsters.json](./304174-babies-vs-monsters.json) |
 | Babka | 343254 | [343254-babka.json](./343254-babka.json) |
-| Babka-Terror | 432032 | [432032-babka-terror.json](./432032-babka-terror.json) |
 | Babo & Luda Adventure | 421215 | [421215-babo-and-luda-adventure.json](./421215-babo-and-luda-adventure.json) |
 | Babo Violent 2 | 72760 | [72760-babo-violent-2.json](./72760-babo-violent-2.json) |
 | Babol the Walking Box | 154820 | [154820-babol-the-walking-box.json](./154820-babol-the-walking-box.json) |
@@ -6527,7 +6526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beauty Girl Chronicles: Island Obstacle Challenge | 302797 | [302797-beauty-girl-chronicles-island-obstacle-challenge.json](./302797-beauty-girl-chronicles-island-obstacle-challenge.json) |
 | Beauty Hunt | 87455 | [87455-beauty-hunt.json](./87455-beauty-hunt.json) |
 | Beauty Jigsaw | 307887 | [307887-beauty-jigsaw.json](./307887-beauty-jigsaw.json) |
-| Beauty Jigsaw Puzzles | 432138 | [432138-beauty-jigsaw-puzzles.json](./432138-beauty-jigsaw-puzzles.json) |
 | Beauty Jigsaw: Image Pack | 357874 | [357874-beauty-jigsaw-image-pack.json](./357874-beauty-jigsaw-image-pack.json) |
 | Beauty Lawyer Victoria 2 | 200058 | [200058-beauty-lawyer-victoria-2.json](./200058-beauty-lawyer-victoria-2.json) |
 | Beauty List | 92133 | [92133-beauty-list.json](./92133-beauty-list.json) |
@@ -7579,7 +7577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Berlin no Kabe GG2SMS | 369494 | [369494-berlin-no-kabe-gg2sms.json](./369494-berlin-no-kabe-gg2sms.json) |
 | Berlin Wall | 421192 | [421192-berlin-wall.json](./421192-berlin-wall.json) |
 | Berlitz* French Translator | 94168 | [94168-berlitz-french-translator.json](./94168-berlitz-french-translator.json) |
-| Bermel | 431973 | [431973-bermel.json](./431973-bermel.json) |
 | Bermuda | 36048 | [36048-bermuda.json](./36048-bermuda.json) |
 | Bermuda | 380011 | [380011-bermuda.json](./380011-bermuda.json) |
 | Bermuda Adventures | 216414 | [216414-bermuda-adventures.json](./216414-bermuda-adventures.json) |
@@ -10178,7 +10175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Arhat: Wujing | 391644 | [391644-black-arhat-wujing.json](./391644-black-arhat-wujing.json) |
 | Black Armor: Battle For Survivors | 326173 | [326173-black-armor-battle-for-survivors.json](./326173-black-armor-battle-for-survivors.json) |
 | Black Astral | 201317 | [201317-black-astral.json](./201317-black-astral.json) |
-| Black Autumn: 1438 | 432090 | [432090-black-autumn-1438.json](./432090-black-autumn-1438.json) |
 | Black Baby | 139292 | [139292-black-baby.json](./139292-black-baby.json) |
 | Black Baby Classic | 178461 | [178461-black-baby-classic.json](./178461-black-baby-classic.json) |
 | Black Bart | 101367 | [101367-black-bart.json](./101367-black-bart.json) |
@@ -13671,7 +13667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Board Game Online | 60809 | [60809-board-game-online.json](./60809-board-game-online.json) |
 | Board Game Party | 303172 | [303172-board-game-party.json](./303172-board-game-party.json) |
 | Board Game Society | 337063 | [337063-board-game-society.json](./337063-board-game-society.json) |
-| Board Game Tycoon | 431885 | [431885-board-game-tycoon.json](./431885-board-game-tycoon.json) |
 | Board Gamer's Delight | 52690 | [52690-board-gamers-delight.json](./52690-board-gamers-delight.json) |
 | Board Games | 271929 | [271929-board-games.json](./271929-board-games.json) |
 | Board Games Gallery (10 Games) | 100168 | [100168-board-games-gallery-10-games.json](./100168-board-games-gallery-10-games.json) |
@@ -14490,7 +14485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bomberman | 287647 | [287647-bomberman.json](./287647-bomberman.json) |
 | Bomberman | 3445 | [3445-bomberman.json](./3445-bomberman.json) |
 | Bomberman | 3446 | [3446-bomberman.json](./3446-bomberman.json) |
-| Bomberman | 432038 | [432038-bomberman.json](./432038-bomberman.json) |
 | BomberMan | 379264 | [379264-bomberman.json](./379264-bomberman.json) |
 | Bomberman '08 | 198191 | [198191-bomberman-08.json](./198191-bomberman-08.json) |
 | Bomberman '93 | 42097 | [42097-bomberman-93.json](./42097-bomberman-93.json) |
@@ -19554,7 +19548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bugs Bunny: Crazy Castle 3 | 8723 | [8723-bugs-bunny-crazy-castle-3.json](./8723-bugs-bunny-crazy-castle-3.json) |
 | Bugs Bunny: Lost in Time | 3053 | [3053-bugs-bunny-lost-in-time.json](./3053-bugs-bunny-lost-in-time.json) |
 | Bugs Bunny: Private Eye | 67270 | [67270-bugs-bunny-private-eye.json](./67270-bugs-bunny-private-eye.json) |
-| Bugs Bunny: The Island of Dr. Moron | 431993 | [431993-bugs-bunny-the-island-of-dr-moron.json](./431993-bugs-bunny-the-island-of-dr-moron.json) |
 | Bugs Bunny's Birthday Ball | 81361 | [81361-bugs-bunnys-birthday-ball.json](./81361-bugs-bunnys-birthday-ball.json) |
 | Bugs From Space | 188417 | [188417-bugs-from-space.json](./188417-bugs-from-space.json) |
 | Bugs make fine snacks | 246703 | [246703-bugs-make-fine-snacks.json](./246703-bugs-make-fine-snacks.json) |
@@ -19634,7 +19627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Build in Time | 146489 | [146489-build-in-time.json](./146489-build-in-time.json) |
 | Build It | 108620 | [108620-build-it.json](./108620-build-it.json) |
 | Build It Green: Back to the Beach | 206323 | [206323-build-it-green-back-to-the-beach.json](./206323-build-it-green-back-to-the-beach.json) |
-| Build It Up | 431920 | [431920-build-it-up.json](./431920-build-it-up.json) |
 | Build It: Miami Beach Resort | 341017 | [341017-build-it-miami-beach-resort.json](./341017-build-it-miami-beach-resort.json) |
 | Build It!: Das Bauhaus | 14352 | [14352-build-it-das-bauhaus.json](./14352-build-it-das-bauhaus.json) |
 | Build Lands | 201239 | [201239-build-lands.json](./201239-build-lands.json) |
@@ -20244,7 +20236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunny Bond | 265395 | [265395-bunny-bond.json](./265395-bunny-bond.json) |
 | Bunny Box Breakout | 221192 | [221192-bunny-box-breakout.json](./221192-bunny-box-breakout.json) |
 | Bunny Bricks | 10855 | [10855-bunny-bricks.json](./10855-bunny-bricks.json) |
-| Bunny Bring Bits | 432095 | [432095-bunny-bring-bits.json](./432095-bunny-bring-bits.json) |
 | Bunny Bundle | 251123 | [251123-bunny-bundle.json](./251123-bunny-bundle.json) |
 | Bunny Bundle 2 | 196280 | [196280-bunny-bundle-2.json](./196280-bunny-bundle-2.json) |
 | Bunny Bunker | 312160 | [312160-bunny-bunker.json](./312160-bunny-bunker.json) |
