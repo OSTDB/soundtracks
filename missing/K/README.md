@@ -2059,7 +2059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kenas-unarpe | 299130 | [299130-kenas-unarpe.json](./299130-kenas-unarpe.json) |
 | Kenbo | 155295 | [155295-kenbo.json](./155295-kenbo.json) |
 | Kenchana: Oath of a Magical Spear | 238756 | [238756-kenchana-oath-of-a-magical-spear.json](./238756-kenchana-oath-of-a-magical-spear.json) |
-| Kenchi Power | 431721 | [431721-kenchi-power.json](./431721-kenchi-power.json) |
 | Kendall and Kylie | 133708 | [133708-kendall-and-kylie.json](./133708-kendall-and-kylie.json) |
 | KendamVR: Virtual Reality Kendama | 63721 | [63721-kendamvr-virtual-reality-kendama.json](./63721-kendamvr-virtual-reality-kendama.json) |
 | Kendo | 123926 | [123926-kendo.json](./123926-kendo.json) |
@@ -2567,7 +2566,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kickochet | 128298 | [128298-kickochet.json](./128298-kickochet.json) |
 | Kickoff | 425065 | [425065-kickoff.json](./425065-kickoff.json) |
 | KickOff | 165841 | [165841-kickoff.json](./165841-kickoff.json) |
-| Kickoff Arcade | 431690 | [431690-kickoff-arcade.json](./431690-kickoff-arcade.json) |
 | Kickoff CM | 114627 | [114627-kickoff-cm.json](./114627-kickoff-cm.json) |
 | Kickoff Legends | 28338 | [28338-kickoff-legends.json](./28338-kickoff-legends.json) |
 | Kickoff Returner Pro | 89445 | [89445-kickoff-returner-pro.json](./89445-kickoff-returner-pro.json) |
@@ -4342,7 +4340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kioku: Last Summer | 357491 | [357491-kioku-last-summer.json](./357491-kioku-last-summer.json) |
 | Kiomet | 358225 | [358225-kiomet.json](./358225-kiomet.json) |
 | Kiopioke! | 286369 | [286369-kiopioke.json](./286369-kiopioke.json) |
-| Kiosco Simulator | 431875 | [431875-kiosco-simulator.json](./431875-kiosco-simulator.json) |
 | Kiosk 199X | 390332 | [390332-kiosk-199x.json](./390332-kiosk-199x.json) |
 | Kiosk Simulator | 280398 | [280398-kiosk-simulator.json](./280398-kiosk-simulator.json) |
 | Kiospoly | 188785 | [188785-kiospoly.json](./188785-kiospoly.json) |
