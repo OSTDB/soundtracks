@@ -2432,6 +2432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Banjo-Kazooie: Gruntylvania | 282333 | [282333-banjo-kazooie-gruntylvania.json](./282333-banjo-kazooie-gruntylvania.json) |
 | Banjo-Kazooie: Legend of the Crystal Jiggy | 172671 | [172671-banjo-kazooie-legend-of-the-crystal-jiggy.json](./172671-banjo-kazooie-legend-of-the-crystal-jiggy.json) |
 | Banjo-Kazooie: Magic Eggs | 267187 | [267187-banjo-kazooie-magic-eggs.json](./267187-banjo-kazooie-magic-eggs.json) |
+| Banjo-Kazooie: Memory Game | 433674 | [433674-banjo-kazooie-memory-game.json](./433674-banjo-kazooie-memory-game.json) |
 | Banjo-Kazooie: New Snow Glow Village | 339026 | [339026-banjo-kazooie-new-snow-glow-village.json](./339026-banjo-kazooie-new-snow-glow-village.json) |
 | Banjo-Kazooie: Nostalgia 64 | 154990 | [154990-banjo-kazooie-nostalgia-64.json](./154990-banjo-kazooie-nostalgia-64.json) |
 | Banjo-Kazooie: Nuts & Bolts | 3008 | [3008-banjo-kazooie-nuts-and-bolts.json](./3008-banjo-kazooie-nuts-and-bolts.json) |
@@ -8404,6 +8405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bid Whist: Card Game | 220817 | [220817-bid-whist-card-game.json](./220817-bid-whist-card-game.json) |
 | Bidding Contest | 99312 | [99312-bidding-contest.json](./99312-bidding-contest.json) |
 | Biden My Time: A Joe Biden Garfield-Reading Simulator | 176737 | [176737-biden-my-time-a-joe-biden-garfield-reading-simulator.json](./176737-biden-my-time-a-joe-biden-garfield-reading-simulator.json) |
+| Bidtown: The Tycoon Board Game | 433638 | [433638-bidtown-the-tycoon-board-game.json](./433638-bidtown-the-tycoon-board-game.json) |
 | Biedronka | 421247 | [421247-biedronka.json](./421247-biedronka.json) |
 | Bienvenue à la cosy académie | 129135 | [129135-bienvenue-a-la-cosy-academie.json](./129135-bienvenue-a-la-cosy-academie.json) |
 | Bienvenue au club Tom-Tom et Nana | 379190 | [379190-bienvenue-au-club-tom-tom-et-nana.json](./379190-bienvenue-au-club-tom-tom-et-nana.json) |
@@ -15447,6 +15449,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bored Wife | 306379 | [306379-bored-wife.json](./306379-bored-wife.json) |
 | Boredom Survivor | 301611 | [301611-boredom-survivor.json](./301611-boredom-survivor.json) |
 | Boredom Survivors | 365264 | [365264-boredom-survivors.json](./365264-boredom-survivors.json) |
+| Boreen England | 433743 | [433743-boreen-england.json](./433743-boreen-england.json) |
 | Borefest | 248228 | [248228-borefest.json](./248228-borefest.json) |
 | Borench | 40274 | [40274-borench.json](./40274-borench.json) |
 | Borewicz | 387066 | [387066-borewicz.json](./387066-borewicz.json) |
@@ -20728,6 +20731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burrows | 380045 | [380045-burrows.json](./380045-burrows.json) |
 | Burrows: A Paradise Beyond | 237414 | [237414-burrows-a-paradise-beyond.json](./237414-burrows-a-paradise-beyond.json) |
 | Burst | 380044 | [380044-burst.json](./380044-burst.json) |
+| Burst Brawl | 433644 | [433644-burst-brawl.json](./433644-burst-brawl.json) |
 | Burst Drive | 115101 | [115101-burst-drive.json](./115101-burst-drive.json) |
 | Burst Error: Eve the First | 59434 | [59434-burst-error-eve-the-first.json](./59434-burst-error-eve-the-first.json) |
 | Burst Hero | 237042 | [237042-burst-hero.json](./237042-burst-hero.json) |
