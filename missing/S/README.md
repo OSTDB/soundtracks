@@ -2685,7 +2685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Savanna Story Diamond Edition | 274921 | [274921-savanna-story-diamond-edition.json](./274921-savanna-story-diamond-edition.json) |
 | Savannah Gurashi no Cheetah-san | 269942 | [269942-savannah-gurashi-no-cheetah-san.json](./269942-savannah-gurashi-no-cheetah-san.json) |
 | Savannah Park | 187783 | [187783-savannah-park.json](./187783-savannah-park.json) |
-| Savannah Puzzles: Father's Heritage | 431570 | [431570-savannah-puzzles-fathers-heritage.json](./431570-savannah-puzzles-fathers-heritage.json) |
 | Savannah Runnah | 243610 | [243610-savannah-runnah.json](./243610-savannah-runnah.json) |
 | Savant | 62872 | [62872-savant.json](./62872-savant.json) |
 | Savant: Ascent | 7879 | [7879-savant-ascent.json](./7879-savant-ascent.json) |
@@ -3200,7 +3199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scarlet Manor: The Heir | 272937 | [272937-scarlet-manor-the-heir.json](./272937-scarlet-manor-the-heir.json) |
 | Scarlet Meister | 375572 | [375572-scarlet-meister.json](./375572-scarlet-meister.json) |
 | Scarlet Midnight | 134856 | [134856-scarlet-midnight.json](./134856-scarlet-midnight.json) |
-| Scarlet Moon | 431509 | [431509-scarlet-moon.json](./431509-scarlet-moon.json) |
 | Scarlet Nexus: Bond Enhancement Pack 1 | 172786 | [172786-scarlet-nexus-bond-enhancement-pack-1.json](./172786-scarlet-nexus-bond-enhancement-pack-1.json) |
 | Scarlet Nexus: Bond Enhancement Pack 2 | 224474 | [224474-scarlet-nexus-bond-enhancement-pack-2.json](./224474-scarlet-nexus-bond-enhancement-pack-2.json) |
 | Scarlet Nexus: Brain Eater Pack 3 | 224473 | [224473-scarlet-nexus-brain-eater-pack-3.json](./224473-scarlet-nexus-brain-eater-pack-3.json) |
@@ -6562,10 +6560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sentimental Graffiti | 124264 | [124264-sentimental-graffiti.json](./124264-sentimental-graffiti.json) |
 | Sentimental Graffiti 2 | 130632 | [130632-sentimental-graffiti-2.json](./130632-sentimental-graffiti-2.json) |
 | Sentimental Graffiti Re | 408386 | [408386-sentimental-graffiti-re.json](./408386-sentimental-graffiti-re.json) |
-| Sentimental Graffiti Re: Animate Limited Set | 431536 | [431536-sentimental-graffiti-re-animate-limited-set.json](./431536-sentimental-graffiti-re-animate-limited-set.json) |
-| Sentimental Graffiti Re: Famitsu DX Pack | 431533 | [431533-sentimental-graffiti-re-famitsu-dx-pack.json](./431533-sentimental-graffiti-re-famitsu-dx-pack.json) |
-| Sentimental Graffiti Re: Melonbooks Limited Edition | 431535 | [431535-sentimental-graffiti-re-melonbooks-limited-edition.json](./431535-sentimental-graffiti-re-melonbooks-limited-edition.json) |
-| Sentimental Graffiti Re: WonderGOO Original Limited Set | 431534 | [431534-sentimental-graffiti-re-wondergoo-original-limited-set.json](./431534-sentimental-graffiti-re-wondergoo-original-limited-set.json) |
 | Sentimental Graffiti: Yakusoku | 419769 | [419769-sentimental-graffiti-yakusoku.json](./419769-sentimental-graffiti-yakusoku.json) |
 | Sentimental Journey | 268036 | [268036-sentimental-journey.json](./268036-sentimental-journey.json) |
 | Sentimental K | 132567 | [132567-sentimental-k.json](./132567-sentimental-k.json) |
@@ -11381,7 +11375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shufflepuck Cantina Deluxe | 62608 | [62608-shufflepuck-cantina-deluxe.json](./62608-shufflepuck-cantina-deluxe.json) |
 | Shuffles 'n Scuffles | 372701 | [372701-shuffles-n-scuffles.json](./372701-shuffles-n-scuffles.json) |
 | Shuffleshot | 39388 | [39388-shuffleshot.json](./39388-shuffleshot.json) |
-| Shufflewood | 431492 | [431492-shufflewood.json](./431492-shufflewood.json) |
 | Shuffs | 134253 | [134253-shuffs.json](./134253-shuffs.json) |
 | Shugo Chara! 3-tsu no Tamago to Koisuru Joker | 70669 | [70669-shugo-chara-3-tsu-no-tamago-to-koisuru-joker.json](./70669-shugo-chara-3-tsu-no-tamago-to-koisuru-joker.json) |
 | Shugo Chara! Amu no Niji-iro Chara Change | 70666 | [70666-shugo-chara-amu-no-niji-iro-chara-change.json](./70666-shugo-chara-amu-no-niji-iro-chara-change.json) |
@@ -15309,7 +15302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slaughter Cats | 235354 | [235354-slaughter-cats.json](./235354-slaughter-cats.json) |
 | Slaughter Horse 2 | 211133 | [211133-slaughter-horse-2.json](./211133-slaughter-horse-2.json) |
 | Slaughter Me Street: 1999 | 327276 | [327276-slaughter-me-street-1999.json](./327276-slaughter-me-street-1999.json) |
-| Slaughter of Luminance | 431493 | [431493-slaughter-of-luminance.json](./431493-slaughter-of-luminance.json) |
 | Slaughter Until Death | 274217 | [274217-slaughter-until-death.json](./274217-slaughter-until-death.json) |
 | Slaughter Void | 344076 | [344076-slaughter-void.json](./344076-slaughter-void.json) |
 | Slaughter: The Lost Outpost | 261038 | [261038-slaughter-the-lost-outpost.json](./261038-slaughter-the-lost-outpost.json) |
@@ -17450,7 +17442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snakes Subsonic | 133871 | [133871-snakes-subsonic.json](./133871-snakes-subsonic.json) |
 | Snakes vs. Tanks | 433318 | [433318-snakes-vs-tanks.json](./433318-snakes-vs-tanks.json) |
 | Snakes with Fists! | 343271 | [343271-snakes-with-fists.json](./343271-snakes-with-fists.json) |
-| Snakes, Ladders & Chaos! | 431499 | [431499-snakes-ladders-and-chaos.json](./431499-snakes-ladders-and-chaos.json) |
 | SnakEscape | 34278 | [34278-snakescape.json](./34278-snakescape.json) |
 | SnakEscape: Remastered | 129834 | [129834-snakescape-remastered.json](./129834-snakescape-remastered.json) |
 | SnakeScout | 102675 | [102675-snakescout.json](./102675-snakescout.json) |
@@ -18057,7 +18048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow White and the Seven Dwarfs | 77396 | [77396-snow-white-and-the-seven-dwarfs.json](./77396-snow-white-and-the-seven-dwarfs.json) |
 | Snow White Ashes | 289791 | [289791-snow-white-ashes.json](./289791-snow-white-ashes.json) |
 | Snow White in Happily Ever After | 42582 | [42582-snow-white-in-happily-ever-after.json](./42582-snow-white-in-happily-ever-after.json) |
-| Snow White in Wonderland | 431490 | [431490-snow-white-in-wonderland.json](./431490-snow-white-in-wonderland.json) |
 | Snow White Solitaire: Legacy of Dwarves | 81592 | [81592-snow-white-solitaire-legacy-of-dwarves.json](./81592-snow-white-solitaire-legacy-of-dwarves.json) |
 | Snow White: Counting Diamond Mine | 198897 | [198897-snow-white-counting-diamond-mine.json](./198897-snow-white-counting-diamond-mine.json) |
 | Snow White: Interactive Book | 256592 | [256592-snow-white-interactive-book.json](./256592-snow-white-interactive-book.json) |
@@ -18724,7 +18714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Softball: Breakthrough Gaming Arcade - 3 Player Cooperation Edition | 218190 | [218190-softball-breakthrough-gaming-arcade-3-player-cooperation-edition.json](./218190-softball-breakthrough-gaming-arcade-3-player-cooperation-edition.json) |
 | Softball: Breakthrough Gaming Arcade - 4 Player Cooperation Edition | 213633 | [213633-softball-breakthrough-gaming-arcade-4-player-cooperation-edition.json](./213633-softball-breakthrough-gaming-arcade-4-player-cooperation-edition.json) |
 | Softened Cookie | 74636 | [74636-softened-cookie.json](./74636-softened-cookie.json) |
-| Softest Sword | 431577 | [431577-softest-sword.json](./431577-softest-sword.json) |
 | Softie | 321304 | [321304-softie.json](./321304-softie.json) |
 | Softly Placed | 379978 | [379978-softly-placed.json](./379978-softly-placed.json) |
 | Softnauts the Game | 23908 | [23908-softnauts-the-game.json](./23908-softnauts-the-game.json) |
@@ -23595,7 +23584,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space, VR! | 32270 | [32270-space-vr.json](./32270-space-vr.json) |
 | Space: Breakthrough Gaming Arcade | 187672 | [187672-space-breakthrough-gaming-arcade.json](./187672-space-breakthrough-gaming-arcade.json) |
 | Space/Mech/Pilot | 139924 | [139924-space-mech-pilot.json](./139924-space-mech-pilot.json) |
-| Space/Off | 431515 | [431515-space-off.json](./431515-space-off.json) |
 | SpaceAgency | 63979 | [63979-spaceagency.json](./63979-spaceagency.json) |
 | SpaceAttack | 68428 | [68428-spaceattack.json](./68428-spaceattack.json) |
 | Spaceball | 112177 | [112177-spaceball.json](./112177-spaceball.json) |
@@ -28565,7 +28553,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars: Galactic Battlegrounds Saga | 35596 | [35596-star-wars-galactic-battlegrounds-saga.json](./35596-star-wars-galactic-battlegrounds-saga.json) |
 | Star Wars: Galactic Defense | 75565 | [75565-star-wars-galactic-defense.json](./75565-star-wars-galactic-defense.json) |
 | Star Wars: Galactic Laser Pinball Game | 205709 | [205709-star-wars-galactic-laser-pinball-game.json](./205709-star-wars-galactic-laser-pinball-game.json) |
-| Star Wars: Galactic Racer - Deluxe Edition | 431489 | [431489-star-wars-galactic-racer-deluxe-edition.json](./431489-star-wars-galactic-racer-deluxe-edition.json) |
 | Star Wars: Galaxies - Starter Kit | 77212 | [77212-star-wars-galaxies-starter-kit.json](./77212-star-wars-galaxies-starter-kit.json) |
 | Star Wars: Galaxy of Heroes | 19577 | [19577-star-wars-galaxy-of-heroes.json](./19577-star-wars-galaxy-of-heroes.json) |
 | Star Wars: Grand Collection | 343557 | [343557-star-wars-grand-collection.json](./343557-star-wars-grand-collection.json) |
@@ -32822,7 +32809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Streets of Rogue: Collector's Edition | 53680 | [53680-streets-of-rogue-collectors-edition.json](./53680-streets-of-rogue-collectors-edition.json) |
 | Streets of SimCity | 1497 | [1497-streets-of-simcity.json](./1497-streets-of-simcity.json) |
 | Streets of Slender-Man | 267952 | [267952-streets-of-slender-man.json](./267952-streets-of-slender-man.json) |
-| Streets of Southend | 431578 | [431578-streets-of-southend.json](./431578-streets-of-southend.json) |
 | Streetsad | 348285 | [348285-streetsad.json](./348285-streetsad.json) |
 | StreetStep: 21st Century Basketball | 244930 | [244930-streetstep-21st-century-basketball.json](./244930-streetstep-21st-century-basketball.json) |
 | StreetSync | 332983 | [332983-streetsync.json](./332983-streetsync.json) |
