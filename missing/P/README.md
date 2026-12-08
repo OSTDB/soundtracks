@@ -1801,6 +1801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Papa's Time Machine | 96843 | [96843-papas-time-machine.json](./96843-papas-time-machine.json) |
 | Papa's Wingeria | 130765 | [130765-papas-wingeria.json](./130765-papas-wingeria.json) |
 | Papabile | 420058 | [420058-papabile.json](./420058-papabile.json) |
+| Papadones | 433418 | [433418-papadones.json](./433418-papadones.json) |
 | Papair | 57148 | [57148-papair.json](./57148-papair.json) |
 | Papao: The Legend of the Bogeyman | 372544 | [372544-papao-the-legend-of-the-bogeyman.json](./372544-papao-the-legend-of-the-bogeyman.json) |
 | Paparazi | 272503 | [272503-paparazi.json](./272503-paparazi.json) |
@@ -11574,6 +11575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plinio Needs a Hand | 291089 | [291089-plinio-needs-a-hand.json](./291089-plinio-needs-a-hand.json) |
 | Plink by Pokerist | 401764 | [401764-plink-by-pokerist.json](./401764-plink-by-pokerist.json) |
 | Plink Game | 239187 | [239187-plink-game.json](./239187-plink-game.json) |
+| Plink Lab | 433456 | [433456-plink-lab.json](./433456-plink-lab.json) |
 | Plink Void | 413499 | [413499-plink-void.json](./413499-plink-void.json) |
 | Plinko Dungeon | 408390 | [408390-plinko-dungeon.json](./408390-plinko-dungeon.json) |
 | Plinko Panic! | 189203 | [189203-plinko-panic.json](./189203-plinko-panic.json) |
@@ -11757,6 +11759,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plushy Store Tidy Up | 414042 | [414042-plushy-store-tidy-up.json](./414042-plushy-store-tidy-up.json) |
 | Plushy's Playground: Into the Slide | 413207 | [413207-plushys-playground-into-the-slide.json](./413207-plushys-playground-into-the-slide.json) |
 | Plusris | 316074 | [316074-plusris.json](./316074-plusris.json) |
+| Plussion | 433468 | [433468-plussion.json](./433468-plussion.json) |
 | Plust: Loving U So True | 239874 | [239874-plust-loving-u-so-true.json](./239874-plust-loving-u-so-true.json) |
 | Pluszaki Rozrabiaki: Skarb na dnie wanny | 424180 | [424180-pluszaki-rozrabiaki-skarb-na-dnie-wanny.json](./424180-pluszaki-rozrabiaki-skarb-na-dnie-wanny.json) |
 | Pluszle: Brain Logic Game | 99844 | [99844-pluszle-brain-logic-game.json](./99844-pluszle-brain-logic-game.json) |
@@ -13634,6 +13637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokor | 397770 | [397770-pokor.json](./397770-pokor.json) |
 | Pokorama | 424478 | [424478-pokorama.json](./424478-pokorama.json) |
 | Pokosuka Racing | 408945 | [408945-pokosuka-racing.json](./408945-pokosuka-racing.json) |
+| Pokremental | 433454 | [433454-pokremental.json](./433454-pokremental.json) |
 | Pokris | 116099 | [116099-pokris.json](./116099-pokris.json) |
 | Pokubittu | 97836 | [97836-pokubittu.json](./97836-pokubittu.json) |
 | Polandball Go | 376047 | [376047-polandball-go.json](./376047-polandball-go.json) |
