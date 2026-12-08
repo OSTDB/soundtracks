@@ -5253,6 +5253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secret Command | 213265 | [213265-secret-command.json](./213265-secret-command.json) |
 | Secret Crossing | 225647 | [225647-secret-crossing.json](./225647-secret-crossing.json) |
 | Secret Crush: Unrequited Love | 370279 | [370279-secret-crush-unrequited-love.json](./370279-secret-crush-unrequited-love.json) |
+| Secret Daifugo | 433665 | [433665-secret-daifugo.json](./433665-secret-daifugo.json) |
 | Secret Diaries: Manage a Manor | 234101 | [234101-secret-diaries-manage-a-manor.json](./234101-secret-diaries-manage-a-manor.json) |
 | Secret Diaries: Royal Wedding | 336974 | [336974-secret-diaries-royal-wedding.json](./336974-secret-diaries-royal-wedding.json) |
 | Secret Dimension | 234103 | [234103-secret-dimension.json](./234103-secret-dimension.json) |
@@ -13970,6 +13971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skatebound | 400494 | [400494-skatebound.json](./400494-skatebound.json) |
 | Skatebug | 413101 | [413101-skatebug.json](./413101-skatebug.json) |
 | SkateCat | 302250 | [302250-skatecat.json](./302250-skatecat.json) |
+| SkateFPS | 433709 | [433709-skatefps.json](./433709-skatefps.json) |
 | Skategirl Destroys the Universe | 147275 | [147275-skategirl-destroys-the-universe.json](./147275-skategirl-destroys-the-universe.json) |
 | Skatehouse | 325338 | [325338-skatehouse.json](./325338-skatehouse.json) |
 | SkateLab | 300463 | [300463-skatelab.json](./300463-skatelab.json) |
@@ -16590,6 +16592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Small Town Detective in Where are Ray And Cooper | 310586 | [310586-small-town-detective-in-where-are-ray-and-cooper.json](./310586-small-town-detective-in-where-are-ray-and-cooper.json) |
 | Small Town Emo | 251800 | [251800-small-town-emo.json](./251800-small-town-emo.json) |
 | Small Town Filled With Cats | 392559 | [392559-small-town-filled-with-cats.json](./392559-small-town-filled-with-cats.json) |
+| Small Town Racing: Idle | 433661 | [433661-small-town-racing-idle.json](./433661-small-town-racing-idle.json) |
 | Small Town Robot | 151288 | [151288-small-town-robot.json](./151288-small-town-robot.json) |
 | Small Town Rocket Ship | 183199 | [183199-small-town-rocket-ship.json](./183199-small-town-rocket-ship.json) |
 | Small Town Terrors: Galdor's Bluff | 79248 | [79248-small-town-terrors-galdors-bluff.json](./79248-small-town-terrors-galdors-bluff.json) |
@@ -18271,6 +18274,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnowRunner: Year 3 Pass | 230832 | [230832-snowrunner-year-3-pass.json](./230832-snowrunner-year-3-pass.json) |
 | SnowRunner: Year 4 Pass | 284961 | [284961-snowrunner-year-4-pass.json](./284961-snowrunner-year-4-pass.json) |
 | SnowRunner: Year 5 Pass | 397753 | [397753-snowrunner-year-5-pass.json](./397753-snowrunner-year-5-pass.json) |
+| Snowsalvo: Snowball Battle | 433712 | [433712-snowsalvo-snowball-battle.json](./433712-snowsalvo-snowball-battle.json) |
 | Snowscape | 364868 | [364868-snowscape.json](./364868-snowscape.json) |
 | Snowscapes | 244145 | [244145-snowscapes.json](./244145-snowscapes.json) |
 | Snowset | 180391 | [180391-snowset.json](./180391-snowset.json) |
@@ -24719,6 +24723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellbreak: Chapter 2 - The Fracture | 183140 | [183140-spellbreak-chapter-2-the-fracture.json](./183140-spellbreak-chapter-2-the-fracture.json) |
 | Spellbreak: Chapter 3 - The Wardens | 182495 | [182495-spellbreak-chapter-3-the-wardens.json](./182495-spellbreak-chapter-3-the-wardens.json) |
 | Spellbreaker | 1949 | [1949-spellbreaker.json](./1949-spellbreaker.json) |
+| Spellbreaker | 433684 | [433684-spellbreaker.json](./433684-spellbreaker.json) |
 | Spellbrew Express | 296361 | [296361-spellbrew-express.json](./296361-spellbrew-express.json) |
 | Spellbroken | 152012 | [152012-spellbroken.json](./152012-spellbroken.json) |
 | Spellbrush’s Tactical Game | 402685 | [402685-spellbrush-s-tactical-game.json](./402685-spellbrush-s-tactical-game.json) |
@@ -29946,6 +29951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stay | 261689 | [261689-stay.json](./261689-stay.json) |
 | Stay | 348238 | [348238-stay.json](./348238-stay.json) |
 | STAY | 150507 | [150507-stay.json](./150507-stay.json) |
+| Stay Afloat | 433693 | [433693-stay-afloat.json](./433693-stay-afloat.json) |
 | Stay Alight | 35890 | [35890-stay-alight.json](./35890-stay-alight.json) |
 | Stay Alive | 197373 | [197373-stay-alive.json](./197373-stay-alive.json) |
 | Stay Alive | 201419 | [201419-stay-alive.json](./201419-stay-alive.json) |
@@ -41513,6 +41519,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Symphony of War II: Dominion | 431264 | [431264-symphony-of-war-ii-dominion.json](./431264-symphony-of-war-ii-dominion.json) |
 | Symphony of War: Legends | 252370 | [252370-symphony-of-war-legends.json](./252370-symphony-of-war-legends.json) |
 | Symphony of War: The Nephilim Saga | 192840 | [192840-symphony-of-war-the-nephilim-saga.json](./192840-symphony-of-war-the-nephilim-saga.json) |
+| Symphony of War: The Nephilim Saga - Hold the Line | 433697 | [433697-symphony-of-war-the-nephilim-saga-hold-the-line.json](./433697-symphony-of-war-the-nephilim-saga-hold-the-line.json) |
 | Symphony Worlds | 59808 | [59808-symphony-worlds.json](./59808-symphony-worlds.json) |
 | SymphonyRecomp | 412328 | [412328-symphonyrecomp.json](./412328-symphonyrecomp.json) |
 | Symphorix | 333400 | [333400-symphorix.json](./333400-symphorix.json) |
