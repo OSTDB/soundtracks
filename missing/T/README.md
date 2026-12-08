@@ -15984,7 +15984,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mine Song But It's In A Playable Doom WAD | 331156 | [331156-the-mine-song-but-its-in-a-playable-doom-wad.json](./331156-the-mine-song-but-its-in-a-playable-doom-wad.json) |
 | The Minecraft tribute game | 46077 | [46077-the-minecraft-tribute-game.json](./46077-the-minecraft-tribute-game.json) |
 | The Miner Digs | 185413 | [185413-the-miner-digs.json](./185413-the-miner-digs.json) |
-| The Miner Was Replaced | 432025 | [432025-the-miner-was-replaced.json](./432025-the-miner-was-replaced.json) |
 | The Miner's Routine | 421317 | [421317-the-miners-routine.json](./421317-the-miners-routine.json) |
 | The Miners | 31215 | [31215-the-miners.json](./31215-the-miners.json) |
 | The Mines of Morseph | 55289 | [55289-the-mines-of-morseph.json](./55289-the-mines-of-morseph.json) |
