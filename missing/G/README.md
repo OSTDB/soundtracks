@@ -2451,7 +2451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaslamp Cases XIII: The Crimson Portrait | 393710 | [393710-gaslamp-cases-xiii-the-crimson-portrait.json](./393710-gaslamp-cases-xiii-the-crimson-portrait.json) |
 | Gaslamp Cases: The Deadly Machine | 171648 | [171648-gaslamp-cases-the-deadly-machine.json](./171648-gaslamp-cases-the-deadly-machine.json) |
 | Gaslift: A Chair Horror | 414311 | [414311-gaslift-a-chair-horror.json](./414311-gaslift-a-chair-horror.json) |
-| Gaslight | 431527 | [431527-gaslight.json](./431527-gaslight.json) |
 | Gaslighters | 348668 | [348668-gaslighters.json](./348668-gaslighters.json) |
 | Gaslit Bay | 405686 | [405686-gaslit-bay.json](./405686-gaslit-bay.json) |
 | Gasnator | 229796 | [229796-gasnator.json](./229796-gasnator.json) |
@@ -3107,7 +3106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gems of Amazon | 146509 | [146509-gems-of-amazon.json](./146509-gems-of-amazon.json) |
 | Gems of Destiny: Homeless Dwarf | 204027 | [204027-gems-of-destiny-homeless-dwarf.json](./204027-gems-of-destiny-homeless-dwarf.json) |
 | Gems of Destiny: Magic Rescue | 416696 | [416696-gems-of-destiny-magic-rescue.json](./416696-gems-of-destiny-magic-rescue.json) |
-| Gems of Destiny: New Year | 431569 | [431569-gems-of-destiny-new-year.json](./431569-gems-of-destiny-new-year.json) |
 | Gems of Egypt | 395773 | [395773-gems-of-egypt.json](./395773-gems-of-egypt.json) |
 | Gems Of Evolution | 278917 | [278917-gems-of-evolution.json](./278917-gems-of-evolution.json) |
 | Gems of Fate: the Charmed King | 133426 | [133426-gems-of-fate-the-charmed-king.json](./133426-gems-of-fate-the-charmed-king.json) |
@@ -4197,7 +4195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghetto Golf | 91860 | [91860-ghetto-golf.json](./91860-ghetto-golf.json) |
 | Ghetto Zombies: Graffiti Squad | 255711 | [255711-ghetto-zombies-graffiti-squad.json](./255711-ghetto-zombies-graffiti-squad.json) |
 | GHGuessr | 294541 | [294541-ghguessr.json](./294541-ghguessr.json) |
-| Ghillie Wars | 431541 | [431541-ghillie-wars.json](./431541-ghillie-wars.json) |
 | Ghlobot Shift | 366113 | [366113-ghlobot-shift.json](./366113-ghlobot-shift.json) |
 | Gholazon X | 143837 | [143837-gholazon-x.json](./143837-gholazon-x.json) |
 | Ghone is gone | 128219 | [128219-ghone-is-gone.json](./128219-ghone-is-gone.json) |
@@ -5654,7 +5651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glimmer Fighters | 341727 | [341727-glimmer-fighters.json](./341727-glimmer-fighters.json) |
 | Glimmer in Mirror | 139576 | [139576-glimmer-in-mirror.json](./139576-glimmer-in-mirror.json) |
 | Glimmerati | 6263 | [6263-glimmerati.json](./6263-glimmerati.json) |
-| Glimmerholt | 431495 | [431495-glimmerholt.json](./431495-glimmerholt.json) |
 | Glimmers of the Past | 409774 | [409774-glimmers-of-the-past.json](./409774-glimmers-of-the-past.json) |
 | Glimpo | 414380 | [414380-glimpo.json](./414380-glimpo.json) |
 | Glimpse | 235988 | [235988-glimpse.json](./235988-glimpse.json) |
@@ -9571,7 +9567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave Misfortune | 421731 | [421731-grave-misfortune.json](./421731-grave-misfortune.json) |
 | Grave Mistakes | 421041 | [421041-grave-mistakes.json](./421041-grave-mistakes.json) |
 | Grave Odds | 424537 | [424537-grave-odds.json](./424537-grave-odds.json) |
-| Grave of Stars | 431494 | [431494-grave-of-stars.json](./431494-grave-of-stars.json) |
 | Grave of the Petrified | 132476 | [132476-grave-of-the-petrified.json](./132476-grave-of-the-petrified.json) |
 | Grave of Träumerei | 229414 | [229414-grave-of-traumerei.json](./229414-grave-of-traumerei.json) |
 | Grave of Voices | 375610 | [375610-grave-of-voices.json](./375610-grave-of-voices.json) |
@@ -12885,7 +12880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guns of Survivor | 193829 | [193829-guns-of-survivor.json](./193829-guns-of-survivor.json) |
 | Guns on Wheels | 343618 | [343618-guns-on-wheels.json](./343618-guns-on-wheels.json) |
 | Guns Royale | 77522 | [77522-guns-royale.json](./77522-guns-royale.json) |
-| Guns Rush | 431556 | [431556-guns-rush.json](./431556-guns-rush.json) |
 | Guns That Go Ribbit! | 420113 | [420113-guns-that-go-ribbit.json](./420113-guns-that-go-ribbit.json) |
 | Guns Undarkness | 211618 | [211618-guns-undarkness.json](./211618-guns-undarkness.json) |
 | Guns Up! | 11200 | [11200-guns-up.json](./11200-guns-up.json) |
