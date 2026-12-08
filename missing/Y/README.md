@@ -250,6 +250,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yami no Ketsuzoku: The Predestined Homicides #2 - Kanketsu-hen | 112036 | [112036-yami-no-ketsuzoku-the-predestined-homicides-2-kanketsu-hen.json](./112036-yami-no-ketsuzoku-the-predestined-homicides-2-kanketsu-hen.json) |
 | Yami no Koe | 275312 | [275312-yami-no-koe.json](./275312-yami-no-koe.json) |
 | Yami no Koe II | 308248 | [308248-yami-no-koe-ii.json](./308248-yami-no-koe-ii.json) |
+| Yami no Koe Zero | 433411 | [433411-yami-no-koe-zero.json](./433411-yami-no-koe-zero.json) |
 | Yami no Rumia | 205171 | [205171-yami-no-rumia.json](./205171-yami-no-rumia.json) |
 | Yami no Ryuuou Hadesu no Monshou | 202322 | [202322-yami-no-ryuuou-hadesu-no-monshou.json](./202322-yami-no-ryuuou-hadesu-no-monshou.json) |
 | Yami Protocol | 340635 | [340635-yami-protocol.json](./340635-yami-protocol.json) |
@@ -1740,6 +1741,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yourself!Fitness | 5029 | [5029-yourself-fitness.json](./5029-yourself-fitness.json) |
 | yourSudoku | 94797 | [94797-yoursudoku.json](./94797-yoursudoku.json) |
 | YourToy and Dying: Reborn Horror Game Bundle | 247581 | [247581-yourtoy-and-dying-reborn-horror-game-bundle.json](./247581-yourtoy-and-dying-reborn-horror-game-bundle.json) |
+| Yousai Sensen | 433440 | [433440-yousai-sensen.json](./433440-yousai-sensen.json) |
 | Yousei | 62968 | [62968-yousei.json](./62968-yousei.json) |
 | Yousei Daisensou: Touhou Sangetsusei | 27172 | [27172-yousei-daisensou-touhou-sangetsusei.json](./27172-yousei-daisensou-touhou-sangetsusei.json) |
 | Yousei no Zakkaya-san | 426556 | [426556-yousei-no-zakkaya-san.json](./426556-yousei-no-zakkaya-san.json) |
