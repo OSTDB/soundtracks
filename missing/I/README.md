@@ -4329,7 +4329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | InfiniSweeper | 375573 | [375573-infinisweeper.json](./375573-infinisweeper.json) |
 | Infinita Strada | 61682 | [61682-infinita-strada.json](./61682-infinita-strada.json) |
 | Infinita Strada Hana | 395246 | [395246-infinita-strada-hana.json](./395246-infinita-strada-hana.json) |
-| Infinitactics | 431929 | [431929-infinitactics.json](./431929-infinitactics.json) |
 | InfinitasDM: Teeth of the Bloodwolf | 174506 | [174506-infinitasdm-teeth-of-the-bloodwolf.json](./174506-infinitasdm-teeth-of-the-bloodwolf.json) |
 | Infinite Abyss | 132528 | [132528-infinite-abyss.json](./132528-infinite-abyss.json) |
 | Infinite Adventure | 215824 | [215824-infinite-adventure.json](./215824-infinite-adventure.json) |
