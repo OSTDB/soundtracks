@@ -150,7 +150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wagon | 258048 | [258048-wagon.json](./258048-wagon.json) |
 | Wagon 00 | 390998 | [390998-wagon-00.json](./390998-wagon-00.json) |
 | Wagon Gloom | 288474 | [288474-wagon-gloom.json](./288474-wagon-gloom.json) |
-| Wagon Keep | 431487 | [431487-wagon-keep.json](./431487-wagon-keep.json) |
 | Wagon Run | 430097 | [430097-wagon-run.json](./430097-wagon-run.json) |
 | Wagon Wreck | 109943 | [109943-wagon-wreck.json](./109943-wagon-wreck.json) |
 | Wagotabi | 283132 | [283132-wagotabi.json](./283132-wagotabi.json) |
@@ -221,7 +220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waifu Fight: Dango Style | 90777 | [90777-waifu-fight-dango-style.json](./90777-waifu-fight-dango-style.json) |
 | Waifu Fighter: Family Friendly | 236311 | [236311-waifu-fighter-family-friendly.json](./236311-waifu-fighter-family-friendly.json) |
 | Waifu Force | 264527 | [264527-waifu-force.json](./264527-waifu-force.json) |
-| Waifu Gamers | 431522 | [431522-waifu-gamers.json](./431522-waifu-gamers.json) |
 | Waifu Hell | 277553 | [277553-waifu-hell.json](./277553-waifu-hell.json) |
 | Waifu Hunter - Secret of Pirates | 112806 | [112806-waifu-hunter-secret-of-pirates.json](./112806-waifu-hunter-secret-of-pirates.json) |
 | Waifu Hunter: Episode 1 - The Runaway Samurai | 110541 | [110541-waifu-hunter-episode-1-the-runaway-samurai.json](./110541-waifu-hunter-episode-1-the-runaway-samurai.json) |
@@ -2448,7 +2446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warspear Online | 87077 | [87077-warspear-online.json](./87077-warspear-online.json) |
 | WarSphere | 253459 | [253459-warsphere.json](./253459-warsphere.json) |
 | WarSphere: The Worthy Branch | 289901 | [289901-warsphere-the-worthy-branch.json](./289901-warsphere-the-worthy-branch.json) |
-| Warspire | 431529 | [431529-warspire.json](./431529-warspire.json) |
 | Warspirits | 297483 | [297483-warspirits.json](./297483-warspirits.json) |
 | Warsport | 93325 | [93325-warsport.json](./93325-warsport.json) |
 | Warstead | 422825 | [422825-warstead.json](./422825-warstead.json) |
@@ -4436,7 +4433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Time Is It | 168715 | [168715-what-time-is-it.json](./168715-what-time-is-it.json) |
 | What Time is it? | 372192 | [372192-what-time-is-it.json](./372192-what-time-is-it.json) |
 | What Trash? | 158684 | [158684-what-trash.json](./158684-what-trash.json) |
-| What Uncle Left | 431467 | [431467-what-uncle-left.json](./431467-what-uncle-left.json) |
 | What Walks on Four Legs | 341976 | [341976-what-walks-on-four-legs.json](./341976-what-walks-on-four-legs.json) |
 | What Was | 372210 | [372210-what-was.json](./372210-what-was.json) |
 | What Was Here? 1-Minute Memory Quiz!! | 420687 | [420687-what-was-here-1-minute-memory-quiz.json](./420687-what-was-here-1-minute-memory-quiz.json) |
@@ -7147,7 +7143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wipe Off | 359314 | [359314-wipe-off.json](./359314-wipe-off.json) |
 | Wipe Out | 18160 | [18160-wipe-out.json](./18160-wipe-out.json) |
 | Wipe Out VR | 81248 | [81248-wipe-out-vr.json](./81248-wipe-out-vr.json) |
-| Wipe Them Out! | 431516 | [431516-wipe-them-out.json](./431516-wipe-them-out.json) |
 | Wiped Clean | 350961 | [350961-wiped-clean.json](./350961-wiped-clean.json) |
 | Wipeout | 1083 | [1083-wipeout.json](./1083-wipeout.json) |
 | Wipeout | 109445 | [109445-wipeout.json](./109445-wipeout.json) |
