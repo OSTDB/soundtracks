@@ -1158,7 +1158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultraman: Ultraman Chinou UP Dai Sakusen | 63941 | [63941-ultraman-ultraman-chinou-up-dai-sakusen.json](./63941-ultraman-ultraman-chinou-up-dai-sakusen.json) |
 | Ultramarine | 270843 | [270843-ultramarine.json](./270843-ultramarine.json) |
 | Ultramarine | 393561 | [393561-ultramarine.json](./393561-ultramarine.json) |
-| Ultramarine Blossoms | 431975 | [431975-ultramarine-blossoms.json](./431975-ultramarine-blossoms.json) |
 | Ultramarine: The Retro Game | 400450 | [400450-ultramarine-the-retro-game.json](./400450-ultramarine-the-retro-game.json) |
 | Ultramarinos Simulator | 431464 | [431464-ultramarinos-simulator.json](./431464-ultramarinos-simulator.json) |
 | Ultramassive | 263978 | [263978-ultramassive.json](./263978-ultramassive.json) |
@@ -1882,7 +1881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Castle | 275663 | [275663-under-the-castle.json](./275663-under-the-castle.json) |
 | Under The Concrete Wave | 306068 | [306068-under-the-concrete-wave.json](./306068-under-the-concrete-wave.json) |
 | Under the Counter | 149686 | [149686-under-the-counter.json](./149686-under-the-counter.json) |
-| Under the Counter | 432112 | [432112-under-the-counter.json](./432112-under-the-counter.json) |
 | Under The Crisis: Dárlia Island Remaster | 350716 | [350716-under-the-crisis-darlia-island-remaster.json](./350716-under-the-crisis-darlia-island-remaster.json) |
 | Under the Disco Lights: 80's Bar Simulator | 348678 | [348678-under-the-disco-lights-80s-bar-simulator.json](./348678-under-the-disco-lights-80s-bar-simulator.json) |
 | Under the Earth | 428550 | [428550-under-the-earth.json](./428550-under-the-earth.json) |
@@ -2087,7 +2085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Underneath | 128048 | [128048-underneath.json](./128048-underneath.json) |
 | Underneath | 177545 | [177545-underneath.json](./177545-underneath.json) |
 | Underneath | 380743 | [380743-underneath.json](./380743-underneath.json) |
-| Undernest | 432129 | [432129-undernest.json](./432129-undernest.json) |
 | UnderOneRoof | 270095 | [270095-underoneroof.json](./270095-underoneroof.json) |
 | Underpacked! | 347794 | [347794-underpacked.json](./347794-underpacked.json) |
 | Underpaid | 423856 | [423856-underpaid.json](./423856-underpaid.json) |
@@ -2390,7 +2387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfinished | 297902 | [297902-unfinished.json](./297902-unfinished.json) |
 | Unfinished 2 | 338589 | [338589-unfinished-2.json](./338589-unfinished-2.json) |
 | Unfinished Battle | 89389 | [89389-unfinished-battle.json](./89389-unfinished-battle.json) |
-| Unfit | 431941 | [431941-unfit.json](./431941-unfit.json) |
 | Unfolded Cube | 295321 | [295321-unfolded-cube.json](./295321-unfolded-cube.json) |
 | Unfolded: Camellia Tales | 146049 | [146049-unfolded-camellia-tales.json](./146049-unfolded-camellia-tales.json) |
 | Unfolding Engine: Paint a Game | 112822 | [112822-unfolding-engine-paint-a-game.json](./112822-unfolding-engine-paint-a-game.json) |
