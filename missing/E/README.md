@@ -851,7 +851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echelon | 55093 | [55093-echelon.json](./55093-echelon.json) |
 | Echelon 2D | 24460 | [24460-echelon-2d.json](./24460-echelon-2d.json) |
 | Echelon: Explore, Discover and Eliminate | 61837 | [61837-echelon-explore-discover-and-eliminate.json](./61837-echelon-explore-discover-and-eliminate.json) |
-| Echeross | 430763 | [430763-echeross.json](./430763-echeross.json) |
 | Echidna Wars DX | 382894 | [382894-echidna-wars-dx.json](./382894-echidna-wars-dx.json) |
 | Echo | 136715 | [136715-echo.json](./136715-echo.json) |
 | Echo | 177546 | [177546-echo.json](./177546-echo.json) |
@@ -8128,7 +8127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everyday Soccer | 61342 | [61342-everyday-soccer.json](./61342-everyday-soccer.json) |
 | Everyday Sororicide | 380679 | [380679-everyday-sororicide.json](./380679-everyday-sororicide.json) |
 | Everyday Spelunker | 62301 | [62301-everyday-spelunker.json](./62301-everyday-spelunker.json) |
-| Everyday Titfuck with Vel | 430787 | [430787-everyday-titfuck-with-vel.json](./430787-everyday-titfuck-with-vel.json) |
 | Everyday Today's Menu for Emiya Family | 146416 | [146416-everyday-todays-menu-for-emiya-family.json](./146416-everyday-todays-menu-for-emiya-family.json) |
 | Everyday Today's Menu for Emiya Family: Lancer Scenario Pack | 238000 | [238000-everyday-todays-menu-for-emiya-family-lancer-scenario-pack.json](./238000-everyday-todays-menu-for-emiya-family-lancer-scenario-pack.json) |
 | Everyone Fights | 339776 | [339776-everyone-fights.json](./339776-everyone-fights.json) |
@@ -8164,7 +8162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everything Is Gun! | 403363 | [403363-everything-is-gun.json](./403363-everything-is-gun.json) |
 | Everything is Mayo | 121326 | [121326-everything-is-mayo.json](./121326-everything-is-mayo.json) |
 | Everything Must Fit! | 418136 | [418136-everything-must-fit.json](./418136-everything-must-fit.json) |
-| Everything Must Word | 430864 | [430864-everything-must-word.json](./430864-everything-must-word.json) |
 | Everything Nice | 54009 | [54009-everything-nice.json](./54009-everything-nice.json) |
 | Everything Store | 391194 | [391194-everything-store.json](./391194-everything-store.json) |
 | Everything Will Be Fine! | 393969 | [393969-everything-will-be-fine.json](./393969-everything-will-be-fine.json) |
