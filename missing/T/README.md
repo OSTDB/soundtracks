@@ -3027,7 +3027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tasty Words - Free Word Games | 105973 | [105973-tasty-words-free-word-games.json](./105973-tasty-words-free-word-games.json) |
 | Tasu Bowl | 349101 | [349101-tasu-bowl.json](./349101-tasu-bowl.json) |
 | Tasukemono | 250766 | [250766-tasukemono.json](./250766-tasukemono.json) |
-| Tatakabu-Do: Hammer and Helmet | 430890 | [430890-tatakabu-do-hammer-and-helmet.json](./430890-tatakabu-do-hammer-and-helmet.json) |
 | Tatakae Butasan | 221579 | [221579-tatakae-butasan.json](./221579-tatakae-butasan.json) |
 | Tatakae RX! | 218246 | [218246-tatakae-rx.json](./218246-tatakae-rx.json) |
 | Tatakae! Draft Redder | 385811 | [385811-tatakae-draft-redder.json](./385811-tatakae-draft-redder.json) |
@@ -8069,7 +8068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cardian: Light the Shrines | 418698 | [418698-the-cardian-light-the-shrines.json](./418698-the-cardian-light-the-shrines.json) |
 | The Cardinal of the Kremlin | 14382 | [14382-the-cardinal-of-the-kremlin.json](./14382-the-cardinal-of-the-kremlin.json) |
 | The Cardinal Park Case | 427237 | [427237-the-cardinal-park-case.json](./427237-the-cardinal-park-case.json) |
-| The Cardkov | 430804 | [430804-the-cardkov.json](./430804-the-cardkov.json) |
 | The Cards Never Lie | 185402 | [185402-the-cards-never-lie.json](./185402-the-cards-never-lie.json) |
 | The Cards You're Dealt | 182877 | [182877-the-cards-youre-dealt.json](./182877-the-cards-youre-dealt.json) |
 | The Caregiver | 143687 | [143687-the-caregiver.json](./143687-the-caregiver.json) |
@@ -10251,7 +10249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The End: Pronton | 240749 | [240749-the-end-pronton.json](./240749-the-end-pronton.json) |
 | The Endarkenment | 292559 | [292559-the-endarkenment.json](./292559-the-endarkenment.json) |
 | The Endgame | 261621 | [261621-the-endgame.json](./261621-the-endgame.json) |
-| The Endgame Is Me | 430896 | [430896-the-endgame-is-me.json](./430896-the-endgame-is-me.json) |
 | The Endless Adventure | 165686 | [165686-the-endless-adventure.json](./165686-the-endless-adventure.json) |
 | The Endless Backgate | 372807 | [372807-the-endless-backgate.json](./372807-the-endless-backgate.json) |
 | The Endless Dream | 253833 | [253833-the-endless-dream.json](./253833-the-endless-dream.json) |
@@ -31102,7 +31099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower Brawl | 252430 | [252430-tower-brawl.json](./252430-tower-brawl.json) |
 | Tower Builder | 105804 | [105804-tower-builder.json](./105804-tower-builder.json) |
 | Tower Builder | 259157 | [259157-tower-builder.json](./259157-tower-builder.json) |
-| Tower Call | 430805 | [430805-tower-call.json](./430805-tower-call.json) |
 | Tower Clash | 200005 | [200005-tower-clash.json](./200005-tower-clash.json) |
 | Tower Climb | 125754 | [125754-tower-climb.json](./125754-tower-climb.json) |
 | Tower Color | 254180 | [254180-tower-color.json](./254180-tower-color.json) |
@@ -34365,7 +34361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Transformers: Decepticons | 206749 | [206749-transformers-decepticons.json](./206749-transformers-decepticons.json) |
 | Transformers: Earth Wars | 58345 | [58345-transformers-earth-wars.json](./58345-transformers-earth-wars.json) |
 | Transformers: Earthspark - Expedition | 254819 | [254819-transformers-earthspark-expedition.json](./254819-transformers-earthspark-expedition.json) |
-| Transformers: Eternal War | 430772 | [430772-transformers-eternal-war.json](./430772-transformers-eternal-war.json) |
 | Transformers: Fall of Cybertron | 8361 | [8361-transformers-fall-of-cybertron.json](./8361-transformers-fall-of-cybertron.json) |
 | Transformers: Fall of Cybertron - Dinobot Destructor Pack | 235422 | [235422-transformers-fall-of-cybertron-dinobot-destructor-pack.json](./235422-transformers-fall-of-cybertron-dinobot-destructor-pack.json) |
 | Transformers: Fall of Cybertron - Massive Fury Pack | 235518 | [235518-transformers-fall-of-cybertron-massive-fury-pack.json](./235518-transformers-fall-of-cybertron-massive-fury-pack.json) |
@@ -36236,7 +36231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trooper Truck | 62609 | [62609-trooper-truck.json](./62609-trooper-truck.json) |
 | Troopers | 264498 | [264498-troopers.json](./264498-troopers.json) |
 | Troopstuck | 278344 | [278344-troopstuck.json](./278344-troopstuck.json) |
-| Tropalm | 430900 | [430900-tropalm.json](./430900-tropalm.json) |
 | Trope Tales | 290825 | [290825-trope-tales.json](./290825-trope-tales.json) |
 | Trophiends | 409897 | [409897-trophiends.json](./409897-trophiends.json) |
 | Trophies | 286064 | [286064-trophies.json](./286064-trophies.json) |
@@ -36515,7 +36509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truck Racer | 81537 | [81537-truck-racer.json](./81537-truck-racer.json) |
 | Truck Racing | 89072 | [89072-truck-racing.json](./89072-truck-racing.json) |
 | Truck Racing 2 | 43540 | [43540-truck-racing-2.json](./43540-truck-racing-2.json) |
-| Truck Racing by Renault Trucks | 430863 | [430863-truck-racing-by-renault-trucks.json](./430863-truck-racing-by-renault-trucks.json) |
 | Truck Racing Simulator | 391348 | [391348-truck-racing-simulator.json](./391348-truck-racing-simulator.json) |
 | Truck Raid | 252816 | [252816-truck-raid.json](./252816-truck-raid.json) |
 | Truck Rally | 342608 | [342608-truck-rally.json](./342608-truck-rally.json) |
