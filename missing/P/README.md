@@ -2266,7 +2266,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paradise Heights | 57596 | [57596-paradise-heights.json](./57596-paradise-heights.json) |
 | Paradise Heights GB | 330593 | [330593-paradise-heights-gb.json](./330593-paradise-heights-gb.json) |
 | Paradise Homeland | 217242 | [217242-paradise-homeland.json](./217242-paradise-homeland.json) |
-| Paradise in a Room | 430869 | [430869-paradise-in-a-room.json](./430869-paradise-in-a-room.json) |
 | Paradise in Microdot | 293282 | [293282-paradise-in-microdot.json](./293282-paradise-in-microdot.json) |
 | Paradise Inc | 368095 | [368095-paradise-inc.json](./368095-paradise-inc.json) |
 | Paradise Island | 16588 | [16588-paradise-island.json](./16588-paradise-island.json) |
@@ -3158,7 +3157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paso Comic PuruPuru Paradise: Santa Claus Tokushuu | 62213 | [62213-paso-comic-purupuru-paradise-santa-claus-tokushuu.json](./62213-paso-comic-purupuru-paradise-santa-claus-tokushuu.json) |
 | Paso Pico McDonald's de Asobo! | 202088 | [202088-paso-pico-mcdonalds-de-asobo.json](./202088-paso-pico-mcdonalds-de-asobo.json) |
 | PASS | 360680 | [360680-pass.json](./360680-pass.json) |
-| Pass and Play Games | 430872 | [430872-pass-and-play-games.json](./430872-pass-and-play-games.json) |
 | PASS Fortress | 342965 | [342965-pass-fortress.json](./342965-pass-fortress.json) |
 | Pass It | 433918 | [433918-pass-it.json](./433918-pass-it.json) |
 | Pass On | 183076 | [183076-pass-on.json](./183076-pass-on.json) |
@@ -4109,7 +4107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PButtons | 356640 | [356640-pbuttons.json](./356640-pbuttons.json) |
 | Pbx | 173876 | [173876-pbx.json](./173876-pbx.json) |
 | PC Basket 4.0 | 320947 | [320947-pc-basket-4-0.json](./320947-pc-basket-4-0.json) |
-| PC Basket 4.5 | 430761 | [430761-pc-basket-4-5.json](./430761-pc-basket-4-5.json) |
 | Pc Building Empire | 357424 | [357424-pc-building-empire.json](./357424-pc-building-empire.json) |
 | PC Building Nightmare | 389603 | [389603-pc-building-nightmare.json](./389603-pc-building-nightmare.json) |
 | PC Building Simulator | 27792 | [27792-pc-building-simulator.json](./27792-pc-building-simulator.json) |
@@ -6943,7 +6940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pickle | 314264 | [314264-pickle.json](./314264-pickle.json) |
 | Pickle | 314284 | [314284-pickle.json](./314284-pickle.json) |
 | Pickle Clicker | 212592 | [212592-pickle-clicker.json](./212592-pickle-clicker.json) |
-| Pickle Factory | 430903 | [430903-pickle-factory.json](./430903-pickle-factory.json) |
 | Pickle Frickle | 211717 | [211717-pickle-frickle.json](./211717-pickle-frickle.json) |
 | Pickle Fun | 219110 | [219110-pickle-fun.json](./219110-pickle-fun.json) |
 | Pickle Invasion | 327542 | [327542-pickle-invasion.json](./327542-pickle-invasion.json) |
@@ -7044,7 +7040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Picoracer-2048 | 287324 | [287324-picoracer-2048.json](./287324-picoracer-2048.json) |
 | Picot Ether | 213520 | [213520-picot-ether.json](./213520-picot-ether.json) |
 | PicoTrains | 296255 | [296255-picotrains.json](./296255-picotrains.json) |
-| Picotta | 430860 | [430860-picotta.json](./430860-picotta.json) |
 | Picotto Knights | 64554 | [64554-picotto-knights.json](./64554-picotto-knights.json) |
 | Picovania | 284300 | [284300-picovania.json](./284300-picovania.json) |
 | Picoware | 279711 | [279711-picoware.json](./279711-picoware.json) |
@@ -7231,7 +7226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pie-Man | 287026 | [287026-pie-man.json](./287026-pie-man.json) |
 | Pie.ai | 194066 | [194066-pie-ai.json](./194066-pie-ai.json) |
 | Pie's Ancient Europe | 405744 | [405744-pies-ancient-europe.json](./405744-pies-ancient-europe.json) |
-| Piece and Quiet: A Stained Glass Restoration | 430769 | [430769-piece-and-quiet-a-stained-glass-restoration.json](./430769-piece-and-quiet-a-stained-glass-restoration.json) |
 | Piece by Piece | 183087 | [183087-piece-by-piece.json](./183087-piece-by-piece.json) |
 | Piece by Piece | 325173 | [325173-piece-by-piece.json](./325173-piece-by-piece.json) |
 | Piece by Piece | 332318 | [332318-piece-by-piece.json](./332318-piece-by-piece.json) |
@@ -7268,7 +7262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pieces of Me | 318759 | [318759-pieces-of-me.json](./318759-pieces-of-me.json) |
 | Pieces of Me: Northbound | 127464 | [127464-pieces-of-me-northbound.json](./127464-pieces-of-me-northbound.json) |
 | Pieces of My Heart | 246635 | [246635-pieces-of-my-heart.json](./246635-pieces-of-my-heart.json) |
-| Pieces of the Deep | 430895 | [430895-pieces-of-the-deep.json](./430895-pieces-of-the-deep.json) |
 | Pieces of the Kingdom | 377965 | [377965-pieces-of-the-kingdom.json](./377965-pieces-of-the-kingdom.json) |
 | Pieces of the Past | 293042 | [293042-pieces-of-the-past.json](./293042-pieces-of-the-past.json) |
 | Pieces to Find | 363130 | [363130-pieces-to-find.json](./363130-pieces-to-find.json) |
@@ -7410,7 +7403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigmarines | 386555 | [386555-pigmarines.json](./386555-pigmarines.json) |
 | Pigmen's Challenge | 379708 | [379708-pigmens-challenge.json](./379708-pigmens-challenge.json) |
 | Pigment | 377050 | [377050-pigment.json](./377050-pigment.json) |
-| Pigment Pop | 430801 | [430801-pigment-pop.json](./430801-pigment-pop.json) |
 | Pigmenta | 287058 | [287058-pigmenta.json](./287058-pigmenta.json) |
 | Pigments | 210468 | [210468-pigments.json](./210468-pigments.json) |
 | Pigments | 222761 | [222761-pigments.json](./222761-pigments.json) |
@@ -9179,7 +9171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Car Racer | 56154 | [56154-pixel-car-racer.json](./56154-pixel-car-racer.json) |
 | Pixel Car Racing: Blocky Crash | 291275 | [291275-pixel-car-racing-blocky-crash.json](./291275-pixel-car-racing-blocky-crash.json) |
 | Pixel Card Crawl | 180120 | [180120-pixel-card-crawl.json](./180120-pixel-card-crawl.json) |
-| Pixel Cartographer | 430758 | [430758-pixel-cartographer.json](./430758-pixel-cartographer.json) |
 | Pixel Cat's End | 225691 | [225691-pixel-cats-end.json](./225691-pixel-cats-end.json) |
 | Pixel Caveman | 118435 | [118435-pixel-caveman.json](./118435-pixel-caveman.json) |
 | Pixel Champions | 59648 | [59648-pixel-champions.json](./59648-pixel-champions.json) |
@@ -11686,7 +11677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plunder Panic | 97965 | [97965-plunder-panic.json](./97965-plunder-panic.json) |
 | Plunder Pirates | 60830 | [60830-plunder-pirates.json](./60830-plunder-pirates.json) |
 | Plunder Protocol | 420544 | [420544-plunder-protocol.json](./420544-plunder-protocol.json) |
-| Plunder Run | 430802 | [430802-plunder-run.json](./430802-plunder-run.json) |
 | Plunder Rush | 426215 | [426215-plunder-rush.json](./426215-plunder-rush.json) |
 | Plunder Squad | 107797 | [107797-plunder-squad.json](./107797-plunder-squad.json) |
 | Plunder Struck | 196919 | [196919-plunder-struck.json](./196919-plunder-struck.json) |
@@ -20153,7 +20143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punk-o-Matic | 243144 | [243144-punk-o-matic.json](./243144-punk-o-matic.json) |
 | Punk-o-Matic 2 | 201931 | [201931-punk-o-matic-2.json](./201931-punk-o-matic-2.json) |
 | Punk's Not Dead | 50373 | [50373-punks-not-dead.json](./50373-punks-not-dead.json) |
-| Punkcake Buffet | 430885 | [430885-punkcake-buffet.json](./430885-punkcake-buffet.json) |
 | Punkgrad | 165743 | [165743-punkgrad.json](./165743-punkgrad.json) |
 | Punks Not Dead | 83938 | [83938-punks-not-dead.json](./83938-punks-not-dead.json) |
 | Punky Doodle | 322536 | [322536-punky-doodle.json](./322536-punky-doodle.json) |
