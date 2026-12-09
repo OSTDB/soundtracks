@@ -3479,6 +3479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 50 Shades of Graytall | 141084 | [141084-50-shades-of-graytall.json](./141084-50-shades-of-graytall.json) |
 | 50 Short Games | 178173 | [178173-50-short-games.json](./178173-50-short-games.json) |
 | 50 Tiny Room Escape | 297545 | [297545-50-tiny-room-escape.json](./297545-50-tiny-room-escape.json) |
+| 50 Trillion Grains of Sand | 434052 | [434052-50-trillion-grains-of-sand.json](./434052-50-trillion-grains-of-sand.json) |
 | 50 Waves Hero | 164981 | [164981-50-waves-hero.json](./164981-50-waves-hero.json) |
 | 50 Years | 31641 | [31641-50-years.json](./31641-50-years.json) |
 | 50 Years Classic | 377391 | [377391-50-years-classic.json](./377391-50-years-classic.json) |
