@@ -4144,6 +4144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Games | 219622 | [219622-scrap-games.json](./219622-scrap-games.json) |
 | Scrap Garden | 20340 | [20340-scrap-garden.json](./20340-scrap-garden.json) |
 | Scrap Garden: The Day Before | 31926 | [31926-scrap-garden-the-day-before.json](./31926-scrap-garden-the-day-before.json) |
+| Scrap Hunters | 433785 | [433785-scrap-hunters.json](./433785-scrap-hunters.json) |
 | Scrap Kings | 181898 | [181898-scrap-kings.json](./181898-scrap-kings.json) |
 | Scrap Magic | 273788 | [273788-scrap-magic.json](./273788-scrap-magic.json) |
 | Scrap Mechanic | 16611 | [16611-scrap-mechanic.json](./16611-scrap-mechanic.json) |
@@ -4635,6 +4636,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sea Battle: Annihilation | 144816 | [144816-sea-battle-annihilation.json](./144816-sea-battle-annihilation.json) |
 | Sea Battle: Through the Ages | 86638 | [86638-sea-battle-through-the-ages.json](./86638-sea-battle-through-the-ages.json) |
 | Sea Battles | 354667 | [354667-sea-battles.json](./354667-sea-battles.json) |
+| Sea Battles | 433808 | [433808-sea-battles.json](./433808-sea-battles.json) |
 | Sea Beast Odyssey | 423359 | [423359-sea-beast-odyssey.json](./423359-sea-beast-odyssey.json) |
 | Sea Bikers Jetski | 368896 | [368896-sea-bikers-jetski.json](./368896-sea-bikers-jetski.json) |
 | Sea Birds: End of an Age | 113528 | [113528-sea-birds-end-of-an-age.json](./113528-sea-birds-end-of-an-age.json) |
@@ -12500,6 +12502,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silver Nights: Browser edition | 184327 | [184327-silver-nights-browser-edition.json](./184327-silver-nights-browser-edition.json) |
 | Silver Nornir | 68990 | [68990-silver-nornir.json](./68990-silver-nornir.json) |
 | Silver Palace | 343335 | [343335-silver-palace.json](./343335-silver-palace.json) |
+| Silver Palace: Of Bygone Dreams and First Snow | 433821 | [433821-silver-palace-of-bygone-dreams-and-first-snow.json](./433821-silver-palace-of-bygone-dreams-and-first-snow.json) |
 | Silver Pines | 313597 | [313597-silver-pines.json](./313597-silver-pines.json) |
 | Silver Pines: Deluxe Edition | 427239 | [427239-silver-pines-deluxe-edition.json](./427239-silver-pines-deluxe-edition.json) |
 | Silver Screen Story | 147683 | [147683-silver-screen-story.json](./147683-silver-screen-story.json) |
@@ -17521,6 +17524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snark Busters: All Revved Up | 96592 | [96592-snark-busters-all-revved-up.json](./96592-snark-busters-all-revved-up.json) |
 | Snark Busters: High Society | 52814 | [52814-snark-busters-high-society.json](./52814-snark-busters-high-society.json) |
 | Snark Busters: Welcome to the Club | 53638 | [53638-snark-busters-welcome-to-the-club.json](./53638-snark-busters-welcome-to-the-club.json) |
+| Snark! | 433784 | [433784-snark.json](./433784-snark.json) |
 | Snarkle! | 428329 | [428329-snarkle.json](./428329-snarkle.json) |
 | Snarl | 396583 | [396583-snarl.json](./396583-snarl.json) |
 | Snatch | 381545 | [381545-snatch.json](./381545-snatch.json) |
@@ -19540,6 +19544,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solus | 137016 | [137016-solus.json](./137016-solus.json) |
 | Solus Machina | 348340 | [348340-solus-machina.json](./348340-solus-machina.json) |
 | Solus Sector: Tactics | 141347 | [141347-solus-sector-tactics.json](./141347-solus-sector-tactics.json) |
+| Solvabit | 433796 | [433796-solvabit.json](./433796-solvabit.json) |
 | Solvalou | 39805 | [39805-solvalou.json](./39805-solvalou.json) |
 | Solve & Roll | 259552 | [259552-solve-and-roll.json](./259552-solve-and-roll.json) |
 | Solve et Coagula | 280910 | [280910-solve-et-coagula.json](./280910-solve-et-coagula.json) |
@@ -21174,6 +21179,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sora: Songs of the Stone | 403724 | [403724-sora-songs-of-the-stone.json](./403724-sora-songs-of-the-stone.json) |
 | Sora: Winds of the Jungle | 388061 | [388061-sora-winds-of-the-jungle.json](./388061-sora-winds-of-the-jungle.json) |
 | Sorades - Die Befreiung | 91547 | [91547-sorades-die-befreiung.json](./91547-sorades-die-befreiung.json) |
+| Sorafune no Pesuka | 433794 | [433794-sorafune-no-pesuka.json](./433794-sorafune-no-pesuka.json) |
 | Soraja Invaders | 302231 | [302231-soraja-invaders.json](./302231-soraja-invaders.json) |
 | Soraja Towers | 300721 | [300721-soraja-towers.json](./300721-soraja-towers.json) |
 | Soraland | 148054 | [148054-soraland.json](./148054-soraland.json) |
@@ -37355,6 +37361,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Monkey Ball Jr. | 6622 | [6622-super-monkey-ball-jr.json](./6622-super-monkey-ball-jr.json) |
 | Super Monkey Ball Stardust | 352178 | [352178-super-monkey-ball-stardust.json](./352178-super-monkey-ball-stardust.json) |
 | Super Monkey Ball Touch & Roll | 20489 | [20489-super-monkey-ball-touch-and-roll.json](./20489-super-monkey-ball-touch-and-roll.json) |
+| Super Monkey Ball Triple Pack | 433823 | [433823-super-monkey-ball-triple-pack.json](./433823-super-monkey-ball-triple-pack.json) |
 | Super Monkey Ball: Banana Blitz | 5200 | [5200-super-monkey-ball-banana-blitz.json](./5200-super-monkey-ball-banana-blitz.json) |
 | Super Monkey Ball: Banana Blitz HD | 120867 | [120867-super-monkey-ball-banana-blitz-hd.json](./120867-super-monkey-ball-banana-blitz-hd.json) |
 | Super Monkey Ball: Banana Mania | 152355 | [152355-super-monkey-ball-banana-mania.json](./152355-super-monkey-ball-banana-mania.json) |
