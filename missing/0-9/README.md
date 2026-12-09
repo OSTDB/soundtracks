@@ -24,7 +24,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | :) | 139909 | [139909-.json](./139909-.json) |
 | :) Sudoku + | 88712 | [88712-sudoku.json](./88712-sudoku.json) |
 | :3 | 328162 | [328162-3.json](./328162-3.json) |
-| :Time | 431040 | [431040-time.json](./431040-time.json) |
 | ! | 165498 | [165498-.json](./165498-.json) |
 | !?DragonDragon?! | 427985 | [427985-dragondragon.json](./427985-dragondragon.json) |
 | !BurnToDie! | 109760 | [109760-burntodie.json](./109760-burntodie.json) |
@@ -4204,7 +4203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9Dragons | 34746 | [34746-9dragons.json](./34746-9dragons.json) |
 | 9Grids VR | 32465 | [32465-9grids-vr.json](./32465-9grids-vr.json) |
 | 9Lives Arena | 134027 | [134027-9lives-arena.json](./134027-9lives-arena.json) |
-| 9Mesh | 431085 | [431085-9mesh.json](./431085-9mesh.json) |
 | 9mm | 18881 | [18881-9mm.json](./18881-9mm.json) |
 | 9mm | 246155 | [246155-9mm.json](./246155-9mm.json) |
 | 9mm Girls The Visual Novel | 318898 | [318898-9mm-girls-the-visual-novel.json](./318898-9mm-girls-the-visual-novel.json) |
