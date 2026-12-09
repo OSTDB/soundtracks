@@ -434,6 +434,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sad City 42 | 81843 | [81843-sad-city-42.json](./81843-sad-city-42.json) |
 | Sad Ghouls | 194655 | [194655-sad-ghouls.json](./194655-sad-ghouls.json) |
 | Sad God | 390286 | [390286-sad-god.json](./390286-sad-god.json) |
+| Sad Moon | 433938 | [433938-sad-moon.json](./433938-sad-moon.json) |
 | Sad Rabbit's Alien Night Out | 336171 | [336171-sad-rabbits-alien-night-out.json](./336171-sad-rabbits-alien-night-out.json) |
 | Sad Robot | 254976 | [254976-sad-robot.json](./254976-sad-robot.json) |
 | Sad RPG | 124135 | [124135-sad-rpg.json](./124135-sad-rpg.json) |
@@ -15796,6 +15797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sliding Swords | 240600 | [240600-sliding-swords.json](./240600-sliding-swords.json) |
 | Sliding Tiles | 314222 | [314222-sliding-tiles.json](./314222-sliding-tiles.json) |
 | Sliding-Block Puzzles | 92426 | [92426-sliding-block-puzzles.json](./92426-sliding-block-puzzles.json) |
+| Slidle | 433890 | [433890-slidle.json](./433890-slidle.json) |
 | Slidungeon | 150401 | [150401-slidungeon.json](./150401-slidungeon.json) |
 | Slidy | 26509 | [26509-slidy.json](./26509-slidy.json) |
 | Sligga Trigger | 272580 | [272580-sligga-trigger.json](./272580-sligga-trigger.json) |
@@ -19783,6 +19785,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonar | 418276 | [418276-sonar.json](./418276-sonar.json) |
 | Sonar & Silence | 428133 | [428133-sonar-and-silence.json](./428133-sonar-and-silence.json) |
 | Sonar Beat | 113841 | [113841-sonar-beat.json](./113841-sonar-beat.json) |
+| Sonar Mining Co. | 433907 | [433907-sonar-mining-co.json](./433907-sonar-mining-co.json) |
 | Sonar Scout | 319043 | [319043-sonar-scout.json](./319043-sonar-scout.json) |
 | Sonar Shock | 280376 | [280376-sonar-shock.json](./280376-sonar-shock.json) |
 | Sonar Smash | 134737 | [134737-sonar-smash.json](./134737-sonar-smash.json) |
@@ -30957,6 +30960,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sticker Kittens | 270489 | [270489-sticker-kittens.json](./270489-sticker-kittens.json) |
 | Sticker Picker | 422017 | [422017-sticker-picker.json](./422017-sticker-picker.json) |
 | Sticker Skin | 426640 | [426640-sticker-skin.json](./426640-sticker-skin.json) |
+| Sticker Tale: Heat or Cold | 433937 | [433937-sticker-tale-heat-or-cold.json](./433937-sticker-tale-heat-or-cold.json) |
 | Sticker/Ball | 336304 | [336304-sticker-ball.json](./336304-sticker-ball.json) |
 | Stickerino | 396195 | [396195-stickerino.json](./396195-stickerino.json) |
 | Stickers for You | 306592 | [306592-stickers-for-you.json](./306592-stickers-for-you.json) |
@@ -36006,6 +36010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Freaks Presents: Strato Freaks 2 | 316549 | [316549-super-freaks-presents-strato-freaks-2.json](./316549-super-freaks-presents-strato-freaks-2.json) |
 | Super Freaks Side Story: Scruffy Minus - The Rise of the Anti-Freaks | 316551 | [316551-super-freaks-side-story-scruffy-minus-the-rise-of-the-anti-freaks.json](./316551-super-freaks-side-story-scruffy-minus-the-rise-of-the-anti-freaks.json) |
 | Super Freaks: The Demo | 266957 | [266957-super-freaks-the-demo.json](./266957-super-freaks-the-demo.json) |
+| Super Freddy | 433945 | [433945-super-freddy.json](./433945-super-freddy.json) |
 | Super Friends Party | 117779 | [117779-super-friends-party.json](./117779-super-friends-party.json) |
 | Super Frog | 80840 | [80840-super-frog.json](./80840-super-frog.json) |
 | Super Frog Ninja | 423036 | [423036-super-frog-ninja.json](./423036-super-frog-ninja.json) |
