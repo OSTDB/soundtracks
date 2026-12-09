@@ -1505,7 +1505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kava Tina Story | 68020 | [68020-kava-tina-story.json](./68020-kava-tina-story.json) |
 | Kavalmaja | 128655 | [128655-kavalmaja.json](./128655-kavalmaja.json) |
 | Kavel | 169586 | [169586-kavel.json](./169586-kavel.json) |
-| Kavenga: Songs of the Star Path | 431191 | [431191-kavenga-songs-of-the-star-path.json](./431191-kavenga-songs-of-the-star-path.json) |
 | Kaverini Nuuk Adventures | 153378 | [153378-kaverini-nuuk-adventures.json](./153378-kaverini-nuuk-adventures.json) |
 | Kavernum | 317329 | [317329-kavernum.json](./317329-kavernum.json) |
 | Kaves of Karkhan | 24845 | [24845-kaves-of-karkhan.json](./24845-kaves-of-karkhan.json) |
@@ -2641,6 +2640,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kiddopia - Preschool Learning Games | 105831 | [105831-kiddopia-preschool-learning-games.json](./105831-kiddopia-preschool-learning-games.json) |
 | Kiddos in Kindergarten | 383125 | [383125-kiddos-in-kindergarten.json](./383125-kiddos-in-kindergarten.json) |
 | Kidduca 3D | 377118 | [377118-kidduca-3d.json](./377118-kidduca-3d.json) |
+| Kiddy English Plus Stage 1+2 | 433556 | [433556-kiddy-english-plus-stage-1-2.json](./433556-kiddy-english-plus-stage-1-2.json) |
+| Kiddy English Plus Stage 3+4 | 433558 | [433558-kiddy-english-plus-stage-3-4.json](./433558-kiddy-english-plus-stage-3-4.json) |
 | Kiddy Kong's Challenge | 307718 | [307718-kiddy-kongs-challenge.json](./307718-kiddy-kongs-challenge.json) |
 | Kiddy Memory | 221264 | [221264-kiddy-memory.json](./221264-kiddy-memory.json) |
 | Kidgames | 131351 | [131351-kidgames.json](./131351-kidgames.json) |
@@ -4770,7 +4771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitten Squad | 30825 | [30825-kitten-squad.json](./30825-kitten-squad.json) |
 | Kitten Super Adventure | 35807 | [35807-kitten-super-adventure.json](./35807-kitten-super-adventure.json) |
 | Kitten Tales | 262483 | [262483-kitten-tales.json](./262483-kitten-tales.json) |
-| Kitten Wool Cup | 431173 | [431173-kitten-wool-cup.json](./431173-kitten-wool-cup.json) |
 | Kitten's Head Football | 215551 | [215551-kittens-head-football.json](./215551-kittens-head-football.json) |
 | Kitten's Head Football: Christmas | 231283 | [231283-kittens-head-football-christmas.json](./231283-kittens-head-football-christmas.json) |
 | Kitten's Head Football: Complete Edition | 268565 | [268565-kittens-head-football-complete-edition.json](./268565-kittens-head-football-complete-edition.json) |
