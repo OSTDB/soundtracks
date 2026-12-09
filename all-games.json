@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-09T07:56:09.847Z",
-  "total_soundtracks": 4076,
+  "generated_at": "2026-12-09T12:26:13.596Z",
+  "total_soundtracks": 4078,
   "games": [
     {
       "igdb_id": 292844,
@@ -37007,6 +37007,20 @@
       ]
     },
     {
+      "igdb_id": 430904,
+      "game_name": "Sardoinky",
+      "game_url": "https://ostdb.net/games/sardoinky",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d954886883a45eb85f65f6c3",
+      "albums": [
+        {
+          "album_name": "SARDOINKY (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4uEsYcHGgArBCXg5PmmOvg",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 331215,
       "game_name": "Saros",
       "game_url": "https://ostdb.net/games/saros",
@@ -42939,6 +42953,20 @@
         {
           "album_name": "Syder Arcade (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4q22XynfrraCKBOQYfF7ZU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 430910,
+      "game_name": "Syncope",
+      "game_url": "https://ostdb.net/games/syncope",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f59a86342ea50e0d283bd4cc",
+      "albums": [
+        {
+          "album_name": "Syncope (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7MPKhIQsLtljFxvqLyg8KS",
           "apple_music_url": "",
           "album_link_url": ""
         }
