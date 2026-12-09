@@ -1626,6 +1626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncle Nook's Survivors | 272717 | [272717-uncle-nooks-survivors.json](./272717-uncle-nooks-survivors.json) |
 | Uncle Office: Uncle Dating Simulator | 174089 | [174089-uncle-office-uncle-dating-simulator.json](./174089-uncle-office-uncle-dating-simulator.json) |
 | Uncle Otto's Mansion | 418014 | [418014-uncle-ottos-mansion.json](./418014-uncle-ottos-mansion.json) |
+| Uncle Panko's Terrible Little Farm | 433897 | [433897-uncle-pankos-terrible-little-farm.json](./433897-uncle-pankos-terrible-little-farm.json) |
 | Uncle Poo | 69364 | [69364-uncle-poo.json](./69364-uncle-poo.json) |
 | Uncle Sad Bedroom | 128208 | [128208-uncle-sad-bedroom.json](./128208-uncle-sad-bedroom.json) |
 | Uncle Sam's Supermarket Simulator | 361045 | [361045-uncle-sams-supermarket-simulator.json](./361045-uncle-sams-supermarket-simulator.json) |
@@ -1885,6 +1886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Fallen Snow | 119116 | [119116-under-the-fallen-snow.json](./119116-under-the-fallen-snow.json) |
 | Under the Farm | 184648 | [184648-under-the-farm.json](./184648-under-the-farm.json) |
 | Under The Floor | 367865 | [367865-under-the-floor.json](./367865-under-the-floor.json) |
+| Under the Frozen Fate | 433935 | [433935-under-the-frozen-fate.json](./433935-under-the-frozen-fate.json) |
 | Under the Garden | 80362 | [80362-under-the-garden.json](./80362-under-the-garden.json) |
 | Under the Ghost Mountain | 156975 | [156975-under-the-ghost-mountain.json](./156975-under-the-ghost-mountain.json) |
 | Under the Ground | 121047 | [121047-under-the-ground.json](./121047-under-the-ground.json) |
@@ -3151,6 +3153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unriddle | 187435 | [187435-unriddle.json](./187435-unriddle.json) |
 | Unrivaled | 421359 | [421359-unrivaled.json](./421359-unrivaled.json) |
 | Unrivaled Heroes | 278933 | [278933-unrivaled-heroes.json](./278933-unrivaled-heroes.json) |
+| Unrivaled Under the Sun | 433931 | [433931-unrivaled-under-the-sun.json](./433931-unrivaled-under-the-sun.json) |
 | Unroaded | 115440 | [115440-unroaded.json](./115440-unroaded.json) |
 | Unroll Me | 100083 | [100083-unroll-me.json](./100083-unroll-me.json) |
 | Unromantic Demon Queen | 303306 | [303306-unromantic-demon-queen.json](./303306-unromantic-demon-queen.json) |
@@ -3707,6 +3710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upwards, Lonely Robot | 34066 | [34066-upwards-lonely-robot.json](./34066-upwards-lonely-robot.json) |
 | Upwards, Rain! The Post Office of Farewells | 318818 | [318818-upwards-rain-the-post-office-of-farewells.json](./318818-upwards-rain-the-post-office-of-farewells.json) |
 | Upwell | 414184 | [414184-upwell.json](./414184-upwell.json) |
+| Upwind | 433928 | [433928-upwind.json](./433928-upwind.json) |
 | Upwords | 78356 | [78356-upwords.json](./78356-upwords.json) |
 | UpWords, Boggle, Hangman & Word Hunter Collection | 84291 | [84291-upwords-boggle-hangman-and-word-hunter-collection.json](./84291-upwords-boggle-hangman-and-word-hunter-collection.json) |
 | UpWorld | 275499 | [275499-upworld.json](./275499-upworld.json) |
