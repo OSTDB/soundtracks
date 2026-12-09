@@ -5006,7 +5006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inner Call | 220384 | [220384-inner-call.json](./220384-inner-call.json) |
 | Inner Chains | 12206 | [12206-inner-chains.json](./12206-inner-chains.json) |
 | Inner City Kids | 52245 | [52245-inner-city-kids.json](./52245-inner-city-kids.json) |
-| Inner City Unit | 430844 | [430844-inner-city-unit.json](./430844-inner-city-unit.json) |
 | Inner Darkness | 275373 | [275373-inner-darkness.json](./275373-inner-darkness.json) |
 | Inner Demons | 414628 | [414628-inner-demons.json](./414628-inner-demons.json) |
 | Inner Demons: Face Yourself | 433909 | [433909-inner-demons-face-yourself.json](./433909-inner-demons-face-yourself.json) |
