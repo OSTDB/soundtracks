@@ -5786,7 +5786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ligmanauts | 391283 | [391283-ligmanauts.json](./391283-ligmanauts.json) |
 | Ligmar | 361692 | [361692-ligmar.json](./361692-ligmar.json) |
 | Ligo | 258539 | [258539-ligo.json](./258539-ligo.json) |
-| Ligungi | 430846 | [430846-ligungi.json](./430846-ligungi.json) |
 | Liha | 344799 | [344799-liha.json](./344799-liha.json) |
 | Lihiman | 375873 | [375873-lihiman.json](./375873-lihiman.json) |
 | Lihue | 163210 | [163210-lihue.json](./163210-lihue.json) |
@@ -7439,7 +7438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Live the Life | 158235 | [158235-live-the-life.json](./158235-live-the-life.json) |
 | Live to Win | 129622 | [129622-live-to-win.json](./129622-live-to-win.json) |
 | Live together Now | 278919 | [278919-live-together-now.json](./278919-live-together-now.json) |
-| Live Tracks | 430790 | [430790-live-tracks.json](./430790-live-tracks.json) |
 | Live Wire! | 122569 | [122569-live-wire.json](./122569-live-wire.json) |
 | Live with Mary | 247830 | [247830-live-with-mary.json](./247830-live-with-mary.json) |
 | Live x Evil | 220245 | [220245-live-x-evil.json](./220245-live-x-evil.json) |
@@ -7838,7 +7836,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locked in my Darkness | 212025 | [212025-locked-in-my-darkness.json](./212025-locked-in-my-darkness.json) |
 | Locked in my Darkness 2: The Room | 327368 | [327368-locked-in-my-darkness-2-the-room.json](./327368-locked-in-my-darkness-2-the-room.json) |
 | Locked in Temptation | 385810 | [385810-locked-in-temptation.json](./385810-locked-in-temptation.json) |
-| Locked Inside | 430880 | [430880-locked-inside.json](./430880-locked-inside.json) |
 | Locked Inside: Rebirth | 177396 | [177396-locked-inside-rebirth.json](./177396-locked-inside-rebirth.json) |
 | Locked Room on Rails | 314014 | [314014-locked-room-on-rails.json](./314014-locked-room-on-rails.json) |
 | Locked Together | 372722 | [372722-locked-together.json](./372722-locked-together.json) |
