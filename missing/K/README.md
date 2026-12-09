@@ -2415,6 +2415,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kharvox | 419117 | [419117-kharvox.json](./419117-kharvox.json) |
 | Khatyrka: Prelude | 229967 | [229967-khatyrka-prelude.json](./229967-khatyrka-prelude.json) |
 | Khazyle | 394354 | [394354-khazyle.json](./394354-khazyle.json) |
+| Khelo Runner | 433818 | [433818-khelo-runner.json](./433818-khelo-runner.json) |
 | Khemia | 136460 | [136460-khemia.json](./136460-khemia.json) |
 | Khemia | 378556 | [378556-khemia.json](./378556-khemia.json) |
 | Kheshig Treasure Empires Fight | 240865 | [240865-kheshig-treasure-empires-fight.json](./240865-kheshig-treasure-empires-fight.json) |
