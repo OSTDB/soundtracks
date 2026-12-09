@@ -10181,6 +10181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold On | 419843 | [419843-hold-on.json](./419843-hold-on.json) |
 | Hold or Die | 212110 | [212110-hold-or-die.json](./212110-hold-or-die.json) |
 | Hold Position:Zombie | 239586 | [239586-hold-position-zombie.json](./239586-hold-position-zombie.json) |
+| Hold Still | 433902 | [433902-hold-still.json](./433902-hold-still.json) |
 | Hold the Core | 403779 | [403779-hold-the-core.json](./403779-hold-the-core.json) |
 | Hold the Dawn | 417080 | [417080-hold-the-dawn.json](./417080-hold-the-dawn.json) |
 | Hold the Door | 244742 | [244742-hold-the-door.json](./244742-hold-the-door.json) |
@@ -13494,6 +13495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hugo in Space | 78983 | [78983-hugo-in-space.json](./78983-hugo-in-space.json) |
 | Hugo på nye Eventyr | 300687 | [300687-hugo-pa-nye-eventyr.json](./300687-hugo-pa-nye-eventyr.json) |
 | Hugo Safari | 64500 | [64500-hugo-safari.json](./64500-hugo-safari.json) |
+| Hugo Saves Christmas | 433917 | [433917-hugo-saves-christmas.json](./433917-hugo-saves-christmas.json) |
 | Hugo Troll Race | 64496 | [64496-hugo-troll-race.json](./64496-hugo-troll-race.json) |
 | Hugo XL | 204888 | [204888-hugo-xl.json](./204888-hugo-xl.json) |
 | Hugo: Black Diamond Fever | 230878 | [230878-hugo-black-diamond-fever.json](./230878-hugo-black-diamond-fever.json) |
