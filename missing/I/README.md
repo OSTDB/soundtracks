@@ -1081,6 +1081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Icarus | 274674 | [274674-icarus.json](./274674-icarus.json) |
 | Icarus - Prima Regula | 117377 | [117377-icarus-prima-regula.json](./117377-icarus-prima-regula.json) |
 | Icarus Challenge | 210893 | [210893-icarus-challenge.json](./210893-icarus-challenge.json) |
+| Icarus Galaxy | 434008 | [434008-icarus-galaxy.json](./434008-icarus-galaxy.json) |
 | Icarus M: Guild War | 309569 | [309569-icarus-m-guild-war.json](./309569-icarus-m-guild-war.json) |
 | Icarus Needs | 119505 | [119505-icarus-needs.json](./119505-icarus-needs.json) |
 | Icarus Online | 62770 | [62770-icarus-online.json](./62770-icarus-online.json) |
