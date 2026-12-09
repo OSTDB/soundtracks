@@ -1208,7 +1208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bagel Love Story | 298691 | [298691-bagel-love-story.json](./298691-bagel-love-story.json) |
 | Bagelball | 341300 | [341300-bagelball.json](./341300-bagelball.json) |
 | Bagels | 242135 | [242135-bagels.json](./242135-bagels.json) |
-| Baggage Belt | 431392 | [431392-baggage-belt.json](./431392-baggage-belt.json) |
 | Baggage Handler Simulator | 364772 | [364772-baggage-handler-simulator.json](./364772-baggage-handler-simulator.json) |
 | Baggage Inspector | 293854 | [293854-baggage-inspector.json](./293854-baggage-inspector.json) |
 | Baggio's Magical Kicks | 64973 | [64973-baggios-magical-kicks.json](./64973-baggios-magical-kicks.json) |
@@ -1584,7 +1583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baldur's Gate: Siege of Dragonspear - Digital Deluxe Edition | 52617 | [52617-baldurs-gate-siege-of-dragonspear-digital-deluxe-edition.json](./52617-baldurs-gate-siege-of-dragonspear-digital-deluxe-edition.json) |
 | Baldur's Gate: Tales of the Sword Coast | 81 | [81-baldurs-gate-tales-of-the-sword-coast.json](./81-baldurs-gate-tales-of-the-sword-coast.json) |
 | Baldur's Gate: The Complete Saga | 52616 | [52616-baldurs-gate-the-complete-saga.json](./52616-baldurs-gate-the-complete-saga.json) |
-| Baldur's Gate: The Original Saga | 431308 | [431308-baldurs-gate-the-original-saga.json](./431308-baldurs-gate-the-original-saga.json) |
 | Baldwin's Bear | 195262 | [195262-baldwins-bear.json](./195262-baldwins-bear.json) |
 | Baldy Bounce | 217460 | [217460-baldy-bounce.json](./217460-baldy-bounce.json) |
 | Baldy Dash | 314681 | [314681-baldy-dash.json](./314681-baldy-dash.json) |
@@ -2951,12 +2949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler: Bon-Curry | 338355 | [338355-barcode-battler-bon-curry.json](./338355-barcode-battler-bon-curry.json) |
 | Barcode Battler: Cha-Han | 338356 | [338356-barcode-battler-cha-han.json](./338356-barcode-battler-cha-han.json) |
 | Barcode Battler: Chu-Hi-Can | 338375 | [338375-barcode-battler-chu-hi-can.json](./338375-barcode-battler-chu-hi-can.json) |
-| Barcode Battler: Dragon Battler - Obocchama-kun: Binbo Taizou | 431171 | [431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json](./431171-barcode-battler-dragon-battler-obocchama-kun-binbo-taizou.json) |
 | Barcode Battler: Dragon Battler - Obocchama-kun: Fukurokouji Kanemitsu | 431168 | [431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json](./431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json) |
-| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Anma Special | 431175 | [431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json](./431175-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-anma-special.json) |
-| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Double Dragon Ryuuji | 431176 | [431176-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-double-dragon-ryuuji.json](./431176-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-double-dragon-ryuuji.json) |
-| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Gouda | 431177 | [431177-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-gouda.json](./431177-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-gouda.json) |
-| Barcode Battler: Dragon Battler - Ore ha Otoko Da! Kunio-kun: Kunio | 431174 | [431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json](./431174-barcode-battler-dragon-battler-ore-ha-otoko-da-kunio-kun-kunio.json) |
 | Barcode Battler: Dry BL | 338361 | [338361-barcode-battler-dry-bl.json](./338361-barcode-battler-dry-bl.json) |
 | Barcode Battler: Iron-Cola | 338360 | [338360-barcode-battler-iron-cola.json](./338360-barcode-battler-iron-cola.json) |
 | Barcode Battler: J-Ebara | 338359 | [338359-barcode-battler-j-ebara.json](./338359-barcode-battler-j-ebara.json) |
@@ -7204,7 +7197,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beltion: Beyond Ritual | 267177 | [267177-beltion-beyond-ritual.json](./267177-beltion-beyond-ritual.json) |
 | Beltlife: Prospector | 391084 | [391084-beltlife-prospector.json](./391084-beltlife-prospector.json) |
 | Beltmatic | 281960 | [281960-beltmatic.json](./281960-beltmatic.json) |
-| Beltopolis | 431391 | [431391-beltopolis.json](./431391-beltopolis.json) |
 | Beltrunner | 424412 | [424412-beltrunner.json](./424412-beltrunner.json) |
 | Belts of Iron | 374243 | [374243-belts-of-iron.json](./374243-belts-of-iron.json) |
 | Beltz | 421899 | [421899-beltz.json](./421899-beltz.json) |
@@ -7598,6 +7590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Berry Bash | 301055 | [301055-berry-bash.json](./301055-berry-bash.json) |
 | Berry Berry Festival | 331199 | [331199-berry-berry-festival.json](./331199-berry-berry-festival.json) |
 | Berry Berry Mew Mew | 289359 | [289359-berry-berry-mew-mew.json](./289359-berry-berry-mew-mew.json) |
+| Berry Berry Tongtong | 395591 | [395591-berry-berry-tongtong.json](./395591-berry-berry-tongtong.json) |
 | Berry Brother | 257662 | [257662-berry-brother.json](./257662-berry-brother.json) |
 | Berry Busy Tidy Up! | 430195 | [430195-berry-busy-tidy-up.json](./430195-berry-busy-tidy-up.json) |
 | Berry Couple | 334799 | [334799-berry-couple.json](./334799-berry-couple.json) |
@@ -8087,7 +8080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond R'proach | 407643 | [407643-beyond-rproach.json](./407643-beyond-rproach.json) |
 | Beyond Reach | 316725 | [316725-beyond-reach.json](./316725-beyond-reach.json) |
 | Beyond Reality | 317339 | [317339-beyond-reality.json](./317339-beyond-reality.json) |
-| Beyond Realm | 431199 | [431199-beyond-realm.json](./431199-beyond-realm.json) |
 | Beyond Reason | 303715 | [303715-beyond-reason.json](./303715-beyond-reason.json) |
 | Beyond Revival | 273569 | [273569-beyond-revival.json](./273569-beyond-revival.json) |
 | Beyond Sandbox | 399220 | [399220-beyond-sandbox.json](./399220-beyond-sandbox.json) |
@@ -11100,7 +11092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blast Bots | 194022 | [194022-blast-bots.json](./194022-blast-bots.json) |
 | Blast Breaker Online | 79363 | [79363-blast-breaker-online.json](./79363-blast-breaker-online.json) |
 | Blast Brigade vs. the Evil Legion of Dr. Cread | 146722 | [146722-blast-brigade-vs-the-evil-legion-of-dr-cread.json](./146722-blast-brigade-vs-the-evil-legion-of-dr-cread.json) |
-| Blast Busters | 431341 | [431341-blast-busters.json](./431341-blast-busters.json) |
 | Blast Cats | 211468 | [211468-blast-cats.json](./211468-blast-cats.json) |
 | Blast Chamber | 47014 | [47014-blast-chamber.json](./47014-blast-chamber.json) |
 | Blast Circus | 306899 | [306899-blast-circus.json](./306899-blast-circus.json) |
@@ -14061,7 +14052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boing Bang Adventure | 264919 | [264919-boing-bang-adventure.json](./264919-boing-bang-adventure.json) |
 | Boing Boing | 303866 | [303866-boing-boing.json](./303866-boing-boing.json) |
 | Boing Boing Bros | 404976 | [404976-boing-boing-bros.json](./404976-boing-boing-bros.json) |
-| Boing Fight | 431276 | [431276-boing-fight.json](./431276-boing-fight.json) |
 | Boing Noir | 140356 | [140356-boing-noir.json](./140356-boing-noir.json) |
 | Boing Odyssey | 280889 | [280889-boing-odyssey.json](./280889-boing-odyssey.json) |
 | Boing! | 11141 | [11141-boing.json](./11141-boing.json) |
@@ -17660,7 +17650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brendan Keogh's Putting Land | 329908 | [329908-brendan-keoghs-putting-land.json](./329908-brendan-keoghs-putting-land.json) |
 | Brendon's Water Polo | 306401 | [306401-brendons-water-polo.json](./306401-brendons-water-polo.json) |
 | Brennan's Light | 421297 | [421297-brennans-light.json](./421297-brennans-light.json) |
-| Brennia | 431242 | [431242-brennia.json](./431242-brennia.json) |
 | Brentwood | 310296 | [310296-brentwood.json](./310296-brentwood.json) |
 | Bret Airborne | 28587 | [28587-bret-airborne.json](./28587-bret-airborne.json) |
 | Bretonne Lais | 297609 | [297609-bretonne-lais.json](./297609-bretonne-lais.json) |
@@ -21142,7 +21131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buy Me Some Soup | 188682 | [188682-buy-me-some-soup.json](./188682-buy-me-some-soup.json) |
 | Buy My Snake Oil | 236645 | [236645-buy-my-snake-oil.json](./236645-buy-my-snake-oil.json) |
 | Buy Sell | 374158 | [374158-buy-sell.json](./374158-buy-sell.json) |
-| Buy the Dip, Milady | 431221 | [431221-buy-the-dip-milady.json](./431221-buy-the-dip-milady.json) |
 | Buy the Game, I Have a Gun 2: Online Open World | 429398 | [429398-buy-the-game-i-have-a-gun-2-online-open-world.json](./429398-buy-the-game-i-have-a-gun-2-online-open-world.json) |
 | Buy the Game, I Have a Gun: Sheesh-Man | 232718 | [232718-buy-the-game-i-have-a-gun-sheesh-man.json](./232718-buy-the-game-i-have-a-gun-sheesh-man.json) |
 | Buy the Game, I Have a Gun: Sheesh-Man - Digital Deluxe Mega Chad Edition | 375704 | [375704-buy-the-game-i-have-a-gun-sheesh-man-digital-deluxe-mega-chad-edition.json](./375704-buy-the-game-i-have-a-gun-sheesh-man-digital-deluxe-mega-chad-edition.json) |
@@ -21232,7 +21220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | By Moonlight | 114968 | [114968-by-moonlight.json](./114968-by-moonlight.json) |
 | By My Side | 407785 | [407785-by-my-side.json](./407785-by-my-side.json) |
 | By Myself | 390185 | [390185-by-myself.json](./390185-by-myself.json) |
-| By Royal Charter | 431319 | [431319-by-royal-charter.json](./431319-by-royal-charter.json) |
 | By Royal Request | 419060 | [419060-by-royal-request.json](./419060-by-royal-request.json) |
 | By Sword & Road | 394371 | [394371-by-sword-and-road.json](./394371-by-sword-and-road.json) |
 | By the Balls | 365383 | [365383-by-the-balls.json](./365383-by-the-balls.json) |
