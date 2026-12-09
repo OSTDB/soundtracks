@@ -1520,6 +1520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kawa no Nushi Tsuri 5: Fushigi no Mori kara | 20517 | [20517-kawa-no-nushi-tsuri-5-fushigi-no-mori-kara.json](./20517-kawa-no-nushi-tsuri-5-fushigi-no-mori-kara.json) |
 | Kawa no Nushi Tsuri: Hikyou wo Motomete | 61853 | [61853-kawa-no-nushi-tsuri-hikyou-wo-motomete.json](./61853-kawa-no-nushi-tsuri-hikyou-wo-motomete.json) |
 | Kawa no Nushi Tsuri: Shizen-ha | 20512 | [20512-kawa-no-nushi-tsuri-shizen-ha.json](./20512-kawa-no-nushi-tsuri-shizen-ha.json) |
+| KawaFuku: Can Cute Clothes Alone Really Save the World!? | 434006 | [434006-kawafuku-can-cute-clothes-alone-really-save-the-world.json](./434006-kawafuku-can-cute-clothes-alone-really-save-the-world.json) |
 | KAWAI Liánliánkàn | 408338 | [408338-kawai-lianliankan.json](./408338-kawai-lianliankan.json) |
 | Kawaida's Journey | 124512 | [124512-kawaidas-journey.json](./124512-kawaidas-journey.json) |
 | Kawaii Anime: Cute Boys Magic World | 409535 | [409535-kawaii-anime-cute-boys-magic-world.json](./409535-kawaii-anime-cute-boys-magic-world.json) |
@@ -2217,6 +2218,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kessis and her Geeky Secret | 405932 | [405932-kessis-and-her-geeky-secret.json](./405932-kessis-and-her-geeky-secret.json) |
 | Kessler Effect | 132520 | [132520-kessler-effect.json](./132520-kessler-effect.json) |
 | Kessler Syndrome | 247887 | [247887-kessler-syndrome.json](./247887-kessler-syndrome.json) |
+| Kessler: Orbital Incremental | 434038 | [434038-kessler-orbital-incremental.json](./434038-kessler-orbital-incremental.json) |
 | Kestrel | 152386 | [152386-kestrel.json](./152386-kestrel.json) |
 | Kesu-Ji | 413324 | [413324-kesu-ji.json](./413324-kesu-ji.json) |
 | Ketamina | 249848 | [249848-ketamina.json](./249848-ketamina.json) |
