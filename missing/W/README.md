@@ -3118,7 +3118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wayfarer Survival Mini-Game | 63288 | [63288-wayfarer-survival-mini-game.json](./63288-wayfarer-survival-mini-game.json) |
 | Wayfarers Edge | 152823 | [152823-wayfarers-edge.json](./152823-wayfarers-edge.json) |
 | Wayfarers: Call of Osiris | 156012 | [156012-wayfarers-call-of-osiris.json](./156012-wayfarers-call-of-osiris.json) |
-| Wayfarion | 431194 | [431194-wayfarion.json](./431194-wayfarion.json) |
 | Wayfinder | 152746 | [152746-wayfinder.json](./152746-wayfinder.json) |
 | Wayfinder: Episode One | 381694 | [381694-wayfinder-episode-one.json](./381694-wayfinder-episode-one.json) |
 | Wayfinder: Episode Two | 393030 | [393030-wayfinder-episode-two.json](./393030-wayfinder-episode-two.json) |
@@ -3326,7 +3325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Need an Army | 363952 | [363952-we-need-an-army.json](./363952-we-need-an-army.json) |
 | We Need More Guns | 277778 | [277778-we-need-more-guns.json](./277778-we-need-more-guns.json) |
 | We Need More Humans! | 429648 | [429648-we-need-more-humans.json](./429648-we-need-more-humans.json) |
-| We Need More Nails | 431376 | [431376-we-need-more-nails.json](./431376-we-need-more-nails.json) |
 | We Need More Steam! | 282221 | [282221-we-need-more-steam.json](./282221-we-need-more-steam.json) |
 | We Need Space | 297859 | [297859-we-need-space.json](./297859-we-need-space.json) |
 | We Need the Sun | 185610 | [185610-we-need-the-sun.json](./185610-we-need-the-sun.json) |
@@ -5196,7 +5194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispered Secrets: Into the Beyond - Collector's Edition | 43180 | [43180-whispered-secrets-into-the-beyond-collectors-edition.json](./43180-whispered-secrets-into-the-beyond-collectors-edition.json) |
 | Whispered Secrets: Into the Wind | 139781 | [139781-whispered-secrets-into-the-wind.json](./139781-whispered-secrets-into-the-wind.json) |
 | Whispered Secrets: Into the Wind - Collector's Edition | 88334 | [88334-whispered-secrets-into-the-wind-collectors-edition.json](./88334-whispered-secrets-into-the-wind-collectors-edition.json) |
-| Whispered Secrets: Morbid Obsession | 431369 | [431369-whispered-secrets-morbid-obsession.json](./431369-whispered-secrets-morbid-obsession.json) |
 | Whispered Secrets: Morbid Obsession - Collector's Edition | 362837 | [362837-whispered-secrets-morbid-obsession-collectors-edition.json](./362837-whispered-secrets-morbid-obsession-collectors-edition.json) |
 | Whispered Secrets: Poisoner's Masquerade | 416626 | [416626-whispered-secrets-poisoners-masquerade.json](./416626-whispered-secrets-poisoners-masquerade.json) |
 | Whispered Secrets: Poisoner's Masquerade - Collector's Edition | 409717 | [409717-whispered-secrets-poisoners-masquerade-collectors-edition.json](./409717-whispered-secrets-poisoners-masquerade-collectors-edition.json) |
@@ -6699,7 +6696,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wing of Alnam: Shouchiri no Sora no Achira he | 167100 | [167100-wing-of-alnam-shouchiri-no-sora-no-achira-he.json](./167100-wing-of-alnam-shouchiri-no-sora-no-achira-he.json) |
 | Wing of Darkness | 114756 | [114756-wing-of-darkness.json](./114756-wing-of-darkness.json) |
 | Wing of Darkness: Limited Edition | 140005 | [140005-wing-of-darkness-limited-edition.json](./140005-wing-of-darkness-limited-edition.json) |
-| Wing of Havoc | 431271 | [431271-wing-of-havoc.json](./431271-wing-of-havoc.json) |
 | Wing of Misadventure | 116065 | [116065-wing-of-misadventure.json](./116065-wing-of-misadventure.json) |
 | Wing Over | 67674 | [67674-wing-over.json](./67674-wing-over.json) |
 | Wing Over 2 | 67667 | [67667-wing-over-2.json](./67667-wing-over-2.json) |
@@ -8275,7 +8271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonder Defense: Chapter Earth | 166730 | [166730-wonder-defense-chapter-earth.json](./166730-wonder-defense-chapter-earth.json) |
 | Wonder Dog | 5463 | [5463-wonder-dog.json](./5463-wonder-dog.json) |
 | Wonder Flick | 53042 | [53042-wonder-flick.json](./53042-wonder-flick.json) |
-| Wonder Garden: Desktop Plants | 431240 | [431240-wonder-garden-desktop-plants.json](./431240-wonder-garden-desktop-plants.json) |
 | Wonder Gravity | 76189 | [76189-wonder-gravity.json](./76189-wonder-gravity.json) |
 | Wonder House | 130545 | [130545-wonder-house.json](./130545-wonder-house.json) |
 | Wonder Kid | 57284 | [57284-wonder-kid.json](./57284-wonder-kid.json) |
