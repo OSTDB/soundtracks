@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-08T23:55:55.394Z",
-  "total_soundtracks": 4072,
+  "generated_at": "2026-12-09T05:25:54.919Z",
+  "total_soundtracks": 4073,
   "games": [
     {
       "igdb_id": 292844,
@@ -28421,6 +28421,20 @@
         {
           "album_name": "Morbid: The Seven Acolytes (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1nnphVPdduyXpFblKSGRHw",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 431207,
+      "game_name": "Morbus: The Burden of the Apothecary",
+      "game_url": "https://ostdb.net/games/morbus-the-burden-of-the-apothecary",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b83179e7aa1d18e874216981",
+      "albums": [
+        {
+          "album_name": "Morbus: The Burden Of The Apothecary (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5TfB0oxpkb7b3QND0JXtZH",
           "apple_music_url": "",
           "album_link_url": ""
         }
