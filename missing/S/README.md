@@ -750,6 +750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sailor Fuku to Femme Fatale | 293941 | [293941-sailor-fuku-to-femme-fatale.json](./293941-sailor-fuku-to-femme-fatale.json) |
 | Sailor Jump | 120108 | [120108-sailor-jump.json](./120108-sailor-jump.json) |
 | Sailor Moon | 38280 | [38280-sailor-moon.json](./38280-sailor-moon.json) |
+| Sailor Moon Dating Simulator: Sailor Saturn | 434046 | [434046-sailor-moon-dating-simulator-sailor-saturn.json](./434046-sailor-moon-dating-simulator-sailor-saturn.json) |
 | Sailor Moon Drops | 59755 | [59755-sailor-moon-drops.json](./59755-sailor-moon-drops.json) |
 | Sailor Moon Fighter S | 140404 | [140404-sailor-moon-fighter-s.json](./140404-sailor-moon-fighter-s.json) |
 | Sailor Moon RevengeX | 279589 | [279589-sailor-moon-revengex.json](./279589-sailor-moon-revengex.json) |
@@ -12895,6 +12896,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Simple 500 Series Vol. 1: The Mahjong | 66093 | [66093-simple-500-series-vol-1-the-mahjong.json](./66093-simple-500-series-vol-1-the-mahjong.json) |
 | Simple 500 Series Vol. 2: The Misshitsu kara no Dasshutsu | 79351 | [79351-simple-500-series-vol-2-the-misshitsu-kara-no-dasshutsu.json](./79351-simple-500-series-vol-2-the-misshitsu-kara-no-dasshutsu.json) |
 | Simple 500 Series Vol. 3: The Misshitsu kara no Dasshutsu Tsukiyo no Mansion-hen | 65475 | [65475-simple-500-series-vol-3-the-misshitsu-kara-no-dasshutsu-tsukiyo-no-mansion-hen.json](./65475-simple-500-series-vol-3-the-misshitsu-kara-no-dasshutsu-tsukiyo-no-mansion-hen.json) |
+| Simple Action | 434041 | [434041-simple-action.json](./434041-simple-action.json) |
 | Simple Arena Robots | 374959 | [374959-simple-arena-robots.json](./374959-simple-arena-robots.json) |
 | Simple Battle FX | 298949 | [298949-simple-battle-fx.json](./298949-simple-battle-fx.json) |
 | Simple Boxing Drills VR | 371587 | [371587-simple-boxing-drills-vr.json](./371587-simple-boxing-drills-vr.json) |
@@ -13689,6 +13691,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sit and Spin Adventure | 239542 | [239542-sit-and-spin-adventure.json](./239542-sit-and-spin-adventure.json) |
 | Sit and Spin Adventure 2: Truth - Reason: Second Final | 239543 | [239543-sit-and-spin-adventure-2-truth-reason-second-final.json](./239543-sit-and-spin-adventure-2-truth-reason-second-final.json) |
 | Sit Down, Please | 171106 | [171106-sit-down-please.json](./171106-sit-down-please.json) |
+| Sit N' Freddy's | 434048 | [434048-sit-n-freddys.json](./434048-sit-n-freddys.json) |
 | Sit on bottle | 81966 | [81966-sit-on-bottle.json](./81966-sit-on-bottle.json) |
 | Sit-Back Attack | 327734 | [327734-sit-back-attack.json](./327734-sit-back-attack.json) |
 | Sit-Ups Workout | 187466 | [187466-sit-ups-workout.json](./187466-sit-ups-workout.json) |
@@ -13985,6 +13988,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skedaddle Out the Dungeon | 195677 | [195677-skedaddle-out-the-dungeon.json](./195677-skedaddle-out-the-dungeon.json) |
 | Skedaddling In Egypt | 244244 | [244244-skedaddling-in-egypt.json](./244244-skedaddling-in-egypt.json) |
 | Skee Ball Flick - Hole King | 103916 | [103916-skee-ball-flick-hole-king.json](./103916-skee-ball-flick-hole-king.json) |
+| Skee-Ball | 433994 | [433994-skee-ball.json](./433994-skee-ball.json) |
 | Skee-Ball | 94020 | [94020-skee-ball.json](./94020-skee-ball.json) |
 | Skee-Ball Plus | 295962 | [295962-skee-ball-plus.json](./295962-skee-ball-plus.json) |
 | Skeet | 68145 | [68145-skeet.json](./68145-skeet.json) |
@@ -19245,6 +19249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitaire - The Perfect Game for Your Short Office Break | 101346 | [101346-solitaire-the-perfect-game-for-your-short-office-break.json](./101346-solitaire-the-perfect-game-for-your-short-office-break.json) |
 | Solitaire !! | 91156 | [91156-solitaire.json](./91156-solitaire.json) |
 | Solitaire (Klondike) | 89221 | [89221-solitaire-klondike.json](./89221-solitaire-klondike.json) |
+| Solitaire & Cheats | 434010 | [434010-solitaire-and-cheats.json](./434010-solitaire-and-cheats.json) |
 | Solitaire & Mahjong | 117660 | [117660-solitaire-and-mahjong.json](./117660-solitaire-and-mahjong.json) |
 | Solitaire & Share | 175322 | [175322-solitaire-and-share.json](./175322-solitaire-and-share.json) |
 | Solitaire + | 93826 | [93826-solitaire.json](./93826-solitaire.json) |
@@ -29711,6 +29716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starving Shadows | 420084 | [420084-starving-shadows.json](./420084-starving-shadows.json) |
 | Starvoid | 2019 | [2019-starvoid.json](./2019-starvoid.json) |
 | Starvoly | 157106 | [157106-starvoly.json](./157106-starvoly.json) |
+| Starvorn | 434023 | [434023-starvorn.json](./434023-starvorn.json) |
 | Starwake | 425981 | [425981-starwake.json](./425981-starwake.json) |
 | Starwake: Echoes of Time | 430210 | [430210-starwake-echoes-of-time.json](./430210-starwake-echoes-of-time.json) |
 | Starwalker | 36040 | [36040-starwalker.json](./36040-starwalker.json) |
