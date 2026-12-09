@@ -102,7 +102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B.O.O.L: Master labyrinth puzzles | 147565 | [147565-b-o-o-l-master-labyrinth-puzzles.json](./147565-b-o-o-l-master-labyrinth-puzzles.json) |
 | B.O.O.M.: You Win | 134770 | [134770-b-o-o-m-you-win.json](./134770-b-o-o-m-you-win.json) |
 | B.o.o.o. | 178676 | [178676-b-o-o-o.json](./178676-b-o-o-o.json) |
-| B.O.S.S. | 431100 | [431100-b-o-s-s.json](./431100-b-o-s-s.json) |
 | B.O.T.S. and the Robofriends | 129982 | [129982-b-o-t-s-and-the-robofriends.json](./129982-b-o-t-s-and-the-robofriends.json) |
 | B.O.T.S.S.: Battle of the Solar System | 254972 | [254972-b-o-t-s-s-battle-of-the-solar-system.json](./254972-b-o-t-s-s-battle-of-the-solar-system.json) |
 | B.O.W II VR | 251830 | [251830-b-o-w-ii-vr.json](./251830-b-o-w-ii-vr.json) |
@@ -2488,7 +2487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Banned Memories: Yamanashi | 54981 | [54981-banned-memories-yamanashi.json](./54981-banned-memories-yamanashi.json) |
 | Banned Tapes | 333650 | [333650-banned-tapes.json](./333650-banned-tapes.json) |
 | Banned Together | 350457 | [350457-banned-together.json](./350457-banned-together.json) |
-| Banner Born | 431099 | [431099-banner-born.json](./431099-banner-born.json) |
 | Banner Kings | 356153 | [356153-banner-kings.json](./356153-banner-kings.json) |
 | Banner of Blood | 211090 | [211090-banner-of-blood.json](./211090-banner-of-blood.json) |
 | Banner of Conquest | 333421 | [333421-banner-of-conquest.json](./333421-banner-of-conquest.json) |
@@ -2784,7 +2782,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler II: Senyou Card Software - Super Mario Kart | 329275 | [329275-barcode-battler-ii-senyou-card-software-super-mario-kart.json](./329275-barcode-battler-ii-senyou-card-software-super-mario-kart.json) |
 | Barcode Battler II: Senyou Card Software - Super Mario World | 329117 | [329117-barcode-battler-ii-senyou-card-software-super-mario-world.json](./329117-barcode-battler-ii-senyou-card-software-super-mario-world.json) |
 | Barcode Battler II: Senyou Card Software - Zelda no Densetsu: Kamigami no Triforce | 328949 | [328949-barcode-battler-ii-senyou-card-software-zelda-no-densetsu-kamigami-no-triforce.json](./328949-barcode-battler-ii-senyou-card-software-zelda-no-densetsu-kamigami-no-triforce.json) |
-| Barcode Battler II: Shogaku Ninensei Special Barcode Card - Donkey Kong Jr. | 431123 | [431123-barcode-battler-ii-shogaku-ninensei-special-barcode-card-donkey-kong-jr.json](./431123-barcode-battler-ii-shogaku-ninensei-special-barcode-card-donkey-kong-jr.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Doraemon (Comics Ichizoku) | 329356 | [329356-barcode-battler-ii-shogaku-ninensei-special-barcode-card-doraemon-comics-ichizoku.json](./329356-barcode-battler-ii-shogaku-ninensei-special-barcode-card-doraemon-comics-ichizoku.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Dr. Eggman (Game Ichizoku) | 329355 | [329355-barcode-battler-ii-shogaku-ninensei-special-barcode-card-dr-eggman-game-ichizoku.json](./329355-barcode-battler-ii-shogaku-ninensei-special-barcode-card-dr-eggman-game-ichizoku.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Hell Amb. (Hero Ichizoku) | 329361 | [329361-barcode-battler-ii-shogaku-ninensei-special-barcode-card-hell-amb-hero-ichizoku.json](./329361-barcode-battler-ii-shogaku-ninensei-special-barcode-card-hell-amb-hero-ichizoku.json) |
@@ -2799,7 +2796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Redking (Hero Ichizoku) | 329360 | [329360-barcode-battler-ii-shogaku-ninensei-special-barcode-card-redking-hero-ichizoku.json](./329360-barcode-battler-ii-shogaku-ninensei-special-barcode-card-redking-hero-ichizoku.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Sonic (Game Ichizoku) | 329351 | [329351-barcode-battler-ii-shogaku-ninensei-special-barcode-card-sonic-game-ichizoku.json](./329351-barcode-battler-ii-shogaku-ninensei-special-barcode-card-sonic-game-ichizoku.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Ultraman (Hero Ichizoku) | 329359 | [329359-barcode-battler-ii-shogaku-ninensei-special-barcode-card-ultraman-hero-ichizoku.json](./329359-barcode-battler-ii-shogaku-ninensei-special-barcode-card-ultraman-hero-ichizoku.json) |
-| Barcode Battler II: Shogaku Ninensei Special Barcode Card - Yossy | 431122 | [431122-barcode-battler-ii-shogaku-ninensei-special-barcode-card-yossy.json](./431122-barcode-battler-ii-shogaku-ninensei-special-barcode-card-yossy.json) |
 | Barcode Battler II: Shogaku Ninensei Special Barcode Card - Yossy (Game Ichizoku) | 329348 | [329348-barcode-battler-ii-shogaku-ninensei-special-barcode-card-yossy-game-ichizoku.json](./329348-barcode-battler-ii-shogaku-ninensei-special-barcode-card-yossy-game-ichizoku.json) |
 | Barcode Battler II: Street Fighter II - 1. Hadouken | 387971 | [387971-barcode-battler-ii-street-fighter-ii-1-hadouken.json](./387971-barcode-battler-ii-street-fighter-ii-1-hadouken.json) |
 | Barcode Battler II: Street Fighter II - 10. Spinning Bird Kick | 387992 | [387992-barcode-battler-ii-street-fighter-ii-10-spinning-bird-kick.json](./387992-barcode-battler-ii-street-fighter-ii-10-spinning-bird-kick.json) |
@@ -2949,7 +2945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barcode Battler: Bon-Curry | 338355 | [338355-barcode-battler-bon-curry.json](./338355-barcode-battler-bon-curry.json) |
 | Barcode Battler: Cha-Han | 338356 | [338356-barcode-battler-cha-han.json](./338356-barcode-battler-cha-han.json) |
 | Barcode Battler: Chu-Hi-Can | 338375 | [338375-barcode-battler-chu-hi-can.json](./338375-barcode-battler-chu-hi-can.json) |
-| Barcode Battler: Dragon Battler - Obocchama-kun: Fukurokouji Kanemitsu | 431168 | [431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json](./431168-barcode-battler-dragon-battler-obocchama-kun-fukurokouji-kanemitsu.json) |
 | Barcode Battler: Dry BL | 338361 | [338361-barcode-battler-dry-bl.json](./338361-barcode-battler-dry-bl.json) |
 | Barcode Battler: Iron-Cola | 338360 | [338360-barcode-battler-iron-cola.json](./338360-barcode-battler-iron-cola.json) |
 | Barcode Battler: J-Ebara | 338359 | [338359-barcode-battler-j-ebara.json](./338359-barcode-battler-j-ebara.json) |
@@ -3102,7 +3097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barn Runner: Christmas Soup | 299083 | [299083-barn-runner-christmas-soup.json](./299083-barn-runner-christmas-soup.json) |
 | Barn Runner: The Mayor's New Dress | 299082 | [299082-barn-runner-the-mayors-new-dress.json](./299082-barn-runner-the-mayors-new-dress.json) |
 | Barn Rush | 425449 | [425449-barn-rush.json](./425449-barn-rush.json) |
-| Barn to Orbit | 430976 | [430976-barn-to-orbit.json](./430976-barn-to-orbit.json) |
 | Barn Yarn | 63435 | [63435-barn-yarn.json](./63435-barn-yarn.json) |
 | Barn Yarn: Collector's Edition | 339835 | [339835-barn-yarn-collectors-edition.json](./339835-barn-yarn-collectors-edition.json) |
 | Barnacle | 405614 | [405614-barnacle.json](./405614-barnacle.json) |
@@ -8003,7 +7997,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Castle Wolfenstein | 307296 | [307296-beyond-castle-wolfenstein.json](./307296-beyond-castle-wolfenstein.json) |
 | Beyond Castle Wolfenstein | 317532 | [317532-beyond-castle-wolfenstein.json](./317532-beyond-castle-wolfenstein.json) |
 | Beyond Castle Wolfenstein | 317535 | [317535-beyond-castle-wolfenstein.json](./317535-beyond-castle-wolfenstein.json) |
-| Beyond Chaos: The Card Game | 431159 | [431159-beyond-chaos-the-card-game.json](./431159-beyond-chaos-the-card-game.json) |
 | Beyond Chess | 232379 | [232379-beyond-chess.json](./232379-beyond-chess.json) |
 | Beyond Citadel | 322842 | [322842-beyond-citadel.json](./322842-beyond-citadel.json) |
 | Beyond Clouds | 74479 | [74479-beyond-clouds.json](./74479-beyond-clouds.json) |
@@ -12850,7 +12843,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BloodRealm: War of Gods | 341055 | [341055-bloodrealm-war-of-gods.json](./341055-bloodrealm-war-of-gods.json) |
 | Bloodreaper | 308959 | [308959-bloodreaper.json](./308959-bloodreaper.json) |
 | Bloodright | 365822 | [365822-bloodright.json](./365822-bloodright.json) |
-| BloodRivals | 431106 | [431106-bloodrivals.json](./431106-bloodrivals.json) |
 | Bloodroot | 296107 | [296107-bloodroot.json](./296107-bloodroot.json) |
 | Bloodrun | 304196 | [304196-bloodrun.json](./304196-bloodrun.json) |
 | Bloodrune | 388698 | [388698-bloodrune.json](./388698-bloodrune.json) |
@@ -15221,7 +15213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bootèe | 195499 | [195499-bootee.json](./195499-bootee.json) |
 | Booth Butcher | 406922 | [406922-booth-butcher.json](./406922-booth-butcher.json) |
 | Booth: A Dystopian Adventure | 138480 | [138480-booth-a-dystopian-adventure.json](./138480-booth-a-dystopian-adventure.json) |
-| Boothill Survivors | 431147 | [431147-boothill-survivors.json](./431147-boothill-survivors.json) |
 | Bootleg Alchemist | 390255 | [390255-bootleg-alchemist.json](./390255-bootleg-alchemist.json) |
 | Bootleg Bandits | 13822 | [13822-bootleg-bandits.json](./13822-bootleg-bandits.json) |
 | Bootleg Fantasy | 171833 | [171833-bootleg-fantasy.json](./171833-bootleg-fantasy.json) |
@@ -15514,7 +15505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bosquet | 335387 | [335387-bosquet.json](./335387-bosquet.json) |
 | Boss | 245105 | [245105-boss.json](./245105-boss.json) |
 | Boss 101 with S.T.E.V.E. and Max | 59844 | [59844-boss-101-with-s-t-e-v-e-and-max.json](./59844-boss-101-with-s-t-e-v-e-and-max.json) |
-| Boss After Boss | 430922 | [430922-boss-after-boss.json](./430922-boss-after-boss.json) |
 | Boss Barrage | 110986 | [110986-boss-barrage.json](./110986-boss-barrage.json) |
 | Boss Bashing Button Brawlers | 176764 | [176764-boss-bashing-button-brawlers.json](./176764-boss-bashing-button-brawlers.json) |
 | Boss Battle Arena | 371065 | [371065-boss-battle-arena.json](./371065-boss-battle-arena.json) |
@@ -19258,7 +19248,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buckshot Roulette | 288941 | [288941-buckshot-roulette.json](./288941-buckshot-roulette.json) |
 | Buckshot to Hell | 319992 | [319992-buckshot-to-hell.json](./319992-buckshot-to-hell.json) |
 | Buckshot With Friends | 287455 | [287455-buckshot-with-friends.json](./287455-buckshot-with-friends.json) |
-| Buckvale | 430938 | [430938-buckvale.json](./430938-buckvale.json) |
 | Bucky O'Hare | 18808 | [18808-bucky-ohare.json](./18808-bucky-ohare.json) |
 | Bucky O'Hare | 218904 | [218904-bucky-ohare.json](./218904-bucky-ohare.json) |
 | Bucky O'Hare | 238860 | [238860-bucky-ohare.json](./238860-bucky-ohare.json) |
