@@ -625,7 +625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JamG | 34947 | [34947-jamg.json](./34947-jamg.json) |
 | Jamhouse | 410029 | [410029-jamhouse.json](./410029-jamhouse.json) |
 | Jamie | 245284 | [245284-jamie.json](./245284-jamie.json) |
-| Jamie and Marley Die a Lot | 430947 | [430947-jamie-and-marley-die-a-lot.json](./430947-jamie-and-marley-die-a-lot.json) |
 | Jamie Inside | 278613 | [278613-jamie-inside.json](./278613-jamie-inside.json) |
 | Jamie Quest | 327373 | [327373-jamie-quest.json](./327373-jamie-quest.json) |
 | Jamie's Dream | 63731 | [63731-jamies-dream.json](./63731-jamies-dream.json) |
@@ -2978,7 +2977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jomp The Jumper | 367155 | [367155-jomp-the-jumper.json](./367155-jomp-the-jumper.json) |
 | Jon Shafer's At the Gates | 8423 | [8423-jon-shafers-at-the-gates.json](./8423-jon-shafers-at-the-gates.json) |
 | Jon Story | 264167 | [264167-jon-story.json](./264167-jon-story.json) |
-| Jon, Just Jump! | 431079 | [431079-jon-just-jump.json](./431079-jon-just-jump.json) |
 | Jon's Dog | 346271 | [346271-jons-dog.json](./346271-jons-dog.json) |
 | Jon's Jigsaw Puzzle | 357909 | [357909-jons-jigsaw-puzzle.json](./357909-jons-jigsaw-puzzle.json) |
 | Jonah Barrington's Squash | 72155 | [72155-jonah-barringtons-squash.json](./72155-jonah-barringtons-squash.json) |
