@@ -2207,6 +2207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Epic | 83414 | [83414-mahjong-epic.json](./83414-mahjong-epic.json) |
 | Mahjong Escape: Ancient China | 135673 | [135673-mahjong-escape-ancient-china.json](./135673-mahjong-escape-ancient-china.json) |
 | Mahjong Escape: Ancient Japan | 202093 | [202093-mahjong-escape-ancient-japan.json](./202093-mahjong-escape-ancient-japan.json) |
+| Mahjong Evo Live | 433545 | [433545-mahjong-evo-live.json](./433545-mahjong-evo-live.json) |
 | Mahjong Fantasy | 104413 | [104413-mahjong-fantasy.json](./104413-mahjong-fantasy.json) |
 | Mahjong Fest: Winterland | 113163 | [113163-mahjong-fest-winterland.json](./113163-mahjong-fest-winterland.json) |
 | Mahjong Fight Club | 79689 | [79689-mahjong-fight-club.json](./79689-mahjong-fight-club.json) |
@@ -3789,6 +3790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manygolf | 54740 | [54740-manygolf.json](./54740-manygolf.json) |
 | Mànyóu Wǔ Qiānnián | 367660 | [367660-manyou-wu-qiannian.json](./367660-manyou-wu-qiannian.json) |
 | Manzaka | 288757 | [288757-manzaka.json](./288757-manzaka.json) |
+| Māo Bǎn Chāojí Mǎlì | 387957 | [387957-mao-ban-chaoji-mali.json](./387957-mao-ban-chaoji-mali.json) |
 | Mao Tan | 137606 | [137606-mao-tan.json](./137606-mao-tan.json) |
 | Māoguǎn | 414918 | [414918-maoguan.json](./414918-maoguan.json) |
 | Maoh Maker the Future with You | 97505 | [97505-maoh-maker-the-future-with-you.json](./97505-maoh-maker-the-future-with-you.json) |
@@ -6411,6 +6413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Material Brave | 180612 | [180612-material-brave.json](./180612-material-brave.json) |
 | Material Brave Ignition | 180630 | [180630-material-brave-ignition.json](./180630-material-brave-ignition.json) |
 | Material Evidence | 312798 | [312798-material-evidence.json](./312798-material-evidence.json) |
+| Material: Karuchia no Uta | 430285 | [430285-material-karuchia-no-uta.json](./430285-material-karuchia-no-uta.json) |
 | Materialization of Memories | 248019 | [248019-materialization-of-memories.json](./248019-materialization-of-memories.json) |
 | MaternalBound Redux | 219084 | [219084-maternalbound-redux.json](./219084-maternalbound-redux.json) |
 | MaternalBound: An EarthBound & Mother 2 Bond! | 313344 | [313344-maternalbound-an-earthbound-and-mother-2-bond.json](./313344-maternalbound-an-earthbound-and-mother-2-bond.json) |
@@ -7222,6 +7225,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze of Acheron | 172098 | [172098-maze-of-acheron.json](./172098-maze-of-acheron.json) |
 | Maze of Adventures | 81745 | [81745-maze-of-adventures.json](./81745-maze-of-adventures.json) |
 | Maze of Apocrypha | 287464 | [287464-maze-of-apocrypha.json](./287464-maze-of-apocrypha.json) |
+| Maze of Arrows | 433535 | [433535-maze-of-arrows.json](./433535-maze-of-arrows.json) |
 | Maze of Bears | 186321 | [186321-maze-of-bears.json](./186321-maze-of-bears.json) |
 | Maze of Choices | 428685 | [428685-maze-of-choices.json](./428685-maze-of-choices.json) |
 | Maze of Doors | 414417 | [414417-maze-of-doors.json](./414417-maze-of-doors.json) |
@@ -7518,6 +7522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meadows Lanes | 40358 | [40358-meadows-lanes.json](./40358-meadows-lanes.json) |
 | Meadowside Mayor | 354517 | [354517-meadowside-mayor.json](./354517-meadowside-mayor.json) |
 | Meal Escape | 86513 | [86513-meal-escape.json](./86513-meal-escape.json) |
+| Meal or No Meal | 432257 | [432257-meal-or-no-meal.json](./432257-meal-or-no-meal.json) |
 | Meal Quest | 376460 | [376460-meal-quest.json](./376460-meal-quest.json) |
 | Meal: Mystery Escape Room | 311828 | [311828-meal-mystery-escape-room.json](./311828-meal-mystery-escape-room.json) |
 | Mealmate | 388308 | [388308-mealmate.json](./388308-mealmate.json) |
@@ -10121,6 +10126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memoria Arcana | 390572 | [390572-memoria-arcana.json](./390572-memoria-arcana.json) |
 | Memória Master | 230659 | [230659-memoria-master.json](./230659-memoria-master.json) |
 | Memoria Project | 193969 | [193969-memoria-project.json](./193969-memoria-project.json) |
+| Memoria Rhapsody | 433552 | [433552-memoria-rhapsody.json](./433552-memoria-rhapsody.json) |
 | Memoria VR | 311793 | [311793-memoria-vr.json](./311793-memoria-vr.json) |
 | Memoria Wake | 348349 | [348349-memoria-wake.json](./348349-memoria-wake.json) |
 | Memoria: Sousou no Sousou | 413831 | [413831-memoria-sousou-no-sousou.json](./413831-memoria-sousou-no-sousou.json) |
@@ -14462,6 +14468,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mineirinho Director's Cut: Mineirinho Hoversurf DC | 171927 | [171927-mineirinho-directors-cut-mineirinho-hoversurf-dc.json](./171927-mineirinho-directors-cut-mineirinho-hoversurf-dc.json) |
 | Mineirinho Shooter DC | 128078 | [128078-mineirinho-shooter-dc.json](./128078-mineirinho-shooter-dc.json) |
 | Mineirinho Wildtides DC | 129276 | [129276-mineirinho-wildtides-dc.json](./129276-mineirinho-wildtides-dc.json) |
+| Minellion Games | 433554 | [433554-minellion-games.json](./433554-minellion-games.json) |
 | Minelvaton Saga: Ragon no Fukkatsu | 48687 | [48687-minelvaton-saga-ragon-no-fukkatsu.json](./48687-minelvaton-saga-ragon-no-fukkatsu.json) |
 | Minemadness | 201155 | [201155-minemadness.json](./201155-minemadness.json) |
 | Minemaze | 196281 | [196281-minemaze.json](./196281-minemaze.json) |
@@ -19560,7 +19567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morbolbo: Enter the Maze | 128029 | [128029-morbolbo-enter-the-maze.json](./128029-morbolbo-enter-the-maze.json) |
 | Morbsweeper | 210368 | [210368-morbsweeper.json](./210368-morbsweeper.json) |
 | Morbus | 382593 | [382593-morbus.json](./382593-morbus.json) |
-| Morbus: The Burden of the Apothecary | 431207 | [431207-morbus-the-burden-of-the-apothecary.json](./431207-morbus-the-burden-of-the-apothecary.json) |
 | Mordar Warrior | 337393 | [337393-mordar-warrior.json](./337393-mordar-warrior.json) |
 | Mordath | 236143 | [236143-mordath.json](./236143-mordath.json) |
 | Mordbrann | 328132 | [328132-mordbrann.json](./328132-mordbrann.json) |
@@ -22055,6 +22061,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Multigravity | 188469 | [188469-multigravity.json](./188469-multigravity.json) |
 | Multigun | 345108 | [345108-multigun.json](./345108-multigun.json) |
 | MultiHero | 312813 | [312813-multihero.json](./312813-multihero.json) |
+| Multiic | 433544 | [433544-multiic.json](./433544-multiic.json) |
 | Multilateral Planet | 280120 | [280120-multilateral-planet.json](./280120-multilateral-planet.json) |
 | Multilevel Parking Driver | 152521 | [152521-multilevel-parking-driver.json](./152521-multilevel-parking-driver.json) |
 | Multilytheus | 186271 | [186271-multilytheus.json](./186271-multilytheus.json) |
