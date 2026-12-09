@@ -1730,7 +1730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vergjorn | 160003 | [160003-vergjorn.json](./160003-vergjorn.json) |
 | Verho: Curse of Faces | 318767 | [318767-verho-curse-of-faces.json](./318767-verho-curse-of-faces.json) |
 | Verho: Curse of Faces | 410369 | [410369-verho-curse-of-faces.json](./410369-verho-curse-of-faces.json) |
-| Verho: Whispers of the Wind | 430779 | [430779-verho-whispers-of-the-wind.json](./430779-verho-whispers-of-the-wind.json) |
 | Veridian Expanse | 219399 | [219399-veridian-expanse.json](./219399-veridian-expanse.json) |
 | Veridus: The Walking Nightmare | 416672 | [416672-veridus-the-walking-nightmare.json](./416672-veridus-the-walking-nightmare.json) |
 | Verify: Please Prove That you are Human | 367675 | [367675-verify-please-prove-that-you-are-human.json](./367675-verify-please-prove-that-you-are-human.json) |
@@ -2034,7 +2033,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vexed | 284163 | [284163-vexed.json](./284163-vexed.json) |
 | Vexed | 311947 | [311947-vexed.json](./311947-vexed.json) |
 | Vexed Heroes | 261419 | [261419-vexed-heroes.json](./261419-vexed-heroes.json) |
-| Vexillord | 430876 | [430876-vexillord.json](./430876-vexillord.json) |
 | Vexius | 76677 | [76677-vexius.json](./76677-vexius.json) |
 | Vexlands | 249036 | [249036-vexlands.json](./249036-vexlands.json) |
 | Vexle | 409228 | [409228-vexle.json](./409228-vexle.json) |
@@ -2984,7 +2982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Striker 2002 | 50567 | [50567-virtua-striker-2002.json](./50567-virtua-striker-2002.json) |
 | Virtua Striker 3 | 39789 | [39789-virtua-striker-3.json](./39789-virtua-striker-3.json) |
 | Virtua Striker 4 | 56016 | [56016-virtua-striker-4.json](./56016-virtua-striker-4.json) |
-| Virtua Striker 4 Ver. 2006 | 430905 | [430905-virtua-striker-4-ver-2006.json](./430905-virtua-striker-4-ver-2006.json) |
 | Virtua Tennis | 205980 | [205980-virtua-tennis.json](./205980-virtua-tennis.json) |
 | Virtua Tennis 2009 | 344146 | [344146-virtua-tennis-2009.json](./344146-virtua-tennis-2009.json) |
 | Virtua Tennis 2009 | 5257 | [5257-virtua-tennis-2009.json](./5257-virtua-tennis-2009.json) |
