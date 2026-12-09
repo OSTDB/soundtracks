@@ -317,7 +317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gachaminer | 180227 | [180227-gachaminer.json](./180227-gachaminer.json) |
 | Gachamon | 358267 | [358267-gachamon.json](./358267-gachamon.json) |
 | Gachanimals | 373444 | [373444-gachanimals.json](./373444-gachanimals.json) |
-| Gachanime | 431238 | [431238-gachanime.json](./431238-gachanime.json) |
 | Gachapin & Mukku no Daiundoukai | 198194 | [198194-gachapin-and-mukku-no-daiundoukai.json](./198194-gachapin-and-mukku-no-daiundoukai.json) |
 | Gachapin Bomberman | 198038 | [198038-gachapin-bomberman.json](./198038-gachapin-bomberman.json) |
 | Gachapin Challenge DS | 124013 | [124013-gachapin-challenge-ds.json](./124013-gachapin-challenge-ds.json) |
@@ -2419,7 +2418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gas Station Sketch | 131553 | [131553-gas-station-sketch.json](./131553-gas-station-sketch.json) |
 | Gas Station Story | 285699 | [285699-gas-station-story.json](./285699-gas-station-story.json) |
 | Gas Station Tycoon | 261835 | [261835-gas-station-tycoon.json](./261835-gas-station-tycoon.json) |
-| Gas Station Tycoon | 431335 | [431335-gas-station-tycoon.json](./431335-gas-station-tycoon.json) |
 | Gas Station Weed Simulator 2024 | 323291 | [323291-gas-station-weed-simulator-2024.json](./323291-gas-station-weed-simulator-2024.json) |
 | Gas Station: Car Parking Sim | 89186 | [89186-gas-station-car-parking-sim.json](./89186-gas-station-car-parking-sim.json) |
 | Gas Station: Highway Services | 148001 | [148001-gas-station-highway-services.json](./148001-gas-station-highway-services.json) |
@@ -2857,7 +2855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geek Fighter | 90816 | [90816-geek-fighter.json](./90816-geek-fighter.json) |
 | Geek Mind | 124663 | [124663-geek-mind.json](./124663-geek-mind.json) |
 | Geek Resort | 35240 | [35240-geek-resort.json](./35240-geek-resort.json) |
-| Geeked-Out Basketball | 431263 | [431263-geeked-out-basketball.json](./431263-geeked-out-basketball.json) |
 | Geeks vs Gangsters | 54903 | [54903-geeks-vs-gangsters.json](./54903-geeks-vs-gangsters.json) |
 | Geekwords: Game of Words | 156971 | [156971-geekwords-game-of-words.json](./156971-geekwords-game-of-words.json) |
 | Geenius: Cupid Dough | 395196 | [395196-geenius-cupid-dough.json](./395196-geenius-cupid-dough.json) |
@@ -4409,7 +4406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Platoon | 84060 | [84060-ghost-platoon.json](./84060-ghost-platoon.json) |
 | Ghost Pop! | 96998 | [96998-ghost-pop.json](./96998-ghost-pop.json) |
 | Ghost Protocol | 181532 | [181532-ghost-protocol.json](./181532-ghost-protocol.json) |
-| Ghost Pub | 431409 | [431409-ghost-pub.json](./431409-ghost-pub.json) |
 | Ghost Puncher | 211171 | [211171-ghost-puncher.json](./211171-ghost-puncher.json) |
 | Ghost Punishment | 121590 | [121590-ghost-punishment.json](./121590-ghost-punishment.json) |
 | Ghost Pursuit VR | 31977 | [31977-ghost-pursuit-vr.json](./31977-ghost-pursuit-vr.json) |
@@ -5594,9 +5590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glaxxons | 92945 | [92945-glaxxons.json](./92945-glaxxons.json) |
 | Glay: Complete Works | 286588 | [286588-glay-complete-works.json](./286588-glay-complete-works.json) |
 | Glaze Cup: Journey to the West | 164156 | [164156-glaze-cup-journey-to-the-west.json](./164156-glaze-cup-journey-to-the-west.json) |
-| Glaze Wings | 431334 | [431334-glaze-wings.json](./431334-glaze-wings.json) |
 | Glazed Mirror: Myriad Cards | 417338 | [417338-glazed-mirror-myriad-cards.json](./417338-glazed-mirror-myriad-cards.json) |
-| Glazeyard | 431301 | [431301-glazeyard.json](./431301-glazeyard.json) |
 | Gleam and The Eternal Night | 274075 | [274075-gleam-and-the-eternal-night.json](./274075-gleam-and-the-eternal-night.json) |
 | Gleam of Fire | 105817 | [105817-gleam-of-fire.json](./105817-gleam-of-fire.json) |
 | Gleamlight | 127304 | [127304-gleamlight.json](./127304-gleamlight.json) |
@@ -8869,7 +8863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gran Turismo / Motor Toon Grand Prix 2 Double Pack | 88893 | [88893-gran-turismo-motor-toon-grand-prix-2-double-pack.json](./88893-gran-turismo-motor-toon-grand-prix-2-double-pack.json) |
 | Gran Turismo 2 | 1597 | [1597-gran-turismo-2.json](./1597-gran-turismo-2.json) |
 | Gran Turismo 2000 | 298017 | [298017-gran-turismo-2000.json](./298017-gran-turismo-2000.json) |
-| Gran Turismo 3 PC Enhanced | 431178 | [431178-gran-turismo-3-pc-enhanced.json](./431178-gran-turismo-3-pc-enhanced.json) |
 | Gran Turismo 3: A-Spec | 1600 | [1600-gran-turismo-3-a-spec.json](./1600-gran-turismo-3-a-spec.json) |
 | Gran Turismo 4 | 1601 | [1601-gran-turismo-4.json](./1601-gran-turismo-4.json) |
 | Gran Turismo 4 Spec II | 336043 | [336043-gran-turismo-4-spec-ii.json](./336043-gran-turismo-4-spec-ii.json) |
@@ -10885,6 +10878,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimace vs. Skibidi | 272055 | [272055-grimace-vs-skibidi.json](./272055-grimace-vs-skibidi.json) |
 | Grimace's Birthday | 253045 | [253045-grimaces-birthday.json](./253045-grimaces-birthday.json) |
 | Grimace's Birthday | 369340 | [369340-grimaces-birthday.json](./369340-grimaces-birthday.json) |
+| Grimace's Shake Scramble | 432324 | [432324-grimaces-shake-scramble.json](./432324-grimaces-shake-scramble.json) |
 | Grimalkin: Solar Defense Force | 127669 | [127669-grimalkin-solar-defense-force.json](./127669-grimalkin-solar-defense-force.json) |
 | Grimante | 83975 | [83975-grimante.json](./83975-grimante.json) |
 | Grimble | 427654 | [427654-grimble.json](./427654-grimble.json) |
@@ -11853,6 +11847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gubble Buggy Racer | 91544 | [91544-gubble-buggy-racer.json](./91544-gubble-buggy-racer.json) |
 | Gubble Vacation Rush | 61921 | [61921-gubble-vacation-rush.json](./61921-gubble-vacation-rush.json) |
 | Guchio Rising Mountain | 365540 | [365540-guchio-rising-mountain.json](./365540-guchio-rising-mountain.json) |
+| Gude Gude | 432896 | [432896-gude-gude.json](./432896-gude-gude.json) |
 | Gude! Jump n Run | 160179 | [160179-gude-jump-n-run.json](./160179-gude-jump-n-run.json) |
 | Guderian | 28716 | [28716-guderian.json](./28716-guderian.json) |
 | Gudetama Tamagotchi | 230058 | [230058-gudetama-tamagotchi.json](./230058-gudetama-tamagotchi.json) |
@@ -12339,7 +12334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gumdrop Lost in Thyme | 423435 | [423435-gumdrop-lost-in-thyme.json](./423435-gumdrop-lost-in-thyme.json) |
 | Gumdrops | 185331 | [185331-gumdrops.json](./185331-gumdrops.json) |
 | Gumgem | 134792 | [134792-gumgem.json](./134792-gumgem.json) |
-| Gummibär & Friends VR | 431406 | [431406-gummibar-and-friends-vr.json](./431406-gummibar-and-friends-vr.json) |
 | Gummibär Mobile Game | 321276 | [321276-gummibar-mobile-game.json](./321276-gummibar-mobile-game.json) |
 | Gummy Bear Aqua Park | 200777 | [200777-gummy-bear-aqua-park.json](./200777-gummy-bear-aqua-park.json) |
 | Gummy Bear Idle: No Job, Just Jelly | 369160 | [369160-gummy-bear-idle-no-job-just-jelly.json](./369160-gummy-bear-idle-no-job-just-jelly.json) |
