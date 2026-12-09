@@ -9779,7 +9779,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road to Vostok | 217304 | [217304-road-to-vostok.json](./217304-road-to-vostok.json) |
 | Road to Wealth | 348873 | [348873-road-to-wealth.json](./348873-road-to-wealth.json) |
 | Road to Yvhalon | 392068 | [392068-road-to-yvhalon.json](./392068-road-to-yvhalon.json) |
-| Road to Zero | 431422 | [431422-road-to-zero.json](./431422-road-to-zero.json) |
 | Road Toad | 290485 | [290485-road-toad.json](./290485-road-toad.json) |
 | Road Toads | 333135 | [333135-road-toads.json](./333135-road-toads.json) |
 | Road Trip | 166458 | [166458-road-trip.json](./166458-road-trip.json) |
@@ -10027,7 +10026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robin: Race! | 145133 | [145133-robin-race.json](./145133-robin-race.json) |
 | Robin: The Twisted Timber Trail | 309934 | [309934-robin-the-twisted-timber-trail.json](./309934-robin-the-twisted-timber-trail.json) |
 | Robin's Island Adventure | 17844 | [17844-robins-island-adventure.json](./17844-robins-island-adventure.json) |
-| Robin's Merry Mayhem | 431419 | [431419-robins-merry-mayhem.json](./431419-robins-merry-mayhem.json) |
 | Robina Hood's Monster Hunt | 360567 | [360567-robina-hoods-monster-hunt.json](./360567-robina-hoods-monster-hunt.json) |
 | RobinBobin | 138220 | [138220-robinbobin.json](./138220-robinbobin.json) |
 | Robinson Alchemy | 258901 | [258901-robinson-alchemy.json](./258901-robinson-alchemy.json) |
