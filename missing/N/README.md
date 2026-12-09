@@ -99,6 +99,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nachtmission | 94966 | [94966-nachtmission.json](./94966-nachtmission.json) |
 | Nachtschicht | 345797 | [345797-nachtschicht.json](./345797-nachtschicht.json) |
 | Nachzehrer | 285302 | [285302-nachzehrer.json](./285302-nachzehrer.json) |
+| Nacidos Del Caos: Genesis | 433950 | [433950-nacidos-del-caos-genesis.json](./433950-nacidos-del-caos-genesis.json) |
 | Nack the Weasel | 330721 | [330721-nack-the-weasel.json](./330721-nack-the-weasel.json) |
 | Nada Asatarou / Kojima Takeo no Jissen Mahjong Kyoushitsu | 228566 | [228566-nada-asatarou-kojima-takeo-no-jissen-mahjong-kyoushitsu.json](./228566-nada-asatarou-kojima-takeo-no-jissen-mahjong-kyoushitsu.json) |
 | Naddagil: A Nordic Nightmare | 314026 | [314026-naddagil-a-nordic-nightmare.json](./314026-naddagil-a-nordic-nightmare.json) |
@@ -147,6 +148,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nahka | 189912 | [189912-nahka.json](./189912-nahka.json) |
 | Nahlakh | 94013 | [94013-nahlakh.json](./94013-nahlakh.json) |
 | Naiad | 180277 | [180277-naiad.json](./180277-naiad.json) |
+| Naica | 433920 | [433920-naica.json](./433920-naica.json) |
 | Naïca | 118959 | [118959-naica.json](./118959-naica.json) |
 | Naija Life: Lagos Simulator | 429190 | [429190-naija-life-lagos-simulator.json](./429190-naija-life-lagos-simulator.json) |
 | Naiko's Room | 277797 | [277797-naikos-room.json](./277797-naikos-room.json) |
@@ -2763,6 +2765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Fantasy: Owls | 395785 | [395785-neon-fantasy-owls.json](./395785-neon-fantasy-owls.json) |
 | Neon Fantasy: Predators | 278732 | [278732-neon-fantasy-predators.json](./278732-neon-fantasy-predators.json) |
 | Neon Fantasy: Rodents | 293494 | [293494-neon-fantasy-rodents.json](./293494-neon-fantasy-rodents.json) |
+| Neon Fence | 433951 | [433951-neon-fence.json](./433951-neon-fence.json) |
 | Neon Fever | 312753 | [312753-neon-fever.json](./312753-neon-fever.json) |
 | Neon Fighter | 211720 | [211720-neon-fighter.json](./211720-neon-fighter.json) |
 | Neon Flash 2 | 195464 | [195464-neon-flash-2.json](./195464-neon-flash-2.json) |
@@ -4786,6 +4789,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Concierge | 425020 | [425020-night-concierge.json](./425020-night-concierge.json) |
 | Night Confessional | 293343 | [293343-night-confessional.json](./293343-night-confessional.json) |
 | Night Creatures | 42103 | [42103-night-creatures.json](./42103-night-creatures.json) |
+| Night Creatures | 433925 | [433925-night-creatures.json](./433925-night-creatures.json) |
 | Night Creed | 412619 | [412619-night-creed.json](./412619-night-creed.json) |
 | Night Crew | 349018 | [349018-night-crew.json](./349018-night-crew.json) |
 | Night Crisis | 113838 | [113838-night-crisis.json](./113838-night-crisis.json) |
@@ -8397,6 +8401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noxium | 280119 | [280119-noxium.json](./280119-noxium.json) |
 | Noxon | 429614 | [429614-noxon.json](./429614-noxon.json) |
 | Noxpheria: The Crimson Madness | 385146 | [385146-noxpheria-the-crimson-madness.json](./385146-noxpheria-the-crimson-madness.json) |
+| Noxridge | 433927 | [433927-noxridge.json](./433927-noxridge.json) |
 | NoxTurn | 398933 | [398933-noxturn.json](./398933-noxturn.json) |
 | Noyah: Corrupted Memories | 164962 | [164962-noyah-corrupted-memories.json](./164962-noyah-corrupted-memories.json) |
 | Noyan: Club Chairman | 428527 | [428527-noyan-club-chairman.json](./428527-noyan-club-chairman.json) |
