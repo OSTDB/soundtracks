@@ -9635,6 +9635,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dezinsector | 170665 | [170665-dezinsector.json](./170665-dezinsector.json) |
 | Dezlooca Anthology | 186498 | [186498-dezlooca-anthology.json](./186498-dezlooca-anthology.json) |
 | Dezzan | 117118 | [117118-dezzan.json](./117118-dezzan.json) |
+| Dezzibels | 434011 | [434011-dezzibels.json](./434011-dezzibels.json) |
 | DF-41 Simulator | 169609 | [169609-df-41-simulator.json](./169609-df-41-simulator.json) |
 | DF: Death Fighter | 56210 | [56210-df-death-fighter.json](./56210-df-death-fighter.json) |
 | DFClicker | 396731 | [396731-dfclicker.json](./396731-dfclicker.json) |
