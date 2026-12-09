@@ -2447,6 +2447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electric | 187162 | [187162-electric.json](./187162-electric.json) |
 | Electric Alps | 292175 | [292175-electric-alps.json](./292175-electric-alps.json) |
 | Electric Blue: Gecko dash! | 297530 | [297530-electric-blue-gecko-dash.json](./297530-electric-blue-gecko-dash.json) |
+| Electric Box | 433944 | [433944-electric-box.json](./433944-electric-box.json) |
 | Electric Box 2 | 368722 | [368722-electric-box-2.json](./368722-electric-box-2.json) |
 | Electric Car Tycoon | 217199 | [217199-electric-car-tycoon.json](./217199-electric-car-tycoon.json) |
 | Electric Crayon 3.1: At the Zoo | 68970 | [68970-electric-crayon-3-1-at-the-zoo.json](./68970-electric-crayon-3-1-at-the-zoo.json) |
