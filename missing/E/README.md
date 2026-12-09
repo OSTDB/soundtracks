@@ -527,7 +527,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earthworm Jim PSP | 140104 | [140104-earthworm-jim-psp.json](./140104-earthworm-jim-psp.json) |
 | Earthworm Jim: Menace 2 the Galaxy | 3482 | [3482-earthworm-jim-menace-2-the-galaxy.json](./3482-earthworm-jim-menace-2-the-galaxy.json) |
 | Earthworm Jim: Special Edition | 19769 | [19769-earthworm-jim-special-edition.json](./19769-earthworm-jim-special-edition.json) |
-| EarthX 2 | 430918 | [430918-earthx-2.json](./430918-earthx-2.json) |
 | EarthX: Future Astronauts Edition | 260928 | [260928-earthx-future-astronauts-edition.json](./260928-earthx-future-astronauts-edition.json) |
 | Earwax Sculptures | 418131 | [418131-earwax-sculptures.json](./418131-earwax-sculptures.json) |
 | EarWorm | 340931 | [340931-earworm.json](./340931-earworm.json) |
@@ -1709,7 +1708,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Egg vs. Chicken | 79770 | [79770-egg-vs-chicken.json](./79770-egg-vs-chicken.json) |
 | Egg War Puzzle | 257916 | [257916-egg-war-puzzle.json](./257916-egg-war-puzzle.json) |
 | Egg Yolk Life | 129715 | [129715-egg-yolk-life.json](./129715-egg-yolk-life.json) |
-| Egg-cremental | 430925 | [430925-egg-cremental.json](./430925-egg-cremental.json) |
 | Egg, Inc. | 58133 | [58133-egg-inc.json](./58133-egg-inc.json) |
 | Egg! | 231966 | [231966-egg.json](./231966-egg.json) |
 | Eggball.io | 426019 | [426019-eggball-io.json](./426019-eggball-io.json) |
@@ -3840,7 +3838,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire of Vice: Chicago | 388258 | [388258-empire-of-vice-chicago.json](./388258-empire-of-vice-chicago.json) |
 | Empire Origin: Rise | 258204 | [258204-empire-origin-rise.json](./258204-empire-origin-rise.json) |
 | Empire Patron | 116696 | [116696-empire-patron.json](./116696-empire-patron.json) |
-| Empire Pizza | 431139 | [431139-empire-pizza.json](./431139-empire-pizza.json) |
 | Empire Run | 248648 | [248648-empire-run.json](./248648-empire-run.json) |
 | Empire Soccer 94 | 12065 | [12065-empire-soccer-94.json](./12065-empire-soccer-94.json) |
 | Empire Takeover | 173015 | [173015-empire-takeover.json](./173015-empire-takeover.json) |
@@ -5589,7 +5586,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EreaDrone: FPV Simulator | 112216 | [112216-ereadrone-fpv-simulator.json](./112216-ereadrone-fpv-simulator.json) |
 | Ereban: Shadow Legacy | 204624 | [204624-ereban-shadow-legacy.json](./204624-ereban-shadow-legacy.json) |
 | Erebe | 199344 | [199344-erebe.json](./199344-erebe.json) |
-| Erebos Loop | 431167 | [431167-erebos-loop.json](./431167-erebos-loop.json) |
 | Erebound | 393875 | [393875-erebound.json](./393875-erebound.json) |
 | Erebus | 36919 | [36919-erebus.json](./36919-erebus.json) |
 | Erebus-9 | 371166 | [371166-erebus-9.json](./371166-erebus-9.json) |
@@ -6986,7 +6982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal End | 295369 | [295369-eternal-end.json](./295369-eternal-end.json) |
 | Eternal Escape: Castle of Shadows | 307108 | [307108-eternal-escape-castle-of-shadows.json](./307108-eternal-escape-castle-of-shadows.json) |
 | Eternal Essence | 126383 | [126383-eternal-essence.json](./126383-eternal-essence.json) |
-| Eternal Etude: Canvas 4 | 430935 | [430935-eternal-etude-canvas-4.json](./430935-eternal-etude-canvas-4.json) |
 | Eternal Evil | 173337 | [173337-eternal-evil.json](./173337-eternal-evil.json) |
 | Eternal Evolution | 197358 | [197358-eternal-evolution.json](./197358-eternal-evolution.json) |
 | Eternal Ex Machina: Hawz Krarace | 369309 | [369309-eternal-ex-machina-hawz-krarace.json](./369309-eternal-ex-machina-hawz-krarace.json) |
@@ -8078,7 +8073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Every Grocery Store Has One Product That Binds Everything in a Unified Energy | 241222 | [241222-every-grocery-store-has-one-product-that-binds-everything-in-a-unified-energy.json](./241222-every-grocery-store-has-one-product-that-binds-everything-in-a-unified-energy.json) |
 | Every Hero | 315724 | [315724-every-hero.json](./315724-every-hero.json) |
 | Every Hue of You | 302954 | [302954-every-hue-of-you.json](./302954-every-hue-of-you.json) |
-| Every Last Grain | 431027 | [431027-every-last-grain.json](./431027-every-last-grain.json) |
 | Every Last Grain | 431604 | [431604-every-last-grain.json](./431604-every-last-grain.json) |
 | Every Letter | 198624 | [198624-every-letter.json](./198624-every-letter.json) |
 | Every Level Iggy! | 323064 | [323064-every-level-iggy.json](./323064-every-level-iggy.json) |
@@ -8194,7 +8188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evidence Destroyer | 301160 | [301160-evidence-destroyer.json](./301160-evidence-destroyer.json) |
 | Evidence of 96' | 398358 | [398358-evidence-of-96.json](./398358-evidence-of-96.json) |
 | Evidence of Life | 111424 | [111424-evidence-of-life.json](./111424-evidence-of-life.json) |
-| Evidence Vault | 431019 | [431019-evidence-vault.json](./431019-evidence-vault.json) |
 | Evidence: The Last Report | 71461 | [71461-evidence-the-last-report.json](./71461-evidence-the-last-report.json) |
 | Evidence: The Last Ritual | 20599 | [20599-evidence-the-last-ritual.json](./20599-evidence-the-last-ritual.json) |
 | Evidence01 | 389551 | [389551-evidence01.json](./389551-evidence01.json) |
