@@ -2194,7 +2194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neighborhood Watch | 133484 | [133484-neighborhood-watch.json](./133484-neighborhood-watch.json) |
 | Neighborhood Watchers | 424054 | [424054-neighborhood-watchers.json](./424054-neighborhood-watchers.json) |
 | Neighborhoods | 403820 | [403820-neighborhoods.json](./403820-neighborhoods.json) |
-| Neighborly Love | 431340 | [431340-neighborly-love.json](./431340-neighborly-love.json) |
 | Neighbors | 192653 | [192653-neighbors.json](./192653-neighbors.json) |
 | Neighbors | 312128 | [312128-neighbors.json](./312128-neighbors.json) |
 | Neighbors | 330036 | [330036-neighbors.json](./330036-neighbors.json) |
@@ -2972,7 +2971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoNoid | 414791 | [414791-neonoid.json](./414791-neonoid.json) |
 | NeoNomicon | 37005 | [37005-neonomicon.json](./37005-neonomicon.json) |
 | Neonova | 313646 | [313646-neonova.json](./313646-neonova.json) |
-| Neonova Puzzle: Orange | 431410 | [431410-neonova-puzzle-orange.json](./431410-neonova-puzzle-orange.json) |
 | NeonPlat | 61930 | [61930-neonplat.json](./61930-neonplat.json) |
 | NeonPlat Adventures | 61929 | [61929-neonplat-adventures.json](./61929-neonplat-adventures.json) |
 | NeonPlat Extreme | 61951 | [61951-neonplat-extreme.json](./61951-neonplat-extreme.json) |
@@ -4009,7 +4007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newgrounds Rumble | 92467 | [92467-newgrounds-rumble.json](./92467-newgrounds-rumble.json) |
 | NewHrdGame | 367715 | [367715-newhrdgame.json](./367715-newhrdgame.json) |
 | Newly Wed AV Debut - Cuckoldry Honeymoon- | 279449 | [279449-newly-wed-av-debut-cuckoldry-honeymoon.json](./279449-newly-wed-av-debut-cuckoldry-honeymoon.json) |
-| Newly Weds | 431390 | [431390-newly-weds.json](./431390-newly-weds.json) |
 | Newly-wedded Woman Stealing Life | 279603 | [279603-newly-wedded-woman-stealing-life.json](./279603-newly-wedded-woman-stealing-life.json) |
 | Newlywed Happy Couple Family | 296751 | [296751-newlywed-happy-couple-family.json](./296751-newlywed-happy-couple-family.json) |
 | Newman/Haas IndyCar featuring Nigel Mansell | 22841 | [22841-newman-haas-indycar-featuring-nigel-mansell.json](./22841-newman-haas-indycar-featuring-nigel-mansell.json) |
@@ -4684,7 +4681,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nienix: Cosmic Warfare | 139629 | [139629-nienix-cosmic-warfare.json](./139629-nienix-cosmic-warfare.json) |
 | Nientum: Opus Zero | 292173 | [292173-nientum-opus-zero.json](./292173-nientum-opus-zero.json) |
 | Nièpán zhī Lù | 116728 | [116728-niepan-zhi-lu.json](./116728-niepan-zhi-lu.json) |
-| NieR Gestalt Port | 431309 | [431309-nier-gestalt-port.json](./431309-nier-gestalt-port.json) |
 | NieR Gestalt ver.1.22474487139... | 412056 | [412056-nier-gestalt-ver-1-22474487139.json](./412056-nier-gestalt-ver-1-22474487139.json) |
 | NieR Re[in]carnation: The People and the World | 259669 | [259669-nier-re-in-carnation-the-people-and-the-world.json](./259669-nier-re-in-carnation-the-people-and-the-world.json) |
 | NieR Re[in]carnation: The Sun and the Moon | 259657 | [259657-nier-re-in-carnation-the-sun-and-the-moon.json](./259657-nier-re-in-carnation-the-sun-and-the-moon.json) |
@@ -5376,7 +5372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmist Online | 140434 | [140434-nightmist-online.json](./140434-nightmist-online.json) |
 | Nightomb | 260857 | [260857-nightomb.json](./260857-nightomb.json) |
 | Nightork Adventures 2: Legacy of Chaos | 55346 | [55346-nightork-adventures-2-legacy-of-chaos.json](./55346-nightork-adventures-2-legacy-of-chaos.json) |
-| Nightork Adventures 3: Arena | 431259 | [431259-nightork-adventures-3-arena.json](./431259-nightork-adventures-3-arena.json) |
 | Nightork Adventures: Beyond the Moons of Shadalee | 32299 | [32299-nightork-adventures-beyond-the-moons-of-shadalee.json](./32299-nightork-adventures-beyond-the-moons-of-shadalee.json) |
 | Nightout | 172503 | [172503-nightout.json](./172503-nightout.json) |
 | Nightowl | 182138 | [182138-nightowl.json](./182138-nightowl.json) |
@@ -6750,6 +6745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No One Lives in Heaven: Digital Deluxe Edition | 167182 | [167182-no-one-lives-in-heaven-digital-deluxe-edition.json](./167182-no-one-lives-in-heaven-digital-deluxe-edition.json) |
 | No One Lives Under the Lighthouse: Director's Cut | 313362 | [313362-no-one-lives-under-the-lighthouse-directors-cut.json](./313362-no-one-lives-under-the-lighthouse-directors-cut.json) |
 | No One Owns the Light | 427321 | [427321-no-one-owns-the-light.json](./427321-no-one-owns-the-light.json) |
+| No One Prays In Ovruch | 433652 | [433652-no-one-prays-in-ovruch.json](./433652-no-one-prays-in-ovruch.json) |
 | No One Returns | 403398 | [403398-no-one-returns.json](./403398-no-one-returns.json) |
 | No One Survived | 200616 | [200616-no-one-survived.json](./200616-no-one-survived.json) |
 | No One Survived: Military clothing | 337766 | [337766-no-one-survived-military-clothing.json](./337766-no-one-survived-military-clothing.json) |
@@ -8685,7 +8681,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NullStar | 144360 | [144360-nullstar.json](./144360-nullstar.json) |
 | Nullstar: Solus | 310206 | [310206-nullstar-solus.json](./310206-nullstar-solus.json) |
 | Nullum | 147708 | [147708-nullum.json](./147708-nullum.json) |
-| Nullwake | 431273 | [431273-nullwake.json](./431273-nullwake.json) |
 | Nullysun | 74478 | [74478-nullysun.json](./74478-nullysun.json) |
 | Nulphia | 393717 | [393717-nulphia.json](./393717-nulphia.json) |
 | Nululu Online | 313991 | [313991-nululu-online.json](./313991-nululu-online.json) |
@@ -8710,7 +8705,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Number 99 | 221095 | [221095-number-99.json](./221095-number-99.json) |
 | Number Balls | 359312 | [359312-number-balls.json](./359312-number-balls.json) |
 | Number Builder | 41201 | [41201-number-builder.json](./41201-number-builder.json) |
-| Number Bumper | 431345 | [431345-number-bumper.json](./431345-number-bumper.json) |
 | Number Chain - Logic Puzzle | 96048 | [96048-number-chain-logic-puzzle.json](./96048-number-chain-logic-puzzle.json) |
 | Number Chaser | 41011 | [41011-number-chaser.json](./41011-number-chaser.json) |
 | Number Color | 104396 | [104396-number-color.json](./104396-number-color.json) |
