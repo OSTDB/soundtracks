@@ -5014,6 +5014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inner City Unit | 430844 | [430844-inner-city-unit.json](./430844-inner-city-unit.json) |
 | Inner Darkness | 275373 | [275373-inner-darkness.json](./275373-inner-darkness.json) |
 | Inner Demons | 414628 | [414628-inner-demons.json](./414628-inner-demons.json) |
+| Inner Demons: Face Yourself | 433909 | [433909-inner-demons-face-yourself.json](./433909-inner-demons-face-yourself.json) |
 | Inner Eko | 422724 | [422724-inner-eko.json](./422724-inner-eko.json) |
 | Inner Fire | 97341 | [97341-inner-fire.json](./97341-inner-fire.json) |
 | Inner Growth | 403134 | [403134-inner-growth.json](./403134-inner-growth.json) |
