@@ -17422,6 +17422,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Portal Dimension | 121323 | [121323-the-portal-dimension.json](./121323-the-portal-dimension.json) |
 | The Portal Plus Collection | 416364 | [416364-the-portal-plus-collection.json](./416364-the-portal-plus-collection.json) |
 | The Portopia Serial Murder Case | 48358 | [48358-the-portopia-serial-murder-case.json](./48358-the-portopia-serial-murder-case.json) |
+| The Portraits | 433942 | [433942-the-portraits.json](./433942-the-portraits.json) |
 | The Possession Experiment | 402683 | [402683-the-possession-experiment.json](./402683-the-possession-experiment.json) |
 | The Posthumous Investigation | 255719 | [255719-the-posthumous-investigation.json](./255719-the-posthumous-investigation.json) |
 | The Postman Only Dies Once | 71245 | [71245-the-postman-only-dies-once.json](./71245-the-postman-only-dies-once.json) |
@@ -27776,6 +27777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | To Eat A God | 326143 | [326143-to-eat-a-god.json](./326143-to-eat-a-god.json) |
 | To End All Wars: Breaking the Deadlock | 171955 | [171955-to-end-all-wars-breaking-the-deadlock.json](./171955-to-end-all-wars-breaking-the-deadlock.json) |
 | To Eternity | 219639 | [219639-to-eternity.json](./219639-to-eternity.json) |
+| To Every Creature | 433947 | [433947-to-every-creature.json](./433947-to-every-creature.json) |
 | To Farm Lands | 361353 | [361353-to-farm-lands.json](./361353-to-farm-lands.json) |
 | To Farm Lands: Sowing Fields | 399652 | [399652-to-farm-lands-sowing-fields.json](./399652-to-farm-lands-sowing-fields.json) |
 | To Fight | 274116 | [274116-to-fight.json](./274116-to-fight.json) |
@@ -36108,6 +36110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trizzle | 177183 | [177183-trizzle.json](./177183-trizzle.json) |
 | Trizzle | 355007 | [355007-trizzle.json](./355007-trizzle.json) |
 | TRL: The Rail Loaders | 266485 | [266485-trl-the-rail-loaders.json](./266485-trl-the-rail-loaders.json) |
+| Trodaire | 433906 | [433906-trodaire.json](./433906-trodaire.json) |
 | Troddlers | 39029 | [39029-troddlers.json](./39029-troddlers.json) |
 | Trog | 46505 | [46505-trog.json](./46505-trog.json) |
 | Trog Smash Island | 296081 | [296081-trog-smash-island.json](./296081-trog-smash-island.json) |
