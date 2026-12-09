@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-09T12:26:13.596Z",
-  "total_soundtracks": 4078,
+  "generated_at": "2026-12-09T15:25:57.041Z",
+  "total_soundtracks": 4079,
   "games": [
     {
       "igdb_id": 292844,
@@ -25325,6 +25325,20 @@
         {
           "album_name": "LOST ARK (Original Soundtrack): Dear Friends",
           "spotify_url": "https://open.spotify.com/album/4fcUqoIvDiwTU5Vq8RjSfI",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 430776,
+      "game_name": "Lost Bitcoin",
+      "game_url": "https://ostdb.net/games/lost-bitcoin",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f656a9315b0ed9229fecf9b7",
+      "albums": [
+        {
+          "album_name": "Lost Bitcoin (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4AJfdHjarR1RiGMFQHxvrg",
           "apple_music_url": "",
           "album_link_url": ""
         }
