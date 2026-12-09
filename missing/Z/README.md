@@ -396,7 +396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zardoz | 106301 | [106301-zardoz.json](./106301-zardoz.json) |
 | Zardy's Cave | 211352 | [211352-zardys-cave.json](./211352-zardys-cave.json) |
 | Zardy's Maze | 139234 | [139234-zardys-maze.json](./139234-zardys-maze.json) |
-| Zarethia | 431256 | [431256-zarethia.json](./431256-zarethia.json) |
 | Zargog | 356638 | [356638-zargog.json](./356638-zargog.json) |
 | Zargon | 106302 | [106302-zargon.json](./106302-zargon.json) |
 | Zargs | 286184 | [286184-zargs.json](./286184-zargs.json) |
@@ -2459,7 +2458,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombodrive | 192826 | [192826-zombodrive.json](./192826-zombodrive.json) |
 | ZomboidGuessr | 298763 | [298763-zomboidguessr.json](./298763-zomboidguessr.json) |
 | Zombonic | 408076 | [408076-zombonic.json](./408076-zombonic.json) |
-| Zombonk | 431317 | [431317-zombonk.json](./431317-zombonk.json) |
 | Zomborg | 75006 | [75006-zomborg.json](./75006-zomborg.json) |
 | Zombotron | 278616 | [278616-zombotron.json](./278616-zombotron.json) |
 | Zombotron | 77488 | [77488-zombotron.json](./77488-zombotron.json) |
