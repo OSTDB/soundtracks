@@ -433,7 +433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YATB: You Are the Best - Egypt Chapter | 143943 | [143943-yatb-you-are-the-best-egypt-chapter.json](./143943-yatb-you-are-the-best-egypt-chapter.json) |
 | YATC | 62029 | [62029-yatc.json](./62029-yatc.json) |
 | Yaten's Horror Session | 284230 | [284230-yatens-horror-session.json](./284230-yatens-horror-session.json) |
-| Yathsel | 431336 | [431336-yathsel.json](./431336-yathsel.json) |
 | Yatır Batır | 426015 | [426015-yat-r-bat-r.json](./426015-yat-r-bat-r.json) |
 | Yatohime Zankikou | 77699 | [77699-yatohime-zankikou.json](./77699-yatohime-zankikou.json) |
 | Yatohime Zankikou Extra Kimagure Karasu to Yanchahime | 77927 | [77927-yatohime-zankikou-extra-kimagure-karasu-to-yanchahime.json](./77927-yatohime-zankikou-extra-kimagure-karasu-to-yanchahime.json) |
@@ -699,7 +698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yggdrasill | 251851 | [251851-yggdrasill.json](./251851-yggdrasill.json) |
 | YGO Omega | 139411 | [139411-ygo-omega.json](./139411-ygo-omega.json) |
 | Yī Jiàn Zhǎn Xiān | 165724 | [165724-yi-jian-zhan-xian.json](./165724-yi-jian-zhan-xian.json) |
-| Yī Rén zhī Xià zhī Xún Qì Mízōng | 431266 | [431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json](./431266-yi-ren-zhi-xia-zhi-xun-qi-mizong.json) |
 | Yì Shìjiè Wúlítóu Shēnghuó 2 | 367429 | [367429-yi-shijie-wulitou-shenghuo-2.json](./367429-yi-shijie-wulitou-shenghuo-2.json) |
 | Yi Xian: The Cultivation Card Game | 205717 | [205717-yi-xian-the-cultivation-card-game.json](./205717-yi-xian-the-cultivation-card-game.json) |
 | Yie Ar Kung-Fu | 18170 | [18170-yie-ar-kung-fu.json](./18170-yie-ar-kung-fu.json) |
@@ -908,7 +906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yohane the Pathelion: Change set "Nightwicked Night" | 302301 | [302301-yohane-the-pathelion-change-set-nightwicked-night.json](./302301-yohane-the-pathelion-change-set-nightwicked-night.json) |
 | Yohjo Simulator | 34201 | [34201-yohjo-simulator.json](./34201-yohjo-simulator.json) |
 | YoHoHo.io | 322511 | [322511-yohoho-io.json](./322511-yohoho-io.json) |
-| Yoikano: Horoyoi Kanojo to Campus Life | 431202 | [431202-yoikano-horoyoi-kanojo-to-campus-life.json](./431202-yoikano-horoyoi-kanojo-to-campus-life.json) |
 | Yoiks! | 202173 | [202173-yoiks.json](./202173-yoiks.json) |
 | Yoiyami Biscuit | 307308 | [307308-yoiyami-biscuit.json](./307308-yoiyami-biscuit.json) |
 | Yoiyami Dancers | 100556 | [100556-yoiyami-dancers.json](./100556-yoiyami-dancers.json) |
@@ -2263,6 +2260,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumemiru Pyon-pyon Land | 206442 | [206442-yumemiru-pyon-pyon-land.json](./206442-yumemiru-pyon-pyon-land.json) |
 | Yumemiru Sepia | 383609 | [383609-yumemiru-sepia.json](./383609-yumemiru-sepia.json) |
 | Yumemishi | 421694 | [421694-yumemishi.json](./421694-yumemishi.json) |
+| Yumemishi: First Press Limited Edition | 421699 | [421699-yumemishi-first-press-limited-edition.json](./421699-yumemishi-first-press-limited-edition.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
 | Yumemori | 238561 | [238561-yumemori.json](./238561-yumemori.json) |
 | YumeNoka | 405978 | [405978-yumenoka.json](./405978-yumenoka.json) |
