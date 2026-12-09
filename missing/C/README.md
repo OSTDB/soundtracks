@@ -1307,6 +1307,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Campfire Legends: The Hookman | 62834 | [62834-campfire-legends-the-hookman.json](./62834-campfire-legends-the-hookman.json) |
 | Campfire Legends: The Last Act | 62832 | [62832-campfire-legends-the-last-act.json](./62832-campfire-legends-the-last-act.json) |
 | Campfire Legends: The Last Act - Premium Edition | 341083 | [341083-campfire-legends-the-last-act-premium-edition.json](./341083-campfire-legends-the-last-act-premium-edition.json) |
+| Campfire Marshmallows | 433898 | [433898-campfire-marshmallows.json](./433898-campfire-marshmallows.json) |
 | Campfire of Oasis | 315953 | [315953-campfire-of-oasis.json](./315953-campfire-of-oasis.json) |
 | Campfire of Oasis 2 | 371507 | [371507-campfire-of-oasis-2.json](./371507-campfire-of-oasis-2.json) |
 | Campfire Of Oasis: The Story | 401377 | [401377-campfire-of-oasis-the-story.json](./401377-campfire-of-oasis-the-story.json) |
@@ -1551,6 +1552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candy Chefs | 104775 | [104775-candy-chefs.json](./104775-candy-chefs.json) |
 | Candy choppers | 268636 | [268636-candy-choppers.json](./268636-candy-choppers.json) |
 | Candy Clicker | 420778 | [420778-candy-clicker.json](./420778-candy-clicker.json) |
+| Candy Corn Mishap | 433891 | [433891-candy-corn-mishap.json](./433891-candy-corn-mishap.json) |
 | Candy Country: Sweet Wonder | 338003 | [338003-candy-country-sweet-wonder.json](./338003-candy-country-sweet-wonder.json) |
 | Candy Coven | 177943 | [177943-candy-coven.json](./177943-candy-coven.json) |
 | Candy Crack | 213683 | [213683-candy-crack.json](./213683-candy-crack.json) |
@@ -4647,6 +4649,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Detective | 271546 | [271546-cat-detective.json](./271546-cat-detective.json) |
 | Cat Detective Albert Wilde | 191800 | [191800-cat-detective-albert-wilde.json](./191800-cat-detective-albert-wilde.json) |
 | Cat Dimension | 211856 | [211856-cat-dimension.json](./211856-cat-dimension.json) |
+| Cat Distribution System: Purrfect Match | 433933 | [433933-cat-distribution-system-purrfect-match.json](./433933-cat-distribution-system-purrfect-match.json) |
 | Cat Doctor | 372763 | [372763-cat-doctor.json](./372763-cat-doctor.json) |
 | Cat Doctor: For Loyal Servants | 396880 | [396880-cat-doctor-for-loyal-servants.json](./396880-cat-doctor-for-loyal-servants.json) |
 | Cat doesn't like banana | 108033 | [108033-cat-doesnt-like-banana.json](./108033-cat-doesnt-like-banana.json) |
@@ -13513,6 +13516,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Dreams | 286703 | [286703-cold-dreams.json](./286703-cold-dreams.json) |
 | Cold Engines | 199474 | [199474-cold-engines.json](./199474-cold-engines.json) |
 | Cold Fear | 5780 | [5780-cold-fear.json](./5780-cold-fear.json) |
+| Cold Fishing | 433939 | [433939-cold-fishing.json](./433939-cold-fishing.json) |
 | Cold Front | 213579 | [213579-cold-front.json](./213579-cold-front.json) |
 | Cold Front | 261455 | [261455-cold-front.json](./261455-cold-front.json) |
 | Cold Ground | 265523 | [265523-cold-ground.json](./265523-cold-ground.json) |
