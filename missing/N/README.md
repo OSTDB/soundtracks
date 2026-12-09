@@ -3346,6 +3346,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neural Tanks | 369702 | [369702-neural-tanks.json](./369702-neural-tanks.json) |
 | Neuralgia | 270515 | [270515-neuralgia.json](./270515-neuralgia.json) |
 | Neuralimina | 382215 | [382215-neuralimina.json](./382215-neuralimina.json) |
+| NeuraQuarium | 433813 | [433813-neuraquarium.json](./433813-neuraquarium.json) |
 | Neuro | 141857 | [141857-neuro.json](./141857-neuro.json) |
 | Neuro | 98896 | [98896-neuro.json](./98896-neuro.json) |
 | Neuro Hacker | 278733 | [278733-neuro-hacker.json](./278733-neuro-hacker.json) |
@@ -4597,6 +4598,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nickelodeon All-Star Brawl: Voice Acting and Items | 324641 | [324641-nickelodeon-all-star-brawl-voice-acting-and-items.json](./324641-nickelodeon-all-star-brawl-voice-acting-and-items.json) |
 | Nickelodeon Brain Bender Puzzles & Activities | 206474 | [206474-nickelodeon-brain-bender-puzzles-and-activities.json](./206474-nickelodeon-brain-bender-puzzles-and-activities.json) |
 | Nickelodeon Card Clash | 382944 | [382944-nickelodeon-card-clash.json](./382944-nickelodeon-card-clash.json) |
+| Nickelodeon Cozy Adventures | 433791 | [433791-nickelodeon-cozy-adventures.json](./433791-nickelodeon-cozy-adventures.json) |
 | Nickelodeon Director's Lab | 243145 | [243145-nickelodeon-directors-lab.json](./243145-nickelodeon-directors-lab.json) |
 | Nickelodeon DVD Bingo | 77045 | [77045-nickelodeon-dvd-bingo.json](./77045-nickelodeon-dvd-bingo.json) |
 | Nickelodeon Extreme Tennis | 194327 | [194327-nickelodeon-extreme-tennis.json](./194327-nickelodeon-extreme-tennis.json) |
@@ -5696,6 +5698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nine Tiles | 233876 | [233876-nine-tiles.json](./233876-nine-tiles.json) |
 | Nine to Five | 127353 | [127353-nine-to-five.json](./127353-nine-to-five.json) |
 | Nine To Five (am) | 318701 | [318701-nine-to-five-am.json](./318701-nine-to-five-am.json) |
+| Nine to Never | 433782 | [433782-nine-to-never.json](./433782-nine-to-never.json) |
 | Nine Treasures of Liuyin | 303909 | [303909-nine-treasures-of-liuyin.json](./303909-nine-treasures-of-liuyin.json) |
 | Nine Trials | 223989 | [223989-nine-trials.json](./223989-nine-trials.json) |
 | Nine Witches: Family Disruption | 112201 | [112201-nine-witches-family-disruption.json](./112201-nine-witches-family-disruption.json) |
@@ -7927,6 +7930,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nosy Little Fly | 214244 | [214244-nosy-little-fly.json](./214244-nosy-little-fly.json) |
 | Not 4 Usual Games | 182912 | [182912-not-4-usual-games.json](./182912-not-4-usual-games.json) |
 | Not A Banana: Capybara | 312610 | [312610-not-a-banana-capybara.json](./312610-not-a-banana-capybara.json) |
+| Not a Bug | 433798 | [433798-not-a-bug.json](./433798-not-a-bug.json) |
 | Not a Creature Was Stirring... | 177435 | [177435-not-a-creature-was-stirring.json](./177435-not-a-creature-was-stirring.json) |
 | Not a Crow | 394553 | [394553-not-a-crow.json](./394553-not-a-crow.json) |
 | Not a Customer | 406711 | [406711-not-a-customer.json](./406711-not-a-customer.json) |
