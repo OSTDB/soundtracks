@@ -1794,7 +1794,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neckbeards: Cuck Invaders | 81737 | [81737-neckbeards-cuck-invaders.json](./81737-neckbeards-cuck-invaders.json) |
 | Neckbreak | 308504 | [308504-neckbreak.json](./308504-neckbreak.json) |
 | Necks Please... | 294212 | [294212-necks-please.json](./294212-necks-please.json) |
-| Neco Arc With a Shotgun | 430791 | [430791-neco-arc-with-a-shotgun.json](./430791-neco-arc-with-a-shotgun.json) |
 | Neco Drop 2 | 145351 | [145351-neco-drop-2.json](./145351-neco-drop-2.json) |
 | Necogram | 243384 | [243384-necogram.json](./243384-necogram.json) |
 | Necomen | 359550 | [359550-necomen.json](./359550-necomen.json) |
@@ -3540,7 +3539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevermore VIII-XIII | 119498 | [119498-nevermore-viii-xiii.json](./119498-nevermore-viii-xiii.json) |
 | Nevermore: Documentary Kinetic Novel | 206511 | [206511-nevermore-documentary-kinetic-novel.json](./206511-nevermore-documentary-kinetic-novel.json) |
 | Nevermore: The Chamber Door | 149161 | [149161-nevermore-the-chamber-door.json](./149161-nevermore-the-chamber-door.json) |
-| Nevermore: Yǒngliú Bǐ'àn de Qíyuàn | 430898 | [430898-nevermore-yongliu-bian-de-qiyuan.json](./430898-nevermore-yongliu-bian-de-qiyuan.json) |
 | Neverness to Everness: 999 Nights | 409904 | [409904-neverness-to-everness-999-nights.json](./409904-neverness-to-everness-999-nights.json) |
 | Neverness to Everness: For Whom the Verses Mourn | 421171 | [421171-neverness-to-everness-for-whom-the-verses-mourn.json](./421171-neverness-to-everness-for-whom-the-verses-mourn.json) |
 | Neverness to Everness: Once Upon a Glitched Call | 426688 | [426688-neverness-to-everness-once-upon-a-glitched-call.json](./426688-neverness-to-everness-once-upon-a-glitched-call.json) |
@@ -3856,6 +3854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Super Mario Bros. Wii: The Prankster Comets | 313432 | [313432-new-super-mario-bros-wii-the-prankster-comets.json](./313432-new-super-mario-bros-wii-the-prankster-comets.json) |
 | New Super Mario Bros.: 1-Up Hunt! | 231648 | [231648-new-super-mario-bros-1-up-hunt.json](./231648-new-super-mario-bros-1-up-hunt.json) |
 | New Super Mario Castle | 255604 | [255604-new-super-mario-castle.json](./255604-new-super-mario-castle.json) |
+| New Super Mario Forever 2012 | 432526 | [432526-new-super-mario-forever-2012.json](./432526-new-super-mario-forever-2012.json) |
 | New Super Mario Galaxy | 314112 | [314112-new-super-mario-galaxy.json](./314112-new-super-mario-galaxy.json) |
 | New Super Mario Kart | 250049 | [250049-new-super-mario-kart.json](./250049-new-super-mario-kart.json) |
 | New Super Mario Kart 2 | 250058 | [250058-new-super-mario-kart-2.json](./250058-new-super-mario-kart-2.json) |
@@ -4288,7 +4287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NGE: VR | 320500 | [320500-nge-vr.json](./320500-nge-vr.json) |
 | NGen Racing | 92727 | [92727-ngen-racing.json](./92727-ngen-racing.json) |
 | Nghtmn | 28640 | [28640-nghtmn.json](./28640-nghtmn.json) |
-| NGII: Mission Mode | 430862 | [430862-ngii-mission-mode.json](./430862-ngii-mission-mode.json) |
 | NGL Biathlon 2026 | 178185 | [178185-ngl-biathlon-2026.json](./178185-ngl-biathlon-2026.json) |
 | NGL Biathlon 2027 | 434034 | [434034-ngl-biathlon-2027.json](./434034-ngl-biathlon-2027.json) |
 | Ngolf | 283259 | [283259-ngolf.json](./283259-ngolf.json) |
@@ -6489,7 +6487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Card Feelings | 433044 | [433044-no-card-feelings.json](./433044-no-card-feelings.json) |
 | No Cat Fights Here | 199247 | [199247-no-cat-fights-here.json](./199247-no-cat-fights-here.json) |
 | No Chance | 146866 | [146866-no-chance.json](./146866-no-chance.json) |
-| No Clean Start | 430839 | [430839-no-clean-start.json](./430839-no-clean-start.json) |
 | No Clean, No Exit | 414769 | [414769-no-clean-no-exit.json](./414769-no-clean-no-exit.json) |
 | No Clue VR | 28669 | [28669-no-clue-vr.json](./28669-no-clue-vr.json) |
 | No Conclusions Yet | 389369 | [389369-no-conclusions-yet.json](./389369-no-conclusions-yet.json) |
@@ -8408,7 +8405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nozoku Rush | 223600 | [223600-nozoku-rush.json](./223600-nozoku-rush.json) |
 | Nozomi-chan no Spiritual Card | 405493 | [405493-nozomi-chan-no-spiritual-card.json](./405493-nozomi-chan-no-spiritual-card.json) |
 | Nozomu School Daze | 411649 | [411649-nozomu-school-daze.json](./411649-nozomu-school-daze.json) |
-| Nozzletown | 430799 | [430799-nozzletown.json](./430799-nozzletown.json) |
 | NPC Adventure | 307161 | [307161-npc-adventure.json](./307161-npc-adventure.json) |
 | NPC Adventure: Post-Jam Edition | 308560 | [308560-npc-adventure-post-jam-edition.json](./308560-npc-adventure-post-jam-edition.json) |
 | NPC Adventure: The Arena Update | 316010 | [316010-npc-adventure-the-arena-update.json](./316010-npc-adventure-the-arena-update.json) |
