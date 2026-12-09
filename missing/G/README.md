@@ -5619,7 +5619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glider | 88366 | [88366-glider.json](./88366-glider.json) |
 | Glider 4.0 | 72313 | [72313-glider-4-0.json](./72313-glider-4-0.json) |
 | Glider Classic | 128791 | [128791-glider-classic.json](./128791-glider-classic.json) |
-| Glider Nut | 430827 | [430827-glider-nut.json](./430827-glider-nut.json) |
 | Glider Pilot | 262115 | [262115-glider-pilot.json](./262115-glider-pilot.json) |
 | Glider Pro | 92749 | [92749-glider-pro.json](./92749-glider-pro.json) |
 | Glider Retro | 426835 | [426835-glider-retro.json](./426835-glider-retro.json) |
@@ -10414,7 +10413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greg Norman's Shark Attack! The Ultimate Golf Simulator | 63188 | [63188-greg-normans-shark-attack-the-ultimate-golf-simulator.json](./63188-greg-normans-shark-attack-the-ultimate-golf-simulator.json) |
 | Greg Norman's Ultimate Golf | 98979 | [98979-greg-normans-ultimate-golf.json](./98979-greg-normans-ultimate-golf.json) |
 | Greg the Clumsy Ghost | 134977 | [134977-greg-the-clumsy-ghost.json](./134977-greg-the-clumsy-ghost.json) |
-| Greg vs. The World | 430857 | [430857-greg-vs-the-world.json](./430857-greg-vs-the-world.json) |
 | Greg's Deadly Draft | 271025 | [271025-gregs-deadly-draft.json](./271025-gregs-deadly-draft.json) |
 | Gregg: Tower Defence | 295858 | [295858-gregg-tower-defence.json](./295858-gregg-tower-defence.json) |
 | Grégoire Lefèbvre Investigations: The Vow of Hate | 390670 | [390670-gregoire-lefebvre-investigations-the-vow-of-hate.json](./390670-gregoire-lefebvre-investigations-the-vow-of-hate.json) |
@@ -10955,7 +10953,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimm's Princess | 299627 | [299627-grimms-princess.json](./299627-grimms-princess.json) |
 | GrimmKitchen | 326225 | [326225-grimmkitchen.json](./326225-grimmkitchen.json) |
 | Grimmlins Tale | 199374 | [199374-grimmlins-tale.json](./199374-grimmlins-tale.json) |
-| Grimmloch | 430768 | [430768-grimmloch.json](./430768-grimmloch.json) |
 | Grimms | 63714 | [63714-grimms.json](./63714-grimms.json) |
 | Grimms Echoes | 131722 | [131722-grimms-echoes.json](./131722-grimms-echoes.json) |
 | Grimms Nightmare | 109177 | [109177-grimms-nightmare.json](./109177-grimms-nightmare.json) |
@@ -11451,7 +11448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grow Home & Grow Up | 354503 | [354503-grow-home-and-grow-up.json](./354503-grow-home-and-grow-up.json) |
 | Grow in the Hole | 178275 | [178275-grow-in-the-hole.json](./178275-grow-in-the-hole.json) |
 | Grow Island | 78848 | [78848-grow-island.json](./78848-grow-island.json) |
-| Grow It! | 430843 | [430843-grow-it.json](./430843-grow-it.json) |
 | Grow Light | 256494 | [256494-grow-light.json](./256494-grow-light.json) |
 | Grow Maze | 281204 | [281204-grow-maze.json](./281204-grow-maze.json) |
 | Grow Nano 3 | 198167 | [198167-grow-nano-3.json](./198167-grow-nano-3.json) |
