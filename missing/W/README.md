@@ -679,6 +679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wan Nyan Slash | 123027 | [123027-wan-nyan-slash.json](./123027-wan-nyan-slash.json) |
 | Wan-wan Meitantei | 97959 | [97959-wan-wan-meitantei.json](./97959-wan-wan-meitantei.json) |
 | Wan-wan Meitantei EX | 287264 | [287264-wan-wan-meitantei-ex.json](./287264-wan-wan-meitantei-ex.json) |
+| Wan2Talk? | 434002 | [434002-wan2talk.json](./434002-wan2talk.json) |
 | Wanagiri | 319024 | [319024-wanagiri.json](./319024-wanagiri.json) |
 | Wanaka Farm | 172770 | [172770-wanaka-farm.json](./172770-wanaka-farm.json) |
 | Wanba Warriors: Character Pack 1 | 170992 | [170992-wanba-warriors-character-pack-1.json](./170992-wanba-warriors-character-pack-1.json) |
@@ -867,6 +868,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wanpaku Kokkun no Gourmet World | 215131 | [215131-wanpaku-kokkun-no-gourmet-world.json](./215131-wanpaku-kokkun-no-gourmet-world.json) |
 | Wanrobo | 178435 | [178435-wanrobo.json](./178435-wanrobo.json) |
 | Wǎnrú Mènghuàn: Zhītián Xìncháng Zhuàn | 395619 | [395619-wanru-menghuan-zhitian-xinchang-zhuan.json](./395619-wanru-menghuan-zhitian-xinchang-zhuan.json) |
+| Wǎnshàng Nano Hǎo | 434018 | [434018-wanshang-nano-hao.json](./434018-wanshang-nano-hao.json) |
 | Want a Bomb? | 419925 | [419925-want-a-bomb.json](./419925-want-a-bomb.json) |
 | Want to Hear a Scary Story? | 176261 | [176261-want-to-hear-a-scary-story.json](./176261-want-to-hear-a-scary-story.json) |
 | Wantame Music Channel: Doko Demo Style | 370291 | [370291-wantame-music-channel-doko-demo-style.json](./370291-wantame-music-channel-doko-demo-style.json) |
@@ -7978,6 +7980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WMS Slots: Zeus II | 77513 | [77513-wms-slots-zeus-ii.json](./77513-wms-slots-zeus-ii.json) |
 | WMW: War Machine Wrestling | 200090 | [200090-wmw-war-machine-wrestling.json](./200090-wmw-war-machine-wrestling.json) |
 | WN RPG Hoshi no Kuzure | 294242 | [294242-wn-rpg-hoshi-no-kuzure.json](./294242-wn-rpg-hoshi-no-kuzure.json) |
+| Wǒ de Jīqìrén Nǚyǒu | 434025 | [434025-wo-de-jiqiren-nuyou.json](./434025-wo-de-jiqiren-nuyou.json) |
 | Wǒ de Shòu'ěr Hòugōng: Xùzhāng | 126234 | [126234-wo-de-shouer-hougong-xuzhang.json](./126234-wo-de-shouer-hougong-xuzhang.json) |
 | Wǒ de Tǎnkè Wǒ de Tuán | 369854 | [369854-wo-de-tanke-wo-de-tuan.json](./369854-wo-de-tanke-wo-de-tuan.json) |
 | Wo Long 2: Wings of Ember | 405070 | [405070-wo-long-2-wings-of-ember.json](./405070-wo-long-2-wings-of-ember.json) |
