@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-09T07:45:59.256Z",
-  "total_soundtracks": 4074,
+  "generated_at": "2026-12-09T07:56:09.847Z",
+  "total_soundtracks": 4076,
   "games": [
     {
       "igdb_id": 292844,
@@ -39209,6 +39209,20 @@
       ]
     },
     {
+      "igdb_id": 431104,
+      "game_name": "Smash Hit",
+      "game_url": "https://ostdb.net/games/smash-hit",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a51b317a77171e17cd6aa0a6",
+      "albums": [
+        {
+          "album_name": "Smash Hit (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3jwyqoiT89YydTUvzONZYj",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 282566,
       "game_name": "Smite 2",
       "game_url": "https://ostdb.net/games/smite-2",
@@ -42207,6 +42221,20 @@
         {
           "album_name": "Succubus (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7p4f5DzzEPa1s4FbgiSmEn",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 431108,
+      "game_name": "Succubus Quest",
+      "game_url": "https://ostdb.net/games/succubus-quest",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739bea9e6dd1510e8c08403de2",
+      "albums": [
+        {
+          "album_name": "Succubus Quest短編 ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/6FqLY28InNmYKJc5V2yaq6",
           "apple_music_url": "",
           "album_link_url": ""
         }
