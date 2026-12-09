@@ -7939,6 +7939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beware | 102780 | [102780-beware.json](./102780-beware.json) |
 | Beware of Dog | 378883 | [378883-beware-of-dog.json](./378883-beware-of-dog.json) |
 | Beware of Falling Angels | 262982 | [262982-beware-of-falling-angels.json](./262982-beware-of-falling-angels.json) |
+| Beware of Fish | 433912 | [433912-beware-of-fish.json](./433912-beware-of-fish.json) |
 | Beware of Light | 297355 | [297355-beware-of-light.json](./297355-beware-of-light.json) |
 | Beware of Space Dragons | 348423 | [348423-beware-of-space-dragons.json](./348423-beware-of-space-dragons.json) |
 | Beware of the Bad Seed | 90504 | [90504-beware-of-the-bad-seed.json](./90504-beware-of-the-bad-seed.json) |
@@ -11734,6 +11735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blitz Racer | 255174 | [255174-blitz-racer.json](./255174-blitz-racer.json) |
 | Blitz Roads | 203912 | [203912-blitz-roads.json](./203912-blitz-roads.json) |
 | Blitz Runner | 265467 | [265467-blitz-runner.json](./265467-blitz-runner.json) |
+| Blitz Rush Royale | 433919 | [433919-blitz-rush-royale.json](./433919-blitz-rush-royale.json) |
 | Blitz Smash Ultimate | 369023 | [369023-blitz-smash-ultimate.json](./369023-blitz-smash-ultimate.json) |
 | Blitz Society | 386109 | [386109-blitz-society.json](./386109-blitz-society.json) |
 | Blitz Sonic | 332549 | [332549-blitz-sonic.json](./332549-blitz-sonic.json) |
@@ -17501,6 +17503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BreakLoop | 383953 | [383953-breakloop.json](./383953-breakloop.json) |
 | Breakneck | 33751 | [33751-breakneck.json](./33751-breakneck.json) |
 | Breakneck | 78593 | [78593-breakneck.json](./78593-breakneck.json) |
+| Breakneck Caverns | 433896 | [433896-breakneck-caverns.json](./433896-breakneck-caverns.json) |
 | Breakneck City | 127730 | [127730-breakneck-city.json](./127730-breakneck-city.json) |
 | Breakneck: Emergence | 123102 | [123102-breakneck-emergence.json](./123102-breakneck-emergence.json) |
 | Breakout | 140838 | [140838-breakout.json](./140838-breakout.json) |
@@ -17884,6 +17887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brickstrike | 377520 | [377520-brickstrike.json](./377520-brickstrike.json) |
 | BricksVR | 144928 | [144928-bricksvr.json](./144928-bricksvr.json) |
 | BrickWar | 98220 | [98220-brickwar.json](./98220-brickwar.json) |
+| BrickWitch | 433900 | [433900-brickwitch.json](./433900-brickwitch.json) |
 | Bricky Boy | 152304 | [152304-bricky-boy.json](./152304-bricky-boy.json) |
 | Bricky to Me | 181011 | [181011-bricky-to-me.json](./181011-bricky-to-me.json) |
 | Brickyard / Clowns | 93565 | [93565-brickyard-clowns.json](./93565-brickyard-clowns.json) |
@@ -18118,6 +18122,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brilliant Shadows: Part One of the Book of Gray Magic | 34291 | [34291-brilliant-shadows-part-one-of-the-book-of-gray-magic.json](./34291-brilliant-shadows-part-one-of-the-book-of-gray-magic.json) |
 | Brilliantcrypto | 307474 | [307474-brilliantcrypto.json](./307474-brilliantcrypto.json) |
 | Brimhelm | 129384 | [129384-brimhelm.json](./129384-brimhelm.json) |
+| Brimhollow: Light the Wicks | 433911 | [433911-brimhollow-light-the-wicks.json](./433911-brimhollow-light-the-wicks.json) |
 | Brimstone | 25894 | [25894-brimstone.json](./25894-brimstone.json) |
 | Brimstone | 264277 | [264277-brimstone.json](./264277-brimstone.json) |
 | Brimstone | 26957 | [26957-brimstone.json](./26957-brimstone.json) |
