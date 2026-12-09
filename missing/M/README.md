@@ -3344,7 +3344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Man vs Machine | 150062 | [150062-man-vs-machine.json](./150062-man-vs-machine.json) |
 | Man vs Verified | 58330 | [58330-man-vs-verified.json](./58330-man-vs-verified.json) |
 | Man vs. Fish | 324051 | [324051-man-vs-fish.json](./324051-man-vs-fish.json) |
-| Man vs. Gary | 430882 | [430882-man-vs-gary.json](./430882-man-vs-gary.json) |
 | Man Vs. Missiles | 83195 | [83195-man-vs-missiles.json](./83195-man-vs-missiles.json) |
 | Man vs. Wild With Bear Grylls | 4995 | [4995-man-vs-wild-with-bear-grylls.json](./4995-man-vs-wild-with-bear-grylls.json) |
 | Man Without Clothes Runner | 368469 | [368469-man-without-clothes-runner.json](./368469-man-without-clothes-runner.json) |
@@ -7286,7 +7285,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze Twister | 191820 | [191820-maze-twister.json](./191820-maze-twister.json) |
 | Maze Up! | 74243 | [74243-maze-up.json](./74243-maze-up.json) |
 | Maze Walker | 81977 | [81977-maze-walker.json](./81977-maze-walker.json) |
-| Maze Warden TD | 430778 | [430778-maze-warden-td.json](./430778-maze-warden-td.json) |
 | Maze Wars | 116316 | [116316-maze-wars.json](./116316-maze-wars.json) |
 | Maze with Cube | 146775 | [146775-maze-with-cube.json](./146775-maze-with-cube.json) |
 | Maze Workout: Lost Urban Exit Game - Trials 1 | 167930 | [167930-maze-workout-lost-urban-exit-game-trials-1.json](./167930-maze-workout-lost-urban-exit-game-trials-1.json) |
@@ -7387,7 +7385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mazmorras de Tokat | 421586 | [421586-mazmorras-de-tokat.json](./421586-mazmorras-de-tokat.json) |
 | Mazogs | 246714 | [246714-mazogs.json](./246714-mazogs.json) |
 | Mazovian Adventure | 128961 | [128961-mazovian-adventure.json](./128961-mazovian-adventure.json) |
-| Mazrap | 430866 | [430866-mazrap.json](./430866-mazrap.json) |
 | Mazy | 134189 | [134189-mazy.json](./134189-mazy.json) |
 | Mazy | 385576 | [385576-mazy.json](./385576-mazy.json) |
 | Mazy Match | 282743 | [282743-mazy-match.json](./282743-mazy-match.json) |
@@ -14593,7 +14590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minesweeper Challenge | 96705 | [96705-minesweeper-challenge.json](./96705-minesweeper-challenge.json) |
 | Minesweeper Classic | 96601 | [96601-minesweeper-classic.json](./96601-minesweeper-classic.json) |
 | Minesweeper Classy | 159756 | [159756-minesweeper-classy.json](./159756-minesweeper-classy.json) |
-| Minesweeper Collection | 430849 | [430849-minesweeper-collection.json](./430849-minesweeper-collection.json) |
 | Minesweeper Collector 2 | 275090 | [275090-minesweeper-collector-2.json](./275090-minesweeper-collector-2.json) |
 | Minesweeper Deluxe | 88430 | [88430-minesweeper-deluxe.json](./88430-minesweeper-deluxe.json) |
 | Minesweeper Flags | 74419 | [74419-minesweeper-flags.json](./74419-minesweeper-flags.json) |
@@ -15371,7 +15367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mint Christmas | 273781 | [273781-mint-christmas.json](./273781-mint-christmas.json) |
 | Mint Dodgers | 320165 | [320165-mint-dodgers.json](./320165-mint-dodgers.json) |
 | Mint Fantome's Freak or Treat | 321270 | [321270-mint-fantomes-freak-or-treat.json](./321270-mint-fantomes-freak-or-treat.json) |
-| Mint Master | 430797 | [430797-mint-master.json](./430797-mint-master.json) |
 | Mint Muse Sound Flare | 168126 | [168126-mint-muse-sound-flare.json](./168126-mint-muse-sound-flare.json) |
 | Mint Works | 159818 | [159818-mint-works.json](./159818-mint-works.json) |
 | Mint's Hints | 318297 | [318297-mints-hints.json](./318297-mints-hints.json) |
@@ -22468,7 +22463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Murmurs | 380643 | [380643-murmurs.json](./380643-murmurs.json) |
 | Murmurs of Fear: A Whisper of Loneliness | 372923 | [372923-murmurs-of-fear-a-whisper-of-loneliness.json](./372923-murmurs-of-fear-a-whisper-of-loneliness.json) |
 | Murnatan | 62718 | [62718-murnatan.json](./62718-murnatan.json) |
-| Muroboros | 430810 | [430810-muroboros.json](./430810-muroboros.json) |
 | Murphy da yo Zenin Shuugou | 246576 | [246576-murphy-da-yo-zenin-shuugou.json](./246576-murphy-da-yo-zenin-shuugou.json) |
 | Murphy's Minerals | 330157 | [330157-murphys-minerals.json](./330157-murphys-minerals.json) |
 | Murphy's Street | 137998 | [137998-murphys-street.json](./137998-murphys-street.json) |
