@@ -3982,6 +3982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Batten Tanuki no Daibouken | 47548 | [47548-batten-tanuki-no-daibouken.json](./47548-batten-tanuki-no-daibouken.json) |
 | Batter Bear | 398478 | [398478-batter-bear.json](./398478-batter-bear.json) |
 | Batter Burst | 97073 | [97073-batter-burst.json](./97073-batter-burst.json) |
+| Batter Hurry! | 433786 | [433786-batter-hurry.json](./433786-batter-hurry.json) |
 | Batter Up | 46353 | [46353-batter-up.json](./46353-batter-up.json) |
 | Batter Up GG2SMS | 369484 | [369484-batter-up-gg2sms.json](./369484-batter-up-gg2sms.json) |
 | Batter Up! | 329039 | [329039-batter-up.json](./329039-batter-up.json) |
@@ -5555,6 +5556,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BeaconBound | 421471 | [421471-beaconbound.json](./421471-beaconbound.json) |
 | Beaconfall | 411001 | [411001-beaconfall.json](./411001-beaconfall.json) |
 | Bead | 90636 | [90636-bead.json](./90636-bead.json) |
+| Beadroom | 433815 | [433815-beadroom.json](./433815-beadroom.json) |
 | Beads of orange glass | 205106 | [205106-beads-of-orange-glass.json](./205106-beads-of-orange-glass.json) |
 | BeadsPopper | 258827 | [258827-beadspopper.json](./258827-beadspopper.json) |
 | Beak Blades | 297382 | [297382-beak-blades.json](./297382-beak-blades.json) |
@@ -17786,6 +17788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick Shot 2 | 68339 | [68339-brick-shot-2.json](./68339-brick-shot-2.json) |
 | Brick Stacker | 110013 | [110013-brick-stacker.json](./110013-brick-stacker.json) |
 | Brick Storm | 303378 | [303378-brick-storm.json](./303378-brick-storm.json) |
+| Brick Survivors: Roguelite | 433799 | [433799-brick-survivors-roguelite.json](./433799-brick-survivors-roguelite.json) |
 | Brick Thru | 89932 | [89932-brick-thru.json](./89932-brick-thru.json) |
 | Brick vs. Paddle | 93666 | [93666-brick-vs-paddle.json](./93666-brick-vs-paddle.json) |
 | Brick Zone | 64459 | [64459-brick-zone.json](./64459-brick-zone.json) |
