@@ -1813,7 +1813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Canvas | 326568 | [326568-canvas.json](./326568-canvas.json) |
 | Canvas 2: Niji-iro no Sketch | 269410 | [269410-canvas-2-niji-iro-no-sketch.json](./269410-canvas-2-niji-iro-no-sketch.json) |
 | Canvas 3: Tanshoku no Pastel | 269411 | [269411-canvas-3-tanshoku-no-pastel.json](./269411-canvas-3-tanshoku-no-pastel.json) |
-| Canvas 3: Tanshoku no Pastel - Limited Edition | 430930 | [430930-canvas-3-tanshoku-no-pastel-limited-edition.json](./430930-canvas-3-tanshoku-no-pastel-limited-edition.json) |
 | Canvas Attack! | 397295 | [397295-canvas-attack.json](./397295-canvas-attack.json) |
 | Canvas City | 379938 | [379938-canvas-city.json](./379938-canvas-city.json) |
 | Canvas Colors: In the Moving City | 161156 | [161156-canvas-colors-in-the-moving-city.json](./161156-canvas-colors-in-the-moving-city.json) |
@@ -6300,7 +6299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Central Station | 242244 | [242244-central-station.json](./242244-central-station.json) |
 | Centralia | 121104 | [121104-centralia.json](./121104-centralia.json) |
 | Centration | 16566 | [16566-centration.json](./16566-centration.json) |
-| Centre 18 | 430916 | [430916-centre-18.json](./430916-centre-18.json) |
 | Centre Court | 13472 | [13472-centre-court.json](./13472-centre-court.json) |
 | Centre Court Tennis | 3456 | [3456-centre-court-tennis.json](./3456-centre-court-tennis.json) |
 | Centre Court: Hard Hitter | 43382 | [43382-centre-court-hard-hitter.json](./43382-centre-court-hard-hitter.json) |
@@ -7667,7 +7665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chelsea of the South Sea Islands | 309339 | [309339-chelsea-of-the-south-sea-islands.json](./309339-chelsea-of-the-south-sea-islands.json) |
 | ChemCaper | 16986 | [16986-chemcaper.json](./16986-chemcaper.json) |
 | ChemCaper: Act I - Petticles in Peril | 75369 | [75369-chemcaper-act-i-petticles-in-peril.json](./75369-chemcaper-act-i-petticles-in-peril.json) |
-| ChemHex | 431127 | [431127-chemhex.json](./431127-chemhex.json) |
 | Chemia | 303412 | [303412-chemia.json](./303412-chemia.json) |
 | Chemical | 251954 | [251954-chemical.json](./251954-chemical.json) |
 | Chemical Chimpet | 128059 | [128059-chemical-chimpet.json](./128059-chemical-chimpet.json) |
@@ -7946,7 +7943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess-Studio | 90337 | [90337-chess-studio.json](./90337-chess-studio.json) |
 | Chess, but... | 211265 | [211265-chess-but.json](./211265-chess-but.json) |
 | Chess, Texas | 358999 | [358999-chess-texas.json](./358999-chess-texas.json) |
-| Chess: Apex | 431033 | [431033-chess-apex.json](./431033-chess-apex.json) |
 | Chess: Clash of Kings | 187475 | [187475-chess-clash-of-kings.json](./187475-chess-clash-of-kings.json) |
 | Chess: Secrets of the Grandmasters | 206967 | [206967-chess-secrets-of-the-grandmasters.json](./206967-chess-secrets-of-the-grandmasters.json) |
 | Chess: The Gathering | 50446 | [50446-chess-the-gathering.json](./50446-chess-the-gathering.json) |
@@ -11718,7 +11714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clear Skye Thinking | 301779 | [301779-clear-skye-thinking.json](./301779-clear-skye-thinking.json) |
 | Clear The Coast | 270692 | [270692-clear-the-coast.json](./270692-clear-the-coast.json) |
 | Clear the Lot | 224082 | [224082-clear-the-lot.json](./224082-clear-the-lot.json) |
-| Clear the Snow | 430913 | [430913-clear-the-snow.json](./430913-clear-the-snow.json) |
 | Clear the Space | 235050 | [235050-clear-the-space.json](./235050-clear-the-space.json) |
 | Clear the Train | 255247 | [255247-clear-the-train.json](./255247-clear-the-train.json) |
 | Clear Vision | 95568 | [95568-clear-vision.json](./95568-clear-vision.json) |
@@ -12285,7 +12280,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Close Your Eyes | 35075 | [35075-close-your-eyes.json](./35075-close-your-eyes.json) |
 | Close Your Eyes: The Twisted Puzzle | 163551 | [163551-close-your-eyes-the-twisted-puzzle.json](./163551-close-your-eyes-the-twisted-puzzle.json) |
 | CloseCall | 155991 | [155991-closecall.json](./155991-closecall.json) |
-| Closed Case | 431014 | [431014-closed-case.json](./431014-closed-case.json) |
 | Closed Circuit | 254175 | [254175-closed-circuit.json](./254175-closed-circuit.json) |
 | Closed Circuit Television | 378371 | [378371-closed-circuit-television.json](./378371-closed-circuit-television.json) |
 | Closed Faith | 317366 | [317366-closed-faith.json](./317366-closed-faith.json) |
@@ -13467,11 +13461,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coiny Block | 98441 | [98441-coiny-block.json](./98441-coiny-block.json) |
 | Coke | 274842 | [274842-coke.json](./274842-coke.json) |
 | Coke Bugs | 265398 | [265398-coke-bugs.json](./265398-coke-bugs.json) |
-| Col de Berg | 430969 | [430969-col-de-berg.json](./430969-col-de-berg.json) |
 | Col:Verse | 293830 | [293830-col-verse.json](./293830-col-verse.json) |
 | Cola | 372202 | [372202-cola.json](./372202-cola.json) |
 | Cola Riders | 308303 | [308303-cola-riders.json](./308303-cola-riders.json) |
-| Cola Skunkette: A Bit of Cleanup | 431001 | [431001-cola-skunkette-a-bit-of-cleanup.json](./431001-cola-skunkette-a-bit-of-cleanup.json) |
 | CoLab | 31943 | [31943-colab.json](./31943-colab.json) |
 | CoLane | 405666 | [405666-colane.json](./405666-colane.json) |
 | Colby | 47156 | [47156-colby.json](./47156-colby.json) |
@@ -17959,7 +17951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Counter Shot: Source | 277387 | [277387-counter-shot-source.json](./277387-counter-shot-source.json) |
 | Counter Snipe | 265672 | [265672-counter-snipe.json](./265672-counter-snipe.json) |
 | Counter Spell Reforged | 122853 | [122853-counter-spell-reforged.json](./122853-counter-spell-reforged.json) |
-| Counter Targets Clicker | 430923 | [430923-counter-targets-clicker.json](./430923-counter-targets-clicker.json) |
 | Counter Terror | 387112 | [387112-counter-terror.json](./387112-counter-terror.json) |
 | Counter Terrorism - Minesweeper | 127025 | [127025-counter-terrorism-minesweeper.json](./127025-counter-terrorism-minesweeper.json) |
 | Counter Terrorism Unit | 52304 | [52304-counter-terrorism-unit.json](./52304-counter-terrorism-unit.json) |
@@ -18431,7 +18422,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Night | 337709 | [337709-cozy-night.json](./337709-cozy-night.json) |
 | Cozy Offroad Simulator Together | 405571 | [405571-cozy-offroad-simulator-together.json](./405571-cozy-offroad-simulator-together.json) |
 | Cozy Organizer | 333419 | [333419-cozy-organizer.json](./333419-cozy-organizer.json) |
-| Cozy Packing | 430919 | [430919-cozy-packing.json](./430919-cozy-packing.json) |
 | Cozy Paintings | 389858 | [389858-cozy-paintings.json](./389858-cozy-paintings.json) |
 | Cozy Pets and Friends | 386544 | [386544-cozy-pets-and-friends.json](./386544-cozy-pets-and-friends.json) |
 | Cozy Places | 82176 | [82176-cozy-places.json](./82176-cozy-places.json) |
@@ -21016,7 +21006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown Gambit | 258015 | [258015-crown-gambit.json](./258015-crown-gambit.json) |
 | Crown Jewelz | 297103 | [297103-crown-jewelz.json](./297103-crown-jewelz.json) |
 | Crown Land | 159844 | [159844-crown-land.json](./159844-crown-land.json) |
-| Crown Must Hold | 430994 | [430994-crown-must-hold.json](./430994-crown-must-hold.json) |
 | Crown of Arthain | 129812 | [129812-crown-of-arthain.json](./129812-crown-of-arthain.json) |
 | Crown of Ashes and Flames | 319113 | [319113-crown-of-ashes-and-flames.json](./319113-crown-of-ashes-and-flames.json) |
 | Crown Of Blight | 417413 | [417413-crown-of-blight.json](./417413-crown-of-blight.json) |
@@ -24079,7 +24068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cycled | 151337 | [151337-cycled.json](./151337-cycled.json) |
 | Cyclemania | 71912 | [71912-cyclemania.json](./71912-cyclemania.json) |
 | CycleQuest | 393747 | [393747-cyclequest.json](./393747-cyclequest.json) |
-| Cycles | 431003 | [431003-cycles.json](./431003-cycles.json) |
 | Cycles of Aylorea | 168613 | [168613-cycles-of-aylorea.json](./168613-cycles-of-aylorea.json) |
 | Cycles of Aylorea | 322020 | [322020-cycles-of-aylorea.json](./322020-cycles-of-aylorea.json) |
 | Cyclia Journey | 373974 | [373974-cyclia-journey.json](./373974-cyclia-journey.json) |
