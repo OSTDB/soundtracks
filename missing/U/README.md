@@ -1946,7 +1946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Zero | 33223 | [33223-under-zero.json](./33223-under-zero.json) |
 | Under: Depths of Fear | 122715 | [122715-under-depths-of-fear.json](./122715-under-depths-of-fear.json) |
 | UnderBackrooms | 235054 | [235054-underbackrooms.json](./235054-underbackrooms.json) |
-| Underbloom | 431248 | [431248-underbloom.json](./431248-underbloom.json) |
 | Underboard | 245819 | [245819-underboard.json](./245819-underboard.json) |
 | Undercards | 57109 | [57109-undercards.json](./57109-undercards.json) |
 | Undercat | 158579 | [158579-undercat.json](./158579-undercat.json) |
@@ -2483,6 +2482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unholy Neighbourhood | 154789 | [154789-unholy-neighbourhood.json](./154789-unholy-neighbourhood.json) |
 | Unholy Night: The Darkness Hunter | 26502 | [26502-unholy-night-the-darkness-hunter.json](./26502-unholy-night-the-darkness-hunter.json) |
 | Unholy Ossuary | 271789 | [271789-unholy-ossuary.json](./271789-unholy-ossuary.json) |
+| Unholy Pepperoni | 433553 | [433553-unholy-pepperoni.json](./433553-unholy-pepperoni.json) |
 | Unholy Realms | 140993 | [140993-unholy-realms.json](./140993-unholy-realms.json) |
 | Unholy Souls | 353642 | [353642-unholy-souls.json](./353642-unholy-souls.json) |
 | UnHolY ToRturEr | 127912 | [127912-unholy-torturer.json](./127912-unholy-torturer.json) |
@@ -3355,7 +3355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Block Platformer | 218384 | [218384-untitled-block-platformer.json](./218384-untitled-block-platformer.json) |
 | Untitled Car Game | 373018 | [373018-untitled-car-game.json](./373018-untitled-car-game.json) |
 | Untitled Criterion Racing Game | 61510 | [61510-untitled-criterion-racing-game.json](./61510-untitled-criterion-racing-game.json) |
-| Untitled Crossing Record | 431269 | [431269-untitled-crossing-record.json](./431269-untitled-crossing-record.json) |
 | Untitled Cuphead Sequel | 404675 | [404675-untitled-cuphead-sequel.json](./404675-untitled-cuphead-sequel.json) |
 | Untitled Darkness | 164302 | [164302-untitled-darkness.json](./164302-untitled-darkness.json) |
 | Untitled Dog Game | 421767 | [421767-untitled-dog-game.json](./421767-untitled-dog-game.json) |
@@ -3502,7 +3501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unwording | 199561 | [199561-unwording.json](./199561-unwording.json) |
 | Unwound | 235873 | [235873-unwound.json](./235873-unwound.json) |
 | Unwoven | 409780 | [409780-unwoven.json](./409780-unwoven.json) |
-| Unwritten World | 431260 | [431260-unwritten-world.json](./431260-unwritten-world.json) |
 | Unwritten: Echoes of Twilight | 62844 | [62844-unwritten-echoes-of-twilight.json](./62844-unwritten-echoes-of-twilight.json) |
 | Unyha | 306389 | [306389-unyha.json](./306389-unyha.json) |
 | Unyielder | 244405 | [244405-unyielder.json](./244405-unyielder.json) |
