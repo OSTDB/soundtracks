@@ -4497,6 +4497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Another Point n Click Adventure | 170042 | [170042-just-another-point-n-click-adventure.json](./170042-just-another-point-n-click-adventure.json) |
 | Just Another Pong Clone | 361736 | [361736-just-another-pong-clone.json](./361736-just-another-pong-clone.json) |
 | Just Another Runner | 204109 | [204109-just-another-runner.json](./204109-just-another-runner.json) |
+| Just Another Zombie | 433803 | [433803-just-another-zombie.json](./433803-just-another-zombie.json) |
 | Just Arms | 129656 | [129656-just-arms.json](./129656-just-arms.json) |
 | Just Arrived | 428661 | [428661-just-arrived.json](./428661-just-arrived.json) |
 | Just Beat Em Up : World of Fury | 108326 | [108326-just-beat-em-up-world-of-fury.json](./108326-just-beat-em-up-world-of-fury.json) |
