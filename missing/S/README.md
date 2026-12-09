@@ -16729,7 +16729,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Frenzy 4 | 54376 | [54376-smash-frenzy-4.json](./54376-smash-frenzy-4.json) |
 | Smash Fury | 194041 | [194041-smash-fury.json](./194041-smash-fury.json) |
 | Smash Halloween Pumpkins: The Challenge | 103485 | [103485-smash-halloween-pumpkins-the-challenge.json](./103485-smash-halloween-pumpkins-the-challenge.json) |
-| Smash Hit | 431104 | [431104-smash-hit.json](./431104-smash-hit.json) |
 | Smash Hit Museum | 383180 | [383180-smash-hit-museum.json](./383180-smash-hit-museum.json) |
 | Smash Hit Pak | 56457 | [56457-smash-hit-pak.json](./56457-smash-hit-pak.json) |
 | Smash Hit Plunder | 112180 | [112180-smash-hit-plunder.json](./112180-smash-hit-plunder.json) |
@@ -33817,7 +33816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Succubus of Aphrodisia Chapter One: Ako's First Embrace | 393689 | [393689-succubus-of-aphrodisia-chapter-one-akos-first-embrace.json](./393689-succubus-of-aphrodisia-chapter-one-akos-first-embrace.json) |
 | Succubus Prison | 251887 | [251887-succubus-prison.json](./251887-succubus-prison.json) |
 | Succubus Puttel | 385845 | [385845-succubus-puttel.json](./385845-succubus-puttel.json) |
-| Succubus Quest | 431108 | [431108-succubus-quest.json](./431108-succubus-quest.json) |
 | Succubus Quest | 97486 | [97486-succubus-quest.json](./97486-succubus-quest.json) |
 | Succubus Rem | 74452 | [74452-succubus-rem.json](./74452-succubus-rem.json) |
 | Succubus Research Diary | 157107 | [157107-succubus-research-diary.json](./157107-succubus-research-diary.json) |
