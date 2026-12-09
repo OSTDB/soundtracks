@@ -618,7 +618,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lagnacure | 213197 | [213197-lagnacure.json](./213197-lagnacure.json) |
 | Lagnacure Legend | 93533 | [93533-lagnacure-legend.json](./93533-lagnacure-legend.json) |
 | Lagoda Odyssey | 231583 | [231583-lagoda-odyssey.json](./231583-lagoda-odyssey.json) |
-| Lagom: Tidy Up the Coffee Shop | 430955 | [430955-lagom-tidy-up-the-coffee-shop.json](./430955-lagom-tidy-up-the-coffee-shop.json) |
 | Lagoon | 276473 | [276473-lagoon.json](./276473-lagoon.json) |
 | Lagoon | 42617 | [42617-lagoon.json](./42617-lagoon.json) |
 | Lagoon Lounge 2: The Secret Roommate | 290804 | [290804-lagoon-lounge-2-the-secret-roommate.json](./290804-lagoon-lounge-2-the-secret-roommate.json) |
@@ -1076,7 +1075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lantern of Worlds: Layla's Quest | 368275 | [368275-lantern-of-worlds-laylas-quest.json](./368275-lantern-of-worlds-laylas-quest.json) |
 | Lantern Push | 391838 | [391838-lantern-push.json](./391838-lantern-push.json) |
 | Lanternfall | 425131 | [425131-lanternfall.json](./425131-lanternfall.json) |
-| Lanternfall | 430942 | [430942-lanternfall.json](./430942-lanternfall.json) |
 | Lanternia | 277987 | [277987-lanternia.json](./277987-lanternia.json) |
 | Lanternium | 51447 | [51447-lanternium.json](./51447-lanternium.json) |
 | Lanterns | 89967 | [89967-lanterns.json](./89967-lanterns.json) |
@@ -1086,7 +1084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LanVodis | 202895 | [202895-lanvodis.json](./202895-lanvodis.json) |
 | Lǎobǎn Gōnglüè | 121049 | [121049-laoban-gonglue.json](./121049-laoban-gonglue.json) |
 | Lap of the Gods | 30210 | [30210-lap-of-the-gods.json](./30210-lap-of-the-gods.json) |
-| LapbyLap | 431088 | [431088-lapbylap.json](./431088-lapbylap.json) |
 | Lapidary: Jewel Craft Simulator | 291323 | [291323-lapidary-jewel-craft-simulator.json](./291323-lapidary-jewel-craft-simulator.json) |
 | Lapin | 161220 | [161220-lapin.json](./161220-lapin.json) |
 | Lapin Malin : J'apprends à lire et à ecrire | 147201 | [147201-lapin-malin-japprends-a-lire-et-a-ecrire.json](./147201-lapin-malin-japprends-a-lire-et-a-ecrire.json) |
@@ -1374,7 +1371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Ascender | 413985 | [413985-last-ascender.json](./413985-last-ascender.json) |
 | Last Asylum | 398722 | [398722-last-asylum.json](./398722-last-asylum.json) |
 | Last Attendance: Hostel 13 | 427446 | [427446-last-attendance-hostel-13.json](./427446-last-attendance-hostel-13.json) |
-| Last Backup: A Digital Legacy Story | 430944 | [430944-last-backup-a-digital-legacy-story.json](./430944-last-backup-a-digital-legacy-story.json) |
 | Last Bake | 430184 | [430184-last-bake.json](./430184-last-bake.json) |
 | Last Barrier | 263114 | [263114-last-barrier.json](./263114-last-barrier.json) |
 | Last Bastion | 186580 | [186580-last-bastion.json](./186580-last-bastion.json) |
@@ -1591,7 +1587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Hopeless | 255991 | [255991-last-hopeless.json](./255991-last-hopeless.json) |
 | Last Hour | 192175 | [192175-last-hour.json](./192175-last-hour.json) |
 | Last Hour of an Epic to the Moon RPG | 274905 | [274905-last-hour-of-an-epic-to-the-moon-rpg.json](./274905-last-hour-of-an-epic-to-the-moon-rpg.json) |
-| Last House Standing | 430928 | [430928-last-house-standing.json](./430928-last-house-standing.json) |
 | Last House Survival: Zombie Defense | 371422 | [371422-last-house-survival-zombie-defense.json](./371422-last-house-survival-zombie-defense.json) |
 | Last Hunt : Stealth Bigfoot | 106860 | [106860-last-hunt-stealth-bigfoot.json](./106860-last-hunt-stealth-bigfoot.json) |
 | Last Idea | 115448 | [115448-last-idea.json](./115448-last-idea.json) |
@@ -1704,7 +1699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last One Standing Academy | 426764 | [426764-last-one-standing-academy.json](./426764-last-one-standing-academy.json) |
 | Last One Standing: Royal Massacre | 180389 | [180389-last-one-standing-royal-massacre.json](./180389-last-one-standing-royal-massacre.json) |
 | Last Ops | 149155 | [149155-last-ops.json](./149155-last-ops.json) |
-| Last Orbit Repairs | 431021 | [431021-last-orbit-repairs.json](./431021-last-orbit-repairs.json) |
 | Last Order | 235994 | [235994-last-order.json](./235994-last-order.json) |
 | Last Origin | 123283 | [123283-last-origin.json](./123283-last-origin.json) |
 | Last Origin R+ | 401129 | [401129-last-origin-r.json](./401129-last-origin-r.json) |
@@ -2178,7 +2172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lawnmower Game: Ufo Chase | 231181 | [231181-lawnmower-game-ufo-chase.json](./231181-lawnmower-game-ufo-chase.json) |
 | Lawnmower Game: UFO Chase 2 | 395365 | [395365-lawnmower-game-ufo-chase-2.json](./395365-lawnmower-game-ufo-chase-2.json) |
 | Lawnmower Maniac | 385874 | [385874-lawnmower-maniac.json](./385874-lawnmower-maniac.json) |
-| Lawnmower Puzzle | 430991 | [430991-lawnmower-puzzle.json](./430991-lawnmower-puzzle.json) |
 | Lawnmower Racing Mania 2007 | 69728 | [69728-lawnmower-racing-mania-2007.json](./69728-lawnmower-racing-mania-2007.json) |
 | Lawnmower Runner | 398505 | [398505-lawnmower-runner.json](./398505-lawnmower-runner.json) |
 | LawnMower: Mortal Race | 219284 | [219284-lawnmower-mortal-race.json](./219284-lawnmower-mortal-race.json) |
@@ -6600,7 +6593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lirili Larila | 353955 | [353955-lirili-larila.json](./353955-lirili-larila.json) |
 | Lis: Achados & Perdidos dos Confins do Universo | 239179 | [239179-lis-achados-and-perdidos-dos-confins-do-universo.json](./239179-lis-achados-and-perdidos-dos-confins-do-universo.json) |
 | Lisa and the Grimoire | 169413 | [169413-lisa-and-the-grimoire.json](./169413-lisa-and-the-grimoire.json) |
-| Lisa Is Fearless: Pain Mode | 430950 | [430950-lisa-is-fearless-pain-mode.json](./430950-lisa-is-fearless-pain-mode.json) |
 | Lisa Joyful in Hopeful | 348964 | [348964-lisa-joyful-in-hopeful.json](./348964-lisa-joyful-in-hopeful.json) |
 | Lisa the Hartless | 420592 | [420592-lisa-the-hartless.json](./420592-lisa-the-hartless.json) |
 | Lisa the Joyful: Growing Pains | 208301 | [208301-lisa-the-joyful-growing-pains.json](./208301-lisa-the-joyful-growing-pains.json) |
@@ -6859,7 +6851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Elementals | 429999 | [429999-little-elementals.json](./429999-little-elementals.json) |
 | Little elf | 110607 | [110607-little-elf.json](./110607-little-elf.json) |
 | Little Elf Tanks | 244563 | [244563-little-elf-tanks.json](./244563-little-elf-tanks.json) |
-| Little Elf Tower Defense | 431151 | [431151-little-elf-tower-defense.json](./431151-little-elf-tower-defense.json) |
 | Little Eternal Chronicle | 236485 | [236485-little-eternal-chronicle.json](./236485-little-eternal-chronicle.json) |
 | Little Fairy Dress Up | 332496 | [332496-little-fairy-dress-up.json](./332496-little-fairy-dress-up.json) |
 | Little Farm Island | 385326 | [385326-little-farm-island.json](./385326-little-farm-island.json) |
@@ -7101,7 +7092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Noah: Scion of Paradise | 206809 | [206809-little-noah-scion-of-paradise.json](./206809-little-noah-scion-of-paradise.json) |
 | Little Noah: Scion of Paradise - Avatar, Lilliput, and Accessory Pack | 223577 | [223577-little-noah-scion-of-paradise-avatar-lilliput-and-accessory-pack.json](./223577-little-noah-scion-of-paradise-avatar-lilliput-and-accessory-pack.json) |
 | Little Noah: Scion of Paradise - Special Edition | 213141 | [213141-little-noah-scion-of-paradise-special-edition.json](./213141-little-noah-scion-of-paradise-special-edition.json) |
-| Little Noël: Christmas Village | 431061 | [431061-little-noel-christmas-village.json](./431061-little-noel-christmas-village.json) |
 | Little Number Daycare: Learn, Count, Say, Play for Toddlers | 409538 | [409538-little-number-daycare-learn-count-say-play-for-toddlers.json](./409538-little-number-daycare-learn-count-say-play-for-toddlers.json) |
 | Little Obedient Robot | 193558 | [193558-little-obedient-robot.json](./193558-little-obedient-robot.json) |
 | Little Oceania | 293022 | [293022-little-oceania.json](./293022-little-oceania.json) |
