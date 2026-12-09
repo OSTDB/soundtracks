@@ -5192,6 +5192,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CatDog Puzzle | 234961 | [234961-catdog-puzzle.json](./234961-catdog-puzzle.json) |
 | CatDog: Quest for the Golden Hydrant | 7569 | [7569-catdog-quest-for-the-golden-hydrant.json](./7569-catdog-quest-for-the-golden-hydrant.json) |
 | CatDog: Saving Mean Bob | 206905 | [206905-catdog-saving-mean-bob.json](./206905-catdog-saving-mean-bob.json) |
+| CatDog: Slider | 433789 | [433789-catdog-slider.json](./433789-catdog-slider.json) |
 | Cate P | 254629 | [254629-cate-p.json](./254629-cate-p.json) |
 | Cate West: The Velvet Keys | 200491 | [200491-cate-west-the-velvet-keys.json](./200491-cate-west-the-velvet-keys.json) |
 | Cateau | 110560 | [110560-cateau.json](./110560-cateau.json) |
@@ -18775,6 +18776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crank Up | 346919 | [346919-crank-up.json](./346919-crank-up.json) |
 | Crank-A-Sketch | 202025 | [202025-crank-a-sketch.json](./202025-crank-a-sketch.json) |
 | Crank! Push! Tilt! | 243697 | [243697-crank-push-tilt.json](./243697-crank-push-tilt.json) |
+| Crankblade | 433835 | [433835-crankblade.json](./433835-crankblade.json) |
 | CrankBoy | 400614 | [400614-crankboy.json](./400614-crankboy.json) |
 | CrankCore Incremental | 413211 | [413211-crankcore-incremental.json](./413211-crankcore-incremental.json) |
 | Cranked | 354951 | [354951-cranked.json](./354951-cranked.json) |
