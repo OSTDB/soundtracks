@@ -9189,7 +9189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Between | 232914 | [232914-lost-between.json](./232914-lost-between.json) |
 | Lost Between the Lines | 224849 | [224849-lost-between-the-lines.json](./224849-lost-between-the-lines.json) |
 | Lost Beyond | 213542 | [213542-lost-beyond.json](./213542-lost-beyond.json) |
-| Lost Bitcoin | 430776 | [430776-lost-bitcoin.json](./430776-lost-bitcoin.json) |
 | Lost Bits | 204127 | [204127-lost-bits.json](./204127-lost-bits.json) |
 | Lost Bits | 256702 | [256702-lost-bits.json](./256702-lost-bits.json) |
 | Lost Blade | 208171 | [208171-lost-blade.json](./208171-lost-blade.json) |
