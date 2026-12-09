@@ -5172,7 +5172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hello Hero | 23590 | [23590-hello-hero.json](./23590-hello-hero.json) |
 | Hello Human | 135716 | [135716-hello-human.json](./135716-hello-human.json) |
 | Hello inc VR | 28941 | [28941-hello-inc-vr.json](./28941-hello-inc-vr.json) |
-| Hello Its Me.wav | 430887 | [430887-hello-its-me-wav.json](./430887-hello-its-me-wav.json) |
 | Hello Kitty & Friends: Rock n' World Tour | 83210 | [83210-hello-kitty-and-friends-rock-n-world-tour.json](./83210-hello-kitty-and-friends-rock-n-world-tour.json) |
 | Hello Kitty and Friends: Freeze Tag Party | 371418 | [371418-hello-kitty-and-friends-freeze-tag-party.json](./371418-hello-kitty-and-friends-freeze-tag-party.json) |
 | Hello Kitty and Friends: Happiness Parade | 204458 | [204458-hello-kitty-and-friends-happiness-parade.json](./204458-hello-kitty-and-friends-happiness-parade.json) |
@@ -13151,7 +13150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How to Get Espers! | 420878 | [420878-how-to-get-espers.json](./420878-how-to-get-espers.json) |
 | How to God | 343055 | [343055-how-to-god.json](./343055-how-to-god.json) |
 | How to Grow a Black Hole | 405789 | [405789-how-to-grow-a-black-hole.json](./405789-how-to-grow-a-black-hole.json) |
-| How to Grow a Man: 7-Character Epilogue DLC | 430851 | [430851-how-to-grow-a-man-7-character-epilogue-dlc.json](./430851-how-to-grow-a-man-7-character-epilogue-dlc.json) |
 | How to Grow Your Sausage | 404405 | [404405-how-to-grow-your-sausage.json](./404405-how-to-grow-your-sausage.json) |
 | How to Hack in? | 128057 | [128057-how-to-hack-in.json](./128057-how-to-hack-in.json) |
 | How to Hunt | 433048 | [433048-how-to-hunt.json](./433048-how-to-hunt.json) |
