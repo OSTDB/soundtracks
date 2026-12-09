@@ -3027,6 +3027,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party Designer | 67398 | [67398-party-designer.json](./67398-party-designer.json) |
 | Party Doodles | 241338 | [241338-party-doodles.json](./241338-party-doodles.json) |
 | Party Down | 209415 | [209415-party-down.json](./209415-party-down.json) |
+| Party Executable | 433780 | [433780-party-executable.json](./433780-party-executable.json) |
 | Party Fowl | 204900 | [204900-party-fowl.json](./204900-party-fowl.json) |
 | Party Friends | 215693 | [215693-party-friends.json](./215693-party-friends.json) |
 | Party Friends | 279111 | [279111-party-friends.json](./279111-party-friends.json) |
@@ -7351,6 +7352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigeon Hunter | 369121 | [369121-pigeon-hunter.json](./369121-pigeon-hunter.json) |
 | Pigeon in Hurry | 272951 | [272951-pigeon-in-hurry.json](./272951-pigeon-in-hurry.json) |
 | Pigeon Online World | 428171 | [428171-pigeon-online-world.json](./428171-pigeon-online-world.json) |
+| Pigeon Out | 433819 | [433819-pigeon-out.json](./433819-pigeon-out.json) |
 | Pigeon Phew | 387729 | [387729-pigeon-phew.json](./387729-pigeon-phew.json) |
 | Pigeon Pop | 87728 | [87728-pigeon-pop.json](./87728-pigeon-pop.json) |
 | Pigeon Protocol | 245880 | [245880-pigeon-protocol.json](./245880-pigeon-protocol.json) |
