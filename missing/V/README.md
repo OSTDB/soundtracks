@@ -993,7 +993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vantage Master Portable | 196855 | [196855-vantage-master-portable.json](./196855-vantage-master-portable.json) |
 | Vantage Tactics | 429678 | [429678-vantage-tactics.json](./429678-vantage-tactics.json) |
 | Vantageous | 197016 | [197016-vantageous.json](./197016-vantageous.json) |
-| Vantari | 431090 | [431090-vantari.json](./431090-vantari.json) |
 | Vantastic | 293563 | [293563-vantastic.json](./293563-vantastic.json) |
 | Vanya Online | 410719 | [410719-vanya-online.json](./410719-vanya-online.json) |
 | VanySlash | 297333 | [297333-vanyslash.json](./297333-vanyslash.json) |
@@ -2063,7 +2062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VGM Quiz | 219270 | [219270-vgm-quiz.json](./219270-vgm-quiz.json) |
 | VGMQ: Video Game Music Quiz | 317121 | [317121-vgmq-video-game-music-quiz.json](./317121-vgmq-video-game-music-quiz.json) |
 | VHAIP | 150955 | [150955-vhaip.json](./150955-vhaip.json) |
-| Vhalgrim: Age of Ruin | 430970 | [430970-vhalgrim-age-of-ruin.json](./430970-vhalgrim-age-of-ruin.json) |
 | Vheda | 345054 | [345054-vheda.json](./345054-vheda.json) |
 | VHHS: Backrooms | 282017 | [282017-vhhs-backrooms.json](./282017-vhhs-backrooms.json) |
 | Vholume | 378143 | [378143-vholume.json](./378143-vholume.json) |
@@ -3891,7 +3889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidbloom | 410248 | [410248-voidbloom.json](./410248-voidbloom.json) |
 | Voidborn | 211924 | [211924-voidborn.json](./211924-voidborn.json) |
 | Voidcall | 287608 | [287608-voidcall.json](./287608-voidcall.json) |
-| Voidcast | 431144 | [431144-voidcast.json](./431144-voidcast.json) |
 | VoidCraft Island Chronicles: Sky Survival | 322401 | [322401-voidcraft-island-chronicles-sky-survival.json](./322401-voidcraft-island-chronicles-sky-survival.json) |
 | Voidcrisis | 210889 | [210889-voidcrisis.json](./210889-voidcrisis.json) |
 | Voidcutter Fuzor | 347746 | [347746-voidcutter-fuzor.json](./347746-voidcutter-fuzor.json) |
