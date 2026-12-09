@@ -19132,7 +19132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protect Zoey from the Zombies | 98595 | [98595-protect-zoey-from-the-zombies.json](./98595-protect-zoey-from-the-zombies.json) |
 | ProtectHeart | 286036 | [286036-protectheart.json](./286036-protectheart.json) |
 | Protecting Santa | 192986 | [192986-protecting-santa.json](./192986-protecting-santa.json) |
-| Protecting Seagrass | 431417 | [431417-protecting-seagrass.json](./431417-protecting-seagrass.json) |
 | Protecting the Base | 266463 | [266463-protecting-the-base.json](./266463-protecting-the-base.json) |
 | Protecting the Diamond | 394369 | [394369-protecting-the-diamond.json](./394369-protecting-the-diamond.json) |
 | Protection Civile Simulator 2013 | 50822 | [50822-protection-civile-simulator-2013.json](./50822-protection-civile-simulator-2013.json) |
