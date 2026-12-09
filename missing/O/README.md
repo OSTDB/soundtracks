@@ -1529,7 +1529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ojingeo Project | 393658 | [393658-ojingeo-project.json](./393658-ojingeo-project.json) |
 | Ojiv | 235379 | [235379-ojiv.json](./235379-ojiv.json) |
 | Ojo Por Ojo | 301893 | [301893-ojo-por-ojo.json](./301893-ojo-por-ojo.json) |
-| Ojol The Game | 431116 | [431116-ojol-the-game.json](./431116-ojol-the-game.json) |
 | Ojou-sama Express | 270746 | [270746-ojou-sama-express.json](./270746-ojou-sama-express.json) |
 | Ojou-sama ha Gokigen Naname | 422520 | [422520-ojou-sama-ha-gokigen-naname.json](./422520-ojou-sama-ha-gokigen-naname.json) |
 | Ojou-sama no Doki-doki Daisakusen: Norowareta Kurenai no Yakata | 204251 | [204251-ojou-sama-no-doki-doki-daisakusen-norowareta-kurenai-no-yakata.json](./204251-ojou-sama-no-doki-doki-daisakusen-norowareta-kurenai-no-yakata.json) |
