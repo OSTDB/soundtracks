@@ -640,7 +640,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno Runners | 278351 | [278351-xeno-runners.json](./278351-xeno-runners.json) |
 | Xeno Series Heardle | 429150 | [429150-xeno-series-heardle.json](./429150-xeno-series-heardle.json) |
 | Xeno Shooter | 146884 | [146884-xeno-shooter.json](./146884-xeno-shooter.json) |
-| Xeno Siege | 431015 | [431015-xeno-siege.json](./431015-xeno-siege.json) |
 | Xeno Strike | 366388 | [366388-xeno-strike.json](./366388-xeno-strike.json) |
 | Xeno Strikers Hyper Squadron | 374139 | [374139-xeno-strikers-hyper-squadron.json](./374139-xeno-strikers-hyper-squadron.json) |
 | Xeno Swarm | 350114 | [350114-xeno-swarm.json](./350114-xeno-swarm.json) |
@@ -899,6 +898,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xibalba | 287599 | [287599-xibalba.json](./287599-xibalba.json) |
 | Xibalba | 61156 | [61156-xibalba.json](./61156-xibalba.json) |
 | Xìbāo Zhànzhēng | 116112 | [116112-xibao-zhanzheng.json](./116112-xibao-zhanzheng.json) |
+| Xībù Qiāngshǒu | 433559 | [433559-xibu-qiangshou.json](./433559-xibu-qiangshou.json) |
 | Xicatrice | 239279 | [239279-xicatrice.json](./239279-xicatrice.json) |
 | Xicon Exedra: Minor Advancement | 381786 | [381786-xicon-exedra-minor-advancement.json](./381786-xicon-exedra-minor-advancement.json) |
 | Xidia Gold | 261022 | [261022-xidia-gold.json](./261022-xidia-gold.json) |
