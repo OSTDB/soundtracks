@@ -1833,7 +1833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gan-gan Gan-chan | 38023 | [38023-gan-gan-gan-chan.json](./38023-gan-gan-gan-chan.json) |
 | Gan! Gan! Pirates | 1366 | [1366-gan-gan-pirates.json](./1366-gan-gan-pirates.json) |
 | Gan's Matchstick Men: Deadly Rhythm | 161450 | [161450-gans-matchstick-men-deadly-rhythm.json](./161450-gans-matchstick-men-deadly-rhythm.json) |
-| Gana Force | 430934 | [430934-gana-force.json](./430934-gana-force.json) |
 | GanaBlade | 253404 | [253404-ganablade.json](./253404-ganablade.json) |
 | Ganba Jack | 212394 | [212394-ganba-jack.json](./212394-ganba-jack.json) |
 | Ganbare Baseball | 284439 | [284439-ganbare-baseball.json](./284439-ganbare-baseball.json) |
@@ -4971,7 +4970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gilgalad | 92638 | [92638-gilgalad.json](./92638-gilgalad.json) |
 | Gilgamesh II | 276275 | [276275-gilgamesh-ii.json](./276275-gilgamesh-ii.json) |
 | GilGul | 339990 | [339990-gilgul.json](./339990-gilgul.json) |
-| Gilla | 431060 | [431060-gilla.json](./431060-gilla.json) |
 | Gillbert: Guardian of the Grotto | 310499 | [310499-gillbert-guardian-of-the-grotto.json](./310499-gillbert-guardian-of-the-grotto.json) |
 | Gilles | 236328 | [236328-gilles.json](./236328-gilles.json) |
 | Gilligan's Gold | 77460 | [77460-gilligans-gold.json](./77460-gilligans-gold.json) |
@@ -5954,7 +5952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glory Destiny: Reborn | 340307 | [340307-glory-destiny-reborn.json](./340307-glory-destiny-reborn.json) |
 | Glory Heyday | 175670 | [175670-glory-heyday.json](./175670-glory-heyday.json) |
 | Glory Hold | 151117 | [151117-glory-hold.json](./151117-glory-hold.json) |
-| Glory Hole Barista | 431137 | [431137-glory-hole-barista.json](./431137-glory-hole-barista.json) |
 | Glory Hounds | 210700 | [210700-glory-hounds.json](./210700-glory-hounds.json) |
 | Glory Hunters | 185280 | [185280-glory-hunters.json](./185280-glory-hunters.json) |
 | Glory Kingdom | 33704 | [33704-glory-kingdom.json](./33704-glory-kingdom.json) |
@@ -6033,7 +6030,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glowface In Love 2 | 354235 | [354235-glowface-in-love-2.json](./354235-glowface-in-love-2.json) |
 | Glowfall Vale | 389057 | [389057-glowfall-vale.json](./389057-glowfall-vale.json) |
 | Glowgrass | 221941 | [221941-glowgrass.json](./221941-glowgrass.json) |
-| Glowgrove | 431038 | [431038-glowgrove.json](./431038-glowgrove.json) |
 | Glowie Rammer | 309929 | [309929-glowie-rammer.json](./309929-glowie-rammer.json) |
 | Glowie Shooter | 316404 | [316404-glowie-shooter.json](./316404-glowie-shooter.json) |
 | Glowing Abyss | 278766 | [278766-glowing-abyss.json](./278766-glowing-abyss.json) |
@@ -6688,7 +6684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Gourmet | 360029 | [360029-goblin-gourmet.json](./360029-goblin-gourmet.json) |
 | Goblin Harvest - The Mighty Quest | 29269 | [29269-goblin-harvest-the-mighty-quest.json](./29269-goblin-harvest-the-mighty-quest.json) |
 | Goblin Head Golf | 180472 | [180472-goblin-head-golf.json](./180472-goblin-head-golf.json) |
-| Goblin Hoarder | 431022 | [431022-goblin-hoarder.json](./431022-goblin-hoarder.json) |
 | Goblin Hotdogs | 304925 | [304925-goblin-hotdogs.json](./304925-goblin-hotdogs.json) |
 | Goblin in the Castle | 318246 | [318246-goblin-in-the-castle.json](./318246-goblin-in-the-castle.json) |
 | Goblin Invasion | 262749 | [262749-goblin-invasion.json](./262749-goblin-invasion.json) |
@@ -7036,7 +7031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GodMod | 215581 | [215581-godmod.json](./215581-godmod.json) |
 | Godmode Epochs | 252688 | [252688-godmode-epochs.json](./252688-godmode-epochs.json) |
 | Godmorgon: Spooky Ride | 187227 | [187227-godmorgon-spooky-ride.json](./187227-godmorgon-spooky-ride.json) |
-| Godness War | 430986 | [430986-godness-war.json](./430986-godness-war.json) |
 | Godo | 169812 | [169812-godo.json](./169812-godo.json) |
 | Gododo | 148902 | [148902-gododo.json](./148902-gododo.json) |
 | GodOrEvil.1 | 129368 | [129368-godorevil-1.json](./129368-godorevil-1.json) |
@@ -7942,7 +7936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gong! Goal or No Goal | 209766 | [209766-gong-goal-or-no-goal.json](./209766-gong-goal-or-no-goal.json) |
 | Gongbat | 183011 | [183011-gongbat.json](./183011-gongbat.json) |
 | Gōngchéng Sānguózhì | 299373 | [299373-gongcheng-sanguozhi.json](./299373-gongcheng-sanguozhi.json) |
-| Gonggi: Recess | 431132 | [431132-gonggi-recess.json](./431132-gonggi-recess.json) |
 | Gongo | 168572 | [168572-gongo.json](./168572-gongo.json) |
 | Gongpoui Sullaejapgi | 220286 | [220286-gongpoui-sullaejapgi.json](./220286-gongpoui-sullaejapgi.json) |
 | Goninkan | 427994 | [427994-goninkan.json](./427994-goninkan.json) |
@@ -8166,7 +8159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goodnight, Sun | 419900 | [419900-goodnight-sun.json](./419900-goodnight-sun.json) |
 | Goodnight, Sweetie | 313647 | [313647-goodnight-sweetie.json](./313647-goodnight-sweetie.json) |
 | GoodNightGirls | 395643 | [395643-goodnightgirls.json](./395643-goodnightgirls.json) |
-| GoodRunes | 430915 | [430915-goodrunes.json](./430915-goodrunes.json) |
 | Goods Puzzle | 406165 | [406165-goods-puzzle.json](./406165-goods-puzzle.json) |
 | Goods Sort | 254737 | [254737-goods-sort.json](./254737-goods-sort.json) |
 | Goods Sorting 3 Match | 296746 | [296746-goods-sorting-3-match.json](./296746-goods-sorting-3-match.json) |
@@ -10557,7 +10549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grid | 327878 | [327878-grid.json](./327878-grid.json) |
 | Grid | 390054 | [390054-grid.json](./390054-grid.json) |
 | Grid & Guilt | 423217 | [423217-grid-and-guilt.json](./423217-grid-and-guilt.json) |
-| Grid & Loot | 431138 | [431138-grid-and-loot.json](./431138-grid-and-loot.json) |
 | Grid 2 | 2138 | [2138-grid-2.json](./2138-grid-2.json) |
 | Grid 2: Bathurst Track Pack | 166433 | [166433-grid-2-bathurst-track-pack.json](./166433-grid-2-bathurst-track-pack.json) |
 | Grid 2: Reloaded Edition | 26185 | [26185-grid-2-reloaded-edition.json](./26185-grid-2-reloaded-edition.json) |
@@ -13150,7 +13141,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guus Winterpret | 350015 | [350015-guus-winterpret.json](./350015-guus-winterpret.json) |
 | Guwange Ruga Daioujou XII Kizuna Down | 377699 | [377699-guwange-ruga-daioujou-xii-kizuna-down.json](./377699-guwange-ruga-daioujou-xii-kizuna-down.json) |
 | Guxt | 84492 | [84492-guxt.json](./84492-guxt.json) |
-| Guy Dude Epic Adventure | 430974 | [430974-guy-dude-epic-adventure.json](./430974-guy-dude-epic-adventure.json) |
 | Guy in a Box Killing Things Simulator | 415688 | [415688-guy-in-a-box-killing-things-simulator.json](./415688-guy-in-a-box-killing-things-simulator.json) |
 | Guy Spy and the Crystals of Armageddon | 12130 | [12130-guy-spy-and-the-crystals-of-armageddon.json](./12130-guy-spy-and-the-crystals-of-armageddon.json) |
 | Guy vs. The Wicked and Nefarious Land | 62413 | [62413-guy-vs-the-wicked-and-nefarious-land.json](./62413-guy-vs-the-wicked-and-nefarious-land.json) |
