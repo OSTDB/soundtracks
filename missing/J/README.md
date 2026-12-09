@@ -3531,6 +3531,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jukemeister | 181790 | [181790-jukemeister.json](./181790-jukemeister.json) |
 | Juken Jigoku | 127745 | [127745-juken-jigoku.json](./127745-juken-jigoku.json) |
 | Jukugon | 56830 | [56830-jukugon.json](./56830-jukugon.json) |
+| Julai | 434022 | [434022-julai.json](./434022-julai.json) |
 | Julens Hjältar | 399388 | [399388-julens-hjaltar.json](./399388-julens-hjaltar.json) |
 | Juler's Mod | 411223 | [411223-julers-mod.json](./411223-julers-mod.json) |
 | Jules | 187368 | [187368-jules.json](./187368-jules.json) |
@@ -4399,6 +4400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jurassic World Evolution 3 | 347650 | [347650-jurassic-world-evolution-3.json](./347650-jurassic-world-evolution-3.json) |
 | Jurassic World Evolution 3: Deluxe Edition | 406704 | [406704-jurassic-world-evolution-3-deluxe-edition.json](./406704-jurassic-world-evolution-3-deluxe-edition.json) |
 | Jurassic World Evolution 3: Rebirth Expansion | 407074 | [407074-jurassic-world-evolution-3-rebirth-expansion.json](./407074-jurassic-world-evolution-3-rebirth-expansion.json) |
+| Jurassic World Evolution 3: Sanctuary Expansion | 434027 | [434027-jurassic-world-evolution-3-sanctuary-expansion.json](./434027-jurassic-world-evolution-3-sanctuary-expansion.json) |
 | Jurassic World Evolution: Carnivore Dinosaur Pack | 152605 | [152605-jurassic-world-evolution-carnivore-dinosaur-pack.json](./152605-jurassic-world-evolution-carnivore-dinosaur-pack.json) |
 | Jurassic World Evolution: Claire's Sanctuary | 141943 | [141943-jurassic-world-evolution-claires-sanctuary.json](./141943-jurassic-world-evolution-claires-sanctuary.json) |
 | Jurassic World Evolution: Complete Edition | 138196 | [138196-jurassic-world-evolution-complete-edition.json](./138196-jurassic-world-evolution-complete-edition.json) |
