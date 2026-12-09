@@ -5746,6 +5746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tetron | 153411 | [153411-tetron.json](./153411-tetron.json) |
 | Tetroon | 234594 | [234594-tetroon.json](./234594-tetroon.json) |
 | TetrotronVR | 114971 | [114971-tetrotronvr.json](./114971-tetrotronvr.json) |
+| TetroVox: Blitz | 433999 | [433999-tetrovox-blitz.json](./433999-tetrovox-blitz.json) |
 | Tetrx 360: Eons of Time | 385994 | [385994-tetrx-360-eons-of-time.json](./385994-tetrx-360-eons-of-time.json) |
 | Tetsoidea Eternal | 52074 | [52074-tetsoidea-eternal.json](./52074-tetsoidea-eternal.json) |
 | Tetsu 1: Densha de Battle! | 265849 | [265849-tetsu-1-densha-de-battle.json](./265849-tetsu-1-densha-de-battle.json) |
@@ -9192,6 +9193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dark Meadow | 38957 | [38957-the-dark-meadow.json](./38957-the-dark-meadow.json) |
 | The Dark Method | 150353 | [150353-the-dark-method.json](./150353-the-dark-method.json) |
 | The Dark Mind | 320529 | [320529-the-dark-mind.json](./320529-the-dark-mind.json) |
+| The Dark Mine | 434049 | [434049-the-dark-mine.json](./434049-the-dark-mine.json) |
 | The Dark Mod | 50344 | [50344-the-dark-mod.json](./50344-the-dark-mod.json) |
 | The Dark Path to the Black Tower | 398065 | [398065-the-dark-path-to-the-black-tower.json](./398065-the-dark-path-to-the-black-tower.json) |
 | The Dark Phantom: Dawn of Darkness | 317496 | [317496-the-dark-phantom-dawn-of-darkness.json](./317496-the-dark-phantom-dawn-of-darkness.json) |
@@ -13854,6 +13856,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Element | 385288 | [385288-the-last-element.json](./385288-the-last-element.json) |
 | The Last Element: Looking For Tomorrow | 156818 | [156818-the-last-element-looking-for-tomorrow.json](./156818-the-last-element-looking-for-tomorrow.json) |
 | The Last Elf | 414786 | [414786-the-last-elf.json](./414786-the-last-elf.json) |
+| The Last Engineer on Earth | 434013 | [434013-the-last-engineer-on-earth.json](./434013-the-last-engineer-on-earth.json) |
 | The Last Enlightened | 428664 | [428664-the-last-enlightened.json](./428664-the-last-enlightened.json) |
 | The Last Errant | 396934 | [396934-the-last-errant.json](./396934-the-last-errant.json) |
 | The Last Escape | 235581 | [235581-the-last-escape.json](./235581-the-last-escape.json) |
@@ -22203,6 +22206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Worm Room | 139263 | [139263-the-worm-room.json](./139263-the-worm-room.json) |
 | The Worm's Memoirs | 324255 | [324255-the-worms-memoirs.json](./324255-the-worms-memoirs.json) |
 | The Wormaid | 149113 | [149113-the-wormaid.json](./149113-the-wormaid.json) |
+| The Wormchelor: A Dating Show for Worms | 434017 | [434017-the-wormchelor-a-dating-show-for-worms.json](./434017-the-wormchelor-a-dating-show-for-worms.json) |
 | The Worries of Santa Clauses | 324774 | [324774-the-worries-of-santa-clauses.json](./324774-the-worries-of-santa-clauses.json) |
 | The Worst Day Ever | 97191 | [97191-the-worst-day-ever.json](./97191-the-worst-day-ever.json) |
 | The Worst Game | 390555 | [390555-the-worst-game.json](./390555-the-worst-game.json) |
@@ -22534,6 +22538,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Theme Park | 283 | [283-theme-park.json](./283-theme-park.json) |
 | Theme Park Architect | 298659 | [298659-theme-park-architect.json](./298659-theme-park-architect.json) |
 | Theme Park Fun 3D! | 216077 | [216077-theme-park-fun-3d.json](./216077-theme-park-fun-3d.json) |
+| Theme Park Industries | 434042 | [434042-theme-park-industries.json](./434042-theme-park-industries.json) |
 | Theme Park Jam | 319302 | [319302-theme-park-jam.json](./319302-theme-park-jam.json) |
 | Theme Park Mystery | 71861 | [71861-theme-park-mystery.json](./71861-theme-park-mystery.json) |
 | Theme Park Roller Coaster | 43273 | [43273-theme-park-roller-coaster.json](./43273-theme-park-roller-coaster.json) |
@@ -34900,6 +34905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Traysia | 46259 | [46259-traysia.json](./46259-traysia.json) |
 | Trayveler | 179323 | [179323-trayveler.json](./179323-trayveler.json) |
 | TRAZ | 262525 | [262525-traz.json](./262525-traz.json) |
+| Trazo! | 434000 | [434000-trazo.json](./434000-trazo.json) |
 | Trazz | 173185 | [173185-trazz.json](./173185-trazz.json) |
 | TRE HUN: Unity-Chan x Action | 114602 | [114602-tre-hun-unity-chan-x-action.json](./114602-tre-hun-unity-chan-x-action.json) |
 | Treacherous Journeys | 176207 | [176207-treacherous-journeys.json](./176207-treacherous-journeys.json) |
@@ -36270,6 +36276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tropical Jurassic Discovery | 429659 | [429659-tropical-jurassic-discovery.json](./429659-tropical-jurassic-discovery.json) |
 | Tropical Lost Island | 394417 | [394417-tropical-lost-island.json](./394417-tropical-lost-island.json) |
 | Tropical Lost Island | 394420 | [394420-tropical-lost-island.json](./394420-tropical-lost-island.json) |
+| Tropical Madness | 434001 | [434001-tropical-madness.json](./434001-tropical-madness.json) |
 | Tropical Paradise: Town Island | 182013 | [182013-tropical-paradise-town-island.json](./182013-tropical-paradise-town-island.json) |
 | Tropical Resort Simulator | 310857 | [310857-tropical-resort-simulator.json](./310857-tropical-resort-simulator.json) |
 | Tropical Resort Story | 208026 | [208026-tropical-resort-story.json](./208026-tropical-resort-story.json) |
