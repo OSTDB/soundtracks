@@ -6771,6 +6771,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblins With Guns | 364039 | [364039-goblins-with-guns.json](./364039-goblins-with-guns.json) |
 | Goblins Wood | 344117 | [344117-goblins-wood.json](./344117-goblins-wood.json) |
 | Goblins! | 156742 | [156742-goblins.json](./156742-goblins.json) |
+| Goblins' Healer | 433921 | [433921-goblins-healer.json](./433921-goblins-healer.json) |
 | Goblintown: Really Hard Driving Game | 341290 | [341290-goblintown-really-hard-driving-game.json](./341290-goblintown-really-hard-driving-game.json) |
 | Goblita’s Delivery Service | 349264 | [349264-goblita-s-delivery-service.json](./349264-goblita-s-delivery-service.json) |
 | GoBlock's Impossible Medley | 28884 | [28884-goblocks-impossible-medley.json](./28884-goblocks-impossible-medley.json) |
