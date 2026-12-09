@@ -3594,7 +3594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Schoolhouse Rock!: America Rock | 230449 | [230449-schoolhouse-rock-america-rock.json](./230449-schoolhouse-rock-america-rock.json) |
 | Schoolhouse Rock!: Grammar Rock | 230450 | [230450-schoolhouse-rock-grammar-rock.json](./230450-schoolhouse-rock-grammar-rock.json) |
 | Schoolhouse Rock!: Math Rock | 142707 | [142707-schoolhouse-rock-math-rock.json](./142707-schoolhouse-rock-math-rock.json) |
-| Schooligans | 430760 | [430760-schooligans.json](./430760-schooligans.json) |
 | SchoolJump | 100539 | [100539-schooljump.json](./100539-schooljump.json) |
 | SchoolLife | 268240 | [268240-schoollife.json](./268240-schoollife.json) |
 | Schoolmare | 249381 | [249381-schoolmare.json](./249381-schoolmare.json) |
@@ -18127,7 +18126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowdreams -lost in winter- | 146324 | [146324-snowdreams-lost-in-winter.json](./146324-snowdreams-lost-in-winter.json) |
 | Snowdrift | 401698 | [401698-snowdrift.json](./401698-snowdrift.json) |
 | Snowdrop Escape | 170562 | [170562-snowdrop-escape.json](./170562-snowdrop-escape.json) |
-| Snowdrop Lane | 430798 | [430798-snowdrop-lane.json](./430798-snowdrop-lane.json) |
 | Snowdrop the Blade Master | 265629 | [265629-snowdrop-the-blade-master.json](./265629-snowdrop-the-blade-master.json) |
 | SnowDropRock | 249529 | [249529-snowdroprock.json](./249529-snowdroprock.json) |
 | Snowed In | 421605 | [421605-snowed-in.json](./421605-snowed-in.json) |
@@ -27164,7 +27162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squidy Journey | 235023 | [235023-squidy-journey.json](./235023-squidy-journey.json) |
 | Squiggle Drop | 234099 | [234099-squiggle-drop.json](./234099-squiggle-drop.json) |
 | Squiggle Football | 347943 | [347943-squiggle-football.json](./347943-squiggle-football.json) |
-| Squiggy Pop | 430828 | [430828-squiggy-pop.json](./430828-squiggy-pop.json) |
 | Squigley | 291724 | [291724-squigley.json](./291724-squigley.json) |
 | Squigs | 79750 | [79750-squigs.json](./79750-squigs.json) |
 | Squiigee | 260304 | [260304-squiigee.json](./260304-squiigee.json) |
@@ -39838,7 +39835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survivor in the Forest | 310166 | [310166-survivor-in-the-forest.json](./310166-survivor-in-the-forest.json) |
 | Survivor in the Forest 2 | 304935 | [304935-survivor-in-the-forest-2.json](./304935-survivor-in-the-forest-2.json) |
 | Survivor Island | 89419 | [89419-survivor-island.json](./89419-survivor-island.json) |
-| Survivor Joe Lost Island | 430870 | [430870-survivor-joe-lost-island.json](./430870-survivor-joe-lost-island.json) |
 | Survivor Jones | 157356 | [157356-survivor-jones.json](./157356-survivor-jones.json) |
 | Survivor Legends | 204015 | [204015-survivor-legends.json](./204015-survivor-legends.json) |
 | Survivor Legion | 396867 | [396867-survivor-legion.json](./396867-survivor-legion.json) |
@@ -40677,7 +40673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweetie Candy Maze: Red Cherry | 359517 | [359517-sweetie-candy-maze-red-cherry.json](./359517-sweetie-candy-maze-red-cherry.json) |
 | Sweetie Candy Maze: Violet Plum | 406218 | [406218-sweetie-candy-maze-violet-plum.json](./406218-sweetie-candy-maze-violet-plum.json) |
 | Sweetie Candy Maze: White Chocolate | 392855 | [392855-sweetie-candy-maze-white-chocolate.json](./392855-sweetie-candy-maze-white-chocolate.json) |
-| Sweetie's Motel | 430755 | [430755-sweeties-motel.json](./430755-sweeties-motel.json) |
 | Sweetlads' Werewolf | 164106 | [164106-sweetlads-werewolf.json](./164106-sweetlads-werewolf.json) |
 | Sweetland Slumber Party | 350082 | [350082-sweetland-slumber-party.json](./350082-sweetland-slumber-party.json) |
 | Sweetopia | 207023 | [207023-sweetopia.json](./207023-sweetopia.json) |
