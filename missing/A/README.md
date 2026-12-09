@@ -2671,7 +2671,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abyss | 265405 | [265405-abyss.json](./265405-abyss.json) |
 | Abyss | 377542 | [377542-abyss.json](./377542-abyss.json) |
 | Abyss | 414121 | [414121-abyss.json](./414121-abyss.json) |
-| Abyss | 430999 | [430999-abyss.json](./430999-abyss.json) |
 | Abyss and Dark: The King's Secret Pledge | 103146 | [103146-abyss-and-dark-the-kings-secret-pledge.json](./103146-abyss-and-dark-the-kings-secret-pledge.json) |
 | Abyss and Dungeon | 292164 | [292164-abyss-and-dungeon.json](./292164-abyss-and-dungeon.json) |
 | Abyss Attack | 107331 | [107331-abyss-attack.json](./107331-abyss-attack.json) |
@@ -6049,7 +6048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Agricola | 88316 | [88316-agricola.json](./88316-agricola.json) |
 | Agricola Revised Edition | 281851 | [281851-agricola-revised-edition.json](./281851-agricola-revised-edition.json) |
 | Agricola: All Creatures Big and Small | 24025 | [24025-agricola-all-creatures-big-and-small.json](./24025-agricola-all-creatures-big-and-small.json) |
-| Agricola: The King's Farmer | 431018 | [431018-agricola-the-kings-farmer.json](./431018-agricola-the-kings-farmer.json) |
 | Agricultural Simulator 2011 | 9537 | [9537-agricultural-simulator-2011.json](./9537-agricultural-simulator-2011.json) |
 | Agricultural Simulator 2011: Extended Edition | 28720 | [28720-agricultural-simulator-2011-extended-edition.json](./28720-agricultural-simulator-2011-extended-edition.json) |
 | Agricultural Simulator 2011: Gold Edition | 52374 | [52374-agricultural-simulator-2011-gold-edition.json](./52374-agricultural-simulator-2011-gold-edition.json) |
@@ -6326,7 +6324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aikatsu! | 177612 | [177612-aikatsu.json](./177612-aikatsu.json) |
 | Aikatsu! 365 Idol Days | 177559 | [177559-aikatsu-365-idol-days.json](./177559-aikatsu-365-idol-days.json) |
 | Aikatsu! Cinderella Lesson | 220359 | [220359-aikatsu-cinderella-lesson.json](./220359-aikatsu-cinderella-lesson.json) |
-| Aikatsu! Encore | 431080 | [431080-aikatsu-encore.json](./431080-aikatsu-encore.json) |
 | Aikatsu! Futari no My Princess | 222496 | [222496-aikatsu-futari-no-my-princess.json](./222496-aikatsu-futari-no-my-princess.json) |
 | Aikatsu! My No. 1 Stage | 165144 | [165144-aikatsu-my-no-1-stage.json](./165144-aikatsu-my-no-1-stage.json) |
 | Aikatsu! Photo on Stage!! | 58935 | [58935-aikatsu-photo-on-stage.json](./58935-aikatsu-photo-on-stage.json) |
@@ -8686,7 +8683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Eyes on Me | 423240 | [423240-all-eyes-on-me.json](./423240-all-eyes-on-me.json) |
 | All Eyes on Me | 424800 | [424800-all-eyes-on-me.json](./424800-all-eyes-on-me.json) |
 | All Fall Down | 34675 | [34675-all-fall-down.json](./34675-all-fall-down.json) |
-| All for a Night's Sleep | 430968 | [430968-all-for-a-nights-sleep.json](./430968-all-for-a-nights-sleep.json) |
 | All For Nought: Tic Tac Toe | 155662 | [155662-all-for-nought-tic-tac-toe.json](./155662-all-for-nought-tic-tac-toe.json) |
 | All For One | 111201 | [111201-all-for-one.json](./111201-all-for-one.json) |
 | All Fridges are Psychotic | 298608 | [298608-all-fridges-are-psychotic.json](./298608-all-fridges-are-psychotic.json) |
@@ -8852,7 +8848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All the Mods 9: No Frills | 291253 | [291253-all-the-mods-9-no-frills.json](./291253-all-the-mods-9-no-frills.json) |
 | All the Mons | 387071 | [387071-all-the-mons.json](./387071-all-the-mons.json) |
 | All The Places You'll Go (Women As Place) | 393497 | [393497-all-the-places-youll-go-women-as-place.json](./393497-all-the-places-youll-go-women-as-place.json) |
-| All the Presents! | 431048 | [431048-all-the-presents.json](./431048-all-the-presents.json) |
 | All the Promised Burn: An Yssaia Game | 430101 | [430101-all-the-promised-burn-an-yssaia-game.json](./430101-all-the-promised-burn-an-yssaia-game.json) |
 | All The Stars | 364866 | [364866-all-the-stars.json](./364866-all-the-stars.json) |
 | All the Way Down | 171978 | [171978-all-the-way-down.json](./171978-all-the-way-down.json) |
@@ -10370,7 +10365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amigo Pancho 2 | 331149 | [331149-amigo-pancho-2.json](./331149-amigo-pancho-2.json) |
 | Amigo Pancho 2: New York Party | 430682 | [430682-amigo-pancho-2-new-york-party.json](./430682-amigo-pancho-2-new-york-party.json) |
 | Amigo Pancho 3: Sheriff Sancho | 430683 | [430683-amigo-pancho-3-sheriff-sancho.json](./430683-amigo-pancho-3-sheriff-sancho.json) |
-| Amigo Pancho 5: Arctic & Peru | 430995 | [430995-amigo-pancho-5-arctic-and-peru.json](./430995-amigo-pancho-5-arctic-and-peru.json) |
 | Amigo VR | 28675 | [28675-amigo-vr.json](./28675-amigo-vr.json) |
 | Amigo: Kebab Simulator | 243141 | [243141-amigo-kebab-simulator.json](./243141-amigo-kebab-simulator.json) |
 | Amigo: The Broken Loop | 387789 | [387789-amigo-the-broken-loop.json](./387789-amigo-the-broken-loop.json) |
@@ -12227,7 +12221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anime Land | 91914 | [91914-anime-land.json](./91914-anime-land.json) |
 | Anime Love Chat Girls | 380394 | [380394-anime-love-chat-girls.json](./380394-anime-love-chat-girls.json) |
 | Anime Love Life | 301216 | [301216-anime-love-life.json](./301216-anime-love-life.json) |
-| Anime Love Story Games: Shadowtime | 431109 | [431109-anime-love-story-games-shadowtime.json](./431109-anime-love-story-games-shadowtime.json) |
 | Anime Manga Style Girl: Color By Number Pixel Art Coloring | 370758 | [370758-anime-manga-style-girl-color-by-number-pixel-art-coloring.json](./370758-anime-manga-style-girl-color-by-number-pixel-art-coloring.json) |
 | Anime Master | 433122 | [433122-anime-master.json](./433122-anime-master.json) |
 | Anime Match | 157816 | [157816-anime-match.json](./157816-anime-match.json) |
@@ -13367,7 +13360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ao Zora to Nakama Tachi: Yume no Bouken | 49492 | [49492-ao-zora-to-nakama-tachi-yume-no-bouken.json](./49492-ao-zora-to-nakama-tachi-yume-no-bouken.json) |
 | Ao Zora to Nakama Tachi: Yume no Bouken Plus | 44842 | [44842-ao-zora-to-nakama-tachi-yume-no-bouken-plus.json](./44842-ao-zora-to-nakama-tachi-yume-no-bouken-plus.json) |
 | Ao-Don DS: Hanabi no Goku & Hanabi no Takumi | 269649 | [269649-ao-don-ds-hanabi-no-goku-and-hanabi-no-takumi.json](./269649-ao-don-ds-hanabi-no-goku-and-hanabi-no-takumi.json) |
-| AO-Hell | 430940 | [430940-ao-hell.json](./430940-ao-hell.json) |
 | AO: Containment Breach | 297379 | [297379-ao-containment-breach.json](./297379-ao-containment-breach.json) |
 | AO3dle | 369853 | [369853-ao3dle.json](./369853-ao3dle.json) |
 | AO3dle | 372439 | [372439-ao3dle.json](./372439-ao3dle.json) |
@@ -14198,7 +14190,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquarium Designer: Amazonia | 253600 | [253600-aquarium-designer-amazonia.json](./253600-aquarium-designer-amazonia.json) |
 | Aquarium Designer: Japan | 238551 | [238551-aquarium-designer-japan.json](./238551-aquarium-designer-japan.json) |
 | Aquarium Designer: Sea Life | 199595 | [199595-aquarium-designer-sea-life.json](./199595-aquarium-designer-sea-life.json) |
-| Aquarium Empire | 430914 | [430914-aquarium-empire.json](./430914-aquarium-empire.json) |
 | Aquarium HD | 92030 | [92030-aquarium-hd.json](./92030-aquarium-hd.json) |
 | Aquarium in Cafe | 301743 | [301743-aquarium-in-cafe.json](./301743-aquarium-in-cafe.json) |
 | Aquarium Island: Underwater Kingdom | 99207 | [99207-aquarium-island-underwater-kingdom.json](./99207-aquarium-island-underwater-kingdom.json) |
@@ -16278,7 +16269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arkem | 244684 | [244684-arkem.json](./244684-arkem.json) |
 | Arken | 177337 | [177337-arken.json](./177337-arken.json) |
 | Arken Age | 277628 | [277628-arken-age.json](./277628-arken-age.json) |
-| Arkenrift | 431166 | [431166-arkenrift.json](./431166-arkenrift.json) |
 | Arker: The Legend of Ohm | 164864 | [164864-arker-the-legend-of-ohm.json](./164864-arker-the-legend-of-ohm.json) |
 | Arkero VR | 228202 | [228202-arkero-vr.json](./228202-arkero-vr.json) |
 | Arkfront | 182204 | [182204-arkfront.json](./182204-arkfront.json) |
@@ -16316,7 +16306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arknights: Endfield - Update 1.4: Homecoming | 410274 | [410274-arknights-endfield-update-1-4-homecoming.json](./410274-arknights-endfield-update-1-4-homecoming.json) |
 | Arknights: Endfield - Update 1.5: Dreamscape of Wind and Snow | 415939 | [415939-arknights-endfield-update-1-5-dreamscape-of-wind-and-snow.json](./415939-arknights-endfield-update-1-5-dreamscape-of-wind-and-snow.json) |
 | Arknights: Endfield - Update 1.6: Sanctuary of Ink | 423775 | [423775-arknights-endfield-update-1-6-sanctuary-of-ink.json](./423775-arknights-endfield-update-1-6-sanctuary-of-ink.json) |
-| Arknights: Endfield - Update 1.7: Meeting You in the World o’Shrooms | 430920 | [430920-arknights-endfield-update-1-7-meeting-you-in-the-world-o-shrooms.json](./430920-arknights-endfield-update-1-7-meeting-you-in-the-world-o-shrooms.json) |
 | Arknights: Release | 253344 | [253344-arknights-release.json](./253344-arknights-release.json) |
 | Arko | 143972 | [143972-arko.json](./143972-arko.json) |
 | Arkona | 398632 | [398632-arkona.json](./398632-arkona.json) |
@@ -17036,7 +17025,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Art Reborn: Painting Connoisseur | 268061 | [268061-art-reborn-painting-connoisseur.json](./268061-art-reborn-painting-connoisseur.json) |
 | Art School Pocket | 203214 | [203214-art-school-pocket.json](./203214-art-school-pocket.json) |
 | Art Shop Simulator | 308593 | [308593-art-shop-simulator.json](./308593-art-shop-simulator.json) |
-| Art Shop: Tidy Up! | 430946 | [430946-art-shop-tidy-up.json](./430946-art-shop-tidy-up.json) |
 | Art Spotting Co-op | 330501 | [330501-art-spotting-co-op.json](./330501-art-spotting-co-op.json) |
 | Art Sqool | 110421 | [110421-art-sqool.json](./110421-art-sqool.json) |
 | Art Sqool: Deluxe Edition | 220935 | [220935-art-sqool-deluxe-edition.json](./220935-art-sqool-deluxe-edition.json) |
