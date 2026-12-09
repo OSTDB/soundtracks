@@ -78,7 +78,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | V.A Proxy | 207718 | [207718-v-a-proxy.json](./207718-v-a-proxy.json) |
 | V.A.U.L.T Protocol | 402873 | [402873-v-a-u-l-t-protocol.json](./402873-v-a-u-l-t-protocol.json) |
 | V.D.O | 201774 | [201774-v-d-o.json](./201774-v-d-o.json) |
-| V.E.T.O.R: A Ruptura | 431247 | [431247-v-e-t-o-r-a-ruptura.json](./431247-v-e-t-o-r-a-ruptura.json) |
 | V.G. Re-birth | 180273 | [180273-v-g-re-birth.json](./180273-v-g-re-birth.json) |
 | V.G.: Variable Geo | 98254 | [98254-v-g-variable-geo.json](./98254-v-g-variable-geo.json) |
 | V.H.S : Video.Horror.Story | 133042 | [133042-v-h-s-video-horror-story.json](./133042-v-h-s-video-horror-story.json) |
@@ -436,7 +435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valkalim | 192983 | [192983-valkalim.json](./192983-valkalim.json) |
 | Valkeala Birds | 338577 | [338577-valkeala-birds.json](./338577-valkeala-birds.json) |
 | Valkeala Climb Race | 394075 | [394075-valkeala-climb-race.json](./394075-valkeala-climb-race.json) |
-| Valken | 431401 | [431401-valken.json](./431401-valken.json) |
 | Valkie 64 | 224788 | [224788-valkie-64.json](./224788-valkie-64.json) |
 | Valkkryes: Ashes of War | 221230 | [221230-valkkryes-ashes-of-war.json](./221230-valkkryes-ashes-of-war.json) |
 | Valkyr | 47152 | [47152-valkyr.json](./47152-valkyr.json) |
@@ -2267,7 +2265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victory Wings: Zero Pilot Series | 59351 | [59351-victory-wings-zero-pilot-series.json](./59351-victory-wings-zero-pilot-series.json) |
 | Victory Zone: Real Pachinko Simulator | 255086 | [255086-victory-zone-real-pachinko-simulator.json](./255086-victory-zone-real-pachinko-simulator.json) |
 | Victory: The Age of Racing | 16850 | [16850-victory-the-age-of-racing.json](./16850-victory-the-age-of-racing.json) |
-| Victris Arena | 431231 | [431231-victris-arena.json](./431231-victris-arena.json) |
 | Vid Grid | 71297 | [71297-vid-grid.json](./71297-vid-grid.json) |
 | Vida | 327710 | [327710-vida.json](./327710-vida.json) |
 | Vida | 332783 | [332783-vida.json](./332783-vida.json) |
@@ -4199,7 +4196,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vorzain | 413494 | [413494-vorzain.json](./413494-vorzain.json) |
 | Vos en Haas: Het ij van uil | 78645 | [78645-vos-en-haas-het-ij-van-uil.json](./78645-vos-en-haas-het-ij-van-uil.json) |
 | Vos en Haas: Het plan van Haas | 98923 | [98923-vos-en-haas-het-plan-van-haas.json](./98923-vos-en-haas-het-plan-van-haas.json) |
-| VOS: First Faiths | 431261 | [431261-vos-first-faiths.json](./431261-vos-first-faiths.json) |
 | Vosaria | 103779 | [103779-vosaria.json](./103779-vosaria.json) |
 | Vosaria: Lair of the Forgotten | 118576 | [118576-vosaria-lair-of-the-forgotten.json](./118576-vosaria-lair-of-the-forgotten.json) |
 | Vospetka Simulator | 392549 | [392549-vospetka-simulator.json](./392549-vospetka-simulator.json) |
