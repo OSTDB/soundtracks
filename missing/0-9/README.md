@@ -347,13 +347,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 AM Moscow Time | 304848 | [304848-1-am-moscow-time.json](./304848-1-am-moscow-time.json) |
 | 1 Bad Wad | 259374 | [259374-1-bad-wad.json](./259374-1-bad-wad.json) |
 | 1 Ball 1 Cup | 59435 | [59435-1-ball-1-cup.json](./59435-1-ball-1-cup.json) |
-| 1 Bird 1 Color 1 Target | 431364 | [431364-1-bird-1-color-1-target.json](./431364-1-bird-1-color-1-target.json) |
 | 1 Bit Chaos | 412734 | [412734-1-bit-chaos.json](./412734-1-bit-chaos.json) |
 | 1 Bit Survivor | 233992 | [233992-1-bit-survivor.json](./233992-1-bit-survivor.json) |
 | 1 Bit, 2 Bit, 3 Bit, Four. | 178703 | [178703-1-bit-2-bit-3-bit-four.json](./178703-1-bit-2-bit-3-bit-four.json) |
 | 1 Button 2 Language | 401606 | [401606-1-button-2-language.json](./401606-1-button-2-language.json) |
 | 1 CatLine | 391649 | [391649-1-catline.json](./391649-1-catline.json) |
-| 1 Click 1 Line 1 Pop | 431363 | [431363-1-click-1-line-1-pop.json](./431363-1-click-1-line-1-pop.json) |
 | 1 Date Danger | 255815 | [255815-1-date-danger.json](./255815-1-date-danger.json) |
 | 1 Day | 424544 | [424544-1-day.json](./424544-1-day.json) |
 | 1 Day a Mosquito | 308198 | [308198-1-day-a-mosquito.json](./308198-1-day-a-mosquito.json) |
@@ -503,7 +501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 Little Robots | 76621 | [76621-10-little-robots.json](./76621-10-little-robots.json) |
 | 10 Miles to Safety | 122809 | [122809-10-miles-to-safety.json](./122809-10-miles-to-safety.json) |
 | 10 Million Bounces | 424711 | [424711-10-million-bounces.json](./424711-10-million-bounces.json) |
-| 10 Million Cubes | 431288 | [431288-10-million-cubes.json](./431288-10-million-cubes.json) |
 | 10 Million Pixels | 413109 | [413109-10-million-pixels.json](./413109-10-million-pixels.json) |
 | 10 Minute Massacre | 316985 | [316985-10-minute-massacre.json](./316985-10-minute-massacre.json) |
 | 10 Minute Solution | 6464 | [6464-10-minute-solution.json](./6464-10-minute-solution.json) |
@@ -630,7 +627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Cats Lost in Japan Find & Color | 351511 | [351511-100-cats-lost-in-japan-find-and-color.json](./351511-100-cats-lost-in-japan-find-and-color.json) |
 | 100 Cats Lost In Japan: Extra Content | 376889 | [376889-100-cats-lost-in-japan-extra-content.json](./376889-100-cats-lost-in-japan-extra-content.json) |
 | 100 Cats Lost in Modern Art Mayhem | 359029 | [359029-100-cats-lost-in-modern-art-mayhem.json](./359029-100-cats-lost-in-modern-art-mayhem.json) |
-| 100 Cats Lost in Norway | 431188 | [431188-100-cats-lost-in-norway.json](./431188-100-cats-lost-in-norway.json) |
 | 100 Cats Lost in Picasso’s Cubic World | 359026 | [359026-100-cats-lost-in-picasso-s-cubic-world.json](./359026-100-cats-lost-in-picasso-s-cubic-world.json) |
 | 100 Cats Lost in Poland Find & Color | 352495 | [352495-100-cats-lost-in-poland-find-and-color.json](./352495-100-cats-lost-in-poland-find-and-color.json) |
 | 100 Cats Lost In Poland: Extra Content | 359562 | [359562-100-cats-lost-in-poland-extra-content.json](./359562-100-cats-lost-in-poland-extra-content.json) |
@@ -1137,7 +1133,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in Bangkok | 407530 | [407530-101-dogs-hidden-in-bangkok.json](./407530-101-dogs-hidden-in-bangkok.json) |
 | 101 Dogs Hidden in Berlin | 372339 | [372339-101-dogs-hidden-in-berlin.json](./372339-101-dogs-hidden-in-berlin.json) |
 | 101 Dogs Hidden in Brazil | 379070 | [379070-101-dogs-hidden-in-brazil.json](./379070-101-dogs-hidden-in-brazil.json) |
-| 101 Dogs Hidden in Hong Kong | 431403 | [431403-101-dogs-hidden-in-hong-kong.json](./431403-101-dogs-hidden-in-hong-kong.json) |
 | 101 Dogs Hidden in India | 376896 | [376896-101-dogs-hidden-in-india.json](./376896-101-dogs-hidden-in-india.json) |
 | 101 Dogs Hidden in Ireland | 376895 | [376895-101-dogs-hidden-in-ireland.json](./376895-101-dogs-hidden-in-ireland.json) |
 | 101 Dogs Hidden in Istanbul | 401547 | [401547-101-dogs-hidden-in-istanbul.json](./401547-101-dogs-hidden-in-istanbul.json) |
@@ -1227,7 +1222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10Six Online | 94316 | [94316-10six-online.json](./94316-10six-online.json) |
 | 10th Corpse | 172960 | [172960-10th-corpse.json](./172960-10th-corpse.json) |
 | 10th Frame | 2373 | [2373-10th-frame.json](./2373-10th-frame.json) |
-| 10x10 Pirates | 431362 | [431362-10x10-pirates.json](./431362-10x10-pirates.json) |
 | 10x1024 | 276898 | [276898-10x1024.json](./276898-10x1024.json) |
 | 11 Card Games | 268072 | [268072-11-card-games.json](./268072-11-card-games.json) |
 | 11 Doors: Escape From Prison | 358066 | [358066-11-doors-escape-from-prison.json](./358066-11-doors-escape-from-prison.json) |
@@ -3466,7 +3460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 50 Cent: Blood on the Sand | 5472 | [5472-50-cent-blood-on-the-sand.json](./5472-50-cent-blood-on-the-sand.json) |
 | 50 Cent: Bulletproof | 4011 | [4011-50-cent-bulletproof.json](./4011-50-cent-bulletproof.json) |
 | 50 Cent: Bulletproof - G-Unit Edition | 23122 | [23122-50-cent-bulletproof-g-unit-edition.json](./23122-50-cent-bulletproof-g-unit-edition.json) |
-| 50 Cent: Bulletproof Recomp | 431311 | [431311-50-cent-bulletproof-recomp.json](./431311-50-cent-bulletproof-recomp.json) |
 | 50 Cents Please | 367504 | [367504-50-cents-please.json](./367504-50-cents-please.json) |
 | 50 Classic Games | 48034 | [48034-50-classic-games.json](./48034-50-classic-games.json) |
 | 50 Classic Games 3D | 44027 | [44027-50-classic-games-3d.json](./44027-50-classic-games-3d.json) |
@@ -3981,7 +3974,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 88 Heroes: 98 Heroes Edition | 74315 | [74315-88-heroes-98-heroes-edition.json](./74315-88-heroes-98-heroes-edition.json) |
 | 88 Nights in the Forest | 377400 | [377400-88-nights-in-the-forest.json](./377400-88-nights-in-the-forest.json) |
 | 8874 | 216774 | [216774-8874.json](./216774-8874.json) |
-| 888Pool | 431214 | [431214-888pool.json](./431214-888pool.json) |
 | 89 | 215457 | [215457-89.json](./215457-89.json) |
 | 89: La Revolution Francaise | 14767 | [14767-89-la-revolution-francaise.json](./14767-89-la-revolution-francaise.json) |
 | 890B | 178792 | [178792-890b.json](./178792-890b.json) |
