@@ -1257,6 +1257,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Camp Wars | 186668 | [186668-camp-wars.json](./186668-camp-wars.json) |
 | Camp Whittlewood | 420737 | [420737-camp-whittlewood.json](./420737-camp-whittlewood.json) |
 | Camp Wombo | 351010 | [351010-camp-wombo.json](./351010-camp-wombo.json) |
+| Camp: 92 | 434050 | [434050-camp-92.json](./434050-camp-92.json) |
 | Campaign | 14371 | [14371-campaign.json](./14371-campaign.json) |
 | Campaign | 246322 | [246322-campaign.json](./246322-campaign.json) |
 | Campaign '84 | 40878 | [40878-campaign-84.json](./40878-campaign-84.json) |
@@ -5425,6 +5426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cats Game | 258079 | [258079-cats-game.json](./258079-cats-game.json) |
 | Cats Games + Say Cheese! + Soko Games | 335105 | [335105-cats-games-say-cheese-soko-games.json](./335105-cats-games-say-cheese-soko-games.json) |
 | Cats Go! | 360150 | [360150-cats-go.json](./360150-cats-go.json) |
+| Cats Here | 434037 | [434037-cats-here.json](./434037-cats-here.json) |
 | Cats Hidden Around the World | 246028 | [246028-cats-hidden-around-the-world.json](./246028-cats-hidden-around-the-world.json) |
 | Cats Hidden Around the World 2 | 306340 | [306340-cats-hidden-around-the-world-2.json](./306340-cats-hidden-around-the-world-2.json) |
 | Cats Hidden in Advent Calendar | 386489 | [386489-cats-hidden-in-advent-calendar.json](./386489-cats-hidden-in-advent-calendar.json) |
@@ -7369,6 +7371,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chastity Catastrophe | 192588 | [192588-chastity-catastrophe.json](./192588-chastity-catastrophe.json) |
 | Chat Arena | 115424 | [115424-chat-arena.json](./115424-chat-arena.json) |
 | Chat Champions | 336249 | [336249-chat-champions.json](./336249-chat-champions.json) |
+| Chat Dungeon | 433995 | [433995-chat-dungeon.json](./433995-chat-dungeon.json) |
 | Chat Guess Games | 280857 | [280857-chat-guess-games.json](./280857-chat-guess-games.json) |
 | Chat is Real | 329453 | [329453-chat-is-real.json](./329453-chat-is-real.json) |
 | Chat Millions: Stream Quiz Game | 171152 | [171152-chat-millions-stream-quiz-game.json](./171152-chat-millions-stream-quiz-game.json) |
@@ -9547,6 +9550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Yarn 3: Collector's Edition | 337271 | [337271-christmas-yarn-3-collectors-edition.json](./337271-christmas-yarn-3-collectors-edition.json) |
 | Christmas: Dark Side | 286006 | [286006-christmas-dark-side.json](./286006-christmas-dark-side.json) |
 | Christmasdius | 63887 | [63887-christmasdius.json](./63887-christmasdius.json) |
+| Christmasing Around | 434020 | [434020-christmasing-around.json](./434020-christmasing-around.json) |
 | Christmasjong | 243578 | [243578-christmasjong.json](./243578-christmasjong.json) |
 | Christmastry | 55620 | [55620-christmastry.json](./55620-christmastry.json) |
 | Christmastry 2 | 56682 | [56682-christmastry-2.json](./56682-christmastry-2.json) |
@@ -18453,6 +18457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Village | 271653 | [271653-cozy-village.json](./271653-cozy-village.json) |
 | Cozy Wandering in Scarlet and Amber | 145276 | [145276-cozy-wandering-in-scarlet-and-amber.json](./145276-cozy-wandering-in-scarlet-and-amber.json) |
 | Cozy Winter | 343724 | [343724-cozy-winter.json](./343724-cozy-winter.json) |
+| Cozy Winter Café | 434007 | [434007-cozy-winter-cafe.json](./434007-cozy-winter-cafe.json) |
 | Cozy Witch Store | 429787 | [429787-cozy-witch-store.json](./429787-cozy-witch-store.json) |
 | Cozy Woods | 342367 | [342367-cozy-woods.json](./342367-cozy-woods.json) |
 | CozyCat Simulator | 293133 | [293133-cozycat-simulator.json](./293133-cozycat-simulator.json) |
