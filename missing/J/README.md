@@ -368,7 +368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jade's Ascension | 120741 | [120741-jades-ascension.json](./120741-jades-ascension.json) |
 | Jade's Dungeon Descent | 103758 | [103758-jades-dungeon-descent.json](./103758-jades-dungeon-descent.json) |
 | Jade's Journey 2 | 29166 | [29166-jades-journey-2.json](./29166-jades-journey-2.json) |
-| Jadecairn | 430795 | [430795-jadecairn.json](./430795-jadecairn.json) |
 | Jaded | 197962 | [197962-jaded.json](./197962-jaded.json) |
 | Jaded | 280912 | [280912-jaded.json](./280912-jaded.json) |
 | Jaded Journey | 180109 | [180109-jaded-journey.json](./180109-jaded-journey.json) |
@@ -3108,7 +3107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey From Darkness: Strider Returns | 46334 | [46334-journey-from-darkness-strider-returns.json](./46334-journey-from-darkness-strider-returns.json) |
 | Journey From Darkness: Strider Returns | 72621 | [72621-journey-from-darkness-strider-returns.json](./72621-journey-from-darkness-strider-returns.json) |
 | Journey Home | 229528 | [229528-journey-home.json](./229528-journey-home.json) |
-| Journey II Eternity | 430899 | [430899-journey-ii-eternity.json](./430899-journey-ii-eternity.json) |
 | Journey Into Darkness | 243122 | [243122-journey-into-darkness.json](./243122-journey-into-darkness.json) |
 | Journey into the Brain | 370726 | [370726-journey-into-the-brain.json](./370726-journey-into-the-brain.json) |
 | Journey North | 335377 | [335377-journey-north.json](./335377-journey-north.json) |
