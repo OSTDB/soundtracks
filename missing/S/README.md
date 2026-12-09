@@ -17188,7 +17188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnackHunter | 193047 | [193047-snackhunter.json](./193047-snackhunter.json) |
 | Snackjack | 54378 | [54378-snackjack.json](./54378-snackjack.json) |
 | Snacko | 130618 | [130618-snacko.json](./130618-snacko.json) |
-| Snackpaws | 431426 | [431426-snackpaws.json](./431426-snackpaws.json) |
 | Snackrifice | 418096 | [418096-snackrifice.json](./418096-snackrifice.json) |
 | Snackroach | 257251 | [257251-snackroach.json](./257251-snackroach.json) |
 | Snacks 'n Jaxson | 39410 | [39410-snacks-n-jaxson.json](./39410-snacks-n-jaxson.json) |
