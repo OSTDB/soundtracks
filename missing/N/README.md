@@ -849,7 +849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naruto: Ultimate Ninja Storm+ | 398845 | [398845-naruto-ultimate-ninja-storm.json](./398845-naruto-ultimate-ninja-storm.json) |
 | Naruto: Uzumaki Chronicles | 20602 | [20602-naruto-uzumaki-chronicles.json](./20602-naruto-uzumaki-chronicles.json) |
 | Naruto: Uzumaki Chronicles 2 | 21231 | [21231-naruto-uzumaki-chronicles-2.json](./21231-naruto-uzumaki-chronicles-2.json) |
-| Narutodle | 431058 | [431058-narutodle.json](./431058-narutodle.json) |
 | Narvas | 164895 | [164895-narvas.json](./164895-narvas.json) |
 | Narwhal Heist | 116164 | [116164-narwhal-heist.json](./116164-narwhal-heist.json) |
 | Narwhale.io | 97743 | [97743-narwhale-io.json](./97743-narwhale-io.json) |
@@ -3023,7 +3022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoTokyo | 19676 | [19676-neotokyo.json](./19676-neotokyo.json) |
 | NeoTrap | 184112 | [184112-neotrap.json](./184112-neotrap.json) |
 | Neotrie VR | 112706 | [112706-neotrie-vr.json](./112706-neotrie-vr.json) |
-| Neotris | 431148 | [431148-neotris.json](./431148-neotris.json) |
 | Neotrogla | 246692 | [246692-neotrogla.json](./246692-neotrogla.json) |
 | Neoverse | 113750 | [113750-neoverse.json](./113750-neoverse.json) |
 | Neoverse Trinity Edition | 144451 | [144451-neoverse-trinity-edition.json](./144451-neoverse-trinity-edition.json) |
@@ -5051,7 +5049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Walker | 256316 | [256316-night-walker.json](./256316-night-walker.json) |
 | Night Walker: Mayonaka no Tantei | 111999 | [111999-night-walker-mayonaka-no-tantei.json](./111999-night-walker-mayonaka-no-tantei.json) |
 | Night Wanderings | 150923 | [150923-night-wanderings.json](./150923-night-wanderings.json) |
-| Night Wash: GE-418-NK | 431057 | [431057-night-wash-ge-418-nk.json](./431057-night-wash-ge-418-nk.json) |
 | Night Watch | 20540 | [20540-night-watch.json](./20540-night-watch.json) |
 | Night Watch | 231811 | [231811-night-watch.json](./231811-night-watch.json) |
 | Night Watch | 418613 | [418613-night-watch.json](./418613-night-watch.json) |
@@ -6420,7 +6417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Niverium | 426850 | [426850-niverium.json](./426850-niverium.json) |
 | Nivoz Running Canned | 244249 | [244249-nivoz-running-canned.json](./244249-nivoz-running-canned.json) |
 | Niwa: Japanese Garden Simulator | 275420 | [275420-niwa-japanese-garden-simulator.json](./275420-niwa-japanese-garden-simulator.json) |
-| Niwairo | 431134 | [431134-niwairo.json](./431134-niwairo.json) |
 | Niwatori ni Natta Ore: Kodoku na Majou to no Itsuka-kan | 258101 | [258101-niwatori-ni-natta-ore-kodoku-na-majou-to-no-itsuka-kan.json](./258101-niwatori-ni-natta-ore-kodoku-na-majou-to-no-itsuka-kan.json) |
 | Nix Umbra | 158504 | [158504-nix-umbra.json](./158504-nix-umbra.json) |
 | Nix: Ashes of the Phoenix | 242601 | [242601-nix-ashes-of-the-phoenix.json](./242601-nix-ashes-of-the-phoenix.json) |
