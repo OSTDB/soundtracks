@@ -1501,6 +1501,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hand Cannon: Janky Reality | 192990 | [192990-hand-cannon-janky-reality.json](./192990-hand-cannon-janky-reality.json) |
 | Hand Cooking Simulator: Multi-Chef | 326403 | [326403-hand-cooking-simulator-multi-chef.json](./326403-hand-cooking-simulator-multi-chef.json) |
 | Hand Craft Prime | 97211 | [97211-hand-craft-prime.json](./97211-hand-craft-prime.json) |
+| Hand Cricket World Tour | 434032 | [434032-hand-cricket-world-tour.json](./434032-hand-cricket-world-tour.json) |
 | Hand Doctor For Kids | 106926 | [106926-hand-doctor-for-kids.json](./106926-hand-doctor-for-kids.json) |
 | Hand Eye Cubination | 30573 | [30573-hand-eye-cubination.json](./30573-hand-eye-cubination.json) |
 | Hand Held Boggle | 239337 | [239337-hand-held-boggle.json](./239337-hand-held-boggle.json) |
@@ -5016,6 +5017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helldivers 2: Into the Unjust | 365642 | [365642-helldivers-2-into-the-unjust.json](./365642-helldivers-2-into-the-unjust.json) |
 | Helldivers 2: Omens of Tyranny | 325601 | [325601-helldivers-2-omens-of-tyranny.json](./325601-helldivers-2-omens-of-tyranny.json) |
 | Helldivers 2: TR-117 Alpha Commander Armor Set | 325558 | [325558-helldivers-2-tr-117-alpha-commander-armor-set.json](./325558-helldivers-2-tr-117-alpha-commander-armor-set.json) |
+| Helldivers 2: Wings of Annihilation | 433997 | [433997-helldivers-2-wings-of-annihilation.json](./433997-helldivers-2-wings-of-annihilation.json) |
 | Helldivers II: Super Citizen Edition | 267925 | [267925-helldivers-ii-super-citizen-edition.json](./267925-helldivers-ii-super-citizen-edition.json) |
 | Helldivers: A New Hell | 267932 | [267932-helldivers-a-new-hell.json](./267932-helldivers-a-new-hell.json) |
 | Helldivers: Commando Pack | 167658 | [167658-helldivers-commando-pack.json](./167658-helldivers-commando-pack.json) |
