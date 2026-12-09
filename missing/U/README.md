@@ -3008,7 +3008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UNO: Legacy Edition | 315848 | [315848-uno-legacy-edition.json](./315848-uno-legacy-edition.json) |
 | Uno: Party! Mania | 323831 | [323831-uno-party-mania.json](./323831-uno-party-mania.json) |
 | Uno: Rayman Theme DLC | 151939 | [151939-uno-rayman-theme-dlc.json](./151939-uno-rayman-theme-dlc.json) |
-| Uno: Show 'Em No Mercy | 431069 | [431069-uno-show-em-no-mercy.json](./431069-uno-show-em-no-mercy.json) |
 | Uno: Small World | 61393 | [61393-uno-small-world.json](./61393-uno-small-world.json) |
 | Uno: The Call of Yara | 176112 | [176112-uno-the-call-of-yara.json](./176112-uno-the-call-of-yara.json) |
 | UNO: Ultimate Edition | 143286 | [143286-uno-ultimate-edition.json](./143286-uno-ultimate-edition.json) |
