@@ -12178,6 +12178,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Haunted: Hells Reach - The Fog | 197620 | [197620-the-haunted-hells-reach-the-fog.json](./197620-the-haunted-hells-reach-the-fog.json) |
 | The Haunted: Hells Reach - The Island | 193226 | [193226-the-haunted-hells-reach-the-island.json](./193226-the-haunted-hells-reach-the-island.json) |
 | The Haunting | 133000 | [133000-the-haunting.json](./133000-the-haunting.json) |
+| The Haunting at Fox Hollow | 433834 | [433834-the-haunting-at-fox-hollow.json](./433834-the-haunting-at-fox-hollow.json) |
 | The Haunting Eyes | 328696 | [328696-the-haunting-eyes.json](./328696-the-haunting-eyes.json) |
 | The Haunting of Billy | 33471 | [33471-the-haunting-of-billy.json](./33471-the-haunting-of-billy.json) |
 | The Haunting of Braidwood Manor | 313813 | [313813-the-haunting-of-braidwood-manor.json](./313813-the-haunting-of-braidwood-manor.json) |
@@ -12734,6 +12735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Idolmaster: Shiny Colors - Itsuka Kaze ga Yamu Sono Hi made | 415460 | [415460-the-idolmaster-shiny-colors-itsuka-kaze-ga-yamu-sono-hi-made.json](./415460-the-idolmaster-shiny-colors-itsuka-kaze-ga-yamu-sono-hi-made.json) |
 | The Idolmaster: Shiny Colors - Moshimo, L'Antica ja Nakattara | 420792 | [420792-the-idolmaster-shiny-colors-moshimo-lantica-ja-nakattara.json](./420792-the-idolmaster-shiny-colors-moshimo-lantica-ja-nakattara.json) |
 | The Idolmaster: Shiny Colors - Onaji de Chigau Yane no Shita | 413442 | [413442-the-idolmaster-shiny-colors-onaji-de-chigau-yane-no-shita.json](./413442-the-idolmaster-shiny-colors-onaji-de-chigau-yane-no-shita.json) |
+| The Idolmaster: Shiny Colors - Samuzora Poka-poka Sanpo Tabi | 433806 | [433806-the-idolmaster-shiny-colors-samuzora-poka-poka-sanpo-tabi.json](./433806-the-idolmaster-shiny-colors-samuzora-poka-poka-sanpo-tabi.json) |
 | The Idolmaster: Shiny Colors - Song for Prism | 248115 | [248115-the-idolmaster-shiny-colors-song-for-prism.json](./248115-the-idolmaster-shiny-colors-song-for-prism.json) |
 | The Idolmaster: Shiny Colors - Song for Prism: Amiawai | 429228 | [429228-the-idolmaster-shiny-colors-song-for-prism-amiawai.json](./429228-the-idolmaster-shiny-colors-song-for-prism-amiawai.json) |
 | The Idolmaster: Shiny Colors - Song for Prism: Honjitsu Haishin! Illumine Renaigaku Josetsu | 413515 | [413515-the-idolmaster-shiny-colors-song-for-prism-honjitsu-haishin-illumine-renaigaku-josetsu.json](./413515-the-idolmaster-shiny-colors-song-for-prism-honjitsu-haishin-illumine-renaigaku-josetsu.json) |
@@ -14189,6 +14191,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The last strategist | 74641 | [74641-the-last-strategist.json](./74641-the-last-strategist.json) |
 | The Last Summer | 367078 | [367078-the-last-summer.json](./367078-the-last-summer.json) |
 | The Last Summer | 400590 | [400590-the-last-summer.json](./400590-the-last-summer.json) |
+| The Last Summons | 433804 | [433804-the-last-summons.json](./433804-the-last-summons.json) |
 | The Last Sunshine | 131232 | [131232-the-last-sunshine.json](./131232-the-last-sunshine.json) |
 | The Last Sunshine | 34760 | [34760-the-last-sunshine.json](./34760-the-last-sunshine.json) |
 | The Last Sunshine: Rekindled | 150612 | [150612-the-last-sunshine-rekindled.json](./150612-the-last-sunshine-rekindled.json) |
@@ -26753,6 +26756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TimelineTown | 401746 | [401746-timelinetown.json](./401746-timelinetown.json) |
 | TimeLock VR 2 | 192769 | [192769-timelock-vr-2.json](./192769-timelock-vr-2.json) |
 | Timeloop | 308398 | [308398-timeloop.json](./308398-timeloop.json) |
+| Timeloop Titans | 433795 | [433795-timeloop-titans.json](./433795-timeloop-titans.json) |
 | Timeloop: Sink Again Beach | 224662 | [224662-timeloop-sink-again-beach.json](./224662-timeloop-sink-again-beach.json) |
 | Timelord | 78615 | [78615-timelord.json](./78615-timelord.json) |
 | TimeLost | 215726 | [215726-timelost.json](./215726-timelost.json) |
@@ -27163,6 +27167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Little Farm | 304332 | [304332-tiny-little-farm.json](./304332-tiny-little-farm.json) |
 | TIny Little Farm Plus Milk Seller | 328473 | [328473-tiny-little-farm-plus-milk-seller.json](./328473-tiny-little-farm-plus-milk-seller.json) |
 | Tiny Lives | 427165 | [427165-tiny-lives.json](./427165-tiny-lives.json) |
+| Tiny Logic | 433812 | [433812-tiny-logic.json](./433812-tiny-logic.json) |
 | Tiny Love | 114880 | [114880-tiny-love.json](./114880-tiny-love.json) |
 | Tiny Machinery: Lost Reality | 302019 | [302019-tiny-machinery-lost-reality.json](./302019-tiny-machinery-lost-reality.json) |
 | Tiny Mafia: War of Syndicates | 188355 | [188355-tiny-mafia-war-of-syndicates.json](./188355-tiny-mafia-war-of-syndicates.json) |
