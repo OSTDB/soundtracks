@@ -2187,6 +2187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Hincha Rusia 2018 | 104053 | [104053-el-hincha-rusia-2018.json](./104053-el-hincha-rusia-2018.json) |
 | El Hombre que Susurraba a las Balas | 421486 | [421486-el-hombre-que-susurraba-a-las-balas.json](./421486-el-hombre-que-susurraba-a-las-balas.json) |
 | El Ídolo | 411379 | [411379-el-idolo.json](./411379-el-idolo.json) |
+| El Inquilino | 433810 | [433810-el-inquilino.json](./433810-el-inquilino.json) |
 | El Internado Laguna Negra | 144305 | [144305-el-internado-laguna-negra.json](./144305-el-internado-laguna-negra.json) |
 | El Interrogatorio | 135564 | [135564-el-interrogatorio.json](./135564-el-interrogatorio.json) |
 | El Juli presenta: Torero - Arte y Pasion en la Arena | 93288 | [93288-el-juli-presenta-torero-arte-y-pasion-en-la-arena.json](./93288-el-juli-presenta-torero-arte-y-pasion-en-la-arena.json) |
