@@ -2092,7 +2092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Random Core Defense | 310816 | [310816-random-core-defense.json](./310816-random-core-defense.json) |
 | Random Deck | 341309 | [341309-random-deck.json](./341309-random-deck.json) |
 | Random Dice | 137650 | [137650-random-dice.json](./137650-random-dice.json) |
-| Random Dice 2 | 430774 | [430774-random-dice-2.json](./430774-random-dice-2.json) |
 | Random Dice: Go | 239620 | [239620-random-dice-go.json](./239620-random-dice-go.json) |
 | Random Dice: Wars | 216130 | [216130-random-dice-wars.json](./216130-random-dice-wars.json) |
 | Random Dragons | 389525 | [389525-random-dragons.json](./389525-random-dragons.json) |
@@ -2134,7 +2133,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Randomizator | 44300 | [44300-randomizator.json](./44300-randomizator.json) |
 | Randomlands | 156602 | [156602-randomlands.json](./156602-randomlands.json) |
 | Randomlife Reborn | 347587 | [347587-randomlife-reborn.json](./347587-randomlife-reborn.json) |
-| RandomLife: Capítulo 1 | 430766 | [430766-randomlife-capitulo-1.json](./430766-randomlife-capitulo-1.json) |
 | Randomly Jerk Simulator | 326376 | [326376-randomly-jerk-simulator.json](./326376-randomly-jerk-simulator.json) |
 | Randompunk 2077 | 182773 | [182773-randompunk-2077.json](./182773-randompunk-2077.json) |
 | RandomRoll Challenge | 378092 | [378092-randomroll-challenge.json](./378092-randomroll-challenge.json) |
@@ -7887,7 +7885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rhombus | 370894 | [370894-rhombus.json](./370894-rhombus.json) |
 | Rhombus Legends | 103619 | [103619-rhombus-legends.json](./103619-rhombus-legends.json) |
 | Rhome | 130273 | [130273-rhome.json](./130273-rhome.json) |
-| RHP: The Horse: The Videogame | 430892 | [430892-rhp-the-horse-the-videogame.json](./430892-rhp-the-horse-the-videogame.json) |
 | Rhygar e os Soldados do Rei | 225442 | [225442-rhygar-e-os-soldados-do-rei.json](./225442-rhygar-e-os-soldados-do-rei.json) |
 | Rhyme Land | 306035 | [306035-rhyme-land.json](./306035-rhyme-land.json) |
 | Rhyme Player | 67037 | [67037-rhyme-player.json](./67037-rhyme-player.json) |
@@ -8567,7 +8564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rift: Nightmare Tide | 19322 | [19322-rift-nightmare-tide.json](./19322-rift-nightmare-tide.json) |
 | Rift: Starfall Prophecy | 26137 | [26137-rift-starfall-prophecy.json](./26137-rift-starfall-prophecy.json) |
 | Rift: Storm Legion | 1935 | [1935-rift-storm-legion.json](./1935-rift-storm-legion.json) |
-| Riftaria | 430874 | [430874-riftaria.json](./430874-riftaria.json) |
 | Riftaway | 380355 | [380355-riftaway.json](./380355-riftaway.json) |
 | Riftborn | 370459 | [370459-riftborn.json](./370459-riftborn.json) |
 | Riftborne | 398474 | [398474-riftborne.json](./398474-riftborne.json) |
@@ -8723,7 +8719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ring Battle | 361737 | [361737-ring-battle.json](./361737-ring-battle.json) |
 | Ring Craft | 291843 | [291843-ring-craft.json](./291843-ring-craft.json) |
 | Ring Cycle | 2499 | [2499-ring-cycle.json](./2499-ring-cycle.json) |
-| Ring Dash GBA | 430854 | [430854-ring-dash-gba.json](./430854-ring-dash-gba.json) |
 | Ring Fit Adventure: Rhythm Game | 320954 | [320954-ring-fit-adventure-rhythm-game.json](./320954-ring-fit-adventure-rhythm-game.json) |
 | Ring Flyer | 411314 | [411314-ring-flyer.json](./411314-ring-flyer.json) |
 | Ring II: Twilight of the Gods | 73656 | [73656-ring-ii-twilight-of-the-gods.json](./73656-ring-ii-twilight-of-the-gods.json) |
@@ -13254,7 +13249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Envoy: Campaign for the Crown - Collector's Edition | 356131 | [356131-royal-envoy-campaign-for-the-crown-collectors-edition.json](./356131-royal-envoy-campaign-for-the-crown-collectors-edition.json) |
 | Royal Envoy: Collector's Edition | 209049 | [209049-royal-envoy-collectors-edition.json](./209049-royal-envoy-collectors-edition.json) |
 | Royal Escape | 71203 | [71203-royal-escape.json](./71203-royal-escape.json) |
-| Royal Escort: Idle Battles | 430886 | [430886-royal-escort-idle-battles.json](./430886-royal-escort-idle-battles.json) |
 | Royal Farm | 254750 | [254750-royal-farm.json](./254750-royal-farm.json) |
 | Royal Flush | 423641 | [423641-royal-flush.json](./423641-royal-flush.json) |
 | Royal Flush | 79182 | [79182-royal-flush.json](./79182-royal-flush.json) |
