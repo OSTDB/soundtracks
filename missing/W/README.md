@@ -4300,6 +4300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Do You Do When You Ask Four People Out and They All Say Yes? | 179830 | [179830-what-do-you-do-when-you-ask-four-people-out-and-they-all-say-yes.json](./179830-what-do-you-do-when-you-ask-four-people-out-and-they-all-say-yes.json) |
 | What Do You Know? | 234723 | [234723-what-do-you-know.json](./234723-what-do-you-know.json) |
 | What Do You Meme? The Video Game | 424308 | [424308-what-do-you-meme-the-video-game.json](./424308-what-do-you-meme-the-video-game.json) |
+| What Floor? | 433943 | [433943-what-floor.json](./433943-what-floor.json) |
 | What Friends Are For | 251375 | [251375-what-friends-are-for.json](./251375-what-friends-are-for.json) |
 | What Fuwa Bansaku Found | 145729 | [145729-what-fuwa-bansaku-found.json](./145729-what-fuwa-bansaku-found.json) |
 | What Games Does Your Dad Play | 276577 | [276577-what-games-does-your-dad-play.json](./276577-what-games-does-your-dad-play.json) |
