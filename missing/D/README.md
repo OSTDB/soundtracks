@@ -1003,6 +1003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dancing Cats | 332805 | [332805-dancing-cats.json](./332805-dancing-cats.json) |
 | Dancing Chair | 131670 | [131670-dancing-chair.json](./131670-dancing-chair.json) |
 | Dancing Challenge | 247251 | [247251-dancing-challenge.json](./247251-dancing-challenge.json) |
+| Dancing Cowboy | 433915 | [433915-dancing-cowboy.json](./433915-dancing-cowboy.json) |
 | Dancing Craze | 52514 | [52514-dancing-craze.json](./52514-dancing-craze.json) |
 | Dancing Craze for Mac | 90836 | [90836-dancing-craze-for-mac.json](./90836-dancing-craze-for-mac.json) |
 | Dancing Cube | 192837 | [192837-dancing-cube.json](./192837-dancing-cube.json) |
@@ -2669,6 +2670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darling Pet | 188590 | [188590-darling-pet.json](./188590-darling-pet.json) |
 | Darling, Darling... Dead? | 363680 | [363680-darling-darling-dead.json](./363680-darling-darling-dead.json) |
 | DarlingHoney! | 299707 | [299707-darlinghoney.json](./299707-darlinghoney.json) |
+| Darn | 433894 | [433894-darn.json](./433894-darn.json) |
 | Darn Guy Adventures | 365183 | [365183-darn-guy-adventures.json](./365183-darn-guy-adventures.json) |
 | Darok | 309447 | [309447-darok.json](./309447-darok.json) |
 | Darold the Doomer: Back 2 Reality | 220004 | [220004-darold-the-doomer-back-2-reality.json](./220004-darold-the-doomer-back-2-reality.json) |
@@ -7057,6 +7059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery from the Pain | 108905 | [108905-delivery-from-the-pain.json](./108905-delivery-from-the-pain.json) |
 | Delivery Guy | 153125 | [153125-delivery-guy.json](./153125-delivery-guy.json) |
 | Delivery Guy Simulator | 332950 | [332950-delivery-guy-simulator.json](./332950-delivery-guy-simulator.json) |
+| Delivery Hell | 433941 | [433941-delivery-hell.json](./433941-delivery-hell.json) |
 | Delivery Hot | 351125 | [351125-delivery-hot.json](./351125-delivery-hot.json) |
 | Delivery Impossible | 244191 | [244191-delivery-impossible.json](./244191-delivery-impossible.json) |
 | Delivery in Space | 200519 | [200519-delivery-in-space.json](./200519-delivery-in-space.json) |
@@ -15960,6 +15963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Double Dodgers | 133820 | [133820-double-dodgers.json](./133820-double-dodgers.json) |
 | Double Doodle | 62797 | [62797-double-doodle.json](./62797-double-doodle.json) |
 | Double Down | 368149 | [368149-double-down.json](./368149-double-down.json) |
+| Double Down & Out | 433936 | [433936-double-down-and-out.json](./433936-double-down-and-out.json) |
 | Double Dragon | 138806 | [138806-double-dragon.json](./138806-double-dragon.json) |
 | Double Dragon | 175799 | [175799-double-dragon.json](./175799-double-dragon.json) |
 | Double Dragon | 198727 | [198727-double-dragon.json](./198727-double-dragon.json) |
@@ -20730,6 +20734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dune Rider | 13710 | [13710-dune-rider.json](./13710-dune-rider.json) |
 | Dune Sea | 120414 | [120414-dune-sea.json](./120414-dune-sea.json) |
 | Dune Strider | 203547 | [203547-dune-strider.json](./203547-dune-strider.json) |
+| Dune Sweepers | 433916 | [433916-dune-sweepers.json](./433916-dune-sweepers.json) |
 | Dune War | 287504 | [287504-dune-war.json](./287504-dune-war.json) |
 | Dune: Awakening - Chapter 2 | 362059 | [362059-dune-awakening-chapter-2.json](./362059-dune-awakening-chapter-2.json) |
 | Dune: Awakening - Dune Film Stillsuit | 359688 | [359688-dune-awakening-dune-film-stillsuit.json](./359688-dune-awakening-dune-film-stillsuit.json) |
