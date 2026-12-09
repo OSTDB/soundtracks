@@ -1653,7 +1653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaze no Tansakusha: Grand Slam | 270630 | [270630-kaze-no-tansakusha-grand-slam.json](./270630-kaze-no-tansakusha-grand-slam.json) |
 | Kaze no Tayori | 402849 | [402849-kaze-no-tayori.json](./402849-kaze-no-tayori.json) |
 | Kaze no Tayori 2 | 403039 | [403039-kaze-no-tayori-2.json](./403039-kaze-no-tayori-2.json) |
-| Kaze to Kakyoku no Umbrella | 431157 | [431157-kaze-to-kakyoku-no-umbrella.json](./431157-kaze-to-kakyoku-no-umbrella.json) |
 | Kazeiro Surf | 92345 | [92345-kazeiro-surf.json](./92345-kazeiro-surf.json) |
 | Kazekao | 340786 | [340786-kazekao.json](./340786-kazekao.json) |
 | Kazeko and the Midnight Guild | 406771 | [406771-kazeko-and-the-midnight-guild.json](./406771-kazeko-and-the-midnight-guild.json) |
@@ -1822,7 +1821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keep Your Eyes Open | 320616 | [320616-keep-your-eyes-open.json](./320616-keep-your-eyes-open.json) |
 | Keep Yourself Alive | 124720 | [124720-keep-yourself-alive.json](./124720-keep-yourself-alive.json) |
 | Keep Zom Coming | 180350 | [180350-keep-zom-coming.json](./180350-keep-zom-coming.json) |
-| Keepbreaker | 431135 | [431135-keepbreaker.json](./431135-keepbreaker.json) |
 | Keeper | 152141 | [152141-keeper.json](./152141-keeper.json) |
 | Keeper | 154354 | [154354-keeper.json](./154354-keeper.json) |
 | Keeper | 213347 | [213347-keeper.json](./213347-keeper.json) |
@@ -3455,7 +3453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King 'n Knight | 153944 | [153944-king-n-knight.json](./153944-king-n-knight.json) |
 | King & Balloon | 21689 | [21689-king-and-balloon.json](./21689-king-and-balloon.json) |
 | King 4 a Day | 427309 | [427309-king-4-a-day.json](./427309-king-4-a-day.json) |
-| King Alone | 431154 | [431154-king-alone.json](./431154-king-alone.json) |
 | King and Assassins | 175230 | [175230-king-and-assassins.json](./175230-king-and-assassins.json) |
 | King and Assassins: The Board Game | 106907 | [106907-king-and-assassins-the-board-game.json](./106907-king-and-assassins-the-board-game.json) |
 | King and Country | 151148 | [151148-king-and-country.json](./151148-king-and-country.json) |
