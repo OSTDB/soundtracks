@@ -2810,7 +2810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Polo | 308141 | [308141-water-polo.json](./308141-water-polo.json) |
 | Water Polo | 346104 | [346104-water-polo.json](./346104-water-polo.json) |
 | Water Polo | 83684 | [83684-water-polo.json](./83684-water-polo.json) |
-| Water Polo: Arcade World Cup | 430812 | [430812-water-polo-arcade-world-cup.json](./430812-water-polo-arcade-world-cup.json) |
 | Water Power | 261410 | [261410-water-power.json](./261410-water-power.json) |
 | Water Rain | 158077 | [158077-water-rain.json](./158077-water-rain.json) |
 | Water Rapids | 213709 | [213709-water-rapids.json](./213709-water-rapids.json) |
@@ -7398,7 +7397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch Wrath | 299861 | [299861-witch-wrath.json](./299861-witch-wrath.json) |
 | Witch You Want | 318407 | [318407-witch-you-want.json](./318407-witch-you-want.json) |
 | Witch Zoe: Hentai Shuffle | 367969 | [367969-witch-zoe-hentai-shuffle.json](./367969-witch-zoe-hentai-shuffle.json) |
-| Witch, Gnomes, Faun and Others | 430850 | [430850-witch-gnomes-faun-and-others.json](./430850-witch-gnomes-faun-and-others.json) |
 | Witch: A Special Delivery | 178071 | [178071-witch-a-special-delivery.json](./178071-witch-a-special-delivery.json) |
 | Witch! | 70854 | [70854-witch.json](./70854-witch.json) |
 | Witch's | 228075 | [228075-witchs.json](./228075-witchs.json) |
@@ -8733,7 +8731,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Mouse | 88561 | [88561-word-mouse.json](./88561-word-mouse.json) |
 | Word Munchers | 82151 | [82151-word-munchers.json](./82151-word-munchers.json) |
 | Word Munchers Deluxe | 66722 | [66722-word-munchers-deluxe.json](./66722-word-munchers-deluxe.json) |
-| Word Nook | 430809 | [430809-word-nook.json](./430809-word-nook.json) |
 | Word Nut | 104739 | [104739-word-nut.json](./104739-word-nut.json) |
 | Word of Kitchen | 190702 | [190702-word-of-kitchen.json](./190702-word-of-kitchen.json) |
 | Word of Mouth Stories | 152991 | [152991-word-of-mouth-stories.json](./152991-word-of-mouth-stories.json) |
