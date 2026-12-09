@@ -2098,7 +2098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kennan Simulator | 177166 | [177166-kennan-simulator.json](./177166-kennan-simulator.json) |
 | Kennedy Approach | 25920 | [25920-kennedy-approach.json](./25920-kennedy-approach.json) |
 | Kennel Chaos: Daycare Simulator | 418898 | [418898-kennel-chaos-daycare-simulator.json](./418898-kennel-chaos-daycare-simulator.json) |
-| Kennelbound | 431424 | [431424-kennelbound.json](./431424-kennelbound.json) |
 | Kenneth Rice: Vampire Detective | 325222 | [325222-kenneth-rice-vampire-detective.json](./325222-kenneth-rice-vampire-detective.json) |
 | Kenney's Zombies | 184224 | [184224-kenneys-zombies.json](./184224-kenneys-zombies.json) |
 | Kenny 7 | 253310 | [253310-kenny-7.json](./253310-kenny-7.json) |
