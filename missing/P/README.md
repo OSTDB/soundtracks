@@ -5760,6 +5760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PetHotel | 101581 | [101581-pethotel.json](./101581-pethotel.json) |
 | Petit Computer | 332200 | [332200-petit-computer.json](./332200-petit-computer.json) |
 | Petit Computer | 64865 | [64865-petit-computer.json](./64865-petit-computer.json) |
+| Petit Fleur: Kaze Fuku Machi no Melody | 434045 | [434045-petit-fleur-kaze-fuku-machi-no-melody.json](./434045-petit-fleur-kaze-fuku-machi-no-melody.json) |
 | Petit Four | 214657 | [214657-petit-four.json](./214657-petit-four.json) |
 | Petit Game Collection Vol.1 | 283315 | [283315-petit-game-collection-vol-1.json](./283315-petit-game-collection-vol-1.json) |
 | Petit Hedgehog | 316898 | [316898-petit-hedgehog.json](./316898-petit-hedgehog.json) |
@@ -6897,6 +6898,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pick 'N Pile | 15341 | [15341-pick-n-pile.json](./15341-pick-n-pile.json) |
 | Pick & Match | 87223 | [87223-pick-and-match.json](./87223-pick-and-match.json) |
 | Pick & Place | 402298 | [402298-pick-and-place.json](./402298-pick-and-place.json) |
+| Pick & Roll Manager | 434005 | [434005-pick-and-roll-manager.json](./434005-pick-and-roll-manager.json) |
 | Pick a Boo | 406116 | [406116-pick-a-boo.json](./406116-pick-a-boo.json) |
 | Pick a Part | 425481 | [425481-pick-a-part.json](./425481-pick-a-part.json) |
 | Pick and Learn - Easy Learning for Kids | 106015 | [106015-pick-and-learn-easy-learning-for-kids.json](./106015-pick-and-learn-easy-learning-for-kids.json) |
@@ -13098,6 +13100,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Poké Ball | 198864 | [198864-pokemon-poke-ball.json](./198864-pokemon-poke-ball.json) |
 | Pokémon Poké Ball Launcher | 61007 | [61007-pokemon-poke-ball-launcher.json](./61007-pokemon-poke-ball-launcher.json) |
 | Pokémon Pokédex Organizer | 198865 | [198865-pokemon-pokedex-organizer.json](./198865-pokemon-pokedex-organizer.json) |
+| Pokémon Pokopia Expansion Pass | 433992 | [433992-pokemon-pokopia-expansion-pass.json](./433992-pokemon-pokopia-expansion-pass.json) |
 | Pokémon Pokopia: Bubbly Basin | 405436 | [405436-pokemon-pokopia-bubbly-basin.json](./405436-pokemon-pokopia-bubbly-basin.json) |
 | Pokémon Pokopia: Part 2 | 407137 | [407137-pokemon-pokopia-part-2.json](./407137-pokemon-pokopia-part-2.json) |
 | Pokémon Pokopia: Part 3 | 407138 | [407138-pokemon-pokopia-part-3.json](./407138-pokemon-pokopia-part-3.json) |
