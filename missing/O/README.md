@@ -217,7 +217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obey Me!: One Master to Rule Them All | 132649 | [132649-obey-me-one-master-to-rule-them-all.json](./132649-obey-me-one-master-to-rule-them-all.json) |
 | Obey the Insect God | 381097 | [381097-obey-the-insect-god.json](./381097-obey-the-insect-god.json) |
 | Obey the Law | 163983 | [163983-obey-the-law.json](./163983-obey-the-law.json) |
-| Obey the Rules: Forest | 431235 | [431235-obey-the-rules-forest.json](./431235-obey-the-rules-forest.json) |
 | Obey the Voice | 386276 | [386276-obey-the-voice.json](./386276-obey-the-voice.json) |
 | Obey Your Pirate Queen! | 282655 | [282655-obey-your-pirate-queen.json](./282655-obey-your-pirate-queen.json) |
 | Obey! The Game | 251705 | [251705-obey-the-game.json](./251705-obey-the-game.json) |
@@ -1754,7 +1753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oleg Mongol | 161331 | [161331-oleg-mongol.json](./161331-oleg-mongol.json) |
 | Oleg Sobolev's ASCII Doom | 217783 | [217783-oleg-sobolevs-ascii-doom.json](./217783-oleg-sobolevs-ascii-doom.json) |
 | Olenveld | 419352 | [419352-olenveld.json](./419352-olenveld.json) |
-| OleoFlight | 431368 | [431368-oleoflight.json](./431368-oleoflight.json) |
 | Olga Doesn't Die | 388837 | [388837-olga-doesnt-die.json](./388837-olga-doesnt-die.json) |
 | Olga: Episode 1 | 292954 | [292954-olga-episode-1.json](./292954-olga-episode-1.json) |
 | Olgob the Bold | 211021 | [211021-olgob-the-bold.json](./211021-olgob-the-bold.json) |
@@ -1824,7 +1822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Olo Loco | 175224 | [175224-olo-loco.json](./175224-olo-loco.json) |
 | Olobollo | 156138 | [156138-olobollo.json](./156138-olobollo.json) |
 | OloFight | 73066 | [73066-olofight.json](./73066-olofight.json) |
-| Oloid | 431537 | [431537-oloid.json](./431537-oloid.json) |
 | Oloo | 383417 | [383417-oloo.json](./383417-oloo.json) |
 | Olsenbanden Jr. I Vikingenes Fotspor | 277477 | [277477-olsenbanden-jr-i-vikingenes-fotspor.json](./277477-olsenbanden-jr-i-vikingenes-fotspor.json) |
 | Olson's Boxing Challenge | 75667 | [75667-olsons-boxing-challenge.json](./75667-olsons-boxing-challenge.json) |
@@ -2766,7 +2763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Planet | 427884 | [427884-one-more-planet.json](./427884-one-more-planet.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
 | One More Question | 341506 | [341506-one-more-question.json](./341506-one-more-question.json) |
-| One More Rock! | 431284 | [431284-one-more-rock.json](./431284-one-more-rock.json) |
 | One More Run | 338534 | [338534-one-more-run.json](./338534-one-more-run.json) |
 | One More Run: Endless Cricket Runner | 233161 | [233161-one-more-run-endless-cricket-runner.json](./233161-one-more-run-endless-cricket-runner.json) |
 | One More Shooter Game | 271609 | [271609-one-more-shooter-game.json](./271609-one-more-shooter-game.json) |
@@ -4646,7 +4642,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ore & Odds | 400688 | [400688-ore-and-odds.json](./400688-ore-and-odds.json) |
 | Ore Dake no Idol: eye no Sainou | 194594 | [194594-ore-dake-no-idol-eye-no-sainou.json](./194594-ore-dake-no-idol-eye-no-sainou.json) |
 | Ore Excavation | 233697 | [233697-ore-excavation.json](./233697-ore-excavation.json) |
-| Ore Express | 431280 | [431280-ore-express.json](./431280-ore-express.json) |
 | Ore Factory Squad | 395307 | [395307-ore-factory-squad.json](./395307-ore-factory-squad.json) |
 | Ore ga Konna ni Tsuyoi no mo Akira Maeda no Cracker | 280458 | [280458-ore-ga-konna-ni-tsuyoi-no-mo-akira-maeda-no-cracker.json](./280458-ore-ga-konna-ni-tsuyoi-no-mo-akira-maeda-no-cracker.json) |
 | Ore ga Omae wo Mamoru | 69213 | [69213-ore-ga-omae-wo-mamoru.json](./69213-ore-ga-omae-wo-mamoru.json) |
@@ -6124,7 +6119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outrage | 33144 | [33144-outrage.json](./33144-outrage.json) |
 | OutRage: Fight Fest | 262662 | [262662-outrage-fight-fest.json](./262662-outrage-fight-fest.json) |
 | Outrageous Grounds: The Maze | 31739 | [31739-outrageous-grounds-the-maze.json](./31739-outrageous-grounds-the-maze.json) |
-| Outralism | 431282 | [431282-outralism.json](./431282-outralism.json) |
 | Outranked | 220617 | [220617-outranked.json](./220617-outranked.json) |
 | Outrankers | 361944 | [361944-outrankers.json](./361944-outrankers.json) |
 | Outreach | 25218 | [25218-outreach.json](./25218-outreach.json) |
