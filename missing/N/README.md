@@ -4289,6 +4289,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nghtmn | 28640 | [28640-nghtmn.json](./28640-nghtmn.json) |
 | NGII: Mission Mode | 430862 | [430862-ngii-mission-mode.json](./430862-ngii-mission-mode.json) |
 | NGL Biathlon 2026 | 178185 | [178185-ngl-biathlon-2026.json](./178185-ngl-biathlon-2026.json) |
+| NGL Biathlon 2027 | 434034 | [434034-ngl-biathlon-2027.json](./434034-ngl-biathlon-2027.json) |
 | Ngolf | 283259 | [283259-ngolf.json](./283259-ngolf.json) |
 | Ngolf: Colorful Golf Balls 1 | 303875 | [303875-ngolf-colorful-golf-balls-1.json](./303875-ngolf-colorful-golf-balls-1.json) |
 | Ngolf: Colorful Golf Balls 2 | 300953 | [300953-ngolf-colorful-golf-balls-2.json](./300953-ngolf-colorful-golf-balls-2.json) |
