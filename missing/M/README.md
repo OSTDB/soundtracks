@@ -9293,6 +9293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega-Bucks | 37068 | [37068-mega-bucks.json](./37068-mega-bucks.json) |
 | Mega-Bug | 44348 | [44348-mega-bug.json](./44348-mega-bug.json) |
 | Mega-Corp | 45345 | [45345-mega-corp.json](./45345-mega-corp.json) |
+| Mega-Dragon | 433910 | [433910-mega-dragon.json](./433910-mega-dragon.json) |
 | MegaAri | 205788 | [205788-megaari.json](./205788-megaari.json) |
 | Megaball | 93348 | [93348-megaball.json](./93348-megaball.json) |
 | Megabat | 253913 | [253913-megabat.json](./253913-megabat.json) |
@@ -10587,6 +10588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meow Weight Loss Diary | 352227 | [352227-meow-weight-loss-diary.json](./352227-meow-weight-loss-diary.json) |
 | Meow'n'Dash | 172008 | [172008-meowndash.json](./172008-meowndash.json) |
 | Meow's Meow | 400512 | [400512-meows-meow.json](./400512-meows-meow.json) |
+| MeowDiver | 433914 | [433914-meowdiver.json](./433914-meowdiver.json) |
 | Meowdoku | 409810 | [409810-meowdoku.json](./409810-meowdoku.json) |
 | Meowdoku | 409811 | [409811-meowdoku.json](./409811-meowdoku.json) |
 | Meowdventure | 414905 | [414905-meowdventure.json](./414905-meowdventure.json) |
