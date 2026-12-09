@@ -1374,6 +1374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rails Across America | 68741 | [68741-rails-across-america.json](./68741-rails-across-america.json) |
 | Rails West | 24661 | [24661-rails-west.json](./24661-rails-west.json) |
 | Railshot | 420430 | [420430-railshot.json](./420430-railshot.json) |
+| Railstar | 433895 | [433895-railstar.json](./433895-railstar.json) |
 | Railstrider | 392593 | [392593-railstrider.json](./392593-railstrider.json) |
 | Railway | 210643 | [210643-railway.json](./210643-railway.json) |
 | Railway Chai Wala | 341313 | [341313-railway-chai-wala.json](./341313-railway-chai-wala.json) |
@@ -3646,6 +3647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Realm of Chaos | 313868 | [313868-realm-of-chaos.json](./313868-realm-of-chaos.json) |
 | Realm of Chaos 2 | 321261 | [321261-realm-of-chaos-2.json](./321261-realm-of-chaos-2.json) |
 | Realm of Chaos: 25th Anniversary Edition | 300744 | [300744-realm-of-chaos-25th-anniversary-edition.json](./300744-realm-of-chaos-25th-anniversary-edition.json) |
+| Realm of Crafts | 433905 | [433905-realm-of-crafts.json](./433905-realm-of-crafts.json) |
 | Realm of Cubes | 201599 | [201599-realm-of-cubes.json](./201599-realm-of-cubes.json) |
 | Realm of Darkness | 24047 | [24047-realm-of-darkness.json](./24047-realm-of-darkness.json) |
 | Realm of Dissonance | 319182 | [319182-realm-of-dissonance.json](./319182-realm-of-dissonance.json) |
@@ -5227,6 +5229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Refuse & Reuse | 348296 | [348296-refuse-and-reuse.json](./348296-refuse-and-reuse.json) |
 | Refuse: Home Sweep Home | 210816 | [210816-refuse-home-sweep-home.json](./210816-refuse-home-sweep-home.json) |
 | Refuted Wind | 319343 | [319343-refuted-wind.json](./319343-refuted-wind.json) |
+| Reg Mortus | 433922 | [433922-reg-mortus.json](./433922-reg-mortus.json) |
 | Regain Earth: First Strike | 139229 | [139229-regain-earth-first-strike.json](./139229-regain-earth-first-strike.json) |
 | Regal Tails | 177122 | [177122-regal-tails.json](./177122-regal-tails.json) |
 | Regalia: Of Men and Monarchs - Paragons and Pajamas | 172162 | [172162-regalia-of-men-and-monarchs-paragons-and-pajamas.json](./172162-regalia-of-men-and-monarchs-paragons-and-pajamas.json) |
@@ -12003,6 +12006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rollers of the Realm: Reunion | 151943 | [151943-rollers-of-the-realm-reunion.json](./151943-rollers-of-the-realm-reunion.json) |
 | Rolley-Ball | 279910 | [279910-rolley-ball.json](./279910-rolley-ball.json) |
 | Rollfall: Quest of Acceleration | 423612 | [423612-rollfall-quest-of-acceleration.json](./423612-rollfall-quest-of-acceleration.json) |
+| Rollgeon | 433946 | [433946-rollgeon.json](./433946-rollgeon.json) |
 | Rollick N' Roll | 339645 | [339645-rollick-n-roll.json](./339645-rollick-n-roll.json) |
 | Rollie | 143073 | [143073-rollie.json](./143073-rollie.json) |
 | Rollie Panda Hat Edition | 105672 | [105672-rollie-panda-hat-edition.json](./105672-rollie-panda-hat-edition.json) |
@@ -14865,6 +14869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rust: Voice Props Pack | 154246 | [154246-rust-voice-props-pack.json](./154246-rust-voice-props-pack.json) |
 | Rust'N Ruin | 262784 | [262784-rustn-ruin.json](./262784-rustn-ruin.json) |
 | Rustbrook | 426097 | [426097-rustbrook.json](./426097-rustbrook.json) |
+| Rustbucket Revenge | 433924 | [433924-rustbucket-revenge.json](./433924-rustbucket-revenge.json) |
 | Rustbucket Rumble | 35699 | [35699-rustbucket-rumble.json](./35699-rustbucket-rumble.json) |
 | Rustbuckets | 415297 | [415297-rustbuckets.json](./415297-rustbuckets.json) |
 | Rustea Conversation | 181286 | [181286-rustea-conversation.json](./181286-rustea-conversation.json) |
