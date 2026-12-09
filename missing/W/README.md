@@ -2571,7 +2571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wasted | 327744 | [327744-wasted.json](./327744-wasted.json) |
 | Wasted | 338393 | [338393-wasted.json](./338393-wasted.json) |
 | Wasted Bloodline | 338254 | [338254-wasted-bloodline.json](./338254-wasted-bloodline.json) |
-| Wasted Chef | 431016 | [431016-wasted-chef.json](./431016-wasted-chef.json) |
 | Wasted Dreams | 248837 | [248837-wasted-dreams.json](./248837-wasted-dreams.json) |
 | Wasted Glory | 276479 | [276479-wasted-glory.json](./276479-wasted-glory.json) |
 | Wasted Pizza | 68594 | [68594-wasted-pizza.json](./68594-wasted-pizza.json) |
@@ -3103,7 +3102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Way to the Woods | 90012 | [90012-way-to-the-woods.json](./90012-way-to-the-woods.json) |
 | Way to Town | 358466 | [358466-way-to-town.json](./358466-way-to-town.json) |
 | Way to Yaatra | 140604 | [140604-way-to-yaatra.json](./140604-way-to-yaatra.json) |
-| Way Too Many Eggs | 430933 | [430933-way-too-many-eggs.json](./430933-way-too-many-eggs.json) |
 | Way Too Many Fish! | 421267 | [421267-way-too-many-fish.json](./421267-way-too-many-fish.json) |
 | Way Walkers: University | 168695 | [168695-way-walkers-university.json](./168695-way-walkers-university.json) |
 | Way Walkers: University 2 | 160088 | [160088-way-walkers-university-2.json](./160088-way-walkers-university-2.json) |
@@ -5373,7 +5371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Light Escape | 315591 | [315591-white-light-escape.json](./315591-white-light-escape.json) |
 | White Lilies Code | 279549 | [279549-white-lilies-code.json](./279549-white-lilies-code.json) |
 | White Lily 2: Waking up Girl | 150835 | [150835-white-lily-2-waking-up-girl.json](./150835-white-lily-2-waking-up-girl.json) |
-| White Line North: Dog Sled Racing | 431017 | [431017-white-line-north-dog-sled-racing.json](./431017-white-line-north-dog-sled-racing.json) |
 | White Magic | 261710 | [261710-white-magic.json](./261710-white-magic.json) |
 | White Magic 2 | 429555 | [429555-white-magic-2.json](./429555-white-magic-2.json) |
 | White Mask | 136487 | [136487-white-mask.json](./136487-white-mask.json) |
@@ -5883,7 +5880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wikipedia Speedruns | 230092 | [230092-wikipedia-speedruns.json](./230092-wikipedia-speedruns.json) |
 | WikiRace | 408211 | [408211-wikirace.json](./408211-wikirace.json) |
 | WikiRNG | 420048 | [420048-wikirng.json](./420048-wikirng.json) |
-| Wikistory: The Lost Fragments | 431113 | [431113-wikistory-the-lost-fragments.json](./431113-wikistory-the-lost-fragments.json) |
 | Wikitrivia | 212691 | [212691-wikitrivia.json](./212691-wikitrivia.json) |
 | Wikiverse | 424722 | [424722-wikiverse.json](./424722-wikiverse.json) |
 | Wiktor TD | 178426 | [178426-wiktor-td.json](./178426-wiktor-td.json) |
@@ -7282,7 +7278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wishy Washy | 133163 | [133163-wishy-washy.json](./133163-wishy-washy.json) |
 | Wisly and the Chickens! | 165508 | [165508-wisly-and-the-chickens.json](./165508-wisly-and-the-chickens.json) |
 | Wison | 277664 | [277664-wison.json](./277664-wison.json) |
-| Wisp & Willow | 431034 | [431034-wisp-and-willow.json](./431034-wisp-and-willow.json) |
 | Wisp Catacombs | 244690 | [244690-wisp-catacombs.json](./244690-wisp-catacombs.json) |
 | Wisp Child | 265257 | [265257-wisp-child.json](./265257-wisp-child.json) |
 | Wisp: Elemental Conflict | 429989 | [429989-wisp-elemental-conflict.json](./429989-wisp-elemental-conflict.json) |
@@ -10061,7 +10056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worlds Best Freaking Card Game | 65416 | [65416-worlds-best-freaking-card-game.json](./65416-worlds-best-freaking-card-game.json) |
 | Worlds Builder | 189343 | [189343-worlds-builder.json](./189343-worlds-builder.json) |
 | Worlds Explorers | 398332 | [398332-worlds-explorers.json](./398332-worlds-explorers.json) |
-| Worlds Literally Collide | 431002 | [431002-worlds-literally-collide.json](./431002-worlds-literally-collide.json) |
 | Worlds of Aria | 211944 | [211944-worlds-of-aria.json](./211944-worlds-of-aria.json) |
 | Worlds of Billy 2 | 205831 | [205831-worlds-of-billy-2.json](./205831-worlds-of-billy-2.json) |
 | Worlds of Chaos: Invasion | 33678 | [33678-worlds-of-chaos-invasion.json](./33678-worlds-of-chaos-invasion.json) |
