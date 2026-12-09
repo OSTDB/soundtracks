@@ -4877,7 +4877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lex Talionis A | 337330 | [337330-lex-talionis-a.json](./337330-lex-talionis-a.json) |
 | Lex Venture: A Crossword Caper | 324598 | [324598-lex-venture-a-crossword-caper.json](./324598-lex-venture-a-crossword-caper.json) |
 | Lexagrana | 174196 | [174196-lexagrana.json](./174196-lexagrana.json) |
-| Lexamyth | 431425 | [431425-lexamyth.json](./431425-lexamyth.json) |
 | Lexgrid | 354658 | [354658-lexgrid.json](./354658-lexgrid.json) |
 | Lexi | 415625 | [415625-lexi.json](./415625-lexi.json) |
 | Lexi-Cross | 47117 | [47117-lexi-cross.json](./47117-lexi-cross.json) |
