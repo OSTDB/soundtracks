@@ -1661,6 +1661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Painting, Sir | 383657 | [383657-your-painting-sir.json](./383657-your-painting-sir.json) |
 | Your Party Died Again | 404990 | [404990-your-party-died-again.json](./404990-your-party-died-again.json) |
 | Your Path of Destruction | 195863 | [195863-your-path-of-destruction.json](./195863-your-path-of-destruction.json) |
+| Your PC Will Explode in 2 Minutes | 433787 | [433787-your-pc-will-explode-in-2-minutes.json](./433787-your-pc-will-explode-in-2-minutes.json) |
 | Your Personal Chill Apartment | 199365 | [199365-your-personal-chill-apartment.json](./199365-your-personal-chill-apartment.json) |
 | Your Personality Test | 371549 | [371549-your-personality-test.json](./371549-your-personality-test.json) |
 | Your Phone Dies in 20 Seconds | 181278 | [181278-your-phone-dies-in-20-seconds.json](./181278-your-phone-dies-in-20-seconds.json) |
