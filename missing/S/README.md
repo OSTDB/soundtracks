@@ -2352,7 +2352,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sarco | 414133 | [414133-sarco.json](./414133-sarco.json) |
 | Sarcoph | 197697 | [197697-sarcoph.json](./197697-sarcoph.json) |
 | Sarcophaser | 54719 | [54719-sarcophaser.json](./54719-sarcophaser.json) |
-| Sardoinky | 430904 | [430904-sardoinky.json](./430904-sardoinky.json) |
 | Sare Inception | 120931 | [120931-sare-inception.json](./120931-sare-inception.json) |
 | Sargasso | 185202 | [185202-sargasso.json](./185202-sargasso.json) |
 | Sargasso | 261544 | [261544-sargasso.json](./261544-sargasso.json) |
@@ -41508,7 +41507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SynCo 2321 | 192979 | [192979-synco-2321.json](./192979-synco-2321.json) |
 | Synco Path: Automaton Prison | 366028 | [366028-synco-path-automaton-prison.json](./366028-synco-path-automaton-prison.json) |
 | Syncope | 189041 | [189041-syncope.json](./189041-syncope.json) |
-| Syncope | 430910 | [430910-syncope.json](./430910-syncope.json) |
 | Syncrafice | 422704 | [422704-syncrafice.json](./422704-syncrafice.json) |
 | Syncromania | 276285 | [276285-syncromania.json](./276285-syncromania.json) |
 | Syndeo-Complex | 226476 | [226476-syndeo-complex.json](./226476-syndeo-complex.json) |
