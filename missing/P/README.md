@@ -780,6 +780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Painball | 70618 | [70618-painball.json](./70618-painball.json) |
 | Paincult | 177022 | [177022-paincult.json](./177022-paincult.json) |
 | PainFighting | 255984 | [255984-painfighting.json](./255984-painfighting.json) |
+| Painforest Café | 433929 | [433929-painforest-cafe.json](./433929-painforest-cafe.json) |
 | PainKeep | 300577 | [300577-painkeep.json](./300577-painkeep.json) |
 | PainKeep Arena | 300573 | [300573-painkeep-arena.json](./300573-painkeep-arena.json) |
 | Painkiller | 152077 | [152077-painkiller.json](./152077-painkiller.json) |
@@ -3162,6 +3163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PASS | 360680 | [360680-pass.json](./360680-pass.json) |
 | Pass and Play Games | 430872 | [430872-pass-and-play-games.json](./430872-pass-and-play-games.json) |
 | PASS Fortress | 342965 | [342965-pass-fortress.json](./342965-pass-fortress.json) |
+| Pass It | 433918 | [433918-pass-it.json](./433918-pass-it.json) |
 | Pass On | 183076 | [183076-pass-on.json](./183076-pass-on.json) |
 | Pass Problems | 264555 | [264555-pass-problems.json](./264555-pass-problems.json) |
 | Pass the Blunt | 426382 | [426382-pass-the-blunt.json](./426382-pass-the-blunt.json) |
@@ -15471,6 +15473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Powder | 49505 | [49505-powder.json](./49505-powder.json) |
 | Powder | 80803 | [80803-powder.json](./80803-powder.json) |
 | Powder & Iron: Napoleonic Wars | 102533 | [102533-powder-and-iron-napoleonic-wars.json](./102533-powder-and-iron-napoleonic-wars.json) |
+| Powder & Plunder | 433913 | [433913-powder-and-plunder.json](./433913-powder-and-plunder.json) |
 | Powder Game | 224875 | [224875-powder-game.json](./224875-powder-game.json) |
 | Powder Game 2 | 143551 | [143551-powder-game-2.json](./143551-powder-game-2.json) |
 | Powder Park | 421496 | [421496-powder-park.json](./421496-powder-park.json) |
@@ -21435,6 +21438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzlemazed | 303663 | [303663-puzzlemazed.json](./303663-puzzlemazed.json) |
 | Puzzlement | 81935 | [81935-puzzlement.json](./81935-puzzlement.json) |
 | PuzzlePet: Feed Your Cat | 163561 | [163561-puzzlepet-feed-your-cat.json](./163561-puzzlepet-feed-your-cat.json) |
+| PuzzlePit | 433940 | [433940-puzzlepit.json](./433940-puzzlepit.json) |
 | PuzzlePolygons | 153605 | [153605-puzzlepolygons.json](./153605-puzzlepolygons.json) |
 | Puzzlepops! Plus | 244171 | [244171-puzzlepops-plus.json](./244171-puzzlepops-plus.json) |
 | Puzzler | 104252 | [104252-puzzler.json](./104252-puzzler.json) |
