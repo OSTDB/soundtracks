@@ -159,7 +159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obake no Q-Taro: Boku Kiechatta! | 218263 | [218263-obake-no-q-taro-boku-kiechatta.json](./218263-obake-no-q-taro-boku-kiechatta.json) |
 | Obake no Q-Taro: Oba Q Channel | 293908 | [293908-obake-no-q-taro-oba-q-channel.json](./293908-obake-no-q-taro-oba-q-channel.json) |
 | Obake no Q-Taro: Wan-wan Panic | 215139 | [215139-obake-no-q-taro-wan-wan-panic.json](./215139-obake-no-q-taro-wan-wan-panic.json) |
-| Obake Oujo ha Haka no Shita | 430962 | [430962-obake-oujo-ha-haka-no-shita.json](./430962-obake-oujo-ha-haka-no-shita.json) |
 | Obakeidoro 2: Chase & Seek | 338107 | [338107-obakeidoro-2-chase-and-seek.json](./338107-obakeidoro-2-chase-and-seek.json) |
 | Obakeidoro!: Castlevania Collaboration Character DLC Bundle | 223806 | [223806-obakeidoro-castlevania-collaboration-character-dlc-bundle.json](./223806-obakeidoro-castlevania-collaboration-character-dlc-bundle.json) |
 | Obakeidoro!: Character DLC Bundle | 238271 | [238271-obakeidoro-character-dlc-bundle.json](./238271-obakeidoro-character-dlc-bundle.json) |
@@ -976,7 +975,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of The Lilies | 341078 | [341078-of-the-lilies.json](./341078-of-the-lilies.json) |
 | Of the Red Flower | 433659 | [433659-of-the-red-flower.json](./433659-of-the-red-flower.json) |
 | Of the Red, the Light, and the Ayakashi Tsuzuri | 62190 | [62190-of-the-red-the-light-and-the-ayakashi-tsuzuri.json](./62190-of-the-red-the-light-and-the-ayakashi-tsuzuri.json) |
-| Of the World | 431054 | [431054-of-the-world.json](./431054-of-the-world.json) |
 | Of Them That Have a Name | 243457 | [243457-of-them-that-have-a-name.json](./243457-of-them-that-have-a-name.json) |
 | Of Three Plantagenets | 271848 | [271848-of-three-plantagenets.json](./271848-of-three-plantagenets.json) |
 | OFC: Ultimate Fighting Club | 325782 | [325782-ofc-ultimate-fighting-club.json](./325782-ofc-ultimate-fighting-club.json) |
@@ -2011,7 +2009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omerta: City of Gangsters Bundle | 154701 | [154701-omerta-city-of-gangsters-bundle.json](./154701-omerta-city-of-gangsters-bundle.json) |
 | Omerta: City of Gangsters Gold Edition | 51863 | [51863-omerta-city-of-gangsters-gold-edition.json](./51863-omerta-city-of-gangsters-gold-edition.json) |
 | Omertà: Mafia Novel | 373539 | [373539-omerta-mafia-novel.json](./373539-omerta-mafia-novel.json) |
-| Omertane | 431130 | [431130-omertane.json](./431130-omertane.json) |
 | Omexyan | 418737 | [418737-omexyan.json](./418737-omexyan.json) |
 | OMFG: One Million Fatal Guns | 145435 | [145435-omfg-one-million-fatal-guns.json](./145435-omfg-one-million-fatal-guns.json) |
 | OMG HD Zombies! | 52643 | [52643-omg-hd-zombies.json](./52643-omg-hd-zombies.json) |
@@ -3231,7 +3228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OneOne Mahjong | 98067 | [98067-oneone-mahjong.json](./98067-oneone-mahjong.json) |
 | Oneons: Prisoners | 159643 | [159643-oneons-prisoners.json](./159643-oneons-prisoners.json) |
 | OnePiece Puzzles | 118887 | [118887-onepiece-puzzles.json](./118887-onepiece-puzzles.json) |
-| Onepiecedle | 431055 | [431055-onepiecedle.json](./431055-onepiecedle.json) |
 | OnePunch | 285073 | [285073-onepunch.json](./285073-onepunch.json) |
 | OneRoom | 375930 | [375930-oneroom.json](./375930-oneroom.json) |
 | Ones and Zeroes | 104813 | [104813-ones-and-zeroes.json](./104813-ones-and-zeroes.json) |
@@ -3794,7 +3790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Heart: Third Year | 313723 | [313723-open-heart-third-year.json](./313723-open-heart-third-year.json) |
 | Open Hearts on Fire | 313724 | [313724-open-hearts-on-fire.json](./313724-open-hearts-on-fire.json) |
 | Open Hexagon | 133332 | [133332-open-hexagon.json](./133332-open-hexagon.json) |
-| Open Historia | 431070 | [431070-open-historia.json](./431070-open-historia.json) |
 | Open Hunting XL | 265313 | [265313-open-hunting-xl.json](./265313-open-hunting-xl.json) |
 | Open in the Groove | 144393 | [144393-open-in-the-groove.json](./144393-open-in-the-groove.json) |
 | Open Kart | 61979 | [61979-open-kart.json](./61979-open-kart.json) |
@@ -4692,7 +4687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orebody: Binder's Tale | 215028 | [215028-orebody-binders-tale.json](./215028-orebody-binders-tale.json) |
 | Orebody: Sand Ripples | 304241 | [304241-orebody-sand-ripples.json](./304241-orebody-sand-ripples.json) |
 | Orebound | 316787 | [316787-orebound.json](./316787-orebound.json) |
-| Orecatraz | 431010 | [431010-orecatraz.json](./431010-orecatraz.json) |
 | Oreflux | 373331 | [373331-oreflux.json](./373331-oreflux.json) |
 | Oregon | 213729 | [213729-oregon.json](./213729-oregon.json) |
 | Oregon Trail II | 47099 | [47099-oregon-trail-ii.json](./47099-oregon-trail-ii.json) |
@@ -6059,7 +6053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OutlawZ: Headhunter | 292362 | [292362-outlawz-headhunter.json](./292362-outlawz-headhunter.json) |
 | Outlets Rush | 297247 | [297247-outlets-rush.json](./297247-outlets-rush.json) |
 | Outlier | 159943 | [159943-outlier.json](./159943-outlier.json) |
-| Outlier | 431129 | [431129-outlier.json](./431129-outlier.json) |
 | Outliers: Incrementum | 425175 | [425175-outliers-incrementum.json](./425175-outliers-incrementum.json) |
 | Outline | 134343 | [134343-outline.json](./134343-outline.json) |
 | Outline | 90264 | [90264-outline.json](./90264-outline.json) |
