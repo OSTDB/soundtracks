@@ -522,7 +522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lad | 86154 | [86154-lad.json](./86154-lad.json) |
 | Lad 2024 | 315333 | [315333-lad-2024.json](./315333-lad-2024.json) |
 | Lada Racing Club | 58372 | [58372-lada-racing-club.json](./58372-lada-racing-club.json) |
-| Ladder | 431223 | [431223-ladder.json](./431223-ladder.json) |
 | Ladder Box | 155888 | [155888-ladder-box.json](./155888-ladder-box.json) |
 | Ladder Climbing | 301818 | [301818-ladder-climbing.json](./301818-ladder-climbing.json) |
 | Ladder it Up! | 304640 | [304640-ladder-it-up.json](./304640-ladder-it-up.json) |
@@ -1112,7 +1111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lapsi | 120337 | [120337-lapsi.json](./120337-lapsi.json) |
 | Lapso | 126618 | [126618-lapso.json](./126618-lapso.json) |
 | Lapso: Nimbo | 135793 | [135793-lapso-nimbo.json](./135793-lapso-nimbo.json) |
-| Lapsus | 431298 | [431298-lapsus.json](./431298-lapsus.json) |
 | Laptick | 56741 | [56741-laptick.json](./56741-laptick.json) |
 | Laptick 2 | 56742 | [56742-laptick-2.json](./56742-laptick-2.json) |
 | Laptop Architect | 406482 | [406482-laptop-architect.json](./406482-laptop-architect.json) |
@@ -3856,6 +3854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LEGO Star Wars: The Skywalker Saga - Trooper Pack | 201140 | [201140-lego-star-wars-the-skywalker-saga-trooper-pack.json](./201140-lego-star-wars-the-skywalker-saga-trooper-pack.json) |
 | Lego Star Wars: The Skywalker Saga Starkiller Update | 254253 | [254253-lego-star-wars-the-skywalker-saga-starkiller-update.json](./254253-lego-star-wars-the-skywalker-saga-starkiller-update.json) |
 | LEGO Star Wars: The Video Game | 229840 | [229840-lego-star-wars-the-video-game.json](./229840-lego-star-wars-the-video-game.json) |
+| LEGO Star Wars: The Yoda Chronicles | 433287 | [433287-lego-star-wars-the-yoda-chronicles.json](./433287-lego-star-wars-the-yoda-chronicles.json) |
 | LEGO Studios Backlot | 125320 | [125320-lego-studios-backlot.json](./125320-lego-studios-backlot.json) |
 | LEGO Stunt Rally | 265050 | [265050-lego-stunt-rally.json](./265050-lego-stunt-rally.json) |
 | LEGO Stunt Rally | 4112 | [4112-lego-stunt-rally.json](./4112-lego-stunt-rally.json) |
@@ -9083,7 +9082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Los Angeles Police Department | 418816 | [418816-los-angeles-police-department.json](./418816-los-angeles-police-department.json) |
 | Los Angeles SWAT | 13012 | [13012-los-angeles-swat.json](./13012-los-angeles-swat.json) |
 | Los Cops | 154152 | [154152-los-cops.json](./154152-los-cops.json) |
-| Los Cuentos de Frox | 431179 | [431179-los-cuentos-de-frox.json](./431179-los-cuentos-de-frox.json) |
 | Los Disneys 2.0 | 414433 | [414433-los-disneys-2-0.json](./414433-los-disneys-2-0.json) |
 | Los Inhumanos | 70137 | [70137-los-inhumanos.json](./70137-los-inhumanos.json) |
 | Los Justicieros (Zorton Brothers) | 119398 | [119398-los-justicieros-zorton-brothers.json](./119398-los-justicieros-zorton-brothers.json) |
@@ -9585,6 +9583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Liminal | 348567 | [348567-lost-liminal.json](./348567-lost-liminal.json) |
 | Lost Little Things | 389912 | [389912-lost-little-things.json](./389912-lost-little-things.json) |
 | Lost Lives | 235380 | [235380-lost-lives.json](./235380-lost-lives.json) |
+| Lost Location Custom Night | 433550 | [433550-lost-location-custom-night.json](./433550-lost-location-custom-night.json) |
 | Lost Lost Lost | 330507 | [330507-lost-lost-lost.json](./330507-lost-lost-lost.json) |
 | Lost Love Island | 278148 | [278148-lost-love-island.json](./278148-lost-love-island.json) |
 | Lost Luggage | 18501 | [18501-lost-luggage.json](./18501-lost-luggage.json) |
@@ -11147,7 +11146,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen World of Color | 341189 | [341189-lumen-world-of-color.json](./341189-lumen-world-of-color.json) |
 | Lumen: The Last Hope | 365612 | [365612-lumen-the-last-hope.json](./365612-lumen-the-last-hope.json) |
 | Lumen. | 124596 | [124596-lumen.json](./124596-lumen.json) |
-| Lumen’s Call | 431342 | [431342-lumen-s-call.json](./431342-lumen-s-call.json) |
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
 | Lumenfall | 424259 | [424259-lumenfall.json](./424259-lumenfall.json) |
 | Lumenfall | 428572 | [428572-lumenfall.json](./428572-lumenfall.json) |
