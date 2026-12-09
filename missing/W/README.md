@@ -7742,6 +7742,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizard Hunter 2348 | 55743 | [55743-wizard-hunter-2348.json](./55743-wizard-hunter-2348.json) |
 | Wizard Hunter: The End of the Magic World | 283218 | [283218-wizard-hunter-the-end-of-the-magic-world.json](./283218-wizard-hunter-the-end-of-the-magic-world.json) |
 | Wizard is Rolling | 197799 | [197799-wizard-is-rolling.json](./197799-wizard-is-rolling.json) |
+| Wizard Jars: Tidy Up Together | 433817 | [433817-wizard-jars-tidy-up-together.json](./433817-wizard-jars-tidy-up-together.json) |
 | Wizard King | 29840 | [29840-wizard-king.json](./29840-wizard-king.json) |
 | Wizard Lady | 248929 | [248929-wizard-lady.json](./248929-wizard-lady.json) |
 | Wizard Land | 205842 | [205842-wizard-land.json](./205842-wizard-land.json) |
