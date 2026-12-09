@@ -171,6 +171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qlrz | 134514 | [134514-qlrz.json](./134514-qlrz.json) |
 | Qlute | 307550 | [307550-qlute.json](./307550-qlute.json) |
 | QMC: Puritan | 272127 | [272127-qmc-puritan.json](./272127-qmc-puritan.json) |
+| Qodam: Demon Unleashed | 433998 | [433998-qodam-demon-unleashed.json](./433998-qodam-demon-unleashed.json) |
 | Qomp | 142475 | [142475-qomp.json](./142475-qomp.json) |
 | Qomp2 | 263923 | [263923-qomp2.json](./263923-qomp2.json) |
 | QontoWars | 190492 | [190492-qontowars.json](./190492-qontowars.json) |
