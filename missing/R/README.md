@@ -903,6 +903,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragdoll Funhouse | 202532 | [202532-ragdoll-funhouse.json](./202532-ragdoll-funhouse.json) |
 | Ragdoll Game | 212170 | [212170-ragdoll-game.json](./212170-ragdoll-game.json) |
 | Ragdoll Homicide | 409116 | [409116-ragdoll-homicide.json](./409116-ragdoll-homicide.json) |
+| Ragdoll Hotel Simulator | 434028 | [434028-ragdoll-hotel-simulator.json](./434028-ragdoll-hotel-simulator.json) |
 | Ragdoll House Wrecker 3D | 96820 | [96820-ragdoll-house-wrecker-3d.json](./96820-ragdoll-house-wrecker-3d.json) |
 | Ragdoll Kanojo | 174117 | [174117-ragdoll-kanojo.json](./174117-ragdoll-kanojo.json) |
 | Ragdoll Kart Simulator 2026 | 420647 | [420647-ragdoll-kart-simulator-2026.json](./420647-ragdoll-kart-simulator-2026.json) |
@@ -5768,6 +5769,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remnant: Planar Wars 3D | 138433 | [138433-remnant-planar-wars-3d.json](./138433-remnant-planar-wars-3d.json) |
 | Remnants | 134335 | [134335-remnants.json](./134335-remnants.json) |
 | Remnants | 168318 | [168318-remnants.json](./168318-remnants.json) |
+| Remnants in the Water | 434026 | [434026-remnants-in-the-water.json](./434026-remnants-in-the-water.json) |
 | Remnants of a Beautiful Day | 94055 | [94055-remnants-of-a-beautiful-day.json](./94055-remnants-of-a-beautiful-day.json) |
 | Remnants of a Scare | 387611 | [387611-remnants-of-a-scare.json](./387611-remnants-of-a-scare.json) |
 | Remnants of Calandria | 325223 | [325223-remnants-of-calandria.json](./325223-remnants-of-calandria.json) |
@@ -12092,6 +12094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rollossus | 115372 | [115372-rollossus.json](./115372-rollossus.json) |
 | Rollout | 31870 | [31870-rollout.json](./31870-rollout.json) |
 | Rollout Inline | 418263 | [418263-rollout-inline.json](./418263-rollout-inline.json) |
+| Rollout Rally | 434030 | [434030-rollout-rally.json](./434030-rollout-rally.json) |
 | Rollover | 337008 | [337008-rollover.json](./337008-rollover.json) |
 | RollOver | 72302 | [72302-rollover.json](./72302-rollover.json) |
 | Rollover Alien | 358490 | [358490-rollover-alien.json](./358490-rollover-alien.json) |
