@@ -8275,6 +8275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadowy Contracts | 116741 | [116741-shadowy-contracts.json](./116741-shadowy-contracts.json) |
 | Shadowy Forest | 268608 | [268608-shadowy-forest.json](./268608-shadowy-forest.json) |
 | Shadwen | 14747 | [14747-shadwen.json](./14747-shadwen.json) |
+| Shady & the Bees | 434378 | [434378-shady-and-the-bees.json](./434378-shady-and-the-bees.json) |
 | Shady Brook | 27603 | [27603-shady-brook.json](./27603-shady-brook.json) |
 | Shady Brook - A Dark Mystery Text Adventure | 30903 | [30903-shady-brook-a-dark-mystery-text-adventure.json](./30903-shady-brook-a-dark-mystery-text-adventure.json) |
 | Shady Business | 195198 | [195198-shady-business.json](./195198-shady-business.json) |
@@ -26369,6 +26370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sportsman's Pack: Cabela's Big Game Hunter 2005 & Rapala Pro Fishing | 78930 | [78930-sportsmans-pack-cabelas-big-game-hunter-2005-and-rapala-pro-fishing.json](./78930-sportsmans-pack-cabelas-big-game-hunter-2005-and-rapala-pro-fishing.json) |
 | Sportsman's Paradise 2 | 126293 | [126293-sportsmans-paradise-2.json](./126293-sportsmans-paradise-2.json) |
 | Sportvida CyberDash | 332914 | [332914-sportvida-cyberdash.json](./332914-sportvida-cyberdash.json) |
+| Sportvida Foodimals | 434396 | [434396-sportvida-foodimals.json](./434396-sportvida-foodimals.json) |
 | Sporty Games | 188899 | [188899-sporty-games.json](./188899-sporty-games.json) |
 | Sporty Peppers | 227621 | [227621-sporty-peppers.json](./227621-sporty-peppers.json) |
 | Spot | 119584 | [119584-spot.json](./119584-spot.json) |
@@ -27284,6 +27286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stab! | 396322 | [396322-stab.json](./396322-stab.json) |
 | Stabby Cats | 159734 | [159734-stabby-cats.json](./159734-stabby-cats.json) |
 | Stabby Machine | 102910 | [102910-stabby-machine.json](./102910-stabby-machine.json) |
+| Stabby Stabby Loot Loot | 434398 | [434398-stabby-stabby-loot-loot.json](./434398-stabby-stabby-loot-loot.json) |
 | Stabby the Clown | 176774 | [176774-stabby-the-clown.json](./176774-stabby-the-clown.json) |
 | Stäbe Anordnen | 387845 | [387845-stabe-anordnen.json](./387845-stabe-anordnen.json) |
 | Stabfish 2 | 200190 | [200190-stabfish-2.json](./200190-stabfish-2.json) |
@@ -27864,6 +27867,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Hacker | 197364 | [197364-star-hacker.json](./197364-star-hacker.json) |
 | Star Hammer Tactics | 52860 | [52860-star-hammer-tactics.json](./52860-star-hammer-tactics.json) |
 | Star Haul Tycoon | 409592 | [409592-star-haul-tycoon.json](./409592-star-haul-tycoon.json) |
+| Star Haven | 434429 | [434429-star-haven.json](./434429-star-haven.json) |
 | Star Hawk | 40445 | [40445-star-hawk.json](./40445-star-hawk.json) |
 | Star Head | 214117 | [214117-star-head.json](./214117-star-head.json) |
 | Star Healer | 174679 | [174679-star-healer.json](./174679-star-healer.json) |
@@ -34111,6 +34115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sugar Daddy Support | 268614 | [268614-sugar-daddy-support.json](./268614-sugar-daddy-support.json) |
 | Sugar Drops | 61048 | [61048-sugar-drops.json](./61048-sugar-drops.json) |
 | Sugar Fever | 26629 | [26629-sugar-fever.json](./26629-sugar-fever.json) |
+| Sugar Front | 434410 | [434410-sugar-front.json](./434410-sugar-front.json) |
 | Sugar Fruits | 276604 | [276604-sugar-fruits.json](./276604-sugar-fruits.json) |
 | Sugar Ghouls | 374961 | [374961-sugar-ghouls.json](./374961-sugar-ghouls.json) |
 | Sugar Girls | 258826 | [258826-sugar-girls.json](./258826-sugar-girls.json) |
@@ -39315,6 +39320,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Surf's Up | 381757 | [381757-surfs-up.json](./381757-surfs-up.json) |
 | Surf's Up | 4191 | [4191-surfs-up.json](./4191-surfs-up.json) |
 | Surface | 395545 | [395545-surface.json](./395545-surface.json) |
+| Surface Breach | 434392 | [434392-surface-breach.json](./434392-surface-breach.json) |
 | Surface Breaker | 383954 | [383954-surface-breaker.json](./383954-surface-breaker.json) |
 | Surface Labyrinth Kurumabu | 369091 | [369091-surface-labyrinth-kurumabu.json](./369091-surface-labyrinth-kurumabu.json) |
 | Surface Level | 315134 | [315134-surface-level.json](./315134-surface-level.json) |
@@ -40262,6 +40268,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SwarmsurgE | 258411 | [258411-swarmsurge.json](./258411-swarmsurge.json) |
 | Swarmtide | 433330 | [433330-swarmtide.json](./433330-swarmtide.json) |
 | Swarmvore | 428931 | [428931-swarmvore.json](./428931-swarmvore.json) |
+| Swarmwake | 434399 | [434399-swarmwake.json](./434399-swarmwake.json) |
 | Swarog | 92950 | [92950-swarog.json](./92950-swarog.json) |
 | Swashbuckler | 23233 | [23233-swashbuckler.json](./23233-swashbuckler.json) |
 | Swashbuckler's Xmas | 286318 | [286318-swashbucklers-xmas.json](./286318-swashbucklers-xmas.json) |
