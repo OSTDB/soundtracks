@@ -1109,7 +1109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echolink: Recursion | 406946 | [406946-echolink-recursion.json](./406946-echolink-recursion.json) |
 | Echolocaution | 145171 | [145171-echolocaution.json](./145171-echolocaution.json) |
 | Echomnesia | 346537 | [346537-echomnesia.json](./346537-echomnesia.json) |
-| EchoMon: Pack & Stack | 430514 | [430514-echomon-pack-and-stack.json](./430514-echomon-pack-and-stack.json) |
 | Echoria: Ancient Echoes | 125115 | [125115-echoria-ancient-echoes.json](./125115-echoria-ancient-echoes.json) |
 | Echoris | 423810 | [423810-echoris.json](./423810-echoris.json) |
 | Echos in the Dark | 266621 | [266621-echos-in-the-dark.json](./266621-echos-in-the-dark.json) |
@@ -1171,7 +1170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eclipsed Remnant | 385912 | [385912-eclipsed-remnant.json](./385912-eclipsed-remnant.json) |
 | Eclipsed Terror | 422535 | [422535-eclipsed-terror.json](./422535-eclipsed-terror.json) |
 | Eclipsic | 341111 | [341111-eclipsic.json](./341111-eclipsic.json) |
-| Eclipsing Binary Star | 430611 | [430611-eclipsing-binary-star.json](./430611-eclipsing-binary-star.json) |
 | Ecliptic | 337151 | [337151-ecliptic.json](./337151-ecliptic.json) |
 | Ecliptica | 398001 | [398001-ecliptica.json](./398001-ecliptica.json) |
 | Eclosion | 266695 | [266695-eclosion.json](./266695-eclosion.json) |
@@ -3498,7 +3496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emerald & Mrs. Ghost: The Ship that Never Returns | 113591 | [113591-emerald-and-mrs-ghost-the-ship-that-never-returns.json](./113591-emerald-and-mrs-ghost-the-ship-that-never-returns.json) |
 | Emerald Ambush | 257295 | [257295-emerald-ambush.json](./257295-emerald-ambush.json) |
 | Emerald Bathhouse | 268776 | [268776-emerald-bathhouse.json](./268776-emerald-bathhouse.json) |
-| Emerald Battle Paradise | 430694 | [430694-emerald-battle-paradise.json](./430694-emerald-battle-paradise.json) |
 | Emerald Blue | 376361 | [376361-emerald-blue.json](./376361-emerald-blue.json) |
 | Emerald Caravan | 279139 | [279139-emerald-caravan.json](./279139-emerald-caravan.json) |
 | Emerald City | 257139 | [257139-emerald-city.json](./257139-emerald-city.json) |
@@ -5537,7 +5534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Era of Miracles | 124167 | [124167-era-of-miracles.json](./124167-era-of-miracles.json) |
 | Era of Newborns | 113190 | [113190-era-of-newborns.json](./113190-era-of-newborns.json) |
 | Era of Samurai: Code of Love | 163356 | [163356-era-of-samurai-code-of-love.json](./163356-era-of-samurai-code-of-love.json) |
-| Era of Shadows | 430566 | [430566-era-of-shadows.json](./430566-era-of-shadows.json) |
 | Era of Survival | 129311 | [129311-era-of-survival.json](./129311-era-of-survival.json) |
 | Era of War | 187059 | [187059-era-of-war.json](./187059-era-of-war.json) |
 | Era One | 258333 | [258333-era-one.json](./258333-era-one.json) |
@@ -7237,7 +7233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Etiquette Elegance | 346195 | [346195-etiquette-elegance.json](./346195-etiquette-elegance.json) |
 | Eto | 339774 | [339774-eto.json](./339774-eto.json) |
 | Eto King | 259711 | [259711-eto-king.json](./259711-eto-king.json) |
-| Eto ni Naritai Neko | 430512 | [430512-eto-ni-naritai-neko.json](./430512-eto-ni-naritai-neko.json) |
 | Eto-cetera In no Maki | 113729 | [113729-eto-cetera-in-no-maki.json](./113729-eto-cetera-in-no-maki.json) |
 | Eto-cetera You no Maki | 344267 | [344267-eto-cetera-you-no-maki.json](./344267-eto-cetera-you-no-maki.json) |
 | Etoile Princesse | 70834 | [70834-etoile-princesse.json](./70834-etoile-princesse.json) |
@@ -7434,7 +7429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Europa Universalis III: In Nomine | 684 | [684-europa-universalis-iii-in-nomine.json](./684-europa-universalis-iii-in-nomine.json) |
 | Europa Universalis III: Napoleon's Ambition | 10269 | [10269-europa-universalis-iii-napoleons-ambition.json](./10269-europa-universalis-iii-napoleons-ambition.json) |
 | Europa Universalis IV Collection | 52968 | [52968-europa-universalis-iv-collection.json](./52968-europa-universalis-iv-collection.json) |
-| Europa Universalis IV: 10th Anniversary Community Music Pack | 430591 | [430591-europa-universalis-iv-10th-anniversary-community-music-pack.json](./430591-europa-universalis-iv-10th-anniversary-community-music-pack.json) |
 | Europa Universalis IV: American Dream | 170118 | [170118-europa-universalis-iv-american-dream.json](./170118-europa-universalis-iv-american-dream.json) |
 | Europa Universalis IV: Art of War | 10282 | [10282-europa-universalis-iv-art-of-war.json](./10282-europa-universalis-iv-art-of-war.json) |
 | Europa Universalis IV: Call-to-Arms Pack | 227864 | [227864-europa-universalis-iv-call-to-arms-pack.json](./227864-europa-universalis-iv-call-to-arms-pack.json) |
@@ -9453,7 +9447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Extreme Angler | 72051 | [72051-extreme-angler.json](./72051-extreme-angler.json) |
 | Extreme Assault | 50302 | [50302-extreme-assault.json](./50302-extreme-assault.json) |
 | Extreme Auto Fishing | 364426 | [364426-extreme-auto-fishing.json](./364426-extreme-auto-fishing.json) |
-| Extreme Balancer 3 | 430493 | [430493-extreme-balancer-3.json](./430493-extreme-balancer-3.json) |
 | Extreme Bankikki | 204247 | [204247-extreme-bankikki.json](./204247-extreme-bankikki.json) |
 | Extreme Basketball | 86104 | [86104-extreme-basketball.json](./86104-extreme-basketball.json) |
 | Extreme Bike X | 213142 | [213142-extreme-bike-x.json](./213142-extreme-bike-x.json) |
