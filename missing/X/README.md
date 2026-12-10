@@ -1117,7 +1117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme League | 113803 | [113803-xtreme-league.json](./113803-xtreme-league.json) |
 | Xtreme Motorbikes | 174913 | [174913-xtreme-motorbikes.json](./174913-xtreme-motorbikes.json) |
 | Xtreme Paddleball | 89394 | [89394-xtreme-paddleball.json](./89394-xtreme-paddleball.json) |
-| Xtreme Paintball Wars | 430113 | [430113-xtreme-paintball-wars.json](./430113-xtreme-paintball-wars.json) |
 | Xtreme Racer | 91106 | [91106-xtreme-racer.json](./91106-xtreme-racer.json) |
 | XTreme Racing | 94272 | [94272-xtreme-racing.json](./94272-xtreme-racing.json) |
 | Xtreme Rally | 28136 | [28136-xtreme-rally.json](./28136-xtreme-rally.json) |
