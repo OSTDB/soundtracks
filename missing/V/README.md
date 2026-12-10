@@ -2184,7 +2184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victordle | 388749 | [388749-victordle.json](./388749-victordle.json) |
 | Victoria | 113452 | [113452-victoria.json](./113452-victoria.json) |
 | Victoria 3: American Buildings Pack | 258895 | [258895-victoria-3-american-buildings-pack.json](./258895-victoria-3-american-buildings-pack.json) |
-| Victoria 3: Charters of Commerce | 430624 | [430624-victoria-3-charters-of-commerce.json](./430624-victoria-3-charters-of-commerce.json) |
 | Victoria 3: Colossus of the South | 273972 | [273972-victoria-3-colossus-of-the-south.json](./273972-victoria-3-colossus-of-the-south.json) |
 | Victoria 3: Dawn of Wonder | 258894 | [258894-victoria-3-dawn-of-wonder.json](./258894-victoria-3-dawn-of-wonder.json) |
 | Victoria 3: Day One Edition | 218886 | [218886-victoria-3-day-one-edition.json](./218886-victoria-3-day-one-edition.json) |
@@ -2192,7 +2191,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victoria 3: Melodies for the Masses Music Pack | 258892 | [258892-victoria-3-melodies-for-the-masses-music-pack.json](./258892-victoria-3-melodies-for-the-masses-music-pack.json) |
 | Victoria 3: Pivot of Empire | 419167 | [419167-victoria-3-pivot-of-empire.json](./419167-victoria-3-pivot-of-empire.json) |
 | Victoria 3: Sphere of Influence | 258893 | [258893-victoria-3-sphere-of-influence.json](./258893-victoria-3-sphere-of-influence.json) |
-| Victoria 3: The Great Wave | 430623 | [430623-victoria-3-the-great-wave.json](./430623-victoria-3-the-great-wave.json) |
 | Victoria 3: Trains Bonus Pack | 289852 | [289852-victoria-3-trains-bonus-pack.json](./289852-victoria-3-trains-bonus-pack.json) |
 | Victoria 3: Update 1.2 | 240900 | [240900-victoria-3-update-1-2.json](./240900-victoria-3-update-1-2.json) |
 | Victoria 3: Voice of the People | 247786 | [247786-victoria-3-voice-of-the-people.json](./247786-victoria-3-voice-of-the-people.json) |
@@ -2520,7 +2518,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viking Raider | 24666 | [24666-viking-raider.json](./24666-viking-raider.json) |
 | Viking Raiders | 415427 | [415427-viking-raiders.json](./415427-viking-raiders.json) |
 | Viking Rise | 246290 | [246290-viking-rise.json](./246290-viking-rise.json) |
-| Viking Run | 430613 | [430613-viking-run.json](./430613-viking-run.json) |
 | Viking Rush: Clan Defenders' Glory Clash Chronicle | 235147 | [235147-viking-rush-clan-defenders-glory-clash-chronicle.json](./235147-viking-rush-clan-defenders-glory-clash-chronicle.json) |
 | Viking Saga: The Cursed Ring | 34113 | [34113-viking-saga-the-cursed-ring.json](./34113-viking-saga-the-cursed-ring.json) |
 | Viking Sisters | 117812 | [117812-viking-sisters.json](./117812-viking-sisters.json) |
@@ -3972,7 +3969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volatility | 415551 | [415551-volatility.json](./415551-volatility.json) |
 | Volcan Defend the Tower | 110481 | [110481-volcan-defend-the-tower.json](./110481-volcan-defend-the-tower.json) |
 | Volcanewt | 304572 | [304572-volcanewt.json](./304572-volcanewt.json) |
-| Volcango | 430606 | [430606-volcango.json](./430606-volcango.json) |
 | Volcania Peaks | 254120 | [254120-volcania-peaks.json](./254120-volcania-peaks.json) |
 | Volcanic Bird: Bird Quest | 278883 | [278883-volcanic-bird-bird-quest.json](./278883-volcanic-bird-bird-quest.json) |
 | Volcanic Blocks | 108335 | [108335-volcanic-blocks.json](./108335-volcanic-blocks.json) |
