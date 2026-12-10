@@ -924,7 +924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dance Of Death | 266887 | [266887-dance-of-death.json](./266887-dance-of-death.json) |
 | Dance of Decapods | 220965 | [220965-dance-of-decapods.json](./220965-dance-of-decapods.json) |
 | Dance of Drauganna | 425480 | [425480-dance-of-drauganna.json](./425480-dance-of-drauganna.json) |
-| Dance of Elements | 430679 | [430679-dance-of-elements.json](./430679-dance-of-elements.json) |
 | Dance of the Butterflies | 412278 | [412278-dance-of-the-butterflies.json](./412278-dance-of-the-butterflies.json) |
 | Dance of the Damned | 85066 | [85066-dance-of-the-damned.json](./85066-dance-of-the-damned.json) |
 | Dance of the Stereomancer | 364692 | [364692-dance-of-the-stereomancer.json](./364692-dance-of-the-stereomancer.json) |
@@ -5199,7 +5198,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death End Re;Quest: Deluxe Bundle | 114010 | [114010-death-end-re-quest-deluxe-bundle.json](./114010-death-end-re-quest-deluxe-bundle.json) |
 | Death End Re;Quest: Dungeon Re;Quest Pack | 223547 | [223547-death-end-re-quest-dungeon-re-quest-pack.json](./223547-death-end-re-quest-dungeon-re-quest-pack.json) |
 | Death end re;Quest: Rook's Traveler Set | 223826 | [223826-death-end-re-quest-rooks-traveler-set.json](./223826-death-end-re-quest-rooks-traveler-set.json) |
-| Death End Re;Quest: Rook's Warrior Set | 430596 | [430596-death-end-re-quest-rooks-warrior-set.json](./430596-death-end-re-quest-rooks-warrior-set.json) |
 | Death Ephemera | 365951 | [365951-death-ephemera.json](./365951-death-ephemera.json) |
 | Death Escape | 148495 | [148495-death-escape.json](./148495-death-escape.json) |
 | Death Everywhere, So Save Paranoiacally | 397401 | [397401-death-everywhere-so-save-paranoiacally.json](./397401-death-everywhere-so-save-paranoiacally.json) |
@@ -5831,7 +5829,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deck of Haunts | 320726 | [320726-deck-of-haunts.json](./320726-deck-of-haunts.json) |
 | Deck of Life | 212831 | [212831-deck-of-life.json](./212831-deck-of-life.json) |
 | Deck of Memories | 348344 | [348344-deck-of-memories.json](./348344-deck-of-memories.json) |
-| Deck of Robin Hood | 430574 | [430574-deck-of-robin-hood.json](./430574-deck-of-robin-hood.json) |
 | Deck of Souls | 252356 | [252356-deck-of-souls.json](./252356-deck-of-souls.json) |
 | Deck of Stabs | 346745 | [346745-deck-of-stabs.json](./346745-deck-of-stabs.json) |
 | Deck Of The Damned | 369782 | [369782-deck-of-the-damned.json](./369782-deck-of-the-damned.json) |
@@ -7815,7 +7812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dennou Taisen: DroneZ | 202162 | [202162-dennou-taisen-dronez.json](./202162-dennou-taisen-dronez.json) |
 | Dennou Tenshi: Digital Ange | 258871 | [258871-dennou-tenshi-digital-ange.json](./258871-dennou-tenshi-digital-ange.json) |
 | Denny's Atari Remix | 305367 | [305367-dennys-atari-remix.json](./305367-dennys-atari-remix.json) |
-| Dennys | 430697 | [430697-dennys.json](./430697-dennys.json) |
 | Denos City | 385858 | [385858-denos-city.json](./385858-denos-city.json) |
 | Denovo | 348551 | [348551-denovo.json](./348551-denovo.json) |
 | Denpa Nightmares | 384987 | [384987-denpa-nightmares.json](./384987-denpa-nightmares.json) |
@@ -8068,7 +8064,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Déraciné | 103332 | [103332-deracine.json](./103332-deracine.json) |
 | Déraciné: Collector's Edition | 136701 | [136701-deracine-collectors-edition.json](./136701-deracine-collectors-edition.json) |
 | Derail | 422881 | [422881-derail.json](./422881-derail.json) |
-| Derail Party | 430562 | [430562-derail-party.json](./430562-derail-party.json) |
 | Derail Valley | 29564 | [29564-derail-valley.json](./29564-derail-valley.json) |
 | Derail: Sacrifice | 351057 | [351057-derail-sacrifice.json](./351057-derail-sacrifice.json) |
 | Derailed | 348710 | [348710-derailed.json](./348710-derailed.json) |
@@ -14039,7 +14034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doll INC | 346690 | [346690-doll-inc.json](./346690-doll-inc.json) |
 | Doll of Resurrection | 109337 | [109337-doll-of-resurrection.json](./109337-doll-of-resurrection.json) |
 | Doll Parts | 347793 | [347793-doll-parts.json](./347793-doll-parts.json) |
-| Doll Princess in the Kingdom of Toys | 430622 | [430622-doll-princess-in-the-kingdom-of-toys.json](./430622-doll-princess-in-the-kingdom-of-toys.json) |
 | Doll Recollect | 299737 | [299737-doll-recollect.json](./299737-doll-recollect.json) |
 | Doll Repair | 301201 | [301201-doll-repair.json](./301201-doll-repair.json) |
 | Doll Style: Underground Design and Dress | 328733 | [328733-doll-style-underground-design-and-dress.json](./328733-doll-style-underground-design-and-dress.json) |
@@ -18583,7 +18577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dream Records | 229745 | [229745-dream-records.json](./229745-dream-records.json) |
 | Dream Rhythm | 339568 | [339568-dream-rhythm.json](./339568-dream-rhythm.json) |
 | Dream Riders | 406861 | [406861-dream-riders.json](./406861-dream-riders.json) |
-| Dream Road: Online | 430733 | [430733-dream-road-online.json](./430733-dream-road-online.json) |
 | Dream Rose | 115211 | [115211-dream-rose.json](./115211-dream-rose.json) |
 | Dream RPG | 229599 | [229599-dream-rpg.json](./229599-dream-rpg.json) |
 | Dream Runner | 287817 | [287817-dream-runner.json](./287817-dream-runner.json) |
@@ -19260,7 +19253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drill Dozer | 6390 | [6390-drill-dozer.json](./6390-drill-dozer.json) |
 | Drill Dozer: Shifting 101 | 307352 | [307352-drill-dozer-shifting-101.json](./307352-drill-dozer-shifting-101.json) |
 | Drill Dracula: The Count Goes Down | 424347 | [424347-drill-dracula-the-count-goes-down.json](./424347-drill-dracula-the-count-goes-down.json) |
-| Drill Drill Drill | 430709 | [430709-drill-drill-drill.json](./430709-drill-drill-drill.json) |
 | Drill Hero Legend | 291899 | [291899-drill-hero-legend.json](./291899-drill-hero-legend.json) |
 | Drill Keeper | 253370 | [253370-drill-keeper.json](./253370-drill-keeper.json) |
 | Drill Killer | 128822 | [128822-drill-killer.json](./128822-drill-killer.json) |
@@ -19603,7 +19595,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drone: Remote Tactical Warfare | 43173 | [43173-drone-remote-tactical-warfare.json](./43173-drone-remote-tactical-warfare.json) |
 | Droneboi 2 | 215260 | [215260-droneboi-2.json](./215260-droneboi-2.json) |
 | Droned | 207738 | [207738-droned.json](./207738-droned.json) |
-| droned.win | 430725 | [430725-droned-win.json](./430725-droned-win.json) |
 | Dronefall | 422235 | [422235-dronefall.json](./422235-dronefall.json) |
 | DroneGlitch | 171702 | [171702-droneglitch.json](./171702-droneglitch.json) |
 | Dronelord Hyperviber | 384615 | [384615-dronelord-hyperviber.json](./384615-dronelord-hyperviber.json) |
@@ -19801,7 +19792,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drug Prince & Narcotic Girl | 239262 | [239262-drug-prince-and-narcotic-girl.json](./239262-drug-prince-and-narcotic-girl.json) |
 | Drug Prince & Narcotic Girl for Nintendo Switch | 255630 | [255630-drug-prince-and-narcotic-girl-for-nintendo-switch.json](./255630-drug-prince-and-narcotic-girl-for-nintendo-switch.json) |
 | Drug Schedule | 339226 | [339226-drug-schedule.json](./339226-drug-schedule.json) |
-| Drug Shop: Tidy Up Together | 430526 | [430526-drug-shop-tidy-up-together.json](./430526-drug-shop-tidy-up-together.json) |
 | Drug Story: The First Chapters | 324248 | [324248-drug-story-the-first-chapters.json](./324248-drug-story-the-first-chapters.json) |
 | Drug Trader Simulator | 327439 | [327439-drug-trader-simulator.json](./327439-drug-trader-simulator.json) |
 | Drug Wars | 14945 | [14945-drug-wars.json](./14945-drug-wars.json) |
