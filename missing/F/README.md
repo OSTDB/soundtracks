@@ -3852,6 +3852,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Father.io | 58074 | [58074-father-io.json](./58074-father-io.json) |
 | Father's Day Journey | 304270 | [304270-fathers-day-journey.json](./304270-fathers-day-journey.json) |
 | Father's Love | 364983 | [364983-fathers-love.json](./364983-fathers-love.json) |
+| Father's Love | 433886 | [433886-fathers-love.json](./433886-fathers-love.json) |
 | Fatherhood | 235564 | [235564-fatherhood.json](./235564-fatherhood.json) |
 | Fathers Farm | 377851 | [377851-fathers-farm.json](./377851-fathers-farm.json) |
 | Fathom | 10966 | [10966-fathom.json](./10966-fathom.json) |
