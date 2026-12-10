@@ -1791,7 +1791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GameStart Pixel Battle | 207865 | [207865-gamestart-pixel-battle.json](./207865-gamestart-pixel-battle.json) |
 | Gamestonk Simulator: Gone Rogue | 326432 | [326432-gamestonk-simulator-gone-rogue.json](./326432-gamestonk-simulator-gone-rogue.json) |
 | GameSyndicates | 404513 | [404513-gamesyndicates.json](./404513-gamesyndicates.json) |
-| GameTank Tetris | 430291 | [430291-gametank-tetris.json](./430291-gametank-tetris.json) |
 | GameTap, Cup Noodles, and Bitter Tears | 353929 | [353929-gametap-cup-noodles-and-bitter-tears.json](./353929-gametap-cup-noodles-and-bitter-tears.json) |
 | Gametrak: Dark Wind | 72072 | [72072-gametrak-dark-wind.json](./72072-gametrak-dark-wind.json) |
 | GameWhizzards | 120101 | [120101-gamewhizzards.json](./120101-gamewhizzards.json) |
@@ -2372,7 +2371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gary Lineker's Hot-Shot! | 107607 | [107607-gary-linekers-hot-shot.json](./107607-gary-linekers-hot-shot.json) |
 | Gary Lineker's Superskills | 418476 | [418476-gary-linekers-superskills.json](./418476-gary-linekers-superskills.json) |
 | Gary the Gull | 33169 | [33169-gary-the-gull.json](./33169-gary-the-gull.json) |
-| Gary the Swamp Frog's Great Geometry Adventure | 430433 | [430433-gary-the-swamp-frogs-great-geometry-adventure.json](./430433-gary-the-swamp-frogs-great-geometry-adventure.json) |
 | Gary: Dark Secrets | 376172 | [376172-gary-dark-secrets.json](./376172-gary-dark-secrets.json) |
 | Gary's Fortune Telling Tent | 318643 | [318643-garys-fortune-telling-tent.json](./318643-garys-fortune-telling-tent.json) |
 | Gary's Wild Adventure | 103920 | [103920-garys-wild-adventure.json](./103920-garys-wild-adventure.json) |
@@ -5000,7 +4998,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gin no Kanmuri Ao no Namida | 241715 | [241715-gin-no-kanmuri-ao-no-namida.json](./241715-gin-no-kanmuri-ao-no-namida.json) |
 | Gin Rummy | 179597 | [179597-gin-rummy.json](./179597-gin-rummy.json) |
 | Gin Rummy | 377838 | [377838-gin-rummy.json](./377838-gin-rummy.json) |
-| Gin Rummy | 430235 | [430235-gin-rummy.json](./430235-gin-rummy.json) |
 | Gin Rummy | 62392 | [62392-gin-rummy.json](./62392-gin-rummy.json) |
 | Gin Rummy 3D Premium | 133118 | [133118-gin-rummy-3d-premium.json](./133118-gin-rummy-3d-premium.json) |
 | Gin Rummy Classic | 370435 | [370435-gin-rummy-classic.json](./370435-gin-rummy-classic.json) |
@@ -5973,7 +5970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glove on Fight | 56983 | [56983-glove-on-fight.json](./56983-glove-on-fight.json) |
 | Glove On Fight 2: Gleam of Force | 56984 | [56984-glove-on-fight-2-gleam-of-force.json](./56984-glove-on-fight-2-gleam-of-force.json) |
 | Glove Pilot | 380537 | [380537-glove-pilot.json](./380537-glove-pilot.json) |
-| Glovebound | 430440 | [430440-glovebound.json](./430440-glovebound.json) |
 | Glover | 193728 | [193728-glover.json](./193728-glover.json) |
 | Glover | 193729 | [193729-glover.json](./193729-glover.json) |
 | Glover | 3348 | [3348-glover.json](./3348-glover.json) |
@@ -6277,7 +6273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Fetch! 2 | 84548 | [84548-go-fetch-2.json](./84548-go-fetch-2.json) |
 | Go Fight Fantastic! | 127364 | [127364-go-fight-fantastic.json](./127364-go-fight-fantastic.json) |
 | Go Figure! | 282405 | [282405-go-figure.json](./282405-go-figure.json) |
-| Go Fish | 430319 | [430319-go-fish.json](./430319-go-fish.json) |
 | Go Fish by Webfoot | 108564 | [108564-go-fish-by-webfoot.json](./108564-go-fish-by-webfoot.json) |
 | Go Fish! | 106750 | [106750-go-fish.json](./106750-go-fish.json) |
 | Go Fish! | 40717 | [40717-go-fish.json](./40717-go-fish.json) |
@@ -6432,7 +6427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go-Jin Senki | 80525 | [80525-go-jin-senki.json](./80525-go-jin-senki.json) |
 | Go-Kart | 246489 | [246489-go-kart.json](./246489-go-kart.json) |
 | Go-Kart Racing 2 | 369178 | [369178-go-kart-racing-2.json](./369178-go-kart-racing-2.json) |
-| Go-Kart Racing 3 | 430222 | [430222-go-kart-racing-3.json](./430222-go-kart-racing-3.json) |
 | Go-Kart Simulator | 326417 | [326417-go-kart-simulator.json](./326417-go-kart-simulator.json) |
 | Go-Kart Simulator | 419552 | [419552-go-kart-simulator.json](./419552-go-kart-simulator.json) |
 | Go, Diego, Go: Wolf Pup Rescue | 72293 | [72293-go-diego-go-wolf-pup-rescue.json](./72293-go-diego-go-wolf-pup-rescue.json) |
@@ -7260,6 +7254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoKaDu | 250811 | [250811-gokadu.json](./250811-gokadu.json) |
 | Gokai Awesome Simulator + | 326416 | [326416-gokai-awesome-simulator.json](./326416-gokai-awesome-simulator.json) |
 | GoKart: New Mexico | 193449 | [193449-gokart-new-mexico.json](./193449-gokart-new-mexico.json) |
+| Gökbörü Online | 434182 | [434182-gokboru-online.json](./434182-gokboru-online.json) |
 | Gokichi-kun Series: Igo Nyuumon Doujou | 239566 | [239566-gokichi-kun-series-igo-nyuumon-doujou.json](./239566-gokichi-kun-series-igo-nyuumon-doujou.json) |
 | Gokigen na Schmetterlinge | 418124 | [418124-gokigen-na-schmetterlinge.json](./418124-gokigen-na-schmetterlinge.json) |
 | Gokinjo Boukentai | 42398 | [42398-gokinjo-boukentai.json](./42398-gokinjo-boukentai.json) |
@@ -8326,7 +8321,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoPets | 203176 | [203176-gopets.json](./203176-gopets.json) |
 | GoPets: Vacation Island | 124019 | [124019-gopets-vacation-island.json](./124019-gopets-vacation-island.json) |
 | Gopher | 22764 | [22764-gopher.json](./22764-gopher.json) |
-| Gopher It | 430313 | [430313-gopher-it.json](./430313-gopher-it.json) |
 | Gopher Squish! | 70501 | [70501-gopher-squish.json](./70501-gopher-squish.json) |
 | Gophers | 185035 | [185035-gophers.json](./185035-gophers.json) |
 | Gophirith the Mirror Master | 334449 | [334449-gophirith-the-mirror-master.json](./334449-gophirith-the-mirror-master.json) |
@@ -10974,7 +10968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimoire: Manastorm - Lightning Class | 170330 | [170330-grimoire-manastorm-lightning-class.json](./170330-grimoire-manastorm-lightning-class.json) |
 | Grimoire: Manastorm - Nature Class | 170328 | [170328-grimoire-manastorm-nature-class.json](./170328-grimoire-manastorm-nature-class.json) |
 | Grimoire: Manastorm - Nether Class | 169916 | [169916-grimoire-manastorm-nether-class.json](./169916-grimoire-manastorm-nether-class.json) |
-| Grimoire: The Lost Ritual | 430234 | [430234-grimoire-the-lost-ritual.json](./430234-grimoire-the-lost-ritual.json) |
 | Grimoires & Guns | 282979 | [282979-grimoires-and-guns.json](./282979-grimoires-and-guns.json) |
 | Grimoji | 413980 | [413980-grimoji.json](./413980-grimoji.json) |
 | Grimoria | 391573 | [391573-grimoria.json](./391573-grimoria.json) |
