@@ -3003,6 +3003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bare Witness | 240551 | [240551-bare-witness.json](./240551-bare-witness.json) |
 | Bareback Reincarnation: It's Just That Easy to Brave a Different World | 263270 | [263270-bareback-reincarnation-its-just-that-easy-to-brave-a-different-world.json](./263270-bareback-reincarnation-its-just-that-easy-to-brave-a-different-world.json) |
 | Barefort | 390612 | [390612-barefort.json](./390612-barefort.json) |
+| Barely a Detective | 434411 | [434411-barely-a-detective.json](./434411-barely-a-detective.json) |
 | Barely Afloat | 123579 | [123579-barely-afloat.json](./123579-barely-afloat.json) |
 | Barely Afloat | 424453 | [424453-barely-afloat.json](./424453-barely-afloat.json) |
 | Barely Alive | 387111 | [387111-barely-alive.json](./387111-barely-alive.json) |
@@ -3402,6 +3403,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baseball Navigator | 311941 | [311941-baseball-navigator.json](./311941-baseball-navigator.json) |
 | Baseball Pro's | 279700 | [279700-baseball-pros.json](./279700-baseball-pros.json) |
 | Baseball Riot | 23479 | [23479-baseball-riot.json](./23479-baseball-riot.json) |
+| Baseball Rivals | 434408 | [434408-baseball-rivals.json](./434408-baseball-rivals.json) |
 | Baseball Scouter | 379699 | [379699-baseball-scouter.json](./379699-baseball-scouter.json) |
 | Baseball Star | 46753 | [46753-baseball-star.json](./46753-baseball-star.json) |
 | Baseball Stars | 273094 | [273094-baseball-stars.json](./273094-baseball-stars.json) |
@@ -4840,6 +4842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battlefield 6 Season 2 | 392554 | [392554-battlefield-6-season-2.json](./392554-battlefield-6-season-2.json) |
 | Battlefield 6 Season 3 | 401295 | [401295-battlefield-6-season-3.json](./401295-battlefield-6-season-3.json) |
 | Battlefield 6 Season 4 | 410995 | [410995-battlefield-6-season-4.json](./410995-battlefield-6-season-4.json) |
+| Battlefield 6 Season 5 | 434420 | [434420-battlefield-6-season-5.json](./434420-battlefield-6-season-5.json) |
 | Battlefield 6: Phantom Edition | 359864 | [359864-battlefield-6-phantom-edition.json](./359864-battlefield-6-phantom-edition.json) |
 | Battlefield 6: Season 4 Advanced Pack | 426884 | [426884-battlefield-6-season-4-advanced-pack.json](./426884-battlefield-6-season-4-advanced-pack.json) |
 | Battlefield Alliance | 52294 | [52294-battlefield-alliance.json](./52294-battlefield-alliance.json) |
@@ -13031,6 +13034,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blooming Ashes | 407540 | [407540-blooming-ashes.json](./407540-blooming-ashes.json) |
 | Blooming Business: Casino | 151543 | [151543-blooming-business-casino.json](./151543-blooming-business-casino.json) |
 | Blooming Cards | 377054 | [377054-blooming-cards.json](./377054-blooming-cards.json) |
+| Blooming Conductor | 434417 | [434417-blooming-conductor.json](./434417-blooming-conductor.json) |
 | Blooming Nightshade | 122025 | [122025-blooming-nightshade.json](./122025-blooming-nightshade.json) |
 | Blooming Panic: Full Bloom Edition | 178113 | [178113-blooming-panic-full-bloom-edition.json](./178113-blooming-panic-full-bloom-edition.json) |
 | Blooming Solitude: Priestess of Hanafuda | 423734 | [423734-blooming-solitude-priestess-of-hanafuda.json](./423734-blooming-solitude-priestess-of-hanafuda.json) |
