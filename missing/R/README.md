@@ -6337,6 +6337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Research Station | 273140 | [273140-research-station.json](./273140-research-station.json) |
 | Research Story | 168637 | [168637-research-story.json](./168637-research-story.json) |
 | Researcher | 143476 | [143476-researcher.json](./143476-researcher.json) |
+| ReSeCom | 434124 | [434124-resecom.json](./434124-resecom.json) |
 | Reseed | 372063 | [372063-reseed.json](./372063-reseed.json) |
 | Resensory | 133577 | [133577-resensory.json](./133577-resensory.json) |
 | Reservoir Dogs | 6003 | [6003-reservoir-dogs.json](./6003-reservoir-dogs.json) |
