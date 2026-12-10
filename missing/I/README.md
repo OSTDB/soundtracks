@@ -3922,6 +3922,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indiepocalypse #8 | 176539 | [176539-indiepocalypse-8.json](./176539-indiepocalypse-8.json) |
 | Indiepocalypse #80 | 417636 | [417636-indiepocalypse-80.json](./417636-indiepocalypse-80.json) |
 | Indiepocalypse #81 | 423637 | [423637-indiepocalypse-81.json](./423637-indiepocalypse-81.json) |
+| Indiepocalypse #82 | 433872 | [433872-indiepocalypse-82.json](./433872-indiepocalypse-82.json) |
 | Indies' Lies | 153219 | [153219-indies-lies.json](./153219-indies-lies.json) |
 | Indies' Lies 2: Fire Seed | 292942 | [292942-indies-lies-2-fire-seed.json](./292942-indies-lies-2-fire-seed.json) |
 | Indies' Lies: Desires Flowing | 349374 | [349374-indies-lies-desires-flowing.json](./349374-indies-lies-desires-flowing.json) |
@@ -6395,13 +6396,17 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invincible Presents: Atom Eve | 260366 | [260366-invincible-presents-atom-eve.json](./260366-invincible-presents-atom-eve.json) |
 | Invincible Tiger: The Legend of Han Tao | 15937 | [15937-invincible-tiger-the-legend-of-han-tao.json](./15937-invincible-tiger-the-legend-of-han-tao.json) |
 | Invincible Vs: Undercover and Overdressed - Skin Bundle | 411382 | [411382-invincible-vs-undercover-and-overdressed-skin-bundle.json](./411382-invincible-vs-undercover-and-overdressed-skin-bundle.json) |
+| Invincible Vs.: Agent Spider - Additional Fighter | 433847 | [433847-invincible-vs-agent-spider-additional-fighter.json](./433847-invincible-vs-agent-spider-additional-fighter.json) |
+| Invincible Vs.: Allen the Alien - Coalition Casual Skin | 433852 | [433852-invincible-vs-allen-the-alien-coalition-casual-skin.json](./433852-invincible-vs-allen-the-alien-coalition-casual-skin.json) |
 | Invincible Vs.: Angstrom - Multitudes Skin | 423931 | [423931-invincible-vs-angstrom-multitudes-skin.json](./423931-invincible-vs-angstrom-multitudes-skin.json) |
 | Invincible Vs.: Angstrom Levy - Additional Fighter | 423929 | [423929-invincible-vs-angstrom-levy-additional-fighter.json](./423929-invincible-vs-angstrom-levy-additional-fighter.json) |
 | Invincible Vs.: Atom Eve - Everyday Eve Skin | 423930 | [423930-invincible-vs-atom-eve-everyday-eve-skin.json](./423930-invincible-vs-atom-eve-everyday-eve-skin.json) |
 | Invincible Vs.: Bots & Monsters - Skin Bundle | 411380 | [411380-invincible-vs-bots-and-monsters-skin-bundle.json](./411380-invincible-vs-bots-and-monsters-skin-bundle.json) |
 | Invincible Vs.: Deluxe Edition | 400037 | [400037-invincible-vs-deluxe-edition.json](./400037-invincible-vs-deluxe-edition.json) |
 | Invincible Vs.: Dupli-Kate - Hidden Zero Skin | 411386 | [411386-invincible-vs-dupli-kate-hidden-zero-skin.json](./411386-invincible-vs-dupli-kate-hidden-zero-skin.json) |
+| Invincible Vs.: Invincible - Burger Mark Skin | 433851 | [433851-invincible-vs-invincible-burger-mark-skin.json](./433851-invincible-vs-invincible-burger-mark-skin.json) |
 | Invincible Vs.: Like Father, Like Son - Skin Bundle | 423928 | [423928-invincible-vs-like-father-like-son-skin-bundle.json](./423928-invincible-vs-like-father-like-son-skin-bundle.json) |
+| Invincible Vs.: Love, Immortalized - Skin Bundle | 433849 | [433849-invincible-vs-love-immortalized-skin-bundle.json](./433849-invincible-vs-love-immortalized-skin-bundle.json) |
 | Invincible Vs.: Rex Splode - Towel Skin | 411385 | [411385-invincible-vs-rex-splode-towel-skin.json](./411385-invincible-vs-rex-splode-towel-skin.json) |
 | Invincible Vs.: The Immortal - Additional Fighter | 410817 | [410817-invincible-vs-the-immortal-additional-fighter.json](./410817-invincible-vs-the-immortal-additional-fighter.json) |
 | Invincible Vs.: The Immortal - Honest Abe Skin | 411384 | [411384-invincible-vs-the-immortal-honest-abe-skin.json](./411384-invincible-vs-the-immortal-honest-abe-skin.json) |
@@ -7389,6 +7394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IsoCraft Story | 313641 | [313641-isocraft-story.json](./313641-isocraft-story.json) |
 | IsoCubes | 151605 | [151605-isocubes.json](./151605-isocubes.json) |
 | Isogashii Hito no Tame no Koumakyou | 365631 | [365631-isogashii-hito-no-tame-no-koumakyou.json](./365631-isogashii-hito-no-tame-no-koumakyou.json) |
+| Isogashii Hito no Tame no Youyoumu Extra | 433878 | [433878-isogashii-hito-no-tame-no-youyoumu-extra.json](./433878-isogashii-hito-no-tame-no-youyoumu-extra.json) |
 | Isoge Hero | 379573 | [379573-isoge-hero.json](./379573-isoge-hero.json) |
 | Isoge! Doraemon | 385850 | [385850-isoge-doraemon.json](./385850-isoge-doraemon.json) |
 | Isoland | 57337 | [57337-isoland.json](./57337-isoland.json) |
