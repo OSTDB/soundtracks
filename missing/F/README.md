@@ -6539,6 +6539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finger Cuts | 315830 | [315830-finger-cuts.json](./315830-finger-cuts.json) |
 | Finger Dancing | 246331 | [246331-finger-dancing.json](./246331-finger-dancing.json) |
 | Finger Dash | 253264 | [253264-finger-dash.json](./253264-finger-dash.json) |
+| Finger Dash | 434384 | [434384-finger-dash.json](./434384-finger-dash.json) |
 | Finger Derpy | 60418 | [60418-finger-derpy.json](./60418-finger-derpy.json) |
 | Finger Drift - Racing Game | 106714 | [106714-finger-drift-racing-game.json](./106714-finger-drift-racing-game.json) |
 | Finger Fitness | 187217 | [187217-finger-fitness.json](./187217-finger-fitness.json) |
@@ -14981,6 +14982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fruitimo! | 352216 | [352216-fruitimo.json](./352216-fruitimo.json) |
 | Fruitio | 294288 | [294288-fruitio.json](./294288-fruitio.json) |
 | Fruitito | 256192 | [256192-fruitito.json](./256192-fruitito.json) |
+| Fruitland | 434405 | [434405-fruitland.json](./434405-fruitland.json) |
 | FruitLand | 175135 | [175135-fruitland.json](./175135-fruitland.json) |
 | Fruits | 314413 | [314413-fruits.json](./314413-fruits.json) |
 | Fruits | 94535 | [94535-fruits.json](./94535-fruits.json) |
