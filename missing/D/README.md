@@ -3902,6 +3902,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Air | 380242 | [380242-dead-air.json](./380242-dead-air.json) |
 | Dead Air | 429518 | [429518-dead-air.json](./429518-dead-air.json) |
 | Dead Air | 433161 | [433161-dead-air.json](./433161-dead-air.json) |
+| Dead Air | 434176 | [434176-dead-air.json](./434176-dead-air.json) |
 | Dead Alliance | 36781 | [36781-dead-alliance.json](./36781-dead-alliance.json) |
 | Dead Alliance: Day One Edition | 103376 | [103376-dead-alliance-day-one-edition.json](./103376-dead-alliance-day-one-edition.json) |
 | Dead Alliance: Multiplayer Edition | 106232 | [106232-dead-alliance-multiplayer-edition.json](./106232-dead-alliance-multiplayer-edition.json) |
@@ -16548,6 +16549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dr. Psycho: Hospital Escape | 401115 | [401115-dr-psycho-hospital-escape.json](./401115-dr-psycho-hospital-escape.json) |
 | Dr. Psycho: Hospital Escape 2 | 270512 | [270512-dr-psycho-hospital-escape-2.json](./270512-dr-psycho-hospital-escape-2.json) |
 | Dr. Rabbit's Toothpaste Tower | 320989 | [320989-dr-rabbits-toothpaste-tower.json](./320989-dr-rabbits-toothpaste-tower.json) |
+| Dr. Rankenstein | 434181 | [434181-dr-rankenstein.json](./434181-dr-rankenstein.json) |
 | Dr. Rin ni Kiitemite! Koi no Happy Four Season | 203831 | [203831-dr-rin-ni-kiitemite-koi-no-happy-four-season.json](./203831-dr-rin-ni-kiitemite-koi-no-happy-four-season.json) |
 | Dr. Rin ni Kiitemite! Koi no Rin Fuusui | 65535 | [65535-dr-rin-ni-kiitemite-koi-no-rin-fuusui.json](./65535-dr-rin-ni-kiitemite-koi-no-rin-fuusui.json) |
 | Dr. Robotnik in Sonic the Hedgehog | 198517 | [198517-dr-robotnik-in-sonic-the-hedgehog.json](./198517-dr-robotnik-in-sonic-the-hedgehog.json) |
@@ -19271,6 +19273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DrillMania | 106458 | [106458-drillmania.json](./106458-drillmania.json) |
 | Drillmaster 9000 | 348012 | [348012-drillmaster-9000.json](./348012-drillmaster-9000.json) |
 | Drillmin | 186198 | [186198-drillmin.json](./186198-drillmin.json) |
+| Drillo: Digger Maze Arcade | 434156 | [434156-drillo-digger-maze-arcade.json](./434156-drillo-digger-maze-arcade.json) |
 | Drills VR | 109066 | [109066-drills-vr.json](./109066-drills-vr.json) |
 | DrillScape | 405205 | [405205-drillscape.json](./405205-drillscape.json) |
 | DrillsVR | 102878 | [102878-drillsvr.json](./102878-drillsvr.json) |
