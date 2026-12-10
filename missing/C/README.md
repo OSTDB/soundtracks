@@ -3951,7 +3951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cassandra's Journey 2: The Fifth Sun of Nostradamus | 56901 | [56901-cassandras-journey-2-the-fifth-sun-of-nostradamus.json](./56901-cassandras-journey-2-the-fifth-sun-of-nostradamus.json) |
 | Cassandra's Journey: The Legacy of Nostradamus | 64725 | [64725-cassandras-journey-the-legacy-of-nostradamus.json](./64725-cassandras-journey-the-legacy-of-nostradamus.json) |
 | Casse-Croute Deckbuilder | 399401 | [399401-casse-croute-deckbuilder.json](./399401-casse-croute-deckbuilder.json) |
-| Casserolade | 430070 | [430070-casserolade.json](./430070-casserolade.json) |
 | Cassette | 295291 | [295291-cassette.json](./295291-cassette.json) |
 | Cassette 50 | 93344 | [93344-cassette-50.json](./93344-cassette-50.json) |
 | Cassette Beasts 2002 | 404378 | [404378-cassette-beasts-2002.json](./404378-cassette-beasts-2002.json) |
@@ -5251,7 +5250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catharsis | 130144 | [130144-catharsis.json](./130144-catharsis.json) |
 | Catharsis | 195791 | [195791-catharsis.json](./195791-catharsis.json) |
 | Catharsis | 363813 | [363813-catharsis.json](./363813-catharsis.json) |
-| Catharsis: The Last of Atelier | 430149 | [430149-catharsis-the-last-of-atelier.json](./430149-catharsis-the-last-of-atelier.json) |
 | Cathderal Deer | 400279 | [400279-cathderal-deer.json](./400279-cathderal-deer.json) |
 | Cathedral | 122001 | [122001-cathedral.json](./122001-cathedral.json) |
 | Cathedral | 301338 | [301338-cathedral.json](./301338-cathedral.json) |
@@ -8169,7 +8167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chichi's Baking | 426744 | [426744-chichis-baking.json](./426744-chichis-baking.json) |
 | Chichi's Bread Run: Arcade | 426739 | [426739-chichis-bread-run-arcade.json](./426739-chichis-bread-run-arcade.json) |
 | Chichi's Idle Bakery Tycoon | 426738 | [426738-chichis-idle-bakery-tycoon.json](./426738-chichis-idle-bakery-tycoon.json) |
-| Chichi's Typing Battle | 430053 | [430053-chichis-typing-battle.json](./430053-chichis-typing-battle.json) |
 | Chick 'N Sword | 183592 | [183592-chick-n-sword.json](./183592-chick-n-sword.json) |
 | Chick Boy Adventures | 190149 | [190149-chick-boy-adventures.json](./190149-chick-boy-adventures.json) |
 | Chick Chaser | 70507 | [70507-chick-chaser.json](./70507-chick-chaser.json) |
@@ -11639,7 +11636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clean Sweep | 18159 | [18159-clean-sweep.json](./18159-clean-sweep.json) |
 | Clean Sweep | 18784 | [18784-clean-sweep.json](./18784-clean-sweep.json) |
 | Clean Sweep | 301287 | [301287-clean-sweep.json](./301287-clean-sweep.json) |
-| Clean the Bay | 430036 | [430036-clean-the-bay.json](./430036-clean-the-bay.json) |
 | Clean The Sea! | 284820 | [284820-clean-the-sea.json](./284820-clean-the-sea.json) |
 | Clean Tides | 422435 | [422435-clean-tides.json](./422435-clean-tides.json) |
 | Clean Up After Your Dog | 280427 | [280427-clean-up-after-your-dog.json](./280427-clean-up-after-your-dog.json) |
@@ -12757,7 +12753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coal Mining Inc. | 237653 | [237653-coal-mining-inc.json](./237653-coal-mining-inc.json) |
 | Coal Mining Simulator | 123805 | [123805-coal-mining-simulator.json](./123805-coal-mining-simulator.json) |
 | Coal Road | 303419 | [303419-coal-road.json](./303419-coal-road.json) |
-| Coal Rush 1990 | 430063 | [430063-coal-rush-1990.json](./430063-coal-rush-1990.json) |
 | Coal Rush: Tap a Train | 179585 | [179585-coal-rush-tap-a-train.json](./179585-coal-rush-tap-a-train.json) |
 | Coala | 14622 | [14622-coala.json](./14622-coala.json) |
 | Coalescence | 218661 | [218661-coalescence.json](./218661-coalescence.json) |
@@ -13423,7 +13418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coins Challenge | 75386 | [75386-coins-challenge.json](./75386-coins-challenge.json) |
 | Coins Collector Simulator | 188752 | [188752-coins-collector-simulator.json](./188752-coins-collector-simulator.json) |
 | Coins Collector Sport Car | 213027 | [213027-coins-collector-sport-car.json](./213027-coins-collector-sport-car.json) |
-| Coins in Place | 430130 | [430130-coins-in-place.json](./430130-coins-in-place.json) |
 | Coins Invaders | 188936 | [188936-coins-invaders.json](./188936-coins-invaders.json) |
 | Coins Muncher | 196610 | [196610-coins-muncher.json](./196610-coins-muncher.json) |
 | Coins Must Be Made | 425144 | [425144-coins-must-be-made.json](./425144-coins-must-be-made.json) |
@@ -15952,7 +15946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conspiracy Field: Snow Trap | 368389 | [368389-conspiracy-field-snow-trap.json](./368389-conspiracy-field-snow-trap.json) |
 | Conspiracy Girls | 158534 | [158534-conspiracy-girls.json](./158534-conspiracy-girls.json) |
 | Conspiracy Girls: The Madness of Madison Delaroux | 219228 | [219228-conspiracy-girls-the-madness-of-madison-delaroux.json](./219228-conspiracy-girls-the-madness-of-madison-delaroux.json) |
-| Conspiracy: Below-Zero | 430105 | [430105-conspiracy-below-zero.json](./430105-conspiracy-below-zero.json) |
 | Conspiracy: Tower Defense | 236594 | [236594-conspiracy-tower-defense.json](./236594-conspiracy-tower-defense.json) |
 | Conspiracy: Weapons of Mass Destruction | 22310 | [22310-conspiracy-weapons-of-mass-destruction.json](./22310-conspiracy-weapons-of-mass-destruction.json) |
 | Conspiracy! | 151638 | [151638-conspiracy.json](./151638-conspiracy.json) |
@@ -17283,7 +17276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corruption: Political Simulator Strategy | 271476 | [271476-corruption-political-simulator-strategy.json](./271476-corruption-political-simulator-strategy.json) |
 | Corrypt | 50797 | [50797-corrypt.json](./50797-corrypt.json) |
 | Corsair | 80501 | [80501-corsair.json](./80501-corsair.json) |
-| Corsair: Pirate Open World | 430151 | [430151-corsair-pirate-open-world.json](./430151-corsair-pirate-open-world.json) |
 | Corsair's Madness | 193095 | [193095-corsairs-madness.json](./193095-corsairs-madness.json) |
 | Corsairs Gold | 50354 | [50354-corsairs-gold.json](./50354-corsairs-gold.json) |
 | Corsairs Legacy | 172298 | [172298-corsairs-legacy.json](./172298-corsairs-legacy.json) |
@@ -17891,7 +17883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countdown: The Game | 393141 | [393141-countdown-the-game.json](./393141-countdown-the-game.json) |
 | Counter Action | 2612 | [2612-counter-action.json](./2612-counter-action.json) |
 | Counter Agents | 26372 | [26372-counter-agents.json](./26372-counter-agents.json) |
-| Counter Assault | 430148 | [430148-counter-assault.json](./430148-counter-assault.json) |
 | Counter Attack | 152291 | [152291-counter-attack.json](./152291-counter-attack.json) |
 | Counter Attack | 279009 | [279009-counter-attack.json](./279009-counter-attack.json) |
 | Counter Attack on Zombies | 397297 | [397297-counter-attack-on-zombies.json](./397297-counter-attack-on-zombies.json) |
@@ -20649,7 +20640,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cross the Road | 186057 | [186057-cross-the-road.json](./186057-cross-the-road.json) |
 | Cross the Road | 230687 | [230687-cross-the-road.json](./230687-cross-the-road.json) |
 | Cross The World | 383627 | [383627-cross-the-world.json](./383627-cross-the-world.json) |
-| Cross Tracks | 430198 | [430198-cross-tracks.json](./430198-cross-tracks.json) |
 | Cross Treasures | 67760 | [67760-cross-treasures.json](./67760-cross-treasures.json) |
 | Cross Verbix | 311958 | [311958-cross-verbix.json](./311958-cross-verbix.json) |
 | Cross Wiber: Cyber-Combat-Police | 38088 | [38088-cross-wiber-cyber-combat-police.json](./38088-cross-wiber-cyber-combat-police.json) |
@@ -21032,7 +21022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowned in Steel | 278482 | [278482-crowned-in-steel.json](./278482-crowned-in-steel.json) |
 | Crowned Sun | 423338 | [423338-crowned-sun.json](./423338-crowned-sun.json) |
 | CrownFall | 82506 | [82506-crownfall.json](./82506-crownfall.json) |
-| Crownfall: Kingdoms | 430145 | [430145-crownfall-kingdoms.json](./430145-crownfall-kingdoms.json) |
 | Crownfall: Young Hero | 373649 | [373649-crownfall-young-hero.json](./373649-crownfall-young-hero.json) |
 | Crownhold | 414112 | [414112-crownhold.json](./414112-crownhold.json) |
 | Crowning Calamity | 284332 | [284332-crowning-calamity.json](./284332-crowning-calamity.json) |
