@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,080" src="https://img.shields.io/badge/soundtracks-4%2C080-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,597" src="https://img.shields.io/badge/games-3%2C597-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 368,082" src="https://img.shields.io/badge/missing-368%2C082-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 367,870" src="https://img.shields.io/badge/missing-367%2C870-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/europa-universalis-iv-fredmans-epistles"><img src="https://i.scdn.co/image/ab67616d0000b27340d9dead3f147db1df8e1470" width="120" height="120" alt="" /></a><br /><sub><b>Europa Universalis IV: Fredman's Epistles</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lost-bitcoin"><img src="https://i.scdn.co/image/ab67616d0000b273f656a9315b0ed9229fecf9b7" width="120" height="120" alt="" /></a><br /><sub><b>Lost Bitcoin</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/syncope"><img src="https://i.scdn.co/image/ab67616d0000b273f59a86342ea50e0d283bd4cc" width="120" height="120" alt="" /></a><br /><sub><b>Syncope</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sardoinky"><img src="https://i.scdn.co/image/ab67616d0000b273d954886883a45eb85f65f6c3" width="120" height="120" alt="" /></a><br /><sub><b>Sardoinky</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/succubus-quest"><img src="https://i.scdn.co/image/ab67616d0000b2739bea9e6dd1510e8c08403de2" width="120" height="120" alt="" /></a><br /><sub><b>Succubus Quest</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/smash-hit"><img src="https://i.scdn.co/image/ab67616d0000b273a51b317a77171e17cd6aa0a6" width="120" height="120" alt="" /></a><br /><sub><b>Smash Hit</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ojol-the-game"><img src="https://i.scdn.co/image/ab67616d0000b2736dfa73afaf299752f48e2482" width="120" height="120" alt="" /></a><br /><sub><b>Ojol The Game</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ojol-the-game"><img src="https://i.scdn.co/image/ab67616d0000b2736dfa73afaf299752f48e2482" width="120" height="120" alt="" /></a><br /><sub><b>Ojol The Game</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/morbus-the-burden-of-the-apothecary"><img src="https://i.scdn.co/image/ab67616d0000b273b83179e7aa1d18e874216981" width="120" height="120" alt="" /></a><br /><sub><b>Morbus: The Burden of the Apothecary</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bit-trip-flux"><img src="https://i.scdn.co/image/ab67616d0000b273da3521ae0cd129610a7a7981" width="120" height="120" alt="" /></a><br /><sub><b>Bit.Trip Flux</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oloid"><img src="https://i.scdn.co/image/ab67616d0000b273c82071de57d894cccdb73087" width="120" height="120" alt="" /></a><br /><sub><b>Oloid</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/palworld"><img src="https://i.scdn.co/image/ab67616d0000b273d8d8fd3a5e30714df081ae15" width="120" height="120" alt="" /></a><br /><sub><b>Palworld</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/no-human-shall-pass"><img src="https://i.scdn.co/image/ab67616d0000b273f37f9d103f46fefe63978b27" width="120" height="120" alt="" /></a><br /><sub><b>No Human Shall Pass</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-ocean-like-time"><img src="https://i.scdn.co/image/ab67616d0000b27322f4977c06be4a07fa13d489" width="120" height="120" alt="" /></a><br /><sub><b>The Ocean, Like Time</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 | 15 | **Divinity: Original Sin** | [🔎 Find on Spotify](https://open.spotify.com/search/Divinity%3A%20Original%20Sin%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/5082-divinity-original-sin.json) |
 
-More in **[missing/](missing/README.md)** (368,082 games).
+More in **[missing/](missing/README.md)** (367,870 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,080 soundtracks &middot; last updated 2026-12-10T03:55:47.864Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,080 soundtracks &middot; last updated 2026-12-10T06:41:04.923Z</sub>
