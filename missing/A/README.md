@@ -628,7 +628,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Ghostly Rose | 191943 | [191943-a-ghostly-rose.json](./191943-a-ghostly-rose.json) |
 | A Ghostly Tale | 123834 | [123834-a-ghostly-tale.json](./123834-a-ghostly-tale.json) |
 | A Giant Problem | 115094 | [115094-a-giant-problem.json](./115094-a-giant-problem.json) |
-| A Gift for Hazel | 430681 | [430681-a-gift-for-hazel.json](./430681-a-gift-for-hazel.json) |
 | A Gift of War | 189341 | [189341-a-gift-of-war.json](./189341-a-gift-of-war.json) |
 | A Girl A Rain | 415766 | [415766-a-girl-a-rain.json](./415766-a-girl-a-rain.json) |
 | A Girl Adrift | 119219 | [119219-a-girl-adrift.json](./119219-a-girl-adrift.json) |
@@ -4964,7 +4963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aeschylus: Death | 379564 | [379564-aeschylus-death.json](./379564-aeschylus-death.json) |
 | Aesculap OrthoPilot Elite VR Palpation | 57031 | [57031-aesculap-orthopilot-elite-vr-palpation.json](./57031-aesculap-orthopilot-elite-vr-palpation.json) |
 | Aesir Online | 154825 | [154825-aesir-online.json](./154825-aesir-online.json) |
-| Aesirbard | 430517 | [430517-aesirbard.json](./430517-aesirbard.json) |
 | Aesop Rock's Black Hole Superette Experience | 346605 | [346605-aesop-rocks-black-hole-superette-experience.json](./346605-aesop-rocks-black-hole-superette-experience.json) |
 | Aesop's Fables | 14227 | [14227-aesops-fables.json](./14227-aesops-fables.json) |
 | Aesop's Fables: A New Approach | 123776 | [123776-aesops-fables-a-new-approach.json](./123776-aesops-fables-a-new-approach.json) |
@@ -7893,7 +7891,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alice Gear Aegis CS: Concerto of Simulatrix - Limited Edition | 198386 | [198386-alice-gear-aegis-cs-concerto-of-simulatrix-limited-edition.json](./198386-alice-gear-aegis-cs-concerto-of-simulatrix-limited-edition.json) |
 | Alice Greenfingers | 71081 | [71081-alice-greenfingers.json](./71081-alice-greenfingers.json) |
 | Alice Greenfingers 2 | 64732 | [64732-alice-greenfingers-2.json](./64732-alice-greenfingers-2.json) |
-| Alice Hole | 430644 | [430644-alice-hole.json](./430644-alice-hole.json) |
 | Alice in CyberCity | 118594 | [118594-alice-in-cybercity.json](./118594-alice-in-cybercity.json) |
 | Alice in Cyberland | 69003 | [69003-alice-in-cyberland.json](./69003-alice-in-cyberland.json) |
 | Alice in Dinerland | 257962 | [257962-alice-in-dinerland.json](./257962-alice-in-dinerland.json) |
@@ -8133,7 +8130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Crusader | 89385 | [89385-alien-crusader.json](./89385-alien-crusader.json) |
 | Alien Crush | 12492 | [12492-alien-crush.json](./12492-alien-crush.json) |
 | Alien Crush Returns | 51097 | [51097-alien-crush-returns.json](./51097-alien-crush-returns.json) |
-| Alien Crusher | 430552 | [430552-alien-crusher.json](./430552-alien-crusher.json) |
 | Alien Cube | 254779 | [254779-alien-cube.json](./254779-alien-cube.json) |
 | Alien Dawn | 141582 | [141582-alien-dawn.json](./141582-alien-dawn.json) |
 | Alien Dead | 229715 | [229715-alien-dead.json](./229715-alien-dead.json) |
@@ -9011,7 +9007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Allotropy | 169472 | [169472-allotropy.json](./169472-allotropy.json) |
 | Alloy Soldier Xenia | 225822 | [225822-alloy-soldier-xenia.json](./225822-alloy-soldier-xenia.json) |
 | Alloy: Arena | 318136 | [318136-alloy-arena.json](./318136-alloy-arena.json) |
-| Alloy::Ephemera | 430639 | [430639-alloy-ephemera.json](./430639-alloy-ephemera.json) |
 | Alloyrun | 84361 | [84361-alloyrun.json](./84361-alloyrun.json) |
 | Alloys Over Flowers | 179044 | [179044-alloys-over-flowers.json](./179044-alloys-over-flowers.json) |
 | Allrams Höjdarspel | 383025 | [383025-allrams-hojdarspel.json](./383025-allrams-hojdarspel.json) |
@@ -9389,7 +9384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alt Oxygen | 166329 | [166329-alt-oxygen.json](./166329-alt-oxygen.json) |
 | Alt Tarot | 178477 | [178477-alt-tarot.json](./178477-alt-tarot.json) |
 | Alt-G: A Lateral Thinking Game | 78168 | [78168-alt-g-a-lateral-thinking-game.json](./78168-alt-g-a-lateral-thinking-game.json) |
-| Alt-Tab Legend | 430676 | [430676-alt-tab-legend.json](./430676-alt-tab-legend.json) |
 | alt:V | 171970 | [171970-alt-v.json](./171970-alt-v.json) |
 | Alt254 | 135287 | [135287-alt254.json](./135287-alt254.json) |
 | Alta's Odyssey | 269968 | [269968-altas-odyssey.json](./269968-altas-odyssey.json) |
@@ -10213,7 +10207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | American Pool II | 90932 | [90932-american-pool-ii.json](./90932-american-pool-ii.json) |
 | American Popstar: Road to Celebrity | 68234 | [68234-american-popstar-road-to-celebrity.json](./68234-american-popstar-road-to-celebrity.json) |
 | American Pro Football | 46152 | [46152-american-pro-football.json](./46152-american-pro-football.json) |
-| American Psycho | 430534 | [430534-american-psycho.json](./430534-american-psycho.json) |
 | American Racing Games Collection | 142032 | [142032-american-racing-games-collection.json](./142032-american-racing-games-collection.json) |
 | American Rodeo: Bull Rider 2000 | 202055 | [202055-american-rodeo-bull-rider-2000.json](./202055-american-rodeo-bull-rider-2000.json) |
 | American Sign Language Tutor | 94948 | [94948-american-sign-language-tutor.json](./94948-american-sign-language-tutor.json) |
@@ -10363,8 +10356,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amigo pancho | 19498 | [19498-amigo-pancho.json](./19498-amigo-pancho.json) |
 | Amigo Pancho | 428984 | [428984-amigo-pancho.json](./428984-amigo-pancho.json) |
 | Amigo Pancho 2 | 331149 | [331149-amigo-pancho-2.json](./331149-amigo-pancho-2.json) |
-| Amigo Pancho 2: New York Party | 430682 | [430682-amigo-pancho-2-new-york-party.json](./430682-amigo-pancho-2-new-york-party.json) |
-| Amigo Pancho 3: Sheriff Sancho | 430683 | [430683-amigo-pancho-3-sheriff-sancho.json](./430683-amigo-pancho-3-sheriff-sancho.json) |
 | Amigo VR | 28675 | [28675-amigo-vr.json](./28675-amigo-vr.json) |
 | Amigo: Kebab Simulator | 243141 | [243141-amigo-kebab-simulator.json](./243141-amigo-kebab-simulator.json) |
 | Amigo: The Broken Loop | 387789 | [387789-amigo-the-broken-loop.json](./387789-amigo-the-broken-loop.json) |
@@ -13318,7 +13309,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anyone's Diary | 118160 | [118160-anyones-diary.json](./118160-anyones-diary.json) |
 | Anything but a Gun | 413019 | [413019-anything-but-a-gun.json](./413019-anything-but-a-gun.json) |
 | Anything For You | 182129 | [182129-anything-for-you.json](./182129-anything-for-you.json) |
-| Anything Goes Derby | 430571 | [430571-anything-goes-derby.json](./430571-anything-goes-derby.json) |
 | Anything Grid | 389132 | [389132-anything-grid.json](./389132-anything-grid.json) |
 | Anything Simulator | 391181 | [391181-anything-simulator.json](./391181-anything-simulator.json) |
 | Anytime Pool | 65488 | [65488-anytime-pool.json](./65488-anytime-pool.json) |
@@ -16847,7 +16837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arrow of Death: Part 2 | 24692 | [24692-arrow-of-death-part-2.json](./24692-arrow-of-death-part-2.json) |
 | Arrow of Laputa | 227979 | [227979-arrow-of-laputa.json](./227979-arrow-of-laputa.json) |
 | Arrow of Laputa: Kage Nashi Sensei to Kiron no Fuuken | 59210 | [59210-arrow-of-laputa-kage-nashi-sensei-to-kiron-no-fuuken.json](./59210-arrow-of-laputa-kage-nashi-sensei-to-kiron-no-fuuken.json) |
-| Arrow Out | 430650 | [430650-arrow-out.json](./430650-arrow-out.json) |
 | Arrow Patterns | 267361 | [267361-arrow-patterns.json](./267361-arrow-patterns.json) |
 | Arrow Point | 108726 | [108726-arrow-point.json](./108726-arrow-point.json) |
 | Arrow Puzzle Games | 415573 | [415573-arrow-puzzle-games.json](./415573-arrow-puzzle-games.json) |
@@ -16869,7 +16858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ArrowBase | 189808 | [189808-arrowbase.json](./189808-arrowbase.json) |
 | Arrowborn | 97013 | [97013-arrowborn.json](./97013-arrowborn.json) |
 | Arrowbound | 286962 | [286962-arrowbound.json](./286962-arrowbound.json) |
-| Arrowdle | 430692 | [430692-arrowdle.json](./430692-arrowdle.json) |
 | Arrowman | 389463 | [389463-arrowman.json](./389463-arrowman.json) |
 | Arrowmancer | 176690 | [176690-arrowmancer.json](./176690-arrowmancer.json) |
 | Arrowmania | 284355 | [284355-arrowmania.json](./284355-arrowmania.json) |
@@ -17457,7 +17445,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascent of Titan | 143296 | [143296-ascent-of-titan.json](./143296-ascent-of-titan.json) |
 | Ascent Quest | 264138 | [264138-ascent-quest.json](./264138-ascent-quest.json) |
 | Ascent Spirit | 84073 | [84073-ascent-spirit.json](./84073-ascent-spirit.json) |
-| Ascent: Masklings | 430491 | [430491-ascent-masklings.json](./430491-ascent-masklings.json) |
 | Ascent: Rivals | 288339 | [288339-ascent-rivals.json](./288339-ascent-rivals.json) |
 | Ascention Suvivor | 364960 | [364960-ascention-suvivor.json](./364960-ascention-suvivor.json) |
 | Ascentroid | 137916 | [137916-ascentroid.json](./137916-ascentroid.json) |
@@ -19108,7 +19095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asura's Wrath | 5495 | [5495-asuras-wrath.json](./5495-asuras-wrath.json) |
 | Asura's Wrath Episode 11.5 | 217920 | [217920-asuras-wrath-episode-11-5.json](./217920-asuras-wrath-episode-11-5.json) |
 | Asura's Wrath Episode 15.5 | 217921 | [217921-asuras-wrath-episode-15-5.json](./217921-asuras-wrath-episode-15-5.json) |
-| Asura's Wrath Native PC Port | 430667 | [430667-asuras-wrath-native-pc-port.json](./430667-asuras-wrath-native-pc-port.json) |
 | Asura's Wrath: Lost Episode 1 | 182447 | [182447-asuras-wrath-lost-episode-1.json](./182447-asuras-wrath-lost-episode-1.json) |
 | Asura's Wrath: Lost Episode 2 | 182448 | [182448-asuras-wrath-lost-episode-2.json](./182448-asuras-wrath-lost-episode-2.json) |
 | Asura's Wrath: Part IV Nirvana | 157312 | [157312-asuras-wrath-part-iv-nirvana.json](./157312-asuras-wrath-part-iv-nirvana.json) |
