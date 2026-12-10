@@ -13517,6 +13517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ape Reunion | 271267 | [271267-ape-reunion.json](./271267-ape-reunion.json) |
 | Ape Squad | 271677 | [271677-ape-squad.json](./271677-ape-squad.json) |
 | Ape vs. Caveman | 223636 | [223636-ape-vs-caveman.json](./223636-ape-vs-caveman.json) |
+| Apecalypse! | 433864 | [433864-apecalypse.json](./433864-apecalypse.json) |
 | Apees | 382249 | [382249-apees.json](./382249-apees.json) |
 | Apeiron | 20906 | [20906-apeiron.json](./20906-apeiron.json) |
 | Apeiron | 255456 | [255456-apeiron.json](./255456-apeiron.json) |
@@ -18627,6 +18628,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Dodge | 268876 | [268876-astral-dodge.json](./268876-astral-dodge.json) |
 | Astral Druids | 278002 | [278002-astral-druids.json](./278002-astral-druids.json) |
 | Astral Dusk | 347398 | [347398-astral-dusk.json](./347398-astral-dusk.json) |
+| Astral Echelons | 433856 | [433856-astral-echelons.json](./433856-astral-echelons.json) |
 | Astral Equilibrium | 140358 | [140358-astral-equilibrium.json](./140358-astral-equilibrium.json) |
 | Astral Escape | 308324 | [308324-astral-escape.json](./308324-astral-escape.json) |
 | Astral Fable | 303187 | [303187-astral-fable.json](./303187-astral-fable.json) |
