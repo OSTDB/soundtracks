@@ -5321,6 +5321,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Git Gud | 330269 | [330269-git-gud.json](./330269-git-gud.json) |
 | Git Gud | 348546 | [348546-git-gud.json](./348546-git-gud.json) |
 | Git Gud or Get Rekt | 126231 | [126231-git-gud-or-get-rekt.json](./126231-git-gud-or-get-rekt.json) |
+| Git in the Pit | 434401 | [434401-git-in-the-pit.json](./434401-git-in-the-pit.json) |
 | Git Up! | 335498 | [335498-git-up.json](./335498-git-up.json) |
 | Gitadora | 60810 | [60810-gitadora.json](./60810-gitadora.json) |
 | Gitadora Exchain | 154831 | [154831-gitadora-exchain.json](./154831-gitadora-exchain.json) |
@@ -6078,6 +6079,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glyph-Bound: Kotodama | 211653 | [211653-glyph-bound-kotodama.json](./211653-glyph-bound-kotodama.json) |
 | Glypha III | 70919 | [70919-glypha-iii.json](./70919-glypha-iii.json) |
 | Glypha: Vintage | 247701 | [247701-glypha-vintage.json](./247701-glypha-vintage.json) |
+| Glyphdrome | 434397 | [434397-glyphdrome.json](./434397-glyphdrome.json) |
 | Glyphen | 269248 | [269248-glyphen.json](./269248-glyphen.json) |
 | Glyphica: Typing Survival | 291596 | [291596-glyphica-typing-survival.json](./291596-glyphica-typing-survival.json) |
 | Glyphora | 349233 | [349233-glyphora.json](./349233-glyphora.json) |
@@ -11008,6 +11010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grind Survivors | 361967 | [361967-grind-survivors.json](./361967-grind-survivors.json) |
 | Grind TD | 389987 | [389987-grind-td.json](./389987-grind-td.json) |
 | Grind X Grind | 400552 | [400552-grind-x-grind.json](./400552-grind-x-grind.json) |
+| Grind XR | 434394 | [434394-grind-xr.json](./434394-grind-xr.json) |
 | Grind Zones | 36217 | [36217-grind-zones.json](./36217-grind-zones.json) |
 | Grindcore | 407721 | [407721-grindcore.json](./407721-grindcore.json) |
 | GrindCraft | 218110 | [218110-grindcraft.json](./218110-grindcraft.json) |
