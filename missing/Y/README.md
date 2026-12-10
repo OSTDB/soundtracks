@@ -319,7 +319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yanderella | 125858 | [125858-yanderella.json](./125858-yanderella.json) |
 | Yanderella Death Harem | 314805 | [314805-yanderella-death-harem.json](./314805-yanderella-death-harem.json) |
 | Yanderetale | 145771 | [145771-yanderetale.json](./145771-yanderetale.json) |
-| Yaneura no Kanojo | 430047 | [430047-yaneura-no-kanojo.json](./430047-yaneura-no-kanojo.json) |
 | YangBo Adventure | 81622 | [81622-yangbo-adventure.json](./81622-yangbo-adventure.json) |
 | Yangshuo Invasion | 321368 | [321368-yangshuo-invasion.json](./321368-yangshuo-invasion.json) |
 | Yánhuáng Dàlù | 130150 | [130150-yanhuang-dalu.json](./130150-yanhuang-dalu.json) |
@@ -475,7 +474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yaysuu's X-Treme Adventure | 316697 | [316697-yaysuus-x-treme-adventure.json](./316697-yaysuus-x-treme-adventure.json) |
 | Yaz | 263145 | [263145-yaz.json](./263145-yaz.json) |
 | Yazan: Lost Child | 432739 | [432739-yazan-lost-child.json](./432739-yazan-lost-child.json) |
-| Yazuke: Destroy The Halloween | 430160 | [430160-yazuke-destroy-the-halloween.json](./430160-yazuke-destroy-the-halloween.json) |
 | Yazz | 184794 | [184794-yazz.json](./184794-yazz.json) |
 | Yazzie | 141112 | [141112-yazzie.json](./141112-yazzie.json) |
 | YBit | 65790 | [65790-ybit.json](./65790-ybit.json) |
@@ -2320,7 +2318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yunhanzhi | 366115 | [366115-yunhanzhi.json](./366115-yunhanzhi.json) |
 | Yúnhuāng Xiāoyáozhuàn | 399741 | [399741-yunhuang-xiaoyaozhuan.json](./399741-yunhuang-xiaoyaozhuan.json) |
 | YunkMech | 363922 | [363922-yunkmech.json](./363922-yunkmech.json) |
-| Yuno & Dawn | 430060 | [430060-yuno-and-dawn.json](./430060-yuno-and-dawn.json) |
 | Yunodream | 349800 | [349800-yunodream.json](./349800-yunodream.json) |
 | Yunoha na Spring!: Cherishing Time | 135855 | [135855-yunoha-na-spring-cherishing-time.json](./135855-yunoha-na-spring-cherishing-time.json) |
 | Yunoha na Spring!: Mellow Times for Nintendo Switch | 136836 | [136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json](./136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json) |
