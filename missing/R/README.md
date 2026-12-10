@@ -6002,6 +6002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Repair Programming | 181140 | [181140-repair-programming.json](./181140-repair-programming.json) |
 | Repair Shop | 181317 | [181317-repair-shop.json](./181317-repair-shop.json) |
 | Repair This! | 260385 | [260385-repair-this.json](./260385-repair-this.json) |
+| Repair Your Heart | 433930 | [433930-repair-your-heart.json](./433930-repair-your-heart.json) |
 | Repair37 | 362223 | [362223-repair37.json](./362223-repair37.json) |
 | RepairBot | 114403 | [114403-repairbot.json](./114403-repairbot.json) |
 | Repairny | 204073 | [204073-repairny.json](./204073-repairny.json) |
@@ -6254,6 +6255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rescue my Queen! | 140998 | [140998-rescue-my-queen.json](./140998-rescue-my-queen.json) |
 | Rescue on Cocoa Farm | 407687 | [407687-rescue-on-cocoa-farm.json](./407687-rescue-on-cocoa-farm.json) |
 | Rescue on Fractalus! | 201 | [201-rescue-on-fractalus.json](./201-rescue-on-fractalus.json) |
+| Rescue on Playdris IV | 433862 | [433862-rescue-on-playdris-iv.json](./433862-rescue-on-playdris-iv.json) |
 | Rescue Operation | 158856 | [158856-rescue-operation.json](./158856-rescue-operation.json) |
 | Rescue Operations Simulator | 216537 | [216537-rescue-operations-simulator.json](./216537-rescue-operations-simulator.json) |
 | Rescue Ops: Wildfire | 349412 | [349412-rescue-ops-wildfire.json](./349412-rescue-ops-wildfire.json) |
@@ -8167,6 +8169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ricochet Abyss | 367458 | [367458-ricochet-abyss.json](./367458-ricochet-abyss.json) |
 | Ricochet Blur | 226453 | [226453-ricochet-blur.json](./226453-ricochet-blur.json) |
 | Ricochet Bounce | 152816 | [152816-ricochet-bounce.json](./152816-ricochet-bounce.json) |
+| Ricochet Core | 433949 | [433949-ricochet-core.json](./433949-ricochet-core.json) |
 | Ricochet Girls | 362865 | [362865-ricochet-girls.json](./362865-ricochet-girls.json) |
 | Ricochet Gun | 239536 | [239536-ricochet-gun.json](./239536-ricochet-gun.json) |
 | Ricochet HD | 52708 | [52708-ricochet-hd.json](./52708-ricochet-hd.json) |
@@ -13839,6 +13842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rule No. 1 | 146645 | [146645-rule-no-1.json](./146645-rule-no-1.json) |
 | Rule No. 2 | 199562 | [199562-rule-no-2.json](./199562-rule-no-2.json) |
 | Rule No. 3: Downpour | 411315 | [411315-rule-no-3-downpour.json](./411315-rule-no-3-downpour.json) |
+| Rule of Iron: Dark Age | 433954 | [433954-rule-of-iron-dark-age.json](./433954-rule-of-iron-dark-age.json) |
 | Rule of Rose | 7415 | [7415-rule-of-rose.json](./7415-rule-of-rose.json) |
 | Rule The Beach Volleyball | 324832 | [324832-rule-the-beach-volleyball.json](./324832-rule-the-beach-volleyball.json) |
 | Rule the Dungeon | 398777 | [398777-rule-the-dungeon.json](./398777-rule-the-dungeon.json) |
