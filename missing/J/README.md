@@ -2389,7 +2389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jingle Brawl | 210347 | [210347-jingle-brawl.json](./210347-jingle-brawl.json) |
 | Jingle Cats | 63293 | [63293-jingle-cats.json](./63293-jingle-cats.json) |
 | Jingle Flight: Santa's Sleigh | 433710 | [433710-jingle-flight-santas-sleigh.json](./433710-jingle-flight-santas-sleigh.json) |
-| Jingle Janitor | 430143 | [430143-jingle-janitor.json](./430143-jingle-janitor.json) |
 | Jingle Strike VR | 381764 | [381764-jingle-strike-vr.json](./381764-jingle-strike-vr.json) |
 | Jinglebug Journey | 409835 | [409835-jinglebug-journey.json](./409835-jinglebug-journey.json) |
 | Jingo Jango | 76140 | [76140-jingo-jango.json](./76140-jingo-jango.json) |
@@ -2962,7 +2961,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jolly Roger | 176828 | [176828-jolly-roger.json](./176828-jolly-roger.json) |
 | Jolly Rogers Pirates Rumble | 291530 | [291530-jolly-rogers-pirates-rumble.json](./291530-jolly-rogers-pirates-rumble.json) |
 | Jolly: Anniversary Edition | 418067 | [418067-jolly-anniversary-edition.json](./418067-jolly-anniversary-edition.json) |
-| Jolly: Let's Party | 430125 | [430125-jolly-lets-party.json](./430125-jolly-lets-party.json) |
 | Jolly's Hardcore Mod | 269866 | [269866-jollys-hardcore-mod.json](./269866-jollys-hardcore-mod.json) |
 | JollyRoll | 365318 | [365318-jollyroll.json](./365318-jollyroll.json) |
 | JollyWorld | 162408 | [162408-jollyworld.json](./162408-jollyworld.json) |
@@ -3158,7 +3156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey to Entorus | 215178 | [215178-journey-to-entorus.json](./215178-journey-to-entorus.json) |
 | Journey to Foundation | 239382 | [239382-journey-to-foundation.json](./239382-journey-to-foundation.json) |
 | Journey to Incrementalia | 318965 | [318965-journey-to-incrementalia.json](./318965-journey-to-incrementalia.json) |
-| Journey to Kaizo | 430172 | [430172-journey-to-kaizo.json](./430172-journey-to-kaizo.json) |
 | Journey to Kreisia | 321998 | [321998-journey-to-kreisia.json](./321998-journey-to-kreisia.json) |
 | Journey to Kreisia | 68977 | [68977-journey-to-kreisia.json](./68977-journey-to-kreisia.json) |
 | Journey to Luonto | 75943 | [75943-journey-to-luonto.json](./75943-journey-to-luonto.json) |
