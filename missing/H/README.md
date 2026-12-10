@@ -3375,6 +3375,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Havenbrook | 433336 | [433336-havenbrook.json](./433336-havenbrook.json) |
 | Havendock | 208652 | [208652-havendock.json](./208652-havendock.json) |
 | Havenfall is for Lovers | 402579 | [402579-havenfall-is-for-lovers.json](./402579-havenfall-is-for-lovers.json) |
+| Havenfall Isles | 434418 | [434418-havenfall-isles.json](./434418-havenfall-isles.json) |
 | HavenFlower: Regrets Of | 380219 | [380219-havenflower-regrets-of.json](./380219-havenflower-regrets-of.json) |
 | Havenhold | 204445 | [204445-havenhold.json](./204445-havenhold.json) |
 | Havenless | 138385 | [138385-havenless.json](./138385-havenless.json) |
