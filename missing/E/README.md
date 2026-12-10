@@ -3415,6 +3415,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emberdrift | 290952 | [290952-emberdrift.json](./290952-emberdrift.json) |
 | Emberfall | 123179 | [123179-emberfall.json](./123179-emberfall.json) |
 | Emberfall | 326838 | [326838-emberfall.json](./326838-emberfall.json) |
+| Emberfall: The Mountain's Heart | 434165 | [434165-emberfall-the-mountains-heart.json](./434165-emberfall-the-mountains-heart.json) |
 | Emberfate: Tempest of Elements | 207069 | [207069-emberfate-tempest-of-elements.json](./207069-emberfate-tempest-of-elements.json) |
 | Emberfly | 336013 | [336013-emberfly.json](./336013-emberfly.json) |
 | Embergarde | 14737 | [14737-embergarde.json](./14737-embergarde.json) |
@@ -8625,6 +8626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Excelsior | 39852 | [39852-excelsior.json](./39852-excelsior.json) |
 | Excelsior Phase One: Lysandia | 73045 | [73045-excelsior-phase-one-lysandia.json](./73045-excelsior-phase-one-lysandia.json) |
 | Excelsior Phase Two: Errondor | 68880 | [68880-excelsior-phase-two-errondor.json](./68880-excelsior-phase-two-errondor.json) |
+| Exception Conflict | 434112 | [434112-exception-conflict.json](./434112-exception-conflict.json) |
 | Exception; | 129166 | [129166-exception.json](./129166-exception.json) |
 | Excessive Speed | 36921 | [36921-excessive-speed.json](./36921-excessive-speed.json) |
 | Excessive Trim | 274438 | [274438-excessive-trim.json](./274438-excessive-trim.json) |
