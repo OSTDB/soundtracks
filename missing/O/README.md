@@ -802,7 +802,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oddworld: New 'n' Tasty - Alf's Escape | 26110 | [26110-oddworld-new-n-tasty-alfs-escape.json](./26110-oddworld-new-n-tasty-alfs-escape.json) |
 | Oddworld: New 'n' Tasty - Deluxe Edition | 132146 | [132146-oddworld-new-n-tasty-deluxe-edition.json](./132146-oddworld-new-n-tasty-deluxe-edition.json) |
 | Oddworld: New 'n' Tasty - Limited Edition | 139855 | [139855-oddworld-new-n-tasty-limited-edition.json](./139855-oddworld-new-n-tasty-limited-edition.json) |
-| Oddworld: New 'n' Tasty - Scrub Abe | 430595 | [430595-oddworld-new-n-tasty-scrub-abe.json](./430595-oddworld-new-n-tasty-scrub-abe.json) |
 | Oddworld: Soulstorm | 18357 | [18357-oddworld-soulstorm.json](./18357-oddworld-soulstorm.json) |
 | Oddworld: Soulstorm - Collector's Oddition | 146008 | [146008-oddworld-soulstorm-collectors-oddition.json](./146008-oddworld-soulstorm-collectors-oddition.json) |
 | Oddworld: Soulstorm - Day 1 Oddition | 146118 | [146118-oddworld-soulstorm-day-1-oddition.json](./146118-oddworld-soulstorm-day-1-oddition.json) |
@@ -2718,7 +2717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Brick | 87170 | [87170-one-more-brick.json](./87170-one-more-brick.json) |
 | One More Button | 106299 | [106299-one-more-button.json](./106299-one-more-button.json) |
 | One More Candle | 421889 | [421889-one-more-candle.json](./421889-one-more-candle.json) |
-| One More Case, Naomi Ishigura! | 430551 | [430551-one-more-case-naomi-ishigura.json](./430551-one-more-case-naomi-ishigura.json) |
 | One More Chance | 429553 | [429553-one-more-chance.json](./429553-one-more-chance.json) |
 | One More Claw | 422437 | [422437-one-more-claw.json](./422437-one-more-claw.json) |
 | One More Core | 399868 | [399868-one-more-core.json](./399868-one-more-core.json) |
@@ -4184,7 +4182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ops | 309749 | [309749-ops.json](./309749-ops.json) |
 | Opscam | 337156 | [337156-opscam.json](./337156-opscam.json) |
 | OpsCam: Body Cam Shooter | 345675 | [345675-opscam-body-cam-shooter.json](./345675-opscam-body-cam-shooter.json) |
-| OpSec Simulator | 430710 | [430710-opsec-simulator.json](./430710-opsec-simulator.json) |
 | Opsys | 71749 | [71749-opsys.json](./71749-opsys.json) |
 | Optasia: The Last Visit | 391034 | [391034-optasia-the-last-visit.json](./391034-optasia-the-last-visit.json) |
 | Optica | 107226 | [107226-optica.json](./107226-optica.json) |
@@ -4656,7 +4653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ore no Imouto ga Konnani Kawaii Wake ga Nai. HappyenD | 62803 | [62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json](./62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json) |
 | Ore no Imouto Maker EX: Imouto to Koi Shiyo? Portable | 197947 | [197947-ore-no-imouto-maker-ex-imouto-to-koi-shiyo-portable.json](./197947-ore-no-imouto-maker-ex-imouto-to-koi-shiyo-portable.json) |
 | Ore no Kanojo ga Gachi Hentai Sugiru | 97480 | [97480-ore-no-kanojo-ga-gachi-hentai-sugiru.json](./97480-ore-no-kanojo-ga-gachi-hentai-sugiru.json) |
-| Ore no Osananajimi ga Renai Lesson wo Shomou Shiteiru | 430720 | [430720-ore-no-osananajimi-ga-renai-lesson-wo-shomou-shiteiru.json](./430720-ore-no-osananajimi-ga-renai-lesson-wo-shomou-shiteiru.json) |
 | Ore no Ryomi 2 | 240535 | [240535-ore-no-ryomi-2.json](./240535-ore-no-ryomi-2.json) |
 | Ore no Ryouri | 44880 | [44880-ore-no-ryouri.json](./44880-ore-no-ryouri.json) |
 | Ore no Sentai Oranger | 290383 | [290383-ore-no-sentai-oranger.json](./290383-ore-no-sentai-oranger.json) |
@@ -6521,7 +6517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overpowered 2: Crux of Fate | 393627 | [393627-overpowered-2-crux-of-fate.json](./393627-overpowered-2-crux-of-fate.json) |
 | Overprint | 420163 | [420163-overprint.json](./420163-overprint.json) |
 | OverQuartz | 188246 | [188246-overquartz.json](./188246-overquartz.json) |
-| Overquota | 430558 | [430558-overquota.json](./430558-overquota.json) |
 | Overrafted! | 424487 | [424487-overrafted.json](./424487-overrafted.json) |
 | OverRapid | 75133 | [75133-overrapid.json](./75133-overrapid.json) |
 | Overreign | 117989 | [117989-overreign.json](./117989-overreign.json) |
