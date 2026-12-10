@@ -11806,6 +11806,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blobbers | 260483 | [260483-blobbers.json](./260483-blobbers.json) |
 | Blobbers | 41529 | [41529-blobbers.json](./41529-blobbers.json) |
 | Blobbers Run! | 304996 | [304996-blobbers-run.json](./304996-blobbers-run.json) |
+| Blobbers the Blob: World of Exploration | 433870 | [433870-blobbers-the-blob-world-of-exploration.json](./433870-blobbers-the-blob-world-of-exploration.json) |
 | Blobbert 64 | 336945 | [336945-blobbert-64.json](./336945-blobbert-64.json) |
 | Blobbins | 151745 | [151745-blobbins.json](./151745-blobbins.json) |
 | Blobbins 2048 | 115417 | [115417-blobbins-2048.json](./115417-blobbins-2048.json) |
@@ -12604,6 +12605,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood of Old | 28759 | [28759-blood-of-old.json](./28759-blood-of-old.json) |
 | Blood of Old: The Rise To Greatness | 307570 | [307570-blood-of-old-the-rise-to-greatness.json](./307570-blood-of-old-the-rise-to-greatness.json) |
 | Blood of Rations | 408031 | [408031-blood-of-rations.json](./408031-blood-of-rations.json) |
+| Blood of Rome | 433853 | [433853-blood-of-rome.json](./433853-blood-of-rome.json) |
 | Blood of Steel | 128481 | [128481-blood-of-steel.json](./128481-blood-of-steel.json) |
 | Blood of the Alchemists | 162839 | [162839-blood-of-the-alchemists.json](./162839-blood-of-the-alchemists.json) |
 | Blood of the Covenant | 217864 | [217864-blood-of-the-covenant.json](./217864-blood-of-the-covenant.json) |
@@ -13763,6 +13765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoB: Battle of Bots | 354898 | [354898-bob-battle-of-bots.json](./354898-bob-battle-of-bots.json) |
 | Bob.exe | 230870 | [230870-bob-exe.json](./230870-bob-exe.json) |
 | Bob's Bad Day | 14329 | [14329-bobs-bad-day.json](./14329-bobs-bad-day.json) |
+| Bob's Balloons | 433881 | [433881-bobs-balloons.json](./433881-bobs-balloons.json) |
 | Bob's Barrels | 430294 | [430294-bobs-barrels.json](./430294-bobs-barrels.json) |
 | Bob's Beaker Blobs | 383144 | [383144-bobs-beaker-blobs.json](./383144-bobs-beaker-blobs.json) |
 | Bob's Burgers Pinball | 100684 | [100684-bobs-burgers-pinball.json](./100684-bobs-burgers-pinball.json) |
@@ -14026,6 +14029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boiling Ossan Eggs! | 61811 | [61811-boiling-ossan-eggs.json](./61811-boiling-ossan-eggs.json) |
 | Boiling Over | 207168 | [207168-boiling-over.json](./207168-boiling-over.json) |
 | Boiling Point: Road to Hell | 9508 | [9508-boiling-point-road-to-hell.json](./9508-boiling-point-road-to-hell.json) |
+| Boiling Static | 433883 | [433883-boiling-static.json](./433883-boiling-static.json) |
 | Boiling Steel: Preface | 128081 | [128081-boiling-steel-preface.json](./128081-boiling-steel-preface.json) |
 | Boin | 394455 | [394455-boin.json](./394455-boin.json) |
 | Boing | 13886 | [13886-boing.json](./13886-boing.json) |
@@ -14827,6 +14831,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonzi's Solitaire | 351300 | [351300-bonzis-solitaire.json](./351300-bonzis-solitaire.json) |
 | Bonzo The Brave: Be Brave | 299269 | [299269-bonzo-the-brave-be-brave.json](./299269-bonzo-the-brave-be-brave.json) |
 | Bonzo: Escape from Olympus | 274258 | [274258-bonzo-escape-from-olympus.json](./274258-bonzo-escape-from-olympus.json) |
+| Boo & Bones: Bring the Village Back to Life | 433850 | [433850-boo-and-bones-bring-the-village-back-to-life.json](./433850-boo-and-bones-bring-the-village-back-to-life.json) |
 | Boo & Friends: Spot the Difference | 59060 | [59060-boo-and-friends-spot-the-difference.json](./59060-boo-and-friends-spot-the-difference.json) |
 | Boo Boo | 176648 | [176648-boo-boo.json](./176648-boo-boo.json) |
 | Boo Boo Bananas | 101322 | [101322-boo-boo-bananas.json](./101322-boo-boo-bananas.json) |
