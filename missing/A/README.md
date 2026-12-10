@@ -554,7 +554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Game About Cutting Grass | 425049 | [425049-a-game-about-cutting-grass.json](./425049-a-game-about-cutting-grass.json) |
 | A Game About Digging A Hole | 325554 | [325554-a-game-about-digging-a-hole.json](./325554-a-game-about-digging-a-hole.json) |
 | A Game About Digging A Hole Together | 420890 | [420890-a-game-about-digging-a-hole-together.json](./420890-a-game-about-digging-a-hole-together.json) |
-| A Game About Digging For Worms | 430257 | [430257-a-game-about-digging-for-worms.json](./430257-a-game-about-digging-for-worms.json) |
 | A Game About Dodging Balls | 389708 | [389708-a-game-about-dodging-balls.json](./389708-a-game-about-dodging-balls.json) |
 | A Game About Everbranching | 425050 | [425050-a-game-about-everbranching.json](./425050-a-game-about-everbranching.json) |
 | A Game About Farting | 425051 | [425051-a-game-about-farting.json](./425051-a-game-about-farting.json) |
@@ -1721,7 +1720,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Very British Summer | 375941 | [375941-a-very-british-summer.json](./375941-a-very-british-summer.json) |
 | A Very Corporate Escape Room | 207571 | [207571-a-very-corporate-escape-room.json](./207571-a-very-corporate-escape-room.json) |
 | A Very Dark Ride in the Proximity of the House of Mirrors | 303907 | [303907-a-very-dark-ride-in-the-proximity-of-the-house-of-mirrors.json](./303907-a-very-dark-ride-in-the-proximity-of-the-house-of-mirrors.json) |
-| A Very Hard Game | 430290 | [430290-a-very-hard-game.json](./430290-a-very-hard-game.json) |
 | A Very Long Rope to the Top of the Sky | 124616 | [124616-a-very-long-rope-to-the-top-of-the-sky.json](./124616-a-very-long-rope-to-the-top-of-the-sky.json) |
 | A Very Merry Nightmare | 338182 | [338182-a-very-merry-nightmare.json](./338182-a-very-merry-nightmare.json) |
 | A Very Ordinary Elevator Simulator | 332777 | [332777-a-very-ordinary-elevator-simulator.json](./332777-a-very-ordinary-elevator-simulator.json) |
@@ -3025,7 +3023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Accursed | 203864 | [203864-accursed.json](./203864-accursed.json) |
 | Accursed | 420709 | [420709-accursed.json](./420709-accursed.json) |
 | Accursed | 429983 | [429983-accursed.json](./429983-accursed.json) |
-| Accursed Fiend | 430292 | [430292-accursed-fiend.json](./430292-accursed-fiend.json) |
 | Accursed Isle: Survival | 358060 | [358060-accursed-isle-survival.json](./358060-accursed-isle-survival.json) |
 | Accuser | 299678 | [299678-accuser.json](./299678-accuser.json) |
 | Accuwar | 76632 | [76632-accuwar.json](./76632-accuwar.json) |
@@ -13776,7 +13773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apollo 3000: Wild Space | 144490 | [144490-apollo-3000-wild-space.json](./144490-apollo-3000-wild-space.json) |
 | Apollo Cosmic | 274341 | [274341-apollo-cosmic.json](./274341-apollo-cosmic.json) |
 | Apollo in Outer Space | 147546 | [147546-apollo-in-outer-space.json](./147546-apollo-in-outer-space.json) |
-| Apollo in the Crosshairs | 430271 | [430271-apollo-in-the-crosshairs.json](./430271-apollo-in-the-crosshairs.json) |
 | Apollo Justice: Ace Attorney | 1429 | [1429-apollo-justice-ace-attorney.json](./1429-apollo-justice-ace-attorney.json) |
 | Apollo Justice: Ace Attorney | 253010 | [253010-apollo-justice-ace-attorney.json](./253010-apollo-justice-ace-attorney.json) |
 | Apollo Justice: Ace Attorney - Appeal to Truth | 302595 | [302595-apollo-justice-ace-attorney-appeal-to-truth.json](./302595-apollo-justice-ace-attorney-appeal-to-truth.json) |
@@ -14381,7 +14377,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arbe10: Base 10 | 101096 | [101096-arbe10-base-10.json](./101096-arbe10-base-10.json) |
 | Arbeit Man in another world | 151610 | [151610-arbeit-man-in-another-world.json](./151610-arbeit-man-in-another-world.json) |
 | Arbeiten Spiel! | 239237 | [239237-arbeiten-spiel.json](./239237-arbeiten-spiel.json) |
-| Arbeitszeitbetrug | 430238 | [430238-arbeitszeitbetrug.json](./430238-arbeitszeitbetrug.json) |
 | Arbiter | 204233 | [204233-arbiter.json](./204233-arbiter.json) |
 | Arbiter | 64693 | [64693-arbiter.json](./64693-arbiter.json) |
 | Arbiter 131 | 396854 | [396854-arbiter-131.json](./396854-arbiter-131.json) |
@@ -14514,7 +14509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Archives 2: Satan of Saturn | 415720 | [415720-arcade-archives-2-satan-of-saturn.json](./415720-arcade-archives-2-satan-of-saturn.json) |
 | Arcade Archives 2: Scion | 375698 | [375698-arcade-archives-2-scion.json](./375698-arcade-archives-2-scion.json) |
 | Arcade Archives 2: Scrambled Egg | 364071 | [364071-arcade-archives-2-scrambled-egg.json](./364071-arcade-archives-2-scrambled-egg.json) |
-| Arcade Archives 2: Seicross | 430446 | [430446-arcade-archives-2-seicross.json](./430446-arcade-archives-2-seicross.json) |
 | Arcade Archives 2: Shot Rider | 429336 | [429336-arcade-archives-2-shot-rider.json](./429336-arcade-archives-2-shot-rider.json) |
 | Arcade Archives 2: Space Cyclone | 407268 | [407268-arcade-archives-2-space-cyclone.json](./407268-arcade-archives-2-space-cyclone.json) |
 | Arcade Archives 2: Space Invaders Part II | 385155 | [385155-arcade-archives-2-space-invaders-part-ii.json](./385155-arcade-archives-2-space-invaders-part-ii.json) |
@@ -14531,7 +14525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Archives 2: Top Speed | 389061 | [389061-arcade-archives-2-top-speed.json](./389061-arcade-archives-2-top-speed.json) |
 | Arcade Archives 2: Touchdown Fever | 384203 | [384203-arcade-archives-2-touchdown-fever.json](./384203-arcade-archives-2-touchdown-fever.json) |
 | Arcade Archives 2: TX-1 | 411809 | [411809-arcade-archives-2-tx-1.json](./411809-arcade-archives-2-tx-1.json) |
-| Arcade Archives 2: TX-1 V.8 | 430444 | [430444-arcade-archives-2-tx-1-v-8.json](./430444-arcade-archives-2-tx-1-v-8.json) |
 | Arcade Archives 2: V'Ball | 413937 | [413937-arcade-archives-2-vball.json](./413937-arcade-archives-2-vball.json) |
 | Arcade Archives 2: Video Hustler | 366754 | [366754-arcade-archives-2-video-hustler.json](./366754-arcade-archives-2-video-hustler.json) |
 | Arcade Archives 2: Wiz | 417316 | [417316-arcade-archives-2-wiz.json](./417316-arcade-archives-2-wiz.json) |
@@ -15054,7 +15047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Master Deluxe | 202867 | [202867-arcade-master-deluxe.json](./202867-arcade-master-deluxe.json) |
 | Arcade Moonlander | 74360 | [74360-arcade-moonlander.json](./74360-arcade-moonlander.json) |
 | Arcade Motion Classic | 230835 | [230835-arcade-motion-classic.json](./230835-arcade-motion-classic.json) |
-| Arcade Multi-Pack Vol. 1 | 430298 | [430298-arcade-multi-pack-vol-1.json](./430298-arcade-multi-pack-vol-1.json) |
 | Arcade Muscle | 73136 | [73136-arcade-muscle.json](./73136-arcade-muscle.json) |
 | Arcade Nano Altered Beast | 202872 | [202872-arcade-nano-altered-beast.json](./202872-arcade-nano-altered-beast.json) |
 | Arcade Nano Casino Games | 202874 | [202874-arcade-nano-casino-games.json](./202874-arcade-nano-casino-games.json) |
@@ -15366,7 +15358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcfall | 28686 | [28686-arcfall.json](./28686-arcfall.json) |
 | Arcflame Frontiers | 413099 | [413099-arcflame-frontiers.json](./413099-arcflame-frontiers.json) |
 | Arcforce | 193793 | [193793-arcforce.json](./193793-arcforce.json) |
-| Arch Angel | 430224 | [430224-arch-angel.json](./430224-arch-angel.json) |
 | Arch Drift | 114543 | [114543-arch-drift.json](./114543-arch-drift.json) |
 | Arch Legends | 312776 | [312776-arch-legends.json](./312776-arch-legends.json) |
 | Arch Rivals | 215083 | [215083-arch-rivals.json](./215083-arch-rivals.json) |
@@ -20045,7 +20036,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Attic | 229743 | [229743-attic.json](./229743-attic.json) |
 | Attic Antiquities | 413162 | [413162-attic-antiquities.json](./413162-attic-antiquities.json) |
 | Attic Archive | 365312 | [365312-attic-archive.json](./365312-attic-archive.json) |
-| Attkand | 430304 | [430304-attkand.json](./430304-attkand.json) |
 | Attorney of the Arcane | 241048 | [241048-attorney-of-the-arcane.json](./241048-attorney-of-the-arcane.json) |
 | Attorney Online | 290388 | [290388-attorney-online.json](./290388-attorney-online.json) |
 | Attouteki Yuugi: Mugen Souls Z | 44589 | [44589-attouteki-yuugi-mugen-souls-z.json](./44589-attouteki-yuugi-mugen-souls-z.json) |
