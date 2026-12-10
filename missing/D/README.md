@@ -742,7 +742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Damned Hand: Arcade Mode | 171069 | [171069-damned-hand-arcade-mode.json](./171069-damned-hand-arcade-mode.json) |
 | Damned Hours | 54493 | [54493-damned-hours.json](./54493-damned-hours.json) |
 | Damned House | 280669 | [280669-damned-house.json](./280669-damned-house.json) |
-| Damning Details | 430196 | [430196-damning-details.json](./430196-damning-details.json) |
 | Damnosaur | 112789 | [112789-damnosaur.json](./112789-damnosaur.json) |
 | Damnview Stories: No Vacancy | 146092 | [146092-damnview-stories-no-vacancy.json](./146092-damnview-stories-no-vacancy.json) |
 | Damnview: Built From Nothing | 107269 | [107269-damnview-built-from-nothing.json](./107269-damnview-built-from-nothing.json) |
@@ -3256,7 +3255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dawn of the Monsters: Full Game plus Arcade + Character DLC Pack Bundle | 263530 | [263530-dawn-of-the-monsters-full-game-plus-arcade-character-dlc-pack-bundle.json](./263530-dawn-of-the-monsters-full-game-plus-arcade-character-dlc-pack-bundle.json) |
 | Dawn of the Others | 158131 | [158131-dawn-of-the-others.json](./158131-dawn-of-the-others.json) |
 | Dawn of the Robot Empire | 33271 | [33271-dawn-of-the-robot-empire.json](./33271-dawn-of-the-robot-empire.json) |
-| Dawn of the Rotten | 430081 | [430081-dawn-of-the-rotten.json](./430081-dawn-of-the-rotten.json) |
 | Dawn of the Saviours | 50813 | [50813-dawn-of-the-saviours.json](./50813-dawn-of-the-saviours.json) |
 | Dawn of the Tiberium Age | 322388 | [322388-dawn-of-the-tiberium-age.json](./322388-dawn-of-the-tiberium-age.json) |
 | Dawn of the Undead | 182016 | [182016-dawn-of-the-undead.json](./182016-dawn-of-the-undead.json) |
@@ -4027,7 +4025,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead by Wheel: Battle Royal | 109718 | [109718-dead-by-wheel-battle-royal.json](./109718-dead-by-wheel-battle-royal.json) |
 | Dead by zero | 95996 | [95996-dead-by-zero.json](./95996-dead-by-zero.json) |
 | Dead Cards | 301459 | [301459-dead-cards.json](./301459-dead-cards.json) |
-| Dead Carrier | 430203 | [430203-dead-carrier.json](./430203-dead-carrier.json) |
 | Dead Cart | 318680 | [318680-dead-cart.json](./318680-dead-cart.json) |
 | Dead Castle | 117625 | [117625-dead-castle.json](./117625-dead-castle.json) |
 | Dead Cat Bounce | 387631 | [387631-dead-cat-bounce.json](./387631-dead-cat-bounce.json) |
@@ -4657,7 +4654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeadBlitz | 261655 | [261655-deadblitz.json](./261655-deadblitz.json) |
 | Deadbolt | 18389 | [18389-deadbolt.json](./18389-deadbolt.json) |
 | Deadboot | 360103 | [360103-deadboot.json](./360103-deadboot.json) |
-| Deadboy Skeleton | 430073 | [430073-deadboy-skeleton.json](./430073-deadboy-skeleton.json) |
 | Deadbreed | 14726 | [14726-deadbreed.json](./14726-deadbreed.json) |
 | Deadburg | 193629 | [193629-deadburg.json](./193629-deadburg.json) |
 | Deadbus | 380452 | [380452-deadbus.json](./380452-deadbus.json) |
@@ -4972,7 +4968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeafBlind | 302434 | [302434-deafblind.json](./302434-deafblind.json) |
 | Deal & Wheeler | 241457 | [241457-deal-and-wheeler.json](./241457-deal-and-wheeler.json) |
 | Deal Flipper | 421112 | [421112-deal-flipper.json](./421112-deal-flipper.json) |
-| Deal Me Another Shock | 430031 | [430031-deal-me-another-shock.json](./430031-deal-me-another-shock.json) |
 | Deal of the Dead Final Cut | 292769 | [292769-deal-of-the-dead-final-cut.json](./292769-deal-of-the-dead-final-cut.json) |
 | Deal or No Deal | 203470 | [203470-deal-or-no-deal.json](./203470-deal-or-no-deal.json) |
 | Deal or No Deal | 220081 | [220081-deal-or-no-deal.json](./220081-deal-or-no-deal.json) |
@@ -6388,7 +6383,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeepTrouble | 57629 | [57629-deeptrouble.json](./57629-deeptrouble.json) |
 | Deepward | 410958 | [410958-deepward.json](./410958-deepward.json) |
 | DeepWeb Simulator | 291448 | [291448-deepweb-simulator.json](./291448-deepweb-simulator.json) |
-| Deepwell Rising | 430061 | [430061-deepwell-rising.json](./430061-deepwell-rising.json) |
 | Deepworld | 35979 | [35979-deepworld.json](./35979-deepworld.json) |
 | Deepy | 325023 | [325023-deepy.json](./325023-deepy.json) |
 | Deer | 383998 | [383998-deer.json](./383998-deer.json) |
@@ -14829,7 +14823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donkey Kong Country: Barrel Maze | 231637 | [231637-donkey-kong-country-barrel-maze.json](./231637-donkey-kong-country-barrel-maze.json) |
 | Donkey Kong Country: Boss Blitz | 162832 | [162832-donkey-kong-country-boss-blitz.json](./162832-donkey-kong-country-boss-blitz.json) |
 | Donkey Kong Country: Competition Cartridge | 162835 | [162835-donkey-kong-country-competition-cartridge.json](./162835-donkey-kong-country-competition-cartridge.json) |
-| Donkey Kong Country: Forbidden Fruit | 430197 | [430197-donkey-kong-country-forbidden-fruit.json](./430197-donkey-kong-country-forbidden-fruit.json) |
 | Donkey Kong Country: Pacifist Mode | 361715 | [361715-donkey-kong-country-pacifist-mode.json](./361715-donkey-kong-country-pacifist-mode.json) |
 | Donkey Kong Country: The Trilogy | 172504 | [172504-donkey-kong-country-the-trilogy.json](./172504-donkey-kong-country-the-trilogy.json) |
 | Donkey Kong Country: Tropical Freeze | 2923 | [2923-donkey-kong-country-tropical-freeze.json](./2923-donkey-kong-country-tropical-freeze.json) |
@@ -15521,7 +15514,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dope Wars | 94588 | [94588-dope-wars.json](./94588-dope-wars.json) |
 | Dope Wars Mean Streets | 294287 | [294287-dope-wars-mean-streets.json](./294287-dope-wars-mean-streets.json) |
 | Dope Wars: Weed Edition | 90747 | [90747-dope-wars-weed-edition.json](./90747-dope-wars-weed-edition.json) |
-| Dopefront | 430154 | [430154-dopefront.json](./430154-dopefront.json) |
 | DopeMine Arena | 194556 | [194556-dopemine-arena.json](./194556-dopemine-arena.json) |
 | DopeNet | 295418 | [295418-dopenet.json](./295418-dopenet.json) |
 | DopePie Survivors 3D | 390265 | [390265-dopepie-survivors-3d.json](./390265-dopepie-survivors-3d.json) |
@@ -18124,7 +18116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draw-Play | 339158 | [339158-draw-play.json](./339158-draw-play.json) |
 | Draw-Play 2 | 339159 | [339159-draw-play-2.json](./339159-draw-play-2.json) |
 | Draw-Play 3 | 339160 | [339160-draw-play-3.json](./339160-draw-play-3.json) |
-| Drawaoke: Sing, Scribble, Showdown! | 430163 | [430163-drawaoke-sing-scribble-showdown.json](./430163-drawaoke-sing-scribble-showdown.json) |
 | Drawaria.online | 136529 | [136529-drawaria-online.json](./136529-drawaria-online.json) |
 | Drawback Chess | 387533 | [387533-drawback-chess.json](./387533-drawback-chess.json) |
 | DrawBall | 289014 | [289014-drawball.json](./289014-drawball.json) |
@@ -18143,7 +18134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drawing Carnival: Horror Style | 276961 | [276961-drawing-carnival-horror-style.json](./276961-drawing-carnival-horror-style.json) |
 | Drawing Evolution | 181314 | [181314-drawing-evolution.json](./181314-drawing-evolution.json) |
 | Drawing From Memory | 231412 | [231412-drawing-from-memory.json](./231412-drawing-from-memory.json) |
-| Drawing Impostor | 430138 | [430138-drawing-impostor.json](./430138-drawing-impostor.json) |
 | Drawing Path | 119818 | [119818-drawing-path.json](./119818-drawing-path.json) |
 | Drawing Rush | 233480 | [233480-drawing-rush.json](./233480-drawing-rush.json) |
 | Drawing Telephone Game: Telpic | 138635 | [138635-drawing-telephone-game-telpic.json](./138635-drawing-telephone-game-telpic.json) |
