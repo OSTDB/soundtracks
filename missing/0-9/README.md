@@ -361,7 +361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 Hop | 171045 | [171045-1-hop.json](./171045-1-hop.json) |
 | 1 HP Dungeon | 429275 | [429275-1-hp-dungeon.json](./429275-1-hp-dungeon.json) |
 | 1 Hungry Peasant | 252117 | [252117-1-hungry-peasant.json](./252117-1-hungry-peasant.json) |
-| 1 in 8 Billion | 430150 | [430150-1-in-8-billion.json](./430150-1-in-8-billion.json) |
 | 1 in a Million: A Game of Odds | 364950 | [364950-1-in-a-million-a-game-of-odds.json](./364950-1-in-a-million-a-game-of-odds.json) |
 | 1 Line Space Trader | 83129 | [83129-1-line-space-trader.json](./83129-1-line-space-trader.json) |
 | 1 Line: One Stroke Connect Puzzle | 102848 | [102848-1-line-one-stroke-connect-puzzle.json](./102848-1-line-one-stroke-connect-puzzle.json) |
