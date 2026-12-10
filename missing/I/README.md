@@ -1749,7 +1749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Interstellar Factory 2 | 234522 | [234522-idle-interstellar-factory-2.json](./234522-idle-interstellar-factory-2.json) |
 | Idle Inventor: Factory Tycoon | 167288 | [167288-idle-inventor-factory-tycoon.json](./167288-idle-inventor-factory-tycoon.json) |
 | Idle Iron Knight | 196355 | [196355-idle-iron-knight.json](./196355-idle-iron-knight.json) |
-| Idle Isekai | 430685 | [430685-idle-isekai.json](./430685-idle-isekai.json) |
 | Idle Isekai Mining | 426858 | [426858-idle-isekai-mining.json](./426858-idle-isekai-mining.json) |
 | Idle Keep | 405434 | [405434-idle-keep.json](./405434-idle-keep.json) |
 | Idle Kingdom Builder | 97401 | [97401-idle-kingdom-builder.json](./97401-idle-kingdom-builder.json) |
@@ -3850,7 +3849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indie Heroes Collection 2 | 227614 | [227614-indie-heroes-collection-2.json](./227614-indie-heroes-collection-2.json) |
 | Indie Heroes Collection 3 | 252064 | [252064-indie-heroes-collection-3.json](./252064-indie-heroes-collection-3.json) |
 | Indie Heroes Collection 4 | 332139 | [332139-indie-heroes-collection-4.json](./332139-indie-heroes-collection-4.json) |
-| Indie Horror Simulator 2015 | 430737 | [430737-indie-horror-simulator-2015.json](./430737-indie-horror-simulator-2015.json) |
 | Indie Hoverboard Racing | 400577 | [400577-indie-hoverboard-racing.json](./400577-indie-hoverboard-racing.json) |
 | Indie Jane and the Snake Tower | 240198 | [240198-indie-jane-and-the-snake-tower.json](./240198-indie-jane-and-the-snake-tower.json) |
 | Indie Kumas | 351312 | [351312-indie-kumas.json](./351312-indie-kumas.json) |
@@ -5666,7 +5664,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intern Ian | 180363 | [180363-intern-ian.json](./180363-intern-ian.json) |
 | Intern Pursuit Game | 151363 | [151363-intern-pursuit-game.json](./151363-intern-pursuit-game.json) |
 | Intern: An Intern's Guide to Maintaining Internal Rage | 200697 | [200697-intern-an-interns-guide-to-maintaining-internal-rage.json](./200697-intern-an-interns-guide-to-maintaining-internal-rage.json) |
-| Internal Extraction | 430557 | [430557-internal-extraction.json](./430557-internal-extraction.json) |
 | Internal Incident | 372983 | [372983-internal-incident.json](./372983-internal-incident.json) |
 | Internal Invasion | 85625 | [85625-internal-invasion.json](./85625-internal-invasion.json) |
 | Internal Plexus | 229747 | [229747-internal-plexus.json](./229747-internal-plexus.json) |
@@ -7367,7 +7364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isles of Silence | 309684 | [309684-isles-of-silence.json](./309684-isles-of-silence.json) |
 | Isles of Wrath | 378286 | [378286-isles-of-wrath.json](./378286-isles-of-wrath.json) |
 | Isles of Yore | 189958 | [189958-isles-of-yore.json](./189958-isles-of-yore.json) |
-| Isles.gg | 430531 | [430531-isles-gg.json](./430531-isles-gg.json) |
 | Islet Hell | 367596 | [367596-islet-hell.json](./367596-islet-hell.json) |
 | Isletopia | 211551 | [211551-isletopia.json](./211551-isletopia.json) |
 | Islets | 180154 | [180154-islets.json](./180154-islets.json) |
