@@ -63,7 +63,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | R-Type Final 2: Inaugural Flight Edition | 140441 | [140441-r-type-final-2-inaugural-flight-edition.json](./140441-r-type-final-2-inaugural-flight-edition.json) |
 | R-Type Final 2: Limited Edition | 143057 | [143057-r-type-final-2-limited-edition.json](./143057-r-type-final-2-limited-edition.json) |
 | R-Type Final 2: Limited Edition + Special Chronicle Box Set | 143058 | [143058-r-type-final-2-limited-edition-special-chronicle-box-set.json](./143058-r-type-final-2-limited-edition-special-chronicle-box-set.json) |
-| R-Type Final 2: OFX-X MARIKO R-Craft | 430585 | [430585-r-type-final-2-ofx-x-mariko-r-craft.json](./430585-r-type-final-2-ofx-x-mariko-r-craft.json) |
 | R-Type Final 2: Ultimate Edition | 271121 | [271121-r-type-final-2-ultimate-edition.json](./271121-r-type-final-2-ultimate-edition.json) |
 | R-Type Final 3 Evolved: Deluxe Edition | 225781 | [225781-r-type-final-3-evolved-deluxe-edition.json](./225781-r-type-final-3-evolved-deluxe-edition.json) |
 | R-Type Final 3 Evolved: Special Edition | 225780 | [225780-r-type-final-3-evolved-special-edition.json](./225780-r-type-final-3-evolved-special-edition.json) |
@@ -2949,7 +2948,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RC Toybox | 107342 | [107342-rc-toybox.json](./107342-rc-toybox.json) |
 | RC-AirSim | 68521 | [68521-rc-airsim.json](./68521-rc-airsim.json) |
 | RC: Car Maniacs | 311130 | [311130-rc-car-maniacs.json](./311130-rc-car-maniacs.json) |
-| RCE Poker | 430476 | [430476-rce-poker.json](./430476-rce-poker.json) |
 | RCPG | 220799 | [220799-rcpg.json](./220799-rcpg.json) |
 | RCRacer VR | 112463 | [112463-rcracer-vr.json](./112463-rcracer-vr.json) |
 | Rd Mars | 173343 | [173343-rd-mars.json](./173343-rd-mars.json) |
@@ -3131,7 +3129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re/terra | 259049 | [259049-re-terra.json](./259049-re-terra.json) |
 | Re≒Connect Exit Loop | 288224 | [288224-re-connect-exit-loop.json](./288224-re-connect-exit-loop.json) |
 | RE0: VTuber Life | 370680 | [370680-re0-vtuber-life.json](./370680-re0-vtuber-life.json) |
-| Re2: I Rise Alone | 430569 | [430569-re2-i-rise-alone.json](./430569-re2-i-rise-alone.json) |
 | re3 | 415689 | [415689-re3.json](./415689-re3.json) |
 | Reach | 129315 | [129315-reach.json](./129315-reach.json) |
 | Reach | 130790 | [130790-reach.json](./130790-reach.json) |
@@ -6680,7 +6677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rest in Paws | 358877 | [358877-rest-in-paws.json](./358877-rest-in-paws.json) |
 | Rest In Peace | 174006 | [174006-rest-in-peace.json](./174006-rest-in-peace.json) |
 | Rest In Peace | 30057 | [30057-rest-in-peace.json](./30057-rest-in-peace.json) |
-| Rest In Peace | 430621 | [430621-rest-in-peace.json](./430621-rest-in-peace.json) |
 | Rest in Pieces | 115315 | [115315-rest-in-pieces.json](./115315-rest-in-pieces.json) |
 | Rest in Pieces | 126106 | [126106-rest-in-pieces.json](./126106-rest-in-pieces.json) |
 | Rest Stop | 404476 | [404476-rest-stop.json](./404476-rest-stop.json) |
@@ -7337,7 +7333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rev Up! RC Grand Prix | 147711 | [147711-rev-up-rc-grand-prix.json](./147711-rev-up-rc-grand-prix.json) |
 | Rev. Noir | 389436 | [389436-rev-noir.json](./389436-rev-noir.json) |
 | Rev'd Up Racing | 312195 | [312195-revd-up-racing.json](./312195-revd-up-racing.json) |
-| Reval 1420 | 430703 | [430703-reval-1420.json](./430703-reval-1420.json) |
 | ReVamp | 394666 | [394666-revamp.json](./394666-revamp.json) |
 | Revamped | 260216 | [260216-revamped.json](./260216-revamped.json) |
 | Revans | 231145 | [231145-revans.json](./231145-revans.json) |
@@ -8182,7 +8177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ricochet Ranger | 183626 | [183626-ricochet-ranger.json](./183626-ricochet-ranger.json) |
 | Ricochet Raven | 370668 | [370668-ricochet-raven.json](./370668-ricochet-raven.json) |
 | Ricochet Riders | 404995 | [404995-ricochet-riders.json](./404995-ricochet-riders.json) |
-| Ricochet Rocket | 430690 | [430690-ricochet-rocket.json](./430690-ricochet-rocket.json) |
 | Ricochet Rodeo | 223419 | [223419-ricochet-rodeo.json](./223419-ricochet-rodeo.json) |
 | Ricochet Squad | 364403 | [364403-ricochet-squad.json](./364403-ricochet-squad.json) |
 | Ricochet Theory | 57736 | [57736-ricochet-theory.json](./57736-ricochet-theory.json) |
@@ -9336,7 +9330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ritebound | 429702 | [429702-ritebound.json](./429702-ritebound.json) |
 | Ritenuto | 353875 | [353875-ritenuto.json](./353875-ritenuto.json) |
 | Rites of a Mailmare | 181141 | [181141-rites-of-a-mailmare.json](./181141-rites-of-a-mailmare.json) |
-| Rites of Accord | 430728 | [430728-rites-of-accord.json](./430728-rites-of-accord.json) |
 | Rites of Thaw | 429041 | [429041-rites-of-thaw.json](./429041-rites-of-thaw.json) |
 | Ritmais | 308023 | [308023-ritmais.json](./308023-ritmais.json) |
 | Ritmo | 60320 | [60320-ritmo.json](./60320-ritmo.json) |
@@ -13834,7 +13827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruinsmagus: Complete | 265713 | [265713-ruinsmagus-complete.json](./265713-ruinsmagus-complete.json) |
 | Ruinsmagus: The Warrior and the Tailor | 265762 | [265762-ruinsmagus-the-warrior-and-the-tailor.json](./265762-ruinsmagus-the-warrior-and-the-tailor.json) |
 | RuinsStory | 339075 | [339075-ruinsstory.json](./339075-ruinsstory.json) |
-| Ruinswald | 430672 | [430672-ruinswald.json](./430672-ruinswald.json) |
 | Ruinverse | 145316 | [145316-ruinverse.json](./145316-ruinverse.json) |
 | Ruinwaker | 226377 | [226377-ruinwaker.json](./226377-ruinwaker.json) |
 | Ruka | 176899 | [176899-ruka.json](./176899-ruka.json) |
