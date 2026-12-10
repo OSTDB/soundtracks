@@ -8219,7 +8219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nova Empire | 98467 | [98467-nova-empire.json](./98467-nova-empire.json) |
 | Nova Era: Atom | 320080 | [320080-nova-era-atom.json](./320080-nova-era-atom.json) |
 | Nova Escape - Space Runner | 123124 | [123124-nova-escape-space-runner.json](./123124-nova-escape-space-runner.json) |
-| Nova Fleet | 430213 | [430213-nova-fleet.json](./430213-nova-fleet.json) |
 | Nova Flow | 95049 | [95049-nova-flow.json](./95049-nova-flow.json) |
 | Nova Force | 60583 | [60583-nova-force.json](./60583-nova-force.json) |
 | Nova Genetics | 160073 | [160073-nova-genetics.json](./160073-nova-genetics.json) |
