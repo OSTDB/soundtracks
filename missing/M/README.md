@@ -2768,7 +2768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Majo'ou | 218950 | [218950-majoou.json](./218950-majoou.json) |
 | Majodou: Ano Chirigiwa no Utsukushisa | 70695 | [70695-majodou-ano-chirigiwa-no-utsukushisa.json](./70695-majodou-ano-chirigiwa-no-utsukushisa.json) |
 | Majogami | 354209 | [354209-majogami.json](./354209-majogami.json) |
-| Majokko a la Mode | 430068 | [430068-majokko-a-la-mode.json](./430068-majokko-a-la-mode.json) |
 | Majokko Cream-Chan Gokko Series 1: Wan Nyon Idol Gakuen | 49702 | [49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json](./49702-majokko-cream-chan-gokko-series-1-wan-nyon-idol-gakuen.json) |
 | Majokko Cream-Chan Gokko Series 2: Kisekae Angel | 49701 | [49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json](./49701-majokko-cream-chan-gokko-series-2-kisekae-angel.json) |
 | Majokko Daisakusen: Little Witching Mischiefs | 122570 | [122570-majokko-daisakusen-little-witching-mischiefs.json](./122570-majokko-daisakusen-little-witching-mischiefs.json) |
@@ -10610,7 +10609,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meowpire | 416570 | [416570-meowpire.json](./416570-meowpire.json) |
 | MeowPower! Yachiyo | 373500 | [373500-meowpower-yachiyo.json](./373500-meowpower-yachiyo.json) |
 | MeowRig | 399565 | [399565-meowrig.json](./399565-meowrig.json) |
-| Meowsical Nights: Cat Music Puzzles | 430188 | [430188-meowsical-nights-cat-music-puzzles.json](./430188-meowsical-nights-cat-music-puzzles.json) |
 | MeowSon | 391095 | [391095-meowson.json](./391095-meowson.json) |
 | Meowsterpiece Museum | 287472 | [287472-meowsterpiece-museum.json](./287472-meowsterpiece-museum.json) |
 | Meowstery of a Growing Aurora | 296980 | [296980-meowstery-of-a-growing-aurora.json](./296980-meowstery-of-a-growing-aurora.json) |
@@ -11679,7 +11677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metro 2033 | 251142 | [251142-metro-2033.json](./251142-metro-2033.json) |
 | Metro 2033 Wars: Born in the Dark | 23973 | [23973-metro-2033-wars-born-in-the-dark.json](./23973-metro-2033-wars-born-in-the-dark.json) |
 | Metro 2033: Wars | 59064 | [59064-metro-2033-wars.json](./59064-metro-2033-wars.json) |
-| Metro 2039: Deluxe Edition | 430190 | [430190-metro-2039-deluxe-edition.json](./430190-metro-2039-deluxe-edition.json) |
 | Metro 2055 | 356553 | [356553-metro-2055.json](./356553-metro-2055.json) |
 | Metro Anomaly | 422886 | [422886-metro-anomaly.json](./422886-metro-anomaly.json) |
 | Metro Architect | 407458 | [407458-metro-architect.json](./407458-metro-architect.json) |
@@ -16183,7 +16180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Misuto | 161598 | [161598-misuto.json](./161598-misuto.json) |
 | Misuzu no Kuni | 341591 | [341591-misuzu-no-kuni.json](./341591-misuzu-no-kuni.json) |
 | Miszou | 224752 | [224752-miszou.json](./224752-miszou.json) |
-| Mit Juste | 430123 | [430123-mit-juste.json](./430123-mit-juste.json) |
 | Mitako Tatari’s Cursed Village Stream ZP | 376271 | [376271-mitako-tatari-s-cursed-village-stream-zp.json](./376271-mitako-tatari-s-cursed-village-stream-zp.json) |
 | Mitch | 393980 | [393980-mitch.json](./393980-mitch.json) |
 | Mitch: Berry Challenge | 32536 | [32536-mitch-berry-challenge.json](./32536-mitch-berry-challenge.json) |
@@ -17139,7 +17135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mojito the Cat: Sushi Skins | 302593 | [302593-mojito-the-cat-sushi-skins.json](./302593-mojito-the-cat-sushi-skins.json) |
 | Mojito the Cat: Ultimate Edition | 233939 | [233939-mojito-the-cat-ultimate-edition.json](./233939-mojito-the-cat-ultimate-edition.json) |
 | Mojito Woody's Rescue | 189213 | [189213-mojito-woodys-rescue.json](./189213-mojito-woodys-rescue.json) |
-| Mojiworld | 430176 | [430176-mojiworld.json](./430176-mojiworld.json) |
 | Mojo | 105152 | [105152-mojo.json](./105152-mojo.json) |
 | Mojo 2 | 284245 | [284245-mojo-2.json](./284245-mojo-2.json) |
 | Mojo 2: Mia | 110653 | [110653-mojo-2-mia.json](./110653-mojo-2-mia.json) |
@@ -19819,7 +19814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortal Blitz | 50747 | [50747-mortal-blitz.json](./50747-mortal-blitz.json) |
 | Mortal Blitz: Combat Arena | 218536 | [218536-mortal-blitz-combat-arena.json](./218536-mortal-blitz-combat-arena.json) |
 | Mortal box | 84057 | [84057-mortal-box.json](./84057-mortal-box.json) |
-| Mortal Caps | 430102 | [430102-mortal-caps.json](./430102-mortal-caps.json) |
 | Mortal Cards | 287366 | [287366-mortal-cards.json](./287366-mortal-cards.json) |
 | Mortal Chess | 429227 | [429227-mortal-chess.json](./429227-mortal-chess.json) |
 | Mortal Coil | 321942 | [321942-mortal-coil.json](./321942-mortal-coil.json) |
@@ -20953,7 +20947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mouse Maze | 217660 | [217660-mouse-maze.json](./217660-mouse-maze.json) |
 | Mouse Maze - Top Brain Puzzle | 89274 | [89274-mouse-maze-top-brain-puzzle.json](./89274-mouse-maze-top-brain-puzzle.json) |
 | Mouse Mind: Secrets of Pharaon | 73808 | [73808-mouse-mind-secrets-of-pharaon.json](./73808-mouse-mind-secrets-of-pharaon.json) |
-| Mouse Mouse, Climb the House | 430133 | [430133-mouse-mouse-climb-the-house.json](./430133-mouse-mouse-climb-the-house.json) |
 | Mouse n' Chase | 403073 | [403073-mouse-n-chase.json](./403073-mouse-n-chase.json) |
 | Mouse Painting Master | 148985 | [148985-mouse-painting-master.json](./148985-mouse-painting-master.json) |
 | Mouse People | 207409 | [207409-mouse-people.json](./207409-mouse-people.json) |
@@ -23126,7 +23119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MXGP3: The Official Motocross Videogame - Monster Energy SMX Riders Cup | 166430 | [166430-mxgp3-the-official-motocross-videogame-monster-energy-smx-riders-cup.json](./166430-mxgp3-the-official-motocross-videogame-monster-energy-smx-riders-cup.json) |
 | Mxsimulator | 137035 | [137035-mxsimulator.json](./137035-mxsimulator.json) |
 | My 11 Heroes | 234508 | [234508-my-11-heroes.json](./234508-my-11-heroes.json) |
-| My 3-in-1 Girlfriend | 430082 | [430082-my-3-in-1-girlfriend.json](./430082-my-3-in-1-girlfriend.json) |
 | My 3rd Date with my Cyber Girlfriend | 183401 | [183401-my-3rd-date-with-my-cyber-girlfriend.json](./183401-my-3rd-date-with-my-cyber-girlfriend.json) |
 | My 5-Star Hotel | 106897 | [106897-my-5-star-hotel.json](./106897-my-5-star-hotel.json) |
 | My 9 Swallows: Topstars League | 241525 | [241525-my-9-swallows-topstars-league.json](./241525-my-9-swallows-topstars-league.json) |
