@@ -11,6 +11,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | __________ | 176875 | [176875-.json](./176875-.json) |
 | _Access | 79403 | [79403-access.json](./79403-access.json) |
 | _Dive | 104895 | [104895-dive.json](./104895-dive.json) |
+| _Eggshell | 434153 | [434153-eggshell.json](./434153-eggshell.json) |
 | _Message: | 273453 | [273453-message.json](./273453-message.json) |
 | _Prism | 95694 | [95694-prism.json](./95694-prism.json) |
 | _Turing | 306086 | [306086-turing.json](./306086-turing.json) |
@@ -3502,6 +3503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 512 Linedefs of /vr/ | 314985 | [314985-512-linedefs-of-vr.json](./314985-512-linedefs-of-vr.json) |
 | 5125m | 370206 | [370206-5125m.json](./370206-5125m.json) |
 | 52 / 0 = Infinity | 253635 | [253635-52-0-infinity.json](./253635-52-0-infinity.json) |
+| 52,675.4 Beats Per Minute | 434152 | [434152-52-675-4-beats-per-minute.json](./434152-52-675-4-beats-per-minute.json) |
 | 5200 Menu | 93539 | [93539-5200-menu.json](./93539-5200-menu.json) |
 | 5225 | 197054 | [197054-5225.json](./197054-5225.json) |
 | 52Beatup | 261834 | [261834-52beatup.json](./261834-52beatup.json) |
