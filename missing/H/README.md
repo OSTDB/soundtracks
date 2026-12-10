@@ -1309,7 +1309,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hamsterball | 45288 | [45288-hamsterball.json](./45288-hamsterball.json) |
 | Hamsterball | 70100 | [70100-hamsterball.json](./70100-hamsterball.json) |
 | HamsterBall Soccer | 256116 | [256116-hamsterball-soccer.json](./256116-hamsterball-soccer.json) |
-| Hamsterballin' | 430422 | [430422-hamsterballin.json](./430422-hamsterballin.json) |
 | HamsterCraft | 391567 | [391567-hamstercraft.json](./391567-hamstercraft.json) |
 | Hamsterdam | 107219 | [107219-hamsterdam.json](./107219-hamsterdam.json) |
 | Hamsteria! | 390684 | [390684-hamsteria.json](./390684-hamsteria.json) |
@@ -2085,8 +2084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haprokon | 115636 | [115636-haprokon.json](./115636-haprokon.json) |
 | Hapunan | 329691 | [329691-hapunan.json](./329691-hapunan.json) |
 | Hapy-y | 264509 | [264509-hapy-y.json](./264509-hapy-y.json) |
-| Hapymaher | 430320 | [430320-hapymaher.json](./430320-hapymaher.json) |
-| Hapymaher: Fragmentation Dream | 430344 | [430344-hapymaher-fragmentation-dream.json](./430344-hapymaher-fragmentation-dream.json) |
 | Haque | 75364 | [75364-haque.json](./75364-haque.json) |
 | Här Kommer Pippi Långstrump | 337184 | [337184-har-kommer-pippi-langstrump.json](./337184-har-kommer-pippi-langstrump.json) |
 | Hara Katsu! 3: Kozukuri Business Haigyou no Kiki!? | 194478 | [194478-hara-katsu-3-kozukuri-business-haigyou-no-kiki.json](./194478-hara-katsu-3-kozukuri-business-haigyou-no-kiki.json) |
@@ -3904,7 +3901,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heart of the House | 75203 | [75203-heart-of-the-house.json](./75203-heart-of-the-house.json) |
 | Heart of the Killer | 238576 | [238576-heart-of-the-killer.json](./238576-heart-of-the-killer.json) |
 | Heart of the Machine | 217017 | [217017-heart-of-the-machine.json](./217017-heart-of-the-machine.json) |
-| Heart of the Machine: Kinship | 430392 | [430392-heart-of-the-machine-kinship.json](./430392-heart-of-the-machine-kinship.json) |
 | Heart of the Mountain | 405722 | [405722-heart-of-the-mountain.json](./405722-heart-of-the-mountain.json) |
 | Heart of the Woods: Collector's Edition | 258876 | [258876-heart-of-the-woods-collectors-edition.json](./258876-heart-of-the-woods-collectors-edition.json) |
 | Heart of Vegas: Casino Slots | 232357 | [232357-heart-of-vegas-casino-slots.json](./232357-heart-of-vegas-casino-slots.json) |
@@ -4681,7 +4677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helidroid 3B PRO : 3D RC Copter | 82113 | [82113-helidroid-3b-pro-3d-rc-copter.json](./82113-helidroid-3b-pro-3d-rc-copter.json) |
 | HeliHopper | 99889 | [99889-helihopper.json](./99889-helihopper.json) |
 | HeliInvasion 2 | 200043 | [200043-heliinvasion-2.json](./200043-heliinvasion-2.json) |
-| Heliobane | 430466 | [430466-heliobane.json](./430466-heliobane.json) |
 | Helion | 268368 | [268368-helion.json](./268368-helion.json) |
 | Helion: Void Wars | 18591 | [18591-helion-void-wars.json](./18591-helion-void-wars.json) |
 | Helionaut | 136730 | [136730-helionaut.json](./136730-helionaut.json) |
@@ -5626,7 +5621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hentai Aqua Lorelei | 367167 | [367167-hentai-aqua-lorelei.json](./367167-hentai-aqua-lorelei.json) |
 | Hentai Arcade: Lustful Girls | 111577 | [111577-hentai-arcade-lustful-girls.json](./111577-hentai-arcade-lustful-girls.json) |
 | Hentai Archer | 389148 | [389148-hentai-archer.json](./389148-hentai-archer.json) |
-| Hentai Arctic Beauty | 430362 | [430362-hentai-arctic-beauty.json](./430362-hentai-arctic-beauty.json) |
 | Hentai Arena \| Battle Royale | 143239 | [143239-hentai-arena-battle-royale.json](./143239-hentai-arena-battle-royale.json) |
 | Hentai Arena Holy Pussy | 284544 | [284544-hentai-arena-holy-pussy.json](./284544-hentai-arena-holy-pussy.json) |
 | Hentai Ariel | 242624 | [242624-hentai-ariel.json](./242624-hentai-ariel.json) |
@@ -7521,7 +7515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexachampions | 316186 | [316186-hexachampions.json](./316186-hexachampions.json) |
 | Hexachess | 374634 | [374634-hexachess.json](./374634-hexachess.json) |
 | Hexacore | 157824 | [157824-hexacore.json](./157824-hexacore.json) |
-| HexaCrank | 430449 | [430449-hexacrank.json](./430449-hexacrank.json) |
 | HexaCycle | 115643 | [115643-hexacycle.json](./115643-hexacycle.json) |
 | Hexad | 173912 | [173912-hexad.json](./173912-hexad.json) |
 | Hexadecordle | 194882 | [194882-hexadecordle.json](./194882-hexadecordle.json) |
@@ -8909,7 +8902,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Tail Hall | 130045 | [130045-high-tail-hall.json](./130045-high-tail-hall.json) |
 | High Tech Low Life | 207426 | [207426-high-tech-low-life.json](./207426-high-tech-low-life.json) |
 | High Templar VR | 36713 | [36713-high-templar-vr.json](./36713-high-templar-vr.json) |
-| High Tide | 430261 | [430261-high-tide.json](./430261-high-tide.json) |
 | High Times | 251915 | [251915-high-times.json](./251915-high-times.json) |
 | High Treason | 129304 | [129304-high-treason.json](./129304-high-treason.json) |
 | High Typer | 423195 | [423195-high-typer.json](./423195-high-typer.json) |
@@ -14237,7 +14229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Husky Express | 92361 | [92361-husky-express.json](./92361-husky-express.json) |
 | Husky's Adventures | 152733 | [152733-huskys-adventures.json](./152733-huskys-adventures.json) |
 | Hustle | 40054 | [40054-hustle.json](./40054-hustle.json) |
-| Hustle | 430348 | [430348-hustle.json](./430348-hustle.json) |
 | Hustle Battle: Card Gamers | 393003 | [393003-hustle-battle-card-gamers.json](./393003-hustle-battle-card-gamers.json) |
 | Hustle Castle | 87280 | [87280-hustle-castle.json](./87280-hustle-castle.json) |
 | Hustle Cat | 33277 | [33277-hustle-cat.json](./33277-hustle-cat.json) |
