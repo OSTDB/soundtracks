@@ -3926,7 +3926,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Abyss: New Tokyo Legacy - Limited Edition | 89916 | [89916-operation-abyss-new-tokyo-legacy-limited-edition.json](./89916-operation-abyss-new-tokyo-legacy-limited-edition.json) |
 | Operation Air Assault 2 | 25507 | [25507-operation-air-assault-2.json](./25507-operation-air-assault-2.json) |
 | Operation Airsoft | 146587 | [146587-operation-airsoft.json](./146587-operation-airsoft.json) |
-| Operation Anti-Robot | 430741 | [430741-operation-anti-robot.json](./430741-operation-anti-robot.json) |
 | Operation Apex | 75498 | [75498-operation-apex.json](./75498-operation-apex.json) |
 | Operation Apocalypse | 23991 | [23991-operation-apocalypse.json](./23991-operation-apocalypse.json) |
 | Operation Area 51 | 123694 | [123694-operation-area-51.json](./123694-operation-area-51.json) |
