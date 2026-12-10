@@ -4460,6 +4460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Female Swordsman | 360573 | [360573-female-swordsman.json](./360573-female-swordsman.json) |
 | Female Warrior Mancas: Troll and The Princess Chained | 83002 | [83002-female-warrior-mancas-troll-and-the-princess-chained.json](./83002-female-warrior-mancas-troll-and-the-princess-chained.json) |
 | Fembot Jigsaw | 292646 | [292646-fembot-jigsaw.json](./292646-fembot-jigsaw.json) |
+| Fembot Vending Machine | 434116 | [434116-fembot-vending-machine.json](./434116-fembot-vending-machine.json) |
 | Femboy Aim Trainer | 266180 | [266180-femboy-aim-trainer.json](./266180-femboy-aim-trainer.json) |
 | Femboy Bangers 2 | 219295 | [219295-femboy-bangers-2.json](./219295-femboy-bangers-2.json) |
 | Femboy Bangers: Pub & Grill | 170495 | [170495-femboy-bangers-pub-and-grill.json](./170495-femboy-bangers-pub-and-grill.json) |
@@ -4546,6 +4547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fēngxìnlóu | 130187 | [130187-fengxinlou.json](./130187-fengxinlou.json) |
 | Fēngyún Mahjong | 328410 | [328410-fengyun-mahjong.json](./328410-fengyun-mahjong.json) |
 | Fénhún zhī Mèng | 148684 | [148684-fenhun-zhi-meng.json](./148684-fenhun-zhi-meng.json) |
+| Fenimore Fillmore Trilogy | 434121 | [434121-fenimore-fillmore-trilogy.json](./434121-fenimore-fillmore-trilogy.json) |
 | Fenimore Fillmore: 3 Skulls of the Toltecs | 111882 | [111882-fenimore-fillmore-3-skulls-of-the-toltecs.json](./111882-fenimore-fillmore-3-skulls-of-the-toltecs.json) |
 | Fenimore Fillmore: The Westerner | 27496 | [27496-fenimore-fillmore-the-westerner.json](./27496-fenimore-fillmore-the-westerner.json) |
 | Fenimore Fillmore: The Westerner | 418258 | [418258-fenimore-fillmore-the-westerner.json](./418258-fenimore-fillmore-the-westerner.json) |
@@ -11664,6 +11666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fork the Rich | 423020 | [423020-fork-the-rich.json](./423020-fork-the-rich.json) |
 | Fork Truck Challenge | 35140 | [35140-fork-truck-challenge.json](./35140-fork-truck-challenge.json) |
 | Fork-U | 319255 | [319255-fork-u.json](./319255-fork-u.json) |
+| Forkbound | 434110 | [434110-forkbound.json](./434110-forkbound.json) |
 | Forkdrift | 165089 | [165089-forkdrift.json](./165089-forkdrift.json) |
 | Forking Hell | 133906 | [133906-forking-hell.json](./133906-forking-hell.json) |
 | ForkJump | 156951 | [156951-forkjump.json](./156951-forkjump.json) |
@@ -13985,6 +13988,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friends vs. Friends: El Pelicano | 376700 | [376700-friends-vs-friends-el-pelicano.json](./376700-friends-vs-friends-el-pelicano.json) |
 | Friends vs. Friends: Nerdvana | 286174 | [286174-friends-vs-friends-nerdvana.json](./286174-friends-vs-friends-nerdvana.json) |
 | Friends vs. Friends: Wired Wrecks | 271639 | [271639-friends-vs-friends-wired-wrecks.json](./271639-friends-vs-friends-wired-wrecks.json) |
+| Friends With Benefits | 434175 | [434175-friends-with-benefits.json](./434175-friends-with-benefits.json) |
 | Friends World | 246833 | [246833-friends-world.json](./246833-friends-world.json) |
 | Friends: Always Stick Together | 247253 | [247253-friends-always-stick-together.json](./247253-friends-always-stick-together.json) |
 | Friends: Seishun no Kagayaki | 258854 | [258854-friends-seishun-no-kagayaki.json](./258854-friends-seishun-no-kagayaki.json) |
