@@ -577,7 +577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nantettatte!! Baseball OB All Star-hen | 48809 | [48809-nantettatte-baseball-ob-all-star-hen.json](./48809-nantettatte-baseball-ob-all-star-hen.json) |
 | Nantucket | 80960 | [80960-nantucket.json](./80960-nantucket.json) |
 | Nantucket: Masters of the Seven Seas | 155045 | [155045-nantucket-masters-of-the-seven-seas.json](./155045-nantucket-masters-of-the-seven-seas.json) |
-| Nantucket: Songs of the Braves | 430584 | [430584-nantucket-songs-of-the-braves.json](./430584-nantucket-songs-of-the-braves.json) |
 | Nanuk: The dusk of the brutes | 252401 | [252401-nanuk-the-dusk-of-the-brutes.json](./252401-nanuk-the-dusk-of-the-brutes.json) |
 | Nanuka: Secret of the Shattering Moon | 298120 | [298120-nanuka-secret-of-the-shattering-moon.json](./298120-nanuka-secret-of-the-shattering-moon.json) |
 | Nanuleu | 31813 | [31813-nanuleu.json](./31813-nanuleu.json) |
@@ -1851,7 +1850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NecroLand: Undead Corps | 127361 | [127361-necroland-undead-corps.json](./127361-necroland-undead-corps.json) |
 | Necrologium | 372404 | [372404-necrologium.json](./372404-necrologium.json) |
 | Necrology | 381660 | [381660-necrology.json](./381660-necrology.json) |
-| Necrolord | 430655 | [430655-necrolord.json](./430655-necrolord.json) |
 | Necromage | 305706 | [305706-necromage.json](./305706-necromage.json) |
 | Necromance | 347935 | [347935-necromance.json](./347935-necromance.json) |
 | Necromance-chan | 151791 | [151791-necromance-chan.json](./151791-necromance-chan.json) |
@@ -3079,7 +3077,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neptunia: Virtual Stars | 135338 | [135338-neptunia-virtual-stars.json](./135338-neptunia-virtual-stars.json) |
 | Neptunia: Virtual Stars - Emotional Limited Edition | 167057 | [167057-neptunia-virtual-stars-emotional-limited-edition.json](./167057-neptunia-virtual-stars-emotional-limited-edition.json) |
 | Neptunia: Virtual Stars - Kizuna AI | 196085 | [196085-neptunia-virtual-stars-kizuna-ai.json](./196085-neptunia-virtual-stars-kizuna-ai.json) |
-| Neptunia: Virtual Stars - Swimsuit Outfit: Goddess Set | 430589 | [430589-neptunia-virtual-stars-swimsuit-outfit-goddess-set.json](./430589-neptunia-virtual-stars-swimsuit-outfit-goddess-set.json) |
 | Neptunia: Virtual Stars - Towa Kiseki | 196086 | [196086-neptunia-virtual-stars-towa-kiseki.json](./196086-neptunia-virtual-stars-towa-kiseki.json) |
 | Neptunia: Virtual Stars - VIP Edition | 186890 | [186890-neptunia-virtual-stars-vip-edition.json](./186890-neptunia-virtual-stars-vip-edition.json) |
 | Neptunian Donut | 72408 | [72408-neptunian-donut.json](./72408-neptunian-donut.json) |
@@ -3161,9 +3158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nessen Koushien: Exciting Baseball | 83137 | [83137-nessen-koushien-exciting-baseball.json](./83137-nessen-koushien-exciting-baseball.json) |
 | Nessie | 64442 | [64442-nessie.json](./64442-nessie.json) |
 | Nessy the... Robot | 237044 | [237044-nessy-the-robot.json](./237044-nessy-the-robot.json) |
-| Nest Fit | 430656 | [430656-nest-fit.json](./430656-nest-fit.json) |
 | Nest Lander | 134894 | [134894-nest-lander.json](./134894-nest-lander.json) |
-| Nest Match | 430651 | [430651-nest-match.json](./430651-nest-match.json) |
 | Nestables | 134029 | [134029-nestables.json](./134029-nestables.json) |
 | NEStalgia | 16650 | [16650-nestalgia.json](./16650-nestalgia.json) |
 | Nested | 274101 | [274101-nested.json](./274101-nested.json) |
@@ -3230,7 +3225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NetEscape | 334961 | [334961-netescape.json](./334961-netescape.json) |
 | Netflix Infinite Runner | 76873 | [76873-netflix-infinite-runner.json](./76873-netflix-infinite-runner.json) |
 | Netflix Minigolf | 427044 | [427044-netflix-minigolf.json](./427044-netflix-minigolf.json) |
-| Netflix Minigolf: KPop Demon Hunters | 430481 | [430481-netflix-minigolf-kpop-demon-hunters.json](./430481-netflix-minigolf-kpop-demon-hunters.json) |
 | Netflix Puzzled | 364819 | [364819-netflix-puzzled.json](./364819-netflix-puzzled.json) |
 | Netflix Stories | 358569 | [358569-netflix-stories.json](./358569-netflix-stories.json) |
 | Netflix Stories: Emily in Paris | 305101 | [305101-netflix-stories-emily-in-paris.json](./305101-netflix-stories-emily-in-paris.json) |
