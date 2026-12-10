@@ -1605,7 +1605,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer 40,000: Battlesector - Astra Militarum | 302171 | [302171-warhammer-40-000-battlesector-astra-militarum.json](./302171-warhammer-40-000-battlesector-astra-militarum.json) |
 | Warhammer 40,000: Battlesector - Black Legion | 380947 | [380947-warhammer-40-000-battlesector-black-legion.json](./380947-warhammer-40-000-battlesector-black-legion.json) |
 | Warhammer 40,000: Battlesector - Blood Angels Elites | 196104 | [196104-warhammer-40-000-battlesector-blood-angels-elites.json](./196104-warhammer-40-000-battlesector-blood-angels-elites.json) |
-| Warhammer 40,000: Battlesector - Courage & Catastrophe | 430616 | [430616-warhammer-40-000-battlesector-courage-and-catastrophe.json](./430616-warhammer-40-000-battlesector-courage-and-catastrophe.json) |
 | Warhammer 40,000: Battlesector - Daemons of Khorne | 263148 | [263148-warhammer-40-000-battlesector-daemons-of-khorne.json](./263148-warhammer-40-000-battlesector-daemons-of-khorne.json) |
 | Warhammer 40,000: Battlesector - Necrons | 251007 | [251007-warhammer-40-000-battlesector-necrons.json](./251007-warhammer-40-000-battlesector-necrons.json) |
 | Warhammer 40,000: Battlesector - Orks | 250908 | [250908-warhammer-40-000-battlesector-orks.json](./250908-warhammer-40-000-battlesector-orks.json) |
@@ -2734,7 +2733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Watchers: Batter Up Pack | 161186 | [161186-watchers-batter-up-pack.json](./161186-watchers-batter-up-pack.json) |
 | Watchers: Perfectly Calm Pack | 225572 | [225572-watchers-perfectly-calm-pack.json](./225572-watchers-perfectly-calm-pack.json) |
 | WatchFamily | 111925 | [111925-watchfamily.json](./111925-watchfamily.json) |
-| Watchievements | 430523 | [430523-watchievements.json](./430523-watchievements.json) |
 | Watching Blade Runner on a Rainy Night | 253780 | [253780-watching-blade-runner-on-a-rainy-night.json](./253780-watching-blade-runner-on-a-rainy-night.json) |
 | Watching Delusion | 105386 | [105386-watching-delusion.json](./105386-watching-delusion.json) |
 | Watching from Afar | 361044 | [361044-watching-from-afar.json](./361044-watching-from-afar.json) |
@@ -6752,7 +6750,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wings of Endless | 284586 | [284586-wings-of-endless.json](./284586-wings-of-endless.json) |
 | Wings of Fire | 418877 | [418877-wings-of-fire.json](./418877-wings-of-fire.json) |
 | Wings of Fury | 12828 | [12828-wings-of-fury.json](./12828-wings-of-fury.json) |
-| Wings of Ge.ne.sis | 430689 | [430689-wings-of-ge-ne-sis.json](./430689-wings-of-ge-ne-sis.json) |
 | Wings of Glory | 212247 | [212247-wings-of-glory.json](./212247-wings-of-glory.json) |
 | Wings of Glory | 46717 | [46717-wings-of-glory.json](./46717-wings-of-glory.json) |
 | Wings of Heroes | 273679 | [273679-wings-of-heroes.json](./273679-wings-of-heroes.json) |
@@ -7122,7 +7119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winx Club: Join the Club | 78838 | [78838-winx-club-join-the-club.json](./78838-winx-club-join-the-club.json) |
 | Winx Club: Magical Fairy Party | 25166 | [25166-winx-club-magical-fairy-party.json](./25166-winx-club-magical-fairy-party.json) |
 | Winx Club: Mission Enchantix | 78837 | [78837-winx-club-mission-enchantix.json](./78837-winx-club-mission-enchantix.json) |
-| Winx Club: Moonlight Quest | 430605 | [430605-winx-club-moonlight-quest.json](./430605-winx-club-moonlight-quest.json) |
 | WinX Club: Quest for the Codex | 49457 | [49457-winx-club-quest-for-the-codex.json](./49457-winx-club-quest-for-the-codex.json) |
 | Winx Club: Saving Alfea | 61159 | [61159-winx-club-saving-alfea.json](./61159-winx-club-saving-alfea.json) |
 | Winx Club: The Magic Is Back | 381167 | [381167-winx-club-the-magic-is-back.json](./381167-winx-club-the-magic-is-back.json) |
@@ -8891,7 +8887,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Zapper | 133521 | [133521-word-zapper.json](./133521-word-zapper.json) |
 | Word Zapper | 46884 | [46884-word-zapper.json](./46884-word-zapper.json) |
 | Word Zip - Free Word Games | 105972 | [105972-word-zip-free-word-games.json](./105972-word-zip-free-word-games.json) |
-| Word-O | 430543 | [430543-word-o.json](./430543-word-o.json) |
 | Word-O-Mania | 232475 | [232475-word-o-mania.json](./232475-word-o-mania.json) |
 | Word2 | 370995 | [370995-word2.json](./370995-word2.json) |
 | Word95 | 382459 | [382459-word95.json](./382459-word95.json) |
@@ -10266,7 +10261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worth Waiting | 177364 | [177364-worth-waiting.json](./177364-worth-waiting.json) |
 | Worthy Opponent | 70275 | [70275-worthy-opponent.json](./70275-worthy-opponent.json) |
 | Worthy or Not | 427705 | [427705-worthy-or-not.json](./427705-worthy-or-not.json) |
-| Wortris | 430638 | [430638-wortris.json](./430638-wortris.json) |
 | WortWechsel | 58232 | [58232-wortwechsel.json](./58232-wortwechsel.json) |
 | Woten | 107584 | [107584-woten.json](./107584-woten.json) |
 | Woten DX: Traveller's Dream | 220723 | [220723-woten-dx-travellers-dream.json](./220723-woten-dx-travellers-dream.json) |
