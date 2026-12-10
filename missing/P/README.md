@@ -774,6 +774,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pain: Amusement Park | 21685 | [21685-pain-amusement-park.json](./21685-pain-amusement-park.json) |
 | Pain: Movie Studio | 21612 | [21612-pain-movie-studio.json](./21612-pain-movie-studio.json) |
 | Pain: Repainted | 255948 | [255948-pain-repainted.json](./255948-pain-repainted.json) |
+| Pain(t) | 434185 | [434185-pain-t.json](./434185-pain-t.json) |
 | Painajainen | 84220 | [84220-painajainen.json](./84220-painajainen.json) |
 | Painball | 70618 | [70618-painball.json](./70618-painball.json) |
 | Paincult | 177022 | [177022-paincult.json](./177022-paincult.json) |
@@ -5258,6 +5259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perma | 184997 | [184997-perma.json](./184997-perma.json) |
 | Permaban | 400001 | [400001-permaban.json](./400001-permaban.json) |
 | Permadeath | 337442 | [337442-permadeath.json](./337442-permadeath.json) |
+| Permadepth | 434161 | [434161-permadepth.json](./434161-permadepth.json) |
 | Permafrost | 202319 | [202319-permafrost.json](./202319-permafrost.json) |
 | Permafrost | 302147 | [302147-permafrost.json](./302147-permafrost.json) |
 | Perman | 346037 | [346037-perman.json](./346037-perman.json) |
@@ -18727,6 +18729,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Z: The beginning of the end - Chapter I | 369280 | [369280-project-z-the-beginning-of-the-end-chapter-i.json](./369280-project-z-the-beginning-of-the-end-chapter-i.json) |
 | Project Zarya | 413339 | [413339-project-zarya.json](./413339-project-zarya.json) |
 | Project Zero | 236252 | [236252-project-zero.json](./236252-project-zero.json) |
+| Project Zero | 434173 | [434173-project-zero.json](./434173-project-zero.json) |
 | Project Zero 2: Wii Edition | 14409 | [14409-project-zero-2-wii-edition.json](./14409-project-zero-2-wii-edition.json) |
 | Project Zero Deaths | 119375 | [119375-project-zero-deaths.json](./119375-project-zero-deaths.json) |
 | Project Zeta | 333777 | [333777-project-zeta.json](./333777-project-zeta.json) |
