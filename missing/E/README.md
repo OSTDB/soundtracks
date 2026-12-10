@@ -7464,7 +7464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Europa Universalis IV: Evangelical Majors Unit Pack | 170117 | [170117-europa-universalis-iv-evangelical-majors-unit-pack.json](./170117-europa-universalis-iv-evangelical-majors-unit-pack.json) |
 | Europa Universalis IV: Evangelical Union Unit Pack | 155316 | [155316-europa-universalis-iv-evangelical-union-unit-pack.json](./155316-europa-universalis-iv-evangelical-union-unit-pack.json) |
 | Europa Universalis IV: Extreme Edition | 53008 | [53008-europa-universalis-iv-extreme-edition.json](./53008-europa-universalis-iv-extreme-edition.json) |
-| Europa Universalis IV: Fredman's Epistles | 430580 | [430580-europa-universalis-iv-fredmans-epistles.json](./430580-europa-universalis-iv-fredmans-epistles.json) |
 | Europa Universalis IV: Golden Century - Immersion Pack | 169310 | [169310-europa-universalis-iv-golden-century-immersion-pack.json](./169310-europa-universalis-iv-golden-century-immersion-pack.json) |
 | Europa Universalis IV: History Lessons Bundle | 254292 | [254292-europa-universalis-iv-history-lessons-bundle.json](./254292-europa-universalis-iv-history-lessons-bundle.json) |
 | Europa Universalis IV: Indian Ships Unit Pack | 155325 | [155325-europa-universalis-iv-indian-ships-unit-pack.json](./155325-europa-universalis-iv-indian-ships-unit-pack.json) |
