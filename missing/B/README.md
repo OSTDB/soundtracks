@@ -549,7 +549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Backgammon | 191992 | [191992-backgammon.json](./191992-backgammon.json) |
 | Backgammon | 214045 | [214045-backgammon.json](./214045-backgammon.json) |
 | Backgammon | 339276 | [339276-backgammon.json](./339276-backgammon.json) |
-| Backgammon | 430488 | [430488-backgammon.json](./430488-backgammon.json) |
 | Backgammon | 54874 | [54874-backgammon.json](./54874-backgammon.json) |
 | Backgammon | 77148 | [77148-backgammon.json](./77148-backgammon.json) |
 | Backgammon | 78530 | [78530-backgammon.json](./78530-backgammon.json) |
@@ -1766,8 +1765,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ball Wall Jump Bump | 375693 | [375693-ball-wall-jump-bump.json](./375693-ball-wall-jump-bump.json) |
 | Ball With Pistons | 204807 | [204807-ball-with-pistons.json](./204807-ball-with-pistons.json) |
 | Ball x Pit: Risen Ballbylon | 419026 | [419026-ball-x-pit-risen-ballbylon.json](./419026-ball-x-pit-risen-ballbylon.json) |
-| Ball x Pit: The Naturalist Update | 430730 | [430730-ball-x-pit-the-naturalist-update.json](./430730-ball-x-pit-the-naturalist-update.json) |
-| Ball x Pit: The Regal Update | 430729 | [430729-ball-x-pit-the-regal-update.json](./430729-ball-x-pit-the-regal-update.json) |
 | Ball X Pit: The Shadow Update | 400629 | [400629-ball-x-pit-the-shadow-update.json](./400629-ball-x-pit-the-shadow-update.json) |
 | Ball-Aqua | 423807 | [423807-ball-aqua.json](./423807-ball-aqua.json) |
 | Ball-e | 229823 | [229823-ball-e.json](./229823-ball-e.json) |
@@ -7017,7 +7014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beholgar II | 350035 | [350035-beholgar-ii.json](./350035-beholgar-ii.json) |
 | Beholgar: Collector's Edition | 228739 | [228739-beholgar-collectors-edition.json](./228739-beholgar-collectors-edition.json) |
 | BeHop Ranger And The Spicy Wizards | 299847 | [299847-behop-ranger-and-the-spicy-wizards.json](./299847-behop-ranger-and-the-spicy-wizards.json) |
-| Behopper | 430479 | [430479-behopper.json](./430479-behopper.json) |
 | Bèi Chóng Niáng Fǔyùzhe Fánzhí Hòudài | 115960 | [115960-bei-chong-niang-fuyuzhe-fanzhi-houdai.json](./115960-bei-chong-niang-fuyuzhe-fanzhi-houdai.json) |
 | Beihai 2010 | 373776 | [373776-beihai-2010.json](./373776-beihai-2010.json) |
 | Beijing 2008 | 6910 | [6910-beijing-2008.json](./6910-beijing-2008.json) |
@@ -8698,7 +8694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Rig Europe | 60097 | [60097-big-rig-europe.json](./60097-big-rig-europe.json) |
 | Big Rig Racing | 206285 | [206285-big-rig-racing.json](./206285-big-rig-racing.json) |
 | Big Rigs: Over the Road Racing | 7557 | [7557-big-rigs-over-the-road-racing.json](./7557-big-rigs-over-the-road-racing.json) |
-| Big Rigs: Over the Road Racing - You're Winner | 430704 | [430704-big-rigs-over-the-road-racing-youre-winner.json](./430704-big-rigs-over-the-road-racing-youre-winner.json) |
 | Big Rumble Boxing: Creed Champions | 137129 | [137129-big-rumble-boxing-creed-champions.json](./137129-big-rumble-boxing-creed-champions.json) |
 | Big Rumble Boxing: Creed Champions - Day One Edition | 153022 | [153022-big-rumble-boxing-creed-champions-day-one-edition.json](./153022-big-rumble-boxing-creed-champions-day-one-edition.json) |
 | Big Run | 11961 | [11961-big-run.json](./11961-big-run.json) |
@@ -11465,7 +11460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bleeding Canvas | 248729 | [248729-bleeding-canvas.json](./248729-bleeding-canvas.json) |
 | Bleeding Code | 328968 | [328968-bleeding-code.json](./328968-bleeding-code.json) |
 | Bleeding Deities | 244407 | [244407-bleeding-deities.json](./244407-bleeding-deities.json) |
-| Bleeding in Ink | 430719 | [430719-bleeding-in-ink.json](./430719-bleeding-in-ink.json) |
 | Bleeding Kansas | 51939 | [51939-bleeding-kansas.json](./51939-bleeding-kansas.json) |
 | Bleeding Knife | 89339 | [89339-bleeding-knife.json](./89339-bleeding-knife.json) |
 | Bleeding Metal Rainbow | 368730 | [368730-bleeding-metal-rainbow.json](./368730-bleeding-metal-rainbow.json) |
@@ -11786,7 +11780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blob Command | 265668 | [265668-blob-command.json](./265668-blob-command.json) |
 | Blob Command: New Attack | 265669 | [265669-blob-command-new-attack.json](./265669-blob-command-new-attack.json) |
 | Blob Dash | 205619 | [205619-blob-dash.json](./205619-blob-dash.json) |
-| Blob Dash | 430528 | [430528-blob-dash.json](./430528-blob-dash.json) |
 | Blob Factory | 407300 | [407300-blob-factory.json](./407300-blob-factory.json) |
 | Blob from Space | 10054 | [10054-blob-from-space.json](./10054-blob-from-space.json) |
 | Blob Game | 61772 | [61772-blob-game.json](./61772-blob-game.json) |
@@ -14622,7 +14615,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonbon | 74482 | [74482-bonbon.json](./74482-bonbon.json) |
 | Bonbon Cakery | 69509 | [69509-bonbon-cakery.json](./69509-bonbon-cakery.json) |
 | Bonbonribbon: Tokimeki Coord Kirakira Dance | 222419 | [222419-bonbonribbon-tokimeki-coord-kirakira-dance.json](./222419-bonbonribbon-tokimeki-coord-kirakira-dance.json) |
-| Boncuk FC | 430645 | [430645-boncuk-fc.json](./430645-boncuk-fc.json) |
 | Bond | 302388 | [302388-bond.json](./302388-bond.json) |
 | Bond Blues | 293107 | [293107-bond-blues.json](./293107-bond-blues.json) |
 | Bond: Wish of the Forest | 178193 | [178193-bond-wish-of-the-forest.json](./178193-bond-wish-of-the-forest.json) |
@@ -15123,7 +15115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boomerang Puzzle | 409106 | [409106-boomerang-puzzle.json](./409106-boomerang-puzzle.json) |
 | Boomerang RPG | 297248 | [297248-boomerang-rpg.json](./297248-boomerang-rpg.json) |
 | Boomerang Survivor 3 | 386550 | [386550-boomerang-survivor-3.json](./386550-boomerang-survivor-3.json) |
-| Boomerang Survivor Collection | 430565 | [430565-boomerang-survivor-collection.json](./430565-boomerang-survivor-collection.json) |
 | Boomerang Woman | 190299 | [190299-boomerang-woman.json](./190299-boomerang-woman.json) |
 | Boomerang X | 126851 | [126851-boomerang-x.json](./126851-boomerang-x.json) |
 | Boomeraxe | 258522 | [258522-boomeraxe.json](./258522-boomeraxe.json) |
@@ -18045,8 +18036,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bright Memory Collection | 193752 | [193752-bright-memory-collection.json](./193752-bright-memory-collection.json) |
 | Bright Memory Mobile | 174688 | [174688-bright-memory-mobile.json](./174688-bright-memory-mobile.json) |
 | Bright Memory: Infinite | 113739 | [113739-bright-memory-infinite.json](./113739-bright-memory-infinite.json) |
-| Bright Memory: Infinite - Cheongsam (Blue Flowers) | 430579 | [430579-bright-memory-infinite-cheongsam-blue-flowers.json](./430579-bright-memory-infinite-cheongsam-blue-flowers.json) |
-| Bright Memory: Infinite - Cyber Rabbit | 430601 | [430601-bright-memory-infinite-cyber-rabbit.json](./430601-bright-memory-infinite-cyber-rabbit.json) |
 | Bright Memory: Infinite - Gold Edition | 186531 | [186531-bright-memory-infinite-gold-edition.json](./186531-bright-memory-infinite-gold-edition.json) |
 | Bright Memory: Infinite - Platinum Edition | 212286 | [212286-bright-memory-infinite-platinum-edition.json](./212286-bright-memory-infinite-platinum-edition.json) |
 | Bright Memory: Infinite - Ultimate Edition | 186532 | [186532-bright-memory-infinite-ultimate-edition.json](./186532-bright-memory-infinite-ultimate-edition.json) |
@@ -20067,7 +20056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bun Buns: Complete Edition | 399813 | [399813-bun-buns-complete-edition.json](./399813-bun-buns-complete-edition.json) |
 | Bun Buns: Cozy DLC | 395688 | [395688-bun-buns-cozy-dlc.json](./395688-bun-buns-cozy-dlc.json) |
 | Bun Buns: Cute DLC | 395689 | [395689-bun-buns-cute-dlc.json](./395689-bun-buns-cute-dlc.json) |
-| Bun Rush | 430609 | [430609-bun-rush.json](./430609-bun-rush.json) |
 | Bun Snap | 180175 | [180175-bun-snap.json](./180175-bun-snap.json) |
 | Bun Wars: Best of fun for Boys Girls and Kids | 101533 | [101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json](./101533-bun-wars-best-of-fun-for-boys-girls-and-kids.json) |
 | Buna Wants Beer | 318525 | [318525-buna-wants-beer.json](./318525-buna-wants-beer.json) |
