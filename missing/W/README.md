@@ -7542,6 +7542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WitchSwitch | 57181 | [57181-witchswitch.json](./57181-witchswitch.json) |
 | Witchsword Remake | 129342 | [129342-witchsword-remake.json](./129342-witchsword-remake.json) |
 | Witchtastic | 135787 | [135787-witchtastic.json](./135787-witchtastic.json) |
+| Witchwake | 433873 | [433873-witchwake.json](./433873-witchwake.json) |
 | WitchWay | 56831 | [56831-witchway.json](./56831-witchway.json) |
 | Witchwedge | 417077 | [417077-witchwedge.json](./417077-witchwedge.json) |
 | Witchwood Academy | 179765 | [179765-witchwood-academy.json](./179765-witchwood-academy.json) |
@@ -8945,6 +8946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WordJong Party | 51025 | [51025-wordjong-party.json](./51025-wordjong-party.json) |
 | WordKiller: Revolution | 180122 | [180122-wordkiller-revolution.json](./180122-wordkiller-revolution.json) |
 | Wordkour | 307730 | [307730-wordkour.json](./307730-wordkour.json) |
+| wordladder.games | 433957 | [433957-wordladder-games.json](./433957-wordladder-games.json) |
 | Wordland | 150404 | [150404-wordland.json](./150404-wordland.json) |
 | Wordland 2 | 151265 | [151265-wordland-2.json](./151265-wordland-2.json) |
 | Wordland 3 | 153072 | [153072-wordland-3.json](./153072-wordland-3.json) |
