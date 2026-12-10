@@ -13236,9 +13236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coffee House Chaos! | 206983 | [206983-coffee-house-chaos.json](./206983-coffee-house-chaos.json) |
 | Coffee In Space | 420895 | [420895-coffee-in-space.json](./420895-coffee-in-space.json) |
 | Coffee Inc 2 | 193686 | [193686-coffee-inc-2.json](./193686-coffee-inc-2.json) |
-| Coffee Inc 2: Real Estate Expansion | 430749 | [430749-coffee-inc-2-real-estate-expansion.json](./430749-coffee-inc-2-real-estate-expansion.json) |
-| Coffee Inc 2: Sports Expansion | 430751 | [430751-coffee-inc-2-sports-expansion.json](./430751-coffee-inc-2-sports-expansion.json) |
-| Coffee Inc 2: Venture Expansion | 430750 | [430750-coffee-inc-2-venture-expansion.json](./430750-coffee-inc-2-venture-expansion.json) |
 | Coffee Keeper | 426935 | [426935-coffee-keeper.json](./426935-coffee-keeper.json) |
 | Coffee Kiss | 179079 | [179079-coffee-kiss.json](./179079-coffee-kiss.json) |
 | Coffee Mafia | 112322 | [112322-coffee-mafia.json](./112322-coffee-mafia.json) |
