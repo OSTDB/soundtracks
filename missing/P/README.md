@@ -712,6 +712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PaddleSpace | 60954 | [60954-paddlespace.json](./60954-paddlespace.json) |
 | Paddock Note '95 | 268522 | [268522-paddock-note-95.json](./268522-paddock-note-95.json) |
 | Paddy the Penguin | 358622 | [358622-paddy-the-penguin.json](./358622-paddy-the-penguin.json) |
+| Padel 01 | 434395 | [434395-padel-01.json](./434395-padel-01.json) |
 | Padel Pro World Tour | 409553 | [409553-padel-pro-world-tour.json](./409553-padel-pro-world-tour.json) |
 | Padria Online | 55553 | [55553-padria-online.json](./55553-padria-online.json) |
 | PAEBactory | 433064 | [433064-paebactory.json](./433064-paebactory.json) |
@@ -8416,6 +8417,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pink Panic | 386657 | [386657-pink-panic.json](./386657-pink-panic.json) |
 | Pink Panther | 219014 | [219014-pink-panther.json](./219014-pink-panther.json) |
 | Pink Panther | 8105 | [8105-pink-panther.json](./8105-pink-panther.json) |
+| Pink Panther: Diamond Heist | 434428 | [434428-pink-panther-diamond-heist.json](./434428-pink-panther-diamond-heist.json) |
 | Pink Panther: Jewel Heist | 124301 | [124301-pink-panther-jewel-heist.json](./124301-pink-panther-jewel-heist.json) |
 | Pink Panther: Pinkadelic Pursuit | 140700 | [140700-pink-panther-pinkadelic-pursuit.json](./140700-pink-panther-pinkadelic-pursuit.json) |
 | Pink Panther: Pinkadelic Pursuit | 8108 | [8108-pink-panther-pinkadelic-pursuit.json](./8108-pink-panther-pinkadelic-pursuit.json) |
@@ -15947,6 +15949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prechara! Daifugo | 283757 | [283757-prechara-daifugo.json](./283757-prechara-daifugo.json) |
 | Precinct 20: Dead Strange | 419882 | [419882-precinct-20-dead-strange.json](./419882-precinct-20-dead-strange.json) |
 | Precinct IX | 408707 | [408707-precinct-ix.json](./408707-precinct-ix.json) |
+| Precious nightmare | 434382 | [434382-precious-nightmare.json](./434382-precious-nightmare.json) |
 | Precious Star | 124577 | [124577-precious-star.json](./124577-precious-star.json) |
 | Precious Stones | 246148 | [246148-precious-stones.json](./246148-precious-stones.json) |
 | Precious Theatre: Pilot | 257619 | [257619-precious-theatre-pilot.json](./257619-precious-theatre-pilot.json) |
