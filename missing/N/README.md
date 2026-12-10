@@ -2497,7 +2497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nemurenu Yoru no Mikaketsu Mystery | 254925 | [254925-nemurenu-yoru-no-mikaketsu-mystery.json](./254925-nemurenu-yoru-no-mikaketsu-mystery.json) |
 | Nemuri Uri no | 233479 | [233479-nemuri-uri-no.json](./233479-nemuri-uri-no.json) |
 | Nemuru Mayu | 141028 | [141028-nemuru-mayu.json](./141028-nemuru-mayu.json) |
-| Nemzeti Közpénzkereső | 430041 | [430041-nemzeti-kozpenzkereso.json](./430041-nemzeti-kozpenzkereso.json) |
 | Nena | 140660 | [140660-nena.json](./140660-nena.json) |
 | Nend.io | 183231 | [183231-nend-io.json](./183231-nend-io.json) |
 | Nendo Battle | 433399 | [433399-nendo-battle.json](./433399-nendo-battle.json) |
@@ -2933,7 +2932,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Tide | 120912 | [120912-neon-tide.json](./120912-neon-tide.json) |
 | Neon Tower Blast | 120757 | [120757-neon-tower-blast.json](./120757-neon-tower-blast.json) |
 | Neon Trap Defense | 185526 | [185526-neon-trap-defense.json](./185526-neon-trap-defense.json) |
-| Neon Tyrant | 430072 | [430072-neon-tyrant.json](./430072-neon-tyrant.json) |
 | Neon Universe | 104433 | [104433-neon-universe.json](./104433-neon-universe.json) |
 | Neon Valley: Revenge | 84098 | [84098-neon-valley-revenge.json](./84098-neon-valley-revenge.json) |
 | Neon Vault Rush | 394634 | [394634-neon-vault-rush.json](./394634-neon-vault-rush.json) |
@@ -4062,7 +4060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nexonauts | 336563 | [336563-nexonauts.json](./336563-nexonauts.json) |
 | Nexoria: Dungeon Rogue Heroes | 128859 | [128859-nexoria-dungeon-rogue-heroes.json](./128859-nexoria-dungeon-rogue-heroes.json) |
 | NexPets: Puppies | 382105 | [382105-nexpets-puppies.json](./382105-nexpets-puppies.json) |
-| Next Acre | 430141 | [430141-next-acre.json](./430141-next-acre.json) |
 | Next Action Frog | 395933 | [395933-next-action-frog.json](./395933-next-action-frog.json) |
 | Next Business Trip | 347054 | [347054-next-business-trip.json](./347054-next-business-trip.json) |
 | Next Door | 148067 | [148067-next-door.json](./148067-next-door.json) |
@@ -5055,7 +5052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Witch: 588 | 127245 | [127245-night-witch-588.json](./127245-night-witch-588.json) |
 | Night with Timber | 377795 | [377795-night-with-timber.json](./377795-night-with-timber.json) |
 | Night Wizard: The Video Game - Denial of the World | 62403 | [62403-night-wizard-the-video-game-denial-of-the-world.json](./62403-night-wizard-the-video-game-denial-of-the-world.json) |
-| Night Work | 430083 | [430083-night-work.json](./430083-night-work.json) |
 | Night World | 178057 | [178057-night-world.json](./178057-night-world.json) |
 | Night Z: Definitely Not Worth It | 428289 | [428289-night-z-definitely-not-worth-it.json](./428289-night-z-definitely-not-worth-it.json) |
 | Night-Runners Prologue | 281485 | [281485-night-runners-prologue.json](./281485-night-runners-prologue.json) |
@@ -6962,7 +6958,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noara: The Conspiracy | 178357 | [178357-noara-the-conspiracy.json](./178357-noara-the-conspiracy.json) |
 | Nob Hero | 200077 | [200077-nob-hero.json](./200077-nob-hero.json) |
 | Nob War: The Elves | 235243 | [235243-nob-war-the-elves.json](./235243-nob-war-the-elves.json) |
-| NoBadEats | 430164 | [430164-nobadeats.json](./430164-nobadeats.json) |
 | Nobby the Aardvark | 125181 | [125181-nobby-the-aardvark.json](./125181-nobby-the-aardvark.json) |
 | Nobelia | 224950 | [224950-nobelia.json](./224950-nobelia.json) |
 | Nobetsu Maku Nashi | 222693 | [222693-nobetsu-maku-nashi.json](./222693-nobetsu-maku-nashi.json) |
