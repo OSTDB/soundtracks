@@ -860,7 +860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Land of Legends | 130833 | [130833-land-of-legends.json](./130833-land-of-legends.json) |
 | Land of Legends: Heroes of Loria | 247561 | [247561-land-of-legends-heroes-of-loria.json](./247561-land-of-legends-heroes-of-loria.json) |
 | Land of Livia | 398028 | [398028-land-of-livia.json](./398028-land-of-livia.json) |
-| Land Of Mazzate | 430480 | [430480-land-of-mazzate.json](./430480-land-of-mazzate.json) |
 | Land of Mu | 164191 | [164191-land-of-mu.json](./164191-land-of-mu.json) |
 | Land of Mushrooms | 313529 | [313529-land-of-mushrooms.json](./313529-land-of-mushrooms.json) |
 | Land of Mushrooms: Co-Op mode - Play with Friends | 324497 | [324497-land-of-mushrooms-co-op-mode-play-with-friends.json](./324497-land-of-mushrooms-co-op-mode-play-with-friends.json) |
@@ -1067,7 +1066,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lantern Lagoon | 221837 | [221837-lantern-lagoon.json](./221837-lantern-lagoon.json) |
 | Lantern Light | 379701 | [379701-lantern-light.json](./379701-lantern-light.json) |
 | Lantern Light VR | 160039 | [160039-lantern-light-vr.json](./160039-lantern-light-vr.json) |
-| Lantern Links | 430521 | [430521-lantern-links.json](./430521-lantern-links.json) |
 | Lantern of Remembrance | 361947 | [361947-lantern-of-remembrance.json](./361947-lantern-of-remembrance.json) |
 | Lantern of Worlds | 68511 | [68511-lantern-of-worlds.json](./68511-lantern-of-worlds.json) |
 | Lantern of Worlds - The First Quest | 110646 | [110646-lantern-of-worlds-the-first-quest.json](./110646-lantern-of-worlds-the-first-quest.json) |
@@ -1800,7 +1798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Stop | 345518 | [345518-last-stop.json](./345518-last-stop.json) |
 | Last Stop Before Earth | 422274 | [422274-last-stop-before-earth.json](./422274-last-stop-before-earth.json) |
 | Last Stop: Station 66 | 229610 | [229610-last-stop-station-66.json](./229610-last-stop-station-66.json) |
-| Last Store on Earth | 430722 | [430722-last-store-on-earth.json](./430722-last-store-on-earth.json) |
 | Last Story: Dungeon | 320083 | [320083-last-story-dungeon.json](./320083-last-story-dungeon.json) |
 | Last Stretch | 389095 | [389095-last-stretch.json](./389095-last-stretch.json) |
 | Last Striker | 40270 | [40270-last-striker.json](./40270-last-striker.json) |
@@ -2488,7 +2485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leafy Trails: Magic Tree | 264556 | [264556-leafy-trails-magic-tree.json](./264556-leafy-trails-magic-tree.json) |
 | League Bowling | 40206 | [40206-league-bowling.json](./40206-league-bowling.json) |
 | League Challenge | 78820 | [78820-league-challenge.json](./78820-league-challenge.json) |
-| League Champion | 430620 | [430620-league-champion.json](./430620-league-champion.json) |
 | League Funny | 243543 | [243543-league-funny.json](./243543-league-funny.json) |
 | League Manager 2022 | 188979 | [188979-league-manager-2022.json](./188979-league-manager-2022.json) |
 | League Manager 2023 | 235696 | [235696-league-manager-2023.json](./235696-league-manager-2023.json) |
@@ -9687,7 +9683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Shipwreck | 72367 | [72367-lost-shipwreck.json](./72367-lost-shipwreck.json) |
 | Lost Skies | 250163 | [250163-lost-skies.json](./250163-lost-skies.json) |
 | Lost Snowmen | 187983 | [187983-lost-snowmen.json](./187983-lost-snowmen.json) |
-| Lost Sock Simulator 3000 | 430641 | [430641-lost-sock-simulator-3000.json](./430641-lost-sock-simulator-3000.json) |
 | Lost Soul | 184128 | [184128-lost-soul.json](./184128-lost-soul.json) |
 | Lost Soul | 250888 | [250888-lost-soul.json](./250888-lost-soul.json) |
 | Lost Soul | 385407 | [385407-lost-soul.json](./385407-lost-soul.json) |
@@ -10373,7 +10368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loveless Biker Boys | 401219 | [401219-loveless-biker-boys.json](./401219-loveless-biker-boys.json) |
 | Loveless cat | 111182 | [111182-loveless-cat.json](./111182-loveless-cat.json) |
 | Loveless General Hospital | 383774 | [383774-loveless-general-hospital.json](./383774-loveless-general-hospital.json) |
-| Loveless Losers | 430540 | [430540-loveless-losers.json](./430540-loveless-losers.json) |
 | Loveless on Lockdown | 177869 | [177869-loveless-on-lockdown.json](./177869-loveless-on-lockdown.json) |
 | Loveless: A Mattlanta Story | 107093 | [107093-loveless-a-mattlanta-story.json](./107093-loveless-a-mattlanta-story.json) |
 | Lovelink | 204709 | [204709-lovelink.json](./204709-lovelink.json) |
@@ -11459,7 +11453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunatic Rave 2 | 79901 | [79901-lunatic-rave-2.json](./79901-lunatic-rave-2.json) |
 | Lunatic Viewer: Streamer Girl at Risk | 215979 | [215979-lunatic-viewer-streamer-girl-at-risk.json](./215979-lunatic-viewer-streamer-girl-at-risk.json) |
 | LunaticRave NextWave: Endless Music | 56717 | [56717-lunaticrave-nextwave-endless-music.json](./56717-lunaticrave-nextwave-endless-music.json) |
-| Lunatik | 430727 | [430727-lunatik.json](./430727-lunatik.json) |
 | Lunavania | 317783 | [317783-lunavania.json](./317783-lunavania.json) |
 | Lunavoid | 356023 | [356023-lunavoid.json](./356023-lunavoid.json) |
 | Lunaxxx | 101175 | [101175-lunaxxx.json](./101175-lunaxxx.json) |
