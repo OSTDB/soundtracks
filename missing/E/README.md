@@ -2329,7 +2329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elderborn: Metal AF Edition | 154951 | [154951-elderborn-metal-af-edition.json](./154951-elderborn-metal-af-edition.json) |
 | Elderborn: Vengeance | 408849 | [408849-elderborn-vengeance.json](./408849-elderborn-vengeance.json) |
 | Eldercraft: Mountaineers | 336591 | [336591-eldercraft-mountaineers.json](./336591-eldercraft-mountaineers.json) |
-| Elderfalls | 430191 | [430191-elderfalls.json](./430191-elderfalls.json) |
 | Elderfeast | 408071 | [408071-elderfeast.json](./408071-elderfeast.json) |
 | Elderine: Dreams to Destiny | 31132 | [31132-elderine-dreams-to-destiny.json](./31132-elderine-dreams-to-destiny.json) |
 | Eldermyth | 419968 | [419968-eldermyth.json](./419968-eldermyth.json) |
@@ -2412,7 +2411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elec Dude | 192493 | [192493-elec-dude.json](./192493-elec-dude.json) |
 | Elecade | 400907 | [400907-elecade.json](./400907-elecade.json) |
 | Elect | 331720 | [331720-elect.json](./331720-elect.json) |
-| Elect.horse | 430087 | [430087-elect-horse.json](./430087-elect-horse.json) |
 | Electation | 256614 | [256614-electation.json](./256614-electation.json) |
 | Electigirl: High Tension Beauty | 333198 | [333198-electigirl-high-tension-beauty.json](./333198-electigirl-high-tension-beauty.json) |
 | Electio | 391307 | [391307-electio.json](./391307-electio.json) |
@@ -3252,7 +3250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eluminage Original | 405267 | [405267-eluminage-original.json](./405267-eluminage-original.json) |
 | Elumiqs | 107540 | [107540-elumiqs.json](./107540-elumiqs.json) |
 | Elune | 125832 | [125832-elune.json](./125832-elune.json) |
-| Eluria: The Endless Night | 430065 | [430065-eluria-the-endless-night.json](./430065-eluria-the-endless-night.json) |
 | Elusive | 336540 | [336540-elusive.json](./336540-elusive.json) |
 | Elusive People | 228607 | [228607-elusive-people.json](./228607-elusive-people.json) |
 | Elusive Verge | 144587 | [144587-elusive-verge.json](./144587-elusive-verge.json) |
@@ -3449,7 +3446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Embers: Last Duel | 219840 | [219840-embers-last-duel.json](./219840-embers-last-duel.json) |
 | Embers: Return to Dragonland | 267273 | [267273-embers-return-to-dragonland.json](./267273-embers-return-to-dragonland.json) |
 | Embershade | 323259 | [323259-embershade.json](./323259-embershade.json) |
-| Embershadow: Forbidden Realm | 430028 | [430028-embershadow-forbidden-realm.json](./430028-embershadow-forbidden-realm.json) |
 | EmberStride | 374137 | [374137-emberstride.json](./374137-emberstride.json) |
 | Embervale.TV | 239577 | [239577-embervale-tv.json](./239577-embervale-tv.json) |
 | Emberville | 272981 | [272981-emberville.json](./272981-emberville.json) |
@@ -3990,7 +3986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ena: Dream BBQ | 172496 | [172496-ena-dream-bbq.json](./172496-ena-dream-bbq.json) |
 | Enadakina | 114251 | [114251-enadakina.json](./114251-enadakina.json) |
 | Enamel | 64137 | [64137-enamel.json](./64137-enamel.json) |
-| Enamelist: Tidy Up the Pin Collection | 430115 | [430115-enamelist-tidy-up-the-pin-collection.json](./430115-enamelist-tidy-up-the-pin-collection.json) |
 | Enamored Risks | 132440 | [132440-enamored-risks.json](./132440-enamored-risks.json) |
 | EnantiO | 206233 | [206233-enantio.json](./206233-enantio.json) |
 | Enarian Online | 408369 | [408369-enarian-online.json](./408369-enarian-online.json) |
@@ -5758,7 +5753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Error 44 | 214443 | [214443-error-44.json](./214443-error-44.json) |
 | Error Codes | 325654 | [325654-error-codes.json](./325654-error-codes.json) |
 | Error Found | 210337 | [210337-error-found.json](./210337-error-found.json) |
-| Error Land | 430040 | [430040-error-land.json](./430040-error-land.json) |
 | Error Loop | 329948 | [329948-error-loop.json](./329948-error-loop.json) |
 | Error Map not Found | 253698 | [253698-error-map-not-found.json](./253698-error-map-not-found.json) |
 | Error Solis | 424264 | [424264-error-solis.json](./424264-error-solis.json) |
@@ -6658,7 +6652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eseal: Reject, Reclaim, Redeem | 372639 | [372639-eseal-reject-reclaim-redeem.json](./372639-eseal-reject-reclaim-redeem.json) |
 | Eseala | 267472 | [267472-eseala.json](./267472-eseala.json) |
 | Eseapner | 75614 | [75614-eseapner.json](./75614-eseapner.json) |
-| Esenzia | 430064 | [430064-esenzia.json](./430064-esenzia.json) |
 | Esferibot | 272343 | [272343-esferibot.json](./272343-esferibot.json) |
 | Esgrima 2 | 101791 | [101791-esgrima-2.json](./101791-esgrima-2.json) |
 | Esgrima Online | 101792 | [101792-esgrima-online.json](./101792-esgrima-online.json) |
