@@ -1287,7 +1287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jera | 121578 | [121578-jera.json](./121578-jera.json) |
 | Jeremia: Nightfall | 189804 | [189804-jeremia-nightfall.json](./189804-jeremia-nightfall.json) |
 | Jeremiah | 181691 | [181691-jeremiah.json](./181691-jeremiah.json) |
-| Jeremy Couillard Collection | 430394 | [430394-jeremy-couillard-collection.json](./430394-jeremy-couillard-collection.json) |
 | Jeremy Goes Jumping | 128469 | [128469-jeremy-goes-jumping.json](./128469-jeremy-goes-jumping.json) |
 | Jeremy McGrath Supercross 2000 | 249119 | [249119-jeremy-mcgrath-supercross-2000.json](./249119-jeremy-mcgrath-supercross-2000.json) |
 | Jeremy McGrath Supercross 2000 | 3523 | [3523-jeremy-mcgrath-supercross-2000.json](./3523-jeremy-mcgrath-supercross-2000.json) |
@@ -4677,7 +4676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Keep Fishing | 405319 | [405319-just-keep-fishing.json](./405319-just-keep-fishing.json) |
 | Just Keep Looting | 352837 | [352837-just-keep-looting.json](./352837-just-keep-looting.json) |
 | Just Keep Running | 248325 | [248325-just-keep-running.json](./248325-just-keep-running.json) |
-| Just Keep Waddling: Nihilist Penguin | 430209 | [430209-just-keep-waddling-nihilist-penguin.json](./430209-just-keep-waddling-nihilist-penguin.json) |
 | Just Kill Me 3 | 220244 | [220244-just-kill-me-3.json](./220244-just-kill-me-3.json) |
 | Just Kill Me. | 341133 | [341133-just-kill-me.json](./341133-just-kill-me.json) |
 | Just Kiss Her Already! | 246211 | [246211-just-kiss-her-already.json](./246211-just-kiss-her-already.json) |
