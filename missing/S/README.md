@@ -7043,6 +7043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Dwarfs: Legends Untold | 215799 | [215799-seven-dwarfs-legends-untold.json](./215799-seven-dwarfs-legends-untold.json) |
 | Seven Favors | 399024 | [399024-seven-favors.json](./399024-seven-favors.json) |
 | Seven Guardians | 58313 | [58313-seven-guardians.json](./58313-seven-guardians.json) |
+| Seven Half Club | 434115 | [434115-seven-half-club.json](./434115-seven-half-club.json) |
 | Seven Haunted Seas | 69148 | [69148-seven-haunted-seas.json](./69148-seven-haunted-seas.json) |
 | Seven Hearts | 351108 | [351108-seven-hearts.json](./351108-seven-hearts.json) |
 | Seven Heroes | 237591 | [237591-seven-heroes.json](./237591-seven-heroes.json) |
@@ -10931,6 +10932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shot Dawn | 197355 | [197355-shot-dawn.json](./197355-shot-dawn.json) |
 | Shot in the Dark | 132922 | [132922-shot-in-the-dark.json](./132922-shot-in-the-dark.json) |
 | Shot in the Dark | 35162 | [35162-shot-in-the-dark.json](./35162-shot-in-the-dark.json) |
+| Shot into Shape | 434143 | [434143-shot-into-shape.json](./434143-shot-into-shape.json) |
 | Shot of Rhythm | 156703 | [156703-shot-of-rhythm.json](./156703-shot-of-rhythm.json) |
 | Shot One | 130767 | [130767-shot-one.json](./130767-shot-one.json) |
 | Shot One Fighters | 399869 | [399869-shot-one-fighters.json](./399869-shot-one-fighters.json) |
@@ -11232,6 +11234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shrimp Magicality | 218855 | [218855-shrimp-magicality.json](./218855-shrimp-magicality.json) |
 | Shrimp Slam It | 177740 | [177740-shrimp-slam-it.json](./177740-shrimp-slam-it.json) |
 | Shrimp.io | 286942 | [286942-shrimp-io.json](./286942-shrimp-io.json) |
+| Shrimperman | 434139 | [434139-shrimperman.json](./434139-shrimperman.json) |
 | Shrimplation | 364686 | [364686-shrimplation.json](./364686-shrimplation.json) |
 | Shrimpwrecked | 310079 | [310079-shrimpwrecked.json](./310079-shrimpwrecked.json) |
 | Shrine | 132241 | [132241-shrine.json](./132241-shrine.json) |
@@ -16305,6 +16308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slow Fourier Transform | 364637 | [364637-slow-fourier-transform.json](./364637-slow-fourier-transform.json) |
 | Slow Living With Princess | 172447 | [172447-slow-living-with-princess.json](./172447-slow-living-with-princess.json) |
 | Slow Mole | 191431 | [191431-slow-mole.json](./191431-slow-mole.json) |
+| Slow Mole+ | 434131 | [434131-slow-mole.json](./434131-slow-mole.json) |
 | Slow Rise | 267066 | [267066-slow-rise.json](./267066-slow-rise.json) |
 | Slow Roads | 222796 | [222796-slow-roads.json](./222796-slow-roads.json) |
 | Slow.Bullet VR | 392797 | [392797-slow-bullet-vr.json](./392797-slow-bullet-vr.json) |
@@ -17901,6 +17905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnOut 2 | 192827 | [192827-snout-2.json](./192827-snout-2.json) |
 | Snout About | 361827 | [361827-snout-about.json](./361827-snout-about.json) |
 | Snout Clout | 184930 | [184930-snout-clout.json](./184930-snout-clout.json) |
+| Snoutbreak | 434117 | [434117-snoutbreak.json](./434117-snoutbreak.json) |
 | Snoutbreakers | 369453 | [369453-snoutbreakers.json](./369453-snoutbreakers.json) |
 | Snouty And The Great Rift | 417366 | [417366-snouty-and-the-great-rift.json](./417366-snouty-and-the-great-rift.json) |
 | Snow | 166450 | [166450-snow.json](./166450-snow.json) |
@@ -21342,6 +21347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort The Bunnies | 421974 | [421974-sort-the-bunnies.json](./421974-sort-the-bunnies.json) |
 | Sort the Capybaras | 419742 | [419742-sort-the-capybaras.json](./419742-sort-the-capybaras.json) |
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
+| Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
 | Sort the Luggage | 428720 | [428720-sort-the-luggage.json](./428720-sort-the-luggage.json) |
 | Sort the Magic Potions: Tidy Up and Shelve | 428573 | [428573-sort-the-magic-potions-tidy-up-and-shelve.json](./428573-sort-the-magic-potions-tidy-up-and-shelve.json) |
 | Sort The Mart | 428576 | [428576-sort-the-mart.json](./428576-sort-the-mart.json) |
@@ -33229,6 +33235,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Studio Apart(ment) | 197481 | [197481-studio-apart-ment.json](./197481-studio-apart-ment.json) |
 | Studio P | 386518 | [386518-studio-p.json](./386518-studio-p.json) |
 | Studio Scream: Verse One | 379915 | [379915-studio-scream-verse-one.json](./379915-studio-scream-verse-one.json) |
+| Studio Sim | 434150 | [434150-studio-sim.json](./434150-studio-sim.json) |
 | Studio Sim: The Painting Game | 410942 | [410942-studio-sim-the-painting-game.json](./410942-studio-sim-the-painting-game.json) |
 | Studio System: Guardian Angel | 226610 | [226610-studio-system-guardian-angel.json](./226610-studio-system-guardian-angel.json) |
 | StudioQuiz | 270245 | [270245-studioquiz.json](./270245-studioquiz.json) |
@@ -33626,6 +33633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Subs | 280959 | [280959-subs.json](./280959-subs.json) |
 | Subscribe & Punch! | 82241 | [82241-subscribe-and-punch.json](./82241-subscribe-and-punch.json) |
 | Subscribe To My Adventure | 125612 | [125612-subscribe-to-my-adventure.json](./125612-subscribe-to-my-adventure.json) |
+| Subsector Zero | 434179 | [434179-subsector-zero.json](./434179-subsector-zero.json) |
 | Subself: Lies Deep | 407848 | [407848-subself-lies-deep.json](./407848-subself-lies-deep.json) |
 | Subsequence | 211345 | [211345-subsequence.json](./211345-subsequence.json) |
 | Subserial Network | 109136 | [109136-subserial-network.json](./109136-subserial-network.json) |
@@ -38458,6 +38466,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Sunburnt Siesta Snoozer | 299566 | [299566-super-sunburnt-siesta-snoozer.json](./299566-super-sunburnt-siesta-snoozer.json) |
 | Super Sunny Island | 144822 | [144822-super-sunny-island.json](./144822-super-sunny-island.json) |
 | Super Sunny World | 324695 | [324695-super-sunny-world.json](./324695-super-sunny-world.json) |
+| Super Super | 434114 | [434114-super-super.json](./434114-super-super.json) |
 | Super Super Fun World | 276937 | [276937-super-super-fun-world.json](./276937-super-super-fun-world.json) |
 | Super Super Mario Land | 290249 | [290249-super-super-mario-land.json](./290249-super-super-mario-land.json) |
 | Super Super Super Super | 176331 | [176331-super-super-super-super.json](./176331-super-super-super-super.json) |
