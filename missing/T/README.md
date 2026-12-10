@@ -5921,6 +5921,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thanksgiving | 184573 | [184573-thanksgiving.json](./184573-thanksgiving.json) |
 | Thanksgiving Day Griddlers | 103784 | [103784-thanksgiving-day-griddlers.json](./103784-thanksgiving-day-griddlers.json) |
 | Thanksgiving Day Mosaic | 104343 | [104343-thanksgiving-day-mosaic.json](./104343-thanksgiving-day-mosaic.json) |
+| Thanksgiving Treat | 433887 | [433887-thanksgiving-treat.json](./433887-thanksgiving-treat.json) |
 | Thanksgivingistry | 55656 | [55656-thanksgivingistry.json](./55656-thanksgivingistry.json) |
 | ThanksKilling Day | 223452 | [223452-thankskilling-day.json](./223452-thankskilling-day.json) |
 | ThanksTaking | 211534 | [211534-thankstaking.json](./211534-thankstaking.json) |
@@ -7364,6 +7365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Berlin Apartment | 290052 | [290052-the-berlin-apartment.json](./290052-the-berlin-apartment.json) |
 | The Berlin Wall | 39615 | [39615-the-berlin-wall.json](./39615-the-berlin-wall.json) |
 | The Berlin Wall | 97910 | [97910-the-berlin-wall.json](./97910-the-berlin-wall.json) |
+| The Berliner | 433859 | [433859-the-berliner.json](./433859-the-berliner.json) |
 | The Bermuda Triangle | 58843 | [58843-the-bermuda-triangle.json](./58843-the-bermuda-triangle.json) |
 | The Bernstein Chess Program | 407577 | [407577-the-bernstein-chess-program.json](./407577-the-bernstein-chess-program.json) |
 | The Best BJ | 156973 | [156973-the-best-bj.json](./156973-the-best-bj.json) |
@@ -19324,6 +19326,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sinkhole | 408117 | [408117-the-sinkhole.json](./408117-the-sinkhole.json) |
 | The Sinking City | 18225 | [18225-the-sinking-city.json](./18225-the-sinking-city.json) |
 | The Sinking City 2 | 289696 | [289696-the-sinking-city-2.json](./289696-the-sinking-city-2.json) |
+| The Sinking City 2: Chthonic Arsenal | 433845 | [433845-the-sinking-city-2-chthonic-arsenal.json](./433845-the-sinking-city-2-chthonic-arsenal.json) |
+| The Sinking City 2: The Arkham Field Kit | 433843 | [433843-the-sinking-city-2-the-arkham-field-kit.json](./433843-the-sinking-city-2-the-arkham-field-kit.json) |
 | The Sinking City Remastered | 343363 | [343363-the-sinking-city-remastered.json](./343363-the-sinking-city-remastered.json) |
 | The Sinking City: Chicago Organ Grinder | 286172 | [286172-the-sinking-city-chicago-organ-grinder.json](./286172-the-sinking-city-chicago-organ-grinder.json) |
 | The Sinking City: Day One Edition | 136052 | [136052-the-sinking-city-day-one-edition.json](./136052-the-sinking-city-day-one-edition.json) |
@@ -24036,6 +24040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tianxia | 110023 | [110023-tianxia.json](./110023-tianxia.json) |
 | Tianxia Escort Agency | 433315 | [433315-tianxia-escort-agency.json](./433315-tianxia-escort-agency.json) |
 | Tiānxiān Biàn | 156131 | [156131-tianxian-bian.json](./156131-tianxian-bian.json) |
+| Tiānyǔ Chuánqí Online | 433955 | [433955-tianyu-chuanqi-online.json](./433955-tianyu-chuanqi-online.json) |
 | Tianzi 76 | 343157 | [343157-tianzi-76.json](./343157-tianzi-76.json) |
 | Tiào Tiào Xiǎo Miánmián | 359470 | [359470-tiao-tiao-xiao-mianmian.json](./359470-tiao-tiao-xiao-mianmian.json) |
 | Tiara | 373276 | [373276-tiara.json](./373276-tiara.json) |
@@ -28553,6 +28558,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toltec and the Mysteries of the Secret Island | 111401 | [111401-toltec-and-the-mysteries-of-the-secret-island.json](./111401-toltec-and-the-mysteries-of-the-secret-island.json) |
 | Tolteka | 416401 | [416401-tolteka.json](./416401-tolteka.json) |
 | Tom | 416404 | [416404-tom.json](./416404-tom.json) |
+| Tom | 433960 | [433960-tom.json](./433960-tom.json) |
 | Tom & Jerry 2 | 123248 | [123248-tom-and-jerry-2.json](./123248-tom-and-jerry-2.json) |
 | Tom & Jerry in Dynamice | 343181 | [343181-tom-and-jerry-in-dynamice.json](./343181-tom-and-jerry-in-dynamice.json) |
 | Tom & Jerry MMO | 79312 | [79312-tom-and-jerry-mmo.json](./79312-tom-and-jerry-mmo.json) |
@@ -29895,6 +29901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ToroFun | 251977 | [251977-torofun.json](./251977-torofun.json) |
 | Toroidal: Awaiting the Spring | 244699 | [244699-toroidal-awaiting-the-spring.json](./244699-toroidal-awaiting-the-spring.json) |
 | Toroom | 154834 | [154834-toroom.json](./154834-toroom.json) |
+| Torpedia | 433959 | [433959-torpedia.json](./433959-torpedia.json) |
 | Torpedo Alley | 314417 | [314417-torpedo-alley.json](./314417-torpedo-alley.json) |
 | Torpedo Boat | 239648 | [239648-torpedo-boat.json](./239648-torpedo-boat.json) |
 | Torpedo Fire | 23998 | [23998-torpedo-fire.json](./23998-torpedo-fire.json) |
@@ -34472,6 +34479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Transregnum | 338950 | [338950-transregnum.json](./338950-transregnum.json) |
 | TransRoad: USA | 36614 | [36614-transroad-usa.json](./36614-transroad-usa.json) |
 | Transubstantiation Synthesis | 239879 | [239879-transubstantiation-synthesis.json](./239879-transubstantiation-synthesis.json) |
+| Transvalid | 433893 | [433893-transvalid.json](./433893-transvalid.json) |
 | Transversion | 57343 | [57343-transversion.json](./57343-transversion.json) |
 | Transworld | 78435 | [78435-transworld.json](./78435-transworld.json) |
 | Transworld Endless Skater | 241057 | [241057-transworld-endless-skater.json](./241057-transworld-endless-skater.json) |
