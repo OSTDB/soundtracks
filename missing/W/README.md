@@ -6539,6 +6539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Windfall | 80785 | [80785-windfall.json](./80785-windfall.json) |
 | Windfall: The Oil Crisis Game | 402657 | [402657-windfall-the-oil-crisis-game.json](./402657-windfall-the-oil-crisis-game.json) |
 | Windfallers | 133145 | [133145-windfallers.json](./133145-windfallers.json) |
+| Windfire | 434381 | [434381-windfire.json](./434381-windfire.json) |
 | Windfolk: Sky Is Just the Beginning | 187438 | [187438-windfolk-sky-is-just-the-beginning.json](./187438-windfolk-sky-is-just-the-beginning.json) |
 | Windforge | 16881 | [16881-windforge.json](./16881-windforge.json) |
 | Windhawk | 388110 | [388110-windhawk.json](./388110-windhawk.json) |
@@ -10678,6 +10679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wunderling DX | 219755 | [219755-wunderling-dx.json](./219755-wunderling-dx.json) |
 | Wunderling: Kohlrabi's Ruin | 174424 | [174424-wunderling-kohlrabis-ruin.json](./174424-wunderling-kohlrabis-ruin.json) |
 | Wünderpack | 360702 | [360702-wunderpack.json](./360702-wunderpack.json) |
+| Wundertrench | 434380 | [434380-wundertrench.json](./434380-wundertrench.json) |
 | Wunderverse | 106359 | [106359-wunderverse.json](./106359-wunderverse.json) |
 | Wunderwaffe | 105654 | [105654-wunderwaffe.json](./105654-wunderwaffe.json) |
 | Wunkfall | 413887 | [413887-wunkfall.json](./413887-wunkfall.json) |
