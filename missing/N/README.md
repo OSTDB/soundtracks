@@ -2637,6 +2637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neogeo Arcade 1 | 337848 | [337848-neogeo-arcade-1.json](./337848-neogeo-arcade-1.json) |
 | Neogeo Arcade 2 | 346805 | [346805-neogeo-arcade-2.json](./346805-neogeo-arcade-2.json) |
 | Neogeo Arcade 3 | 346806 | [346806-neogeo-arcade-3.json](./346806-neogeo-arcade-3.json) |
+| Neogeo Arcade 5 | 434118 | [434118-neogeo-arcade-5.json](./434118-neogeo-arcade-5.json) |
 | NeoGeo Heroes Ultimate Shooting | 44507 | [44507-neogeo-heroes-ultimate-shooting.json](./44507-neogeo-heroes-ultimate-shooting.json) |
 | NeoGeo Online Collection Complete Box: Gekkan | 381232 | [381232-neogeo-online-collection-complete-box-gekkan.json](./381232-neogeo-online-collection-complete-box-gekkan.json) |
 | NeoGeo Online Collection Complete Box: Joukan | 381224 | [381224-neogeo-online-collection-complete-box-joukan.json](./381224-neogeo-online-collection-complete-box-joukan.json) |
@@ -6343,6 +6344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitori Dungeon | 216460 | [216460-nitori-dungeon.json](./216460-nitori-dungeon.json) |
 | Nitori-chan Dash | 208396 | [208396-nitori-chan-dash.json](./208396-nitori-chan-dash.json) |
 | NitorInc.: Touhou Microgames! | 81889 | [81889-nitorinc-touhou-microgames.json](./81889-nitorinc-touhou-microgames.json) |
+| Nitrania | 434151 | [434151-nitrania.json](./434151-nitrania.json) |
 | Nitro | 12188 | [12188-nitro.json](./12188-nitro.json) |
 | Nitro | 83782 | [83782-nitro.json](./83782-nitro.json) |
 | Nitro Back | 216985 | [216985-nitro-back.json](./216985-nitro-back.json) |
