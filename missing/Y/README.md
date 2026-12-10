@@ -446,6 +446,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yatterman DS: Bikkuri Dokkiri Daisakusen da Koron | 354955 | [354955-yatterman-ds-bikkuri-dokkiri-daisakusen-da-koron.json](./354955-yatterman-ds-bikkuri-dokkiri-daisakusen-da-koron.json) |
 | Yatterman Wii: Bikkuridokkiri Machine de Mou Race da Koron | 67009 | [67009-yatterman-wii-bikkuridokkiri-machine-de-mou-race-da-koron.json](./67009-yatterman-wii-bikkuridokkiri-machine-de-mou-race-da-koron.json) |
 | Yatterman X Bomberman | 198053 | [198053-yatterman-x-bomberman.json](./198053-yatterman-x-bomberman.json) |
+| Yatto Sukuwa Reta - Finally Saved | 434133 | [434133-yatto-sukuwa-reta-finally-saved.json](./434133-yatto-sukuwa-reta-finally-saved.json) |
 | Yattsu no Hiseki 2X | 386156 | [386156-yattsu-no-hiseki-2x.json](./386156-yattsu-no-hiseki-2x.json) |
 | Yatzi | 271268 | [271268-yatzi.json](./271268-yatzi.json) |
 | Yatzi 2 | 364082 | [364082-yatzi-2.json](./364082-yatzi-2.json) |
