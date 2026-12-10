@@ -1489,6 +1489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: Archwing | 202145 | [202145-warframe-archwing.json](./202145-warframe-archwing.json) |
 | Warframe: Call of the Tempestarii | 198622 | [198622-warframe-call-of-the-tempestarii.json](./198622-warframe-call-of-the-tempestarii.json) |
 | Warframe: Chains of Harrow | 198495 | [198495-warframe-chains-of-harrow.json](./198495-warframe-chains-of-harrow.json) |
+| Warframe: Citrine Prime Access - Accessories Pack | 434126 | [434126-warframe-citrine-prime-access-accessories-pack.json](./434126-warframe-citrine-prime-access-accessories-pack.json) |
 | Warframe: Cumulus Collection | 282251 | [282251-warframe-cumulus-collection.json](./282251-warframe-cumulus-collection.json) |
 | Warframe: Dante Chronicles Pack | 294148 | [294148-warframe-dante-chronicles-pack.json](./294148-warframe-dante-chronicles-pack.json) |
 | Warframe: Dark Sectors | 201158 | [201158-warframe-dark-sectors.json](./201158-warframe-dark-sectors.json) |
@@ -4610,6 +4611,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wheelie 4: Time Travel | 331386 | [331386-wheelie-4-time-travel.json](./331386-wheelie-4-time-travel.json) |
 | Wheelie Bad | 397427 | [397427-wheelie-bad.json](./397427-wheelie-bad.json) |
 | Wheelie Bike 2 | 114725 | [114725-wheelie-bike-2.json](./114725-wheelie-bike-2.json) |
+| Wheelie Bin Bash | 434174 | [434174-wheelie-bin-bash.json](./434174-wheelie-bin-bash.json) |
 | Wheelie City | 338378 | [338378-wheelie-city.json](./338378-wheelie-city.json) |
 | Wheelie King 3D | 104656 | [104656-wheelie-king-3d.json](./104656-wheelie-king-3d.json) |
 | Wheelie King 5 | 238712 | [238712-wheelie-king-5.json](./238712-wheelie-king-5.json) |
@@ -8096,6 +8098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolf's Gang | 142430 | [142430-wolfs-gang.json](./142430-wolfs-gang.json) |
 | Wolf's Wool | 176936 | [176936-wolfs-wool.json](./176936-wolfs-wool.json) |
 | Wolfan | 53160 | [53160-wolfan.json](./53160-wolfan.json) |
+| Wolfbane | 434154 | [434154-wolfbane.json](./434154-wolfbane.json) |
 | Wolfchild | 4403 | [4403-wolfchild.json](./4403-wolfchild.json) |
 | Wolfee Planet | 138473 | [138473-wolfee-planet.json](./138473-wolfee-planet.json) |
 | Wolfen | 268908 | [268908-wolfen.json](./268908-wolfen.json) |
