@@ -7176,6 +7176,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Charlie and the Chocolate Factory | 376521 | [376521-charlie-and-the-chocolate-factory.json](./376521-charlie-and-the-chocolate-factory.json) |
 | Charlie and The Chocolate Factory DVD Games | 343343 | [343343-charlie-and-the-chocolate-factory-dvd-games.json](./343343-charlie-and-the-chocolate-factory-dvd-games.json) |
 | Charlie Blasts Territory | 10665 | [10665-charlie-blasts-territory.json](./10665-charlie-blasts-territory.json) |
+| Charlie Bravo SOS | 434376 | [434376-charlie-bravo-sos.json](./434376-charlie-bravo-sos.json) |
 | Charlie Brown's ABC's | 39366 | [39366-charlie-browns-abcs.json](./39366-charlie-browns-abcs.json) |
 | Charlie Brown’s All-Stars | 291918 | [291918-charlie-brown-s-all-stars.json](./291918-charlie-brown-s-all-stars.json) |
 | Charlie Chaplin | 13480 | [13480-charlie-chaplin.json](./13480-charlie-chaplin.json) |
@@ -11100,6 +11101,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Claim thy Land | 395079 | [395079-claim-thy-land.json](./395079-claim-thy-land.json) |
 | Claim to Power: Der Machtkampf | 123158 | [123158-claim-to-power-der-machtkampf.json](./123158-claim-to-power-der-machtkampf.json) |
 | Claim your Free BitBuddy Today! | 197064 | [197064-claim-your-free-bitbuddy-today.json](./197064-claim-your-free-bitbuddy-today.json) |
+| Claimbreakers: Sector Zero | 434406 | [434406-claimbreakers-sector-zero.json](./434406-claimbreakers-sector-zero.json) |
 | ClaimLand | 423565 | [423565-claimland.json](./423565-claimland.json) |
 | Claims & Caverns | 414284 | [414284-claims-and-caverns.json](./414284-claims-and-caverns.json) |
 | Clair & Lune | 184768 | [184768-clair-and-lune.json](./184768-clair-and-lune.json) |
@@ -20289,6 +20291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crisis in the Kremlin | 331763 | [331763-crisis-in-the-kremlin.json](./331763-crisis-in-the-kremlin.json) |
 | Crisis in the Kremlin: The Cold War | 303927 | [303927-crisis-in-the-kremlin-the-cold-war.json](./303927-crisis-in-the-kremlin-the-cold-war.json) |
 | Crisis Island | 244729 | [244729-crisis-island.json](./244729-crisis-island.json) |
+| Crisis Line: London | 434422 | [434422-crisis-line-london.json](./434422-crisis-line-london.json) |
 | Crisis Mountain | 21932 | [21932-crisis-mountain.json](./21932-crisis-mountain.json) |
 | Crisis of Dreamcell | 400699 | [400699-crisis-of-dreamcell.json](./400699-crisis-of-dreamcell.json) |
 | Crisis of the Middle Ages | 118408 | [118408-crisis-of-the-middle-ages.json](./118408-crisis-of-the-middle-ages.json) |
