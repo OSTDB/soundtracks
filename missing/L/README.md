@@ -8793,6 +8793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loot Survivors | 413098 | [413098-loot-survivors.json](./413098-loot-survivors.json) |
 | Loot The Game | 377752 | [377752-loot-the-game.json](./377752-loot-the-game.json) |
 | Loot the Land | 52537 | [52537-loot-the-land.json](./52537-loot-the-land.json) |
+| Loot Tower | 434164 | [434164-loot-tower.json](./434164-loot-tower.json) |
 | Loot Train | 166154 | [166154-loot-train.json](./166154-loot-train.json) |
 | Loot Tycoon | 379479 | [379479-loot-tycoon.json](./379479-loot-tycoon.json) |
 | Loot, Luck & Levels | 213481 | [213481-loot-luck-and-levels.json](./213481-loot-luck-and-levels.json) |
@@ -9554,6 +9555,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Legacy: An Animania Story | 415603 | [415603-lost-legacy-an-animania-story.json](./415603-lost-legacy-an-animania-story.json) |
 | Lost Legacy: The Awakening of the Seals | 273765 | [273765-lost-legacy-the-awakening-of-the-seals.json](./273765-lost-legacy-the-awakening-of-the-seals.json) |
 | Lost Legend | 104822 | [104822-lost-legend.json](./104822-lost-legend.json) |
+| Lost Legends | 434170 | [434170-lost-legends.json](./434170-lost-legends.json) |
 | Lost Legends: The Pharaoh's Tomb | 43135 | [43135-lost-legends-the-pharaohs-tomb.json](./43135-lost-legends-the-pharaohs-tomb.json) |
 | Lost Legends: The Weeping Woman | 139500 | [139500-lost-legends-the-weeping-woman.json](./139500-lost-legends-the-weeping-woman.json) |
 | Lost Legends: The Weeping Woman - Collector's Edition | 34592 | [34592-lost-legends-the-weeping-woman-collectors-edition.json](./34592-lost-legends-the-weeping-woman-collectors-edition.json) |
