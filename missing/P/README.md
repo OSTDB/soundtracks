@@ -1669,7 +1669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panzer Corps 2: Axis Operations - 1945 | 248896 | [248896-panzer-corps-2-axis-operations-1945.json](./248896-panzer-corps-2-axis-operations-1945.json) |
 | Panzer Corps 2: Axis Operations - 1946 | 270062 | [270062-panzer-corps-2-axis-operations-1946.json](./270062-panzer-corps-2-axis-operations-1946.json) |
 | Panzer Corps 2: Axis Operations - Spanish Civil War | 155049 | [155049-panzer-corps-2-axis-operations-spanish-civil-war.json](./155049-panzer-corps-2-axis-operations-spanish-civil-war.json) |
-| Panzer Corps 2: Elite - 1st Guards | 430388 | [430388-panzer-corps-2-elite-1st-guards.json](./430388-panzer-corps-2-elite-1st-guards.json) |
 | Panzer Corps 2: Elite - Ghost Division | 370129 | [370129-panzer-corps-2-elite-ghost-division.json](./370129-panzer-corps-2-elite-ghost-division.json) |
 | Panzer Corps 2: Frontlines - Cyrenaica | 361177 | [361177-panzer-corps-2-frontlines-cyrenaica.json](./361177-panzer-corps-2-frontlines-cyrenaica.json) |
 | Panzer Corps 2: Frontlines - Westwall | 361176 | [361176-panzer-corps-2-frontlines-westwall.json](./361176-panzer-corps-2-frontlines-westwall.json) |
@@ -1778,7 +1777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Papa's Hot Doggeria HD | 88892 | [88892-papas-hot-doggeria-hd.json](./88892-papas-hot-doggeria-hd.json) |
 | Papa's Mocharia Deluxe | 399974 | [399974-papas-mocharia-deluxe.json](./399974-papas-mocharia-deluxe.json) |
 | Papa's Mocharia to Go! | 185727 | [185727-papas-mocharia-to-go.json](./185727-papas-mocharia-to-go.json) |
-| Papa's Paleteria Deluxe | 430258 | [430258-papas-paleteria-deluxe.json](./430258-papas-paleteria-deluxe.json) |
 | Papa's Paleteria To Go! | 290074 | [290074-papas-paleteria-to-go.json](./290074-papas-paleteria-to-go.json) |
 | Papa's Pancakeria | 142945 | [142945-papas-pancakeria.json](./142945-papas-pancakeria.json) |
 | Papa's Pancakeria HD | 88891 | [88891-papas-pancakeria-hd.json](./88891-papas-pancakeria-hd.json) |
@@ -2528,7 +2526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paranormal Investigation | 344600 | [344600-paranormal-investigation.json](./344600-paranormal-investigation.json) |
 | Paranormal Investigation | 71249 | [71249-paranormal-investigation.json](./71249-paranormal-investigation.json) |
 | Paranormal Investigation | 71271 | [71271-paranormal-investigation.json](./71271-paranormal-investigation.json) |
-| Paranormal Investigators | 430325 | [430325-paranormal-investigators.json](./430325-paranormal-investigators.json) |
 | Paranormal Meatball Simulator | 408008 | [408008-paranormal-meatball-simulator.json](./408008-paranormal-meatball-simulator.json) |
 | Paranormal Mission | 247120 | [247120-paranormal-mission.json](./247120-paranormal-mission.json) |
 | Paranormal Motel | 193401 | [193401-paranormal-motel.json](./193401-paranormal-motel.json) |
@@ -3132,7 +3129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party.io | 193795 | [193795-party-io.json](./193795-party-io.json) |
 | Party's Over: Backyard Cleanup Simulator | 414162 | [414162-partys-over-backyard-cleanup-simulator.json](./414162-partys-over-backyard-cleanup-simulator.json) |
 | PartyCade | 420838 | [420838-partycade.json](./420838-partycade.json) |
-| Partyforge Idle | 430465 | [430465-partyforge-idle.json](./430465-partyforge-idle.json) |
 | Partygoer! | 329035 | [329035-partygoer.json](./329035-partygoer.json) |
 | PartyIcons | 336943 | [336943-partyicons.json](./336943-partyicons.json) |
 | Partypit Games | 214905 | [214905-partypit-games.json](./214905-partypit-games.json) |
@@ -3805,7 +3801,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawarumi | 22799 | [22799-pawarumi.json](./22799-pawarumi.json) |
 | Pawarumi: Limited Edition | 167051 | [167051-pawarumi-limited-edition.json](./167051-pawarumi-limited-edition.json) |
 | Pawbay | 381357 | [381357-pawbay.json](./381357-pawbay.json) |
-| Pawcel: Bounce | 430217 | [430217-pawcel-bounce.json](./430217-pawcel-bounce.json) |
 | Pawelek the Game. | 320035 | [320035-pawelek-the-game.json](./320035-pawelek-the-game.json) |
 | Pawfect Cat Mansion | 314862 | [314862-pawfect-cat-mansion.json](./314862-pawfect-cat-mansion.json) |
 | Pawfect Cat Mansion: Deluxe Edition | 320677 | [320677-pawfect-cat-mansion-deluxe-edition.json](./320677-pawfect-cat-mansion-deluxe-edition.json) |
@@ -7303,7 +7298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piffsy | 159990 | [159990-piffsy.json](./159990-piffsy.json) |
 | Pig | 367569 | [367569-pig.json](./367569-pig.json) |
 | Pig & Chikin | 341576 | [341576-pig-and-chikin.json](./341576-pig-and-chikin.json) |
-| Pig Boss | 430253 | [430253-pig-boss.json](./430253-pig-boss.json) |
 | Pig Bros Adventure | 214729 | [214729-pig-bros-adventure.json](./214729-pig-bros-adventure.json) |
 | Pig Commander | 391028 | [391028-pig-commander.json](./391028-pig-commander.json) |
 | Pig Eat Ball | 36022 | [36022-pig-eat-ball.json](./36022-pig-eat-ball.json) |
@@ -8533,7 +8527,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piozila | 148246 | [148246-piozila.json](./148246-piozila.json) |
 | Piozila 2 : Animal Adventures | 269066 | [269066-piozila-2-animal-adventures.json](./269066-piozila-2-animal-adventures.json) |
 | Pip | 211075 | [211075-pip.json](./211075-pip.json) |
-| Pip | 430358 | [430358-pip.json](./430358-pip.json) |
 | Pip 2 | 213491 | [213491-pip-2.json](./213491-pip-2.json) |
 | Pip 3 | 215334 | [215334-pip-3.json](./215334-pip-3.json) |
 | Pip 4 | 220465 | [220465-pip-4.json](./220465-pip-4.json) |
@@ -9468,7 +9461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Prom Pregnancy | 417740 | [417740-pixel-prom-pregnancy.json](./417740-pixel-prom-pregnancy.json) |
 | Pixel Punk | 252275 | [252275-pixel-punk.json](./252275-pixel-punk.json) |
 | Pixel Pup | 418423 | [418423-pixel-pup.json](./418423-pixel-pup.json) |
-| Pixel Puppy Adventure | 430407 | [430407-pixel-puppy-adventure.json](./430407-pixel-puppy-adventure.json) |
 | Pixel Pursuit | 43147 | [43147-pixel-pursuit.json](./43147-pixel-pursuit.json) |
 | Pixel Push Football | 240868 | [240868-pixel-push-football.json](./240868-pixel-push-football.json) |
 | Pixel Puzzle Collection | 110865 | [110865-pixel-puzzle-collection.json](./110865-pixel-puzzle-collection.json) |
@@ -10363,7 +10355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plague Huntress | 28288 | [28288-plague-huntress.json](./28288-plague-huntress.json) |
 | Plague Inc: Aliens & Anti-Vaxxers | 398971 | [398971-plague-inc-aliens-and-anti-vaxxers.json](./398971-plague-inc-aliens-and-anti-vaxxers.json) |
 | Plague Inc: Evolved | 7601 | [7601-plague-inc-evolved.json](./7601-plague-inc-evolved.json) |
-| Plague Inc: The Board Game | 430263 | [430263-plague-inc-the-board-game.json](./430263-plague-inc-the-board-game.json) |
 | Plague Inc: The Cure | 170560 | [170560-plague-inc-the-cure.json](./170560-plague-inc-the-cure.json) |
 | Plague Infection | 189273 | [189273-plague-infection.json](./189273-plague-infection.json) |
 | Plague Lords: Witch Hunt | 189884 | [189884-plague-lords-witch-hunt.json](./189884-plague-lords-witch-hunt.json) |
@@ -13432,7 +13423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PokéPlunder | 384832 | [384832-pokeplunder.json](./384832-pokeplunder.json) |
 | Poképoke | 418607 | [418607-pokepoke.json](./418607-pokepoke.json) |
 | PokeQuest VR | 201764 | [201764-pokequest-vr.json](./201764-pokequest-vr.json) |
-| Pokequizz | 430229 | [430229-pokequizz.json](./430229-pokequizz.json) |
 | Poker | 366922 | [366922-poker.json](./366922-poker.json) |
 | Poker | 409570 | [409570-poker.json](./409570-poker.json) |
 | Poker 1 | 86065 | [86065-poker-1.json](./86065-poker-1.json) |
@@ -16993,7 +16983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prison Architect: PlayStation 4 Edition | 99758 | [99758-prison-architect-playstation-4-edition.json](./99758-prison-architect-playstation-4-edition.json) |
 | Prison Architect: Psych Ward - Warden's Edition | 148526 | [148526-prison-architect-psych-ward-wardens-edition.json](./148526-prison-architect-psych-ward-wardens-edition.json) |
 | Prison Architect: Second Chances | 148519 | [148519-prison-architect-second-chances.json](./148519-prison-architect-second-chances.json) |
-| Prison Architect: Starter Edition | 430381 | [430381-prison-architect-starter-edition.json](./430381-prison-architect-starter-edition.json) |
 | Prison Architect: Total Lockdown Bundle | 164789 | [164789-prison-architect-total-lockdown-bundle.json](./164789-prison-architect-total-lockdown-bundle.json) |
 | Prison Architect: Undead | 220790 | [220790-prison-architect-undead.json](./220790-prison-architect-undead.json) |
 | Prison Architect: Xbox 360 Edition | 233856 | [233856-prison-architect-xbox-360-edition.json](./233856-prison-architect-xbox-360-edition.json) |
@@ -20189,7 +20178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puppet War | 333153 | [333153-puppet-war.json](./333153-puppet-war.json) |
 | Puppet Zoo Pilomy | 115274 | [115274-puppet-zoo-pilomy.json](./115274-puppet-zoo-pilomy.json) |
 | Puppet: Hide And Seek | 302934 | [302934-puppet-hide-and-seek.json](./302934-puppet-hide-and-seek.json) |
-| Puppetborne | 430322 | [430322-puppetborne.json](./430322-puppetborne.json) |
 | Puppeteer | 212232 | [212232-puppeteer.json](./212232-puppeteer.json) |
 | Puppeteer: Control | 261836 | [261836-puppeteer-control.json](./261836-puppeteer-control.json) |
 | Puppeteer: No Strings Attached | 334360 | [334360-puppeteer-no-strings-attached.json](./334360-puppeteer-no-strings-attached.json) |
