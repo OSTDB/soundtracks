@@ -2893,7 +2893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Razor Freestyle Scooter | 3584 | [3584-razor-freestyle-scooter.json](./3584-razor-freestyle-scooter.json) |
 | Razor Global Domination Pro Tour | 62076 | [62076-razor-global-domination-pro-tour.json](./62076-razor-global-domination-pro-tour.json) |
 | Razor Racing | 44894 | [44894-razor-racing.json](./44894-razor-racing.json) |
-| Razor Squadron | 430432 | [430432-razor-squadron.json](./430432-razor-squadron.json) |
 | Razor Trail Survivors | 420431 | [420431-razor-trail-survivors.json](./420431-razor-trail-survivors.json) |
 | Razor Wire | 274521 | [274521-razor-wire.json](./274521-razor-wire.json) |
 | Razor's Edge | 321654 | [321654-razors-edge.json](./321654-razors-edge.json) |
@@ -3482,7 +3481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real Time Battle Shogi | 119586 | [119586-real-time-battle-shogi.json](./119586-real-time-battle-shogi.json) |
 | Real Time Battle Shogi Online | 147185 | [147185-real-time-battle-shogi-online.json](./147185-real-time-battle-shogi-online.json) |
 | Real Time Shields | 175668 | [175668-real-time-shields.json](./175668-real-time-shields.json) |
-| Real Tournament | 430273 | [430273-real-tournament.json](./430273-real-tournament.json) |
 | Real Truck Driver Simulator USA | 256054 | [256054-real-truck-driver-simulator-usa.json](./256054-real-truck-driver-simulator-usa.json) |
 | Real Truck Simulator 2022 | 219283 | [219283-real-truck-simulator-2022.json](./219283-real-truck-simulator-2022.json) |
 | Real Truck Simulator USA & Ultimate 4x4 Offroad & Real Car Driving Simulator Bundle | 385130 | [385130-real-truck-simulator-usa-and-ultimate-4x4-offroad-and-real-car-driving-simulator-bundle.json](./385130-real-truck-simulator-usa-and-ultimate-4x4-offroad-and-real-car-driving-simulator-bundle.json) |
@@ -4708,7 +4706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Triangle Super Collection | 192154 | [192154-red-triangle-super-collection.json](./192154-red-triangle-super-collection.json) |
 | Red Trigger 2 | 216538 | [216538-red-trigger-2.json](./216538-red-trigger-2.json) |
 | Red Turn: The Road to Berlin 1943-45 | 22646 | [22646-red-turn-the-road-to-berlin-1943-45.json](./22646-red-turn-the-road-to-berlin-1943-45.json) |
-| Red Two | 430454 | [430454-red-two.json](./430454-red-two.json) |
 | Red Valley | 199389 | [199389-red-valley.json](./199389-red-valley.json) |
 | Red Vanilla 2 | 366733 | [366733-red-vanilla-2.json](./366733-red-vanilla-2.json) |
 | Red Victory | 59320 | [59320-red-victory.json](./59320-red-victory.json) |
@@ -5552,7 +5549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relic Alone | 34045 | [34045-relic-alone.json](./34045-relic-alone.json) |
 | Relic Arena | 278976 | [278976-relic-arena.json](./278976-relic-arena.json) |
 | Relic Digger | 382078 | [382078-relic-digger.json](./382078-relic-digger.json) |
-| Relic Dreams | 430327 | [430327-relic-dreams.json](./430327-relic-dreams.json) |
 | Relic Dudes | 226464 | [226464-relic-dudes.json](./226464-relic-dudes.json) |
 | Relic Guardian | 258339 | [258339-relic-guardian.json](./258339-relic-guardian.json) |
 | Relic Guardians: Complete | 168050 | [168050-relic-guardians-complete.json](./168050-relic-guardians-complete.json) |
@@ -8816,7 +8812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rinnetenjo | 342921 | [342921-rinnetenjo.json](./342921-rinnetenjo.json) |
 | Rinny Platformer Rage Game | 337531 | [337531-rinny-platformer-rage-game.json](./337531-rinny-platformer-rage-game.json) |
 | Rino Rush | 396613 | [396613-rino-rush.json](./396613-rino-rush.json) |
-| Rino Rush 2 | 430364 | [430364-rino-rush-2.json](./430364-rino-rush-2.json) |
 | Rinse and Repeat | 13158 | [13158-rinse-and-repeat.json](./13158-rinse-and-repeat.json) |
 | Rinse and Repeat | 286576 | [286576-rinse-and-repeat.json](./286576-rinse-and-repeat.json) |
 | Rinth | 344029 | [344029-rinth.json](./344029-rinth.json) |
@@ -11928,7 +11923,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roller's Escape | 306318 | [306318-rollers-escape.json](./306318-rollers-escape.json) |
 | Rollerball | 298843 | [298843-rollerball.json](./298843-rollerball.json) |
 | Rollerball | 3657 | [3657-rollerball.json](./3657-rollerball.json) |
-| Rollerball | 430226 | [430226-rollerball.json](./430226-rollerball.json) |
 | Rollerball | 79731 | [79731-rollerball.json](./79731-rollerball.json) |
 | RollerBall | 245736 | [245736-rollerball.json](./245736-rollerball.json) |
 | Rollerball 464 | 380384 | [380384-rollerball-464.json](./380384-rollerball-464.json) |
@@ -13859,7 +13853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruled by Rule | 369279 | [369279-ruled-by-rule.json](./369279-ruled-by-rule.json) |
 | Rulegement | 267445 | [267445-rulegement.json](./267445-rulegement.json) |
 | Rulehouse | 422402 | [422402-rulehouse.json](./422402-rulehouse.json) |
-| Rulemiss | 430366 | [430366-rulemiss.json](./430366-rulemiss.json) |
 | Rulent Tower VR | 134989 | [134989-rulent-tower-vr.json](./134989-rulent-tower-vr.json) |
 | Ruler Battle Online | 302256 | [302256-ruler-battle-online.json](./302256-ruler-battle-online.json) |
 | Ruler of the Earth | 185694 | [185694-ruler-of-the-earth.json](./185694-ruler-of-the-earth.json) |
@@ -14317,7 +14310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rune of Eternity | 194372 | [194372-rune-of-eternity.json](./194372-rune-of-eternity.json) |
 | Rune of Fate | 70753 | [70753-rune-of-fate.json](./70753-rune-of-fate.json) |
 | Rune of Tauro | 179343 | [179343-rune-of-tauro.json](./179343-rune-of-tauro.json) |
-| Rune Princess | 430356 | [430356-rune-princess.json](./430356-rune-princess.json) |
 | Rune Raiders | 22327 | [22327-rune-raiders.json](./22327-rune-raiders.json) |
 | Rune Ranker | 197722 | [197722-rune-ranker.json](./197722-rune-ranker.json) |
 | Rune Rhetoric | 280902 | [280902-rune-rhetoric.json](./280902-rune-rhetoric.json) |
