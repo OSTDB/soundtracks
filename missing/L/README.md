@@ -1583,7 +1583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Hope Sniper | 208218 | [208218-last-hope-sniper.json](./208218-last-hope-sniper.json) |
 | Last Hope Z - VR | 117822 | [117822-last-hope-z-vr.json](./117822-last-hope-z-vr.json) |
 | Last Hope: Pink Bullets | 45817 | [45817-last-hope-pink-bullets.json](./45817-last-hope-pink-bullets.json) |
-| Last Hope: Zombie Autobattler | 430746 | [430746-last-hope-zombie-autobattler.json](./430746-last-hope-zombie-autobattler.json) |
 | Last Hopeless | 255991 | [255991-last-hopeless.json](./255991-last-hopeless.json) |
 | Last Hour | 192175 | [192175-last-hour.json](./192175-last-hour.json) |
 | Last Hour of an Epic to the Moon RPG | 274905 | [274905-last-hour-of-an-epic-to-the-moon-rpg.json](./274905-last-hour-of-an-epic-to-the-moon-rpg.json) |
