@@ -2176,7 +2176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kermit's Electronic StoryMaker | 65039 | [65039-kermits-electronic-storymaker.json](./65039-kermits-electronic-storymaker.json) |
 | Kernel Hearts | 318625 | [318625-kernel-hearts.json](./318625-kernel-hearts.json) |
 | Kernel Panic | 110886 | [110886-kernel-panic.json](./110886-kernel-panic.json) |
-| Kernel Panic | 430468 | [430468-kernel-panic.json](./430468-kernel-panic.json) |
 | Kernel Quest | 240613 | [240613-kernel-quest.json](./240613-kernel-quest.json) |
 | Kernmantle | 139408 | [139408-kernmantle.json](./139408-kernmantle.json) |
 | Kero | 261596 | [261596-kero.json](./261596-kero.json) |
@@ -2541,7 +2540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kickboxer | 336156 | [336156-kickboxer.json](./336156-kickboxer.json) |
 | Kickboxing | 76729 | [76729-kickboxing.json](./76729-kickboxing.json) |
 | Kickdom | 378213 | [378213-kickdom.json](./378213-kickdom.json) |
-| Kicked Out | 430239 | [430239-kicked-out.json](./430239-kicked-out.json) |
 | Kicker | 350706 | [350706-kicker.json](./350706-kicker.json) |
 | kicker VR | 102182 | [102182-kicker-vr.json](./102182-kicker-vr.json) |
 | Kickerinho | 28543 | [28543-kickerinho.json](./28543-kickerinho.json) |
@@ -3715,7 +3713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King's Blade | 226868 | [226868-kings-blade.json](./226868-kings-blade.json) |
 | King's Bounty | 9613 | [9613-kings-bounty.json](./9613-kings-bounty.json) |
 | King's Bounty 2 | 74329 | [74329-kings-bounty-2.json](./74329-kings-bounty-2.json) |
-| King's Bounty Classic Collection | 430383 | [430383-kings-bounty-classic-collection.json](./430383-kings-bounty-classic-collection.json) |
 | King's Bounty II | 121881 | [121881-kings-bounty-ii.json](./121881-kings-bounty-ii.json) |
 | King's Bounty II: Day One Edition | 146330 | [146330-kings-bounty-ii-day-one-edition.json](./146330-kings-bounty-ii-day-one-edition.json) |
 | King's Bounty II: Duke's Edition | 169209 | [169209-kings-bounty-ii-dukes-edition.json](./169209-kings-bounty-ii-dukes-edition.json) |
@@ -4968,7 +4965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KleptoCorns | 192105 | [192105-kleptocorns.json](./192105-kleptocorns.json) |
 | Kleptocrat | 70819 | [70819-kleptocrat.json](./70819-kleptocrat.json) |
 | KleptoDogs | 105792 | [105792-kleptodogs.json](./105792-kleptodogs.json) |
-| KleptoMagia | 430360 | [430360-kleptomagia.json](./430360-kleptomagia.json) |
 | Kleptomaniacs | 348807 | [348807-kleptomaniacs.json](./348807-kleptomaniacs.json) |
 | Kleptonaut | 184261 | [184261-kleptonaut.json](./184261-kleptonaut.json) |
 | Kleromancy | 422464 | [422464-kleromancy.json](./422464-kleromancy.json) |
@@ -4982,7 +4978,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klim:S21 | 374397 | [374397-klim-s21.json](./374397-klim-s21.json) |
 | Klimatspelet | 421867 | [421867-klimatspelet.json](./421867-klimatspelet.json) |
 | Klinok Doblesti 2 | 71791 | [71791-klinok-doblesti-2.json](./71791-klinok-doblesti-2.json) |
-| KlipZi City | 430314 | [430314-klipzi-city.json](./430314-klipzi-city.json) |
 | Klitorax | 221173 | [221173-klitorax.json](./221173-klitorax.json) |
 | Klitter | 390473 | [390473-klitter.json](./390473-klitter.json) |
 | Klix | 91512 | [91512-klix.json](./91512-klix.json) |
@@ -6950,7 +6945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kumamaru Adventure | 297638 | [297638-kumamaru-adventure.json](./297638-kumamaru-adventure.json) |
 | Kumamon Bomber Puzzle de Kumamon Taisou | 222441 | [222441-kumamon-bomber-puzzle-de-kumamon-taisou.json](./222441-kumamon-bomber-puzzle-de-kumamon-taisou.json) |
 | Kumamon Run | 283275 | [283275-kumamon-run.json](./283275-kumamon-run.json) |
-| Kumanchu Royale | 430450 | [430450-kumanchu-royale.json](./430450-kumanchu-royale.json) |
 | Kumari Samsara: The Living Goddess | 402909 | [402909-kumari-samsara-the-living-goddess.json](./402909-kumari-samsara-the-living-goddess.json) |
 | Kumarn: The Wandering Spirit | 360910 | [360910-kumarn-the-wandering-spirit.json](./360910-kumarn-the-wandering-spirit.json) |
 | Kumasama | 382730 | [382730-kumasama.json](./382730-kumasama.json) |
