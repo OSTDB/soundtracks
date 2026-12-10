@@ -3697,7 +3697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emoji Janken RPG | 416017 | [416017-emoji-janken-rpg.json](./416017-emoji-janken-rpg.json) |
 | Emoji Kart Racer | 229421 | [229421-emoji-kart-racer.json](./229421-emoji-kart-racer.json) |
 | Emoji Marble Dash | 387165 | [387165-emoji-marble-dash.json](./387165-emoji-marble-dash.json) |
-| Emoji Massacre | 430426 | [430426-emoji-massacre.json](./430426-emoji-massacre.json) |
 | Emoji Match-3 Game | 103156 | [103156-emoji-match-3-game.json](./103156-emoji-match-3-game.json) |
 | Emoji Merge: Puzzle Matching | 369543 | [369543-emoji-merge-puzzle-matching.json](./369543-emoji-merge-puzzle-matching.json) |
 | Emoji Pop | 133659 | [133659-emoji-pop.json](./133659-emoji-pop.json) |
@@ -4206,7 +4205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | End Transmission? | 339751 | [339751-end-transmission.json](./339751-end-transmission.json) |
 | End Up | 172324 | [172324-end-up.json](./172324-end-up.json) |
 | End Up Alone | 261396 | [261396-end-up-alone.json](./261396-end-up-alone.json) |
-| End Us | 430279 | [430279-end-us.json](./430279-end-us.json) |
 | End War RTS | 105711 | [105711-end-war-rts.json](./105711-end-war-rts.json) |
 | End War RTS 2 | 160234 | [160234-end-war-rts-2.json](./160234-end-war-rts-2.json) |
 | End War RTS: Alien invasion | 174463 | [174463-end-war-rts-alien-invasion.json](./174463-end-war-rts-alien-invasion.json) |
@@ -8680,7 +8678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Excursus | 177025 | [177025-excursus.json](./177025-excursus.json) |
 | Excuse Me | 202010 | [202010-excuse-me.json](./202010-excuse-me.json) |
 | Excuse Me Sir | 276014 | [276014-excuse-me-sir.json](./276014-excuse-me-sir.json) |
-| Excuse My Bus | 430462 | [430462-excuse-my-bus.json](./430462-excuse-my-bus.json) |
 | Excycle | 266864 | [266864-excycle.json](./266864-excycle.json) |
 | EXD: Extra Dimensional | 380540 | [380540-exd-extra-dimensional.json](./380540-exd-extra-dimensional.json) |
 | ExE | 304991 | [304991-exe.json](./304991-exe.json) |
@@ -9622,7 +9619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eye For Eye | 201544 | [201544-eye-for-eye.json](./201544-eye-for-eye.json) |
 | Eye in the Dark | 239827 | [239827-eye-in-the-dark.json](./239827-eye-in-the-dark.json) |
 | Eye Juice | 403205 | [403205-eye-juice.json](./403205-eye-juice.json) |
-| Eye Juice Mixtape | 430421 | [430421-eye-juice-mixtape.json](./430421-eye-juice-mixtape.json) |
 | Eye Must Jump | 108876 | [108876-eye-must-jump.json](./108876-eye-must-jump.json) |
 | Eye of Artist | 264168 | [264168-eye-of-artist.json](./264168-eye-of-artist.json) |
 | Eye of Bain | 298804 | [298804-eye-of-bain.json](./298804-eye-of-bain.json) |
