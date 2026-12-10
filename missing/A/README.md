@@ -5245,6 +5245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Gym | 239347 | [239347-after-gym.json](./239347-after-gym.json) |
 | After He Was Gone | 203836 | [203836-after-he-was-gone.json](./203836-after-he-was-gone.json) |
 | After Heaven | 364851 | [364851-after-heaven.json](./364851-after-heaven.json) |
+| After Heaven | 434144 | [434144-after-heaven.json](./434144-after-heaven.json) |
 | After Hell Freezes Over | 366912 | [366912-after-hell-freezes-over.json](./366912-after-hell-freezes-over.json) |
 | After Hours | 113144 | [113144-after-hours.json](./113144-after-hours.json) |
 | After Hours | 117511 | [117511-after-hours.json](./117511-after-hours.json) |
@@ -7101,6 +7102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akatori | 140375 | [140375-akatori.json](./140375-akatori.json) |
 | Akatsuki Blitzkampf | 80207 | [80207-akatsuki-blitzkampf.json](./80207-akatsuki-blitzkampf.json) |
 | Akatsuki Blitzkampf: Ausf. Achse | 132026 | [132026-akatsuki-blitzkampf-ausf-achse.json](./132026-akatsuki-blitzkampf-ausf-achse.json) |
+| Akatsuki Halloween Nightmare | 434123 | [434123-akatsuki-halloween-nightmare.json](./434123-akatsuki-halloween-nightmare.json) |
 | Akatsuki no Amaneka to Aoi Kyojin: Pashiate Bunmei Kenkyuukai Koubouki | 5480 | [5480-akatsuki-no-amaneka-to-aoi-kyojin-pashiate-bunmei-kenkyuukai-koubouki.json](./5480-akatsuki-no-amaneka-to-aoi-kyojin-pashiate-bunmei-kenkyuukai-koubouki.json) |
 | Akatsuki no Amaneka to Aoi Kyojin: Pashiate Bunmei Kenkyuukai Koubouki | 67296 | [67296-akatsuki-no-amaneka-to-aoi-kyojin-pashiate-bunmei-kenkyuukai-koubouki.json](./67296-akatsuki-no-amaneka-to-aoi-kyojin-pashiate-bunmei-kenkyuukai-koubouki.json) |
 | Akatsuki no Bizantira | 228703 | [228703-akatsuki-no-bizantira.json](./228703-akatsuki-no-bizantira.json) |
@@ -7495,6 +7497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AlcheMice | 366621 | [366621-alchemice.json](./366621-alchemice.json) |
 | Alchemickal | 368935 | [368935-alchemickal.json](./368935-alchemickal.json) |
 | Alchemicraft | 181666 | [181666-alchemicraft.json](./181666-alchemicraft.json) |
+| Alchemie Turm | 434134 | [434134-alchemie-turm.json](./434134-alchemie-turm.json) |
 | Alchemist | 13944 | [13944-alchemist.json](./13944-alchemist.json) |
 | Alchemist | 202678 | [202678-alchemist.json](./202678-alchemist.json) |
 | Alchemist | 304130 | [304130-alchemist.json](./304130-alchemist.json) |
@@ -8044,6 +8047,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Arcade | 206106 | [206106-alien-arcade.json](./206106-alien-arcade.json) |
 | Alien Arcade Classic | 330694 | [330694-alien-arcade-classic.json](./330694-alien-arcade-classic.json) |
 | Alien Archeologist | 411075 | [411075-alien-archeologist.json](./411075-alien-archeologist.json) |
+| Alien Architects | 434135 | [434135-alien-architects.json](./434135-alien-architects.json) |
 | Alien Arena | 39532 | [39532-alien-arena.json](./39532-alien-arena.json) |
 | Alien Arena 2011 | 51324 | [51324-alien-arena-2011.json](./51324-alien-arena-2011.json) |
 | Alien Arena: Map Pack 6 | 223822 | [223822-alien-arena-map-pack-6.json](./223822-alien-arena-map-pack-6.json) |
@@ -8782,6 +8786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Out | 404642 | [404642-all-out.json](./404642-all-out.json) |
 | All Out War: Welcome to the Front | 263281 | [263281-all-out-war-welcome-to-the-front.json](./263281-all-out-war-welcome-to-the-front.json) |
 | All Over | 132234 | [132234-all-over.json](./132234-all-over.json) |
+| All Peaceful at the Adventurer's Guild Today. | 434184 | [434184-all-peaceful-at-the-adventurers-guild-today.json](./434184-all-peaceful-at-the-adventurers-guild-today.json) |
 | All Pigs Deserve to Burn in Hell | 58034 | [58034-all-pigs-deserve-to-burn-in-hell.json](./58034-all-pigs-deserve-to-burn-in-hell.json) |
 | All Pro Basketball | 217644 | [217644-all-pro-basketball.json](./217644-all-pro-basketball.json) |
 | All Pro Basketball | 217823 | [217823-all-pro-basketball.json](./217823-all-pro-basketball.json) |
@@ -13610,6 +13615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apex Sweeper | 403755 | [403755-apex-sweeper.json](./403755-apex-sweeper.json) |
 | Apex Swoop: Card Game | 426128 | [426128-apex-swoop-card-game.json](./426128-apex-swoop-card-game.json) |
 | Apex Swoop: Card Game - Space Aliens Pack | 426136 | [426136-apex-swoop-card-game-space-aliens-pack.json](./426136-apex-swoop-card-game-space-aliens-pack.json) |
+| Apex Tennis VR | 434163 | [434163-apex-tennis-vr.json](./434163-apex-tennis-vr.json) |
 | Apex Tournament | 76385 | [76385-apex-tournament.json](./76385-apex-tournament.json) |
 | Apexaris Tower | 313558 | [313558-apexaris-tower.json](./313558-apexaris-tower.json) |
 | Apez | 74150 | [74150-apez.json](./74150-apez.json) |
@@ -18704,6 +18710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astrd | 173245 | [173245-astrd.json](./173245-astrd.json) |
 | Astreia's Gift | 403054 | [403054-astreias-gift.json](./403054-astreias-gift.json) |
 | Astrela Starlight | 107914 | [107914-astrela-starlight.json](./107914-astrela-starlight.json) |
+| Astrelia Horizons | 434109 | [434109-astrelia-horizons.json](./434109-astrelia-horizons.json) |
 | Astria | 169971 | [169971-astria.json](./169971-astria.json) |
 | Astria | 292588 | [292588-astria.json](./292588-astria.json) |
 | Astria Ascending | 145107 | [145107-astria-ascending.json](./145107-astria-ascending.json) |
