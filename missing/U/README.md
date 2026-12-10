@@ -4136,7 +4136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utopia: The New Worlds | 14642 | [14642-utopia-the-new-worlds.json](./14642-utopia-the-new-worlds.json) |
 | Utopian Mining | 408744 | [408744-utopian-mining.json](./408744-utopian-mining.json) |
 | Utopias: Navigating Without Coordinates | 132635 | [132635-utopias-navigating-without-coordinates.json](./132635-utopias-navigating-without-coordinates.json) |
-| Utopium | 430718 | [430718-utopium.json](./430718-utopium.json) |
 | Utopos | 156635 | [156635-utopos.json](./156635-utopos.json) |
 | uTris | 415733 | [415733-utris.json](./415733-utris.json) |
 | Utsuho's Great Hunger Battle | 262101 | [262101-utsuhos-great-hunger-battle.json](./262101-utsuhos-great-hunger-battle.json) |
