@@ -10279,6 +10279,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot City | 165250 | [165250-robot-city.json](./165250-robot-city.json) |
 | Robot City | 47287 | [47287-robot-city.json](./47287-robot-city.json) |
 | Robot Clash Run | 233113 | [233113-robot-clash-run.json](./233113-robot-clash-run.json) |
+| Robot Combat | 434412 | [434412-robot-combat.json](./434412-robot-combat.json) |
 | Robot Daycare | 136019 | [136019-robot-daycare.json](./136019-robot-daycare.json) |
 | Robot Detective | 370735 | [370735-robot-detective.json](./370735-robot-detective.json) |
 | Robot Detour | 274337 | [274337-robot-detour.json](./274337-robot-detour.json) |
@@ -12354,6 +12355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Róngshēn zhī Dìtiě | 117649 | [117649-rongshen-zhi-ditie.json](./117649-rongshen-zhi-ditie.json) |
 | Rongu | 403719 | [403719-rongu.json](./403719-rongu.json) |
 | Ronin | 11183 | [11183-ronin.json](./11183-ronin.json) |
+| Ronin 1999 | 434373 | [434373-ronin-1999.json](./434373-ronin-1999.json) |
 | Ronin 2072 | 133062 | [133062-ronin-2072.json](./133062-ronin-2072.json) |
 | Ronin Awakening | 374933 | [374933-ronin-awakening.json](./374933-ronin-awakening.json) |
 | Ronin Heart | 366393 | [366393-ronin-heart.json](./366393-ronin-heart.json) |
