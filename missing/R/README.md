@@ -305,7 +305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raburaba: Love Rubber | 82256 | [82256-raburaba-love-rubber.json](./82256-raburaba-love-rubber.json) |
 | Racar | 399037 | [399037-racar.json](./399037-racar.json) |
 | Raccateer | 346381 | [346381-raccateer.json](./346381-raccateer.json) |
-| Raccoin: Chaos Max | 430059 | [430059-raccoin-chaos-max.json](./430059-raccoin-chaos-max.json) |
 | Raccoin: Chaos Max Edition | 426369 | [426369-raccoin-chaos-max-edition.json](./426369-raccoin-chaos-max-edition.json) |
 | Raccoin: Coin Pusher Roguelike | 360748 | [360748-raccoin-coin-pusher-roguelike.json](./360748-raccoin-coin-pusher-roguelike.json) |
 | Raccoo Venture | 113876 | [113876-raccoo-venture.json](./113876-raccoo-venture.json) |
@@ -1490,7 +1489,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rain's Love Memory | 117087 | [117087-rains-love-memory.json](./117087-rains-love-memory.json) |
 | Rain98 | 339805 | [339805-rain98.json](./339805-rain98.json) |
 | Rainblocks | 212297 | [212297-rainblocks.json](./212297-rainblocks.json) |
-| Rainblood 2: City of Flame | 430054 | [430054-rainblood-2-city-of-flame.json](./430054-rainblood-2-city-of-flame.json) |
 | Rainblood: Town of Death | 51341 | [51341-rainblood-town-of-death.json](./51341-rainblood-town-of-death.json) |
 | Rainbocorns | 147722 | [147722-rainbocorns.json](./147722-rainbocorns.json) |
 | Rainbound | 369265 | [369265-rainbound.json](./369265-rainbound.json) |
@@ -7368,7 +7366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revenant | 283101 | [283101-revenant.json](./283101-revenant.json) |
 | Revenant | 307755 | [307755-revenant.json](./307755-revenant.json) |
 | Revenant | 376823 | [376823-revenant.json](./376823-revenant.json) |
-| Revenant Bus | 430131 | [430131-revenant-bus.json](./430131-revenant-bus.json) |
 | Revenant Dawn | 419687 | [419687-revenant-dawn.json](./419687-revenant-dawn.json) |
 | Revenant Dogma | 38505 | [38505-revenant-dogma.json](./38505-revenant-dogma.json) |
 | Revenant Hill | 250625 | [250625-revenant-hill.json](./250625-revenant-hill.json) |
@@ -12384,7 +12381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ronny's Climb | 291079 | [291079-ronnys-climb.json](./291079-ronnys-climb.json) |
 | RonRon | 229462 | [229462-ronron.json](./229462-ronron.json) |
 | Ronshade | 264639 | [264639-ronshade.json](./264639-ronshade.json) |
-| Ront | 430128 | [430128-ront.json](./430128-ront.json) |
 | Rontgard | 398553 | [398553-rontgard.json](./398553-rontgard.json) |
 | Rony: Rise of New York | 170605 | [170605-rony-rise-of-new-york.json](./170605-rony-rise-of-new-york.json) |
 | Ronza | 370781 | [370781-ronza.json](./370781-ronza.json) |
