@@ -4723,7 +4723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghouls Underground | 126800 | [126800-ghouls-underground.json](./126800-ghouls-underground.json) |
 | Ghouls vs Humans: Classic Reborn | 361501 | [361501-ghouls-vs-humans-classic-reborn.json](./361501-ghouls-vs-humans-classic-reborn.json) |
 | GhoulScrapers | 316008 | [316008-ghoulscrapers.json](./316008-ghoulscrapers.json) |
-| GhoulxCards | 430178 | [430178-ghoulxcards.json](./430178-ghoulxcards.json) |
 | Ghox | 39733 | [39733-ghox.json](./39733-ghox.json) |
 | Ghrian | 26526 | [26526-ghrian.json](./26526-ghrian.json) |
 | Ghunter | 322112 | [322112-ghunter.json](./322112-ghunter.json) |
@@ -5600,7 +5599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gleylancer & Gynoug Combo Pack | 286566 | [286566-gleylancer-and-gynoug-combo-pack.json](./286566-gleylancer-and-gynoug-combo-pack.json) |
 | Gli Animotosi e la Macchina Motante | 213625 | [213625-gli-animotosi-e-la-macchina-motante.json](./213625-gli-animotosi-e-la-macchina-motante.json) |
 | Glib | 40672 | [40672-glib.json](./40672-glib.json) |
-| Glibber Cup: Beach Volleyball | 430055 | [430055-glibber-cup-beach-volleyball.json](./430055-glibber-cup-beach-volleyball.json) |
 | Glide | 145856 | [145856-glide.json](./145856-glide.json) |
 | Glide Collide | 96927 | [96927-glide-collide.json](./96927-glide-collide.json) |
 | Glide Hockey | 80149 | [80149-glide-hockey.json](./80149-glide-hockey.json) |
@@ -5929,7 +5927,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glory | 59015 | [59015-glory.json](./59015-glory.json) |
 | Glory & Honor | 105263 | [105263-glory-and-honor.json](./105263-glory-and-honor.json) |
 | Glory Ages - Samurais | 112650 | [112650-glory-ages-samurais.json](./112650-glory-ages-samurais.json) |
-| Glory Arrow | 430146 | [430146-glory-arrow.json](./430146-glory-arrow.json) |
 | Glory by Example | 31640 | [31640-glory-by-example.json](./31640-glory-by-example.json) |
 | Glory Days 2 | 21230 | [21230-glory-days-2.json](./21230-glory-days-2.json) |
 | Glory Days 2: Brotherhood of Men | 23074 | [23074-glory-days-2-brotherhood-of-men.json](./23074-glory-days-2-brotherhood-of-men.json) |
@@ -7383,7 +7380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold, Silver, Bronze | 70300 | [70300-gold-silver-bronze.json](./70300-gold-silver-bronze.json) |
 | Gold's Gym Dance Workout | 51074 | [51074-golds-gym-dance-workout.json](./51074-golds-gym-dance-workout.json) |
 | Gold's Gym: Cardio Workout | 4893 | [4893-golds-gym-cardio-workout.json](./4893-golds-gym-cardio-workout.json) |
-| Goldbar In A Shitstack | 430037 | [430037-goldbar-in-a-shitstack.json](./430037-goldbar-in-a-shitstack.json) |
 | Goldbeard | 24547 | [24547-goldbeard.json](./24547-goldbeard.json) |
 | Goldbeard's Quest | 120346 | [120346-goldbeards-quest.json](./120346-goldbeards-quest.json) |
 | Goldberg Smash & Bash Wrestling Game Fear the Spear | 198748 | [198748-goldberg-smash-and-bash-wrestling-game-fear-the-spear.json](./198748-goldberg-smash-and-bash-wrestling-game-fear-the-spear.json) |
@@ -8425,7 +8421,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gorilla Guerrillas | 143919 | [143919-gorilla-guerrillas.json](./143919-gorilla-guerrillas.json) |
 | Gorilla Jungle King Simulator | 360216 | [360216-gorilla-jungle-king-simulator.json](./360216-gorilla-jungle-king-simulator.json) |
 | Gorilla Online! | 188402 | [188402-gorilla-online.json](./188402-gorilla-online.json) |
-| Gorilla Rush | 430096 | [430096-gorilla-rush.json](./430096-gorilla-rush.json) |
 | Gorilla Showdown | 396646 | [396646-gorilla-showdown.json](./396646-gorilla-showdown.json) |
 | Gorilla Simulator | 396017 | [396017-gorilla-simulator.json](./396017-gorilla-simulator.json) |
 | Gorilla Slot Infinity | 326704 | [326704-gorilla-slot-infinity.json](./326704-gorilla-slot-infinity.json) |
@@ -9795,7 +9790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Castle | 233706 | [233706-gravity-castle.json](./233706-gravity-castle.json) |
 | Gravity Cat | 143705 | [143705-gravity-cat.json](./143705-gravity-cat.json) |
 | Gravity Changing | 424251 | [424251-gravity-changing.json](./424251-gravity-changing.json) |
-| Gravity Chaos: Video Store | 430127 | [430127-gravity-chaos-video-store.json](./430127-gravity-chaos-video-store.json) |
 | Gravity Chase | 125656 | [125656-gravity-chase.json](./125656-gravity-chase.json) |
 | Gravity Circuit | 106534 | [106534-gravity-circuit.json](./106534-gravity-circuit.json) |
 | Gravity Circuit 2 | 403884 | [403884-gravity-circuit-2.json](./403884-gravity-circuit-2.json) |
@@ -11743,7 +11737,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guardians | 340155 | [340155-guardians.json](./340155-guardians.json) |
 | Guardians Frontline | 144110 | [144110-guardians-frontline.json](./144110-guardians-frontline.json) |
 | Guardians of Altarris: The Sinless Blade | 322213 | [322213-guardians-of-altarris-the-sinless-blade.json](./322213-guardians-of-altarris-the-sinless-blade.json) |
-| Guardians of Ancora | 430199 | [430199-guardians-of-ancora.json](./430199-guardians-of-ancora.json) |
 | Guardians of Arcadia - Episode 1 | 27173 | [27173-guardians-of-arcadia-episode-1.json](./27173-guardians-of-arcadia-episode-1.json) |
 | Guardians of Atlas | 46726 | [46726-guardians-of-atlas.json](./46726-guardians-of-atlas.json) |
 | Guardians of Cloudia | 150083 | [150083-guardians-of-cloudia.json](./150083-guardians-of-cloudia.json) |
@@ -12728,7 +12721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunmetal Arcadia | 36176 | [36176-gunmetal-arcadia.json](./36176-gunmetal-arcadia.json) |
 | Gunmetal Arcadia Zero | 22713 | [22713-gunmetal-arcadia-zero.json](./22713-gunmetal-arcadia-zero.json) |
 | Gunmetal Gothic | 252581 | [252581-gunmetal-gothic.json](./252581-gunmetal-gothic.json) |
-| Gunmetal Orbit | 430071 | [430071-gunmetal-orbit.json](./430071-gunmetal-orbit.json) |
 | Gunmetal Rails | 420137 | [420137-gunmetal-rails.json](./420137-gunmetal-rails.json) |
 | GunNail | 39837 | [39837-gunnail.json](./39837-gunnail.json) |
 | Gunnel Vision | 305993 | [305993-gunnel-vision.json](./305993-gunnel-vision.json) |
