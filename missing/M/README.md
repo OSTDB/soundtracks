@@ -5045,6 +5045,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marrow | 269569 | [269569-marrow.json](./269569-marrow.json) |
 | Marrow Marrow | 369775 | [369775-marrow-marrow.json](./369775-marrow-marrow.json) |
 | Marrowbound | 380140 | [380140-marrowbound.json](./380140-marrowbound.json) |
+| Marrowdeep | 434409 | [434409-marrowdeep.json](./434409-marrowdeep.json) |
 | Marry a Deep One | 319748 | [319748-marry-a-deep-one.json](./319748-marry-a-deep-one.json) |
 | Marry Me, Misato! | 166667 | [166667-marry-me-misato.json](./166667-marry-me-misato.json) |
 | Mars | 281857 | [281857-mars.json](./281857-mars.json) |
