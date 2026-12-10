@@ -12541,6 +12541,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotel Giant DS | 47934 | [47934-hotel-giant-ds.json](./47934-hotel-giant-ds.json) |
 | Hotel Giant: Edition 2012 | 53200 | [53200-hotel-giant-edition-2012.json](./53200-hotel-giant-edition-2012.json) |
 | Hotel Greenwood | 211644 | [211644-hotel-greenwood.json](./211644-hotel-greenwood.json) |
+| Hotel Grundrow | 433876 | [433876-hotel-grundrow.json](./433876-hotel-grundrow.json) |
 | Hotel Heldritch | 280548 | [280548-hotel-heldritch.json](./280548-hotel-heldritch.json) |
 | Hotel Hermes | 187832 | [187832-hotel-hermes.json](./187832-hotel-hermes.json) |
 | Hotel Hideaway | 380123 | [380123-hotel-hideaway.json](./380123-hotel-hideaway.json) |
@@ -14226,6 +14227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hush: In Search of Dominic Ward | 116298 | [116298-hush-in-search-of-dominic-ward.json](./116298-hush-in-search-of-dominic-ward.json) |
 | Hushaby Baby | 59216 | [59216-hushaby-baby.json](./59216-hushaby-baby.json) |
 | Hushed Walls | 272167 | [272167-hushed-walls.json](./272167-hushed-walls.json) |
+| Hushwater | 433844 | [433844-hushwater.json](./433844-hushwater.json) |
 | HushWood | 421857 | [421857-hushwood.json](./421857-hushwood.json) |
 | Husk | 179682 | [179682-husk.json](./179682-husk.json) |
 | Husk | 18966 | [18966-husk.json](./18966-husk.json) |
