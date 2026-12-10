@@ -1883,7 +1883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keg Wars | 104249 | [104249-keg-wars.json](./104249-keg-wars.json) |
 | Kegan | 373314 | [373314-kegan.json](./373314-kegan.json) |
 | Kegani Friends | 297581 | [297581-kegani-friends.json](./297581-kegani-friends.json) |
-| Kegillion | 430498 | [430498-kegillion.json](./430498-kegillion.json) |
 | Kehra | 190281 | [190281-kehra.json](./190281-kehra.json) |
 | Keiba Eight Special | 37966 | [37966-keiba-eight-special.json](./37966-keiba-eight-special.json) |
 | Keiba Eight Special 2 | 37965 | [37965-keiba-eight-special-2.json](./37965-keiba-eight-special-2.json) |
@@ -2182,7 +2181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kero | 261596 | [261596-kero.json](./261596-kero.json) |
 | Kero Blaster | 10255 | [10255-kero-blaster.json](./10255-kero-blaster.json) |
 | Kero Catch | 182803 | [182803-kero-catch.json](./182803-kero-catch.json) |
-| Kero Corp | 430485 | [430485-kero-corp.json](./430485-kero-corp.json) |
 | Kero Kero 7 | 72284 | [72284-kero-kero-7.json](./72284-kero-kero-7.json) |
 | Kero Kero Cowboy | 341144 | [341144-kero-kero-cowboy.json](./341144-kero-kero-cowboy.json) |
 | Kero Kero Keroppi no Daibouken | 48351 | [48351-kero-kero-keroppi-no-daibouken.json](./48351-kero-kero-keroppi-no-daibouken.json) |
@@ -2553,7 +2551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KickHim | 31369 | [31369-kickhim.json](./31369-kickhim.json) |
 | Kickin Kong | 261532 | [261532-kickin-kong.json](./261532-kickin-kong.json) |
 | Kickin Momma | 92489 | [92489-kickin-momma.json](./92489-kickin-momma.json) |
-| Kickin' Elevator | 430509 | [430509-kickin-elevator.json](./430509-kickin-elevator.json) |
 | Kicking Balls World | 394777 | [394777-kicking-balls-world.json](./394777-kicking-balls-world.json) |
 | Kicking King | 35007 | [35007-kicking-king.json](./35007-kicking-king.json) |
 | Kicking The Ball Over Mountains Of Stuff | 310398 | [310398-kicking-the-ball-over-mountains-of-stuff.json](./310398-kicking-the-ball-over-mountains-of-stuff.json) |
@@ -4654,10 +4651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitaria Fables 2 | 398521 | [398521-kitaria-fables-2.json](./398521-kitaria-fables-2.json) |
 | Kitaria Fables: Deluxe Edition | 166686 | [166686-kitaria-fables-deluxe-edition.json](./166686-kitaria-fables-deluxe-edition.json) |
 | Kitaria Fables: Digital Deluxe Edition | 167180 | [167180-kitaria-fables-digital-deluxe-edition.json](./167180-kitaria-fables-digital-deluxe-edition.json) |
-| Kitaria Fables: Elf Hat | 430577 | [430577-kitaria-fables-elf-hat.json](./430577-kitaria-fables-elf-hat.json) |
-| Kitaria Fables: Grouch Skin | 430578 | [430578-kitaria-fables-grouch-skin.json](./430578-kitaria-fables-grouch-skin.json) |
-| Kitaria Fables: Rudolph Skin | 430594 | [430594-kitaria-fables-rudolph-skin.json](./430594-kitaria-fables-rudolph-skin.json) |
-| Kitaria Fables: Siamese Skin | 430576 | [430576-kitaria-fables-siamese-skin.json](./430576-kitaria-fables-siamese-skin.json) |
 | Kitaria Heroes: Force Bender | 38961 | [38961-kitaria-heroes-force-bender.json](./38961-kitaria-heroes-force-bender.json) |
 | Kitaru | 61428 | [61428-kitaru.json](./61428-kitaru.json) |
 | Kitaut | 425706 | [425706-kitaut.json](./425706-kitaut.json) |
@@ -4733,7 +4726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitsune Quest | 181468 | [181468-kitsune-quest.json](./181468-kitsune-quest.json) |
 | Kitsune Tails | 142469 | [142469-kitsune-tails.json](./142469-kitsune-tails.json) |
 | Kitsune Zero | 213714 | [213714-kitsune-zero.json](./213714-kitsune-zero.json) |
-| Kitsune Zero | 430516 | [430516-kitsune-zero.json](./430516-kitsune-zero.json) |
 | Kitsune: The Journey of Adashino | 217024 | [217024-kitsune-the-journey-of-adashino.json](./217024-kitsune-the-journey-of-adashino.json) |
 | Kitsune's Paths | 331641 | [331641-kitsunes-paths.json](./331641-kitsunes-paths.json) |
 | Kitsunetsuki Project | 265920 | [265920-kitsunetsuki-project.json](./265920-kitsunetsuki-project.json) |
