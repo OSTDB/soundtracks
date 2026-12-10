@@ -275,7 +275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Had | 239085 | [239085-had.json](./239085-had.json) |
 | Hadaka Apron Gakuen | 396986 | [396986-hadaka-apron-gakuen.json](./396986-hadaka-apron-gakuen.json) |
 | Hadal | 384310 | [384310-hadal.json](./384310-hadal.json) |
-| Hadal Line | 430714 | [430714-hadal-line.json](./430714-hadal-line.json) |
 | Hadalis | 384311 | [384311-hadalis.json](./384311-hadalis.json) |
 | Hadalyth Zero | 414616 | [414616-hadalyth-zero.json](./414616-hadalyth-zero.json) |
 | Hadarot | 291248 | [291248-hadarot.json](./291248-hadarot.json) |
@@ -337,7 +336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haha Doodle | 194271 | [194271-haha-doodle.json](./194271-haha-doodle.json) |
 | Hahakigami Sweep | 386105 | [386105-hahakigami-sweep.json](./386105-hahakigami-sweep.json) |
 | Hahakigami Sweep | 386106 | [386106-hahakigami-sweep.json](./386106-hahakigami-sweep.json) |
-| Hahakogusa | 430670 | [430670-hahakogusa.json](./430670-hahakogusa.json) |
 | Hahana Kingdom | 335732 | [335732-hahana-kingdom.json](./335732-hahana-kingdom.json) |
 | Hai Byouin Tansaku | 261547 | [261547-hai-byouin-tansaku.json](./261547-hai-byouin-tansaku.json) |
 | Hai no Majutsushi | 137900 | [137900-hai-no-majutsushi.json](./137900-hai-no-majutsushi.json) |
@@ -691,7 +689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half-Life: Operation Rift | 221881 | [221881-half-life-operation-rift.json](./221881-half-life-operation-rift.json) |
 | Half-Life: Operation Rosenberg | 221905 | [221905-half-life-operation-rosenberg.json](./221905-half-life-operation-rosenberg.json) |
 | Half-Life: Peaces Like Us | 221213 | [221213-half-life-peaces-like-us.json](./221213-half-life-peaces-like-us.json) |
-| Half-Life: Pocket DX | 430688 | [430688-half-life-pocket-dx.json](./430688-half-life-pocket-dx.json) |
 | Half-Life: Prison | 221855 | [221855-half-life-prison.json](./221855-half-life-prison.json) |
 | Half-Life: Pulse | 248292 | [248292-half-life-pulse.json](./248292-half-life-pulse.json) |
 | Half-Life: Rally | 221805 | [221805-half-life-rally.json](./221805-half-life-rally.json) |
@@ -745,7 +742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halfbrick Blast Off | 92332 | [92332-halfbrick-blast-off.json](./92332-halfbrick-blast-off.json) |
 | Halfbrick Rocket Racing | 67959 | [67959-halfbrick-rocket-racing.json](./67959-halfbrick-rocket-racing.json) |
 | Halfbrick Sports: Football | 336282 | [336282-halfbrick-sports-football.json](./336282-halfbrick-sports-football.json) |
-| Halfdrawn | 430533 | [430533-halfdrawn.json](./430533-halfdrawn.json) |
 | HalfLight | 83971 | [83971-halflight.json](./83971-halflight.json) |
 | Halfling | 316562 | [316562-halfling.json](./316562-halfling.json) |
 | Halfling Tycoon | 101843 | [101843-halfling-tycoon.json](./101843-halfling-tycoon.json) |
@@ -844,7 +840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halloween Girls | 373750 | [373750-halloween-girls.json](./373750-halloween-girls.json) |
 | Halloween Harem | 398450 | [398450-halloween-harem.json](./398450-halloween-harem.json) |
 | Halloween Harry in Zombie Wars | 93057 | [93057-halloween-harry-in-zombie-wars.json](./93057-halloween-harry-in-zombie-wars.json) |
-| Halloween Hellweave | 430572 | [430572-halloween-hellweave.json](./430572-halloween-hellweave.json) |
 | Halloween Hero | 309998 | [309998-halloween-hero.json](./309998-halloween-hero.json) |
 | Halloween Hidden Object Bundle | 331527 | [331527-halloween-hidden-object-bundle.json](./331527-halloween-hidden-object-bundle.json) |
 | Halloween Horror | 322781 | [322781-halloween-horror.json](./322781-halloween-horror.json) |
@@ -1380,7 +1375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HamuHamu | 321009 | [321009-hamuhamu.json](./321009-hamuhamu.json) |
 | Hamurabi | 11302 | [11302-hamurabi.json](./11302-hamurabi.json) |
 | Hamurabi | 366374 | [366374-hamurabi.json](./366374-hamurabi.json) |
-| Hamuraji | 430537 | [430537-hamuraji.json](./430537-hamuraji.json) |
 | HamuSoup | 425543 | [425543-hamusoup.json](./425543-hamusoup.json) |
 | Hamventure | 424296 | [424296-hamventure.json](./424296-hamventure.json) |
 | Han d'Islande | 405500 | [405500-han-dislande.json](./405500-han-dislande.json) |
@@ -1869,7 +1863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Chef 3 | 294803 | [294803-happy-chef-3.json](./294803-happy-chef-3.json) |
 | Happy Chess | 56569 | [56569-happy-chess.json](./56569-happy-chess.json) |
 | Happy Circus | 84490 | [84490-happy-circus.json](./84490-happy-circus.json) |
-| Happy Class | 430668 | [430668-happy-class.json](./430668-happy-class.json) |
 | Happy Claus Christmas Edition | 113244 | [113244-happy-claus-christmas-edition.json](./113244-happy-claus-christmas-edition.json) |
 | Happy Clinic | 294802 | [294802-happy-clinic.json](./294802-happy-clinic.json) |
 | Happy Color | 187630 | [187630-happy-color.json](./187630-happy-color.json) |
@@ -2978,7 +2971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatsujou Sprinkle | 107270 | [107270-hatsujou-sprinkle.json](./107270-hatsujou-sprinkle.json) |
 | Hatsujousei | 108856 | [108856-hatsujousei.json](./108856-hatsujousei.json) |
 | Hatsuka | 367652 | [367652-hatsuka.json](./367652-hatsuka.json) |
-| Hatsukare Ecchi: Visual Drama - Satoru-hen | 430669 | [430669-hatsukare-ecchi-visual-drama-satoru-hen.json](./430669-hatsukare-ecchi-visual-drama-satoru-hen.json) |
 | HatsuKare Renai Debut Sengen! | 59151 | [59151-hatsukare-renai-debut-sengen.json](./59151-hatsukare-renai-debut-sengen.json) |
 | Hatsukoi Bloom | 345245 | [345245-hatsukoi-bloom.json](./345245-hatsukoi-bloom.json) |
 | Hatsukoi Crash | 388393 | [388393-hatsukoi-crash.json](./388393-hatsukoi-crash.json) |
@@ -3525,7 +3517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hazard Voyage | 420491 | [420491-hazard-voyage.json](./420491-hazard-voyage.json) |
 | Hazard: Let Us Out! | 346336 | [346336-hazard-let-us-out.json](./346336-hazard-let-us-out.json) |
 | Hazardous Chemicals | 273227 | [273227-hazardous-chemicals.json](./273227-hazardous-chemicals.json) |
-| Hazardous Extractions | 430507 | [430507-hazardous-extractions.json](./430507-hazardous-extractions.json) |
 | Hazardous Hunt | 345822 | [345822-hazardous-hunt.json](./345822-hazardous-hunt.json) |
 | Hazardous island | 304915 | [304915-hazardous-island.json](./304915-hazardous-island.json) |
 | Hazardous Journey | 110332 | [110332-hazardous-journey.json](./110332-hazardous-journey.json) |
@@ -4594,7 +4585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heka | 190098 | [190098-heka.json](./190098-heka.json) |
 | Hekaba | 363011 | [363011-hekaba.json](./363011-hekaba.json) |
 | Hektik | 64052 | [64052-hektik.json](./64052-hektik.json) |
-| Hel Survivor | 430559 | [430559-hel-survivor.json](./430559-hel-survivor.json) |
 | Hela: Of Mice & Magic | 314449 | [314449-hela-of-mice-and-magic.json](./314449-hela-of-mice-and-magic.json) |
 | Helam: A Stripling Warrior Quest | 65468 | [65468-helam-a-stripling-warrior-quest.json](./65468-helam-a-stripling-warrior-quest.json) |
 | Helbreath | 307147 | [307147-helbreath.json](./307147-helbreath.json) |
@@ -4970,7 +4960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellbanger | 116162 | [116162-hellbanger.json](./116162-hellbanger.json) |
 | Hellbender | 84176 | [84176-hellbender.json](./84176-hellbender.json) |
 | Hellbent | 13069 | [13069-hellbent.json](./13069-hellbent.json) |
-| Hellbent | 430568 | [430568-hellbent.json](./430568-hellbent.json) |
 | HellBit | 373047 | [373047-hellbit.json](./373047-hellbit.json) |
 | Hellblade: Senua's Sacrifice - VR Edition | 106107 | [106107-hellblade-senuas-sacrifice-vr-edition.json](./106107-hellblade-senuas-sacrifice-vr-edition.json) |
 | Hellblusser | 162410 | [162410-hellblusser.json](./162410-hellblusser.json) |
@@ -9669,7 +9658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hit Ninja | 85183 | [85183-hit-ninja.json](./85183-hit-ninja.json) |
 | Hit of Chernobyl | 316567 | [316567-hit-of-chernobyl.json](./316567-hit-of-chernobyl.json) |
 | Hit or Die | 418015 | [418015-hit-or-die.json](./418015-hit-or-die.json) |
-| Hit Others | 430541 | [430541-hit-others.json](./430541-hit-others.json) |
 | Hit Single | 299720 | [299720-hit-single.json](./299720-hit-single.json) |
 | Hit Skater: Team 10 | 104288 | [104288-hit-skater-team-10.json](./104288-hit-skater-team-10.json) |
 | Hit Tank PRO | 57129 | [57129-hit-tank-pro.json](./57129-hit-tank-pro.json) |
@@ -10293,7 +10281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holiday Bonus Gold | 29929 | [29929-holiday-bonus-gold.json](./29929-holiday-bonus-gold.json) |
 | Holiday Cheer 3 | 173332 | [173332-holiday-cheer-3.json](./173332-holiday-cheer-3.json) |
 | Holiday Dash! | 251357 | [251357-holiday-dash.json](./251357-holiday-dash.json) |
-| Holiday Decorator | 430570 | [430570-holiday-decorator.json](./430570-holiday-decorator.json) |
 | Holiday Escape | 108000 | [108000-holiday-escape.json](./108000-holiday-escape.json) |
 | Holiday Express | 54088 | [54088-holiday-express.json](./54088-holiday-express.json) |
 | Holiday Eye Spy | 332177 | [332177-holiday-eye-spy.json](./332177-holiday-eye-spy.json) |
@@ -12925,7 +12912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Usher | 14560 | [14560-house-of-usher.json](./14560-house-of-usher.json) |
 | House of Usher | 25721 | [25721-house-of-usher.json](./25721-house-of-usher.json) |
 | House of Velez: Part 2 | 171505 | [171505-house-of-velez-part-2.json](./171505-house-of-velez-part-2.json) |
-| House of Wardians: Unchained | 430563 | [430563-house-of-wardians-unchained.json](./430563-house-of-wardians-unchained.json) |
 | House of Weirdos | 197214 | [197214-house-of-weirdos.json](./197214-house-of-weirdos.json) |
 | House of Witches | 211057 | [211057-house-of-witches.json](./211057-house-of-witches.json) |
 | House of Wolves | 200847 | [200847-house-of-wolves.json](./200847-house-of-wolves.json) |
