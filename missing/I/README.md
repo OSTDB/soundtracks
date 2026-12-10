@@ -4580,6 +4580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Knights: Xross | 289302 | [289302-infinity-knights-xross.json](./289302-infinity-knights-xross.json) |
 | Infinity Lancer | 405810 | [405810-infinity-lancer.json](./405810-infinity-lancer.json) |
 | Infinity Land | 112179 | [112179-infinity-land.json](./112179-infinity-land.json) |
+| Infinity Lanes | 434159 | [434159-infinity-lanes.json](./434159-infinity-lanes.json) |
 | Infinity Loop | 19870 | [19870-infinity-loop.json](./19870-infinity-loop.json) |
 | Infinity Loop: Blueprints | 254202 | [254202-infinity-loop-blueprints.json](./254202-infinity-loop-blueprints.json) |
 | Infinity Master | 205150 | [205150-infinity-master.json](./205150-infinity-master.json) |
