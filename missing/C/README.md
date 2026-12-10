@@ -574,10 +574,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Calculator and Monsters | 167258 | [167258-calculator-and-monsters.json](./167258-calculator-and-monsters.json) |
 | Calculator: The Game | 129167 | [129167-calculator-the-game.json](./129167-calculator-the-game.json) |
 | Calculator360 | 81236 | [81236-calculator360.json](./81236-calculator360.json) |
-| Calculus of Rot | 430519 | [430519-calculus-of-rot.json](./430519-calculus-of-rot.json) |
 | Caldera | 268906 | [268906-caldera.json](./268906-caldera.json) |
 | Caldera | 289385 | [289385-caldera.json](./289385-caldera.json) |
-| Caldra | 430550 | [430550-caldra.json](./430550-caldra.json) |
 | Cale Quest | 90198 | [90198-cale-quest.json](./90198-cale-quest.json) |
 | Caleb Will Have His Revenge On Toronto | 276433 | [276433-caleb-will-have-his-revenge-on-toronto.json](./276433-caleb-will-have-his-revenge-on-toronto.json) |
 | Caleb's Dream | 276400 | [276400-calebs-dream.json](./276400-calebs-dream.json) |
@@ -5350,7 +5348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catorize | 34043 | [34043-catorize.json](./34043-catorize.json) |
 | Catovania | 132629 | [132629-catovania.json](./132629-catovania.json) |
 | Catpillar | 343053 | [343053-catpillar.json](./343053-catpillar.json) |
-| CatPipes | 430726 | [430726-catpipes.json](./430726-catpipes.json) |
 | CatPuncher | 365350 | [365350-catpuncher.json](./365350-catpuncher.json) |
 | CatPunk | 338501 | [338501-catpunk.json](./338501-catpunk.json) |
 | Catrap | 7820 | [7820-catrap.json](./7820-catrap.json) |
@@ -5638,7 +5635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cautionary Tale | 176453 | [176453-cautionary-tale.json](./176453-cautionary-tale.json) |
 | Cautious V | 229641 | [229641-cautious-v.json](./229641-cautious-v.json) |
 | Cava Cava | 230646 | [230646-cava-cava.json](./230646-cava-cava.json) |
-| Cavaleiros Celestiais | 430492 | [430492-cavaleiros-celestiais.json](./430492-cavaleiros-celestiais.json) |
 | Cavalier | 219225 | [219225-cavalier.json](./219225-cavalier.json) |
 | Cavalry Battle 3000 | 353896 | [353896-cavalry-battle-3000.json](./353896-cavalry-battle-3000.json) |
 | Cavalry Charge | 326296 | [326296-cavalry-charge.json](./326296-cavalry-charge.json) |
@@ -10364,7 +10360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circo: Dark Story | 187167 | [187167-circo-dark-story.json](./187167-circo-dark-story.json) |
 | Circoid | 296679 | [296679-circoid.json](./296679-circoid.json) |
 | Circolour | 107239 | [107239-circolour.json](./107239-circolour.json) |
-| Circora: Part 1 | 430610 | [430610-circora-part-1.json](./430610-circora-part-1.json) |
 | Circuit | 97944 | [97944-circuit.json](./97944-circuit.json) |
 | Circuit Artist | 338529 | [338529-circuit-artist.json](./338529-circuit-artist.json) |
 | Circuit Beat | 58960 | [58960-circuit-beat.json](./58960-circuit-beat.json) |
@@ -16411,7 +16406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Convergence | 380086 | [380086-convergence.json](./380086-convergence.json) |
 | Convergence Compulsion | 137345 | [137345-convergence-compulsion.json](./137345-convergence-compulsion.json) |
 | Convergence: A League of Legends Story - Deluxe Edition | 249360 | [249360-convergence-a-league-of-legends-story-deluxe-edition.json](./249360-convergence-a-league-of-legends-story-deluxe-edition.json) |
-| Convergence: A League of Legends Story - Golden Ekko Skin | 430582 | [430582-convergence-a-league-of-legends-story-golden-ekko-skin.json](./430582-convergence-a-league-of-legends-story-golden-ekko-skin.json) |
 | Converger | 184248 | [184248-converger.json](./184248-converger.json) |
 | Conversation With a Rock | 297099 | [297099-conversation-with-a-rock.json](./297099-conversation-with-a-rock.json) |
 | ConversationalRumblings | 300340 | [300340-conversationalrumblings.json](./300340-conversationalrumblings.json) |
@@ -20505,7 +20499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crônicas da Separação | 426586 | [426586-cronicas-da-separacao.json](./426586-cronicas-da-separacao.json) |
 | Cronicas de Landulph | 170432 | [170432-cronicas-de-landulph.json](./170432-cronicas-de-landulph.json) |
 | Crónicas de Nueva Estrella Uno | 339340 | [339340-cronicas-de-nueva-estrella-uno.json](./339340-cronicas-de-nueva-estrella-uno.json) |
-| Crônicas do Reino | 430630 | [430630-cronicas-do-reino.json](./430630-cronicas-do-reino.json) |
 | CroNix | 18911 | [18911-cronix.json](./18911-cronix.json) |
 | Cronos: Lazarus | 404917 | [404917-cronos-lazarus.json](./404917-cronos-lazarus.json) |
 | Cronos: The New Dawn - Deluxe Edition | 365002 | [365002-cronos-the-new-dawn-deluxe-edition.json](./365002-cronos-the-new-dawn-deluxe-edition.json) |
@@ -21990,7 +21983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cube Clash: Rumble and Smash | 251966 | [251966-cube-clash-rumble-and-smash.json](./251966-cube-clash-rumble-and-smash.json) |
 | Cube Clones | 151681 | [151681-cube-clones.json](./151681-cube-clones.json) |
 | Cube Color | 75658 | [75658-cube-color.json](./75658-cube-color.json) |
-| Cube Colossus | 430545 | [430545-cube-colossus.json](./430545-cube-colossus.json) |
 | Cube Conflict | 167569 | [167569-cube-conflict.json](./167569-cube-conflict.json) |
 | Cube Control | 251760 | [251760-cube-control.json](./251760-cube-control.json) |
 | Cube Course | 130245 | [130245-cube-course.json](./130245-cube-course.json) |
@@ -22557,7 +22549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cult: Chapter One | 221140 | [221140-cult-chapter-one.json](./221140-cult-chapter-one.json) |
 | Cult: Fear Inside | 72341 | [72341-cult-fear-inside.json](./72341-cult-fear-inside.json) |
 | Cult&Card | 291765 | [291765-cult-and-card.json](./291765-cult-and-card.json) |
-| CultGame | 430494 | [430494-cultgame.json](./430494-cultgame.json) |
 | Cultist | 421159 | [421159-cultist.json](./421159-cultist.json) |
 | Cultist Astronaut | 203968 | [203968-cultist-astronaut.json](./203968-cultist-astronaut.json) |
 | Cultist Simulator | 26878 | [26878-cultist-simulator.json](./26878-cultist-simulator.json) |
