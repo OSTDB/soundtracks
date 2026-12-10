@@ -201,7 +201,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Mansion Hoover | 323328 | [323328-la-mansion-hoover.json](./323328-la-mansion-hoover.json) |
 | La Maupin to the Rescue! | 221307 | [221307-la-maupin-to-the-rescue.json](./221307-la-maupin-to-the-rescue.json) |
 | La Mémoire | 126928 | [126928-la-memoire.json](./126928-la-memoire.json) |
-| La Meute | 430342 | [430342-la-meute.json](./430342-la-meute.json) |
 | La Mina | 252994 | [252994-la-mina.json](./252994-la-mina.json) |
 | LA Monsters | 154970 | [154970-la-monsters.json](./154970-la-monsters.json) |
 | La Montagna Misteriosa | 145980 | [145980-la-montagna-misteriosa.json](./145980-la-montagna-misteriosa.json) |
@@ -1703,7 +1702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Outlander | 224028 | [224028-last-outlander.json](./224028-last-outlander.json) |
 | Last Outpost | 302110 | [302110-last-outpost.json](./302110-last-outpost.json) |
 | Last Outpost Tycoon | 429703 | [429703-last-outpost-tycoon.json](./429703-last-outpost-tycoon.json) |
-| Last Paddle Standing | 430353 | [430353-last-paddle-standing.json](./430353-last-paddle-standing.json) |
 | Last Patriot | 328972 | [328972-last-patriot.json](./328972-last-patriot.json) |
 | Last Patrol | 378226 | [378226-last-patrol.json](./378226-last-patrol.json) |
 | Last Period | 247136 | [247136-last-period.json](./247136-last-period.json) |
@@ -2930,7 +2928,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy of the Ark: The Long Awakening | 410014 | [410014-legacy-of-the-ark-the-long-awakening.json](./410014-legacy-of-the-ark-the-long-awakening.json) |
 | Legacy of the Beast | 107276 | [107276-legacy-of-the-beast.json](./107276-legacy-of-the-beast.json) |
 | Legacy of the Dragonborn | 356218 | [356218-legacy-of-the-dragonborn.json](./356218-legacy-of-the-dragonborn.json) |
-| Legacy of the Fiend | 430299 | [430299-legacy-of-the-fiend.json](./430299-legacy-of-the-fiend.json) |
 | Legacy Of The Legends | 252191 | [252191-legacy-of-the-legends.json](./252191-legacy-of-the-legends.json) |
 | Legacy of the Pact | 230877 | [230877-legacy-of-the-pact.json](./230877-legacy-of-the-pact.json) |
 | Legacy of the Stones | 117730 | [117730-legacy-of-the-stones.json](./117730-legacy-of-the-stones.json) |
@@ -9743,7 +9740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Voice | 148948 | [148948-lost-voice.json](./148948-lost-voice.json) |
 | Lost Vulcan | 347851 | [347851-lost-vulcan.json](./347851-lost-vulcan.json) |
 | Lost Wage Rampage | 108989 | [108989-lost-wage-rampage.json](./108989-lost-wage-rampage.json) |
-| Lost Wallet | 430351 | [430351-lost-wallet.json](./430351-lost-wallet.json) |
 | Lost Wiki: Kozlovka | 374721 | [374721-lost-wiki-kozlovka.json](./374721-lost-wiki-kozlovka.json) |
 | Lost Wing | 75371 | [75371-lost-wing.json](./75371-lost-wing.json) |
 | Lost Wish: In the Desperate World | 195482 | [195482-lost-wish-in-the-desperate-world.json](./195482-lost-wish-in-the-desperate-world.json) |
@@ -9899,7 +9895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love & Knights Solitaire | 336987 | [336987-love-and-knights-solitaire.json](./336987-love-and-knights-solitaire.json) |
 | Love & Pies | 417327 | [417327-love-and-pies.json](./417327-love-and-pies.json) |
 | Love & Sex: Second Base | 229010 | [229010-love-and-sex-second-base.json](./229010-love-and-sex-second-base.json) |
-| Love & Sex: Second Base - For A Few Waifus More | 430373 | [430373-love-and-sex-second-base-for-a-few-waifus-more.json](./430373-love-and-sex-second-base-for-a-few-waifus-more.json) |
 | Love & Survival | 193777 | [193777-love-and-survival.json](./193777-love-and-survival.json) |
 | Love 15 | 341182 | [341182-love-15.json](./341182-love-15.json) |
 | Love 2 Torokko | 143667 | [143667-love-2-torokko.json](./143667-love-2-torokko.json) |
@@ -10154,7 +10149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love Live! School Idol Paradise: Vol.1 Printemps Unit | 36690 | [36690-love-live-school-idol-paradise-vol-1-printemps-unit.json](./36690-love-live-school-idol-paradise-vol-1-printemps-unit.json) |
 | Love Live! School Idol Paradise: Vol.2 BiBi Unit | 36691 | [36691-love-live-school-idol-paradise-vol-2-bibi-unit.json](./36691-love-live-school-idol-paradise-vol-2-bibi-unit.json) |
 | Love Live! School Idol Paradise: Vol.3 Lily White Unit | 36692 | [36692-love-live-school-idol-paradise-vol-3-lily-white-unit.json](./36692-love-live-school-idol-paradise-vol-3-lily-white-unit.json) |
-| Love Locks | 430283 | [430283-love-locks.json](./430283-love-locks.json) |
 | Love Love 2024: The Love Election | 341184 | [341184-love-love-2024-the-love-election.json](./341184-love-love-2024-the-love-election.json) |
 | Love Love Candy | 253902 | [253902-love-love-candy.json](./253902-love-love-candy.json) |
 | Love love demon ji | 385906 | [385906-love-love-demon-ji.json](./385906-love-love-demon-ji.json) |
@@ -10591,7 +10585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LSD Battlefield Simulator | 340927 | [340927-lsd-battlefield-simulator.json](./340927-lsd-battlefield-simulator.json) |
 | LSD: Dream Emulator | 9235 | [9235-lsd-dream-emulator.json](./9235-lsd-dream-emulator.json) |
 | LSD: Dream Emulator Retro | 333780 | [333780-lsd-dream-emulator-retro.json](./333780-lsd-dream-emulator-retro.json) |
-| LSD: FIH | 430417 | [430417-lsd-fih.json](./430417-lsd-fih.json) |
 | LSD: Revamped | 25031 | [25031-lsd-revamped.json](./25031-lsd-revamped.json) |
 | LSD: The Game | 116998 | [116998-lsd-the-game.json](./116998-lsd-the-game.json) |
 | LSDos: Digital Simulation Simulator | 421887 | [421887-lsdos-digital-simulation-simulator.json](./421887-lsdos-digital-simulation-simulator.json) |
@@ -10929,7 +10922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ludus Magnatus: Gladiator Manager Simulator | 390751 | [390751-ludus-magnatus-gladiator-manager-simulator.json](./390751-ludus-magnatus-gladiator-manager-simulator.json) |
 | Ludus Manager | 366747 | [366747-ludus-manager.json](./366747-ludus-manager.json) |
 | Ludus Mortis | 224699 | [224699-ludus-mortis.json](./224699-ludus-mortis.json) |
-| Ludus Saltuum | 430233 | [430233-ludus-saltuum.json](./430233-ludus-saltuum.json) |
 | Ludus Vetitus | 292766 | [292766-ludus-vetitus.json](./292766-ludus-vetitus.json) |
 | Ludus: A Gladiator Story | 411712 | [411712-ludus-a-gladiator-story.json](./411712-ludus-a-gladiator-story.json) |
 | Ludus: Merge Arena | 276340 | [276340-ludus-merge-arena.json](./276340-ludus-merge-arena.json) |
