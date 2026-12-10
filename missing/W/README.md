@@ -8,7 +8,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 |---|---|---|
 | W Goblins L Humans | 395230 | [395230-w-goblins-l-humans.json](./395230-w-goblins-l-humans.json) |
 | W Ring: The Double Rings | 64746 | [64746-w-ring-the-double-rings.json](./64746-w-ring-the-double-rings.json) |
-| W Wish | 430365 | [430365-w-wish.json](./430365-w-wish.json) |
 | W. L. O. Sekai Renai Kikou | 7239 | [7239-w-l-o-sekai-renai-kikou.json](./7239-w-l-o-sekai-renai-kikou.json) |
 | W. T. B. | 106436 | [106436-w-t-b.json](./106436-w-t-b.json) |
 | W.A.N.D. Project | 266782 | [266782-w-a-n-d-project.json](./266782-w-a-n-d-project.json) |
@@ -442,7 +441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walk Zero1 | 329364 | [329364-walk-zero1.json](./329364-walk-zero1.json) |
 | Walk-In: Fold It Together | 423543 | [423543-walk-in-fold-it-together.json](./423543-walk-in-fold-it-together.json) |
 | Walk-Off 199X | 424370 | [424370-walk-off-199x.json](./424370-walk-off-199x.json) |
-| Walkaaos | 430352 | [430352-walkaaos.json](./430352-walkaaos.json) |
 | Walkable Cities | 410630 | [410630-walkable-cities.json](./410630-walkable-cities.json) |
 | Walkabout Mini Golf: 20,000 Leagues Under the Sea | 220525 | [220525-walkabout-mini-golf-20-000-leagues-under-the-sea.json](./220525-walkabout-mini-golf-20-000-leagues-under-the-sea.json) |
 | Walkabout Mini Golf: 8-Bit Lair | 320429 | [320429-walkabout-mini-golf-8-bit-lair.json](./320429-walkabout-mini-golf-8-bit-lair.json) |
@@ -1679,7 +1677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer 40,000: Gladius - Demolition Pack | 311404 | [311404-warhammer-40-000-gladius-demolition-pack.json](./311404-warhammer-40-000-gladius-demolition-pack.json) |
 | Warhammer 40,000: Gladius - Drukhari | 275818 | [275818-warhammer-40-000-gladius-drukhari.json](./275818-warhammer-40-000-gladius-drukhari.json) |
 | Warhammer 40,000: Gladius - Eradication Pack | 429408 | [429408-warhammer-40-000-gladius-eradication-pack.json](./429408-warhammer-40-000-gladius-eradication-pack.json) |
-| Warhammer 40,000: Gladius - Onslaught Pack | 430371 | [430371-warhammer-40-000-gladius-onslaught-pack.json](./430371-warhammer-40-000-gladius-onslaught-pack.json) |
 | Warhammer 40,000: Gladius - Rampage Pack | 380990 | [380990-warhammer-40-000-gladius-rampage-pack.json](./380990-warhammer-40-000-gladius-rampage-pack.json) |
 | Warhammer 40,000: Gladius - Relics of War | 76410 | [76410-warhammer-40-000-gladius-relics-of-war.json](./76410-warhammer-40-000-gladius-relics-of-war.json) |
 | Warhammer 40,000: Gladius - Relics of War: Adepta Sororitas | 230812 | [230812-warhammer-40-000-gladius-relics-of-war-adepta-sororitas.json](./230812-warhammer-40-000-gladius-relics-of-war-adepta-sororitas.json) |
@@ -4378,7 +4375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Never Was: Chapter II | 154275 | [154275-what-never-was-chapter-ii.json](./154275-what-never-was-chapter-ii.json) |
 | What not coffee | 359629 | [359629-what-not-coffee.json](./359629-what-not-coffee.json) |
 | What Now? | 183534 | [183534-what-now.json](./183534-what-now.json) |
-| What Now? You've Saved the World but What About Your Love Life? | 430311 | [430311-what-now-youve-saved-the-world-but-what-about-your-love-life.json](./430311-what-now-youve-saved-the-world-but-what-about-your-love-life.json) |
 | What on Earth? | 406778 | [406778-what-on-earth.json](./406778-what-on-earth.json) |
 | What Remains | 121834 | [121834-what-remains.json](./121834-what-remains.json) |
 | What Remains | 260665 | [260665-what-remains.json](./260665-what-remains.json) |
@@ -4434,7 +4430,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Was | 372210 | [372210-what-was.json](./372210-what-was.json) |
 | What Was Here? 1-Minute Memory Quiz!! | 420687 | [420687-what-was-here-1-minute-memory-quiz.json](./420687-what-was-here-1-minute-memory-quiz.json) |
 | What Was Home | 374148 | [374148-what-was-home.json](./374148-what-was-home.json) |
-| What Was Left Behind | 430326 | [430326-what-was-left-behind.json](./430326-what-was-left-behind.json) |
 | What Was Lost | 422987 | [422987-what-was-lost.json](./422987-what-was-lost.json) |
 | What We Bring | 398122 | [398122-what-we-bring.json](./398122-what-we-bring.json) |
 | What We Carry | 386478 | [386478-what-we-carry.json](./386478-what-we-carry.json) |
@@ -4658,7 +4653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | When Bricks Fly | 224534 | [224534-when-bricks-fly.json](./224534-when-bricks-fly.json) |
 | When Clones Attack! | 69945 | [69945-when-clones-attack.json](./69945-when-clones-attack.json) |
 | When Day Breaks | 216346 | [216346-when-day-breaks.json](./216346-when-day-breaks.json) |
-| When DEI Won the World | 430251 | [430251-when-dei-won-the-world.json](./430251-when-dei-won-the-world.json) |
 | When Destiny Comes Knocking | 238909 | [238909-when-destiny-comes-knocking.json](./238909-when-destiny-comes-knocking.json) |
 | When Dreams Wake | 398342 | [398342-when-dreams-wake.json](./398342-when-dreams-wake.json) |
 | When Eyes Close | 360745 | [360745-when-eyes-close.json](./360745-when-eyes-close.json) |
@@ -4873,7 +4867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where is My Home? | 410996 | [410996-where-is-my-home.json](./410996-where-is-my-home.json) |
 | Where Is My Human? | 183792 | [183792-where-is-my-human.json](./183792-where-is-my-human.json) |
 | Where is my mind | 25764 | [25764-where-is-my-mind.json](./25764-where-is-my-mind.json) |
-| Where Is My Mind | 430256 | [430256-where-is-my-mind.json](./430256-where-is-my-mind.json) |
 | Where Is My Mom | 157457 | [157457-where-is-my-mom.json](./157457-where-is-my-mom.json) |
 | Where Is My Parking Spot | 141016 | [141016-where-is-my-parking-spot.json](./141016-where-is-my-parking-spot.json) |
 | Where Is My Parking Spot: Parking Reimagined | 141307 | [141307-where-is-my-parking-spot-parking-reimagined.json](./141307-where-is-my-parking-spot-parking-reimagined.json) |
@@ -7516,7 +7509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witching Tower: Heroes | 132252 | [132252-witching-tower-heroes.json](./132252-witching-tower-heroes.json) |
 | Witching Well | 304010 | [304010-witching-well.json](./304010-witching-well.json) |
 | Witchinour | 38978 | [38978-witchinour.json](./38978-witchinour.json) |
-| Witchkeeping | 430428 | [430428-witchkeeping.json](./430428-witchkeeping.json) |
 | Witchkin | 52271 | [52271-witchkin.json](./52271-witchkin.json) |
 | Witchlight | 348808 | [348808-witchlight.json](./348808-witchlight.json) |
 | Witchling Grove | 384088 | [384088-witchling-grove.json](./384088-witchling-grove.json) |
@@ -8699,7 +8691,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Go - Cross Word Puzzle Game | 104770 | [104770-word-go-cross-word-puzzle-game.json](./104770-word-go-cross-word-puzzle-game.json) |
 | Word Grid | 324645 | [324645-word-grid.json](./324645-word-grid.json) |
 | Word Guess | 300908 | [300908-word-guess.json](./300908-word-guess.json) |
-| Word Guess Game | 430297 | [430297-word-guess-game.json](./430297-word-guess-game.json) |
 | Word Guru - Puzzle Word Game | 89233 | [89233-word-guru-puzzle-word-game.json](./89233-word-guru-puzzle-word-game.json) |
 | Word Harmony | 52130 | [52130-word-harmony.json](./52130-word-harmony.json) |
 | Word Home - Cat Puzzle Game | 108689 | [108689-word-home-cat-puzzle-game.json](./108689-word-home-cat-puzzle-game.json) |
@@ -8896,7 +8887,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word95 | 382459 | [382459-word95.json](./382459-word95.json) |
 | Wordabeasts | 76748 | [76748-wordabeasts.json](./76748-wordabeasts.json) |
 | Wordament: Snap Attack | 14592 | [14592-wordament-snap-attack.json](./14592-wordament-snap-attack.json) |
-| Wordantle | 430471 | [430471-wordantle.json](./430471-wordantle.json) |
 | WordApt | 109504 | [109504-wordapt.json](./109504-wordapt.json) |
 | Wordatro! | 331665 | [331665-wordatro.json](./331665-wordatro.json) |
 | Wordban | 319358 | [319358-wordban.json](./319358-wordban.json) |
@@ -8925,7 +8915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordgraphy | 233050 | [233050-wordgraphy.json](./233050-wordgraphy.json) |
 | WordGrid Search | 409306 | [409306-wordgrid-search.json](./409306-wordgrid-search.json) |
 | Wordguess | 422764 | [422764-wordguess.json](./422764-wordguess.json) |
-| WordHavoc | 430204 | [430204-wordhavoc.json](./430204-wordhavoc.json) |
 | WordHerd | 147269 | [147269-wordherd.json](./147269-wordherd.json) |
 | WordHive | 411569 | [411569-wordhive.json](./411569-wordhive.json) |
 | WordHive 2 | 414441 | [414441-wordhive-2.json](./414441-wordhive-2.json) |
