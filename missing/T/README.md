@@ -16094,6 +16094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Moon is our Friend | 344075 | [344075-the-moon-is-our-friend.json](./344075-the-moon-is-our-friend.json) |
 | The Moon Looks Beautiful Tonight | 257487 | [257487-the-moon-looks-beautiful-tonight.json](./257487-the-moon-looks-beautiful-tonight.json) |
 | The Moon Looks Beautiful Tonight: Definitive Edition | 383600 | [383600-the-moon-looks-beautiful-tonight-definitive-edition.json](./383600-the-moon-looks-beautiful-tonight-definitive-edition.json) |
+| The Moon Looks In | 434402 | [434402-the-moon-looks-in.json](./434402-the-moon-looks-in.json) |
 | The Moon My Destination | 421686 | [421686-the-moon-my-destination.json](./421686-the-moon-my-destination.json) |
 | The Moon Night | 51962 | [51962-the-moon-night.json](./51962-the-moon-night.json) |
 | The Moon or Bust! | 112522 | [112522-the-moon-or-bust.json](./112522-the-moon-or-bust.json) |
@@ -27009,6 +27010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Crypts | 346387 | [346387-tiny-crypts.json](./346387-tiny-crypts.json) |
 | Tiny Dangerous Dungeons | 114972 | [114972-tiny-dangerous-dungeons.json](./114972-tiny-dangerous-dungeons.json) |
 | Tiny Dangerous Dungeons Remake | 333369 | [333369-tiny-dangerous-dungeons-remake.json](./333369-tiny-dangerous-dungeons-remake.json) |
+| Tiny Death Match | 434403 | [434403-tiny-death-match.json](./434403-tiny-death-match.json) |
 | Tiny Defender | 149538 | [149538-tiny-defender.json](./149538-tiny-defender.json) |
 | Tiny Defense | 7935 | [7935-tiny-defense.json](./7935-tiny-defense.json) |
 | Tiny Defense 2 | 102602 | [102602-tiny-defense-2.json](./102602-tiny-defense-2.json) |
@@ -32603,6 +32605,17 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 6: Tadami Line: Aizu-Wakamatsu - Tadami Route Add-On | 412418 | [412418-train-sim-world-6-tadami-line-aizu-wakamatsu-tadami-route-add-on.json](./412418-train-sim-world-6-tadami-line-aizu-wakamatsu-tadami-route-add-on.json) |
 | Train Sim World 6: Thames Valley - Windsor, Henley & Marlow Branch Lines Add-On | 412419 | [412419-train-sim-world-6-thames-valley-windsor-henley-and-marlow-branch-lines-add-on.json](./412419-train-sim-world-6-thames-valley-windsor-henley-and-marlow-branch-lines-add-on.json) |
 | Train Sim World 7 | 414945 | [414945-train-sim-world-7.json](./414945-train-sim-world-7.json) |
+| Train Sim World 7: BNSF GP60M & GP60B Loco Add-On | 434372 | [434372-train-sim-world-7-bnsf-gp60m-and-gp60b-loco-add-on.json](./434372-train-sim-world-7-bnsf-gp60m-and-gp60b-loco-add-on.json) |
+| Train Sim World 7: BR Class 90 Electric Freight Loco Add-On | 434383 | [434383-train-sim-world-7-br-class-90-electric-freight-loco-add-on.json](./434383-train-sim-world-7-br-class-90-electric-freight-loco-add-on.json) |
+| Train Sim World 7: DB BR 147 Loco Add-On | 434379 | [434379-train-sim-world-7-db-br-147-loco-add-on.json](./434379-train-sim-world-7-db-br-147-loco-add-on.json) |
+| Train Sim World 7: Expert DB BR 145 Loco Add-On | 434388 | [434388-train-sim-world-7-expert-db-br-145-loco-add-on.json](./434388-train-sim-world-7-expert-db-br-145-loco-add-on.json) |
+| Train Sim World 7: Great British Railways Class 802 BMU Add-On | 434375 | [434375-train-sim-world-7-great-british-railways-class-802-bmu-add-on.json](./434375-train-sim-world-7-great-british-railways-class-802-bmu-add-on.json) |
+| Train Sim World 7: GWR HST Farewell Pack | 434377 | [434377-train-sim-world-7-gwr-hst-farewell-pack.json](./434377-train-sim-world-7-gwr-hst-farewell-pack.json) |
+| Train Sim World 7: Liberec - Stará Paka Route Add-On | 434390 | [434390-train-sim-world-7-liberec-stara-paka-route-add-on.json](./434390-train-sim-world-7-liberec-stara-paka-route-add-on.json) |
+| Train Sim World 7: Medway Valley Line: Strood - Tonbridge Route Add-On | 434386 | [434386-train-sim-world-7-medway-valley-line-strood-tonbridge-route-add-on.json](./434386-train-sim-world-7-medway-valley-line-strood-tonbridge-route-add-on.json) |
+| Train Sim World 7: Northeast Corridor Metro-North: New York - Stamford Route Add-On | 434387 | [434387-train-sim-world-7-northeast-corridor-metro-north-new-york-stamford-route-add-on.json](./434387-train-sim-world-7-northeast-corridor-metro-north-new-york-stamford-route-add-on.json) |
+| Train Sim World 7: Southern BR Class 171 & BR Class 377/3 Add-On | 434391 | [434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json](./434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json) |
+| Train Sim World 7: West Coast Main Line Trent Valley: Milton Keynes - Crewe Route Add-On | 434374 | [434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json](./434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json) |
 | Train Sim World VR: New York | 314357 | [314357-train-sim-world-vr-new-york.json](./314357-train-sim-world-vr-new-york.json) |
 | Train Sim World: CSX Heavy Haul | 196284 | [196284-train-sim-world-csx-heavy-haul.json](./196284-train-sim-world-csx-heavy-haul.json) |
 | Train Sim World: Digital Deluxe Edition | 106008 | [106008-train-sim-world-digital-deluxe-edition.json](./106008-train-sim-world-digital-deluxe-edition.json) |
@@ -35196,6 +35209,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trench Simulator | 156083 | [156083-trench-simulator.json](./156083-trench-simulator.json) |
 | Trench Tales | 301261 | [301261-trench-tales.json](./301261-trench-tales.json) |
 | Trench Warfare WW1: RTS Battle | 303792 | [303792-trench-warfare-ww1-rts-battle.json](./303792-trench-warfare-ww1-rts-battle.json) |
+| Trench Zero | 434414 | [434414-trench-zero.json](./434414-trench-zero.json) |
 | Trenchblocks | 417575 | [417575-trenchblocks.json](./417575-trenchblocks.json) |
 | Trenchcoat Adventurer Vol 1 : Gone Rogue | 428911 | [428911-trenchcoat-adventurer-vol-1-gone-rogue.json](./428911-trenchcoat-adventurer-vol-1-gone-rogue.json) |
 | Trenched | 21149 | [21149-trenched.json](./21149-trenched.json) |
