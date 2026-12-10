@@ -18749,6 +18749,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crank Tanks | 233297 | [233297-crank-tanks.json](./233297-crank-tanks.json) |
 | Crank that Clicker | 280138 | [280138-crank-that-clicker.json](./280138-crank-that-clicker.json) |
 | Crank the Weasel | 65481 | [65481-crank-the-weasel.json](./65481-crank-the-weasel.json) |
+| Crank to Park | 433865 | [433865-crank-to-park.json](./433865-crank-to-park.json) |
 | Crank Tower Defense | 347140 | [347140-crank-tower-defense.json](./347140-crank-tower-defense.json) |
 | Crank Up | 346919 | [346919-crank-up.json](./346919-crank-up.json) |
 | Crank-A-Sketch | 202025 | [202025-crank-a-sketch.json](./202025-crank-a-sketch.json) |
@@ -18790,6 +18791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cranky Food Friends | 230209 | [230209-cranky-food-friends.json](./230209-cranky-food-friends.json) |
 | Cranky Frog | 230738 | [230738-cranky-frog.json](./230738-cranky-frog.json) |
 | Cranky Jump | 418591 | [418591-cranky-jump.json](./418591-cranky-jump.json) |
+| Cranky Miner | 433863 | [433863-cranky-miner.json](./433863-cranky-miner.json) |
 | CrankyCube | 387708 | [387708-crankycube.json](./387708-crankycube.json) |
 | Cranner | 212301 | [212301-cranner.json](./212301-cranner.json) |
 | CRAP | 223517 | [223517-crap.json](./223517-crap.json) |
@@ -20292,6 +20294,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crisis Arcana | 158897 | [158897-crisis-arcana.json](./158897-crisis-arcana.json) |
 | Crisis Beat | 4136 | [4136-crisis-beat.json](./4136-crisis-beat.json) |
 | Crisis Brigade 2: Reloaded | 223144 | [223144-crisis-brigade-2-reloaded.json](./223144-crisis-brigade-2-reloaded.json) |
+| Crisis Brigade 3: Revolutions | 433868 | [433868-crisis-brigade-3-revolutions.json](./433868-crisis-brigade-3-revolutions.json) |
 | Crisis Bullet | 296446 | [296446-crisis-bullet.json](./296446-crisis-bullet.json) |
 | Crisis City | 43784 | [43784-crisis-city.json](./43784-crisis-city.json) |
 | Crisis Command | 329301 | [329301-crisis-command.json](./329301-crisis-command.json) |
