@@ -2600,7 +2600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saucy Devil Gordon 2 | 310661 | [310661-saucy-devil-gordon-2.json](./310661-saucy-devil-gordon-2.json) |
 | Saudade | 317180 | [317180-saudade.json](./317180-saudade.json) |
 | Saudi Drift | 214938 | [214938-saudi-drift.json](./214938-saudi-drift.json) |
-| Saugrausch: Planet Vacuum | 430022 | [430022-saugrausch-planet-vacuum.json](./430022-saugrausch-planet-vacuum.json) |
 | Sauk Mind | 326600 | [326600-sauk-mind.json](./326600-sauk-mind.json) |
 | Sauna | 178039 | [178039-sauna.json](./178039-sauna.json) |
 | Sauna 2000 | 210586 | [210586-sauna-2000.json](./210586-sauna-2000.json) |
@@ -4357,7 +4356,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scribo Magi | 178922 | [178922-scribo-magi.json](./178922-scribo-magi.json) |
 | Scripps Spelling Bee | 206644 | [206644-scripps-spelling-bee.json](./206644-scripps-spelling-bee.json) |
 | Script Ship | 182895 | [182895-script-ship.json](./182895-script-ship.json) |
-| ScriptBlade | 430050 | [430050-scriptblade.json](./430050-scriptblade.json) |
 | Scripted Land | 219620 | [219620-scripted-land.json](./219620-scripted-land.json) |
 | Scripted Souls | 200563 | [200563-scripted-souls.json](./200563-scripted-souls.json) |
 | Scriptic: Interactive Dramas | 191860 | [191860-scriptic-interactive-dramas.json](./191860-scriptic-interactive-dramas.json) |
@@ -8306,7 +8304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shǎguāshì SGB Cūlòu Xīndé | 161597 | [161597-shaguashi-sgb-culou-xinde.json](./161597-shaguashi-sgb-culou-xinde.json) |
 | Shahmaran | 337047 | [337047-shahmaran.json](./337047-shahmaran.json) |
 | Shahrzad: The Storyteller | 108378 | [108378-shahrzad-the-storyteller.json](./108378-shahrzad-the-storyteller.json) |
-| Shai & Shatta | 430062 | [430062-shai-and-shatta.json](./430062-shai-and-shatta.json) |
 | Shaiya | 85841 | [85841-shaiya.json](./85841-shaiya.json) |
 | Shajra Namla | 286773 | [286773-shajra-namla.json](./286773-shajra-namla.json) |
 | Shakabula | 265560 | [265560-shakabula.json](./265560-shakabula.json) |
@@ -10355,7 +10352,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shivers II: Harvest of Souls | 50207 | [50207-shivers-ii-harvest-of-souls.json](./50207-shivers-ii-harvest-of-souls.json) |
 | Shiya | 178600 | [178600-shiya.json](./178600-shiya.json) |
 | Shiyang Teaches You to Learn Disaster Prevention | 90462 | [90462-shiyang-teaches-you-to-learn-disaster-prevention.json](./90462-shiyang-teaches-you-to-learn-disaster-prevention.json) |
-| Shíyǔ Wèijìn Shí | 430043 | [430043-shiyu-weijin-shi.json](./430043-shiyu-weijin-shi.json) |
 | Shìyuán zhī Zhǔ | 103962 | [103962-shiyuan-zhi-zhu.json](./103962-shiyuan-zhi-zhu.json) |
 | Shizoku: Shuriken Brawl | 179422 | [179422-shizoku-shuriken-brawl.json](./179422-shizoku-shuriken-brawl.json) |
 | Shizue: Innocent Curse | 117086 | [117086-shizue-innocent-curse.json](./117086-shizue-innocent-curse.json) |
@@ -10370,7 +10366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shmackle | 337514 | [337514-shmackle.json](./337514-shmackle.json) |
 | Shmoblins | 386919 | [386919-shmoblins.json](./386919-shmoblins.json) |
 | Shmooblin Blaster | 346557 | [346557-shmooblin-blaster.json](./346557-shmooblin-blaster.json) |
-| Shmork Adventures | 430200 | [430200-shmork-adventures.json](./430200-shmork-adventures.json) |
 | Shmoup | 283533 | [283533-shmoup.json](./283533-shmoup.json) |
 | Shmoupity Shmoup | 316493 | [316493-shmoupity-shmoup.json](./316493-shmoupity-shmoup.json) |
 | Shmubedi Boo | 147665 | [147665-shmubedi-boo.json](./147665-shmubedi-boo.json) |
@@ -11452,7 +11447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shutterspeed | 426818 | [426818-shutterspeed.json](./426818-shutterspeed.json) |
 | Shuttle | 94435 | [94435-shuttle.json](./94435-shuttle.json) |
 | Shuttle Commander | 153326 | [153326-shuttle-commander.json](./153326-shuttle-commander.json) |
-| Shuttle Hearts: Academy Smash | 430161 | [430161-shuttle-hearts-academy-smash.json](./430161-shuttle-hearts-academy-smash.json) |
 | Shuttle Intercept | 284848 | [284848-shuttle-intercept.json](./284848-shuttle-intercept.json) |
 | Shuttle Mining | 350482 | [350482-shuttle-mining.json](./350482-shuttle-mining.json) |
 | Shuttle Orbiter | 40694 | [40694-shuttle-orbiter.json](./40694-shuttle-orbiter.json) |
@@ -16396,7 +16390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sly Cooper and the Thievius Raccoonus | 222125 | [222125-sly-cooper-and-the-thievius-raccoonus.json](./222125-sly-cooper-and-the-thievius-raccoonus.json) |
 | Sly Cooper and the Thievius Raccoonus | 304144 | [304144-sly-cooper-and-the-thievius-raccoonus.json](./304144-sly-cooper-and-the-thievius-raccoonus.json) |
 | Sly Cooper: Thieves in Time | 1801 | [1801-sly-cooper-thieves-in-time.json](./1801-sly-cooper-thieves-in-time.json) |
-| Sly Kingdom | 430155 | [430155-sly-kingdom.json](./430155-sly-kingdom.json) |
 | Sly Panda | 198514 | [198514-sly-panda.json](./198514-sly-panda.json) |
 | Sly Pigs | 114585 | [114585-sly-pigs.json](./114585-sly-pigs.json) |
 | Sly Pitch | 124583 | [124583-sly-pitch.json](./124583-sly-pitch.json) |
@@ -16855,7 +16848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SMB RMX: Shattered Realms | 370902 | [370902-smb-rmx-shattered-realms.json](./370902-smb-rmx-shattered-realms.json) |
 | SMB1 Autumn Challenge | 322651 | [322651-smb1-autumn-challenge.json](./322651-smb1-autumn-challenge.json) |
 | SMB3: The Rainbow Realms | 372199 | [372199-smb3-the-rainbow-realms.json](./372199-smb3-the-rainbow-realms.json) |
-| SMBFullGame.nes | 430159 | [430159-smbfullgame-nes.json](./430159-smbfullgame-nes.json) |
 | SMBW Randomizer | 280939 | [280939-smbw-randomizer.json](./280939-smbw-randomizer.json) |
 | SMBX: Level Contest Japan | 359515 | [359515-smbx-level-contest-japan.json](./359515-smbx-level-contest-japan.json) |
 | SMBX2 Demo Stages | 328243 | [328243-smbx2-demo-stages.json](./328243-smbx2-demo-stages.json) |
@@ -19249,7 +19241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitaire 21 Card Sort | 243311 | [243311-solitaire-21-card-sort.json](./243311-solitaire-21-card-sort.json) |
 | Solitaire 220 Plus | 31102 | [31102-solitaire-220-plus.json](./31102-solitaire-220-plus.json) |
 | Solitaire 3D | 89738 | [89738-solitaire-3d.json](./89738-solitaire-3d.json) |
-| Solitaire Adventure | 430066 | [430066-solitaire-adventure.json](./430066-solitaire-adventure.json) |
 | Solitaire Adventure: The Resurrection of Faneruel | 174543 | [174543-solitaire-adventure-the-resurrection-of-faneruel.json](./174543-solitaire-adventure-the-resurrection-of-faneruel.json) |
 | Solitaire After Hours | 386147 | [386147-solitaire-after-hours.json](./386147-solitaire-after-hours.json) |
 | Solitaire Antics Deluxe | 68906 | [68906-solitaire-antics-deluxe.json](./68906-solitaire-antics-deluxe.json) |
@@ -27240,7 +27231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SS.Archives | 253433 | [253433-ss-archives.json](./253433-ss-archives.json) |
 | SSB Scene Creator | 328342 | [328342-ssb-scene-creator.json](./328342-ssb-scene-creator.json) |
 | SSC 2019 | 119213 | [119213-ssc-2019.json](./119213-ssc-2019.json) |
-| SSD Ore no Gakkou Seikatsu ha Kanojo ni Shihai Sarete Iru | 430048 | [430048-ssd-ore-no-gakkou-seikatsu-ha-kanojo-ni-shihai-sarete-iru.json](./430048-ssd-ore-no-gakkou-seikatsu-ha-kanojo-ni-shihai-sarete-iru.json) |
 | Ssen | 286329 | [286329-ssen.json](./286329-ssen.json) |
 | SSGN Covert Cruise Special Attack Strategy | 112159 | [112159-ssgn-covert-cruise-special-attack-strategy.json](./112159-ssgn-covert-cruise-special-attack-strategy.json) |
 | SShield Reborn | 90176 | [90176-sshield-reborn.json](./90176-sshield-reborn.json) |
@@ -27324,7 +27314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stack Buddies | 259970 | [259970-stack-buddies.json](./259970-stack-buddies.json) |
 | Stack by Stack | 204137 | [204137-stack-by-stack.json](./204137-stack-by-stack.json) |
 | Stack Challenge | 402018 | [402018-stack-challenge.json](./402018-stack-challenge.json) |
-| Stack City | 430137 | [430137-stack-city.json](./430137-stack-city.json) |
 | Stack Columns | 63129 | [63129-stack-columns.json](./63129-stack-columns.json) |
 | Stack Dango | 108734 | [108734-stack-dango.json](./108734-stack-dango.json) |
 | Stack Defense | 156906 | [156906-stack-defense.json](./156906-stack-defense.json) |
@@ -28125,7 +28114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Shredders | 81697 | [81697-star-shredders.json](./81697-star-shredders.json) |
 | Star Sign | 217309 | [217309-star-sign.json](./217309-star-sign.json) |
 | Star Sign | 377304 | [377304-star-sign.json](./377304-star-sign.json) |
-| Star Sine Signal | 430029 | [430029-star-sine-signal.json](./430029-star-sine-signal.json) |
 | Star Skater | 208065 | [208065-star-skater.json](./208065-star-skater.json) |
 | Star Sky 2 | 33512 | [33512-star-sky-2.json](./33512-star-sky-2.json) |
 | Star Sky 3 | 109702 | [109702-star-sky-3.json](./109702-star-sky-3.json) |
@@ -39996,7 +39984,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suspicious Cargo | 354671 | [354671-suspicious-cargo.json](./354671-suspicious-cargo.json) |
 | Suspicious Downpour | 152462 | [152462-suspicious-downpour.json](./152462-suspicious-downpour.json) |
 | Suspicious Holes | 399994 | [399994-suspicious-holes.json](./399994-suspicious-holes.json) |
-| Suspicious Mind | 430025 | [430025-suspicious-mind.json](./430025-suspicious-mind.json) |
 | Suspicious Person Information | 275904 | [275904-suspicious-person-information.json](./275904-suspicious-person-information.json) |
 | Suspicious Shuffle | 219557 | [219557-suspicious-shuffle.json](./219557-suspicious-shuffle.json) |
 | Suspicious Slide | 127575 | [127575-suspicious-slide.json](./127575-suspicious-slide.json) |
