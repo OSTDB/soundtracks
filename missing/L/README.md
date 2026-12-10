@@ -1369,7 +1369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Ascender | 413985 | [413985-last-ascender.json](./413985-last-ascender.json) |
 | Last Asylum | 398722 | [398722-last-asylum.json](./398722-last-asylum.json) |
 | Last Attendance: Hostel 13 | 427446 | [427446-last-attendance-hostel-13.json](./427446-last-attendance-hostel-13.json) |
-| Last Bake | 430184 | [430184-last-bake.json](./430184-last-bake.json) |
 | Last Barrier | 263114 | [263114-last-barrier.json](./263114-last-barrier.json) |
 | Last Bastion | 186580 | [186580-last-bastion.json](./186580-last-bastion.json) |
 | Last Battalion | 20127 | [20127-last-battalion.json](./20127-last-battalion.json) |
@@ -2387,7 +2386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Le Pendu en Français | 89464 | [89464-le-pendu-en-francais.json](./89464-le-pendu-en-francais.json) |
 | Le Petit Raccoon | 388944 | [388944-le-petit-raccoon.json](./388944-le-petit-raccoon.json) |
 | Le Plan Spectral | 346368 | [346368-le-plan-spectral.json](./346368-le-plan-spectral.json) |
-| Le Plume | 430170 | [430170-le-plume.json](./430170-le-plume.json) |
 | Le Pompier | 346064 | [346064-le-pompier.json](./346064-le-pompier.json) |
 | Le Psy c'est vous ! Cas n°1 : Lucienne A. | 406950 | [406950-le-psy-cest-vous-cas-n-1-lucienne-a.json](./406950-le-psy-cest-vous-cas-n-1-lucienne-a.json) |
 | Le Repaire | 413326 | [413326-le-repaire.json](./413326-le-repaire.json) |
@@ -5422,7 +5420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liftoff: Drone Racing | 138528 | [138528-liftoff-drone-racing.json](./138528-liftoff-drone-racing.json) |
 | Liftoff: Drone Racing - Deluxe Edition | 139829 | [139829-liftoff-drone-racing-deluxe-edition.json](./139829-liftoff-drone-racing-deluxe-edition.json) |
 | Liftoff: Micro Drones | 149151 | [149151-liftoff-micro-drones.json](./149151-liftoff-micro-drones.json) |
-| Liftonia | 430020 | [430020-liftonia.json](./430020-liftonia.json) |
 | Liftopia: One more! | 228042 | [228042-liftopia-one-more.json](./228042-liftopia-one-more.json) |
 | Lifty! | 113581 | [113581-lifty.json](./113581-lifty.json) |
 | Liga | 210341 | [210341-liga.json](./210341-liga.json) |
@@ -6336,7 +6333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lingering Legacy | 156086 | [156086-lingering-legacy.json](./156086-lingering-legacy.json) |
 | Lingering Shadows | 352320 | [352320-lingering-shadows.json](./352320-lingering-shadows.json) |
 | Lingering Souls | 285412 | [285412-lingering-souls.json](./285412-lingering-souls.json) |
-| Lingering Torment | 430095 | [430095-lingering-torment.json](./430095-lingering-torment.json) |
 | LingerToAlive | 231351 | [231351-lingertoalive.json](./231351-lingertoalive.json) |
 | Linggango | 383935 | [383935-linggango.json](./383935-linggango.json) |
 | Línghuàn Dàoshì | 45618 | [45618-linghuan-daoshi.json](./45618-linghuan-daoshi.json) |
@@ -7977,7 +7973,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lofi Witch Hatch | 407096 | [407096-lofi-witch-hatch.json](./407096-lofi-witch-hatch.json) |
 | Lofi Witch Hatch: Deluxe Edition | 409972 | [409972-lofi-witch-hatch-deluxe-edition.json](./409972-lofi-witch-hatch-deluxe-edition.json) |
 | Lofi: A Year to Fulfill my Dream.mp3 | 214260 | [214260-lofi-a-year-to-fulfill-my-dream-mp3.json](./214260-lofi-a-year-to-fulfill-my-dream-mp3.json) |
-| lofi.town | 430058 | [430058-lofi-town.json](./430058-lofi-town.json) |
 | LofiDrop | 427283 | [427283-lofidrop.json](./427283-lofidrop.json) |
 | Lofirunner | 332844 | [332844-lofirunner.json](./332844-lofirunner.json) |
 | Lofsöng | 399232 | [399232-lofsong.json](./399232-lofsong.json) |
