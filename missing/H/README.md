@@ -3499,11 +3499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hazard Hill Idle | 247602 | [247602-hazard-hill-idle.json](./247602-hazard-hill-idle.json) |
 | Hazard Horizon | 239455 | [239455-hazard-horizon.json](./239455-hazard-horizon.json) |
 | Hazard Level | 177007 | [177007-hazard-level.json](./177007-hazard-level.json) |
-| Hazard Levels: Myths & Legends Dragon DLC | 430118 | [430118-hazard-levels-myths-and-legends-dragon-dlc.json](./430118-hazard-levels-myths-and-legends-dragon-dlc.json) |
-| Hazard Levels: Myths & Legends Kelpie DLC | 430121 | [430121-hazard-levels-myths-and-legends-kelpie-dlc.json](./430121-hazard-levels-myths-and-legends-kelpie-dlc.json) |
-| Hazard Levels: Myths & Legends Kitsune DLC | 430122 | [430122-hazard-levels-myths-and-legends-kitsune-dlc.json](./430122-hazard-levels-myths-and-legends-kitsune-dlc.json) |
-| Hazard Levels: Myths & Legends Minotaur DLC | 430119 | [430119-hazard-levels-myths-and-legends-minotaur-dlc.json](./430119-hazard-levels-myths-and-legends-minotaur-dlc.json) |
-| Hazard Levels: Myths & Legends Unicorn DLC | 430120 | [430120-hazard-levels-myths-and-legends-unicorn-dlc.json](./430120-hazard-levels-myths-and-legends-unicorn-dlc.json) |
 | Hazard Ops | 138066 | [138066-hazard-ops.json](./138066-hazard-ops.json) |
 | Hazard Pay | 291764 | [291764-hazard-pay.json](./291764-hazard-pay.json) |
 | Hazard Prone | 414053 | [414053-hazard-prone.json](./414053-hazard-prone.json) |
@@ -4401,7 +4396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hebereke!: March! Red Army Girls' Brigade | 31234 | [31234-hebereke-march-red-army-girls-brigade.json](./31234-hebereke-march-red-army-girls-brigade.json) |
 | Hebereke's Popoitto | 65631 | [65631-heberekes-popoitto.json](./65631-heberekes-popoitto.json) |
 | Hebereke's Popoon | 42610 | [42610-heberekes-popoon.json](./42610-heberekes-popoon.json) |
-| Hebi Boueki | 430187 | [430187-hebi-boueki.json](./430187-hebi-boueki.json) |
 | Hebi Hebi | 177261 | [177261-hebi-hebi.json](./177261-hebi-hebi.json) |
 | Hebi no Inochi | 288873 | [288873-hebi-no-inochi.json](./288873-hebi-no-inochi.json) |
 | Hecate's Grove | 407706 | [407706-hecates-grove.json](./407706-hecates-grove.json) |
@@ -9966,7 +9960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoarding Simulator | 126367 | [126367-hoarding-simulator.json](./126367-hoarding-simulator.json) |
 | Hoarding Simulator 2.0 | 329443 | [329443-hoarding-simulator-2-0.json](./329443-hoarding-simulator-2-0.json) |
 | Hoards of Glory | 156688 | [156688-hoards-of-glory.json](./156688-hoards-of-glory.json) |
-| Hoarfrost Wires | 430044 | [430044-hoarfrost-wires.json](./430044-hoarfrost-wires.json) |
 | Hob | 14763 | [14763-hob.json](./14763-hob.json) |
 | Hob: The Definitive Edition | 116681 | [116681-hob-the-definitive-edition.json](./116681-hob-the-definitive-edition.json) |
 | Hobble | 192362 | [192362-hobble.json](./192362-hobble.json) |
