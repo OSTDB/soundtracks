@@ -5932,6 +5932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pew Paw | 121075 | [121075-pew-paw.json](./121075-pew-paw.json) |
 | Pew Pew Crew! | 265309 | [265309-pew-pew-crew.json](./265309-pew-pew-crew.json) |
 | Pew Pew Gaem 3 | 326260 | [326260-pew-pew-gaem-3.json](./326260-pew-pew-gaem-3.json) |
+| Pew Pew Island | 433880 | [433880-pew-pew-island.json](./433880-pew-pew-island.json) |
 | Pew Pew Land | 91171 | [91171-pew-pew-land.json](./91171-pew-pew-land.json) |
 | Pew Pew Magic Wizard Fighter | 422169 | [422169-pew-pew-magic-wizard-fighter.json](./422169-pew-pew-magic-wizard-fighter.json) |
 | Pew Pew Planet | 129479 | [129479-pew-pew-planet.json](./129479-pew-pew-planet.json) |
