@@ -9099,7 +9099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Da Vinci Cryptex 2 | 278725 | [278725-the-da-vinci-cryptex-2.json](./278725-the-da-vinci-cryptex-2.json) |
 | The Da Vinci Cryptex 3 | 280257 | [280257-the-da-vinci-cryptex-3.json](./280257-the-da-vinci-cryptex-3.json) |
 | The Da Vinci Cryptex 4 | 379173 | [379173-the-da-vinci-cryptex-4.json](./379173-the-da-vinci-cryptex-4.json) |
-| The Da Vinci Cryptex 5 | 430744 | [430744-the-da-vinci-cryptex-5.json](./430744-the-da-vinci-cryptex-5.json) |
 | The Dabloon Project | 279491 | [279491-the-dabloon-project.json](./279491-the-dabloon-project.json) |
 | The Daedalic Comedy Selection | 53723 | [53723-the-daedalic-comedy-selection.json](./53723-the-daedalic-comedy-selection.json) |
 | The Daedalus Encounter | 4237 | [4237-the-daedalus-encounter.json](./4237-the-daedalus-encounter.json) |
