@@ -138,7 +138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | (A)woken | 307298 | [307298-a-woken.json](./307298-a-woken.json) |
 | (Another) Shadow the Hedgehog in Sonic the Hedgehog | 203163 | [203163-another-shadow-the-hedgehog-in-sonic-the-hedgehog.json](./203163-another-shadow-the-hedgehog-in-sonic-the-hedgehog.json) |
 | (Dis)assemble | 192969 | [192969-dis-assemble.json](./192969-dis-assemble.json) |
-| (Don't) Hear | 430484 | [430484-dont-hear.json](./430484-dont-hear.json) |
 | (Don't) Open Your Eyes | 123188 | [123188-dont-open-your-eyes.json](./123188-dont-open-your-eyes.json) |
 | (heart) Sudoku | 86731 | [86731-heart-sudoku.json](./86731-heart-sudoku.json) |
 | (I see) Nothing | 275478 | [275478-i-see-nothing.json](./275478-i-see-nothing.json) |
@@ -1062,13 +1061,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Budapest | 408529 | [408529-101-cats-in-budapest.json](./408529-101-cats-in-budapest.json) |
 | 101 Cats in Cancun | 337516 | [337516-101-cats-in-cancun.json](./337516-101-cats-in-cancun.json) |
 | 101 Cats in Chennai | 365159 | [365159-101-cats-in-chennai.json](./365159-101-cats-in-chennai.json) |
-| 101 Cats in Copenhagen | 430554 | [430554-101-cats-in-copenhagen.json](./430554-101-cats-in-copenhagen.json) |
 | 101 Cats in Czech Republic | 426306 | [426306-101-cats-in-czech-republic.json](./426306-101-cats-in-czech-republic.json) |
 | 101 Cats in Denmark | 384119 | [384119-101-cats-in-denmark.json](./384119-101-cats-in-denmark.json) |
 | 101 Cats in Dubai | 287057 | [287057-101-cats-in-dubai.json](./287057-101-cats-in-dubai.json) |
 | 101 Cats in Dublin | 397637 | [397637-101-cats-in-dublin.json](./397637-101-cats-in-dublin.json) |
 | 101 Cats in Florence | 397636 | [397636-101-cats-in-florence.json](./397636-101-cats-in-florence.json) |
-| 101 Cats in Frankfurt | 430553 | [430553-101-cats-in-frankfurt.json](./430553-101-cats-in-frankfurt.json) |
 | 101 Cats in Greece | 350323 | [350323-101-cats-in-greece.json](./350323-101-cats-in-greece.json) |
 | 101 Cats in Hanoi | 400875 | [400875-101-cats-in-hanoi.json](./400875-101-cats-in-hanoi.json) |
 | 101 Cats in Hong Kong | 350327 | [350327-101-cats-in-hong-kong.json](./350327-101-cats-in-hong-kong.json) |
@@ -1102,7 +1099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Rio de Janeiro | 397634 | [397634-101-cats-in-rio-de-janeiro.json](./397634-101-cats-in-rio-de-janeiro.json) |
 | 101 Cats in Rome | 326080 | [326080-101-cats-in-rome.json](./326080-101-cats-in-rome.json) |
 | 101 Cats in Saint Petersburg | 397635 | [397635-101-cats-in-saint-petersburg.json](./397635-101-cats-in-saint-petersburg.json) |
-| 101 Cats in San Francisco | 430555 | [430555-101-cats-in-san-francisco.json](./430555-101-cats-in-san-francisco.json) |
 | 101 Cats in Seoul | 374826 | [374826-101-cats-in-seoul.json](./374826-101-cats-in-seoul.json) |
 | 101 Cats in Shanghai | 312388 | [312388-101-cats-in-shanghai.json](./312388-101-cats-in-shanghai.json) |
 | 101 Cats in Shenzhen | 337515 | [337515-101-cats-in-shenzhen.json](./337515-101-cats-in-shenzhen.json) |
@@ -1115,7 +1111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Vancouver | 386749 | [386749-101-cats-in-vancouver.json](./386749-101-cats-in-vancouver.json) |
 | 101 Cats in Venice | 350322 | [350322-101-cats-in-venice.json](./350322-101-cats-in-venice.json) |
 | 101 Cats in Vienna | 337611 | [337611-101-cats-in-vienna.json](./337611-101-cats-in-vienna.json) |
-| 101 Cats in Washington | 430602 | [430602-101-cats-in-washington.json](./430602-101-cats-in-washington.json) |
 | 101 Cats: Lisbon | 421163 | [421163-101-cats-lisbon.json](./421163-101-cats-lisbon.json) |
 | 101 Cats: Melbourne | 420765 | [420765-101-cats-melbourne.json](./420765-101-cats-melbourne.json) |
 | 101 Cute Dogs: Find & Paint | 316961 | [316961-101-cute-dogs-find-and-paint.json](./316961-101-cute-dogs-find-and-paint.json) |
@@ -1186,7 +1181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1024^3 | 309261 | [309261-1024-3.json](./309261-1024-3.json) |
 | 103 | 108413 | [108413-103.json](./108413-103.json) |
 | 1066 | 101720 | [101720-1066.json](./101720-1066.json) |
-| 1066 With Knobs On | 430548 | [430548-1066-with-knobs-on.json](./430548-1066-with-knobs-on.json) |
 | 108 Silly Ways to Die | 326083 | [326083-108-silly-ways-to-die.json](./326083-108-silly-ways-to-die.json) |
 | 1080 Snowboarding 2 | 176039 | [176039-1080-snowboarding-2.json](./176039-1080-snowboarding-2.json) |
 | 1080° Avalanche | 3774 | [3774-1080-avalanche.json](./3774-1080-avalanche.json) |
