@@ -5206,6 +5206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catena | 342033 | [342033-catena.json](./342033-catena.json) |
 | Cater Co. | 393993 | [393993-cater-co.json](./393993-cater-co.json) |
 | Cateran | 96767 | [96767-cateran.json](./96767-cateran.json) |
+| Catering Nightmare: Tip Tycoon | 434142 | [434142-catering-nightmare-tip-tycoon.json](./434142-catering-nightmare-tip-tycoon.json) |
 | Caterpiggle | 108885 | [108885-caterpiggle.json](./108885-caterpiggle.json) |
 | Caterpilla | 83266 | [83266-caterpilla.json](./83266-caterpilla.json) |
 | Caterpillar | 201514 | [201514-caterpillar.json](./201514-caterpillar.json) |
@@ -16202,6 +16203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Content Warning | 294661 | [294661-content-warning.json](./294661-content-warning.json) |
 | Content Warning: Scary Filming | 337073 | [337073-content-warning-scary-filming.json](./337073-content-warning-scary-filming.json) |
 | Contestant 345 | 351077 | [351077-contestant-345.json](./351077-contestant-345.json) |
+| Contested Soil | 434183 | [434183-contested-soil.json](./434183-contested-soil.json) |
 | Contested Space | 403105 | [403105-contested-space.json](./403105-contested-space.json) |
 | Context | 126225 | [126225-context.json](./126225-context.json) |
 | Context Catacombs | 347501 | [347501-context-catacombs.json](./347501-context-catacombs.json) |
@@ -18109,6 +18111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Courting Death | 318791 | [318791-courting-death.json](./318791-courting-death.json) |
 | Courtroom Chaos: Starring Arnold Schwarzenegger | 410347 | [410347-courtroom-chaos-starring-arnold-schwarzenegger.json](./410347-courtroom-chaos-starring-arnold-schwarzenegger.json) |
 | Courtroom Chaos: Starring Snoop Dogg | 371262 | [371262-courtroom-chaos-starring-snoop-dogg.json](./371262-courtroom-chaos-starring-snoop-dogg.json) |
+| Courtyard | 434141 | [434141-courtyard.json](./434141-courtyard.json) |
 | Courtyard Broomball | 98311 | [98311-courtyard-broomball.json](./98311-courtyard-broomball.json) |
 | Cousbians: Are They Cousins or Lesbians? | 182908 | [182908-cousbians-are-they-cousins-or-lesbians.json](./182908-cousbians-are-they-cousins-or-lesbians.json) |
 | Cov Shooter | 230244 | [230244-cov-shooter.json](./230244-cov-shooter.json) |
@@ -20487,6 +20490,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Croket! Great Jikuu no Boukensha | 49548 | [49548-croket-great-jikuu-no-boukensha.json](./49548-croket-great-jikuu-no-boukensha.json) |
 | Croket! Kindan no Kinka Box | 248202 | [248202-croket-kindan-no-kinka-box.json](./248202-croket-kindan-no-kinka-box.json) |
 | Croket! Yume no Banker Survival! | 49552 | [49552-croket-yume-no-banker-survival.json](./49552-croket-yume-no-banker-survival.json) |
+| Crokinole | 434155 | [434155-crokinole.json](./434155-crokinole.json) |
 | Crollors Game Pack | 85559 | [85559-crollors-game-pack.json](./85559-crollors-game-pack.json) |
 | Crom: Journey of Conquest | 173217 | [173217-crom-journey-of-conquest.json](./173217-crom-journey-of-conquest.json) |
 | Crome: Before Purgatory | 112764 | [112764-crome-before-purgatory.json](./112764-crome-before-purgatory.json) |
@@ -20805,6 +20809,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crossout: Valentine's day pack | 226836 | [226836-crossout-valentines-day-pack.json](./226836-crossout-valentines-day-pack.json) |
 | Crossout: Wasteland Warrior Pack | 226837 | [226837-crossout-wasteland-warrior-pack.json](./226837-crossout-wasteland-warrior-pack.json) |
 | Crossout: Wholesale Recall Pack | 226838 | [226838-crossout-wholesale-recall-pack.json](./226838-crossout-wholesale-recall-pack.json) |
+| Crossover | 434111 | [434111-crossover.json](./434111-crossover.json) |
 | Crossover Clover | 365798 | [365798-crossover-clover.json](./365798-crossover-clover.json) |
 | Crossover Collab | 379890 | [379890-crossover-collab.json](./379890-crossover-collab.json) |
 | CrossOver: Roll For Initiative | 202861 | [202861-crossover-roll-for-initiative.json](./202861-crossover-roll-for-initiative.json) |
