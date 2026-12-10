@@ -72,7 +72,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | P.T.O.: Pacific Theater of Operations | 71695 | [71695-p-t-o-pacific-theater-of-operations.json](./71695-p-t-o-pacific-theater-of-operations.json) |
 | P.T.O.: Pacific Theater of Operations IV | 70232 | [70232-p-t-o-pacific-theater-of-operations-iv.json](./70232-p-t-o-pacific-theater-of-operations-iv.json) |
 | P.U.G.S. Agents | 117914 | [117914-p-u-g-s-agents.json](./117914-p-u-g-s-agents.json) |
-| P.U.P | 430739 | [430739-p-u-p.json](./430739-p-u-p.json) |
 | P.U.R.G.A.T.O.R.Y | 173971 | [173971-p-u-r-g-a-t-o-r-y.json](./173971-p-u-r-g-a-t-o-r-y.json) |
 | P.W. Project Witch | 327156 | [327156-p-w-project-witch.json](./327156-p-w-project-witch.json) |
 | P'radikus Conflict | 73467 | [73467-pradikus-conflict.json](./73467-pradikus-conflict.json) |
