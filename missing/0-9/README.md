@@ -338,6 +338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 0x0 Minimalist | 186946 | [186946-0x0-minimalist.json](./186946-0x0-minimalist.json) |
 | 0x10c | 1898 | [1898-0x10c.json](./1898-0x10c.json) |
 | 0X13 | 375995 | [375995-0x13.json](./375995-0x13.json) |
+| 0xe25f: Contents May Escape | 434389 | [434389-0xe25f-contents-may-escape.json](./434389-0xe25f-contents-may-escape.json) |
 | 0xFF | 242303 | [242303-0xff.json](./242303-0xff.json) |
 | 1 1/2 Ritter: Auf der Suche nach der hinreissenden Herzelinde | 81579 | [81579-1-1-2-ritter-auf-der-suche-nach-der-hinreissenden-herzelinde.json](./81579-1-1-2-ritter-auf-der-suche-nach-der-hinreissenden-herzelinde.json) |
 | 1 4 the $ | 301397 | [301397-1-4-the.json](./301397-1-4-the.json) |
