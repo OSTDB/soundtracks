@@ -622,7 +622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Packs World | 98827 | [98827-packs-world.json](./98827-packs-world.json) |
 | Packs World 2 | 98826 | [98826-packs-world-2.json](./98826-packs-world-2.json) |
 | Packs World 3D | 16589 | [16589-packs-world-3d.json](./16589-packs-world-3d.json) |
-| Packsmith | 430099 | [430099-packsmith.json](./430099-packsmith.json) |
 | Packy & Marlon | 42475 | [42475-packy-and-marlon.json](./42475-packy-and-marlon.json) |
 | PacMac Deluxe | 146224 | [146224-pacmac-deluxe.json](./146224-pacmac-deluxe.json) |
 | Pacmaga | 214249 | [214249-pacmaga.json](./214249-pacmaga.json) |
@@ -5511,7 +5510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perspective | 80820 | [80820-perspective.json](./80820-perspective.json) |
 | Perspective Classic | 50318 | [50318-perspective-classic.json](./50318-perspective-classic.json) |
 | Perspective Remastered | 418395 | [418395-perspective-remastered.json](./418395-perspective-remastered.json) |
-| Perspective! | 430075 | [430075-perspective.json](./430075-perspective.json) |
 | Perspectives: Aleppo-Helsinki | 75160 | [75160-perspectives-aleppo-helsinki.json](./75160-perspectives-aleppo-helsinki.json) |
 | Perspectives: Paradise | 115007 | [115007-perspectives-paradise.json](./115007-perspectives-paradise.json) |
 | Perspecto | 101276 | [101276-perspecto.json](./101276-perspecto.json) |
@@ -8585,12 +8583,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pipe Puzzle | 68929 | [68929-pipe-puzzle.json](./68929-pipe-puzzle.json) |
 | Pipe Race | 247326 | [247326-pipe-race.json](./247326-pipe-race.json) |
 | Pipe Skull | 185127 | [185127-pipe-skull.json](./185127-pipe-skull.json) |
-| Pipedog | 430027 | [430027-pipedog.json](./430027-pipedog.json) |
 | Pipedreamz | 396705 | [396705-pipedreamz.json](./396705-pipedreamz.json) |
 | Pipejob | 30771 | [30771-pipejob.json](./30771-pipejob.json) |
 | PipeLand | 200277 | [200277-pipeland.json](./200277-pipeland.json) |
 | PipeLand Roll HD | 108860 | [108860-pipeland-roll-hd.json](./108860-pipeland-roll-hd.json) |
-| Pipeline | 430039 | [430039-pipeline.json](./430039-pipeline.json) |
 | Pipeline | 94817 | [94817-pipeline.json](./94817-pipeline.json) |
 | Pipeline Crawl | 341988 | [341988-pipeline-crawl.json](./341988-pipeline-crawl.json) |
 | Pipeline of Emperor Yu | 129424 | [129424-pipeline-of-emperor-yu.json](./129424-pipeline-of-emperor-yu.json) |
@@ -12176,7 +12172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pogo Bunny | 209287 | [209287-pogo-bunny.json](./209287-pogo-bunny.json) |
 | Pogo Chick | 240876 | [240876-pogo-chick.json](./240876-pogo-chick.json) |
 | Pogo Daily Sudoku | 354988 | [354988-pogo-daily-sudoku.json](./354988-pogo-daily-sudoku.json) |
-| Pogo Egg | 430167 | [430167-pogo-egg.json](./430167-pogo-egg.json) |
 | Pogo Epoch: Impossible 99% | 329177 | [329177-pogo-epoch-impossible-99.json](./329177-pogo-epoch-impossible-99.json) |
 | Pogo Girlfriend | 238133 | [238133-pogo-girlfriend.json](./238133-pogo-girlfriend.json) |
 | Pogo Joe | 23937 | [23937-pogo-joe.json](./23937-pogo-joe.json) |
@@ -12935,7 +12930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Legends: Arceus | 144054 | [144054-pokemon-legends-arceus.json](./144054-pokemon-legends-arceus.json) |
 | Pokémon Legends: Arceus - Daybreak | 221843 | [221843-pokemon-legends-arceus-daybreak.json](./221843-pokemon-legends-arceus-daybreak.json) |
 | Pokémon Legends: Z-A - Mega Dimension | 366894 | [366894-pokemon-legends-z-a-mega-dimension.json](./366894-pokemon-legends-z-a-mega-dimension.json) |
-| Pokémon Legends: Z-A - Nintendo Switch 2 Edition + Mega Dimension | 430023 | [430023-pokemon-legends-z-a-nintendo-switch-2-edition-mega-dimension.json](./430023-pokemon-legends-z-a-nintendo-switch-2-edition-mega-dimension.json) |
 | Pokémon Let's Go: Peerless Pikachu & Exquisite Eevee Plus | 410408 | [410408-pokemon-lets-go-peerless-pikachu-and-exquisite-eevee-plus.json](./410408-pokemon-lets-go-peerless-pikachu-and-exquisite-eevee-plus.json) |
 | Pokémon Light Platinum | 129821 | [129821-pokemon-light-platinum.json](./129821-pokemon-light-platinum.json) |
 | Pokemon Lightning Yellow | 365745 | [365745-pokemon-lightning-yellow.json](./365745-pokemon-lightning-yellow.json) |
@@ -13378,7 +13372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon: Golden Emerald | 298034 | [298034-pokemon-golden-emerald.json](./298034-pokemon-golden-emerald.json) |
 | Pokémon: Greg Version | 191277 | [191277-pokemon-greg-version.json](./191277-pokemon-greg-version.json) |
 | Pokémon: H Edition | 405761 | [405761-pokemon-h-edition.json](./405761-pokemon-h-edition.json) |
-| Pokémon: Hardcore Nuzlocke | 430035 | [430035-pokemon-hardcore-nuzlocke.json](./430035-pokemon-hardcore-nuzlocke.json) |
 | Pokémon: Harmonic Peace | 335148 | [335148-pokemon-harmonic-peace.json](./335148-pokemon-harmonic-peace.json) |
 | Pokémon: Hollow Woods | 397428 | [397428-pokemon-hollow-woods.json](./397428-pokemon-hollow-woods.json) |
 | Pokémon: Legends of Sinnoh | 319543 | [319543-pokemon-legends-of-sinnoh.json](./319543-pokemon-legends-of-sinnoh.json) |
@@ -13395,7 +13388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon: Masters Arena | 64033 | [64033-pokemon-masters-arena.json](./64033-pokemon-masters-arena.json) |
 | Pokémon: Maxie's Island | 342679 | [342679-pokemon-maxies-island.json](./342679-pokemon-maxies-island.json) |
 | Pokémon: National History Museum | 340212 | [340212-pokemon-national-history-museum.json](./340212-pokemon-national-history-museum.json) |
-| Pokémon: No Center Challenge | 430042 | [430042-pokemon-no-center-challenge.json](./430042-pokemon-no-center-challenge.json) |
 | Pokémon: Professor Oak Challenge | 338849 | [338849-pokemon-professor-oak-challenge.json](./338849-pokemon-professor-oak-challenge.json) |
 | Pokémon: Salt & Shadow | 329514 | [329514-pokemon-salt-and-shadow.json](./329514-pokemon-salt-and-shadow.json) |
 | Pokémon: Super Cool Spot Version | 429412 | [429412-pokemon-super-cool-spot-version.json](./429412-pokemon-super-cool-spot-version.json) |
@@ -18205,7 +18197,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project H.A.Z.A.R.D | 216218 | [216218-project-h-a-z-a-r-d.json](./216218-project-h-a-z-a-r-d.json) |
 | Project Hacker | 72954 | [72954-project-hacker.json](./72954-project-hacker.json) |
 | Project Hacker: Kakusei | 139127 | [139127-project-hacker-kakusei.json](./139127-project-hacker-kakusei.json) |
-| Project Hail Mary: Journey Among the Stars | 430193 | [430193-project-hail-mary-journey-among-the-stars.json](./430193-project-hail-mary-journey-among-the-stars.json) |
 | Project Hailstorm | 331144 | [331144-project-hailstorm.json](./331144-project-hailstorm.json) |
 | Project Hangman | 371488 | [371488-project-hangman.json](./371488-project-hangman.json) |
 | Project Hardline | 253366 | [253366-project-hardline.json](./253366-project-hardline.json) |
@@ -19826,7 +19817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pull'em All! | 208964 | [208964-pullem-all.json](./208964-pullem-all.json) |
 | Pullback Racers | 351592 | [351592-pullback-racers.json](./351592-pullback-racers.json) |
 | Pulleralarm | 93118 | [93118-pulleralarm.json](./93118-pulleralarm.json) |
-| Pullfinity | 430177 | [430177-pullfinity.json](./430177-pullfinity.json) |
 | Pullfrog | 152277 | [152277-pullfrog.json](./152277-pullfrog.json) |
 | Pullfrog: Deluxe | 272468 | [272468-pullfrog-deluxe.json](./272468-pullfrog-deluxe.json) |
 | Pulling No Punches | 167512 | [167512-pulling-no-punches.json](./167512-pulling-no-punches.json) |
