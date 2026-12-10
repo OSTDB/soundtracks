@@ -1757,7 +1757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 | 178139 | [178139-2.json](./178139-2.json) |
 | 2 3 4 Player Games | 125921 | [125921-2-3-4-player-games.json](./125921-2-3-4-player-games.json) |
 | 2 American | 306755 | [306755-2-american.json](./306755-2-american.json) |
-| 2 birds 1 stone | 430287 | [430287-2-birds-1-stone.json](./430287-2-birds-1-stone.json) |
 | 2 Bit Operative | 197119 | [197119-2-bit-operative.json](./197119-2-bit-operative.json) |
 | 2 Bows 1 Arrow | 358075 | [358075-2-bows-1-arrow.json](./358075-2-bows-1-arrow.json) |
 | 2 Cars | 397280 | [397280-2-cars.json](./397280-2-cars.json) |
@@ -1871,7 +1870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 Synchro Hedgehogs | 167831 | [167831-2-synchro-hedgehogs.json](./167831-2-synchro-hedgehogs.json) |
 | 2 Tasty | 143382 | [143382-2-tasty.json](./143382-2-tasty.json) |
 | 2 Tasty Too: l'Amour à Paris | 143384 | [143384-2-tasty-too-lamour-a-paris.json](./143384-2-tasty-too-lamour-a-paris.json) |
-| 2 the Moon | 430357 | [430357-2-the-moon.json](./430357-2-the-moon.json) |
 | 2 Times Circles | 149575 | [149575-2-times-circles.json](./149575-2-times-circles.json) |
 | 2 Volt | 246918 | [246918-2-volt.json](./246918-2-volt.json) |
 | 2-3-5-7 | 186187 | [186187-2-3-5-7.json](./186187-2-3-5-7.json) |
@@ -3786,7 +3784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 77 Oleander Avenue Ghost House Investigation | 205674 | [205674-77-oleander-avenue-ghost-house-investigation.json](./205674-77-oleander-avenue-ghost-house-investigation.json) |
 | 77: Beyond the Milky Way | 58053 | [58053-77-beyond-the-milky-way.json](./58053-77-beyond-the-milky-way.json) |
 | 771 | 416809 | [416809-771.json](./416809-771.json) |
-| 771: Smile and Work | 430267 | [430267-771-smile-and-work.json](./430267-771-smile-and-work.json) |
 | 774 Deaths | 214862 | [214862-774-deaths.json](./214862-774-deaths.json) |
 | 7743 | 412624 | [412624-7743.json](./412624-7743.json) |
 | 777 HERO: The One Who Defies Time | 429936 | [429936-777-hero-the-one-who-defies-time.json](./429936-777-hero-the-one-who-defies-time.json) |
