@@ -1718,6 +1718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Hero | 367312 | [367312-idle-hero.json](./367312-idle-hero.json) |
 | Idle Hero Defense | 101713 | [101713-idle-hero-defense.json](./101713-idle-hero-defense.json) |
 | Idle Hero Defense - Fantasy Defense | 109224 | [109224-idle-hero-defense-fantasy-defense.json](./109224-idle-hero-defense-fantasy-defense.json) |
+| Idle Hero Drummer | 434415 | [434415-idle-hero-drummer.json](./434415-idle-hero-drummer.json) |
 | Idle Hero TD | 296314 | [296314-idle-hero-td.json](./296314-idle-hero-td.json) |
 | Idle Hero World | 127210 | [127210-idle-hero-world.json](./127210-idle-hero-world.json) |
 | Idle Heroes | 56380 | [56380-idle-heroes.json](./56380-idle-heroes.json) |
@@ -6672,6 +6673,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Chef II | 64454 | [64454-iron-chef-ii.json](./64454-iron-chef-ii.json) |
 | Iron Clash | 208176 | [208176-iron-clash.json](./208176-iron-clash.json) |
 | Iron Colony | 381082 | [381082-iron-colony.json](./381082-iron-colony.json) |
+| Iron Command | 434413 | [434413-iron-command.json](./434413-iron-command.json) |
 | Iron Commando | 34040 | [34040-iron-commando.json](./34040-iron-commando.json) |
 | Iron Commando Pro | 343561 | [343561-iron-commando-pro.json](./343561-iron-commando-pro.json) |
 | Iron Conflict | 140777 | [140777-iron-conflict.json](./140777-iron-conflict.json) |
