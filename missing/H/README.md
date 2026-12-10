@@ -6817,6 +6817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Forces | 19141 | [19141-hero-forces.json](./19141-hero-forces.json) |
 | Hero Generations | 17301 | [17301-hero-generations.json](./17301-hero-generations.json) |
 | Hero Go | 100480 | [100480-hero-go.json](./100480-hero-go.json) |
+| Hero GP | 434128 | [434128-hero-gp.json](./434128-hero-gp.json) |
 | Hero Great Wars | 252131 | [252131-hero-great-wars.json](./252131-hero-great-wars.json) |
 | Hero Guider | 316030 | [316030-hero-guider.json](./316030-hero-guider.json) |
 | Hero Hawk | 195042 | [195042-hero-hawk.json](./195042-hero-hawk.json) |
@@ -10180,6 +10181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold The Noise | 292286 | [292286-hold-the-noise.json](./292286-hold-the-noise.json) |
 | Hold the Plates | 170073 | [170073-hold-the-plates.json](./170073-hold-the-plates.json) |
 | Hold the Rope | 397416 | [397416-hold-the-rope.json](./397416-hold-the-rope.json) |
+| Hold the Wire: First Watch | 434177 | [434177-hold-the-wire-first-watch.json](./434177-hold-the-wire-first-watch.json) |
 | Hold Up | 385504 | [385504-hold-up.json](./385504-hold-up.json) |
 | Hold Your Breadth DX | 374640 | [374640-hold-your-breadth-dx.json](./374640-hold-your-breadth-dx.json) |
 | Hold Your Breath | 421078 | [421078-hold-your-breath.json](./421078-hold-your-breath.json) |
@@ -11587,6 +11589,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horace Hagfish | 272975 | [272975-horace-hagfish.json](./272975-horace-hagfish.json) |
 | Horace to the Rescue | 242035 | [242035-horace-to-the-rescue.json](./242035-horace-to-the-rescue.json) |
 | Horace: First Trip | 123724 | [123724-horace-first-trip.json](./123724-horace-first-trip.json) |
+| Horae | 434169 | [434169-horae.json](./434169-horae.json) |
 | Horas Extra Terrestres | 298989 | [298989-horas-extra-terrestres.json](./298989-horas-extra-terrestres.json) |
 | Horatama | 157159 | [157159-horatama.json](./157159-horatama.json) |
 | Horatio Goes Snowboarding | 150465 | [150465-horatio-goes-snowboarding.json](./150465-horatio-goes-snowboarding.json) |
