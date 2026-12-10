@@ -750,6 +750,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sailor Fuku to Femme Fatale | 293941 | [293941-sailor-fuku-to-femme-fatale.json](./293941-sailor-fuku-to-femme-fatale.json) |
 | Sailor Jump | 120108 | [120108-sailor-jump.json](./120108-sailor-jump.json) |
 | Sailor Moon | 38280 | [38280-sailor-moon.json](./38280-sailor-moon.json) |
+| Sailor Moon Dating Simulator 3 | 433869 | [433869-sailor-moon-dating-simulator-3.json](./433869-sailor-moon-dating-simulator-3.json) |
+| Sailor Moon Dating Simulator 4 | 433866 | [433866-sailor-moon-dating-simulator-4.json](./433866-sailor-moon-dating-simulator-4.json) |
 | Sailor Moon Dating Simulator: Sailor Saturn | 434046 | [434046-sailor-moon-dating-simulator-sailor-saturn.json](./434046-sailor-moon-dating-simulator-sailor-saturn.json) |
 | Sailor Moon Drops | 59755 | [59755-sailor-moon-drops.json](./59755-sailor-moon-drops.json) |
 | Sailor Moon Fighter S | 140404 | [140404-sailor-moon-fighter-s.json](./140404-sailor-moon-fighter-s.json) |
@@ -4847,6 +4849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seabun | 424542 | [424542-seabun.json](./424542-seabun.json) |
 | Seaburn | 301801 | [301801-seaburn.json](./301801-seaburn.json) |
 | SeaColony | 415067 | [415067-seacolony.json](./415067-seacolony.json) |
+| Seacorp 02.06.2002 | 433848 | [433848-seacorp-02-06-2002.json](./433848-seacorp-02-06-2002.json) |
 | Seacorp Technologies | 108903 | [108903-seacorp-technologies.json](./108903-seacorp-technologies.json) |
 | SeaCret 1 | 352464 | [352464-seacret-1.json](./352464-seacret-1.json) |
 | Seacurity Breach | 109309 | [109309-seacurity-breach.json](./109309-seacurity-breach.json) |
@@ -5046,6 +5049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Season Match 4 | 79145 | [79145-season-match-4.json](./79145-season-match-4.json) |
 | Season Match Bundle | 292925 | [292925-season-match-bundle.json](./292925-season-match-bundle.json) |
 | Season Match HD 1+2 | 194512 | [194512-season-match-hd-1-2.json](./194512-season-match-hd-1-2.json) |
+| Season of Depression Disorder | 433888 | [433888-season-of-depression-disorder.json](./433888-season-of-depression-disorder.json) |
 | Season of Mystery: The Cherry Blossom Murders | 9326 | [9326-season-of-mystery-the-cherry-blossom-murders.json](./9326-season-of-mystery-the-cherry-blossom-murders.json) |
 | Season of the Sakura | 72277 | [72277-season-of-the-sakura.json](./72277-season-of-the-sakura.json) |
 | Season Ticket Baseball | 206642 | [206642-season-ticket-baseball.json](./206642-season-ticket-baseball.json) |
@@ -15503,6 +15507,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sleepless | 285833 | [285833-sleepless.json](./285833-sleepless.json) |
 | Sleepless Cinderella: Party | 298884 | [298884-sleepless-cinderella-party.json](./298884-sleepless-cinderella-party.json) |
 | Sleepless in the Sapphire City | 299864 | [299864-sleepless-in-the-sapphire-city.json](./299864-sleepless-in-the-sapphire-city.json) |
+| Sleepless Kevin | 433854 | [433854-sleepless-kevin.json](./433854-sleepless-kevin.json) |
 | Sleepless Night | 172485 | [172485-sleepless-night.json](./172485-sleepless-night.json) |
 | Sleepless Night | 267252 | [267252-sleepless-night.json](./267252-sleepless-night.json) |
 | Sleepless Night 2: Ladies' Night(mare) | 262020 | [262020-sleepless-night-2-ladies-night-mare.json](./262020-sleepless-night-2-ladies-night-mare.json) |
@@ -40679,6 +40684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweets Swap Classic | 175821 | [175821-sweets-swap-classic.json](./175821-sweets-swap-classic.json) |
 | Sweets' Devil | 398596 | [398596-sweets-devil.json](./398596-sweets-devil.json) |
 | Sweetsdigger | 297705 | [297705-sweetsdigger.json](./297705-sweetsdigger.json) |
+| Sweetstakes Spooks | 433867 | [433867-sweetstakes-spooks.json](./433867-sweetstakes-spooks.json) |
 | SweetXheart | 183286 | [183286-sweetxheart.json](./183286-sweetxheart.json) |
 | Sweety Girls | 258828 | [258828-sweety-girls.json](./258828-sweety-girls.json) |
 | Sweety Kitty | 219560 | [219560-sweety-kitty.json](./219560-sweety-kitty.json) |
