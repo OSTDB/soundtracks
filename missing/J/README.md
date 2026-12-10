@@ -1788,6 +1788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JFK Reloaded | 71814 | [71814-jfk-reloaded.json](./71814-jfk-reloaded.json) |
 | Jgsw | 148666 | [148666-jgsw.json](./148666-jgsw.json) |
 | JGTC: All-Japan Grand Touring Car Championship | 381781 | [381781-jgtc-all-japan-grand-touring-car-championship.json](./381781-jgtc-all-japan-grand-touring-car-championship.json) |
+| Jī Liàn: Fùyǔ de Qiànpiàn | 434168 | [434168-ji-lian-fuyu-de-qianpian.json](./434168-ji-lian-fuyu-de-qianpian.json) |
 | Ji Tan Nohua | 121648 | [121648-ji-tan-nohua.json](./121648-ji-tan-nohua.json) |
 | Jí Xiàn Zhēn Tàn | 368143 | [368143-ji-xian-zhen-tan.json](./368143-ji-xian-zhen-tan.json) |
 | Jī Yì | 129338 | [129338-ji-yi.json](./129338-ji-yi.json) |
@@ -3580,6 +3581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumbled Manifesto | 176252 | [176252-jumbled-manifesto.json](./176252-jumbled-manifesto.json) |
 | Jumblem | 335159 | [335159-jumblem.json](./335159-jumblem.json) |
 | Jumbline 2+ for iPad | 95657 | [95657-jumbline-2-for-ipad.json](./95657-jumbline-2-for-ipad.json) |
+| Jumbling Raccoons | 434158 | [434158-jumbling-raccoons.json](./434158-jumbling-raccoons.json) |
 | Jumbly | 14138 | [14138-jumbly.json](./14138-jumbly.json) |
 | Jumbo Airport Story | 219930 | [219930-jumbo-airport-story.json](./219930-jumbo-airport-story.json) |
 | Jumbo Egg Hunt (Fun Easter Egg Hunting Adventure) | 91051 | [91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json](./91051-jumbo-egg-hunt-fun-easter-egg-hunting-adventure.json) |
@@ -4152,6 +4154,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JungleShoot | 101251 | [101251-jungleshoot.json](./101251-jungleshoot.json) |
 | Jungo | 257391 | [257391-jungo.json](./257391-jungo.json) |
 | Junior Arithmancer | 138149 | [138149-junior-arithmancer.json](./138149-junior-arithmancer.json) |
+| Junior Birder Adventure | 434166 | [434166-junior-birder-adventure.json](./434166-junior-birder-adventure.json) |
 | Junior Board Games | 131127 | [131127-junior-board-games.json](./131127-junior-board-games.json) |
 | Junior Brain Trainer | 23270 | [23270-junior-brain-trainer.json](./23270-junior-brain-trainer.json) |
 | Junior Brain Trainer 2 | 210004 | [210004-junior-brain-trainer-2.json](./210004-junior-brain-trainer-2.json) |
