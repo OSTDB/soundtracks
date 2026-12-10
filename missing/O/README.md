@@ -4983,7 +4983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osananajimi no Onee-chan wa Senzoku Maid!: Natsuyasumi Dousei Seikatsu | 280643 | [280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json](./280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json) |
 | Osananajimi Ojou-sama to H de Himitsu na Dousei Seikatsu | 396903 | [396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json](./396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json) |
 | Osananajimi to Amaaku Ecchi ni Sugosu Houhou | 415675 | [415675-osananajimi-to-amaaku-ecchi-ni-sugosu-houhou.json](./415675-osananajimi-to-amaaku-ecchi-ni-sugosu-houhou.json) |
-| Osaria | 430067 | [430067-osaria.json](./430067-osaria.json) |
 | Osawari Hockey Enko-chan | 235769 | [235769-osawari-hockey-enko-chan.json](./235769-osawari-hockey-enko-chan.json) |
 | Osawari Tantei Ozawa Rina: Nameko Rhythm | 56934 | [56934-osawari-tantei-ozawa-rina-nameko-rhythm.json](./56934-osawari-tantei-ozawa-rina-nameko-rhythm.json) |
 | Osawari Tantei: Nameko Daihanshoku | 56935 | [56935-osawari-tantei-nameko-daihanshoku.json](./56935-osawari-tantei-nameko-daihanshoku.json) |
@@ -6318,7 +6317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overcast - Walden and the Werewolf | 17228 | [17228-overcast-walden-and-the-werewolf.json](./17228-overcast-walden-and-the-werewolf.json) |
 | Overcast and Light Rain | 185011 | [185011-overcast-and-light-rain.json](./185011-overcast-and-light-rain.json) |
 | Overcat | 373530 | [373530-overcat.json](./373530-overcat.json) |
-| Overcharge | 430140 | [430140-overcharge.json](./430140-overcharge.json) |
 | Overcharged | 382727 | [382727-overcharged.json](./382727-overcharged.json) |
 | Overchunked | 96416 | [96416-overchunked.json](./96416-overchunked.json) |
 | Overclocked | 71312 | [71312-overclocked.json](./71312-overclocked.json) |
