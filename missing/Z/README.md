@@ -1081,6 +1081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Gunner | 10447 | [10447-zero-gunner.json](./10447-zero-gunner.json) |
 | Zero Gunner 2 | 21014 | [21014-zero-gunner-2.json](./21014-zero-gunner-2.json) |
 | Zero Hero | 287678 | [287678-zero-hero.json](./287678-zero-hero.json) |
+| Zero Hope | 434145 | [434145-zero-hope.json](./434145-zero-hope.json) |
 | Zero Hour | 151730 | [151730-zero-hour.json](./151730-zero-hour.json) |
 | Zero Hour | 39344 | [39344-zero-hour.json](./39344-zero-hour.json) |
 | Zero Hour Reforged | 421840 | [421840-zero-hour-reforged.json](./421840-zero-hour-reforged.json) |
@@ -1314,6 +1315,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zhēngtiān Fēngwǔ Zhuán | 84225 | [84225-zhengtian-fengwu-zhuan.json](./84225-zhengtian-fengwu-zhuan.json) |
 | Zhèngzōng Taiwan Shíliù Zhāng Mahjong | 149591 | [149591-zhengzong-taiwan-shiliu-zhang-mahjong.json](./149591-zhengzong-taiwan-shiliu-zhang-mahjong.json) |
 | Zhēnjiǎ Hóuwáng | 321436 | [321436-zhenjia-houwang.json](./321436-zhenjia-houwang.json) |
+| Zhēnkōng Zhànjī | 434162 | [434162-zhenkong-zhanji.json](./434162-zhenkong-zhanji.json) |
 | Zhēnlóng Zhǔzǎi | 128301 | [128301-zhenlong-zhuzai.json](./128301-zhenlong-zhuzai.json) |
 | Zheros | 34209 | [34209-zheros.json](./34209-zheros.json) |
 | Zheros: The forgotten land | 174158 | [174158-zheros-the-forgotten-land.json](./174158-zheros-the-forgotten-land.json) |
@@ -1351,6 +1353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zhuan Zhu Assassinating King Liao | 391409 | [391409-zhuan-zhu-assassinating-king-liao.json](./391409-zhuan-zhu-assassinating-king-liao.json) |
 | Zhuishu | 330653 | [330653-zhuishu.json](./330653-zhuishu.json) |
 | Zhulik.exe | 81770 | [81770-zhulik-exe.json](./81770-zhulik-exe.json) |
+| Zhúlù | 434137 | [434137-zhulu.json](./434137-zhulu.json) |
 | Zhúlù Hàn Mò | 373690 | [373690-zhulu-han-mo.json](./373690-zhulu-han-mo.json) |
 | Zhuó Lìng | 373296 | [373296-zhuo-ling.json](./373296-zhuo-ling.json) |
 | Zhust: The Illusion Soul | 40463 | [40463-zhust-the-illusion-soul.json](./40463-zhust-the-illusion-soul.json) |
