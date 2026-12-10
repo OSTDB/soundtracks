@@ -4383,6 +4383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Chaos | 381524 | [381524-orbital-chaos.json](./381524-orbital-chaos.json) |
 | Orbital Checkpoint | 413803 | [413803-orbital-checkpoint.json](./413803-orbital-checkpoint.json) |
 | Orbital Clash | 226165 | [226165-orbital-clash.json](./226165-orbital-clash.json) |
+| Orbital Code: 2044 | 433860 | [433860-orbital-code-2044.json](./433860-orbital-code-2044.json) |
 | Orbital Combat | 164543 | [164543-orbital-combat.json](./164543-orbital-combat.json) |
 | Orbital Crash | 392462 | [392462-orbital-crash.json](./392462-orbital-crash.json) |
 | Orbital Crew | 379696 | [379696-orbital-crew.json](./379696-orbital-crew.json) |
@@ -6345,6 +6346,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overcooked!: Special Edition | 51998 | [51998-overcooked-special-edition.json](./51998-overcooked-special-edition.json) |
 | Overcooked!: The Festive Seasoning | 26255 | [26255-overcooked-the-festive-seasoning.json](./26255-overcooked-the-festive-seasoning.json) |
 | Overcooked!: The Lost Morsel | 25775 | [25775-overcooked-the-lost-morsel.json](./25775-overcooked-the-lost-morsel.json) |
+| Overcore | 433882 | [433882-overcore.json](./433882-overcore.json) |
 | Overcraft | 113148 | [113148-overcraft.json](./113148-overcraft.json) |
 | Overcrowd: A Commute 'Em Up | 96859 | [96859-overcrowd-a-commute-em-up.json](./96859-overcrowd-a-commute-em-up.json) |
 | Overcrowded | 185147 | [185147-overcrowded.json](./185147-overcrowded.json) |
