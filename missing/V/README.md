@@ -810,7 +810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire: Who Killed Me? | 184686 | [184686-vampire-who-killed-me.json](./184686-vampire-who-killed-me.json) |
 | Vampire! At the Masquerade | 301919 | [301919-vampire-at-the-masquerade.json](./301919-vampire-at-the-masquerade.json) |
 | Vampire's Castle Adventure | 73314 | [73314-vampires-castle-adventure.json](./73314-vampires-castle-adventure.json) |
-| Vampire's Diary | 430334 | [430334-vampires-diary.json](./430334-vampires-diary.json) |
 | Vampire's Empire | 53924 | [53924-vampires-empire.json](./53924-vampires-empire.json) |
 | Vampire's Fall 2 | 392096 | [392096-vampires-fall-2.json](./392096-vampires-fall-2.json) |
 | Vampire's Kiss | 265263 | [265263-vampires-kiss.json](./265263-vampires-kiss.json) |
@@ -1020,7 +1019,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaporum | 56969 | [56969-vaporum.json](./56969-vaporum.json) |
 | Vaporum: Lockdown | 126812 | [126812-vaporum-lockdown.json](./126812-vaporum-lockdown.json) |
 | Vaporware | 259891 | [259891-vaporware.json](./259891-vaporware.json) |
-| Vaporware EX | 430424 | [430424-vaporware-ex.json](./430424-vaporware-ex.json) |
 | Vaporware Odyssey | 280366 | [280366-vaporware-odyssey.json](./280366-vaporware-odyssey.json) |
 | Vaporwave | 149882 | [149882-vaporwave.json](./149882-vaporwave.json) |
 | Vaporwave Battler | 350522 | [350522-vaporwave-battler.json](./350522-vaporwave-battler.json) |
@@ -3822,6 +3820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Sanction | 389361 | [389361-void-sanction.json](./389361-void-sanction.json) |
 | Void Scavengers | 381001 | [381001-void-scavengers.json](./381001-void-scavengers.json) |
 | Void Scout | 320727 | [320727-void-scout.json](./320727-void-scout.json) |
+| Void Sirens | 434178 | [434178-void-sirens.json](./434178-void-sirens.json) |
 | Void Skirmisher | 419732 | [419732-void-skirmisher.json](./419732-void-skirmisher.json) |
 | Void Slayer | 187644 | [187644-void-slayer.json](./187644-void-slayer.json) |
 | Void Sols | 223109 | [223109-void-sols.json](./223109-void-sols.json) |
@@ -3829,7 +3828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Soul Awakening | 192516 | [192516-void-soul-awakening.json](./192516-void-soul-awakening.json) |
 | Void Source | 41941 | [41941-void-source.json](./41941-void-source.json) |
 | Void Source Origins | 368963 | [368963-void-source-origins.json](./368963-void-source-origins.json) |
-| Void Squadron | 430472 | [430472-void-squadron.json](./430472-void-squadron.json) |
 | Void Stealer: Bodycam Horror | 317975 | [317975-void-stealer-bodycam-horror.json](./317975-void-stealer-bodycam-horror.json) |
 | Void Step | 419159 | [419159-void-step.json](./419159-void-step.json) |
 | Void Stranger | 178900 | [178900-void-stranger.json](./178900-void-stranger.json) |
