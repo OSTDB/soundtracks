@@ -9882,6 +9882,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Duelist: Sanaculus | 233703 | [233703-the-duelist-sanaculus.json](./233703-the-duelist-sanaculus.json) |
 | The Duke | 383083 | [383083-the-duke.json](./383083-the-duke.json) |
 | The Duke is Dead | 409334 | [409334-the-duke-is-dead.json](./409334-the-duke-is-dead.json) |
+| The Duke Wilhausen | 434140 | [434140-the-duke-wilhausen.json](./434140-the-duke-wilhausen.json) |
 | The Dukes of Hazzard | 122629 | [122629-the-dukes-of-hazzard.json](./122629-the-dukes-of-hazzard.json) |
 | The Dukes of Hazzard | 14042 | [14042-the-dukes-of-hazzard.json](./14042-the-dukes-of-hazzard.json) |
 | The Dukes of Hazzard | 24137 | [24137-the-dukes-of-hazzard.json](./24137-the-dukes-of-hazzard.json) |
