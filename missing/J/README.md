@@ -4714,7 +4714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Pickin' Apples | 426447 | [426447-just-pickin-apples.json](./426447-just-pickin-apples.json) |
 | Just Pizza | 309183 | [309183-just-pizza.json](./309183-just-pizza.json) |
 | Just Place Brain Training One Shot | 371421 | [371421-just-place-brain-training-one-shot.json](./371421-just-place-brain-training-one-shot.json) |
-| Just Place It: Tidy Up the Cozy House | 430680 | [430680-just-place-it-tidy-up-the-cozy-house.json](./430680-just-place-it-tidy-up-the-cozy-house.json) |
 | Just Platformer 100 | 325497 | [325497-just-platformer-100.json](./325497-just-platformer-100.json) |
 | Just Plumbers in Hallowville | 287622 | [287622-just-plumbers-in-hallowville.json](./287622-just-plumbers-in-hallowville.json) |
 | Just Pong | 383077 | [383077-just-pong.json](./383077-just-pong.json) |
