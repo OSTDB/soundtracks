@@ -8674,6 +8674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Execute | 373337 | [373337-execute.json](./373337-execute.json) |
 | Execute Daddy: Papa ga Nandemo Shinu Game | 215889 | [215889-execute-daddy-papa-ga-nandemo-shinu-game.json](./215889-execute-daddy-papa-ga-nandemo-shinu-game.json) |
 | Execution | 13650 | [13650-execution.json](./13650-execution.json) |
+| Execution List | 434323 | [434323-execution-list.json](./434323-execution-list.json) |
 | Executioner | 363095 | [363095-executioner.json](./363095-executioner.json) |
 | Executioner | 88648 | [88648-executioner.json](./88648-executioner.json) |
 | Executioner Girls | 243572 | [243572-executioner-girls.json](./243572-executioner-girls.json) |
