@@ -3886,6 +3886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New World Computing Bundle | 154968 | [154968-new-world-computing-bundle.json](./154968-new-world-computing-bundle.json) |
 | New World Horizon | 114955 | [114955-new-world-horizon.json](./114955-new-world-horizon.json) |
 | New World Order | 19215 | [19215-new-world-order.json](./19215-new-world-order.json) |
+| New World Trading Company | 434198 | [434198-new-world-trading-company.json](./434198-new-world-trading-company.json) |
 | New World: Aeternum | 305027 | [305027-new-world-aeternum.json](./305027-new-world-aeternum.json) |
 | New World: Aeternum - Deluxe Edition | 135959 | [135959-new-world-aeternum-deluxe-edition.json](./135959-new-world-aeternum-deluxe-edition.json) |
 | New World: Azoth Edition | 300754 | [300754-new-world-azoth-edition.json](./300754-new-world-azoth-edition.json) |
