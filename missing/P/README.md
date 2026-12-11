@@ -1698,6 +1698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panzer Doctrine | 69391 | [69391-panzer-doctrine.json](./69391-panzer-doctrine.json) |
 | Panzer Dragoon | 198643 | [198643-panzer-dragoon.json](./198643-panzer-dragoon.json) |
 | Panzer Dragoon | 199012 | [199012-panzer-dragoon.json](./199012-panzer-dragoon.json) |
+| Panzer Dragoon Flash | 434206 | [434206-panzer-dragoon-flash.json](./434206-panzer-dragoon-flash.json) |
 | Panzer Dragoon II Zwei | 1669 | [1669-panzer-dragoon-ii-zwei.json](./1669-panzer-dragoon-ii-zwei.json) |
 | Panzer Dragoon Mini | 1670 | [1670-panzer-dragoon-mini.json](./1670-panzer-dragoon-mini.json) |
 | Panzer Dragoon Saga | 1671 | [1671-panzer-dragoon-saga.json](./1671-panzer-dragoon-saga.json) |
@@ -2259,6 +2260,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paradise Cracked | 71647 | [71647-paradise-cracked.json](./71647-paradise-cracked.json) |
 | Paradise Delight | 379547 | [379547-paradise-delight.json](./379547-paradise-delight.json) |
 | Paradise Duty | 185498 | [185498-paradise-duty.json](./185498-paradise-duty.json) |
+| Paradise Enrichment Protocol | 434085 | [434085-paradise-enrichment-protocol.json](./434085-paradise-enrichment-protocol.json) |
 | Paradise Falls | 392417 | [392417-paradise-falls.json](./392417-paradise-falls.json) |
 | Paradise Girls | 150714 | [150714-paradise-girls.json](./150714-paradise-girls.json) |
 | Paradise Heights | 57596 | [57596-paradise-heights.json](./57596-paradise-heights.json) |
