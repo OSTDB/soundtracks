@@ -204,6 +204,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Clockwork Ley-Line: Zanei no Yoru ga Akeru Toki | 54750 | [54750-a-clockwork-ley-line-zanei-no-yoru-ga-akeru-toki.json](./54750-a-clockwork-ley-line-zanei-no-yoru-ga-akeru-toki.json) |
 | A Clumsy Adventure | 8627 | [8627-a-clumsy-adventure.json](./8627-a-clumsy-adventure.json) |
 | A Clumsy Flight | 208673 | [208673-a-clumsy-flight.json](./208673-a-clumsy-flight.json) |
+| A Coin for the Living | 434509 | [434509-a-coin-for-the-living.json](./434509-a-coin-for-the-living.json) |
 | A Cold Day In Shell | 328068 | [328068-a-cold-day-in-shell.json](./328068-a-cold-day-in-shell.json) |
 | A Cold Night | 180947 | [180947-a-cold-night.json](./180947-a-cold-night.json) |
 | A Collection of 10000 Sudoku Games | 91047 | [91047-a-collection-of-10000-sudoku-games.json](./91047-a-collection-of-10000-sudoku-games.json) |
@@ -1307,6 +1308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Rite from the Stars | 105050 | [105050-a-rite-from-the-stars.json](./105050-a-rite-from-the-stars.json) |
 | A Rite from the Stars: Remaster Edition | 298690 | [298690-a-rite-from-the-stars-remaster-edition.json](./298690-a-rite-from-the-stars-remaster-edition.json) |
 | A Roach In Space | 269058 | [269058-a-roach-in-space.json](./269058-a-roach-in-space.json) |
+| A Road in Itself | 434337 | [434337-a-road-in-itself.json](./434337-a-road-in-itself.json) |
 | A Road That May Lead Nowhere | 77658 | [77658-a-road-that-may-lead-nowhere.json](./77658-a-road-that-may-lead-nowhere.json) |
 | A Roaming Wildebeest In Spain | 271244 | [271244-a-roaming-wildebeest-in-spain.json](./271244-a-roaming-wildebeest-in-spain.json) |
 | A Robot Named Fight | 51944 | [51944-a-robot-named-fight.json](./51944-a-robot-named-fight.json) |
@@ -1928,6 +1930,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A-Train 3D: City Simulator | 84728 | [84728-a-train-3d-city-simulator.json](./84728-a-train-3d-city-simulator.json) |
 | A-Train 9 | 405639 | [405639-a-train-9.json](./405639-a-train-9.json) |
 | A-Train 9 Evolution | 388239 | [388239-a-train-9-evolution.json](./388239-a-train-9-evolution.json) |
+| A-Train 9 Prime Line | 434549 | [434549-a-train-9-prime-line.json](./434549-a-train-9-prime-line.json) |
 | A-Train 9 V3.0: Railway Simulator | 52560 | [52560-a-train-9-v3-0-railway-simulator.json](./52560-a-train-9-v3-0-railway-simulator.json) |
 | A-Train 9 V4.0: Japan Rail Simulator - Mega Japan Train Pack | 171908 | [171908-a-train-9-v4-0-japan-rail-simulator-mega-japan-train-pack.json](./171908-a-train-9-v4-0-japan-rail-simulator-mega-japan-train-pack.json) |
 | A-Train 9 V5.0 : Japan Train Simulator Ultimate Edition | 378606 | [378606-a-train-9-v5-0-japan-train-simulator-ultimate-edition.json](./378606-a-train-9-v5-0-japan-train-simulator-ultimate-edition.json) |
@@ -12926,6 +12929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ant Keeping Simulator | 293092 | [293092-ant-keeping-simulator.json](./293092-ant-keeping-simulator.json) |
 | Ant Legion: For the Swarm | 219854 | [219854-ant-legion-for-the-swarm.json](./219854-ant-legion-for-the-swarm.json) |
 | Ant Man | 313899 | [313899-ant-man.json](./313899-ant-man.json) |
+| Ant Mill Inc | 434562 | [434562-ant-mill-inc.json](./434562-ant-mill-inc.json) |
 | Ant Nation | 210250 | [210250-ant-nation.json](./210250-ant-nation.json) |
 | Ant Raid | 39242 | [39242-ant-raid.json](./39242-ant-raid.json) |
 | Ant Run | 73925 | [73925-ant-run.json](./73925-ant-run.json) |
