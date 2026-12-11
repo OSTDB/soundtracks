@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-10T03:55:53.952Z",
-  "total_soundtracks": 4080,
+  "generated_at": "2026-12-11T03:25:56.149Z",
+  "total_soundtracks": 4081,
   "games": [
     {
       "igdb_id": 292844,
@@ -43009,6 +43009,20 @@
         {
           "album_name": "SYNDUALITY Echo of Ada (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1GYN6Sy94QC0ZC0cWWI8EK",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 429839,
+      "game_name": "Synthetic Quorum",
+      "game_url": "https://ostdb.net/games/synthetic-quorum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d866fe1741646a2e2e69ec5c",
+      "albums": [
+        {
+          "album_name": "Synthetic Quorum (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2JE4nD7zU6cYWVrSRX5FYh",
           "apple_music_url": "",
           "album_link_url": ""
         }
