@@ -919,7 +919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragdoll Playground Sandbox | 392261 | [392261-ragdoll-playground-sandbox.json](./392261-ragdoll-playground-sandbox.json) |
 | Ragdoll Racers | 166944 | [166944-ragdoll-racers.json](./166944-ragdoll-racers.json) |
 | Ragdoll Rage: Heroes Arena | 233862 | [233862-ragdoll-rage-heroes-arena.json](./233862-ragdoll-rage-heroes-arena.json) |
-| Ragdoll Ranch | 429845 | [429845-ragdoll-ranch.json](./429845-ragdoll-ranch.json) |
 | Ragdoll Robotics | 429103 | [429103-ragdoll-robotics.json](./429103-ragdoll-robotics.json) |
 | Ragdoll Rumble | 318990 | [318990-ragdoll-rumble.json](./318990-ragdoll-rumble.json) |
 | Ragdoll Slayer | 219646 | [219646-ragdoll-slayer.json](./219646-ragdoll-slayer.json) |
@@ -1690,7 +1689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raised From Hell | 374018 | [374018-raised-from-hell.json](./374018-raised-from-hell.json) |
 | Raishi | 222500 | [222500-raishi.json](./222500-raishi.json) |
 | Raishi Konpeki no Shou | 145064 | [145064-raishi-konpeki-no-shou.json](./145064-raishi-konpeki-no-shou.json) |
-| Raisin Universe | 429812 | [429812-raisin-universe.json](./429812-raisin-universe.json) |
 | Raisin Word-Connect | 424343 | [424343-raisin-word-connect.json](./424343-raisin-word-connect.json) |
 | Raisin Wordsearch | 394211 | [394211-raisin-wordsearch.json](./394211-raisin-wordsearch.json) |
 | Raising a Happy NEET | 417618 | [417618-raising-a-happy-neet.json](./417618-raising-a-happy-neet.json) |
@@ -8578,7 +8576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RiftStar Raiders | 27103 | [27103-riftstar-raiders.json](./27103-riftstar-raiders.json) |
 | Riftstorm | 244671 | [244671-riftstorm.json](./244671-riftstorm.json) |
 | Riftstrider | 293009 | [293009-riftstrider.json](./293009-riftstrider.json) |
-| Riftsworn | 429727 | [429727-riftsworn.json](./429727-riftsworn.json) |
 | Riftwalker | 112730 | [112730-riftwalker.json](./112730-riftwalker.json) |
 | Riftwalker | 178679 | [178679-riftwalker.json](./178679-riftwalker.json) |
 | Riftwalker | 381181 | [381181-riftwalker.json](./381181-riftwalker.json) |
@@ -9324,7 +9321,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rite of the Dealer | 369613 | [369613-rite-of-the-dealer.json](./369613-rite-of-the-dealer.json) |
 | Rite of Titans | 220706 | [220706-rite-of-titans.json](./220706-rite-of-titans.json) |
 | Rite or Ruin | 391242 | [391242-rite-or-ruin.json](./391242-rite-or-ruin.json) |
-| Ritebound | 429702 | [429702-ritebound.json](./429702-ritebound.json) |
 | Ritenuto | 353875 | [353875-ritenuto.json](./353875-ritenuto.json) |
 | Rites of a Mailmare | 181141 | [181141-rites-of-a-mailmare.json](./181141-rites-of-a-mailmare.json) |
 | Rites of Thaw | 429041 | [429041-rites-of-thaw.json](./429041-rites-of-thaw.json) |
@@ -11397,7 +11393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Citadel | 299379 | [299379-rogue-citadel.json](./299379-rogue-citadel.json) |
 | Rogue City: Casual Top Down Shooter | 266434 | [266434-rogue-city-casual-top-down-shooter.json](./266434-rogue-city-casual-top-down-shooter.json) |
 | Rogue Climber | 312746 | [312746-rogue-climber.json](./312746-rogue-climber.json) |
-| Rogue Collector | 429761 | [429761-rogue-collector.json](./429761-rogue-collector.json) |
 | Rogue Command | 187101 | [187101-rogue-command.json](./187101-rogue-command.json) |
 | Rogue Company | 122235 | [122235-rogue-company.json](./122235-rogue-company.json) |
 | Rogue Company Mobile | 175694 | [175694-rogue-company-mobile.json](./175694-rogue-company-mobile.json) |
@@ -13316,7 +13311,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Wars: Farm TD | 329229 | [329229-royal-wars-farm-td.json](./329229-royal-wars-farm-td.json) |
 | Royal Watch: The Throne's Duty | 379976 | [379976-royal-watch-the-thrones-duty.json](./379976-royal-watch-the-thrones-duty.json) |
 | Royal Wedding Quest! | 111263 | [111263-royal-wedding-quest.json](./111263-royal-wedding-quest.json) |
-| Royal West India Company | 429908 | [429908-royal-west-india-company.json](./429908-royal-west-india-company.json) |
 | Royal's Gambit | 347568 | [347568-royals-gambit.json](./347568-royals-gambit.json) |
 | Royale Age: Battle of Kings | 141336 | [141336-royale-age-battle-of-kings.json](./141336-royale-age-battle-of-kings.json) |
 | Royale Archer VR | 142036 | [142036-royale-archer-vr.json](./142036-royale-archer-vr.json) |
