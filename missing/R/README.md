@@ -2181,7 +2181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ranita Fishing | 178078 | [178078-ranita-fishing.json](./178078-ranita-fishing.json) |
 | Rank Boss Bullets | 278396 | [278396-rank-boss-bullets.json](./278396-rank-boss-bullets.json) |
 | Rank Insignia Super Explosion | 231913 | [231913-rank-insignia-super-explosion.json](./231913-rank-insignia-super-explosion.json) |
-| Rank Risk: Guess the Order | 429443 | [429443-rank-risk-guess-the-order.json](./429443-rank-risk-guess-the-order.json) |
 | Rank Runner | 120423 | [120423-rank-runner.json](./120423-rank-runner.json) |
 | Rank: Warmaster | 148003 | [148003-rank-warmaster.json](./148003-rank-warmaster.json) |
 | Rank: Warmaster Bunker Buster | 343871 | [343871-rank-warmaster-bunker-buster.json](./343871-rank-warmaster-bunker-buster.json) |
@@ -4263,7 +4262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red | 196139 | [196139-red.json](./196139-red.json) |
 | Red | 256661 | [256661-red.json](./256661-red.json) |
 | Red | 75084 | [75084-red.json](./75084-red.json) |
-| Red & Kiwi: Snow Party | 429313 | [429313-red-and-kiwi-snow-party.json](./429313-red-and-kiwi-snow-party.json) |
 | Red 7 | 175986 | [175986-red-7.json](./175986-red-7.json) |
 | Red 777 | 271355 | [271355-red-777.json](./271355-red-777.json) |
 | Red Ace Squadron Pro | 63182 | [63182-red-ace-squadron-pro.json](./63182-red-ace-squadron-pro.json) |
@@ -5862,7 +5860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Renai Revenge | 136762 | [136762-renai-revenge.json](./136762-renai-revenge.json) |
 | Renai Uranai Daisakusen | 287269 | [287269-renai-uranai-daisakusen.json](./287269-renai-uranai-daisakusen.json) |
 | Renai X Royale: Love's a Battle | 216956 | [216956-renai-x-royale-loves-a-battle.json](./216956-renai-x-royale-loves-a-battle.json) |
-| Renai, Hajimemashite | 429424 | [429424-renai-hajimemashite.json](./429424-renai-hajimemashite.json) |
 | Renai, Karichaimashita | 144892 | [144892-renai-karichaimashita.json](./144892-renai-karichaimashita.json) |
 | Renai, Karichaimashita: Limited Edition | 166974 | [166974-renai-karichaimashita-limited-edition.json](./166974-renai-karichaimashita-limited-edition.json) |
 | Renaine | 74723 | [74723-renaine.json](./74723-renaine.json) |
@@ -10689,7 +10686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock-Slide | 94350 | [94350-rock-slide.json](./94350-rock-slide.json) |
 | Rock, Ken, Bo | 28807 | [28807-rock-ken-bo.json](./28807-rock-ken-bo.json) |
 | Rock, Paper and Scissors | 114274 | [114274-rock-paper-and-scissors.json](./114274-rock-paper-and-scissors.json) |
-| Rock, Paper, Rumble | 429390 | [429390-rock-paper-rumble.json](./429390-rock-paper-rumble.json) |
 | Rock, Paper, Scissors Simulator | 127238 | [127238-rock-paper-scissors-simulator.json](./127238-rock-paper-scissors-simulator.json) |
 | Rock, Paper, Scissors, Boom! | 328301 | [328301-rock-paper-scissors-boom.json](./328301-rock-paper-scissors-boom.json) |
 | Rock, Paper, Scissors, Shoot! | 408804 | [408804-rock-paper-scissors-shoot.json](./408804-rock-paper-scissors-shoot.json) |
