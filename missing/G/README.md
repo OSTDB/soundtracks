@@ -4965,6 +4965,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Giltsteader | 289774 | [289774-giltsteader.json](./289774-giltsteader.json) |
 | Gimbal Gravity | 82450 | [82450-gimbal-gravity.json](./82450-gimbal-gravity.json) |
 | Gimbap Heaven | 424373 | [424373-gimbap-heaven.json](./424373-gimbap-heaven.json) |
+| GimbapHouse | 434354 | [434354-gimbaphouse.json](./434354-gimbaphouse.json) |
 | Gimel Dimension | 108674 | [108674-gimel-dimension.json](./108674-gimel-dimension.json) |
 | Gimlé Trials | 335231 | [335231-gimle-trials.json](./335231-gimle-trials.json) |
 | Gimle: The Broken Prophecy | 180020 | [180020-gimle-the-broken-prophecy.json](./180020-gimle-the-broken-prophecy.json) |
@@ -8430,6 +8431,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gorilla Tag Monke Mayhem | 411841 | [411841-gorilla-tag-monke-mayhem.json](./411841-gorilla-tag-monke-mayhem.json) |
 | Gorilla Town | 128133 | [128133-gorilla-town.json](./128133-gorilla-town.json) |
 | Gorilla Unko | 387627 | [387627-gorilla-unko.json](./387627-gorilla-unko.json) |
+| Gorilla vs. 100 Humans | 434329 | [434329-gorilla-vs-100-humans.json](./434329-gorilla-vs-100-humans.json) |
 | GorillaCraft | 271548 | [271548-gorillacraft.json](./271548-gorillacraft.json) |
 | Gorillas | 308395 | [308395-gorillas.json](./308395-gorillas.json) |
 | Gorillas-Lab | 376628 | [376628-gorillas-lab.json](./376628-gorillas-lab.json) |
@@ -10330,6 +10332,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Green Zone | 254768 | [254768-green-zone.json](./254768-green-zone.json) |
 | Green: The Life Algorithm | 120863 | [120863-green-the-life-algorithm.json](./120863-green-the-life-algorithm.json) |
 | Green's Xmas Collection | 80193 | [80193-greens-xmas-collection.json](./80193-greens-xmas-collection.json) |
+| Greena | 434534 | [434534-greena.json](./434534-greena.json) |
 | Greenbound | 428899 | [428899-greenbound.json](./428899-greenbound.json) |
 | GreenBulb | 340322 | [340322-greenbulb.json](./340322-greenbulb.json) |
 | GreenChess | 87293 | [87293-greenchess.json](./87293-greenchess.json) |
