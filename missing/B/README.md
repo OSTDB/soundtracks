@@ -2096,7 +2096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bamboo Spring: A Story Cast in Bronze | 423396 | [423396-bamboo-spring-a-story-cast-in-bronze.json](./423396-bamboo-spring-a-story-cast-in-bronze.json) |
 | Bamboozle | 302650 | [302650-bamboozle.json](./302650-bamboozle.json) |
 | Bamboozle! | 409790 | [409790-bamboozle.json](./409790-bamboozle.json) |
-| Bambuzle | 429551 | [429551-bambuzle.json](./429551-bambuzle.json) |
 | Bamse | 106273 | [106273-bamse.json](./106273-bamse.json) |
 | Bamse i Egypten | 154045 | [154045-bamse-i-egypten.json](./154045-bamse-i-egypten.json) |
 | Bamsing | 18825 | [18825-bamsing.json](./18825-bamsing.json) |
@@ -6757,7 +6756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beer Factory Crew | 293851 | [293851-beer-factory-crew.json](./293851-beer-factory-crew.json) |
 | Beer Gunner | 399251 | [399251-beer-gunner.json](./399251-beer-gunner.json) |
 | Beer League Hockey | 241809 | [241809-beer-league-hockey.json](./241809-beer-league-hockey.json) |
-| Beer League Hockey | 429686 | [429686-beer-league-hockey.json](./429686-beer-league-hockey.json) |
 | Beer Machine | 374316 | [374316-beer-machine.json](./374316-beer-machine.json) |
 | Beer Manufacture Simulator | 373268 | [373268-beer-manufacture-simulator.json](./373268-beer-manufacture-simulator.json) |
 | Beer Pong | 65053 | [65053-beer-pong.json](./65053-beer-pong.json) |
@@ -6922,7 +6920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beghost | 408381 | [408381-beghost.json](./408381-beghost.json) |
 | Begie Ade: A lyric of Lie and Retribution | 153533 | [153533-begie-ade-a-lyric-of-lie-and-retribution.json](./153533-begie-ade-a-lyric-of-lie-and-retribution.json) |
 | Begin | 108131 | [108131-begin.json](./108131-begin.json) |
-| Beginner Zombie Survival | 429622 | [429622-beginner-zombie-survival.json](./429622-beginner-zombie-survival.json) |
 | Beginner'sGame | 96643 | [96643-beginnersgame.json](./96643-beginnersgame.json) |
 | Beginning Grammer | 42195 | [42195-beginning-grammer.json](./42195-beginning-grammer.json) |
 | Beginning of the Rain | 248387 | [248387-beginning-of-the-rain.json](./248387-beginning-of-the-rain.json) |
@@ -7117,9 +7114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Belle-de-Nuit: Point-du-Jour | 230559 | [230559-belle-de-nuit-point-du-jour.json](./230559-belle-de-nuit-point-du-jour.json) |
 | Belle's Beauty Boutique | 205120 | [205120-belles-beauty-boutique.json](./205120-belles-beauty-boutique.json) |
 | Bellfortis | 304712 | [304712-bellfortis.json](./304712-bellfortis.json) |
-| Bellfortis Complete | 429536 | [429536-bellfortis-complete.json](./429536-bellfortis-complete.json) |
-| Bellfortis: China - Supporter Pack | 429535 | [429535-bellfortis-china-supporter-pack.json](./429535-bellfortis-china-supporter-pack.json) |
-| Bellfortis: The Battle for Japan | 429534 | [429534-bellfortis-the-battle-for-japan.json](./429534-bellfortis-the-battle-for-japan.json) |
 | Bellfrost | 416311 | [416311-bellfrost.json](./416311-bellfrost.json) |
 | Bellhop | 244860 | [244860-bellhop.json](./244860-bellhop.json) |
 | Bellhop | 284714 | [284714-bellhop.json](./284714-bellhop.json) |
@@ -7819,7 +7813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Betroyal | 245839 | [245839-betroyal.json](./245839-betroyal.json) |
 | Bets | 131094 | [131094-bets.json](./131094-bets.json) |
 | Bets on Pets | 278170 | [278170-bets-on-pets.json](./278170-bets-on-pets.json) |
-| Betsy Goes to Preschool | 429628 | [429628-betsy-goes-to-preschool.json](./429628-betsy-goes-to-preschool.json) |
 | Betsy's Hospital | 159067 | [159067-betsys-hospital.json](./159067-betsys-hospital.json) |
 | Better Boyfriend | 130234 | [130234-better-boyfriend.json](./130234-better-boyfriend.json) |
 | Better Call Saul | 221831 | [221831-better-call-saul.json](./221831-better-call-saul.json) |
@@ -8325,7 +8318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Biblically Inaccurate | 374043 | [374043-biblically-inaccurate.json](./374043-biblically-inaccurate.json) |
 | Biblinthus | 130586 | [130586-biblinthus.json](./130586-biblinthus.json) |
 | BiblioMania | 204963 | [204963-bibliomania.json](./204963-bibliomania.json) |
-| Bibliopyre | 429682 | [429682-bibliopyre.json](./429682-bibliopyre.json) |
 | Biblios Dice | 234115 | [234115-biblios-dice.json](./234115-biblios-dice.json) |
 | Biblios: Tome of Darkness | 306343 | [306343-biblios-tome-of-darkness.json](./306343-biblios-tome-of-darkness.json) |
 | Biblioteksspel | 393749 | [393749-biblioteksspel.json](./393749-biblioteksspel.json) |
@@ -14030,7 +14022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boing! Docomodake DS | 21473 | [21473-boing-docomodake-ds.json](./21473-boing-docomodake-ds.json) |
 | Boing! The Game | 15703 | [15703-boing-the-game.json](./15703-boing-the-game.json) |
 | BoingBoingOuch | 196480 | [196480-boingboingouch.json](./196480-boingboingouch.json) |
-| BoingBound | 429502 | [429502-boingbound.json](./429502-boingbound.json) |
 | Boinggg! | 13419 | [13419-boinggg.json](./13419-boinggg.json) |
 | Boingkid | 177682 | [177682-boingkid.json](./177682-boingkid.json) |
 | Boingus' Big Day | 411981 | [411981-boingus-big-day.json](./411981-boingus-big-day.json) |
@@ -14202,7 +14193,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoltHalt | 120785 | [120785-bolthalt.json](./120785-bolthalt.json) |
 | BoltHead | 368701 | [368701-bolthead.json](./368701-bolthead.json) |
 | Bolty | 184579 | [184579-bolty.json](./184579-bolty.json) |
-| Boltz | 429684 | [429684-boltz.json](./429684-boltz.json) |
 | Boltzmann Brain | 95211 | [95211-boltzmann-brain.json](./95211-boltzmann-brain.json) |
 | Bolu | 204987 | [204987-bolu.json](./204987-bolu.json) |
 | Bom Bom Bombian | 247727 | [247727-bom-bom-bombian.json](./247727-bom-bom-bombian.json) |
@@ -14751,7 +14741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonk | 230865 | [230865-bonk.json](./230865-bonk.json) |
 | Bonk | 338433 | [338433-bonk.json](./338433-bonk.json) |
 | Bonk 'N Bash | 379122 | [379122-bonk-n-bash.json](./379122-bonk-n-bash.json) |
-| Bonk & Boom | 429476 | [429476-bonk-and-boom.json](./429476-bonk-and-boom.json) |
 | Bonk 3: Bonk's Big Adventure | 37615 | [37615-bonk-3-bonks-big-adventure.json](./37615-bonk-3-bonks-big-adventure.json) |
 | Bonk It! | 338435 | [338435-bonk-it.json](./338435-bonk-it.json) |
 | Bonk Jam! | 309234 | [309234-bonk-jam.json](./309234-bonk-jam.json) |
@@ -15604,7 +15593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Botland Chronicles | 211472 | [211472-botland-chronicles.json](./211472-botland-chronicles.json) |
 | Botlands | 426956 | [426956-botlands.json](./426956-botlands.json) |
 | Botlings | 400729 | [400729-botlings.json](./400729-botlings.json) |
-| Botmania | 429655 | [429655-botmania.json](./429655-botmania.json) |
 | Botmare | 408414 | [408414-botmare.json](./408414-botmare.json) |
 | BotMobile | 293111 | [293111-botmobile.json](./293111-botmobile.json) |
 | Boto Labo | 405052 | [405052-boto-labo.json](./405052-boto-labo.json) |
@@ -16265,7 +16253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Box Nation | 161478 | [161478-box-nation.json](./161478-box-nation.json) |
 | Box Ninja | 271648 | [271648-box-ninja.json](./271648-box-ninja.json) |
 | Box of Broken Nails | 385344 | [385344-box-of-broken-nails.json](./385344-box-of-broken-nails.json) |
-| Box of Cards | 429633 | [429633-box-of-cards.json](./429633-box-of-cards.json) |
 | Box of Enigmas | 83116 | [83116-box-of-enigmas.json](./83116-box-of-enigmas.json) |
 | Box of Limes | 182996 | [182996-box-of-limes.json](./182996-box-of-limes.json) |
 | Box Office Boss | 239303 | [239303-box-office-boss.json](./239303-box-office-boss.json) |
@@ -17777,7 +17764,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brickbuster | 77190 | [77190-brickbuster.json](./77190-brickbuster.json) |
 | Brickdown | 184741 | [184741-brickdown.json](./184741-brickdown.json) |
 | Brickerang | 413591 | [413591-brickerang.json](./413591-brickerang.json) |
-| Brickfall | 429598 | [429598-brickfall.json](./429598-brickfall.json) |
 | BrickFall: Fun Game of Bricks | 97213 | [97213-brickfall-fun-game-of-bricks.json](./97213-brickfall-fun-game-of-bricks.json) |
 | Brickfest | 97192 | [97192-brickfest.json](./97192-brickfest.json) |
 | Brickgame | 307035 | [307035-brickgame.json](./307035-brickgame.json) |
