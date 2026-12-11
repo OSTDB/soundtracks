@@ -991,7 +991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanran | 361912 | [361912-vanran.json](./361912-vanran.json) |
 | Vantage Master | 92020 | [92020-vantage-master.json](./92020-vantage-master.json) |
 | Vantage Master Portable | 196855 | [196855-vantage-master-portable.json](./196855-vantage-master-portable.json) |
-| Vantage Tactics | 429678 | [429678-vantage-tactics.json](./429678-vantage-tactics.json) |
 | Vantageous | 197016 | [197016-vantageous.json](./197016-vantageous.json) |
 | Vantastic | 293563 | [293563-vantastic.json](./293563-vantastic.json) |
 | Vanya Online | 410719 | [410719-vanya-online.json](./410719-vanya-online.json) |
@@ -1412,7 +1411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veilcrest: Trial of The Arcane | 305661 | [305661-veilcrest-trial-of-the-arcane.json](./305661-veilcrest-trial-of-the-arcane.json) |
 | Veiled | 134795 | [134795-veiled.json](./134795-veiled.json) |
 | Veiled | 172509 | [172509-veiled.json](./172509-veiled.json) |
-| Veiled | 429581 | [429581-veiled.json](./429581-veiled.json) |
 | Veiled Basilisk | 153373 | [153373-veiled-basilisk.json](./153373-veiled-basilisk.json) |
 | Veiled Edge | 253596 | [253596-veiled-edge.json](./253596-veiled-edge.json) |
 | Veiled Experts | 182414 | [182414-veiled-experts.json](./182414-veiled-experts.json) |
@@ -2065,8 +2063,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VHS | 309466 | [309466-vhs.json](./309466-vhs.json) |
 | VHS Bodycam: The Torture Machine | 369152 | [369152-vhs-bodycam-the-torture-machine.json](./369152-vhs-bodycam-the-torture-machine.json) |
 | VHS Chaos | 420260 | [420260-vhs-chaos.json](./420260-vhs-chaos.json) |
-| VHS Chaos: XXX | 429479 | [429479-vhs-chaos-xxx.json](./429479-vhs-chaos-xxx.json) |
-| VHS Chaos: XXX+ | 429477 | [429477-vhs-chaos-xxx.json](./429477-vhs-chaos-xxx.json) |
 | VHS Collection: Goodnight Me | 321460 | [321460-vhs-collection-goodnight-me.json](./321460-vhs-collection-goodnight-me.json) |
 | VHS Nights: The Tidy Up Shift | 419889 | [419889-vhs-nights-the-tidy-up-shift.json](./419889-vhs-nights-the-tidy-up-shift.json) |
 | VHS Platform: 2D | 193133 | [193133-vhs-platform-2d.json](./193133-vhs-platform-2d.json) |
@@ -2331,7 +2327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Video Tennis but the Computer Asks About Your Ex-Girlfriend | 177413 | [177413-video-tennis-but-the-computer-asks-about-your-ex-girlfriend.json](./177413-video-tennis-but-the-computer-asks-about-your-ex-girlfriend.json) |
 | Video Time Machine | 40770 | [40770-video-time-machine.json](./40770-video-time-machine.json) |
 | Video World | 142746 | [142746-video-world.json](./142746-video-world.json) |
-| Video.8 | 429578 | [429578-video-8.json](./429578-video-8.json) |
 | Video's Revenge | 178065 | [178065-videos-revenge.json](./178065-videos-revenge.json) |
 | VideoBall | 19607 | [19607-videoball.json](./19607-videoball.json) |
 | Videocart 20 - Schach | 18586 | [18586-videocart-20-schach.json](./18586-videocart-20-schach.json) |
@@ -4732,7 +4727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vroom Vroom Valley | 253444 | [253444-vroom-vroom-valley.json](./253444-vroom-vroom-valley.json) |
 | Vroom! | 165215 | [165215-vroom.json](./165215-vroom.json) |
 | Vroomies | 296734 | [296734-vroomies.json](./296734-vroomies.json) |
-| Vroomity Loops | 429592 | [429592-vroomity-loops.json](./429592-vroomity-loops.json) |
 | VRosty | 258363 | [258363-vrosty.json](./258363-vrosty.json) |
 | vRotors Be There | 133601 | [133601-vrotors-be-there.json](./133601-vrotors-be-there.json) |
 | vRotors Racing | 133599 | [133599-vrotors-racing.json](./133599-vrotors-racing.json) |
