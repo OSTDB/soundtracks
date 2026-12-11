@@ -395,7 +395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaia 2200 | 50530 | [50530-gaia-2200.json](./50530-gaia-2200.json) |
 | Gaia Attack 4 | 64962 | [64962-gaia-attack-4.json](./64962-gaia-attack-4.json) |
 | Gaia Aura | 327266 | [327266-gaia-aura.json](./327266-gaia-aura.json) |
-| Gaia Blade | 429921 | [429921-gaia-blade.json](./429921-gaia-blade.json) |
 | Gaia Breeder | 130467 | [130467-gaia-breeder.json](./130467-gaia-breeder.json) |
 | Gaia Crusaders | 39550 | [39550-gaia-crusaders.json](./39550-gaia-crusaders.json) |
 | Gaia Eternal | 56175 | [56175-gaia-eternal.json](./56175-gaia-eternal.json) |
@@ -2022,7 +2021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garage Mechanic Simulator 3D | 315895 | [315895-garage-mechanic-simulator-3d.json](./315895-garage-mechanic-simulator-3d.json) |
 | Garage Ninja | 163764 | [163764-garage-ninja.json](./163764-garage-ninja.json) |
 | Garage Sale | 245999 | [245999-garage-sale.json](./245999-garage-sale.json) |
-| Garage to Factory | 429902 | [429902-garage-to-factory.json](./429902-garage-to-factory.json) |
 | Garage Works | 278417 | [278417-garage-works.json](./278417-garage-works.json) |
 | Garage: Bad Dream Adventure | 152048 | [152048-garage-bad-dream-adventure.json](./152048-garage-bad-dream-adventure.json) |
 | Garage: Bad Dream Adventure | 24947 | [24947-garage-bad-dream-adventure.json](./24947-garage-bad-dream-adventure.json) |
@@ -3141,7 +3139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gen.loss | 307213 | [307213-gen-loss.json](./307213-gen-loss.json) |
 | Genba no Kizuna | 235738 | [235738-genba-no-kizuna.json](./235738-genba-no-kizuna.json) |
 | Genbu's Favour | 322556 | [322556-genbus-favour.json](./322556-genbus-favour.json) |
-| Gendai Daisenryaku | 429970 | [429970-gendai-daisenryaku.json](./429970-gendai-daisenryaku.json) |
 | Gendai Daisenryaku 2016: Chitsujo no Houkai, Haken Kokka Shittsui | 83311 | [83311-gendai-daisenryaku-2016-chitsujo-no-houkai-haken-kokka-shittsui.json](./83311-gendai-daisenryaku-2016-chitsujo-no-houkai-haken-kokka-shittsui.json) |
 | Gendai Daisenryaku 2017: Henbou Suru Gunji Kinkou! Senritsu no Power Game | 83312 | [83312-gendai-daisenryaku-2017-henbou-suru-gunji-kinkou-senritsu-no-power-game.json](./83312-gendai-daisenryaku-2017-henbou-suru-gunji-kinkou-senritsu-no-power-game.json) |
 | Gendai Daisenryaku 2020: Yureru Sekai Chitsujo! Taikoku no Yabou to Sekai Taisen | 136748 | [136748-gendai-daisenryaku-2020-yureru-sekai-chitsujo-taikoku-no-yabou-to-sekai-taisen.json](./136748-gendai-daisenryaku-2020-yureru-sekai-chitsujo-taikoku-no-yabou-to-sekai-taisen.json) |
@@ -3318,7 +3315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Genetica: Extinction | 390476 | [390476-genetica-extinction.json](./390476-genetica-extinction.json) |
 | Geneticognito | 44173 | [44173-geneticognito.json](./44173-geneticognito.json) |
 | Genetos | 64187 | [64187-genetos.json](./64187-genetos.json) |
-| Geneva Vice | 429962 | [429962-geneva-vice.json](./429962-geneva-vice.json) |
 | Genewars | 14455 | [14455-genewars.json](./14455-genewars.json) |
 | GeneWars | 216553 | [216553-genewars.json](./216553-genewars.json) |
 | Genfanad | 159346 | [159346-genfanad.json](./159346-genfanad.json) |
@@ -6092,6 +6088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glyphscape | 349401 | [349401-glyphscape.json](./349401-glyphscape.json) |
 | Glyphweaver | 420112 | [420112-glyphweaver.json](./420112-glyphweaver.json) |
 | Glyphwing: World Geography | 417444 | [417444-glyphwing-world-geography.json](./417444-glyphwing-world-geography.json) |
+| GM Challenge 1 | 401755 | [401755-gm-challenge-1.json](./401755-gm-challenge-1.json) |
 | GM Double Fall | 401556 | [401556-gm-double-fall.json](./401556-gm-double-fall.json) |
 | GM Golf Challenge | 401554 | [401554-gm-golf-challenge.json](./401554-gm-golf-challenge.json) |
 | GM Hockey 2009 | 72429 | [72429-gm-hockey-2009.json](./72429-gm-hockey-2009.json) |
@@ -7376,7 +7373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Ryoushi | 348548 | [348548-gold-ryoushi.json](./348548-gold-ryoushi.json) |
 | Gold Scrapping Simulator | 289528 | [289528-gold-scrapping-simulator.json](./289528-gold-scrapping-simulator.json) |
 | Gold Seeker | 285490 | [285490-gold-seeker.json](./285490-gold-seeker.json) |
-| Gold Star Mountain | 429922 | [429922-gold-star-mountain.json](./429922-gold-star-mountain.json) |
 | Gold Taker | 239112 | [239112-gold-taker.json](./239112-gold-taker.json) |
 | Gold Up | 405619 | [405619-gold-up.json](./405619-gold-up.json) |
 | Gold Wiper | 197966 | [197966-gold-wiper.json](./197966-gold-wiper.json) |
@@ -11532,7 +11528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grumpy Jack | 391288 | [391288-grumpy-jack.json](./391288-grumpy-jack.json) |
 | Grumpy Librarian | 181681 | [181681-grumpy-librarian.json](./181681-grumpy-librarian.json) |
 | Grumpy Reaper | 84495 | [84495-grumpy-reaper.json](./84495-grumpy-reaper.json) |
-| Grumpy Scampi | 429940 | [429940-grumpy-scampi.json](./429940-grumpy-scampi.json) |
 | Grumpy Witch | 115015 | [115015-grumpy-witch.json](./115015-grumpy-witch.json) |
 | Grunder | 278517 | [278517-grunder.json](./278517-grunder.json) |
 | GrundHeim | 235969 | [235969-grundheim.json](./235969-grundheim.json) |
@@ -11952,7 +11947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guild of Guardians | 297391 | [297391-guild-of-guardians.json](./297391-guild-of-guardians.json) |
 | Guild of Heroes | 58462 | [58462-guild-of-heroes.json](./58462-guild-of-heroes.json) |
 | Guild of Hunters | 372993 | [372993-guild-of-hunters.json](./372993-guild-of-hunters.json) |
-| Guild of Monster Girls | 429869 | [429869-guild-of-monster-girls.json](./429869-guild-of-monster-girls.json) |
 | Guild of Monsters | 369175 | [369175-guild-of-monsters.json](./369175-guild-of-monsters.json) |
 | Guild of Rogues | 271626 | [271626-guild-of-rogues.json](./271626-guild-of-rogues.json) |
 | Guild of Slayers | 374121 | [374121-guild-of-slayers.json](./374121-guild-of-slayers.json) |
@@ -12602,7 +12596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gundham's Calamitous Quest for Coochie | 227212 | [227212-gundhams-calamitous-quest-for-coochie.json](./227212-gundhams-calamitous-quest-for-coochie.json) |
 | Gundhara: Juudan Arashi | 37336 | [37336-gundhara-juudan-arashi.json](./37336-gundhara-juudan-arashi.json) |
 | GunDress | 213042 | [213042-gundress.json](./213042-gundress.json) |
-| Gundrobe | 429967 | [429967-gundrobe.json](./429967-gundrobe.json) |
 | Gundroid | 249799 | [249799-gundroid.json](./249799-gundroid.json) |
 | Gunducky Industries | 54455 | [54455-gunducky-industries.json](./54455-gunducky-industries.json) |
 | Gunducky Industries++ | 146426 | [146426-gunducky-industries.json](./146426-gunducky-industries.json) |
