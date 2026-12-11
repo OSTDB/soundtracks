@@ -1806,6 +1806,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keep the Heroes Out | 276656 | [276656-keep-the-heroes-out.json](./276656-keep-the-heroes-out.json) |
 | Keep The House Warm | 291316 | [291316-keep-the-house-warm.json](./291316-keep-the-house-warm.json) |
 | Keep the Keep | 161576 | [161576-keep-the-keep.json](./161576-keep-the-keep.json) |
+| Keep the Last Train Running | 434083 | [434083-keep-the-last-train-running.json](./434083-keep-the-last-train-running.json) |
 | Keep the Lights On | 253547 | [253547-keep-the-lights-on.json](./253547-keep-the-lights-on.json) |
 | Keep the Lights On! | 225975 | [225975-keep-the-lights-on.json](./225975-keep-the-lights-on.json) |
 | Keep Them Below | 59037 | [59037-keep-them-below.json](./59037-keep-them-below.json) |
