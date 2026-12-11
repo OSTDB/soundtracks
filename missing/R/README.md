@@ -4203,6 +4203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recore: Eye of Obsidian | 139396 | [139396-recore-eye-of-obsidian.json](./139396-recore-eye-of-obsidian.json) |
 | Recoup | 373182 | [373182-recoup.json](./373182-recoup.json) |
 | Recover One ni Hanataba wo | 429045 | [429045-recover-one-ni-hanataba-wo.json](./429045-recover-one-ni-hanataba-wo.json) |
+| Recovered Occurrence | 434190 | [434190-recovered-occurrence.json](./434190-recovered-occurrence.json) |
 | Recovering Stolen | 336683 | [336683-recovering-stolen.json](./336683-recovering-stolen.json) |
 | Recovery Dog | 345211 | [345211-recovery-dog.json](./345211-recovery-dog.json) |
 | Recovery Phrase | 320580 | [320580-recovery-phrase.json](./320580-recovery-phrase.json) |
@@ -5942,6 +5943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rennsport | 230191 | [230191-rennsport.json](./230191-rennsport.json) |
 | Rennsport: Deluxe Edition | 368528 | [368528-rennsport-deluxe-edition.json](./368528-rennsport-deluxe-edition.json) |
 | Renny Blaster | 42008 | [42008-renny-blaster.json](./42008-renny-blaster.json) |
+| Reno | 434090 | [434090-reno.json](./434090-reno.json) |
 | Renounced | 340703 | [340703-renounced.json](./340703-renounced.json) |
 | Renova | 169723 | [169723-renova.json](./169723-renova.json) |
 | Renovation Plan | 272596 | [272596-renovation-plan.json](./272596-renovation-plan.json) |
@@ -12782,6 +12784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rose:Ruin | 408320 | [408320-rose-ruin.json](./408320-rose-ruin.json) |
 | Roseblight | 138554 | [138554-roseblight.json](./138554-roseblight.json) |
 | Rosebound | 412697 | [412697-rosebound.json](./412697-rosebound.json) |
+| Roselight | 434200 | [434200-roselight.json](./434200-roselight.json) |
 | Roseline | 276831 | [276831-roseline.json](./276831-roseline.json) |
 | Roselle Hunt | 420337 | [420337-roselle-hunt.json](./420337-roselle-hunt.json) |
 | Rosemary | 310151 | [310151-rosemary.json](./310151-rosemary.json) |
