@@ -1916,6 +1916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Late Night 1320 | 115654 | [115654-late-night-1320.json](./115654-late-night-1320.json) |
 | Late Night at the KWL | 308114 | [308114-late-night-at-the-kwl.json](./308114-late-night-at-the-kwl.json) |
 | Late Night Breakfast | 178991 | [178991-late-night-breakfast.json](./178991-late-night-breakfast.json) |
+| Late Night Chats | 434186 | [434186-late-night-chats.json](./434186-late-night-chats.json) |
 | Late Night Cleaning Simulator | 267708 | [267708-late-night-cleaning-simulator.json](./267708-late-night-cleaning-simulator.json) |
 | Late Night Confessional | 321641 | [321641-late-night-confessional.json](./321641-late-night-confessional.json) |
 | Late Night Delivery | 140724 | [140724-late-night-delivery.json](./140724-late-night-delivery.json) |
@@ -7708,6 +7709,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lobotomy | 408322 | [408322-lobotomy.json](./408322-lobotomy.json) |
 | Lobotomy Corporation | 30002 | [30002-lobotomy-corporation.json](./30002-lobotomy-corporation.json) |
 | Lobotomy Corporation Wonder Lab Mod | 232909 | [232909-lobotomy-corporation-wonder-lab-mod.json](./232909-lobotomy-corporation-wonder-lab-mod.json) |
+| Lobotomy Man | 434105 | [434105-lobotomy-man.json](./434105-lobotomy-man.json) |
 | Lobotrypo | 332254 | [332254-lobotrypo.json](./332254-lobotrypo.json) |
 | Lobstar: Arcade Version | 349982 | [349982-lobstar-arcade-version.json](./349982-lobstar-arcade-version.json) |
 | Lobster Bay | 42145 | [42145-lobster-bay.json](./42145-lobster-bay.json) |
