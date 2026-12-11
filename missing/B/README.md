@@ -21086,6 +21086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buttons and Scissors | 74711 | [74711-buttons-and-scissors.json](./74711-buttons-and-scissors.json) |
 | Buttons Up! | 386419 | [386419-buttons-up.json](./386419-buttons-up.json) |
 | Buttons Up! 2 | 405568 | [405568-buttons-up-2.json](./405568-buttons-up-2.json) |
+| Buttracers | 434197 | [434197-buttracers.json](./434197-buttracers.json) |
 | Butts in Space: Porcelain Peril | 421660 | [421660-butts-in-space-porcelain-peril.json](./421660-butts-in-space-porcelain-peril.json) |
 | Buttsubushi | 43800 | [43800-buttsubushi.json](./43800-buttsubushi.json) |
 | Butty Buttbear's Big Butty Blast | 336315 | [336315-butty-buttbears-big-butty-blast.json](./336315-butty-buttbears-big-butty-blast.json) |
