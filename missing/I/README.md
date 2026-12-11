@@ -5568,7 +5568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interactive Storybook DS: Series 3 | 269833 | [269833-interactive-storybook-ds-series-3.json](./269833-interactive-storybook-ds-series-3.json) |
 | Interactive Storybook Series 3 | 123233 | [123233-interactive-storybook-series-3.json](./123233-interactive-storybook-series-3.json) |
 | Interactivity: The Interactive Experience | 123770 | [123770-interactivity-the-interactive-experience.json](./123770-interactivity-the-interactive-experience.json) |
-| Interaktivně o Liberci | 429493 | [429493-interaktivne-o-liberci.json](./429493-interaktivne-o-liberci.json) |
 | Interalia | 354567 | [354567-interalia.json](./354567-interalia.json) |
 | Interastra | 147226 | [147226-interastra.json](./147226-interastra.json) |
 | Interballistic Symphony | 264804 | [264804-interballistic-symphony.json](./264804-interballistic-symphony.json) |
@@ -6966,7 +6965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Is Land of Mysterious | 211973 | [211973-is-land-of-mysterious.json](./211973-is-land-of-mysterious.json) |
 | Is Lupin Still Flirting? | 151959 | [151959-is-lupin-still-flirting.json](./151959-is-lupin-still-flirting.json) |
 | Is Simon There? | 199405 | [199405-is-simon-there.json](./199405-is-simon-there.json) |
-| Is That a Chicken? | 429541 | [429541-is-that-a-chicken.json](./429541-is-that-a-chicken.json) |
 | Is That a Human Organ? | 414414 | [414414-is-that-a-human-organ.json](./414414-is-that-a-human-organ.json) |
 | Is the Order a Rabbit?? Wonderful Party! | 59594 | [59594-is-the-order-a-rabbit-wonderful-party.json](./59594-is-the-order-a-rabbit-wonderful-party.json) |
 | Is the President a Traitor? | 128173 | [128173-is-the-president-a-traitor.json](./128173-is-the-president-a-traitor.json) |
