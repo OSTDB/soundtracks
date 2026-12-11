@@ -3291,7 +3291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Harvest Shadows | 314241 | [314241-we-harvest-shadows.json](./314241-we-harvest-shadows.json) |
 | We Have a Frog Problem | 228997 | [228997-we-have-a-frog-problem.json](./228997-we-have-a-frog-problem.json) |
 | We Have a Gnome Problem | 428796 | [428796-we-have-a-gnome-problem.json](./428796-we-have-a-gnome-problem.json) |
-| We Have a Sheep Problem | 429611 | [429611-we-have-a-sheep-problem.json](./429611-we-have-a-sheep-problem.json) |
 | We Have Doom at Home | 361303 | [361303-we-have-doom-at-home.json](./361303-we-have-doom-at-home.json) |
 | We Have Evangelion at Home | 363911 | [363911-we-have-evangelion-at-home.json](./363911-we-have-evangelion-at-home.json) |
 | We Have To Let You Go | 350779 | [350779-we-have-to-let-you-go.json](./350779-we-have-to-let-you-go.json) |
@@ -3315,7 +3314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Must Praise Our Glorious Leader the Flumf | 111403 | [111403-we-must-praise-our-glorious-leader-the-flumf.json](./111403-we-must-praise-our-glorious-leader-the-flumf.json) |
 | We Need an Army | 363952 | [363952-we-need-an-army.json](./363952-we-need-an-army.json) |
 | We Need More Guns | 277778 | [277778-we-need-more-guns.json](./277778-we-need-more-guns.json) |
-| We Need More Humans! | 429648 | [429648-we-need-more-humans.json](./429648-we-need-more-humans.json) |
 | We Need More Steam! | 282221 | [282221-we-need-more-steam.json](./282221-we-need-more-steam.json) |
 | We Need Space | 297859 | [297859-we-need-space.json](./297859-we-need-space.json) |
 | We Need the Sun | 185610 | [185610-we-need-the-sun.json](./185610-we-need-the-sun.json) |
@@ -5361,7 +5359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Lilies Code | 279549 | [279549-white-lilies-code.json](./279549-white-lilies-code.json) |
 | White Lily 2: Waking up Girl | 150835 | [150835-white-lily-2-waking-up-girl.json](./150835-white-lily-2-waking-up-girl.json) |
 | White Magic | 261710 | [261710-white-magic.json](./261710-white-magic.json) |
-| White Magic 2 | 429555 | [429555-white-magic-2.json](./429555-white-magic-2.json) |
 | White Mask | 136487 | [136487-white-mask.json](./136487-white-mask.json) |
 | White Mask Mansion | 423555 | [423555-white-mask-mansion.json](./423555-white-mask-mansion.json) |
 | White Memories | 383101 | [383101-white-memories.json](./383101-white-memories.json) |
@@ -7789,7 +7786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizard's Legacy | 311560 | [311560-wizards-legacy.json](./311560-wizards-legacy.json) |
 | Wizard's Oblation | 374016 | [374016-wizards-oblation.json](./374016-wizards-oblation.json) |
 | Wizard's Owl: Magic Delivery | 259110 | [259110-wizards-owl-magic-delivery.json](./259110-wizards-owl-magic-delivery.json) |
-| Wizard’s Path: Palette of Spells | 429539 | [429539-wizard-s-path-palette-of-spells.json](./429539-wizard-s-path-palette-of-spells.json) |
 | Wizard's Quest | 148818 | [148818-wizards-quest.json](./148818-wizards-quest.json) |
 | Wizard's Symphony | 96111 | [96111-wizards-symphony.json](./96111-wizards-symphony.json) |
 | Wizard's Terror | 176253 | [176253-wizards-terror.json](./176253-wizards-terror.json) |
@@ -8088,7 +8084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolfen | 268908 | [268908-wolfen.json](./268908-wolfen.json) |
 | Wolfenstache: The New Censorship | 177986 | [177986-wolfenstache-the-new-censorship.json](./177986-wolfenstache-the-new-censorship.json) |
 | Wolfenstein 1-D | 336424 | [336424-wolfenstein-1-d.json](./336424-wolfenstein-1-d.json) |
-| Wolfenstein 3 | 429491 | [429491-wolfenstein-3.json](./429491-wolfenstein-3.json) |
 | Wolfenstein 3D | 262516 | [262516-wolfenstein-3d.json](./262516-wolfenstein-3d.json) |
 | Wolfenstein 3D | 284304 | [284304-wolfenstein-3d.json](./284304-wolfenstein-3d.json) |
 | Wolfenstein 3D | 306944 | [306944-wolfenstein-3d.json](./306944-wolfenstein-3d.json) |
@@ -8155,7 +8150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WolfQuest: Anniversary Edition | 119976 | [119976-wolfquest-anniversary-edition.json](./119976-wolfquest-anniversary-edition.json) |
 | WolfQuest: Anniversary Edition - Hellroaring Mountain | 296723 | [296723-wolfquest-anniversary-edition-hellroaring-mountain.json](./296723-wolfquest-anniversary-edition-hellroaring-mountain.json) |
 | WolfQuest: Anniversary Edition - Lost River | 235602 | [235602-wolfquest-anniversary-edition-lost-river.json](./235602-wolfquest-anniversary-edition-lost-river.json) |
-| WolfQuest: Anniversary Edition - Tower Fall | 429512 | [429512-wolfquest-anniversary-edition-tower-fall.json](./429512-wolfquest-anniversary-edition-tower-fall.json) |
 | Wolfram | 319118 | [319118-wolfram.json](./319118-wolfram.json) |
 | Wolfriders A Sniper Adventure | 159859 | [159859-wolfriders-a-sniper-adventure.json](./159859-wolfriders-a-sniper-adventure.json) |
 | Wolfsbane | 171101 | [171101-wolfsbane.json](./171101-wolfsbane.json) |
