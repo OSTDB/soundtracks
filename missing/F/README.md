@@ -6339,6 +6339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Find the Cats | 203991 | [203991-find-the-cats.json](./203991-find-the-cats.json) |
 | Find the Cats: Japan Journey | 364077 | [364077-find-the-cats-japan-journey.json](./364077-find-the-cats-japan-journey.json) |
 | Find the Cats: Memory | 195593 | [195593-find-the-cats-memory.json](./195593-find-the-cats-memory.json) |
+| Find the Clover | 434557 | [434557-find-the-clover.json](./434557-find-the-clover.json) |
 | Find the Cubs | 172270 | [172270-find-the-cubs.json](./172270-find-the-cubs.json) |
 | Find the Demon | 367161 | [367161-find-the-demon.json](./367161-find-the-demon.json) |
 | Find the Difference | 214296 | [214296-find-the-difference.json](./214296-find-the-difference.json) |
@@ -9674,6 +9675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flowerdrops | 134984 | [134984-flowerdrops.json](./134984-flowerdrops.json) |
 | Flowereverie | 275940 | [275940-flowereverie.json](./275940-flowereverie.json) |
 | FlowerField | 291824 | [291824-flowerfield.json](./291824-flowerfield.json) |
+| Flowergear | 434515 | [434515-flowergear.json](./434515-flowergear.json) |
 | Flowerhorn Aquarium | 255748 | [255748-flowerhorn-aquarium.json](./255748-flowerhorn-aquarium.json) |
 | Flowering Across | 153419 | [153419-flowering-across.json](./153419-flowering-across.json) |
 | Flowering Across the Hakugyokurou | 118631 | [118631-flowering-across-the-hakugyokurou.json](./118631-flowering-across-the-hakugyokurou.json) |
@@ -9746,6 +9748,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fluff | 59479 | [59479-fluff.json](./59479-fluff.json) |
 | Fluff Friends Rescue | 225697 | [225697-fluff-friends-rescue.json](./225697-fluff-friends-rescue.json) |
 | Fluff Labs | 155857 | [155857-fluff-labs.json](./155857-fluff-labs.json) |
+| Fluff n' Gutz | 434321 | [434321-fluff-n-gutz.json](./434321-fluff-n-gutz.json) |
 | Fluff Up | 405579 | [405579-fluff-up.json](./405579-fluff-up.json) |
 | Fluff'n'Roll | 323516 | [323516-fluffnroll.json](./323516-fluffnroll.json) |
 | Fluff's Adventure: A Tale of Fur and Steel | 303992 | [303992-fluffs-adventure-a-tale-of-fur-and-steel.json](./303992-fluffs-adventure-a-tale-of-fur-and-steel.json) |
@@ -10170,6 +10173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FNAF 1 Remake | 340823 | [340823-fnaf-1-remake.json](./340823-fnaf-1-remake.json) |
 | FNaF 2: Night of Misfits | 280135 | [280135-fnaf-2-night-of-misfits.json](./280135-fnaf-2-night-of-misfits.json) |
 | FNaF 2: Wii U Edition | 358328 | [358328-fnaf-2-wii-u-edition.json](./358328-fnaf-2-wii-u-edition.json) |
+| FNAF 3 Halloween Hack | 434346 | [434346-fnaf-3-halloween-hack.json](./434346-fnaf-3-halloween-hack.json) |
 | FNaF 3 Retro Edition | 360812 | [360812-fnaf-3-retro-edition.json](./360812-fnaf-3-retro-edition.json) |
 | FNaF 4 Retro Edition | 275647 | [275647-fnaf-4-retro-edition.json](./275647-fnaf-4-retro-edition.json) |
 | FNAF All-Stars | 401326 | [401326-fnaf-all-stars.json](./401326-fnaf-all-stars.json) |
@@ -11159,6 +11163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forecursed | 321926 | [321926-forecursed.json](./321926-forecursed.json) |
 | Forefeathers | 414752 | [414752-forefeathers.json](./414752-forefeathers.json) |
 | Forefront | 335125 | [335125-forefront.json](./335125-forefront.json) |
+| Foreguard | 434309 | [434309-foreguard.json](./434309-foreguard.json) |
 | Forehead Chip | 257939 | [257939-forehead-chip.json](./257939-forehead-chip.json) |
 | Foreign | 123837 | [123837-foreign.json](./123837-foreign.json) |
 | Foreign Affairs | 138280 | [138280-foreign-affairs.json](./138280-foreign-affairs.json) |
