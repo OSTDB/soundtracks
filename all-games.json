@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-11T03:25:56.149Z",
-  "total_soundtracks": 4081,
+  "generated_at": "2026-12-11T05:35:55.424Z",
+  "total_soundtracks": 4082,
   "games": [
     {
       "igdb_id": 292844,
@@ -31719,6 +31719,20 @@
         {
           "album_name": "Palia (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7GAFfYy6vmuPYueYU3J5rw",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 429734,
+      "game_name": "Palisade",
+      "game_url": "https://ostdb.net/games/palisade",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273395371c51904778b184d8f06",
+      "albums": [
+        {
+          "album_name": "PALISADE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/69Fn1SUGSITdU2TMSn84Nq",
           "apple_music_url": "",
           "album_link_url": ""
         }
