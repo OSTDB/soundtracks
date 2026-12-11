@@ -6471,7 +6471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PhobLack | 312997 | [312997-phoblack.json](./312997-phoblack.json) |
 | PhoboChromaPhobia | 287310 | [287310-phobochromaphobia.json](./287310-phobochromaphobia.json) |
 | Phobolis | 255854 | [255854-phobolis.json](./255854-phobolis.json) |
-| Phobophilia Syndrome | 430015 | [430015-phobophilia-syndrome.json](./430015-phobophilia-syndrome.json) |
 | PhoboPhobia | 306479 | [306479-phobophobia.json](./306479-phobophobia.json) |
 | Phobophobia 1.0: The Experiment | 377905 | [377905-phobophobia-1-0-the-experiment.json](./377905-phobophobia-1-0-the-experiment.json) |
 | Phobos | 141096 | [141096-phobos.json](./141096-phobos.json) |
@@ -13132,7 +13131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Revival | 426010 | [426010-pokemon-revival.json](./426010-pokemon-revival.json) |
 | Pokémon Revolution Online | 129561 | [129561-pokemon-revolution-online.json](./129561-pokemon-revolution-online.json) |
 | Pokémon Rising Ruby | 309184 | [309184-pokemon-rising-ruby.json](./309184-pokemon-rising-ruby.json) |
-| Pokémon Roaming Red | 430011 | [430011-pokemon-roaming-red.json](./430011-pokemon-roaming-red.json) |
 | Pokémon Rocket Edition | 342579 | [342579-pokemon-rocket-edition.json](./342579-pokemon-rocket-edition.json) |
 | Pokemon Roulette | 365067 | [365067-pokemon-roulette.json](./365067-pokemon-roulette.json) |
 | Pokémon Royal | 313116 | [313116-pokemon-royal.json](./313116-pokemon-royal.json) |
