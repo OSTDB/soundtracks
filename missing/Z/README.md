@@ -1641,7 +1641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zold:out | 188328 | [188328-zold-out.json](./188328-zold-out.json) |
 | Zoldout Global | 234420 | [234420-zoldout-global.json](./234420-zoldout-global.json) |
 | Zolg | 30529 | [30529-zolg.json](./30529-zolg.json) |
-| Zolge Station: Huga Waiwai Academy | 429883 | [429883-zolge-station-huga-waiwai-academy.json](./429883-zolge-station-huga-waiwai-academy.json) |
 | Zolo | 272658 | [272658-zolo.json](./272658-zolo.json) |
 | ZOLO: Zombies Only Live Once | 112823 | [112823-zolo-zombies-only-live-once.json](./112823-zolo-zombies-only-live-once.json) |
 | Zolotoj Teljonok | 414633 | [414633-zolotoj-teljonok.json](./414633-zolotoj-teljonok.json) |
@@ -2374,7 +2373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombies Noir | 220272 | [220272-zombies-noir.json](./220272-zombies-noir.json) |
 | Zombies on a cruise | 142029 | [142029-zombies-on-a-cruise.json](./142029-zombies-on-a-cruise.json) |
 | Zombies Overloaded | 124618 | [124618-zombies-overloaded.json](./124618-zombies-overloaded.json) |
-| Zombies Per Minute | 429744 | [429744-zombies-per-minute.json](./429744-zombies-per-minute.json) |
 | Zombies Rising Dawn | 272441 | [272441-zombies-rising-dawn.json](./272441-zombies-rising-dawn.json) |
 | Zombies Rising xXx | 274440 | [274440-zombies-rising-xxx.json](./274440-zombies-rising-xxx.json) |
 | Zombies Rocket Boom Boom | 233302 | [233302-zombies-rocket-boom-boom.json](./233302-zombies-rocket-boom-boom.json) |
