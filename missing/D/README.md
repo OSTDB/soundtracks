@@ -485,7 +485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daiku no Gen-san: Robot Teikoku no Yabou | 49151 | [49151-daiku-no-gen-san-robot-teikoku-no-yabou.json](./49151-daiku-no-gen-san-robot-teikoku-no-yabou.json) |
 | Daiku no Medium | 159106 | [159106-daiku-no-medium.json](./159106-daiku-no-medium.json) |
 | Daily | 183234 | [183234-daily.json](./183234-daily.json) |
-| Daily Botanica | 429816 | [429816-daily-botanica.json](./429816-daily-botanica.json) |
 | Daily Bread | 303449 | [303449-daily-bread.json](./303449-daily-bread.json) |
 | Daily Bubble | 224069 | [224069-daily-bubble.json](./224069-daily-bubble.json) |
 | Daily Burden | 390589 | [390589-daily-burden.json](./390589-daily-burden.json) |
@@ -4404,7 +4403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead or Love | 260115 | [260115-dead-or-love.json](./260115-dead-or-love.json) |
 | Dead or Mad | 151440 | [151440-dead-or-mad.json](./151440-dead-or-mad.json) |
 | Dead or School | 105058 | [105058-dead-or-school.json](./105058-dead-or-school.json) |
-| Dead Orbit | 429874 | [429874-dead-orbit.json](./429874-dead-orbit.json) |
 | Dead Outbreak | 274113 | [274113-dead-outbreak.json](./274113-dead-outbreak.json) |
 | Dead Paradise | 294637 | [294637-dead-paradise.json](./294637-dead-paradise.json) |
 | Dead Paradise | 404245 | [404245-dead-paradise.json](./404245-dead-paradise.json) |
@@ -4906,7 +4904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeadRoot | 404919 | [404919-deadroot.json](./404919-deadroot.json) |
 | Deadrop | 210684 | [210684-deadrop.json](./210684-deadrop.json) |
 | Deads On The Road: Shoot Zombie Hunting 2024 | 319784 | [319784-deads-on-the-road-shoot-zombie-hunting-2024.json](./319784-deads-on-the-road-shoot-zombie-hunting-2024.json) |
-| DeadShare | 429963 | [429963-deadshare.json](./429963-deadshare.json) |
 | Deadship Protocol | 414086 | [414086-deadship-protocol.json](./414086-deadship-protocol.json) |
 | DeadShore | 356641 | [356641-deadshore.json](./356641-deadshore.json) |
 | Deadshot | 215784 | [215784-deadshot.json](./215784-deadshot.json) |
@@ -7053,7 +7050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery Man | 226005 | [226005-delivery-man.json](./226005-delivery-man.json) |
 | Delivery man simulator | 99628 | [99628-delivery-man-simulator.json](./99628-delivery-man-simulator.json) |
 | Delivery Mayhem | 296888 | [296888-delivery-mayhem.json](./296888-delivery-mayhem.json) |
-| Delivery Mo | 429707 | [429707-delivery-mo.json](./429707-delivery-mo.json) |
 | Delivery Must Complete | 355102 | [355102-delivery-must-complete.json](./355102-delivery-must-complete.json) |
 | Delivery Mystery | 376032 | [376032-delivery-mystery.json](./376032-delivery-mystery.json) |
 | Delivery of Us | 380398 | [380398-delivery-of-us.json](./380398-delivery-of-us.json) |
@@ -8463,7 +8459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Dodgeball 2 | 317224 | [317224-desktop-dodgeball-2.json](./317224-desktop-dodgeball-2.json) |
 | Desktop Drill | 423426 | [423426-desktop-drill.json](./423426-desktop-drill.json) |
 | Desktop Driller | 410454 | [410454-desktop-driller.json](./410454-desktop-driller.json) |
-| Desktop Duck | 429821 | [429821-desktop-duck.json](./429821-desktop-duck.json) |
 | Desktop Dungeons Goatperson | 124916 | [124916-desktop-dungeons-goatperson.json](./124916-desktop-dungeons-goatperson.json) |
 | Desktop Dungeons: Enhanced Edition | 51752 | [51752-desktop-dungeons-enhanced-edition.json](./51752-desktop-dungeons-enhanced-edition.json) |
 | Desktop Dungeons: Rewind | 213510 | [213510-desktop-dungeons-rewind.json](./213510-desktop-dungeons-rewind.json) |
@@ -9555,7 +9550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoured by Darkness | 216015 | [216015-devoured-by-darkness.json](./216015-devoured-by-darkness.json) |
 | Devoured Time | 35583 | [35583-devoured-time.json](./35583-devoured-time.json) |
 | Devouring City | 422996 | [422996-devouring-city.json](./422996-devouring-city.json) |
-| Devout | 429831 | [429831-devout.json](./429831-devout.json) |
 | Devtheism | 134512 | [134512-devtheism.json](./134512-devtheism.json) |
 | DevTycoon | 329780 | [329780-devtycoon.json](./329780-devtycoon.json) |
 | Devwill | 74133 | [74133-devwill.json](./74133-devwill.json) |
@@ -9721,7 +9715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diabolik Lovers: Lunatic Parade | 123130 | [123130-diabolik-lovers-lunatic-parade.json](./123130-diabolik-lovers-lunatic-parade.json) |
 | Diabolik Lovers: Vandead Carnival | 61260 | [61260-diabolik-lovers-vandead-carnival.json](./61260-diabolik-lovers-vandead-carnival.json) |
 | Diabolik: The Original Sin | 43212 | [43212-diabolik-the-original-sin.json](./43212-diabolik-the-original-sin.json) |
-| Diabolika | 429837 | [429837-diabolika.json](./429837-diabolika.json) |
 | Diabolika | 93159 | [93159-diabolika.json](./93159-diabolika.json) |
 | Diabolika 2: The Devil's Last Stand | 72183 | [72183-diabolika-2-the-devils-last-stand.json](./72183-diabolika-2-the-devils-last-stand.json) |
 | Diabolos | 274166 | [274166-diabolos.json](./274166-diabolos.json) |
@@ -19280,7 +19273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drink Pro Tycoon | 87997 | [87997-drink-pro-tycoon.json](./87997-drink-pro-tycoon.json) |
 | Drink Stand Tycoon | 367653 | [367653-drink-stand-tycoon.json](./367653-drink-stand-tycoon.json) |
 | Drink Tea or Die!!! | 56202 | [56202-drink-tea-or-die.json](./56202-drink-tea-or-die.json) |
-| Drink the Ocean | 429986 | [429986-drink-the-ocean.json](./429986-drink-the-ocean.json) |
 | Drinkbox Vita Collection | 99542 | [99542-drinkbox-vita-collection.json](./99542-drinkbox-vita-collection.json) |
 | Drinking in the Hot Spring! | 330180 | [330180-drinking-in-the-hot-spring.json](./330180-drinking-in-the-hot-spring.json) |
 | Drinking Medieval | 359633 | [359633-drinking-medieval.json](./359633-drinking-medieval.json) |
@@ -22397,7 +22389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dynasty Warriors: Unleashed | 67194 | [67194-dynasty-warriors-unleashed.json](./67194-dynasty-warriors-unleashed.json) |
 | Dynasty Wars | 12060 | [12060-dynasty-wars.json](./12060-dynasty-wars.json) |
 | Dynasty: A Football Card Game | 24827 | [24827-dynasty-a-football-card-game.json](./24827-dynasty-a-football-card-game.json) |
-| Dynasty: Total Supremacy | 429728 | [429728-dynasty-total-supremacy.json](./429728-dynasty-total-supremacy.json) |
 | Dynasty's Defender: The Scroll's Curse | 312745 | [312745-dynastys-defender-the-scrolls-curse.json](./312745-dynastys-defender-the-scrolls-curse.json) |
 | DynastyKick | 279268 | [279268-dynastykick.json](./279268-dynastykick.json) |
 | Dynatech | 93486 | [93486-dynatech.json](./93486-dynatech.json) |
