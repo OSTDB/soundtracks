@@ -4810,6 +4810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leviathan | 36865 | [36865-leviathan.json](./36865-leviathan.json) |
 | Leviathan | 413381 | [413381-leviathan.json](./413381-leviathan.json) |
 | Leviathan Dawn | 185018 | [185018-leviathan-dawn.json](./185018-leviathan-dawn.json) |
+| Leviathan Keep | 434310 | [434310-leviathan-keep.json](./434310-leviathan-keep.json) |
 | Leviathan Starblade | 30695 | [30695-leviathan-starblade.json](./30695-leviathan-starblade.json) |
 | Leviathan: Rhino | 413486 | [413486-leviathan-rhino.json](./413486-leviathan-rhino.json) |
 | Leviathan: Streams of Legends | 197255 | [197255-leviathan-streams-of-legends.json](./197255-leviathan-streams-of-legends.json) |
@@ -6030,6 +6031,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Limekaruza STG | 409888 | [409888-limekaruza-stg.json](./409888-limekaruza-stg.json) |
 | Limelight | 303633 | [303633-limelight.json](./303633-limelight.json) |
 | LimeLight Lemonade Jam | 371255 | [371255-limelight-lemonade-jam.json](./371255-limelight-lemonade-jam.json) |
+| Limelight Poker | 434530 | [434530-limelight-poker.json](./434530-limelight-poker.json) |
 | Limen | 236921 | [236921-limen.json](./236921-limen.json) |
 | limentional | 296930 | [296930-limentional.json](./296930-limentional.json) |
 | Limerence | 299701 | [299701-limerence.json](./299701-limerence.json) |
