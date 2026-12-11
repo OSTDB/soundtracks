@@ -6648,7 +6648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fiora | 363686 | [363686-fiora.json](./363686-fiora.json) |
 | Fiora Arc | 273494 | [273494-fiora-arc.json](./273494-fiora-arc.json) |
 | Fiore I: Daffodil | 153918 | [153918-fiore-i-daffodil.json](./153918-fiore-i-daffodil.json) |
-| Fique de Pé | 429846 | [429846-fique-de-pe.json](./429846-fique-de-pe.json) |
 | Fir Flowers and Hyacinths | 369636 | [369636-fir-flowers-and-hyacinths.json](./369636-fir-flowers-and-hyacinths.json) |
 | Fira | 173315 | [173315-fira.json](./173315-fira.json) |
 | Firby | 400101 | [400101-firby.json](./400101-firby.json) |
@@ -8385,7 +8384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flag Color Number: Painting and Coloring | 147382 | [147382-flag-color-number-painting-and-coloring.json](./147382-flag-color-number-painting-and-coloring.json) |
 | Flag Defender! | 262656 | [262656-flag-defender.json](./262656-flag-defender.json) |
 | Flag Defense | 213012 | [213012-flag-defense.json](./213012-flag-defense.json) |
-| Flag Fiasco: Tidy Up | 429775 | [429775-flag-fiasco-tidy-up.json](./429775-flag-fiasco-tidy-up.json) |
 | Flag Kaihi: Dasshutsu Game | 214379 | [214379-flag-kaihi-dasshutsu-game.json](./214379-flag-kaihi-dasshutsu-game.json) |
 | Flag Master Guess the Country | 426560 | [426560-flag-master-guess-the-country.json](./426560-flag-master-guess-the-country.json) |
 | Flag N Frag | 33157 | [33157-flag-n-frag.json](./33157-flag-n-frag.json) |
@@ -9478,14 +9476,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floors | 348746 | [348746-floors.json](./348746-floors.json) |
 | Floors of Discomfort | 35160 | [35160-floors-of-discomfort.json](./35160-floors-of-discomfort.json) |
 | Floors of Fate | 414280 | [414280-floors-of-fate.json](./414280-floors-of-fate.json) |
-| Floors Together | 429791 | [429791-floors-together.json](./429791-floors-together.json) |
 | FLOP | 342168 | [342168-flop.json](./342168-flop.json) |
 | Flop Fu | 61753 | [61753-flop-fu.json](./61753-flop-fu.json) |
 | Flop Rocket | 113365 | [113365-flop-rocket.json](./113365-flop-rocket.json) |
 | Flop to the Top | 181712 | [181712-flop-to-the-top.json](./181712-flop-to-the-top.json) |
 | Flopball | 425201 | [425201-flopball.json](./425201-flopball.json) |
 | Flopfish | 380645 | [380645-flopfish.json](./380645-flopfish.json) |
-| Floppa Mining | 429843 | [429843-floppa-mining.json](./429843-floppa-mining.json) |
 | Floppa: The Dark Forest | 290133 | [290133-floppa-the-dark-forest.json](./290133-floppa-the-dark-forest.json) |
 | Floppaland | 427211 | [427211-floppaland.json](./427211-floppaland.json) |
 | Flopparena | 244631 | [244631-flopparena.json](./244631-flopparena.json) |
@@ -9614,7 +9610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flowa | 239837 | [239837-flowa.json](./239837-flowa.json) |
 | Flowars | 269439 | [269439-flowars.json](./269439-flowars.json) |
 | Flowball | 248797 | [248797-flowball.json](./248797-flowball.json) |
-| Flowbound | 429946 | [429946-flowbound.json](./429946-flowbound.json) |
 | Flowcubes | 164972 | [164972-flowcubes.json](./164972-flowcubes.json) |
 | Flowence | 309558 | [309558-flowence.json](./309558-flowence.json) |
 | Flower | 142294 | [142294-flower.json](./142294-flower.json) |
@@ -13945,7 +13940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friendly Fire | 415665 | [415665-friendly-fire.json](./415665-friendly-fire.json) |
 | Friendly Fire: Arena | 158653 | [158653-friendly-fire-arena.json](./158653-friendly-fire-arena.json) |
 | Friendly Lab: Unlock | 259898 | [259898-friendly-lab-unlock.json](./259898-friendly-lab-unlock.json) |
-| Friendly Pharmacy | 429903 | [429903-friendly-pharmacy.json](./429903-friendly-pharmacy.json) |
 | Friendly Premonition | 242811 | [242811-friendly-premonition.json](./242811-friendly-premonition.json) |
 | Friendly Sheeps: A Cozy Simulator | 326430 | [326430-friendly-sheeps-a-cozy-simulator.json](./326430-friendly-sheeps-a-cozy-simulator.json) |
 | Friendly Snowball | 284778 | [284778-friendly-snowball.json](./284778-friendly-snowball.json) |
@@ -14183,7 +14177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Knight | 381175 | [381175-frog-knight.json](./381175-frog-knight.json) |
 | Frog lands | 202501 | [202501-frog-lands.json](./202501-frog-lands.json) |
 | Frog Legs | 337730 | [337730-frog-legs.json](./337730-frog-legs.json) |
-| Frog Minutes | 429948 | [429948-frog-minutes.json](./429948-frog-minutes.json) |
 | Frog Minutes | 66061 | [66061-frog-minutes.json](./66061-frog-minutes.json) |
 | Frog Odyssey | 369622 | [369622-frog-odyssey.json](./369622-frog-odyssey.json) |
 | Frog on a Log? | 103159 | [103159-frog-on-a-log.json](./103159-frog-on-a-log.json) |
@@ -15335,7 +15328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Full-Scale Invasion | 287727 | [287727-full-scale-invasion.json](./287727-full-scale-invasion.json) |
 | FullAni | 317802 | [317802-fullani.json](./317802-fullani.json) |
 | FullBlast | 33864 | [33864-fullblast.json](./33864-fullblast.json) |
-| Fullbokko Kindergarten: Classic Remaster | 429754 | [429754-fullbokko-kindergarten-classic-remaster.json](./429754-fullbokko-kindergarten-classic-remaster.json) |
 | Fullbright Presents: Toilet Spiders | 320286 | [320286-fullbright-presents-toilet-spiders.json](./320286-fullbright-presents-toilet-spiders.json) |
 | Fullchoke | 126734 | [126734-fullchoke.json](./126734-fullchoke.json) |
 | Fullcourt Thunder | 60995 | [60995-fullcourt-thunder.json](./60995-fullcourt-thunder.json) |
