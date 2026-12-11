@@ -17581,6 +17581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snip Happens: Salon Simulator | 428353 | [428353-snip-happens-salon-simulator.json](./428353-snip-happens-salon-simulator.json) |
 | Snip It! | 292247 | [292247-snip-it.json](./292247-snip-it.json) |
 | Snip Snap | 429235 | [429235-snip-snap.json](./429235-snip-snap.json) |
+| Snip Snip Sheep | 434550 | [434550-snip-snip-sheep.json](./434550-snip-snip-sheep.json) |
 | Snipe Hunt | 198313 | [198313-snipe-hunt.json](./198313-snipe-hunt.json) |
 | Sniper | 188149 | [188149-sniper.json](./188149-sniper.json) |
 | Sniper | 195845 | [195845-sniper.json](./195845-sniper.json) |
@@ -18987,6 +18988,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solares | 291990 | [291990-solares.json](./291990-solares.json) |
 | Solarfall | 271484 | [271484-solarfall.json](./271484-solarfall.json) |
 | Solarflare | 405051 | [405051-solarflare.json](./405051-solarflare.json) |
+| Solarflare: Decks of Destiny | 434334 | [434334-solarflare-decks-of-destiny.json](./434334-solarflare-decks-of-destiny.json) |
 | Solargene | 149928 | [149928-solargene.json](./149928-solargene.json) |
 | Solaria | 285322 | [285322-solaria.json](./285322-solaria.json) |
 | Solaria | 377311 | [377311-solaria.json](./377311-solaria.json) |
