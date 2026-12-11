@@ -438,7 +438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1/2 Halfway | 141267 | [141267-1-2-halfway.json](./141267-1-2-halfway.json) |
 | 1/2 Red Riding Hood | 190045 | [190045-1-2-red-riding-hood.json](./190045-1-2-red-riding-hood.json) |
 | 1/2 Summer | 98415 | [98415-1-2-summer.json](./98415-1-2-summer.json) |
-| 1/4 | 429919 | [429919-1-4.json](./429919-1-4.json) |
 | 1/8192 | 304534 | [304534-1-8192.json](./304534-1-8192.json) |
 | 1% Survival Escape | 210836 | [210836-1-survival-escape.json](./210836-1-survival-escape.json) |
 | 1+1=？ | 333480 | [333480-1-1.json](./333480-1-1.json) |
@@ -3486,7 +3485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 500 Second Challenge | 219514 | [219514-500-second-challenge.json](./219514-500-second-challenge.json) |
 | 500 Years Act 1 | 35587 | [35587-500-years-act-1.json](./35587-500-years-act-1.json) |
 | 500,000 Games 3.0 | 146423 | [146423-500-000-games-3-0.json](./146423-500-000-games-3-0.json) |
-| 5000 Donuts | 429784 | [429784-5000-donuts.json](./429784-5000-donuts.json) |
 | 5001 Games the Ultimate Games Pack | 147280 | [147280-5001-games-the-ultimate-games-pack.json](./147280-5001-games-the-ultimate-games-pack.json) |
 | 502's Arcade | 179444 | [179444-502s-arcade.json](./179444-502s-arcade.json) |
 | 505 Game Collection | 266324 | [266324-505-game-collection.json](./266324-505-game-collection.json) |
@@ -3786,7 +3784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 771 | 416809 | [416809-771.json](./416809-771.json) |
 | 774 Deaths | 214862 | [214862-774-deaths.json](./214862-774-deaths.json) |
 | 7743 | 412624 | [412624-7743.json](./412624-7743.json) |
-| 777 HERO: The One Who Defies Time | 429936 | [429936-777-hero-the-one-who-defies-time.json](./429936-777-hero-the-one-who-defies-time.json) |
 | 777 Lucky Bingo | 247305 | [247305-777-lucky-bingo.json](./247305-777-lucky-bingo.json) |
 | 7776 II: Dwarven Greed | 122259 | [122259-7776-ii-dwarven-greed.json](./122259-7776-ii-dwarven-greed.json) |
 | 77p Egg: Cubicle 77 | 377403 | [377403-77p-egg-cubicle-77.json](./377403-77p-egg-cubicle-77.json) |
