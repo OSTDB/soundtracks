@@ -4741,6 +4741,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VRSO: Bare Knuckle Fighting | 274551 | [274551-vrso-bare-knuckle-fighting.json](./274551-vrso-bare-knuckle-fighting.json) |
 | Vrsus Dead | 306080 | [306080-vrsus-dead.json](./306080-vrsus-dead.json) |
 | Vrtillery | 179486 | [179486-vrtillery.json](./179486-vrtillery.json) |
+| VRtrakill | 434318 | [434318-vrtrakill.json](./434318-vrtrakill.json) |
 | VRun | 36984 | [36984-vrun.json](./36984-vrun.json) |
 | Vrun Corrupt The World | 404631 | [404631-vrun-corrupt-the-world.json](./404631-vrun-corrupt-the-world.json) |
 | VrUs | 179372 | [179372-vrus.json](./179372-vrus.json) |
