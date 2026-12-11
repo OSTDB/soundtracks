@@ -4048,6 +4048,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Receiver | 8141 | [8141-receiver.json](./8141-receiver.json) |
 | Receiver 2 | 127489 | [127489-receiver-2.json](./127489-receiver-2.json) |
 | Receiver 2 & Receiver | 394471 | [394471-receiver-2-and-receiver.json](./394471-receiver-2-and-receiver.json) |
+| Recently Extinct | 434533 | [434533-recently-extinct.json](./434533-recently-extinct.json) |
 | Recess | 406223 | [406223-recess.json](./406223-recess.json) |
 | Recess Riot | 242455 | [242455-recess-riot.json](./242455-recess-riot.json) |
 | Recesses | 317409 | [317409-recesses.json](./317409-recesses.json) |
@@ -5331,6 +5332,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reign of the Undead: Revolution | 299134 | [299134-reign-of-the-undead-revolution.json](./299134-reign-of-the-undead-revolution.json) |
 | Reign of Thunder | 65383 | [65383-reign-of-thunder.json](./65383-reign-of-thunder.json) |
 | Reign Over | 210981 | [210981-reign-over.json](./210981-reign-over.json) |
+| Reign: Wrestling Manager | 434314 | [434314-reign-wrestling-manager.json](./434314-reign-wrestling-manager.json) |
 | Reigning | 153849 | [153849-reigning.json](./153849-reigning.json) |
 | Reigning Cats | 34556 | [34556-reigning-cats.json](./34556-reigning-cats.json) |
 | Reignman | 99033 | [99033-reignman.json](./99033-reignman.json) |
@@ -11817,6 +11819,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roll It to the End | 244718 | [244718-roll-it-to-the-end.json](./244718-roll-it-to-the-end.json) |
 | Roll Mad | 397720 | [397720-roll-mad.json](./397720-roll-mad.json) |
 | Roll Me Home | 271381 | [271381-roll-me-home.json](./271381-roll-me-home.json) |
+| Roll N' Rage | 434338 | [434338-roll-n-rage.json](./434338-roll-n-rage.json) |
 | Roll Next | 425211 | [425211-roll-next.json](./425211-roll-next.json) |
 | Roll of Chaos | 423101 | [423101-roll-of-chaos.json](./423101-roll-of-chaos.json) |
 | Roll of Fate | 184456 | [184456-roll-of-fate.json](./184456-roll-of-fate.json) |
@@ -11855,6 +11858,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roll+Heart | 119718 | [119718-roll-heart.json](./119718-roll-heart.json) |
 | Rolla | 374635 | [374635-rolla.json](./374635-rolla.json) |
 | Rollage | 95667 | [95667-rollage.json](./95667-rollage.json) |
+| Rollamech | 434307 | [434307-rollamech.json](./434307-rollamech.json) |
+| Rollamon | 434306 | [434306-rollamon.json](./434306-rollamon.json) |
 | Rollance: Adventure Balls | 224106 | [224106-rollance-adventure-balls.json](./224106-rollance-adventure-balls.json) |
 | Rollaround | 13029 | [13029-rollaround.json](./13029-rollaround.json) |
 | Rollback | 149366 | [149366-rollback.json](./149366-rollback.json) |
@@ -11954,6 +11959,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RollerCoaster Tycoon: Deluxe | 36444 | [36444-rollercoaster-tycoon-deluxe.json](./36444-rollercoaster-tycoon-deluxe.json) |
 | RollerCoaster Tycoon: Loopy Landscapes | 19529 | [19529-rollercoaster-tycoon-loopy-landscapes.json](./19529-rollercoaster-tycoon-loopy-landscapes.json) |
 | RollerCoaster VR Universe | 160153 | [160153-rollercoaster-vr-universe.json](./160153-rollercoaster-vr-universe.json) |
+| Rollercoaster VR Universe 2 | 434332 | [434332-rollercoaster-vr-universe-2.json](./434332-rollercoaster-vr-universe-2.json) |
 | Rollercoaster World | 85842 | [85842-rollercoaster-world.json](./85842-rollercoaster-world.json) |
 | Rollercoaster World 2 | 230305 | [230305-rollercoaster-world-2.json](./230305-rollercoaster-world-2.json) |
 | Rollercoin | 234956 | [234956-rollercoin.json](./234956-rollercoin.json) |
