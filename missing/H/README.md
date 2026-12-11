@@ -5031,7 +5031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellevator | 165569 | [165569-hellevator.json](./165569-hellevator.json) |
 | Hellevator | 398515 | [398515-hellevator.json](./398515-hellevator.json) |
 | Hellevator | 417429 | [417429-hellevator.json](./417429-hellevator.json) |
-| Hellevator | 429314 | [429314-hellevator.json](./429314-hellevator.json) |
 | Hellevators | 286035 | [286035-hellevators.json](./286035-hellevators.json) |
 | HellFight | 265793 | [265793-hellfight.json](./265793-hellfight.json) |
 | Hellfighter | 92458 | [92458-hellfighter.json](./92458-hellfighter.json) |
