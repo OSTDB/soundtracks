@@ -4823,7 +4823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Short Way | 296510 | [296510-cat-short-way.json](./296510-cat-short-way.json) |
 | Cat Sim Online: Play With Cats | 103863 | [103863-cat-sim-online-play-with-cats.json](./103863-cat-sim-online-play-with-cats.json) |
 | Cat Simulator | 283154 | [283154-cat-simulator.json](./283154-cat-simulator.json) |
-| Cat Simulator | 429338 | [429338-cat-simulator.json](./429338-cat-simulator.json) |
 | Cat Simulator 2 | 306469 | [306469-cat-simulator-2.json](./306469-cat-simulator-2.json) |
 | Cat Simulator 2015 | 87780 | [87780-cat-simulator-2015.json](./87780-cat-simulator-2015.json) |
 | Cat Simulator: Animals on Farm | 168135 | [168135-cat-simulator-animals-on-farm.json](./168135-cat-simulator-animals-on-farm.json) |
@@ -8440,7 +8439,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chiky Poky | 221184 | [221184-chiky-poky.json](./221184-chiky-poky.json) |
 | Chikyu Kaimetsu teki B-kyu Kanojo | 63341 | [63341-chikyu-kaimetsu-teki-b-kyu-kanojo.json](./63341-chikyu-kaimetsu-teki-b-kyu-kanojo.json) |
 | Chikyuu Bouei Shoujo Iko-chan: UFO Daisakusen | 58781 | [58781-chikyuu-bouei-shoujo-iko-chan-ufo-daisakusen.json](./58781-chikyuu-bouei-shoujo-iko-chan-ufo-daisakusen.json) |
-| Chikyuu Boueigun | 429318 | [429318-chikyuu-boueigun.json](./429318-chikyuu-boueigun.json) |
 | Chikyuu Kaihou Gun ZAS | 91883 | [91883-chikyuu-kaihou-gun-zas.json](./91883-chikyuu-kaihou-gun-zas.json) |
 | Chikyuu no Arukikata DS: England '07-'08 | 269805 | [269805-chikyuu-no-arukikata-ds-england-07-08.json](./269805-chikyuu-no-arukikata-ds-england-07-08.json) |
 | Chikyuu no Arukikata DS: France '07-'08 | 269806 | [269806-chikyuu-no-arukikata-ds-france-07-08.json](./269806-chikyuu-no-arukikata-ds-france-07-08.json) |
@@ -10188,7 +10186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cinderscratch | 349820 | [349820-cinderscratch.json](./349820-cinderscratch.json) |
 | Cinderstone Online | 132149 | [132149-cinderstone-online.json](./132149-cinderstone-online.json) |
 | Cinderwake | 424950 | [424950-cinderwake.json](./424950-cinderwake.json) |
-| Cinderwake | 429430 | [429430-cinderwake.json](./429430-cinderwake.json) |
 | Cindy's Caribbean Holiday | 278862 | [278862-cindys-caribbean-holiday.json](./278862-cindys-caribbean-holiday.json) |
 | Cindy's Fashion World | 278863 | [278863-cindys-fashion-world.json](./278863-cindys-fashion-world.json) |
 | Cindy's Sundaes | 52736 | [52736-cindys-sundaes.json](./52736-cindys-sundaes.json) |
@@ -11120,7 +11117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clam Man 2: Open Mic | 150779 | [150779-clam-man-2-open-mic.json](./150779-clam-man-2-open-mic.json) |
 | Clamb | 278553 | [278553-clamb.json](./278553-clamb.json) |
 | Clamber | 414398 | [414398-clamber.json](./414398-clamber.json) |
-| Clamber | 429367 | [429367-clamber.json](./429367-clamber.json) |
 | Clampship | 244413 | [244413-clampship.json](./244413-clampship.json) |
 | Clan and Crown | 402939 | [402939-clan-and-crown.json](./402939-clan-and-crown.json) |
 | Clan Duramont | 357160 | [357160-clan-duramont.json](./357160-clan-duramont.json) |
@@ -12776,7 +12772,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coasterama | 372830 | [372830-coasterama.json](./372830-coasterama.json) |
 | CoasterMania | 253164 | [253164-coastermania.json](./253164-coastermania.json) |
 | Coastiality | 96668 | [96668-coastiality.json](./96668-coastiality.json) |
-| Coasting | 429308 | [429308-coasting.json](./429308-coasting.json) |
 | Coastline | 209703 | [209703-coastline.json](./209703-coastline.json) |
 | Coastline Flight Simulator | 154006 | [154006-coastline-flight-simulator.json](./154006-coastline-flight-simulator.json) |
 | Coastline Survival | 236556 | [236556-coastline-survival.json](./236556-coastline-survival.json) |
@@ -13735,7 +13730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Collisions: Cosmic Geometry | 346925 | [346925-collisions-cosmic-geometry.json](./346925-collisions-cosmic-geometry.json) |
 | Collisus | 149736 | [149736-collisus.json](./149736-collisus.json) |
 | Colloc | 120424 | [120424-colloc.json](./120424-colloc.json) |
-| Collusion | 429428 | [429428-collusion.json](./429428-collusion.json) |
 | Colmen's Quest | 175955 | [175955-colmens-quest.json](./175955-colmens-quest.json) |
 | Colo Grid Zation | 110543 | [110543-colo-grid-zation.json](./110543-colo-grid-zation.json) |
 | Colo Moon | 309392 | [309392-colo-moon.json](./309392-colo-moon.json) |
@@ -15393,7 +15387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conan the mighty pig | 32411 | [32411-conan-the-mighty-pig.json](./32411-conan-the-mighty-pig.json) |
 | Conan Unconquered | 113208 | [113208-conan-unconquered.json](./113208-conan-unconquered.json) |
 | Conan: Hall of Volta | 25820 | [25820-conan-hall-of-volta.json](./25820-conan-hall-of-volta.json) |
-| Conan: The Black Pyramid | 429372 | [429372-conan-the-black-pyramid.json](./429372-conan-the-black-pyramid.json) |
 | Conarium | 24856 | [24856-conarium.json](./24856-conarium.json) |
 | Conatus: Forgotten Depths | 412216 | [412216-conatus-forgotten-depths.json](./412216-conatus-forgotten-depths.json) |
 | Conbunn Cardboard | 204099 | [204099-conbunn-cardboard.json](./204099-conbunn-cardboard.json) |
@@ -15886,7 +15879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Console Archives: Crazy Climber | 418714 | [418714-console-archives-crazy-climber.json](./418714-console-archives-crazy-climber.json) |
 | Console Archives: Dezaemon | 391963 | [391963-console-archives-dezaemon.json](./391963-console-archives-dezaemon.json) |
 | Console Archives: Doraemon | 388444 | [388444-console-archives-doraemon.json](./388444-console-archives-doraemon.json) |
-| Console Archives: Elevator Action | 429423 | [429423-console-archives-elevator-action.json](./429423-console-archives-elevator-action.json) |
 | Console Archives: Geki-Oh ShienRyu | 403301 | [403301-console-archives-geki-oh-shienryu.json](./403301-console-archives-geki-oh-shienryu.json) |
 | Console Archives: Hercules no Eikou II - Taitan no Metsubou | 410364 | [410364-console-archives-hercules-no-eikou-ii-taitan-no-metsubou.json](./410364-console-archives-hercules-no-eikou-ii-taitan-no-metsubou.json) |
 | Console Archives: Ishin no Arashi | 398773 | [398773-console-archives-ishin-no-arashi.json](./398773-console-archives-ishin-no-arashi.json) |
@@ -20920,7 +20912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowd Simulator | 121776 | [121776-crowd-simulator.json](./121776-crowd-simulator.json) |
 | Crowd Simulator: Long Way to Go | 170581 | [170581-crowd-simulator-long-way-to-go.json](./170581-crowd-simulator-long-way-to-go.json) |
 | Crowd Smashers | 29176 | [29176-crowd-smashers.json](./29176-crowd-smashers.json) |
-| Crowdcheck.io | 429440 | [429440-crowdcheck-io.json](./429440-crowdcheck-io.json) |
 | Crowded Blue Dot | 168636 | [168636-crowded-blue-dot.json](./168636-crowded-blue-dot.json) |
 | Crowded Dungeon Crawler | 182993 | [182993-crowded-dungeon-crawler.json](./182993-crowded-dungeon-crawler.json) |
 | Crowded House | 387430 | [387430-crowded-house.json](./387430-crowded-house.json) |
@@ -22106,7 +22097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cube's Kaizo World 2 | 338842 | [338842-cubes-kaizo-world-2.json](./338842-cubes-kaizo-world-2.json) |
 | Cube's Kaizo World 3 | 338843 | [338843-cubes-kaizo-world-3.json](./338843-cubes-kaizo-world-3.json) |
 | Cube's Kaizo World 4 | 338844 | [338844-cubes-kaizo-world-4.json](./338844-cubes-kaizo-world-4.json) |
-| Cube's Quest | 429324 | [429324-cubes-quest.json](./429324-cubes-quest.json) |
 | Cube1 vs. Cube2 | 364737 | [364737-cube1-vs-cube2.json](./364737-cube1-vs-cube2.json) |
 | CubeBall VR | 28806 | [28806-cubeball-vr.json](./28806-cubeball-vr.json) |
 | Cubebam | 284981 | [284981-cubebam.json](./284981-cubebam.json) |
