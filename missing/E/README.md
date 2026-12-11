@@ -1913,7 +1913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ego in a Coma | 141616 | [141616-ego-in-a-coma.json](./141616-ego-in-a-coma.json) |
 | Ego Joe the Idiot Mall Cop | 181199 | [181199-ego-joe-the-idiot-mall-cop.json](./181199-ego-joe-the-idiot-mall-cop.json) |
 | Ego League | 373768 | [373768-ego-league.json](./373768-ego-league.json) |
-| Ego Lifting Simulator | 429306 | [429306-ego-lifting-simulator.json](./429306-ego-lifting-simulator.json) |
 | Ego Protocol | 33930 | [33930-ego-protocol.json](./33930-ego-protocol.json) |
 | Ego Protocol: Remastered | 144688 | [144688-ego-protocol-remastered.json](./144688-ego-protocol-remastered.json) |
 | Ego's Spark | 280158 | [280158-egos-spark.json](./280158-egos-spark.json) |
@@ -4710,7 +4709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Engine Room | 305449 | [305449-engine-room.json](./305449-engine-room.json) |
 | Engine Room | 47266 | [47266-engine-room.json](./47266-engine-room.json) |
 | Engine Sentai Go-Onger: Mach de Oboeru! Aiueo!! | 123618 | [123618-engine-sentai-go-onger-mach-de-oboeru-aiueo.json](./123618-engine-sentai-go-onger-mach-de-oboeru-aiueo.json) |
-| Engine8 | 429426 | [429426-engine8.json](./429426-engine8.json) |
 | Engineer Alpha | 192521 | [192521-engineer-alpha.json](./192521-engineer-alpha.json) |
 | Engineer Arena | 121269 | [121269-engineer-arena.json](./121269-engineer-arena.json) |
 | Engineer Humpty | 14054 | [14054-engineer-humpty.json](./14054-engineer-humpty.json) |
@@ -6430,7 +6428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape The Evil | 297093 | [297093-escape-the-evil.json](./297093-escape-the-evil.json) |
 | Escape the Exomoon | 415419 | [415419-escape-the-exomoon.json](./415419-escape-the-exomoon.json) |
 | Escape the Farm | 274486 | [274486-escape-the-farm.json](./274486-escape-the-farm.json) |
-| Escape the Flood! | 429326 | [429326-escape-the-flood.json](./429326-escape-the-flood.json) |
 | Escape the Floor | 329011 | [329011-escape-the-floor.json](./329011-escape-the-floor.json) |
 | Escape The Forest | 301828 | [301828-escape-the-forest.json](./301828-escape-the-forest.json) |
 | Escape the Game | 25848 | [25848-escape-the-game.json](./25848-escape-the-game.json) |
@@ -7222,7 +7219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Etos | 260546 | [260546-etos.json](./260546-etos.json) |
 | Etrange Overlord | 376699 | [376699-etrange-overlord.json](./376699-etrange-overlord.json) |
 | Etrange Overlord: Launch Edition | 401968 | [401968-etrange-overlord-launch-edition.json](./401968-etrange-overlord-launch-edition.json) |
-| Etranger In the City of Doom | 429302 | [429302-etranger-in-the-city-of-doom.json](./429302-etranger-in-the-city-of-doom.json) |
 | Etre | 270182 | [270182-etre.json](./270182-etre.json) |
 | Etrian Mystery Dungeon | 8607 | [8607-etrian-mystery-dungeon.json](./8607-etrian-mystery-dungeon.json) |
 | Etrian Mystery Dungeon 2 | 27960 | [27960-etrian-mystery-dungeon-2.json](./27960-etrian-mystery-dungeon-2.json) |
@@ -8378,6 +8374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evo Pop: Virus DLC | 373411 | [373411-evo-pop-virus-dlc.json](./373411-evo-pop-virus-dlc.json) |
 | Evo Q | 284141 | [284141-evo-q.json](./284141-evo-q.json) |
 | EVO RNG | 427416 | [427416-evo-rng.json](./427416-evo-rng.json) |
+| Evo's Space Adventures | 433751 | [433751-evos-space-adventures.json](./433751-evos-space-adventures.json) |
 | Evo\Wave | 144614 | [144614-evo-wave.json](./144614-evo-wave.json) |
 | EvoBots | 315713 | [315713-evobots.json](./315713-evobots.json) |
 | Evocation | 107817 | [107817-evocation.json](./107817-evocation.json) |
