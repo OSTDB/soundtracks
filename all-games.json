@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-11T09:25:58.271Z",
-  "total_soundtracks": 4084,
+  "generated_at": "2026-12-11T11:15:56.043Z",
+  "total_soundtracks": 4085,
   "games": [
     {
       "igdb_id": 292844,
@@ -42743,6 +42743,20 @@
         {
           "album_name": "Super Motherload OST",
           "spotify_url": "https://open.spotify.com/album/5huaCrlbrMOvro817ryhOS",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 429498,
+      "game_name": "Super Slime",
+      "game_url": "https://ostdb.net/games/super-slime",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27387f5b3ac362153cfedec53cd",
+      "albums": [
+        {
+          "album_name": "Super Slime (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2DfL8E8dJExIM5SkmyyZdz",
           "apple_music_url": "",
           "album_link_url": ""
         }
