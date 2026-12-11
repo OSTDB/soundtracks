@@ -2541,6 +2541,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zone Trip | 264036 | [264036-zone-trip.json](./264036-zone-trip.json) |
 | Zone Warrior | 130079 | [130079-zone-warrior.json](./130079-zone-warrior.json) |
 | Zone X | 141295 | [141295-zone-x.json](./141295-zone-x.json) |
+| Zone X23 | 434326 | [434326-zone-x23.json](./434326-zone-x23.json) |
 | Zone Z | 223882 | [223882-zone-z.json](./223882-zone-z.json) |
 | Zone-0 | 357702 | [357702-zone-0.json](./357702-zone-0.json) |
 | Zone.E | 244193 | [244193-zone-e.json](./244193-zone-e.json) |
