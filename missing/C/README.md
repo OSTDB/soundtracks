@@ -2905,6 +2905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Town | 333966 | [333966-card-town.json](./333966-card-town.json) |
 | Card Trainer | 400869 | [400869-card-trainer.json](./400869-card-trainer.json) |
 | Card Wars Kingdom | 57779 | [57779-card-wars-kingdom.json](./57779-card-wars-kingdom.json) |
+| Card Werewolf: Buzzrow Academy | 434196 | [434196-card-werewolf-buzzrow-academy.json](./434196-card-werewolf-buzzrow-academy.json) |
 | Card Wizard | 381123 | [381123-card-wizard.json](./381123-card-wizard.json) |
 | Card World | 365048 | [365048-card-world.json](./365048-card-world.json) |
 | Card X Monster | 212747 | [212747-card-x-monster.json](./212747-card-x-monster.json) |
@@ -3176,6 +3177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cargo | 222774 | [222774-cargo.json](./222774-cargo.json) |
 | Cargo | 312566 | [312566-cargo.json](./312566-cargo.json) |
 | Cargo 19 | 325632 | [325632-cargo-19.json](./325632-cargo-19.json) |
+| Cargo Ahoy | 434092 | [434092-cargo-ahoy.json](./434092-cargo-ahoy.json) |
 | Cargo Bay Deluxe | 92799 | [92799-cargo-bay-deluxe.json](./92799-cargo-bay-deluxe.json) |
 | Cargo Breach | 372575 | [372575-cargo-breach.json](./372575-cargo-breach.json) |
 | Cargo Breach | 72511 | [72511-cargo-breach.json](./72511-cargo-breach.json) |
@@ -9533,6 +9535,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Wonderland 9 | 417623 | [417623-christmas-wonderland-9.json](./417623-christmas-wonderland-9.json) |
 | Christmas Yarn 2 | 278699 | [278699-christmas-yarn-2.json](./278699-christmas-yarn-2.json) |
 | Christmas Yarn 3: Collector's Edition | 337271 | [337271-christmas-yarn-3-collectors-edition.json](./337271-christmas-yarn-3-collectors-edition.json) |
+| Christmas Yarn 5 | 434075 | [434075-christmas-yarn-5.json](./434075-christmas-yarn-5.json) |
 | Christmas: Dark Side | 286006 | [286006-christmas-dark-side.json](./286006-christmas-dark-side.json) |
 | Christmasdius | 63887 | [63887-christmasdius.json](./63887-christmasdius.json) |
 | Christmasing Around | 434020 | [434020-christmasing-around.json](./434020-christmasing-around.json) |
@@ -15711,6 +15714,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Connected Hearts: The Full Moon Curse - Collector's Edition | 187847 | [187847-connected-hearts-the-full-moon-curse-collectors-edition.json](./187847-connected-hearts-the-full-moon-curse-collectors-edition.json) |
 | Connected Hearts: The Musketeers Saga - Collector's Edition | 235567 | [235567-connected-hearts-the-musketeers-saga-collectors-edition.json](./235567-connected-hearts-the-musketeers-saga-collectors-edition.json) |
 | Connected Hearts: The Musketeers Saga - DLC | 239149 | [239149-connected-hearts-the-musketeers-saga-dlc.json](./239149-connected-hearts-the-musketeers-saga-dlc.json) |
+| Connected Hearts: Vanished Beauty | 434071 | [434071-connected-hearts-vanished-beauty.json](./434071-connected-hearts-vanished-beauty.json) |
 | Connected Hearts: Vanished Beauty - Collector's Edition | 421094 | [421094-connected-hearts-vanished-beauty-collectors-edition.json](./421094-connected-hearts-vanished-beauty-collectors-edition.json) |
 | Connected through fate | 219227 | [219227-connected-through-fate.json](./219227-connected-through-fate.json) |
 | Connected Towers | 149864 | [149864-connected-towers.json](./149864-connected-towers.json) |
@@ -22472,6 +22476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Culinarium | 322168 | [322168-culinarium.json](./322168-culinarium.json) |
 | Culinary Construct | 397217 | [397217-culinary-construct.json](./397217-culinary-construct.json) |
 | Culinary Cooking Master Simulator | 300860 | [300860-culinary-cooking-master-simulator.json](./300860-culinary-cooking-master-simulator.json) |
+| Culinary Secrets: Hidden Object Stories | 434073 | [434073-culinary-secrets-hidden-object-stories.json](./434073-culinary-secrets-hidden-object-stories.json) |
 | Culinary Survivors | 264676 | [264676-culinary-survivors.json](./264676-culinary-survivors.json) |
 | Culinary Tour | 328120 | [328120-culinary-tour.json](./328120-culinary-tour.json) |
 | Culinary Wizard | 351528 | [351528-culinary-wizard.json](./351528-culinary-wizard.json) |
