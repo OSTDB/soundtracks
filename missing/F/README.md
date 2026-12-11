@@ -8243,7 +8243,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights Before Freddy's 2 | 388376 | [388376-five-nights-before-freddys-2.json](./388376-five-nights-before-freddys-2.json) |
 | Five Nights in Anime | 47051 | [47051-five-nights-in-anime.json](./47051-five-nights-in-anime.json) |
 | Five Nights in Anime 2 | 165200 | [165200-five-nights-in-anime-2.json](./165200-five-nights-in-anime-2.json) |
-| Five Nights in Anime: Reborn | 430008 | [430008-five-nights-in-anime-reborn.json](./430008-five-nights-in-anime-reborn.json) |
 | Five Nights in Minecraft | 417036 | [417036-five-nights-in-minecraft.json](./417036-five-nights-in-minecraft.json) |
 | Five Nights in Minecraft 2 | 417048 | [417048-five-nights-in-minecraft-2.json](./417048-five-nights-in-minecraft-2.json) |
 | Five Nights in Minecraft 3 | 417053 | [417053-five-nights-in-minecraft-3.json](./417053-five-nights-in-minecraft-3.json) |
