@@ -73,7 +73,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yager | 6255 | [6255-yager.json](./6255-yager.json) |
 | Yago, the Coquerrestrial | 75323 | [75323-yago-the-coquerrestrial.json](./75323-yago-the-coquerrestrial.json) |
 | YAGS: Falling For You | 228069 | [228069-yags-falling-for-you.json](./228069-yags-falling-for-you.json) |
-| Yagyuu Zanmaroku: Call of the Grimodar | 429866 | [429866-yagyuu-zanmaroku-call-of-the-grimodar.json](./429866-yagyuu-zanmaroku-call-of-the-grimodar.json) |
 | Yagzz! | 343336 | [343336-yagzz.json](./343336-yagzz.json) |
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. | 11741 | [11741-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru.json](./11741-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru.json) |
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. & Zoku Omatome Set | 77499 | [77499-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-and-zoku-omatome-set.json](./77499-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-and-zoku-omatome-set.json) |
@@ -403,7 +402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yarudora Series Vol. 3: Sampaguita | 79349 | [79349-yarudora-series-vol-3-sampaguita.json](./79349-yarudora-series-vol-3-sampaguita.json) |
 | Yarudora Series Vol. 4: Yukiwari no Hana | 79348 | [79348-yarudora-series-vol-4-yukiwari-no-hana.json](./79348-yarudora-series-vol-4-yukiwari-no-hana.json) |
 | YAS: Yet Another Shooter | 219373 | [219373-yas-yet-another-shooter.json](./219373-yas-yet-another-shooter.json) |
-| Yasa | 429832 | [429832-yasa.json](./429832-yasa.json) |
 | Yasa Pets School | 107553 | [107553-yasa-pets-school.json](./107553-yasa-pets-school.json) |
 | Yasa Pets Village | 97048 | [97048-yasa-pets-village.json](./97048-yasa-pets-village.json) |
 | Yasai Game | 294895 | [294895-yasai-game.json](./294895-yasai-game.json) |
@@ -1429,7 +1427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You, Calligrapher | 148448 | [148448-you-calligrapher.json](./148448-you-calligrapher.json) |
 | You, Error. | 390716 | [390716-you-error.json](./390716-you-error.json) |
 | You, Me and Empty Words | 150153 | [150153-you-me-and-empty-words.json](./150153-you-me-and-empty-words.json) |
-| You, Me, and a Beautiful Lie: Classic Remaster | 429751 | [429751-you-me-and-a-beautiful-lie-classic-remaster.json](./429751-you-me-and-a-beautiful-lie-classic-remaster.json) |
 | You, Me, and the Cubes | 21114 | [21114-you-me-and-the-cubes.json](./21114-you-me-and-the-cubes.json) |
 | You, With Me: A Kinetic Novel | 90490 | [90490-you-with-me-a-kinetic-novel.json](./90490-you-with-me-a-kinetic-novel.json) |
 | You, you've got me wrong! | 82683 | [82683-you-youve-got-me-wrong.json](./82683-you-youve-got-me-wrong.json) |
