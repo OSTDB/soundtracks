@@ -1856,7 +1856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keepers of Vyrellia | 383332 | [383332-keepers-of-vyrellia.json](./383332-keepers-of-vyrellia.json) |
 | Keepers: Fractured Realities | 399398 | [399398-keepers-fractured-realities.json](./399398-keepers-fractured-realities.json) |
 | Keepers' Dissension: Unchained | 429161 | [429161-keepers-dissension-unchained.json](./429161-keepers-dissension-unchained.json) |
-| Keepguard | 429698 | [429698-keepguard.json](./429698-keepguard.json) |
 | Keeping It Shrimple | 236544 | [236544-keeping-it-shrimple.json](./236544-keeping-it-shrimple.json) |
 | Keeping SNES Alive | 306132 | [306132-keeping-snes-alive.json](./306132-keeping-snes-alive.json) |
 | Keeping You Close | 419320 | [419320-keeping-you-close.json](./419320-keeping-you-close.json) |
@@ -2321,7 +2320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keybort | 389700 | [389700-keybort.json](./389700-keybort.json) |
 | KeyBreach | 389690 | [389690-keybreach.json](./389690-keybreach.json) |
 | Keycap Keycap! | 420975 | [420975-keycap-keycap.json](./420975-keycap-keycap.json) |
-| Keycap: Tidy Up! | 429782 | [429782-keycap-tidy-up.json](./429782-keycap-tidy-up.json) |
 | KeyCars | 134768 | [134768-keycars.json](./134768-keycars.json) |
 | Keychain | 305294 | [305294-keychain.json](./305294-keychain.json) |
 | Keyclash | 386420 | [386420-keyclash.json](./386420-keyclash.json) |
@@ -2506,7 +2504,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kick the Boss's Ass | 301977 | [301977-kick-the-bosss-ass.json](./301977-kick-the-bosss-ass.json) |
 | Kick the Brick | 103937 | [103937-kick-the-brick.json](./103937-kick-the-brick.json) |
 | Kick the Buddy | 23924 | [23924-kick-the-buddy.json](./23924-kick-the-buddy.json) |
-| Kick the Buddy | 429889 | [429889-kick-the-buddy.json](./429889-kick-the-buddy.json) |
 | Kick The Buddy 3D | 413473 | [413473-kick-the-buddy-3d.json](./413473-kick-the-buddy-3d.json) |
 | Kick the Buddy: Forever | 331673 | [331673-kick-the-buddy-forever.json](./331673-kick-the-buddy-forever.json) |
 | Kick The Buddy: No Mercy | 413474 | [413474-kick-the-buddy-no-mercy.json](./413474-kick-the-buddy-no-mercy.json) |
@@ -5458,7 +5455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knighty Night | 118920 | [118920-knighty-night.json](./118920-knighty-night.json) |
 | Knighty Night | 119027 | [119027-knighty-night.json](./119027-knighty-night.json) |
 | Knighventure | 352318 | [352318-knighventure.json](./352318-knighventure.json) |
-| Knit Knit: Tidy Up Together | 429790 | [429790-knit-knit-tidy-up-together.json](./429790-knit-knit-tidy-up-together.json) |
 | Knit-Wit | 254207 | [254207-knit-wit.json](./254207-knit-wit.json) |
 | Knitewings | 391643 | [391643-knitewings.json](./391643-knitewings.json) |
 | Knither Special | 41730 | [41730-knither-special.json](./41730-knither-special.json) |
@@ -5679,7 +5675,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kobolok | 167450 | [167450-kobolok.json](./167450-kobolok.json) |
 | Koboo: The Tree Spirit | 152679 | [152679-koboo-the-tree-spirit.json](./152679-koboo-the-tree-spirit.json) |
 | Koboomballs | 112845 | [112845-koboomballs.json](./112845-koboomballs.json) |
-| KoBRasil | 429966 | [429966-kobrasil.json](./429966-kobrasil.json) |
 | Kobuta Survivor | 373254 | [373254-kobuta-survivor.json](./373254-kobuta-survivor.json) |
 | Kobyashi Naru | 52204 | [52204-kobyashi-naru.json](./52204-kobyashi-naru.json) |
 | KochiKame: Ryo-san's Billion-yen Beat | 402892 | [402892-kochikame-ryo-sans-billion-yen-beat.json](./402892-kochikame-ryo-sans-billion-yen-beat.json) |
