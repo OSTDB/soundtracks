@@ -2134,7 +2134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If We Were Allowed To VIsit | 350976 | [350976-if-we-were-allowed-to-visit.json](./350976-if-we-were-allowed-to-visit.json) |
 | If you became a beautiful doll and were picked up by a perverted nerd | 82703 | [82703-if-you-became-a-beautiful-doll-and-were-picked-up-by-a-perverted-nerd.json](./82703-if-you-became-a-beautiful-doll-and-were-picked-up-by-a-perverted-nerd.json) |
 | If you became a toyboy doll and were picked up by a girl with perverted personality | 83028 | [83028-if-you-became-a-toyboy-doll-and-were-picked-up-by-a-girl-with-perverted-personality.json](./83028-if-you-became-a-toyboy-doll-and-were-picked-up-by-a-girl-with-perverted-personality.json) |
-| If You Die, You Die! | 429872 | [429872-if-you-die-you-die.json](./429872-if-you-die-you-die.json) |
 | If You Go Down in the Woods Today | 152703 | [152703-if-you-go-down-in-the-woods-today.json](./152703-if-you-go-down-in-the-woods-today.json) |
 | If You Had One Shot | 364629 | [364629-if-you-had-one-shot.json](./364629-if-you-had-one-shot.json) |
 | If You Joined the Rugby Club... | 82698 | [82698-if-you-joined-the-rugby-club.json](./82698-if-you-joined-the-rugby-club.json) |
@@ -5932,7 +5931,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interwoven Emotions | 302836 | [302836-interwoven-emotions.json](./302836-interwoven-emotions.json) |
 | Intesa Vincente | 341899 | [341899-intesa-vincente.json](./341899-intesa-vincente.json) |
 | Intexistentance | 180561 | [180561-intexistentance.json](./180561-intexistentance.json) |
-| InTheLake | 429849 | [429849-inthelake.json](./429849-inthelake.json) |
 | Inti Creates Gold Archive Collection | 319667 | [319667-inti-creates-gold-archive-collection.json](./319667-inti-creates-gold-archive-collection.json) |
 | Intimate Abode | 302475 | [302475-intimate-abode.json](./302475-intimate-abode.json) |
 | Intimate Codex | 219375 | [219375-intimate-codex.json](./219375-intimate-codex.json) |
