@@ -1835,6 +1835,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Portal Guardian | 118372 | [118372-idle-portal-guardian.json](./118372-idle-portal-guardian.json) |
 | Idle Power | 245351 | [245351-idle-power.json](./245351-idle-power.json) |
 | Idle Progress | 275942 | [275942-idle-progress.json](./275942-idle-progress.json) |
+| Idle Puzzler | 434525 | [434525-idle-puzzler.json](./434525-idle-puzzler.json) |
 | Idle Quest Giver | 247210 | [247210-idle-quest-giver.json](./247210-idle-quest-giver.json) |
 | Idle Quest Simulator | 390058 | [390058-idle-quest-simulator.json](./390058-idle-quest-simulator.json) |
 | Idle Racing GO: Car Clicker Tycoon | 113604 | [113604-idle-racing-go-car-clicker-tycoon.json](./113604-idle-racing-go-car-clicker-tycoon.json) |
@@ -4924,6 +4925,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inkbound: Supporter Pack - The Starship of Terrors | 272968 | [272968-inkbound-supporter-pack-the-starship-of-terrors.json](./272968-inkbound-supporter-pack-the-starship-of-terrors.json) |
 | Inkbound: Supporter Pack - The Story Begins | 272969 | [272969-inkbound-supporter-pack-the-story-begins.json](./272969-inkbound-supporter-pack-the-story-begins.json) |
 | Inkbowser.exe | 283097 | [283097-inkbowser-exe.json](./283097-inkbowser-exe.json) |
+| InkBrawl | 434324 | [434324-inkbrawl.json](./434324-inkbrawl.json) |
 | InkBrush: The Demon Wars | 348477 | [348477-inkbrush-the-demon-wars.json](./348477-inkbrush-the-demon-wars.json) |
 | Inked | 96278 | [96278-inked.json](./96278-inked.json) |
 | InKeepers | 347437 | [347437-inkeepers.json](./347437-inkeepers.json) |
@@ -5402,6 +5404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Instant Anastasia | 356833 | [356833-instant-anastasia.json](./356833-instant-anastasia.json) |
 | Instant Armory | 303587 | [303587-instant-armory.json](./303587-instant-armory.json) |
 | Instant Artist: Puzzle Mashup | 193016 | [193016-instant-artist-puzzle-mashup.json](./193016-instant-artist-puzzle-mashup.json) |
+| Instant Auction | 434541 | [434541-instant-auction.json](./434541-instant-auction.json) |
 | Instant Brain | 47483 | [47483-instant-brain.json](./47483-instant-brain.json) |
 | Instant Chef Party | 139570 | [139570-instant-chef-party.json](./139570-instant-chef-party.json) |
 | Instant Chess | 107029 | [107029-instant-chess.json](./107029-instant-chess.json) |
@@ -6134,6 +6137,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intruder | 313504 | [313504-intruder.json](./313504-intruder.json) |
 | Intruder | 378208 | [378208-intruder.json](./378208-intruder.json) |
 | Intruder | 40011 | [40011-intruder.json](./40011-intruder.json) |
+| Intruder | 434343 | [434343-intruder.json](./434343-intruder.json) |
 | Intruder | 62113 | [62113-intruder.json](./62113-intruder.json) |
 | Intruder -Sakura Yashiki no Tansaku- | 138224 | [138224-intruder-sakura-yashiki-no-tansaku.json](./138224-intruder-sakura-yashiki-no-tansaku.json) |
 | Intruder Alert | 279486 | [279486-intruder-alert.json](./279486-intruder-alert.json) |
