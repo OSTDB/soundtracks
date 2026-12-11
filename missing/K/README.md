@@ -3435,7 +3435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kinetik | 41060 | [41060-kinetik.json](./41060-kinetik.json) |
 | Kinetika | 419204 | [419204-kinetika.json](./419204-kinetika.json) |
 | Kinetiks | 410072 | [410072-kinetiks.json](./410072-kinetiks.json) |
-| Kinetile | 429362 | [429362-kinetile.json](./429362-kinetile.json) |
 | Kinetix / Dynamix | 79461 | [79461-kinetix-dynamix.json](./79461-kinetix-dynamix.json) |
 | Kinetype | 398366 | [398366-kinetype.json](./398366-kinetype.json) |
 | Kinfolk | 379418 | [379418-kinfolk.json](./379418-kinfolk.json) |
@@ -6213,7 +6212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koori No Bohyou: Ichiryuuwa, 3-Dome No Junan | 56750 | [56750-koori-no-bohyou-ichiryuuwa-3-dome-no-junan.json](./56750-koori-no-bohyou-ichiryuuwa-3-dome-no-junan.json) |
 | Koori no Haka Ichiyanagi Nagomu, Sandome no Junan | 124635 | [124635-koori-no-haka-ichiyanagi-nagomu-sandome-no-junan.json](./124635-koori-no-haka-ichiyanagi-nagomu-sandome-no-junan.json) |
 | Kooring VR Coding Adventure | 158176 | [158176-kooring-vr-coding-adventure.json](./158176-kooring-vr-coding-adventure.json) |
-| Kooring VR Wonderland: Heart Castle Crush | 429384 | [429384-kooring-vr-wonderland-heart-castle-crush.json](./429384-kooring-vr-wonderland-heart-castle-crush.json) |
 | Kooring VR Wonderland: Mecadino's Attack | 170645 | [170645-kooring-vr-wonderland-mecadinos-attack.json](./170645-kooring-vr-wonderland-mecadinos-attack.json) |
 | Kooring VR Wonderland: Red Queen's Black Magic | 195306 | [195306-kooring-vr-wonderland-red-queens-black-magic.json](./195306-kooring-vr-wonderland-red-queens-black-magic.json) |
 | KooZac | 65050 | [65050-koozac.json](./65050-koozac.json) |
