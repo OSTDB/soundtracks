@@ -485,6 +485,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Love My Job! | 177845 | [177845-i-love-my-job.json](./177845-i-love-my-job.json) |
 | I Love My Little Boy | 44029 | [44029-i-love-my-little-boy.json](./44029-i-love-my-little-boy.json) |
 | I Love My Little Girl | 84540 | [84540-i-love-my-little-girl.json](./84540-i-love-my-little-girl.json) |
+| I Love My Mom | 434081 | [434081-i-love-my-mom.json](./434081-i-love-my-mom.json) |
 | I Love My Pets | 47691 | [47691-i-love-my-pets.json](./47691-i-love-my-pets.json) |
 | I Love My Pony | 85190 | [85190-i-love-my-pony.json](./85190-i-love-my-pony.json) |
 | I Love Pasta | 252567 | [252567-i-love-pasta.json](./252567-i-love-pasta.json) |
