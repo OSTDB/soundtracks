@@ -144,6 +144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maaaaath! | 418879 | [418879-maaaaath.json](./418879-maaaaath.json) |
 | Maabus | 93258 | [93258-maabus.json](./93258-maabus.json) |
 | Maanu: Academic Version | 254908 | [254908-maanu-academic-version.json](./254908-maanu-academic-version.json) |
+| Maastunnel Simulator 2 | 434510 | [434510-maastunnel-simulator-2.json](./434510-maastunnel-simulator-2.json) |
 | Maat | 58415 | [58415-maat.json](./58415-maat.json) |
 | Mabecs International Superstar Soccer 2000 | 424356 | [424356-mabecs-international-superstar-soccer-2000.json](./424356-mabecs-international-superstar-soccer-2000.json) |
 | Mabel's Mansion | 24780 | [24780-mabels-mansion.json](./24780-mabels-mansion.json) |
@@ -2169,6 +2170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong Adventure | 147322 | [147322-mahjong-adventure.json](./147322-mahjong-adventure.json) |
 | Mahjong Aztecs Mysteries | 234187 | [234187-mahjong-aztecs-mysteries.json](./234187-mahjong-aztecs-mysteries.json) |
 | Mahjong Bengal Tiger Adventure: Summer Majong Quest Deluxe | 235282 | [235282-mahjong-bengal-tiger-adventure-summer-majong-quest-deluxe.json](./235282-mahjong-bengal-tiger-adventure-summer-majong-quest-deluxe.json) |
+| Mahjong Bloom | 434528 | [434528-mahjong-bloom.json](./434528-mahjong-bloom.json) |
 | Mahjong Business Style | 195013 | [195013-mahjong-business-style.json](./195013-mahjong-business-style.json) |
 | Mahjong by Dogmelon | 101489 | [101489-mahjong-by-dogmelon.json](./101489-mahjong-by-dogmelon.json) |
 | Mahjong Cards - Play classic mahjong solitaire with playing cards | 102830 | [102830-mahjong-cards-play-classic-mahjong-solitaire-with-playing-cards.json](./102830-mahjong-cards-play-classic-mahjong-solitaire-with-playing-cards.json) |
@@ -16157,6 +16159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Misty Puzzle | 350231 | [350231-misty-puzzle.json](./350231-misty-puzzle.json) |
 | Misty Village | 330652 | [330652-misty-village.json](./330652-misty-village.json) |
 | Misty Vol.1 | 392402 | [392402-misty-vol-1.json](./392402-misty-vol-1.json) |
+| Misty's Crystal by Numbers | 434339 | [434339-mistys-crystal-by-numbers.json](./434339-mistys-crystal-by-numbers.json) |
 | Misty's Idle Fishing | 372531 | [372531-mistys-idle-fishing.json](./372531-mistys-idle-fishing.json) |
 | Misty's Shining Blacksmithing | 212199 | [212199-mistys-shining-blacksmithing.json](./212199-mistys-shining-blacksmithing.json) |
 | Misty's Super Golf Solitaire | 339911 | [339911-mistys-super-golf-solitaire.json](./339911-mistys-super-golf-solitaire.json) |
@@ -18329,6 +18332,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Jam | 5015 | [5015-monster-jam.json](./5015-monster-jam.json) |
 | Monster Jam Battlegrounds | 53379 | [53379-monster-jam-battlegrounds.json](./53379-monster-jam-battlegrounds.json) |
 | Monster Jam Game | 260194 | [260194-monster-jam-game.json](./260194-monster-jam-game.json) |
+| Monster Jam Mania | 434304 | [434304-monster-jam-mania.json](./434304-monster-jam-mania.json) |
 | Monster Jam Showdown | 289698 | [289698-monster-jam-showdown.json](./289698-monster-jam-showdown.json) |
 | Monster Jam Showdown: Bad News Travels Fast | 339291 | [339291-monster-jam-showdown-bad-news-travels-fast.json](./339291-monster-jam-showdown-bad-news-travels-fast.json) |
 | Monster Jam Showdown: Big Air Edition | 308808 | [308808-monster-jam-showdown-big-air-edition.json](./308808-monster-jam-showdown-big-air-edition.json) |
@@ -20868,6 +20872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mountain Maniac | 66104 | [66104-mountain-maniac.json](./66104-mountain-maniac.json) |
 | Mountain Maniac Xmas | 396423 | [396423-mountain-maniac-xmas.json](./396423-mountain-maniac-xmas.json) |
 | Mountain Mind | 29356 | [29356-mountain-mind.json](./29356-mountain-mind.json) |
+| Mountain Mover | 434328 | [434328-mountain-mover.json](./434328-mountain-mover.json) |
 | Mountain of Ape | 249622 | [249622-mountain-of-ape.json](./249622-mountain-of-ape.json) |
 | Mountain Offroad Simulator | 208521 | [208521-mountain-offroad-simulator.json](./208521-mountain-offroad-simulator.json) |
 | Mountain Parkour | 236588 | [236588-mountain-parkour.json](./236588-mountain-parkour.json) |
@@ -21899,6 +21904,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Muggo! | 237510 | [237510-muggo.json](./237510-muggo.json) |
 | Mughaan | 238522 | [238522-mughaan.json](./238522-mughaan.json) |
 | Mughamarat Saltooh | 404776 | [404776-mughamarat-saltooh.json](./404776-mughamarat-saltooh.json) |
+| Mugkeeper: Tidy Up the Grand Mug Hall! | 434556 | [434556-mugkeeper-tidy-up-the-grand-mug-hall.json](./434556-mugkeeper-tidy-up-the-grand-mug-hall.json) |
 | Mugogy Jump | 298300 | [298300-mugogy-jump.json](./298300-mugogy-jump.json) |
 | Mugsters | 68364 | [68364-mugsters.json](./68364-mugsters.json) |
 | Mugsy | 25719 | [25719-mugsy.json](./25719-mugsy.json) |
