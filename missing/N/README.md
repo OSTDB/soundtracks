@@ -954,6 +954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nash Racing: 70 Seconds Left | 367163 | [367163-nash-racing-70-seconds-left.json](./367163-nash-racing-70-seconds-left.json) |
 | Nash Racing: Battle | 294069 | [294069-nash-racing-battle.json](./294069-nash-racing-battle.json) |
 | Nash Racing: Pursuit | 226031 | [226031-nash-racing-pursuit.json](./226031-nash-racing-pursuit.json) |
+| Nasha Masha i Volshebnyy Orekh | 433371 | [433371-nasha-masha-i-volshebnyy-orekh.json](./433371-nasha-masha-i-volshebnyy-orekh.json) |
 | NashBored | 113449 | [113449-nashbored.json](./113449-nashbored.json) |
 | Nashi-jiru Busha! Funasshi vs. Dragons | 222481 | [222481-nashi-jiru-busha-funasshi-vs-dragons.json](./222481-nashi-jiru-busha-funasshi-vs-dragons.json) |
 | Nashijiru Action! Funassyi no Yukai na Ohanassyi | 222508 | [222508-nashijiru-action-funassyi-no-yukai-na-ohanassyi.json](./222508-nashijiru-action-funassyi-no-yukai-na-ohanassyi.json) |
@@ -4162,7 +4163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nexus War: Civilization | 259624 | [259624-nexus-war-civilization.json](./259624-nexus-war-civilization.json) |
 | Nexus Wars | 295081 | [295081-nexus-wars.json](./295081-nexus-wars.json) |
 | Nexus: Eternal Ruin | 424971 | [424971-nexus-eternal-ruin.json](./424971-nexus-eternal-ruin.json) |
-| Nexus: Les Archives du Multivers | 429899 | [429899-nexus-les-archives-du-multivers.json](./429899-nexus-les-archives-du-multivers.json) |
 | NeXus: One Core | 10596 | [10596-nexus-one-core.json](./10596-nexus-one-core.json) |
 | Nexus: Quantum Industries | 414080 | [414080-nexus-quantum-industries.json](./414080-nexus-quantum-industries.json) |
 | Nexus: The Jupiter Incident | 14828 | [14828-nexus-the-jupiter-incident.json](./14828-nexus-the-jupiter-incident.json) |
@@ -6681,12 +6681,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No More Heroes III | 119387 | [119387-no-more-heroes-iii.json](./119387-no-more-heroes-iii.json) |
 | No More Heroes III: Day 1 Edition | 198394 | [198394-no-more-heroes-iii-day-1-edition.json](./198394-no-more-heroes-iii-day-1-edition.json) |
 | No More Heroes III: Digital Deluxe Edition | 221460 | [221460-no-more-heroes-iii-digital-deluxe-edition.json](./221460-no-more-heroes-iii-digital-deluxe-edition.json) |
-| No More Heroes: Glastonbury-hen | 429944 | [429944-no-more-heroes-glastonbury-hen.json](./429944-no-more-heroes-glastonbury-hen.json) |
 | No More Heroes: Heroes' Paradise | 7124 | [7124-no-more-heroes-heroes-paradise.json](./7124-no-more-heroes-heroes-paradise.json) |
 | No More Heroes: Naomi Hook | 355548 | [355548-no-more-heroes-naomi-hook.json](./355548-no-more-heroes-naomi-hook.json) |
 | No More Heroes: Red Zone Edition | 116373 | [116373-no-more-heroes-red-zone-edition.json](./116373-no-more-heroes-red-zone-edition.json) |
-| No More Heroes: Schpeltiger-hen | 429943 | [429943-no-more-heroes-schpeltiger-hen.json](./429943-no-more-heroes-schpeltiger-hen.json) |
-| No More Heroes: Travis-hen | 429942 | [429942-no-more-heroes-travis-hen.json](./429942-no-more-heroes-travis-hen.json) |
 | No More Heroes: World Ranker | 78199 | [78199-no-more-heroes-world-ranker.json](./78199-no-more-heroes-world-ranker.json) |
 | No More Home | 157921 | [157921-no-more-home.json](./157921-no-more-home.json) |
 | No More Humans | 306406 | [306406-no-more-humans.json](./306406-no-more-humans.json) |
@@ -7176,7 +7173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nocturne | 150509 | [150509-nocturne.json](./150509-nocturne.json) |
 | Nocturne | 229636 | [229636-nocturne.json](./229636-nocturne.json) |
 | Nocturne | 402375 | [402375-nocturne.json](./402375-nocturne.json) |
-| Nocturne | 429773 | [429773-nocturne.json](./429773-nocturne.json) |
 | Nocturne | 4850 | [4850-nocturne.json](./4850-nocturne.json) |
 | Nocturne | 80411 | [80411-nocturne.json](./80411-nocturne.json) |
 | Nocturne 191 | 186712 | [186712-nocturne-191.json](./186712-nocturne-191.json) |
@@ -7457,10 +7453,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nonestory P1 | 155395 | [155395-nonestory-p1.json](./155395-nonestory-p1.json) |
 | Nonet Concerto | 137984 | [137984-nonet-concerto.json](./137984-nonet-concerto.json) |
 | Nonet Concerto Distortion | 137992 | [137992-nonet-concerto-distortion.json](./137992-nonet-concerto-distortion.json) |
-| Nonet Concerto Distortion ♯ | 429844 | [429844-nonet-concerto-distortion.json](./429844-nonet-concerto-distortion.json) |
 | Nonet Concerto R | 429450 | [429450-nonet-concerto-r.json](./429450-nonet-concerto-r.json) |
 | Nonet Ensemble: Magicwork Labyrinth | 129289 | [129289-nonet-ensemble-magicwork-labyrinth.json](./129289-nonet-ensemble-magicwork-labyrinth.json) |
-| Nonet Overture | 429722 | [429722-nonet-overture.json](./429722-nonet-overture.json) |
 | Nonet Sympathia | 124761 | [124761-nonet-sympathia.json](./124761-nonet-sympathia.json) |
 | Nonetbeat | 374402 | [374402-nonetbeat.json](./374402-nonetbeat.json) |
 | Nonetheless | 294362 | [294362-nonetheless.json](./294362-nonetheless.json) |
@@ -8171,7 +8165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nottolot | 290648 | [290648-nottolot.json](./290648-nottolot.json) |
 | Notyet | 57352 | [57352-notyet.json](./57352-notyet.json) |
 | NotZilla Ice Cream Vendor | 179533 | [179533-notzilla-ice-cream-vendor.json](./179533-notzilla-ice-cream-vendor.json) |
-| Nou City | 429912 | [429912-nou-city.json](./429912-nou-city.json) |
 | Nou wo Kitaeru! Nyanko Shashin de Machigai-sagashi | 266166 | [266166-nou-wo-kitaeru-nyanko-shashin-de-machigai-sagashi.json](./266166-nou-wo-kitaeru-nyanko-shashin-de-machigai-sagashi.json) |
 | Nou wo Kitaeru! Zekkei Shashin de Machigai-sagashi | 261371 | [261371-nou-wo-kitaeru-zekkei-shashin-de-machigai-sagashi.json](./261371-nou-wo-kitaeru-zekkei-shashin-de-machigai-sagashi.json) |
 | Nouen Hokkoriina | 335107 | [335107-nouen-hokkoriina.json](./335107-nouen-hokkoriina.json) |
