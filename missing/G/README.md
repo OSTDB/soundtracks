@@ -5814,6 +5814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Globe: Earth Adventures | 230378 | [230378-globe-earth-adventures.json](./230378-globe-earth-adventures.json) |
 | Globeba | 300395 | [300395-globeba.json](./300395-globeba.json) |
 | Globematcher feat. Tokidoki x Hello Kitty | 256637 | [256637-globematcher-feat-tokidoki-x-hello-kitty.json](./256637-globematcher-feat-tokidoki-x-hello-kitty.json) |
+| GlobeSkip | 433753 | [433753-globeskip.json](./433753-globeskip.json) |
 | Globesweeper | 109203 | [109203-globesweeper.json](./109203-globesweeper.json) |
 | Globesweeper: Hex Puzzler | 121407 | [121407-globesweeper-hex-puzzler.json](./121407-globesweeper-hex-puzzler.json) |
 | Globetrotter | 137033 | [137033-globetrotter.json](./137033-globetrotter.json) |
@@ -6158,6 +6159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome Ranger | 15492 | [15492-gnome-ranger.json](./15492-gnome-ranger.json) |
 | Gnome Ranger II: Ingrid's Back | 47109 | [47109-gnome-ranger-ii-ingrids-back.json](./47109-gnome-ranger-ii-ingrids-back.json) |
 | Gnome Robots | 122779 | [122779-gnome-robots.json](./122779-gnome-robots.json) |
+| Gnome RTS | 433677 | [433677-gnome-rts.json](./433677-gnome-rts.json) |
 | Gnome Runner | 289124 | [289124-gnome-runner.json](./289124-gnome-runner.json) |
 | Gnome Sudoku | 122769 | [122769-gnome-sudoku.json](./122769-gnome-sudoku.json) |
 | Gnome Swell Foop | 122776 | [122776-gnome-swell-foop.json](./122776-gnome-swell-foop.json) |
@@ -9917,7 +9919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Surge | 305646 | [305646-gravity-surge.json](./305646-gravity-surge.json) |
 | Gravity Swap 64 | 202107 | [202107-gravity-swap-64.json](./202107-gravity-swap-64.json) |
 | Gravity Switch | 247415 | [247415-gravity-switch.json](./247415-gravity-switch.json) |
-| Gravity Switch | 429345 | [429345-gravity-switch.json](./429345-gravity-switch.json) |
 | Gravity Thrust | 231036 | [231036-gravity-thrust.json](./231036-gravity-thrust.json) |
 | Gravity Tilt | 266394 | [266394-gravity-tilt.json](./266394-gravity-tilt.json) |
 | Gravity Trials: Underground | 366763 | [366763-gravity-trials-underground.json](./366763-gravity-trials-underground.json) |
