@@ -2922,6 +2922,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parquet | 166063 | [166063-parquet.json](./166063-parquet.json) |
 | Parralysis | 399271 | [399271-parralysis.json](./399271-parralysis.json) |
 | Parrot | 186827 | [186827-parrot.json](./186827-parrot.json) |
+| Parrot Dice | 434505 | [434505-parrot-dice.json](./434505-parrot-dice.json) |
 | Parrot Hero | 390886 | [390886-parrot-hero.json](./390886-parrot-hero.json) |
 | Parry Counter | 414476 | [414476-parry-counter.json](./414476-parry-counter.json) |
 | Parry de Bougai! Dual Runner | 355190 | [355190-parry-de-bougai-dual-runner.json](./355190-parry-de-bougai-dual-runner.json) |
@@ -5540,6 +5541,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pest Control | 68159 | [68159-pest-control.json](./68159-pest-control.json) |
 | Pest Control in the Crypt | 410303 | [410303-pest-control-in-the-crypt.json](./410303-pest-control-in-the-crypt.json) |
 | Pest Control Simulator | 394421 | [394421-pest-control-simulator.json](./394421-pest-control-simulator.json) |
+| Pest Control VR | 434355 | [434355-pest-control-vr.json](./434355-pest-control-vr.json) |
 | Pest Patrol | 85815 | [85815-pest-patrol.json](./85815-pest-patrol.json) |
 | Pest Protocol | 408580 | [408580-pest-protocol.json](./408580-pest-protocol.json) |
 | Pest Quest | 178855 | [178855-pest-quest.json](./178855-pest-quest.json) |
@@ -10653,6 +10655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet X2 | 77432 | [77432-planet-x2.json](./77432-planet-x2.json) |
 | Planet X3 | 103211 | [103211-planet-x3.json](./103211-planet-x3.json) |
 | Planet Zero | 181629 | [181629-planet-zero.json](./181629-planet-zero.json) |
+| Planet Zero | 434340 | [434340-planet-zero.json](./434340-planet-zero.json) |
 | Planet Zeta | 166783 | [166783-planet-zeta.json](./166783-planet-zeta.json) |
 | Planet Zoldath | 318409 | [318409-planet-zoldath.json](./318409-planet-zoldath.json) |
 | Planet Zoo | 117717 | [117717-planet-zoo.json](./117717-planet-zoo.json) |
