@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-11T06:55:59.381Z",
-  "total_soundtracks": 4083,
+  "generated_at": "2026-12-11T09:25:58.271Z",
+  "total_soundtracks": 4084,
   "games": [
     {
       "igdb_id": 292844,
@@ -19335,6 +19335,20 @@
         {
           "album_name": "Gunscape (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5ZkpeUu4HBx1fR0yc1O6Rc",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 429574,
+      "game_name": "Gutterglow",
+      "game_url": "https://ostdb.net/games/gutterglow",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b46f6a79bceb788cf9f2bd9",
+      "albums": [
+        {
+          "album_name": "GUTTERGLOW (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ZbbCkF4oMolGXKxGa1a1x",
           "apple_music_url": "",
           "album_link_url": ""
         }
