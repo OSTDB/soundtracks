@@ -3972,7 +3972,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearthguard | 356677 | [356677-hearthguard.json](./356677-hearthguard.json) |
 | Hearthkeeper | 253489 | [253489-hearthkeeper.json](./253489-hearthkeeper.json) |
 | Hearthlands | 28325 | [28325-hearthlands.json](./28325-hearthlands.json) |
-| HearthMoon | 429835 | [429835-hearthmoon.json](./429835-hearthmoon.json) |
 | Hearthsail | 420445 | [420445-hearthsail.json](./420445-hearthsail.json) |
 | Hearthstone: Across the Timeways | 322150 | [322150-hearthstone-across-the-timeways.json](./322150-hearthstone-across-the-timeways.json) |
 | Hearthstone: Ashes of Outland | 131879 | [131879-hearthstone-ashes-of-outland.json](./131879-hearthstone-ashes-of-outland.json) |
@@ -8782,7 +8781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Impact Paintball | 72468 | [72468-high-impact-paintball.json](./72468-high-impact-paintball.json) |
 | High Jinx! | 217977 | [217977-high-jinx.json](./217977-high-jinx.json) |
 | High Jump | 247048 | [247048-high-jump.json](./247048-high-jump.json) |
-| High Lance | 429971 | [429971-high-lance.json](./429971-high-lance.json) |
 | High Like a Fly | 251258 | [251258-high-like-a-fly.json](./251258-high-like-a-fly.json) |
 | High Mountain Abbey | 335370 | [335370-high-mountain-abbey.json](./335370-high-mountain-abbey.json) |
 | High Mountain Roller Coaster VR | 160147 | [160147-high-mountain-roller-coaster-vr.json](./160147-high-mountain-roller-coaster-vr.json) |
@@ -11893,7 +11891,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horrortale: Waterfall | 332881 | [332881-horrortale-waterfall.json](./332881-horrortale-waterfall.json) |
 | HorrorToleranceTest | 359710 | [359710-horrortolerancetest.json](./359710-horrortolerancetest.json) |
 | HorrorVale | 120814 | [120814-horrorvale.json](./120814-horrorvale.json) |
-| Horrorvania | 429715 | [429715-horrorvania.json](./429715-horrorvania.json) |
 | Horroyale | 158414 | [158414-horroyale.json](./158414-horroyale.json) |
 | Horse | 114273 | [114273-horse.json](./114273-horse.json) |
 | Horse & Horse | 401802 | [401802-horse-and-horse.json](./401802-horse-and-horse.json) |
@@ -12003,7 +12000,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horticular: Complete Edition | 395680 | [395680-horticular-complete-edition.json](./395680-horticular-complete-edition.json) |
 | Horticular: Frozen Frontier | 395687 | [395687-horticular-frozen-frontier.json](./395687-horticular-frozen-frontier.json) |
 | Horton Genetics: Breach | 414260 | [414260-horton-genetics-breach.json](./414260-horton-genetics-breach.json) |
-| Horu | 429918 | [429918-horu.json](./429918-horu.json) |
 | Horus Idle | 340485 | [340485-horus-idle.json](./340485-horus-idle.json) |
 | Horus: Desert Survivor | 392097 | [392097-horus-desert-survivor.json](./392097-horus-desert-survivor.json) |
 | Hose Hero | 314032 | [314032-hose-hero.json](./314032-hose-hero.json) |
@@ -12560,7 +12556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotel Mario II | 269846 | [269846-hotel-mario-ii.json](./269846-hotel-mario-ii.json) |
 | Hotel Mario ReBooked | 321398 | [321398-hotel-mario-rebooked.json](./321398-hotel-mario-rebooked.json) |
 | Hotel Melancolie | 377767 | [377767-hotel-melancolie.json](./377767-hotel-melancolie.json) |
-| Hotel Milgram | 429817 | [429817-hotel-milgram.json](./429817-hotel-milgram.json) |
 | Hotel Mogul | 54081 | [54081-hotel-mogul.json](./54081-hotel-mogul.json) |
 | Hotel Mogul: Las Vegas | 54100 | [54100-hotel-mogul-las-vegas.json](./54100-hotel-mogul-las-vegas.json) |
 | Hotel of the Dead | 274749 | [274749-hotel-of-the-dead.json](./274749-hotel-of-the-dead.json) |
@@ -13999,7 +13994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunter of antiques | 75640 | [75640-hunter-of-antiques.json](./75640-hunter-of-antiques.json) |
 | Hunter of the Disowned | 156088 | [156088-hunter-of-the-disowned.json](./156088-hunter-of-the-disowned.json) |
 | Hunter Patrol | 13883 | [13883-hunter-patrol.json](./13883-hunter-patrol.json) |
-| Hunter Raid | 429868 | [429868-hunter-raid.json](./429868-hunter-raid.json) |
 | Hunter Revenge | 235648 | [235648-hunter-revenge.json](./235648-hunter-revenge.json) |
 | Hunter Roulette | 346845 | [346845-hunter-roulette.json](./346845-hunter-roulette.json) |
 | Hunter Shooting Camp | 154903 | [154903-hunter-shooting-camp.json](./154903-hunter-shooting-camp.json) |
@@ -14392,7 +14386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hymn: A Heretic Community Project | 262180 | [262180-hymn-a-heretic-community-project.json](./262180-hymn-a-heretic-community-project.json) |
 | Hymns of Resurrection | 190785 | [190785-hymns-of-resurrection.json](./190785-hymns-of-resurrection.json) |
 | Hynpytol | 261397 | [261397-hynpytol.json](./261397-hynpytol.json) |
-| Hyogoslavia Chronicles | 429733 | [429733-hyogoslavia-chronicles.json](./429733-hyogoslavia-chronicles.json) |
 | Hyokkori Hyoutan-jima: Daitouryou wo Mezase! | 46070 | [46070-hyokkori-hyoutan-jima-daitouryou-wo-mezase.json](./46070-hyokkori-hyoutan-jima-daitouryou-wo-mezase.json) |
 | Hyokkori Hyoutan-jima: Hyoutan-jima no Daikoukai | 46312 | [46312-hyokkori-hyoutan-jima-hyoutan-jima-no-daikoukai.json](./46312-hyokkori-hyoutan-jima-hyoutan-jima-no-daikoukai.json) |
 | Hyokkori Hyoutan-jima: Nazo no Kaizokusen | 48755 | [48755-hyokkori-hyoutan-jima-nazo-no-kaizokusen.json](./48755-hyokkori-hyoutan-jima-nazo-no-kaizokusen.json) |
