@@ -1621,6 +1621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ball Attraction | 123989 | [123989-ball-attraction.json](./123989-ball-attraction.json) |
 | Ball Avalanche | 246591 | [246591-ball-avalanche.json](./246591-ball-avalanche.json) |
 | Ball Bash | 251955 | [251955-ball-bash.json](./251955-ball-bash.json) |
+| Ball Battle: Autobattler | 434320 | [434320-ball-battle-autobattler.json](./434320-ball-battle-autobattler.json) |
 | Ball Blast | 101191 | [101191-ball-blast.json](./101191-ball-blast.json) |
 | Ball Blast | 356523 | [356523-ball-blast.json](./356523-ball-blast.json) |
 | Ball Blast: Complete Edition | 360232 | [360232-ball-blast-complete-edition.json](./360232-ball-blast-complete-edition.json) |
@@ -3722,6 +3723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bat-L-Blocks | 92616 | [92616-bat-l-blocks.json](./92616-bat-l-blocks.json) |
 | Bat-Rush | 372963 | [372963-bat-rush.json](./372963-bat-rush.json) |
 | BataGacha! | 121031 | [121031-batagacha.json](./121031-batagacha.json) |
+| Batak.gg | 434331 | [434331-batak-gg.json](./434331-batak-gg.json) |
 | Batalha animal | 230641 | [230641-batalha-animal.json](./230641-batalha-animal.json) |
 | Batalha no mar | 230642 | [230642-batalha-no-mar.json](./230642-batalha-no-mar.json) |
 | Batalia | 145247 | [145247-batalia.json](./145247-batalia.json) |
@@ -8414,6 +8416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Babies: Instructions | 324834 | [324834-big-babies-instructions.json](./324834-big-babies-instructions.json) |
 | Big Bad Dogs | 414431 | [414431-big-bad-dogs.json](./414431-big-bad-dogs.json) |
 | Big Bad John | 13967 | [13967-big-bad-john.json](./13967-big-bad-john.json) |
+| Big Bad Monkey | 434357 | [434357-big-bad-monkey.json](./434357-big-bad-monkey.json) |
 | Big Bad Pharma | 412656 | [412656-big-bad-pharma.json](./412656-big-bad-pharma.json) |
 | Big Bad Sudoku Book | 267334 | [267334-big-bad-sudoku-book.json](./267334-big-bad-sudoku-book.json) |
 | Big Ball Sports | 275876 | [275876-big-ball-sports.json](./275876-big-ball-sports.json) |
@@ -10770,6 +10773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blade | 194148 | [194148-blade.json](./194148-blade.json) |
 | Blade | 8719 | [8719-blade.json](./8719-blade.json) |
 | Blade & Bones | 31781 | [31781-blade-and-bones.json](./31781-blade-and-bones.json) |
+| Blade & Sigil | 434333 | [434333-blade-and-sigil.json](./434333-blade-and-sigil.json) |
 | Blade & Sorcery | 111474 | [111474-blade-and-sorcery.json](./111474-blade-and-sorcery.json) |
 | Blade & Sorcery: Nomad | 196375 | [196375-blade-and-sorcery-nomad.json](./196375-blade-and-sorcery-nomad.json) |
 | Blade & Soul | 16741 | [16741-blade-and-soul.json](./16741-blade-and-soul.json) |
@@ -14287,6 +14291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bomb Sweeper VR | 187179 | [187179-bomb-sweeper-vr.json](./187179-bomb-sweeper-vr.json) |
 | Bomb Sweeper: Mine Finder | 195936 | [195936-bomb-sweeper-mine-finder.json](./195936-bomb-sweeper-mine-finder.json) |
 | Bomb Sworders | 105678 | [105678-bomb-sworders.json](./105678-bomb-sworders.json) |
+| Bomb Tank | 434303 | [434303-bomb-tank.json](./434303-bomb-tank.json) |
 | Bomb the 'Burb | 114667 | [114667-bomb-the-burb.json](./114667-bomb-the-burb.json) |
 | Bomb the City | 57669 | [57669-bomb-the-city.json](./57669-bomb-the-city.json) |
 | Bomb the Hill | 400674 | [400674-bomb-the-hill.json](./400674-bomb-the-hill.json) |
@@ -17625,6 +17630,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brewed and Battered | 391395 | [391395-brewed-and-battered.json](./391395-brewed-and-battered.json) |
 | Brewed Horizons | 317161 | [317161-brewed-horizons.json](./317161-brewed-horizons.json) |
 | Brewery | 13981 | [13981-brewery.json](./13981-brewery.json) |
+| Brewery Simulator | 434503 | [434503-brewery-simulator.json](./434503-brewery-simulator.json) |
 | Brewess | 245835 | [245835-brewess.json](./245835-brewess.json) |
 | Brewgether | 406123 | [406123-brewgether.json](./406123-brewgether.json) |
 | Brewhaha | 417049 | [417049-brewhaha.json](./417049-brewhaha.json) |
