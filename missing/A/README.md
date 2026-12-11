@@ -4758,7 +4758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aequor | 276752 | [276752-aequor.json](./276752-aequor.json) |
 | AER: Memories of Old | 11560 | [11560-aer-memories-of-old.json](./11560-aer-memories-of-old.json) |
 | Aera Flying Heroes | 337796 | [337796-aera-flying-heroes.json](./337796-aera-flying-heroes.json) |
-| Aera in the Ink Realm | 430002 | [430002-aera-in-the-ink-realm.json](./430002-aera-in-the-ink-realm.json) |
 | Aerannis | 20028 | [20028-aerannis.json](./20028-aerannis.json) |
 | Aerea | 27794 | [27794-aerea.json](./27794-aerea.json) |
 | AereA: Collector's Edition | 166237 | [166237-aerea-collectors-edition.json](./166237-aerea-collectors-edition.json) |
