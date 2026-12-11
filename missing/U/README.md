@@ -3392,7 +3392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled RPG from WolfEye Studios | 313175 | [313175-untitled-rpg-from-wolfeye-studios.json](./313175-untitled-rpg-from-wolfeye-studios.json) |
 | Untitled Runeterra MMO | 225568 | [225568-untitled-runeterra-mmo.json](./225568-untitled-runeterra-mmo.json) |
 | Untitled Shantae Game | 375612 | [375612-untitled-shantae-game.json](./375612-untitled-shantae-game.json) |
-| Untitled Shop Game | 429830 | [429830-untitled-shop-game.json](./429830-untitled-shop-game.json) |
 | Untitled Sonic Fangame | 369196 | [369196-untitled-sonic-fangame.json](./369196-untitled-sonic-fangame.json) |
 | Untitled Space Game | 153441 | [153441-untitled-space-game.json](./153441-untitled-space-game.json) |
 | Untitled Star Fox Minihack 2 | 259342 | [259342-untitled-star-fox-minihack-2.json](./259342-untitled-star-fox-minihack-2.json) |
@@ -3419,7 +3418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untold Legends: Dark Kingdom | 7476 | [7476-untold-legends-dark-kingdom.json](./7476-untold-legends-dark-kingdom.json) |
 | Untold Legends: The Warrior's Code | 23006 | [23006-untold-legends-the-warriors-code.json](./23006-untold-legends-the-warriors-code.json) |
 | Untold Love Stories | 240135 | [240135-untold-love-stories.json](./240135-untold-love-stories.json) |
-| Untold Memories: Grandma's House | 429810 | [429810-untold-memories-grandmas-house.json](./429810-untold-memories-grandmas-house.json) |
 | Untold Memories: Potter's Field | 391311 | [391311-untold-memories-potters-field.json](./391311-untold-memories-potters-field.json) |
 | Untold Riches | 59673 | [59673-untold-riches.json](./59673-untold-riches.json) |
 | Untold Secrets: Lost in Time | 206608 | [206608-untold-secrets-lost-in-time.json](./206608-untold-secrets-lost-in-time.json) |
