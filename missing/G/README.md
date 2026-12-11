@@ -13095,7 +13095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gutterball 3D | 70245 | [70245-gutterball-3d.json](./70245-gutterball-3d.json) |
 | Gutterball: Golden Pin Bowling HD | 103149 | [103149-gutterball-golden-pin-bowling-hd.json](./103149-gutterball-golden-pin-bowling-hd.json) |
 | Gutterbrawlers | 242281 | [242281-gutterbrawlers.json](./242281-gutterbrawlers.json) |
-| Gutterglow | 429574 | [429574-gutterglow.json](./429574-gutterglow.json) |
 | Gutterspace | 385962 | [385962-gutterspace.json](./385962-gutterspace.json) |
 | Gutting Goblins! | 173066 | [173066-gutting-goblins.json](./173066-gutting-goblins.json) |
 | Gutwhale | 132599 | [132599-gutwhale.json](./132599-gutwhale.json) |
