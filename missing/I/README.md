@@ -2761,7 +2761,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immaculate Heart | 423636 | [423636-immaculate-heart.json](./423636-immaculate-heart.json) |
 | Immaginification | 427337 | [427337-immaginification.json](./427337-immaginification.json) |
 | Immanence | 128213 | [128213-immanence.json](./128213-immanence.json) |
-| Immanuel | 430005 | [430005-immanuel.json](./430005-immanuel.json) |
 | Immay | 253922 | [253922-immay.json](./253922-immay.json) |
 | Immediate | 322356 | [322356-immediate.json](./322356-immediate.json) |
 | Immemory | 313939 | [313939-immemory.json](./313939-immemory.json) |
