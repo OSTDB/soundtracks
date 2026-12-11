@@ -1513,7 +1513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EdoPro | 234123 | [234123-edopro.json](./234123-edopro.json) |
 | Edouard Roivas: The Eye of Law | 310413 | [310413-edouard-roivas-the-eye-of-law.json](./310413-edouard-roivas-the-eye-of-law.json) |
 | EDP 445 Simulator | 370078 | [370078-edp-445-simulator.json](./370078-edp-445-simulator.json) |
-| Edrath | 429697 | [429697-edrath.json](./429697-edrath.json) |
 | Edrick's Conquest | 198041 | [198041-edricks-conquest.json](./198041-edricks-conquest.json) |
 | Edtris 2600 | 78031 | [78031-edtris-2600.json](./78031-edtris-2600.json) |
 | Edu Simulator | 408043 | [408043-edu-simulator.json](./408043-edu-simulator.json) |
@@ -2049,7 +2048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eikoku Tantei Mysteria | 221826 | [221826-eikoku-tantei-mysteria.json](./221826-eikoku-tantei-mysteria.json) |
 | Eikou no Saint Andrews | 3484 | [3484-eikou-no-saint-andrews.json](./3484-eikou-no-saint-andrews.json) |
 | Eikro: The Children of Darloum | 307524 | [307524-eikro-the-children-of-darloum.json](./307524-eikro-the-children-of-darloum.json) |
-| Eilands | 429474 | [429474-eilands.json](./429474-eilands.json) |
 | Eilean Mor: The Lost Keepers | 355026 | [355026-eilean-mor-the-lost-keepers.json](./355026-eilean-mor-the-lost-keepers.json) |
 | Eilf | 123187 | [123187-eilf.json](./123187-eilf.json) |
 | Ein Fall für TKKG: Detektiv gesucht! | 308986 | [308986-ein-fall-fur-tkkg-detektiv-gesucht.json](./308986-ein-fall-fur-tkkg-detektiv-gesucht.json) |
@@ -4838,7 +4836,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enkou Girls Collection: Oyaji no Natsu wa Suzushii Loveho de Pakopako Hen | 82997 | [82997-enkou-girls-collection-oyaji-no-natsu-wa-suzushii-loveho-de-pakopako-hen.json](./82997-enkou-girls-collection-oyaji-no-natsu-wa-suzushii-loveho-de-pakopako-hen.json) |
 | Enkou Shoujo 2: JK Idol Marin no Baai | 77896 | [77896-enkou-shoujo-2-jk-idol-marin-no-baai.json](./77896-enkou-shoujo-2-jk-idol-marin-no-baai.json) |
 | Enkyori Renai | 418794 | [418794-enkyori-renai.json](./418794-enkyori-renai.json) |
-| Enlight Strategy Bundle | 429527 | [429527-enlight-strategy-bundle.json](./429527-enlight-strategy-bundle.json) |
 | Enlighten The Darkness: Again | 273242 | [273242-enlighten-the-darkness-again.json](./273242-enlighten-the-darkness-again.json) |
 | Enlighten: Learn the Art of Learning | 143866 | [143866-enlighten-learn-the-art-of-learning.json](./143866-enlighten-learn-the-art-of-learning.json) |
 | Enlightened | 249883 | [249883-enlightened.json](./249883-enlightened.json) |
@@ -6399,7 +6396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Tales: The Awakening | 304829 | [304829-escape-tales-the-awakening.json](./304829-escape-tales-the-awakening.json) |
 | Escape Team | 339770 | [339770-escape-team.json](./339770-escape-team.json) |
 | Escape That Level | 95670 | [95670-escape-that-level.json](./95670-escape-that-level.json) |
-| Escape the Abyss | 429671 | [429671-escape-the-abyss.json](./429671-escape-the-abyss.json) |
 | Escape The Aquarium | 294132 | [294132-escape-the-aquarium.json](./294132-escape-the-aquarium.json) |
 | Escape the Arcade | 280087 | [280087-escape-the-arcade.json](./280087-escape-the-arcade.json) |
 | Escape the Arcana | 336713 | [336713-escape-the-arcana.json](./336713-escape-the-arcana.json) |
@@ -7996,7 +7992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eversoul | 174607 | [174607-eversoul.json](./174607-eversoul.json) |
 | Everspace | 14172 | [14172-everspace.json](./14172-everspace.json) |
 | Everspace 2: Alienware Ship Skin | 321946 | [321946-everspace-2-alienware-ship-skin.json](./321946-everspace-2-alienware-ship-skin.json) |
-| Everspace 2: Complete Edition | 429525 | [429525-everspace-2-complete-edition.json](./429525-everspace-2-complete-edition.json) |
 | Everspace 2: Stellar Edition | 246298 | [246298-everspace-2-stellar-edition.json](./246298-everspace-2-stellar-edition.json) |
 | Everspace 2: Supporter Pack | 311390 | [311390-everspace-2-supporter-pack.json](./311390-everspace-2-supporter-pack.json) |
 | Everspace 2: Titans | 315185 | [315185-everspace-2-titans.json](./315185-everspace-2-titans.json) |
@@ -8267,7 +8262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evil Lands | 120564 | [120564-evil-lands.json](./120564-evil-lands.json) |
 | Evil Leafy Maze Game: Deluxe | 381491 | [381491-evil-leafy-maze-game-deluxe.json](./381491-evil-leafy-maze-game-deluxe.json) |
 | Evil Lurks Below | 340161 | [340161-evil-lurks-below.json](./340161-evil-lurks-below.json) |
-| Evil Maiden: The Noble Warrior and the Demon Armor | 429595 | [429595-evil-maiden-the-noble-warrior-and-the-demon-armor.json](./429595-evil-maiden-the-noble-warrior-and-the-demon-armor.json) |
 | Evil Manor | 137485 | [137485-evil-manor.json](./137485-evil-manor.json) |
 | Evil Mansion | 172924 | [172924-evil-mansion.json](./172924-evil-mansion.json) |
 | Evil Maze | 174499 | [174499-evil-maze.json](./174499-evil-maze.json) |
@@ -8850,7 +8844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exitrance | 417537 | [417537-exitrance.json](./417537-exitrance.json) |
 | Exits | 314964 | [314964-exits.json](./314964-exits.json) |
 | Exitus | 290619 | [290619-exitus.json](./290619-exitus.json) |
-| Exium: Theia | 429596 | [429596-exium-theia.json](./429596-exium-theia.json) |
 | Exive | 110551 | [110551-exive.json](./110551-exive.json) |
 | ExMortalis | 301858 | [301858-exmortalis.json](./301858-exmortalis.json) |
 | Exmortis | 196724 | [196724-exmortis.json](./196724-exmortis.json) |
