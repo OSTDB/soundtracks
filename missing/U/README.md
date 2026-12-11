@@ -3397,7 +3397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Space Game | 153441 | [153441-untitled-space-game.json](./153441-untitled-space-game.json) |
 | Untitled Star Fox Minihack 2 | 259342 | [259342-untitled-star-fox-minihack-2.json](./259342-untitled-star-fox-minihack-2.json) |
 | Untitled Survival Game | 193193 | [193193-untitled-survival-game.json](./193193-untitled-survival-game.json) |
-| Untitled The Idolmaster: SideM Console Game | 430017 | [430017-untitled-the-idolmaster-sidem-console-game.json](./430017-untitled-the-idolmaster-sidem-console-game.json) |
 | Untitled The Legend of Heroes: Trails Beyond the Horizon Sequel | 429179 | [429179-untitled-the-legend-of-heroes-trails-beyond-the-horizon-sequel.json](./429179-untitled-the-legend-of-heroes-trails-beyond-the-horizon-sequel.json) |
 | Untitled Tomb Runner | 361743 | [361743-untitled-tomb-runner.json](./361743-untitled-tomb-runner.json) |
 | Untitled Video Game | 163243 | [163243-untitled-video-game.json](./163243-untitled-video-game.json) |
