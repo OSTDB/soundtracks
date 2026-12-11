@@ -1147,7 +1147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palindrome Syndrome: Escape Room | 139604 | [139604-palindrome-syndrome-escape-room.json](./139604-palindrome-syndrome-escape-room.json) |
 | Palingenesis | 329082 | [329082-palingenesis.json](./329082-palingenesis.json) |
 | Palisade | 135455 | [135455-palisade.json](./135455-palisade.json) |
-| Palisade | 429734 | [429734-palisade.json](./429734-palisade.json) |
 | Palisade Guardian | 387946 | [387946-palisade-guardian.json](./387946-palisade-guardian.json) |
 | Palitoman Adventure | 408085 | [408085-palitoman-adventure.json](./408085-palitoman-adventure.json) |
 | Palitron | 58199 | [58199-palitron.json](./58199-palitron.json) |
