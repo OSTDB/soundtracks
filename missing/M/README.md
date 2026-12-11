@@ -16285,6 +16285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MixMaster | 77806 | [77806-mixmaster.json](./77806-mixmaster.json) |
 | MixMaster Online | 77363 | [77363-mixmaster-online.json](./77363-mixmaster-online.json) |
 | Mixmob: Racer 1 | 250916 | [250916-mixmob-racer-1.json](./250916-mixmob-racer-1.json) |
+| Mixo Gems: Collection 1 | 434072 | [434072-mixo-gems-collection-1.json](./434072-mixo-gems-collection-1.json) |
 | Mixology | 149629 | [149629-mixology.json](./149629-mixology.json) |
 | Mixology | 402922 | [402922-mixology.json](./402922-mixology.json) |
 | Mixology | 405647 | [405647-mixology.json](./405647-mixology.json) |
@@ -17573,6 +17574,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoneySeize | 97519 | [97519-moneyseize.json](./97519-moneyseize.json) |
 | Mong Jung Mong | 166568 | [166568-mong-jung-mong.json](./166568-mong-jung-mong.json) |
 | Mongil: Star Dive | 347667 | [347667-mongil-star-dive.json](./347667-mongil-star-dive.json) |
+| Mongil: Star Dive - An Unforgettable First Summer Dive | 434087 | [434087-mongil-star-dive-an-unforgettable-first-summer-dive.json](./434087-mongil-star-dive-an-unforgettable-first-summer-dive.json) |
+| Mongil: Star Dive - Ashen Cradle Lullaby | 434100 | [434100-mongil-star-dive-ashen-cradle-lullaby.json](./434100-mongil-star-dive-ashen-cradle-lullaby.json) |
+| Mongil: Star Dive - Flowers Blooming from Scars | 434077 | [434077-mongil-star-dive-flowers-blooming-from-scars.json](./434077-mongil-star-dive-flowers-blooming-from-scars.json) |
+| Mongil: Star Dive - Light From a Fallen Star | 434106 | [434106-mongil-star-dive-light-from-a-fallen-star.json](./434106-mongil-star-dive-light-from-a-fallen-star.json) |
+| Mongil: Star Dive - The Girl from the Void | 434096 | [434096-mongil-star-dive-the-girl-from-the-void.json](./434096-mongil-star-dive-the-girl-from-the-void.json) |
 | MonGirl Conquest | 385038 | [385038-mongirl-conquest.json](./385038-mongirl-conquest.json) |
 | MonGirl Expedition | 202525 | [202525-mongirl-expedition.json](./202525-mongirl-expedition.json) |
 | MonGirlTile | 113305 | [113305-mongirltile.json](./113305-mongirltile.json) |
@@ -22700,6 +22706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Music Star: Life Simulator | 232093 | [232093-music-star-life-simulator.json](./232093-music-star-life-simulator.json) |
 | Music Store Simulator | 207326 | [207326-music-store-simulator.json](./207326-music-store-simulator.json) |
 | Music Summoner | 249874 | [249874-music-summoner.json](./249874-music-summoner.json) |
+| Music Talent Tycoon | 434101 | [434101-music-talent-tycoon.json](./434101-music-talent-tycoon.json) |
 | Music Thief | 191813 | [191813-music-thief.json](./191813-music-thief.json) |
 | Music Tower | 273521 | [273521-music-tower.json](./273521-music-tower.json) |
 | Music vs Block: Piano Simulation Game | 102242 | [102242-music-vs-block-piano-simulation-game.json](./102242-music-vs-block-piano-simulation-game.json) |
