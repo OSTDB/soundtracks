@@ -874,7 +874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuentBlast | 218666 | [218666-quentblast.json](./218666-quentblast.json) |
 | Quento | 90205 | [90205-quento.json](./90205-quento.json) |
 | Querent | 396859 | [396859-querent.json](./396859-querent.json) |
-| Querni | 429993 | [429993-querni.json](./429993-querni.json) |
 | Quescaper | 306262 | [306262-quescaper.json](./306262-quescaper.json) |
 | Quest | 308451 | [308451-quest.json](./308451-quest.json) |
 | Quest | 394628 | [394628-quest.json](./394628-quest.json) |
