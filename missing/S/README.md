@@ -41721,7 +41721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Synthetic Lover | 151325 | [151325-synthetic-lover.json](./151325-synthetic-lover.json) |
 | Synthetic Orders | 383095 | [383095-synthetic-orders.json](./383095-synthetic-orders.json) |
 | Synthetic Paradox | 334596 | [334596-synthetic-paradox.json](./334596-synthetic-paradox.json) |
-| Synthetic Quorum | 429839 | [429839-synthetic-quorum.json](./429839-synthetic-quorum.json) |
 | Synthetic Soul | 276159 | [276159-synthetic-soul.json](./276159-synthetic-soul.json) |
 | Synthetic Soul 2 | 292676 | [292676-synthetic-soul-2.json](./292676-synthetic-soul-2.json) |
 | Synthetic Soul 3 | 310736 | [310736-synthetic-soul-3.json](./310736-synthetic-soul-3.json) |
