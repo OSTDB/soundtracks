@@ -1394,6 +1394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veil of Sight | 359388 | [359388-veil-of-sight.json](./359388-veil-of-sight.json) |
 | Veil of the Black Ark | 420305 | [420305-veil-of-the-black-ark.json](./420305-veil-of-the-black-ark.json) |
 | Veil of the Soulstones | 382674 | [382674-veil-of-the-soulstones.json](./382674-veil-of-the-soulstones.json) |
+| Veil of the Vale | 433747 | [433747-veil-of-the-vale.json](./433747-veil-of-the-vale.json) |
 | Veil of the Volcano | 191214 | [191214-veil-of-the-volcano.json](./191214-veil-of-the-volcano.json) |
 | Veil of Time | 423373 | [423373-veil-of-time.json](./423373-veil-of-time.json) |
 | Veil of Torment | 351686 | [351686-veil-of-torment.json](./351686-veil-of-torment.json) |
@@ -1436,7 +1437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veins | 98662 | [98662-veins.json](./98662-veins.json) |
 | Veins Like Tapeworms | 300502 | [300502-veins-like-tapeworms.json](./300502-veins-like-tapeworms.json) |
 | Veins of Darkness | 334294 | [334294-veins-of-darkness.json](./334294-veins-of-darkness.json) |
-| Veinward | 429368 | [429368-veinward.json](./429368-veinward.json) |
 | Vekarra | 423282 | [423282-vekarra.json](./423282-vekarra.json) |
 | Vekquence | 26694 | [26694-vekquence.json](./26694-vekquence.json) |
 | Vektar | 382791 | [382791-vektar.json](./382791-vektar.json) |
@@ -3170,7 +3170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Rides 3: Forge | 273585 | [273585-virtual-rides-3-forge.json](./273585-virtual-rides-3-forge.json) |
 | Virtual Rides 3: Northstar | 273396 | [273396-virtual-rides-3-northstar.json](./273396-virtual-rides-3-northstar.json) |
 | Virtual Rides 3: Ride Pack | 289912 | [289912-virtual-rides-3-ride-pack.json](./289912-virtual-rides-3-ride-pack.json) |
-| Virtual Rides 3: Ride Pack #2 | 429409 | [429409-virtual-rides-3-ride-pack-2.json](./429409-virtual-rides-3-ride-pack-2.json) |
 | Virtual Rides 3: Roundtrip | 273579 | [273579-virtual-rides-3-roundtrip.json](./273579-virtual-rides-3-roundtrip.json) |
 | Virtual Rides 3: Salsa | 273584 | [273584-virtual-rides-3-salsa.json](./273584-virtual-rides-3-salsa.json) |
 | Virtual Rides 3: The Falcon | 273581 | [273581-virtual-rides-3-the-falcon.json](./273581-virtual-rides-3-the-falcon.json) |
