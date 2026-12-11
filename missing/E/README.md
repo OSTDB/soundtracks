@@ -446,7 +446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth's Dawn | 23499 | [23499-earths-dawn.json](./23499-earths-dawn.json) |
 | Earth's Greatest Defender | 244619 | [244619-earths-greatest-defender.json](./244619-earths-greatest-defender.json) |
 | Earth's Last Defense | 182535 | [182535-earths-last-defense.json](./182535-earths-last-defense.json) |
-| Earth's Last Live | 429742 | [429742-earths-last-live.json](./429742-earths-last-live.json) |
 | Earth's Shadow | 164078 | [164078-earths-shadow.json](./164078-earths-shadow.json) |
 | Earthblade | 145983 | [145983-earthblade.json](./145983-earthblade.json) |
 | Earthborne | 303054 | [303054-earthborne.json](./303054-earthborne.json) |
@@ -3225,7 +3224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elsewhere | 380315 | [380315-elsewhere.json](./380315-elsewhere.json) |
 | Elsewhere | 380316 | [380316-elsewhere.json](./380316-elsewhere.json) |
 | Elsewhere | 407070 | [407070-elsewhere.json](./407070-elsewhere.json) |
-| Elsewhere Battles | 429757 | [429757-elsewhere-battles.json](./429757-elsewhere-battles.json) |
 | Elsewhere Electric | 336146 | [336146-elsewhere-electric.json](./336146-elsewhere-electric.json) |
 | Elsewhere High: Chapter 1 - A Visual Novel | 29599 | [29599-elsewhere-high-chapter-1-a-visual-novel.json](./29599-elsewhere-high-chapter-1-a-visual-novel.json) |
 | Elsewhere High: Chapter 2 - A Visual Novel | 168866 | [168866-elsewhere-high-chapter-2-a-visual-novel.json](./168866-elsewhere-high-chapter-2-a-visual-novel.json) |
@@ -4525,7 +4523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Wonder VR | 289534 | [289534-endless-wonder-vr.json](./289534-endless-wonder-vr.json) |
 | Endless World | 106312 | [106312-endless-world.json](./106312-endless-world.json) |
 | Endless World: Ice and Fire Mercenary Pack | 168466 | [168466-endless-world-ice-and-fire-mercenary-pack.json](./168466-endless-world-ice-and-fire-mercenary-pack.json) |
-| Endless Worlds | 429851 | [429851-endless-worlds.json](./429851-endless-worlds.json) |
 | Endless Zombie Tower | 151172 | [151172-endless-zombie-tower.json](./151172-endless-zombie-tower.json) |
 | Endless Zombie Weekend | 190384 | [190384-endless-zombie-weekend.json](./190384-endless-zombie-weekend.json) |
 | Endless Zone | 140043 | [140043-endless-zone.json](./140043-endless-zone.json) |
@@ -4919,7 +4916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entaku no Seito | 13201 | [13201-entaku-no-seito.json](./13201-entaku-no-seito.json) |
 | Entaku no Seito 2 | 74156 | [74156-entaku-no-seito-2.json](./74156-entaku-no-seito-2.json) |
 | Entaku no Seito: DRPG Selection | 268852 | [268852-entaku-no-seito-drpg-selection.json](./268852-entaku-no-seito-drpg-selection.json) |
-| Entaku no Seito: Students of Round | 429884 | [429884-entaku-no-seito-students-of-round.json](./429884-entaku-no-seito-students-of-round.json) |
 | Entaku no Seito: The Eternal Legend | 13216 | [13216-entaku-no-seito-the-eternal-legend.json](./13216-entaku-no-seito-the-eternal-legend.json) |
 | Entangled | 105321 | [105321-entangled.json](./105321-entangled.json) |
 | Entangled | 212158 | [212158-entangled.json](./212158-entangled.json) |
@@ -9292,7 +9288,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exponential Idle | 138416 | [138416-exponential-idle.json](./138416-exponential-idle.json) |
 | Export Simulator | 102436 | [102436-export-simulator.json](./102436-export-simulator.json) |
 | Exposed Livestream | 360184 | [360184-exposed-livestream.json](./360184-exposed-livestream.json) |
-| Exposed Livestream: Gamble | 429867 | [429867-exposed-livestream-gamble.json](./429867-exposed-livestream-gamble.json) |
 | Exposed Reality | 70375 | [70375-exposed-reality.json](./70375-exposed-reality.json) |
 | Exposure | 101244 | [101244-exposure.json](./101244-exposure.json) |
 | Exposure | 362267 | [362267-exposure.json](./362267-exposure.json) |
