@@ -3841,6 +3841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Up Shut Up | 74805 | [74805-open-up-shut-up.json](./74805-open-up-shut-up.json) |
 | Open Up, Michael! | 414403 | [414403-open-up-michael.json](./414403-open-up-michael.json) |
 | Open Up! | 220559 | [220559-open-up.json](./220559-open-up.json) |
+| Open Up! It's Me | 434079 | [434079-open-up-its-me.json](./434079-open-up-its-me.json) |
 | Open Wall | 370396 | [370396-open-wall.json](./370396-open-wall.json) |
 | Open Waters | 402069 | [402069-open-waters.json](./402069-open-waters.json) |
 | Open Wheel Manager 2 | 244433 | [244433-open-wheel-manager-2.json](./244433-open-wheel-manager-2.json) |
