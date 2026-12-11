@@ -3019,6 +3019,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tasty Tadpoles | 175100 | [175100-tasty-tadpoles.json](./175100-tasty-tadpoles.json) |
 | Tasty Town | 114793 | [114793-tasty-town.json](./114793-tasty-town.json) |
 | Tasty Treats - A Match 3 Game | 98856 | [98856-tasty-treats-a-match-3-game.json](./98856-tasty-treats-a-match-3-game.json) |
+| Tasty Treats Tycoon | 434193 | [434193-tasty-treats-tycoon.json](./434193-tasty-treats-tycoon.json) |
 | Tasty Words - Free Word Games | 105973 | [105973-tasty-words-free-word-games.json](./105973-tasty-words-free-word-games.json) |
 | Tasu Bowl | 349101 | [349101-tasu-bowl.json](./349101-tasu-bowl.json) |
 | Tasukemono | 250766 | [250766-tasukemono.json](./250766-tasukemono.json) |
@@ -4840,6 +4841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teodoro | 146555 | [146555-teodoro.json](./146555-teodoro.json) |
 | Teodoro and the Evil Machines | 153873 | [153873-teodoro-and-the-evil-machines.json](./153873-teodoro-and-the-evil-machines.json) |
 | Teodoro no sabe volar | 360124 | [360124-teodoro-no-sabe-volar.json](./360124-teodoro-no-sabe-volar.json) |
+| Teolands | 434104 | [434104-teolands.json](./434104-teolands.json) |
 | TEOM | 236013 | [236013-teom.json](./236013-teom.json) |
 | Teomim Island | 148134 | [148134-teomim-island.json](./148134-teomim-island.json) |
 | Teon: All Fair Hardcore ARPG | 83271 | [83271-teon-all-fair-hardcore-arpg.json](./83271-teon-all-fair-hardcore-arpg.json) |
@@ -18526,6 +18528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Search for Salmon | 315637 | [315637-the-search-for-salmon.json](./315637-the-search-for-salmon.json) |
 | The Search For Sonic Mania 2 | 352175 | [352175-the-search-for-sonic-mania-2.json](./352175-the-search-for-sonic-mania-2.json) |
 | The Search For The Dahu | 311295 | [311295-the-search-for-the-dahu.json](./311295-the-search-for-the-dahu.json) |
+| The Search for the Sake | 434099 | [434099-the-search-for-the-sake.json](./434099-the-search-for-the-sake.json) |
 | The Search for Tikiman | 265679 | [265679-the-search-for-tikiman.json](./265679-the-search-for-tikiman.json) |
 | The Search Master: Metal Gear Solid Edition | 270390 | [270390-the-search-master-metal-gear-solid-edition.json](./270390-the-search-master-metal-gear-solid-edition.json) |
 | The Search: Lost Dreams | 251991 | [251991-the-search-lost-dreams.json](./251991-the-search-lost-dreams.json) |
@@ -35106,6 +35109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treasures of the Smithsonian | 46547 | [46547-treasures-of-the-smithsonian.json](./46547-treasures-of-the-smithsonian.json) |
 | Treasures of the Sunken Ship | 288571 | [288571-treasures-of-the-sunken-ship.json](./288571-treasures-of-the-sunken-ship.json) |
 | TreasureTails | 386422 | [386422-treasuretails.json](./386422-treasuretails.json) |
+| Treasury of Lies | 434188 | [434188-treasury-of-lies.json](./434188-treasury-of-lies.json) |
 | Treat Fighter | 109507 | [109507-treat-fighter.json](./109507-treat-fighter.json) |
 | Treat Maze | 278569 | [278569-treat-maze.json](./278569-treat-maze.json) |
 | Treat-Seeking Tricksters | 320432 | [320432-treat-seeking-tricksters.json](./320432-treat-seeking-tricksters.json) |
