@@ -10485,7 +10485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holobunnies: Pause Café | 27213 | [27213-holobunnies-pause-cafe.json](./27213-holobunnies-pause-cafe.json) |
 | Holobunnies: The Bittersweet Adventure | 28897 | [28897-holobunnies-the-bittersweet-adventure.json](./28897-holobunnies-the-bittersweet-adventure.json) |
 | HoloCall: Send Your Cheers! | 340478 | [340478-holocall-send-your-cheers.json](./340478-holocall-send-your-cheers.json) |
-| HoloCozy | 429606 | [429606-holocozy.json](./429606-holocozy.json) |
 | HoloCure Update 0.5 | 261916 | [261916-holocure-update-0-5.json](./261916-holocure-update-0-5.json) |
 | HoloCure: Save the Fans! | 206336 | [206336-holocure-save-the-fans.json](./206336-holocure-save-the-fans.json) |
 | Holocure: Update 0.6 | 261921 | [261921-holocure-update-0-6.json](./261921-holocure-update-0-6.json) |
@@ -12909,7 +12908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House Party: Doja Cat | 210156 | [210156-house-party-doja-cat.json](./210156-house-party-doja-cat.json) |
 | House Party: Halloween Holiday Pack | 230995 | [230995-house-party-halloween-holiday-pack.json](./230995-house-party-halloween-holiday-pack.json) |
 | House Party: New Content Pack | 263127 | [263127-house-party-new-content-pack.json](./263127-house-party-new-content-pack.json) |
-| House Party: Total Indulgence | 429526 | [429526-house-party-total-indulgence.json](./429526-house-party-total-indulgence.json) |
 | House Party: Valentine's Day Holiday Pack | 287076 | [287076-house-party-valentines-day-holiday-pack.json](./287076-house-party-valentines-day-holiday-pack.json) |
 | House Party: Winter Holiday Pack | 281265 | [281265-house-party-winter-holiday-pack.json](./281265-house-party-winter-holiday-pack.json) |
 | House Quest 2 | 322834 | [322834-house-quest-2.json](./322834-house-quest-2.json) |
@@ -13083,7 +13081,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How the Leopard Got His Spots | 363985 | [363985-how-the-leopard-got-his-spots.json](./363985-how-the-leopard-got-his-spots.json) |
 | How the Little Match Girl Got Her Colt Paterson Revolver, and Taught a Virtue to a Goblin | 290403 | [290403-how-the-little-match-girl-got-her-colt-paterson-revolver-and-taught-a-virtue-to-a-goblin.json](./290403-how-the-little-match-girl-got-her-colt-paterson-revolver-and-taught-a-virtue-to-a-goblin.json) |
 | How the Little Match Girl Met the Queen of Vampires | 290404 | [290404-how-the-little-match-girl-met-the-queen-of-vampires.json](./290404-how-the-little-match-girl-met-the-queen-of-vampires.json) |
-| How They Built the Pyramids | 429651 | [429651-how-they-built-the-pyramids.json](./429651-how-they-built-the-pyramids.json) |
 | How They Found Silence | 169987 | [169987-how-they-found-silence.json](./169987-how-they-found-silence.json) |
 | How to Bathe Your Cat | 173221 | [173221-how-to-bathe-your-cat.json](./173221-how-to-bathe-your-cat.json) |
 | How to Bathe Your Cat: Drawing | 191170 | [191170-how-to-bathe-your-cat-drawing.json](./191170-how-to-bathe-your-cat-drawing.json) |
@@ -13510,7 +13507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huli the Mage | 111466 | [111466-huli-the-mage.json](./111466-huli-the-mage.json) |
 | Hulk | 245463 | [245463-hulk.json](./245463-hulk.json) |
 | Hulk | 3949 | [3949-hulk.json](./3949-hulk.json) |
-| Hulk Recompiled | 429468 | [429468-hulk-recompiled.json](./429468-hulk-recompiled.json) |
 | Hull Rupture | 399255 | [399255-hull-rupture.json](./399255-hull-rupture.json) |
 | Hullabaloo | 431331 | [431331-hullabaloo.json](./431331-hullabaloo.json) |
 | HullBreach: Uncloaked | 85173 | [85173-hullbreach-uncloaked.json](./85173-hullbreach-uncloaked.json) |
@@ -14293,7 +14289,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hybrid | 53164 | [53164-hybrid.json](./53164-hybrid.json) |
 | Hybrid | 85739 | [85739-hybrid.json](./85739-hybrid.json) |
 | Hybrid 64 | 375336 | [375336-hybrid-64.json](./375336-hybrid-64.json) |
-| Hybrid Angels | 429482 | [429482-hybrid-angels.json](./429482-hybrid-angels.json) |
 | Hybrid Beasts | 53218 | [53218-hybrid-beasts.json](./53218-hybrid-beasts.json) |
 | Hybrid Blood | 347161 | [347161-hybrid-blood.json](./347161-hybrid-blood.json) |
 | Hybrid Harmony | 209304 | [209304-hybrid-harmony.json](./209304-hybrid-harmony.json) |
