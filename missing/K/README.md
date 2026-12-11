@@ -57,7 +57,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | K-Razy Kritters | 22698 | [22698-k-razy-kritters.json](./22698-k-razy-kritters.json) |
 | K-Razy Shoot-Out | 18755 | [18755-k-razy-shoot-out.json](./18755-k-razy-shoot-out.json) |
 | K-Shoot Mania | 59775 | [59775-k-shoot-mania.json](./59775-k-shoot-mania.json) |
-| K-Stage | 429510 | [429510-k-stage.json](./429510-k-stage.json) |
 | K-Star Patrol | 23339 | [23339-k-star-patrol.json](./23339-k-star-patrol.json) |
 | K-Tora USA | 307112 | [307112-k-tora-usa.json](./307112-k-tora-usa.json) |
 | K!ll All Litterbugs | 302909 | [302909-k-ll-all-litterbugs.json](./302909-k-ll-all-litterbugs.json) |
@@ -1212,7 +1211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karmen's Interactive Playplace | 212366 | [212366-karmens-interactive-playplace.json](./212366-karmens-interactive-playplace.json) |
 | Karmen's Interactive Playplace: Redux | 212375 | [212375-karmens-interactive-playplace-redux.json](./212375-karmens-interactive-playplace-redux.json) |
 | Karmx | 371198 | [371198-karmx.json](./371198-karmx.json) |
-| Karmzah | 429586 | [429586-karmzah.json](./429586-karmzah.json) |
 | Karnaaj Rally | 6489 | [6489-karnaaj-rally.json](./6489-karnaaj-rally.json) |
 | Karnage Chronicles | 28272 | [28272-karnage-chronicles.json](./28272-karnage-chronicles.json) |
 | Karnage.io | 126064 | [126064-karnage-io.json](./126064-karnage-io.json) |
@@ -2497,7 +2495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kick Off World | 71879 | [71879-kick-off-world.json](./71879-kick-off-world.json) |
 | Kick Off: Extra Time | 74883 | [74883-kick-off-extra-time.json](./74883-kick-off-extra-time.json) |
 | Kick Rider | 39512 | [39512-kick-rider.json](./39512-kick-rider.json) |
-| Kick Rocks | 429522 | [429522-kick-rocks.json](./429522-kick-rocks.json) |
 | Kick Start | 40340 | [40340-kick-start.json](./40340-kick-start.json) |
 | Kick the Anime Simulator | 111354 | [111354-kick-the-anime-simulator.json](./111354-kick-the-anime-simulator.json) |
 | Kick the Ball | 419771 | [419771-kick-the-ball.json](./419771-kick-the-ball.json) |
@@ -6224,7 +6221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kopernicus: Extraction | 403556 | [403556-kopernicus-extraction.json](./403556-kopernicus-extraction.json) |
 | Kopi | 351307 | [351307-kopi.json](./351307-kopi.json) |
 | KopiCat | 364237 | [364237-kopicat.json](./364237-kopicat.json) |
-| Kopno | 429573 | [429573-kopno.json](./429573-kopno.json) |
 | Koppotate's Rescue Mission | 294581 | [294581-koppotates-rescue-mission.json](./294581-koppotates-rescue-mission.json) |
 | Koppotate's Rescue Mission 2: The Path to Eradication | 313367 | [313367-koppotates-rescue-mission-2-the-path-to-eradication.json](./313367-koppotates-rescue-mission-2-the-path-to-eradication.json) |
 | Koppun-50 | 310214 | [310214-koppun-50.json](./310214-koppun-50.json) |
