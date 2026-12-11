@@ -18935,7 +18935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astromine | 381078 | [381078-astromine.json](./381078-astromine.json) |
 | Astrominer | 258105 | [258105-astrominer.json](./258105-astrominer.json) |
 | AstroMiner | 119546 | [119546-astrominer.json](./119546-astrominer.json) |
-| Astromino | 429674 | [429674-astromino.json](./429674-astromino.json) |
 | AstroMole | 291274 | [291274-astromole.json](./291274-astromole.json) |
 | AstroN | 91912 | [91912-astron.json](./91912-astron.json) |
 | Astron Belt | 22732 | [22732-astron-belt.json](./22732-astron-belt.json) |
