@@ -2032,6 +2032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CapitalismCraft | 287807 | [287807-capitalismcraft.json](./287807-capitalismcraft.json) |
 | Capitalist Misadventures | 358290 | [358290-capitalist-misadventures.json](./358290-capitalist-misadventures.json) |
 | Capitals | 211476 | [211476-capitals.json](./211476-capitals.json) |
+| Capitals | 434313 | [434313-capitals.json](./434313-capitals.json) |
 | Capitals | 60074 | [60074-capitals.json](./60074-capitals.json) |
 | Capitals Battle | 233202 | [233202-capitals-battle.json](./233202-capitals-battle.json) |
 | Capitals Quizzer | 89582 | [89582-capitals-quizzer.json](./89582-capitals-quizzer.json) |
@@ -2088,6 +2089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capsule Fighting | 334560 | [334560-capsule-fighting.json](./334560-capsule-fighting.json) |
 | Capsule Force | 11184 | [11184-capsule-force.json](./11184-capsule-force.json) |
 | Capsule Hero | 353611 | [353611-capsule-hero.json](./353611-capsule-hero.json) |
+| Capsule Hotel | 434327 | [434327-capsule-hotel.json](./434327-capsule-hotel.json) |
 | Capsule Hotel Simulator | 159887 | [159887-capsule-hotel-simulator.json](./159887-capsule-hotel-simulator.json) |
 | Capsule II: The 11th Sandman | 59710 | [59710-capsule-ii-the-11th-sandman.json](./59710-capsule-ii-the-11th-sandman.json) |
 | Capsule Jump | 86564 | [86564-capsule-jump.json](./86564-capsule-jump.json) |
@@ -3835,6 +3837,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cash is King! | 397405 | [397405-cash-is-king.json](./397405-cash-is-king.json) |
 | Cash Laundry Simulator | 365560 | [365560-cash-laundry-simulator.json](./365560-cash-laundry-simulator.json) |
 | Cash Movers | 407286 | [407286-cash-movers.json](./407286-cash-movers.json) |
+| Cash on Board: Armoured Logistics | 434308 | [434308-cash-on-board-armoured-logistics.json](./434308-cash-on-board-armoured-logistics.json) |
 | Cash Quiz | 312300 | [312300-cash-quiz.json](./312300-cash-quiz.json) |
 | Cash Register Toy | 103141 | [103141-cash-register-toy.json](./103141-cash-register-toy.json) |
 | Cash Royale: Block Puzzle Game | 125892 | [125892-cash-royale-block-puzzle-game.json](./125892-cash-royale-block-puzzle-game.json) |
@@ -12430,6 +12433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clover's Quadrants | 392120 | [392120-clovers-quadrants.json](./392120-clovers-quadrants.json) |
 | Clover's Space Beat | 313204 | [313204-clovers-space-beat.json](./313204-clovers-space-beat.json) |
 | Cloverheart | 140019 | [140019-cloverheart.json](./140019-cloverheart.json) |
+| Cloverpit VR | 434351 | [434351-cloverpit-vr.json](./434351-cloverpit-vr.json) |
 | CloverPit: Devil’s Gambit | 386642 | [386642-cloverpit-devil-s-gambit.json](./386642-cloverpit-devil-s-gambit.json) |
 | Cloverpit: Unholy Fusion | 378232 | [378232-cloverpit-unholy-fusion.json](./378232-cloverpit-unholy-fusion.json) |
 | Clovis | 416300 | [416300-clovis.json](./416300-clovis.json) |
@@ -13319,6 +13323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Còi to cho Vượt | 131238 | [131238-coi-to-cho-vuot.json](./131238-coi-to-cho-vuot.json) |
 | Coil | 92635 | [92635-coil.json](./92635-coil.json) |
 | Coil's Containment | 338916 | [338916-coils-containment.json](./338916-coils-containment.json) |
+| Coilbreaker | 434559 | [434559-coilbreaker.json](./434559-coilbreaker.json) |
 | Coiled Up Together | 358620 | [358620-coiled-up-together.json](./358620-coiled-up-together.json) |
 | Coin | 314310 | [314310-coin.json](./314310-coin.json) |
 | Coin | 314433 | [314433-coin.json](./314433-coin.json) |
@@ -20474,6 +20479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crony Corp | 325307 | [325307-crony-corp.json](./325307-crony-corp.json) |
 | Crooked | 411122 | [411122-crooked.json](./411122-crooked.json) |
 | Crooked Cooks | 384794 | [384794-crooked-cooks.json](./384794-crooked-cooks.json) |
+| Crooked Crumbs | 434330 | [434330-crooked-crumbs.json](./434330-crooked-crumbs.json) |
 | Crooked Derby | 424426 | [424426-crooked-derby.json](./424426-crooked-derby.json) |
 | Crooked Frames | 424541 | [424541-crooked-frames.json](./424541-crooked-frames.json) |
 | Crooked Path | 57784 | [57784-crooked-path.json](./57784-crooked-path.json) |
