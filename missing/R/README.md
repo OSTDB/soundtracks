@@ -169,7 +169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | R42 | 130900 | [130900-r42.json](./130900-r42.json) |
 | R4YL: Run for your life! | 253879 | [253879-r4yl-run-for-your-life.json](./253879-r4yl-run-for-your-life.json) |
 | R5Reloaded | 229750 | [229750-r5reloaded.json](./229750-r5reloaded.json) |
-| R831 | 429634 | [429634-r831.json](./429634-r831.json) |
 | Ra 2 | 30335 | [30335-ra-2.json](./30335-ra-2.json) |
 | Ra Ra Boom | 242111 | [242111-ra-ra-boom.json](./242111-ra-ra-boom.json) |
 | Ra.One: The Game | 18295 | [18295-ra-one-the-game.json](./18295-ra-one-the-game.json) |
@@ -2136,7 +2135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Randoville | 244214 | [244214-randoville.json](./244214-randoville.json) |
 | Randungeon | 326073 | [326073-randungeon.json](./326073-randungeon.json) |
 | RanDungeon | 338856 | [338856-randungeon.json](./338856-randungeon.json) |
-| Randventure | 429455 | [429455-randventure.json](./429455-randventure.json) |
 | Randy & Manilla | 291327 | [291327-randy-and-manilla.json](./291327-randy-and-manilla.json) |
 | Randy and Teddy Adventure Road | 173336 | [173336-randy-and-teddy-adventure-road.json](./173336-randy-and-teddy-adventure-road.json) |
 | Randy Blaster 3D | 220480 | [220480-randy-blaster-3d.json](./220480-randy-blaster-3d.json) |
@@ -2981,7 +2979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re-Taped | 390314 | [390314-re-taped.json](./390314-re-taped.json) |
 | Re-telling | 176955 | [176955-re-telling.json](./176955-re-telling.json) |
 | Re-Volt | 3585 | [3585-re-volt.json](./3585-re-volt.json) |
-| Re-Volt | 429545 | [429545-re-volt.json](./429545-re-volt.json) |
 | Re-Volt OpenGL | 257552 | [257552-re-volt-opengl.json](./257552-re-volt-opengl.json) |
 | Re-wind | 92658 | [92658-re-wind.json](./92658-re-wind.json) |
 | Re-wind 2005 | 70428 | [70428-re-wind-2005.json](./70428-re-wind-2005.json) |
@@ -4390,7 +4387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Dawn | 373799 | [373799-red-dawn.json](./373799-red-dawn.json) |
 | Red Dead Online | 141338 | [141338-red-dead-online.json](./141338-red-dead-online.json) |
 | Red Dead Pixel Man | 113242 | [113242-red-dead-pixel-man.json](./113242-red-dead-pixel-man.json) |
-| Red Dead Recompilation | 429610 | [429610-red-dead-recompilation.json](./429610-red-dead-recompilation.json) |
 | Red Dead Redemption | 260735 | [260735-red-dead-redemption.json](./260735-red-dead-redemption.json) |
 | Red Dead Redemption & Red Dead Redemption 2 Bundle | 262052 | [262052-red-dead-redemption-and-red-dead-redemption-2-bundle.json](./262052-red-dead-redemption-and-red-dead-redemption-2-bundle.json) |
 | Red Dead Redemption 2: Collector's Box | 103207 | [103207-red-dead-redemption-2-collectors-box.json](./103207-red-dead-redemption-2-collectors-box.json) |
@@ -10415,7 +10411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robotech: The Macross Saga | 245414 | [245414-robotech-the-macross-saga.json](./245414-robotech-the-macross-saga.json) |
 | Robotech: The Macross Saga | 6563 | [6563-robotech-the-macross-saga.json](./6563-robotech-the-macross-saga.json) |
 | Robotech: The Macross Saga HD Edition | 146993 | [146993-robotech-the-macross-saga-hd-edition.json](./146993-robotech-the-macross-saga-hd-edition.json) |
-| Roboteka | 429685 | [429685-roboteka.json](./429685-roboteka.json) |
 | Robotex | 9017 | [9017-robotex.json](./9017-robotex.json) |
 | Robotfindskitten | 142978 | [142978-robotfindskitten.json](./142978-robotfindskitten.json) |
 | Robotfindskitten | 205093 | [205093-robotfindskitten.json](./205093-robotfindskitten.json) |
@@ -10446,7 +10441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robotory | 59304 | [59304-robotory.json](./59304-robotory.json) |
 | Robotragedy | 171546 | [171546-robotragedy.json](./171546-robotragedy.json) |
 | Robotragedy 2: Countdown to Doomsday | 171548 | [171548-robotragedy-2-countdown-to-doomsday.json](./171548-robotragedy-2-countdown-to-doomsday.json) |
-| Robotragedy 3: Escape from Station Troy-IV | 429694 | [429694-robotragedy-3-escape-from-station-troy-iv.json](./429694-robotragedy-3-escape-from-station-troy-iv.json) |
 | RoboTraps | 43429 | [43429-robotraps.json](./43429-robotraps.json) |
 | Robotrek | 42649 | [42649-robotrek.json](./42649-robotrek.json) |
 | RobotRiot | 25505 | [25505-robotriot.json](./25505-robotriot.json) |
@@ -11133,7 +11127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocks 'n' Diamonds | 80290 | [80290-rocks-n-diamonds.json](./80290-rocks-n-diamonds.json) |
 | Rocks and Ravens | 177818 | [177818-rocks-and-ravens.json](./177818-rocks-and-ravens.json) |
 | Rocks and Rockets | 68196 | [68196-rocks-and-rockets.json](./68196-rocks-and-rockets.json) |
-| Rocks in Space | 429495 | [429495-rocks-in-space.json](./429495-rocks-in-space.json) |
 | Rocks N' Rockets | 84849 | [84849-rocks-n-rockets.json](./84849-rocks-n-rockets.json) |
 | Rocks Rider | 262059 | [262059-rocks-rider.json](./262059-rocks-rider.json) |
 | Rocks Tools Hordes | 391009 | [391009-rocks-tools-hordes.json](./391009-rocks-tools-hordes.json) |
@@ -11675,7 +11668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roguelegends: Dark Realms | 137852 | [137852-roguelegends-dark-realms.json](./137852-roguelegends-dark-realms.json) |
 | Roguelight | 56913 | [56913-roguelight.json](./56913-roguelight.json) |
 | Roguelike Adventures and Dungeons | 277651 | [277651-roguelike-adventures-and-dungeons.json](./277651-roguelike-adventures-and-dungeons.json) |
-| Roguelike Bricks | 429616 | [429616-roguelike-bricks.json](./429616-roguelike-bricks.json) |
 | Roguelike Chess | 291797 | [291797-roguelike-chess.json](./291797-roguelike-chess.json) |
 | Roguelike Hero | 107898 | [107898-roguelike-hero.json](./107898-roguelike-hero.json) |
 | Roguelike Journey to the West: 100 Ways to Slay Erlang Shen | 359536 | [359536-roguelike-journey-to-the-west-100-ways-to-slay-erlang-shen.json](./359536-roguelike-journey-to-the-west-100-ways-to-slay-erlang-shen.json) |
@@ -13929,7 +13921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rumii | 103764 | [103764-rumii.json](./103764-rumii.json) |
 | Ruminant 4444 | 399911 | [399911-ruminant-4444.json](./399911-ruminant-4444.json) |
 | Rumination | 364638 | [364638-rumination.json](./364638-rumination.json) |
-| Rumination: V | 429562 | [429562-rumination-v.json](./429562-rumination-v.json) |
 | Rummel & Rabalder: Dr. Franks Mask | 154830 | [154830-rummel-and-rabalder-dr-franks-mask.json](./154830-rummel-and-rabalder-dr-franks-mask.json) |
 | Rummel & Rabalder: I Snarkofagens Skugga | 154832 | [154832-rummel-and-rabalder-i-snarkofagens-skugga.json](./154832-rummel-and-rabalder-i-snarkofagens-skugga.json) |
 | Rummel & Rabalder: Jakten på Kapten Hanssons Guld | 154827 | [154827-rummel-and-rabalder-jakten-pa-kapten-hanssons-guld.json](./154827-rummel-and-rabalder-jakten-pa-kapten-hanssons-guld.json) |
@@ -14205,7 +14196,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runai | 368613 | [368613-runai.json](./368613-runai.json) |
 | Runan Ritual | 418151 | [418151-runan-ritual.json](./418151-runan-ritual.json) |
 | Runaround Reaper | 276730 | [276730-runaround-reaper.json](./276730-runaround-reaper.json) |
-| Runasaurus Rex: Origins | 429663 | [429663-runasaurus-rex-origins.json](./429663-runasaurus-rex-origins.json) |
 | Runaway | 40419 | [40419-runaway.json](./40419-runaway.json) |
 | Runaway 2: The Dream of the Turtle | 13227 | [13227-runaway-2-the-dream-of-the-turtle.json](./13227-runaway-2-the-dream-of-the-turtle.json) |
 | Runaway Animals | 207360 | [207360-runaway-animals.json](./207360-runaway-animals.json) |
