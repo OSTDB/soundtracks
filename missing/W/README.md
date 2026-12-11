@@ -5068,6 +5068,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | While Waiting | 253330 | [253330-while-waiting.json](./253330-while-waiting.json) |
 | While Waiting My Turn | 253382 | [253382-while-waiting-my-turn.json](./253382-while-waiting-my-turn.json) |
 | While We Sleep: Slendrina Is Here | 321278 | [321278-while-we-sleep-slendrina-is-here.json](./321278-while-we-sleep-slendrina-is-here.json) |
+| While We Were Here. | 434076 | [434076-while-we-were-here.json](./434076-while-we-were-here.json) |
 | Whim | 216830 | [216830-whim.json](./216830-whim.json) |
 | Whimel Academy | 275558 | [275558-whimel-academy.json](./275558-whimel-academy.json) |
 | Whimpact! | 378538 | [378538-whimpact.json](./378538-whimpact.json) |
@@ -6089,6 +6090,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wild Warfare | 17598 | [17598-wild-warfare.json](./17598-wild-warfare.json) |
 | Wild Water Adrenaline featuring Salomon | 218799 | [218799-wild-water-adrenaline-featuring-salomon.json](./218799-wild-water-adrenaline-featuring-salomon.json) |
 | Wild Web | 359553 | [359553-wild-web.json](./359553-wild-web.json) |
+| Wild Weekend | 434201 | [434201-wild-weekend.json](./434201-wild-weekend.json) |
 | Wild West | 187144 | [187144-wild-west.json](./187144-wild-west.json) |
 | Wild West | 215648 | [215648-wild-west.json](./215648-wild-west.json) |
 | Wild West | 76861 | [76861-wild-west.json](./76861-wild-west.json) |
