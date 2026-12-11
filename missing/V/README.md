@@ -615,6 +615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valortha | 29646 | [29646-valortha.json](./29646-valortha.json) |
 | Valravn | 244363 | [244363-valravn.json](./244363-valravn.json) |
 | Valsa das Macaúbas | 350905 | [350905-valsa-das-macaubas.json](./350905-valsa-das-macaubas.json) |
+| Valterion: The Lost Earth | 433265 | [433265-valterion-the-lost-earth.json](./433265-valterion-the-lost-earth.json) |
 | Valthazar's Sanctum | 266306 | [266306-valthazars-sanctum.json](./266306-valthazars-sanctum.json) |
 | Valtheris Chronicles | 426117 | [426117-valtheris-chronicles.json](./426117-valtheris-chronicles.json) |
 | Valthirian Arc | 347033 | [347033-valthirian-arc.json](./347033-valthirian-arc.json) |
@@ -2290,7 +2291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Video Game Grid | 333195 | [333195-video-game-grid.json](./333195-video-game-grid.json) |
 | Video Game Menu: The Game | 399846 | [399846-video-game-menu-the-game.json](./399846-video-game-menu-the-game.json) |
 | Video Game Store: Supermarket Simulator | 319298 | [319298-video-game-store-supermarket-simulator.json](./319298-video-game-store-supermarket-simulator.json) |
-| Video Game Store: Tidy Up | 429799 | [429799-video-game-store-tidy-up.json](./429799-video-game-store-tidy-up.json) |
 | Video Game Trivia | 252597 | [252597-video-game-trivia.json](./252597-video-game-trivia.json) |
 | Video Game Tutorial | 365277 | [365277-video-game-tutorial.json](./365277-video-game-tutorial.json) |
 | Video Game Tycoon: Gold Edition | 422948 | [422948-video-game-tycoon-gold-edition.json](./422948-video-game-tycoon-gold-edition.json) |
@@ -3795,7 +3795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Point | 384047 | [384047-void-point.json](./384047-void-point.json) |
 | VOID PRIEST | 414163 | [414163-void-priest.json](./414163-void-priest.json) |
 | Void Prison | 199274 | [199274-void-prison.json](./199274-void-prison.json) |
-| Void Profit | 429854 | [429854-void-profit.json](./429854-void-profit.json) |
 | Void Protocol | 294505 | [294505-void-protocol.json](./294505-void-protocol.json) |
 | Void Protocol | 346634 | [346634-void-protocol.json](./346634-void-protocol.json) |
 | Void Protocol | 377288 | [377288-void-protocol.json](./377288-void-protocol.json) |
@@ -3898,7 +3897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidline | 408037 | [408037-voidline.json](./408037-voidline.json) |
 | Voidling Bound | 341400 | [341400-voidling-bound.json](./341400-voidling-bound.json) |
 | Voidloop | 388179 | [388179-voidloop.json](./388179-voidloop.json) |
-| VoidMarch | 429827 | [429827-voidmarch.json](./429827-voidmarch.json) |
 | Voidnomaly | 378415 | [378415-voidnomaly.json](./378415-voidnomaly.json) |
 | Voidnomicon | 384031 | [384031-voidnomicon.json](./384031-voidnomicon.json) |
 | VoidOut Parkour | 155660 | [155660-voidout-parkour.json](./155660-voidout-parkour.json) |
@@ -4074,7 +4072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoltRhythm | 349737 | [349737-voltrhythm.json](./349737-voltrhythm.json) |
 | Voltron | 95400 | [95400-voltron.json](./95400-voltron.json) |
 | Voltron: Defender of the Universe | 24237 | [24237-voltron-defender-of-the-universe.json](./24237-voltron-defender-of-the-universe.json) |
-| Voltswarm | 429800 | [429800-voltswarm.json](./429800-voltswarm.json) |
 | Voltus' Neon Nightmare - Colossal Cure | 419930 | [419930-voltus-neon-nightmare-colossal-cure.json](./419930-voltus-neon-nightmare-colossal-cure.json) |
 | Volty's Quest | 181848 | [181848-voltys-quest.json](./181848-voltys-quest.json) |
 | Volumax | 50769 | [50769-volumax.json](./50769-volumax.json) |
@@ -4091,6 +4088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volvo: Drive for Life | 60274 | [60274-volvo-drive-for-life.json](./60274-volvo-drive-for-life.json) |
 | Volvo: The Game | 84449 | [84449-volvo-the-game.json](./84449-volvo-the-game.json) |
 | Volvox | 18551 | [18551-volvox.json](./18551-volvox.json) |
+| Volvy's Adventure DX | 433369 | [433369-volvys-adventure-dx.json](./433369-volvys-adventure-dx.json) |
 | Volvy’s Adventure: Reslimed | 323369 | [323369-volvy-s-adventure-reslimed.json](./323369-volvy-s-adventure-reslimed.json) |
 | Volzerk: Monsters and Lands Unknown | 231295 | [231295-volzerk-monsters-and-lands-unknown.json](./231295-volzerk-monsters-and-lands-unknown.json) |
 | Vom Drachentöten | 389120 | [389120-vom-drachentoten.json](./389120-vom-drachentoten.json) |
