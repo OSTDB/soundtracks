@@ -7077,6 +7077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Nations | 119823 | [119823-seven-nations.json](./119823-seven-nations.json) |
 | Seven Nexus | 381639 | [381639-seven-nexus.json](./381639-seven-nexus.json) |
 | Seven Nights Ghost | 247856 | [247856-seven-nights-ghost.json](./247856-seven-nights-ghost.json) |
+| Seven Nights Ghost 2 | 434187 | [434187-seven-nights-ghost-2.json](./434187-seven-nights-ghost-2.json) |
 | Seven Nights of the Black Tide | 427597 | [427597-seven-nights-of-the-black-tide.json](./427597-seven-nights-of-the-black-tide.json) |
 | Seven Nights With Hanako | 414574 | [414574-seven-nights-with-hanako.json](./414574-seven-nights-with-hanako.json) |
 | Seven of Heart | 176989 | [176989-seven-of-heart.json](./176989-seven-of-heart.json) |
@@ -23010,6 +23011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Miner | 292838 | [292838-space-miner.json](./292838-space-miner.json) |
 | Space Miner Blast | 120662 | [120662-space-miner-blast.json](./120662-space-miner-blast.json) |
 | Space Miner: Idle Adventures | 276173 | [276173-space-miner-idle-adventures.json](./276173-space-miner-idle-adventures.json) |
+| Space Miner: Orbital Claim | 434204 | [434204-space-miner-orbital-claim.json](./434204-space-miner-orbital-claim.json) |
 | Space Miner: Platinum Edition | 100155 | [100155-space-miner-platinum-edition.json](./100155-space-miner-platinum-edition.json) |
 | Space Mines | 344491 | [344491-space-mines.json](./344491-space-mines.json) |
 | Space Mining | 168718 | [168718-space-mining.json](./168718-space-mining.json) |
@@ -29102,6 +29104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starlines | 305956 | [305956-starlines.json](./305956-starlines.json) |
 | StarLines Inc. | 71281 | [71281-starlines-inc.json](./71281-starlines-inc.json) |
 | Starling | 329812 | [329812-starling.json](./329812-starling.json) |
+| Starling Ascent | 434080 | [434080-starling-ascent.json](./434080-starling-ascent.json) |
 | Starlink | 80737 | [80737-starlink.json](./80737-starlink.json) |
 | Starlink Battle For Atlas: Lance Starship Pack | 305232 | [305232-starlink-battle-for-atlas-lance-starship-pack.json](./305232-starlink-battle-for-atlas-lance-starship-pack.json) |
 | Starlink Battle For Atlas: Neptune Starship Pack | 308752 | [308752-starlink-battle-for-atlas-neptune-starship-pack.json](./308752-starlink-battle-for-atlas-neptune-starship-pack.json) |
