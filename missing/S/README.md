@@ -37936,7 +37936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Slender Balls | 384605 | [384605-super-slender-balls.json](./384605-super-slender-balls.json) |
 | Super Slide 64 | 135179 | [135179-super-slide-64.json](./135179-super-slide-64.json) |
 | Super Slider! | 106024 | [106024-super-slider.json](./106024-super-slider.json) |
-| Super Slime | 429498 | [429498-super-slime.json](./429498-super-slime.json) |
 | Super Slime Adventure | 184367 | [184367-super-slime-adventure.json](./184367-super-slime-adventure.json) |
 | Super Slime Blitz | 317138 | [317138-super-slime-blitz.json](./317138-super-slime-blitz.json) |
 | Super Slime Blitz: Gumball | 102603 | [102603-super-slime-blitz-gumball.json](./102603-super-slime-blitz-gumball.json) |
