@@ -1291,6 +1291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naval War: Arctic Circle - Operation Tarnhelm | 10590 | [10590-naval-war-arctic-circle-operation-tarnhelm.json](./10590-naval-war-arctic-circle-operation-tarnhelm.json) |
 | Naval Warfare | 16245 | [16245-naval-warfare.json](./16245-naval-warfare.json) |
 | Naval Warfare Multi-shot | 344919 | [344919-naval-warfare-multi-shot.json](./344919-naval-warfare-multi-shot.json) |
+| Navalis | 434336 | [434336-navalis.json](./434336-navalis.json) |
 | Navalny: A Nightmare of Corrupt | 123572 | [123572-navalny-a-nightmare-of-corrupt.json](./123572-navalny-a-nightmare-of-corrupt.json) |
 | Navalny: Posledniy miting | 111016 | [111016-navalny-posledniy-miting.json](./111016-navalny-posledniy-miting.json) |
 | Navarone | 69478 | [69478-navarone.json](./69478-navarone.json) |
@@ -4792,6 +4793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Drive | 136554 | [136554-night-drive.json](./136554-night-drive.json) |
 | Night Drive | 323531 | [323531-night-drive.json](./323531-night-drive.json) |
 | Night Drive | 332205 | [332205-night-drive.json](./332205-night-drive.json) |
+| Night Drive | 434352 | [434352-night-drive.json](./434352-night-drive.json) |
 | Night Drive VR | 88024 | [88024-night-drive-vr.json](./88024-night-drive-vr.json) |
 | Night Drive: Anomaly | 422590 | [422590-night-drive-anomaly.json](./422590-night-drive-anomaly.json) |
 | Night Driver | 18649 | [18649-night-driver.json](./18649-night-driver.json) |
