@@ -16014,6 +16014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Double Point | 40097 | [40097-double-point.json](./40097-double-point.json) |
 | Double Pug Switch | 110687 | [110687-double-pug-switch.json](./110687-double-pug-switch.json) |
 | Double Puzzled | 243794 | [243794-double-puzzled.json](./243794-double-puzzled.json) |
+| Double R: Red Roulette | 434552 | [434552-double-r-red-roulette.json](./434552-double-r-red-roulette.json) |
 | Double Reaction! Plus | 175973 | [175973-double-reaction-plus.json](./175973-double-reaction-plus.json) |
 | Double Romance | 172424 | [172424-double-romance.json](./172424-double-romance.json) |
 | Double S.T.E.A.L.: The Second Clash | 63028 | [63028-double-s-t-e-a-l-the-second-clash.json](./63028-double-s-t-e-a-l-the-second-clash.json) |
@@ -19228,6 +19229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drill to Hell: Clicked Too Deep | 345082 | [345082-drill-to-hell-clicked-too-deep.json](./345082-drill-to-hell-clicked-too-deep.json) |
 | Drill to the Stars | 262812 | [262812-drill-to-the-stars.json](./262812-drill-to-the-stars.json) |
 | Drill Up | 348945 | [348945-drill-up.json](./348945-drill-up.json) |
+| Drillbit Chaos | 434342 | [434342-drillbit-chaos.json](./434342-drillbit-chaos.json) |
 | Drillbound | 377862 | [377862-drillbound.json](./377862-drillbound.json) |
 | Driller Tanks | 94636 | [94636-driller-tanks.json](./94636-driller-tanks.json) |
 | DrillHead | 330089 | [330089-drillhead.json](./330089-drillhead.json) |
