@@ -1182,7 +1182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Past and Future Secret | 271200 | [271200-a-past-and-future-secret.json](./271200-a-past-and-future-secret.json) |
 | A Path to Light | 211326 | [211326-a-path-to-light.json](./211326-a-path-to-light.json) |
 | A Path to the Princess | 224586 | [224586-a-path-to-the-princess.json](./224586-a-path-to-the-princess.json) |
-| A Peaceful Place | 429588 | [429588-a-peaceful-place.json](./429588-a-peaceful-place.json) |
 | A Peculiar Adventure on Bast | 216720 | [216720-a-peculiar-adventure-on-bast.json](./216720-a-peculiar-adventure-on-bast.json) |
 | A Penny For Some Motivation | 95263 | [95263-a-penny-for-some-motivation.json](./95263-a-penny-for-some-motivation.json) |
 | A Pequena Grande Crise 2: A Ameaça é Outra Agora | 217797 | [217797-a-pequena-grande-crise-2-a-ameaca-e-outra-agora.json](./217797-a-pequena-grande-crise-2-a-ameaca-e-outra-agora.json) |
@@ -2685,7 +2684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abyss Fantasia | 207601 | [207601-abyss-fantasia.json](./207601-abyss-fantasia.json) |
 | Abyss Forge | 424959 | [424959-abyss-forge.json](./424959-abyss-forge.json) |
 | Abyss Haul | 432726 | [432726-abyss-haul.json](./432726-abyss-haul.json) |
-| Abyss Horde | 429540 | [429540-abyss-horde.json](./429540-abyss-horde.json) |
 | Abyss Horizon | 97453 | [97453-abyss-horizon.json](./97453-abyss-horizon.json) |
 | Abyss Infection | 157152 | [157152-abyss-infection.json](./157152-abyss-infection.json) |
 | Abyss King | 199485 | [199485-abyss-king.json](./199485-abyss-king.json) |
@@ -2928,7 +2926,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Academy of Magic: The Great Dark Wizard's Curse | 190304 | [190304-academy-of-magic-the-great-dark-wizards-curse.json](./190304-academy-of-magic-the-great-dark-wizards-curse.json) |
 | Academy Quest | 193248 | [193248-academy-quest.json](./193248-academy-quest.json) |
 | Academy Romance 7 | 185077 | [185077-academy-romance-7.json](./185077-academy-romance-7.json) |
-| Academy Wars | 429492 | [429492-academy-wars.json](./429492-academy-wars.json) |
 | Academy Z: Beginning of the catastrophe | 179935 | [179935-academy-z-beginning-of-the-catastrophe.json](./179935-academy-z-beginning-of-the-catastrophe.json) |
 | Academy: Become a Hero | 348176 | [348176-academy-become-a-hero.json](./348176-academy-become-a-hero.json) |
 | Academy: Checkers | 84734 | [84734-academy-checkers.json](./84734-academy-checkers.json) |
@@ -4988,7 +4985,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aeternum Grand Plaza | 350210 | [350210-aeternum-grand-plaza.json](./350210-aeternum-grand-plaza.json) |
 | Aeternum Quest | 181100 | [181100-aeternum-quest.json](./181100-aeternum-quest.json) |
 | Aeternum Vale | 163783 | [163783-aeternum-vale.json](./163783-aeternum-vale.json) |
-| Aethel Online | 429465 | [429465-aethel-online.json](./429465-aethel-online.json) |
 | Aethelgard: Galactic Guardian | 404804 | [404804-aethelgard-galactic-guardian.json](./404804-aethelgard-galactic-guardian.json) |
 | Aether | 254916 | [254916-aether.json](./254916-aether.json) |
 | Aether | 280472 | [280472-aether.json](./280472-aether.json) |
@@ -5562,7 +5558,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Age of Alexander | 176062 | [176062-age-of-alexander.json](./176062-age-of-alexander.json) |
 | Age of Anthemius | 356226 | [356226-age-of-anthemius.json](./356226-age-of-anthemius.json) |
 | Age of Ants | 275672 | [275672-age-of-ants.json](./275672-age-of-ants.json) |
-| Age of Arca | 429653 | [429653-age-of-arca.json](./429653-age-of-arca.json) |
 | Age of Armor | 64269 | [64269-age-of-armor.json](./64269-age-of-armor.json) |
 | Age of Ascent | 139493 | [139493-age-of-ascent.json](./139493-age-of-ascent.json) |
 | Age of Ashes: Dark Nuns | 349849 | [349849-age-of-ashes-dark-nuns.json](./349849-age-of-ashes-dark-nuns.json) |
@@ -7027,7 +7022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akagi: Touhaiden | 254431 | [254431-akagi-touhaiden.json](./254431-akagi-touhaiden.json) |
 | Akahane Academy | 251330 | [251330-akahane-academy.json](./251330-akahane-academy.json) |
 | Akahane: After Class | 278617 | [278617-akahane-after-class.json](./278617-akahane-after-class.json) |
-| Akai Black Sarena | 429615 | [429615-akai-black-sarena.json](./429615-akai-black-sarena.json) |
 | Akai Corridor | 316282 | [316282-akai-corridor.json](./316282-akai-corridor.json) |
 | Akai Hana | 386935 | [386935-akai-hana.json](./386935-akai-hana.json) |
 | Akai Heya | 318343 | [318343-akai-heya.json](./318343-akai-heya.json) |
@@ -8309,7 +8303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Shooter: The Experiment | 11090 | [11090-alien-shooter-the-experiment.json](./11090-alien-shooter-the-experiment.json) |
 | Alien Shooter: Vengeance | 14145 | [14145-alien-shooter-vengeance.json](./14145-alien-shooter-vengeance.json) |
 | Alien Sidestep | 64816 | [64816-alien-sidestep.json](./64816-alien-sidestep.json) |
-| Alien Siege: Earth | 429613 | [429613-alien-siege-earth.json](./429613-alien-siege-earth.json) |
 | Alien Simulator | 123831 | [123831-alien-simulator.json](./123831-alien-simulator.json) |
 | Alien Sky | 93164 | [93164-alien-sky.json](./93164-alien-sky.json) |
 | Alien Slaphead | 427029 | [427029-alien-slaphead.json](./427029-alien-slaphead.json) |
@@ -12240,7 +12233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anime School Love: His Teacher Secret Lesson | 378780 | [378780-anime-school-love-his-teacher-secret-lesson.json](./378780-anime-school-love-his-teacher-secret-lesson.json) |
 | Anime School Zombie Simulator | 296754 | [296754-anime-school-zombie-simulator.json](./296754-anime-school-zombie-simulator.json) |
 | Anime Sexy Girl Puzzle: Hentai Game History Adventure | 267371 | [267371-anime-sexy-girl-puzzle-hentai-game-history-adventure.json](./267371-anime-sexy-girl-puzzle-hentai-game-history-adventure.json) |
-| Anime Shop Chaos: Tidy Up! | 429483 | [429483-anime-shop-chaos-tidy-up.json](./429483-anime-shop-chaos-tidy-up.json) |
 | Anime Shop Simulator | 326485 | [326485-anime-shop-simulator.json](./326485-anime-shop-simulator.json) |
 | Anime Shop Simulator ✨ | 415269 | [415269-anime-shop-simulator.json](./415269-anime-shop-simulator.json) |
 | Anime Shop Sort Together | 428044 | [428044-anime-shop-sort-together.json](./428044-anime-shop-sort-together.json) |
@@ -14237,7 +14229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquila Bird Flight Simulator | 29689 | [29689-aquila-bird-flight-simulator.json](./29689-aquila-bird-flight-simulator.json) |
 | Aquillanto | 153334 | [153334-aquillanto.json](./153334-aquillanto.json) |
 | Aquilon Lust: Sex Arcana | 337962 | [337962-aquilon-lust-sex-arcana.json](./337962-aquilon-lust-sex-arcana.json) |
-| Aquilon: Lust Guild | 429563 | [429563-aquilon-lust-guild.json](./429563-aquilon-lust-guild.json) |
 | Aquilon's Sex Quest | 337963 | [337963-aquilons-sex-quest.json](./337963-aquilons-sex-quest.json) |
 | Aquis | 293095 | [293095-aquis.json](./293095-aquis.json) |
 | Aquitania | 52409 | [52409-aquitania.json](./52409-aquitania.json) |
@@ -17628,7 +17619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes of the Singularity: Escalation Gold | 52605 | [52605-ashes-of-the-singularity-escalation-gold.json](./52605-ashes-of-the-singularity-escalation-gold.json) |
 | Ashes of the Union | 309710 | [309710-ashes-of-the-union.json](./309710-ashes-of-the-union.json) |
 | Ashes of Vaelmoor | 412591 | [412591-ashes-of-vaelmoor.json](./412591-ashes-of-vaelmoor.json) |
-| Ashes of Valhalla | 429486 | [429486-ashes-of-valhalla.json](./429486-ashes-of-valhalla.json) |
 | Ashes of War | 369665 | [369665-ashes-of-war.json](./369665-ashes-of-war.json) |
 | Ashes of War | 425261 | [425261-ashes-of-war.json](./425261-ashes-of-war.json) |
 | Ashes of Xun | 377678 | [377678-ashes-of-xun.json](./377678-ashes-of-xun.json) |
@@ -17695,7 +17685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashwake | 346481 | [346481-ashwake.json](./346481-ashwake.json) |
 | Ashwalkers: A Survival Journey | 138669 | [138669-ashwalkers-a-survival-journey.json](./138669-ashwalkers-a-survival-journey.json) |
 | Ashwalkers: A Survival Journey - Survivor's Edition | 178768 | [178768-ashwalkers-a-survival-journey-survivors-edition.json](./178768-ashwalkers-a-survival-journey-survivors-edition.json) |
-| Ashwend | 429626 | [429626-ashwend.json](./429626-ashwend.json) |
 | Ashwood Conspiracy | 336696 | [336696-ashwood-conspiracy.json](./336696-ashwood-conspiracy.json) |
 | Ashwood Valley | 344121 | [344121-ashwood-valley.json](./344121-ashwood-valley.json) |
 | Ashworld | 43120 | [43120-ashworld.json](./43120-ashworld.json) |
@@ -20400,7 +20389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auto Legends | 312257 | [312257-auto-legends.json](./312257-auto-legends.json) |
 | Auto Mechanic | 167164 | [167164-auto-mechanic.json](./167164-auto-mechanic.json) |
 | Auto Mechanic Sim | 246865 | [246865-auto-mechanic-sim.json](./246865-auto-mechanic-sim.json) |
-| Auto Mechanic Tidy Up | 429544 | [429544-auto-mechanic-tidy-up.json](./429544-auto-mechanic-tidy-up.json) |
 | Auto Modellista | 3791 | [3791-auto-modellista.json](./3791-auto-modellista.json) |
 | Auto Museum 64 | 182903 | [182903-auto-museum-64.json](./182903-auto-museum-64.json) |
 | Auto Necrochess | 246559 | [246559-auto-necrochess.json](./246559-auto-necrochess.json) |
