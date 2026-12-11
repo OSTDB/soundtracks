@@ -450,6 +450,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daigasso! Band Brothers | 28559 | [28559-daigasso-band-brothers.json](./28559-daigasso-band-brothers.json) |
 | Daigasso! Band Brothers P | 64394 | [64394-daigasso-band-brothers-p.json](./64394-daigasso-band-brothers-p.json) |
 | Daigasso! Band Brothers Request Selection | 69240 | [69240-daigasso-band-brothers-request-selection.json](./69240-daigasso-band-brothers-request-selection.json) |
+| Dàihào: Fight | 434195 | [434195-daihao-fight.json](./434195-daihao-fight.json) |
 | Daihoushinden | 46694 | [46694-daihoushinden.json](./46694-daihoushinden.json) |
 | Daiichi Dash | 132671 | [132671-daiichi-dash.json](./132671-daiichi-dash.json) |
 | Daijishin | 385538 | [385538-daijishin.json](./385538-daijishin.json) |
@@ -3429,6 +3430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daydream Mosaics 4: Shades of Blue | 268318 | [268318-daydream-mosaics-4-shades-of-blue.json](./268318-daydream-mosaics-4-shades-of-blue.json) |
 | Daydream Mosaics 5: Crimson Veil | 313528 | [313528-daydream-mosaics-5-crimson-veil.json](./313528-daydream-mosaics-5-crimson-veil.json) |
 | Daydream Mosaics 6: Empire - Collector's Edition | 385425 | [385425-daydream-mosaics-6-empire-collectors-edition.json](./385425-daydream-mosaics-6-empire-collectors-edition.json) |
+| Daydream Mosaics 7: Hearts & Homes | 434102 | [434102-daydream-mosaics-7-hearts-and-homes.json](./434102-daydream-mosaics-7-hearts-and-homes.json) |
 | Daydream Mosaics: Juliette's Collection | 357307 | [357307-daydream-mosaics-juliettes-collection.json](./357307-daydream-mosaics-juliettes-collection.json) |
 | Daydream Paradise | 336457 | [336457-daydream-paradise.json](./336457-daydream-paradise.json) |
 | Daydream: Forgotten Sorrow | 167270 | [167270-daydream-forgotten-sorrow.json](./167270-daydream-forgotten-sorrow.json) |
@@ -4055,6 +4057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead City: Street Fighter Pack | 254382 | [254382-dead-city-street-fighter-pack.json](./254382-dead-city-street-fighter-pack.json) |
 | Dead Climb | 90160 | [90160-dead-climb.json](./90160-dead-climb.json) |
 | Dead Containment | 133061 | [133061-dead-containment.json](./133061-dead-containment.json) |
+| Dead Copies | 434189 | [434189-dead-copies.json](./434189-dead-copies.json) |
 | Dead County | 126141 | [126141-dead-county.json](./126141-dead-county.json) |
 | Dead Covid-19 in space | 150525 | [150525-dead-covid-19-in-space.json](./150525-dead-covid-19-in-space.json) |
 | Dead Crossway Zompell Survival Zombie | 298441 | [298441-dead-crossway-zompell-survival-zombie.json](./298441-dead-crossway-zompell-survival-zombie.json) |
@@ -7325,6 +7328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Democracy Manifest | 410499 | [410499-democracy-manifest.json](./410499-democracy-manifest.json) |
 | Democracy: The Board Game | 232492 | [232492-democracy-the-board-game.json](./232492-democracy-the-board-game.json) |
 | Democratic Socialism Simulator | 131780 | [131780-democratic-socialism-simulator.json](./131780-democratic-socialism-simulator.json) |
+| DemoDemo | 434086 | [434086-demodemo.json](./434086-demodemo.json) |
 | Demolish | 311920 | [311920-demolish.json](./311920-demolish.json) |
 | Demolish | 418951 | [418951-demolish.json](./418951-demolish.json) |
 | Demolish & Build | 135607 | [135607-demolish-and-build.json](./135607-demolish-and-build.json) |
@@ -13121,6 +13125,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DNF Duel: Who's Next | 242667 | [242667-dnf-duel-whos-next.json](./242667-dnf-duel-whos-next.json) |
 | Dnieper River Line | 24809 | [24809-dnieper-river-line.json](./24809-dnieper-river-line.json) |
 | DNO Rasa's Journey | 35103 | [35103-dno-rasas-journey.json](./35103-dno-rasas-journey.json) |
+| DNR: Do Not Reciprocate | 434108 | [434108-dnr-do-not-reciprocate.json](./434108-dnr-do-not-reciprocate.json) |
 | Do 11 | 161422 | [161422-do-11.json](./161422-do-11.json) |
 | Do 335 Pfeil Tour of Duty | 179 | [179-do-335-pfeil-tour-of-duty.json](./179-do-335-pfeil-tour-of-duty.json) |
 | Do A Barrel Roll?? | 285822 | [285822-do-a-barrel-roll.json](./285822-do-a-barrel-roll.json) |
