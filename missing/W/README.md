@@ -157,7 +157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wagyan Land 2 | 48549 | [48549-wagyan-land-2.json](./48549-wagyan-land-2.json) |
 | Wagyan Land 3 | 48548 | [48548-wagyan-land-3.json](./48548-wagyan-land-3.json) |
 | Wagyan Paradise | 42425 | [42425-wagyan-paradise.json](./42425-wagyan-paradise.json) |
-| Wahaj: The Firefly's Journey | 429725 | [429725-wahaj-the-fireflys-journey.json](./429725-wahaj-the-fireflys-journey.json) |
 | Wahm | 360709 | [360709-wahm.json](./360709-wahm.json) |
 | Wahm | 377286 | [377286-wahm.json](./377286-wahm.json) |
 | Wai Wai Jockey Gate-In! | 40532 | [40532-wai-wai-jockey-gate-in.json](./40532-wai-wai-jockey-gate-in.json) |
@@ -3384,7 +3383,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We're Closed Sorry | 298775 | [298775-were-closed-sorry.json](./298775-were-closed-sorry.json) |
 | We're Getting There | 184317 | [184317-were-getting-there.json](./184317-were-getting-there.json) |
 | We're Going on a Bear Hunt | 102452 | [102452-were-going-on-a-bear-hunt.json](./102452-were-going-on-a-bear-hunt.json) |
-| We're Gonna Need More Fireballs | 429875 | [429875-were-gonna-need-more-fireballs.json](./429875-were-gonna-need-more-fireballs.json) |
 | We're Here, Papa | 410922 | [410922-were-here-papa.json](./410922-were-here-papa.json) |
 | We're in the Same Boat | 399704 | [399704-were-in-the-same-boat.json](./399704-were-in-the-same-boat.json) |
 | We’re In Trouble | 405340 | [405340-we-re-in-trouble.json](./405340-we-re-in-trouble.json) |
@@ -4980,7 +4978,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where's My Mickey? | 63275 | [63275-wheres-my-mickey.json](./63275-wheres-my-mickey.json) |
 | Where's My Perry? | 65064 | [65064-wheres-my-perry.json](./65064-wheres-my-perry.json) |
 | Where's My Phone?! | 149863 | [149863-wheres-my-phone.json](./149863-wheres-my-phone.json) |
-| Where's My Red Ball? | 429982 | [429982-wheres-my-red-ball.json](./429982-wheres-my-red-ball.json) |
 | Where's My Tripod? | 180801 | [180801-wheres-my-tripod.json](./180801-wheres-my-tripod.json) |
 | Where's My Valentine? | 400612 | [400612-wheres-my-valentine.json](./400612-wheres-my-valentine.json) |
 | Where's My Water? | 13460 | [13460-wheres-my-water.json](./13460-wheres-my-water.json) |
@@ -6715,7 +6712,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wingless | 55331 | [55331-wingless.json](./55331-wingless.json) |
 | Wingless Fairies | 304059 | [304059-wingless-fairies.json](./304059-wingless-fairies.json) |
 | Winglet | 299172 | [299172-winglet.json](./299172-winglet.json) |
-| Wingliners | 429904 | [429904-wingliners.json](./429904-wingliners.json) |
 | WingMan | 216484 | [216484-wingman.json](./216484-wingman.json) |
 | Wingman 2: Kitakura no Fukkatsu | 84335 | [84335-wingman-2-kitakura-no-fukkatsu.json](./84335-wingman-2-kitakura-no-fukkatsu.json) |
 | Wingman Special: Saraba Yume Senshi | 80303 | [80303-wingman-special-saraba-yume-senshi.json](./80303-wingman-special-saraba-yume-senshi.json) |
@@ -7271,7 +7267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wison | 277664 | [277664-wison.json](./277664-wison.json) |
 | Wisp Catacombs | 244690 | [244690-wisp-catacombs.json](./244690-wisp-catacombs.json) |
 | Wisp Child | 265257 | [265257-wisp-child.json](./265257-wisp-child.json) |
-| Wisp: Elemental Conflict | 429989 | [429989-wisp-elemental-conflict.json](./429989-wisp-elemental-conflict.json) |
 | Wisper | 119223 | [119223-wisper.json](./119223-wisper.json) |
 | Wisper | 171155 | [171155-wisper.json](./171155-wisper.json) |
 | Wispera | 216825 | [216825-wispera.json](./216825-wispera.json) |
@@ -7396,7 +7391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch's Brew: Love and Lattes | 375212 | [375212-witchs-brew-love-and-lattes.json](./375212-witchs-brew-love-and-lattes.json) |
 | Witch's Cat | 56184 | [56184-witchs-cat.json](./56184-witchs-cat.json) |
 | Witch's Cat | 83870 | [83870-witchs-cat.json](./83870-witchs-cat.json) |
-| Witch’s Cottage: Tidy Up the Potions! | 429777 | [429777-witch-s-cottage-tidy-up-the-potions.json](./429777-witch-s-cottage-tidy-up-the-potions.json) |
 | Witch's Doll | 301108 | [301108-witchs-doll.json](./301108-witchs-doll.json) |
 | Witch's Garden | 259534 | [259534-witchs-garden.json](./259534-witchs-garden.json) |
 | Witch's Garden | 83054 | [83054-witchs-garden.json](./83054-witchs-garden.json) |
@@ -7462,7 +7456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witches X Warlocks: Lawrence's Route | 252913 | [252913-witches-x-warlocks-lawrences-route.json](./252913-witches-x-warlocks-lawrences-route.json) |
 | Witches, Heroes and Magic | 35015 | [35015-witches-heroes-and-magic.json](./35015-witches-heroes-and-magic.json) |
 | Witches, Wishes and Whispers | 282193 | [282193-witches-wishes-and-whispers.json](./282193-witches-wishes-and-whispers.json) |
-| Witches' Grove | 429842 | [429842-witches-grove.json](./429842-witches-grove.json) |
 | Witches' Hallow | 270549 | [270549-witches-hallow.json](./270549-witches-hallow.json) |
 | Witches' Hand | 359134 | [359134-witches-hand.json](./359134-witches-hand.json) |
 | Witches' Legacy: Awakening Darkness | 187997 | [187997-witches-legacy-awakening-darkness.json](./187997-witches-legacy-awakening-darkness.json) |
@@ -10529,7 +10522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wretched Depths | 242595 | [242595-wretched-depths.json](./242595-wretched-depths.json) |
 | Wretched Flesh | 274941 | [274941-wretched-flesh.json](./274941-wretched-flesh.json) |
 | Wretched Star | 333083 | [333083-wretched-star.json](./333083-wretched-star.json) |
-| Wretched Tales: Cinderella | 429985 | [429985-wretched-tales-cinderella.json](./429985-wretched-tales-cinderella.json) |
 | WretchWorks Arcade Pack | 134279 | [134279-wretchworks-arcade-pack.json](./134279-wretchworks-arcade-pack.json) |
 | Wriggle 3D | 96991 | [96991-wriggle-3d.json](./96991-wriggle-3d.json) |
 | Wriggle Apple | 410026 | [410026-wriggle-apple.json](./410026-wriggle-apple.json) |
