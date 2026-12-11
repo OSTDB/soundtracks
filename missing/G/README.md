@@ -4581,6 +4581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghostlight | 179767 | [179767-ghostlight.json](./179767-ghostlight.json) |
 | Ghostlight Manor | 30434 | [30434-ghostlight-manor.json](./30434-ghostlight-manor.json) |
 | Ghostlight Melancholia | 201082 | [201082-ghostlight-melancholia.json](./201082-ghostlight-melancholia.json) |
+| Ghostline Arena | 434207 | [434207-ghostline-arena.json](./434207-ghostline-arena.json) |
 | Ghostlop | 40126 | [40126-ghostlop.json](./40126-ghostlop.json) |
 | Ghostlop (Limited release) | 75470 | [75470-ghostlop-limited-release.json](./75470-ghostlop-limited-release.json) |
 | Ghostlore | 178204 | [178204-ghostlore.json](./178204-ghostlore.json) |
@@ -6681,6 +6682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Party | 237199 | [237199-goblin-party.json](./237199-goblin-party.json) |
 | Goblin Pass | 304547 | [304547-goblin-pass.json](./304547-goblin-pass.json) |
 | Goblin Path | 382446 | [382446-goblin-path.json](./382446-goblin-path.json) |
+| Goblin Potluck Party | 434082 | [434082-goblin-potluck-party.json](./434082-goblin-potluck-party.json) |
 | Goblin Quest | 271043 | [271043-goblin-quest.json](./271043-goblin-quest.json) |
 | Goblin Quest III | 395735 | [395735-goblin-quest-iii.json](./395735-goblin-quest-iii.json) |
 | Goblin Quest: Completed Edition | 295416 | [295416-goblin-quest-completed-edition.json](./295416-goblin-quest-completed-edition.json) |
