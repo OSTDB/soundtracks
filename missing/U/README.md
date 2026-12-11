@@ -3675,6 +3675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upsilon Circuit | 12977 | [12977-upsilon-circuit.json](./12977-upsilon-circuit.json) |
 | Upsolom | 46730 | [46730-upsolom.json](./46730-upsolom.json) |
 | Upsquid | 177579 | [177579-upsquid.json](./177579-upsquid.json) |
+| Upstage | 434203 | [434203-upstage.json](./434203-upstage.json) |
 | Upstairs | 366701 | [366701-upstairs.json](./366701-upstairs.json) |
 | Upstairs | 396007 | [396007-upstairs.json](./396007-upstairs.json) |
 | Upstream | 325350 | [325350-upstream.json](./325350-upstream.json) |
@@ -3890,6 +3891,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urbex Night Security | 235953 | [235953-urbex-night-security.json](./235953-urbex-night-security.json) |
 | UrbexCam | 372734 | [372734-urbexcam.json](./372734-urbexcam.json) |
 | Urbexophobia | 360800 | [360800-urbexophobia.json](./360800-urbexophobia.json) |
+| Urbimus | 434094 | [434094-urbimus.json](./434094-urbimus.json) |
 | URBO | 271173 | [271173-urbo.json](./271173-urbo.json) |
 | Urbo: Dream One | 261661 | [261661-urbo-dream-one.json](./261661-urbo-dream-one.json) |
 | Urchins and Ink | 207609 | [207609-urchins-and-ink.json](./207609-urchins-and-ink.json) |
