@@ -2741,13 +2741,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Island | 148453 | [148453-one-more-island.json](./148453-one-more-island.json) |
 | One More Jump | 260108 | [260108-one-more-jump.json](./260108-one-more-jump.json) |
 | One More Lawn | 425741 | [425741-one-more-lawn.json](./425741-one-more-lawn.json) |
-| One More Letter | 428869 | [428869-one-more-letter.json](./428869-one-more-letter.json) |
 | One More Mix | 360854 | [360854-one-more-mix.json](./360854-one-more-mix.json) |
 | One More Night | 292296 | [292296-one-more-night.json](./292296-one-more-night.json) |
 | One More Night | 57261 | [57261-one-more-night.json](./57261-one-more-night.json) |
 | One More Night: BiO Clinic | 90867 | [90867-one-more-night-bio-clinic.json](./90867-one-more-night-bio-clinic.json) |
 | One More Nugget | 433717 | [433717-one-more-nugget.json](./433717-one-more-nugget.json) |
-| One More Piece | 428910 | [428910-one-more-piece.json](./428910-one-more-piece.json) |
 | One More Planet | 427884 | [427884-one-more-planet.json](./427884-one-more-planet.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
 | One More Question | 341506 | [341506-one-more-question.json](./341506-one-more-question.json) |
@@ -5345,7 +5343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otter Space Rescue | 121866 | [121866-otter-space-rescue.json](./121866-otter-space-rescue.json) |
 | Otter Turmoil | 269216 | [269216-otter-turmoil.json](./269216-otter-turmoil.json) |
 | Otter Yakuza | 369113 | [369113-otter-yakuza.json](./369113-otter-yakuza.json) |
-| Otter's Heart | 429019 | [429019-otters-heart.json](./429019-otters-heart.json) |
 | Otter’s Odyssey | 297254 | [297254-otter-s-odyssey.json](./297254-otter-s-odyssey.json) |
 | OtterBash | 50524 | [50524-otterbash.json](./50524-otterbash.json) |
 | Otteretto | 229048 | [229048-otteretto.json](./229048-otteretto.json) |
@@ -5470,6 +5467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Our Darker Purpose | 16830 | [16830-our-darker-purpose.json](./16830-our-darker-purpose.json) |
 | Our Darkest Night | 30793 | [30793-our-darkest-night.json](./30793-our-darkest-night.json) |
 | Our Dear Kingdom | 118474 | [118474-our-dear-kingdom.json](./118474-our-dear-kingdom.json) |
+| Our Dirge | 433769 | [433769-our-dirge.json](./433769-our-dirge.json) |
 | Our Dollhouse | 294219 | [294219-our-dollhouse.json](./294219-our-dollhouse.json) |
 | Our Doomed Bunker | 293008 | [293008-our-doomed-bunker.json](./293008-our-doomed-bunker.json) |
 | Our Dreadling | 372960 | [372960-our-dreadling.json](./372960-our-dreadling.json) |
@@ -5757,7 +5755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out-Class Hunter | 215209 | [215209-out-class-hunter.json](./215209-out-class-hunter.json) |
 | Out, Damned Spot! | 112321 | [112321-out-damned-spot.json](./112321-out-damned-spot.json) |
 | Outage Navigation | 398038 | [398038-outage-navigation.json](./398038-outage-navigation.json) |
-| Outage: Trespass | 428954 | [428954-outage-trespass.json](./428954-outage-trespass.json) |
 | Outatime | 215913 | [215913-outatime.json](./215913-outatime.json) |
 | Outback Defender | 74842 | [74842-outback-defender.json](./74842-outback-defender.json) |
 | Outback Joey | 281554 | [281554-outback-joey.json](./281554-outback-joey.json) |
