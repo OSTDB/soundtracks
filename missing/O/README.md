@@ -2308,6 +2308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On the Run | 57778 | [57778-on-the-run.json](./57778-on-the-run.json) |
 | On the Run: Rogue Heroes | 285296 | [285296-on-the-run-rogue-heroes.json](./285296-on-the-run-rogue-heroes.json) |
 | On the Stairs | 324035 | [324035-on-the-stairs.json](./324035-on-the-stairs.json) |
+| On The Table | 434567 | [434567-on-the-table.json](./434567-on-the-table.json) |
 | On the Tiles | 54578 | [54578-on-the-tiles.json](./54578-on-the-tiles.json) |
 | On the Trail of the Whitetail | 127993 | [127993-on-the-trail-of-the-whitetail.json](./127993-on-the-trail-of-the-whitetail.json) |
 | On the Train | 392124 | [392124-on-the-train.json](./392124-on-the-train.json) |
@@ -2464,6 +2465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Bear Army | 272275 | [272275-one-bear-army.json](./272275-one-bear-army.json) |
 | One Beat Min | 222827 | [222827-one-beat-min.json](./222827-one-beat-min.json) |
 | One Big Clump | 427117 | [427117-one-big-clump.json](./427117-one-big-clump.json) |
+| One Billion Burgers Please | 434586 | [434586-one-billion-burgers-please.json](./434586-one-billion-burgers-please.json) |
 | One Billion Ducks | 408542 | [408542-one-billion-ducks.json](./408542-one-billion-ducks.json) |
 | One Bit | 48007 | [48007-one-bit.json](./48007-one-bit.json) |
 | One Bit Arena | 86762 | [86762-one-bit-arena.json](./86762-one-bit-arena.json) |
