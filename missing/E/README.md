@@ -6983,6 +6983,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Hell | 367741 | [367741-eternal-hell.json](./367741-eternal-hell.json) |
 | Eternal Home Floristry | 123587 | [123587-eternal-home-floristry.json](./123587-eternal-home-floristry.json) |
 | Eternal Hope | 124198 | [124198-eternal-hope.json](./124198-eternal-hope.json) |
+| Eternal Horde | 433772 | [433772-eternal-horde.json](./433772-eternal-horde.json) |
 | Eternal Hour: Golden Hour | 76364 | [76364-eternal-hour-golden-hour.json](./76364-eternal-hour-golden-hour.json) |
 | Eternal Hunger | 397939 | [397939-eternal-hunger.json](./397939-eternal-hunger.json) |
 | Eternal Hunt | 351665 | [351665-eternal-hunt.json](./351665-eternal-hunt.json) |
@@ -7283,7 +7284,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EunHye DS | 217839 | [217839-eunhye-ds.json](./217839-eunhye-ds.json) |
 | Euotopia | 261901 | [261901-euotopia.json](./261901-euotopia.json) |
 | Euphionia: The Tree Spirit's Curse | 330965 | [330965-euphionia-the-tree-spirits-curse.json](./330965-euphionia-the-tree-spirits-curse.json) |
-| Euphorbia Milii | 428981 | [428981-euphorbia-milii.json](./428981-euphorbia-milii.json) |
 | Euphoria Games Bundle | 302513 | [302513-euphoria-games-bundle.json](./302513-euphoria-games-bundle.json) |
 | Euphoria: Supreme Mechanics | 132403 | [132403-euphoria-supreme-mechanics.json](./132403-euphoria-supreme-mechanics.json) |
 | Euphoria: Supreme Mechanics | 287033 | [287033-euphoria-supreme-mechanics.json](./287033-euphoria-supreme-mechanics.json) |
