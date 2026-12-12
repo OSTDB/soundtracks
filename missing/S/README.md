@@ -3312,6 +3312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scatter | 114247 | [114247-scatter.json](./114247-scatter.json) |
 | Scattered | 400026 | [400026-scattered.json](./400026-scattered.json) |
 | Scattered Ashes | 268966 | [268966-scattered-ashes.json](./268966-scattered-ashes.json) |
+| Scattered Flowers | 434492 | [434492-scattered-flowers.json](./434492-scattered-flowers.json) |
 | Scattered Thoughts | 317798 | [317798-scattered-thoughts.json](./317798-scattered-thoughts.json) |
 | Scattered Wings | 398578 | [398578-scattered-wings.json](./398578-scattered-wings.json) |
 | Scattergories | 58937 | [58937-scattergories.json](./58937-scattergories.json) |
@@ -27139,6 +27140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squish'ems | 130801 | [130801-squishems.json](./130801-squishems.json) |
 | SquishCraft | 209339 | [209339-squishcraft.json](./209339-squishcraft.json) |
 | Squishies | 111451 | [111451-squishies.json](./111451-squishies.json) |
+| Squishift | 434489 | [434489-squishift.json](./434489-squishift.json) |
 | Squishmallows FIFA World Cup Happy Meal | 406244 | [406244-squishmallows-fifa-world-cup-happy-meal.json](./406244-squishmallows-fifa-world-cup-happy-meal.json) |
 | Squishy Bird | 373241 | [373241-squishy-bird.json](./373241-squishy-bird.json) |
 | Squishy League | 407883 | [407883-squishy-league.json](./407883-squishy-league.json) |
@@ -39011,6 +39013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Superpopular | 127308 | [127308-superpopular.json](./127308-superpopular.json) |
 | Superposition | 186288 | [186288-superposition.json](./186288-superposition.json) |
 | Superposition | 414401 | [414401-superposition.json](./414401-superposition.json) |
+| Superposition | 434488 | [434488-superposition.json](./434488-superposition.json) |
 | SuperPosition | 318946 | [318946-superposition.json](./318946-superposition.json) |
 | SuperPower | 23466 | [23466-superpower.json](./23466-superpower.json) |
 | SuperPower 2 | 24250 | [24250-superpower-2.json](./24250-superpower-2.json) |
@@ -40823,6 +40826,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sword & Blade | 193924 | [193924-sword-and-blade.json](./193924-sword-and-blade.json) |
 | Sword & Dragon | 58234 | [58234-sword-and-dragon.json](./58234-sword-and-dragon.json) |
 | Sword & Fairy Inn 2 | 207698 | [207698-sword-and-fairy-inn-2.json](./207698-sword-and-fairy-inn-2.json) |
+| Sword & Fairy: The Twin Blades | 434484 | [434484-sword-and-fairy-the-twin-blades.json](./434484-sword-and-fairy-the-twin-blades.json) |
 | Sword & Glory | 334870 | [334870-sword-and-glory.json](./334870-sword-and-glory.json) |
 | Sword & Poker | 77110 | [77110-sword-and-poker.json](./77110-sword-and-poker.json) |
 | Sword & Poker 2 | 98812 | [98812-sword-and-poker-2.json](./98812-sword-and-poker-2.json) |
