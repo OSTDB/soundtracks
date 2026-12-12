@@ -2967,6 +2967,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eli's Ladder | 40642 | [40642-elis-ladder.json](./40642-elis-ladder.json) |
 | Elias the Mighty | 53994 | [53994-elias-the-mighty.json](./53994-elias-the-mighty.json) |
 | Elibean Nights | 135718 | [135718-elibean-nights.json](./135718-elibean-nights.json) |
+| Elided | 434490 | [434490-elided.json](./434490-elided.json) |
 | Elidon | 13633 | [13633-elidon.json](./13633-elidon.json) |
 | Elidriel | 252024 | [252024-elidriel.json](./252024-elidriel.json) |
 | Elif | 186689 | [186689-elif.json](./186689-elif.json) |
