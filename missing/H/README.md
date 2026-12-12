@@ -8518,7 +8518,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Space Station Top-Down 3D | 340473 | [340473-hidden-space-station-top-down-3d.json](./340473-hidden-space-station-top-down-3d.json) |
 | Hidden Space Top-Down 3D | 269007 | [269007-hidden-space-top-down-3d.json](./269007-hidden-space-top-down-3d.json) |
 | Hidden Square | 311132 | [311132-hidden-square.json](./311132-hidden-square.json) |
-| Hidden Squirrels | 429205 | [429205-hidden-squirrels.json](./429205-hidden-squirrels.json) |
 | Hidden Storehouse Top-Down 3D | 320548 | [320548-hidden-storehouse-top-down-3d.json](./320548-hidden-storehouse-top-down-3d.json) |
 | Hidden Streets | 423489 | [423489-hidden-streets.json](./423489-hidden-streets.json) |
 | Hidden Stroke II: APRM | 209903 | [209903-hidden-stroke-ii-aprm.json](./209903-hidden-stroke-ii-aprm.json) |
@@ -10456,7 +10455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollywood Squares | 52194 | [52194-hollywood-squares.json](./52194-hollywood-squares.json) |
 | Hollywood Story | 90415 | [90415-hollywood-story.json](./90415-hollywood-story.json) |
 | Hollywood Studios Tycoon Game | 175061 | [175061-hollywood-studios-tycoon-game.json](./175061-hollywood-studios-tycoon-game.json) |
-| Hollywood Talent Tycoon | 429208 | [429208-hollywood-talent-tycoon.json](./429208-hollywood-talent-tycoon.json) |
 | Hollywood Tycoon | 67958 | [67958-hollywood-tycoon.json](./67958-hollywood-tycoon.json) |
 | Hollywood Tycoon | 78747 | [78747-hollywood-tycoon.json](./78747-hollywood-tycoon.json) |
 | Hollywood U | 345740 | [345740-hollywood-u.json](./345740-hollywood-u.json) |
@@ -10786,7 +10784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home: Boov Pop! | 344931 | [344931-home-boov-pop.json](./344931-home-boov-pop.json) |
 | Home: Mother | 305762 | [305762-home-mother.json](./305762-home-mother.json) |
 | Home: Postmortem Edition | 146776 | [146776-home-postmortem-edition.json](./146776-home-postmortem-edition.json) |
-| Home:Ward | 429233 | [429233-home-ward.json](./429233-home-ward.json) |
 | Home's Embrace | 177403 | [177403-homes-embrace.json](./177403-homes-embrace.json) |
 | Homebase | 69720 | [69720-homebase.json](./69720-homebase.json) |
 | Homebody | 202698 | [202698-homebody.json](./202698-homebody.json) |
@@ -10932,6 +10929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homicide Poetry | 350919 | [350919-homicide-poetry.json](./350919-homicide-poetry.json) |
 | Homicide Squad | 180153 | [180153-homicide-squad.json](./180153-homicide-squad.json) |
 | Homicide Squad: Hidden Crimes | 96323 | [96323-homicide-squad-hidden-crimes.json](./96323-homicide-squad-hidden-crimes.json) |
+| Homicidy | 434679 | [434679-homicidy.json](./434679-homicidy.json) |
 | Homicipher | 247905 | [247905-homicipher.json](./247905-homicipher.json) |
 | Homie Rollerz | 21493 | [21493-homie-rollerz.json](./21493-homie-rollerz.json) |
 | Homing | 134979 | [134979-homing.json](./134979-homing.json) |
@@ -11016,7 +11014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Honey Vibes | 287894 | [287894-honey-vibes.json](./287894-honey-vibes.json) |
 | Honey Villa | 192504 | [192504-honey-villa.json](./192504-honey-villa.json) |
 | Honey, I Joined a Cult | 99634 | [99634-honey-i-joined-a-cult.json](./99634-honey-i-joined-a-cult.json) |
-| Honey, Tidy the Basement | 429111 | [429111-honey-tidy-the-basement.json](./429111-honey-tidy-the-basement.json) |
 | Honey's Sweet Revenge | 265441 | [265441-honeys-sweet-revenge.json](./265441-honeys-sweet-revenge.json) |
 | Honeyblaster | 95436 | [95436-honeyblaster.json](./95436-honeyblaster.json) |
 | Honeybug | 347826 | [347826-honeybug.json](./347826-honeybug.json) |
@@ -11401,7 +11398,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hop Rocket | 384806 | [384806-hop-rocket.json](./384806-hop-rocket.json) |
 | Hop Skip and Thump | 187257 | [187257-hop-skip-and-thump.json](./187257-hop-skip-and-thump.json) |
 | Hop Skip Jump | 149014 | [149014-hop-skip-jump.json](./149014-hop-skip-jump.json) |
-| Hop Slash | 429176 | [429176-hop-slash.json](./429176-hop-slash.json) |
 | Hop Spring Girl | 296658 | [296658-hop-spring-girl.json](./296658-hop-spring-girl.json) |
 | Hop Step Idol | 202400 | [202400-hop-step-idol.json](./202400-hop-step-idol.json) |
 | Hop Step Sing VR Live: Hop Summer Tour 2020 | 149684 | [149684-hop-step-sing-vr-live-hop-summer-tour-2020.json](./149684-hop-step-sing-vr-live-hop-summer-tour-2020.json) |
@@ -13006,7 +13002,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hovershift | 117695 | [117695-hovershift.json](./117695-hovershift.json) |
 | Hovershift | 336916 | [336916-hovershift.json](./336916-hovershift.json) |
 | Hovership Havoc | 104179 | [104179-hovership-havoc.json](./104179-hovership-havoc.json) |
-| Hoverslam | 429234 | [429234-hoverslam.json](./429234-hoverslam.json) |
 | Hoversteppers | 262106 | [262106-hoversteppers.json](./262106-hoversteppers.json) |
 | Hoversteppers: Zone 1 | 287246 | [287246-hoversteppers-zone-1.json](./287246-hoversteppers-zone-1.json) |
 | Hoversurf in the Mess | 187696 | [187696-hoversurf-in-the-mess.json](./187696-hoversurf-in-the-mess.json) |
