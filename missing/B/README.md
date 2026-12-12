@@ -104,6 +104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B.O.T.S. and the Robofriends | 129982 | [129982-b-o-t-s-and-the-robofriends.json](./129982-b-o-t-s-and-the-robofriends.json) |
 | B.O.T.S.S.: Battle of the Solar System | 254972 | [254972-b-o-t-s-s-battle-of-the-solar-system.json](./254972-b-o-t-s-s-battle-of-the-solar-system.json) |
 | B.O.W II VR | 251830 | [251830-b-o-w-ii-vr.json](./251830-b-o-w-ii-vr.json) |
+| B.R.E.A.C.H. | 434766 | [434766-b-r-e-a-c-h.json](./434766-b-r-e-a-c-h.json) |
 | B.U.D.D. | 265677 | [265677-b-u-d-d.json](./265677-b-u-d-d.json) |
 | B.U.G. Force | 166725 | [166725-b-u-g-force.json](./166725-b-u-g-force.json) |
 | B.U.G.S. | 59919 | [59919-b-u-g-s.json](./59919-b-u-g-s.json) |
