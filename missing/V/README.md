@@ -584,7 +584,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valley of Unicorns | 24948 | [24948-valley-of-unicorns.json](./24948-valley-of-unicorns.json) |
 | Valley Peaks | 177031 | [177031-valley-peaks.json](./177031-valley-peaks.json) |
 | Valley Run | 120022 | [120022-valley-run.json](./120022-valley-run.json) |
-| Valleyball Versus | 429187 | [429187-valleyball-versus.json](./429187-valleyball-versus.json) |
 | Valleys Between | 106993 | [106993-valleys-between.json](./106993-valleys-between.json) |
 | Valor | 173314 | [173314-valor.json](./173314-valor.json) |
 | Valor | 299145 | [299145-valor.json](./299145-valor.json) |
@@ -796,7 +795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire: The Masquerade - Night Road | 133401 | [133401-vampire-the-masquerade-night-road.json](./133401-vampire-the-masquerade-night-road.json) |
 | Vampire: The Masquerade - Night Road: Secrets and Shadows | 174170 | [174170-vampire-the-masquerade-night-road-secrets-and-shadows.json](./174170-vampire-the-masquerade-night-road-secrets-and-shadows.json) |
 | Vampire: The Masquerade - Night Road: Usurpers and Outcasts | 172306 | [172306-vampire-the-masquerade-night-road-usurpers-and-outcasts.json](./172306-vampire-the-masquerade-night-road-usurpers-and-outcasts.json) |
-| Vampire: The Masquerade - Oaths & Ashes - Deluxe Edition | 429265 | [429265-vampire-the-masquerade-oaths-and-ashes-deluxe-edition.json](./429265-vampire-the-masquerade-oaths-and-ashes-deluxe-edition.json) |
 | Vampire: The Masquerade - Out for Blood | 133514 | [133514-vampire-the-masquerade-out-for-blood.json](./133514-vampire-the-masquerade-out-for-blood.json) |
 | Vampire: The Masquerade - Parliament of Knives | 133402 | [133402-vampire-the-masquerade-parliament-of-knives.json](./133402-vampire-the-masquerade-parliament-of-knives.json) |
 | Vampire: The Masquerade - Parliament of Knives: What Stares Back | 216855 | [216855-vampire-the-masquerade-parliament-of-knives-what-stares-back.json](./216855-vampire-the-masquerade-parliament-of-knives-what-stares-back.json) |
@@ -1281,6 +1279,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veecaloid Pop | 60194 | [60194-veecaloid-pop.json](./60194-veecaloid-pop.json) |
 | Veer | 34384 | [34384-veer.json](./34384-veer.json) |
 | VeeR Pong | 32284 | [32284-veer-pong.json](./32284-veer-pong.json) |
+| Veera | 434447 | [434447-veera.json](./434447-veera.json) |
 | Veg Out Crew | 158357 | [158357-veg-out-crew.json](./158357-veg-out-crew.json) |
 | Veg out Crew FPS | 211890 | [211890-veg-out-crew-fps.json](./211890-veg-out-crew-fps.json) |
 | Veg Slop | 401955 | [401955-veg-slop.json](./401955-veg-slop.json) |
@@ -1426,6 +1425,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VeilStalker | 406850 | [406850-veilstalker.json](./406850-veilstalker.json) |
 | Veilwalkers | 349308 | [349308-veilwalkers.json](./349308-veilwalkers.json) |
 | Veilwalkers | 377293 | [377293-veilwalkers.json](./377293-veilwalkers.json) |
+| Veilwaste | 434473 | [434473-veilwaste.json](./434473-veilwaste.json) |
 | Vein | 208250 | [208250-vein.json](./208250-vein.json) |
 | Vein Glory: Blood King | 406435 | [406435-vein-glory-blood-king.json](./406435-vein-glory-blood-king.json) |
 | Vein Hotel | 102180 | [102180-vein-hotel.json](./102180-vein-hotel.json) |
@@ -1470,7 +1470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velistra: Failed State | 336759 | [336759-velistra-failed-state.json](./336759-velistra-failed-state.json) |
 | Velkyn | 282018 | [282018-velkyn.json](./282018-velkyn.json) |
 | Vellar | 405723 | [405723-vellar.json](./405723-vellar.json) |
-| Vellara | 429210 | [429210-vellara.json](./429210-vellara.json) |
 | Velldeselba Senki: Tsubasa no Kunshou | 140026 | [140026-velldeselba-senki-tsubasa-no-kunshou.json](./140026-velldeselba-senki-tsubasa-no-kunshou.json) |
 | Vellum | 273394 | [273394-vellum.json](./273394-vellum.json) |
 | Vellum Quest: Kami no Zanshi | 331895 | [331895-vellum-quest-kami-no-zanshi.json](./331895-vellum-quest-kami-no-zanshi.json) |
@@ -1540,7 +1539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velvet Bite: Softly, With Teeth | 125538 | [125538-velvet-bite-softly-with-teeth.json](./125538-velvet-bite-softly-with-teeth.json) |
 | Velvet Clouds | 169142 | [169142-velvet-clouds.json](./169142-velvet-clouds.json) |
 | Velvet Dark | 130336 | [130336-velvet-dark.json](./130336-velvet-dark.json) |
-| Velvet Emergency | 429064 | [429064-velvet-emergency.json](./429064-velvet-emergency.json) |
 | Velvet Guard | 93771 | [93771-velvet-guard.json](./93771-velvet-guard.json) |
 | Velvet Hammer | 392149 | [392149-velvet-hammer.json](./392149-velvet-hammer.json) |
 | Velvet Shedding | 415890 | [415890-velvet-shedding.json](./415890-velvet-shedding.json) |
@@ -3711,7 +3709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Collections | 349730 | [349730-void-collections.json](./349730-void-collections.json) |
 | Void Collector | 333773 | [333773-void-collector.json](./333773-void-collector.json) |
 | Void Core | 248879 | [248879-void-core.json](./248879-void-core.json) |
-| Void Core | 429095 | [429095-void-core.json](./429095-void-core.json) |
 | Void Crawler | 263709 | [263709-void-crawler.json](./263709-void-crawler.json) |
 | Void Crawlers | 404966 | [404966-void-crawlers.json](./404966-void-crawlers.json) |
 | Void Crew | 243017 | [243017-void-crew.json](./243017-void-crew.json) |
