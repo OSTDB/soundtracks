@@ -7596,6 +7596,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes a Village | 290861 | [290861-it-takes-a-village.json](./290861-it-takes-a-village.json) |
 | It Takes a War | 367738 | [367738-it-takes-a-war.json](./367738-it-takes-a-war.json) |
 | It Takes a War: Demo Drills - Director's Cut | 402538 | [402538-it-takes-a-war-demo-drills-directors-cut.json](./402538-it-takes-a-war-demo-drills-directors-cut.json) |
+| It Takes Another Two | 434478 | [434478-it-takes-another-two.json](./434478-it-takes-another-two.json) |
 | It Takes Many | 370188 | [370188-it-takes-many.json](./370188-it-takes-many.json) |
 | It Takes One Year To Beat This Game | 339307 | [339307-it-takes-one-year-to-beat-this-game.json](./339307-it-takes-one-year-to-beat-this-game.json) |
 | It Takes Paws | 416564 | [416564-it-takes-paws.json](./416564-it-takes-paws.json) |
