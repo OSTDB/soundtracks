@@ -3958,6 +3958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heartful Memories: Little Witch Parfait 2 | 332419 | [332419-heartful-memories-little-witch-parfait-2.json](./332419-heartful-memories-little-witch-parfait-2.json) |
 | Heartful Simulator Pachi-Slot: ToHeart2 | 62344 | [62344-heartful-simulator-pachi-slot-toheart2.json](./62344-heartful-simulator-pachi-slot-toheart2.json) |
 | Hearth | 109116 | [109116-hearth.json](./109116-hearth.json) |
+| Hearth & Hollow | 434768 | [434768-hearth-and-hollow.json](./434768-hearth-and-hollow.json) |
 | Hearth & Holmes | 275855 | [275855-hearth-and-holmes.json](./275855-hearth-and-holmes.json) |
 | Hearth & Shadow | 420092 | [420092-hearth-and-shadow.json](./420092-hearth-and-shadow.json) |
 | Hearth and Hamlet | 392964 | [392964-hearth-and-hamlet.json](./392964-hearth-and-hamlet.json) |
@@ -4829,6 +4830,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Let Loose: Ultimate Edition | 273003 | [273003-hell-let-loose-ultimate-edition.json](./273003-hell-let-loose-ultimate-edition.json) |
 | Hell Let Loose: Upper Echelon | 248423 | [248423-hell-let-loose-upper-echelon.json](./248423-hell-let-loose-upper-echelon.json) |
 | Hell Let Loose: Vietnam | 362063 | [362063-hell-let-loose-vietnam.json](./362063-hell-let-loose-vietnam.json) |
+| Hell Let Loose: Vietnam - 2026 Field Supplies | 434777 | [434777-hell-let-loose-vietnam-2026-field-supplies.json](./434777-hell-let-loose-vietnam-2026-field-supplies.json) |
+| Hell Let Loose: Vietnam - Deluxe Edition | 434776 | [434776-hell-let-loose-vietnam-deluxe-edition.json](./434776-hell-let-loose-vietnam-deluxe-edition.json) |
 | Hell Let Loose: Wacht am Rhein Units | 332022 | [332022-hell-let-loose-wacht-am-rhein-units.json](./332022-hell-let-loose-wacht-am-rhein-units.json) |
 | Hell Let Loose: Western Desert Campaign Units | 372251 | [372251-hell-let-loose-western-desert-campaign-units.json](./372251-hell-let-loose-western-desert-campaign-units.json) |
 | Hell Loop | 149526 | [149526-hell-loop.json](./149526-hell-loop.json) |
@@ -12080,6 +12083,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HostageHub | 263988 | [263988-hostagehub.json](./263988-hostagehub.json) |
 | Hostages | 14900 | [14900-hostages.json](./14900-hostages.json) |
 | Hostages | 343204 | [343204-hostages.json](./343204-hostages.json) |
+| Hostel Part II: The Killing Floor | 434784 | [434784-hostel-part-ii-the-killing-floor.json](./434784-hostel-part-ii-the-killing-floor.json) |
 | Hostel: The Killing Floor | 433801 | [433801-hostel-the-killing-floor.json](./433801-hostel-the-killing-floor.json) |
 | Hostia me acabo de acordar de lo que he soñao hoy, que puta paranoia | 302734 | [302734-hostia-me-acabo-de-acordar-de-lo-que-he-sonao-hoy-que-puta-paranoia.json](./302734-hostia-me-acabo-de-acordar-de-lo-que-he-sonao-hoy-que-puta-paranoia.json) |
 | Hostil | 75816 | [75816-hostil.json](./75816-hostil.json) |
