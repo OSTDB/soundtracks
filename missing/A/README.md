@@ -9980,7 +9980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ambrosia: Dice Spam Dungeon | 425816 | [425816-ambrosia-dice-spam-dungeon.json](./425816-ambrosia-dice-spam-dungeon.json) |
 | Ambrosia's | 185613 | [185613-ambrosias.json](./185613-ambrosias.json) |
 | Ambrosius | 425324 | [425324-ambrosius.json](./425324-ambrosius.json) |
-| Ambulads | 429288 | [429288-ambulads.json](./429288-ambulads.json) |
 | Ambulance | 44372 | [44372-ambulance.json](./44372-ambulance.json) |
 | Ambulance Away | 233474 | [233474-ambulance-away.json](./233474-ambulance-away.json) |
 | Ambulance Chauffeur Simulator | 212904 | [212904-ambulance-chauffeur-simulator.json](./212904-ambulance-chauffeur-simulator.json) |
