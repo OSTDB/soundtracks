@@ -4847,6 +4847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seaglass | 66312 | [66312-seaglass.json](./66312-seaglass.json) |
 | Seagull Kart Racing | 258240 | [258240-seagull-kart-racing.json](./258240-seagull-kart-racing.json) |
 | Seagull Sauté | 427852 | [427852-seagull-saute.json](./427852-seagull-saute.json) |
+| Seagull Simulator: Leiden | 434758 | [434758-seagull-simulator-leiden.json](./434758-seagull-simulator-leiden.json) |
 | Seagull Wars | 286165 | [286165-seagull-wars.json](./286165-seagull-wars.json) |
 | Seagulls: Crappy Situation | 290755 | [290755-seagulls-crappy-situation.json](./290755-seagulls-crappy-situation.json) |
 | Seahaven Towers Solitaire | 83465 | [83465-seahaven-towers-solitaire.json](./83465-seahaven-towers-solitaire.json) |
@@ -9078,6 +9079,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheep Tag 2 | 141967 | [141967-sheep-tag-2.json](./141967-sheep-tag-2.json) |
 | Sheep Up! | 120247 | [120247-sheep-up.json](./120247-sheep-up.json) |
 | Sheep vs Tiger | 369250 | [369250-sheep-vs-tiger.json](./369250-sheep-vs-tiger.json) |
+| Sheep vs. Goats: Battle for Potatoes | 434791 | [434791-sheep-vs-goats-battle-for-potatoes.json](./434791-sheep-vs-goats-battle-for-potatoes.json) |
 | Sheep with Mates | 135997 | [135997-sheep-with-mates.json](./135997-sheep-with-mates.json) |
 | Sheep-Dog Day | 359090 | [359090-sheep-dog-day.json](./359090-sheep-dog-day.json) |
 | Sheep.io | 119878 | [119878-sheep-io.json](./119878-sheep-io.json) |
@@ -15843,6 +15845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slime Rancher: Secret Style Pack | 118666 | [118666-slime-rancher-secret-style-pack.json](./118666-slime-rancher-secret-style-pack.json) |
 | Slime Rancher: VR Playground | 171210 | [171210-slime-rancher-vr-playground.json](./171210-slime-rancher-vr-playground.json) |
 | Slime Ranger | 221159 | [221159-slime-ranger.json](./221159-slime-ranger.json) |
+| Slime Reborn | 434760 | [434760-slime-reborn.json](./434760-slime-reborn.json) |
 | Slime Research | 113451 | [113451-slime-research.json](./113451-slime-research.json) |
 | Slime Road | 108509 | [108509-slime-road.json](./108509-slime-road.json) |
 | Slime Roll | 251327 | [251327-slime-roll.json](./251327-slime-roll.json) |
@@ -17214,6 +17217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snake Den | 84876 | [84876-snake-den.json](./84876-snake-den.json) |
 | Snake Dice | 364679 | [364679-snake-dice.json](./364679-snake-dice.json) |
 | Snake Dimension | 89716 | [89716-snake-dimension.json](./89716-snake-dimension.json) |
+| Snake Draft: Fantasy Football Roguelike | 434772 | [434772-snake-draft-fantasy-football-roguelike.json](./434772-snake-draft-fantasy-football-roguelike.json) |
 | Snake Echos | 417645 | [417645-snake-echos.json](./417645-snake-echos.json) |
 | Snake Effect | 280634 | [280634-snake-effect.json](./280634-snake-effect.json) |
 | Snake Escape | 226918 | [226918-snake-escape.json](./226918-snake-escape.json) |
@@ -19577,6 +19581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Something To Write About: Unbroken - Book One | 336066 | [336066-something-to-write-about-unbroken-book-one.json](./336066-something-to-write-about-unbroken-book-one.json) |
 | Something Took Her | 335247 | [335247-something-took-her.json](./335247-something-took-her.json) |
 | Something Unlimited | 283106 | [283106-something-unlimited.json](./283106-something-unlimited.json) |
+| Something Walks the Maze | 434761 | [434761-something-walks-the-maze.json](./434761-something-walks-the-maze.json) |
 | Something Weird in Space | 199768 | [199768-something-weird-in-space.json](./199768-something-weird-in-space.json) |
 | Something Wicked Lies Beneath | 250873 | [250873-something-wicked-lies-beneath.json](./250873-something-wicked-lies-beneath.json) |
 | Something Wicked This Way Comes | 196637 | [196637-something-wicked-this-way-comes.json](./196637-something-wicked-this-way-comes.json) |
@@ -21262,6 +21267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
 | Sort the Magic Potions: Tidy Up and Shelve | 428573 | [428573-sort-the-magic-potions-tidy-up-and-shelve.json](./428573-sort-the-magic-potions-tidy-up-and-shelve.json) |
 | Sort The Mart | 428576 | [428576-sort-the-mart.json](./428576-sort-the-mart.json) |
+| Sort the Mons | 434755 | [434755-sort-the-mons.json](./434755-sort-the-mons.json) |
 | Sort The Plushie Store | 427136 | [427136-sort-the-plushie-store.json](./427136-sort-the-plushie-store.json) |
 | Sort the Red Pandas: Tidy Up & Shelve | 427926 | [427926-sort-the-red-pandas-tidy-up-and-shelve.json](./427926-sort-the-red-pandas-tidy-up-and-shelve.json) |
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
@@ -25891,6 +25897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants V2 | 421059 | [421059-spongebob-squarepants-v2.json](./421059-spongebob-squarepants-v2.json) |
 | Spongebob Squarepants x One Piece | 414109 | [414109-spongebob-squarepants-x-one-piece.json](./414109-spongebob-squarepants-x-one-piece.json) |
 | SpongeBob SquarePants: A Day in the Life of a Sponge | 73000 | [73000-spongebob-squarepants-a-day-in-the-life-of-a-sponge.json](./73000-spongebob-squarepants-a-day-in-the-life-of-a-sponge.json) |
+| SpongeBob SquarePants: B.C. Bowling | 434802 | [434802-spongebob-squarepants-b-c-bowling.json](./434802-spongebob-squarepants-b-c-bowling.json) |
 | SpongeBob SquarePants: Battle for Bikini Bottom | 133910 | [133910-spongebob-squarepants-battle-for-bikini-bottom.json](./133910-spongebob-squarepants-battle-for-bikini-bottom.json) |
 | SpongeBob SquarePants: Battle for Bikini Bottom | 261266 | [261266-spongebob-squarepants-battle-for-bikini-bottom.json](./261266-spongebob-squarepants-battle-for-bikini-bottom.json) |
 | SpongeBob SquarePants: Battle for Bikini Bottom - Beta Mod | 413219 | [413219-spongebob-squarepants-battle-for-bikini-bottom-beta-mod.json](./413219-spongebob-squarepants-battle-for-bikini-bottom-beta-mod.json) |
@@ -25980,6 +25987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob's Big Adventures | 286879 | [286879-spongebobs-big-adventures.json](./286879-spongebobs-big-adventures.json) |
 | SpongeBob's Boating Bash | 284106 | [284106-spongebobs-boating-bash.json](./284106-spongebobs-boating-bash.json) |
 | SpongeBob's Boating Bash | 5189 | [5189-spongebobs-boating-bash.json](./5189-spongebobs-boating-bash.json) |
+| SpongeBob's Bubble Bustin' Game | 434763 | [434763-spongebobs-bubble-bustin-game.json](./434763-spongebobs-bubble-bustin-game.json) |
 | SpongeBob's Bumper Subs | 433362 | [433362-spongebobs-bumper-subs.json](./433362-spongebobs-bumper-subs.json) |
 | SpongeBob's Crossword | 242342 | [242342-spongebobs-crossword.json](./242342-spongebobs-crossword.json) |
 | SpongeBob's Game Frenzy | 88949 | [88949-spongebobs-game-frenzy.json](./88949-spongebobs-game-frenzy.json) |
