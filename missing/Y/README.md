@@ -526,7 +526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeetus | 276582 | [276582-yeetus.json](./276582-yeetus.json) |
 | YeGung | 306238 | [306238-yegung.json](./306238-yegung.json) |
 | Yeh Yeh Tennis | 58519 | [58519-yeh-yeh-tennis.json](./58519-yeh-yeh-tennis.json) |
-| Yehangchuan | 428839 | [428839-yehangchuan.json](./428839-yehangchuan.json) |
 | Yehuelu Online | 425797 | [425797-yehuelu-online.json](./425797-yehuelu-online.json) |
 | YEKO | 394811 | [394811-yeko.json](./394811-yeko.json) |
 | Yelaxot | 59065 | [59065-yelaxot.json](./59065-yelaxot.json) |
@@ -1684,7 +1683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Story | 130093 | [130093-your-story.json](./130093-your-story.json) |
 | Your Story: Games with Death | 345067 | [345067-your-story-games-with-death.json](./345067-your-story-games-with-death.json) |
 | Your Study Mate | 325061 | [325061-your-study-mate.json](./325061-your-study-mate.json) |
-| Your Suffering is Important To Us | 429010 | [429010-your-suffering-is-important-to-us.json](./429010-your-suffering-is-important-to-us.json) |
 | Your Sword Is So Big | 174120 | [174120-your-sword-is-so-big.json](./174120-your-sword-is-so-big.json) |
 | Your Takeout | 379325 | [379325-your-takeout.json](./379325-your-takeout.json) |
 | Your Time Has Come | 374878 | [374878-your-time-has-come.json](./374878-your-time-has-come.json) |
@@ -1914,7 +1912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yttrium X | 415523 | [415523-yttrium-x.json](./415523-yttrium-x.json) |
 | Yu Crossing Animals | 219037 | [219037-yu-crossing-animals.json](./219037-yu-crossing-animals.json) |
 | Yu Escape / Monday | 141467 | [141467-yu-escape-monday.json](./141467-yu-escape-monday.json) |
-| Yǔ Flandre Yīqǐ Zhuōmícáng ba | 429085 | [429085-yu-flandre-yiqi-zhuomicang-ba.json](./429085-yu-flandre-yiqi-zhuomicang-ba.json) |
 | Yu Hayami no American Kids: Eigo de Bikkuri | 293911 | [293911-yu-hayami-no-american-kids-eigo-de-bikkuri.json](./293911-yu-hayami-no-american-kids-eigo-de-bikkuri.json) |
 | Yu Hayami no American Kids: Eigo de Talk | 293913 | [293913-yu-hayami-no-american-kids-eigo-de-talk.json](./293913-yu-hayami-no-american-kids-eigo-de-talk.json) |
 | Yu Hayami no American Kids: Eigo de Tango | 293910 | [293910-yu-hayami-no-american-kids-eigo-de-tango.json](./293910-yu-hayami-no-american-kids-eigo-de-tango.json) |
