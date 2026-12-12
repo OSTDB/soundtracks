@@ -2365,7 +2365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark: Frontier | 94998 | [94998-dark-frontier.json](./94998-dark-frontier.json) |
 | Dark.Out | 422444 | [422444-dark-out.json](./422444-dark-out.json) |
 | DarkAir | 160094 | [160094-darkair.json](./160094-darkair.json) |
-| Darkan | 428711 | [428711-darkan.json](./428711-darkan.json) |
 | DarkAndLight | 280362 | [280362-darkandlight.json](./280362-darkandlight.json) |
 | Darkanoid | 143961 | [143961-darkanoid.json](./143961-darkanoid.json) |
 | Darkarta: A Broken Heart's Quest | 55315 | [55315-darkarta-a-broken-hearts-quest.json](./55315-darkarta-a-broken-hearts-quest.json) |
@@ -2711,7 +2710,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dartz | 354574 | [354574-dartz.json](./354574-dartz.json) |
 | Daruber Muss Man Schweigen | 105047 | [105047-daruber-muss-man-schweigen.json](./105047-daruber-muss-man-schweigen.json) |
 | Daruino | 185536 | [185536-daruino.json](./185536-daruino.json) |
-| Darukusandora | 428607 | [428607-darukusandora.json](./428607-darukusandora.json) |
 | Darum | 308030 | [308030-darum.json](./308030-darum.json) |
 | Daruman Busters | 77798 | [77798-daruman-busters.json](./77798-daruman-busters.json) |
 | Darumeshi Sports Store | 230306 | [230306-darumeshi-sports-store.json](./230306-darumeshi-sports-store.json) |
@@ -3927,7 +3925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead by Backrooms Anomaly | 348462 | [348462-dead-by-backrooms-anomaly.json](./348462-dead-by-backrooms-anomaly.json) |
 | Dead By DayLight | 339698 | [339698-dead-by-daylight.json](./339698-dead-by-daylight.json) |
 | Dead by Daylight Mobile | 137700 | [137700-dead-by-daylight-mobile.json](./137700-dead-by-daylight-mobile.json) |
-| Dead by Daylight: 10th Anniversary Edition | 428649 | [428649-dead-by-daylight-10th-anniversary-edition.json](./428649-dead-by-daylight-10th-anniversary-edition.json) |
 | Dead by Daylight: 5th Anniversary Edition | 171862 | [171862-dead-by-daylight-5th-anniversary-edition.json](./171862-dead-by-daylight-5th-anniversary-edition.json) |
 | Dead by Daylight: A Binding of Kin Chapter | 168867 | [168867-dead-by-daylight-a-binding-of-kin-chapter.json](./168867-dead-by-daylight-a-binding-of-kin-chapter.json) |
 | Dead by Daylight: A Lullaby for the Dark Chapter | 76224 | [76224-dead-by-daylight-a-lullaby-for-the-dark-chapter.json](./76224-dead-by-daylight-a-lullaby-for-the-dark-chapter.json) |
@@ -3963,7 +3960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead by Daylight: Headcase | 129400 | [129400-dead-by-daylight-headcase.json](./129400-dead-by-daylight-headcase.json) |
 | Dead by Daylight: Hellraiser Chapter | 167819 | [167819-dead-by-daylight-hellraiser-chapter.json](./167819-dead-by-daylight-hellraiser-chapter.json) |
 | Dead by Daylight: Hour of the Witch Chapter | 193756 | [193756-dead-by-daylight-hour-of-the-witch-chapter.json](./193756-dead-by-daylight-hour-of-the-witch-chapter.json) |
-| Dead by Daylight: Jason Edition | 428647 | [428647-dead-by-daylight-jason-edition.json](./428647-dead-by-daylight-jason-edition.json) |
 | Dead by Daylight: Killer Expansion Pack | 225408 | [225408-dead-by-daylight-killer-expansion-pack.json](./225408-dead-by-daylight-killer-expansion-pack.json) |
 | Dead by Daylight: Leatherface | 76225 | [76225-dead-by-daylight-leatherface.json](./76225-dead-by-daylight-leatherface.json) |
 | Dead by Daylight: Left Behind | 129398 | [129398-dead-by-daylight-left-behind.json](./129398-dead-by-daylight-left-behind.json) |
@@ -11294,7 +11290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dinosaur Safari | 66723 | [66723-dinosaur-safari.json](./66723-dinosaur-safari.json) |
 | Dinosaur Safari VR | 110625 | [110625-dinosaur-safari-vr.json](./110625-dinosaur-safari-vr.json) |
 | Dinosaur Safari: Evolution | 107123 | [107123-dinosaur-safari-evolution.json](./107123-dinosaur-safari-evolution.json) |
-| Dinosaur Shakespeare 3: They Are On The Moon Now And It Escalated Quickly - Bloodcore Edition | 428643 | [428643-dinosaur-shakespeare-3-they-are-on-the-moon-now-and-it-escalated-quickly-bloodcore-edition.json](./428643-dinosaur-shakespeare-3-they-are-on-the-moon-now-and-it-escalated-quickly-bloodcore-edition.json) |
 | Dinosaur Shakespeare: To Date or Not to Date? | 120682 | [120682-dinosaur-shakespeare-to-date-or-not-to-date.json](./120682-dinosaur-shakespeare-to-date-or-not-to-date.json) |
 | Dinosaur Shakespeare: To Date Or Not To Date? - 2 Winter of our Discontent | 253975 | [253975-dinosaur-shakespeare-to-date-or-not-to-date-2-winter-of-our-discontent.json](./253975-dinosaur-shakespeare-to-date-or-not-to-date-2-winter-of-our-discontent.json) |
 | Dinosaur Simulator | 99274 | [99274-dinosaur-simulator.json](./99274-dinosaur-simulator.json) |
@@ -13340,7 +13335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doctor Who: Worlds in Time | 66095 | [66095-doctor-who-worlds-in-time.json](./66095-doctor-who-worlds-in-time.json) |
 | Doctor Who's 50th Anniversary | 235305 | [235305-doctor-whos-50th-anniversary.json](./235305-doctor-whos-50th-anniversary.json) |
 | Doctor Xenophon's Laboratory | 171746 | [171746-doctor-xenophons-laboratory.json](./171746-doctor-xenophons-laboratory.json) |
-| Doctor's Appointment | 428621 | [428621-doctors-appointment.json](./428621-doctors-appointment.json) |
 | Doctor's Orders | 299532 | [299532-doctors-orders.json](./299532-doctors-orders.json) |
 | Doctordle | 394399 | [394399-doctordle.json](./394399-doctordle.json) |
 | Doctrine: C.U.L.T. | 391702 | [391702-doctrine-c-u-l-t.json](./391702-doctrine-c-u-l-t.json) |
@@ -22052,7 +22046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DX-Ball | 19224 | [19224-dx-ball.json](./19224-dx-ball.json) |
 | DX-Ball 2 | 19225 | [19225-dx-ball-2.json](./19225-dx-ball-2.json) |
 | DX-Ball 2: 20th Anniversary Edition | 107803 | [107803-dx-ball-2-20th-anniversary-edition.json](./107803-dx-ball-2-20th-anniversary-edition.json) |
-| DXX-Rebirth | 428747 | [428747-dxx-rebirth.json](./428747-dxx-rebirth.json) |
 | Dyad | 242079 | [242079-dyad.json](./242079-dyad.json) |
 | Dyad | 9132 | [9132-dyad.json](./9132-dyad.json) |
 | Dyadem | 381352 | [381352-dyadem.json](./381352-dyadem.json) |
@@ -22417,7 +22410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dyztopia: Post-Human RPG | 231748 | [231748-dyztopia-post-human-rpg.json](./231748-dyztopia-post-human-rpg.json) |
 | DZ & Riggy Vs. the Fantasy World | 320412 | [320412-dz-and-riggy-vs-the-fantasy-world.json](./320412-dz-and-riggy-vs-the-fantasy-world.json) |
 | DZ & Riggy vs. the Worlds II | 252079 | [252079-dz-and-riggy-vs-the-worlds-ii.json](./252079-dz-and-riggy-vs-the-worlds-ii.json) |
-| DziadyWin | 428641 | [428641-dziadywin.json](./428641-dziadywin.json) |
 | Dziedzic: A Book of Unanswered Questions | 299735 | [299735-dziedzic-a-book-of-unanswered-questions.json](./299735-dziedzic-a-book-of-unanswered-questions.json) |
 | Dziedzictwo Gigantow | 66460 | [66460-dziedzictwo-gigantow.json](./66460-dziedzictwo-gigantow.json) |
 | DzombZ | 197494 | [197494-dzombz.json](./197494-dzombz.json) |
