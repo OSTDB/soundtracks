@@ -4752,7 +4752,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Café | 73415 | [73415-night-cafe.json](./73415-night-cafe.json) |
 | Night Call: Deluxe Edition | 124794 | [124794-night-call-deluxe-edition.json](./124794-night-call-deluxe-edition.json) |
 | Night Call: Home | 413159 | [413159-night-call-home.json](./413159-night-call-home.json) |
-| Night Camp | 428670 | [428670-night-camp.json](./428670-night-camp.json) |
 | Night Cart: The Immortal Plague | 413880 | [413880-night-cart-the-immortal-plague.json](./413880-night-cart-the-immortal-plague.json) |
 | Night Cascades | 172946 | [172946-night-cascades.json](./172946-night-cascades.json) |
 | Night Castle | 216988 | [216988-night-castle.json](./216988-night-castle.json) |
@@ -7168,7 +7167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nocturne for Cyl-Hestia | 390813 | [390813-nocturne-for-cyl-hestia.json](./390813-nocturne-for-cyl-hestia.json) |
 | Nocturne FX | 363126 | [363126-nocturne-fx.json](./363126-nocturne-fx.json) |
 | Nocturne in Yellow | 141870 | [141870-nocturne-in-yellow.json](./141870-nocturne-in-yellow.json) |
-| Nocturne Island | 428638 | [428638-nocturne-island.json](./428638-nocturne-island.json) |
 | Nocturne Maze: Shadows in the Hedge | 374079 | [374079-nocturne-maze-shadows-in-the-hedge.json](./374079-nocturne-maze-shadows-in-the-hedge.json) |
 | Nocturne of Nightmares | 299043 | [299043-nocturne-of-nightmares.json](./299043-nocturne-of-nightmares.json) |
 | Nocturne of Steel | 107893 | [107893-nocturne-of-steel.json](./107893-nocturne-of-steel.json) |
