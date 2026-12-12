@@ -5388,6 +5388,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Rivals: Season 0 - Dooms' Rise | 325047 | [325047-marvel-rivals-season-0-dooms-rise.json](./325047-marvel-rivals-season-0-dooms-rise.json) |
 | Marvel Rivals: Season 1 - Eternal Night Falls | 327796 | [327796-marvel-rivals-season-1-eternal-night-falls.json](./327796-marvel-rivals-season-1-eternal-night-falls.json) |
 | Marvel Rivals: Season 10 - Butcher's Blasphemy | 422672 | [422672-marvel-rivals-season-10-butchers-blasphemy.json](./422672-marvel-rivals-season-10-butchers-blasphemy.json) |
+| Marvel Rivals: Season 11.5 - Dracula | 434487 | [434487-marvel-rivals-season-11-5-dracula.json](./434487-marvel-rivals-season-11-5-dracula.json) |
+| Marvel Rivals: Season 12 - The Emperor Returns | 434486 | [434486-marvel-rivals-season-12-the-emperor-returns.json](./434486-marvel-rivals-season-12-the-emperor-returns.json) |
 | Marvel Rivals: Season 2 - Hellfire Gala | 339814 | [339814-marvel-rivals-season-2-hellfire-gala.json](./339814-marvel-rivals-season-2-hellfire-gala.json) |
 | Marvel Rivals: Season 2 Bundle | 355094 | [355094-marvel-rivals-season-2-bundle.json](./355094-marvel-rivals-season-2-bundle.json) |
 | Marvel Rivals: Season 4 - Heart of the Dragon | 367417 | [367417-marvel-rivals-season-4-heart-of-the-dragon.json](./367417-marvel-rivals-season-4-heart-of-the-dragon.json) |
@@ -11480,6 +11482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metamorphoses | 60115 | [60115-metamorphoses.json](./60115-metamorphoses.json) |
 | Metamorphosis | 131990 | [131990-metamorphosis.json](./131990-metamorphosis.json) |
 | Metamorphosis | 333893 | [333893-metamorphosis.json](./333893-metamorphosis.json) |
+| Metamorphosis | 434474 | [434474-metamorphosis.json](./434474-metamorphosis.json) |
 | Metamorphosis + What the Duck Bundle | 309291 | [309291-metamorphosis-what-the-duck-bundle.json](./309291-metamorphosis-what-the-duck-bundle.json) |
 | Metamorphosis Collection | 346801 | [346801-metamorphosis-collection.json](./346801-metamorphosis-collection.json) |
 | Metamorphosiser | 56808 | [56808-metamorphosiser.json](./56808-metamorphosiser.json) |
