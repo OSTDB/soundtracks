@@ -2489,7 +2489,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paranormal Archives | 294166 | [294166-paranormal-archives.json](./294166-paranormal-archives.json) |
 | Paranormal Bundle | 164791 | [164791-paranormal-bundle.json](./164791-paranormal-bundle.json) |
 | Paranormal Capture Investigation | 276187 | [276187-paranormal-capture-investigation.json](./276187-paranormal-capture-investigation.json) |
-| Paranormal Cleaner | 429279 | [429279-paranormal-cleaner.json](./429279-paranormal-cleaner.json) |
 | Paranormal Cleanup | 235510 | [235510-paranormal-cleanup.json](./235510-paranormal-cleanup.json) |
 | ParaNormal Commute | 237234 | [237234-paranormal-commute.json](./237234-paranormal-commute.json) |
 | Paranormal Cryptid Lovers | 228881 | [228881-paranormal-cryptid-lovers.json](./228881-paranormal-cryptid-lovers.json) |
@@ -15025,7 +15024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Portals World | 171123 | [171123-portals-world.json](./171123-portals-world.json) |
 | Portals: Escape the Infinity | 264151 | [264151-portals-escape-the-infinity.json](./264151-portals-escape-the-infinity.json) |
 | PortalSnake | 272204 | [272204-portalsnake.json](./272204-portalsnake.json) |
-| Portas | 429291 | [429291-portas.json](./429291-portas.json) |
 | Portentum | 412401 | [412401-portentum.json](./412401-portentum.json) |
 | Porter | 196807 | [196807-porter.json](./196807-porter.json) |
 | Porter | 229060 | [229060-porter.json](./229060-porter.json) |
@@ -19985,7 +19983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punch Fit | 215324 | [215324-punch-fit.json](./215324-punch-fit.json) |
 | Punch Guy | 326928 | [326928-punch-guy.json](./326928-punch-guy.json) |
 | Punch Hero | 38999 | [38999-punch-hero.json](./38999-punch-hero.json) |
-| Punch It | 429285 | [429285-punch-it.json](./429285-punch-it.json) |
 | Punch It Deluxe | 192158 | [192158-punch-it-deluxe.json](./192158-punch-it-deluxe.json) |
 | Punch Jump | 275555 | [275555-punch-jump.json](./275555-punch-jump.json) |
 | Punch Kick Club | 338283 | [338283-punch-kick-club.json](./338283-punch-kick-club.json) |
