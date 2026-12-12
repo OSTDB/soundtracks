@@ -1404,7 +1404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wardogs | 388285 | [388285-wardogs.json](./388285-wardogs.json) |
 | WarDogs: Red's Return | 146427 | [146427-wardogs-reds-return.json](./146427-wardogs-reds-return.json) |
 | Wardogs: Season 2 | 419393 | [419393-wardogs-season-2.json](./419393-wardogs-season-2.json) |
-| Wardogs: Season 3 | 428622 | [428622-wardogs-season-3.json](./428622-wardogs-season-3.json) |
 | Wardogs: Supporter Edition | 413303 | [413303-wardogs-supporter-edition.json](./413303-wardogs-supporter-edition.json) |
 | Wardogz | 215668 | [215668-wardogz.json](./215668-wardogz.json) |
 | Wardoll | 339304 | [339304-wardoll.json](./339304-wardoll.json) |
@@ -5200,7 +5199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispering Green | 416838 | [416838-whispering-green.json](./416838-whispering-green.json) |
 | Whispering Hills | 322952 | [322952-whispering-hills.json](./322952-whispering-hills.json) |
 | Whispering Lane | 282206 | [282206-whispering-lane.json](./282206-whispering-lane.json) |
-| Whispering Meadows | 428650 | [428650-whispering-meadows.json](./428650-whispering-meadows.json) |
 | Whispering Memories | 334219 | [334219-whispering-memories.json](./334219-whispering-memories.json) |
 | Whispering Paws | 277756 | [277756-whispering-paws.json](./277756-whispering-paws.json) |
 | Whispering Shadows | 279856 | [279856-whispering-shadows.json](./279856-whispering-shadows.json) |
@@ -5236,7 +5234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispers of Elenrod | 378401 | [378401-whispers-of-elenrod.json](./378401-whispers-of-elenrod.json) |
 | Whispers of Elysium | 282205 | [282205-whispers-of-elysium.json](./282205-whispers-of-elysium.json) |
 | Whispers of Fear | 338370 | [338370-whispers-of-fear.json](./338370-whispers-of-fear.json) |
-| Whispers of Goddess | 428609 | [428609-whispers-of-goddess.json](./428609-whispers-of-goddess.json) |
 | Whispers of Gold | 236426 | [236426-whispers-of-gold.json](./236426-whispers-of-gold.json) |
 | Whispers of Kelsden | 362499 | [362499-whispers-of-kelsden.json](./362499-whispers-of-kelsden.json) |
 | Whispers of Mexico: La Noche de la Casada | 356785 | [356785-whispers-of-mexico-la-noche-de-la-casada.json](./356785-whispers-of-mexico-la-noche-de-la-casada.json) |
@@ -7142,7 +7139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wipeout Pure: Recompiled | 425283 | [425283-wipeout-pure-recompiled.json](./425283-wipeout-pure-recompiled.json) |
 | Wipeout XL | 1538 | [1538-wipeout-xl.json](./1538-wipeout-xl.json) |
 | WipEout: Omega Collection | 26195 | [26195-wipeout-omega-collection.json](./26195-wipeout-omega-collection.json) |
-| Wipeout: Phantom Edition | 428745 | [428745-wipeout-phantom-edition.json](./428745-wipeout-phantom-edition.json) |
 | Wipeout: The Game | 47821 | [47821-wipeout-the-game.json](./47821-wipeout-the-game.json) |
 | WipeOuters | 203917 | [203917-wipeouters.json](./203917-wipeouters.json) |
 | Wiper | 312020 | [312020-wiper.json](./312020-wiper.json) |
@@ -9393,7 +9389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Fundo | 164083 | [164083-world-of-fundo.json](./164083-world-of-fundo.json) |
 | World of Gibbets | 344827 | [344827-world-of-gibbets.json](./344827-world-of-gibbets.json) |
 | World of Glue | 63397 | [63397-world-of-glue.json](./63397-world-of-glue.json) |
-| World of Goo Packs | 428759 | [428759-world-of-goo-packs.json](./428759-world-of-goo-packs.json) |
 | World of Goo Remastered | 250935 | [250935-world-of-goo-remastered.json](./250935-world-of-goo-remastered.json) |
 | World of Grimm | 254248 | [254248-world-of-grimm.json](./254248-world-of-grimm.json) |
 | World of Guns VR: Guns Full Access | 155377 | [155377-world-of-guns-vr-guns-full-access.json](./155377-world-of-guns-vr-guns-full-access.json) |
@@ -9863,7 +9858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World War Next | 288093 | [288093-world-war-next.json](./288093-world-war-next.json) |
 | World War One: Centennial Edition | 52113 | [52113-world-war-one-centennial-edition.json](./52113-world-war-one-centennial-edition.json) |
 | World War One: Gold Edition | 52114 | [52114-world-war-one-gold-edition.json](./52114-world-war-one-gold-edition.json) |
-| World War Online | 428714 | [428714-world-war-online.json](./428714-world-war-online.json) |
 | World War Party: Game of Trump | 75054 | [75054-world-war-party-game-of-trump.json](./75054-world-war-party-game-of-trump.json) |
 | World War Polygon | 175693 | [175693-world-war-polygon.json](./175693-world-war-polygon.json) |
 | World War Robot | 180713 | [180713-world-war-robot.json](./180713-world-war-robot.json) |
