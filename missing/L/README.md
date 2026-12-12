@@ -1736,7 +1736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Round | 260522 | [260522-last-round.json](./260522-last-round.json) |
 | Last Round at the End of the World | 404087 | [404087-last-round-at-the-end-of-the-world.json](./404087-last-round-at-the-end-of-the-world.json) |
 | Last Ruler of Vicissity | 236173 | [236173-last-ruler-of-vicissity.json](./236173-last-ruler-of-vicissity.json) |
-| Last Salaryman: Survival Idle RPG | 428751 | [428751-last-salaryman-survival-idle-rpg.json](./428751-last-salaryman-survival-idle-rpg.json) |
 | Last Salvo | 76651 | [76651-last-salvo.json](./76651-last-salvo.json) |
 | Last Santa Standing | 77719 | [77719-last-santa-standing.json](./77719-last-santa-standing.json) |
 | Last Sapiens | 216471 | [216471-last-sapiens.json](./216471-last-sapiens.json) |
@@ -1821,7 +1820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Train to Yotsuya | 417076 | [417076-last-train-to-yotsuya.json](./417076-last-train-to-yotsuya.json) |
 | Last Ultima | 269088 | [269088-last-ultima.json](./269088-last-ultima.json) |
 | Last Upload | 419136 | [419136-last-upload.json](./419136-last-upload.json) |
-| Last Vacation | 428651 | [428651-last-vacation.json](./428651-last-vacation.json) |
 | Last Vanguard | 199290 | [199290-last-vanguard.json](./199290-last-vanguard.json) |
 | Last Victim: House of Fear | 329086 | [329086-last-victim-house-of-fear.json](./329086-last-victim-house-of-fear.json) |
 | Last Viking: God of Valhalla | 214031 | [214031-last-viking-god-of-valhalla.json](./214031-last-viking-god-of-valhalla.json) |
@@ -2943,7 +2941,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy: Witch Island 4 | 272957 | [272957-legacy-witch-island-4.json](./272957-legacy-witch-island-4.json) |
 | Legacy:Witch Island | 102272 | [102272-legacy-witch-island.json](./102272-legacy-witch-island.json) |
 | Legacy's Allure | 264199 | [264199-legacys-allure.json](./264199-legacys-allure.json) |
-| Legacybound | 428625 | [428625-legacybound.json](./428625-legacybound.json) |
 | LegacyClonk | 222765 | [222765-legacyclonk.json](./222765-legacyclonk.json) |
 | LegacyShell | 325681 | [325681-legacyshell.json](./325681-legacyshell.json) |
 | Legaia 2: Duel Saga | 28161 | [28161-legaia-2-duel-saga.json](./28161-legaia-2-duel-saga.json) |
@@ -4165,7 +4162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lessons With Chii-chan | 126119 | [126119-lessons-with-chii-chan.json](./126119-lessons-with-chii-chan.json) |
 | Lest: Deluxe 24 | 346325 | [346325-lest-deluxe-24.json](./346325-lest-deluxe-24.json) |
 | Lester the Unlikely | 42504 | [42504-lester-the-unlikely.json](./42504-lester-the-unlikely.json) |
-| Let 'Em Cast | 428715 | [428715-let-em-cast.json](./428715-let-em-cast.json) |
 | Let Bions be Bygones | 202860 | [202860-let-bions-be-bygones.json](./202860-let-bions-be-bygones.json) |
 | Let Catch Me | 343686 | [343686-let-catch-me.json](./343686-let-catch-me.json) |
 | Let Chat Guess | 228756 | [228756-let-chat-guess.json](./228756-let-chat-guess.json) |
@@ -4563,7 +4559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lethal Infiltration: Ghost Reconnaissance | 296932 | [296932-lethal-infiltration-ghost-reconnaissance.json](./296932-lethal-infiltration-ghost-reconnaissance.json) |
 | Lethal Judgment: Origins | 91794 | [91794-lethal-judgment-origins.json](./91794-lethal-judgment-origins.json) |
 | Lethal Justice | 40334 | [40334-lethal-justice.json](./40334-lethal-justice.json) |
-| Lethal Justice | 428729 | [428729-lethal-justice.json](./428729-lethal-justice.json) |
 | Lethal Labyrinth | 71663 | [71663-lethal-labyrinth.json](./71663-lethal-labyrinth.json) |
 | Lethal Lands | 24397 | [24397-lethal-lands.json](./24397-lethal-lands.json) |
 | Lethal Laser | 55489 | [55489-lethal-laser.json](./55489-lethal-laser.json) |
@@ -7093,7 +7088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Planet | 300397 | [300397-little-planet.json](./300397-little-planet.json) |
 | Little Planet: Holiday Update | 380572 | [380572-little-planet-holiday-update.json](./380572-little-planet-holiday-update.json) |
 | Little Police | 90745 | [90745-little-police.json](./90745-little-police.json) |
-| Little Pond: A Teacup Prequel | 428780 | [428780-little-pond-a-teacup-prequel.json](./428780-little-pond-a-teacup-prequel.json) |
 | Little Pony Town Adventures | 316925 | [316925-little-pony-town-adventures.json](./316925-little-pony-town-adventures.json) |
 | Little Porp | 236301 | [236301-little-porp.json](./236301-little-porp.json) |
 | Little Postman | 247758 | [247758-little-postman.json](./247758-little-postman.json) |
@@ -8803,7 +8797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LooWarVR | 31838 | [31838-loowarvr.json](./31838-loowarvr.json) |
 | Looxi | 343248 | [343248-looxi.json](./343248-looxi.json) |
 | Lop: Whitefall | 404633 | [404633-lop-whitefall.json](./404633-lop-whitefall.json) |
-| Lopers | 428764 | [428764-lopers.json](./428764-lopers.json) |
 | Lophead Adventure World | 164661 | [164661-lophead-adventure-world.json](./164661-lophead-adventure-world.json) |
 | Lophis Roguelike-Card RPG game: Darkest Dungeon | 147138 | [147138-lophis-roguelike-card-rpg-game-darkest-dungeon.json](./147138-lophis-roguelike-card-rpg-game-darkest-dungeon.json) |
 | Loplight | 208210 | [208210-loplight.json](./208210-loplight.json) |
@@ -11377,7 +11370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunaraxia: Magpie Sings of the World's End | 344648 | [344648-lunaraxia-magpie-sings-of-the-worlds-end.json](./344648-lunaraxia-magpie-sings-of-the-worlds-end.json) |
 | Lunarball | 291250 | [291250-lunarball.json](./291250-lunarball.json) |
 | Lunares Insaniam | 289582 | [289582-lunares-insaniam.json](./289582-lunares-insaniam.json) |
-| LunaReverse | 428674 | [428674-lunareverse.json](./428674-lunareverse.json) |
 | Lunaria Fantasia | 338101 | [338101-lunaria-fantasia.json](./338101-lunaria-fantasia.json) |
 | Lunaria Story | 61770 | [61770-lunaria-story.json](./61770-lunaria-story.json) |
 | Lunaria: Virtualized Moonchild | 140633 | [140633-lunaria-virtualized-moonchild.json](./140633-lunaria-virtualized-moonchild.json) |
