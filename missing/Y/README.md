@@ -1432,7 +1432,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You. Me. Heaven. | 329483 | [329483-you-me-heaven.json](./329483-you-me-heaven.json) |
 | You. Me. Hell. | 329480 | [329480-you-me-hell.json](./329480-you-me-hell.json) |
 | You’d Be Surprised!? Everyday English Vocabulary Fill-in-the-Blank Quiz | 396869 | [396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json](./396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json) |
-| You'll Be Mined | 428726 | [428726-youll-be-mined.json](./428726-youll-be-mined.json) |
 | You’ll Never Find It! | 423579 | [423579-you-ll-never-find-it.json](./423579-you-ll-never-find-it.json) |
 | You'll Stay Here Forever | 250346 | [250346-youll-stay-here-forever.json](./250346-youll-stay-here-forever.json) |
 | You're a Dad | 318109 | [318109-youre-a-dad.json](./318109-youre-a-dad.json) |
@@ -2012,7 +2011,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yu-Gi-Oh! World Championship 2008 | 47809 | [47809-yu-gi-oh-world-championship-2008.json](./47809-yu-gi-oh-world-championship-2008.json) |
 | Yu-Gi-Oh! World Championship Tournament 2004 | 6698 | [6698-yu-gi-oh-world-championship-tournament-2004.json](./6698-yu-gi-oh-world-championship-tournament-2004.json) |
 | Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel | 6699 | [6699-yu-gi-oh-worldwide-edition-stairway-to-the-destined-duel.json](./6699-yu-gi-oh-worldwide-edition-stairway-to-the-destined-duel.json) |
-| Yu-Gi-Oh! Yuggidrasil | 428642 | [428642-yu-gi-oh-yuggidrasil.json](./428642-yu-gi-oh-yuggidrasil.json) |
 | Yu-Gi-Oh! Zexal World Duel Carnival | 47665 | [47665-yu-gi-oh-zexal-world-duel-carnival.json](./47665-yu-gi-oh-zexal-world-duel-carnival.json) |
 | Yu-Gi-Oh!: Duelingbook | 202358 | [202358-yu-gi-oh-duelingbook.json](./202358-yu-gi-oh-duelingbook.json) |
 | Yu-Nama: The Puzzle | 63364 | [63364-yu-nama-the-puzzle.json](./63364-yu-nama-the-puzzle.json) |
