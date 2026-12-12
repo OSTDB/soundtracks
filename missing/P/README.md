@@ -18480,6 +18480,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Sail | 231367 | [231367-project-sail.json](./231367-project-sail.json) |
 | Project Sakura | 420925 | [420925-project-sakura.json](./420925-project-sakura.json) |
 | Project Sang | 176338 | [176338-project-sang.json](./176338-project-sang.json) |
+| Project Sanguis | 434465 | [434465-project-sanguis.json](./434465-project-sanguis.json) |
 | Project Sara | 374591 | [374591-project-sara.json](./374591-project-sara.json) |
 | Project Save the Kiddins | 359006 | [359006-project-save-the-kiddins.json](./359006-project-save-the-kiddins.json) |
 | Project Scar | 288781 | [288781-project-scar.json](./288781-project-scar.json) |
