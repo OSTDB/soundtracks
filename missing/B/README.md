@@ -48,7 +48,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | B-Team | 193693 | [193693-b-team.json](./193693-b-team.json) |
 | B-Units Build it! | 65712 | [65712-b-units-build-it.json](./65712-b-units-build-it.json) |
 | B-Wings | 273080 | [273080-b-wings.json](./273080-b-wings.json) |
-| B;P;M | 428928 | [428928-b-p-m.json](./428928-b-p-m.json) |
 | B:(ursed | 223862 | [223862-b-ursed.json](./223862-b-ursed.json) |
 | B. | 326494 | [326494-b.json](./326494-b.json) |
 | B. Braun Aesculap Spine VR | 107686 | [107686-b-braun-aesculap-spine-vr.json](./107686-b-braun-aesculap-spine-vr.json) |
@@ -140,7 +139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baba Booey's Adventure | 72118 | [72118-baba-booeys-adventure.json](./72118-baba-booeys-adventure.json) |
 | Baba Files Taxes | 230189 | [230189-baba-files-taxes.json](./230189-baba-files-taxes.json) |
 | Baba Is Cool 2 | 301581 | [301581-baba-is-cool-2.json](./301581-baba-is-cool-2.json) |
-| Baba Is Quiz | 428846 | [428846-baba-is-quiz.json](./428846-baba-is-quiz.json) |
 | Baba is You Demake | 382000 | [382000-baba-is-you-demake.json](./382000-baba-is-you-demake.json) |
 | Baba is You Xtreme | 209470 | [209470-baba-is-you-xtreme.json](./209470-baba-is-you-xtreme.json) |
 | Baba Is You: Baba Make Level | 334743 | [334743-baba-is-you-baba-make-level.json](./334743-baba-is-you-baba-make-level.json) |
@@ -1082,6 +1080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bad Slime | 415832 | [415832-bad-slime.json](./415832-bad-slime.json) |
 | Bad Smell | 62083 | [62083-bad-smell.json](./62083-bad-smell.json) |
 | Bad Soccer Manager | 197235 | [197235-bad-soccer-manager.json](./197235-bad-soccer-manager.json) |
+| Bad Squad | 433777 | [433777-bad-squad.json](./433777-bad-squad.json) |
 | Bad Stars | 130343 | [130343-bad-stars.json](./130343-bad-stars.json) |
 | Bad Status Dragon Rider | 365451 | [365451-bad-status-dragon-rider.json](./365451-bad-status-dragon-rider.json) |
 | Bad Street Brawler | 9169 | [9169-bad-street-brawler.json](./9169-bad-street-brawler.json) |
@@ -6763,7 +6762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beer Pong AR | 95770 | [95770-beer-pong-ar.json](./95770-beer-pong-ar.json) |
 | Beer Pong Basement | 321230 | [321230-beer-pong-basement.json](./321230-beer-pong-basement.json) |
 | Beer Pong VR | 88194 | [88194-beer-pong-vr.json](./88194-beer-pong-vr.json) |
-| Beer Pong! | 428976 | [428976-beer-pong.json](./428976-beer-pong.json) |
 | Beer Ranger | 86297 | [86297-beer-ranger.json](./86297-beer-ranger.json) |
 | Beer Run | 18778 | [18778-beer-run.json](./18778-beer-run.json) |
 | Beer Run | 281957 | [281957-beer-run.json](./281957-beer-run.json) |
@@ -6999,7 +6997,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beholder 2 | 78536 | [78536-beholder-2.json](./78536-beholder-2.json) |
 | Beholder 2: Big Brother Edition | 146131 | [146131-beholder-2-big-brother-edition.json](./146131-beholder-2-big-brother-edition.json) |
 | Beholder 3 | 186882 | [186882-beholder-3.json](./186882-beholder-3.json) |
-| Beholder IV | 428992 | [428992-beholder-iv.json](./428992-beholder-iv.json) |
 | Beholder: Complete Edition | 82372 | [82372-beholder-complete-edition.json](./82372-beholder-complete-edition.json) |
 | Beholder: Conductor | 298041 | [298041-beholder-conductor.json](./298041-beholder-conductor.json) |
 | Beholder's Lair | 143525 | [143525-beholders-lair.json](./143525-beholders-lair.json) |
@@ -7770,7 +7767,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beta Bloc | 44504 | [44504-beta-bloc.json](./44504-beta-bloc.json) |
 | Beta Collexion | 80128 | [80128-beta-collexion.json](./80128-beta-collexion.json) |
 | Beta Decay | 250957 | [250957-beta-decay.json](./250957-beta-decay.json) |
-| Beta Earth: Sovereignty Next | 428945 | [428945-beta-earth-sovereignty-next.json](./428945-beta-earth-sovereignty-next.json) |
 | Beta Escape | 159581 | [159581-beta-escape.json](./159581-beta-escape.json) |
 | Beta Fortress | 355583 | [355583-beta-fortress.json](./355583-beta-fortress.json) |
 | Beta Hospital | 330919 | [330919-beta-hospital.json](./330919-beta-hospital.json) |
@@ -8299,7 +8295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bible Games: Mission of Paul | 106937 | [106937-bible-games-mission-of-paul.json](./106937-bible-games-mission-of-paul.json) |
 | Bible Master | 299818 | [299818-bible-master.json](./299818-bible-master.json) |
 | Bible Master 2: The Chaos of Aglia | 299819 | [299819-bible-master-2-the-chaos-of-aglia.json](./299819-bible-master-2-the-chaos-of-aglia.json) |
-| Bible Putt Putt | 428929 | [428929-bible-putt-putt.json](./428929-bible-putt-putt.json) |
 | Bible Puzzle | 319723 | [319723-bible-puzzle.json](./319723-bible-puzzle.json) |
 | Bible Puzzle: Christian Game | 378748 | [378748-bible-puzzle-christian-game.json](./378748-bible-puzzle-christian-game.json) |
 | Bible Quiz: Trivia Game | 402227 | [402227-bible-quiz-trivia-game.json](./402227-bible-quiz-trivia-game.json) |
@@ -11089,7 +11084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blast Off | 136855 | [136855-blast-off.json](./136855-blast-off.json) |
 | Blast Off | 46841 | [46841-blast-off.json](./46841-blast-off.json) |
 | Blast Off Far Away | 203910 | [203910-blast-off-far-away.json](./203910-blast-off-far-away.json) |
-| Blast Off! | 429033 | [429033-blast-off.json](./429033-blast-off.json) |
 | Blast Off! Summer Showdown | 412117 | [412117-blast-off-summer-showdown.json](./412117-blast-off-summer-showdown.json) |
 | Blast Out | 68855 | [68855-blast-out.json](./68855-blast-out.json) |
 | Blast Processed | 350551 | [350551-blast-processed.json](./350551-blast-processed.json) |
@@ -12724,7 +12718,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BloodBound Knights | 344873 | [344873-bloodbound-knights.json](./344873-bloodbound-knights.json) |
 | Bloodbrand | 417333 | [417333-bloodbrand.json](./417333-bloodbrand.json) |
 | Bloodbreaker: Labyrinth of the Witch | 361834 | [361834-bloodbreaker-labyrinth-of-the-witch.json](./361834-bloodbreaker-labyrinth-of-the-witch.json) |
-| BloodBuild | 428868 | [428868-bloodbuild.json](./428868-bloodbuild.json) |
 | BloodCrypt | 184242 | [184242-bloodcrypt.json](./184242-bloodcrypt.json) |
 | BloodDome Classic | 254140 | [254140-blooddome-classic.json](./254140-blooddome-classic.json) |
 | BloodDome99 | 244440 | [244440-blooddome99.json](./244440-blooddome99.json) |
@@ -13498,7 +13491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bluff Wars | 64066 | [64066-bluff-wars.json](./64066-bluff-wars.json) |
 | Bluff with Ash | 303171 | [303171-bluff-with-ash.json](./303171-bluff-with-ash.json) |
 | Bluff: Fun Family Card Game | 227852 | [227852-bluff-fun-family-card-game.json](./227852-bluff-fun-family-card-game.json) |
-| Bluffriend | 429018 | [429018-bluffriend.json](./429018-bluffriend.json) |
 | Bluk | 57735 | [57735-bluk.json](./57735-bluk.json) |
 | Blukaty | 291241 | [291241-blukaty.json](./291241-blukaty.json) |
 | Bluma | 306410 | [306410-bluma.json](./306410-bluma.json) |
@@ -13775,6 +13767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bobbies Evolution | 346850 | [346850-bobbies-evolution.json](./346850-bobbies-evolution.json) |
 | Bobbin's Quest | 67985 | [67985-bobbins-quest.json](./67985-bobbins-quest.json) |
 | Bobble Bash | 265657 | [265657-bobble-bash.json](./265657-bobble-bash.json) |
+| Bobble Bay | 433837 | [433837-bobble-bay.json](./433837-bobble-bay.json) |
 | Bobble Bots Bustle! | 397670 | [397670-bobble-bots-bustle.json](./397670-bobble-bots-bustle.json) |
 | Bobble Bunch: Ultimate Pet Adventure | 236994 | [236994-bobble-bunch-ultimate-pet-adventure.json](./236994-bobble-bunch-ultimate-pet-adventure.json) |
 | Bobble League | 254430 | [254430-bobble-league.json](./254430-bobble-league.json) |
@@ -13948,7 +13941,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense. - Line Wars | 137670 | [137670-bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-line-wars.json](./137670-bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-line-wars.json) |
 | Bofyne Unit: The Omega Contract | 303348 | [303348-bofyne-unit-the-omega-contract.json](./303348-bofyne-unit-the-omega-contract.json) |
 | Bog | 176593 | [176593-bog.json](./176593-bog.json) |
-| Bog Bodies | 428871 | [428871-bog-bodies.json](./428871-bog-bodies.json) |
 | Bog Lord | 149640 | [149640-bog-lord.json](./149640-bog-lord.json) |
 | Bog Man Has Had Enough | 271843 | [271843-bog-man-has-had-enough.json](./271843-bog-man-has-had-enough.json) |
 | Bog Racer | 239893 | [239893-bog-racer.json](./239893-bog-racer.json) |
@@ -15056,7 +15048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boombaz! | 420714 | [420714-boombaz.json](./420714-boombaz.json) |
 | Boomblastica | 65520 | [65520-boomblastica.json](./65520-boomblastica.json) |
 | BoomBoard! | 198043 | [198043-boomboard.json](./198043-boomboard.json) |
-| BoomBoomBattle | 428830 | [428830-boomboombattle.json](./428830-boomboombattle.json) |
 | Boombot | 275180 | [275180-boombot.json](./275180-boombot.json) |
 | Boombot 2 | 335457 | [335457-boombot-2.json](./335457-boombot-2.json) |
 | BoomBots | 10918 | [10918-boombots.json](./10918-boombots.json) |
@@ -16017,7 +16008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bounty Hunter: Stampede | 95269 | [95269-bounty-hunter-stampede.json](./95269-bounty-hunter-stampede.json) |
 | Bounty Hunters | 188507 | [188507-bounty-hunters.json](./188507-bounty-hunters.json) |
 | Bounty Hunters | 265389 | [265389-bounty-hunters.json](./265389-bounty-hunters.json) |
-| Bounty Hunters | 428956 | [428956-bounty-hunters.json](./428956-bounty-hunters.json) |
 | Bounty Hunting Time | 255029 | [255029-bounty-hunting-time.json](./255029-bounty-hunting-time.json) |
 | Bounty of One | 199716 | [199716-bounty-of-one.json](./199716-bounty-of-one.json) |
 | Bounty of One: Panic in the Mines | 321957 | [321957-bounty-of-one-panic-in-the-mines.json](./321957-bounty-of-one-panic-in-the-mines.json) |
@@ -16751,7 +16741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Braise | 332996 | [332996-braise.json](./332996-braise.json) |
 | Braise Satan | 338439 | [338439-braise-satan.json](./338439-braise-satan.json) |
 | Braiser | 323593 | [323593-braiser.json](./323593-braiser.json) |
-| Brak | 428964 | [428964-brak.json](./428964-brak.json) |
 | Brake Away | 178561 | [178561-brake-away.json](./178561-brake-away.json) |
 | Brake Away | 239443 | [239443-brake-away.json](./239443-brake-away.json) |
 | Brake or Break | 114716 | [114716-brake-or-break.json](./114716-brake-or-break.json) |
@@ -18594,7 +18583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brutal Half-Life | 195991 | [195991-brutal-half-life.json](./195991-brutal-half-life.json) |
 | Brutal Heretic RPG | 198680 | [198680-brutal-heretic-rpg.json](./198680-brutal-heretic-rpg.json) |
 | Brutal Hexen RPG | 198681 | [198681-brutal-hexen-rpg.json](./198681-brutal-hexen-rpg.json) |
-| Brutal Horse Power | 428944 | [428944-brutal-horse-power.json](./428944-brutal-horse-power.json) |
 | Brutal Inventions | 88003 | [88003-brutal-inventions.json](./88003-brutal-inventions.json) |
 | Brutal Japan | 205751 | [205751-brutal-japan.json](./205751-brutal-japan.json) |
 | Brutal John 2 | 199287 | [199287-brutal-john-2.json](./199287-brutal-john-2.json) |
@@ -19659,7 +19647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bulanci: Map Pack | 267669 | [267669-bulanci-map-pack.json](./267669-bulanci-map-pack.json) |
 | Bulb Boy | 14393 | [14393-bulb-boy.json](./14393-bulb-boy.json) |
 | Bulb Boy 2: Jar of Despair | 172747 | [172747-bulb-boy-2-jar-of-despair.json](./172747-bulb-boy-2-jar-of-despair.json) |
-| Bulb Boy Anthology | 429027 | [429027-bulb-boy-anthology.json](./429027-bulb-boy-anthology.json) |
 | Bulb Out | 29135 | [29135-bulb-out.json](./29135-bulb-out.json) |
 | Bulb! | 215384 | [215384-bulb.json](./215384-bulb.json) |
 | Bulbo and the Lizard-King | 58822 | [58822-bulbo-and-the-lizard-king.json](./58822-bulbo-and-the-lizard-king.json) |
@@ -20447,7 +20434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buried Tapes: The Cleaner | 365598 | [365598-buried-tapes-the-cleaner.json](./365598-buried-tapes-the-cleaner.json) |
 | Buried Tapes: The Parking | 379605 | [379605-buried-tapes-the-parking.json](./379605-buried-tapes-the-parking.json) |
 | Buried Under Rocks | 158832 | [158832-buried-under-rocks.json](./158832-buried-under-rocks.json) |
-| Buried Whispers | 428806 | [428806-buried-whispers.json](./428806-buried-whispers.json) |
 | Buriedbornes | 109111 | [109111-buriedbornes.json](./109111-buriedbornes.json) |
 | Buriedbornes 2 | 267742 | [267742-buriedbornes-2.json](./267742-buriedbornes-2.json) |
 | BuriedTown | 33786 | [33786-buriedtown.json](./33786-buriedtown.json) |
