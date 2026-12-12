@@ -2626,6 +2626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wasurenagusa | 112529 | [112529-wasurenagusa.json](./112529-wasurenagusa.json) |
 | Wat A Life | 129023 | [129023-wat-a-life.json](./129023-wat-a-life.json) |
 | Wat? | 244277 | [244277-wat.json](./244277-wat.json) |
+| Wata no Soko, Okitsu Mikami no: Kudan-zaka Tales of the Strange | 434749 | [434749-wata-no-soko-okitsu-mikami-no-kudan-zaka-tales-of-the-strange.json](./434749-wata-no-soko-okitsu-mikami-no-kudan-zaka-tales-of-the-strange.json) |
 | Wataju: My Super Fulfilling Real Life | 216786 | [216786-wataju-my-super-fulfilling-real-life.json](./216786-wataju-my-super-fulfilling-real-life.json) |
 | Watamari Part2: A Fake Marriage? | 375295 | [375295-watamari-part2-a-fake-marriage.json](./375295-watamari-part2-a-fake-marriage.json) |
 | Watamari: A Match Made in Heaven Part1 | 215664 | [215664-watamari-a-match-made-in-heaven-part1.json](./215664-watamari-a-match-made-in-heaven-part1.json) |
@@ -3509,6 +3510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WebCum Empire Tycoon | 243151 | [243151-webcum-empire-tycoon.json](./243151-webcum-empire-tycoon.json) |
 | WebCum Secrets | 338386 | [338386-webcum-secrets.json](./338386-webcum-secrets.json) |
 | Webcup Soccer | 163785 | [163785-webcup-soccer.json](./163785-webcup-soccer.json) |
+| Webeat | 434799 | [434799-webeat.json](./434799-webeat.json) |
 | Weben Blocks | 204998 | [204998-weben-blocks.json](./204998-weben-blocks.json) |
 | Weben Blocks 2 | 210926 | [210926-weben-blocks-2.json](./210926-weben-blocks-2.json) |
 | Webfishing | 319271 | [319271-webfishing.json](./319271-webfishing.json) |
