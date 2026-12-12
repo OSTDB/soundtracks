@@ -3975,6 +3975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VolChaos | 35658 | [35658-volchaos.json](./35658-volchaos.json) |
 | Voldark | 413507 | [413507-voldark.json](./413507-voldark.json) |
 | Volden Idle | 274500 | [274500-volden-idle.json](./274500-volden-idle.json) |
+| Voldorium | 434757 | [434757-voldorium.json](./434757-voldorium.json) |
 | Vole Complexity | 123496 | [123496-vole-complexity.json](./123496-vole-complexity.json) |
 | Voleur! | 411693 | [411693-voleur.json](./411693-voleur.json) |
 | Volfied | 4469 | [4469-volfied.json](./4469-volfied.json) |
@@ -4113,6 +4114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voracious | 351770 | [351770-voracious.json](./351770-voracious.json) |
 | Voracity | 412752 | [412752-voracity.json](./412752-voracity.json) |
 | Vorago | 312560 | [312560-vorago.json](./312560-vorago.json) |
+| Vorago | 434754 | [434754-vorago.json](./434754-vorago.json) |
 | Vorax | 214692 | [214692-vorax.json](./214692-vorax.json) |
 | Voraxis | 387350 | [387350-voraxis.json](./387350-voraxis.json) |
 | Vorble | 22208 | [22208-vorble.json](./22208-vorble.json) |
@@ -4819,6 +4821,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vs. Volleyball | 214587 | [214587-vs-volleyball.json](./214587-vs-volleyball.json) |
 | Vs. Vulcan Venture | 214592 | [214592-vs-vulcan-venture.json](./214592-vs-vulcan-venture.json) |
 | Vs. Wrecking Crew | 40533 | [40533-vs-wrecking-crew.json](./40533-vs-wrecking-crew.json) |
+| VS4 v.2006 Enhanced | 434751 | [434751-vs4-v-2006-enhanced.json](./434751-vs4-v-2006-enhanced.json) |
 | VSCS-II | 193070 | [193070-vscs-ii.json](./193070-vscs-ii.json) |
 | Vsevolod | 10431 | [10431-vsevolod.json](./10431-vsevolod.json) |
 | VSky-X MMORPG | 411886 | [411886-vsky-x-mmorpg.json](./411886-vsky-x-mmorpg.json) |
