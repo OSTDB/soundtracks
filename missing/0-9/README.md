@@ -3156,7 +3156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4 Seasons Girls | 286734 | [286734-4-seasons-girls.json](./286734-4-seasons-girls.json) |
 | 4 Seasons of Doom | 262309 | [262309-4-seasons-of-doom.json](./262309-4-seasons-of-doom.json) |
 | 4 Seasons Runner | 243854 | [243854-4-seasons-runner.json](./243854-4-seasons-runner.json) |
-| 4 Semi | 428818 | [428818-4-semi.json](./428818-4-semi.json) |
 | 4 Snaps | 233765 | [233765-4-snaps.json](./233765-4-snaps.json) |
 | 4 Soccer Simulators | 250292 | [250292-4-soccer-simulators.json](./250292-4-soccer-simulators.json) |
 | 4 Spiele 1 Diskette | 130283 | [130283-4-spiele-1-diskette.json](./130283-4-spiele-1-diskette.json) |
@@ -3660,7 +3659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 69 Yuki Love | 167167 | [167167-69-yuki-love.json](./167167-69-yuki-love.json) |
 | 69 Yuuko Hot | 215456 | [215456-69-yuuko-hot.json](./215456-69-yuuko-hot.json) |
 | 6days | 361940 | [361940-6days.json](./361940-6days.json) |
-| 6guY2 | 429001 | [429001-6guy2.json](./429001-6guy2.json) |
 | 6ix9ine Runner | 224198 | [224198-6ix9ine-runner.json](./224198-6ix9ine-runner.json) |
 | 6N23 | 276230 | [276230-6n23.json](./276230-6n23.json) |
 | 6Souls | 123954 | [123954-6souls.json](./123954-6souls.json) |
