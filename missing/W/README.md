@@ -3290,7 +3290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Happy Restaurant | 319241 | [319241-we-happy-restaurant.json](./319241-we-happy-restaurant.json) |
 | We Harvest Shadows | 314241 | [314241-we-harvest-shadows.json](./314241-we-harvest-shadows.json) |
 | We Have a Frog Problem | 228997 | [228997-we-have-a-frog-problem.json](./228997-we-have-a-frog-problem.json) |
-| We Have a Gnome Problem | 428796 | [428796-we-have-a-gnome-problem.json](./428796-we-have-a-gnome-problem.json) |
 | We Have Doom at Home | 361303 | [361303-we-have-doom-at-home.json](./361303-we-have-doom-at-home.json) |
 | We Have Evangelion at Home | 363911 | [363911-we-have-evangelion-at-home.json](./363911-we-have-evangelion-at-home.json) |
 | We Have To Let You Go | 350779 | [350779-we-have-to-let-you-go.json](./350779-we-have-to-let-you-go.json) |
@@ -4389,7 +4388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What the Dog Remembers | 405835 | [405835-what-the-dog-remembers.json](./405835-what-the-dog-remembers.json) |
 | What the Dub?! | 144808 | [144808-what-the-dub.json](./144808-what-the-dub.json) |
 | What the Duck | 140782 | [140782-what-the-duck.json](./140782-what-the-duck.json) |
-| What the Flip!? | 428787 | [428787-what-the-flip.json](./428787-what-the-flip.json) |
 | What The Floosh Game | 307625 | [307625-what-the-floosh-game.json](./307625-what-the-floosh-game.json) |
 | What the Fog | 300793 | [300793-what-the-fog.json](./300793-what-the-fog.json) |
 | What the Fork | 139685 | [139685-what-the-fork.json](./139685-what-the-fork.json) |
@@ -5852,7 +5850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WikiAdventure | 143253 | [143253-wikiadventure.json](./143253-wikiadventure.json) |
 | WikiArena | 194710 | [194710-wikiarena.json](./194710-wikiarena.json) |
 | WikiAsteroids | 386928 | [386928-wikiasteroids.json](./386928-wikiasteroids.json) |
-| WikiFighters | 428890 | [428890-wikifighters.json](./428890-wikifighters.json) |
 | WikiGame | 318710 | [318710-wikigame.json](./318710-wikigame.json) |
 | WikiMasters | 419615 | [419615-wikimasters.json](./419615-wikimasters.json) |
 | Wikimon | 424274 | [424274-wikimon.json](./424274-wikimon.json) |
@@ -8321,7 +8318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WonderfulWhims | 259225 | [259225-wonderfulwhims.json](./259225-wonderfulwhims.json) |
 | Wonderglade | 123424 | [123424-wonderglade.json](./123424-wonderglade.json) |
 | WonderHero | 186795 | [186795-wonderhero.json](./186795-wonderhero.json) |
-| Wonderhop | 428824 | [428824-wonderhop.json](./428824-wonderhop.json) |
 | Wonderia | 285979 | [285979-wonderia.json](./285979-wonderia.json) |
 | WonderKing | 385831 | [385831-wonderking.json](./385831-wonderking.json) |
 | WonderKing 2 | 62636 | [62636-wonderking-2.json](./62636-wonderking-2.json) |
@@ -8790,7 +8786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Shuffle | 108263 | [108263-word-shuffle.json](./108263-word-shuffle.json) |
 | Word Slinger | 93187 | [93187-word-slinger.json](./93187-word-slinger.json) |
 | Word Solitaire | 243642 | [243642-word-solitaire.json](./243642-word-solitaire.json) |
-| Word Solitaire: Spell Cards | 428836 | [428836-word-solitaire-spell-cards.json](./428836-word-solitaire-spell-cards.json) |
 | Word Soup | 23405 | [23405-word-soup.json](./23405-word-soup.json) |
 | Word Space | 270775 | [270775-word-space.json](./270775-word-space.json) |
 | Word Spell Game: Yes or No ? | 266833 | [266833-word-spell-game-yes-or-no.json](./266833-word-spell-game-yes-or-no.json) |
@@ -9100,7 +9095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Airports 2 | 68068 | [68068-world-airports-2.json](./68068-world-airports-2.json) |
 | World Alone: Dreampools | 346328 | [346328-world-alone-dreampools.json](./346328-world-alone-dreampools.json) |
 | World Annihilation Operations Parts I-IV | 235069 | [235069-world-annihilation-operations-parts-i-iv.json](./235069-world-annihilation-operations-parts-i-iv.json) |
-| World Apart | 428850 | [428850-world-apart.json](./428850-world-apart.json) |
 | World Apart | 98546 | [98546-world-apart.json](./98546-world-apart.json) |
 | World At Arms | 106268 | [106268-world-at-arms.json](./106268-world-at-arms.json) |
 | World At War 85 Digital | 216481 | [216481-world-at-war-85-digital.json](./216481-world-at-war-85-digital.json) |
