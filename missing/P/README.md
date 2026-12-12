@@ -11005,6 +11005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Platformer From Hell | 303213 | [303213-platformer-from-hell.json](./303213-platformer-from-hell.json) |
 | Platformer Geometry Dash | 290416 | [290416-platformer-geometry-dash.json](./290416-platformer-geometry-dash.json) |
 | Platformer Helmet | 260313 | [260313-platformer-helmet.json](./260313-platformer-helmet.json) |
+| Platformer in Forest | 434764 | [434764-platformer-in-forest.json](./434764-platformer-in-forest.json) |
 | Platformer of Death | 185121 | [185121-platformer-of-death.json](./185121-platformer-of-death.json) |
 | Platformer Paradise | 336645 | [336645-platformer-paradise.json](./336645-platformer-paradise.json) |
 | Platformer Saga | 336375 | [336375-platformer-saga.json](./336375-platformer-saga.json) |
@@ -14445,6 +14446,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poor Man's Adventure: Narco Sub Simulator | 261722 | [261722-poor-mans-adventure-narco-sub-simulator.json](./261722-poor-mans-adventure-narco-sub-simulator.json) |
 | Poor Mouse | 273437 | [273437-poor-mouse.json](./273437-poor-mouse.json) |
 | Poor Piggy Pirate | 368146 | [368146-poor-piggy-pirate.json](./368146-poor-piggy-pirate.json) |
+| Poor Samantha: An Agoraphobic Visual Novel | 434801 | [434801-poor-samantha-an-agoraphobic-visual-novel.json](./434801-poor-samantha-an-agoraphobic-visual-novel.json) |
 | Poor Thief | 298257 | [298257-poor-thief.json](./298257-poor-thief.json) |
 | Poorer Art | 377160 | [377160-poorer-art.json](./377160-poorer-art.json) |
 | Poorgirl | 307462 | [307462-poorgirl.json](./307462-poorgirl.json) |
