@@ -1121,7 +1121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ham's Kitchen | 323822 | [323822-hams-kitchen.json](./323822-hams-kitchen.json) |
 | Hamachi the Psychotic Killer | 223655 | [223655-hamachi-the-psychotic-killer.json](./223655-hamachi-the-psychotic-killer.json) |
 | Hamam: The Steaming Backrooms | 387445 | [387445-hamam-the-steaming-backrooms.json](./387445-hamam-the-steaming-backrooms.json) |
-| Hamamatsu Gyouza Game | 428812 | [428812-hamamatsu-gyouza-game.json](./428812-hamamatsu-gyouza-game.json) |
 | Hamatora: Look at Smoking World | 60542 | [60542-hamatora-look-at-smoking-world.json](./60542-hamatora-look-at-smoking-world.json) |
 | Hamayumishi: The Night Parade of a Hundred Yokai | 416271 | [416271-hamayumishi-the-night-parade-of-a-hundred-yokai.json](./416271-hamayumishi-the-night-parade-of-a-hundred-yokai.json) |
 | Hamb: Rotari | 402916 | [402916-hamb-rotari.json](./402916-hamb-rotari.json) |
@@ -1438,7 +1437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanafuda Legends | 401323 | [401323-hanafuda-legends.json](./401323-hanafuda-legends.json) |
 | Hanafuda Rumble | 97838 | [97838-hanafuda-rumble.json](./97838-hanafuda-rumble.json) |
 | Hanafuda Shiyouyo | 37505 | [37505-hanafuda-shiyouyo.json](./37505-hanafuda-shiyouyo.json) |
-| Hanafuda Solitaire | 429031 | [429031-hanafuda-solitaire.json](./429031-hanafuda-solitaire.json) |
 | Hanafuda Trump Mahjong: Depachika Wayounaka | 49635 | [49635-hanafuda-trump-mahjong-depachika-wayounaka.json](./49635-hanafuda-trump-mahjong-depachika-wayounaka.json) |
 | Hanafuda Yuukyou-den: Nagarebana Oryuu | 267655 | [267655-hanafuda-yuukyou-den-nagarebana-oryuu.json](./267655-hanafuda-yuukyou-den-nagarebana-oryuu.json) |
 | Hanafuda-kyou | 416272 | [416272-hanafuda-kyou.json](./416272-hanafuda-kyou.json) |
@@ -3067,7 +3065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haul Asteroid | 72418 | [72418-haul-asteroid.json](./72418-haul-asteroid.json) |
 | Haul Away Joe | 176393 | [176393-haul-away-joe.json](./176393-haul-away-joe.json) |
 | Haul My Home | 415256 | [415256-haul-my-home.json](./415256-haul-my-home.json) |
-| Haul Yeah! | 428997 | [428997-haul-yeah.json](./428997-haul-yeah.json) |
 | Haulage Simulator | 422388 | [422388-haulage-simulator.json](./422388-haulage-simulator.json) |
 | Haulin' Oats | 192829 | [192829-haulin-oats.json](./192829-haulin-oats.json) |
 | Hauling Away | 208276 | [208276-hauling-away.json](./208276-hauling-away.json) |
@@ -5132,7 +5129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hello Duck | 408154 | [408154-hello-duck.json](./408154-hello-duck.json) |
 | Hello Emoji: Drawing to Solve Puzzles | 229798 | [229798-hello-emoji-drawing-to-solve-puzzles.json](./229798-hello-emoji-drawing-to-solve-puzzles.json) |
 | Hello Engineer | 153521 | [153521-hello-engineer.json](./153521-hello-engineer.json) |
-| Hello Everynyan | 428889 | [428889-hello-everynyan.json](./428889-hello-everynyan.json) |
 | Hello Exo | 240623 | [240623-hello-exo.json](./240623-hello-exo.json) |
 | Hello Fangaming Collection | 320231 | [320231-hello-fangaming-collection.json](./320231-hello-fangaming-collection.json) |
 | Hello Fangaming Time Capsule | 320206 | [320206-hello-fangaming-time-capsule.json](./320206-hello-fangaming-time-capsule.json) |
@@ -7799,8 +7795,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexxon | 122839 | [122839-hexxon.json](./122839-hexxon.json) |
 | Hexyz Force | 42884 | [42884-hexyz-force.json](./42884-hexyz-force.json) |
 | Hexzen | 408950 | [408950-hexzen.json](./408950-hexzen.json) |
+| Hey Arnold! Slider | 433773 | [433773-hey-arnold-slider.json](./433773-hey-arnold-slider.json) |
 | Hey Arnold! The Movie | 6565 | [6565-hey-arnold-the-movie.json](./6565-hey-arnold-the-movie.json) |
 | Hey Arnold!: Match-Master | 273883 | [273883-hey-arnold-match-master.json](./273883-hey-arnold-match-master.json) |
+| Hey Arnold!: Sewer King | 433763 | [433763-hey-arnold-sewer-king.json](./433763-hey-arnold-sewer-king.json) |
 | Hey Bobby! | 331697 | [331697-hey-bobby.json](./331697-hey-bobby.json) |
 | Hey Chat, Are We Cooked? | 421607 | [421607-hey-chat-are-we-cooked.json](./421607-hey-chat-are-we-cooked.json) |
 | Hey Duggee Colouring | 90047 | [90047-hey-duggee-colouring.json](./90047-hey-duggee-colouring.json) |
@@ -9290,7 +9288,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Himalayan Mysteries | 94799 | [94799-himalayan-mysteries.json](./94799-himalayan-mysteries.json) |
 | HimaNatsu: Of Churches, Sunflowers, and Long Summers | 410423 | [410423-himanatsu-of-churches-sunflowers-and-long-summers.json](./410423-himanatsu-of-churches-sunflowers-and-long-summers.json) |
 | Himantolo | 293660 | [293660-himantolo.json](./293660-himantolo.json) |
-| Himatsubushi Jigsaw Puzzle: Oyasumi Minomushi | 428878 | [428878-himatsubushi-jigsaw-puzzle-oyasumi-minomushi.json](./428878-himatsubushi-jigsaw-puzzle-oyasumi-minomushi.json) |
 | Himawari | 59462 | [59462-himawari.json](./59462-himawari.json) |
 | Himawari Catastrophe! | 333912 | [333912-himawari-catastrophe.json](./333912-himawari-catastrophe.json) |
 | Himawari no Kyoukai to Nagai Natsuyasumi | 137108 | [137108-himawari-no-kyoukai-to-nagai-natsuyasumi.json](./137108-himawari-no-kyoukai-to-nagai-natsuyasumi.json) |
@@ -9604,7 +9601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | History's Ice Road Truckers | 105530 | [105530-historys-ice-road-truckers.json](./105530-historys-ice-road-truckers.json) |
 | History's Top Shot | 396685 | [396685-historys-top-shot.json](./396685-historys-top-shot.json) |
 | History2048: 3D puzzle number game | 37417 | [37417-history2048-3d-puzzle-number-game.json](./37417-history2048-3d-puzzle-number-game.json) |
-| HistoryGuesser | 429026 | [429026-historyguesser.json](./429026-historyguesser.json) |
 | HistoryMaker VR | 149347 | [149347-historymaker-vr.json](./149347-historymaker-vr.json) |
 | Hisui no Kikai | 186839 | [186839-hisui-no-kikai.json](./186839-hisui-no-kikai.json) |
 | Hisui no Shizuku: Hiiro no Kakera 2 | 214796 | [214796-hisui-no-shizuku-hiiro-no-kakera-2.json](./214796-hisui-no-shizuku-hiiro-no-kakera-2.json) |
@@ -9676,7 +9672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hitchhiker | 83416 | [83416-hitchhiker.json](./83416-hitchhiker.json) |
 | Hitchhiking to Hell | 405684 | [405684-hitchhiking-to-hell.json](./405684-hitchhiking-to-hell.json) |
 | Hiteneiro: Astronomical Few Minute. | 402702 | [402702-hiteneiro-astronomical-few-minute.json](./402702-hiteneiro-astronomical-few-minute.json) |
-| Hitflag | 428852 | [428852-hitflag.json](./428852-hitflag.json) |
 | Hitherto: School of Swordcery and Shieldjuration | 414757 | [414757-hitherto-school-of-swordcery-and-shieldjuration.json](./414757-hitherto-school-of-swordcery-and-shieldjuration.json) |
 | Hitler Hates Anime | 166486 | [166486-hitler-hates-anime.json](./166486-hitler-hates-anime.json) |
 | Hitler is my crash | 268290 | [268290-hitler-is-my-crash.json](./268290-hitler-is-my-crash.json) |
@@ -10335,7 +10330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow Bequest | 386714 | [386714-hollow-bequest.json](./386714-hollow-bequest.json) |
 | Hollow Bliss | 90569 | [90569-hollow-bliss.json](./90569-hollow-bliss.json) |
 | Hollow Card | 426106 | [426106-hollow-card.json](./426106-hollow-card.json) |
-| Hollow Cedar | 428979 | [428979-hollow-cedar.json](./428979-hollow-cedar.json) |
 | Hollow Cocoon | 255114 | [255114-hollow-cocoon.json](./255114-hollow-cocoon.json) |
 | Hollow Crew | 416806 | [416806-hollow-crew.json](./416806-hollow-crew.json) |
 | Hollow Cries | 125198 | [125198-hollow-cries.json](./125198-hollow-cries.json) |
