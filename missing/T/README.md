@@ -2317,6 +2317,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tanks | 201962 | [201962-tanks.json](./201962-tanks.json) |
 | Tanks | 259625 | [259625-tanks.json](./259625-tanks.json) |
 | Tanks & Planes Battle | 347003 | [347003-tanks-and-planes-battle.json](./347003-tanks-and-planes-battle.json) |
+| Tanks & Trebuchets | 434584 | [434584-tanks-and-trebuchets.json](./434584-tanks-and-trebuchets.json) |
 | Tanks 2020 | 128217 | [128217-tanks-2020.json](./128217-tanks-2020.json) |
 | Tanks 3D | 328019 | [328019-tanks-3d.json](./328019-tanks-3d.json) |
 | Tanks a Lot | 281169 | [281169-tanks-a-lot.json](./281169-tanks-a-lot.json) |
@@ -9382,6 +9383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Decimation of Olarath | 57761 | [57761-the-decimation-of-olarath.json](./57761-the-decimation-of-olarath.json) |
 | The Declassifier | 244624 | [244624-the-declassifier.json](./244624-the-declassifier.json) |
 | The Decline of Grandidier | 395592 | [395592-the-decline-of-grandidier.json](./395592-the-decline-of-grandidier.json) |
+| The Decorated Dream Office | 434580 | [434580-the-decorated-dream-office.json](./434580-the-decorated-dream-office.json) |
 | The Decree | 417325 | [417325-the-decree.json](./417325-the-decree.json) |
 | The Deed | 26467 | [26467-the-deed.json](./26467-the-deed.json) |
 | The Deed II | 122623 | [122623-the-deed-ii.json](./122623-the-deed-ii.json) |
@@ -11935,6 +11937,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Grim Nightmare of Nibras | 207792 | [207792-the-grim-nightmare-of-nibras.json](./207792-the-grim-nightmare-of-nibras.json) |
 | The Grim Outpost | 271323 | [271323-the-grim-outpost.json](./271323-the-grim-outpost.json) |
 | The Grim Reaper Who Reaped My Heart | 134642 | [134642-the-grim-reaper-who-reaped-my-heart.json](./134642-the-grim-reaper-who-reaped-my-heart.json) |
+| The Grimace Shake | 434585 | [434585-the-grimace-shake.json](./434585-the-grimace-shake.json) |
 | The Grimm Reapress and the Drearytale Monster | 335578 | [335578-the-grimm-reapress-and-the-drearytale-monster.json](./335578-the-grimm-reapress-and-the-drearytale-monster.json) |
 | The Grimoire of Alice | 134858 | [134858-the-grimoire-of-alice.json](./134858-the-grimoire-of-alice.json) |
 | The Grimsworth Reports: Woodfall | 75004 | [75004-the-grimsworth-reports-woodfall.json](./75004-the-grimsworth-reports-woodfall.json) |
@@ -15205,6 +15208,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lord of the Tower | 205601 | [205601-the-lord-of-the-tower.json](./205601-the-lord-of-the-tower.json) |
 | The Lord of Time | 289677 | [289677-the-lord-of-time.json](./289677-the-lord-of-time.json) |
 | The Lord of War | 262064 | [262064-the-lord-of-war.json](./262064-the-lord-of-war.json) |
+| The Lords Next Door | 434594 | [434594-the-lords-next-door.json](./434594-the-lords-next-door.json) |
 | The Lords of Midnight | 25733 | [25733-the-lords-of-midnight.json](./25733-the-lords-of-midnight.json) |
 | The Lords of Midnight | 272816 | [272816-the-lords-of-midnight.json](./272816-the-lords-of-midnight.json) |
 | The Lords of the Earth Flame | 23723 | [23723-the-lords-of-the-earth-flame.json](./23723-the-lords-of-the-earth-flame.json) |
@@ -17028,6 +17032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The path to domination | 106342 | [106342-the-path-to-domination.json](./106342-the-path-to-domination.json) |
 | The Path to Luma | 38641 | [38641-the-path-to-luma.json](./38641-the-path-to-luma.json) |
 | The Path to Memento Mori | 269989 | [269989-the-path-to-memento-mori.json](./269989-the-path-to-memento-mori.json) |
+| The Pathema | 434571 | [434571-the-pathema.json](./434571-the-pathema.json) |
 | The Paths We Cross | 392239 | [392239-the-paths-we-cross.json](./392239-the-paths-we-cross.json) |
 | The Patient | 319903 | [319903-the-patient.json](./319903-the-patient.json) |
 | The Patient: After Hours | 207495 | [207495-the-patient-after-hours.json](./207495-the-patient-after-hours.json) |
@@ -18357,6 +18362,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Samaritan Paradox | 18642 | [18642-the-samaritan-paradox.json](./18642-the-samaritan-paradox.json) |
 | The Same Crime | 89330 | [89330-the-same-crime.json](./89330-the-same-crime.json) |
 | The Same World 2 | 214022 | [214022-the-same-world-2.json](./214022-the-same-world-2.json) |
+| The Sample | 434602 | [434602-the-sample.json](./434602-the-sample.json) |
 | The Samurai Quest | 361372 | [361372-the-samurai-quest.json](./361372-the-samurai-quest.json) |
 | The Sand Dunes | 161613 | [161613-the-sand-dunes.json](./161613-the-sand-dunes.json) |
 | The Sand Knight | 204128 | [204128-the-sand-knight.json](./204128-the-sand-knight.json) |
@@ -21147,6 +21153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Unluckiest Man | 216505 | [216505-the-unluckiest-man.json](./216505-the-unluckiest-man.json) |
 | The UnMaking | 191722 | [191722-the-unmaking.json](./191722-the-unmaking.json) |
 | The Unmarked | 153353 | [153353-the-unmarked.json](./153353-the-unmarked.json) |
+| The Unnamed | 434605 | [434605-the-unnamed.json](./434605-the-unnamed.json) |
 | The Unnamed Game | 152983 | [152983-the-unnamed-game.json](./152983-the-unnamed-game.json) |
 | The Unofficial Squaresoft MUD | 228483 | [228483-the-unofficial-squaresoft-mud.json](./228483-the-unofficial-squaresoft-mud.json) |
 | The Unplace | 373191 | [373191-the-unplace.json](./373191-the-unplace.json) |
@@ -31080,6 +31087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower of Chaos | 226585 | [226585-tower-of-chaos.json](./226585-tower-of-chaos.json) |
 | Tower of Chaos | 268881 | [268881-tower-of-chaos.json](./268881-tower-of-chaos.json) |
 | Tower of Dal Gurak | 271953 | [271953-tower-of-dal-gurak.json](./271953-tower-of-dal-gurak.json) |
+| Tower of Damned | 434445 | [434445-tower-of-damned.json](./434445-tower-of-damned.json) |
 | Tower of Darkness | 217990 | [217990-tower-of-darkness.json](./217990-tower-of-darkness.json) |
 | Tower of Delight | 283793 | [283793-tower-of-delight.json](./283793-tower-of-delight.json) |
 | Tower of Despair | 32388 | [32388-tower-of-despair.json](./32388-tower-of-despair.json) |
@@ -31422,6 +31430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Towerspell | 252514 | [252514-towerspell.json](./252514-towerspell.json) |
 | Towertower | 424616 | [424616-towertower.json](./424616-towertower.json) |
 | TowerUp: Breakout | 360809 | [360809-towerup-breakout.json](./360809-towerup-breakout.json) |
+| Towfarer | 434578 | [434578-towfarer.json](./434578-towfarer.json) |
 | ToWhere? | 387006 | [387006-towhere.json](./387006-towhere.json) |
 | Towing Race | 239045 | [239045-towing-race.json](./239045-towing-race.json) |
 | Towing Simulator | 9451 | [9451-towing-simulator.json](./9451-towing-simulator.json) |
