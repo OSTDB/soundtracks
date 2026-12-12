@@ -1423,7 +1423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warehouse 30 | 403013 | [403013-warehouse-30.json](./403013-warehouse-30.json) |
 | Warehouse Bots | 298179 | [298179-warehouse-bots.json](./298179-warehouse-bots.json) |
 | Warehouse Catastrophe | 421716 | [421716-warehouse-catastrophe.json](./421716-warehouse-catastrophe.json) |
-| Warehouse Chaos Simulator | 429099 | [429099-warehouse-chaos-simulator.json](./429099-warehouse-chaos-simulator.json) |
 | Warehouse Hunter | 212502 | [212502-warehouse-hunter.json](./212502-warehouse-hunter.json) |
 | Warehouse Inc. | 294116 | [294116-warehouse-inc.json](./294116-warehouse-inc.json) |
 | Warehouse Job | 353773 | [353773-warehouse-job.json](./353773-warehouse-job.json) |
@@ -2194,6 +2193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WarpZone vs. The Dimension | 122148 | [122148-warpzone-vs-the-dimension.json](./122148-warpzone-vs-the-dimension.json) |
 | Warr: Global Domination | 97561 | [97561-warr-global-domination.json](./97561-warr-global-domination.json) |
 | Warraff Online | 417397 | [417397-warraff-online.json](./417397-warraff-online.json) |
+| Warrants: A Ready or Not Story | 434479 | [434479-warrants-a-ready-or-not-story.json](./434479-warrants-a-ready-or-not-story.json) |
 | Warranty Man | 338397 | [338397-warranty-man.json](./338397-warranty-man.json) |
 | Warranty Not Included | 328107 | [328107-warranty-not-included.json](./328107-warranty-not-included.json) |
 | Warrecs | 105626 | [105626-warrecs.json](./105626-warrecs.json) |
@@ -3339,7 +3339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Sing UK Hits | 5274 | [5274-we-sing-uk-hits.json](./5274-we-sing-uk-hits.json) |
 | We Ski & Snowboard | 5276 | [5276-we-ski-and-snowboard.json](./5276-we-ski-and-snowboard.json) |
 | We Stay Behind | 121827 | [121827-we-stay-behind.json](./121827-we-stay-behind.json) |
-| We Steal From Old People: The Game | 429108 | [429108-we-steal-from-old-people-the-game.json](./429108-we-steal-from-old-people-the-game.json) |
 | We Surrender! | 427109 | [427109-we-surrender.json](./427109-we-surrender.json) |
 | We Surround You | 150687 | [150687-we-surround-you.json](./150687-we-surround-you.json) |
 | We Survive Tonight | 199227 | [199227-we-survive-tonight.json](./199227-we-survive-tonight.json) |
@@ -3795,7 +3794,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Welcome to Heaven | 41976 | [41976-welcome-to-heaven.json](./41976-welcome-to-heaven.json) |
 | Welcome to Hell | 178231 | [178231-welcome-to-hell.json](./178231-welcome-to-hell.json) |
 | Welcome to Hell Resort! | 423876 | [423876-welcome-to-hell-resort.json](./423876-welcome-to-hell-resort.json) |
-| Welcome to HillVeil | 429060 | [429060-welcome-to-hillveil.json](./429060-welcome-to-hillveil.json) |
 | Welcome to IKSPQ | 271310 | [271310-welcome-to-ikspq.json](./271310-welcome-to-ikspq.json) |
 | Welcome to Inventis | 101215 | [101215-welcome-to-inventis.json](./101215-welcome-to-inventis.json) |
 | Welcome to James' Story in the World of Our Church and Halloween: Visual Novel | 222808 | [222808-welcome-to-james-story-in-the-world-of-our-church-and-halloween-visual-novel.json](./222808-welcome-to-james-story-in-the-world-of-our-church-and-halloween-visual-novel.json) |
@@ -5854,7 +5852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WikiAdventure | 143253 | [143253-wikiadventure.json](./143253-wikiadventure.json) |
 | WikiArena | 194710 | [194710-wikiarena.json](./194710-wikiarena.json) |
 | WikiAsteroids | 386928 | [386928-wikiasteroids.json](./386928-wikiasteroids.json) |
-| Wikicards | 429058 | [429058-wikicards.json](./429058-wikicards.json) |
 | WikiFighters | 428890 | [428890-wikifighters.json](./428890-wikifighters.json) |
 | WikiGame | 318710 | [318710-wikigame.json](./318710-wikigame.json) |
 | WikiMasters | 419615 | [419615-wikimasters.json](./419615-wikimasters.json) |
@@ -10452,6 +10449,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wreckless: The Yakuza Missions | 4568 | [4568-wreckless-the-yakuza-missions.json](./4568-wreckless-the-yakuza-missions.json) |
 | Wreckman | 268516 | [268516-wreckman.json](./268516-wreckman.json) |
 | Wreckout | 123576 | [123576-wreckout.json](./123576-wreckout.json) |
+| Wreckrail Express | 434457 | [434457-wreckrail-express.json](./434457-wreckrail-express.json) |
 | Wreckreation | 213241 | [213241-wreckreation.json](./213241-wreckreation.json) |
 | WreckZone | 424504 | [424504-wreckzone.json](./424504-wreckzone.json) |
 | Wrekless | 304739 | [304739-wrekless.json](./304739-wrekless.json) |
@@ -10525,7 +10523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wriggler | 46742 | [46742-wriggler.json](./46742-wriggler.json) |
 | Wrigglers | 63784 | [63784-wrigglers.json](./63784-wrigglers.json) |
 | Wrigglui | 280867 | [280867-wrigglui.json](./280867-wrigglui.json) |
-| Wright Brothers' Mysteries | 429245 | [429245-wright-brothers-mysteries.json](./429245-wright-brothers-mysteries.json) |
 | Wrinkle | 248268 | [248268-wrinkle.json](./248268-wrinkle.json) |
 | Wrinkle in Time | 108890 | [108890-wrinkle-in-time.json](./108890-wrinkle-in-time.json) |
 | Wrispell | 401920 | [401920-wrispell.json](./401920-wrispell.json) |
@@ -10698,6 +10695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wuthering Waves: Blade of Past Resounds, Lingering Dream Hymns | 409689 | [409689-wuthering-waves-blade-of-past-resounds-lingering-dream-hymns.json](./409689-wuthering-waves-blade-of-past-resounds-lingering-dream-hymns.json) |
 | Wuthering Waves: By Sun's Scourge, By Moon's Revelation | 361302 | [361302-wuthering-waves-by-suns-scourge-by-moons-revelation.json](./361302-wuthering-waves-by-suns-scourge-by-moons-revelation.json) |
 | Wuthering Waves: Dawn Breaks on Dark Tides | 372570 | [372570-wuthering-waves-dawn-breaks-on-dark-tides.json](./372570-wuthering-waves-dawn-breaks-on-dark-tides.json) |
+| Wuthering Waves: Embers of the Everbright | 434468 | [434468-wuthering-waves-embers-of-the-everbright.json](./434468-wuthering-waves-embers-of-the-everbright.json) |
 | Wuthering Waves: Fiery Arpeggio of Summer Reunion | 341103 | [341103-wuthering-waves-fiery-arpeggio-of-summer-reunion.json](./341103-wuthering-waves-fiery-arpeggio-of-summer-reunion.json) |
 | Wuthering Waves: For You Who Walk in Snow | 388537 | [388537-wuthering-waves-for-you-who-walk-in-snow.json](./388537-wuthering-waves-for-you-who-walk-in-snow.json) |
 | Wuthering Waves: In the Turquoise Moonglow | 314735 | [314735-wuthering-waves-in-the-turquoise-moonglow.json](./314735-wuthering-waves-in-the-turquoise-moonglow.json) |
