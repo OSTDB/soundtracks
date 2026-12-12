@@ -347,7 +347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tactical Bandits | 207578 | [207578-tactical-bandits.json](./207578-tactical-bandits.json) |
 | Tactical Battle Chronicles: Prelude to a War | 157739 | [157739-tactical-battle-chronicles-prelude-to-a-war.json](./157739-tactical-battle-chronicles-prelude-to-a-war.json) |
 | Tactical Battles | 342846 | [342846-tactical-battles.json](./342846-tactical-battles.json) |
-| Tactical Blitz Fleet | 428773 | [428773-tactical-blitz-fleet.json](./428773-tactical-blitz-fleet.json) |
 | Tactical Breach Wizards: Special Edition | 396407 | [396407-tactical-breach-wizards-special-edition.json](./396407-tactical-breach-wizards-special-edition.json) |
 | Tactical Chronicle | 96515 | [96515-tactical-chronicle.json](./96515-tactical-chronicle.json) |
 | Tactical Combat Department | 164059 | [164059-tactical-combat-department.json](./164059-tactical-combat-department.json) |
@@ -500,7 +499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tag-Along Todd | 311703 | [311703-tag-along-todd.json](./311703-tag-along-todd.json) |
 | Tag: The Power of Paint | 101055 | [101055-tag-the-power-of-paint.json](./101055-tag-the-power-of-paint.json) |
 | TAG: Tower Attack Game | 251864 | [251864-tag-tower-attack-game.json](./251864-tag-tower-attack-game.json) |
-| TAG: Trials and Glory | 428719 | [428719-tag-trials-and-glory.json](./428719-tag-trials-and-glory.json) |
 | Tag! You're Dead | 358987 | [358987-tag-youre-dead.json](./358987-tag-youre-dead.json) |
 | Tag.Io | 129726 | [129726-tag-io.json](./129726-tag-io.json) |
 | Taga no Hazureta Bisque Doll | 358517 | [358517-taga-no-hazureta-bisque-doll.json](./358517-taga-no-hazureta-bisque-doll.json) |
@@ -2584,7 +2582,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tap Drift: Wild Run Car Racing | 257006 | [257006-tap-drift-wild-run-car-racing.json](./257006-tap-drift-wild-run-car-racing.json) |
 | Tap Duels Tournament | 106806 | [106806-tap-duels-tournament.json](./106806-tap-duels-tournament.json) |
 | Tap Empire | 110042 | [110042-tap-empire.json](./110042-tap-empire.json) |
-| Tap Farm | 428668 | [428668-tap-farm.json](./428668-tap-farm.json) |
 | Tap Football Star! 20-21 | 174014 | [174014-tap-football-star-20-21.json](./174014-tap-football-star-20-21.json) |
 | Tap Force | 214671 | [214671-tap-force.json](./214671-tap-force.json) |
 | Tap Gun | 247436 | [247436-tap-gun.json](./247436-tap-gun.json) |
@@ -7016,7 +7013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Backrooms: Last Expedition | 260284 | [260284-the-backrooms-last-expedition.json](./260284-the-backrooms-last-expedition.json) |
 | The Backrooms: Liminal Reality | 238066 | [238066-the-backrooms-liminal-reality.json](./238066-the-backrooms-liminal-reality.json) |
 | The Backrooms: Liminal Space | 379849 | [379849-the-backrooms-liminal-space.json](./379849-the-backrooms-liminal-space.json) |
-| The Backrooms: Liminalphobia | 428712 | [428712-the-backrooms-liminalphobia.json](./428712-the-backrooms-liminalphobia.json) |
 | The Backrooms: Lost Tape | 197312 | [197312-the-backrooms-lost-tape.json](./197312-the-backrooms-lost-tape.json) |
 | The Backrooms: Lost to the Dark | 370141 | [370141-the-backrooms-lost-to-the-dark.json](./370141-the-backrooms-lost-to-the-dark.json) |
 | The Backrooms: Mass Extinction | 203558 | [203558-the-backrooms-mass-extinction.json](./203558-the-backrooms-mass-extinction.json) |
@@ -10880,8 +10876,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Finals: Season 11 Starter Pack | 409999 | [409999-the-finals-season-11-starter-pack.json](./409999-the-finals-season-11-starter-pack.json) |
 | The Finals: Season 11 Ultimate Battle Pass Bundle | 409998 | [409998-the-finals-season-11-ultimate-battle-pass-bundle.json](./409998-the-finals-season-11-ultimate-battle-pass-bundle.json) |
 | The Finals: Season 12 - Prime Time | 424803 | [424803-the-finals-season-12-prime-time.json](./424803-the-finals-season-12-prime-time.json) |
-| The Finals: Season 12 Starter Pack | 428717 | [428717-the-finals-season-12-starter-pack.json](./428717-the-finals-season-12-starter-pack.json) |
-| The Finals: Season 12 Ultimate Battle Pass Bundle | 428718 | [428718-the-finals-season-12-ultimate-battle-pass-bundle.json](./428718-the-finals-season-12-ultimate-battle-pass-bundle.json) |
 | The Finals: Season 2 | 290770 | [290770-the-finals-season-2.json](./290770-the-finals-season-2.json) |
 | The Finals: Season 3 | 305025 | [305025-the-finals-season-3.json](./305025-the-finals-season-3.json) |
 | The Finals: Season 3 Starter Pack | 305527 | [305527-the-finals-season-3-starter-pack.json](./305527-the-finals-season-3-starter-pack.json) |
@@ -13811,7 +13805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Element: Looking For Tomorrow | 156818 | [156818-the-last-element-looking-for-tomorrow.json](./156818-the-last-element-looking-for-tomorrow.json) |
 | The Last Elf | 414786 | [414786-the-last-elf.json](./414786-the-last-elf.json) |
 | The Last Engineer on Earth | 434013 | [434013-the-last-engineer-on-earth.json](./434013-the-last-engineer-on-earth.json) |
-| The Last Enlightened | 428664 | [428664-the-last-enlightened.json](./428664-the-last-enlightened.json) |
 | The Last Errant | 396934 | [396934-the-last-errant.json](./396934-the-last-errant.json) |
 | The Last Escape | 235581 | [235581-the-last-escape.json](./235581-the-last-escape.json) |
 | The Last Escape of Yeti | 120132 | [120132-the-last-escape-of-yeti.json](./120132-the-last-escape-of-yeti.json) |
@@ -22865,7 +22858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thief: The Complete Collection | 275496 | [275496-thief-the-complete-collection.json](./275496-thief-the-complete-collection.json) |
 | Thief: The Dark Project | 2 | [2-thief-the-dark-project.json](./2-thief-the-dark-project.json) |
 | Thief: The Dark Project Remastered | 405156 | [405156-thief-the-dark-project-remastered.json](./405156-thief-the-dark-project-remastered.json) |
-| Thief: The Dark Project Remastered - Digital Deluxe Edition | 428721 | [428721-thief-the-dark-project-remastered-digital-deluxe-edition.json](./428721-thief-the-dark-project-remastered-digital-deluxe-edition.json) |
 | Thief: The Tarnished Mirror | 433152 | [433152-thief-the-tarnished-mirror.json](./433152-thief-the-tarnished-mirror.json) |
 | Thief: The Trail of the Arch-Heretic | 268465 | [268465-thief-the-trail-of-the-arch-heretic.json](./268465-thief-the-trail-of-the-arch-heretic.json) |
 | Thief's Adventure | 372490 | [372490-thiefs-adventure.json](./372490-thiefs-adventure.json) |
@@ -23054,7 +23046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | This Dead Winter | 124928 | [124928-this-dead-winter.json](./124928-this-dead-winter.json) |
 | This Discord Has Ghosts in it | 134647 | [134647-this-discord-has-ghosts-in-it.json](./134647-this-discord-has-ghosts-in-it.json) |
 | This Emptiness | 229598 | [229598-this-emptiness.json](./229598-this-emptiness.json) |
-| This Floor Is Mine | 428646 | [428646-this-floor-is-mine.json](./428646-this-floor-is-mine.json) |
 | This Game | 232780 | [232780-this-game.json](./232780-this-game.json) |
 | This Game | 357815 | [357815-this-game.json](./357815-this-game.json) |
 | This Game is a Dog | 180322 | [180322-this-game-is-a-dog.json](./180322-this-game-is-a-dog.json) |
@@ -30938,7 +30929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tow Truck: Max | 102137 | [102137-tow-truck-max.json](./102137-tow-truck-max.json) |
 | Towa and the Guardians of the Sacred Tree: Deluxe Edition | 349599 | [349599-towa-and-the-guardians-of-the-sacred-tree-deluxe-edition.json](./349599-towa-and-the-guardians-of-the-sacred-tree-deluxe-edition.json) |
 | Towa no Sakura | 203199 | [203199-towa-no-sakura.json](./203199-towa-no-sakura.json) |
-| Towa Powa | 428702 | [428702-towa-powa.json](./428702-towa-powa.json) |
 | Towa Tsugai | 222776 | [222776-towa-tsugai.json](./222776-towa-tsugai.json) |
 | Towaga | 96340 | [96340-towaga.json](./96340-towaga.json) |
 | Towaga 2 | 116641 | [116641-towaga-2.json](./116641-towaga-2.json) |
@@ -31662,7 +31652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Story: Retro Roundup! | 404006 | [404006-toy-story-retro-roundup.json](./404006-toy-story-retro-roundup.json) |
 | Toy Story: Retro Roundup! + Toy Story 3: Complete Edition Double Pack | 404114 | [404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json](./404114-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack.json) |
 | Toy Story: Smash It! | 98638 | [98638-toy-story-smash-it.json](./98638-toy-story-smash-it.json) |
-| Toy Stunt Bike | 428705 | [428705-toy-stunt-bike.json](./428705-toy-stunt-bike.json) |
 | Toy Stunt Bike 2 | 65396 | [65396-toy-stunt-bike-2.json](./65396-toy-stunt-bike-2.json) |
 | Toy Stunt Bike: Tiptop's Trials | 106979 | [106979-toy-stunt-bike-tiptops-trials.json](./106979-toy-stunt-bike-tiptops-trials.json) |
 | Toy Stunt Bike: Tiptop's Trials | 108249 | [108249-toy-stunt-bike-tiptops-trials.json](./108249-toy-stunt-bike-tiptops-trials.json) |
@@ -36510,7 +36499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truck Truck | 157197 | [157197-truck-truck.json](./157197-truck-truck.json) |
 | Truck Up: Catch Me If You Can | 338499 | [338499-truck-up-catch-me-if-you-can.json](./338499-truck-up-catch-me-if-you-can.json) |
 | Truck World: Australia | 227320 | [227320-truck-world-australia.json](./227320-truck-world-australia.json) |
-| Truck World: Australia - Paint Jobs Pack 1 | 428665 | [428665-truck-world-australia-paint-jobs-pack-1.json](./428665-truck-world-australia-paint-jobs-pack-1.json) |
 | Truck World: Driving School | 211709 | [211709-truck-world-driving-school.json](./211709-truck-world-driving-school.json) |
 | Truck Zombie | 109920 | [109920-truck-zombie.json](./109920-truck-zombie.json) |
 | Trucked | 232292 | [232292-trucked.json](./232292-trucked.json) |
@@ -36712,7 +36700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trust Me | 290356 | [290356-trust-me.json](./290356-trust-me.json) |
 | Trust Me | 373815 | [373815-trust-me.json](./373815-trust-me.json) |
 | Trust Me Bro, I Trade | 384515 | [384515-trust-me-bro-i-trade.json](./384515-trust-me-bro-i-trade.json) |
-| Trust Me Fellow | 428779 | [428779-trust-me-fellow.json](./428779-trust-me-fellow.json) |
 | Trust Me, I Got This! | 176660 | [176660-trust-me-i-got-this.json](./176660-trust-me-i-got-this.json) |
 | Trust Me, I Nailed It | 387826 | [387826-trust-me-i-nailed-it.json](./387826-trust-me-i-nailed-it.json) |
 | Trust Me, Not Her | 191176 | [191176-trust-me-not-her.json](./191176-trust-me-not-her.json) |
@@ -36728,7 +36715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truth | 259040 | [259040-truth.json](./259040-truth.json) |
 | Truth | 281922 | [281922-truth.json](./281922-truth.json) |
 | Truth & Trolls [Episode 1: Broken Promises] | 109069 | [109069-truth-and-trolls-episode-1-broken-promises.json](./109069-truth-and-trolls-episode-1-broken-promises.json) |
-| Truth Beneath the Shadows | 428634 | [428634-truth-beneath-the-shadows.json](./428634-truth-beneath-the-shadows.json) |
 | Truth in Turbulent | 308891 | [308891-truth-in-turbulent.json](./308891-truth-in-turbulent.json) |
 | Truth Loop | 218735 | [218735-truth-loop.json](./218735-truth-loop.json) |
 | Truth Loop 2 | 246120 | [246120-truth-loop-2.json](./246120-truth-loop-2.json) |
