@@ -1197,6 +1197,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Philosophical Discussion of Worms | 382736 | [382736-a-philosophical-discussion-of-worms.json](./382736-a-philosophical-discussion-of-worms.json) |
 | A Phone Found in Tall Grass | 245025 | [245025-a-phone-found-in-tall-grass.json](./245025-a-phone-found-in-tall-grass.json) |
 | A Piano Tale | 201677 | [201677-a-piano-tale.json](./201677-a-piano-tale.json) |
+| A Picture Worth Everything | 434673 | [434673-a-picture-worth-everything.json](./434673-a-picture-worth-everything.json) |
 | A Piece of Wish upon the Stars | 106410 | [106410-a-piece-of-wish-upon-the-stars.json](./106410-a-piece-of-wish-upon-the-stars.json) |
 | A Pig Game: A Pee Wee Premiere | 366751 | [366751-a-pig-game-a-pee-wee-premiere.json](./366751-a-pig-game-a-pee-wee-premiere.json) |
 | A Pig's Dreams | 212384 | [212384-a-pigs-dreams.json](./212384-a-pigs-dreams.json) |
@@ -5183,7 +5184,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After a While | 298816 | [298816-after-a-while.json](./298816-after-a-while.json) |
 | After All | 35385 | [35385-after-all.json](./35385-after-all.json) |
 | After All Enema Masochist Daughter Miki | 82932 | [82932-after-all-enema-masochist-daughter-miki.json](./82932-after-all-enema-masochist-daughter-miki.json) |
-| After All Is Abraded: A Study on Disappearing Completely | 429094 | [429094-after-all-is-abraded-a-study-on-disappearing-completely.json](./429094-after-all-is-abraded-a-study-on-disappearing-completely.json) |
 | After All, I Never Realised | 428834 | [428834-after-all-i-never-realised.json](./428834-after-all-i-never-realised.json) |
 | After Armageddon Gaiden: Majuu Toushouden Eclipse | 46396 | [46396-after-armageddon-gaiden-majuu-toushouden-eclipse.json](./46396-after-armageddon-gaiden-majuu-toushouden-eclipse.json) |
 | After Burner | 113199 | [113199-after-burner.json](./113199-after-burner.json) |
@@ -8622,7 +8622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Alone: VR | 29233 | [29233-all-alone-vr.json](./29233-all-alone-vr.json) |
 | All American Football | 39292 | [39292-all-american-football.json](./39292-all-american-football.json) |
 | All American: The 82nd Airborne in Normandy | 59585 | [59585-all-american-the-82nd-airborne-in-normandy.json](./59585-all-american-the-82nd-airborne-in-normandy.json) |
-| All Army Attack | 429081 | [429081-all-army-attack.json](./429081-all-army-attack.json) |
 | All Ashes and Illusions | 173825 | [173825-all-ashes-and-illusions.json](./173825-all-ashes-and-illusions.json) |
 | All At Once | 361005 | [361005-all-at-once.json](./361005-all-at-once.json) |
 | All Bears Love Honey | 133818 | [133818-all-bears-love-honey.json](./133818-all-bears-love-honey.json) |
@@ -8838,7 +8837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All the World's Cravings | 404001 | [404001-all-the-worlds-cravings.json](./404001-all-the-worlds-cravings.json) |
 | All Things Devours | 60107 | [60107-all-things-devours.json](./60107-all-things-devours.json) |
 | All Things Equal I Would Prefer It If We Were Safe & Lonely Instead of Together & Afraid But I Cannot Deny That It Is Hard; or: A Solitary Spacecraft. | 133997 | [133997-all-things-equal-i-would-prefer-it-if-we-were-safe-and-lonely-instead-of-together-and-afraid-but-i-cannot-deny-that-it-is-hard-or-a-solitary-spacecraft.json](./133997-all-things-equal-i-would-prefer-it-if-we-were-safe-and-lonely-instead-of-together-and-afraid-but-i-cannot-deny-that-it-is-hard-or-a-solitary-spacecraft.json) |
-| All Things It Devours | 429142 | [429142-all-things-it-devours.json](./429142-all-things-it-devours.json) |
 | All Those Dungeons in Alva's Head | 423747 | [423747-all-those-dungeons-in-alvas-head.json](./423747-all-those-dungeons-in-alvas-head.json) |
 | All to Get Her | 176529 | [176529-all-to-get-her.json](./176529-all-to-get-her.json) |
 | All to Race | 192705 | [192705-all-to-race.json](./192705-all-to-race.json) |
@@ -11378,7 +11376,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angels vs. Demons | 174064 | [174064-angels-vs-demons.json](./174064-angels-vs-demons.json) |
 | Angels vs. Devils | 72046 | [72046-angels-vs-devils.json](./72046-angels-vs-devils.json) |
 | Angels with Scaly Wings | 27068 | [27068-angels-with-scaly-wings.json](./27068-angels-with-scaly-wings.json) |
-| Angels' Playhouse | 429278 | [429278-angels-playhouse.json](./429278-angels-playhouse.json) |
 | AngelShooter | 99466 | [99466-angelshooter.json](./99466-angelshooter.json) |
 | AngelStrike | 249904 | [249904-angelstrike.json](./249904-angelstrike.json) |
 | Angelstruck | 264927 | [264927-angelstruck.json](./264927-angelstruck.json) |
@@ -15257,7 +15254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Soul + | 38712 | [38712-arcane-soul.json](./38712-arcane-soul.json) |
 | Arcane Straight: Summoned Soul | 101406 | [101406-arcane-straight-summoned-soul.json](./101406-arcane-straight-summoned-soul.json) |
 | Arcane Summoner | 383298 | [383298-arcane-summoner.json](./383298-arcane-summoner.json) |
-| Arcane Surge | 429164 | [429164-arcane-surge.json](./429164-arcane-surge.json) |
 | Arcane Survivor | 427360 | [427360-arcane-survivor.json](./427360-arcane-survivor.json) |
 | Arcane Survivors | 250825 | [250825-arcane-survivors.json](./250825-arcane-survivors.json) |
 | Arcane TD | 307297 | [307297-arcane-td.json](./307297-arcane-td.json) |
@@ -15663,7 +15659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ardente: La Grande Guerre | 322850 | [322850-ardente-la-grande-guerre.json](./322850-ardente-la-grande-guerre.json) |
 | Ardentryst | 256691 | [256691-ardentryst.json](./256691-ardentryst.json) |
 | Arderico's Journey | 313516 | [313516-ardericos-journey.json](./313516-ardericos-journey.json) |
-| Ardhan | 429196 | [429196-ardhan.json](./429196-ardhan.json) |
 | Ardilous | 183523 | [183523-ardilous.json](./183523-ardilous.json) |
 | Ardok the Barbarian | 44153 | [44153-ardok-the-barbarian.json](./44153-ardok-the-barbarian.json) |
 | Ardor | 199386 | [199386-ardor.json](./199386-ardor.json) |
@@ -15898,7 +15893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Argamasa | 266133 | [266133-argamasa.json](./266133-argamasa.json) |
 | Argebe | 333513 | [333513-argebe.json](./333513-argebe.json) |
 | ArgenMu | 321702 | [321702-argenmu.json](./321702-argenmu.json) |
-| Argent Cocoon | 429077 | [429077-argent-cocoon.json](./429077-argent-cocoon.json) |
 | Argent Twilight | 212539 | [212539-argent-twilight.json](./212539-argent-twilight.json) |
 | Argentum Age | 77559 | [77559-argentum-age.json](./77559-argentum-age.json) |
 | Argentum Forever | 337051 | [337051-argentum-forever.json](./337051-argentum-forever.json) |
@@ -15920,7 +15914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Argol: Kronoss' Castle | 229807 | [229807-argol-kronoss-castle.json](./229807-argol-kronoss-castle.json) |
 | Argolis | 140940 | [140940-argolis.json](./140940-argolis.json) |
 | Argon Swamp | 137308 | [137308-argon-swamp.json](./137308-argon-swamp.json) |
-| Argonaut Agency: The Bronze Plague | 429253 | [429253-argonaut-agency-the-bronze-plague.json](./429253-argonaut-agency-the-bronze-plague.json) |
 | Argonauts Agency: Ares Games | 360665 | [360665-argonauts-agency-ares-games.json](./360665-argonauts-agency-ares-games.json) |
 | Argonauts Agency: Ares Games - Collector's Edition | 338664 | [338664-argonauts-agency-ares-games-collectors-edition.json](./338664-argonauts-agency-ares-games-collectors-edition.json) |
 | Argonauts Agency: Captive of Circe | 190871 | [190871-argonauts-agency-captive-of-circe.json](./190871-argonauts-agency-captive-of-circe.json) |
@@ -19764,7 +19757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atomix | 11923 | [11923-atomix.json](./11923-atomix.json) |
 | Atomix | 308566 | [308566-atomix.json](./308566-atomix.json) |
 | Atomix | 400813 | [400813-atomix.json](./400813-atomix.json) |
-| Atomkrieg 1946 | 429101 | [429101-atomkrieg-1946.json](./429101-atomkrieg-1946.json) |
 | Atomograd | 249222 | [249222-atomograd.json](./249222-atomograd.json) |
 | Atomorf | 121376 | [121376-atomorf.json](./121376-atomorf.json) |
 | Atomorf II | 368194 | [368194-atomorf-ii.json](./368194-atomorf-ii.json) |
@@ -20367,7 +20359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auto Defense | 256249 | [256249-auto-defense.json](./256249-auto-defense.json) |
 | Auto Derby Casino | 391770 | [391770-auto-derby-casino.json](./391770-auto-derby-casino.json) |
 | Auto Destruct | 45084 | [45084-auto-destruct.json](./45084-auto-destruct.json) |
-| Auto Drill: Galaxy | 429147 | [429147-auto-drill-galaxy.json](./429147-auto-drill-galaxy.json) |
 | Auto Drive | 364852 | [364852-auto-drive.json](./364852-auto-drive.json) |
 | Auto Dungeon | 348108 | [348108-auto-dungeon.json](./348108-auto-dungeon.json) |
 | Auto Empire Tycoon | 405097 | [405097-auto-empire-tycoon.json](./405097-auto-empire-tycoon.json) |
@@ -20893,6 +20884,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Average4k | 185725 | [185725-average4k.json](./185725-average4k.json) |
 | Averi the Accursed | 406910 | [406910-averi-the-accursed.json](./406910-averi-the-accursed.json) |
 | Averno | 13358 | [13358-averno.json](./13358-averno.json) |
+| Averno Circus | 434697 | [434697-averno-circus.json](./434697-averno-circus.json) |
 | Avernoth | 390049 | [390049-avernoth.json](./390049-avernoth.json) |
 | Avernum | 19580 | [19580-avernum.json](./19580-avernum.json) |
 | Avernum 2 | 19581 | [19581-avernum-2.json](./19581-avernum-2.json) |
