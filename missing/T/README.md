@@ -1493,6 +1493,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales of Terror: Estate of the Heart | 19209 | [19209-tales-of-terror-estate-of-the-heart.json](./19209-tales-of-terror-estate-of-the-heart.json) |
 | Tales of Terror: House on the Hill | 139428 | [139428-tales-of-terror-house-on-the-hill.json](./139428-tales-of-terror-house-on-the-hill.json) |
 | Tales of Terror: House on the Hill - Collector's Edition | 74351 | [74351-tales-of-terror-house-on-the-hill-collectors-edition.json](./74351-tales-of-terror-house-on-the-hill-collectors-edition.json) |
+| Tales of the Abyss Reprise | 434453 | [434453-tales-of-the-abyss-reprise.json](./434453-tales-of-the-abyss-reprise.json) |
 | Tales of the Abyss: Mieu no Daibouken | 294607 | [294607-tales-of-the-abyss-mieu-no-daibouken.json](./294607-tales-of-the-abyss-mieu-no-daibouken.json) |
 | Tales of the Abyss: Mieu no Fonic Gojiten | 294608 | [294608-tales-of-the-abyss-mieu-no-fonic-gojiten.json](./294608-tales-of-the-abyss-mieu-no-fonic-gojiten.json) |
 | Tales of the Abyss: Mieu no Jikkenshitsu? | 294609 | [294609-tales-of-the-abyss-mieu-no-jikkenshitsu.json](./294609-tales-of-the-abyss-mieu-no-jikkenshitsu.json) |
@@ -5358,6 +5359,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terry's Other Games | 327820 | [327820-terrys-other-games.json](./327820-terrys-other-games.json) |
 | Terry's Treasure Trouble! | 265934 | [265934-terrys-treasure-trouble.json](./265934-terrys-treasure-trouble.json) |
 | TerTD | 120731 | [120731-tertd.json](./120731-tertd.json) |
+| Tertiary: Villager #3 | 434452 | [434452-tertiary-villager-3.json](./434452-tertiary-villager-3.json) |
 | Terunyan to Amanoiwato | 298100 | [298100-terunyan-to-amanoiwato.json](./298100-terunyan-to-amanoiwato.json) |
 | Terwilliger | 90944 | [90944-terwilliger.json](./90944-terwilliger.json) |
 | Teryndor: Caelorn’s Quest | 390850 | [390850-teryndor-caelorn-s-quest.json](./390850-teryndor-caelorn-s-quest.json) |
@@ -7561,6 +7563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Black Widow | 112627 | [112627-the-black-widow.json](./112627-the-black-widow.json) |
 | The Black Within | 244916 | [244916-the-black-within.json](./244916-the-black-within.json) |
 | The Blackbird of Amor | 128130 | [128130-the-blackbird-of-amor.json](./128130-the-blackbird-of-amor.json) |
+| The Blackiron Tithe | 434463 | [434463-the-blackiron-tithe.json](./434463-the-blackiron-tithe.json) |
 | The Blacklist: Conspiracy | 58266 | [58266-the-blacklist-conspiracy.json](./58266-the-blacklist-conspiracy.json) |
 | The Blackout Club | 89562 | [89562-the-blackout-club.json](./89562-the-blackout-club.json) |
 | The Blacksmith | 56819 | [56819-the-blacksmith.json](./56819-the-blacksmith.json) |
@@ -12224,6 +12227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Hellchemist | 240800 | [240800-the-hellchemist.json](./240800-the-hellchemist.json) |
 | The Hellspawn Spectrum | 328711 | [328711-the-hellspawn-spectrum.json](./328711-the-hellspawn-spectrum.json) |
 | The Helm | 14111 | [14111-the-helm.json](./14111-the-helm.json) |
+| The Helmet Match | 434498 | [434498-the-helmet-match.json](./434498-the-helmet-match.json) |
 | The Help Desk | 149493 | [149493-the-help-desk.json](./149493-the-help-desk.json) |
 | The Helper | 224643 | [224643-the-helper.json](./224643-the-helper.json) |
 | The Helping Hand Paradox | 323651 | [323651-the-helping-hand-paradox.json](./323651-the-helping-hand-paradox.json) |
@@ -15191,6 +15195,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lord of the Rings: Journeys in Middle-earth | 115329 | [115329-the-lord-of-the-rings-journeys-in-middle-earth.json](./115329-the-lord-of-the-rings-journeys-in-middle-earth.json) |
 | The Lord of the Rings: Journeys in Middle-earth - Haunting of Dale | 174416 | [174416-the-lord-of-the-rings-journeys-in-middle-earth-haunting-of-dale.json](./174416-the-lord-of-the-rings-journeys-in-middle-earth-haunting-of-dale.json) |
 | The Lord of the Rings: Legends | 353610 | [353610-the-lord-of-the-rings-legends.json](./353610-the-lord-of-the-rings-legends.json) |
+| The Lord of the Rings: Legolas | 434472 | [434472-the-lord-of-the-rings-legolas.json](./434472-the-lord-of-the-rings-legolas.json) |
 | The Lord of the Rings: Middle-earth Defense | 407971 | [407971-the-lord-of-the-rings-middle-earth-defense.json](./407971-the-lord-of-the-rings-middle-earth-defense.json) |
 | The Lord of the Rings: Return to Moria - Collector's Edition | 413270 | [413270-the-lord-of-the-rings-return-to-moria-collectors-edition.json](./413270-the-lord-of-the-rings-return-to-moria-collectors-edition.json) |
 | The Lord of the Rings: Return to Moria - Durin's Folk Expansion | 357520 | [357520-the-lord-of-the-rings-return-to-moria-durins-folk-expansion.json](./357520-the-lord-of-the-rings-return-to-moria-durins-folk-expansion.json) |
@@ -19007,6 +19012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Simpsons: Bartman Meets Radioactive Man | 2832 | [2832-the-simpsons-bartman-meets-radioactive-man.json](./2832-the-simpsons-bartman-meets-radioactive-man.json) |
 | The Simpsons: Bug Squad! | 307953 | [307953-the-simpsons-bug-squad.json](./307953-the-simpsons-bug-squad.json) |
 | The Simpsons: Cartoon Studio | 2838 | [2838-the-simpsons-cartoon-studio.json](./2838-the-simpsons-cartoon-studio.json) |
+| The Simpsons: Hit & Run | 434477 | [434477-the-simpsons-hit-and-run.json](./434477-the-simpsons-hit-and-run.json) |
 | The Simpsons: Itchy & Scratchy in Miniature Golf Madness | 2836 | [2836-the-simpsons-itchy-and-scratchy-in-miniature-golf-madness.json](./2836-the-simpsons-itchy-and-scratchy-in-miniature-golf-madness.json) |
 | The Simpsons: Itchy & Scratchy Land | 190876 | [190876-the-simpsons-itchy-and-scratchy-land.json](./190876-the-simpsons-itchy-and-scratchy-land.json) |
 | The Simpsons: Minutes to Meltdown | 256656 | [256656-the-simpsons-minutes-to-meltdown.json](./256656-the-simpsons-minutes-to-meltdown.json) |
@@ -23366,6 +23372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thrae | 337576 | [337576-thrae.json](./337576-thrae.json) |
 | Thrall | 270357 | [270357-thrall.json](./270357-thrall.json) |
 | Thrall of the Dying Sun | 177517 | [177517-thrall-of-the-dying-sun.json](./177517-thrall-of-the-dying-sun.json) |
+| Thralls of Gauntmere | 434464 | [434464-thralls-of-gauntmere.json](./434464-thralls-of-gauntmere.json) |
 | Thrash Rally | 46521 | [46521-thrash-rally.json](./46521-thrash-rally.json) |
 | Thrasher Presents: Skate and Destroy | 264851 | [264851-thrasher-presents-skate-and-destroy.json](./264851-thrasher-presents-skate-and-destroy.json) |
 | Thrasher Presents: Skate and Destroy | 44916 | [44916-thrasher-presents-skate-and-destroy.json](./44916-thrasher-presents-skate-and-destroy.json) |
@@ -36706,6 +36713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trump's Empire | 263622 | [263622-trumps-empire.json](./263622-trumps-empire.json) |
 | Trumpet | 24478 | [24478-trumpet.json](./24478-trumpet.json) |
 | Trumpets | 179164 | [179164-trumpets.json](./179164-trumpets.json) |
+| Trumpets Chapter II | 434471 | [434471-trumpets-chapter-ii.json](./434471-trumpets-chapter-ii.json) |
 | TrumpGate | 232340 | [232340-trumpgate.json](./232340-trumpgate.json) |
 | Trumpy Wall | 106457 | [106457-trumpy-wall.json](./106457-trumpy-wall.json) |
 | Truncheon Titties | 303831 | [303831-truncheon-titties.json](./303831-truncheon-titties.json) |
