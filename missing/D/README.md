@@ -3283,6 +3283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DawnCraft | 272073 | [272073-dawncraft.json](./272073-dawncraft.json) |
 | Dawndusk Dream Sewer | 134773 | [134773-dawndusk-dream-sewer.json](./134773-dawndusk-dream-sewer.json) |
 | Dawnfall | 129925 | [129925-dawnfall.json](./129925-dawnfall.json) |
+| Dawnfire | 434485 | [434485-dawnfire.json](./434485-dawnfire.json) |
 | Dawnfolk | 245754 | [245754-dawnfolk.json](./245754-dawnfolk.json) |
 | Dawnforge Nightfall | 426520 | [426520-dawnforge-nightfall.json](./426520-dawnforge-nightfall.json) |
 | Dawngate | 11327 | [11327-dawngate.json](./11327-dawngate.json) |
@@ -4490,6 +4491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Rising Deluxe Remaster: Costume & BGM - Tron Bonne | 360162 | [360162-dead-rising-deluxe-remaster-costume-and-bgm-tron-bonne.json](./360162-dead-rising-deluxe-remaster-costume-and-bgm-tron-bonne.json) |
 | Dead Rising Deluxe Remaster: Special Edition | 324593 | [324593-dead-rising-deluxe-remaster-special-edition.json](./324593-dead-rising-deluxe-remaster-special-edition.json) |
 | Dead Rising mobile | 81391 | [81391-dead-rising-mobile.json](./81391-dead-rising-mobile.json) |
+| Dead Rising Wreckoning | 434460 | [434460-dead-rising-wreckoning.json](./434460-dead-rising-wreckoning.json) |
 | Dead Rising: Chop Till You Drop | 4798 | [4798-dead-rising-chop-till-you-drop.json](./4798-dead-rising-chop-till-you-drop.json) |
 | Dead Rising: The Survival | 64627 | [64627-dead-rising-the-survival.json](./64627-dead-rising-the-survival.json) |
 | Dead Rising: Triple Pack | 23907 | [23907-dead-rising-triple-pack.json](./23907-dead-rising-triple-pack.json) |
@@ -10357,6 +10359,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig & Spike Volleyball | 94194 | [94194-dig-and-spike-volleyball.json](./94194-dig-and-spike-volleyball.json) |
 | Dig a Little Deeper | 273507 | [273507-dig-a-little-deeper.json](./273507-dig-a-little-deeper.json) |
 | Dig a Road | 310048 | [310048-dig-a-road.json](./310048-dig-a-road.json) |
+| Dig and Fish | 434459 | [434459-dig-and-fish.json](./434459-dig-and-fish.json) |
 | Dig and Shoot | 84026 | [84026-dig-and-shoot.json](./84026-dig-and-shoot.json) |
 | Dig Baby Dig Company | 376450 | [376450-dig-baby-dig-company.json](./376450-dig-baby-dig-company.json) |
 | Dig Bombers | 135759 | [135759-dig-bombers.json](./135759-dig-bombers.json) |
@@ -20086,6 +20089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dubai Simulator | 252004 | [252004-dubai-simulator.json](./252004-dubai-simulator.json) |
 | Dubbed | 416687 | [416687-dubbed.json](./416687-dubbed.json) |
 | Dubbelmoral | 72606 | [72606-dubbelmoral.json](./72606-dubbelmoral.json) |
+| Dubbing Party | 434495 | [434495-dubbing-party.json](./434495-dubbing-party.json) |
 | Dubbing Time | 156623 | [156623-dubbing-time.json](./156623-dubbing-time.json) |
 | Dubble Bubble Shooter | 106017 | [106017-dubble-bubble-shooter.json](./106017-dubble-bubble-shooter.json) |
 | Dubio | 293859 | [293859-dubio.json](./293859-dubio.json) |
