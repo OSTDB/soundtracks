@@ -1473,7 +1473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idiotic Dots | 316742 | [316742-idiotic-dots.json](./316742-idiotic-dots.json) |
 | Idiots In The Das | 342599 | [342599-idiots-in-the-das.json](./342599-idiots-in-the-das.json) |
 | Idiots' Fantasy | 276247 | [276247-idiots-fantasy.json](./276247-idiots-fantasy.json) |
-| Idle Abyss Princesses | 428872 | [428872-idle-abyss-princesses.json](./428872-idle-abyss-princesses.json) |
 | Idle accelerator | 101743 | [101743-idle-accelerator.json](./101743-idle-accelerator.json) |
 | Idle Acorns | 365117 | [365117-idle-acorns.json](./365117-idle-acorns.json) |
 | Idle Adventure | 75814 | [75814-idle-adventure.json](./75814-idle-adventure.json) |
@@ -3325,7 +3324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Ten Years | 329151 | [329151-in-ten-years.json](./329151-in-ten-years.json) |
 | In Tenebris | 405683 | [405683-in-tenebris.json](./405683-in-tenebris.json) |
 | In Tent to Kill! | 292890 | [292890-in-tent-to-kill.json](./292890-in-tent-to-kill.json) |
-| In That Case... | 428820 | [428820-in-that-case.json](./428820-in-that-case.json) |
 | In the 1st Degree | 22601 | [22601-in-the-1st-degree.json](./22601-in-the-1st-degree.json) |
 | In the Abyss | 306815 | [306815-in-the-abyss.json](./306815-in-the-abyss.json) |
 | In the alley: Our hometown | 221415 | [221415-in-the-alley-our-hometown.json](./221415-in-the-alley-our-hometown.json) |
@@ -3618,6 +3616,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incompetent Alchemist | 120087 | [120087-incompetent-alchemist.json](./120087-incompetent-alchemist.json) |
 | Inconceivable Rat Endeavour | 330087 | [330087-inconceivable-rat-endeavour.json](./330087-inconceivable-rat-endeavour.json) |
 | Inconsistencies | 143900 | [143900-inconsistencies.json](./143900-inconsistencies.json) |
+| Incontri ravvicinati di un tipo | 433762 | [433762-incontri-ravvicinati-di-un-tipo.json](./433762-incontri-ravvicinati-di-un-tipo.json) |
 | InController | 269240 | [269240-incontroller.json](./269240-incontroller.json) |
 | Inconvenience Store | 177780 | [177780-inconvenience-store.json](./177780-inconvenience-store.json) |
 | Inconvenience Store | 377310 | [377310-inconvenience-store.json](./377310-inconvenience-store.json) |
@@ -6834,7 +6833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Tangle Breakout | 352233 | [352233-iron-tangle-breakout.json](./352233-iron-tangle-breakout.json) |
 | Iron Tank: The Invasion of Normandy | 19956 | [19956-iron-tank-the-invasion-of-normandy.json](./19956-iron-tank-the-invasion-of-normandy.json) |
 | Iron Throne: Kingdoms | 101518 | [101518-iron-throne-kingdoms.json](./101518-iron-throne-kingdoms.json) |
-| Iron Thumbs | 428991 | [428991-iron-thumbs.json](./428991-iron-thumbs.json) |
 | Iron Trackers | 67721 | [67721-iron-trackers.json](./67721-iron-trackers.json) |
 | Iron Trails: Outlaw Pursuit | 322242 | [322242-iron-trails-outlaw-pursuit.json](./322242-iron-trails-outlaw-pursuit.json) |
 | Iron Verdict | 423378 | [423378-iron-verdict.json](./423378-iron-verdict.json) |
