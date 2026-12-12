@@ -596,7 +596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Racing: Storm Chase | 369232 | [369232-racing-storm-chase.json](./369232-racing-storm-chase.json) |
 | Racingmaybe | 132303 | [132303-racingmaybe.json](./132303-racingmaybe.json) |
 | Racingroovy VS | 58962 | [58962-racingroovy-vs.json](./58962-racingroovy-vs.json) |
-| RACiT | 428741 | [428741-racit.json](./428741-racit.json) |
 | Rack | 140574 | [140574-rack.json](./140574-rack.json) |
 | Rack 'Em | 94961 | [94961-rack-em.json](./94961-rack-em.json) |
 | Rack 'Em Up | 66717 | [66717-rack-em-up.json](./66717-rack-em-up.json) |
@@ -11349,7 +11348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Bones | 184451 | [184451-rogue-bones.json](./184451-rogue-bones.json) |
 | Rogue Bot Adventure | 302215 | [302215-rogue-bot-adventure.json](./302215-rogue-bot-adventure.json) |
 | Rogue Bots | 135507 | [135507-rogue-bots.json](./135507-rogue-bots.json) |
-| Rogue Braver | 428639 | [428639-rogue-braver.json](./428639-rogue-braver.json) |
 | Rogue Breaker | 407050 | [407050-rogue-breaker.json](./407050-rogue-breaker.json) |
 | Rogue Bricks | 370898 | [370898-rogue-bricks.json](./370898-rogue-bricks.json) |
 | Rogue Buddies - Aztek Gold | 96227 | [96227-rogue-buddies-aztek-gold.json](./96227-rogue-buddies-aztek-gold.json) |
