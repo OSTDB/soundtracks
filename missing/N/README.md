@@ -992,6 +992,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nathan Jones and The Eternal Myth | 266060 | [266060-nathan-jones-and-the-eternal-myth.json](./266060-nathan-jones-and-the-eternal-myth.json) |
 | Nathan Morgan: Dilemma | 295085 | [295085-nathan-morgan-dilemma.json](./295085-nathan-morgan-dilemma.json) |
 | Nathan Powell's Wild Araz | 182035 | [182035-nathan-powells-wild-araz.json](./182035-nathan-powells-wild-araz.json) |
+| Nathan Run | 434595 | [434595-nathan-run.json](./434595-nathan-run.json) |
 | Nation Breakers: Steam Arena | 121134 | [121134-nation-breakers-steam-arena.json](./121134-nation-breakers-steam-arena.json) |
 | Nation Red | 21115 | [21115-nation-red.json](./21115-nation-red.json) |
 | Nation War 2: Chronicle | 169432 | [169432-nation-war-2-chronicle.json](./169432-nation-war-2-chronicle.json) |
@@ -8221,6 +8222,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nova Strider | 404376 | [404376-nova-strider.json](./404376-nova-strider.json) |
 | Nova Strike | 259027 | [259027-nova-strike.json](./259027-nova-strike.json) |
 | Nova Survivors | 372542 | [372542-nova-survivors.json](./372542-nova-survivors.json) |
+| Nova Survivors | 434565 | [434565-nova-survivors.json](./434565-nova-survivors.json) |
 | Nova Swarm | 406974 | [406974-nova-swarm.json](./406974-nova-swarm.json) |
 | Nova Tales | 220456 | [220456-nova-tales.json](./220456-nova-tales.json) |
 | Nova the Squirrel | 108807 | [108807-nova-the-squirrel.json](./108807-nova-the-squirrel.json) |
