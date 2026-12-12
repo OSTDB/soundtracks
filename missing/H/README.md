@@ -3749,7 +3749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heal | 120991 | [120991-heal.json](./120991-heal.json) |
 | Heal & Hurt | 207710 | [207710-heal-and-hurt.json](./207710-heal-and-hurt.json) |
 | Heal Hitler | 169412 | [169412-heal-hitler.json](./169412-heal-hitler.json) |
-| Heal Me Faster | 428677 | [428677-heal-me-faster.json](./428677-heal-me-faster.json) |
 | Heal Plz | 121741 | [121741-heal-plz.json](./121741-heal-plz.json) |
 | Heal Slime | 364383 | [364383-heal-slime.json](./364383-heal-slime.json) |
 | Heal The Survivors | 322130 | [322130-heal-the-survivors.json](./322130-heal-the-survivors.json) |
@@ -4214,7 +4213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heaven Burns Red | 132099 | [132099-heaven-burns-red.json](./132099-heaven-burns-red.json) |
 | Heaven Crawler | 305084 | [305084-heaven-crawler.json](./305084-heaven-crawler.json) |
 | Heaven Does Not Respond | 373598 | [373598-heaven-does-not-respond.json](./373598-heaven-does-not-respond.json) |
-| Heaven Does Not Respond 2 | 428740 | [428740-heaven-does-not-respond-2.json](./428740-heaven-does-not-respond-2.json) |
 | Heaven Dust | 120069 | [120069-heaven-dust.json](./120069-heaven-dust.json) |
 | Heaven Dust 2 | 153344 | [153344-heaven-dust-2.json](./153344-heaven-dust-2.json) |
 | Heaven Dust Collection | 317215 | [317215-heaven-dust-collection.json](./317215-heaven-dust-collection.json) |
@@ -4702,7 +4700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helix | 336817 | [336817-helix.json](./336817-helix.json) |
 | Helix | 341828 | [341828-helix.json](./341828-helix.json) |
 | Helix | 60734 | [60734-helix.json](./60734-helix.json) |
-| Helix Ark | 428653 | [428653-helix-ark.json](./428653-helix-ark.json) |
 | Helix Ball | 104651 | [104651-helix-ball.json](./104651-helix-ball.json) |
 | Helix Brawl | 168645 | [168645-helix-brawl.json](./168645-helix-brawl.json) |
 | Helix Fall | 104545 | [104545-helix-fall.json](./104545-helix-fall.json) |
@@ -10690,7 +10687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home for Friends: Loving Paws - Collector's Edition | 401142 | [401142-home-for-friends-loving-paws-collectors-edition.json](./401142-home-for-friends-loving-paws-collectors-edition.json) |
 | Home for the Holidays | 313814 | [313814-home-for-the-holidays.json](./313814-home-for-the-holidays.json) |
 | Home Free | 13563 | [13563-home-free.json](./13563-home-free.json) |
-| Home From Work | 428768 | [428768-home-from-work.json](./428768-home-from-work.json) |
 | Home From Work 2 | 213371 | [213371-home-from-work-2.json](./213371-home-from-work-2.json) |
 | Home From Work 3 | 213372 | [213372-home-from-work-3.json](./213372-home-from-work-3.json) |
 | Home Game | 166385 | [166385-home-game.json](./166385-home-game.json) |
@@ -11308,7 +11304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hookscrap | 247357 | [247357-hookscrap.json](./247357-hookscrap.json) |
 | HookSharks | 148588 | [148588-hooksharks.json](./148588-hooksharks.json) |
 | Hookshot | 115261 | [115261-hookshot.json](./115261-hookshot.json) |
-| Hookshot | 428655 | [428655-hookshot.json](./428655-hookshot.json) |
 | Hookshot Runner | 341615 | [341615-hookshot-runner.json](./341615-hookshot-runner.json) |
 | HookShotVR | 143934 | [143934-hookshotvr.json](./143934-hookshotvr.json) |
 | Hooky McPegleg, Pirate Postman | 70813 | [70813-hooky-mcpegleg-pirate-postman.json](./70813-hooky-mcpegleg-pirate-postman.json) |
@@ -11328,7 +11323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hools: Football Club Territory | 81353 | [81353-hools-football-club-territory.json](./81353-hools-football-club-territory.json) |
 | Hoomanz! | 314446 | [314446-hoomanz.json](./314446-hoomanz.json) |
 | Hoomeez | 204617 | [204617-hoomeez.json](./204617-hoomeez.json) |
-| Hoone | 428636 | [428636-hoone.json](./428636-hoone.json) |
 | Hoonigans | 314653 | [314653-hoonigans.json](./314653-hoonigans.json) |
 | HoooPizza | 317852 | [317852-hooopizza.json](./317852-hooopizza.json) |
 | Hoop | 193886 | [193886-hoop.json](./193886-hoop.json) |
@@ -11484,7 +11478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hopeless: Space Shooting | 56278 | [56278-hopeless-space-shooting.json](./56278-hopeless-space-shooting.json) |
 | Hopeless: The Dark Cave | 56270 | [56270-hopeless-the-dark-cave.json](./56270-hopeless-the-dark-cave.json) |
 | Hopeless. | 228080 | [228080-hopeless.json](./228080-hopeless.json) |
-| Hopenothing | 428654 | [428654-hopenothing.json](./428654-hopenothing.json) |
 | Hopepunk City | 255098 | [255098-hopepunk-city.json](./255098-hopepunk-city.json) |
 | Hopetown | 329296 | [329296-hopetown.json](./329296-hopetown.json) |
 | Hopfall | 370126 | [370126-hopfall.json](./370126-hopfall.json) |
