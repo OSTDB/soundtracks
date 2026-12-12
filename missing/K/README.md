@@ -3270,7 +3270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kimi no Nisemono ni Koi wo Suru | 366458 | [366458-kimi-no-nisemono-ni-koi-wo-suru.json](./366458-kimi-no-nisemono-ni-koi-wo-suru.json) |
 | Kimi no Nisemono ni Koi wo Suru Asterism | 396470 | [396470-kimi-no-nisemono-ni-koi-wo-suru-asterism.json](./396470-kimi-no-nisemono-ni-koi-wo-suru-asterism.json) |
 | Kimi no Shinzou to Cosmos wo Miru | 370394 | [370394-kimi-no-shinzou-to-cosmos-wo-miru.json](./370394-kimi-no-shinzou-to-cosmos-wo-miru.json) |
-| Kimi no Tame no Uta | 428680 | [428680-kimi-no-tame-no-uta.json](./428680-kimi-no-tame-no-uta.json) |
 | Kimi no Tonari de Koishiteru! | 194548 | [194548-kimi-no-tonari-de-koishiteru.json](./194548-kimi-no-tonari-de-koishiteru.json) |
 | Kimi no Tonari de Koishiteru!: The Respective Happiness | 194549 | [194549-kimi-no-tonari-de-koishiteru-the-respective-happiness.json](./194549-kimi-no-tonari-de-koishiteru-the-respective-happiness.json) |
 | Kimi no Yusha | 59401 | [59401-kimi-no-yusha.json](./59401-kimi-no-yusha.json) |
@@ -4303,7 +4302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kintsugi | 135682 | [135682-kintsugi.json](./135682-kintsugi.json) |
 | Kintsugi | 396400 | [396400-kintsugi.json](./396400-kintsugi.json) |
 | Kintsugi | 398303 | [398303-kintsugi.json](./398303-kintsugi.json) |
-| Kintsugi Cottage | 428734 | [428734-kintsugi-cottage.json](./428734-kintsugi-cottage.json) |
 | Kintsugi Moon | 423243 | [423243-kintsugi-moon.json](./423243-kintsugi-moon.json) |
 | Kintsugi: A Journey Through the Broken Pieces | 339927 | [339927-kintsugi-a-journey-through-the-broken-pieces.json](./339927-kintsugi-a-journey-through-the-broken-pieces.json) |
 | Kintsukuroi | 57744 | [57744-kintsukuroi.json](./57744-kintsukuroi.json) |
@@ -5812,7 +5810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koi-Koi Japan: Ukiyoe Tours Vol.3 | 168064 | [168064-koi-koi-japan-ukiyoe-tours-vol-3.json](./168064-koi-koi-japan-ukiyoe-tours-vol-3.json) |
 | Koi-Koi VR: Love Blossoms | 211562 | [211562-koi-koi-vr-love-blossoms.json](./211562-koi-koi-vr-love-blossoms.json) |
 | Koibana Days | 58571 | [58571-koibana-days.json](./58571-koibana-days.json) |
-| Koibana Renai | 428617 | [428617-koibana-renai.json](./428617-koibana-renai.json) |
 | Koibito no Nazo: Lover's Enigma | 310521 | [310521-koibito-no-nazo-lovers-enigma.json](./310521-koibito-no-nazo-lovers-enigma.json) |
 | Koibumi | 279130 | [279130-koibumi.json](./279130-koibumi.json) |
 | Koibumi Romantica | 181671 | [181671-koibumi-romantica.json](./181671-koibumi-romantica.json) |
