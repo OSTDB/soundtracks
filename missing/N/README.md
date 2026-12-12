@@ -3351,6 +3351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeuroDancer: Journey into the NeuroNet! | 4320 | [4320-neurodancer-journey-into-the-neuronet.json](./4320-neurodancer-journey-into-the-neuronet.json) |
 | Neurodeck | 131633 | [131633-neurodeck.json](./131633-neurodeck.json) |
 | Neuroflip | 428402 | [428402-neuroflip.json](./428402-neuroflip.json) |
+| Neuroflux | 434797 | [434797-neuroflux.json](./434797-neuroflux.json) |
 | Neuroforge | 389534 | [389534-neuroforge.json](./389534-neuroforge.json) |
 | NeuroHex: Hacking, Spying, Sabotage | 129029 | [129029-neurohex-hacking-spying-sabotage.json](./129029-neurohex-hacking-spying-sabotage.json) |
 | Neurokino Retrograde | 321120 | [321120-neurokino-retrograde.json](./321120-neurokino-retrograde.json) |
@@ -5694,6 +5695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninehouse | 248439 | [248439-ninehouse.json](./248439-ninehouse.json) |
 | Ninelives | 301159 | [301159-ninelives.json](./301159-ninelives.json) |
 | NineLives | 273449 | [273449-ninelives.json](./273449-ninelives.json) |
+| Ninepetal Mahjong | 434778 | [434778-ninepetal-mahjong.json](./434778-ninepetal-mahjong.json) |
 | Ninepin Bowling | 54251 | [54251-ninepin-bowling.json](./54251-ninepin-bowling.json) |
 | Nines | 131745 | [131745-nines.json](./131745-nines.json) |
 | Nineteen | 128654 | [128654-nineteen.json](./128654-nineteen.json) |
@@ -7134,6 +7136,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noctis | 94528 | [94528-noctis.json](./94528-noctis.json) |
 | Noctropolis | 12327 | [12327-noctropolis.json](./12327-noctropolis.json) |
 | Noctropolis | 243766 | [243766-noctropolis.json](./243766-noctropolis.json) |
+| Noctuaria | 434753 | [434753-noctuaria.json](./434753-noctuaria.json) |
 | Noctuary | 221395 | [221395-noctuary.json](./221395-noctuary.json) |
 | Noctuary: New Journey | 370210 | [370210-noctuary-new-journey.json](./370210-noctuary-new-journey.json) |
 | Nocturama | 196426 | [196426-nocturama.json](./196426-nocturama.json) |
