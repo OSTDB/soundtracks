@@ -1928,6 +1928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Woods | 433714 | [433714-under-the-woods.json](./433714-under-the-woods.json) |
 | Under The Yoke | 268939 | [268939-under-the-yoke.json](./268939-under-the-yoke.json) |
 | Under Tower Idle | 405585 | [405585-under-tower-idle.json](./405585-under-tower-idle.json) |
+| Under Training | 434583 | [434583-under-training.json](./434583-under-training.json) |
 | Under Us | 405827 | [405827-under-us.json](./405827-under-us.json) |
 | Under Walls | 289926 | [289926-under-walls.json](./289926-under-walls.json) |
 | Under Water : Abyss Survival VR | 118081 | [118081-under-water-abyss-survival-vr.json](./118081-under-water-abyss-survival-vr.json) |
@@ -3251,6 +3252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unstrayed | 289924 | [289924-unstrayed.json](./289924-unstrayed.json) |
 | Unstrong Legacy | 187458 | [187458-unstrong-legacy.json](./187458-unstrong-legacy.json) |
 | Unstrong: Space Calamity | 186933 | [186933-unstrong-space-calamity.json](./186933-unstrong-space-calamity.json) |
+| UnsTruck | 434593 | [434593-unstruck.json](./434593-unstruck.json) |
 | UnSummoning: the Spectral Horde | 34058 | [34058-unsummoning-the-spectral-horde.json](./34058-unsummoning-the-spectral-horde.json) |
 | Unsung Ballads | 244618 | [244618-unsung-ballads.json](./244618-unsung-ballads.json) |
 | Unsung Cascade | 402744 | [402744-unsung-cascade.json](./402744-unsung-cascade.json) |
