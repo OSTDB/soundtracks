@@ -865,6 +865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A little Jumpingspider's Garden Adventure (Day 1+2) | 392700 | [392700-a-little-jumpingspiders-garden-adventure-day-1-2.json](./392700-a-little-jumpingspiders-garden-adventure-day-1-2.json) |
 | A Little Less Desperation | 392213 | [392213-a-little-less-desperation.json](./392213-a-little-less-desperation.json) |
 | A Little Lily Princess | 33333 | [33333-a-little-lily-princess.json](./33333-a-little-lily-princess.json) |
+| A Little off the Lawn | 434451 | [434451-a-little-off-the-lawn.json](./434451-a-little-off-the-lawn.json) |
 | A Little Perspective | 336198 | [336198-a-little-perspective.json](./336198-a-little-perspective.json) |
 | A Little Physics Roguelike | 389960 | [389960-a-little-physics-roguelike.json](./389960-a-little-physics-roguelike.json) |
 | A Little Piece of Healing | 308423 | [308423-a-little-piece-of-healing.json](./308423-a-little-piece-of-healing.json) |
@@ -3062,6 +3063,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ace Attorney: Dream Catcher | 429000 | [429000-ace-attorney-dream-catcher.json](./429000-ace-attorney-dream-catcher.json) |
 | Ace Attorney: Judgement Seekers | 310417 | [310417-ace-attorney-judgement-seekers.json](./310417-ace-attorney-judgement-seekers.json) |
 | Ace Attorney: Memories and Turnabout | 424268 | [424268-ace-attorney-memories-and-turnabout.json](./424268-ace-attorney-memories-and-turnabout.json) |
+| Ace Attorney: Next Chapter | 434494 | [434494-ace-attorney-next-chapter.json](./434494-ace-attorney-next-chapter.json) |
 | Ace Attorney: Prisoners of Fate | 341929 | [341929-ace-attorney-prisoners-of-fate.json](./341929-ace-attorney-prisoners-of-fate.json) |
 | Ace Attorney: The Dark Age of Love | 305190 | [305190-ace-attorney-the-dark-age-of-love.json](./305190-ace-attorney-the-dark-age-of-love.json) |
 | Ace Attorney: The Feather of Crime | 310416 | [310416-ace-attorney-the-feather-of-crime.json](./310416-ace-attorney-the-feather-of-crime.json) |
@@ -13093,6 +13095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Antihero: Deluxe Edition | 51712 | [51712-antihero-deluxe-edition.json](./51712-antihero-deluxe-edition.json) |
 | Antihue | 297461 | [297461-antihue.json](./297461-antihue.json) |
 | AntiKiller | 52415 | [52415-antikiller.json](./52415-antikiller.json) |
+| Antillas | 434454 | [434454-antillas.json](./434454-antillas.json) |
 | AntiMatcher | 403582 | [403582-antimatcher.json](./403582-antimatcher.json) |
 | Antimatiere | 237513 | [237513-antimatiere.json](./237513-antimatiere.json) |
 | Antimatter | 237096 | [237096-antimatter.json](./237096-antimatter.json) |
@@ -16255,6 +16258,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arknights Episode 15: Dissociative Recombination | 413438 | [413438-arknights-episode-15-dissociative-recombination.json](./413438-arknights-episode-15-dissociative-recombination.json) |
 | Arknights Episode 16: Abnormal Spectrum | 413439 | [413439-arknights-episode-16-abnormal-spectrum.json](./413439-arknights-episode-16-abnormal-spectrum.json) |
 | Arknights Episode 17: Critical Phase Transition | 413440 | [413440-arknights-episode-17-critical-phase-transition.json](./413440-arknights-episode-17-critical-phase-transition.json) |
+| Arknights: Endfield - 2.0 | 434480 | [434480-arknights-endfield-2-0.json](./434480-arknights-endfield-2-0.json) |
 | Arknights: Endfield - Update 1.1 - Old Deep Water Dies, by Rising Tide It is Denied | 396289 | [396289-arknights-endfield-update-1-1-old-deep-water-dies-by-rising-tide-it-is-denied.json](./396289-arknights-endfield-update-1-1-old-deep-water-dies-by-rising-tide-it-is-denied.json) |
 | Arknights: Endfield - Update 1.2: At the Wake of Spring | 398565 | [398565-arknights-endfield-update-1-2-at-the-wake-of-spring.json](./398565-arknights-endfield-update-1-2-at-the-wake-of-spring.json) |
 | Arknights: Endfield - Update 1.3: Sketches of Lost Heirlooms | 404499 | [404499-arknights-endfield-update-1-3-sketches-of-lost-heirlooms.json](./404499-arknights-endfield-update-1-3-sketches-of-lost-heirlooms.json) |
@@ -16505,6 +16509,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armored Core Mobile 3 | 425511 | [425511-armored-core-mobile-3.json](./425511-armored-core-mobile-3.json) |
 | Armored Core Mobile 4 | 411899 | [411899-armored-core-mobile-4.json](./411899-armored-core-mobile-4.json) |
 | Armored Core Mobile Online | 425510 | [425510-armored-core-mobile-online.json](./425510-armored-core-mobile-online.json) |
+| Armored Core Prisoner's Vigil | 434491 | [434491-armored-core-prisoners-vigil.json](./434491-armored-core-prisoners-vigil.json) |
 | Armored Core V | 5492 | [5492-armored-core-v.json](./5492-armored-core-v.json) |
 | Armored Core VI Fires of Rubicon: Deluxe Edition | 263511 | [263511-armored-core-vi-fires-of-rubicon-deluxe-edition.json](./263511-armored-core-vi-fires-of-rubicon-deluxe-edition.json) |
 | Armored Core VI: Fires of Rubicon | 228542 | [228542-armored-core-vi-fires-of-rubicon.json](./228542-armored-core-vi-fires-of-rubicon.json) |
