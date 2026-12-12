@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,088" src="https://img.shields.io/badge/soundtracks-4%2C088-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,605" src="https://img.shields.io/badge/games-3%2C605-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 367,257" src="https://img.shields.io/badge/missing-367%2C257-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 367,143" src="https://img.shields.io/badge/missing-367%2C143-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tidy-up-the-flower-shop-christmas"><img src="https://i.scdn.co/image/ab67616d0000b2730d58d336f026d5c24eb79726" width="120" height="120" alt="" /></a><br /><sub><b>Tidy Up the Flower Shop: Christmas</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hellevator"><img src="https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6" width="120" height="120" alt="" /></a><br /><sub><b>Hellevator</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gravity-switch"><img src="https://i.scdn.co/image/ab67616d0000b2731d959907cc5062d4fb36948e" width="120" height="120" alt="" /></a><br /><sub><b>Gravity Switch</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/super-slime"><img src="https://i.scdn.co/image/ab67616d0000b27387f5b3ac362153cfedec53cd" width="120" height="120" alt="" /></a><br /><sub><b>Super Slime</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gutterglow"><img src="https://i.scdn.co/image/ab67616d0000b2732b46f6a79bceb788cf9f2bd9" width="120" height="120" alt="" /></a><br /><sub><b>Gutterglow</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/astromino"><img src="https://i.scdn.co/image/ab67616d0000b27369cd3903f9612c3483e15db8" width="120" height="120" alt="" /></a><br /><sub><b>Astromino</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/palisade"><img src="https://i.scdn.co/image/ab67616d0000b273395371c51904778b184d8f06" width="120" height="120" alt="" /></a><br /><sub><b>Palisade</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/palisade"><img src="https://i.scdn.co/image/ab67616d0000b273395371c51904778b184d8f06" width="120" height="120" alt="" /></a><br /><sub><b>Palisade</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/synthetic-quorum"><img src="https://i.scdn.co/image/ab67616d0000b273d866fe1741646a2e2e69ec5c" width="120" height="120" alt="" /></a><br /><sub><b>Synthetic Quorum</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/europa-universalis-iv-fredmans-epistles"><img src="https://i.scdn.co/image/ab67616d0000b27340d9dead3f147db1df8e1470" width="120" height="120" alt="" /></a><br /><sub><b>Europa Universalis IV: Fredman's Epistles</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lost-bitcoin"><img src="https://i.scdn.co/image/ab67616d0000b273f656a9315b0ed9229fecf9b7" width="120" height="120" alt="" /></a><br /><sub><b>Lost Bitcoin</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/syncope"><img src="https://i.scdn.co/image/ab67616d0000b273f59a86342ea50e0d283bd4cc" width="120" height="120" alt="" /></a><br /><sub><b>Syncope</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sardoinky"><img src="https://i.scdn.co/image/ab67616d0000b273d954886883a45eb85f65f6c3" width="120" height="120" alt="" /></a><br /><sub><b>Sardoinky</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/succubus-quest"><img src="https://i.scdn.co/image/ab67616d0000b2739bea9e6dd1510e8c08403de2" width="120" height="120" alt="" /></a><br /><sub><b>Succubus Quest</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 | 15 | **Divinity: Original Sin** | [🔎 Find on Spotify](https://open.spotify.com/search/Divinity%3A%20Original%20Sin%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/5082-divinity-original-sin.json) |
 
-More in **[missing/](missing/README.md)** (367,257 games).
+More in **[missing/](missing/README.md)** (367,143 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,088 soundtracks &middot; last updated 2026-12-12T04:35:56.079Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,088 soundtracks &middot; last updated 2026-12-12T06:41:14.987Z</sub>
