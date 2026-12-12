@@ -9882,6 +9882,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice Birth Road | 290475 | [290475-dice-birth-road.json](./290475-dice-birth-road.json) |
 | Dice Blaze | 288836 | [288836-dice-blaze.json](./288836-dice-blaze.json) |
 | Dice Block | 284170 | [284170-dice-block.json](./284170-dice-block.json) |
+| Dice Brawl | 434781 | [434781-dice-brawl.json](./434781-dice-brawl.json) |
 | Dice Brawl: Captain's League | 108960 | [108960-dice-brawl-captains-league.json](./108960-dice-brawl-captains-league.json) |
 | Dice Breaker | 26849 | [26849-dice-breaker.json](./26849-dice-breaker.json) |
 | Dice Captain | 275870 | [275870-dice-captain.json](./275870-dice-captain.json) |
@@ -13463,6 +13464,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DoDonPachi DaiOuJou: Black Label Extra | 77998 | [77998-dodonpachi-daioujou-black-label-extra.json](./77998-dodonpachi-daioujou-black-label-extra.json) |
 | DoDonPachi II | 1674 | [1674-dodonpachi-ii.json](./1674-dodonpachi-ii.json) |
 | DoDonPachi Maximum | 77999 | [77999-dodonpachi-maximum.json](./77999-dodonpachi-maximum.json) |
+| DoDonPachi Recomp | 434752 | [434752-dodonpachi-recomp.json](./434752-dodonpachi-recomp.json) |
 | DoDonPachi Resurrection | 152402 | [152402-dodonpachi-resurrection.json](./152402-dodonpachi-resurrection.json) |
 | DoDonPachi Resurrection Reignite | 398490 | [398490-dodonpachi-resurrection-reignite.json](./398490-dodonpachi-resurrection-reignite.json) |
 | DoDonPachi Resurrection: Deluxe Edition | 22933 | [22933-dodonpachi-resurrection-deluxe-edition.json](./22933-dodonpachi-resurrection-deluxe-edition.json) |
