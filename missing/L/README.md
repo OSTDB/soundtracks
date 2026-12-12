@@ -1629,7 +1629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Line of Defense: First Wave | 392625 | [392625-last-line-of-defense-first-wave.json](./392625-last-line-of-defense-first-wave.json) |
 | Last Line of Defense: Second Wave | 392626 | [392626-last-line-of-defense-second-wave.json](./392626-last-line-of-defense-second-wave.json) |
 | Last Line VR: A Zombie Defense Game | 119588 | [119588-last-line-vr-a-zombie-defense-game.json](./119588-last-line-vr-a-zombie-defense-game.json) |
-| Last Line: The 88 | 428900 | [428900-last-line-the-88.json](./428900-last-line-the-88.json) |
 | Last Look along Woodward Boulevard | 321171 | [321171-last-look-along-woodward-boulevard.json](./321171-last-look-along-woodward-boulevard.json) |
 | Last Loremaster | 294336 | [294336-last-loremaster.json](./294336-last-loremaster.json) |
 | Last Lovers | 192244 | [192244-last-lovers.json](./192244-last-lovers.json) |
@@ -1838,7 +1837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last War 2044 | 89406 | [89406-last-war-2044.json](./89406-last-war-2044.json) |
 | Last War: Apocalypse Strikes | 74891 | [74891-last-war-apocalypse-strikes.json](./74891-last-war-apocalypse-strikes.json) |
 | Last War: World Edition | 351314 | [351314-last-war-world-edition.json](./351314-last-war-world-edition.json) |
-| Last Ward | 428857 | [428857-last-ward.json](./428857-last-ward.json) |
 | Last warrior | 120584 | [120584-last-warrior.json](./120584-last-warrior.json) |
 | Last Warrior | 266713 | [266713-last-warrior.json](./266713-last-warrior.json) |
 | Last Warrior Arena | 263800 | [263800-last-warrior-arena.json](./263800-last-warrior-arena.json) |
@@ -5624,7 +5622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lighthouse | 267450 | [267450-lighthouse.json](./267450-lighthouse.json) |
 | Lighthouse | 270715 | [270715-lighthouse.json](./270715-lighthouse.json) |
 | Lighthouse | 412772 | [412772-lighthouse.json](./412772-lighthouse.json) |
-| Lighthouse Duty With Tsundere | 428867 | [428867-lighthouse-duty-with-tsundere.json](./428867-lighthouse-duty-with-tsundere.json) |
 | Lighthouse Island | 270364 | [270364-lighthouse-island.json](./270364-lighthouse-island.json) |
 | Lighthouse Keeper | 143472 | [143472-lighthouse-keeper.json](./143472-lighthouse-keeper.json) |
 | Lighthouse Keeper | 213649 | [213649-lighthouse-keeper.json](./213649-lighthouse-keeper.json) |
@@ -6070,7 +6067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liminal Skies | 364244 | [364244-liminal-skies.json](./364244-liminal-skies.json) |
 | Liminal Sorting | 416092 | [416092-liminal-sorting.json](./416092-liminal-sorting.json) |
 | Liminal Space | 250824 | [250824-liminal-space.json](./250824-liminal-space.json) |
-| Liminal Space but You Have to Kabaddi | 428825 | [428825-liminal-space-but-you-have-to-kabaddi.json](./428825-liminal-space-but-you-have-to-kabaddi.json) |
 | Liminal Space Holiday | 417087 | [417087-liminal-space-holiday.json](./417087-liminal-space-holiday.json) |
 | Liminal Spaces Jam | 323735 | [323735-liminal-spaces-jam.json](./323735-liminal-spaces-jam.json) |
 | Liminal Spaces: Outside The Backrooms | 341524 | [341524-liminal-spaces-outside-the-backrooms.json](./341524-liminal-spaces-outside-the-backrooms.json) |
@@ -7199,7 +7195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Strays | 324140 | [324140-little-strays.json](./324140-little-strays.json) |
 | Little Strays 2 | 389064 | [389064-little-strays-2.json](./389064-little-strays-2.json) |
 | Little Survivors | 273469 | [273469-little-survivors.json](./273469-little-survivors.json) |
-| Little Symbio | 428993 | [428993-little-symbio.json](./428993-little-symbio.json) |
 | Little Taichi: The Adventrure of Myth | 342992 | [342992-little-taichi-the-adventrure-of-myth.json](./342992-little-taichi-the-adventrure-of-myth.json) |
 | Little Tail Story | 144320 | [144320-little-tail-story.json](./144320-little-tail-story.json) |
 | Little Tailor 4: Fashion Sewing | 233462 | [233462-little-tailor-4-fashion-sewing.json](./233462-little-tailor-4-fashion-sewing.json) |
@@ -8252,6 +8247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lone Light | 21992 | [21992-lone-light.json](./21992-lone-light.json) |
 | Lone Lines: RPG | 422397 | [422397-lone-lines-rpg.json](./422397-lone-lines-rpg.json) |
 | Lone McLonegan : A Western Adventure | 153926 | [153926-lone-mclonegan-a-western-adventure.json](./153926-lone-mclonegan-a-western-adventure.json) |
+| Lone Night | 433771 | [433771-lone-night.json](./433771-lone-night.json) |
 | Lone Pine | 373641 | [373641-lone-pine.json](./373641-lone-pine.json) |
 | Lone Planet | 196956 | [196956-lone-planet.json](./196956-lone-planet.json) |
 | Lone Ruin | 204013 | [204013-lone-ruin.json](./204013-lone-ruin.json) |
@@ -10138,7 +10134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love Me | 346741 | [346741-love-me.json](./346741-love-me.json) |
 | Love Me Forever | 128199 | [128199-love-me-forever.json](./128199-love-me-forever.json) |
 | Love Me Not | 252147 | [252147-love-me-not.json](./252147-love-me-not.json) |
-| Love Me Not | 428939 | [428939-love-me-not.json](./428939-love-me-not.json) |
 | Love Me or Die | 321274 | [321274-love-me-or-die.json](./321274-love-me-or-die.json) |
 | Love Meeting | 165032 | [165032-love-meeting.json](./165032-love-meeting.json) |
 | Love Memory Mimic | 291626 | [291626-love-memory-mimic.json](./291626-love-memory-mimic.json) |
@@ -11232,7 +11227,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luna Hop | 342300 | [342300-luna-hop.json](./342300-luna-hop.json) |
 | Luna in Silver Shards | 271233 | [271233-luna-in-silver-shards.json](./271233-luna-in-silver-shards.json) |
 | Luna League Soccer | 267324 | [267324-luna-league-soccer.json](./267324-luna-league-soccer.json) |
-| Luna Noir's Level Pack | 428881 | [428881-luna-noirs-level-pack.json](./428881-luna-noirs-level-pack.json) |
 | Luna Online | 93982 | [93982-luna-online.json](./93982-luna-online.json) |
 | Luna Online: Reborn | 54806 | [54806-luna-online-reborn.json](./54806-luna-online-reborn.json) |
 | Luna Plena | 426071 | [426071-luna-plena.json](./426071-luna-plena.json) |
