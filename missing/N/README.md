@@ -2367,7 +2367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nekokami: The Human Restoration Project | 289424 | [289424-nekokami-the-human-restoration-project.json](./289424-nekokami-the-human-restoration-project.json) |
 | Nekokuromancer | 421745 | [421745-nekokuromancer.json](./421745-nekokuromancer.json) |
 | Nekoland Studio | 119855 | [119855-nekoland-studio.json](./119855-nekoland-studio.json) |
-| Nekolpos: Colossal Cat Care Simulation | 428885 | [428885-nekolpos-colossal-cat-care-simulation.json](./428885-nekolpos-colossal-cat-care-simulation.json) |
 | Nekoman | 97829 | [97829-nekoman.json](./97829-nekoman.json) |
 | Nekomancer of Nowhere | 325512 | [325512-nekomancer-of-nowhere.json](./325512-nekomancer-of-nowhere.json) |
 | Nekomancer: Seeded by Darkness | 211554 | [211554-nekomancer-seeded-by-darkness.json](./211554-nekomancer-seeded-by-darkness.json) |
@@ -2925,7 +2924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Sword | 107169 | [107169-neon-sword.json](./107169-neon-sword.json) |
 | Neon Tail | 119431 | [119431-neon-tail.json](./119431-neon-tail.json) |
 | Neon Tea | 363169 | [363169-neon-tea.json](./363169-neon-tea.json) |
-| Neon Terrarium | 428915 | [428915-neon-terrarium.json](./428915-neon-terrarium.json) |
 | Neon Tide | 120912 | [120912-neon-tide.json](./120912-neon-tide.json) |
 | Neon Tower Blast | 120757 | [120757-neon-tower-blast.json](./120757-neon-tower-blast.json) |
 | Neon Trap Defense | 185526 | [185526-neon-trap-defense.json](./185526-neon-trap-defense.json) |
@@ -5433,6 +5431,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NightStone | 86211 | [86211-nightstone.json](./86211-nightstone.json) |
 | Nightswimming | 300820 | [300820-nightswimming.json](./300820-nightswimming.json) |
 | Nighttime Terror VR: Dessert Defender | 19041 | [19041-nighttime-terror-vr-dessert-defender.json](./19041-nighttime-terror-vr-dessert-defender.json) |
+| Nighttime Visitor | 433770 | [433770-nighttime-visitor.json](./433770-nighttime-visitor.json) |
 | Nightvision: Drive Forever | 139525 | [139525-nightvision-drive-forever.json](./139525-nightvision-drive-forever.json) |
 | Nightwalk | 117447 | [117447-nightwalk.json](./117447-nightwalk.json) |
 | Nightwalk | 181833 | [181833-nightwalk.json](./181833-nightwalk.json) |
@@ -6523,7 +6522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Forgiveness | 365147 | [365147-no-forgiveness.json](./365147-no-forgiveness.json) |
 | No Fox Season | 372690 | [372690-no-fox-season.json](./372690-no-fox-season.json) |
 | No Friends | 244337 | [244337-no-friends.json](./244337-no-friends.json) |
-| No Friends Space | 428942 | [428942-no-friends-space.json](./428942-no-friends-space.json) |
 | No Frills Cross Sums | 68559 | [68559-no-frills-cross-sums.json](./68559-no-frills-cross-sums.json) |
 | No Frills Sudoku | 70619 | [70619-no-frills-sudoku.json](./70619-no-frills-sudoku.json) |
 | No Fuel Odyssey | 178983 | [178983-no-fuel-odyssey.json](./178983-no-fuel-odyssey.json) |
@@ -7594,7 +7592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nopotions | 410069 | [410069-nopotions.json](./410069-nopotions.json) |
 | Nopper's Blokkade | 415714 | [415714-noppers-blokkade.json](./415714-noppers-blokkade.json) |
 | Nopperabou | 155698 | [155698-nopperabou.json](./155698-nopperabou.json) |
-| Noqta | 428841 | [428841-noqta.json](./428841-noqta.json) |
 | Nor'Easter | 119754 | [119754-noreaster.json](./119754-noreaster.json) |
 | Nora | 82741 | [82741-nora.json](./82741-nora.json) |
 | Nora & Magic That Does Not Turn Back Time | 348882 | [348882-nora-and-magic-that-does-not-turn-back-time.json](./348882-nora-and-magic-that-does-not-turn-back-time.json) |
@@ -8415,7 +8412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NSMB2: Mushroom Madness | 314097 | [314097-nsmb2-mushroom-madness.json](./314097-nsmb2-mushroom-madness.json) |
 | NSMBU Recomp | 425705 | [425705-nsmbu-recomp.json](./425705-nsmbu-recomp.json) |
 | NSMBW Superstar Mode | 327072 | [327072-nsmbw-superstar-mode.json](./327072-nsmbw-superstar-mode.json) |
-| NSMBWiicompiled | 428799 | [428799-nsmbwiicompiled.json](./428799-nsmbwiicompiled.json) |
 | NSR: Night Street Racing | 397954 | [397954-nsr-night-street-racing.json](./397954-nsr-night-street-racing.json) |
 | nStations | 127115 | [127115-nstations.json](./127115-nstations.json) |
 | NSYNC Hotline Phone and Fantasy CD-Rom Game | 131189 | [131189-nsync-hotline-phone-and-fantasy-cd-rom-game.json](./131189-nsync-hotline-phone-and-fantasy-cd-rom-game.json) |
