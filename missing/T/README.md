@@ -24202,7 +24202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Up the Backrooms | 419519 | [419519-tidy-up-the-backrooms.json](./419519-tidy-up-the-backrooms.json) |
 | Tidy Up the Christmas Shop | 428999 | [428999-tidy-up-the-christmas-shop.json](./428999-tidy-up-the-christmas-shop.json) |
 | Tidy Up the Flower Shop | 420898 | [420898-tidy-up-the-flower-shop.json](./420898-tidy-up-the-flower-shop.json) |
-| Tidy Up the Flower Shop: Christmas | 429102 | [429102-tidy-up-the-flower-shop-christmas.json](./429102-tidy-up-the-flower-shop-christmas.json) |
 | Tidy Up the Halloween Shop | 421266 | [421266-tidy-up-the-halloween-shop.json](./421266-tidy-up-the-halloween-shop.json) |
 | Tidy Up the Royal Armory | 427623 | [427623-tidy-up-the-royal-armory.json](./427623-tidy-up-the-royal-armory.json) |
 | Tidy Up the Town | 419228 | [419228-tidy-up-the-town.json](./419228-tidy-up-the-town.json) |
