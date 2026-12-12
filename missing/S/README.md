@@ -1178,7 +1178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salary-Mon: Hiro Versus His Demons | 334408 | [334408-salary-mon-hiro-versus-his-demons.json](./334408-salary-mon-hiro-versus-his-demons.json) |
 | Salaryman Rescue! | 268953 | [268953-salaryman-rescue.json](./268953-salaryman-rescue.json) |
 | Salaryman Shi | 188708 | [188708-salaryman-shi.json](./188708-salaryman-shi.json) |
-| Sale a Devolver | 429295 | [429295-sale-a-devolver.json](./429295-sale-a-devolver.json) |
 | Saleblazers | 198241 | [198241-saleblazers.json](./198241-saleblazers.json) |
 | Salem | 23613 | [23613-salem.json](./23613-salem.json) |
 | Salene | 405062 | [405062-salene.json](./405062-salene.json) |
@@ -34821,7 +34820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunes Party | 308005 | [308005-sunes-party.json](./308005-sunes-party.json) |
 | Sunes Sportlov | 316081 | [316081-sunes-sportlov.json](./316081-sunes-sportlov.json) |
 | Sunfall: Children of Adiona | 265632 | [265632-sunfall-children-of-adiona.json](./265632-sunfall-children-of-adiona.json) |
-| Sunfarers | 429286 | [429286-sunfarers.json](./429286-sunfarers.json) |
 | Sunfinity | 356642 | [356642-sunfinity.json](./356642-sunfinity.json) |
 | Sunflower | 120968 | [120968-sunflower.json](./120968-sunflower.json) |
 | Sunflower Chess | 235212 | [235212-sunflower-chess.json](./235212-sunflower-chess.json) |
