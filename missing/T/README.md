@@ -9015,6 +9015,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cursed Forest | 35848 | [35848-the-cursed-forest.json](./35848-the-cursed-forest.json) |
 | The Cursed Frog | 356513 | [356513-the-cursed-frog.json](./356513-the-cursed-frog.json) |
 | The Cursed Garden | 342750 | [342750-the-cursed-garden.json](./342750-the-cursed-garden.json) |
+| The Cursed Gold of the San José: A Max Wilder Adventure | 434770 | [434770-the-cursed-gold-of-the-san-jose-a-max-wilder-adventure.json](./434770-the-cursed-gold-of-the-san-jose-a-max-wilder-adventure.json) |
 | The Cursed Heart | 313733 | [313733-the-cursed-heart.json](./313733-the-cursed-heart.json) |
 | The Cursed Heart: Book 2 | 313734 | [313734-the-cursed-heart-book-2.json](./313734-the-cursed-heart-book-2.json) |
 | The Cursed Hotel | 398325 | [398325-the-cursed-hotel.json](./398325-the-cursed-hotel.json) |
