@@ -9993,6 +9993,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flying Bug Smasher | 108206 | [108206-flying-bug-smasher.json](./108206-flying-bug-smasher.json) |
 | Flying Bunny | 99519 | [99519-flying-bunny.json](./99519-flying-bunny.json) |
 | Flying Candy | 379123 | [379123-flying-candy.json](./379123-flying-candy.json) |
+| Flying Capybara | 434589 | [434589-flying-capybara.json](./434589-flying-capybara.json) |
 | Flying Car Transport Simulator | 251340 | [251340-flying-car-transport-simulator.json](./251340-flying-car-transport-simulator.json) |
 | Flying Carpets Over Shark Infested Waters | 249969 | [249969-flying-carpets-over-shark-infested-waters.json](./249969-flying-carpets-over-shark-infested-waters.json) |
 | Flying Cat | 282147 | [282147-flying-cat.json](./282147-flying-cat.json) |
