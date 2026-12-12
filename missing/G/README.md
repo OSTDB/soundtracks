@@ -1065,7 +1065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Online 2 | 60707 | [60707-galaxy-online-2.json](./60707-galaxy-online-2.json) |
 | Galaxy Online 3 | 60706 | [60706-galaxy-online-3.json](./60706-galaxy-online-3.json) |
 | Galaxy Pass Station | 190467 | [190467-galaxy-pass-station.json](./190467-galaxy-pass-station.json) |
-| Galaxy Pilgrim | 429229 | [429229-galaxy-pilgrim.json](./429229-galaxy-pilgrim.json) |
 | Galaxy Ping Pong | 359724 | [359724-galaxy-ping-pong.json](./359724-galaxy-ping-pong.json) |
 | Galaxy Pirates | 392305 | [392305-galaxy-pirates.json](./392305-galaxy-pirates.json) |
 | Galaxy Princess Zorana | 327953 | [327953-galaxy-princess-zorana.json](./327953-galaxy-princess-zorana.json) |
@@ -1883,7 +1882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gandhi III | 323801 | [323801-gandhi-iii.json](./323801-gandhi-iii.json) |
 | Gandpa: The Last Winter | 419684 | [419684-gandpa-the-last-winter.json](./419684-gandpa-the-last-winter.json) |
 | Gang Beasts Rick And Morty 2 | 95892 | [95892-gang-beasts-rick-and-morty-2.json](./95892-gang-beasts-rick-and-morty-2.json) |
-| Gang Birds | 429137 | [429137-gang-birds.json](./429137-gang-birds.json) |
 | Gang Blast | 283265 | [283265-gang-blast.json](./283265-gang-blast.json) |
 | Gang Busters | 39735 | [39735-gang-busters.json](./39735-gang-busters.json) |
 | Gang District | 126776 | [126776-gang-district.json](./126776-gang-district.json) |
@@ -5485,7 +5483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glam Descent | 260003 | [260003-glam-descent.json](./260003-glam-descent.json) |
 | Glam Doll House: Fashion Girls Craft & Exploration | 88025 | [88025-glam-doll-house-fashion-girls-craft-and-exploration.json](./88025-glam-doll-house-fashion-girls-craft-and-exploration.json) |
 | Glam Pursuit | 268279 | [268279-glam-pursuit.json](./268279-glam-pursuit.json) |
-| Glam Sort | 429117 | [429117-glam-sort.json](./429117-glam-sort.json) |
 | Glam the Rocker | 413712 | [413712-glam-the-rocker.json](./413712-glam-the-rocker.json) |
 | Glam's Incredible Run: Escape from Dukha | 146682 | [146682-glams-incredible-run-escape-from-dukha.json](./146682-glams-incredible-run-escape-from-dukha.json) |
 | Glamor | 131112 | [131112-glamor.json](./131112-glamor.json) |
@@ -6399,6 +6396,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go To Sleep | 268651 | [268651-go-to-sleep.json](./268651-go-to-sleep.json) |
 | Go to Ten | 100940 | [100940-go-to-ten.json](./100940-go-to-ten.json) |
 | Go To The Finish | 387726 | [387726-go-to-the-finish.json](./387726-go-to-the-finish.json) |
+| Go to Work | 434450 | [434450-go-to-work.json](./434450-go-to-work.json) |
 | Go Up | 363958 | [363958-go-up.json](./363958-go-up.json) |
 | Go Up Bird! | 310769 | [310769-go-up-bird.json](./310769-go-up-bird.json) |
 | Go Up Frog | 401521 | [401521-go-up-frog.json](./401521-go-up-frog.json) |
@@ -6542,7 +6540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goat Simulator 3: Baadlands: Furry Road | 374977 | [374977-goat-simulator-3-baadlands-furry-road.json](./374977-goat-simulator-3-baadlands-furry-road.json) |
 | Goat Simulator 3: Buck to the Future Pack | 397296 | [397296-goat-simulator-3-buck-to-the-future-pack.json](./397296-goat-simulator-3-buck-to-the-future-pack.json) |
 | Goat Simulator 3: Digital Downgrade | 420816 | [420816-goat-simulator-3-digital-downgrade.json](./420816-goat-simulator-3-digital-downgrade.json) |
-| Goat Simulator 3: Extended Universe Pack | 429269 | [429269-goat-simulator-3-extended-universe-pack.json](./429269-goat-simulator-3-extended-universe-pack.json) |
 | Goat Simulator 3: Gifts from the Rifts | 337883 | [337883-goat-simulator-3-gifts-from-the-rifts.json](./337883-goat-simulator-3-gifts-from-the-rifts.json) |
 | Goat Simulator 3: Goat in a Box Edition | 212874 | [212874-goat-simulator-3-goat-in-a-box-edition.json](./212874-goat-simulator-3-goat-in-a-box-edition.json) |
 | Goat Simulator 3: Hocus Pocus Pack | 343568 | [343568-goat-simulator-3-hocus-pocus-pack.json](./343568-goat-simulator-3-hocus-pocus-pack.json) |
@@ -6563,7 +6560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goat Simulator: Waste of Space Bundle | 234308 | [234308-goat-simulator-waste-of-space-bundle.json](./234308-goat-simulator-waste-of-space-bundle.json) |
 | Goat Stand and Turtle Guy | 360626 | [360626-goat-stand-and-turtle-guy.json](./360626-goat-stand-and-turtle-guy.json) |
 | Goat Survivor | 367025 | [367025-goat-survivor.json](./367025-goat-survivor.json) |
-| Goat Survivor 2 | 429270 | [429270-goat-survivor-2.json](./429270-goat-survivor-2.json) |
 | GOAT: Gear Optimization Auto-Battle Tactics | 421597 | [421597-goat-gear-optimization-auto-battle-tactics.json](./421597-goat-gear-optimization-auto-battle-tactics.json) |
 | Goat!Goat! | 242481 | [242481-goat-goat.json](./242481-goat-goat.json) |
 | Goat's Tale | 173011 | [173011-goats-tale.json](./173011-goats-tale.json) |
@@ -6809,7 +6805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God is a Cube: Programming Robot Cubes | 110445 | [110445-god-is-a-cube-programming-robot-cubes.json](./110445-god-is-a-cube-programming-robot-cubes.json) |
 | God is a Cube: Programming Robot Cubes | 58110 | [58110-god-is-a-cube-programming-robot-cubes.json](./58110-god-is-a-cube-programming-robot-cubes.json) |
 | God Is Dead & I'm Starving | 433646 | [433646-god-is-dead-and-im-starving.json](./433646-god-is-dead-and-im-starving.json) |
-| God Is Debt | 429159 | [429159-god-is-debt.json](./429159-god-is-debt.json) |
 | God is in the Radio | 269314 | [269314-god-is-in-the-radio.json](./269314-god-is-in-the-radio.json) |
 | God Is Not Here | 411882 | [411882-god-is-not-here.json](./411882-god-is-not-here.json) |
 | God is Watching | 336922 | [336922-god-is-watching.json](./336922-god-is-watching.json) |
@@ -7265,7 +7260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gokujou!! Mecha Mote Iinchou: MM My Best Friend! | 130390 | [130390-gokujou-mecha-mote-iinchou-mm-my-best-friend.json](./130390-gokujou-mecha-mote-iinchou-mm-my-best-friend.json) |
 | Gokuraku Chuka Taisen | 37711 | [37711-gokuraku-chuka-taisen.json](./37711-gokuraku-chuka-taisen.json) |
 | Gokuraku Jong Premium | 319622 | [319622-gokuraku-jong-premium.json](./319622-gokuraku-jong-premium.json) |
-| Gokuraku Jongg | 429148 | [429148-gokuraku-jongg.json](./429148-gokuraku-jongg.json) |
 | Gokuraku Yuugi: Game Tengoku | 41376 | [41376-gokuraku-yuugi-game-tengoku.json](./41376-gokuraku-yuugi-game-tengoku.json) |
 | Gokusaishiki Sushi Taisen: Proud Tradition vs. Crazy Imitation | 316658 | [316658-gokusaishiki-sushi-taisen-proud-tradition-vs-crazy-imitation.json](./316658-gokusaishiki-sushi-taisen-proud-tradition-vs-crazy-imitation.json) |
 | Gokuu Densetsu: Magic Beast Warriors | 43775 | [43775-gokuu-densetsu-magic-beast-warriors.json](./43775-gokuu-densetsu-magic-beast-warriors.json) |
@@ -7416,7 +7410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golden Eagle | 13295 | [13295-golden-eagle.json](./13295-golden-eagle.json) |
 | Golden Egg | 219800 | [219800-golden-egg.json](./219800-golden-egg.json) |
 | Golden Eggs | 103158 | [103158-golden-eggs.json](./103158-golden-eggs.json) |
-| Golden Escape | 429247 | [429247-golden-escape.json](./429247-golden-escape.json) |
 | Golden Fall | 120140 | [120140-golden-fall.json](./120140-golden-fall.json) |
 | Golden Fall 2 | 132600 | [132600-golden-fall-2.json](./132600-golden-fall-2.json) |
 | Golden Farm | 233620 | [233620-golden-farm.json](./233620-golden-farm.json) |
@@ -11114,6 +11107,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grogger | 289122 | [289122-grogger.json](./289122-grogger.json) |
 | Groggers! | 31122 | [31122-groggers.json](./31122-groggers.json) |
 | Grogu Tamagotchi | 230084 | [230084-grogu-tamagotchi.json](./230084-grogu-tamagotchi.json) |
+| Grogu's Snack Time | 434499 | [434499-grogus-snack-time.json](./434499-grogus-snack-time.json) |
 | Grok | 322763 | [322763-grok.json](./322763-grok.json) |
 | Grokai | 307031 | [307031-grokai.json](./307031-grokai.json) |
 | Grokit | 271204 | [271204-grokit.json](./271204-grokit.json) |
@@ -12104,6 +12098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guilty Gear: Strive - Guilty Gear 25th Anniversary: Appreciation Color Pack | 264824 | [264824-guilty-gear-strive-guilty-gear-25th-anniversary-appreciation-color-pack.json](./264824-guilty-gear-strive-guilty-gear-25th-anniversary-appreciation-color-pack.json) |
 | Guilty Gear: Strive - Guilty Gear 25th Anniversary: Special Additional Color Pack | 264825 | [264825-guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack.json](./264825-guilty-gear-strive-guilty-gear-25th-anniversary-special-additional-color-pack.json) |
 | Guilty Gear: Strive - Nintendo Switch Edition | 315335 | [315335-guilty-gear-strive-nintendo-switch-edition.json](./315335-guilty-gear-strive-nintendo-switch-edition.json) |
+| Guilty Gear: Strive - Ragna the Bloodedge | 434483 | [434483-guilty-gear-strive-ragna-the-bloodedge.json](./434483-guilty-gear-strive-ragna-the-bloodedge.json) |
 | Guilty Gear: Strive - Season 3 Character Additional Colors | 264828 | [264828-guilty-gear-strive-season-3-character-additional-colors.json](./264828-guilty-gear-strive-season-3-character-additional-colors.json) |
 | Guilty Gear: Strive - Season 4 Character Additional Colors | 428966 | [428966-guilty-gear-strive-season-4-character-additional-colors.json](./428966-guilty-gear-strive-season-4-character-additional-colors.json) |
 | Guilty Gear: Strive - Season Pass 1 | 254962 | [254962-guilty-gear-strive-season-pass-1.json](./254962-guilty-gear-strive-season-pass-1.json) |
