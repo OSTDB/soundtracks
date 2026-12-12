@@ -150,7 +150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naiad | 180277 | [180277-naiad.json](./180277-naiad.json) |
 | Naica | 433920 | [433920-naica.json](./433920-naica.json) |
 | Naïca | 118959 | [118959-naica.json](./118959-naica.json) |
-| Naija Life: Lagos Simulator | 429190 | [429190-naija-life-lagos-simulator.json](./429190-naija-life-lagos-simulator.json) |
 | Naiko's Room | 277797 | [277797-naikos-room.json](./277797-naikos-room.json) |
 | Nail 'n Scale | 49035 | [49035-nail-n-scale.json](./49035-nail-n-scale.json) |
 | Nail Art For Girls | 90030 | [90030-nail-art-for-girls.json](./90030-nail-art-for-girls.json) |
@@ -4331,7 +4330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NHL 18 | 36847 | [36847-nhl-18.json](./36847-nhl-18.json) |
 | NHL 18: Young Stars Deluxe Edition | 85253 | [85253-nhl-18-young-stars-deluxe-edition.json](./85253-nhl-18-young-stars-deluxe-edition.json) |
 | NHL 18: Young Stars Edition | 85230 | [85230-nhl-18-young-stars-edition.json](./85230-nhl-18-young-stars-edition.json) |
-| NHL 19 Recomp | 429134 | [429134-nhl-19-recomp.json](./429134-nhl-19-recomp.json) |
 | NHL 19: Ultimate Edition | 61636 | [61636-nhl-19-ultimate-edition.json](./61636-nhl-19-ultimate-edition.json) |
 | NHL 20 | 119947 | [119947-nhl-20.json](./119947-nhl-20.json) |
 | NHL 20: Deluxe Edition | 128387 | [128387-nhl-20-deluxe-edition.json](./128387-nhl-20-deluxe-edition.json) |
@@ -5076,7 +5074,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NightClub City | 337235 | [337235-nightclub-city.json](./337235-nightclub-city.json) |
 | Nightclub Emporium | 34788 | [34788-nightclub-emporium.json](./34788-nightclub-emporium.json) |
 | Nightclub Imperium | 10600 | [10600-nightclub-imperium.json](./10600-nightclub-imperium.json) |
-| Nightclub Life | 429222 | [429222-nightclub-life.json](./429222-nightclub-life.json) |
 | Nightclub Manager Simulator | 326391 | [326391-nightclub-manager-simulator.json](./326391-nightclub-manager-simulator.json) |
 | Nightclub Manager: Violet Vibe | 211882 | [211882-nightclub-manager-violet-vibe.json](./211882-nightclub-manager-violet-vibe.json) |
 | Nightclub Royale: Let's Party! | 254608 | [254608-nightclub-royale-lets-party.json](./254608-nightclub-royale-lets-party.json) |
@@ -6270,7 +6267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nip For Speed | 287281 | [287281-nip-for-speed.json](./287281-nip-for-speed.json) |
 | Nip for Speed 2: Searching for Pussy | 342067 | [342067-nip-for-speed-2-searching-for-pussy.json](./342067-nip-for-speed-2-searching-for-pussy.json) |
 | NIPA | 336643 | [336643-nipa.json](./336643-nipa.json) |
-| Nipi | 429177 | [429177-nipi.json](./429177-nipi.json) |
 | Niplheim's Hunter - Branded Azel | 112834 | [112834-niplheims-hunter-branded-azel.json](./112834-niplheims-hunter-branded-azel.json) |
 | Niplheim's Hunter: Branded Azel | 82732 | [82732-niplheims-hunter-branded-azel.json](./82732-niplheims-hunter-branded-azel.json) |
 | Niplob Adventure | 225726 | [225726-niplob-adventure.json](./225726-niplob-adventure.json) |
@@ -7455,7 +7451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NonFullControl | 370988 | [370988-nonfullcontrol.json](./370988-nonfullcontrol.json) |
 | Nongon Alpha | 56305 | [56305-nongon-alpha.json](./56305-nongon-alpha.json) |
 | Nongunz: Doppelganger Edition | 139575 | [139575-nongunz-doppelganger-edition.json](./139575-nongunz-doppelganger-edition.json) |
-| Nonhumans | 429052 | [429052-nonhumans.json](./429052-nonhumans.json) |
 | Nonlinear Door | 273450 | [273450-nonlinear-door.json](./273450-nonlinear-door.json) |
 | Nonno Lorenzo | 216983 | [216983-nonno-lorenzo.json](./216983-nonno-lorenzo.json) |
 | Nonno's Legend | 243834 | [243834-nonnos-legend.json](./243834-nonnos-legend.json) |
@@ -7814,7 +7809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northgate Dispatch | 427635 | [427635-northgate-dispatch.json](./427635-northgate-dispatch.json) |
 | NorthHold | 395269 | [395269-northhold.json](./395269-northhold.json) |
 | Northland Heroes: The Missing Druid | 199705 | [199705-northland-heroes-the-missing-druid.json](./199705-northland-heroes-the-missing-druid.json) |
-| Northmen | 429037 | [429037-northmen.json](./429037-northmen.json) |
 | Northrealm Tribes | 281849 | [281849-northrealm-tribes.json](./281849-northrealm-tribes.json) |
 | NorthStar | 55207 | [55207-northstar.json](./55207-northstar.json) |
 | Northstar Courier | 357367 | [357367-northstar-courier.json](./357367-northstar-courier.json) |
@@ -8203,6 +8197,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nova Force | 60583 | [60583-nova-force.json](./60583-nova-force.json) |
 | Nova Genetics | 160073 | [160073-nova-genetics.json](./160073-nova-genetics.json) |
 | Nova Hearts | 280389 | [280389-nova-hearts.json](./280389-nova-hearts.json) |
+| Nova Horizon | 434659 | [434659-nova-horizon.json](./434659-nova-horizon.json) |
 | Nova Hunter | 385520 | [385520-nova-hunter.json](./385520-nova-hunter.json) |
 | Nova II: New Dawn | 138903 | [138903-nova-ii-new-dawn.json](./138903-nova-ii-new-dawn.json) |
 | Nova III | 139027 | [139027-nova-iii.json](./139027-nova-iii.json) |
