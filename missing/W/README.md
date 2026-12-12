@@ -9490,6 +9490,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Talesworth: Idle MMO Simulator | 212897 | [212897-world-of-talesworth-idle-mmo-simulator.json](./212897-world-of-talesworth-idle-mmo-simulator.json) |
 | World of Tanks - Panther/M10 Pack (VII German Medium Tank) | 398326 | [398326-world-of-tanks-panther-m10-pack-vii-german-medium-tank.json](./398326-world-of-tanks-panther-m10-pack-vii-german-medium-tank.json) |
 | World of Tanks 2.0 | 361878 | [361878-world-of-tanks-2-0.json](./361878-world-of-tanks-2-0.json) |
+| World of Tanks Blitz: 2.0 Update | 434441 | [434441-world-of-tanks-blitz-2-0-update.json](./434441-world-of-tanks-blitz-2-0-update.json) |
 | World of Tanks Blitz: Tier V Tank and Bonuses Pack! | 316237 | [316237-world-of-tanks-blitz-tier-v-tank-and-bonuses-pack.json](./316237-world-of-tanks-blitz-tier-v-tank-and-bonuses-pack.json) |
 | World of Tanks Blitz: Vindicator Pack | 311412 | [311412-world-of-tanks-blitz-vindicator-pack.json](./311412-world-of-tanks-blitz-vindicator-pack.json) |
 | World of Tanks Blitz: Warhammer Skulls Free Pack | 311411 | [311411-world-of-tanks-blitz-warhammer-skulls-free-pack.json](./311411-world-of-tanks-blitz-warhammer-skulls-free-pack.json) |
