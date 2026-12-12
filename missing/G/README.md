@@ -2569,7 +2569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gator Panic | 229458 | [229458-gator-panic.json](./229458-gator-panic.json) |
 | Gator Panic Remix | 229457 | [229457-gator-panic-remix.json](./229457-gator-panic-remix.json) |
 | Gator Parade | 123533 | [123533-gator-parade.json](./123533-gator-parade.json) |
-| Gatos Adventure | 428941 | [428941-gatos-adventure.json](./428941-gatos-adventure.json) |
 | Gatos contra el mundo | 299092 | [299092-gatos-contra-el-mundo.json](./299092-gatos-contra-el-mundo.json) |
 | Gatoslip: Chapter 0 | 264847 | [264847-gatoslip-chapter-0.json](./264847-gatoslip-chapter-0.json) |
 | Gatotag | 403924 | [403924-gatotag.json](./403924-gatotag.json) |
@@ -3561,7 +3560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gensokyo Rolling Force | 105313 | [105313-gensokyo-rolling-force.json](./105313-gensokyo-rolling-force.json) |
 | Gensokyo: Presumption of Guilt - Pansies Before Dawn | 311149 | [311149-gensokyo-presumption-of-guilt-pansies-before-dawn.json](./311149-gensokyo-presumption-of-guilt-pansies-before-dawn.json) |
 | Gensou Gold Rush | 362023 | [362023-gensou-gold-rush.json](./362023-gensou-gold-rush.json) |
-| Gensou Koro-koro | 428898 | [428898-gensou-koro-koro.json](./428898-gensou-koro-koro.json) |
 | Gensou Maden Saiyuuki Retribution: Hi no Ataru Basho De | 37444 | [37444-gensou-maden-saiyuuki-retribution-hi-no-ataru-basho-de.json](./37444-gensou-maden-saiyuuki-retribution-hi-no-ataru-basho-de.json) |
 | Gensou Maden Saiyuuki: Hangyaku no Toshin Taishi | 49606 | [49606-gensou-maden-saiyuuki-hangyaku-no-toshin-taishi.json](./49606-gensou-maden-saiyuuki-hangyaku-no-toshin-taishi.json) |
 | Gensou Maden Saiyuuki: Harukanaru Nishi He | 419396 | [419396-gensou-maden-saiyuuki-harukanaru-nishi-he.json](./419396-gensou-maden-saiyuuki-harukanaru-nishi-he.json) |
@@ -3761,7 +3759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geon Cube | 50636 | [50636-geon-cube.json](./50636-geon-cube.json) |
 | Geon: Emotions | 20376 | [20376-geon-emotions.json](./20376-geon-emotions.json) |
 | Geophobia | 271307 | [271307-geophobia.json](./271307-geophobia.json) |
-| Geoplanetical | 428859 | [428859-geoplanetical.json](./428859-geoplanetical.json) |
 | Geopod XE | 93384 | [93384-geopod-xe.json](./93384-geopod-xe.json) |
 | Geopoesis: Eos | 197782 | [197782-geopoesis-eos.json](./197782-geopoesis-eos.json) |
 | Geopogo Cities | 393468 | [393468-geopogo-cities.json](./393468-geopogo-cities.json) |
@@ -4131,7 +4128,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gex Trilogy | 256406 | [256406-gex-trilogy.json](./256406-gex-trilogy.json) |
 | Gex: Enter the Gecko | 248746 | [248746-gex-enter-the-gecko.json](./248746-gex-enter-the-gecko.json) |
 | Gex: Enter the Gecko | 3506 | [3506-gex-enter-the-gecko.json](./3506-gex-enter-the-gecko.json) |
-| GexCo Level Pack | 428891 | [428891-gexco-level-pack.json](./428891-gexco-level-pack.json) |
 | Geyser Surpriser | 396166 | [396166-geyser-surpriser.json](./396166-geyser-surpriser.json) |
 | Geyserlands | 341724 | [341724-geyserlands.json](./341724-geyserlands.json) |
 | Gezeichnet: Unsere Flucht 1945 | 244928 | [244928-gezeichnet-unsere-flucht-1945.json](./244928-gezeichnet-unsere-flucht-1945.json) |
@@ -10321,7 +10317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Green: The Life Algorithm | 120863 | [120863-green-the-life-algorithm.json](./120863-green-the-life-algorithm.json) |
 | Green's Xmas Collection | 80193 | [80193-greens-xmas-collection.json](./80193-greens-xmas-collection.json) |
 | Greena | 434534 | [434534-greena.json](./434534-greena.json) |
-| Greenbound | 428899 | [428899-greenbound.json](./428899-greenbound.json) |
 | GreenBulb | 340322 | [340322-greenbulb.json](./340322-greenbulb.json) |
 | GreenChess | 87293 | [87293-greenchess.json](./87293-greenchess.json) |
 | GreenColdBody | 294359 | [294359-greencoldbody.json](./294359-greencoldbody.json) |
@@ -10944,6 +10939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimoire of Hecate: Tower of Starlight | 423556 | [423556-grimoire-of-hecate-tower-of-starlight.json](./423556-grimoire-of-hecate-tower-of-starlight.json) |
 | Grimoire of Syvnta | 264745 | [264745-grimoire-of-syvnta.json](./264745-grimoire-of-syvnta.json) |
 | Grimoire Organizer | 282146 | [282146-grimoire-organizer.json](./282146-grimoire-organizer.json) |
+| Grimoire Publishing Co. | 433764 | [433764-grimoire-publishing-co.json](./433764-grimoire-publishing-co.json) |
 | Grimoire: Heralds of the Winged Exemplar | 43487 | [43487-grimoire-heralds-of-the-winged-exemplar.json](./43487-grimoire-heralds-of-the-winged-exemplar.json) |
 | Grimoire: Manastorm - Earth Class | 170331 | [170331-grimoire-manastorm-earth-class.json](./170331-grimoire-manastorm-earth-class.json) |
 | Grimoire: Manastorm - Fire Class | 170329 | [170329-grimoire-manastorm-fire-class.json](./170329-grimoire-manastorm-fire-class.json) |
@@ -12067,7 +12063,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guilty Gear: Strive - Additional Battle Stage: Fairy's Forest Factory | 254564 | [254564-guilty-gear-strive-additional-battle-stage-fairys-forest-factory.json](./254564-guilty-gear-strive-additional-battle-stage-fairys-forest-factory.json) |
 | Guilty Gear: Strive - Additional Battle Stage: Fallen Prayer, Engulfed Lives | 294020 | [294020-guilty-gear-strive-additional-battle-stage-fallen-prayer-engulfed-lives.json](./294020-guilty-gear-strive-additional-battle-stage-fallen-prayer-engulfed-lives.json) |
 | Guilty Gear: Strive - Additional Battle Stage: Lap of the Kami | 254561 | [254561-guilty-gear-strive-additional-battle-stage-lap-of-the-kami.json](./254561-guilty-gear-strive-additional-battle-stage-lap-of-the-kami.json) |
-| Guilty Gear: Strive - Additional Battle Stage: New Dawn, A Future Unfolding | 428970 | [428970-guilty-gear-strive-additional-battle-stage-new-dawn-a-future-unfolding.json](./428970-guilty-gear-strive-additional-battle-stage-new-dawn-a-future-unfolding.json) |
 | Guilty Gear: Strive - Additional Battle Stage: Tír na nÓg | 254566 | [254566-guilty-gear-strive-additional-battle-stage-tir-na-nog.json](./254566-guilty-gear-strive-additional-battle-stage-tir-na-nog.json) |
 | Guilty Gear: Strive - Additional Battle Stage: White House Reborn | 254562 | [254562-guilty-gear-strive-additional-battle-stage-white-house-reborn.json](./254562-guilty-gear-strive-additional-battle-stage-white-house-reborn.json) |
 | Guilty Gear: Strive - Additional Character 1: Goldlewis Dickinson | 160697 | [160697-guilty-gear-strive-additional-character-1-goldlewis-dickinson.json](./160697-guilty-gear-strive-additional-character-1-goldlewis-dickinson.json) |
@@ -12100,7 +12095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guilty Gear: Strive - Nintendo Switch Edition | 315335 | [315335-guilty-gear-strive-nintendo-switch-edition.json](./315335-guilty-gear-strive-nintendo-switch-edition.json) |
 | Guilty Gear: Strive - Ragna the Bloodedge | 434483 | [434483-guilty-gear-strive-ragna-the-bloodedge.json](./434483-guilty-gear-strive-ragna-the-bloodedge.json) |
 | Guilty Gear: Strive - Season 3 Character Additional Colors | 264828 | [264828-guilty-gear-strive-season-3-character-additional-colors.json](./264828-guilty-gear-strive-season-3-character-additional-colors.json) |
-| Guilty Gear: Strive - Season 4 Character Additional Colors | 428966 | [428966-guilty-gear-strive-season-4-character-additional-colors.json](./428966-guilty-gear-strive-season-4-character-additional-colors.json) |
 | Guilty Gear: Strive - Season Pass 1 | 254962 | [254962-guilty-gear-strive-season-pass-1.json](./254962-guilty-gear-strive-season-pass-1.json) |
 | Guilty Gear: Strive - Season Pass 2 | 254967 | [254967-guilty-gear-strive-season-pass-2.json](./254967-guilty-gear-strive-season-pass-2.json) |
 | Guilty Gear: Strive - Season Pass 3 | 264832 | [264832-guilty-gear-strive-season-pass-3.json](./264832-guilty-gear-strive-season-pass-3.json) |
