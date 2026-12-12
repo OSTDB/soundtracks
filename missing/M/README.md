@@ -3459,6 +3459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mandew vs. the Forever Rain | 418153 | [418153-mandew-vs-the-forever-rain.json](./418153-mandew-vs-the-forever-rain.json) |
 | Mandew vs. The Forever Rain+ | 257773 | [257773-mandew-vs-the-forever-rain.json](./257773-mandew-vs-the-forever-rain.json) |
 | Mandinga: A Tale of Banzo | 171099 | [171099-mandinga-a-tale-of-banzo.json](./171099-mandinga-a-tale-of-banzo.json) |
+| Mando Meteorite Quest | 434501 | [434501-mando-meteorite-quest.json](./434501-mando-meteorite-quest.json) |
 | Mandora | 63939 | [63939-mandora.json](./63939-mandora.json) |
 | Mandragora Seeker in the Creep Zone | 329200 | [329200-mandragora-seeker-in-the-creep-zone.json](./329200-mandragora-seeker-in-the-creep-zone.json) |
 | Mandragora: Whispers of the Witch Tree | 191427 | [191427-mandragora-whispers-of-the-witch-tree.json](./191427-mandragora-whispers-of-the-witch-tree.json) |
@@ -20686,6 +20687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Motorm4x: Offroad Extreme | 50767 | [50767-motorm4x-offroad-extreme.json](./50767-motorm4x-offroad-extreme.json) |
 | MotoRodeo | 40787 | [40787-motorodeo.json](./40787-motorodeo.json) |
 | Motorsiege: Warriors of Primetime | 44637 | [44637-motorsiege-warriors-of-primetime.json](./44637-motorsiege-warriors-of-primetime.json) |
+| MotorSim 3 | 434582 | [434582-motorsim-3.json](./434582-motorsim-3.json) |
 | Motorslice | 304745 | [304745-motorslice.json](./304745-motorslice.json) |
 | Motorsport Manager | 19293 | [19293-motorsport-manager.json](./19293-motorsport-manager.json) |
 | Motorsport Manager - GT Series | 53365 | [53365-motorsport-manager-gt-series.json](./53365-motorsport-manager-gt-series.json) |
@@ -22859,6 +22861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mute Crimson | 65691 | [65691-mute-crimson.json](./65691-mute-crimson.json) |
 | Mute Crimson DX | 293595 | [293595-mute-crimson-dx.json](./293595-mute-crimson-dx.json) |
 | Muted | 247899 | [247899-muted.json](./247899-muted.json) |
+| Muted | 434600 | [434600-muted.json](./434600-muted.json) |
 | Muteki Kyoujin Rozario kai | 377611 | [377611-muteki-kyoujin-rozario-kai.json](./377611-muteki-kyoujin-rozario-kai.json) |
 | Muteki-Ou Tri-Zenon | 251309 | [251309-muteki-ou-tri-zenon.json](./251309-muteki-ou-tri-zenon.json) |
 | MuteX+ | 341952 | [341952-mutex.json](./341952-mutex.json) |
