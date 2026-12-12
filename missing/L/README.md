@@ -10904,6 +10904,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lufia: Curse of the Sinistrals | 1181 | [1181-lufia-curse-of-the-sinistrals.json](./1181-lufia-curse-of-the-sinistrals.json) |
 | Lufia: The Legend Returns | 1179 | [1179-lufia-the-legend-returns.json](./1179-lufia-the-legend-returns.json) |
 | Lufia: The Ruins of Lore | 1180 | [1180-lufia-the-ruins-of-lore.json](./1180-lufia-the-ruins-of-lore.json) |
+| Lufona: Lior's Nocturne | 434455 | [434455-lufona-liors-nocturne.json](./434455-lufona-liors-nocturne.json) |
 | Luft Gears | 377060 | [377060-luft-gears.json](./377060-luft-gears.json) |
 | Luft: Onward and Upward | 96307 | [96307-luft-onward-and-upward.json](./96307-luft-onward-and-upward.json) |
 | Luftrauser | 419129 | [419129-luftrauser.json](./419129-luftrauser.json) |
