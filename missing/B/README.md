@@ -387,6 +387,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Back 2 School | 192417 | [192417-back-2-school.json](./192417-back-2-school.json) |
 | Back 3: Spooky | 359535 | [359535-back-3-spooky.json](./359535-back-3-spooky.json) |
 | Back 4 Blood | 116200 | [116200-back-4-blood.json](./116200-back-4-blood.json) |
+| Back 4 Blood 2 | 434481 | [434481-back-4-blood-2.json](./434481-back-4-blood-2.json) |
 | Back 4 Blood: Annual Pass | 293917 | [293917-back-4-blood-annual-pass.json](./293917-back-4-blood-annual-pass.json) |
 | Back 4 Blood: Children of the Worm | 215136 | [215136-back-4-blood-children-of-the-worm.json](./215136-back-4-blood-children-of-the-worm.json) |
 | Back 4 Blood: Day One Steelbook Edition | 252174 | [252174-back-4-blood-day-one-steelbook-edition.json](./252174-back-4-blood-day-one-steelbook-edition.json) |
@@ -7522,6 +7523,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bergfried | 405170 | [405170-bergfried.json](./405170-bergfried.json) |
 | Berghain Trainer | 313778 | [313778-berghain-trainer.json](./313778-berghain-trainer.json) |
 | Berghotel Heist | 365817 | [365817-berghotel-heist.json](./365817-berghotel-heist.json) |
+| Bergtagen | 434461 | [434461-bergtagen.json](./434461-bergtagen.json) |
 | Bergwerk: A Mining Sim | 412235 | [412235-bergwerk-a-mining-sim.json](./412235-bergwerk-a-mining-sim.json) |
 | Bering Tonnage | 406481 | [406481-bering-tonnage.json](./406481-bering-tonnage.json) |
 | Berkeley's Maid: Remake Edition | 298059 | [298059-berkeleys-maid-remake-edition.json](./298059-berkeleys-maid-remake-edition.json) |
@@ -9454,6 +9456,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bioscopia: Where Science Conquers Evil | 70007 | [70007-bioscopia-where-science-conquers-evil.json](./70007-bioscopia-where-science-conquers-evil.json) |
 | BioShock | 214790 | [214790-bioshock.json](./214790-bioshock.json) |
 | BioShock | 214791 | [214791-bioshock.json](./214791-bioshock.json) |
+| BioShock | 434458 | [434458-bioshock.json](./434458-bioshock.json) |
 | Bioshock & Borderlands: The Shooter Collection | 150642 | [150642-bioshock-and-borderlands-the-shooter-collection.json](./150642-bioshock-and-borderlands-the-shooter-collection.json) |
 | BioShock 2 Remastered | 34294 | [34294-bioshock-2-remastered.json](./34294-bioshock-2-remastered.json) |
 | BioShock 2: Kill 'em Kindly | 374311 | [374311-bioshock-2-kill-em-kindly.json](./374311-bioshock-2-kill-em-kindly.json) |
@@ -11245,6 +11248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlazBlue: Central Fiction - Hangame Bunya Set | 388488 | [388488-blazblue-central-fiction-hangame-bunya-set.json](./388488-blazblue-central-fiction-hangame-bunya-set.json) |
 | BlazBlue: Central Fiction - Limited Edition | 212326 | [212326-blazblue-central-fiction-limited-edition.json](./212326-blazblue-central-fiction-limited-edition.json) |
 | BlazBlue: Central Fiction - Special Edition | 109607 | [109607-blazblue-central-fiction-special-edition.json](./109607-blazblue-central-fiction-special-edition.json) |
+| BlazBlue: Central Fiction - Trinity Glassfille | 434482 | [434482-blazblue-central-fiction-trinity-glassfille.json](./434482-blazblue-central-fiction-trinity-glassfille.json) |
 | BlazBlue: Chrono Phantasma | 5643 | [5643-blazblue-chrono-phantasma.json](./5643-blazblue-chrono-phantasma.json) |
 | BlazBlue: Chrono Phantasma - Additional Character Color 1 | 402027 | [402027-blazblue-chrono-phantasma-additional-character-color-1.json](./402027-blazblue-chrono-phantasma-additional-character-color-1.json) |
 | BlazBlue: Chrono Phantasma - Additional Character Color 2 | 402028 | [402028-blazblue-chrono-phantasma-additional-character-color-2.json](./402028-blazblue-chrono-phantasma-additional-character-color-2.json) |
