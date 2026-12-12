@@ -10656,6 +10656,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football League 2026 | 326649 | [326649-football-league-2026.json](./326649-football-league-2026.json) |
 | Football League Cup: Arcade Soccer Simulator | 319316 | [319316-football-league-cup-arcade-soccer-simulator.json](./319316-football-league-cup-arcade-soccer-simulator.json) |
 | Football Legacy | 394539 | [394539-football-legacy.json](./394539-football-legacy.json) |
+| Football Legacy | 434785 | [434785-football-legacy.json](./434785-football-legacy.json) |
 | Football Legacy Manager 25 | 365947 | [365947-football-legacy-manager-25.json](./365947-football-legacy-manager-25.json) |
 | Football Legacy Manager 26 | 365945 | [365945-football-legacy-manager-26.json](./365945-football-legacy-manager-26.json) |
 | Football Legend | 59080 | [59080-football-legend.json](./59080-football-legend.json) |
@@ -15148,6 +15149,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fule | 305537 | [305537-fule.json](./305537-fule.json) |
 | Fulfill the Dream | 338811 | [338811-fulfill-the-dream.json](./338811-fulfill-the-dream.json) |
 | Fulfillment | 126888 | [126888-fulfillment.json](./126888-fulfillment.json) |
+| Fulfillment Center | 434789 | [434789-fulfillment-center.json](./434789-fulfillment-center.json) |
 | Fulfillment Center Simulator | 320935 | [320935-fulfillment-center-simulator.json](./320935-fulfillment-center-simulator.json) |
 | Fulger McQueen Off road | 231951 | [231951-fulger-mcqueen-off-road.json](./231951-fulger-mcqueen-off-road.json) |
 | Full ADHD | 326669 | [326669-full-adhd.json](./326669-full-adhd.json) |
