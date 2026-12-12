@@ -3346,7 +3346,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carnaval Marbles | 360327 | [360327-carnaval-marbles.json](./360327-carnaval-marbles.json) |
 | Carnaval Simulator | 275405 | [275405-carnaval-simulator.json](./275405-carnaval-simulator.json) |
 | Carne Vescens | 336201 | [336201-carne-vescens.json](./336201-carne-vescens.json) |
-| Carnegie | 428730 | [428730-carnegie.json](./428730-carnegie.json) |
 | CarnEvil | 18632 | [18632-carnevil.json](./18632-carnevil.json) |
 | CarneyVale Showtime | 92349 | [92349-carneyvale-showtime.json](./92349-carneyvale-showtime.json) |
 | Carnholt | 401332 | [401332-carnholt.json](./401332-carnholt.json) |
@@ -4309,7 +4308,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castle: The Forbidden Divines | 85695 | [85695-castle-the-forbidden-divines.json](./85695-castle-the-forbidden-divines.json) |
 | Castle's Adventure | 245542 | [245542-castles-adventure.json](./245542-castles-adventure.json) |
 | CastleAbra | 35334 | [35334-castleabra.json](./35334-castleabra.json) |
-| CastleBonk | 428688 | [428688-castlebonk.json](./428688-castlebonk.json) |
 | Castlebound | 335841 | [335841-castlebound.json](./335841-castlebound.json) |
 | CastleBoy | 144370 | [144370-castleboy.json](./144370-castleboy.json) |
 | Castleclysm TD | 200066 | [200066-castleclysm-td.json](./200066-castleclysm-td.json) |
@@ -5553,7 +5551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catty Battle | 129816 | [129816-catty-battle.json](./129816-catty-battle.json) |
 | Catty Cathy | 281982 | [281982-catty-cathy.json](./281982-catty-cathy.json) |
 | Catty Shack | 180862 | [180862-catty-shack.json](./180862-catty-shack.json) |
-| CatVac | 428682 | [428682-catvac.json](./428682-catvac.json) |
 | Catventure | 139580 | [139580-catventure.json](./139580-catventure.json) |
 | Catventure: The Curse of the Dark Tower | 391981 | [391981-catventure-the-curse-of-the-dark-tower.json](./391981-catventure-the-curse-of-the-dark-tower.json) |
 | CatWalk | 231688 | [231688-catwalk.json](./231688-catwalk.json) |
@@ -6131,7 +6128,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cell: Idle Factory Incremental | 248150 | [248150-cell-idle-factory-incremental.json](./248150-cell-idle-factory-incremental.json) |
 | Cellar | 188520 | [188520-cellar.json](./188520-cellar.json) |
 | Cellar Cleanup Simulator | 420756 | [420756-cellar-cleanup-simulator.json](./420756-cellar-cleanup-simulator.json) |
-| Cellar Creek | 428687 | [428687-cellar-creek.json](./428687-cellar-creek.json) |
 | Cellar Keeper | 411220 | [411220-cellar-keeper.json](./411220-cellar-keeper.json) |
 | Cellar: Rags and Knife | 171025 | [171025-cellar-rags-and-knife.json](./171025-cellar-rags-and-knife.json) |
 | Cellbit Simulator | 142723 | [142723-cellbit-simulator.json](./142723-cellbit-simulator.json) |
@@ -9559,7 +9555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma Ways | 72022 | [72022-chroma-ways.json](./72022-chroma-ways.json) |
 | Chroma Zero | 319356 | [319356-chroma-zero.json](./319356-chroma-zero.json) |
 | Chroma: Bloom and Blight | 128916 | [128916-chroma-bloom-and-blight.json](./128916-chroma-bloom-and-blight.json) |
-| Chroma: Tidy Up The Paint Store! | 428723 | [428723-chroma-tidy-up-the-paint-store.json](./428723-chroma-tidy-up-the-paint-store.json) |
 | Chroma+Elektron | 199564 | [199564-chroma-elektron.json](./199564-chroma-elektron.json) |
 | ChromaBeat | 171712 | [171712-chromabeat.json](./171712-chromabeat.json) |
 | Chromacell | 290540 | [290540-chromacell.json](./290540-chromacell.json) |
@@ -12478,7 +12473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Club Defenders | 361869 | [361869-club-defenders.json](./361869-club-defenders.json) |
 | Club Del Fierro | 365282 | [365282-club-del-fierro.json](./365282-club-del-fierro.json) |
 | Club Drive | 40804 | [40804-club-drive.json](./40804-club-drive.json) |
-| Club Ed | 428709 | [428709-club-ed.json](./428709-club-ed.json) |
 | Club Feral | 266398 | [266398-club-feral.json](./266398-club-feral.json) |
 | Club Football: The Manager | 14620 | [14620-club-football-the-manager.json](./14620-club-football-the-manager.json) |
 | Club Girl | 405272 | [405272-club-girl.json](./405272-club-girl.json) |
@@ -13776,7 +13770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colony Flow! | 418244 | [418244-colony-flow.json](./418244-colony-flow.json) |
 | Colony Odyssey | 66294 | [66294-colony-odyssey.json](./66294-colony-odyssey.json) |
 | Colony on Mars | 81916 | [81916-colony-on-mars.json](./81916-colony-on-mars.json) |
-| Colony on the Run | 428775 | [428775-colony-on-the-run.json](./428775-colony-on-the-run.json) |
 | Colony Ship: A Post-Earth Role Playing Game | 129128 | [129128-colony-ship-a-post-earth-role-playing-game.json](./129128-colony-ship-a-post-earth-role-playing-game.json) |
 | Colony Siege | 127192 | [127192-colony-siege.json](./127192-colony-siege.json) |
 | Colony Simulator | 187196 | [187196-colony-simulator.json](./187196-colony-simulator.json) |
@@ -19199,7 +19192,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Chain: Elpis no Kusari | 392427 | [392427-crazy-chain-elpis-no-kusari.json](./392427-crazy-chain-elpis-no-kusari.json) |
 | Crazy Chase | 49157 | [49157-crazy-chase.json](./49157-crazy-chase.json) |
 | Crazy Cheebo: Puzzle Party | 85552 | [85552-crazy-cheebo-puzzle-party.json](./85552-crazy-cheebo-puzzle-party.json) |
-| Crazy Chess | 428696 | [428696-crazy-chess.json](./428696-crazy-chess.json) |
 | Crazy Chewy | 305436 | [305436-crazy-chewy.json](./305436-crazy-chewy.json) |
 | Crazy Chewy | 47267 | [47267-crazy-chewy.json](./47267-crazy-chewy.json) |
 | Crazy Chicken | 35995 | [35995-crazy-chicken.json](./35995-crazy-chicken.json) |
@@ -20330,7 +20322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Critter Catch | 59542 | [59542-critter-catch.json](./59542-critter-catch.json) |
 | Critter Clicker | 169845 | [169845-critter-clicker.json](./169845-critter-clicker.json) |
 | Critter Combat | 241351 | [241351-critter-combat.json](./241351-critter-combat.json) |
-| Critter Cosmos | 428684 | [428684-critter-cosmos.json](./428684-critter-cosmos.json) |
 | Critter Cove | 136987 | [136987-critter-cove.json](./136987-critter-cove.json) |
 | Critter Crops | 193308 | [193308-critter-crops.json](./193308-critter-crops.json) |
 | Critter Crosser | 286620 | [286620-critter-crosser.json](./286620-critter-crosser.json) |
@@ -20485,7 +20476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cropped | 201465 | [201465-cropped.json](./201465-cropped.json) |
 | Cropple | 243963 | [243963-cropple.json](./243963-cropple.json) |
 | Croppy Boy | 157110 | [157110-croppy-boy.json](./157110-croppy-boy.json) |
-| Crops & Coops | 428623 | [428623-crops-and-coops.json](./428623-crops-and-coops.json) |
 | Crops and Conveyors | 189126 | [189126-crops-and-conveyors.json](./189126-crops-and-conveyors.json) |
 | Crops! | 292960 | [292960-crops.json](./292960-crops.json) |
 | Cropshots | 185009 | [185009-cropshots.json](./185009-cropshots.json) |
@@ -20834,7 +20824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crossy | 426993 | [426993-crossy.json](./426993-crossy.json) |
 | Crossy Animals Road | 219935 | [219935-crossy-animals-road.json](./219935-crossy-animals-road.json) |
 | Crossy Bridge | 168569 | [168569-crossy-bridge.json](./168569-crossy-bridge.json) |
-| Crossy Cat | 428693 | [428693-crossy-cat.json](./428693-crossy-cat.json) |
 | Crossy Crash | 98779 | [98779-crossy-crash.json](./98779-crossy-crash.json) |
 | Crossy Creeper | 203206 | [203206-crossy-creeper.json](./203206-crossy-creeper.json) |
 | Crossy Road | 10635 | [10635-crossy-road.json](./10635-crossy-road.json) |
@@ -23314,7 +23303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cutout World | 339356 | [339356-cutout-world.json](./339356-cutout-world.json) |
 | Cutouts! | 93454 | [93454-cutouts.json](./93454-cutouts.json) |
 | Cutset | 424902 | [424902-cutset.json](./424902-cutset.json) |
-| Cutteridge Estate | 428635 | [428635-cutteridge-estate.json](./428635-cutteridge-estate.json) |
 | Cutthroat | 80929 | [80929-cutthroat.json](./80929-cutthroat.json) |
 | Cutthroat Cove | 166901 | [166901-cutthroat-cove.json](./166901-cutthroat-cove.json) |
 | Cutthroat Gunboat | 51419 | [51419-cutthroat-gunboat.json](./51419-cutthroat-gunboat.json) |
