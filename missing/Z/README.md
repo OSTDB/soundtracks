@@ -226,7 +226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Zankor Table | 158491 | [158491-zaccaria-pinball-zankor-table.json](./158491-zaccaria-pinball-zankor-table.json) |
 | Zaccaria Pinball: Zombie Invasion | 208455 | [208455-zaccaria-pinball-zombie-invasion.json](./208455-zaccaria-pinball-zombie-invasion.json) |
 | Zaccaria Pinball: Zombie Invasion Mode | 404563 | [404563-zaccaria-pinball-zombie-invasion-mode.json](./404563-zaccaria-pinball-zombie-invasion-mode.json) |
-| Zach Cregger's Resident Evil: The Videogame | 428611 | [428611-zach-creggers-resident-evil-the-videogame.json](./428611-zach-creggers-resident-evil-the-videogame.json) |
 | Zach-Like | 119788 | [119788-zach-like.json](./119788-zach-like.json) |
 | ZaciSa: Defense of the Crayon Dimensions! | 84971 | [84971-zacisa-defense-of-the-crayon-dimensions.json](./84971-zacisa-defense-of-the-crayon-dimensions.json) |
 | ZaciSa's Last Stand | 84957 | [84957-zacisas-last-stand.json](./84957-zacisas-last-stand.json) |
@@ -2508,7 +2507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zone 40 | 246225 | [246225-zone-40.json](./246225-zone-40.json) |
 | Zone 400 | 255338 | [255338-zone-400.json](./255338-zone-400.json) |
 | Zone 404 | 388763 | [388763-zone-404.json](./388763-zone-404.json) |
-| Zone 47 | 428632 | [428632-zone-47.json](./428632-zone-47.json) |
 | Zone 5 | 413396 | [413396-zone-5.json](./413396-zone-5.json) |
 | Zone 6 | 288442 | [288442-zone-6.json](./288442-zone-6.json) |
 | Zone 60 | 246228 | [246228-zone-60.json](./246228-zone-60.json) |
