@@ -1222,7 +1222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Economic Miracle | 361486 | [361486-economic-miracle.json](./361486-economic-miracle.json) |
 | Economic War | 202701 | [202701-economic-war.json](./202701-economic-war.json) |
 | Economica | 131218 | [131218-economica.json](./131218-economica.json) |
-| Economics Rulez | 428703 | [428703-economics-rulez.json](./428703-economics-rulez.json) |
 | Economy Bros | 423176 | [423176-economy-bros.json](./423176-economy-bros.json) |
 | Economy Bundle | 193740 | [193740-economy-bundle.json](./193740-economy-bundle.json) |
 | Ecoplanet | 217224 | [217224-ecoplanet.json](./217224-ecoplanet.json) |
@@ -1278,7 +1277,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ed, Edd n Eddy: Jawbreakers! | 2816 | [2816-ed-edd-n-eddy-jawbreakers.json](./2816-ed-edd-n-eddy-jawbreakers.json) |
 | Ed, Edd n Eddy: Kart Attack! | 433563 | [433563-ed-edd-n-eddy-kart-attack.json](./433563-ed-edd-n-eddy-kart-attack.json) |
 | Ed, Edd n Eddy: Lunchroom Rumble | 203096 | [203096-ed-edd-n-eddy-lunchroom-rumble.json](./203096-ed-edd-n-eddy-lunchroom-rumble.json) |
-| Ed, Edd n Eddy: Pursuit of Jawbreakers | 428710 | [428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json](./428710-ed-edd-n-eddy-pursuit-of-jawbreakers.json) |
 | Ed, Edd n Eddy: Scam of the Century | 2817 | [2817-ed-edd-n-eddy-scam-of-the-century.json](./2817-ed-edd-n-eddy-scam-of-the-century.json) |
 | Ed, Edd n Eddy: Sewer Rat Balloon Bash | 433439 | [433439-ed-edd-n-eddy-sewer-rat-balloon-bash.json](./433439-ed-edd-n-eddy-sewer-rat-balloon-bash.json) |
 | Ed, Edd n Eddy: Spin Stadium | 142288 | [142288-ed-edd-n-eddy-spin-stadium.json](./142288-ed-edd-n-eddy-spin-stadium.json) |
