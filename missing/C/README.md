@@ -5315,6 +5315,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catmorphosis | 395252 | [395252-catmorphosis.json](./395252-catmorphosis.json) |
 | CatMxn: Chapter 1 | 196788 | [196788-catmxn-chapter-1.json](./196788-catmxn-chapter-1.json) |
 | CatNab | 188986 | [188986-catnab.json](./188986-catnab.json) |
+| Catnapped! | 434462 | [434462-catnapped.json](./434462-catnapped.json) |
 | Catnight | 188582 | [188582-catnight.json](./188582-catnight.json) |
 | Catnigma | 376755 | [376755-catnigma.json](./376755-catnigma.json) |
 | Catnip | 184791 | [184791-catnip.json](./184791-catnip.json) |
@@ -13086,6 +13087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Codename Medusa | 395792 | [395792-codename-medusa.json](./395792-codename-medusa.json) |
 | Codename Nemesis | 113646 | [113646-codename-nemesis.json](./113646-codename-nemesis.json) |
 | Codename Prodigy | 156020 | [156020-codename-prodigy.json](./156020-codename-prodigy.json) |
+| Codename Rain | 434466 | [434466-codename-rain.json](./434466-codename-rain.json) |
 | Codename: Apocalypse | 206406 | [206406-codename-apocalypse.json](./206406-codename-apocalypse.json) |
 | Codename: Bakery Girl | 113467 | [113467-codename-bakery-girl.json](./113467-codename-bakery-girl.json) |
 | Codename: Black Crow | 372226 | [372226-codename-black-crow.json](./372226-codename-black-crow.json) |
@@ -14683,6 +14685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Combohead | 167368 | [167368-combohead.json](./167368-combohead.json) |
 | Comboio Espacial | 247354 | [247354-comboio-espacial.json](./247354-comboio-espacial.json) |
 | Combolite | 338675 | [338675-combolite.json](./338675-combolite.json) |
+| Comboneko | 434493 | [434493-comboneko.json](./434493-comboneko.json) |
 | Combos | 37290 | [37290-combos.json](./37290-combos.json) |
 | Combotronica | 373093 | [373093-combotronica.json](./373093-combotronica.json) |
 | Combots | 78794 | [78794-combots.json](./78794-combots.json) |
