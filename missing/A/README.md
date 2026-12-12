@@ -5221,6 +5221,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Dark: Tower 47 | 420383 | [420383-after-dark-tower-47.json](./420383-after-dark-tower-47.json) |
 | After Dark: Under the Moonlight | 302631 | [302631-after-dark-under-the-moonlight.json](./302631-after-dark-under-the-moonlight.json) |
 | After Death | 322236 | [322236-after-death.json](./322236-after-death.json) |
+| After Death | 434568 | [434568-after-death.json](./434568-after-death.json) |
 | After Doom | 300354 | [300354-after-doom.json](./300354-after-doom.json) |
 | After Dreams | 100452 | [100452-after-dreams.json](./100452-after-dreams.json) |
 | After Easter Escape | 315749 | [315749-after-easter-escape.json](./315749-after-easter-escape.json) |
@@ -9359,6 +9360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alstroemeria | 274528 | [274528-alstroemeria.json](./274528-alstroemeria.json) |
 | Alt Oxygen | 166329 | [166329-alt-oxygen.json](./166329-alt-oxygen.json) |
 | Alt Tarot | 178477 | [178477-alt-tarot.json](./178477-alt-tarot.json) |
+| Alt Video | 434601 | [434601-alt-video.json](./434601-alt-video.json) |
 | Alt-G: A Lateral Thinking Game | 78168 | [78168-alt-g-a-lateral-thinking-game.json](./78168-alt-g-a-lateral-thinking-game.json) |
 | alt:V | 171970 | [171970-alt-v.json](./171970-alt-v.json) |
 | Alt254 | 135287 | [135287-alt254.json](./135287-alt254.json) |
@@ -9493,6 +9495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alto's Adventure: The Spirit of the Mountain | 194329 | [194329-altos-adventure-the-spirit-of-the-mountain.json](./194329-altos-adventure-the-spirit-of-the-mountain.json) |
 | Alto's Odyssey: The Lost City | 158997 | [158997-altos-odyssey-the-lost-city.json](./158997-altos-odyssey-the-lost-city.json) |
 | Altorius | 121859 | [121859-altorius.json](./121859-altorius.json) |
+| Altraverse | 434596 | [434596-altraverse.json](./434596-altraverse.json) |
 | Altruism | 147451 | [147451-altruism.json](./147451-altruism.json) |
 | Altruistic | 349453 | [349453-altruistic.json](./349453-altruistic.json) |
 | AltShift | 421054 | [421054-altshift.json](./421054-altshift.json) |
