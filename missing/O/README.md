@@ -140,7 +140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oath of peak | 231920 | [231920-oath-of-peak.json](./231920-oath-of-peak.json) |
 | Oath of Stigmata | 417034 | [417034-oath-of-stigmata.json](./417034-oath-of-stigmata.json) |
 | Oath of the Necromancer | 328330 | [328330-oath-of-the-necromancer.json](./328330-oath-of-the-necromancer.json) |
-| Oath Rift Online | 428637 | [428637-oath-rift-online.json](./428637-oath-rift-online.json) |
 | Oath: There is a You That Remains | 375414 | [375414-oath-there-is-a-you-that-remains.json](./375414-oath-there-is-a-you-that-remains.json) |
 | Oathborn: The Chronicle of Ruin | 25320 | [25320-oathborn-the-chronicle-of-ruin.json](./25320-oathborn-the-chronicle-of-ruin.json) |
 | Oathborne | 290572 | [290572-oathborne.json](./290572-oathborne.json) |
@@ -406,7 +405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ocarina of Time: Chaos Edition | 294568 | [294568-ocarina-of-time-chaos-edition.json](./294568-ocarina-of-time-chaos-edition.json) |
 | Ocarina of Time: Master Quest Redux | 172480 | [172480-ocarina-of-time-master-quest-redux.json](./172480-ocarina-of-time-master-quest-redux.json) |
 | Ocarina of Time: Spaceworld '97 Experience | 182313 | [182313-ocarina-of-time-spaceworld-97-experience.json](./182313-ocarina-of-time-spaceworld-97-experience.json) |
-| Ocarina Recomp | 428656 | [428656-ocarina-recomp.json](./428656-ocarina-recomp.json) |
 | Ocaso | 278612 | [278612-ocaso.json](./278612-ocaso.json) |
 | Occhio | 31740 | [31740-occhio.json](./31740-occhio.json) |
 | Occidental Heroes | 388012 | [388012-occidental-heroes.json](./388012-occidental-heroes.json) |
@@ -600,7 +598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Octagon Squad | 30211 | [30211-octagon-squad.json](./30211-octagon-squad.json) |
 | OctagonEdges | 59485 | [59485-octagonedges.json](./59485-octagonedges.json) |
 | Octagonis | 177856 | [177856-octagonis.json](./177856-octagonis.json) |
-| Octalide | 428781 | [428781-octalide.json](./428781-octalide.json) |
 | Octamari Rescue | 32844 | [32844-octamari-rescue.json](./32844-octamari-rescue.json) |
 | Octameta | 287804 | [287804-octameta.json](./287804-octameta.json) |
 | Octane Remix | 134307 | [134307-octane-remix.json](./134307-octane-remix.json) |
@@ -963,7 +960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of Sense and Soul | 234243 | [234243-of-sense-and-soul.json](./234243-of-sense-and-soul.json) |
 | Of Ships & Scoundrels | 110279 | [110279-of-ships-and-scoundrels.json](./110279-of-ships-and-scoundrels.json) |
 | Of Slimes and Sandwiches | 299315 | [299315-of-slimes-and-sandwiches.json](./299315-of-slimes-and-sandwiches.json) |
-| Of Tales and Deeds | 428746 | [428746-of-tales-and-deeds.json](./428746-of-tales-and-deeds.json) |
 | Of Tanks and Demons III | 138909 | [138909-of-tanks-and-demons-iii.json](./138909-of-tanks-and-demons-iii.json) |
 | Of the Devil | 234801 | [234801-of-the-devil.json](./234801-of-the-devil.json) |
 | Of the Devil: Episode 0 | 383570 | [383570-of-the-devil-episode-0.json](./383570-of-the-devil-episode-0.json) |
@@ -3696,7 +3692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oops, All Tanks! | 417987 | [417987-oops-all-tanks.json](./417987-oops-all-tanks.json) |
 | Oops, I said Yes?! | 239870 | [239870-oops-i-said-yes.json](./239870-oops-i-said-yes.json) |
 | Oops, No Floor! | 421179 | [421179-oops-no-floor.json](./421179-oops-no-floor.json) |
-| Oops! All Fortresses | 428756 | [428756-oops-all-fortresses.json](./428756-oops-all-fortresses.json) |
 | Oops! All Greyboxes! | 262548 | [262548-oops-all-greyboxes.json](./262548-oops-all-greyboxes.json) |
 | Oops! All Gyarus! | 294991 | [294991-oops-all-gyarus.json](./294991-oops-all-gyarus.json) |
 | Oops! All Keys | 214868 | [214868-oops-all-keys.json](./214868-oops-all-keys.json) |
@@ -4330,7 +4325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit 2D | 415446 | [415446-orbit-2d.json](./415446-orbit-2d.json) |
 | Orbit Angler | 297586 | [297586-orbit-angler.json](./297586-orbit-angler.json) |
 | Orbit Blade | 420004 | [420004-orbit-blade.json](./420004-orbit-blade.json) |
-| Orbit Dash | 428667 | [428667-orbit-dash.json](./428667-orbit-dash.json) |
 | Orbit Defender | 74195 | [74195-orbit-defender.json](./74195-orbit-defender.json) |
 | Orbit Drop | 120339 | [120339-orbit-drop.json](./120339-orbit-drop.json) |
 | Orbit Economica | 337343 | [337343-orbit-economica.json](./337343-orbit-economica.json) |
@@ -5371,7 +5365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ottopunk | 181858 | [181858-ottopunk.json](./181858-ottopunk.json) |
 | Ottopunks: Gangs of Bosphorus | 250943 | [250943-ottopunks-gangs-of-bosphorus.json](./250943-ottopunks-gangs-of-bosphorus.json) |
 | OTurret | 273434 | [273434-oturret.json](./273434-oturret.json) |
-| Otwocki Łomot | 428678 | [428678-otwocki-omot.json](./428678-otwocki-omot.json) |
 | Ou | 151666 | [151666-ou.json](./151666-ou.json) |
 | Ou Dorobou Jing: Angel Version | 228630 | [228630-ou-dorobou-jing-angel-version.json](./228630-ou-dorobou-jing-angel-version.json) |
 | Ou Dorobou Jing: Devil Version | 146341 | [146341-ou-dorobou-jing-devil-version.json](./146341-ou-dorobou-jing-devil-version.json) |
