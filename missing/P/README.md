@@ -3688,6 +3688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paug | 153874 | [153874-paug.json](./153874-paug.json) |
 | Paul | 387499 | [387499-paul.json](./387499-paul.json) |
 | Paul & Tita | 183733 | [183733-paul-and-tita.json](./183733-paul-and-tita.json) |
+| Paul Blart: Mall Cop | 434608 | [434608-paul-blart-mall-cop.json](./434608-paul-blart-mall-cop.json) |
 | Paul Blart: Mall Cop - Mall Maze | 280707 | [280707-paul-blart-mall-cop-mall-maze.json](./280707-paul-blart-mall-cop-mall-maze.json) |
 | Paul Maximus Fuel Tycoon | 354716 | [354716-paul-maximus-fuel-tycoon.json](./354716-paul-maximus-fuel-tycoon.json) |
 | Paul McCartney's Give My Regards to Broad Street | 25994 | [25994-paul-mccartneys-give-my-regards-to-broad-street.json](./25994-paul-mccartneys-give-my-regards-to-broad-street.json) |
@@ -4733,6 +4734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penguins vs. Bugs | 122402 | [122402-penguins-vs-bugs.json](./122402-penguins-vs-bugs.json) |
 | Penguins! | 147344 | [147344-penguins.json](./147344-penguins.json) |
 | Penguins' Journey | 71568 | [71568-penguins-journey.json](./71568-penguins-journey.json) |
+| Penguinstead | 434575 | [434575-penguinstead.json](./434575-penguinstead.json) |
 | Penguinz | 377863 | [377863-penguinz.json](./377863-penguinz.json) |
 | PenguPult | 401036 | [401036-pengupult.json](./401036-pengupult.json) |
 | Penguru | 264648 | [264648-penguru.json](./264648-penguru.json) |
@@ -13402,6 +13404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poker Hands Bullshit | 388639 | [388639-poker-hands-bullshit.json](./388639-poker-hands-bullshit.json) |
 | Poker HD | 88440 | [88440-poker-hd.json](./88440-poker-hd.json) |
 | Poker Heat | 77434 | [77434-poker-heat.json](./77434-poker-heat.json) |
+| Poker Kaleido | 434438 | [434438-poker-kaleido.json](./434438-poker-kaleido.json) |
 | Poker King | 426531 | [426531-poker-king.json](./426531-poker-king.json) |
 | Poker Kingdom | 232360 | [232360-poker-kingdom.json](./232360-poker-kingdom.json) |
 | Poker Knight | 175443 | [175443-poker-knight.json](./175443-poker-knight.json) |
