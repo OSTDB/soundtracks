@@ -15302,6 +15302,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Full Throttle Racing | 42594 | [42594-full-throttle-racing.json](./42594-full-throttle-racing.json) |
 | Full Throttle Remastered | 26179 | [26179-full-throttle-remastered.json](./26179-full-throttle-remastered.json) |
 | Full Throttle: All-American Racing | 159174 | [159174-full-throttle-all-american-racing.json](./159174-full-throttle-all-american-racing.json) |
+| Full Throttle: All-American Racing | 434469 | [434469-full-throttle-all-american-racing.json](./434469-full-throttle-all-american-racing.json) |
 | Full Throttle: Hell on Wheels | 72722 | [72722-full-throttle-hell-on-wheels.json](./72722-full-throttle-hell-on-wheels.json) |
 | Full Throttle: Payback | 92659 | [92659-full-throttle-payback.json](./92659-full-throttle-payback.json) |
 | Full Tilt Poker | 33940 | [33940-full-tilt-poker.json](./33940-full-tilt-poker.json) |
@@ -15944,6 +15945,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fursona Festival | 247724 | [247724-fursona-festival.json](./247724-fursona-festival.json) |
 | Fürst Marigor und die Tobis | 142302 | [142302-furst-marigor-und-die-tobis.json](./142302-furst-marigor-und-die-tobis.json) |
 | FurstDate: A Furry Dating Simulator | 368127 | [368127-furstdate-a-furry-dating-simulator.json](./368127-furstdate-a-furry-dating-simulator.json) |
+| Fursuit Maker | 434456 | [434456-fursuit-maker.json](./434456-fursuit-maker.json) |
 | Further | 291743 | [291743-further.json](./291743-further.json) |
 | Further Adventures of Hannibal the Cat | 56045 | [56045-further-adventures-of-hannibal-the-cat.json](./56045-further-adventures-of-hannibal-the-cat.json) |
 | Further and Rarer | 406917 | [406917-further-and-rarer.json](./406917-further-and-rarer.json) |
