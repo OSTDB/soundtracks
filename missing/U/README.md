@@ -373,7 +373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ukraine Total Defense | 288545 | [288545-ukraine-total-defense.json](./288545-ukraine-total-defense.json) |
 | Ukraine War 2022 | 287734 | [287734-ukraine-war-2022.json](./287734-ukraine-war-2022.json) |
 | Ukraine War Stories | 209227 | [209227-ukraine-war-stories.json](./209227-ukraine-war-stories.json) |
-| Ukrainian Ba3opack | 429042 | [429042-ukrainian-ba3opack.json](./429042-ukrainian-ba3opack.json) |
 | Ukrainian ball in search of gas | 91409 | [91409-ukrainian-ball-in-search-of-gas.json](./91409-ukrainian-ball-in-search-of-gas.json) |
 | Ukrainian Farmy | 198267 | [198267-ukrainian-farmy.json](./198267-ukrainian-farmy.json) |
 | Ukrainian Fight Drone Simulator | 306326 | [306326-ukrainian-fight-drone-simulator.json](./306326-ukrainian-fight-drone-simulator.json) |
@@ -464,8 +463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima V: Warriors of Destiny | 428465 | [428465-ultima-v-warriors-of-destiny.json](./428465-ultima-v-warriors-of-destiny.json) |
 | Ultima V: Warriors of Destiny | 428466 | [428466-ultima-v-warriors-of-destiny.json](./428466-ultima-v-warriors-of-destiny.json) |
 | Ultima VI: The False Prophet | 12230 | [12230-ultima-vi-the-false-prophet.json](./12230-ultima-vi-the-false-prophet.json) |
-| Ultima VI: The False Prophet | 428725 | [428725-ultima-vi-the-false-prophet.json](./428725-ultima-vi-the-false-prophet.json) |
-| Ultima VI: The False Prophet | 428728 | [428728-ultima-vi-the-false-prophet.json](./428728-ultima-vi-the-false-prophet.json) |
 | Ultima VII: Part Two - Serpent Isle | 9574 | [9574-ultima-vii-part-two-serpent-isle.json](./9574-ultima-vii-part-two-serpent-isle.json) |
 | Ultima VII: Part Two - Serpent Isle: The Silver Seed | 80383 | [80383-ultima-vii-part-two-serpent-isle-the-silver-seed.json](./80383-ultima-vii-part-two-serpent-isle-the-silver-seed.json) |
 | Ultima VII: The Black Gate | 6165 | [6165-ultima-vii-the-black-gate.json](./6165-ultima-vii-the-black-gate.json) |
@@ -483,7 +480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima: Runes of Virtue II | 213767 | [213767-ultima-runes-of-virtue-ii.json](./213767-ultima-runes-of-virtue-ii.json) |
 | Ultima: Runes of Virtue II | 38414 | [38414-ultima-runes-of-virtue-ii.json](./38414-ultima-runes-of-virtue-ii.json) |
 | Ultima: The Black Gate | 42437 | [42437-ultima-the-black-gate.json](./42437-ultima-the-black-gate.json) |
-| Ultima: The False Prophet | 428724 | [428724-ultima-the-false-prophet.json](./428724-ultima-the-false-prophet.json) |
 | Ultima: The Savage Empire | 186734 | [186734-ultima-the-savage-empire.json](./186734-ultima-the-savage-empire.json) |
 | Ultima: Warriors of Destiny | 48096 | [48096-ultima-warriors-of-destiny.json](./48096-ultima-warriors-of-destiny.json) |
 | Ultima: Worlds of Adventure 2 - Martian Dreams | 14443 | [14443-ultima-worlds-of-adventure-2-martian-dreams.json](./14443-ultima-worlds-of-adventure-2-martian-dreams.json) |
@@ -1232,6 +1228,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umbra | 319619 | [319619-umbra.json](./319619-umbra.json) |
 | Umbra | 380750 | [380750-umbra.json](./380750-umbra.json) |
 | Umbra | 95415 | [95415-umbra.json](./95415-umbra.json) |
+| Umbra Ark | 433678 | [433678-umbra-ark.json](./433678-umbra-ark.json) |
 | Umbra Fields | 272571 | [272571-umbra-fields.json](./272571-umbra-fields.json) |
 | Umbra Flora | 386886 | [386886-umbra-flora.json](./386886-umbra-flora.json) |
 | Umbra Galaxy | 190385 | [190385-umbra-galaxy.json](./190385-umbra-galaxy.json) |
@@ -1387,7 +1384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UMS: The Universal Military Simulator | 37154 | [37154-ums-the-universal-military-simulator.json](./37154-ums-the-universal-military-simulator.json) |
 | UMS: The Universal Military Simulator - The American Civil War | 72459 | [72459-ums-the-universal-military-simulator-the-american-civil-war.json](./72459-ums-the-universal-military-simulator-the-american-civil-war.json) |
 | UMS: The Universal Military Simulator - Vietnam | 72460 | [72460-ums-the-universal-military-simulator-vietnam.json](./72460-ums-the-universal-military-simulator-vietnam.json) |
-| Umurangi Generation PS5+PSVR2 Bundle | 429204 | [429204-umurangi-generation-ps5-psvr2-bundle.json](./429204-umurangi-generation-ps5-psvr2-bundle.json) |
 | Umurangi Generation VR | 279410 | [279410-umurangi-generation-vr.json](./279410-umurangi-generation-vr.json) |
 | Umurangi Generation: Macro | 139015 | [139015-umurangi-generation-macro.json](./139015-umurangi-generation-macro.json) |
 | Umurangi Generation: Special Edition | 151766 | [151766-umurangi-generation-special-edition.json](./151766-umurangi-generation-special-edition.json) |
@@ -1864,7 +1860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Stranger Stars | 116018 | [116018-under-stranger-stars.json](./116018-under-stranger-stars.json) |
 | Under Supernova | 251875 | [251875-under-supernova.json](./251875-under-supernova.json) |
 | Under That Rain | 29309 | [29309-under-that-rain.json](./29309-under-that-rain.json) |
-| Under The | 429143 | [429143-under-the.json](./429143-under-the.json) |
 | Under the bed | 179728 | [179728-under-the-bed.json](./179728-under-the-bed.json) |
 | Under the bed | 260471 | [260471-under-the-bed.json](./260471-under-the-bed.json) |
 | Under the Black Moon | 221651 | [221651-under-the-black-moon.json](./221651-under-the-black-moon.json) |
@@ -3395,7 +3390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Space Game | 153441 | [153441-untitled-space-game.json](./153441-untitled-space-game.json) |
 | Untitled Star Fox Minihack 2 | 259342 | [259342-untitled-star-fox-minihack-2.json](./259342-untitled-star-fox-minihack-2.json) |
 | Untitled Survival Game | 193193 | [193193-untitled-survival-game.json](./193193-untitled-survival-game.json) |
-| Untitled The Legend of Heroes: Trails Beyond the Horizon Sequel | 429179 | [429179-untitled-the-legend-of-heroes-trails-beyond-the-horizon-sequel.json](./429179-untitled-the-legend-of-heroes-trails-beyond-the-horizon-sequel.json) |
 | Untitled Tomb Runner | 361743 | [361743-untitled-tomb-runner.json](./361743-untitled-tomb-runner.json) |
 | Untitled Video Game | 163243 | [163243-untitled-video-game.json](./163243-untitled-video-game.json) |
 | Untitled Vlambeer Game | 131396 | [131396-untitled-vlambeer-game.json](./131396-untitled-vlambeer-game.json) |
