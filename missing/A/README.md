@@ -1999,7 +1999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A.M.C.: Astro Marine Corps | 11881 | [11881-a-m-c-astro-marine-corps.json](./11881-a-m-c-astro-marine-corps.json) |
 | A.N.N. | 306778 | [306778-a-n-n.json](./306778-a-n-n.json) |
 | A.N.O.N.Y.M.U.S. | 279027 | [279027-a-n-o-n-y-m-u-s.json](./279027-a-n-o-n-y-m-u-s.json) |
-| A.N.S.I.A. | 428624 | [428624-a-n-s-i-a.json](./428624-a-n-s-i-a.json) |
 | A.P.B. | 288029 | [288029-a-p-b.json](./288029-a-p-b.json) |
 | A.R.A. Astro Rescue Alliance | 402083 | [402083-a-r-a-astro-rescue-alliance.json](./402083-a-r-a-astro-rescue-alliance.json) |
 | A.R.C: Alien raid combat | 165707 | [165707-a-r-c-alien-raid-combat.json](./165707-a-r-c-alien-raid-combat.json) |
@@ -5799,11 +5798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Age of Wonders 4: Eldritch Realms | 258839 | [258839-age-of-wonders-4-eldritch-realms.json](./258839-age-of-wonders-4-eldritch-realms.json) |
 | Age of Wonders 4: Empires & Ashes | 259051 | [259051-age-of-wonders-4-empires-and-ashes.json](./259051-age-of-wonders-4-empires-and-ashes.json) |
 | Age of Wonders 4: Expansion Pass | 293731 | [293731-age-of-wonders-4-expansion-pass.json](./293731-age-of-wonders-4-expansion-pass.json) |
-| Age of Wonders 4: Expansion Pass 2 | 428672 | [428672-age-of-wonders-4-expansion-pass-2.json](./428672-age-of-wonders-4-expansion-pass-2.json) |
-| Age of Wonders 4: Expansion Pass 3 | 428675 | [428675-age-of-wonders-4-expansion-pass-3.json](./428675-age-of-wonders-4-expansion-pass-3.json) |
-| Age of Wonders 4: Expansion Pass 4 | 428683 | [428683-age-of-wonders-4-expansion-pass-4.json](./428683-age-of-wonders-4-expansion-pass-4.json) |
 | Age of Wonders 4: Herald of Glory | 371134 | [371134-age-of-wonders-4-herald-of-glory.json](./371134-age-of-wonders-4-herald-of-glory.json) |
-| Age of Wonders 4: Pre-Order Content Pack | 428738 | [428738-age-of-wonders-4-pre-order-content-pack.json](./428738-age-of-wonders-4-pre-order-content-pack.json) |
 | Age of Wonders 4: Premium Edition | 240573 | [240573-age-of-wonders-4-premium-edition.json](./240573-age-of-wonders-4-premium-edition.json) |
 | Age of Wonders 4: Primal Fury | 288837 | [288837-age-of-wonders-4-primal-fury.json](./288837-age-of-wonders-4-primal-fury.json) |
 | Age of Wonders 4: Rise from Ruin | 371022 | [371022-age-of-wonders-4-rise-from-ruin.json](./371022-age-of-wonders-4-rise-from-ruin.json) |
@@ -9917,7 +9912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amberial | 261918 | [261918-amberial.json](./261918-amberial.json) |
 | Amberial Dreams | 107773 | [107773-amberial-dreams.json](./107773-amberial-dreams.json) |
 | Amberial: Nebulosa Realms | 273698 | [273698-amberial-nebulosa-realms.json](./273698-amberial-nebulosa-realms.json) |
-| Amberly Hollow | 428666 | [428666-amberly-hollow.json](./428666-amberly-hollow.json) |
 | Ambermoon | 11897 | [11897-ambermoon.json](./11897-ambermoon.json) |
 | Ambermoon.net | 217853 | [217853-ambermoon-net.json](./217853-ambermoon-net.json) |
 | Ambers Boom | 44299 | [44299-ambers-boom.json](./44299-ambers-boom.json) |
@@ -14420,7 +14414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ARCA-102 | 342290 | [342290-arca-102.json](./342290-arca-102.json) |
 | Arca's Path | 103053 | [103053-arcas-path.json](./103053-arcas-path.json) |
 | Arcabbit | 363172 | [363172-arcabbit.json](./363172-arcabbit.json) |
-| ArcaChess | 428618 | [428618-arcachess.json](./428618-arcachess.json) |
 | Arcade | 173884 | [173884-arcade.json](./173884-arcade.json) |
 | Arcade & Action: XP Championship | 206131 | [206131-arcade-and-action-xp-championship.json](./206131-arcade-and-action-xp-championship.json) |
 | Arcade & Motel Simulator Together | 423052 | [423052-arcade-and-motel-simulator-together.json](./423052-arcade-and-motel-simulator-together.json) |
@@ -16111,18 +16104,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ark Saver | 256225 | [256225-ark-saver.json](./256225-ark-saver.json) |
 | Ark: Aberration | 76206 | [76206-ark-aberration.json](./76206-ark-aberration.json) |
 | Ark: Aberration Ascended | 316101 | [316101-ark-aberration-ascended.json](./316101-ark-aberration-ascended.json) |
-| Ark: Astraeos | 428614 | [428614-ark-astraeos.json](./428614-ark-astraeos.json) |
 | Ark: Bob's Bundle | 331560 | [331560-ark-bobs-bundle.json](./331560-ark-bobs-bundle.json) |
 | Ark: Bob's Tall Tales | 294908 | [294908-ark-bobs-tall-tales.json](./294908-ark-bobs-tall-tales.json) |
-| Ark: Crystal Isles | 428626 | [428626-ark-crystal-isles.json](./428626-ark-crystal-isles.json) |
 | ARK: Dinosaur Discovery | 223802 | [223802-ark-dinosaur-discovery.json](./223802-ark-dinosaur-discovery.json) |
-| Ark: Dragontopia | 428616 | [428616-ark-dragontopia.json](./428616-ark-dragontopia.json) |
 | Ark: Extinction | 103515 | [103515-ark-extinction.json](./103515-ark-extinction.json) |
 | Ark: Extinction Ascended | 338826 | [338826-ark-extinction-ascended.json](./338826-ark-extinction-ascended.json) |
 | Ark: Fantastic Tames - Pyromane | 304377 | [304377-ark-fantastic-tames-pyromane.json](./304377-ark-fantastic-tames-pyromane.json) |
 | Ark: Genesis | 131698 | [131698-ark-genesis.json](./131698-ark-genesis.json) |
 | Ark: Lost Colony | 382572 | [382572-ark-lost-colony.json](./382572-ark-lost-colony.json) |
-| Ark: Lost Island | 428628 | [428628-ark-lost-island.json](./428628-ark-lost-island.json) |
 | Ark: Ragnarok | 238148 | [238148-ark-ragnarok.json](./238148-ark-ragnarok.json) |
 | Ark: Ragnarok Ascended | 350531 | [350531-ark-ragnarok-ascended.json](./350531-ark-ragnarok-ascended.json) |
 | Ark: Scorched Earth | 103514 | [103514-ark-scorched-earth.json](./103514-ark-scorched-earth.json) |
@@ -16134,7 +16123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ark: Survival of the Fittest | 24412 | [24412-ark-survival-of-the-fittest.json](./24412-ark-survival-of-the-fittest.json) |
 | Ark: The Center | 169335 | [169335-ark-the-center.json](./169335-ark-the-center.json) |
 | Ark: The Center Ascended | 304378 | [304378-ark-the-center-ascended.json](./304378-ark-the-center-ascended.json) |
-| Ark: Tides of Fortune | 428619 | [428619-ark-tides-of-fortune.json](./428619-ark-tides-of-fortune.json) |
 | Ark: Ultimate Survivor Edition | 152344 | [152344-ark-ultimate-survivor-edition.json](./152344-ark-ultimate-survivor-edition.json) |
 | Ark: Valguero Ascended | 377895 | [377895-ark-valguero-ascended.json](./377895-ark-valguero-ascended.json) |
 | Ark's Wonder Dungeon | 321588 | [321588-arks-wonder-dungeon.json](./321588-arks-wonder-dungeon.json) |
@@ -17986,7 +17974,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Assassin's Creed Valhalla: The Legend of Beowulf | 323775 | [323775-assassins-creed-valhalla-the-legend-of-beowulf.json](./323775-assassins-creed-valhalla-the-legend-of-beowulf.json) |
 | Assassin's Creed Valhalla: The Way of the Berserker | 150042 | [150042-assassins-creed-valhalla-the-way-of-the-berserker.json](./150042-assassins-creed-valhalla-the-way-of-the-berserker.json) |
 | Assassin's Creed Valhalla: Title Update 1.5.1 | 222819 | [222819-assassins-creed-valhalla-title-update-1-5-1.json](./222819-assassins-creed-valhalla-title-update-1-5-1.json) |
-| Assassin's Creed Valhalla: Title Update 1.8.0 | 428613 | [428613-assassins-creed-valhalla-title-update-1-8-0.json](./428613-assassins-creed-valhalla-title-update-1-8-0.json) |
 | Assassin's Creed Valhalla: Tombs of the Fallen | 222834 | [222834-assassins-creed-valhalla-tombs-of-the-fallen.json](./222834-assassins-creed-valhalla-tombs-of-the-fallen.json) |
 | Assassin's Creed Valhalla: Tombs of the Fallen Pack 2 | 222835 | [222835-assassins-creed-valhalla-tombs-of-the-fallen-pack-2.json](./222835-assassins-creed-valhalla-tombs-of-the-fallen-pack-2.json) |
 | Assassin's Creed Valhalla: Ultimate Edition | 136132 | [136132-assassins-creed-valhalla-ultimate-edition.json](./136132-assassins-creed-valhalla-ultimate-edition.json) |
