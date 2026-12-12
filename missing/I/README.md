@@ -5706,6 +5706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | International Cricket Captain III | 63325 | [63325-international-cricket-captain-iii.json](./63325-international-cricket-captain-iii.json) |
 | International Cup '94 | 40346 | [40346-international-cup-94.json](./40346-international-cup-94.json) |
 | International Football | 69535 | [69535-international-football.json](./69535-international-football.json) |
+| International Football Manager 27 | 434765 | [434765-international-football-manager-27.json](./434765-international-football-manager-27.json) |
 | International Golf Pro | 43446 | [43446-international-golf-pro.json](./43446-international-golf-pro.json) |
 | International Gran Prix | 25331 | [25331-international-gran-prix.json](./25331-international-gran-prix.json) |
 | International Hockey | 94629 | [94629-international-hockey.json](./94629-international-hockey.json) |
@@ -6541,6 +6542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IQ Test | 85623 | [85623-iq-test.json](./85623-iq-test.json) |
 | IQ Test Pro Edition | 91998 | [91998-iq-test-pro-edition.json](./91998-iq-test-pro-edition.json) |
 | IQ Under Construction | 403627 | [403627-iq-under-construction.json](./403627-iq-under-construction.json) |
+| IQ Versus | 434806 | [434806-iq-versus.json](./434806-iq-versus.json) |
 | IQ Wars | 89171 | [89171-iq-wars.json](./89171-iq-wars.json) |
 | Iquarium | 80169 | [80169-iquarium.json](./80169-iquarium.json) |
 | IQuarters | 375110 | [375110-iquarters.json](./375110-iquarters.json) |
