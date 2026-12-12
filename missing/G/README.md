@@ -1087,6 +1087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Shooter | 178787 | [178787-galaxy-shooter.json](./178787-galaxy-shooter.json) |
 | Galaxy Shooter Space War Games | 231949 | [231949-galaxy-shooter-space-war-games.json](./231949-galaxy-shooter-space-war-games.json) |
 | Galaxy Shooting: Alien War | 105539 | [105539-galaxy-shooting-alien-war.json](./105539-galaxy-shooting-alien-war.json) |
+| Galaxy Siege 2 | 434579 | [434579-galaxy-siege-2.json](./434579-galaxy-siege-2.json) |
 | Galaxy Siege 3 | 101857 | [101857-galaxy-siege-3.json](./101857-galaxy-siege-3.json) |
 | Galaxy Sphere | 180066 | [180066-galaxy-sphere.json](./180066-galaxy-sphere.json) |
 | Galaxy Splitter | 200953 | [200953-galaxy-splitter.json](./200953-galaxy-splitter.json) |
@@ -4637,6 +4638,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghosts of Oblivion | 275865 | [275865-ghosts-of-oblivion.json](./275865-ghosts-of-oblivion.json) |
 | Ghosts of Tabor | 204034 | [204034-ghosts-of-tabor.json](./204034-ghosts-of-tabor.json) |
 | Ghosts of Tabor: Florida Man DLC | 393139 | [393139-ghosts-of-tabor-florida-man-dlc.json](./393139-ghosts-of-tabor-florida-man-dlc.json) |
+| Ghosts of Tabor: Fury | 434607 | [434607-ghosts-of-tabor-fury.json](./434607-ghosts-of-tabor-fury.json) |
 | Ghosts of Tabor: Legacy | 412321 | [412321-ghosts-of-tabor-legacy.json](./412321-ghosts-of-tabor-legacy.json) |
 | Ghosts of Tabor: Taran Tactical JW3 | 273829 | [273829-ghosts-of-tabor-taran-tactical-jw3.json](./273829-ghosts-of-tabor-taran-tactical-jw3.json) |
 | Ghosts of the Mountain Pass | 421634 | [421634-ghosts-of-the-mountain-pass.json](./421634-ghosts-of-the-mountain-pass.json) |
@@ -11108,6 +11110,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grogger | 289122 | [289122-grogger.json](./289122-grogger.json) |
 | Groggers! | 31122 | [31122-groggers.json](./31122-groggers.json) |
 | Grogu Tamagotchi | 230084 | [230084-grogu-tamagotchi.json](./230084-grogu-tamagotchi.json) |
+| Grogu's Force Frogs | 434500 | [434500-grogus-force-frogs.json](./434500-grogus-force-frogs.json) |
+| Grogu's Picture Match | 434502 | [434502-grogus-picture-match.json](./434502-grogus-picture-match.json) |
 | Grogu's Snack Time | 434499 | [434499-grogus-snack-time.json](./434499-grogus-snack-time.json) |
 | Grok | 322763 | [322763-grok.json](./322763-grok.json) |
 | Grokai | 307031 | [307031-grokai.json](./307031-grokai.json) |
@@ -13087,6 +13091,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gutterbrawlers | 242281 | [242281-gutterbrawlers.json](./242281-gutterbrawlers.json) |
 | Gutterspace | 385962 | [385962-gutterspace.json](./385962-gutterspace.json) |
 | Gutting Goblins! | 173066 | [173066-gutting-goblins.json](./173066-gutting-goblins.json) |
+| Gutventures | 434572 | [434572-gutventures.json](./434572-gutventures.json) |
 | Gutwhale | 132599 | [132599-gutwhale.json](./132599-gutwhale.json) |
 | Gutz | 13863 | [13863-gutz.json](./13863-gutz.json) |
 | Gutz | 413283 | [413283-gutz.json](./413283-gutz.json) |
