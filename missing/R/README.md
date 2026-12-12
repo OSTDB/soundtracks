@@ -6463,6 +6463,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil Re:Verse | 142740 | [142740-resident-evil-re-verse.json](./142740-resident-evil-re-verse.json) |
 | Resident Evil Remake Trilogy | 341779 | [341779-resident-evil-remake-trilogy.json](./341779-resident-evil-remake-trilogy.json) |
 | Resident Evil Requiem: Deluxe Kit | 378871 | [378871-resident-evil-requiem-deluxe-kit.json](./378871-resident-evil-requiem-deluxe-kit.json) |
+| Resident Evil Requiem: Echoes of Spencer | 434476 | [434476-resident-evil-requiem-echoes-of-spencer.json](./434476-resident-evil-requiem-echoes-of-spencer.json) |
 | Resident Evil Requiem: Grace's Costume - Apocalypse | 392092 | [392092-resident-evil-requiem-graces-costume-apocalypse.json](./392092-resident-evil-requiem-graces-costume-apocalypse.json) |
 | Resident Evil Requiem: Lenticular Edition | 392779 | [392779-resident-evil-requiem-lenticular-edition.json](./392779-resident-evil-requiem-lenticular-edition.json) |
 | Resident Evil Requiem: Leon Must Die Forever | 400876 | [400876-resident-evil-requiem-leon-must-die-forever.json](./400876-resident-evil-requiem-leon-must-die-forever.json) |
