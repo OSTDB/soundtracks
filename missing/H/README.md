@@ -3260,6 +3260,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haunted Observation | 426678 | [426678-haunted-observation.json](./426678-haunted-observation.json) |
 | Haunted Paws | 302983 | [302983-haunted-paws.json](./302983-haunted-paws.json) |
 | Haunted Places | 207761 | [207761-haunted-places.json](./207761-haunted-places.json) |
+| Haunted Places: The Paranormal Jigsaw Archives | 434475 | [434475-haunted-places-the-paranormal-jigsaw-archives.json](./434475-haunted-places-the-paranormal-jigsaw-archives.json) |
 | Haunted Property | 309491 | [309491-haunted-property.json](./309491-haunted-property.json) |
 | Haunted Property | 335697 | [335697-haunted-property.json](./335697-haunted-property.json) |
 | Haunted PS1 Demo Disc 2020 | 129864 | [129864-haunted-ps1-demo-disc-2020.json](./129864-haunted-ps1-demo-disc-2020.json) |
@@ -11032,6 +11033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HoneyMoon to Hell | 424481 | [424481-honeymoon-to-hell.json](./424481-honeymoon-to-hell.json) |
 | Honeypot | 215785 | [215785-honeypot.json](./215785-honeypot.json) |
 | Honeypot Espionage | 27049 | [27049-honeypot-espionage.json](./27049-honeypot-espionage.json) |
+| Honeypot Hotel | 434448 | [434448-honeypot-hotel.json](./434448-honeypot-hotel.json) |
 | HoneySun | 260407 | [260407-honeysun.json](./260407-honeysun.json) |
 | HoneyWorks Premium Live | 144101 | [144101-honeyworks-premium-live.json](./144101-honeyworks-premium-live.json) |
 | Hong Gildong-jeon | 145612 | [145612-hong-gildong-jeon.json](./145612-hong-gildong-jeon.json) |
