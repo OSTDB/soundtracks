@@ -6924,6 +6924,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Godball | 152043 | [152043-godball.json](./152043-godball.json) |
 | Godbeast Mk.II | 191219 | [191219-godbeast-mk-ii.json](./191219-godbeast-mk-ii.json) |
 | Godblade | 419986 | [419986-godblade.json](./419986-godblade.json) |
+| Godbreakers: Costume Party Supporter Pack | 434796 | [434796-godbreakers-costume-party-supporter-pack.json](./434796-godbreakers-costume-party-supporter-pack.json) |
+| Godbreakers: Deluxe Edition | 434774 | [434774-godbreakers-deluxe-edition.json](./434774-godbreakers-deluxe-edition.json) |
+| Godbreakers: Deluxe Items Pack | 434794 | [434794-godbreakers-deluxe-items-pack.json](./434794-godbreakers-deluxe-items-pack.json) |
+| Godbreakers: Halloween Supporter Pack | 434795 | [434795-godbreakers-halloween-supporter-pack.json](./434795-godbreakers-halloween-supporter-pack.json) |
+| Godbreakers: Juice Edition | 434793 | [434793-godbreakers-juice-edition.json](./434793-godbreakers-juice-edition.json) |
+| Godbreakers: Juice Items Pack | 434792 | [434792-godbreakers-juice-items-pack.json](./434792-godbreakers-juice-items-pack.json) |
 | Goddess | 182736 | [182736-goddess.json](./182736-goddess.json) |
 | Goddess Arrival | 276662 | [276662-goddess-arrival.json](./276662-goddess-arrival.json) |
 | Goddess Connect | 310203 | [310203-goddess-connect.json](./310203-goddess-connect.json) |
