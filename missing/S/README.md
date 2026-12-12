@@ -2755,6 +2755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Save the City | 359440 | [359440-save-the-city.json](./359440-save-the-city.json) |
 | Save the Clock Tower | 311325 | [311325-save-the-clock-tower.json](./311325-save-the-clock-tower.json) |
 | Save the Cookie | 111106 | [111106-save-the-cookie.json](./111106-save-the-cookie.json) |
+| Save the Count ! | 434604 | [434604-save-the-count.json](./434604-save-the-count.json) |
 | Save the Creatures | 34194 | [34194-save-the-creatures.json](./34194-save-the-creatures.json) |
 | Save the Date | 159770 | [159770-save-the-date.json](./159770-save-the-date.json) |
 | Save the Date | 313845 | [313845-save-the-date.json](./313845-save-the-date.json) |
@@ -4119,6 +4120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Clicker | 397173 | [397173-scrap-clicker.json](./397173-scrap-clicker.json) |
 | Scrap Clicker 2 | 212705 | [212705-scrap-clicker-2.json](./212705-scrap-clicker-2.json) |
 | Scrap Collector | 298457 | [298457-scrap-collector.json](./298457-scrap-collector.json) |
+| Scrap Collector | 434598 | [434598-scrap-collector.json](./434598-scrap-collector.json) |
 | Scrap Daddies | 380143 | [380143-scrap-daddies.json](./380143-scrap-daddies.json) |
 | Scrap Dealer Simulator | 334136 | [334136-scrap-dealer-simulator.json](./334136-scrap-dealer-simulator.json) |
 | Scrap Divers | 334102 | [334102-scrap-divers.json](./334102-scrap-divers.json) |
@@ -4142,6 +4144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Seas | 216533 | [216533-scrap-seas.json](./216533-scrap-seas.json) |
 | Scrap Squadrons | 393459 | [393459-scrap-squadrons.json](./393459-scrap-squadrons.json) |
 | Scrap Story | 113595 | [113595-scrap-story.json](./113595-scrap-story.json) |
+| Scrap TD | 434606 | [434606-scrap-td.json](./434606-scrap-td.json) |
 | Scrap the Giant | 433171 | [433171-scrap-the-giant.json](./433171-scrap-the-giant.json) |
 | Scrap Warden | 258752 | [258752-scrap-warden.json](./258752-scrap-warden.json) |
 | Scrap Wars: Td | 348797 | [348797-scrap-wars-td.json](./348797-scrap-wars-td.json) |
@@ -5449,6 +5452,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secrets of the Vatican Extended Edition | 54344 | [54344-secrets-of-the-vatican-extended-edition.json](./54344-secrets-of-the-vatican-extended-edition.json) |
 | Secrets of the Waves | 181142 | [181142-secrets-of-the-waves.json](./181142-secrets-of-the-waves.json) |
 | Secrets of the Witch House | 240758 | [240758-secrets-of-the-witch-house.json](./240758-secrets-of-the-witch-house.json) |
+| Secrets of Thoth | 434573 | [434573-secrets-of-thoth.json](./434573-secrets-of-thoth.json) |
 | Secrets of Tibet | 54354 | [54354-secrets-of-tibet.json](./54354-secrets-of-tibet.json) |
 | Secrets of Velendar Castle: Escape Room | 391066 | [391066-secrets-of-velendar-castle-escape-room.json](./391066-secrets-of-velendar-castle-escape-room.json) |
 | Secrets of War | 117632 | [117632-secrets-of-war.json](./117632-secrets-of-war.json) |
@@ -25852,6 +25856,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sponge Bridges | 423887 | [423887-sponge-bridges.json](./423887-sponge-bridges.json) |
 | Sponge Hospital. Five Nights at Bob 3D | 99362 | [99362-sponge-hospital-five-nights-at-bob-3d.json](./99362-sponge-hospital-five-nights-at-bob-3d.json) |
 | Sponge Hospital. Five Nights at Bob-Verse | 416403 | [416403-sponge-hospital-five-nights-at-bob-verse.json](./416403-sponge-hospital-five-nights-at-bob-verse.json) |
+| Sponge Massacre | 434570 | [434570-sponge-massacre.json](./434570-sponge-massacre.json) |
 | Sponge or Lime | 403295 | [403295-sponge-or-lime.json](./403295-sponge-or-lime.json) |
 | Sponge Pop | 243824 | [243824-sponge-pop.json](./243824-sponge-pop.json) |
 | Spongebob & Patrick: Dirty Bubble Busters | 338942 | [338942-spongebob-and-patrick-dirty-bubble-busters.json](./338942-spongebob-and-patrick-dirty-bubble-busters.json) |
@@ -28305,6 +28310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars Classics Collection | 53664 | [53664-star-wars-classics-collection.json](./53664-star-wars-classics-collection.json) |
 | Star Wars Collection | 54400 | [54400-star-wars-collection.json](./54400-star-wars-collection.json) |
 | Star Wars Combine | 139075 | [139075-star-wars-combine.json](./139075-star-wars-combine.json) |
+| Star Wars Cyber Arcade Motion | 434588 | [434588-star-wars-cyber-arcade-motion.json](./434588-star-wars-cyber-arcade-motion.json) |
 | Star Wars Dice | 91312 | [91312-star-wars-dice.json](./91312-star-wars-dice.json) |
 | Star Wars Doom | 144432 | [144432-star-wars-doom.json](./144432-star-wars-doom.json) |
 | Star Wars Episode I: The Phantom Menace | 158 | [158-star-wars-episode-i-the-phantom-menace.json](./158-star-wars-episode-i-the-phantom-menace.json) |
@@ -29088,6 +29094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Staroot | 337290 | [337290-staroot.json](./337290-staroot.json) |
 | StarOS | 255961 | [255961-staros.json](./255961-staros.json) |
 | Staroyale | 152512 | [152512-staroyale.json](./152512-staroyale.json) |
+| Starpact Royale | 434442 | [434442-starpact-royale.json](./434442-starpact-royale.json) |
 | Starpatch | 330055 | [330055-starpatch.json](./330055-starpatch.json) |
 | Starpath | 402419 | [402419-starpath.json](./402419-starpath.json) |
 | StarPeace | 73286 | [73286-starpeace.json](./73286-starpeace.json) |
@@ -40775,6 +40782,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Switcheroom | 399919 | [399919-switcheroom.json](./399919-switcheroom.json) |
 | Switcheroom II | 399920 | [399920-switcheroom-ii.json](./399920-switcheroom-ii.json) |
 | Switchfire | 54418 | [54418-switchfire.json](./54418-switchfire.json) |
+| SwitchHand Ballon | 434592 | [434592-switchhand-ballon.json](./434592-switchhand-ballon.json) |
 | Switching Heroes | 395295 | [395295-switching-heroes.json](./395295-switching-heroes.json) |
 | Switchquiz | 71302 | [71302-switchquiz.json](./71302-switchquiz.json) |
 | SwitchTrack | 381532 | [381532-switchtrack.json](./381532-switchtrack.json) |
