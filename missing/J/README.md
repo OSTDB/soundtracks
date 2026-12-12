@@ -1740,7 +1740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewelpet: Mahou no Oheya de Issho ni Asobou! | 269788 | [269788-jewelpet-mahou-no-oheya-de-issho-ni-asobou.json](./269788-jewelpet-mahou-no-oheya-de-issho-ni-asobou.json) |
 | Jewelrift | 419879 | [419879-jewelrift.json](./419879-jewelrift.json) |
 | Jewelry Hearts Academia: We Will Wing Wonder World | 210504 | [210504-jewelry-hearts-academia-we-will-wing-wonder-world.json](./210504-jewelry-hearts-academia-we-will-wing-wonder-world.json) |
-| Jewelry Keeper | 429129 | [429129-jewelry-keeper.json](./429129-jewelry-keeper.json) |
 | Jewelry Master Twinkle | 270347 | [270347-jewelry-master-twinkle.json](./270347-jewelry-master-twinkle.json) |
 | Jewelry Nights Arcadia: The Ends of the World | 337943 | [337943-jewelry-nights-arcadia-the-ends-of-the-world.json](./337943-jewelry-nights-arcadia-the-ends-of-the-world.json) |
 | Jewels 20 | 73583 | [73583-jewels-20.json](./73583-jewels-20.json) |
@@ -2972,6 +2971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joltz | 99350 | [99350-joltz.json](./99350-joltz.json) |
 | Jomey | 287576 | [287576-jomey.json](./287576-jomey.json) |
 | Jomp The Jumper | 367155 | [367155-jomp-the-jumper.json](./367155-jomp-the-jumper.json) |
+| JOMU: Space Edition | 432781 | [432781-jomu-space-edition.json](./432781-jomu-space-edition.json) |
 | Jon Shafer's At the Gates | 8423 | [8423-jon-shafers-at-the-gates.json](./8423-jon-shafers-at-the-gates.json) |
 | Jon Story | 264167 | [264167-jon-story.json](./264167-jon-story.json) |
 | Jon's Dog | 346271 | [346271-jons-dog.json](./346271-jons-dog.json) |
@@ -2983,7 +2983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jonah Lomu Rugby Challenge 4 Remastered | 413311 | [413311-jonah-lomu-rugby-challenge-4-remastered.json](./413311-jonah-lomu-rugby-challenge-4-remastered.json) |
 | Jonah Lomu Rugby Challenge: Quick Match | 175156 | [175156-jonah-lomu-rugby-challenge-quick-match.json](./175156-jonah-lomu-rugby-challenge-quick-match.json) |
 | Jonah: A VeggieTales Game | 80600 | [80600-jonah-a-veggietales-game.json](./80600-jonah-a-veggietales-game.json) |
-| Jonah's Level Pack (Or Something IDK) | 428882 | [428882-jonahs-level-pack-or-something-idk.json](./428882-jonahs-level-pack-or-something-idk.json) |
 | Jonah's Path | 32305 | [32305-jonahs-path.json](./32305-jonahs-path.json) |
 | Jonald '06 or How a Tiny Horse Living in New York City Raised 250 US Dollars So They Could Buy a Nintedo Woo On Launch Day | 357856 | [357856-jonald-06-or-how-a-tiny-horse-living-in-new-york-city-raised-250-us-dollars-so-they-could-buy-a-nintedo-woo-on-launch-day.json](./357856-jonald-06-or-how-a-tiny-horse-living-in-new-york-city-raised-250-us-dollars-so-they-could-buy-a-nintedo-woo-on-launch-day.json) |
 | Jonas | 91721 | [91721-jonas.json](./91721-jonas.json) |
@@ -4461,7 +4460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just A Mapset | 268974 | [268974-just-a-mapset.json](./268974-just-a-mapset.json) |
 | Just A Memory! | 168119 | [168119-just-a-memory.json](./168119-just-a-memory.json) |
 | Just a Phrase by Powgi | 140412 | [140412-just-a-phrase-by-powgi.json](./140412-just-a-phrase-by-powgi.json) |
-| Just a Piece | 428797 | [428797-just-a-piece.json](./428797-just-a-piece.json) |
 | Just a Regular Arcade | 235281 | [235281-just-a-regular-arcade.json](./235281-just-a-regular-arcade.json) |
 | Just a Regular Night Patrol | 410505 | [410505-just-a-regular-night-patrol.json](./410505-just-a-regular-night-patrol.json) |
 | Just A Shadow Game | 326918 | [326918-just-a-shadow-game.json](./326918-just-a-shadow-game.json) |
