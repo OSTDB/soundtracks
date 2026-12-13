@@ -1027,6 +1027,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vapour | 35849 | [35849-vapour.json](./35849-vapour.json) |
 | VAR: Exterminate | 147529 | [147529-var-exterminate.json](./147529-var-exterminate.json) |
 | Var'Alith | 181480 | [181480-varalith.json](./181480-varalith.json) |
+| Vara | 434870 | [434870-vara.json](./434870-vara.json) |
 | varBlocks | 91229 | [91229-varblocks.json](./91229-varblocks.json) |
 | Vardia | 275694 | [275694-vardia.json](./275694-vardia.json) |
 | Vardir | 178468 | [178468-vardir.json](./178468-vardir.json) |
@@ -4271,6 +4272,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxelstein 3D | 64768 | [64768-voxelstein-3d.json](./64768-voxelstein-3d.json) |
 | Voxenvale | 404900 | [404900-voxenvale.json](./404900-voxenvale.json) |
 | VoxFox | 156772 | [156772-voxfox.json](./156772-voxfox.json) |
+| Voxide | 434862 | [434862-voxide.json](./434862-voxide.json) |
 | Voxie Survivor | 407861 | [407861-voxie-survivor.json](./407861-voxie-survivor.json) |
 | Voxie Tactics | 178092 | [178092-voxie-tactics.json](./178092-voxie-tactics.json) |
 | Voxile | 272585 | [272585-voxile.json](./272585-voxile.json) |
