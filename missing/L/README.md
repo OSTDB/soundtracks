@@ -2722,7 +2722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leave! | 169795 | [169795-leave.json](./169795-leave.json) |
 | Leave. | 432625 | [432625-leave.json](./432625-leave.json) |
 | Leavers Rift | 351416 | [351416-leavers-rift.json](./351416-leavers-rift.json) |
-| Leaves & Lanterns | 428595 | [428595-leaves-and-lanterns.json](./428595-leaves-and-lanterns.json) |
 | Leaves 3 | 394892 | [394892-leaves-3.json](./394892-leaves-3.json) |
 | Leaves: The Journey | 30063 | [30063-leaves-the-journey.json](./30063-leaves-the-journey.json) |
 | Leaves: The Return | 30064 | [30064-leaves-the-return.json](./30064-leaves-the-return.json) |
@@ -7580,6 +7579,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LJ65 | 305313 | [305313-lj65.json](./305313-lj65.json) |
 | Lkyt. | 207259 | [207259-lkyt.json](./207259-lkyt.json) |
 | Llama Adventure | 322886 | [322886-llama-adventure.json](./322886-llama-adventure.json) |
+| Llama and Lizard | 433974 | [433974-llama-and-lizard.json](./433974-llama-and-lizard.json) |
 | Llama God | 179991 | [179991-llama-god.json](./179991-llama-god.json) |
 | Llama Legends | 394812 | [394812-llama-legends.json](./394812-llama-legends.json) |
 | Llama the Farm Drama | 220397 | [220397-llama-the-farm-drama.json](./220397-llama-the-farm-drama.json) |
@@ -10038,6 +10038,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love in School | 105695 | [105695-love-in-school.json](./105695-love-in-school.json) |
 | Love in Space | 309917 | [309917-love-in-space.json](./309917-love-in-space.json) |
 | Love in Summer | 427569 | [427569-love-in-summer.json](./427569-love-in-summer.json) |
+| Love in Summer | 433973 | [433973-love-in-summer.json](./433973-love-in-summer.json) |
 | Love in the Crimson Void | 288898 | [288898-love-in-the-crimson-void.json](./288898-love-in-the-crimson-void.json) |
 | Love in the Dark | 261573 | [261573-love-in-the-dark.json](./261573-love-in-the-dark.json) |
 | Love in the Distance | 143212 | [143212-love-in-the-distance.json](./143212-love-in-the-distance.json) |
