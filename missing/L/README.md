@@ -3006,7 +3006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of Elements | 368160 | [368160-legend-of-elements.json](./368160-legend-of-elements.json) |
 | Legend of Empress | 255118 | [255118-legend-of-empress.json](./255118-legend-of-empress.json) |
 | Legend of Equip > Pants | 396346 | [396346-legend-of-equip-pants.json](./396346-legend-of-equip-pants.json) |
-| Legend of Ertugrul | 428057 | [428057-legend-of-ertugrul.json](./428057-legend-of-ertugrul.json) |
 | Legend of Etad | 208211 | [208211-legend-of-etad.json](./208211-legend-of-etad.json) |
 | Legend of Everything | 126827 | [126827-legend-of-everything.json](./126827-legend-of-everything.json) |
 | Legend of Faerghail | 12664 | [12664-legend-of-faerghail.json](./12664-legend-of-faerghail.json) |
@@ -4919,7 +4918,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lianliankan | 228208 | [228208-lianliankan.json](./228208-lianliankan.json) |
 | Lianthus | 138272 | [138272-lianthus.json](./138272-lianthus.json) |
 | Liànyǔ Bǐfāng | 422448 | [422448-lianyu-bifang.json](./422448-lianyu-bifang.json) |
-| Liàolǐ Luàndòu | 428031 | [428031-liaoli-luandou.json](./428031-liaoli-luandou.json) |
 | Liáozhāi Sōushénjì: Guófēng Kǎpái | 166861 | [166861-liaozhai-soushenji-guofeng-kapai.json](./166861-liaozhai-soushenji-guofeng-kapai.json) |
 | Liar & raiL FanDisk: Hotch Potch | 59171 | [59171-liar-and-rail-fandisk-hotch-potch.json](./59171-liar-and-rail-fandisk-hotch-potch.json) |
 | Liar Game | 334328 | [334328-liar-game.json](./334328-liar-game.json) |
