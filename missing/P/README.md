@@ -520,6 +520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacific Drive: Deluxe Edition | 278208 | [278208-pacific-drive-deluxe-edition.json](./278208-pacific-drive-deluxe-edition.json) |
 | Pacific Drive: Friendly Dumpster Customization Pack | 314622 | [314622-pacific-drive-friendly-dumpster-customization-pack.json](./314622-pacific-drive-friendly-dumpster-customization-pack.json) |
 | Pacific Drive: Frosted Customization Pack | 333040 | [333040-pacific-drive-frosted-customization-pack.json](./333040-pacific-drive-frosted-customization-pack.json) |
+| Pacific Drive: Ritual Edition | 434620 | [434620-pacific-drive-ritual-edition.json](./434620-pacific-drive-ritual-edition.json) |
 | Pacific Drive: We Have Liftoff Customization Pack | 285546 | [285546-pacific-drive-we-have-liftoff-customization-pack.json](./285546-pacific-drive-we-have-liftoff-customization-pack.json) |
 | Pacific Drive: Whispers Edition | 376034 | [376034-pacific-drive-whispers-edition.json](./376034-pacific-drive-whispers-edition.json) |
 | Pacific Fighters | 24163 | [24163-pacific-fighters.json](./24163-pacific-fighters.json) |
@@ -2357,6 +2358,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paragon: The Overprime | 130500 | [130500-paragon-the-overprime.json](./130500-paragon-the-overprime.json) |
 | Paragon's Hand | 415330 | [415330-paragons-hand.json](./415330-paragons-hand.json) |
 | Paragonian 3: The Warrior of Light | 224837 | [224837-paragonian-3-the-warrior-of-light.json](./224837-paragonian-3-the-warrior-of-light.json) |
+| Paragra: Paragliding Adventure | 434632 | [434632-paragra-paragliding-adventure.json](./434632-paragra-paragliding-adventure.json) |
 | Paragraph 78 | 72749 | [72749-paragraph-78.json](./72749-paragraph-78.json) |
 | Paragrowth | 211006 | [211006-paragrowth.json](./211006-paragrowth.json) |
 | Parahcuy | 321493 | [321493-parahcuy.json](./321493-parahcuy.json) |
@@ -3710,6 +3712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paunch | 127002 | [127002-paunch.json](./127002-paunch.json) |
 | Paunch 2 | 190953 | [190953-paunch-2.json](./190953-paunch-2.json) |
 | Paunchy Pets | 392604 | [392604-paunchy-pets.json](./392604-paunchy-pets.json) |
+| Paurometabolism | 434609 | [434609-paurometabolism.json](./434609-paurometabolism.json) |
 | Pause Ahead | 80083 | [80083-pause-ahead.json](./80083-pause-ahead.json) |
 | Pause Screen From Battletoads | 323789 | [323789-pause-screen-from-battletoads.json](./323789-pause-screen-from-battletoads.json) |
 | Pause To Play | 256707 | [256707-pause-to-play.json](./256707-pause-to-play.json) |
@@ -12279,6 +12282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokegg | 405241 | [405241-pokegg.json](./405241-pokegg.json) |
 | PokéHeroes | 383188 | [383188-pokeheroes.json](./383188-pokeheroes.json) |
 | Pokelike | 402114 | [402114-pokelike.json](./402114-pokelike.json) |
+| Pokématch | 434631 | [434631-pokematch.json](./434631-pokematch.json) |
 | Pokémate | 61003 | [61003-pokemate.json](./61003-pokemate.json) |
 | Pokémath! | 291987 | [291987-pokemath.json](./291987-pokemath.json) |
 | PokéMaze | 282375 | [282375-pokemaze.json](./282375-pokemaze.json) |
