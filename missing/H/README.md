@@ -2140,7 +2140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Count | 426309 | [426309-hard-count.json](./426309-hard-count.json) |
 | Hard Crisis | 346019 | [346019-hard-crisis.json](./346019-hard-crisis.json) |
 | Hard Days | 267087 | [267087-hard-days.json](./267087-hard-days.json) |
-| Hard Depot | 428125 | [428125-hard-depot.json](./428125-hard-depot.json) |
 | Hard Drive | 381627 | [381627-hard-drive.json](./381627-hard-drive.json) |
 | Hard Drive | 419861 | [419861-hard-drive.json](./419861-hard-drive.json) |
 | Hard Driven | 309276 | [309276-hard-driven.json](./309276-hard-driven.json) |
@@ -3491,7 +3490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hazard | 186147 | [186147-hazard.json](./186147-hazard.json) |
 | Hazard | 377355 | [377355-hazard.json](./377355-hazard.json) |
 | Hazard | 98693 | [98693-hazard.json](./98693-hazard.json) |
-| Hazard Crew | 428314 | [428314-hazard-crew.json](./428314-hazard-crew.json) |
 | Hazard Hill Idle | 247602 | [247602-hazard-hill-idle.json](./247602-hazard-hill-idle.json) |
 | Hazard Horizon | 239455 | [239455-hazard-horizon.json](./239455-hazard-horizon.json) |
 | Hazard Level | 177007 | [177007-hazard-level.json](./177007-hazard-level.json) |
@@ -4052,7 +4050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearts Deluxe | 118736 | [118736-hearts-deluxe.json](./118736-hearts-deluxe.json) |
 | Hearts Gone Black | 410042 | [410042-hearts-gone-black.json](./410042-hearts-gone-black.json) |
 | Hearts in Hades: Divine Passion | 392526 | [392526-hearts-in-hades-divine-passion.json](./392526-hearts-in-hades-divine-passion.json) |
-| Hearts in Open Water | 428122 | [428122-hearts-in-open-water.json](./428122-hearts-in-open-water.json) |
 | Hearts in Orbit: When Stars Align | 295860 | [295860-hearts-in-orbit-when-stars-align.json](./295860-hearts-in-orbit-when-stars-align.json) |
 | Hearts in Sirence | 298972 | [298972-hearts-in-sirence.json](./298972-hearts-in-sirence.json) |
 | Hearts Like Clockwork | 184331 | [184331-hearts-like-clockwork.json](./184331-hearts-like-clockwork.json) |
@@ -8651,7 +8648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hide N Seek : Mini Games | 104724 | [104724-hide-n-seek-mini-games.json](./104724-hide-n-seek-mini-games.json) |
 | Hide N Seek VR | 74938 | [74938-hide-n-seek-vr.json](./74938-hide-n-seek-vr.json) |
 | Hide n' Explode | 254724 | [254724-hide-n-explode.json](./254724-hide-n-explode.json) |
-| Hide No More | 428321 | [428321-hide-no-more.json](./428321-hide-no-more.json) |
 | Hide Online | 95817 | [95817-hide-online.json](./95817-hide-online.json) |
 | Hide or Sex | 277784 | [277784-hide-or-sex.json](./277784-hide-or-sex.json) |
 | Hide Royale | 421499 | [421499-hide-royale.json](./421499-hide-royale.json) |
@@ -10165,7 +10161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold-Up | 240779 | [240779-hold-up.json](./240779-hold-up.json) |
 | Hold-Up | 74016 | [74016-hold-up.json](./74016-hold-up.json) |
 | Hold.for.Humans | 348478 | [348478-hold-for-humans.json](./348478-hold-for-humans.json) |
-| Hold'em Fold'em Poker | 428148 | [428148-holdem-foldem-poker.json](./428148-holdem-foldem-poker.json) |
 | Holder of Place | 344142 | [344142-holder-of-place.json](./344142-holder-of-place.json) |
 | Holdfast: Age of Sail | 362286 | [362286-holdfast-age-of-sail.json](./362286-holdfast-age-of-sail.json) |
 | Holdfast: American Revolution | 400489 | [400489-holdfast-american-revolution.json](./400489-holdfast-american-revolution.json) |
@@ -11360,6 +11355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoosegow: Prison Boss | 363694 | [363694-hoosegow-prison-boss.json](./363694-hoosegow-prison-boss.json) |
 | Hoosegow: Prison Survival | 399926 | [399926-hoosegow-prison-survival.json](./399926-hoosegow-prison-survival.json) |
 | Hoosier City | 70196 | [70196-hoosier-city.json](./70196-hoosier-city.json) |
+| Hoot | 434054 | [434054-hoot.json](./434054-hoot.json) |
 | Hooters Road Trip | 44934 | [44934-hooters-road-trip.json](./44934-hooters-road-trip.json) |
 | Hoover Dam | 272923 | [272923-hoover-dam.json](./272923-hoover-dam.json) |
 | Hoover Heroes | 329963 | [329963-hoover-heroes.json](./329963-hoover-heroes.json) |
@@ -13931,7 +13927,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunted By Monsters: Haunting In The Castle Dungeon | 240875 | [240875-hunted-by-monsters-haunting-in-the-castle-dungeon.json](./240875-hunted-by-monsters-haunting-in-the-castle-dungeon.json) |
 | Hunted Dream House | 75668 | [75668-hunted-dream-house.json](./75668-hunted-dream-house.json) |
 | Hunted Hunter | 369709 | [369709-hunted-hunter.json](./369709-hunted-hunter.json) |
-| Hunted Within: Terminal Rust | 428330 | [428330-hunted-within-terminal-rust.json](./428330-hunted-within-terminal-rust.json) |
 | Hunted Within: The Metro | 390207 | [390207-hunted-within-the-metro.json](./390207-hunted-within-the-metro.json) |
 | Hunted Within: The Walls | 346351 | [346351-hunted-within-the-walls.json](./346351-hunted-within-the-walls.json) |
 | Hunted: Kalevala | 235889 | [235889-hunted-kalevala.json](./235889-hunted-kalevala.json) |
@@ -14169,8 +14164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hurry Up! | 167518 | [167518-hurry-up.json](./167518-hurry-up.json) |
 | Hurt | 144157 | [144157-hurt.json](./144157-hurt.json) |
 | Hurt Me Plenty | 20248 | [20248-hurt-me-plenty.json](./20248-hurt-me-plenty.json) |
-| Hurtbreak Wonderland | 428336 | [428336-hurtbreak-wonderland.json](./428336-hurtbreak-wonderland.json) |
-| Hurtbreak Wonderland + | 428339 | [428339-hurtbreak-wonderland.json](./428339-hurtbreak-wonderland.json) |
 | Hurtful Tower | 178223 | [178223-hurtful-tower.json](./178223-hurtful-tower.json) |
 | Hurtworld | 15443 | [15443-hurtworld.json](./15443-hurtworld.json) |
 | Huru Beach Party | 24769 | [24769-huru-beach-party.json](./24769-huru-beach-party.json) |
@@ -14347,7 +14340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hydrostation | 273173 | [273173-hydrostation.json](./273173-hydrostation.json) |
 | Hydrosub: 2021 | 64037 | [64037-hydrosub-2021.json](./64037-hydrosub-2021.json) |
 | Hydrothermal | 88570 | [88570-hydrothermal.json](./88570-hydrothermal.json) |
-| HydroTick | 428315 | [428315-hydrotick.json](./428315-hydrotick.json) |
 | Hydrotopia | 176585 | [176585-hydrotopia.json](./176585-hydrotopia.json) |
 | Hyena Squad | 175206 | [175206-hyena-squad.json](./175206-hyena-squad.json) |
 | Hyena: Dogs of War | 128172 | [128172-hyena-dogs-of-war.json](./128172-hyena-dogs-of-war.json) |
@@ -14421,7 +14413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper Crazy Climber | 73389 | [73389-hyper-crazy-climber.json](./73389-hyper-crazy-climber.json) |
 | Hyper Danganronpa Melancholy | 304342 | [304342-hyper-danganronpa-melancholy.json](./304342-hyper-danganronpa-melancholy.json) |
 | Hyper Dash | 133736 | [133736-hyper-dash.json](./133736-hyper-dash.json) |
-| Hyper Dash: Hellfire Bundle | 428163 | [428163-hyper-dash-hellfire-bundle.json](./428163-hyper-dash-hellfire-bundle.json) |
 | Hyper Demon | 218183 | [218183-hyper-demon.json](./218183-hyper-demon.json) |
 | Hyper Demon PvP | 376184 | [376184-hyper-demon-pvp.json](./376184-hyper-demon-pvp.json) |
 | Hyper Detonator | 380198 | [380198-hyper-detonator.json](./380198-hyper-detonator.json) |
