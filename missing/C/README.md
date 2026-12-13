@@ -3818,7 +3818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Casey Powell Lacrosse 16 | 20969 | [20969-casey-powell-lacrosse-16.json](./20969-casey-powell-lacrosse-16.json) |
 | Casey Taylor: Ace Attorney | 302646 | [302646-casey-taylor-ace-attorney.json](./302646-casey-taylor-ace-attorney.json) |
 | Casey's Contraptions | 63646 | [63646-caseys-contraptions.json](./63646-caseys-contraptions.json) |
-| Cash & Stash: A Vaultkeeper Story | 428583 | [428583-cash-and-stash-a-vaultkeeper-story.json](./428583-cash-and-stash-a-vaultkeeper-story.json) |
 | Cash Cleaner Simulator | 297943 | [297943-cash-cleaner-simulator.json](./297943-cash-cleaner-simulator.json) |
 | Cash Cow DX | 262807 | [262807-cash-cow-dx.json](./262807-cash-cow-dx.json) |
 | Cash Cow: Anniversary Edition | 90837 | [90837-cash-cow-anniversary-edition.json](./90837-cash-cow-anniversary-edition.json) |
@@ -4206,7 +4205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castle of Lost Souls | 32590 | [32590-castle-of-lost-souls.json](./32590-castle-of-lost-souls.json) |
 | Castle of Lust: Hentai Fantasy Game | 368023 | [368023-castle-of-lust-hentai-fantasy-game.json](./368023-castle-of-lust-hentai-fantasy-game.json) |
 | Castle of Magic | 21855 | [21855-castle-of-magic.json](./21855-castle-of-magic.json) |
-| Castle of Monsters: The Last Knight | 428375 | [428375-castle-of-monsters-the-last-knight.json](./428375-castle-of-monsters-the-last-knight.json) |
 | Castle of no Escape | 41958 | [41958-castle-of-no-escape.json](./41958-castle-of-no-escape.json) |
 | Castle of no Escape 1+2 Bundle | 218464 | [218464-castle-of-no-escape-1-2-bundle.json](./218464-castle-of-no-escape-1-2-bundle.json) |
 | Castle of Oblivion | 271955 | [271955-castle-of-oblivion.json](./271955-castle-of-oblivion.json) |
@@ -6526,7 +6524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chainsaw the Children | 393085 | [393085-chainsaw-the-children.json](./393085-chainsaw-the-children.json) |
 | Chainsaw Warrior: Total Darkness Edition | 52709 | [52709-chainsaw-warrior-total-darkness-edition.json](./52709-chainsaw-warrior-total-darkness-edition.json) |
 | ChainSki | 215505 | [215505-chainski.json](./215505-chainski.json) |
-| ChainSlayer | 428533 | [428533-chainslayer.json](./428533-chainslayer.json) |
 | ChainStaff | 304750 | [304750-chainstaff.json](./304750-chainstaff.json) |
 | Chainworm Kommando | 257350 | [257350-chainworm-kommando.json](./257350-chainworm-kommando.json) |
 | Chainz | 94467 | [94467-chainz.json](./94467-chainz.json) |
@@ -9091,7 +9088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chop Chop Together | 392147 | [392147-chop-chop-together.json](./392147-chop-chop-together.json) |
 | Chop is Dish | 112387 | [112387-chop-is-dish.json](./112387-chop-is-dish.json) |
 | Chop It Down | 359135 | [359135-chop-it-down.json](./359135-chop-it-down.json) |
-| Chop Loop | 428391 | [428391-chop-loop.json](./428391-chop-loop.json) |
 | Chop Shop | 324659 | [324659-chop-shop.json](./324659-chop-shop.json) |
 | Chop Shop Simulator | 214642 | [214642-chop-shop-simulator.json](./214642-chop-shop-simulator.json) |
 | Chop Signal | 389455 | [389455-chop-signal.json](./389455-chop-signal.json) |
@@ -9789,7 +9785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrono Odyssey | 141444 | [141444-chrono-odyssey.json](./141444-chrono-odyssey.json) |
 | Chrono Port: Heroes of All Time | 366320 | [366320-chrono-port-heroes-of-all-time.json](./366320-chrono-port-heroes-of-all-time.json) |
 | Chrono Project | 105146 | [105146-chrono-project.json](./105146-chrono-project.json) |
-| Chrono Punk | 428463 | [428463-chrono-punk.json](./428463-chrono-punk.json) |
 | Chrono Quest | 14179 | [14179-chrono-quest.json](./14179-chrono-quest.json) |
 | Chrono Quest II | 14180 | [14180-chrono-quest-ii.json](./14180-chrono-quest-ii.json) |
 | Chrono Recorder | 288964 | [288964-chrono-recorder.json](./288964-chrono-recorder.json) |
@@ -9898,7 +9893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrysler Classic Racing | 51042 | [51042-chrysler-classic-racing.json](./51042-chrysler-classic-racing.json) |
 | Chrysolite | 277460 | [277460-chrysolite.json](./277460-chrysolite.json) |
 | Chrysopoeia | 422723 | [422723-chrysopoeia.json](./422723-chrysopoeia.json) |
-| Chthon | 428395 | [428395-chthon.json](./428395-chthon.json) |
 | Chthonian TD | 406144 | [406144-chthonian-td.json](./406144-chthonian-td.json) |
 | Chthonic Deities | 271346 | [271346-chthonic-deities.json](./271346-chthonic-deities.json) |
 | Chu | 206554 | [206554-chu.json](./206554-chu.json) |
@@ -13333,7 +13327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coin Factory Idle: Money Games | 249312 | [249312-coin-factory-idle-money-games.json](./249312-coin-factory-idle-money-games.json) |
 | Coin Fall | 269918 | [269918-coin-fall.json](./269918-coin-fall.json) |
 | Coin Flipper | 219741 | [219741-coin-flipper.json](./219741-coin-flipper.json) |
-| Coin Frenzy | 428436 | [428436-coin-frenzy.json](./428436-coin-frenzy.json) |
 | Coin Germs | 201989 | [201989-coin-germs.json](./201989-coin-germs.json) |
 | Coin Grid | 221374 | [221374-coin-grid.json](./221374-coin-grid.json) |
 | Coin Harvest | 389480 | [389480-coin-harvest.json](./389480-coin-harvest.json) |
@@ -18181,7 +18174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cowboy Busy: Mowdown | 409743 | [409743-cowboy-busy-mowdown.json](./409743-cowboy-busy-mowdown.json) |
 | Cowboy Carl | 306456 | [306456-cowboy-carl.json](./306456-cowboy-carl.json) |
 | Cowboy Casino | 38831 | [38831-cowboy-casino.json](./38831-cowboy-casino.json) |
-| Cowboy Cats | 428418 | [428418-cowboy-cats.json](./428418-cowboy-cats.json) |
 | Cowboy Duel: Red Wild West Massacre | 305411 | [305411-cowboy-duel-red-wild-west-massacre.json](./305411-cowboy-duel-red-wild-west-massacre.json) |
 | Cowboy Escape | 88233 | [88233-cowboy-escape.json](./88233-cowboy-escape.json) |
 | Cowboy Football | 180535 | [180535-cowboy-football.json](./180535-cowboy-football.json) |
@@ -18376,8 +18368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Woods | 342367 | [342367-cozy-woods.json](./342367-cozy-woods.json) |
 | CozyCat Simulator | 293133 | [293133-cozycat-simulator.json](./293133-cozycat-simulator.json) |
 | Cozycult | 364057 | [364057-cozycult.json](./364057-cozycult.json) |
-| Cozyfish.io | 428520 | [428520-cozyfish-io.json](./428520-cozyfish-io.json) |
-| Cozymancer: Wizard Tower Restoration | 428584 | [428584-cozymancer-wizard-tower-restoration.json](./428584-cozymancer-wizard-tower-restoration.json) |
 | Cozynauts | 266617 | [266617-cozynauts.json](./266617-cozynauts.json) |
 | Cozyrama | 360004 | [360004-cozyrama.json](./360004-cozyrama.json) |
 | CozyTyper | 209678 | [209678-cozytyper.json](./209678-cozytyper.json) |
@@ -18430,7 +18420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crab My Passion | 279210 | [279210-crab-my-passion.json](./279210-crab-my-passion.json) |
 | Crab Raid Tactics | 247749 | [247749-crab-raid-tactics.json](./247749-crab-raid-tactics.json) |
 | Crab Rhapsody: Vol.1 | 249009 | [249009-crab-rhapsody-vol-1.json](./249009-crab-rhapsody-vol-1.json) |
-| Crab Volleyball | 428569 | [428569-crab-volleyball.json](./428569-crab-volleyball.json) |
 | Crab War | 114691 | [114691-crab-war.json](./114691-crab-war.json) |
 | Crab Wave | 315646 | [315646-crab-wave.json](./315646-crab-wave.json) |
 | Crab-Ball | 370111 | [370111-crab-ball.json](./370111-crab-ball.json) |
@@ -20452,7 +20441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crooked Frames | 424541 | [424541-crooked-frames.json](./424541-crooked-frames.json) |
 | Crooked Path | 57784 | [57784-crooked-path.json](./57784-crooked-path.json) |
 | Crooked Pines | 385418 | [385418-crooked-pines.json](./385418-crooked-pines.json) |
-| Crooked Streets of Anarchy | 428517 | [428517-crooked-streets-of-anarchy.json](./428517-crooked-streets-of-anarchy.json) |
 | Crooked Time | 205787 | [205787-crooked-time.json](./205787-crooked-time.json) |
 | Crooked Waters | 96273 | [96273-crooked-waters.json](./96273-crooked-waters.json) |
 | Crooks Like Us | 143032 | [143032-crooks-like-us.json](./143032-crooks-like-us.json) |
@@ -23028,7 +23016,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curve Fever Pro | 115841 | [115841-curve-fever-pro.json](./115841-curve-fever-pro.json) |
 | Curve Racer | 147616 | [147616-curve-racer.json](./147616-curve-racer.json) |
 | Curveball | 96590 | [96590-curveball.json](./96590-curveball.json) |
-| Curved World | 428426 | [428426-curved-world.json](./428426-curved-world.json) |
 | CurveFever | 112097 | [112097-curvefever.json](./112097-curvefever.json) |
 | Curvelicious | 321223 | [321223-curvelicious.json](./321223-curvelicious.json) |
 | Curvelicious 2 | 423503 | [423503-curvelicious-2.json](./423503-curvelicious-2.json) |
