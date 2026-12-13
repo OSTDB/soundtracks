@@ -1128,6 +1128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Pixel Dawn | 353620 | [353620-zero-pixel-dawn.json](./353620-zero-pixel-dawn.json) |
 | Zero Plan | 161428 | [161428-zero-plan.json](./161428-zero-plan.json) |
 | Zero Players Online | 417097 | [417097-zero-players-online.json](./417097-zero-players-online.json) |
+| Zero Point | 434868 | [434868-zero-point.json](./434868-zero-point.json) |
 | Zero point 2 | 39815 | [39815-zero-point-2.json](./39815-zero-point-2.json) |
 | Zero Point Survivor | 371308 | [371308-zero-point-survivor.json](./371308-zero-point-survivor.json) |
 | Zero Protocol | 289338 | [289338-zero-protocol.json](./289338-zero-protocol.json) |
