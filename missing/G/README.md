@@ -5232,6 +5232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Girls Love Toys | 241286 | [241286-girls-love-toys.json](./241286-girls-love-toys.json) |
 | Girls Made Pudding | 324785 | [324785-girls-made-pudding.json](./324785-girls-made-pudding.json) |
 | Girls Memory Card | 170672 | [170672-girls-memory-card.json](./170672-girls-memory-card.json) |
+| Girls Night Out | 434845 | [434845-girls-night-out.json](./434845-girls-night-out.json) |
 | Girls of DOA Blackjack: The Kasumi Version | 1394 | [1394-girls-of-doa-blackjack-the-kasumi-version.json](./1394-girls-of-doa-blackjack-the-kasumi-version.json) |
 | Girls of Hentai Mosaic | 230140 | [230140-girls-of-hentai-mosaic.json](./230140-girls-of-hentai-mosaic.json) |
 | Girls of the Tower | 279532 | [279532-girls-of-the-tower.json](./279532-girls-of-the-tower.json) |
@@ -10594,6 +10595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GridEnergy | 416665 | [416665-gridenergy.json](./416665-gridenergy.json) |
 | Gridfall | 373119 | [373119-gridfall.json](./373119-gridfall.json) |
 | Gridfire | 84226 | [84226-gridfire.json](./84226-gridfire.json) |
+| Gridforged | 434832 | [434832-gridforged.json](./434832-gridforged.json) |
 | Gridform | 164650 | [164650-gridform.json](./164650-gridform.json) |
 | Gridgate | 60645 | [60645-gridgate.json](./60645-gridgate.json) |
 | Gridhack | 325507 | [325507-gridhack.json](./325507-gridhack.json) |
