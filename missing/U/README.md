@@ -1194,7 +1194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Um Dia na Fazenda | 290077 | [290077-um-dia-na-fazenda.json](./290077-um-dia-na-fazenda.json) |
 | Um Jammer Lammy | 6081 | [6081-um-jammer-lammy.json](./6081-um-jammer-lammy.json) |
 | Um Jammer Lammy Now | 243420 | [243420-um-jammer-lammy-now.json](./243420-um-jammer-lammy-now.json) |
-| Um Monstro Enterrado em Garopaba | 428045 | [428045-um-monstro-enterrado-em-garopaba.json](./428045-um-monstro-enterrado-em-garopaba.json) |
 | Uma Casa Que Não é Sua | 178625 | [178625-uma-casa-que-nao-e-sua.json](./178625-uma-casa-que-nao-e-sua.json) |
 | Uma Versus | 427375 | [427375-uma-versus.json](./427375-uma-versus.json) |
 | UMA-War VR | 30175 | [30175-uma-war-vr.json](./30175-uma-war-vr.json) |
@@ -2412,7 +2411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unglamorous | 420252 | [420252-unglamorous.json](./420252-unglamorous.json) |
 | Ungodly | 375516 | [375516-ungodly.json](./375516-ungodly.json) |
 | Ungra Walker | 54748 | [54748-ungra-walker.json](./54748-ungra-walker.json) |
-| Ungradable: Twisted Card Grading | 427989 | [427989-ungradable-twisted-card-grading.json](./427989-ungradable-twisted-card-grading.json) |
 | Ungrateful Birds | 136532 | [136532-ungrateful-birds.json](./136532-ungrateful-birds.json) |
 | Ungrateful Birds: Call of the Desert | 231335 | [231335-ungrateful-birds-call-of-the-desert.json](./231335-ungrateful-birds-call-of-the-desert.json) |
 | Ungrateful Birds: No Good Deed | 231327 | [231327-ungrateful-birds-no-good-deed.json](./231327-ungrateful-birds-no-good-deed.json) |
