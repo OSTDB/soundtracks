@@ -9295,6 +9295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Leader Card Game | 119779 | [119779-world-leader-card-game.json](./119779-world-leader-card-game.json) |
 | World Leaders | 274046 | [274046-world-leaders.json](./274046-world-leaders.json) |
 | World League Baseball | 269969 | [269969-world-league-baseball.json](./269969-world-league-baseball.json) |
+| World League Football | 434633 | [434633-world-league-football.json](./434633-world-league-football.json) |
 | World League Live! Football | 186048 | [186048-world-league-live-football.json](./186048-world-league-live-football.json) |
 | World League Soccer | 37249 | [37249-world-league-soccer.json](./37249-world-league-soccer.json) |
 | World League Soccer '98 | 45466 | [45466-world-league-soccer-98.json](./45466-world-league-soccer-98.json) |
