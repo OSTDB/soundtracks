@@ -2136,7 +2136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Negative Reverie | 321744 | [321744-negative-reverie.json](./321744-negative-reverie.json) |
 | Negative Space | 128590 | [128590-negative-space.json](./128590-negative-space.json) |
 | Negative Space | 344328 | [344328-negative-space.json](./344328-negative-space.json) |
-| Negative Space | 428114 | [428114-negative-space.json](./428114-negative-space.json) |
 | Negative Time | 390131 | [390131-negative-time.json](./390131-negative-time.json) |
 | Negative Type | 107910 | [107910-negative-type.json](./107910-negative-type.json) |
 | Negative World | 83845 | [83845-negative-world.json](./83845-negative-world.json) |
