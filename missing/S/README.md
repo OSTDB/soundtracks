@@ -18990,6 +18990,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solarpower | 118766 | [118766-solarpower.json](./118766-solarpower.json) |
 | Solarpunk: Failed States | 187288 | [187288-solarpunk-failed-states.json](./187288-solarpunk-failed-states.json) |
 | Solarpunkification | 182774 | [182774-solarpunkification.json](./182774-solarpunkification.json) |
+| Solaru Idle | 434612 | [434612-solaru-idle.json](./434612-solaru-idle.json) |
 | Solarys The Witch of Fire | 301392 | [301392-solarys-the-witch-of-fire.json](./301392-solarys-the-witch-of-fire.json) |
 | Solas 128 | 139176 | [139176-solas-128.json](./139176-solas-128.json) |
 | Solas City Heroes | 212942 | [212942-solas-city-heroes.json](./212942-solas-city-heroes.json) |
@@ -24499,6 +24500,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spell Knight | 404683 | [404683-spell-knight.json](./404683-spell-knight.json) |
 | Spell Legion | 258649 | [258649-spell-legion.json](./258649-spell-legion.json) |
 | Spell Magic | 348874 | [348874-spell-magic.json](./348874-spell-magic.json) |
+| Spell Me Softly | 434435 | [434435-spell-me-softly.json](./434435-spell-me-softly.json) |
 | Spell My Finger | 396845 | [396845-spell-my-finger.json](./396845-spell-my-finger.json) |
 | Spell of Destruction | 28712 | [28712-spell-of-destruction.json](./28712-spell-of-destruction.json) |
 | Spell of Infinity | 340184 | [340184-spell-of-infinity.json](./340184-spell-of-infinity.json) |
@@ -39953,6 +39955,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suzerain: Expanded Edition | 373584 | [373584-suzerain-expanded-edition.json](./373584-suzerain-expanded-edition.json) |
 | Suzerain: Kingdom of Rizia | 249958 | [249958-suzerain-kingdom-of-rizia.json](./249958-suzerain-kingdom-of-rizia.json) |
 | Suzerain: Presidential Edition | 154219 | [154219-suzerain-presidential-edition.json](./154219-suzerain-presidential-edition.json) |
+| Suzerain: Stories Edition | 434617 | [434617-suzerain-stories-edition.json](./434617-suzerain-stories-edition.json) |
 | Suzu ga Utau Hi | 263400 | [263400-suzu-ga-utau-hi.json](./263400-suzu-ga-utau-hi.json) |
 | Suzu Monogatari | 66075 | [66075-suzu-monogatari.json](./66075-suzu-monogatari.json) |
 | Suzu to Mari no Bouken 2: Lost Colors and Golden Bells | 206177 | [206177-suzu-to-mari-no-bouken-2-lost-colors-and-golden-bells.json](./206177-suzu-to-mari-no-bouken-2-lost-colors-and-golden-bells.json) |
@@ -41163,7 +41166,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SwordVania | 179424 | [179424-swordvania.json](./179424-swordvania.json) |
 | SworLd | 192808 | [192808-sworld.json](./192808-sworld.json) |
 | Sworn | 118074 | [118074-sworn.json](./118074-sworn.json) |
+| Sworn: Digital Deluxe Edition | 434621 | [434621-sworn-digital-deluxe-edition.json](./434621-sworn-digital-deluxe-edition.json) |
 | Sworn: Monk Cosmetic Pack | 434644 | [434644-sworn-monk-cosmetic-pack.json](./434644-sworn-monk-cosmetic-pack.json) |
+| Sworn: Rook Cosmetic Pack | 434643 | [434643-sworn-rook-cosmetic-pack.json](./434643-sworn-rook-cosmetic-pack.json) |
+| Sworn: Spectre Cosmetic Pack | 434641 | [434641-sworn-spectre-cosmetic-pack.json](./434641-sworn-spectre-cosmetic-pack.json) |
+| Sworn: Ultimate Edition | 434622 | [434622-sworn-ultimate-edition.json](./434622-sworn-ultimate-edition.json) |
+| Sworn: Vigilante Cosmetic Pack | 434642 | [434642-sworn-vigilante-cosmetic-pack.json](./434642-sworn-vigilante-cosmetic-pack.json) |
 | SWR JST DX Selective Memory Erase Effect | 35564 | [35564-swr-jst-dx-selective-memory-erase-effect.json](./35564-swr-jst-dx-selective-memory-erase-effect.json) |
 | Swtchr | 410652 | [410652-swtchr.json](./410652-swtchr.json) |
 | Swung | 134577 | [134577-swung.json](./134577-swung.json) |
