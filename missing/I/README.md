@@ -3690,7 +3690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incremental Island | 295878 | [295878-incremental-island.json](./295878-incremental-island.json) |
 | Incremental Mass Rewritten | 309187 | [309187-incremental-mass-rewritten.json](./309187-incremental-mass-rewritten.json) |
 | Incremental Math | 398668 | [398668-incremental-math.json](./398668-incremental-math.json) |
-| Incremental Orbits | 428577 | [428577-incremental-orbits.json](./428577-incremental-orbits.json) |
 | Incremental Ragebait | 388083 | [388083-incremental-ragebait.json](./388083-incremental-ragebait.json) |
 | Incremental Retro Racing | 403098 | [403098-incremental-retro-racing.json](./403098-incremental-retro-racing.json) |
 | Incremental School Tap Battle | 297647 | [297647-incremental-school-tap-battle.json](./297647-incremental-school-tap-battle.json) |
@@ -5813,7 +5812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interphase | 129210 | [129210-interphase.json](./129210-interphase.json) |
 | InterPlanet | 77721 | [77721-interplanet.json](./77721-interplanet.json) |
 | Interplanet Ex | 178982 | [178982-interplanet-ex.json](./178982-interplanet-ex.json) |
-| Interplanetary Farmer | 428442 | [428442-interplanetary-farmer.json](./428442-interplanetary-farmer.json) |
 | Interplanetary Gardener | 151290 | [151290-interplanetary-gardener.json](./151290-interplanetary-gardener.json) |
 | Interplanetary Hunter | 52293 | [52293-interplanetary-hunter.json](./52293-interplanetary-hunter.json) |
 | Interplanetary Survey Simulator | 346929 | [346929-interplanetary-survey-simulator.json](./346929-interplanetary-survey-simulator.json) |
@@ -7034,7 +7032,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai Harem Quest: Love, Blades, and Power | 334180 | [334180-isekai-harem-quest-love-blades-and-power.json](./334180-isekai-harem-quest-love-blades-and-power.json) |
 | Isekai Harem Saver | 223760 | [223760-isekai-harem-saver.json](./223760-isekai-harem-saver.json) |
 | Isekai HKV | 388726 | [388726-isekai-hkv.json](./388726-isekai-hkv.json) |
-| Isekai Idle | 428345 | [428345-isekai-idle.json](./428345-isekai-idle.json) |
 | Isekai Infinity: Worlds Unleashed | 291852 | [291852-isekai-infinity-worlds-unleashed.json](./291852-isekai-infinity-worlds-unleashed.json) |
 | Isekai Janken Hero | 220039 | [220039-isekai-janken-hero.json](./220039-isekai-janken-hero.json) |
 | Isekai Junior Manager | 244077 | [244077-isekai-junior-manager.json](./244077-isekai-junior-manager.json) |
