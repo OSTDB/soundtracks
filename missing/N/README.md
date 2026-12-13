@@ -2096,7 +2096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Needle in a Haystack | 417152 | [417152-needle-in-a-haystack.json](./417152-needle-in-a-haystack.json) |
 | Needle In A Haystack | 417115 | [417115-needle-in-a-haystack.json](./417115-needle-in-a-haystack.json) |
 | Needle in a Haystack Simulator | 419225 | [419225-needle-in-a-haystack-simulator.json](./419225-needle-in-a-haystack-simulator.json) |
-| Needle in a Haystack Simulator in a Haystack of Needle in a Haystack Simulators | 428313 | [428313-needle-in-a-haystack-simulator-in-a-haystack-of-needle-in-a-haystack-simulators.json](./428313-needle-in-a-haystack-simulator-in-a-haystack-of-needle-in-a-haystack-simulators.json) |
 | Needle in a Haystack: A Time for Goats | 417153 | [417153-needle-in-a-haystack-a-time-for-goats.json](./417153-needle-in-a-haystack-a-time-for-goats.json) |
 | Needle Of Anger | 254671 | [254671-needle-of-anger.json](./254671-needle-of-anger.json) |
 | Needle Sleep | 394239 | [394239-needle-sleep.json](./394239-needle-sleep.json) |
@@ -2793,7 +2792,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon GraVel | 167544 | [167544-neon-gravel.json](./167544-neon-gravel.json) |
 | Neon Grid | 392205 | [392205-neon-grid.json](./392205-neon-grid.json) |
 | Neon Grid Defenders | 297887 | [297887-neon-grid-defenders.json](./297887-neon-grid-defenders.json) |
-| Neon GT Racing | 428296 | [428296-neon-gt-racing.json](./428296-neon-gt-racing.json) |
 | Neon Haze | 152042 | [152042-neon-haze.json](./152042-neon-haze.json) |
 | Neon Hearts City | 331383 | [331383-neon-hearts-city.json](./331383-neon-hearts-city.json) |
 | Neon Heights | 278144 | [278144-neon-heights.json](./278144-neon-heights.json) |
@@ -3934,7 +3932,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New York Mysteries | 53417 | [53417-new-york-mysteries.json](./53417-new-york-mysteries.json) |
 | New York Mysteries 2: High Voltage | 89632 | [89632-new-york-mysteries-2-high-voltage.json](./89632-new-york-mysteries-2-high-voltage.json) |
 | New York Mysteries 5: Power of Art | 418315 | [418315-new-york-mysteries-5-power-of-art.json](./418315-new-york-mysteries-5-power-of-art.json) |
-| New York Mysteries 6: The Undying | 428300 | [428300-new-york-mysteries-6-the-undying.json](./428300-new-york-mysteries-6-the-undying.json) |
 | New York Mysteries: Power of Art | 255307 | [255307-new-york-mysteries-power-of-art.json](./255307-new-york-mysteries-power-of-art.json) |
 | New York Mysteries: Power of Art - Collector's Edition | 339642 | [339642-new-york-mysteries-power-of-art-collectors-edition.json](./339642-new-york-mysteries-power-of-art-collectors-edition.json) |
 | New York Mysteries: Secrets of the Mafia | 35163 | [35163-new-york-mysteries-secrets-of-the-mafia.json](./35163-new-york-mysteries-secrets-of-the-mafia.json) |
@@ -5046,7 +5043,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night with Timber | 377795 | [377795-night-with-timber.json](./377795-night-with-timber.json) |
 | Night Wizard: The Video Game - Denial of the World | 62403 | [62403-night-wizard-the-video-game-denial-of-the-world.json](./62403-night-wizard-the-video-game-denial-of-the-world.json) |
 | Night World | 178057 | [178057-night-world.json](./178057-night-world.json) |
-| Night Z: Definitely Not Worth It | 428289 | [428289-night-z-definitely-not-worth-it.json](./428289-night-z-definitely-not-worth-it.json) |
 | Night-Runners Prologue | 281485 | [281485-night-runners-prologue.json](./281485-night-runners-prologue.json) |
 | Night, Hood and the Mysterious Traveller | 276780 | [276780-night-hood-and-the-mysterious-traveller.json](./276780-night-hood-and-the-mysterious-traveller.json) |
 | Night: Silent Killer | 154894 | [154894-night-silent-killer.json](./154894-night-silent-killer.json) |
@@ -5581,7 +5577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nil Admirari no Tenbin: Twin Pack | 200560 | [200560-nil-admirari-no-tenbin-twin-pack.json](./200560-nil-admirari-no-tenbin-twin-pack.json) |
 | Nila Dhuma | 57184 | [57184-nila-dhuma.json](./57184-nila-dhuma.json) |
 | Nildigo | 347788 | [347788-nildigo.json](./347788-nildigo.json) |
-| Nile Express | 428100 | [428100-nile-express.json](./428100-nile-express.json) |
 | Nile Kawa no Yoake | 130470 | [130470-nile-kawa-no-yoake.json](./130470-nile-kawa-no-yoake.json) |
 | Nile: An Ancient Egyptian Quest | 71042 | [71042-nile-an-ancient-egyptian-quest.json](./71042-nile-an-ancient-egyptian-quest.json) |
 | Nile: Passage to Egypt | 69989 | [69989-nile-passage-to-egypt.json](./69989-nile-passage-to-egypt.json) |
@@ -6768,7 +6763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Respect | 71683 | [71683-no-respect.json](./71683-no-respect.json) |
 | No Response | 105405 | [105405-no-response.json](./105405-no-response.json) |
 | No Rest | 302688 | [302688-no-rest.json](./302688-no-rest.json) |
-| No Rest Below | 428124 | [428124-no-rest-below.json](./428124-no-rest-below.json) |
 | No Rest for Lex | 394423 | [394423-no-rest-for-lex.json](./394423-no-rest-for-lex.json) |
 | No Rest for the Living | 313179 | [313179-no-rest-for-the-living.json](./313179-no-rest-for-the-living.json) |
 | No Rest for the Weary | 334198 | [334198-no-rest-for-the-weary.json](./334198-no-rest-for-the-weary.json) |
@@ -6914,7 +6908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No.HazedHeart | 272963 | [272963-no-hazedheart.json](./272963-no-hazedheart.json) |
 | No.L85 | 148763 | [148763-no-l85.json](./148763-no-l85.json) |
 | No1Left | 34283 | [34283-no1left.json](./34283-no1left.json) |
-| Noa and the Bandits' Den | 428201 | [428201-noa-and-the-bandits-den.json](./428201-noa-and-the-bandits-den.json) |
 | Noa Noa! | 115029 | [115029-noa-noa.json](./115029-noa-noa.json) |
 | Noa Uchu Sanki | 196349 | [196349-noa-uchu-sanki.json](./196349-noa-uchu-sanki.json) |
 | Noa's Project | 212836 | [212836-noas-project.json](./212836-noas-project.json) |
