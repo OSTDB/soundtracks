@@ -3657,6 +3657,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New England Detective: Breakfast in Boston | 119002 | [119002-new-england-detective-breakfast-in-boston.json](./119002-new-england-detective-breakfast-in-boston.json) |
 | New English Training: Learning with Tempo - Advanced Edition | 260942 | [260942-new-english-training-learning-with-tempo-advanced-edition.json](./260942-new-english-training-learning-with-tempo-advanced-edition.json) |
 | New English Training: Learning with Tempo - Beginners Edition | 260944 | [260944-new-english-training-learning-with-tempo-beginners-edition.json](./260944-new-english-training-learning-with-tempo-beginners-edition.json) |
+| New Equinox | 434610 | [434610-new-equinox.json](./434610-new-equinox.json) |
 | New Era | 135862 | [135862-new-era.json](./135862-new-era.json) |
 | New Era Mod | 403058 | [403058-new-era-mod.json](./403058-new-era-mod.json) |
 | New Era Old World | 355997 | [355997-new-era-old-world.json](./355997-new-era-old-world.json) |
