@@ -7624,6 +7624,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nordic Ashes: Survivors of Ragnarok - Twilight of Yggdrasil | 409034 | [409034-nordic-ashes-survivors-of-ragnarok-twilight-of-yggdrasil.json](./409034-nordic-ashes-survivors-of-ragnarok-twilight-of-yggdrasil.json) |
 | Nordic Ashes: The Complete Saga | 366616 | [366616-nordic-ashes-the-complete-saga.json](./366616-nordic-ashes-the-complete-saga.json) |
 | Nordic Racing | 325908 | [325908-nordic-racing.json](./325908-nordic-racing.json) |
+| Nordic Sprint | 434819 | [434819-nordic-sprint.json](./434819-nordic-sprint.json) |
 | Nordic Storm Solitaire | 127682 | [127682-nordic-storm-solitaire.json](./127682-nordic-storm-solitaire.json) |
 | Nordic Warriors | 129419 | [129419-nordic-warriors.json](./129419-nordic-warriors.json) |
 | Nordicandia | 144947 | [144947-nordicandia.json](./144947-nordicandia.json) |
@@ -7657,6 +7658,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Norm: A Serial Killer RPG | 349545 | [349545-norm-a-serial-killer-rpg.json](./349545-norm-a-serial-killer-rpg.json) |
 | Norma | 330252 | [330252-norma.json](./330252-norma.json) |
 | Normal Adult Human Person | 216173 | [216173-normal-adult-human-person.json](./216173-normal-adult-human-person.json) |
+| Normal Adventure | 434841 | [434841-normal-adventure.json](./434841-normal-adventure.json) |
 | Normal Club | 200236 | [200236-normal-club.json](./200236-normal-club.json) |
 | Normal Days | 329092 | [329092-normal-days.json](./329092-normal-days.json) |
 | Normal Dev Guy: Inside Kenney World | 406562 | [406562-normal-dev-guy-inside-kenney-world.json](./406562-normal-dev-guy-inside-kenney-world.json) |
