@@ -10354,6 +10354,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circuit Strike.One | 68244 | [68244-circuit-strike-one.json](./68244-circuit-strike-one.json) |
 | Circuit Superstars | 119372 | [119372-circuit-superstars.json](./119372-circuit-superstars.json) |
 | Circuit Superstars DLC: Top Gear - The Stig Challenge | 254379 | [254379-circuit-superstars-dlc-top-gear-the-stig-challenge.json](./254379-circuit-superstars-dlc-top-gear-the-stig-challenge.json) |
+| Circuit Trace | 434814 | [434814-circuit-trace.json](./434814-circuit-trace.json) |
 | Circuit USA | 281556 | [281556-circuit-usa.json](./281556-circuit-usa.json) |
 | Circuit Warz | 38772 | [38772-circuit-warz.json](./38772-circuit-warz.json) |
 | Circuit: Demolition Derby 2 | 82147 | [82147-circuit-demolition-derby-2.json](./82147-circuit-demolition-derby-2.json) |
@@ -20272,6 +20273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Critical Blow | 44797 | [44797-critical-blow.json](./44797-critical-blow.json) |
 | Critical Bullet: 7th Target | 72121 | [72121-critical-bullet-7th-target.json](./72121-critical-bullet-7th-target.json) |
 | Critical Bypass | 245065 | [245065-critical-bypass.json](./245065-critical-bypass.json) |
+| Critical Chaos | 434835 | [434835-critical-chaos.json](./434835-critical-chaos.json) |
 | Critical Corruption Error | 422830 | [422830-critical-corruption-error.json](./422830-critical-corruption-error.json) |
 | Critical Damage | 24732 | [24732-critical-damage.json](./24732-critical-damage.json) |
 | Critical Depth | 43704 | [43704-critical-depth.json](./43704-critical-depth.json) |
