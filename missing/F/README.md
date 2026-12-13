@@ -1070,6 +1070,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fall Guys: Season 2 Starter Pack | 243659 | [243659-fall-guys-season-2-starter-pack.json](./243659-fall-guys-season-2-starter-pack.json) |
 | Fall Guys: Season 3 - Sunken Secrets | 227459 | [227459-fall-guys-season-3-sunken-secrets.json](./227459-fall-guys-season-3-sunken-secrets.json) |
 | Fall Guys: Season 4 - Creative Construction | 243406 | [243406-fall-guys-season-4-creative-construction.json](./243406-fall-guys-season-4-creative-construction.json) |
+| Fall Guys: Snug Sundae | 434629 | [434629-fall-guys-snug-sundae.json](./434629-fall-guys-snug-sundae.json) |
 | Fall Guys: Starter Pack | 243660 | [243660-fall-guys-starter-pack.json](./243660-fall-guys-starter-pack.json) |
 | Fall Guys: Stunning Sealife Pack | 243664 | [243664-fall-guys-stunning-sealife-pack.json](./243664-fall-guys-stunning-sealife-pack.json) |
 | Fall Guys: Ultimate Knockout - Season 2 | 140444 | [140444-fall-guys-ultimate-knockout-season-2.json](./140444-fall-guys-ultimate-knockout-season-2.json) |
@@ -12517,6 +12518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Founders' Fortune | 120455 | [120455-founders-fortune.json](./120455-founders-fortune.json) |
 | Founding Paws: How America Began | 409525 | [409525-founding-paws-how-america-began.json](./409525-founding-paws-how-america-began.json) |
 | Foundland City Builders | 390124 | [390124-foundland-city-builders.json](./390124-foundland-city-builders.json) |
+| Foundling's Puzzle | 434423 | [434423-foundlings-puzzle.json](./434423-foundlings-puzzle.json) |
 | Foundlings | 350439 | [350439-foundlings.json](./350439-foundlings.json) |
 | Foundry | 139150 | [139150-foundry.json](./139150-foundry.json) |
 | Fountain | 292987 | [292987-fountain.json](./292987-fountain.json) |
