@@ -2311,7 +2311,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardlight | 138829 | [138829-hardlight.json](./138829-hardlight.json) |
 | Hardline | 94221 | [94221-hardline.json](./94221-hardline.json) |
 | Hardly Workin' | 352289 | [352289-hardly-workin.json](./352289-hardly-workin.json) |
-| Hardpack Rally | 427991 | [427991-hardpack-rally.json](./427991-hardpack-rally.json) |
 | Hardpan | 426582 | [426582-hardpan.json](./426582-hardpan.json) |
 | Hardpoint | 372187 | [372187-hardpoint.json](./372187-hardpoint.json) |
 | Hardpoint | 426871 | [426871-hardpoint.json](./426871-hardpoint.json) |
@@ -6366,7 +6365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hentai Tales: Sex Apartment | 275532 | [275532-hentai-tales-sex-apartment.json](./275532-hentai-tales-sex-apartment.json) |
 | Hentai Tales: Sexual Guidance Class | 369301 | [369301-hentai-tales-sexual-guidance-class.json](./369301-hentai-tales-sexual-guidance-class.json) |
 | Hentai Tales: Sin City of Lust | 411198 | [411198-hentai-tales-sin-city-of-lust.json](./411198-hentai-tales-sin-city-of-lust.json) |
-| Hentai Tales: Sister Inferno | 428094 | [428094-hentai-tales-sister-inferno.json](./428094-hentai-tales-sister-inferno.json) |
 | Hentai Tales: Strange Land Apaku | 312721 | [312721-hentai-tales-strange-land-apaku.json](./312721-hentai-tales-strange-land-apaku.json) |
 | Hentai Tales: Succubus Utopia | 286140 | [286140-hentai-tales-succubus-utopia.json](./286140-hentai-tales-succubus-utopia.json) |
 | Hentai Tales: Taboo Sisters | 340456 | [340456-hentai-tales-taboo-sisters.json](./340456-hentai-tales-taboo-sisters.json) |
@@ -11593,7 +11591,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hordelicious | 34929 | [34929-hordelicious.json](./34929-hordelicious.json) |
 | Hordelight | 427578 | [427578-hordelight.json](./427578-hordelight.json) |
 | Hordelord | 346021 | [346021-hordelord.json](./346021-hordelord.json) |
-| HordeNight | 427948 | [427948-hordenight.json](./427948-hordenight.json) |
 | Hordes of Chaos X | 268759 | [268759-hordes-of-chaos-x.json](./268759-hordes-of-chaos-x.json) |
 | Hordes of Enemies Bundle | 331524 | [331524-hordes-of-enemies-bundle.json](./331524-hordes-of-enemies-bundle.json) |
 | Hordes of Hunger | 244839 | [244839-hordes-of-hunger.json](./244839-hordes-of-hunger.json) |
@@ -13184,7 +13181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Howl | 256476 | [256476-howl.json](./256476-howl.json) |
 | Howl | 31710 | [31710-howl.json](./31710-howl.json) |
 | Howl | 399756 | [399756-howl.json](./399756-howl.json) |
-| Howl of Heavens | 428072 | [428072-howl-of-heavens.json](./428072-howl-of-heavens.json) |
 | Howl of Iron | 230926 | [230926-howl-of-iron.json](./230926-howl-of-iron.json) |
 | Howlbreath | 219837 | [219837-howlbreath.json](./219837-howlbreath.json) |
 | Howling Dogs | 62648 | [62648-howling-dogs.json](./62648-howling-dogs.json) |
@@ -13390,7 +13386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huey | 109147 | [109147-huey.json](./109147-huey.json) |
 | Huey | 90247 | [90247-huey.json](./90247-huey.json) |
 | Hufu Riding and Shooting | 253430 | [253430-hufu-riding-and-shooting.json](./253430-hufu-riding-and-shooting.json) |
-| Hufvudsta | 427972 | [427972-hufvudsta.json](./427972-hufvudsta.json) |
 | Hug & Betray | 416851 | [416851-hug-and-betray.json](./416851-hug-and-betray.json) |
 | Hug Arena | 334444 | [334444-hug-arena.json](./334444-hug-arena.json) |
 | Hug Factory | 403440 | [403440-hug-factory.json](./403440-hug-factory.json) |
@@ -13696,7 +13691,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hundred Fires: The Rising of Red Star - Episode 3 | 264808 | [264808-hundred-fires-the-rising-of-red-star-episode-3.json](./264808-hundred-fires-the-rising-of-red-star-episode-3.json) |
 | Hundred Fires: The Rising of Red Star Episode 2 | 400067 | [400067-hundred-fires-the-rising-of-red-star-episode-2.json](./400067-hundred-fires-the-rising-of-red-star-episode-2.json) |
 | Hundred Furious Fist Momoko: Wonderful Pink 2 | 228710 | [228710-hundred-furious-fist-momoko-wonderful-pink-2.json](./228710-hundred-furious-fist-momoko-wonderful-pink-2.json) |
-| Hundred Metres Back | 427986 | [427986-hundred-metres-back.json](./427986-hundred-metres-back.json) |
 | Hundred Nights: DIFU | 395236 | [395236-hundred-nights-difu.json](./395236-hundred-nights-difu.json) |
 | Hundred Soul | 124463 | [124463-hundred-soul.json](./124463-hundred-soul.json) |
 | Hundred Soul: The Last Savior | 174678 | [174678-hundred-soul-the-last-savior.json](./174678-hundred-soul-the-last-savior.json) |
@@ -14571,7 +14565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper//Echo | 206911 | [206911-hyper-echo.json](./206911-hyper-echo.json) |
 | Hyperaction | 152478 | [152478-hyperaction.json](./152478-hyperaction.json) |
 | Hyperacusis | 310327 | [310327-hyperacusis.json](./310327-hyperacusis.json) |
-| Hyperarousal | 427971 | [427971-hyperarousal.json](./427971-hyperarousal.json) |
 | Hyperbahn | 236993 | [236993-hyperbahn.json](./236993-hyperbahn.json) |
 | Hyperball | 115084 | [115084-hyperball.json](./115084-hyperball.json) |
 | Hyperball Tachyon | 192533 | [192533-hyperball-tachyon.json](./192533-hyperball-tachyon.json) |
