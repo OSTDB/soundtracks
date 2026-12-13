@@ -3536,7 +3536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pathfinders: Lost at Sea | 222718 | [222718-pathfinders-lost-at-sea.json](./222718-pathfinders-lost-at-sea.json) |
 | Pathfinders: Memories | 133051 | [133051-pathfinders-memories.json](./133051-pathfinders-memories.json) |
 | Pathfinders: Mini Words | 158830 | [158830-pathfinders-mini-words.json](./158830-pathfinders-mini-words.json) |
-| Pathfinding | 428443 | [428443-pathfinding.json](./428443-pathfinding.json) |
 | Pathless Maze TD | 352293 | [352293-pathless-maze-td.json](./352293-pathless-maze-td.json) |
 | Pathless Woods | 172705 | [172705-pathless-woods.json](./172705-pathless-woods.json) |
 | Pathmaker | 170316 | [170316-pathmaker.json](./170316-pathmaker.json) |
@@ -5166,7 +5165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfore the Perforien Request | 372416 | [372416-perfore-the-perforien-request.json](./372416-perfore-the-perforien-request.json) |
 | Performan | 40405 | [40405-performan.json](./40405-performan.json) |
 | Performance Improvement Plan | 421007 | [421007-performance-improvement-plan.json](./421007-performance-improvement-plan.json) |
-| Performance Review: Survivor | 428440 | [428440-performance-review-survivor.json](./428440-performance-review-survivor.json) |
 | Performer | 150341 | [150341-performer.json](./150341-performer.json) |
 | Performous | 63242 | [63242-performous.json](./63242-performous.json) |
 | Perfumare | 179864 | [179864-perfumare.json](./179864-perfumare.json) |
@@ -5455,14 +5453,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Persona Q2: New Cinema Labyrinth - Showtime Premium Edition | 136347 | [136347-persona-q2-new-cinema-labyrinth-showtime-premium-edition.json](./136347-persona-q2-new-cinema-labyrinth-showtime-premium-edition.json) |
 | Persona5: The Phantom X | 242315 | [242315-persona5-the-phantom-x.json](./242315-persona5-the-phantom-x.json) |
 | Persona5: The Phantom X - Blissful Mix | 413741 | [413741-persona5-the-phantom-x-blissful-mix.json](./413741-persona5-the-phantom-x-blissful-mix.json) |
-| Persona5: The Phantom X - Faith Held Close | 428450 | [428450-persona5-the-phantom-x-faith-held-close.json](./428450-persona5-the-phantom-x-faith-held-close.json) |
 | Persona5: The Phantom X - Fist of Phantom Star | 413469 | [413469-persona5-the-phantom-x-fist-of-phantom-star.json](./413469-persona5-the-phantom-x-fist-of-phantom-star.json) |
 | Persona5: The Phantom X - Flawless Hacker | 427095 | [427095-persona5-the-phantom-x-flawless-hacker.json](./427095-persona5-the-phantom-x-flawless-hacker.json) |
-| Persona5: The Phantom X - Howdy Hey | 428441 | [428441-persona5-the-phantom-x-howdy-hey.json](./428441-persona5-the-phantom-x-howdy-hey.json) |
 | Persona5: The Phantom X - Le Rouge et le Noir | 428015 | [428015-persona5-the-phantom-x-le-rouge-et-le-noir.json](./428015-persona5-the-phantom-x-le-rouge-et-le-noir.json) |
 | Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Phase 1 | 413924 | [413924-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-1.json](./413924-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-1.json) |
 | Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Phase 2 | 415618 | [415618-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-2.json](./415618-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-2.json) |
-| Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Phase 3 | 428405 | [428405-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-3.json](./428405-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-3.json) |
 | Persona5: The Phantom X - Summer! Swimsuits! Sea Time! Part One | 414863 | [414863-persona5-the-phantom-x-summer-swimsuits-sea-time-part-one.json](./414863-persona5-the-phantom-x-summer-swimsuits-sea-time-part-one.json) |
 | Persona5: The Phantom X - Summer! Swimsuits! Sea Time! Part Two | 415615 | [415615-persona5-the-phantom-x-summer-swimsuits-sea-time-part-two.json](./415615-persona5-the-phantom-x-summer-swimsuits-sea-time-part-two.json) |
 | Persona5: The Phantom X - Swords and Roses | 427203 | [427203-persona5-the-phantom-x-swords-and-roses.json](./427203-persona5-the-phantom-x-swords-and-roses.json) |
@@ -5576,7 +5571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Hospital | 85342 | [85342-pet-hospital.json](./85342-pet-hospital.json) |
 | Pet Hospital Vet Clinic Animal Vet Pet Doctor Game | 102469 | [102469-pet-hospital-vet-clinic-animal-vet-pet-doctor-game.json](./102469-pet-hospital-vet-clinic-animal-vet-pet-doctor-game.json) |
 | Pet Hotel Tycoon | 25066 | [25066-pet-hotel-tycoon.json](./25066-pet-hotel-tycoon.json) |
-| Pet Human | 428415 | [428415-pet-human.json](./428415-pet-human.json) |
 | Pet idle | 189005 | [189005-pet-idle.json](./189005-pet-idle.json) |
 | Pet in TV | 85916 | [85916-pet-in-tv.json](./85916-pet-in-tv.json) |
 | Pet Inn 3D | 85341 | [85341-pet-inn-3d.json](./85341-pet-inn-3d.json) |
@@ -5633,7 +5627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Squad Racing | 72397 | [72397-pet-squad-racing.json](./72397-pet-squad-racing.json) |
 | Pet Store Panic | 32789 | [32789-pet-store-panic.json](./32789-pet-store-panic.json) |
 | Pet Street Story | 373691 | [373691-pet-street-story.json](./373691-pet-street-story.json) |
-| Pet That Dog | 428399 | [428399-pet-that-dog.json](./428399-pet-that-dog.json) |
 | Pet That VTuber! | 403799 | [403799-pet-that-vtuber.json](./403799-pet-that-vtuber.json) |
 | Pet the Cat | 416978 | [416978-pet-the-cat.json](./416978-pet-the-cat.json) |
 | Pet the Dog? | 179587 | [179587-pet-the-dog.json](./179587-pet-the-dog.json) |
@@ -9354,7 +9347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Knights Online | 227375 | [227375-pixel-knights-online.json](./227375-pixel-knights-online.json) |
 | Pixel Legions | 132106 | [132106-pixel-legions.json](./132106-pixel-legions.json) |
 | Pixel Life | 119631 | [119631-pixel-life.json](./119631-pixel-life.json) |
-| Pixel Links | 428477 | [428477-pixel-links.json](./428477-pixel-links.json) |
 | Pixel Machines | 197724 | [197724-pixel-machines.json](./197724-pixel-machines.json) |
 | Pixel Madness | 175111 | [175111-pixel-madness.json](./175111-pixel-madness.json) |
 | Pixel Mage Quest | 179344 | [179344-pixel-mage-quest.json](./179344-pixel-mage-quest.json) |
@@ -10252,7 +10244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pizzapocalypse | 307230 | [307230-pizzapocalypse.json](./307230-pizzapocalypse.json) |
 | Pizzapocalypse 2 | 379971 | [379971-pizzapocalypse-2.json](./379971-pizzapocalypse-2.json) |
 | Pizzapoly | 423547 | [423547-pizzapoly.json](./423547-pizzapoly.json) |
-| Pizzarian: Tidy Up the Arcane Shop | 428581 | [428581-pizzarian-tidy-up-the-arcane-shop.json](./428581-pizzarian-tidy-up-the-arcane-shop.json) |
 | Pizzaro Project Deep Dish | 133319 | [133319-pizzaro-project-deep-dish.json](./133319-pizzaro-project-deep-dish.json) |
 | PizzaStore | 232594 | [232594-pizzastore.json](./232594-pizzastore.json) |
 | Pizzdile | 277319 | [277319-pizzdile.json](./277319-pizzdile.json) |
@@ -12842,7 +12833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon GS Chronicles | 163125 | [163125-pokemon-gs-chronicles.json](./163125-pokemon-gs-chronicles.json) |
 | Pokémon GS Vitro | 424149 | [424149-pokemon-gs-vitro.json](./424149-pokemon-gs-vitro.json) |
 | Pokemon GSC Card Flip | 335533 | [335533-pokemon-gsc-card-flip.json](./335533-pokemon-gsc-card-flip.json) |
-| Pokémon Happy Meal Digital Experience | 428481 | [428481-pokemon-happy-meal-digital-experience.json](./428481-pokemon-happy-meal-digital-experience.json) |
 | Pokémon Hardlove Gold | 412873 | [412873-pokemon-hardlove-gold.json](./412873-pokemon-hardlove-gold.json) |
 | Pokemon Heads & Tails | 240006 | [240006-pokemon-heads-and-tails.json](./240006-pokemon-heads-and-tails.json) |
 | Pokémon Heart & Soul | 376212 | [376212-pokemon-heart-and-soul.json](./376212-pokemon-heart-and-soul.json) |
@@ -14571,7 +14561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop'n Music Fever! | 78291 | [78291-popn-music-fever.json](./78291-popn-music-fever.json) |
 | Pop'n Music GB | 191417 | [191417-popn-music-gb.json](./191417-popn-music-gb.json) |
 | Pop'n Music GB: Animation Melody | 209619 | [209619-popn-music-gb-animation-melody.json](./209619-popn-music-gb-animation-melody.json) |
-| Pop'n Music Happy 30 | 428462 | [428462-popn-music-happy-30.json](./428462-popn-music-happy-30.json) |
 | Pop'n Music High Cheers | 380973 | [380973-popn-music-high-cheers.json](./380973-popn-music-high-cheers.json) |
 | Pop'n Music Iroha | 79935 | [79935-popn-music-iroha.json](./79935-popn-music-iroha.json) |
 | Pop'n Music Jam&Fizz | 364468 | [364468-popn-music-jam-and-fizz.json](./364468-popn-music-jam-and-fizz.json) |
@@ -14714,7 +14703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Popper | 60878 | [60878-popper.json](./60878-popper.json) |
 | Popper Lands Colony | 271606 | [271606-popper-lands-colony.json](./271606-popper-lands-colony.json) |
 | Poppet Quest | 358933 | [358933-poppet-quest.json](./358933-poppet-quest.json) |
-| Poppets & Plunder | 428433 | [428433-poppets-and-plunder.json](./428433-poppets-and-plunder.json) |
 | Poppi | 181301 | [181301-poppi.json](./181301-poppi.json) |
 | Poppie Land | 360133 | [360133-poppie-land.json](./360133-poppie-land.json) |
 | Poppin & Jupa: Pocket Adventure | 326853 | [326853-poppin-and-jupa-pocket-adventure.json](./326853-poppin-and-jupa-pocket-adventure.json) |
@@ -15936,7 +15924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Predator: Concrete Jungle | 5986 | [5986-predator-concrete-jungle.json](./5986-predator-concrete-jungle.json) |
 | Predator: Hunting Grounds | 118272 | [118272-predator-hunting-grounds.json](./118272-predator-hunting-grounds.json) |
 | Predator: Hunting Grounds - City Hunter Predator | 168758 | [168758-predator-hunting-grounds-city-hunter-predator.json](./168758-predator-hunting-grounds-city-hunter-predator.json) |
-| Predator: Hunting Grounds - Cleopatra Predator | 428422 | [428422-predator-hunting-grounds-cleopatra-predator.json](./428422-predator-hunting-grounds-cleopatra-predator.json) |
 | Predator: Hunting Grounds - Dante "Beast Mode" Jefferson | 168764 | [168764-predator-hunting-grounds-dante-beast-mode-jefferson.json](./168764-predator-hunting-grounds-dante-beast-mode-jefferson.json) |
 | Predator: Hunting Grounds - Digital Deluxe Edition | 132973 | [132973-predator-hunting-grounds-digital-deluxe-edition.json](./132973-predator-hunting-grounds-digital-deluxe-edition.json) |
 | Predator: Hunting Grounds - Dutch '87 | 168762 | [168762-predator-hunting-grounds-dutch-87.json](./168762-predator-hunting-grounds-dutch-87.json) |
@@ -17144,7 +17131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Private: Pornmania | 254545 | [254545-private-pornmania.json](./254545-private-pornmania.json) |
 | Privateer | 269222 | [269222-privateer.json](./269222-privateer.json) |
 | Privateer 2: The Darkening | 810 | [810-privateer-2-the-darkening.json](./810-privateer-2-the-darkening.json) |
-| Privateer 2: The Darkening - 30th Anniversary Edition | 428361 | [428361-privateer-2-the-darkening-30th-anniversary-edition.json](./428361-privateer-2-the-darkening-30th-anniversary-edition.json) |
 | Privateer Escape | 204790 | [204790-privateer-escape.json](./204790-privateer-escape.json) |
 | Privateers | 58288 | [58288-privateers.json](./58288-privateers.json) |
 | Privates | 77035 | [77035-privates.json](./77035-privates.json) |
@@ -18842,7 +18828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Projekt: Passion - Season 1 | 226989 | [226989-projekt-passion-season-1.json](./226989-projekt-passion-season-1.json) |
 | Projekt: Passion - Season 2 | 297187 | [297187-projekt-passion-season-2.json](./297187-projekt-passion-season-2.json) |
 | Projet Brouillon | 421662 | [421662-projet-brouillon.json](./421662-projet-brouillon.json) |
-| Projet Élysée | 428591 | [428591-projet-elysee.json](./428591-projet-elysee.json) |
 | Projeto Real | 272401 | [272401-projeto-real.json](./272401-projeto-real.json) |
 | Projeto Real: Rabbit the Pet | 286981 | [286981-projeto-real-rabbit-the-pet.json](./286981-projeto-real-rabbit-the-pet.json) |
 | Projeto Real: Treasure Map | 286250 | [286250-projeto-real-treasure-map.json](./286250-projeto-real-treasure-map.json) |
