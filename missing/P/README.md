@@ -5454,7 +5454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Persona5: The Phantom X - Blissful Mix | 413741 | [413741-persona5-the-phantom-x-blissful-mix.json](./413741-persona5-the-phantom-x-blissful-mix.json) |
 | Persona5: The Phantom X - Fist of Phantom Star | 413469 | [413469-persona5-the-phantom-x-fist-of-phantom-star.json](./413469-persona5-the-phantom-x-fist-of-phantom-star.json) |
 | Persona5: The Phantom X - Flawless Hacker | 427095 | [427095-persona5-the-phantom-x-flawless-hacker.json](./427095-persona5-the-phantom-x-flawless-hacker.json) |
-| Persona5: The Phantom X - Le Rouge et le Noir | 428015 | [428015-persona5-the-phantom-x-le-rouge-et-le-noir.json](./428015-persona5-the-phantom-x-le-rouge-et-le-noir.json) |
 | Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Phase 1 | 413924 | [413924-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-1.json](./413924-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-1.json) |
 | Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Phase 2 | 415618 | [415618-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-2.json](./415618-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-phase-2.json) |
 | Persona5: The Phantom X - Summer! Swimsuits! Sea Time! Part One | 414863 | [414863-persona5-the-phantom-x-summer-swimsuits-sea-time-part-one.json](./414863-persona5-the-phantom-x-summer-swimsuits-sea-time-part-one.json) |
@@ -11698,7 +11697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pluviophile | 145701 | [145701-pluviophile.json](./145701-pluviophile.json) |
 | Ply | 178950 | [178950-ply.json](./178950-ply.json) |
 | Plylbl | 333977 | [333977-plylbl.json](./333977-plylbl.json) |
-| Plyte | 428078 | [428078-plyte.json](./428078-plyte.json) |
 | Plyuk | 420432 | [420432-plyuk.json](./420432-plyuk.json) |
 | Plyxo Games | 393446 | [393446-plyxo-games.json](./393446-plyxo-games.json) |
 | PM-1 Inverse Universe | 126382 | [126382-pm-1-inverse-universe.json](./126382-pm-1-inverse-universe.json) |
@@ -16362,7 +16360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primal Carnage: Extinction - Ultimate Tyrant Pack | 274957 | [274957-primal-carnage-extinction-ultimate-tyrant-pack.json](./274957-primal-carnage-extinction-ultimate-tyrant-pack.json) |
 | Primal Carnage: Genesis | 80564 | [80564-primal-carnage-genesis.json](./80564-primal-carnage-genesis.json) |
 | Primal Chronicles | 336618 | [336618-primal-chronicles.json](./336618-primal-chronicles.json) |
-| Primal Clicker | 427982 | [427982-primal-clicker.json](./427982-primal-clicker.json) |
 | Primal Dinosaur Shooter: Dino Killer | 374672 | [374672-primal-dinosaur-shooter-dino-killer.json](./374672-primal-dinosaur-shooter-dino-killer.json) |
 | Primal Dominion | 148664 | [148664-primal-dominion.json](./148664-primal-dominion.json) |
 | Primal Dungeon | 158008 | [158008-primal-dungeon.json](./158008-primal-dungeon.json) |
@@ -19052,7 +19049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protocol Endfall | 159834 | [159834-protocol-endfall.json](./159834-protocol-endfall.json) |
 | Protocol Five | 298206 | [298206-protocol-five.json](./298206-protocol-five.json) |
 | Protocol Last Life | 112369 | [112369-protocol-last-life.json](./112369-protocol-last-life.json) |
-| Protocol Meltdown | 427984 | [427984-protocol-meltdown.json](./427984-protocol-meltdown.json) |
 | Protocol Nadir | 367940 | [367940-protocol-nadir.json](./367940-protocol-nadir.json) |
 | Protocol Nightmare | 385659 | [385659-protocol-nightmare.json](./385659-protocol-nightmare.json) |
 | Protocol Non-Human | 267720 | [267720-protocol-non-human.json](./267720-protocol-non-human.json) |
@@ -20430,7 +20426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Push Ops | 192338 | [192338-push-ops.json](./192338-push-ops.json) |
 | Push Out | 200319 | [200319-push-out.json](./200319-push-out.json) |
 | Push Over | 37244 | [37244-push-over.json](./37244-push-over.json) |
-| Push Pray Devote | 428071 | [428071-push-pray-devote.json](./428071-push-pray-devote.json) |
 | Push Pull | 115442 | [115442-push-pull.json](./115442-push-pull.json) |
 | Push Push | 374199 | [374199-push-push.json](./374199-push-push.json) |
 | Push Push Boom | 284291 | [284291-push-push-boom.json](./284291-push-push-boom.json) |
