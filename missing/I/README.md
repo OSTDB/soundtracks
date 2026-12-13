@@ -1845,6 +1845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Regenerator | 408041 | [408041-idle-regenerator.json](./408041-idle-regenerator.json) |
 | Idle Research | 190065 | [190065-idle-research.json](./190065-idle-research.json) |
 | Idle Research 2 | 329460 | [329460-idle-research-2.json](./329460-idle-research-2.json) |
+| Idle Rift RPG | 434824 | [434824-idle-rift-rpg.json](./434824-idle-rift-rpg.json) |
 | Idle Robot: Build Your Own Mecha | 199940 | [199940-idle-robot-build-your-own-mecha.json](./199940-idle-robot-build-your-own-mecha.json) |
 | Idle Roboto | 152888 | [152888-idle-roboto.json](./152888-idle-roboto.json) |
 | Idle Robots | 255795 | [255795-idle-robots.json](./255795-idle-robots.json) |
