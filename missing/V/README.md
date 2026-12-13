@@ -1904,7 +1904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Very Bad Company | 196617 | [196617-very-bad-company.json](./196617-very-bad-company.json) |
 | Very Bad Dreams | 269860 | [269860-very-bad-dreams.json](./269860-very-bad-dreams.json) |
 | Very Busy Business Owner | 433923 | [433923-very-busy-business-owner.json](./433923-very-busy-business-owner.json) |
-| Very Chinese Time in My Life | 428457 | [428457-very-chinese-time-in-my-life.json](./428457-very-chinese-time-in-my-life.json) |
 | Very Dungeon | 181150 | [181150-very-dungeon.json](./181150-very-dungeon.json) |
 | Very Hard Game | 278499 | [278499-very-hard-game.json](./278499-very-hard-game.json) |
 | Very Human Doctor | 416822 | [416822-very-human-doctor.json](./416822-very-human-doctor.json) |
@@ -2979,8 +2978,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Tennis: World Tour | 22312 | [22312-virtua-tennis-world-tour.json](./22312-virtua-tennis-world-tour.json) |
 | Virtua Unlimited Project | 206432 | [206432-virtua-unlimited-project.json](./206432-virtua-unlimited-project.json) |
 | Virtua Volleyball | 195122 | [195122-virtua-volleyball.json](./195122-virtua-volleyball.json) |
-| Virtuacall | 428368 | [428368-virtuacall.json](./428368-virtuacall.json) |
-| Virtuacall 2 | 428372 | [428372-virtuacall-2.json](./428372-virtuacall-2.json) |
 | Virtuacall S | 131239 | [131239-virtuacall-s.json](./131239-virtuacall-s.json) |
 | VirtuaCreature | 105689 | [105689-virtuacreature.json](./105689-virtuacreature.json) |
 | Virtual ABC Journey | 367676 | [367676-virtual-abc-journey.json](./367676-virtual-abc-journey.json) |
