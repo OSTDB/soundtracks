@@ -8906,7 +8906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirouette | 128828 | [128828-pirouette.json](./128828-pirouette.json) |
 | Pisces | 109444 | [109444-pisces.json](./109444-pisces.json) |
 | Piscirazzi | 244144 | [244144-piscirazzi.json](./244144-piscirazzi.json) |
-| Piscis | 428242 | [428242-piscis.json](./428242-piscis.json) |
 | Piscis x Machina 4.44 You are Fish | 358446 | [358446-piscis-x-machina-4-44-you-are-fish.json](./358446-piscis-x-machina-4-44-you-are-fish.json) |
 | Piske & Usagi's Short Trip | 263570 | [263570-piske-and-usagis-short-trip.json](./263570-piske-and-usagis-short-trip.json) |
 | Piso 13 | 419402 | [419402-piso-13.json](./419402-piso-13.json) |
