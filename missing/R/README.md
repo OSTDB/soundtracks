@@ -649,7 +649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rad Venture | 215204 | [215204-rad-venture.json](./215204-rad-venture.json) |
 | Rad Warrior | 26408 | [26408-rad-warrior.json](./26408-rad-warrior.json) |
 | Rad-Challenge 07 | 93235 | [93235-rad-challenge-07.json](./93235-rad-challenge-07.json) |
-| RAD: Ascension | 428211 | [428211-rad-ascension.json](./428211-rad-ascension.json) |
 | Rad: Before the Adventure | 183470 | [183470-rad-before-the-adventure.json](./183470-rad-before-the-adventure.json) |
 | RAD: Rise After Destruction | 417649 | [417649-rad-rise-after-destruction.json](./417649-rad-rise-after-destruction.json) |
 | Rada Quest | 239367 | [239367-rada-quest.json](./239367-rada-quest.json) |
@@ -3077,7 +3076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re:Pik 3 Deluxe | 313361 | [313361-re-pik-3-deluxe.json](./313361-re-pik-3-deluxe.json) |
 | Re:play | 337342 | [337342-re-play.json](./337342-re-play.json) |
 | Re:Play | 358648 | [358648-re-play.json](./358648-re-play.json) |
-| Re:Re:Re:Respawn | 428333 | [428333-re-re-re-respawn.json](./428333-re-re-re-respawn.json) |
 | Re:Red | 415332 | [415332-re-red.json](./415332-re-red.json) |
 | Re:Rite | 402518 | [402518-re-rite.json](./402518-re-rite.json) |
 | Re:Run | 154633 | [154633-re-run.json](./154633-re-run.json) |
@@ -4398,7 +4396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Dog: Superior Firepower | 45835 | [45835-red-dog-superior-firepower.json](./45835-red-dog-superior-firepower.json) |
 | Red Door Yellow Door | 399550 | [399550-red-door-yellow-door.json](./399550-red-door-yellow-door.json) |
 | Red Door Ylw Door | 308556 | [308556-red-door-ylw-door.json](./308556-red-door-ylw-door.json) |
-| Red Door: Horror Maze | 428178 | [428178-red-door-horror-maze.json](./428178-red-door-horror-maze.json) |
 | Red Dot: Front Line | 227166 | [227166-red-dot-front-line.json](./227166-red-dot-front-line.json) |
 | Red Dove | 343155 | [343155-red-dove.json](./343155-red-dove.json) |
 | Red Dragon Rampage | 178366 | [178366-red-dragon-rampage.json](./178366-red-dragon-rampage.json) |
@@ -8773,7 +8770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ringwold: The Last Collector | 414275 | [414275-ringwold-the-last-collector.json](./414275-ringwold-the-last-collector.json) |
 | Ringworld: Revenge of the Patriarch | 46727 | [46727-ringworld-revenge-of-the-patriarch.json](./46727-ringworld-revenge-of-the-patriarch.json) |
 | Ringwyrm | 410985 | [410985-ringwyrm.json](./410985-ringwyrm.json) |
-| Rinha de Waifus | 428215 | [428215-rinha-de-waifus.json](./428215-rinha-de-waifus.json) |
 | Rinji Shuuden | 222085 | [222085-rinji-shuuden.json](./222085-rinji-shuuden.json) |
 | Rinkan Gakkou | 77449 | [77449-rinkan-gakkou.json](./77449-rinkan-gakkou.json) |
 | Rinlo | 133133 | [133133-rinlo.json](./133133-rinlo.json) |
@@ -12536,7 +12532,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rooms | 260280 | [260280-rooms.json](./260280-rooms.json) |
 | Rooms | 265556 | [265556-rooms.json](./265556-rooms.json) |
 | Rooms | 388930 | [388930-rooms.json](./388930-rooms.json) |
-| Rooms | 428307 | [428307-rooms.json](./428307-rooms.json) |
 | Rooms of Doom | 241114 | [241114-rooms-of-doom.json](./241114-rooms-of-doom.json) |
 | Rooms of Dread | 232027 | [232027-rooms-of-dread.json](./232027-rooms-of-dread.json) |
 | Rooms of Realities | 198434 | [198434-rooms-of-realities.json](./198434-rooms-of-realities.json) |
