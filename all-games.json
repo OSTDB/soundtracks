@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-13T08:45:55.207Z",
-  "total_soundtracks": 4090,
+  "generated_at": "2026-12-13T11:55:52.688Z",
+  "total_soundtracks": 4091,
   "games": [
     {
       "igdb_id": 292844,
@@ -29499,6 +29499,20 @@
         {
           "album_name": "Need for Speed: Underground (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Q2lxZxlCweUaM29KGN9oc",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 428114,
+      "game_name": "Negative Space",
+      "game_url": "https://ostdb.net/games/negative-space",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e48574060032615b5c35ac9",
+      "albums": [
+        {
+          "album_name": "Negative Space Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4TlKAAjlSMfTgElNq13uBm",
           "apple_music_url": "",
           "album_link_url": ""
         }
