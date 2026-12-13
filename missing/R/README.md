@@ -2805,6 +2805,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rayman Legends Challenges App | 2925 | [2925-rayman-legends-challenges-app.json](./2925-rayman-legends-challenges-app.json) |
 | Rayman Legends Retold | 404044 | [404044-rayman-legends-retold.json](./404044-rayman-legends-retold.json) |
 | Rayman Legends Retold - Launch Edition | 422004 | [422004-rayman-legends-retold-launch-edition.json](./422004-rayman-legends-retold-launch-edition.json) |
+| Rayman Legends Retold: Deluxe Edition | 434618 | [434618-rayman-legends-retold-deluxe-edition.json](./434618-rayman-legends-retold-deluxe-edition.json) |
 | Rayman Legends: Definitive Edition | 27239 | [27239-rayman-legends-definitive-edition.json](./27239-rayman-legends-definitive-edition.json) |
 | Rayman Legends/Rayman Origins | 138688 | [138688-rayman-legends-rayman-origins.json](./138688-rayman-legends-rayman-origins.json) |
 | Rayman Lum'o'Grams | 330064 | [330064-rayman-lumograms.json](./330064-rayman-lumograms.json) |
@@ -10833,6 +10834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocket League: Ultimate Edition | 106682 | [106682-rocket-league-ultimate-edition.json](./106682-rocket-league-ultimate-edition.json) |
 | Rocket League: Whiplash | 279244 | [279244-rocket-league-whiplash.json](./279244-rocket-league-whiplash.json) |
 | Rocket League: Xbox Customization Pack | 399987 | [399987-rocket-league-xbox-customization-pack.json](./399987-rocket-league-xbox-customization-pack.json) |
+| Rocket League: Yuletide Frost Boost | 434630 | [434630-rocket-league-yuletide-frost-boost.json](./434630-rocket-league-yuletide-frost-boost.json) |
 | Rocket Lift | 255178 | [255178-rocket-lift.json](./255178-rocket-lift.json) |
 | Rocket Man | 152089 | [152089-rocket-man.json](./152089-rocket-man.json) |
 | Rocket Man | 315331 | [315331-rocket-man.json](./315331-rocket-man.json) |
