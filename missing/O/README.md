@@ -1613,7 +1613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Olber's Paradox | 392816 | [392816-olbers-paradox.json](./392816-olbers-paradox.json) |
 | Old Adventure | 76374 | [76374-old-adventure.json](./76374-old-adventure.json) |
 | Old Bira's Farm | 234844 | [234844-old-biras-farm.json](./234844-old-biras-farm.json) |
-| Old Bones | 428056 | [428056-old-bones.json](./428056-old-bones.json) |
 | Old Boy | 251762 | [251762-old-boy.json](./251762-old-boy.json) |
 | Old Car Crusher Crane & Dump Truck Driver | 99721 | [99721-old-car-crusher-crane-and-dump-truck-driver.json](./99721-old-car-crusher-crane-and-dump-truck-driver.json) |
 | Old Coin Pusher Friends | 172958 | [172958-old-coin-pusher-friends.json](./172958-old-coin-pusher-friends.json) |
@@ -1720,7 +1719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oldfartenstein 3D | 255375 | [255375-oldfartenstein-3d.json](./255375-oldfartenstein-3d.json) |
 | OldGrad | 88141 | [88141-oldgrad.json](./88141-oldgrad.json) |
 | OldHeart Online | 397170 | [397170-oldheart-online.json](./397170-oldheart-online.json) |
-| Oldies | 427995 | [427995-oldies.json](./427995-oldies.json) |
 | Oldish Stuff | 348521 | [348521-oldish-stuff.json](./348521-oldish-stuff.json) |
 | Oldlympics | 421771 | [421771-oldlympics.json](./421771-oldlympics.json) |
 | Oldorf's Revenge | 24847 | [24847-oldorfs-revenge.json](./24847-oldorfs-revenge.json) |
@@ -3860,7 +3858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OpenJade: Prince of Persia - The Sands of Time | 426035 | [426035-openjade-prince-of-persia-the-sands-of-time.json](./426035-openjade-prince-of-persia-the-sands-of-time.json) |
 | OpenJade: Prince of Persia - The Two Thrones | 426037 | [426037-openjade-prince-of-persia-the-two-thrones.json](./426037-openjade-prince-of-persia-the-two-thrones.json) |
 | OpenJade: Prince of Persia - Warrior Within | 426036 | [426036-openjade-prince-of-persia-warrior-within.json](./426036-openjade-prince-of-persia-warrior-within.json) |
-| OpenLara | 428028 | [428028-openlara.json](./428028-openlara.json) |
 | Openlid | 257193 | [257193-openlid.json](./257193-openlid.json) |
 | OpenLoco | 138233 | [138233-openloco.json](./138233-openloco.json) |
 | OpenMadoola | 403283 | [403283-openmadoola.json](./403283-openmadoola.json) |
@@ -5221,7 +5218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otherworld Legends: Ourania | 274598 | [274598-otherworld-legends-ourania.json](./274598-otherworld-legends-ourania.json) |
 | Otherworld Legends: Sinistar Ruthven | 274600 | [274600-otherworld-legends-sinistar-ruthven.json](./274600-otherworld-legends-sinistar-ruthven.json) |
 | Otherworld Legends: Skin - Mint & Sea Salt Millefeuille | 279978 | [279978-otherworld-legends-skin-mint-and-sea-salt-millefeuille.json](./279978-otherworld-legends-skin-mint-and-sea-salt-millefeuille.json) |
-| Otherworld Legends: Skin - Plebiosaur | 427946 | [427946-otherworld-legends-skin-plebiosaur.json](./427946-otherworld-legends-skin-plebiosaur.json) |
 | Otherworld Legends: Skin - Striker Dragoneer | 286984 | [286984-otherworld-legends-skin-striker-dragoneer.json](./286984-otherworld-legends-skin-striker-dragoneer.json) |
 | Otherworld Legends: Skin - Sunclipse | 286985 | [286985-otherworld-legends-skin-sunclipse.json](./286985-otherworld-legends-skin-sunclipse.json) |
 | Otherworld Legends: Skin - The Unreturning | 361892 | [361892-otherworld-legends-skin-the-unreturning.json](./361892-otherworld-legends-skin-the-unreturning.json) |
