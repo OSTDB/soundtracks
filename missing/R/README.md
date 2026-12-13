@@ -3168,7 +3168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ReactorX | 138917 | [138917-reactorx.json](./138917-reactorx.json) |
 | ReactorX 2 | 234363 | [234363-reactorx-2.json](./234363-reactorx-2.json) |
 | ReactorX 3 | 331906 | [331906-reactorx-3.json](./331906-reactorx-3.json) |
-| ReactorX 4 | 428427 | [428427-reactorx-4.json](./428427-reactorx-4.json) |
 | Reactoryx | 330375 | [330375-reactoryx.json](./330375-reactoryx.json) |
 | Read and Learn Bible | 209232 | [209232-read-and-learn-bible.json](./209232-read-and-learn-bible.json) |
 | Read Only Memories: Double Pack | 323983 | [323983-read-only-memories-double-pack.json](./323983-read-only-memories-double-pack.json) |
@@ -3584,7 +3583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RealityMinds | 165651 | [165651-realityminds.json](./165651-realityminds.json) |
 | Realization | 345438 | [345438-realization.json](./345438-realization.json) |
 | Realize | 131410 | [131410-realize.json](./131410-realize.json) |
-| Realize in Peace | 428553 | [428553-realize-in-peace.json](./428553-realize-in-peace.json) |
 | Realize Me | 307873 | [307873-realize-me.json](./307873-realize-me.json) |
 | Really Another True | 192858 | [192858-really-another-true.json](./192858-really-another-true.json) |
 | Really Bad Chess | 56131 | [56131-really-bad-chess.json](./56131-really-bad-chess.json) |
@@ -4854,7 +4852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RedLine Racer | 39508 | [39508-redline-racer.json](./39508-redline-racer.json) |
 | Redline Racing | 263056 | [263056-redline-racing.json](./263056-redline-racing.json) |
 | Redline Racing GTS | 216058 | [216058-redline-racing-gts.json](./216058-redline-racing-gts.json) |
-| Redline Recompiled | 428563 | [428563-redline-recompiled.json](./428563-redline-recompiled.json) |
 | Redline Royale | 237633 | [237633-redline-royale.json](./237633-redline-royale.json) |
 | Redline Rumble | 388120 | [388120-redline-rumble.json](./388120-redline-rumble.json) |
 | Redline Rush | 242003 | [242003-redline-rush.json](./242003-redline-rush.json) |
@@ -5414,7 +5411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rekesh Gaal | 292232 | [292232-rekesh-gaal.json](./292232-rekesh-gaal.json) |
 | Rekindle | 155922 | [155922-rekindle.json](./155922-rekindle.json) |
 | Rekindle | 318709 | [318709-rekindle.json](./318709-rekindle.json) |
-| Rekindle: Dark Tidy Up | 428437 | [428437-rekindle-dark-tidy-up.json](./428437-rekindle-dark-tidy-up.json) |
 | Rekindled | 404192 | [404192-rekindled.json](./404192-rekindled.json) |
 | Rekindled | 424019 | [424019-rekindled.json](./424019-rekindled.json) |
 | Rekindled Trails | 342079 | [342079-rekindled-trails.json](./342079-rekindled-trails.json) |
@@ -8160,6 +8156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ricochet Xtreme | 70421 | [70421-ricochet-xtreme.json](./70421-ricochet-xtreme.json) |
 | Ricochet: Lost Worlds | 28987 | [28987-ricochet-lost-worlds.json](./28987-ricochet-lost-worlds.json) |
 | Ricochlime | 346013 | [346013-ricochlime.json](./346013-ricochlime.json) |
+| Ricochord | 433984 | [433984-ricochord.json](./433984-ricochord.json) |
 | RicoGraph | 177868 | [177868-ricograph.json](./177868-ricograph.json) |
 | Riddick Bowe Boxing | 365636 | [365636-riddick-bowe-boxing.json](./365636-riddick-bowe-boxing.json) |
 | Riddick Bowe Boxing | 365637 | [365637-riddick-bowe-boxing.json](./365637-riddick-bowe-boxing.json) |
@@ -8839,6 +8836,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rip N Ship Simulator | 415279 | [415279-rip-n-ship-simulator.json](./415279-rip-n-ship-simulator.json) |
 | Rip Off | 18742 | [18742-rip-off.json](./18742-rip-off.json) |
 | RIP Party | 375806 | [375806-rip-party.json](./375806-rip-party.json) |
+| Rip Rally | 433977 | [433977-rip-rally.json](./433977-rip-rally.json) |
 | Rip them Off | 136851 | [136851-rip-them-off.json](./136851-rip-them-off.json) |
 | RIP Trilogy | 27790 | [27790-rip-trilogy.json](./27790-rip-trilogy.json) |
 | Rip Van Bubsy | 269835 | [269835-rip-van-bubsy.json](./269835-rip-van-bubsy.json) |
@@ -9659,7 +9657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Rash 3D | 45012 | [45012-road-rash-3d.json](./45012-road-rash-3d.json) |
 | Road Rash 64 | 3589 | [3589-road-rash-64.json](./3589-road-rash-64.json) |
 | Road Rash III | 199014 | [199014-road-rash-iii.json](./199014-road-rash-iii.json) |
-| Road Rash: 30th Anniversary Edition | 428364 | [428364-road-rash-30th-anniversary-edition.json](./428364-road-rash-30th-anniversary-edition.json) |
 | Road Rash: Jailbreak | 44897 | [44897-road-rash-jailbreak.json](./44897-road-rash-jailbreak.json) |
 | Road Rash: Jailbreak | 49178 | [49178-road-rash-jailbreak.json](./49178-road-rash-jailbreak.json) |
 | Road Redemption | 11602 | [11602-road-redemption.json](./11602-road-redemption.json) |
@@ -10877,7 +10874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocket Rush | 427978 | [427978-rocket-rush.json](./427978-rocket-rush.json) |
 | Rocket Rush | 99633 | [99633-rocket-rush.json](./99633-rocket-rush.json) |
 | Rocket Science | 232417 | [232417-rocket-science.json](./232417-rocket-science.json) |
-| Rocket Scrapyard | 428479 | [428479-rocket-scrapyard.json](./428479-rocket-scrapyard.json) |
 | Rocket Shipment | 129615 | [129615-rocket-shipment.json](./129615-rocket-shipment.json) |
 | Rocket Shooter | 33297 | [33297-rocket-shooter.json](./33297-rocket-shooter.json) |
 | Rocket Shooting | 403001 | [403001-rocket-shooting.json](./403001-rocket-shooting.json) |
@@ -14565,7 +14561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rurouni Kenshin: Meiji Kenkaku Romantan - Saisen | 42838 | [42838-rurouni-kenshin-meiji-kenkaku-romantan-saisen.json](./42838-rurouni-kenshin-meiji-kenkaku-romantan-saisen.json) |
 | Ruru's Christmas Run | 184738 | [184738-rurus-christmas-run.json](./184738-rurus-christmas-run.json) |
 | Ruruli Ra Rura | 45950 | [45950-ruruli-ra-rura.json](./45950-ruruli-ra-rura.json) |
-| Rus: Source | 428480 | [428480-rus-source.json](./428480-rus-source.json) |
 | Rusa Odyssey | 159783 | [159783-rusa-odyssey.json](./159783-rusa-odyssey.json) |
 | Rusalka Wrath | 427218 | [427218-rusalka-wrath.json](./427218-rusalka-wrath.json) |
 | Rush | 131541 | [131541-rush.json](./131541-rush.json) |
