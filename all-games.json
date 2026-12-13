@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-13T00:25:54.828Z",
-  "total_soundtracks": 4089,
+  "generated_at": "2026-12-13T08:45:55.207Z",
+  "total_soundtracks": 4090,
   "games": [
     {
       "igdb_id": 292844,
@@ -32629,6 +32629,20 @@
         {
           "album_name": "Pinstripe (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/75Jm2bbDGtvf3gYdzng04E",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 428242,
+      "game_name": "Piscis",
+      "game_url": "https://ostdb.net/games/piscis",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273907989a36092759c97c3cdd1",
+      "albums": [
+        {
+          "album_name": "Piscis (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1FtGCSOhHXIv5aKKtX73zd",
           "apple_music_url": "",
           "album_link_url": ""
         }
