@@ -1171,7 +1171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Balls | 263474 | [263474-magic-balls.json](./263474-magic-balls.json) |
 | Magic Barrage | 61815 | [61815-magic-barrage.json](./61815-magic-barrage.json) |
 | Magic Barrage - Bitferno | 36142 | [36142-magic-barrage-bitferno.json](./36142-magic-barrage-bitferno.json) |
-| Magic Battle | 427980 | [427980-magic-battle.json](./427980-magic-battle.json) |
 | Magic Battle Hasamuncho | 253760 | [253760-magic-battle-hasamuncho.json](./253760-magic-battle-hasamuncho.json) |
 | Magic Bean | 245154 | [245154-magic-bean.json](./245154-magic-bean.json) |
 | Magic Bean | 270997 | [270997-magic-bean.json](./270997-magic-bean.json) |
@@ -2102,7 +2101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mago | 120365 | [120365-mago.json](./120365-mago.json) |
 | Mago: The Villain's Burger | 188698 | [188698-mago-the-villains-burger.json](./188698-mago-the-villains-burger.json) |
 | Mago's Empire | 426747 | [426747-magos-empire.json](./426747-magos-empire.json) |
-| Mago's Nightly Take Out | 428070 | [428070-magos-nightly-take-out.json](./428070-magos-nightly-take-out.json) |
 | Magocracy | 70339 | [70339-magocracy.json](./70339-magocracy.json) |
 | Magocracy: Experimentation | 223342 | [223342-magocracy-experimentation.json](./223342-magocracy-experimentation.json) |
 | Magolor Wii | 314562 | [314562-magolor-wii.json](./314562-magolor-wii.json) |
@@ -5050,7 +5048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mars Base Alley | 390237 | [390237-mars-base-alley.json](./390237-mars-base-alley.json) |
 | Mars Base Excavation Incident | 271746 | [271746-mars-base-excavation-incident.json](./271746-mars-base-excavation-incident.json) |
 | Mars Blade | 245228 | [245228-mars-blade.json](./245228-mars-blade.json) |
-| Mars Bot Battle | 428032 | [428032-mars-bot-battle.json](./428032-mars-bot-battle.json) |
 | Mars Cars | 22498 | [22498-mars-cars.json](./22498-mars-cars.json) |
 | Mars Chaos Madness | 111452 | [111452-mars-chaos-madness.json](./111452-mars-chaos-madness.json) |
 | Mars Colonization | 243548 | [243548-mars-colonization.json](./243548-mars-colonization.json) |
@@ -6950,7 +6947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maya Treasures | 150464 | [150464-maya-treasures.json](./150464-maya-treasures.json) |
 | Maya: Cats of Istanbul | 332975 | [332975-maya-cats-of-istanbul.json](./332975-maya-cats-of-istanbul.json) |
 | Maya's Dice | 179207 | [179207-mayas-dice.json](./179207-mayas-dice.json) |
-| Maya's Domain | 427957 | [427957-mayas-domain.json](./427957-mayas-domain.json) |
 | Maya's Dream | 236508 | [236508-mayas-dream.json](./236508-mayas-dream.json) |
 | Maya's Mission | 102657 | [102657-mayas-mission.json](./102657-mayas-mission.json) |
 | Maya's Mission | 388755 | [388755-mayas-mission.json](./388755-mayas-mission.json) |
@@ -8105,7 +8101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medieval Engineers: Deluxe Edition | 54216 | [54216-medieval-engineers-deluxe-edition.json](./54216-medieval-engineers-deluxe-edition.json) |
 | Medieval Escape 2 | 397066 | [397066-medieval-escape-2.json](./397066-medieval-escape-2.json) |
 | Medieval Europe | 26738 | [26738-medieval-europe.json](./26738-medieval-europe.json) |
-| Medieval Fantasy Blacksmith Shop | 427949 | [427949-medieval-fantasy-blacksmith-shop.json](./427949-medieval-fantasy-blacksmith-shop.json) |
 | Medieval Fantasy Survival Simulator | 192525 | [192525-medieval-fantasy-survival-simulator.json](./192525-medieval-fantasy-survival-simulator.json) |
 | Medieval Fantasy Survival Simulator 2: Gladiator Edition | 237465 | [237465-medieval-fantasy-survival-simulator-2-gladiator-edition.json](./237465-medieval-fantasy-survival-simulator-2-gladiator-edition.json) |
 | Medieval Fantasy: Jigsaw Puzzle | 313148 | [313148-medieval-fantasy-jigsaw-puzzle.json](./313148-medieval-fantasy-jigsaw-puzzle.json) |
@@ -15616,7 +15611,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mischief Makers | 3412 | [3412-mischief-makers.json](./3412-mischief-makers.json) |
 | Mischief Makers Online | 206857 | [206857-mischief-makers-online.json](./206857-mischief-makers-online.json) |
 | Mischief Mandarin | 412790 | [412790-mischief-mandarin.json](./412790-mischief-mandarin.json) |
-| Mischief Monster: A World of Pranks | 428051 | [428051-mischief-monster-a-world-of-pranks.json](./428051-mischief-monster-a-world-of-pranks.json) |
 | Mischief Motors | 294130 | [294130-mischief-motors.json](./294130-mischief-motors.json) |
 | Mischief Moves In | 414166 | [414166-mischief-moves-in.json](./414166-mischief-moves-in.json) |
 | Mischief on Main Street | 105232 | [105232-mischief-on-main-street.json](./105232-mischief-on-main-street.json) |
@@ -18251,7 +18245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Hunter Wilds: Deluxe Edition | 334112 | [334112-monster-hunter-wilds-deluxe-edition.json](./334112-monster-hunter-wilds-deluxe-edition.json) |
 | Monster Hunter Wilds: Erik Outfit - Autumn Therian | 412291 | [412291-monster-hunter-wilds-erik-outfit-autumn-therian.json](./412291-monster-hunter-wilds-erik-outfit-autumn-therian.json) |
 | Monster Hunter Wilds: Erik Outfit - Crestcollar Seikret Suit | 412289 | [412289-monster-hunter-wilds-erik-outfit-crestcollar-seikret-suit.json](./412289-monster-hunter-wilds-erik-outfit-crestcollar-seikret-suit.json) |
-| Monster Hunter Wilds: Gesture Set Vol. 9 | 427975 | [427975-monster-hunter-wilds-gesture-set-vol-9.json](./427975-monster-hunter-wilds-gesture-set-vol-9.json) |
 | Monster Hunter Wilds: Premium Deluxe Edition | 334113 | [334113-monster-hunter-wilds-premium-deluxe-edition.json](./334113-monster-hunter-wilds-premium-deluxe-edition.json) |
 | Monster Hunter Wilds: Seikret Decoration - Spooky Doll Caparison | 426325 | [426325-monster-hunter-wilds-seikret-decoration-spooky-doll-caparison.json](./426325-monster-hunter-wilds-seikret-decoration-spooky-doll-caparison.json) |
 | Monster Hunter Wilds: Title Update 1 | 338636 | [338636-monster-hunter-wilds-title-update-1.json](./338636-monster-hunter-wilds-title-update-1.json) |
@@ -18904,7 +18897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monty's Honey Run | 142017 | [142017-montys-honey-run.json](./142017-montys-honey-run.json) |
 | Monument | 260138 | [260138-monument.json](./260138-monument.json) |
 | Monument | 35059 | [35059-monument.json](./35059-monument.json) |
-| Monument | 428066 | [428066-monument.json](./428066-monument.json) |
 | Monument Builders: Alcatraz | 10556 | [10556-monument-builders-alcatraz.json](./10556-monument-builders-alcatraz.json) |
 | Monument Builders: Big Ben | 294445 | [294445-monument-builders-big-ben.json](./294445-monument-builders-big-ben.json) |
 | Monument Builders: Cathedral Rising | 294444 | [294444-monument-builders-cathedral-rising.json](./294444-monument-builders-cathedral-rising.json) |
@@ -22681,7 +22673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Musketeer of the hell | 164281 | [164281-musketeer-of-the-hell.json](./164281-musketeer-of-the-hell.json) |
 | Musketeer: Le Sang des Chevaliers | 222632 | [222632-musketeer-le-sang-des-chevaliers.json](./222632-musketeer-le-sang-des-chevaliers.json) |
 | Muskets of America | 102468 | [102468-muskets-of-america.json](./102468-muskets-of-america.json) |
-| Muskets VR | 428086 | [428086-muskets-vr.json](./428086-muskets-vr.json) |
 | Musle vs Zombies | 179371 | [179371-musle-vs-zombies.json](./179371-musle-vs-zombies.json) |
 | Muslim 3D | 155302 | [155302-muslim-3d.json](./155302-muslim-3d.json) |
 | Muso | 310985 | [310985-muso.json](./310985-muso.json) |
@@ -22741,7 +22732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutant Fighter | 40383 | [40383-mutant-fighter.json](./40383-mutant-fighter.json) |
 | Mutant Fighting Cup | 234193 | [234193-mutant-fighting-cup.json](./234193-mutant-fighting-cup.json) |
 | Mutant Fighting Cup 2 | 30367 | [30367-mutant-fighting-cup-2.json](./30367-mutant-fighting-cup-2.json) |
-| Mutant Fish | 427947 | [427947-mutant-fish.json](./427947-mutant-fish.json) |
 | Mutant Fish Lab | 363066 | [363066-mutant-fish-lab.json](./363066-mutant-fish-lab.json) |
 | Mutant Football League 2 | 296351 | [296351-mutant-football-league-2.json](./296351-mutant-football-league-2.json) |
 | Mutant Football League: Brainwashington Cadavers | 227389 | [227389-mutant-football-league-brainwashington-cadavers.json](./227389-mutant-football-league-brainwashington-cadavers.json) |
