@@ -303,7 +303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaiju Klash | 213511 | [213511-kaiju-klash.json](./213511-kaiju-klash.json) |
 | Kaiju Klimb | 178375 | [178375-kaiju-klimb.json](./178375-kaiju-klimb.json) |
 | Kaiju Krashers | 168605 | [168605-kaiju-krashers.json](./168605-kaiju-krashers.json) |
-| Kaiju Krush | 428448 | [428448-kaiju-krush.json](./428448-kaiju-krush.json) |
 | Kaiju Monster VR | 190832 | [190832-kaiju-monster-vr.json](./190832-kaiju-monster-vr.json) |
 | Kaiju No. 8: The Game | 343892 | [343892-kaiju-no-8-the-game.json](./343892-kaiju-no-8-the-game.json) |
 | Kaiju Noir | 180458 | [180458-kaiju-noir.json](./180458-kaiju-noir.json) |
@@ -966,7 +965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaoamaru Kaiju | 222982 | [222982-kaoamaru-kaiju.json](./222982-kaoamaru-kaiju.json) |
 | Kaodi | 328336 | [328336-kaodi.json](./328336-kaodi.json) |
 | Kaon : Fragmented Core | 379582 | [379582-kaon-fragmented-core.json](./379582-kaon-fragmented-core.json) |
-| Kaori | 428542 | [428542-kaori.json](./428542-kaori.json) |
 | Kaorin Fight | 305426 | [305426-kaorin-fight.json](./305426-kaorin-fight.json) |
 | Kaos | 118397 | [118397-kaos.json](./118397-kaos.json) |
 | Kaos | 281848 | [281848-kaos.json](./281848-kaos.json) |
@@ -1710,7 +1708,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kedama no Gonjiro: Fit & Run | 194064 | [194064-kedama-no-gonjiro-fit-and-run.json](./194064-kedama-no-gonjiro-fit-and-run.json) |
 | Kedama's Adventure | 202516 | [202516-kedamas-adventure.json](./202516-kedamas-adventure.json) |
 | Kedemara: The Orphan's Ballad | 127545 | [127545-kedemara-the-orphans-ballad.json](./127545-kedemara-the-orphans-ballad.json) |
-| Kedr | 428561 | [428561-kedr.json](./428561-kedr.json) |
 | Keeb Quest: Typing Battles | 413313 | [413313-keeb-quest-typing-battles.json](./413313-keeb-quest-typing-battles.json) |
 | Keebee | 348162 | [348162-keebee.json](./348162-keebee.json) |
 | Keebo's Adventure | 293277 | [293277-keebos-adventure.json](./293277-keebos-adventure.json) |
@@ -4824,7 +4821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitty Nigiri | 56607 | [56607-kitty-nigiri.json](./56607-kitty-nigiri.json) |
 | Kitty Patrol: Paw Showtime | 296236 | [296236-kitty-patrol-paw-showtime.json](./296236-kitty-patrol-paw-showtime.json) |
 | Kitty Pig | 291001 | [291001-kitty-pig.json](./291001-kitty-pig.json) |
-| Kitty Pile | 428587 | [428587-kitty-pile.json](./428587-kitty-pile.json) |
 | Kitty Play | 105079 | [105079-kitty-play.json](./105079-kitty-play.json) |
 | Kitty Powers' Matchmaker Makeover | 388047 | [388047-kitty-powers-matchmaker-makeover.json](./388047-kitty-powers-matchmaker-makeover.json) |
 | Kitty Powers' Matchmaker: Deluxe Edition | 146689 | [146689-kitty-powers-matchmaker-deluxe-edition.json](./146689-kitty-powers-matchmaker-deluxe-edition.json) |
@@ -5479,7 +5475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knock-Em Out Boxing | 375726 | [375726-knock-em-out-boxing.json](./375726-knock-em-out-boxing.json) |
 | Knock-knock | 13153 | [13153-knock-knock.json](./13153-knock-knock.json) |
 | Knock'Em Out | 224637 | [224637-knockem-out.json](./224637-knockem-out.json) |
-| Knockback | 428370 | [428370-knockback.json](./428370-knockback.json) |
 | Knockback Knockout | 226452 | [226452-knockback-knockout.json](./226452-knockback-knockout.json) |
 | Knockback: The Awakening | 133240 | [133240-knockback-the-awakening.json](./133240-knockback-the-awakening.json) |
 | Knockball Pool | 180012 | [180012-knockball-pool.json](./180012-knockball-pool.json) |
