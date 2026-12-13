@@ -3910,6 +3910,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Well, me neither | 261492 | [261492-well-me-neither.json](./261492-well-me-neither.json) |
 | Well... | 240082 | [240082-well.json](./240082-well.json) |
 | Wellboy | 200076 | [200076-wellboy.json](./200076-wellboy.json) |
+| WellDiver | 434829 | [434829-welldiver.json](./434829-welldiver.json) |
 | Wellington's Peninsular Campaign | 144828 | [144828-wellingtons-peninsular-campaign.json](./144828-wellingtons-peninsular-campaign.json) |
 | Wellington's Victory | 106728 | [106728-wellingtons-victory.json](./106728-wellingtons-victory.json) |
 | Wells & Fargo | 78840 | [78840-wells-and-fargo.json](./78840-wells-and-fargo.json) |
@@ -7887,6 +7888,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wizball | 12234 | [12234-wizball.json](./12234-wizball.json) |
 | WizBall | 415127 | [415127-wizball.json](./415127-wizball.json) |
 | Wizbirds Online | 145943 | [145943-wizbirds-online.json](./145943-wizbirds-online.json) |
+| Wizboing | 434844 | [434844-wizboing.json](./434844-wizboing.json) |
 | Wizboyz | 417904 | [417904-wizboyz.json](./417904-wizboyz.json) |
 | Wizcave | 211683 | [211683-wizcave.json](./211683-wizcave.json) |
 | Wizdom | 174082 | [174082-wizdom.json](./174082-wizdom.json) |
@@ -7987,6 +7989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wojak Rush | 232936 | [232936-wojak-rush.json](./232936-wojak-rush.json) |
 | Wojak This Game | 221633 | [221633-wojak-this-game.json](./221633-wojak-this-game.json) |
 | Wojak Wants Hentai | 243484 | [243484-wojak-wants-hentai.json](./243484-wojak-wants-hentai.json) |
+| Wok in Another World | 434873 | [434873-wok-in-another-world.json](./434873-wok-in-another-world.json) |
 | Wok Planet | 220628 | [220628-wok-planet.json](./220628-wok-planet.json) |
 | Wok This Way! | 399148 | [399148-wok-this-way.json](./399148-wok-this-way.json) |
 | Woka Woka | 98076 | [98076-woka-woka.json](./98076-woka-woka.json) |
@@ -8193,6 +8196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Women's Volleyball | 24325 | [24325-womens-volleyball.json](./24325-womens-volleyball.json) |
 | Women's Volleyball Championship | 72838 | [72838-womens-volleyball-championship.json](./72838-womens-volleyball-championship.json) |
 | Womp The Abyssal | 349771 | [349771-womp-the-abyssal.json](./349771-womp-the-abyssal.json) |
+| Won't Be Like Them | 434866 | [434866-wont-be-like-them.json](./434866-wont-be-like-them.json) |
 | Won't you come knocking | 183357 | [183357-wont-you-come-knocking.json](./183357-wont-you-come-knocking.json) |
 | Wondee | 30722 | [30722-wondee.json](./30722-wondee.json) |
 | Wonder Air: Lunara's Adventure | 422220 | [422220-wonder-air-lunaras-adventure.json](./422220-wonder-air-lunaras-adventure.json) |
