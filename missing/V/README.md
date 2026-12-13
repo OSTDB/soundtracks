@@ -230,7 +230,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vagalume | 393741 | [393741-vagalume.json](./393741-vagalume.json) |
 | Vagan Attack | 71499 | [71499-vagan-attack.json](./71499-vagan-attack.json) |
 | Vagante | 19150 | [19150-vagante.json](./19150-vagante.json) |
-| Vaginator 3000 | 427962 | [427962-vaginator-3000.json](./427962-vaginator-3000.json) |
 | Vagneria | 282262 | [282262-vagneria.json](./282262-vagneria.json) |
 | Vagnerun | 324339 | [324339-vagnerun.json](./324339-vagnerun.json) |
 | Vagrant Fighter FX | 98259 | [98259-vagrant-fighter-fx.json](./98259-vagrant-fighter-fx.json) |
@@ -379,7 +378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valhalla Mountain | 328465 | [328465-valhalla-mountain.json](./328465-valhalla-mountain.json) |
 | Valhalla Online | 123657 | [123657-valhalla-online.json](./123657-valhalla-online.json) |
 | Valhalla Path | 382543 | [382543-valhalla-path.json](./382543-valhalla-path.json) |
-| Valhalla Reborn | 427981 | [427981-valhalla-reborn.json](./427981-valhalla-reborn.json) |
 | Valhalla Wars | 249370 | [249370-valhalla-wars.json](./249370-valhalla-wars.json) |
 | Valhalla, Vikings, Ragnarok! | 404617 | [404617-valhalla-vikings-ragnarok.json](./404617-valhalla-vikings-ragnarok.json) |
 | Valhalla: Awakening of Valkyrie | 214200 | [214200-valhalla-awakening-of-valkyrie.json](./214200-valhalla-awakening-of-valkyrie.json) |
@@ -1670,7 +1668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venus Looks for Jupiter | 200829 | [200829-venus-looks-for-jupiter.json](./200829-venus-looks-for-jupiter.json) |
 | Venus Meets Venus | 128592 | [128592-venus-meets-venus.json](./128592-venus-meets-venus.json) |
 | Venus One: Galactic Overlords | 253602 | [253602-venus-one-galactic-overlords.json](./253602-venus-one-galactic-overlords.json) |
-| Venus or Die | 427983 | [427983-venus-or-die.json](./427983-venus-or-die.json) |
 | Venus Patrol | 196369 | [196369-venus-patrol.json](./196369-venus-patrol.json) |
 | Venus Project | 60430 | [60430-venus-project.json](./60430-venus-project.json) |
 | Venus Puzzles | 272572 | [272572-venus-puzzles.json](./272572-venus-puzzles.json) |
@@ -4158,7 +4155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vortexika | 232612 | [232612-vortexika.json](./232612-vortexika.json) |
 | Vortexion | 318864 | [318864-vortexion.json](./318864-vortexion.json) |
 | VortexWars2 | 101759 | [101759-vortexwars2.json](./101759-vortexwars2.json) |
-| Vortha Racing | 428077 | [428077-vortha-racing.json](./428077-vortha-racing.json) |
 | Vortica | 311840 | [311840-vortica.json](./311840-vortica.json) |
 | Vortix | 260569 | [260569-vortix.json](./260569-vortix.json) |
 | Vortle | 186286 | [186286-vortle.json](./186286-vortle.json) |
