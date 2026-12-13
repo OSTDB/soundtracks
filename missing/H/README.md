@@ -7492,6 +7492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexa Sort | 321646 | [321646-hexa-sort.json](./321646-hexa-sort.json) |
 | Hexa TD: Free Game | 340468 | [340468-hexa-td-free-game.json](./340468-hexa-td-free-game.json) |
 | Hexa Turn | 88227 | [88227-hexa-turn.json](./88227-hexa-turn.json) |
+| Hexa Word | 434848 | [434848-hexa-word.json](./434848-hexa-word.json) |
 | Hexa World 3D | 348193 | [348193-hexa-world-3d.json](./348193-hexa-world-3d.json) |
 | Hexa-6 Puzzle | 101675 | [101675-hexa-6-puzzle.json](./101675-hexa-6-puzzle.json) |
 | Hexa's Gone | 393499 | [393499-hexas-gone.json](./393499-hexas-gone.json) |
@@ -14376,6 +14377,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyouryuu-ki: The Reportage Beyond the Sea | 298844 | [298844-hyouryuu-ki-the-reportage-beyond-the-sea.json](./298844-hyouryuu-ki-the-reportage-beyond-the-sea.json) |
 | Hyouryuu, Nochi, Zashou | 358724 | [358724-hyouryuu-nochi-zashou.json](./358724-hyouryuu-nochi-zashou.json) |
 | Hyousei Buyuuroku: Record of Ice Fairy War | 406953 | [406953-hyousei-buyuuroku-record-of-ice-fairy-war.json](./406953-hyousei-buyuuroku-record-of-ice-fairy-war.json) |
+| Hyousetsu no Hanataba | 434826 | [434826-hyousetsu-no-hanataba.json](./434826-hyousetsu-no-hanataba.json) |
 | Hyouteki | 258356 | [258356-hyouteki.json](./258356-hyouteki.json) |
 | Hyoutenka 30-do no Zetsubou | 376273 | [376273-hyoutenka-30-do-no-zetsubou.json](./376273-hyoutenka-30-do-no-zetsubou.json) |
 | Hypa Raid | 14123 | [14123-hypa-raid.json](./14123-hypa-raid.json) |
