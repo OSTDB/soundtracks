@@ -2553,6 +2553,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Epic Game | 52641 | [52641-one-epic-game.json](./52641-one-epic-game.json) |
 | One Epic Knight | 63137 | [63137-one-epic-knight.json](./63137-one-epic-knight.json) |
 | One Escape | 146041 | [146041-one-escape.json](./146041-one-escape.json) |
+| One Eyed Ranger | 434818 | [434818-one-eyed-ranger.json](./434818-one-eyed-ranger.json) |
 | One Fairway Golf | 423099 | [423099-one-fairway-golf.json](./423099-one-fairway-golf.json) |
 | One False Move | 276629 | [276629-one-false-move.json](./276629-one-false-move.json) |
 | One Fantasy Shooter | 121840 | [121840-one-fantasy-shooter.json](./121840-one-fantasy-shooter.json) |
