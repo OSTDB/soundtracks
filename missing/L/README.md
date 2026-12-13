@@ -120,7 +120,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Boîte à Bidules de l'Oncle Ernest | 285881 | [285881-la-boite-a-bidules-de-loncle-ernest.json](./285881-la-boite-a-bidules-de-loncle-ernest.json) |
 | La Bola Negra | 379309 | [379309-la-bola-negra.json](./379309-la-bola-negra.json) |
 | La Búsqueda del Dilmun: La Tabla de Rawls | 280058 | [280058-la-busqueda-del-dilmun-la-tabla-de-rawls.json](./280058-la-busqueda-del-dilmun-la-tabla-de-rawls.json) |
-| LA by Night | 428392 | [428392-la-by-night.json](./428392-la-by-night.json) |
 | La Caja de los Sueños | 298741 | [298741-la-caja-de-los-suenos.json](./298741-la-caja-de-los-suenos.json) |
 | La Camila : A VR Experience | 81616 | [81616-la-camila-a-vr-experience.json](./81616-la-camila-a-vr-experience.json) |
 | La Carbonara | 323172 | [323172-la-carbonara.json](./323172-la-carbonara.json) |
@@ -628,7 +627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lagrange Point | 48576 | [48576-lagrange-point.json](./48576-lagrange-point.json) |
 | Lagsters | 109185 | [109185-lagsters.json](./109185-lagsters.json) |
 | Laguna Racer | 170525 | [170525-laguna-racer.json](./170525-laguna-racer.json) |
-| Laguna Rosa: A Long Story With Reckless Consequences | 428403 | [428403-laguna-rosa-a-long-story-with-reckless-consequences.json](./428403-laguna-rosa-a-long-story-with-reckless-consequences.json) |
 | Lagunita | 228275 | [228275-lagunita.json](./228275-lagunita.json) |
 | Lái Shàng Dàxué ba! | 130149 | [130149-lai-shang-daxue-ba.json](./130149-lai-shang-daxue-ba.json) |
 | Laica | 422203 | [422203-laica.json](./422203-laica.json) |
@@ -11087,7 +11085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen. | 124596 | [124596-lumen.json](./124596-lumen.json) |
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
 | Lumenfall | 424259 | [424259-lumenfall.json](./424259-lumenfall.json) |
-| Lumenfall | 428572 | [428572-lumenfall.json](./428572-lumenfall.json) |
 | Lumenia: Malakor's Void | 433584 | [433584-lumenia-malakors-void.json](./433584-lumenia-malakors-void.json) |
 | Lumenile: Found Footage | 274313 | [274313-lumenile-found-footage.json](./274313-lumenile-found-footage.json) |
 | LumenTale: Memories of Trey | 231484 | [231484-lumentale-memories-of-trey.json](./231484-lumentale-memories-of-trey.json) |
@@ -11770,5 +11767,4 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lysward | 335487 | [335487-lysward.json](./335487-lysward.json) |
 | Lythe The Forgetful Witch: A Visual Novel | 325057 | [325057-lythe-the-forgetful-witch-a-visual-novel.json](./325057-lythe-the-forgetful-witch-a-visual-novel.json) |
 | Lythia: Sigil of Lust | 384755 | [384755-lythia-sigil-of-lust.json](./384755-lythia-sigil-of-lust.json) |
-| Lythravel | 428565 | [428565-lythravel.json](./428565-lythravel.json) |
 | LZJ's Galaxy Trip | 259925 | [259925-lzjs-galaxy-trip.json](./259925-lzjs-galaxy-trip.json) |
