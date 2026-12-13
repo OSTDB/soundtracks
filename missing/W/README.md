@@ -825,7 +825,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wangan Midnight Maximum Tune 6 R | 276350 | [276350-wangan-midnight-maximum-tune-6-r.json](./276350-wangan-midnight-maximum-tune-6-r.json) |
 | Wangan Midnight Maximum Tune 6 RR | 276352 | [276352-wangan-midnight-maximum-tune-6-rr.json](./276352-wangan-midnight-maximum-tune-6-rr.json) |
 | Wangan Midnight Maximum Tune 6 RR+ | 315272 | [315272-wangan-midnight-maximum-tune-6-rr.json](./315272-wangan-midnight-maximum-tune-6-rr.json) |
-| Wangan Midnight Maximum Tune Ignition | 428514 | [428514-wangan-midnight-maximum-tune-ignition.json](./428514-wangan-midnight-maximum-tune-ignition.json) |
 | Wangan Midnight Portable | 269511 | [269511-wangan-midnight-portable.json](./269511-wangan-midnight-portable.json) |
 | Wangan Midnight: R | 215170 | [215170-wangan-midnight-r.json](./215170-wangan-midnight-r.json) |
 | Wangan Sensen Red City | 231525 | [231525-wangan-sensen-red-city.json](./231525-wangan-sensen-red-city.json) |
@@ -2983,7 +2982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waves | 13547 | [13547-waves.json](./13547-waves.json) |
 | Waves ! | 104097 | [104097-waves.json](./104097-waves.json) |
 | Waves 2: Notorious | 30154 | [30154-waves-2-notorious.json](./30154-waves-2-notorious.json) |
-| Waves Ahoy! | 428431 | [428431-waves-ahoy.json](./428431-waves-ahoy.json) |
 | Waves of Chess | 383496 | [383496-waves-of-chess.json](./383496-waves-of-chess.json) |
 | Waves of Death | 155963 | [155963-waves-of-death.json](./155963-waves-of-death.json) |
 | Waves of Death VR | 132229 | [132229-waves-of-death-vr.json](./132229-waves-of-death-vr.json) |
@@ -3150,7 +3148,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WaywaY | 76925 | [76925-wayway.json](./76925-wayway.json) |
 | WAZATO: Sabotage or Mistake? | 426730 | [426730-wazato-sabotage-or-mistake.json](./426730-wazato-sabotage-or-mistake.json) |
 | Waznk Zahb | 320275 | [320275-waznk-zahb.json](./320275-waznk-zahb.json) |
-| WB All-Star Mayhem | 428378 | [428378-wb-all-star-mayhem.json](./428378-wb-all-star-mayhem.json) |
 | WB Solitaire | 424540 | [424540-wb-solitaire.json](./424540-wb-solitaire.json) |
 | WBTR: Welcome Back to Reality | 130376 | [130376-wbtr-welcome-back-to-reality.json](./130376-wbtr-welcome-back-to-reality.json) |
 | WC | 172335 | [172335-wc.json](./172335-wc.json) |
@@ -3465,7 +3462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weatherworn: The Adventure of Pap & Pup | 157526 | [157526-weatherworn-the-adventure-of-pap-and-pup.json](./157526-weatherworn-the-adventure-of-pap-and-pup.json) |
 | Weave | 108823 | [108823-weave.json](./108823-weave.json) |
 | Weave | 183935 | [183935-weave.json](./183935-weave.json) |
-| Weave & Wander | 428551 | [428551-weave-and-wander.json](./428551-weave-and-wander.json) |
 | Weave the Line - Puzzle games | 108278 | [108278-weave-the-line-puzzle-games.json](./108278-weave-the-line-puzzle-games.json) |
 | Weaveborn Heroes | 323517 | [323517-weaveborn-heroes.json](./323517-weaveborn-heroes.json) |
 | Weavemarch | 419297 | [419297-weavemarch.json](./419297-weavemarch.json) |
@@ -4245,7 +4241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whale's Voyage II: Die Übermacht | 94397 | [94397-whales-voyage-ii-die-ubermacht.json](./94397-whales-voyage-ii-die-ubermacht.json) |
 | Whale's Waldo | 180452 | [180452-whales-waldo.json](./180452-whales-waldo.json) |
 | Whalefall | 194493 | [194493-whalefall.json](./194493-whalefall.json) |
-| Whalefall | 428515 | [428515-whalefall.json](./428515-whalefall.json) |
 | Whalefall Haven | 349400 | [349400-whalefall-haven.json](./349400-whalefall-haven.json) |
 | Whalien: Unexpected Guests | 165277 | [165277-whalien-unexpected-guests.json](./165277-whalien-unexpected-guests.json) |
 | Wham the Music Box | 45314 | [45314-wham-the-music-box.json](./45314-wham-the-music-box.json) |
@@ -6642,17 +6637,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wing Commander II: Speech Accessory Pack | 77320 | [77320-wing-commander-ii-speech-accessory-pack.json](./77320-wing-commander-ii-speech-accessory-pack.json) |
 | Wing Commander II: Vengeance of the Kilrathi | 350131 | [350131-wing-commander-ii-vengeance-of-the-kilrathi.json](./350131-wing-commander-ii-vengeance-of-the-kilrathi.json) |
 | Wing Commander II: Vengeance of the Kilrathi | 940 | [940-wing-commander-ii-vengeance-of-the-kilrathi.json](./940-wing-commander-ii-vengeance-of-the-kilrathi.json) |
-| Wing Commander II: Vengeance of the Kilrathi - 35th Anniversary Edition | 428357 | [428357-wing-commander-ii-vengeance-of-the-kilrathi-35th-anniversary-edition.json](./428357-wing-commander-ii-vengeance-of-the-kilrathi-35th-anniversary-edition.json) |
 | Wing Commander II: Vengeance of the Kilrathi - Special Operations 1 | 50170 | [50170-wing-commander-ii-vengeance-of-the-kilrathi-special-operations-1.json](./50170-wing-commander-ii-vengeance-of-the-kilrathi-special-operations-1.json) |
 | Wing Commander II: Vengeance of the Kilrathi - Special Operations 2 | 50169 | [50169-wing-commander-ii-vengeance-of-the-kilrathi-special-operations-2.json](./50169-wing-commander-ii-vengeance-of-the-kilrathi-special-operations-2.json) |
-| Wing Commander III: Heart of the Tiger - 30th Anniversary Edition | 428358 | [428358-wing-commander-iii-heart-of-the-tiger-30th-anniversary-edition.json](./428358-wing-commander-iii-heart-of-the-tiger-30th-anniversary-edition.json) |
 | Wing Commander IV: The Price of Freedom | 200423 | [200423-wing-commander-iv-the-price-of-freedom.json](./200423-wing-commander-iv-the-price-of-freedom.json) |
 | Wing Commander IV: The Price of Freedom | 934 | [934-wing-commander-iv-the-price-of-freedom.json](./934-wing-commander-iv-the-price-of-freedom.json) |
-| Wing Commander IV: The Price of Freedom - 30th Anniversary Edition | 428359 | [428359-wing-commander-iv-the-price-of-freedom-30th-anniversary-edition.json](./428359-wing-commander-iv-the-price-of-freedom-30th-anniversary-edition.json) |
 | Wing Commander Privateer: Righteous Fire | 50168 | [50168-wing-commander-privateer-righteous-fire.json](./50168-wing-commander-privateer-righteous-fire.json) |
-| Wing Commander Prophecy: 30th Anniversary Edition | 428360 | [428360-wing-commander-prophecy-30th-anniversary-edition.json](./428360-wing-commander-prophecy-30th-anniversary-edition.json) |
 | Wing Commander Saga: The Darkest Dawn | 19178 | [19178-wing-commander-saga-the-darkest-dawn.json](./19178-wing-commander-saga-the-darkest-dawn.json) |
-| Wing Commander: 35th Anniversary Edition | 428355 | [428355-wing-commander-35th-anniversary-edition.json](./428355-wing-commander-35th-anniversary-edition.json) |
 | Wing Commander: Armada | 8824 | [8824-wing-commander-armada.json](./8824-wing-commander-armada.json) |
 | Wing Commander: Privateer | 794 | [794-wing-commander-privateer.json](./794-wing-commander-privateer.json) |
 | Wing Commander: Prophecy | 248587 | [248587-wing-commander-prophecy.json](./248587-wing-commander-prophecy.json) |
@@ -8292,7 +8282,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WonderEnd 0 | 341258 | [341258-wonderend-0.json](./341258-wonderend-0.json) |
 | Wonderers: Eternal World | 194056 | [194056-wonderers-eternal-world.json](./194056-wonderers-eternal-world.json) |
 | Wonderfall | 361645 | [361645-wonderfall.json](./361645-wonderfall.json) |
-| Wonderful Body Wanted | 428545 | [428545-wonderful-body-wanted.json](./428545-wonderful-body-wanted.json) |
 | Wonderful Dizzy | 141687 | [141687-wonderful-dizzy.json](./141687-wonderful-dizzy.json) |
 | Wonderful Doom | 273059 | [273059-wonderful-doom.json](./273059-wonderful-doom.json) |
 | Wonderful Duck | 182991 | [182991-wonderful-duck.json](./182991-wonderful-duck.json) |
@@ -8373,7 +8362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wonderworld Amusement Park | 47968 | [47968-wonderworld-amusement-park.json](./47968-wonderworld-amusement-park.json) |
 | WonderWorlds | 96132 | [96132-wonderworlds.json](./96132-wonderworlds.json) |
 | Wondrous Magic | 42352 | [42352-wondrous-magic.json](./42352-wondrous-magic.json) |
-| Wondy World | 428340 | [428340-wondy-world.json](./428340-wondy-world.json) |
 | wOne | 388104 | [388104-wone.json](./388104-wone.json) |
 | wOne 2 | 388105 | [388105-wone-2.json](./388105-wone-2.json) |
 | Wonfourn | 52284 | [52284-wonfourn.json](./52284-wonfourn.json) |
@@ -8894,7 +8882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WordHive 3 | 415383 | [415383-wordhive-3.json](./415383-wordhive-3.json) |
 | WordHopper | 256986 | [256986-wordhopper.json](./256986-wordhopper.json) |
 | WordHue | 212796 | [212796-wordhue.json](./212796-wordhue.json) |
-| WordHunt | 428509 | [428509-wordhunt.json](./428509-wordhunt.json) |
 | Wordhunters | 103388 | [103388-wordhunters.json](./103388-wordhunters.json) |
 | Wordies | 192334 | [192334-wordies.json](./192334-wordies.json) |
 | Wordify | 147461 | [147461-wordify.json](./147461-wordify.json) |
@@ -8989,7 +8976,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordsearch | 24643 | [24643-wordsearch.json](./24643-wordsearch.json) |
 | Wordsearch Attack | 368543 | [368543-wordsearch-attack.json](./368543-wordsearch-attack.json) |
 | WordSearch Kids HD | 107670 | [107670-wordsearch-kids-hd.json](./107670-wordsearch-kids-hd.json) |
-| WordSearch Kingdom | 428444 | [428444-wordsearch-kingdom.json](./428444-wordsearch-kingdom.json) |
 | Wordsearch Mania! | 83442 | [83442-wordsearch-mania.json](./83442-wordsearch-mania.json) |
 | WordSearch Story: Chapter 1 | 213325 | [213325-wordsearch-story-chapter-1.json](./213325-wordsearch-story-chapter-1.json) |
 | Wordslop | 402911 | [402911-wordslop.json](./402911-wordslop.json) |
@@ -9762,7 +9748,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Soccer: Winning Eleven 9 | 72967 | [72967-world-soccer-winning-eleven-9.json](./72967-world-soccer-winning-eleven-9.json) |
 | World Spin | 260044 | [260044-world-spin.json](./260044-world-spin.json) |
 | World Sports Competition | 37731 | [37731-world-sports-competition.json](./37731-world-sports-competition.json) |
-| World Sports Games & Athletics | 428456 | [428456-world-sports-games-and-athletics.json](./428456-world-sports-games-and-athletics.json) |
 | World Sports Party | 66581 | [66581-world-sports-party.json](./66581-world-sports-party.json) |
 | World Sprint | 380511 | [380511-world-sprint.json](./380511-world-sprint.json) |
 | World Stadium | 38101 | [38101-world-stadium.json](./38101-world-stadium.json) |
