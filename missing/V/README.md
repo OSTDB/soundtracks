@@ -217,6 +217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vae Victus | 260510 | [260510-vae-victus.json](./260510-vae-victus.json) |
 | Vae Victus 2 | 256862 | [256862-vae-victus-2.json](./256862-vae-victus-2.json) |
 | Vaelo | 424190 | [424190-vaelo.json](./424190-vaelo.json) |
+| Vaelorath | 434364 | [434364-vaelorath.json](./434364-vaelorath.json) |
 | Vaer | 296149 | [296149-vaer.json](./296149-vaer.json) |
 | Vaewolf | 415294 | [415294-vaewolf.json](./415294-vaewolf.json) |
 | Vagabond | 192571 | [192571-vagabond.json](./192571-vagabond.json) |
@@ -1115,6 +1116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vastophobia | 334327 | [334327-vastophobia.json](./334327-vastophobia.json) |
 | Vastynex | 184398 | [184398-vastynex.json](./184398-vastynex.json) |
 | VataZombie | 370619 | [370619-vatazombie.json](./370619-vatazombie.json) |
+| VATEC E-Sports | 434432 | [434432-vatec-e-sports.json](./434432-vatec-e-sports.json) |
 | Vatlva | 22503 | [22503-vatlva.json](./22503-vatlva.json) |
 | Vatman | 234854 | [234854-vatman.json](./234854-vatman.json) |
 | Vatnik Simulator - A Russian Patriot Game | 103814 | [103814-vatnik-simulator-a-russian-patriot-game.json](./103814-vatnik-simulator-a-russian-patriot-game.json) |
