@@ -2919,7 +2919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Struct: Desperation Column | 187444 | [187444-neon-struct-desperation-column.json](./187444-neon-struct-desperation-column.json) |
 | Neon Sundown | 193421 | [193421-neon-sundown.json](./193421-neon-sundown.json) |
 | Neon Sunset | 412055 | [412055-neon-sunset.json](./412055-neon-sunset.json) |
-| Neon Surge | 428593 | [428593-neon-surge.json](./428593-neon-surge.json) |
 | Neon Survivor | 418542 | [418542-neon-survivor.json](./418542-neon-survivor.json) |
 | Neon Survivors | 245759 | [245759-neon-survivors.json](./245759-neon-survivors.json) |
 | Neon Sword | 107169 | [107169-neon-sword.json](./107169-neon-sword.json) |
@@ -6387,6 +6386,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitroplus Blasterz: Heroines Infinite Duel - Additional Color Variation 2 | 389468 | [389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json](./389468-nitroplus-blasterz-heroines-infinite-duel-additional-color-variation-2.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Limited Edition | 167134 | [167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json](./167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json) |
 | NitroStreet Racing | 433586 | [433586-nitrostreet-racing.json](./433586-nitrostreet-racing.json) |
+| NitroStreet Racing 2 | 433982 | [433982-nitrostreet-racing-2.json](./433982-nitrostreet-racing-2.json) |
 | Nitrous Firetruck | 236458 | [236458-nitrous-firetruck.json](./236458-nitrous-firetruck.json) |
 | Nitrous Fury | 385085 | [385085-nitrous-fury.json](./385085-nitrous-fury.json) |
 | Nitroverse | 189806 | [189806-nitroverse.json](./189806-nitroverse.json) |
