@@ -576,7 +576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valley of the Crescent Mountain | 56160 | [56160-valley-of-the-crescent-mountain.json](./56160-valley-of-the-crescent-mountain.json) |
 | Valley of the Dead: MalnaZidos | 193287 | [193287-valley-of-the-dead-malnazidos.json](./193287-valley-of-the-dead-malnazidos.json) |
 | Valley of the foxes | 86633 | [86633-valley-of-the-foxes.json](./86633-valley-of-the-foxes.json) |
-| Valley of the Lost | 428255 | [428255-valley-of-the-lost.json](./428255-valley-of-the-lost.json) |
 | Valley of the Moon | 116505 | [116505-valley-of-the-moon.json](./116505-valley-of-the-moon.json) |
 | Valley of the Moon | 184485 | [184485-valley-of-the-moon.json](./184485-valley-of-the-moon.json) |
 | Valley of the Old Masters | 236448 | [236448-valley-of-the-old-masters.json](./236448-valley-of-the-old-masters.json) |
@@ -3853,7 +3852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void: Eight Lives Left | 421128 | [421128-void-eight-lives-left.json](./421128-void-eight-lives-left.json) |
 | Void: Emma | 359534 | [359534-void-emma.json](./359534-void-emma.json) |
 | Void: Icarus | 365254 | [365254-void-icarus.json](./365254-void-icarus.json) |
-| Void: Reshaped | 428305 | [428305-void-reshaped.json](./428305-void-reshaped.json) |
 | void.Resign | 130329 | [130329-void-resign.json](./130329-void-resign.json) |
 | Void's Ballad | 163734 | [163734-voids-ballad.json](./163734-voids-ballad.json) |
 | Void's Blight | 158346 | [158346-voids-blight.json](./158346-voids-blight.json) |
@@ -4404,7 +4402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Drivers | 68512 | [68512-vr-drivers.json](./68512-vr-drivers.json) |
 | VR Drum Studio | 54534 | [54534-vr-drum-studio.json](./54534-vr-drum-studio.json) |
 | VR Drums Ultimate Streamer | 371218 | [371218-vr-drums-ultimate-streamer.json](./371218-vr-drums-ultimate-streamer.json) |
-| VR Drums Ultimate Streamer: [Hi-hat] Pisces - Formula 621 Modern Essentials | 428190 | [428190-vr-drums-ultimate-streamer-hi-hat-pisces-formula-621-modern-essentials.json](./428190-vr-drums-ultimate-streamer-hi-hat-pisces-formula-621-modern-essentials.json) |
 | VR Drums Ultimate Streamer: [Tom] Rotomic Tom Pack | 427917 | [427917-vr-drums-ultimate-streamer-tom-rotomic-tom-pack.json](./427917-vr-drums-ultimate-streamer-tom-rotomic-tom-pack.json) |
 | VR Dungeon | 30599 | [30599-vr-dungeon.json](./30599-vr-dungeon.json) |
 | VR Dungeon Knight | 30170 | [30170-vr-dungeon-knight.json](./30170-vr-dungeon-knight.json) |
