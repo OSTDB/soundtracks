@@ -704,6 +704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tailgunner | 24639 | [24639-tailgunner.json](./24639-tailgunner.json) |
 | Taillights | 420435 | [420435-taillights.json](./420435-taillights.json) |
 | Tailor Hotel | 420406 | [420406-tailor-hotel.json](./420406-tailor-hotel.json) |
+| Tailor Shop: Seamstress Sewing | 434628 | [434628-tailor-shop-seamstress-sewing.json](./434628-tailor-shop-seamstress-sewing.json) |
 | Tailor Simulator | 374887 | [374887-tailor-simulator.json](./374887-tailor-simulator.json) |
 | Tailor Tales | 110929 | [110929-tailor-tales.json](./110929-tailor-tales.json) |
 | Tailor Tales - Aiden Plus | 305544 | [305544-tailor-tales-aiden-plus.json](./305544-tailor-tales-aiden-plus.json) |
@@ -10584,6 +10585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fall Of Rallys Factory: Episode 1- The Fallen Hopes | 179402 | [179402-the-fall-of-rallys-factory-episode-1-the-fallen-hopes.json](./179402-the-fall-of-rallys-factory-episode-1-the-fallen-hopes.json) |
 | The Fall of Rallys Factory: Episode 2 - It's for Science | 186347 | [186347-the-fall-of-rallys-factory-episode-2-its-for-science.json](./186347-the-fall-of-rallys-factory-episode-2-its-for-science.json) |
 | The Fall of Rome | 262401 | [262401-the-fall-of-rome.json](./262401-the-fall-of-rome.json) |
+| The Fall of Sil Myrrha | 434436 | [434436-the-fall-of-sil-myrrha.json](./434436-the-fall-of-sil-myrrha.json) |
 | The fall of the Buxhaven family | 184840 | [184840-the-fall-of-the-buxhaven-family.json](./184840-the-fall-of-the-buxhaven-family.json) |
 | The Fall of the Dungeon Guardians | 14464 | [14464-the-fall-of-the-dungeon-guardians.json](./14464-the-fall-of-the-dungeon-guardians.json) |
 | The Fall of the Dungeon Guardians: Enhanced Edition | 269289 | [269289-the-fall-of-the-dungeon-guardians-enhanced-edition.json](./269289-the-fall-of-the-dungeon-guardians-enhanced-edition.json) |
@@ -19297,6 +19299,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sisters: Party of the Year | 144079 | [144079-the-sisters-party-of-the-year.json](./144079-the-sisters-party-of-the-year.json) |
 | The Sisyphus Journey | 334366 | [334366-the-sisyphus-journey.json](./334366-the-sisyphus-journey.json) |
 | The Site: Night Shift | 373986 | [373986-the-site-night-shift.json](./373986-the-site-night-shift.json) |
+| The Sitting Immortal | 434437 | [434437-the-sitting-immortal.json](./434437-the-sitting-immortal.json) |
 | The Six Dragons | 82572 | [82572-the-six-dragons.json](./82572-the-six-dragons.json) |
 | The Six Transgender Lesbian Goddesses of Love Are Having A Petty Argument, So They Try To Settle Things Alongside The Three Transgender Gay Gods of Flavor | 318796 | [318796-the-six-transgender-lesbian-goddesses-of-love-are-having-a-petty-argument-so-they-try-to-settle-things-alongside-the-three-transgender-gay-gods-of-flavor.json](./318796-the-six-transgender-lesbian-goddesses-of-love-are-having-a-petty-argument-so-they-try-to-settle-things-alongside-the-three-transgender-gay-gods-of-flavor.json) |
 | The Sixth Extinction | 391716 | [391716-the-sixth-extinction.json](./391716-the-sixth-extinction.json) |
@@ -24191,6 +24194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tie Down | 424567 | [424567-tie-down.json](./424567-tie-down.json) |
 | Tie Dye | 237634 | [237634-tie-dye.json](./237634-tie-dye.json) |
 | Tie Dye Doodle | 106347 | [106347-tie-dye-doodle.json](./106347-tie-dye-doodle.json) |
+| TIE Fighter Run | 434425 | [434425-tie-fighter-run.json](./434425-tie-fighter-run.json) |
 | TIE Fighter: Total Conversion | 381083 | [381083-tie-fighter-total-conversion.json](./381083-tie-fighter-total-conversion.json) |
 | Tie-Break | 37284 | [37284-tie-break.json](./37284-tie-break.json) |
 | Tie: A Game About Depression | 326716 | [326716-tie-a-game-about-depression.json](./326716-tie-a-game-about-depression.json) |
@@ -26027,6 +26031,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiki Ombo | 105914 | [105914-tiki-ombo.json](./105914-tiki-ombo.json) |
 | Tiki Party: Quiz Game with Friends | 211319 | [211319-tiki-party-quiz-game-with-friends.json](./211319-tiki-party-quiz-game-with-friends.json) |
 | Tiki Resort | 92444 | [92444-tiki-resort.json](./92444-tiki-resort.json) |
+| Tiki Taka | 434615 | [434615-tiki-taka.json](./434615-tiki-taka.json) |
 | Tiki Taka Soccer | 58219 | [58219-tiki-taka-soccer.json](./58219-tiki-taka-soccer.json) |
 | Tiki Taka World Soccer | 58217 | [58217-tiki-taka-world-soccer.json](./58217-tiki-taka-world-soccer.json) |
 | Tiki Tandems | 272263 | [272263-tiki-tandems.json](./272263-tiki-tandems.json) |
@@ -32539,6 +32544,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: Cargo Line Vol. 3 - Intermodal | 434546 | [434546-train-sim-world-7-cargo-line-vol-3-intermodal.json](./434546-train-sim-world-7-cargo-line-vol-3-intermodal.json) |
 | Train Sim World 7: Cargo Line Vol. 4 - Military | 434543 | [434543-train-sim-world-7-cargo-line-vol-4-military.json](./434543-train-sim-world-7-cargo-line-vol-4-military.json) |
 | Train Sim World 7: Cargo Line Vol. 5 - Nuclear | 434517 | [434517-train-sim-world-7-cargo-line-vol-5-nuclear.json](./434517-train-sim-world-7-cargo-line-vol-5-nuclear.json) |
+| Train Sim World 7: Cargo Line Vol. 6 - Gas | 434371 | [434371-train-sim-world-7-cargo-line-vol-6-gas.json](./434371-train-sim-world-7-cargo-line-vol-6-gas.json) |
 | Train Sim World 7: CrossCountry BR Class 220 Voyager DEMU Add-On | 434522 | [434522-train-sim-world-7-crosscountry-br-class-220-voyager-demu-add-on.json](./434522-train-sim-world-7-crosscountry-br-class-220-voyager-demu-add-on.json) |
 | Train Sim World 7: Cumbrian Coast: Carlisle - Whitehaven Route Add-On | 434353 | [434353-train-sim-world-7-cumbrian-coast-carlisle-whitehaven-route-add-on.json](./434353-train-sim-world-7-cumbrian-coast-carlisle-whitehaven-route-add-on.json) |
 | Train Sim World 7: DB BR 147 Loco Add-On | 434379 | [434379-train-sim-world-7-db-br-147-loco-add-on.json](./434379-train-sim-world-7-db-br-147-loco-add-on.json) |
@@ -32559,14 +32565,20 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: Morristown Line: New York & Hoboken - Dover Route Add-On | 434520 | [434520-train-sim-world-7-morristown-line-new-york-and-hoboken-dover-route-add-on.json](./434520-train-sim-world-7-morristown-line-new-york-and-hoboken-dover-route-add-on.json) |
 | Train Sim World 7: NJ TRANSIT ALP-45DP Loco Add-On | 434523 | [434523-train-sim-world-7-nj-transit-alp-45dp-loco-add-on.json](./434523-train-sim-world-7-nj-transit-alp-45dp-loco-add-on.json) |
 | Train Sim World 7: Northeast Corridor Metro-North: New York - Stamford Route Add-On | 434387 | [434387-train-sim-world-7-northeast-corridor-metro-north-new-york-stamford-route-add-on.json](./434387-train-sim-world-7-northeast-corridor-metro-north-new-york-stamford-route-add-on.json) |
+| Train Sim World 7: Northeast Corridor: Boston - Providence Route Add-On | 434365 | [434365-train-sim-world-7-northeast-corridor-boston-providence-route-add-on.json](./434365-train-sim-world-7-northeast-corridor-boston-providence-route-add-on.json) |
 | Train Sim World 7: Northern BR Class 333 EMU Add-On | 434347 | [434347-train-sim-world-7-northern-br-class-333-emu-add-on.json](./434347-train-sim-world-7-northern-br-class-333-emu-add-on.json) |
 | Train Sim World 7: Riviera Line: Exeter – Plymouth & Paignton Route Add-On | 434519 | [434519-train-sim-world-7-riviera-line-exeter-plymouth-and-paignton-route-add-on.json](./434519-train-sim-world-7-riviera-line-exeter-plymouth-and-paignton-route-add-on.json) |
 | Train Sim World 7: Santa Fe on Cajon Pass Add-On | 434518 | [434518-train-sim-world-7-santa-fe-on-cajon-pass-add-on.json](./434518-train-sim-world-7-santa-fe-on-cajon-pass-add-on.json) |
+| Train Sim World 7: Schnellfahrstrecke Nürnberg - Ingolstadt Route Add-On | 434369 | [434369-train-sim-world-7-schnellfahrstrecke-nurnberg-ingolstadt-route-add-on.json](./434369-train-sim-world-7-schnellfahrstrecke-nurnberg-ingolstadt-route-add-on.json) |
+| Train Sim World 7: Southeastern Highspeed: London St Pancras – Ashford Intl & Faversham Route Add-On | 434363 | [434363-train-sim-world-7-southeastern-highspeed-london-st-pancras-ashford-intl-and-faversham-route-add-on.json](./434363-train-sim-world-7-southeastern-highspeed-london-st-pancras-ashford-intl-and-faversham-route-add-on.json) |
 | Train Sim World 7: Southern BR Class 171 & BR Class 377/3 Add-On | 434391 | [434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json](./434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json) |
+| Train Sim World 7: The Holiday Express - Runaway Elf | 434366 | [434366-train-sim-world-7-the-holiday-express-runaway-elf.json](./434366-train-sim-world-7-the-holiday-express-runaway-elf.json) |
 | Train Sim World 7: Thomas & Friends 80th Anniversary Expansion | 434544 | [434544-train-sim-world-7-thomas-and-friends-80th-anniversary-expansion.json](./434544-train-sim-world-7-thomas-and-friends-80th-anniversary-expansion.json) |
 | Train Sim World 7: Transport for Wales BR Class 142 Pacer DMU Add-On | 434516 | [434516-train-sim-world-7-transport-for-wales-br-class-142-pacer-dmu-add-on.json](./434516-train-sim-world-7-transport-for-wales-br-class-142-pacer-dmu-add-on.json) |
 | Train Sim World 7: Tri-Rail GP49H-3 Loco Add-On | 434348 | [434348-train-sim-world-7-tri-rail-gp49h-3-loco-add-on.json](./434348-train-sim-world-7-tri-rail-gp49h-3-loco-add-on.json) |
 | Train Sim World 7: West Coast Main Line Trent Valley: Milton Keynes - Crewe Route Add-On | 434374 | [434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json](./434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json) |
+| Train Sim World 7: West Coast Main Line: Birmingham - Crewe Route Add-On | 434367 | [434367-train-sim-world-7-west-coast-main-line-birmingham-crewe-route-add-on.json](./434367-train-sim-world-7-west-coast-main-line-birmingham-crewe-route-add-on.json) |
+| Train Sim World 7: West Coast Main Line: Crewe - Preston Route Add-On | 434368 | [434368-train-sim-world-7-west-coast-main-line-crewe-preston-route-add-on.json](./434368-train-sim-world-7-west-coast-main-line-crewe-preston-route-add-on.json) |
 | Train Sim World 7: West Midlands Railway & CrossCountry BR Class 170 DMU Add-On | 434526 | [434526-train-sim-world-7-west-midlands-railway-and-crosscountry-br-class-170-dmu-add-on.json](./434526-train-sim-world-7-west-midlands-railway-and-crosscountry-br-class-170-dmu-add-on.json) |
 | Train Sim World VR: New York | 314357 | [314357-train-sim-world-vr-new-york.json](./314357-train-sim-world-vr-new-york.json) |
 | Train Sim World: CSX Heavy Haul | 196284 | [196284-train-sim-world-csx-heavy-haul.json](./196284-train-sim-world-csx-heavy-haul.json) |
