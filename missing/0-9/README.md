@@ -3692,7 +3692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 7 Days to Save the World | 189016 | [189016-7-days-to-save-the-world.json](./189016-7-days-to-save-the-world.json) |
 | 7 Days To Think About It | 366280 | [366280-7-days-to-think-about-it.json](./366280-7-days-to-think-about-it.json) |
 | 7 days with Death | 73082 | [73082-7-days-with-death.json](./73082-7-days-with-death.json) |
-| 7 Devil's Deals | 428140 | [428140-7-devils-deals.json](./428140-7-devils-deals.json) |
 | 7 Dice Destroyers | 366119 | [366119-7-dice-destroyers.json](./366119-7-dice-destroyers.json) |
 | 7 dní a 7 nocí | 324018 | [324018-7-dni-a-7-noci.json](./324018-7-dni-a-7-noci.json) |
 | 7 Gates: The Path to Zamolxes | 52351 | [52351-7-gates-the-path-to-zamolxes.json](./52351-7-gates-the-path-to-zamolxes.json) |
