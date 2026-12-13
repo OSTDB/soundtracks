@@ -4693,7 +4693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Informaticus | 343876 | [343876-informaticus.json](./343876-informaticus.json) |
 | Informe Ypsilon | 321082 | [321082-informe-ypsilon.json](./321082-informe-ypsilon.json) |
 | Informe Zenteno | 322947 | [322947-informe-zenteno.json](./322947-informe-zenteno.json) |
-| Infploria | 427967 | [427967-infploria.json](./427967-infploria.json) |
 | Infra | 16310 | [16310-infra.json](./16310-infra.json) |
 | Infra | 382369 | [382369-infra.json](./382369-infra.json) |
 | Infra Arcana | 57855 | [57855-infra-arcana.json](./57855-infra-arcana.json) |
@@ -4896,7 +4895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ink Sans Phase 3: Shanghaivania | 332887 | [332887-ink-sans-phase-3-shanghaivania.json](./332887-ink-sans-phase-3-shanghaivania.json) |
 | Ink Shapes: Book One | 161392 | [161392-ink-shapes-book-one.json](./161392-ink-shapes-book-one.json) |
 | Ink Splash | 411815 | [411815-ink-splash.json](./411815-ink-splash.json) |
-| Ink Strings | 428075 | [428075-ink-strings.json](./428075-ink-strings.json) |
 | Ink Studio: Tattoo Artist Simulator | 155769 | [155769-ink-studio-tattoo-artist-simulator.json](./155769-ink-studio-tattoo-artist-simulator.json) |
 | Ink Wars | 57359 | [57359-ink-wars.json](./57359-ink-wars.json) |
 | Ink World | 202758 | [202758-ink-world.json](./202758-ink-world.json) |
@@ -6618,7 +6616,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iris: I'm Reflecting in the Silence | 413771 | [413771-iris-im-reflecting-in-the-silence.json](./413771-iris-im-reflecting-in-the-silence.json) |
 | Iris.Fall | 109129 | [109129-iris-fall.json](./109129-iris-fall.json) |
 | Iris's Adventure: Time Travel | 231941 | [231941-iriss-adventure-time-travel.json](./231941-iriss-adventure-time-travel.json) |
-| Iris's Idle Log | 427969 | [427969-iriss-idle-log.json](./427969-iriss-idle-log.json) |
 | Irish Coffee | 142291 | [142291-irish-coffee.json](./142291-irish-coffee.json) |
 | Irish The Cat | 421764 | [421764-irish-the-cat.json](./421764-irish-the-cat.json) |
 | IrisIrisIris | 433830 | [433830-irisirisiris.json](./433830-irisirisiris.json) |
@@ -7280,7 +7277,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IslandPop Photo | 185553 | [185553-islandpop-photo.json](./185553-islandpop-photo.json) |
 | Islandry | 423952 | [423952-islandry.json](./423952-islandry.json) |
 | Islands | 176861 | [176861-islands.json](./176861-islands.json) |
-| Islands | 428029 | [428029-islands.json](./428029-islands.json) |
 | Islands & Trains | 212033 | [212033-islands-and-trains.json](./212033-islands-and-trains.json) |
 | Islands and Ships logic puzzle | 232048 | [232048-islands-and-ships-logic-puzzle.json](./232048-islands-and-ships-logic-puzzle.json) |
 | Islands Might Fly | 255211 | [255211-islands-might-fly.json](./255211-islands-might-fly.json) |
@@ -7485,7 +7481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isshou Asoberu Todai Shogi: Sakidzsume Shogi Dojo | 56795 | [56795-isshou-asoberu-todai-shogi-sakidzsume-shogi-dojo.json](./56795-isshou-asoberu-todai-shogi-sakidzsume-shogi-dojo.json) |
 | Issunboushi no Donnamondai | 146261 | [146261-issunboushi-no-donnamondai.json](./146261-issunboushi-no-donnamondai.json) |
 | Istanbul | 274194 | [274194-istanbul.json](./274194-istanbul.json) |
-| Istanbul Cats | 427990 | [427990-istanbul-cats.json](./427990-istanbul-cats.json) |
 | Istanbul Ship Simulator | 190771 | [190771-istanbul-ship-simulator.json](./190771-istanbul-ship-simulator.json) |
 | Istanbul, Texas | 159071 | [159071-istanbul-texas.json](./159071-istanbul-texas.json) |
 | Istanbul: Digital Edition | 104265 | [104265-istanbul-digital-edition.json](./104265-istanbul-digital-edition.json) |
