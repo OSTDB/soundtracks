@@ -2066,7 +2066,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garbageman | 276217 | [276217-garbageman.json](./276217-garbageman.json) |
 | Garbanzo Quest | 215874 | [215874-garbanzo-quest.json](./215874-garbanzo-quest.json) |
 | Garda | 181051 | [181051-garda.json](./181051-garda.json) |
-| Gardariki: Call of the Soul | 428252 | [428252-gardariki-call-of-the-soul.json](./428252-gardariki-call-of-the-soul.json) |
 | Garden | 185675 | [185675-garden.json](./185675-garden.json) |
 | Garden | 230201 | [230201-garden.json](./230201-garden.json) |
 | Garden | 249417 | [249417-garden.json](./249417-garden.json) |
@@ -2269,7 +2268,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garfield's Typing Pal | 112022 | [112022-garfields-typing-pal.json](./112022-garfields-typing-pal.json) |
 | Garfield's Wild Ride | 25163 | [25163-garfields-wild-ride.json](./25163-garfields-wild-ride.json) |
 | Garfield+ | 319439 | [319439-garfield.json](./319439-garfield.json) |
-| Garfpg: Garf Play the Game | 428194 | [428194-garfpg-garf-play-the-game.json](./428194-garfpg-garf-play-the-game.json) |
 | Gargadusa's Tower | 392361 | [392361-gargadusas-tower.json](./392361-gargadusas-tower.json) |
 | Garganta | 260345 | [260345-garganta.json](./260345-garganta.json) |
 | Gargantua | 385387 | [385387-gargantua.json](./385387-gargantua.json) |
@@ -2753,7 +2751,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geared for Fear | 219336 | [219336-geared-for-fear.json](./219336-geared-for-fear.json) |
 | Gearend | 29963 | [29963-gearend.json](./29963-gearend.json) |
 | Geareo | 408324 | [408324-geareo.json](./408324-geareo.json) |
-| Geargrave Outlands | 428172 | [428172-geargrave-outlands.json](./428172-geargrave-outlands.json) |
 | Geargrid Tile Match | 363639 | [363639-geargrid-tile-match.json](./363639-geargrid-tile-match.json) |
 | GearGrit | 292410 | [292410-geargrit.json](./292410-geargrit.json) |
 | GearHead | 57789 | [57789-gearhead.json](./57789-gearhead.json) |
@@ -6762,7 +6759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God bless, or Goddess | 358972 | [358972-god-bless-or-goddess.json](./358972-god-bless-or-goddess.json) |
 | God Brawl | 258662 | [258662-god-brawl.json](./258662-god-brawl.json) |
 | God Busters: Who watches the Watchers? | 232460 | [232460-god-busters-who-watches-the-watchers.json](./232460-god-busters-who-watches-the-watchers.json) |
-| God Candle | 428110 | [428110-god-candle.json](./428110-god-candle.json) |
 | God Codex | 423662 | [423662-god-codex.json](./423662-god-codex.json) |
 | God Cop Bad Cop | 157518 | [157518-god-cop-bad-cop.json](./157518-god-cop-bad-cop.json) |
 | God Crafter | 309456 | [309456-god-crafter.json](./309456-god-crafter.json) |
@@ -8027,7 +8023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Good Luck, Little Truck! | 422106 | [422106-good-luck-little-truck.json](./422106-good-luck-little-truck.json) |
 | Good Luck, Stay Safe | 217118 | [217118-good-luck-stay-safe.json](./217118-good-luck-stay-safe.json) |
 | Good Mahjong | 88276 | [88276-good-mahjong.json](./88276-good-mahjong.json) |
-| Good Meat | 428150 | [428150-good-meat.json](./428150-good-meat.json) |
 | Good Morgan Eve | 332443 | [332443-good-morgan-eve.json](./332443-good-morgan-eve.json) |
 | Good Morning | 381133 | [381133-good-morning.json](./381133-good-morning.json) |
 | Good Morning | 84579 | [84579-good-morning.json](./84579-good-morning.json) |
