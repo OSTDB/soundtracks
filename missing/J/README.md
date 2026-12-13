@@ -211,7 +211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack Nicklaus 5 | 761 | [761-jack-nicklaus-5.json](./761-jack-nicklaus-5.json) |
 | Jack Nicklaus 6: Golden Bear Challenge | 762 | [762-jack-nicklaus-6-golden-bear-challenge.json](./762-jack-nicklaus-6-golden-bear-challenge.json) |
 | Jack Nicklaus Cyber Golf | 270278 | [270278-jack-nicklaus-cyber-golf.json](./270278-jack-nicklaus-cyber-golf.json) |
-| Jack Nicklaus Golf | 428003 | [428003-jack-nicklaus-golf.json](./428003-jack-nicklaus-golf.json) |
 | Jack Nicklaus Golf | 49040 | [49040-jack-nicklaus-golf.json](./49040-jack-nicklaus-golf.json) |
 | Jack Nicklaus Golf & Course Design: Signature Edition | 69639 | [69639-jack-nicklaus-golf-and-course-design-signature-edition.json](./69639-jack-nicklaus-golf-and-course-design-signature-edition.json) |
 | Jack Nicklaus Online Golf Tour | 62272 | [62272-jack-nicklaus-online-golf-tour.json](./62272-jack-nicklaus-online-golf-tour.json) |
@@ -2951,7 +2950,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jolly Good: Tea and Scones | 273805 | [273805-jolly-good-tea-and-scones.json](./273805-jolly-good-tea-and-scones.json) |
 | Jolly Jam | 56432 | [56432-jolly-jam.json](./56432-jolly-jam.json) |
 | Jolly Join | 58754 | [58754-jolly-join.json](./58754-jolly-join.json) |
-| Jolly Junction: Risky Rebellion | 427968 | [427968-jolly-junction-risky-rebellion.json](./427968-jolly-junction-risky-rebellion.json) |
 | Jolly Junkyard | 257145 | [257145-jolly-junkyard.json](./257145-jolly-junkyard.json) |
 | Jolly Land Adventure | 347388 | [347388-jolly-land-adventure.json](./347388-jolly-land-adventure.json) |
 | Jolly Laughter | 191563 | [191563-jolly-laughter.json](./191563-jolly-laughter.json) |
@@ -3134,7 +3132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey of the World | 119676 | [119676-journey-of-the-world.json](./119676-journey-of-the-world.json) |
 | Journey of Wrestling | 144618 | [144618-journey-of-wrestling.json](./144618-journey-of-wrestling.json) |
 | Journey On | 154023 | [154023-journey-on.json](./154023-journey-on.json) |
-| Journey on the Other Side | 428049 | [428049-journey-on-the-other-side.json](./428049-journey-on-the-other-side.json) |
 | Journey Record | 202295 | [202295-journey-record.json](./202295-journey-record.json) |
 | Journey Record | 265961 | [265961-journey-record.json](./265961-journey-record.json) |
 | Journey TD | 420791 | [420791-journey-td.json](./420791-journey-td.json) |
