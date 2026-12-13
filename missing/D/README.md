@@ -287,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dadoo: Twists, Turns, and Mischiefs | 264807 | [264807-dadoo-twists-turns-and-mischiefs.json](./264807-dadoo-twists-turns-and-mischiefs.json) |
 | Dadton Aguinández | 320621 | [320621-dadton-aguinandez.json](./320621-dadton-aguinandez.json) |
 | Dadum The Dice | 386833 | [386833-dadum-the-dice.json](./386833-dadum-the-dice.json) |
-| Daedalia | 428161 | [428161-daedalia.json](./428161-daedalia.json) |
 | Daedalian Opus | 48951 | [48951-daedalian-opus.json](./48951-daedalian-opus.json) |
 | Daedalic Complex | 111465 | [111465-daedalic-complex.json](./111465-daedalic-complex.json) |
 | Daedalic Turn-Based Bundle | 324216 | [324216-daedalic-turn-based-bundle.json](./324216-daedalic-turn-based-bundle.json) |
@@ -2208,7 +2207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Space | 283396 | [283396-dark-space.json](./283396-dark-space.json) |
 | Dark Space Conqueror | 118615 | [118615-dark-space-conqueror.json](./118615-dark-space-conqueror.json) |
 | Dark Spasm | 232236 | [232236-dark-spasm.json](./232236-dark-spasm.json) |
-| Dark Spawn: Infestation | 428196 | [428196-dark-spawn-infestation.json](./428196-dark-spawn-infestation.json) |
 | Dark Sphere | 152506 | [152506-dark-sphere.json](./152506-dark-sphere.json) |
 | Dark Spirit | 294948 | [294948-dark-spirit.json](./294948-dark-spirit.json) |
 | Dark Spot | 157377 | [157377-dark-spot.json](./157377-dark-spot.json) |
@@ -2350,7 +2348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Woods 2 | 71121 | [71121-dark-woods-2.json](./71121-dark-woods-2.json) |
 | Dark Woods Haunted Quest: Hidden Objects Game | 197629 | [197629-dark-woods-haunted-quest-hidden-objects-game.json](./197629-dark-woods-haunted-quest-hidden-objects-game.json) |
 | Dark Woods MMO | 136564 | [136564-dark-woods-mmo.json](./136564-dark-woods-mmo.json) |
-| Dark Workshop Simulator | 428129 | [428129-dark-workshop-simulator.json](./428129-dark-workshop-simulator.json) |
 | Dark World | 129517 | [129517-dark-world.json](./129517-dark-world.json) |
 | Dark Worlds - Age of Wars | 90343 | [90343-dark-worlds-age-of-wars.json](./90343-dark-worlds-age-of-wars.json) |
 | Dark Wraith | 313999 | [313999-dark-wraith.json](./313999-dark-wraith.json) |
@@ -3779,7 +3776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DCS World: SA342M Gazelle | 156290 | [156290-dcs-world-sa342m-gazelle.json](./156290-dcs-world-sa342m-gazelle.json) |
 | DCS World: Sinai Map | 252516 | [252516-dcs-world-sinai-map.json](./252516-dcs-world-sinai-map.json) |
 | DCS World: South Atlantic | 205076 | [205076-dcs-world-south-atlantic.json](./205076-dcs-world-south-atlantic.json) |
-| DCS World: Southwest Afghanistan | 428182 | [428182-dcs-world-southwest-afghanistan.json](./428182-dcs-world-southwest-afghanistan.json) |
 | DCS World: Spitfire - Epsom Campaign | 170168 | [170168-dcs-world-spitfire-epsom-campaign.json](./170168-dcs-world-spitfire-epsom-campaign.json) |
 | DCS World: Spitfire Beware! Beware! Campaign by Reflected Simulations | 325541 | [325541-dcs-world-spitfire-beware-beware-campaign-by-reflected-simulations.json](./325541-dcs-world-spitfire-beware-beware-campaign-by-reflected-simulations.json) |
 | DCS World: Spitfire LF Mk IX | 156313 | [156313-dcs-world-spitfire-lf-mk-ix.json](./156313-dcs-world-spitfire-lf-mk-ix.json) |
@@ -4340,10 +4336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead or Alive 5: Last Round - Core Fighters Character: Honoka | 275144 | [275144-dead-or-alive-5-last-round-core-fighters-character-honoka.json](./275144-dead-or-alive-5-last-round-core-fighters-character-honoka.json) |
 | Dead or Alive 6 | 103269 | [103269-dead-or-alive-6.json](./103269-dead-or-alive-6.json) |
 | Dead or Alive 6 Last Round | 389425 | [389425-dead-or-alive-6-last-round.json](./389425-dead-or-alive-6-last-round.json) |
-| Dead or Alive 6 Last Round: Gust Mashup - Rachel & Jurie | 428168 | [428168-dead-or-alive-6-last-round-gust-mashup-rachel-and-jurie.json](./428168-dead-or-alive-6-last-round-gust-mashup-rachel-and-jurie.json) |
-| Dead or Alive 6 Last Round: Happy Wedding Costume Vol.2 - Brad Wong | 428169 | [428169-dead-or-alive-6-last-round-happy-wedding-costume-vol-2-brad-wong.json](./428169-dead-or-alive-6-last-round-happy-wedding-costume-vol-2-brad-wong.json) |
-| Dead or Alive 6 Last Round: Happy Wedding Costume Vol.2 - Zack | 428170 | [428170-dead-or-alive-6-last-round-happy-wedding-costume-vol-2-zack.json](./428170-dead-or-alive-6-last-round-happy-wedding-costume-vol-2-zack.json) |
-| Dead or Alive 6 Last Round: Seaside Eden Costume - Rachel | 428188 | [428188-dead-or-alive-6-last-round-seaside-eden-costume-rachel.json](./428188-dead-or-alive-6-last-round-seaside-eden-costume-rachel.json) |
 | Dead or Alive 6: Bayman | 155441 | [155441-dead-or-alive-6-bayman.json](./155441-dead-or-alive-6-bayman.json) |
 | Dead or Alive 6: Christie | 155437 | [155437-dead-or-alive-6-christie.json](./155437-dead-or-alive-6-christie.json) |
 | Dead or Alive 6: Collector's Limited Edition | 166261 | [166261-dead-or-alive-6-collectors-limited-edition.json](./166261-dead-or-alive-6-collectors-limited-edition.json) |
@@ -6129,7 +6121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Line | 361810 | [361810-deep-line.json](./361810-deep-line.json) |
 | Deep Loop | 372523 | [372523-deep-loop.json](./372523-deep-loop.json) |
 | Deep Loot | 271930 | [271930-deep-loot.json](./271930-deep-loot.json) |
-| Deep Love Diary: Koibito Nikki | 428180 | [428180-deep-love-diary-koibito-nikki.json](./428180-deep-love-diary-koibito-nikki.json) |
 | Deep Madness | 165630 | [165630-deep-madness.json](./165630-deep-madness.json) |
 | Deep Madness | 177109 | [177109-deep-madness.json](./177109-deep-madness.json) |
 | Deep Maze | 262832 | [262832-deep-maze.json](./262832-deep-maze.json) |
@@ -6331,7 +6322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deepest Grievances | 397865 | [397865-deepest-grievances.json](./397865-deepest-grievances.json) |
 | Deepest Oblivion | 271813 | [271813-deepest-oblivion.json](./271813-deepest-oblivion.json) |
 | Deepest Regret | 280434 | [280434-deepest-regret.json](./280434-deepest-regret.json) |
-| Deepest Research | 428134 | [428134-deepest-research.json](./428134-deepest-research.json) |
 | Deepest Sword | 146544 | [146544-deepest-sword.json](./146544-deepest-sword.json) |
 | Deepest Trench | 310281 | [310281-deepest-trench.json](./310281-deepest-trench.json) |
 | Deepest Valley | 395832 | [395832-deepest-valley.json](./395832-deepest-valley.json) |
@@ -7606,7 +7596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DemonCrawl: Arena Plus | 172150 | [172150-demoncrawl-arena-plus.json](./172150-demoncrawl-arena-plus.json) |
 | Demondemon Demon Tamer | 370456 | [370456-demondemon-demon-tamer.json](./370456-demondemon-demon-tamer.json) |
 | Demoneye-X | 40311 | [40311-demoneye-x.json](./40311-demoneye-x.json) |
-| Demonfall | 428225 | [428225-demonfall.json](./428225-demonfall.json) |
 | Demonfear | 144407 | [144407-demonfear.json](./144407-demonfear.json) |
 | Demonfo | 344609 | [344609-demonfo.json](./344609-demonfo.json) |
 | Demong Hunter | 146745 | [146745-demong-hunter.json](./146745-demong-hunter.json) |
@@ -9820,7 +9809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DianQi | 376401 | [376401-dianqi.json](./376401-dianqi.json) |
 | Diàntǒng Xiá | 121264 | [121264-diantong-xia.json](./121264-diantong-xia.json) |
 | Diànwán Bǔyú | 369189 | [369189-dianwan-buyu.json](./369189-dianwan-buyu.json) |
-| Diànzǐchǎng zhī Chéng | 428269 | [428269-dianzichang-zhi-cheng.json](./428269-dianzichang-zhi-cheng.json) |
 | Diapause | 374597 | [374597-diapause.json](./374597-diapause.json) |
 | Diaper Dash | 16069 | [16069-diaper-dash.json](./16069-diaper-dash.json) |
 | Diaperquest 2055 | 112464 | [112464-diaperquest-2055.json](./112464-diaperquest-2055.json) |
@@ -12408,7 +12396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disorderly | 319142 | [319142-disorderly.json](./319142-disorderly.json) |
 | Disorderly | 356625 | [356625-disorderly.json](./356625-disorderly.json) |
 | Disorient on The Murder Express | 200941 | [200941-disorient-on-the-murder-express.json](./200941-disorient-on-the-murder-express.json) |
-| Disorientation Syndrome | 428318 | [428318-disorientation-syndrome.json](./428318-disorientation-syndrome.json) |
 | Disoriented | 76212 | [76212-disoriented.json](./76212-disoriented.json) |
 | Disown95 | 393753 | [393753-disown95.json](./393753-disown95.json) |
 | Disparate Realities | 222621 | [222621-disparate-realities.json](./222621-disparate-realities.json) |
@@ -13701,6 +13688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dogs Organized Neatly | 154011 | [154011-dogs-organized-neatly.json](./154011-dogs-organized-neatly.json) |
 | Dogs Playing Poker | 80045 | [80045-dogs-playing-poker.json](./80045-dogs-playing-poker.json) |
 | Dogs Throwing Swords II: Three Barks to the Wind | 134762 | [134762-dogs-throwing-swords-ii-three-barks-to-the-wind.json](./134762-dogs-throwing-swords-ii-three-barks-to-the-wind.json) |
+| Dogs vs. Robots | 434061 | [434061-dogs-vs-robots.json](./434061-dogs-vs-robots.json) |
 | Dogs.Io | 170075 | [170075-dogs-io.json](./170075-dogs-io.json) |
 | Dogs++ | 180814 | [180814-dogs.json](./180814-dogs.json) |
 | Dogsbody | 13600 | [13600-dogsbody.json](./13600-dogsbody.json) |
@@ -16123,7 +16111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doughlings Bundle | 196810 | [196810-doughlings-bundle.json](./196810-doughlings-bundle.json) |
 | Doughlings: Arcade | 94062 | [94062-doughlings-arcade.json](./94062-doughlings-arcade.json) |
 | Doughlings: Invasion | 116142 | [116142-doughlings-invasion.json](./116142-doughlings-invasion.json) |
-| Doughn't Panic! | 428221 | [428221-doughnt-panic.json](./428221-doughnt-panic.json) |
 | Dougie Moo's Aqua Antics | 67880 | [67880-dougie-moos-aqua-antics.json](./67880-dougie-moos-aqua-antics.json) |
 | Douglas and the Old Gold Recipe | 421746 | [421746-douglas-and-the-old-gold-recipe.json](./421746-douglas-and-the-old-gold-recipe.json) |
 | Douglas Circumstance | 313604 | [313604-douglas-circumstance.json](./313604-douglas-circumstance.json) |
@@ -18690,6 +18677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreaming Rainbow | 191824 | [191824-dreaming-rainbow.json](./191824-dreaming-rainbow.json) |
 | Dreaming Sarah | 8702 | [8702-dreaming-sarah.json](./8702-dreaming-sarah.json) |
 | Dreaming Seal Simulator | 325288 | [325288-dreaming-seal-simulator.json](./325288-dreaming-seal-simulator.json) |
+| Dreaming Spires | 434059 | [434059-dreaming-spires.json](./434059-dreaming-spires.json) |
 | Dreaming Treat | 146517 | [146517-dreaming-treat.json](./146517-dreaming-treat.json) |
 | Dreaming with You | 267474 | [267474-dreaming-with-you.json](./267474-dreaming-with-you.json) |
 | Dreaming Worlds | 201516 | [201516-dreaming-worlds.json](./201516-dreaming-worlds.json) |
@@ -21632,7 +21620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dunjonquest: Temple of Apshai | 68778 | [68778-dunjonquest-temple-of-apshai.json](./68778-dunjonquest-temple-of-apshai.json) |
 | Dunjonquest: The Datestones of Ryn | 18746 | [18746-dunjonquest-the-datestones-of-ryn.json](./18746-dunjonquest-the-datestones-of-ryn.json) |
 | Dunjonquest: Upper Reaches of Apshai | 69915 | [69915-dunjonquest-upper-reaches-of-apshai.json](./69915-dunjonquest-upper-reaches-of-apshai.json) |
-| Dunjourney | 428106 | [428106-dunjourney.json](./428106-dunjourney.json) |
 | DunJumb | 280002 | [280002-dunjumb.json](./280002-dunjumb.json) |
 | Dunjungle | 190249 | [190249-dunjungle.json](./190249-dunjungle.json) |
 | Dunjunguy | 240736 | [240736-dunjunguy.json](./240736-dunjunguy.json) |
