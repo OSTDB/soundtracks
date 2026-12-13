@@ -4943,6 +4943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inko Joshikosei | 97692 | [97692-inko-joshikosei.json](./97692-inko-joshikosei.json) |
 | Inkognito for iPad | 175081 | [175081-inkognito-for-ipad.json](./175081-inkognito-for-ipad.json) |
 | Inkoid | 390615 | [390615-inkoid.json](./390615-inkoid.json) |
+| Inkonbini: One Store. Many Stories - Digital Deluxe Edition | 434624 | [434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json](./434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json) |
 | Inkonbini: One Store. Many Stories - Yojoki Masters Supporters Pack | 434646 | [434646-inkonbini-one-store-many-stories-yojoki-masters-supporters-pack.json](./434646-inkonbini-one-store-many-stories-yojoki-masters-supporters-pack.json) |
 | Inkremental | 397793 | [397793-inkremental.json](./397793-inkremental.json) |
 | Inkression | 303583 | [303583-inkression.json](./303583-inkression.json) |
@@ -7888,6 +7889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ivy‘s Dream Cafe | 403217 | [403217-ivy-s-dream-cafe.json](./403217-ivy-s-dream-cafe.json) |
 | IW4x | 225358 | [225358-iw4x.json](./225358-iw4x.json) |
 | IWA Fighting Adventure | 420893 | [420893-iwa-fighting-adventure.json](./420893-iwa-fighting-adventure.json) |
+| IWA Fishing Apo Adventure | 434362 | [434362-iwa-fishing-apo-adventure.json](./434362-iwa-fishing-apo-adventure.json) |
 | IWA Retro Adventure | 361292 | [361292-iwa-retro-adventure.json](./361292-iwa-retro-adventure.json) |
 | Iwai Keitai Kaitsuu! Tamagotchi Plus | 229950 | [229950-iwai-keitai-kaitsuu-tamagotchi-plus.json](./229950-iwai-keitai-kaitsuu-tamagotchi-plus.json) |
 | Iwai Keitai Kaitsuu! Tamagotchi Plus Akai | 229951 | [229951-iwai-keitai-kaitsuu-tamagotchi-plus-akai.json](./229951-iwai-keitai-kaitsuu-tamagotchi-plus-akai.json) |
