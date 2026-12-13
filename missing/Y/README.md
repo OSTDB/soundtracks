@@ -1030,7 +1030,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yongjiang River | 376275 | [376275-yongjiang-river.json](./376275-yongjiang-river.json) |
 | Yǒngshì Chōng Chōng Chōng | 93675 | [93675-yongshi-chong-chong-chong.json](./93675-yongshi-chong-chong-chong.json) |
 | Yongye Xiezouqu | 411106 | [411106-yongye-xiezouqu.json](./411106-yongye-xiezouqu.json) |
-| Yǒngzhě Dàbàozǒu | 428385 | [428385-yongzhe-dabaozou.json](./428385-yongzhe-dabaozou.json) |
 | Yǒngzhě de Shí Rì Rénshēng | 161573 | [161573-yongzhe-de-shi-ri-rensheng.json](./161573-yongzhe-de-shi-ri-rensheng.json) |
 | Yoobot Vs. Yoonot | 320350 | [320350-yoobot-vs-yoonot.json](./320350-yoobot-vs-yoonot.json) |
 | Yooca: Next Horizon | 369058 | [369058-yooca-next-horizon.json](./369058-yooca-next-horizon.json) |
@@ -2350,7 +2349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuri Ogibalov's Bizarre Adventure | 156032 | [156032-yuri-ogibalovs-bizarre-adventure.json](./156032-yuri-ogibalovs-bizarre-adventure.json) |
 | Yuri Paddle: An Anime Convention Murder Mystery | 318404 | [318404-yuri-paddle-an-anime-convention-murder-mystery.json](./318404-yuri-paddle-an-anime-convention-murder-mystery.json) |
 | Yuri Sword Saga | 291062 | [291062-yuri-sword-saga.json](./291062-yuri-sword-saga.json) |
-| Yuri-iro Frottage | 428351 | [428351-yuri-iro-frottage.json](./428351-yuri-iro-frottage.json) |
 | Yuri's Enlightenment | 387761 | [387761-yuris-enlightenment.json](./387761-yuris-enlightenment.json) |
 | Yurikago | 150898 | [150898-yurikago.json](./150898-yurikago.json) |
 | Yurikago yori Tenshi made | 402470 | [402470-yurikago-yori-tenshi-made.json](./402470-yurikago-yori-tenshi-made.json) |
