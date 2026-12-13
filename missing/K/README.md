@@ -4296,6 +4296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kinshin Ingo Doteigari | 108945 | [108945-kinshin-ingo-doteigari.json](./108945-kinshin-ingo-doteigari.json) |
 | Kinsoku Ryokan | 426561 | [426561-kinsoku-ryokan.json](./426561-kinsoku-ryokan.json) |
 | Kinstrife | 277774 | [277774-kinstrife.json](./277774-kinstrife.json) |
+| Kinstrike | 434874 | [434874-kinstrike.json](./434874-kinstrike.json) |
 | Kint | 402074 | [402074-kint.json](./402074-kint.json) |
 | Kintsugi | 135682 | [135682-kintsugi.json](./135682-kintsugi.json) |
 | Kintsugi | 396400 | [396400-kintsugi.json](./396400-kintsugi.json) |
