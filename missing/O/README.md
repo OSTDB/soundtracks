@@ -1056,7 +1056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Offensive Combat: Redux! | 54697 | [54697-offensive-combat-redux.json](./54697-offensive-combat-redux.json) |
 | Offensive Dimensions | 75782 | [75782-offensive-dimensions.json](./75782-offensive-dimensions.json) |
 | Offering App | 196076 | [196076-offering-app.json](./196076-offering-app.json) |
-| Offering to the Duck God | 428506 | [428506-offering-to-the-duck-god.json](./428506-offering-to-the-duck-god.json) |
 | OffiAtrix: Rise of the Team Leader | 332841 | [332841-offiatrix-rise-of-the-team-leader.json](./332841-offiatrix-rise-of-the-team-leader.json) |
 | Office 29 | 325743 | [325743-office-29.json](./325743-office-29.json) |
 | Office 5 | 372953 | [372953-office-5.json](./372953-office-5.json) |
@@ -1082,7 +1081,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office Fight | 270963 | [270963-office-fight.json](./270963-office-fight.json) |
 | Office Freakout | 25107 | [25107-office-freakout.json](./25107-office-freakout.json) |
 | Office Girls and Games | 235568 | [235568-office-girls-and-games.json](./235568-office-girls-and-games.json) |
-| Office Girls' Love: Shigodeki Joushi to no Dousei Seikatsu - Igai to Kawaii Kanojo no Sugao | 428362 | [428362-office-girls-love-shigodeki-joushi-to-no-dousei-seikatsu-igai-to-kawaii-kanojo-no-sugao.json](./428362-office-girls-love-shigodeki-joushi-to-no-dousei-seikatsu-igai-to-kawaii-kanojo-no-sugao.json) |
 | Office Hero | 382516 | [382516-office-hero.json](./382516-office-hero.json) |
 | Office Hours | 403076 | [403076-office-hours.json](./403076-office-hours.json) |
 | Office Hurdles | 268019 | [268019-office-hurdles.json](./268019-office-hurdles.json) |
@@ -3017,7 +3015,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Small Favor | 163859 | [163859-one-small-favor.json](./163859-one-small-favor.json) |
 | One Small Favor | 176929 | [176929-one-small-favor.json](./176929-one-small-favor.json) |
 | One Small Square Backyard | 209024 | [209024-one-small-square-backyard.json](./209024-one-small-square-backyard.json) |
-| One Sock Short | 428589 | [428589-one-sock-short.json](./428589-one-sock-short.json) |
 | One Socket | 295611 | [295611-one-socket.json](./295611-one-socket.json) |
 | One Sole Purpose | 27572 | [27572-one-sole-purpose.json](./27572-one-sole-purpose.json) |
 | One Song, One Life | 395278 | [395278-one-song-one-life.json](./395278-one-song-one-life.json) |
@@ -4133,7 +4130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oplitak | 155982 | [155982-oplitak.json](./155982-oplitak.json) |
 | OplitisAV | 189813 | [189813-oplitisav.json](./189813-oplitisav.json) |
 | Opollo | 360718 | [360718-opollo.json](./360718-opollo.json) |
-| Opolyx | 428504 | [428504-opolyx.json](./428504-opolyx.json) |
 | Opona | 380822 | [380822-opona.json](./380822-opona.json) |
 | Opossession | 312619 | [312619-opossession.json](./312619-opossession.json) |
 | Opossum Country | 181837 | [181837-opossum-country.json](./181837-opossum-country.json) |
@@ -4523,7 +4519,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orcs Must Die!: Artifacts of Power | 14540 | [14540-orcs-must-die-artifacts-of-power.json](./14540-orcs-must-die-artifacts-of-power.json) |
 | Orcs Must Die!: Lost Adventures | 14541 | [14541-orcs-must-die-lost-adventures.json](./14541-orcs-must-die-lost-adventures.json) |
 | Orcs Will Never Be Slaves | 323687 | [323687-orcs-will-never-be-slaves.json](./323687-orcs-will-never-be-slaves.json) |
-| Orcthal | 428454 | [428454-orcthal.json](./428454-orcthal.json) |
 | Orcus | 315444 | [315444-orcus.json](./315444-orcus.json) |
 | Orcz Evolve | 81721 | [81721-orcz-evolve.json](./81721-orcz-evolve.json) |
 | Orcz Evolve VR | 83172 | [83172-orcz-evolve-vr.json](./83172-orcz-evolve-vr.json) |
@@ -6619,6 +6614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overwatch: Reign of Talon - Season 4: Heroes of Busan | 412893 | [412893-overwatch-reign-of-talon-season-4-heroes-of-busan.json](./412893-overwatch-reign-of-talon-season-4-heroes-of-busan.json) |
 | Overwatch: Reign of Talon - Season 5: A Grim Doctrine | 422678 | [422678-overwatch-reign-of-talon-season-5-a-grim-doctrine.json](./422678-overwatch-reign-of-talon-season-5-a-grim-doctrine.json) |
 | Overwatch: Safari Ashe Bonus Pack | 409069 | [409069-overwatch-safari-ashe-bonus-pack.json](./409069-overwatch-safari-ashe-bonus-pack.json) |
+| Overwatch: Season 6 - Chasing Shadows | 433969 | [433969-overwatch-season-6-chasing-shadows.json](./433969-overwatch-season-6-chasing-shadows.json) |
 | Overwhelm | 103324 | [103324-overwhelm.json](./103324-overwhelm.json) |
 | Overwhelmed | 249033 | [249033-overwhelmed.json](./249033-overwhelmed.json) |
 | Overwhelmed | 260712 | [260712-overwhelmed.json](./260712-overwhelmed.json) |
