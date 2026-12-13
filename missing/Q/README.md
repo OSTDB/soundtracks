@@ -1464,7 +1464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qwak! | 11511 | [11511-qwak.json](./11511-qwak.json) |
 | Qwepoi | 292255 | [292255-qwepoi.json](./292255-qwepoi.json) |
 | Qwert: A New Type of Word Game! | 250270 | [250270-qwert-a-new-type-of-word-game.json](./250270-qwert-a-new-type-of-word-game.json) |
-| Qwerting | 428068 | [428068-qwerting.json](./428068-qwerting.json) |
 | Qwerty | 209743 | [209743-qwerty.json](./209743-qwerty.json) |
 | Qwerty Garden | 396585 | [396585-qwerty-garden.json](./396585-qwerty-garden.json) |
 | Qwerty Quest | 238787 | [238787-qwerty-quest.json](./238787-qwerty-quest.json) |
