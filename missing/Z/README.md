@@ -1094,7 +1094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero King | 293912 | [293912-zero-king.json](./293912-zero-king.json) |
 | Zero Lilium Bloom | 245871 | [245871-zero-lilium-bloom.json](./245871-zero-lilium-bloom.json) |
 | Zero Losses | 204544 | [204544-zero-losses.json](./204544-zero-losses.json) |
-| Zero Mass | 428018 | [428018-zero-mass.json](./428018-zero-mass.json) |
 | Zero Memory | 185532 | [185532-zero-memory.json](./185532-zero-memory.json) |
 | Zero Moment | 348715 | [348715-zero-moment.json](./348715-zero-moment.json) |
 | Zero no Tsukaima Fantasy Force | 268802 | [268802-zero-no-tsukaima-fantasy-force.json](./268802-zero-no-tsukaima-fantasy-force.json) |
@@ -2741,7 +2740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZooSim | 190496 | [190496-zoosim.json](./190496-zoosim.json) |
 | Zooted | 240184 | [240184-zooted.json](./240184-zooted.json) |
 | Zooter FPS | 126081 | [126081-zooter-fps.json](./126081-zooter-fps.json) |
-| Zootisan | 428091 | [428091-zootisan.json](./428091-zootisan.json) |
 | Zootopia Crime Files: Hidden Object | 57773 | [57773-zootopia-crime-files-hidden-object.json](./57773-zootopia-crime-files-hidden-object.json) |
 | Zootopia! | 200982 | [200982-zootopia.json](./200982-zootopia.json) |
 | Zootto Mahjong! | 37744 | [37744-zootto-mahjong.json](./37744-zootto-mahjong.json) |
@@ -2835,7 +2833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zquirrels Jump | 111245 | [111245-zquirrels-jump.json](./111245-zquirrels-jump.json) |
 | ZQX-One | 418922 | [418922-zqx-one.json](./418922-zqx-one.json) |
 | Zra Stories | 267041 | [267041-zra-stories.json](./267041-zra-stories.json) |
-| Zragg | 428046 | [428046-zragg.json](./428046-zragg.json) |
 | Zrist | 383314 | [383314-zrist.json](./383314-zrist.json) |
 | Zruce Adventures | 194718 | [194718-zruce-adventures.json](./194718-zruce-adventures.json) |
 | ZRun | 95366 | [95366-zrun.json](./95366-zrun.json) |
