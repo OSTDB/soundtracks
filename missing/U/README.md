@@ -457,11 +457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima Underworld: The Stygian Abyss | 321879 | [321879-ultima-underworld-the-stygian-abyss.json](./321879-ultima-underworld-the-stygian-abyss.json) |
 | Ultima V: Lazarus | 412664 | [412664-ultima-v-lazarus.json](./412664-ultima-v-lazarus.json) |
 | Ultima V: Warriors of Destiny | 12229 | [12229-ultima-v-warriors-of-destiny.json](./12229-ultima-v-warriors-of-destiny.json) |
-| Ultima V: Warriors of Destiny | 428453 | [428453-ultima-v-warriors-of-destiny.json](./428453-ultima-v-warriors-of-destiny.json) |
-| Ultima V: Warriors of Destiny | 428458 | [428458-ultima-v-warriors-of-destiny.json](./428458-ultima-v-warriors-of-destiny.json) |
-| Ultima V: Warriors of Destiny | 428460 | [428460-ultima-v-warriors-of-destiny.json](./428460-ultima-v-warriors-of-destiny.json) |
-| Ultima V: Warriors of Destiny | 428465 | [428465-ultima-v-warriors-of-destiny.json](./428465-ultima-v-warriors-of-destiny.json) |
-| Ultima V: Warriors of Destiny | 428466 | [428466-ultima-v-warriors-of-destiny.json](./428466-ultima-v-warriors-of-destiny.json) |
 | Ultima VI: The False Prophet | 12230 | [12230-ultima-vi-the-false-prophet.json](./12230-ultima-vi-the-false-prophet.json) |
 | Ultima VII: Part Two - Serpent Isle | 9574 | [9574-ultima-vii-part-two-serpent-isle.json](./9574-ultima-vii-part-two-serpent-isle.json) |
 | Ultima VII: Part Two - Serpent Isle: The Silver Seed | 80383 | [80383-ultima-vii-part-two-serpent-isle-the-silver-seed.json](./80383-ultima-vii-part-two-serpent-isle-the-silver-seed.json) |
@@ -1874,7 +1869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Counter | 149686 | [149686-under-the-counter.json](./149686-under-the-counter.json) |
 | Under The Crisis: Dárlia Island Remaster | 350716 | [350716-under-the-crisis-darlia-island-remaster.json](./350716-under-the-crisis-darlia-island-remaster.json) |
 | Under the Disco Lights: 80's Bar Simulator | 348678 | [348678-under-the-disco-lights-80s-bar-simulator.json](./348678-under-the-disco-lights-80s-bar-simulator.json) |
-| Under the Earth | 428550 | [428550-under-the-earth.json](./428550-under-the-earth.json) |
 | Under the Fallen Snow | 119116 | [119116-under-the-fallen-snow.json](./119116-under-the-fallen-snow.json) |
 | Under the Farm | 184648 | [184648-under-the-farm.json](./184648-under-the-farm.json) |
 | Under The Floor | 367865 | [367865-under-the-floor.json](./367865-under-the-floor.json) |
@@ -1910,6 +1904,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Stars | 207186 | [207186-under-the-stars.json](./207186-under-the-stars.json) |
 | Under the Stars | 252224 | [252224-under-the-stars.json](./252224-under-the-stars.json) |
 | Under the Streetlights of the Reiche | 342804 | [342804-under-the-streetlights-of-the-reiche.json](./342804-under-the-streetlights-of-the-reiche.json) |
+| Under the Sun | 433972 | [433972-under-the-sun.json](./433972-under-the-sun.json) |
 | Under The Surface | 343457 | [343457-under-the-surface.json](./343457-under-the-surface.json) |
 | Under the Thorns | 304723 | [304723-under-the-thorns.json](./304723-under-the-thorns.json) |
 | Under the Tower | 314223 | [314223-under-the-tower.json](./314223-under-the-tower.json) |
@@ -2660,8 +2655,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unitystation | 82365 | [82365-unitystation.json](./82365-unitystation.json) |
 | Unium | 35532 | [35532-unium.json](./35532-unium.json) |
 | UniUni Union | 63418 | [63418-uniuni-union.json](./63418-uniuni-union.json) |
-| Univ: Ai Omatase | 428376 | [428376-univ-ai-omatase.json](./428376-univ-ai-omatase.json) |
-| Univ: Koi Hajimaru yo | 428374 | [428374-univ-koi-hajimaru-yo.json](./428374-univ-koi-hajimaru-yo.json) |
 | Univers | 149745 | [149745-univers.json](./149745-univers.json) |
 | Univers 11: Under the Sky | 195721 | [195721-univers-11-under-the-sky.json](./195721-univers-11-under-the-sky.json) |
 | Universal Boxing Manager | 70942 | [70942-universal-boxing-manager.json](./70942-universal-boxing-manager.json) |
