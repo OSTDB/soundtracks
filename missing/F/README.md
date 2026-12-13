@@ -1601,7 +1601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | False Destination | 287271 | [287271-false-destination.json](./287271-false-destination.json) |
 | False Dichotomy | 149824 | [149824-false-dichotomy.json](./149824-false-dichotomy.json) |
 | False Echo | 398306 | [398306-false-echo.json](./398306-false-echo.json) |
-| False Feed | 428475 | [428475-false-feed.json](./428475-false-feed.json) |
 | False Flag | 401805 | [401805-false-flag.json](./401805-false-flag.json) |
 | False Frights | 405299 | [405299-false-frights.json](./405299-false-frights.json) |
 | False Fruit | 399201 | [399201-false-fruit.json](./399201-false-fruit.json) |
@@ -4461,10 +4460,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Femboy Called It “Massage” | 370477 | [370477-femboy-called-it-massage.json](./370477-femboy-called-it-massage.json) |
 | Femboy Feet | 340070 | [340070-femboy-feet.json](./340070-femboy-feet.json) |
 | Femboy Fun | 231782 | [231782-femboy-fun.json](./231782-femboy-fun.json) |
-| Femboy Furry Futa Forest FFFF | 428494 | [428494-femboy-furry-futa-forest-ffff.json](./428494-femboy-furry-futa-forest-ffff.json) |
 | Femboy Fury | 377550 | [377550-femboy-fury.json](./377550-femboy-fury.json) |
 | Femboy Futa House: Dirty Election | 378216 | [378216-femboy-futa-house-dirty-election.json](./378216-femboy-futa-house-dirty-election.json) |
-| Femboy Love Story | 428538 | [428538-femboy-love-story.json](./428538-femboy-love-story.json) |
 | Femboy Next Door | 405697 | [405697-femboy-next-door.json](./405697-femboy-next-door.json) |
 | Femboy Streamer | 349727 | [349727-femboy-streamer.json](./349727-femboy-streamer.json) |
 | Femboys & Fries | 211837 | [211837-femboys-and-fries.json](./211837-femboys-and-fries.json) |
@@ -5216,7 +5213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fight Crab 2 | 265211 | [265211-fight-crab-2.json](./265211-fight-crab-2.json) |
 | Fight desserts | 76116 | [76116-fight-desserts.json](./76116-fight-desserts.json) |
 | Fight Dirty | 428073 | [428073-fight-dirty.json](./428073-fight-dirty.json) |
-| Fight Fantasy | 428341 | [428341-fight-fantasy.json](./428341-fight-fantasy.json) |
 | Fight Fever | 39553 | [39553-fight-fever.json](./39553-fight-fever.json) |
 | Fight For America | 380698 | [380698-fight-for-america.json](./380698-fight-for-america.json) |
 | Fight For America: Complete Edition | 385199 | [385199-fight-for-america-complete-edition.json](./385199-fight-for-america-complete-edition.json) |
@@ -8448,7 +8444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flamel's Miracle | 90479 | [90479-flamels-miracle.json](./90479-flamels-miracle.json) |
 | Flameruby | 106542 | [106542-flameruby.json](./106542-flameruby.json) |
 | Flames & Fortune | 396752 | [396752-flames-and-fortune.json](./396752-flames-and-fortune.json) |
-| Flames Betwixt | 428420 | [428420-flames-betwixt.json](./428420-flames-betwixt.json) |
 | Flames of Damnation | 332349 | [332349-flames-of-damnation.json](./332349-flames-of-damnation.json) |
 | Flametail | 85146 | [85146-flametail.json](./85146-flametail.json) |
 | Flaming Core | 317054 | [317054-flaming-core.json](./317054-flaming-core.json) |
@@ -10582,13 +10577,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football 26 League Superstar | 390844 | [390844-football-26-league-superstar.json](./390844-football-26-league-superstar.json) |
 | Football Academy | 124015 | [124015-football-academy.json](./124015-football-academy.json) |
 | Football Academy Clicker | 152488 | [152488-football-academy-clicker.json](./152488-football-academy-clicker.json) |
-| Football Academy Director | 428531 | [428531-football-academy-director.json](./428531-football-academy-director.json) |
 | Football Academy Manager | 372745 | [372745-football-academy-manager.json](./372745-football-academy-manager.json) |
 | Football Academy Simulator | 420757 | [420757-football-academy-simulator.json](./420757-football-academy-simulator.json) |
 | Football Academy: Build and Prove Your Football Knowledge | 269818 | [269818-football-academy-build-and-prove-your-football-knowledge.json](./269818-football-academy-build-and-prove-your-football-knowledge.json) |
 | Football Agent | 200215 | [200215-football-agent.json](./200215-football-agent.json) |
 | Football Agent | 370452 | [370452-football-agent.json](./370452-football-agent.json) |
-| Football Agent | 428528 | [428528-football-agent.json](./428528-football-agent.json) |
 | Football Basketball Soccer: 3 Games in One | 245475 | [245475-football-basketball-soccer-3-games-in-one.json](./245475-football-basketball-soccer-3-games-in-one.json) |
 | Football Battle | 187243 | [187243-football-battle.json](./187243-football-battle.json) |
 | Football Battle: Touchdown! | 231952 | [231952-football-battle-touchdown.json](./231952-football-battle-touchdown.json) |
@@ -10624,7 +10617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Director 2017 | 200160 | [200160-football-director-2017.json](./200160-football-director-2017.json) |
 | Football Director 2019 | 112986 | [112986-football-director-2019.json](./112986-football-director-2019.json) |
 | Football Director II | 83202 | [83202-football-director-ii.json](./83202-football-director-ii.json) |
-| Football Executive 27 | 428525 | [428525-football-executive-27.json](./428525-football-executive-27.json) |
 | Football Fan: Run Team Run! | 244094 | [244094-football-fan-run-team-run.json](./244094-football-fan-run-team-run.json) |
 | Football for the TRS-80 CoCo | 131494 | [131494-football-for-the-trs-80-coco.json](./131494-football-for-the-trs-80-coco.json) |
 | Football Fred | 104468 | [104468-football-fred.json](./104468-football-fred.json) |
@@ -10813,7 +10805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FootRock 2: VR | 171208 | [171208-footrock-2-vr.json](./171208-footrock-2-vr.json) |
 | Footsies | 122007 | [122007-footsies.json](./122007-footsies.json) |
 | Footsies Rollback Edition | 139359 | [139359-footsies-rollback-edition.json](./139359-footsies-rollback-edition.json) |
-| FootSim | 428571 | [428571-footsim.json](./428571-footsim.json) |
 | FootSkull | 182174 | [182174-footskull.json](./182174-footskull.json) |
 | Footsy | 311139 | [311139-footsy.json](./311139-footsy.json) |
 | Footy Ball Tournament 2018 | 104050 | [104050-footy-ball-tournament-2018.json](./104050-footy-ball-tournament-2018.json) |
@@ -11750,7 +11741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Formula E powered by Virtually Live | 36639 | [36639-formula-e-powered-by-virtually-live.json](./36639-formula-e-powered-by-virtually-live.json) |
 | Formula Evolution 2024 | 254904 | [254904-formula-evolution-2024.json](./254904-formula-evolution-2024.json) |
 | Formula Evolution 2025 | 385978 | [385978-formula-evolution-2025.json](./385978-formula-evolution-2025.json) |
-| Formula First Manager | 428586 | [428586-formula-first-manager.json](./428586-formula-first-manager.json) |
 | Formula Funtico | 307427 | [307427-formula-funtico.json](./307427-formula-funtico.json) |
 | Formula GP | 242438 | [242438-formula-gp.json](./242438-formula-gp.json) |
 | Formula Karts | 319112 | [319112-formula-karts.json](./319112-formula-karts.json) |
@@ -12488,7 +12478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fostering Apocalypse | 153991 | [153991-fostering-apocalypse.json](./153991-fostering-apocalypse.json) |
 | Fostiator | 316793 | [316793-fostiator.json](./316793-fostiator.json) |
 | Fostr | 395807 | [395807-fostr.json](./395807-fostr.json) |
-| FotFoot | 428438 | [428438-fotfoot.json](./428438-fotfoot.json) |
 | Foto Babes | 114556 | [114556-foto-babes.json](./114556-foto-babes.json) |
 | Foto Boy: A New Job | 290932 | [290932-foto-boy-a-new-job.json](./290932-foto-boy-a-new-job.json) |
 | Foto Boy: Flashstar | 343721 | [343721-foto-boy-flashstar.json](./343721-foto-boy-flashstar.json) |
@@ -13890,7 +13879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fried Rice Apocalypse | 338727 | [338727-fried-rice-apocalypse.json](./338727-fried-rice-apocalypse.json) |
 | Frieda is Changing | 357272 | [357272-frieda-is-changing.json](./357272-frieda-is-changing.json) |
 | Friend Fighters | 151491 | [151491-friend-fighters.json](./151491-friend-fighters.json) |
-| Friend Guys | 428424 | [428424-friend-guys.json](./428424-friend-guys.json) |
 | Friend Hunt | 276777 | [276777-friend-hunt.json](./276777-friend-hunt.json) |
 | Friend Network | 52229 | [52229-friend-network.json](./52229-friend-network.json) |
 | Friend of a Slime | 350092 | [350092-friend-of-a-slime.json](./350092-friend-of-a-slime.json) |
@@ -14095,7 +14083,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Clan Official Server 24/7 ZK Map | 395868 | [395868-frog-clan-official-server-24-7-zk-map.json](./395868-frog-clan-official-server-24-7-zk-map.json) |
 | Frog Climb | 409202 | [409202-frog-climb.json](./409202-frog-climb.json) |
 | Frog Climbers | 24925 | [24925-frog-climbers.json](./24925-frog-climbers.json) |
-| Frog Collector | 428580 | [428580-frog-collector.json](./428580-frog-collector.json) |
 | Frog Corner | 293683 | [293683-frog-corner.json](./293683-frog-corner.json) |
 | Frog Daddy's Dash | 229255 | [229255-frog-daddys-dash.json](./229255-frog-daddys-dash.json) |
 | Frog Dares | 412136 | [412136-frog-dares.json](./412136-frog-dares.json) |
