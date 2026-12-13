@@ -680,6 +680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Gunshot in Room 37 | 311660 | [311660-a-gunshot-in-room-37.json](./311660-a-gunshot-in-room-37.json) |
 | A Gypsy's Tale | 52346 | [52346-a-gypsys-tale.json](./52346-a-gypsys-tale.json) |
 | A Gypsy's Tale: The Tower of Secrets | 109193 | [109193-a-gypsys-tale-the-tower-of-secrets.json](./109193-a-gypsys-tale-the-tower-of-secrets.json) |
+| A Hallow Harvest | 434056 | [434056-a-hallow-harvest.json](./434056-a-hallow-harvest.json) |
 | A Halloween Afternoon | 409356 | [409356-a-halloween-afternoon.json](./409356-a-halloween-afternoon.json) |
 | A Halloween Valentine | 219975 | [219975-a-halloween-valentine.json](./219975-a-halloween-valentine.json) |
 | A Hand in the Darkness | 28800 | [28800-a-hand-in-the-darkness.json](./28800-a-hand-in-the-darkness.json) |
@@ -4584,7 +4585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventures of Chris | 184757 | [184757-adventures-of-chris.json](./184757-adventures-of-chris.json) |
 | Adventures of DaKoo the Dragon | 214026 | [214026-adventures-of-dakoo-the-dragon.json](./214026-adventures-of-dakoo-the-dragon.json) |
 | Adventures of Deliveryman | 267481 | [267481-adventures-of-deliveryman.json](./267481-adventures-of-deliveryman.json) |
-| Adventures of Demo | 428237 | [428237-adventures-of-demo.json](./428237-adventures-of-demo.json) |
 | Adventures of Dino Riki | 8741 | [8741-adventures-of-dino-riki.json](./8741-adventures-of-dino-riki.json) |
 | Adventures of Dragon | 81821 | [81821-adventures-of-dragon.json](./81821-adventures-of-dragon.json) |
 | Adventures of Fluzz | 31449 | [31449-adventures-of-fluzz.json](./31449-adventures-of-fluzz.json) |
@@ -5007,7 +5007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aether Field | 129465 | [129465-aether-field.json](./129465-aether-field.json) |
 | Aether Fighter | 277694 | [277694-aether-fighter.json](./277694-aether-fighter.json) |
 | Aether Fly | 301681 | [301681-aether-fly.json](./301681-aether-fly.json) |
-| Aether Garden | 428310 | [428310-aether-garden.json](./428310-aether-garden.json) |
 | Aether Gazer | 174971 | [174971-aether-gazer.json](./174971-aether-gazer.json) |
 | AEther Heist | 172247 | [172247-aether-heist.json](./172247-aether-heist.json) |
 | Aether Hexxen: Death-Space Requiem Act1 | 379571 | [379571-aether-hexxen-death-space-requiem-act1.json](./379571-aether-hexxen-death-space-requiem-act1.json) |
@@ -10623,7 +10622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | An Easy Lay | 178476 | [178476-an-easy-lay.json](./178476-an-easy-lay.json) |
 | An Ecospace of Epochs | 417210 | [417210-an-ecospace-of-epochs.json](./417210-an-ecospace-of-epochs.json) |
 | An Egg Can Dream | 126923 | [126923-an-egg-can-dream.json](./126923-an-egg-can-dream.json) |
-| An Eggcelent Sorting Game | 428301 | [428301-an-eggcelent-sorting-game.json](./428301-an-eggcelent-sorting-game.json) |
 | An Eggstremely Hard Game | 378071 | [378071-an-eggstremely-hard-game.json](./378071-an-eggstremely-hard-game.json) |
 | An Elaborate History of Chess | 250293 | [250293-an-elaborate-history-of-chess.json](./250293-an-elaborate-history-of-chess.json) |
 | An Elder Scrolls Legend: Battlespire | 54 | [54-an-elder-scrolls-legend-battlespire.json](./54-an-elder-scrolls-legend-battlespire.json) |
@@ -12413,7 +12411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anniversary no Kuni no Alice: Wonderful Wonder World | 218641 | [218641-anniversary-no-kuni-no-alice-wonderful-wonder-world.json](./218641-anniversary-no-kuni-no-alice-wonderful-wonder-world.json) |
 | Anno - Silver Pack | 198420 | [198420-anno-silver-pack.json](./198420-anno-silver-pack.json) |
 | Anno 117: Pax Romana - Blooming Cities Pack | 408893 | [408893-anno-117-pax-romana-blooming-cities-pack.json](./408893-anno-117-pax-romana-blooming-cities-pack.json) |
-| Anno 117: Pax Romana - Dawn of the Delta | 428317 | [428317-anno-117-pax-romana-dawn-of-the-delta.json](./428317-anno-117-pax-romana-dawn-of-the-delta.json) |
 | Anno 117: Pax Romana - Echoes of Kassandra Pack | 421817 | [421817-anno-117-pax-romana-echoes-of-kassandra-pack.json](./421817-anno-117-pax-romana-echoes-of-kassandra-pack.json) |
 | Anno 117: Pax Romana - Gold Edition | 377778 | [377778-anno-117-pax-romana-gold-edition.json](./377778-anno-117-pax-romana-gold-edition.json) |
 | Anno 117: Pax Romana - Marvellous Mosaic Pack | 408894 | [408894-anno-117-pax-romana-marvellous-mosaic-pack.json](./408894-anno-117-pax-romana-marvellous-mosaic-pack.json) |
@@ -13824,7 +13821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Appare-den: Fukuryuu no Shou | 243782 | [243782-appare-den-fukuryuu-no-shou.json](./243782-appare-den-fukuryuu-no-shou.json) |
 | Appare! Gateball | 42092 | [42092-appare-gateball.json](./42092-appare-gateball.json) |
 | Appare! Shogi Jiisan | 269650 | [269650-appare-shogi-jiisan.json](./269650-appare-shogi-jiisan.json) |
-| Apparently an Apprentice Alchemist | 428144 | [428144-apparently-an-apprentice-alchemist.json](./428144-apparently-an-apprentice-alchemist.json) |
 | Apparition | 151958 | [151958-apparition.json](./151958-apparition.json) |
 | Apparition | 75926 | [75926-apparition.json](./75926-apparition.json) |
 | Apparition Finder | 138887 | [138887-apparition-finder.json](./138887-apparition-finder.json) |
@@ -14078,7 +14074,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquamariner | 244446 | [244446-aquamariner.json](./244446-aquamariner.json) |
 | Aquametsis | 278427 | [278427-aquametsis.json](./278427-aquametsis.json) |
 | Aquamorphosis | 242716 | [242716-aquamorphosis.json](./242716-aquamorphosis.json) |
-| Aquamorta | 428127 | [428127-aquamorta.json](./428127-aquamorta.json) |
 | AquaMoto Racing 3D | 23521 | [23521-aquamoto-racing-3d.json](./23521-aquamoto-racing-3d.json) |
 | Aquanaut | 14168 | [14168-aquanaut.json](./14168-aquanaut.json) |
 | Aquanaut | 153788 | [153788-aquanaut.json](./153788-aquanaut.json) |
@@ -17704,7 +17699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asmodeus | 261748 | [261748-asmodeus.json](./261748-asmodeus.json) |
 | Asmodeus: Tajemný kraj Ruthaniolu | 391356 | [391356-asmodeus-tajemny-kraj-ruthaniolu.json](./391356-asmodeus-tajemny-kraj-ruthaniolu.json) |
 | Asmodeus's Hell: Devil in the Sunshine State | 225753 | [225753-asmodeuss-hell-devil-in-the-sunshine-state.json](./225753-asmodeuss-hell-devil-in-the-sunshine-state.json) |
-| Asmosnos | 428227 | [428227-asmosnos.json](./428227-asmosnos.json) |
 | ASMR Food Experience | 217427 | [217427-asmr-food-experience.json](./217427-asmr-food-experience.json) |
 | ASMR Journey: Animated Jigsaw Puzzle | 162215 | [162215-asmr-journey-animated-jigsaw-puzzle.json](./162215-asmr-journey-animated-jigsaw-puzzle.json) |
 | ASMR Journey: Jigsaw Puzzle | 156232 | [156232-asmr-journey-jigsaw-puzzle.json](./156232-asmr-journey-jigsaw-puzzle.json) |
@@ -19562,7 +19556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlas | 324945 | [324945-atlas.json](./324945-atlas.json) |
 | Atlas Ablaze | 283951 | [283951-atlas-ablaze.json](./283951-atlas-ablaze.json) |
 | Atlas Architect | 157191 | [157191-atlas-architect.json](./157191-atlas-architect.json) |
-| Atlas Bird | 428281 | [428281-atlas-bird.json](./428281-atlas-bird.json) |
 | Atlas Brave | 341775 | [341775-atlas-brave.json](./341775-atlas-brave.json) |
 | Atlas Conquest | 428042 | [428042-atlas-conquest.json](./428042-atlas-conquest.json) |
 | Atlas Earth: Buy Virtual Land | 247217 | [247217-atlas-earth-buy-virtual-land.json](./247217-atlas-earth-buy-virtual-land.json) |
