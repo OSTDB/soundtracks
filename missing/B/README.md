@@ -7202,7 +7202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ben 10 Ultimate Alien: Mind Mine | 231387 | [231387-ben-10-ultimate-alien-mind-mine.json](./231387-ben-10-ultimate-alien-mind-mine.json) |
 | Ben 10 Ultimate Alien: Ultimate Crisis | 302729 | [302729-ben-10-ultimate-alien-ultimate-crisis.json](./302729-ben-10-ultimate-alien-ultimate-crisis.json) |
 | Ben 10 Ultimate Alien: Ultimate Defense | 353641 | [353641-ben-10-ultimate-alien-ultimate-defense.json](./353641-ben-10-ultimate-alien-ultimate-defense.json) |
-| Ben 10 Ultimate Alien: Ultimatrix Unleashed | 428016 | [428016-ben-10-ultimate-alien-ultimatrix-unleashed.json](./428016-ben-10-ultimate-alien-ultimatrix-unleashed.json) |
 | Ben 10 Ultimate Alien: Xenodrome Plus | 405291 | [405291-ben-10-ultimate-alien-xenodrome-plus.json](./405291-ben-10-ultimate-alien-xenodrome-plus.json) |
 | Ben 10 VR | 242828 | [242828-ben-10-vr.json](./242828-ben-10-vr.json) |
 | Ben 10: 001 - Character: Ben Tennyson | 363184 | [363184-ben-10-001-character-ben-tennyson.json](./363184-ben-10-001-character-ben-tennyson.json) |
@@ -9944,7 +9943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BitColony | 351263 | [351263-bitcolony.json](./351263-bitcolony.json) |
 | BitColor | 184116 | [184116-bitcolor.json](./184116-bitcolor.json) |
 | BitCraft Online | 171530 | [171530-bitcraft-online.json](./171530-bitcraft-online.json) |
-| Bitcrusher | 428080 | [428080-bitcrusher.json](./428080-bitcrusher.json) |
 | Bitdude | 30049 | [30049-bitdude.json](./30049-bitdude.json) |
 | Bite at the Museum | 146727 | [146727-bite-at-the-museum.json](./146727-bite-at-the-museum.json) |
 | Bite Me | 128623 | [128623-bite-me.json](./128623-bite-me.json) |
@@ -10215,7 +10213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Death Interactive | 320665 | [320665-black-death-interactive.json](./320665-black-death-interactive.json) |
 | Black Death: A Tragic Dirge | 212718 | [212718-black-death-a-tragic-dirge.json](./212718-black-death-a-tragic-dirge.json) |
 | Black Death: Divarication | 55587 | [55587-black-death-divarication.json](./55587-black-death-divarication.json) |
-| Black Demeter | 428081 | [428081-black-demeter.json](./428081-black-demeter.json) |
 | Black Derulo World 2 | 268169 | [268169-black-derulo-world-2.json](./268169-black-derulo-world-2.json) |
 | Black Desert | 6292 | [6292-black-desert.json](./6292-black-desert.json) |
 | Black Desert Mobile | 54701 | [54701-black-desert-mobile.json](./54701-black-desert-mobile.json) |
@@ -13197,7 +13194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue Archive | 139391 | [139391-blue-archive.json](./139391-blue-archive.json) |
 | Blue Archive: Volume 3 - Eden Treaty | 417991 | [417991-blue-archive-volume-3-eden-treaty.json](./417991-blue-archive-volume-3-eden-treaty.json) |
 | Blue Area | 350344 | [350344-blue-area.json](./350344-blue-area.json) |
-| Blue Artifact + | 428093 | [428093-blue-artifact.json](./428093-blue-artifact.json) |
 | Blue Aurora: The G.A.I.A. Project | 125881 | [125881-blue-aurora-the-g-a-i-a-project.json](./125881-blue-aurora-the-g-a-i-a-project.json) |
 | Blue Balls | 376832 | [376832-blue-balls.json](./376832-blue-balls.json) |
 | Blue Balls | 64035 | [64035-blue-balls.json](./64035-blue-balls.json) |
@@ -15192,7 +15188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Booty Hunt | 112289 | [112289-booty-hunt.json](./112289-booty-hunt.json) |
 | Booty Hunters! Digital | 422076 | [422076-booty-hunters-digital.json](./422076-booty-hunters-digital.json) |
 | Booty Quest: Match 3 Jewels! | 323071 | [323071-booty-quest-match-3-jewels.json](./323071-booty-quest-match-3-jewels.json) |
-| Booty Run | 428048 | [428048-booty-run.json](./428048-booty-run.json) |
 | BootyBuns & 21 | 91035 | [91035-bootybuns-and-21.json](./91035-bootybuns-and-21.json) |
 | Bootybuns 2 | 127925 | [127925-bootybuns-2.json](./127925-bootybuns-2.json) |
 | Boovie | 120655 | [120655-boovie.json](./120655-boovie.json) |
