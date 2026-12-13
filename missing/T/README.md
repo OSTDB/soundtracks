@@ -801,6 +801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taina's Cursed Legacy | 361686 | [361686-tainas-cursed-legacy.json](./361686-tainas-cursed-legacy.json) |
 | Tainted | 271846 | [271846-tainted.json](./271846-tainted.json) |
 | Tainted | 415211 | [415211-tainted.json](./415211-tainted.json) |
+| Tainted | 433964 | [433964-tainted.json](./433964-tainted.json) |
 | Tainted Grail: The Fall of Avalon | 127697 | [127697-tainted-grail-the-fall-of-avalon.json](./127697-tainted-grail-the-fall-of-avalon.json) |
 | Tainted Grail: The Fall of Avalon - Excalibur Edition | 401967 | [401967-tainted-grail-the-fall-of-avalon-excalibur-edition.json](./401967-tainted-grail-the-fall-of-avalon-excalibur-edition.json) |
 | Tainted Grail: The Fall of Avalon - Sanctuary of Sarras | 380816 | [380816-tainted-grail-the-fall-of-avalon-sanctuary-of-sarras.json](./380816-tainted-grail-the-fall-of-avalon-sanctuary-of-sarras.json) |
@@ -12106,6 +12107,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Harmony Chronicles: Elixir Revolution - Collector's Edition | 411162 | [411162-the-harmony-chronicles-elixir-revolution-collectors-edition.json](./411162-the-harmony-chronicles-elixir-revolution-collectors-edition.json) |
 | The Harmony of Buku | 55921 | [55921-the-harmony-of-buku.json](./55921-the-harmony-of-buku.json) |
 | The Harrowed | 133477 | [133477-the-harrowed.json](./133477-the-harrowed.json) |
+| The Harrowing of Ash | 433967 | [433967-the-harrowing-of-ash.json](./433967-the-harrowing-of-ash.json) |
 | The Harvest | 130220 | [130220-the-harvest.json](./130220-the-harvest.json) |
 | The Harvest | 66425 | [66425-the-harvest.json](./66425-the-harvest.json) |
 | The Harvest 3D | 233095 | [233095-the-harvest-3d.json](./233095-the-harvest-3d.json) |
@@ -20534,6 +20536,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Tower of Beatrice | 90417 | [90417-the-tower-of-beatrice.json](./90417-the-tower-of-beatrice.json) |
 | The Tower of Cabin: Cabin Panic | 92139 | [92139-the-tower-of-cabin-cabin-panic.json](./92139-the-tower-of-cabin-cabin-panic.json) |
 | The Tower of Druaga | 239167 | [239167-the-tower-of-druaga.json](./239167-the-tower-of-druaga.json) |
+| The Tower of Druaga | 433966 | [433966-the-tower-of-druaga.json](./433966-the-tower-of-druaga.json) |
 | The Tower of Eden | 346153 | [346153-the-tower-of-eden.json](./346153-the-tower-of-eden.json) |
 | The Tower of Egbert | 197982 | [197982-the-tower-of-egbert.json](./197982-the-tower-of-egbert.json) |
 | The Tower of Luminus | 217494 | [217494-the-tower-of-luminus.json](./217494-the-tower-of-luminus.json) |
@@ -37937,7 +37940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Twig & Flipper | 152453 | [152453-twig-and-flipper.json](./152453-twig-and-flipper.json) |
 | Twig Quest: Little Adventure | 255430 | [255430-twig-quest-little-adventure.json](./255430-twig-quest-little-adventure.json) |
 | Twig's Adventure 64 | 366473 | [366473-twigs-adventure-64.json](./366473-twigs-adventure-64.json) |
-| Twigs and Firewood | 428594 | [428594-twigs-and-firewood.json](./428594-twigs-and-firewood.json) |
 | Twikkel.io | 133605 | [133605-twikkel-io.json](./133605-twikkel-io.json) |
 | Twilight | 206534 | [206534-twilight.json](./206534-twilight.json) |
 | Twilight | 368956 | [368956-twilight.json](./368956-twilight.json) |
