@@ -120,7 +120,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qiāng Shén Chūjī | 407749 | [407749-qiang-shen-chuji.json](./407749-qiang-shen-chuji.json) |
 | Qiángjūn | 98982 | [98982-qiangjun.json](./98982-qiangjun.json) |
 | Qianhu Miao Village in Guizhou Province | 392854 | [392854-qianhu-miao-village-in-guizhou-province.json](./392854-qianhu-miao-village-in-guizhou-province.json) |
-| Qiānjūn Zònghéng: Zhuānfú Bǎn | 428601 | [428601-qianjun-zongheng-zhuanfu-ban.json](./428601-qianjun-zongheng-zhuanfu-ban.json) |
 | Qianli: The Vastscape Scroll | 399598 | [399598-qianli-the-vastscape-scroll.json](./399598-qianli-the-vastscape-scroll.json) |
 | Qianling Mainland | 220744 | [220744-qianling-mainland.json](./220744-qianling-mainland.json) |
 | Qika | 121143 | [121143-qika.json](./121143-qika.json) |
