@@ -397,6 +397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dahna: Megami Tanjou | 46185 | [46185-dahna-megami-tanjou.json](./46185-dahna-megami-tanjou.json) |
 | Dàhuà Jiānghú | 156949 | [156949-dahua-jianghu.json](./156949-dahua-jianghu.json) |
 | Dàhuà Xīyóu | 92606 | [92606-dahua-xiyou.json](./92606-dahua-xiyou.json) |
+| Dàhuà Zhànguó Online | 434856 | [434856-dahua-zhanguo-online.json](./434856-dahua-zhanguo-online.json) |
 | Dāi Dāi Dàmàoxiǎn | 368138 | [368138-dai-dai-damaoxian.json](./368138-dai-dai-damaoxian.json) |
 | Dai Datsugoku! Hell chama Prison no Yabou | 353376 | [353376-dai-datsugoku-hell-chama-prison-no-yabou.json](./353376-dai-datsugoku-hell-chama-prison-no-yabou.json) |
 | Dai Gyakuten Saiban: Naruhodou Ryuunosuke no Bouken 1&2 - Best Price! | 136955 | [136955-dai-gyakuten-saiban-naruhodou-ryuunosuke-no-bouken-1-and-2-best-price.json](./136955-dai-gyakuten-saiban-naruhodou-ryuunosuke-no-bouken-1-and-2-best-price.json) |
@@ -5555,6 +5556,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deaths of Peck | 398425 | [398425-deaths-of-peck.json](./398425-deaths-of-peck.json) |
 | Deaths Toll | 258064 | [258064-deaths-toll.json](./258064-deaths-toll.json) |
 | Deathscape | 41033 | [41033-deathscape.json](./41033-deathscape.json) |
+| DeathSlots | 434852 | [434852-deathslots.json](./434852-deathslots.json) |
 | Deathsmashers 4 | 185558 | [185558-deathsmashers-4.json](./185558-deathsmashers-4.json) |
 | Deathsmiles | 6963 | [6963-deathsmiles.json](./6963-deathsmiles.json) |
 | Deathsmiles I & II | 139183 | [139183-deathsmiles-i-and-ii.json](./139183-deathsmiles-i-and-ii.json) |
@@ -5793,6 +5795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deck Defenders | 134726 | [134726-deck-defenders.json](./134726-deck-defenders.json) |
 | Deck Defenders | 237317 | [237317-deck-defenders.json](./237317-deck-defenders.json) |
 | Deck Defense | 301427 | [301427-deck-defense.json](./301427-deck-defense.json) |
+| Deck Forge | 434865 | [434865-deck-forge.json](./434865-deck-forge.json) |
 | Deck Heroes | 38673 | [38673-deck-heroes.json](./38673-deck-heroes.json) |
 | Deck Hunter | 106418 | [106418-deck-hunter.json](./106418-deck-hunter.json) |
 | Deck Make Million Arthur | 125772 | [125772-deck-make-million-arthur.json](./125772-deck-make-million-arthur.json) |
@@ -21787,6 +21790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duskmarch | 348042 | [348042-duskmarch.json](./348042-duskmarch.json) |
 | Duskmire | 306315 | [306315-duskmire.json](./306315-duskmire.json) |
 | DuskVeil | 366626 | [366626-duskveil.json](./366626-duskveil.json) |
+| Duskwalk | 434864 | [434864-duskwalk.json](./434864-duskwalk.json) |
 | Duskwitch: Heroic Soul | 199244 | [199244-duskwitch-heroic-soul.json](./199244-duskwitch-heroic-soul.json) |
 | Duskwood | 139073 | [139073-duskwood.json](./139073-duskwood.json) |
 | Duskworld | 198144 | [198144-duskworld.json](./198144-duskworld.json) |
