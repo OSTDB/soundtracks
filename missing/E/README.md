@@ -635,7 +635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Easy Come Easy Golf | 145739 | [145739-easy-come-easy-golf.json](./145739-easy-come-easy-golf.json) |
 | Easy Cute Clean Up Lesson | 320469 | [320469-easy-cute-clean-up-lesson.json](./320469-easy-cute-clean-up-lesson.json) |
 | Easy Dungeon | 313938 | [313938-easy-dungeon.json](./313938-easy-dungeon.json) |
-| Easy Fishing Simulator | 428290 | [428290-easy-fishing-simulator.json](./428290-easy-fishing-simulator.json) |
 | Easy Flight Simulator | 159385 | [159385-easy-flight-simulator.json](./159385-easy-flight-simulator.json) |
 | Easy Flight Simulator 2 | 375408 | [375408-easy-flight-simulator-2.json](./375408-easy-flight-simulator-2.json) |
 | Easy Game | 232917 | [232917-easy-game.json](./232917-easy-game.json) |
@@ -2755,7 +2754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elements of Dreams | 189002 | [189002-elements-of-dreams.json](./189002-elements-of-dreams.json) |
 | Elements of Harmony | 363131 | [363131-elements-of-harmony.json](./363131-elements-of-harmony.json) |
 | Elements of War | 21153 | [21153-elements-of-war.json](./21153-elements-of-war.json) |
-| Elements Online | 428219 | [428219-elements-online.json](./428219-elements-online.json) |
 | Elements Voice Series vol.1 Mika Kanai - Wind&Breeze | 63953 | [63953-elements-voice-series-vol-1-mika-kanai-wind-and-breeze.json](./63953-elements-voice-series-vol-1-mika-kanai-wind-and-breeze.json) |
 | Elements Voice Series vol.2 Rika Fukami - Private Step | 63955 | [63955-elements-voice-series-vol-2-rika-fukami-private-step.json](./63955-elements-voice-series-vol-2-rika-fukami-private-step.json) |
 | Elements Voice Series vol.3 Aya Hisakawa - Forest Sways | 63954 | [63954-elements-voice-series-vol-3-aya-hisakawa-forest-sways.json](./63954-elements-voice-series-vol-3-aya-hisakawa-forest-sways.json) |
@@ -5431,7 +5429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EPS Series Vol. 5: Believer Dreamer - Junko Mizutani | 286562 | [286562-eps-series-vol-5-believer-dreamer-junko-mizutani.json](./286562-eps-series-vol-5-believer-dreamer-junko-mizutani.json) |
 | Epsilon | 276364 | [276364-epsilon.json](./276364-epsilon.json) |
 | Epsilon corp. | 33082 | [33082-epsilon-corp.json](./33082-epsilon-corp.json) |
-| Epsilon Emerald | 428212 | [428212-epsilon-emerald.json](./428212-epsilon-emerald.json) |
 | Epsilon Eridana | 217301 | [217301-epsilon-eridana.json](./217301-epsilon-eridana.json) |
 | Epsilon Hyperpunk | 423888 | [423888-epsilon-hyperpunk.json](./423888-epsilon-hyperpunk.json) |
 | Epsilon Jump Prime | 74533 | [74533-epsilon-jump-prime.json](./74533-epsilon-jump-prime.json) |
@@ -6493,7 +6490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Undertaker | 256839 | [256839-escape-the-undertaker.json](./256839-escape-the-undertaker.json) |
 | Escape the Unknown | 201602 | [201602-escape-the-unknown.json](./201602-escape-the-unknown.json) |
 | Escape the Unknown: Awaken the Realm | 243856 | [243856-escape-the-unknown-awaken-the-realm.json](./243856-escape-the-unknown-awaken-the-realm.json) |
-| Escape the Urban Underground. | 428337 | [428337-escape-the-urban-underground.json](./428337-escape-the-urban-underground.json) |
 | Escape the Virus: Shoot 'Em Up! | 85119 | [85119-escape-the-virus-shoot-em-up.json](./85119-escape-the-virus-shoot-em-up.json) |
 | Escape the Virus: Swarm Survival | 23678 | [23678-escape-the-virus-swarm-survival.json](./23678-escape-the-virus-swarm-survival.json) |
 | Escape the Void | 183920 | [183920-escape-the-void.json](./183920-escape-the-void.json) |
@@ -8613,7 +8609,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exchange Student | 252247 | [252247-exchange-student.json](./252247-exchange-student.json) |
 | Excidio The Kaiju Simulator | 148620 | [148620-excidio-the-kaiju-simulator.json](./148620-excidio-the-kaiju-simulator.json) |
 | Excisa | 425422 | [425422-excisa.json](./425422-excisa.json) |
-| Excise | 428297 | [428297-excise.json](./428297-excise.json) |
 | Excised | 260223 | [260223-excised.json](./260223-excised.json) |
 | Excit | 261087 | [261087-excit.json](./261087-excit.json) |
 | Excite Bowling | 262758 | [262758-excite-bowling.json](./262758-excite-bowling.json) |
