@@ -982,6 +982,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest of Yipe! II | 139160 | [139160-quest-of-yipe-ii.json](./139160-quest-of-yipe-ii.json) |
 | Quest of Yipe! III | 139161 | [139161-quest-of-yipe-iii.json](./139161-quest-of-yipe-iii.json) |
 | Quest On Full Moon Island | 245361 | [245361-quest-on-full-moon-island.json](./245361-quest-on-full-moon-island.json) |
+| Quest Quest | 434063 | [434063-quest-quest.json](./434063-quest-quest.json) |
 | Quest Room | 199565 | [199565-quest-room.json](./199565-quest-room.json) |
 | Quest Run | 54314 | [54314-quest-run.json](./54314-quest-run.json) |
 | Quest to Aztlan | 266551 | [266551-quest-to-aztlan.json](./266551-quest-to-aztlan.json) |
@@ -1009,7 +1010,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Questi Quest | 393079 | [393079-questi-quest.json](./393079-questi-quest.json) |
 | Questinarium | 393467 | [393467-questinarium.json](./393467-questinarium.json) |
 | Questing | 341819 | [341819-questing.json](./341819-questing.json) |
-| Questing: A Tick's Tale | 428147 | [428147-questing-a-ticks-tale.json](./428147-questing-a-ticks-tale.json) |
 | Question Cube | 56944 | [56944-question-cube.json](./56944-question-cube.json) |
 | Question Mark | 388254 | [388254-question-mark.json](./388254-question-mark.json) |
 | Question Mark 2 | 359166 | [359166-question-mark-2.json](./359166-question-mark-2.json) |
