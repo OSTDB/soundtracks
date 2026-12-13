@@ -3794,7 +3794,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Case of Dungeons | 268808 | [268808-case-of-dungeons.json](./268808-case-of-dungeons.json) |
 | Case of the Canvas | 301475 | [301475-case-of-the-canvas.json](./301475-case-of-the-canvas.json) |
 | Case of the Mysterious Death of Keiko Haraeda | 267862 | [267862-case-of-the-mysterious-death-of-keiko-haraeda.json](./267862-case-of-the-mysterious-death-of-keiko-haraeda.json) |
-| Case Opened | 428603 | [428603-case-opened.json](./428603-case-opened.json) |
 | Case Opener Guns | 111934 | [111934-case-opener-guns.json](./111934-case-opener-guns.json) |
 | Case Records: Fear of Abduction | 294017 | [294017-case-records-fear-of-abduction.json](./294017-case-records-fear-of-abduction.json) |
 | Case Records: Lost Night | 334350 | [334350-case-records-lost-night.json](./334350-case-records-lost-night.json) |
@@ -6867,6 +6866,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | changeType() | 201128 | [201128-changetype.json](./201128-changetype.json) |
 | Chánggē Xíng | 129094 | [129094-changge-xing.json](./129094-changge-xing.json) |
 | Changkabang! | 203651 | [203651-changkabang.json](./203651-changkabang.json) |
+| Chángmíng Gōngzhǔ yǔ Yāojīng zhī Jiàn 1: Fēng zhī Jiàn Chuánqí | 433975 | [433975-changming-gongzhu-yu-yaojing-zhi-jian-1-feng-zhi-jian-chuanqi.json](./433975-changming-gongzhu-yu-yaojing-zhi-jian-1-feng-zhi-jian-chuanqi.json) |
+| Chángmíng Gōngzhǔ yǔ Yāojīng zhī Jiàn II: Zhànchǎng shàng de Nǚwǔshén | 433978 | [433978-changming-gongzhu-yu-yaojing-zhi-jian-ii-zhanchang-shang-de-nuwushen.json](./433978-changming-gongzhu-yu-yaojing-zhi-jian-ii-zhanchang-shang-de-nuwushen.json) |
+| Chángmíng Gōngzhǔ yǔ Yāojīng zhī Jiàn III: Xūkōng zhī Xīn Piān | 433981 | [433981-changming-gongzhu-yu-yaojing-zhi-jian-iii-xukong-zhi-xin-pian.json](./433981-changming-gongzhu-yu-yaojing-zhi-jian-iii-xukong-zhi-xin-pian.json) |
 | Chango | 268064 | [268064-chango.json](./268064-chango.json) |
 | Changuy: The Game | 320644 | [320644-changuy-the-game.json](./320644-changuy-the-game.json) |
 | Chǎngwài Rénshēng | 121082 | [121082-changwai-rensheng.json](./121082-changwai-rensheng.json) |
@@ -12641,6 +12643,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cluster Edge: Kimi wo Matsu Mirai he no Akashi | 242363 | [242363-cluster-edge-kimi-wo-matsu-mirai-he-no-akashi.json](./242363-cluster-edge-kimi-wo-matsu-mirai-he-no-akashi.json) |
 | Cluster Fly | 226305 | [226305-cluster-fly.json](./226305-cluster-fly.json) |
 | Cluster Gun | 134997 | [134997-cluster-gun.json](./134997-cluster-gun.json) |
+| Cluster Pirate | 433987 | [433987-cluster-pirate.json](./433987-cluster-pirate.json) |
 | Cluster Six | 58756 | [58756-cluster-six.json](./58756-cluster-six.json) |
 | Cluster Tower | 246853 | [246853-cluster-tower.json](./246853-cluster-tower.json) |
 | Cluster Traffic: Parkour Trucks | 108545 | [108545-cluster-traffic-parkour-trucks.json](./108545-cluster-traffic-parkour-trucks.json) |
@@ -14891,7 +14894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command and Conquer Map Pack | 273143 | [273143-command-and-conquer-map-pack.json](./273143-command-and-conquer-map-pack.json) |
 | Command and Destroy | 47887 | [47887-command-and-destroy.json](./47887-command-and-destroy.json) |
 | Command Ant Conquer | 176357 | [176357-command-ant-conquer.json](./176357-command-ant-conquer.json) |
-| Command at Your Own Risk | 428602 | [428602-command-at-your-own-risk.json](./428602-command-at-your-own-risk.json) |
 | Command Bots | 179435 | [179435-command-bots.json](./179435-command-bots.json) |
 | Command Center Earth | 273634 | [273634-command-center-earth.json](./273634-command-center-earth.json) |
 | Command Deck | 348577 | [348577-command-deck.json](./348577-command-deck.json) |
@@ -20864,7 +20866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowcape Zero | 425291 | [425291-crowcape-zero.json](./425291-crowcape-zero.json) |
 | Crowd | 263109 | [263109-crowd.json](./263109-crowd.json) |
 | Crowd | 390872 | [390872-crowd.json](./390872-crowd.json) |
-| Crowd Arcade | 428606 | [428606-crowd-arcade.json](./428606-crowd-arcade.json) |
 | Crowd City | 118715 | [118715-crowd-city.json](./118715-crowd-city.json) |
 | Crowd City | 268535 | [268535-crowd-city.json](./268535-crowd-city.json) |
 | Crowd City: Complete Edition | 270299 | [270299-crowd-city-complete-edition.json](./270299-crowd-city-complete-edition.json) |
@@ -21098,6 +21099,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crumbling Construction, Inc. | 184375 | [184375-crumbling-construction-inc.json](./184375-crumbling-construction-inc.json) |
 | Crumbling World | 115386 | [115386-crumbling-world.json](./115386-crumbling-world.json) |
 | Crumbs | 362799 | [362799-crumbs.json](./362799-crumbs.json) |
+| Crumbs | 433962 | [433962-crumbs.json](./433962-crumbs.json) |
 | Crumbs for a Week | 390280 | [390280-crumbs-for-a-week.json](./390280-crumbs-for-a-week.json) |
 | Crumpets | 141484 | [141484-crumpets.json](./141484-crumpets.json) |
 | Crumpets 2 | 287308 | [287308-crumpets-2.json](./287308-crumpets-2.json) |
@@ -21838,7 +21840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cthuloot | 235448 | [235448-cthuloot.json](./235448-cthuloot.json) |
 | CTR Native | 407953 | [407953-ctr-native.json](./407953-ctr-native.json) |
 | CTR Nitro-Fueled PC | 424884 | [424884-ctr-nitro-fueled-pc.json](./424884-ctr-nitro-fueled-pc.json) |
-| CTR: Coco Team Racing | 428600 | [428600-ctr-coco-team-racing.json](./428600-ctr-coco-team-racing.json) |
 | CTR: Nightmare Fueled | 427285 | [427285-ctr-nightmare-fueled.json](./427285-ctr-nightmare-fueled.json) |
 | CTR: St. Patrick's Day Racing | 399179 | [399179-ctr-st-patricks-day-racing.json](./399179-ctr-st-patricks-day-racing.json) |
 | Ctrl | 78068 | [78068-ctrl.json](./78068-ctrl.json) |
