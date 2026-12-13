@@ -626,6 +626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eastwynne | 370219 | [370219-eastwynne.json](./370219-eastwynne.json) |
 | Easy | 425421 | [425421-easy.json](./425421-easy.json) |
 | Easy Aces | 84371 | [84371-easy-aces.json](./84371-easy-aces.json) |
+| Easy Adventure | 434843 | [434843-easy-adventure.json](./434843-easy-adventure.json) |
 | Easy as Pi | 418035 | [418035-easy-as-pi.json](./418035-easy-as-pi.json) |
 | Easy Bake Kitchen | 69614 | [69614-easy-bake-kitchen.json](./69614-easy-bake-kitchen.json) |
 | Easy Ball Game | 316069 | [316069-easy-ball-game.json](./316069-easy-ball-game.json) |
@@ -1534,6 +1535,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EduKitty ABC - Learn Alphabet | 89300 | [89300-edukitty-abc-learn-alphabet.json](./89300-edukitty-abc-learn-alphabet.json) |
 | EduMath1-Math Games for Kids | 96351 | [96351-edumath1-math-games-for-kids.json](./96351-edumath1-math-games-for-kids.json) |
 | EduNumbers | 167481 | [167481-edunumbers.json](./167481-edunumbers.json) |
+| EduRacer: Battle of Minds | 434858 | [434858-eduracer-battle-of-minds.json](./434858-eduracer-battle-of-minds.json) |
 | Edvog Explorer Game | 93667 | [93667-edvog-explorer-game.json](./93667-edvog-explorer-game.json) |
 | Edward Grabowski's: The Blue & The Gray | 74065 | [74065-edward-grabowskis-the-blue-and-the-gray.json](./74065-edward-grabowskis-the-blue-and-the-gray.json) |
 | Edward's Journey | 258075 | [258075-edwards-journey.json](./258075-edwards-journey.json) |
@@ -4599,6 +4601,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endzone: A World Apart - Survivor Edition | 193533 | [193533-endzone-a-world-apart-survivor-edition.json](./193533-endzone-a-world-apart-survivor-edition.json) |
 | ENEFN | 132620 | [132620-enefn.json](./132620-enefn.json) |
 | Enelia: Dawn of Madness | 216688 | [216688-enelia-dawn-of-madness.json](./216688-enelia-dawn-of-madness.json) |
+| Enem.io | 434851 | [434851-enem-io.json](./434851-enem-io.json) |
 | Enemies | 173941 | [173941-enemies.json](./173941-enemies.json) |
 | Enemies Defender | 248080 | [248080-enemies-defender.json](./248080-enemies-defender.json) |
 | Enemies: Gone Suburban | 239649 | [239649-enemies-gone-suburban.json](./239649-enemies-gone-suburban.json) |
