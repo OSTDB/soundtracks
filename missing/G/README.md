@@ -5965,7 +5965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glow | 295460 | [295460-glow.json](./295460-glow.json) |
 | Glow | 369253 | [369253-glow.json](./369253-glow.json) |
 | Glow Air Hockey | 87548 | [87548-glow-air-hockey.json](./87548-glow-air-hockey.json) |
-| Glow and Panic | 427956 | [427956-glow-and-panic.json](./427956-glow-and-panic.json) |
 | Glow Arcade Racer | 422909 | [422909-glow-arcade-racer.json](./422909-glow-arcade-racer.json) |
 | Glow Artisan | 67181 | [67181-glow-artisan.json](./67181-glow-artisan.json) |
 | Glow Ball : Bouncy wall | 118283 | [118283-glow-ball-bouncy-wall.json](./118283-glow-ball-bouncy-wall.json) |
@@ -7778,7 +7777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golf's Best: St. Andrews - The Home of Golf | 71773 | [71773-golfs-best-st-andrews-the-home-of-golf.json](./71773-golfs-best-st-andrews-the-home-of-golf.json) |
 | Golf+ | 186012 | [186012-golf.json](./186012-golf.json) |
 | Golf+: Pinehurst No. 2 | 426603 | [426603-golf-pinehurst-no-2.json](./426603-golf-pinehurst-no-2.json) |
-| Golf+: Torrey Pines North Course | 427955 | [427955-golf-torrey-pines-north-course.json](./427955-golf-torrey-pines-north-course.json) |
 | Golf98 | 123885 | [123885-golf98.json](./123885-golf98.json) |
 | GolFall: Make Your Way Up | 401166 | [401166-golfall-make-your-way-up.json](./401166-golfall-make-your-way-up.json) |
 | Golfamania | 45673 | [45673-golfamania.json](./45673-golfamania.json) |
@@ -7905,7 +7903,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gōngchéng Sānguózhì | 299373 | [299373-gongcheng-sanguozhi.json](./299373-gongcheng-sanguozhi.json) |
 | Gongo | 168572 | [168572-gongo.json](./168572-gongo.json) |
 | Gongpoui Sullaejapgi | 220286 | [220286-gongpoui-sullaejapgi.json](./220286-gongpoui-sullaejapgi.json) |
-| Goninkan | 427994 | [427994-goninkan.json](./427994-goninkan.json) |
 | Gonna Be ?? | 427137 | [427137-gonna-be.json](./427137-gonna-be.json) |
 | Gonne Wrong | 151142 | [151142-gonne-wrong.json](./151142-gonne-wrong.json) |
 | Gonner | 19002 | [19002-gonner.json](./19002-gonner.json) |
@@ -10596,7 +10593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridgate | 60645 | [60645-gridgate.json](./60645-gridgate.json) |
 | Gridhack | 325507 | [325507-gridhack.json](./325507-gridhack.json) |
 | Gridheart | 198047 | [198047-gridheart.json](./198047-gridheart.json) |
-| Gridholm | 428095 | [428095-gridholm.json](./428095-gridholm.json) |
 | Gridiron | 85968 | [85968-gridiron.json](./85968-gridiron.json) |
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
 | Gridiron Fight | 39731 | [39731-gridiron-fight.json](./39731-gridiron-fight.json) |
