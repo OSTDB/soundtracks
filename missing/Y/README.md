@@ -2303,7 +2303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yunashi no Yume | 330298 | [330298-yunashi-no-yume.json](./330298-yunashi-no-yume.json) |
 | Yúnbǎo Dàmàoxiǎn | 155239 | [155239-yunbao-damaoxian.json](./155239-yunbao-damaoxian.json) |
 | Yúndiān | 129644 | [129644-yundian.json](./129644-yundian.json) |
-| YunDos 6P | 428156 | [428156-yundos-6p.json](./428156-yundos-6p.json) |
 | Yunduan Zhi Yue | 407846 | [407846-yunduan-zhi-yue.json](./407846-yunduan-zhi-yue.json) |
 | Yúnduān zhī Yuē | 164280 | [164280-yunduan-zhi-yue.json](./164280-yunduan-zhi-yue.json) |
 | Yunhanzhi | 366115 | [366115-yunhanzhi.json](./366115-yunhanzhi.json) |
