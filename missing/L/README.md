@@ -217,7 +217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Pucelle Tactics | 6760 | [6760-la-pucelle-tactics.json](./6760-la-pucelle-tactics.json) |
 | La Pucelle: Ragnarok | 197537 | [197537-la-pucelle-ragnarok.json](./197537-la-pucelle-ragnarok.json) |
 | La Pucelle: Ragnarok | 42741 | [42741-la-pucelle-ragnarok.json](./42741-la-pucelle-ragnarok.json) |
-| La Quête de l'Eau | 428197 | [428197-la-quete-de-leau.json](./428197-la-quete-de-leau.json) |
 | La Quête du Dentiste | 301396 | [301396-la-quete-du-dentiste.json](./301396-la-quete-du-dentiste.json) |
 | La Quimera | 333606 | [333606-la-quimera.json](./333606-la-quimera.json) |
 | La Rana | 113611 | [113611-la-rana.json](./113611-la-rana.json) |
@@ -1979,7 +1978,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Latitude 76: Land of the Onkilons | 352428 | [352428-latitude-76-land-of-the-onkilons.json](./352428-latitude-76-land-of-the-onkilons.json) |
 | Latmos Explorer | 263975 | [263975-latmos-explorer.json](./263975-latmos-explorer.json) |
 | Latte Stand Tycoon + | 130214 | [130214-latte-stand-tycoon.json](./130214-latte-stand-tycoon.json) |
-| Lattice | 428167 | [428167-lattice.json](./428167-lattice.json) |
 | Lattice 200EC7 | 143664 | [143664-lattice-200ec7.json](./143664-lattice-200ec7.json) |
 | Lattice Dancer | 240129 | [240129-lattice-dancer.json](./240129-lattice-dancer.json) |
 | Latto-Latto Simulator | 233453 | [233453-latto-latto-simulator.json](./233453-latto-latto-simulator.json) |
@@ -3253,7 +3251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legendary Mahjong | 53269 | [53269-legendary-mahjong.json](./53269-legendary-mahjong.json) |
 | Legendary Mahjong 2 | 173937 | [173937-legendary-mahjong-2.json](./173937-legendary-mahjong-2.json) |
 | Legendary Master Idle | 251233 | [251233-legendary-master-idle.json](./251233-legendary-master-idle.json) |
-| Legendary Mobile Phone Store Simulator | 428243 | [428243-legendary-mobile-phone-store-simulator.json](./428243-legendary-mobile-phone-store-simulator.json) |
 | Legendary Monsters | 347477 | [347477-legendary-monsters.json](./347477-legendary-monsters.json) |
 | Legendary Mosaics 2: The Stolen Freedom | 186972 | [186972-legendary-mosaics-2-the-stolen-freedom.json](./186972-legendary-mosaics-2-the-stolen-freedom.json) |
 | Legendary Mosaics 3: Eagle Owl Saves the World | 186973 | [186973-legendary-mosaics-3-eagle-owl-saves-the-world.json](./186973-legendary-mosaics-3-eagle-owl-saves-the-world.json) |
@@ -5125,7 +5122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life as Designed | 153348 | [153348-life-as-designed.json](./153348-life-as-designed.json) |
 | Life at 12:47PM | 364239 | [364239-life-at-12-47pm.json](./364239-life-at-12-47pm.json) |
 | Life At Space | 74139 | [74139-life-at-space.json](./74139-life-at-space.json) |
-| Life Balance | 428220 | [428220-life-balance.json](./428220-life-balance.json) |
 | Life Beetle | 31355 | [31355-life-beetle.json](./31355-life-beetle.json) |
 | Life Below | 348506 | [348506-life-below.json](./348506-life-below.json) |
 | Life Beyond | 90221 | [90221-life-beyond.json](./90221-life-beyond.json) |
@@ -6694,7 +6690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Bear Has Fun | 89053 | [89053-little-bear-has-fun.json](./89053-little-bear-has-fun.json) |
 | Little Bear Rainy Day Activities | 280772 | [280772-little-bear-rainy-day-activities.json](./280772-little-bear-rainy-day-activities.json) |
 | Little Bears | 210191 | [210191-little-bears.json](./210191-little-bears.json) |
-| Little Beast in the Big Maze | 428136 | [428136-little-beast-in-the-big-maze.json](./428136-little-beast-in-the-big-maze.json) |
 | Little Beetle Bottle Battle | 183016 | [183016-little-beetle-bottle-battle.json](./183016-little-beetle-bottle-battle.json) |
 | Little Betty: Gold Rush | 372997 | [372997-little-betty-gold-rush.json](./372997-little-betty-gold-rush.json) |
 | Little Big Adventure: Purple Empire | 339154 | [339154-little-big-adventure-purple-empire.json](./339154-little-big-adventure-purple-empire.json) |
@@ -9162,7 +9157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Bus | 376769 | [376769-lost-bus.json](./376769-lost-bus.json) |
 | Lost but Lucid | 213549 | [213549-lost-but-lucid.json](./213549-lost-but-lucid.json) |
 | Lost Call | 392195 | [392195-lost-call.json](./392195-lost-call.json) |
-| Lost Camp | 428320 | [428320-lost-camp.json](./428320-lost-camp.json) |
 | Lost Cartridge: Cold Read | 228835 | [228835-lost-cartridge-cold-read.json](./228835-lost-cartridge-cold-read.json) |
 | Lost Case: Monster Girl Takeover | 140578 | [140578-lost-case-monster-girl-takeover.json](./140578-lost-case-monster-girl-takeover.json) |
 | Lost Castle 2 | 263225 | [263225-lost-castle-2.json](./263225-lost-castle-2.json) |
@@ -11086,6 +11080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen World of Color | 341189 | [341189-lumen-world-of-color.json](./341189-lumen-world-of-color.json) |
 | Lumen: The Last Hope | 365612 | [365612-lumen-the-last-hope.json](./365612-lumen-the-last-hope.json) |
 | Lumen. | 124596 | [124596-lumen.json](./124596-lumen.json) |
+| Lumenals | 434069 | [434069-lumenals.json](./434069-lumenals.json) |
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
 | Lumenfall | 424259 | [424259-lumenfall.json](./424259-lumenfall.json) |
 | Lumenia: Malakor's Void | 433584 | [433584-lumenia-malakors-void.json](./433584-lumenia-malakors-void.json) |
@@ -11580,7 +11575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lust Sisters | 359290 | [359290-lust-sisters.json](./359290-lust-sisters.json) |
 | Lust Sisters | 367355 | [367355-lust-sisters.json](./367355-lust-sisters.json) |
 | Lust Solitaire: Horny Cards | 417206 | [417206-lust-solitaire-horny-cards.json](./417206-lust-solitaire-horny-cards.json) |
-| Lust Solitaire: Horny Cards - 5-Deck Bundle | 428186 | [428186-lust-solitaire-horny-cards-5-deck-bundle.json](./428186-lust-solitaire-horny-cards-5-deck-bundle.json) |
 | Lust Storm | 372031 | [372031-lust-storm.json](./372031-lust-storm.json) |
 | Lust Theory | 216187 | [216187-lust-theory.json](./216187-lust-theory.json) |
 | Lust Theory 2 | 240879 | [240879-lust-theory-2.json](./240879-lust-theory-2.json) |
