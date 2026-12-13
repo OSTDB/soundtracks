@@ -69,7 +69,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Drive | 277055 | [277055-x-drive.json](./277055-x-drive.json) |
 | X-Files: Resist or Serve | 24136 | [24136-x-files-resist-or-serve.json](./24136-x-files-resist-or-serve.json) |
 | X-Force Genesis | 165652 | [165652-x-force-genesis.json](./165652-x-force-genesis.json) |
-| X-Force Genesis 2 | 428291 | [428291-x-force-genesis-2.json](./428291-x-force-genesis-2.json) |
 | X-Force Genesis: Definitive Edition | 373982 | [373982-x-force-genesis-definitive-edition.json](./373982-x-force-genesis-definitive-edition.json) |
 | X-Force Under Attack | 251694 | [251694-x-force-under-attack.json](./251694-x-force-under-attack.json) |
 | X-Games: Pro Boarder | 44844 | [44844-x-games-pro-boarder.json](./44844-x-games-pro-boarder.json) |
@@ -638,7 +637,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno Girlfriend 4 | 384846 | [384846-xeno-girlfriend-4.json](./384846-xeno-girlfriend-4.json) |
 | Xeno Rangers | 360694 | [360694-xeno-rangers.json](./360694-xeno-rangers.json) |
 | Xeno Runners | 278351 | [278351-xeno-runners.json](./278351-xeno-runners.json) |
-| Xeno Series Heardle | 429150 | [429150-xeno-series-heardle.json](./429150-xeno-series-heardle.json) |
 | Xeno Shooter | 146884 | [146884-xeno-shooter.json](./146884-xeno-shooter.json) |
 | Xeno Strike | 366388 | [366388-xeno-strike.json](./366388-xeno-strike.json) |
 | Xeno Strikers Hyper Squadron | 374139 | [374139-xeno-strikers-hyper-squadron.json](./374139-xeno-strikers-hyper-squadron.json) |
@@ -1156,6 +1154,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuan-Yuan Sword: Mists Beyond the Mountains -1999 Origin Version | 336911 | [336911-xuan-yuan-sword-mists-beyond-the-mountains-1999-origin-version.json](./336911-xuan-yuan-sword-mists-beyond-the-mountains-1999-origin-version.json) |
 | Xuan-Yuan Sword: The Clouds Faraway | 126038 | [126038-xuan-yuan-sword-the-clouds-faraway.json](./126038-xuan-yuan-sword-the-clouds-faraway.json) |
 | Xuan-Yuan Sword: The Han Clouds | 79218 | [79218-xuan-yuan-sword-the-han-clouds.json](./79218-xuan-yuan-sword-the-han-clouds.json) |
+| Xuè zhī Jībàn | 433970 | [433970-xue-zhi-jiban.json](./433970-xue-zhi-jiban.json) |
 | Xuece Border | 112990 | [112990-xuece-border.json](./112990-xuece-border.json) |
 | XueFeng Mountain: Secret Opera | 197539 | [197539-xuefeng-mountain-secret-opera.json](./197539-xuefeng-mountain-secret-opera.json) |
 | Xuěgāo Māo | 157914 | [157914-xuegao-mao.json](./157914-xuegao-mao.json) |
