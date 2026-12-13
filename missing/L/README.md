@@ -644,6 +644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laika | 158883 | [158883-laika.json](./158883-laika.json) |
 | Laika | 184190 | [184190-laika.json](./184190-laika.json) |
 | Laika 2.0 | 57037 | [57037-laika-2-0.json](./57037-laika-2-0.json) |
+| Laika Frontier | 434433 | [434433-laika-frontier.json](./434433-laika-frontier.json) |
 | Laika: A Space-Dog Oddyssey | 401033 | [401033-laika-a-space-dog-oddyssey.json](./401033-laika-a-space-dog-oddyssey.json) |
 | Laila | 270993 | [270993-laila.json](./270993-laila.json) |
 | Lain: Protocol 7 | 414000 | [414000-lain-protocol-7.json](./414000-lain-protocol-7.json) |
