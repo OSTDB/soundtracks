@@ -9315,6 +9315,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dead Cloud Forest | 81723 | [81723-the-dead-cloud-forest.json](./81723-the-dead-cloud-forest.json) |
 | The Dead Daughter | 371623 | [371623-the-dead-daughter.json](./371623-the-dead-daughter.json) |
 | The Dead End | 163771 | [163771-the-dead-end.json](./163771-the-dead-end.json) |
+| The Dead Front | 434833 | [434833-the-dead-front.json](./434833-the-dead-front.json) |
 | The Dead House | 366732 | [366732-the-dead-house.json](./366732-the-dead-house.json) |
 | The Dead in my Living Room | 142378 | [142378-the-dead-in-my-living-room.json](./142378-the-dead-in-my-living-room.json) |
 | The Dead Inside | 208090 | [208090-the-dead-inside.json](./208090-the-dead-inside.json) |
@@ -13317,6 +13318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Keys to Maramon | 12654 | [12654-the-keys-to-maramon.json](./12654-the-keys-to-maramon.json) |
 | The Keys to the Imagination | 356965 | [356965-the-keys-to-the-imagination.json](./356965-the-keys-to-the-imagination.json) |
 | The Kharzov Effect | 322134 | [322134-the-kharzov-effect.json](./322134-the-kharzov-effect.json) |
+| The Kiddy: Learn With Fun | 434857 | [434857-the-kiddy-learn-with-fun.json](./434857-the-kiddy-learn-with-fun.json) |
 | The kidnapped: Escape Room | 237037 | [237037-the-kidnapped-escape-room.json](./237037-the-kidnapped-escape-room.json) |
 | The Kids Puzzle | 85922 | [85922-the-kids-puzzle.json](./85922-the-kids-puzzle.json) |
 | The Kids We Were | 148238 | [148238-the-kids-we-were.json](./148238-the-kids-we-were.json) |
@@ -16377,6 +16379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The New Sheriff | 316796 | [316796-the-new-sheriff.json](./316796-the-new-sheriff.json) |
 | The New Tetris | 3339 | [3339-the-new-tetris.json](./3339-the-new-tetris.json) |
 | The New Universes: Eine Neue Reise Beginnt - Chapter 1 | 120391 | [120391-the-new-universes-eine-neue-reise-beginnt-chapter-1.json](./120391-the-new-universes-eine-neue-reise-beginnt-chapter-1.json) |
+| The New Year's School | 434863 | [434863-the-new-years-school.json](./434863-the-new-years-school.json) |
 | The New York Times Simulator | 294777 | [294777-the-new-york-times-simulator.json](./294777-the-new-york-times-simulator.json) |
 | The Newspapers of the Day | 391372 | [391372-the-newspapers-of-the-day.json](./391372-the-newspapers-of-the-day.json) |
 | The Newton Mystery | 208332 | [208332-the-newton-mystery.json](./208332-the-newton-mystery.json) |
@@ -24156,6 +24159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Master | 433198 | [433198-tidy-master.json](./433198-tidy-master.json) |
 | Tidy or Treat | 419560 | [419560-tidy-or-treat.json](./419560-tidy-or-treat.json) |
 | Tidy Pills | 426936 | [426936-tidy-pills.json](./426936-tidy-pills.json) |
+| Tidy Room | 434842 | [434842-tidy-room.json](./434842-tidy-room.json) |
 | Tidy Shadows | 412004 | [412004-tidy-shadows.json](./412004-tidy-shadows.json) |
 | Tidy Slot Cars | 427242 | [427242-tidy-slot-cars.json](./427242-tidy-slot-cars.json) |
 | Tidy Tails | 424805 | [424805-tidy-tails.json](./424805-tidy-tails.json) |
