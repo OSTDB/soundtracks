@@ -933,7 +933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Angel II: Eternal Recurrence | 203466 | [203466-galaxy-angel-ii-eternal-recurrence.json](./203466-galaxy-angel-ii-eternal-recurrence.json) |
 | Galaxy Angel II: Gate to the Absolute | 203467 | [203467-galaxy-angel-ii-gate-to-the-absolute.json](./203467-galaxy-angel-ii-gate-to-the-absolute.json) |
 | Galaxy Angel II: Key to the Infinite Corridor | 203465 | [203465-galaxy-angel-ii-key-to-the-infinite-corridor.json](./203465-galaxy-angel-ii-key-to-the-infinite-corridor.json) |
-| Galaxy Angel II: Zettai Ryouiki no Tobira - Deluxe Pack | 428382 | [428382-galaxy-angel-ii-zettai-ryouiki-no-tobira-deluxe-pack.json](./428382-galaxy-angel-ii-zettai-ryouiki-no-tobira-deluxe-pack.json) |
 | Galaxy Angel: Eternal Lovers | 79291 | [79291-galaxy-angel-eternal-lovers.json](./79291-galaxy-angel-eternal-lovers.json) |
 | Galaxy Angel: Moonlit Lovers | 70515 | [70515-galaxy-angel-moonlit-lovers.json](./70515-galaxy-angel-moonlit-lovers.json) |
 | Galaxy Annihilation | 36924 | [36924-galaxy-annihilation.json](./36924-galaxy-annihilation.json) |
@@ -2856,7 +2855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gefangen in der Drachenfestung | 255553 | [255553-gefangen-in-der-drachenfestung.json](./255553-gefangen-in-der-drachenfestung.json) |
 | Gefeuert! Dein letzter Tag | 200337 | [200337-gefeuert-dein-letzter-tag.json](./200337-gefeuert-dein-letzter-tag.json) |
 | Geflect | 181908 | [181908-geflect.json](./181908-geflect.json) |
-| GeForce 8800 GTX: 20 Years of a Legend | 428348 | [428348-geforce-8800-gtx-20-years-of-a-legend.json](./428348-geforce-8800-gtx-20-years-of-a-legend.json) |
 | Gefragt Gejagt | 163144 | [163144-gefragt-gejagt.json](./163144-gefragt-gejagt.json) |
 | Geg 2: Nazad v Budushchee | 303242 | [303242-geg-2-nazad-v-budushchee.json](./303242-geg-2-nazad-v-budushchee.json) |
 | GeGeGe no Kitaro | 166545 | [166545-gegege-no-kitaro.json](./166545-gegege-no-kitaro.json) |
@@ -3731,7 +3729,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geometry League | 238986 | [238986-geometry-league.json](./238986-geometry-league.json) |
 | Geometry Madness | 334429 | [334429-geometry-madness.json](./334429-geometry-madness.json) |
 | Geometry May. I swear it's a nice free game | 235899 | [235899-geometry-may-i-swear-its-a-nice-free-game.json](./235899-geometry-may-i-swear-its-a-nice-free-game.json) |
-| Geometry Platforms | 428535 | [428535-geometry-platforms.json](./428535-geometry-platforms.json) |
 | Geometry Race | 252572 | [252572-geometry-race.json](./252572-geometry-race.json) |
 | Geometry Rocket | 150534 | [150534-geometry-rocket.json](./150534-geometry-rocket.json) |
 | Geometry Runner Online | 88183 | [88183-geometry-runner-online.json](./88183-geometry-runner-online.json) |
@@ -6198,7 +6195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnomicide | 421956 | [421956-gnomicide.json](./421956-gnomicide.json) |
 | Gnomitaire | 242737 | [242737-gnomitaire.json](./242737-gnomitaire.json) |
 | Gnomium: Pocket Edition | 241215 | [241215-gnomium-pocket-edition.json](./241215-gnomium-pocket-edition.json) |
-| Gnomonatics | 428541 | [428541-gnomonatics.json](./428541-gnomonatics.json) |
 | Gnomonic | 219797 | [219797-gnomonic.json](./219797-gnomonic.json) |
 | Gnomophobia | 381068 | [381068-gnomophobia.json](./381068-gnomophobia.json) |
 | Gnomoria | 9627 | [9627-gnomoria.json](./9627-gnomoria.json) |
@@ -6356,6 +6352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Play Circus Star | 51075 | [51075-go-play-circus-star.json](./51075-go-play-circus-star.json) |
 | Go Play City Sports | 51076 | [51076-go-play-city-sports.json](./51076-go-play-city-sports.json) |
 | Go Play Lumberjacks | 51077 | [51077-go-play-lumberjacks.json](./51077-go-play-lumberjacks.json) |
+| Go Poker | 433961 | [433961-go-poker.json](./433961-go-poker.json) |
 | Go Professional II | 84473 | [84473-go-professional-ii.json](./84473-go-professional-ii.json) |
 | Go Quest | 400528 | [400528-go-quest.json](./400528-go-quest.json) |
 | Go Quirk! | 340552 | [340552-go-quirk.json](./340552-go-quirk.json) |
@@ -6661,7 +6658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblin Island | 421253 | [421253-goblin-island.json](./421253-goblin-island.json) |
 | Goblin Jargon | 393846 | [393846-goblin-jargon.json](./393846-goblin-jargon.json) |
 | Goblin Journal | 347742 | [347742-goblin-journal.json](./347742-goblin-journal.json) |
-| Goblin Kaboom | 428497 | [428497-goblin-kaboom.json](./428497-goblin-kaboom.json) |
 | Goblin Kart Rescue | 302473 | [302473-goblin-kart-rescue.json](./302473-goblin-kart-rescue.json) |
 | Goblin Keep | 240717 | [240717-goblin-keep.json](./240717-goblin-keep.json) |
 | Goblin Keeper | 23558 | [23558-goblin-keeper.json](./23558-goblin-keeper.json) |
@@ -10481,7 +10477,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grey-Box Testing | 135222 | [135222-grey-box-testing.json](./135222-grey-box-testing.json) |
 | Grey: An Alien Dream | 123508 | [123508-grey-an-alien-dream.json](./123508-grey-an-alien-dream.json) |
 | Grey: The Lost Technology | 61719 | [61719-grey-the-lost-technology.json](./61719-grey-the-lost-technology.json) |
-| Grey's Anatomy: The Mobile Game | 428512 | [428512-greys-anatomy-the-mobile-game.json](./428512-greys-anatomy-the-mobile-game.json) |
 | Greybit | 336841 | [336841-greybit.json](./336841-greybit.json) |
 | Greyed-Out | 422452 | [422452-greyed-out.json](./422452-greyed-out.json) |
 | Greyfell | 47140 | [47140-greyfell.json](./47140-greyfell.json) |
@@ -10865,7 +10860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GrimGrimoire OnceMore: Deluxe Edition | 216577 | [216577-grimgrimoire-oncemore-deluxe-edition.json](./216577-grimgrimoire-oncemore-deluxe-edition.json) |
 | GrimGrimoire OnceMore: Limited Edition | 283698 | [283698-grimgrimoire-oncemore-limited-edition.json](./283698-grimgrimoire-oncemore-limited-edition.json) |
 | Grimguard Tactics | 304952 | [304952-grimguard-tactics.json](./304952-grimguard-tactics.json) |
-| Grimhand | 428562 | [428562-grimhand.json](./428562-grimhand.json) |
 | Grimhold | 423184 | [423184-grimhold.json](./423184-grimhold.json) |
 | Grimhook | 277334 | [277334-grimhook.json](./277334-grimhook.json) |
 | Grimhunt | 201446 | [201446-grimhunt.json](./201446-grimhunt.json) |
@@ -13127,6 +13121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gwent: Crimson Curse | 115776 | [115776-gwent-crimson-curse.json](./115776-gwent-crimson-curse.json) |
 | Gwent: Iron Judgment | 122661 | [122661-gwent-iron-judgment.json](./122661-gwent-iron-judgment.json) |
 | Gwent: Rogue Mage | 208307 | [208307-gwent-rogue-mage.json](./208307-gwent-rogue-mage.json) |
+| GWHO | 434004 | [434004-gwho.json](./434004-gwho.json) |
 | Gwiazdozbiór | 426199 | [426199-gwiazdozbior.json](./426199-gwiazdozbior.json) |
 | Gwihyang: Homecoming | 309941 | [309941-gwihyang-homecoming.json](./309941-gwihyang-homecoming.json) |
 | Gwimbly 2600 | 336477 | [336477-gwimbly-2600.json](./336477-gwimbly-2600.json) |
