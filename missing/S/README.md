@@ -9583,6 +9583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shikyokusei | 246062 | [246062-shikyokusei.json](./246062-shikyokusei.json) |
 | Shil | 400483 | [400483-shil.json](./400483-shil.json) |
 | Shiling | 302974 | [302974-shiling.json](./302974-shiling.json) |
+| Shiling | 433979 | [433979-shiling.json](./433979-shiling.json) |
 | Shíliù Zhāng Mahjong | 128548 | [128548-shiliu-zhang-mahjong.json](./128548-shiliu-zhang-mahjong.json) |
 | Shíliù Zhāng Mahjong II | 128549 | [128549-shiliu-zhang-mahjong-ii.json](./128549-shiliu-zhang-mahjong-ii.json) |
 | Shillelagh | 181021 | [181021-shillelagh.json](./181021-shillelagh.json) |
@@ -10364,6 +10365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shobon no Rukimin! DX: Shobomi to Yuki no Tiara | 206541 | [206541-shobon-no-rukimin-dx-shobomi-to-yuki-no-tiara.json](./206541-shobon-no-rukimin-dx-shobomi-to-yuki-no-tiara.json) |
 | Shock | 287552 | [287552-shock.json](./287552-shock.json) |
 | Shock | 346890 | [346890-shock.json](./346890-shock.json) |
+| Shock and Oar | 433990 | [433990-shock-and-oar.json](./433990-shock-and-oar.json) |
 | Shock Block. | 178857 | [178857-shock-block.json](./178857-shock-block.json) |
 | Shock Hop | 243089 | [243089-shock-hop.json](./243089-shock-hop.json) |
 | Shock Lobster | 220781 | [220781-shock-lobster.json](./220781-shock-lobster.json) |
@@ -13578,7 +13580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sister | 241694 | [241694-sister.json](./241694-sister.json) |
 | Sister & Brother: Maid Cafe | 97536 | [97536-sister-and-brother-maid-cafe.json](./97536-sister-and-brother-maid-cafe.json) |
 | Sister Adventure | 123919 | [123919-sister-adventure.json](./123919-sister-adventure.json) |
-| Sister Compass: Slow Life Loving with My Sisters on a Deserted Island | 428605 | [428605-sister-compass-slow-life-loving-with-my-sisters-on-a-deserted-island.json](./428605-sister-compass-slow-life-loving-with-my-sisters-on-a-deserted-island.json) |
 | Sister Harassment | 97595 | [97595-sister-harassment.json](./97595-sister-harassment.json) |
 | Sister Lace | 385953 | [385953-sister-lace.json](./385953-sister-lace.json) |
 | Sister Lesson | 416016 | [416016-sister-lesson.json](./416016-sister-lesson.json) |
@@ -13776,6 +13777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sixty Words by Powgi | 206719 | [206719-sixty-words-by-powgi.json](./206719-sixty-words-by-powgi.json) |
 | Sixyato | 364111 | [364111-sixyato.json](./364111-sixyato.json) |
 | Siyah: Initiation | 382565 | [382565-siyah-initiation.json](./382565-siyah-initiation.json) |
+| Sìyǎng Rǎn de 30 Days | 433989 | [433989-siyang-ran-de-30-days.json](./433989-siyang-ran-de-30-days.json) |
 | Size Does Matter | 9716 | [9716-size-does-matter.json](./9716-size-does-matter.json) |
 | Size Experiments at Morinomma Tech | 275801 | [275801-size-experiments-at-morinomma-tech.json](./275801-size-experiments-at-morinomma-tech.json) |
 | Size It | 186684 | [186684-size-it.json](./186684-size-it.json) |
@@ -19767,6 +19769,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Songbringer | 25213 | [25213-songbringer.json](./25213-songbringer.json) |
 | Songbringer Bundle | 118864 | [118864-songbringer-bundle.json](./118864-songbringer-bundle.json) |
 | Songbringer: The Trial of Ren | 165014 | [165014-songbringer-the-trial-of-ren.json](./165014-songbringer-the-trial-of-ren.json) |
+| SongHeros | 433985 | [433985-songheros.json](./433985-songheros.json) |
 | Songless | 402309 | [402309-songless.json](./402309-songless.json) |
 | Songless | 409608 | [409608-songless.json](./409608-songless.json) |
 | Songlio | 222683 | [222683-songlio.json](./222683-songlio.json) |
