@@ -104,7 +104,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oakenfold | 163742 | [163742-oakenfold.json](./163742-oakenfold.json) |
 | Oakley the Leafbug | 420023 | [420023-oakley-the-leafbug.json](./420023-oakley-the-leafbug.json) |
 | Oakley's World | 337601 | [337601-oakleys-world.json](./337601-oakleys-world.json) |
-| Oakpointe | 428312 | [428312-oakpointe.json](./428312-oakpointe.json) |
 | Oaks vs. Orcs | 417257 | [417257-oaks-vs-orcs.json](./417257-oaks-vs-orcs.json) |
 | Oakwood | 112433 | [112433-oakwood.json](./112433-oakwood.json) |
 | OAOA: Off and on Again | 115139 | [115139-oaoa-off-and-on-again.json](./115139-oaoa-off-and-on-again.json) |
@@ -719,7 +718,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odd Hue Out! | 297310 | [297310-odd-hue-out.json](./297310-odd-hue-out.json) |
 | Odd Infinitum: First Contact | 267274 | [267274-odd-infinitum-first-contact.json](./267274-odd-infinitum-first-contact.json) |
 | Odd Jobs: On The Lot | 380968 | [380968-odd-jobs-on-the-lot.json](./380968-odd-jobs-on-the-lot.json) |
-| Odd Machines: Mechanical Boxes | 428322 | [428322-odd-machines-mechanical-boxes.json](./428322-odd-machines-mechanical-boxes.json) |
 | Odd Mobs Zero: Arrange | 375587 | [375587-odd-mobs-zero-arrange.json](./375587-odd-mobs-zero-arrange.json) |
 | Odd Night | 302400 | [302400-odd-night.json](./302400-odd-night.json) |
 | Odd Odds | 426403 | [426403-odd-odds.json](./426403-odd-odds.json) |
@@ -1782,7 +1780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ollie and the Merchant of Dreams | 391564 | [391564-ollie-and-the-merchant-of-dreams.json](./391564-ollie-and-the-merchant-of-dreams.json) |
 | Ollie Bonk | 179641 | [179641-ollie-bonk.json](./179641-ollie-bonk.json) |
 | Ollie King | 24494 | [24494-ollie-king.json](./24494-ollie-king.json) |
-| Ollie Ninja Slash | 428120 | [428120-ollie-ninja-slash.json](./428120-ollie-ninja-slash.json) |
 | Ollie Ollie Oxen Free | 60010 | [60010-ollie-ollie-oxen-free.json](./60010-ollie-ollie-oxen-free.json) |
 | Ollie-Oop | 121995 | [121995-ollie-oop.json](./121995-ollie-oop.json) |
 | Ollie's Arcade | 264964 | [264964-ollies-arcade.json](./264964-ollies-arcade.json) |
@@ -2483,8 +2480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Button Games 5-in-1 Vol. 4 | 394464 | [394464-one-button-games-5-in-1-vol-4.json](./394464-one-button-games-5-in-1-vol-4.json) |
 | One Button Games 5-in-1 Vol. 6 | 400556 | [400556-one-button-games-5-in-1-vol-6.json](./400556-one-button-games-5-in-1-vol-6.json) |
 | One Button Games 5-in-1 Vol. 7 | 409803 | [409803-one-button-games-5-in-1-vol-7.json](./409803-one-button-games-5-in-1-vol-7.json) |
-| One Button Games 5-in-1 Vol. 8 | 428282 | [428282-one-button-games-5-in-1-vol-8.json](./428282-one-button-games-5-in-1-vol-8.json) |
-| One Button Games 5-in-1 Vol. 9 | 428283 | [428283-one-button-games-5-in-1-vol-9.json](./428283-one-button-games-5-in-1-vol-9.json) |
 | One Button Ninja Mayhem! | 184702 | [184702-one-button-ninja-mayhem.json](./184702-one-button-ninja-mayhem.json) |
 | One Button Nipple Golf | 176769 | [176769-one-button-nipple-golf.json](./176769-one-button-nipple-golf.json) |
 | One Button Run | 267692 | [267692-one-button-run.json](./267692-one-button-run.json) |
@@ -4773,7 +4768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Origin of the Magic Book | 404363 | [404363-origin-of-the-magic-book.json](./404363-origin-of-the-magic-book.json) |
 | Origin Online | 139279 | [139279-origin-online.json](./139279-origin-online.json) |
 | Origin Unknown | 247859 | [247859-origin-unknown.json](./247859-origin-unknown.json) |
-| Origin Wars: Arena | 428256 | [428256-origin-wars-arena.json](./428256-origin-wars-arena.json) |
 | Original | 117226 | [117226-original.json](./117226-original.json) |
 | Original Journey | 40968 | [40968-original-journey.json](./40968-original-journey.json) |
 | Original Soul | 265783 | [265783-original-soul.json](./265783-original-soul.json) |
