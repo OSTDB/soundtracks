@@ -2102,7 +2102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eiyu*Senki - The World Conquest | 11573 | [11573-eiyu-senki-the-world-conquest.json](./11573-eiyu-senki-the-world-conquest.json) |
 | Eiyuden Chronicle: Hundred Heroes - Digital Deluxe Edition | 267962 | [267962-eiyuden-chronicle-hundred-heroes-digital-deluxe-edition.json](./267962-eiyuden-chronicle-hundred-heroes-digital-deluxe-edition.json) |
 | Eiyuden Chronicle: Hundred Heroes - Hope of the Alliance: Special HQ Statue | 323249 | [323249-eiyuden-chronicle-hundred-heroes-hope-of-the-alliance-special-hq-statue.json](./323249-eiyuden-chronicle-hundred-heroes-hope-of-the-alliance-special-hq-statue.json) |
-| Eiyuden Chronicle: Hundred Heroes - HQ Makeover Pack | 428026 | [428026-eiyuden-chronicle-hundred-heroes-hq-makeover-pack.json](./428026-eiyuden-chronicle-hundred-heroes-hq-makeover-pack.json) |
 | Eiyuden Chronicle: Hundred Heroes - Pioneer Pack | 323251 | [323251-eiyuden-chronicle-hundred-heroes-pioneer-pack.json](./323251-eiyuden-chronicle-hundred-heroes-pioneer-pack.json) |
 | Eiyuden Chronicle: Hundred Heroes - Season Pass | 300938 | [300938-eiyuden-chronicle-hundred-heroes-season-pass.json](./300938-eiyuden-chronicle-hundred-heroes-season-pass.json) |
 | Eiyuden Chronicle: Hundred Heroes - The Chapter of Marisa | 332517 | [332517-eiyuden-chronicle-hundred-heroes-the-chapter-of-marisa.json](./332517-eiyuden-chronicle-hundred-heroes-the-chapter-of-marisa.json) |
@@ -2974,7 +2973,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elifoot 2 | 91632 | [91632-elifoot-2.json](./91632-elifoot-2.json) |
 | Elifoot 2002 | 398928 | [398928-elifoot-2002.json](./398928-elifoot-2002.json) |
 | Elifoot 98 | 398966 | [398966-elifoot-98.json](./398966-elifoot-98.json) |
-| Eliim Princes | 428088 | [428088-eliim-princes.json](./428088-eliim-princes.json) |
 | Elijah and the Out of this World Adventure | 171679 | [171679-elijah-and-the-out-of-this-world-adventure.json](./171679-elijah-and-the-out-of-this-world-adventure.json) |
 | Eliminate | 80700 | [80700-eliminate.json](./80700-eliminate.json) |
 | Eliminate Down | 46176 | [46176-eliminate-down.json](./46176-eliminate-down.json) |
@@ -4037,7 +4035,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enchanted Kingdom: The Secret of the Golden Lamp - Collector's Edition | 168306 | [168306-enchanted-kingdom-the-secret-of-the-golden-lamp-collectors-edition.json](./168306-enchanted-kingdom-the-secret-of-the-golden-lamp-collectors-edition.json) |
 | Enchanted Kingdoms Bundle | 125130 | [125130-enchanted-kingdoms-bundle.json](./125130-enchanted-kingdoms-bundle.json) |
 | Enchanted Land | 12584 | [12584-enchanted-land.json](./12584-enchanted-land.json) |
-| Enchanted Meadows | 428064 | [428064-enchanted-meadows.json](./428064-enchanted-meadows.json) |
 | Enchanted Memories | 386148 | [386148-enchanted-memories.json](./386148-enchanted-memories.json) |
 | Enchanted Path | 113133 | [113133-enchanted-path.json](./113133-enchanted-path.json) |
 | Enchanted Portals | 123706 | [123706-enchanted-portals.json](./123706-enchanted-portals.json) |
@@ -4180,7 +4177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | End Party | 192370 | [192370-end-party.json](./192370-end-party.json) |
 | End Point | 260861 | [260861-end-point.json](./260861-end-point.json) |
 | End Quest | 411415 | [411415-end-quest.json](./411415-end-quest.json) |
-| End Quest | 428038 | [428038-end-quest.json](./428038-end-quest.json) |
 | End Reach | 155859 | [155859-end-reach.json](./155859-end-reach.json) |
 | End Roll | 109085 | [109085-end-roll.json](./109085-end-roll.json) |
 | End Roll: Rewind | 198233 | [198233-end-roll-rewind.json](./198233-end-roll-rewind.json) |
@@ -4319,7 +4315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Dungeon: Ichiban And Kiryu Skin Pack | 289422 | [289422-endless-dungeon-ichiban-and-kiryu-skin-pack.json](./289422-endless-dungeon-ichiban-and-kiryu-skin-pack.json) |
 | Endless Dungeon: Last Wish Edition | 263319 | [263319-endless-dungeon-last-wish-edition.json](./263319-endless-dungeon-last-wish-edition.json) |
 | Endless Empty | 320498 | [320498-endless-empty.json](./320498-endless-empty.json) |
-| Endless Endless Ocean | 428090 | [428090-endless-endless-ocean.json](./428090-endless-endless-ocean.json) |
 | Endless Engines | 219249 | [219249-endless-engines.json](./219249-endless-engines.json) |
 | Endless Escalation | 390742 | [390742-endless-escalation.json](./390742-endless-escalation.json) |
 | Endless Escape | 38912 | [38912-endless-escape.json](./38912-endless-escape.json) |
@@ -6251,7 +6246,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Game: Timeless Room | 233141 | [233141-escape-game-timeless-room.json](./233141-escape-game-timeless-room.json) |
 | Escape Game:The Kitty The Vacant Lot | 351229 | [351229-escape-game-the-kitty-the-vacant-lot.json](./351229-escape-game-the-kitty-the-vacant-lot.json) |
 | Escape Game:The Odd Crime Scene | 356977 | [356977-escape-game-the-odd-crime-scene.json](./356977-escape-game-the-odd-crime-scene.json) |
-| Escape Games World vs. Escapers | 428063 | [428063-escape-games-world-vs-escapers.json](./428063-escape-games-world-vs-escapers.json) |
 | Escape Games: Bar | 219863 | [219863-escape-games-bar.json](./219863-escape-games-bar.json) |
 | Escape Goat 2 | 8252 | [8252-escape-goat-2.json](./8252-escape-goat-2.json) |
 | Escape Goat: Azuma Eiji no Enzai | 395464 | [395464-escape-goat-azuma-eiji-no-enzai.json](./395464-escape-goat-azuma-eiji-no-enzai.json) |
@@ -7498,7 +7492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | European Championship 1992 | 70102 | [70102-european-championship-1992.json](./70102-european-championship-1992.json) |
 | European Conqueror 3D | 85126 | [85126-european-conqueror-3d.json](./85126-european-conqueror-3d.json) |
 | European Conqueror X | 106700 | [106700-european-conqueror-x.json](./106700-european-conqueror-x.json) |
-| European Deadzone: Polesie | 428079 | [428079-european-deadzone-polesie.json](./428079-european-deadzone-polesie.json) |
 | European Expansion + Oceania Expansion | 276550 | [276550-european-expansion-oceania-expansion.json](./276550-european-expansion-oceania-expansion.json) |
 | European Expansion + Oceania Expansion + Seasonal Decorative Pack | 276551 | [276551-european-expansion-oceania-expansion-seasonal-decorative-pack.json](./276551-european-expansion-oceania-expansion-seasonal-decorative-pack.json) |
 | European Football Champ | 39672 | [39672-european-football-champ.json](./39672-european-football-champ.json) |
@@ -7906,7 +7899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evermore Knights | 235096 | [235096-evermore-knights.json](./235096-evermore-knights.json) |
 | Evernight | 136517 | [136517-evernight.json](./136517-evernight.json) |
 | Evernight | 300714 | [300714-evernight.json](./300714-evernight.json) |
-| Evernight Without Calamityc | 428030 | [428030-evernight-without-calamityc.json](./428030-evernight-without-calamityc.json) |
 | Everpixel Tactics | 156726 | [156726-everpixel-tactics.json](./156726-everpixel-tactics.json) |
 | Everpixel Valley | 149746 | [149746-everpixel-valley.json](./149746-everpixel-valley.json) |
 | Everplant | 185021 | [185021-everplant.json](./185021-everplant.json) |
