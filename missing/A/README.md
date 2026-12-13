@@ -1555,7 +1555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Tag Knight | 196575 | [196575-a-tag-knight.json](./196575-a-tag-knight.json) |
 | A Tale About Flowers | 188501 | [188501-a-tale-about-flowers.json](./188501-a-tale-about-flowers.json) |
 | A Tale about Tail | 185079 | [185079-a-tale-about-tail.json](./185079-a-tale-about-tail.json) |
-| A Tale Amidst Memories | 428041 | [428041-a-tale-amidst-memories.json](./428041-a-tale-amidst-memories.json) |
 | A Tale at the Bonfire | 201649 | [201649-a-tale-at-the-bonfire.json](./201649-a-tale-at-the-bonfire.json) |
 | A Tale for Anna | 151043 | [151043-a-tale-for-anna.json](./151043-a-tale-for-anna.json) |
 | A Tale for Anna: Collector's Edition | 382907 | [382907-a-tale-for-anna-collectors-edition.json](./382907-a-tale-for-anna-collectors-edition.json) |
@@ -3736,7 +3735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adam's Venture: Origins | 16298 | [16298-adams-venture-origins.json](./16298-adams-venture-origins.json) |
 | Adam's Venture: Origins - Deluxe Edition | 118747 | [118747-adams-venture-origins-deluxe-edition.json](./118747-adams-venture-origins-deluxe-edition.json) |
 | Adamant Heart | 386633 | [386633-adamant-heart.json](./386633-adamant-heart.json) |
-| Adamant of Honor | 428047 | [428047-adamant-of-honor.json](./428047-adamant-of-honor.json) |
 | Adamanta View | 189328 | [189328-adamanta-view.json](./189328-adamanta-view.json) |
 | Adamantine Cruelty | 271248 | [271248-adamantine-cruelty.json](./271248-adamantine-cruelty.json) |
 | Adamgelion | 255298 | [255298-adamgelion.json](./255298-adamgelion.json) |
@@ -8835,7 +8833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Under Control | 335069 | [335069-all-under-control.json](./335069-all-under-control.json) |
 | All Valentine Pairs Memory Game | 180101 | [180101-all-valentine-pairs-memory-game.json](./180101-all-valentine-pairs-memory-game.json) |
 | All Walls Must Fall | 27793 | [27793-all-walls-must-fall.json](./27793-all-walls-must-fall.json) |
-| All We Fallen | 428058 | [428058-all-we-fallen.json](./428058-all-we-fallen.json) |
 | All We Need | 263212 | [263212-all-we-need.json](./263212-all-we-need.json) |
 | All Wheel Drive | 425782 | [425782-all-wheel-drive.json](./425782-all-wheel-drive.json) |
 | All Whispering Tome | 318326 | [318326-all-whispering-tome.json](./318326-all-whispering-tome.json) |
@@ -12220,7 +12217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anime Sexy Girl Puzzle: Hentai Game History Adventure | 267371 | [267371-anime-sexy-girl-puzzle-hentai-game-history-adventure.json](./267371-anime-sexy-girl-puzzle-hentai-game-history-adventure.json) |
 | Anime Shop Simulator | 326485 | [326485-anime-shop-simulator.json](./326485-anime-shop-simulator.json) |
 | Anime Shop Simulator ✨ | 415269 | [415269-anime-shop-simulator.json](./415269-anime-shop-simulator.json) |
-| Anime Shop Sort Together | 428044 | [428044-anime-shop-sort-together.json](./428044-anime-shop-sort-together.json) |
 | Anime Slayer | 258352 | [258352-anime-slayer.json](./258352-anime-slayer.json) |
 | Anime Slot Revolution: Pachi-Slot Kidou Senshi Gundam II - Ai Senshi-hen | 98138 | [98138-anime-slot-revolution-pachi-slot-kidou-senshi-gundam-ii-ai-senshi-hen.json](./98138-anime-slot-revolution-pachi-slot-kidou-senshi-gundam-ii-ai-senshi-hen.json) |
 | Anime Sniper | 255062 | [255062-anime-sniper.json](./255062-anime-sniper.json) |
@@ -12778,7 +12774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Another Princess is in Our Castle | 228362 | [228362-another-princess-is-in-our-castle.json](./228362-another-princess-is-in-our-castle.json) |
 | Another Random Idle RPG | 317042 | [317042-another-random-idle-rpg.json](./317042-another-random-idle-rpg.json) |
 | Another Realm | 303150 | [303150-another-realm.json](./303150-another-realm.json) |
-| Another Red Riding Hood Story | 428008 | [428008-another-red-riding-hood-story.json](./428008-another-red-riding-hood-story.json) |
 | Another Reigny Day | 368884 | [368884-another-reigny-day.json](./368884-another-reigny-day.json) |
 | Another Reverie | 265853 | [265853-another-reverie.json](./265853-another-reverie.json) |
 | Another road | 167243 | [167243-another-road.json](./167243-another-road.json) |
@@ -14440,8 +14435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Archives 2: Cyber Cycles | 414798 | [414798-arcade-archives-2-cyber-cycles.json](./414798-arcade-archives-2-cyber-cycles.json) |
 | Arcade Archives 2: Dacholer | 419602 | [419602-arcade-archives-2-dacholer.json](./419602-arcade-archives-2-dacholer.json) |
 | Arcade Archives 2: Devastators | 395646 | [395646-arcade-archives-2-devastators.json](./395646-arcade-archives-2-devastators.json) |
-| Arcade Archives 2: Elevator Action | 428001 | [428001-arcade-archives-2-elevator-action.json](./428001-arcade-archives-2-elevator-action.json) |
-| Arcade Archives 2: Exzisus | 428006 | [428006-arcade-archives-2-exzisus.json](./428006-arcade-archives-2-exzisus.json) |
 | Arcade Archives 2: Fighting Golf | 422766 | [422766-arcade-archives-2-fighting-golf.json](./422766-arcade-archives-2-fighting-golf.json) |
 | Arcade Archives 2: Front Line | 434199 | [434199-arcade-archives-2-front-line.json](./434199-arcade-archives-2-front-line.json) |
 | Arcade Archives 2: Galactic Warriors | 377686 | [377686-arcade-archives-2-galactic-warriors.json](./377686-arcade-archives-2-galactic-warriors.json) |
@@ -17097,7 +17090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Artificial | 184212 | [184212-artificial.json](./184212-artificial.json) |
 | Artificial | 235361 | [235361-artificial.json](./235361-artificial.json) |
 | Artificial Academy | 22471 | [22471-artificial-academy.json](./22471-artificial-academy.json) |
-| Artificial Ambition | 428013 | [428013-artificial-ambition.json](./428013-artificial-ambition.json) |
 | Artificial Bloodline | 414908 | [414908-artificial-bloodline.json](./414908-artificial-bloodline.json) |
 | Artificial Dawn | 419366 | [419366-artificial-dawn.json](./419366-artificial-dawn.json) |
 | Artificial Detective | 396030 | [396030-artificial-detective.json](./396030-artificial-detective.json) |
@@ -18321,7 +18313,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asteroid 69 | 387096 | [387096-asteroid-69.json](./387096-asteroid-69.json) |
 | Asteroid Arcade | 240601 | [240601-asteroid-arcade.json](./240601-asteroid-arcade.json) |
 | Asteroid Arena | 190060 | [190060-asteroid-arena.json](./190060-asteroid-arena.json) |
-| Asteroid Bastion | 427952 | [427952-asteroid-bastion.json](./427952-asteroid-bastion.json) |
 | Asteroid Belt | 15602 | [15602-asteroid-belt.json](./15602-asteroid-belt.json) |
 | Asteroid Blaster | 178960 | [178960-asteroid-blaster.json](./178960-asteroid-blaster.json) |
 | Asteroid Blaster | 217824 | [217824-asteroid-blaster.json](./217824-asteroid-blaster.json) |
@@ -19557,7 +19548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlas Ablaze | 283951 | [283951-atlas-ablaze.json](./283951-atlas-ablaze.json) |
 | Atlas Architect | 157191 | [157191-atlas-architect.json](./157191-atlas-architect.json) |
 | Atlas Brave | 341775 | [341775-atlas-brave.json](./341775-atlas-brave.json) |
-| Atlas Conquest | 428042 | [428042-atlas-conquest.json](./428042-atlas-conquest.json) |
 | Atlas Earth: Buy Virtual Land | 247217 | [247217-atlas-earth-buy-virtual-land.json](./247217-atlas-earth-buy-virtual-land.json) |
 | Atlas Endgames | 253165 | [253165-atlas-endgames.json](./253165-atlas-endgames.json) |
 | Atlas Fallen: Limited Edition | 252210 | [252210-atlas-fallen-limited-edition.json](./252210-atlas-fallen-limited-edition.json) |
@@ -19618,7 +19608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atom OI | 183961 | [183961-atom-oi.json](./183961-atom-oi.json) |
 | Atom RPG | 28160 | [28160-atom-rpg.json](./28160-atom-rpg.json) |
 | Atom RPG 2 | 388072 | [388072-atom-rpg-2.json](./388072-atom-rpg-2.json) |
-| Atom RPG: Plague Island | 428014 | [428014-atom-rpg-plague-island.json](./428014-atom-rpg-plague-island.json) |
 | Atom RPG: Trudograd | 134502 | [134502-atom-rpg-trudograd.json](./134502-atom-rpg-trudograd.json) |
 | Atom RPG: Trudograd - TG Supporter Pack | 332099 | [332099-atom-rpg-trudograd-tg-supporter-pack.json](./332099-atom-rpg-trudograd-tg-supporter-pack.json) |
 | Atom RPG: Trudograd - War Supply Pack | 224437 | [224437-atom-rpg-trudograd-war-supply-pack.json](./224437-atom-rpg-trudograd-war-supply-pack.json) |
@@ -20035,7 +20024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aubirdforce After | 344855 | [344855-aubirdforce-after.json](./344855-aubirdforce-after.json) |
 | Auction | 192701 | [192701-auction.json](./192701-auction.json) |
 | Auction | 275773 | [275773-auction.json](./275773-auction.json) |
-| Audacity | 428052 | [428052-audacity.json](./428052-audacity.json) |
 | Audiball | 70616 | [70616-audiball.json](./70616-audiball.json) |
 | Audica: 5 Seconds of Summer - "Youngblood" | 358945 | [358945-audica-5-seconds-of-summer-youngblood.json](./358945-audica-5-seconds-of-summer-youngblood.json) |
 | Audica: Ariana Grande - "Into You" | 358946 | [358946-audica-ariana-grande-into-you.json](./358946-audica-ariana-grande-into-you.json) |
