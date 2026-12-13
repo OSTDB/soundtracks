@@ -1814,6 +1814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamma Labs | 263413 | [263413-gamma-labs.json](./263413-gamma-labs.json) |
 | Gamma Nocturne 1 | 211698 | [211698-gamma-nocturne-1.json](./211698-gamma-nocturne-1.json) |
 | Gamma Protocol | 285592 | [285592-gamma-protocol.json](./285592-gamma-protocol.json) |
+| Gamma Seven | 434430 | [434430-gamma-seven.json](./434430-gamma-seven.json) |
 | Gamma Space | 193082 | [193082-gamma-space.json](./193082-gamma-space.json) |
 | Gamma Strain | 322623 | [322623-gamma-strain.json](./322623-gamma-strain.json) |
 | Gamma Wing | 72236 | [72236-gamma-wing.json](./72236-gamma-wing.json) |
@@ -11107,8 +11108,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Groggers! | 31122 | [31122-groggers.json](./31122-groggers.json) |
 | Grogu Tamagotchi | 230084 | [230084-grogu-tamagotchi.json](./230084-grogu-tamagotchi.json) |
 | Grogu's Force Frogs | 434500 | [434500-grogus-force-frogs.json](./434500-grogus-force-frogs.json) |
+| Grogu's Memory Match | 434424 | [434424-grogus-memory-match.json](./434424-grogus-memory-match.json) |
 | Grogu's Picture Match | 434502 | [434502-grogus-picture-match.json](./434502-grogus-picture-match.json) |
 | Grogu's Snack Time | 434499 | [434499-grogus-snack-time.json](./434499-grogus-snack-time.json) |
+| Grogu's Training | 434427 | [434427-grogus-training.json](./434427-grogus-training.json) |
 | Grok | 322763 | [322763-grok.json](./322763-grok.json) |
 | Grokai | 307031 | [307031-grokai.json](./307031-grokai.json) |
 | Grokit | 271204 | [271204-grokit.json](./271204-grokit.json) |
