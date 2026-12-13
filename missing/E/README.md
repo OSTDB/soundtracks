@@ -3800,6 +3800,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire of Ember | 152510 | [152510-empire-of-ember.json](./152510-empire-of-ember.json) |
 | Empire of Empires | 211966 | [211966-empire-of-empires.json](./211966-empire-of-empires.json) |
 | Empire of Gnomes | 102701 | [102701-empire-of-gnomes.json](./102701-empire-of-gnomes.json) |
+| Empire of Golden Sails | 434627 | [434627-empire-of-golden-sails.json](./434627-empire-of-golden-sails.json) |
 | Empire of Karn | 70249 | [70249-empire-of-karn.json](./70249-empire-of-karn.json) |
 | Empire of Lust | 345287 | [345287-empire-of-lust.json](./345287-empire-of-lust.json) |
 | Empire of Magic | 23699 | [23699-empire-of-magic.json](./23699-empire-of-magic.json) |
