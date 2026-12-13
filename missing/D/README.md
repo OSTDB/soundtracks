@@ -10729,7 +10729,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Digitwars - The Grigits | 101766 | [101766-digitwars-the-grigits.json](./101766-digitwars-the-grigits.json) |
 | Digivice Ver. Portable | 371832 | [371832-digivice-ver-portable.json](./371832-digivice-ver-portable.json) |
 | Dignacia | 253454 | [253454-dignacia.json](./253454-dignacia.json) |
-| Digopolis | 428062 | [428062-digopolis.json](./428062-digopolis.json) |
 | DigRun | 197777 | [197777-digrun.json](./197777-digrun.json) |
 | Digs | 236753 | [236753-digs.json](./236753-digs.json) |
 | Digs Mini Icy | 243584 | [243584-digs-mini-icy.json](./243584-digs-mini-icy.json) |
@@ -11451,7 +11450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirt Bikes Super Racing | 88359 | [88359-dirt-bikes-super-racing.json](./88359-dirt-bikes-super-racing.json) |
 | Dirt Dash | 39827 | [39827-dirt-dash.json](./39827-dirt-dash.json) |
 | Dirt Devils | 39448 | [39448-dirt-devils.json](./39448-dirt-devils.json) |
-| Dirt Digger | 428000 | [428000-dirt-digger.json](./428000-dirt-digger.json) |
 | Dirt Fox | 364396 | [364396-dirt-fox.json](./364396-dirt-fox.json) |
 | Dirt Jockey: Heavy Equipment Operator | 43738 | [43738-dirt-jockey-heavy-equipment-operator.json](./43738-dirt-jockey-heavy-equipment-operator.json) |
 | Dirt Journey | 216145 | [216145-dirt-journey.json](./216145-dirt-journey.json) |
@@ -16669,7 +16667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draft Day Sports: Pro Basketball 2022 | 163625 | [163625-draft-day-sports-pro-basketball-2022.json](./163625-draft-day-sports-pro-basketball-2022.json) |
 | Draft Day Sports: Pro Basketball 2023 | 226201 | [226201-draft-day-sports-pro-basketball-2023.json](./226201-draft-day-sports-pro-basketball-2023.json) |
 | Draft Day Sports: Pro Basketball 2024 | 273791 | [273791-draft-day-sports-pro-basketball-2024.json](./273791-draft-day-sports-pro-basketball-2024.json) |
-| Draft Day Sports: Pro Basketball 2025 | 428012 | [428012-draft-day-sports-pro-basketball-2025.json](./428012-draft-day-sports-pro-basketball-2025.json) |
 | Draft Day Sports: Pro Basketball 26 | 375553 | [375553-draft-day-sports-pro-basketball-26.json](./375553-draft-day-sports-pro-basketball-26.json) |
 | Draft Day Sports: Pro Football 2016 | 102142 | [102142-draft-day-sports-pro-football-2016.json](./102142-draft-day-sports-pro-football-2016.json) |
 | Draft Day Sports: Pro Football 2019 | 111938 | [111938-draft-day-sports-pro-football-2019.json](./111938-draft-day-sports-pro-football-2019.json) |
@@ -20852,7 +20849,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Drawlers | 398575 | [398575-dungeon-drawlers.json](./398575-dungeon-drawlers.json) |
 | Dungeon Dreams (Female Protagonist) | 126752 | [126752-dungeon-dreams-female-protagonist.json](./126752-dungeon-dreams-female-protagonist.json) |
 | Dungeon Dreams 2 | 217296 | [217296-dungeon-dreams-2.json](./217296-dungeon-dreams-2.json) |
-| Dungeon Dreams 2: Kickstarter Goodies | 428033 | [428033-dungeon-dreams-2-kickstarter-goodies.json](./428033-dungeon-dreams-2-kickstarter-goodies.json) |
 | Dungeon Dreams Wanderers | 373997 | [373997-dungeon-dreams-wanderers.json](./373997-dungeon-dreams-wanderers.json) |
 | Dungeon Drops | 344599 | [344599-dungeon-drops.json](./344599-dungeon-drops.json) |
 | Dungeon Dueler | 197093 | [197093-dungeon-dueler.json](./197093-dungeon-dueler.json) |
