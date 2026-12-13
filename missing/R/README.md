@@ -1284,6 +1284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rail Wars! Karuizawa Yori Satsui wo Nosete | 11791 | [11791-rail-wars-karuizawa-yori-satsui-wo-nosete.json](./11791-rail-wars-karuizawa-yori-satsui-wo-nosete.json) |
 | Rail World | 111961 | [111961-rail-world.json](./111961-rail-world.json) |
 | Rail&Write | 184416 | [184416-rail-and-write.json](./184416-rail-and-write.json) |
+| Railbore | 434872 | [434872-railbore.json](./434872-railbore.json) |
 | Railborn | 348300 | [348300-railborn.json](./348300-railborn.json) |
 | Railbound | 198623 | [198623-railbound.json](./198623-railbound.json) |
 | Railbreak | 272195 | [272195-railbreak.json](./272195-railbreak.json) |
@@ -5521,6 +5522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relic | 338301 | [338301-relic.json](./338301-relic.json) |
 | Relic | 393037 | [393037-relic.json](./393037-relic.json) |
 | Relic & Ruin | 420036 | [420036-relic-and-ruin.json](./420036-relic-and-ruin.json) |
+| Relic & Ruse | 434875 | [434875-relic-and-ruse.json](./434875-relic-and-ruse.json) |
 | Relic Abyss | 307089 | [307089-relic-abyss.json](./307089-relic-abyss.json) |
 | Relic Adventure | 188508 | [188508-relic-adventure.json](./188508-relic-adventure.json) |
 | Relic Alone | 34045 | [34045-relic-alone.json](./34045-relic-alone.json) |
@@ -13687,6 +13689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugrats: Adventures in Gameland | 264302 | [264302-rugrats-adventures-in-gameland.json](./264302-rugrats-adventures-in-gameland.json) |
 | Rugrats: Adventures in Gameland | 299152 | [299152-rugrats-adventures-in-gameland.json](./299152-rugrats-adventures-in-gameland.json) |
 | Rugrats: All Growed-Up | 7990 | [7990-rugrats-all-growed-up.json](./7990-rugrats-all-growed-up.json) |
+| Rugrats: Bottle Blaster | 434827 | [434827-rugrats-bottle-blaster.json](./434827-rugrats-bottle-blaster.json) |
 | Rugrats: Castle Capers | 2795 | [2795-rugrats-castle-capers.json](./2795-rugrats-castle-capers.json) |
 | Rugrats: I Gotta Go Party | 2794 | [2794-rugrats-i-gotta-go-party.json](./2794-rugrats-i-gotta-go-party.json) |
 | Rugrats: Match-Master | 273878 | [273878-rugrats-match-master.json](./273878-rugrats-match-master.json) |
@@ -14436,6 +14439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RunnerSky | 181395 | [181395-runnersky.json](./181395-runnersky.json) |
 | RunnerSky | 264561 | [264561-runnersky.json](./264561-runnersky.json) |
 | Runnervania | 180732 | [180732-runnervania.json](./180732-runnervania.json) |
+| Runnin’ Retail | 434869 | [434869-runnin-retail.json](./434869-runnin-retail.json) |
 | Running Askew | 151828 | [151828-running-askew.json](./151828-running-askew.json) |
 | Running Back to You | 191894 | [191894-running-back-to-you.json](./191894-running-back-to-you.json) |
 | Running Battle | 19511 | [19511-running-battle.json](./19511-running-battle.json) |
