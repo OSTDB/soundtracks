@@ -10650,7 +10650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackmoor 2 | 110405 | [110405-blackmoor-2.json](./110405-blackmoor-2.json) |
 | Blackmoor 2: The Traitor King | 130791 | [130791-blackmoor-2-the-traitor-king.json](./130791-blackmoor-2-the-traitor-king.json) |
 | BlackMUD | 228900 | [228900-blackmud.json](./228900-blackmud.json) |
-| Blackmurk: Shuffling Man | 428393 | [428393-blackmurk-shuffling-man.json](./428393-blackmurk-shuffling-man.json) |
 | Blackout | 148342 | [148342-blackout.json](./148342-blackout.json) |
 | Blackout | 162428 | [162428-blackout.json](./162428-blackout.json) |
 | Blackout | 221817 | [221817-blackout.json](./221817-blackout.json) |
@@ -13814,7 +13813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bobo: Fun Math Games | 175600 | [175600-bobo-fun-math-games.json](./175600-bobo-fun-math-games.json) |
 | Bobo: In Animia | 380032 | [380032-bobo-in-animia.json](./380032-bobo-in-animia.json) |
 | Bobo's Big Tower | 355170 | [355170-bobos-big-tower.json](./355170-bobos-big-tower.json) |
-| Bobobby 3D: Stranded Rush | 428369 | [428369-bobobby-3d-stranded-rush.json](./428369-bobobby-3d-stranded-rush.json) |
 | Bobobird | 365141 | [365141-bobobird.json](./365141-bobobird.json) |
 | Bobobo-bo Bo-bobo: 9 Kiwame Senshi Gyagu Yuugou | 49533 | [49533-bobobo-bo-bo-bobo-9-kiwame-senshi-gyagu-yuugou.json](./49533-bobobo-bo-bo-bobo-9-kiwame-senshi-gyagu-yuugou.json) |
 | Bobobo-bo Bo-bobo: Atsumare! Taikan Bo-bobo | 79699 | [79699-bobobo-bo-bo-bobo-atsumare-taikan-bo-bobo.json](./79699-bobobo-bo-bo-bobo-atsumare-taikan-bo-bobo.json) |
@@ -13860,7 +13858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bode Miller Alpine Skiing | 43553 | [43553-bode-miller-alpine-skiing.json](./43553-bode-miller-alpine-skiing.json) |
 | Bodega | 309904 | [309904-bodega.json](./309904-bodega.json) |
 | Bodge Dall | 180457 | [180457-bodge-dall.json](./180457-bodge-dall.json) |
-| BodgeBall | 428564 | [428564-bodgeball.json](./428564-bodgeball.json) |
 | Bodhi 'n' Friends | 236264 | [236264-bodhi-n-friends.json](./236264-bodhi-n-friends.json) |
 | Bodi Pripravljen: Be Prepared | 379887 | [379887-bodi-pripravljen-be-prepared.json](./379887-bodi-pripravljen-be-prepared.json) |
 | Bodian's Bay Wash | 405519 | [405519-bodians-bay-wash.json](./405519-bodians-bay-wash.json) |
@@ -15672,7 +15669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boukoku no Aegis 2035: Warship Gunner | 269386 | [269386-boukoku-no-aegis-2035-warship-gunner.json](./269386-boukoku-no-aegis-2035-warship-gunner.json) |
 | Boukyaku no Edicius | 367544 | [367544-boukyaku-no-edicius.json](./367544-boukyaku-no-edicius.json) |
 | Boukyaku no Senritsu | 49523 | [49523-boukyaku-no-senritsu.json](./49523-boukyaku-no-senritsu.json) |
-| Boukyaku Shitsuji to Koi Suru Ojou-sama no Memoir | 428549 | [428549-boukyaku-shitsuji-to-koi-suru-ojou-sama-no-memoir.json](./428549-boukyaku-shitsuji-to-koi-suru-ojou-sama-no-memoir.json) |
 | Boulder Baby | 396450 | [396450-boulder-baby.json](./396450-boulder-baby.json) |
 | Boulder Boy | 61639 | [61639-boulder-boy.json](./61639-boulder-boy.json) |
 | Boulder Crash | 329283 | [329283-boulder-crash.json](./329283-boulder-crash.json) |
@@ -17409,7 +17405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breaking Newton | 192214 | [192214-breaking-newton.json](./192214-breaking-newton.json) |
 | Breaking Point | 393532 | [393532-breaking-point.json](./393532-breaking-point.json) |
 | Breaking Point: Operation Exodus | 421029 | [421029-breaking-point-operation-exodus.json](./421029-breaking-point-operation-exodus.json) |
-| Breaking Protocol | 428556 | [428556-breaking-protocol.json](./428556-breaking-protocol.json) |
 | Breaking Survivors | 258968 | [258968-breaking-survivors.json](./258968-breaking-survivors.json) |
 | Breaking the 4th wall | 128914 | [128914-breaking-the-4th-wall.json](./128914-breaking-the-4th-wall.json) |
 | Breaking the Bank | 101898 | [101898-breaking-the-bank.json](./101898-breaking-the-bank.json) |
@@ -18333,7 +18328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Broken Thunder | 287605 | [287605-broken-thunder.json](./287605-broken-thunder.json) |
 | Broken Ties | 96684 | [96684-broken-ties.json](./96684-broken-ties.json) |
 | Broken Time | 323466 | [323466-broken-time.json](./323466-broken-time.json) |
-| Broken Trapezium | 428356 | [428356-broken-trapezium.json](./428356-broken-trapezium.json) |
 | Broken Triad | 422506 | [422506-broken-triad.json](./422506-broken-triad.json) |
 | Broken Universe | 150788 | [150788-broken-universe.json](./150788-broken-universe.json) |
 | Broken Universe + Brawl Chess | 231362 | [231362-broken-universe-brawl-chess.json](./231362-broken-universe-brawl-chess.json) |
@@ -18482,7 +18476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Browning | 41980 | [41980-browning.json](./41980-browning.json) |
 | Browning African Safari Deluxe | 206686 | [206686-browning-african-safari-deluxe.json](./206686-browning-african-safari-deluxe.json) |
 | Browning Turkey Hunt Deluxe | 206687 | [206687-browning-turkey-hunt-deluxe.json](./206687-browning-turkey-hunt-deluxe.json) |
-| Browser Boxing | 428410 | [428410-browser-boxing.json](./428410-browser-boxing.json) |
 | BrowserQuest | 114674 | [114674-browserquest.json](./114674-browserquest.json) |
 | Brox | 276808 | [276808-brox.json](./276808-brox.json) |
 | Brrrainz | 58474 | [58474-brrrainz.json](./58474-brrrainz.json) |
@@ -18944,7 +18937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Pirates | 120256 | [120256-bubble-pirates.json](./120256-bubble-pirates.json) |
 | Bubble Plus | 71130 | [71130-bubble-plus.json](./71130-bubble-plus.json) |
 | Bubble Pong Pong | 278234 | [278234-bubble-pong-pong.json](./278234-bubble-pong-pong.json) |
-| Bubble Pop | 428530 | [428530-bubble-pop.json](./428530-bubble-pop.json) |
 | Bubble Pop | 89466 | [89466-bubble-pop.json](./89466-bubble-pop.json) |
 | Bubble Pop It ASMR | 195838 | [195838-bubble-pop-it-asmr.json](./195838-bubble-pop-it-asmr.json) |
 | Bubble Pop Letters & Shapes | 213396 | [213396-bubble-pop-letters-and-shapes.json](./213396-bubble-pop-letters-and-shapes.json) |
@@ -18968,7 +18960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bubble Shooter | 227537 | [227537-bubble-shooter.json](./227537-bubble-shooter.json) |
 | Bubble Shooter | 335469 | [335469-bubble-shooter.json](./335469-bubble-shooter.json) |
 | Bubble Shooter | 380041 | [380041-bubble-shooter.json](./380041-bubble-shooter.json) |
-| Bubble Shooter | 428407 | [428407-bubble-shooter.json](./428407-bubble-shooter.json) |
 | Bubble Shooter 2 | 299775 | [299775-bubble-shooter-2.json](./299775-bubble-shooter-2.json) |
 | Bubble Shooter 2: Smug the Pug | 124341 | [124341-bubble-shooter-2-smug-the-pug.json](./124341-bubble-shooter-2-smug-the-pug.json) |
 | Bubble Shooter Adventures | 341019 | [341019-bubble-shooter-adventures.json](./341019-bubble-shooter-adventures.json) |
@@ -19884,7 +19875,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bully Ball Soccer | 296653 | [296653-bully-ball-soccer.json](./296653-bully-ball-soccer.json) |
 | Bully Billy | 177146 | [177146-bully-billy.json](./177146-bully-billy.json) |
 | Bully Breaker | 377738 | [377738-bully-breaker.json](./377738-bully-breaker.json) |
-| Bully Bully | 428529 | [428529-bully-bully.json](./428529-bully-bully.json) |
 | Bully Me More | 299070 | [299070-bully-me-more.json](./299070-bully-me-more.json) |
 | Bully Mobile | 85796 | [85796-bully-mobile.json](./85796-bully-mobile.json) |
 | Bully Online | 381884 | [381884-bully-online.json](./381884-bully-online.json) |
@@ -20186,7 +20176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunny on Rails | 298831 | [298831-bunny-on-rails.json](./298831-bunny-on-rails.json) |
 | Bunny Park | 127749 | [127749-bunny-park.json](./127749-bunny-park.json) |
 | Bunny Parking | 116064 | [116064-bunny-parking.json](./116064-bunny-parking.json) |
-| Bunny Pit Berry | 428373 | [428373-bunny-pit-berry.json](./428373-bunny-pit-berry.json) |
 | Bunny Pit Stop | 369811 | [369811-bunny-pit-stop.json](./369811-bunny-pit-stop.json) |
 | Bunny Poker | 98105 | [98105-bunny-poker.json](./98105-bunny-poker.json) |
 | Bunny Pop 2: Beat the Wolf | 103890 | [103890-bunny-pop-2-beat-the-wolf.json](./103890-bunny-pop-2-beat-the-wolf.json) |
@@ -20585,12 +20574,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burnout Paradise Remastered | 78153 | [78153-burnout-paradise-remastered.json](./78153-burnout-paradise-remastered.json) |
 | Burnout Paradise: Big Surf Island | 117267 | [117267-burnout-paradise-big-surf-island.json](./117267-burnout-paradise-big-surf-island.json) |
 | Burnout Paradise: Bikes Pack | 23041 | [23041-burnout-paradise-bikes-pack.json](./23041-burnout-paradise-bikes-pack.json) |
-| Burnout Paradise: Boost Specials Collection | 428503 | [428503-burnout-paradise-boost-specials-collection.json](./428503-burnout-paradise-boost-specials-collection.json) |
 | Burnout Paradise: Cops and Robbers | 118274 | [118274-burnout-paradise-cops-and-robbers.json](./118274-burnout-paradise-cops-and-robbers.json) |
-| Burnout Paradise: Legendary Cars Collection | 428502 | [428502-burnout-paradise-legendary-cars-collection.json](./428502-burnout-paradise-legendary-cars-collection.json) |
-| Burnout Paradise: Party Pack | 428501 | [428501-burnout-paradise-party-pack.json](./428501-burnout-paradise-party-pack.json) |
 | Burnout Paradise: The Ultimate Box | 10067 | [10067-burnout-paradise-the-ultimate-box.json](./10067-burnout-paradise-the-ultimate-box.json) |
-| Burnout Paradise: Toys | 428498 | [428498-burnout-paradise-toys.json](./428498-burnout-paradise-toys.json) |
 | Burnout Revenge | 2626 | [2626-burnout-revenge.json](./2626-burnout-revenge.json) |
 | Burnout: Championship Drag Racing | 2404 | [2404-burnout-championship-drag-racing.json](./2404-burnout-championship-drag-racing.json) |
 | Burnouts | 111640 | [111640-burnouts.json](./111640-burnouts.json) |
