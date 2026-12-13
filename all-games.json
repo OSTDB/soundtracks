@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-12T04:36:03.400Z",
-  "total_soundtracks": 4088,
+  "generated_at": "2026-12-13T00:25:54.828Z",
+  "total_soundtracks": 4089,
   "games": [
     {
       "igdb_id": 292844,
@@ -5221,6 +5221,20 @@
         {
           "album_name": "Beyond Blue Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6k4VRrvfb7U2mfzhLXkQiK",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 428585,
+      "game_name": "Beyond Dawn",
+      "game_url": "https://ostdb.net/games/beyond-dawn",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b9d13fe6d68816444b2973e4",
+      "albums": [
+        {
+          "album_name": "Beyond DAWN (Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/16aQmjmR3klKQK48oYPyki",
           "apple_music_url": "",
           "album_link_url": ""
         }
