@@ -7811,6 +7811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bets | 131094 | [131094-bets.json](./131094-bets.json) |
 | Bets on Pets | 278170 | [278170-bets-on-pets.json](./278170-bets-on-pets.json) |
 | Betsy's Hospital | 159067 | [159067-betsys-hospital.json](./159067-betsys-hospital.json) |
+| Better at Gambling | 434820 | [434820-better-at-gambling.json](./434820-better-at-gambling.json) |
 | Better Boyfriend | 130234 | [130234-better-boyfriend.json](./130234-better-boyfriend.json) |
 | Better Call Saul | 221831 | [221831-better-call-saul.json](./221831-better-call-saul.json) |
 | Better Call Saul Kart | 228261 | [228261-better-call-saul-kart.json](./228261-better-call-saul-kart.json) |
@@ -10516,6 +10517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Wolves Saga: Last Hope | 62372 | [62372-black-wolves-saga-last-hope.json](./62372-black-wolves-saga-last-hope.json) |
 | Black Wolves Saga: Weiβ und Schwarz | 132091 | [132091-black-wolves-saga-wei-und-schwarz.json](./132091-black-wolves-saga-wei-und-schwarz.json) |
 | Black Wolves Saga: Weiβ und Schwarz - for Nintendo Switch | 414563 | [414563-black-wolves-saga-wei-und-schwarz-for-nintendo-switch.json](./414563-black-wolves-saga-wei-und-schwarz-for-nintendo-switch.json) |
+| Black World... Take Her Hand | 434837 | [434837-black-world-take-her-hand.json](./434837-black-world-take-her-hand.json) |
 | Black Zen White | 344938 | [344938-black-zen-white.json](./344938-black-zen-white.json) |
 | Black Zero | 428139 | [428139-black-zero.json](./428139-black-zero.json) |
 | Black Zork | 289537 | [289537-black-zork.json](./289537-black-zork.json) |
@@ -10685,6 +10687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackshard | 332935 | [332935-blackshard.json](./332935-blackshard.json) |
 | Blackshift | 118147 | [118147-blackshift.json](./118147-blackshift.json) |
 | BlackShot | 33760 | [33760-blackshot.json](./33760-blackshot.json) |
+| Blacksite Shift | 434822 | [434822-blacksite-shift.json](./434822-blacksite-shift.json) |
 | Blacksite Theta | 272784 | [272784-blacksite-theta.json](./272784-blacksite-theta.json) |
 | BlackSite: Area 51 | 5730 | [5730-blacksite-area-51.json](./5730-blacksite-area-51.json) |
 | BlackSky | 199446 | [199446-blacksky.json](./199446-blacksky.json) |
@@ -19662,6 +19665,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bull Riding Challenge 3 | 235129 | [235129-bull-riding-challenge-3.json](./235129-bull-riding-challenge-3.json) |
 | Bull Run | 282451 | [282451-bull-run.json](./282451-bull-run.json) |
 | Bull Simulator | 427930 | [427930-bull-simulator.json](./427930-bull-simulator.json) |
+| Bull Trap | 434812 | [434812-bull-trap.json](./434812-bull-trap.json) |
 | Bull-Bia Ricky | 291456 | [291456-bull-bia-ricky.json](./291456-bull-bia-ricky.json) |
 | Bull's Eye Barbecue Sauce | 218933 | [218933-bulls-eye-barbecue-sauce.json](./218933-bulls-eye-barbecue-sauce.json) |
 | Bull's Eye Saloon | 421957 | [421957-bulls-eye-saloon.json](./421957-bulls-eye-saloon.json) |
