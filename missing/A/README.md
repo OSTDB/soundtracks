@@ -20508,6 +20508,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Autonomous Odyssey | 333330 | [333330-autonomous-odyssey.json](./333330-autonomous-odyssey.json) |
 | Autonomous Swarm: The Replication War | 389641 | [389641-autonomous-swarm-the-replication-war.json](./389641-autonomous-swarm-the-replication-war.json) |
 | Autonomous Warfare Evolution | 401072 | [401072-autonomous-warfare-evolution.json](./401072-autonomous-warfare-evolution.json) |
+| Autonomy | 434666 | [434666-autonomy.json](./434666-autonomy.json) |
 | Autonomy Lost | 221913 | [221913-autonomy-lost.json](./221913-autonomy-lost.json) |
 | Autopanic | 216684 | [216684-autopanic.json](./216684-autopanic.json) |
 | Autopanic Zero | 236786 | [236786-autopanic-zero.json](./236786-autopanic-zero.json) |
