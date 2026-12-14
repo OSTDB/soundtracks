@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-13T11:55:52.688Z",
-  "total_soundtracks": 4091,
+  "generated_at": "2026-12-14T04:05:53.937Z",
+  "total_soundtracks": 4092,
   "games": [
     {
       "igdb_id": 292844,
@@ -1267,6 +1267,20 @@
         {
           "album_name": "Age of Wonders 4: Giant Kings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ttx1rfEt3rq2K1H2GwzES",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 427793,
+      "game_name": "Age of Wonders 4: The Silver Seas",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-the-silver-seas",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27383a2e1982eee13e880abce4c",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: The Silver Seas (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26xk6AQAtE97R2ml3qWgPM",
           "apple_music_url": "",
           "album_link_url": ""
         }
