@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,095" src="https://img.shields.io/badge/soundtracks-4%2C095-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,612" src="https://img.shields.io/badge/games-3%2C612-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 366,128" src="https://img.shields.io/badge/missing-366%2C128-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 366,135" src="https://img.shields.io/badge/missing-366%2C135-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/drenched"><img src="https://i.scdn.co/image/ab67616d0000b273d4beb7bc681f3b17463804ba" width="120" height="120" alt="" /></a><br /><sub><b>Drenched</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/monster-alchemy"><img src="https://i.scdn.co/image/ab67616d0000b273bf5e60f4ab625ec2be8159cd" width="120" height="120" alt="" /></a><br /><sub><b>Monster Alchemy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/frankie-freako"><img src="https://i.scdn.co/image/ab67616d0000b27328282004ff023c6ad34adf27" width="120" height="120" alt="" /></a><br /><sub><b>Frankie Freako</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/age-of-wonders-4-the-silver-seas"><img src="https://i.scdn.co/image/ab67616d0000b27383a2e1982eee13e880abce4c" width="120" height="120" alt="" /></a><br /><sub><b>Age of Wonders 4: The Silver Seas</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/negative-space"><img src="https://i.scdn.co/image/ab67616d0000b2730e48574060032615b5c35ac9" width="120" height="120" alt="" /></a><br /><sub><b>Negative Space</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/piscis"><img src="https://i.scdn.co/image/ab67616d0000b273907989a36092759c97c3cdd1" width="120" height="120" alt="" /></a><br /><sub><b>Piscis</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/beyond-dawn"><img src="https://i.scdn.co/image/ab67616d0000b273b9d13fe6d68816444b2973e4" width="120" height="120" alt="" /></a><br /><sub><b>Beyond Dawn</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tidy-up-the-flower-shop-christmas"><img src="https://i.scdn.co/image/ab67616d0000b2730d58d336f026d5c24eb79726" width="120" height="120" alt="" /></a><br /><sub><b>Tidy Up the Flower Shop: Christmas</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hellevator"><img src="https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6" width="120" height="120" alt="" /></a><br /><sub><b>Hellevator</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gravity-switch"><img src="https://i.scdn.co/image/ab67616d0000b2731d959907cc5062d4fb36948e" width="120" height="120" alt="" /></a><br /><sub><b>Gravity Switch</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/super-slime"><img src="https://i.scdn.co/image/ab67616d0000b27387f5b3ac362153cfedec53cd" width="120" height="120" alt="" /></a><br /><sub><b>Super Slime</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gutterglow"><img src="https://i.scdn.co/image/ab67616d0000b2732b46f6a79bceb788cf9f2bd9" width="120" height="120" alt="" /></a><br /><sub><b>Gutterglow</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/astromino"><img src="https://i.scdn.co/image/ab67616d0000b27369cd3903f9612c3483e15db8" width="120" height="120" alt="" /></a><br /><sub><b>Astromino</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/palisade"><img src="https://i.scdn.co/image/ab67616d0000b273395371c51904778b184d8f06" width="120" height="120" alt="" /></a><br /><sub><b>Palisade</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/synthetic-quorum"><img src="https://i.scdn.co/image/ab67616d0000b273d866fe1741646a2e2e69ec5c" width="120" height="120" alt="" /></a><br /><sub><b>Synthetic Quorum</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (366,128 games).
+More in **[missing/](missing/README.md)** (366,135 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,095 soundtracks &middot; last updated 2026-12-14T16:15:49.235Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,095 soundtracks &middot; last updated 2026-12-14T18:41:08.148Z</sub>
