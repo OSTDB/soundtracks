@@ -750,6 +750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halfquake Amen | 272152 | [272152-halfquake-amen.json](./272152-halfquake-amen.json) |
 | Halfquake Sunrise | 272153 | [272153-halfquake-sunrise.json](./272153-halfquake-sunrise.json) |
 | Halfquake Trilogy | 127942 | [127942-halfquake-trilogy.json](./127942-halfquake-trilogy.json) |
+| Halfsies | 434276 | [434276-halfsies.json](./434276-halfsies.json) |
 | Halft | 182792 | [182792-halft.json](./182792-halft.json) |
 | Halftime Adventures | 373218 | [373218-halftime-adventures.json](./373218-halftime-adventures.json) |
 | Halftime Builders | 247416 | [247416-halftime-builders.json](./247416-halftime-builders.json) |
