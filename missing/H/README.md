@@ -2178,7 +2178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Minus Forever Standalone DLC | 249182 | [249182-hard-minus-forever-standalone-dlc.json](./249182-hard-minus-forever-standalone-dlc.json) |
 | Hard Night VR | 153370 | [153370-hard-night-vr.json](./153370-hard-night-vr.json) |
 | Hard Nova | 73600 | [73600-hard-nova.json](./73600-hard-nova.json) |
-| Hard Nut | 427450 | [427450-hard-nut.json](./427450-hard-nut.json) |
 | Hard Nut to Crack | 314148 | [314148-hard-nut-to-crack.json](./314148-hard-nut-to-crack.json) |
 | Hard Office | 130628 | [130628-hard-office.json](./130628-hard-office.json) |
 | Hard Parking | 309784 | [309784-hard-parking.json](./309784-hard-parking.json) |
@@ -12742,7 +12741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House Flipper: Pop Art Furniture Pack | 295125 | [295125-house-flipper-pop-art-furniture-pack.json](./295125-house-flipper-pop-art-furniture-pack.json) |
 | House Ghost | 373842 | [373842-house-ghost.json](./373842-house-ghost.json) |
 | House Haunting | 208223 | [208223-house-haunting.json](./208223-house-haunting.json) |
-| House Heroes | 427458 | [427458-house-heroes.json](./427458-house-heroes.json) |
 | House Hopper | 250281 | [250281-house-hopper.json](./250281-house-hopper.json) |
 | House Hunted | 217759 | [217759-house-hunted.json](./217759-house-hunted.json) |
 | House in the village by the river v2.0 | 173813 | [173813-house-in-the-village-by-the-river-v2-0.json](./173813-house-in-the-village-by-the-river-v2-0.json) |
@@ -13302,7 +13300,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Huáng Yì Qúnxiá Zhuàn M | 157281 | [157281-huang-yi-qunxia-zhuan-m.json](./157281-huang-yi-qunxia-zhuan-m.json) |
 | Huang Zhu Qian Kun | 308872 | [308872-huang-zhu-qian-kun.json](./308872-huang-zhu-qian-kun.json) |
 | Huāngdǎo Qiúshēng | 123555 | [123555-huangdao-qiusheng.json](./123555-huangdao-qiusheng.json) |
-| Huangmei C | 427334 | [427334-huangmei-c.json](./427334-huangmei-c.json) |
 | Huāngyě Rìjì: Gūdǎo | 283413 | [283413-huangye-riji-gudao.json](./283413-huangye-riji-gudao.json) |
 | Huànrèn Lù | 158155 | [158155-huanren-lu.json](./158155-huanren-lu.json) |
 | Huànshì Qíngyuán | 102971 | [102971-huanshi-qingyuan.json](./102971-huanshi-qingyuan.json) |
