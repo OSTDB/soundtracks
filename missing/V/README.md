@@ -3014,7 +3014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Chess 3 | 206059 | [206059-virtual-chess-3.json](./206059-virtual-chess-3.json) |
 | Virtual Chess 64 | 3334 | [3334-virtual-chess-64.json](./3334-virtual-chess-64.json) |
 | Virtual Circuit Board | 197500 | [197500-virtual-circuit-board.json](./197500-virtual-circuit-board.json) |
-| Virtual City | 427429 | [427429-virtual-city.json](./427429-virtual-city.json) |
 | Virtual City Playground | 88634 | [88634-virtual-city-playground.json](./88634-virtual-city-playground.json) |
 | Virtual Corporation | 94354 | [94354-virtual-corporation.json](./94354-virtual-corporation.json) |
 | Virtual Cottage | 144577 | [144577-virtual-cottage.json](./144577-virtual-cottage.json) |
