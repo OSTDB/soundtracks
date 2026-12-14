@@ -4060,6 +4060,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation: Desert Storm | 8712 | [8712-operation-desert-storm.json](./8712-operation-desert-storm.json) |
 | Operation: Eronta | 236210 | [236210-operation-eronta.json](./236210-operation-eronta.json) |
 | Operation: Escape | 367768 | [367768-operation-escape.json](./367768-operation-escape.json) |
+| Operation: Forge | 434970 | [434970-operation-forge.json](./434970-operation-forge.json) |
 | Operation: Forge the Deep | 216610 | [216610-operation-forge-the-deep.json](./216610-operation-forge-the-deep.json) |
 | Operation: Get Bike Back | 270705 | [270705-operation-get-bike-back.json](./270705-operation-get-bike-back.json) |
 | Operation: Global Shield | 286702 | [286702-operation-global-shield.json](./286702-operation-global-shield.json) |
@@ -6387,6 +6388,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overheat: Kitchen Chaos | 324134 | [324134-overheat-kitchen-chaos.json](./324134-overheat-kitchen-chaos.json) |
 | Overhills | 279108 | [279108-overhills.json](./279108-overhills.json) |
 | Overhit | 119204 | [119204-overhit.json](./119204-overhit.json) |
+| Overhost: Possess & Conquer | 434729 | [434729-overhost-possess-and-conquer.json](./434729-overhost-possess-and-conquer.json) |
 | Overhours | 253599 | [253599-overhours.json](./253599-overhours.json) |
 | OverInfected | 414898 | [414898-overinfected.json](./414898-overinfected.json) |
 | OverKart 64 | 268691 | [268691-overkart-64.json](./268691-overkart-64.json) |
