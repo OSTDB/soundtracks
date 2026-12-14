@@ -261,7 +261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vai Juliette! | 248758 | [248758-vai-juliette.json](./248758-vai-juliette.json) |
 | Vail | 142985 | [142985-vail.json](./142985-vail.json) |
 | Vail: Enigmia Pack | 290780 | [290780-vail-enigmia-pack.json](./290780-vail-enigmia-pack.json) |
-| Vail: ROVR-07 Character and Weapon Skin Bundle | 427928 | [427928-vail-rovr-07-character-and-weapon-skin-bundle.json](./427928-vail-rovr-07-character-and-weapon-skin-bundle.json) |
 | Vain Ascendance | 210436 | [210436-vain-ascendance.json](./210436-vain-ascendance.json) |
 | Vain Dream | 238483 | [238483-vain-dream.json](./238483-vain-dream.json) |
 | Vain Dream II | 238484 | [238484-vain-dream-ii.json](./238484-vain-dream-ii.json) |
@@ -2130,6 +2129,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vicera | 275941 | [275941-vicera.json](./275941-vicera.json) |
 | Vicera | 321521 | [321521-vicera.json](./321521-vicera.json) |
 | Viceria | 346457 | [346457-viceria.json](./346457-viceria.json) |
+| ViceWar's | 434962 | [434962-vicewars.json](./434962-vicewars.json) |
 | Vicewave | 141839 | [141839-vicewave.json](./141839-vicewave.json) |
 | Vicewave 1984 | 149344 | [149344-vicewave-1984.json](./149344-vicewave-1984.json) |
 | Vicious Attack Llama Apocalypse | 44289 | [44289-vicious-attack-llama-apocalypse.json](./44289-vicious-attack-llama-apocalypse.json) |
@@ -2696,7 +2696,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vindictus XE | 23525 | [23525-vindictus-xe.json](./23525-vindictus-xe.json) |
 | Vindictus: Defying Fate | 289155 | [289155-vindictus-defying-fate.json](./289155-vindictus-defying-fate.json) |
 | Vindilis | 373088 | [373088-vindilis.json](./373088-vindilis.json) |
-| Vindobona | 427858 | [427858-vindobona.json](./427858-vindobona.json) |
 | Vine | 128625 | [128625-vine.json](./128625-vine.json) |
 | Vine | 195298 | [195298-vine.json](./195298-vine.json) |
 | Vine Mapping Contest 2016 | 262280 | [262280-vine-mapping-contest-2016.json](./262280-vine-mapping-contest-2016.json) |
@@ -3393,7 +3392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Visual echoes | 183941 | [183941-visual-echoes.json](./183941-visual-echoes.json) |
 | Visual novel for the kids: Lumi And Baby - Hamster And Baby Dragon | 274917 | [274917-visual-novel-for-the-kids-lumi-and-baby-hamster-and-baby-dragon.json](./274917-visual-novel-for-the-kids-lumi-and-baby-hamster-and-baby-dragon.json) |
 | Visual Novel Sisters | 167169 | [167169-visual-novel-sisters.json](./167169-visual-novel-sisters.json) |
-| Visual Novel: Before the Dawn | 427771 | [427771-visual-novel-before-the-dawn.json](./427771-visual-novel-before-the-dawn.json) |
 | Visual Novel: Call of Toilet | 397247 | [397247-visual-novel-call-of-toilet.json](./397247-visual-novel-call-of-toilet.json) |
 | Visual Pinball | 99113 | [99113-visual-pinball.json](./99113-visual-pinball.json) |
 | Visual Pinball VR | 278793 | [278793-visual-pinball-vr.json](./278793-visual-pinball-vr.json) |
@@ -3465,7 +3463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vitris | 306015 | [306015-vitris.json](./306015-vitris.json) |
 | Vitrum | 36362 | [36362-vitrum.json](./36362-vitrum.json) |
 | Vitsie Visits Dinosaurs | 46706 | [46706-vitsie-visits-dinosaurs.json](./46706-vitsie-visits-dinosaurs.json) |
-| Vitta Lucis | 427756 | [427756-vitta-lucis.json](./427756-vitta-lucis.json) |
 | VitvitDriver 3D | 390040 | [390040-vitvitdriver-3d.json](./390040-vitvitdriver-3d.json) |
 | Viv and Bob | 134947 | [134947-viv-and-bob.json](./134947-viv-and-bob.json) |
 | Viva Games Collection | 173173 | [173173-viva-games-collection.json](./173173-viva-games-collection.json) |
@@ -3526,7 +3523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vividerie | 189068 | [189068-vividerie.json](./189068-vividerie.json) |
 | ViviDex | 182983 | [182983-vividex.json](./182983-vividex.json) |
 | Vividlope | 224808 | [224808-vividlope.json](./224808-vividlope.json) |
-| Vividly Blank | 427847 | [427847-vividly-blank.json](./427847-vividly-blank.json) |
 | Vividred Operation: Hyper Intimate Power | 63500 | [63500-vividred-operation-hyper-intimate-power.json](./63500-vividred-operation-hyper-intimate-power.json) |
 | ViviEon | 120830 | [120830-vivieon.json](./120830-vivieon.json) |
 | Viviparous Dumpling | 354449 | [354449-viviparous-dumpling.json](./354449-viviparous-dumpling.json) |
@@ -4398,7 +4394,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Drivers | 68512 | [68512-vr-drivers.json](./68512-vr-drivers.json) |
 | VR Drum Studio | 54534 | [54534-vr-drum-studio.json](./54534-vr-drum-studio.json) |
 | VR Drums Ultimate Streamer | 371218 | [371218-vr-drums-ultimate-streamer.json](./371218-vr-drums-ultimate-streamer.json) |
-| VR Drums Ultimate Streamer: [Tom] Rotomic Tom Pack | 427917 | [427917-vr-drums-ultimate-streamer-tom-rotomic-tom-pack.json](./427917-vr-drums-ultimate-streamer-tom-rotomic-tom-pack.json) |
 | VR Dungeon | 30599 | [30599-vr-dungeon.json](./30599-vr-dungeon.json) |
 | VR Dungeon Knight | 30170 | [30170-vr-dungeon-knight.json](./30170-vr-dungeon-knight.json) |
 | VR Dunhuang | 81002 | [81002-vr-dunhuang.json](./81002-vr-dunhuang.json) |
