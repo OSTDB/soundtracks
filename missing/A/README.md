@@ -2202,7 +2202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abandoned Passage | 377425 | [377425-abandoned-passage.json](./377425-abandoned-passage.json) |
 | Abandoned Places 2 | 11849 | [11849-abandoned-places-2.json](./11849-abandoned-places-2.json) |
 | Abandoned Places: A Time for Heroes | 2415 | [2415-abandoned-places-a-time-for-heroes.json](./2415-abandoned-places-a-time-for-heroes.json) |
-| Abandoned Pub | 427398 | [427398-abandoned-pub.json](./427398-abandoned-pub.json) |
 | Abandoned Realms | 229108 | [229108-abandoned-realms.json](./229108-abandoned-realms.json) |
 | Abandoned Snowy Castle | 118470 | [118470-abandoned-snowy-castle.json](./118470-abandoned-snowy-castle.json) |
 | Abandoned Souls | 249029 | [249029-abandoned-souls.json](./249029-abandoned-souls.json) |
@@ -8236,7 +8235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Olympics | 73317 | [73317-alien-olympics.json](./73317-alien-olympics.json) |
 | Alien on the Radar | 235609 | [235609-alien-on-the-radar.json](./235609-alien-on-the-radar.json) |
 | Alien on the Run | 61537 | [61537-alien-on-the-run.json](./61537-alien-on-the-run.json) |
-| Alien or Duck! | 427354 | [427354-alien-or-duck.json](./427354-alien-or-duck.json) |
 | Alien Outbreak | 57602 | [57602-alien-outbreak.json](./57602-alien-outbreak.json) |
 | Alien Outbreak 2: Invasion | 73135 | [73135-alien-outbreak-2-invasion.json](./73135-alien-outbreak-2-invasion.json) |
 | Alien Outpost | 320084 | [320084-alien-outpost.json](./320084-alien-outpost.json) |
@@ -14090,7 +14088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquanox: Deep Descent - Collector's Edition | 140667 | [140667-aquanox-deep-descent-collectors-edition.json](./140667-aquanox-deep-descent-collectors-edition.json) |
 | AquaNox: The Angels Tears | 1999 | [1999-aquanox-the-angels-tears.json](./1999-aquanox-the-angels-tears.json) |
 | Aquantor | 413245 | [413245-aquantor.json](./413245-aquantor.json) |
-| Aquapact | 427320 | [427320-aquapact.json](./427320-aquapact.json) |
 | Aquapark io: Animals DLC | 263524 | [263524-aquapark-io-animals-dlc.json](./263524-aquapark-io-animals-dlc.json) |
 | Aquapark io: Complete Edition | 270300 | [270300-aquapark-io-complete-edition.json](./270300-aquapark-io-complete-edition.json) |
 | Aquapark io: Cool Edition | 404544 | [404544-aquapark-io-cool-edition.json](./404544-aquapark-io-cool-edition.json) |
@@ -15226,7 +15223,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Soul + | 38712 | [38712-arcane-soul.json](./38712-arcane-soul.json) |
 | Arcane Straight: Summoned Soul | 101406 | [101406-arcane-straight-summoned-soul.json](./101406-arcane-straight-summoned-soul.json) |
 | Arcane Summoner | 383298 | [383298-arcane-summoner.json](./383298-arcane-summoner.json) |
-| Arcane Survivor | 427360 | [427360-arcane-survivor.json](./427360-arcane-survivor.json) |
 | Arcane Survivors | 250825 | [250825-arcane-survivors.json](./250825-arcane-survivors.json) |
 | Arcane TD | 307297 | [307297-arcane-td.json](./307297-arcane-td.json) |
 | Arcane Tower | 175238 | [175238-arcane-tower.json](./175238-arcane-tower.json) |
@@ -17488,7 +17484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashen Seed | 385547 | [385547-ashen-seed.json](./385547-ashen-seed.json) |
 | Ashen Sky | 299596 | [299596-ashen-sky.json](./299596-ashen-sky.json) |
 | Ashen Swarm | 422715 | [422715-ashen-swarm.json](./422715-ashen-swarm.json) |
-| Ashen Testament | 427408 | [427408-ashen-testament.json](./427408-ashen-testament.json) |
 | Ashen Throne | 399765 | [399765-ashen-throne.json](./399765-ashen-throne.json) |
 | Ashen Vow | 373852 | [373852-ashen-vow.json](./373852-ashen-vow.json) |
 | Ashen Wilds | 360251 | [360251-ashen-wilds.json](./360251-ashen-wilds.json) |
@@ -19778,7 +19773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atta: Spot the Oddities in the Strange Hotel | 288666 | [288666-atta-spot-the-oddities-in-the-strange-hotel.json](./288666-atta-spot-the-oddities-in-the-strange-hotel.json) |
 | Attached | 118121 | [118121-attached.json](./118121-attached.json) |
 | Attachment Not Found | 256787 | [256787-attachment-not-found.json](./256787-attachment-not-found.json) |
-| Attachmentdoll | 427380 | [427380-attachmentdoll.json](./427380-attachmentdoll.json) |
 | Attack | 110877 | [110877-attack.json](./110877-attack.json) |
 | Attack | 18607 | [18607-attack.json](./18607-attack.json) |
 | Attack Animal Gakuen | 48601 | [48601-attack-animal-gakuen.json](./48601-attack-animal-gakuen.json) |
