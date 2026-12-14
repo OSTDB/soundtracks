@@ -4276,6 +4276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Nation | 2134 | [2134-dead-nation.json](./2134-dead-nation.json) |
 | Dead Nation: Apocalypse Edition | 20063 | [20063-dead-nation-apocalypse-edition.json](./20063-dead-nation-apocalypse-edition.json) |
 | Dead Nation: Road to Devastation | 20336 | [20336-dead-nation-road-to-devastation.json](./20336-dead-nation-road-to-devastation.json) |
+| Dead Neon | 435412 | [435412-dead-neon.json](./435412-dead-neon.json) |
 | Dead Night | 148764 | [148764-dead-night.json](./148764-dead-night.json) |
 | Dead Night Highway | 405727 | [405727-dead-night-highway.json](./405727-dead-night-highway.json) |
 | Dead Ninja Mortal Shadow | 280729 | [280729-dead-ninja-mortal-shadow.json](./280729-dead-ninja-mortal-shadow.json) |
@@ -18161,6 +18162,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreadhunter | 221117 | [221117-dreadhunter.json](./221117-dreadhunter.json) |
 | Dreadline | 65144 | [65144-dreadline.json](./65144-dreadline.json) |
 | Dreadline: Net Quota | 345686 | [345686-dreadline-net-quota.json](./345686-dreadline-net-quota.json) |
+| Dreadline: Net Quota - Supporter Pack | 435385 | [435385-dreadline-net-quota-supporter-pack.json](./435385-dreadline-net-quota-supporter-pack.json) |
 | Dreadlines | 415713 | [415713-dreadlines.json](./415713-dreadlines.json) |
 | Dreadmark | 420295 | [420295-dreadmark.json](./420295-dreadmark.json) |
 | Dreadmiles | 425500 | [425500-dreadmiles.json](./425500-dreadmiles.json) |
