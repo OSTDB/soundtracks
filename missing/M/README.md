@@ -5594,6 +5594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marzipan Beef Reverser | 194697 | [194697-marzipan-beef-reverser.json](./194697-marzipan-beef-reverser.json) |
 | Marzu | 389584 | [389584-marzu.json](./389584-marzu.json) |
 | Masackra | 389692 | [389692-masackra.json](./389692-masackra.json) |
+| Masada | 434881 | [434881-masada.json](./434881-masada.json) |
 | Masagoro | 153826 | [153826-masagoro.json](./153826-masagoro.json) |
 | Masakari Densetsu: Kintarou Action-hen | 163119 | [163119-masakari-densetsu-kintarou-action-hen.json](./163119-masakari-densetsu-kintarou-action-hen.json) |
 | Masakre | 427673 | [427673-masakre.json](./427673-masakre.json) |
@@ -23504,6 +23505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Friend Pedro: Ripe for Revenge | 159285 | [159285-my-friend-pedro-ripe-for-revenge.json](./159285-my-friend-pedro-ripe-for-revenge.json) |
 | My Friend Peppa Pig: Complete Edition | 214721 | [214721-my-friend-peppa-pig-complete-edition.json](./214721-my-friend-peppa-pig-complete-edition.json) |
 | My Friend Peppa Pig: Pirate Adventures | 195617 | [195617-my-friend-peppa-pig-pirate-adventures.json](./195617-my-friend-peppa-pig-pirate-adventures.json) |
+| My Friend Snowy | 434948 | [434948-my-friend-snowy.json](./434948-my-friend-snowy.json) |
 | My Friend Spooner | 22137 | [22137-my-friend-spooner.json](./22137-my-friend-spooner.json) |
 | My Friend the Spider | 281606 | [281606-my-friend-the-spider.json](./281606-my-friend-the-spider.json) |
 | My Friend Toby | 310266 | [310266-my-friend-toby.json](./310266-my-friend-toby.json) |
@@ -23795,6 +23797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Last Memories About You | 158133 | [158133-my-last-memories-about-you.json](./158133-my-last-memories-about-you.json) |
 | My Last Night Here | 211561 | [211561-my-last-night-here.json](./211561-my-last-night-here.json) |
 | My Last Stand: Survivors | 389549 | [389549-my-last-stand-survivors.json](./389549-my-last-stand-survivors.json) |
+| My Last War | 434929 | [434929-my-last-war.json](./434929-my-last-war.json) |
 | My Legend of Immortal Cultivation | 265317 | [265317-my-legend-of-immortal-cultivation.json](./265317-my-legend-of-immortal-cultivation.json) |
 | My Lego Network | 321552 | [321552-my-lego-network.json](./321552-my-lego-network.json) |
 | My Legs Got Tubed | 177140 | [177140-my-legs-got-tubed.json](./177140-my-legs-got-tubed.json) |
