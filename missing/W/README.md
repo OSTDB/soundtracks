@@ -1888,6 +1888,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wario Destroys A Glass of Milk | 307407 | [307407-wario-destroys-a-glass-of-milk.json](./307407-wario-destroys-a-glass-of-milk.json) |
 | Wario Eats Everything | 318028 | [318028-wario-eats-everything.json](./318028-wario-eats-everything.json) |
 | Wario in Generic RPG: Chapter 2 | 265888 | [265888-wario-in-generic-rpg-chapter-2.json](./265888-wario-in-generic-rpg-chapter-2.json) |
+| Wario Land 2: Remix | 434739 | [434739-wario-land-2-remix.json](./434739-wario-land-2-remix.json) |
 | Wario Land 3 | 1698 | [1698-wario-land-3.json](./1698-wario-land-3.json) |
 | Wario Land 3: The Master Quest | 308722 | [308722-wario-land-3-the-master-quest.json](./308722-wario-land-3-the-master-quest.json) |
 | Wario Land 4 | 1699 | [1699-wario-land-4.json](./1699-wario-land-4.json) |
@@ -4275,6 +4276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Do You Do When You Ask Four People Out and They All Say Yes? | 179830 | [179830-what-do-you-do-when-you-ask-four-people-out-and-they-all-say-yes.json](./179830-what-do-you-do-when-you-ask-four-people-out-and-they-all-say-yes.json) |
 | What Do You Know? | 234723 | [234723-what-do-you-know.json](./234723-what-do-you-know.json) |
 | What Do You Meme? The Video Game | 424308 | [424308-what-do-you-meme-the-video-game.json](./424308-what-do-you-meme-the-video-game.json) |
+| What Do You See, Nell? | 434811 | [434811-what-do-you-see-nell.json](./434811-what-do-you-see-nell.json) |
 | What Floor? | 433943 | [433943-what-floor.json](./433943-what-floor.json) |
 | What Friends Are For | 251375 | [251375-what-friends-are-for.json](./251375-what-friends-are-for.json) |
 | What Fuwa Bansaku Found | 145729 | [145729-what-fuwa-bansaku-found.json](./145729-what-fuwa-bansaku-found.json) |
