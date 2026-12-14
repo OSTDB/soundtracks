@@ -7283,6 +7283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Coast Gambits: Boca Raton & Palm Beach | 414353 | [414353-gold-coast-gambits-boca-raton-and-palm-beach.json](./414353-gold-coast-gambits-boca-raton-and-palm-beach.json) |
 | Gold Crusader | 30517 | [30517-gold-crusader.json](./30517-gold-crusader.json) |
 | Gold Defence | 363585 | [363585-gold-defence.json](./363585-gold-defence.json) |
+| Gold Defenders | 434251 | [434251-gold-defenders.json](./434251-gold-defenders.json) |
 | Gold Digger | 13723 | [13723-gold-digger.json](./13723-gold-digger.json) |
 | Gold Digger | 147994 | [147994-gold-digger.json](./147994-gold-digger.json) |
 | Gold Digger FRVR | 126088 | [126088-gold-digger-frvr.json](./126088-gold-digger-frvr.json) |
@@ -12727,6 +12728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunparade Orchestra: Shiro no Shou | 64886 | [64886-gunparade-orchestra-shiro-no-shou.json](./64886-gunparade-orchestra-shiro-no-shou.json) |
 | Gunpey | 127045 | [127045-gunpey.json](./127045-gunpey.json) |
 | Gunpey | 1350 | [1350-gunpey.json](./1350-gunpey.json) |
+| Gunpey | 434267 | [434267-gunpey.json](./434267-gunpey.json) |
 | Gunpey EX | 37442 | [37442-gunpey-ex.json](./37442-gunpey-ex.json) |
 | Gunpig: Firepower For Hire | 134888 | [134888-gunpig-firepower-for-hire.json](./134888-gunpig-firepower-for-hire.json) |
 | Gunple: Gunman's Proof | 42590 | [42590-gunple-gunmans-proof.json](./42590-gunple-gunmans-proof.json) |
