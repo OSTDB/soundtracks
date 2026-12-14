@@ -592,6 +592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wallace and Gromit: Find the Numbers | 334914 | [334914-wallace-and-gromit-find-the-numbers.json](./334914-wallace-and-gromit-find-the-numbers.json) |
 | Wallachia: Reign of Dracula | 100524 | [100524-wallachia-reign-of-dracula.json](./100524-wallachia-reign-of-dracula.json) |
 | Wallbound | 298087 | [298087-wallbound.json](./298087-wallbound.json) |
+| Walled City of Living Will | 435252 | [435252-walled-city-of-living-will.json](./435252-walled-city-of-living-will.json) |
 | Walled City Sunset | 326601 | [326601-walled-city-sunset.json](./326601-walled-city-sunset.json) |
 | Walled Haven | 382195 | [382195-walled-haven.json](./382195-walled-haven.json) |
 | Wallenda | 111627 | [111627-wallenda.json](./111627-wallenda.json) |
