@@ -7556,7 +7556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Withers | 166570 | [166570-withers.json](./166570-withers.json) |
 | Witherspring Wilds | 391858 | [391858-witherspring-wilds.json](./391858-witherspring-wilds.json) |
 | Withersworn | 237092 | [237092-withersworn.json](./237092-withersworn.json) |
-| Withheld | 427471 | [427471-withheld.json](./427471-withheld.json) |
 | Within | 126195 | [126195-within.json](./126195-within.json) |
 | Within | 194086 | [194086-within.json](./194086-within.json) |
 | Within | 240050 | [240050-within.json](./240050-within.json) |
