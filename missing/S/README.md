@@ -627,7 +627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sago Mini Trips+ | 355989 | [355989-sago-mini-trips.json](./355989-sago-mini-trips.json) |
 | Sagrada | 132490 | [132490-sagrada.json](./132490-sagrada.json) |
 | Sagres | 213121 | [213121-sagres.json](./213121-sagres.json) |
-| Sagventyr | 427941 | [427941-sagventyr.json](./427941-sagventyr.json) |
 | Sahara Storms WWIII | 239713 | [239713-sahara-storms-wwiii.json](./239713-sahara-storms-wwiii.json) |
 | Sahara's Underworld | 367744 | [367744-saharas-underworld.json](./367744-saharas-underworld.json) |
 | Sahir: Shiv of Memories | 372737 | [372737-sahir-shiv-of-memories.json](./372737-sahir-shiv-of-memories.json) |
