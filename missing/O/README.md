@@ -1129,7 +1129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office Survival Simulator | 338415 | [338415-office-survival-simulator.json](./338415-office-survival-simulator.json) |
 | Office Waifu | 248664 | [248664-office-waifu.json](./248664-office-waifu.json) |
 | Office Wars | 354819 | [354819-office-wars.json](./354819-office-wars.json) |
-| Office Wars: Escape from 9 to 5 | 427942 | [427942-office-wars-escape-from-9-to-5.json](./427942-office-wars-escape-from-9-to-5.json) |
 | Office Zombie | 316740 | [316740-office-zombie.json](./316740-office-zombie.json) |
 | Office4649 | 424242 | [424242-office4649.json](./424242-office4649.json) |
 | Office7 | 292460 | [292460-office7.json](./292460-office7.json) |
