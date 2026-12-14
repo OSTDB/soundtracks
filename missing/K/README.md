@@ -3427,7 +3427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King | 202472 | [202472-king.json](./202472-king.json) |
 | King 'n Knight | 153944 | [153944-king-n-knight.json](./153944-king-n-knight.json) |
 | King & Balloon | 21689 | [21689-king-and-balloon.json](./21689-king-and-balloon.json) |
-| King 4 a Day | 427309 | [427309-king-4-a-day.json](./427309-king-4-a-day.json) |
 | King and Assassins | 175230 | [175230-king-and-assassins.json](./175230-king-and-assassins.json) |
 | King and Assassins: The Board Game | 106907 | [106907-king-and-assassins-the-board-game.json](./106907-king-and-assassins-the-board-game.json) |
 | King and Country | 151148 | [151148-king-and-country.json](./151148-king-and-country.json) |
@@ -7139,9 +7138,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kurohi | 397677 | [397677-kurohi.json](./397677-kurohi.json) |
 | Kurohige no Golf Shiyouyo | 49671 | [49671-kurohige-no-golf-shiyouyo.json](./49671-kurohige-no-golf-shiyouyo.json) |
 | Kurohige no Kurutto Jintori | 49670 | [49670-kurohige-no-kurutto-jintori.json](./49670-kurohige-no-kurutto-jintori.json) |
-| Kurohyou 2 Localisation Project | 427428 | [427428-kurohyou-2-localisation-project.json](./427428-kurohyou-2-localisation-project.json) |
 | Kurohyou 2: Ryuu ga Gotoku Ashura-hen | 121831 | [121831-kurohyou-2-ryuu-ga-gotoku-ashura-hen.json](./121831-kurohyou-2-ryuu-ga-gotoku-ashura-hen.json) |
-| Kurohyou Localisation Project | 427427 | [427427-kurohyou-localisation-project.json](./427427-kurohyou-localisation-project.json) |
 | Kurohyou: Ryuu ga Gotoku Shinshou | 66611 | [66611-kurohyou-ryuu-ga-gotoku-shinshou.json](./66611-kurohyou-ryuu-ga-gotoku-shinshou.json) |
 | Kuroi Hitomi no Noir: Cielgris Fantasm | 213910 | [213910-kuroi-hitomi-no-noir-cielgris-fantasm.json](./213910-kuroi-hitomi-no-noir-cielgris-fantasm.json) |
 | Kuroi Mishin: Sekaikei Girl | 307069 | [307069-kuroi-mishin-sekaikei-girl.json](./307069-kuroi-mishin-sekaikei-girl.json) |
