@@ -93,7 +93,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nacho Trave vs. Joako Tronico | 323357 | [323357-nacho-trave-vs-joako-tronico.json](./323357-nacho-trave-vs-joako-tronico.json) |
 | NachoCado | 246084 | [246084-nachocado.json](./246084-nachocado.json) |
 | Nacht-sama is quitting being the demon king! | 262788 | [262788-nacht-sama-is-quitting-being-the-demon-king.json](./262788-nacht-sama-is-quitting-being-the-demon-king.json) |
-| Nachtfrost | 427558 | [427558-nachtfrost.json](./427558-nachtfrost.json) |
 | Nachtigal | 57177 | [57177-nachtigal.json](./57177-nachtigal.json) |
 | Nachtmahr | 356909 | [356909-nachtmahr.json](./356909-nachtmahr.json) |
 | Nachtmission | 94966 | [94966-nachtmission.json](./94966-nachtmission.json) |
@@ -4098,7 +4097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Next Turn for D&D 5E | 89769 | [89769-next-turn-for-d-and-d-5e.json](./89769-next-turn-for-d-and-d-5e.json) |
 | Next Up Hero | 45026 | [45026-next-up-hero.json](./45026-next-up-hero.json) |
 | Next Week at Freddy's | 338987 | [338987-next-week-at-freddys.json](./338987-next-week-at-freddys.json) |
-| Next, Million Worlds | 427486 | [427486-next-million-worlds.json](./427486-next-million-worlds.json) |
 | Next: Merger with Power of 2 | 252562 | [252562-next-merger-with-power-of-2.json](./252562-next-merger-with-power-of-2.json) |
 | Next: The Portopia Serial Murder Case | 417188 | [417188-next-the-portopia-serial-murder-case.json](./417188-next-the-portopia-serial-murder-case.json) |
 | Nextbots In Backrooms: Obunga | 221228 | [221228-nextbots-in-backrooms-obunga.json](./221228-nextbots-in-backrooms-obunga.json) |
@@ -4296,7 +4294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NGU Industries | 143451 | [143451-ngu-industries.json](./143451-ngu-industries.json) |
 | Nguoi La Part 1 | 181824 | [181824-nguoi-la-part-1.json](./181824-nguoi-la-part-1.json) |
 | NH Bid at MSCYPAA: The Game | 391940 | [391940-nh-bid-at-mscypaa-the-game.json](./391940-nh-bid-at-mscypaa-the-game.json) |
-| NHB Escape | 427664 | [427664-nhb-escape.json](./427664-nhb-escape.json) |
 | Nhero2 | 225723 | [225723-nhero2.json](./225723-nhero2.json) |
 | NHK Academy: Space School - Math 4th Grade Part 1 | 122110 | [122110-nhk-academy-space-school-math-4th-grade-part-1.json](./122110-nhk-academy-space-school-math-4th-grade-part-1.json) |
 | NHK Academy: Space School - Math 4th Grade Part 2 | 122111 | [122111-nhk-academy-space-school-math-4th-grade-part-2.json](./122111-nhk-academy-space-school-math-4th-grade-part-2.json) |
@@ -4966,7 +4963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Shift | 376829 | [376829-night-shift.json](./376829-night-shift.json) |
 | Night Shift | 80254 | [80254-night-shift.json](./80254-night-shift.json) |
 | Night Shift at Fazclaire's Nightclub | 289164 | [289164-night-shift-at-fazclaires-nightclub.json](./289164-night-shift-at-fazclaires-nightclub.json) |
-| Night Shift at Nate's | 427479 | [427479-night-shift-at-nates.json](./427479-night-shift-at-nates.json) |
 | Night Shift at the Gym | 373358 | [373358-night-shift-at-the-gym.json](./373358-night-shift-at-the-gym.json) |
 | Night Shift at the Museum | 348671 | [348671-night-shift-at-the-museum.json](./348671-night-shift-at-the-museum.json) |
 | Night Shift Customer | 372599 | [372599-night-shift-customer.json](./372599-night-shift-customer.json) |
@@ -7789,7 +7785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northgard: Svardilfari, Clan of the Horse | 154199 | [154199-northgard-svardilfari-clan-of-the-horse.json](./154199-northgard-svardilfari-clan-of-the-horse.json) |
 | Northgard: The Viking Age Edition | 145535 | [145535-northgard-the-viking-age-edition.json](./145535-northgard-the-viking-age-edition.json) |
 | Northgard: Vordr, Clan of the Owl | 276976 | [276976-northgard-vordr-clan-of-the-owl.json](./276976-northgard-vordr-clan-of-the-owl.json) |
-| Northgate Dispatch | 427635 | [427635-northgate-dispatch.json](./427635-northgate-dispatch.json) |
 | NorthHold | 395269 | [395269-northhold.json](./395269-northhold.json) |
 | Northland Heroes: The Missing Druid | 199705 | [199705-northland-heroes-the-missing-druid.json](./199705-northland-heroes-the-missing-druid.json) |
 | Northrealm Tribes | 281849 | [281849-northrealm-tribes.json](./281849-northrealm-tribes.json) |
