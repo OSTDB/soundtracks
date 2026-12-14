@@ -297,7 +297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 007 Legends: Eve | 28725 | [28725-007-legends-eve.json](./28725-007-legends-eve.json) |
 | 007 Legends: Patrice | 28726 | [28726-007-legends-patrice.json](./28726-007-legends-patrice.json) |
 | 007 Legends: Skyfall | 110398 | [110398-007-legends-skyfall.json](./110398-007-legends-skyfall.json) |
-| 007: Agent Under Fire - XBE Recomp | 427384 | [427384-007-agent-under-fire-xbe-recomp.json](./427384-007-agent-under-fire-xbe-recomp.json) |
 | 007: Everything or Nothing - XBE Recomp | 426038 | [426038-007-everything-or-nothing-xbe-recomp.json](./426038-007-everything-or-nothing-xbe-recomp.json) |
 | 007: From Russia with Love - XBE Recomp | 425581 | [425581-007-from-russia-with-love-xbe-recomp.json](./425581-007-from-russia-with-love-xbe-recomp.json) |
 | 007: Licence to Spell Doom | 312971 | [312971-007-licence-to-spell-doom.json](./312971-007-licence-to-spell-doom.json) |
@@ -3756,7 +3755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 70 Seconds! Adventure | 121777 | [121777-70-seconds-adventure.json](./121777-70-seconds-adventure.json) |
 | 70's Robot Anime Geppy-X | 79588 | [79588-70s-robot-anime-geppy-x.json](./79588-70s-robot-anime-geppy-x.json) |
 | 700,000 Games | 79223 | [79223-700-000-games.json](./79223-700-000-games.json) |
-| 700MB | 427460 | [427460-700mb.json](./427460-700mb.json) |
 | 70s-style Robot Anime Geppy-X | 392917 | [392917-70s-style-robot-anime-geppy-x.json](./392917-70s-style-robot-anime-geppy-x.json) |
 | 72 Seconds | 424841 | [424841-72-seconds.json](./424841-72-seconds.json) |
 | 720 Degrees | 388317 | [388317-720-degrees.json](./388317-720-degrees.json) |
