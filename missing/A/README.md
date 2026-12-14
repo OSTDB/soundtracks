@@ -1366,6 +1366,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Shaman's Ballard | 237229 | [237229-a-shamans-ballard.json](./237229-a-shamans-ballard.json) |
 | A Shard of Mine | 243418 | [243418-a-shard-of-mine.json](./243418-a-shard-of-mine.json) |
 | A Shawn Story | 72427 | [72427-a-shawn-story.json](./72427-a-shawn-story.json) |
+| A Sheet-ton of Bingo | 435250 | [435250-a-sheet-ton-of-bingo.json](./435250-a-sheet-ton-of-bingo.json) |
 | A Shelter | 179874 | [179874-a-shelter.json](./179874-a-shelter.json) |
 | A Shelter Full of Cats | 314113 | [314113-a-shelter-full-of-cats.json](./314113-a-shelter-full-of-cats.json) |
 | A Shiba Story | 144692 | [144692-a-shiba-story.json](./144692-a-shiba-story.json) |
@@ -3460,6 +3461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Across the Obelisk: Spooky Night in Senenthia | 223819 | [223819-across-the-obelisk-spooky-night-in-senenthia.json](./223819-across-the-obelisk-spooky-night-in-senenthia.json) |
 | Across the Obelisk: Starter Set | 292920 | [292920-across-the-obelisk-starter-set.json](./292920-across-the-obelisk-starter-set.json) |
 | Across the Obelisk: The Obsidian Uprising | 301193 | [301193-across-the-obelisk-the-obsidian-uprising.json](./301193-across-the-obelisk-the-obsidian-uprising.json) |
+| Across the Obelisk: The Shattered Remnant | 435244 | [435244-across-the-obelisk-the-shattered-remnant.json](./435244-across-the-obelisk-the-shattered-remnant.json) |
 | Across the Obelisk: The Wolf Wars | 240895 | [240895-across-the-obelisk-the-wolf-wars.json](./240895-across-the-obelisk-the-wolf-wars.json) |
 | Across the Obelisk: Tulah, the Spider Queen | 357780 | [357780-across-the-obelisk-tulah-the-spider-queen.json](./357780-across-the-obelisk-tulah-the-spider-queen.json) |
 | Across the ocean | 188780 | [188780-across-the-ocean.json](./188780-across-the-ocean.json) |
@@ -6751,6 +6753,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airline Director | 207985 | [207985-airline-director.json](./207985-airline-director.json) |
 | Airline Empire: Stewardess Simulator | 370786 | [370786-airline-empire-stewardess-simulator.json](./370786-airline-empire-stewardess-simulator.json) |
 | Airline Flight Attendant Simulator VR | 236016 | [236016-airline-flight-attendant-simulator-vr.json](./236016-airline-flight-attendant-simulator-vr.json) |
+| Airline Glider | 435222 | [435222-airline-glider.json](./435222-airline-glider.json) |
 | Airline Manager | 206104 | [206104-airline-manager.json](./206104-airline-manager.json) |
 | Airline Manager 4 | 152471 | [152471-airline-manager-4.json](./152471-airline-manager-4.json) |
 | Airline Pilots | 112070 | [112070-airline-pilots.json](./112070-airline-pilots.json) |
@@ -11702,6 +11705,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animal Care Shop | 212499 | [212499-animal-care-shop.json](./212499-animal-care-shop.json) |
 | Animal Cars Kids Racing Game | 219945 | [219945-animal-cars-kids-racing-game.json](./219945-animal-cars-kids-racing-game.json) |
 | Animal Chameleon | 409344 | [409344-animal-chameleon.json](./409344-animal-chameleon.json) |
+| Animal Checkers | 435228 | [435228-animal-checkers.json](./435228-animal-checkers.json) |
 | Animal Circus: Learning Games | 106521 | [106521-animal-circus-learning-games.json](./106521-animal-circus-learning-games.json) |
 | Animal City | 130756 | [130756-animal-city.json](./130756-animal-city.json) |
 | Animal Color Cross | 84755 | [84755-animal-color-cross.json](./84755-animal-color-cross.json) |
@@ -17584,6 +17588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes: Exponential RPG | 213762 | [213762-ashes-exponential-rpg.json](./213762-ashes-exponential-rpg.json) |
 | Ashes: Hard Reset | 305124 | [305124-ashes-hard-reset.json](./305124-ashes-hard-reset.json) |
 | Ashfall | 218167 | [218167-ashfall.json](./218167-ashfall.json) |
+| Ashfall Directive | 435225 | [435225-ashfall-directive.json](./435225-ashfall-directive.json) |
 | Ashfield Hollow | 349713 | [349713-ashfield-hollow.json](./349713-ashfield-hollow.json) |
 | Ashforge: Whispers of the Deep | 358875 | [358875-ashforge-whispers-of-the-deep.json](./358875-ashforge-whispers-of-the-deep.json) |
 | Ashgard: Infinity Mask | 348320 | [348320-ashgard-infinity-mask.json](./348320-ashgard-infinity-mask.json) |
