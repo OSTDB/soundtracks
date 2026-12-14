@@ -2752,7 +2752,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknown | 113776 | [113776-unknown.json](./113776-unknown.json) |
 | Unknown | 210888 | [210888-unknown.json](./210888-unknown.json) |
 | Unknown 9: Awakening - Deluxe Edition | 331832 | [331832-unknown-9-awakening-deluxe-edition.json](./331832-unknown-9-awakening-deluxe-edition.json) |
-| Unknown 9: Awakening - Mercenary Cosmetic Pack | 427608 | [427608-unknown-9-awakening-mercenary-cosmetic-pack.json](./427608-unknown-9-awakening-mercenary-cosmetic-pack.json) |
 | Unknown at This Address | 415922 | [415922-unknown-at-this-address.json](./415922-unknown-at-this-address.json) |
 | Unknown Battle | 33524 | [33524-unknown-battle.json](./33524-unknown-battle.json) |
 | Unknown Castle | 119702 | [119702-unknown-castle.json](./119702-unknown-castle.json) |
