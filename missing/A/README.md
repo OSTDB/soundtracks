@@ -2567,7 +2567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Absolute Tennis Manager 2 | 379082 | [379082-absolute-tennis-manager-2.json](./379082-absolute-tennis-manager-2.json) |
 | Absolute Territory | 121789 | [121789-absolute-territory.json](./121789-absolute-territory.json) |
 | Absolute Territory: The Space Combat Simulator | 137997 | [137997-absolute-territory-the-space-combat-simulator.json](./137997-absolute-territory-the-space-combat-simulator.json) |
-| Absolute Tofu | 427709 | [427709-absolute-tofu.json](./427709-absolute-tofu.json) |
 | Absolute Unit | 240546 | [240546-absolute-unit.json](./240546-absolute-unit.json) |
 | Absolute VR Experiences | 104064 | [104064-absolute-vr-experiences.json](./104064-absolute-vr-experiences.json) |
 | Absolute X | 92602 | [92602-absolute-x.json](./92602-absolute-x.json) |
@@ -8857,7 +8856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All You Want Bundle | 231294 | [231294-all-you-want-bundle.json](./231294-all-you-want-bundle.json) |
 | All Your Creeps | 65438 | [65438-all-your-creeps.json](./65438-all-your-creeps.json) |
 | All Your Time-Tossed Selves | 134379 | [134379-all-your-time-tossed-selves.json](./134379-all-your-time-tossed-selves.json) |
-| All Your Wrestling: Pro Manager | 427708 | [427708-all-your-wrestling-pro-manager.json](./427708-all-your-wrestling-pro-manager.json) |
 | All Zero | 402031 | [402031-all-zero.json](./402031-all-zero.json) |
 | All Zombies Must Die! | 9971 | [9971-all-zombies-must-die.json](./9971-all-zombies-must-die.json) |
 | All-American College Football | 205116 | [205116-all-american-college-football.json](./205116-all-american-college-football.json) |
@@ -8989,7 +8987,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Allumette | 33070 | [33070-allumette.json](./33070-allumette.json) |
 | Allura: Curse of the Mermaid | 148114 | [148114-allura-curse-of-the-mermaid.json](./148114-allura-curse-of-the-mermaid.json) |
 | Allura: The Three Realms | 148970 | [148970-allura-the-three-realms.json](./148970-allura-the-three-realms.json) |
-| Alluring Lullaby | 427748 | [427748-alluring-lullaby.json](./427748-alluring-lullaby.json) |
 | Alluring Neon Night Town | 417270 | [417270-alluring-neon-night-town.json](./417270-alluring-neon-night-town.json) |
 | Alluris | 118627 | [118627-alluris.json](./118627-alluris.json) |
 | Alluvium | 123209 | [123209-alluvium.json](./123209-alluvium.json) |
@@ -9687,7 +9684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amarillo Slim's 7 Card Stud | 112634 | [112634-amarillo-slims-7-card-stud.json](./112634-amarillo-slims-7-card-stud.json) |
 | Amarillo's Butt Slapper | 319679 | [319679-amarillos-butt-slapper.json](./319679-amarillos-butt-slapper.json) |
 | Amaroo's Christmas Shop Simulator | 326482 | [326482-amaroos-christmas-shop-simulator.json](./326482-amaroos-christmas-shop-simulator.json) |
-| Amarta: Kingdom of Shadows | 427725 | [427725-amarta-kingdom-of-shadows.json](./427725-amarta-kingdom-of-shadows.json) |
 | Amaryllis | 347498 | [347498-amaryllis.json](./347498-amaryllis.json) |
 | Amata | 215532 | [215532-amata.json](./215532-amata.json) |
 | Amatarasu Riddle Star | 122796 | [122796-amatarasu-riddle-star.json](./122796-amatarasu-riddle-star.json) |
@@ -13368,7 +13364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aooni2 | 410832 | [410832-aooni2.json](./410832-aooni2.json) |
 | Aopii | 179018 | [179018-aopii.json](./179018-aopii.json) |
 | AOS Manager | 120367 | [120367-aos-manager.json](./120367-aos-manager.json) |
-| Aotai Traverse: Survival Simulator | 427851 | [427851-aotai-traverse-survival-simulator.json](./427851-aotai-traverse-survival-simulator.json) |
 | Aotearoa | 60137 | [60137-aotearoa.json](./60137-aotearoa.json) |
 | Aotenjo: Infinite Hands | 309815 | [309815-aotenjo-infinite-hands.json](./309815-aotenjo-infinite-hands.json) |
 | Aotu World | 241502 | [241502-aotu-world.json](./241502-aotu-world.json) |
@@ -13401,7 +13396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apartment 22 | 355540 | [355540-apartment-22.json](./355540-apartment-22.json) |
 | Apartment 327 | 109396 | [109396-apartment-327.json](./109396-apartment-327.json) |
 | Apartment 3301 | 109295 | [109295-apartment-3301.json](./109295-apartment-3301.json) |
-| Apartment 3502 | 427841 | [427841-apartment-3502.json](./427841-apartment-3502.json) |
 | Apartment 3906 | 183484 | [183484-apartment-3906.json](./183484-apartment-3906.json) |
 | Apartment 606 | 317710 | [317710-apartment-606.json](./317710-apartment-606.json) |
 | Apartment 666 | 35083 | [35083-apartment-666.json](./35083-apartment-666.json) |
@@ -13591,7 +13585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aphelion: Deluxe Edition | 405851 | [405851-aphelion-deluxe-edition.json](./405851-aphelion-deluxe-edition.json) |
 | Aphotic | 237163 | [237163-aphotic.json](./237163-aphotic.json) |
 | Aphotic Descent | 245898 | [245898-aphotic-descent.json](./245898-aphotic-descent.json) |
-| Aphrodisiac 2 | 427887 | [427887-aphrodisiac-2.json](./427887-aphrodisiac-2.json) |
 | Aphrodite Evolve Weapons Survivor: Greek Gods Versus Heaven | 404261 | [404261-aphrodite-evolve-weapons-survivor-greek-gods-versus-heaven.json](./404261-aphrodite-evolve-weapons-survivor-greek-gods-versus-heaven.json) |
 | Aphrodite's Bathhouse | 364091 | [364091-aphrodites-bathhouse.json](./364091-aphrodites-bathhouse.json) |
 | Apiary in Flow | 425818 | [425818-apiary-in-flow.json](./425818-apiary-in-flow.json) |
@@ -16756,7 +16749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arriving Early | 275776 | [275776-arriving-early.json](./275776-arriving-early.json) |
 | Arriving Home | 134925 | [134925-arriving-home.json](./134925-arriving-home.json) |
 | Arrog | 127144 | [127144-arrog.json](./127144-arrog.json) |
-| Arrogant | 427854 | [427854-arrogant.json](./427854-arrogant.json) |
 | Arrogant Erratum & The Kuras Stronghold | 271433 | [271433-arrogant-erratum-and-the-kuras-stronghold.json](./271433-arrogant-erratum-and-the-kuras-stronghold.json) |
 | Arrogation: Unlight of Day | 220743 | [220743-arrogation-unlight-of-day.json](./220743-arrogation-unlight-of-day.json) |
 | Arrogue | 297372 | [297372-arrogue.json](./297372-arrogue.json) |
@@ -17311,7 +17303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascend The Well | 367864 | [367864-ascend-the-well.json](./367864-ascend-the-well.json) |
 | Ascend to Zero | 316425 | [316425-ascend-to-zero.json](./316425-ascend-to-zero.json) |
 | Ascend: Reborn | 219712 | [219712-ascend-reborn.json](./219712-ascend-reborn.json) |
-| Ascend.exe | 427769 | [427769-ascend-exe.json](./427769-ascend-exe.json) |
 | Ascendance | 117530 | [117530-ascendance.json](./117530-ascendance.json) |
 | Ascendance | 178456 | [178456-ascendance.json](./178456-ascendance.json) |
 | Ascendance | 258241 | [258241-ascendance.json](./258241-ascendance.json) |
@@ -17477,7 +17468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashbakaha | 309211 | [309211-ashbakaha.json](./309211-ashbakaha.json) |
 | AshBall | 373653 | [373653-ashball.json](./373653-ashball.json) |
 | Ashbane | 387139 | [387139-ashbane.json](./387139-ashbane.json) |
-| Ashborn 21.21 | 427830 | [427830-ashborn-21-21.json](./427830-ashborn-21-21.json) |
 | Ashbound Expanse | 374362 | [374362-ashbound-expanse.json](./374362-ashbound-expanse.json) |
 | Ashbound: Endless Hunt | 423064 | [423064-ashbound-endless-hunt.json](./423064-ashbound-endless-hunt.json) |
 | Ashbourne | 32570 | [32570-ashbourne.json](./32570-ashbourne.json) |
@@ -19554,7 +19544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atlas Endgames | 253165 | [253165-atlas-endgames.json](./253165-atlas-endgames.json) |
 | Atlas Fallen: Limited Edition | 252210 | [252210-atlas-fallen-limited-edition.json](./252210-atlas-fallen-limited-edition.json) |
 | Atlas Fallen: Reign of Sand | 311747 | [311747-atlas-fallen-reign-of-sand.json](./311747-atlas-fallen-reign-of-sand.json) |
-| Atlas Fallen: Ruin Rising Pack | 427903 | [427903-atlas-fallen-ruin-rising-pack.json](./427903-atlas-fallen-ruin-rising-pack.json) |
 | Atlas Fallen: Signature Edition | 241961 | [241961-atlas-fallen-signature-edition.json](./241961-atlas-fallen-signature-edition.json) |
 | Atlas Falling | 159477 | [159477-atlas-falling.json](./159477-atlas-falling.json) |
 | Atlas Gate | 230483 | [230483-atlas-gate.json](./230483-atlas-gate.json) |
@@ -21229,7 +21218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Axiom Verge 1 & 2 Double Pack | 172714 | [172714-axiom-verge-1-and-2-double-pack.json](./172714-axiom-verge-1-and-2-double-pack.json) |
 | Axiom Verge: Multiverse Edition | 75864 | [75864-axiom-verge-multiverse-edition.json](./75864-axiom-verge-multiverse-edition.json) |
 | Axiomatik | 391225 | [391225-axiomatik.json](./391225-axiomatik.json) |
-| Axion Racer | 427720 | [427720-axion-racer.json](./427720-axion-racer.json) |
 | Axios Football | 338173 | [338173-axios-football.json](./338173-axios-football.json) |
 | Axis | 135931 | [135931-axis.json](./135931-axis.json) |
 | Axis & Allies | 77145 | [77145-axis-and-allies.json](./77145-axis-and-allies.json) |
@@ -21303,7 +21291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ayakashi Ninden Kunoichiban Plus | 45426 | [45426-ayakashi-ninden-kunoichiban-plus.json](./45426-ayakashi-ninden-kunoichiban-plus.json) |
 | Ayakashi no Shiro | 49150 | [49150-ayakashi-no-shiro.json](./49150-ayakashi-no-shiro.json) |
 | Ayakashi Princess: Prequel | 271545 | [271545-ayakashi-princess-prequel.json](./271545-ayakashi-princess-prequel.json) |
-| Ayakashi Profile | 427785 | [427785-ayakashi-profile.json](./427785-ayakashi-profile.json) |
 | Ayakashi Rumble | 208034 | [208034-ayakashi-rumble.json](./208034-ayakashi-rumble.json) |
 | Ayakashi Yaji | 283806 | [283806-ayakashi-yaji.json](./283806-ayakashi-yaji.json) |
 | Ayakashi Yokocho no Natsuyasumi | 414273 | [414273-ayakashi-yokocho-no-natsuyasumi.json](./414273-ayakashi-yokocho-no-natsuyasumi.json) |
