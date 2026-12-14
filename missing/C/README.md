@@ -1661,7 +1661,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candyman: Be My Victim Demake | 234378 | [234378-candyman-be-my-victim-demake.json](./234378-candyman-be-my-victim-demake.json) |
 | CandyMouse | 241349 | [241349-candymouse.json](./241349-candymouse.json) |
 | Candypink | 176496 | [176496-candypink.json](./176496-candypink.json) |
-| CandyPop | 427587 | [427587-candypop.json](./427587-candypop.json) |
 | CandyRain | 201307 | [201307-candyrain.json](./201307-candyrain.json) |
 | CandySnake | 334789 | [334789-candysnake.json](./334789-candysnake.json) |
 | CandySnake 2 | 107463 | [107463-candysnake-2.json](./107463-candysnake-2.json) |
@@ -4792,7 +4791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Rescue Helicopter | 231958 | [231958-cat-rescue-helicopter.json](./231958-cat-rescue-helicopter.json) |
 | Cat Rescue Inc. | 345650 | [345650-cat-rescue-inc.json](./345650-cat-rescue-inc.json) |
 | Cat Rescue Story | 300751 | [300751-cat-rescue-story.json](./300751-cat-rescue-story.json) |
-| Cat Rhapsody | 427483 | [427483-cat-rhapsody.json](./427483-cat-rhapsody.json) |
 | Cat Rooms: Sticker Decor! | 423864 | [423864-cat-rooms-sticker-decor.json](./423864-cat-rooms-sticker-decor.json) |
 | Cat Runner - Online Rush | 90321 | [90321-cat-runner-online-rush.json](./90321-cat-runner-online-rush.json) |
 | Cat Sandbox | 277738 | [277738-cat-sandbox.json](./277738-cat-sandbox.json) |
@@ -5298,7 +5296,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catmarine | 382001 | [382001-catmarine.json](./382001-catmarine.json) |
 | Catmaze | 74686 | [74686-catmaze.json](./74686-catmaze.json) |
 | CatMelon: Suika Game | 297945 | [297945-catmelon-suika-game.json](./297945-catmelon-suika-game.json) |
-| CatMischief | 427478 | [427478-catmischief.json](./427478-catmischief.json) |
 | Catmorphosis | 395252 | [395252-catmorphosis.json](./395252-catmorphosis.json) |
 | CatMxn: Chapter 1 | 196788 | [196788-catmxn-chapter-1.json](./196788-catmxn-chapter-1.json) |
 | CatNab | 188986 | [188986-catnab.json](./188986-catnab.json) |
@@ -10411,7 +10408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cirro Investigates: The Chilling Truth Behind Deck 13!! | 188547 | [188547-cirro-investigates-the-chilling-truth-behind-deck-13.json](./188547-cirro-investigates-the-chilling-truth-behind-deck-13.json) |
 | Cirrus | 165115 | [165115-cirrus.json](./165115-cirrus.json) |
 | Cirrus Business | 253987 | [253987-cirrus-business.json](./253987-cirrus-business.json) |
-| Cirtemin | 427572 | [427572-cirtemin.json](./427572-cirtemin.json) |
 | Cis Penance: Transgender Lives in Wait in the UK | 199807 | [199807-cis-penance-transgender-lives-in-wait-in-the-uk.json](./199807-cis-penance-transgender-lives-in-wait-in-the-uk.json) |
 | Cisco Heat | 12005 | [12005-cisco-heat.json](./12005-cisco-heat.json) |
 | Cisini Stories | 318338 | [318338-cisini-stories.json](./318338-cisini-stories.json) |
@@ -17080,7 +17076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corpse Carnival | 321302 | [321302-corpse-carnival.json](./321302-corpse-carnival.json) |
 | Corpse Carnival | 381484 | [381484-corpse-carnival.json](./381484-corpse-carnival.json) |
 | Corpse Castle | 138671 | [138671-corpse-castle.json](./138671-corpse-castle.json) |
-| Corpse City | 427534 | [427534-corpse-city.json](./427534-corpse-city.json) |
 | Corpse Clue | 176983 | [176983-corpse-clue.json](./176983-corpse-clue.json) |
 | Corpse Collector | 341676 | [341676-corpse-collector.json](./341676-corpse-collector.json) |
 | Corpse Craft | 63753 | [63753-corpse-craft.json](./63753-corpse-craft.json) |
