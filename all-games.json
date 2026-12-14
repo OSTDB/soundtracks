@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-14T15:45:56.228Z",
-  "total_soundtracks": 4094,
+  "generated_at": "2026-12-14T16:15:55.284Z",
+  "total_soundtracks": 4095,
   "games": [
     {
       "igdb_id": 292844,
@@ -12985,6 +12985,20 @@
         {
           "album_name": "DREDGE The Pale Reach (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1j5JB6uOMF1JyUrGKapF7W",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 427315,
+      "game_name": "Drenched",
+      "game_url": "https://ostdb.net/games/drenched",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d4beb7bc681f3b17463804ba",
+      "albums": [
+        {
+          "album_name": "DRENCHED (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/168zJeSKOXk22PuMusJSa4",
           "apple_music_url": "",
           "album_link_url": ""
         }
