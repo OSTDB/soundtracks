@@ -1108,7 +1108,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Trek | 80258 | [80258-galaxy-trek.json](./80258-galaxy-trek.json) |
 | Galaxy Trucker | 60538 | [60538-galaxy-trucker.json](./60538-galaxy-trucker.json) |
 | Galaxy Trucker Pocket | 200218 | [200218-galaxy-trucker-pocket.json](./200218-galaxy-trucker-pocket.json) |
-| Galaxy Unwritten | 427653 | [427653-galaxy-unwritten.json](./427653-galaxy-unwritten.json) |
 | Galaxy War | 171857 | [171857-galaxy-war.json](./171857-galaxy-war.json) |
 | Galaxy War | 287514 | [287514-galaxy-war.json](./287514-galaxy-war.json) |
 | Galaxy War: The New Colony | 249658 | [249658-galaxy-war-the-new-colony.json](./249658-galaxy-war-the-new-colony.json) |
@@ -1561,8 +1560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game Party 3 | 76982 | [76982-game-party-3.json](./76982-game-party-3.json) |
 | Game Party Champions | 4881 | [4881-game-party-champions.json](./4881-game-party-champions.json) |
 | Game Party: In Motion | 2659 | [2659-game-party-in-motion.json](./2659-game-party-in-motion.json) |
-| Game Pulse Payoff Pitch | 427537 | [427537-game-pulse-payoff-pitch.json](./427537-game-pulse-payoff-pitch.json) |
-| Game Pulse Payoff Pitch: 1954 Season Set | 427544 | [427544-game-pulse-payoff-pitch-1954-season-set.json](./427544-game-pulse-payoff-pitch-1954-season-set.json) |
 | Game Quest: The Backlog Battler | 346715 | [346715-game-quest-the-backlog-battler.json](./346715-game-quest-the-backlog-battler.json) |
 | Game Quotes: The Game | 110457 | [110457-game-quotes-the-game.json](./110457-game-quotes-the-game.json) |
 | Game Room | 131080 | [131080-game-room.json](./131080-game-room.json) |
@@ -5531,7 +5528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glass Masquerade: Inceptions Puzzle Pack | 163498 | [163498-glass-masquerade-inceptions-puzzle-pack.json](./163498-glass-masquerade-inceptions-puzzle-pack.json) |
 | Glass Masquerade: Lunar Year Puzzle | 163496 | [163496-glass-masquerade-lunar-year-puzzle.json](./163496-glass-masquerade-lunar-year-puzzle.json) |
 | Glass Masquerade: Origins | 239953 | [239953-glass-masquerade-origins.json](./239953-glass-masquerade-origins.json) |
-| Glass Ninja | 427678 | [427678-glass-ninja.json](./427678-glass-ninja.json) |
 | Glass of Water | 415531 | [415531-glass-of-water.json](./415531-glass-of-water.json) |
 | Glass Painting: Winter Art | 111942 | [111942-glass-painting-winter-art.json](./111942-glass-painting-winter-art.json) |
 | Glass Road | 58662 | [58662-glass-road.json](./58662-glass-road.json) |
@@ -5940,7 +5936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glory or Dominance: The World of Kleiverog | 244555 | [244555-glory-or-dominance-the-world-of-kleiverog.json](./244555-glory-or-dominance-the-world-of-kleiverog.json) |
 | Glory Quest | 23198 | [23198-glory-quest.json](./23198-glory-quest.json) |
 | Glory Room | 242393 | [242393-glory-room.json](./242393-glory-room.json) |
-| Glory Survivor | 427492 | [427492-glory-survivor.json](./427492-glory-survivor.json) |
 | Glory to the Heroes | 240744 | [240744-glory-to-the-heroes.json](./240744-glory-to-the-heroes.json) |
 | Glory to the Heroes | 363972 | [363972-glory-to-the-heroes.json](./363972-glory-to-the-heroes.json) |
 | Glory to the Robots! | 235586 | [235586-glory-to-the-robots.json](./235586-glory-to-the-robots.json) |
@@ -6334,7 +6329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Keeper | 382110 | [382110-go-keeper.json](./382110-go-keeper.json) |
 | Go Long! | 136444 | [136444-go-long.json](./136444-go-long.json) |
 | Go Long! | 427391 | [427391-go-long.json](./427391-go-long.json) |
-| Go Marbles! | 427702 | [427702-go-marbles.json](./427702-go-marbles.json) |
 | Go Mecha Ball | 253102 | [253102-go-mecha-ball.json](./253102-go-mecha-ball.json) |
 | Go Minimal | 186704 | [186704-go-minimal.json](./186704-go-minimal.json) |
 | Go Morse Go! Arcade Edition | 86590 | [86590-go-morse-go-arcade-edition.json](./86590-go-morse-go-arcade-edition.json) |
@@ -6586,7 +6580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gobble Inn | 424976 | [424976-gobble-inn.json](./424976-gobble-inn.json) |
 | Gobble It | 240109 | [240109-gobble-it.json](./240109-gobble-it.json) |
 | Gobblemen | 152346 | [152346-gobblemen.json](./152346-gobblemen.json) |
-| Gobbles | 427590 | [427590-gobbles.json](./427590-gobbles.json) |
 | Gobbo Goes | 74737 | [74737-gobbo-goes.json](./74737-gobbo-goes.json) |
 | Gobbo Goes Adventures | 251834 | [251834-gobbo-goes-adventures.json](./251834-gobbo-goes-adventures.json) |
 | Gobbo's Gambit | 253952 | [253952-gobbos-gambit.json](./253952-gobbos-gambit.json) |
@@ -7861,7 +7854,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gomoku Narabe Renju | 16609 | [16609-gomoku-narabe-renju.json](./16609-gomoku-narabe-renju.json) |
 | Gomoku Notation | 102703 | [102703-gomoku-notation.json](./102703-gomoku-notation.json) |
 | Gomokunarabe & Reversi: Touryuumon | 37507 | [37507-gomokunarabe-and-reversi-touryuumon.json](./37507-gomokunarabe-and-reversi-touryuumon.json) |
-| GomokuZero | 427473 | [427473-gomokuzero.json](./427473-gomokuzero.json) |
 | Gomola Speed | 38093 | [38093-gomola-speed.json](./38093-gomola-speed.json) |
 | Gomola Speed | 38094 | [38094-gomola-speed.json](./38094-gomola-speed.json) |
 | Gomorrah | 238351 | [238351-gomorrah.json](./238351-gomorrah.json) |
@@ -10827,7 +10819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimace's Shake Scramble | 432324 | [432324-grimaces-shake-scramble.json](./432324-grimaces-shake-scramble.json) |
 | Grimalkin: Solar Defense Force | 127669 | [127669-grimalkin-solar-defense-force.json](./127669-grimalkin-solar-defense-force.json) |
 | Grimante | 83975 | [83975-grimante.json](./83975-grimante.json) |
-| Grimble | 427654 | [427654-grimble.json](./427654-grimble.json) |
 | Grimblood | 92743 | [92743-grimblood.json](./92743-grimblood.json) |
 | Grimbound | 273775 | [273775-grimbound.json](./273775-grimbound.json) |
 | Grimcastle: Battle Tales | 90156 | [90156-grimcastle-battle-tales.json](./90156-grimcastle-battle-tales.json) |
@@ -10929,7 +10920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimoire Limbo | 416334 | [416334-grimoire-limbo.json](./416334-grimoire-limbo.json) |
 | Grimoire Melody | 125599 | [125599-grimoire-melody.json](./125599-grimoire-melody.json) |
 | Grimoire of Blanks | 418214 | [418214-grimoire-of-blanks.json](./418214-grimoire-of-blanks.json) |
-| Grimoire of Domance | 427692 | [427692-grimoire-of-domance.json](./427692-grimoire-of-domance.json) |
 | Grimoire of Gaia | 237528 | [237528-grimoire-of-gaia.json](./237528-grimoire-of-gaia.json) |
 | Grimoire of Hecate: Tower of Starlight | 423556 | [423556-grimoire-of-hecate-tower-of-starlight.json](./423556-grimoire-of-hecate-tower-of-starlight.json) |
 | Grimoire of Syvnta | 264745 | [264745-grimoire-of-syvnta.json](./264745-grimoire-of-syvnta.json) |
@@ -11533,7 +11523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grunt's Castle | 376166 | [376166-grunts-castle.json](./376166-grunts-castle.json) |
 | Grunty's Mansion | 267251 | [267251-gruntys-mansion.json](./267251-gruntys-mansion.json) |
 | Gruntz | 13225 | [13225-gruntz.json](./13225-gruntz.json) |
-| Gruntz | 427677 | [427677-gruntz.json](./427677-gruntz.json) |
 | Gruta | 247126 | [247126-gruta.json](./247126-gruta.json) |
 | Gruta | 367186 | [367186-gruta.json](./367186-gruta.json) |
 | Gruzchik1101 | 98489 | [98489-gruzchik1101.json](./98489-gruzchik1101.json) |
