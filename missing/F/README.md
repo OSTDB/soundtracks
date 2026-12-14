@@ -1594,7 +1594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | False Awakening - Episode 1 | 128677 | [128677-false-awakening-episode-1.json](./128677-false-awakening-episode-1.json) |
 | False Awakening - Episode 2 | 128678 | [128678-false-awakening-episode-2.json](./128678-false-awakening-episode-2.json) |
 | False Calamity | 211826 | [211826-false-calamity.json](./211826-false-calamity.json) |
-| False Crown | 427937 | [427937-false-crown.json](./427937-false-crown.json) |
 | False Dawn | 266378 | [266378-false-dawn.json](./266378-false-dawn.json) |
 | False Destination | 287271 | [287271-false-destination.json](./287271-false-destination.json) |
 | False Dichotomy | 149824 | [149824-false-dichotomy.json](./149824-false-dichotomy.json) |
@@ -6457,7 +6456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finding Light | 110390 | [110390-finding-light.json](./110390-finding-light.json) |
 | Finding Love at the Right Place and the Right Time | 419774 | [419774-finding-love-at-the-right-place-and-the-right-time.json](./419774-finding-love-at-the-right-place-and-the-right-time.json) |
 | Finding Lulu: Global Challenge One | 173947 | [173947-finding-lulu-global-challenge-one.json](./173947-finding-lulu-global-challenge-one.json) |
-| Finding Mom | 427944 | [427944-finding-mom.json](./427944-finding-mom.json) |
 | Finding Mosey | 214158 | [214158-finding-mosey.json](./214158-finding-mosey.json) |
 | Finding Nemo | 210734 | [210734-finding-nemo.json](./210734-finding-nemo.json) |
 | Finding Nemo | 230428 | [230428-finding-nemo.json](./230428-finding-nemo.json) |
