@@ -313,7 +313,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscure: Dark Aura | 66408 | [66408-obscure-dark-aura.json](./66408-obscure-dark-aura.json) |
 | ObsCure: The Aftermath | 5080 | [5080-obscure-the-aftermath.json](./5080-obscure-the-aftermath.json) |
 | Obscured Stories: The Resentment | 342504 | [342504-obscured-stories-the-resentment.json](./342504-obscured-stories-the-resentment.json) |
-| Obscurefiend | 427755 | [427755-obscurefiend.json](./427755-obscurefiend.json) |
 | Obscuria | 295906 | [295906-obscuria.json](./295906-obscuria.json) |
 | Obscuria | 74552 | [74552-obscuria.json](./74552-obscuria.json) |
 | Obscuria 2 | 369917 | [369917-obscuria-2.json](./369917-obscuria-2.json) |
@@ -390,7 +389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obstruction | 107692 | [107692-obstruction.json](./107692-obstruction.json) |
 | Obstruction VR | 112017 | [112017-obstruction-vr.json](./112017-obstruction-vr.json) |
 | Obsurity | 121322 | [121322-obsurity.json](./121322-obsurity.json) |
-| Obsydian | 427846 | [427846-obsydian.json](./427846-obsydian.json) |
 | Obulis | 14856 | [14856-obulis.json](./14856-obulis.json) |
 | Obunga | 213225 | [213225-obunga.json](./213225-obunga.json) |
 | Obusite | 178743 | [178743-obusite.json](./178743-obusite.json) |
@@ -1579,7 +1577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oktoberfest Break | 187684 | [187684-oktoberfest-break.json](./187684-oktoberfest-break.json) |
 | Oktoberfest Break: Head to Head | 214518 | [214518-oktoberfest-break-head-to-head.json](./214518-oktoberfest-break-head-to-head.json) |
 | Oktoberfest Fun | 218191 | [218191-oktoberfest-fun.json](./218191-oktoberfest-fun.json) |
-| Oktoberfest Pinball | 427932 | [427932-oktoberfest-pinball.json](./427932-oktoberfest-pinball.json) |
 | Oktoberfest Run | 202906 | [202906-oktoberfest-run.json](./202906-oktoberfest-run.json) |
 | Oktoberfest Wiesn-Gaudi | 125168 | [125168-oktoberfest-wiesn-gaudi.json](./125168-oktoberfest-wiesn-gaudi.json) |
 | Oktoberfest: The Official Game | 67682 | [67682-oktoberfest-the-official-game.json](./67682-oktoberfest-the-official-game.json) |
@@ -2735,7 +2732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Night | 57261 | [57261-one-more-night.json](./57261-one-more-night.json) |
 | One More Night: BiO Clinic | 90867 | [90867-one-more-night-bio-clinic.json](./90867-one-more-night-bio-clinic.json) |
 | One More Nugget | 433717 | [433717-one-more-nugget.json](./433717-one-more-nugget.json) |
-| One More Planet | 427884 | [427884-one-more-planet.json](./427884-one-more-planet.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
 | One More Question | 341506 | [341506-one-more-question.json](./341506-one-more-question.json) |
 | One More Run | 338534 | [338534-one-more-run.json](./338534-one-more-run.json) |
