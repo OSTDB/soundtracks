@@ -6055,6 +6055,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The 11th Hour | 2203 | [2203-the-11th-hour.json](./2203-the-11th-hour.json) |
 | The 11th Power | 405364 | [405364-the-11th-power.json](./405364-the-11th-power.json) |
 | The 11th Snood | 137256 | [137256-the-11th-snood.json](./137256-the-11th-snood.json) |
+| The 12 Chambers of Darkness | 435242 | [435242-the-12-chambers-of-darkness.json](./435242-the-12-chambers-of-darkness.json) |
 | The 12 Days of Doomas! | 262565 | [262565-the-12-days-of-doomas.json](./262565-the-12-days-of-doomas.json) |
 | The 12th Annual Vanilla Level Design Contest: Collaboration Hack | 228321 | [228321-the-12th-annual-vanilla-level-design-contest-collaboration-hack.json](./228321-the-12th-annual-vanilla-level-design-contest-collaboration-hack.json) |
 | The 13th Floor | 298323 | [298323-the-13th-floor.json](./298323-the-13th-floor.json) |
@@ -14900,6 +14901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Liminal Dimension | 313378 | [313378-the-liminal-dimension.json](./313378-the-liminal-dimension.json) |
 | The Liminal Space | 289988 | [289988-the-liminal-space.json](./289988-the-liminal-space.json) |
 | The Liminal Theory | 312130 | [312130-the-liminal-theory.json](./312130-the-liminal-theory.json) |
+| The Linda Society | 435226 | [435226-the-linda-society.json](./435226-the-linda-society.json) |
 | The Line | 149233 | [149233-the-line.json](./149233-the-line.json) |
 | The Line | 150935 | [150935-the-line.json](./150935-the-line.json) |
 | The Line | 315715 | [315715-the-line.json](./315715-the-line.json) |
@@ -16894,6 +16896,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Pahelika Collection - Revelations and Secret Legends | 25474 | [25474-the-pahelika-collection-revelations-and-secret-legends.json](./25474-the-pahelika-collection-revelations-and-secret-legends.json) |
 | The Paige Files | 255635 | [255635-the-paige-files.json](./255635-the-paige-files.json) |
 | The Painscreek Killings | 68682 | [68682-the-painscreek-killings.json](./68682-the-painscreek-killings.json) |
+| The Paint Atelier: Replica Co. | 435270 | [435270-the-paint-atelier-replica-co.json](./435270-the-paint-atelier-replica-co.json) |
 | The Paint Gunner | 187211 | [187211-the-paint-gunner.json](./187211-the-paint-gunner.json) |
 | The Painted Forest | 132705 | [132705-the-painted-forest.json](./132705-the-painted-forest.json) |
 | The Painter | 185577 | [185577-the-painter.json](./185577-the-painter.json) |
@@ -20146,6 +20149,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Tawashi | 128416 | [128416-the-tawashi.json](./128416-the-tawashi.json) |
 | The Taxi: Boku ha Charisma Untenshu | 222041 | [222041-the-taxi-boku-ha-charisma-untenshu.json](./222041-the-taxi-boku-ha-charisma-untenshu.json) |
 | The Teacher Is My Mistress | 97770 | [97770-the-teacher-is-my-mistress.json](./97770-the-teacher-is-my-mistress.json) |
+| The Team Game: Corgi & Me | 435243 | [435243-the-team-game-corgi-and-me.json](./435243-the-team-game-corgi-and-me.json) |
 | The Team Shell Hack | 314213 | [314213-the-team-shell-hack.json](./314213-the-team-shell-hack.json) |
 | The Tear | 115005 | [115005-the-tear.json](./115005-the-tear.json) |
 | The Tearoom | 141722 | [141722-the-tearoom.json](./141722-the-tearoom.json) |
@@ -23475,6 +23479,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Three Weeks on the Atlantic | 409372 | [409372-three-weeks-on-the-atlantic.json](./409372-three-weeks-on-the-atlantic.json) |
 | Three Wishes | 336821 | [336821-three-wishes.json](./336821-three-wishes.json) |
 | Three Wonders | 6980 | [6980-three-wonders.json](./6980-three-wonders.json) |
+| Three-Body: Eve of Judgment | 435256 | [435256-three-body-eve-of-judgment.json](./435256-three-body-eve-of-judgment.json) |
 | Three-Card Trick | 55952 | [55952-three-card-trick.json](./55952-three-card-trick.json) |
 | Three's a Crowd | 417459 | [417459-threes-a-crowd.json](./417459-threes-a-crowd.json) |
 | Three's A Crowd | 256841 | [256841-threes-a-crowd.json](./256841-threes-a-crowd.json) |
