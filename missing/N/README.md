@@ -2183,7 +2183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neighbor: Lingering Memories Side-Story | 171385 | [171385-neighbor-lingering-memories-side-story.json](./171385-neighbor-lingering-memories-side-story.json) |
 | Neighbor's Wife | 298652 | [298652-neighbors-wife.json](./298652-neighbors-wife.json) |
 | Neighborhood | 122004 | [122004-neighborhood.json](./122004-neighborhood.json) |
-| Neighborhood Conflict | 427740 | [427740-neighborhood-conflict.json](./427740-neighborhood-conflict.json) |
 | Neighborhood Video | 374045 | [374045-neighborhood-video.json](./374045-neighborhood-video.json) |
 | Neighborhood Watch | 133484 | [133484-neighborhood-watch.json](./133484-neighborhood-watch.json) |
 | Neighborhood Watchers | 424054 | [424054-neighborhood-watchers.json](./424054-neighborhood-watchers.json) |
@@ -2832,7 +2831,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Nexus | 301973 | [301973-neon-nexus.json](./301973-neon-nexus.json) |
 | Neon Nexus | 369343 | [369343-neon-nexus.json](./369343-neon-nexus.json) |
 | Neon Nights | 159821 | [159821-neon-nights.json](./159821-neon-nights.json) |
-| Neon Nights | 427767 | [427767-neon-nights.json](./427767-neon-nights.json) |
 | Neon Nights 2 | 211676 | [211676-neon-nights-2.json](./211676-neon-nights-2.json) |
 | Neon Nights Pinball | 165765 | [165765-neon-nights-pinball.json](./165765-neon-nights-pinball.json) |
 | Neon Nirvana | 270118 | [270118-neon-nirvana.json](./270118-neon-nirvana.json) |
@@ -4687,6 +4685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Niffelheim | 20403 | [20403-niffelheim.json](./20403-niffelheim.json) |
 | Niffelheim: Bloody Moon | 171641 | [171641-niffelheim-bloody-moon.json](./171641-niffelheim-bloody-moon.json) |
 | Niffelheim: Odin's Blessing | 167841 | [167841-niffelheim-odins-blessing.json](./167841-niffelheim-odins-blessing.json) |
+| Nifferia | 433816 | [433816-nifferia.json](./433816-nifferia.json) |
 | Niflheim Academy | 225672 | [225672-niflheim-academy.json](./225672-niflheim-academy.json) |
 | Niflhel Survival | 152594 | [152594-niflhel-survival.json](./152594-niflhel-survival.json) |
 | Niflhel's Fables: The Book of Gypsies | 199315 | [199315-niflhels-fables-the-book-of-gypsies.json](./199315-niflhels-fables-the-book-of-gypsies.json) |
@@ -5053,7 +5052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightbloom | 138110 | [138110-nightbloom.json](./138110-nightbloom.json) |
 | Nightboarder | 179031 | [179031-nightboarder.json](./179031-nightboarder.json) |
 | Nightborn | 332191 | [332191-nightborn.json](./332191-nightborn.json) |
-| Nightbound | 427913 | [427913-nightbound.json](./427913-nightbound.json) |
 | Nightbrats | 423379 | [423379-nightbrats.json](./423379-nightbrats.json) |
 | NightBreak | 350315 | [350315-nightbreak.json](./350315-nightbreak.json) |
 | Nightbreed: The Action Game | 15269 | [15269-nightbreed-the-action-game.json](./15269-nightbreed-the-action-game.json) |
@@ -5610,7 +5608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nimoyd | 152104 | [152104-nimoyd.json](./152104-nimoyd.json) |
 | Nimpize Adventure | 135170 | [135170-nimpize-adventure.json](./135170-nimpize-adventure.json) |
 | Nimrods | 249914 | [249914-nimrods.json](./249914-nimrods.json) |
-| Nin | 427848 | [427848-nin.json](./427848-nin.json) |
 | Nin Online | 96688 | [96688-nin-online.json](./96688-nin-online.json) |
 | Nin! Nin! Ninja!!! | 116214 | [116214-nin-nin-ninja.json](./116214-nin-nin-ninja.json) |
 | Nin2-Jump | 92226 | [92226-nin2-jump.json](./92226-nin2-jump.json) |
@@ -7333,7 +7330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NokNok | 341484 | [341484-noknok.json](./341484-noknok.json) |
 | NokNok Invasion! | 183505 | [183505-noknok-invasion.json](./183505-noknok-invasion.json) |
 | Noko Must Die | 307544 | [307544-noko-must-die.json](./307544-noko-must-die.json) |
-| Noko's Noodles | 427914 | [427914-nokos-noodles.json](./427914-nokos-noodles.json) |
 | Nokosu | 148293 | [148293-nokosu.json](./148293-nokosu.json) |
 | Nokta | 188171 | [188171-nokta.json](./188171-nokta.json) |
 | Nol | 404808 | [404808-nol.json](./404808-nol.json) |
