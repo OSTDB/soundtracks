@@ -2049,6 +2049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sanic the Hawtdawg: Da Movie - Da Game 2.1: Electric Boogaloo 2.2 Version 4 - The Squeakquel: VHS Edition - Directors Cut: Special Edition - The Musical & Knackles | 137494 | [137494-sanic-the-hawtdawg-da-movie-da-game-2-1-electric-boogaloo-2-2-version-4-the-squeakquel-vhs-edition-directors-cut-special-edition-the-musical-and-knackles.json](./137494-sanic-the-hawtdawg-da-movie-da-game-2-1-electric-boogaloo-2-2-version-4-the-squeakquel-vhs-edition-directors-cut-special-edition-the-musical-and-knackles.json) |
 | Sanitarium Enhanced | 414849 | [414849-sanitarium-enhanced.json](./414849-sanitarium-enhanced.json) |
 | Sanitarium Massacre | 62684 | [62684-sanitarium-massacre.json](./62684-sanitarium-massacre.json) |
+| Sanitarium of the Void | 434883 | [434883-sanitarium-of-the-void.json](./434883-sanitarium-of-the-void.json) |
 | Sanitarium Rush | 121113 | [121113-sanitarium-rush.json](./121113-sanitarium-rush.json) |
 | Sanitism | 357679 | [357679-sanitism.json](./357679-sanitism.json) |
 | Sanity Break | 188245 | [188245-sanity-break.json](./188245-sanity-break.json) |
@@ -9073,6 +9074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheep Split | 413383 | [413383-sheep-split.json](./413383-sheep-split.json) |
 | Sheep Sweep | 302182 | [302182-sheep-sweep.json](./302182-sheep-sweep.json) |
 | Sheep Tag 2 | 141967 | [141967-sheep-tag-2.json](./141967-sheep-tag-2.json) |
+| Sheep Tag Online | 434809 | [434809-sheep-tag-online.json](./434809-sheep-tag-online.json) |
 | Sheep Up! | 120247 | [120247-sheep-up.json](./120247-sheep-up.json) |
 | Sheep vs Tiger | 369250 | [369250-sheep-vs-tiger.json](./369250-sheep-vs-tiger.json) |
 | Sheep vs. Goats: Battle for Potatoes | 434791 | [434791-sheep-vs-goats-battle-for-potatoes.json](./434791-sheep-vs-goats-battle-for-potatoes.json) |
@@ -9903,6 +9905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shining Wind | 72920 | [72920-shining-wind.json](./72920-shining-wind.json) |
 | Shining Wind X | 426685 | [426685-shining-wind-x.json](./426685-shining-wind-x.json) |
 | Shining Wisdom | 46059 | [46059-shining-wisdom.json](./46059-shining-wisdom.json) |
+| Shining: Block 21 | 434907 | [434907-shining-block-21.json](./434907-shining-block-21.json) |
 | Shinisagi | 120444 | [120444-shinisagi.json](./120444-shinisagi.json) |
 | Shinjatta Kanojo | 251614 | [251614-shinjatta-kanojo.json](./251614-shinjatta-kanojo.json) |
 | Shinjin Nurse | 97558 | [97558-shinjin-nurse.json](./97558-shinjin-nurse.json) |
@@ -15351,6 +15354,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sled Shred featuring the Jamaican Bobsled Team | 50665 | [50665-sled-shred-featuring-the-jamaican-bobsled-team.json](./50665-sled-shred-featuring-the-jamaican-bobsled-team.json) |
 | Sled Storm | 81484 | [81484-sled-storm.json](./81484-sled-storm.json) |
 | Sled Storm | 8264 | [8264-sled-storm.json](./8264-sled-storm.json) |
+| Sled Surfers | 434923 | [434923-sled-surfers.json](./434923-sled-surfers.json) |
 | Sled Together | 372940 | [372940-sled-together.json](./372940-sled-together.json) |
 | Sledders | 268811 | [268811-sledders.json](./268811-sledders.json) |
 | Sledding Game | 327758 | [327758-sledding-game.json](./327758-sledding-game.json) |
@@ -18165,6 +18169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowsted Royale | 228130 | [228130-snowsted-royale.json](./228130-snowsted-royale.json) |
 | Snowstorm | 405717 | [405717-snowstorm.json](./405717-snowstorm.json) |
 | Snowstorm of despair | 192596 | [192596-snowstorm-of-despair.json](./192596-snowstorm-of-despair.json) |
+| Snowsync | 434967 | [434967-snowsync.json](./434967-snowsync.json) |
 | Snowtopia: Ski Resort Builder | 113363 | [113363-snowtopia-ski-resort-builder.json](./113363-snowtopia-ski-resort-builder.json) |
 | Snowtracked | 216888 | [216888-snowtracked.json](./216888-snowtracked.json) |
 | SnowTraxx | 206997 | [206997-snowtraxx.json](./206997-snowtraxx.json) |
@@ -27982,6 +27987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Rider | 405481 | [405481-star-rider.json](./405481-star-rider.json) |
 | Star Rift Saga | 223251 | [223251-star-rift-saga.json](./223251-star-rift-saga.json) |
 | Star Ring | 295927 | [295927-star-ring.json](./295927-star-ring.json) |
+| Star Ring Convenience Store | 434808 | [434808-star-ring-convenience-store.json](./434808-star-ring-convenience-store.json) |
 | Star Rising | 353391 | [353391-star-rising.json](./353391-star-rising.json) |
 | Star Road Love Songs | 188273 | [188273-star-road-love-songs.json](./188273-star-road-love-songs.json) |
 | Star Rogue | 33630 | [33630-star-rogue.json](./33630-star-rogue.json) |
@@ -28213,6 +28219,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Trek: Voyager - Across the Unknown | 362088 | [362088-star-trek-voyager-across-the-unknown.json](./362088-star-trek-voyager-across-the-unknown.json) |
 | Star Trek: Voyager - Across the Unknown - Delta Chronicles | 412073 | [412073-star-trek-voyager-across-the-unknown-delta-chronicles.json](./412073-star-trek-voyager-across-the-unknown-delta-chronicles.json) |
 | Star Trek: Voyager - Across the Unknown - Expansion Pass | 412074 | [412074-star-trek-voyager-across-the-unknown-expansion-pass.json](./412074-star-trek-voyager-across-the-unknown-expansion-pass.json) |
+| Star Trek: Voyager - Across the Unknown - Year of Hell DLC | 434943 | [434943-star-trek-voyager-across-the-unknown-year-of-hell-dlc.json](./434943-star-trek-voyager-across-the-unknown-year-of-hell-dlc.json) |
 | Star Trek: Voyager - Across the Unknown: Deluxe DLC | 386561 | [386561-star-trek-voyager-across-the-unknown-deluxe-dlc.json](./386561-star-trek-voyager-across-the-unknown-deluxe-dlc.json) |
 | Star Trek: Voyager - Across the Unknown: Deluxe Edition | 386562 | [386562-star-trek-voyager-across-the-unknown-deluxe-edition.json](./386562-star-trek-voyager-across-the-unknown-deluxe-edition.json) |
 | Star Trek: Voyager - Across the Unknown: DLC 3 | 411171 | [411171-star-trek-voyager-across-the-unknown-dlc-3.json](./411171-star-trek-voyager-across-the-unknown-dlc-3.json) |
@@ -39104,6 +39111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suprapong | 111371 | [111371-suprapong.json](./111371-suprapong.json) |
 | Supraworld | 250601 | [250601-supraworld.json](./250601-supraworld.json) |
 | Supre-Immune | 365370 | [365370-supre-immune.json](./365370-supre-immune.json) |
+| Suprem Conquest | 434971 | [434971-suprem-conquest.json](./434971-suprem-conquest.json) |
 | Suprem.io | 138488 | [138488-suprem-io.json](./138488-suprem-io.json) |
 | Supremacy 1914 | 113460 | [113460-supremacy-1914.json](./113460-supremacy-1914.json) |
 | Supremacy MMA: Unrestricted | 42708 | [42708-supremacy-mma-unrestricted.json](./42708-supremacy-mma-unrestricted.json) |
