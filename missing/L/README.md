@@ -133,7 +133,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | La Ciudad Fantasma | 276382 | [276382-la-ciudad-fantasma.json](./276382-la-ciudad-fantasma.json) |
 | La ciudad perdida de los Kowane | 316783 | [316783-la-ciudad-perdida-de-los-kowane.json](./316783-la-ciudad-perdida-de-los-kowane.json) |
 | La Colmena | 86085 | [86085-la-colmena.json](./86085-la-colmena.json) |
-| La Compaña | 427727 | [427727-la-compana.json](./427727-la-compana.json) |
 | LA Cops | 17080 | [17080-la-cops.json](./17080-la-cops.json) |
 | La Corona Encantada | 141850 | [141850-la-corona-encantada.json](./141850-la-corona-encantada.json) |
 | La Corona Mágica | 69635 | [69635-la-corona-magica.json](./69635-la-corona-magica.json) |
@@ -1625,7 +1624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Light | 163779 | [163779-last-light.json](./163779-last-light.json) |
 | Last Light | 431338 | [431338-last-light.json](./431338-last-light.json) |
 | Last Light Left | 395470 | [395470-last-light-left.json](./395470-last-light-left.json) |
-| Last Light: Survival | 427844 | [427844-last-light-survival.json](./427844-last-light-survival.json) |
 | Last Line | 179468 | [179468-last-line.json](./179468-last-line.json) |
 | Last Line of Defense: First Wave | 392625 | [392625-last-line-of-defense-first-wave.json](./392625-last-line-of-defense-first-wave.json) |
 | Last Line of Defense: Second Wave | 392626 | [392626-last-line-of-defense-second-wave.json](./392626-last-line-of-defense-second-wave.json) |
@@ -2867,7 +2865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy of Ancestors | 346589 | [346589-legacy-of-ancestors.json](./346589-legacy-of-ancestors.json) |
 | Legacy of Animal: Hog's Life 2 | 291390 | [291390-legacy-of-animal-hogs-life-2.json](./291390-legacy-of-animal-hogs-life-2.json) |
 | Legacy of Ashes | 384742 | [384742-legacy-of-ashes.json](./384742-legacy-of-ashes.json) |
-| Legacy of Chaos Online | 427840 | [427840-legacy-of-chaos-online.json](./427840-legacy-of-chaos-online.json) |
 | Legacy of Datura | 168120 | [168120-legacy-of-datura.json](./168120-legacy-of-datura.json) |
 | Legacy of Defense | 345015 | [345015-legacy-of-defense.json](./345015-legacy-of-defense.json) |
 | Legacy of Defense: Hero Pack | 427515 | [427515-legacy-of-defense-hero-pack.json](./427515-legacy-of-defense-hero-pack.json) |
@@ -3256,7 +3253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legendary Mosaics 3: Eagle Owl Saves the World | 186973 | [186973-legendary-mosaics-3-eagle-owl-saves-the-world.json](./186973-legendary-mosaics-3-eagle-owl-saves-the-world.json) |
 | Legendary Mosaics: The Dwarf and the Terrible Cat | 176894 | [176894-legendary-mosaics-the-dwarf-and-the-terrible-cat.json](./176894-legendary-mosaics-the-dwarf-and-the-terrible-cat.json) |
 | Legendary Pilots | 258112 | [258112-legendary-pilots.json](./258112-legendary-pilots.json) |
-| Legendary Pro Wrestling: Fighting Spirit | 427849 | [427849-legendary-pro-wrestling-fighting-spirit.json](./427849-legendary-pro-wrestling-fighting-spirit.json) |
 | Legendary Racing | 232163 | [232163-legendary-racing.json](./232163-legendary-racing.json) |
 | Legendary Realms: A Fantasy World Odyssey | 242512 | [242512-legendary-realms-a-fantasy-world-odyssey.json](./242512-legendary-realms-a-fantasy-world-odyssey.json) |
 | Legendary Road Online | 279158 | [279158-legendary-road-online.json](./279158-legendary-road-online.json) |
@@ -3476,7 +3472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legion: Legend of Excalibur | 44714 | [44714-legion-legend-of-excalibur.json](./44714-legion-legend-of-excalibur.json) |
 | Legion's Crawl | 105215 | [105215-legions-crawl.json](./105215-legions-crawl.json) |
 | Legion's Crawl 2 | 132899 | [132899-legions-crawl-2.json](./132899-legions-crawl-2.json) |
-| Legion's Hand | 427804 | [427804-legions-hand.json](./427804-legions-hand.json) |
 | Legionbound | 387609 | [387609-legionbound.json](./387609-legionbound.json) |
 | Legioncraft | 125114 | [125114-legioncraft.json](./125114-legioncraft.json) |
 | Legionnaire | 23968 | [23968-legionnaire.json](./23968-legionnaire.json) |
@@ -5080,7 +5075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liege | 63254 | [63254-liege.json](./63254-liege.json) |
 | Liege Dragon | 133621 | [133621-liege-dragon.json](./133621-liege-dragon.json) |
 | Liegecraft | 322449 | [322449-liegecraft.json](./322449-liegecraft.json) |
-| Lièhuǒ Huángchéng | 427762 | [427762-liehuo-huangcheng.json](./427762-liehuo-huangcheng.json) |
 | Liekki | 290483 | [290483-liekki.json](./290483-liekki.json) |
 | Liero | 9078 | [9078-liero.json](./9078-liero.json) |
 | Liero Xtreme | 72080 | [72080-liero-xtreme.json](./72080-liero-xtreme.json) |
@@ -6320,7 +6314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lingo | 341915 | [341915-lingo.json](./341915-lingo.json) |
 | Lingo 2 | 327669 | [327669-lingo-2.json](./327669-lingo-2.json) |
 | Lingo Deluxe | 327319 | [327319-lingo-deluxe.json](./327319-lingo-deluxe.json) |
-| Lingo Kitty | 427802 | [427802-lingo-kitty.json](./427802-lingo-kitty.json) |
 | Lingo Legend | 198258 | [198258-lingo-legend.json](./198258-lingo-legend.json) |
 | Lingo met Lucille Werner | 327317 | [327317-lingo-met-lucille-werner.json](./327317-lingo-met-lucille-werner.json) |
 | Lingo voor Kinderen | 327318 | [327318-lingo-voor-kinderen.json](./327318-lingo-voor-kinderen.json) |
@@ -7216,7 +7209,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Vampire | 132718 | [132718-little-vampire.json](./132718-little-vampire.json) |
 | Little Venture | 299586 | [299586-little-venture.json](./299586-little-venture.json) |
 | Little Viking | 197745 | [197745-little-viking.json](./197745-little-viking.json) |
-| Little Voyagers: Study Sessions | 427891 | [427891-little-voyagers-study-sessions.json](./427891-little-voyagers-study-sessions.json) |
 | Little War Online | 58713 | [58713-little-war-online.json](./58713-little-war-online.json) |
 | Little Warlings | 181763 | [181763-little-warlings.json](./181763-little-warlings.json) |
 | Little Warlock | 114664 | [114664-little-warlock.json](./114664-little-warlock.json) |
@@ -9379,7 +9371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost in Random: The Eternal Die - Stitched in Style | 361062 | [361062-lost-in-random-the-eternal-die-stitched-in-style.json](./361062-lost-in-random-the-eternal-die-stitched-in-style.json) |
 | Lost In Random: The Eternal Die - Wardrobe Expansion | 345728 | [345728-lost-in-random-the-eternal-die-wardrobe-expansion.json](./345728-lost-in-random-the-eternal-die-wardrobe-expansion.json) |
 | Lost in Red Valley | 165636 | [165636-lost-in-red-valley.json](./165636-lost-in-red-valley.json) |
-| Lost in Reefs | 427738 | [427738-lost-in-reefs.json](./427738-lost-in-reefs.json) |
 | Lost In Reefs 3 | 89565 | [89565-lost-in-reefs-3.json](./89565-lost-in-reefs-3.json) |
 | Lost in Reefs: Antarctic | 30934 | [30934-lost-in-reefs-antarctic.json](./30934-lost-in-reefs-antarctic.json) |
 | Lost in Secular Love | 31505 | [31505-lost-in-secular-love.json](./31505-lost-in-secular-love.json) |
