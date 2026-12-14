@@ -4454,6 +4454,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Genie: An Eidola Tale | 258737 | [258737-red-genie-an-eidola-tale.json](./258737-red-genie-an-eidola-tale.json) |
 | Red Ghost | 94489 | [94489-red-ghost.json](./94489-red-ghost.json) |
 | Red Glare | 235647 | [235647-red-glare.json](./235647-red-glare.json) |
+| Red Glass | 434910 | [434910-red-glass.json](./434910-red-glass.json) |
+| Red Glass: Operation Adam Ghost | 434934 | [434934-red-glass-operation-adam-ghost.json](./434934-red-glass-operation-adam-ghost.json) |
+| Red Glass: Winter Holidays | 434932 | [434932-red-glass-winter-holidays.json](./434932-red-glass-winter-holidays.json) |
 | Red Goblin: Cursed Forest | 35406 | [35406-red-goblin-cursed-forest.json](./35406-red-goblin-cursed-forest.json) |
 | Red Goddess: Inner World | 15912 | [15912-red-goddess-inner-world.json](./15912-red-goddess-inner-world.json) |
 | Red Goes Faster | 173090 | [173090-red-goes-faster.json](./173090-red-goes-faster.json) |
@@ -4763,6 +4766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reddie and the Redirected Walker: Module 01 - Alpha | 267261 | [267261-reddie-and-the-redirected-walker-module-01-alpha.json](./267261-reddie-and-the-redirected-walker-module-01-alpha.json) |
 | Reddish | 212023 | [212023-reddish.json](./212023-reddish.json) |
 | Reddoor | 213205 | [213205-reddoor.json](./213205-reddoor.json) |
+| Reddy & Smoky's Flappy Storm | 434957 | [434957-reddy-and-smokys-flappy-storm.json](./434957-reddy-and-smokys-flappy-storm.json) |
 | Redeemart: A Convenient Apocalypse | 226448 | [226448-redeemart-a-convenient-apocalypse.json](./226448-redeemart-a-convenient-apocalypse.json) |
 | Redeemer: Enhanced Edition | 105418 | [105418-redeemer-enhanced-edition.json](./105418-redeemer-enhanced-edition.json) |
 | Redeemer's Run | 264562 | [264562-redeemers-run.json](./264562-redeemers-run.json) |
@@ -7490,7 +7494,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reverse 1999: Last and First Principles | 412819 | [412819-reverse-1999-last-and-first-principles.json](./412819-reverse-1999-last-and-first-principles.json) |
 | Reverse 1999: Last Evenings on Earth | 343349 | [343349-reverse-1999-last-evenings-on-earth.json](./343349-reverse-1999-last-evenings-on-earth.json) |
 | Reverse 1999: Notes on Shuori | 340217 | [340217-reverse-1999-notes-on-shuori.json](./340217-reverse-1999-notes-on-shuori.json) |
+| Reverse 1999: Pa gur yv y porthaur? | 434890 | [434890-reverse-1999-pa-gur-yv-y-porthaur.json](./434890-reverse-1999-pa-gur-yv-y-porthaur.json) |
 | Reverse 1999: Paradise Regained | 367005 | [367005-reverse-1999-paradise-regained.json](./367005-reverse-1999-paradise-regained.json) |
+| Reverse 1999: Rekindled! Games of the Summer-Gold Sea | 434889 | [434889-reverse-1999-rekindled-games-of-the-summer-gold-sea.json](./434889-reverse-1999-rekindled-games-of-the-summer-gold-sea.json) |
 | Reverse 1999: Revival! The Uluru Games | 340205 | [340205-reverse-1999-revival-the-uluru-games.json](./340205-reverse-1999-revival-the-uluru-games.json) |
 | Reverse 1999: Showdown in Chinatown | 342261 | [342261-reverse-1999-showdown-in-chinatown.json](./342261-reverse-1999-showdown-in-chinatown.json) |
 | Reverse 1999: Spring Unending | 397101 | [397101-reverse-1999-spring-unending.json](./397101-reverse-1999-spring-unending.json) |
@@ -8546,6 +8552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RiftStar Raiders | 27103 | [27103-riftstar-raiders.json](./27103-riftstar-raiders.json) |
 | Riftstorm | 244671 | [244671-riftstorm.json](./244671-riftstorm.json) |
 | Riftstrider | 293009 | [293009-riftstrider.json](./293009-riftstrider.json) |
+| Riftswarm | 434897 | [434897-riftswarm.json](./434897-riftswarm.json) |
 | Riftwalker | 112730 | [112730-riftwalker.json](./112730-riftwalker.json) |
 | Riftwalker | 178679 | [178679-riftwalker.json](./178679-riftwalker.json) |
 | Riftwalker | 381181 | [381181-riftwalker.json](./381181-riftwalker.json) |
@@ -12980,6 +12987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Round Spike | 348954 | [348954-round-spike.json](./348954-round-spike.json) |
 | Round Table | 181284 | [181284-round-table.json](./181284-round-table.json) |
 | Round Table | 202719 | [202719-round-table.json](./202719-round-table.json) |
+| Round Table Rivals | 434724 | [434724-round-table-rivals.json](./434724-round-table-rivals.json) |
 | Round the Bend! | 73670 | [73670-round-the-bend.json](./73670-round-the-bend.json) |
 | Round The U-Bend | 271306 | [271306-round-the-u-bend.json](./271306-round-the-u-bend.json) |
 | Round the World | 422325 | [422325-round-the-world.json](./422325-round-the-world.json) |
