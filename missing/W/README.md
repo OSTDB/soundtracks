@@ -3644,6 +3644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WEGO World War II: Stalingrad | 357819 | [357819-wego-world-war-ii-stalingrad.json](./357819-wego-world-war-ii-stalingrad.json) |
 | WEGO: WW2 Stalingrad | 194491 | [194491-wego-ww2-stalingrad.json](./194491-wego-ww2-stalingrad.json) |
 | Wehrschach | 139335 | [139335-wehrschach.json](./139335-wehrschach.json) |
+| Weighsies | 434278 | [434278-weighsies.json](./434278-weighsies.json) |
 | Weightless | 183689 | [183689-weightless.json](./183689-weightless.json) |
 | Weightless: An immersive and relaxing experience | 113257 | [113257-weightless-an-immersive-and-relaxing-experience.json](./113257-weightless-an-immersive-and-relaxing-experience.json) |
 | WeightWare | 334162 | [334162-weightware.json](./334162-weightware.json) |
@@ -10194,6 +10195,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wortgewandt | 339152 | [339152-wortgewandt.json](./339152-wortgewandt.json) |
 | Worth Life | 152369 | [152369-worth-life.json](./152369-worth-life.json) |
 | Worth Waiting | 177364 | [177364-worth-waiting.json](./177364-worth-waiting.json) |
+| Worthsies | 434286 | [434286-worthsies.json](./434286-worthsies.json) |
 | Worthy Opponent | 70275 | [70275-worthy-opponent.json](./70275-worthy-opponent.json) |
 | WortWechsel | 58232 | [58232-wortwechsel.json](./58232-wortwechsel.json) |
 | Woten | 107584 | [107584-woten.json](./107584-woten.json) |
