@@ -8801,6 +8801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Super Robot Wars Electronic Encyclopedia | 408406 | [408406-all-super-robot-wars-electronic-encyclopedia.json](./408406-all-super-robot-wars-electronic-encyclopedia.json) |
 | All Systems Dance | 305067 | [305067-all-systems-dance.json](./305067-all-systems-dance.json) |
 | All Systems Operational | 121541 | [121541-all-systems-operational.json](./121541-all-systems-operational.json) |
+| All Systems Throw | 434727 | [434727-all-systems-throw.json](./434727-all-systems-throw.json) |
 | All that Glitters | 336600 | [336600-all-that-glitters.json](./336600-all-that-glitters.json) |
 | All That is Left | 384108 | [384108-all-that-is-left.json](./384108-all-that-is-left.json) |
 | All That Remains | 75789 | [75789-all-that-remains.json](./75789-all-that-remains.json) |
@@ -11360,6 +11361,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angels vs. Demons | 174064 | [174064-angels-vs-demons.json](./174064-angels-vs-demons.json) |
 | Angels vs. Devils | 72046 | [72046-angels-vs-devils.json](./72046-angels-vs-devils.json) |
 | Angels with Scaly Wings | 27068 | [27068-angels-with-scaly-wings.json](./27068-angels-with-scaly-wings.json) |
+| Angels' War | 434944 | [434944-angels-war.json](./434944-angels-war.json) |
 | AngelShooter | 99466 | [99466-angelshooter.json](./99466-angelshooter.json) |
 | AngelStrike | 249904 | [249904-angelstrike.json](./249904-angelstrike.json) |
 | Angelstruck | 264927 | [264927-angelstruck.json](./264927-angelstruck.json) |
@@ -16820,6 +16822,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ars Notoria | 214014 | [214014-ars-notoria.json](./214014-ars-notoria.json) |
 | Ars Nouveau | 232632 | [232632-ars-nouveau.json](./232632-ars-nouveau.json) |
 | Ars Vox Arcana | 339941 | [339941-ars-vox-arcana.json](./339941-ars-vox-arcana.json) |
+| Ars:Magna! | 434892 | [434892-ars-magna.json](./434892-ars-magna.json) |
 | ArsDoom | 180260 | [180260-arsdoom.json](./180260-arsdoom.json) |
 | Arsenal | 188635 | [188635-arsenal.json](./188635-arsenal.json) |
 | Arsenal Club Football | 22246 | [22246-arsenal-club-football.json](./22246-arsenal-club-football.json) |
