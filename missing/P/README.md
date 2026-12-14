@@ -97,6 +97,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pa-nap | 257072 | [257072-pa-nap.json](./257072-pa-nap.json) |
 | Paath-Z | 325980 | [325980-paath-z.json](./325980-paath-z.json) |
 | PABG: Player Anime Battlegrounds | 393107 | [393107-pabg-player-anime-battlegrounds.json](./393107-pabg-player-anime-battlegrounds.json) |
+| Pablito | 434728 | [434728-pablito.json](./434728-pablito.json) |
 | Pablo Let's Go Bar | 169433 | [169433-pablo-lets-go-bar.json](./169433-pablo-lets-go-bar.json) |
 | Pablo's Fruit | 98209 | [98209-pablos-fruit.json](./98209-pablos-fruit.json) |
 | Pac 'n Roll | 18328 | [18328-pac-n-roll.json](./18328-pac-n-roll.json) |
@@ -3102,6 +3103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party Quiz | 223275 | [223275-party-quiz.json](./223275-party-quiz.json) |
 | Party Quiz Mega Q | 45611 | [45611-party-quiz-mega-q.json](./45611-party-quiz-mega-q.json) |
 | Party Quiz Mega Q 2022 | 216258 | [216258-party-quiz-mega-q-2022.json](./216258-party-quiz-mega-q-2022.json) |
+| Party Rounds | 434725 | [434725-party-rounds.json](./434725-party-rounds.json) |
 | Party Rush!! | 188701 | [188701-party-rush.json](./188701-party-rush.json) |
 | Party Saboteurs: After Party | 130364 | [130364-party-saboteurs-after-party.json](./130364-party-saboteurs-after-party.json) |
 | Party Shift | 236454 | [236454-party-shift.json](./236454-party-shift.json) |
@@ -7672,6 +7674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pillow Fort | 56171 | [56171-pillow-fort.json](./56171-pillow-fort.json) |
 | Pillow Legends and The Last Nugget | 316703 | [316703-pillow-legends-and-the-last-nugget.json](./316703-pillow-legends-and-the-last-nugget.json) |
 | Pillow of Stone | 176641 | [176641-pillow-of-stone.json](./176641-pillow-of-stone.json) |
+| Pillow Parkour | 434958 | [434958-pillow-parkour.json](./434958-pillow-parkour.json) |
 | Pillow Pets | 47941 | [47941-pillow-pets.json](./47941-pillow-pets.json) |
 | Pillow Pinky | 310774 | [310774-pillow-pinky.json](./310774-pillow-pinky.json) |
 | Pillow Punk | 425665 | [425665-pillow-punk.json](./425665-pillow-punk.json) |
@@ -16089,6 +16092,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Preserve | 261574 | [261574-preserve.json](./261574-preserve.json) |
 | Preserve: Ice Age | 380930 | [380930-preserve-ice-age.json](./380930-preserve-ice-age.json) |
 | President | 93038 | [93038-president.json](./93038-president.json) |
+| Président | 434924 | [434924-president.json](./434924-president.json) |
 | President 47 | 318435 | [318435-president-47.json](./318435-president-47.json) |
 | President card game | 99377 | [99377-president-card-game.json](./99377-president-card-game.json) |
 | President Elect | 24648 | [24648-president-elect.json](./24648-president-elect.json) |
