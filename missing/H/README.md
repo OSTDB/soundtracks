@@ -7746,6 +7746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexplore | 8310 | [8310-hexplore.json](./8310-hexplore.json) |
 | HeXpunk | 343246 | [343246-hexpunk.json](./343246-hexpunk.json) |
 | Hexrite | 271020 | [271020-hexrite.json](./271020-hexrite.json) |
+| Hexroads | 434834 | [434834-hexroads.json](./434834-hexroads.json) |
 | Hexrogue | 231168 | [231168-hexrogue.json](./231168-hexrogue.json) |
 | Hexroll | 337779 | [337779-hexroll.json](./337779-hexroll.json) |
 | HexRoller | 253015 | [253015-hexroller.json](./253015-hexroller.json) |
@@ -10541,6 +10542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy Clash Cards | 301700 | [301700-holy-clash-cards.json](./301700-holy-clash-cards.json) |
 | Holy Cow! Milking Simulator | 118390 | [118390-holy-cow-milking-simulator.json](./118390-holy-cow-milking-simulator.json) |
 | Holy Crap Bears! | 396386 | [396386-holy-crap-bears.json](./396386-holy-crap-bears.json) |
+| Holy Craps! | 434733 | [434733-holy-craps.json](./434733-holy-craps.json) |
 | Holy Deadline | 354559 | [354559-holy-deadline.json](./354559-holy-deadline.json) |
 | Holy Diver | 19110 | [19110-holy-diver.json](./19110-holy-diver.json) |
 | Holy Diver Collector’s Edition | 311439 | [311439-holy-diver-collector-s-edition.json](./311439-holy-diver-collector-s-edition.json) |
@@ -11968,6 +11970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horsez | 248607 | [248607-horsez.json](./248607-horsez.json) |
 | Horsez | 248608 | [248608-horsez.json](./248608-horsez.json) |
 | Horsez | 5096 | [5096-horsez.json](./5096-horsez.json) |
+| Horsing Around | 434887 | [434887-horsing-around.json](./434887-horsing-around.json) |
 | Horsle | 314416 | [314416-horsle.json](./314416-horsle.json) |
 | Horst: Der Ultimatives Rollenspiel | 285437 | [285437-horst-der-ultimatives-rollenspiel.json](./285437-horst-der-ultimatives-rollenspiel.json) |
 | HorSteal | 379808 | [379808-horsteal.json](./379808-horsteal.json) |
