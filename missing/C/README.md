@@ -398,7 +398,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cafon Street | 235126 | [235126-cafon-street.json](./235126-cafon-street.json) |
 | Cagara | 13986 | [13986-cagara.json](./13986-cagara.json) |
 | Cage | 30653 | [30653-cage.json](./30653-cage.json) |
-| Cage Empire: MMA Manager | 427459 | [427459-cage-empire-mma-manager.json](./427459-cage-empire-mma-manager.json) |
 | Cage Fight | 257406 | [257406-cage-fight.json](./257406-cage-fight.json) |
 | Cage Fight 3D | 220054 | [220054-cage-fight-3d.json](./220054-cage-fight-3d.json) |
 | Cage Grind | 417757 | [417757-cage-grind.json](./417757-cage-grind.json) |
@@ -8365,7 +8364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chief Challenge | 335473 | [335473-chief-challenge.json](./335473-chief-challenge.json) |
 | Chief Emoji Officer | 240702 | [240702-chief-emoji-officer.json](./240702-chief-emoji-officer.json) |
 | Chief Miner | 373357 | [373357-chief-miner.json](./373357-chief-miner.json) |
-| Chief of the Valley | 427462 | [427462-chief-of-the-valley.json](./427462-chief-of-the-valley.json) |
 | Chief? About That File... | 424797 | [424797-chief-about-that-file.json](./424797-chief-about-that-file.json) |
 | Chief's Quest | 111703 | [111703-chiefs-quest.json](./111703-chiefs-quest.json) |
 | Chieftain's Daughter | 244313 | [244313-chieftains-daughter.json](./244313-chieftains-daughter.json) |
@@ -9761,7 +9759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrono Ghost | 113417 | [113417-chrono-ghost.json](./113417-chrono-ghost.json) |
 | Chrono Hunter | 253190 | [253190-chrono-hunter.json](./253190-chrono-hunter.json) |
 | Chrono Impact | 369095 | [369095-chrono-impact.json](./369095-chrono-impact.json) |
-| Chrono Keep | 427322 | [427322-chrono-keep.json](./427322-chrono-keep.json) |
 | Chrono Knight | 305315 | [305315-chrono-knight.json](./305315-chrono-knight.json) |
 | Chrono Ma:Gia | 86680 | [86680-chrono-ma-gia.json](./86680-chrono-ma-gia.json) |
 | Chrono Mirror | 276696 | [276696-chrono-mirror.json](./276696-chrono-mirror.json) |
@@ -11817,7 +11814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Click! Safari | 90447 | [90447-click-safari.json](./90447-click-safari.json) |
 | Click.O.Fast | 100400 | [100400-click-o-fast.json](./100400-click-o-fast.json) |
 | Click&Fight | 81795 | [81795-click-and-fight.json](./81795-click-and-fight.json) |
-| Click&Fix | 427307 | [427307-click-and-fix.json](./427307-click-and-fix.json) |
 | Clickable Coffee Shop | 120127 | [120127-clickable-coffee-shop.json](./120127-clickable-coffee-shop.json) |
 | Clickart | 255146 | [255146-clickart.json](./255146-clickart.json) |
 | Clickbait | 379838 | [379838-clickbait.json](./379838-clickbait.json) |
@@ -12242,7 +12238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Closing Shift | 412551 | [412551-closing-shift.json](./412551-closing-shift.json) |
 | Closing Spaces | 178898 | [178898-closing-spaces.json](./178898-closing-spaces.json) |
 | Closing Time | 260576 | [260576-closing-time.json](./260576-closing-time.json) |
-| Closr | 427308 | [427308-closr.json](./427308-closr.json) |
 | Clossure | 302399 | [302399-clossure.json](./302399-clossure.json) |
 | Clostrophobia: Vol 1 | 293650 | [293650-clostrophobia-vol-1.json](./293650-clostrophobia-vol-1.json) |
 | Closure | 201622 | [201622-closure.json](./201622-closure.json) |
@@ -13682,7 +13677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Collision | 207645 | [207645-collision.json](./207645-collision.json) |
 | Collision | 331107 | [331107-collision.json](./331107-collision.json) |
 | Collision Course | 69626 | [69626-collision-course.json](./69626-collision-course.json) |
-| Collision Effect | 427406 | [427406-collision-effect.json](./427406-collision-effect.json) |
 | Collision Hero | 175854 | [175854-collision-hero.json](./175854-collision-hero.json) |
 | Collision Paradise | 259905 | [259905-collision-paradise.json](./259905-collision-paradise.json) |
 | Collision System Test | 369007 | [369007-collision-system-test.json](./369007-collision-system-test.json) |
@@ -13881,7 +13875,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Matching | 234168 | [234168-color-matching.json](./234168-color-matching.json) |
 | Color Maze | 184114 | [184114-color-maze.json](./184114-color-maze.json) |
 | Color Me !!! for Mac | 99375 | [99375-color-me-for-mac.json](./99375-color-me-for-mac.json) |
-| Color Me Crazy! | 427339 | [427339-color-me-crazy.json](./427339-color-me-crazy.json) |
 | Color Meme | 107057 | [107057-color-meme.json](./107057-color-meme.json) |
 | Color Meteoroids | 93449 | [93449-color-meteoroids.json](./93449-color-meteoroids.json) |
 | Color Mismatch Brain Quiz | 390488 | [390488-color-mismatch-brain-quiz.json](./390488-color-mismatch-brain-quiz.json) |
@@ -17236,7 +17229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CortexGear:AngryDroids | 35082 | [35082-cortexgear-angrydroids.json](./35082-cortexgear-angrydroids.json) |
 | Corti Co. | 303433 | [303433-corti-co.json](./303433-corti-co.json) |
 | Cortizone | 317159 | [317159-cortizone.json](./317159-cortizone.json) |
-| Corto | 427445 | [427445-corto.json](./427445-corto.json) |
 | Corto Maltese: Secrets of Venice | 8386 | [8386-corto-maltese-secrets-of-venice.json](./8386-corto-maltese-secrets-of-venice.json) |
 | Corum II: Dark Lord | 146209 | [146209-corum-ii-dark-lord.json](./146209-corum-ii-dark-lord.json) |
 | Corum III: Chaotic Magic | 146210 | [146210-corum-iii-chaotic-magic.json](./146210-corum-iii-chaotic-magic.json) |
@@ -17722,7 +17714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cotrio | 90725 | [90725-cotrio.json](./90725-cotrio.json) |
 | Cotropitorii | 113007 | [113007-cotropitorii.json](./113007-cotropitorii.json) |
 | Cottage Garden | 74224 | [74224-cottage-garden.json](./74224-cottage-garden.json) |
-| CottageCore | 427365 | [427365-cottagecore.json](./427365-cottagecore.json) |
 | CottageVille | 244527 | [244527-cottageville.json](./244527-cottageville.json) |
 | Cotton 100% | 182015 | [182015-cotton-100.json](./182015-cotton-100.json) |
 | Cotton 100% | 38359 | [38359-cotton-100.json](./38359-cotton-100.json) |
@@ -18279,7 +18270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Holes | 338547 | [338547-cozy-holes.json](./338547-cozy-holes.json) |
 | Cozy Holiday | 380344 | [380344-cozy-holiday.json](./380344-cozy-holiday.json) |
 | Cozy Home | 386876 | [386876-cozy-home.json](./386876-cozy-home.json) |
-| Cozy Home Cleanup | 427466 | [427466-cozy-home-cleanup.json](./427466-cozy-home-cleanup.json) |
 | Cozy Home Unpacking | 403736 | [403736-cozy-home-unpacking.json](./403736-cozy-home-unpacking.json) |
 | Cozy Hunt | 338004 | [338004-cozy-hunt.json](./338004-cozy-hunt.json) |
 | Cozy Hunt: Complete Edition | 342369 | [342369-cozy-hunt-complete-edition.json](./342369-cozy-hunt-complete-edition.json) |
@@ -19800,7 +19790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crelo Kingdom | 52818 | [52818-crelo-kingdom.json](./52818-crelo-kingdom.json) |
 | Creme de la Creme | 126884 | [126884-creme-de-la-creme.json](./126884-creme-de-la-creme.json) |
 | Creme de la Creme: A Silver Spoon | 238923 | [238923-creme-de-la-creme-a-silver-spoon.json](./238923-creme-de-la-creme-a-silver-spoon.json) |
-| Creobel | 427366 | [427366-creobel.json](./427366-creobel.json) |
 | Creovia | 404626 | [404626-creovia.json](./404626-creovia.json) |
 | Crepe Master! | 394504 | [394504-crepe-master.json](./394504-crepe-master.json) |
 | Crepitations | 275210 | [275210-crepitations.json](./275210-crepitations.json) |
