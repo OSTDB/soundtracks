@@ -1342,7 +1342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WarBrokers.io | 108120 | [108120-warbrokers-io.json](./108120-warbrokers-io.json) |
 | Warbrush | 125661 | [125661-warbrush.json](./125661-warbrush.json) |
 | Warbyte: Operation Falcon | 261570 | [261570-warbyte-operation-falcon.json](./261570-warbyte-operation-falcon.json) |
-| Warcamp Rivals | 427845 | [427845-warcamp-rivals.json](./427845-warcamp-rivals.json) |
 | Warcana | 265477 | [265477-warcana.json](./265477-warcana.json) |
 | Warcana: Cat DLC | 357371 | [357371-warcana-cat-dlc.json](./357371-warcana-cat-dlc.json) |
 | Warcana: Dog DLC | 357370 | [357370-warcana-dog-dlc.json](./357370-warcana-dog-dlc.json) |
@@ -2825,7 +2824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Womb World | 138844 | [138844-water-womb-world.json](./138844-water-womb-world.json) |
 | Water Works | 419573 | [419573-water-works.json](./419573-water-works.json) |
 | Water You Doing? | 406878 | [406878-water-you-doing.json](./406878-water-you-doing.json) |
-| Water Zero | 427812 | [427812-water-zero.json](./427812-water-zero.json) |
 | Water: Transformer | 303048 | [303048-water-transformer.json](./303048-water-transformer.json) |
 | Water's Bounty | 414804 | [414804-waters-bounty.json](./414804-waters-bounty.json) |
 | Water's Fine | 134565 | [134565-waters-fine.json](./134565-waters-fine.json) |
@@ -3684,7 +3682,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weird Shit is Going to Happen | 240960 | [240960-weird-shit-is-going-to-happen.json](./240960-weird-shit-is-going-to-happen.json) |
 | Weird Simulator | 186470 | [186470-weird-simulator.json](./186470-weird-simulator.json) |
 | Weird Store | 252135 | [252135-weird-store.json](./252135-weird-store.json) |
-| Weird Store | 427788 | [427788-weird-store.json](./427788-weird-store.json) |
 | Weird War: The Unknown Episode of World War II | 129543 | [129543-weird-war-the-unknown-episode-of-world-war-ii.json](./129543-weird-war-the-unknown-episode-of-world-war-ii.json) |
 | Weird Water World | 409629 | [409629-weird-water-world.json](./409629-weird-water-world.json) |
 | Weird West: Definitive Edition | 250504 | [250504-weird-west-definitive-edition.json](./250504-weird-west-definitive-edition.json) |
@@ -6148,7 +6145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildbound | 347711 | [347711-wildbound.json](./347711-wildbound.json) |
 | Wildbus | 111358 | [111358-wildbus.json](./111358-wildbus.json) |
 | Wildcard | 235086 | [235086-wildcard.json](./235086-wildcard.json) |
-| Wildcard | 427890 | [427890-wildcard.json](./427890-wildcard.json) |
 | Wildcat Gun Machine | 139676 | [139676-wildcat-gun-machine.json](./139676-wildcat-gun-machine.json) |
 | Wildcat Snack Attack | 338366 | [338366-wildcat-snack-attack.json](./338366-wildcat-snack-attack.json) |
 | Wildcatting | 42131 | [42131-wildcatting.json](./42131-wildcatting.json) |
@@ -6973,7 +6969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winter Quackdown | 384285 | [384285-winter-quackdown.json](./384285-winter-quackdown.json) |
 | Winter Resort RPG | 411880 | [411880-winter-resort-rpg.json](./411880-winter-resort-rpg.json) |
 | Winter Resort Simulator 2: Riedstein | 216826 | [216826-winter-resort-simulator-2-riedstein.json](./216826-winter-resort-simulator-2-riedstein.json) |
-| Winter Resort Simulator 3 | 427869 | [427869-winter-resort-simulator-3.json](./427869-winter-resort-simulator-3.json) |
 | Winter Resort Simulator Season 2 | 141268 | [141268-winter-resort-simulator-season-2.json](./141268-winter-resort-simulator-season-2.json) |
 | Winter Resort Simulator Season 2: Content Pack | 226882 | [226882-winter-resort-simulator-season-2-content-pack.json](./226882-winter-resort-simulator-season-2-content-pack.json) |
 | Winter Resort Simulator Season 2: TechnoAlpin - Snow Expert Pack | 226883 | [226883-winter-resort-simulator-season-2-technoalpin-snow-expert-pack.json](./226883-winter-resort-simulator-season-2-technoalpin-snow-expert-pack.json) |
@@ -9050,7 +9045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Working Stiffs | 281335 | [281335-working-stiffs.json](./281335-working-stiffs.json) |
 | Working Through The End | 388180 | [388180-working-through-the-end.json](./388180-working-through-the-end.json) |
 | Working Tidal | 176142 | [176142-working-tidal.json](./176142-working-tidal.json) |
-| Working with Montabi | 427899 | [427899-working-with-montabi.json](./427899-working-with-montabi.json) |
 | Working Woman Barbie | 144856 | [144856-working-woman-barbie.json](./144856-working-woman-barbie.json) |
 | Working Zombies | 133499 | [133499-working-zombies.json](./133499-working-zombies.json) |
 | Working95 | 412562 | [412562-working95.json](./412562-working95.json) |
@@ -10207,7 +10201,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worth Life | 152369 | [152369-worth-life.json](./152369-worth-life.json) |
 | Worth Waiting | 177364 | [177364-worth-waiting.json](./177364-worth-waiting.json) |
 | Worthy Opponent | 70275 | [70275-worthy-opponent.json](./70275-worthy-opponent.json) |
-| Worthy or Not | 427705 | [427705-worthy-or-not.json](./427705-worthy-or-not.json) |
 | WortWechsel | 58232 | [58232-wortwechsel.json](./58232-wortwechsel.json) |
 | Woten | 107584 | [107584-woten.json](./107584-woten.json) |
 | Woten DX: Traveller's Dream | 220723 | [220723-woten-dx-travellers-dream.json](./220723-woten-dx-travellers-dream.json) |
