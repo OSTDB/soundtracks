@@ -928,6 +928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokai Jiken Aratamegata no Kobanashi | 77369 | [77369-yokai-jiken-aratamegata-no-kobanashi.json](./77369-yokai-jiken-aratamegata-no-kobanashi.json) |
 | Yokai Kitchen | 137883 | [137883-yokai-kitchen.json](./137883-yokai-kitchen.json) |
 | Yokai Landlord: Monster Mystery! | 331591 | [331591-yokai-landlord-monster-mystery.json](./331591-yokai-landlord-monster-mystery.json) |
+| Yokai Mart | 434938 | [434938-yokai-mart.json](./434938-yokai-mart.json) |
 | Yokai Mask | 110229 | [110229-yokai-mask.json](./110229-yokai-mask.json) |
 | Yokai Memory | 124584 | [124584-yokai-memory.json](./124584-yokai-memory.json) |
 | Yokai Moon | 183511 | [183511-yokai-moon.json](./183511-yokai-moon.json) |
@@ -1525,7 +1526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youmu's Cube Adventure | 365153 | [365153-youmus-cube-adventure.json](./365153-youmus-cube-adventure.json) |
 | Young Archaeologist | 155831 | [155831-young-archaeologist.json](./155831-young-archaeologist.json) |
 | Young Bird Endless Flight | 333526 | [333526-young-bird-endless-flight.json](./333526-young-bird-endless-flight.json) |
-| Young Cathedral | 427574 | [427574-young-cathedral.json](./427574-young-cathedral.json) |
 | Young Conker | 330693 | [330693-young-conker.json](./330693-young-conker.json) |
 | Young Detective | 196304 | [196304-young-detective.json](./196304-young-detective.json) |
 | Young Detectives: Animals | 312509 | [312509-young-detectives-animals.json](./312509-young-detectives-animals.json) |
