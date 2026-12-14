@@ -776,7 +776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madness Project Nexus: Legacy of the S-3LF Eater | 269488 | [269488-madness-project-nexus-legacy-of-the-s-3lf-eater.json](./269488-madness-project-nexus-legacy-of-the-s-3lf-eater.json) |
 | Madness Regent | 58358 | [58358-madness-regent.json](./58358-madness-regent.json) |
 | Madness Retaliation | 123425 | [123425-madness-retaliation.json](./123425-madness-retaliation.json) |
-| Madness Road: Reborn | 427859 | [427859-madness-road-reborn.json](./427859-madness-road-reborn.json) |
 | Madness Robots | 155743 | [155743-madness-robots.json](./155743-madness-robots.json) |
 | Madness Starts Young | 386873 | [386873-madness-starts-young.json](./386873-madness-starts-young.json) |
 | Madness Survivors: A Case Gone Dark | 420334 | [420334-madness-survivors-a-case-gone-dark.json](./420334-madness-survivors-a-case-gone-dark.json) |
@@ -1740,7 +1739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magical Harvest | 197156 | [197156-magical-harvest.json](./197156-magical-harvest.json) |
 | Magical Hat | 137515 | [137515-magical-hat.json](./137515-magical-hat.json) |
 | Magical Hat no Buttobi Turbo! Daibouken | 4472 | [4472-magical-hat-no-buttobi-turbo-daibouken.json](./4472-magical-hat-no-buttobi-turbo-daibouken.json) |
-| Magical Hero Girl Shot! | 427719 | [427719-magical-hero-girl-shot.json](./427719-magical-hero-girl-shot.json) |
 | Magical Hike | 264592 | [264592-magical-hike.json](./264592-magical-hike.json) |
 | Magical Hop | 133623 | [133623-magical-hop.json](./133623-magical-hop.json) |
 | Magical Houshin | 248471 | [248471-magical-houshin.json](./248471-magical-houshin.json) |
@@ -2092,7 +2090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magnus Failure | 154243 | [154243-magnus-failure.json](./154243-magnus-failure.json) |
 | Magnus Imago | 188683 | [188683-magnus-imago.json](./188683-magnus-imago.json) |
 | Magnus Kingdom of Chess | 103897 | [103897-magnus-kingdom-of-chess.json](./103897-magnus-kingdom-of-chess.json) |
-| Magnus Onus | 427862 | [427862-magnus-onus.json](./427862-magnus-onus.json) |
 | Magnus Positive Phototaxis | 217094 | [217094-magnus-positive-phototaxis.json](./217094-magnus-positive-phototaxis.json) |
 | Magnus Trainer - Learn & Train Chess | 95800 | [95800-magnus-trainer-learn-and-train-chess.json](./95800-magnus-trainer-learn-and-train-chess.json) |
 | Magnus Trilogy | 297726 | [297726-magnus-trilogy.json](./297726-magnus-trilogy.json) |
@@ -2484,7 +2481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maid Cafe Coop | 381636 | [381636-maid-cafe-coop.json](./381636-maid-cafe-coop.json) |
 | Maid Cafe on Electric Street | 302952 | [302952-maid-cafe-on-electric-street.json](./302952-maid-cafe-on-electric-street.json) |
 | Maid Cafe Simulator | 393665 | [393665-maid-cafe-simulator.json](./393665-maid-cafe-simulator.json) |
-| Maid Cafe Simulator: Jersey Maid Uniform (Yuki) | 427873 | [427873-maid-cafe-simulator-jersey-maid-uniform-yuki.json](./427873-maid-cafe-simulator-jersey-maid-uniform-yuki.json) |
 | Maid Cafe: Delightful Sins Comics | 265610 | [265610-maid-cafe-delightful-sins-comics.json](./265610-maid-cafe-delightful-sins-comics.json) |
 | Maid Cafe: Full Service | 204946 | [204946-maid-cafe-full-service.json](./204946-maid-cafe-full-service.json) |
 | Maid Cafe: Maid Girls Comics | 265331 | [265331-maid-cafe-maid-girls-comics.json](./265331-maid-cafe-maid-girls-comics.json) |
@@ -3003,7 +2999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MakeRoom | 235552 | [235552-makeroom.json](./235552-makeroom.json) |
 | Makeruna! Makendo 2: Kimero Yokai Souri | 38265 | [38265-makeruna-makendo-2-kimero-yokai-souri.json](./38265-makeruna-makendo-2-kimero-yokai-souri.json) |
 | Makeruna! Makendou Z | 64091 | [64091-makeruna-makendou-z.json](./64091-makeruna-makendou-z.json) |
-| MakeShift Mayhem | 427837 | [427837-makeshift-mayhem.json](./427837-makeshift-mayhem.json) |
 | Makeup Artist | 400056 | [400056-makeup-artist.json](./400056-makeup-artist.json) |
 | Makeup ASMR: Makeover Story | 355866 | [355866-makeup-asmr-makeover-story.json](./355866-makeup-asmr-makeover-story.json) |
 | Makeup Girls - Wedding Dress Up & Make Up Game for girls, by Pazu | 107072 | [107072-makeup-girls-wedding-dress-up-and-make-up-game-for-girls-by-pazu.json](./107072-makeup-girls-wedding-dress-up-and-make-up-game-for-girls-by-pazu.json) |
@@ -7213,7 +7208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze of Realities: Symphony of Invention - Collector's Edition | 289460 | [289460-maze-of-realities-symphony-of-invention-collectors-edition.json](./289460-maze-of-realities-symphony-of-invention-collectors-edition.json) |
 | Maze of Realities: Symphony of Invention DLC | 289859 | [289859-maze-of-realities-symphony-of-invention-dlc.json](./289859-maze-of-realities-symphony-of-invention-dlc.json) |
 | Maze of Realities: Synergy of Worlds - Collector's Edition | 341219 | [341219-maze-of-realities-synergy-of-worlds-collectors-edition.json](./341219-maze-of-realities-synergy-of-worlds-collectors-edition.json) |
-| Maze of Shadows | 427717 | [427717-maze-of-shadows.json](./427717-maze-of-shadows.json) |
 | Maze Of Tenfon: Chapter 1 | 411748 | [411748-maze-of-tenfon-chapter-1.json](./411748-maze-of-tenfon-chapter-1.json) |
 | Maze of Terror | 347485 | [347485-maze-of-terror.json](./347485-maze-of-terror.json) |
 | Maze of the Gamja | 211920 | [211920-maze-of-the-gamja.json](./211920-maze-of-the-gamja.json) |
@@ -13486,7 +13480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Military Action Pack Volume 1 | 80786 | [80786-military-action-pack-volume-1.json](./80786-military-action-pack-volume-1.json) |
 | Military Aircraft | 56664 | [56664-military-aircraft.json](./56664-military-aircraft.json) |
 | Military Attack | 215612 | [215612-military-attack.json](./215612-military-attack.json) |
-| Military Base Tidy Up | 427907 | [427907-military-base-tidy-up.json](./427907-military-base-tidy-up.json) |
 | Military Base War | 169447 | [169447-military-base-war.json](./169447-military-base-war.json) |
 | Military Battlefield: Enlisted | 404361 | [404361-military-battlefield-enlisted.json](./404361-military-battlefield-enlisted.json) |
 | Military Combat Shooter Desert War | 283276 | [283276-military-combat-shooter-desert-war.json](./283276-military-combat-shooter-desert-war.json) |
@@ -17002,7 +16995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moff Pac-Man | 214362 | [214362-moff-pac-man.json](./214362-moff-pac-man.json) |
 | Mofina Island | 230889 | [230889-mofina-island.json](./230889-mofina-island.json) |
 | Mofumofu Sensen | 205013 | [205013-mofumofu-sensen.json](./205013-mofumofu-sensen.json) |
-| Moga TD | 427882 | [427882-moga-td.json](./427882-moga-td.json) |
 | Moge | 422125 | [422125-moge.json](./422125-moge.json) |
 | Mogeko Castle | 213382 | [213382-mogeko-castle.json](./213382-mogeko-castle.json) |
 | Mogeko Castle | 61296 | [61296-mogeko-castle.json](./61296-mogeko-castle.json) |
@@ -19575,7 +19567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mori Adventures | 407351 | [407351-mori-adventures.json](./407351-mori-adventures.json) |
 | Mori and the Whisper | 118753 | [118753-mori-and-the-whisper.json](./118753-mori-and-the-whisper.json) |
 | Mori Carta | 212002 | [212002-mori-carta.json](./212002-mori-carta.json) |
-| Mori Hime | 427905 | [427905-mori-hime.json](./427905-mori-hime.json) |
 | Mori no Cafeteria: Oshare na Cafe Recipe | 273716 | [273716-mori-no-cafeteria-oshare-na-cafe-recipe.json](./273716-mori-no-cafeteria-oshare-na-cafe-recipe.json) |
 | Mori no Fantasy: Sekaiju no Densetsu | 220321 | [220321-mori-no-fantasy-sekaiju-no-densetsu.json](./220321-mori-no-fantasy-sekaiju-no-densetsu.json) |
 | Mori no Fukurou | 72270 | [72270-mori-no-fukurou.json](./72270-mori-no-fukurou.json) |
@@ -22335,7 +22326,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Muri | 16896 | [16896-muri.json](./16896-muri.json) |
 | Muri: Wildwoods | 324950 | [324950-muri-wildwoods.json](./324950-muri-wildwoods.json) |
 | Murica | 114890 | [114890-murica.json](./114890-murica.json) |
-| Murim Sect Leader | 427829 | [427829-murim-sect-leader.json](./427829-murim-sect-leader.json) |
 | Murim Survival | 336777 | [336777-murim-survival.json](./336777-murim-survival.json) |
 | Muritura | 422984 | [422984-muritura.json](./422984-muritura.json) |
 | Murk | 143924 | [143924-murk.json](./143924-murk.json) |
@@ -23513,7 +23503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Friend, Dysentery | 415805 | [415805-my-friend-dysentery.json](./415805-my-friend-dysentery.json) |
 | My Friend, the Catgirl | 239703 | [239703-my-friend-the-catgirl.json](./239703-my-friend-the-catgirl.json) |
 | My Friend, the Wickhorn | 415072 | [415072-my-friend-the-wickhorn.json](./415072-my-friend-the-wickhorn.json) |
-| My Friend's Hot Mom | 427885 | [427885-my-friends-hot-mom.json](./427885-my-friends-hot-mom.json) |
 | My Friendly Little Island | 251376 | [251376-my-friendly-little-island.json](./251376-my-friendly-little-island.json) |
 | My Friendly Little Island Deluxe | 415395 | [415395-my-friendly-little-island-deluxe.json](./415395-my-friendly-little-island-deluxe.json) |
 | My Friendly Neighborhood | 172023 | [172023-my-friendly-neighborhood.json](./172023-my-friendly-neighborhood.json) |
@@ -24000,7 +23989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Merry May with be | 408848 | [408848-my-merry-may-with-be.json](./408848-my-merry-may-with-be.json) |
 | My Merry Maybe | 247509 | [247509-my-merry-maybe.json](./247509-my-merry-maybe.json) |
 | My Meta Farm | 234837 | [234837-my-meta-farm.json](./234837-my-meta-farm.json) |
-| My MILF Neighbor: Hentai Puzzle | 427889 | [427889-my-milf-neighbor-hentai-puzzle.json](./427889-my-milf-neighbor-hentai-puzzle.json) |
 | My Military Life | 147549 | [147549-my-military-life.json](./147549-my-military-life.json) |
 | My Mind Ghost | 155856 | [155856-my-mind-ghost.json](./155856-my-mind-ghost.json) |
 | My Mine | 262896 | [262896-my-mine.json](./262896-my-mine.json) |
@@ -24599,8 +24587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Myastere -Ruins of Deazniff- | 145211 | [145211-myastere-ruins-of-deazniff.json](./145211-myastere-ruins-of-deazniff.json) |
 | MyBiz: Pomodoro Desk Tycoon | 405557 | [405557-mybiz-pomodoro-desk-tycoon.json](./405557-mybiz-pomodoro-desk-tycoon.json) |
 | MyBot | 128218 | [128218-mybot.json](./128218-mybot.json) |
-| Mycel Pipi | 427817 | [427817-mycel-pipi.json](./427817-mycel-pipi.json) |
-| Mycelarium | 427798 | [427798-mycelarium.json](./427798-mycelarium.json) |
 | Mycelium | 295350 | [295350-mycelium.json](./295350-mycelium.json) |
 | Mycelium | 309702 | [309702-mycelium.json](./309702-mycelium.json) |
 | Mycelium Conquest | 401813 | [401813-mycelium-conquest.json](./401813-mycelium-conquest.json) |
