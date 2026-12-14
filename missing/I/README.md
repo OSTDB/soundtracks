@@ -524,7 +524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Must Run | 42824 | [42824-i-must-run.json](./42824-i-must-run.json) |
 | I Need A Hero | 294890 | [294890-i-need-a-hero.json](./294890-i-need-a-hero.json) |
 | I Need a Name | 192971 | [192971-i-need-a-name.json](./192971-i-need-a-name.json) |
-| I Need Guan Guan | 427564 | [427564-i-need-guan-guan.json](./427564-i-need-guan-guan.json) |
 | I Need Space | 241369 | [241369-i-need-space.json](./241369-i-need-space.json) |
 | I Need to Find Lean in 60 Seconds Before I Die of Cardiac Arrest | 434680 | [434680-i-need-to-find-lean-in-60-seconds-before-i-die-of-cardiac-arrest.json](./434680-i-need-to-find-lean-in-60-seconds-before-i-die-of-cardiac-arrest.json) |
 | I Need to Fix My Dream Car (But I Work at a Junkyard) | 407176 | [407176-i-need-to-fix-my-dream-car-but-i-work-at-a-junkyard.json](./407176-i-need-to-fix-my-dream-car-but-i-work-at-a-junkyard.json) |
@@ -1829,7 +1828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Pocket Planet | 228031 | [228031-idle-pocket-planet.json](./228031-idle-pocket-planet.json) |
 | Idle Poker | 166816 | [166816-idle-poker.json](./166816-idle-poker.json) |
 | Idle Police Tycoon | 169900 | [169900-idle-police-tycoon.json](./169900-idle-police-tycoon.json) |
-| Idle Pop: Balloons | 427610 | [427610-idle-pop-balloons.json](./427610-idle-pop-balloons.json) |
 | Idle Portal Guardian | 118372 | [118372-idle-portal-guardian.json](./118372-idle-portal-guardian.json) |
 | Idle Power | 245351 | [245351-idle-power.json](./245351-idle-power.json) |
 | Idle Progress | 275942 | [275942-idle-progress.json](./275942-idle-progress.json) |
@@ -7413,7 +7411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isometric & Karate Exercise: Wii de Kotsuban Fitness | 134478 | [134478-isometric-and-karate-exercise-wii-de-kotsuban-fitness.json](./134478-isometric-and-karate-exercise-wii-de-kotsuban-fitness.json) |
 | Isometric Epilepsy | 108775 | [108775-isometric-epilepsy.json](./108775-isometric-epilepsy.json) |
 | Isometric Factories | 391647 | [391647-isometric-factories.json](./391647-isometric-factories.json) |
-| Isometric House Builder | 427642 | [427642-isometric-house-builder.json](./427642-isometric-house-builder.json) |
 | Isometric Nonogram | 155818 | [155818-isometric-nonogram.json](./155818-isometric-nonogram.json) |
 | Isometric Squares | 175356 | [175356-isometric-squares.json](./175356-isometric-squares.json) |
 | Isometric World | 204279 | [204279-isometric-world.json](./204279-isometric-world.json) |
