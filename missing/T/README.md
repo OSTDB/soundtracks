@@ -2597,7 +2597,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tap Master | 239038 | [239038-tap-master.json](./239038-tap-master.json) |
 | Tap Master: Mondrian | 333581 | [333581-tap-master-mondrian.json](./333581-tap-master-mondrian.json) |
 | Tap Monster Duel | 417909 | [417909-tap-monster-duel.json](./417909-tap-monster-duel.json) |
-| Tap Monster: Saga | 427945 | [427945-tap-monster-saga.json](./427945-tap-monster-saga.json) |
 | Tap My Katamari | 26991 | [26991-tap-my-katamari.json](./26991-tap-my-katamari.json) |
 | Tap Ninja | 193136 | [193136-tap-ninja.json](./193136-tap-ninja.json) |
 | Tap On Overlap | 194168 | [194168-tap-on-overlap.json](./194168-tap-on-overlap.json) |
@@ -4276,7 +4275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temple of Cerberus | 58117 | [58117-temple-of-cerberus.json](./58117-temple-of-cerberus.json) |
 | Temple of Chaos 2: Warped Reality | 313168 | [313168-temple-of-chaos-2-warped-reality.json](./313168-temple-of-chaos-2-warped-reality.json) |
 | Temple of Darkness | 247529 | [247529-temple-of-darkness.json](./247529-temple-of-darkness.json) |
-| Temple of Egmelitia | 427938 | [427938-temple-of-egmelitia.json](./427938-temple-of-egmelitia.json) |
 | Temple of Endless Night | 189895 | [189895-temple-of-endless-night.json](./189895-temple-of-endless-night.json) |
 | Temple of Horror | 213535 | [213535-temple-of-horror.json](./213535-temple-of-horror.json) |
 | Temple of Hue | 149533 | [149533-temple-of-hue.json](./149533-temple-of-hue.json) |
@@ -8086,7 +8084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Casino Collection: Ruleta, Vídeo Póker, Tragaperras, Craps, Baccarat, Five-Card Draw Poker, Texas hold 'em, Blackjack and Page One | 164725 | [164725-the-casino-collection-ruleta-video-poker-tragaperras-craps-baccarat-five-card-draw-poker-texas-hold-em-blackjack-and-page-one.json](./164725-the-casino-collection-ruleta-video-poker-tragaperras-craps-baccarat-five-card-draw-poker-texas-hold-em-blackjack-and-page-one.json) |
 | The Casino Empire | 257940 | [257940-the-casino-empire.json](./257940-the-casino-empire.json) |
 | The Casino: Roulette, Video Poker, Slot Machines, Craps, Baccarat | 147952 | [147952-the-casino-roulette-video-poker-slot-machines-craps-baccarat.json](./147952-the-casino-roulette-video-poker-slot-machines-craps-baccarat.json) |
-| The Casket of the Bygone Witch | 427940 | [427940-the-casket-of-the-bygone-witch.json](./427940-the-casket-of-the-bygone-witch.json) |
 | The Cassandra Galleries | 86022 | [86022-the-cassandra-galleries.json](./86022-the-cassandra-galleries.json) |
 | The Cassir Simulator | 155852 | [155852-the-cassir-simulator.json](./155852-the-cassir-simulator.json) |
 | The Casting of Frank Stone: Deluxe Edition | 331833 | [331833-the-casting-of-frank-stone-deluxe-edition.json](./331833-the-casting-of-frank-stone-deluxe-edition.json) |
@@ -34892,7 +34889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treasure Hunt | 293981 | [293981-treasure-hunt.json](./293981-treasure-hunt.json) |
 | Treasure Hunt | 333479 | [333479-treasure-hunt.json](./333479-treasure-hunt.json) |
 | Treasure Hunt | 366840 | [366840-treasure-hunt.json](./366840-treasure-hunt.json) |
-| Treasure Hunt Dungeon | 427934 | [427934-treasure-hunt-dungeon.json](./427934-treasure-hunt-dungeon.json) |
 | Treasure Hunt Girl | 270114 | [270114-treasure-hunt-girl.json](./270114-treasure-hunt-girl.json) |
 | Treasure Hunt on a World Trip | 310442 | [310442-treasure-hunt-on-a-world-trip.json](./310442-treasure-hunt-on-a-world-trip.json) |
 | Treasure Hunt VR | 51741 | [51741-treasure-hunt-vr.json](./51741-treasure-hunt-vr.json) |
