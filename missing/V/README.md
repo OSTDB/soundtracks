@@ -4040,6 +4040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voltage Fighter Gowcaizer | 39590 | [39590-voltage-fighter-gowcaizer.json](./39590-voltage-fighter-gowcaizer.json) |
 | Voltage High Society | 208420 | [208420-voltage-high-society.json](./208420-voltage-high-society.json) |
 | Voltage Vamp | 401927 | [401927-voltage-vamp.json](./401927-voltage-vamp.json) |
+| Voltage Veil | 435248 | [435248-voltage-veil.json](./435248-voltage-veil.json) |
 | Voltage: Episode 2 | 170303 | [170303-voltage-episode-2.json](./170303-voltage-episode-2.json) |
 | Voltage: Super Retro | 170188 | [170188-voltage-super-retro.json](./170188-voltage-super-retro.json) |
 | VoltAge:Genesis | 135320 | [135320-voltage-genesis.json](./135320-voltage-genesis.json) |
