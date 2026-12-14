@@ -5464,7 +5464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knock Out Walls | 263802 | [263802-knock-out-walls.json](./263802-knock-out-walls.json) |
 | Knock Out!! | 40231 | [40231-knock-out.json](./40231-knock-out.json) |
 | Knock the Bloody Door Down | 244568 | [244568-knock-the-bloody-door-down.json](./244568-knock-the-bloody-door-down.json) |
-| Knock Time | 427560 | [427560-knock-time.json](./427560-knock-time.json) |
 | Knock Twice | 426213 | [426213-knock-twice.json](./426213-knock-twice.json) |
 | Knock-a-Block | 58171 | [58171-knock-a-block.json](./58171-knock-a-block.json) |
 | Knock-Em Out Boxing | 375726 | [375726-knock-em-out-boxing.json](./375726-knock-em-out-boxing.json) |
@@ -5701,7 +5700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koezaru wa Akai Hana: Taiga ha Mirai wo Tsumugu | 222117 | [222117-koezaru-wa-akai-hana-taiga-ha-mirai-wo-tsumugu.json](./222117-koezaru-wa-akai-hana-taiga-ha-mirai-wo-tsumugu.json) |
 | KOF Chronicle | 117502 | [117502-kof-chronicle.json](./117502-kof-chronicle.json) |
 | KOF X Garou Densetsu | 63832 | [63832-kof-x-garou-densetsu.json](./63832-kof-x-garou-densetsu.json) |
-| KOF: Legend | 427525 | [427525-kof-legend.json](./427525-kof-legend.json) |
 | Koffi Yellow Copter | 40797 | [40797-koffi-yellow-copter.json](./40797-koffi-yellow-copter.json) |
 | Kofi Quest | 212631 | [212631-kofi-quest.json](./212631-kofi-quest.json) |
 | Kofi Quest: Alpha MOD | 83567 | [83567-kofi-quest-alpha-mod.json](./83567-kofi-quest-alpha-mod.json) |
