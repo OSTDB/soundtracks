@@ -18897,7 +18897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drema | 157383 | [157383-drema.json](./157383-drema.json) |
 | Dremica | 393655 | [393655-dremica.json](./393655-dremica.json) |
 | Drench | 289826 | [289826-drench.json](./289826-drench.json) |
-| Drenched | 427315 | [427315-drenched.json](./427315-drenched.json) |
 | Dresden Files Cooperative Card Game: Dead Ends | 170488 | [170488-dresden-files-cooperative-card-game-dead-ends.json](./170488-dresden-files-cooperative-card-game-dead-ends.json) |
 | Dresden Files Cooperative Card Game: Fan Favorites | 266499 | [266499-dresden-files-cooperative-card-game-fan-favorites.json](./266499-dresden-files-cooperative-card-game-fan-favorites.json) |
 | Dresden Files Cooperative Card Game: Helping Hands | 170491 | [170491-dresden-files-cooperative-card-game-helping-hands.json](./170491-dresden-files-cooperative-card-game-helping-hands.json) |
