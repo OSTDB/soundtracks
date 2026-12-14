@@ -858,6 +858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odoya | 294958 | [294958-odoya.json](./294958-odoya.json) |
 | Odra Online | 337358 | [337358-odra-online.json](./337358-odra-online.json) |
 | Ody Mos | 201497 | [201497-ody-mos.json](./201497-ody-mos.json) |
+| Odynloc | 435262 | [435262-odynloc.json](./435262-odynloc.json) |
 | Odyssee | 96469 | [96469-odyssee.json](./96469-odyssee.json) |
 | Odyssee Die | 356843 | [356843-odyssee-die.json](./356843-odyssee-die.json) |
 | Odyssée Numérique | 242946 | [242946-odyssee-numerique.json](./242946-odyssee-numerique.json) |
