@@ -3981,6 +3981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom of Maverta | 181074 | [181074-kingdom-of-maverta.json](./181074-kingdom-of-maverta.json) |
 | Kingdom of Night | 117531 | [117531-kingdom-of-night.json](./117531-kingdom-of-night.json) |
 | Kingdom of Nyabur: The Shattered Realm | 217501 | [217501-kingdom-of-nyabur-the-shattered-realm.json](./217501-kingdom-of-nyabur-the-shattered-realm.json) |
+| Kingdom of Ousia | 435240 | [435240-kingdom-of-ousia.json](./435240-kingdom-of-ousia.json) |
 | Kingdom of Paradise | 259656 | [259656-kingdom-of-paradise.json](./259656-kingdom-of-paradise.json) |
 | Kingdom of Paradise | 42878 | [42878-kingdom-of-paradise.json](./42878-kingdom-of-paradise.json) |
 | Kingdom Of Peace | 295775 | [295775-kingdom-of-peace.json](./295775-kingdom-of-peace.json) |
@@ -5023,6 +5024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knack' den Code | 78097 | [78097-knack-den-code.json](./78097-knack-den-code.json) |
 | Knack's Quest | 62659 | [62659-knacks-quest.json](./62659-knacks-quest.json) |
 | Knaddskogen | 179866 | [179866-knaddskogen.json](./179866-knaddskogen.json) |
+| Knaights | 435261 | [435261-knaights.json](./435261-knaights.json) |
 | Knee Deep in the UnDead | 312241 | [312241-knee-deep-in-the-undead.json](./312241-knee-deep-in-the-undead.json) |
 | Knee Slide | 407059 | [407059-knee-slide.json](./407059-knee-slide.json) |
 | Knee-deep in 2023 | 261822 | [261822-knee-deep-in-2023.json](./261822-knee-deep-in-2023.json) |
