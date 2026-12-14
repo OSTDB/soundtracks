@@ -940,6 +940,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dance Station Stepper | 141588 | [141588-dance-station-stepper.json](./141588-dance-station-stepper.json) |
 | Dance Studio VR | 74610 | [74610-dance-studio-vr.json](./74610-dance-studio-vr.json) |
 | Dance Summit 2001: Bust a Move | 72953 | [72953-dance-summit-2001-bust-a-move.json](./72953-dance-summit-2001-bust-a-move.json) |
+| Dance the Dead Awake | 434255 | [434255-dance-the-dead-awake.json](./434255-dance-the-dead-awake.json) |
 | Dance To Heck | 338863 | [338863-dance-to-heck.json](./338863-dance-to-heck.json) |
 | Dance to the Finish | 178595 | [178595-dance-to-the-finish.json](./178595-dance-to-the-finish.json) |
 | Dance Trips | 263697 | [263697-dance-trips.json](./263697-dance-trips.json) |
@@ -1084,6 +1085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dangan | 246216 | [246216-dangan.json](./246216-dangan.json) |
 | Dangan GB | 116963 | [116963-dangan-gb.json](./116963-dangan-gb.json) |
 | Dangan GB2 | 279666 | [279666-dangan-gb2.json](./279666-dangan-gb2.json) |
+| Dangan Objects | 434282 | [434282-dangan-objects.json](./434282-dangan-objects.json) |
 | Danganronpa 1-2 Reload | 42914 | [42914-danganronpa-1-2-reload.json](./42914-danganronpa-1-2-reload.json) |
 | Danganronpa 2: Goodbye Despair - Anniversary Edition | 152400 | [152400-danganronpa-2-goodbye-despair-anniversary-edition.json](./152400-danganronpa-2-goodbye-despair-anniversary-edition.json) |
 | Danganronpa 2x2 | 366895 | [366895-danganronpa-2x2.json](./366895-danganronpa-2x2.json) |
@@ -13022,6 +13024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DNA | 126523 | [126523-dna.json](./126523-dna.json) |
 | DNA 1: Finale | 311106 | [311106-dna-1-finale.json](./311106-dna-1-finale.json) |
 | DNA Farm | 137533 | [137533-dna-farm.json](./137533-dna-farm.json) |
+| DNA Fight | 434258 | [434258-dna-fight.json](./434258-dna-fight.json) |
 | DNA Nemesis | 415147 | [415147-dna-nemesis.json](./415147-dna-nemesis.json) |
 | DNA Subject: Lucy | 307053 | [307053-dna-subject-lucy.json](./307053-dna-subject-lucy.json) |
 | DNA Warrior | 60689 | [60689-dna-warrior.json](./60689-dna-warrior.json) |
@@ -13195,6 +13198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Docking Sequence | 197979 | [197979-docking-sequence.json](./197979-docking-sequence.json) |
 | Docking Ships | 250787 | [250787-docking-ships.json](./250787-docking-ships.json) |
 | Dockside Dreams: Fish & Cook Simulator | 373015 | [373015-dockside-dreams-fish-and-cook-simulator.json](./373015-dockside-dreams-fish-and-cook-simulator.json) |
+| Docksies | 434289 | [434289-docksies.json](./434289-docksies.json) |
 | DockYard | 161524 | [161524-dockyard.json](./161524-dockyard.json) |
 | Docomodake Boing! | 72973 | [72973-docomodake-boing.json](./72973-docomodake-boing.json) |
 | Doctor Arcana and The Secret of Shadowspire | 271076 | [271076-doctor-arcana-and-the-secret-of-shadowspire.json](./271076-doctor-arcana-and-the-secret-of-shadowspire.json) |
