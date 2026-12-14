@@ -1505,6 +1505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game of Puzzles: Nature | 292706 | [292706-game-of-puzzles-nature.json](./292706-game-of-puzzles-nature.json) |
 | Game of Puzzles: Slavic Mythology | 163415 | [163415-game-of-puzzles-slavic-mythology.json](./163415-game-of-puzzles-slavic-mythology.json) |
 | Game of Puzzles: Space | 129438 | [129438-game-of-puzzles-space.json](./129438-game-of-puzzles-space.json) |
+| Game of Rebirth | 435427 | [435427-game-of-rebirth.json](./435427-game-of-rebirth.json) |
 | Game of Roads | 174364 | [174364-game-of-roads.json](./174364-game-of-roads.json) |
 | Game of Rollink | 244662 | [244662-game-of-rollink.json](./244662-game-of-rollink.json) |
 | Game of Seven | 199468 | [199468-game-of-seven.json](./199468-game-of-seven.json) |
