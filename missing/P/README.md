@@ -1146,7 +1146,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palisade Guardian | 387946 | [387946-palisade-guardian.json](./387946-palisade-guardian.json) |
 | Palitoman Adventure | 408085 | [408085-palitoman-adventure.json](./408085-palitoman-adventure.json) |
 | Palitron | 58199 | [58199-palitron.json](./58199-palitron.json) |
-| Palix Transit | 427936 | [427936-palix-transit.json](./427936-palix-transit.json) |
 | Palladise Island | 153066 | [153066-palladise-island.json](./153066-palladise-island.json) |
 | Palladise Island: Legendary Space | 228089 | [228089-palladise-island-legendary-space.json](./228089-palladise-island-legendary-space.json) |
 | Palladium | 250813 | [250813-palladium.json](./250813-palladium.json) |
