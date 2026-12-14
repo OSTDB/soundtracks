@@ -1414,6 +1414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dare ga Humpty wo Koroshita no?: Lizzie, Futatabi Tantei ni Naru | 299694 | [299694-dare-ga-humpty-wo-koroshita-no-lizzie-futatabi-tantei-ni-naru.json](./299694-dare-ga-humpty-wo-koroshita-no-lizzie-futatabi-tantei-ni-naru.json) |
 | Dare mo ga Kanojo o Neratteru. | 82976 | [82976-dare-mo-ga-kanojo-o-neratteru.json](./82976-dare-mo-ga-kanojo-o-neratteru.json) |
 | Dare to Desire: Season 1 | 258830 | [258830-dare-to-desire-season-1.json](./258830-dare-to-desire-season-1.json) |
+| Dare to Doku | 434926 | [434926-dare-to-doku.json](./434926-dare-to-doku.json) |
 | Dare to Dream | 272163 | [272163-dare-to-dream.json](./272163-dare-to-dream.json) |
 | Dare to Dream | 57598 | [57598-dare-to-dream.json](./57598-dare-to-dream.json) |
 | Dare to Fly | 52184 | [52184-dare-to-fly.json](./52184-dare-to-fly.json) |
@@ -4073,6 +4074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Earth | 239453 | [239453-dead-earth.json](./239453-dead-earth.json) |
 | Dead Earth Zombies | 188672 | [188672-dead-earth-zombies.json](./188672-dead-earth-zombies.json) |
 | Dead Earth: Combat Shooter 3D | 246597 | [246597-dead-earth-combat-shooter-3d.json](./246597-dead-earth-combat-shooter-3d.json) |
+| Dead East | 434940 | [434940-dead-east.json](./434940-dead-east.json) |
 | Dead Echo | 410377 | [410377-dead-echo.json](./410377-dead-echo.json) |
 | Dead Effect | 17159 | [17159-dead-effect.json](./17159-dead-effect.json) |
 | Dead Effect 2 | 18078 | [18078-dead-effect-2.json](./18078-dead-effect-2.json) |
@@ -5390,6 +5392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Stare | 176220 | [176220-death-stare.json](./176220-death-stare.json) |
 | Death Stranding 2: On the Beach - Collector’s Edition | 412680 | [412680-death-stranding-2-on-the-beach-collector-s-edition.json](./412680-death-stranding-2-on-the-beach-collector-s-edition.json) |
 | Death Stranding 2: On The Beach - Digital Deluxe Edition | 350752 | [350752-death-stranding-2-on-the-beach-digital-deluxe-edition.json](./350752-death-stranding-2-on-the-beach-digital-deluxe-edition.json) |
+| Death Stranding Collection | 434737 | [434737-death-stranding-collection.json](./434737-death-stranding-collection.json) |
 | Death Stranding: Collector's Edition | 134230 | [134230-death-stranding-collectors-edition.json](./134230-death-stranding-collectors-edition.json) |
 | Death Stranding: Digital Deluxe Edition | 136160 | [136160-death-stranding-digital-deluxe-edition.json](./136160-death-stranding-digital-deluxe-edition.json) |
 | Death Stranding: Director's Cut | 152063 | [152063-death-stranding-directors-cut.json](./152063-death-stranding-directors-cut.json) |
@@ -13093,6 +13096,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Do Not Disturb | 398024 | [398024-do-not-disturb.json](./398024-do-not-disturb.json) |
 | Do Not Disturb! | 433828 | [433828-do-not-disturb.json](./433828-do-not-disturb.json) |
 | Do not Donut. | 208474 | [208474-do-not-donut.json](./208474-do-not-donut.json) |
+| Do NOT Drop It! | 434726 | [434726-do-not-drop-it.json](./434726-do-not-drop-it.json) |
 | Do Not Enter | 393492 | [393492-do-not-enter.json](./393492-do-not-enter.json) |
 | Do Not Fall | 36154 | [36154-do-not-fall.json](./36154-do-not-fall.json) |
 | Do Not Fall: Run For Your Drink | 233278 | [233278-do-not-fall-run-for-your-drink.json](./233278-do-not-fall-run-for-your-drink.json) |
