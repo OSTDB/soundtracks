@@ -5582,6 +5582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Armada | 43297 | [43297-final-armada.json](./43297-final-armada.json) |
 | Final Assault | 39115 | [39115-final-assault.json](./39115-final-assault.json) |
 | Final Assault | 94615 | [94615-final-assault.json](./94615-final-assault.json) |
+| Final Assembly | 435238 | [435238-final-assembly.json](./435238-final-assembly.json) |
 | Final B Cut | 255424 | [255424-final-b-cut.json](./255424-final-b-cut.json) |
 | Final Battle | 76376 | [76376-final-battle.json](./76376-final-battle.json) |
 | Final Battle in Zhifudao | 415755 | [415755-final-battle-in-zhifudao.json](./415755-final-battle-in-zhifudao.json) |
@@ -7786,6 +7787,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fishy Dish | 383960 | [383960-fishy-dish.json](./383960-fishy-dish.json) |
 | Fishy Dungeon Delving | 230917 | [230917-fishy-dungeon-delving.json](./230917-fishy-dungeon-delving.json) |
 | Fishy Escape | 326546 | [326546-fishy-escape.json](./326546-fishy-escape.json) |
+| Fishy Ring | 435249 | [435249-fishy-ring.json](./435249-fishy-ring.json) |
 | FishyFishy | 421537 | [421537-fishyfishy.json](./421537-fishyfishy.json) |
 | Fishyphus | 265828 | [265828-fishyphus.json](./265828-fishyphus.json) |
 | Fisk | 81089 | [81089-fisk.json](./81089-fisk.json) |
@@ -8261,6 +8263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fives | 397478 | [397478-fives.json](./397478-fives.json) |
 | FiveSeven | 222727 | [222727-fiveseven.json](./222727-fiveseven.json) |
 | Fivies | 220343 | [220343-fivies.json](./220343-fivies.json) |
+| Fivilyn | 435266 | [435266-fivilyn.json](./435266-fivilyn.json) |
 | Fix and Clerk | 390837 | [390837-fix-and-clerk.json](./390837-fix-and-clerk.json) |
 | Fix and Foxi: Episode 1 - Lupo | 208380 | [208380-fix-and-foxi-episode-1-lupo.json](./208380-fix-and-foxi-episode-1-lupo.json) |
 | Fix EV3 Rover | 104002 | [104002-fix-ev3-rover.json](./104002-fix-ev3-rover.json) |
@@ -9005,6 +9008,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flight Simulator Pro 2024 | 315896 | [315896-flight-simulator-pro-2024.json](./315896-flight-simulator-pro-2024.json) |
 | Flight Simulator With Torpedo Attack | 41751 | [41751-flight-simulator-with-torpedo-attack.json](./41751-flight-simulator-with-torpedo-attack.json) |
 | Flight Simulator: VR | 30047 | [30047-flight-simulator-vr.json](./30047-flight-simulator-vr.json) |
+| Flight South: Northern Expedition | 435219 | [435219-flight-south-northern-expedition.json](./435219-flight-south-northern-expedition.json) |
 | Flight Squadron | 69887 | [69887-flight-squadron.json](./69887-flight-squadron.json) |
 | Flight Time | 347681 | [347681-flight-time.json](./347681-flight-time.json) |
 | Flight Unlimited | 3352 | [3352-flight-unlimited.json](./3352-flight-unlimited.json) |
@@ -9027,6 +9031,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flightless Star | 320085 | [320085-flightless-star.json](./320085-flightless-star.json) |
 | Flightmare | 267469 | [267469-flightmare.json](./267469-flightmare.json) |
 | Flightmare | 97024 | [97024-flightmare.json](./97024-flightmare.json) |
+| Flightopedia: Legacy Wings | 435254 | [435254-flightopedia-legacy-wings.json](./435254-flightopedia-legacy-wings.json) |
 | Flightpath | 208658 | [208658-flightpath.json](./208658-flightpath.json) |
 | Flightpath: Adventures in Venaris | 294233 | [294233-flightpath-adventures-in-venaris.json](./294233-flightpath-adventures-in-venaris.json) |
 | Flights of Fancy | 176954 | [176954-flights-of-fancy.json](./176954-flights-of-fancy.json) |
