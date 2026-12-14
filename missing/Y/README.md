@@ -382,6 +382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yarn | 294503 | [294503-yarn.json](./294503-yarn.json) |
 | Yarn | 294504 | [294504-yarn.json](./294504-yarn.json) |
 | Yarn Guardians | 302413 | [302413-yarn-guardians.json](./302413-yarn-guardians.json) |
+| Yarn to Art: The Originals | 434247 | [434247-yarn-to-art-the-originals.json](./434247-yarn-to-art-the-originals.json) |
 | Yarne | 145416 | [145416-yarne.json](./145416-yarne.json) |
 | Yarntown | 135927 | [135927-yarntown.json](./135927-yarntown.json) |
 | Yaroze Rally | 296014 | [296014-yaroze-rally.json](./296014-yaroze-rally.json) |
