@@ -6842,6 +6842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ironclad | 66823 | [66823-ironclad.json](./66823-ironclad.json) |
 | Ironclad Tactics: Deluxe Edition | 51849 | [51849-ironclad-tactics-deluxe-edition.json](./51849-ironclad-tactics-deluxe-edition.json) |
 | Ironclads 2: Caroline Islands War 1885 | 51941 | [51941-ironclads-2-caroline-islands-war-1885.json](./51941-ironclads-2-caroline-islands-war-1885.json) |
+| Ironclads 3 | 435258 | [435258-ironclads-3.json](./435258-ironclads-3.json) |
 | Ironclads Anthology | 50855 | [50855-ironclads-anthology.json](./50855-ironclads-anthology.json) |
 | Ironclads: American Civil War | 16150 | [16150-ironclads-american-civil-war.json](./16150-ironclads-american-civil-war.json) |
 | Ironclads: Anglo Russian War 1866 | 16156 | [16156-ironclads-anglo-russian-war-1866.json](./16156-ironclads-anglo-russian-war-1866.json) |
