@@ -2556,7 +2556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leaks In Space | 369563 | [369563-leaks-in-space.json](./369563-leaks-in-space.json) |
 | Leaky Business | 397739 | [397739-leaky-business.json](./397739-leaky-business.json) |
 | Leaky World | 387937 | [387937-leaky-world.json](./387937-leaky-world.json) |
-| Lean Into the Swarm | 427553 | [427553-lean-into-the-swarm.json](./427553-lean-into-the-swarm.json) |
 | Lean Simulator: Desperation | 308687 | [308687-lean-simulator-desperation.json](./308687-lean-simulator-desperation.json) |
 | Leander | 12173 | [12173-leander.json](./12173-leander.json) |
 | Leann sins | 367286 | [367286-leann-sins.json](./367286-leann-sins.json) |
@@ -2831,7 +2830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lefties' Righteous Arcade Emporium | 289305 | [289305-lefties-righteous-arcade-emporium.json](./289305-lefties-righteous-arcade-emporium.json) |
 | Leftovers | 221977 | [221977-leftovers.json](./221977-leftovers.json) |
 | Leftovers KO! | 332912 | [332912-leftovers-ko.json](./332912-leftovers-ko.json) |
-| Leftovers: Last Fridge Standing | 427696 | [427696-leftovers-last-fridge-standing.json](./427696-leftovers-last-fridge-standing.json) |
 | LeftRedRightBlue | 328175 | [328175-leftredrightblue.json](./328175-leftredrightblue.json) |
 | LeftWay | 52279 | [52279-leftway.json](./52279-leftway.json) |
 | LeftWay 2 | 158798 | [158798-leftway-2.json](./158798-leftway-2.json) |
@@ -2867,7 +2865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legacy of Ashes | 384742 | [384742-legacy-of-ashes.json](./384742-legacy-of-ashes.json) |
 | Legacy of Datura | 168120 | [168120-legacy-of-datura.json](./168120-legacy-of-datura.json) |
 | Legacy of Defense | 345015 | [345015-legacy-of-defense.json](./345015-legacy-of-defense.json) |
-| Legacy of Defense: Hero Pack | 427515 | [427515-legacy-of-defense-hero-pack.json](./427515-legacy-of-defense-hero-pack.json) |
 | Legacy of Destiny | 108695 | [108695-legacy-of-destiny.json](./108695-legacy-of-destiny.json) |
 | Legacy of Discord: Furious Wings | 78668 | [78668-legacy-of-discord-furious-wings.json](./78668-legacy-of-discord-furious-wings.json) |
 | Legacy of Epstein: Bad Omen | 244478 | [244478-legacy-of-epstein-bad-omen.json](./244478-legacy-of-epstein-bad-omen.json) |
@@ -4228,7 +4225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let's Build a Garden | 340914 | [340914-lets-build-a-garden.json](./340914-lets-build-a-garden.json) |
 | Let's Build a Zoo | 146395 | [146395-lets-build-a-zoo.json](./146395-lets-build-a-zoo.json) |
 | Let's Build a Zoo + Dinosaur Island Bundle | 208433 | [208433-lets-build-a-zoo-dinosaur-island-bundle.json](./208433-lets-build-a-zoo-dinosaur-island-bundle.json) |
-| Let's Build a Zoo: Amphibian Encounters | 427617 | [427617-lets-build-a-zoo-amphibian-encounters.json](./427617-lets-build-a-zoo-amphibian-encounters.json) |
 | Let’s Build a Zoo: Aquarium Odyssey | 245302 | [245302-let-s-build-a-zoo-aquarium-odyssey.json](./245302-let-s-build-a-zoo-aquarium-odyssey.json) |
 | Let's Build a Zoo: Aquarium Odyssey Bundle | 262056 | [262056-lets-build-a-zoo-aquarium-odyssey-bundle.json](./262056-lets-build-a-zoo-aquarium-odyssey-bundle.json) |
 | Let's Build a Zoo: Dinosaur Island | 201433 | [201433-lets-build-a-zoo-dinosaur-island.json](./201433-lets-build-a-zoo-dinosaur-island.json) |
@@ -4590,7 +4586,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lethalmon | 358277 | [358277-lethalmon.json](./358277-lethalmon.json) |
 | LethalRpgDestiny | 309093 | [309093-lethalrpgdestiny.json](./309093-lethalrpgdestiny.json) |
 | Lethargy | 175147 | [175147-lethargy.json](./175147-lethargy.json) |
-| Lethargy | 427540 | [427540-lethargy.json](./427540-lethargy.json) |
 | Lethe | 175283 | [175283-lethe.json](./175283-lethe.json) |
 | Lethe - Episode One | 34325 | [34325-lethe-episode-one.json](./34325-lethe-episode-one.json) |
 | Lethe: Broken memories | 121966 | [121966-lethe-broken-memories.json](./121966-lethe-broken-memories.json) |
@@ -6030,7 +6025,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liminal City: Axiom of Maria - Chapter One | 401804 | [401804-liminal-city-axiom-of-maria-chapter-one.json](./401804-liminal-city-axiom-of-maria-chapter-one.json) |
 | Liminal Death | 340921 | [340921-liminal-death.json](./340921-liminal-death.json) |
 | Liminal Department | 333802 | [333802-liminal-department.json](./333802-liminal-department.json) |
-| Liminal Descenders | 427581 | [427581-liminal-descenders.json](./427581-liminal-descenders.json) |
 | Liminal Doom | 252724 | [252724-liminal-doom.json](./252724-liminal-doom.json) |
 | Liminal Doom 2 | 301972 | [301972-liminal-doom-2.json](./301972-liminal-doom-2.json) |
 | Liminal Dreams | 234851 | [234851-liminal-dreams.json](./234851-liminal-dreams.json) |
@@ -8868,7 +8862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lord of the Imps | 212979 | [212979-lord-of-the-imps.json](./212979-lord-of-the-imps.json) |
 | Lord of the Jungle | 142763 | [142763-lord-of-the-jungle.json](./142763-lord-of-the-jungle.json) |
 | Lord of the Mall (Lord of Them All!) | 184253 | [184253-lord-of-the-mall-lord-of-them-all.json](./184253-lord-of-the-mall-lord-of-them-all.json) |
-| Lord of the Orb | 427690 | [427690-lord-of-the-orb.json](./427690-lord-of-the-orb.json) |
 | Lord of the Other World | 174815 | [174815-lord-of-the-other-world.json](./174815-lord-of-the-other-world.json) |
 | Lord of the Race | 260656 | [260656-lord-of-the-race.json](./260656-lord-of-the-race.json) |
 | Lord of the Rings | 109268 | [109268-lord-of-the-rings.json](./109268-lord-of-the-rings.json) |
@@ -10024,7 +10017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love in Login | 229512 | [229512-love-in-login.json](./229512-love-in-login.json) |
 | Love in School | 105695 | [105695-love-in-school.json](./105695-love-in-school.json) |
 | Love in Space | 309917 | [309917-love-in-space.json](./309917-love-in-space.json) |
-| Love in Summer | 427569 | [427569-love-in-summer.json](./427569-love-in-summer.json) |
 | Love in Summer | 433973 | [433973-love-in-summer.json](./433973-love-in-summer.json) |
 | Love in the Crimson Void | 288898 | [288898-love-in-the-crimson-void.json](./288898-love-in-the-crimson-void.json) |
 | Love in the Dark | 261573 | [261573-love-in-the-dark.json](./261573-love-in-the-dark.json) |
