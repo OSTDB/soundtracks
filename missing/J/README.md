@@ -4453,6 +4453,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just a Little Longer | 406317 | [406317-just-a-little-longer.json](./406317-just-a-little-longer.json) |
 | Just a Little Purr Suit | 326228 | [326228-just-a-little-purr-suit.json](./326228-just-a-little-purr-suit.json) |
 | Just a Lullaby | 305522 | [305522-just-a-lullaby.json](./305522-just-a-lullaby.json) |
+| Just a Manager | 435418 | [435418-just-a-manager.json](./435418-just-a-manager.json) |
 | Just A Mapset | 268974 | [268974-just-a-mapset.json](./268974-just-a-mapset.json) |
 | Just A Memory! | 168119 | [168119-just-a-memory.json](./168119-just-a-memory.json) |
 | Just a Phrase by Powgi | 140412 | [140412-just-a-phrase-by-powgi.json](./140412-just-a-phrase-by-powgi.json) |
