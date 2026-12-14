@@ -627,6 +627,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sago Mini Trips+ | 355989 | [355989-sago-mini-trips.json](./355989-sago-mini-trips.json) |
 | Sagrada | 132490 | [132490-sagrada.json](./132490-sagrada.json) |
 | Sagres | 213121 | [213121-sagres.json](./213121-sagres.json) |
+| Sagwi | 435246 | [435246-sagwi.json](./435246-sagwi.json) |
 | Sahara Storms WWIII | 239713 | [239713-sahara-storms-wwiii.json](./239713-sahara-storms-wwiii.json) |
 | Sahara's Underworld | 367744 | [367744-saharas-underworld.json](./367744-saharas-underworld.json) |
 | Sahir: Shiv of Memories | 372737 | [372737-sahir-shiv-of-memories.json](./372737-sahir-shiv-of-memories.json) |
@@ -13074,6 +13075,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Simulator: Parking Lot | 323510 | [323510-simulator-parking-lot.json](./323510-simulator-parking-lot.json) |
 | Simulators 2021 | 425247 | [425247-simulators-2021.json](./425247-simulators-2021.json) |
 | Simulators Mega Bundle: Truck, Construction, Farming, Offroad, Bus | 334998 | [334998-simulators-mega-bundle-truck-construction-farming-offroad-bus.json](./334998-simulators-mega-bundle-truck-construction-farming-offroad-bus.json) |
+| Simulators with Shotguns | 435269 | [435269-simulators-with-shotguns.json](./435269-simulators-with-shotguns.json) |
 | Simulatte: Coffee Shop Simulator | 186501 | [186501-simulatte-coffee-shop-simulator.json](./186501-simulatte-coffee-shop-simulator.json) |
 | Simulayu | 299112 | [299112-simulayu.json](./299112-simulayu.json) |
 | Simulcra | 15367 | [15367-simulcra.json](./15367-simulcra.json) |
@@ -14067,6 +14069,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sketchy.Academy | 140903 | [140903-sketchy-academy.json](./140903-sketchy-academy.json) |
 | Sketchy's Contract | 288082 | [288082-sketchys-contract.json](./288082-sketchys-contract.json) |
 | Skew | 233020 | [233020-skew.json](./233020-skew.json) |
+| Skew | 435257 | [435257-skew.json](./435257-skew.json) |
 | Skew Pong | 190076 | [190076-skew-pong.json](./190076-skew-pong.json) |
 | Skewer of Heroes | 360855 | [360855-skewer-of-heroes.json](./360855-skewer-of-heroes.json) |
 | Skewer Squad | 374413 | [374413-skewer-squad.json](./374413-skewer-squad.json) |
@@ -16719,6 +16722,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smashbreak | 208959 | [208959-smashbreak.json](./208959-smashbreak.json) |
 | Smashcat | 10835 | [10835-smashcat.json](./10835-smashcat.json) |
 | SmashCore | 417343 | [417343-smashcore.json](./417343-smashcore.json) |
+| Smashdown | 435251 | [435251-smashdown.json](./435251-smashdown.json) |
 | Smashed and Boiled | 322110 | [322110-smashed-and-boiled.json](./322110-smashed-and-boiled.json) |
 | Smashell | 70628 | [70628-smashell.json](./70628-smashell.json) |
 | Smasher | 112976 | [112976-smasher.json](./112976-smasher.json) |
@@ -22029,6 +22033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sovereign Elect: Necromancer Pack | 389554 | [389554-sovereign-elect-necromancer-pack.json](./389554-sovereign-elect-necromancer-pack.json) |
 | Sovereign Elect: Rain Dancer Pack | 389555 | [389555-sovereign-elect-rain-dancer-pack.json](./389555-sovereign-elect-rain-dancer-pack.json) |
 | Sovereign Reign | 276171 | [276171-sovereign-reign.json](./276171-sovereign-reign.json) |
+| Sovereign Strike: Submarine Supremacy | 435259 | [435259-sovereign-strike-submarine-supremacy.json](./435259-sovereign-strike-submarine-supremacy.json) |
 | Sovereign Syndicate | 211267 | [211267-sovereign-syndicate.json](./211267-sovereign-syndicate.json) |
 | Sovereign Syndicate: Digital Deluxe Edition | 336048 | [336048-sovereign-syndicate-digital-deluxe-edition.json](./336048-sovereign-syndicate-digital-deluxe-edition.json) |
 | Sovereign Tea | 159317 | [159317-sovereign-tea.json](./159317-sovereign-tea.json) |
@@ -39434,6 +39439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survival Quiz City | 144486 | [144486-survival-quiz-city.json](./144486-survival-quiz-city.json) |
 | Survival Quiz City: Festival Edition | 266714 | [266714-survival-quiz-city-festival-edition.json](./266714-survival-quiz-city-festival-edition.json) |
 | Survival Raft Simulator: Lost at Sea | 282142 | [282142-survival-raft-simulator-lost-at-sea.json](./282142-survival-raft-simulator-lost-at-sea.json) |
+| Survival Repacker | 435263 | [435263-survival-repacker.json](./435263-survival-repacker.json) |
 | Survival Revelation: End of Days | 253842 | [253842-survival-revelation-end-of-days.json](./253842-survival-revelation-end-of-days.json) |
 | Survival RPG 2: The Temple Ruins | 169463 | [169463-survival-rpg-2-the-temple-ruins.json](./169463-survival-rpg-2-the-temple-ruins.json) |
 | Survival RPG 3: Lost in Time | 170642 | [170642-survival-rpg-3-lost-in-time.json](./170642-survival-rpg-3-lost-in-time.json) |
