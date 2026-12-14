@@ -5254,6 +5254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Midnight | 376845 | [376845-after-midnight.json](./376845-after-midnight.json) |
 | After Midnight | 426803 | [426803-after-midnight.json](./426803-after-midnight.json) |
 | After Midnight | 98218 | [98218-after-midnight.json](./98218-after-midnight.json) |
+| After Party Tidy Up | 435435 | [435435-after-party-tidy-up.json](./435435-after-party-tidy-up.json) |
 | After Rain: Phoenix Rise | 56635 | [56635-after-rain-phoenix-rise.json](./56635-after-rain-phoenix-rise.json) |
 | After school | 283069 | [283069-after-school.json](./283069-after-school.json) |
 | After School | 148675 | [148675-after-school.json](./148675-after-school.json) |
@@ -11634,6 +11635,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anigma Byte | 384215 | [384215-anigma-byte.json](./384215-anigma-byte.json) |
 | AniGuessr | 318504 | [318504-aniguessr.json](./318504-aniguessr.json) |
 | Aniimo: Season 1 - Departure with the Wind: Part 2 | 425413 | [425413-aniimo-season-1-departure-with-the-wind-part-2.json](./425413-aniimo-season-1-departure-with-the-wind-part-2.json) |
+| Aniimo: Season 2 - Echoes of the Singing Sea: Part 1 | 435438 | [435438-aniimo-season-2-echoes-of-the-singing-sea-part-1.json](./435438-aniimo-season-2-echoes-of-the-singing-sea-part-1.json) |
 | Anika's Odyssey: Land of the Taniwha | 316761 | [316761-anikas-odyssey-land-of-the-taniwha.json](./316761-anikas-odyssey-land-of-the-taniwha.json) |
 | Anilife: An Animal Survival Adventure | 156991 | [156991-anilife-an-animal-survival-adventure.json](./156991-anilife-an-animal-survival-adventure.json) |
 | Anima | 122217 | [122217-anima.json](./122217-anima.json) |
