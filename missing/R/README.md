@@ -10960,6 +10960,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RockFree | 165487 | [165487-rockfree.json](./165487-rockfree.json) |
 | Rockhopper | 291817 | [291817-rockhopper.json](./291817-rockhopper.json) |
 | Rockhounds | 391653 | [391653-rockhounds.json](./391653-rockhounds.json) |
+| Rockhounds and Gloomstones | 434262 | [434262-rockhounds-and-gloomstones.json](./434262-rockhounds-and-gloomstones.json) |
 | Rockin' Hell | 358575 | [358575-rockin-hell.json](./358575-rockin-hell.json) |
 | Rockin' Night Crusade | 128777 | [128777-rockin-night-crusade.json](./128777-rockin-night-crusade.json) |
 | Rockin' Pretty | 69155 | [69155-rockin-pretty.json](./69155-rockin-pretty.json) |
