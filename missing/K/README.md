@@ -210,7 +210,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kage-chara Love-Com | 253668 | [253668-kage-chara-love-com.json](./253668-kage-chara-love-com.json) |
 | Kage, Souzou, In | 201199 | [201199-kage-souzou-in.json](./201199-kage-souzou-in.json) |
 | Kaged | 6519 | [6519-kaged.json](./6519-kaged.json) |
-| Kagekari | 427883 | [427883-kagekari.json](./427883-kagekari.json) |
 | Kageki | 39726 | [39726-kageki.json](./39726-kageki.json) |
 | Kagenazo | 403985 | [403985-kagenazo.json](./403985-kagenazo.json) |
 | Kageninja | 385743 | [385743-kageninja.json](./385743-kageninja.json) |
@@ -3409,7 +3408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kinese | 90529 | [90529-kinese.json](./90529-kinese.json) |
 | Kinesis | 141783 | [141783-kinesis.json](./141783-kinesis.json) |
 | Kinesis | 276713 | [276713-kinesis.json](./276713-kinesis.json) |
-| Kinetether | 427714 | [427714-kinetether.json](./427714-kinetether.json) |
 | Kinetic | 372061 | [372061-kinetic.json](./372061-kinetic.json) |
 | Kinetic Breakthrough | 310919 | [310919-kinetic-breakthrough.json](./310919-kinetic-breakthrough.json) |
 | Kinetic Connection | 45272 | [45272-kinetic-connection.json](./45272-kinetic-connection.json) |
@@ -4997,7 +4995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klonoa: Empire of Dreams | 6492 | [6492-klonoa-empire-of-dreams.json](./6492-klonoa-empire-of-dreams.json) |
 | Klonoa: Project Moonlight | 316309 | [316309-klonoa-project-moonlight.json](./316309-klonoa-project-moonlight.json) |
 | Klonoa: The Dream Chapter | 326551 | [326551-klonoa-the-dream-chapter.json](./326551-klonoa-the-dream-chapter.json) |
-| Klooboo | 427791 | [427791-klooboo.json](./427791-klooboo.json) |
 | Kloot Arena | 254707 | [254707-kloot-arena.json](./254707-kloot-arena.json) |
 | Kloppyssimo | 295289 | [295289-kloppyssimo.json](./295289-kloppyssimo.json) |
 | Klorb | 348030 | [348030-klorb.json](./348030-klorb.json) |
@@ -6209,7 +6206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kor | 155970 | [155970-kor.json](./155970-kor.json) |
 | Kor | 183561 | [183561-kor.json](./183561-kor.json) |
 | Kör Comp | 128898 | [128898-kor-comp.json](./128898-kor-comp.json) |
-| Kor Eden | 427809 | [427809-kor-eden.json](./427809-kor-eden.json) |
 | Kora: Neural Gridlock | 416569 | [416569-kora-neural-gridlock.json](./416569-kora-neural-gridlock.json) |
 | Korablik | 30317 | [30317-korablik.json](./30317-korablik.json) |
 | Koral | 105160 | [105160-koral.json](./105160-koral.json) |
