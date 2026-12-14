@@ -2477,7 +2477,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gate Guard Simulator | 380943 | [380943-gate-guard-simulator.json](./380943-gate-guard-simulator.json) |
 | Gate Guardian | 302855 | [302855-gate-guardian.json](./302855-gate-guardian.json) |
 | Gate Keepers | 69303 | [69303-gate-keepers.json](./69303-gate-keepers.json) |
-| Gate Logic | 427779 | [427779-gate-logic.json](./427779-gate-logic.json) |
 | Gate of Doom | 46847 | [46847-gate-of-doom.json](./46847-gate-of-doom.json) |
 | Gate of Gates | 406750 | [406750-gate-of-gates.json](./406750-gate-of-gates.json) |
 | Gate of Labyrinth | 47514 | [47514-gate-of-labyrinth.json](./47514-gate-of-labyrinth.json) |
@@ -9441,7 +9440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grass Mud Horse | 131797 | [131797-grass-mud-horse.json](./131797-grass-mud-horse.json) |
 | Grass Simulator | 36193 | [36193-grass-simulator.json](./36193-grass-simulator.json) |
 | Grass Toucher | 373091 | [373091-grass-toucher.json](./373091-grass-toucher.json) |
-| Grass.exe | 427795 | [427795-grass-exe.json](./427795-grass-exe.json) |
 | Grassassins | 310049 | [310049-grassassins.json](./310049-grassassins.json) |
 | GrassChopper | 405840 | [405840-grasschopper.json](./405840-grasschopper.json) |
 | Grassfires of Veldstar | 183328 | [183328-grassfires-of-veldstar.json](./183328-grassfires-of-veldstar.json) |
@@ -9719,7 +9717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravitoid | 114696 | [114696-gravitoid.json](./114696-gravitoid.json) |
 | Graviton | 122382 | [122382-graviton.json](./122382-graviton.json) |
 | Graviton | 183771 | [183771-graviton.json](./183771-graviton.json) |
-| Graviton Core | 427722 | [427722-graviton-core.json](./427722-graviton-core.json) |
 | Graviton Flux | 371957 | [371957-graviton-flux.json](./371957-graviton-flux.json) |
 | Graviton Force | 297263 | [297263-graviton-force.json](./297263-graviton-force.json) |
 | Gravitor | 409271 | [409271-gravitor.json](./409271-gravitor.json) |
@@ -10628,7 +10625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridrunner 2K | 425199 | [425199-gridrunner-2k.json](./425199-gridrunner-2k.json) |
 | Gridrunner Revolution | 14947 | [14947-gridrunner-revolution.json](./14947-gridrunner-revolution.json) |
 | Gridrunner++ | 61033 | [61033-gridrunner.json](./61033-gridrunner.json) |
-| Gridrush | 427710 | [427710-gridrush.json](./427710-gridrush.json) |
 | Grids | 243731 | [243731-grids.json](./243731-grids.json) |
 | Grids of Thermometers | 296076 | [296076-grids-of-thermometers.json](./296076-grids-of-thermometers.json) |
 | Grids of World | 132269 | [132269-grids-of-world.json](./132269-grids-of-world.json) |
