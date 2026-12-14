@@ -278,7 +278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zàijiàn Duàn Dāo | 395912 | [395912-zaijian-duan-dao.json](./395912-zaijian-duan-dao.json) |
 | Zaijian Eurydice | 403638 | [403638-zaijian-eurydice.json](./403638-zaijian-eurydice.json) |
 | Zaitaku Touhyou System: Spat4-Wide | 37749 | [37749-zaitaku-touhyou-system-spat4-wide.json](./37749-zaitaku-touhyou-system-spat4-wide.json) |
-| Zàizhàn Dà Jípǐn+255 | 427763 | [427763-zaizhan-da-jipin-255.json](./427763-zaizhan-da-jipin-255.json) |
 | Zak | 125835 | [125835-zak.json](./125835-zak.json) |
 | Zak McKracken and the Alien Mindbenders | 106 | [106-zak-mckracken-and-the-alien-mindbenders.json](./106-zak-mckracken-and-the-alien-mindbenders.json) |
 | Zak McKracken and the Alien Mindbenders Enhanced | 2280 | [2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json](./2280-zak-mckracken-and-the-alien-mindbenders-enhanced.json) |
@@ -1019,7 +1018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeri Factory | 393534 | [393534-zeri-factory.json](./393534-zeri-factory.json) |
 | Zeriliah Chronicles | 153924 | [153924-zeriliah-chronicles.json](./153924-zeriliah-chronicles.json) |
 | Zerion 12 | 371506 | [371506-zerion-12.json](./371506-zerion-12.json) |
-| Zerion-X9 | 427730 | [427730-zerion-x9.json](./427730-zerion-x9.json) |
 | Zerium War: Destiny | 345956 | [345956-zerium-war-destiny.json](./345956-zerium-war-destiny.json) |
 | Zerko | 289878 | [289878-zerko.json](./289878-zerko.json) |
 | Zero 4 Champ | 37648 | [37648-zero-4-champ.json](./37648-zero-4-champ.json) |
@@ -1037,7 +1035,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Contact | 417638 | [417638-zero-contact.json](./417638-zero-contact.json) |
 | Zero Core: Exile | 140579 | [140579-zero-core-exile.json](./140579-zero-core-exile.json) |
 | Zero Critical | 8418 | [8418-zero-critical.json](./8418-zero-critical.json) |
-| Zero Day Exploit | 427872 | [427872-zero-day-exploit.json](./427872-zero-day-exploit.json) |
 | Zero Days Since | 289337 | [289337-zero-days-since.json](./289337-zero-days-since.json) |
 | Zero Days VR | 80990 | [80990-zero-days-vr.json](./80990-zero-days-vr.json) |
 | Zero Deaths | 116129 | [116129-zero-deaths.json](./116129-zero-deaths.json) |
@@ -2811,7 +2808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zouge no Tou -Decode the Words- | 415741 | [415741-zouge-no-tou-decode-the-words.json](./415741-zouge-no-tou-decode-the-words.json) |
 | Zoul Dungeon | 316677 | [316677-zoul-dungeon.json](./316677-zoul-dungeon.json) |
 | Zovid-19 Remake | 195905 | [195905-zovid-19-remake.json](./195905-zovid-19-remake.json) |
-| Zovid27: The Last Vaccine | 427759 | [427759-zovid27-the-last-vaccine.json](./427759-zovid27-the-last-vaccine.json) |
 | ZoX Universe: Space Arena | 94372 | [94372-zox-universe-space-arena.json](./94372-zox-universe-space-arena.json) |
 | Zoxel | 151383 | [151383-zoxel.json](./151383-zoxel.json) |
 | Zoysii | 368922 | [368922-zoysii.json](./368922-zoysii.json) |
