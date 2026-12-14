@@ -2671,6 +2671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parchis Club | 204683 | [204683-parchis-club.json](./204683-parchis-club.json) |
 | Parchisi | 209416 | [209416-parchisi.json](./209416-parchisi.json) |
 | Parchisi Star Online | 138606 | [138606-parchisi-star-online.json](./138606-parchisi-star-online.json) |
+| Parcore | 435264 | [435264-parcore.json](./435264-parcore.json) |
 | Pardanthropy | 419459 | [419459-pardanthropy.json](./419459-pardanthropy.json) |
 | Pardon My French Toast | 206041 | [206041-pardon-my-french-toast.json](./206041-pardon-my-french-toast.json) |
 | Pardus | 327913 | [327913-pardus.json](./327913-pardus.json) |
@@ -10551,6 +10552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Pachinko | 72555 | [72555-planet-pachinko.json](./72555-planet-pachinko.json) |
 | Planet Party Time | 343732 | [343732-planet-party-time.json](./343732-planet-party-time.json) |
 | Planet Patrol | 18476 | [18476-planet-patrol.json](./18476-planet-patrol.json) |
+| Planet Paycheck | 435233 | [435233-planet-paycheck.json](./435233-planet-paycheck.json) |
 | Planet Pilots | 59647 | [59647-planet-pilots.json](./59647-planet-pilots.json) |
 | Planet Pioneers | 295740 | [295740-planet-pioneers.json](./295740-planet-pioneers.json) |
 | Planet Prospector | 302911 | [302911-planet-prospector.json](./302911-planet-prospector.json) |
@@ -11190,6 +11192,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Player Power | 156938 | [156938-player-power.json](./156938-player-power.json) |
 | Player's Eleven | 129230 | [129230-players-eleven.json](./129230-players-eleven.json) |
 | Player's Eleven: A Football Manager Game | 238783 | [238783-players-eleven-a-football-manager-game.json](./238783-players-eleven-a-football-manager-game.json) |
+| Player's New World | 435220 | [435220-players-new-world.json](./435220-players-new-world.json) |
 | Playerless: One Button Adventure | 116658 | [116658-playerless-one-button-adventure.json](./116658-playerless-one-button-adventure.json) |
 | PlayerOne | 125678 | [125678-playerone.json](./125678-playerone.json) |
 | PlayerONeGame | 90357 | [90357-playeronegame.json](./90357-playeronegame.json) |
@@ -14634,6 +14637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Popeye no Eigo Asobi | 48641 | [48641-popeye-no-eigo-asobi.json](./48641-popeye-no-eigo-asobi.json) |
 | Popeye: Rush for Spinach | 6538 | [6538-popeye-rush-for-spinach.json](./6538-popeye-rush-for-spinach.json) |
 | Popeye: The Rescue | 209330 | [209330-popeye-the-rescue.json](./209330-popeye-the-rescue.json) |
+| Popfall Arena | 435235 | [435235-popfall-arena.json](./435235-popfall-arena.json) |
 | Popful Mail | 242129 | [242129-popful-mail.json](./242129-popful-mail.json) |
 | Popful Mail | 242130 | [242130-popful-mail.json](./242130-popful-mail.json) |
 | Popful Mail: Magical Fantasy Adventure | 5412 | [5412-popful-mail-magical-fantasy-adventure.json](./5412-popful-mail-magical-fantasy-adventure.json) |
