@@ -4845,6 +4845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KittyToy | 306605 | [306605-kittytoy.json](./306605-kittytoy.json) |
 | Kity Builder | 204525 | [204525-kity-builder.json](./204525-kity-builder.json) |
 | Kivi's Underworld | 27552 | [27552-kivis-underworld.json](./27552-kivis-underworld.json) |
+| Kivo | 434956 | [434956-kivo.json](./434956-kivo.json) |
 | Kiwame Mahjong Deluxe: Mirai Senshi 21 | 128365 | [128365-kiwame-mahjong-deluxe-mirai-senshi-21.json](./128365-kiwame-mahjong-deluxe-mirai-senshi-21.json) |
 | Kiwame Mahjong DXII: The 4th Mondo21Cup Competition | 80432 | [80432-kiwame-mahjong-dxii-the-4th-mondo21cup-competition.json](./80432-kiwame-mahjong-dxii-the-4th-mondo21cup-competition.json) |
 | Kiwamero! Shunkan Jump Kentei | 222453 | [222453-kiwamero-shunkan-jump-kentei.json](./222453-kiwamero-shunkan-jump-kentei.json) |
@@ -6305,6 +6306,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kori DRoP | 234591 | [234591-kori-drop.json](./234591-kori-drop.json) |
 | Kori Walk | 104736 | [104736-kori-walk.json](./104736-kori-walk.json) |
 | Kori's Fable Visual Novel | 232442 | [232442-koris-fable-visual-novel.json](./232442-koris-fable-visual-novel.json) |
+| Korilakkuma Tower Defense | 434745 | [434745-korilakkuma-tower-defense.json](./434745-korilakkuma-tower-defense.json) |
 | Korin's Mines | 323167 | [323167-korins-mines.json](./323167-korins-mines.json) |
 | Korinki | 392204 | [392204-korinki.json](./392204-korinki.json) |
 | Korix | 22755 | [22755-korix.json](./22755-korix.json) |
@@ -6765,6 +6767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kryp | 184711 | [184711-kryp.json](./184711-kryp.json) |
 | Krypt | 204948 | [204948-krypt.json](./204948-krypt.json) |
 | Kryptic | 178845 | [178845-kryptic.json](./178845-kryptic.json) |
+| Krypto the Superdog: Full-Time Hero | 434743 | [434743-krypto-the-superdog-full-time-hero.json](./434743-krypto-the-superdog-full-time-hero.json) |
 | Krypton Comet | 137312 | [137312-krypton-comet.json](./137312-krypton-comet.json) |
 | Krypton Egg | 10493 | [10493-krypton-egg.json](./10493-krypton-egg.json) |
 | KRYPTON.9 | 116665 | [116665-krypton-9.json](./116665-krypton-9.json) |
