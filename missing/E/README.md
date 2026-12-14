@@ -8098,6 +8098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everyone's Tier List! | 420875 | [420875-everyones-tier-list.json](./420875-everyones-tier-list.json) |
 | Everyone's Tsume Shogi: Intermediate 1 | 218895 | [218895-everyones-tsume-shogi-intermediate-1.json](./218895-everyones-tsume-shogi-intermediate-1.json) |
 | Everyone's Tsume Shogi: Intermediate 2 | 218894 | [218894-everyones-tsume-shogi-intermediate-2.json](./218894-everyones-tsume-shogi-intermediate-2.json) |
+| Everything Bites | 435386 | [435386-everything-bites.json](./435386-everything-bites.json) |
 | Everything Else | 177575 | [177575-everything-else.json](./177575-everything-else.json) |
 | Everything Ends In 0 | 327736 | [327736-everything-ends-in-0.json](./327736-everything-ends-in-0.json) |
 | Everything Explosive | 137594 | [137594-everything-explosive.json](./137594-everything-explosive.json) |
@@ -8342,6 +8343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EvilTrap | 297067 | [297067-eviltrap.json](./297067-eviltrap.json) |
 | EvilUp | 240133 | [240133-evilup.json](./240133-evilup.json) |
 | EvilvEvil | 153752 | [153752-evilvevil.json](./153752-evilvevil.json) |
+| EvilvEvil: Retro Weapons | 435384 | [435384-evilvevil-retro-weapons.json](./435384-evilvevil-retro-weapons.json) |
 | Eviron's Chronicles | 161378 | [161378-evirons-chronicles.json](./161378-evirons-chronicles.json) |
 | EviscerateThisGirl.com | 260064 | [260064-evisceratethisgirl-com.json](./260064-evisceratethisgirl-com.json) |
 | Evitania Online | 395615 | [395615-evitania-online.json](./395615-evitania-online.json) |
