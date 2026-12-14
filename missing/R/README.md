@@ -1744,7 +1744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rakushou! Pachi-Slot Sengen 5: Rio Paradise | 62353 | [62353-rakushou-pachi-slot-sengen-5-rio-paradise.json](./62353-rakushou-pachi-slot-sengen-5-rio-paradise.json) |
 | Rakushou! Pachi-Slot Sengen 6: Rio 2 Cruising Vanadis | 62351 | [62351-rakushou-pachi-slot-sengen-6-rio-2-cruising-vanadis.json](./62351-rakushou-pachi-slot-sengen-6-rio-2-cruising-vanadis.json) |
 | Rakuten | 189371 | [189371-rakuten.json](./189371-rakuten.json) |
-| Rakuworld | 427611 | [427611-rakuworld.json](./427611-rakuworld.json) |
 | Ralaephemera | 422727 | [422727-ralaephemera.json](./422727-ralaephemera.json) |
 | Ralasutura | 422729 | [422729-ralasutura.json](./422729-ralasutura.json) |
 | Raldi's Crackhouse | 285343 | [285343-raldis-crackhouse.json](./285343-raldis-crackhouse.json) |
@@ -9180,7 +9179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk & Riches | 333646 | [333646-risk-and-riches.json](./333646-risk-and-riches.json) |
 | Risk Battleship Clue | 138001 | [138001-risk-battleship-clue.json](./138001-risk-battleship-clue.json) |
 | Risk II | 9711 | [9711-risk-ii.json](./9711-risk-ii.json) |
-| Risk It Little Biscuit | 427632 | [427632-risk-it-little-biscuit.json](./427632-risk-it-little-biscuit.json) |
 | Risk of Pain | 278372 | [278372-risk-of-pain.json](./278372-risk-of-pain.json) |
 | Risk of Rain | 3173 | [3173-risk-of-rain.json](./3173-risk-of-rain.json) |
 | Risk of Rain 1 + 2 Bundle | 164715 | [164715-risk-of-rain-1-2-bundle.json](./164715-risk-of-rain-1-2-bundle.json) |
@@ -9207,7 +9205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk System | 117781 | [117781-risk-system.json](./117781-risk-system.json) |
 | Risk the Crown | 403868 | [403868-risk-the-crown.json](./403868-risk-the-crown.json) |
 | Risk the Dark | 343149 | [343149-risk-the-dark.json](./343149-risk-the-dark.json) |
-| Risk Trader | 427550 | [427550-risk-trader.json](./427550-risk-trader.json) |
 | Risk Urban Assault | 58036 | [58036-risk-urban-assault.json](./58036-risk-urban-assault.json) |
 | Risk your life to get your dinner back Nyanzou action game | 231070 | [231070-risk-your-life-to-get-your-dinner-back-nyanzou-action-game.json](./231070-risk-your-life-to-get-your-dinner-back-nyanzou-action-game.json) |
 | Risk: Factions | 3693 | [3693-risk-factions.json](./3693-risk-factions.json) |
@@ -10563,7 +10560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock Climber | 40421 | [40421-rock-climber.json](./40421-rock-climber.json) |
 | Rock Climbing: Mitouhou he no Chousen - Alps-hen | 386624 | [386624-rock-climbing-mitouhou-he-no-chousen-alps-hen.json](./386624-rock-climbing-mitouhou-he-no-chousen-alps-hen.json) |
 | Rock Climbing? | 288790 | [288790-rock-climbing.json](./288790-rock-climbing.json) |
-| Rock Core | 427556 | [427556-rock-core.json](./427556-rock-core.json) |
 | Rock Crawler | 242286 | [242286-rock-crawler.json](./242286-rock-crawler.json) |
 | Rock Crusher | 333032 | [333032-rock-crusher.json](./333032-rock-crusher.json) |
 | Rock Declutterer | 420207 | [420207-rock-declutterer.json](./420207-rock-declutterer.json) |
@@ -11477,7 +11473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Pirates | 372646 | [372646-rogue-pirates.json](./372646-rogue-pirates.json) |
 | Rogue Planet | 197343 | [197343-rogue-planet.json](./197343-rogue-planet.json) |
 | Rogue Planet | 397925 | [397925-rogue-planet.json](./397925-rogue-planet.json) |
-| Rogue Planet | 427538 | [427538-rogue-planet.json](./427538-rogue-planet.json) |
 | Rogue Planet | 91355 | [91355-rogue-planet.json](./91355-rogue-planet.json) |
 | Rogue Planet 1 | 233583 | [233583-rogue-planet-1.json](./233583-rogue-planet-1.json) |
 | Rogue Planet 1: Consolidation | 233373 | [233373-rogue-planet-1-consolidation.json](./233373-rogue-planet-1-consolidation.json) |
@@ -12534,7 +12529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roomscale Coaster | 29479 | [29479-roomscale-coaster.json](./29479-roomscale-coaster.json) |
 | Roomservice | 194840 | [194840-roomservice.json](./194840-roomservice.json) |
 | Roomspeed | 400848 | [400848-roomspeed.json](./400848-roomspeed.json) |
-| Roomy | 427665 | [427665-roomy.json](./427665-roomy.json) |
 | Rooniverse | 214984 | [214984-rooniverse.json](./214984-rooniverse.json) |
 | RoonSehv: NeTerra | 278771 | [278771-roonsehv-neterra.json](./278771-roonsehv-neterra.json) |
 | Roopit and Boopit | 161425 | [161425-roopit-and-boopit.json](./161425-roopit-and-boopit.json) |
