@@ -2845,6 +2845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Homestead | 404614 | [404614-card-homestead.json](./404614-card-homestead.json) |
 | Card Hunter | 17231 | [17231-card-hunter.json](./17231-card-hunter.json) |
 | Card Killer | 158089 | [158089-card-killer.json](./158089-card-killer.json) |
+| Card Knight: Astral Arcana | 435247 | [435247-card-knight-astral-arcana.json](./435247-card-knight-astral-arcana.json) |
 | Card Linker | 333341 | [333341-card-linker.json](./333341-card-linker.json) |
 | Card Lords | 251203 | [251203-card-lords.json](./251203-card-lords.json) |
 | Card Make Arena | 414129 | [414129-card-make-arena.json](./414129-card-make-arena.json) |
@@ -5913,6 +5914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CD-i Golgo 13 | 218002 | [218002-cd-i-golgo-13.json](./218002-cd-i-golgo-13.json) |
 | CD-Man | 215186 | [215186-cd-man.json](./215186-cd-man.json) |
 | CD-Man Version 2.0 | 98917 | [98917-cd-man-version-2-0.json](./98917-cd-man-version-2-0.json) |
+| CD-R Racing | 435229 | [435229-cd-r-racing.json](./435229-cd-r-racing.json) |
 | CD-Run | 127226 | [127226-cd-run.json](./127226-cd-run.json) |
 | CDL for a UFO | 386115 | [386115-cdl-for-a-ufo.json](./386115-cdl-for-a-ufo.json) |
 | CDO2: Dungeon Defense | 256574 | [256574-cdo2-dungeon-defense.json](./256574-cdo2-dungeon-defense.json) |
@@ -17207,6 +17209,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corruption of Laetitia | 124535 | [124535-corruption-of-laetitia.json](./124535-corruption-of-laetitia.json) |
 | Corruption Town | 280408 | [280408-corruption-town.json](./280408-corruption-town.json) |
 | Corruption: Political Simulator Strategy | 271476 | [271476-corruption-political-simulator-strategy.json](./271476-corruption-political-simulator-strategy.json) |
+| Corruption: Rei | 435227 | [435227-corruption-rei.json](./435227-corruption-rei.json) |
 | Corrypt | 50797 | [50797-corrypt.json](./50797-corrypt.json) |
 | Corsair | 80501 | [80501-corsair.json](./80501-corsair.json) |
 | Corsair's Madness | 193095 | [193095-corsairs-madness.json](./193095-corsairs-madness.json) |
