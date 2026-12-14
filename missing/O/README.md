@@ -3859,7 +3859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OpenMinded | 28223 | [28223-openminded.json](./28223-openminded.json) |
 | OpenMMO | 410878 | [410878-openmmo.json](./410878-openmmo.json) |
 | OpenMW | 111444 | [111444-openmw.json](./111444-openmw.json) |
-| OpenNG2 | 427329 | [427329-openng2.json](./427329-openng2.json) |
 | OpenPop | 184869 | [184869-openpop.json](./184869-openpop.json) |
 | OpenQuest | 94550 | [94550-openquest.json](./94550-openquest.json) |
 | OpenQuiz | 246110 | [246110-openquiz.json](./246110-openquiz.json) |
@@ -6331,7 +6330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overdrive | 229398 | [229398-overdrive.json](./229398-overdrive.json) |
 | Overdrive | 308681 | [308681-overdrive.json](./308681-overdrive.json) |
 | OverDrive | 248371 | [248371-overdrive.json](./248371-overdrive.json) |
-| Overdrive 2048 | 427461 | [427461-overdrive-2048.json](./427461-overdrive-2048.json) |
 | Overdrive Blaster | 308322 | [308322-overdrive-blaster.json](./308322-overdrive-blaster.json) |
 | Overdrive Breakout | 419761 | [419761-overdrive-breakout.json](./419761-overdrive-breakout.json) |
 | Overdrive City | 136934 | [136934-overdrive-city.json](./136934-overdrive-city.json) |
