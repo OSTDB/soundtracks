@@ -18109,6 +18109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnowRunner: Loaded Dice Vinyl Wrap | 148151 | [148151-snowrunner-loaded-dice-vinyl-wrap.json](./148151-snowrunner-loaded-dice-vinyl-wrap.json) |
 | SnowRunner: Mack Dual Pack | 397797 | [397797-snowrunner-mack-dual-pack.json](./397797-snowrunner-mack-dual-pack.json) |
 | SnowRunner: Mercedes-Benz Trucks Dual Pack 1 | 397801 | [397801-snowrunner-mercedes-benz-trucks-dual-pack-1.json](./397801-snowrunner-mercedes-benz-trucks-dual-pack-1.json) |
+| SnowRunner: Mercedes-Benz Trucks Dual Pack 2 | 434256 | [434256-snowrunner-mercedes-benz-trucks-dual-pack-2.json](./434256-snowrunner-mercedes-benz-trucks-dual-pack-2.json) |
 | SnowRunner: Navistar 5000-MV Tractor | 148149 | [148149-snowrunner-navistar-5000-mv-tractor.json](./148149-snowrunner-navistar-5000-mv-tractor.json) |
 | SnowRunner: Pathfinders Vinyl Wrap Pack | 397799 | [397799-snowrunner-pathfinders-vinyl-wrap-pack.json](./397799-snowrunner-pathfinders-vinyl-wrap-pack.json) |
 | SnowRunner: Premium Edition | 130266 | [130266-snowrunner-premium-edition.json](./130266-snowrunner-premium-edition.json) |
@@ -25889,6 +25890,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Fists of Foam | 65154 | [65154-spongebob-squarepants-fists-of-foam.json](./65154-spongebob-squarepants-fists-of-foam.json) |
 | SpongeBob SquarePants: Flip or Flop | 273123 | [273123-spongebob-squarepants-flip-or-flop.json](./273123-spongebob-squarepants-flip-or-flop.json) |
 | SpongeBob SquarePants: Four Squared | 288190 | [288190-spongebob-squarepants-four-squared.json](./288190-spongebob-squarepants-four-squared.json) |
+| SpongeBob SquarePants: Friend or Foe - Trash Bash! | 434254 | [434254-spongebob-squarepants-friend-or-foe-trash-bash.json](./434254-spongebob-squarepants-friend-or-foe-trash-bash.json) |
 | SpongeBob Squarepants: Idea Sponge | 307851 | [307851-spongebob-squarepants-idea-sponge.json](./307851-spongebob-squarepants-idea-sponge.json) |
 | SpongeBob SquarePants: Invasion of the Lava King | 210348 | [210348-spongebob-squarepants-invasion-of-the-lava-king.json](./210348-spongebob-squarepants-invasion-of-the-lava-king.json) |
 | SpongeBob SquarePants: Invasion of the Patty Snatchers | 434816 | [434816-spongebob-squarepants-invasion-of-the-patty-snatchers.json](./434816-spongebob-squarepants-invasion-of-the-patty-snatchers.json) |
@@ -26334,6 +26336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spotlight: Choose Your Romance | 298871 | [298871-spotlight-choose-your-romance.json](./298871-spotlight-choose-your-romance.json) |
 | Spotlight!!! | 299479 | [299479-spotlight.json](./299479-spotlight.json) |
 | Spotsanity | 420542 | [420542-spotsanity.json](./420542-spotsanity.json) |
+| Spotsies | 434292 | [434292-spotsies.json](./434292-spotsies.json) |
 | Spotted | 200720 | [200720-spotted.json](./200720-spotted.json) |
 | Spotted Garden Eel Adventure | 196043 | [196043-spotted-garden-eel-adventure.json](./196043-spotted-garden-eel-adventure.json) |
 | Spotter | 110163 | [110163-spotter.json](./110163-spotter.json) |
@@ -27247,6 +27250,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stack'em HD | 355001 | [355001-stackem-hd.json](./355001-stackem-hd.json) |
 | Stackables | 340170 | [340170-stackables.json](./340170-stackables.json) |
 | Stackbound | 351255 | [351255-stackbound.json](./351255-stackbound.json) |
+| Stackdle | 434273 | [434273-stackdle.json](./434273-stackdle.json) |
 | Stacked with Daniel Negreanu | 6157 | [6157-stacked-with-daniel-negreanu.json](./6157-stacked-with-daniel-negreanu.json) |
 | Stacked! | 374938 | [374938-stacked.json](./374938-stacked.json) |
 | Stackems | 112501 | [112501-stackems.json](./112501-stackems.json) |
@@ -28393,6 +28397,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars: Galactic Battlegrounds Saga | 35596 | [35596-star-wars-galactic-battlegrounds-saga.json](./35596-star-wars-galactic-battlegrounds-saga.json) |
 | Star Wars: Galactic Defense | 75565 | [75565-star-wars-galactic-defense.json](./75565-star-wars-galactic-defense.json) |
 | Star Wars: Galactic Laser Pinball Game | 205709 | [205709-star-wars-galactic-laser-pinball-game.json](./205709-star-wars-galactic-laser-pinball-game.json) |
+| Star Wars: Galactic Racer - M-337 Warrior Speeder Bike | 434244 | [434244-star-wars-galactic-racer-m-337-warrior-speeder-bike.json](./434244-star-wars-galactic-racer-m-337-warrior-speeder-bike.json) |
+| Star Wars: Galactic Racer - Speed Legends Vehicle Pack | 434250 | [434250-star-wars-galactic-racer-speed-legends-vehicle-pack.json](./434250-star-wars-galactic-racer-speed-legends-vehicle-pack.json) |
+| Star Wars: Galactic Racer - The Mandalorian Speeder Pack | 434246 | [434246-star-wars-galactic-racer-the-mandalorian-speeder-pack.json](./434246-star-wars-galactic-racer-the-mandalorian-speeder-pack.json) |
 | Star Wars: Galaxies - Starter Kit | 77212 | [77212-star-wars-galaxies-starter-kit.json](./77212-star-wars-galaxies-starter-kit.json) |
 | Star Wars: Galaxy of Heroes | 19577 | [19577-star-wars-galaxy-of-heroes.json](./19577-star-wars-galaxy-of-heroes.json) |
 | Star Wars: Grand Collection | 343557 | [343557-star-wars-grand-collection.json](./343557-star-wars-grand-collection.json) |
