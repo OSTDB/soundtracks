@@ -1745,7 +1745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warhammer 40,000: Space Marine II - Imperial Fists Cosmetic Pack | 370088 | [370088-warhammer-40-000-space-marine-ii-imperial-fists-cosmetic-pack.json](./370088-warhammer-40-000-space-marine-ii-imperial-fists-cosmetic-pack.json) |
 | Warhammer 40,000: Space Marine II - Macragge’s Chosen DLC | 370089 | [370089-warhammer-40-000-space-marine-ii-macragge-s-chosen-dlc.json](./370089-warhammer-40-000-space-marine-ii-macragge-s-chosen-dlc.json) |
 | Warhammer 40,000: Space Marine II - Purgation Update | 402513 | [402513-warhammer-40-000-space-marine-ii-purgation-update.json](./402513-warhammer-40-000-space-marine-ii-purgation-update.json) |
-| Warhammer 40,000: Space Marine II - Raven Guard Champion Pack | 427607 | [427607-warhammer-40-000-space-marine-ii-raven-guard-champion-pack.json](./427607-warhammer-40-000-space-marine-ii-raven-guard-champion-pack.json) |
 | Warhammer 40,000: Space Marine II - Raven Guard Cosmetic Pack | 370090 | [370090-warhammer-40-000-space-marine-ii-raven-guard-cosmetic-pack.json](./370090-warhammer-40-000-space-marine-ii-raven-guard-cosmetic-pack.json) |
 | Warhammer 40,000: Space Marine II - Salamanders Champion Pack | 370092 | [370092-warhammer-40-000-space-marine-ii-salamanders-champion-pack.json](./370092-warhammer-40-000-space-marine-ii-salamanders-champion-pack.json) |
 | Warhammer 40,000: Space Marine II - Space Wolves Chapter Pack | 370094 | [370094-warhammer-40-000-space-marine-ii-space-wolves-chapter-pack.json](./370094-warhammer-40-000-space-marine-ii-space-wolves-chapter-pack.json) |
@@ -2172,7 +2171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warplock | 377152 | [377152-warplock.json](./377152-warplock.json) |
 | Warpman | 48640 | [48640-warpman.json](./48640-warpman.json) |
 | WarPods | 107865 | [107865-warpods.json](./107865-warpods.json) |
-| Warproof | 427500 | [427500-warproof.json](./427500-warproof.json) |
 | Warpscape | 424352 | [424352-warpscape.json](./424352-warpscape.json) |
 | Warpside | 108274 | [108274-warpside.json](./108274-warpside.json) |
 | WarpSpeed | 4494 | [4494-warpspeed.json](./4494-warpspeed.json) |
@@ -2766,7 +2764,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Density | 76530 | [76530-water-density.json](./76530-water-density.json) |
 | Water Drift | 153381 | [153381-water-drift.json](./153381-water-drift.json) |
 | Water Drop Brick Breaker | 421185 | [421185-water-drop-brick-breaker.json](./421185-water-drop-brick-breaker.json) |
-| Water Drop Brick Breaker: Fire Skin Pack | 427523 | [427523-water-drop-brick-breaker-fire-skin-pack.json](./427523-water-drop-brick-breaker-fire-skin-pack.json) |
 | Water Drop Brick Breaker: Orange Skin Pack | 426197 | [426197-water-drop-brick-breaker-orange-skin-pack.json](./426197-water-drop-brick-breaker-orange-skin-pack.json) |
 | Water Fall | 211102 | [211102-water-fall.json](./211102-water-fall.json) |
 | Water Festa | 291320 | [291320-water-festa.json](./291320-water-festa.json) |
@@ -4291,7 +4288,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Happened to Emily | 423606 | [423606-what-happened-to-emily.json](./423606-what-happened-to-emily.json) |
 | What Happened to Kate | 298136 | [298136-what-happened-to-kate.json](./298136-what-happened-to-kate.json) |
 | What Happened to Lily? | 342848 | [342848-what-happened-to-lily.json](./342848-what-happened-to-lily.json) |
-| What Happened to Penelope Rose? | 427582 | [427582-what-happened-to-penelope-rose.json](./427582-what-happened-to-penelope-rose.json) |
 | What Happened to Squad 7 | 414058 | [414058-what-happened-to-squad-7.json](./414058-what-happened-to-squad-7.json) |
 | What happened to Survey Team 4? | 135028 | [135028-what-happened-to-survey-team-4.json](./135028-what-happened-to-survey-team-4.json) |
 | What Happened to the Crew? | 381332 | [381332-what-happened-to-the-crew.json](./381332-what-happened-to-the-crew.json) |
@@ -5254,7 +5250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispers of Wings Jigsaw Puzzles: Expansion Pack 3 | 357965 | [357965-whispers-of-wings-jigsaw-puzzles-expansion-pack-3.json](./357965-whispers-of-wings-jigsaw-puzzles-expansion-pack-3.json) |
 | Whispers of Wings Jigsaw Puzzles: Expansion Pack 4 | 357966 | [357966-whispers-of-wings-jigsaw-puzzles-expansion-pack-4.json](./357966-whispers-of-wings-jigsaw-puzzles-expansion-pack-4.json) |
 | Whispers of Yashan | 278803 | [278803-whispers-of-yashan.json](./278803-whispers-of-yashan.json) |
-| Whispers Within: Halloween Terror | 427648 | [427648-whispers-within-halloween-terror.json](./427648-whispers-within-halloween-terror.json) |
 | Whispers: Interactive Stories | 223892 | [223892-whispers-interactive-stories.json](./223892-whispers-interactive-stories.json) |
 | Whisperstring | 329970 | [329970-whisperstring.json](./329970-whisperstring.json) |
 | Whisperwind | 150284 | [150284-whisperwind.json](./150284-whisperwind.json) |
@@ -5604,7 +5599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Who's Dunnit? B | 354370 | [354370-whos-dunnit-b.json](./354370-whos-dunnit-b.json) |
 | Who's Fat Lou? | 205805 | [205805-whos-fat-lou.json](./205805-whos-fat-lou.json) |
 | Who's Gonna Get the Girl? | 271966 | [271966-whos-gonna-get-the-girl.json](./271966-whos-gonna-get-the-girl.json) |
-| Who's Got the Legs | 427498 | [427498-whos-got-the-legs.json](./427498-whos-got-the-legs.json) |
 | Who's Hungry? | 371828 | [371828-whos-hungry.json](./371828-whos-hungry.json) |
 | Who's in the Box? | 95625 | [95625-whos-in-the-box.json](./95625-whos-in-the-box.json) |
 | Who's Lila? | 159536 | [159536-whos-lila.json](./159536-whos-lila.json) |
@@ -6687,7 +6681,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wingman Special: Saraba Yume Senshi | 80303 | [80303-wingman-special-saraba-yume-senshi.json](./80303-wingman-special-saraba-yume-senshi.json) |
 | Wingmen | 349940 | [349940-wingmen.json](./349940-wingmen.json) |
 | WingMen | 81908 | [81908-wingmen.json](./81908-wingmen.json) |
-| Wingmen Chronicles | 427646 | [427646-wingmen-chronicles.json](./427646-wingmen-chronicles.json) |
 | Wingmine | 388339 | [388339-wingmine.json](./388339-wingmine.json) |
 | WingNuts 2: Raina's Revenge | 71290 | [71290-wingnuts-2-rainas-revenge.json](./71290-wingnuts-2-rainas-revenge.json) |
 | Wingnuts MotoRacer | 92744 | [92744-wingnuts-motoracer.json](./92744-wingnuts-motoracer.json) |
@@ -8467,7 +8460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woods of War | 329153 | [329153-woods-of-war.json](./329153-woods-of-war.json) |
 | Woods: David's Story | 171715 | [171715-woods-davids-story.json](./171715-woods-davids-story.json) |
 | Woodsalt | 138889 | [138889-woodsalt.json](./138889-woodsalt.json) |
-| Woodshire Foragers | 427686 | [427686-woodshire-foragers.json](./427686-woodshire-foragers.json) |
 | Woodside | 271893 | [271893-woodside.json](./271893-woodside.json) |
 | Woodspell | 92959 | [92959-woodspell.json](./92959-woodspell.json) |
 | Woodstock 1969 | 96474 | [96474-woodstock-1969.json](./96474-woodstock-1969.json) |
@@ -10352,7 +10344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wreck it! VR | 235960 | [235960-wreck-it-vr.json](./235960-wreck-it-vr.json) |
 | Wreck League | 275240 | [275240-wreck-league.json](./275240-wreck-league.json) |
 | Wreck of the Narwhal | 421434 | [421434-wreck-of-the-narwhal.json](./421434-wreck-of-the-narwhal.json) |
-| Wreck Poly Survival | 427595 | [427595-wreck-poly-survival.json](./427595-wreck-poly-survival.json) |
 | Wreck Race | 194192 | [194192-wreck-race.json](./194192-wreck-race.json) |
 | Wreck Runners | 395285 | [395285-wreck-runners.json](./395285-wreck-runners.json) |
 | Wreck the Fed | 204898 | [204898-wreck-the-fed.json](./204898-wreck-the-fed.json) |
