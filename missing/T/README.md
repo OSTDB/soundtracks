@@ -142,6 +142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tableau Vivant | 380932 | [380932-tableau-vivant.json](./380932-tableau-vivant.json) |
 | Tablemen | 21620 | [21620-tablemen.json](./21620-tablemen.json) |
 | TableSoccer | 339092 | [339092-tablesoccer.json](./339092-tablesoccer.json) |
+| Tabletime | 435403 | [435403-tabletime.json](./435403-tabletime.json) |
 | Tabletop Adventures | 129967 | [129967-tabletop-adventures.json](./129967-tabletop-adventures.json) |
 | Tabletop Baseball | 412396 | [412396-tabletop-baseball.json](./412396-tabletop-baseball.json) |
 | Tabletop Basketball VR | 109852 | [109852-tabletop-basketball-vr.json](./109852-tabletop-basketball-vr.json) |
@@ -18322,6 +18323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Saint Wife’s Newlywed Trials | 376560 | [376560-the-saint-wife-s-newlywed-trials.json](./376560-the-saint-wife-s-newlywed-trials.json) |
 | The Saint: Abyss of Despair | 25477 | [25477-the-saint-abyss-of-despair.json](./25477-the-saint-abyss-of-despair.json) |
 | The Saint's Tomb | 132052 | [132052-the-saints-tomb.json](./132052-the-saints-tomb.json) |
+| The Saintess in the Dungeon Is Slacking Off | 435415 | [435415-the-saintess-in-the-dungeon-is-slacking-off.json](./435415-the-saintess-in-the-dungeon-is-slacking-off.json) |
 | The Saiyuki Saruden | 59277 | [59277-the-saiyuki-saruden.json](./59277-the-saiyuki-saruden.json) |
 | The Sakabashira Game | 376165 | [376165-the-sakabashira-game.json](./376165-the-sakabashira-game.json) |
 | The Salatroisk Incident | 216168 | [216168-the-salatroisk-incident.json](./216168-the-salatroisk-incident.json) |
@@ -26822,6 +26824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tinseltown Dreams | 54193 | [54193-tinseltown-dreams.json](./54193-tinseltown-dreams.json) |
 | Tinseltown Tycoon | 157889 | [157889-tinseltown-tycoon.json](./157889-tinseltown-tycoon.json) |
 | Tinselwood | 425753 | [425753-tinselwood.json](./425753-tinselwood.json) |
+| Tinselwood: The 12 Days of Digging | 435408 | [435408-tinselwood-the-12-days-of-digging.json](./435408-tinselwood-the-12-days-of-digging.json) |
 | TinShift | 148008 | [148008-tinshift.json](./148008-tinshift.json) |
 | Tint n Ink | 171975 | [171975-tint-n-ink.json](./171975-tint-n-ink.json) |
 | Tint The Saver | 334181 | [334181-tint-the-saver.json](./334181-tint-the-saver.json) |
@@ -32713,6 +32716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Simulator Classic: Chatham & Medway Valley Scenario Pack | 279977 | [279977-train-simulator-classic-chatham-and-medway-valley-scenario-pack.json](./279977-train-simulator-classic-chatham-and-medway-valley-scenario-pack.json) |
 | Train Simulator Classic: Chatham Main Line - London-Gillingham Route Add-On | 156463 | [156463-train-simulator-classic-chatham-main-line-london-gillingham-route-add-on.json](./156463-train-simulator-classic-chatham-main-line-london-gillingham-route-add-on.json) |
 | Train Simulator Classic: China Railways DF11G | 289511 | [289511-train-simulator-classic-china-railways-df11g.json](./289511-train-simulator-classic-china-railways-df11g.json) |
+| Train Simulator Classic: CR ND5-II Loco | 435411 | [435411-train-simulator-classic-cr-nd5-ii-loco.json](./435411-train-simulator-classic-cr-nd5-ii-loco.json) |
 | Train Simulator Classic: CR400AF Loco Add-On | 339157 | [339157-train-simulator-classic-cr400af-loco-add-on.json](./339157-train-simulator-classic-cr400af-loco-add-on.json) |
 | Train Simulator Classic: CSX SD70MAC Add-on Livery | 93895 | [93895-train-simulator-classic-csx-sd70mac-add-on-livery.json](./93895-train-simulator-classic-csx-sd70mac-add-on-livery.json) |
 | Train Simulator Classic: DB BR 218 'V 164' | 279013 | [279013-train-simulator-classic-db-br-218-v-164.json](./279013-train-simulator-classic-db-br-218-v-164.json) |
@@ -33378,6 +33382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trainz Plus: British Rail Class 70 - Freightliner | 205482 | [205482-trainz-plus-british-rail-class-70-freightliner.json](./205482-trainz-plus-british-rail-class-70-freightliner.json) |
 | Trainz Plus: C&O Hinton Division | 205185 | [205185-trainz-plus-c-and-o-hinton-division.json](./205185-trainz-plus-c-and-o-hinton-division.json) |
 | Trainz Plus: C44aci Locomotive - ARG/Mineral Resources Pack | 306102 | [306102-trainz-plus-c44aci-locomotive-arg-mineral-resources-pack.json](./306102-trainz-plus-c44aci-locomotive-arg-mineral-resources-pack.json) |
+| Trainz Plus: C44aci Locomotive - Xstrata/Glencore Pack | 435390 | [435390-trainz-plus-c44aci-locomotive-xstrata-glencore-pack.json](./435390-trainz-plus-c44aci-locomotive-xstrata-glencore-pack.json) |
 | Trainz Plus: Canadian Rocky Mountains - Golden, BC | 205460 | [205460-trainz-plus-canadian-rocky-mountains-golden-bc.json](./205460-trainz-plus-canadian-rocky-mountains-golden-bc.json) |
 | Trainz Plus: Canadian Rocky Mountains - Rogers Pass | 205503 | [205503-trainz-plus-canadian-rocky-mountains-rogers-pass.json](./205503-trainz-plus-canadian-rocky-mountains-rogers-pass.json) |
 | Trainz Plus: Canadian Rocky Mountains Baker Crk to West of Calgary | 205461 | [205461-trainz-plus-canadian-rocky-mountains-baker-crk-to-west-of-calgary.json](./205461-trainz-plus-canadian-rocky-mountains-baker-crk-to-west-of-calgary.json) |
