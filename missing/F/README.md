@@ -14046,6 +14046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Clan Official Server 24/7 ZK Map | 395868 | [395868-frog-clan-official-server-24-7-zk-map.json](./395868-frog-clan-official-server-24-7-zk-map.json) |
 | Frog Climb | 409202 | [409202-frog-climb.json](./409202-frog-climb.json) |
 | Frog Climbers | 24925 | [24925-frog-climbers.json](./24925-frog-climbers.json) |
+| Frog Collector: Supporter Pack | 435423 | [435423-frog-collector-supporter-pack.json](./435423-frog-collector-supporter-pack.json) |
 | Frog Corner | 293683 | [293683-frog-corner.json](./293683-frog-corner.json) |
 | Frog Daddy's Dash | 229255 | [229255-frog-daddys-dash.json](./229255-frog-daddys-dash.json) |
 | Frog Dares | 412136 | [412136-frog-dares.json](./412136-frog-dares.json) |
