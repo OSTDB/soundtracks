@@ -2408,6 +2408,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vifa | 379374 | [379374-vifa.json](./379374-vifa.json) |
 | Vigaro Runner | 277735 | [277735-vigaro-runner.json](./277735-vigaro-runner.json) |
 | Vigaro Runner 2: Return | 338569 | [338569-vigaro-runner-2-return.json](./338569-vigaro-runner-2-return.json) |
+| Vigie | 435414 | [435414-vigie.json](./435414-vigie.json) |
 | Vigil | 182812 | [182812-vigil.json](./182812-vigil.json) |
 | Vigil | 185032 | [185032-vigil.json](./185032-vigil.json) |
 | Vigil | 351281 | [351281-vigil.json](./351281-vigil.json) |
@@ -3028,6 +3029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Double Yakuman | 355119 | [355119-virtual-double-yakuman.json](./355119-virtual-double-yakuman.json) |
 | Virtual Dream | 312578 | [312578-virtual-dream.json](./312578-virtual-dream.json) |
 | Virtual Driving School | 404840 | [404840-virtual-driving-school.json](./404840-virtual-driving-school.json) |
+| Virtual Driving School: Morocco & North Sahara Region Pack | 435413 | [435413-virtual-driving-school-morocco-and-north-sahara-region-pack.json](./435413-virtual-driving-school-morocco-and-north-sahara-region-pack.json) |
 | Virtual Droid | 95810 | [95810-virtual-droid.json](./95810-virtual-droid.json) |
 | Virtual Duck Hunt | 382521 | [382521-virtual-duck-hunt.json](./382521-virtual-duck-hunt.json) |
 | Virtual Earth Online | 106642 | [106642-virtual-earth-online.json](./106642-virtual-earth-online.json) |
