@@ -425,7 +425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earth Science | 159176 | [159176-earth-science.json](./159176-earth-science.json) |
 | Earth Seeker | 4829 | [4829-earth-seeker.json](./4829-earth-seeker.json) |
 | Earth Shaker | 46042 | [46042-earth-shaker.json](./46042-earth-shaker.json) |
-| Earth Simulator | 427724 | [427724-earth-simulator.json](./427724-earth-simulator.json) |
 | Earth Space Defenders | 373211 | [373211-earth-space-defenders.json](./373211-earth-space-defenders.json) |
 | Earth Special Forces | 95036 | [95036-earth-special-forces.json](./95036-earth-special-forces.json) |
 | Earth Taken | 362339 | [362339-earth-taken.json](./362339-earth-taken.json) |
@@ -675,7 +674,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Easy Red 2: Normandy | 268595 | [268595-easy-red-2-normandy.json](./268595-easy-red-2-normandy.json) |
 | Easy Red 2: Stalingrad | 231286 | [231286-easy-red-2-stalingrad.json](./231286-easy-red-2-stalingrad.json) |
 | Easy RTS | 303502 | [303502-easy-rts.json](./303502-easy-rts.json) |
-| Easy Running | 427814 | [427814-easy-running.json](./427814-easy-running.json) |
 | Easy Shooter | 116912 | [116912-easy-shooter.json](./116912-easy-shooter.json) |
 | Easy Simple Game | 212832 | [212832-easy-simple-game.json](./212832-easy-simple-game.json) |
 | Easy Street: A Shopping Adventure | 336128 | [336128-easy-street-a-shopping-adventure.json](./336128-easy-street-a-shopping-adventure.json) |
@@ -2234,7 +2232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Taco Diablo | 115127 | [115127-el-taco-diablo.json](./115127-el-taco-diablo.json) |
 | El Tesoro de Isla Alcachofa | 94443 | [94443-el-tesoro-de-isla-alcachofa.json](./94443-el-tesoro-de-isla-alcachofa.json) |
 | El Tigre: The Adventures of Manny Rivera | 264869 | [264869-el-tigre-the-adventures-of-manny-rivera.json](./264869-el-tigre-the-adventures-of-manny-rivera.json) |
-| El Velo: Hell Has No Limits | 427868 | [427868-el-velo-hell-has-no-limits.json](./427868-el-velo-hell-has-no-limits.json) |
 | El Viaje de Diciembre | 260494 | [260494-el-viaje-de-diciembre.json](./260494-el-viaje-de-diciembre.json) |
 | El Virus | 345396 | [345396-el-virus.json](./345396-el-virus.json) |
 | El-Drifto | 295750 | [295750-el-drifto.json](./295750-el-drifto.json) |
@@ -3080,7 +3077,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elizabeth Find M.D. Diagnosis Mystery | 85689 | [85689-elizabeth-find-m-d-diagnosis-mystery.json](./85689-elizabeth-find-m-d-diagnosis-mystery.json) |
 | Elizabeth Find M.D.: Diagnosis Mystery - Season 2 | 14968 | [14968-elizabeth-find-m-d-diagnosis-mystery-season-2.json](./14968-elizabeth-find-m-d-diagnosis-mystery-season-2.json) |
 | Elizabeth's Score | 150329 | [150329-elizabeths-score.json](./150329-elizabeths-score.json) |
-| Elize | 427760 | [427760-elize.json](./427760-elize.json) |
 | Elizord's Tale | 250478 | [250478-elizords-tale.json](./250478-elizords-tale.json) |
 | Elk Attack | 282714 | [282714-elk-attack.json](./282714-elk-attack.json) |
 | Elk Simulator | 158565 | [158565-elk-simulator.json](./158565-elk-simulator.json) |
@@ -4973,7 +4969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entities | 264921 | [264921-entities.json](./264921-entities.json) |
 | Entities | 273969 | [273969-entities.json](./273969-entities.json) |
 | Entities | 380323 | [380323-entities.json](./380323-entities.json) |
-| Entities Declassified: Winter Hungers | 427822 | [427822-entities-declassified-winter-hungers.json](./427822-entities-declassified-winter-hungers.json) |
 | Entities' Repose | 298820 | [298820-entities-repose.json](./298820-entities-repose.json) |
 | Entity | 171620 | [171620-entity.json](./171620-entity.json) |
 | Entity | 177408 | [177408-entity.json](./177408-entity.json) |
@@ -5629,7 +5624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Erk: Adventures in Stone Age Real Estate | 322347 | [322347-erk-adventures-in-stone-age-real-estate.json](./322347-erk-adventures-in-stone-age-real-estate.json) |
 | Erkattäññe | 313861 | [313861-erkattanne.json](./313861-erkattanne.json) |
 | Erl | 362859 | [362859-erl.json](./362859-erl.json) |
-| Erlik | 427910 | [427910-erlik.json](./427910-erlik.json) |
 | Erlking | 292383 | [292383-erlking.json](./292383-erlking.json) |
 | ErMa: Early Mammal | 279787 | [279787-erma-early-mammal.json](./279787-erma-early-mammal.json) |
 | Erma: The Game | 383926 | [383926-erma-the-game.json](./383926-erma-the-game.json) |
@@ -6827,7 +6821,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Estelaroid: Escape Room | 258417 | [258417-estelaroid-escape-room.json](./258417-estelaroid-escape-room.json) |
 | Estella | 378466 | [378466-estella.json](./378466-estella.json) |
 | Estella: The Sin of Time | 419891 | [419891-estella-the-sin-of-time.json](./419891-estella-the-sin-of-time.json) |
-| Estelle Igni: To Light Fires in the Night Sky | 427818 | [427818-estelle-igni-to-light-fires-in-the-night-sky.json](./427818-estelle-igni-to-light-fires-in-the-night-sky.json) |
 | Estellina | 286080 | [286080-estellina.json](./286080-estellina.json) |
 | Estellium Legends | 114224 | [114224-estellium-legends.json](./114224-estellium-legends.json) |
 | Estellium Legends II | 419378 | [419378-estellium-legends-ii.json](./419378-estellium-legends-ii.json) |
