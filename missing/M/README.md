@@ -2933,7 +2933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Make Me Real | 153777 | [153777-make-me-real.json](./153777-make-me-real.json) |
 | Make Me Real II: Sovereigns | 153778 | [153778-make-me-real-ii-sovereigns.json](./153778-make-me-real-ii-sovereigns.json) |
 | Make Me Real: Worthlessness Selected | 278314 | [278314-make-me-real-worthlessness-selected.json](./278314-make-me-real-worthlessness-selected.json) |
-| Make Me Whole | 427433 | [427433-make-me-whole.json](./427433-make-me-whole.json) |
 | Make Merits in Another World | 370193 | [370193-make-merits-in-another-world.json](./370193-make-merits-in-another-world.json) |
 | Make Moku Proud | 395568 | [395568-make-moku-proud.json](./395568-make-moku-proud.json) |
 | Make More Views | 281798 | [281798-make-more-views.json](./281798-make-more-views.json) |
@@ -5402,7 +5401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Tokon: Fighting Souls - Doctor Doom Supreme Ruler Costume | 414776 | [414776-marvel-tokon-fighting-souls-doctor-doom-supreme-ruler-costume.json](./414776-marvel-tokon-fighting-souls-doctor-doom-supreme-ruler-costume.json) |
 | Marvel Tokon: Fighting Souls - Howard the Duck Lobby Avatar and Cosmo Lobby Pet | 414774 | [414774-marvel-tokon-fighting-souls-howard-the-duck-lobby-avatar-and-cosmo-lobby-pet.json](./414774-marvel-tokon-fighting-souls-howard-the-duck-lobby-avatar-and-cosmo-lobby-pet.json) |
 | Marvel Tokon: Fighting Souls - Iron Man Classic Costume | 414687 | [414687-marvel-tokon-fighting-souls-iron-man-classic-costume.json](./414687-marvel-tokon-fighting-souls-iron-man-classic-costume.json) |
-| Marvel Tokon: Fighting Souls - Phoenix Cyclops Classic Costume Pack | 427342 | [427342-marvel-tokon-fighting-souls-phoenix-cyclops-classic-costume-pack.json](./427342-marvel-tokon-fighting-souls-phoenix-cyclops-classic-costume-pack.json) |
 | Marvel Tokon: Fighting Souls - Spider-Man Advanced Suit 2.0 Costume | 414775 | [414775-marvel-tokon-fighting-souls-spider-man-advanced-suit-2-0-costume.json](./414775-marvel-tokon-fighting-souls-spider-man-advanced-suit-2-0-costume.json) |
 | Marvel Tokon: Fighting Souls - Storm Punk Rock Costume | 414773 | [414773-marvel-tokon-fighting-souls-storm-punk-rock-costume.json](./414773-marvel-tokon-fighting-souls-storm-punk-rock-costume.json) |
 | Marvel Tokon: Fighting Souls - Ultimate Edition | 405239 | [405239-marvel-tokon-fighting-souls-ultimate-edition.json](./405239-marvel-tokon-fighting-souls-ultimate-edition.json) |
@@ -5410,7 +5408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Tokon: Fighting Souls - Year 1 DLC Character: Jubilee | 422858 | [422858-marvel-tokon-fighting-souls-year-1-dlc-character-jubilee.json](./422858-marvel-tokon-fighting-souls-year-1-dlc-character-jubilee.json) |
 | Marvel Tokon: Fighting Souls - Year 1 DLC Character: Phoenix Cyclops | 411743 | [411743-marvel-tokon-fighting-souls-year-1-dlc-character-phoenix-cyclops.json](./411743-marvel-tokon-fighting-souls-year-1-dlc-character-phoenix-cyclops.json) |
 | Marvel Tokon: Fighting Souls - Year 1 DLC Character: Venom | 422856 | [422856-marvel-tokon-fighting-souls-year-1-dlc-character-venom.json](./422856-marvel-tokon-fighting-souls-year-1-dlc-character-venom.json) |
-| Marvel Tokon: Fighting Souls – Hulk Joe Fixit Costume Pack | 427344 | [427344-marvel-tokon-fighting-souls-hulk-joe-fixit-costume-pack.json](./427344-marvel-tokon-fighting-souls-hulk-joe-fixit-costume-pack.json) |
 | Marvel Trading Card Game | 21955 | [21955-marvel-trading-card-game.json](./21955-marvel-trading-card-game.json) |
 | Marvel Tsum Tsum | 58682 | [58682-marvel-tsum-tsum.json](./58682-marvel-tsum-tsum.json) |
 | Marvel Ultimate Alliance & Forza Motorsport 2 | 246614 | [246614-marvel-ultimate-alliance-and-forza-motorsport-2.json](./246614-marvel-ultimate-alliance-and-forza-motorsport-2.json) |
@@ -17623,7 +17620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monkey Magic | 45220 | [45220-monkey-magic.json](./45220-monkey-magic.json) |
 | Monkey Magic | 76854 | [76854-monkey-magic.json](./76854-monkey-magic.json) |
 | Monkey Mansion | 193645 | [193645-monkey-mansion.json](./193645-monkey-mansion.json) |
-| Monkey Mart | 427382 | [427382-monkey-mart.json](./427382-monkey-mart.json) |
 | Monkey Math | 253303 | [253303-monkey-math.json](./253303-monkey-math.json) |
 | Monkey Math School Sunshine | 291969 | [291969-monkey-math-school-sunshine.json](./291969-monkey-math-school-sunshine.json) |
 | Monkey Milk | 211124 | [211124-monkey-milk.json](./211124-monkey-milk.json) |
@@ -20047,7 +20043,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morty the Matador | 110212 | [110212-morty-the-matador.json](./110212-morty-the-matador.json) |
 | Mortyr 2093-1944 | 8342 | [8342-mortyr-2093-1944.json](./8342-mortyr-2093-1944.json) |
 | Mortyr II | 8343 | [8343-mortyr-ii.json](./8343-mortyr-ii.json) |
-| Morvex | 427363 | [427363-morvex.json](./427363-morvex.json) |
 | Morvus | 407997 | [407997-morvus.json](./407997-morvus.json) |
 | Morvyn Gutter | 341338 | [341338-morvyn-gutter.json](./341338-morvyn-gutter.json) |
 | Morwen Estate | 342068 | [342068-morwen-estate.json](./342068-morwen-estate.json) |
@@ -21052,7 +21047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moxie's Lemon | 166911 | [166911-moxies-lemon.json](./166911-moxies-lemon.json) |
 | Mòxīn: Bōyún Guǐchuán | 156922 | [156922-moxin-boyun-guichuan.json](./156922-moxin-boyun-guichuan.json) |
 | Moxina | 148191 | [148191-moxina.json](./148191-moxina.json) |
-| Moxter | 427393 | [427393-moxter.json](./427393-moxter.json) |
 | Moy 6 | 228897 | [228897-moy-6.json](./228897-moy-6.json) |
 | Moyashi Monogatari | 287432 | [287432-moyashi-monogatari.json](./287432-moyashi-monogatari.json) |
 | Moyashibito DX | 233211 | [233211-moyashibito-dx.json](./233211-moyashibito-dx.json) |
