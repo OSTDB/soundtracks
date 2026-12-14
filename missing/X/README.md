@@ -558,6 +558,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xbox Live Arcade Unplugged: Volume 1 | 7257 | [7257-xbox-live-arcade-unplugged-volume-1.json](./7257-xbox-live-arcade-unplugged-volume-1.json) |
 | Xbox Live Labs | 92266 | [92266-xbox-live-labs.json](./92266-xbox-live-labs.json) |
 | Xbox Party Mansion | 339813 | [339813-xbox-party-mansion.json](./339813-xbox-party-mansion.json) |
+| XC2 Recomp | 434920 | [434920-xc2-recomp.json](./434920-xc2-recomp.json) |
+| XC3 Recomp | 434921 | [434921-xc3-recomp.json](./434921-xc3-recomp.json) |
 | Xcalibur 2 | 257245 | [257245-xcalibur-2.json](./257245-xcalibur-2.json) |
 | XCar: Experimental Racing | 2394 | [2394-xcar-experimental-racing.json](./2394-xcar-experimental-racing.json) |
 | Xcavator 2025 | 381088 | [381088-xcavator-2025.json](./381088-xcavator-2025.json) |
@@ -580,6 +582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XCOM: Enemy Within - Commander Edition | 307236 | [307236-xcom-enemy-within-commander-edition.json](./307236-xcom-enemy-within-commander-edition.json) |
 | XCOM: Long War | 287457 | [287457-xcom-long-war.json](./287457-xcom-long-war.json) |
 | XCUTE(me) | 147389 | [147389-xcute-me.json](./147389-xcute-me.json) |
+| XCX Recomp | 434922 | [434922-xcx-recomp.json](./434922-xcx-recomp.json) |
 | Xd Clicker | 364511 | [364511-xd-clicker.json](./364511-xd-clicker.json) |
 | XD Town | 174926 | [174926-xd-town.json](./174926-xd-town.json) |
 | Xd1 | 327253 | [327253-xd1.json](./327253-xd1.json) |
@@ -943,7 +946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xite | 278477 | [278477-xite.json](./278477-xite.json) |
 | Xiu's SuperMarket | 119816 | [119816-xius-supermarket.json](./119816-xius-supermarket.json) |
 | Xiuhcuetzin | 395166 | [395166-xiuhcuetzin.json](./395166-xiuhcuetzin.json) |
-| Xiuzhen Chronicles | 427457 | [427457-xiuzhen-chronicles.json](./427457-xiuzhen-chronicles.json) |
 | Xiūzhēn Fēngyún Lù | 107381 | [107381-xiuzhen-fengyun-lu.json](./107381-xiuzhen-fengyun-lu.json) |
 | Xiuzhen Idle | 237480 | [237480-xiuzhen-idle.json](./237480-xiuzhen-idle.json) |
 | XiuZhen Metaverse | 368650 | [368650-xiuzhen-metaverse.json](./368650-xiuzhen-metaverse.json) |
