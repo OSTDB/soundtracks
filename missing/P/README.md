@@ -1225,7 +1225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pan-Dae-Mon-Ium | 421463 | [421463-pan-dae-mon-ium.json](./421463-pan-dae-mon-ium.json) |
 | Pan-Dimensional Conga Combat | 86253 | [86253-pan-dimensional-conga-combat.json](./86253-pan-dimensional-conga-combat.json) |
 | Pan-Pan | 23352 | [23352-pan-pan.json](./23352-pan-pan.json) |
-| Pan! | 427774 | [427774-pan.json](./427774-pan.json) |
 | Pan·Gaia | 244220 | [244220-pan-gaia.json](./244220-pan-gaia.json) |
 | Pan'orama | 211935 | [211935-panorama.json](./211935-panorama.json) |
 | Pan's Permia | 346203 | [346203-pans-permia.json](./346203-pans-permia.json) |
@@ -4406,7 +4405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peek-A-Boo | 282765 | [282765-peek-a-boo.json](./282765-peek-a-boo.json) |
 | Peek-A-Boo Poker | 48277 | [48277-peek-a-boo-poker.json](./48277-peek-a-boo-poker.json) |
 | Peek-a-Boo! | 40407 | [40407-peek-a-boo.json](./40407-peek-a-boo.json) |
-| Peek-A-Mimic | 427929 | [427929-peek-a-mimic.json](./427929-peek-a-mimic.json) |
 | Peek-A-Mimic Christmas Castle | 326261 | [326261-peek-a-mimic-christmas-castle.json](./326261-peek-a-mimic-christmas-castle.json) |
 | Peekablock | 414002 | [414002-peekablock.json](./414002-peekablock.json) |
 | Peekaboo | 337585 | [337585-peekaboo.json](./337585-peekaboo.json) |
@@ -4984,7 +4982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perchang World | 400242 | [400242-perchang-world.json](./400242-perchang-world.json) |
 | Perciflette | 384002 | [384002-perciflette.json](./384002-perciflette.json) |
 | Percipio | 339634 | [339634-percipio.json](./339634-percipio.json) |
-| Percorso: The Retraced Steps | 427715 | [427715-percorso-the-retraced-steps.json](./427715-percorso-the-retraced-steps.json) |
 | Percussion Master | 382980 | [382980-percussion-master.json](./382980-percussion-master.json) |
 | Percussive VR | 31108 | [31108-percussive-vr.json](./31108-percussive-vr.json) |
 | PercussOne | 85721 | [85721-percussone.json](./85721-percussone.json) |
@@ -6562,7 +6559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phone Shop Simulator | 423132 | [423132-phone-shop-simulator.json](./423132-phone-shop-simulator.json) |
 | Phone Story | 62455 | [62455-phone-story.json](./62455-phone-story.json) |
 | Phonegame | 415450 | [415450-phonegame.json](./415450-phonegame.json) |
-| Phonemae | 427922 | [427922-phonemae.json](./427922-phonemae.json) |
 | Phonequest | 134694 | [134694-phonequest.json](./134694-phonequest.json) |
 | Phones Not Allowed | 226044 | [226044-phones-not-allowed.json](./226044-phones-not-allowed.json) |
 | Phonetic | 193647 | [193647-phonetic.json](./193647-phonetic.json) |
@@ -7404,7 +7400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pikachu for the Rescue | 416887 | [416887-pikachu-for-the-rescue.json](./416887-pikachu-for-the-rescue.json) |
 | Pikachu Teeth Problem | 380551 | [380551-pikachu-teeth-problem.json](./380551-pikachu-teeth-problem.json) |
 | Pikachu Volleyball | 349641 | [349641-pikachu-volleyball.json](./349641-pikachu-volleyball.json) |
-| Pikapo | 427834 | [427834-pikapo.json](./427834-pikapo.json) |
 | Pikari Walk | 230503 | [230503-pikari-walk.json](./230503-pikari-walk.json) |
 | Pike & Shot | 368998 | [368998-pike-and-shot.json](./368998-pike-and-shot.json) |
 | Pike and Shot: Campaigns | 35035 | [35035-pike-and-shot-campaigns.json](./35035-pike-and-shot-campaigns.json) |
@@ -15865,7 +15860,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pre Master | 261406 | [261406-pre-master.json](./261406-pre-master.json) |
 | Pre Post-Modernistic Post-Ironic Dadaism: Dating Simulator | 306969 | [306969-pre-post-modernistic-post-ironic-dadaism-dating-simulator.json](./306969-pre-post-modernistic-post-ironic-dadaism-dating-simulator.json) |
 | Pre-Civilization Marble Age | 101718 | [101718-pre-civilization-marble-age.json](./101718-pre-civilization-marble-age.json) |
-| Pre-Echo | 427787 | [427787-pre-echo.json](./427787-pre-echo.json) |
 | Pre-Fortress 2 | 164312 | [164312-pre-fortress-2.json](./164312-pre-fortress-2.json) |
 | Pre-Odyssey: Love at First Quack | 344552 | [344552-pre-odyssey-love-at-first-quack.json](./344552-pre-odyssey-love-at-first-quack.json) |
 | Pre-Odyssey: Odysseus, Penelope and Her Ducks | 204550 | [204550-pre-odyssey-odysseus-penelope-and-her-ducks.json](./204550-pre-odyssey-odysseus-penelope-and-her-ducks.json) |
@@ -19631,7 +19625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pudding Juice | 301840 | [301840-pudding-juice.json](./301840-pudding-juice.json) |
 | Pudding Monster | 120805 | [120805-pudding-monster.json](./120805-pudding-monster.json) |
 | Pudding Monsters | 90051 | [90051-pudding-monsters.json](./90051-pudding-monsters.json) |
-| Pudding the Jug | 427721 | [427721-pudding-the-jug.json](./427721-pudding-the-jug.json) |
 | Pudding Up! | 371324 | [371324-pudding-up.json](./371324-pudding-up.json) |
 | Pudding: Lyre Knight | 375851 | [375851-pudding-lyre-knight.json](./375851-pudding-lyre-knight.json) |
 | Puddink | 199239 | [199239-puddink.json](./199239-puddink.json) |
@@ -20361,7 +20354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Purrfect Frenzy | 324618 | [324618-purrfect-frenzy.json](./324618-purrfect-frenzy.json) |
 | Purrfect Pet Shop | 209376 | [209376-purrfect-pet-shop.json](./209376-purrfect-pet-shop.json) |
 | Purrfect Rescue | 279259 | [279259-purrfect-rescue.json](./279259-purrfect-rescue.json) |
-| Purrfect Slide | 427718 | [427718-purrfect-slide.json](./427718-purrfect-slide.json) |
 | Purrfect Spirits | 112249 | [112249-purrfect-spirits.json](./112249-purrfect-spirits.json) |
 | Purrfect Stall | 371958 | [371958-purrfect-stall.json](./371958-purrfect-stall.json) |
 | Purrfect Survivors | 260617 | [260617-purrfect-survivors.json](./260617-purrfect-survivors.json) |
@@ -21139,7 +21131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Series: Jigsaw Puzzle - Koinu Mekuri-hen | 346831 | [346831-puzzle-series-jigsaw-puzzle-koinu-mekuri-hen.json](./346831-puzzle-series-jigsaw-puzzle-koinu-mekuri-hen.json) |
 | Puzzle Series: Jigsaw Puzzle - Koneko Mekuri-hen | 344572 | [344572-puzzle-series-jigsaw-puzzle-koneko-mekuri-hen.json](./344572-puzzle-series-jigsaw-puzzle-koneko-mekuri-hen.json) |
 | Puzzle Seventeen | 346910 | [346910-puzzle-seventeen.json](./346910-puzzle-seventeen.json) |
-| Puzzle Sharks | 427860 | [427860-puzzle-sharks.json](./427860-puzzle-sharks.json) |
 | Puzzle Showdown 4K | 36621 | [36621-puzzle-showdown-4k.json](./36621-puzzle-showdown-4k.json) |
 | Puzzle Shuffle | 77115 | [77115-puzzle-shuffle.json](./77115-puzzle-shuffle.json) |
 | Puzzle Sigma | 176420 | [176420-puzzle-sigma.json](./176420-puzzle-sigma.json) |
@@ -21613,6 +21604,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pyrrhic Paradise: Dissemble | 303085 | [303085-pyrrhic-paradise-dissemble.json](./303085-pyrrhic-paradise-dissemble.json) |
 | Pyrrhic Tales: Prelude to Darkness | 70347 | [70347-pyrrhic-tales-prelude-to-darkness.json](./70347-pyrrhic-tales-prelude-to-darkness.json) |
 | PyRunner | 318517 | [318517-pyrunner.json](./318517-pyrunner.json) |
+| PyRunner Revived | 433811 | [433811-pyrunner-revived.json](./433811-pyrunner-revived.json) |
 | Pyrus: Alle Tiders Familiespil | 129813 | [129813-pyrus-alle-tiders-familiespil.json](./129813-pyrus-alle-tiders-familiespil.json) |
 | Pyrus: Alletiders Jul | 129780 | [129780-pyrus-alletiders-jul.json](./129780-pyrus-alletiders-jul.json) |
 | Pyschotic Adventures | 53485 | [53485-pyschotic-adventures.json](./53485-pyschotic-adventures.json) |
