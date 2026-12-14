@@ -1865,6 +1865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BallisticNG: Neon Nights | 241238 | [241238-ballisticng-neon-nights.json](./241238-ballisticng-neon-nights.json) |
 | BallisticNG: Outer Reaches | 167304 | [167304-ballisticng-outer-reaches.json](./167304-ballisticng-outer-reaches.json) |
 | Ballistik | 339613 | [339613-ballistik.json](./339613-ballistik.json) |
+| Ballistik | 434964 | [434964-ballistik.json](./434964-ballistik.json) |
 | Ballistik Wars | 343577 | [343577-ballistik-wars.json](./343577-ballistik-wars.json) |
 | Ballistix | 5878 | [5878-ballistix.json](./5878-ballistix.json) |
 | Ballloon Gentleman | 60909 | [60909-ballloon-gentleman.json](./60909-ballloon-gentleman.json) |
@@ -5613,6 +5614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beanieland | 413341 | [413341-beanieland.json](./413341-beanieland.json) |
 | BeanKind by Ketnipz | 249657 | [249657-beankind-by-ketnipz.json](./249657-beankind-by-ketnipz.json) |
 | Beanland | 384469 | [384469-beanland.json](./384469-beanland.json) |
+| Beanman Gets His Cool Back | 434937 | [434937-beanman-gets-his-cool-back.json](./434937-beanman-gets-his-cool-back.json) |
 | Beanotown Racing | 57608 | [57608-beanotown-racing.json](./57608-beanotown-racing.json) |
 | Beanrise | 322273 | [322273-beanrise.json](./322273-beanrise.json) |
 | Beans Dash | 256255 | [256255-beans-dash.json](./256255-beans-dash.json) |
@@ -14873,6 +14875,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Book of Aliens | 127235 | [127235-book-of-aliens.json](./127235-book-of-aliens.json) |
 | Book of Beasts | 141179 | [141179-book-of-beasts.json](./141179-book-of-beasts.json) |
 | Book of Coin | 221113 | [221113-book-of-coin.json](./221113-book-of-coin.json) |
+| Book of Death: The King Must Die | 434951 | [434951-book-of-death-the-king-must-die.json](./434951-book-of-death-the-king-must-die.json) |
 | Book of Decisions | 359698 | [359698-book-of-decisions.json](./359698-book-of-decisions.json) |
 | Book of Demons | 22747 | [22747-book-of-demons.json](./22747-book-of-demons.json) |
 | Book of Eos | 115388 | [115388-book-of-eos.json](./115388-book-of-eos.json) |
@@ -16266,6 +16269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Box's Dream | 186741 | [186741-boxs-dream.json](./186741-boxs-dream.json) |
 | Box2Glory | 110241 | [110241-box2glory.json](./110241-box2glory.json) |
 | Boxart Games | 421226 | [421226-boxart-games.json](./421226-boxart-games.json) |
+| BoxBox: Together! | 434893 | [434893-boxbox-together.json](./434893-boxbox-together.json) |
 | BoxBoxBoy! | 19598 | [19598-boxboxboy.json](./19598-boxboxboy.json) |
 | Boxboy! | 15654 | [15654-boxboy.json](./15654-boxboy.json) |
 | Boxboyman | 350681 | [350681-boxboyman.json](./350681-boxboyman.json) |
@@ -17149,6 +17153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breach | 141779 | [141779-breach.json](./141779-breach.json) |
 | Breach | 251831 | [251831-breach.json](./251831-breach.json) |
 | Breach | 413003 | [413003-breach.json](./413003-breach.json) |
+| Breach | 434961 | [434961-breach.json](./434961-breach.json) |
 | Breach & Clear: Deadline | 11368 | [11368-breach-and-clear-deadline.json](./11368-breach-and-clear-deadline.json) |
 | Breach & Clear: Deadline Rebirth | 36293 | [36293-breach-and-clear-deadline-rebirth.json](./36293-breach-and-clear-deadline-rebirth.json) |
 | Breach & Clear: Frozen Synapse Pack | 226270 | [226270-breach-and-clear-frozen-synapse-pack.json](./226270-breach-and-clear-frozen-synapse-pack.json) |
@@ -17380,6 +17385,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Breaking Box | 119799 | [119799-breaking-box.json](./119799-breaking-box.json) |
 | Breaking Box: Rush! | 271088 | [271088-breaking-box-rush.json](./271088-breaking-box-rush.json) |
 | Breaking Box: Walk | 264147 | [264147-breaking-box-walk.json](./264147-breaking-box-walk.json) |
+| Breaking Bread | 434966 | [434966-breaking-bread.json](./434966-breaking-bread.json) |
 | Breaking Bricks | 301091 | [301091-breaking-bricks.json](./301091-breaking-bricks.json) |
 | Breaking Bricks | 333680 | [333680-breaking-bricks.json](./333680-breaking-bricks.json) |
 | Breaking Bunny | 117381 | [117381-breaking-bunny.json](./117381-breaking-bunny.json) |
