@@ -9254,6 +9254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flipside | 344616 | [344616-flipside.json](./344616-flipside.json) |
 | Flipside | 373597 | [373597-flipside.json](./373597-flipside.json) |
 | FlipSide | 92079 | [92079-flipside.json](./92079-flipside.json) |
+| Flipsies | 434279 | [434279-flipsies.json](./434279-flipsies.json) |
 | Flipster | 209455 | [209455-flipster.json](./209455-flipster.json) |
 | Flipstown | 192843 | [192843-flipstown.json](./192843-flipstown.json) |
 | Flipsum: A Puzzle by Claris Richter | 362384 | [362384-flipsum-a-puzzle-by-claris-richter.json](./362384-flipsum-a-puzzle-by-claris-richter.json) |
@@ -11359,6 +11360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forge & Fleet | 415597 | [415597-forge-and-fleet.json](./415597-forge-and-fleet.json) |
 | Forge & Fortune | 264701 | [264701-forge-and-fortune.json](./264701-forge-and-fortune.json) |
 | Forge and Fight | 118768 | [118768-forge-and-fight.json](./118768-forge-and-fight.json) |
+| Forge Defense: The Runesmithy | 434253 | [434253-forge-defense-the-runesmithy.json](./434253-forge-defense-the-runesmithy.json) |
 | Forge Front | 287768 | [287768-forge-front.json](./287768-forge-front.json) |
 | Forge Horizon | 235805 | [235805-forge-horizon.json](./235805-forge-horizon.json) |
 | Forge Industry | 219319 | [219319-forge-industry.json](./219319-forge-industry.json) |
@@ -15640,6 +15642,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fur Squadron Phoenix | 275562 | [275562-fur-squadron-phoenix.json](./275562-fur-squadron-phoenix.json) |
 | Fur the Game | 100427 | [100427-fur-the-game.json](./100427-fur-the-game.json) |
 | Fur Up | 55414 | [55414-fur-up.json](./55414-fur-up.json) |
+| Fur Wars | 434295 | [434295-fur-wars.json](./434295-fur-wars.json) |
 | Fura-fura Bouken Flan-chan | 205069 | [205069-fura-fura-bouken-flan-chan.json](./205069-fura-fura-bouken-flan-chan.json) |
 | Fura-fura Bouken Flan-chan: Kaizoku Zaihou Tanken-tai | 205070 | [205070-fura-fura-bouken-flan-chan-kaizoku-zaihou-tanken-tai.json](./205070-fura-fura-bouken-flan-chan-kaizoku-zaihou-tanken-tai.json) |
 | Fura-fura Puzzrumia! | 204670 | [204670-fura-fura-puzzrumia.json](./204670-fura-fura-puzzrumia.json) |
