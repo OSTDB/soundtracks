@@ -518,6 +518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tago Akira no Atama no Taisou Dai-2-Shuu: Ginga Oudan Nazotoki Adventure | 402967 | [402967-tago-akira-no-atama-no-taisou-dai-2-shuu-ginga-oudan-nazotoki-adventure.json](./402967-tago-akira-no-atama-no-taisou-dai-2-shuu-ginga-oudan-nazotoki-adventure.json) |
 | Tago Akira no Atama no Taisou Dai-3-Shuu: Fushigi no Kuni no Nazotoki Otogibanashi | 402968 | [402968-tago-akira-no-atama-no-taisou-dai-3-shuu-fushigi-no-kuni-no-nazotoki-otogibanashi.json](./402968-tago-akira-no-atama-no-taisou-dai-3-shuu-fushigi-no-kuni-no-nazotoki-otogibanashi.json) |
 | Tago Akira no Atama no Taisou Dai-4-Shuu: Time Machine no Nazotoki Daibouken | 402969 | [402969-tago-akira-no-atama-no-taisou-dai-4-shuu-time-machine-no-nazotoki-daibouken.json](./402969-tago-akira-no-atama-no-taisou-dai-4-shuu-time-machine-no-nazotoki-daibouken.json) |
+| Tagoror: The Build | 434969 | [434969-tagoror-the-build.json](./434969-tagoror-the-build.json) |
 | TagPro | 9604 | [9604-tagpro.json](./9604-tagpro.json) |
 | Tagsom Edutainment | 90771 | [90771-tagsom-edutainment.json](./90771-tagsom-edutainment.json) |
 | TagTime | 274962 | [274962-tagtime.json](./274962-tagtime.json) |
@@ -4854,6 +4855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teraburst | 394174 | [394174-teraburst.json](./394174-teraburst.json) |
 | Terafall | 161170 | [161170-terafall.json](./161170-terafall.json) |
 | Teragard | 126256 | [126256-teragard.json](./126256-teragard.json) |
+| Teraler | 434946 | [434946-teraler.json](./434946-teraler.json) |
 | Terao no Dosukoi Oozumou | 48388 | [48388-terao-no-dosukoi-oozumou.json](./48388-terao-no-dosukoi-oozumou.json) |
 | Terapets | 135448 | [135448-terapets.json](./135448-terapets.json) |
 | Terapets Wars | 135489 | [135489-terapets-wars.json](./135489-terapets-wars.json) |
@@ -13497,6 +13499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The King's New Castle | 116078 | [116078-the-kings-new-castle.json](./116078-the-kings-new-castle.json) |
 | The King's Odyssey | 185470 | [185470-the-kings-odyssey.json](./185470-the-kings-odyssey.json) |
 | The King's Request | 103193 | [103193-the-kings-request.json](./103193-the-kings-request.json) |
+| The King's Return | 434735 | [434735-the-kings-return.json](./434735-the-kings-return.json) |
 | The King's Side Castle | 418590 | [418590-the-kings-side-castle.json](./418590-the-kings-side-castle.json) |
 | The King's Tournament | 216517 | [216517-the-kings-tournament.json](./216517-the-kings-tournament.json) |
 | The King's Wish | 270852 | [270852-the-kings-wish.json](./270852-the-kings-wish.json) |
@@ -13590,6 +13593,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Labyrinth | 37407 | [37407-the-labyrinth.json](./37407-the-labyrinth.json) |
 | The Labyrinth | 425901 | [425901-the-labyrinth.json](./425901-the-labyrinth.json) |
 | The Labyrinth Adventure of Demons | 195255 | [195255-the-labyrinth-adventure-of-demons.json](./195255-the-labyrinth-adventure-of-demons.json) |
+| The Labyrinth at the End of Time | 434810 | [434810-the-labyrinth-at-the-end-of-time.json](./434810-the-labyrinth-at-the-end-of-time.json) |
 | The Labyrinth Inferno | 421190 | [421190-the-labyrinth-inferno.json](./421190-the-labyrinth-inferno.json) |
 | The Labyrinth of Far Water Grove | 182741 | [182741-the-labyrinth-of-far-water-grove.json](./182741-the-labyrinth-of-far-water-grove.json) |
 | The Labyrinth of Greed | 190003 | [190003-the-labyrinth-of-greed.json](./190003-the-labyrinth-of-greed.json) |
@@ -15073,6 +15077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Long Journey Home | 19301 | [19301-the-long-journey-home.json](./19301-the-long-journey-home.json) |
 | The Long Journey to Farewell | 171870 | [171870-the-long-journey-to-farewell.json](./171870-the-long-journey-to-farewell.json) |
 | The Long March: 20000 Miles of Journey | 373045 | [373045-the-long-march-20000-miles-of-journey.json](./373045-the-long-march-20000-miles-of-journey.json) |
+| The Long Mine | 434942 | [434942-the-long-mine.json](./434942-the-long-mine.json) |
 | The Long Reach | 41812 | [41812-the-long-reach.json](./41812-the-long-reach.json) |
 | The Long Road North | 192484 | [192484-the-long-road-north.json](./192484-the-long-road-north.json) |
 | The Long Run | 136230 | [136230-the-long-run.json](./136230-the-long-run.json) |
@@ -16311,6 +16316,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Necromancer's Tower | 297566 | [297566-the-necromancers-tower.json](./297566-the-necromancers-tower.json) |
 | The Necrons | 60281 | [60281-the-necrons.json](./60281-the-necrons.json) |
 | The Ned Balls | 113393 | [113393-the-ned-balls.json](./113393-the-ned-balls.json) |
+| The Neeblarium | 434902 | [434902-the-neeblarium.json](./434902-the-neeblarium.json) |
 | The Need for Speed | 90 | [90-the-need-for-speed.json](./90-the-need-for-speed.json) |
 | The Need for Speed Collection | 121824 | [121824-the-need-for-speed-collection.json](./121824-the-need-for-speed-collection.json) |
 | The Need to Live | 288160 | [288160-the-need-to-live.json](./288160-the-need-to-live.json) |
@@ -27161,6 +27167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Tarot | 182869 | [182869-tiny-tarot.json](./182869-tiny-tarot.json) |
 | Tiny Techie in Puzzle Land | 422273 | [422273-tiny-techie-in-puzzle-land.json](./422273-tiny-techie-in-puzzle-land.json) |
 | Tiny Technologies | 314726 | [314726-tiny-technologies.json](./314726-tiny-technologies.json) |
+| Tiny Tenants | 434935 | [434935-tiny-tenants.json](./434935-tiny-tenants.json) |
 | Tiny Tengu Tactics | 358444 | [358444-tiny-tengu-tactics.json](./358444-tiny-tengu-tactics.json) |
 | Tiny Tennis | 247173 | [247173-tiny-tennis.json](./247173-tiny-tennis.json) |
 | Tiny Terraces | 311476 | [311476-tiny-terraces.json](./311476-tiny-terraces.json) |
@@ -28192,6 +28199,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toki Tori 2+ | 16282 | [16282-toki-tori-2.json](./16282-toki-tori-2.json) |
 | Toki Tori Collection | 122202 | [122202-toki-tori-collection.json](./122202-toki-tori-collection.json) |
 | Toki Tori: Ultimate Edition | 342781 | [342781-toki-tori-ultimate-edition.json](./342781-toki-tori-ultimate-edition.json) |
+| Toki wo Tsumugu Yakusoku | 434723 | [434723-toki-wo-tsumugu-yakusoku.json](./434723-toki-wo-tsumugu-yakusoku.json) |
 | Toki: Going Ape Spit | 46279 | [46279-toki-going-ape-spit.json](./46279-toki-going-ape-spit.json) |
 | Toki: Retrollector | 112962 | [112962-toki-retrollector.json](./112962-toki-retrollector.json) |
 | Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san Puzzle Party | 318681 | [318681-tokidoki-bosotto-russia-go-de-dereru-tonari-no-alya-san-puzzle-party.json](./318681-tokidoki-bosotto-russia-go-de-dereru-tonari-no-alya-san-puzzle-party.json) |
@@ -31752,6 +31760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Traces of Gods | 372097 | [372097-traces-of-gods.json](./372097-traces-of-gods.json) |
 | Traces of the Unknown | 286354 | [286354-traces-of-the-unknown.json](./286354-traces-of-the-unknown.json) |
 | Traceur's Dreamlab VR | 148820 | [148820-traceurs-dreamlab-vr.json](./148820-traceurs-dreamlab-vr.json) |
+| Tracey and the Magic Brush | 434906 | [434906-tracey-and-the-magic-brush.json](./434906-tracey-and-the-magic-brush.json) |
 | Trachi: Authority | 223290 | [223290-trachi-authority.json](./223290-trachi-authority.json) |
 | Trachi: Autonomy | 171663 | [171663-trachi-autonomy.json](./171663-trachi-autonomy.json) |
 | Trachi: Autonomy - InvAsion | 207488 | [207488-trachi-autonomy-invasion.json](./207488-trachi-autonomy-invasion.json) |
@@ -31785,6 +31794,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Track My Train | 356645 | [356645-track-my-train.json](./356645-track-my-train.json) |
 | Track No.9 | 339808 | [339808-track-no-9.json](./339808-track-no-9.json) |
 | Track Racing: The Holy Rosary | 275133 | [275133-track-racing-the-holy-rosary.json](./275133-track-racing-the-holy-rosary.json) |
+| Track Record: Music Career Tycoon | 434736 | [434736-track-record-music-career-tycoon.json](./434736-track-record-music-career-tycoon.json) |
 | Track Star | 284441 | [284441-track-star.json](./284441-track-star.json) |
 | Track Star | 395754 | [395754-track-star.json](./395754-track-star.json) |
 | Track: Breakthrough Gaming Arcade | 152410 | [152410-track-breakthrough-gaming-arcade.json](./152410-track-breakthrough-gaming-arcade.json) |
@@ -32526,6 +32536,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: DB BR 294 Diesel Shunter Add-On | 434524 | [434524-train-sim-world-7-db-br-294-diesel-shunter-add-on.json](./434524-train-sim-world-7-db-br-294-diesel-shunter-add-on.json) |
 | Train Sim World 7: DB BR 412 ICE 4 High Speed EMU Add-On | 434349 | [434349-train-sim-world-7-db-br-412-ice-4-high-speed-emu-add-on.json](./434349-train-sim-world-7-db-br-412-ice-4-high-speed-emu-add-on.json) |
 | Train Sim World 7: East Coast Main Line: London King's Cross - Peterborough Route Add-On | 434350 | [434350-train-sim-world-7-east-coast-main-line-london-kings-cross-peterborough-route-add-on.json](./434350-train-sim-world-7-east-coast-main-line-london-kings-cross-peterborough-route-add-on.json) |
+| Train Sim World 7: ECML Diesel Railtour Pack | 434949 | [434949-train-sim-world-7-ecml-diesel-railtour-pack.json](./434949-train-sim-world-7-ecml-diesel-railtour-pack.json) |
 | Train Sim World 7: Expert DB BR 101 on Kassel - Würzburg Gameplay Pack | 434529 | [434529-train-sim-world-7-expert-db-br-101-on-kassel-wurzburg-gameplay-pack.json](./434529-train-sim-world-7-expert-db-br-101-on-kassel-wurzburg-gameplay-pack.json) |
 | Train Sim World 7: Expert DB BR 145 Loco Add-On | 434388 | [434388-train-sim-world-7-expert-db-br-145-loco-add-on.json](./434388-train-sim-world-7-expert-db-br-145-loco-add-on.json) |
 | Train Sim World 7: Florida Tri-Rail: Miami - Boca Raton Route Add-On | 434345 | [434345-train-sim-world-7-florida-tri-rail-miami-boca-raton-route-add-on.json](./434345-train-sim-world-7-florida-tri-rail-miami-boca-raton-route-add-on.json) |
@@ -32547,8 +32558,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: Schnellfahrstrecke Nürnberg - Ingolstadt Route Add-On | 434369 | [434369-train-sim-world-7-schnellfahrstrecke-nurnberg-ingolstadt-route-add-on.json](./434369-train-sim-world-7-schnellfahrstrecke-nurnberg-ingolstadt-route-add-on.json) |
 | Train Sim World 7: Southeastern Highspeed: London St Pancras – Ashford Intl & Faversham Route Add-On | 434363 | [434363-train-sim-world-7-southeastern-highspeed-london-st-pancras-ashford-intl-and-faversham-route-add-on.json](./434363-train-sim-world-7-southeastern-highspeed-london-st-pancras-ashford-intl-and-faversham-route-add-on.json) |
 | Train Sim World 7: Southern BR Class 171 & BR Class 377/3 Add-On | 434391 | [434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json](./434391-train-sim-world-7-southern-br-class-171-and-br-class-377-3-add-on.json) |
+| Train Sim World 7: Spoorlijn Zwolle - Groningen Route Add-On | 434950 | [434950-train-sim-world-7-spoorlijn-zwolle-groningen-route-add-on.json](./434950-train-sim-world-7-spoorlijn-zwolle-groningen-route-add-on.json) |
 | Train Sim World 7: The Holiday Express - Runaway Elf | 434366 | [434366-train-sim-world-7-the-holiday-express-runaway-elf.json](./434366-train-sim-world-7-the-holiday-express-runaway-elf.json) |
 | Train Sim World 7: Thomas & Friends 80th Anniversary Expansion | 434544 | [434544-train-sim-world-7-thomas-and-friends-80th-anniversary-expansion.json](./434544-train-sim-world-7-thomas-and-friends-80th-anniversary-expansion.json) |
+| Train Sim World 7: Thomas & Friends Visit the West Somerset Railway | 434952 | [434952-train-sim-world-7-thomas-and-friends-visit-the-west-somerset-railway.json](./434952-train-sim-world-7-thomas-and-friends-visit-the-west-somerset-railway.json) |
 | Train Sim World 7: Transport for Wales BR Class 142 Pacer DMU Add-On | 434516 | [434516-train-sim-world-7-transport-for-wales-br-class-142-pacer-dmu-add-on.json](./434516-train-sim-world-7-transport-for-wales-br-class-142-pacer-dmu-add-on.json) |
 | Train Sim World 7: Tri-Rail GP49H-3 Loco Add-On | 434348 | [434348-train-sim-world-7-tri-rail-gp49h-3-loco-add-on.json](./434348-train-sim-world-7-tri-rail-gp49h-3-loco-add-on.json) |
 | Train Sim World 7: West Coast Main Line Trent Valley: Milton Keynes - Crewe Route Add-On | 434374 | [434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json](./434374-train-sim-world-7-west-coast-main-line-trent-valley-milton-keynes-crewe-route-add-on.json) |
@@ -35279,6 +35292,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trial Xtreme 4 | 86931 | [86931-trial-xtreme-4.json](./86931-trial-xtreme-4.json) |
 | Trial Xtreme 4 Remastered | 208035 | [208035-trial-xtreme-4-remastered.json](./208035-trial-xtreme-4-remastered.json) |
 | Trial Xtreme Freedom | 199975 | [199975-trial-xtreme-freedom.json](./199975-trial-xtreme-freedom.json) |
+| Trialborn | 434877 | [434877-trialborn.json](./434877-trialborn.json) |
 | Trials | 305132 | [305132-trials.json](./305132-trials.json) |
 | Trials 2 | 140577 | [140577-trials-2.json](./140577-trials-2.json) |
 | Trials 2: Second Edition | 2147 | [2147-trials-2-second-edition.json](./2147-trials-2-second-edition.json) |
