@@ -2501,6 +2501,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Illmatic Envelope Dillinjah | 225333 | [225333-illmatic-envelope-dillinjah.json](./225333-illmatic-envelope-dillinjah.json) |
 | Illmatic Envelope Swamp + Radirgy Swag | 158949 | [158949-illmatic-envelope-swamp-radirgy-swag.json](./158949-illmatic-envelope-swamp-radirgy-swag.json) |
 | Illness | 166584 | [166584-illness.json](./166584-illness.json) |
+| Illness | 434904 | [434904-illness.json](./434904-illness.json) |
 | Illness in the East | 139642 | [139642-illness-in-the-east.json](./139642-illness-in-the-east.json) |
 | Illo Somnium Rapid Eye | 302722 | [302722-illo-somnium-rapid-eye.json](./302722-illo-somnium-rapid-eye.json) |
 | Illo: birth of the cool | 85626 | [85626-illo-birth-of-the-cool.json](./85626-illo-birth-of-the-cool.json) |
