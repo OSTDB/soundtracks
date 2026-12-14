@@ -460,7 +460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Racecar Crashers | 391835 | [391835-racecar-crashers.json](./391835-racecar-crashers.json) |
 | RaceClub | 391381 | [391381-raceclub.json](./391381-raceclub.json) |
 | RaceCraft | 238861 | [238861-racecraft.json](./238861-racecraft.json) |
-| RaceDay | 427898 | [427898-raceday.json](./427898-raceday.json) |
 | RaceLeague | 168128 | [168128-raceleague.json](./168128-raceleague.json) |
 | Racer | 282668 | [282668-racer.json](./282668-racer.json) |
 | Racer | 79859 | [79859-racer.json](./79859-racer.json) |
@@ -724,7 +723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radiation Age | 49516 | [49516-radiation-age.json](./49516-radiation-age.json) |
 | Radiation Caterpillar | 410229 | [410229-radiation-caterpillar.json](./410229-radiation-caterpillar.json) |
 | Radiation City | 56585 | [56585-radiation-city.json](./56585-radiation-city.json) |
-| Radiation Hazard | 427843 | [427843-radiation-hazard.json](./427843-radiation-hazard.json) |
 | Radiation Island | 36287 | [36287-radiation-island.json](./36287-radiation-island.json) |
 | Radiation Pigeon | 120614 | [120614-radiation-pigeon.json](./120614-radiation-pigeon.json) |
 | Radiator | 141723 | [141723-radiator.json](./141723-radiator.json) |
@@ -2510,7 +2508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ratten Reich: Dance of Kings | 149032 | [149032-ratten-reich-dance-of-kings.json](./149032-ratten-reich-dance-of-kings.json) |
 | Rattenkönig | 231786 | [231786-rattenkonig.json](./231786-rattenkonig.json) |
 | Rattenkönig | 293591 | [293591-rattenkonig.json](./293591-rattenkonig.json) |
-| Rattention! | 427920 | [427920-rattention.json](./427920-rattention.json) |
 | Rattenwalzer: Pesnya o bor'be i zhizni chelovecheskoy | 367304 | [367304-rattenwalzer-pesnya-o-borbe-i-zhizni-chelovecheskoy.json](./367304-rattenwalzer-pesnya-o-borbe-i-zhizni-chelovecheskoy.json) |
 | Rattle Royale | 323705 | [323705-rattle-royale.json](./323705-rattle-royale.json) |
 | Rattler | 294746 | [294746-rattler.json](./294746-rattler.json) |
@@ -7686,8 +7683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revue Starlight El Dorado | 230580 | [230580-revue-starlight-el-dorado.json](./230580-revue-starlight-el-dorado.json) |
 | Revue Starlight Re Live | 117187 | [117187-revue-starlight-re-live.json](./117187-revue-starlight-re-live.json) |
 | Revv Racing | 172500 | [172500-revv-racing.json](./172500-revv-racing.json) |
-| Revving: Engine Simulator | 427775 | [427775-revving-engine-simulator.json](./427775-revving-engine-simulator.json) |
-| Revving: Engine Simulator - Every Engine | 427778 | [427778-revving-engine-simulator-every-engine.json](./427778-revving-engine-simulator-every-engine.json) |
 | Revvolvver | 250460 | [250460-revvolvver.json](./250460-revvolvver.json) |
 | Revvver | 285450 | [285450-revvver.json](./285450-revvver.json) |
 | Rewarding Community Bundle | 212579 | [212579-rewarding-community-bundle.json](./212579-rewarding-community-bundle.json) |
@@ -9363,7 +9358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rival Rides | 201608 | [201608-rival-rides.json](./201608-rival-rides.json) |
 | Rival Roads Car Racing | 402660 | [402660-rival-roads-car-racing.json](./402660-rival-roads-car-racing.json) |
 | Rival Schools: United by Fate | 13095 | [13095-rival-schools-united-by-fate.json](./13095-rival-schools-united-by-fate.json) |
-| Rival Soldier Front | 427808 | [427808-rival-soldier-front.json](./427808-rival-soldier-front.json) |
 | Rival Species | 350392 | [350392-rival-species.json](./350392-rival-species.json) |
 | Rival Stars Basketball | 249385 | [249385-rival-stars-basketball.json](./249385-rival-stars-basketball.json) |
 | Rival Stars College Football | 241865 | [241865-rival-stars-college-football.json](./241865-rival-stars-college-football.json) |
@@ -9561,7 +9555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road & Track Presents: The Need for Speed - Special Edition | 209107 | [209107-road-and-track-presents-the-need-for-speed-special-edition.json](./209107-road-and-track-presents-the-need-for-speed-special-edition.json) |
 | Road 3 Pack | 147992 | [147992-road-3-pack.json](./147992-road-3-pack.json) |
 | Road 7 | 334535 | [334535-road-7.json](./334535-road-7.json) |
-| Road 88 | 427839 | [427839-road-88.json](./427839-road-88.json) |
 | Road 96 | 141543 | [141543-road-96.json](./141543-road-96.json) |
 | Road 96: Mile 0 - Full Journey Bundle | 243799 | [243799-road-96-mile-0-full-journey-bundle.json](./243799-road-96-mile-0-full-journey-bundle.json) |
 | Road 96: Mile 0 - Stronger Together Bundle | 243802 | [243802-road-96-mile-0-stronger-together-bundle.json](./243802-road-96-mile-0-stronger-together-bundle.json) |
@@ -14528,7 +14521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runway | 174345 | [174345-runway.json](./174345-runway.json) |
 | Runway | 370076 | [370076-runway.json](./370076-runway.json) |
 | Runway 66 | 348768 | [348768-runway-66.json](./348768-runway-66.json) |
-| Runz | 427881 | [427881-runz.json](./427881-runz.json) |
 | RunZ | 55296 | [55296-runz.json](./55296-runz.json) |
 | RunZ 2 | 56680 | [56680-runz-2.json](./56680-runz-2.json) |
 | RuPaul's Drag Race Match Queen | 339640 | [339640-rupauls-drag-race-match-queen.json](./339640-rupauls-drag-race-match-queen.json) |
