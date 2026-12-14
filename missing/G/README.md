@@ -9528,6 +9528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave Stakes | 365721 | [365721-grave-stakes.json](./365721-grave-stakes.json) |
 | Grave Tower | 126550 | [126550-grave-tower.json](./126550-grave-tower.json) |
 | Grave VR | 31326 | [31326-grave-vr.json](./31326-grave-vr.json) |
+| Grave Wire | 435237 | [435237-grave-wire.json](./435237-grave-wire.json) |
 | Grave Yardage | 94545 | [94545-grave-yardage.json](./94545-grave-yardage.json) |
 | Grave-Queen | 219806 | [219806-grave-queen.json](./219806-grave-queen.json) |
 | Graveball | 26169 | [26169-graveball.json](./26169-graveball.json) |
@@ -10585,6 +10586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridform | 164650 | [164650-gridform.json](./164650-gridform.json) |
 | Gridgate | 60645 | [60645-gridgate.json](./60645-gridgate.json) |
 | Gridhack | 325507 | [325507-gridhack.json](./325507-gridhack.json) |
+| Gridhammer | 435253 | [435253-gridhammer.json](./435253-gridhammer.json) |
 | Gridheart | 198047 | [198047-gridheart.json](./198047-gridheart.json) |
 | Gridiron | 85968 | [85968-gridiron.json](./85968-gridiron.json) |
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
