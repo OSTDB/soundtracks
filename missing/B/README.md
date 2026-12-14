@@ -5763,6 +5763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beast King | 113488 | [113488-beast-king.json](./113488-beast-king.json) |
 | Beast League | 251206 | [251206-beast-league.json](./251206-beast-league.json) |
 | Beast Lord | 242685 | [242685-beast-lord.json](./242685-beast-lord.json) |
+| Beast Lord II | 434264 | [434264-beast-lord-ii.json](./434264-beast-lord-ii.json) |
 | Beast Lord: The New Land | 297500 | [297500-beast-lord-the-new-land.json](./297500-beast-lord-the-new-land.json) |
 | Beast Market | 416107 | [416107-beast-market.json](./416107-beast-market.json) |
 | Beast Mask | 392750 | [392750-beast-mask.json](./392750-beast-mask.json) |
@@ -7606,6 +7607,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Berusky | 135275 | [135275-berusky.json](./135275-berusky.json) |
 | Berusky 2 | 142045 | [142045-berusky-2.json](./142045-berusky-2.json) |
 | Bery'sCase | 290931 | [290931-beryscase.json](./290931-beryscase.json) |
+| Beryl | 434271 | [434271-beryl.json](./434271-beryl.json) |
 | Berzerk | 2391 | [2391-berzerk.json](./2391-berzerk.json) |
 | Berzerk | 282314 | [282314-berzerk.json](./282314-berzerk.json) |
 | Berzerk Ball | 51340 | [51340-berzerk-ball.json](./51340-berzerk-ball.json) |
@@ -9455,6 +9457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BioShock Infinite: Burial at Sea - Episode 2 | 117315 | [117315-bioshock-infinite-burial-at-sea-episode-2.json](./117315-bioshock-infinite-burial-at-sea-episode-2.json) |
 | BioShock Infinite: Clash in the Clouds | 20115 | [20115-bioshock-infinite-clash-in-the-clouds.json](./20115-bioshock-infinite-clash-in-the-clouds.json) |
 | BioShock Infinite: Industrial Revolution | 64441 | [64441-bioshock-infinite-industrial-revolution.json](./64441-bioshock-infinite-industrial-revolution.json) |
+| BioShock Infinite: Legacy Edition | 434317 | [434317-bioshock-infinite-legacy-edition.json](./434317-bioshock-infinite-legacy-edition.json) |
 | BioShock Infinite: The Complete Edition | 41595 | [41595-bioshock-infinite-the-complete-edition.json](./41595-bioshock-infinite-the-complete-edition.json) |
 | BioShock Infinite: Ultimate Songbird Edition | 41598 | [41598-bioshock-infinite-ultimate-songbird-edition.json](./41598-bioshock-infinite-ultimate-songbird-edition.json) |
 | BioShock Vita | 95001 | [95001-bioshock-vita.json](./95001-bioshock-vita.json) |
@@ -11777,6 +11780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blobby Jump | 194287 | [194287-blobby-jump.json](./194287-blobby-jump.json) |
 | Blobby Online | 58458 | [58458-blobby-online.json](./58458-blobby-online.json) |
 | Blobby Tennis | 36475 | [36475-blobby-tennis.json](./36475-blobby-tennis.json) |
+| Blobby Volley 2 | 434283 | [434283-blobby-volley-2.json](./434283-blobby-volley-2.json) |
 | Blobby's Adventure | 290339 | [290339-blobbys-adventure.json](./290339-blobbys-adventure.json) |
 | Blobby's Big Blobventure | 403374 | [403374-blobbys-big-blobventure.json](./403374-blobbys-big-blobventure.json) |
 | Blobby's Quest | 263120 | [263120-blobbys-quest.json](./263120-blobbys-quest.json) |
