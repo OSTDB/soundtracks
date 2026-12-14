@@ -1627,7 +1627,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncle's Basement: Collector's pack | 296249 | [296249-uncles-basement-collectors-pack.json](./296249-uncles-basement-collectors-pack.json) |
 | Uncle's Basement: The Winter House | 384058 | [384058-uncles-basement-the-winter-house.json](./384058-uncles-basement-the-winter-house.json) |
 | Uncle's Casino | 78674 | [78674-uncles-casino.json](./78674-uncles-casino.json) |
-| Unclean Hands | 427931 | [427931-unclean-hands.json](./427931-unclean-hands.json) |
 | Unclean Water | 407015 | [407015-unclean-water.json](./407015-unclean-water.json) |
 | Unclogged | 302055 | [302055-unclogged.json](./302055-unclogged.json) |
 | Unclouded | 418537 | [418537-unclouded.json](./418537-unclouded.json) |
@@ -2257,7 +2256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undisputed: Deluxe WBC Edition | 325656 | [325656-undisputed-deluxe-wbc-edition.json](./325656-undisputed-deluxe-wbc-edition.json) |
 | Undisputed: The Iron and Steel Pack | 343576 | [343576-undisputed-the-iron-and-steel-pack.json](./343576-undisputed-the-iron-and-steel-pack.json) |
 | Undisputed: The Problem Child Pack | 332105 | [332105-undisputed-the-problem-child-pack.json](./332105-undisputed-the-problem-child-pack.json) |
-| Undisputed: The Takeover Pack | 427876 | [427876-undisputed-the-takeover-pack.json](./427876-undisputed-the-takeover-pack.json) |
 | Undivine | 311563 | [311563-undivine.json](./311563-undivine.json) |
 | Undivine Comedy: Hank's Inferno | 251750 | [251750-undivine-comedy-hanks-inferno.json](./251750-undivine-comedy-hanks-inferno.json) |
 | UnDo | 423432 | [423432-undo.json](./423432-undo.json) |
@@ -3646,7 +3644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upscale Studio: Ultimate Bundle 15 in 1 | 385127 | [385127-upscale-studio-ultimate-bundle-15-in-1.json](./385127-upscale-studio-ultimate-bundle-15-in-1.json) |
 | Upset Crab | 182634 | [182634-upset-crab.json](./182634-upset-crab.json) |
 | Upshift StrikeRacer | 375395 | [375395-upshift-strikeracer.json](./375395-upshift-strikeracer.json) |
-| Upshot | 427902 | [427902-upshot.json](./427902-upshot.json) |
 | Upside | 151489 | [151489-upside.json](./151489-upside.json) |
 | Upside Down | 90487 | [90487-upside-down.json](./90487-upside-down.json) |
 | Upside Down Tales of the Grotesque | 379427 | [379427-upside-down-tales-of-the-grotesque.json](./379427-upside-down-tales-of-the-grotesque.json) |
