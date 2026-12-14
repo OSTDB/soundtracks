@@ -5328,6 +5328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lifeforce | 55022 | [55022-lifeforce.json](./55022-lifeforce.json) |
 | Lifeforms: Binary Fission | 260281 | [260281-lifeforms-binary-fission.json](./260281-lifeforms-binary-fission.json) |
 | LifeGameSimulator | 102328 | [102328-lifegamesimulator.json](./102328-lifegamesimulator.json) |
+| LifeGen | 434261 | [434261-lifegen.json](./434261-lifegen.json) |
 | LifeGenesis | 282403 | [282403-lifegenesis.json](./282403-lifegenesis.json) |
 | Lifeguard | 61576 | [61576-lifeguard.json](./61576-lifeguard.json) |
 | Lifeguard Simulator | 169732 | [169732-lifeguard-simulator.json](./169732-lifeguard-simulator.json) |
@@ -7509,6 +7510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LivingForest | 306374 | [306374-livingforest.json](./306374-livingforest.json) |
 | LivingForest | 398290 | [398290-livingforest.json](./398290-livingforest.json) |
 | Livingmare Cold Calls | 290559 | [290559-livingmare-cold-calls.json](./290559-livingmare-cold-calls.json) |
+| LivingRoom Survivor | 434359 | [434359-livingroom-survivor.json](./434359-livingroom-survivor.json) |
 | Livingston County | 426857 | [426857-livingston-county.json](./426857-livingston-county.json) |
 | Livingstone Supongo | 37079 | [37079-livingstone-supongo.json](./37079-livingstone-supongo.json) |
 | Livingstone Supongo II | 79441 | [79441-livingstone-supongo-ii.json](./79441-livingstone-supongo-ii.json) |
