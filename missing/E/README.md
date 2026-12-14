@@ -2990,6 +2990,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eliminator Boat Duel | 9158 | [9158-eliminator-boat-duel.json](./9158-eliminator-boat-duel.json) |
 | Eliminator IV | 113934 | [113934-eliminator-iv.json](./113934-eliminator-iv.json) |
 | Eliminator: The Encapsuled Nemesis | 248226 | [248226-eliminator-the-encapsuled-nemesis.json](./248226-eliminator-the-encapsuled-nemesis.json) |
+| Eliminize: Live | 434722 | [434722-eliminize-live.json](./434722-eliminize-live.json) |
 | Elimora | 326921 | [326921-elimora.json](./326921-elimora.json) |
 | Elin | 221102 | [221102-elin.json](./221102-elin.json) |
 | Elio | 319829 | [319829-elio.json](./319829-elio.json) |
@@ -6372,6 +6373,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Simulator: Among Us | 280413 | [280413-escape-simulator-among-us.json](./280413-escape-simulator-among-us.json) |
 | Escape Simulator: Magic DLC | 293464 | [293464-escape-simulator-magic-dlc.json](./293464-escape-simulator-magic-dlc.json) |
 | Escape Simulator: Mayan DLC | 321345 | [321345-escape-simulator-mayan-dlc.json](./321345-escape-simulator-mayan-dlc.json) |
+| Escape Simulator: Museum DLC | 434939 | [434939-escape-simulator-museum-dlc.json](./434939-escape-simulator-museum-dlc.json) |
 | Escape Simulator: Portal Escape Chamber | 261137 | [261137-escape-simulator-portal-escape-chamber.json](./261137-escape-simulator-portal-escape-chamber.json) |
 | Escape Simulator: PowerWash DLC | 306583 | [306583-escape-simulator-powerwash-dlc.json](./306583-escape-simulator-powerwash-dlc.json) |
 | Escape Simulator: Spy | 365719 | [365719-escape-simulator-spy.json](./365719-escape-simulator-spy.json) |
@@ -6578,6 +6580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EscapeRoute | 115507 | [115507-escaperoute.json](./115507-escaperoute.json) |
 | Escapers | 210853 | [210853-escapers.json](./210853-escapers.json) |
 | EscapeSimulator | 358633 | [358633-escapesimulator.json](./358633-escapesimulator.json) |
+| Escapeteers | 434879 | [434879-escapeteers.json](./434879-escapeteers.json) |
 | EscapeTheBrainrots | 350932 | [350932-escapethebrainrots.json](./350932-escapethebrainrots.json) |
 | EscapeTheMech | 417134 | [417134-escapethemech.json](./417134-escapethemech.json) |
 | EscapeTrick: 35 Fateful Enigmas | 85120 | [85120-escapetrick-35-fateful-enigmas.json](./85120-escapetrick-35-fateful-enigmas.json) |
@@ -7139,6 +7142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternum Dreamland | 282176 | [282176-eternum-dreamland.json](./282176-eternum-dreamland.json) |
 | Eternum Ex | 111128 | [111128-eternum-ex.json](./111128-eternum-ex.json) |
 | Eterspire | 143526 | [143526-eterspire.json](./143526-eterspire.json) |
+| ETGold | 434742 | [434742-etgold.json](./434742-etgold.json) |
 | Ethan Lit 2 | 180404 | [180404-ethan-lit-2.json](./180404-ethan-lit-2.json) |
 | Ethan's Watch | 390613 | [390613-ethans-watch.json](./390613-ethans-watch.json) |
 | Ethanol in dungeon | 118253 | [118253-ethanol-in-dungeon.json](./118253-ethanol-in-dungeon.json) |
@@ -8422,6 +8426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evolution Galaxy | 267234 | [267234-evolution-galaxy.json](./267234-evolution-galaxy.json) |
 | Evolution Land | 171093 | [171093-evolution-land.json](./171093-evolution-land.json) |
 | Evolution Merge: Eat and Grow | 221378 | [221378-evolution-merge-eat-and-grow.json](./221378-evolution-merge-eat-and-grow.json) |
+| Evolution of a Black Hole | 434880 | [434880-evolution-of-a-black-hole.json](./434880-evolution-of-a-black-hole.json) |
 | Evolution of a Mini World: Physics Wonderland | 153429 | [153429-evolution-of-a-mini-world-physics-wonderland.json](./153429-evolution-of-a-mini-world-physics-wonderland.json) |
 | Evolution of War | 173023 | [173023-evolution-of-war.json](./173023-evolution-of-war.json) |
 | Evolution RTS | 36359 | [36359-evolution-rts.json](./36359-evolution-rts.json) |
