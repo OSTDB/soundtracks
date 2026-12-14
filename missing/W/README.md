@@ -2764,6 +2764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Density | 76530 | [76530-water-density.json](./76530-water-density.json) |
 | Water Drift | 153381 | [153381-water-drift.json](./153381-water-drift.json) |
 | Water Drop Brick Breaker | 421185 | [421185-water-drop-brick-breaker.json](./421185-water-drop-brick-breaker.json) |
+| Water Drop Brick Breaker: HD189733b Skin Pack | 435387 | [435387-water-drop-brick-breaker-hd189733b-skin-pack.json](./435387-water-drop-brick-breaker-hd189733b-skin-pack.json) |
 | Water Drop Brick Breaker: Orange Skin Pack | 426197 | [426197-water-drop-brick-breaker-orange-skin-pack.json](./426197-water-drop-brick-breaker-orange-skin-pack.json) |
 | Water Fall | 211102 | [211102-water-fall.json](./211102-water-fall.json) |
 | Water Festa | 291320 | [291320-water-festa.json](./291320-water-festa.json) |
