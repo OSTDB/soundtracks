@@ -2792,6 +2792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Save the Llama | 190182 | [190182-save-the-llama.json](./190182-save-the-llama.json) |
 | Save the Ninja Clan | 27299 | [27299-save-the-ninja-clan.json](./27299-save-the-ninja-clan.json) |
 | Save the Ninja! | 410969 | [410969-save-the-ninja.json](./410969-save-the-ninja.json) |
+| Save the North Pole | 435433 | [435433-save-the-north-pole.json](./435433-save-the-north-pole.json) |
 | Save the Octo | 156225 | [156225-save-the-octo.json](./156225-save-the-octo.json) |
 | Save the Pencil | 216118 | [216118-save-the-pencil.json](./216118-save-the-pencil.json) |
 | Save the Pencil 2 | 175141 | [175141-save-the-pencil-2.json](./175141-save-the-pencil-2.json) |
@@ -8692,6 +8693,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shards Online | 278114 | [278114-shards-online.json](./278114-shards-online.json) |
 | Shards Online | 57990 | [57990-shards-online.json](./57990-shards-online.json) |
 | Shards Reunited: Kintsugi | 341746 | [341746-shards-reunited-kintsugi.json](./341746-shards-reunited-kintsugi.json) |
+| Shards Reunited: Kintsugi - Expansion Pack | 435398 | [435398-shards-reunited-kintsugi-expansion-pack.json](./435398-shards-reunited-kintsugi-expansion-pack.json) |
 | Shards the Deckbuilder | 97413 | [97413-shards-the-deckbuilder.json](./97413-shards-the-deckbuilder.json) |
 | Shardwatch Dominion | 425386 | [425386-shardwatch-dominion.json](./425386-shardwatch-dominion.json) |
 | Share | 33417 | [33417-share.json](./33417-share.json) |
@@ -9100,6 +9102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shelf Heroes | 336147 | [336147-shelf-heroes.json](./336147-shelf-heroes.json) |
 | Shelf Life | 292490 | [292490-shelf-life.json](./292490-shelf-life.json) |
 | Shelf Life | 373146 | [373146-shelf-life.json](./373146-shelf-life.json) |
+| Shelf Therapy | 435389 | [435389-shelf-therapy.json](./435389-shelf-therapy.json) |
 | Shelf Work VR | 418316 | [418316-shelf-work-vr.json](./418316-shelf-work-vr.json) |
 | Shelf-Employed | 413903 | [413903-shelf-employed.json](./413903-shelf-employed.json) |
 | Shelfbound | 419358 | [419358-shelfbound.json](./419358-shelfbound.json) |
@@ -10076,6 +10079,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ship Fight! | 372129 | [372129-ship-fight.json](./372129-ship-fight.json) |
 | Ship Graveyard Simulator | 176083 | [176083-ship-graveyard-simulator.json](./176083-ship-graveyard-simulator.json) |
 | Ship Graveyard Simulator 2 | 225984 | [225984-ship-graveyard-simulator-2.json](./225984-ship-graveyard-simulator-2.json) |
+| Ship Graveyard Simulator 2: Carriers DLC | 435393 | [435393-ship-graveyard-simulator-2-carriers-dlc.json](./435393-ship-graveyard-simulator-2-carriers-dlc.json) |
 | Ship Graveyard Simulator 2: Fishing Boats DLC | 357526 | [357526-ship-graveyard-simulator-2-fishing-boats-dlc.json](./357526-ship-graveyard-simulator-2-fishing-boats-dlc.json) |
 | Ship Graveyard Simulator 2: Floating Cities | 337530 | [337530-ship-graveyard-simulator-2-floating-cities.json](./337530-ship-graveyard-simulator-2-floating-cities.json) |
 | Ship Graveyard Simulator 2: Steam Ships | 337529 | [337529-ship-graveyard-simulator-2-steam-ships.json](./337529-ship-graveyard-simulator-2-steam-ships.json) |
@@ -10845,6 +10849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Short Scary Stories | 126892 | [126892-short-scary-stories.json](./126892-short-scary-stories.json) |
 | Short Short Fictions | 369103 | [369103-short-short-fictions.json](./369103-short-short-fictions.json) |
 | Short Snow | 309867 | [309867-short-snow.json](./309867-short-snow.json) |
+| Short Snow: Chapter 2 Skin Pack | 435407 | [435407-short-snow-chapter-2-skin-pack.json](./435407-short-snow-chapter-2-skin-pack.json) |
 | Short Staffed | 240691 | [240691-short-staffed.json](./240691-short-staffed.json) |
 | Short Stax | 385853 | [385853-short-stax.json](./385853-short-stax.json) |
 | Short Stop | 131105 | [131105-short-stop.json](./131105-short-stop.json) |
@@ -15098,6 +15103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slamslide | 183594 | [183594-slamslide.json](./183594-slamslide.json) |
 | SlamTilt Resurrection | 80670 | [80670-slamtilt-resurrection.json](./80670-slamtilt-resurrection.json) |
 | Slamwall | 392410 | [392410-slamwall.json](./392410-slamwall.json) |
+| Slant | 435422 | [435422-slant.json](./435422-slant.json) |
 | Slap 'em Up! | 348014 | [348014-slap-em-up.json](./348014-slap-em-up.json) |
 | Slap Cats | 298190 | [298190-slap-cats.json](./298190-slap-cats.json) |
 | Slap Circle | 237644 | [237644-slap-circle.json](./237644-slap-circle.json) |
@@ -21228,6 +21234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
 | Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
 | Sort the Mons | 434755 | [434755-sort-the-mons.json](./434755-sort-the-mons.json) |
+| Sort the Pandas | 435425 | [435425-sort-the-pandas.json](./435425-sort-the-pandas.json) |
 | Sort The Plushie Store | 427136 | [427136-sort-the-plushie-store.json](./427136-sort-the-plushie-store.json) |
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
 | Sort the Teddies | 434847 | [434847-sort-the-teddies.json](./434847-sort-the-teddies.json) |
