@@ -135,6 +135,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | "Out" file#01 | 237475 | [237475-out-file-01.json](./237475-out-file-01.json) |
 | "Out2" out of file | 237476 | [237476-out2-out-of-file.json](./237476-out2-out-of-file.json) |
 | "So, About Last Night..." | 275465 | [275465-so-about-last-night.json](./275465-so-about-last-night.json) |
+| "Sorry, the Ice Cream Machine Is Broken" Simulator | 434290 | [434290-sorry-the-ice-cream-machine-is-broken-simulator.json](./434290-sorry-the-ice-cream-machine-is-broken-simulator.json) |
 | (A)woken | 307298 | [307298-a-woken.json](./307298-a-woken.json) |
 | (Another) Shadow the Hedgehog in Sonic the Hedgehog | 203163 | [203163-another-shadow-the-hedgehog-in-sonic-the-hedgehog.json](./203163-another-shadow-the-hedgehog-in-sonic-the-hedgehog.json) |
 | (Dis)assemble | 192969 | [192969-dis-assemble.json](./192969-dis-assemble.json) |
