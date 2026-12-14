@@ -2299,6 +2299,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lazy Train Game | 366361 | [366361-lazy-train-game.json](./366361-lazy-train-game.json) |
 | Lazy Witch's Factory | 385451 | [385451-lazy-witchs-factory.json](./385451-lazy-witchs-factory.json) |
 | Lazy Writer | 346665 | [346665-lazy-writer.json](./346665-lazy-writer.json) |
+| LazyFly | 434931 | [434931-lazyfly.json](./434931-lazyfly.json) |
 | LazyTown | 271373 | [271373-lazytown.json](./271373-lazytown.json) |
 | LazyTown Champions | 79791 | [79791-lazytown-champions.json](./79791-lazytown-champions.json) |
 | LazyTown Live! The Pirate Adventure | 199039 | [199039-lazytown-live-the-pirate-adventure.json](./199039-lazytown-live-the-pirate-adventure.json) |
@@ -4184,6 +4185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let it Roll 2 | 192043 | [192043-let-it-roll-2.json](./192043-let-it-roll-2.json) |
 | Let it roll slide puzzle | 148097 | [148097-let-it-roll-slide-puzzle.json](./148097-let-it-roll-slide-puzzle.json) |
 | Let It Slide | 188768 | [188768-let-it-slide.json](./188768-let-it-slide.json) |
+| Let It Snow | 434886 | [434886-let-it-snow.json](./434886-let-it-snow.json) |
 | Let Me Book | 323433 | [323433-let-me-book.json](./323433-let-me-book.json) |
 | Let Me Catch You | 426861 | [426861-let-me-catch-you.json](./426861-let-me-catch-you.json) |
 | Let Me Die | 419163 | [419163-let-me-die.json](./419163-let-me-die.json) |
@@ -5938,6 +5940,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lily Fantasia | 278975 | [278975-lily-fantasia.json](./278975-lily-fantasia.json) |
 | Lily in DreamWorld | 290892 | [290892-lily-in-dreamworld.json](./290892-lily-in-dreamworld.json) |
 | Lily in Puzzle World | 267832 | [267832-lily-in-puzzle-world.json](./267832-lily-in-puzzle-world.json) |
+| Lily Land | 434734 | [434734-lily-land.json](./434734-lily-land.json) |
 | Lily of Swampville | 58605 | [58605-lily-of-swampville.json](./58605-lily-of-swampville.json) |
 | Lily of the Hollow | 115038 | [115038-lily-of-the-hollow.json](./115038-lily-of-the-hollow.json) |
 | Lily of the Hollow: Resurrection | 147829 | [147829-lily-of-the-hollow-resurrection.json](./147829-lily-of-the-hollow-resurrection.json) |
