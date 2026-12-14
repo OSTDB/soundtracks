@@ -672,7 +672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raddio | 181454 | [181454-raddio.json](./181454-raddio.json) |
 | Raddle | 345510 | [345510-raddle.json](./345510-raddle.json) |
 | Raddoll | 262109 | [262109-raddoll.json](./262109-raddoll.json) |
-| Radia Island | 427357 | [427357-radia-island.json](./427357-radia-island.json) |
 | Radia Senki: Reimeihen | 48686 | [48686-radia-senki-reimeihen.json](./48686-radia-senki-reimeihen.json) |
 | Radial | 128945 | [128945-radial.json](./128945-radial.json) |
 | Radial 50 | 67215 | [67215-radial-50.json](./67215-radial-50.json) |
@@ -986,7 +985,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rage Swarm | 323697 | [323697-rage-swarm.json](./323697-rage-swarm.json) |
 | Rage Swarm: Rapid Fire Edition | 349597 | [349597-rage-swarm-rapid-fire-edition.json](./349597-rage-swarm-rapid-fire-edition.json) |
 | Rage Tower | 355033 | [355033-rage-tower.json](./355033-rage-tower.json) |
-| Rage Trip | 427348 | [427348-rage-trip.json](./427348-rage-trip.json) |
 | Rage Wars | 30564 | [30564-rage-wars.json](./30564-rage-wars.json) |
 | Rage: Anarchy Edition | 43033 | [43033-rage-anarchy-edition.json](./43033-rage-anarchy-edition.json) |
 | Rage: Anger Management | 281442 | [281442-rage-anger-management.json](./281442-rage-anger-management.json) |
@@ -4357,7 +4355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Comrades: For the Great Justice | 52753 | [52753-red-comrades-for-the-great-justice.json](./52753-red-comrades-for-the-great-justice.json) |
 | Red Conquer | 186862 | [186862-red-conquer.json](./186862-red-conquer.json) |
 | Red Core Division | 357699 | [357699-red-core-division.json](./357699-red-core-division.json) |
-| Red Crayon Means Poppies | 427456 | [427456-red-crayon-means-poppies.json](./427456-red-crayon-means-poppies.json) |
 | Red Crimes: Hidden Murders | 108508 | [108508-red-crimes-hidden-murders.json](./108508-red-crimes-hidden-murders.json) |
 | Red Cross: Emergency Response Unit | 146498 | [146498-red-cross-emergency-response-unit.json](./146498-red-cross-emergency-response-unit.json) |
 | Red Crow Mysteries: Legion | 9410 | [9410-red-crow-mysteries-legion.json](./9410-red-crow-mysteries-legion.json) |
@@ -8451,7 +8448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rift Fishing | 380422 | [380422-rift-fishing.json](./380422-rift-fishing.json) |
 | Rift Frigate | 132007 | [132007-rift-frigate.json](./132007-rift-frigate.json) |
 | Rift Investigations | 402992 | [402992-rift-investigations.json](./402992-rift-investigations.json) |
-| Rift Leaper | 427311 | [427311-rift-leaper.json](./427311-rift-leaper.json) |
 | Rift Loopers | 215954 | [215954-rift-loopers.json](./215954-rift-loopers.json) |
 | Rift Loopers: Pyro Class | 253318 | [253318-rift-loopers-pyro-class.json](./253318-rift-loopers-pyro-class.json) |
 | Rift Miner | 375446 | [375446-rift-miner.json](./375446-rift-miner.json) |
@@ -9578,7 +9574,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Defense Racing | 406483 | [406483-road-defense-racing.json](./406483-road-defense-racing.json) |
 | Road Defense: Outsiders | 203754 | [203754-road-defense-outsiders.json](./203754-road-defense-outsiders.json) |
 | Road Diner Simulator | 190463 | [190463-road-diner-simulator.json](./190463-road-diner-simulator.json) |
-| Road Diner Simulator: Prologue | 427449 | [427449-road-diner-simulator-prologue.json](./427449-road-diner-simulator-prologue.json) |
 | Road Dinner Simulator | 293120 | [293120-road-dinner-simulator.json](./293120-road-dinner-simulator.json) |
 | Road Dogs | 28673 | [28673-road-dogs.json](./28673-road-dogs.json) |
 | Road Domination | 236860 | [236860-road-domination.json](./236860-road-domination.json) |
@@ -14664,7 +14659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rushing Punch | 270675 | [270675-rushing-punch.json](./270675-rushing-punch.json) |
 | RushLane | 243679 | [243679-rushlane.json](./243679-rushlane.json) |
 | Rushline | 382497 | [382497-rushline.json](./382497-rushline.json) |
-| Rushmark | 427346 | [427346-rushmark.json](./427346-rushmark.json) |
 | Rushmith | 331877 | [331877-rushmith.json](./331877-rushmith.json) |
 | Rushmore | 388331 | [388331-rushmore.json](./388331-rushmore.json) |
 | RushOut | 158886 | [158886-rushout.json](./158886-rushout.json) |
