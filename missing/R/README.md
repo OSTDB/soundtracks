@@ -2493,6 +2493,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rats! | 61662 | [61662-rats.json](./61662-rats.json) |
 | Rats! | 94105 | [94105-rats.json](./94105-rats.json) |
 | Ratsbane | 433627 | [433627-ratsbane.json](./433627-ratsbane.json) |
+| Ratscension | 435401 | [435401-ratscension.json](./435401-ratscension.json) |
 | RatScrew | 106865 | [106865-ratscrew.json](./106865-ratscrew.json) |
 | RatScum | 364248 | [364248-ratscum.json](./364248-ratscum.json) |
 | Rätsel & Denkspiele | 91604 | [91604-ratsel-and-denkspiele.json](./91604-ratsel-and-denkspiele.json) |
@@ -8361,6 +8362,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Riders Republic: Skate Edition | 263516 | [263516-riders-republic-skate-edition.json](./263516-riders-republic-skate-edition.json) |
 | Riders Republic: Skate Plus Pack | 268975 | [268975-riders-republic-skate-plus-pack.json](./268975-riders-republic-skate-plus-pack.json) |
 | Riders Republic: Ultimate Edition | 140440 | [140440-riders-republic-ultimate-edition.json](./140440-riders-republic-ultimate-edition.json) |
+| Riders Republic: X-Treme Board Pack | 435409 | [435409-riders-republic-x-treme-board-pack.json](./435409-riders-republic-x-treme-board-pack.json) |
 | Riders Republic: Year 1 Pass | 293916 | [293916-riders-republic-year-1-pass.json](./293916-riders-republic-year-1-pass.json) |
 | Riders World: I Want to Jump | 200653 | [200653-riders-world-i-want-to-jump.json](./200653-riders-world-i-want-to-jump.json) |
 | Riders World: I Want to Race | 200654 | [200654-riders-world-i-want-to-race.json](./200654-riders-world-i-want-to-race.json) |
@@ -13996,6 +13998,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Giraffe Run | 382742 | [382742-run-giraffe-run.json](./382742-run-giraffe-run.json) |
 | Run Girls Run | 193622 | [193622-run-girls-run.json](./193622-run-girls-run.json) |
 | Run Godzilla | 145862 | [145862-run-godzilla.json](./145862-run-godzilla.json) |
+| Run Goldie, Run! | 435397 | [435397-run-goldie-run.json](./435397-run-goldie-run.json) |
 | Run Gor | 270932 | [270932-run-gor.json](./270932-run-gor.json) |
 | Run Gor I | 392183 | [392183-run-gor-i.json](./392183-run-gor-i.json) |
 | Run Gun Die Ultimate | 118083 | [118083-run-gun-die-ultimate.json](./118083-run-gun-die-ultimate.json) |
