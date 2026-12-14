@@ -4609,6 +4609,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Moto | 381747 | [381747-mario-moto.json](./381747-mario-moto.json) |
 | Mario Motors | 231507 | [231507-mario-motors.json](./231507-mario-motors.json) |
 | Mario Movie Game | 318554 | [318554-mario-movie-game.json](./318554-mario-movie-game.json) |
+| Mario Must Die | 434272 | [434272-mario-must-die.json](./434272-mario-must-die.json) |
 | Mario Net Quest | 246087 | [246087-mario-net-quest.json](./246087-mario-net-quest.json) |
 | Mario no Photopi | 3541 | [3541-mario-no-photopi.json](./3541-mario-no-photopi.json) |
 | Mario no Photopi: Characters Collection - Bomberman | 350660 | [350660-mario-no-photopi-characters-collection-bomberman.json](./350660-mario-no-photopi-characters-collection-bomberman.json) |
