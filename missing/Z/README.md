@@ -137,6 +137,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Deluxe Table Pack 3 | 411007 | [411007-zaccaria-pinball-deluxe-table-pack-3.json](./411007-zaccaria-pinball-deluxe-table-pack-3.json) |
 | Zaccaria Pinball: Deluxe Tables Pack 1 | 208453 | [208453-zaccaria-pinball-deluxe-tables-pack-1.json](./208453-zaccaria-pinball-deluxe-tables-pack-1.json) |
 | Zaccaria Pinball: Devil Riders 2019 Table | 158470 | [158470-zaccaria-pinball-devil-riders-2019-table.json](./158470-zaccaria-pinball-devil-riders-2019-table.json) |
+| Zaccaria Pinball: Devil Riders Deluxe Pinball Table | 435380 | [435380-zaccaria-pinball-devil-riders-deluxe-pinball-table.json](./435380-zaccaria-pinball-devil-riders-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Devil Riders Table | 158431 | [158431-zaccaria-pinball-devil-riders-table.json](./158431-zaccaria-pinball-devil-riders-table.json) |
 | Zaccaria Pinball: Earth Wind Fire 2017 Table | 158463 | [158463-zaccaria-pinball-earth-wind-fire-2017-table.json](./158463-zaccaria-pinball-earth-wind-fire-2017-table.json) |
 | Zaccaria Pinball: Earth Wind Fire Deluxe Pinball Table | 349922 | [349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json](./349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json) |
