@@ -7324,6 +7324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroines Paradox | 408539 | [408539-heroines-paradox.json](./408539-heroines-paradox.json) |
 | Heroines Through My Lens | 381971 | [381971-heroines-through-my-lens.json](./381971-heroines-through-my-lens.json) |
 | Heroines' Chord | 422068 | [422068-heroines-chord.json](./422068-heroines-chord.json) |
+| Heróis das Águas | 435416 | [435416-herois-das-aguas.json](./435416-herois-das-aguas.json) |
 | Heróis de Noname | 318850 | [318850-herois-de-noname.json](./318850-herois-de-noname.json) |
 | Heróis e Vampiros | 93240 | [93240-herois-e-vampiros.json](./93240-herois-e-vampiros.json) |
 | Heroism | 155055 | [155055-heroism.json](./155055-heroism.json) |
@@ -7732,6 +7733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hexpire | 292944 | [292944-hexpire.json](./292944-hexpire.json) |
 | Hexplorando | 291778 | [291778-hexplorando.json](./291778-hexplorando.json) |
 | Hexplore | 8310 | [8310-hexplore.json](./8310-hexplore.json) |
+| Hexponential | 435410 | [435410-hexponential.json](./435410-hexponential.json) |
 | HeXpunk | 343246 | [343246-hexpunk.json](./343246-hexpunk.json) |
 | Hexrite | 271020 | [271020-hexrite.json](./271020-hexrite.json) |
 | Hexroads | 434834 | [434834-hexroads.json](./434834-hexroads.json) |
@@ -8595,6 +8597,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hide 'N Seek!: Scary Edition | 357016 | [357016-hide-n-seek-scary-edition.json](./357016-hide-n-seek-scary-edition.json) |
 | Hide & Chick | 206196 | [206196-hide-and-chick.json](./206196-hide-and-chick.json) |
 | Hide & Dance! | 146759 | [146759-hide-and-dance.json](./146759-hide-and-dance.json) |
+| Hide & Prey | 435399 | [435399-hide-and-prey.json](./435399-hide-and-prey.json) |
 | Hide & Scream | 394085 | [394085-hide-and-scream.json](./394085-hide-and-scream.json) |
 | Hide & Secret: Cliff hanger Castle | 201888 | [201888-hide-and-secret-cliff-hanger-castle.json](./201888-hide-and-secret-cliff-hanger-castle.json) |
 | Hide & Seek | 413861 | [413861-hide-and-seek.json](./413861-hide-and-seek.json) |
@@ -10499,6 +10502,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holosaga: Invasion of the HoloX | 298148 | [298148-holosaga-invasion-of-the-holox.json](./298148-holosaga-invasion-of-the-holox.json) |
 | Holoscope: Another Day Another Data | 176773 | [176773-holoscope-another-day-another-data.json](./176773-holoscope-another-day-another-data.json) |
 | HoloSeeker | 380934 | [380934-holoseeker.json](./380934-holoseeker.json) |
+| HoloSeeker: First Skin Release - Isaki Riona | 435383 | [435383-holoseeker-first-skin-release-isaki-riona.json](./435383-holoseeker-first-skin-release-isaki-riona.json) |
 | HoloSona5 | 340479 | [340479-holosona5.json](./340479-holosona5.json) |
 | Holospecter | 317075 | [317075-holospecter.json](./317075-holospecter.json) |
 | HoloSprint | 127706 | [127706-holosprint.json](./127706-holosprint.json) |
@@ -12602,6 +12606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HOTS: Heart of the Sand | 184019 | [184019-hots-heart-of-the-sand.json](./184019-hots-heart-of-the-sand.json) |
 | Hotseat Wagons 2 | 383898 | [383898-hotseat-wagons-2.json](./383898-hotseat-wagons-2.json) |
 | Hotseat Wagons 2: Level Pack | 383900 | [383900-hotseat-wagons-2-level-pack.json](./383900-hotseat-wagons-2-level-pack.json) |
+| Hotseat Wagons 2: Space Levels Pack | 435381 | [435381-hotseat-wagons-2-space-levels-pack.json](./435381-hotseat-wagons-2-space-levels-pack.json) |
 | Hotseat Wagons 2: Space World | 383899 | [383899-hotseat-wagons-2-space-world.json](./383899-hotseat-wagons-2-space-world.json) |
 | Hotshot | 313805 | [313805-hotshot.json](./313805-hotshot.json) |
 | Hotshot | 94623 | [94623-hotshot.json](./94623-hotshot.json) |
