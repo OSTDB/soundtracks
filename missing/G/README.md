@@ -6329,7 +6329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Go Karting Outdoor HD | 175867 | [175867-go-karting-outdoor-hd.json](./175867-go-karting-outdoor-hd.json) |
 | Go Keeper | 382110 | [382110-go-keeper.json](./382110-go-keeper.json) |
 | Go Long! | 136444 | [136444-go-long.json](./136444-go-long.json) |
-| Go Long! | 427391 | [427391-go-long.json](./427391-go-long.json) |
 | Go Mecha Ball | 253102 | [253102-go-mecha-ball.json](./253102-go-mecha-ball.json) |
 | Go Minimal | 186704 | [186704-go-minimal.json](./186704-go-minimal.json) |
 | Go Morse Go! Arcade Edition | 86590 | [86590-go-morse-go-arcade-edition.json](./86590-go-morse-go-arcade-edition.json) |
@@ -12957,7 +12956,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunvolution | 420151 | [420151-gunvolution.json](./420151-gunvolution.json) |
 | GunWagon | 191920 | [191920-gunwagon.json](./191920-gunwagon.json) |
 | Gunwatch: Conflict Survival | 232459 | [232459-gunwatch-conflict-survival.json](./232459-gunwatch-conflict-survival.json) |
-| Gunworks | 427328 | [427328-gunworks.json](./427328-gunworks.json) |
 | GunWorld | 24561 | [24561-gunworld.json](./24561-gunworld.json) |
 | GunWorld 2 | 22723 | [22723-gunworld-2.json](./22723-gunworld-2.json) |
 | GunWorld VR | 159853 | [159853-gunworld-vr.json](./159853-gunworld-vr.json) |
