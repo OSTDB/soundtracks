@@ -776,6 +776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jantei Monogatari 2: Uchuu Tantei Divan - Shutsudou-hen | 418908 | [418908-jantei-monogatari-2-uchuu-tantei-divan-shutsudou-hen.json](./418908-jantei-monogatari-2-uchuu-tantei-divan-shutsudou-hen.json) |
 | Jantei Monogatari 3: Saver Angels | 321173 | [321173-jantei-monogatari-3-saver-angels.json](./321173-jantei-monogatari-3-saver-angels.json) |
 | Jantei: Battle Cos-Player | 260905 | [260905-jantei-battle-cos-player.json](./260905-jantei-battle-cos-player.json) |
+| Jantore | 434884 | [434884-jantore.json](./434884-jantore.json) |
 | January | 124545 | [124545-january.json](./124545-january.json) |
 | January Uprising: Strategy Game | 397293 | [397293-january-uprising-strategy-game.json](./397293-january-uprising-strategy-game.json) |
 | Janus VR | 29315 | [29315-janus-vr.json](./29315-janus-vr.json) |
@@ -2385,6 +2386,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jìngjiè 2: Qiánkūn Yī Zhì | 373687 | [373687-jingjie-2-qiankun-yi-zhi.json](./373687-jingjie-2-qiankun-yi-zhi.json) |
 | Jingle | 81694 | [81694-jingle.json](./81694-jingle.json) |
 | Jingle Balls | 235393 | [235393-jingle-balls.json](./235393-jingle-balls.json) |
+| Jingle Balls | 434936 | [434936-jingle-balls.json](./434936-jingle-balls.json) |
 | Jingle Brawl | 210347 | [210347-jingle-brawl.json](./210347-jingle-brawl.json) |
 | Jingle Cats | 63293 | [63293-jingle-cats.json](./63293-jingle-cats.json) |
 | Jingle Flight: Santa's Sleigh | 433710 | [433710-jingle-flight-santas-sleigh.json](./433710-jingle-flight-santas-sleigh.json) |
@@ -4567,6 +4569,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Dance 2024 Edition: Limited Edition | 253056 | [253056-just-dance-2024-edition-limited-edition.json](./253056-just-dance-2024-edition-limited-edition.json) |
 | Just Dance 2024 Edition: Ultimate Edition | 272412 | [272412-just-dance-2024-edition-ultimate-edition.json](./272412-just-dance-2024-edition-ultimate-edition.json) |
 | Just Dance 2025 Edition | 306150 | [306150-just-dance-2025-edition.json](./306150-just-dance-2025-edition.json) |
+| Just Dance 2025 Edition: Limited Edition | 434894 | [434894-just-dance-2025-edition-limited-edition.json](./434894-just-dance-2025-edition-limited-edition.json) |
 | Just Dance 2025: Deluxe Edition | 320685 | [320685-just-dance-2025-deluxe-edition.json](./320685-just-dance-2025-deluxe-edition.json) |
 | Just Dance 2025: Ultimate Edition | 320686 | [320686-just-dance-2025-ultimate-edition.json](./320686-just-dance-2025-ultimate-edition.json) |
 | Just Dance 2026 Edition | 358527 | [358527-just-dance-2026-edition.json](./358527-just-dance-2026-edition.json) |
