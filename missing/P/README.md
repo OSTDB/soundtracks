@@ -1091,7 +1091,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palamedes | 344064 | [344064-palamedes.json](./344064-palamedes.json) |
 | Palamedes | 40563 | [40563-palamedes.json](./40563-palamedes.json) |
 | Palamedes II: Star Twinkles | 48808 | [48808-palamedes-ii-star-twinkles.json](./48808-palamedes-ii-star-twinkles.json) |
-| Palavra X | 427347 | [427347-palavra-x.json](./427347-palavra-x.json) |
 | Palavra500 | 411948 | [411948-palavra500.json](./411948-palavra500.json) |
 | Palavras Cruzadas: O Globo | 252063 | [252063-palavras-cruzadas-o-globo.json](./252063-palavras-cruzadas-o-globo.json) |
 | Palavrinhas | 329784 | [329784-palavrinhas.json](./329784-palavrinhas.json) |
@@ -1114,7 +1113,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pale Sand, Dark Skies | 179508 | [179508-pale-sand-dark-skies.json](./179508-pale-sand-dark-skies.json) |
 | Pale Static | 422369 | [422369-pale-static.json](./422369-pale-static.json) |
 | Pale Tide | 403823 | [403823-pale-tide.json](./403823-pale-tide.json) |
-| Palefrost | 427343 | [427343-palefrost.json](./427343-palefrost.json) |
 | Paleo Dive | 416816 | [416816-paleo-dive.json](./416816-paleo-dive.json) |
 | Paleo Pines | 133454 | [133454-paleo-pines.json](./133454-paleo-pines.json) |
 | Paleo Pines: Halloween Bundle | 317956 | [317956-paleo-pines-halloween-bundle.json](./317956-paleo-pines-halloween-bundle.json) |
@@ -3624,7 +3622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Patluk | 417979 | [417979-patluk.json](./417979-patluk.json) |
 | Pato & Lobo | 325690 | [325690-pato-and-lobo.json](./325690-pato-and-lobo.json) |
 | Pato Box | 56344 | [56344-pato-box.json](./56344-pato-box.json) |
-| Pato Land | 427465 | [427465-pato-land.json](./427465-pato-land.json) |
 | Pato Martinez | 238599 | [238599-pato-martinez.json](./238599-pato-martinez.json) |
 | Patolino | 281876 | [281876-patolino.json](./281876-patolino.json) |
 | Patolli | 70280 | [70280-patolli.json](./70280-patolli.json) |
@@ -4334,7 +4331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pebble Beach no Hatou New: Tournament Edition | 38143 | [38143-pebble-beach-no-hatou-new-tournament-edition.json](./38143-pebble-beach-no-hatou-new-tournament-edition.json) |
 | Pebble Beach no Hatou Plus | 280945 | [280945-pebble-beach-no-hatou-plus.json](./280945-pebble-beach-no-hatou-plus.json) |
 | Pebble End | 187772 | [187772-pebble-end.json](./187772-pebble-end.json) |
-| Pebble Idle Island | 427330 | [427330-pebble-idle-island.json](./427330-pebble-idle-island.json) |
 | Pebble Jame | 273743 | [273743-pebble-jame.json](./273743-pebble-jame.json) |
 | Pebble Knights | 347758 | [347758-pebble-knights.json](./347758-pebble-knights.json) |
 | Pebble of Time | 165145 | [165145-pebble-of-time.json](./165145-pebble-of-time.json) |
@@ -4844,7 +4840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pentominon | 102859 | [102859-pentominon.json](./102859-pentominon.json) |
 | Pentominon Transctiption | 102864 | [102864-pentominon-transctiption.json](./102864-pentominon-transctiption.json) |
 | Pentominovich | 207847 | [207847-pentominovich.json](./207847-pentominovich.json) |
-| Pentu Wonderhunter: Ocean Expedition | 427319 | [427319-pentu-wonderhunter-ocean-expedition.json](./427319-pentu-wonderhunter-ocean-expedition.json) |
 | Penultima | 307189 | [307189-penultima.json](./307189-penultima.json) |
 | Penumbra | 140093 | [140093-penumbra.json](./140093-penumbra.json) |
 | Penumbra | 177550 | [177550-penumbra.json](./177550-penumbra.json) |
@@ -12133,7 +12128,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pogo Postman | 183463 | [183463-pogo-postman.json](./183463-pogo-postman.json) |
 | Pogo Quest | 391093 | [391093-pogo-quest.json](./391093-pogo-quest.json) |
 | Pogo Rage: The Awakening | 220649 | [220649-pogo-rage-the-awakening.json](./220649-pogo-rage-the-awakening.json) |
-| Pogo Riot | 427336 | [427336-pogo-riot.json](./427336-pogo-riot.json) |
 | Pogo Rogue | 293565 | [293565-pogo-rogue.json](./293565-pogo-rogue.json) |
 | Pogo Stadium | 348525 | [348525-pogo-stadium.json](./348525-pogo-stadium.json) |
 | Pogo Stick Champion | 305567 | [305567-pogo-stick-champion.json](./305567-pogo-stick-champion.json) |
@@ -13514,7 +13508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokonyan! Balloon | 140850 | [140850-pokonyan-balloon.json](./140850-pokonyan-balloon.json) |
 | Pokonyan! Henpokorin Adventure | 135497 | [135497-pokonyan-henpokorin-adventure.json](./135497-pokonyan-henpokorin-adventure.json) |
 | Pokonyan! Yume no Daibouken | 205705 | [205705-pokonyan-yume-no-daibouken.json](./205705-pokonyan-yume-no-daibouken.json) |
-| Pokopia Recomp | 427397 | [427397-pokopia-recomp.json](./427397-pokopia-recomp.json) |
 | Pokor | 397770 | [397770-pokor.json](./397770-pokor.json) |
 | Pokorama | 424478 | [424478-pokorama.json](./424478-pokorama.json) |
 | Pokosuka Racing | 408945 | [408945-pokosuka-racing.json](./408945-pokosuka-racing.json) |
@@ -15300,7 +15293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Potty Quest | 225768 | [225768-potty-quest.json](./225768-potty-quest.json) |
 | Potty Racers | 269602 | [269602-potty-racers.json](./269602-potty-racers.json) |
 | Potty Training Game | 100688 | [100688-potty-training-game.json](./100688-potty-training-game.json) |
-| POTUS vs. The World! | 427447 | [427447-potus-vs-the-world.json](./427447-potus-vs-the-world.json) |
 | Potyguara Verse | 369345 | [369345-potyguara-verse.json](./369345-potyguara-verse.json) |
 | Pou | 87029 | [87029-pou.json](./87029-pou.json) |
 | Pou 3D | 380799 | [380799-pou-3d.json](./380799-pou-3d.json) |
@@ -15458,7 +15450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Power Meter | 341464 | [341464-power-meter.json](./341464-power-meter.json) |
 | Power Miners | 139002 | [139002-power-miners.json](./139002-power-miners.json) |
 | Power Mission | 49089 | [49089-power-mission.json](./49089-power-mission.json) |
-| Power Moon Recomp | 427340 | [427340-power-moon-recomp.json](./427340-power-moon-recomp.json) |
 | Power Move Pro Wrestling | 44763 | [44763-power-move-pro-wrestling.json](./44763-power-move-pro-wrestling.json) |
 | Power Nazoler | 289752 | [289752-power-nazoler.json](./289752-power-nazoler.json) |
 | Power Network Tycoon | 258523 | [258523-power-network-tycoon.json](./258523-power-network-tycoon.json) |
@@ -16336,7 +16327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prima Doll: Fuyuzora Hanabi/Sekka Monyou | 218764 | [218764-prima-doll-fuyuzora-hanabi-sekka-monyou.json](./218764-prima-doll-fuyuzora-hanabi-sekka-monyou.json) |
 | Prima Doll: Kouto Tantei | 218766 | [218766-prima-doll-kouto-tantei.json](./218766-prima-doll-kouto-tantei.json) |
 | Prima Doll: Mumei Tenrei | 218777 | [218777-prima-doll-mumei-tenrei.json](./218777-prima-doll-mumei-tenrei.json) |
-| Prima Materia | 427338 | [427338-prima-materia.json](./427338-prima-materia.json) |
 | Prima Materia XXV | 349193 | [349193-prima-materia-xxv.json](./349193-prima-materia-xxv.json) |
 | Prima: First Rogues | 291233 | [291233-prima-first-rogues.json](./291233-prima-first-rogues.json) |
 | Primado Reig 103 | 305212 | [305212-primado-reig-103.json](./305212-primado-reig-103.json) |
@@ -16478,7 +16468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primland The Magus | 295138 | [295138-primland-the-magus.json](./295138-primland-the-magus.json) |
 | Primo | 271724 | [271724-primo.json](./271724-primo.json) |
 | Primo Richards: Case 1 | 302150 | [302150-primo-richards-case-1.json](./302150-primo-richards-case-1.json) |
-| Primora | 427454 | [427454-primora.json](./427454-primora.json) |
 | Primordia | 7635 | [7635-primordia.json](./7635-primordia.json) |
 | Primordial | 158671 | [158671-primordial.json](./158671-primordial.json) |
 | Primordial Darkness | 75324 | [75324-primordial-darkness.json](./75324-primordial-darkness.json) |
@@ -17764,7 +17753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project 13: Nightwatch - Canteen | 310382 | [310382-project-13-nightwatch-canteen.json](./310382-project-13-nightwatch-canteen.json) |
 | Project 13: Taxidermy Trails | 288192 | [288192-project-13-taxidermy-trails.json](./288192-project-13-taxidermy-trails.json) |
 | Project 1337: The Well | 330587 | [330587-project-1337-the-well.json](./330587-project-1337-the-well.json) |
-| Project 14 | 427310 | [427310-project-14.json](./427310-project-14.json) |
 | Project 1942 | 297853 | [297853-project-1942.json](./297853-project-1942.json) |
 | Project 1v1 | 103383 | [103383-project-1v1.json](./103383-project-1v1.json) |
 | Project 1v1 (working title) | 131448 | [131448-project-1v1-working-title.json](./131448-project-1v1-working-title.json) |
@@ -18178,6 +18166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project IO | 126920 | [126920-project-io.json](./126920-project-io.json) |
 | Project Ion | 62550 | [62550-project-ion.json](./62550-project-ion.json) |
 | Project Jacinto | 421946 | [421946-project-jacinto.json](./421946-project-jacinto.json) |
+| Project Jade MMO | 432117 | [432117-project-jade-mmo.json](./432117-project-jade-mmo.json) |
 | Project Jeff | 286343 | [286343-project-jeff.json](./286343-project-jeff.json) |
 | Project Joshi | 256939 | [256939-project-joshi.json](./256939-project-joshi.json) |
 | Project Juggler | 305967 | [305967-project-juggler.json](./305967-project-juggler.json) |
@@ -18676,7 +18665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project: EGG | 330872 | [330872-project-egg.json](./330872-project-egg.json) |
 | Project: Eliot | 337158 | [337158-project-eliot.json](./337158-project-eliot.json) |
 | Project: Emplorer | 303833 | [303833-project-emplorer.json](./303833-project-emplorer.json) |
-| Project: Esper | 427378 | [427378-project-esper.json](./427378-project-esper.json) |
 | Project: Eternal Flame | 208233 | [208233-project-eternal-flame.json](./208233-project-eternal-flame.json) |
 | Project: Ether | 371487 | [371487-project-ether.json](./371487-project-ether.json) |
 | Project: Extreme | 224821 | [224821-project-extreme.json](./224821-project-extreme.json) |
