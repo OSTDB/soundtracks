@@ -2138,7 +2138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El | 262203 | [262203-el.json](./262203-el.json) |
 | El 39 | 375462 | [375462-el-39.json](./375462-el-39.json) |
 | El Akelarre de Lola | 335722 | [335722-el-akelarre-de-lola.json](./335722-el-akelarre-de-lola.json) |
-| El Bandito | 427503 | [427503-el-bandito.json](./427503-el-bandito.json) |
 | El Boletero: The Space Ticketer | 333044 | [333044-el-boletero-the-space-ticketer.json](./333044-el-boletero-the-space-ticketer.json) |
 | El Brujo | 320991 | [320991-el-brujo.json](./320991-el-brujo.json) |
 | El Camino Del Zorro | 314707 | [314707-el-camino-del-zorro.json](./314707-el-camino-del-zorro.json) |
@@ -2935,7 +2934,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elfenberg | 291681 | [291681-elfenberg.json](./291681-elfenberg.json) |
 | Elfengard Hunter Slayer | 302443 | [302443-elfengard-hunter-slayer.json](./302443-elfengard-hunter-slayer.json) |
 | Elfenwelt | 73243 | [73243-elfenwelt.json](./73243-elfenwelt.json) |
-| Elfgineer | 427659 | [427659-elfgineer.json](./427659-elfgineer.json) |
 | Elfheim: Chapter 1 | 207745 | [207745-elfheim-chapter-1.json](./207745-elfheim-chapter-1.json) |
 | Elfie | 304867 | [304867-elfie.json](./304867-elfie.json) |
 | Elfie: A Sand Plan | 367988 | [367988-elfie-a-sand-plan.json](./367988-elfie-a-sand-plan.json) |
@@ -4204,7 +4202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endeavor | 316508 | [316508-endeavor.json](./316508-endeavor.json) |
 | EndeavorOTC | 330777 | [330777-endeavorotc.json](./330777-endeavorotc.json) |
 | Endeavour Survival | 28036 | [28036-endeavour-survival.json](./28036-endeavour-survival.json) |
-| Ender | 427510 | [427510-ender.json](./427510-ender.json) |
 | Ender Chariot | 348670 | [348670-ender-chariot.json](./348670-ender-chariot.json) |
 | Ender IO | 232676 | [232676-ender-io.json](./232676-ender-io.json) |
 | Ender Lilies: Quietus of the Knights | 138858 | [138858-ender-lilies-quietus-of-the-knights.json](./138858-ender-lilies-quietus-of-the-knights.json) |
@@ -8938,7 +8935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exon | 239375 | [239375-exon.json](./239375-exon.json) |
 | Exon | 380338 | [380338-exon.json](./380338-exon.json) |
 | Exon: The Impossible Challenge | 55410 | [55410-exon-the-impossible-challenge.json](./55410-exon-the-impossible-challenge.json) |
-| Exonautis | 427660 | [427660-exonautis.json](./427660-exonautis.json) |
 | Exone Rift | 383671 | [383671-exone-rift.json](./383671-exone-rift.json) |
 | Exophilie | 271947 | [271947-exophilie.json](./271947-exophilie.json) |
 | Exophobia | 126756 | [126756-exophobia.json](./126756-exophobia.json) |
