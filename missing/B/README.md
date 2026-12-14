@@ -1270,6 +1270,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baja or Bust | 259245 | [259245-baja-or-bust.json](./259245-baja-or-bust.json) |
 | Baja: Edge of Control | 5497 | [5497-baja-edge-of-control.json](./5497-baja-edge-of-control.json) |
 | Baja: Edge of Control HD | 28170 | [28170-baja-edge-of-control-hd.json](./28170-baja-edge-of-control-hd.json) |
+| Bajan Ball Z | 435241 | [435241-bajan-ball-z.json](./435241-bajan-ball-z.json) |
 | Bajillionaire | 416249 | [416249-bajillionaire.json](./416249-bajillionaire.json) |
 | Bajka | 348315 | [348315-bajka.json](./348315-bajka.json) |
 | Bajoran Mercenary Adventure! | 116807 | [116807-bajoran-mercenary-adventure.json](./116807-bajoran-mercenary-adventure.json) |
@@ -1789,6 +1790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ballads of Hongye Reborn | 317781 | [317781-ballads-of-hongye-reborn.json](./317781-ballads-of-hongye-reborn.json) |
 | Ballads of Hongye: Grand Edition | 231575 | [231575-ballads-of-hongye-grand-edition.json](./231575-ballads-of-hongye-grand-edition.json) |
 | Ballads of Reemus: When the Bed Bites | 62864 | [62864-ballads-of-reemus-when-the-bed-bites.json](./62864-ballads-of-reemus-when-the-bed-bites.json) |
+| Ballakala | 435268 | [435268-ballakala.json](./435268-ballakala.json) |
 | Ballance | 20895 | [20895-ballance.json](./20895-ballance.json) |
 | Ballance: The Return | 127371 | [127371-ballance-the-return.json](./127371-ballance-the-return.json) |
 | Ballapalooza | 275110 | [275110-ballapalooza.json](./275110-ballapalooza.json) |
@@ -11552,6 +11554,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blind Rage | 411498 | [411498-blind-rage.json](./411498-blind-rage.json) |
 | Blind Ranking Game | 288089 | [288089-blind-ranking-game.json](./288089-blind-ranking-game.json) |
 | Blind Shot | 145003 | [145003-blind-shot.json](./145003-blind-shot.json) |
+| Blind Silence | 435255 | [435255-blind-silence.json](./435255-blind-silence.json) |
 | Blind Simulator | 351262 | [351262-blind-simulator.json](./351262-blind-simulator.json) |
 | Blind Souls | 103003 | [103003-blind-souls.json](./103003-blind-souls.json) |
 | Blind Sound | 236892 | [236892-blind-sound.json](./236892-blind-sound.json) |
