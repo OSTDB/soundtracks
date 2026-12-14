@@ -1329,6 +1329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Navy War | 207517 | [207517-navy-war.json](./207517-navy-war.json) |
 | Navyblue and the Spectrum Killers | 108079 | [108079-navyblue-and-the-spectrum-killers.json](./108079-navyblue-and-the-spectrum-killers.json) |
 | Nawatobi suru Carbuncle | 253763 | [253763-nawatobi-suru-carbuncle.json](./253763-nawatobi-suru-carbuncle.json) |
+| Nawia | 434927 | [434927-nawia.json](./434927-nawia.json) |
 | Naxat Cup Satellaview Bass Tournament "Big Fight" | 150171 | [150171-naxat-cup-satellaview-bass-tournament-big-fight.json](./150171-naxat-cup-satellaview-bass-tournament-big-fight.json) |
 | Naxat Cup Satellaview Bass Tournament "Big Fight": Dai-1-shuu | 179960 | [179960-naxat-cup-satellaview-bass-tournament-big-fight-dai-1-shuu.json](./179960-naxat-cup-satellaview-bass-tournament-big-fight-dai-1-shuu.json) |
 | Naxat Cup Satellaview Bass Tournament "Big Fight": Dai-2-shuu | 179961 | [179961-naxat-cup-satellaview-bass-tournament-big-fight-dai-2-shuu.json](./179961-naxat-cup-satellaview-bass-tournament-big-fight-dai-2-shuu.json) |
@@ -7188,6 +7189,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Node Crown | 416981 | [416981-node-crown.json](./416981-node-crown.json) |
 | Node Farm | 287772 | [287772-node-farm.json](./287772-node-farm.json) |
 | Node Math | 370712 | [370712-node-math.json](./370712-node-math.json) |
+| Node Mine | 434732 | [434732-node-mine.json](./434732-node-mine.json) |
 | Node RPG | 373008 | [373008-node-rpg.json](./373008-node-rpg.json) |
 | Node: Protocol | 419083 | [419083-node-protocol.json](./419083-node-protocol.json) |
 | Node: The Last Favor of the Antarii | 287726 | [287726-node-the-last-favor-of-the-antarii.json](./287726-node-the-last-favor-of-the-antarii.json) |
