@@ -1907,7 +1907,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Lord's Maze | 209472 | [209472-dark-lords-maze.json](./209472-dark-lords-maze.json) |
 | Dark Lords Don't Give A :) | 113519 | [113519-dark-lords-dont-give-a.json](./113519-dark-lords-dont-give-a.json) |
 | Dark Lore Mysteries: Hunt For the Truth | 52841 | [52841-dark-lore-mysteries-hunt-for-the-truth.json](./52841-dark-lore-mysteries-hunt-for-the-truth.json) |
-| Dark Lots | 427470 | [427470-dark-lots.json](./427470-dark-lots.json) |
 | Dark Lovers: Extended Edition | 264770 | [264770-dark-lovers-extended-edition.json](./264770-dark-lovers-extended-edition.json) |
 | Dark Mage | 40687 | [40687-dark-mage.json](./40687-dark-mage.json) |
 | Dark Magic | 159470 | [159470-dark-magic.json](./159470-dark-magic.json) |
@@ -2030,7 +2029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Planet: Battle for Natrolis | 23457 | [23457-dark-planet-battle-for-natrolis.json](./23457-dark-planet-battle-for-natrolis.json) |
 | Dark Podval | 164174 | [164174-dark-podval.json](./164174-dark-podval.json) |
 | Dark Points | 408616 | [408616-dark-points.json](./408616-dark-points.json) |
-| Dark Pray | 427383 | [427383-dark-pray.json](./427383-dark-pray.json) |
 | Dark Presence | 67962 | [67962-dark-presence.json](./67962-dark-presence.json) |
 | Dark Prisms | 243972 | [243972-dark-prisms.json](./243972-dark-prisms.json) |
 | Dark Prison 7th | 349379 | [349379-dark-prison-7th.json](./349379-dark-prison-7th.json) |
@@ -9895,7 +9893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice Heroes | 396504 | [396504-dice-heroes.json](./396504-dice-heroes.json) |
 | Dice Hoarder | 414657 | [414657-dice-hoarder.json](./414657-dice-hoarder.json) |
 | Dice Hunter: Quest of the Dicemancer | 122544 | [122544-dice-hunter-quest-of-the-dicemancer.json](./122544-dice-hunter-quest-of-the-dicemancer.json) |
-| Dice in Wonderland | 427448 | [427448-dice-in-wonderland.json](./427448-dice-in-wonderland.json) |
 | Dice In You | 379013 | [379013-dice-in-you.json](./379013-dice-in-you.json) |
 | Dice is the Way | 238659 | [238659-dice-is-the-way.json](./238659-dice-is-the-way.json) |
 | Dice Jockey | 175171 | [175171-dice-jockey.json](./175171-dice-jockey.json) |
@@ -16596,7 +16593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dracula III: The Path of the Dragon - Part 3: The Destruction of the Evil | 202073 | [202073-dracula-iii-the-path-of-the-dragon-part-3-the-destruction-of-the-evil.json](./202073-dracula-iii-the-path-of-the-dragon-part-3-the-destruction-of-the-evil.json) |
 | Dracula in London | 71727 | [71727-dracula-in-london.json](./71727-dracula-in-london.json) |
 | Dracula Is Coming | 190447 | [190447-dracula-is-coming.json](./190447-dracula-is-coming.json) |
-| Dracula Reloaded | 427426 | [427426-dracula-reloaded.json](./427426-dracula-reloaded.json) |
 | Dracula Solitaire | 386152 | [386152-dracula-solitaire.json](./386152-dracula-solitaire.json) |
 | Dracula Trilogy | 124940 | [124940-dracula-trilogy.json](./124940-dracula-trilogy.json) |
 | Dracula Twins | 19594 | [19594-dracula-twins.json](./19594-dracula-twins.json) |
@@ -17547,7 +17543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Truster | 398267 | [398267-dragon-truster.json](./398267-dragon-truster.json) |
 | Dragon Tycoon Edge | 97321 | [97321-dragon-tycoon-edge.json](./97321-dragon-tycoon-edge.json) |
 | Dragon Up | 205060 | [205060-dragon-up.json](./205060-dragon-up.json) |
-| Dragon Up! Together | 427374 | [427374-dragon-up-together.json](./427374-dragon-up-together.json) |
 | Dragon Uprising Online | 247827 | [247827-dragon-uprising-online.json](./247827-dragon-uprising-online.json) |
 | Dragon valley | 109744 | [109744-dragon-valley.json](./109744-dragon-valley.json) |
 | Dragon Valor | 27351 | [27351-dragon-valor.json](./27351-dragon-valor.json) |
@@ -17643,7 +17638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon's Hope | 113740 | [113740-dragons-hope.json](./113740-dragons-hope.json) |
 | Dragon's Jewels | 422045 | [422045-dragons-jewels.json](./422045-dragons-jewels.json) |
 | Dragon's Keep | 21959 | [21959-dragons-keep.json](./21959-dragons-keep.json) |
-| Dragon's Keep | 427331 | [427331-dragons-keep.json](./427331-dragons-keep.json) |
 | Dragon's Lair | 126283 | [126283-dragons-lair.json](./126283-dragons-lair.json) |
 | Dragon's Lair | 142473 | [142473-dragons-lair.json](./142473-dragons-lair.json) |
 | Dragon's Lair | 14529 | [14529-dragons-lair.json](./14529-dragons-lair.json) |
@@ -19588,7 +19582,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dropchord | 22169 | [22169-dropchord.json](./22169-dropchord.json) |
 | Dropcore | 371851 | [371851-dropcore.json](./371851-dropcore.json) |
 | DropCore | 58329 | [58329-dropcore.json](./58329-dropcore.json) |
-| Dropdex | 427369 | [427369-dropdex.json](./427369-dropdex.json) |
 | DropDisk | 339573 | [339573-dropdisk.json](./339573-dropdisk.json) |
 | Dropdom: Jigsaw Puzzle | 191771 | [191771-dropdom-jigsaw-puzzle.json](./191771-dropdom-jigsaw-puzzle.json) |
 | Dropfinity | 407526 | [407526-dropfinity.json](./407526-dropfinity.json) |
@@ -20885,7 +20878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Glitchers VR | 182660 | [182660-dungeon-glitchers-vr.json](./182660-dungeon-glitchers-vr.json) |
 | Dungeon Golf | 244507 | [244507-dungeon-golf.json](./244507-dungeon-golf.json) |
 | Dungeon Gore: Lost Treasury | 319908 | [319908-dungeon-gore-lost-treasury.json](./319908-dungeon-gore-lost-treasury.json) |
-| Dungeon Guardian | 427326 | [427326-dungeon-guardian.json](./427326-dungeon-guardian.json) |
 | Dungeon Gunner | 233391 | [233391-dungeon-gunner.json](./233391-dungeon-gunner.json) |
 | Dungeon Hack | 2529 | [2529-dungeon-hack.json](./2529-dungeon-hack.json) |
 | Dungeon Hearts | 9827 | [9827-dungeon-hearts.json](./9827-dungeon-hearts.json) |
@@ -21691,7 +21683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duplo | 407947 | [407947-duplo.json](./407947-duplo.json) |
 | Duppy Detective Tashia | 215885 | [215885-duppy-detective-tashia.json](./215885-duppy-detective-tashia.json) |
 | Dura Vita Online | 164082 | [164082-dura-vita-online.json](./164082-dura-vita-online.json) |
-| Durak Card Game | 427409 | [427409-durak-card-game.json](./427409-durak-card-game.json) |
 | Durak NTR: Doomed Romance Pack | 280412 | [280412-durak-ntr-doomed-romance-pack.json](./280412-durak-ntr-doomed-romance-pack.json) |
 | Durak NTR: the Fool who lost his gf in a card game | 280410 | [280410-durak-ntr-the-fool-who-lost-his-gf-in-a-card-game.json](./280410-durak-ntr-the-fool-who-lost-his-gf-in-a-card-game.json) |
 | Durak Online | 266371 | [266371-durak-online.json](./266371-durak-online.json) |
