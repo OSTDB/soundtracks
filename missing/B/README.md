@@ -17705,6 +17705,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick Storm | 303378 | [303378-brick-storm.json](./303378-brick-storm.json) |
 | Brick Survivors: Roguelite | 433799 | [433799-brick-survivors-roguelite.json](./433799-brick-survivors-roguelite.json) |
 | Brick Thru | 89932 | [89932-brick-thru.json](./89932-brick-thru.json) |
+| Brick Up | 435382 | [435382-brick-up.json](./435382-brick-up.json) |
 | Brick vs. Paddle | 93666 | [93666-brick-vs-paddle.json](./93666-brick-vs-paddle.json) |
 | Brick Zone | 64459 | [64459-brick-zone.json](./64459-brick-zone.json) |
 | Brick-Ball | 97437 | [97437-brick-ball.json](./97437-brick-ball.json) |
