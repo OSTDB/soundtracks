@@ -3116,6 +3116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party Versus | 326770 | [326770-party-versus.json](./326770-party-versus.json) |
 | Party Wave | 234506 | [234506-party-wave.json](./234506-party-wave.json) |
 | Party Words | 207543 | [207543-party-words.json](./207543-party-words.json) |
+| Party Words: Deck Pack 3 | 435396 | [435396-party-words-deck-pack-3.json](./435396-party-words-deck-pack-3.json) |
 | Party, Darling? | 187210 | [187210-party-darling.json](./187210-party-darling.json) |
 | Party.io | 193795 | [193795-party-io.json](./193795-party-io.json) |
 | Party's Over: Backyard Cleanup Simulator | 414162 | [414162-partys-over-backyard-cleanup-simulator.json](./414162-partys-over-backyard-cleanup-simulator.json) |
@@ -6855,6 +6856,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pick & Place | 402298 | [402298-pick-and-place.json](./402298-pick-and-place.json) |
 | Pick & Roll Manager | 434005 | [434005-pick-and-roll-manager.json](./434005-pick-and-roll-manager.json) |
 | Pick a Boo | 406116 | [406116-pick-a-boo.json](./406116-pick-a-boo.json) |
+| Pick a Boo: Skin "Kindergarten Hat" | 435421 | [435421-pick-a-boo-skin-kindergarten-hat.json](./435421-pick-a-boo-skin-kindergarten-hat.json) |
 | Pick a Part | 425481 | [425481-pick-a-part.json](./425481-pick-a-part.json) |
 | Pick and Learn - Easy Learning for Kids | 106015 | [106015-pick-and-learn-easy-learning-for-kids.json](./106015-pick-and-learn-easy-learning-for-kids.json) |
 | Pick Axe Pete! | 18767 | [18767-pick-axe-pete.json](./18767-pick-axe-pete.json) |
@@ -9126,6 +9128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Coloring Book Game | 106566 | [106566-pixel-coloring-book-game.json](./106566-pixel-coloring-book-game.json) |
 | Pixel Coloring Paint | 283262 | [283262-pixel-coloring-paint.json](./283262-pixel-coloring-paint.json) |
 | Pixel Coloring World | 425124 | [425124-pixel-coloring-world.json](./425124-pixel-coloring-world.json) |
+| Pixel Coloring World: Pixel Adventures Vol. 2 | 435388 | [435388-pixel-coloring-world-pixel-adventures-vol-2.json](./435388-pixel-coloring-world-pixel-adventures-vol-2.json) |
 | Pixel Combat | 149088 | [149088-pixel-combat.json](./149088-pixel-combat.json) |
 | Pixel Combat: Zombie Shooter | 377270 | [377270-pixel-combat-zombie-shooter.json](./377270-pixel-combat-zombie-shooter.json) |
 | Pixel Cross Stitch Color by Number - Christmas Pack | 334573 | [334573-pixel-cross-stitch-color-by-number-christmas-pack.json](./334573-pixel-cross-stitch-color-by-number-christmas-pack.json) |
@@ -18208,6 +18211,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project LMDE | 314571 | [314571-project-lmde.json](./314571-project-lmde.json) |
 | Project Lodus | 64744 | [64744-project-lodus.json](./64744-project-lodus.json) |
 | Project Looking Glass | 396343 | [396343-project-looking-glass.json](./396343-project-looking-glass.json) |
+| Project Looking Glass 2 | 435420 | [435420-project-looking-glass-2.json](./435420-project-looking-glass-2.json) |
 | Project Loro | 262690 | [262690-project-loro.json](./262690-project-loro.json) |
 | Project Lucie | 81052 | [81052-project-lucie.json](./81052-project-lucie.json) |
 | Project Luminext | 372653 | [372653-project-luminext.json](./372653-project-luminext.json) |
