@@ -2871,6 +2871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ParkourMan | 105335 | [105335-parkourman.json](./105335-parkourman.json) |
 | Parks and Rekt | 257870 | [257870-parks-and-rekt.json](./257870-parks-and-rekt.json) |
 | Parkside: Decayed Soul Manipulation | 264793 | [264793-parkside-decayed-soul-manipulation.json](./264793-parkside-decayed-soul-manipulation.json) |
+| Parksies | 434291 | [434291-parksies.json](./434291-parksies.json) |
 | ParkTo | 215694 | [215694-parkto.json](./215694-parkto.json) |
 | Parkur 44 | 152843 | [152843-parkur-44.json](./152843-parkur-44.json) |
 | Parky and the Yellow Submarine | 66314 | [66314-parky-and-the-yellow-submarine.json](./66314-parky-and-the-yellow-submarine.json) |
