@@ -6471,6 +6471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inziva | 243540 | [243540-inziva.json](./243540-inziva.json) |
 | Inzo | 99609 | [99609-inzo.json](./99609-inzo.json) |
 | Inzoi: Island Getaway | 360274 | [360274-inzoi-island-getaway.json](./360274-inzoi-island-getaway.json) |
+| Inzoi: Spotlight | 435392 | [435392-inzoi-spotlight.json](./435392-inzoi-spotlight.json) |
 | iO | 6465 | [6465-io.json](./6465-io.json) |
 | IO | 54644 | [54644-io.json](./54644-io.json) |
 | iO Inner Self: The Lava Planet VR | 225614 | [225614-io-inner-self-the-lava-planet-vr.json](./225614-io-inner-self-the-lava-planet-vr.json) |
@@ -7107,6 +7108,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isla Dorada: Episode 1 - The Sands of Ephranis | 210046 | [210046-isla-dorada-episode-1-the-sands-of-ephranis.json](./210046-isla-dorada-episode-1-the-sands-of-ephranis.json) |
 | Isla Hearts | 418849 | [418849-isla-hearts.json](./418849-isla-hearts.json) |
 | Isla Mosa Adventure: The Secret of the Southern Capital | 265606 | [265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json](./265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json) |
+| Isla Semilla | 435432 | [435432-isla-semilla.json](./435432-isla-semilla.json) |
 | Isla Sinaloa | 212838 | [212838-isla-sinaloa.json](./212838-isla-sinaloa.json) |
 | ISLA test | 123573 | [123573-isla-test.json](./123573-isla-test.json) |
 | Islamic Fun | 318628 | [318628-islamic-fun.json](./318628-islamic-fun.json) |
