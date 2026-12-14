@@ -804,7 +804,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Backwards Dragons | 134099 | [134099-backwards-dragons.json](./134099-backwards-dragons.json) |
 | Backwards Mario World | 215150 | [215150-backwards-mario-world.json](./215150-backwards-mario-world.json) |
 | Backwater Eulogy | 317149 | [317149-backwater-eulogy.json](./317149-backwater-eulogy.json) |
-| Backwatt | 427622 | [427622-backwatt.json](./427622-backwatt.json) |
 | Backwoods Billiards | 205904 | [205904-backwoods-billiards.json](./205904-backwoods-billiards.json) |
 | Backwoods Town | 275097 | [275097-backwoods-town.json](./275097-backwoods-town.json) |
 | Backworlds | 107176 | [107176-backworlds.json](./107176-backworlds.json) |
@@ -1463,7 +1462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Balance Blox | 69444 | [69444-balance-blox.json](./69444-balance-blox.json) |
 | Balance Board | 254203 | [254203-balance-board.json](./254203-balance-board.json) |
 | Balance Breakers | 106690 | [106690-balance-breakers.json](./106690-balance-breakers.json) |
-| Balance Due | 427636 | [427636-balance-due.json](./427636-balance-due.json) |
 | Balance Helicopter | 233887 | [233887-balance-helicopter.json](./233887-balance-helicopter.json) |
 | Balance in the Mountains | 116039 | [116039-balance-in-the-mountains.json](./116039-balance-in-the-mountains.json) |
 | Balance It! | 408294 | [408294-balance-it.json](./408294-balance-it.json) |
@@ -1806,7 +1804,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BallBoi | 121313 | [121313-ballboi.json](./121313-ballboi.json) |
 | Ballbreaker II | 293254 | [293254-ballbreaker-ii.json](./293254-ballbreaker-ii.json) |
 | BallBuster Collection | 52443 | [52443-ballbuster-collection.json](./52443-ballbuster-collection.json) |
-| Ballbusting Amazons: The Escape | 427546 | [427546-ballbusting-amazons-the-escape.json](./427546-ballbusting-amazons-the-escape.json) |
 | BallClimbing | 132932 | [132932-ballclimbing.json](./132932-ballclimbing.json) |
 | BallCore | 283979 | [283979-ballcore.json](./283979-ballcore.json) |
 | Balldemic | 179304 | [179304-balldemic.json](./179304-balldemic.json) |
@@ -5548,7 +5545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beak Island Visitor Center | 339964 | [339964-beak-island-visitor-center.json](./339964-beak-island-visitor-center.json) |
 | Beak Squadron | 113233 | [113233-beak-squadron.json](./113233-beak-squadron.json) |
 | Beaked Buccaneer | 302070 | [302070-beaked-buccaneer.json](./302070-beaked-buccaneer.json) |
-| Beaked! | 427670 | [427670-beaked.json](./427670-beaked.json) |
 | Beaker Creatures | 206254 | [206254-beaker-creatures.json](./206254-beaker-creatures.json) |
 | Beakiez | 94134 | [94134-beakiez.json](./94134-beakiez.json) |
 | Beaks of Rage | 183704 | [183704-beaks-of-rage.json](./183704-beaks-of-rage.json) |
@@ -6396,7 +6392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BeatStream AnimTribe | 395961 | [395961-beatstream-animtribe.json](./395961-beatstream-animtribe.json) |
 | BeatTalk | 180973 | [180973-beattalk.json](./180973-beattalk.json) |
 | Beatus Creation Solitaire | 201004 | [201004-beatus-creation-solitaire.json](./201004-beatus-creation-solitaire.json) |
-| BeatWordz | 427561 | [427561-beatwordz.json](./427561-beatwordz.json) |
 | Beatworks Inc. | 386444 | [386444-beatworks-inc.json](./386444-beatworks-inc.json) |
 | Beau & Bow | 236462 | [236462-beau-and-bow.json](./236462-beau-and-bow.json) |
 | Beau Jolly 48K Value Pack | 100077 | [100077-beau-jolly-48k-value-pack.json](./100077-beau-jolly-48k-value-pack.json) |
@@ -8945,7 +8940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bill & Ted: Time & Time Again | 298944 | [298944-bill-and-ted-time-and-time-again.json](./298944-bill-and-ted-time-and-time-again.json) |
 | Bill & Ted's Excellent Adventure | 14302 | [14302-bill-and-teds-excellent-adventure.json](./14302-bill-and-teds-excellent-adventure.json) |
 | Bill & Ted's Excellent Adventure | 175897 | [175897-bill-and-teds-excellent-adventure.json](./175897-bill-and-teds-excellent-adventure.json) |
-| Bill & Ted's Excellent Adventure: Arcade | 427619 | [427619-bill-and-teds-excellent-adventure-arcade.json](./427619-bill-and-teds-excellent-adventure-arcade.json) |
 | Bill & Ted's Excellent Adventure: The Computer Game! | 83911 | [83911-bill-and-teds-excellent-adventure-the-computer-game.json](./83911-bill-and-teds-excellent-adventure-the-computer-game.json) |
 | Bill & Ted's Excellent Game Boy Adventure | 290651 | [290651-bill-and-teds-excellent-game-boy-adventure.json](./290651-bill-and-teds-excellent-game-boy-adventure.json) |
 | Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey! | 7784 | [7784-bill-and-teds-excellent-game-boy-adventure-a-bogus-journey.json](./7784-bill-and-teds-excellent-game-boy-adventure-a-bogus-journey.json) |
@@ -11492,7 +11486,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blight Night | 343404 | [343404-blight-night.json](./343404-blight-night.json) |
 | Blight Night: You Are Not Safe | 242000 | [242000-blight-night-you-are-not-safe.json](./242000-blight-night-you-are-not-safe.json) |
 | Blight of the Immortals | 25301 | [25301-blight-of-the-immortals.json](./25301-blight-of-the-immortals.json) |
-| Blight Swarm | 427591 | [427591-blight-swarm.json](./427591-blight-swarm.json) |
 | Blight: Survival | 211470 | [211470-blight-survival.json](./211470-blight-survival.json) |
 | Blight's Grasp | 367069 | [367069-blights-grasp.json](./367069-blights-grasp.json) |
 | Blightborn | 338714 | [338714-blightborn.json](./338714-blightborn.json) |
@@ -15630,7 +15623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bottoms Up | 176941 | [176941-bottoms-up.json](./176941-bottoms-up.json) |
 | Bottoms Up!: Part 1 | 238820 | [238820-bottoms-up-part-1.json](./238820-bottoms-up-part-1.json) |
 | Bottop | 329196 | [329196-bottop.json](./329196-bottop.json) |
-| Bottopia | 427593 | [427593-bottopia.json](./427593-bottopia.json) |
 | Botty: Paper tales | 199242 | [199242-botty-paper-tales.json](./199242-botty-paper-tales.json) |
 | Botworld Adventure | 166452 | [166452-botworld-adventure.json](./166452-botworld-adventure.json) |
 | Botworld Odyssey | 315339 | [315339-botworld-odyssey.json](./315339-botworld-odyssey.json) |
@@ -20069,7 +20061,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bunker: The Underground Game | 35661 | [35661-bunker-the-underground-game.json](./35661-bunker-the-underground-game.json) |
 | Bunker's Shadow | 293113 | [293113-bunkers-shadow.json](./293113-bunkers-shadow.json) |
 | Bunker16 | 223684 | [223684-bunker16.json](./223684-bunker16.json) |
-| Bunkered | 427655 | [427655-bunkered.json](./427655-bunkered.json) |
 | Bunkered with Femboy | 388175 | [388175-bunkered-with-femboy.json](./388175-bunkered-with-femboy.json) |
 | BunkerSim | 77794 | [77794-bunkersim.json](./77794-bunkersim.json) |
 | BunkerZ | 373511 | [373511-bunkerz.json](./373511-bunkerz.json) |
