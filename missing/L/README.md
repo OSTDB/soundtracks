@@ -759,7 +759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lament | 386821 | [386821-lament.json](./386821-lament.json) |
 | Lament of Kyoto: Origins | 223267 | [223267-lament-of-kyoto-origins.json](./223267-lament-of-kyoto-origins.json) |
 | Lament of the Yuppie | 226340 | [226340-lament-of-the-yuppie.json](./226340-lament-of-the-yuppie.json) |
-| Lament: Incarnation of the Goddess | 427400 | [427400-lament-incarnation-of-the-goddess.json](./427400-lament-incarnation-of-the-goddess.json) |
 | Lamentations | 318699 | [318699-lamentations.json](./318699-lamentations.json) |
 | Lamento: Beyond the Void | 135483 | [135483-lamento-beyond-the-void.json](./135483-lamento-beyond-the-void.json) |
 | Lamento: Beyond the Void - Treasure Disc | 223844 | [223844-lamento-beyond-the-void-treasure-disc.json](./223844-lamento-beyond-the-void-treasure-disc.json) |
@@ -1368,7 +1367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Arrows | 123535 | [123535-last-arrows.json](./123535-last-arrows.json) |
 | Last Ascender | 413985 | [413985-last-ascender.json](./413985-last-ascender.json) |
 | Last Asylum | 398722 | [398722-last-asylum.json](./398722-last-asylum.json) |
-| Last Attendance: Hostel 13 | 427446 | [427446-last-attendance-hostel-13.json](./427446-last-attendance-hostel-13.json) |
 | Last Barrier | 263114 | [263114-last-barrier.json](./263114-last-barrier.json) |
 | Last Bastion | 186580 | [186580-last-bastion.json](./186580-last-bastion.json) |
 | Last Battalion | 20127 | [20127-last-battalion.json](./20127-last-battalion.json) |
@@ -5770,7 +5768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Like a Dragon: Ishin! - Shinsengumi Captain's Set | 239212 | [239212-like-a-dragon-ishin-shinsengumi-captains-set.json](./239212-like-a-dragon-ishin-shinsengumi-captains-set.json) |
 | Like a Dragon: Ishin! - Sword Upgrade Materials Kit | 239214 | [239214-like-a-dragon-ishin-sword-upgrade-materials-kit.json](./239214-like-a-dragon-ishin-sword-upgrade-materials-kit.json) |
 | Like a Dragon: Ishin! - Third Division Armament Expansion Kit | 239213 | [239213-like-a-dragon-ishin-third-division-armament-expansion-kit.json](./239213-like-a-dragon-ishin-third-division-armament-expansion-kit.json) |
-| Like a Dragon: Kenzan! English Patch | 427436 | [427436-like-a-dragon-kenzan-english-patch.json](./427436-like-a-dragon-kenzan-english-patch.json) |
 | Like a Dragon: Pirate Yakuza in Hawaii - Collector's Edition | 327838 | [327838-like-a-dragon-pirate-yakuza-in-hawaii-collectors-edition.json](./327838-like-a-dragon-pirate-yakuza-in-hawaii-collectors-edition.json) |
 | Like a Dragon: Pirate Yakuza in Hawaii - Deluxe Edition | 332379 | [332379-like-a-dragon-pirate-yakuza-in-hawaii-deluxe-edition.json](./332379-like-a-dragon-pirate-yakuza-in-hawaii-deluxe-edition.json) |
 | Like a Dragon: Pirate Yakuza in Hawaii - Extra Karaoke & CD Pack | 374435 | [374435-like-a-dragon-pirate-yakuza-in-hawaii-extra-karaoke-and-cd-pack.json](./374435-like-a-dragon-pirate-yakuza-in-hawaii-extra-karaoke-and-cd-pack.json) |
@@ -6074,7 +6071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liminophobia | 347998 | [347998-liminophobia.json](./347998-liminophobia.json) |
 | Liminus: The Silent Guard | 226369 | [226369-liminus-the-silent-guard.json](./226369-liminus-the-silent-guard.json) |
 | Limirama | 379789 | [379789-limirama.json](./379789-limirama.json) |
-| Limit | 427332 | [427332-limit.json](./427332-limit.json) |
 | Limit Break | 359075 | [359075-limit-break.json](./359075-limit-break.json) |
 | Limit Buffet | 260505 | [260505-limit-buffet.json](./260505-limit-buffet.json) |
 | Limit Choice | 253601 | [253601-limit-choice.json](./253601-limit-choice.json) |
@@ -8105,7 +8101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Logomania | 392695 | [392695-logomania.json](./392695-logomania.json) |
 | Logos Panic: Goaisatu | 37942 | [37942-logos-panic-goaisatu.json](./37942-logos-panic-goaisatu.json) |
 | Logos Quiz | 254425 | [254425-logos-quiz.json](./254425-logos-quiz.json) |
-| Logosmancer | 427349 | [427349-logosmancer.json](./427349-logosmancer.json) |
 | Logout | 96856 | [96856-logout.json](./96856-logout.json) |
 | Logres: Japanese RPG | 75222 | [75222-logres-japanese-rpg.json](./75222-logres-japanese-rpg.json) |
 | LogScape: Puzzle Game | 163166 | [163166-logscape-puzzle-game.json](./163166-logscape-puzzle-game.json) |
@@ -8652,7 +8647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Looppip | 318846 | [318846-looppip.json](./318846-looppip.json) |
 | Loopquarium | 410915 | [410915-loopquarium.json](./410915-loopquarium.json) |
 | Loopr | 391163 | [391163-loopr.json](./391163-loopr.json) |
-| LoopReap | 427463 | [427463-loopreap.json](./427463-loopreap.json) |
 | Loops | 279172 | [279172-loops.json](./279172-loops.json) |
 | Loopsters | 367079 | [367079-loopsters.json](./367079-loopsters.json) |
 | Loopstructor | 296978 | [296978-loopstructor.json](./296978-loopstructor.json) |
