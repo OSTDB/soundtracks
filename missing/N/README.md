@@ -6641,6 +6641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Mirame, Cuando Lloro | 418184 | [418184-no-mirame-cuando-lloro.json](./418184-no-mirame-cuando-lloro.json) |
 | No Momentum | 190979 | [190979-no-momentum.json](./190979-no-momentum.json) |
 | No More Buttons | 100695 | [100695-no-more-buttons.json](./100695-no-more-buttons.json) |
+| No More BzZz | 435429 | [435429-no-more-bzzz.json](./435429-no-more-bzzz.json) |
 | No More Cows | 399063 | [399063-no-more-cows.json](./399063-no-more-cows.json) |
 | No More Deep | 346395 | [346395-no-more-deep.json](./346395-no-more-deep.json) |
 | No More Demon | 405755 | [405755-no-more-demon.json](./405755-no-more-demon.json) |
