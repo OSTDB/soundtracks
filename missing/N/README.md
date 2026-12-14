@@ -464,6 +464,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NandGame | 314811 | [314811-nandgame.json](./314811-nandgame.json) |
 | Nandome ka no Hajimemashite | 354767 | [354767-nandome-ka-no-hajimemashite.json](./354767-nandome-ka-no-hajimemashite.json) |
 | Nandome ka no Shiki | 393972 | [393972-nandome-ka-no-shiki.json](./393972-nandome-ka-no-shiki.json) |
+| Nandonia | 434249 | [434249-nandonia.json](./434249-nandonia.json) |
 | Nangoku Shounen Papuwa-kun | 38389 | [38389-nangoku-shounen-papuwa-kun.json](./38389-nangoku-shounen-papuwa-kun.json) |
 | Nangoku Shounen Papuwa-Kun: Ganmadan no Yabou | 49122 | [49122-nangoku-shounen-papuwa-kun-ganmadan-no-yabou.json](./49122-nangoku-shounen-papuwa-kun-ganmadan-no-yabou.json) |
 | Nangol | 310064 | [310064-nangol.json](./310064-nangol.json) |
@@ -4263,6 +4264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NFT Museum | 231446 | [231446-nft-museum.json](./231446-nft-museum.json) |
 | NFUT Cards | 178283 | [178283-nfut-cards.json](./178283-nfut-cards.json) |
 | NG: Experience Selection | 166251 | [166251-ng-experience-selection.json](./166251-ng-experience-selection.json) |
+| NGC Carbonated | 434288 | [434288-ngc-carbonated.json](./434288-ngc-carbonated.json) |
 | NGE: VR | 320500 | [320500-nge-vr.json](./320500-nge-vr.json) |
 | NGen Racing | 92727 | [92727-ngen-racing.json](./92727-ngen-racing.json) |
 | Nghtmn | 28640 | [28640-nghtmn.json](./28640-nghtmn.json) |
@@ -5418,6 +5420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightswimming | 300820 | [300820-nightswimming.json](./300820-nightswimming.json) |
 | Nighttime Terror VR: Dessert Defender | 19041 | [19041-nighttime-terror-vr-dessert-defender.json](./19041-nighttime-terror-vr-dessert-defender.json) |
 | Nighttime Visitor | 433770 | [433770-nighttime-visitor.json](./433770-nighttime-visitor.json) |
+| Nightveld | 434298 | [434298-nightveld.json](./434298-nightveld.json) |
 | Nightvision: Drive Forever | 139525 | [139525-nightvision-drive-forever.json](./139525-nightvision-drive-forever.json) |
 | Nightwalk | 117447 | [117447-nightwalk.json](./117447-nightwalk.json) |
 | Nightwalk | 181833 | [181833-nightwalk.json](./181833-nightwalk.json) |
