@@ -1856,7 +1856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ballistic: Ecks vs. Sever | 49196 | [49196-ballistic-ecks-vs-sever.json](./49196-ballistic-ecks-vs-sever.json) |
 | Ballistic: The story of Marble and the Energy Core | 240738 | [240738-ballistic-the-story-of-marble-and-the-energy-core.json](./240738-ballistic-the-story-of-marble-and-the-energy-core.json) |
 | Ballistic.exe | 328367 | [328367-ballistic-exe.json](./328367-ballistic-exe.json) |
-| Ballisticards | 427325 | [427325-ballisticards.json](./427325-ballisticards.json) |
 | BallisticNG | 32640 | [32640-ballisticng.json](./32640-ballisticng.json) |
 | BallisticNG: Bling Pack | 278190 | [278190-ballisticng-bling-pack.json](./278190-ballisticng-bling-pack.json) |
 | BallisticNG: Deluxe Edition | 278191 | [278191-ballisticng-deluxe-edition.json](./278191-ballisticng-deluxe-edition.json) |
@@ -2029,7 +2028,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BallStrike | 142758 | [142758-ballstrike.json](./142758-ballstrike.json) |
 | Ballsvoid | 242492 | [242492-ballsvoid.json](./242492-ballsvoid.json) |
 | Ballsy! World Cup 2020 | 143800 | [143800-ballsy-world-cup-2020.json](./143800-ballsy-world-cup-2020.json) |
-| BallSZN | 427341 | [427341-ballszn.json](./427341-ballszn.json) |
 | Balltopia | 375529 | [375529-balltopia.json](./375529-balltopia.json) |
 | Balltris | 119291 | [119291-balltris.json](./119291-balltris.json) |
 | Bally Fears: The Introduction Game | 317403 | [317403-bally-fears-the-introduction-game.json](./317403-bally-fears-the-introduction-game.json) |
@@ -13558,7 +13556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BMX Wild Run | 299506 | [299506-bmx-wild-run.json](./299506-bmx-wild-run.json) |
 | BMX XXX | 3826 | [3826-bmx-xxx.json](./3826-bmx-xxx.json) |
 | BMX: The Game | 138610 | [138610-bmx-the-game.json](./138610-bmx-the-game.json) |
-| BMZ Player | 427368 | [427368-bmz-player.json](./427368-bmz-player.json) |
 | BND Legenden: Operation Blackbox | 385985 | [385985-bnd-legenden-operation-blackbox.json](./385985-bnd-legenden-operation-blackbox.json) |
 | BND Legenden: Operation Blackout | 388772 | [388772-bnd-legenden-operation-blackout.json](./388772-bnd-legenden-operation-blackout.json) |
 | Bnuuy Deliverance | 339891 | [339891-bnuuy-deliverance.json](./339891-bnuuy-deliverance.json) |
@@ -15135,7 +15132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Booster Pack Heroes | 400386 | [400386-booster-pack-heroes.json](./400386-booster-pack-heroes.json) |
 | Booster Racers | 303105 | [303105-booster-racers.json](./303105-booster-racers.json) |
 | Booster Trooper | 14948 | [14948-booster-trooper.json](./14948-booster-trooper.json) |
-| BoosterWare | 427350 | [427350-boosterware.json](./427350-boosterware.json) |
 | BoostHead | 247709 | [247709-boosthead.json](./247709-boosthead.json) |
 | Boostrush | 363094 | [363094-boostrush.json](./363094-boostrush.json) |
 | Boosty Bot | 24473 | [24473-boosty-bot.json](./24473-boosty-bot.json) |
@@ -18006,7 +18002,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brightstone Mysteries: The Others | 234630 | [234630-brightstone-mysteries-the-others.json](./234630-brightstone-mysteries-the-others.json) |
 | Brigitte: Ernaehrungs Coach | 269678 | [269678-brigitte-ernaehrungs-coach.json](./269678-brigitte-ernaehrungs-coach.json) |
 | BrikGames | 400690 | [400690-brikgames.json](./400690-brikgames.json) |
-| Brikk | 427432 | [427432-brikk.json](./427432-brikk.json) |
 | Briko | 303125 | [303125-briko.json](./303125-briko.json) |
 | Briks | 99505 | [99505-briks.json](./99505-briks.json) |
 | Briks 2 | 89668 | [89668-briks-2.json](./89668-briks-2.json) |
