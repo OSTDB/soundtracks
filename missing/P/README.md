@@ -17796,7 +17796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Amaranth | 103925 | [103925-project-amaranth.json](./103925-project-amaranth.json) |
 | Project Americas | 261490 | [261490-project-americas.json](./261490-project-americas.json) |
 | Project Anderson & The Legacy of Cthulhu | 25437 | [25437-project-anderson-and-the-legacy-of-cthulhu.json](./25437-project-anderson-and-the-legacy-of-cthulhu.json) |
-| Project Android | 426386 | [426386-project-android.json](./426386-project-android.json) |
 | Project Angels | 203310 | [203310-project-angels.json](./203310-project-angels.json) |
 | Project Anomaly | 193952 | [193952-project-anomaly.json](./193952-project-anomaly.json) |
 | Project Anomaly: Urban Supernatural Investigator | 200700 | [200700-project-anomaly-urban-supernatural-investigator.json](./200700-project-anomaly-urban-supernatural-investigator.json) |
