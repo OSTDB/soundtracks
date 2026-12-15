@@ -2748,6 +2748,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknot! | 334395 | [334395-unknot.json](./334395-unknot.json) |
 | Unknown | 113776 | [113776-unknown.json](./113776-unknown.json) |
 | Unknown | 210888 | [210888-unknown.json](./210888-unknown.json) |
+| Unknown & Forgotten | 435550 | [435550-unknown-and-forgotten.json](./435550-unknown-and-forgotten.json) |
 | Unknown 9: Awakening - Deluxe Edition | 331832 | [331832-unknown-9-awakening-deluxe-edition.json](./331832-unknown-9-awakening-deluxe-edition.json) |
 | Unknown at This Address | 415922 | [415922-unknown-at-this-address.json](./415922-unknown-at-this-address.json) |
 | Unknown Battle | 33524 | [33524-unknown-battle.json](./33524-unknown-battle.json) |
