@@ -3310,6 +3310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Base of War | 252320 | [252320-base-of-war.json](./252320-base-of-war.json) |
 | Base One | 146309 | [146309-base-one.json](./146309-base-one.json) |
 | Base Raid | 31808 | [31808-base-raid.json](./31808-base-raid.json) |
+| Base Run | 434218 | [434218-base-run.json](./434218-base-run.json) |
 | Base Squad 49 | 33026 | [33026-base-squad-49.json](./33026-base-squad-49.json) |
 | Base Under Attack! | 233193 | [233193-base-under-attack.json](./233193-base-under-attack.json) |
 | Base Wars | 176617 | [176617-base-wars.json](./176617-base-wars.json) |
@@ -5264,6 +5265,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bazar Simulator Online | 377169 | [377169-bazar-simulator-online.json](./377169-bazar-simulator-online.json) |
 | Bazar Simulator: The Wan Story | 331338 | [331338-bazar-simulator-the-wan-story.json](./331338-bazar-simulator-the-wan-story.json) |
 | Bazaru de Gozaru no Game de Gozaru | 65278 | [65278-bazaru-de-gozaru-no-game-de-gozaru.json](./65278-bazaru-de-gozaru-no-game-de-gozaru.json) |
+| Bazekka | 434710 | [434710-bazekka.json](./434710-bazekka.json) |
 | Bazingle | 396751 | [396751-bazingle.json](./396751-bazingle.json) |
 | Bazoik | 178938 | [178938-bazoik.json](./178938-bazoik.json) |
 | Bazoo | 56293 | [56293-bazoo.json](./56293-bazoo.json) |
@@ -10187,6 +10189,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black College Football: The Xperience | 47439 | [47439-black-college-football-the-xperience.json](./47439-black-college-football-the-xperience.json) |
 | Black Command | 107221 | [107221-black-command.json](./107221-black-command.json) |
 | Black Constellation | 294014 | [294014-black-constellation.json](./294014-black-constellation.json) |
+| Black Craft | 434716 | [434716-black-craft.json](./434716-black-craft.json) |
 | Black Crypt | 8692 | [8692-black-crypt.json](./8692-black-crypt.json) |
 | Black Crystal | 76754 | [76754-black-crystal.json](./76754-black-crystal.json) |
 | Black Crystals | 127700 | [127700-black-crystals.json](./127700-black-crystals.json) |
@@ -14707,6 +14710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonk | 338433 | [338433-bonk.json](./338433-bonk.json) |
 | Bonk 'N Bash | 379122 | [379122-bonk-n-bash.json](./379122-bonk-n-bash.json) |
 | Bonk 3: Bonk's Big Adventure | 37615 | [37615-bonk-3-bonks-big-adventure.json](./37615-bonk-3-bonks-big-adventure.json) |
+| Bonk Bros | 434233 | [434233-bonk-bros.json](./434233-bonk-bros.json) |
 | Bonk It! | 338435 | [338435-bonk-it.json](./338435-bonk-it.json) |
 | Bonk Jam! | 309234 | [309234-bonk-jam.json](./309234-bonk-jam.json) |
 | Bonk Market | 420374 | [420374-bonk-market.json](./420374-bonk-market.json) |
@@ -15401,6 +15405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Born to Rock | 60765 | [60765-born-to-rock.json](./60765-born-to-rock.json) |
 | Born Tubi Wild | 76105 | [76105-born-tubi-wild.json](./76105-born-tubi-wild.json) |
 | Born Under the Rain | 124529 | [124529-born-under-the-rain.json](./124529-born-under-the-rain.json) |
+| Born64 | 433948 | [433948-born64.json](./433948-born64.json) |
 | Bornard | 141263 | [141263-bornard.json](./141263-bornard.json) |
 | Borneo: A Jungle Nightmare | 197906 | [197906-borneo-a-jungle-nightmare.json](./197906-borneo-a-jungle-nightmare.json) |
 | Börnies Journey | 164506 | [164506-bornies-journey.json](./164506-bornies-journey.json) |
@@ -16599,6 +16604,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brain Strainers | 40879 | [40879-brain-strainers.json](./40879-brain-strainers.json) |
 | Brain Switch | 230684 | [230684-brain-switch.json](./230684-brain-switch.json) |
 | Brain Switch Out | 219932 | [219932-brain-switch-out.json](./219932-brain-switch-out.json) |
+| Brain Synapse | 434230 | [434230-brain-synapse.json](./434230-brain-synapse.json) |
 | Brain Syndrome VR | 208224 | [208224-brain-syndrome-vr.json](./208224-brain-syndrome-vr.json) |
 | Brain Teaser Bundle | 231073 | [231073-brain-teaser-bundle.json](./231073-brain-teaser-bundle.json) |
 | Brain Teaser: Memory Limit | 117762 | [117762-brain-teaser-memory-limit.json](./117762-brain-teaser-memory-limit.json) |
@@ -20900,6 +20906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Butasan | 39131 | [39131-butasan.json](./39131-butasan.json) |
 | Butch: Hard Guy | 293250 | [293250-butch-hard-guy.json](./293250-butch-hard-guy.json) |
 | Butchanaifu | 248946 | [248946-butchanaifu.json](./248946-butchanaifu.json) |
+| Butcher Hero: Hook'n'Chew RPG | 434708 | [434708-butcher-hero-hooknchew-rpg.json](./434708-butcher-hero-hooknchew-rpg.json) |
 | Butcher Hill | 11982 | [11982-butcher-hill.json](./11982-butcher-hill.json) |
 | Butcher Life Simulator | 391582 | [391582-butcher-life-simulator.json](./391582-butcher-life-simulator.json) |
 | Butcher of the North | 379043 | [379043-butcher-of-the-north.json](./379043-butcher-of-the-north.json) |
