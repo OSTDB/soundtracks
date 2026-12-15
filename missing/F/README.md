@@ -437,7 +437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faceminer | 257986 | [257986-faceminer.json](./257986-faceminer.json) |
 | Faceoff Hockey 2016 | 58890 | [58890-faceoff-hockey-2016.json](./58890-faceoff-hockey-2016.json) |
 | FaceRig | 11305 | [11305-facerig.json](./11305-facerig.json) |
-| FaceRobots | 427168 | [427168-facerobots.json](./427168-facerobots.json) |
 | Faces and Places | 133494 | [133494-faces-and-places.json](./133494-faces-and-places.json) |
 | Faces of Illusion: The Twin Phantoms | 30440 | [30440-faces-of-illusion-the-twin-phantoms.json](./30440-faces-of-illusion-the-twin-phantoms.json) |
 | Faces of the Forest | 323596 | [323596-faces-of-the-forest.json](./323596-faces-of-the-forest.json) |
@@ -2728,7 +2727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farkle King | 243745 | [243745-farkle-king.json](./243745-farkle-king.json) |
 | Farkle mania | 232290 | [232290-farkle-mania.json](./232290-farkle-mania.json) |
 | Farkle with Friends | 338774 | [338774-farkle-with-friends.json](./338774-farkle-with-friends.json) |
-| Farkle: Tavern Dice | 427133 | [427133-farkle-tavern-dice.json](./427133-farkle-tavern-dice.json) |
 | Farland Odyssey | 70142 | [70142-farland-odyssey.json](./70142-farland-odyssey.json) |
 | Farland Odyssey II: Kun ni Okuru Serenade | 61965 | [61965-farland-odyssey-ii-kun-ni-okuru-serenade.json](./61965-farland-odyssey-ii-kun-ni-okuru-serenade.json) |
 | Farland Saga | 80838 | [80838-farland-saga.json](./80838-farland-saga.json) |
@@ -3123,7 +3121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farming Simulator 23 Mobile | 250936 | [250936-farming-simulator-23-mobile.json](./250936-farming-simulator-23-mobile.json) |
 | Farming Simulator 23: Nintendo Switch Edition | 239447 | [239447-farming-simulator-23-nintendo-switch-edition.json](./239447-farming-simulator-23-nintendo-switch-edition.json) |
 | Farming Simulator 25 | 306822 | [306822-farming-simulator-25.json](./306822-farming-simulator-25.json) |
-| Farming Simulator 25: Beans & Alpacas Edition | 427126 | [427126-farming-simulator-25-beans-and-alpacas-edition.json](./427126-farming-simulator-25-beans-and-alpacas-edition.json) |
 | Farming Simulator 25: Highlands Fishing Edition | 352917 | [352917-farming-simulator-25-highlands-fishing-edition.json](./352917-farming-simulator-25-highlands-fishing-edition.json) |
 | Farming Simulator 25: Highlands Fishing Expansion | 352887 | [352887-farming-simulator-25-highlands-fishing-expansion.json](./352887-farming-simulator-25-highlands-fishing-expansion.json) |
 | Farming Simulator 25: JCB - WFT | 378100 | [378100-farming-simulator-25-jcb-wft.json](./378100-farming-simulator-25-jcb-wft.json) |
@@ -4781,7 +4778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fianna | 410425 | [410425-fianna.json](./410425-fianna.json) |
 | Fiasco Restoration and Repair | 193096 | [193096-fiasco-restoration-and-repair.json](./193096-fiasco-restoration-and-repair.json) |
 | Fibbage | 7782 | [7782-fibbage.json](./7782-fibbage.json) |
-| Fibbage 4 | 427055 | [427055-fibbage-4.json](./427055-fibbage-4.json) |
 | Fibbage XL | 33374 | [33374-fibbage-xl.json](./33374-fibbage-xl.json) |
 | Fibber Kit | 122833 | [122833-fibber-kit.json](./122833-fibber-kit.json) |
 | Fibble | 228714 | [228714-fibble.json](./228714-fibble.json) |
@@ -6020,7 +6016,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Horizon | 42693 | [42693-final-horizon.json](./42693-final-horizon.json) |
 | Final Hour | 27772 | [27772-final-hour.json](./27772-final-hour.json) |
 | Final Hour | 340075 | [340075-final-hour.json](./340075-final-hour.json) |
-| Final Hours: 1983 | 427215 | [427215-final-hours-1983.json](./427215-final-hours-1983.json) |
 | Final Inferno | 179068 | [179068-final-inferno.json](./179068-final-inferno.json) |
 | Final Islands | 113476 | [113476-final-islands.json](./113476-final-islands.json) |
 | Final Judgment - Damnation Day | 110302 | [110302-final-judgment-damnation-day.json](./110302-final-judgment-damnation-day.json) |
@@ -6487,7 +6482,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finesse | 250686 | [250686-finesse.json](./250686-finesse.json) |
 | Finest Fable | 379832 | [379832-finest-fable.json](./379832-finest-fable.json) |
 | Finest Hour | 40331 | [40331-finest-hour.json](./40331-finest-hour.json) |
-| Finest Hour Remastered | 427062 | [427062-finest-hour-remastered.json](./427062-finest-hour-remastered.json) |
 | Fingeance | 58408 | [58408-fingeance.json](./58408-fingeance.json) |
 | Finger Balance | 175215 | [175215-finger-balance.json](./175215-finger-balance.json) |
 | Finger Ballz | 96584 | [96584-finger-ballz.json](./96584-finger-ballz.json) |
@@ -6559,7 +6553,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finis | 213013 | [213013-finis.json](./213013-finis.json) |
 | Finis Actus | 389730 | [389730-finis-actus.json](./389730-finis-actus.json) |
 | Finish Report | 255306 | [255306-finish-report.json](./255306-finish-report.json) |
-| Finish Your Meatballs! | 427236 | [427236-finish-your-meatballs.json](./427236-finish-your-meatballs.json) |
 | Finished! | 249765 | [249765-finished.json](./249765-finished.json) |
 | Finishline | 320096 | [320096-finishline.json](./320096-finishline.json) |
 | Finistry | 425294 | [425294-finistry.json](./425294-finistry.json) |
@@ -8001,7 +7994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Candy's 3 | 45981 | [45981-five-nights-at-candys-3.json](./45981-five-nights-at-candys-3.json) |
 | Five Nights at Candy's 3 DX | 266218 | [266218-five-nights-at-candys-3-dx.json](./266218-five-nights-at-candys-3-dx.json) |
 | Five Nights at Candy's 4 | 208702 | [208702-five-nights-at-candys-4.json](./208702-five-nights-at-candys-4.json) |
-| Five Nights at Candy's 4 Fan-Concept | 427197 | [427197-five-nights-at-candys-4-fan-concept.json](./427197-five-nights-at-candys-4-fan-concept.json) |
 | Five Nights at Candy's DX | 266212 | [266212-five-nights-at-candys-dx.json](./266212-five-nights-at-candys-dx.json) |
 | Five Nights at Chuck E. Cheese's: Rebooted | 238433 | [238433-five-nights-at-chuck-e-cheeses-rebooted.json](./238433-five-nights-at-chuck-e-cheeses-rebooted.json) |
 | Five Nights at Cobson's | 280558 | [280558-five-nights-at-cobsons.json](./280558-five-nights-at-cobsons.json) |
@@ -8070,7 +8062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Freddy's: Backlogged | 329023 | [329023-five-nights-at-freddys-backlogged.json](./329023-five-nights-at-freddys-backlogged.json) |
 | Five Nights at Freddy's: Blood & Gears | 331177 | [331177-five-nights-at-freddys-blood-and-gears.json](./331177-five-nights-at-freddys-blood-and-gears.json) |
 | Five Nights at Freddy's: Core Collection | 140169 | [140169-five-nights-at-freddys-core-collection.json](./140169-five-nights-at-freddys-core-collection.json) |
-| Five Nights at Freddy's: Deluxe Edition | 427061 | [427061-five-nights-at-freddys-deluxe-edition.json](./427061-five-nights-at-freddys-deluxe-edition.json) |
 | Five Nights at Freddy's: Fazbear's 1985 | 408405 | [408405-five-nights-at-freddys-fazbears-1985.json](./408405-five-nights-at-freddys-fazbears-1985.json) |
 | Five Nights at Freddy's: Final Hours 2 | 387873 | [387873-five-nights-at-freddys-final-hours-2.json](./387873-five-nights-at-freddys-final-hours-2.json) |
 | Five Nights At Freddy's: Guard Vs Guard | 176667 | [176667-five-nights-at-freddys-guard-vs-guard.json](./176667-five-nights-at-freddys-guard-vs-guard.json) |
@@ -8103,7 +8094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Freddy's: Sister Location | 265917 | [265917-five-nights-at-freddys-sister-location.json](./265917-five-nights-at-freddys-sister-location.json) |
 | Five Nights at Freddy's: Sister Location - Custom Night | 230683 | [230683-five-nights-at-freddys-sister-location-custom-night.json](./230683-five-nights-at-freddys-sister-location-custom-night.json) |
 | Five Nights at Freddy's: Sister Location VR | 191642 | [191642-five-nights-at-freddys-sister-location-vr.json](./191642-five-nights-at-freddys-sister-location-vr.json) |
-| Five Nights at Freddy's: Spiral | 427227 | [427227-five-nights-at-freddys-spiral.json](./427227-five-nights-at-freddys-spiral.json) |
 | Five Nights at Freddy's: The Flipside | 418414 | [418414-five-nights-at-freddys-the-flipside.json](./418414-five-nights-at-freddys-the-flipside.json) |
 | Five Nights at Freddys: 1993 | 277871 | [277871-five-nights-at-freddys-1993.json](./277871-five-nights-at-freddys-1993.json) |
 | Five Nights at Freddys: Final Hours | 340120 | [340120-five-nights-at-freddys-final-hours.json](./340120-five-nights-at-freddys-final-hours.json) |
@@ -9435,7 +9425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flopball | 425201 | [425201-flopball.json](./425201-flopball.json) |
 | Flopfish | 380645 | [380645-flopfish.json](./380645-flopfish.json) |
 | Floppa: The Dark Forest | 290133 | [290133-floppa-the-dark-forest.json](./290133-floppa-the-dark-forest.json) |
-| Floppaland | 427211 | [427211-floppaland.json](./427211-floppaland.json) |
 | Flopparena | 244631 | [244631-flopparena.json](./244631-flopparena.json) |
 | Floppy and the Sleepy Planet | 116385 | [116385-floppy-and-the-sleepy-planet.json](./116385-floppy-and-the-sleepy-planet.json) |
 | Floppy Bird | 144085 | [144085-floppy-bird.json](./144085-floppy-bird.json) |
@@ -12371,7 +12360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forza Motorsport 4 | 3068 | [3068-forza-motorsport-4.json](./3068-forza-motorsport-4.json) |
 | Forza Motorsport 4: Essentials Edition | 47395 | [47395-forza-motorsport-4-essentials-edition.json](./47395-forza-motorsport-4-essentials-edition.json) |
 | Forza Motorsport 4: Limited Collector's Edition | 41600 | [41600-forza-motorsport-4-limited-collectors-edition.json](./41600-forza-motorsport-4-limited-collectors-edition.json) |
-| Forza Motorsport 4: Native PC Port | 427079 | [427079-forza-motorsport-4-native-pc-port.json](./427079-forza-motorsport-4-native-pc-port.json) |
 | Forza Motorsport 5 | 2131 | [2131-forza-motorsport-5.json](./2131-forza-motorsport-5.json) |
 | Forza Motorsport 5: Game of the Year Edition | 136175 | [136175-forza-motorsport-5-game-of-the-year-edition.json](./136175-forza-motorsport-5-game-of-the-year-edition.json) |
 | Forza Motorsport 6 and Forza Horizon 2 Bundle | 311355 | [311355-forza-motorsport-6-and-forza-horizon-2-bundle.json](./311355-forza-motorsport-6-and-forza-horizon-2-bundle.json) |
@@ -12839,7 +12827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fracture Hell | 165088 | [165088-fracture-hell.json](./165088-fracture-hell.json) |
 | Fracture In Space | 217291 | [217291-fracture-in-space.json](./217291-fracture-in-space.json) |
 | Fracture Point | 335257 | [335257-fracture-point.json](./335257-fracture-point.json) |
-| Fracture Recomp | 427072 | [427072-fracture-recomp.json](./427072-fracture-recomp.json) |
 | Fracture: City of Destruction | 208444 | [208444-fracture-city-of-destruction.json](./208444-fracture-city-of-destruction.json) |
 | Fracture: The Dream | 229746 | [229746-fracture-the-dream.json](./229746-fracture-the-dream.json) |
 | Fractured | 174010 | [174010-fractured.json](./174010-fractured.json) |
@@ -12899,7 +12886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frag: Pro Shooter - The Free Friendly Frag Heroes Pack | 324386 | [324386-frag-pro-shooter-the-free-friendly-frag-heroes-pack.json](./324386-frag-pro-shooter-the-free-friendly-frag-heroes-pack.json) |
 | Frag: Pro Shooter - The Sniper & Specialist Heroes Pack | 324385 | [324385-frag-pro-shooter-the-sniper-and-specialist-heroes-pack.json](./324385-frag-pro-shooter-the-sniper-and-specialist-heroes-pack.json) |
 | Fraga | 397270 | [397270-fraga.json](./397270-fraga.json) |
-| FragField | 427279 | [427279-fragfield.json](./427279-fragfield.json) |
 | Fragger | 94183 | [94183-fragger.json](./94183-fragger.json) |
 | Fragger 2 | 91179 | [91179-fragger-2.json](./91179-fragger-2.json) |
 | Fragging Free | 327339 | [327339-fragging-free.json](./327339-fragging-free.json) |
