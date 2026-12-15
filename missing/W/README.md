@@ -59,6 +59,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wacko Willy | 394128 | [394128-wacko-willy.json](./394128-wacko-willy.json) |
 | Wacktory | 121609 | [121609-wacktory.json](./121609-wacktory.json) |
 | Wacky balls | 96803 | [96803-wacky-balls.json](./96803-wacky-balls.json) |
+| Wacky Ballz | 435594 | [435594-wacky-ballz.json](./435594-wacky-ballz.json) |
 | Wacky Bird Hunter | 205942 | [205942-wacky-bird-hunter.json](./205942-wacky-bird-hunter.json) |
 | Wacky Burgers | 291347 | [291347-wacky-burgers.json](./291347-wacky-burgers.json) |
 | Wacky Cars | 102542 | [102542-wacky-cars.json](./102542-wacky-cars.json) |
@@ -3755,6 +3756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Welcome to Doll Town | 315743 | [315743-welcome-to-doll-town.json](./315743-welcome-to-doll-town.json) |
 | Welcome to Dreamville | 159471 | [159471-welcome-to-dreamville.json](./159471-welcome-to-dreamville.json) |
 | Welcome to Dustown | 309796 | [309796-welcome-to-dustown.json](./309796-welcome-to-dustown.json) |
+| Welcome to Earth | 435543 | [435543-welcome-to-earth.json](./435543-welcome-to-earth.json) |
 | Welcome To Eden | 278918 | [278918-welcome-to-eden.json](./278918-welcome-to-eden.json) |
 | Welcome to Ela | 320040 | [320040-welcome-to-ela.json](./320040-welcome-to-ela.json) |
 | Welcome to Elite Cafe | 403033 | [403033-welcome-to-elite-cafe.json](./403033-welcome-to-elite-cafe.json) |
