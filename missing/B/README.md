@@ -1023,7 +1023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bad Ice Cream 2 | 142551 | [142551-bad-ice-cream-2.json](./142551-bad-ice-cream-2.json) |
 | Bad Ice Cream 3 | 142552 | [142552-bad-ice-cream-3.json](./142552-bad-ice-cream-3.json) |
 | Bad Ice Cream Resort | 426014 | [426014-bad-ice-cream-resort.json](./426014-bad-ice-cream-resort.json) |
-| Bad Ice Cream Triple Scoop | 427088 | [427088-bad-ice-cream-triple-scoop.json](./427088-bad-ice-cream-triple-scoop.json) |
 | Bad Impressions | 211424 | [211424-bad-impressions.json](./211424-bad-impressions.json) |
 | Bad Janitor | 346250 | [346250-bad-janitor.json](./346250-bad-janitor.json) |
 | Bad Karma | 337007 | [337007-bad-karma.json](./337007-bad-karma.json) |
@@ -4093,7 +4092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Blues | 145616 | [145616-battle-blues.json](./145616-battle-blues.json) |
 | Battle Bolts | 103590 | [103590-battle-bolts.json](./103590-battle-bolts.json) |
 | Battle Boom | 89526 | [89526-battle-boom.json](./89526-battle-boom.json) |
-| Battle Bot Tactics | 427076 | [427076-battle-bot-tactics.json](./427076-battle-bot-tactics.json) |
 | Battle Bouncers | 134572 | [134572-battle-bouncers.json](./134572-battle-bouncers.json) |
 | Battle Bound | 11944 | [11944-battle-bound.json](./11944-battle-bound.json) |
 | Battle Bows | 253192 | [253192-battle-bows.json](./253192-battle-bows.json) |
@@ -7295,7 +7293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ben 10: Krakken Attack | 333848 | [333848-ben-10-krakken-attack.json](./333848-ben-10-krakken-attack.json) |
 | Ben 10: Omni-Charge | 363892 | [363892-ben-10-omni-charge.json](./363892-ben-10-omni-charge.json) |
 | Ben 10: Omnitrix Power | 405293 | [405293-ben-10-omnitrix-power.json](./405293-ben-10-omnitrix-power.json) |
-| Ben 10: Omnitrix Unleashed | 427271 | [427271-ben-10-omnitrix-unleashed.json](./427271-ben-10-omnitrix-unleashed.json) |
 | Ben 10: Omniverse | 2800 | [2800-ben-10-omniverse.json](./2800-ben-10-omniverse.json) |
 | Ben 10: Omniverse | 287015 | [287015-ben-10-omniverse.json](./287015-ben-10-omniverse.json) |
 | Ben 10: Omniverse | 287016 | [287016-ben-10-omniverse.json](./287016-ben-10-omniverse.json) |
@@ -8133,7 +8130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond the Pitch | 349512 | [349512-beyond-the-pitch.json](./349512-beyond-the-pitch.json) |
 | Beyond the Plastic Wall | 249901 | [249901-beyond-the-plastic-wall.json](./249901-beyond-the-plastic-wall.json) |
 | Beyond the Portal: Island's Salvation | 296605 | [296605-beyond-the-portal-islands-salvation.json](./296605-beyond-the-portal-islands-salvation.json) |
-| Beyond the Quota | 427183 | [427183-beyond-the-quota.json](./427183-beyond-the-quota.json) |
 | Beyond the Red Line | 69185 | [69185-beyond-the-red-line.json](./69185-beyond-the-red-line.json) |
 | Beyond the Room | 315371 | [315371-beyond-the-room.json](./315371-beyond-the-room.json) |
 | Beyond the Rust | 362895 | [362895-beyond-the-rust.json](./362895-beyond-the-rust.json) |
@@ -10662,7 +10658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackout: Zero Point | 259195 | [259195-blackout-zero-point.json](./259195-blackout-zero-point.json) |
 | Blackout!! | 197087 | [197087-blackout.json](./197087-blackout.json) |
 | Blackpink: The Game | 250430 | [250430-blackpink-the-game.json](./250430-blackpink-the-game.json) |
-| Blackpool | 427042 | [427042-blackpool.json](./427042-blackpool.json) |
 | Blackrock | 359097 | [359097-blackrock.json](./359097-blackrock.json) |
 | Blackroom | 18915 | [18915-blackroom.json](./18915-blackroom.json) |
 | Blackroot: Medieval Survival | 348571 | [348571-blackroot-medieval-survival.json](./348571-blackroot-medieval-survival.json) |
@@ -11412,7 +11407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bleed Complete Bundle | 118854 | [118854-bleed-complete-bundle.json](./118854-bleed-complete-bundle.json) |
 | Bleed of Fear | 211469 | [211469-bleed-of-fear.json](./211469-bleed-of-fear.json) |
 | Bleed Runner | 276237 | [276237-bleed-runner.json](./276237-bleed-runner.json) |
-| Bleed-Off | 427202 | [427202-bleed-off.json](./427202-bleed-off.json) |
 | Bleed: Arcade Arena Shooter | 256033 | [256033-bleed-arcade-arena-shooter.json](./256033-bleed-arcade-arena-shooter.json) |
 | Bleed: Deluxe Edition | 118954 | [118954-bleed-deluxe-edition.json](./118954-bleed-deluxe-edition.json) |
 | Bleeding | 394632 | [394632-bleeding.json](./394632-bleeding.json) |
@@ -13133,7 +13127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blox 3D City Creator | 186424 | [186424-blox-3d-city-creator.json](./186424-blox-3d-city-creator.json) |
 | Blox 3D World | 196053 | [196053-blox-3d-world.json](./196053-blox-3d-world.json) |
 | Blox 3D World Creator | 102466 | [102466-blox-3d-world-creator.json](./102466-blox-3d-world-creator.json) |
-| Blox Shop Simulator | 427063 | [427063-blox-shop-simulator.json](./427063-blox-shop-simulator.json) |
 | BloxAR | 357299 | [357299-bloxar.json](./357299-bloxar.json) |
 | Bloxcalibur | 322043 | [322043-bloxcalibur.json](./322043-bloxcalibur.json) |
 | Bloxd.io | 280970 | [280970-bloxd-io.json](./280970-bloxd-io.json) |
@@ -15079,7 +15072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoomScroll | 400236 | [400236-boomscroll.json](./400236-boomscroll.json) |
 | Boomshine Plus | 216386 | [216386-boomshine-plus.json](./216386-boomshine-plus.json) |
 | Boomshine2x | 194301 | [194301-boomshine2x.json](./194301-boomshine2x.json) |
-| Boomsweeper | 427139 | [427139-boomsweeper.json](./427139-boomsweeper.json) |
 | BoomSweeper VR | 232970 | [232970-boomsweeper-vr.json](./232970-boomsweeper-vr.json) |
 | BoomTown | 134797 | [134797-boomtown.json](./134797-boomtown.json) |
 | Boomtown Takedown | 52483 | [52483-boomtown-takedown.json](./52483-boomtown-takedown.json) |
