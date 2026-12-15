@@ -2221,6 +2221,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Laysara: Summit Kingdom | 186083 | [186083-laysara-summit-kingdom.json](./186083-laysara-summit-kingdom.json) |
 | Layton 7 | 80738 | [80738-layton-7.json](./80738-layton-7.json) |
 | Layton Brothers: Mystery Room | 20912 | [20912-layton-brothers-mystery-room.json](./20912-layton-brothers-mystery-room.json) |
+| Layton Kyouju to Tsukiyomi no Kaguya-hime | 432409 | [432409-layton-kyouju-to-tsukiyomi-no-kaguya-hime.json](./432409-layton-kyouju-to-tsukiyomi-no-kaguya-hime.json) |
 | Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy - Deluxe Edition | 120329 | [120329-laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy-deluxe-edition.json](./120329-laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy-deluxe-edition.json) |
 | Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy - Deluxe Edition Plus | 306201 | [306201-laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy-deluxe-edition-plus.json](./306201-laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy-deluxe-edition-plus.json) |
 | Layup Legends | 321885 | [321885-layup-legends.json](./321885-layup-legends.json) |
@@ -4525,7 +4526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letalis | 290197 | [290197-letalis.json](./290197-letalis.json) |
 | LetDeco | 351667 | [351667-letdeco.json](./351667-letdeco.json) |
 | Lethal | 355235 | [355235-lethal.json](./355235-lethal.json) |
-| Lethal Ape | 426059 | [426059-lethal-ape.json](./426059-lethal-ape.json) |
 | Lethal Application | 256555 | [256555-lethal-application.json](./256555-lethal-application.json) |
 | Lethal Beach | 267109 | [267109-lethal-beach.json](./267109-lethal-beach.json) |
 | Lethal Brutal Racing | 31873 | [31873-lethal-brutal-racing.json](./31873-lethal-brutal-racing.json) |
