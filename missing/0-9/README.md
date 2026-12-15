@@ -297,10 +297,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 007 Legends: Eve | 28725 | [28725-007-legends-eve.json](./28725-007-legends-eve.json) |
 | 007 Legends: Patrice | 28726 | [28726-007-legends-patrice.json](./28726-007-legends-patrice.json) |
 | 007 Legends: Skyfall | 110398 | [110398-007-legends-skyfall.json](./110398-007-legends-skyfall.json) |
-| 007: Everything or Nothing - XBE Recomp | 426038 | [426038-007-everything-or-nothing-xbe-recomp.json](./426038-007-everything-or-nothing-xbe-recomp.json) |
 | 007: From Russia with Love - XBE Recomp | 425581 | [425581-007-from-russia-with-love-xbe-recomp.json](./425581-007-from-russia-with-love-xbe-recomp.json) |
 | 007: Licence to Spell Doom | 312971 | [312971-007-licence-to-spell-doom.json](./312971-007-licence-to-spell-doom.json) |
-| 007: NightFire - XBE Recomp | 426829 | [426829-007-nightfire-xbe-recomp.json](./426829-007-nightfire-xbe-recomp.json) |
 | 007: Quantum of Solace | 156069 | [156069-007-quantum-of-solace.json](./156069-007-quantum-of-solace.json) |
 | 007: Quantum of Solace | 156079 | [156079-007-quantum-of-solace.json](./156079-007-quantum-of-solace.json) |
 | 007: Quantum of Solace | 415651 | [415651-007-quantum-of-solace.json](./415651-007-quantum-of-solace.json) |
@@ -365,7 +363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 Line Space Trader | 83129 | [83129-1-line-space-trader.json](./83129-1-line-space-trader.json) |
 | 1 Line: One Stroke Connect Puzzle | 102848 | [102848-1-line-one-stroke-connect-puzzle.json](./102848-1-line-one-stroke-connect-puzzle.json) |
 | 1 Meter | 327613 | [327613-1-meter.json](./327613-1-meter.json) |
-| 1 Million Books | 425967 | [425967-1-million-books.json](./425967-1-million-books.json) |
 | 1 Million Zombies | 257749 | [257749-1-million-zombies.json](./257749-1-million-zombies.json) |
 | 1 Minute Math | 108453 | [108453-1-minute-math.json](./108453-1-minute-math.json) |
 | 1 Minute RPG | 63151 | [63151-1-minute-rpg.json](./63151-1-minute-rpg.json) |
@@ -805,7 +802,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Pumpkins | 175852 | [175852-100-pumpkins.json](./175852-100-pumpkins.json) |
 | 100 Pumpkins 2 | 272777 | [272777-100-pumpkins-2.json](./272777-100-pumpkins-2.json) |
 | 100 Radioactive Cats | 379455 | [379455-100-radioactive-cats.json](./379455-100-radioactive-cats.json) |
-| 100 Raft Cats | 426210 | [426210-100-raft-cats.json](./426210-100-raft-cats.json) |
 | 100 Ramen Cats | 376179 | [376179-100-ramen-cats.json](./376179-100-ramen-cats.json) |
 | 100 Robo Cats | 284583 | [284583-100-robo-cats.json](./284583-100-robo-cats.json) |
 | 100 Robo Cats: Extra Content | 288730 | [288730-100-robo-cats-extra-content.json](./288730-100-robo-cats-extra-content.json) |
@@ -1058,7 +1054,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Budapest | 408529 | [408529-101-cats-in-budapest.json](./408529-101-cats-in-budapest.json) |
 | 101 Cats in Cancun | 337516 | [337516-101-cats-in-cancun.json](./337516-101-cats-in-cancun.json) |
 | 101 Cats in Chennai | 365159 | [365159-101-cats-in-chennai.json](./365159-101-cats-in-chennai.json) |
-| 101 Cats in Czech Republic | 426306 | [426306-101-cats-in-czech-republic.json](./426306-101-cats-in-czech-republic.json) |
 | 101 Cats in Denmark | 384119 | [384119-101-cats-in-denmark.json](./384119-101-cats-in-denmark.json) |
 | 101 Cats in Dubai | 287057 | [287057-101-cats-in-dubai.json](./287057-101-cats-in-dubai.json) |
 | 101 Cats in Dublin | 397637 | [397637-101-cats-in-dublin.json](./397637-101-cats-in-dublin.json) |
@@ -1184,7 +1179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1080 Snowboarding 2 | 176039 | [176039-1080-snowboarding-2.json](./176039-1080-snowboarding-2.json) |
 | 1080° Avalanche | 3774 | [3774-1080-avalanche.json](./3774-1080-avalanche.json) |
 | 1080° Snowboarding | 3328 | [3328-1080-snowboarding.json](./3328-1080-snowboarding.json) |
-| 1080° Snowboarding: Recompiled | 426404 | [426404-1080-snowboarding-recompiled.json](./426404-1080-snowboarding-recompiled.json) |
 | 1080p | 288397 | [288397-1080p.json](./288397-1080p.json) |
 | 109 Remastered | 173962 | [173962-109-remastered.json](./173962-109-remastered.json) |
 | 10Battle | 230219 | [230219-10battle.json](./230219-10battle.json) |
@@ -1376,7 +1370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 13 Letters | 98416 | [98416-13-letters.json](./98416-13-letters.json) |
 | 13 Masca | 405725 | [405725-13-masca.json](./405725-13-masca.json) |
 | 13 Minutes of Light | 98413 | [98413-13-minutes-of-light.json](./98413-13-minutes-of-light.json) |
-| 13 Nights in the Mortuary | 426079 | [426079-13-nights-in-the-mortuary.json](./426079-13-nights-in-the-mortuary.json) |
 | 13 Page | 201304 | [201304-13-page.json](./201304-13-page.json) |
 | 13 Playing Cards of Demon | 264166 | [264166-13-playing-cards-of-demon.json](./264166-13-playing-cards-of-demon.json) |
 | 13 Puzzle Rooms | 134374 | [134374-13-puzzle-rooms.json](./134374-13-puzzle-rooms.json) |
@@ -4227,7 +4220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Đồng CỎ Lau: The Reed Field | 366138 | [366138-ong-co-lau-the-reed-field.json](./366138-ong-co-lau-the-reed-field.json) |
 | Éalú | 342964 | [342964-ealu.json](./342964-ealu.json) |
 | Écho: Institut Vauclair | 420531 | [420531-echo-institut-vauclair.json](./420531-echo-institut-vauclair.json) |
-| Éclaircies | 426219 | [426219-eclaircies.json](./426219-eclaircies.json) |
 | Éclipse The Cat | 265896 | [265896-eclipse-the-cat.json](./265896-eclipse-the-cat.json) |
 | Édgimon | 287729 | [287729-edgimon.json](./287729-edgimon.json) |
 | Élan | 203825 | [203825-elan.json](./203825-elan.json) |
