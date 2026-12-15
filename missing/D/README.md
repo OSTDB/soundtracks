@@ -4329,6 +4329,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead or Alive 5: Last Round - Core Fighters Character: Honoka | 275144 | [275144-dead-or-alive-5-last-round-core-fighters-character-honoka.json](./275144-dead-or-alive-5-last-round-core-fighters-character-honoka.json) |
 | Dead or Alive 6 | 103269 | [103269-dead-or-alive-6.json](./103269-dead-or-alive-6.json) |
 | Dead or Alive 6 Last Round | 389425 | [389425-dead-or-alive-6-last-round.json](./389425-dead-or-alive-6-last-round.json) |
+| Dead or Alive 6 Last Round: "Nova" Sci-Fi Body Suit - Rachel | 435344 | [435344-dead-or-alive-6-last-round-nova-sci-fi-body-suit-rachel.json](./435344-dead-or-alive-6-last-round-nova-sci-fi-body-suit-rachel.json) |
+| Dead or Alive 6 Last Round: Pirates of the 7 Seas Costume Vol.1 - Mila | 435353 | [435353-dead-or-alive-6-last-round-pirates-of-the-7-seas-costume-vol-1-mila.json](./435353-dead-or-alive-6-last-round-pirates-of-the-7-seas-costume-vol-1-mila.json) |
 | Dead or Alive 6: Bayman | 155441 | [155441-dead-or-alive-6-bayman.json](./155441-dead-or-alive-6-bayman.json) |
 | Dead or Alive 6: Christie | 155437 | [155437-dead-or-alive-6-christie.json](./155437-dead-or-alive-6-christie.json) |
 | Dead or Alive 6: Collector's Limited Edition | 166261 | [166261-dead-or-alive-6-collectors-limited-edition.json](./166261-dead-or-alive-6-collectors-limited-edition.json) |
@@ -8408,6 +8410,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Clicker | 350513 | [350513-desktop-clicker.json](./350513-desktop-clicker.json) |
 | Desktop Colony | 372508 | [372508-desktop-colony.json](./372508-desktop-colony.json) |
 | Desktop Cube-Man | 368673 | [368673-desktop-cube-man.json](./368673-desktop-cube-man.json) |
+| Desktop Darling | 435367 | [435367-desktop-darling.json](./435367-desktop-darling.json) |
 | Desktop Defender | 371976 | [371976-desktop-defender.json](./371976-desktop-defender.json) |
 | Desktop Destroy 2 | 340128 | [340128-desktop-destroy-2.json](./340128-desktop-destroy-2.json) |
 | Desktop Detective | 411745 | [411745-desktop-detective.json](./411745-desktop-detective.json) |
@@ -8438,6 +8441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Girlfriend Neo | 384815 | [384815-desktop-girlfriend-neo.json](./384815-desktop-girlfriend-neo.json) |
 | Desktop Golf | 336430 | [336430-desktop-golf.json](./336430-desktop-golf.json) |
 | Desktop Golf | 376367 | [376367-desktop-golf.json](./376367-desktop-golf.json) |
+| Desktop Goofy Guys | 435330 | [435330-desktop-goofy-guys.json](./435330-desktop-goofy-guys.json) |
 | Desktop Goose | 135622 | [135622-desktop-goose.json](./135622-desktop-goose.json) |
 | Desktop Hacker | 203953 | [203953-desktop-hacker.json](./203953-desktop-hacker.json) |
 | Desktop Hacker: Echoes of Pandora | 288061 | [288061-desktop-hacker-echoes-of-pandora.json](./288061-desktop-hacker-echoes-of-pandora.json) |
@@ -15033,6 +15037,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doodle Truck 2 | 249663 | [249663-doodle-truck-2.json](./249663-doodle-truck-2.json) |
 | Doodle UFO | 246972 | [246972-doodle-ufo.json](./246972-doodle-ufo.json) |
 | Doodle Wars Heroes | 174181 | [174181-doodle-wars-heroes.json](./174181-doodle-wars-heroes.json) |
+| Doodle Wars: Ink and Paper | 435345 | [435345-doodle-wars-ink-and-paper.json](./435345-doodle-wars-ink-and-paper.json) |
 | Doodle What?! | 32153 | [32153-doodle-what.json](./32153-doodle-what.json) |
 | Doodle Wipeout | 390195 | [390195-doodle-wipeout.json](./390195-doodle-wipeout.json) |
 | Doodle World | 142429 | [142429-doodle-world.json](./142429-doodle-world.json) |
