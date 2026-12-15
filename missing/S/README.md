@@ -30941,7 +30941,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sticky Keys | 178986 | [178986-sticky-keys.json](./178986-sticky-keys.json) |
 | Sticky Limey | 393225 | [393225-sticky-limey.json](./393225-sticky-limey.json) |
 | Sticky Linky | 53673 | [53673-sticky-linky.json](./53673-sticky-linky.json) |
-| Sticky Mechanic | 427306 | [427306-sticky-mechanic.json](./427306-sticky-mechanic.json) |
 | Sticky Monsters | 147082 | [147082-sticky-monsters.json](./147082-sticky-monsters.json) |
 | Sticky Ninja Academy | 286647 | [286647-sticky-ninja-academy.json](./286647-sticky-ninja-academy.json) |
 | Sticky Pigeons | 177023 | [177023-sticky-pigeons.json](./177023-sticky-pigeons.json) |
