@@ -2114,6 +2114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Match | 134890 | [134890-garden-match.json](./134890-garden-match.json) |
 | Garden Maze | 246539 | [246539-garden-maze.json](./246539-garden-maze.json) |
 | Garden of Aiden | 295843 | [295843-garden-of-aiden.json](./295843-garden-of-aiden.json) |
+| Garden of Ants | 435553 | [435553-garden-of-ants.json](./435553-garden-of-ants.json) |
 | Garden of Being | 399319 | [399319-garden-of-being.json](./399319-garden-of-being.json) |
 | Garden of Butterflies | 353283 | [353283-garden-of-butterflies.json](./353283-garden-of-butterflies.json) |
 | Garden of Coloured Lights | 107235 | [107235-garden-of-coloured-lights.json](./107235-garden-of-coloured-lights.json) |
@@ -5595,6 +5596,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glider Sim | 160085 | [160085-glider-sim.json](./160085-glider-sim.json) |
 | Glider Sim Lite: Soaring Simulator | 423492 | [423492-glider-sim-lite-soaring-simulator.json](./423492-glider-sim-lite-soaring-simulator.json) |
 | Glider Simulator | 326413 | [326413-glider-simulator.json](./326413-glider-simulator.json) |
+| Glider XC | 435546 | [435546-glider-xc.json](./435546-glider-xc.json) |
 | Glider: Collect'n Kill | 94537 | [94537-glider-collectn-kill.json](./94537-glider-collectn-kill.json) |
 | Glider: Soar the Skies | 175057 | [175057-glider-soar-the-skies.json](./175057-glider-soar-the-skies.json) |
 | Gliderman | 202752 | [202752-gliderman.json](./202752-gliderman.json) |
@@ -7328,6 +7330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Mining Simulator | 39755 | [39755-gold-mining-simulator.json](./39755-gold-mining-simulator.json) |
 | Gold Mining Simulator + Mini Machines DLC | 332017 | [332017-gold-mining-simulator-mini-machines-dlc.json](./332017-gold-mining-simulator-mini-machines-dlc.json) |
 | Gold Mining Simulator 2 | 345408 | [345408-gold-mining-simulator-2.json](./345408-gold-mining-simulator-2.json) |
+| Gold Mining Simulator: Definitive Edition | 435595 | [435595-gold-mining-simulator-definitive-edition.json](./435595-gold-mining-simulator-definitive-edition.json) |
 | Gold Mining Simulator: Mini Mining Machines | 297113 | [297113-gold-mining-simulator-mini-mining-machines.json](./297113-gold-mining-simulator-mini-mining-machines.json) |
 | Gold Monkey | 63280 | [63280-gold-monkey.json](./63280-gold-monkey.json) |
 | Gold of Lotusland | 215583 | [215583-gold-of-lotusland.json](./215583-gold-of-lotusland.json) |
@@ -8549,6 +8552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gothmog's Lair | 25815 | [25815-gothmogs-lair.json](./25815-gothmogs-lair.json) |
 | Gothos | 71636 | [71636-gothos.json](./71636-gothos.json) |
 | Gothwane Towers | 323376 | [323376-gothwane-towers.json](./323376-gothwane-towers.json) |
+| GotKrillion | 435579 | [435579-gotkrillion.json](./435579-gotkrillion.json) |
 | GOTL: Online RPG | 109246 | [109246-gotl-online-rpg.json](./109246-gotl-online-rpg.json) |
 | Goto | 108665 | [108665-goto.json](./108665-goto.json) |
 | GOTO Bridge 18 | 99502 | [99502-goto-bridge-18.json](./99502-goto-bridge-18.json) |
