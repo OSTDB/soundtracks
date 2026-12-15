@@ -2924,7 +2924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RC Service Simulator | 127521 | [127521-rc-service-simulator.json](./127521-rc-service-simulator.json) |
 | RC SIM 2022 | 369554 | [369554-rc-sim-2022.json](./369554-rc-sim-2022.json) |
 | RC Spy Drone 2018 | 102548 | [102548-rc-spy-drone-2018.json](./102548-rc-spy-drone-2018.json) |
-| RC Tandems | 427142 | [427142-rc-tandems.json](./427142-rc-tandems.json) |
 | RC Toy Machines | 100173 | [100173-rc-toy-machines.json](./100173-rc-toy-machines.json) |
 | RC Toybox | 107342 | [107342-rc-toybox.json](./107342-rc-toybox.json) |
 | RC-AirSim | 68521 | [68521-rc-airsim.json](./68521-rc-airsim.json) |
@@ -3789,7 +3788,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaper's Ledger | 393530 | [393530-reapers-ledger.json](./393530-reapers-ledger.json) |
 | Reaper's Odyssey | 319809 | [319809-reapers-odyssey.json](./319809-reapers-odyssey.json) |
 | Reaper's Rite | 297561 | [297561-reapers-rite.json](./297561-reapers-rite.json) |
-| Reapercussions | 427275 | [427275-reapercussions.json](./427275-reapercussions.json) |
 | Reapers | 267448 | [267448-reapers.json](./267448-reapers.json) |
 | Reapers Inc. | 258573 | [258573-reapers-inc.json](./258573-reapers-inc.json) |
 | Reapers Reception | 406923 | [406923-reapers-reception.json](./406923-reapers-reception.json) |
@@ -4600,7 +4598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Sails | 134814 | [134814-red-sails.json](./134814-red-sails.json) |
 | Red Sails | 67441 | [67441-red-sails.json](./67441-red-sails.json) |
 | Red Sauce: The Leftovers | 420775 | [420775-red-sauce-the-leftovers.json](./420775-red-sauce-the-leftovers.json) |
-| Red Scare: Midnight Run | 427281 | [427281-red-scare-midnight-run.json](./427281-red-scare-midnight-run.json) |
 | Red Scorpion | 47144 | [47144-red-scorpion.json](./47144-red-scorpion.json) |
 | Red Sea | 223032 | [223032-red-sea.json](./223032-red-sea.json) |
 | Red Sea Crossing | 40773 | [40773-red-sea-crossing.json](./40773-red-sea-crossing.json) |
@@ -4778,17 +4775,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redemption Cemetery: Clock of Fate - Collector's Edition | 83553 | [83553-redemption-cemetery-clock-of-fate-collectors-edition.json](./83553-redemption-cemetery-clock-of-fate-collectors-edition.json) |
 | Redemption Cemetery: Curse of the Raven | 63089 | [63089-redemption-cemetery-curse-of-the-raven.json](./63089-redemption-cemetery-curse-of-the-raven.json) |
 | Redemption Cemetery: Curse of the Raven - Collector's Edition | 426252 | [426252-redemption-cemetery-curse-of-the-raven-collectors-edition.json](./426252-redemption-cemetery-curse-of-the-raven-collectors-edition.json) |
-| Redemption Cemetery: Day of the Almost Dead | 427037 | [427037-redemption-cemetery-day-of-the-almost-dead.json](./427037-redemption-cemetery-day-of-the-almost-dead.json) |
-| Redemption Cemetery: Day of the Almost Dead - Collector's Edition | 427038 | [427038-redemption-cemetery-day-of-the-almost-dead-collectors-edition.json](./427038-redemption-cemetery-day-of-the-almost-dead-collectors-edition.json) |
 | Redemption Cemetery: Dead Park | 187929 | [187929-redemption-cemetery-dead-park.json](./187929-redemption-cemetery-dead-park.json) |
 | Redemption Cemetery: Dead Park - Collector's Edition | 188717 | [188717-redemption-cemetery-dead-park-collectors-edition.json](./188717-redemption-cemetery-dead-park-collectors-edition.json) |
-| Redemption Cemetery: Embodiment of Evil - Collector's Edition | 427041 | [427041-redemption-cemetery-embodiment-of-evil-collectors-edition.json](./427041-redemption-cemetery-embodiment-of-evil-collectors-edition.json) |
 | Redemption Cemetery: Evil | 95096 | [95096-redemption-cemetery-evil.json](./95096-redemption-cemetery-evil.json) |
 | Redemption Cemetery: Grave Testimony | 61078 | [61078-redemption-cemetery-grave-testimony.json](./61078-redemption-cemetery-grave-testimony.json) |
 | Redemption Cemetery: Grave Testimony - Collector's Edition | 102189 | [102189-redemption-cemetery-grave-testimony-collectors-edition.json](./102189-redemption-cemetery-grave-testimony-collectors-edition.json) |
 | Redemption Cemetery: Night Terrors - Collector's Edition | 427002 | [427002-redemption-cemetery-night-terrors-collectors-edition.json](./427002-redemption-cemetery-night-terrors-collectors-edition.json) |
-| Redemption Cemetery: One Foot in the Grave | 427039 | [427039-redemption-cemetery-one-foot-in-the-grave.json](./427039-redemption-cemetery-one-foot-in-the-grave.json) |
-| Redemption Cemetery: One Foot in the Grave - Collector's Edition | 427040 | [427040-redemption-cemetery-one-foot-in-the-grave-collectors-edition.json](./427040-redemption-cemetery-one-foot-in-the-grave-collectors-edition.json) |
 | Redemption Cemetery: Salvation of the Lost | 61077 | [61077-redemption-cemetery-salvation-of-the-lost.json](./61077-redemption-cemetery-salvation-of-the-lost.json) |
 | Redemption Cemetery: Salvation of the Lost - Collector's Edition | 32790 | [32790-redemption-cemetery-salvation-of-the-lost-collectors-edition.json](./32790-redemption-cemetery-salvation-of-the-lost-collectors-edition.json) |
 | Redemption Cemetery: Terrors | 94776 | [94776-redemption-cemetery-terrors.json](./94776-redemption-cemetery-terrors.json) |
@@ -5784,7 +5776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remothered: Broken Porcelain | 117309 | [117309-remothered-broken-porcelain.json](./117309-remothered-broken-porcelain.json) |
 | Remothered: Broken Porcelain Remastered | 409008 | [409008-remothered-broken-porcelain-remastered.json](./409008-remothered-broken-porcelain-remastered.json) |
 | Remothered: Red Nun's Legacy | 394670 | [394670-remothered-red-nuns-legacy.json](./394670-remothered-red-nuns-legacy.json) |
-| Remothered: Red Nun's Legacy - Deluxe Edition | 427125 | [427125-remothered-red-nuns-legacy-deluxe-edition.json](./427125-remothered-red-nuns-legacy-deluxe-edition.json) |
 | Remothered: Tormented Fathers & Broken Porcelain - Double Pack | 139977 | [139977-remothered-tormented-fathers-and-broken-porcelain-double-pack.json](./139977-remothered-tormented-fathers-and-broken-porcelain-double-pack.json) |
 | Remothered: Tormented Fathers Remastered | 409009 | [409009-remothered-tormented-fathers-remastered.json](./409009-remothered-tormented-fathers-remastered.json) |
 | Remove | 278749 | [278749-remove.json](./278749-remove.json) |
@@ -5955,7 +5946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RentPoly | 384250 | [384250-rentpoly.json](./384250-rentpoly.json) |
 | Renuncio: Parte 2 - El Escape | 326032 | [326032-renuncio-parte-2-el-escape.json](./326032-renuncio-parte-2-el-escape.json) |
 | Renuncio! | 326031 | [326031-renuncio.json](./326031-renuncio.json) |
-| ReNut | 427071 | [427071-renut.json](./427071-renut.json) |
 | Renxia | 278696 | [278696-renxia.json](./278696-renxia.json) |
 | Rěnzhě Guī OL | 83088 | [83088-renzhe-gui-ol.json](./83088-renzhe-gui-ol.json) |
 | Reoguna | 425435 | [425435-reoguna.json](./425435-reoguna.json) |
@@ -12113,7 +12103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Romance of a Demon Kingdom's Fall | 262782 | [262782-romance-of-a-demon-kingdoms-fall.json](./262782-romance-of-a-demon-kingdoms-fall.json) |
 | Romance of Bousouzoku | 298515 | [298515-romance-of-bousouzoku.json](./298515-romance-of-bousouzoku.json) |
 | Romance of Fangs: Part 1 | 423163 | [423163-romance-of-fangs-part-1.json](./423163-romance-of-fangs-part-1.json) |
-| Romance of Five Kingdoms | 427146 | [427146-romance-of-five-kingdoms.json](./427146-romance-of-five-kingdoms.json) |
 | Romance of Raskya | 156799 | [156799-romance-of-raskya.json](./156799-romance-of-raskya.json) |
 | Romance of Rome | 16096 | [16096-romance-of-rome.json](./16096-romance-of-rome.json) |
 | Romance of the Forgotten Kingdom | 63109 | [63109-romance-of-the-forgotten-kingdom.json](./63109-romance-of-the-forgotten-kingdom.json) |
@@ -14547,7 +14536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruru's Christmas Run | 184738 | [184738-rurus-christmas-run.json](./184738-rurus-christmas-run.json) |
 | Ruruli Ra Rura | 45950 | [45950-ruruli-ra-rura.json](./45950-ruruli-ra-rura.json) |
 | Rusa Odyssey | 159783 | [159783-rusa-odyssey.json](./159783-rusa-odyssey.json) |
-| Rusalka Wrath | 427218 | [427218-rusalka-wrath.json](./427218-rusalka-wrath.json) |
 | Rush | 131541 | [131541-rush.json](./131541-rush.json) |
 | Rush | 200584 | [200584-rush.json](./200584-rush.json) |
 | Rush | 222675 | [222675-rush.json](./222675-rush.json) |
