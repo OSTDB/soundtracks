@@ -1154,7 +1154,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Normal Day at a Normal Beach | 420476 | [420476-a-normal-day-at-a-normal-beach.json](./420476-a-normal-day-at-a-normal-beach.json) |
 | A Normal Home in Ohio | 256730 | [256730-a-normal-home-in-ohio.json](./256730-a-normal-home-in-ohio.json) |
 | A Normal Lost Phone | 27024 | [27024-a-normal-lost-phone.json](./27024-a-normal-lost-phone.json) |
-| A Normal Quiz Game Where You Try to Solve Questions but the Questions Have Tricks and Gimmicks and if You Get Them Wrong You Have to Beat a Wacky Punishment but They Are Kinda Fun So You Lowkey Wanna Do Them Even if It Means Getting the Question Wrong. | 417742 | [417742-a-normal-quiz-game-where-you-try-to-solve-questions-but-the-questions-have-tricks-and-gimmicks-and-if-you-get-them-wrong-you-have-to-beat-a-wacky-punishment-but-they-are-kinda-fun-so-you-lowkey-wanna-do-them-even-if-it-means-getting-the-question-wrong.json](./417742-a-normal-quiz-game-where-you-try-to-solve-questions-but-the-questions-have-tricks-and-gimmicks-and-if-you-get-them-wrong-you-have-to-beat-a-wacky-punishment-but-they-are-kinda-fun-so-you-lowkey-wanna-do-them-even-if-it-means-getting-the-question-wrong.json) |
+| A Normal Quiz Game Where You Try to Solve Questions but the Questions Have Tricks and Gimmicks and if You Get Them Wrong You Have to Beat a Wacky Punishment but They Are Kinda Fun So You Lowkey Wanna Do Them Even if It Means Getting the Question Wrong. | 417742 | [417742-a-normal-quiz-game-where-you-try-to-solve-questions-but-the-questions-have-tricks-and-gimmicks-and-if-you-get-them-wrong-you-have-to-beat-a-wacky-punishment-but-they-are-kinda-fun-so-you-lowkey-wanna-do-them-even-if-it-means-get.json](./417742-a-normal-quiz-game-where-you-try-to-solve-questions-but-the-questions-have-tricks-and-gimmicks-and-if-you-get-them-wrong-you-have-to-beat-a-wacky-punishment-but-they-are-kinda-fun-so-you-lowkey-wanna-do-them-even-if-it-means-get.json) |
 | A Normal Survey | 393794 | [393794-a-normal-survey.json](./393794-a-normal-survey.json) |
 | A Northern Evil: Tape One | 425747 | [425747-a-northern-evil-tape-one.json](./425747-a-northern-evil-tape-one.json) |
 | A Not Troll Game | 256480 | [256480-a-not-troll-game.json](./256480-a-not-troll-game.json) |
@@ -13895,6 +13895,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Appleseed | 245142 | [245142-appleseed.json](./245142-appleseed.json) |
 | Appleseed EX | 90931 | [90931-appleseed-ex.json](./90931-appleseed-ex.json) |
 | Appleseed: Prometheus no Shintaku | 38370 | [38370-appleseed-prometheus-no-shintaku.json](./38370-appleseed-prometheus-no-shintaku.json) |
+| AppleSkin | 416060 | [416060-appleskin.json](./416060-appleskin.json) |
 | AppleSnake: Christmas story | 88181 | [88181-applesnake-christmas-story.json](./88181-applesnake-christmas-story.json) |
 | AppleSnake: Halloween Adventures | 84056 | [84056-applesnake-halloween-adventures.json](./84056-applesnake-halloween-adventures.json) |
 | AppleSnake2 | 76308 | [76308-applesnake2.json](./76308-applesnake2.json) |
@@ -20346,7 +20347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auto WWII Equips | 374825 | [374825-auto-wwii-equips.json](./374825-auto-wwii-equips.json) |
 | Auto X | 246311 | [246311-auto-x.json](./246311-auto-x.json) |
 | Auto_Battler_RPG | 320568 | [320568-auto-battler-rpg.json](./320568-auto-battler-rpg.json) |
-| Auto-Astra | 426786 | [426786-auto-astra.json](./426786-auto-astra.json) |
 | Auto-Crisis | 330022 | [330022-auto-crisis.json](./330022-auto-crisis.json) |
 | Auto-Land: Mechanical Horror | 356335 | [356335-auto-land-mechanical-horror.json](./356335-auto-land-mechanical-horror.json) |
 | Auto-Miner | 183795 | [183795-auto-miner.json](./183795-auto-miner.json) |
