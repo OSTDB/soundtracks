@@ -333,7 +333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Observation at Freddy's | 318639 | [318639-observation-at-freddys.json](./318639-observation-at-freddys.json) |
 | Observation Beauty | 398913 | [398913-observation-beauty.json](./398913-observation-beauty.json) |
 | Observation Daruma Log | 400262 | [400262-observation-daruma-log.json](./400262-observation-daruma-log.json) |
-| Observation Duty 64 | 427292 | [427292-observation-duty-64.json](./427292-observation-duty-64.json) |
 | Observation Protocol | 416032 | [416032-observation-protocol.json](./416032-observation-protocol.json) |
 | Observatory: A VR Variety Pack | 19062 | [19062-observatory-a-vr-variety-pack.json](./19062-observatory-a-vr-variety-pack.json) |
 | Observe | 285619 | [285619-observe.json](./285619-observe.json) |
@@ -727,7 +726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odd One Out Zebra | 100522 | [100522-odd-one-out-zebra.json](./100522-odd-one-out-zebra.json) |
 | Odd Remedy | 323312 | [323312-odd-remedy.json](./323312-odd-remedy.json) |
 | Odd Rhythm: A Fire Emblem Awakening Randomizer | 335569 | [335569-odd-rhythm-a-fire-emblem-awakening-randomizer.json](./335569-odd-rhythm-a-fire-emblem-awakening-randomizer.json) |
-| Odd Rock Out | 427092 | [427092-odd-rock-out.json](./427092-odd-rock-out.json) |
 | Odd Sequence | 296396 | [296396-odd-sequence.json](./296396-odd-sequence.json) |
 | Odd Shape Out! | 336403 | [336403-odd-shape-out.json](./336403-odd-shape-out.json) |
 | Odd Shop | 424048 | [424048-odd-shop.json](./424048-odd-shop.json) |
@@ -2455,7 +2453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Barbarian Futa Tribe Chapter 2: Red | 297171 | [297171-one-barbarian-futa-tribe-chapter-2-red.json](./297171-one-barbarian-futa-tribe-chapter-2-red.json) |
 | One Bear Army | 272275 | [272275-one-bear-army.json](./272275-one-bear-army.json) |
 | One Beat Min | 222827 | [222827-one-beat-min.json](./222827-one-beat-min.json) |
-| One Big Clump | 427117 | [427117-one-big-clump.json](./427117-one-big-clump.json) |
 | One Billion Burgers Please | 434586 | [434586-one-billion-burgers-please.json](./434586-one-billion-burgers-please.json) |
 | One Billion Ducks | 408542 | [408542-one-billion-ducks.json](./408542-one-billion-ducks.json) |
 | One Bit | 48007 | [48007-one-bit.json](./48007-one-bit.json) |
@@ -3137,7 +3134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OneBit Invaders | 201979 | [201979-onebit-invaders.json](./201979-onebit-invaders.json) |
 | OneBit Jetpack | 292054 | [292054-onebit-jetpack.json](./292054-onebit-jetpack.json) |
 | OneBit PacMan | 201981 | [201981-onebit-pacman.json](./201981-onebit-pacman.json) |
-| OneBody Together | 427143 | [427143-onebody-together.json](./427143-onebody-together.json) |
 | Onechanbara Origin: Exclusive Aya Bonus Mission - Father Loses His Sanity | 167896 | [167896-onechanbara-origin-exclusive-aya-bonus-mission-father-loses-his-sanity.json](./167896-onechanbara-origin-exclusive-aya-bonus-mission-father-loses-his-sanity.json) |
 | Onechanbara Origin: Exclusive Aya Bonus Mission - Memories with Father | 167897 | [167897-onechanbara-origin-exclusive-aya-bonus-mission-memories-with-father.json](./167897-onechanbara-origin-exclusive-aya-bonus-mission-memories-with-father.json) |
 | Onechanbara Origin: Exclusive Lei Bonus Mission - Battle Experiment with 137 | 167895 | [167895-onechanbara-origin-exclusive-lei-bonus-mission-battle-experiment-with-137.json](./167895-onechanbara-origin-exclusive-lei-bonus-mission-battle-experiment-with-137.json) |
@@ -3855,7 +3851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Openlid | 257193 | [257193-openlid.json](./257193-openlid.json) |
 | OpenLoco | 138233 | [138233-openloco.json](./138233-openloco.json) |
 | OpenMadoola | 403283 | [403283-openmadoola.json](./403283-openmadoola.json) |
-| OpenMerc | 427074 | [427074-openmerc.json](./427074-openmerc.json) |
 | OpenMinded | 28223 | [28223-openminded.json](./28223-openminded.json) |
 | OpenMMO | 410878 | [410878-openmmo.json](./410878-openmmo.json) |
 | OpenMW | 111444 | [111444-openmw.json](./111444-openmw.json) |
@@ -3967,7 +3962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Insanity | 163829 | [163829-operation-insanity.json](./163829-operation-insanity.json) |
 | Operation Jaeger | 248970 | [248970-operation-jaeger.json](./248970-operation-jaeger.json) |
 | Operation K.A.T.B. | 225713 | [225713-operation-k-a-t-b.json](./225713-operation-k-a-t-b.json) |
-| Operation Knockback | 427161 | [427161-operation-knockback.json](./427161-operation-knockback.json) |
 | Operation Kolpowitz | 273226 | [273226-operation-kolpowitz.json](./273226-operation-kolpowitz.json) |
 | Operation Kreep | 33418 | [33418-operation-kreep.json](./33418-operation-kreep.json) |
 | Operation Kyiv | 278254 | [278254-operation-kyiv.json](./278254-operation-kyiv.json) |
@@ -4429,7 +4423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbs of Chaos | 290743 | [290743-orbs-of-chaos.json](./290743-orbs-of-chaos.json) |
 | Orbs of Duality | 349114 | [349114-orbs-of-duality.json](./349114-orbs-of-duality.json) |
 | Orbs Orbs Orbs | 342160 | [342160-orbs-orbs-orbs.json](./342160-orbs-orbs-orbs.json) |
-| Orbs Will Help Me Achieve My Goals | 427116 | [427116-orbs-will-help-me-achieve-my-goals.json](./427116-orbs-will-help-me-achieve-my-goals.json) |
 | Orbt XL | 28935 | [28935-orbt-xl.json](./28935-orbt-xl.json) |
 | Orbtangle | 221119 | [221119-orbtangle.json](./221119-orbtangle.json) |
 | Orbtrain: Slot Racing | 151270 | [151270-orbtrain-slot-racing.json](./151270-orbtrain-slot-racing.json) |
