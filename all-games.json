@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T13:55:55.779Z",
-  "total_soundtracks": 4101,
+  "generated_at": "2026-12-15T15:46:01.493Z",
+  "total_soundtracks": 4102,
   "games": [
     {
       "igdb_id": 292844,
@@ -24761,6 +24761,20 @@
         {
           "album_name": "Let's! Revolution! (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/66w59pF7JYXD6FwjDrFwV7",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 426059,
+      "game_name": "Lethal Ape",
+      "game_url": "https://ostdb.net/games/lethal-ape",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27335f6839dee7e92aed2a11271",
+      "albums": [
+        {
+          "album_name": "Lethal Ape (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5muDP0H5HJEKi6aZA9Gf2C",
           "apple_music_url": "",
           "album_link_url": ""
         }
