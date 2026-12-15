@@ -10327,6 +10327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plairdes | 224936 | [224936-plairdes.json](./224936-plairdes.json) |
 | Plambra Dash: The Parkour Game Part I | 356928 | [356928-plambra-dash-the-parkour-game-part-i.json](./356928-plambra-dash-the-parkour-game-part-i.json) |
 | Plambra Dash: The Parkour Game Part II | 361605 | [361605-plambra-dash-the-parkour-game-part-ii.json](./361605-plambra-dash-the-parkour-game-part-ii.json) |
+| Plamo Kits | 434715 | [434715-plamo-kits.json](./434715-plamo-kits.json) |
 | Plan 8 | 125632 | [125632-plan-8.json](./125632-plan-8.json) |
 | Plan 9 From Outer Space | 12717 | [12717-plan-9-from-outer-space.json](./12717-plan-9-from-outer-space.json) |
 | Plan 9 From Planet Kr1x | 301114 | [301114-plan-9-from-planet-kr1x.json](./301114-plan-9-from-planet-kr1x.json) |
@@ -12253,11 +12254,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokédex for iOS | 64282 | [64282-pokedex-for-ios.json](./64282-pokedex-for-ios.json) |
 | Pokedex-Accurate Dual-Type Pokemon Personality Test | 376193 | [376193-pokedex-accurate-dual-type-pokemon-personality-test.json](./376193-pokedex-accurate-dual-type-pokemon-personality-test.json) |
 | Pokedoku | 269800 | [269800-pokedoku.json](./269800-pokedoku.json) |
+| PokéDungeon | 434220 | [434220-pokedungeon.json](./434220-pokedungeon.json) |
 | PokéFarm Q | 317204 | [317204-pokefarm-q.json](./317204-pokefarm-q.json) |
 | Pokéfeet | 403430 | [403430-pokefeet.json](./403430-pokefeet.json) |
 | PokeFields | 414341 | [414341-pokefields.json](./414341-pokefields.json) |
 | Pokegg | 405241 | [405241-pokegg.json](./405241-pokegg.json) |
 | PokéHeroes | 383188 | [383188-pokeheroes.json](./383188-pokeheroes.json) |
+| PokéLabyrinth | 434714 | [434714-pokelabyrinth.json](./434714-pokelabyrinth.json) |
 | Pokelike | 402114 | [402114-pokelike.json](./402114-pokelike.json) |
 | Pokématch | 434631 | [434631-pokematch.json](./434631-pokematch.json) |
 | Pokémate | 61003 | [61003-pokemate.json](./61003-pokemate.json) |
@@ -13248,6 +13251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Violet: The Hidden Treasure of Area Zero - Part 1: The Teal Mask | 239930 | [239930-pokemon-violet-the-hidden-treasure-of-area-zero-part-1-the-teal-mask.json](./239930-pokemon-violet-the-hidden-treasure-of-area-zero-part-1-the-teal-mask.json) |
 | Pokémon Violet: The Hidden Treasure of Area Zero - Part 2: The Indigo Disk | 239933 | [239933-pokemon-violet-the-hidden-treasure-of-area-zero-part-2-the-indigo-disk.json](./239933-pokemon-violet-the-hidden-treasure-of-area-zero-part-2-the-indigo-disk.json) |
 | Pokémon Void | 199996 | [199996-pokemon-void.json](./199996-pokemon-void.json) |
+| Pokémon Void | 434221 | [434221-pokemon-void.json](./434221-pokemon-void.json) |
 | Pokémon Volt White | 226415 | [226415-pokemon-volt-white.json](./226415-pokemon-volt-white.json) |
 | Pokémon Volt White 2 | 261895 | [261895-pokemon-volt-white-2.json](./261895-pokemon-volt-white-2.json) |
 | Pokémon Volt White 2 Redux | 259198 | [259198-pokemon-volt-white-2-redux.json](./259198-pokemon-volt-white-2-redux.json) |
@@ -15507,6 +15511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Power Rangers S.P.D. | 3292 | [3292-power-rangers-s-p-d.json](./3292-power-rangers-s-p-d.json) |
 | Power Rangers S.P.D.: Escape of the Five Fugitives | 220103 | [220103-power-rangers-s-p-d-escape-of-the-five-fugitives.json](./220103-power-rangers-s-p-d-escape-of-the-five-fugitives.json) |
 | Power Rangers Samurai | 25181 | [25181-power-rangers-samurai.json](./25181-power-rangers-samurai.json) |
+| Power Rangers Samurai: Rangers Together Samurai Forever | 434705 | [434705-power-rangers-samurai-rangers-together-samurai-forever.json](./434705-power-rangers-samurai-rangers-together-samurai-forever.json) |
 | Power Rangers Samurai: Super Samurai | 433358 | [433358-power-rangers-samurai-super-samurai.json](./433358-power-rangers-samurai-super-samurai.json) |
 | Power Rangers Super Legends | 3294 | [3294-power-rangers-super-legends.json](./3294-power-rangers-super-legends.json) |
 | Power Rangers Super Megaforce | 20099 | [20099-power-rangers-super-megaforce.json](./20099-power-rangers-super-megaforce.json) |
