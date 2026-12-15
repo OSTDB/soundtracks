@@ -1131,7 +1131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Vertical Racer | 394340 | [394340-xtreme-vertical-racer.json](./394340-xtreme-vertical-racer.json) |
 | Xtreme Wheels | 175475 | [175475-xtreme-wheels.json](./175475-xtreme-wheels.json) |
 | Xtreme Wheels | 49980 | [49980-xtreme-wheels.json](./49980-xtreme-wheels.json) |
-| Xtremes vs Zombies | 426457 | [426457-xtremes-vs-zombies.json](./426457-xtremes-vs-zombies.json) |
 | Xtrike | 55318 | [55318-xtrike.json](./55318-xtrike.json) |
 | Xtris | 330842 | [330842-xtris.json](./330842-xtris.json) |
 | xTypeVersus | 154016 | [154016-xtypeversus.json](./154016-xtypeversus.json) |
@@ -1198,7 +1197,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xxx_Cyberrat_Xxx | 216818 | [216818-xxx-cyberrat-xxx.json](./216818-xxx-cyberrat-xxx.json) |
 | XXX, I Want You to Keep Fighting | 294385 | [294385-xxx-i-want-you-to-keep-fighting.json](./294385-xxx-i-want-you-to-keep-fighting.json) |
 | XxxHolic: Watanuki no Izayoi Sowa | 194567 | [194567-xxxholic-watanuki-no-izayoi-sowa.json](./194567-xxxholic-watanuki-no-izayoi-sowa.json) |
-| XXXX | 425679 | [425679-xxxx.json](./425679-xxxx.json) |
 | Xxxy | 184861 | [184861-xxxy.json](./184861-xxxy.json) |
 | XXZ | 55272 | [55272-xxz.json](./55272-xxz.json) |
 | XXZ 2 | 97177 | [97177-xxz-2.json](./97177-xxz-2.json) |
