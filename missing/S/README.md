@@ -13599,6 +13599,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sit on bottle | 81966 | [81966-sit-on-bottle.json](./81966-sit-on-bottle.json) |
 | Sit-Back Attack | 327734 | [327734-sit-back-attack.json](./327734-sit-back-attack.json) |
 | Sit-Ups Workout | 187466 | [187466-sit-ups-workout.json](./187466-sit-ups-workout.json) |
+| Sitback Saga | 435552 | [435552-sitback-saga.json](./435552-sitback-saga.json) |
 | SitBar's CT Pack | 211843 | [211843-sitbars-ct-pack.json](./211843-sitbars-ct-pack.json) |
 | Site Burial | 422355 | [422355-site-burial.json](./422355-site-burial.json) |
 | Site Z-374 | 308271 | [308271-site-z-374.json](./308271-site-z-374.json) |
@@ -15641,6 +15642,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slidemagi | 244600 | [244600-slidemagi.json](./244600-slidemagi.json) |
 | SlideNGlide | 336015 | [336015-slidenglide.json](./336015-slidenglide.json) |
 | SlideNSlip | 166774 | [166774-slidenslip.json](./166774-slidenslip.json) |
+| Slideora | 435583 | [435583-slideora.json](./435583-slideora.json) |
 | Slider | 103172 | [103172-slider.json](./103172-slider.json) |
 | Slider | 199357 | [199357-slider.json](./199357-slider.json) |
 | Slider | 384824 | [384824-slider.json](./384824-slider.json) |
@@ -20904,6 +20906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonic's Ultimate Genesis Collection | 7189 | [7189-sonics-ultimate-genesis-collection.json](./7189-sonics-ultimate-genesis-collection.json) |
 | Sonic's Vacation | 330531 | [330531-sonics-vacation.json](./330531-sonics-vacation.json) |
 | Sonic2.EXE | 313712 | [313712-sonic2-exe.json](./313712-sonic2-exe.json) |
+| Sonic2.EXE Remake | 435563 | [435563-sonic2-exe-remake.json](./435563-sonic2-exe-remake.json) |
 | SonicE | 330709 | [330709-sonice.json](./330709-sonice.json) |
 | SonicN | 175927 | [175927-sonicn.json](./175927-sonicn.json) |
 | SoniComi | 33528 | [33528-sonicomi.json](./33528-sonicomi.json) |
@@ -28258,6 +28261,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars Jedi: Fallen Order - Deluxe Edition | 117405 | [117405-star-wars-jedi-fallen-order-deluxe-edition.json](./117405-star-wars-jedi-fallen-order-deluxe-edition.json) |
 | Star Wars Jedi: Survivor - Deluxe Edition | 227942 | [227942-star-wars-jedi-survivor-deluxe-edition.json](./227942-star-wars-jedi-survivor-deluxe-edition.json) |
 | Star Wars Knights of the Old Republic Bundle | 204280 | [204280-star-wars-knights-of-the-old-republic-bundle.json](./204280-star-wars-knights-of-the-old-republic-bundle.json) |
+| Star Wars Krillion | 435570 | [435570-star-wars-krillion.json](./435570-star-wars-krillion.json) |
 | Star Wars Math: Jabba's Game Galaxy | 73254 | [73254-star-wars-math-jabbas-game-galaxy.json](./73254-star-wars-math-jabbas-game-galaxy.json) |
 | Star Wars Mod: Galactic Warfare | 299135 | [299135-star-wars-mod-galactic-warfare.json](./299135-star-wars-mod-galactic-warfare.json) |
 | Star Wars Outlaws: A Pirate's Fortune | 315805 | [315805-star-wars-outlaws-a-pirates-fortune.json](./315805-star-wars-outlaws-a-pirates-fortune.json) |
@@ -36686,6 +36690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Flash | 176865 | [176865-super-mario-flash.json](./176865-super-mario-flash.json) |
 | Super Mario Flash 2 | 183605 | [183605-super-mario-flash-2.json](./183605-super-mario-flash-2.json) |
 | Super Mario Flash 2: SMW Remake | 198502 | [198502-super-mario-flash-2-smw-remake.json](./198502-super-mario-flash-2-smw-remake.json) |
+| Super Mario Flash Version 2 | 435574 | [435574-super-mario-flash-version-2.json](./435574-super-mario-flash-version-2.json) |
 | Super Mario Flashback | 134075 | [134075-super-mario-flashback.json](./134075-super-mario-flashback.json) |
 | Super Mario Forever | 312809 | [312809-super-mario-forever.json](./312809-super-mario-forever.json) |
 | Super Mario Freezeflame Nightmare | 314100 | [314100-super-mario-freezeflame-nightmare.json](./314100-super-mario-freezeflame-nightmare.json) |
