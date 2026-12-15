@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T12:05:54.524Z",
-  "total_soundtracks": 4098,
+  "generated_at": "2026-12-15T12:20:55.526Z",
+  "total_soundtracks": 4099,
   "games": [
     {
       "igdb_id": 292844,
@@ -32574,6 +32574,20 @@
           "album_name": "PHANTASY STAR ONLINE2 Original Soundtracks (Vol. 3)",
           "spotify_url": "https://open.spotify.com/album/6FGCcgz1Z2SHQs7k1jKRwC",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250618,
+      "game_name": "Phantom Blade Zero",
+      "game_url": "https://ostdb.net/games/phantom-blade-zero",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ab0702b562f3ed1194c679de",
+      "albums": [
+        {
+          "album_name": "Phantom Blade Zero (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1d50ZbtuaE7UXoGln0woKQ",
+          "apple_music_url": "https://music.apple.com/album/phantom-blade-zero-original-game-soundtrack/6828609303",
           "album_link_url": ""
         }
       ]
