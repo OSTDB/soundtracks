@@ -3080,6 +3080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taurus VR | 127776 | [127776-taurus-vr.json](./127776-taurus-vr.json) |
 | Taurus War | 290701 | [290701-taurus-war.json](./290701-taurus-war.json) |
 | Taut | 145069 | [145069-taut.json](./145069-taut.json) |
+| TauTau | 435332 | [435332-tautau.json](./435332-tautau.json) |
 | Tavenier | 81420 | [81420-tavenier.json](./81420-tavenier.json) |
 | Tavern Adventures | 391397 | [391397-tavern-adventures.json](./391397-tavern-adventures.json) |
 | Tavern Brawl: Tactics | 239981 | [239981-tavern-brawl-tactics.json](./239981-tavern-brawl-tactics.json) |
@@ -9716,6 +9717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dragon, Thyme | 280779 | [280779-the-dragon-thyme.json](./280779-the-dragon-thyme.json) |
 | The Dragon's Intern | 312642 | [312642-the-dragons-intern.json](./312642-the-dragons-intern.json) |
 | The Dragon's Last Flight | 181279 | [181279-the-dragons-last-flight.json](./181279-the-dragons-last-flight.json) |
+| The Dragon's Last Words | 435373 | [435373-the-dragons-last-words.json](./435373-the-dragons-last-words.json) |
 | The Dragon's Prize | 180518 | [180518-the-dragons-prize.json](./180518-the-dragons-prize.json) |
 | The Dragon's Prophecy | 223320 | [223320-the-dragons-prophecy.json](./223320-the-dragons-prophecy.json) |
 | The Dragon's Turnabout | 303025 | [303025-the-dragons-turnabout.json](./303025-the-dragons-turnabout.json) |
@@ -13737,6 +13739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Days of Sodom | 192662 | [192662-the-last-days-of-sodom.json](./192662-the-last-days-of-sodom.json) |
 | The Last Days of the Third Age | 356169 | [356169-the-last-days-of-the-third-age.json](./356169-the-last-days-of-the-third-age.json) |
 | The Last DeadEnd | 100575 | [100575-the-last-deadend.json](./100575-the-last-deadend.json) |
+| The Last Deadline | 435365 | [435365-the-last-deadline.json](./435365-the-last-deadline.json) |
 | The Last Deathbound | 127014 | [127014-the-last-deathbound.json](./127014-the-last-deathbound.json) |
 | The Last Defender | 212016 | [212016-the-last-defender.json](./212016-the-last-defender.json) |
 | The Last Defense | 195393 | [195393-the-last-defense.json](./195393-the-last-defense.json) |
@@ -26503,6 +26506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Trax | 378098 | [378098-time-trax.json](./378098-time-trax.json) |
 | Time Trax | 46678 | [46678-time-trax.json](./46678-time-trax.json) |
 | Time Treker | 283056 | [283056-time-treker.json](./283056-time-treker.json) |
+| Time Treker: Supporter Pack | 435374 | [435374-time-treker-supporter-pack.json](./435374-time-treker-supporter-pack.json) |
 | Time Trials | 310788 | [310788-time-trials.json](./310788-time-trials.json) |
 | Time Trio | 358840 | [358840-time-trio.json](./358840-time-trio.json) |
 | Time Tripper | 209128 | [209128-time-tripper.json](./209128-time-tripper.json) |
@@ -29208,6 +29212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Me | 11011 | [11011-too-many-me.json](./11011-too-many-me.json) |
 | Too Many Nights | 315475 | [315475-too-many-nights.json](./315475-too-many-nights.json) |
 | Too Many Ninjas! | 342165 | [342165-too-many-ninjas.json](./342165-too-many-ninjas.json) |
+| Too Many Orbs! | 435338 | [435338-too-many-orbs.json](./435338-too-many-orbs.json) |
 | Too Many Santas! | 185763 | [185763-too-many-santas.json](./185763-too-many-santas.json) |
 | Too Many Sheep | 249838 | [249838-too-many-sheep.json](./249838-too-many-sheep.json) |
 | Too Many Snakes | 233082 | [233082-too-many-snakes.json](./233082-too-many-snakes.json) |
