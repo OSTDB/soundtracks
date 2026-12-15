@@ -2967,7 +2967,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Accelerator | 13934 | [13934-accelerator.json](./13934-accelerator.json) |
 | Accelerator | 77142 | [77142-accelerator.json](./77142-accelerator.json) |
 | Accelerator Operator | 373345 | [373345-accelerator-operator.json](./373345-accelerator-operator.json) |
-| Accept Defeat | 427108 | [427108-accept-defeat.json](./427108-accept-defeat.json) |
 | Acceptable Losses | 379459 | [379459-acceptable-losses.json](./379459-acceptable-losses.json) |
 | Acceptance | 210902 | [210902-acceptance.json](./210902-acceptance.json) |
 | Acceptance | 282737 | [282737-acceptance.json](./282737-acceptance.json) |
@@ -7263,7 +7262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akunin-Akka | 389995 | [389995-akunin-akka.json](./389995-akunin-akka.json) |
 | Akuno Puzzle | 97775 | [97775-akuno-puzzle.json](./97775-akuno-puzzle.json) |
 | Akupara Collection | 324009 | [324009-akupara-collection.json](./324009-akupara-collection.json) |
-| Akupara Hidden Gems | 427124 | [427124-akupara-hidden-gems.json](./427124-akupara-hidden-gems.json) |
 | Akupara Multi-Sided Monsters | 426907 | [426907-akupara-multi-sided-monsters.json](./426907-akupara-multi-sided-monsters.json) |
 | Akupara: Action Bundle | 222409 | [222409-akupara-action-bundle.json](./222409-akupara-action-bundle.json) |
 | Akuro & Bahaku 2 | 355211 | [355211-akuro-and-bahaku-2.json](./355211-akuro-and-bahaku-2.json) |
@@ -10378,7 +10376,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amnesia: Restored | 360794 | [360794-amnesia-restored.json](./360794-amnesia-restored.json) |
 | Amnesia: The Great Work | 196001 | [196001-amnesia-the-great-work.json](./196001-amnesia-the-great-work.json) |
 | Amnios | 14254 | [14254-amnios.json](./14254-amnios.json) |
-| Amniotic Pressure | 427131 | [427131-amniotic-pressure.json](./427131-amniotic-pressure.json) |
 | Amnon's Beginning | 172266 | [172266-amnons-beginning.json](./172266-amnons-beginning.json) |
 | Amnork | 62239 | [62239-amnork.json](./62239-amnork.json) |
 | Amnyam | 345280 | [345280-amnyam.json](./345280-amnyam.json) |
@@ -13479,7 +13476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aperture | 287217 | [287217-aperture.json](./287217-aperture.json) |
 | Aperture Dating Simulator | 349719 | [349719-aperture-dating-simulator.json](./349719-aperture-dating-simulator.json) |
 | Aperture Desk Job | 191897 | [191897-aperture-desk-job.json](./191897-aperture-desk-job.json) |
-| Aperture Halloween | 427150 | [427150-aperture-halloween.json](./427150-aperture-halloween.json) |
 | Aperture Hand Lab | 120607 | [120607-aperture-hand-lab.json](./120607-aperture-hand-lab.json) |
 | Aperture Ireland | 284363 | [284363-aperture-ireland.json](./284363-aperture-ireland.json) |
 | Aperture Narbacular | 341038 | [341038-aperture-narbacular.json](./341038-aperture-narbacular.json) |
@@ -15773,7 +15769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arena Medieval | 426180 | [426180-arena-medieval.json](./426180-arena-medieval.json) |
 | Arena Monarchy | 367917 | [367917-arena-monarchy.json](./367917-arena-monarchy.json) |
 | Arena of Block Puzzle | 302437 | [302437-arena-of-block-puzzle.json](./302437-arena-of-block-puzzle.json) |
-| Arena of Champions | 427105 | [427105-arena-of-champions.json](./427105-arena-of-champions.json) |
 | Arena of cube | 105561 | [105561-arena-of-cube.json](./105561-arena-of-cube.json) |
 | Arena of Dreams | 305266 | [305266-arena-of-dreams.json](./305266-arena-of-dreams.json) |
 | Arena of Evolution: Red Tides | 123104 | [123104-arena-of-evolution-red-tides.json](./123104-arena-of-evolution-red-tides.json) |
