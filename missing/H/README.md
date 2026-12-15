@@ -10768,6 +10768,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homecall | 310789 | [310789-homecall.json](./310789-homecall.json) |
 | Homecoming | 179386 | [179386-homecoming.json](./179386-homecoming.json) |
 | Homecoming | 271314 | [271314-homecoming.json](./271314-homecoming.json) |
+| Homecoming Starring Markiplier | 435569 | [435569-homecoming-starring-markiplier.json](./435569-homecoming-starring-markiplier.json) |
 | Homecoming: Kitaku | 323708 | [323708-homecoming-kitaku.json](./323708-homecoming-kitaku.json) |
 | Homecoming: Morenatsu Revisited | 191349 | [191349-homecoming-morenatsu-revisited.json](./191349-homecoming-morenatsu-revisited.json) |
 | Homecoming: My Monster-Hunter Girlfriend | 270609 | [270609-homecoming-my-monster-hunter-girlfriend.json](./270609-homecoming-my-monster-hunter-girlfriend.json) |
@@ -10839,6 +10840,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homeseek | 214384 | [214384-homeseek.json](./214384-homeseek.json) |
 | Homeshift | 372597 | [372597-homeshift.json](./372597-homeshift.json) |
 | Homesick | 11634 | [11634-homesick.json](./11634-homesick.json) |
+| Homesick Starring Markiplier | 435568 | [435568-homesick-starring-markiplier.json](./435568-homesick-starring-markiplier.json) |
 | Homesickened | 244991 | [244991-homesickened.json](./244991-homesickened.json) |
 | Homesickness | 284787 | [284787-homesickness.json](./284787-homesickness.json) |
 | Homesickness | 344341 | [344341-homesickness.json](./344341-homesickness.json) |
