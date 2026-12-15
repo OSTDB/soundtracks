@@ -4378,6 +4378,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Idle: Online Clicker RPG | 320605 | [320605-infinite-idle-online-clicker-rpg.json](./320605-infinite-idle-online-clicker-rpg.json) |
 | Infinite Incantation | 236854 | [236854-infinite-incantation.json](./236854-infinite-incantation.json) |
 | Infinite Innocence | 302047 | [302047-infinite-innocence.json](./302047-infinite-innocence.json) |
+| Infinite Inside: The Lost Depths | 435377 | [435377-infinite-inside-the-lost-depths.json](./435377-infinite-inside-the-lost-depths.json) |
 | Infinite Jigsaw Puzzle | 94222 | [94222-infinite-jigsaw-puzzle.json](./94222-infinite-jigsaw-puzzle.json) |
 | Infinite Jigsaw Puzzle Pack | 78010 | [78010-infinite-jigsaw-puzzle-pack.json](./78010-infinite-jigsaw-puzzle-pack.json) |
 | Infinite Jonathans | 125416 | [125416-infinite-jonathans.json](./125416-infinite-jonathans.json) |
