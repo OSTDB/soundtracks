@@ -806,7 +806,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halloween 1985 | 368454 | [368454-halloween-1985.json](./368454-halloween-1985.json) |
 | Halloween 2: Asylum | 357182 | [357182-halloween-2-asylum.json](./357182-halloween-2-asylum.json) |
 | Halloween 3D | 106514 | [106514-halloween-3d.json](./106514-halloween-3d.json) |
-| Halloween 3D | 427174 | [427174-halloween-3d.json](./427174-halloween-3d.json) |
 | Halloween Again | 272619 | [272619-halloween-again.json](./272619-halloween-again.json) |
 | Halloween Arkanoid 2 | 112446 | [112446-halloween-arkanoid-2.json](./112446-halloween-arkanoid-2.json) |
 | Halloween Basketball Legends | 395955 | [395955-halloween-basketball-legends.json](./395955-halloween-basketball-legends.json) |
@@ -3508,7 +3507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haze Man: The Local Hero | 327952 | [327952-haze-man-the-local-hero.json](./327952-haze-man-the-local-hero.json) |
 | Haze of Lucidity: The Fish | 390087 | [390087-haze-of-lucidity-the-fish.json](./390087-haze-of-lucidity-the-fish.json) |
 | Haze of Lucidity: The Fracture | 364943 | [364943-haze-of-lucidity-the-fracture.json](./364943-haze-of-lucidity-the-fracture.json) |
-| Haze Recomp | 427084 | [427084-haze-recomp.json](./427084-haze-recomp.json) |
 | Haze Reverb | 322901 | [322901-haze-reverb.json](./322901-haze-reverb.json) |
 | Haze Together | 411047 | [411047-haze-together.json](./411047-haze-together.json) |
 | Haze's Hectic Halloween Happenstance | 330054 | [330054-hazes-hectic-halloween-happenstance.json](./330054-hazes-hectic-halloween-happenstance.json) |
@@ -4031,7 +4029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heartreasure 2: Underground | 175946 | [175946-heartreasure-2-underground.json](./175946-heartreasure-2-underground.json) |
 | Heartreasure: Recolor the World | 416427 | [416427-heartreasure-recolor-the-world.json](./416427-heartreasure-recolor-the-world.json) |
 | Heartreasure: Stellar Journey | 382357 | [382357-heartreasure-stellar-journey.json](./382357-heartreasure-stellar-journey.json) |
-| Heartreave | 427235 | [427235-heartreave.json](./427235-heartreave.json) |
 | Heartrender | 258725 | [258725-heartrender.json](./258725-heartrender.json) |
 | Hearts | 433792 | [433792-hearts.json](./433792-hearts.json) |
 | Hearts | 88690 | [88690-hearts.json](./88690-hearts.json) |
@@ -5089,7 +5086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellmet: Seven Circles Down | 278432 | [278432-hellmet-seven-circles-down.json](./278432-hellmet-seven-circles-down.json) |
 | HellMoo | 92054 | [92054-hellmoo.json](./92054-hellmoo.json) |
 | Hellmouth | 314693 | [314693-hellmouth.json](./314693-hellmouth.json) |
-| Hellmouth | 427233 | [427233-hellmouth.json](./427233-hellmouth.json) |
 | Hellmouth Pizza | 300812 | [300812-hellmouth-pizza.json](./300812-hellmouth-pizza.json) |
 | Hellmut: The Badass from Hell | 68383 | [68383-hellmut-the-badass-from-hell.json](./68383-hellmut-the-badass-from-hell.json) |
 | Hellnight | 14160 | [14160-hellnight.json](./14160-hellnight.json) |
@@ -5478,7 +5474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Helrift | 373498 | [373498-helrift.json](./373498-helrift.json) |
 | Helsing's Fire | 66492 | [66492-helsings-fire.json](./66492-helsings-fire.json) |
 | Helsingfors | 79559 | [79559-helsingfors.json](./79559-helsingfors.json) |
-| Helsinki Online | 427287 | [427287-helsinki-online.json](./427287-helsinki-online.json) |
 | Helskate | 252497 | [252497-helskate.json](./252497-helskate.json) |
 | Helter Skelter | 69490 | [69490-helter-skelter.json](./69490-helter-skelter.json) |
 | Heltons Haunted Hotel | 148371 | [148371-heltons-haunted-hotel.json](./148371-heltons-haunted-hotel.json) |
@@ -6641,7 +6636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Here's the Champion Squirrel | 96805 | [96805-heres-the-champion-squirrel.json](./96805-heres-the-champion-squirrel.json) |
 | Hereafter | 287147 | [287147-hereafter.json](./287147-hereafter.json) |
 | Hereafter | 47988 | [47988-hereafter.json](./47988-hereafter.json) |
-| Hereditas | 427179 | [427179-hereditas.json](./427179-hereditas.json) |
 | Heredity: The Eternal Curse | 211859 | [211859-heredity-the-eternal-curse.json](./211859-heredity-the-eternal-curse.json) |
 | Hereford 1642 | 190138 | [190138-hereford-1642.json](./190138-hereford-1642.json) |
 | Herency | 190406 | [190406-herency.json](./190406-herency.json) |
@@ -9167,7 +9161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hijinks High | 415088 | [415088-hijinks-high.json](./415088-hijinks-high.json) |
 | Hijong Park's Defender Patrol | 374952 | [374952-hijong-parks-defender-patrol.json](./374952-hijong-parks-defender-patrol.json) |
 | Hijos del Invierno | 120063 | [120063-hijos-del-invierno.json](./120063-hijos-del-invierno.json) |
-| Hijura Scarlet Gear | 427219 | [427219-hijura-scarlet-gear.json](./427219-hijura-scarlet-gear.json) |
 | Hikari no Senshi Photon: The Ultimate Game on Planet Earth | 48491 | [48491-hikari-no-senshi-photon-the-ultimate-game-on-planet-earth.json](./48491-hikari-no-senshi-photon-the-ultimate-game-on-planet-earth.json) |
 | Hikari no Shima: Seven Lithographs in Shining Island | 259488 | [259488-hikari-no-shima-seven-lithographs-in-shining-island.json](./259488-hikari-no-shima-seven-lithographs-in-shining-island.json) |
 | Hikari no Tsukuru: XP | 423417 | [423417-hikari-no-tsukuru-xp.json](./423417-hikari-no-tsukuru-xp.json) |
@@ -12640,7 +12633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Houkago in Beppin Jogakuin | 37982 | [37982-houkago-in-beppin-jogakuin.json](./37982-houkago-in-beppin-jogakuin.json) |
 | Houkago no Futekikakusha | 375768 | [375768-houkago-no-futekikakusha.json](./375768-houkago-no-futekikakusha.json) |
 | Houkago no Senpai | 127961 | [127961-houkago-no-senpai.json](./127961-houkago-no-senpai.json) |
-| Houkago no Yuurei-tachi | 427176 | [427176-houkago-no-yuurei-tachi.json](./427176-houkago-no-yuurei-tachi.json) |
 | Houkago Shounen | 109060 | [109060-houkago-shounen.json](./109060-houkago-shounen.json) |
 | Houkago wa Gin no Shirabe | 218475 | [218475-houkago-wa-gin-no-shirabe.json](./218475-houkago-wa-gin-no-shirabe.json) |
 | Houkagou Colorful Step: Bunka-bu! | 202597 | [202597-houkagou-colorful-step-bunka-bu.json](./202597-houkagou-colorful-step-bunka-bu.json) |
