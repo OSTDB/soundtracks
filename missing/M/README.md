@@ -2160,6 +2160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mahjong 300 | 401018 | [401018-mahjong-300.json](./401018-mahjong-300.json) |
 | Mahjong 3D: Essentials | 85269 | [85269-mahjong-3d-essentials.json](./85269-mahjong-3d-essentials.json) |
 | Mahjong 3D: Warriors of the Emperor | 85268 | [85268-mahjong-3d-warriors-of-the-emperor.json](./85268-mahjong-3d-warriors-of-the-emperor.json) |
+| Mahjong 4 Friends | 434214 | [434214-mahjong-4-friends.json](./434214-mahjong-4-friends.json) |
 | Mahjong 64 | 44036 | [44036-mahjong-64.json](./44036-mahjong-64.json) |
 | Mahjong Adventure | 147322 | [147322-mahjong-adventure.json](./147322-mahjong-adventure.json) |
 | Mahjong Aztecs Mysteries | 234187 | [234187-mahjong-aztecs-mysteries.json](./234187-mahjong-aztecs-mysteries.json) |
@@ -13969,6 +13970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mindframe: The Secret Design - Collector's Edition | 132778 | [132778-mindframe-the-secret-design-collectors-edition.json](./132778-mindframe-the-secret-design-collectors-edition.json) |
 | Mindfulness Simulator: ASMR Meditation Game | 206869 | [206869-mindfulness-simulator-asmr-meditation-game.json](./206869-mindfulness-simulator-asmr-meditation-game.json) |
 | Mindfunk in 13 Days | 397938 | [397938-mindfunk-in-13-days.json](./397938-mindfunk-in-13-days.json) |
+| MindGrid | 434711 | [434711-mindgrid.json](./434711-mindgrid.json) |
 | MindGym | 172145 | [172145-mindgym.json](./172145-mindgym.json) |
 | Mindhack | 151735 | [151735-mindhack.json](./151735-mindhack.json) |
 | Mindhive: Wilds | 341164 | [341164-mindhive-wilds.json](./341164-mindhive-wilds.json) |
@@ -14839,6 +14841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Stilts | 412295 | [412295-mini-stilts.json](./412295-mini-stilts.json) |
 | Mini Subway: Logic on the Metro Line | 209693 | [209693-mini-subway-logic-on-the-metro-line.json](./209693-mini-subway-logic-on-the-metro-line.json) |
 | Mini Sudoku | 360788 | [360788-mini-sudoku.json](./360788-mini-sudoku.json) |
+| Mini Sudoku | 434213 | [434213-mini-sudoku.json](./434213-mini-sudoku.json) |
 | Mini Sudoku Keychain | 264240 | [264240-mini-sudoku-keychain.json](./264240-mini-sudoku-keychain.json) |
 | Mini Swim | 412157 | [412157-mini-swim.json](./412157-mini-swim.json) |
 | Mini Switcher | 412213 | [412213-mini-switcher.json](./412213-mini-switcher.json) |
@@ -17020,6 +17023,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoHo | 176877 | [176877-moho.json](./176877-moho.json) |
 | Mohrta | 298795 | [298795-mohrta.json](./298795-mohrta.json) |
 | MoHun Online | 290316 | [290316-mohun-online.json](./290316-mohun-online.json) |
+| Moi | 434147 | [434147-moi.json](./434147-moi.json) |
 | Moi Mei | 111966 | [111966-moi-mei.json](./111966-moi-mei.json) |
 | Moi Mei 2 | 159485 | [159485-moi-mei-2.json](./159485-moi-mei-2.json) |
 | Moi Mei: Hidden Objects | 199655 | [199655-moi-mei-hidden-objects.json](./199655-moi-mei-hidden-objects.json) |
@@ -22822,6 +22826,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutual Harrow | 374335 | [374335-mutual-harrow.json](./374335-mutual-harrow.json) |
 | Mutual Place | 252920 | [252920-mutual-place.json](./252920-mutual-place.json) |
 | Mutual Secret | 107386 | [107386-mutual-secret.json](./107386-mutual-secret.json) |
+| Mutualistic Saudade | 434721 | [434721-mutualistic-saudade.json](./434721-mutualistic-saudade.json) |
 | Mutus Meteora | 261190 | [261190-mutus-meteora.json](./261190-mutus-meteora.json) |
 | Muumit ja näkymätön lapsi | 414930 | [414930-muumit-ja-nakymaton-lapsi.json](./414930-muumit-ja-nakymaton-lapsi.json) |
 | Muumit ja Taikalamppu | 178047 | [178047-muumit-ja-taikalamppu.json](./178047-muumit-ja-taikalamppu.json) |
