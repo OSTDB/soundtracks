@@ -3753,6 +3753,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Many Bricks Breaker | 150947 | [150947-many-bricks-breaker.json](./150947-many-bricks-breaker.json) |
 | Many Buttons to Press | 186484 | [186484-many-buttons-to-press.json](./186484-many-buttons-to-press.json) |
 | Many Crimes of Serenity Falls | 301917 | [301917-many-crimes-of-serenity-falls.json](./301917-many-crimes-of-serenity-falls.json) |
+| Many Ducks | 435558 | [435558-many-ducks.json](./435558-many-ducks.json) |
 | Many Eyed | 270051 | [270051-many-eyed.json](./270051-many-eyed.json) |
 | Many Faces | 127823 | [127823-many-faces.json](./127823-many-faces.json) |
 | Many Mini Things | 395927 | [395927-many-mini-things.json](./395927-many-mini-things.json) |
@@ -4371,6 +4372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Forever: Party Worlds Reimagined | 424322 | [424322-mario-forever-party-worlds-reimagined.json](./424322-mario-forever-party-worlds-reimagined.json) |
 | Mario Forever: SMW Edition | 198464 | [198464-mario-forever-smw-edition.json](./198464-mario-forever-smw-edition.json) |
 | Mario Game | 276419 | [276419-mario-game.json](./276419-mario-game.json) |
+| Mario Ghosthouse 2 | 435577 | [435577-mario-ghosthouse-2.json](./435577-mario-ghosthouse-2.json) |
 | Mario Gives Up | 272818 | [272818-mario-gives-up.json](./272818-mario-gives-up.json) |
 | Mario Goes Skateboarding 64 | 338307 | [338307-mario-goes-skateboarding-64.json](./338307-mario-goes-skateboarding-64.json) |
 | Mario Goes to Brazil | 227595 | [227595-mario-goes-to-brazil.json](./227595-mario-goes-to-brazil.json) |
@@ -4685,6 +4687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Power Tennis: Hammer Power | 328667 | [328667-mario-power-tennis-hammer-power.json](./328667-mario-power-tennis-hammer-power.json) |
 | Mario Prime | 422833 | [422833-mario-prime.json](./422833-mario-prime.json) |
 | Mario Racing Tournament | 314508 | [314508-mario-racing-tournament.json](./314508-mario-racing-tournament.json) |
+| Mario Remix | 435589 | [435589-mario-remix.json](./435589-mario-remix.json) |
 | Mario Remix: Boss Edition | 264409 | [264409-mario-remix-boss-edition.json](./264409-mario-remix-boss-edition.json) |
 | Mario Rescues Santa Claus | 229618 | [229618-mario-rescues-santa-claus.json](./229618-mario-rescues-santa-claus.json) |
 | Mario Rescues the Golden Mushroom | 268345 | [268345-mario-rescues-the-golden-mushroom.json](./268345-mario-rescues-the-golden-mushroom.json) |
@@ -6897,6 +6900,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maxwell Manor | 25979 | [25979-maxwell-manor.json](./25979-maxwell-manor.json) |
 | Maxwell The Cat | 298950 | [298950-maxwell-the-cat.json](./298950-maxwell-the-cat.json) |
 | Maxwell's Maniac | 282412 | [282412-maxwells-maniac.json](./282412-maxwells-maniac.json) |
+| Maxwell's Odyssey | 435597 | [435597-maxwells-odyssey.json](./435597-maxwells-odyssey.json) |
 | Maxwell's Puzzling Demon | 289521 | [289521-maxwells-puzzling-demon.json](./289521-maxwells-puzzling-demon.json) |
 | Maxwell's Wicked Dollhouse | 215617 | [215617-maxwells-wicked-dollhouse.json](./215617-maxwells-wicked-dollhouse.json) |
 | Maxwell's World | 281504 | [281504-maxwells-world.json](./281504-maxwells-world.json) |
@@ -14184,6 +14188,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Cow Tools | 352156 | [352156-minecraft-cow-tools.json](./352156-minecraft-cow-tools.json) |
 | Minecraft: Cybersafe AI: Dig Deeper | 332581 | [332581-minecraft-cybersafe-ai-dig-deeper.json](./332581-minecraft-cybersafe-ai-dig-deeper.json) |
 | Minecraft: Dairycraft | 366815 | [366815-minecraft-dairycraft.json](./366815-minecraft-dairycraft.json) |
+| Minecraft: Deep Freeze | 435551 | [435551-minecraft-deep-freeze.json](./435551-minecraft-deep-freeze.json) |
 | Minecraft: Deluxe Collection | 228852 | [228852-minecraft-deluxe-collection.json](./228852-minecraft-deluxe-collection.json) |
 | Minecraft: Deluxe Collection DLC | 228890 | [228890-minecraft-deluxe-collection-dlc.json](./228890-minecraft-deluxe-collection-dlc.json) |
 | Minecraft: Deluxe Collection for PC | 350618 | [350618-minecraft-deluxe-collection-for-pc.json](./350618-minecraft-deluxe-collection-for-pc.json) |
