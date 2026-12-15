@@ -7162,6 +7162,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoFish: Avoid the Dams | 252571 | [252571-gofish-avoid-the-dams.json](./252571-gofish-avoid-the-dams.json) |
 | GoFishing 3D | 119508 | [119508-gofishing-3d.json](./119508-gofishing-3d.json) |
 | GoFishing3D: The Real Fishing | 126092 | [126092-gofishing3d-the-real-fishing.json](./126092-gofishing3d-the-real-fishing.json) |
+| Gofoot | 434222 | [434222-gofoot.json](./434222-gofoot.json) |
 | Gofungo no Sekai: Five Minutes from nowhere | 112546 | [112546-gofungo-no-sekai-five-minutes-from-nowhere.json](./112546-gofungo-no-sekai-five-minutes-from-nowhere.json) |
 | GOG Adventure & Puzzle Bundle | 233352 | [233352-gog-adventure-and-puzzle-bundle.json](./233352-gog-adventure-and-puzzle-bundle.json) |
 | GOG Collection Shooter Pack | 233349 | [233349-gog-collection-shooter-pack.json](./233349-gog-collection-shooter-pack.json) |
@@ -8212,6 +8213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goonect | 207212 | [207212-goonect.json](./207212-goonect.json) |
 | Goonect 2 | 400382 | [400382-goonect-2.json](./400382-goonect-2.json) |
 | Gooner on the Orient Express | 292450 | [292450-gooner-on-the-orient-express.json](./292450-gooner-on-the-orient-express.json) |
+| Gooner Theft Auto Sex | 434210 | [434210-gooner-theft-auto-sex.json](./434210-gooner-theft-auto-sex.json) |
 | Gooning Aim Trainer | 340320 | [340320-gooning-aim-trainer.json](./340320-gooning-aim-trainer.json) |
 | Goons: Legends & Mayhem | 138643 | [138643-goons-legends-and-mayhem.json](./138643-goons-legends-and-mayhem.json) |
 | Goons! | 425464 | [425464-goons.json](./425464-goons.json) |
