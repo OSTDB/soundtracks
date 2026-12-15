@@ -1430,6 +1430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quod: Episode 1 | 288185 | [288185-quod-episode-1.json](./288185-quod-episode-1.json) |
 | Quodan: Treachery on the Arheid | 333137 | [333137-quodan-treachery-on-the-arheid.json](./333137-quodan-treachery-on-the-arheid.json) |
 | Quoin | 216380 | [216380-quoin.json](./216380-quoin.json) |
+| Quokka Cafe and Friends | 435562 | [435562-quokka-cafe-and-friends.json](./435562-quokka-cafe-and-friends.json) |
 | Quondam | 300458 | [300458-quondam.json](./300458-quondam.json) |
 | Quondam | 325321 | [325321-quondam.json](./325321-quondam.json) |
 | Quordle | 194523 | [194523-quordle.json](./194523-quordle.json) |
