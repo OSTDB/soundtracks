@@ -1707,7 +1707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cannibal Island | 13990 | [13990-cannibal-island.json](./13990-cannibal-island.json) |
 | Cannibal Island: Survival | 266780 | [266780-cannibal-island-survival.json](./266780-cannibal-island-survival.json) |
 | Cannibal Lottery | 113571 | [113571-cannibal-lottery.json](./113571-cannibal-lottery.json) |
-| Cannibal Raichi to Monoshiri Yamitchi | 427149 | [427149-cannibal-raichi-to-monoshiri-yamitchi.json](./427149-cannibal-raichi-to-monoshiri-yamitchi.json) |
 | Cannibal Tales | 254001 | [254001-cannibal-tales.json](./254001-cannibal-tales.json) |
 | Cannibals | 211488 | [211488-cannibals.json](./211488-cannibals.json) |
 | Cannibals and Missionaries | 355524 | [355524-cannibals-and-missionaries.json](./355524-cannibals-and-missionaries.json) |
@@ -2923,7 +2922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cardboard Castle | 52484 | [52484-cardboard-castle.json](./52484-cardboard-castle.json) |
 | Cardboard Chronicles | 294251 | [294251-cardboard-chronicles.json](./294251-cardboard-chronicles.json) |
 | Cardboard Clash | 125904 | [125904-cardboard-clash.json](./125904-cardboard-clash.json) |
-| Cardboard Conquest | 427081 | [427081-cardboard-conquest.json](./427081-cardboard-conquest.json) |
 | Cardboard Cowboy | 398367 | [398367-cardboard-cowboy.json](./398367-cardboard-cowboy.json) |
 | Cardboard Fighter | 395370 | [395370-cardboard-fighter.json](./395370-cardboard-fighter.json) |
 | Cardboard Fish | 268311 | [268311-cardboard-fish.json](./268311-cardboard-fish.json) |
@@ -3836,7 +3834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cashgrab | 418216 | [418216-cashgrab.json](./418216-cashgrab.json) |
 | CashGrab | 368686 | [368686-cashgrab.json](./368686-cashgrab.json) |
 | CashGrab: Refunded | 350952 | [350952-cashgrab-refunded.json](./350952-cashgrab-refunded.json) |
-| Cashgrind Simulator | 427045 | [427045-cashgrind-simulator.json](./427045-cashgrind-simulator.json) |
 | Cashier of Grocery Shop: Profession | 102772 | [102772-cashier-of-grocery-shop-profession.json](./102772-cashier-of-grocery-shop-profession.json) |
 | Cashier Sim | 296450 | [296450-cashier-sim.json](./296450-cashier-sim.json) |
 | Cashier Simulator | 261723 | [261723-cashier-simulator.json](./261723-cashier-simulator.json) |
@@ -4370,7 +4367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castlevania Judgment | 1142 | [1142-castlevania-judgment.json](./1142-castlevania-judgment.json) |
 | Castlevania Legends | 1129 | [1129-castlevania-legends.json](./1129-castlevania-legends.json) |
 | Castlevania Puzzle: Encore of the Night | 1148 | [1148-castlevania-puzzle-encore-of-the-night.json](./1148-castlevania-puzzle-encore-of-the-night.json) |
-| Castlevania Remembrance | 427093 | [427093-castlevania-remembrance.json](./427093-castlevania-remembrance.json) |
 | Castlevania Requiem: Symphony of the Night & Rondo of Blood | 109594 | [109594-castlevania-requiem-symphony-of-the-night-and-rondo-of-blood.json](./109594-castlevania-requiem-symphony-of-the-night-and-rondo-of-blood.json) |
 | Castlevania Retold II | 222975 | [222975-castlevania-retold-ii.json](./222975-castlevania-retold-ii.json) |
 | Castlevania ReVamped | 299108 | [299108-castlevania-revamped.json](./299108-castlevania-revamped.json) |
@@ -5308,7 +5304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catnip Cosmos | 403294 | [403294-catnip-cosmos.json](./403294-catnip-cosmos.json) |
 | Catnip Dreams | 284795 | [284795-catnip-dreams.json](./284795-catnip-dreams.json) |
 | Catnip Wars | 415589 | [415589-catnip-wars.json](./415589-catnip-wars.json) |
-| Catnip Wars 2: Empires | 427122 | [427122-catnip-wars-2-empires.json](./427122-catnip-wars-2-empires.json) |
 | Catniptic | 263059 | [263059-catniptic.json](./263059-catniptic.json) |
 | Cato the Cat | 174940 | [174940-cato-the-cat.json](./174940-cato-the-cat.json) |
 | Cato: Buttered Cat | 203934 | [203934-cato-buttered-cat.json](./203934-cato-buttered-cat.json) |
@@ -7438,7 +7433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Checkers | 88367 | [88367-checkers.json](./88367-checkers.json) |
 | Checkers & Pawns | 368211 | [368211-checkers-and-pawns.json](./368211-checkers-and-pawns.json) |
 | Checkers 3D | 146515 | [146515-checkers-3d.json](./146515-checkers-3d.json) |
-| Checkers Arena | 427173 | [427173-checkers-arena.json](./427173-checkers-arena.json) |
 | Checkers at War | 52495 | [52495-checkers-at-war.json](./52495-checkers-at-war.json) |
 | Checkers Board Game | 88432 | [88432-checkers-board-game.json](./88432-checkers-board-game.json) |
 | Checkers Challenge | 88173 | [88173-checkers-challenge.json](./88173-checkers-challenge.json) |
@@ -10870,7 +10864,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Sniper | 151007 | [151007-city-sniper.json](./151007-city-sniper.json) |
 | City Soarers | 183762 | [183762-city-soarers.json](./183762-city-soarers.json) |
 | City Soccer Challenge | 66956 | [66956-city-soccer-challenge.json](./66956-city-soccer-challenge.json) |
-| City Stacker | 427118 | [427118-city-stacker.json](./427118-city-stacker.json) |
 | City States: Medieval | 381155 | [381155-city-states-medieval.json](./381155-city-states-medieval.json) |
 | City Story | 266457 | [266457-city-story.json](./266457-city-story.json) |
 | City Story | 80434 | [80434-city-story.json](./80434-city-story.json) |
@@ -12143,7 +12136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clone Knights | 270527 | [270527-clone-knights.json](./270527-clone-knights.json) |
 | Clone Ranger | 242714 | [242714-clone-ranger.json](./242714-clone-ranger.json) |
 | Clone War | 295290 | [295290-clone-war.json](./295290-clone-war.json) |
-| Clone XVI | 427086 | [427086-clone-xvi.json](./427086-clone-xvi.json) |
 | Clone Your Way Out | 318254 | [318254-clone-your-way-out.json](./318254-clone-your-way-out.json) |
 | Clone-A-Doodle-Doo | 357350 | [357350-clone-a-doodle-doo.json](./357350-clone-a-doodle-doo.json) |
 | Clone.Optimize.Sacrifice. | 419398 | [419398-clone-optimize-sacrifice.json](./419398-clone-optimize-sacrifice.json) |
@@ -15077,7 +15069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Compact Cyber Arcade: PJ Masks | 407301 | [407301-compact-cyber-arcade-pj-masks.json](./407301-compact-cyber-arcade-pj-masks.json) |
 | Compact Cyber Arcade: Star Wars Rebels | 407719 | [407719-compact-cyber-arcade-star-wars-rebels.json](./407719-compact-cyber-arcade-star-wars-rebels.json) |
 | Compact Cyber Arcade: Ultimate Spider-Man | 277799 | [277799-compact-cyber-arcade-ultimate-spider-man.json](./277799-compact-cyber-arcade-ultimate-spider-man.json) |
-| Compacted | 427241 | [427241-compacted.json](./427241-compacted.json) |
 | Compacto: Idle Game | 154252 | [154252-compacto-idle-game.json](./154252-compacto-idle-game.json) |
 | Compactor Baron | 422991 | [422991-compactor-baron.json](./422991-compactor-baron.json) |
 | Compactory | 323015 | [323015-compactory.json](./323015-compactory.json) |
@@ -15832,7 +15823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Console Archives: Ishin no Arashi | 398773 | [398773-console-archives-ishin-no-arashi.json](./398773-console-archives-ishin-no-arashi.json) |
 | Console Archives: Karate Champ | 420803 | [420803-console-archives-karate-champ.json](./420803-console-archives-karate-champ.json) |
 | Console Archives: L'Empereur | 405808 | [405808-console-archives-lempereur.json](./405808-console-archives-lempereur.json) |
-| Console Archives: Marl Jong | 427247 | [427247-console-archives-marl-jong.json](./427247-console-archives-marl-jong.json) |
 | Console Archives: Master of Monsters - Disciples of Gaia | 401691 | [401691-console-archives-master-of-monsters-disciples-of-gaia.json](./401691-console-archives-master-of-monsters-disciples-of-gaia.json) |
 | Console Archives: Ninja Gaiden II - The Dark Sword of Chaos | 388447 | [388447-console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos.json](./388447-console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos.json) |
 | Console Archives: Ninja Gaiden III - The Ancient Ship of Doom | 399298 | [399298-console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom.json](./399298-console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom.json) |
@@ -21794,7 +21784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cthuloot | 235448 | [235448-cthuloot.json](./235448-cthuloot.json) |
 | CTR Native | 407953 | [407953-ctr-native.json](./407953-ctr-native.json) |
 | CTR Nitro-Fueled PC | 424884 | [424884-ctr-nitro-fueled-pc.json](./424884-ctr-nitro-fueled-pc.json) |
-| CTR: Nightmare Fueled | 427285 | [427285-ctr-nightmare-fueled.json](./427285-ctr-nightmare-fueled.json) |
 | CTR: St. Patrick's Day Racing | 399179 | [399179-ctr-st-patricks-day-racing.json](./399179-ctr-st-patricks-day-racing.json) |
 | Ctrl | 78068 | [78068-ctrl.json](./78068-ctrl.json) |
 | Ctrl Alt Ego | 178378 | [178378-ctrl-alt-ego.json](./178378-ctrl-alt-ego.json) |
