@@ -159,6 +159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kadie's Uncanny Valley | 287824 | [287824-kadies-uncanny-valley.json](./287824-kadies-uncanny-valley.json) |
 | Kadin the Soul Eater | 303601 | [303601-kadin-the-soul-eater.json](./303601-kadin-the-soul-eater.json) |
 | Kado Hunter | 303600 | [303600-kado-hunter.json](./303600-kado-hunter.json) |
+| Kado Hunter: Supporter Bundle | 435335 | [435335-kado-hunter-supporter-bundle.json](./435335-kado-hunter-supporter-bundle.json) |
 | Kadobat Wars | 103257 | [103257-kadobat-wars.json](./103257-kadobat-wars.json) |
 | Kadomon: Hyper Auto Battlers | 215708 | [215708-kadomon-hyper-auto-battlers.json](./215708-kadomon-hyper-auto-battlers.json) |
 | Kadu Bird | 269922 | [269922-kadu-bird.json](./269922-kadu-bird.json) |
@@ -993,6 +994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kappa-kun to Asobou: Kappa-kun to Mori no Nakama-tachi | 344640 | [344640-kappa-kun-to-asobou-kappa-kun-to-mori-no-nakama-tachi.json](./344640-kappa-kun-to-asobou-kappa-kun-to-mori-no-nakama-tachi.json) |
 | Kappa-kun to Asobou: Kappa-kun to Ota no Shimikai | 64439 | [64439-kappa-kun-to-asobou-kappa-kun-to-ota-no-shimikai.json](./64439-kappa-kun-to-asobou-kappa-kun-to-ota-no-shimikai.json) |
 | Kappa's Asylum | 304565 | [304565-kappas-asylum.json](./304565-kappas-asylum.json) |
+| Kappan Craft | 435352 | [435352-kappan-craft.json](./435352-kappan-craft.json) |
 | Kapsul Infinite | 31576 | [31576-kapsul-infinite.json](./31576-kapsul-infinite.json) |
 | Kapsyljakt med Anki & Pytte | 225648 | [225648-kapsyljakt-med-anki-and-pytte.json](./225648-kapsyljakt-med-anki-and-pytte.json) |
 | Käpt'n Blaubär: Bannig auf Zack | 98216 | [98216-kaptn-blaubar-bannig-auf-zack.json](./98216-kaptn-blaubar-bannig-auf-zack.json) |
@@ -5716,6 +5718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kogepan: Pan mo Game wo Yaru-rashii | 267588 | [267588-kogepan-pan-mo-game-wo-yaru-rashii.json](./267588-kogepan-pan-mo-game-wo-yaru-rashii.json) |
 | Kogi | 209824 | [209824-kogi.json](./209824-kogi.json) |
 | Koginja | 278804 | [278804-koginja.json](./278804-koginja.json) |
+| Koguma Candy Shop | 435364 | [435364-koguma-candy-shop.json](./435364-koguma-candy-shop.json) |
 | Koguma-Chan no Daibouken | 286586 | [286586-koguma-chan-no-daibouken.json](./286586-koguma-chan-no-daibouken.json) |
 | Koguru Guru-guru | 59006 | [59006-koguru-guru-guru.json](./59006-koguru-guru-guru.json) |
 | Koh Lanta: Les Aventuriers | 171285 | [171285-koh-lanta-les-aventuriers.json](./171285-koh-lanta-les-aventuriers.json) |
