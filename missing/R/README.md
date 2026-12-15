@@ -1051,6 +1051,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragnarok Journey | 43890 | [43890-ragnarok-journey.json](./43890-ragnarok-journey.json) |
 | Ragnarok M: Classic | 334425 | [334425-ragnarok-m-classic.json](./334425-ragnarok-m-classic.json) |
 | Ragnarok M: New Generation | 214034 | [214034-ragnarok-m-new-generation.json](./214034-ragnarok-m-new-generation.json) |
+| Ragnarok Mining Co. | 435375 | [435375-ragnarok-mining-co.json](./435375-ragnarok-mining-co.json) |
 | Ragnarok Odyssey | 21008 | [21008-ragnarok-odyssey.json](./21008-ragnarok-odyssey.json) |
 | Ragnarok Odyssey Ace | 20067 | [20067-ragnarok-odyssey-ace.json](./20067-ragnarok-odyssey-ace.json) |
 | Ragnarok Odyssey ACE: Launch Edition | 42668 | [42668-ragnarok-odyssey-ace-launch-edition.json](./42668-ragnarok-odyssey-ace-launch-edition.json) |
@@ -8732,6 +8733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RingoWord | 241335 | [241335-ringoword.json](./241335-ringoword.json) |
 | RingRacer | 193252 | [193252-ringracer.json](./193252-ringracer.json) |
 | RingRiker | 369822 | [369822-ringriker.json](./369822-ringriker.json) |
+| RingRoller | 435361 | [435361-ringroller.json](./435361-ringroller.json) |
 | Rings | 179069 | [179069-rings.json](./179069-rings.json) |
 | Rings | 392608 | [392608-rings.json](./392608-rings.json) |
 | Rings of Eden | 285064 | [285064-rings-of-eden.json](./285064-rings-of-eden.json) |
@@ -10872,6 +10874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocket Swords | 107793 | [107793-rocket-swords.json](./107793-rocket-swords.json) |
 | Rocket Theater Rehearsal | 185484 | [185484-rocket-theater-rehearsal.json](./185484-rocket-theater-rehearsal.json) |
 | Rocket Time Trials: Galactic Highway | 389070 | [389070-rocket-time-trials-galactic-highway.json](./389070-rocket-time-trials-galactic-highway.json) |
+| Rocket Together | 435337 | [435337-rocket-together.json](./435337-rocket-together.json) |
 | Rocket Valet! Galaxy Landing Service | 212818 | [212818-rocket-valet-galaxy-landing-service.json](./212818-rocket-valet-galaxy-landing-service.json) |
 | Rocket Valley Tycoon | 95964 | [95964-rocket-valley-tycoon.json](./95964-rocket-valley-tycoon.json) |
 | Rocket Wrestling Entertainment | 353290 | [353290-rocket-wrestling-entertainment.json](./353290-rocket-wrestling-entertainment.json) |
@@ -13573,6 +13576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rudolph the Red-Nosed Reindeer | 358391 | [358391-rudolph-the-red-nosed-reindeer.json](./358391-rudolph-the-red-nosed-reindeer.json) |
 | Rudolph the Red-Nosed Reindeer | 50717 | [50717-rudolph-the-red-nosed-reindeer.json](./50717-rudolph-the-red-nosed-reindeer.json) |
 | Rudolph the Red-Nosed Reindeer: Holiday Play Edition | 420697 | [420697-rudolph-the-red-nosed-reindeer-holiday-play-edition.json](./420697-rudolph-the-red-nosed-reindeer-holiday-play-edition.json) |
+| Rudolph the Red-Nosed Reindeer: King Moonracer's Kingdom of Misfits | 435369 | [435369-rudolph-the-red-nosed-reindeer-king-moonracers-kingdom-of-misfits.json](./435369-rudolph-the-red-nosed-reindeer-king-moonracers-kingdom-of-misfits.json) |
 | Rudra no Hihou | 15838 | [15838-rudra-no-hihou.json](./15838-rudra-no-hihou.json) |
 | Rudra: A Tale of Time | 244616 | [244616-rudra-a-tale-of-time.json](./244616-rudra-a-tale-of-time.json) |
 | Rue | 165663 | [165663-rue.json](./165663-rue.json) |
