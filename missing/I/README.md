@@ -7066,6 +7066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isetsu Precious: Manazashi | 394980 | [394980-isetsu-precious-manazashi.json](./394980-isetsu-precious-manazashi.json) |
 | Isha no Mahou Toshoshitsu | 249708 | [249708-isha-no-mahou-toshoshitsu.json](./249708-isha-no-mahou-toshoshitsu.json) |
 | Isha's Magic Book Decoding | 334701 | [334701-ishas-magic-book-decoding.json](./334701-ishas-magic-book-decoding.json) |
+| Ishak Games | 434216 | [434216-ishak-games.json](./434216-ishak-games.json) |
 | Ishar 2: Messengers of Doom | 2523 | [2523-ishar-2-messengers-of-doom.json](./2523-ishar-2-messengers-of-doom.json) |
 | Ishar 3: The Seven Gates of Infinity | 2516 | [2516-ishar-3-the-seven-gates-of-infinity.json](./2516-ishar-3-the-seven-gates-of-infinity.json) |
 | Ishar Compilation | 124918 | [124918-ishar-compilation.json](./124918-ishar-compilation.json) |
