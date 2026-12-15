@@ -5439,7 +5439,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cats Lover | 55281 | [55281-cats-lover.json](./55281-cats-lover.json) |
 | Cats Make You Smarter! | 74227 | [74227-cats-make-you-smarter.json](./74227-cats-make-you-smarter.json) |
 | Cats n Wires | 177476 | [177476-cats-n-wires.json](./177476-cats-n-wires.json) |
-| Cats of Light | 427303 | [427303-cats-of-light.json](./427303-cats-of-light.json) |
 | Cats of Mona Lisa: A Hidden Object Game | 326933 | [326933-cats-of-mona-lisa-a-hidden-object-game.json](./326933-cats-of-mona-lisa-a-hidden-object-game.json) |
 | Cats of the Ming Dynasty | 289674 | [289674-cats-of-the-ming-dynasty.json](./289674-cats-of-the-ming-dynasty.json) |
 | Cats of the Qing Dynasty | 292435 | [292435-cats-of-the-qing-dynasty.json](./292435-cats-of-the-qing-dynasty.json) |
