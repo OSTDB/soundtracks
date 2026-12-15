@@ -1232,6 +1232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salt | 171556 | [171556-salt.json](./171556-salt.json) |
 | Salt | 17929 | [17929-salt.json](./17929-salt.json) |
 | Salt | 334887 | [334887-salt.json](./334887-salt.json) |
+| Salt & Iron: Last Freight | 435366 | [435366-salt-and-iron-last-freight.json](./435366-salt-and-iron-last-freight.json) |
 | Salt & Soul: Pocket Chef's Adventure | 406865 | [406865-salt-and-soul-pocket-chefs-adventure.json](./406865-salt-and-soul-pocket-chefs-adventure.json) |
 | Salt 2: Shores of Gold | 151169 | [151169-salt-2-shores-of-gold.json](./151169-salt-2-shores-of-gold.json) |
 | Salt and Sacrilege | 434065 | [434065-salt-and-sacrilege.json](./434065-salt-and-sacrilege.json) |
@@ -11972,6 +11973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Signs of Birth | 199754 | [199754-signs-of-birth.json](./199754-signs-of-birth.json) |
 | Signs of Danger | 380964 | [380964-signs-of-danger.json](./380964-signs-of-danger.json) |
 | Signs of Darkness | 76531 | [76531-signs-of-darkness.json](./76531-signs-of-darkness.json) |
+| Signs of Fear: The Hunt of Graystone | 435355 | [435355-signs-of-fear-the-hunt-of-graystone.json](./435355-signs-of-fear-the-hunt-of-graystone.json) |
 | Signs Of Life | 366579 | [366579-signs-of-life.json](./366579-signs-of-life.json) |
 | Signs of Zodiac | 161605 | [161605-signs-of-zodiac.json](./161605-signs-of-zodiac.json) |
 | Signum Malum | 342095 | [342095-signum-malum.json](./342095-signum-malum.json) |
@@ -34657,6 +34659,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunbirds | 89007 | [89007-sunbirds.json](./89007-sunbirds.json) |
 | Sunblaze | 143870 | [143870-sunblaze.json](./143870-sunblaze.json) |
 | SunBlockers | 388538 | [388538-sunblockers.json](./388538-sunblockers.json) |
+| Sunbound | 435342 | [435342-sunbound.json](./435342-sunbound.json) |
 | Sunbreak War | 373759 | [373759-sunbreak-war.json](./373759-sunbreak-war.json) |
 | Sunburnt | 183681 | [183681-sunburnt.json](./183681-sunburnt.json) |
 | Sunburnt | 86483 | [86483-sunburnt.json](./86483-sunburnt.json) |
@@ -34737,6 +34740,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunken Dreams | 371499 | [371499-sunken-dreams.json](./371499-sunken-dreams.json) |
 | Sunken Engine | 336738 | [336738-sunken-engine.json](./336738-sunken-engine.json) |
 | Sunken Fallacy | 271540 | [271540-sunken-fallacy.json](./271540-sunken-fallacy.json) |
+| Sunken Fear: Lost Runner | 435357 | [435357-sunken-fear-lost-runner.json](./435357-sunken-fear-lost-runner.json) |
 | Sunken Heads | 138821 | [138821-sunken-heads.json](./138821-sunken-heads.json) |
 | Sunken Memories | 344077 | [344077-sunken-memories.json](./344077-sunken-memories.json) |
 | Sunken Realms | 197140 | [197140-sunken-realms.json](./197140-sunken-realms.json) |
@@ -37461,6 +37465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Puyo Puyo | 42406 | [42406-super-puyo-puyo.json](./42406-super-puyo-puyo.json) |
 | Super Puyo Puyo 2 | 42470 | [42470-super-puyo-puyo-2.json](./42470-super-puyo-puyo-2.json) |
 | Super Puyo Puyo Tsuu Remix | 42544 | [42544-super-puyo-puyo-tsuu-remix.json](./42544-super-puyo-puyo-tsuu-remix.json) |
+| Super Puzzle | 435339 | [435339-super-puzzle.json](./435339-super-puzzle.json) |
 | Super Puzzle Blasters | 312689 | [312689-super-puzzle-blasters.json](./312689-super-puzzle-blasters.json) |
 | Super Puzzle Bobble | 138063 | [138063-super-puzzle-bobble.json](./138063-super-puzzle-bobble.json) |
 | Super Puzzle Cross | 236253 | [236253-super-puzzle-cross.json](./236253-super-puzzle-cross.json) |
@@ -39641,6 +39646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survivor Ultimate | 73343 | [73343-survivor-ultimate.json](./73343-survivor-ultimate.json) |
 | Survivor VR | 44266 | [44266-survivor-vr.json](./44266-survivor-vr.json) |
 | Survivor Warrior-Vampire.io | 245342 | [245342-survivor-warrior-vampire-io.json](./245342-survivor-warrior-vampire-io.json) |
+| Survivor Wars: Online | 435341 | [435341-survivor-wars-online.json](./435341-survivor-wars-online.json) |
 | Survivor World | 302875 | [302875-survivor-world.json](./302875-survivor-world.json) |
 | Survivor: Castaway Island | 258309 | [258309-survivor-castaway-island.json](./258309-survivor-castaway-island.json) |
 | Survivor: Day One | 62737 | [62737-survivor-day-one.json](./62737-survivor-day-one.json) |
