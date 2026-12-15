@@ -5059,7 +5059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reflect Laser | 399670 | [399670-reflect-laser.json](./399670-reflect-laser.json) |
 | Reflect World | 41391 | [41391-reflect-world.json](./41391-reflect-world.json) |
 | Reflect-on | 157569 | [157569-reflect-on.json](./157569-reflect-on.json) |
-| Reflect89 | 425992 | [425992-reflect89.json](./425992-reflect89.json) |
 | Reflected | 163398 | [163398-reflected.json](./163398-reflected.json) |
 | Reflected Ray | 97227 | [97227-reflected-ray.json](./97227-reflected-ray.json) |
 | Reflectile | 247546 | [247546-reflectile.json](./247546-reflectile.json) |
@@ -14906,6 +14905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RWBY: Crystal Match | 120203 | [120203-rwby-crystal-match.json](./120203-rwby-crystal-match.json) |
 | RWBY: Grimm Eclipse - Definitive Edition | 148103 | [148103-rwby-grimm-eclipse-definitive-edition.json](./148103-rwby-grimm-eclipse-definitive-edition.json) |
 | RWBY: Grimm Eclipse - JNPR | 282712 | [282712-rwby-grimm-eclipse-jnpr.json](./282712-rwby-grimm-eclipse-jnpr.json) |
+| RWBY: Requiem | 410084 | [410084-rwby-requiem.json](./410084-rwby-requiem.json) |
 | Rwby: Rose Snow | 133578 | [133578-rwby-rose-snow.json](./133578-rwby-rose-snow.json) |
 | RWBY: Vale of Darkness | 236806 | [236806-rwby-vale-of-darkness.json](./236806-rwby-vale-of-darkness.json) |
 | Rwen's Day Out | 185025 | [185025-rwens-day-out.json](./185025-rwens-day-out.json) |
