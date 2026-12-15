@@ -90,6 +90,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | D.C.F.S.: Da Capo Four Seasons | 371577 | [371577-d-c-f-s-da-capo-four-seasons.json](./371577-d-c-f-s-da-capo-four-seasons.json) |
 | D.C.K.: Dock Chess King | 244251 | [244251-d-c-k-dock-chess-king.json](./244251-d-c-k-dock-chess-king.json) |
 | D.E.A.T.H. | 360802 | [360802-d-e-a-t-h.json](./360802-d-e-a-t-h.json) |
+| D.E.C.A.Y. | 434219 | [434219-d-e-c-a-y.json](./434219-d-e-c-a-y.json) |
 | D.E.E.P.: Battle of Jove | 139485 | [139485-d-e-e-p-battle-of-jove.json](./139485-d-e-e-p-battle-of-jove.json) |
 | D.E.V Bloodline | 213479 | [213479-d-e-v-bloodline.json](./213479-d-e-v-bloodline.json) |
 | D.F.R.: The Light | 75801 | [75801-d-f-r-the-light.json](./75801-d-f-r-the-light.json) |
@@ -10390,6 +10391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig Raiders: Anomaly Extraction | 406661 | [406661-dig-raiders-anomaly-extraction.json](./406661-dig-raiders-anomaly-extraction.json) |
 | Dig That Gold | 41523 | [41523-dig-that-gold.json](./41523-dig-that-gold.json) |
 | Dig the Ground | 164226 | [164226-dig-the-ground.json](./164226-dig-the-ground.json) |
+| Dig the World | 434706 | [434706-dig-the-world.json](./434706-dig-the-world.json) |
 | Dig This! | 186434 | [186434-dig-this.json](./186434-dig-this.json) |
 | Dig to China | 384458 | [384458-dig-to-china.json](./384458-dig-to-china.json) |
 | Dig to China Simulator | 381564 | [381564-dig-to-china-simulator.json](./381564-dig-to-china-simulator.json) |
@@ -21177,6 +21179,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Survive | 232939 | [232939-dungeon-survive.json](./232939-dungeon-survive.json) |
 | Dungeon Survivor | 106028 | [106028-dungeon-survivor.json](./106028-dungeon-survivor.json) |
 | Dungeon Survivor | 363647 | [363647-dungeon-survivor.json](./363647-dungeon-survivor.json) |
+| Dungeon Survivor | 434240 | [434240-dungeon-survivor.json](./434240-dungeon-survivor.json) |
 | Dungeon Survivor II | 126007 | [126007-dungeon-survivor-ii.json](./126007-dungeon-survivor-ii.json) |
 | Dungeon Survivor III: Dark Genesis | 224061 | [224061-dungeon-survivor-iii-dark-genesis.json](./224061-dungeon-survivor-iii-dark-genesis.json) |
 | Dungeon Survivor.io | 260706 | [260706-dungeon-survivor-io.json](./260706-dungeon-survivor-io.json) |
