@@ -7653,7 +7653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's Hasegawa-san!? | 370474 | [370474-its-hasegawa-san.json](./370474-its-hasegawa-san.json) |
 | It’s High Noon | 434566 | [434566-it-s-high-noon.json](./434566-it-s-high-noon.json) |
 | It's Hot Pot Time! | 264935 | [264935-its-hot-pot-time.json](./264935-its-hot-pot-time.json) |
-| It's Hurting My Eyes | 427187 | [427187-its-hurting-my-eyes.json](./427187-its-hurting-my-eyes.json) |
 | It's John's House | 371773 | [371773-its-johns-house.json](./371773-its-johns-house.json) |
 | It's Just A Jump! | 360836 | [360836-its-just-a-jump.json](./360836-its-just-a-jump.json) |
 | It's Just A Prank | 306827 | [306827-its-just-a-prank.json](./306827-its-just-a-prank.json) |
