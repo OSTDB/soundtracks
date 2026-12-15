@@ -9028,6 +9028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exot | 338041 | [338041-exot.json](./338041-exot.json) |
 | Exoterra: A Space Journey | 383102 | [383102-exoterra-a-space-journey.json](./383102-exoterra-a-space-journey.json) |
 | Exoterrestrial | 276903 | [276903-exoterrestrial.json](./276903-exoterrestrial.json) |
+| Exotherm | 435541 | [435541-exotherm.json](./435541-exotherm.json) |
 | Exotic | 186847 | [186847-exotic.json](./186847-exotic.json) |
 | Exotic Cars VI | 159463 | [159463-exotic-cars-vi.json](./159463-exotic-cars-vi.json) |
 | Exotic Fighter | 289515 | [289515-exotic-fighter.json](./289515-exotic-fighter.json) |
