@@ -79,7 +79,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. Kan | 231405 | [231405-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-kan.json](./231405-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-kan.json) |
 | Yahari Game Demo Ore no Seishun Love-come wa Machigatteiru. Zoku | 11752 | [11752-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-zoku.json](./11752-yahari-game-demo-ore-no-seishun-love-come-wa-machigatteiru-zoku.json) |
 | Yahoo Pool | 86051 | [86051-yahoo-pool.json](./86051-yahoo-pool.json) |
-| Yahoo Solitaire Roadtrip | 426591 | [426591-yahoo-solitaire-roadtrip.json](./426591-yahoo-solitaire-roadtrip.json) |
 | Yahrit! | 105291 | [105291-yahrit.json](./105291-yahrit.json) |
 | Yahtzee | 40745 | [40745-yahtzee.json](./40745-yahtzee.json) |
 | Yahtzee | 409681 | [409681-yahtzee.json](./409681-yahtzee.json) |
@@ -256,7 +255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yami wo Hashiru Yaiba no Kirameki | 376965 | [376965-yami-wo-hashiru-yaiba-no-kirameki.json](./376965-yami-wo-hashiru-yaiba-no-kirameki.json) |
 | Yami-iro no Maju | 242070 | [242070-yami-iro-no-maju.json](./242070-yami-iro-no-maju.json) |
 | Yamigatari: For3st | 391021 | [391021-yamigatari-for3st.json](./391021-yamigatari-for3st.json) |
-| Yamikin Shoujo Jirai-chan | 426093 | [426093-yamikin-shoujo-jirai-chan.json](./426093-yamikin-shoujo-jirai-chan.json) |
 | Yamikko Troublemaker | 332752 | [332752-yamikko-troublemaker.json](./332752-yamikko-troublemaker.json) |
 | Yamikore Ryousangata Yamika no Collection: Dokitto Mune Kyun Jiraikei Yandere Joshi Rennai Galge | 233930 | [233930-yamikore-ryousangata-yamika-no-collection-dokitto-mune-kyun-jiraikei-yandere-joshi-rennai-galge.json](./233930-yamikore-ryousangata-yamika-no-collection-dokitto-mune-kyun-jiraikei-yandere-joshi-rennai-galge.json) |
 | Yaminabe Aries: Asu e no Chousenjou | 57913 | [57913-yaminabe-aries-asu-e-no-chousenjou.json](./57913-yaminabe-aries-asu-e-no-chousenjou.json) |
@@ -430,7 +428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YATB: You Are the Best - Egypt Chapter | 143943 | [143943-yatb-you-are-the-best-egypt-chapter.json](./143943-yatb-you-are-the-best-egypt-chapter.json) |
 | YATC | 62029 | [62029-yatc.json](./62029-yatc.json) |
 | Yaten's Horror Session | 284230 | [284230-yatens-horror-session.json](./284230-yatens-horror-session.json) |
-| Yatır Batır | 426015 | [426015-yat-r-bat-r.json](./426015-yat-r-bat-r.json) |
 | Yatohime Zankikou | 77699 | [77699-yatohime-zankikou.json](./77699-yatohime-zankikou.json) |
 | Yatohime Zankikou Extra Kimagure Karasu to Yanchahime | 77927 | [77927-yatohime-zankikou-extra-kimagure-karasu-to-yanchahime.json](./77927-yatohime-zankikou-extra-kimagure-karasu-to-yanchahime.json) |
 | Yatohime Zankikou: Ken no Maki | 337852 | [337852-yatohime-zankikou-ken-no-maki.json](./337852-yatohime-zankikou-ken-no-maki.json) |
@@ -527,7 +524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeetus | 276582 | [276582-yeetus.json](./276582-yeetus.json) |
 | YeGung | 306238 | [306238-yegung.json](./306238-yegung.json) |
 | Yeh Yeh Tennis | 58519 | [58519-yeh-yeh-tennis.json](./58519-yeh-yeh-tennis.json) |
-| Yehuelu Online | 425797 | [425797-yehuelu-online.json](./425797-yehuelu-online.json) |
 | YEKO | 394811 | [394811-yeko.json](./394811-yeko.json) |
 | Yelaxot | 59065 | [59065-yelaxot.json](./59065-yelaxot.json) |
 | Yelling At Cats: The Game | 395727 | [395727-yelling-at-cats-the-game.json](./395727-yelling-at-cats-the-game.json) |
@@ -704,7 +700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yihongyuan | 236947 | [236947-yihongyuan.json](./236947-yihongyuan.json) |
 | YIIK: A Postmodern RPG | 30206 | [30206-yiik-a-postmodern-rpg.json](./30206-yiik-a-postmodern-rpg.json) |
 | YIIK: I.V | 228310 | [228310-yiik-i-v.json](./228310-yiik-i-v.json) |
-| Yījǐn Huánxiāng | 425813 | [425813-yijin-huanxiang.json](./425813-yijin-huanxiang.json) |
 | Yiki Action RPG | 117692 | [117692-yiki-action-rpg.json](./117692-yiki-action-rpg.json) |
 | Yin and Yang | 182608 | [182608-yin-and-yang.json](./182608-yin-and-yang.json) |
 | Yin Peach Blossom | 326935 | [326935-yin-peach-blossom.json](./326935-yin-peach-blossom.json) |
@@ -1227,7 +1222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You are SpamZapper 3.1 | 210535 | [210535-you-are-spamzapper-3-1.json](./210535-you-are-spamzapper-3-1.json) |
 | You Are Speed | 244139 | [244139-you-are-speed.json](./244139-you-are-speed.json) |
 | You are standing in a cave... | 57471 | [57471-you-are-standing-in-a-cave.json](./57471-you-are-standing-in-a-cave.json) |
-| You Are Super Mega Legend Phoenix | 426521 | [426521-you-are-super-mega-legend-phoenix.json](./426521-you-are-super-mega-legend-phoenix.json) |
 | You are the Apple of My Eye | 99028 | [99028-you-are-the-apple-of-my-eye.json](./99028-you-are-the-apple-of-my-eye.json) |
 | You Are the Bomb: A Game About Rolling Bombs | 372437 | [372437-you-are-the-bomb-a-game-about-rolling-bombs.json](./372437-you-are-the-bomb-a-game-about-rolling-bombs.json) |
 | You Are the Castle | 66303 | [66303-you-are-the-castle.json](./66303-you-are-the-castle.json) |
@@ -1728,7 +1722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yousai Sensen | 433440 | [433440-yousai-sensen.json](./433440-yousai-sensen.json) |
 | Yousei | 62968 | [62968-yousei.json](./62968-yousei.json) |
 | Yousei Daisensou: Touhou Sangetsusei | 27172 | [27172-yousei-daisensou-touhou-sangetsusei.json](./27172-yousei-daisensou-touhou-sangetsusei.json) |
-| Yousei no Zakkaya-san | 426556 | [426556-yousei-no-zakkaya-san.json](./426556-yousei-no-zakkaya-san.json) |
 | Yousei Rasutaru-chan to no hibi | 223009 | [223009-yousei-rasutaru-chan-to-no-hibi.json](./223009-yousei-rasutaru-chan-to-no-hibi.json) |
 | Yousei Shou Meikyuu: Fairies Odyssey | 406307 | [406307-yousei-shou-meikyuu-fairies-odyssey.json](./406307-yousei-shou-meikyuu-fairies-odyssey.json) |
 | Yousician | 57222 | [57222-yousician.json](./57222-yousician.json) |
@@ -2350,16 +2343,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuri's Enlightenment | 387761 | [387761-yuris-enlightenment.json](./387761-yuris-enlightenment.json) |
 | Yurikago | 150898 | [150898-yurikago.json](./150898-yurikago.json) |
 | Yurikago yori Tenshi made | 402470 | [402470-yurikago-yori-tenshi-made.json](./402470-yurikago-yori-tenshi-made.json) |
-| Yurippoi Date | 425954 | [425954-yurippoi-date.json](./425954-yurippoi-date.json) |
-| Yurippoi Koi | 426126 | [426126-yurippoi-koi.json](./426126-yurippoi-koi.json) |
-| Yurippoi Ohanashi toka | 425835 | [425835-yurippoi-ohanashi-toka.json](./425835-yurippoi-ohanashi-toka.json) |
 | Yurius's house of spooks | 28339 | [28339-yuriuss-house-of-spooks.json](./28339-yuriuss-house-of-spooks.json) |
 | Yurivania 0: Soul Night Prelude | 206157 | [206157-yurivania-0-soul-night-prelude.json](./206157-yurivania-0-soul-night-prelude.json) |
 | Yurivania 1: Uhaul of the Night | 176931 | [176931-yurivania-1-uhaul-of-the-night.json](./176931-yurivania-1-uhaul-of-the-night.json) |
 | Yurivania 2: Josette's Quest | 206158 | [206158-yurivania-2-josettes-quest.json](./206158-yurivania-2-josettes-quest.json) |
 | Yurivania 3: Circle of the Polycule | 364533 | [364533-yurivania-3-circle-of-the-polycule.json](./364533-yurivania-3-circle-of-the-polycule.json) |
 | Yurivania: Uhaul of the Night | 206156 | [206156-yurivania-uhaul-of-the-night.json](./206156-yurivania-uhaul-of-the-night.json) |
-| Yurko | 426308 | [426308-yurko.json](./426308-yurko.json) |
 | Yuro's Fantasy Adventure | 161621 | [161621-yuros-fantasy-adventure.json](./161621-yuros-fantasy-adventure.json) |
 | Yuru Yuru Gekijou Classic | 221254 | [221254-yuru-yuru-gekijou-classic.json](./221254-yuru-yuru-gekijou-classic.json) |
 | Yuru-Eto Card Battle | 409502 | [409502-yuru-eto-card-battle.json](./409502-yuru-eto-card-battle.json) |
