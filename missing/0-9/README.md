@@ -1126,6 +1126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in India | 376896 | [376896-101-dogs-hidden-in-india.json](./376896-101-dogs-hidden-in-india.json) |
 | 101 Dogs Hidden in Ireland | 376895 | [376895-101-dogs-hidden-in-ireland.json](./376895-101-dogs-hidden-in-ireland.json) |
 | 101 Dogs Hidden in Istanbul | 401547 | [401547-101-dogs-hidden-in-istanbul.json](./401547-101-dogs-hidden-in-istanbul.json) |
+| 101 Dogs Hidden in Kuala Lumpur | 434237 | [434237-101-dogs-hidden-in-kuala-lumpur.json](./434237-101-dogs-hidden-in-kuala-lumpur.json) |
 | 101 Dogs Hidden in Las Vegas | 362242 | [362242-101-dogs-hidden-in-las-vegas.json](./362242-101-dogs-hidden-in-las-vegas.json) |
 | 101 Dogs Hidden in London | 407532 | [407532-101-dogs-hidden-in-london.json](./407532-101-dogs-hidden-in-london.json) |
 | 101 Dogs Hidden in Los Angeles | 386868 | [386868-101-dogs-hidden-in-los-angeles.json](./386868-101-dogs-hidden-in-los-angeles.json) |
@@ -1138,6 +1139,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in Orlando | 420883 | [420883-101-dogs-hidden-in-orlando.json](./420883-101-dogs-hidden-in-orlando.json) |
 | 101 Dogs Hidden in Rome | 408801 | [408801-101-dogs-hidden-in-rome.json](./408801-101-dogs-hidden-in-rome.json) |
 | 101 Dogs Hidden in Shanghai | 374136 | [374136-101-dogs-hidden-in-shanghai.json](./374136-101-dogs-hidden-in-shanghai.json) |
+| 101 Dogs Hidden in Shenzhen | 434236 | [434236-101-dogs-hidden-in-shenzhen.json](./434236-101-dogs-hidden-in-shenzhen.json) |
 | 101 Dogs Hidden in Singapore | 407181 | [407181-101-dogs-hidden-in-singapore.json](./407181-101-dogs-hidden-in-singapore.json) |
 | 101 Dogs Hidden in Thailand | 421154 | [421154-101-dogs-hidden-in-thailand.json](./421154-101-dogs-hidden-in-thailand.json) |
 | 101 Dogs Hidden in Tokyo | 386751 | [386751-101-dogs-hidden-in-tokyo.json](./386751-101-dogs-hidden-in-tokyo.json) |
