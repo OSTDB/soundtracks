@@ -5081,6 +5081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liese in the City of Trials | 358928 | [358928-liese-in-the-city-of-trials.json](./358928-liese-in-the-city-of-trials.json) |
 | Lieve Oma | 27648 | [27648-lieve-oma.json](./27648-lieve-oma.json) |
 | Lièyàn Chuánqí | 154348 | [154348-lieyan-chuanqi.json](./154348-lieyan-chuanqi.json) |
+| Lièzhuàn: Géxīn Zhànzhēng | 434703 | [434703-liezhuan-gexin-zhanzheng.json](./434703-liezhuan-gexin-zhanzheng.json) |
 | Lif | 35869 | [35869-lif.json](./35869-lif.json) |
 | Life | 409464 | [409464-life.json](./409464-life.json) |
 | Life // Blood | 293679 | [293679-life-blood.json](./293679-life-blood.json) |
