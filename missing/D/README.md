@@ -699,9 +699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dambusters | 65237 | [65237-dambusters.json](./65237-dambusters.json) |
 | DamCell: Princess Run | 175299 | [175299-damcell-princess-run.json](./175299-damcell-princess-run.json) |
 | Dame Tu Cosita | 334917 | [334917-dame-tu-cosita.json](./334917-dame-tu-cosita.json) |
-| Dame Tu Cosita's Education and Learning | 427191 | [427191-dame-tu-cositas-education-and-learning.json](./427191-dame-tu-cositas-education-and-learning.json) |
-| Dame Tu Cosita's Education and Learning 2 | 427189 | [427189-dame-tu-cositas-education-and-learning-2.json](./427189-dame-tu-cositas-education-and-learning-2.json) |
-| Dame Tu Cosita's Education and Learning 3 | 427192 | [427192-dame-tu-cositas-education-and-learning-3.json](./427192-dame-tu-cositas-education-and-learning-3.json) |
 | Dami & Flo | 179461 | [179461-dami-and-flo.json](./179461-dami-and-flo.json) |
 | Dami and Secret Library | 375507 | [375507-dami-and-secret-library.json](./375507-dami-and-secret-library.json) |
 | Damien | 164113 | [164113-damien.json](./164113-damien.json) |
@@ -2284,7 +2281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark the Dead | 304556 | [304556-dark-the-dead.json](./304556-dark-the-dead.json) |
 | Dark Theme Bundle | 265191 | [265191-dark-theme-bundle.json](./265191-dark-theme-bundle.json) |
 | Dark Things | 335174 | [335174-dark-things.json](./335174-dark-things.json) |
-| Dark Thoughts | 427274 | [427274-dark-thoughts.json](./427274-dark-thoughts.json) |
 | Dark Threads | 164137 | [164137-dark-threads.json](./164137-dark-threads.json) |
 | Dark Throne | 303074 | [303074-dark-throne.json](./303074-dark-throne.json) |
 | Dark Throne: The Queen Rises | 220587 | [220587-dark-throne-the-queen-rises.json](./220587-dark-throne-the-queen-rises.json) |
@@ -4305,7 +4301,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead on Delivery | 350746 | [350746-dead-on-delivery.json](./350746-dead-on-delivery.json) |
 | Dead on Time | 13574 | [13574-dead-on-time.json](./13574-dead-on-time.json) |
 | Dead on Your Lawn | 345394 | [345394-dead-on-your-lawn.json](./345394-dead-on-your-lawn.json) |
-| Dead On Your Six | 427200 | [427200-dead-on-your-six.json](./427200-dead-on-your-six.json) |
 | Dead or Alive | 1387 | [1387-dead-or-alive.json](./1387-dead-or-alive.json) |
 | Dead or Alive | 210621 | [210621-dead-or-alive.json](./210621-dead-or-alive.json) |
 | Dead or Alive | 317067 | [317067-dead-or-alive.json](./317067-dead-or-alive.json) |
@@ -5400,7 +5395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Tale Pandora's Box | 164131 | [164131-death-tale-pandoras-box.json](./164131-death-tale-pandoras-box.json) |
 | Death Tales | 61517 | [61517-death-tales.json](./61517-death-tales.json) |
 | Death Tapes | 237711 | [237711-death-tapes.json](./237711-death-tapes.json) |
-| Death Tapes | 427170 | [427170-death-tapes.json](./427170-death-tapes.json) |
 | Death Taxi 3000 | 155901 | [155901-death-taxi-3000.json](./155901-death-taxi-3000.json) |
 | Death Tennis | 183734 | [183734-death-tennis.json](./183734-death-tennis.json) |
 | Death That Blooms Into a Flower | 388300 | [388300-death-that-blooms-into-a-flower.json](./388300-death-that-blooms-into-a-flower.json) |
@@ -8007,7 +8001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Der Pferderennstall | 257601 | [257601-der-pferderennstall.json](./257601-der-pferderennstall.json) |
 | Der Planer | 86048 | [86048-der-planer.json](./86048-der-planer.json) |
 | Der Planer 3 | 92964 | [92964-der-planer-3.json](./92964-der-planer-3.json) |
-| Der Rabenhof | 427123 | [427123-der-rabenhof.json](./427123-der-rabenhof.json) |
 | Der Räuber Hotzenplotz | 364340 | [364340-der-rauber-hotzenplotz.json](./364340-der-rauber-hotzenplotz.json) |
 | Der Schatz im Silbersee | 72045 | [72045-der-schatz-im-silbersee.json](./72045-der-schatz-im-silbersee.json) |
 | Der Spiel Tipp | 91607 | [91607-der-spiel-tipp.json](./91607-der-spiel-tipp.json) |
@@ -10977,7 +10970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Crisis 2 | 416083 | [416083-dino-crisis-2.json](./416083-dino-crisis-2.json) |
 | Dino Crisis 2 Recompiled | 426932 | [426932-dino-crisis-2-recompiled.json](./426932-dino-crisis-2-recompiled.json) |
 | Dino Crisis 3 | 5813 | [5813-dino-crisis-3.json](./5813-dino-crisis-3.json) |
-| Dino Crisis 3 Classic REbirth | 427180 | [427180-dino-crisis-3-classic-rebirth.json](./427180-dino-crisis-3-classic-rebirth.json) |
 | Dino Crisis Bundle | 329777 | [329777-dino-crisis-bundle.json](./329777-dino-crisis-bundle.json) |
 | Dino Crisis Rebirth | 389501 | [389501-dino-crisis-rebirth.json](./389501-dino-crisis-rebirth.json) |
 | Dino Crisis: 5th Anniversary | 161345 | [161345-dino-crisis-5th-anniversary.json](./161345-dino-crisis-5th-anniversary.json) |
@@ -14560,7 +14552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Stop in Red Wood | 378387 | [378387-dont-stop-in-red-wood.json](./378387-dont-stop-in-red-wood.json) |
 | Don't Stop Mike | 415574 | [415574-dont-stop-mike.json](./415574-dont-stop-mike.json) |
 | Don’t Stop Smiling | 384146 | [384146-don-t-stop-smiling.json](./384146-don-t-stop-smiling.json) |
-| Don't Stop the Beat | 427159 | [427159-dont-stop-the-beat.json](./427159-dont-stop-the-beat.json) |
 | Don't Stop You'll Die | 211794 | [211794-dont-stop-youll-die.json](./211794-dont-stop-youll-die.json) |
 | Don't Take It Personally, Babe, It Just Ain't Your Story | 66033 | [66033-dont-take-it-personally-babe-it-just-aint-your-story.json](./66033-dont-take-it-personally-babe-it-just-aint-your-story.json) |
 | Don't Take It Personally, I Just Don't Like You | 246924 | [246924-dont-take-it-personally-i-just-dont-like-you.json](./246924-dont-take-it-personally-i-just-dont-like-you.json) |
@@ -19662,7 +19653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drox Operative: Invasion of the Ancients | 8754 | [8754-drox-operative-invasion-of-the-ancients.json](./8754-drox-operative-invasion-of-the-ancients.json) |
 | Drsná Cesta | 14663 | [14663-drsna-cesta.json](./14663-drsna-cesta.json) |
 | Druaga Online: The Story of Aon | 54947 | [54947-druaga-online-the-story-of-aon.json](./54947-druaga-online-the-story-of-aon.json) |
-| Drudenlied | 427148 | [427148-drudenlied.json](./427148-drudenlied.json) |
 | Drudge | 388738 | [388738-drudge.json](./388738-drudge.json) |
 | Drug Business | 369040 | [369040-drug-business.json](./369040-drug-business.json) |
 | Drug Dealer 2049 | 421459 | [421459-drug-dealer-2049.json](./421459-drug-dealer-2049.json) |
