@@ -10807,7 +10807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies | 275575 | [275575-plants-vs-zombies.json](./275575-plants-vs-zombies.json) |
 | Plants vs. Zombies | 342043 | [342043-plants-vs-zombies.json](./342043-plants-vs-zombies.json) |
 | Plants vs. Zombies | 342044 | [342044-plants-vs-zombies.json](./342044-plants-vs-zombies.json) |
-| Plants vs. Zombies | 426481 | [426481-plants-vs-zombies.json](./426481-plants-vs-zombies.json) |
 | Plants vs. Zombies 2 Gardendless | 361106 | [361106-plants-vs-zombies-2-gardendless.json](./361106-plants-vs-zombies-2-gardendless.json) |
 | Plants vs. Zombies 2: A Journey Through Time and Space | 287879 | [287879-plants-vs-zombies-2-a-journey-through-time-and-space.json](./287879-plants-vs-zombies-2-a-journey-through-time-and-space.json) |
 | Plants vs. Zombies 2: Alternate UniverZ | 226055 | [226055-plants-vs-zombies-2-alternate-univerz.json](./226055-plants-vs-zombies-2-alternate-univerz.json) |
