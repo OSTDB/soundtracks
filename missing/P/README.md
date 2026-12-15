@@ -2752,6 +2752,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Park Town: Match 3 Game With a Story | 181649 | [181649-park-town-match-3-game-with-a-story.json](./181649-park-town-match-3-game-with-a-story.json) |
 | Park Up Car | 268972 | [268972-park-up-car.json](./268972-park-up-car.json) |
 | Park Walk | 157297 | [157297-park-walk.json](./157297-park-walk.json) |
+| Park-Go-Round: Push Your Luck | 435376 | [435376-park-go-round-push-your-luck.json](./435376-park-go-round-push-your-luck.json) |
 | Parkalien | 148401 | [148401-parkalien.json](./148401-parkalien.json) |
 | Parkan II | 7702 | [7702-parkan-ii.json](./7702-parkan-ii.json) |
 | Parkan: Iron Strategy | 7701 | [7701-parkan-iron-strategy.json](./7701-parkan-iron-strategy.json) |
@@ -3366,6 +3367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Path of Evil: Immortal Hunter | 174758 | [174758-path-of-evil-immortal-hunter.json](./174758-path-of-evil-immortal-hunter.json) |
 | Path of Exile 2 | 125642 | [125642-path-of-exile-2.json](./125642-path-of-exile-2.json) |
 | Path of Exile 2: Fate of the Vaal | 379282 | [379282-path-of-exile-2-fate-of-the-vaal.json](./379282-path-of-exile-2-fate-of-the-vaal.json) |
+| Path of Exile 2: Kalguuran Supporter Pack | 435331 | [435331-path-of-exile-2-kalguuran-supporter-pack.json](./435331-path-of-exile-2-kalguuran-supporter-pack.json) |
 | Path of Exile 2: Return of the Ancients | 403534 | [403534-path-of-exile-2-return-of-the-ancients.json](./403534-path-of-exile-2-return-of-the-ancients.json) |
 | Path of Exile 2: Runes of Aldur | 403535 | [403535-path-of-exile-2-runes-of-aldur.json](./403535-path-of-exile-2-runes-of-aldur.json) |
 | Path of Exile 2: The Last of the Druids | 378276 | [378276-path-of-exile-2-the-last-of-the-druids.json](./378276-path-of-exile-2-the-last-of-the-druids.json) |
@@ -6871,6 +6873,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pick-a-Pocket | 257696 | [257696-pick-a-pocket.json](./257696-pick-a-pocket.json) |
 | Pick-up League Hockey | 144441 | [144441-pick-up-league-hockey.json](./144441-pick-up-league-hockey.json) |
 | Pick, shoot, repeat! | 129075 | [129075-pick-shoot-repeat.json](./129075-pick-shoot-repeat.json) |
+| Pick! Idle Mining Game | 435346 | [435346-pick-idle-mining-game.json](./435346-pick-idle-mining-game.json) |
 | Picka: 30 Days to Love | 199215 | [199215-picka-30-days-to-love.json](./199215-picka-30-days-to-love.json) |
 | Pickaxe Friends | 258678 | [258678-pickaxe-friends.json](./258678-pickaxe-friends.json) |
 | Pickaxe Tower | 362860 | [362860-pickaxe-tower.json](./362860-pickaxe-tower.json) |
