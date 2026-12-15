@@ -7898,7 +7898,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gōngchéng Sānguózhì | 299373 | [299373-gongcheng-sanguozhi.json](./299373-gongcheng-sanguozhi.json) |
 | Gongo | 168572 | [168572-gongo.json](./168572-gongo.json) |
 | Gongpoui Sullaejapgi | 220286 | [220286-gongpoui-sullaejapgi.json](./220286-gongpoui-sullaejapgi.json) |
-| Gonna Be ?? | 427137 | [427137-gonna-be.json](./427137-gonna-be.json) |
 | Gonne Wrong | 151142 | [151142-gonne-wrong.json](./151142-gonne-wrong.json) |
 | Gonner | 19002 | [19002-gonner.json](./19002-gonner.json) |
 | Gonner: Blüberry Edition | 111319 | [111319-gonner-bluberry-edition.json](./111319-gonner-bluberry-edition.json) |
@@ -8126,7 +8125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goody | 39070 | [39070-goody.json](./39070-goody.json) |
 | Goody Bad Heroes | 185738 | [185738-goody-bad-heroes.json](./185738-goody-bad-heroes.json) |
 | Gooey | 368139 | [368139-gooey.json](./368139-gooey.json) |
-| Gooey | 427261 | [427261-gooey.json](./427261-gooey.json) |
 | Goof Ball | 78033 | [78033-goof-ball.json](./78033-goof-ball.json) |
 | Goof Troop | 325563 | [325563-goof-troop.json](./325563-goof-troop.json) |
 | Goof Troop ST: Space Treasure | 215378 | [215378-goof-troop-st-space-treasure.json](./215378-goof-troop-st-space-treasure.json) |
@@ -9602,7 +9600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graveyard Miner | 255800 | [255800-graveyard-miner.json](./255800-graveyard-miner.json) |
 | Graveyard Orbit | 407329 | [407329-graveyard-orbit.json](./407329-graveyard-orbit.json) |
 | Graveyard Report | 391105 | [391105-graveyard-report.json](./391105-graveyard-report.json) |
-| Graveyard RPG | 427163 | [427163-graveyard-rpg.json](./427163-graveyard-rpg.json) |
 | Graveyard Shift | 216230 | [216230-graveyard-shift.json](./216230-graveyard-shift.json) |
 | Graveyard Shift | 271588 | [271588-graveyard-shift.json](./271588-graveyard-shift.json) |
 | Graveyard Shift | 292517 | [292517-graveyard-shift.json](./292517-graveyard-shift.json) |
@@ -11510,7 +11507,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grunder | 278517 | [278517-grunder.json](./278517-grunder.json) |
 | GrundHeim | 235969 | [235969-grundheim.json](./235969-grundheim.json) |
 | Grundlewhack | 380527 | [380527-grundlewhack.json](./380527-grundlewhack.json) |
-| Grundriss | 427114 | [427114-grundriss.json](./427114-grundriss.json) |
 | Grundschule Deutsch | 91624 | [91624-grundschule-deutsch.json](./91624-grundschule-deutsch.json) |
 | Grundschule Lernspaß mit Hexe Lilli: Mathematik Klasse 1+2 | 403069 | [403069-grundschule-lernspa-mit-hexe-lilli-mathematik-klasse-1-2.json](./403069-grundschule-lernspa-mit-hexe-lilli-mathematik-klasse-1-2.json) |
 | Grundschule Mathematik | 91622 | [91622-grundschule-mathematik.json](./91622-grundschule-mathematik.json) |
@@ -13175,8 +13171,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gym Simulator 24 | 263793 | [263793-gym-simulator-24.json](./263793-gym-simulator-24.json) |
 | Gym Simulator 26 | 397070 | [397070-gym-simulator-26.json](./397070-gym-simulator-26.json) |
 | Gym Simulator Ultimate | 312441 | [312441-gym-simulator-ultimate.json](./312441-gym-simulator-ultimate.json) |
-| Gym Tidy Up | 427135 | [427135-gym-tidy-up.json](./427135-gym-tidy-up.json) |
-| Gym Tidy: Re-rack Your Weights | 427134 | [427134-gym-tidy-re-rack-your-weights.json](./427134-gym-tidy-re-rack-your-weights.json) |
 | Gym Tycoon | 139532 | [139532-gym-tycoon.json](./139532-gym-tycoon.json) |
 | GymBeasts | 194836 | [194836-gymbeasts.json](./194836-gymbeasts.json) |
 | GymBro | 309954 | [309954-gymbro.json](./309954-gymbro.json) |
