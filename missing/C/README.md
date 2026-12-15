@@ -6919,6 +6919,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chaos Chain: Supporter Cosmetic Pack | 261502 | [261502-chaos-chain-supporter-cosmetic-pack.json](./261502-chaos-chain-supporter-cosmetic-pack.json) |
 | Chaos Chain: Supporter Cosmetic Pack 2 | 289504 | [289504-chaos-chain-supporter-cosmetic-pack-2.json](./289504-chaos-chain-supporter-cosmetic-pack-2.json) |
 | Chaos Chain: Supporter Cosmetic Pack 3 | 302592 | [302592-chaos-chain-supporter-cosmetic-pack-3.json](./302592-chaos-chain-supporter-cosmetic-pack-3.json) |
+| Chaos Chess: Definitive Edition | 435554 | [435554-chaos-chess-definitive-edition.json](./435554-chaos-chess-definitive-edition.json) |
 | Chaos Chronicle | 57893 | [57893-chaos-chronicle.json](./57893-chaos-chronicle.json) |
 | Chaos Chronicles | 63923 | [63923-chaos-chronicles.json](./63923-chaos-chronicles.json) |
 | Chaos Classroom | 343752 | [343752-chaos-classroom.json](./343752-chaos-classroom.json) |
@@ -7852,6 +7853,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess or Die! | 105725 | [105725-chess-or-die.json](./105725-chess-or-die.json) |
 | Chess Peace | 401021 | [401021-chess-peace.json](./401021-chess-peace.json) |
 | Chess Pills | 203931 | [203931-chess-pills.json](./203931-chess-pills.json) |
+| Chess Pit | 435556 | [435556-chess-pit.json](./435556-chess-pit.json) |
 | Chess Player 2150 | 70473 | [70473-chess-player-2150.json](./70473-chess-player-2150.json) |
 | Chess Premium HD | 89487 | [89487-chess-premium-hd.json](./89487-chess-premium-hd.json) |
 | Chess President | 368717 | [368717-chess-president.json](./368717-chess-president.json) |
@@ -18545,6 +18547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Craftae | 340345 | [340345-craftae.json](./340345-craftae.json) |
 | Craftaway | 355032 | [355032-craftaway.json](./355032-craftaway.json) |
 | Craftbound | 216119 | [216119-craftbound.json](./216119-craftbound.json) |
+| Craftbox | 435538 | [435538-craftbox.json](./435538-craftbox.json) |
 | CraftCraft: Fantasy Merchant Simulator | 249178 | [249178-craftcraft-fantasy-merchant-simulator.json](./249178-craftcraft-fantasy-merchant-simulator.json) |
 | CraftedBattle | 87469 | [87469-craftedbattle.json](./87469-craftedbattle.json) |
 | Crafter | 326042 | [326042-crafter.json](./326042-crafter.json) |
@@ -20282,6 +20285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Critter Escape | 373229 | [373229-critter-escape.json](./373229-critter-escape.json) |
 | Critter Gang | 323496 | [323496-critter-gang.json](./323496-critter-gang.json) |
 | Critter Isle | 334301 | [334301-critter-isle.json](./334301-critter-isle.json) |
+| Critter Isles | 435598 | [435598-critter-isles.json](./435598-critter-isles.json) |
 | Critter Kart | 122216 | [122216-critter-kart.json](./122216-critter-kart.json) |
 | Critter Loop | 412267 | [412267-critter-loop.json](./412267-critter-loop.json) |
 | Critter Panic! | 212410 | [212410-critter-panic.json](./212410-critter-panic.json) |
@@ -22920,6 +22924,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curses | 165279 | [165279-curses.json](./165279-curses.json) |
 | Curses | 346510 | [346510-curses.json](./346510-curses.json) |
 | Curses | 92940 | [92940-curses.json](./92940-curses.json) |
+| Curses Cleared | 435571 | [435571-curses-cleared.json](./435571-curses-cleared.json) |
 | Curses of Tarot | 186422 | [186422-curses-of-tarot.json](./186422-curses-of-tarot.json) |
 | Cursetorn | 153558 | [153558-cursetorn.json](./153558-cursetorn.json) |
 | Cursewarden | 348233 | [348233-cursewarden.json](./348233-cursewarden.json) |
@@ -23512,6 +23517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyber Strike | 194001 | [194001-cyber-strike.json](./194001-cyber-strike.json) |
 | Cyber Strike | 282002 | [282002-cyber-strike.json](./282002-cyber-strike.json) |
 | Cyber Strike | 78211 | [78211-cyber-strike.json](./78211-cyber-strike.json) |
+| Cyber Strike Manager Idle | 435566 | [435566-cyber-strike-manager-idle.json](./435566-cyber-strike-manager-idle.json) |
 | Cyber Surf | 89679 | [89679-cyber-surf.json](./89679-cyber-surf.json) |
 | Cyber Sweep | 202620 | [202620-cyber-sweep.json](./202620-cyber-sweep.json) |
 | Cyber Tamer | 245936 | [245936-cyber-tamer.json](./245936-cyber-tamer.json) |
