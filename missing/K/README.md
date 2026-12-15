@@ -981,6 +981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kapital13 | 199299 | [199299-kapital13.json](./199299-kapital13.json) |
 | Kapitan Pronin: Odin protiv vseh | 202199 | [202199-kapitan-pronin-odin-protiv-vseh.json](./202199-kapitan-pronin-odin-protiv-vseh.json) |
 | Kapka The Game | 416014 | [416014-kapka-the-game.json](./416014-kapka-the-game.json) |
+| Kaplow! | 435540 | [435540-kaplow.json](./435540-kaplow.json) |
 | Kaporanga | 396454 | [396454-kaporanga.json](./396454-kaporanga.json) |
 | Kapow Pets | 211367 | [211367-kapow-pets.json](./211367-kapow-pets.json) |
 | Kappa Kanji Adventure | 263803 | [263803-kappa-kanji-adventure.json](./263803-kappa-kanji-adventure.json) |
