@@ -4488,6 +4488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nice to Meet You, Again | 399341 | [399341-nice-to-meet-you-again.json](./399341-nice-to-meet-you-again.json) |
 | Nice to NO you | 139240 | [139240-nice-to-no-you.json](./139240-nice-to-no-you.json) |
 | Nice To Yeet You | 309761 | [309761-nice-to-yeet-you.json](./309761-nice-to-yeet-you.json) |
+| Nice Try, Officer! | 434171 | [434171-nice-try-officer.json](./434171-nice-try-officer.json) |
 | Nice Try! | 129229 | [129229-nice-try.json](./129229-nice-try.json) |
 | Nice Way | 76689 | [76689-nice-way.json](./76689-nice-way.json) |
 | Nicely Dicely | 226020 | [226020-nicely-dicely.json](./226020-nicely-dicely.json) |
@@ -8841,6 +8842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuumonsters | 397002 | [397002-nuumonsters.json](./397002-nuumonsters.json) |
 | Nuumonsters: Classic | 142668 | [142668-nuumonsters-classic.json](./142668-nuumonsters-classic.json) |
 | Nuvavult | 126360 | [126360-nuvavult.json](./126360-nuvavult.json) |
+| Nuvereth | 434707 | [434707-nuvereth.json](./434707-nuvereth.json) |
 | Nuvoid | 25906 | [25906-nuvoid.json](./25906-nuvoid.json) |
 | Nuvoloso | 364466 | [364466-nuvoloso.json](./364466-nuvoloso.json) |
 | Nǚwáng | 407321 | [407321-nuwang.json](./407321-nuwang.json) |
