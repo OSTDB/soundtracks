@@ -6576,6 +6576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herbal Remedies | 266203 | [266203-herbal-remedies.json](./266203-herbal-remedies.json) |
 | Herbalist Simulator | 127826 | [127826-herbalist-simulator.json](./127826-herbalist-simulator.json) |
 | Herbals Tycoon | 328369 | [328369-herbals-tycoon.json](./328369-herbals-tycoon.json) |
+| Herbals Tycoon: Herbal Richman | 435340 | [435340-herbals-tycoon-herbal-richman.json](./435340-herbals-tycoon-herbal-richman.json) |
 | Herbert Crawler Post LD Edition | 180551 | [180551-herbert-crawler-post-ld-edition.json](./180551-herbert-crawler-post-ld-edition.json) |
 | Herbert's Dummy Run | 30217 | [30217-herberts-dummy-run.json](./30217-herberts-dummy-run.json) |
 | Herbert's Island Adventure | 313575 | [313575-herberts-island-adventure.json](./313575-herberts-island-adventure.json) |
@@ -10336,6 +10337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow Knight: Silksong - Sea of Sorrow | 381684 | [381684-hollow-knight-silksong-sea-of-sorrow.json](./381684-hollow-knight-silksong-sea-of-sorrow.json) |
 | Hollow Knight: The Glimmering Realm | 375989 | [375989-hollow-knight-the-glimmering-realm.json](./375989-hollow-knight-the-glimmering-realm.json) |
 | Hollow Knight: The Grimm Troupe | 106817 | [106817-hollow-knight-the-grimm-troupe.json](./106817-hollow-knight-the-grimm-troupe.json) |
+| Hollow Life | 435360 | [435360-hollow-life.json](./435360-hollow-life.json) |
 | Hollow Life and Insincere Words | 358473 | [358473-hollow-life-and-insincere-words.json](./358473-hollow-life-and-insincere-words.json) |
 | Hollow Longing | 292720 | [292720-hollow-longing.json](./292720-hollow-longing.json) |
 | Hollow Memories | 385847 | [385847-hollow-memories.json](./385847-hollow-memories.json) |
