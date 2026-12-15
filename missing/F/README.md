@@ -4643,7 +4643,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ferromon Together | 226050 | [226050-ferromon-together.json](./226050-ferromon-together.json) |
 | Ferroplasma | 130265 | [130265-ferroplasma.json](./130265-ferroplasma.json) |
 | FerroSlug | 218727 | [218727-ferroslug.json](./218727-ferroslug.json) |
-| Ferrovalis | 427304 | [427304-ferrovalis.json](./427304-ferrovalis.json) |
 | Ferrule Instincts | 211952 | [211952-ferrule-instincts.json](./211952-ferrule-instincts.json) |
 | Ferrum | 406729 | [406729-ferrum.json](./406729-ferrum.json) |
 | Ferrum inc | 199571 | [199571-ferrum-inc.json](./199571-ferrum-inc.json) |
