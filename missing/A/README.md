@@ -3024,7 +3024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ace & Hearts | 142084 | [142084-ace-and-hearts.json](./142084-ace-and-hearts.json) |
 | ACE 2 | 13283 | [13283-ace-2.json](./13283-ace-2.json) |
 | ACE 2088 | 60721 | [60721-ace-2088.json](./60721-ace-2088.json) |
-| Ace Academy | 424960 | [424960-ace-academy.json](./424960-ace-academy.json) |
 | ACE Academy | 34610 | [34610-ace-academy.json](./34610-ace-academy.json) |
 | Ace Angler | 144863 | [144863-ace-angler.json](./144863-ace-angler.json) |
 | Ace Angler | 292017 | [292017-ace-angler.json](./292017-ace-angler.json) |
