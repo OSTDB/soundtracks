@@ -26330,6 +26330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spray Paint Simulator | 322702 | [322702-spray-paint-simulator.json](./322702-spray-paint-simulator.json) |
 | Spray to Grail | 420410 | [420410-spray-to-grail.json](./420410-spray-to-grail.json) |
 | Spray Trace | 422480 | [422480-spray-trace.json](./422480-spray-trace.json) |
+| Spray's Playhouse | 434224 | [434224-sprays-playhouse.json](./434224-sprays-playhouse.json) |
 | Spread | 210961 | [210961-spread.json](./210961-spread.json) |
 | Spread Eagle Cross the Block! | 144611 | [144611-spread-eagle-cross-the-block.json](./144611-spread-eagle-cross-the-block.json) |
 | Spread Fire | 245081 | [245081-spread-fire.json](./245081-spread-fire.json) |
@@ -28371,7 +28372,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars: Galactic Battlegrounds Saga | 35596 | [35596-star-wars-galactic-battlegrounds-saga.json](./35596-star-wars-galactic-battlegrounds-saga.json) |
 | Star Wars: Galactic Defense | 75565 | [75565-star-wars-galactic-defense.json](./75565-star-wars-galactic-defense.json) |
 | Star Wars: Galactic Laser Pinball Game | 205709 | [205709-star-wars-galactic-laser-pinball-game.json](./205709-star-wars-galactic-laser-pinball-game.json) |
+| Star Wars: Galactic Racer - M-336 Carmine Landspeeder | 434242 | [434242-star-wars-galactic-racer-m-336-carmine-landspeeder.json](./434242-star-wars-galactic-racer-m-336-carmine-landspeeder.json) |
 | Star Wars: Galactic Racer - M-337 Warrior Speeder Bike | 434244 | [434244-star-wars-galactic-racer-m-337-warrior-speeder-bike.json](./434244-star-wars-galactic-racer-m-337-warrior-speeder-bike.json) |
+| Star Wars: Galactic Racer - M-338 Tempest Skim Speeder | 434243 | [434243-star-wars-galactic-racer-m-338-tempest-skim-speeder.json](./434243-star-wars-galactic-racer-m-338-tempest-skim-speeder.json) |
+| Star Wars: Galactic Racer - M-68 Landspeeder 'Icon Vehicle' | 434235 | [434235-star-wars-galactic-racer-m-68-landspeeder-icon-vehicle.json](./434235-star-wars-galactic-racer-m-68-landspeeder-icon-vehicle.json) |
 | Star Wars: Galactic Racer - Speed Legends Vehicle Pack | 434250 | [434250-star-wars-galactic-racer-speed-legends-vehicle-pack.json](./434250-star-wars-galactic-racer-speed-legends-vehicle-pack.json) |
 | Star Wars: Galactic Racer - The Mandalorian Speeder Pack | 434246 | [434246-star-wars-galactic-racer-the-mandalorian-speeder-pack.json](./434246-star-wars-galactic-racer-the-mandalorian-speeder-pack.json) |
 | Star Wars: Galaxies - Starter Kit | 77212 | [77212-star-wars-galaxies-starter-kit.json](./77212-star-wars-galaxies-starter-kit.json) |
@@ -29663,6 +29667,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Static Condition | 393102 | [393102-static-condition.json](./393102-static-condition.json) |
 | Static Dread: The Lighthouse | 330815 | [330815-static-dread-the-lighthouse.json](./330815-static-dread-the-lighthouse.json) |
 | Static Dread: The Submarine | 376689 | [376689-static-dread-the-submarine.json](./376689-static-dread-the-submarine.json) |
+| Static Grain: Quiet a Night | 434226 | [434226-static-grain-quiet-a-night.json](./434226-static-grain-quiet-a-night.json) |
 | Static Hero | 27058 | [27058-static-hero.json](./27058-static-hero.json) |
 | Static Hour | 415918 | [415918-static-hour.json](./415918-static-hour.json) |
 | Static Mag | 265812 | [265812-static-mag.json](./265812-static-mag.json) |
@@ -33950,6 +33955,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suffocation | 295871 | [295871-suffocation.json](./295871-suffocation.json) |
 | Sufjan Stevens' A Christmas Game | 182432 | [182432-sufjan-stevens-a-christmas-game.json](./182432-sufjan-stevens-a-christmas-game.json) |
 | Sufoco | 109849 | [109849-sufoco.json](./109849-sufoco.json) |
+| Sufoku | 434212 | [434212-sufoku.json](./434212-sufoku.json) |
 | SUGA: Survival Game | 376470 | [376470-suga-survival-game.json](./376470-suga-survival-game.json) |
 | Sugamenia | 296502 | [296502-sugamenia.json](./296502-sugamenia.json) |
 | Sugar & Rolling Stone | 344712 | [344712-sugar-and-rolling-stone.json](./344712-sugar-and-rolling-stone.json) |
@@ -40367,6 +40373,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweet Reversi | 208348 | [208348-sweet-reversi.json](./208348-sweet-reversi.json) |
 | Sweet Robot | 339444 | [339444-sweet-robot.json](./339444-sweet-robot.json) |
 | Sweet Rock Paper Scissors | 392918 | [392918-sweet-rock-paper-scissors.json](./392918-sweet-rock-paper-scissors.json) |
+| Sweet Roll Matching Simulator | 434227 | [434227-sweet-roll-matching-simulator.json](./434227-sweet-roll-matching-simulator.json) |
 | Sweet Room | 392901 | [392901-sweet-room.json](./392901-sweet-room.json) |
 | Sweet Run | 392919 | [392919-sweet-run.json](./392919-sweet-run.json) |
 | Sweet Runaway | 185333 | [185333-sweet-runaway.json](./185333-sweet-runaway.json) |
