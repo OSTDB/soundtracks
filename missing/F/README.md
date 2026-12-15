@@ -9918,6 +9918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FlyBird Leap | 260207 | [260207-flybird-leap.json](./260207-flybird-leap.json) |
 | Flyboy | 39894 | [39894-flyboy.json](./39894-flyboy.json) |
 | Flyboys Squadron | 62305 | [62305-flyboys-squadron.json](./62305-flyboys-squadron.json) |
+| Flybrain Lab | 435350 | [435350-flybrain-lab.json](./435350-flybrain-lab.json) |
 | FlyBye | 249931 | [249931-flybye.json](./249931-flybye.json) |
 | Flycatcher | 93528 | [93528-flycatcher.json](./93528-flycatcher.json) |
 | FlyChivements | 163023 | [163023-flychivements.json](./163023-flychivements.json) |
@@ -10207,6 +10208,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fog of War: The Battle for Cerberus | 117860 | [117860-fog-of-war-the-battle-for-cerberus.json](./117860-fog-of-war-the-battle-for-cerberus.json) |
 | Fog Racing Circuit | 370177 | [370177-fog-racing-circuit.json](./370177-fog-racing-circuit.json) |
 | Fog: Battle Royale | 208186 | [208186-fog-battle-royale.json](./208186-fog-battle-royale.json) |
+| Fogblower | 435347 | [435347-fogblower.json](./435347-fogblower.json) |
 | Fogbound | 377512 | [377512-fogbound.json](./377512-fogbound.json) |
 | Fogel and Porki Evil Arcade | 211675 | [211675-fogel-and-porki-evil-arcade.json](./211675-fogel-and-porki-evil-arcade.json) |
 | Foggy Golf | 378686 | [378686-foggy-golf.json](./378686-foggy-golf.json) |
@@ -13578,6 +13580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | French Meat | 143290 | [143290-french-meat.json](./143290-french-meat.json) |
 | French Meat 2 | 143838 | [143838-french-meat-2.json](./143838-french-meat-2.json) |
 | French Tarot | 100488 | [100488-french-tarot.json](./100488-french-tarot.json) |
+| French Tax Simulator | 435351 | [435351-french-tax-simulator.json](./435351-french-tax-simulator.json) |
 | French with Rayman | 193346 | [193346-french-with-rayman.json](./193346-french-with-rayman.json) |
 | FrenchConnection | 364774 | [364774-frenchconnection.json](./364774-frenchconnection.json) |
 | Frenchy Bird | 85634 | [85634-frenchy-bird.json](./85634-frenchy-bird.json) |
