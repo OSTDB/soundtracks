@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T13:35:56.024Z",
-  "total_soundtracks": 4100,
+  "generated_at": "2026-12-15T13:55:55.779Z",
+  "total_soundtracks": 4101,
   "games": [
     {
       "igdb_id": 292844,
@@ -33727,6 +33727,20 @@
         {
           "album_name": "PRINCESS CONNECT! Re:Dive ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/5QpiF0FZd8JIKHO4YOhy5w",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 426386,
+      "game_name": "Project Android",
+      "game_url": "https://ostdb.net/games/project-android",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736c6d78d4e456c0ebc8c56fb4",
+      "albums": [
+        {
+          "album_name": "Project Android (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/349WNfhDVDDZDAWQUgIX5h",
           "apple_music_url": "",
           "album_link_url": ""
         }
