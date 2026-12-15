@@ -19330,6 +19330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sly Collection | 7458 | [7458-the-sly-collection.json](./7458-the-sly-collection.json) |
 | The Sly Fox | 122948 | [122948-the-sly-fox.json](./122948-the-sly-fox.json) |
 | The Small Christmas Game | 178580 | [178580-the-small-christmas-game.json](./178580-the-small-christmas-game.json) |
+| The Small Kingdom | 434225 | [434225-the-small-kingdom.json](./434225-the-small-kingdom.json) |
 | The Smash Cars Tournament | 195145 | [195145-the-smash-cars-tournament.json](./195145-the-smash-cars-tournament.json) |
 | The Smell of Death: A Tsugunohi Tale - Steam Edition | 275425 | [275425-the-smell-of-death-a-tsugunohi-tale-steam-edition.json](./275425-the-smell-of-death-a-tsugunohi-tale-steam-edition.json) |
 | The Smelly Mystery | 71809 | [71809-the-smelly-mystery.json](./71809-the-smelly-mystery.json) |
@@ -21251,6 +21252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The very long walk | 77655 | [77655-the-very-long-walk.json](./77655-the-very-long-walk.json) |
 | The Very Oganized Thief | 50257 | [50257-the-very-oganized-thief.json](./50257-the-very-oganized-thief.json) |
 | The Very Organized Thief | 50225 | [50225-the-very-organized-thief.json](./50225-the-very-organized-thief.json) |
+| The Vessel | 434713 | [434713-the-vessel.json](./434713-the-vessel.json) |
 | The VHS Paradise | 281553 | [281553-the-vhs-paradise.json](./281553-the-vhs-paradise.json) |
 | The Vice Squad | 47252 | [47252-the-vice-squad.json](./47252-the-vice-squad.json) |
 | The Victims of Lost Sunny Days: Eclipse | 343143 | [343143-the-victims-of-lost-sunny-days-eclipse.json](./343143-the-victims-of-lost-sunny-days-eclipse.json) |
@@ -30682,6 +30684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touhou Spirits | 306041 | [306041-touhou-spirits.json](./306041-touhou-spirits.json) |
 | Touhou Stacking Duel | 411404 | [411404-touhou-stacking-duel.json](./411404-touhou-stacking-duel.json) |
 | Touhou Suijin Kairou: Faith in the Goddess of Suwa. | 114095 | [114095-touhou-suijin-kairou-faith-in-the-goddess-of-suwa.json](./114095-touhou-suijin-kairou-faith-in-the-goddess-of-suwa.json) |
+| Touhou Sukusuku Racing | 434209 | [434209-touhou-sukusuku-racing.json](./434209-touhou-sukusuku-racing.json) |
 | Touhou Tenkarou: Frantically Forbidden Fruit | 285176 | [285176-touhou-tenkarou-frantically-forbidden-fruit.json](./285176-touhou-tenkarou-frantically-forbidden-fruit.json) |
 | Touhou Tenkuushou: Hidden Star in Four Seasons | 75385 | [75385-touhou-tenkuushou-hidden-star-in-four-seasons.json](./75385-touhou-tenkuushou-hidden-star-in-four-seasons.json) |
 | Touhou Tenryuuguu: Heavenly Gathering of Clouds | 413607 | [413607-touhou-tenryuuguu-heavenly-gathering-of-clouds.json](./413607-touhou-tenryuuguu-heavenly-gathering-of-clouds.json) |
