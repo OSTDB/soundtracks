@@ -16264,6 +16264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boxed In | 403087 | [403087-boxed-in.json](./403087-boxed-in.json) |
 | Boxed In | 76687 | [76687-boxed-in.json](./76687-boxed-in.json) |
 | Boxed In | 95394 | [95394-boxed-in.json](./95394-boxed-in.json) |
+| Boxed Into a Corner | 435349 | [435349-boxed-into-a-corner.json](./435349-boxed-into-a-corner.json) |
 | Boxed Out | 116536 | [116536-boxed-out.json](./116536-boxed-out.json) |
 | Boxed Out | 384737 | [384737-boxed-out.json](./384737-boxed-out.json) |
 | Boxed Tower: Actual Tower Defense | 251754 | [251754-boxed-tower-actual-tower-defense.json](./251754-boxed-tower-actual-tower-defense.json) |
@@ -19468,6 +19469,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Build A Queen: Pirate DLC | 390913 | [390913-build-a-queen-pirate-dlc.json](./390913-build-a-queen-pirate-dlc.json) |
 | Build A Queen: Pirate Edition | 399812 | [399812-build-a-queen-pirate-edition.json](./399812-build-a-queen-pirate-edition.json) |
 | Build A Queen: Prince DLC | 390914 | [390914-build-a-queen-prince-dlc.json](./390914-build-a-queen-prince-dlc.json) |
+| Build a Sand Castle | 435354 | [435354-build-a-sand-castle.json](./435354-build-a-sand-castle.json) |
 | Build A Train | 96315 | [96315-build-a-train.json](./96315-build-a-train.json) |
 | Build A Train 2 | 100728 | [100728-build-a-train-2.json](./100728-build-a-train-2.json) |
 | Build A World | 126125 | [126125-build-a-world.json](./126125-build-a-world.json) |
