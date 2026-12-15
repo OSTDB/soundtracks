@@ -7986,7 +7986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not Quite A Fairy Tale | 311895 | [311895-not-quite-a-fairy-tale.json](./311895-not-quite-a-fairy-tale.json) |
 | Not Quite Dead | 414336 | [414336-not-quite-dead.json](./414336-not-quite-dead.json) |
 | Not Quite Right | 180400 | [180400-not-quite-right.json](./180400-not-quite-right.json) |
-| Not Quite Trash | 427296 | [427296-not-quite-trash.json](./427296-not-quite-trash.json) |
 | Not Quite Vegas | 315407 | [315407-not-quite-vegas.json](./315407-not-quite-vegas.json) |
 | Not Raised by Wolves | 372980 | [372980-not-raised-by-wolves.json](./372980-not-raised-by-wolves.json) |
 | Not seafoam | 176937 | [176937-not-seafoam.json](./176937-not-seafoam.json) |
