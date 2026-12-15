@@ -4497,6 +4497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Lead | 425585 | [425585-red-lead.json](./425585-red-lead.json) |
 | Red Leaves | 343285 | [343285-red-leaves.json](./343285-red-leaves.json) |
 | Red Letter Day 2 | 253043 | [253043-red-letter-day-2.json](./253043-red-letter-day-2.json) |
+| Red Life | 434238 | [434238-red-life.json](./434238-red-life.json) |
 | Red Light | 345432 | [345432-red-light.json](./345432-red-light.json) |
 | Red Lightning | 265451 | [265451-red-lightning.json](./265451-red-lightning.json) |
 | Red Lightning | 57630 | [57630-red-lightning.json](./57630-red-lightning.json) |
@@ -5616,6 +5617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remain 3 | 260855 | [260855-remain-3.json](./260855-remain-3.json) |
 | Remain At Your Desk | 401513 | [401513-remain-at-your-desk.json](./401513-remain-at-your-desk.json) |
 | Remain on Earth | 316135 | [316135-remain-on-earth.json](./316135-remain-on-earth.json) |
+| Remaindr | 434702 | [434702-remaindr.json](./434702-remaindr.json) |
 | Remaining Grace | 413307 | [413307-remaining-grace.json](./413307-remaining-grace.json) |
 | Remains | 151910 | [151910-remains.json](./151910-remains.json) |
 | Remains | 274157 | [274157-remains.json](./274157-remains.json) |
