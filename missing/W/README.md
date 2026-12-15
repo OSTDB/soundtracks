@@ -3328,7 +3328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Sing UK Hits | 5274 | [5274-we-sing-uk-hits.json](./5274-we-sing-uk-hits.json) |
 | We Ski & Snowboard | 5276 | [5276-we-ski-and-snowboard.json](./5276-we-ski-and-snowboard.json) |
 | We Stay Behind | 121827 | [121827-we-stay-behind.json](./121827-we-stay-behind.json) |
-| We Surrender! | 427109 | [427109-we-surrender.json](./427109-we-surrender.json) |
 | We Surround You | 150687 | [150687-we-surround-you.json](./150687-we-surround-you.json) |
 | We Survive Tonight | 199227 | [199227-we-survive-tonight.json](./199227-we-survive-tonight.json) |
 | We Suspect Foul Play | 293338 | [293338-we-suspect-foul-play.json](./293338-we-suspect-foul-play.json) |
@@ -3363,7 +3362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We'll Meet Once More | 206030 | [206030-well-meet-once-more.json](./206030-well-meet-once-more.json) |
 | We're All Dead Here | 257496 | [257496-were-all-dead-here.json](./257496-were-all-dead-here.json) |
 | We're All Going to Die | 143807 | [143807-were-all-going-to-die.json](./143807-were-all-going-to-die.json) |
-| We’re All In! | 427145 | [427145-we-re-all-in.json](./427145-we-re-all-in.json) |
 | We're Back! A Dinosaur's Story | 241985 | [241985-were-back-a-dinosaurs-story.json](./241985-were-back-a-dinosaurs-story.json) |
 | We're Back!: A Dinosaur's Story | 19685 | [19685-were-back-a-dinosaurs-story.json](./19685-were-back-a-dinosaurs-story.json) |
 | We're Closed Sorry | 298775 | [298775-were-closed-sorry.json](./298775-were-closed-sorry.json) |
@@ -3626,7 +3624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weeping Cherries | 358645 | [358645-weeping-cherries.json](./358645-weeping-cherries.json) |
 | Weeping Doll | 25340 | [25340-weeping-doll.json](./25340-weeping-doll.json) |
 | Weeping Falls Massacre | 204467 | [204467-weeping-falls-massacre.json](./204467-weeping-falls-massacre.json) |
-| Weeping of the Empire: Tears of the Kingdom | 427245 | [427245-weeping-of-the-empire-tears-of-the-kingdom.json](./427245-weeping-of-the-empire-tears-of-the-kingdom.json) |
 | Weeping Skies | 47583 | [47583-weeping-skies.json](./47583-weeping-skies.json) |
 | Weeping Willow | 122366 | [122366-weeping-willow.json](./122366-weeping-willow.json) |
 | WeeRPG | 157458 | [157458-weerpg.json](./157458-weerpg.json) |
@@ -4056,7 +4053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Western Games | 36657 | [36657-western-games.json](./36657-western-games.json) |
 | Western Girls | 367092 | [367092-western-girls.json](./367092-western-girls.json) |
 | Western Gun | 11514 | [11514-western-gun.json](./11514-western-gun.json) |
-| Western Gun Part II | 427099 | [427099-western-gun-part-ii.json](./427099-western-gun-part-ii.json) |
 | Western Gun Shop Simulator | 401140 | [401140-western-gun-shop-simulator.json](./401140-western-gun-shop-simulator.json) |
 | Western Guns: Episode 01 - Redemption | 28572 | [28572-western-guns-episode-01-redemption.json](./28572-western-guns-episode-01-redemption.json) |
 | Western Justice | 391777 | [391777-western-justice.json](./391777-western-justice.json) |
@@ -4248,7 +4244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What a Mario World! | 407617 | [407617-what-a-mario-world.json](./407617-what-a-mario-world.json) |
 | What a Shitty Job | 348869 | [348869-what-a-shitty-job.json](./348869-what-a-shitty-job.json) |
 | What A Trash Game | 104150 | [104150-what-a-trash-game.json](./104150-what-a-trash-game.json) |
-| What Are You Staring At? | 427152 | [427152-what-are-you-staring-at.json](./427152-what-are-you-staring-at.json) |
 | What Are You Stupid | 96403 | [96403-what-are-you-stupid.json](./96403-what-are-you-stupid.json) |
 | What Awaits Us Below | 177295 | [177295-what-awaits-us-below.json](./177295-what-awaits-us-below.json) |
 | What Awaits, Aleksey? | 297897 | [297897-what-awaits-aleksey.json](./297897-what-awaits-aleksey.json) |
@@ -5180,7 +5175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whispering Breeze | 282207 | [282207-whispering-breeze.json](./282207-whispering-breeze.json) |
 | Whispering Death | 312551 | [312551-whispering-death.json](./312551-whispering-death.json) |
 | Whispering Dream | 314059 | [314059-whispering-dream.json](./314059-whispering-dream.json) |
-| Whispering Eclipsia | 427229 | [427229-whispering-eclipsia.json](./427229-whispering-eclipsia.json) |
 | Whispering Fears | 270824 | [270824-whispering-fears.json](./270824-whispering-fears.json) |
 | Whispering Flames | 107933 | [107933-whispering-flames.json](./107933-whispering-flames.json) |
 | Whispering Fog | 348655 | [348655-whispering-fog.json](./348655-whispering-fog.json) |
@@ -5292,7 +5286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Chocolate | 330247 | [330247-white-chocolate.json](./330247-white-chocolate.json) |
 | White Christmas | 424439 | [424439-white-christmas.json](./424439-white-christmas.json) |
 | White City Dating Sim | 394164 | [394164-white-city-dating-sim.json](./394164-white-city-dating-sim.json) |
-| White Clothes: Purify | 427140 | [427140-white-clothes-purify.json](./427140-white-clothes-purify.json) |
 | White Clouds | 414152 | [414152-white-clouds.json](./414152-white-clouds.json) |
 | White Coat, Red Hands | 415479 | [415479-white-coat-red-hands.json](./415479-white-coat-red-hands.json) |
 | White Creek | 411214 | [411214-white-creek.json](./411214-white-creek.json) |
@@ -10181,7 +10174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worst Case | 320552 | [320552-worst-case.json](./320552-worst-case.json) |
 | Worst Case Z | 23156 | [23156-worst-case-z.json](./23156-worst-case-z.json) |
 | Worst Chess: Esther Sauce | 183423 | [183423-worst-chess-esther-sauce.json](./183423-worst-chess-esther-sauce.json) |
-| Worst Class Ever | 427100 | [427100-worst-class-ever.json](./427100-worst-class-ever.json) |
 | Worst Coach in the World | 289893 | [289893-worst-coach-in-the-world.json](./289893-worst-coach-in-the-world.json) |
 | Worst Dating Sim | 178658 | [178658-worst-dating-sim.json](./178658-worst-dating-sim.json) |
 | Worst Game Ever | 397356 | [397356-worst-game-ever.json](./397356-worst-game-ever.json) |
