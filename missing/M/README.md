@@ -14965,7 +14965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minigolf Adventure | 176147 | [176147-minigolf-adventure.json](./176147-minigolf-adventure.json) |
 | Minigolf Adventure: Cherry Blossom Valley | 221698 | [221698-minigolf-adventure-cherry-blossom-valley.json](./221698-minigolf-adventure-cherry-blossom-valley.json) |
 | Minigolf Blast | 95583 | [95583-minigolf-blast.json](./95583-minigolf-blast.json) |
-| Minigolf Brake! | 427155 | [427155-minigolf-brake.json](./427155-minigolf-brake.json) |
 | Minigolf Galaxy | 275597 | [275597-minigolf-galaxy.json](./275597-minigolf-galaxy.json) |
 | Minigolf Galaxy: Green Valley | 276992 | [276992-minigolf-galaxy-green-valley.json](./276992-minigolf-galaxy-green-valley.json) |
 | MiniGolf in Frozen City | 99909 | [99909-minigolf-in-frozen-city.json](./99909-minigolf-in-frozen-city.json) |
@@ -17783,7 +17782,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monophobia | 253044 | [253044-monophobia.json](./253044-monophobia.json) |
 | Monophobia | 395993 | [395993-monophobia.json](./395993-monophobia.json) |
 | Monopolist: Technological Revolution | 105143 | [105143-monopolist-technological-revolution.json](./105143-monopolist-technological-revolution.json) |
-| Monopolize: Tech Empire | 427141 | [427141-monopolize-tech-empire.json](./427141-monopolize-tech-empire.json) |
 | Monopolka | 68592 | [68592-monopolka.json](./68592-monopolka.json) |
 | Monopoly | 102447 | [102447-monopoly.json](./102447-monopoly.json) |
 | Monopoly | 122241 | [122241-monopoly.json](./122241-monopoly.json) |
@@ -18985,7 +18983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moon Colonization Project | 32237 | [32237-moon-colonization-project.json](./32237-moon-colonization-project.json) |
 | Moon Colonization Project: Deluxe Edition | 53375 | [53375-moon-colonization-project-deluxe-edition.json](./53375-moon-colonization-project-deluxe-edition.json) |
 | Moon Colony | 311531 | [311531-moon-colony.json](./311531-moon-colony.json) |
-| Moon Commanders | 427221 | [427221-moon-commanders.json](./427221-moon-commanders.json) |
 | Moon Corona | 406439 | [406439-moon-corona.json](./406439-moon-corona.json) |
 | Moon Corp. Tower Defense | 188764 | [188764-moon-corp-tower-defense.json](./188764-moon-corp-tower-defense.json) |
 | Moon Cradle | 108902 | [108902-moon-cradle.json](./108902-moon-cradle.json) |
@@ -19078,7 +19075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moon Watch | 315789 | [315789-moon-watch.json](./315789-moon-watch.json) |
 | Moon Whalers | 214245 | [214245-moon-whalers.json](./214245-moon-whalers.json) |
 | Moon Whistle | 166142 | [166142-moon-whistle.json](./166142-moon-whistle.json) |
-| Moon-Oriented Autonomous Biological Model | 427216 | [427216-moon-oriented-autonomous-biological-model.json](./427216-moon-oriented-autonomous-biological-model.json) |
 | MOON: Metagalactic Observer - OmNipotent | 249431 | [249431-moon-metagalactic-observer-omnipotent.json](./249431-moon-metagalactic-observer-omnipotent.json) |
 | Moon: Premium Edition | 136965 | [136965-moon-premium-edition.json](./136965-moon-premium-edition.json) |
 | Moon: Remix RPG Adventure | 73672 | [73672-moon-remix-rpg-adventure.json](./73672-moon-remix-rpg-adventure.json) |
@@ -23421,7 +23417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My First Date RPG: Oriana - Story One | 215100 | [215100-my-first-date-rpg-oriana-story-one.json](./215100-my-first-date-rpg-oriana-story-one.json) |
 | My First Date RPG: Oriana - Story Three | 314024 | [314024-my-first-date-rpg-oriana-story-three.json](./314024-my-first-date-rpg-oriana-story-three.json) |
 | My First Date RPG: Oriana - Story Two | 313488 | [313488-my-first-date-rpg-oriana-story-two.json](./313488-my-first-date-rpg-oriana-story-two.json) |
-| My First Day as an Ethically Sourced Lab-Grown Serial Killer Didn't Go So Well (Now It's My Last) | 427257 | [427257-my-first-day-as-an-ethically-sourced-lab-grown-serial-killer-didnt-go-so-well-now-its-my-last.json](./427257-my-first-day-as-an-ethically-sourced-lab-grown-serial-killer-didnt-go-so-well-now-its-my-last.json) |
 | My First Dollhouse | 206769 | [206769-my-first-dollhouse.json](./206769-my-first-dollhouse.json) |
 | My First Encyclopedia | 143571 | [143571-my-first-encyclopedia.json](./143571-my-first-encyclopedia.json) |
 | My First Engine | 101052 | [101052-my-first-engine.json](./101052-my-first-engine.json) |
@@ -24732,7 +24727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mysteries of Shaola: The Cave | 167361 | [167361-mysteries-of-shaola-the-cave.json](./167361-mysteries-of-shaola-the-cave.json) |
 | Mysteries of the Forbidden Forest | 337464 | [337464-mysteries-of-the-forbidden-forest.json](./337464-mysteries-of-the-forbidden-forest.json) |
 | Mysteries of the Heart: The Psychic Detective Case Files | 299138 | [299138-mysteries-of-the-heart-the-psychic-detective-case-files.json](./299138-mysteries-of-the-heart-the-psychic-detective-case-files.json) |
-| Mysteries of the House | 427182 | [427182-mysteries-of-the-house.json](./427182-mysteries-of-the-house.json) |
 | Mysteries of the Manor | 297752 | [297752-mysteries-of-the-manor.json](./297752-mysteries-of-the-manor.json) |
 | Mysteries of the Mind: Coma - Collector's Edition | 426208 | [426208-mysteries-of-the-mind-coma-collectors-edition.json](./426208-mysteries-of-the-mind-coma-collectors-edition.json) |
 | Mysteries of the Past: Shadow of the Daemon | 140196 | [140196-mysteries-of-the-past-shadow-of-the-daemon.json](./140196-mysteries-of-the-past-shadow-of-the-daemon.json) |
@@ -24821,7 +24815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Case Files: 13th Skull | 5515 | [5515-mystery-case-files-13th-skull.json](./5515-mystery-case-files-13th-skull.json) |
 | Mystery Case Files: 13th Skull - Collector's Edition | 31691 | [31691-mystery-case-files-13th-skull-collectors-edition.json](./31691-mystery-case-files-13th-skull-collectors-edition.json) |
 | Mystery Case Files: A Crime in Reflection - Collector's Edition | 283552 | [283552-mystery-case-files-a-crime-in-reflection-collectors-edition.json](./283552-mystery-case-files-a-crime-in-reflection-collectors-edition.json) |
-| Mystery Case Files: Agent X | 427043 | [427043-mystery-case-files-agent-x.json](./427043-mystery-case-files-agent-x.json) |
 | Mystery Case Files: Black Crown | 140229 | [140229-mystery-case-files-black-crown.json](./140229-mystery-case-files-black-crown.json) |
 | Mystery Case Files: Black Crown - Collector's Edition | 127100 | [127100-mystery-case-files-black-crown-collectors-edition.json](./127100-mystery-case-files-black-crown-collectors-edition.json) |
 | Mystery Case Files: Broken Hour | 56174 | [56174-mystery-case-files-broken-hour.json](./56174-mystery-case-files-broken-hour.json) |
@@ -24886,7 +24879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystery Crypt | 261520 | [261520-mystery-crypt.json](./261520-mystery-crypt.json) |
 | Mystery Detective Adventure | 308509 | [308509-mystery-detective-adventure.json](./308509-mystery-detective-adventure.json) |
 | Mystery Detective Adventure 2 | 417924 | [417924-mystery-detective-adventure-2.json](./417924-mystery-detective-adventure-2.json) |
-| Mystery Digger: Definitive Edition | 427246 | [427246-mystery-digger-definitive-edition.json](./427246-mystery-digger-definitive-edition.json) |
 | Mystery Dungeon | 200184 | [200184-mystery-dungeon.json](./200184-mystery-dungeon.json) |
 | Mystery Dungeon: Shiren the Wanderer | 78341 | [78341-mystery-dungeon-shiren-the-wanderer.json](./78341-mystery-dungeon-shiren-the-wanderer.json) |
 | Mystery Eater 2nd! | 82215 | [82215-mystery-eater-2nd.json](./82215-mystery-eater-2nd.json) |
