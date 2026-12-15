@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-14T16:15:55.284Z",
-  "total_soundtracks": 4095,
+  "generated_at": "2026-12-15T01:05:59.619Z",
+  "total_soundtracks": 4096,
   "games": [
     {
       "igdb_id": 292844,
@@ -20831,6 +20831,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3%E3%81%AE%E5%91%BC%E3%81%B3%E5%A3%B0-highguard-original-soundtrack-ost-japanese/1873365267?uo=4",
           "album_link_url": "https://album.link/i/1873365267"
+        }
+      ]
+    },
+    {
+      "igdb_id": 427266,
+      "game_name": "Highschool J",
+      "game_url": "https://ostdb.net/games/highschool-j",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273318a2a1d000b239019c68010",
+      "albums": [
+        {
+          "album_name": "Highschool J (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3cJ03D2XKeMltyOm001JeU",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
