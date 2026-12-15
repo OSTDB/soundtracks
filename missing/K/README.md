@@ -2979,7 +2979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kill Your Refrigerator | 176534 | [176534-kill-your-refrigerator.json](./176534-kill-your-refrigerator.json) |
 | Kill Your Shapes | 243537 | [243537-kill-your-shapes.json](./243537-kill-your-shapes.json) |
 | Kill Yourself | 132690 | [132690-kill-yourself.json](./132690-kill-yourself.json) |
-| Kill Z: Battle Royale | 427238 | [427238-kill-z-battle-royale.json](./427238-kill-z-battle-royale.json) |
 | Kill Ze Bugs | 363688 | [363688-kill-ze-bugs.json](./363688-kill-ze-bugs.json) |
 | Kill-All Go! | 421350 | [421350-kill-all-go.json](./421350-kill-all-go.json) |
 | Kill.Switch | 248588 | [248588-kill-switch.json](./248588-kill-switch.json) |
@@ -5451,7 +5450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knock 'Em Downs: Worlds Fair | 209826 | [209826-knock-em-downs-worlds-fair.json](./209826-knock-em-downs-worlds-fair.json) |
 | Knock & Run | 249243 | [249243-knock-and-run.json](./249243-knock-and-run.json) |
 | Knock Harder | 120953 | [120953-knock-harder.json](./120953-knock-harder.json) |
-| Knock It Off! | 427154 | [427154-knock-it-off.json](./427154-knock-it-off.json) |
 | Knock It Over, Again? | 407064 | [407064-knock-it-over-again.json](./407064-knock-it-over-again.json) |
 | Knock Knock | 323988 | [323988-knock-knock.json](./323988-knock-knock.json) |
 | Knock Knock Traveling soulsman | 178013 | [178013-knock-knock-traveling-soulsman.json](./178013-knock-knock-traveling-soulsman.json) |
@@ -5591,7 +5589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knuckles' Week At Sonic's | 400429 | [400429-knuckles-week-at-sonics.json](./400429-knuckles-week-at-sonics.json) |
 | Knudde: World Sports Tournament | 138915 | [138915-knudde-world-sports-tournament.json](./138915-knudde-world-sports-tournament.json) |
 | Knuffi | 295900 | [295900-knuffi.json](./295900-knuffi.json) |
-| Knurlworm | 427251 | [427251-knurlworm.json](./427251-knurlworm.json) |
 | Knyaz' Vladimir | 306566 | [306566-knyaz-vladimir.json](./306566-knyaz-vladimir.json) |
 | Knytt | 95356 | [95356-knytt.json](./95356-knytt.json) |
 | Knytt Classic | 412975 | [412975-knytt-classic.json](./412975-knytt-classic.json) |
