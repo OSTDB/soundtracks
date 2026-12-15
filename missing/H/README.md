@@ -7948,6 +7948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Cats in Rio de Janeiro | 350069 | [350069-hidden-cats-in-rio-de-janeiro.json](./350069-hidden-cats-in-rio-de-janeiro.json) |
 | Hidden Cats in Rome | 264699 | [264699-hidden-cats-in-rome.json](./264699-hidden-cats-in-rome.json) |
 | Hidden Cats in Santa's Realm | 279125 | [279125-hidden-cats-in-santas-realm.json](./279125-hidden-cats-in-santas-realm.json) |
+| Hidden Cats in Spooky Carnival | 434239 | [434239-hidden-cats-in-spooky-carnival.json](./434239-hidden-cats-in-spooky-carnival.json) |
 | Hidden Cats in Spooky Town | 266771 | [266771-hidden-cats-in-spooky-town.json](./266771-hidden-cats-in-spooky-town.json) |
 | Hidden Cats in Spooky Village | 375577 | [375577-hidden-cats-in-spooky-village.json](./375577-hidden-cats-in-spooky-village.json) |
 | Hidden Cats In Street Market | 269237 | [269237-hidden-cats-in-street-market.json](./269237-hidden-cats-in-street-market.json) |
