@@ -5916,6 +5916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | That Dam Level redux | 33698 | [33698-that-dam-level-redux.json](./33698-that-dam-level-redux.json) |
 | That Damn Fox | 381538 | [381538-that-damn-fox.json](./381538-that-damn-fox.json) |
 | That Damn Goat | 267815 | [267815-that-damn-goat.json](./267815-that-damn-goat.json) |
+| That Drawing Thing | 435557 | [435557-that-drawing-thing.json](./435557-that-drawing-thing.json) |
 | That Dream | 183665 | [183665-that-dream.json](./183665-that-dream.json) |
 | That Endless Night: 1931 | 240259 | [240259-that-endless-night-1931.json](./240259-that-endless-night-1931.json) |
 | That Feeling Blue | 144436 | [144436-that-feeling-blue.json](./144436-that-feeling-blue.json) |
@@ -7938,6 +7939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cable Guy | 261683 | [261683-the-cable-guy.json](./261683-the-cable-guy.json) |
 | The Cadaver Synod | 171838 | [171838-the-cadaver-synod.json](./171838-the-cadaver-synod.json) |
 | The Cadet Files: Scene Unseen | 278685 | [278685-the-cadet-files-scene-unseen.json](./278685-the-cadet-files-scene-unseen.json) |
+| The Caffeine Chronicles | 435555 | [435555-the-caffeine-chronicles.json](./435555-the-caffeine-chronicles.json) |
 | The Cage | 109836 | [109836-the-cage.json](./109836-the-cage.json) |
 | The Cages: Pro Style Batting Practice | 51038 | [51038-the-cages-pro-style-batting-practice.json](./51038-the-cages-pro-style-batting-practice.json) |
 | The Caiysware Collection | 53709 | [53709-the-caiysware-collection.json](./53709-the-caiysware-collection.json) |
