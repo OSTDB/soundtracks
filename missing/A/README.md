@@ -1080,6 +1080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A New Don | 183433 | [183433-a-new-don.json](./183433-a-new-don.json) |
 | A New Game | 388415 | [388415-a-new-game.json](./388415-a-new-game.json) |
 | A New Home | 126137 | [126137-a-new-home.json](./126137-a-new-home.json) |
+| A New Home Starring Markiplier | 435567 | [435567-a-new-home-starring-markiplier.json](./435567-a-new-home-starring-markiplier.json) |
 | A New Kaizo Era | 213572 | [213572-a-new-kaizo-era.json](./213572-a-new-kaizo-era.json) |
 | A New Leaf: Memories | 167583 | [167583-a-new-leaf-memories.json](./167583-a-new-leaf-memories.json) |
 | A New Life | 137789 | [137789-a-new-life.json](./137789-a-new-life.json) |
@@ -2635,6 +2636,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abu Khammas | 413347 | [413347-abu-khammas.json](./413347-abu-khammas.json) |
 | Abu Simbel Profanation | 13933 | [13933-abu-simbel-profanation.json](./13933-abu-simbel-profanation.json) |
 | Abu's Adventures | 198016 | [198016-abus-adventures.json](./198016-abus-adventures.json) |
+| Abuba the Alien | 435580 | [435580-abuba-the-alien.json](./435580-abuba-the-alien.json) |
 | Abuga Warp Zone | 306300 | [306300-abuga-warp-zone.json](./306300-abuga-warp-zone.json) |
 | Abulia | 372445 | [372445-abulia.json](./372445-abulia.json) |
 | Abunai Josei Shinrigaku Nyuumon | 269683 | [269683-abunai-josei-shinrigaku-nyuumon.json](./269683-abunai-josei-shinrigaku-nyuumon.json) |
@@ -8712,6 +8714,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All Kamen Rider: Rider Revolution | 81413 | [81413-all-kamen-rider-rider-revolution.json](./81413-all-kamen-rider-rider-revolution.json) |
 | All Knowledge Authority | 303130 | [303130-all-knowledge-authority.json](./303130-all-knowledge-authority.json) |
 | All Lanes Must Exit | 405118 | [405118-all-lanes-must-exit.json](./405118-all-lanes-must-exit.json) |
+| All Light Is Gone | 435575 | [435575-all-light-is-gone.json](./435575-all-light-is-gone.json) |
 | All Living Things | 344803 | [344803-all-living-things.json](./344803-all-living-things.json) |
 | All Me Action Game | 388076 | [388076-all-me-action-game.json](./388076-all-me-action-game.json) |
 | All Men Are Pigs | 183041 | [183041-all-men-are-pigs.json](./183041-all-men-are-pigs.json) |
@@ -9259,6 +9262,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alphabet Games | 13951 | [13951-alphabet-games.json](./13951-alphabet-games.json) |
 | Alphabet Hero | 379600 | [379600-alphabet-hero.json](./379600-alphabet-hero.json) |
 | Alphabet Jump | 112452 | [112452-alphabet-jump.json](./112452-alphabet-jump.json) |
+| Alphabet Lane | 435573 | [435573-alphabet-lane.json](./435573-alphabet-lane.json) |
 | Alphabet Memory Match | 108476 | [108476-alphabet-memory-match.json](./108476-alphabet-memory-match.json) |
 | Alphabet Park Adventure | 100121 | [100121-alphabet-park-adventure.json](./100121-alphabet-park-adventure.json) |
 | Alphabet Solitaire Z | 89859 | [89859-alphabet-solitaire-z.json](./89859-alphabet-solitaire-z.json) |
