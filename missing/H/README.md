@@ -8937,7 +8937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highrisers | 113771 | [113771-highrisers.json](./113771-highrisers.json) |
 | Highrollers | 235885 | [235885-highrollers.json](./235885-highrollers.json) |
 | Highschool 101 | 180927 | [180927-highschool-101.json](./180927-highschool-101.json) |
-| Highschool J | 427266 | [427266-highschool-j.json](./427266-highschool-j.json) |
 | Highschool Romance | 22214 | [22214-highschool-romance.json](./22214-highschool-romance.json) |
 | HighSchool Simulator Battle | 297631 | [297631-highschool-simulator-battle.json](./297631-highschool-simulator-battle.json) |
 | Highschool53 | 280340 | [280340-highschool53.json](./280340-highschool53.json) |
