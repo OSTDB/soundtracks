@@ -3207,6 +3207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend Square | 304513 | [304513-legend-square.json](./304513-legend-square.json) |
 | Legend vs. Legion | 348536 | [348536-legend-vs-legion.json](./348536-legend-vs-legion.json) |
 | Legend: Ashita he no Tsubasa | 334883 | [334883-legend-ashita-he-no-tsubasa.json](./334883-legend-ashita-he-no-tsubasa.json) |
+| Legend: Kart Racing | 435372 | [435372-legend-kart-racing.json](./435372-legend-kart-racing.json) |
 | Legend: King's Legacy II | 98119 | [98119-legend-kings-legacy-ii.json](./98119-legend-kings-legacy-ii.json) |
 | Legend: Legacy of the Dragons | 71187 | [71187-legend-legacy-of-the-dragons.json](./71187-legend-legacy-of-the-dragons.json) |
 | Legend's Duty: The Rifted World | 397265 | [397265-legends-duty-the-rifted-world.json](./397265-legends-duty-the-rifted-world.json) |
@@ -7201,6 +7202,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Warlings | 181763 | [181763-little-warlings.json](./181763-little-warlings.json) |
 | Little Warlock | 114664 | [114664-little-warlock.json](./114664-little-warlock.json) |
 | Little Warriors Team | 319284 | [319284-little-warriors-team.json](./319284-little-warriors-team.json) |
+| Little Waters | 435334 | [435334-little-waters.json](./435334-little-waters.json) |
 | Little Weasel | 309485 | [309485-little-weasel.json](./309485-little-weasel.json) |
 | Little Wheel | 80829 | [80829-little-wheel.json](./80829-little-wheel.json) |
 | Little White Man | 381959 | [381959-little-white-man.json](./381959-little-white-man.json) |
@@ -7543,6 +7545,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lizardquest-Alien waters | 115035 | [115035-lizardquest-alien-waters.json](./115035-lizardquest-alien-waters.json) |
 | Lizards Must Die | 264773 | [264773-lizards-must-die.json](./264773-lizards-must-die.json) |
 | Lizards Must Die 2 | 311584 | [311584-lizards-must-die-2.json](./311584-lizards-must-die-2.json) |
+| Lizards Must Die 2: Skin Pack "Beast" | 435378 | [435378-lizards-must-die-2-skin-pack-beast.json](./435378-lizards-must-die-2-skin-pack-beast.json) |
 | Lizards Must Die: Victor Character | 288903 | [288903-lizards-must-die-victor-character.json](./288903-lizards-must-die-victor-character.json) |
 | Lizards VS Humans | 395100 | [395100-lizards-vs-humans.json](./395100-lizards-vs-humans.json) |
 | Lizards vs Slavs: Arena | 298283 | [298283-lizards-vs-slavs-arena.json](./298283-lizards-vs-slavs-arena.json) |
@@ -10419,6 +10422,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lovey Dovey | 268266 | [268266-lovey-dovey.json](./268266-lovey-dovey.json) |
 | Lovey-Dovey Lockdown | 258833 | [258833-lovey-dovey-lockdown.json](./258833-lovey-dovey-lockdown.json) |
 | Lovin House | 153845 | [153845-lovin-house.json](./153845-lovin-house.json) |
+| Lovin Lemons | 435370 | [435370-lovin-lemons.json](./435370-lovin-lemons.json) |
 | Loving Deads: The House of the Dead EX | 72769 | [72769-loving-deads-the-house-of-the-dead-ex.json](./72769-loving-deads-the-house-of-the-dead-ex.json) |
 | Loving Flesh | 177264 | [177264-loving-flesh.json](./177264-loving-flesh.json) |
 | Loving Life | 25494 | [25494-loving-life.json](./25494-loving-life.json) |
