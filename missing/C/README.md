@@ -10347,6 +10347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circular Fallacy | 362502 | [362502-circular-fallacy.json](./362502-circular-fallacy.json) |
 | Circular Fever | 284972 | [284972-circular-fever.json](./284972-circular-fever.json) |
 | Circular Logic Games | 264702 | [264702-circular-logic-games.json](./264702-circular-logic-games.json) |
+| Circular Sudoku | 434215 | [434215-circular-sudoku.json](./434215-circular-sudoku.json) |
 | Circulario | 200228 | [200228-circulario.json](./200228-circulario.json) |
 | Circulate | 52508 | [52508-circulate.json](./52508-circulate.json) |
 | Circulation | 295083 | [295083-circulation.json](./295083-circulation.json) |
@@ -16418,6 +16419,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cookie Jam - Match 3 Games | 86926 | [86926-cookie-jam-match-3-games.json](./86926-cookie-jam-match-3-games.json) |
 | Cookie Jelly Match | 214092 | [214092-cookie-jelly-match.json](./214092-cookie-jelly-match.json) |
 | Cookie Match: Enhanced Edition | 232451 | [232451-cookie-match-enhanced-edition.json](./232451-cookie-match-enhanced-edition.json) |
+| Cookie Monster Clicker | 434241 | [434241-cookie-monster-clicker.json](./434241-cookie-monster-clicker.json) |
 | Cookie Monster Munch | 40587 | [40587-cookie-monster-munch.json](./40587-cookie-monster-munch.json) |
 | Cookie Run | 74416 | [74416-cookie-run.json](./74416-cookie-run.json) |
 | Cookie Run India | 325170 | [325170-cookie-run-india.json](./325170-cookie-run-india.json) |
