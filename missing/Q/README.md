@@ -569,7 +569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Tripper: Wetwash | 221680 | [221680-quantum-tripper-wetwash.json](./221680-quantum-tripper-wetwash.json) |
 | Quantum Vision Board | 216944 | [216944-quantum-vision-board.json](./216944-quantum-vision-board.json) |
 | Quantum Void | 288758 | [288758-quantum-void.json](./288758-quantum-void.json) |
-| Quantum Voxel | 425846 | [425846-quantum-voxel.json](./425846-quantum-voxel.json) |
 | Quantum War | 266024 | [266024-quantum-war.json](./266024-quantum-war.json) |
 | Quantum Witch | 323165 | [323165-quantum-witch.json](./323165-quantum-witch.json) |
 | Quantum Wizard | 44182 | [44182-quantum-wizard.json](./44182-quantum-wizard.json) |
@@ -823,7 +822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen's Golf | 47504 | [47504-queens-golf.json](./47504-queens-golf.json) |
 | Queen’s Guard | 371797 | [371797-queen-s-guard.json](./371797-queen-s-guard.json) |
 | Queen's Loyalty | 298640 | [298640-queens-loyalty.json](./298640-queens-loyalty.json) |
-| Queen's Pact | 426767 | [426767-queens-pact.json](./426767-queens-pact.json) |
 | Queen's Quest 2: Stories of Forgotten Past | 30424 | [30424-queens-quest-2-stories-of-forgotten-past.json](./30424-queens-quest-2-stories-of-forgotten-past.json) |
 | Queen's Quest 2: Stories of Forgotten Past - Collector's Edition | 343352 | [343352-queens-quest-2-stories-of-forgotten-past-collectors-edition.json](./343352-queens-quest-2-stories-of-forgotten-past-collectors-edition.json) |
 | Queen's Quest 3: The End of Dawn | 28310 | [28310-queens-quest-3-the-end-of-dawn.json](./28310-queens-quest-3-the-end-of-dawn.json) |
@@ -1201,7 +1199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiller's Code | 301473 | [301473-quillers-code.json](./301473-quillers-code.json) |
 | Quilly | 123495 | [123495-quilly.json](./123495-quilly.json) |
 | quilt | 366801 | [366801-quilt.json](./366801-quilt.json) |
-| Quilt | 425845 | [425845-quilt.json](./425845-quilt.json) |
 | Quilts and Cats of Calico | 228793 | [228793-quilts-and-cats-of-calico.json](./228793-quilts-and-cats-of-calico.json) |
 | Quin | 152813 | [152813-quin.json](./152813-quin.json) |
 | Quinb: 4 Players Reaction Game | 369891 | [369891-quinb-4-players-reaction-game.json](./369891-quinb-4-players-reaction-game.json) |
@@ -1450,7 +1447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qurare: Magic Library | 19605 | [19605-qurare-magic-library.json](./19605-qurare-magic-library.json) |
 | Quriocity | 221073 | [221073-quriocity.json](./221073-quriocity.json) |
 | Qusha | 299805 | [299805-qusha.json](./299805-qusha.json) |
-| QUTAS67: Qubic Ultimate Tap Adventure Simulator 2067 | 426460 | [426460-qutas67-qubic-ultimate-tap-adventure-simulator-2067.json](./426460-qutas67-qubic-ultimate-tap-adventure-simulator-2067.json) |
 | Quur | 25793 | [25793-quur.json](./25793-quur.json) |
 | QuVerse | 207302 | [207302-quverse.json](./207302-quverse.json) |
 | Quynh | 185162 | [185162-quynh.json](./185162-quynh.json) |
