@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T12:20:55.526Z",
-  "total_soundtracks": 4099,
+  "generated_at": "2026-12-15T13:35:56.024Z",
+  "total_soundtracks": 4100,
   "games": [
     {
       "igdb_id": 292844,
@@ -33092,6 +33092,20 @@
           "album_name": "Plants Vs. Zombies (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3nG37CdJEbz1c7KrOOQn4Z",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 426481,
+      "game_name": "Plants vs. Zombies",
+      "game_url": "https://ostdb.net/games/plants-vs-zombies",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273486983be2d3af3d6d09d20d4",
+      "albums": [
+        {
+          "album_name": "Plants Vs. Zombies (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3nG37CdJEbz1c7KrOOQn4Z",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
