@@ -8718,6 +8718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Search 10K | 84964 | [84964-word-search-10k.json](./84964-word-search-10k.json) |
 | Word Search Addict: Word Games | 106478 | [106478-word-search-addict-word-games.json](./106478-word-search-addict-word-games.json) |
 | Word Search by Powgi | 138113 | [138113-word-search-by-powgi.json](./138113-word-search-by-powgi.json) |
+| Word Search Cafe | 435402 | [435402-word-search-cafe.json](./435402-word-search-cafe.json) |
 | Word Search Coffee Break | 415952 | [415952-word-search-coffee-break.json](./415952-word-search-coffee-break.json) |
 | Word Search Daily HD | 355011 | [355011-word-search-daily-hd.json](./355011-word-search-daily-hd.json) |
 | Word Search Epic | 83418 | [83418-word-search-epic.json](./83418-word-search-epic.json) |
