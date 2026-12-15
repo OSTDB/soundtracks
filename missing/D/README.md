@@ -756,6 +756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Damsels in Distress | 404525 | [404525-damsels-in-distress.json](./404525-damsels-in-distress.json) |
 | Damzel | 91825 | [91825-damzel.json](./91825-damzel.json) |
 | Dan | 242885 | [242885-dan.json](./242885-dan.json) |
+| Dan Dan the Tier List Together! | 435576 | [435576-dan-dan-the-tier-list-together.json](./435576-dan-dan-the-tier-list-together.json) |
 | Dan Dare II: Mekon's Revenge | 13567 | [13567-dan-dare-ii-mekons-revenge.json](./13567-dan-dare-ii-mekons-revenge.json) |
 | Dan Dare III: The Escape | 12032 | [12032-dan-dare-iii-the-escape.json](./12032-dan-dare-iii-the-escape.json) |
 | Dan Dare: Pilot of the Future | 12989 | [12989-dan-dare-pilot-of-the-future.json](./12989-dan-dare-pilot-of-the-future.json) |
@@ -2840,6 +2841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dashpong | 192855 | [192855-dashpong.json](./192855-dashpong.json) |
 | Dashpunch | 319805 | [319805-dashpunch.json](./319805-dashpunch.json) |
 | Dashwalk Dueling | 189376 | [189376-dashwalk-dueling.json](./189376-dashwalk-dueling.json) |
+| Dashwick | 435535 | [435535-dashwick.json](./435535-dashwick.json) |
 | Dashy Crashy | 121836 | [121836-dashy-crashy.json](./121836-dashy-crashy.json) |
 | Dashy Crashy 100 | 317385 | [317385-dashy-crashy-100.json](./317385-dashy-crashy-100.json) |
 | Dashy Dango | 307497 | [307497-dashy-dango.json](./307497-dashy-dango.json) |
@@ -4716,6 +4718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadlocked | 197796 | [197796-deadlocked.json](./197796-deadlocked.json) |
 | Deadlocked | 274514 | [274514-deadlocked.json](./274514-deadlocked.json) |
 | Deadlokk | 156948 | [156948-deadlokk.json](./156948-deadlokk.json) |
+| DeadLoot | 435591 | [435591-deadloot.json](./435591-deadloot.json) |
 | Deadluck | 159948 | [159948-deadluck.json](./159948-deadluck.json) |
 | Deadly 30 | 8486 | [8486-deadly-30.json](./8486-deadly-30.json) |
 | Deadly Animal Duel | 61893 | [61893-deadly-animal-duel.json](./61893-deadly-animal-duel.json) |
@@ -19591,6 +19594,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dropoff Dealer | 236444 | [236444-dropoff-dealer.json](./236444-dropoff-dealer.json) |
 | Dropped into the Modern World: Surviving the Red-Light District | 311623 | [311623-dropped-into-the-modern-world-surviving-the-red-light-district.json](./311623-dropped-into-the-modern-world-surviving-the-red-light-district.json) |
 | Dropper | 135551 | [135551-dropper.json](./135551-dropper.json) |
+| Droppin Beats | 435581 | [435581-droppin-beats.json](./435581-droppin-beats.json) |
+| Droppin Beats 2 | 435582 | [435582-droppin-beats-2.json](./435582-droppin-beats-2.json) |
+| Droppin Beats 3 | 435584 | [435584-droppin-beats-3.json](./435584-droppin-beats-3.json) |
+| Droppin Beats 4 | 435586 | [435586-droppin-beats-4.json](./435586-droppin-beats-4.json) |
+| Droppy | 435590 | [435590-droppy.json](./435590-droppy.json) |
 | Droppy Ball | 359121 | [359121-droppy-ball.json](./359121-droppy-ball.json) |
 | Drops of Death | 139501 | [139501-drops-of-death.json](./139501-drops-of-death.json) |
 | Drops of God: Creating your Ambrosia | 291378 | [291378-drops-of-god-creating-your-ambrosia.json](./291378-drops-of-god-creating-your-ambrosia.json) |
@@ -20972,6 +20980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Munchies: Deluxe Edition | 300483 | [300483-dungeon-munchies-deluxe-edition.json](./300483-dungeon-munchies-deluxe-edition.json) |
 | Dungeon Mutation | 252518 | [252518-dungeon-mutation.json](./252518-dungeon-mutation.json) |
 | Dungeon Mutt | 386236 | [386236-dungeon-mutt.json](./386236-dungeon-mutt.json) |
+| Dungeon Myths: The Sewers of Stonehaven | 435549 | [435549-dungeon-myths-the-sewers-of-stonehaven.json](./435549-dungeon-myths-the-sewers-of-stonehaven.json) |
 | Dungeon ni Seisoku Da! | 381695 | [381695-dungeon-ni-seisoku-da.json](./381695-dungeon-ni-seisoku-da.json) |
 | Dungeon Nightmares | 57070 | [57070-dungeon-nightmares.json](./57070-dungeon-nightmares.json) |
 | Dungeon Nightmares 1+2 Collection | 147142 | [147142-dungeon-nightmares-1-2-collection.json](./147142-dungeon-nightmares-1-2-collection.json) |
