@@ -101,7 +101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaag | 335529 | [335529-zaag.json](./335529-zaag.json) |
 | ZaaLord | 136236 | [136236-zaalord.json](./136236-zaalord.json) |
 | Zaam | 122146 | [122146-zaam.json](./122146-zaam.json) |
-| ZaapRush | 426758 | [426758-zaaprush.json](./426758-zaaprush.json) |
 | Zaark and the Night Team: The Quest for Patterns and The Search for Symbols | 69985 | [69985-zaark-and-the-night-team-the-quest-for-patterns-and-the-search-for-symbols.json](./69985-zaark-and-the-night-team-the-quest-for-patterns-and-the-search-for-symbols.json) |
 | Zaba the Frog | 55800 | [55800-zaba-the-frog.json](./55800-zaba-the-frog.json) |
 | ZaBaTa! | 235496 | [235496-zabata.json](./235496-zabata.json) |
@@ -231,7 +230,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZaciSa: Defense of the Crayon Dimensions! | 84971 | [84971-zacisa-defense-of-the-crayon-dimensions.json](./84971-zacisa-defense-of-the-crayon-dimensions.json) |
 | ZaciSa's Last Stand | 84957 | [84957-zacisas-last-stand.json](./84957-zacisas-last-stand.json) |
 | ZacJumper | 354677 | [354677-zacjumper.json](./354677-zacjumper.json) |
-| Zack & Cody's Tipton Trouble | 426495 | [426495-zack-and-codys-tipton-trouble.json](./426495-zack-and-codys-tipton-trouble.json) |
 | Zack & Ombra: The Phantom Amusement Park | 63907 | [63907-zack-and-ombra-the-phantom-amusement-park.json](./63907-zack-and-ombra-the-phantom-amusement-park.json) |
 | Zack & Wiki: Quest for Barbaros' Treasure | 2264 | [2264-zack-and-wiki-quest-for-barbaros-treasure.json](./2264-zack-and-wiki-quest-for-barbaros-treasure.json) |
 | Zack 2: Celestine's Map | 139640 | [139640-zack-2-celestines-map.json](./139640-zack-2-celestines-map.json) |
@@ -658,7 +656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zen Garden | 283073 | [283073-zen-garden.json](./283073-zen-garden.json) |
 | Zen Garden, Portland, the Day Before My Wedding | 131877 | [131877-zen-garden-portland-the-day-before-my-wedding.json](./131877-zen-garden-portland-the-day-before-my-wedding.json) |
 | Zen Golf | 215663 | [215663-zen-golf.json](./215663-zen-golf.json) |
-| Zen House: Zed Zero Simulator | 426559 | [426559-zen-house-zed-zero-simulator.json](./426559-zen-house-zed-zero-simulator.json) |
 | Zen Idle: Gravity Meditation | 233403 | [233403-zen-idle-gravity-meditation.json](./233403-zen-idle-gravity-meditation.json) |
 | Zen Jinrui 5 Man Nen Hikikomori | 334416 | [334416-zen-jinrui-5-man-nen-hikikomori.json](./334416-zen-jinrui-5-man-nen-hikikomori.json) |
 | Zen Koi | 255841 | [255841-zen-koi.json](./255841-zen-koi.json) |
@@ -1529,7 +1526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZOA: The Zone of Avoidance | 339228 | [339228-zoa-the-zone-of-avoidance.json](./339228-zoa-the-zone-of-avoidance.json) |
 | Zoar | 39307 | [39307-zoar.json](./39307-zoar.json) |
 | Zoboomafoo: Animal Kids | 380941 | [380941-zoboomafoo-animal-kids.json](./380941-zoboomafoo-animal-kids.json) |
-| Zoboomafoo: Creature Quest | 425676 | [425676-zoboomafoo-creature-quest.json](./425676-zoboomafoo-creature-quest.json) |
 | Zoboomafoo: Leapin' Lemurs | 45308 | [45308-zoboomafoo-leapin-lemurs.json](./45308-zoboomafoo-leapin-lemurs.json) |
 | Zoboomafoo: Playtime in Zobooland | 49978 | [49978-zoboomafoo-playtime-in-zobooland.json](./49978-zoboomafoo-playtime-in-zobooland.json) |
 | Zobre Zombie | 275011 | [275011-zobre-zombie.json](./275011-zobre-zombie.json) |
@@ -1569,7 +1565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zodiacats | 187534 | [187534-zodiacats.json](./187534-zodiacats.json) |
 | ZodiacChild | 216813 | [216813-zodiacchild.json](./216813-zodiacchild.json) |
 | Zodiack | 40000 | [40000-zodiack.json](./40000-zodiack.json) |
-| Zodiacra | 426184 | [426184-zodiacra.json](./426184-zodiacra.json) |
 | Zodiakalik | 161363 | [161363-zodiakalik.json](./161363-zodiakalik.json) |
 | Zodiarc | 331135 | [331135-zodiarc.json](./331135-zodiarc.json) |
 | Zodiarc Ring | 331146 | [331146-zodiarc-ring.json](./331146-zodiarc-ring.json) |
@@ -2864,7 +2859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zuìzhōng Huànxiǎng: Guāngmíng Piān | 340165 | [340165-zuizhong-huanxiang-guangming-pian.json](./340165-zuizhong-huanxiang-guangming-pian.json) |
 | Zuìzhōng Huànxiǎng: Hēi'àn Piān | 340164 | [340164-zuizhong-huanxiang-heian-pian.json](./340164-zuizhong-huanxiang-heian-pian.json) |
 | Zuìzhōng Huànxiǎng: Zhōngjié Piān | 340166 | [340166-zuizhong-huanxiang-zhongjie-pian.json](./340166-zuizhong-huanxiang-zhongjie-pian.json) |
-| Zukama | 426394 | [426394-zukama.json](./426394-zukama.json) |
 | Zukarii | 397749 | [397749-zukarii.json](./397749-zukarii.json) |
 | Zukkoke Threesome: Drama Murder Case | 289762 | [289762-zukkoke-threesome-drama-murder-case.json](./289762-zukkoke-threesome-drama-murder-case.json) |
 | ZukuRace | 308920 | [308920-zukurace.json](./308920-zukurace.json) |
