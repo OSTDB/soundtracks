@@ -981,6 +981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanquish The Eternal | 372776 | [372776-vanquish-the-eternal.json](./372776-vanquish-the-eternal.json) |
 | Vanquish: The Adventures of Lady Exton | 33637 | [33637-vanquish-the-adventures-of-lady-exton.json](./33637-vanquish-the-adventures-of-lady-exton.json) |
 | Vanran | 361912 | [361912-vanran.json](./361912-vanran.json) |
+| Vanta Squadron | 434709 | [434709-vanta-squadron.json](./434709-vanta-squadron.json) |
 | Vantage Master | 92020 | [92020-vantage-master.json](./92020-vantage-master.json) |
 | Vantage Master Portable | 196855 | [196855-vantage-master-portable.json](./196855-vantage-master-portable.json) |
 | Vantageous | 197016 | [197016-vantageous.json](./197016-vantageous.json) |
