@@ -2149,6 +2149,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Renovator | 224606 | [224606-garden-renovator.json](./224606-garden-renovator.json) |
 | Garden Rescue | 35868 | [35868-garden-rescue.json](./35868-garden-rescue.json) |
 | Garden Rescue: Christmas Edition | 34078 | [34078-garden-rescue-christmas-edition.json](./34078-garden-rescue-christmas-edition.json) |
+| Garden Rumble | 435371 | [435371-garden-rumble.json](./435371-garden-rumble.json) |
 | Garden Shop: Rush Hour! | 24751 | [24751-garden-shop-rush-hour.json](./24751-garden-shop-rush-hour.json) |
 | Garden Simulator | 215944 | [215944-garden-simulator.json](./215944-garden-simulator.json) |
 | Garden Simulator 2010 | 63817 | [63817-garden-simulator-2010.json](./63817-garden-simulator-2010.json) |
@@ -12111,6 +12112,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guinea Isles | 382304 | [382304-guinea-isles.json](./382304-guinea-isles.json) |
 | Guinea Pig | 285427 | [285427-guinea-pig.json](./285427-guinea-pig.json) |
 | Guinea Pig Bridge! | 246928 | [246928-guinea-pig-bridge.json](./246928-guinea-pig-bridge.json) |
+| Guinea Pig Garden | 435363 | [435363-guinea-pig-garden.json](./435363-guinea-pig-garden.json) |
 | Guinea Pig Gunner | 411580 | [411580-guinea-pig-gunner.json](./411580-guinea-pig-gunner.json) |
 | Guinea Pig Parkour | 130578 | [130578-guinea-pig-parkour.json](./130578-guinea-pig-parkour.json) |
 | Guinea Pig Runaway Together | 390055 | [390055-guinea-pig-runaway-together.json](./390055-guinea-pig-runaway-together.json) |
