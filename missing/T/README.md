@@ -24119,7 +24119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Bakery | 427162 | [427162-tidy-bakery.json](./427162-tidy-bakery.json) |
 | Tidy Cauldron | 288613 | [288613-tidy-cauldron.json](./288613-tidy-cauldron.json) |
 | Tidy Farm | 425169 | [425169-tidy-farm.json](./425169-tidy-farm.json) |
-| Tidy Mall Together | 427305 | [427305-tidy-mall-together.json](./427305-tidy-mall-together.json) |
 | Tidy Mart | 411999 | [411999-tidy-mart.json](./411999-tidy-mart.json) |
 | Tidy Master | 433198 | [433198-tidy-master.json](./433198-tidy-master.json) |
 | Tidy or Treat | 419560 | [419560-tidy-or-treat.json](./419560-tidy-or-treat.json) |
@@ -36284,6 +36283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trouble Witches AC | 233290 | [233290-trouble-witches-ac.json](./233290-trouble-witches-ac.json) |
 | Trouble Witches Episode 1 Daughters of Amalgam | 381300 | [381300-trouble-witches-episode-1-daughters-of-amalgam.json](./381300-trouble-witches-episode-1-daughters-of-amalgam.json) |
 | Trouble Witches Final! Episode 01: Daughters of Amalgam | 254931 | [254931-trouble-witches-final-episode-01-daughters-of-amalgam.json](./254931-trouble-witches-final-episode-01-daughters-of-amalgam.json) |
+| Trouble Witches Final! Last End Episode 01: Daughters of Amalgam | 400437 | [400437-trouble-witches-final-last-end-episode-01-daughters-of-amalgam.json](./400437-trouble-witches-final-last-end-episode-01-daughters-of-amalgam.json) |
 | Trouble Witches Final!: Cotton & Silk DLC | 357025 | [357025-trouble-witches-final-cotton-and-silk-dlc.json](./357025-trouble-witches-final-cotton-and-silk-dlc.json) |
 | Trouble Witches Neo | 51636 | [51636-trouble-witches-neo.json](./51636-trouble-witches-neo.json) |
 | Trouble With Trolls | 122638 | [122638-trouble-with-trolls.json](./122638-trouble-with-trolls.json) |
@@ -38216,6 +38216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Twisted Metal 2 | 4696 | [4696-twisted-metal-2.json](./4696-twisted-metal-2.json) |
 | Twisted Metal 4 | 347127 | [347127-twisted-metal-4.json](./347127-twisted-metal-4.json) |
 | Twisted Metal III | 347126 | [347126-twisted-metal-iii.json](./347126-twisted-metal-iii.json) |
+| Twisted Metal V | 401176 | [401176-twisted-metal-v.json](./401176-twisted-metal-v.json) |
 | Twisted Metal: Black | 5413 | [5413-twisted-metal-black.json](./5413-twisted-metal-black.json) |
 | Twisted Metal: Black Harbor City | 135286 | [135286-twisted-metal-black-harbor-city.json](./135286-twisted-metal-black-harbor-city.json) |
 | Twisted Metal: Black Online | 22240 | [22240-twisted-metal-black-online.json](./22240-twisted-metal-black-online.json) |
