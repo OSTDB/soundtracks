@@ -86,7 +86,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | V.O.D.K.A. Open World Survival Shooter | 144021 | [144021-v-o-d-k-a-open-world-survival-shooter.json](./144021-v-o-d-k-a-open-world-survival-shooter.json) |
 | V.O.I.D. | 105649 | [105649-v-o-i-d.json](./105649-v-o-i-d.json) |
 | V.O.I.D.: Vexation of Infinite Dungeons | 245886 | [245886-v-o-i-d-vexation-of-infinite-dungeons.json](./245886-v-o-i-d-vexation-of-infinite-dungeons.json) |
-| V.O.L.T. Survivors | 427272 | [427272-v-o-l-t-survivors.json](./427272-v-o-l-t-survivors.json) |
 | V.O.S.S. Turbo | 215918 | [215918-v-o-s-s-turbo.json](./215918-v-o-s-s-turbo.json) |
 | V.R. Virtua Racing | 70773 | [70773-v-r-virtua-racing.json](./70773-v-r-virtua-racing.json) |
 | V.R.G. | 181127 | [181127-v-r-g.json](./181127-v-r-g.json) |
@@ -594,7 +593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valor & Victory: Stalingrad | 191004 | [191004-valor-and-victory-stalingrad.json](./191004-valor-and-victory-stalingrad.json) |
 | Valor and Glory: Napoleonic Wars | 153484 | [153484-valor-and-glory-napoleonic-wars.json](./153484-valor-and-glory-napoleonic-wars.json) |
 | Valor Legends: Eternity | 171164 | [171164-valor-legends-eternity.json](./171164-valor-legends-eternity.json) |
-| Valor MMO | 427277 | [427277-valor-mmo.json](./427277-valor-mmo.json) |
 | Valor Mortis | 361833 | [361833-valor-mortis.json](./361833-valor-mortis.json) |
 | Valor of Battle | 304927 | [304927-valor-of-battle.json](./304927-valor-of-battle.json) |
 | Valor of Man | 326576 | [326576-valor-of-man.json](./326576-valor-of-man.json) |
@@ -606,7 +604,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valorant Mobile | 174596 | [174596-valorant-mobile.json](./174596-valorant-mobile.json) |
 | Valorborn | 369923 | [369923-valorborn.json](./369923-valorborn.json) |
 | Valorbound | 222900 | [222900-valorbound.json](./222900-valorbound.json) |
-| Valorian Online | 427083 | [427083-valorian-online.json](./427083-valorian-online.json) |
 | Valorous | 258408 | [258408-valorous.json](./258408-valorous.json) |
 | Valortha | 29646 | [29646-valortha.json](./29646-valortha.json) |
 | Valravn | 244363 | [244363-valravn.json](./244363-valravn.json) |
@@ -1919,7 +1916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Very Scary Game | 420657 | [420657-very-scary-game.json](./420657-very-scary-game.json) |
 | Very Scary Gays | 177909 | [177909-very-scary-gays.json](./177909-very-scary-gays.json) |
 | Very Serious Future Detective | 179090 | [179090-very-serious-future-detective.json](./179090-very-serious-future-detective.json) |
-| Very Spooky Horror 2 (Most Horror Ever) | 427128 | [427128-very-spooky-horror-2-most-horror-ever.json](./427128-very-spooky-horror-2-most-horror-ever.json) |
 | Very Unserious Game | 346502 | [346502-very-unserious-game.json](./346502-very-unserious-game.json) |
 | Very Very Cat | 393511 | [393511-very-very-cat.json](./393511-very-very-cat.json) |
 | Very Very Rare | 424415 | [424415-very-very-rare.json](./424415-very-very-rare.json) |
@@ -4148,7 +4144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vortex Raider | 416723 | [416723-vortex-raider.json](./416723-vortex-raider.json) |
 | Vortex Rising | 133550 | [133550-vortex-rising.json](./133550-vortex-rising.json) |
 | Vortex Rolling | 152743 | [152743-vortex-rolling.json](./152743-vortex-rolling.json) |
-| Vortex Royale | 427220 | [427220-vortex-royale.json](./427220-vortex-royale.json) |
 | Vortex Rush | 98706 | [98706-vortex-rush.json](./98706-vortex-rush.json) |
 | Vortexika | 232612 | [232612-vortexika.json](./232612-vortexika.json) |
 | Vortexion | 318864 | [318864-vortexion.json](./318864-vortexion.json) |
@@ -4541,7 +4536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR RV | 99077 | [99077-vr-rv.json](./99077-vr-rv.json) |
 | VR Sailing | 338561 | [338561-vr-sailing.json](./338561-vr-sailing.json) |
 | VR Sand | 115150 | [115150-vr-sand.json](./115150-vr-sand.json) |
-| VR Sandbox | 427254 | [427254-vr-sandbox.json](./427254-vr-sandbox.json) |
 | VR Scape | 38790 | [38790-vr-scape.json](./38790-vr-scape.json) |
 | VR Secretary: Ailey Edition | 338560 | [338560-vr-secretary-ailey-edition.json](./338560-vr-secretary-ailey-edition.json) |
 | VR SecretRoom | 270821 | [270821-vr-secretroom.json](./270821-vr-secretroom.json) |
@@ -4737,7 +4731,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vs Chat Pack | 218762 | [218762-vs-chat-pack.json](./218762-vs-chat-pack.json) |
 | VS Mahjong: Otome Ryouran | 310348 | [310348-vs-mahjong-otome-ryouran.json](./310348-vs-mahjong-otome-ryouran.json) |
 | VS Million | 415303 | [415303-vs-million.json](./415303-vs-million.json) |
-| VS Rewrite: Round 2 | 427286 | [427286-vs-rewrite-round-2.json](./427286-vs-rewrite-round-2.json) |
 | VS Round 1 | 76059 | [76059-vs-round-1.json](./76059-vs-round-1.json) |
 | VS Sonic: Dash & Spin | 223136 | [223136-vs-sonic-dash-and-spin.json](./223136-vs-sonic-dash-and-spin.json) |
 | Vs Starecrown: Definitive Edition | 420986 | [420986-vs-starecrown-definitive-edition.json](./420986-vs-starecrown-definitive-edition.json) |
@@ -4791,7 +4784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vs. Sky | 368166 | [368166-vs-sky.json](./368166-vs-sky.json) |
 | Vs. Slalom | 40543 | [40543-vs-slalom.json](./40543-vs-slalom.json) |
 | Vs. Soccer | 40542 | [40542-vs-soccer.json](./40542-vs-soccer.json) |
-| Vs. Sonic.Exe (Unofficial) | 427167 | [427167-vs-sonic-exe-unofficial.json](./427167-vs-sonic-exe-unofficial.json) |
 | Vs. Star Luster | 214576 | [214576-vs-star-luster.json](./214576-vs-star-luster.json) |
 | Vs. Super Chinese | 214579 | [214579-vs-super-chinese.json](./214579-vs-super-chinese.json) |
 | Vs. Super Mario Bros. | 92342 | [92342-vs-super-mario-bros.json](./92342-vs-super-mario-bros.json) |
