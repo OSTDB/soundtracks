@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T05:25:55.504Z",
-  "total_soundtracks": 4097,
+  "generated_at": "2026-12-15T12:05:54.524Z",
+  "total_soundtracks": 4098,
   "games": [
     {
       "igdb_id": 292844,
@@ -3713,6 +3713,20 @@
         {
           "album_name": "Austen Translation (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/51nxyVu8SQwhDdWECJ09R1",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 426786,
+      "game_name": "Auto-Astra",
+      "game_url": "https://ostdb.net/games/auto-astra",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736f51532df3ae9f8d1e093211",
+      "albums": [
+        {
+          "album_name": "AUTO-ASTRA (Original Video Game Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2mxMJ2U2XFwLbZlwK4gRf1",
           "apple_music_url": "",
           "album_link_url": ""
         }
