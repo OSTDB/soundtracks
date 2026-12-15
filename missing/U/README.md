@@ -3447,7 +3447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unwanted Experiment | 199944 | [199944-unwanted-experiment.json](./199944-unwanted-experiment.json) |
 | Unwanted gray | 141513 | [141513-unwanted-gray.json](./141513-unwanted-gray.json) |
 | Unwanted Guest | 423621 | [423621-unwanted-guest.json](./423621-unwanted-guest.json) |
-| Unwanted Host | 427064 | [427064-unwanted-host.json](./427064-unwanted-host.json) |
 | Unwanted visitors | 154090 | [154090-unwanted-visitors.json](./154090-unwanted-visitors.json) |
 | Unwanted Xmas Gift Burning Simulator | 326324 | [326324-unwanted-xmas-gift-burning-simulator.json](./326324-unwanted-xmas-gift-burning-simulator.json) |
 | Unwashed | 244294 | [244294-unwashed.json](./244294-unwashed.json) |
@@ -3720,7 +3719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Champion-e | 170014 | [170014-urban-champion-e.json](./170014-urban-champion-e.json) |
 | Urban Chaos | 8469 | [8469-urban-chaos.json](./8469-urban-chaos.json) |
 | Urban Chaos: Riot Response | 6223 | [6223-urban-chaos-riot-response.json](./6223-urban-chaos-riot-response.json) |
-| Urban Chaos: Riot Response - Burner Edition | 427070 | [427070-urban-chaos-riot-response-burner-edition.json](./427070-urban-chaos-riot-response-burner-edition.json) |
 | Urban Chase | 279458 | [279458-urban-chase.json](./279458-urban-chase.json) |
 | Urban Constructor | 83075 | [83075-urban-constructor.json](./83075-urban-constructor.json) |
 | Urban Crooks | 247122 | [247122-urban-crooks.json](./247122-urban-crooks.json) |
