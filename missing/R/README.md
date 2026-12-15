@@ -2552,6 +2552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raven II | 357402 | [357402-raven-ii.json](./357402-raven-ii.json) |
 | Raven Port | 151460 | [151460-raven-port.json](./151460-raven-port.json) |
 | Raven Quest | 133198 | [133198-raven-quest.json](./133198-raven-quest.json) |
+| Raven Shield 2.0 | 435542 | [435542-raven-shield-2-0.json](./435542-raven-shield-2-0.json) |
 | Raven Simulator | 275992 | [275992-raven-simulator.json](./275992-raven-simulator.json) |
 | Raven Squad: Operation Hidden Dagger | 7156 | [7156-raven-squad-operation-hidden-dagger.json](./7156-raven-squad-operation-hidden-dagger.json) |
 | Raven Tea | 371563 | [371563-raven-tea.json](./371563-raven-tea.json) |
