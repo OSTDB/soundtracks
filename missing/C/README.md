@@ -5338,6 +5338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cats & Cups | 360002 | [360002-cats-and-cups.json](./360002-cats-and-cups.json) |
 | Cats & Dice | 319342 | [319342-cats-and-dice.json](./319342-cats-and-dice.json) |
 | Cats & Dogs: The Revenge of Kitty Galore | 152609 | [152609-cats-and-dogs-the-revenge-of-kitty-galore.json](./152609-cats-and-dogs-the-revenge-of-kitty-galore.json) |
+| Cats & Late Nights | 435336 | [435336-cats-and-late-nights.json](./435336-cats-and-late-nights.json) |
 | Cats & Soup | 174818 | [174818-cats-and-soup.json](./174818-cats-and-soup.json) |
 | Cats & Soup: Fluffy Town | 383150 | [383150-cats-and-soup-fluffy-town.json](./383150-cats-and-soup-fluffy-town.json) |
 | Cats & Soup: Magic Recipe | 399748 | [399748-cats-and-soup-magic-recipe.json](./399748-cats-and-soup-magic-recipe.json) |
@@ -7527,6 +7528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cheese Killer | 159743 | [159743-cheese-killer.json](./159743-cheese-killer.json) |
 | Cheese Maze | 97691 | [97691-cheese-maze.json](./97691-cheese-maze.json) |
 | Cheese Moon | 293551 | [293551-cheese-moon.json](./293551-cheese-moon.json) |
+| Cheese Panic | 435348 | [435348-cheese-panic.json](./435348-cheese-panic.json) |
 | Cheese Party | 303411 | [303411-cheese-party.json](./303411-cheese-party.json) |
 | Cheese Please | 65332 | [65332-cheese-please.json](./65332-cheese-please.json) |
 | Cheese Quest 3D: The Brother Lady Saga | 234896 | [234896-cheese-quest-3d-the-brother-lady-saga.json](./234896-cheese-quest-3d-the-brother-lady-saga.json) |
@@ -15146,6 +15148,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Company of Heroes: Legacy Edition | 84532 | [84532-company-of-heroes-legacy-edition.json](./84532-company-of-heroes-legacy-edition.json) |
 | Company of Heroes: Modern Combat | 127895 | [127895-company-of-heroes-modern-combat.json](./127895-company-of-heroes-modern-combat.json) |
 | Company of Heroes: Tales of Valor | 1371 | [1371-company-of-heroes-tales-of-valor.json](./1371-company-of-heroes-tales-of-valor.json) |
+| Company Policy | 435343 | [435343-company-policy.json](./435343-company-policy.json) |
 | Company Tycoon | 412628 | [412628-company-tycoon.json](./412628-company-tycoon.json) |
 | Compare the Meerkat | 313280 | [313280-compare-the-meerkat.json](./313280-compare-the-meerkat.json) |
 | Compartmentalize | 326610 | [326610-compartmentalize.json](./326610-compartmentalize.json) |
@@ -21935,6 +21938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cube Jumper | 305630 | [305630-cube-jumper.json](./305630-cube-jumper.json) |
 | Cube Jumper VR | 369686 | [369686-cube-jumper-vr.json](./369686-cube-jumper-vr.json) |
 | Cube Kabaam | 377718 | [377718-cube-kabaam.json](./377718-cube-kabaam.json) |
+| Cube Kingdom | 435359 | [435359-cube-kingdom.json](./435359-cube-kingdom.json) |
 | Cube Kingdoms | 258967 | [258967-cube-kingdoms.json](./258967-cube-kingdoms.json) |
 | Cube Lab | 339086 | [339086-cube-lab.json](./339086-cube-lab.json) |
 | Cube Land | 422773 | [422773-cube-land.json](./422773-cube-land.json) |
