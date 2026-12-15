@@ -527,6 +527,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Need Space | 241369 | [241369-i-need-space.json](./241369-i-need-space.json) |
 | I Need to Find Lean in 60 Seconds Before I Die of Cardiac Arrest | 434680 | [434680-i-need-to-find-lean-in-60-seconds-before-i-die-of-cardiac-arrest.json](./434680-i-need-to-find-lean-in-60-seconds-before-i-die-of-cardiac-arrest.json) |
 | I Need to Fix My Dream Car (But I Work at a Junkyard) | 407176 | [407176-i-need-to-fix-my-dream-car-but-i-work-at-a-junkyard.json](./407176-i-need-to-fix-my-dream-car-but-i-work-at-a-junkyard.json) |
+| I Need to Hack the Bank by Friday or I'm Losing the House | 435561 | [435561-i-need-to-hack-the-bank-by-friday-or-im-losing-the-house.json](./435561-i-need-to-hack-the-bank-by-friday-or-im-losing-the-house.json) |
 | I need to pee | 181544 | [181544-i-need-to-pee.json](./181544-i-need-to-pee.json) |
 | I Never Late for Work | 389840 | [389840-i-never-late-for-work.json](./389840-i-never-late-for-work.json) |
 | I No Longer Fear The Ranger Guarding My Heel | 277090 | [277090-i-no-longer-fear-the-ranger-guarding-my-heel.json](./277090-i-no-longer-fear-the-ranger-guarding-my-heel.json) |
