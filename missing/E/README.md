@@ -1089,7 +1089,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echoes of You | 252365 | [252365-echoes-of-you.json](./252365-echoes-of-you.json) |
 | Echoes of You | 306346 | [306346-echoes-of-you.json](./306346-echoes-of-you.json) |
 | Echoes Runner | 395939 | [395939-echoes-runner.json](./395939-echoes-runner.json) |
-| Echoes Unbound | 427102 | [427102-echoes-unbound.json](./427102-echoes-unbound.json) |
 | Echoes Untold | 380961 | [380961-echoes-untold.json](./380961-echoes-untold.json) |
 | Echoes World | 111119 | [111119-echoes-world.json](./111119-echoes-world.json) |
 | Echoes: Deep-sea Exploration | 116440 | [116440-echoes-deep-sea-exploration.json](./116440-echoes-deep-sea-exploration.json) |
@@ -2227,7 +2226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Shaddai: Zero Nine Reversi | 398072 | [398072-el-shaddai-zero-nine-reversi.json](./398072-el-shaddai-zero-nine-reversi.json) |
 | El Silla | 139288 | [139288-el-silla.json](./139288-el-silla.json) |
 | El Silla: Arcade Edition | 114182 | [114182-el-silla-arcade-edition.json](./114182-el-silla-arcade-edition.json) |
-| El Sonido de un Sueño | 427166 | [427166-el-sonido-de-un-sueno.json](./427166-el-sonido-de-un-sueno.json) |
 | El Sorrado Speedway | 307402 | [307402-el-sorrado-speedway.json](./307402-el-sorrado-speedway.json) |
 | El Stompo | 333925 | [333925-el-stompo.json](./333925-el-stompo.json) |
 | El Taco Diablo | 115127 | [115127-el-taco-diablo.json](./115127-el-taco-diablo.json) |
@@ -3395,7 +3393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emberance | 309627 | [309627-emberance.json](./309627-emberance.json) |
 | Emberbane | 210975 | [210975-emberbane.json](./210975-emberbane.json) |
 | Embercast | 421231 | [421231-embercast.json](./421231-embercast.json) |
-| Emberdeep | 427087 | [427087-emberdeep.json](./427087-emberdeep.json) |
 | Emberdoom | 32584 | [32584-emberdoom.json](./32584-emberdoom.json) |
 | Emberdoom VR | 106476 | [106476-emberdoom-vr.json](./106476-emberdoom-vr.json) |
 | Emberdrift | 290952 | [290952-emberdrift.json](./290952-emberdrift.json) |
@@ -6062,7 +6059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Sin City | 101498 | [101498-escape-from-sin-city.json](./101498-escape-from-sin-city.json) |
 | Escape from Skull Dungeon | 148765 | [148765-escape-from-skull-dungeon.json](./148765-escape-from-skull-dungeon.json) |
 | Escape from Slime City | 257746 | [257746-escape-from-slime-city.json](./257746-escape-from-slime-city.json) |
-| Escape from Socialism | 427280 | [427280-escape-from-socialism.json](./427280-escape-from-socialism.json) |
 | Escape from Somnium | 302507 | [302507-escape-from-somnium.json](./302507-escape-from-somnium.json) |
 | Escape From Space Shredder | 51734 | [51734-escape-from-space-shredder.json](./51734-escape-from-space-shredder.json) |
 | Escape From Spikes | 359210 | [359210-escape-from-spikes.json](./359210-escape-from-spikes.json) |
@@ -6808,7 +6804,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Essex | 25893 | [25893-essex.json](./25893-essex.json) |
 | Essex: The Whale Hunter | 173930 | [173930-essex-the-whale-hunter.json](./173930-essex-the-whale-hunter.json) |
 | Essomenic | 388369 | [388369-essomenic.json](./388369-essomenic.json) |
-| Est | 427209 | [427209-est.json](./427209-est.json) |
 | Esta será mi cara para siempre | 391658 | [391658-esta-sera-mi-cara-para-siempre.json](./391658-esta-sera-mi-cara-para-siempre.json) |
 | Estab Life: Unity Memories | 289563 | [289563-estab-life-unity-memories.json](./289563-estab-life-unity-memories.json) |
 | Estadi.ooo | 194414 | [194414-estadi-ooo.json](./194414-estadi-ooo.json) |
@@ -8490,7 +8485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ewoks | 373198 | [373198-ewoks.json](./373198-ewoks.json) |
 | Ewoks and the Dandelion Warriors | 56217 | [56217-ewoks-and-the-dandelion-warriors.json](./56217-ewoks-and-the-dandelion-warriors.json) |
 | EWorlds | 257404 | [257404-eworlds.json](./257404-eworlds.json) |
-| Ewyn Universe | 427255 | [427255-ewyn-universe.json](./427255-ewyn-universe.json) |
 | Ex Angelus | 235622 | [235622-ex-angelus.json](./235622-ex-angelus.json) |
 | Ex Astris | 174610 | [174610-ex-astris.json](./174610-ex-astris.json) |
 | Ex Change | 406293 | [406293-ex-change.json](./406293-ex-change.json) |
