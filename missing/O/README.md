@@ -3325,6 +3325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oniria | 366610 | [366610-oniria.json](./366610-oniria.json) |
 | Oniria Crimes | 116677 | [116677-oniria-crimes.json](./116677-oniria-crimes.json) |
 | Oniria Crimes: Rounder Edition | 146142 | [146142-oniria-crimes-rounder-edition.json](./146142-oniria-crimes-rounder-edition.json) |
+| Oniria Dreamscapes | 435783 | [435783-oniria-dreamscapes.json](./435783-oniria-dreamscapes.json) |
 | Oniriam | 322984 | [322984-oniriam.json](./322984-oniriam.json) |
 | Onirica | 216347 | [216347-onirica.json](./216347-onirica.json) |
 | Onirical | 369358 | [369358-onirical.json](./369358-onirical.json) |
@@ -6192,6 +6193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Over the Monochrome Rainbow featuring Shogo Hamada | 137319 | [137319-over-the-monochrome-rainbow-featuring-shogo-hamada.json](./137319-over-the-monochrome-rainbow-featuring-shogo-hamada.json) |
 | Over the Moon | 184353 | [184353-over-the-moon.json](./184353-over-the-moon.json) |
 | Over the Moon | 352252 | [352252-over-the-moon.json](./352252-over-the-moon.json) |
+| Over the Moon | 435831 | [435831-over-the-moon.json](./435831-over-the-moon.json) |
 | Over the Moonlight | 55731 | [55731-over-the-moonlight.json](./55731-over-the-moonlight.json) |
 | Over the Net | 295907 | [295907-over-the-net.json](./295907-over-the-net.json) |
 | Over the Net | 87181 | [87181-over-the-net.json](./87181-over-the-net.json) |
