@@ -5728,6 +5728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Commando | 39951 | [39951-ninja-commando.json](./39951-ninja-commando.json) |
 | Ninja Cop Saizou | 215137 | [215137-ninja-cop-saizou.json](./215137-ninja-cop-saizou.json) |
 | Ninja Crash | 51653 | [51653-ninja-crash.json](./51653-ninja-crash.json) |
+| Ninja Cubes | 435857 | [435857-ninja-cubes.json](./435857-ninja-cubes.json) |
 | Ninja Dash | 104000 | [104000-ninja-dash.json](./104000-ninja-dash.json) |
 | Ninja Dash - Ronin Jump RPG | 104648 | [104648-ninja-dash-ronin-jump-rpg.json](./104648-ninja-dash-ronin-jump-rpg.json) |
 | Ninja Defense: Revenge | 234002 | [234002-ninja-defense-revenge.json](./234002-ninja-defense-revenge.json) |
@@ -8685,6 +8686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Numjump | 384787 | [384787-numjump.json](./384787-numjump.json) |
 | Numlock | 198044 | [198044-numlock.json](./198044-numlock.json) |
 | Nummels | 149899 | [149899-nummels.json](./149899-nummels.json) |
+| NumNumbers | 435832 | [435832-numnumbers.json](./435832-numnumbers.json) |
 | Numolition | 239345 | [239345-numolition.json](./239345-numolition.json) |
 | Nump Jump | 213587 | [213587-nump-jump.json](./213587-nump-jump.json) |
 | Numpurr Card Wars | 350216 | [350216-numpurr-card-wars.json](./350216-numpurr-card-wars.json) |
