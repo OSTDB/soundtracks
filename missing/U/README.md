@@ -1078,7 +1078,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultrabox | 267943 | [267943-ultrabox.json](./267943-ultrabox.json) |
 | Ultrabox No. 2 | 267942 | [267942-ultrabox-no-2.json](./267942-ultrabox-no-2.json) |
 | Ultrabugs | 116793 | [116793-ultrabugs.json](./116793-ultrabugs.json) |
-| Ultracapitalism | 424119 | [424119-ultracapitalism.json](./424119-ultracapitalism.json) |
 | UltraCook | 293795 | [293795-ultracook.json](./293795-ultracook.json) |
 | Ultracore | 107188 | [107188-ultracore.json](./107188-ultracore.json) |
 | Ultracore: Collector's Edition | 116153 | [116153-ultracore-collectors-edition.json](./116153-ultracore-collectors-edition.json) |
@@ -1582,7 +1581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unchosen: Forsaken | 164592 | [164592-unchosen-forsaken.json](./164592-unchosen-forsaken.json) |
 | Unciv | 144487 | [144487-unciv.json](./144487-unciv.json) |
 | Uncivilized | 176176 | [176176-uncivilized.json](./176176-uncivilized.json) |
-| Unclaimed | 424678 | [424678-unclaimed.json](./424678-unclaimed.json) |
 | Unclaimed World | 17130 | [17130-unclaimed-world.json](./17130-unclaimed-world.json) |
 | Unclaimed World | 81528 | [81528-unclaimed-world.json](./81528-unclaimed-world.json) |
 | Unclaimed: Loot or Junk | 415035 | [415035-unclaimed-loot-or-junk.json](./415035-unclaimed-loot-or-junk.json) |
@@ -1830,7 +1828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Pressure | 267787 | [267787-under-pressure.json](./267787-under-pressure.json) |
 | Under Pretense of Death | 177334 | [177334-under-pretense-of-death.json](./177334-under-pretense-of-death.json) |
 | Under Princess: Pure Voice | 109005 | [109005-under-princess-pure-voice.json](./109005-under-princess-pure-voice.json) |
-| Under Review | 424283 | [424283-under-review.json](./424283-under-review.json) |
 | Under Rooms | 349070 | [349070-under-rooms.json](./349070-under-rooms.json) |
 | Under Shelter | 146550 | [146550-under-shelter.json](./146550-under-shelter.json) |
 | Under Siege | 203591 | [203591-under-siege.json](./203591-under-siege.json) |
@@ -2055,7 +2052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnderMine 2 | 296836 | [296836-undermine-2.json](./296836-undermine-2.json) |
 | Underminer | 282013 | [282013-underminer.json](./282013-underminer.json) |
 | UnderMire | 345177 | [345177-undermire.json](./345177-undermire.json) |
-| Undermoon | 424659 | [424659-undermoon.json](./424659-undermoon.json) |
 | Undernauts: Labyrinth of Yomi | 25672 | [25672-undernauts-labyrinth-of-yomi.json](./25672-undernauts-labyrinth-of-yomi.json) |
 | Undernauts: Labyrinth of Yomi & Mon-Yu | 304331 | [304331-undernauts-labyrinth-of-yomi-and-mon-yu.json](./304331-undernauts-labyrinth-of-yomi-and-mon-yu.json) |
 | Underneath | 128048 | [128048-underneath.json](./128048-underneath.json) |
@@ -2490,7 +2486,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unicorn Dungeon | 89612 | [89612-unicorn-dungeon.json](./89612-unicorn-dungeon.json) |
 | Unicorn Fun | 227843 | [227843-unicorn-fun.json](./227843-unicorn-fun.json) |
 | Unicorn Go | 25958 | [25958-unicorn-go.json](./25958-unicorn-go.json) |
-| Unicorn Overlord PC | 424608 | [424608-unicorn-overlord-pc.json](./424608-unicorn-overlord-pc.json) |
 | Unicorn Overlord: Collector's Edition | 270584 | [270584-unicorn-overlord-collectors-edition.json](./270584-unicorn-overlord-collectors-edition.json) |
 | Unicorn Overlord: Monarch Edition | 283162 | [283162-unicorn-overlord-monarch-edition.json](./283162-unicorn-overlord-monarch-edition.json) |
 | Unicorn Overlord: Premium Edition | 292141 | [292141-unicorn-overlord-premium-edition.json](./292141-unicorn-overlord-premium-edition.json) |
@@ -3073,7 +3068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unreal Match 3 | 308364 | [308364-unreal-match-3.json](./308364-unreal-match-3.json) |
 | Unreal Maze Survival | 116107 | [116107-unreal-maze-survival.json](./116107-unreal-maze-survival.json) |
 | Unreal PT | 113626 | [113626-unreal-pt.json](./113626-unreal-pt.json) |
-| Unreal Revived | 424349 | [424349-unreal-revived.json](./424349-unreal-revived.json) |
 | Unreal Sandbox | 165754 | [165754-unreal-sandbox.json](./165754-unreal-sandbox.json) |
 | Unreal Shift At Freddy's | 209296 | [209296-unreal-shift-at-freddys.json](./209296-unreal-shift-at-freddys.json) |
 | Unreal Strike | 256994 | [256994-unreal-strike.json](./256994-unreal-strike.json) |
