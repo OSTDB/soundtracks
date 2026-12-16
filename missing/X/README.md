@@ -502,7 +502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xala'noth: Part 1 | 271576 | [271576-xalanoth-part-1.json](./271576-xalanoth-part-1.json) |
 | Xalabaias Adventure | 249549 | [249549-xalabaias-adventure.json](./249549-xalabaias-adventure.json) |
 | Xaladia: Rise of the Space Pirates X2 | 254730 | [254730-xaladia-rise-of-the-space-pirates-x2.json](./254730-xaladia-rise-of-the-space-pirates-x2.json) |
-| Xaldia | 424852 | [424852-xaldia.json](./424852-xaldia.json) |
 | Xalx no Monshou 98 | 92120 | [92120-xalx-no-monshou-98.json](./92120-xalx-no-monshou-98.json) |
 | Xam | 107154 | [107154-xam.json](./107154-xam.json) |
 | Xam Delivery | 414095 | [414095-xam-delivery.json](./414095-xam-delivery.json) |
@@ -547,7 +546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XBall | 337927 | [337927-xball.json](./337927-xball.json) |
 | XBall Champion | 86232 | [86232-xball-champion.json](./86232-xball-champion.json) |
 | XBattle | 192104 | [192104-xbattle.json](./192104-xbattle.json) |
-| XBlast | 425538 | [425538-xblast.json](./425538-xblast.json) |
 | XBlaze Code: Embryo | 11636 | [11636-xblaze-code-embryo.json](./11636-xblaze-code-embryo.json) |
 | XBlaze Lost: Memories | 11637 | [11637-xblaze-lost-memories.json](./11637-xblaze-lost-memories.json) |
 | Xbox Buddies | 138977 | [138977-xbox-buddies.json](./138977-xbox-buddies.json) |
