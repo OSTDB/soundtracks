@@ -233,7 +233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | uFighter | 115428 | [115428-ufighter.json](./115428-ufighter.json) |
 | UFindo | 262454 | [262454-ufindo.json](./262454-ufindo.json) |
 | UFL | 165352 | [165352-ufl.json](./165352-ufl.json) |
-| UFL | 425452 | [425452-ufl.json](./425452-ufl.json) |
 | UFL: Club | 332087 | [332087-ufl-club.json](./332087-ufl-club.json) |
 | UFL: Foundation | 332085 | [332085-ufl-foundation.json](./332085-ufl-foundation.json) |
 | UFL: Ultimate UFL club | 332086 | [332086-ufl-ultimate-ufl-club.json](./332086-ufl-ultimate-ufl-club.json) |
@@ -919,7 +918,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultire: Balls Out | 124259 | [124259-ultire-balls-out.json](./124259-ultire-balls-out.json) |
 | Ultizurk III: The GuildMaster's Quest | 233133 | [233133-ultizurk-iii-the-guildmasters-quest.json](./233133-ultizurk-iii-the-guildmasters-quest.json) |
 | Ulton's Quest | 258386 | [258386-ultons-quest.json](./258386-ultons-quest.json) |
-| Ultra | 425101 | [425101-ultra.json](./425101-ultra.json) |
 | Ultra 2000 Series: Pac-Man | 284370 | [284370-ultra-2000-series-pac-man.json](./284370-ultra-2000-series-pac-man.json) |
 | Ultra 64 Mario Bros. | 294715 | [294715-ultra-64-mario-bros.json](./294715-ultra-64-mario-bros.json) |
 | Ultra ADHD | 131407 | [131407-ultra-adhd.json](./131407-ultra-adhd.json) |
@@ -1471,7 +1469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbound | 167249 | [167249-unbound.json](./167249-unbound.json) |
 | Unbound | 380749 | [380749-unbound.json](./380749-unbound.json) |
 | Unbound | 407799 | [407799-unbound.json](./407799-unbound.json) |
-| Unbound | 425242 | [425242-unbound.json](./425242-unbound.json) |
 | Unbound | 94274 | [94274-unbound.json](./94274-unbound.json) |
 | UnBound | 380748 | [380748-unbound.json](./380748-unbound.json) |
 | Unbound Drift | 407900 | [407900-unbound-drift.json](./407900-unbound-drift.json) |
@@ -1812,7 +1809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Heaven or Hell | 375586 | [375586-under-heaven-or-hell.json](./375586-under-heaven-or-hell.json) |
 | Under His Eyes | 378428 | [378428-under-his-eyes.json](./378428-under-his-eyes.json) |
 | Under Ichigo Love me baby!!! in Tokyo Super Arena 2025 | 336314 | [336314-under-ichigo-love-me-baby-in-tokyo-super-arena-2025.json](./336314-under-ichigo-love-me-baby-in-tokyo-super-arena-2025.json) |
-| Under Investigation | 424896 | [424896-under-investigation.json](./424896-under-investigation.json) |
 | Under Iron Water | 192219 | [192219-under-iron-water.json](./192219-under-iron-water.json) |
 | Under Kingdom: Scam Centre Simulator | 346251 | [346251-under-kingdom-scam-centre-simulator.json](./346251-under-kingdom-scam-centre-simulator.json) |
 | Under Leaves | 28236 | [28236-under-leaves.json](./28236-under-leaves.json) |
@@ -2303,7 +2299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnearthU | 144192 | [144192-unearthu.json](./144192-unearthu.json) |
 | Unease | 260318 | [260318-unease.json](./260318-unease.json) |
 | Uneasy Memories | 295735 | [295735-uneasy-memories.json](./295735-uneasy-memories.json) |
-| Unedited Footage: The Abandoned Factory | 424788 | [424788-unedited-footage-the-abandoned-factory.json](./424788-unedited-footage-the-abandoned-factory.json) |
 | Unemployment Quest | 50803 | [50803-unemployment-quest.json](./50803-unemployment-quest.json) |
 | Unemployment Simulator | 326322 | [326322-unemployment-simulator.json](./326322-unemployment-simulator.json) |
 | Unemployment Simulator 2018 | 326323 | [326323-unemployment-simulator-2018.json](./326323-unemployment-simulator-2018.json) |
