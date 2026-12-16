@@ -1707,6 +1707,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Very Ordinary Elevator Simulator | 332777 | [332777-a-very-ordinary-elevator-simulator.json](./332777-a-very-ordinary-elevator-simulator.json) |
 | A Very Pilkington Christmas | 280752 | [280752-a-very-pilkington-christmas.json](./280752-a-very-pilkington-christmas.json) |
 | A Very Scandalous Proposal | 313852 | [313852-a-very-scandalous-proposal.json](./313852-a-very-scandalous-proposal.json) |
+| A Very Simple Idle Game | 435275 | [435275-a-very-simple-idle-game.json](./435275-a-very-simple-idle-game.json) |
 | A Very Simple Puzzle... | 337070 | [337070-a-very-simple-puzzle.json](./337070-a-very-simple-puzzle.json) |
 | A Very Special Dog | 312856 | [312856-a-very-special-dog.json](./312856-a-very-special-dog.json) |
 | A Very Splendid Otome Game | 321555 | [321555-a-very-splendid-otome-game.json](./321555-a-very-splendid-otome-game.json) |
@@ -9247,6 +9248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alsmic Lizzi | 396777 | [396777-alsmic-lizzi.json](./396777-alsmic-lizzi.json) |
 | Alstan | 389734 | [389734-alstan.json](./389734-alstan.json) |
 | Alstroemeria | 274528 | [274528-alstroemeria.json](./274528-alstroemeria.json) |
+| Alt Dispatch Desk | 435279 | [435279-alt-dispatch-desk.json](./435279-alt-dispatch-desk.json) |
 | Alt Oxygen | 166329 | [166329-alt-oxygen.json](./166329-alt-oxygen.json) |
 | Alt Tarot | 178477 | [178477-alt-tarot.json](./178477-alt-tarot.json) |
 | Alt Video | 434601 | [434601-alt-video.json](./434601-alt-video.json) |
@@ -18096,6 +18098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asteroid Deathmatch | 111472 | [111472-asteroid-deathmatch.json](./111472-asteroid-deathmatch.json) |
 | Asteroid Defender! | 89343 | [89343-asteroid-defender.json](./89343-asteroid-defender.json) |
 | Asteroid Deflector XL | 90195 | [90195-asteroid-deflector-xl.json](./90195-asteroid-deflector-xl.json) |
+| Asteroid Destroyer | 435303 | [435303-asteroid-destroyer.json](./435303-asteroid-destroyer.json) |
 | Asteroid Dodge | 305210 | [305210-asteroid-dodge.json](./305210-asteroid-dodge.json) |
 | Asteroid Dodger | 140465 | [140465-asteroid-dodger.json](./140465-asteroid-dodger.json) |
 | Asteroid Drift | 289676 | [289676-asteroid-drift.json](./289676-asteroid-drift.json) |
