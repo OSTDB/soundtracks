@@ -216,6 +216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pac-Man 3D: White House Edition | 364837 | [364837-pac-man-3d-white-house-edition.json](./364837-pac-man-3d-white-house-edition.json) |
 | Pac-Man 4K | 277412 | [277412-pac-man-4k.json](./277412-pac-man-4k.json) |
 | Pac-Man 4K | 40655 | [40655-pac-man-4k.json](./40655-pac-man-4k.json) |
+| Pac-Man 8K | 387233 | [387233-pac-man-8k.json](./387233-pac-man-8k.json) |
 | Pac-Man 99 | 145515 | [145515-pac-man-99.json](./145515-pac-man-99.json) |
 | Pac-Man 99: Deluxe Pack | 237983 | [237983-pac-man-99-deluxe-pack.json](./237983-pac-man-99-deluxe-pack.json) |
 | Pac-Man 99: Dig Dug | 325054 | [325054-pac-man-99-dig-dug.json](./325054-pac-man-99-dig-dug.json) |
@@ -18687,7 +18688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ProjectL | 63241 | [63241-projectl.json](./63241-projectl.json) |
 | ProjectM : Dream | 56605 | [56605-projectm-dream.json](./56605-projectm-dream.json) |
 | ProjectNimbus | 100205 | [100205-projectnimbus.json](./100205-projectnimbus.json) |
-| Projectopia World | 424100 | [424100-projectopia-world.json](./424100-projectopia-world.json) |
 | Projector | 202937 | [202937-projector.json](./202937-projector.json) |
 | Projector Face | 33820 | [33820-projector-face.json](./33820-projector-face.json) |
 | ProjectRIK | 60244 | [60244-projectrik.json](./60244-projectrik.json) |
@@ -21343,6 +21343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pxl-Ship | 133359 | [133359-pxl-ship.json](./133359-pxl-ship.json) |
 | pXt | 98883 | [98883-pxt.json](./98883-pxt.json) |
 | Py & Gity 2: The Industrial Age | 56038 | [56038-py-and-gity-2-the-industrial-age.json](./56038-py-and-gity-2-the-industrial-age.json) |
+| Pyanodons | 408759 | [408759-pyanodons.json](./408759-pyanodons.json) |
 | Pygmalion | 244530 | [244530-pygmalion.json](./244530-pygmalion.json) |
 | Pygmalion Lied | 178889 | [178889-pygmalion-lied.json](./178889-pygmalion-lied.json) |
 | Pygmalion's Doll | 408737 | [408737-pygmalions-doll.json](./408737-pygmalions-doll.json) |
