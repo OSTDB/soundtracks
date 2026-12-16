@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T15:55:59.162Z",
-  "total_soundtracks": 4117,
+  "generated_at": "2026-12-16T17:55:56.666Z",
+  "total_soundtracks": 4118,
   "games": [
     {
       "igdb_id": 292844,
@@ -13159,6 +13159,20 @@
       ]
     },
     {
+      "igdb_id": 422185,
+      "game_name": "Drowse",
+      "game_url": "https://ostdb.net/games/drowse",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27342f858a1842bcf78527bdda6",
+      "albums": [
+        {
+          "album_name": "DROWSE (Original soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5WtuXRHk5REHoyyxZrEPUu",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 224619,
       "game_name": "Drug Dealer Simulator 2",
       "game_url": "https://ostdb.net/games/drug-dealer-simulator-2",
@@ -23895,7 +23909,7 @@
         {
           "album_name": "Kingdom Two Crowns: Pharaoh Lands (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7BJFJvqDvpHgtZxdLG8vOj",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/kingdom-two-crowns-pharaoh-lands-original-game-soundtrack/6834053425",
           "album_link_url": ""
         }
       ]
