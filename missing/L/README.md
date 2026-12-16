@@ -2789,6 +2789,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Left Fore Dead: Zombie Battle Golf | 406646 | [406646-left-fore-dead-zombie-battle-golf.json](./406646-left-fore-dead-zombie-battle-golf.json) |
 | Left in the Dark: No One on Board | 17144 | [17144-left-in-the-dark-no-one-on-board.json](./17144-left-in-the-dark-no-one-on-board.json) |
 | Left in the Dark: No One on Board (Full) | 89745 | [89745-left-in-the-dark-no-one-on-board-full.json](./89745-left-in-the-dark-no-one-on-board-full.json) |
+| Left in the Forest | 435098 | [435098-left-in-the-forest.json](./435098-left-in-the-forest.json) |
 | Left Not Right | 409312 | [409312-left-not-right.json](./409312-left-not-right.json) |
 | Left on Read | 137527 | [137527-left-on-read.json](./137527-left-on-read.json) |
 | Left On Read | 341281 | [341281-left-on-read.json](./341281-left-on-read.json) |
@@ -4134,6 +4135,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let Deco Desktop | 389751 | [389751-let-deco-desktop.json](./389751-let-deco-desktop.json) |
 | Let Hawaii Happen VR | 31151 | [31151-let-hawaii-happen-vr.json](./31151-let-hawaii-happen-vr.json) |
 | Let Her Go | 353758 | [353758-let-her-go.json](./353758-let-her-go.json) |
+| Let Him Bake | 435131 | [435131-let-him-bake.json](./435131-let-him-bake.json) |
 | Let Him Cook | 265138 | [265138-let-him-cook.json](./265138-let-him-cook.json) |
 | Let It Boom | 217260 | [217260-let-it-boom.json](./217260-let-it-boom.json) |
 | Let It Chill | 347976 | [347976-let-it-chill.json](./347976-let-it-chill.json) |
