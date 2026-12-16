@@ -9861,6 +9861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Well | 142317 | [142317-gravity-well.json](./142317-gravity-well.json) |
 | Gravity Well | 169655 | [169655-gravity-well.json](./169655-gravity-well.json) |
 | Gravity Well | 91588 | [91588-gravity-well.json](./91588-gravity-well.json) |
+| Gravity Whipped | 435119 | [435119-gravity-whipped.json](./435119-gravity-whipped.json) |
 | Gravity Wolf | 58563 | [58563-gravity-wolf.json](./58563-gravity-wolf.json) |
 | Gravity Zero Racing | 123319 | [123319-gravity-zero-racing.json](./123319-gravity-zero-racing.json) |
 | Gravity: Sylux's Crusade | 338822 | [338822-gravity-syluxs-crusade.json](./338822-gravity-syluxs-crusade.json) |
@@ -11556,6 +11557,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guard Duty | 6741 | [6741-guard-duty.json](./6741-guard-duty.json) |
 | Guard Farm | 277707 | [277707-guard-farm.json](./277707-guard-farm.json) |
 | Guard Force: Covert Strike | 133754 | [133754-guard-force-covert-strike.json](./133754-guard-force-covert-strike.json) |
+| Guard Protocol | 435124 | [435124-guard-protocol.json](./435124-guard-protocol.json) |
 | Guard the Future | 117574 | [117574-guard-the-future.json](./117574-guard-the-future.json) |
 | Guard the Tower! | 301874 | [301874-guard-the-tower.json](./301874-guard-the-tower.json) |
 | Guarded | 313893 | [313893-guarded.json](./313893-guarded.json) |
