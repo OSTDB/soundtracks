@@ -497,6 +497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daily Dungeon Club | 216714 | [216714-daily-dungeon-club.json](./216714-daily-dungeon-club.json) |
 | Daily Espada | 34690 | [34690-daily-espada.json](./34690-daily-espada.json) |
 | Daily Hidden Object | 417780 | [417780-daily-hidden-object.json](./417780-daily-hidden-object.json) |
+| Daily Holes Game | 435646 | [435646-daily-holes-game.json](./435646-daily-holes-game.json) |
 | Daily Life With My Succubus Boss | 226555 | [226555-daily-life-with-my-succubus-boss.json](./226555-daily-life-with-my-succubus-boss.json) |
 | Daily Life with the Herb Girl | 420408 | [420408-daily-life-with-the-herb-girl.json](./420408-daily-life-with-the-herb-girl.json) |
 | Daily Mah Jong | 95663 | [95663-daily-mah-jong.json](./95663-daily-mah-jong.json) |
@@ -507,6 +508,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Daily Thread: The Sewing of Discontent | 270121 | [270121-daily-thread-the-sewing-of-discontent.json](./270121-daily-thread-the-sewing-of-discontent.json) |
 | Daily Vrai | 413610 | [413610-daily-vrai.json](./413610-daily-vrai.json) |
 | Daily War Online | 415554 | [415554-daily-war-online.json](./415554-daily-war-online.json) |
+| Daily Word Links | 435630 | [435630-daily-word-links.json](./435630-daily-word-links.json) |
 | DailyClue | 433578 | [433578-dailyclue.json](./433578-dailyclue.json) |
 | Daimadou Senryaku Monogatari '95 | 253714 | [253714-daimadou-senryaku-monogatari-95.json](./253714-daimadou-senryaku-monogatari-95.json) |
 | Daimakaimura | 213187 | [213187-daimakaimura.json](./213187-daimakaimura.json) |
@@ -3269,6 +3271,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dawning | 63465 | [63465-dawning.json](./63465-dawning.json) |
 | Dawning Evil | 331088 | [331088-dawning-evil.json](./331088-dawning-evil.json) |
 | Dawning Subaru, and The Owl lurking in the twilight. | 317706 | [317706-dawning-subaru-and-the-owl-lurking-in-the-twilight.json](./317706-dawning-subaru-and-the-owl-lurking-in-the-twilight.json) |
+| Dawnkeeper | 435644 | [435644-dawnkeeper.json](./435644-dawnkeeper.json) |
 | Dawnlands | 219960 | [219960-dawnlands.json](./219960-dawnlands.json) |
 | Dawnmaker | 291853 | [291853-dawnmaker.json](./291853-dawnmaker.json) |
 | DawnOfCombat | 260630 | [260630-dawnofcombat.json](./260630-dawnofcombat.json) |
@@ -3611,6 +3614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DCGO | 304982 | [304982-dcgo.json](./304982-dcgo.json) |
 | DCHoc Cafe Sudoku | 263326 | [263326-dchoc-cafe-sudoku.json](./263326-dchoc-cafe-sudoku.json) |
 | DCKO | 410955 | [410955-dcko.json](./410955-dcko.json) |
+| Dckrillion | 435629 | [435629-dckrillion.json](./435629-dckrillion.json) |
 | Dcon | 39895 | [39895-dcon.json](./39895-dcon.json) |
 | DCop | 270117 | [270117-dcop.json](./270117-dcop.json) |
 | DCR: Drive.Crash.Repeat | 108296 | [108296-dcr-drive-crash-repeat.json](./108296-dcr-drive-crash-repeat.json) |
@@ -9348,6 +9352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devil's Deck: Astray Destiny | 207370 | [207370-devils-deck-astray-destiny.json](./207370-devils-deck-astray-destiny.json) |
 | Devil's Deck: Polar Night Falls | 284876 | [284876-devils-deck-polar-night-falls.json](./284876-devils-deck-polar-night-falls.json) |
 | Devil's Derby | 337494 | [337494-devils-derby.json](./337494-devils-derby.json) |
+| Devil's Descent | 435677 | [435677-devils-descent.json](./435677-devils-descent.json) |
 | Devil's Dice | 412803 | [412803-devils-dice.json](./412803-devils-dice.json) |
 | Devil's Dive | 244014 | [244014-devils-dive.json](./244014-devils-dive.json) |
 | Devil's Dream | 149889 | [149889-devils-dream.json](./149889-devils-dream.json) |
@@ -15239,6 +15244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dooms 2: Seas of Blood | 341788 | [341788-dooms-2-seas-of-blood.json](./341788-dooms-2-seas-of-blood.json) |
 | Dooms 4: Endgame | 387929 | [387929-dooms-4-endgame.json](./387929-dooms-4-endgame.json) |
 | Dooms Hair Salon | 336293 | [336293-dooms-hair-salon.json](./336293-dooms-hair-salon.json) |
+| Doomscrillion | 435651 | [435651-doomscrillion.json](./435651-doomscrillion.json) |
 | Doomsday | 214070 | [214070-doomsday.json](./214070-doomsday.json) |
 | Doomsday | 219754 | [219754-doomsday.json](./219754-doomsday.json) |
 | Doomsday | 274167 | [274167-doomsday.json](./274167-doomsday.json) |
@@ -16134,6 +16140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Down the Trench | 169269 | [169269-down-the-trench.json](./169269-down-the-trench.json) |
 | Down the World: Mervil's Ambition | 42513 | [42513-down-the-world-mervils-ambition.json](./42513-down-the-world-mervils-ambition.json) |
 | Down There Somewhere | 269031 | [269031-down-there-somewhere.json](./269031-down-there-somewhere.json) |
+| Down to Business | 435675 | [435675-down-to-business.json](./435675-down-to-business.json) |
 | Down to Earth | 14039 | [14039-down-to-earth.json](./14039-down-to-earth.json) |
 | Down to Floor Zero | 422901 | [422901-down-to-floor-zero.json](./422901-down-to-floor-zero.json) |
 | Down Under | 252397 | [252397-down-under.json](./252397-down-under.json) |
