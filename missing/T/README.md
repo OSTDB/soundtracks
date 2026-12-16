@@ -901,6 +901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taiwan Love Story⁵ | 326014 | [326014-taiwan-love-story5.json](./326014-taiwan-love-story5.json) |
 | Taiwan Mahjong | 125867 | [125867-taiwan-mahjong.json](./125867-taiwan-mahjong.json) |
 | Taiwan Mahjong | 334658 | [334658-taiwan-mahjong.json](./334658-taiwan-mahjong.json) |
+| Taiwan Mahjong 16 Offline | 435775 | [435775-taiwan-mahjong-16-offline.json](./435775-taiwan-mahjong-16-offline.json) |
 | Táiwān Mahjong II | 130417 | [130417-taiwan-mahjong-ii.json](./130417-taiwan-mahjong-ii.json) |
 | Taiwan Monster Fruit: Prologue | 146216 | [146216-taiwan-monster-fruit-prologue.json](./146216-taiwan-monster-fruit-prologue.json) |
 | Taiwan Richman | 148599 | [148599-taiwan-richman.json](./148599-taiwan-richman.json) |
@@ -10415,6 +10416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fairly OddParents Wishology: Chapter 3 - The Return of the Chosen One! | 395749 | [395749-the-fairly-oddparents-wishology-chapter-3-the-return-of-the-chosen-one.json](./395749-the-fairly-oddparents-wishology-chapter-3-the-return-of-the-chosen-one.json) |
 | The Fairly OddParents: Battle of the Futurebots | 210350 | [210350-the-fairly-oddparents-battle-of-the-futurebots.json](./210350-the-fairly-oddparents-battle-of-the-futurebots.json) |
 | The Fairly OddParents: Big Superhero Wish | 321804 | [321804-the-fairly-oddparents-big-superhero-wish.json](./321804-the-fairly-oddparents-big-superhero-wish.json) |
+| The Fairly OddParents: Break a Wish | 435749 | [435749-the-fairly-oddparents-break-a-wish.json](./435749-the-fairly-oddparents-break-a-wish.json) |
 | The Fairly OddParents: Breakin' da Rules | 243198 | [243198-the-fairly-oddparents-breakin-da-rules.json](./243198-the-fairly-oddparents-breakin-da-rules.json) |
 | The Fairly OddParents: Breakin' da Rules | 332195 | [332195-the-fairly-oddparents-breakin-da-rules.json](./332195-the-fairly-oddparents-breakin-da-rules.json) |
 | The Fairly OddParents: Breakin' da Rules | 3911 | [3911-the-fairly-oddparents-breakin-da-rules.json](./3911-the-fairly-oddparents-breakin-da-rules.json) |
@@ -10422,6 +10424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fairly OddParents: Cyberspace Chase | 433622 | [433622-the-fairly-oddparents-cyberspace-chase.json](./433622-the-fairly-oddparents-cyberspace-chase.json) |
 | The Fairly OddParents: Enter the Cleft | 18257 | [18257-the-fairly-oddparents-enter-the-cleft.json](./18257-the-fairly-oddparents-enter-the-cleft.json) |
 | The Fairly OddParents: Fairies of Fury | 325004 | [325004-the-fairly-oddparents-fairies-of-fury.json](./325004-the-fairly-oddparents-fairies-of-fury.json) |
+| The Fairly OddParents: Guts 'n Glory | 435760 | [435760-the-fairly-oddparents-guts-n-glory.json](./435760-the-fairly-oddparents-guts-n-glory.json) |
 | The Fairly OddParents: Information Stupor Highway | 433632 | [433632-the-fairly-oddparents-information-stupor-highway.json](./433632-the-fairly-oddparents-information-stupor-highway.json) |
 | The Fairly OddParents: Shadow Showdown | 248497 | [248497-the-fairly-oddparents-shadow-showdown.json](./248497-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Shadow Showdown | 332836 | [332836-the-fairly-oddparents-shadow-showdown.json](./332836-the-fairly-oddparents-shadow-showdown.json) |
@@ -14862,6 +14865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Little Wizard | 206999 | [206999-the-little-wizard.json](./206999-the-little-wizard.json) |
 | The Little World | 333337 | [333337-the-little-world.json](./333337-the-little-world.json) |
 | The Littlest Fry | 302550 | [302550-the-littlest-fry.json](./302550-the-littlest-fry.json) |
+| The Liturgy of St. Mormó | 435862 | [435862-the-liturgy-of-st-mormo.json](./435862-the-liturgy-of-st-mormo.json) |
 | The Lives | 83666 | [83666-the-lives.json](./83666-the-lives.json) |
 | The Living Dungeon | 21316 | [21316-the-living-dungeon.json](./21316-the-living-dungeon.json) |
 | The Living End & Elder World Waystation | 271480 | [271480-the-living-end-and-elder-world-waystation.json](./271480-the-living-end-and-elder-world-waystation.json) |
@@ -15494,6 +15498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Marvelous Misadventures of Flapjack: Adventure Bound | 432741 | [432741-the-marvelous-misadventures-of-flapjack-adventure-bound.json](./432741-the-marvelous-misadventures-of-flapjack-adventure-bound.json) |
 | The Marvelous Misadventures of Flapjack: Bottle Cap'n | 259724 | [259724-the-marvelous-misadventures-of-flapjack-bottle-capn.json](./259724-the-marvelous-misadventures-of-flapjack-bottle-capn.json) |
 | The Marvelous Misadventures of Flapjack: Journey to Plague Island | 403660 | [403660-the-marvelous-misadventures-of-flapjack-journey-to-plague-island.json](./403660-the-marvelous-misadventures-of-flapjack-journey-to-plague-island.json) |
+| The Marvelous Misadventures of Flapjack: The Search for Candied Island | 435866 | [435866-the-marvelous-misadventures-of-flapjack-the-search-for-candied-island.json](./435866-the-marvelous-misadventures-of-flapjack-the-search-for-candied-island.json) |
 | The Marvelous Raincaster of Yell Holler | 402520 | [402520-the-marvelous-raincaster-of-yell-holler.json](./402520-the-marvelous-raincaster-of-yell-holler.json) |
 | The Marvelous Snail | 208849 | [208849-the-marvelous-snail.json](./208849-the-marvelous-snail.json) |
 | The Mary Jane of Tomorrow | 139274 | [139274-the-mary-jane-of-tomorrow.json](./139274-the-mary-jane-of-tomorrow.json) |
@@ -29462,6 +29467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tornado | 266469 | [266469-tornado.json](./266469-tornado.json) |
 | Tornado Baseball | 40467 | [40467-tornado-baseball.json](./40467-tornado-baseball.json) |
 | Tornado Baseball / Tennis / Handball / Hockey | 93564 | [93564-tornado-baseball-tennis-handball-hockey.json](./93564-tornado-baseball-tennis-handball-hockey.json) |
+| Tornado Button Smashing | 435865 | [435865-tornado-button-smashing.json](./435865-tornado-button-smashing.json) |
 | Tornado Driver | 149886 | [149886-tornado-driver.json](./149886-tornado-driver.json) |
 | Tornado ECR | 109170 | [109170-tornado-ecr.json](./109170-tornado-ecr.json) |
 | Tornado Emergency | 301244 | [301244-tornado-emergency.json](./301244-tornado-emergency.json) |
