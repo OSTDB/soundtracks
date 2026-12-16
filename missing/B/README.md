@@ -3160,6 +3160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barrage Populaire | 308966 | [308966-barrage-populaire.json](./308966-barrage-populaire.json) |
 | Barraka | 301891 | [301891-barraka.json](./301891-barraka.json) |
 | Barravento: O Mestre da Capoeira | 78075 | [78075-barravento-o-mestre-da-capoeira.json](./78075-barravento-o-mestre-da-capoeira.json) |
+| Barrel | 435122 | [435122-barrel.json](./435122-barrel.json) |
 | Barrel Baller | 356209 | [356209-barrel-baller.json](./356209-barrel-baller.json) |
 | Barrel Blast | 172186 | [172186-barrel-blast.json](./172186-barrel-blast.json) |
 | Barrel Boot Camp | 100571 | [100571-barrel-boot-camp.json](./100571-barrel-boot-camp.json) |
@@ -6936,6 +6937,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Behind The Mask Bundle | 308578 | [308578-behind-the-mask-bundle.json](./308578-behind-the-mask-bundle.json) |
 | Behind the Masks | 391455 | [391455-behind-the-masks.json](./391455-behind-the-masks.json) |
 | Behind the Memory | 29998 | [29998-behind-the-memory.json](./29998-behind-the-memory.json) |
+| Behind the Mists | 435108 | [435108-behind-the-mists.json](./435108-behind-the-mists.json) |
 | Behind the Red Dais | 252036 | [252036-behind-the-red-dais.json](./252036-behind-the-red-dais.json) |
 | Behind the Reflection | 52446 | [52446-behind-the-reflection.json](./52446-behind-the-reflection.json) |
 | Behind the Reflection 2: Witch's Revenge | 52445 | [52445-behind-the-reflection-2-witchs-revenge.json](./52445-behind-the-reflection-2-witchs-revenge.json) |
@@ -11443,6 +11445,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlightFog | 318290 | [318290-blightfog.json](./318290-blightfog.json) |
 | Blightlands Blacksmith | 238640 | [238640-blightlands-blacksmith.json](./238640-blightlands-blacksmith.json) |
 | Blightmare | 120039 | [120039-blightmare.json](./120039-blightmare.json) |
+| Blightrest | 435100 | [435100-blightrest.json](./435100-blightrest.json) |
 | Blights Wrath | 257834 | [257834-blights-wrath.json](./257834-blights-wrath.json) |
 | Blightseed | 369452 | [369452-blightseed.json](./369452-blightseed.json) |
 | Blightseeker | 236510 | [236510-blightseeker.json](./236510-blightseeker.json) |
@@ -20900,6 +20903,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ButtonHunt 2 | 272706 | [272706-buttonhunt-2.json](./272706-buttonhunt-2.json) |
 | ButtonHunt 3 | 272787 | [272787-buttonhunt-3.json](./272787-buttonhunt-3.json) |
 | ButtonMash | 170074 | [170074-buttonmash.json](./170074-buttonmash.json) |
+| Buttons | 435085 | [435085-buttons.json](./435085-buttons.json) |
 | Buttons and Scissors | 74711 | [74711-buttons-and-scissors.json](./74711-buttons-and-scissors.json) |
 | Buttons Up! | 386419 | [386419-buttons-up.json](./386419-buttons-up.json) |
 | Buttons Up! 2 | 405568 | [405568-buttons-up-2.json](./405568-buttons-up-2.json) |
