@@ -1473,7 +1473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oimostfonwy | 326562 | [326562-oimostfonwy.json](./326562-oimostfonwy.json) |
 | Oinari Origami | 181171 | [181171-oinari-origami.json](./181171-oinari-origami.json) |
 | Oink Royale | 185600 | [185600-oink-royale.json](./185600-oink-royale.json) |
-| Oink Splash Party | 422522 | [422522-oink-splash-party.json](./422522-oink-splash-party.json) |
 | Oink! | 18580 | [18580-oink.json](./18580-oink.json) |
 | Oink! | 41050 | [41050-oink.json](./41050-oink.json) |
 | Oio | 79150 | [79150-oio.json](./79150-oio.json) |
