@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T06:15:55.006Z",
-  "total_soundtracks": 4112,
+  "generated_at": "2026-12-16T07:25:56.429Z",
+  "total_soundtracks": 4113,
   "games": [
     {
       "igdb_id": 292844,
@@ -49180,6 +49180,20 @@
           "album_name": "Trine 4: The Nightmare Prince (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/75nJjVaDH6p2I2FqKvE9TD",
           "apple_music_url": "https://music.apple.com/us/album/trine-4-the-nightmare-prince-original-soundtrack/1482745450",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 423849,
+      "game_name": "Trollheim: Gnomes",
+      "game_url": "https://ostdb.net/games/trollheim-gnomes",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27339e51eea19cae0653fb51498",
+      "albums": [
+        {
+          "album_name": "TROLLHEIM GNOMES (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ehJdnSIjjihoY7IPHxFBh",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
