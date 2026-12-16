@@ -996,7 +996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaptain Brawe: A Brawe New World | 10480 | [10480-kaptain-brawe-a-brawe-new-world.json](./10480-kaptain-brawe-a-brawe-new-world.json) |
 | Kaptajn Kaper | 112044 | [112044-kaptajn-kaper.json](./112044-kaptajn-kaper.json) |
 | Kaptein Sabeltann og Skatten i Lama Rama | 114623 | [114623-kaptein-sabeltann-og-skatten-i-lama-rama.json](./114623-kaptein-sabeltann-og-skatten-i-lama-rama.json) |
-| Kaput | 423782 | [423782-kaput.json](./423782-kaput.json) |
 | Kaputte Kranz Chap1 | 370992 | [370992-kaputte-kranz-chap1.json](./370992-kaputte-kranz-chap1.json) |
 | Kar Racing | 209845 | [209845-kar-racing.json](./209845-kar-racing.json) |
 | Kara | 405836 | [405836-kara.json](./405836-kara.json) |
@@ -1772,7 +1771,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keep Rollin! | 75327 | [75327-keep-rollin.json](./75327-keep-rollin.json) |
 | Keep Runnin | 304581 | [304581-keep-runnin.json](./304581-keep-runnin.json) |
 | Keep Running | 104071 | [104071-keep-running.json](./104071-keep-running.json) |
-| Keep Shearing | 423030 | [423030-keep-shearing.json](./423030-keep-shearing.json) |
 | Keep Sheep | 226136 | [226136-keep-sheep.json](./226136-keep-sheep.json) |
 | Keep Sheep Safe! | 52691 | [52691-keep-sheep-safe.json](./52691-keep-sheep-safe.json) |
 | Keep Spinning | 179441 | [179441-keep-spinning.json](./179441-keep-spinning.json) |
@@ -2863,7 +2861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kill Demons | 150951 | [150951-kill-demons.json](./150951-kill-demons.json) |
 | Kill Fish | 142189 | [142189-kill-fish.json](./142189-kill-fish.json) |
 | Kill H1N1 | 394208 | [394208-kill-h1n1.json](./394208-kill-h1n1.json) |
-| Kill Him | 423796 | [423796-kill-him.json](./423796-kill-him.json) |
 | Kill Him! Online Wars | 102880 | [102880-kill-him-online-wars.json](./102880-kill-him-online-wars.json) |
 | Kill Invaders | 278714 | [278714-kill-invaders.json](./278714-kill-invaders.json) |
 | Kill it with Fire 2 | 252847 | [252847-kill-it-with-fire-2.json](./252847-kill-it-with-fire-2.json) |
@@ -3627,7 +3624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of Volleyball | 129395 | [129395-king-of-volleyball.json](./129395-king-of-volleyball.json) |
 | King of Water | 220915 | [220915-king-of-water.json](./220915-king-of-water.json) |
 | King of Wildlings | 27810 | [27810-king-of-wildlings.json](./27810-king-of-wildlings.json) |
-| King or Fail | 423542 | [423542-king-or-fail.json](./423542-king-or-fail.json) |
 | King Out | 422141 | [422141-king-out.json](./422141-king-out.json) |
 | King Pig | 203669 | [203669-king-pig.json](./203669-king-pig.json) |
 | King Pins | 140452 | [140452-king-pins.json](./140452-king-pins.json) |
@@ -3900,7 +3896,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Incremental | 247843 | [247843-kingdom-incremental.json](./247843-kingdom-incremental.json) |
 | Kingdom Island HD: Online Virtual World | 175531 | [175531-kingdom-island-hd-online-virtual-world.json](./175531-kingdom-island-hd-online-virtual-world.json) |
 | Kingdom Islands | 236396 | [236396-kingdom-islands.json](./236396-kingdom-islands.json) |
-| Kingdom Isles | 423281 | [423281-kingdom-isles.json](./423281-kingdom-isles.json) |
 | Kingdom Ka | 134601 | [134601-kingdom-ka.json](./134601-kingdom-ka.json) |
 | Kingdom Karnage | 134087 | [134087-kingdom-karnage.json](./134087-kingdom-karnage.json) |
 | Kingdom Knights | 217195 | [217195-kingdom-knights.json](./217195-kingdom-knights.json) |
@@ -4039,7 +4034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom: Two Crowns - Royal Edition | 154953 | [154953-kingdom-two-crowns-royal-edition.json](./154953-kingdom-two-crowns-royal-edition.json) |
 | Kingdom's Architect | 313648 | [313648-kingdoms-architect.json](./313648-kingdoms-architect.json) |
 | Kingdom's Deck | 280095 | [280095-kingdoms-deck.json](./280095-kingdoms-deck.json) |
-| Kingdom's Destiny: Warlords | 423322 | [423322-kingdoms-destiny-warlords.json](./423322-kingdoms-destiny-warlords.json) |
 | Kingdom's Dungeon Rage | 306746 | [306746-kingdoms-dungeon-rage.json](./306746-kingdoms-dungeon-rage.json) |
 | Kingdom's Edge | 207610 | [207610-kingdoms-edge.json](./207610-kingdoms-edge.json) |
 | Kingdom's Gambit | 264038 | [264038-kingdoms-gambit.json](./264038-kingdoms-gambit.json) |
@@ -4091,7 +4085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KingdomScape | 329104 | [329104-kingdomscape.json](./329104-kingdomscape.json) |
 | KingFish | 401334 | [401334-kingfish.json](./401334-kingfish.json) |
 | Kingfisher: An Autism Tale | 388913 | [388913-kingfisher-an-autism-tale.json](./388913-kingfisher-an-autism-tale.json) |
-| Kinghold | 423649 | [423649-kinghold.json](./423649-kinghold.json) |
 | KingHunt | 76626 | [76626-kinghunt.json](./76626-kinghunt.json) |
 | Kingler's Day | 70309 | [70309-kinglers-day.json](./70309-kinglers-day.json) |
 | Kingless Dungeon | 350041 | [350041-kingless-dungeon.json](./350041-kingless-dungeon.json) |
@@ -4131,7 +4124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings Love | 244284 | [244284-kings-love.json](./244284-kings-love.json) |
 | Kings Odyssey: Dwarves Tale | 287170 | [287170-kings-odyssey-dwarves-tale.json](./287170-kings-odyssey-dwarves-tale.json) |
 | Kings Odyssey: Rise of The Necromancer | 287172 | [287172-kings-odyssey-rise-of-the-necromancer.json](./287172-kings-odyssey-rise-of-the-necromancer.json) |
-| Kings of Antikva | 424028 | [424028-kings-of-antikva.json](./424028-kings-of-antikva.json) |
 | Kings of Battleground | 231928 | [231928-kings-of-battleground.json](./231928-kings-of-battleground.json) |
 | Kings of Chaos | 402314 | [402314-kings-of-chaos.json](./402314-kings-of-chaos.json) |
 | Kings of Cratia | 346354 | [346354-kings-of-cratia.json](./346354-kings-of-cratia.json) |
@@ -4262,7 +4254,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kintsugi | 135682 | [135682-kintsugi.json](./135682-kintsugi.json) |
 | Kintsugi | 396400 | [396400-kintsugi.json](./396400-kintsugi.json) |
 | Kintsugi | 398303 | [398303-kintsugi.json](./398303-kintsugi.json) |
-| Kintsugi Moon | 423243 | [423243-kintsugi-moon.json](./423243-kintsugi-moon.json) |
 | Kintsugi: A Journey Through the Broken Pieces | 339927 | [339927-kintsugi-a-journey-through-the-broken-pieces.json](./339927-kintsugi-a-journey-through-the-broken-pieces.json) |
 | Kintsukuroi | 57744 | [57744-kintsukuroi.json](./57744-kintsukuroi.json) |
 | Kinu Shoku Ryuu Hana: Weaving The Blue Orient | 314448 | [314448-kinu-shoku-ryuu-hana-weaving-the-blue-orient.json](./314448-kinu-shoku-ryuu-hana-weaving-the-blue-orient.json) |
@@ -4725,7 +4716,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kittentegy | 303613 | [303613-kittentegy.json](./303613-kittentegy.json) |
 | Kittey 64 | 302252 | [302252-kittey-64.json](./302252-kittey-64.json) |
 | Kittie's Mazes | 98888 | [98888-kitties-mazes.json](./98888-kitties-mazes.json) |
-| Kitties on Planets | 424004 | [424004-kitties-on-planets.json](./424004-kitties-on-planets.json) |
 | Kitties Solitaire | 412344 | [412344-kitties-solitaire.json](./412344-kitties-solitaire.json) |
 | Kitto Zenbu Watashi no Sei | 243629 | [243629-kitto-zenbu-watashi-no-sei.json](./243629-kitto-zenbu-watashi-no-sei.json) |
 | Kitto, Sumiwataru Asairo Yori mo, | 141313 | [141313-kitto-sumiwataru-asairo-yori-mo.json](./141313-kitto-sumiwataru-asairo-yori-mo.json) |
@@ -5573,8 +5563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kobal | 274132 | [274132-kobal.json](./274132-kobal.json) |
 | Kobal 2 | 274133 | [274133-kobal-2.json](./274133-kobal-2.json) |
 | Kobayakawa-san is a Souls-like | 413066 | [413066-kobayakawa-san-is-a-souls-like.json](./413066-kobayakawa-san-is-a-souls-like.json) |
-| Kobayakawa-san Is a Soulslike 5 | 423764 | [423764-kobayakawa-san-is-a-soulslike-5.json](./423764-kobayakawa-san-is-a-soulslike-5.json) |
-| Kobayakawa-san Is a Soulslike: Big | 423765 | [423765-kobayakawa-san-is-a-soulslike-big.json](./423765-kobayakawa-san-is-a-soulslike-big.json) |
 | Kobayashi Clash of Conquest | 397932 | [397932-kobayashi-clash-of-conquest.json](./397932-kobayashi-clash-of-conquest.json) |
 | Kobayashi ga Kawai Sugite Tsurai!! Game Demo Kyun Moe Max ga Tomaranai | 202610 | [202610-kobayashi-ga-kawai-sugite-tsurai-game-demo-kyun-moe-max-ga-tomaranai.json](./202610-kobayashi-ga-kawai-sugite-tsurai-game-demo-kyun-moe-max-ga-tomaranai.json) |
 | Kobayashi Hitomi no Hold Up | 41348 | [41348-kobayashi-hitomi-no-hold-up.json](./41348-kobayashi-hitomi-no-hold-up.json) |
@@ -5823,7 +5811,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kokonoe Kokoro | 61223 | [61223-kokonoe-kokoro.json](./61223-kokonoe-kokoro.json) |
 | Kokontouzai Eto Monogatari | 40229 | [40229-kokontouzai-eto-monogatari.json](./40229-kokontouzai-eto-monogatari.json) |
 | Kokopa's Atlas | 152182 | [152182-kokopas-atlas.json](./152182-kokopas-atlas.json) |
-| Kokori | 422913 | [422913-kokori.json](./422913-kokori.json) |
 | Kokoro Appliqué | 407284 | [407284-kokoro-applique.json](./407284-kokoro-applique.json) |
 | Kokoro Clover Infinite Phantasm | 416056 | [416056-kokoro-clover-infinite-phantasm.json](./416056-kokoro-clover-infinite-phantasm.json) |
 | Kokoro Clover Part1 | 140687 | [140687-kokoro-clover-part1.json](./140687-kokoro-clover-part1.json) |
@@ -6113,7 +6100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Konrad the Rocket | 68793 | [68793-konrad-the-rocket.json](./68793-konrad-the-rocket.json) |
 | Konran;Zanki | 353452 | [353452-konran-zanki.json](./353452-konran-zanki.json) |
 | Konsairi | 158337 | [158337-konsairi.json](./158337-konsairi.json) |
-| Konshin Saiban | 423726 | [423726-konshin-saiban.json](./423726-konshin-saiban.json) |
 | Konsui Fighter | 105555 | [105555-konsui-fighter.json](./105555-konsui-fighter.json) |
 | Kontra | 238396 | [238396-kontra.json](./238396-kontra.json) |
 | Kontrakt | 107464 | [107464-kontrakt.json](./107464-kontrakt.json) |
@@ -6515,7 +6501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KrabbitWorld Origins | 67297 | [67297-krabbitworld-origins.json](./67297-krabbitworld-origins.json) |
 | Krabby Kats | 97205 | [97205-krabby-kats.json](./97205-krabby-kats.json) |
 | Krack The Hack | 268341 | [268341-krack-the-hack.json](./268341-krack-the-hack.json) |
-| KraDawn | 423171 | [423171-kradawn.json](./423171-kradawn.json) |
 | Kraden's Crypt | 60725 | [60725-kradens-crypt.json](./60725-kradens-crypt.json) |
 | Kraft & Slash | 176348 | [176348-kraft-and-slash.json](./176348-kraft-and-slash.json) |
 | Krafteers | 174863 | [174863-krafteers.json](./174863-krafteers.json) |
@@ -6587,7 +6572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krazy Kobra | 94620 | [94620-krazy-kobra.json](./94620-krazy-kobra.json) |
 | Krazy Kong | 62336 | [62336-krazy-kong.json](./62336-krazy-kong.json) |
 | Krazy Kreatures | 10503 | [10503-krazy-kreatures.json](./10503-krazy-kreatures.json) |
-| Kreabordis | 422986 | [422986-kreabordis.json](./422986-kreabordis.json) |
 | Kreatives Gehirntraining | 92003 | [92003-kreatives-gehirntraining.json](./92003-kreatives-gehirntraining.json) |
 | Kreatur Bout | 391825 | [391825-kreatur-bout.json](./391825-kreatur-bout.json) |
 | KreatureKind | 152194 | [152194-kreaturekind.json](./152194-kreaturekind.json) |
@@ -6647,7 +6631,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kristal Mağara | 235269 | [235269-kristal-magara.json](./235269-kristal-magara.json) |
 | Kristala | 140793 | [140793-kristala.json](./140793-kristala.json) |
 | Kristallijn | 146976 | [146976-kristallijn.json](./146976-kristallijn.json) |
-| Kristi Sky Islands | 423299 | [423299-kristi-sky-islands.json](./423299-kristi-sky-islands.json) |
 | Kritika Global | 211930 | [211930-kritika-global.json](./211930-kritika-global.json) |
 | Kritika Sea Online | 77689 | [77689-kritika-sea-online.json](./77689-kritika-sea-online.json) |
 | Kritika: Reboot | 56010 | [56010-kritika-reboot.json](./56010-kritika-reboot.json) |
@@ -6705,7 +6688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krunt.io | 125871 | [125871-krunt-io.json](./125871-krunt-io.json) |
 | Krusenstern: A Stellar Sail | 226730 | [226730-krusenstern-a-stellar-sail.json](./226730-krusenstern-a-stellar-sail.json) |
 | Krush Kill 'N Destroy Bundle | 335619 | [335619-krush-kill-n-destroy-bundle.json](./335619-krush-kill-n-destroy-bundle.json) |
-| Krushpit | 423135 | [423135-krushpit.json](./423135-krushpit.json) |
 | Krusty Zombies | 180312 | [180312-krusty-zombies.json](./180312-krusty-zombies.json) |
 | Krusty's Fun House | 307105 | [307105-krustys-fun-house.json](./307105-krustys-fun-house.json) |
 | Krusty's Fun House | 307106 | [307106-krustys-fun-house.json](./307106-krustys-fun-house.json) |
@@ -6740,7 +6722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krzyżacy: The Knights of the Cross - Shining Stars | 289320 | [289320-krzyzacy-the-knights-of-the-cross-shining-stars.json](./289320-krzyzacy-the-knights-of-the-cross-shining-stars.json) |
 | Ks Tank War | 373311 | [373311-ks-tank-war.json](./373311-ks-tank-war.json) |
 | KSame | 64431 | [64431-ksame.json](./64431-ksame.json) |
-| KSEF | 423094 | [423094-ksef.json](./423094-ksef.json) |
 | Kselebox | 169978 | [169978-kselebox.json](./169978-kselebox.json) |
 | KSI Unleashed | 350371 | [350371-ksi-unleashed.json](./350371-ksi-unleashed.json) |
 | Ksiega Dzungli | 318486 | [318486-ksiega-dzungli.json](./318486-ksiega-dzungli.json) |
@@ -6770,7 +6751,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kubes | 252418 | [252418-kubes.json](./252418-kubes.json) |
 | Kubes | 67633 | [67633-kubes.json](./67633-kubes.json) |
 | Kubi Adventures | 187485 | [187485-kubi-adventures.json](./187485-kubi-adventures.json) |
-| Kubi Meguri | 423925 | [423925-kubi-meguri.json](./423925-kubi-meguri.json) |
 | Kubic | 283143 | [283143-kubic.json](./283143-kubic.json) |
 | Kubic | 58107 | [58107-kubic.json](./58107-kubic.json) |
 | Kubics | 284751 | [284751-kubics.json](./284751-kubics.json) |
@@ -7187,7 +7167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kutar's Typing World | 338078 | [338078-kutars-typing-world.json](./338078-kutars-typing-world.json) |
 | Kute Knight | 318683 | [318683-kute-knight.json](./318683-kute-knight.json) |
 | Kutha Stroom Rush | 337511 | [337511-kutha-stroom-rush.json](./337511-kutha-stroom-rush.json) |
-| Kuto: The Lock of Time | 423816 | [423816-kuto-the-lock-of-time.json](./423816-kuto-the-lock-of-time.json) |
 | Kutsushita Nyanko: Kutsushita o Haita Neko to Kurashi Hajime Mashita | 130723 | [130723-kutsushita-nyanko-kutsushita-o-haita-neko-to-kurashi-hajime-mashita.json](./130723-kutsushita-nyanko-kutsushita-o-haita-neko-to-kurashi-hajime-mashita.json) |
 | Kuu | 334533 | [334533-kuu.json](./334533-kuu.json) |
 | Kuubo Senki | 166657 | [166657-kuubo-senki.json](./166657-kuubo-senki.json) |
@@ -7241,7 +7220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyatto Ninden Teyandee | 24480 | [24480-kyatto-ninden-teyandee.json](./24480-kyatto-ninden-teyandee.json) |
 | Kyber Knights | 126927 | [126927-kyber-knights.json](./126927-kyber-knights.json) |
 | Kyber Kraft | 294902 | [294902-kyber-kraft.json](./294902-kyber-kraft.json) |
-| KYC: K Stands for Killing | 422892 | [422892-kyc-k-stands-for-killing.json](./422892-kyc-k-stands-for-killing.json) |
 | Kye | 271700 | [271700-kye.json](./271700-kye.json) |
 | Kye | 98948 | [98948-kye.json](./98948-kye.json) |
 | Kyen: The Skeleton Amulet | 402754 | [402754-kyen-the-skeleton-amulet.json](./402754-kyen-the-skeleton-amulet.json) |
