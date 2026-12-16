@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T19:05:58.202Z",
-  "total_soundtracks": 4121,
+  "generated_at": "2026-12-16T19:15:57.727Z",
+  "total_soundtracks": 4122,
   "games": [
     {
       "igdb_id": 292844,
@@ -21278,6 +21278,20 @@
           "album_name": "Hoppenhelm (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5sV2UUKrK6JEmG22TpMNO3",
           "apple_music_url": "https://music.apple.com/us/album/hoppenhelm-original-soundtrack-ep/1345252887",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 421933,
+      "game_name": "Horiforge",
+      "game_url": "https://ostdb.net/games/horiforge",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27316b84f702f1d54b2451fc5aa",
+      "albums": [
+        {
+          "album_name": "Horiforge (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4LbQGi0JbvjXFRrL7Y8EFT",
+          "apple_music_url": "https://music.apple.com/us/album/horiforge-original-video-game-soundtrack/6840205096",
           "album_link_url": ""
         }
       ]
