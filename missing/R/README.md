@@ -1170,6 +1170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raider | 351801 | [351801-raider.json](./351801-raider.json) |
 | Raider Bots | 167539 | [167539-raider-bots.json](./167539-raider-bots.json) |
 | Raider Kid and the Ruby Chest | 130287 | [130287-raider-kid-and-the-ruby-chest.json](./130287-raider-kid-and-the-ruby-chest.json) |
+| Raider Pheasant | 435298 | [435298-raider-pheasant.json](./435298-raider-pheasant.json) |
 | Raider: Dark Age | 261753 | [261753-raider-dark-age.json](./261753-raider-dark-age.json) |
 | Raider: Episode 1 | 80265 | [80265-raider-episode-1.json](./80265-raider-episode-1.json) |
 | Raider: Episode 2 | 61779 | [61779-raider-episode-2.json](./61779-raider-episode-2.json) |
@@ -7268,6 +7269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revengate | 398012 | [398012-revengate.json](./398012-revengate.json) |
 | Revenge | 238705 | [238705-revenge.json](./238705-revenge.json) |
 | Revenge | 337944 | [337944-revenge.json](./337944-revenge.json) |
+| Revenge & Defend | 435214 | [435214-revenge-and-defend.json](./435214-revenge-and-defend.json) |
 | Revenge Crystal | 278401 | [278401-revenge-crystal.json](./278401-revenge-crystal.json) |
 | Revenge II | 281240 | [281240-revenge-ii.json](./281240-revenge-ii.json) |
 | Revenge Master | 200427 | [200427-revenge-master.json](./200427-revenge-master.json) |
@@ -9512,6 +9514,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road of the Dead | 54609 | [54609-road-of-the-dead.json](./54609-road-of-the-dead.json) |
 | Road of the Dead 2 | 54583 | [54583-road-of-the-dead-2.json](./54583-road-of-the-dead-2.json) |
 | Road Patrol Truck | 104227 | [104227-road-patrol-truck.json](./104227-road-patrol-truck.json) |
+| Road Punks: Himalayan Trials | 435289 | [435289-road-punks-himalayan-trials.json](./435289-road-punks-himalayan-trials.json) |
 | Road Race | 200425 | [200425-road-race.json](./200425-road-race.json) |
 | Road Race | 67442 | [67442-road-race.json](./67442-road-race.json) |
 | Road Racer | 297243 | [297243-road-racer.json](./297243-road-racer.json) |
@@ -9875,6 +9878,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robo Dolphin Escape | 385419 | [385419-robo-dolphin-escape.json](./385419-robo-dolphin-escape.json) |
 | Robo Dome | 320243 | [320243-robo-dome.json](./320243-robo-dome.json) |
 | Robo Encryption | 87943 | [87943-robo-encryption.json](./87943-robo-encryption.json) |
+| Robo Fight | 435280 | [435280-robo-fight.json](./435280-robo-fight.json) |
 | Robo Frenzy | 242328 | [242328-robo-frenzy.json](./242328-robo-frenzy.json) |
 | Robo Gauntlet | 156720 | [156720-robo-gauntlet.json](./156720-robo-gauntlet.json) |
 | Robo Go | 165715 | [165715-robo-go.json](./165715-robo-go.json) |
