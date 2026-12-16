@@ -100,6 +100,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Am Jesus Christ | 127152 | [127152-i-am-jesus-christ.json](./127152-i-am-jesus-christ.json) |
 | I am Jesus Christ: Christ's Revenge | 240732 | [240732-i-am-jesus-christ-christs-revenge.json](./240732-i-am-jesus-christ-christs-revenge.json) |
 | I Am Kilt | 291247 | [291247-i-am-kilt.json](./291247-i-am-kilt.json) |
+| I Am Konrad Voss | 435276 | [435276-i-am-konrad-voss.json](./435276-i-am-konrad-voss.json) |
 | I Am Legion: Stand Survivors | 319664 | [319664-i-am-legion-stand-survivors.json](./319664-i-am-legion-stand-survivors.json) |
 | I Am Level | 267956 | [267956-i-am-level.json](./267956-i-am-level.json) |
 | I Am Lewis | 235964 | [235964-i-am-lewis.json](./235964-i-am-lewis.json) |
@@ -1621,6 +1622,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Craft | 333081 | [333081-idle-craft.json](./333081-idle-craft.json) |
 | Idle Critter Adventure | 348130 | [348130-idle-critter-adventure.json](./348130-idle-critter-adventure.json) |
 | Idle Crown | 409201 | [409201-idle-crown.json](./409201-idle-crown.json) |
+| Idle Crush Factory | 435208 | [435208-idle-crush-factory.json](./435208-idle-crush-factory.json) |
 | Idle Crypto Capitalist | 262924 | [262924-idle-crypto-capitalist.json](./262924-idle-crypto-capitalist.json) |
 | Idle Cultivation | 369241 | [369241-idle-cultivation.json](./369241-idle-cultivation.json) |
 | Idle Cutter | 247213 | [247213-idle-cutter.json](./247213-idle-cutter.json) |
@@ -3934,6 +3936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Industrial Domination 1810 | 62856 | [62856-industrial-domination-1810.json](./62856-industrial-domination-1810.json) |
 | Industrial Fear | 310648 | [310648-industrial-fear.json](./310648-industrial-fear.json) |
 | Industrial Firefighters | 171763 | [171763-industrial-firefighters.json](./171763-industrial-firefighters.json) |
+| Industrial Garbage | 435281 | [435281-industrial-garbage.json](./435281-industrial-garbage.json) |
 | Industrial Infection! | 107810 | [107810-industrial-infection.json](./107810-industrial-infection.json) |
 | Industrial Legion | 398570 | [398570-industrial-legion.json](./398570-industrial-legion.json) |
 | Industrial Spy: Operation Espionage | 45851 | [45851-industrial-spy-operation-espionage.json](./45851-industrial-spy-operation-espionage.json) |
