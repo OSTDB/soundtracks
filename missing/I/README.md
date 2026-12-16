@@ -6589,6 +6589,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Convoy | 330859 | [330859-iron-convoy.json](./330859-iron-convoy.json) |
 | Iron Corbo: Kung Fu Janitor | 145138 | [145138-iron-corbo-kung-fu-janitor.json](./145138-iron-corbo-kung-fu-janitor.json) |
 | Iron Core: Mech Survivor | 349008 | [349008-iron-core-mech-survivor.json](./349008-iron-core-mech-survivor.json) |
+| Iron County: Lantern Reach | 435770 | [435770-iron-county-lantern-reach.json](./435770-iron-county-lantern-reach.json) |
 | Iron Cross | 80581 | [80581-iron-cross.json](./80581-iron-cross.json) |
 | Iron Crown | 318183 | [318183-iron-crown.json](./318183-iron-crown.json) |
 | Iron Crypticle | 47981 | [47981-iron-crypticle.json](./47981-iron-crypticle.json) |
