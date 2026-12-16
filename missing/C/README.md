@@ -2876,6 +2876,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Sim: Chinese Restaurant | 391182 | [391182-card-sim-chinese-restaurant.json](./391182-card-sim-chinese-restaurant.json) |
 | Card Slay | 415345 | [415345-card-slay.json](./415345-card-slay.json) |
 | Card Smash: Tribes at War | 114706 | [114706-card-smash-tribes-at-war.json](./114706-card-smash-tribes-at-war.json) |
+| Card Soccer | 435796 | [435796-card-soccer.json](./435796-card-soccer.json) |
 | Card Storm Idle | 186968 | [186968-card-storm-idle.json](./186968-card-storm-idle.json) |
 | Card story | 120851 | [120851-card-story.json](./120851-card-story.json) |
 | Card Streamer Simulator | 343218 | [343218-card-streamer-simulator.json](./343218-card-streamer-simulator.json) |
@@ -9226,6 +9227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chousoku Spinner | 66073 | [66073-chousoku-spinner.json](./66073-chousoku-spinner.json) |
 | Chowder: Bookin' Cook | 318111 | [318111-chowder-bookin-cook.json](./318111-chowder-bookin-cook.json) |
 | Chowder: Give Trees a Chance | 407316 | [407316-chowder-give-trees-a-chance.json](./407316-chowder-give-trees-a-chance.json) |
+| Chowder: GrubbleGum | 435789 | [435789-chowder-grubblegum.json](./435789-chowder-grubblegum.json) |
 | Chowder: Rump-A-Thump | 194844 | [194844-chowder-rump-a-thump.json](./194844-chowder-rump-a-thump.json) |
 | Chowderchu | 33815 | [33815-chowderchu.json](./33815-chowderchu.json) |
 | Chowdertwo | 29644 | [29644-chowdertwo.json](./29644-chowdertwo.json) |
@@ -13464,6 +13466,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Collapse | 150882 | [150882-collapse.json](./150882-collapse.json) |
 | Collapse | 26507 | [26507-collapse.json](./26507-collapse.json) |
 | Collapse | 310937 | [310937-collapse.json](./310937-collapse.json) |
+| Collapse Company | 435820 | [435820-collapse-company.json](./435820-collapse-company.json) |
 | Collapse Machine | 310765 | [310765-collapse-machine.json](./310765-collapse-machine.json) |
 | Collapse of Magic | 173063 | [173063-collapse-of-magic.json](./173063-collapse-of-magic.json) |
 | Collapse of the Midnight Sun | 351635 | [351635-collapse-of-the-midnight-sun.json](./351635-collapse-of-the-midnight-sun.json) |
@@ -18017,6 +18020,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cow & Chicken: Christmas in July | 241141 | [241141-cow-and-chicken-christmas-in-july.json](./241141-cow-and-chicken-christmas-in-july.json) |
 | Cow & Chicken: Super Cow Adventure | 391945 | [391945-cow-and-chicken-super-cow-adventure.json](./391945-cow-and-chicken-super-cow-adventure.json) |
 | Cow Abduction Frenzy | 405958 | [405958-cow-abduction-frenzy.json](./405958-cow-abduction-frenzy.json) |
+| Cow and Chicken: Rubber Boat Battle | 435785 | [435785-cow-and-chicken-rubber-boat-battle.json](./435785-cow-and-chicken-rubber-boat-battle.json) |
 | Cow Catcher | 124594 | [124594-cow-catcher.json](./124594-cow-catcher.json) |
 | Cow Catcher Simulator | 82323 | [82323-cow-catcher-simulator.json](./82323-cow-catcher-simulator.json) |
 | Cow Chess | 331281 | [331281-cow-chess.json](./331281-cow-chess.json) |
@@ -19682,6 +19686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Creepy Vision | 114823 | [114823-creepy-vision.json](./114823-creepy-vision.json) |
 | Creepy Waves FM: Bugs Fixer | 322724 | [322724-creepy-waves-fm-bugs-fixer.json](./322724-creepy-waves-fm-bugs-fixer.json) |
 | CreepyDates | 408876 | [408876-creepydates.json](./408876-creepydates.json) |
+| Creepypasta Collab 2023 | 435823 | [435823-creepypasta-collab-2023.json](./435823-creepypasta-collab-2023.json) |
 | Creepypasta Land | 130346 | [130346-creepypasta-land.json](./130346-creepypasta-land.json) |
 | Creepypasta Land 2: SCP Force | 130349 | [130349-creepypasta-land-2-scp-force.json](./130349-creepypasta-land-2-scp-force.json) |
 | Creepypasta Land MV Edition | 307888 | [307888-creepypasta-land-mv-edition.json](./307888-creepypasta-land-mv-edition.json) |
