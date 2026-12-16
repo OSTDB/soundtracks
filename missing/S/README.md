@@ -3394,6 +3394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Schism | 266227 | [266227-schism.json](./266227-schism.json) |
 | Schism | 383895 | [383895-schism.json](./383895-schism.json) |
 | Schismo's Sideshow | 313985 | [313985-schismos-sideshow.json](./313985-schismos-sideshow.json) |
+| Schizle | 435634 | [435634-schizle.json](./435634-schizle.json) |
 | Schizm: Mysterious Journey | 73940 | [73940-schizm-mysterious-journey.json](./73940-schizm-mysterious-journey.json) |
 | Schizo Dark | 368481 | [368481-schizo-dark.json](./368481-schizo-dark.json) |
 | Schizo Simulator | 133761 | [133761-schizo-simulator.json](./133761-schizo-simulator.json) |
@@ -3801,6 +3802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Score! Hero | 15851 | [15851-score-hero.json](./15851-score-hero.json) |
 | Score! Hero 2 | 170254 | [170254-score-hero-2.json](./170254-score-hero-2.json) |
 | Score! Match | 91215 | [91215-score-match.json](./91215-score-match.json) |
+| Scorillion | 435659 | [435659-scorillion.json](./435659-scorillion.json) |
 | Scorn | 19817 | [19817-scorn.json](./19817-scorn.json) |
 | Scorn | 262084 | [262084-scorn.json](./262084-scorn.json) |
 | Scorn: Deluxe Edition | 205002 | [205002-scorn-deluxe-edition.json](./205002-scorn-deluxe-edition.json) |
@@ -6952,6 +6954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Bullets Horror | 293483 | [293483-seven-bullets-horror.json](./293483-seven-bullets-horror.json) |
 | Seven Bullets Zombie Apocalypse | 117062 | [117062-seven-bullets-zombie-apocalypse.json](./117062-seven-bullets-zombie-apocalypse.json) |
 | Seven Cities | 188589 | [188589-seven-cities.json](./188589-seven-cities.json) |
+| Seven Colors Summoner | 435642 | [435642-seven-colors-summoner.json](./435642-seven-colors-summoner.json) |
 | Seven Days | 219619 | [219619-seven-days.json](./219619-seven-days.json) |
 | Seven Days | 25709 | [25709-seven-days.json](./25709-seven-days.json) |
 | Seven Days in Purgatory | 182566 | [182566-seven-days-in-purgatory.json](./182566-seven-days-in-purgatory.json) |
@@ -16790,6 +16793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SMOD | 307535 | [307535-smod.json](./307535-smod.json) |
 | SMOD Troopers | 312617 | [312617-smod-troopers.json](./312617-smod-troopers.json) |
 | SMOD: Outbreak | 312616 | [312616-smod-outbreak.json](./312616-smod-outbreak.json) |
+| Smog | 435631 | [435631-smog.json](./435631-smog.json) |
 | Smog City | 313958 | [313958-smog-city.json](./313958-smog-city.json) |
 | Smogland | 44095 | [44095-smogland.json](./44095-smogland.json) |
 | Smogpunk | 108677 | [108677-smogpunk.json](./108677-smogpunk.json) |
@@ -32398,6 +32402,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StreetPass Mii Plaza | 80022 | [80022-streetpass-mii-plaza.json](./80022-streetpass-mii-plaza.json) |
 | StreetPass Mii Plaza Premium | 230586 | [230586-streetpass-mii-plaza-premium.json](./230586-streetpass-mii-plaza-premium.json) |
 | Streets Ablaze | 97175 | [97175-streets-ablaze.json](./97175-streets-ablaze.json) |
+| Streets Ahead: City Builder | 435678 | [435678-streets-ahead-city-builder.json](./435678-streets-ahead-city-builder.json) |
 | Streets At Midnight | 179857 | [179857-streets-at-midnight.json](./179857-streets-at-midnight.json) |
 | Streets of Chaos | 212019 | [212019-streets-of-chaos.json](./212019-streets-of-chaos.json) |
 | Streets of Chaos | 35822 | [35822-streets-of-chaos.json](./35822-streets-of-chaos.json) |
