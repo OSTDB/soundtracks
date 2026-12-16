@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T00:30:55.045Z",
-  "total_soundtracks": 4105,
+  "generated_at": "2026-12-16T00:36:05.518Z",
+  "total_soundtracks": 4108,
   "games": [
     {
       "igdb_id": 292844,
@@ -14409,6 +14409,20 @@
       ]
     },
     {
+      "igdb_id": 424741,
+      "game_name": "Escape: The Cabin",
+      "game_url": "https://ostdb.net/games/escape-the-cabin",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dbf1137cfcc4caeed75a58fb",
+      "albums": [
+        {
+          "album_name": "Escape: The Cabin (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2a9bpIIub7vdFleHNlqgkg",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 52067,
       "game_name": "Eselmir and the Five Magical Gifts",
       "game_url": "https://ostdb.net/games/eselmir-and-the-five-magical-gifts",
@@ -16965,6 +16979,20 @@
       ]
     },
     {
+      "igdb_id": 424747,
+      "game_name": "Fractured",
+      "game_url": "https://ostdb.net/games/fractured",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273874334dc12b6ee77a1e8892f",
+      "albums": [
+        {
+          "album_name": "Fractured (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7xfwc6AkrdE6FZHHqtLzNt",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 4872,
       "game_name": "Fragile Dreams: Farewell Ruins of the Moon",
       "game_url": "https://ostdb.net/games/fragile-dreams-farewell-ruins-of-the-moon",
@@ -18531,6 +18559,20 @@
         {
           "album_name": "Golden Lap (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3xZHl5Zh81zVXbfCocfl78",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 424745,
+      "game_name": "Golden Trivia Show",
+      "game_url": "https://ostdb.net/games/golden-trivia-show",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e586629ab63d6cd3f4ed8a2f",
+      "albums": [
+        {
+          "album_name": "Golden Trivia Show (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6XFZXTlw3hZhrFia8TShW1",
           "apple_music_url": "",
           "album_link_url": ""
         }
