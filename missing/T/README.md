@@ -14777,6 +14777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Light of Summer | 137154 | [137154-the-light-of-summer.json](./137154-the-light-of-summer.json) |
 | The Light of the Darkness: Origins | 274568 | [274568-the-light-of-the-darkness-origins.json](./274568-the-light-of-the-darkness-origins.json) |
 | The Light of the Darkness: Renascence | 24706 | [24706-the-light-of-the-darkness-renascence.json](./24706-the-light-of-the-darkness-renascence.json) |
+| The Light of Vertical | 435117 | [435117-the-light-of-vertical.json](./435117-the-light-of-vertical.json) |
 | The Light Prince | 362791 | [362791-the-light-prince.json](./362791-the-light-prince.json) |
 | The Light Remake | 123791 | [123791-the-light-remake.json](./123791-the-light-remake.json) |
 | The Light That Binds Us | 410035 | [410035-the-light-that-binds-us.json](./410035-the-light-that-binds-us.json) |
@@ -16701,6 +16702,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Others Will Join Shortly | 405871 | [405871-the-others-will-join-shortly.json](./405871-the-others-will-join-shortly.json) |
 | The Otherside: Realm of Eons | 16163 | [16163-the-otherside-realm-of-eons.json](./16163-the-otherside-realm-of-eons.json) |
 | The Otherwilde | 202655 | [202655-the-otherwilde.json](./202655-the-otherwilde.json) |
+| The Otherworld Laboratory | 435087 | [435087-the-otherworld-laboratory.json](./435087-the-otherworld-laboratory.json) |
 | The Otter Ways | 288778 | [288778-the-otter-ways.json](./288778-the-otter-ways.json) |
 | The Otterman Empire | 126964 | [126964-the-otterman-empire.json](./126964-the-otterman-empire.json) |
 | The Ottifants | 46355 | [46355-the-ottifants.json](./46355-the-ottifants.json) |
@@ -31884,6 +31886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trails in the Sky 1st Chapter: Fine Red Diner Costume Set Vol. 1 | 400631 | [400631-trails-in-the-sky-1st-chapter-fine-red-diner-costume-set-vol-1.json](./400631-trails-in-the-sky-1st-chapter-fine-red-diner-costume-set-vol-1.json) |
 | Trails in the Sky 1st Chapter: Fine Red Diner Costume Set Vol. 3 | 370834 | [370834-trails-in-the-sky-1st-chapter-fine-red-diner-costume-set-vol-3.json](./370834-trails-in-the-sky-1st-chapter-fine-red-diner-costume-set-vol-3.json) |
 | Trails in the Sky 1st Chapter: Glasses Set A | 400923 | [400923-trails-in-the-sky-1st-chapter-glasses-set-a.json](./400923-trails-in-the-sky-1st-chapter-glasses-set-a.json) |
+| Trails in the Sky 1st Chapter: Jenis Royal Academy Uniform Set | 435114 | [435114-trails-in-the-sky-1st-chapter-jenis-royal-academy-uniform-set.json](./435114-trails-in-the-sky-1st-chapter-jenis-royal-academy-uniform-set.json) |
 | Trails in the Sky 1st Chapter: Launch Celebration Pack | 370835 | [370835-trails-in-the-sky-1st-chapter-launch-celebration-pack.json](./370835-trails-in-the-sky-1st-chapter-launch-celebration-pack.json) |
 | Trails in the Sky 1st Chapter: Original Diner Costume Set Vol. 1 | 400640 | [400640-trails-in-the-sky-1st-chapter-original-diner-costume-set-vol-1.json](./400640-trails-in-the-sky-1st-chapter-original-diner-costume-set-vol-1.json) |
 | Trails in the Sky 1st Chapter: Original Diner Costume Set Vol. 3 | 370836 | [370836-trails-in-the-sky-1st-chapter-original-diner-costume-set-vol-3.json](./370836-trails-in-the-sky-1st-chapter-original-diner-costume-set-vol-3.json) |
