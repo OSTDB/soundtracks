@@ -1024,7 +1024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NationStates | 58127 | [58127-nationstates.json](./58127-nationstates.json) |
 | NationWar: Annals | 173940 | [173940-nationwar-annals.json](./173940-nationwar-annals.json) |
 | Nationwide Academic Check Junior High Level | 399663 | [399663-nationwide-academic-check-junior-high-level.json](./399663-nationwide-academic-check-junior-high-level.json) |
-| NationZero | 422650 | [422650-nationzero.json](./422650-nationzero.json) |
 | Native | 270274 | [270274-native.json](./270274-native.json) |
 | Native Hunter | 235915 | [235915-native-hunter.json](./235915-native-hunter.json) |
 | Native Isekai Defense | 316510 | [316510-native-isekai-defense.json](./316510-native-isekai-defense.json) |
@@ -4043,7 +4042,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Next Spades | 88674 | [88674-next-spades.json](./88674-next-spades.json) |
 | Next Star System | 194288 | [194288-next-star-system.json](./194288-next-star-system.json) |
 | Next Station | 405763 | [405763-next-station.json](./405763-next-station.json) |
-| Next Station is... | 422188 | [422188-next-station-is.json](./422188-next-station-is.json) |
 | Next Station: Jianghu | 188403 | [188403-next-station-jianghu.json](./188403-next-station-jianghu.json) |
 | Next Station: Zombies | 255278 | [255278-next-station-zombies.json](./255278-next-station-zombies.json) |
 | Next Step | 178655 | [178655-next-step.json](./178655-next-step.json) |
@@ -4734,7 +4732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Drive | 332205 | [332205-night-drive.json](./332205-night-drive.json) |
 | Night Drive | 434352 | [434352-night-drive.json](./434352-night-drive.json) |
 | Night Drive VR | 88024 | [88024-night-drive-vr.json](./88024-night-drive-vr.json) |
-| Night Drive: Anomaly | 422590 | [422590-night-drive-anomaly.json](./422590-night-drive-anomaly.json) |
 | Night Driver | 18649 | [18649-night-driver.json](./18649-night-driver.json) |
 | Night Driver | 260733 | [260733-night-driver.json](./260733-night-driver.json) |
 | Night Driver | 311116 | [311116-night-driver.json](./311116-night-driver.json) |
@@ -5146,7 +5143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Frames | 152450 | [152450-nightmare-frames.json](./152450-nightmare-frames.json) |
 | Nightmare Frontier | 342784 | [342784-nightmare-frontier.json](./342784-nightmare-frontier.json) |
 | Nightmare Fuel | 307216 | [307216-nightmare-fuel.json](./307216-nightmare-fuel.json) |
-| Nightmare Funkin' | 422545 | [422545-nightmare-funkin.json](./422545-nightmare-funkin.json) |
 | Nightmare Gallery | 282441 | [282441-nightmare-gallery.json](./282441-nightmare-gallery.json) |
 | Nightmare Game | 120416 | [120416-nightmare-game.json](./120416-nightmare-game.json) |
 | Nightmare Grotto | 34661 | [34661-nightmare-grotto.json](./34661-nightmare-grotto.json) |
@@ -5215,7 +5211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Rally | 36540 | [36540-nightmare-rally.json](./36540-nightmare-rally.json) |
 | Nightmare Reaper | 117281 | [117281-nightmare-reaper.json](./117281-nightmare-reaper.json) |
 | Nightmare Reaper: Multiplayer Update | 369777 | [369777-nightmare-reaper-multiplayer-update.json](./369777-nightmare-reaper-multiplayer-update.json) |
-| Nightmare Retro | 422472 | [422472-nightmare-retro.json](./422472-nightmare-retro.json) |
 | Nightmare Rooms VR | 207753 | [207753-nightmare-rooms-vr.json](./207753-nightmare-rooms-vr.json) |
 | Nightmare Rotation | 409170 | [409170-nightmare-rotation.json](./409170-nightmare-rotation.json) |
 | Nightmare Roulette Pack | 418347 | [418347-nightmare-roulette-pack.json](./418347-nightmare-roulette-pack.json) |
@@ -5345,7 +5340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightshift Legacy: The Jaguar's Eye | 16077 | [16077-nightshift-legacy-the-jaguars-eye.json](./16077-nightshift-legacy-the-jaguars-eye.json) |
 | Nightshift Nightmares | 320060 | [320060-nightshift-nightmares.json](./320060-nightshift-nightmares.json) |
 | Nightshift Survival | 258314 | [258314-nightshift-survival.json](./258314-nightshift-survival.json) |
-| Nightshift; Nowhere | 422870 | [422870-nightshift-nowhere.json](./422870-nightshift-nowhere.json) |
 | NightSky | 15128 | [15128-nightsky.json](./15128-nightsky.json) |
 | Nightsky Blue Magical Girl | 308912 | [308912-nightsky-blue-magical-girl.json](./308912-nightsky-blue-magical-girl.json) |
 | Nightslink | 165643 | [165643-nightslink.json](./165643-nightslink.json) |
@@ -6713,7 +6707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Strings Attached | 289795 | [289795-no-strings-attached.json](./289795-no-strings-attached.json) |
 | No Such Place | 345447 | [345447-no-such-place.json](./345447-no-such-place.json) |
 | No Sun To Worship | 236015 | [236015-no-sun-to-worship.json](./236015-no-sun-to-worship.json) |
-| No Sunrise | 422851 | [422851-no-sunrise.json](./422851-no-sunrise.json) |
 | No Surrender Heroes | 287769 | [287769-no-surrender-heroes.json](./287769-no-surrender-heroes.json) |
 | No Surrender: Battle of the Bulge | 73480 | [73480-no-surrender-battle-of-the-bulge.json](./73480-no-surrender-battle-of-the-bulge.json) |
 | No Sushi, No Life | 156001 | [156001-no-sushi-no-life.json](./156001-no-sushi-no-life.json) |
@@ -7570,7 +7563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Normenhill: Chapter 1 - "Your New Look" | 340806 | [340806-normenhill-chapter-1-your-new-look.json](./340806-normenhill-chapter-1-your-new-look.json) |
 | Normis Simulator | 383875 | [383875-normis-simulator.json](./383875-normis-simulator.json) |
 | Normy's Beach Babe-O-Rama | 45768 | [45768-normys-beach-babe-o-rama.json](./45768-normys-beach-babe-o-rama.json) |
-| Norn Saber: The Guardian's Oath | 422370 | [422370-norn-saber-the-guardians-oath.json](./422370-norn-saber-the-guardians-oath.json) |
 | Norn9 Lofn for Nintendo Switch | 136896 | [136896-norn9-lofn-for-nintendo-switch.json](./136896-norn9-lofn-for-nintendo-switch.json) |
 | Norn9: Act Tune | 12641 | [12641-norn9-act-tune.json](./12641-norn9-act-tune.json) |
 | Norn9: Last Era | 61942 | [61942-norn9-last-era.json](./61942-norn9-last-era.json) |
@@ -7969,7 +7961,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nothing in Sight | 418873 | [418873-nothing-in-sight.json](./418873-nothing-in-sight.json) |
 | Nothing is Known: The Innocents | 364575 | [364575-nothing-is-known-the-innocents.json](./364575-nothing-is-known-the-innocents.json) |
 | Nothing Left: Give Up | 268278 | [268278-nothing-left-give-up.json](./268278-nothing-left-give-up.json) |
-| Nothing Lost | 422233 | [422233-nothing-lost.json](./422233-nothing-lost.json) |
 | Nothing Somewhere | 257591 | [257591-nothing-somewhere.json](./257591-nothing-somewhere.json) |
 | Nothing Special | 182424 | [182424-nothing-special.json](./182424-nothing-special.json) |
 | Nothing Strange Here | 352856 | [352856-nothing-strange-here.json](./352856-nothing-strange-here.json) |
