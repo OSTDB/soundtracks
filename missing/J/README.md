@@ -4169,6 +4169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junk | 301731 | [301731-junk.json](./301731-junk.json) |
 | Junk Architect | 149189 | [149189-junk-architect.json](./149189-junk-architect.json) |
 | Junk Ark | 420328 | [420328-junk-ark.json](./420328-junk-ark.json) |
+| Junk Connect | 435102 | [435102-junk-connect.json](./435102-junk-connect.json) |
 | Junk Force | 408455 | [408455-junk-force.json](./408455-junk-force.json) |
 | Junk Jack | 26307 | [26307-junk-jack.json](./26307-junk-jack.json) |
 | Junk Jack Retro | 89003 | [89003-junk-jack-retro.json](./89003-junk-jack-retro.json) |
