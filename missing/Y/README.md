@@ -212,7 +212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamamura Misa Suspense: Kyoto Ryuu no Tera Satsujin Jiken | 65474 | [65474-yamamura-misa-suspense-kyoto-ryuu-no-tera-satsujin-jiken.json](./65474-yamamura-misa-suspense-kyoto-ryuu-no-tera-satsujin-jiken.json) |
 | Yamamura Misa Suspense: Kyoto Zaiteku Satsujin Jiken | 48869 | [48869-yamamura-misa-suspense-kyoto-zaiteku-satsujin-jiken.json](./48869-yamamura-misa-suspense-kyoto-zaiteku-satsujin-jiken.json) |
 | Yamao-den | 201205 | [201205-yamao-den.json](./201205-yamao-den.json) |
-| Yamaraja | 422643 | [422643-yamaraja.json](./422643-yamaraja.json) |
 | Yamasa Digi Guide: Faust | 361388 | [361388-yamasa-digi-guide-faust.json](./361388-yamasa-digi-guide-faust.json) |
 | Yamasa Digi Guide: Hyper Rush | 357102 | [357102-yamasa-digi-guide-hyper-rush.json](./357102-yamasa-digi-guide-hyper-rush.json) |
 | Yamasa Digi Guide: M-771 | 357103 | [357103-yamasa-digi-guide-m-771.json](./357103-yamasa-digi-guide-m-771.json) |
@@ -386,7 +385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yaroze Rally | 296014 | [296014-yaroze-rally.json](./296014-yaroze-rally.json) |
 | Yarozians | 296015 | [296015-yarozians.json](./296015-yarozians.json) |
 | Yarrow Valley | 225250 | [225250-yarrow-valley.json](./225250-yarrow-valley.json) |
-| Yarrr Royale | 422177 | [422177-yarrr-royale.json](./422177-yarrr-royale.json) |
 | Yars Rising | 298314 | [298314-yars-rising.json](./298314-yars-rising.json) |
 | Yars: Recharged | 211321 | [211321-yars-recharged.json](./211321-yars-recharged.json) |
 | Yars' Return | 130702 | [130702-yars-return.json](./130702-yars-return.json) |
@@ -1097,7 +1095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoshi Tanks Kawaii | 368748 | [368748-yoshi-tanks-kawaii.json](./368748-yoshi-tanks-kawaii.json) |
 | Yoshi Touch & Go | 18329 | [18329-yoshi-touch-and-go.json](./18329-yoshi-touch-and-go.json) |
 | Yoshi Touch & Go | 231475 | [231475-yoshi-touch-and-go.json](./231475-yoshi-touch-and-go.json) |
-| Yoshi vs. Plants | 422762 | [422762-yoshi-vs-plants.json](./422762-yoshi-vs-plants.json) |
 | Yoshi vs. Windows | 141624 | [141624-yoshi-vs-windows.json](./141624-yoshi-vs-windows.json) |
 | Yoshi vs. Windows Platinum | 142404 | [142404-yoshi-vs-windows-platinum.json](./142404-yoshi-vs-windows-platinum.json) |
 | Yoshi, the Web Pet | 241081 | [241081-yoshi-the-web-pet.json](./241081-yoshi-the-web-pet.json) |
@@ -1149,7 +1146,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yosuga no Sora | 329518 | [329518-yosuga-no-sora.json](./329518-yosuga-no-sora.json) |
 | Yosutebito | 413746 | [413746-yosutebito.json](./413746-yosutebito.json) |
 | Yots | 408062 | [408062-yots.json](./408062-yots.json) |
-| Yotsudomoe | 422533 | [422533-yotsudomoe.json](./422533-yotsudomoe.json) |
 | Yotsume God | 202709 | [202709-yotsume-god.json](./202709-yotsume-god.json) |
 | Yotsume God: Reunion | 193025 | [193025-yotsume-god-reunion.json](./193025-yotsume-god-reunion.json) |
 | Yotsunoha | 401170 | [401170-yotsunoha.json](./401170-yotsunoha.json) |
@@ -2083,7 +2079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yukinko Burning | 167122 | [167122-yukinko-burning.json](./167122-yukinko-burning.json) |
 | Yukiusa | 277270 | [277270-yukiusa.json](./277270-yukiusa.json) |
 | YukiyaMarisa | 405246 | [405246-yukiyamarisa.json](./405246-yukiyamarisa.json) |
-| Yukizuki no Seisou | 422661 | [422661-yukizuki-no-seisou.json](./422661-yukizuki-no-seisou.json) |
 | Yukkuri Diary | 373010 | [373010-yukkuri-diary.json](./373010-yukkuri-diary.json) |
 | Yukkuri Iru | 221304 | [221304-yukkuri-iru.json](./221304-yukkuri-iru.json) |
 | Yukkuri Labo: Touhou Yukkuri no Ragdoll Simulator Game | 220302 | [220302-yukkuri-labo-touhou-yukkuri-no-ragdoll-simulator-game.json](./220302-yukkuri-labo-touhou-yukkuri-no-ragdoll-simulator-game.json) |
@@ -2187,7 +2182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume Nikki: Mod(ified) Project | 229682 | [229682-yume-nikki-mod-ified-project.json](./229682-yume-nikki-mod-ified-project.json) |
 | Yume Nikki: Solitude | 202349 | [202349-yume-nikki-solitude.json](./202349-yume-nikki-solitude.json) |
 | Yume Nisshi | 145033 | [145033-yume-nisshi.json](./145033-yume-nisshi.json) |
-| Yume no Kanata: Fate Prologue | 422447 | [422447-yume-no-kanata-fate-prologue.json](./422447-yume-no-kanata-fate-prologue.json) |
 | Yume no Kirby | 223861 | [223861-yume-no-kirby.json](./223861-yume-no-kirby.json) |
 | Yume no Mata Yume | 166438 | [166438-yume-no-mata-yume.json](./166438-yume-no-mata-yume.json) |
 | Yume no Office | 255546 | [255546-yume-no-office.json](./255546-yume-no-office.json) |
