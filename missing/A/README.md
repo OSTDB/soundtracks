@@ -6217,6 +6217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aidyn Chronicles: The First Mage | 2850 | [2850-aidyn-chronicles-the-first-mage.json](./2850-aidyn-chronicles-the-first-mage.json) |
 | Aierlon | 203866 | [203866-aierlon.json](./203866-aierlon.json) |
 | AIeyes | 177275 | [177275-aieyes.json](./177275-aieyes.json) |
+| Aigenrobo | 435682 | [435682-aigenrobo.json](./435682-aigenrobo.json) |
 | AIgent | 372704 | [372704-aigent.json](./372704-aigent.json) |
 | Aigiina no Yogen: From the Legend of Balubalouk | 73806 | [73806-aigiina-no-yogen-from-the-legend-of-balubalouk.json](./73806-aigiina-no-yogen-from-the-legend-of-balubalouk.json) |
 | Aigor Escape from Bishop | 127825 | [127825-aigor-escape-from-bishop.json](./127825-aigor-escape-from-bishop.json) |
@@ -11316,6 +11317,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angle Worms / Crolon Diversion | 76864 | [76864-angle-worms-crolon-diversion.json](./76864-angle-worms-crolon-diversion.json) |
 | Angle. | 261162 | [261162-angle.json](./261162-angle.json) |
 | Angleball | 41697 | [41697-angleball.json](./41697-angleball.json) |
+| Angledle.org | 435654 | [435654-angledle-org.json](./435654-angledle-org.json) |
 | Angler Dangler | 386681 | [386681-angler-dangler.json](./386681-angler-dangler.json) |
 | Angler Dangler | 83303 | [83303-angler-dangler.json](./83303-angler-dangler.json) |
 | Angler King | 249778 | [249778-angler-king.json](./249778-angler-king.json) |
