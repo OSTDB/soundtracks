@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T21:35:54.449Z",
-  "total_soundtracks": 4124,
+  "generated_at": "2026-12-16T22:15:55.519Z",
+  "total_soundtracks": 4125,
   "games": [
     {
       "igdb_id": 292844,
@@ -9627,7 +9627,7 @@
         {
           "album_name": "Crusader Kings III: By God Alone (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2HDyfKhoB6wMG9712a2gXr",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-by-god-alone-original-game-soundtrack-ep/6822754940",
           "album_link_url": ""
         }
       ]
@@ -15032,6 +15032,20 @@
           "album_name": "Face Noir (original soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6UzEAYJeAKi9Ej0dyfAeaf",
           "apple_music_url": "https://music.apple.com/us/album/face-noir-original-soundtrack/1809206976",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 421349,
+      "game_name": "Factorized",
+      "game_url": "https://ostdb.net/games/factorized",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732723f211d5cf34e99faff161",
+      "albums": [
+        {
+          "album_name": "Factorized (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0yUsBvWWTM7Xa8rscQ96cv",
+          "apple_music_url": "https://music.apple.com/us/album/factorized-original-game-soundtrack/6811194800",
           "album_link_url": ""
         }
       ]
