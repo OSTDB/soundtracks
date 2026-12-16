@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T06:05:54.843Z",
-  "total_soundtracks": 4111,
+  "generated_at": "2026-12-16T06:15:55.006Z",
+  "total_soundtracks": 4112,
   "games": [
     {
       "igdb_id": 292844,
@@ -28163,6 +28163,20 @@
       ]
     },
     {
+      "igdb_id": 424088,
+      "game_name": "Mini Bash",
+      "game_url": "https://ostdb.net/games/mini-bash",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a4300e1f9cb8b29ae6d7c79f",
+      "albums": [
+        {
+          "album_name": "Mini Bash Volume I (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Fjxi8TYwGADpLOsdbvTQV",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 306141,
       "game_name": "Mio: Memories in Orbit",
       "game_url": "https://ostdb.net/games/mio-memories-in-orbit",
@@ -33937,7 +33951,7 @@
         {
           "album_name": "Projectopia World, Vol. 1 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0kYtCIyDoprP0bKuD37Avi",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/projectopia-world-vol-1-original-soundtrack/6842056720",
           "album_link_url": ""
         }
       ]
