@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T07:25:56.429Z",
-  "total_soundtracks": 4113,
+  "generated_at": "2026-12-16T07:55:59.980Z",
+  "total_soundtracks": 4114,
   "games": [
     {
       "igdb_id": 292844,
@@ -1740,6 +1740,20 @@
           "album_name": "All Our Asias (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0RrBudCyTv2m8xUsSFr5AL",
           "apple_music_url": "https://music.apple.com/us/album/all-our-asias-original-game-soundtrack/1660472510",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 423747,
+      "game_name": "All Those Dungeons in Alva's Head",
+      "game_url": "https://ostdb.net/games/all-those-dungeons-in-alvas-head",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273fbae8cf8c13faaece63be6b5",
+      "albums": [
+        {
+          "album_name": "All those dungeons in Alva's head (Original game soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/25SMXRCKVwjNcEeL9GjtGg",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -49193,7 +49207,7 @@
         {
           "album_name": "TROLLHEIM GNOMES (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ehJdnSIjjihoY7IPHxFBh",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/trollheim-gnomes-original-game-soundtrack/6840078647",
           "album_link_url": ""
         }
       ]
