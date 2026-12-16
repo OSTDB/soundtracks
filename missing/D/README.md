@@ -7054,6 +7054,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delta Vector | 332859 | [332859-delta-vector.json](./332859-delta-vector.json) |
 | Delta Warp | 43978 | [43978-delta-warp.json](./43978-delta-warp.json) |
 | Delta Wing | 28562 | [28562-delta-wing.json](./28562-delta-wing.json) |
+| Delta x Dungeon Breaker | 435868 | [435868-delta-x-dungeon-breaker.json](./435868-delta-x-dungeon-breaker.json) |
 | Delta Z. INC | 334384 | [334384-delta-z-inc.json](./334384-delta-z-inc.json) |
 | Delta Zero | 189346 | [189346-delta-zero.json](./189346-delta-zero.json) |
 | Delta-Gal | 139510 | [139510-delta-gal.json](./139510-delta-gal.json) |
@@ -14163,6 +14164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Boop My Booper | 143843 | [143843-dont-boop-my-booper.json](./143843-dont-boop-my-booper.json) |
 | Don't Bow | 224330 | [224330-dont-bow.json](./224330-dont-bow.json) |
 | Don't Break | 354772 | [354772-dont-break.json](./354772-dont-break.json) |
+| Don't Break It | 435782 | [435782-dont-break-it.json](./435782-dont-break-it.json) |
 | Don't Break My Heart | 273911 | [273911-dont-break-my-heart.json](./273911-dont-break-my-heart.json) |
 | Don't Break the Egg | 397660 | [397660-dont-break-the-egg.json](./397660-dont-break-the-egg.json) |
 | Don't Break The Eggs | 359722 | [359722-dont-break-the-eggs.json](./359722-dont-break-the-eggs.json) |
