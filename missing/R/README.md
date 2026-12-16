@@ -8768,6 +8768,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Riptoff | 142367 | [142367-riptoff.json](./142367-riptoff.json) |
 | Ripukisu | 136692 | [136692-ripukisu.json](./136692-ripukisu.json) |
 | RiQa | 176034 | [176034-riqa.json](./176034-riqa.json) |
+| Rirekisho | 436049 | [436049-rirekisho.json](./436049-rirekisho.json) |
 | Riri & Coco | 240560 | [240560-riri-and-coco.json](./240560-riri-and-coco.json) |
 | Riri: Origin of Surabaya | 293341 | [293341-riri-origin-of-surabaya.json](./293341-riri-origin-of-surabaya.json) |
 | Riria | 421170 | [421170-riria.json](./421170-riria.json) |
