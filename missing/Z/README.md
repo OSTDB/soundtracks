@@ -1810,7 +1810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Conspiracy: Shooter | 174750 | [174750-zombie-conspiracy-shooter.json](./174750-zombie-conspiracy-shooter.json) |
 | Zombie Cookin' | 350764 | [350764-zombie-cookin.json](./350764-zombie-cookin.json) |
 | Zombie Craft | 189916 | [189916-zombie-craft.json](./189916-zombie-craft.json) |
-| Zombie Crawlers | 424559 | [424559-zombie-crawlers.json](./424559-zombie-crawlers.json) |
 | Zombie Crisis | 292119 | [292119-zombie-crisis.json](./292119-zombie-crisis.json) |
 | Zombie Crisis | 86515 | [86515-zombie-crisis.json](./86515-zombie-crisis.json) |
 | Zombie Crisis 3D | 91113 | [91113-zombie-crisis-3d.json](./91113-zombie-crisis-3d.json) |
@@ -2614,6 +2613,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Tycoon 2: Folksy Facelift | 381899 | [381899-zoo-tycoon-2-folksy-facelift.json](./381899-zoo-tycoon-2-folksy-facelift.json) |
 | Zoo Tycoon 2: Forgotten Animals | 279800 | [279800-zoo-tycoon-2-forgotten-animals.json](./279800-zoo-tycoon-2-forgotten-animals.json) |
 | Zoo Tycoon 2: Marine Mania | 100132 | [100132-zoo-tycoon-2-marine-mania.json](./100132-zoo-tycoon-2-marine-mania.json) |
+| Zoo Tycoon 2: Marine Mania Plus | 387237 | [387237-zoo-tycoon-2-marine-mania-plus.json](./387237-zoo-tycoon-2-marine-mania-plus.json) |
 | Zoo Tycoon 2: Paranoia! | 381976 | [381976-zoo-tycoon-2-paranoia.json](./381976-zoo-tycoon-2-paranoia.json) |
 | Zoo Tycoon 2: Radical Remake | 280053 | [280053-zoo-tycoon-2-radical-remake.json](./280053-zoo-tycoon-2-radical-remake.json) |
 | Zoo Tycoon 2: Ultimate Collection | 50913 | [50913-zoo-tycoon-2-ultimate-collection.json](./50913-zoo-tycoon-2-ultimate-collection.json) |
