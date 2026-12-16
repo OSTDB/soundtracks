@@ -17372,6 +17372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashfall | 218167 | [218167-ashfall.json](./218167-ashfall.json) |
 | Ashfall Directive | 435225 | [435225-ashfall-directive.json](./435225-ashfall-directive.json) |
 | Ashfield Hollow | 349713 | [349713-ashfield-hollow.json](./349713-ashfield-hollow.json) |
+| Ashford Luxury Hotel | 435774 | [435774-ashford-luxury-hotel.json](./435774-ashford-luxury-hotel.json) |
 | Ashforge: Whispers of the Deep | 358875 | [358875-ashforge-whispers-of-the-deep.json](./358875-ashforge-whispers-of-the-deep.json) |
 | Ashgard: Infinity Mask | 348320 | [348320-ashgard-infinity-mask.json](./348320-ashgard-infinity-mask.json) |
 | Ashgard: Tone Break | 199618 | [199618-ashgard-tone-break.json](./199618-ashgard-tone-break.json) |
@@ -20122,6 +20123,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Autobahn Police Simulator 3: Police Motorcycle | 370386 | [370386-autobahn-police-simulator-3-police-motorcycle.json](./370386-autobahn-police-simulator-3-police-motorcycle.json) |
 | Autobahn Police Simulator 3: Speed Trap | 370387 | [370387-autobahn-police-simulator-3-speed-trap.json](./370387-autobahn-police-simulator-3-speed-trap.json) |
 | Autobahn Police Simulator 4 | 413250 | [413250-autobahn-police-simulator-4.json](./413250-autobahn-police-simulator-4.json) |
+| Autobahn Police Simulator 4 - Style Pack: Switzerland | 435750 | [435750-autobahn-police-simulator-4-style-pack-switzerland.json](./435750-autobahn-police-simulator-4-style-pack-switzerland.json) |
+| Autobahn Police Simulator 4: International Edition | 435757 | [435757-autobahn-police-simulator-4-international-edition.json](./435757-autobahn-police-simulator-4-international-edition.json) |
+| Autobahn Police Simulator 4: Style Pack - Austria | 435755 | [435755-autobahn-police-simulator-4-style-pack-austria.json](./435755-autobahn-police-simulator-4-style-pack-austria.json) |
+| Autobahn Police Simulator 4: Style Pack - France | 435752 | [435752-autobahn-police-simulator-4-style-pack-france.json](./435752-autobahn-police-simulator-4-style-pack-france.json) |
+| Autobahn Police Simulator 4: Style Pack - German Legacy | 435753 | [435753-autobahn-police-simulator-4-style-pack-german-legacy.json](./435753-autobahn-police-simulator-4-style-pack-german-legacy.json) |
+| Autobahn Police Simulator 4: Style Pack - Netherlands | 435756 | [435756-autobahn-police-simulator-4-style-pack-netherlands.json](./435756-autobahn-police-simulator-4-style-pack-netherlands.json) |
+| Autobahn Police Simulator 4: Style Pack - Poland | 435751 | [435751-autobahn-police-simulator-4-style-pack-poland.json](./435751-autobahn-police-simulator-4-style-pack-poland.json) |
+| Autobahn Police Simulator 4: Style Pack - USA Caminora | 435754 | [435754-autobahn-police-simulator-4-style-pack-usa-caminora.json](./435754-autobahn-police-simulator-4-style-pack-usa-caminora.json) |
 | Autobahn Racing | 25448 | [25448-autobahn-racing.json](./25448-autobahn-racing.json) |
 | Autobahn Racing | 376805 | [376805-autobahn-racing.json](./376805-autobahn-racing.json) |
 | Autobahn Raser | 210275 | [210275-autobahn-raser.json](./210275-autobahn-raser.json) |
