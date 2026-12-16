@@ -1894,6 +1894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ego | 380309 | [380309-ego.json](./380309-ego.json) |
 | Ego :: Exit Protocol | 368285 | [368285-ego-exit-protocol.json](./368285-ego-exit-protocol.json) |
 | Ego Death | 158364 | [158364-ego-death.json](./158364-ego-death.json) |
+| Ego Descent | 435679 | [435679-ego-descent.json](./435679-ego-descent.json) |
 | Ego Effect | 174842 | [174842-ego-effect.json](./174842-ego-effect.json) |
 | Ego Hearts | 114105 | [114105-ego-hearts.json](./114105-ego-hearts.json) |
 | Ego Holic | 225297 | [225297-ego-holic.json](./225297-ego-holic.json) |
@@ -4677,6 +4678,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Engines of Destruction | 211032 | [211032-engines-of-destruction.json](./211032-engines-of-destruction.json) |
 | Engines of Fury | 307259 | [307259-engines-of-fury.json](./307259-engines-of-fury.json) |
 | Engines Override | 248855 | [248855-engines-override.json](./248855-engines-override.json) |
+| Enginillion | 435635 | [435635-enginillion.json](./435635-enginillion.json) |
 | England Championship Special | 71470 | [71470-england-championship-special.json](./71470-england-championship-special.json) |
 | England Exchange | 28643 | [28643-england-exchange.json](./28643-england-exchange.json) |
 | England in London | 276836 | [276836-england-in-london.json](./276836-england-in-london.json) |
