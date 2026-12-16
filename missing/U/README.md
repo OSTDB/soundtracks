@@ -1732,6 +1732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead Storm Nightmare | 85461 | [85461-undead-storm-nightmare.json](./85461-undead-storm-nightmare.json) |
 | Undead Syndrome Episode 1 | 152019 | [152019-undead-syndrome-episode-1.json](./152019-undead-syndrome-episode-1.json) |
 | Undead Syndrome Episode 2 | 152020 | [152020-undead-syndrome-episode-2.json](./152020-undead-syndrome-episode-2.json) |
+| Undead Syndrome Shiren no Tobira | 436045 | [436045-undead-syndrome-shiren-no-tobira.json](./436045-undead-syndrome-shiren-no-tobira.json) |
 | Undead Tide: Light's Defense | 396186 | [396186-undead-tide-lights-defense.json](./396186-undead-tide-lights-defense.json) |
 | Undead Tower Crusade | 200246 | [200246-undead-tower-crusade.json](./200246-undead-tower-crusade.json) |
 | Undead Tower Defense | 295732 | [295732-undead-tower-defense.json](./295732-undead-tower-defense.json) |
@@ -3837,6 +3838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urd Monster | 179535 | [179535-urd-monster.json](./179535-urd-monster.json) |
 | URG | 143202 | [143202-urg.json](./143202-urg.json) |
 | Urge | 133065 | [133065-urge.json](./133065-urge.json) |
+| Urgent Evasion 360 | 436035 | [436035-urgent-evasion-360.json](./436035-urgent-evasion-360.json) |
 | Urgent Message | 343232 | [343232-urgent-message.json](./343232-urgent-message.json) |
 | Uridium | 26349 | [26349-uridium.json](./26349-uridium.json) |
 | Uridium 2 | 12808 | [12808-uridium-2.json](./12808-uridium-2.json) |
