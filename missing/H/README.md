@@ -11449,7 +11449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horg's Brewery | 333608 | [333608-horgs-brewery.json](./333608-horgs-brewery.json) |
 | Horgihugh | 118727 | [118727-horgihugh.json](./118727-horgihugh.json) |
 | Horgihugh and Friends | 193534 | [193534-horgihugh-and-friends.json](./193534-horgihugh-and-friends.json) |
-| Horiforge | 421933 | [421933-horiforge.json](./421933-horiforge.json) |
 | Horizon | 102699 | [102699-horizon.json](./102699-horizon.json) |
 | Horizon | 213688 | [213688-horizon.json](./213688-horizon.json) |
 | Horizon | 350058 | [350058-horizon.json](./350058-horizon.json) |
