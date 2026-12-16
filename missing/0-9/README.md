@@ -783,6 +783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 New Year Cats: Extra Content | 325506 | [325506-100-new-year-cats-extra-content.json](./325506-100-new-year-cats-extra-content.json) |
 | 100 Ninja Cats | 283034 | [283034-100-ninja-cats.json](./283034-100-ninja-cats.json) |
 | 100 Ninja Cats: Extra Content | 288732 | [288732-100-ninja-cats-extra-content.json](./288732-100-ninja-cats-extra-content.json) |
+| 100 Oktoberfest Cats | 436019 | [436019-100-oktoberfest-cats.json](./436019-100-oktoberfest-cats.json) |
 | 100 Panda Cats | 417750 | [417750-100-panda-cats.json](./417750-100-panda-cats.json) |
 | 100 Paris Cats | 283035 | [283035-100-paris-cats.json](./283035-100-paris-cats.json) |
 | 100 People Said | 83056 | [83056-100-people-said.json](./83056-100-people-said.json) |
