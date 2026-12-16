@@ -8992,7 +8992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheepo | 132631 | [132631-sheepo.json](./132631-sheepo.json) |
 | Sheepong | 268841 | [268841-sheepong.json](./268841-sheepong.json) |
 | Sheeps | 391303 | [391303-sheeps.json](./391303-sheeps.json) |
-| Sheeps | 421988 | [421988-sheeps.json](./421988-sheeps.json) |
 | Sheepscape | 436005 | [436005-sheepscape.json](./436005-sheepscape.json) |
 | Sheepwith | 114726 | [114726-sheepwith.json](./114726-sheepwith.json) |
 | Sheepy | 300738 | [300738-sheepy.json](./300738-sheepy.json) |
