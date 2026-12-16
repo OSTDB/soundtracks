@@ -1732,6 +1732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewelrift | 419879 | [419879-jewelrift.json](./419879-jewelrift.json) |
 | Jewelry Hearts Academia: We Will Wing Wonder World | 210504 | [210504-jewelry-hearts-academia-we-will-wing-wonder-world.json](./210504-jewelry-hearts-academia-we-will-wing-wonder-world.json) |
 | Jewelry Master Twinkle | 270347 | [270347-jewelry-master-twinkle.json](./270347-jewelry-master-twinkle.json) |
+| Jewelry Master Twinkle Light | 435768 | [435768-jewelry-master-twinkle-light.json](./435768-jewelry-master-twinkle-light.json) |
 | Jewelry Nights Arcadia: The Ends of the World | 337943 | [337943-jewelry-nights-arcadia-the-ends-of-the-world.json](./337943-jewelry-nights-arcadia-the-ends-of-the-world.json) |
 | Jewels 20 | 73583 | [73583-jewels-20.json](./73583-jewels-20.json) |
 | Jewels Blitz 5 | 213662 | [213662-jewels-blitz-5.json](./213662-jewels-blitz-5.json) |
