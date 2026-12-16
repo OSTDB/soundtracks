@@ -608,6 +608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walls That Watch | 350291 | [350291-walls-that-watch.json](./350291-walls-that-watch.json) |
 | Wallslide | 32802 | [32802-wallslide.json](./32802-wallslide.json) |
 | WallSmashers | 334168 | [334168-wallsmashers.json](./334168-wallsmashers.json) |
+| Wallstrike | 436010 | [436010-wallstrike.json](./436010-wallstrike.json) |
 | Wallsurf | 320074 | [320074-wallsurf.json](./320074-wallsurf.json) |
 | WallWar | 287200 | [287200-wallwar.json](./287200-wallwar.json) |
 | Wally Bear and the NO! Gang | 48260 | [48260-wally-bear-and-the-no-gang.json](./48260-wally-bear-and-the-no-gang.json) |
@@ -2745,6 +2746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Water Drift | 153381 | [153381-water-drift.json](./153381-water-drift.json) |
 | Water Drop Brick Breaker | 421185 | [421185-water-drop-brick-breaker.json](./421185-water-drop-brick-breaker.json) |
 | Water Drop Brick Breaker: HD189733b Skin Pack | 435387 | [435387-water-drop-brick-breaker-hd189733b-skin-pack.json](./435387-water-drop-brick-breaker-hd189733b-skin-pack.json) |
+| Water Duel | 436020 | [436020-water-duel.json](./436020-water-duel.json) |
 | Water Fall | 211102 | [211102-water-fall.json](./211102-water-fall.json) |
 | Water Festa | 291320 | [291320-water-festa.json](./291320-water-festa.json) |
 | Water Fire | 277688 | [277688-water-fire.json](./277688-water-fire.json) |
