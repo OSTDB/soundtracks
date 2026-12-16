@@ -7712,6 +7712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mechanized Attack | 40357 | [40357-mechanized-attack.json](./40357-mechanized-attack.json) |
 | Mechanized Corps: Rebirth | 330985 | [330985-mechanized-corps-rebirth.json](./330985-mechanized-corps-rebirth.json) |
 | Mechanized Super Mario Bros. U | 314103 | [314103-mechanized-super-mario-bros-u.json](./314103-mechanized-super-mario-bros-u.json) |
+| Mechannihilation | 435765 | [435765-mechannihilation.json](./435765-mechannihilation.json) |
 | Mechanode | 238757 | [238757-mechanode.json](./238757-mechanode.json) |
 | Mechanoid | 347939 | [347939-mechanoid.json](./347939-mechanoid.json) |
 | Mechanophagia | 287730 | [287730-mechanophagia.json](./287730-mechanophagia.json) |
@@ -12054,6 +12055,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Micro Plutonia | 312898 | [312898-micro-plutonia.json](./312898-micro-plutonia.json) |
 | Micro Quest | 307593 | [307593-micro-quest.json](./307593-micro-quest.json) |
 | Micro Race R | 378490 | [378490-micro-race-r.json](./378490-micro-race-r.json) |
+| Micro Rocket | 435879 | [435879-micro-rocket.json](./435879-micro-rocket.json) |
 | Micro Rogue | 265326 | [265326-micro-rogue.json](./265326-micro-rogue.json) |
 | Micro RPG | 197794 | [197794-micro-rpg.json](./197794-micro-rpg.json) |
 | Micro RPG | 407728 | [407728-micro-rpg.json](./407728-micro-rpg.json) |
