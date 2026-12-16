@@ -425,7 +425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Knew You Would Find This | 177816 | [177816-i-knew-you-would-find-this.json](./177816-i-knew-you-would-find-this.json) |
 | I Know a Guy | 389006 | [389006-i-know-a-guy.json](./389006-i-know-a-guy.json) |
 | I Know a Spot | 408984 | [408984-i-know-a-spot.json](./408984-i-know-a-spot.json) |
-| I Know Kung Fu | 425088 | [425088-i-know-kung-fu.json](./425088-i-know-kung-fu.json) |
 | I Know This Place..? | 244472 | [244472-i-know-this-place.json](./244472-i-know-this-place.json) |
 | I Know This Place..?: Chapter II | 291780 | [291780-i-know-this-place-chapter-ii.json](./291780-i-know-this-place-chapter-ii.json) |
 | I Know Your Address | 288776 | [288776-i-know-your-address.json](./288776-i-know-your-address.json) |
@@ -799,7 +798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I, of the Mask | 26212 | [26212-i-of-the-mask.json](./26212-i-of-the-mask.json) |
 | I, Robot | 24633 | [24633-i-robot.json](./24633-i-robot.json) |
 | I, Robot | 335831 | [335831-i-robot.json](./335831-i-robot.json) |
-| I, Spy | 425424 | [425424-i-spy.json](./425424-i-spy.json) |
 | I, the Forgotten One | 244061 | [244061-i-the-forgotten-one.json](./244061-i-the-forgotten-one.json) |
 | I, the I-piece | 175112 | [175112-i-the-i-piece.json](./175112-i-the-i-piece.json) |
 | I, Toaster | 258758 | [258758-i-toaster.json](./258758-i-toaster.json) |
@@ -1454,7 +1452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idili | 318972 | [318972-idili.json](./318972-idili.json) |
 | Idinaloq | 237300 | [237300-idinaloq.json](./237300-idinaloq.json) |
 | Idioctopus | 30072 | [30072-idioctopus.json](./30072-idioctopus.json) |
-| Idiom | 425429 | [425429-idiom.json](./425429-idiom.json) |
 | Idiom Royale | 392929 | [392929-idiom-royale.json](./392929-idiom-royale.json) |
 | Idiomas que no hablo. | 421500 | [421500-idiomas-que-no-hablo.json](./421500-idiomas-que-no-hablo.json) |
 | Idiot | 158656 | [158656-idiot.json](./158656-idiot.json) |
@@ -1637,7 +1634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Death Knight | 208031 | [208031-idle-death-knight.json](./208031-idle-death-knight.json) |
 | Idle Deepcore | 398901 | [398901-idle-deepcore.json](./398901-idle-deepcore.json) |
 | Idle Defragmenter 95 | 381902 | [381902-idle-defragmenter-95.json](./381902-idle-defragmenter-95.json) |
-| Idle Demon Lord II | 424905 | [424905-idle-demon-lord-ii.json](./424905-idle-demon-lord-ii.json) |
 | Idle Demon Summoner | 389233 | [389233-idle-demon-summoner.json](./389233-idle-demon-summoner.json) |
 | Idle Desktop Marbles | 390337 | [390337-idle-desktop-marbles.json](./390337-idle-desktop-marbles.json) |
 | Idle Dessert Tycoon | 299452 | [299452-idle-dessert-tycoon.json](./299452-idle-dessert-tycoon.json) |
@@ -1751,7 +1747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle landmark! | 249175 | [249175-idle-landmark.json](./249175-idle-landmark.json) |
 | Idle League | 174777 | [174777-idle-league.json](./174777-idle-league.json) |
 | Idle Legends | 303184 | [303184-idle-legends.json](./303184-idle-legends.json) |
-| Idle Legions | 424844 | [424844-idle-legions.json](./424844-idle-legions.json) |
 | Idle Lemonade Tycoon Empire | 255802 | [255802-idle-lemonade-tycoon-empire.json](./255802-idle-lemonade-tycoon-empire.json) |
 | Idle Library | 395347 | [395347-idle-library.json](./395347-idle-library.json) |
 | Idle Life Sim | 331618 | [331618-idle-life-sim.json](./331618-idle-life-sim.json) |
@@ -1790,7 +1785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Muscle Up | 389714 | [389714-idle-muscle-up.json](./389714-idle-muscle-up.json) |
 | Idle Museum Tycoon: Art Empire | 290288 | [290288-idle-museum-tycoon-art-empire.json](./290288-idle-museum-tycoon-art-empire.json) |
 | Idle Mythical Beasts | 387327 | [387327-idle-mythical-beasts.json](./387327-idle-mythical-beasts.json) |
-| Idle Necronomics | 424881 | [424881-idle-necronomics.json](./424881-idle-necronomics.json) |
 | Idle Nine Heavens | 294072 | [294072-idle-nine-heavens.json](./294072-idle-nine-heavens.json) |
 | Idle Obelisk Miner | 256567 | [256567-idle-obelisk-miner.json](./256567-idle-obelisk-miner.json) |
 | Idle Ocean Cleaner Eco Tycoon | 247211 | [247211-idle-ocean-cleaner-eco-tycoon.json](./247211-idle-ocean-cleaner-eco-tycoon.json) |
@@ -1856,7 +1850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Simple RPG | 243212 | [243212-idle-simple-rpg.json](./243212-idle-simple-rpg.json) |
 | Idle Skilling | 144767 | [144767-idle-skilling.json](./144767-idle-skilling.json) |
 | Idle Skilling: Afterlife | 234433 | [234433-idle-skilling-afterlife.json](./234433-idle-skilling-afterlife.json) |
-| Idle Slots: Casino HQ | 424865 | [424865-idle-slots-casino-hq.json](./424865-idle-slots-casino-hq.json) |
 | Idle Spa Tycoon 3D | 208923 | [208923-idle-spa-tycoon-3d.json](./208923-idle-spa-tycoon-3d.json) |
 | Idle Space | 128266 | [128266-idle-space.json](./128266-idle-space.json) |
 | Idle Space Force | 246425 | [246425-idle-space-force.json](./246425-idle-space-force.json) |
@@ -3600,7 +3593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inconvenience Store | 177780 | [177780-inconvenience-store.json](./177780-inconvenience-store.json) |
 | Inconvenience Store | 377310 | [377310-inconvenience-store.json](./377310-inconvenience-store.json) |
 | Incorporeal | 370737 | [370737-incorporeal.json](./370737-incorporeal.json) |
-| Incorporeal | 424821 | [424821-incorporeal.json](./424821-incorporeal.json) |
 | InCowMental | 403291 | [403291-incowmental.json](./403291-incowmental.json) |
 | Incrate | 325378 | [325378-incrate.json](./325378-incrate.json) |
 | InCrazyBall | 360490 | [360490-incrazyball.json](./360490-incrazyball.json) |
@@ -4056,7 +4048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infamous Keepers | 398591 | [398591-infamous-keepers.json](./398591-infamous-keepers.json) |
 | Infamous Machine | 99896 | [99896-infamous-machine.json](./99896-infamous-machine.json) |
 | Infamous PC | 424593 | [424593-infamous-pc.json](./424593-infamous-pc.json) |
-| Infamous PC Enhanced | 424864 | [424864-infamous-pc-enhanced.json](./424864-infamous-pc-enhanced.json) |
 | Infamous Second Son - Special Edition | 89873 | [89873-infamous-second-son-special-edition.json](./89873-infamous-second-son-special-edition.json) |
 | Infamous: Festival of Blood | 7850 | [7850-infamous-festival-of-blood.json](./7850-infamous-festival-of-blood.json) |
 | Infamous: Precinct Assault | 374313 | [374313-infamous-precinct-assault.json](./374313-infamous-precinct-assault.json) |
@@ -4190,7 +4181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inferno | 346092 | [346092-inferno.json](./346092-inferno.json) |
 | Inferno | 91849 | [91849-inferno.json](./91849-inferno.json) |
 | Inferno Arena | 197505 | [197505-inferno-arena.json](./197505-inferno-arena.json) |
-| Inferno Cafe | 425203 | [425203-inferno-cafe.json](./425203-inferno-cafe.json) |
 | Inferno Climber: Reborn | 95833 | [95833-inferno-climber-reborn.json](./95833-inferno-climber-reborn.json) |
 | Inferno Frontier | 340751 | [340751-inferno-frontier.json](./340751-inferno-frontier.json) |
 | Inferno Legend | 237737 | [237737-inferno-legend.json](./237737-inferno-legend.json) |
@@ -4857,7 +4847,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ink and Paper: Wandering | 190071 | [190071-ink-and-paper-wandering.json](./190071-ink-and-paper-wandering.json) |
 | Ink Bunny | 235693 | [235693-ink-bunny.json](./235693-ink-bunny.json) |
 | Ink Cipher | 102988 | [102988-ink-cipher.json](./102988-ink-cipher.json) |
-| Ink Dreamers | 424968 | [424968-ink-dreamers.json](./424968-ink-dreamers.json) |
 | Ink Enigma: Coloring Hidden Objects | 422667 | [422667-ink-enigma-coloring-hidden-objects.json](./422667-ink-enigma-coloring-hidden-objects.json) |
 | Ink Enigma: Hidden Object Challenges | 359036 | [359036-ink-enigma-hidden-object-challenges.json](./359036-ink-enigma-hidden-object-challenges.json) |
 | Ink Escape: Coven Conundrum | 310270 | [310270-ink-escape-coven-conundrum.json](./310270-ink-escape-coven-conundrum.json) |
@@ -6613,7 +6602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron | 394633 | [394633-iron.json](./394633-iron.json) |
 | Iron & Ivory | 401037 | [401037-iron-and-ivory.json](./401037-iron-and-ivory.json) |
 | Iron & Lead | 271005 | [271005-iron-and-lead.json](./271005-iron-and-lead.json) |
-| Iron & Oil | 425267 | [425267-iron-and-oil.json](./425267-iron-and-oil.json) |
 | Iron & Rust: Complete Edition | 183985 | [183985-iron-and-rust-complete-edition.json](./183985-iron-and-rust-complete-edition.json) |
 | Iron Aces | 45853 | [45853-iron-aces.json](./45853-iron-aces.json) |
 | Iron Aces 2: Birds of Prey | 68791 | [68791-iron-aces-2-birds-of-prey.json](./68791-iron-aces-2-birds-of-prey.json) |
@@ -7558,7 +7546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes Two to Tangle | 321129 | [321129-it-takes-two-to-tangle.json](./321129-it-takes-two-to-tangle.json) |
 | It Thinks! | 417229 | [417229-it-thinks.json](./417229-it-thinks.json) |
 | It Tolls for Thee | 154756 | [154756-it-tolls-for-thee.json](./154756-it-tolls-for-thee.json) |
-| It Wants You To Stay | 425280 | [425280-it-wants-you-to-stay.json](./425280-it-wants-you-to-stay.json) |
 | It Was a Human | 218522 | [218522-it-was-a-human.json](./218522-it-was-a-human.json) |
 | It Was Beautiful | 380618 | [380618-it-was-beautiful.json](./380618-it-was-beautiful.json) |
 | It Was Meant to End Like This | 401250 | [401250-it-was-meant-to-end-like-this.json](./401250-it-was-meant-to-end-like-this.json) |
@@ -7576,7 +7563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's a Block-Pushing Game | 290354 | [290354-its-a-block-pushing-game.json](./290354-its-a-block-pushing-game.json) |
 | It's a Dog's Love | 299031 | [299031-its-a-dogs-love.json](./299031-its-a-dogs-love.json) |
 | It's A Farmer Thing | 321844 | [321844-its-a-farmer-thing.json](./321844-its-a-farmer-thing.json) |
-| It's a Flop | 425073 | [425073-its-a-flop.json](./425073-its-a-flop.json) |
 | It's a Funny Old Game | 73790 | [73790-its-a-funny-old-game.json](./73790-its-a-funny-old-game.json) |
 | It’s A Game Changer | 336637 | [336637-it-s-a-game-changer.json](./336637-it-s-a-game-changer.json) |
 | It's a Gas! | 325080 | [325080-its-a-gas.json](./325080-its-a-gas.json) |
@@ -7692,7 +7678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Itadaki Street 2: Neon Sign ha Bara Iro ni | 38345 | [38345-itadaki-street-2-neon-sign-ha-bara-iro-ni.json](./38345-itadaki-street-2-neon-sign-ha-bara-iro-ni.json) |
 | Itadaki Street 3 | 60477 | [60477-itadaki-street-3.json](./60477-itadaki-street-3.json) |
 | Itadaki Street DS | 71885 | [71885-itadaki-street-ds.json](./71885-itadaki-street-ds.json) |
-| Itadaki Street Mobile: Don-don Kaiten! Zouchiku-chuu! | 425342 | [425342-itadaki-street-mobile-don-don-kaiten-zouchiku-chuu.json](./425342-itadaki-street-mobile-don-don-kaiten-zouchiku-chuu.json) |
 | Itadaki Street Special | 72987 | [72987-itadaki-street-special.json](./72987-itadaki-street-special.json) |
 | Itadaki Street: Dragon Quest & Final Fantasy 30th Anniversary | 54550 | [54550-itadaki-street-dragon-quest-and-final-fantasy-30th-anniversary.json](./54550-itadaki-street-dragon-quest-and-final-fantasy-30th-anniversary.json) |
 | Itadaki Street: Gorgeous King | 60478 | [60478-itadaki-street-gorgeous-king.json](./60478-itadaki-street-gorgeous-king.json) |
@@ -7853,7 +7838,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iwate Mountain Dance | 132313 | [132313-iwate-mountain-dance.json](./132313-iwate-mountain-dance.json) |
 | Iwatobi Penguin Rocky x Hopper | 185677 | [185677-iwatobi-penguin-rocky-x-hopper.json](./185677-iwatobi-penguin-rocky-x-hopper.json) |
 | Iwatobi Penguin Rocky x Hopper 2: Tantei Monogatari | 185678 | [185678-iwatobi-penguin-rocky-x-hopper-2-tantei-monogatari.json](./185678-iwatobi-penguin-rocky-x-hopper-2-tantei-monogatari.json) |
-| iWin Daily Challenge | 424932 | [424932-iwin-daily-challenge.json](./424932-iwin-daily-challenge.json) |
 | IWL: Interstellar Wrestling League | 363912 | [363912-iwl-interstellar-wrestling-league.json](./363912-iwl-interstellar-wrestling-league.json) |
 | IWL: Interstellar Wrestling League | 70551 | [70551-iwl-interstellar-wrestling-league.json](./70551-iwl-interstellar-wrestling-league.json) |
 | IWL: Interstellar Wrestling League - 001: Character - Galacto | 363374 | [363374-iwl-interstellar-wrestling-league-001-character-galacto.json](./363374-iwl-interstellar-wrestling-league-001-character-galacto.json) |
