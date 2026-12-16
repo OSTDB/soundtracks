@@ -6259,6 +6259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phase D | 42762 | [42762-phase-d.json](./42762-phase-d.json) |
 | Phase Distorter | 423768 | [423768-phase-distorter.json](./423768-phase-distorter.json) |
 | Phase Edge | 53458 | [53458-phase-edge.json](./53458-phase-edge.json) |
+| Phase Hockey | 435125 | [435125-phase-hockey.json](./435125-phase-hockey.json) |
 | Phase Knight | 397304 | [397304-phase-knight.json](./397304-phase-knight.json) |
 | Phase Line: Raider Assault | 239667 | [239667-phase-line-raider-assault.json](./239667-phase-line-raider-assault.json) |
 | Phase Nexus | 369379 | [369379-phase-nexus.json](./369379-phase-nexus.json) |
@@ -9573,6 +9574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Puzzles Ultimate: Variety Pack 8 | 162115 | [162115-pixel-puzzles-ultimate-variety-pack-8.json](./162115-pixel-puzzles-ultimate-variety-pack-8.json) |
 | Pixel Puzzles Ultimate: Variety Pack 8SX | 357893 | [357893-pixel-puzzles-ultimate-variety-pack-8sx.json](./357893-pixel-puzzles-ultimate-variety-pack-8sx.json) |
 | Pixel Puzzles Ultimate: Variety Pack 9 | 162166 | [162166-pixel-puzzles-ultimate-variety-pack-9.json](./162166-pixel-puzzles-ultimate-variety-pack-9.json) |
+| Pixel Puzzles Ultimate: Variety Pack 9XS | 435110 | [435110-pixel-puzzles-ultimate-variety-pack-9xs.json](./435110-pixel-puzzles-ultimate-variety-pack-9xs.json) |
 | Pixel Puzzles Ultimate: Variety Pack XL | 162104 | [162104-pixel-puzzles-ultimate-variety-pack-xl.json](./162104-pixel-puzzles-ultimate-variety-pack-xl.json) |
 | Pixel Puzzles Ultimate: Variety Pack XS | 162170 | [162170-pixel-puzzles-ultimate-variety-pack-xs.json](./162170-pixel-puzzles-ultimate-variety-pack-xs.json) |
 | Pixel Puzzles Ultimate: Variety Pack XXL | 162114 | [162114-pixel-puzzles-ultimate-variety-pack-xxl.json](./162114-pixel-puzzles-ultimate-variety-pack-xxl.json) |
@@ -11310,6 +11312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Please Insert Disc | 298080 | [298080-please-insert-disc.json](./298080-please-insert-disc.json) |
 | Please Knock on My Door | 29064 | [29064-please-knock-on-my-door.json](./29064-please-knock-on-my-door.json) |
 | Please Knock: Before Entering My Room | 327552 | [327552-please-knock-before-entering-my-room.json](./327552-please-knock-before-entering-my-room.json) |
+| Please Knock: The Sloppy Researcher's Life | 435086 | [435086-please-knock-the-sloppy-researchers-life.json](./435086-please-knock-the-sloppy-researchers-life.json) |
 | Please Leave a Message | 259577 | [259577-please-leave-a-message.json](./259577-please-leave-a-message.json) |
 | Please Leave Me Alone | 301948 | [301948-please-leave-me-alone.json](./301948-please-leave-me-alone.json) |
 | Please Leave Me Alone, I Need to Poop | 291187 | [291187-please-leave-me-alone-i-need-to-poop.json](./291187-please-leave-me-alone-i-need-to-poop.json) |
@@ -13301,6 +13304,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poker Hands Bullshit | 388639 | [388639-poker-hands-bullshit.json](./388639-poker-hands-bullshit.json) |
 | Poker HD | 88440 | [88440-poker-hd.json](./88440-poker-hd.json) |
 | Poker Heat | 77434 | [77434-poker-heat.json](./77434-poker-heat.json) |
+| Poker Heroes | 435130 | [435130-poker-heroes.json](./435130-poker-heroes.json) |
 | Poker Kaleido | 434438 | [434438-poker-kaleido.json](./434438-poker-kaleido.json) |
 | Poker Kingdom | 232360 | [232360-poker-kingdom.json](./232360-poker-kingdom.json) |
 | Poker Knight | 175443 | [175443-poker-knight.json](./175443-poker-knight.json) |
@@ -13690,6 +13694,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Political Mastery | 263053 | [263053-political-mastery.json](./263053-political-mastery.json) |
 | Political Punchers: 2024 Arena | 293701 | [293701-political-punchers-2024-arena.json](./293701-political-punchers-2024-arena.json) |
 | Political Puzzle | 106664 | [106664-political-puzzle.json](./106664-political-puzzle.json) |
+| Political Run: World Leaders | 435126 | [435126-political-run-world-leaders.json](./435126-political-run-world-leaders.json) |
 | Political Survival: The Head of State | 422774 | [422774-political-survival-the-head-of-state.json](./422774-political-survival-the-head-of-state.json) |
 | Political Tycoon | 71827 | [71827-political-tycoon.json](./71827-political-tycoon.json) |
 | Politically Yours | 23798 | [23798-politically-yours.json](./23798-politically-yours.json) |
@@ -18774,6 +18779,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Propeller King | 207674 | [207674-propeller-king.json](./207674-propeller-king.json) |
 | Propeller Pete | 334178 | [334178-propeller-pete.json](./334178-propeller-pete.json) |
 | Propeller Rat | 318333 | [318333-propeller-rat.json](./318333-propeller-rat.json) |
+| Proper Citizen | 435118 | [435118-proper-citizen.json](./435118-proper-citizen.json) |
 | Proper Tosser | 413493 | [413493-proper-tosser.json](./413493-proper-tosser.json) |
 | Property | 83593 | [83593-property.json](./83593-property.json) |
 | Property Brothers Home Design | 187801 | [187801-property-brothers-home-design.json](./187801-property-brothers-home-design.json) |
