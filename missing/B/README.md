@@ -4568,6 +4568,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Shiba Barkade | 281951 | [281951-battle-shiba-barkade.json](./281951-battle-shiba-barkade.json) |
 | Battle Ship Clapton II | 47547 | [47547-battle-ship-clapton-ii.json](./47547-battle-ship-clapton-ii.json) |
 | Battle Ships | 13869 | [13869-battle-ships.json](./13869-battle-ships.json) |
+| Battle Shiryu | 435772 | [435772-battle-shiryu.json](./435772-battle-shiryu.json) |
 | Battle Shooter | 197493 | [197493-battle-shooter.json](./197493-battle-shooter.json) |
 | Battle Siege Royale | 123760 | [123760-battle-siege-royale.json](./123760-battle-siege-royale.json) |
 | Battle Simulator | 301238 | [301238-battle-simulator.json](./301238-battle-simulator.json) |
@@ -5332,6 +5333,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Be Like Pac-Man and the Ghostly Adventures | 185672 | [185672-be-like-pac-man-and-the-ghostly-adventures.json](./185672-be-like-pac-man-and-the-ghostly-adventures.json) |
 | Be Lost | 369099 | [369099-be-lost.json](./369099-be-lost.json) |
 | Be Missed and Remembered: The Letter from Mayoiga | 376416 | [376416-be-missed-and-remembered-the-letter-from-mayoiga.json](./376416-be-missed-and-remembered-the-letter-from-mayoiga.json) |
+| Be Missed and Remembered: The Letter from Mayoiga - DLC 01 | 435759 | [435759-be-missed-and-remembered-the-letter-from-mayoiga-dlc-01.json](./435759-be-missed-and-remembered-the-letter-from-mayoiga-dlc-01.json) |
+| Be Missed and Remembered: The Letter from Mayoiga - DLC 02 | 435761 | [435761-be-missed-and-remembered-the-letter-from-mayoiga-dlc-02.json](./435761-be-missed-and-remembered-the-letter-from-mayoiga-dlc-02.json) |
+| Be Missed and Remembered: The Letter from Mayoiga - DLC 03 | 435762 | [435762-be-missed-and-remembered-the-letter-from-mayoiga-dlc-03.json](./435762-be-missed-and-remembered-the-letter-from-mayoiga-dlc-03.json) |
 | Be My Horde | 372403 | [372403-be-my-horde.json](./372403-be-my-horde.json) |
 | Be My Loyal Subject | 215490 | [215490-be-my-loyal-subject.json](./215490-be-my-loyal-subject.json) |
 | Be My Match | 299025 | [299025-be-my-match.json](./299025-be-my-match.json) |
@@ -5401,6 +5405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beach Buggy Racing 2: Island Adventure - Oddball Car Pack | 174494 | [174494-beach-buggy-racing-2-island-adventure-oddball-car-pack.json](./174494-beach-buggy-racing-2-island-adventure-oddball-car-pack.json) |
 | Beach Buggy Racing 2: Tesla Edition | 341009 | [341009-beach-buggy-racing-2-tesla-edition.json](./341009-beach-buggy-racing-2-tesla-edition.json) |
 | Beach Buggy Simulator | 13388 | [13388-beach-buggy-simulator.json](./13388-beach-buggy-simulator.json) |
+| Beach Buggy: Island Racer | 435878 | [435878-beach-buggy-island-racer.json](./435878-beach-buggy-island-racer.json) |
 | Beach Bums | 307001 | [307001-beach-bums.json](./307001-beach-bums.json) |
 | Beach Buzzin Chopper | 42779 | [42779-beach-buzzin-chopper.json](./42779-beach-buzzin-chopper.json) |
 | Beach Cafe II: The Escape Room | 244044 | [244044-beach-cafe-ii-the-escape-room.json](./244044-beach-cafe-ii-the-escape-room.json) |
