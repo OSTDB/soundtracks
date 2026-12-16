@@ -8838,6 +8838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highrisers | 113771 | [113771-highrisers.json](./113771-highrisers.json) |
 | Highrollers | 235885 | [235885-highrollers.json](./235885-highrollers.json) |
 | Highschool 101 | 180927 | [180927-highschool-101.json](./180927-highschool-101.json) |
+| Highschool Girl with Katana | 436029 | [436029-highschool-girl-with-katana.json](./436029-highschool-girl-with-katana.json) |
 | Highschool Romance | 22214 | [22214-highschool-romance.json](./22214-highschool-romance.json) |
 | HighSchool Simulator Battle | 297631 | [297631-highschool-simulator-battle.json](./297631-highschool-simulator-battle.json) |
 | Highschool53 | 280340 | [280340-highschool53.json](./280340-highschool53.json) |
@@ -10034,6 +10035,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold-Up | 240779 | [240779-hold-up.json](./240779-hold-up.json) |
 | Hold-Up | 74016 | [74016-hold-up.json](./74016-hold-up.json) |
 | Hold.for.Humans | 348478 | [348478-hold-for-humans.json](./348478-hold-for-humans.json) |
+| Hold'em Back | 436031 | [436031-holdem-back.json](./436031-holdem-back.json) |
 | Holder of Place | 344142 | [344142-holder-of-place.json](./344142-holder-of-place.json) |
 | Holdfast: Age of Sail | 362286 | [362286-holdfast-age-of-sail.json](./362286-holdfast-age-of-sail.json) |
 | Holdfast: American Revolution | 400489 | [400489-holdfast-american-revolution.json](./400489-holdfast-american-revolution.json) |
