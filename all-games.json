@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-15T23:25:54.450Z",
-  "total_soundtracks": 4104,
+  "generated_at": "2026-12-16T00:30:55.045Z",
+  "total_soundtracks": 4105,
   "games": [
     {
       "igdb_id": 292844,
@@ -695,7 +695,7 @@
         {
           "album_name": "ACE Academy (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/29i2OzpAaJJbPYw2MPbags",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ace-academy-official-soundtrack/1146606589",
           "album_link_url": ""
         }
       ]
@@ -5586,6 +5586,20 @@
           "album_name": "Black (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6segWEuTWB2XSlBSgaEYqY",
           "apple_music_url": "https://music.apple.com/us/album/black-original-soundtrack/1496860398",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 424785,
+      "game_name": "Black Market Space Station Shop Simulator",
+      "game_url": "https://ostdb.net/games/black-market-space-station-shop-simulator",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732bf068abdc01bd6f6621e916",
+      "albums": [
+        {
+          "album_name": "Black Market Space Station Shop Simulator (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2griZEmOspuXA7NGdOFXyB",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
