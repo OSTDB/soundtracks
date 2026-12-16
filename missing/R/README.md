@@ -1581,6 +1581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rainbow Six: Black Ops | 132046 | [132046-rainbow-six-black-ops.json](./132046-rainbow-six-black-ops.json) |
 | Rainbow Six: Covert Ops Essentials | 1845 | [1845-rainbow-six-covert-ops-essentials.json](./1845-rainbow-six-covert-ops-essentials.json) |
 | Rainbow Six: Raven Shield | 314237 | [314237-rainbow-six-raven-shield.json](./314237-rainbow-six-raven-shield.json) |
+| Rainbow Six: Zombies | 435676 | [435676-rainbow-six-zombies.json](./435676-rainbow-six-zombies.json) |
 | Rainbow Skies | 52676 | [52676-rainbow-skies.json](./52676-rainbow-skies.json) |
 | Rainbow Skies: Limited Edition | 166232 | [166232-rainbow-skies-limited-edition.json](./166232-rainbow-skies-limited-edition.json) |
 | Rainbow Slide | 233235 | [233235-rainbow-slide.json](./233235-rainbow-slide.json) |
