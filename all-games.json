@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T20:35:55.500Z",
-  "total_soundtracks": 4123,
+  "generated_at": "2026-12-16T21:35:54.449Z",
+  "total_soundtracks": 4124,
   "games": [
     {
       "igdb_id": 292844,
@@ -9615,6 +9615,20 @@
           "spotify_url": "https://open.spotify.com/album/5PtKUxCsYh3QKUJOF8Mlsr",
           "apple_music_url": "",
           "album_link_url": "https://album.link/s/5PtKUxCsYh3QKUJOF8Mlsr"
+        }
+      ]
+    },
+    {
+      "igdb_id": 421478,
+      "game_name": "Crusader Kings III: By God Alone",
+      "game_url": "https://ostdb.net/games/crusader-kings-iii-by-god-alone",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bbc24a3e57224322b0933ab3",
+      "albums": [
+        {
+          "album_name": "Crusader Kings III: By God Alone (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2HDyfKhoB6wMG9712a2gXr",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -35425,7 +35439,7 @@
         {
           "album_name": "REINCARNAGE (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1JbWITE1ixCcc2YQysAWLz",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/reincarnage-original-game-soundtrack/6815005165",
           "album_link_url": ""
         }
       ]
