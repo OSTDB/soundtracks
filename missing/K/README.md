@@ -6631,6 +6631,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kriegsspiel: 7 Years' War | 388760 | [388760-kriegsspiel-7-years-war.json](./388760-kriegsspiel-7-years-war.json) |
 | Krila | 260943 | [260943-krila.json](./260943-krila.json) |
 | Krillion | 414051 | [414051-krillion.json](./414051-krillion.json) |
+| Krillion Anime | 435660 | [435660-krillion-anime.json](./435660-krillion-anime.json) |
+| Krillion Car | 435655 | [435655-krillion-car.json](./435655-krillion-car.json) |
+| Krillion Country | 435658 | [435658-krillion-country.json](./435658-krillion-country.json) |
+| Krillion Farflung | 435639 | [435639-krillion-farflung.json](./435639-krillion-farflung.json) |
+| Krillion Flag | 435656 | [435656-krillion-flag.json](./435656-krillion-flag.json) |
+| Krillion GTA | 435665 | [435665-krillion-gta.json](./435665-krillion-gta.json) |
+| Krillion Math | 435657 | [435657-krillion-math.json](./435657-krillion-math.json) |
+| Krillion NFL | 435663 | [435663-krillion-nfl.json](./435663-krillion-nfl.json) |
 | Krim: The Music Bot | 102383 | [102383-krim-the-music-bot.json](./102383-krim-the-music-bot.json) |
 | Krim: The War in the Crimea 1941-42 | 173984 | [173984-krim-the-war-in-the-crimea-1941-42.json](./173984-krim-the-war-in-the-crimea-1941-42.json) |
 | Krimson | 177262 | [177262-krimson.json](./177262-krimson.json) |
