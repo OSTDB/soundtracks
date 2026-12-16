@@ -99,7 +99,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Habitat Shapes: The Tropical Journey | 401127 | [401127-habitat-shapes-the-tropical-journey.json](./401127-habitat-shapes-the-tropical-journey.json) |
 | Habitat Toxica | 374343 | [374343-habitat-toxica.json](./374343-habitat-toxica.json) |
 | Habitat: Race to Mars | 375061 | [375061-habitat-race-to-mars.json](./375061-habitat-race-to-mars.json) |
-| Habitat: The Endless Terrarium | 425005 | [425005-habitat-the-endless-terrarium.json](./425005-habitat-the-endless-terrarium.json) |
 | Habitatrix | 292242 | [292242-habitatrix.json](./292242-habitatrix.json) |
 | Habitica | 395187 | [395187-habitica.json](./395187-habitica.json) |
 | Habitking RPG | 127585 | [127585-habitking-rpg.json](./127585-habitking-rpg.json) |
@@ -467,7 +466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hakuchuumu no Bibouroku | 376630 | [376630-hakuchuumu-no-bibouroku.json](./376630-hakuchuumu-no-bibouroku.json) |
 | Hakuda's Wife Visiting | 151695 | [151695-hakudas-wife-visiting.json](./151695-hakudas-wife-visiting.json) |
 | Hakuga | 280179 | [280179-hakuga.json](./280179-hakuga.json) |
-| Hakugin no Ryu to Rakuen no Shojo | 425496 | [425496-hakugin-no-ryu-to-rakuen-no-shojo.json](./425496-hakugin-no-ryu-to-rakuen-no-shojo.json) |
 | Hakuin Tenshi | 108124 | [108124-hakuin-tenshi.json](./108124-hakuin-tenshi.json) |
 | Hakuisei Renai Shoukougun | 115480 | [115480-hakuisei-renai-shoukougun.json](./115480-hakuisei-renai-shoukougun.json) |
 | Hakunetsu Pro Yakyuu '94 Ganba League 3 | 38173 | [38173-hakunetsu-pro-yakyuu-94-ganba-league-3.json](./38173-hakunetsu-pro-yakyuu-94-ganba-league-3.json) |
@@ -863,9 +861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halloween Party | 178915 | [178915-halloween-party.json](./178915-halloween-party.json) |
 | Halloween Patchwork Trick or Treat | 159782 | [159782-halloween-patchwork-trick-or-treat.json](./159782-halloween-patchwork-trick-or-treat.json) |
 | Halloween Pinball | 89159 | [89159-halloween-pinball.json](./89159-halloween-pinball.json) |
-| Halloween Poppp | 425446 | [425446-halloween-poppp.json](./425446-halloween-poppp.json) |
 | Halloween Pumpkin Brawl | 317447 | [317447-halloween-pumpkin-brawl.json](./317447-halloween-pumpkin-brawl.json) |
-| Halloween Pumpkin Simulator | 424885 | [424885-halloween-pumpkin-simulator.json](./424885-halloween-pumpkin-simulator.json) |
 | Halloween Pumpkin Story | 74380 | [74380-halloween-pumpkin-story.json](./74380-halloween-pumpkin-story.json) |
 | Halloween Puzzle | 172998 | [172998-halloween-puzzle.json](./172998-halloween-puzzle.json) |
 | Halloween Puzzle | 275165 | [275165-halloween-puzzle.json](./275165-halloween-puzzle.json) |
@@ -923,7 +919,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halloween: October 31st | 176786 | [176786-halloween-october-31st.json](./176786-halloween-october-31st.json) |
 | Halloween: October 31st Demake | 218575 | [218575-halloween-october-31st-demake.json](./218575-halloween-october-31st-demake.json) |
 | Halloween: The Twelve Cards Curse | 294436 | [294436-halloween-the-twelve-cards-curse.json](./294436-halloween-the-twelve-cards-curse.json) |
-| Halloween: Tidy Up | 425275 | [425275-halloween-tidy-up.json](./425275-halloween-tidy-up.json) |
 | Halloween: Trick or Treat 2 | 61361 | [61361-halloween-trick-or-treat-2.json](./61361-halloween-trick-or-treat-2.json) |
 | Halloween: Trick or Treat 3 Collectors Edition | 375506 | [375506-halloween-trick-or-treat-3-collectors-edition.json](./375506-halloween-trick-or-treat-3-collectors-edition.json) |
 | Halloweenies | 352304 | [352304-halloweenies.json](./352304-halloweenies.json) |
@@ -950,7 +945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halls of Things | 23047 | [23047-halls-of-things.json](./23047-halls-of-things.json) |
 | Halls of Torment | 235846 | [235846-halls-of-torment.json](./235846-halls-of-torment.json) |
 | Halls of Torment: The Boglands | 375781 | [375781-halls-of-torment-the-boglands.json](./375781-halls-of-torment-the-boglands.json) |
-| Halls of Torment: The Lost Archives | 425487 | [425487-halls-of-torment-the-lost-archives.json](./425487-halls-of-torment-the-lost-archives.json) |
 | Halls of Watershot | 258296 | [258296-halls-of-watershot.json](./258296-halls-of-watershot.json) |
 | Halluci-Sabbat of Koishi | 167358 | [167358-halluci-sabbat-of-koishi.json](./167358-halluci-sabbat-of-koishi.json) |
 | Hallucigenia | 166466 | [166466-hallucigenia.json](./166466-hallucigenia.json) |
@@ -1357,7 +1351,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HamuHamu | 321009 | [321009-hamuhamu.json](./321009-hamuhamu.json) |
 | Hamurabi | 11302 | [11302-hamurabi.json](./11302-hamurabi.json) |
 | Hamurabi | 366374 | [366374-hamurabi.json](./366374-hamurabi.json) |
-| HamuSoup | 425543 | [425543-hamusoup.json](./425543-hamusoup.json) |
 | Hamventure | 424296 | [424296-hamventure.json](./424296-hamventure.json) |
 | Han d'Islande | 405500 | [405500-han-dislande.json](./405500-han-dislande.json) |
 | Hàn Mò Bàyè Miǎnfèi Bǎn | 368019 | [368019-han-mo-baye-mianfei-ban.json](./368019-han-mo-baye-mianfei-ban.json) |
@@ -1416,7 +1409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanabira Ep1: When the Petals Fade Away | 387114 | [387114-hanabira-ep1-when-the-petals-fade-away.json](./387114-hanabira-ep1-when-the-petals-fade-away.json) |
 | Hanaby's Summer Festival | 158815 | [158815-hanabys-summer-festival.json](./158815-hanabys-summer-festival.json) |
 | Hanachirasu | 50177 | [50177-hanachirasu.json](./50177-hanachirasu.json) |
-| Hanafuda | 425188 | [425188-hanafuda.json](./425188-hanafuda.json) |
 | Hanafuda Graffiti: KoiKoi Monogatari | 123292 | [123292-hanafuda-graffiti-koikoi-monogatari.json](./123292-hanafuda-graffiti-koikoi-monogatari.json) |
 | Hanafuda Koi-koi Dojo | 322565 | [322565-hanafuda-koi-koi-dojo.json](./322565-hanafuda-koi-koi-dojo.json) |
 | Hanafuda Legends | 401323 | [401323-hanafuda-legends.json](./401323-hanafuda-legends.json) |
@@ -2265,7 +2257,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hardcore Trivia | 169848 | [169848-hardcore-trivia.json](./169848-hardcore-trivia.json) |
 | Hardcore Weapon Challenge - FPS Action | 103834 | [103834-hardcore-weapon-challenge-fps-action.json](./103834-hardcore-weapon-challenge-fps-action.json) |
 | Hardcore Yet Laid-Back Hero Battle: Kamihime Ginga | 418075 | [418075-hardcore-yet-laid-back-hero-battle-kamihime-ginga.json](./418075-hardcore-yet-laid-back-hero-battle-kamihime-ginga.json) |
-| Hardcore Yet Laid-Back Hero Battle: Kamuikko-tan Passionate Edition!? | 424823 | [424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json](./424823-hardcore-yet-laid-back-hero-battle-kamuikko-tan-passionate-edition.json) |
 | Hardcore: The Game | 181053 | [181053-hardcore-the-game.json](./181053-hardcore-the-game.json) |
 | Hardcore!!! MILF Sex Party | 289508 | [289508-hardcore-milf-sex-party.json](./289508-hardcore-milf-sex-party.json) |
 | HardCube + Mystery Mine Bundle | 164695 | [164695-hardcube-mystery-mine-bundle.json](./164695-hardcube-mystery-mine-bundle.json) |
@@ -2956,7 +2947,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatsune Miku and Future Stars: Project Mirai | 6805 | [6805-hatsune-miku-and-future-stars-project-mirai.json](./6805-hatsune-miku-and-future-stars-project-mirai.json) |
 | Hatsune Miku Bomb Squad! | 312961 | [312961-hatsune-miku-bomb-squad.json](./312961-hatsune-miku-bomb-squad.json) |
 | Hatsune Miku Connecting Puzzle Tamagotori | 192035 | [192035-hatsune-miku-connecting-puzzle-tamagotori.json](./192035-hatsune-miku-connecting-puzzle-tamagotori.json) |
-| Hatsune Miku Connecting Puzzle Tamagotori: Deluxe | 425219 | [425219-hatsune-miku-connecting-puzzle-tamagotori-deluxe.json](./425219-hatsune-miku-connecting-puzzle-tamagotori-deluxe.json) |
 | Hatsune Miku Connecting Puzzle Tamagotori: Kagamine Rin / Len Happy 14th Birthday | 213300 | [213300-hatsune-miku-connecting-puzzle-tamagotori-kagamine-rin-len-happy-14th-birthday.json](./213300-hatsune-miku-connecting-puzzle-tamagotori-kagamine-rin-len-happy-14th-birthday.json) |
 | Hatsune Miku Connecting Puzzle Tamagotori: Snow Miku 2022 | 213223 | [213223-hatsune-miku-connecting-puzzle-tamagotori-snow-miku-2022.json](./213223-hatsune-miku-connecting-puzzle-tamagotori-snow-miku-2022.json) |
 | Hatsune Miku Jigsaw Puzzle | 194617 | [194617-hatsune-miku-jigsaw-puzzle.json](./194617-hatsune-miku-jigsaw-puzzle.json) |
@@ -8744,7 +8734,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High School Dirty Secrets | 220428 | [220428-high-school-dirty-secrets.json](./220428-high-school-dirty-secrets.json) |
 | High School Dreams: Best Friends Forever | 60942 | [60942-high-school-dreams-best-friends-forever.json](./60942-high-school-dreams-best-friends-forever.json) |
 | High School DxD | 61181 | [61181-high-school-dxd.json](./61181-high-school-dxd.json) |
-| High School DxD Operation Paradise Infinity | 424957 | [424957-high-school-dxd-operation-paradise-infinity.json](./424957-high-school-dxd-operation-paradise-infinity.json) |
 | High School DxD: New Fight | 61191 | [61191-high-school-dxd-new-fight.json](./61191-high-school-dxd-new-fight.json) |
 | High School Escape 2 | 96702 | [96702-high-school-escape-2.json](./96702-high-school-escape-2.json) |
 | High School Fighters | 231430 | [231430-high-school-fighters.json](./231430-high-school-fighters.json) |
@@ -9514,7 +9503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Historical Jigsaw Puzzle: World War I | 154287 | [154287-historical-jigsaw-puzzle-world-war-i.json](./154287-historical-jigsaw-puzzle-world-war-i.json) |
 | Historical Trilogy | 218494 | [218494-historical-trilogy.json](./218494-historical-trilogy.json) |
 | HistoriCity: Florence | 262859 | [262859-historicity-florence.json](./262859-historicity-florence.json) |
-| Historiker | 424897 | [424897-historiker.json](./424897-historiker.json) |
 | Historion: Babylons Fluch | 418224 | [418224-historion-babylons-fluch.json](./418224-historion-babylons-fluch.json) |
 | History 2048 | 115749 | [115749-history-2048.json](./115749-history-2048.json) |
 | History in Letters - The Eternal Alchemist | 36226 | [36226-history-in-letters-the-eternal-alchemist.json](./36226-history-in-letters-the-eternal-alchemist.json) |
@@ -10261,7 +10249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow Drive | 346886 | [346886-hollow-drive.json](./346886-hollow-drive.json) |
 | Hollow Earth | 291689 | [291689-hollow-earth.json](./291689-hollow-earth.json) |
 | Hollow Faces | 388186 | [388186-hollow-faces.json](./388186-hollow-faces.json) |
-| Hollow Flesh | 425383 | [425383-hollow-flesh.json](./425383-hollow-flesh.json) |
 | Hollow Floor | 296617 | [296617-hollow-floor.json](./296617-hollow-floor.json) |
 | Hollow Floor | 355154 | [355154-hollow-floor.json](./355154-hollow-floor.json) |
 | Hollow Flowers | 305089 | [305089-hollow-flowers.json](./305089-hollow-flowers.json) |
@@ -10335,7 +10322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollowroot | 344356 | [344356-hollowroot.json](./344356-hollowroot.json) |
 | Hollowsk 1999 3D | 193601 | [193601-hollowsk-1999-3d.json](./193601-hollowsk-1999-3d.json) |
 | Hollowspire | 342940 | [342940-hollowspire.json](./342940-hollowspire.json) |
-| Hollowstride | 425379 | [425379-hollowstride.json](./425379-hollowstride.json) |
 | Holly 2: Magic Land | 24768 | [24768-holly-2-magic-land.json](./24768-holly-2-magic-land.json) |
 | Holly Hobbie & Friends | 67752 | [67752-holly-hobbie-and-friends.json](./67752-holly-hobbie-and-friends.json) |
 | Holly-Day Ice-Spionage | 285501 | [285501-holly-day-ice-spionage.json](./285501-holly-day-ice-spionage.json) |
@@ -10409,7 +10395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holoemblem: The Search for Seiso | 273550 | [273550-holoemblem-the-search-for-seiso.json](./273550-holoemblem-the-search-for-seiso.json) |
 | HoloExpo20XX | 401775 | [401775-holoexpo20xx.json](./401775-holoexpo20xx.json) |
 | HoloFist | 117485 | [117485-holofist.json](./117485-holofist.json) |
-| Holofleet | 425093 | [425093-holofleet.json](./425093-holofleet.json) |
 | HoloFunk: Hololive Funkin' | 178138 | [178138-holofunk-hololive-funkin.json](./178138-holofunk-hololive-funkin.json) |
 | Hologram | 190961 | [190961-hologram.json](./190961-hologram.json) |
 | Hologram | 307095 | [307095-hologram.json](./307095-hologram.json) |
@@ -11841,7 +11826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horse Race | 202001 | [202001-horse-race.json](./202001-horse-race.json) |
 | Horse Race | 409459 | [409459-horse-race.json](./409459-horse-race.json) |
 | Horse Race Starter | 76958 | [76958-horse-race-starter.json](./76958-horse-race-starter.json) |
-| Horse Race Tests: Life is Pain | 424799 | [424799-horse-race-tests-life-is-pain.json](./424799-horse-race-tests-life-is-pain.json) |
 | Horse Races | 315464 | [315464-horse-races.json](./315464-horse-races.json) |
 | Horse Racing | 281211 | [281211-horse-racing.json](./281211-horse-racing.json) |
 | Horse Racing | 284951 | [284951-horse-racing.json](./284951-horse-racing.json) |
@@ -11981,7 +11965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hospital Hustle | 52235 | [52235-hospital-hustle.json](./52235-hospital-hustle.json) |
 | Hospital of the Undead | 291914 | [291914-hospital-of-the-undead.json](./291914-hospital-of-the-undead.json) |
 | Hospital Renovator | 217079 | [217079-hospital-renovator.json](./217079-hospital-renovator.json) |
-| Hospital Rhapsody | 424908 | [424908-hospital-rhapsody.json](./424908-hospital-rhapsody.json) |
 | Hospital Romance: Anime Doctor Crush | 400178 | [400178-hospital-romance-anime-doctor-crush.json](./400178-hospital-romance-anime-doctor-crush.json) |
 | Hospital Romance: Anime Nurse Crush | 401343 | [401343-hospital-romance-anime-nurse-crush.json](./401343-hospital-romance-anime-nurse-crush.json) |
 | Hospital Tycoon | 10133 | [10133-hospital-tycoon.json](./10133-hospital-tycoon.json) |
@@ -13735,7 +13718,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hunt & Seek | 224042 | [224042-hunt-and-seek.json](./224042-hunt-and-seek.json) |
 | Hunt and Fight | 291223 | [291223-hunt-and-fight.json](./291223-hunt-and-fight.json) |
 | Hunt and Hide | 175017 | [175017-hunt-and-hide.json](./175017-hunt-and-hide.json) |
-| Hunt and Peck | 425021 | [425021-hunt-and-peck.json](./425021-hunt-and-peck.json) |
 | Hunt and Snare | 111269 | [111269-hunt-and-snare.json](./111269-hunt-and-snare.json) |
 | Hunt Arena: Fire Battle Royale | 260710 | [260710-hunt-arena-fire-battle-royale.json](./260710-hunt-arena-fire-battle-royale.json) |
 | Hunt Asylum Together | 406702 | [406702-hunt-asylum-together.json](./406702-hunt-asylum-together.json) |
@@ -14157,7 +14139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyakubyaku | 412469 | [412469-hyakubyaku.json](./412469-hyakubyaku.json) |
 | Hyakuju Sentai Gaoranger | 43730 | [43730-hyakuju-sentai-gaoranger.json](./43730-hyakuju-sentai-gaoranger.json) |
 | Hyakumasu Dora-san Nobita no Time Battle | 56994 | [56994-hyakumasu-dora-san-nobita-no-time-battle.json](./56994-hyakumasu-dora-san-nobita-no-time-battle.json) |
-| Hyakume no Hananie | 424856 | [424856-hyakume-no-hananie.json](./424856-hyakume-no-hananie.json) |
 | Hyakuretsuken: Hokuto no Ken Gekiuchi 3 | 64183 | [64183-hyakuretsuken-hokuto-no-ken-gekiuchi-3.json](./64183-hyakuretsuken-hokuto-no-ken-gekiuchi-3.json) |
 | Hyakusen no Jou ni Kawatareshi Toki | 301362 | [301362-hyakusen-no-jou-ni-kawatareshi-toki.json](./301362-hyakusen-no-jou-ni-kawatareshi-toki.json) |
 | Hyakusen Renma: Kyousha no Sengoku | 216221 | [216221-hyakusen-renma-kyousha-no-sengoku.json](./216221-hyakusen-renma-kyousha-no-sengoku.json) |
