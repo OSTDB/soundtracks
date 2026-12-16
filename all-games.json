@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T02:05:57.559Z",
-  "total_soundtracks": 4109,
+  "generated_at": "2026-12-16T02:25:56.977Z",
+  "total_soundtracks": 4110,
   "games": [
     {
       "igdb_id": 292844,
@@ -23305,6 +23305,20 @@
       ]
     },
     {
+      "igdb_id": 424366,
+      "game_name": "Just One Bite",
+      "game_url": "https://ostdb.net/games/just-one-bite",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a2ceea25a45edd2348cc931",
+      "albums": [
+        {
+          "album_name": "Just one bite (Original Soundtrack), Pt.1",
+          "spotify_url": "https://open.spotify.com/album/4dcITLRVHz5XTnEgvCtIzV",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 331929,
       "game_name": "Kabuto Park",
       "game_url": "https://ostdb.net/games/kabuto-park",
@@ -24091,7 +24105,7 @@
         {
           "album_name": "Kyoumei Original Soundtrack 1 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/35tRQtKCzgKJhjXEg3OqIl",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/kyoumei-original-soundtrack-1-original-game-soundtrack-ep/6791678548",
           "album_link_url": ""
         }
       ]
