@@ -5551,6 +5551,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Caution | 199690 | [199690-caution.json](./199690-caution.json) |
 | Caution | 229590 | [229590-caution.json](./229590-caution.json) |
 | Caution Ahead: Part 2 | 305142 | [305142-caution-ahead-part-2.json](./305142-caution-ahead-part-2.json) |
+| Caution K9 | 435274 | [435274-caution-k9.json](./435274-caution-k9.json) |
 | Caution Wet Paint | 405733 | [405733-caution-wet-paint.json](./405733-caution-wet-paint.json) |
 | Caution! Platforming Ahead | 130725 | [130725-caution-platforming-ahead.json](./130725-caution-platforming-ahead.json) |
 | Cautionary Tale | 176453 | [176453-cautionary-tale.json](./176453-cautionary-tale.json) |
@@ -11366,6 +11367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Classroom 0 | 377960 | [377960-classroom-0.json](./377960-classroom-0.json) |
 | Classroom Aquatic | 10159 | [10159-classroom-aquatic.json](./10159-classroom-aquatic.json) |
 | Classroom Battle! | 186431 | [186431-classroom-battle.json](./186431-classroom-battle.json) |
+| Classroom Chaos | 435299 | [435299-classroom-chaos.json](./435299-classroom-chaos.json) |
 | Classroom Mystery Secrets Behind the Lessons | 420681 | [420681-classroom-mystery-secrets-behind-the-lessons.json](./420681-classroom-mystery-secrets-behind-the-lessons.json) |
 | Classroom of the Elite: Merge Puzzle Special Exam | 350524 | [350524-classroom-of-the-elite-merge-puzzle-special-exam.json](./350524-classroom-of-the-elite-merge-puzzle-special-exam.json) |
 | Classroom Whispers | 321729 | [321729-classroom-whispers.json](./321729-classroom-whispers.json) |
@@ -18733,6 +18735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crash-Course Domo | 68061 | [68061-crash-course-domo.json](./68061-crash-course-domo.json) |
 | Crash-Land Fantasy | 309481 | [309481-crash-land-fantasy.json](./309481-crash-land-fantasy.json) |
 | Crash-San | 238482 | [238482-crash-san.json](./238482-crash-san.json) |
+| Crash-Test | 435290 | [435290-crash-test.json](./435290-crash-test.json) |
 | Crash: Autodrive | 127391 | [127391-crash-autodrive.json](./127391-crash-autodrive.json) |
 | Crash: Mind Over Mutant | 1191 | [1191-crash-mind-over-mutant.json](./1191-crash-mind-over-mutant.json) |
 | Crash: Mind Over Mutant | 210229 | [210229-crash-mind-over-mutant.json](./210229-crash-mind-over-mutant.json) |
