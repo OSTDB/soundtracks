@@ -214,7 +214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vae Victis: Khan | 267671 | [267671-vae-victis-khan.json](./267671-vae-victis-khan.json) |
 | Vae Victus | 260510 | [260510-vae-victus.json](./260510-vae-victus.json) |
 | Vae Victus 2 | 256862 | [256862-vae-victus-2.json](./256862-vae-victus-2.json) |
-| Vaelo | 424190 | [424190-vaelo.json](./424190-vaelo.json) |
 | Vaelorath | 434364 | [434364-vaelorath.json](./434364-vaelorath.json) |
 | Vaer | 296149 | [296149-vaer.json](./296149-vaer.json) |
 | Vaewolf | 415294 | [415294-vaewolf.json](./415294-vaewolf.json) |
@@ -674,7 +673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Huntress: Lament of the Sun | 327013 | [327013-vampire-huntress-lament-of-the-sun.json](./327013-vampire-huntress-lament-of-the-sun.json) |
 | Vampire Hurts | 198317 | [198317-vampire-hurts.json](./198317-vampire-hurts.json) |
 | Vampire II: Dominion | 423940 | [423940-vampire-ii-dominion.json](./423940-vampire-ii-dominion.json) |
-| Vampire III: Red Dragon | 424223 | [424223-vampire-iii-red-dragon.json](./424223-vampire-iii-red-dragon.json) |
 | Vampire Killer | 1115 | [1115-vampire-killer.json](./1115-vampire-killer.json) |
 | Vampire Knight DS | 69290 | [69290-vampire-knight-ds.json](./69290-vampire-knight-ds.json) |
 | Vampire Legacy | 304968 | [304968-vampire-legacy.json](./304968-vampire-legacy.json) |
@@ -692,7 +690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Master | 341047 | [341047-vampire-master.json](./341047-vampire-master.json) |
 | Vampire Memories | 247954 | [247954-vampire-memories.json](./247954-vampire-memories.json) |
 | Vampire Moon: The Mystery of the Hidden Sun | 23663 | [23663-vampire-moon-the-mystery-of-the-hidden-sun.json](./23663-vampire-moon-the-mystery-of-the-hidden-sun.json) |
-| Vampire Mukuro | 424744 | [424744-vampire-mukuro.json](./424744-vampire-mukuro.json) |
 | Vampire Night Shift | 138187 | [138187-vampire-night-shift.json](./138187-vampire-night-shift.json) |
 | Vampire Nights | 184756 | [184756-vampire-nights.json](./184756-vampire-nights.json) |
 | Vampire Nights: Horny Secret | 385269 | [385269-vampire-nights-horny-secret.json](./385269-vampire-nights-horny-secret.json) |
@@ -1908,7 +1905,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Very Serious Future Detective | 179090 | [179090-very-serious-future-detective.json](./179090-very-serious-future-detective.json) |
 | Very Unserious Game | 346502 | [346502-very-unserious-game.json](./346502-very-unserious-game.json) |
 | Very Very Cat | 393511 | [393511-very-very-cat.json](./393511-very-very-cat.json) |
-| Very Very Rare | 424415 | [424415-very-very-rare.json](./424415-very-very-rare.json) |
 | Verytex | 46162 | [46162-verytex.json](./46162-verytex.json) |
 | VeryVeryHouse | 356637 | [356637-veryveryhouse.json](./356637-veryveryhouse.json) |
 | Verz | 161497 | [161497-verz.json](./161497-verz.json) |
@@ -1947,7 +1943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vest A Life | 302186 | [302186-vest-a-life.json](./302186-vest-a-life.json) |
 | Vesta | 76845 | [76845-vesta.json](./76845-vesta.json) |
 | Vesta: Limited Edition | 166267 | [166267-vesta-limited-edition.json](./166267-vesta-limited-edition.json) |
-| Vestalborne | 424433 | [424433-vestalborne.json](./424433-vestalborne.json) |
 | Vestaria Saga Gaiden: Heroes of Lucca | 334000 | [334000-vestaria-saga-gaiden-heroes-of-lucca.json](./334000-vestaria-saga-gaiden-heroes-of-lucca.json) |
 | Vestaria Saga I: War of the Scions | 59613 | [59613-vestaria-saga-i-war-of-the-scions.json](./59613-vestaria-saga-i-war-of-the-scions.json) |
 | Vestaria Saga II: The Sacred Sword of Silvanister | 186886 | [186886-vestaria-saga-ii-the-sacred-sword-of-silvanister.json](./186886-vestaria-saga-ii-the-sacred-sword-of-silvanister.json) |
@@ -2584,7 +2579,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Village of Origins | 210548 | [210548-village-of-origins.json](./210548-village-of-origins.json) |
 | Village of the Ages | 369042 | [369042-village-of-the-ages.json](./369042-village-of-the-ages.json) |
 | Village of the Curse | 387600 | [387600-village-of-the-curse.json](./387600-village-of-the-curse.json) |
-| Village of the Mirror | 424095 | [424095-village-of-the-mirror.json](./424095-village-of-the-mirror.json) |
 | Village of Zombies | 188958 | [188958-village-of-zombies.json](./188958-village-of-zombies.json) |
 | Village of Zombies: Abandoned City | 192231 | [192231-village-of-zombies-abandoned-city.json](./192231-village-of-zombies-abandoned-city.json) |
 | Village of Zombies: Tropical | 192230 | [192230-village-of-zombies-tropical.json](./192230-village-of-zombies-tropical.json) |
@@ -3861,7 +3855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoidReaver | 392408 | [392408-voidreaver.json](./392408-voidreaver.json) |
 | Voidrel | 408996 | [408996-voidrel.json](./408996-voidrel.json) |
 | Voidronaut | 359152 | [359152-voidronaut.json](./359152-voidronaut.json) |
-| Voidrp | 424216 | [424216-voidrp.json](./424216-voidrp.json) |
 | Voidrun | 232011 | [232011-voidrun.json](./232011-voidrun.json) |
 | Voidrunner | 377287 | [377287-voidrunner.json](./377287-voidrunner.json) |
 | Voidrunner | 52755 | [52755-voidrunner.json](./52755-voidrunner.json) |
