@@ -5844,7 +5844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pew Pew Gaem 3 | 326260 | [326260-pew-pew-gaem-3.json](./326260-pew-pew-gaem-3.json) |
 | Pew Pew Island | 433880 | [433880-pew-pew-island.json](./433880-pew-pew-island.json) |
 | Pew Pew Land | 91171 | [91171-pew-pew-land.json](./91171-pew-pew-land.json) |
-| Pew Pew Magic Wizard Fighter | 422169 | [422169-pew-pew-magic-wizard-fighter.json](./422169-pew-pew-magic-wizard-fighter.json) |
 | Pew Pew Planet | 129479 | [129479-pew-pew-planet.json](./129479-pew-pew-planet.json) |
 | Pew Pew Pod | 65252 | [65252-pew-pew-pod.json](./65252-pew-pew-pod.json) |
 | Pew Pew Puzzle Defense | 120033 | [120033-pew-pew-puzzle-defense.json](./120033-pew-pew-puzzle-defense.json) |
@@ -21250,6 +21249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PvPillman | 285463 | [285463-pvpillman.json](./285463-pvpillman.json) |
 | PW7A | 417781 | [417781-pw7a.json](./417781-pw7a.json) |
 | Pwanet Pwotector | 335408 | [335408-pwanet-pwotector.json](./335408-pwanet-pwotector.json) |
+| PWC Simulator | 434551 | [434551-pwc-simulator.json](./434551-pwc-simulator.json) |
 | PWK Trivia Collection | 377932 | [377932-pwk-trivia-collection.json](./377932-pwk-trivia-collection.json) |
 | Pwn Adventure 3: Pwnie Island | 180863 | [180863-pwn-adventure-3-pwnie-island.json](./180863-pwn-adventure-3-pwnie-island.json) |
 | Pwn Age: 31337 AD | 67075 | [67075-pwn-age-31337-ad.json](./67075-pwn-age-31337-ad.json) |
