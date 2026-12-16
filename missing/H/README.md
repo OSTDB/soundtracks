@@ -11322,6 +11322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hopalong: The Badlands | 30535 | [30535-hopalong-the-badlands.json](./30535-hopalong-the-badlands.json) |
 | HopBound | 137891 | [137891-hopbound.json](./137891-hopbound.json) |
 | HopDodge | 200149 | [200149-hopdodge.json](./200149-hopdodge.json) |
+| Hopdown | 435652 | [435652-hopdown.json](./435652-hopdown.json) |
 | Hope | 110096 | [110096-hope.json](./110096-hope.json) |
 | Hope | 138901 | [138901-hope.json](./138901-hope.json) |
 | Hope | 171980 | [171980-hope.json](./171980-hope.json) |
