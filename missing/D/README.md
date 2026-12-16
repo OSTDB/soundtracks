@@ -46,6 +46,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | D-Prince A | 97723 | [97723-d-prince-a.json](./97723-d-prince-a.json) |
 | D-Return | 92112 | [92112-d-return.json](./92112-d-return.json) |
 | D-Star's | 130793 | [130793-d-stars.json](./130793-d-stars.json) |
+| D-Storm Blaster | 436030 | [436030-d-storm-blaster.json](./436030-d-storm-blaster.json) |
 | D-Sudoku | 312937 | [312937-d-sudoku.json](./312937-d-sudoku.json) |
 | D-Unit Drift Racing | 44678 | [44678-d-unit-drift-racing.json](./44678-d-unit-drift-racing.json) |
 | D-Virus: Devilnitive Edition | 259847 | [259847-d-virus-devilnitive-edition.json](./259847-d-virus-devilnitive-edition.json) |
@@ -383,6 +384,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dagon: The Little Glass Bottle | 234512 | [234512-dagon-the-little-glass-bottle.json](./234512-dagon-the-little-glass-bottle.json) |
 | Dagon: The Railway Horror | 266823 | [266823-dagon-the-railway-horror.json](./266823-dagon-the-railway-horror.json) |
 | Dǎgōng ba! Tiānshǐ Jiàng: Tiānshǐ zài Mójiè de Láogǎi Shēnghuó | 421443 | [421443-dagong-ba-tianshi-jiang-tianshi-zai-mojie-de-laogai-shenghuo.json](./421443-dagong-ba-tianshi-jiang-tianshi-zai-mojie-de-laogai-shenghuo.json) |
+| Dagramandra | 436040 | [436040-dagramandra.json](./436040-dagramandra.json) |
 | Daguri: Gambling Apocalypse | 208657 | [208657-daguri-gambling-apocalypse.json](./208657-daguri-gambling-apocalypse.json) |
 | Dah-Varsity | 304205 | [304205-dah-varsity.json](./304205-dah-varsity.json) |
 | Dahalo | 127252 | [127252-dahalo.json](./127252-dahalo.json) |
@@ -11078,6 +11080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dinodrifters | 126317 | [126317-dinodrifters.json](./126317-dinodrifters.json) |
 | DinoEscape in the Time! | 293806 | [293806-dinoescape-in-the-time.json](./293806-dinoescape-in-the-time.json) |
 | DinoFense | 30169 | [30169-dinofense.json](./30169-dinofense.json) |
+| DinoFort | 436007 | [436007-dinofort.json](./436007-dinofort.json) |
 | Dinofurie | 332417 | [332417-dinofurie.json](./332417-dinofurie.json) |
 | Dinogen | 101706 | [101706-dinogen.json](./101706-dinogen.json) |
 | Dinogen Online | 233364 | [233364-dinogen-online.json](./233364-dinogen-online.json) |
@@ -14343,6 +14346,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don’t Lose Your Ship | 337357 | [337357-don-t-lose-your-ship.json](./337357-don-t-lose-your-ship.json) |
 | Don’t Make Her Open Her Eyes! | 371771 | [371771-don-t-make-her-open-her-eyes.json](./371771-don-t-make-her-open-her-eyes.json) |
 | Don't Make Love | 74587 | [74587-dont-make-love.json](./74587-dont-make-love.json) |
+| Don't Melt | 436042 | [436042-dont-melt.json](./436042-dont-melt.json) |
 | Don't Melt the Snowman | 280134 | [280134-dont-melt-the-snowman.json](./280134-dont-melt-the-snowman.json) |
 | Don't Mess Up | 29992 | [29992-dont-mess-up.json](./29992-dont-mess-up.json) |
 | Don't Mess With Bober | 350603 | [350603-dont-mess-with-bober.json](./350603-dont-mess-with-bober.json) |
