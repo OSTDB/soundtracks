@@ -1232,7 +1232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jentrix | 187433 | [187433-jentrix.json](./187433-jentrix.json) |
 | Jeon Woo-chi | 423476 | [423476-jeon-woo-chi.json](./423476-jeon-woo-chi.json) |
 | Jeonsa Ryan | 145590 | [145590-jeonsa-ryan.json](./145590-jeonsa-ryan.json) |
-| Jeopardiem | 424664 | [424664-jeopardiem.json](./424664-jeopardiem.json) |
 | Jeopardy | 242735 | [242735-jeopardy.json](./242735-jeopardy.json) |
 | Jeopardy! | 131471 | [131471-jeopardy.json](./131471-jeopardy.json) |
 | Jeopardy! | 131472 | [131472-jeopardy.json](./131472-jeopardy.json) |
@@ -3641,7 +3640,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump Frog | 372402 | [372402-jump-frog.json](./372402-jump-frog.json) |
 | Jump Generation | 74995 | [74995-jump-generation.json](./74995-jump-generation.json) |
 | Jump Greed | 363563 | [363563-jump-greed.json](./363563-jump-greed.json) |
-| Jump Guy | 424197 | [424197-jump-guy.json](./424197-jump-guy.json) |
 | Jump Heading | 206555 | [206555-jump-heading.json](./206555-jump-heading.json) |
 | Jump Heat | 391104 | [391104-jump-heat.json](./391104-jump-heat.json) |
 | Jump Hero | 137956 | [137956-jump-hero.json](./137956-jump-hero.json) |
@@ -4213,7 +4211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JunkTok: Paranormal Investigators Challenge | 266460 | [266460-junktok-paranormal-investigators-challenge.json](./266460-junktok-paranormal-investigators-challenge.json) |
 | Junkworld | 174745 | [174745-junkworld.json](./174745-junkworld.json) |
 | Junkyard Apocalypse | 243943 | [243943-junkyard-apocalypse.json](./243943-junkyard-apocalypse.json) |
-| Junkyard Astronauts | 424649 | [424649-junkyard-astronauts.json](./424649-junkyard-astronauts.json) |
 | Junkyard Builder | 154905 | [154905-junkyard-builder.json](./154905-junkyard-builder.json) |
 | Junkyard Builder Simulator | 174883 | [174883-junkyard-builder-simulator.json](./174883-junkyard-builder-simulator.json) |
 | Junkyard Builder Simulator | 390537 | [390537-junkyard-builder-simulator.json](./390537-junkyard-builder-simulator.json) |
@@ -4519,7 +4516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Cause 4: Neon Racer Pack | 263079 | [263079-just-cause-4-neon-racer-pack.json](./263079-just-cause-4-neon-racer-pack.json) |
 | Just Cause 4: Reloaded | 125637 | [125637-just-cause-4-reloaded.json](./125637-just-cause-4-reloaded.json) |
 | Just Cause 4: Reloaded Content Pack | 164576 | [164576-just-cause-4-reloaded-content-pack.json](./164576-just-cause-4-reloaded-content-pack.json) |
-| Just Cause 4: Steelbook Edition | 424099 | [424099-just-cause-4-steelbook-edition.json](./424099-just-cause-4-steelbook-edition.json) |
 | Just Cause Collection | 53245 | [53245-just-cause-collection.json](./53245-just-cause-collection.json) |
 | Just Cause Collection Bundle | 384104 | [384104-just-cause-collection-bundle.json](./384104-just-cause-collection-bundle.json) |
 | Just Cause Mobile | 141548 | [141548-just-cause-mobile.json](./141548-just-cause-mobile.json) |
@@ -4678,11 +4674,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just One Chance | 181701 | [181701-just-one-chance.json](./181701-just-one-chance.json) |
 | Just One Color | 87951 | [87951-just-one-color.json](./87951-just-one-color.json) |
 | Just One Man | 390340 | [390340-just-one-man.json](./390340-just-one-man.json) |
-| Just One More Coin | 424326 | [424326-just-one-more-coin.json](./424326-just-one-more-coin.json) |
-| Just One More Fly | 424328 | [424328-just-one-more-fly.json](./424328-just-one-more-fly.json) |
 | Just One More Link | 384997 | [384997-just-one-more-link.json](./384997-just-one-more-link.json) |
 | Just One More Parcel | 433424 | [433424-just-one-more-parcel.json](./433424-just-one-more-parcel.json) |
-| Just One More Season | 424327 | [424327-just-one-more-season.json](./424327-just-one-more-season.json) |
 | Just One More Sheet | 434581 | [434581-just-one-more-sheet.json](./434581-just-one-more-sheet.json) |
 | Just One More Spell | 387544 | [387544-just-one-more-spell.json](./387544-just-one-more-spell.json) |
 | Just one, must choose | 135050 | [135050-just-one-must-choose.json](./135050-just-one-must-choose.json) |
@@ -4750,7 +4743,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Turn Right | 246252 | [246252-just-turn-right.json](./246252-just-turn-right.json) |
 | Just Two | 299732 | [299732-just-two.json](./299732-just-two.json) |
 | Just Until Morning | 421868 | [421868-just-until-morning.json](./421868-just-until-morning.json) |
-| Just Up: 2D Platformer | 424418 | [424418-just-up-2d-platformer.json](./424418-just-up-2d-platformer.json) |
 | Just Upstream | 197483 | [197483-just-upstream.json](./197483-just-upstream.json) |
 | Just Us | 54760 | [54760-just-us.json](./54760-just-us.json) |
 | Just Volleyball | 419607 | [419607-just-volleyball.json](./419607-just-volleyball.json) |
