@@ -10173,6 +10173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wrath of the Violent Vicar | 284552 | [284552-wrath-of-the-violent-vicar.json](./284552-wrath-of-the-violent-vicar.json) |
 | Wrath of Thor | 115238 | [115238-wrath-of-thor.json](./115238-wrath-of-thor.json) |
 | Wrath of Towers | 294383 | [294383-wrath-of-towers.json](./294383-wrath-of-towers.json) |
+| Wrath of Zog | 435781 | [435781-wrath-of-zog.json](./435781-wrath-of-zog.json) |
 | Wrath Rally | 184934 | [184934-wrath-rally.json](./184934-wrath-rally.json) |
 | Wrath: Aeon of Ruin | 115873 | [115873-wrath-aeon-of-ruin.json](./115873-wrath-aeon-of-ruin.json) |
 | Wrath: Aeon of Ruin VR - Brutal Edition | 313772 | [313772-wrath-aeon-of-ruin-vr-brutal-edition.json](./313772-wrath-aeon-of-ruin-vr-brutal-edition.json) |
