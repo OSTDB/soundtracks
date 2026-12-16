@@ -6416,6 +6416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the past Collection | 177053 | [177053-escape-the-past-collection.json](./177053-escape-the-past-collection.json) |
 | Escape the Playground | 421881 | [421881-escape-the-playground.json](./421881-escape-the-playground.json) |
 | Escape the Prison: 3 Days to Freedom | 248657 | [248657-escape-the-prison-3-days-to-freedom.json](./248657-escape-the-prison-3-days-to-freedom.json) |
+| Escape the Pyramid | 435123 | [435123-escape-the-pyramid.json](./435123-escape-the-pyramid.json) |
 | Escape the Quack | 332986 | [332986-escape-the-quack.json](./332986-escape-the-quack.json) |
 | Escape the Reef | 315249 | [315249-escape-the-reef.json](./315249-escape-the-reef.json) |
 | Escape the Riddlerock Ruins | 388781 | [388781-escape-the-riddlerock-ruins.json](./388781-escape-the-riddlerock-ruins.json) |
@@ -6858,6 +6859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal City | 90889 | [90889-eternal-city.json](./90889-eternal-city.json) |
 | Eternal Cocoon | 320095 | [320095-eternal-cocoon.json](./320095-eternal-cocoon.json) |
 | Eternal Concord | 122000 | [122000-eternal-concord.json](./122000-eternal-concord.json) |
+| Eternal Conquest | 435089 | [435089-eternal-conquest.json](./435089-eternal-conquest.json) |
 | Eternal Curse | 399019 | [399019-eternal-curse.json](./399019-eternal-curse.json) |
 | Eternal Cycle | 148908 | [148908-eternal-cycle.json](./148908-eternal-cycle.json) |
 | Eternal Damnation | 262265 | [262265-eternal-damnation.json](./262265-eternal-damnation.json) |
