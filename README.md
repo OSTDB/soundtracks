@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,114" src="https://img.shields.io/badge/soundtracks-4%2C114-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,631" src="https://img.shields.io/badge/games-3%2C631-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 363,654" src="https://img.shields.io/badge/missing-363%2C654-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 362,591" src="https://img.shields.io/badge/missing-362%2C591-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/all-those-dungeons-in-alvas-head"><img src="https://i.scdn.co/image/ab67616d0000b273fbae8cf8c13faaece63be6b5" width="120" height="120" alt="" /></a><br /><sub><b>All Those Dungeons in Alva's Head</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trollheim-gnomes"><img src="https://i.scdn.co/image/ab67616d0000b27339e51eea19cae0653fb51498" width="120" height="120" alt="" /></a><br /><sub><b>Trollheim: Gnomes</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mini-bash"><img src="https://i.scdn.co/image/ab67616d0000b273a4300e1f9cb8b29ae6d7c79f" width="120" height="120" alt="" /></a><br /><sub><b>Mini Bash</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/projectopia-world"><img src="https://i.scdn.co/image/ab67616d0000b273c8f2623556b477e9a57f0063" width="120" height="120" alt="" /></a><br /><sub><b>Projectopia World</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/just-one-bite"><img src="https://i.scdn.co/image/ab67616d0000b2739a2ceea25a45edd2348cc931" width="120" height="120" alt="" /></a><br /><sub><b>Just One Bite</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kyoumei"><img src="https://i.scdn.co/image/ab67616d0000b2737630d214bf41d1b829e5083c" width="120" height="120" alt="" /></a><br /><sub><b>Kyoumei</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fractured"><img src="https://i.scdn.co/image/ab67616d0000b273874334dc12b6ee77a1e8892f" width="120" height="120" alt="" /></a><br /><sub><b>Fractured</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/golden-trivia-show"><img src="https://i.scdn.co/image/ab67616d0000b273e586629ab63d6cd3f4ed8a2f" width="120" height="120" alt="" /></a><br /><sub><b>Golden Trivia Show</b></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fractured"><img src="https://i.scdn.co/image/ab67616d0000b273874334dc12b6ee77a1e8892f" width="120" height="120" alt="" /></a><br /><sub><b>Fractured</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/golden-trivia-show"><img src="https://i.scdn.co/image/ab67616d0000b273e586629ab63d6cd3f4ed8a2f" width="120" height="120" alt="" /></a><br /><sub><b>Golden Trivia Show</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/escape-the-cabin"><img src="https://i.scdn.co/image/ab67616d0000b273dbf1137cfcc4caeed75a58fb" width="120" height="120" alt="" /></a><br /><sub><b>Escape: The Cabin</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/black-market-space-station-shop-simulator"><img src="https://i.scdn.co/image/ab67616d0000b2732bf068abdc01bd6f6621e916" width="120" height="120" alt="" /></a><br /><sub><b>Black Market Space Station Shop Simulator</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ace-academy"><img src="https://i.scdn.co/image/ab67616d0000b27351a0e8c348f2143f4d9d779b" width="120" height="120" alt="" /></a><br /><sub><b>Ace Academy</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/reflect89"><img src="https://i.scdn.co/image/ab67616d0000b273722003e8284764eb8f5e11e9" width="120" height="120" alt="" /></a><br /><sub><b>Reflect89</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lethal-ape"><img src="https://i.scdn.co/image/ab67616d0000b27335f6839dee7e92aed2a11271" width="120" height="120" alt="" /></a><br /><sub><b>Lethal Ape</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/project-android"><img src="https://i.scdn.co/image/ab67616d0000b2736c6d78d4e456c0ebc8c56fb4" width="120" height="120" alt="" /></a><br /><sub><b>Project Android</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (363,654 games).
+More in **[missing/](missing/README.md)** (362,591 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,114 soundtracks &middot; last updated 2026-12-16T07:55:53.827Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,114 soundtracks &middot; last updated 2026-12-16T12:41:08.565Z</sub>
