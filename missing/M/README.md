@@ -4019,6 +4019,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | March of War Face Off | 60321 | [60321-march-of-war-face-off.json](./60321-march-of-war-face-off.json) |
 | March of War: StormSiege | 170494 | [170494-march-of-war-stormsiege.json](./170494-march-of-war-stormsiege.json) |
 | March on Oz | 62941 | [62941-march-on-oz.json](./62941-march-on-oz.json) |
+| March Out! | 435302 | [435302-march-out.json](./435302-march-out.json) |
 | March to a Million | 56730 | [56730-march-to-a-million.json](./56730-march-to-a-million.json) |
 | March to the Heart | 349313 | [349313-march-to-the-heart.json](./349313-march-to-the-heart.json) |
 | March, March! European Warfare | 242962 | [242962-march-march-european-warfare.json](./242962-march-march-european-warfare.json) |
@@ -9910,6 +9911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memento Mori 2 | 16529 | [16529-memento-mori-2.json](./16529-memento-mori-2.json) |
 | Memento Mori II | 141064 | [141064-memento-mori-ii.json](./141064-memento-mori-ii.json) |
 | Memento of Spring | 80923 | [80923-memento-of-spring.json](./80923-memento-of-spring.json) |
+| Memento Reverse | 435217 | [435217-memento-reverse.json](./435217-memento-reverse.json) |
 | Memento Vivere | 161355 | [161355-memento-vivere.json](./161355-memento-vivere.json) |
 | Memento*Fragment | 410256 | [410256-memento-fragment.json](./410256-memento-fragment.json) |
 | Mementos | 201629 | [201629-mementos.json](./201629-mementos.json) |
@@ -15411,6 +15413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mirror's Edge: Pure Time Trials | 344631 | [344631-mirrors-edge-pure-time-trials.json](./344631-mirrors-edge-pure-time-trials.json) |
 | Mirrorama | 186824 | [186824-mirrorama.json](./186824-mirrorama.json) |
 | Mirrorama | 421415 | [421415-mirrorama.json](./421415-mirrorama.json) |
+| MirrorBullet | 435285 | [435285-mirrorbullet.json](./435285-mirrorbullet.json) |
 | Mirrored | 128712 | [128712-mirrored.json](./128712-mirrored.json) |
 | Mirrored Maze | 403655 | [403655-mirrored-maze.json](./403655-mirrored-maze.json) |
 | Mirrored Maze 2 | 403656 | [403656-mirrored-maze-2.json](./403656-mirrored-maze-2.json) |
