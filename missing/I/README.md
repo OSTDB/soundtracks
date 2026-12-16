@@ -393,6 +393,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Have an Adventure House | 417345 | [417345-i-have-an-adventure-house.json](./417345-i-have-an-adventure-house.json) |
 | I Have an Item | 384113 | [384113-i-have-an-item.json](./384113-i-have-an-item.json) |
 | I Have Been There Twice | 274282 | [274282-i-have-been-there-twice.json](./274282-i-have-been-there-twice.json) |
+| I Have Bingo but Cannot Scream | 436047 | [436047-i-have-bingo-but-cannot-scream.json](./436047-i-have-bingo-but-cannot-scream.json) |
 | I Have Died | 375956 | [375956-i-have-died.json](./375956-i-have-died.json) |
 | I Have Hired This Anime Girl to Talk to You | 275003 | [275003-i-have-hired-this-anime-girl-to-talk-to-you.json](./275003-i-have-hired-this-anime-girl-to-talk-to-you.json) |
 | I have lived | 128125 | [128125-i-have-lived.json](./128125-i-have-lived.json) |
@@ -6707,6 +6708,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Runner Robot | 251332 | [251332-iron-runner-robot.json](./251332-iron-runner-robot.json) |
 | Iron Saga | 138898 | [138898-iron-saga.json](./138898-iron-saga.json) |
 | Iron Saga VS | 273641 | [273641-iron-saga-vs.json](./273641-iron-saga-vs.json) |
+| Iron Sanctuary | 436013 | [436013-iron-sanctuary.json](./436013-iron-sanctuary.json) |
 | Iron Sea | 44679 | [44679-iron-sea.json](./44679-iron-sea.json) |
 | Iron Sea Frontier Defenders TD | 89015 | [89015-iron-sea-frontier-defenders-td.json](./89015-iron-sea-frontier-defenders-td.json) |
 | Iron Sea: The West Coast | 157571 | [157571-iron-sea-the-west-coast.json](./157571-iron-sea-the-west-coast.json) |
