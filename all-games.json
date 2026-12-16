@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T13:35:55.407Z",
-  "total_soundtracks": 4115,
+  "generated_at": "2026-12-16T13:55:55.936Z",
+  "total_soundtracks": 4116,
   "games": [
     {
       "igdb_id": 292844,
@@ -11133,7 +11133,7 @@
         {
           "album_name": "Deep Frost (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3u71HoWOfMJjRpJPhQZ62l",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/deep-frost-video-game-soundtrack-ep/6826436360",
           "album_link_url": ""
         }
       ]
@@ -30990,6 +30990,20 @@
           "album_name": "Oil Rush (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2zbbEPkXQ6BS9M56UnS9rx",
           "apple_music_url": "https://music.apple.com/us/album/oil-rush-original-game-soundtrack/1553386048",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 422522,
+      "game_name": "Oink Splash Party",
+      "game_url": "https://ostdb.net/games/oink-splash-party",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733395a6f47dbef4330bf23f58",
+      "albums": [
+        {
+          "album_name": "Oink Splash Party (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7iaWruKokJy3Vc1YO9qPSY",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
