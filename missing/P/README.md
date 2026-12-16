@@ -3849,6 +3849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paws of Fury | 181342 | [181342-paws-of-fury.json](./181342-paws-of-fury.json) |
 | Paws on the Sand: Lionessy Sins | 149699 | [149699-paws-on-the-sand-lionessy-sins.json](./149699-paws-on-the-sand-lionessy-sins.json) |
 | Paws Per Minute | 383163 | [383163-paws-per-minute.json](./383163-paws-per-minute.json) |
+| Paws vs Power | 435780 | [435780-paws-vs-power.json](./435780-paws-vs-power.json) |
 | Paws: A Shelter 2 Game | 17007 | [17007-paws-a-shelter-2-game.json](./17007-paws-a-shelter-2-game.json) |
 | Paws: A Shelter 2 Game - Pitter Patter Edition | 154943 | [154943-paws-a-shelter-2-game-pitter-patter-edition.json](./154943-paws-a-shelter-2-game-pitter-patter-edition.json) |
 | Pawsecuted | 201418 | [201418-pawsecuted.json](./201418-pawsecuted.json) |
