@@ -1293,6 +1293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Railed Up | 254780 | [254780-railed-up.json](./254780-railed-up.json) |
 | Railfan | 10741 | [10741-railfan.json](./10741-railfan.json) |
 | Railfan: Taiwan High Speed Rail | 10742 | [10742-railfan-taiwan-high-speed-rail.json](./10742-railfan-taiwan-high-speed-rail.json) |
+| RailGame | 435804 | [435804-railgame.json](./435804-railgame.json) |
 | RailGods of Hysterra | 320119 | [320119-railgods-of-hysterra.json](./320119-railgods-of-hysterra.json) |
 | Railgrade | 143402 | [143402-railgrade.json](./143402-railgrade.json) |
 | Railgun | 110250 | [110250-railgun.json](./110250-railgun.json) |
@@ -3771,6 +3772,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaper Survivors | 292908 | [292908-reaper-survivors.json](./292908-reaper-survivors.json) |
 | Reaper: Tale of a Pale Swordsman | 16916 | [16916-reaper-tale-of-a-pale-swordsman.json](./16916-reaper-tale-of-a-pale-swordsman.json) |
 | Reaper's Awakening! | 363896 | [363896-reapers-awakening.json](./363896-reapers-awakening.json) |
+| Reaper's Bureau: Files of Life and Death | 435786 | [435786-reapers-bureau-files-of-life-and-death.json](./435786-reapers-bureau-files-of-life-and-death.json) |
 | Reaper's Goodbye | 297559 | [297559-reapers-goodbye.json](./297559-reapers-goodbye.json) |
 | Reaper's Interin Program | 292639 | [292639-reapers-interin-program.json](./292639-reapers-interin-program.json) |
 | Reaper's Isle | 255968 | [255968-reapers-isle.json](./255968-reapers-isle.json) |
