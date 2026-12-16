@@ -4289,6 +4289,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scriptur | 190225 | [190225-scriptur.json](./190225-scriptur.json) |
 | Scripture | 192574 | [192574-scripture.json](./192574-scripture.json) |
 | Scrivalry | 58129 | [58129-scrivalry.json](./58129-scrivalry.json) |
+| Scriven Mage | 435773 | [435773-scriven-mage.json](./435773-scriven-mage.json) |
 | Scriver: A Word Game | 402115 | [402115-scriver-a-word-game.json](./402115-scriver-a-word-game.json) |
 | SCRMNN | 282769 | [282769-scrmnn.json](./282769-scrmnn.json) |
 | Scroll Driver Lite | 232157 | [232157-scroll-driver-lite.json](./232157-scroll-driver-lite.json) |
@@ -11860,6 +11861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Signals | 169495 | [169495-signals.json](./169495-signals.json) |
 | Signals of Chaos | 195007 | [195007-signals-of-chaos.json](./195007-signals-of-chaos.json) |
 | SignaNota | 341991 | [341991-signanota.json](./341991-signanota.json) |
+| Signarchy | 435779 | [435779-signarchy.json](./435779-signarchy.json) |
 | Signatory: Chouinsha | 66285 | [66285-signatory-chouinsha.json](./66285-signatory-chouinsha.json) |
 | Signature | 257073 | [257073-signature.json](./257073-signature.json) |
 | Signed and Sealed With a Kiss: Expansion Pack | 168521 | [168521-signed-and-sealed-with-a-kiss-expansion-pack.json](./168521-signed-and-sealed-with-a-kiss-expansion-pack.json) |
@@ -20158,6 +20160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonic Omens | 147512 | [147512-sonic-omens.json](./147512-sonic-omens.json) |
 | Sonic on Angel Island | 302960 | [302960-sonic-on-angel-island.json](./302960-sonic-on-angel-island.json) |
 | Sonic On Rush | 321066 | [321066-sonic-on-rush.json](./321066-sonic-on-rush.json) |
+| Sonic on Yoshi's Island | 435880 | [435880-sonic-on-yoshis-island.json](./435880-sonic-on-yoshis-island.json) |
 | Sonic One-Shot | 324700 | [324700-sonic-one-shot.json](./324700-sonic-one-shot.json) |
 | Sonic Origins | 150007 | [150007-sonic-origins.json](./150007-sonic-origins.json) |
 | Sonic Origins 2 | 370120 | [370120-sonic-origins-2.json](./370120-sonic-origins-2.json) |
@@ -31006,6 +31009,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stop Burying Me Alive, Beautiful! | 270154 | [270154-stop-burying-me-alive-beautiful.json](./270154-stop-burying-me-alive-beautiful.json) |
 | Stop Cats | 116739 | [116739-stop-cats.json](./116739-stop-cats.json) |
 | Stop Dead | 254037 | [254037-stop-dead.json](./254037-stop-dead.json) |
+| Stop Disasters | 435864 | [435864-stop-disasters.json](./435864-stop-disasters.json) |
 | Stop Robots | 99858 | [99858-stop-robots.json](./99858-stop-robots.json) |
 | Stop Rod | 291204 | [291204-stop-rod.json](./291204-stop-rod.json) |
 | Stop Sign Sprint | 263371 | [263371-stop-sign-sprint.json](./263371-stop-sign-sprint.json) |
@@ -36570,6 +36574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Timeless Rendezvous | 382413 | [382413-super-mario-timeless-rendezvous.json](./382413-super-mario-timeless-rendezvous.json) |
 | Super Mario Toxic Tension | 314110 | [314110-super-mario-toxic-tension.json](./314110-super-mario-toxic-tension.json) |
 | Super Mario Treasure World | 368158 | [368158-super-mario-treasure-world.json](./368158-super-mario-treasure-world.json) |
+| Super Mario Truck | 435870 | [435870-super-mario-truck.json](./435870-super-mario-truck.json) |
 | Super Mario Turd Collection | 322698 | [322698-super-mario-turd-collection.json](./322698-super-mario-turd-collection.json) |
 | Super Mario Ultimate | 259908 | [259908-super-mario-ultimate.json](./259908-super-mario-ultimate.json) |
 | Super Mario UniMaker | 227625 | [227625-super-mario-unimaker.json](./227625-super-mario-unimaker.json) |
@@ -37725,6 +37730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Smash T.V. | 218750 | [218750-super-smash-t-v.json](./218750-super-smash-t-v.json) |
 | Super Smash the Office | 174839 | [174839-super-smash-the-office.json](./174839-super-smash-the-office.json) |
 | Super Smash War | 390279 | [390279-super-smash-war.json](./390279-super-smash-war.json) |
+| Super Smash X | 435877 | [435877-super-smash-x.json](./435877-super-smash-x.json) |
 | Super Smiling Dungeon | 384447 | [384447-super-smiling-dungeon.json](./384447-super-smiling-dungeon.json) |
 | Super Snail | 260198 | [260198-super-snail.json](./260198-super-snail.json) |
 | Super Snake | 71997 | [71997-super-snake.json](./71997-super-snake.json) |
