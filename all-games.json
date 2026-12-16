@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T00:36:05.518Z",
-  "total_soundtracks": 4108,
+  "generated_at": "2026-12-16T02:05:57.559Z",
+  "total_soundtracks": 4109,
   "games": [
     {
       "igdb_id": 292844,
@@ -5599,7 +5599,7 @@
         {
           "album_name": "Black Market Space Station Shop Simulator (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2griZEmOspuXA7NGdOFXyB",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/black-market-space-station-shop-simulator-game-soundtrack/6826027958",
           "album_link_url": ""
         }
       ]
@@ -16987,7 +16987,7 @@
         {
           "album_name": "Fractured (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7xfwc6AkrdE6FZHHqtLzNt",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/fractured-original-game-soundtrack/6824272530",
           "album_link_url": ""
         }
       ]
@@ -18573,7 +18573,7 @@
         {
           "album_name": "Golden Trivia Show (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6XFZXTlw3hZhrFia8TShW1",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/golden-trivia-show-original-soundtrack/6845644535",
           "album_link_url": ""
         }
       ]
@@ -24078,6 +24078,20 @@
           "album_name": "Kynseed (Music from the Early Access version of the game)",
           "spotify_url": "https://open.spotify.com/album/7CFzzKrmq3jJLzXfqp0TFY",
           "apple_music_url": "https://music.apple.com/us/album/kynseed-music-from-the-early-access-version-of-the-game/1655085343",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 424457,
+      "game_name": "Kyoumei",
+      "game_url": "https://ostdb.net/games/kyoumei",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737630d214bf41d1b829e5083c",
+      "albums": [
+        {
+          "album_name": "Kyoumei Original Soundtrack 1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/35tRQtKCzgKJhjXEg3OqIl",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
