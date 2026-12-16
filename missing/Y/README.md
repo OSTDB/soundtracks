@@ -692,6 +692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yī Jiàn Zhǎn Xiān | 165724 | [165724-yi-jian-zhan-xian.json](./165724-yi-jian-zhan-xian.json) |
 | Yì Shìjiè Wúlítóu Shēnghuó 2 | 367429 | [367429-yi-shijie-wulitou-shenghuo-2.json](./367429-yi-shijie-wulitou-shenghuo-2.json) |
 | Yi Xian: The Cultivation Card Game | 205717 | [205717-yi-xian-the-cultivation-card-game.json](./205717-yi-xian-the-cultivation-card-game.json) |
+| Yìcháng Qíngxù Huíshōuzǔ | 435853 | [435853-yichang-qingxu-huishouzu.json](./435853-yichang-qingxu-huishouzu.json) |
 | Yie Ar Kung-Fu | 18170 | [18170-yie-ar-kung-fu.json](./18170-yie-ar-kung-fu.json) |
 | Yie Ar Kung-Fu | 239171 | [239171-yie-ar-kung-fu.json](./239171-yie-ar-kung-fu.json) |
 | Yie Ar Kung-Fu | 311028 | [311028-yie-ar-kung-fu.json](./311028-yie-ar-kung-fu.json) |
@@ -955,6 +956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokiyo | 399855 | [399855-yokiyo.json](./399855-yokiyo.json) |
 | Yokiyo | 399856 | [399856-yokiyo.json](./399856-yokiyo.json) |
 | Yoko | 277754 | [277754-yoko.json](./277754-yoko.json) |
+| Yoko | 435822 | [435822-yoko.json](./435822-yoko.json) |
 | Yoko & Yuki: Dr. Rat's Revenge | 147271 | [147271-yoko-and-yuki-dr-rats-revenge.json](./147271-yoko-and-yuki-dr-rats-revenge.json) |
 | Yoko no Hanashi | 386997 | [386997-yoko-no-hanashi.json](./386997-yoko-no-hanashi.json) |
 | Yoko Redux | 185449 | [185449-yoko-redux.json](./185449-yoko-redux.json) |
