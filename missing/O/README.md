@@ -853,6 +853,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odysseus Kosmos and his Robot Quest: Episode 4 | 171524 | [171524-odysseus-kosmos-and-his-robot-quest-episode-4.json](./171524-odysseus-kosmos-and-his-robot-quest-episode-4.json) |
 | Odysseus Kosmos and his Robot Quest: Episode 5 | 171515 | [171515-odysseus-kosmos-and-his-robot-quest-episode-5.json](./171515-odysseus-kosmos-and-his-robot-quest-episode-5.json) |
 | Odysseus: Long Way Home | 35748 | [35748-odysseus-long-way-home.json](./35748-odysseus-long-way-home.json) |
+| Odysseus' 13th Ship | 435802 | [435802-odysseus-13th-ship.json](./435802-odysseus-13th-ship.json) |
 | Odyssey | 12706 | [12706-odyssey.json](./12706-odyssey.json) |
 | Odyssey | 274168 | [274168-odyssey.json](./274168-odyssey.json) |
 | Odyssey | 30443 | [30443-odyssey.json](./30443-odyssey.json) |
@@ -4282,6 +4283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit-X | 148579 | [148579-orbit-x.json](./148579-orbit-x.json) |
 | Orbit: Playing with Gravity | 30651 | [30651-orbit-playing-with-gravity.json](./30651-orbit-playing-with-gravity.json) |
 | Orbit: Satellite Defense | 83942 | [83942-orbit-satellite-defense.json](./83942-orbit-satellite-defense.json) |
+| Orbit: Twin Lanes | 435872 | [435872-orbit-twin-lanes.json](./435872-orbit-twin-lanes.json) |
 | Orbit.Industries | 194457 | [194457-orbit-industries.json](./194457-orbit-industries.json) |
 | Orbit's Grocery | 407796 | [407796-orbits-grocery.json](./407796-orbits-grocery.json) |
 | Orbita | 404659 | [404659-orbita.json](./404659-orbita.json) |
