@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T07:55:59.980Z",
-  "total_soundtracks": 4114,
+  "generated_at": "2026-12-16T13:35:55.407Z",
+  "total_soundtracks": 4115,
   "games": [
     {
       "igdb_id": 292844,
@@ -1753,7 +1753,7 @@
         {
           "album_name": "All those dungeons in Alva's head (Original game soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25SMXRCKVwjNcEeL9GjtGg",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/all-those-dungeons-in-alvas-head-original-game-soundtrack/6829461776",
           "album_link_url": ""
         }
       ]
@@ -11120,6 +11120,20 @@
           "album_name": "Deep Diving Simulator (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7DyMw2mjAsb6rV71RnrKvC",
           "apple_music_url": "https://music.apple.com/us/album/deep-diving-simulator-original-game-soundtrack-ep/1547793061",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 422599,
+      "game_name": "Deep Frost",
+      "game_url": "https://ostdb.net/games/deep-frost",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e4f58b65fb597fe19694b749",
+      "albums": [
+        {
+          "album_name": "Deep Frost (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3u71HoWOfMJjRpJPhQZ62l",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
