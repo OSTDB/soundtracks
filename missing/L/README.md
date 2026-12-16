@@ -390,7 +390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Labyrinth of Chaos | 237028 | [237028-labyrinth-of-chaos.json](./237028-labyrinth-of-chaos.json) |
 | Labyrinth of Crete | 25327 | [25327-labyrinth-of-crete.json](./25327-labyrinth-of-crete.json) |
 | Labyrinth of death | 191177 | [191177-labyrinth-of-death.json](./191177-labyrinth-of-death.json) |
-| Labyrinth of Doom | 424746 | [424746-labyrinth-of-doom.json](./424746-labyrinth-of-doom.json) |
 | Labyrinth of Eclipse | 314301 | [314301-labyrinth-of-eclipse.json](./314301-labyrinth-of-eclipse.json) |
 | Labyrinth of Galleria: Coven of Dusk - Limited Edition | 166257 | [166257-labyrinth-of-galleria-coven-of-dusk-limited-edition.json](./166257-labyrinth-of-galleria-coven-of-dusk-limited-edition.json) |
 | Labyrinth of Galleria: The Moon Society | 126008 | [126008-labyrinth-of-galleria-the-moon-society.json](./126008-labyrinth-of-galleria-the-moon-society.json) |
@@ -590,7 +589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ladybugs and Storm | 236736 | [236736-ladybugs-and-storm.json](./236736-ladybugs-and-storm.json) |
 | Ladybugs Lines | 54170 | [54170-ladybugs-lines.json](./54170-ladybugs-lines.json) |
 | Ladykiller in a Bind | 25572 | [25572-ladykiller-in-a-bind.json](./25572-ladykiller-in-a-bind.json) |
-| Ladykiller in a Bind: Ladykiller Unleashed | 424650 | [424650-ladykiller-in-a-bind-ladykiller-unleashed.json](./424650-ladykiller-in-a-bind-ladykiller-unleashed.json) |
 | Ladylike | 152769 | [152769-ladylike.json](./152769-ladylike.json) |
 | Laedomanes | 142094 | [142094-laedomanes.json](./142094-laedomanes.json) |
 | Laetus. | 198297 | [198297-laetus.json](./198297-laetus.json) |
@@ -1424,7 +1422,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Command: Extra Mode Pack | 263287 | [263287-last-command-extra-mode-pack.json](./263287-last-command-extra-mode-pack.json) |
 | Last Command: Scream Fest pack | 263039 | [263039-last-command-scream-fest-pack.json](./263039-last-command-scream-fest-pack.json) |
 | Last Contingency | 152902 | [152902-last-contingency.json](./152902-last-contingency.json) |
-| Last Core | 424718 | [424718-last-core.json](./424718-last-core.json) |
 | Last Course | 356289 | [356289-last-course.json](./356289-last-course.json) |
 | Last Crash | 209299 | [209299-last-crash.json](./209299-last-crash.json) |
 | Last Dawn | 236847 | [236847-last-dawn.json](./236847-last-dawn.json) |
@@ -1623,7 +1620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Man | 149160 | [149160-last-man.json](./149160-last-man.json) |
 | Last Man | 273462 | [273462-last-man.json](./273462-last-man.json) |
 | Last Man Kicking | 185195 | [185195-last-man-kicking.json](./185195-last-man-kicking.json) |
-| Last Man Running | 424653 | [424653-last-man-running.json](./424653-last-man-running.json) |
 | Last Man Sitting | 76091 | [76091-last-man-sitting.json](./76091-last-man-sitting.json) |
 | Last Man Standing Coop | 217573 | [217573-last-man-standing-coop.json](./217573-last-man-standing-coop.json) |
 | Last Man Standing Coop: A Doom 3 Coop Mod | 301959 | [301959-last-man-standing-coop-a-doom-3-coop-mod.json](./301959-last-man-standing-coop-a-doom-3-coop-mod.json) |
@@ -1741,7 +1737,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Shot | 160278 | [160278-last-shot.json](./160278-last-shot.json) |
 | Last Signal | 257982 | [257982-last-signal.json](./257982-last-signal.json) |
 | Last Signal | 395151 | [395151-last-signal.json](./395151-last-signal.json) |
-| Last Signal | 424206 | [424206-last-signal.json](./424206-last-signal.json) |
 | Last Sinner | 187164 | [187164-last-sinner.json](./187164-last-sinner.json) |
 | Last Slice | 131674 | [131674-last-slice.json](./131674-last-slice.json) |
 | Last Solace | 417027 | [417027-last-solace.json](./417027-last-solace.json) |
@@ -2682,7 +2677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leashed Soul - Survive & Rebuild Beydo Block World | 38046 | [38046-leashed-soul-survive-and-rebuild-beydo-block-world.json](./38046-leashed-soul-survive-and-rebuild-beydo-block-world.json) |
 | Leashed Soul: Survive & Rebuild Beydo Block World | 38044 | [38044-leashed-soul-survive-and-rebuild-beydo-block-world.json](./38044-leashed-soul-survive-and-rebuild-beydo-block-world.json) |
 | Leather | 105814 | [105814-leather.json](./105814-leather.json) |
-| Leather Atelier | 424377 | [424377-leather-atelier.json](./424377-leather-atelier.json) |
 | Leather Goddesses of Phobos | 12174 | [12174-leather-goddesses-of-phobos.json](./12174-leather-goddesses-of-phobos.json) |
 | Leather Goddesses of Phobos 2: Gas Pump Girls Meet the Pulsating Inconvenience from Planet X! | 14558 | [14558-leather-goddesses-of-phobos-2-gas-pump-girls-meet-the-pulsating-inconvenience-from-planet-x.json](./14558-leather-goddesses-of-phobos-2-gas-pump-girls-meet-the-pulsating-inconvenience-from-planet-x.json) |
 | Leatherneck | 12661 | [12661-leatherneck.json](./12661-leatherneck.json) |
@@ -3379,7 +3373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legends of the Lost Realm I: The Gathering of Heroes | 57410 | [57410-legends-of-the-lost-realm-i-the-gathering-of-heroes.json](./57410-legends-of-the-lost-realm-i-the-gathering-of-heroes.json) |
 | Legends of the Mist | 201863 | [201863-legends-of-the-mist.json](./201863-legends-of-the-mist.json) |
 | Legends of the Past | 208392 | [208392-legends-of-the-past.json](./208392-legends-of-the-past.json) |
-| Legends of the Pitch | 424698 | [424698-legends-of-the-pitch.json](./424698-legends-of-the-pitch.json) |
 | Legends of the Round Table | 287791 | [287791-legends-of-the-round-table.json](./287791-legends-of-the-round-table.json) |
 | Legends of the Shadows | 208391 | [208391-legends-of-the-shadows.json](./208391-legends-of-the-shadows.json) |
 | Legends of the Universe - Cosmic Bounty | 75953 | [75953-legends-of-the-universe-cosmic-bounty.json](./75953-legends-of-the-universe-cosmic-bounty.json) |
@@ -4575,7 +4568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LetMeOut | 275991 | [275991-letmeout.json](./275991-letmeout.json) |
 | LetMeSee | 406295 | [406295-letmesee.json](./406295-letmesee.json) |
 | Léto s Oskarem | 257588 | [257588-leto-s-oskarem.json](./257588-leto-s-oskarem.json) |
-| Letrazo | 424194 | [424194-letrazo.json](./424194-letrazo.json) |
 | Letreco | 186524 | [186524-letreco.json](./186524-letreco.json) |
 | Letris 4 | 233103 | [233103-letris-4.json](./233103-letris-4.json) |
 | Letris Power: Word puzzle game | 89239 | [89239-letris-power-word-puzzle-game.json](./89239-letris-power-word-puzzle-game.json) |
@@ -4743,7 +4735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Levelup With 100 Cyber Girlfriend | 383921 | [383921-levelup-with-100-cyber-girlfriend.json](./383921-levelup-with-100-cyber-girlfriend.json) |
 | Levenium | 189262 | [189262-levenium.json](./189262-levenium.json) |
 | Lever Simulator: Multiplayer | 291317 | [291317-lever-simulator-multiplayer.json](./291317-lever-simulator-multiplayer.json) |
-| Leverage Real Estate Simulator | 424635 | [424635-leverage-real-estate-simulator.json](./424635-leverage-real-estate-simulator.json) |
 | Leveron Space | 32761 | [32761-leveron-space.json](./32761-leveron-space.json) |
 | Levers | 226536 | [226536-levers.json](./226536-levers.json) |
 | Levers | 46804 | [46804-levers.json](./46804-levers.json) |
@@ -4877,7 +4868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liam's Journey | 211686 | [211686-liams-journey.json](./211686-liams-journey.json) |
 | Lián Yīxiē Xiǎo Qīngxīn de Lièqí Gùshì | 128313 | [128313-lian-yixie-xiao-qingxin-de-lieqi-gushi.json](./128313-lian-yixie-xiao-qingxin-de-lieqi-gushi.json) |
 | Liàn yǔ wèi xiē zhī yǔ | 367448 | [367448-lian-yu-wei-xie-zhi-yu.json](./367448-lian-yu-wei-xie-zhi-yu.json) |
-| Liàn'ài Zhūjiǎo Fàn | 424523 | [424523-lianai-zhujiao-fan.json](./424523-lianai-zhujiao-fan.json) |
 | Lianhai Billiards Club | 216785 | [216785-lianhai-billiards-club.json](./216785-lianhai-billiards-club.json) |
 | Lianhai Casino | 217048 | [217048-lianhai-casino.json](./217048-lianhai-casino.json) |
 | Lianliankan | 228208 | [228208-lianliankan.json](./228208-lianliankan.json) |
@@ -6304,7 +6294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Link Dragon | 46167 | [46167-link-dragon.json](./46167-link-dragon.json) |
 | Link Lab | 406511 | [406511-link-lab.json](./406511-link-lab.json) |
 | Link Letter | 53275 | [53275-link-letter.json](./53275-link-letter.json) |
-| Link Loop | 424106 | [424106-link-loop.json](./424106-link-loop.json) |
 | Link of Hearts | 208012 | [208012-link-of-hearts.json](./208012-link-of-hearts.json) |
 | Link Penguins | 391224 | [391224-link-penguins.json](./391224-link-penguins.json) |
 | Link PET_EX | 352778 | [352778-link-pet-ex.json](./352778-link-pet-ex.json) |
@@ -6582,7 +6571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LiteracyPlanet: Word Mania | 203372 | [203372-literacyplanet-word-mania.json](./203372-literacyplanet-word-mania.json) |
 | Literalchemy | 399680 | [399680-literalchemy.json](./399680-literalchemy.json) |
 | Literalism | 261463 | [261463-literalism.json](./261463-literalism.json) |
-| Literally A Flying Brick | 424493 | [424493-literally-a-flying-brick.json](./424493-literally-a-flying-brick.json) |
 | Literally Every FNF Mod Ever | 303961 | [303961-literally-every-fnf-mod-ever.json](./303961-literally-every-fnf-mod-ever.json) |
 | Literally Free Will (From Prison) | 180750 | [180750-literally-free-will-from-prison.json](./180750-literally-free-will-from-prison.json) |
 | Literally Just Pixels On A Screen | 340922 | [340922-literally-just-pixels-on-a-screen.json](./340922-literally-just-pixels-on-a-screen.json) |
@@ -8319,7 +8307,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Long Drive Island | 332959 | [332959-long-drive-island.json](./332959-long-drive-island.json) |
 | Long Drive North | 320382 | [320382-long-drive-north.json](./320382-long-drive-north.json) |
 | Long Drop | 204176 | [204176-long-drop.json](./204176-long-drop.json) |
-| Long Exposure | 424552 | [424552-long-exposure.json](./424552-long-exposure.json) |
 | Long Gone | 216609 | [216609-long-gone.json](./216609-long-gone.json) |
 | Long Hike with a Cute Girl | 277103 | [277103-long-hike-with-a-cute-girl.json](./277103-long-hike-with-a-cute-girl.json) |
 | Lóng Hún Dàmàoxiǎn | 367129 | [367129-long-hun-damaoxian.json](./367129-long-hun-damaoxian.json) |
@@ -9664,7 +9651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lostguns | 400627 | [400627-lostguns.json](./400627-lostguns.json) |
 | LostHero | 138248 | [138248-losthero.json](./138248-losthero.json) |
 | LostMagic | 20522 | [20522-lostmagic.json](./20522-lostmagic.json) |
-| LostMan | 424772 | [424772-lostman.json](./424772-lostman.json) |
 | Lostmiao Mjao | 377510 | [377510-lostmiao-mjao.json](./377510-lostmiao-mjao.json) |
 | LostMiner: Build & Craft Game | 298747 | [298747-lostminer-build-and-craft-game.json](./298747-lostminer-build-and-craft-game.json) |
 | Lostria | 157245 | [157245-lostria.json](./157245-lostria.json) |
@@ -10879,7 +10865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luigi's Invasion 2: Mushroom Rebirth | 322897 | [322897-luigis-invasion-2-mushroom-rebirth.json](./322897-luigis-invasion-2-mushroom-rebirth.json) |
 | Luigi's Invasion 3 | 322898 | [322898-luigis-invasion-3.json](./322898-luigis-invasion-3.json) |
 | Luigi's Lost Levels | 314099 | [314099-luigis-lost-levels.json](./314099-luigis-lost-levels.json) |
-| Luigi's Lost Memories | 424164 | [424164-luigis-lost-memories.json](./424164-luigis-lost-memories.json) |
 | Luigi's Mansion | 339799 | [339799-luigis-mansion.json](./339799-luigis-mansion.json) |
 | Luigi's Mansion | 90109 | [90109-luigis-mansion.json](./90109-luigis-mansion.json) |
 | Luigi's Mansion 2 HD | 254328 | [254328-luigis-mansion-2-hd.json](./254328-luigis-mansion-2-hd.json) |
@@ -11010,7 +10995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen. | 124596 | [124596-lumen.json](./124596-lumen.json) |
 | Lumenals | 434069 | [434069-lumenals.json](./434069-lumenals.json) |
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
-| Lumenfall | 424259 | [424259-lumenfall.json](./424259-lumenfall.json) |
 | Lumenia: Malakor's Void | 433584 | [433584-lumenia-malakors-void.json](./433584-lumenia-malakors-void.json) |
 | Lumenile: Found Footage | 274313 | [274313-lumenile-found-footage.json](./274313-lumenile-found-footage.json) |
 | LumenTale: Memories of Trey | 231484 | [231484-lumentale-memories-of-trey.json](./231484-lumentale-memories-of-trey.json) |
