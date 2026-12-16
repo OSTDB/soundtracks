@@ -2751,6 +2751,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kids: Farm Coloring | 147783 | [147783-kids-farm-coloring.json](./147783-kids-farm-coloring.json) |
 | Kids: Farm Puzzle | 154590 | [154590-kids-farm-puzzle.json](./154590-kids-farm-puzzle.json) |
 | Kids: Zoo Puzzle | 215395 | [215395-kids-zoo-puzzle.json](./215395-kids-zoo-puzzle.json) |
+| Kids' Choice Awards 2009: Rescue Blimp | 435803 | [435803-kids-choice-awards-2009-rescue-blimp.json](./435803-kids-choice-awards-2009-rescue-blimp.json) |
 | Kids' Puzzles | 103746 | [103746-kids-puzzles.json](./103746-kids-puzzles.json) |
 | Kids' WB Turkey Day Food Fling | 313270 | [313270-kids-wb-turkey-day-food-fling.json](./313270-kids-wb-turkey-day-food-fling.json) |
 | Kids' World History: Which Side Are You On!? | 420671 | [420671-kids-world-history-which-side-are-you-on.json](./420671-kids-world-history-which-side-are-you-on.json) |
@@ -7080,6 +7081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kuro no Juusan | 112564 | [112564-kuro-no-juusan.json](./112564-kuro-no-juusan.json) |
 | Kuro no Ken | 178243 | [178243-kuro-no-ken.json](./178243-kuro-no-ken.json) |
 | Kuro no Kyoushitsu | 77892 | [77892-kuro-no-kyoushitsu.json](./77892-kuro-no-kyoushitsu.json) |
+| Kuro Oni | 435826 | [435826-kuro-oni.json](./435826-kuro-oni.json) |
 | Kuro survival | 38041 | [38041-kuro-survival.json](./38041-kuro-survival.json) |
 | Kuro Tactics | 154245 | [154245-kuro-tactics.json](./154245-kuro-tactics.json) |
 | Kuro-senpai to Kuroyashiki no Yami ni Mayowanai | 150190 | [150190-kuro-senpai-to-kuroyashiki-no-yami-ni-mayowanai.json](./150190-kuro-senpai-to-kuroyashiki-no-yami-ni-mayowanai.json) |
