@@ -6676,6 +6676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Definitely Sneaky But Not Sneaky | 113182 | [113182-definitely-sneaky-but-not-sneaky.json](./113182-definitely-sneaky-but-not-sneaky.json) |
 | Definya | 273508 | [273508-definya.json](./273508-definya.json) |
 | Deflate | 401335 | [401335-deflate.json](./401335-deflate.json) |
+| Deflate: Qili&Qifu Character Crossover Pack | 435209 | [435209-deflate-qili-and-qifu-character-crossover-pack.json](./435209-deflate-qili-and-qifu-character-crossover-pack.json) |
 | Deflect | 412674 | [412674-deflect.json](./412674-deflect.json) |
 | Deflect Boy | 290942 | [290942-deflect-boy.json](./290942-deflect-boy.json) |
 | Deflection / Simon Says | 69472 | [69472-deflection-simon-says.json](./69472-deflection-simon-says.json) |
@@ -7408,6 +7409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demon Mark: A Russian Saga | 28779 | [28779-demon-mark-a-russian-saga.json](./28779-demon-mark-a-russian-saga.json) |
 | Demon Master Chris | 59827 | [59827-demon-master-chris.json](./59827-demon-master-chris.json) |
 | Demon Night | 288368 | [288368-demon-night.json](./288368-demon-night.json) |
+| Demon of Speed | 435301 | [435301-demon-of-speed.json](./435301-demon-of-speed.json) |
 | Demon of the Dark | 266625 | [266625-demon-of-the-dark.json](./266625-demon-of-the-dark.json) |
 | Demon of the Time | 341545 | [341545-demon-of-the-time.json](./341545-demon-of-the-time.json) |
 | Demon Party | 197847 | [197847-demon-party.json](./197847-demon-party.json) |
@@ -11360,6 +11362,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirt Bikes Super Racing | 88359 | [88359-dirt-bikes-super-racing.json](./88359-dirt-bikes-super-racing.json) |
 | Dirt Dash | 39827 | [39827-dirt-dash.json](./39827-dirt-dash.json) |
 | Dirt Devils | 39448 | [39448-dirt-devils.json](./39448-dirt-devils.json) |
+| Dirt Fishing | 435293 | [435293-dirt-fishing.json](./435293-dirt-fishing.json) |
 | Dirt Fox | 364396 | [364396-dirt-fox.json](./364396-dirt-fox.json) |
 | Dirt Jockey: Heavy Equipment Operator | 43738 | [43738-dirt-jockey-heavy-equipment-operator.json](./43738-dirt-jockey-heavy-equipment-operator.json) |
 | Dirt Journey | 216145 | [216145-dirt-journey.json](./216145-dirt-journey.json) |
@@ -12597,6 +12600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Divina | 293259 | [293259-divina.json](./293259-divina.json) |
 | Divinastros | 306577 | [306577-divinastros.json](./306577-divinastros.json) |
 | Divination | 339102 | [339102-divination.json](./339102-divination.json) |
+| Divination Quest | 435282 | [435282-divination-quest.json](./435282-divination-quest.json) |
 | Divine | 229587 | [229587-divine.json](./229587-divine.json) |
 | Divine Academy | 348713 | [348713-divine-academy.json](./348713-divine-academy.json) |
 | Divine Adventure: Act One | 174121 | [174121-divine-adventure-act-one.json](./174121-divine-adventure-act-one.json) |
@@ -17670,6 +17674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DragonStrike | 5467 | [5467-dragonstrike.json](./5467-dragonstrike.json) |
 | Dragonsweeper | 328076 | [328076-dragonsweeper.json](./328076-dragonsweeper.json) |
 | DragonSwings | 184636 | [184636-dragonswings.json](./184636-dragonswings.json) |
+| DragonSword: Awakening - Familiar: Frost Sky Wolf | 435272 | [435272-dragonsword-awakening-familiar-frost-sky-wolf.json](./435272-dragonsword-awakening-familiar-frost-sky-wolf.json) |
 | Dragontorc | 13610 | [13610-dragontorc.json](./13610-dragontorc.json) |
 | Dragontwin | 328849 | [328849-dragontwin.json](./328849-dragontwin.json) |
 | DragonVale | 22705 | [22705-dragonvale.json](./22705-dragonvale.json) |
