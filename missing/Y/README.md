@@ -706,6 +706,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yin Peach Blossom | 326935 | [326935-yin-peach-blossom.json](./326935-yin-peach-blossom.json) |
 | Yin Yang | 160091 | [160091-yin-yang.json](./160091-yin-yang.json) |
 | Yin Yang | 280673 | [280673-yin-yang.json](./280673-yin-yang.json) |
+| Yin Yang Fun | 435294 | [435294-yin-yang-fun.json](./435294-yin-yang-fun.json) |
 | Yin Yang Space | 197075 | [197075-yin-yang-space.json](./197075-yin-yang-space.json) |
 | Yīn Yuán | 368098 | [368098-yin-yuan.json](./368098-yin-yuan.json) |
 | Yin Yuh | 152629 | [152629-yin-yuh.json](./152629-yin-yuh.json) |
