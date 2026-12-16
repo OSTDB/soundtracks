@@ -13340,6 +13340,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue's Clues: Blue's Treasure Hunt | 138893 | [138893-blues-clues-blues-treasure-hunt.json](./138893-blues-clues-blues-treasure-hunt.json) |
 | Blue's Clues: Meet Blue's Baby Brother | 206460 | [206460-blues-clues-meet-blues-baby-brother.json](./206460-blues-clues-meet-blues-baby-brother.json) |
 | Blue's Clues: Preschool | 23776 | [23776-blues-clues-preschool.json](./23776-blues-clues-preschool.json) |
+| Blue's Clues: What's That Sound? | 435847 | [435847-blues-clues-whats-that-sound.json](./435847-blues-clues-whats-that-sound.json) |
 | Blue's Journey | 39653 | [39653-blues-journey.json](./39653-blues-journey.json) |
 | Blue's Reading Time Activities | 50294 | [50294-blues-reading-time-activities.json](./50294-blues-reading-time-activities.json) |
 | Blue's Room: Blue Talks! | 74005 | [74005-blues-room-blue-talks.json](./74005-blues-room-blue-talks.json) |
@@ -15169,6 +15170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bordercide | 168711 | [168711-bordercide.json](./168711-bordercide.json) |
 | BorderCollie Blaster | 175768 | [175768-bordercollie-blaster.json](./175768-bordercollie-blaster.json) |
 | BorderCollie Game | 393011 | [393011-bordercollie-game.json](./393011-bordercollie-game.json) |
+| Borderflip | 435671 | [435671-borderflip.json](./435671-borderflip.json) |
 | Borderlands 2 : Ultimate Vault Hunter Upgrade Pack | 186627 | [186627-borderlands-2-ultimate-vault-hunter-upgrade-pack.json](./186627-borderlands-2-ultimate-vault-hunter-upgrade-pack.json) |
 | Borderlands 2 : Ultimate Vault Hunter Upgrade Pack 2 | 186628 | [186628-borderlands-2-ultimate-vault-hunter-upgrade-pack-2.json](./186628-borderlands-2-ultimate-vault-hunter-upgrade-pack-2.json) |
 | Borderlands 2 Spawn Multiplier Mod | 228817 | [228817-borderlands-2-spawn-multiplier-mod.json](./228817-borderlands-2-spawn-multiplier-mod.json) |
