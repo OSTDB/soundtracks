@@ -14845,6 +14845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lion King: Platinum Edition - Timon And Pumbaa’s Virtual Safari Jeep Tour | 325092 | [325092-the-lion-king-platinum-edition-timon-and-pumbaa-s-virtual-safari-jeep-tour.json](./325092-the-lion-king-platinum-edition-timon-and-pumbaa-s-virtual-safari-jeep-tour.json) |
 | The Lion King: Timon & Pumbaa | 217955 | [217955-the-lion-king-timon-and-pumbaa.json](./217955-the-lion-king-timon-and-pumbaa.json) |
 | The Lion's Beak, or Six Ways to Not Make a Videogame | 203608 | [203608-the-lions-beak-or-six-ways-to-not-make-a-videogame.json](./203608-the-lions-beak-or-six-ways-to-not-make-a-videogame.json) |
+| The Lion's Path | 435674 | [435674-the-lions-path.json](./435674-the-lions-path.json) |
 | The Lion's Song | 26674 | [26674-the-lions-song.json](./26674-the-lions-song.json) |
 | The Lion's Song: Episode 2 - Anthology | 168343 | [168343-the-lions-song-episode-2-anthology.json](./168343-the-lions-song-episode-2-anthology.json) |
 | The Lion's Song: Episode 3 - Derivation | 168345 | [168345-the-lions-song-episode-3-derivation.json](./168345-the-lions-song-episode-3-derivation.json) |
@@ -23953,6 +23954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tide of Tactics | 412609 | [412609-tide-of-tactics.json](./412609-tide-of-tactics.json) |
 | Tide of the Depths | 421228 | [421228-tide-of-the-depths.json](./421228-tide-of-the-depths.json) |
 | Tide of Thieves | 216501 | [216501-tide-of-thieves.json](./216501-tide-of-thieves.json) |
+| Tide Relay | 435632 | [435632-tide-relay.json](./435632-tide-relay.json) |
 | Tide Up | 194387 | [194387-tide-up.json](./194387-tide-up.json) |
 | Tide: 1927 | 368034 | [368034-tide-1927.json](./368034-tide-1927.json) |
 | Tide: 1932 | 338964 | [338964-tide-1932.json](./338964-tide-1932.json) |
@@ -24005,6 +24007,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Up History | 412000 | [412000-tidy-up-history.json](./412000-tidy-up-history.json) |
 | Tidy up the Backrooms | 420916 | [420916-tidy-up-the-backrooms.json](./420916-tidy-up-the-backrooms.json) |
 | Tidy Up the Backrooms | 419519 | [419519-tidy-up-the-backrooms.json](./419519-tidy-up-the-backrooms.json) |
+| Tidy Up the Christmas Market | 435650 | [435650-tidy-up-the-christmas-market.json](./435650-tidy-up-the-christmas-market.json) |
 | Tidy Up the Flower Shop | 420898 | [420898-tidy-up-the-flower-shop.json](./420898-tidy-up-the-flower-shop.json) |
 | Tidy Up the Halloween Shop | 421266 | [421266-tidy-up-the-halloween-shop.json](./421266-tidy-up-the-halloween-shop.json) |
 | Tidy Up the Town | 419228 | [419228-tidy-up-the-town.json](./419228-tidy-up-the-town.json) |
@@ -36486,6 +36489,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trust Me Bro, I Trade | 384515 | [384515-trust-me-bro-i-trade.json](./384515-trust-me-bro-i-trade.json) |
 | Trust Me, I Got This! | 176660 | [176660-trust-me-i-got-this.json](./176660-trust-me-i-got-this.json) |
 | Trust Me, I Nailed It | 387826 | [387826-trust-me-i-nailed-it.json](./387826-trust-me-i-nailed-it.json) |
+| Trust Me, I'm a Builder | 435684 | [435684-trust-me-im-a-builder.json](./435684-trust-me-im-a-builder.json) |
 | Trust Me, Not Her | 191176 | [191176-trust-me-not-her.json](./191176-trust-me-not-her.json) |
 | Trust No Bunny | 195028 | [195028-trust-no-bunny.json](./195028-trust-no-bunny.json) |
 | Trust No One | 281923 | [281923-trust-no-one.json](./281923-trust-no-one.json) |
