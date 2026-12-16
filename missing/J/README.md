@@ -776,6 +776,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | January Uprising: Strategy Game | 397293 | [397293-january-uprising-strategy-game.json](./397293-january-uprising-strategy-game.json) |
 | Janus VR | 29315 | [29315-janus-vr.json](./29315-janus-vr.json) |
 | Janusz: The Handyman Simulator | 163404 | [163404-janusz-the-handyman-simulator.json](./163404-janusz-the-handyman-simulator.json) |
+| JanuszCorp: CEO Simulator | 435211 | [435211-januszcorp-ceo-simulator.json](./435211-januszcorp-ceo-simulator.json) |
 | Janyang | 435232 | [435232-janyang.json](./435232-janyang.json) |
 | Janyuuki Goku Randa | 44409 | [44409-janyuuki-goku-randa.json](./44409-janyuuki-goku-randa.json) |
 | Japan Food Adventure - Tokyo | 100316 | [100316-japan-food-adventure-tokyo.json](./100316-japan-food-adventure-tokyo.json) |
