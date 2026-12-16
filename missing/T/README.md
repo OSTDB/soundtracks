@@ -35822,7 +35822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trollface Quest: TrollTube | 257811 | [257811-trollface-quest-trolltube.json](./257811-trollface-quest-trolltube.json) |
 | Trollface Quest: Video Games | 259447 | [259447-trollface-quest-video-games.json](./259447-trollface-quest-video-games.json) |
 | Trollface Quest: Video Memes & TV Shows | 259446 | [259446-trollface-quest-video-memes-and-tv-shows.json](./259446-trollface-quest-video-memes-and-tv-shows.json) |
-| Trollheim: Gnomes | 423849 | [423849-trollheim-gnomes.json](./423849-trollheim-gnomes.json) |
 | Trollhop | 432268 | [432268-trollhop.json](./432268-trollhop.json) |
 | Trollhunters: Defenders of Arcadia | 133921 | [133921-trollhunters-defenders-of-arcadia.json](./133921-trollhunters-defenders-of-arcadia.json) |
 | Trollie Wallie | 59288 | [59288-trollie-wallie.json](./59288-trollie-wallie.json) |
