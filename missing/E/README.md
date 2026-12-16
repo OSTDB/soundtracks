@@ -4015,6 +4015,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enchanted Stories: Pawisoned Kingdom - Collector's Edition | 374901 | [374901-enchanted-stories-pawisoned-kingdom-collectors-edition.json](./374901-enchanted-stories-pawisoned-kingdom-collectors-edition.json) |
 | Enchanted Trees Escape | 315669 | [315669-enchanted-trees-escape.json](./315669-enchanted-trees-escape.json) |
 | Enchanted Valley: Fantasy Slide Puzzle | 365900 | [365900-enchanted-valley-fantasy-slide-puzzle.json](./365900-enchanted-valley-fantasy-slide-puzzle.json) |
+| Enchanted Village | 435805 | [435805-enchanted-village.json](./435805-enchanted-village.json) |
 | Enchanted Voyage | 246851 | [246851-enchanted-voyage.json](./246851-enchanted-voyage.json) |
 | Enchanted Words | 146766 | [146766-enchanted-words.json](./146766-enchanted-words.json) |
 | Enchanted: A Magic Shop | 339746 | [339746-enchanted-a-magic-shop.json](./339746-enchanted-a-magic-shop.json) |
@@ -7758,6 +7759,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everfall 1999 | 359675 | [359675-everfall-1999.json](./359675-everfall-1999.json) |
 | Everfall 2: Idle Dungeon RPG | 390050 | [390050-everfall-2-idle-dungeon-rpg.json](./390050-everfall-2-idle-dungeon-rpg.json) |
 | Everfall: Idle Dungeon RPG | 377083 | [377083-everfall-idle-dungeon-rpg.json](./377083-everfall-idle-dungeon-rpg.json) |
+| Everfray: Eternal Arena | 435838 | [435838-everfray-eternal-arena.json](./435838-everfray-eternal-arena.json) |
 | Everfront | 400550 | [400550-everfront.json](./400550-everfront.json) |
 | Evergallery: Jigsaw Museum | 424535 | [424535-evergallery-jigsaw-museum.json](./424535-evergallery-jigsaw-museum.json) |
 | Evergarden | 107191 | [107191-evergarden.json](./107191-evergarden.json) |
