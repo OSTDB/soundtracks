@@ -1337,6 +1337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last 4 Alive: Escape From Zombies | 186953 | [186953-last-4-alive-escape-from-zombies.json](./186953-last-4-alive-escape-from-zombies.json) |
 | Last 4 Days | 394246 | [394246-last-4-days.json](./394246-last-4-days.json) |
 | Last 4 Survive: The Outbreak | 287158 | [287158-last-4-survive-the-outbreak.json](./287158-last-4-survive-the-outbreak.json) |
+| Last Acre | 435767 | [435767-last-acre.json](./435767-last-acre.json) |
 | Last Action Hero | 16139 | [16139-last-action-hero.json](./16139-last-action-hero.json) |
 | Last Action Hero | 262153 | [262153-last-action-hero.json](./262153-last-action-hero.json) |
 | Last Action Hero | 262154 | [262154-last-action-hero.json](./262154-last-action-hero.json) |
@@ -4809,6 +4810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leximan | 177455 | [177455-leximan.json](./177455-leximan.json) |
 | LexiMint | 415824 | [415824-leximint.json](./415824-leximint.json) |
 | Leximorph: Word Merge Game | 344534 | [344534-leximorph-word-merge-game.json](./344534-leximorph-word-merge-game.json) |
+| Lexip | 435763 | [435763-lexip.json](./435763-lexip.json) |
 | Lexis | 379596 | [379596-lexis.json](./379596-lexis.json) |
 | Lexis | 40859 | [40859-lexis.json](./40859-lexis.json) |
 | Lexispell | 376482 | [376482-lexispell.json](./376482-lexispell.json) |
@@ -7730,6 +7732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locksmith | 413897 | [413897-locksmith.json](./413897-locksmith.json) |
 | Locksmith | 48906 | [48906-locksmith.json](./48906-locksmith.json) |
 | Locksmith Simulator | 216621 | [216621-locksmith-simulator.json](./216621-locksmith-simulator.json) |
+| Locksmith: Neon Rings | 435874 | [435874-locksmith-neon-rings.json](./435874-locksmith-neon-rings.json) |
 | Lockstone | 147745 | [147745-lockstone.json](./147745-lockstone.json) |
 | Lockstone Mountains | 244288 | [244288-lockstone-mountains.json](./244288-lockstone-mountains.json) |
 | LockYourDoor | 328855 | [328855-lockyourdoor.json](./328855-lockyourdoor.json) |
@@ -8488,6 +8491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loop Firefighters | 388362 | [388362-loop-firefighters.json](./388362-loop-firefighters.json) |
 | Loop Frogs | 284893 | [284893-loop-frogs.json](./284893-loop-frogs.json) |
 | Loop Grow | 208660 | [208660-loop-grow.json](./208660-loop-grow.json) |
+| Loop Heist: Time Loop Puzzle | 435778 | [435778-loop-heist-time-loop-puzzle.json](./435778-loop-heist-time-loop-puzzle.json) |
 | Loop Hero | 141533 | [141533-loop-hero.json](./141533-loop-hero.json) |
 | Loop Hero: Deluxe Edition | 248294 | [248294-loop-hero-deluxe-edition.json](./248294-loop-hero-deluxe-edition.json) |
 | Loop Kingdom | 253005 | [253005-loop-kingdom.json](./253005-loop-kingdom.json) |
@@ -8967,6 +8971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Losing CTRL | 176415 | [176415-losing-ctrl.json](./176415-losing-ctrl.json) |
 | Loskop | 200112 | [200112-loskop.json](./200112-loskop.json) |
 | Loss | 319061 | [319061-loss.json](./319061-loss.json) |
+| Loss | 435861 | [435861-loss.json](./435861-loss.json) |
 | Loss at Sea | 384114 | [384114-loss-at-sea.json](./384114-loss-at-sea.json) |
 | Loss Prevention | 389237 | [389237-loss-prevention.json](./389237-loss-prevention.json) |
 | Lost | 10226 | [10226-lost.json](./10226-lost.json) |
