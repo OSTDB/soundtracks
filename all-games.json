@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T18:16:00.503Z",
-  "total_soundtracks": 4120,
+  "generated_at": "2026-12-16T19:05:58.202Z",
+  "total_soundtracks": 4121,
   "games": [
     {
       "igdb_id": 292844,
@@ -38533,6 +38533,20 @@
         {
           "album_name": "She Remembered Caterpillars (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/61fMUO9mDyoZhTcDpdjawP",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 421988,
+      "game_name": "Sheeps",
+      "game_url": "https://ostdb.net/games/sheeps",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f0ca6d3cdd89b566dd49ce9d",
+      "albums": [
+        {
+          "album_name": "Sheeps (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4EXk0PrTcg1ZDTeUtwbNrw",
           "apple_music_url": "",
           "album_link_url": ""
         }
