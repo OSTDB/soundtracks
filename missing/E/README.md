@@ -1250,6 +1250,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ed-0: Zombie Uprising | 195077 | [195077-ed-0-zombie-uprising.json](./195077-ed-0-zombie-uprising.json) |
 | Ed-It | 126251 | [126251-ed-it.json](./126251-ed-it.json) |
 | Ed-On | 70210 | [70210-ed-on.json](./70210-ed-on.json) |
+| Ed, Edd n Eddy in Nightmare in Space | 435771 | [435771-ed-edd-n-eddy-in-nightmare-in-space.json](./435771-ed-edd-n-eddy-in-nightmare-in-space.json) |
+| Ed, Edd n Eddy: Candy Factory | 435777 | [435777-ed-edd-n-eddy-candy-factory.json](./435777-ed-edd-n-eddy-candy-factory.json) |
 | Ed, Edd n Eddy: Clash of the Idiots | 159198 | [159198-ed-edd-n-eddy-clash-of-the-idiots.json](./159198-ed-edd-n-eddy-clash-of-the-idiots.json) |
 | Ed, Edd n Eddy: Cul de Sac Smash II - Wheels of Fury | 194809 | [194809-ed-edd-n-eddy-cul-de-sac-smash-ii-wheels-of-fury.json](./194809-ed-edd-n-eddy-cul-de-sac-smash-ii-wheels-of-fury.json) |
 | Ed, Edd n Eddy: Cul-de-Sac Smash | 374686 | [374686-ed-edd-n-eddy-cul-de-sac-smash.json](./374686-ed-edd-n-eddy-cul-de-sac-smash.json) |
