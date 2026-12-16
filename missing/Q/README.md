@@ -799,7 +799,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen,Don't be afraid | 294365 | [294365-queen-dont-be-afraid.json](./294365-queen-dont-be-afraid.json) |
 | Queen: Rock Tour | 231466 | [231466-queen-rock-tour.json](./231466-queen-rock-tour.json) |
 | Queen: The Eye | 71958 | [71958-queen-the-eye.json](./71958-queen-the-eye.json) |
-| Queen's Blade Limit Break | 424958 | [424958-queens-blade-limit-break.json](./424958-queens-blade-limit-break.json) |
 | Queen's Blade Re:Build | 406940 | [406940-queens-blade-re-build.json](./406940-queens-blade-re-build.json) |
 | Queen's Blade: Spiral Chaos | 38458 | [38458-queens-blade-spiral-chaos.json](./38458-queens-blade-spiral-chaos.json) |
 | Queen's Blade: White Triangle | 112658 | [112658-queens-blade-white-triangle.json](./112658-queens-blade-white-triangle.json) |
@@ -1454,7 +1453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qvabllock | 99631 | [99631-qvabllock.json](./99631-qvabllock.json) |
 | Qvadriga | 17347 | [17347-qvadriga.json](./17347-qvadriga.json) |
 | Qwak | 8528 | [8528-qwak.json](./8528-qwak.json) |
-| Qwak Reborn | 425106 | [425106-qwak-reborn.json](./425106-qwak-reborn.json) |
 | Qwak! | 11511 | [11511-qwak.json](./11511-qwak.json) |
 | Qwepoi | 292255 | [292255-qwepoi.json](./292255-qwepoi.json) |
 | Qwert: A New Type of Word Game! | 250270 | [250270-qwert-a-new-type-of-word-game.json](./250270-qwert-a-new-type-of-word-game.json) |
