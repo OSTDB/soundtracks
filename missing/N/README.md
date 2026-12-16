@@ -4882,6 +4882,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night People | 378719 | [378719-night-people.json](./378719-night-people.json) |
 | Night Plane | 378426 | [378426-night-plane.json](./378426-night-plane.json) |
 | Night Poetry | 264669 | [264669-night-poetry.json](./264669-night-poetry.json) |
+| Night Portable | 435766 | [435766-night-portable.json](./435766-night-portable.json) |
 | Night Project | 303974 | [303974-night-project.json](./303974-night-project.json) |
 | Night Pump | 399005 | [399005-night-pump.json](./399005-night-pump.json) |
 | Night Pump: A Horror Game Remake | 402239 | [402239-night-pump-a-horror-game-remake.json](./402239-night-pump-a-horror-game-remake.json) |
