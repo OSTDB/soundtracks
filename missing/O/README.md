@@ -625,6 +625,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OctoCraps | 365169 | [365169-octocraps.json](./365169-octocraps.json) |
 | Octodad | 8110 | [8110-octodad.json](./8110-octodad.json) |
 | Octodad Shorts | 382904 | [382904-octodad-shorts.json](./382904-octodad-shorts.json) |
+| OctoDock: Cozy & Chill | 435121 | [435121-octodock-cozy-and-chill.json](./435121-octodock-cozy-and-chill.json) |
 | Octofight Escape | 180250 | [180250-octofight-escape.json](./180250-octofight-escape.json) |
 | Octofoot | 180446 | [180446-octofoot.json](./180446-octofoot.json) |
 | Octogeddon | 25640 | [25640-octogeddon.json](./25640-octogeddon.json) |
@@ -2263,6 +2264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On the Fly | 100560 | [100560-on-the-fly.json](./100560-on-the-fly.json) |
 | On the Fly! | 249435 | [249435-on-the-fly.json](./249435-on-the-fly.json) |
 | On the Go | 165251 | [165251-on-the-go.json](./165251-on-the-go.json) |
+| On the Grid | 435099 | [435099-on-the-grid.json](./435099-on-the-grid.json) |
 | On The Hook | 415951 | [415951-on-the-hook.json](./415951-on-the-hook.json) |
 | On the Hunt | 160065 | [160065-on-the-hunt.json](./160065-on-the-hunt.json) |
 | On the Island of Falling Stars: Chapter 1 | 261074 | [261074-on-the-island-of-falling-stars-chapter-1.json](./261074-on-the-island-of-falling-stars-chapter-1.json) |
@@ -5174,6 +5176,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otherworld Legends: Hannah | 199589 | [199589-otherworld-legends-hannah.json](./199589-otherworld-legends-hannah.json) |
 | Otherworld Legends: Huo YuFeng | 286986 | [286986-otherworld-legends-huo-yufeng.json](./286986-otherworld-legends-huo-yufeng.json) |
 | Otherworld Legends: Jadetalon | 211895 | [211895-otherworld-legends-jadetalon.json](./211895-otherworld-legends-jadetalon.json) |
+| Otherworld Legends: Kelara | 435092 | [435092-otherworld-legends-kelara.json](./435092-otherworld-legends-kelara.json) |
 | Otherworld Legends: Mirelha | 227015 | [227015-otherworld-legends-mirelha.json](./227015-otherworld-legends-mirelha.json) |
 | Otherworld Legends: Ourania | 274598 | [274598-otherworld-legends-ourania.json](./274598-otherworld-legends-ourania.json) |
 | Otherworld Legends: Sinistar Ruthven | 274600 | [274600-otherworld-legends-sinistar-ruthven.json](./274600-otherworld-legends-sinistar-ruthven.json) |
@@ -6473,6 +6476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overslept | 141727 | [141727-overslept.json](./141727-overslept.json) |
 | Oversomnia | 202573 | [202573-oversomnia.json](./202573-oversomnia.json) |
 | OverSoul | 109067 | [109067-oversoul.json](./109067-oversoul.json) |
+| Overspelled | 435112 | [435112-overspelled.json](./435112-overspelled.json) |
 | Overstars | 151286 | [151286-overstars.json](./151286-overstars.json) |
 | Oversteer Mini | 419790 | [419790-oversteer-mini.json](./419790-oversteer-mini.json) |
 | Overstep | 25199 | [25199-overstep.json](./25199-overstep.json) |
