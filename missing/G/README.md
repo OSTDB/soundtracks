@@ -6072,6 +6072,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome Gname | 185090 | [185090-gnome-gname.json](./185090-gnome-gname.json) |
 | Gnome Heist | 252097 | [252097-gnome-heist.json](./252097-gnome-heist.json) |
 | Gnome Hitori | 122781 | [122781-gnome-hitori.json](./122781-gnome-hitori.json) |
+| Gnome Horde: Garden Defense | 436016 | [436016-gnome-horde-garden-defense.json](./436016-gnome-horde-garden-defense.json) |
 | Gnome Iagno | 122772 | [122772-gnome-iagno.json](./122772-gnome-iagno.json) |
 | Gnome Klotski | 122758 | [122758-gnome-klotski.json](./122758-gnome-klotski.json) |
 | Gnome Lake | 112722 | [112722-gnome-lake.json](./112722-gnome-lake.json) |
