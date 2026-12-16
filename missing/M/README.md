@@ -14952,6 +14952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minimal Maze | 151389 | [151389-minimal-maze.json](./151389-minimal-maze.json) |
 | Minimal Maze | 197772 | [197772-minimal-maze.json](./197772-minimal-maze.json) |
 | Minimal Move | 115677 | [115677-minimal-move.json](./115677-minimal-move.json) |
+| Minimal Move 2 | 435641 | [435641-minimal-move-2.json](./435641-minimal-move-2.json) |
 | Minimal Slide | 318673 | [318673-minimal-slide.json](./318673-minimal-slide.json) |
 | MinimalDelight | 433790 | [433790-minimaldelight.json](./433790-minimaldelight.json) |
 | Minimalism | 29648 | [29648-minimalism.json](./29648-minimalism.json) |
@@ -16353,6 +16354,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MLB The Show Mobile | 403253 | [403253-mlb-the-show-mobile.json](./403253-mlb-the-show-mobile.json) |
 | MLB.com Franchise MVP | 61355 | [61355-mlb-com-franchise-mvp.json](./61355-mlb-com-franchise-mvp.json) |
 | MLB.com Home Run Derby 14 | 61357 | [61357-mlb-com-home-run-derby-14.json](./61357-mlb-com-home-run-derby-14.json) |
+| mlbkrillion.org | 435666 | [435666-mlbkrillion-org.json](./435666-mlbkrillion-org.json) |
 | MLBPA Baseball | 46345 | [46345-mlbpa-baseball.json](./46345-mlbpa-baseball.json) |
 | MLF 2 | 43242 | [43242-mlf-2.json](./43242-mlf-2.json) |
 | MLF: Pro Catch | 406667 | [406667-mlf-pro-catch.json](./406667-mlf-pro-catch.json) |
@@ -18944,6 +18946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moon Intern | 63547 | [63547-moon-intern.json](./63547-moon-intern.json) |
 | Moon is Not the Limit | 243674 | [243674-moon-is-not-the-limit.json](./243674-moon-is-not-the-limit.json) |
 | Moon Island: The Last Strand | 421273 | [421273-moon-island-the-last-strand.json](./421273-moon-island-the-last-strand.json) |
+| Moon Juego | 435637 | [435637-moon-juego.json](./435637-moon-juego.json) |
 | Moon Keys | 332710 | [332710-moon-keys.json](./332710-moon-keys.json) |
 | Moon Knight | 280758 | [280758-moon-knight.json](./280758-moon-knight.json) |
 | Moon Lab Shooter | 235773 | [235773-moon-lab-shooter.json](./235773-moon-lab-shooter.json) |
@@ -24415,6 +24418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Virtual Tutor: Reading Kindergarten to First Grade | 67665 | [67665-my-virtual-tutor-reading-kindergarten-to-first-grade.json](./67665-my-virtual-tutor-reading-kindergarten-to-first-grade.json) |
 | My Virtual Tutor: Reading Pre-K to Kindergarten | 67664 | [67664-my-virtual-tutor-reading-pre-k-to-kindergarten.json](./67664-my-virtual-tutor-reading-pre-k-to-kindergarten.json) |
 | My Vow to My Liege | 122157 | [122157-my-vow-to-my-liege.json](./122157-my-vow-to-my-liege.json) |
+| My Waifu Becomes Real | 435662 | [435662-my-waifu-becomes-real.json](./435662-my-waifu-becomes-real.json) |
 | My waifu guild | 160061 | [160061-my-waifu-guild.json](./160061-my-waifu-guild.json) |
 | My Waifu Is A Tank Girl! | 391043 | [391043-my-waifu-is-a-tank-girl.json](./391043-my-waifu-is-a-tank-girl.json) |
 | My Waifu's Stream Is Going Viral | 417989 | [417989-my-waifus-stream-is-going-viral.json](./417989-my-waifus-stream-is-going-viral.json) |
