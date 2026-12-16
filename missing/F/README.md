@@ -478,7 +478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Factorio: Space Exploration | 314004 | [314004-factorio-space-exploration.json](./314004-factorio-space-exploration.json) |
 | Factorio: UltraCube | 326050 | [326050-factorio-ultracube.json](./326050-factorio-ultracube.json) |
 | Factorization | 166873 | [166873-factorization.json](./166873-factorization.json) |
-| Factorized | 421349 | [421349-factorized.json](./421349-factorized.json) |
 | Factory | 400736 | [400736-factory.json](./400736-factory.json) |
 | Factory & Roof Collection | 328529 | [328529-factory-and-roof-collection.json](./328529-factory-and-roof-collection.json) |
 | Factory 95 | 380969 | [380969-factory-95.json](./380969-factory-95.json) |
