@@ -14534,7 +14534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Attack Submarine | 57763 | [57763-mini-attack-submarine.json](./57763-mini-attack-submarine.json) |
 | Mini Avoid | 208158 | [208158-mini-avoid.json](./208158-mini-avoid.json) |
 | Mini Bash | 360463 | [360463-mini-bash.json](./360463-mini-bash.json) |
-| Mini Bash | 424088 | [424088-mini-bash.json](./424088-mini-bash.json) |
 | Mini Basketball | 194630 | [194630-mini-basketball.json](./194630-mini-basketball.json) |
 | Mini Battle Ground | 191033 | [191033-mini-battle-ground.json](./191033-mini-battle-ground.json) |
 | Mini Bike Challenge | 409119 | [409119-mini-bike-challenge.json](./409119-mini-bike-challenge.json) |
@@ -24564,6 +24563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MyrnEscapes | 200033 | [200033-myrnescapes.json](./200033-myrnescapes.json) |
 | MyRobot | 324597 | [324597-myrobot.json](./324597-myrobot.json) |
 | Myror i Brallan | 305867 | [305867-myror-i-brallan.json](./305867-myror-i-brallan.json) |
+| Myrose | 434146 | [434146-myrose.json](./434146-myrose.json) |
 | MyRoyalCorgi | 63517 | [63517-myroyalcorgi.json](./63517-myroyalcorgi.json) |
 | MyRPG | 54223 | [54223-myrpg.json](./54223-myrpg.json) |
 | Myrrh | 118375 | [118375-myrrh.json](./118375-myrrh.json) |
