@@ -290,7 +290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 007 First Light: Gentleman Operator | 404672 | [404672-007-first-light-gentleman-operator.json](./404672-007-first-light-gentleman-operator.json) |
 | 007 First Light: Gleaming Lighter | 404671 | [404671-007-first-light-gleaming-lighter.json](./404671-007-first-light-gleaming-lighter.json) |
 | 007 First Light: Gleaming Pen | 404670 | [404670-007-first-light-gleaming-pen.json](./404670-007-first-light-gleaming-pen.json) |
-| 007 First Light: Specialist Edition | 422861 | [422861-007-first-light-specialist-edition.json](./422861-007-first-light-specialist-edition.json) |
 | 007 First Light: You Only Live Once | 434470 | [434470-007-first-light-you-only-live-once.json](./434470-007-first-light-you-only-live-once.json) |
 | 007 GoldenEye | 217634 | [217634-007-goldeneye.json](./217634-007-goldeneye.json) |
 | 007 Legends | 1649 | [1649-007-legends.json](./1649-007-legends.json) |
@@ -529,7 +528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 Seconds Dash! | 328150 | [328150-10-seconds-dash.json](./328150-10-seconds-dash.json) |
 | 10 Seconds or Less | 59652 | [59652-10-seconds-or-less.json](./59652-10-seconds-or-less.json) |
 | 10 Seconds to Win! | 190305 | [190305-10-seconds-to-win.json](./190305-10-seconds-to-win.json) |
-| 10 Seconds, 9 Lives | 422763 | [422763-10-seconds-9-lives.json](./422763-10-seconds-9-lives.json) |
 | 10 Sectors | 260793 | [260793-10-sectors.json](./260793-10-sectors.json) |
 | 10 Solo | 175258 | [175258-10-solo.json](./175258-10-solo.json) |
 | 10 Spiele-Hits Vol. 1 | 131290 | [131290-10-spiele-hits-vol-1.json](./131290-10-spiele-hits-vol-1.json) |
@@ -541,7 +539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 Years of Doom | 260499 | [260499-10-years-of-doom.json](./260499-10-years-of-doom.json) |
 | 10-103 | 176499 | [176499-10-103.json](./176499-10-103.json) |
 | 10-103: Null Kelvin | 176835 | [176835-10-103-null-kelvin.json](./176835-10-103-null-kelvin.json) |
-| 10-33 Officer Down | 422841 | [422841-10-33-officer-down.json](./422841-10-33-officer-down.json) |
 | 10-4 | 117210 | [117210-10-4.json](./117210-10-4.json) |
 | 10-4 Indirect Contact | 125549 | [125549-10-4-indirect-contact.json](./125549-10-4-indirect-contact.json) |
 | 10-Day Champion | 319123 | [319123-10-day-champion.json](./319123-10-day-champion.json) |
@@ -4178,7 +4175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Àrengard: Invasion | 228081 | [228081-arengard-invasion.json](./228081-arengard-invasion.json) |
 | ​ARZA: Adrenaline Rush Zombie Assault | 179884 | [179884-arza-adrenaline-rush-zombie-assault.json](./179884-arza-adrenaline-rush-zombie-assault.json) |
 | Āsh | 408828 | [408828-ash.json](./408828-ash.json) |
-| Āzhái de Wǒ Bèi Èrcìyuán Nǚtóngshì Dāshàn Le! | 422449 | [422449-azhai-de-wo-bei-erciyuan-nutongshi-dashan-le.json](./422449-azhai-de-wo-bei-erciyuan-nutongshi-dashan-le.json) |
 | Čendovy Patálie | 243439 | [243439-cendovy-patalie.json](./243439-cendovy-patalie.json) |
 | Çimen Adventures: Story Teller | 338528 | [338528-cimen-adventures-story-teller.json](./338528-cimen-adventures-story-teller.json) |
 | Čtyřka | 416576 | [416576-ctyrka.json](./416576-ctyrka.json) |
