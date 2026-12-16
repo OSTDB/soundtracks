@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T19:15:57.727Z",
-  "total_soundtracks": 4122,
+  "generated_at": "2026-12-16T20:35:55.500Z",
+  "total_soundtracks": 4123,
   "games": [
     {
       "igdb_id": 292844,
@@ -35412,6 +35412,20 @@
           "album_name": "Reigns: Beyond (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ncIUq5uLC2ms2pakCp2ic",
           "apple_music_url": "https://music.apple.com/us/album/reigns-beyond-original-game-soundtrack/1538116530",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 421696,
+      "game_name": "Reincarnage",
+      "game_url": "https://ostdb.net/games/reincarnage",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739183a3489a1d4774a8c298f6",
+      "albums": [
+        {
+          "album_name": "REINCARNAGE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1JbWITE1ixCcc2YQysAWLz",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
