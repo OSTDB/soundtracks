@@ -4598,6 +4598,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oregon | 213729 | [213729-oregon.json](./213729-oregon.json) |
 | Oregon Trail II | 47099 | [47099-oregon-trail-ii.json](./47099-oregon-trail-ii.json) |
 | OreLight | 35293 | [35293-orelight.json](./35293-orelight.json) |
+| Oreloop | 436033 | [436033-oreloop.json](./436033-oreloop.json) |
 | OreMania | 389097 | [389097-oremania.json](./389097-oremania.json) |
 | Oremus | 356918 | [356918-oremus.json](./356918-oremus.json) |
 | Orendale | 317995 | [317995-orendale.json](./317995-orendale.json) |
@@ -6300,6 +6301,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overgun | 285447 | [285447-overgun.json](./285447-overgun.json) |
 | Overhatched | 410321 | [410321-overhatched.json](./410321-overhatched.json) |
 | Overhaul | 152712 | [152712-overhaul.json](./152712-overhaul.json) |
+| Overhaul: Video Store | 436006 | [436006-overhaul-video-store.json](./436006-overhaul-video-store.json) |
 | Overhead | 402256 | [402256-overhead.json](./402256-overhead.json) |
 | Overhead | 86745 | [86745-overhead.json](./86745-overhead.json) |
 | Overhead Kick | 248319 | [248319-overhead-kick.json](./248319-overhead-kick.json) |
