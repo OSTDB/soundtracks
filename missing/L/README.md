@@ -1804,6 +1804,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Train to Yotsuya | 417076 | [417076-last-train-to-yotsuya.json](./417076-last-train-to-yotsuya.json) |
 | Last Ultima | 269088 | [269088-last-ultima.json](./269088-last-ultima.json) |
 | Last Upload | 419136 | [419136-last-upload.json](./419136-last-upload.json) |
+| Last Vac Standing | 435797 | [435797-last-vac-standing.json](./435797-last-vac-standing.json) |
 | Last Vanguard | 199290 | [199290-last-vanguard.json](./199290-last-vanguard.json) |
 | Last Victim: House of Fear | 329086 | [329086-last-victim-house-of-fear.json](./329086-last-victim-house-of-fear.json) |
 | Last Viking: God of Valhalla | 214031 | [214031-last-viking-god-of-valhalla.json](./214031-last-viking-god-of-valhalla.json) |
@@ -10695,6 +10696,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lucky Pyramid Solitaire | 87295 | [87295-lucky-pyramid-solitaire.json](./87295-lucky-pyramid-solitaire.json) |
 | Lucky Rabbit Club | 380997 | [380997-lucky-rabbit-club.json](./380997-lucky-rabbit-club.json) |
 | Lucky Realtor | 341187 | [341187-lucky-realtor.json](./341187-lucky-realtor.json) |
+| Lucky Scoop | 435825 | [435825-lucky-scoop.json](./435825-lucky-scoop.json) |
 | Lucky Season: End of the Rainbow - Collector's Edition | 338060 | [338060-lucky-season-end-of-the-rainbow-collectors-edition.json](./338060-lucky-season-end-of-the-rainbow-collectors-edition.json) |
 | Lucky Season: King of Fools | 338784 | [338784-lucky-season-king-of-fools.json](./338784-lucky-season-king-of-fools.json) |
 | Lucky Season: King of Fools - Collector's Edition | 386926 | [386926-lucky-season-king-of-fools-collectors-edition.json](./386926-lucky-season-king-of-fools-collectors-edition.json) |
