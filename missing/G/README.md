@@ -7491,7 +7491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golden Trails 2 | 88205 | [88205-golden-trails-2.json](./88205-golden-trails-2.json) |
 | Golden Trails 3 | 100016 | [100016-golden-trails-3.json](./100016-golden-trails-3.json) |
 | Golden Trails 3: The Guardian's Creed | 89731 | [89731-golden-trails-3-the-guardians-creed.json](./89731-golden-trails-3-the-guardians-creed.json) |
-| Golden Trivia Show | 424745 | [424745-golden-trivia-show.json](./424745-golden-trivia-show.json) |
 | Golden Underfoot | 189890 | [189890-golden-underfoot.json](./189890-golden-underfoot.json) |
 | Golden Voyage | 18525 | [18525-golden-voyage.json](./18525-golden-voyage.json) |
 | Golden Voyage | 377322 | [377322-golden-voyage.json](./377322-golden-voyage.json) |
