@@ -190,6 +190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Da Capo Innocent Finale | 371576 | [371576-da-capo-innocent-finale.json](./371576-da-capo-innocent-finale.json) |
 | Da Da Daungo | 277131 | [277131-da-da-daungo.json](./277131-da-da-daungo.json) |
 | Dà Fùwēng | 125469 | [125469-da-fuweng.json](./125469-da-fuweng.json) |
+| Dà Kēxuéjiā | 435846 | [435846-da-kexuejia.json](./435846-da-kexuejia.json) |
 | Dà Mèng Chūnqiū | 373702 | [373702-da-meng-chunqiu.json](./373702-da-meng-chunqiu.json) |
 | Da New Guys | 69439 | [69439-da-new-guys.json](./69439-da-new-guys.json) |
 | Da New Guys: Day of the Jackass | 65296 | [65296-da-new-guys-day-of-the-jackass.json](./65296-da-new-guys-day-of-the-jackass.json) |
@@ -5121,6 +5122,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Delivery | 371237 | [371237-death-delivery.json](./371237-death-delivery.json) |
 | Death Deserves Holidays | 182649 | [182649-death-deserves-holidays.json](./182649-death-deserves-holidays.json) |
 | Death Dojo | 30913 | [30913-death-dojo.json](./30913-death-dojo.json) |
+| Death Draft | 435828 | [435828-death-draft.json](./435828-death-draft.json) |
 | Death Dream | 155361 | [155361-death-dream.json](./155361-death-dream.json) |
 | Death Drive | 197775 | [197775-death-drive.json](./197775-death-drive.json) |
 | Death Drive | 273158 | [273158-death-drive.json](./273158-death-drive.json) |
@@ -9954,6 +9956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dicefolk: Will Chimeras Pack | 324415 | [324415-dicefolk-will-chimeras-pack.json](./324415-dicefolk-will-chimeras-pack.json) |
 | Diceheart | 237034 | [237034-diceheart.json](./237034-diceheart.json) |
 | Diceies | 79898 | [79898-diceies.json](./79898-diceies.json) |
+| Dicelord | 435835 | [435835-dicelord.json](./435835-dicelord.json) |
 | Dicement | 387268 | [387268-dicement.json](./387268-dicement.json) |
 | Diceminoes | 422281 | [422281-diceminoes.json](./422281-diceminoes.json) |
 | Dicentra | 255649 | [255649-dicentra.json](./255649-dicentra.json) |
@@ -11040,6 +11043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Run | 186211 | [186211-dino-run.json](./186211-dino-run.json) |
 | Dino Run | 260083 | [260083-dino-run.json](./260083-dino-run.json) |
 | Dino Run | 8309 | [8309-dino-run.json](./8309-dino-run.json) |
+| Dino Run : Enter Planet D | 435809 | [435809-dino-run-enter-planet-d.json](./435809-dino-run-enter-planet-d.json) |
 | Dino Run 2 | 87853 | [87853-dino-run-2.json](./87853-dino-run-2.json) |
 | Dino Run DX | 16636 | [16636-dino-run-dx.json](./16636-dino-run-dx.json) |
 | Dino Run Puzzle | 357986 | [357986-dino-run-puzzle.json](./357986-dino-run-puzzle.json) |
@@ -18094,6 +18098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreadline: Net Quota - Supporter Pack | 435385 | [435385-dreadline-net-quota-supporter-pack.json](./435385-dreadline-net-quota-supporter-pack.json) |
 | Dreadlines | 415713 | [415713-dreadlines.json](./415713-dreadlines.json) |
 | Dreadmark | 420295 | [420295-dreadmark.json](./420295-dreadmark.json) |
+| Dreadminer: Millions Below | 435791 | [435791-dreadminer-millions-below.json](./435791-dreadminer-millions-below.json) |
 | Dreadmire | 114675 | [114675-dreadmire.json](./114675-dreadmire.json) |
 | DreadMist | 346365 | [346365-dreadmist.json](./346365-dreadmist.json) |
 | DreadMoon | 272379 | [272379-dreadmoon.json](./272379-dreadmoon.json) |
