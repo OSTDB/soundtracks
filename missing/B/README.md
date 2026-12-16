@@ -1165,6 +1165,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baff 4 | 234348 | [234348-baff-4.json](./234348-baff-4.json) |
 | Baff B | 412045 | [412045-baff-b.json](./412045-baff-b.json) |
 | Baff C | 412384 | [412384-baff-c.json](./412384-baff-c.json) |
+| Baff D | 435288 | [435288-baff-d.json](./435288-baff-d.json) |
 | Baff E | 422416 | [422416-baff-e.json](./422416-baff-e.json) |
 | Baff F | 156881 | [156881-baff-f.json](./156881-baff-f.json) |
 | Baff Halloween | 271071 | [271071-baff-halloween.json](./271071-baff-halloween.json) |
@@ -19138,6 +19139,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bug Fables: April Fools! | 191389 | [191389-bug-fables-april-fools.json](./191389-bug-fables-april-fools.json) |
 | Bug Fables: The Everlasting Sapling | 119190 | [119190-bug-fables-the-everlasting-sapling.json](./119190-bug-fables-the-everlasting-sapling.json) |
 | Bug Fables: Vi Simulator | 327674 | [327674-bug-fables-vi-simulator.json](./327674-bug-fables-vi-simulator.json) |
+| Bug Factory | 435213 | [435213-bug-factory.json](./435213-bug-factory.json) |
 | Bug Heroes | 92316 | [92316-bug-heroes.json](./92316-bug-heroes.json) |
 | Bug Heroes Quest | 101039 | [101039-bug-heroes-quest.json](./101039-bug-heroes-quest.json) |
 | Bug Heroes: Tower Defense | 266979 | [266979-bug-heroes-tower-defense.json](./266979-bug-heroes-tower-defense.json) |
