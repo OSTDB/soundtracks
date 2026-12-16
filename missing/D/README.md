@@ -531,7 +531,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dairojo! Samurai Defenders | 85067 | [85067-dairojo-samurai-defenders.json](./85067-dairojo-samurai-defenders.json) |
 | Dairoku: Agents of Sakuratani | 146180 | [146180-dairoku-agents-of-sakuratani.json](./146180-dairoku-agents-of-sakuratani.json) |
 | Dairy Dave | 157316 | [157316-dairy-dave.json](./157316-dairy-dave.json) |
-| Dairy Empire | 424434 | [424434-dairy-empire.json](./424434-dairy-empire.json) |
 | Dairy of the Dead | 339362 | [339362-dairy-of-the-dead.json](./339362-dairy-of-the-dead.json) |
 | Dairy Princess | 126845 | [126845-dairy-princess.json](./126845-dairy-princess.json) |
 | Daiseiou | 64492 | [64492-daiseiou.json](./64492-daiseiou.json) |
@@ -2369,7 +2368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DarkCoating | 163397 | [163397-darkcoating.json](./163397-darkcoating.json) |
 | Darkdire | 112954 | [112954-darkdire.json](./112954-darkdire.json) |
 | Darkdire: The Advanced Set - Greencastle Expansion | 224125 | [224125-darkdire-the-advanced-set-greencastle-expansion.json](./224125-darkdire-the-advanced-set-greencastle-expansion.json) |
-| Darke: Haunting Hours | 424760 | [424760-darke-haunting-hours.json](./424760-darke-haunting-hours.json) |
 | DarkEdeNight | 86050 | [86050-darkedenight.json](./86050-darkedenight.json) |
 | Darken Derek: The Last Fallen | 223243 | [223243-darken-derek-the-last-fallen.json](./223243-darken-derek-the-last-fallen.json) |
 | Darken VR | 106334 | [106334-darken-vr.json](./106334-darken-vr.json) |
@@ -2618,7 +2616,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Darkula | 119481 | [119481-darkula.json](./119481-darkula.json) |
 | Darkwaronline | 191658 | [191658-darkwaronline.json](./191658-darkwaronline.json) |
 | Darkwatch | 304490 | [304490-darkwatch.json](./304490-darkwatch.json) |
-| Darkwatch: Darker Edition | 424586 | [424586-darkwatch-darker-edition.json](./424586-darkwatch-darker-edition.json) |
 | Darkwater | 311201 | [311201-darkwater.json](./311201-darkwater.json) |
 | Darkway: Murder of King Mere | 355984 | [355984-darkway-murder-of-king-mere.json](./355984-darkway-murder-of-king-mere.json) |
 | DarkwebStreamer | 278604 | [278604-darkwebstreamer.json](./278604-darkwebstreamer.json) |
@@ -2803,7 +2800,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DashBored | 32847 | [32847-dashbored.json](./32847-dashbored.json) |
 | Dashbot Ninja | 126375 | [126375-dashbot-ninja.json](./126375-dashbot-ninja.json) |
 | Dashbounce | 264801 | [264801-dashbounce.json](./264801-dashbounce.json) |
-| DashBreaker | 424448 | [424448-dashbreaker.json](./424448-dashbreaker.json) |
 | Dashems | 427113 | [427113-dashems.json](./427113-dashems.json) |
 | Dasher | 158205 | [158205-dasher.json](./158205-dasher.json) |
 | Dasher 3D | 179423 | [179423-dasher-3d.json](./179423-dasher-3d.json) |
@@ -4532,7 +4528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Station | 225883 | [225883-dead-station.json](./225883-dead-station.json) |
 | Dead Station 2 | 305410 | [305410-dead-station-2.json](./305410-dead-station-2.json) |
 | Dead Station Files | 348493 | [348493-dead-station-files.json](./348493-dead-station-files.json) |
-| Dead Station Together | 424519 | [424519-dead-station-together.json](./424519-dead-station-together.json) |
 | Dead sticks | 177674 | [177674-dead-sticks.json](./177674-dead-sticks.json) |
 | Dead Stop | 34298 | [34298-dead-stop.json](./34298-dead-stop.json) |
 | Dead Stop: No Vacancy | 413462 | [413462-dead-stop-no-vacancy.json](./413462-dead-stop-no-vacancy.json) |
@@ -4689,7 +4684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadline | 396250 | [396250-deadline.json](./396250-deadline.json) |
 | Deadline | 71392 | [71392-deadline.json](./71392-deadline.json) |
 | Deadline | 7564 | [7564-deadline.json](./7564-deadline.json) |
-| Deadline 0:00 | 424114 | [424114-deadline-0-00.json](./424114-deadline-0-00.json) |
 | Deadline Day | 421245 | [421245-deadline-day.json](./421245-deadline-day.json) |
 | Deadline Enchanter | 217669 | [217669-deadline-enchanter.json](./217669-deadline-enchanter.json) |
 | Deadline Escape | 356726 | [356726-deadline-escape.json](./356726-deadline-escape.json) |
@@ -4742,7 +4736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadly Descent | 310905 | [310905-deadly-descent.json](./310905-deadly-descent.json) |
 | Deadly Desert | 220009 | [220009-deadly-desert.json](./220009-deadly-desert.json) |
 | Deadly Desire | 232915 | [232915-deadly-desire.json](./232915-deadly-desire.json) |
-| Deadly Dimensions | 424491 | [424491-deadly-dimensions.json](./424491-deadly-dimensions.json) |
 | Deadly Disco | 291635 | [291635-deadly-disco.json](./291635-deadly-disco.json) |
 | Deadly Dog-Dating Dungeon | 185261 | [185261-deadly-dog-dating-dungeon.json](./185261-deadly-dog-dating-dungeon.json) |
 | Deadly Dogs | 41476 | [41476-deadly-dogs.json](./41476-deadly-dogs.json) |
@@ -4890,7 +4883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadside: Supporter Pack | 338016 | [338016-deadside-supporter-pack.json](./338016-deadside-supporter-pack.json) |
 | Deadsigns | 149043 | [149043-deadsigns.json](./149043-deadsigns.json) |
 | Deadstar: The Game | 328344 | [328344-deadstar-the-game.json](./328344-deadstar-the-game.json) |
-| Deadstate Heroes | 424642 | [424642-deadstate-heroes.json](./424642-deadstate-heroes.json) |
 | Deadstep | 76111 | [76111-deadstep.json](./76111-deadstep.json) |
 | Deadstick: Bush Flight Simulator | 101239 | [101239-deadstick-bush-flight-simulator.json](./101239-deadstick-bush-flight-simulator.json) |
 | Deadstorm Pirates | 39788 | [39788-deadstorm-pirates.json](./39788-deadstorm-pirates.json) |
@@ -5755,7 +5747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Decisive Strike | 199812 | [199812-decisive-strike.json](./199812-decisive-strike.json) |
 | Deck 'Em! | 236650 | [236650-deck-em.json](./236650-deck-em.json) |
 | Deck & Conn | 361654 | [361654-deck-and-conn.json](./361654-deck-and-conn.json) |
-| Deck & Defense | 424637 | [424637-deck-and-defense.json](./424637-deck-and-defense.json) |
 | Deck Adventure | 372254 | [372254-deck-adventure.json](./372254-deck-adventure.json) |
 | Deck Adventurers II | 199570 | [199570-deck-adventurers-ii.json](./199570-deck-adventurers-ii.json) |
 | Deck Adventurers: Origins | 193914 | [193914-deck-adventurers-origins.json](./193914-deck-adventurers-origins.json) |
@@ -6411,7 +6402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Def Jam Fight for NY Mobile | 209012 | [209012-def-jam-fight-for-ny-mobile.json](./209012-def-jam-fight-for-ny-mobile.json) |
 | Def Jam Rapstar | 4803 | [4803-def-jam-rapstar.json](./4803-def-jam-rapstar.json) |
 | Def Jam Vendetta | 3874 | [3874-def-jam-vendetta.json](./3874-def-jam-vendetta.json) |
-| Def Jam Vendetta Recompiled | 424184 | [424184-def-jam-vendetta-recompiled.json](./424184-def-jam-vendetta-recompiled.json) |
 | Def Jam: Icon | 6964 | [6964-def-jam-icon.json](./6964-def-jam-icon.json) |
 | Def Leppard: Let's Rock It! | 254164 | [254164-def-leppard-lets-rock-it.json](./254164-def-leppard-lets-rock-it.json) |
 | Defaced | 236312 | [236312-defaced.json](./236312-defaced.json) |
@@ -6486,7 +6476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defend Them ! | 126788 | [126788-defend-them.json](./126788-defend-them.json) |
 | Defend Till Sunshine | 158848 | [158848-defend-till-sunshine.json](./158848-defend-till-sunshine.json) |
 | Defend Tower: TD strategy | 130908 | [130908-defend-tower-td-strategy.json](./130908-defend-tower-td-strategy.json) |
-| Defend Wallace | 424112 | [424112-defend-wallace.json](./424112-defend-wallace.json) |
 | Defend Your Buttress | 76500 | [76500-defend-your-buttress.json](./76500-defend-your-buttress.json) |
 | Defend Your Castle | 383124 | [383124-defend-your-castle.json](./383124-defend-your-castle.json) |
 | Defend Your Flaahgra | 323038 | [323038-defend-your-flaahgra.json](./323038-defend-your-flaahgra.json) |
@@ -7013,12 +7002,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery Simulator | 391247 | [391247-delivery-simulator.json](./391247-delivery-simulator.json) |
 | Delivery Survivors | 412913 | [412913-delivery-survivors.json](./412913-delivery-survivors.json) |
 | Delivery to Graveyard Manor | 377618 | [377618-delivery-to-graveyard-manor.json](./377618-delivery-to-graveyard-manor.json) |
-| Delivery Today | 424411 | [424411-delivery-today.json](./424411-delivery-today.json) |
 | Delivery Truck Simulator 2010 | 52896 | [52896-delivery-truck-simulator-2010.json](./52896-delivery-truck-simulator-2010.json) |
 | Delivery Up | 361168 | [361168-delivery-up.json](./361168-delivery-up.json) |
 | DeliveryGuy | 177793 | [177793-deliveryguy.json](./177793-deliveryguy.json) |
 | Delivoo Delivery Sim | 236330 | [236330-delivoo-delivery-sim.json](./236330-delivoo-delivery-sim.json) |
-| Deliwhere? | 424617 | [424617-deliwhere.json](./424617-deliwhere.json) |
 | Dell Magazine Crosswords | 209098 | [209098-dell-magazine-crosswords.json](./209098-dell-magazine-crosswords.json) |
 | Delores: A Thimbleweed Park Mini-Adventure | 134408 | [134408-delores-a-thimbleweed-park-mini-adventure.json](./134408-delores-a-thimbleweed-park-mini-adventure.json) |
 | Delos: Space Traffic Control | 339299 | [339299-delos-space-traffic-control.json](./339299-delos-space-traffic-control.json) |
@@ -7449,7 +7436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demon Quest '85 | 151963 | [151963-demon-quest-85.json](./151963-demon-quest-85.json) |
 | Demon Raiders: Bloody Gems of Blood | 351788 | [351788-demon-raiders-bloody-gems-of-blood.json](./351788-demon-raiders-bloody-gems-of-blood.json) |
 | DeMon Researcher | 361797 | [361797-demon-researcher.json](./361797-demon-researcher.json) |
-| Demon Rising | 424782 | [424782-demon-rising.json](./424782-demon-rising.json) |
 | Demon robot runner | 89369 | [89369-demon-robot-runner.json](./89369-demon-robot-runner.json) |
 | Demon RPG | 299451 | [299451-demon-rpg.json](./299451-demon-rpg.json) |
 | Demon Runner: The Forsaken | 175646 | [175646-demon-runner-the-forsaken.json](./175646-demon-runner-the-forsaken.json) |
@@ -8463,7 +8449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Wooden Fish | 350405 | [350405-desktop-wooden-fish.json](./350405-desktop-wooden-fish.json) |
 | Desktopia: A Desktop Village Simulator | 212720 | [212720-desktopia-a-desktop-village-simulator.json](./212720-desktopia-a-desktop-village-simulator.json) |
 | Desktopia: End of the Road | 232453 | [232453-desktopia-end-of-the-road.json](./232453-desktopia-end-of-the-road.json) |
-| DesktopSaurs | 424763 | [424763-desktopsaurs.json](./424763-desktopsaurs.json) |
 | Desktoptale | 329657 | [329657-desktoptale.json](./329657-desktoptale.json) |
 | Desktown | 373323 | [373323-desktown.json](./373323-desktown.json) |
 | Desktropolis | 392443 | [392443-desktropolis.json](./392443-desktropolis.json) |
@@ -8537,7 +8522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desperate Gods | 63167 | [63167-desperate-gods.json](./63167-desperate-gods.json) |
 | Desperate Housewives: The Game | 18516 | [18516-desperate-housewives-the-game.json](./18516-desperate-housewives-the-game.json) |
 | Desperate Island | 244561 | [244561-desperate-island.json](./244561-desperate-island.json) |
-| Desperate Kart | 424511 | [424511-desperate-kart.json](./424511-desperate-kart.json) |
 | Desperate Place | 335290 | [335290-desperate-place.json](./335290-desperate-place.json) |
 | Desperate Skeleton | 238470 | [238470-desperate-skeleton.json](./238470-desperate-skeleton.json) |
 | Desperate Survival | 239712 | [239712-desperate-survival.json](./239712-desperate-survival.json) |
@@ -9111,7 +9095,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deunocta | 420068 | [420068-deunocta.json](./420068-deunocta.json) |
 | Deus | 10858 | [10858-deus.json](./10858-deus.json) |
 | Deus Cult | 298299 | [298299-deus-cult.json](./298299-deus-cult.json) |
-| Deus Ex + Deus Ex: Invisible War | 424098 | [424098-deus-ex-deus-ex-invisible-war.json](./424098-deus-ex-deus-ex-invisible-war.json) |
 | Deus Ex Ceviche | 140160 | [140160-deus-ex-ceviche.json](./140160-deus-ex-ceviche.json) |
 | Deus Ex Machina | 130344 | [130344-deus-ex-machina.json](./130344-deus-ex-machina.json) |
 | Deus Ex Machina | 26432 | [26432-deus-ex-machina.json](./26432-deus-ex-machina.json) |
@@ -9779,7 +9762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Diari | 272998 | [272998-diari.json](./272998-diari.json) |
 | Diaries of a Spaceport Janitor | 23881 | [23881-diaries-of-a-spaceport-janitor.json](./23881-diaries-of-a-spaceport-janitor.json) |
 | Diario: Rebirth Moon Legend | 6965 | [6965-diario-rebirth-moon-legend.json](./6965-diario-rebirth-moon-legend.json) |
-| Diarrhea Disaster | 424756 | [424756-diarrhea-disaster.json](./424756-diarrhea-disaster.json) |
 | Diarrhea Don | 159891 | [159891-diarrhea-don.json](./159891-diarrhea-don.json) |
 | Diary Girl | 67992 | [67992-diary-girl.json](./67992-diary-girl.json) |
 | Diary of A Cat | 101837 | [101837-diary-of-a-cat.json](./101837-diary-of-a-cat.json) |
@@ -11902,7 +11884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disk NG 2 | 220148 | [220148-disk-ng-2.json](./220148-disk-ng-2.json) |
 | Disk Station #0 | 78958 | [78958-disk-station-0.json](./78958-disk-station-0.json) |
 | Disk-0 Madness | 255074 | [255074-disk-0-madness.json](./255074-disk-0-madness.json) |
-| Disk-Y | 424533 | [424533-disk-y.json](./424533-disk-y.json) |
 | Diskophoros | 177233 | [177233-diskophoros.json](./177233-diskophoros.json) |
 | Dislocation | 68151 | [68151-dislocation.json](./68151-dislocation.json) |
 | Dislyte | 172684 | [172684-dislyte.json](./172684-dislyte.json) |
@@ -12301,7 +12282,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disney's The Little Mermaid | 217836 | [217836-disneys-the-little-mermaid.json](./217836-disneys-the-little-mermaid.json) |
 | Disney's The Little Mermaid | 71987 | [71987-disneys-the-little-mermaid.json](./71987-disneys-the-little-mermaid.json) |
 | Disney's The Little Mermaid II | 45043 | [45043-disneys-the-little-mermaid-ii.json](./45043-disneys-the-little-mermaid-ii.json) |
-| Disney's The Little Mermaid II / Disney's Party Time with Winnie the Pooh | 424127 | [424127-disneys-the-little-mermaid-ii-disneys-party-time-with-winnie-the-pooh.json](./424127-disneys-the-little-mermaid-ii-disneys-party-time-with-winnie-the-pooh.json) |
 | Disney's The Little Mermaid II: Pinball Frenzy | 49919 | [49919-disneys-the-little-mermaid-ii-pinball-frenzy.json](./49919-disneys-the-little-mermaid-ii-pinball-frenzy.json) |
 | Disney's The Little Mermaid II: Return to the Sea | 314908 | [314908-disneys-the-little-mermaid-ii-return-to-the-sea.json](./314908-disneys-the-little-mermaid-ii-return-to-the-sea.json) |
 | Disney's The Little Mermaid: Ariel's Majestic Journey | 258692 | [258692-disneys-the-little-mermaid-ariels-majestic-journey.json](./258692-disneys-the-little-mermaid-ariels-majestic-journey.json) |
@@ -12391,7 +12371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disposal Of Otherworldly Monsters | 271223 | [271223-disposal-of-otherworldly-monsters.json](./271223-disposal-of-otherworldly-monsters.json) |
 | Disposition | 243461 | [243461-disposition.json](./243461-disposition.json) |
 | Disposition | 318007 | [318007-disposition.json](./318007-disposition.json) |
-| Disqualified | 424449 | [424449-disqualified.json](./424449-disqualified.json) |
 | Disquiet | 226736 | [226736-disquiet.json](./226736-disquiet.json) |
 | Disquiet Fields | 157676 | [157676-disquiet-fields.json](./157676-disquiet-fields.json) |
 | Disquieted | 397663 | [397663-disquieted.json](./397663-disquieted.json) |
@@ -12495,7 +12474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Distantquest: An Ancestral Fansim | 184206 | [184206-distantquest-an-ancestral-fansim.json](./184206-distantquest-an-ancestral-fansim.json) |
 | Distill, My Beating Heart! | 292019 | [292019-distill-my-beating-heart.json](./292019-distill-my-beating-heart.json) |
 | Distillery & Tavern Duo: Moonshine Inc. + Crossroads Inn: A Fantasy Tavern Sim | 328549 | [328549-distillery-and-tavern-duo-moonshine-inc-crossroads-inn-a-fantasy-tavern-sim.json](./328549-distillery-and-tavern-duo-moonshine-inc-crossroads-inn-a-fantasy-tavern-sim.json) |
-| Distorid | 424265 | [424265-distorid.json](./424265-distorid.json) |
 | Distorted | 150314 | [150314-distorted.json](./150314-distorted.json) |
 | Distorted | 372143 | [372143-distorted.json](./372143-distorted.json) |
 | Distorted Echos | 217323 | [217323-distorted-echos.json](./217323-distorted-echos.json) |
@@ -13381,7 +13359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DodoGo! Challenge | 85094 | [85094-dodogo-challenge.json](./85094-dodogo-challenge.json) |
 | DodoGo! Robo | 85093 | [85093-dodogo-robo.json](./85093-dodogo-robo.json) |
 | Dodolly Tales | 274320 | [274320-dodolly-tales.json](./274320-dodolly-tales.json) |
-| Dodomeiro Clover 2 | 424120 | [424120-dodomeiro-clover-2.json](./424120-dodomeiro-clover-2.json) |
 | DoDonPachi | 1666 | [1666-dodonpachi.json](./1666-dodonpachi.json) |
 | DoDonPachi Dai-Ou-Jou Re:Incarnation | 262133 | [262133-dodonpachi-dai-ou-jou-re-incarnation.json](./262133-dodonpachi-dai-ou-jou-re-incarnation.json) |
 | DoDonPachi Dai-Ou-Jou Re:Incarnation - Limited Edition | 413713 | [413713-dodonpachi-dai-ou-jou-re-incarnation-limited-edition.json](./413713-dodonpachi-dai-ou-jou-re-incarnation-limited-edition.json) |
@@ -14009,7 +13986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dome no Yabou F1 GP Nippon no Chousen | 386522 | [386522-dome-no-yabou-f1-gp-nippon-no-chousen.json](./386522-dome-no-yabou-f1-gp-nippon-no-chousen.json) |
 | Dome RPG | 284872 | [284872-dome-rpg.json](./284872-dome-rpg.json) |
 | Dome-King Cabbage | 152283 | [152283-dome-king-cabbage.json](./152283-dome-king-cabbage.json) |
-| Dome: Become Thyself | 424578 | [424578-dome-become-thyself.json](./424578-dome-become-thyself.json) |
 | Domefender | 410927 | [410927-domefender.json](./410927-domefender.json) |
 | Domenation | 277858 | [277858-domenation.json](./277858-domenation.json) |
 | DomenyX Generations | 222744 | [222744-domenyx-generations.json](./222744-domenyx-generations.json) |
@@ -14086,7 +14062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dominions 5 | 76074 | [76074-dominions-5.json](./76074-dominions-5.json) |
 | Dominions 5: Warriors of the Faith | 77769 | [77769-dominions-5-warriors-of-the-faith.json](./77769-dominions-5-warriors-of-the-faith.json) |
 | Dominions 6: Rise of the Pantokrator | 260340 | [260340-dominions-6-rise-of-the-pantokrator.json](./260340-dominions-6-rise-of-the-pantokrator.json) |
-| Dominions of War | 424479 | [424479-dominions-of-war.json](./424479-dominions-of-war.json) |
 | Dominions: Priests, Prophets, and Pretenders | 70631 | [70631-dominions-priests-prophets-and-pretenders.json](./70631-dominions-priests-prophets-and-pretenders.json) |
 | Dominique Pamplemousse | 134677 | [134677-dominique-pamplemousse.json](./134677-dominique-pamplemousse.json) |
 | Dominique Pamplemousse & Dominique Pamplemousse in "Combinatorial Explosion" | 125051 | [125051-dominique-pamplemousse-and-dominique-pamplemousse-in-combinatorial-explosion.json](./125051-dominique-pamplemousse-and-dominique-pamplemousse-in-combinatorial-explosion.json) |
@@ -14186,7 +14161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don Bluth Presents Dragon's Lair 20th Anniversary Special Edition | 84222 | [84222-don-bluth-presents-dragons-lair-20th-anniversary-special-edition.json](./84222-don-bluth-presents-dragons-lair-20th-anniversary-special-edition.json) |
 | Don Bradman Cricket 14 | 6967 | [6967-don-bradman-cricket-14.json](./6967-don-bradman-cricket-14.json) |
 | Don Bradman Cricket 14 - Collector's Edition | 422379 | [422379-don-bradman-cricket-14-collectors-edition.json](./422379-don-bradman-cricket-14-collectors-edition.json) |
-| Don Bradman Cricket Jr | 424133 | [424133-don-bradman-cricket-jr.json](./424133-don-bradman-cricket-jr.json) |
 | Don Dim Dum | 248899 | [248899-don-dim-dum.json](./248899-don-dim-dum.json) |
 | Don Doko Don | 39360 | [39360-don-doko-don.json](./39360-don-doko-don.json) |
 | Don Doko Don 2 | 48696 | [48696-don-doko-don-2.json](./48696-don-doko-don-2.json) |
@@ -14338,7 +14312,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Get Got | 329216 | [329216-dont-get-got.json](./329216-dont-get-got.json) |
 | Don't Get Lost | 233890 | [233890-dont-get-lost.json](./233890-dont-get-lost.json) |
 | Don't Get Pinned | 26306 | [26306-dont-get-pinned.json](./26306-dont-get-pinned.json) |
-| Don't Get Six | 424380 | [424380-dont-get-six.json](./424380-dont-get-six.json) |
 | Don't Get Tagged | 203667 | [203667-dont-get-tagged.json](./203667-dont-get-tagged.json) |
 | Don't Get the Job | 177870 | [177870-dont-get-the-job.json](./177870-dont-get-the-job.json) |
 | Don't Get Your Hopes Up | 367893 | [367893-dont-get-your-hopes-up.json](./367893-dont-get-your-hopes-up.json) |
@@ -14350,7 +14323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Go Alone | 50277 | [50277-dont-go-alone.json](./50277-dont-go-alone.json) |
 | Don't Go Bang! | 24966 | [24966-dont-go-bang.json](./24966-dont-go-bang.json) |
 | Don't Go Camp With Baldi | 106696 | [106696-dont-go-camp-with-baldi.json](./106696-dont-go-camp-with-baldi.json) |
-| Don't Go Duck | 424515 | [424515-dont-go-duck.json](./424515-dont-go-duck.json) |
 | Don't Go in the Old Greene House | 59175 | [59175-dont-go-in-the-old-greene-house.json](./59175-dont-go-in-the-old-greene-house.json) |
 | Don't Go in the woods | 285443 | [285443-dont-go-in-the-woods.json](./285443-dont-go-in-the-woods.json) |
 | Don't Go into the Woods | 119847 | [119847-dont-go-into-the-woods.json](./119847-dont-go-into-the-woods.json) |
@@ -17549,7 +17521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon's Chronicles: Ankoku Daimaou to Hokuto no Tsurugi | 362167 | [362167-dragons-chronicles-ankoku-daimaou-to-hokuto-no-tsurugi.json](./362167-dragons-chronicles-ankoku-daimaou-to-hokuto-no-tsurugi.json) |
 | Dragon's Crown | 3002 | [3002-dragons-crown.json](./3002-dragons-crown.json) |
 | Dragon's Crown Pro | 68283 | [68283-dragons-crown-pro.json](./68283-dragons-crown-pro.json) |
-| Dragon's Crown Pro PC | 424613 | [424613-dragons-crown-pro-pc.json](./424613-dragons-crown-pro-pc.json) |
 | Dragon's Crown Pro: Battle-Hardened Edition | 121206 | [121206-dragons-crown-pro-battle-hardened-edition.json](./121206-dragons-crown-pro-battle-hardened-edition.json) |
 | Dragon's Crown Pro: Royal Package | 167136 | [167136-dragons-crown-pro-royal-package.json](./167136-dragons-crown-pro-royal-package.json) |
 | Dragon's Curse | 210526 | [210526-dragons-curse.json](./210526-dragons-curse.json) |
@@ -18001,7 +17972,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drawkanoid: Review Breaker | 126780 | [126780-drawkanoid-review-breaker.json](./126780-drawkanoid-review-breaker.json) |
 | Drawmi: Card Shop | 416261 | [416261-drawmi-card-shop.json](./416261-drawmi-card-shop.json) |
 | Drawmi: Creature Collector | 416374 | [416374-drawmi-creature-collector.json](./416374-drawmi-creature-collector.json) |
-| Drawmi: Terraform Sim | 424696 | [424696-drawmi-terraform-sim.json](./424696-drawmi-terraform-sim.json) |
 | Drawn Before | 401615 | [401615-drawn-before.json](./401615-drawn-before.json) |
 | Drawn Down | 117448 | [117448-drawn-down.json](./117448-drawn-down.json) |
 | Drawn Down Abyss | 123730 | [123730-drawn-down-abyss.json](./123730-drawn-down-abyss.json) |
@@ -18769,7 +18739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DreamWatcher | 145430 | [145430-dreamwatcher.json](./145430-dreamwatcher.json) |
 | Dreamwater | 252385 | [252385-dreamwater.json](./252385-dreamwater.json) |
 | Dreamweb | 2489 | [2489-dreamweb.json](./2489-dreamweb.json) |
-| Dreamwell Express | 424162 | [424162-dreamwell-express.json](./424162-dreamwell-express.json) |
 | Dreamwhale II | 177752 | [177752-dreamwhale-ii.json](./177752-dreamwhale-ii.json) |
 | Dreamwild | 223094 | [223094-dreamwild.json](./223094-dreamwild.json) |
 | Dreamwillow | 184661 | [184661-dreamwillow.json](./184661-dreamwillow.json) |
@@ -18879,7 +18848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | drHackDream | 120248 | [120248-drhackdream.json](./120248-drhackdream.json) |
 | Driar | 191911 | [191911-driar.json](./191911-driar.json) |
 | Dribble | 209246 | [209246-dribble.json](./209246-dribble.json) |
-| Dribble Basket | 424660 | [424660-dribble-basket.json](./424660-dribble-basket.json) |
 | Dribble Bounces Back! | 381579 | [381579-dribble-bounces-back.json](./381579-dribble-bounces-back.json) |
 | Dribble Skillz | 231635 | [231635-dribble-skillz.json](./231635-dribble-skillz.json) |
 | Dribbling | 40306 | [40306-dribbling.json](./40306-dribbling.json) |
@@ -18972,7 +18940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drift Racing Rally | 149471 | [149471-drift-racing-rally.json](./149471-drift-racing-rally.json) |
 | Drift Reign | 245834 | [245834-drift-reign.json](./245834-drift-reign.json) |
 | Drift Ride | 196557 | [196557-drift-ride.json](./196557-drift-ride.json) |
-| Drift Riot | 424466 | [424466-drift-riot.json](./424466-drift-riot.json) |
 | Drift Runners | 287157 | [287157-drift-runners.json](./287157-drift-runners.json) |
 | Drift Shape | 231967 | [231967-drift-shape.json](./231967-drift-shape.json) |
 | Drift Shell | 410582 | [410582-drift-shell.json](./410582-drift-shell.json) |
@@ -19080,7 +19047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drill Deep | 400957 | [400957-drill-deep.json](./400957-drill-deep.json) |
 | Drill Dozer | 6390 | [6390-drill-dozer.json](./6390-drill-dozer.json) |
 | Drill Dozer: Shifting 101 | 307352 | [307352-drill-dozer-shifting-101.json](./307352-drill-dozer-shifting-101.json) |
-| Drill Dracula: The Count Goes Down | 424347 | [424347-drill-dracula-the-count-goes-down.json](./424347-drill-dracula-the-count-goes-down.json) |
 | Drill Hero Legend | 291899 | [291899-drill-hero-legend.json](./291899-drill-hero-legend.json) |
 | Drill Keeper | 253370 | [253370-drill-keeper.json](./253370-drill-keeper.json) |
 | Drill Killer | 128822 | [128822-drill-killer.json](./128822-drill-killer.json) |
@@ -19359,7 +19325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drone 5: Elite Zombie Shooter | 227249 | [227249-drone-5-elite-zombie-shooter.json](./227249-drone-5-elite-zombie-shooter.json) |
 | Drone Academy | 369576 | [369576-drone-academy.json](./369576-drone-academy.json) |
 | Drone Adventure | 301836 | [301836-drone-adventure.json](./301836-drone-adventure.json) |
-| Drone Arena | 424332 | [424332-drone-arena.json](./424332-drone-arena.json) |
 | Drone Arsenal | 391736 | [391736-drone-arsenal.json](./391736-drone-arsenal.json) |
 | Drone Attack Spy Drone Games | 303263 | [303263-drone-attack-spy-drone-games.json](./303263-drone-attack-spy-drone-games.json) |
 | Drone Attack: Pig Irruption | 318901 | [318901-drone-attack-pig-irruption.json](./318901-drone-attack-pig-irruption.json) |
@@ -19458,7 +19423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drop by Hippo Cooperation | 107020 | [107020-drop-by-hippo-cooperation.json](./107020-drop-by-hippo-cooperation.json) |
 | Drop Cat | 127769 | [127769-drop-cat.json](./127769-drop-cat.json) |
 | Drop Cooking | 311478 | [311478-drop-cooking.json](./311478-drop-cooking.json) |
-| Drop Dead Party | 424372 | [424372-drop-dead-party.json](./424372-drop-dead-party.json) |
 | Drop Dead: Dual Strike Edition | 133504 | [133504-drop-dead-dual-strike-edition.json](./133504-drop-dead-dual-strike-edition.json) |
 | Drop Dead: Extended Edit | 387830 | [387830-drop-dead-extended-edit.json](./387830-drop-dead-extended-edit.json) |
 | Drop Dead: Remains | 95986 | [95986-drop-dead-remains.json](./95986-drop-dead-remains.json) |
@@ -20483,7 +20447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dumpster Date | 262138 | [262138-dumpster-date.json](./262138-dumpster-date.json) |
 | Dumpster Dive Live | 396595 | [396595-dumpster-dive-live.json](./396595-dumpster-dive-live.json) |
 | Dumpster Divers | 366903 | [366903-dumpster-divers.json](./366903-dumpster-divers.json) |
-| Dumpster Diving Simulator | 424639 | [424639-dumpster-diving-simulator.json](./424639-dumpster-diving-simulator.json) |
 | Dumpster Gang | 415120 | [415120-dumpster-gang.json](./415120-dumpster-gang.json) |
 | Dumpy & Bumpy | 150310 | [150310-dumpy-and-bumpy.json](./150310-dumpy-and-bumpy.json) |
 | Dumpy: Going Elephants! | 229806 | [229806-dumpy-going-elephants.json](./229806-dumpy-going-elephants.json) |
@@ -21571,7 +21534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duo | 30003 | [30003-duo.json](./30003-duo.json) |
 | Duo | 327753 | [327753-duo.json](./327753-duo.json) |
 | Duō Bǎo Xiūxiān | 188524 | [188524-duo-bao-xiuxian.json](./188524-duo-bao-xiuxian.json) |
-| Duo Control | 424424 | [424424-duo-control.json](./424424-duo-control.json) |
 | Duo Defenders | 172157 | [172157-duo-defenders.json](./172157-duo-defenders.json) |
 | Duo Games | 351227 | [351227-duo-games.json](./351227-duo-games.json) |
 | Duo Princess | 50334 | [50334-duo-princess.json](./50334-duo-princess.json) |
@@ -21888,7 +21850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dwarven Rampart | 375288 | [375288-dwarven-rampart.json](./375288-dwarven-rampart.json) |
 | Dwarven Realm | 292625 | [292625-dwarven-realm.json](./292625-dwarven-realm.json) |
 | Dwarven Realms | 215873 | [215873-dwarven-realms.json](./215873-dwarven-realms.json) |
-| Dwarven Shift 98 | 424553 | [424553-dwarven-shift-98.json](./424553-dwarven-shift-98.json) |
 | Dwarven Skykeep | 119769 | [119769-dwarven-skykeep.json](./119769-dwarven-skykeep.json) |
 | Dwarven Towers | 203578 | [203578-dwarven-towers.json](./203578-dwarven-towers.json) |
 | Dwarven Village: Dark Siege Td | 348847 | [348847-dwarven-village-dark-siege-td.json](./348847-dwarven-village-dark-siege-td.json) |
