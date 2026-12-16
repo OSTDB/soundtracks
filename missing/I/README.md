@@ -6048,6 +6048,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Wind | 405164 | [405164-into-the-wind.json](./405164-into-the-wind.json) |
 | Into the Winds: Zen Flowers | 242389 | [242389-into-the-winds-zen-flowers.json](./242389-into-the-winds-zen-flowers.json) |
 | Into the Woods | 230293 | [230293-into-the-woods.json](./230293-into-the-woods.json) |
+| Into the Woolderness | 435093 | [435093-into-the-woolderness.json](./435093-into-the-woolderness.json) |
 | Intonight | 302978 | [302978-intonight.json](./302978-intonight.json) |
 | Intown Nightmares | 290581 | [290581-intown-nightmares.json](./290581-intown-nightmares.json) |
 | Intoxicated Driver | 286136 | [286136-intoxicated-driver.json](./286136-intoxicated-driver.json) |
@@ -7299,6 +7300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isles & Tiles | 347931 | [347931-isles-and-tiles.json](./347931-isles-and-tiles.json) |
 | Isles Above | 337082 | [337082-isles-above.json](./337082-isles-above.json) |
 | Isles of Arcana | 422652 | [422652-isles-of-arcana.json](./422652-isles-of-arcana.json) |
+| Isles of Corvus | 435101 | [435101-isles-of-corvus.json](./435101-isles-of-corvus.json) |
 | Isles of Cubes | 155276 | [155276-isles-of-cubes.json](./155276-isles-of-cubes.json) |
 | Isles of Derek | 73726 | [73726-isles-of-derek.json](./73726-isles-of-derek.json) |
 | Isles of Etherion | 187874 | [187874-isles-of-etherion.json](./187874-isles-of-etherion.json) |
