@@ -2720,6 +2720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vinyl Freak: Unsorted | 419996 | [419996-vinyl-freak-unsorted.json](./419996-vinyl-freak-unsorted.json) |
 | Vinyl Goddess from Mars | 70953 | [70953-vinyl-goddess-from-mars.json](./70953-vinyl-goddess-from-mars.json) |
 | Vinyl Reality | 131055 | [131055-vinyl-reality.json](./131055-vinyl-reality.json) |
+| Vinyl Shop: Tidy Up Music Game | 435829 | [435829-vinyl-shop-tidy-up-music-game.json](./435829-vinyl-shop-tidy-up-music-game.json) |
 | Vinyl Store: Tidy Up! | 420257 | [420257-vinyl-store-tidy-up.json](./420257-vinyl-store-tidy-up.json) |
 | VinylMinty's Video Game Quiz | 320980 | [320980-vinylmintys-video-game-quiz.json](./320980-vinylmintys-video-game-quiz.json) |
 | Vinylove | 107246 | [107246-vinylove.json](./107246-vinylove.json) |
