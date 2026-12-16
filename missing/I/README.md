@@ -1239,6 +1239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ice Scream 8: Final Chapter | 280993 | [280993-ice-scream-8-final-chapter.json](./280993-ice-scream-8-final-chapter.json) |
 | Ice Scream United | 243705 | [243705-ice-scream-united.json](./243705-ice-scream-united.json) |
 | Ice Sisters: Princesses of the Frozen Age | 332354 | [332354-ice-sisters-princesses-of-the-frozen-age.json](./332354-ice-sisters-princesses-of-the-frozen-age.json) |
+| Ice Slide | 435849 | [435849-ice-slide.json](./435849-ice-slide.json) |
 | Ice Slider | 355232 | [355232-ice-slider.json](./355232-ice-slider.json) |
 | Ice Slider | 409373 | [409373-ice-slider.json](./409373-ice-slider.json) |
 | Ice Slider Z | 294403 | [294403-ice-slider-z.json](./294403-ice-slider-z.json) |
@@ -5873,6 +5874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intervallic | 247151 | [247151-intervallic.json](./247151-intervallic.json) |
 | Interview | 178936 | [178936-interview.json](./178936-interview.json) |
 | Interview | 80233 | [80233-interview.json](./80233-interview.json) |
+| Interview With a Lonely Machine | 435858 | [435858-interview-with-a-lonely-machine.json](./435858-interview-with-a-lonely-machine.json) |
 | Interview With The Horny Ghost | 301640 | [301640-interview-with-the-horny-ghost.json](./301640-interview-with-the-horny-ghost.json) |
 | Interview With the Whisperer | 141366 | [141366-interview-with-the-whisperer.json](./141366-interview-with-the-whisperer.json) |
 | Intervilles, fais gagner ta ville ! | 394497 | [394497-intervilles-fais-gagner-ta-ville.json](./394497-intervilles-fais-gagner-ta-ville.json) |
