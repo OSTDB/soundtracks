@@ -9962,6 +9962,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chuno | 295141 | [295141-chuno.json](./295141-chuno.json) |
 | Chup's Quest | 243946 | [243946-chups-quest.json](./243946-chups-quest.json) |
 | Chupa Chupa VR | 143218 | [143218-chupa-chupa-vr.json](./143218-chupa-chupa-vr.json) |
+| Chupa Cue: The Silence of Goianinha | 435133 | [435133-chupa-cue-the-silence-of-goianinha.json](./435133-chupa-cue-the-silence-of-goianinha.json) |
 | Chupacabra | 59225 | [59225-chupacabra.json](./59225-chupacabra.json) |
 | Chupacabra Hunt | 336799 | [336799-chupacabra-hunt.json](./336799-chupacabra-hunt.json) |
 | Chupacabras: Night Hunt | 163904 | [163904-chupacabras-night-hunt.json](./163904-chupacabras-night-hunt.json) |
@@ -12891,6 +12892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Code Red | 226550 | [226550-code-red.json](./226550-code-red.json) |
 | Code Red | 292455 | [292455-code-red.json](./292455-code-red.json) |
 | Code Red | 422373 | [422373-code-red.json](./422373-code-red.json) |
+| Code Rescue | 435129 | [435129-code-rescue.json](./435129-code-rescue.json) |
 | Code Rivals | 211126 | [211126-code-rivals.json](./211126-code-rivals.json) |
 | Code Romantic | 105104 | [105104-code-romantic.json](./105104-code-romantic.json) |
 | Code S-44 : Episode 1 | 117207 | [117207-code-s-44-episode-1.json](./117207-code-s-44-episode-1.json) |
@@ -21618,6 +21620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CS2D | 180339 | [180339-cs2d.json](./180339-cs2d.json) |
 | CSC | 339346 | [339346-csc.json](./339346-csc.json) |
 | CSCĐ: Vietnam Mobile Police | 291324 | [291324-csc-vietnam-mobile-police.json](./291324-csc-vietnam-mobile-police.json) |
+| CShip | 435090 | [435090-cship.json](./435090-cship.json) |
 | CSI VR Crime Scene Investigation | 107733 | [107733-csi-vr-crime-scene-investigation.json](./107733-csi-vr-crime-scene-investigation.json) |
 | CSI: 3 Dimensions of Murder | 7633 | [7633-csi-3-dimensions-of-murder.json](./7633-csi-3-dimensions-of-murder.json) |
 | CSI: Crime City | 291105 | [291105-csi-crime-city.json](./291105-csi-crime-city.json) |
