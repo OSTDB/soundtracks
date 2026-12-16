@@ -1820,6 +1820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamp | 25717 | [25717-gamp.json](./25717-gamp.json) |
 | Gamshal: The Forsaken Monk | 184156 | [184156-gamshal-the-forsaken-monk.json](./184156-gamshal-the-forsaken-monk.json) |
 | Gamshara | 269943 | [269943-gamshara.json](./269943-gamshara.json) |
+| Gamut | 435810 | [435810-gamut.json](./435810-gamut.json) |
 | GAN-CD: Gansitos and Friends in the World of Adventure | 97588 | [97588-gan-cd-gansitos-and-friends-in-the-world-of-adventure.json](./97588-gan-cd-gansitos-and-friends-in-the-world-of-adventure.json) |
 | Gan-gan Gan-chan | 38023 | [38023-gan-gan-gan-chan.json](./38023-gan-gan-gan-chan.json) |
 | Gan! Gan! Pirates | 1366 | [1366-gan-gan-pirates.json](./1366-gan-gan-pirates.json) |
@@ -2268,6 +2269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gargouti Simulator | 351775 | [351775-gargouti-simulator.json](./351775-gargouti-simulator.json) |
 | Gargoyle Classics | 137207 | [137207-gargoyle-classics.json](./137207-gargoyle-classics.json) |
 | Gargoyle Garden | 386883 | [386883-gargoyle-garden.json](./386883-gargoyle-garden.json) |
+| Gargoyle Gatling | 435833 | [435833-gargoyle-gatling.json](./435833-gargoyle-gatling.json) |
 | Gargoyle Ruins | 175331 | [175331-gargoyle-ruins.json](./175331-gargoyle-ruins.json) |
 | Gargoyle's Quest | 15934 | [15934-gargoyles-quest.json](./15934-gargoyles-quest.json) |
 | Gargoyle's Quest II | 16141 | [16141-gargoyles-quest-ii.json](./16141-gargoyles-quest-ii.json) |
@@ -10766,6 +10768,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grimcastle: Battle Tales | 90156 | [90156-grimcastle-battle-tales.json](./90156-grimcastle-battle-tales.json) |
 | Grimchester Needs A Doctor | 416830 | [416830-grimchester-needs-a-doctor.json](./416830-grimchester-needs-a-doctor.json) |
 | Grimcurse | 185211 | [185211-grimcurse.json](./185211-grimcurse.json) |
+| Grimdark Neko | 435812 | [435812-grimdark-neko.json](./435812-grimdark-neko.json) |
 | Grimdark Survivors | 223291 | [223291-grimdark-survivors.json](./223291-grimdark-survivors.json) |
 | Grimdelve | 407609 | [407609-grimdelve.json](./407609-grimdelve.json) |
 | Grimdoria | 278135 | [278135-grimdoria.json](./278135-grimdoria.json) |
