@@ -396,7 +396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zargog | 356638 | [356638-zargog.json](./356638-zargog.json) |
 | Zargon | 106302 | [106302-zargon.json](./106302-zargon.json) |
 | Zargs | 286184 | [286184-zargs.json](./286184-zargs.json) |
-| Zarhold | 423943 | [423943-zarhold.json](./423943-zarhold.json) |
 | Zaria | 386069 | [386069-zaria.json](./386069-zaria.json) |
 | Zarie: The Story of Sin | 266575 | [266575-zarie-the-story-of-sin.json](./266575-zarie-the-story-of-sin.json) |
 | Zarjas | 142525 | [142525-zarjas.json](./142525-zarjas.json) |
@@ -583,7 +582,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zelda no Densetsu: 4-tsu no Tsurugi + | 298870 | [298870-zelda-no-densetsu-4-tsu-no-tsurugi.json](./298870-zelda-no-densetsu-4-tsu-no-tsurugi.json) |
 | Zelda Online | 321706 | [321706-zelda-online.json](./321706-zelda-online.json) |
 | Zelda Online | 323863 | [323863-zelda-online.json](./323863-zelda-online.json) |
-| Zelda Wind Waker HD Recomp | 423771 | [423771-zelda-wind-waker-hd-recomp.json](./423771-zelda-wind-waker-hd-recomp.json) |
 | Zelda: Forest of the Lost Soul | 315028 | [315028-zelda-forest-of-the-lost-soul.json](./315028-zelda-forest-of-the-lost-soul.json) |
 | Zelda: Interconnected Strongholds | 249397 | [249397-zelda-interconnected-strongholds.json](./249397-zelda-interconnected-strongholds.json) |
 | Zelda: Meadow of Shadows | 248290 | [248290-zelda-meadow-of-shadows.json](./248290-zelda-meadow-of-shadows.json) |
@@ -1136,7 +1134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Stress King: Idle Defense | 389938 | [389938-zero-stress-king-idle-defense.json](./389938-zero-stress-king-idle-defense.json) |
 | Zero Sum | 406149 | [406149-zero-sum.json](./406149-zero-sum.json) |
 | Zero Sum Future | 107751 | [107751-zero-sum-future.json](./107751-zero-sum-future.json) |
-| Zero Survivors: The Hero Must Die | 423679 | [423679-zero-survivors-the-hero-must-die.json](./423679-zero-survivors-the-hero-must-die.json) |
 | Zero Target | 272797 | [272797-zero-target.json](./272797-zero-target.json) |
 | Zero Team USA | 40207 | [40207-zero-team-usa.json](./40207-zero-team-usa.json) |
 | Zero Tenshi: Blue Sun | 364399 | [364399-zero-tenshi-blue-sun.json](./364399-zero-tenshi-blue-sun.json) |
@@ -1799,7 +1796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie City | 81856 | [81856-zombie-city.json](./81856-zombie-city.json) |
 | Zombie City Defense 2 | 22806 | [22806-zombie-city-defense-2.json](./22806-zombie-city-defense-2.json) |
 | Zombie City Rescue | 274930 | [274930-zombie-city-rescue.json](./274930-zombie-city-rescue.json) |
-| Zombie City Together | 423875 | [423875-zombie-city-together.json](./423875-zombie-city-together.json) |
 | Zombie Claus | 219094 | [219094-zombie-claus.json](./219094-zombie-claus.json) |
 | Zombie Clicker Defense | 83526 | [83526-zombie-clicker-defense.json](./83526-zombie-clicker-defense.json) |
 | Zombie Clicker RPG | 234425 | [234425-zombie-clicker-rpg.json](./234425-zombie-clicker-rpg.json) |
@@ -2251,7 +2247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Warrior Man | 349890 | [349890-zombie-warrior-man.json](./349890-zombie-warrior-man.json) |
 | Zombie Wars | 151263 | [151263-zombie-wars.json](./151263-zombie-wars.json) |
 | Zombie Warz | 238459 | [238459-zombie-warz.json](./238459-zombie-warz.json) |
-| Zombie Wasteland Together | 423613 | [423613-zombie-wasteland-together.json](./423613-zombie-wasteland-together.json) |
 | Zombie Watch | 82359 | [82359-zombie-watch.json](./82359-zombie-watch.json) |
 | Zombie Watch Part II | 241629 | [241629-zombie-watch-part-ii.json](./241629-zombie-watch-part-ii.json) |
 | Zombie Waves | 234419 | [234419-zombie-waves.json](./234419-zombie-waves.json) |
@@ -2410,7 +2405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZombiGon | 311440 | [311440-zombigon.json](./311440-zombigon.json) |
 | Zombii Attack | 84966 | [84966-zombii-attack.json](./84966-zombii-attack.json) |
 | Zombikini PinballZ | 258886 | [258886-zombikini-pinballz.json](./258886-zombikini-pinballz.json) |
-| Zombillionaire | 423614 | [423614-zombillionaire.json](./423614-zombillionaire.json) |
 | Zombinions | 235041 | [235041-zombinions.json](./235041-zombinions.json) |
 | Zombinoia | 137884 | [137884-zombinoia.json](./137884-zombinoia.json) |
 | Zombiolence | 256723 | [256723-zombiolence.json](./256723-zombiolence.json) |
@@ -2502,7 +2496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zone Fusion | 246231 | [246231-zone-fusion.json](./246231-zone-fusion.json) |
 | Zone Idle | 422417 | [422417-zone-idle.json](./422417-zone-idle.json) |
 | Zone Interactive | 246224 | [246224-zone-interactive.json](./246224-zone-interactive.json) |
-| Zone L.O.S.T. | 422885 | [422885-zone-l-o-s-t.json](./422885-zone-l-o-s-t.json) |
 | Zone Mini | 246226 | [246226-zone-mini.json](./246226-zone-mini.json) |
 | Zone of Action | 138557 | [138557-zone-of-action.json](./138557-zone-of-action.json) |
 | Zone of Death | 164169 | [164169-zone-of-death.json](./164169-zone-of-death.json) |
@@ -2701,7 +2694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zooming Secretary | 48371 | [48371-zooming-secretary.json](./48371-zooming-secretary.json) |
 | Zoominoes | 331193 | [331193-zoominoes.json](./331193-zoominoes.json) |
 | ZoomnBoom | 107876 | [107876-zoomnboom.json](./107876-zoomnboom.json) |
-| Zoomorphism | 423496 | [423496-zoomorphism.json](./423496-zoomorphism.json) |
 | ZoomOut | 367285 | [367285-zoomout.json](./367285-zoomout.json) |
 | Zooms Rampage | 297754 | [297754-zooms-rampage.json](./297754-zooms-rampage.json) |
 | ZooMumba | 304277 | [304277-zoomumba.json](./304277-zoomumba.json) |
@@ -2743,7 +2735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zorbit's Orbits | 108880 | [108880-zorbits-orbits.json](./108880-zorbits-orbits.json) |
 | Zorbus | 126268 | [126268-zorbus.json](./126268-zorbus.json) |
 | Zordak | 140297 | [140297-zordak.json](./140297-zordak.json) |
-| Zorezdra | 423803 | [423803-zorezdra.json](./423803-zorezdra.json) |
 | Zorg: The Typing Warrior | 119835 | [119835-zorg-the-typing-warrior.json](./119835-zorg-the-typing-warrior.json) |
 | Zoria and the Cursed Land | 152227 | [152227-zoria-and-the-cursed-land.json](./152227-zoria-and-the-cursed-land.json) |
 | Zoria: Age of Shattering | 123928 | [123928-zoria-age-of-shattering.json](./123928-zoria-age-of-shattering.json) |
