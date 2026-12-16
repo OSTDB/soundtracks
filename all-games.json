@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T02:25:56.977Z",
-  "total_soundtracks": 4110,
+  "generated_at": "2026-12-16T06:05:54.843Z",
+  "total_soundtracks": 4111,
   "games": [
     {
       "igdb_id": 292844,
@@ -33924,6 +33924,20 @@
           "album_name": "Project Winter (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1pEgXxg4kIIdS2Xrt9Ua0Z",
           "apple_music_url": "https://music.apple.com/us/album/project-winter-original-game-soundtrack/1498369545",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 424100,
+      "game_name": "Projectopia World",
+      "game_url": "https://ostdb.net/games/projectopia-world",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c8f2623556b477e9a57f0063",
+      "albums": [
+        {
+          "album_name": "Projectopia World, Vol. 1 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0kYtCIyDoprP0bKuD37Avi",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
