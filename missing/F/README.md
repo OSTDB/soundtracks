@@ -12743,7 +12743,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fracture: The Dream | 229746 | [229746-fracture-the-dream.json](./229746-fracture-the-dream.json) |
 | Fractured | 174010 | [174010-fractured.json](./174010-fractured.json) |
 | Fractured | 391691 | [391691-fractured.json](./391691-fractured.json) |
-| Fractured | 424747 | [424747-fractured.json](./424747-fractured.json) |
 | Fractured Alliance | 265588 | [265588-fractured-alliance.json](./265588-fractured-alliance.json) |
 | Fractured Atmosphere | 151399 | [151399-fractured-atmosphere.json](./151399-fractured-atmosphere.json) |
 | Fractured Balance | 352290 | [352290-fractured-balance.json](./352290-fractured-balance.json) |
