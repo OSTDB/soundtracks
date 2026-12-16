@@ -680,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quaterneo | 183535 | [183535-quaterneo.json](./183535-quaterneo.json) |
 | Quaterneon | 123948 | [123948-quaterneon.json](./123948-quaterneon.json) |
 | Quaternion | 277802 | [277802-quaternion.json](./277802-quaternion.json) |
-| Quatiica Motorsports | 424222 | [424222-quatiica-motorsports.json](./424222-quatiica-motorsports.json) |
 | Quatocicople | 181665 | [181665-quatocicople.json](./181665-quatocicople.json) |
 | Quatris | 153350 | [153350-quatris.json](./153350-quatris.json) |
 | Quatro | 135397 | [135397-quatro.json](./135397-quatro.json) |
@@ -1272,7 +1271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Brain Workout | 358626 | [358626-quiz-brain-workout.json](./358626-quiz-brain-workout.json) |
 | Quiz Caravan Cult Q | 97683 | [97683-quiz-caravan-cult-q.json](./97683-quiz-caravan-cult-q.json) |
 | Quiz Carnival 2 -Meguriai Version- | 106284 | [106284-quiz-carnival-2-meguriai-version.json](./106284-quiz-carnival-2-meguriai-version.json) |
-| Quiz Challenge | 424427 | [424427-quiz-challenge.json](./424427-quiz-challenge.json) |
 | Quiz Challenge Multiplayer | 413939 | [413939-quiz-challenge-multiplayer.json](./413939-quiz-challenge-multiplayer.json) |
 | Quiz Charaokedon! Toei Tokusatsu Hero Part 1 | 387675 | [387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json](./387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json) |
 | Quiz Charaokedon! Toei Tokusatsu Hero Part 2 | 387676 | [387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json](./387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json) |
