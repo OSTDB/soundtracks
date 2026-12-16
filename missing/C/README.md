@@ -23590,7 +23590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cybersphere | 228696 | [228696-cybersphere.json](./228696-cybersphere.json) |
 | CyberSphere Online | 75290 | [75290-cybersphere-online.json](./75290-cybersphere-online.json) |
 | Cybersport Manager | 406361 | [406361-cybersport-manager.json](./406361-cybersport-manager.json) |
-| CyberSprawl: Survivors | 422164 | [422164-cybersprawl-survivors.json](./422164-cybersprawl-survivors.json) |
 | Cyberstellar | 195407 | [195407-cyberstellar.json](./195407-cyberstellar.json) |
 | Cyberstorm | 204959 | [204959-cyberstorm.json](./204959-cyberstorm.json) |
 | CyberStorm 2: Corporate Wars | 11028 | [11028-cyberstorm-2-corporate-wars.json](./11028-cyberstorm-2-corporate-wars.json) |
