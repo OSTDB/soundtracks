@@ -13822,6 +13822,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skeleton Gelatin | 408472 | [408472-skeleton-gelatin.json](./408472-skeleton-gelatin.json) |
 | Skeleton Hell | 310294 | [310294-skeleton-hell.json](./310294-skeleton-hell.json) |
 | Skeleton Hotel | 247897 | [247897-skeleton-hotel.json](./247897-skeleton-hotel.json) |
+| Skeleton Island | 435297 | [435297-skeleton-island.json](./435297-skeleton-island.json) |
 | Skeleton Jumper | 187999 | [187999-skeleton-jumper.json](./187999-skeleton-jumper.json) |
 | Skeleton King | 163962 | [163962-skeleton-king.json](./163962-skeleton-king.json) |
 | Skeleton King | 210844 | [210844-skeleton-king.json](./210844-skeleton-king.json) |
@@ -15866,6 +15867,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slip 'n Dip | 167365 | [167365-slip-n-dip.json](./167365-slip-n-dip.json) |
 | Slip 'n Slime | 310190 | [310190-slip-n-slime.json](./310190-slip-n-slime.json) |
 | Slip & Skid | 275082 | [275082-slip-and-skid.json](./275082-slip-and-skid.json) |
+| Slip Angle | 435305 | [435305-slip-angle.json](./435305-slip-angle.json) |
 | Slip Gear: Jet Pack | 28550 | [28550-slip-gear-jet-pack.json](./28550-slip-gear-jet-pack.json) |
 | Slip Gear: Jet Pack Wastlands | 28549 | [28549-slip-gear-jet-pack-wastlands.json](./28549-slip-gear-jet-pack-wastlands.json) |
 | Slip Oot | 368981 | [368981-slip-oot.json](./368981-slip-oot.json) |
@@ -41308,6 +41310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | System Flaw | 67695 | [67695-system-flaw.json](./67695-system-flaw.json) |
 | System Flaw Recruit | 79880 | [79880-system-flaw-recruit.json](./79880-system-flaw-recruit.json) |
 | System Goose Overload | 90651 | [90651-system-goose-overload.json](./90651-system-goose-overload.json) |
+| System Grid Crusher | 435287 | [435287-system-grid-crusher.json](./435287-system-grid-crusher.json) |
 | System Intruder | 421553 | [421553-system-intruder.json](./421553-system-intruder.json) |
 | System Intrusion | 169367 | [169367-system-intrusion.json](./169367-system-intrusion.json) |
 | System Invaders | 161525 | [161525-system-invaders.json](./161525-system-invaders.json) |
