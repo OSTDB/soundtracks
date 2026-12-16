@@ -920,6 +920,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NASCAR Road Racing | 94292 | [94292-nascar-road-racing.json](./94292-nascar-road-racing.json) |
 | NASCAR Rumble | 44879 | [44879-nascar-rumble.json](./44879-nascar-rumble.json) |
 | NASCAR SimRacing | 807 | [807-nascar-simracing.json](./807-nascar-simracing.json) |
+| NASCAR Team Racing | 436003 | [436003-nascar-team-racing.json](./436003-nascar-team-racing.json) |
 | NASCAR Thunder 2002 | 5946 | [5946-nascar-thunder-2002.json](./5946-nascar-thunder-2002.json) |
 | NASCAR Thunder 2003 | 242427 | [242427-nascar-thunder-2003.json](./242427-nascar-thunder-2003.json) |
 | NASCAR Thunder 2003 | 4028 | [4028-nascar-thunder-2003.json](./4028-nascar-thunder-2003.json) |
@@ -2927,6 +2928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoNoid | 414791 | [414791-neonoid.json](./414791-neonoid.json) |
 | NeoNomicon | 37005 | [37005-neonomicon.json](./37005-neonomicon.json) |
 | Neonova | 313646 | [313646-neonova.json](./313646-neonova.json) |
+| Neonova Puzzle: Blue | 436052 | [436052-neonova-puzzle-blue.json](./436052-neonova-puzzle-blue.json) |
 | NeonPlat | 61930 | [61930-neonplat.json](./61930-neonplat.json) |
 | NeonPlat Adventures | 61929 | [61929-neonplat-adventures.json](./61929-neonplat-adventures.json) |
 | NeonPlat Extreme | 61951 | [61951-neonplat-extreme.json](./61951-neonplat-extreme.json) |
