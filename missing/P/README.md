@@ -1119,6 +1119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paleokin | 420602 | [420602-paleokin.json](./420602-paleokin.json) |
 | Paleon | 148991 | [148991-paleon.json](./148991-paleon.json) |
 | Paleophage | 236601 | [236601-paleophage.json](./236601-paleophage.json) |
+| Paleosaic | 435999 | [435999-paleosaic.json](./435999-paleosaic.json) |
 | Palesuckers | 268968 | [268968-palesuckers.json](./268968-palesuckers.json) |
 | Paletta | 133822 | [133822-paletta.json](./133822-paletta.json) |
 | Palette | 185576 | [185576-palette.json](./185576-palette.json) |
@@ -1563,6 +1564,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pantheon | 128470 | [128470-pantheon.json](./128470-pantheon.json) |
 | Pantheon | 228624 | [228624-pantheon.json](./228624-pantheon.json) |
 | Pantheon | 431996 | [431996-pantheon.json](./431996-pantheon.json) |
+| Pantheon Cards | 436032 | [436032-pantheon-cards.json](./436032-pantheon-cards.json) |
 | Pantheon of War | 268874 | [268874-pantheon-of-war.json](./268874-pantheon-of-war.json) |
 | Pantheon Rift | 336794 | [336794-pantheon-rift.json](./336794-pantheon-rift.json) |
 | Pantheon: Card Game of Hentai - Part 1 | 267091 | [267091-pantheon-card-game-of-hentai-part-1.json](./267091-pantheon-card-game-of-hentai-part-1.json) |
@@ -3437,6 +3439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Path to Heaven | 148026 | [148026-path-to-heaven.json](./148026-path-to-heaven.json) |
 | Path to Knighthood | 255301 | [255301-path-to-knighthood.json](./255301-path-to-knighthood.json) |
 | Path to Light | 150280 | [150280-path-to-light.json](./150280-path-to-light.json) |
+| Path to Madness | 436000 | [436000-path-to-madness.json](./436000-path-to-madness.json) |
 | Path to Magehood | 286941 | [286941-path-to-magehood.json](./286941-path-to-magehood.json) |
 | Path to Mnemosyne | 68450 | [68450-path-to-mnemosyne.json](./68450-path-to-mnemosyne.json) |
 | Path to Nothing | 291436 | [291436-path-to-nothing.json](./291436-path-to-nothing.json) |
@@ -3785,6 +3788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawn | 30460 | [30460-pawn.json](./30460-pawn.json) |
 | Pawn Legends | 298471 | [298471-pawn-legends.json](./298471-pawn-legends.json) |
 | Pawn of the Dead | 107909 | [107909-pawn-of-the-dead.json](./107909-pawn-of-the-dead.json) |
+| Pawn or Die | 436009 | [436009-pawn-or-die.json](./436009-pawn-or-die.json) |
 | Pawn Planet | 258783 | [258783-pawn-planet.json](./258783-pawn-planet.json) |
 | Pawn Planet: First Sales | 306351 | [306351-pawn-planet-first-sales.json](./306351-pawn-planet-first-sales.json) |
 | Pawn Shop | 416428 | [416428-pawn-shop.json](./416428-pawn-shop.json) |
@@ -10850,6 +10854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Platdude in the Spirit Collector | 61953 | [61953-platdude-in-the-spirit-collector.json](./61953-platdude-in-the-spirit-collector.json) |
 | Plate | 339280 | [339280-plate.json](./339280-plate.json) |
 | Plate and Profit | 422244 | [422244-plate-and-profit.json](./422244-plate-and-profit.json) |
+| Plate Panic | 436025 | [436025-plate-panic.json](./436025-plate-panic.json) |
 | Plate Spinning | 202006 | [202006-plate-spinning.json](./202006-plate-spinning.json) |
 | Plateman | 240776 | [240776-plateman.json](./240776-plateman.json) |
 | Plates | 32188 | [32188-plates.json](./32188-plates.json) |
@@ -14067,6 +14072,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ponk's Jam | 157437 | [157437-ponks-jam.json](./157437-ponks-jam.json) |
 | Ponk's Jam: The Tulip Thief | 258902 | [258902-ponks-jam-the-tulip-thief.json](./258902-ponks-jam-the-tulip-thief.json) |
 | Ponkle | 111218 | [111218-ponkle.json](./111218-ponkle.json) |
+| Ponkoro: A Crowd Game About Climbing | 436015 | [436015-ponkoro-a-crowd-game-about-climbing.json](./436015-ponkoro-a-crowd-game-about-climbing.json) |
 | Ponolf | 302792 | [302792-ponolf.json](./302792-ponolf.json) |
 | Ponon! Deluxe | 263576 | [263576-ponon-deluxe.json](./263576-ponon-deluxe.json) |
 | Ponpoko | 39395 | [39395-ponpoko.json](./39395-ponpoko.json) |
@@ -14351,6 +14357,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop Rock 'N' Roll | 334445 | [334445-pop-rock-n-roll.json](./334445-pop-rock-n-roll.json) |
 | Pop Royale | 23334 | [23334-pop-royale.json](./23334-pop-royale.json) |
 | Pop Some Eyes | 240747 | [240747-pop-some-eyes.json](./240747-pop-some-eyes.json) |
+| Pop Stack | 436024 | [436024-pop-stack.json](./436024-pop-stack.json) |
 | Pop Star Academy | 344935 | [344935-pop-star-academy.json](./344935-pop-star-academy.json) |
 | Pop Star Classic | 214102 | [214102-pop-star-classic.json](./214102-pop-star-classic.json) |
 | Pop Star Debut | 324684 | [324684-pop-star-debut.json](./324684-pop-star-debut.json) |
