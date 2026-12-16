@@ -8755,7 +8755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All the World's Cravings | 404001 | [404001-all-the-worlds-cravings.json](./404001-all-the-worlds-cravings.json) |
 | All Things Devours | 60107 | [60107-all-things-devours.json](./60107-all-things-devours.json) |
 | All Things Equal I Would Prefer It If We Were Safe & Lonely Instead of Together & Afraid But I Cannot Deny That It Is Hard; or: A Solitary Spacecraft. | 133997 | [133997-all-things-equal-i-would-prefer-it-if-we-were-safe-and-lonely-instead-of-together-and-afraid-but-i-cannot-deny-that-it-is-hard-or-a-solitary-spacecraft.json](./133997-all-things-equal-i-would-prefer-it-if-we-were-safe-and-lonely-instead-of-together-and-afraid-but-i-cannot-deny-that-it-is-hard-or-a-solitary-spacecraft.json) |
-| All Those Dungeons in Alva's Head | 423747 | [423747-all-those-dungeons-in-alvas-head.json](./423747-all-those-dungeons-in-alvas-head.json) |
 | All to Get Her | 176529 | [176529-all-to-get-her.json](./176529-all-to-get-her.json) |
 | All to Race | 192705 | [192705-all-to-race.json](./192705-all-to-race.json) |
 | All Under Control | 335069 | [335069-all-under-control.json](./335069-all-under-control.json) |
