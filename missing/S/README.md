@@ -5607,6 +5607,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seek & Find Vol 1 | 109164 | [109164-seek-and-find-vol-1.json](./109164-seek-and-find-vol-1.json) |
 | Seek & Sail | 371180 | [371180-seek-and-sail.json](./371180-seek-and-sail.json) |
 | Seek & Snipe | 267106 | [267106-seek-and-snipe.json](./267106-seek-and-snipe.json) |
+| Seek and Click | 435107 | [435107-seek-and-click.json](./435107-seek-and-click.json) |
 | Seek and Destroy | 68783 | [68783-seek-and-destroy.json](./68783-seek-and-destroy.json) |
 | Seek and Find Adventures 3 | 206633 | [206633-seek-and-find-adventures-3.json](./206633-seek-and-find-adventures-3.json) |
 | Seek and Find Collection 1 | 146580 | [146580-seek-and-find-collection-1.json](./146580-seek-and-find-collection-1.json) |
@@ -11853,6 +11854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sigma | 260791 | [260791-sigma.json](./260791-sigma.json) |
 | Sigma 7 | 36861 | [36861-sigma-7.json](./36861-sigma-7.json) |
 | Sigma Battle Royale Shooter | 231899 | [231899-sigma-battle-royale-shooter.json](./231899-sigma-battle-royale-shooter.json) |
+| Sigma Coalesce | 435120 | [435120-sigma-coalesce.json](./435120-sigma-coalesce.json) |
 | Sigma Draconis | 133450 | [133450-sigma-draconis.json](./133450-sigma-draconis.json) |
 | Sigma Harmonics | 24946 | [24946-sigma-harmonics.json](./24946-sigma-harmonics.json) |
 | Sigma Impact | 159799 | [159799-sigma-impact.json](./159799-sigma-impact.json) |
@@ -24368,6 +24370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellbind | 18183 | [18183-spellbind.json](./18183-spellbind.json) |
 | Spellbind | 35646 | [35646-spellbind.json](./35646-spellbind.json) |
 | Spellbind Tactics | 131646 | [131646-spellbind-tactics.json](./131646-spellbind-tactics.json) |
+| SpellBinder | 435097 | [435097-spellbinder.json](./435097-spellbinder.json) |
 | Spellbinder: The Nexus Conflict | 62208 | [62208-spellbinder-the-nexus-conflict.json](./62208-spellbinder-the-nexus-conflict.json) |
 | Spellbinders | 58708 | [58708-spellbinders.json](./58708-spellbinders.json) |
 | SpellBit | 340186 | [340186-spellbit.json](./340186-spellbit.json) |
