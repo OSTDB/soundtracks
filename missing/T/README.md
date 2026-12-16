@@ -11840,7 +11840,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Griffon Legend | 202975 | [202975-the-griffon-legend.json](./202975-the-griffon-legend.json) |
 | The Grim Adventures of Billy & Mandy | 248521 | [248521-the-grim-adventures-of-billy-and-mandy.json](./248521-the-grim-adventures-of-billy-and-mandy.json) |
 | The Grim Adventures of Billy & Mandy: Billy the Kid | 333844 | [333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json](./333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json) |
+| The Grim Adventures of Billy & Mandy: Bone by Bone | 435848 | [435848-the-grim-adventures-of-billy-and-mandy-bone-by-bone.json](./435848-the-grim-adventures-of-billy-and-mandy-bone-by-bone.json) |
 | The Grim Adventures of Billy & Mandy: Freaky Freezeday | 98632 | [98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json](./98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json) |
+| The Grim Adventures of Billy & Mandy: One Day's Reign | 435843 | [435843-the-grim-adventures-of-billy-and-mandy-one-days-reign.json](./435843-the-grim-adventures-of-billy-and-mandy-one-days-reign.json) |
 | The Grim Adventures of Billy & Mandy: Solar Wind | 416038 | [416038-the-grim-adventures-of-billy-and-mandy-solar-wind.json](./416038-the-grim-adventures-of-billy-and-mandy-solar-wind.json) |
 | The Grim and I | 120837 | [120837-the-grim-and-i.json](./120837-the-grim-and-i.json) |
 | The Grim Ending | 148919 | [148919-the-grim-ending.json](./148919-the-grim-ending.json) |
@@ -26010,6 +26012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiltoff | 141803 | [141803-tiltoff.json](./141803-tiltoff.json) |
 | Tiltsies | 434285 | [434285-tiltsies.json](./434285-tiltsies.json) |
 | Tiltspace | 167673 | [167673-tiltspace.json](./167673-tiltspace.json) |
+| Tiltwood | 435827 | [435827-tiltwood.json](./435827-tiltwood.json) |
 | Tilvaryu Recollections | 82684 | [82684-tilvaryu-recollections.json](./82684-tilvaryu-recollections.json) |
 | Tim & Bear at the Airport | 127323 | [127323-tim-and-bear-at-the-airport.json](./127323-tim-and-bear-at-the-airport.json) |
 | Tim 7: Au Secours De Clara | 321348 | [321348-tim-7-au-secours-de-clara.json](./321348-tim-7-au-secours-de-clara.json) |
@@ -26904,6 +26907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Monster Haven | 348819 | [348819-tiny-monster-haven.json](./348819-tiny-monster-haven.json) |
 | Tiny Monsters | 368269 | [368269-tiny-monsters.json](./368269-tiny-monsters.json) |
 | Tiny Mortals VR | 118135 | [118135-tiny-mortals-vr.json](./118135-tiny-mortals-vr.json) |
+| Tiny Mouse Mining Co. | 435798 | [435798-tiny-mouse-mining-co.json](./435798-tiny-mouse-mining-co.json) |
 | Tiny Number Hunt! | 289194 | [289194-tiny-number-hunt.json](./289194-tiny-number-hunt.json) |
 | Tiny Onion Knight | 226157 | [226157-tiny-onion-knight.json](./226157-tiny-onion-knight.json) |
 | Tiny Passengers | 175247 | [175247-tiny-passengers.json](./175247-tiny-passengers.json) |
@@ -29572,6 +29576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tornado Mania! 3D | 318731 | [318731-tornado-mania-3d.json](./318731-tornado-mania-3d.json) |
 | Tornado Outbreak | 5237 | [5237-tornado-outbreak.json](./5237-tornado-outbreak.json) |
 | Tornado Raid / Tornado Blade | 297722 | [297722-tornado-raid-tornado-blade.json](./297722-tornado-raid-tornado-blade.json) |
+| Tornado Ranch | 435859 | [435859-tornado-ranch.json](./435859-tornado-ranch.json) |
 | Tornado: Caballo Del Zorro | 372911 | [372911-tornado-caballo-del-zorro.json](./372911-tornado-caballo-del-zorro.json) |
 | Tornado: Low Level | 23052 | [23052-tornado-low-level.json](./23052-tornado-low-level.json) |
 | Tornado: Operation Desert Storm | 73725 | [73725-tornado-operation-desert-storm.json](./73725-tornado-operation-desert-storm.json) |
@@ -30883,6 +30888,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower of Evil | 25731 | [25731-tower-of-evil.json](./25731-tower-of-evil.json) |
 | Tower of Fangs: Summoned to Another World, I Was Locked in a Tower with 299 Strikers, Only the Last Egoist Goes Home | 419376 | [419376-tower-of-fangs-summoned-to-another-world-i-was-locked-in-a-tower-with-299-strikers-only-the-last-egoist-goes-home.json](./419376-tower-of-fangs-summoned-to-another-world-i-was-locked-in-a-tower-with-299-strikers-only-the-last-egoist-goes-home.json) |
 | Tower of Fantasy | 256153 | [256153-tower-of-fantasy.json](./256153-tower-of-fantasy.json) |
+| Tower of Fantasy: Artificial Island | 435799 | [435799-tower-of-fantasy-artificial-island.json](./435799-tower-of-fantasy-artificial-island.json) |
 | Tower of Fate | 110830 | [110830-tower-of-fate.json](./110830-tower-of-fate.json) |
 | Tower of Fear | 73743 | [73743-tower-of-fear.json](./73743-tower-of-fear.json) |
 | Tower of Feles | 416550 | [416550-tower-of-feles.json](./416550-tower-of-feles.json) |
