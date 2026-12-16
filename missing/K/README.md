@@ -7340,7 +7340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyoukaisen no Horizon Portable | 64999 | [64999-kyoukaisen-no-horizon-portable.json](./64999-kyoukaisen-no-horizon-portable.json) |
 | Kyouki Drip | 281252 | [281252-kyouki-drip.json](./281252-kyouki-drip.json) |
 | Kyouko no Tame ni Kane wa Naru | 205081 | [205081-kyouko-no-tame-ni-kane-wa-naru.json](./205081-kyouko-no-tame-ni-kane-wa-naru.json) |
-| Kyoumei | 424457 | [424457-kyoumei.json](./424457-kyoumei.json) |
 | Kyouraku: Sanyo - Toyomaru Parlor! Parlor! | 37883 | [37883-kyouraku-sanyo-toyomaru-parlor-parlor.json](./37883-kyouraku-sanyo-toyomaru-parlor-parlor.json) |
 | Kyouraku: Sanyo - Toyomaru Parlor! Parlor! 2 | 37882 | [37882-kyouraku-sanyo-toyomaru-parlor-parlor-2.json](./37882-kyouraku-sanyo-toyomaru-parlor-parlor-2.json) |
 | Kyouraku: Sanyo - Toyomaru Parlor! Parlor! 3 | 37881 | [37881-kyouraku-sanyo-toyomaru-parlor-parlor-3.json](./37881-kyouraku-sanyo-toyomaru-parlor-parlor-3.json) |
