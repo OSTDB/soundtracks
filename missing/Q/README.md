@@ -593,7 +593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarantine City | 361970 | [361970-quarantine-city.json](./361970-quarantine-city.json) |
 | Quarantine Cutz | 150519 | [150519-quarantine-cutz.json](./150519-quarantine-cutz.json) |
 | Quarantine Diary | 142539 | [142539-quarantine-diary.json](./142539-quarantine-diary.json) |
-| Quarantine Lab Sort | 423590 | [423590-quarantine-lab-sort.json](./423590-quarantine-lab-sort.json) |
 | Quarantine Lockdown Simulator: Zombie Border | 366217 | [366217-quarantine-lockdown-simulator-zombie-border.json](./366217-quarantine-lockdown-simulator-zombie-border.json) |
 | Quarantine Market Simulator | 399218 | [399218-quarantine-market-simulator.json](./399218-quarantine-market-simulator.json) |
 | Quarantine Run | 155999 | [155999-quarantine-run.json](./155999-quarantine-run.json) |
@@ -624,7 +623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarter Five | 355561 | [355561-quarter-five.json](./355561-quarter-five.json) |
 | Quarter Fraction | 181190 | [181190-quarter-fraction.json](./181190-quarter-fraction.json) |
 | Quarter Horse Racing | 130223 | [130223-quarter-horse-racing.json](./130223-quarter-horse-racing.json) |
-| Quarter Mile | 423276 | [423276-quarter-mile.json](./423276-quarter-mile.json) |
 | Quarter Monkey | 233759 | [233759-quarter-monkey.json](./233759-quarter-monkey.json) |
 | Quarter of Severance | 418128 | [418128-quarter-of-severance.json](./418128-quarter-of-severance.json) |
 | Quarter Past Curse | 185548 | [185548-quarter-past-curse.json](./185548-quarter-past-curse.json) |
@@ -1154,7 +1152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet | 412220 | [412220-quiet.json](./412220-quiet.json) |
 | Quiet as a Mouse | 315230 | [315230-quiet-as-a-mouse.json](./315230-quiet-as-a-mouse.json) |
 | Quiet Basement | 178783 | [178783-quiet-basement.json](./178783-quiet-basement.json) |
-| Quiet Bloom | 422993 | [422993-quiet-bloom.json](./422993-quiet-bloom.json) |
 | Quiet Bruise | 406665 | [406665-quiet-bruise.json](./406665-quiet-bruise.json) |
 | Quiet Christmas | 58236 | [58236-quiet-christmas.json](./58236-quiet-christmas.json) |
 | Quiet City | 82557 | [82557-quiet-city.json](./82557-quiet-city.json) |
@@ -1247,7 +1244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiverless | 353791 | [353791-quiverless.json](./353791-quiverless.json) |
 | QuiVr | 32870 | [32870-quivr.json](./32870-quivr.json) |
 | QuiVr Vanguard | 111696 | [111696-quivr-vanguard.json](./111696-quivr-vanguard.json) |
-| Quiwi | 424001 | [424001-quiwi.json](./424001-quiwi.json) |
 | Quixotic | 408244 | [408244-quixotic.json](./408244-quixotic.json) |
 | Quixzel Rush Halloween Party | 180048 | [180048-quixzel-rush-halloween-party.json](./180048-quixzel-rush-halloween-party.json) |
 | Quixzel Rush Pumpkin Bash | 180061 | [180061-quixzel-rush-pumpkin-bash.json](./180061-quixzel-rush-pumpkin-bash.json) |
