@@ -3300,6 +3300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neural Dominion | 318543 | [318543-neural-dominion.json](./318543-neural-dominion.json) |
 | Neural Drive | 390584 | [390584-neural-drive.json](./390584-neural-drive.json) |
 | Neural Gear | 93545 | [93545-neural-gear.json](./93545-neural-gear.json) |
+| Neural Goblins | 435672 | [435672-neural-goblins.json](./435672-neural-goblins.json) |
 | Neural Maze | 415283 | [415283-neural-maze.json](./415283-neural-maze.json) |
 | Neural Nest | 244206 | [244206-neural-nest.json](./244206-neural-nest.json) |
 | Neural Nexus | 257849 | [257849-neural-nexus.json](./257849-neural-nexus.json) |
