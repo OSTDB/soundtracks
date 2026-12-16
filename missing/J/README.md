@@ -337,7 +337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jacob's Room | 228988 | [228988-jacobs-room.json](./228988-jacobs-room.json) |
 | Jacqueline White: Bad Trouble in the Red Desert | 169991 | [169991-jacqueline-white-bad-trouble-in-the-red-desert.json](./169991-jacqueline-white-bad-trouble-in-the-red-desert.json) |
 | Jacqueline Wilson's Tracy Beaker: The Game | 67562 | [67562-jacqueline-wilsons-tracy-beaker-the-game.json](./67562-jacqueline-wilsons-tracy-beaker-the-game.json) |
-| Jacunda Rangers: The Battle for Paracuru | 422346 | [422346-jacunda-rangers-the-battle-for-paracuru.json](./422346-jacunda-rangers-the-battle-for-paracuru.json) |
 | Jad | 151133 | [151133-jad.json](./151133-jad.json) |
 | JaDa Fishin' | 222948 | [222948-jada-fishin.json](./222948-jada-fishin.json) |
 | Jade Base | 308336 | [308336-jade-base.json](./308336-jade-base.json) |
@@ -1527,7 +1526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetpack Jump | 119206 | [119206-jetpack-jump.json](./119206-jetpack-jump.json) |
 | Jetpack Kiwi | 257813 | [257813-jetpack-kiwi.json](./257813-jetpack-kiwi.json) |
 | Jetpack Man | 312207 | [312207-jetpack-man.json](./312207-jetpack-man.json) |
-| Jetpack Mission | 422331 | [422331-jetpack-mission.json](./422331-jetpack-mission.json) |
 | Jetpack Mosaic | 433208 | [433208-jetpack-mosaic.json](./433208-jetpack-mosaic.json) |
 | Jetpack Pig | 234988 | [234988-jetpack-pig.json](./234988-jetpack-pig.json) |
 | Jetpack Porter | 30448 | [30448-jetpack-porter.json](./30448-jetpack-porter.json) |
@@ -1811,7 +1809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jiànxiá Qíngyuán Èr | 350553 | [350553-jianxia-qingyuan-er.json](./350553-jianxia-qingyuan-er.json) |
 | Jiànxiá Tú | 157674 | [157674-jianxia-tu.json](./157674-jianxia-tu.json) |
 | Jiao Wo Zhu Zao Shi | 126204 | [126204-jiao-wo-zhu-zao-shi.json](./126204-jiao-wo-zhu-zao-shi.json) |
-| Jiaohun | 422246 | [422246-jiaohun.json](./422246-jiaohun.json) |
 | Jiaozi & Shopkeeper | 383578 | [383578-jiaozi-and-shopkeeper.json](./383578-jiaozi-and-shopkeeper.json) |
 | Jiayou MemoVirus | 134978 | [134978-jiayou-memovirus.json](./134978-jiayou-memovirus.json) |
 | Jibaku Kanojo: Kanojo wa Kakurete Mimodaeru | 194603 | [194603-jibaku-kanojo-kanojo-wa-kakurete-mimodaeru.json](./194603-jibaku-kanojo-kanojo-wa-kakurete-mimodaeru.json) |
@@ -1837,7 +1834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigen Bakudan Kaijo | 349942 | [349942-jigen-bakudan-kaijo.json](./349942-jigen-bakudan-kaijo.json) |
 | Jigenro | 402443 | [402443-jigenro.json](./402443-jigenro.json) |
 | Jiggie. For Fun. | 316883 | [316883-jiggie-for-fun.json](./316883-jiggie-for-fun.json) |
-| Jiggle or Physics | 422621 | [422621-jiggle-or-physics.json](./422621-jiggle-or-physics.json) |
 | Jiggly Strike | 373798 | [373798-jiggly-strike.json](./373798-jiggly-strike.json) |
 | Jiggly Zone | 250524 | [250524-jiggly-zone.json](./250524-jiggly-zone.json) |
 | Jiggraph | 311068 | [311068-jiggraph.json](./311068-jiggraph.json) |
@@ -1855,7 +1851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigoku Train | 314069 | [314069-jigoku-train.json](./314069-jigoku-train.json) |
 | Jigoku Unko | 151195 | [151195-jigoku-unko.json](./151195-jigoku-unko.json) |
 | Jigoku Unko: Toripuru | 203742 | [203742-jigoku-unko-toripuru.json](./203742-jigoku-unko-toripuru.json) |
-| Jigoku Yugi | 422574 | [422574-jigoku-yugi.json](./422574-jigoku-yugi.json) |
 | Jigokuraku: Paradise Battle | 409820 | [409820-jigokuraku-paradise-battle.json](./409820-jigokuraku-paradise-battle.json) |
 | Jigoro | 367140 | [367140-jigoro.json](./367140-jigoro.json) |
 | Jigrift | 383401 | [383401-jigrift.json](./383401-jigrift.json) |
@@ -2921,7 +2916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joker Poker: Video Poker | 146862 | [146862-joker-poker-video-poker.json](./146862-joker-poker-video-poker.json) |
 | Joker Show: Horror Escape | 258503 | [258503-joker-show-horror-escape.json](./258503-joker-show-horror-escape.json) |
 | Joker w Coat Physics | 342188 | [342188-joker-w-coat-physics.json](./342188-joker-w-coat-physics.json) |
-| Joker's Knock | 422671 | [422671-jokers-knock.json](./422671-jokers-knock.json) |
 | Joking Hazard | 340819 | [340819-joking-hazard.json](./340819-joking-hazard.json) |
 | Jokull | 184149 | [184149-jokull.json](./184149-jokull.json) |
 | Jollibae | 355173 | [355173-jollibae.json](./355173-jollibae.json) |
@@ -4675,7 +4669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just One More Sheet | 434581 | [434581-just-one-more-sheet.json](./434581-just-one-more-sheet.json) |
 | Just One More Spell | 387544 | [387544-just-one-more-spell.json](./387544-just-one-more-spell.json) |
 | Just one, must choose | 135050 | [135050-just-one-must-choose.json](./135050-just-one-must-choose.json) |
-| Just Open the Door | 422214 | [422214-just-open-the-door.json](./422214-just-open-the-door.json) |
 | Just Passing | 176344 | [176344-just-passing.json](./176344-just-passing.json) |
 | Just Passing Chapter 2 | 307698 | [307698-just-passing-chapter-2.json](./307698-just-passing-chapter-2.json) |
 | Just Peasants | 435539 | [435539-just-peasants.json](./435539-just-peasants.json) |
@@ -4700,7 +4693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Shapes & Beats: Hardcore Edition | 118174 | [118174-just-shapes-and-beats-hardcore-edition.json](./118174-just-shapes-and-beats-hardcore-edition.json) |
 | Just Shoot | 191433 | [191433-just-shoot.json](./191433-just-shoot.json) |
 | Just Shoot: Slimes | 219651 | [219651-just-shoot-slimes.json](./219651-just-shoot-slimes.json) |
-| Just Shovel It! | 422666 | [422666-just-shovel-it.json](./422666-just-shovel-it.json) |
 | Just Shut Up and Drive | 185205 | [185205-just-shut-up-and-drive.json](./185205-just-shut-up-and-drive.json) |
 | Just Sign! | 207297 | [207297-just-sign.json](./207297-just-sign.json) |
 | Just Sing | 23386 | [23386-just-sing.json](./23386-just-sing.json) |
@@ -4828,7 +4820,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juuouki | 38073 | [38073-juuouki.json](./38073-juuouki.json) |
 | Juuouki | 86410 | [86410-juuouki.json](./86410-juuouki.json) |
 | Juurin | 93986 | [93986-juurin.json](./93986-juurin.json) |
-| Juuroudou | 422525 | [422525-juuroudou.json](./422525-juuroudou.json) |
 | Juurru | 241839 | [241839-juurru.json](./241839-juurru.json) |
 | Juuryoku Shisen-shou | 206352 | [206352-juuryoku-shisen-shou.json](./206352-juuryoku-shisen-shou.json) |
 | Juusanshi Engi: Engetsu Sangokuden 1 & 2 | 136758 | [136758-juusanshi-engi-engetsu-sangokuden-1-and-2.json](./136758-juusanshi-engi-engetsu-sangokuden-1-and-2.json) |
