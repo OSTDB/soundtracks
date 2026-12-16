@@ -4303,6 +4303,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Feet of Fury | 73890 | [73890-feet-of-fury.json](./73890-feet-of-fury.json) |
 | Feet Paradise | 301885 | [301885-feet-paradise.json](./301885-feet-paradise.json) |
 | Feet Sweeper | 244495 | [244495-feet-sweeper.json](./244495-feet-sweeper.json) |
+| Feetle Game | 435633 | [435633-feetle-game.json](./435633-feetle-game.json) |
 | Feevo HD | 232546 | [232546-feevo-hd.json](./232546-feevo-hd.json) |
 | Fegefeuer Soul Tower | 285324 | [285324-fegefeuer-soul-tower.json](./285324-fegefeuer-soul-tower.json) |
 | Fei | 172909 | [172909-fei.json](./172909-fei.json) |
@@ -9734,6 +9735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flux | 92956 | [92956-flux.json](./92956-flux.json) |
 | Flux Ascendant | 403544 | [403544-flux-ascendant.json](./403544-flux-ascendant.json) |
 | Flux Caves | 119719 | [119719-flux-caves.json](./119719-flux-caves.json) |
+| Flux Caves 2 | 435645 | [435645-flux-caves-2.json](./435645-flux-caves-2.json) |
 | Flux Circuit | 434040 | [434040-flux-circuit.json](./434040-flux-circuit.json) |
 | Flux Empyrean | 383372 | [383372-flux-empyrean.json](./383372-flux-empyrean.json) |
 | Flux Family Secrets: The Rabbit Hole | 209458 | [209458-flux-family-secrets-the-rabbit-hole.json](./209458-flux-family-secrets-the-rabbit-hole.json) |
@@ -11784,6 +11786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortified Zone | 85637 | [85637-fortified-zone.json](./85637-fortified-zone.json) |
 | Fortify | 143188 | [143188-fortify.json](./143188-fortify.json) |
 | Fortify: Special Edition | 25055 | [25055-fortify-special-edition.json](./25055-fortify-special-edition.json) |
+| Fortillion | 435664 | [435664-fortillion.json](./435664-fortillion.json) |
 | Fortiori | 374937 | [374937-fortiori.json](./374937-fortiori.json) |
 | Fortissimo | 12643 | [12643-fortissimo.json](./12643-fortissimo.json) |
 | Fortissimo FA//Akkord:Nachsten Phase | 101597 | [101597-fortissimo-fa-akkord-nachsten-phase.json](./101597-fortissimo-fa-akkord-nachsten-phase.json) |
