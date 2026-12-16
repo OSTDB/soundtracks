@@ -2257,6 +2257,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Key Of The Magic | 376128 | [376128-key-of-the-magic.json](./376128-key-of-the-magic.json) |
 | Key to Heaven | 143559 | [143559-key-to-heaven.json](./143559-key-to-heaven.json) |
 | Key: Maze of Illusions | 191545 | [191545-key-maze-of-illusions.json](./191545-key-maze-of-illusions.json) |
+| Keyarium | 435295 | [435295-keyarium.json](./435295-keyarium.json) |
 | Keyboard Creations! | 41569 | [41569-keyboard-creations.json](./41569-keyboard-creations.json) |
 | Keyboard Crush | 320983 | [320983-keyboard-crush.json](./320983-keyboard-crush.json) |
 | Keyboard Drumset Fucking Werewolf | 65586 | [65586-keyboard-drumset-fucking-werewolf.json](./65586-keyboard-drumset-fucking-werewolf.json) |
@@ -4863,6 +4864,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klash | 62697 | [62697-klash.json](./62697-klash.json) |
 | KlashBall | 67941 | [67941-klashball.json](./67941-klashball.json) |
 | Klass of '99 | 120660 | [120660-klass-of-99.json](./120660-klass-of-99.json) |
+| Klast | 435234 | [435234-klast.json](./435234-klast.json) |
 | Klasztor: Das Kloster | 398813 | [398813-klasztor-das-kloster.json](./398813-klasztor-das-kloster.json) |
 | Klątwa | 78573 | [78573-klatwa.json](./78573-klatwa.json) |
 | Klaus | 15488 | [15488-klaus.json](./15488-klaus.json) |
