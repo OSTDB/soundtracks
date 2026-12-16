@@ -289,7 +289,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jackie Chan's Action Kung Fu | 12522 | [12522-jackie-chans-action-kung-fu.json](./12522-jackie-chans-action-kung-fu.json) |
 | Jackie’s Forest: Outsourced | 396716 | [396716-jackie-s-forest-outsourced.json](./396716-jackie-s-forest-outsourced.json) |
 | Jackie's Tapes | 339402 | [339402-jackies-tapes.json](./339402-jackies-tapes.json) |
-| Jacknark | 425401 | [425401-jacknark.json](./425401-jacknark.json) |
 | Jacko in Hell | 393911 | [393911-jacko-in-hell.json](./393911-jacko-in-hell.json) |
 | Jacko in Hell 2 | 393912 | [393912-jacko-in-hell-2.json](./393912-jacko-in-hell-2.json) |
 | Jackplot | 346774 | [346774-jackplot.json](./346774-jackplot.json) |
@@ -892,7 +891,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jarheads | 55510 | [55510-jarheads.json](./55510-jarheads.json) |
 | Jarinko Chie | 346029 | [346029-jarinko-chie.json](./346029-jarinko-chie.json) |
 | Jarinko Chie: Bakudan Musume no Shiawase Sagashi | 48453 | [48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json](./48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json) |
-| Jarkeeper | 425200 | [425200-jarkeeper.json](./425200-jarkeeper.json) |
 | Jarnasmal | 405569 | [405569-jarnasmal.json](./405569-jarnasmal.json) |
 | Jaro Adventures | 305927 | [305927-jaro-adventures.json](./305927-jaro-adventures.json) |
 | Jaro TCG | 339874 | [339874-jaro-tcg.json](./339874-jaro-tcg.json) |
@@ -3227,7 +3225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joust | 278132 | [278132-joust.json](./278132-joust.json) |
 | Joust | 287078 | [287078-joust.json](./287078-joust.json) |
 | Joust 2: Survival of the Fittest | 39371 | [39371-joust-2-survival-of-the-fittest.json](./39371-joust-2-survival-of-the-fittest.json) |
-| Joust Champions | 425164 | [425164-joust-champions.json](./425164-joust-champions.json) |
 | Joust In Love | 176221 | [176221-joust-in-love.json](./176221-joust-in-love.json) |
 | Joust Legend | 60567 | [60567-joust-legend.json](./60567-joust-legend.json) |
 | Joust Pong | 40762 | [40762-joust-pong.json](./40762-joust-pong.json) |
@@ -3924,7 +3921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JumpoPitec | 111968 | [111968-jumpopitec.json](./111968-jumpopitec.json) |
 | JumpOut | 300987 | [300987-jumpout.json](./300987-jumpout.json) |
 | Jumpox | 243735 | [243735-jumpox.json](./243735-jumpox.json) |
-| Jumppass | 425009 | [425009-jumppass.json](./425009-jumppass.json) |
 | Jumppass 2 | 411277 | [411277-jumppass-2.json](./411277-jumppass-2.json) |
 | Jumppy Egg | 27152 | [27152-jumppy-egg.json](./27152-jumppy-egg.json) |
 | Jumps VR | 156041 | [156041-jumps-vr.json](./156041-jumps-vr.json) |
