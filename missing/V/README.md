@@ -551,7 +551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ValkyrieRecomp | 416439 | [416439-valkyrierecomp.json](./416439-valkyrierecomp.json) |
 | Valkyrius | 9434 | [9434-valkyrius.json](./9434-valkyrius.json) |
 | Valkyrius Prime | 32340 | [32340-valkyrius-prime.json](./32340-valkyrius-prime.json) |
-| Valkyrja | 425310 | [425310-valkyrja.json](./425310-valkyrja.json) |
 | Valla | 394379 | [394379-valla.json](./394379-valla.json) |
 | Valledi | 223209 | [223209-valledi.json](./223209-valledi.json) |
 | Vallen | 241955 | [241955-vallen.json](./241955-vallen.json) |
@@ -2076,7 +2075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vibe Punch | 383302 | [383302-vibe-punch.json](./383302-vibe-punch.json) |
 | Vibe Taxi | 419449 | [419449-vibe-taxi.json](./419449-vibe-taxi.json) |
 | Vibe Together | 423193 | [423193-vibe-together.json](./423193-vibe-together.json) |
-| Vibe Train | 425133 | [425133-vibe-train.json](./425133-vibe-train.json) |
 | Vibes | 354901 | [354901-vibes.json](./354901-vibes.json) |
 | Vibes | 94126 | [94126-vibes.json](./94126-vibes.json) |
 | Vibin'Vendetta | 302671 | [302671-vibinvendetta.json](./302671-vibinvendetta.json) |
@@ -2484,8 +2482,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viking Invasion | 67331 | [67331-viking-invasion.json](./67331-viking-invasion.json) |
 | Viking Invasion 2 - Tower Defense | 85476 | [85476-viking-invasion-2-tower-defense.json](./85476-viking-invasion-2-tower-defense.json) |
 | Viking Life | 210788 | [210788-viking-life.json](./210788-viking-life.json) |
-| Viking Nest | 425190 | [425190-viking-nest.json](./425190-viking-nest.json) |
-| Viking Nest: Collector's Edition | 425191 | [425191-viking-nest-collectors-edition.json](./425191-viking-nest-collectors-edition.json) |
 | Viking Rage VR | 28534 | [28534-viking-rage-vr.json](./28534-viking-rage-vr.json) |
 | Viking Raider | 208118 | [208118-viking-raider.json](./208118-viking-raider.json) |
 | Viking Raider | 24666 | [24666-viking-raider.json](./24666-viking-raider.json) |
@@ -2530,7 +2526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vikings: Age of the Axe | 149504 | [149504-vikings-age-of-the-axe.json](./149504-vikings-age-of-the-axe.json) |
 | Vikings: an Archer's Journey | 134141 | [134141-vikings-an-archers-journey.json](./134141-vikings-an-archers-journey.json) |
 | Vikings: For Valhalla | 216062 | [216062-vikings-for-valhalla.json](./216062-vikings-for-valhalla.json) |
-| Vikings: Sex and Blood - Chapter 2 | 425218 | [425218-vikings-sex-and-blood-chapter-2.json](./425218-vikings-sex-and-blood-chapter-2.json) |
 | Vikings: The Strategy of Ultimate Conquest | 73590 | [73590-vikings-the-strategy-of-ultimate-conquest.json](./73590-vikings-the-strategy-of-ultimate-conquest.json) |
 | Vikings: Valhalla | 266144 | [266144-vikings-valhalla.json](./266144-vikings-valhalla.json) |
 | Vikings: Valhalla Saga | 228120 | [228120-vikings-valhalla-saga.json](./228120-vikings-valhalla-saga.json) |
@@ -3224,7 +3219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VirtuaVerse | 36850 | [36850-virtuaverse.json](./36850-virtuaverse.json) |
 | Virtue | 282015 | [282015-virtue.json](./282015-virtue.json) |
 | Virtue and a Sledgehammer | 381077 | [381077-virtue-and-a-sledgehammer.json](./381077-virtue-and-a-sledgehammer.json) |
-| Virtue: Prologue | 425299 | [425299-virtue-prologue.json](./425299-virtue-prologue.json) |
 | Virtue's Heaven | 204432 | [204432-virtues-heaven.json](./204432-virtues-heaven.json) |
 | Virtuelle Moorhuhn Jagd | 282432 | [282432-virtuelle-moorhuhn-jagd.json](./282432-virtuelle-moorhuhn-jagd.json) |
 | Virtueror: The Virtual Conqueror | 216859 | [216859-virtueror-the-virtual-conqueror.json](./216859-virtueror-the-virtual-conqueror.json) |
@@ -4138,7 +4132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vortle | 186286 | [186286-vortle.json](./186286-vortle.json) |
 | VortX | 375264 | [375264-vortx.json](./375264-vortx.json) |
 | Vorum | 268163 | [268163-vorum.json](./268163-vorum.json) |
-| Vorynth: Ashfall | 425080 | [425080-vorynth-ashfall.json](./425080-vorynth-ashfall.json) |
 | Vorzain | 413494 | [413494-vorzain.json](./413494-vorzain.json) |
 | Vos en Haas: Het ij van uil | 78645 | [78645-vos-en-haas-het-ij-van-uil.json](./78645-vos-en-haas-het-ij-van-uil.json) |
 | Vos en Haas: Het plan van Haas | 98923 | [98923-vos-en-haas-het-plan-van-haas.json](./98923-vos-en-haas-het-plan-van-haas.json) |
@@ -4302,7 +4295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voyeur Villa: Harem Manager | 296654 | [296654-voyeur-villa-harem-manager.json](./296654-voyeur-villa-harem-manager.json) |
 | Voyna | 224781 | [224781-voyna.json](./224781-voyna.json) |
 | VP Voyage | 401517 | [401517-vp-voyage.json](./401517-vp-voyage.json) |
-| VPet Sort Together: Cozy Tidy Up | 425007 | [425007-vpet-sort-together-cozy-tidy-up.json](./425007-vpet-sort-together-cozy-tidy-up.json) |
 | VPet-Simulator | 292021 | [292021-vpet-simulator.json](./292021-vpet-simulator.json) |
 | VPet: Pancake Cat Skin package | 294798 | [294798-vpet-pancake-cat-skin-package.json](./294798-vpet-pancake-cat-skin-package.json) |
 | VPetlings | 395580 | [395580-vpetlings.json](./395580-vpetlings.json) |
