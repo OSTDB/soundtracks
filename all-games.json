@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T13:55:55.936Z",
-  "total_soundtracks": 4116,
+  "generated_at": "2026-12-16T15:55:59.162Z",
+  "total_soundtracks": 4117,
   "games": [
     {
       "igdb_id": 292844,
@@ -23887,6 +23887,20 @@
       ]
     },
     {
+      "igdb_id": 422257,
+      "game_name": "Kingdom Two Crowns: Pharaoh Lands",
+      "game_url": "https://ostdb.net/games/kingdom-two-crowns-pharaoh-lands",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27302a8463c53db73157cfb2ce6",
+      "albums": [
+        {
+          "album_name": "Kingdom Two Crowns: Pharaoh Lands (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7BJFJvqDvpHgtZxdLG8vOj",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 24881,
       "game_name": "Kingdom: New Lands",
       "game_url": "https://ostdb.net/games/kingdom-new-lands",
@@ -31003,7 +31017,7 @@
         {
           "album_name": "Oink Splash Party (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7iaWruKokJy3Vc1YO9qPSY",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/oink-splash-party-original-soundtrack-ep/6815372520",
           "album_link_url": ""
         }
       ]
