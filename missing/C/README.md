@@ -5227,6 +5227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catjong 2: Pawprints in the Snow | 402101 | [402101-catjong-2-pawprints-in-the-snow.json](./402101-catjong-2-pawprints-in-the-snow.json) |
 | Catjong 3: Purrl of the East | 393825 | [393825-catjong-3-purrl-of-the-east.json](./393825-catjong-3-purrl-of-the-east.json) |
 | Catjong 5: Paw Canyon | 402100 | [402100-catjong-5-paw-canyon.json](./402100-catjong-5-paw-canyon.json) |
+| Catjong 7: Purradise Heights | 436037 | [436037-catjong-7-purradise-heights.json](./436037-catjong-7-purradise-heights.json) |
 | CatJump | 256139 | [256139-catjump.json](./256139-catjump.json) |
 | Catkanoid | 373297 | [373297-catkanoid.json](./373297-catkanoid.json) |
 | Catlandia: Crisis at Fort Pawprint | 129259 | [129259-catlandia-crisis-at-fort-pawprint.json](./129259-catlandia-crisis-at-fort-pawprint.json) |
@@ -6469,6 +6470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chair Spinning Simulator | 192629 | [192629-chair-spinning-simulator.json](./192629-chair-spinning-simulator.json) |
 | Chair Up! | 177196 | [177196-chair-up.json](./177196-chair-up.json) |
 | Chairades | 179995 | [179995-chairades.json](./179995-chairades.json) |
+| Chairman FC | 436012 | [436012-chairman-fc.json](./436012-chairman-fc.json) |
 | Chairs | 281987 | [281987-chairs.json](./281987-chairs.json) |
 | Chakan | 282492 | [282492-chakan.json](./282492-chakan.json) |
 | Chakan for Hexen | 309624 | [309624-chakan-for-hexen.json](./309624-chakan-for-hexen.json) |
@@ -12100,6 +12102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Close Your Eyes | 133323 | [133323-close-your-eyes.json](./133323-close-your-eyes.json) |
 | Close Your Eyes | 35075 | [35075-close-your-eyes.json](./35075-close-your-eyes.json) |
 | Close Your Eyes: The Twisted Puzzle | 163551 | [163551-close-your-eyes-the-twisted-puzzle.json](./163551-close-your-eyes-the-twisted-puzzle.json) |
+| Close Your Eyez | 436043 | [436043-close-your-eyez.json](./436043-close-your-eyez.json) |
 | CloseCall | 155991 | [155991-closecall.json](./155991-closecall.json) |
 | Closed Circuit | 254175 | [254175-closed-circuit.json](./254175-closed-circuit.json) |
 | Closed Circuit Television | 378371 | [378371-closed-circuit-television.json](./378371-closed-circuit-television.json) |
@@ -17839,6 +17842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Court of Darkness: Adoration's Kiss | 414790 | [414790-court-of-darkness-adorations-kiss.json](./414790-court-of-darkness-adorations-kiss.json) |
 | Court of Darkness: Captivation's Kiss | 399622 | [399622-court-of-darkness-captivations-kiss.json](./399622-court-of-darkness-captivations-kiss.json) |
 | Court of Darkness: Temptation's Kiss | 370803 | [370803-court-of-darkness-temptations-kiss.json](./370803-court-of-darkness-temptations-kiss.json) |
+| Court of the Damned | 436001 | [436001-court-of-the-damned.json](./436001-court-of-the-damned.json) |
 | Court Sort VR | 219745 | [219745-court-sort-vr.json](./219745-court-sort-vr.json) |
 | Court, Connect, Capture | 244282 | [244282-court-connect-capture.json](./244282-court-connect-capture.json) |
 | Courting Death | 318791 | [318791-courting-death.json](./318791-courting-death.json) |
