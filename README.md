@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,120" src="https://img.shields.io/badge/soundtracks-4%2C120-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,637" src="https://img.shields.io/badge/games-3%2C637-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 362,591" src="https://img.shields.io/badge/missing-362%2C591-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 362,120" src="https://img.shields.io/badge/missing-362%2C120-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pew-pew-magic-wizard-fighter"><img src="https://i.scdn.co/image/ab67616d0000b27310ade3a30b3a105b1a2dd402" width="120" height="120" alt="" /></a><br /><sub><b>Pew Pew Magic Wizard Fighter</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cybersprawl-survivors"><img src="https://i.scdn.co/image/ab67616d0000b273d24991dd65a28a21b73b5782" width="120" height="120" alt="" /></a><br /><sub><b>CyberSprawl: Survivors</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/drowse"><img src="https://i.scdn.co/image/ab67616d0000b27342f858a1842bcf78527bdda6" width="120" height="120" alt="" /></a><br /><sub><b>Drowse</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kingdom-two-crowns-pharaoh-lands"><img src="https://i.scdn.co/image/ab67616d0000b27302a8463c53db73157cfb2ce6" width="120" height="120" alt="" /></a><br /><sub><b>Kingdom Two Crowns: Pharaoh Lands</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oink-splash-party"><img src="https://i.scdn.co/image/ab67616d0000b2733395a6f47dbef4330bf23f58" width="120" height="120" alt="" /></a><br /><sub><b>Oink Splash Party</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/deep-frost"><img src="https://i.scdn.co/image/ab67616d0000b273e4f58b65fb597fe19694b749" width="120" height="120" alt="" /></a><br /><sub><b>Deep Frost</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/all-those-dungeons-in-alvas-head"><img src="https://i.scdn.co/image/ab67616d0000b273fbae8cf8c13faaece63be6b5" width="120" height="120" alt="" /></a><br /><sub><b>All Those Dungeons in Alva's Head</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trollheim-gnomes"><img src="https://i.scdn.co/image/ab67616d0000b27339e51eea19cae0653fb51498" width="120" height="120" alt="" /></a><br /><sub><b>Trollheim: Gnomes</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mini-bash"><img src="https://i.scdn.co/image/ab67616d0000b273a4300e1f9cb8b29ae6d7c79f" width="120" height="120" alt="" /></a><br /><sub><b>Mini Bash</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/projectopia-world"><img src="https://i.scdn.co/image/ab67616d0000b273c8f2623556b477e9a57f0063" width="120" height="120" alt="" /></a><br /><sub><b>Projectopia World</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/just-one-bite"><img src="https://i.scdn.co/image/ab67616d0000b2739a2ceea25a45edd2348cc931" width="120" height="120" alt="" /></a><br /><sub><b>Just One Bite</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kyoumei"><img src="https://i.scdn.co/image/ab67616d0000b2737630d214bf41d1b829e5083c" width="120" height="120" alt="" /></a><br /><sub><b>Kyoumei</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fractured"><img src="https://i.scdn.co/image/ab67616d0000b273874334dc12b6ee77a1e8892f" width="120" height="120" alt="" /></a><br /><sub><b>Fractured</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/golden-trivia-show"><img src="https://i.scdn.co/image/ab67616d0000b273e586629ab63d6cd3f4ed8a2f" width="120" height="120" alt="" /></a><br /><sub><b>Golden Trivia Show</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/escape-the-cabin"><img src="https://i.scdn.co/image/ab67616d0000b273dbf1137cfcc4caeed75a58fb" width="120" height="120" alt="" /></a><br /><sub><b>Escape: The Cabin</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/black-market-space-station-shop-simulator"><img src="https://i.scdn.co/image/ab67616d0000b2732bf068abdc01bd6f6621e916" width="120" height="120" alt="" /></a><br /><sub><b>Black Market Space Station Shop Simulator</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ace-academy"><img src="https://i.scdn.co/image/ab67616d0000b27351a0e8c348f2143f4d9d779b" width="120" height="120" alt="" /></a><br /><sub><b>Ace Academy</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/reflect89"><img src="https://i.scdn.co/image/ab67616d0000b273722003e8284764eb8f5e11e9" width="120" height="120" alt="" /></a><br /><sub><b>Reflect89</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (362,591 games).
+More in **[missing/](missing/README.md)** (362,120 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,120 soundtracks &middot; last updated 2026-12-16T18:15:54.848Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,120 soundtracks &middot; last updated 2026-12-16T18:41:04.773Z</sub>
