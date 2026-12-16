@@ -394,7 +394,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultakia | 352735 | [352735-ultakia.json](./352735-ultakia.json) |
 | Ulterior | 113961 | [113961-ulterior.json](./113961-ulterior.json) |
 | UltFoot: Football Manager | 358523 | [358523-ultfoot-football-manager.json](./358523-ultfoot-football-manager.json) |
-| Ultidark | 422422 | [422422-ultidark.json](./422422-ultidark.json) |
 | Ultikill | 149476 | [149476-ultikill.json](./149476-ultikill.json) |
 | Ultim@te Race Pro | 131542 | [131542-ultim-te-race-pro.json](./131542-ultim-te-race-pro.json) |
 | Ultima | 7414 | [7414-ultima.json](./7414-ultima.json) |
@@ -2546,7 +2545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unique Identy | 370165 | [370165-unique-identy.json](./370165-unique-identy.json) |
 | Unique Ladies | 339873 | [339873-unique-ladies.json](./339873-unique-ladies.json) |
 | Unique Lady | 370345 | [370345-unique-lady.json](./370345-unique-lady.json) |
-| Unique Sylvie Game | 422748 | [422748-unique-sylvie-game.json](./422748-unique-sylvie-game.json) |
 | Uniracers | 16743 | [16743-uniracers.json](./16743-uniracers.json) |
 | Uniseas | 131555 | [131555-uniseas.json](./131555-uniseas.json) |
 | Unislot | 128572 | [128572-unislot.json](./128572-unislot.json) |
@@ -3063,7 +3061,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unreal Strike | 256994 | [256994-unreal-strike.json](./256994-unreal-strike.json) |
 | Unreal Tournament | 15263 | [15263-unreal-tournament.json](./15263-unreal-tournament.json) |
 | Unreal Tournament 2004 | 927 | [927-unreal-tournament-2004.json](./927-unreal-tournament-2004.json) |
-| Unreal Tournament 2004: DVD Special Edition | 422337 | [422337-unreal-tournament-2004-dvd-special-edition.json](./422337-unreal-tournament-2004-dvd-special-edition.json) |
 | Unreal Tournament 2004: Editor's Choice Edition | 27811 | [27811-unreal-tournament-2004-editors-choice-edition.json](./27811-unreal-tournament-2004-editors-choice-edition.json) |
 | Unreal Tournament III | 928 | [928-unreal-tournament-iii.json](./928-unreal-tournament-iii.json) |
 | Unreal Tournament III: Black Edition | 46624 | [46624-unreal-tournament-iii-black-edition.json](./46624-unreal-tournament-iii-black-edition.json) |
@@ -3172,7 +3169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unsorted VHS | 214425 | [214425-unsorted-vhs.json](./214425-unsorted-vhs.json) |
 | Unsought | 303073 | [303073-unsought.json](./303073-unsought.json) |
 | Unsouled | 124772 | [124772-unsouled.json](./124772-unsouled.json) |
-| Unsound | 422201 | [422201-unsound.json](./422201-unsound.json) |
 | Unsound Love | 346517 | [346517-unsound-love.json](./346517-unsound-love.json) |
 | Unspoken | 364004 | [364004-unspoken.json](./364004-unspoken.json) |
 | Unspoken Chronicles : Nora | 117302 | [117302-unspoken-chronicles-nora.json](./117302-unspoken-chronicles-nora.json) |
@@ -3241,7 +3237,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untangle Goats | 318496 | [318496-untangle-goats.json](./318496-untangle-goats.json) |
 | Untangled: Payback | 168578 | [168578-untangled-payback.json](./168578-untangled-payback.json) |
 | Untapped | 364160 | [364160-untapped.json](./364160-untapped.json) |
-| Untarctica | 422219 | [422219-untarctica.json](./422219-untarctica.json) |
 | Untei DX | 295918 | [295918-untei-dx.json](./295918-untei-dx.json) |
 | Untergrund Raceways: Arena | 417518 | [417518-untergrund-raceways-arena.json](./417518-untergrund-raceways-arena.json) |
 | Unterholz | 322255 | [322255-unterholz.json](./322255-unterholz.json) |
@@ -3700,7 +3695,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Exploration Bundle | 218462 | [218462-urban-exploration-bundle.json](./218462-urban-exploration-bundle.json) |
 | Urban Explorer | 120699 | [120699-urban-explorer.json](./120699-urban-explorer.json) |
 | Urban Explorer Golf | 105170 | [105170-urban-explorer-golf.json](./105170-urban-explorer-golf.json) |
-| Urban Explorer: Baldwin | 422868 | [422868-urban-explorer-baldwin.json](./422868-urban-explorer-baldwin.json) |
 | Urban Explorers | 334878 | [334878-urban-explorers.json](./334878-urban-explorers.json) |
 | Urban Extreme | 198535 | [198535-urban-extreme.json](./198535-urban-extreme.json) |
 | Urban Extreme: Street Rage | 50934 | [50934-urban-extreme-street-rage.json](./50934-urban-extreme-street-rage.json) |
@@ -3845,7 +3839,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uridium Plus | 140259 | [140259-uridium-plus.json](./140259-uridium-plus.json) |
 | Uridium Plus & Paradroid: Competition Edition | 137262 | [137262-uridium-plus-and-paradroid-competition-edition.json](./137262-uridium-plus-and-paradroid-competition-edition.json) |
 | Uridongne Goyangi Chrreul Joahae: Gillyangi Meokbang Choseongkwijeu | 221313 | [221313-uridongne-goyangi-chrreul-joahae-gillyangi-meokbang-choseongkwijeu.json](./221313-uridongne-goyangi-chrreul-joahae-gillyangi-meokbang-choseongkwijeu.json) |
-| Uriel OS | 422350 | [422350-uriel-os.json](./422350-uriel-os.json) |
 | Uriel's Chasm | 9733 | [9733-uriels-chasm.json](./9733-uriels-chasm.json) |
 | Uriel's Chasm 2: את | 27004 | [27004-uriels-chasm-2.json](./27004-uriels-chasm-2.json) |
 | Uriel's Chasm 3: Gelshock | 116704 | [116704-uriels-chasm-3-gelshock.json](./116704-uriels-chasm-3-gelshock.json) |
@@ -4083,7 +4076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utsushite Jikkan! Diet Memo | 91682 | [91682-utsushite-jikkan-diet-memo.json](./91682-utsushite-jikkan-diet-memo.json) |
 | Utter a Name | 326216 | [326216-utter-a-name.json](./326216-utter-a-name.json) |
 | Utter Inverse | 213415 | [213415-utter-inverse.json](./213415-utter-inverse.json) |
-| Utter Shambles | 422612 | [422612-utter-shambles.json](./422612-utter-shambles.json) |
 | Utter Takedown | 244607 | [244607-utter-takedown.json](./244607-utter-takedown.json) |
 | Utterance | 410721 | [410721-utterance.json](./410721-utterance.json) |
 | UtuRoom | 416648 | [416648-uturoom.json](./416648-uturoom.json) |
@@ -4092,7 +4084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uurnog | 27402 | [27402-uurnog.json](./27402-uurnog.json) |
 | Uurnog Uurnlimited | 55228 | [55228-uurnog-uurnlimited.json](./55228-uurnog-uurnlimited.json) |
 | Uuu so Smislom | 116096 | [116096-uuu-so-smislom.json](./116096-uuu-so-smislom.json) |
-| Uuuh! | 422805 | [422805-uuuh.json](./422805-uuuh.json) |
 | Uuultra C | 153662 | [153662-uuultra-c.json](./153662-uuultra-c.json) |
 | UVAO Forever | 349903 | [349903-uvao-forever.json](./349903-uvao-forever.json) |
 | Uvirith's Legacy | 388322 | [388322-uviriths-legacy.json](./388322-uviriths-legacy.json) |
