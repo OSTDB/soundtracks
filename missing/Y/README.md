@@ -1361,7 +1361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Must Mop | 318342 | [318342-you-must-mop.json](./318342-you-must-mop.json) |
 | You Must Remember | 412660 | [412660-you-must-remember.json](./412660-you-must-remember.json) |
 | You Must Retry | 312508 | [312508-you-must-retry.json](./312508-you-must-retry.json) |
-| You Must Sleep: Ravenous Nightmares | 424880 | [424880-you-must-sleep-ravenous-nightmares.json](./424880-you-must-sleep-ravenous-nightmares.json) |
 | You Must Survive | 160048 | [160048-you-must-survive.json](./160048-you-must-survive.json) |
 | You need to Buy a Phone Charger | 361338 | [361338-you-need-to-buy-a-phone-charger.json](./361338-you-need-to-buy-a-phone-charger.json) |
 | You Need to Summon a Demon | 419868 | [419868-you-need-to-summon-a-demon.json](./419868-you-need-to-summon-a-demon.json) |
@@ -2047,7 +2046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yui Tui | 190451 | [190451-yui-tui.json](./190451-yui-tui.json) |
 | Yuika My Bestie | 351595 | [351595-yuika-my-bestie.json](./351595-yuika-my-bestie.json) |
 | Yuji Naka's NES Game | 257650 | [257650-yuji-nakas-nes-game.json](./257650-yuji-nakas-nes-game.json) |
-| Yujian Flying Shooting Training Space | 425414 | [425414-yujian-flying-shooting-training-space.json](./425414-yujian-flying-shooting-training-space.json) |
 | Yujian Love | 287354 | [287354-yujian-love.json](./287354-yujian-love.json) |
 | Yujiro's Mansion | 262866 | [262866-yujiros-mansion.json](./262866-yujiros-mansion.json) |
 | Yuka: Scattered Shards of the Yokai | 247461 | [247461-yuka-scattered-shards-of-the-yokai.json](./247461-yuka-scattered-shards-of-the-yokai.json) |
