@@ -2230,6 +2230,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santas Basement | 245808 | [245808-santas-basement.json](./245808-santas-basement.json) |
 | Santas Christmas Escape VR | 288229 | [288229-santas-christmas-escape-vr.json](./288229-santas-christmas-escape-vr.json) |
 | Santas Little Helper | 363372 | [363372-santas-little-helper.json](./363372-santas-little-helper.json) |
+| Santastic Santa! | 435813 | [435813-santastic-santa.json](./435813-santastic-santa.json) |
 | Santatlantean | 42047 | [42047-santatlantean.json](./42047-santatlantean.json) |
 | Santego Special Unit | 216343 | [216343-santego-special-unit.json](./216343-santego-special-unit.json) |
 | Santhai | 186859 | [186859-santhai.json](./186859-santhai.json) |
@@ -11699,6 +11700,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siege of Avalon | 9382 | [9382-siege-of-avalon.json](./9382-siege-of-avalon.json) |
 | Siege of Centauri | 116002 | [116002-siege-of-centauri.json](./116002-siege-of-centauri.json) |
 | Siege of Darkwood | 139162 | [139162-siege-of-darkwood.json](./139162-siege-of-darkwood.json) |
+| Siege of Dices | 435795 | [435795-siege-of-dices.json](./435795-siege-of-dices.json) |
 | Siege of Dragonspear | 174209 | [174209-siege-of-dragonspear.json](./174209-siege-of-dragonspear.json) |
 | Siege of Dungeon | 204934 | [204934-siege-of-dungeon.json](./204934-siege-of-dungeon.json) |
 | Siege of Inaolia | 17603 | [17603-siege-of-inaolia.json](./17603-siege-of-inaolia.json) |
@@ -15371,6 +15373,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sleight of Hand: Dominion | 236488 | [236488-sleight-of-hand-dominion.json](./236488-sleight-of-hand-dominion.json) |
 | Sleight: Nerve Wracking Espionage Party Game | 110740 | [110740-sleight-nerve-wracking-espionage-party-game.json](./110740-sleight-nerve-wracking-espionage-party-game.json) |
 | Slemmings | 184383 | [184383-slemmings.json](./184383-slemmings.json) |
+| Slender | 435807 | [435807-slender.json](./435807-slender.json) |
 | Slender Girl Dash: Scared Nightmare Pursuit in Jungle Darkness | 62293 | [62293-slender-girl-dash-scared-nightmare-pursuit-in-jungle-darkness.json](./62293-slender-girl-dash-scared-nightmare-pursuit-in-jungle-darkness.json) |
 | Slender Hentai Edition | 173814 | [173814-slender-hentai-edition.json](./173814-slender-hentai-edition.json) |
 | Slender Island | 401906 | [401906-slender-island.json](./401906-slender-island.json) |
@@ -16395,6 +16398,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Small Void | 365200 | [365200-small-void.json](./365200-small-void.json) |
 | Small War | 161507 | [161507-small-war.json](./161507-small-war.json) |
 | Small Wars: Mohicans | 294376 | [294376-small-wars-mohicans.json](./294376-small-wars-mohicans.json) |
+| Small Witch Collects Magic | 435821 | [435821-small-witch-collects-magic.json](./435821-small-witch-collects-magic.json) |
 | Small World | 143233 | [143233-small-world.json](./143233-small-world.json) |
 | Small World | 217779 | [217779-small-world.json](./217779-small-world.json) |
 | Small World | 272927 | [272927-small-world.json](./272927-small-world.json) |
@@ -17372,6 +17376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SneakBeat | 181425 | [181425-sneakbeat.json](./181425-sneakbeat.json) |
 | SneakBit | 326712 | [326712-sneakbit.json](./326712-sneakbit.json) |
 | Sneaker | 125677 | [125677-sneaker.json](./125677-sneaker.json) |
+| Sneaker Restoration Simulator | 435788 | [435788-sneaker-restoration-simulator.json](./435788-sneaker-restoration-simulator.json) |
 | Sneaker Store Simulator | 389965 | [389965-sneaker-store-simulator.json](./389965-sneaker-store-simulator.json) |
 | Sneakers | 23320 | [23320-sneakers.json](./23320-sneakers.json) |
 | Sneakers | 6053 | [6053-sneakers.json](./6053-sneakers.json) |
@@ -25723,6 +25728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Flip or Flop | 273123 | [273123-spongebob-squarepants-flip-or-flop.json](./273123-spongebob-squarepants-flip-or-flop.json) |
 | SpongeBob SquarePants: Four Squared | 288190 | [288190-spongebob-squarepants-four-squared.json](./288190-spongebob-squarepants-four-squared.json) |
 | SpongeBob SquarePants: Friend or Foe - Trash Bash! | 434254 | [434254-spongebob-squarepants-friend-or-foe-trash-bash.json](./434254-spongebob-squarepants-friend-or-foe-trash-bash.json) |
+| SpongeBob SquarePants: Gesundheit Geyser | 435855 | [435855-spongebob-squarepants-gesundheit-geyser.json](./435855-spongebob-squarepants-gesundheit-geyser.json) |
 | SpongeBob Squarepants: Idea Sponge | 307851 | [307851-spongebob-squarepants-idea-sponge.json](./307851-spongebob-squarepants-idea-sponge.json) |
 | SpongeBob SquarePants: Invasion of the Lava King | 210348 | [210348-spongebob-squarepants-invasion-of-the-lava-king.json](./210348-spongebob-squarepants-invasion-of-the-lava-king.json) |
 | SpongeBob SquarePants: Invasion of the Patty Snatchers | 434816 | [434816-spongebob-squarepants-invasion-of-the-patty-snatchers.json](./434816-spongebob-squarepants-invasion-of-the-patty-snatchers.json) |
@@ -28578,6 +28584,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StarDrive 2: Deluxe Edition | 53661 | [53661-stardrive-2-deluxe-edition.json](./53661-stardrive-2-deluxe-edition.json) |
 | StarDrive 2: Digital Deluxe Edition | 53662 | [53662-stardrive-2-digital-deluxe-edition.json](./53662-stardrive-2-digital-deluxe-edition.json) |
 | StarDrive 2: Sector Zero | 53660 | [53660-stardrive-2-sector-zero.json](./53660-stardrive-2-sector-zero.json) |
+| StarDrive Redemption | 435815 | [435815-stardrive-redemption.json](./435815-stardrive-redemption.json) |
 | StarDrone | 10890 | [10890-stardrone.json](./10890-stardrone.json) |
 | StarDrone | 82029 | [82029-stardrone.json](./82029-stardrone.json) |
 | StarDrone VR | 118930 | [118930-stardrone-vr.json](./118930-stardrone-vr.json) |
@@ -36331,6 +36338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Attack | 230172 | [230172-super-mario-attack.json](./230172-super-mario-attack.json) |
 | Super Mario Balloon World | 246615 | [246615-super-mario-balloon-world.json](./246615-super-mario-balloon-world.json) |
 | Super Mario Bomber | 369660 | [369660-super-mario-bomber.json](./369660-super-mario-bomber.json) |
+| Super Mario BP Oil Spill | 435819 | [435819-super-mario-bp-oil-spill.json](./435819-super-mario-bp-oil-spill.json) |
 | Super Mario brasileiro | 267931 | [267931-super-mario-brasileiro.json](./267931-super-mario-brasileiro.json) |
 | Super Mario Bratarsi | 323361 | [323361-super-mario-bratarsi.json](./323361-super-mario-bratarsi.json) |
 | Super Mario Bro-op | 294574 | [294574-super-mario-bro-op.json](./294574-super-mario-bro-op.json) |
