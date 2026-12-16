@@ -2198,6 +2198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard West: Complete Edition | 53173 | [53173-hard-west-complete-edition.json](./53173-hard-west-complete-edition.json) |
 | Hard West: Scars of Freedom | 18367 | [18367-hard-west-scars-of-freedom.json](./18367-hard-west-scars-of-freedom.json) |
 | Hard West: Ultimate Edition | 166685 | [166685-hard-west-ultimate-edition.json](./166685-hard-west-ultimate-edition.json) |
+| Hard Wheelchair | 435088 | [435088-hard-wheelchair.json](./435088-hard-wheelchair.json) |
 | Hard Win | 246535 | [246535-hard-win.json](./246535-hard-win.json) |
 | Hard Winter | 25769 | [25769-hard-winter.json](./25769-hard-winter.json) |
 | Hard Work | 133262 | [133262-hard-work.json](./133262-hard-work.json) |
@@ -8886,6 +8887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Highscore Hunter Hodgepodge | 129412 | [129412-highscore-hunter-hodgepodge.json](./129412-highscore-hunter-hodgepodge.json) |
 | HighScore Killer | 182563 | [182563-highscore-killer.json](./182563-highscore-killer.json) |
 | Highscore Processing Unit | 99645 | [99645-highscore-processing-unit.json](./99645-highscore-processing-unit.json) |
+| HighScore Zero: Disc 1 | 435127 | [435127-highscore-zero-disc-1.json](./435127-highscore-zero-disc-1.json) |
 | Highspeed Etoile Paddock Stories | 338983 | [338983-highspeed-etoile-paddock-stories.json](./338983-highspeed-etoile-paddock-stories.json) |
 | HighSpell | 341850 | [341850-highspell.json](./341850-highspell.json) |
 | Hightail | 236072 | [236072-hightail.json](./236072-hightail.json) |
