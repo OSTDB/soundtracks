@@ -897,6 +897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maestro: Notes of Life | 140140 | [140140-maestro-notes-of-life.json](./140140-maestro-notes-of-life.json) |
 | Maestro: Notes of Life - Collector's Edition | 84029 | [84029-maestro-notes-of-life-collectors-edition.json](./84029-maestro-notes-of-life-collectors-edition.json) |
 | Maestro: Secret Sorcery | 414921 | [414921-maestro-secret-sorcery.json](./414921-maestro-secret-sorcery.json) |
+| Maestro: Songs of the Path | 435790 | [435790-maestro-songs-of-the-path.json](./435790-maestro-songs-of-the-path.json) |
 | Maestro! Green Groove | 67080 | [67080-maestro-green-groove.json](./67080-maestro-green-groove.json) |
 | Maestro! Jump in Music | 22980 | [22980-maestro-jump-in-music.json](./22980-maestro-jump-in-music.json) |
 | Maestro's Cold War 2 | 323013 | [323013-maestros-cold-war-2.json](./323013-maestros-cold-war-2.json) |
@@ -4751,6 +4752,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario vs. Wario | 198475 | [198475-mario-vs-wario.json](./198475-mario-vs-wario.json) |
 | Mario vs. Windows 95 | 322773 | [322773-mario-vs-windows-95.json](./322773-mario-vs-windows-95.json) |
 | Mario Wants His Lemonade | 268347 | [268347-mario-wants-his-lemonade.json](./268347-mario-wants-his-lemonade.json) |
+| Mario World: Overrun | 435808 | [435808-mario-world-overrun.json](./435808-mario-world-overrun.json) |
 | Mario: A Halloween Tale | 323818 | [323818-mario-a-halloween-tale.json](./323818-mario-a-halloween-tale.json) |
 | Mario: The Dark World | 324111 | [324111-mario-the-dark-world.json](./324111-mario-the-dark-world.json) |
 | Mario: The Music Box | 140400 | [140400-mario-the-music-box.json](./140400-mario-the-music-box.json) |
@@ -17517,7 +17519,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monkey GO Happy 4 | 395225 | [395225-monkey-go-happy-4.json](./395225-monkey-go-happy-4.json) |
 | Monkey GO Happy 5 | 401787 | [401787-monkey-go-happy-5.json](./401787-monkey-go-happy-5.json) |
 | Monkey GO Happy 6 | 401800 | [401800-monkey-go-happy-6.json](./401800-monkey-go-happy-6.json) |
+| Monkey GO Happy Four Worlds | 435816 | [435816-monkey-go-happy-four-worlds.json](./435816-monkey-go-happy-four-worlds.json) |
+| Monkey GO Happy Four Worlds 3 | 435840 | [435840-monkey-go-happy-four-worlds-3.json](./435840-monkey-go-happy-four-worlds-3.json) |
 | Monkey GO Happy Marathon | 395226 | [395226-monkey-go-happy-marathon.json](./395226-monkey-go-happy-marathon.json) |
+| Monkey GO Happy Maze | 435844 | [435844-monkey-go-happy-maze.json](./435844-monkey-go-happy-maze.json) |
 | Monkey Hero | 21643 | [21643-monkey-hero.json](./21643-monkey-hero.json) |
 | Monkey Hit | 147757 | [147757-monkey-hit.json](./147757-monkey-hit.json) |
 | Monkey in the Zoo | 391855 | [391855-monkey-in-the-zoo.json](./391855-monkey-in-the-zoo.json) |
@@ -19350,6 +19355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morashiya | 98608 | [98608-morashiya.json](./98608-morashiya.json) |
 | Moratheia | 171835 | [171835-moratheia.json](./171835-moratheia.json) |
 | Moratorium: Don’t Beat This Game | 279519 | [279519-moratorium-don-t-beat-this-game.json](./279519-moratorium-don-t-beat-this-game.json) |
+| Moravian Moonshine | 435806 | [435806-moravian-moonshine.json](./435806-moravian-moonshine.json) |
 | Morbid | 145591 | [145591-morbid.json](./145591-morbid.json) |
 | Morbid | 219628 | [219628-morbid.json](./219628-morbid.json) |
 | Morbid | 386306 | [386306-morbid.json](./386306-morbid.json) |
