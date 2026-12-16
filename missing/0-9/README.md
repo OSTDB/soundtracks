@@ -297,7 +297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 007 Legends: Eve | 28725 | [28725-007-legends-eve.json](./28725-007-legends-eve.json) |
 | 007 Legends: Patrice | 28726 | [28726-007-legends-patrice.json](./28726-007-legends-patrice.json) |
 | 007 Legends: Skyfall | 110398 | [110398-007-legends-skyfall.json](./110398-007-legends-skyfall.json) |
-| 007: From Russia with Love - XBE Recomp | 425581 | [425581-007-from-russia-with-love-xbe-recomp.json](./425581-007-from-russia-with-love-xbe-recomp.json) |
 | 007: Licence to Spell Doom | 312971 | [312971-007-licence-to-spell-doom.json](./312971-007-licence-to-spell-doom.json) |
 | 007: Quantum of Solace | 156069 | [156069-007-quantum-of-solace.json](./156069-007-quantum-of-solace.json) |
 | 007: Quantum of Solace | 156079 | [156079-007-quantum-of-solace.json](./156079-007-quantum-of-solace.json) |
@@ -1417,7 +1416,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1428: Shadows over Silesia - Deluxe Edition | 246634 | [246634-1428-shadows-over-silesia-deluxe-edition.json](./246634-1428-shadows-over-silesia-deluxe-edition.json) |
 | 1428: Shadows over Silesia - Tourney at the Bear Rock | 289334 | [289334-1428-shadows-over-silesia-tourney-at-the-bear-rock.json](./289334-1428-shadows-over-silesia-tourney-at-the-bear-rock.json) |
 | 144 | 370382 | [370382-144.json](./370382-144.json) |
-| 1453: Fall of Constantinople | 425119 | [425119-1453-fall-of-constantinople.json](./425119-1453-fall-of-constantinople.json) |
 | 1483 Anno Domini | 409431 | [409431-1483-anno-domini.json](./409431-1483-anno-domini.json) |
 | 1492 | 309159 | [309159-1492.json](./309159-1492.json) |
 | 1492: Anno Domini | 402829 | [402829-1492-anno-domini.json](./402829-1492-anno-domini.json) |
@@ -1474,7 +1472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 16 | 263010 | [263010-16.json](./263010-16.json) |
 | 16 Balls: Pocket PachinGo! | 240342 | [240342-16-balls-pocket-pachingo.json](./240342-16-balls-pocket-pachingo.json) |
 | 16 Bit Arena | 35812 | [35812-16-bit-arena.json](./35812-16-bit-arena.json) |
-| 16 Bit Gold | 424839 | [424839-16-bit-gold.json](./424839-16-bit-gold.json) |
 | 16 Bit Rally | 182935 | [182935-16-bit-rally.json](./182935-16-bit-rally.json) |
 | 16 Brands Taiwan Mahjong 2 | 371335 | [371335-16-brands-taiwan-mahjong-2.json](./371335-16-brands-taiwan-mahjong-2.json) |
 | 16 Brands Taiwan Mahjong 3 | 371343 | [371343-16-brands-taiwan-mahjong-3.json](./371343-16-brands-taiwan-mahjong-3.json) |
@@ -1996,7 +1993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2012 | 210420 | [210420-2012.json](./210420-2012.json) |
 | 2012 Apocalypse | 141518 | [141518-2012-apocalypse.json](./141518-2012-apocalypse.json) |
 | 2013: Infected Wars | 52040 | [52040-2013-infected-wars.json](./52040-2013-infected-wars.json) |
-| 2014 FIFA World Cup Brazil: Recompiled | 425081 | [425081-2014-fifa-world-cup-brazil-recompiled.json](./425081-2014-fifa-world-cup-brazil-recompiled.json) |
 | 2014.Aftermath | 115375 | [115375-2014-aftermath.json](./115375-2014-aftermath.json) |
 | 2016 Doodle Fruit Games | 238871 | [238871-2016-doodle-fruit-games.json](./238871-2016-doodle-fruit-games.json) |
 | 2017 Collection | 327362 | [327362-2017-collection.json](./327362-2017-collection.json) |
@@ -2178,7 +2174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2236 A.D. Secretary Stories | 166936 | [166936-2236-a-d-secretary-stories.json](./166936-2236-a-d-secretary-stories.json) |
 | 2248: Number Puzzle Block Game | 208906 | [208906-2248-number-puzzle-block-game.json](./208906-2248-number-puzzle-block-game.json) |
 | 2260 | 106385 | [106385-2260.json](./106385-2260.json) |
-| 23 Days | 424840 | [424840-23-days.json](./424840-23-days.json) |
 | 23 Miles Deep | 172555 | [172555-23-miles-deep.json](./172555-23-miles-deep.json) |
 | 23 Seconds to 5 | 164309 | [164309-23-seconds-to-5.json](./164309-23-seconds-to-5.json) |
 | 23:61 | 403401 | [403401-23-61.json](./403401-23-61.json) |
@@ -3749,7 +3744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 70's Robot Anime Geppy-X | 79588 | [79588-70s-robot-anime-geppy-x.json](./79588-70s-robot-anime-geppy-x.json) |
 | 700,000 Games | 79223 | [79223-700-000-games.json](./79223-700-000-games.json) |
 | 70s-style Robot Anime Geppy-X | 392917 | [392917-70s-style-robot-anime-geppy-x.json](./392917-70s-style-robot-anime-geppy-x.json) |
-| 72 Seconds | 424841 | [424841-72-seconds.json](./424841-72-seconds.json) |
 | 720 Degrees | 388317 | [388317-720-degrees.json](./388317-720-degrees.json) |
 | 720 Degrees | 8580 | [8580-720-degrees.json](./8580-720-degrees.json) |
 | 723 | 180145 | [180145-723.json](./180145-723.json) |
@@ -4079,7 +4073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9:22 | 178657 | [178657-9-22.json](./178657-9-22.json) |
 | 9.03m | 16837 | [16837-9-03m.json](./16837-9-03m.json) |
 | 9.8 | 424708 | [424708-9-8.json](./424708-9-8.json) |
-| 9/11 Simulator | 425255 | [425255-9-11-simulator.json](./425255-9-11-simulator.json) |
 | 90 Minutes European Prime Goal | 42663 | [42663-90-minutes-european-prime-goal.json](./42663-90-minutes-european-prime-goal.json) |
 | 90 Minutes: Sega Championship Football | 45802 | [45802-90-minutes-sega-championship-football.json](./45802-90-minutes-sega-championship-football.json) |
 | 90 Second Portraits | 51220 | [51220-90-second-portraits.json](./51220-90-second-portraits.json) |
@@ -4160,12 +4153,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 999 Hidden Cats: Brazil Together | 349281 | [349281-999-hidden-cats-brazil-together.json](./349281-999-hidden-cats-brazil-together.json) |
 | 9999 | 423334 | [423334-9999.json](./423334-9999.json) |
 | 9999 in 1 | 279737 | [279737-9999-in-1.json](./279737-9999-in-1.json) |
-| 9999+ Weapons: Idle RPG | 424947 | [424947-9999-weapons-idle-rpg.json](./424947-9999-weapons-idle-rpg.json) |
 | 99999 Ryo | 359668 | [359668-99999-ryo.json](./359668-99999-ryo.json) |
 | 999999 | 263385 | [263385-999999.json](./263385-999999.json) |
 | 999Seconds!Survivors | 400259 | [400259-999seconds-survivors.json](./400259-999seconds-survivors.json) |
 | 99Bullets | 84689 | [84689-99bullets.json](./84689-99bullets.json) |
-| 99Day Survival Guide | 424842 | [424842-99day-survival-guide.json](./424842-99day-survival-guide.json) |
 | 99Floors | 109093 | [109093-99floors.json](./109093-99floors.json) |
 | 99Moves | 84926 | [84926-99moves.json](./84926-99moves.json) |
 | 99Rooms | 346335 | [346335-99rooms.json](./346335-99rooms.json) |
