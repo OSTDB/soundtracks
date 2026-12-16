@@ -6501,7 +6501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape: Site-13 | 211065 | [211065-escape-site-13.json](./211065-escape-site-13.json) |
 | Escape: Small Laboratory | 224055 | [224055-escape-small-laboratory.json](./224055-escape-small-laboratory.json) |
 | Escape: The Brother's Saloon | 156821 | [156821-escape-the-brothers-saloon.json](./156821-escape-the-brothers-saloon.json) |
-| Escape: The Cabin | 424741 | [424741-escape-the-cabin.json](./424741-escape-the-cabin.json) |
 | Escape: The Endless Dogwatch | 207135 | [207135-escape-the-endless-dogwatch.json](./207135-escape-the-endless-dogwatch.json) |
 | Escape: The Speedrun Game | 154298 | [154298-escape-the-speedrun-game.json](./154298-escape-the-speedrun-game.json) |
 | Escape: Tutankhamen's Tomb | 88453 | [88453-escape-tutankhamens-tomb.json](./88453-escape-tutankhamens-tomb.json) |
