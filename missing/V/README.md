@@ -169,7 +169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacation Vexation | 57155 | [57155-vacation-vexation.json](./57155-vacation-vexation.json) |
 | Vacation Wonders: Hidden Quest - Collector's Edition | 416411 | [416411-vacation-wonders-hidden-quest-collectors-edition.json](./416411-vacation-wonders-hidden-quest-collectors-edition.json) |
 | Vacation: DayOff | 160258 | [160258-vacation-dayoff.json](./160258-vacation-dayoff.json) |
-| Vacay Volley | 422765 | [422765-vacay-volley.json](./422765-vacay-volley.json) |
 | VacBot Simulator | 389716 | [389716-vacbot-simulator.json](./389716-vacbot-simulator.json) |
 | Vaccine | 147168 | [147168-vaccine.json](./147168-vaccine.json) |
 | Vaccine A | 166880 | [166880-vaccine-a.json](./166880-vaccine-a.json) |
@@ -300,7 +299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valefor | 291685 | [291685-valefor.json](./291685-valefor.json) |
 | Valefor II | 403765 | [403765-valefor-ii.json](./403765-valefor-ii.json) |
 | ValeGuard | 97901 | [97901-valeguard.json](./97901-valeguard.json) |
-| Valehands | 422782 | [422782-valehands.json](./422782-valehands.json) |
 | Valehona Tap! | 406679 | [406679-valehona-tap.json](./406679-valehona-tap.json) |
 | Valence | 390853 | [390853-valence.json](./390853-valence.json) |
 | Valencia Saga: Sophia's rebirth | 109844 | [109844-valencia-saga-sophias-rebirth.json](./109844-valencia-saga-sophias-rebirth.json) |
@@ -1220,7 +1218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vectorio | 154858 | [154858-vectorio.json](./154858-vectorio.json) |
 | Vectorio: Frosted Defenses Pack | 222897 | [222897-vectorio-frosted-defenses-pack.json](./222897-vectorio-frosted-defenses-pack.json) |
 | Vectorium | 65787 | [65787-vectorium.json](./65787-vectorium.json) |
-| Vectorline | 422310 | [422310-vectorline.json](./422310-vectorline.json) |
 | Vectorlord | 127623 | [127623-vectorlord.json](./127623-vectorlord.json) |
 | Vectorman | 310698 | [310698-vectorman.json](./310698-vectorman.json) |
 | VectorMan | 16033 | [16033-vectorman.json](./16033-vectorman.json) |
@@ -2029,7 +2026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VHS Platform: 2D | 193133 | [193133-vhs-platform-2d.json](./193133-vhs-platform-2d.json) |
 | VHS Romance | 383876 | [383876-vhs-romance.json](./383876-vhs-romance.json) |
 | VHS Slaughter | 301557 | [301557-vhs-slaughter.json](./301557-vhs-slaughter.json) |
-| VHS Tapes | 422442 | [422442-vhs-tapes.json](./422442-vhs-tapes.json) |
 | VHS Vermin | 379728 | [379728-vhs-vermin.json](./379728-vhs-vermin.json) |
 | VHS vs. Betamax | 177572 | [177572-vhs-vs-betamax.json](./177572-vhs-vs-betamax.json) |
 | VHS World '89 | 410912 | [410912-vhs-world-89.json](./410912-vhs-world-89.json) |
@@ -2279,7 +2275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Video Reflex | 40648 | [40648-video-reflex.json](./40648-video-reflex.json) |
 | Video Simon | 40662 | [40662-video-simon.json](./40662-video-simon.json) |
 | Video Speedway | 45901 | [45901-video-speedway.json](./45901-video-speedway.json) |
-| Video Store Chaos | 422702 | [422702-video-store-chaos.json](./422702-video-store-chaos.json) |
 | Video Strip Poker | 79519 | [79519-video-strip-poker.json](./79519-video-strip-poker.json) |
 | Video Strip Poker HD | 109636 | [109636-video-strip-poker-hd.json](./109636-video-strip-poker-hd.json) |
 | Video Tennis but the Computer Asks About Your Ex-Girlfriend | 177413 | [177413-video-tennis-but-the-computer-asks-about-your-ex-girlfriend.json](./177413-video-tennis-but-the-computer-asks-about-your-ex-girlfriend.json) |
@@ -2665,7 +2660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vinecard | 272566 | [272566-vinecard.json](./272566-vinecard.json) |
 | Vinegar Mutter | 386237 | [386237-vinegar-mutter.json](./386237-vinegar-mutter.json) |
 | Vinemon: Sauce Edition | 201897 | [201897-vinemon-sauce-edition.json](./201897-vinemon-sauce-edition.json) |
-| Vinera | 422682 | [422682-vinera.json](./422682-vinera.json) |
 | Vineyard Valley | 247328 | [247328-vineyard-valley.json](./247328-vineyard-valley.json) |
 | Vinhomes Metropolis VR Interior | 105009 | [105009-vinhomes-metropolis-vr-interior.json](./105009-vinhomes-metropolis-vr-interior.json) |
 | Vinios | 118107 | [118107-vinios.json](./118107-vinios.json) |
@@ -3884,8 +3878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volatile Defender | 180791 | [180791-volatile-defender.json](./180791-volatile-defender.json) |
 | Volatile Particle | 267013 | [267013-volatile-particle.json](./267013-volatile-particle.json) |
 | Volatile Triangle | 82397 | [82397-volatile-triangle.json](./82397-volatile-triangle.json) |
-| Volatiles | 422250 | [422250-volatiles.json](./422250-volatiles.json) |
-| Volatiles | 422251 | [422251-volatiles.json](./422251-volatiles.json) |
 | Volatility | 257806 | [257806-volatility.json](./257806-volatility.json) |
 | Volatility | 415551 | [415551-volatility.json](./415551-volatility.json) |
 | Volcan Defend the Tower | 110481 | [110481-volcan-defend-the-tower.json](./110481-volcan-defend-the-tower.json) |
@@ -3962,7 +3954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volleyfire | 66618 | [66618-volleyfire.json](./66618-volleyfire.json) |
 | Volleygon | 237689 | [237689-volleygon.json](./237689-volleygon.json) |
 | Volleyhalla | 382693 | [382693-volleyhalla.json](./382693-volleyhalla.json) |
-| VolleyHub | 422404 | [422404-volleyhub.json](./422404-volleyhub.json) |
 | Volleyring | 274863 | [274863-volleyring.json](./274863-volleyring.json) |
 | VolleySmash | 322075 | [322075-volleysmash.json](./322075-volleysmash.json) |
 | Vollun | 120048 | [120048-vollun.json](./120048-vollun.json) |
