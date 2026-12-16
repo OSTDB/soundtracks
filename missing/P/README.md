@@ -14863,7 +14863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Possess Squad | 389247 | [389247-possess-squad.json](./389247-possess-squad.json) |
 | Possessed | 36520 | [36520-possessed.json](./36520-possessed.json) |
 | Possessed Bloody Asylum | 157570 | [157570-possessed-bloody-asylum.json](./157570-possessed-bloody-asylum.json) |
-| Possessed By Fate | 421103 | [421103-possessed-by-fate.json](./421103-possessed-by-fate.json) |
 | Possessed Kingdom | 411313 | [411313-possessed-kingdom.json](./411313-possessed-kingdom.json) |
 | Possession | 343026 | [343026-possession.json](./343026-possession.json) |
 | Possession | 90649 | [90649-possession.json](./90649-possession.json) |
