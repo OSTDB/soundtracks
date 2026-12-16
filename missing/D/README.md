@@ -10687,6 +10687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Digitwars - The Grigits | 101766 | [101766-digitwars-the-grigits.json](./101766-digitwars-the-grigits.json) |
 | Digivice Ver. Portable | 371832 | [371832-digivice-ver-portable.json](./371832-digivice-ver-portable.json) |
 | Dignacia | 253454 | [253454-dignacia.json](./253454-dignacia.json) |
+| DigRogue | 435105 | [435105-digrogue.json](./435105-digrogue.json) |
 | DigRun | 197777 | [197777-digrun.json](./197777-digrun.json) |
 | Digs | 236753 | [236753-digs.json](./236753-digs.json) |
 | Digs Mini Icy | 243584 | [243584-digs-mini-icy.json](./243584-digs-mini-icy.json) |
@@ -10983,6 +10984,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Evolution: Catch Dinosaurs and Raise Anime Primeval Boys | 401117 | [401117-dino-evolution-catch-dinosaurs-and-raise-anime-primeval-boys.json](./401117-dino-evolution-catch-dinosaurs-and-raise-anime-primeval-boys.json) |
 | Dino Evolution: Catch Dinosaurs and Raise Anime Primeval Girls | 401722 | [401722-dino-evolution-catch-dinosaurs-and-raise-anime-primeval-girls.json](./401722-dino-evolution-catch-dinosaurs-and-raise-anime-primeval-girls.json) |
 | Dino Explore | 363328 | [363328-dino-explore.json](./363328-dino-explore.json) |
+| Dino Farm | 435094 | [435094-dino-farm.json](./435094-dino-farm.json) |
 | Dino Fighters | 241975 | [241975-dino-fighters.json](./241975-dino-fighters.json) |
 | Dino Force | 227801 | [227801-dino-force.json](./227801-dino-force.json) |
 | Dino Fossil Dig | 106940 | [106940-dino-fossil-dig.json](./106940-dino-fossil-dig.json) |
@@ -14504,6 +14506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Starve: Shipwrecked - Console Edition | 154628 | [154628-dont-starve-shipwrecked-console-edition.json](./154628-dont-starve-shipwrecked-console-edition.json) |
 | Don't Steal My Christmas! | 235271 | [235271-dont-steal-my-christmas.json](./235271-dont-steal-my-christmas.json) |
 | Don't Step White Tile: It's Me! | 232113 | [232113-dont-step-white-tile-its-me.json](./232113-dont-step-white-tile-its-me.json) |
+| Don't Step Wrong 2 | 435095 | [435095-dont-step-wrong-2.json](./435095-dont-step-wrong-2.json) |
 | Don't Stop | 106139 | [106139-dont-stop.json](./106139-dont-stop.json) |
 | Don't Stop | 253214 | [253214-dont-stop.json](./253214-dont-stop.json) |
 | Don't Stop | 274706 | [274706-dont-stop.json](./274706-dont-stop.json) |
@@ -21447,6 +21450,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeons of Edera | 121986 | [121986-dungeons-of-edera.json](./121986-dungeons-of-edera.json) |
 | Dungeons of Edera 2 | 363950 | [363950-dungeons-of-edera-2.json](./363950-dungeons-of-edera-2.json) |
 | Dungeons of Eternity | 251564 | [251564-dungeons-of-eternity.json](./251564-dungeons-of-eternity.json) |
+| Dungeons of Eternity: Zombie Cosmetics | 435109 | [435109-dungeons-of-eternity-zombie-cosmetics.json](./435109-dungeons-of-eternity-zombie-cosmetics.json) |
 | Dungeons of Evermore | 212373 | [212373-dungeons-of-evermore.json](./212373-dungeons-of-evermore.json) |
 | Dungeons of Fayte | 242730 | [242730-dungeons-of-fayte.json](./242730-dungeons-of-fayte.json) |
 | Dungeons of Freeport | 408249 | [408249-dungeons-of-freeport.json](./408249-dungeons-of-freeport.json) |
@@ -21652,6 +21656,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusk Park | 400854 | [400854-dusk-park.json](./400854-dusk-park.json) |
 | Dusk Pub | 224771 | [224771-dusk-pub.json](./224771-dusk-pub.json) |
 | Dusk Shrouded | 295491 | [295491-dusk-shrouded.json](./295491-dusk-shrouded.json) |
+| Dusk Survivors | 435104 | [435104-dusk-survivors.json](./435104-dusk-survivors.json) |
 | Dusk Tactics | 130638 | [130638-dusk-tactics.json](./130638-dusk-tactics.json) |
 | Dusk Till Dawn | 275269 | [275269-dusk-till-dawn.json](./275269-dusk-till-dawn.json) |
 | Dusk Warlocks | 128200 | [128200-dusk-warlocks.json](./128200-dusk-warlocks.json) |
@@ -21768,6 +21773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusttrust X | 329675 | [329675-dusttrust-x.json](./329675-dusttrust-x.json) |
 | Dustwind | 76127 | [76127-dustwind.json](./76127-dustwind.json) |
 | Dustwind: Resistance | 347081 | [347081-dustwind-resistance.json](./347081-dustwind-resistance.json) |
+| Dustwind: Resistance - Canyon Cross | 435113 | [435113-dustwind-resistance-canyon-cross.json](./435113-dustwind-resistance-canyon-cross.json) |
 | Dustwind: The Last Resort | 171988 | [171988-dustwind-the-last-resort.json](./171988-dustwind-the-last-resort.json) |
 | Dustwun | 83561 | [83561-dustwun.json](./83561-dustwun.json) |
 | Dustwun: A Starfighter's Ballad | 109973 | [109973-dustwun-a-starfighters-ballad.json](./109973-dustwun-a-starfighters-ballad.json) |
