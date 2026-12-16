@@ -5538,6 +5538,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seed of the Dead: Sweet Home | 153900 | [153900-seed-of-the-dead-sweet-home.json](./153900-seed-of-the-dead-sweet-home.json) |
 | Seed Pioneers | 127648 | [127648-seed-pioneers.json](./127648-seed-pioneers.json) |
 | Seed Shop: Tidy Up! | 419883 | [419883-seed-shop-tidy-up.json](./419883-seed-shop-tidy-up.json) |
+| Seed State | 436044 | [436044-seed-state.json](./436044-seed-state.json) |
 | Seed to Leaf | 420021 | [420021-seed-to-leaf.json](./420021-seed-to-leaf.json) |
 | Seed World | 224530 | [224530-seed-world.json](./224530-seed-world.json) |
 | Seed. | 182906 | [182906-seed.json](./182906-seed.json) |
@@ -9004,6 +9005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheepong | 268841 | [268841-sheepong.json](./268841-sheepong.json) |
 | Sheeps | 391303 | [391303-sheeps.json](./391303-sheeps.json) |
 | Sheeps | 421988 | [421988-sheeps.json](./421988-sheeps.json) |
+| Sheepscape | 436005 | [436005-sheepscape.json](./436005-sheepscape.json) |
 | Sheepwith | 114726 | [114726-sheepwith.json](./114726-sheepwith.json) |
 | Sheepy | 300738 | [300738-sheepy.json](./300738-sheepy.json) |
 | Sheer Poison | 142884 | [142884-sheer-poison.json](./142884-sheer-poison.json) |
@@ -9372,6 +9374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shift Em Mania | 27906 | [27906-shift-em-mania.json](./27906-shift-em-mania.json) |
 | Shift Extended | 44531 | [44531-shift-extended.json](./44531-shift-extended.json) |
 | Shift Happens | 401864 | [401864-shift-happens.json](./401864-shift-happens.json) |
+| Shift Horror | 435998 | [435998-shift-horror.json](./435998-shift-horror.json) |
 | Shift II | 291005 | [291005-shift-ii.json](./291005-shift-ii.json) |
 | Shift Legacy Collection | 298092 | [298092-shift-legacy-collection.json](./298092-shift-legacy-collection.json) |
 | Shift of War | 215801 | [215801-shift-of-war.json](./215801-shift-of-war.json) |
@@ -14578,6 +14581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sky Sports Football Quiz | 70026 | [70026-sky-sports-football-quiz.json](./70026-sky-sports-football-quiz.json) |
 | Sky Sports Football Quiz: Season 02 | 60303 | [60303-sky-sports-football-quiz-season-02.json](./60303-sky-sports-football-quiz-season-02.json) |
 | Sky Squadron | 139477 | [139477-sky-squadron.json](./139477-sky-squadron.json) |
+| Sky Squadron | 436008 | [436008-sky-squadron.json](./436008-sky-squadron.json) |
 | Sky Streaker | 317137 | [317137-sky-streaker.json](./317137-sky-streaker.json) |
 | Sky Strikers VR | 240645 | [240645-sky-strikers-vr.json](./240645-sky-strikers-vr.json) |
 | Sky Surfer | 72223 | [72223-sky-surfer.json](./72223-sky-surfer.json) |
@@ -27599,6 +27603,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Prince Dress up game | 184061 | [184061-star-prince-dress-up-game.json](./184061-star-prince-dress-up-game.json) |
 | Star Project | 296120 | [296120-star-project.json](./296120-star-project.json) |
 | Star Prospector | 125178 | [125178-star-prospector.json](./125178-star-prospector.json) |
+| Star Purr | 436039 | [436039-star-purr.json](./436039-star-purr.json) |
 | Star Puzzle | 161642 | [161642-star-puzzle.json](./161642-star-puzzle.json) |
 | Star Quest | 249861 | [249861-star-quest.json](./249861-star-quest.json) |
 | Star Quest 1 in the 27th Century | 14511 | [14511-star-quest-1-in-the-27th-century.json](./14511-star-quest-1-in-the-27th-century.json) |
@@ -38856,6 +38861,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Surfacer+ | 85529 | [85529-surfacer.json](./85529-surfacer.json) |
 | Surfacing | 152116 | [152116-surfacing.json](./152116-surfacing.json) |
 | Surfasaurus | 29659 | [29659-surfasaurus.json](./29659-surfasaurus.json) |
+| Surfass | 436041 | [436041-surfass.json](./436041-surfass.json) |
 | Surfatron | 103174 | [103174-surfatron.json](./103174-surfatron.json) |
 | Surfer Bunny | 267221 | [267221-surfer-bunny.json](./267221-surfer-bunny.json) |
 | Surfer Cat | 420187 | [420187-surfer-cat.json](./420187-surfer-cat.json) |
@@ -40289,6 +40295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swirl W@tch | 216899 | [216899-swirl-w-tch.json](./216899-swirl-w-tch.json) |
 | Swiscape | 131765 | [131765-swiscape.json](./131765-swiscape.json) |
 | Swish | 239982 | [239982-swish.json](./239982-swish.json) |
+| Swish 2048 | 436023 | [436023-swish-2048.json](./436023-swish-2048.json) |
 | Swish Ball Clicker | 405591 | [405591-swish-ball-clicker.json](./405591-swish-ball-clicker.json) |
 | Swish Ball! | 238934 | [238934-swish-ball.json](./238934-swish-ball.json) |
 | Swiss Alps Jigsaw Puzzles | 158529 | [158529-swiss-alps-jigsaw-puzzles.json](./158529-swiss-alps-jigsaw-puzzles.json) |
