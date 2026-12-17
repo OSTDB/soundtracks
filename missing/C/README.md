@@ -6405,6 +6405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chainsaw Dance | 159059 | [159059-chainsaw-dance.json](./159059-chainsaw-dance.json) |
 | Chainsaw Dodge | 364748 | [364748-chainsaw-dodge.json](./364748-chainsaw-dodge.json) |
 | Chainsaw Juice King | 321143 | [321143-chainsaw-juice-king.json](./321143-chainsaw-juice-king.json) |
+| Chainsaw Lumber Jackpot | 435971 | [435971-chainsaw-lumber-jackpot.json](./435971-chainsaw-lumber-jackpot.json) |
 | Chainsaw Man: Devil Crush | 407551 | [407551-chainsaw-man-devil-crush.json](./407551-chainsaw-man-devil-crush.json) |
 | Chainsaw Man: Nusunda Baiku De Kirihiraku!! | 261115 | [261115-chainsaw-man-nusunda-baiku-de-kirihiraku.json](./261115-chainsaw-man-nusunda-baiku-de-kirihiraku.json) |
 | Chainsaw Maniac | 289402 | [289402-chainsaw-maniac.json](./289402-chainsaw-maniac.json) |
@@ -10003,6 +10004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cinema Simulator 2025 | 311546 | [311546-cinema-simulator-2025.json](./311546-cinema-simulator-2025.json) |
 | Cinema Story | 333438 | [333438-cinema-story.json](./333438-cinema-story.json) |
 | Cinema Theater Tycoon | 358377 | [358377-cinema-theater-tycoon.json](./358377-cinema-theater-tycoon.json) |
+| Cinema Together | 435932 | [435932-cinema-together.json](./435932-cinema-together.json) |
 | Cinema Tycoon | 369679 | [369679-cinema-tycoon.json](./369679-cinema-tycoon.json) |
 | Cinema Tycoon 2: Movie Mania | 62486 | [62486-cinema-tycoon-2-movie-mania.json](./62486-cinema-tycoon-2-movie-mania.json) |
 | CinemaLandVR | 364729 | [364729-cinemalandvr.json](./364729-cinemalandvr.json) |
@@ -10496,6 +10498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Bus Simulator 2026 | 378696 | [378696-city-bus-simulator-2026.json](./378696-city-bus-simulator-2026.json) |
 | City Bus Simulator Munich | 52506 | [52506-city-bus-simulator-munich.json](./52506-city-bus-simulator-munich.json) |
 | City Bus Simulator New York | 52505 | [52505-city-bus-simulator-new-york.json](./52505-city-bus-simulator-new-york.json) |
+| City Cab Manager | 435928 | [435928-city-cab-manager.json](./435928-city-cab-manager.json) |
 | City Car Driving 2.0 | 403690 | [403690-city-car-driving-2-0.json](./403690-city-car-driving-2-0.json) |
 | City Car Parking Simulator | 256336 | [256336-city-car-parking-simulator.json](./256336-city-car-parking-simulator.json) |
 | City Centurian | 73737 | [73737-city-centurian.json](./73737-city-centurian.json) |
@@ -10683,6 +10686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Rush | 246428 | [246428-city-rush.json](./246428-city-rush.json) |
 | City Rush | 29126 | [29126-city-rush.json](./29126-city-rush.json) |
 | City Sandbox | 63359 | [63359-city-sandbox.json](./63359-city-sandbox.json) |
+| City Services | 435958 | [435958-city-services.json](./435958-city-services.json) |
 | City Siege | 266640 | [266640-city-siege.json](./266640-city-siege.json) |
 | City Siege 2: Resort Siege | 266841 | [266841-city-siege-2-resort-siege.json](./266841-city-siege-2-resort-siege.json) |
 | City Siege 3: Jungle Siege | 266844 | [266844-city-siege-3-jungle-siege.json](./266844-city-siege-3-jungle-siege.json) |
@@ -17864,6 +17868,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cowboy Kid | 48142 | [48142-cowboy-kid.json](./48142-cowboy-kid.json) |
 | Cowboy Kidz | 13527 | [13527-cowboy-kidz.json](./13527-cowboy-kidz.json) |
 | Cowboy Life Simulator | 123528 | [123528-cowboy-life-simulator.json](./123528-cowboy-life-simulator.json) |
+| Cowboy Rumble | 435927 | [435927-cowboy-rumble.json](./435927-cowboy-rumble.json) |
 | Cowboy Valley | 123100 | [123100-cowboy-valley.json](./123100-cowboy-valley.json) |
 | Cowboy vs. UFOs | 57110 | [57110-cowboy-vs-ufos.json](./57110-cowboy-vs-ufos.json) |
 | Cowboy vs. Zombies | 292359 | [292359-cowboy-vs-zombies.json](./292359-cowboy-vs-zombies.json) |
@@ -19791,6 +19796,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Night | 403099 | [403099-crimson-night.json](./403099-crimson-night.json) |
 | Crimson Nights | 31005 | [31005-crimson-nights.json](./31005-crimson-nights.json) |
 | Crimson Oath | 373152 | [373152-crimson-oath.json](./373152-crimson-oath.json) |
+| Crimson Oathfall | 435950 | [435950-crimson-oathfall.json](./435950-crimson-oathfall.json) |
 | Crimson Phoenix Rise | 219231 | [219231-crimson-phoenix-rise.json](./219231-crimson-phoenix-rise.json) |
 | Crimson Ranch | 150477 | [150477-crimson-ranch.json](./150477-crimson-ranch.json) |
 | Crimson Realms: Relics of the Forgotten World | 389959 | [389959-crimson-realms-relics-of-the-forgotten-world.json](./389959-crimson-realms-relics-of-the-forgotten-world.json) |
@@ -20895,6 +20901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cry Baby | 190846 | [190846-cry-baby.json](./190846-cry-baby.json) |
 | Cry Baby | 245087 | [245087-cry-baby.json](./245087-cry-baby.json) |
 | Cry From the Abyss | 379086 | [379086-cry-from-the-abyss.json](./379086-cry-from-the-abyss.json) |
+| Cry Me a Cosmos | 435938 | [435938-cry-me-a-cosmos.json](./435938-cry-me-a-cosmos.json) |
 | Cry of Athena | 158506 | [158506-cry-of-athena.json](./158506-cry-of-athena.json) |
 | Cry of Monster | 367403 | [367403-cry-of-monster.json](./367403-cry-of-monster.json) |
 | Cry On | 54647 | [54647-cry-on.json](./54647-cry-on.json) |
