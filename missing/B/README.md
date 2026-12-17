@@ -1733,7 +1733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ball Wall | 246864 | [246864-ball-wall.json](./246864-ball-wall.json) |
 | Ball Wall Jump Bump | 375693 | [375693-ball-wall-jump-bump.json](./375693-ball-wall-jump-bump.json) |
 | Ball With Pistons | 204807 | [204807-ball-with-pistons.json](./204807-ball-with-pistons.json) |
-| Ball x Pit: Risen Ballbylon | 419026 | [419026-ball-x-pit-risen-ballbylon.json](./419026-ball-x-pit-risen-ballbylon.json) |
 | Ball X Pit: The Shadow Update | 400629 | [400629-ball-x-pit-the-shadow-update.json](./400629-ball-x-pit-the-shadow-update.json) |
 | Ball-e | 229823 | [229823-ball-e.json](./229823-ball-e.json) |
 | Ball-istic | 258436 | [258436-ball-istic.json](./258436-ball-istic.json) |
@@ -3448,6 +3447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Basilisk! | 297782 | [297782-basilisk.json](./297782-basilisk.json) |
 | Basilisk's Isles | 381663 | [381663-basilisks-isles.json](./381663-basilisks-isles.json) |
 | Basingstoke | 77535 | [77535-basingstoke.json](./77535-basingstoke.json) |
+| Basis Labs | 424289 | [424289-basis-labs.json](./424289-basis-labs.json) |
 | Bask: The Alchemist Frog | 338195 | [338195-bask-the-alchemist-frog.json](./338195-bask-the-alchemist-frog.json) |
 | Baskelian | 175120 | [175120-baskelian.json](./175120-baskelian.json) |
 | Baskerville | 272355 | [272355-baskerville.json](./272355-baskerville.json) |
