@@ -4988,7 +4988,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catch Me If You Can | 289386 | [289386-catch-me-if-you-can.json](./289386-catch-me-if-you-can.json) |
 | Catch Me If You Can | 351088 | [351088-catch-me-if-you-can.json](./351088-catch-me-if-you-can.json) |
 | Catch Me! | 199706 | [199706-catch-me.json](./199706-catch-me.json) |
-| Catch Meow if You Can | 417837 | [417837-catch-meow-if-you-can.json](./417837-catch-meow-if-you-can.json) |
 | Catch Mind | 125870 | [125870-catch-mind.json](./125870-catch-mind.json) |
 | Catch My Color | 295275 | [295275-catch-my-color.json](./295275-catch-my-color.json) |
 | Catch of the day | 302072 | [302072-catch-of-the-day.json](./302072-catch-of-the-day.json) |
