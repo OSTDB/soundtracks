@@ -7946,6 +7946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Terra | 177737 | [177737-beyond-terra.json](./177737-beyond-terra.json) |
 | Beyond Terra | 292501 | [292501-beyond-terra.json](./292501-beyond-terra.json) |
 | Beyond the Abyss | 86126 | [86126-beyond-the-abyss.json](./86126-beyond-the-abyss.json) |
+| Beyond the Belt | 435190 | [435190-beyond-the-belt.json](./435190-beyond-the-belt.json) |
 | Beyond the Black Hole | 73792 | [73792-beyond-the-black-hole.json](./73792-beyond-the-black-hole.json) |
 | Beyond The Blight | 419636 | [419636-beyond-the-blight.json](./419636-beyond-the-blight.json) |
 | Beyond the Board | 195954 | [195954-beyond-the-board.json](./195954-beyond-the-board.json) |
@@ -17817,6 +17818,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brinquemática: Aventura Pirata | 290099 | [290099-brinquematica-aventura-pirata.json](./290099-brinquematica-aventura-pirata.json) |
 | BRIO World | 352512 | [352512-brio-world.json](./352512-brio-world.json) |
 | Brio World: Railway | 374257 | [374257-brio-world-railway.json](./374257-brio-world-railway.json) |
+| Brio World: Railway - Premium Trains | 435323 | [435323-brio-world-railway-premium-trains.json](./435323-brio-world-railway-premium-trains.json) |
 | Briquette Sprite | 87105 | [87105-briquette-sprite.json](./87105-briquette-sprite.json) |
 | Briquid | 112688 | [112688-briquid.json](./112688-briquid.json) |
 | Briquid Mini | 106169 | [106169-briquid-mini.json](./106169-briquid-mini.json) |
