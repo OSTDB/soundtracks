@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T02:45:53.675Z",
-  "total_soundtracks": 4132,
+  "generated_at": "2026-12-17T03:05:55.440Z",
+  "total_soundtracks": 4133,
   "games": [
     {
       "igdb_id": 292844,
@@ -8720,6 +8720,20 @@
           "album_name": "Coffee Talk (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/47W6A384PVLeNyza0AdJ6f",
           "apple_music_url": "https://music.apple.com/us/album/coffee-talk-original-soundtrack/1738453160",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 420367,
+      "game_name": "Cold Dark",
+      "game_url": "https://ostdb.net/games/cold-dark",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731ebc5de4da246daeb58a941f",
+      "albums": [
+        {
+          "album_name": "The Cold Dark: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2VD6G4tKSvpMa12Cc3DjIO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
