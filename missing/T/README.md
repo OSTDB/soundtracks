@@ -13924,7 +13924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Wulin | 156148 | [156148-the-last-wulin.json](./156148-the-last-wulin.json) |
 | The Last Yandere: Cursed Dark | 152556 | [152556-the-last-yandere-cursed-dark.json](./152556-the-last-yandere-cursed-dark.json) |
 | The Last Z VR | 247610 | [247610-the-last-z-vr.json](./247610-the-last-z-vr.json) |
-| The Last Zeppelin | 418575 | [418575-the-last-zeppelin.json](./418575-the-last-zeppelin.json) |
 | The Last Zone | 369123 | [369123-the-last-zone.json](./369123-the-last-zone.json) |
 | The Late Arrival | 330504 | [330504-the-late-arrival.json](./330504-the-late-arrival.json) |
 | The Late D. Flate's Great Estate | 188090 | [188090-the-late-d-flates-great-estate.json](./188090-the-late-d-flates-great-estate.json) |
