@@ -1506,7 +1506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zlatogorye 2 | 19122 | [19122-zlatogorye-2.json](./19122-zlatogorye-2.json) |
 | Zlatogorye 2: Holodnye Nebesa | 256695 | [256695-zlatogorye-2-holodnye-nebesa.json](./256695-zlatogorye-2-holodnye-nebesa.json) |
 | Zleepy | 163712 | [163712-zleepy.json](./163712-zleepy.json) |
-| ZLFGames | 419458 | [419458-zlfgames.json](./419458-zlfgames.json) |
 | Zlin City: Arch Moderna | 304008 | [304008-zlin-city-arch-moderna.json](./304008-zlin-city-arch-moderna.json) |
 | ZLM Crafter | 124206 | [124206-zlm-crafter.json](./124206-zlm-crafter.json) |
 | Zlorp Adventures | 328999 | [328999-zlorp-adventures.json](./328999-zlorp-adventures.json) |
@@ -2061,7 +2060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Pirate Robot Attack | 175261 | [175261-zombie-pirate-robot-attack.json](./175261-zombie-pirate-robot-attack.json) |
 | Zombie Pixel Zombie | 56314 | [56314-zombie-pixel-zombie.json](./56314-zombie-pixel-zombie.json) |
 | Zombie Police: Christmas Dancing with Police Zombies | 288443 | [288443-zombie-police-christmas-dancing-with-police-zombies.json](./288443-zombie-police-christmas-dancing-with-police-zombies.json) |
-| Zombie Police: Midsummer Unhappy New Year | 419509 | [419509-zombie-police-midsummer-unhappy-new-year.json](./419509-zombie-police-midsummer-unhappy-new-year.json) |
 | Zombie Poly | 216084 | [216084-zombie-poly.json](./216084-zombie-poly.json) |
 | Zombie Pop | 74981 | [74981-zombie-pop.json](./74981-zombie-pop.json) |
 | Zombie Prison Break | 237106 | [237106-zombie-prison-break.json](./237106-zombie-prison-break.json) |
@@ -2800,7 +2798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZPF | 308919 | [308919-zpf.json](./308919-zpf.json) |
 | ZPlague | 188981 | [188981-zplague.json](./188981-zplague.json) |
 | Zquirrels Jump | 111245 | [111245-zquirrels-jump.json](./111245-zquirrels-jump.json) |
-| ZQX-One | 418922 | [418922-zqx-one.json](./418922-zqx-one.json) |
 | Zra Stories | 267041 | [267041-zra-stories.json](./267041-zra-stories.json) |
 | Zrist | 383314 | [383314-zrist.json](./383314-zrist.json) |
 | Zruce Adventures | 194718 | [194718-zruce-adventures.json](./194718-zruce-adventures.json) |
