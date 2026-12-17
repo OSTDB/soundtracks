@@ -343,7 +343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UHR-Warlords | 175526 | [175526-uhr-warlords.json](./175526-uhr-warlords.json) |
 | UIM | 261711 | [261711-uim.json](./261711-uim.json) |
 | Uin | 125993 | [125993-uin.json](./125993-uin.json) |
-| Uirdz | 418457 | [418457-uirdz.json](./418457-uirdz.json) |
 | Uizuno Blade | 76485 | [76485-uizuno-blade.json](./76485-uizuno-blade.json) |
 | Uizuno Blade VR | 83158 | [83158-uizuno-blade-vr.json](./83158-uizuno-blade-vr.json) |
 | Uju Jeonsa Dooly | 93589 | [93589-uju-jeonsa-dooly.json](./93589-uju-jeonsa-dooly.json) |
@@ -409,12 +408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima I | 378512 | [378512-ultima-i.json](./378512-ultima-i.json) |
 | Ultima II: The Revenge of the Enchantress | 2868 | [2868-ultima-ii-the-revenge-of-the-enchantress.json](./2868-ultima-ii-the-revenge-of-the-enchantress.json) |
 | Ultima III: Exodus | 2867 | [2867-ultima-iii-exodus.json](./2867-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417818 | [417818-ultima-iii-exodus.json](./417818-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417824 | [417824-ultima-iii-exodus.json](./417824-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417832 | [417832-ultima-iii-exodus.json](./417832-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417834 | [417834-ultima-iii-exodus.json](./417834-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417850 | [417850-ultima-iii-exodus.json](./417850-ultima-iii-exodus.json) |
-| Ultima III: Exodus | 417852 | [417852-ultima-iii-exodus.json](./417852-ultima-iii-exodus.json) |
 | Ultima IV | 400033 | [400033-ultima-iv.json](./400033-ultima-iv.json) |
 | Ultima IV: Quest of the Avatar | 2878 | [2878-ultima-iv-quest-of-the-avatar.json](./2878-ultima-iv-quest-of-the-avatar.json) |
 | Ultima IV: Quest of the Avatar | 400011 | [400011-ultima-iv-quest-of-the-avatar.json](./400011-ultima-iv-quest-of-the-avatar.json) |
@@ -1250,7 +1243,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umbrella Drop | 270475 | [270475-umbrella-drop.json](./270475-umbrella-drop.json) |
 | Umbrella Escape | 230915 | [230915-umbrella-escape.json](./230915-umbrella-escape.json) |
 | Umbrella Girl | 279545 | [279545-umbrella-girl.json](./279545-umbrella-girl.json) |
-| Umeda Sky | 418052 | [418052-umeda-sky.json](./418052-umeda-sky.json) |
 | Umesawa Yukari no Igo Seminar | 54939 | [54939-umesawa-yukari-no-igo-seminar.json](./54939-umesawa-yukari-no-igo-seminar.json) |
 | Umezawa Yukari no Taikyoku Igo - Heisei Kiin II | 286087 | [286087-umezawa-yukari-no-taikyoku-igo-heisei-kiin-ii.json](./286087-umezawa-yukari-no-taikyoku-igo-heisei-kiin-ii.json) |
 | Umezma | 395302 | [395302-umezma.json](./395302-umezma.json) |
@@ -1379,7 +1371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Un Presagio de Huesos | 259751 | [259751-un-presagio-de-huesos.json](./259751-un-presagio-de-huesos.json) |
 | Un Profe | 327561 | [327561-un-profe.json](./327561-un-profe.json) |
 | Un Pueblo de Nada | 131740 | [131740-un-pueblo-de-nada.json](./131740-un-pueblo-de-nada.json) |
-| Un seul jeu | 417815 | [417815-un-seul-jeu.json](./417815-un-seul-jeu.json) |
 | Un-Dead Raids V.R. | 116477 | [116477-un-dead-raids-v-r.json](./116477-un-dead-raids-v-r.json) |
 | Un-Matching Game | 307293 | [307293-un-matching-game.json](./307293-un-matching-game.json) |
 | Un-Usual Hotline | 352520 | [352520-un-usual-hotline.json](./352520-un-usual-hotline.json) |
@@ -1599,7 +1590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncle Nook's Monster Emporium | 169598 | [169598-uncle-nooks-monster-emporium.json](./169598-uncle-nooks-monster-emporium.json) |
 | Uncle Nook's Survivors | 272717 | [272717-uncle-nooks-survivors.json](./272717-uncle-nooks-survivors.json) |
 | Uncle Office: Uncle Dating Simulator | 174089 | [174089-uncle-office-uncle-dating-simulator.json](./174089-uncle-office-uncle-dating-simulator.json) |
-| Uncle Otto's Mansion | 418014 | [418014-uncle-ottos-mansion.json](./418014-uncle-ottos-mansion.json) |
 | Uncle Panko's Terrible Little Farm | 433897 | [433897-uncle-pankos-terrible-little-farm.json](./433897-uncle-pankos-terrible-little-farm.json) |
 | Uncle Poo | 69364 | [69364-uncle-poo.json](./69364-uncle-poo.json) |
 | Uncle Sad Bedroom | 128208 | [128208-uncle-sad-bedroom.json](./128208-uncle-sad-bedroom.json) |
@@ -1614,7 +1604,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncle's Casino | 78674 | [78674-uncles-casino.json](./78674-uncles-casino.json) |
 | Unclean Water | 407015 | [407015-unclean-water.json](./407015-unclean-water.json) |
 | Unclogged | 302055 | [302055-unclogged.json](./302055-unclogged.json) |
-| Unclouded | 418537 | [418537-unclouded.json](./418537-unclouded.json) |
 | Uncolor for iPad | 108460 | [108460-uncolor-for-ipad.json](./108460-uncolor-for-ipad.json) |
 | Uncolored Bob II | 189319 | [189319-uncolored-bob-ii.json](./189319-uncolored-bob-ii.json) |
 | Uncolored Boy | 174575 | [174575-uncolored-boy.json](./174575-uncolored-boy.json) |
@@ -2669,7 +2658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Universe of Trials | 318789 | [318789-universe-of-trials.json](./318789-universe-of-trials.json) |
 | Universe Pandemic 2 | 198005 | [198005-universe-pandemic-2.json](./198005-universe-pandemic-2.json) |
 | Universe Prison | 147045 | [147045-universe-prison.json](./147045-universe-prison.json) |
-| Universe Quiz | 418406 | [418406-universe-quiz.json](./418406-universe-quiz.json) |
 | Universe Rhythm Shooting | 337606 | [337606-universe-rhythm-shooting.json](./337606-universe-rhythm-shooting.json) |
 | Universe Sandbox | 11813 | [11813-universe-sandbox.json](./11813-universe-sandbox.json) |
 | Universe Sandbox Legacy | 11812 | [11812-universe-sandbox-legacy.json](./11812-universe-sandbox-legacy.json) |
@@ -2683,7 +2671,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Universe: Unknown | 73224 | [73224-universe-unknown.json](./73224-universe-unknown.json) |
 | Universe999999 | 150259 | [150259-universe999999.json](./150259-universe999999.json) |
 | UniverseV: Star Domination | 207967 | [207967-universev-star-domination.json](./207967-universev-star-domination.json) |
-| UniversiaTCG | 418656 | [418656-universiatcg.json](./418656-universiatcg.json) |
 | University | 252205 | [252205-university.json](./252205-university.json) |
 | University between the streets | 180369 | [180369-university-between-the-streets.json](./180369-university-between-the-streets.json) |
 | University Days: Season 1 | 303060 | [303060-university-days-season-1.json](./303060-university-days-season-1.json) |
@@ -3291,7 +3278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Goose Game & Thank Goodness You're Here! Bundle | 310441 | [310441-untitled-goose-game-and-thank-goodness-youre-here-bundle.json](./310441-untitled-goose-game-and-thank-goodness-youre-here-bundle.json) |
 | Untitled Hand Game | 344968 | [344968-untitled-hand-game.json](./344968-untitled-hand-game.json) |
 | Untitled Hand Game: Titled Edition | 344969 | [344969-untitled-hand-game-titled-edition.json](./344969-untitled-hand-game-titled-edition.json) |
-| Untitled Hello Neighbor Game | 418235 | [418235-untitled-hello-neighbor-game.json](./418235-untitled-hello-neighbor-game.json) |
 | Untitled Hook Game | 241672 | [241672-untitled-hook-game.json](./241672-untitled-hook-game.json) |
 | Untitled Instagram Easter Egg | 308220 | [308220-untitled-instagram-easter-egg.json](./308220-untitled-instagram-easter-egg.json) |
 | Untitled Iron Man Game | 218272 | [218272-untitled-iron-man-game.json](./218272-untitled-iron-man-game.json) |
@@ -3715,7 +3701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Luxury Edition | 409983 | [409983-urban-flow-luxury-edition.json](./409983-urban-flow-luxury-edition.json) |
 | Urban Flow: Mega Edition | 328807 | [328807-urban-flow-mega-edition.json](./328807-urban-flow-mega-edition.json) |
 | Urban Flow: Metropolis Edition | 303846 | [303846-urban-flow-metropolis-edition.json](./303846-urban-flow-metropolis-edition.json) |
-| Urban Flow: Omega Edition | 418342 | [418342-urban-flow-omega-edition.json](./418342-urban-flow-omega-edition.json) |
 | Urban Flow: Platinum Edition | 238741 | [238741-urban-flow-platinum-edition.json](./238741-urban-flow-platinum-edition.json) |
 | Urban Flow: Platinum Edition | 251493 | [251493-urban-flow-platinum-edition.json](./251493-urban-flow-platinum-edition.json) |
 | Urban Flow: Prime Edition | 242625 | [242625-urban-flow-prime-edition.json](./242625-urban-flow-prime-edition.json) |
