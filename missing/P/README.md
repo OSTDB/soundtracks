@@ -14685,6 +14685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Portal Returns CE | 285154 | [285154-portal-returns-ce.json](./285154-portal-returns-ce.json) |
 | Portal Runner | 118487 | [118487-portal-runner.json](./118487-portal-runner.json) |
 | Portal Runner | 49954 | [49954-portal-runner.json](./49954-portal-runner.json) |
+| Portal Sentinels | 435189 | [435189-portal-sentinels.json](./435189-portal-sentinels.json) |
 | Portal Shooter | 364808 | [364808-portal-shooter.json](./364808-portal-shooter.json) |
 | Portal Shot Gun Teleport | 290436 | [290436-portal-shot-gun-teleport.json](./290436-portal-shot-gun-teleport.json) |
 | Portal Stories: Mel | 47107 | [47107-portal-stories-mel.json](./47107-portal-stories-mel.json) |
@@ -18570,6 +18571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Proper Tosser | 413493 | [413493-proper-tosser.json](./413493-proper-tosser.json) |
 | Property | 83593 | [83593-property.json](./83593-property.json) |
 | Property Brothers Home Design | 187801 | [187801-property-brothers-home-design.json](./187801-property-brothers-home-design.json) |
+| Property Inspection | 435204 | [435204-property-inspection.json](./435204-property-inspection.json) |
 | Property Pro | 235549 | [235549-property-pro.json](./235549-property-pro.json) |
 | Property Tycoon | 126184 | [126184-property-tycoon.json](./126184-property-tycoon.json) |
 | PropFight | 331438 | [331438-propfight.json](./331438-propfight.json) |
