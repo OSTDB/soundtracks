@@ -598,7 +598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yes! PreCure 5 GoGo! Zenin ShuuGO! Dream Festival | 124149 | [124149-yes-precure-5-gogo-zenin-shuugo-dream-festival.json](./124149-yes-precure-5-gogo-zenin-shuugo-dream-festival.json) |
 | Yes! PreCure 5 GoGo!: LoveLove Hiragana Lesson | 327604 | [327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json](./327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json) |
 | Yes! PreCure 5: Asonde Oboeyou Hiragana! | 327605 | [327605-yes-precure-5-asonde-oboeyou-hiragana.json](./327605-yes-precure-5-asonde-oboeyou-hiragana.json) |
-| Yes. A Bottle Flip Game. In 2026. | 419078 | [419078-yes-a-bottle-flip-game-in-2026.json](./419078-yes-a-bottle-flip-game-in-2026.json) |
 | Yèsè zhī xià, Shàonǚ yǔ Wūnǚ | 394991 | [394991-yese-zhi-xia-shaonu-yu-wunu.json](./394991-yese-zhi-xia-shaonu-yu-wunu.json) |
 | Yesterday | 7647 | [7647-yesterday.json](./7647-yesterday.json) |
 | Yesterday | 81188 | [81188-yesterday.json](./81188-yesterday.json) |
@@ -761,7 +760,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo Frankie! | 28757 | [28757-yo-frankie.json](./28757-yo-frankie.json) |
 | Yo Gabba Gabba! | 245614 | [245614-yo-gabba-gabba.json](./245614-yo-gabba-gabba.json) |
 | Yo My Yo! | 112355 | [112355-yo-my-yo.json](./112355-yo-my-yo.json) |
-| Yo Skater | 419197 | [419197-yo-skater.json](./419197-yo-skater.json) |
 | Yo to the Yo! | 56791 | [56791-yo-to-the-yo.json](./56791-yo-to-the-yo.json) |
 | Yo-Ho Kablammo | 67690 | [67690-yo-ho-kablammo.json](./67690-yo-ho-kablammo.json) |
 | Yo-Ho-Ho Cannon | 349842 | [349842-yo-ho-ho-cannon.json](./349842-yo-ho-ho-cannon.json) |
@@ -1248,7 +1246,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Can Only Turn Left | 298849 | [298849-you-can-only-turn-left.json](./298849-you-can-only-turn-left.json) |
 | You Can Pet the Dog VR | 158704 | [158704-you-can-pet-the-dog-vr.json](./158704-you-can-pet-the-dog-vr.json) |
 | You Can Save Everyone | 282189 | [282189-you-can-save-everyone.json](./282189-you-can-save-everyone.json) |
-| You Can Sort It! | 419321 | [419321-you-can-sort-it.json](./419321-you-can-sort-it.json) |
 | You Can Talk to People | 184072 | [184072-you-can-talk-to-people.json](./184072-you-can-talk-to-people.json) |
 | You can't do it alone | 177299 | [177299-you-cant-do-it-alone.json](./177299-you-cant-do-it-alone.json) |
 | You Can't Finish | 167398 | [167398-you-cant-finish.json](./167398-you-cant-finish.json) |
