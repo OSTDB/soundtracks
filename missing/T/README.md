@@ -2247,6 +2247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tankettes | 223246 | [223246-tankettes.json](./223246-tankettes.json) |
 | TankFall Arena | 406845 | [406845-tankfall-arena.json](./406845-tankfall-arena.json) |
 | Tankfight | 159537 | [159537-tankfight.json](./159537-tankfight.json) |
+| Tankful: Aquarium Shop Simulator | 435313 | [435313-tankful-aquarium-shop-simulator.json](./435313-tankful-aquarium-shop-simulator.json) |
 | TankHead | 324944 | [324944-tankhead.json](./324944-tankhead.json) |
 | TankHero | 254313 | [254313-tankhero.json](./254313-tankhero.json) |
 | Tanki 2.0 | 344902 | [344902-tanki-2-0.json](./344902-tanki-2-0.json) |
@@ -3125,6 +3126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taxi Life Simulator | 417910 | [417910-taxi-life-simulator.json](./417910-taxi-life-simulator.json) |
 | Taxi Life: A City Driving Simulator | 215898 | [215898-taxi-life-a-city-driving-simulator.json](./215898-taxi-life-a-city-driving-simulator.json) |
 | Taxi Life: A City Driving Simulator - Supporter Edition | 290110 | [290110-taxi-life-a-city-driving-simulator-supporter-edition.json](./290110-taxi-life-a-city-driving-simulator-supporter-edition.json) |
+| Taxi Life: A City Driving Simulator - VIP City Guide | 435316 | [435316-taxi-life-a-city-driving-simulator-vip-city-guide.json](./435316-taxi-life-a-city-driving-simulator-vip-city-guide.json) |
 | Taxi Life: Supporter Pack | 293400 | [293400-taxi-life-supporter-pack.json](./293400-taxi-life-supporter-pack.json) |
 | Taxi Life: VIP Vintage Convertible Car | 298084 | [298084-taxi-life-vip-vintage-convertible-car.json](./298084-taxi-life-vip-vintage-convertible-car.json) |
 | Taxi Mayhem: London | 359378 | [359378-taxi-mayhem-london.json](./359378-taxi-mayhem-london.json) |
@@ -13457,6 +13459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Blade: Beyond the Destiny | 210443 | [210443-the-last-blade-beyond-the-destiny.json](./210443-the-last-blade-beyond-the-destiny.json) |
 | The Last Blade: Beyond the Destiny | 43987 | [43987-the-last-blade-beyond-the-destiny.json](./43987-the-last-blade-beyond-the-destiny.json) |
 | The Last Bloom | 337017 | [337017-the-last-bloom.json](./337017-the-last-bloom.json) |
+| The Last Bookshop | 435329 | [435329-the-last-bookshop.json](./435329-the-last-bookshop.json) |
 | The Last Bot | 270547 | [270547-the-last-bot.json](./270547-the-last-bot.json) |
 | The Last Bounty Hunter | 4287 | [4287-the-last-bounty-hunter.json](./4287-the-last-bounty-hunter.json) |
 | The Last Braincell | 265276 | [265276-the-last-braincell.json](./265276-the-last-braincell.json) |
@@ -20695,6 +20698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Unclearness | 121137 | [121137-the-unclearness.json](./121137-the-unclearness.json) |
 | The Unclogging: An Unsanitary Saga | 51979 | [51979-the-unclogging-an-unsanitary-saga.json](./51979-the-unclogging-an-unsanitary-saga.json) |
 | The Unclosed Case | 414130 | [414130-the-unclosed-case.json](./414130-the-unclosed-case.json) |
+| The Uncovering | 435181 | [435181-the-uncovering.json](./435181-the-uncovering.json) |
 | The Uncultured | 348109 | [348109-the-uncultured.json](./348109-the-uncultured.json) |
 | The UNDA Legacy | 408073 | [408073-the-unda-legacy.json](./408073-the-unda-legacy.json) |
 | The Undead | 378155 | [378155-the-undead.json](./378155-the-undead.json) |
@@ -22320,6 +22324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | They are Confined | 229758 | [229758-they-are-confined.json](./229758-they-are-confined.json) |
 | They Are Here: Alien Abduction Horror | 152446 | [152446-they-are-here-alien-abduction-horror.json](./152446-they-are-here-alien-abduction-horror.json) |
 | They are in the Trees | 224640 | [224640-they-are-in-the-trees.json](./224640-they-are-in-the-trees.json) |
+| They Are Not Friendly | 435188 | [435188-they-are-not-friendly.json](./435188-they-are-not-friendly.json) |
 | They Are Rising | 392135 | [392135-they-are-rising.json](./392135-they-are-rising.json) |
 | They Bite! | 288620 | [288620-they-bite.json](./288620-they-bite.json) |
 | They Bleed Pixels | 10988 | [10988-they-bleed-pixels.json](./10988-they-bleed-pixels.json) |
@@ -23770,6 +23775,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tierra de Gigantes | 403346 | [403346-tierra-de-gigantes.json](./403346-tierra-de-gigantes.json) |
 | Tierra: Adventure Mystery | 174306 | [174306-tierra-adventure-mystery.json](./174306-tierra-adventure-mystery.json) |
 | Tierras del Sur | 79074 | [79074-tierras-del-sur.json](./79074-tierras-del-sur.json) |
+| Tierras Encantadas | 435180 | [435180-tierras-encantadas.json](./435180-tierras-encantadas.json) |
 | Tierras Perdidas | 147176 | [147176-tierras-perdidas.json](./147176-tierras-perdidas.json) |
 | Tierras Runicas | 323021 | [323021-tierras-runicas.json](./323021-tierras-runicas.json) |
 | Ties | 169497 | [169497-ties.json](./169497-ties.json) |
