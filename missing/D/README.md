@@ -3137,6 +3137,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dawn of Discovery: Venice | 8227 | [8227-dawn-of-discovery-venice.json](./8227-dawn-of-discovery-venice.json) |
 | Dawn of Dreams | 229716 | [229716-dawn-of-dreams.json](./229716-dawn-of-dreams.json) |
 | Dawn of Dynasty | 163439 | [163439-dawn-of-dynasty.json](./163439-dawn-of-dynasty.json) |
+| Dawn of Embers | 435193 | [435193-dawn-of-embers.json](./435193-dawn-of-embers.json) |
 | Dawn of Eternity | 271064 | [271064-dawn-of-eternity.json](./271064-dawn-of-eternity.json) |
 | Dawn of Fear | 130452 | [130452-dawn-of-fear.json](./130452-dawn-of-fear.json) |
 | Dawn of Fear | 321242 | [321242-dawn-of-fear.json](./321242-dawn-of-fear.json) |
@@ -4356,6 +4357,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Rain: New Zombie Virus | 89443 | [89443-dead-rain-new-zombie-virus.json](./89443-dead-rain-new-zombie-virus.json) |
 | Dead Rampage | 101996 | [101996-dead-rampage.json](./101996-dead-rampage.json) |
 | Dead Realm | 11596 | [11596-dead-realm.json](./11596-dead-realm.json) |
+| Dead Recall | 435308 | [435308-dead-recall.json](./435308-dead-recall.json) |
 | Dead Reckoner | 406220 | [406220-dead-reckoner.json](./406220-dead-reckoner.json) |
 | Dead Reckoning | 423189 | [423189-dead-reckoning.json](./423189-dead-reckoning.json) |
 | Dead Reckoning | 71536 | [71536-dead-reckoning.json](./71536-dead-reckoning.json) |
@@ -8867,6 +8869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Detective Mimo | 174197 | [174197-detective-mimo.json](./174197-detective-mimo.json) |
 | Detective Mind Training: Mystery Choices | 409666 | [409666-detective-mind-training-mystery-choices.json](./409666-detective-mind-training-mystery-choices.json) |
 | Detective Mio | 174801 | [174801-detective-mio.json](./174801-detective-mio.json) |
+| Detective Modo | 435200 | [435200-detective-modo.json](./435200-detective-modo.json) |
 | Detective Mouse | 278865 | [278865-detective-mouse.json](./278865-detective-mouse.json) |
 | Detective Nakamura: The Azure Case | 162473 | [162473-detective-nakamura-the-azure-case.json](./162473-detective-nakamura-the-azure-case.json) |
 | Detective Nekko | 317760 | [317760-detective-nekko.json](./317760-detective-nekko.json) |
@@ -10954,6 +10957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Walk Simulator | 175866 | [175866-dino-walk-simulator.json](./175866-dino-walk-simulator.json) |
 | Dino War | 100811 | [100811-dino-war.json](./100811-dino-war.json) |
 | Dino War: Survival | 99242 | [99242-dino-war-survival.json](./99242-dino-war-survival.json) |
+| Dino Warband | 435184 | [435184-dino-warband.json](./435184-dino-warband.json) |
 | Dino Wars | 14648 | [14648-dino-wars.json](./14648-dino-wars.json) |
 | Dino Wars | 23918 | [23918-dino-wars.json](./23918-dino-wars.json) |
 | Dino World | 257706 | [257706-dino-world.json](./257706-dino-world.json) |
@@ -21421,6 +21425,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duskers 2.0 | 405061 | [405061-duskers-2-0.json](./405061-duskers-2-0.json) |
 | Duskfade | 310665 | [310665-duskfade.json](./310665-duskfade.json) |
 | Duskfall | 316260 | [316260-duskfall.json](./316260-duskfall.json) |
+| Duskfire | 435183 | [435183-duskfire.json](./435183-duskfire.json) |
 | Dusklander | 401055 | [401055-dusklander.json](./401055-dusklander.json) |
 | Duskless: The Clockwork Army | 118057 | [118057-duskless-the-clockwork-army.json](./118057-duskless-the-clockwork-army.json) |
 | Dusklight | 401002 | [401002-dusklight.json](./401002-dusklight.json) |
