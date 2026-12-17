@@ -373,7 +373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zapitalism Deluxe | 202183 | [202183-zapitalism-deluxe.json](./202183-zapitalism-deluxe.json) |
 | Zapling Bygone | 150428 | [150428-zapling-bygone.json](./150428-zapling-bygone.json) |
 | Zapling Bygone: Deluxe Edition | 249261 | [249261-zapling-bygone-deluxe-edition.json](./249261-zapling-bygone-deluxe-edition.json) |
-| Zaploopa 4040 | 421111 | [421111-zaploopa-4040.json](./421111-zaploopa-4040.json) |
 | ZapM | 61471 | [61471-zapm.json](./61471-zapm.json) |
 | Zapnator | 304493 | [304493-zapnator.json](./304493-zapnator.json) |
 | Zapp | 435111 | [435111-zapp.json](./435111-zapp.json) |
@@ -1070,7 +1069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Hope | 434145 | [434145-zero-hope.json](./434145-zero-hope.json) |
 | Zero Hour | 151730 | [151730-zero-hour.json](./151730-zero-hour.json) |
 | Zero Hour | 39344 | [39344-zero-hour.json](./39344-zero-hour.json) |
-| Zero Hour Reforged | 421840 | [421840-zero-hour-reforged.json](./421840-zero-hour-reforged.json) |
 | Zero Hour: Aesthetics Pack "Gold" | 353348 | [353348-zero-hour-aesthetics-pack-gold.json](./353348-zero-hour-aesthetics-pack-gold.json) |
 | Zero Hour: Aesthetics Pack "Platinum" | 353353 | [353353-zero-hour-aesthetics-pack-platinum.json](./353353-zero-hour-aesthetics-pack-platinum.json) |
 | Zero Hour: Aesthetics Pack "Redline" | 353352 | [353352-zero-hour-aesthetics-pack-redline.json](./353352-zero-hour-aesthetics-pack-redline.json) |
@@ -1105,7 +1103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Orders Tactics: Supporter Pack | 380595 | [380595-zero-orders-tactics-supporter-pack.json](./380595-zero-orders-tactics-supporter-pack.json) |
 | Zero Orders Tactics: Under | 380596 | [380596-zero-orders-tactics-under.json](./380596-zero-orders-tactics-under.json) |
 | Zero Page | 216812 | [216812-zero-page.json](./216812-zero-page.json) |
-| Zero Parades: Director's Cut | 421057 | [421057-zero-parades-directors-cut.json](./421057-zero-parades-directors-cut.json) |
 | Zero Piece | 266279 | [266279-zero-piece.json](./266279-zero-piece.json) |
 | Zero Pilot | 42754 | [42754-zero-pilot.json](./42754-zero-pilot.json) |
 | Zero Pilot Zero | 59350 | [59350-zero-pilot-zero.json](./59350-zero-pilot-zero.json) |
@@ -1663,7 +1660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombi | 11491 | [11491-zombi.json](./11491-zombi.json) |
 | Zombi | 2279 | [2279-zombi.json](./2279-zombi.json) |
 | Zombi Efem | 312501 | [312501-zombi-efem.json](./312501-zombi-efem.json) |
-| Zombi Mall | 421606 | [421606-zombi-mall.json](./421606-zombi-mall.json) |
 | Zombi Rockstar | 245844 | [245844-zombi-rockstar.json](./245844-zombi-rockstar.json) |
 | Zombiax Evil | 249600 | [249600-zombiax-evil.json](./249600-zombiax-evil.json) |
 | Zombicide: Tactics & Shotguns | 207958 | [207958-zombicide-tactics-and-shotguns.json](./207958-zombicide-tactics-and-shotguns.json) |
@@ -2868,7 +2864,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba Blitz | 214661 | [214661-zumba-blitz.json](./214661-zumba-blitz.json) |
 | Zumba Fitness | 3705 | [3705-zumba-fitness.json](./3705-zumba-fitness.json) |
 | Zumba Fitness 2 | 5306 | [5306-zumba-fitness-2.json](./5306-zumba-fitness-2.json) |
-| Zumba Fitness Party | 421399 | [421399-zumba-fitness-party.json](./421399-zumba-fitness-party.json) |
 | Zumba Fitness Rush | 47389 | [47389-zumba-fitness-rush.json](./47389-zumba-fitness-rush.json) |
 | Zumba Fitness World Party | 5308 | [5308-zumba-fitness-world-party.json](./5308-zumba-fitness-world-party.json) |
 | Zumba Garden | 211320 | [211320-zumba-garden.json](./211320-zumba-garden.json) |
