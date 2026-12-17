@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-16T23:25:58.415Z",
-  "total_soundtracks": 4127,
+  "generated_at": "2026-12-17T00:05:54.654Z",
+  "total_soundtracks": 4128,
   "games": [
     {
       "igdb_id": 292844,
@@ -33735,7 +33735,7 @@
         {
           "album_name": "Possessed By Fate (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3xJHR3rUV4DwRfSRWDaC6W",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/possessed-by-fate-original-game-soundtrack/6840309287",
           "album_link_url": ""
         }
       ]
@@ -51330,6 +51330,20 @@
           "album_name": "Warframe (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5FDDMVvTedW6pf49044B3T",
           "apple_music_url": "https://music.apple.com/us/album/warframe-original-video-game-soundtrack/1434441156",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 420948,
+      "game_name": "Warframe: The Shadowgrapher",
+      "game_url": "https://ostdb.net/games/warframe-the-shadowgrapher",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b812e593bff0dc6de3ff5b93",
+      "albums": [
+        {
+          "album_name": "Warframe: The Shadowgrapher (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1lgyUMUuz1hBHJHgl3y5I0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
