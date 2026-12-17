@@ -10228,7 +10228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wrench Towers | 361250 | [361250-wrench-towers.json](./361250-wrench-towers.json) |
 | Wrenched | 258227 | [258227-wrenched.json](./258227-wrenched.json) |
 | WrenchFighter Turbo | 136234 | [136234-wrenchfighter-turbo.json](./136234-wrenchfighter-turbo.json) |
-| Wrenny Lee: Witch-for-Hire! | 419807 | [419807-wrenny-lee-witch-for-hire.json](./419807-wrenny-lee-witch-for-hire.json) |
 | Wrest | 127704 | [127704-wrest.json](./127704-wrest.json) |
 | Wrestle Angels | 228611 | [228611-wrestle-angels.json](./228611-wrestle-angels.json) |
 | Wrestle Angels 2: Top Eventer | 228615 | [228615-wrestle-angels-2-top-eventer.json](./228615-wrestle-angels-2-top-eventer.json) |
