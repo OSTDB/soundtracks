@@ -16780,7 +16780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Artillery Duel | 12241 | [12241-artillery-duel.json](./12241-artillery-duel.json) |
 | Artillery Globe | 112696 | [112696-artillery-globe.json](./112696-artillery-globe.json) |
 | Artillery Live | 234693 | [234693-artillery-live.json](./234693-artillery-live.json) |
-| Artillery Miner | 417810 | [417810-artillery-miner.json](./417810-artillery-miner.json) |
 | Artillery Royale | 145532 | [145532-artillery-royale.json](./145532-artillery-royale.json) |
 | Artillery: Knights vs. Orcs | 84975 | [84975-artillery-knights-vs-orcs.json](./84975-artillery-knights-vs-orcs.json) |
 | Artis Impact | 197038 | [197038-artis-impact.json](./197038-artis-impact.json) |
