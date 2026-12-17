@@ -14578,7 +14578,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Murder Mysteries | 405019 | [405019-mini-murder-mysteries.json](./405019-mini-murder-mysteries.json) |
 | Mini Ninjas | 2192 | [2192-mini-ninjas.json](./2192-mini-ninjas.json) |
 | Mini Ninjas | 398389 | [398389-mini-ninjas.json](./398389-mini-ninjas.json) |
-| Mini Ninjas | 419516 | [419516-mini-ninjas.json](./419516-mini-ninjas.json) |
 | Mini Nuts | 61481 | [61481-mini-nuts.json](./61481-mini-nuts.json) |
 | Mini Party | 83857 | [83857-mini-party.json](./83857-mini-party.json) |
 | Mini Pipes | 195147 | [195147-mini-pipes.json](./195147-mini-pipes.json) |
