@@ -1971,6 +1971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Caphaclus Recommence | 207369 | [207369-caphaclus-recommence.json](./207369-caphaclus-recommence.json) |
 | Capian Resurgence | 418171 | [418171-capian-resurgence.json](./418171-capian-resurgence.json) |
 | Capibara Lost Dream | 298443 | [298443-capibara-lost-dream.json](./298443-capibara-lost-dream.json) |
+| Capicú | 435199 | [435199-capicu.json](./435199-capicu.json) |
 | Capiophobia | 179115 | [179115-capiophobia.json](./179115-capiophobia.json) |
 | Capital | 164431 | [164431-capital.json](./164431-capital.json) |
 | Capital | 311489 | [311489-capital.json](./311489-capital.json) |
@@ -7143,6 +7144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chartle | 383786 | [383786-chartle.json](./383786-chartle.json) |
 | Chartreuse Star Adventure | 268671 | [268671-chartreuse-star-adventure.json](./268671-chartreuse-star-adventure.json) |
 | Charumera | 64578 | [64578-charumera.json](./64578-charumera.json) |
+| Chasa: Twilight Reaper | 435312 | [435312-chasa-twilight-reaper.json](./435312-chasa-twilight-reaper.json) |
 | Chase | 195500 | [195500-chase.json](./195500-chase.json) |
 | Chase | 253998 | [253998-chase.json](./253998-chase.json) |
 | Chase | 286775 | [286775-chase.json](./286775-chase.json) |
