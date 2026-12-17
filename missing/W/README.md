@@ -5493,6 +5493,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whole New Ball Game | 304313 | [304313-whole-new-ball-game.json](./304313-whole-new-ball-game.json) |
 | Whole Note | 322037 | [322037-whole-note.json](./322037-whole-note.json) |
 | Whole Record of Wife Whose Clitoris Is Finally Dissected | 131136 | [131136-whole-record-of-wife-whose-clitoris-is-finally-dissected.json](./131136-whole-record-of-wife-whose-clitoris-is-finally-dissected.json) |
+| Wholesale Tycoon | 435185 | [435185-wholesale-tycoon.json](./435185-wholesale-tycoon.json) |
 | Wholesaler Simulator | 348005 | [348005-wholesaler-simulator.json](./348005-wholesaler-simulator.json) |
 | Wholesome Adventure Bundle | 277721 | [277721-wholesome-adventure-bundle.json](./277721-wholesome-adventure-bundle.json) |
 | Wholesome Cats | 133322 | [133322-wholesome-cats.json](./133322-wholesome-cats.json) |
