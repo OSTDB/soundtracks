@@ -28044,7 +28044,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StarCore Legacy | 246759 | [246759-starcore-legacy.json](./246759-starcore-legacy.json) |
 | Starcosmic Bustout | 146436 | [146436-starcosmic-bustout.json](./146436-starcosmic-bustout.json) |
 | Starcosmic Invaders | 146437 | [146437-starcosmic-invaders.json](./146437-starcosmic-invaders.json) |
-| Starcraft | 417642 | [417642-starcraft.json](./417642-starcraft.json) |
 | StarCraft 64 | 9067 | [9067-starcraft-64.json](./9067-starcraft-64.json) |
 | StarCraft II: Battle Chest | 136312 | [136312-starcraft-ii-battle-chest.json](./136312-starcraft-ii-battle-chest.json) |
 | StarCraft II: Campaign Collection | 356059 | [356059-starcraft-ii-campaign-collection.json](./356059-starcraft-ii-campaign-collection.json) |
