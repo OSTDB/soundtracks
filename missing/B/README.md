@@ -8340,6 +8340,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Big Brain Academy: Brain vs. Brain | 166489 | [166489-big-brain-academy-brain-vs-brain.json](./166489-big-brain-academy-brain-vs-brain.json) |
 | Big Brain Academy: Wii Degree | 4713 | [4713-big-brain-academy-wii-degree.json](./4713-big-brain-academy-wii-degree.json) |
 | Big Brave | 91440 | [91440-big-brave.json](./91440-big-brave.json) |
+| Big Brawl | 436122 | [436122-big-brawl.json](./436122-big-brawl.json) |
 | Big Breakfast 2 | 416846 | [416846-big-breakfast-2.json](./416846-big-breakfast-2.json) |
 | Big Breezy Boat | 110600 | [110600-big-breezy-boat.json](./110600-big-breezy-boat.json) |
 | Big Brother | 201165 | [201165-big-brother.json](./201165-big-brother.json) |
