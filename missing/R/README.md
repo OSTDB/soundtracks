@@ -2173,6 +2173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rap Attack: 2pacalypse Now | 92683 | [92683-rap-attack-2pacalypse-now.json](./92683-rap-attack-2pacalypse-now.json) |
 | Rap Attack! | 251928 | [251928-rap-attack.json](./251928-rap-attack.json) |
 | Rap Basketball | 37870 | [37870-rap-basketball.json](./37870-rap-basketball.json) |
+| Rap Draft | 435923 | [435923-rap-draft.json](./435923-rap-draft.json) |
 | Rap Jam: Volume One | 44458 | [44458-rap-jam-volume-one.json](./44458-rap-jam-volume-one.json) |
 | Rap Pop Jump Core | 303999 | [303999-rap-pop-jump-core.json](./303999-rap-pop-jump-core.json) |
 | Rap Quest | 295037 | [295037-rap-quest.json](./295037-rap-quest.json) |
@@ -9156,6 +9157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ritum Bitum | 147160 | [147160-ritum-bitum.json](./147160-ritum-bitum.json) |
 | Ritus Exorcismus | 343933 | [343933-ritus-exorcismus.json](./343933-ritus-exorcismus.json) |
 | Ritz | 144446 | [144446-ritz.json](./144446-ritz.json) |
+| Ritzen | 435967 | [435967-ritzen.json](./435967-ritzen.json) |
 | Rivage | 380416 | [380416-rivage.json](./380416-rivage.json) |
 | Rivais Em Batalha | 90579 | [90579-rivais-em-batalha.json](./90579-rivais-em-batalha.json) |
 | Rival Ball | 54324 | [54324-rival-ball.json](./54324-rival-ball.json) |
