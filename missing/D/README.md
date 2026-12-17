@@ -6625,6 +6625,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deflectorium | 293860 | [293860-deflectorium.json](./293860-deflectorium.json) |
 | Deflex | 315721 | [315721-deflex.json](./315721-deflex.json) |
 | Deflex | 315723 | [315723-deflex.json](./315723-deflex.json) |
+| Deflex | 435948 | [435948-deflex.json](./435948-deflex.json) |
 | Deflex | 92476 | [92476-deflex.json](./92476-deflex.json) |
 | Deflex / ROX | 315624 | [315624-deflex-rox.json](./315624-deflex-rox.json) |
 | Deflex V | 315510 | [315510-deflex-v.json](./315510-deflex-v.json) |
@@ -8285,6 +8286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Cat Cafe | 330383 | [330383-desktop-cat-cafe.json](./330383-desktop-cat-cafe.json) |
 | Desktop Clicker | 350513 | [350513-desktop-clicker.json](./350513-desktop-clicker.json) |
 | Desktop Colony | 372508 | [372508-desktop-colony.json](./372508-desktop-colony.json) |
+| Desktop Cozy Cat Tree | 435933 | [435933-desktop-cozy-cat-tree.json](./435933-desktop-cozy-cat-tree.json) |
 | Desktop Cube-Man | 368673 | [368673-desktop-cube-man.json](./368673-desktop-cube-man.json) |
 | Desktop Darling | 435367 | [435367-desktop-darling.json](./435367-desktop-darling.json) |
 | Desktop Defender | 371976 | [371976-desktop-defender.json](./371976-desktop-defender.json) |
@@ -18834,6 +18836,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drifto | 244103 | [244103-drifto.json](./244103-drifto.json) |
 | Drifto: Infinite Touge | 305914 | [305914-drifto-infinite-touge.json](./305914-drifto-infinite-touge.json) |
 | Driftpunk Racer | 106456 | [106456-driftpunk-racer.json](./106456-driftpunk-racer.json) |
+| Driftscape: Void | 435945 | [435945-driftscape-void.json](./435945-driftscape-void.json) |
 | Driftwatch VR | 30919 | [30919-driftwatch-vr.json](./30919-driftwatch-vr.json) |
 | Driftwave | 328932 | [328932-driftwave.json](./328932-driftwave.json) |
 | Driftwave | 332144 | [332144-driftwave.json](./332144-driftwave.json) |
