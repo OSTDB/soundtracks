@@ -4714,7 +4714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where Is My Mom | 157457 | [157457-where-is-my-mom.json](./157457-where-is-my-mom.json) |
 | Where Is My Parking Spot | 141016 | [141016-where-is-my-parking-spot.json](./141016-where-is-my-parking-spot.json) |
 | Where Is My Parking Spot: Parking Reimagined | 141307 | [141307-where-is-my-parking-spot-parking-reimagined.json](./141307-where-is-my-parking-spot-parking-reimagined.json) |
-| Where Is My Pet? | 417359 | [417359-where-is-my-pet.json](./417359-where-is-my-pet.json) |
 | Where is My Son? | 390143 | [390143-where-is-my-son.json](./390143-where-is-my-son.json) |
 | Where Is My Vodka? | 157226 | [157226-where-is-my-vodka.json](./157226-where-is-my-vodka.json) |
 | Where is Paradise? | 174057 | [174057-where-is-paradise.json](./174057-where-is-paradise.json) |
