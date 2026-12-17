@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T07:25:55.827Z",
-  "total_soundtracks": 4141,
+  "generated_at": "2026-12-17T08:05:53.653Z",
+  "total_soundtracks": 4142,
   "games": [
     {
       "igdb_id": 292844,
@@ -28367,7 +28367,7 @@
         {
           "album_name": "Mini Ninjas (The Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eMXiqT0YdIeACzNdkph4L",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mini-ninjas-the-soundtrack/338677404",
           "album_link_url": ""
         }
       ]
@@ -51484,6 +51484,20 @@
           "album_name": "Warframe (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5FDDMVvTedW6pf49044B3T",
           "apple_music_url": "https://music.apple.com/us/album/warframe-original-video-game-soundtrack/1434441156",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 419360,
+      "game_name": "Warframe: Iceblade of Narin",
+      "game_url": "https://ostdb.net/games/warframe-iceblade-of-narin",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739b91de3daec156965d928a29",
+      "albums": [
+        {
+          "album_name": "Warframe: Iceblade of Narin (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3EDT8FYKPWibDaCcmWPOYo",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
