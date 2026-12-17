@@ -4466,7 +4466,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Some Day | 33155 | [33155-dead-some-day.json](./33155-dead-some-day.json) |
 | Dead Soul Tower Defense: Shadow Labyrinth | 357839 | [357839-dead-soul-tower-defense-shadow-labyrinth.json](./357839-dead-soul-tower-defense-shadow-labyrinth.json) |
 | Dead Space | 131931 | [131931-dead-space.json](./131931-dead-space.json) |
-| Dead Space | 420186 | [420186-dead-space.json](./420186-dead-space.json) |
 | Dead Space 2 | 264868 | [264868-dead-space-2.json](./264868-dead-space-2.json) |
 | Dead Space 2: Collector's Edition | 44668 | [44668-dead-space-2-collectors-edition.json](./44668-dead-space-2-collectors-edition.json) |
 | Dead Space 2: Limited Edition | 44613 | [44613-dead-space-2-limited-edition.json](./44613-dead-space-2-limited-edition.json) |
