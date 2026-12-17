@@ -1114,6 +1114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palette | 185576 | [185576-palette.json](./185576-palette.json) |
 | Palette | 62668 | [62668-palette.json](./62668-palette.json) |
 | Palette Cleanser | 346814 | [346814-palette-cleanser.json](./346814-palette-cleanser.json) |
+| Palette Panic | 435973 | [435973-palette-panic.json](./435973-palette-panic.json) |
 | Palette Swap | 163993 | [163993-palette-swap.json](./163993-palette-swap.json) |
 | Palette: Cards & Chaos | 347947 | [347947-palette-cards-and-chaos.json](./347947-palette-cards-and-chaos.json) |
 | Palette: Glass Shard Mosaic | 410046 | [410046-palette-glass-shard-mosaic.json](./410046-palette-glass-shard-mosaic.json) |
@@ -8140,6 +8141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ping | 90641 | [90641-ping.json](./90641-ping.json) |
 | Ping & Kooky's Cuckoo Zoo | 208808 | [208808-ping-and-kookys-cuckoo-zoo.json](./208808-ping-and-kookys-cuckoo-zoo.json) |
 | Ping & Pong | 400909 | [400909-ping-and-pong.json](./400909-ping-and-pong.json) |
+| Ping & Prowl | 435965 | [435965-ping-and-prowl.json](./435965-ping-and-prowl.json) |
 | Ping 1.5+ | 35557 | [35557-ping-1-5.json](./35557-ping-1-5.json) |
 | Ping Bomb | 179593 | [179593-ping-bomb.json](./179593-ping-bomb.json) |
 | Ping Of Death: Odyssey Live | 375862 | [375862-ping-of-death-odyssey-live.json](./375862-ping-of-death-odyssey-live.json) |
@@ -19279,6 +19281,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pudding Bang 2 | 246259 | [246259-pudding-bang-2.json](./246259-pudding-bang-2.json) |
 | Pudding Bubble | 246186 | [246186-pudding-bubble.json](./246186-pudding-bubble.json) |
 | Pudding Chess | 241866 | [241866-pudding-chess.json](./241866-pudding-chess.json) |
+| Pudding Escape Super Jelly | 435924 | [435924-pudding-escape-super-jelly.json](./435924-pudding-escape-super-jelly.json) |
 | Pudding Fantasy: Tales of Go and Magic | 370407 | [370407-pudding-fantasy-tales-of-go-and-magic.json](./370407-pudding-fantasy-tales-of-go-and-magic.json) |
 | Pudding Frog | 334201 | [334201-pudding-frog.json](./334201-pudding-frog.json) |
 | Pudding Juice | 301840 | [301840-pudding-juice.json](./301840-pudding-juice.json) |
