@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T20:55:55.792Z",
-  "total_soundtracks": 4158,
+  "generated_at": "2026-12-17T21:45:53.940Z",
+  "total_soundtracks": 4159,
   "games": [
     {
       "igdb_id": 292844,
@@ -21605,6 +21605,20 @@
       ]
     },
     {
+      "igdb_id": 417565,
+      "game_name": "Hostage Heart",
+      "game_url": "https://ostdb.net/games/hostage-heart",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733b00674c42bafae95925f9bb",
+      "albums": [
+        {
+          "album_name": "Hostage Heart (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Kmf7HuOXERyE7EquONTRA",
+          "apple_music_url": "https://music.apple.com/us/album/hostage-heart-original-soundtrack/6797284893",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6437,
       "game_name": "Hot Potato!",
       "game_url": "https://ostdb.net/games/hot-potato",
@@ -37617,7 +37631,7 @@
         {
           "album_name": "RV There Yet? St. Buttin Bay (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1NnId4cJ6lJSDXNmqN6hho",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/rv-there-yet-st-buttin-bay-original-soundtrack/6809698930",
           "album_link_url": ""
         }
       ]
