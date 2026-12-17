@@ -90,7 +90,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | .kkrieger: Chapter 1 | 94683 | [94683-kkrieger-chapter-1.json](./94683-kkrieger-chapter-1.json) |
 | .Noon. | 58144 | [58144-noon.json](./58144-noon.json) |
 | .Redrum | 319902 | [319902-redrum.json](./319902-redrum.json) |
-| .Rise // Access | 419000 | [419000-rise-access.json](./419000-rise-access.json) |
 | .Script | 180795 | [180795-script.json](./180795-script.json) |
 | .T.E.S.T: Expected Behaviour | 86524 | [86524-t-e-s-t-expected-behaviour.json](./86524-t-e-s-t-expected-behaviour.json) |
 | '83 | 116194 | [116194-83.json](./116194-83.json) |
@@ -2285,7 +2284,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2Me | 358079 | [358079-2me.json](./358079-2me.json) |
 | 2Metal | 331359 | [331359-2metal.json](./331359-2metal.json) |
 | 2Moons | 93995 | [93995-2moons.json](./93995-2moons.json) |
-| 2nd by a Second | 419618 | [419618-2nd-by-a-second.json](./419618-2nd-by-a-second.json) |
 | 2nd Child | 358082 | [358082-2nd-child.json](./358082-2nd-child.json) |
 | 2nd Circle: Powerful Places | 109872 | [109872-2nd-circle-powerful-places.json](./109872-2nd-circle-powerful-places.json) |
 | 2nd Eve | 358083 | [358083-2nd-eve.json](./358083-2nd-eve.json) |
@@ -2627,7 +2625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 39 Days to Mars | 32125 | [32125-39-days-to-mars.json](./32125-39-days-to-mars.json) |
 | 3918 | 63235 | [63235-3918.json](./63235-3918.json) |
 | 3am | 125579 | [125579-3am.json](./125579-3am.json) |
-| 3AM Anomaly Store | 419351 | [419351-3am-anomaly-store.json](./419351-3am-anomaly-store.json) |
 | 3AM Corp: The Balbazar Resort | 295151 | [295151-3am-corp-the-balbazar-resort.json](./295151-3am-corp-the-balbazar-resort.json) |
 | 3am in Leicester | 265444 | [265444-3am-in-leicester.json](./265444-3am-in-leicester.json) |
 | 3AM on Fish Island | 367447 | [367447-3am-on-fish-island.json](./367447-3am-on-fish-island.json) |
@@ -3057,7 +3054,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4 Elements II: Special Edition | 106038 | [106038-4-elements-ii-special-edition.json](./106038-4-elements-ii-special-edition.json) |
 | 4 En Raya | 249251 | [249251-4-en-raya.json](./249251-4-en-raya.json) |
 | 4 for the Money Demo | 93687 | [93687-4-for-the-money-demo.json](./93687-4-for-the-money-demo.json) |
-| 4 Fun in 1 | 418896 | [418896-4-fun-in-1.json](./418896-4-fun-in-1.json) |
 | 4 Game in One | 268570 | [268570-4-game-in-one.json](./268570-4-game-in-one.json) |
 | 4 Games in 1 Cartridge | 281290 | [281290-4-games-in-1-cartridge.json](./281290-4-games-in-1-cartridge.json) |
 | 4 Games on One Game Pak | 78800 | [78800-4-games-on-one-game-pak.json](./78800-4-games-on-one-game-pak.json) |
@@ -3841,7 +3837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8-Bit RPG Creator: Cuddly Creatures | 288683 | [288683-8-bit-rpg-creator-cuddly-creatures.json](./288683-8-bit-rpg-creator-cuddly-creatures.json) |
 | 8-Bit RPG Creator: Zombies Attack! | 288682 | [288682-8-bit-rpg-creator-zombies-attack.json](./288682-8-bit-rpg-creator-zombies-attack.json) |
 | 8-Bit RTS Series: Complete Collection | 296560 | [296560-8-bit-rts-series-complete-collection.json](./296560-8-bit-rts-series-complete-collection.json) |
-| 8-Bit Selection: Arcade Replay | 419675 | [419675-8-bit-selection-arcade-replay.json](./419675-8-bit-selection-arcade-replay.json) |
 | 8-Bit Slasher 4-in-1 Horror Demakes | 237312 | [237312-8-bit-slasher-4-in-1-horror-demakes.json](./237312-8-bit-slasher-4-in-1-horror-demakes.json) |
 | 8-Bit Slasher 4-in-1 Horror Demakes | 255083 | [255083-8-bit-slasher-4-in-1-horror-demakes.json](./255083-8-bit-slasher-4-in-1-horror-demakes.json) |
 | 8-Bit Waterslide | 101105 | [101105-8-bit-waterslide.json](./101105-8-bit-waterslide.json) |
@@ -3863,7 +3858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 80 Days & Overboard! | 212873 | [212873-80-days-and-overboard.json](./212873-80-days-and-overboard.json) |
 | 80.08 | 54444 | [54444-80-08.json](./54444-80-08.json) |
 | 80's BASIC Games | 313458 | [313458-80s-basic-games.json](./313458-80s-basic-games.json) |
-| 80's Disco Brawl | 419355 | [419355-80s-disco-brawl.json](./419355-80s-disco-brawl.json) |
 | 80's Mania Pinball | 231321 | [231321-80s-mania-pinball.json](./231321-80s-mania-pinball.json) |
 | 80's Night | 172346 | [172346-80s-night.json](./172346-80s-night.json) |
 | 80's Overdrive | 58717 | [58717-80s-overdrive.json](./58717-80s-overdrive.json) |
