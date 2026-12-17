@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T06:45:57.139Z",
-  "total_soundtracks": 4139,
+  "generated_at": "2026-12-17T07:15:54.641Z",
+  "total_soundtracks": 4140,
   "games": [
     {
       "igdb_id": 292844,
@@ -16778,6 +16778,20 @@
           "album_name": "Follow The Meaning (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eZJjGjjTiM01ZPdgOvSn8",
           "apple_music_url": "https://music.apple.com/us/album/follow-the-meaning-original-game-soundtrack/1783452264",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 419541,
+      "game_name": "Foole's World",
+      "game_url": "https://ostdb.net/games/fooles-world",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273efb1633cc8900ffc74bd7db1",
+      "albums": [
+        {
+          "album_name": "Foole's World (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1stLPX6hhAqmEEgieIhTzi",
+          "apple_music_url": "https://music.apple.com/us/album/fooles-world-original-game-soundtrack/6814571111",
           "album_link_url": ""
         }
       ]
