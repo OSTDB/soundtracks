@@ -7,7 +7,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game | IGDB ID | File |
 |---|---|---|
 | Y | 308136 | [308136-y.json](./308136-y.json) |
-| Y O U | 421161 | [421161-y-o-u.json](./421161-y-o-u.json) |
 | Y School Heroes: Bustlin' School Life | 144735 | [144735-y-school-heroes-bustlin-school-life.json](./144735-y-school-heroes-bustlin-school-life.json) |
 | Y-Tiles | 58248 | [58248-y-tiles.json](./58248-y-tiles.json) |
 | Y: The Game | 171098 | [171098-y-the-game.json](./171098-y-the-game.json) |
@@ -17,7 +16,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Y.E.T.I | 148646 | [148646-y-e-t-i.json](./148646-y-e-t-i.json) |
 | Y.M.C.A. | 333632 | [333632-y-m-c-a.json](./333632-y-m-c-a.json) |
 | Y'Ryando | 309723 | [309723-yryando.json](./309723-yryando.json) |
-| Y2K Coin Pusher | 421677 | [421677-y2k-coin-pusher.json](./421677-y2k-coin-pusher.json) |
 | Y2K Directive | 278245 | [278245-y2k-directive.json](./278245-y2k-directive.json) |
 | Y2K II: Benevolent Psychosis | 348292 | [348292-y2k-ii-benevolent-psychosis.json](./348292-y2k-ii-benevolent-psychosis.json) |
 | Y2K: The Game | 84208 | [84208-y2k-the-game.json](./84208-y2k-the-game.json) |
@@ -671,7 +669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yetisports: World Tour | 279227 | [279227-yetisports-world-tour.json](./279227-yetisports-world-tour.json) |
 | Yewdow | 289586 | [289586-yewdow.json](./289586-yewdow.json) |
 | Yèxuě Bīngjiāo | 87944 | [87944-yexue-bingjiao.json](./87944-yexue-bingjiao.json) |
-| Yeyo571: Adivina el número | 421071 | [421071-yeyo571-adivina-el-numero.json](./421071-yeyo571-adivina-el-numero.json) |
 | Yez: The Dark Amulet | 295499 | [295499-yez-the-dark-amulet.json](./295499-yez-the-dark-amulet.json) |
 | Ygeia | 201477 | [201477-ygeia.json](./201477-ygeia.json) |
 | Yggdra Kingdom | 395590 | [395590-yggdra-kingdom.json](./395590-yggdra-kingdom.json) |
@@ -1400,7 +1397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Were Just Selling Lemonade | 349534 | [349534-you-were-just-selling-lemonade.json](./349534-you-were-just-selling-lemonade.json) |
 | You Were Made for Loneliness | 139387 | [139387-you-were-made-for-loneliness.json](./139387-you-were-made-for-loneliness.json) |
 | You Were There | 397106 | [397106-you-were-there.json](./397106-you-were-there.json) |
-| You Weren't Invited | 421021 | [421021-you-werent-invited.json](./421021-you-werent-invited.json) |
 | You Will Die | 66639 | [66639-you-will-die.json](./66639-you-will-die.json) |
 | You Will Die a Lot Buddy, Trust Me! | 197103 | [197103-you-will-die-a-lot-buddy-trust-me.json](./197103-you-will-die-a-lot-buddy-trust-me.json) |
 | You Will Die Here Tonight | 157359 | [157359-you-will-die-here-tonight.json](./157359-you-will-die-here-tonight.json) |
@@ -1585,7 +1581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Cute Wife | 401265 | [401265-your-cute-wife.json](./401265-your-cute-wife.json) |
 | Your Dead Majesty | 149021 | [149021-your-dead-majesty.json](./149021-your-dead-majesty.json) |
 | Your Dead Weight | 433474 | [433474-your-dead-weight.json](./433474-your-dead-weight.json) |
-| Your Debt Is Paid | 422098 | [422098-your-debt-is-paid.json](./422098-your-debt-is-paid.json) |
 | Your Diary | 77683 | [77683-your-diary.json](./77683-your-diary.json) |
 | Your Digital Cookbook | 365738 | [365738-your-digital-cookbook.json](./365738-your-digital-cookbook.json) |
 | Your Doodles Are Bugged! | 50875 | [50875-your-doodles-are-bugged.json](./50875-your-doodles-are-bugged.json) |
@@ -1692,7 +1687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Waifu Juice | 216478 | [216478-your-waifu-juice.json](./216478-your-waifu-juice.json) |
 | Your Way | 171820 | [171820-your-way.json](./171820-your-way.json) |
 | Your Way Out | 395998 | [395998-your-way-out.json](./395998-your-way-out.json) |
-| Your Way Out | 421865 | [421865-your-way-out.json](./421865-your-way-out.json) |
 | Your Weight | 373123 | [373123-your-weight.json](./373123-your-weight.json) |
 | Your wife | 166731 | [166731-your-wife.json](./166731-your-wife.json) |
 | Your Wife Oh | 337757 | [337757-your-wife-oh.json](./337757-your-wife-oh.json) |
@@ -2223,14 +2217,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumeiro Cast | 57271 | [57271-yumeiro-cast.json](./57271-yumeiro-cast.json) |
 | Yumeiro Cast: Take a Curtain Call | 315365 | [315365-yumeiro-cast-take-a-curtain-call.json](./315365-yumeiro-cast-take-a-curtain-call.json) |
 | Yumeiro Patisserie: My Sweets Cooking | 394778 | [394778-yumeiro-patisserie-my-sweets-cooking.json](./394778-yumeiro-patisserie-my-sweets-cooking.json) |
-| Yumemi Hakusho: Second Dream | 421683 | [421683-yumemi-hakusho-second-dream.json](./421683-yumemi-hakusho-second-dream.json) |
 | Yumemi Melancholy | 222994 | [222994-yumemi-melancholy.json](./222994-yumemi-melancholy.json) |
 | Yumemidori Nostalgia | 147272 | [147272-yumemidori-nostalgia.json](./147272-yumemidori-nostalgia.json) |
 | Yumemiru Kairou | 395293 | [395293-yumemiru-kairou.json](./395293-yumemiru-kairou.json) |
 | Yumemiru Pyon-pyon Land | 206442 | [206442-yumemiru-pyon-pyon-land.json](./206442-yumemiru-pyon-pyon-land.json) |
 | Yumemiru Sepia | 383609 | [383609-yumemiru-sepia.json](./383609-yumemiru-sepia.json) |
-| Yumemishi | 421694 | [421694-yumemishi.json](./421694-yumemishi.json) |
-| Yumemishi: First Press Limited Edition | 421699 | [421699-yumemishi-first-press-limited-edition.json](./421699-yumemishi-first-press-limited-edition.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
 | Yumemori | 238561 | [238561-yumemori.json](./238561-yumemori.json) |
 | YumeNoka | 405978 | [405978-yumenoka.json](./405978-yumenoka.json) |
