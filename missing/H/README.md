@@ -7293,7 +7293,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hex Plat | 243555 | [243555-hex-plat.json](./243555-hex-plat.json) |
 | Hex Plus | 100061 | [100061-hex-plus.json](./100061-hex-plus.json) |
 | Hex Pool | 40172 | [40172-hex-pool.json](./40172-hex-pool.json) |
-| Hex Pop | 418482 | [418482-hex-pop.json](./418482-hex-pop.json) |
 | Hex Racer | 259061 | [259061-hex-racer.json](./259061-hex-racer.json) |
 | Hex Rally Racers | 201251 | [201251-hex-rally-racers.json](./201251-hex-rally-racers.json) |
 | Hex Shop | 398260 | [398260-hex-shop.json](./398260-hex-shop.json) |
