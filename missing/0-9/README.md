@@ -181,7 +181,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | @Field | 8615 | [8615-field.json](./8615-field.json) |
 | @Simple V Series Vol. 2: The Tousou Highway Full Boost - Nagoya-Tokyo Gekisou 4-Jikan | 143832 | [143832-simple-v-series-vol-2-the-tousou-highway-full-boost-nagoya-tokyo-gekisou-4-jikan.json](./143832-simple-v-series-vol-2-the-tousou-highway-full-boost-nagoya-tokyo-gekisou-4-jikan.json) |
 | @Simple V Series Vol.1 - The Docodemo Gal Mahjong | 141475 | [141475-simple-v-series-vol-1-the-docodemo-gal-mahjong.json](./141475-simple-v-series-vol-1-the-docodemo-gal-mahjong.json) |
-| *** | 419797 | [419797-.json](./419797-.json) |
 | *Hello, Planet. | 142744 | [142744-hello-planet.json](./142744-hello-planet.json) |
 | *N Sync: Get to the Show | 94742 | [94742-n-sync-get-to-the-show.json](./94742-n-sync-get-to-the-show.json) |
 | // Down to Earth // | 135081 | [135081-down-to-earth.json](./135081-down-to-earth.json) |
@@ -722,7 +721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Hidden Mushrooms | 150421 | [150421-100-hidden-mushrooms.json](./150421-100-hidden-mushrooms.json) |
 | 100 Hidden Pandas: Village | 343124 | [343124-100-hidden-pandas-village.json](./343124-100-hidden-pandas-village.json) |
 | 100 Hidden Rams | 163750 | [163750-100-hidden-rams.json](./163750-100-hidden-rams.json) |
-| 100 Hidden Relics | 420038 | [420038-100-hidden-relics.json](./420038-100-hidden-relics.json) |
 | 100 Hidden Snails | 166939 | [166939-100-hidden-snails.json](./166939-100-hidden-snails.json) |
 | 100 Hidden Snails 2 | 150825 | [150825-100-hidden-snails-2.json](./150825-100-hidden-snails-2.json) |
 | 100 Hidden Turtles | 203632 | [203632-100-hidden-turtles.json](./203632-100-hidden-turtles.json) |
@@ -1092,7 +1090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Vancouver | 386749 | [386749-101-cats-in-vancouver.json](./386749-101-cats-in-vancouver.json) |
 | 101 Cats in Venice | 350322 | [350322-101-cats-in-venice.json](./350322-101-cats-in-venice.json) |
 | 101 Cats in Vienna | 337611 | [337611-101-cats-in-vienna.json](./337611-101-cats-in-vienna.json) |
-| 101 Cats: Melbourne | 420765 | [420765-101-cats-melbourne.json](./420765-101-cats-melbourne.json) |
 | 101 Cute Dogs: Find & Paint | 316961 | [316961-101-cute-dogs-find-and-paint.json](./316961-101-cute-dogs-find-and-paint.json) |
 | 101 Cute Playland Dogs: Find & Paint | 320328 | [320328-101-cute-playland-dogs-find-and-paint.json](./320328-101-cute-playland-dogs-find-and-paint.json) |
 | 101 Dalmatians | 200492 | [200492-101-dalmatians.json](./200492-101-dalmatians.json) |
@@ -1118,7 +1115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in Milan | 407182 | [407182-101-dogs-hidden-in-milan.json](./407182-101-dogs-hidden-in-milan.json) |
 | 101 Dogs Hidden in New Delhi | 407531 | [407531-101-dogs-hidden-in-new-delhi.json](./407531-101-dogs-hidden-in-new-delhi.json) |
 | 101 Dogs Hidden in New York | 407536 | [407536-101-dogs-hidden-in-new-york.json](./407536-101-dogs-hidden-in-new-york.json) |
-| 101 Dogs Hidden in Orlando | 420883 | [420883-101-dogs-hidden-in-orlando.json](./420883-101-dogs-hidden-in-orlando.json) |
 | 101 Dogs Hidden in Rome | 408801 | [408801-101-dogs-hidden-in-rome.json](./408801-101-dogs-hidden-in-rome.json) |
 | 101 Dogs Hidden in Shanghai | 374136 | [374136-101-dogs-hidden-in-shanghai.json](./374136-101-dogs-hidden-in-shanghai.json) |
 | 101 Dogs Hidden in Shenzhen | 434236 | [434236-101-dogs-hidden-in-shenzhen.json](./434236-101-dogs-hidden-in-shenzhen.json) |
@@ -1462,7 +1458,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 16 Brands Taiwan Mahjong 2 | 371335 | [371335-16-brands-taiwan-mahjong-2.json](./371335-16-brands-taiwan-mahjong-2.json) |
 | 16 Brands Taiwan Mahjong 3 | 371343 | [371343-16-brands-taiwan-mahjong-3.json](./371343-16-brands-taiwan-mahjong-3.json) |
 | 16 Cyber-personalities: Survivors | 348850 | [348850-16-cyber-personalities-survivors.json](./348850-16-cyber-personalities-survivors.json) |
-| 16 Faces: School HP! | 420698 | [420698-16-faces-school-hp.json](./420698-16-faces-school-hp.json) |
 | 16 Greens | 181704 | [181704-16-greens.json](./181704-16-greens.json) |
 | 16 Personalities Simulator | 397789 | [397789-16-personalities-simulator.json](./397789-16-personalities-simulator.json) |
 | 16 Planes:Return | 112980 | [112980-16-planes-return.json](./112980-16-planes-return.json) |
@@ -2535,7 +2530,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 300 Miles to Her: Every Hitcher Lies | 415338 | [415338-300-miles-to-her-every-hitcher-lies.json](./415338-300-miles-to-her-every-hitcher-lies.json) |
 | 300 Miles to Pigsland | 286646 | [286646-300-miles-to-pigsland.json](./286646-300-miles-to-pigsland.json) |
 | 300 Minutes of /vr/ | 274121 | [274121-300-minutes-of-vr.json](./274121-300-minutes-of-vr.json) |
-| 300 Seconds Before Darkness | 420333 | [420333-300-seconds-before-darkness.json](./420333-300-seconds-before-darkness.json) |
 | 300 Spartans | 351773 | [351773-300-spartans.json](./351773-300-spartans.json) |
 | 300: March to Glory | 23086 | [23086-300-march-to-glory.json](./23086-300-march-to-glory.json) |
 | 300: Seize Your Glory | 118756 | [118756-300-seize-your-glory.json](./118756-300-seize-your-glory.json) |
@@ -3045,7 +3039,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3xtinction: Deluxe Edition | 331244 | [331244-3xtinction-deluxe-edition.json](./331244-3xtinction-deluxe-edition.json) |
 | 3xtinction: Premium Pack 2 | 377377 | [377377-3xtinction-premium-pack-2.json](./377377-3xtinction-premium-pack-2.json) |
 | 3Xtreme | 45106 | [45106-3xtreme.json](./45106-3xtreme.json) |
-| 4 Action Hits Collection | 420699 | [420699-4-action-hits-collection.json](./420699-4-action-hits-collection.json) |
 | 4 Alice : Lorange Journey | 76508 | [76508-4-alice-lorange-journey.json](./76508-4-alice-lorange-journey.json) |
 | 4 Alice Magical Autistic Girls | 181043 | [181043-4-alice-magical-autistic-girls.json](./181043-4-alice-magical-autistic-girls.json) |
 | 4 Cats | 233167 | [233167-4-cats.json](./233167-4-cats.json) |
@@ -3994,7 +3987,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9 Innings: Pro Baseball 2016 | 303972 | [303972-9-innings-pro-baseball-2016.json](./303972-9-innings-pro-baseball-2016.json) |
 | 9 Innings: Pro Baseball Classic | 303962 | [303962-9-innings-pro-baseball-classic.json](./303962-9-innings-pro-baseball-classic.json) |
 | 9 Kings | 288741 | [288741-9-kings.json](./288741-9-kings.json) |
-| 9 Layers of Hell | 419745 | [419745-9-layers-of-hell.json](./419745-9-layers-of-hell.json) |
 | 9 Lives | 11879 | [11879-9-lives.json](./11879-9-lives.json) |
 | 9 Lives | 251003 | [251003-9-lives.json](./251003-9-lives.json) |
 | 9 Lives | 350171 | [350171-9-lives.json](./350171-9-lives.json) |
@@ -4171,7 +4163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ​Dechika: Island of Love and Bonds | 374119 | [374119-dechika-island-of-love-and-bonds.json](./374119-dechika-island-of-love-and-bonds.json) |
 | Đồng CỎ Lau: The Reed Field | 366138 | [366138-ong-co-lau-the-reed-field.json](./366138-ong-co-lau-the-reed-field.json) |
 | Éalú | 342964 | [342964-ealu.json](./342964-ealu.json) |
-| Écho: Institut Vauclair | 420531 | [420531-echo-institut-vauclair.json](./420531-echo-institut-vauclair.json) |
 | Éclipse The Cat | 265896 | [265896-eclipse-the-cat.json](./265896-eclipse-the-cat.json) |
 | Édgimon | 287729 | [287729-edgimon.json](./287729-edgimon.json) |
 | Élan | 203825 | [203825-elan.json](./203825-elan.json) |
