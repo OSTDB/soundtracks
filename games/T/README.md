@@ -4,6 +4,7 @@
 
 | Cover | Game | Albums |
 |---|---|---|
+| <img src="https://i.scdn.co/image/ab67616d0000b2730061e99fe2dd70d14e09d068" width="60" /> | [TDS v0.1.3](https://ostdb.net/games/tds-v0-1-3) | **TDS v0.1.3 (Official Game Soundtrack)** · [Spotify](https://open.spotify.com/album/6HGXs23fGrfF8Oy2HK438W) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/f4/44/fef44435-99ec-8b72-25b8-d6817546b1ac/198595859636.jpg/600x600bb.jpg" width="60" /> | [Tactical Breach Wizards](https://ostdb.net/games/tactical-breach-wizards) | **Tactical Breach Wizards (Original Game Soundtrack)** · [Apple Music](https://music.apple.com/us/album/tactical-breach-wizards-original-game-soundtrack/1769289561?uo=4) · [Album](https://album.link/i/1769289561) |
 | <img src="https://i.scdn.co/image/ab67616d0000b273bf4ebf2a9452a133d1d1dc9e" width="60" /> | [Tactics V: "Obsidian Brigade"](https://ostdb.net/games/tactics-v-obsidian-brigade) | **Tactics V: Obsidian Brigade (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/44jw9upPEf7XLKaTUmOZiO) · [Apple Music](https://music.apple.com/us/album/tactics-v-obsidian-brigade-original-game-soundtrack/1474693562) |
 | <img src="https://i.scdn.co/image/ab67616d0000b27377a81ef61f5a8d413f2c0c93" width="60" /> | [Tadpole Treble](https://ostdb.net/games/tadpole-treble) | **Tadpole Treble (Official Game Soundtrack)** · [Spotify](https://open.spotify.com/album/0PFDLSFnLyzAxQyEYzeaxe) · [Apple Music](https://music.apple.com/us/album/tadpole-treble-official-game-soundtrack/1030589940) |
