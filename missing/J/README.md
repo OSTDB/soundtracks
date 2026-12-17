@@ -509,7 +509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jalecolle Famicom Ver. Rod Land | 411740 | [411740-jalecolle-famicom-ver-rod-land.json](./411740-jalecolle-famicom-ver-rod-land.json) |
 | Jalecolle Famicom Ver. Saiyuuki World | 328518 | [328518-jalecolle-famicom-ver-saiyuuki-world.json](./328518-jalecolle-famicom-ver-saiyuuki-world.json) |
 | Jalecolle Famicom Ver. Saiyuuki World II: The Demon God of Heaven - & Whomp'em | 358627 | [358627-jalecolle-famicom-ver-saiyuuki-world-ii-the-demon-god-of-heaven-and-whompem.json](./358627-jalecolle-famicom-ver-saiyuuki-world-ii-the-demon-god-of-heaven-and-whompem.json) |
-| Jalecolle Famicom Ver. Shatterhand | 420688 | [420688-jalecolle-famicom-ver-shatterhand.json](./420688-jalecolle-famicom-ver-shatterhand.json) |
 | Jalecolle Famicom Ver. The Last Ninja | 347320 | [347320-jalecolle-famicom-ver-the-last-ninja.json](./347320-jalecolle-famicom-ver-the-last-ninja.json) |
 | Jalecolle Famicom Ver. Yokai Club | 312088 | [312088-jalecolle-famicom-ver-yokai-club.json](./312088-jalecolle-famicom-ver-yokai-club.json) |
 | Jalopy: Limited Edition | 96023 | [96023-jalopy-limited-edition.json](./96023-jalopy-limited-edition.json) |
@@ -602,7 +601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | James Pond 2: Codename: RoboCod | 368914 | [368914-james-pond-2-codename-robocod.json](./368914-james-pond-2-codename-robocod.json) |
 | James Pond 3: Operation Starfish | 368902 | [368902-james-pond-3-operation-starfish.json](./368902-james-pond-3-operation-starfish.json) |
 | James Pond 3: Operation Starfish | 5926 | [5926-james-pond-3-operation-starfish.json](./5926-james-pond-3-operation-starfish.json) |
-| James Pond Collection | 420418 | [420418-james-pond-collection.json](./420418-james-pond-collection.json) |
 | James Pond in the Deathly Shallows | 65874 | [65874-james-pond-in-the-deathly-shallows.json](./65874-james-pond-in-the-deathly-shallows.json) |
 | James Pond: Codename - Robocod | 368920 | [368920-james-pond-codename-robocod.json](./368920-james-pond-codename-robocod.json) |
 | James Pond: Codename Robocod | 197941 | [197941-james-pond-codename-robocod.json](./197941-james-pond-codename-robocod.json) |
@@ -1158,7 +1156,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jelly Shot | 285657 | [285657-jelly-shot.json](./285657-jelly-shot.json) |
 | Jelly slice! | 200864 | [200864-jelly-slice.json](./200864-jelly-slice.json) |
 | Jelly Solitaire | 89790 | [89790-jelly-solitaire.json](./89790-jelly-solitaire.json) |
-| Jelly Sprint | 420164 | [420164-jelly-sprint.json](./420164-jelly-sprint.json) |
 | Jelly Tots | 28270 | [28270-jelly-tots.json](./28270-jelly-tots.json) |
 | Jelly Troops | 324864 | [324864-jelly-troops.json](./324864-jelly-troops.json) |
 | Jelly Truck | 322049 | [322049-jelly-truck.json](./322049-jelly-truck.json) |
@@ -1725,7 +1722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewelpet: Magical Dance in Style Deco! | 6831 | [6831-jewelpet-magical-dance-in-style-deco.json](./6831-jewelpet-magical-dance-in-style-deco.json) |
 | Jewelpet: Mahou no DS Kirapikarin | 67227 | [67227-jewelpet-mahou-no-ds-kirapikarin.json](./67227-jewelpet-mahou-no-ds-kirapikarin.json) |
 | Jewelpet: Mahou no Oheya de Issho ni Asobou! | 269788 | [269788-jewelpet-mahou-no-oheya-de-issho-ni-asobou.json](./269788-jewelpet-mahou-no-oheya-de-issho-ni-asobou.json) |
-| Jewelrift | 419879 | [419879-jewelrift.json](./419879-jewelrift.json) |
 | Jewelry Hearts Academia: We Will Wing Wonder World | 210504 | [210504-jewelry-hearts-academia-we-will-wing-wonder-world.json](./210504-jewelry-hearts-academia-we-will-wing-wonder-world.json) |
 | Jewelry Master Twinkle | 270347 | [270347-jewelry-master-twinkle.json](./270347-jewelry-master-twinkle.json) |
 | Jewelry Master Twinkle Light | 435768 | [435768-jewelry-master-twinkle-light.json](./435768-jewelry-master-twinkle-light.json) |
@@ -2172,7 +2168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw-Land | 264174 | [264174-jigsaw-land.json](./264174-jigsaw-land.json) |
 | Jigsaw's Test | 393090 | [393090-jigsaws-test.json](./393090-jigsaws-test.json) |
 | JigsawMania | 75710 | [75710-jigsawmania.json](./75710-jigsawmania.json) |
-| JigsawPix | 420258 | [420258-jigsawpix.json](./420258-jigsawpix.json) |
 | JigsawPuzzles.io | 139546 | [139546-jigsawpuzzles-io.json](./139546-jigsawpuzzles-io.json) |
 | Jigsaws Galore | 86684 | [86684-jigsaws-galore.json](./86684-jigsaws-galore.json) |
 | Jigsawship | 255760 | [255760-jigsawship.json](./255760-jigsawship.json) |
@@ -2987,7 +2982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jonny Quest in Doctor Zim's Underworld | 67275 | [67275-jonny-quest-in-doctor-zims-underworld.json](./67275-jonny-quest-in-doctor-zims-underworld.json) |
 | Jonny Quest: Curse of the Mayan Warriors | 73546 | [73546-jonny-quest-curse-of-the-mayan-warriors.json](./73546-jonny-quest-curse-of-the-mayan-warriors.json) |
 | Jonny RPG | 79682 | [79682-jonny-rpg.json](./79682-jonny-rpg.json) |
-| Jono | 419820 | [419820-jono.json](./419820-jono.json) |
 | Jönssonligan: Går på djupet | 320950 | [320950-jonssonligan-gar-pa-djupet.json](./320950-jonssonligan-gar-pa-djupet.json) |
 | Jönssonligan: Jakten på Mjölner | 320949 | [320949-jonssonligan-jakten-pa-mjolner.json](./320949-jonssonligan-jakten-pa-mjolner.json) |
 | JonTron: Bird vs. Camel | 12201 | [12201-jontron-bird-vs-camel.json](./12201-jontron-bird-vs-camel.json) |
@@ -3040,7 +3034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Josou Gal Bitch Gakuen | 59047 | [59047-josou-gal-bitch-gakuen.json](./59047-josou-gal-bitch-gakuen.json) |
 | Josou Gal Bitch Gakuen: Half Musume Judy no Yuuwaku | 59049 | [59049-josou-gal-bitch-gakuen-half-musume-judy-no-yuuwaku.json](./59049-josou-gal-bitch-gakuen-half-musume-judy-no-yuuwaku.json) |
 | Josou Shite Onnayu ni Sennyuu Shiyou to Shitara, Machigaete Haitta Otokoyu ga Hattenba Datta Ken | 57877 | [57877-josou-shite-onnayu-ni-sennyuu-shiyou-to-shitara-machigaete-haitta-otokoyu-ga-hattenba-datta-ken.json](./57877-josou-shite-onnayu-ni-sennyuu-shiyou-to-shitara-machigaete-haitta-otokoyu-ga-hattenba-datta-ken.json) |
-| JosPlays: Gemhaven | 420867 | [420867-josplays-gemhaven.json](./420867-josplays-gemhaven.json) |
 | JosPlays' Escape: GameJam April 2024 | 303597 | [303597-josplays-escape-gamejam-april-2024.json](./303597-josplays-escape-gamejam-april-2024.json) |
 | Jostle Bastard | 395616 | [395616-jostle-bastard.json](./395616-jostle-bastard.json) |
 | Joth Fading | 372726 | [372726-joth-fading.json](./372726-joth-fading.json) |
@@ -3113,7 +3106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey On | 154023 | [154023-journey-on.json](./154023-journey-on.json) |
 | Journey Record | 202295 | [202295-journey-record.json](./202295-journey-record.json) |
 | Journey Record | 265961 | [265961-journey-record.json](./265961-journey-record.json) |
-| Journey TD | 420791 | [420791-journey-td.json](./420791-journey-td.json) |
 | Journey Through Memories | 110666 | [110666-journey-through-memories.json](./110666-journey-through-memories.json) |
 | Journey Through the Nightmare Realm II | 347683 | [347683-journey-through-the-nightmare-realm-ii.json](./347683-journey-through-the-nightmare-realm-ii.json) |
 | Journey Through the Undead | 348198 | [348198-journey-through-the-undead.json](./348198-journey-through-the-undead.json) |
@@ -4149,7 +4141,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junk | 122251 | [122251-junk.json](./122251-junk.json) |
 | Junk | 301731 | [301731-junk.json](./301731-junk.json) |
 | Junk Architect | 149189 | [149189-junk-architect.json](./149189-junk-architect.json) |
-| Junk Ark | 420328 | [420328-junk-ark.json](./420328-junk-ark.json) |
 | Junk Connect | 435102 | [435102-junk-connect.json](./435102-junk-connect.json) |
 | Junk Force | 408455 | [408455-junk-force.json](./408455-junk-force.json) |
 | Junk Jack | 26307 | [26307-junk-jack.json](./26307-junk-jack.json) |
