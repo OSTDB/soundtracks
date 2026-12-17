@@ -11091,6 +11091,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hooked! Real Motion Fishing | 4914 | [4914-hooked-real-motion-fishing.json](./4914-hooked-real-motion-fishing.json) |
 | Hookeye | 417465 | [417465-hookeye.json](./417465-hookeye.json) |
 | Hooking Season | 211192 | [211192-hooking-season.json](./211192-hooking-season.json) |
+| Hooking the Leviathan | 435202 | [435202-hooking-the-leviathan.json](./435202-hooking-the-leviathan.json) |
 | Hooklings | 122590 | [122590-hooklings.json](./122590-hooklings.json) |
 | Hooks & Shotguns | 125704 | [125704-hooks-and-shotguns.json](./125704-hooks-and-shotguns.json) |
 | Hookscrap | 247357 | [247357-hookscrap.json](./247357-hookscrap.json) |
