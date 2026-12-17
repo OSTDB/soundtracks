@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T14:16:01.534Z",
-  "total_soundtracks": 4146,
+  "generated_at": "2026-12-17T14:45:55.364Z",
+  "total_soundtracks": 4147,
   "games": [
     {
       "igdb_id": 292844,
@@ -20972,6 +20972,20 @@
           "album_name": "HEROish (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5scybpWrv0B2ASkoVo4Mlk",
           "apple_music_url": "https://music.apple.com/us/album/heroish-original-video-game-soundtrack/1638425079",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 418482,
+      "game_name": "Hex Pop",
+      "game_url": "https://ostdb.net/games/hex-pop",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732d340e4364ad069bba0d925b",
+      "albums": [
+        {
+          "album_name": "HEX POP (Sage 2026 Demo Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5UF53luPfrAp3uaRMPvMQa",
+          "apple_music_url": "https://music.apple.com/us/album/hex-pop-sage-2026-demo-original-soundtrack/6810713118",
           "album_link_url": ""
         }
       ]
