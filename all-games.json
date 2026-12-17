@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T03:35:54.711Z",
-  "total_soundtracks": 4134,
+  "generated_at": "2026-12-17T04:05:53.846Z",
+  "total_soundtracks": 4135,
   "games": [
     {
       "igdb_id": 292844,
@@ -10852,6 +10852,20 @@
           "album_name": "Dead Space (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6OjVMP3BmeADJjVAQ3Ng0y",
           "apple_music_url": "https://music.apple.com/us/album/dead-space-original-soundtrack/1664963391",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 420186,
+      "game_name": "Dead Space",
+      "game_url": "https://ostdb.net/games/dead-space",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730ac9aa7c74d7c95934486c8c",
+      "albums": [
+        {
+          "album_name": "Dead Space (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6hiqqJJ6Fo7hGU54CvM9MM",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -30397,7 +30411,7 @@
         {
           "album_name": "Nightmare Neighborhood (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0xyqvrQFBrkyDdkQTkOlgi",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/nightmare-neighborhood-original-videogame-soundtrack/6816795920",
           "album_link_url": ""
         }
       ]
