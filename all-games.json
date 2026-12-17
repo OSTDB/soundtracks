@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T17:16:04.738Z",
-  "total_soundtracks": 4151,
+  "generated_at": "2026-12-17T17:45:57.821Z",
+  "total_soundtracks": 4152,
   "games": [
     {
       "igdb_id": 292844,
@@ -49014,6 +49014,20 @@
           "album_name": "Torn (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1m176O4fqH1HxCmigbM1Wp",
           "apple_music_url": "https://music.apple.com/us/album/torn-original-video-game-soundtrack/1429309710",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 417861,
+      "game_name": "Toro 2",
+      "game_url": "https://ostdb.net/games/toro-2",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27341c5e5f8089515745257c495",
+      "albums": [
+        {
+          "album_name": "TORO 2 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7DgMIhaDJ2zX7uSjyRypCT",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
