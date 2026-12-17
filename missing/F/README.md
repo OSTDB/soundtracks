@@ -9644,7 +9644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fluxis | 358558 | [358558-fluxis.json](./358558-fluxis.json) |
 | Fluxly | 106484 | [106484-fluxly.json](./106484-fluxly.json) |
 | Fluxteria | 135587 | [135587-fluxteria.json](./135587-fluxteria.json) |
-| FluxWerks | 419047 | [419047-fluxwerks.json](./419047-fluxwerks.json) |
 | Fluxx | 22185 | [22185-fluxx.json](./22185-fluxx.json) |
 | FLW Professional Bass Tournament 2000 | 74028 | [74028-flw-professional-bass-tournament-2000.json](./74028-flw-professional-bass-tournament-2000.json) |
 | Fly | 328125 | [328125-fly.json](./328125-fly.json) |
