@@ -3783,7 +3783,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Welcome to the World of ZJ the Ball | 215121 | [215121-welcome-to-the-world-of-zj-the-ball.json](./215121-welcome-to-the-world-of-zj-the-ball.json) |
 | Welcome to the Yokai Inn | 298924 | [298924-welcome-to-the-yokai-inn.json](./298924-welcome-to-the-yokai-inn.json) |
 | Welcome to Ukraine | 287829 | [287829-welcome-to-ukraine.json](./287829-welcome-to-ukraine.json) |
-| Welcome to Victorville | 419641 | [419641-welcome-to-victorville.json](./419641-welcome-to-victorville.json) |
 | Welcome to West Feedback | 60764 | [60764-welcome-to-west-feedback.json](./60764-welcome-to-west-feedback.json) |
 | Welcome to Your Immune System | 189992 | [189992-welcome-to-your-immune-system.json](./189992-welcome-to-your-immune-system.json) |
 | Welcome to your Life | 403672 | [403672-welcome-to-your-life.json](./403672-welcome-to-your-life.json) |
