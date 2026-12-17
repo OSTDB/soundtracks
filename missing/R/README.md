@@ -14569,7 +14569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RV Roadtrip Simulator | 403730 | [403730-rv-roadtrip-simulator.json](./403730-rv-roadtrip-simulator.json) |
 | RV Tags | 405672 | [405672-rv-tags.json](./405672-rv-tags.json) |
 | RV There Yet? Mt. Yurbuttsk | 381944 | [381944-rv-there-yet-mt-yurbuttsk.json](./381944-rv-there-yet-mt-yurbuttsk.json) |
-| RV There Yet? St. Búttin Bay | 417609 | [417609-rv-there-yet-st-buttin-bay.json](./417609-rv-there-yet-st-buttin-bay.json) |
 | RV-7 My Drone | 84909 | [84909-rv-7-my-drone.json](./84909-rv-7-my-drone.json) |
 | RVF Honda | 12927 | [12927-rvf-honda.json](./12927-rvf-honda.json) |
 | RWBY Deckbuilding Game | 115305 | [115305-rwby-deckbuilding-game.json](./115305-rwby-deckbuilding-game.json) |
