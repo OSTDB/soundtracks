@@ -57,7 +57,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Clash | 409603 | [409603-x-clash.json](./409603-x-clash.json) |
 | X-COM Alliance | 85869 | [85869-x-com-alliance.json](./85869-x-com-alliance.json) |
 | X-COM: Apocalypse | 26 | [26-x-com-apocalypse.json](./26-x-com-apocalypse.json) |
-| X-COM: Collector's Edition | 419231 | [419231-x-com-collectors-edition.json](./419231-x-com-collectors-edition.json) |
 | X-COM: em@il Games | 96507 | [96507-x-com-em-il-games.json](./96507-x-com-em-il-games.json) |
 | X-COM: Enforcer | 9322 | [9322-x-com-enforcer.json](./9322-x-com-enforcer.json) |
 | X-Com: From The Ashes | 278079 | [278079-x-com-from-the-ashes.json](./278079-x-com-from-the-ashes.json) |
@@ -656,9 +655,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles 2 and Xenoblade Chronicles 2 Expansion Pass Bundle | 254099 | [254099-xenoblade-chronicles-2-and-xenoblade-chronicles-2-expansion-pass-bundle.json](./254099-xenoblade-chronicles-2-and-xenoblade-chronicles-2-expansion-pass-bundle.json) |
 | Xenoblade Chronicles 2: Collector's Edition | 136021 | [136021-xenoblade-chronicles-2-collectors-edition.json](./136021-xenoblade-chronicles-2-collectors-edition.json) |
 | Xenoblade Chronicles 2: Expansion Pass | 245690 | [245690-xenoblade-chronicles-2-expansion-pass.json](./245690-xenoblade-chronicles-2-expansion-pass.json) |
-| Xenoblade Chronicles 2: New Challenge Mode Pack | 419419 | [419419-xenoblade-chronicles-2-new-challenge-mode-pack.json](./419419-xenoblade-chronicles-2-new-challenge-mode-pack.json) |
-| Xenoblade Chronicles 2: New Quests Pack | 419417 | [419417-xenoblade-chronicles-2-new-quests-pack.json](./419417-xenoblade-chronicles-2-new-quests-pack.json) |
-| Xenoblade Chronicles 2: New Rare Blade Pack | 419418 | [419418-xenoblade-chronicles-2-new-rare-blade-pack.json](./419418-xenoblade-chronicles-2-new-rare-blade-pack.json) |
 | Xenoblade Chronicles 2: Nintendo Switch 2 Edition | 405447 | [405447-xenoblade-chronicles-2-nintendo-switch-2-edition.json](./405447-xenoblade-chronicles-2-nintendo-switch-2-edition.json) |
 | Xenoblade Chronicles 2: Special Edition | 27298 | [27298-xenoblade-chronicles-2-special-edition.json](./27298-xenoblade-chronicles-2-special-edition.json) |
 | Xenoblade Chronicles 2: Torna - The Golden Country | 103340 | [103340-xenoblade-chronicles-2-torna-the-golden-country.json](./103340-xenoblade-chronicles-2-torna-the-golden-country.json) |
