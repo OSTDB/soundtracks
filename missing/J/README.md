@@ -428,7 +428,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jailbird Nocturne | 364530 | [364530-jailbird-nocturne.json](./364530-jailbird-nocturne.json) |
 | Jailbirdman | 362356 | [362356-jailbirdman.json](./362356-jailbirdman.json) |
 | Jailbirds | 337052 | [337052-jailbirds.json](./337052-jailbirds.json) |
-| Jailbreak | 421060 | [421060-jailbreak.json](./421060-jailbreak.json) |
 | Jailbreak | 81986 | [81986-jailbreak.json](./81986-jailbreak.json) |
 | Jailbreak Assault | 328190 | [328190-jailbreak-assault.json](./328190-jailbreak-assault.json) |
 | Jailbreak Craft | 104166 | [104166-jailbreak-craft.json](./104166-jailbreak-craft.json) |
@@ -746,7 +745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Janko | 306365 | [306365-janko.json](./306365-janko.json) |
 | Janky Golf with Stream | 378012 | [378012-janky-golf-with-stream.json](./378012-janky-golf-with-stream.json) |
 | Janky Horse | 404089 | [404089-janky-horse.json](./404089-janky-horse.json) |
-| Janky Joe in Retro Hell | 421502 | [421502-janky-joe-in-retro-hell.json](./421502-janky-joe-in-retro-hell.json) |
 | Janky Tanks | 35877 | [35877-janky-tanks.json](./35877-janky-tanks.json) |
 | Jankyou | 77159 | [77159-jankyou.json](./77159-jankyou.json) |
 | Jankyuusei: Cosplay Paradise | 281589 | [281589-jankyuusei-cosplay-paradise.json](./281589-jankyuusei-cosplay-paradise.json) |
@@ -1126,7 +1124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jelly Brawl | 132591 | [132591-jelly-brawl.json](./132591-jelly-brawl.json) |
 | Jelly Brawl: Classic | 173191 | [173191-jelly-brawl-classic.json](./173191-jelly-brawl-classic.json) |
 | Jelly Bubble | 359055 | [359055-jelly-bubble.json](./359055-jelly-bubble.json) |
-| Jelly Collapse | 421799 | [421799-jelly-collapse.json](./421799-jelly-collapse.json) |
 | Jelly Cube Blast | 233908 | [233908-jelly-cube-blast.json](./233908-jelly-cube-blast.json) |
 | Jelly Dance | 96383 | [96383-jelly-dance.json](./96383-jelly-dance.json) |
 | Jelly Defense | 22206 | [22206-jelly-defense.json](./22206-jelly-defense.json) |
@@ -2368,7 +2365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jingai Makyou | 281228 | [281228-jingai-makyou.json](./281228-jingai-makyou.json) |
 | Jingai Makyou | 70612 | [70612-jingai-makyou.json](./70612-jingai-makyou.json) |
 | Jingi Storm: The Arcade | 77813 | [77813-jingi-storm-the-arcade.json](./77813-jingi-storm-the-arcade.json) |
-| Jingi Tensei | 421305 | [421305-jingi-tensei.json](./421305-jingi-tensei.json) |
 | Jìngjiè 2: Qiánkūn Yī Zhì | 373687 | [373687-jingjie-2-qiankun-yi-zhi.json](./373687-jingjie-2-qiankun-yi-zhi.json) |
 | Jingle | 81694 | [81694-jingle.json](./81694-jingle.json) |
 | Jingle Balls | 235393 | [235393-jingle-balls.json](./235393-jingle-balls.json) |
@@ -2553,7 +2549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JNKPlat Slots | 79171 | [79171-jnkplat-slots.json](./79171-jnkplat-slots.json) |
 | JNKPlat: Platdude's Xmas Adventure | 61947 | [61947-jnkplat-platdudes-xmas-adventure.json](./61947-jnkplat-platdudes-xmas-adventure.json) |
 | JNZ: Nightmare Girls | 340773 | [340773-jnz-nightmare-girls.json](./340773-jnz-nightmare-girls.json) |
-| Jo & Rubi: A Cozy Expedition | 421593 | [421593-jo-and-rubi-a-cozy-expedition.json](./421593-jo-and-rubi-a-cozy-expedition.json) |
 | Jo and Momo: Forest Rush | 101774 | [101774-jo-and-momo-forest-rush.json](./101774-jo-and-momo-forest-rush.json) |
 | Jo Guest in the Milk Round | 71099 | [71099-jo-guest-in-the-milk-round.json](./71099-jo-guest-in-the-milk-round.json) |
 | Jo Jo Wo | 239824 | [239824-jo-jo-wo.json](./239824-jo-jo-wo.json) |
@@ -2950,7 +2945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jolt Family Robot Racer | 85217 | [85217-jolt-family-robot-racer.json](./85217-jolt-family-robot-racer.json) |
 | Jolt: Neon Breaker | 406234 | [406234-jolt-neon-breaker.json](./406234-jolt-neon-breaker.json) |
 | Jolt: Super Robot Racer | 32450 | [32450-jolt-super-robot-racer.json](./32450-jolt-super-robot-racer.json) |
-| Joltstone | 421823 | [421823-joltstone.json](./421823-joltstone.json) |
 | Joltt: Battle Pillars | 351784 | [351784-joltt-battle-pillars.json](./351784-joltt-battle-pillars.json) |
 | Joltz | 99350 | [99350-joltz.json](./99350-joltz.json) |
 | Jomey | 287576 | [287576-jomey.json](./287576-jomey.json) |
@@ -3332,7 +3326,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juan Sin Miedo | 231155 | [231155-juan-sin-miedo.json](./231155-juan-sin-miedo.json) |
 | Juan v Juan | 105602 | [105602-juan-v-juan.json](./105602-juan-v-juan.json) |
 | Juanito Arcade Mayhem | 36629 | [36629-juanito-arcade-mayhem.json](./36629-juanito-arcade-mayhem.json) |
-| Jubaku | 422123 | [422123-jubaku.json](./422123-jubaku.json) |
 | Jubeat | 154841 | [154841-jubeat.json](./154841-jubeat.json) |
 | Jubeat | 79960 | [79960-jubeat.json](./79960-jubeat.json) |
 | Jubeat Ave. | 229537 | [229537-jubeat-ave.json](./229537-jubeat-ave.json) |
@@ -4606,7 +4599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Find It 4: Collector's Edition | 332495 | [332495-just-find-it-4-collectors-edition.json](./332495-just-find-it-4-collectors-edition.json) |
 | Just Find It: Collector's Edition | 286884 | [286884-just-find-it-collectors-edition.json](./286884-just-find-it-collectors-edition.json) |
 | Just Fishing | 68764 | [68764-just-fishing.json](./68764-just-fishing.json) |
-| Just Fly | 422093 | [422093-just-fly.json](./422093-just-fly.json) |
 | Just For Killing Time | 82791 | [82791-just-for-killing-time.json](./82791-just-for-killing-time.json) |
 | Just Forgot to Eat | 415507 | [415507-just-forgot-to-eat.json](./415507-just-forgot-to-eat.json) |
 | Just Futanari | 236899 | [236899-just-futanari.json](./236899-just-futanari.json) |
@@ -4645,7 +4637,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Kill Me. | 341133 | [341133-just-kill-me.json](./341133-just-kill-me.json) |
 | Just Kiss Her Already! | 246211 | [246211-just-kiss-her-already.json](./246211-just-kiss-her-already.json) |
 | Just Kiss Him Already! | 225310 | [225310-just-kiss-him-already.json](./225310-just-kiss-him-already.json) |
-| Just Kukuruza | 421296 | [421296-just-kukuruza.json](./421296-just-kukuruza.json) |
 | Just Loot | 410162 | [410162-just-loot.json](./410162-just-loot.json) |
 | Just Made a MageTower | 369628 | [369628-just-made-a-magetower.json](./369628-just-made-a-magetower.json) |
 | Just Madness: Earth Apocalypse 1979 | 412250 | [412250-just-madness-earth-apocalypse-1979.json](./412250-just-madness-earth-apocalypse-1979.json) |
@@ -4730,7 +4721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Touch The WhiteBox!!! | 262355 | [262355-just-touch-the-whitebox.json](./262355-just-touch-the-whitebox.json) |
 | Just Turn Right | 246252 | [246252-just-turn-right.json](./246252-just-turn-right.json) |
 | Just Two | 299732 | [299732-just-two.json](./299732-just-two.json) |
-| Just Until Morning | 421868 | [421868-just-until-morning.json](./421868-just-until-morning.json) |
 | Just Upstream | 197483 | [197483-just-upstream.json](./197483-just-upstream.json) |
 | Just Us | 54760 | [54760-just-us.json](./54760-just-us.json) |
 | Just Volleyball | 419607 | [419607-just-volleyball.json](./419607-just-volleyball.json) |
