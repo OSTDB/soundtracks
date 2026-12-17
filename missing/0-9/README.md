@@ -250,7 +250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | >Start ai | 366670 | [366670-start-ai.json](./366670-start-ai.json) |
 | \|][-@I7 in vitro #Dead in Vitro | 253054 | [253054-i7-in-vitro-dead-in-vitro.json](./253054-i7-in-vitro-dead-in-vitro.json) |
 | \|\|[}}}°.•°.°•..°•°[\|\|\|{{{ | 141830 | [141830-.json](./141830-.json) |
-| ~Song of Homunculus~ | 418651 | [418651-song-of-homunculus.json](./418651-song-of-homunculus.json) |
 | △ to X no Nazotoki | 267246 | [267246-to-x-no-nazotoki.json](./267246-to-x-no-nazotoki.json) |
 | $$$://Somnialys, I Am Tired So I Bought a Couple Dreams | 399563 | [399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json](./399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json) |
 | $1,000,000 Kid: Maboroshi no Teiou-hen | 215126 | [215126-1-000-000-kid-maboroshi-no-teiou-hen.json](./215126-1-000-000-kid-maboroshi-no-teiou-hen.json) |
@@ -776,7 +775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Ninja Cats | 283034 | [283034-100-ninja-cats.json](./283034-100-ninja-cats.json) |
 | 100 Ninja Cats: Extra Content | 288732 | [288732-100-ninja-cats-extra-content.json](./288732-100-ninja-cats-extra-content.json) |
 | 100 Oktoberfest Cats | 436019 | [436019-100-oktoberfest-cats.json](./436019-100-oktoberfest-cats.json) |
-| 100 Panda Cats | 417750 | [417750-100-panda-cats.json](./417750-100-panda-cats.json) |
 | 100 Paris Cats | 283035 | [283035-100-paris-cats.json](./283035-100-paris-cats.json) |
 | 100 People Said | 83056 | [83056-100-people-said.json](./83056-100-people-said.json) |
 | 100 Percent Star | 45233 | [45233-100-percent-star.json](./45233-100-percent-star.json) |
@@ -794,7 +792,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Rogues | 22347 | [22347-100-rogues.json](./22347-100-rogues.json) |
 | 100 Romantic Cats | 287352 | [287352-100-romantic-cats.json](./287352-100-romantic-cats.json) |
 | 100 Romantic Cats: Extra Content | 359566 | [359566-100-romantic-cats-extra-content.json](./359566-100-romantic-cats-extra-content.json) |
-| 100 Romantic Hidden Cat | 417892 | [417892-100-romantic-hidden-cat.json](./417892-100-romantic-hidden-cat.json) |
 | 100 Rooms | 283038 | [283038-100-rooms.json](./283038-100-rooms.json) |
 | 100 Rooms | 376837 | [376837-100-rooms.json](./376837-100-rooms.json) |
 | 100 Rooms of Enemies | 247184 | [247184-100-rooms-of-enemies.json](./247184-100-rooms-of-enemies.json) |
@@ -2039,7 +2036,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2048 Attack on Titan | 316546 | [316546-2048-attack-on-titan.json](./316546-2048-attack-on-titan.json) |
 | 2048 Balls 3D | 175991 | [175991-2048-balls-3d.json](./175991-2048-balls-3d.json) |
 | 2048 Battles | 124274 | [124274-2048-battles.json](./124274-2048-battles.json) |
-| 2048 Battles: Sylvan Sirens | 417874 | [417874-2048-battles-sylvan-sirens.json](./417874-2048-battles-sylvan-sirens.json) |
 | 2048 Best! | 104318 | [104318-2048-best.json](./104318-2048-best.json) |
 | 2048 Blocks VR | 282998 | [282998-2048-blocks-vr.json](./282998-2048-blocks-vr.json) |
 | 2048 Bosses | 358069 | [358069-2048-bosses.json](./358069-2048-bosses.json) |
@@ -2319,7 +2315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2XKO: PS+ Benefit Bundle Y1S2 | 402039 | [402039-2xko-ps-benefit-bundle-y1s2.json](./402039-2xko-ps-benefit-bundle-y1s2.json) |
 | 2XKO: PS+ Benefit Bundle Y1S3 | 415424 | [415424-2xko-ps-benefit-bundle-y1s3.json](./415424-2xko-ps-benefit-bundle-y1s3.json) |
 | 2XKO: Starter Edition Standard | 386484 | [386484-2xko-starter-edition-standard.json](./386484-2xko-starter-edition-standard.json) |
-| 2XKO: Ultimate Bundle | 418480 | [418480-2xko-ultimate-bundle.json](./418480-2xko-ultimate-bundle.json) |
 | 2XL ATV Offroad | 197676 | [197676-2xl-atv-offroad.json](./197676-2xl-atv-offroad.json) |
 | 2XL MX Offroad | 232614 | [232614-2xl-mx-offroad.json](./232614-2xl-mx-offroad.json) |
 | 2XL Snocross | 95653 | [95653-2xl-snocross.json](./95653-2xl-snocross.json) |
@@ -2363,7 +2358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Heures D'Agonie 2 | 260915 | [260915-3-heures-dagonie-2.json](./260915-3-heures-dagonie-2.json) |
 | 3 Heures D'Agonie 3 | 260917 | [260917-3-heures-dagonie-3.json](./260917-3-heures-dagonie-3.json) |
 | 3 Hit Blunders Bundle | 254418 | [254418-3-hit-blunders-bundle.json](./254418-3-hit-blunders-bundle.json) |
-| 3 in 1 College & Pro Football | 418709 | [418709-3-in-1-college-and-pro-football.json](./418709-3-in-1-college-and-pro-football.json) |
 | 3 in 1 Supergun | 247301 | [247301-3-in-1-supergun.json](./247301-3-in-1-supergun.json) |
 | 3 in 1: Fashion Games! | 223754 | [223754-3-in-1-fashion-games.json](./223754-3-in-1-fashion-games.json) |
 | 3 in 1: Logical Bundle | 208043 | [208043-3-in-1-logical-bundle.json](./208043-3-in-1-logical-bundle.json) |
