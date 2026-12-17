@@ -3675,6 +3675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geometry Shooter Pro | 320386 | [320386-geometry-shooter-pro.json](./320386-geometry-shooter-pro.json) |
 | Geometry Survivor | 271641 | [271641-geometry-survivor.json](./271641-geometry-survivor.json) |
 | Geometry Survivor | 293012 | [293012-geometry-survivor.json](./293012-geometry-survivor.json) |
+| Geometry Survivors | 436120 | [436120-geometry-survivors.json](./436120-geometry-survivors.json) |
 | Geometry Tower | 304964 | [304964-geometry-tower.json](./304964-geometry-tower.json) |
 | Geometry Wars 3: Dimensions | 7705 | [7705-geometry-wars-3-dimensions.json](./7705-geometry-wars-3-dimensions.json) |
 | Geometry Wars 3: Dimensions Evolved | 17573 | [17573-geometry-wars-3-dimensions-evolved.json](./17573-geometry-wars-3-dimensions-evolved.json) |
@@ -7437,6 +7438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goldspace | 184643 | [184643-goldspace.json](./184643-goldspace.json) |
 | Goldsphere: Completion | 281291 | [281291-goldsphere-completion.json](./281291-goldsphere-completion.json) |
 | Goldstained | 381476 | [381476-goldstained.json](./381476-goldstained.json) |
+| GoldStone | 436141 | [436141-goldstone.json](./436141-goldstone.json) |
 | GoldStorm Pirates | 326948 | [326948-goldstorm-pirates.json](./326948-goldstorm-pirates.json) |
 | Goldy Pig Adventure | 337061 | [337061-goldy-pig-adventure.json](./337061-goldy-pig-adventure.json) |
 | Golel | 264693 | [264693-golel.json](./264693-golel.json) |
@@ -7747,6 +7749,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goner | 155808 | [155808-goner.json](./155808-goner.json) |
 | Goner In The Town | 320037 | [320037-goner-in-the-town.json](./320037-goner-in-the-town.json) |
 | Goners | 401074 | [401074-goners.json](./401074-goners.json) |
+| Gonfalon | 436147 | [436147-gonfalon.json](./436147-gonfalon.json) |
 | Gong | 280356 | [280356-gong.json](./280356-gong.json) |
 | Gong Go Girl | 399556 | [399556-gong-go-girl.json](./399556-gong-go-girl.json) |
 | Gong! Goal or No Goal | 209766 | [209766-gong-goal-or-no-goal.json](./209766-gong-goal-or-no-goal.json) |
@@ -10260,6 +10263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grey Plague | 133572 | [133572-grey-plague.json](./133572-grey-plague.json) |
 | Grey Scout | 139213 | [139213-grey-scout.json](./139213-grey-scout.json) |
 | Grey Skies: A War of the Worlds Story | 140628 | [140628-grey-skies-a-war-of-the-worlds-story.json](./140628-grey-skies-a-war-of-the-worlds-story.json) |
+| Grey Staithe | 436135 | [436135-grey-staithe.json](./436135-grey-staithe.json) |
 | Grey Tower | 171230 | [171230-grey-tower.json](./171230-grey-tower.json) |
 | Grey Verge | 418512 | [418512-grey-verge.json](./418512-grey-verge.json) |
 | Grey Wake | 349511 | [349511-grey-wake.json](./349511-grey-wake.json) |
