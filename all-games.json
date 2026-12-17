@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T15:55:58.072Z",
-  "total_soundtracks": 4150,
+  "generated_at": "2026-12-17T17:16:04.738Z",
+  "total_soundtracks": 4151,
   "games": [
     {
       "igdb_id": 292844,
@@ -23123,6 +23123,20 @@
       ]
     },
     {
+      "igdb_id": 417961,
+      "game_name": "Iterum",
+      "game_url": "https://ostdb.net/games/iterum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738b3d881a4273b848c1dccbf8",
+      "albums": [
+        {
+          "album_name": "Iterum (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0BmMGhOJsIsUpVU4rCaBwq",
+          "apple_music_url": "https://music.apple.com/us/album/iterum-original-soundtrack/1755633585",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11598,
       "game_name": "Ittle Dew 2",
       "game_url": "https://ostdb.net/games/ittle-dew-2",
@@ -44269,7 +44283,7 @@
         {
           "album_name": "TDS v0.1.3 (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6HGXs23fGrfF8Oy2HK438W",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/tds-v0-1-3-official-game-soundtrack/6839183568",
           "album_link_url": ""
         }
       ]
