@@ -128,7 +128,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakuman DS | 18596 | [18596-yakuman-ds.json](./18596-yakuman-ds.json) |
 | Yakuman Houou | 60603 | [60603-yakuman-houou.json](./60603-yakuman-houou.json) |
 | Yakuman Wii: Ide Yosuke no Kenkou Mahjong | 63040 | [63040-yakuman-wii-ide-yosuke-no-kenkou-mahjong.json](./63040-yakuman-wii-ide-yosuke-no-kenkou-mahjong.json) |
-| Yakumo | 419863 | [419863-yakumo.json](./419863-yakumo.json) |
 | Yakumo Shibari Aya | 97555 | [97555-yakumo-shibari-aya.json](./97555-yakumo-shibari-aya.json) |
 | Yakusoku no Natsu, Mahoroba no Yume | 83051 | [83051-yakusoku-no-natsu-mahoroba-no-yume.json](./83051-yakusoku-no-natsu-mahoroba-no-yume.json) |
 | Yakuza | 2059 | [2059-yakuza.json](./2059-yakuza.json) |
@@ -339,7 +338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yap Wizards Tower Defence | 367502 | [367502-yap-wizards-tower-defence.json](./367502-yap-wizards-tower-defence.json) |
 | YAPG | 315424 | [315424-yapg.json](./315424-yapg.json) |
 | Yapori Advance | 392747 | [392747-yapori-advance.json](./392747-yapori-advance.json) |
-| Yapori Dimensões | 420773 | [420773-yapori-dimensoes.json](./420773-yapori-dimensoes.json) |
 | Yapori Minigames | 302772 | [302772-yapori-minigames.json](./302772-yapori-minigames.json) |
 | YAPP: Yet Another Puzzle Platformer | 75273 | [75273-yapp-yet-another-puzzle-platformer.json](./75273-yapp-yet-another-puzzle-platformer.json) |
 | YAPP2: Yet Another Pushing Puzzler 2 | 105195 | [105195-yapp2-yet-another-pushing-puzzler-2.json](./105195-yapp2-yet-another-pushing-puzzler-2.json) |
@@ -970,7 +968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokubou Lock: Boku no Kanojo wa Shasei Kanrinin | 313262 | [313262-yokubou-lock-boku-no-kanojo-wa-shasei-kanrinin.json](./313262-yokubou-lock-boku-no-kanojo-wa-shasei-kanrinin.json) |
 | Yolanda: The Ultimate Challenge | 78390 | [78390-yolanda-the-ultimate-challenge.json](./78390-yolanda-the-ultimate-challenge.json) |
 | Yoli | 172883 | [172883-yoli.json](./172883-yoli.json) |
-| Yolk & Yonder | 420880 | [420880-yolk-and-yonder.json](./420880-yolk-and-yonder.json) |
 | Yolk Heroes: A Long Tamago | 250985 | [250985-yolk-heroes-a-long-tamago.json](./250985-yolk-heroes-a-long-tamago.json) |
 | Yolka | 172281 | [172281-yolka.json](./172281-yolka.json) |
 | Yolked | 178292 | [178292-yolked.json](./178292-yolked.json) |
@@ -1359,7 +1356,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Must Retry | 312508 | [312508-you-must-retry.json](./312508-you-must-retry.json) |
 | You Must Survive | 160048 | [160048-you-must-survive.json](./160048-you-must-survive.json) |
 | You need to Buy a Phone Charger | 361338 | [361338-you-need-to-buy-a-phone-charger.json](./361338-you-need-to-buy-a-phone-charger.json) |
-| You Need to Summon a Demon | 419868 | [419868-you-need-to-summon-a-demon.json](./419868-you-need-to-summon-a-demon.json) |
 | You Never Listen | 123909 | [123909-you-never-listen.json](./123909-you-never-listen.json) |
 | You Only Live Once | 212697 | [212697-you-only-live-once.json](./212697-you-only-live-once.json) |
 | You Only Livez Twice | 124250 | [124250-you-only-livez-twice.json](./124250-you-only-livez-twice.json) |
@@ -1744,7 +1740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YoYa: Dress Up Princess | 301196 | [301196-yoya-dress-up-princess.json](./301196-yoya-dress-up-princess.json) |
 | Yoyaku Tokuten: Pokémon Colosseum Kakuchou Disc | 355815 | [355815-yoyaku-tokuten-pokemon-colosseum-kakuchou-disc.json](./355815-yoyaku-tokuten-pokemon-colosseum-kakuchou-disc.json) |
 | Yoyo | 128468 | [128468-yoyo.json](./128468-yoyo.json) |
-| Yoyo Blade | 419983 | [419983-yoyo-blade.json](./419983-yoyo-blade.json) |
 | Yoyo Fighter | 339992 | [339992-yoyo-fighter.json](./339992-yoyo-fighter.json) |
 | Yoyo Punk | 349375 | [349375-yoyo-punk.json](./349375-yoyo-punk.json) |
 | Yoyo's Puzzle Park | 44718 | [44718-yoyos-puzzle-park.json](./44718-yoyos-puzzle-park.json) |
@@ -1940,7 +1935,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yu-Gi-Oh! Early Days Collection | 309038 | [309038-yu-gi-oh-early-days-collection.json](./309038-yu-gi-oh-early-days-collection.json) |
 | Yu-Gi-Oh! Forbidden Memories | 4108 | [4108-yu-gi-oh-forbidden-memories.json](./4108-yu-gi-oh-forbidden-memories.json) |
 | Yu-Gi-Oh! Forbidden Memories II Ultimate | 308412 | [308412-yu-gi-oh-forbidden-memories-ii-ultimate.json](./308412-yu-gi-oh-forbidden-memories-ii-ultimate.json) |
-| Yu-Gi-Oh! Forbidden Memories Recompiled | 420269 | [420269-yu-gi-oh-forbidden-memories-recompiled.json](./420269-yu-gi-oh-forbidden-memories-recompiled.json) |
 | Yu-Gi-Oh! Forbidden Memories: Alpha Mod | 308396 | [308396-yu-gi-oh-forbidden-memories-alpha-mod.json](./308396-yu-gi-oh-forbidden-memories-alpha-mod.json) |
 | Yu-Gi-Oh! Forbidden Memories: Deep Fried Mod | 309602 | [309602-yu-gi-oh-forbidden-memories-deep-fried-mod.json](./309602-yu-gi-oh-forbidden-memories-deep-fried-mod.json) |
 | Yu-Gi-Oh! GX Card Almanac | 328252 | [328252-yu-gi-oh-gx-card-almanac.json](./328252-yu-gi-oh-gx-card-almanac.json) |
@@ -2390,19 +2384,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuukyuu Gensoukyoku | 45394 | [45394-yuukyuu-gensoukyoku.json](./45394-yuukyuu-gensoukyoku.json) |
 | Yuukyuu Gensoukyoku 2nd Album | 45475 | [45475-yuukyuu-gensoukyoku-2nd-album.json](./45475-yuukyuu-gensoukyoku-2nd-album.json) |
 | Yuukyuu Gensoukyoku 3: Perpetual Blue | 112575 | [112575-yuukyuu-gensoukyoku-3-perpetual-blue.json](./112575-yuukyuu-gensoukyoku-3-perpetual-blue.json) |
-| Yuukyuu Gensoukyoku Ensemble | 419854 | [419854-yuukyuu-gensoukyoku-ensemble.json](./419854-yuukyuu-gensoukyoku-ensemble.json) |
-| Yuukyuu Gensoukyoku Ensemble 2 | 419855 | [419855-yuukyuu-gensoukyoku-ensemble-2.json](./419855-yuukyuu-gensoukyoku-ensemble-2.json) |
 | Yuukyuu Gensoukyoku Revival | 407155 | [407155-yuukyuu-gensoukyoku-revival.json](./407155-yuukyuu-gensoukyoku-revival.json) |
 | Yuukyuu Gensoukyoku: 2nd Album | 125979 | [125979-yuukyuu-gensoukyoku-2nd-album.json](./125979-yuukyuu-gensoukyoku-2nd-album.json) |
 | Yuukyuu Gensoukyoku: Perpetual Collection | 86161 | [86161-yuukyuu-gensoukyoku-perpetual-collection.json](./86161-yuukyuu-gensoukyoku-perpetual-collection.json) |
-| Yuukyuu Kumikyoku All Star Project | 419857 | [419857-yuukyuu-kumikyoku-all-star-project.json](./419857-yuukyuu-kumikyoku-all-star-project.json) |
 | Yuukyuu no Campanella | 221239 | [221239-yuukyuu-no-campanella.json](./221239-yuukyuu-no-campanella.json) |
 | Yuukyuu no Eden: The Eternal Eden | 213255 | [213255-yuukyuu-no-eden-the-eternal-eden.json](./213255-yuukyuu-no-eden-the-eternal-eden.json) |
 | Yuukyuu no Tierblade for Nintendo Switch | 358924 | [358924-yuukyuu-no-tierblade-for-nintendo-switch.json](./358924-yuukyuu-no-tierblade-for-nintendo-switch.json) |
 | Yuukyuu no Tierblade: Fragments of Memory | 136439 | [136439-yuukyuu-no-tierblade-fragments-of-memory.json](./136439-yuukyuu-no-tierblade-fragments-of-memory.json) |
 | Yuukyuu no Tierblade: Lost Chronicle | 136438 | [136438-yuukyuu-no-tierblade-lost-chronicle.json](./136438-yuukyuu-no-tierblade-lost-chronicle.json) |
 | Yuuma Game | 252043 | [252043-yuuma-game.json](./252043-yuuma-game.json) |
-| Yuumi-Chan: Rent Is Due! | 420342 | [420342-yuumi-chan-rent-is-due.json](./420342-yuumi-chan-rent-is-due.json) |
 | Yuuna and the Haunted Hot Springs: Steam Dungeon | 104818 | [104818-yuuna-and-the-haunted-hot-springs-steam-dungeon.json](./104818-yuuna-and-the-haunted-hot-springs-steam-dungeon.json) |
 | Yuuna and the Haunted Hot Springs: Steam Dungeon - Limited Edition | 166252 | [166252-yuuna-and-the-haunted-hot-springs-steam-dungeon-limited-edition.json](./166252-yuuna-and-the-haunted-hot-springs-steam-dungeon-limited-edition.json) |
 | Yuuna and the Haunted Hot Springs: The Thrilling Steamy Maze Kiwami | 278244 | [278244-yuuna-and-the-haunted-hot-springs-the-thrilling-steamy-maze-kiwami.json](./278244-yuuna-and-the-haunted-hot-springs-the-thrilling-steamy-maze-kiwami.json) |
