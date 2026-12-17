@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T22:25:56.330Z",
-  "total_soundtracks": 4160,
+  "generated_at": "2026-12-17T22:45:54.279Z",
+  "total_soundtracks": 4161,
   "games": [
     {
       "igdb_id": 292844,
@@ -20903,7 +20903,7 @@
         {
           "album_name": "HELLEVATOR VOL. I (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4yBZOib4MiPnIOEBeMigws",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hellevator-vol-i-original-game-soundtrack/1789811028",
           "album_link_url": ""
         }
       ]
@@ -52600,6 +52600,20 @@
           "album_name": "Wheels of Aurelia Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7FZ4jzBZOJRIMBvUMAO501",
           "apple_music_url": "https://music.apple.com/us/album/wheels-of-aurelia-original-soundtrack/1200333123",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 417359,
+      "game_name": "Where Is My Pet?",
+      "game_url": "https://ostdb.net/games/where-is-my-pet",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f5aa1dd4256d4ae7bae3e10a",
+      "albums": [
+        {
+          "album_name": "Where Is My Pet (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3y2dAl0Fa6CHFKgElKaEco",
+          "apple_music_url": "https://music.apple.com/us/album/where-is-my-pet-original-game-soundtrack/6826269232",
           "album_link_url": ""
         }
       ]
