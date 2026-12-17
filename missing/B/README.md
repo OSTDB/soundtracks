@@ -15909,7 +15909,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bowling King | 57775 | [57775-bowling-king.json](./57775-bowling-king.json) |
 | Bowling Lane 3D | 89038 | [89038-bowling-lane-3d.json](./89038-bowling-lane-3d.json) |
 | Bowling Mania | 206472 | [206472-bowling-mania.json](./206472-bowling-mania.json) |
-| Bowling Mayhem | 420822 | [420822-bowling-mayhem.json](./420822-bowling-mayhem.json) |
 | Bowling Over It | 116091 | [116091-bowling-over-it.json](./116091-bowling-over-it.json) |
 | Bowling Party | 58257 | [58257-bowling-party.json](./58257-bowling-party.json) |
 | Bowling Simulator | 326476 | [326476-bowling-simulator.json](./326476-bowling-simulator.json) |
