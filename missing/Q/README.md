@@ -209,7 +209,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QTE Champ | 79657 | [79657-qte-champ.json](./79657-qte-champ.json) |
 | QTI: Quantum Tunnel Idle | 388154 | [388154-qti-quantum-tunnel-idle.json](./388154-qti-quantum-tunnel-idle.json) |
 | Qti129 | 416191 | [416191-qti129.json](./416191-qti129.json) |
-| Qtz | 419999 | [419999-qtz.json](./419999-qtz.json) |
 | Qū Mèi: Jiàohuà | 98330 | [98330-qu-mei-jiaohua.json](./98330-qu-mei-jiaohua.json) |
 | Qu Zone | 360873 | [360873-qu-zone.json](./360873-qu-zone.json) |
 | Qu-tros | 112582 | [112582-qu-tros.json](./112582-qu-tros.json) |
@@ -506,7 +505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Covenant | 113718 | [113718-quantum-covenant.json](./113718-quantum-covenant.json) |
 | Quantum Covenant | 416236 | [416236-quantum-covenant.json](./416236-quantum-covenant.json) |
 | Quantum Curse | 385776 | [385776-quantum-curse.json](./385776-quantum-curse.json) |
-| Quantum Defense | 420722 | [420722-quantum-defense.json](./420722-quantum-defense.json) |
 | Quantum Derail | 182939 | [182939-quantum-derail.json](./182939-quantum-derail.json) |
 | Quantum Derelict | 254408 | [254408-quantum-derelict.json](./254408-quantum-derelict.json) |
 | Quantum Dogfight | 349179 | [349179-quantum-dogfight.json](./349179-quantum-dogfight.json) |
@@ -631,7 +629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarterback Attack with Mike Ditka | 38828 | [38828-quarterback-attack-with-mike-ditka.json](./38828-quarterback-attack-with-mike-ditka.json) |
 | Quarterback Snap | 32525 | [32525-quarterback-snap.json](./32525-quarterback-snap.json) |
 | Quartermain and the Cult of Cthulhu | 332389 | [332389-quartermain-and-the-cult-of-cthulhu.json](./332389-quartermain-and-the-cult-of-cthulhu.json) |
-| Quartermark | 420322 | [420322-quartermark.json](./420322-quartermark.json) |
 | Quartermaster | 118639 | [118639-quartermaster.json](./118639-quartermaster.json) |
 | Quartermaster | 368478 | [368478-quartermaster.json](./368478-quartermaster.json) |
 | Quartermaster General | 110295 | [110295-quartermaster-general.json](./110295-quartermaster-general.json) |
@@ -881,7 +878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest and Arena | 298521 | [298521-quest-and-arena.json](./298521-quest-and-arena.json) |
 | Quest Arrest | 141615 | [141615-quest-arrest.json](./141615-quest-arrest.json) |
 | Quest Braintainment | 334625 | [334625-quest-braintainment.json](./334625-quest-braintainment.json) |
-| Quest Dice | 420734 | [420734-quest-dice.json](./420734-quest-dice.json) |
 | Quest Eternal | 290954 | [290954-quest-eternal.json](./290954-quest-eternal.json) |
 | Quest fo Karma | 62303 | [62303-quest-fo-karma.json](./62303-quest-fo-karma.json) |
 | Quest for 2Moo | 273252 | [273252-quest-for-2moo.json](./273252-quest-for-2moo.json) |
@@ -996,7 +992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quester | 246156 | [246156-quester.json](./246156-quester.json) |
 | Quester | 46852 | [46852-quester.json](./46852-quester.json) |
 | Questery | 97082 | [97082-questery.json](./97082-questery.json) |
-| Questfarers of the Stone | 419772 | [419772-questfarers-of-the-stone.json](./419772-questfarers-of-the-stone.json) |
 | Questi Quest | 393079 | [393079-questi-quest.json](./393079-questi-quest.json) |
 | Questinarium | 393467 | [393467-questinarium.json](./393467-questinarium.json) |
 | Questing | 341819 | [341819-questing.json](./341819-questing.json) |
@@ -1386,7 +1381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuizFizz | 255140 | [255140-quizfizz.json](./255140-quizfizz.json) |
 | QuizKnock Stadium | 153511 | [153511-quizknock-stadium.json](./153511-quizknock-stadium.json) |
 | Quizl | 225272 | [225272-quizl.json](./225272-quizl.json) |
-| QuizLobby | 420804 | [420804-quizlobby.json](./420804-quizlobby.json) |
 | QuizMania | 320156 | [320156-quizmania.json](./320156-quizmania.json) |
 | Quizmaster | 413988 | [413988-quizmaster.json](./413988-quizmaster.json) |
 | QuizMasters | 408423 | [408423-quizmasters.json](./408423-quizmasters.json) |
