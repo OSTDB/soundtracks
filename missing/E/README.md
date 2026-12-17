@@ -1440,7 +1440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edge of the Blade | 420005 | [420005-edge-of-the-blade.json](./420005-edge-of-the-blade.json) |
 | Edge of the End | 367498 | [367498-edge-of-the-end.json](./367498-edge-of-the-end.json) |
 | Edge of the Wild | 348360 | [348360-edge-of-the-wild.json](./348360-edge-of-the-wild.json) |
-| Edge of Time: Recompiled | 421795 | [421795-edge-of-time-recompiled.json](./421795-edge-of-time-recompiled.json) |
 | Edge of Time: Rise of the Aeus | 120091 | [120091-edge-of-time-rise-of-the-aeus.json](./120091-edge-of-time-rise-of-the-aeus.json) |
 | Edge of Tomorrow | 152002 | [152002-edge-of-tomorrow.json](./152002-edge-of-tomorrow.json) |
 | Edge of War | 262885 | [262885-edge-of-war.json](./262885-edge-of-war.json) |
@@ -1491,7 +1490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edo Bunka Rekishi Kentei | 123308 | [123308-edo-bunka-rekishi-kentei.json](./123308-edo-bunka-rekishi-kentei.json) |
 | Edo Mono | 250476 | [250476-edo-mono.json](./250476-edo-mono.json) |
 | Edo no Kiba | 42389 | [42389-edo-no-kiba.json](./42389-edo-no-kiba.json) |
-| Edogawa Ranpo no Kaijin Nijuu Mensou DS | 421197 | [421197-edogawa-ranpo-no-kaijin-nijuu-mensou-ds.json](./421197-edogawa-ranpo-no-kaijin-nijuu-mensou-ds.json) |
 | eDominations | 99043 | [99043-edominations.json](./99043-edominations.json) |
 | EdoPro | 234123 | [234123-edopro.json](./234123-edopro.json) |
 | Edouard Roivas: The Eye of Law | 310413 | [310413-edouard-roivas-the-eye-of-law.json](./310413-edouard-roivas-the-eye-of-law.json) |
@@ -2153,7 +2151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Hero | 333227 | [333227-el-hero.json](./333227-el-hero.json) |
 | El Hijo: A Wild West Tale | 25227 | [25227-el-hijo-a-wild-west-tale.json](./25227-el-hijo-a-wild-west-tale.json) |
 | El Hincha Rusia 2018 | 104053 | [104053-el-hincha-rusia-2018.json](./104053-el-hincha-rusia-2018.json) |
-| El Hombre que Susurraba a las Balas | 421486 | [421486-el-hombre-que-susurraba-a-las-balas.json](./421486-el-hombre-que-susurraba-a-las-balas.json) |
 | El Ídolo | 411379 | [411379-el-idolo.json](./411379-el-idolo.json) |
 | El Inquilino | 433810 | [433810-el-inquilino.json](./433810-el-inquilino.json) |
 | El Internado Laguna Negra | 144305 | [144305-el-internado-laguna-negra.json](./144305-el-internado-laguna-negra.json) |
@@ -2216,7 +2213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elan Plus | 166161 | [166161-elan-plus.json](./166161-elan-plus.json) |
 | Elana Champion of Lust | 198549 | [198549-elana-champion-of-lust.json](./198549-elana-champion-of-lust.json) |
 | Elancia | 196749 | [196749-elancia.json](./196749-elancia.json) |
-| Elandrake | 421837 | [421837-elandrake.json](./421837-elandrake.json) |
 | Elansar | 33705 | [33705-elansar.json](./33705-elansar.json) |
 | Elara | 273768 | [273768-elara.json](./273768-elara.json) |
 | Elara | 380313 | [380313-elara.json](./380313-elara.json) |
@@ -2352,7 +2348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eldritch Wildlife Tours | 415215 | [415215-eldritch-wildlife-tours.json](./415215-eldritch-wildlife-tours.json) |
 | Eldritch World | 137610 | [137610-eldritch-world.json](./137610-eldritch-world.json) |
 | Eldritchvania | 223680 | [223680-eldritchvania.json](./223680-eldritchvania.json) |
-| Eldrius Online | 421018 | [421018-eldrius-online.json](./421018-eldrius-online.json) |
 | Eldrum: Black Dust | 325732 | [325732-eldrum-black-dust.json](./325732-eldrum-black-dust.json) |
 | Eldrum: Red Tide | 219922 | [219922-eldrum-red-tide.json](./219922-eldrum-red-tide.json) |
 | Eldrum: Untold | 202863 | [202863-eldrum-untold.json](./202863-eldrum-untold.json) |
@@ -3355,7 +3350,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ember's Verge | 324303 | [324303-embers-verge.json](./324303-embers-verge.json) |
 | Emberance | 309627 | [309627-emberance.json](./309627-emberance.json) |
 | Emberbane | 210975 | [210975-emberbane.json](./210975-emberbane.json) |
-| Embercast | 421231 | [421231-embercast.json](./421231-embercast.json) |
 | Emberdoom | 32584 | [32584-emberdoom.json](./32584-emberdoom.json) |
 | Emberdoom VR | 106476 | [106476-emberdoom-vr.json](./106476-emberdoom-vr.json) |
 | Emberdrift | 290952 | [290952-emberdrift.json](./290952-emberdrift.json) |
@@ -3816,7 +3810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empires II: What Would You Risk for World Conquest? | 100215 | [100215-empires-ii-what-would-you-risk-for-world-conquest.json](./100215-empires-ii-what-would-you-risk-for-world-conquest.json) |
 | Empires in Arms | 215076 | [215076-empires-in-arms.json](./215076-empires-in-arms.json) |
 | Empires in Ruins | 51406 | [51406-empires-in-ruins.json](./51406-empires-in-ruins.json) |
-| Empires of Black Powder | 421507 | [421507-empires-of-black-powder.json](./421507-empires-of-black-powder.json) |
 | Empires of Creation | 34179 | [34179-empires-of-creation.json](./34179-empires-of-creation.json) |
 | Empires of Europe 1100 | 356158 | [356158-empires-of-europe-1100.json](./356158-empires-of-europe-1100.json) |
 | Empires of Europe 1700 | 356164 | [356164-empires-of-europe-1700.json](./356164-empires-of-europe-1700.json) |
@@ -3883,7 +3876,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empyreal | 324588 | [324588-empyreal.json](./324588-empyreal.json) |
 | Empyreal Dawn | 224311 | [224311-empyreal-dawn.json](./224311-empyreal-dawn.json) |
 | Empyrean Frontier | 29576 | [29576-empyrean-frontier.json](./29576-empyrean-frontier.json) |
-| Empyrean League: Hex Tactics | 421140 | [421140-empyrean-league-hex-tactics.json](./421140-empyrean-league-hex-tactics.json) |
 | Empyrean Scout | 211874 | [211874-empyrean-scout.json](./211874-empyrean-scout.json) |
 | Empyrean Swarm | 273649 | [273649-empyrean-swarm.json](./273649-empyrean-swarm.json) |
 | Empyrion - Galactic Survival: Complete Edition | 371228 | [371228-empyrion-galactic-survival-complete-edition.json](./371228-empyrion-galactic-survival-complete-edition.json) |
@@ -4801,7 +4793,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enoh | 189921 | [189921-enoh.json](./189921-enoh.json) |
 | Enoki | 157149 | [157149-enoki.json](./157149-enoki.json) |
 | Enoma: A New Beginning | 164102 | [164102-enoma-a-new-beginning.json](./164102-enoma-a-new-beginning.json) |
-| Enomotia | 421958 | [421958-enomotia.json](./421958-enomotia.json) |
 | Enormosword | 341427 | [341427-enormosword.json](./341427-enormosword.json) |
 | Enotria: The Last Song | 218521 | [218521-enotria-the-last-song.json](./218521-enotria-the-last-song.json) |
 | Enotria: The Last Song - Deluxe Edition | 324763 | [324763-enotria-the-last-song-deluxe-edition.json](./324763-enotria-the-last-song-deluxe-edition.json) |
@@ -5154,7 +5145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epic Hero | 235027 | [235027-epic-hero.json](./235027-epic-hero.json) |
 | Epic Heroes Battle Royal | 123271 | [123271-epic-heroes-battle-royal.json](./123271-epic-heroes-battle-royal.json) |
 | Epic Heroes: Dinosaur Control | 214079 | [214079-epic-heroes-dinosaur-control.json](./214079-epic-heroes-dinosaur-control.json) |
-| Epic Ice Cream | 421791 | [421791-epic-ice-cream.json](./421791-epic-ice-cream.json) |
 | Epic Idle Quest | 96187 | [96187-epic-idle-quest.json](./96187-epic-idle-quest.json) |
 | Epic Inventor | 101221 | [101221-epic-inventor.json](./101221-epic-inventor.json) |
 | Epic Journey: Dragon Land & Legend Thrones | 116025 | [116025-epic-journey-dragon-land-and-legend-thrones.json](./116025-epic-journey-dragon-land-and-legend-thrones.json) |
@@ -5525,7 +5515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Erich Sann | 227248 | [227248-erich-sann.json](./227248-erich-sann.json) |
 | Erick Golden | 335713 | [335713-erick-golden.json](./335713-erick-golden.json) |
 | Eridani Survivors | 347925 | [347925-eridani-survivors.json](./347925-eridani-survivors.json) |
-| Eridle. | 421180 | [421180-eridle.json](./421180-eridle.json) |
 | Eridu | 180684 | [180684-eridu.json](./180684-eridu.json) |
 | Erie | 63380 | [63380-erie.json](./63380-erie.json) |
 | Eriguns | 202844 | [202844-eriguns.json](./202844-eriguns.json) |
@@ -5801,7 +5790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape DuckZ! | 329019 | [329019-escape-duckz.json](./329019-escape-duckz.json) |
 | Escape Enthusiast | 332007 | [332007-escape-enthusiast.json](./332007-escape-enthusiast.json) |
 | Escape Escape | 265373 | [265373-escape-escape.json](./265373-escape-escape.json) |
-| Escape Espacial | 421490 | [421490-escape-espacial.json](./421490-escape-espacial.json) |
 | Escape Everlit | 348372 | [348372-escape-everlit.json](./348372-escape-everlit.json) |
 | Escape Evolution | 179180 | [179180-escape-evolution.json](./179180-escape-evolution.json) |
 | Escape Factory | 317983 | [317983-escape-factory.json](./317983-escape-factory.json) |
@@ -6378,7 +6366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Panda Donuts | 214334 | [214334-escape-the-panda-donuts.json](./214334-escape-the-panda-donuts.json) |
 | Escape the Past | 32463 | [32463-escape-the-past.json](./32463-escape-the-past.json) |
 | Escape the past Collection | 177053 | [177053-escape-the-past-collection.json](./177053-escape-the-past-collection.json) |
-| Escape the Playground | 421881 | [421881-escape-the-playground.json](./421881-escape-the-playground.json) |
 | Escape the Prison: 3 Days to Freedom | 248657 | [248657-escape-the-prison-3-days-to-freedom.json](./248657-escape-the-prison-3-days-to-freedom.json) |
 | Escape the Pyramid | 435123 | [435123-escape-the-pyramid.json](./435123-escape-the-pyramid.json) |
 | Escape the Quack | 332986 | [332986-escape-the-quack.json](./332986-escape-the-quack.json) |
@@ -7607,7 +7594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evenfall | 362328 | [362328-evenfall.json](./362328-evenfall.json) |
 | EvenFlo | 58111 | [58111-evenflo.json](./58111-evenflo.json) |
 | Evenicle 2 | 128796 | [128796-evenicle-2.json](./128796-evenicle-2.json) |
-| Evenin' Shift | 421294 | [421294-evenin-shift.json](./421294-evenin-shift.json) |
 | Evening | 360501 | [360501-evening.json](./360501-evening.json) |
 | Evening Chaos | 81125 | [81125-evening-chaos.json](./81125-evening-chaos.json) |
 | EVEning Course | 417966 | [417966-evening-course.json](./417966-evening-course.json) |
@@ -7953,7 +7939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everybody Edits | 74298 | [74298-everybody-edits.json](./74298-everybody-edits.json) |
 | Everybody Got Mad | 135744 | [135744-everybody-got-mad.json](./135744-everybody-got-mad.json) |
 | Everybody Herds | 350425 | [350425-everybody-herds.json](./350425-everybody-herds.json) |
-| Everybody Loves a Good Hole | 421115 | [421115-everybody-loves-a-good-hole.json](./421115-everybody-loves-a-good-hole.json) |
 | Everybody Loves Mothman | 419998 | [419998-everybody-loves-mothman.json](./419998-everybody-loves-mothman.json) |
 | Everybody Loves Skeletons | 121453 | [121453-everybody-loves-skeletons.json](./121453-everybody-loves-skeletons.json) |
 | Everybody Shogi | 355852 | [355852-everybody-shogi.json](./355852-everybody-shogi.json) |
@@ -7998,7 +7983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everyone's a Wally | 13649 | [13649-everyones-a-wally.json](./13649-everyones-a-wally.json) |
 | Everyone's A Wally | 41181 | [41181-everyones-a-wally.json](./41181-everyones-a-wally.json) |
 | Everyone's A Wally: A Day in the Life of Wally | 73998 | [73998-everyones-a-wally-a-day-in-the-life-of-wally.json](./73998-everyones-a-wally-a-day-in-the-life-of-wally.json) |
-| Everyone's Detective | 421117 | [421117-everyones-detective.json](./421117-everyones-detective.json) |
 | Everyone's Idol Yumeru-chan! Escape from the Uninvited Pervert | 82772 | [82772-everyones-idol-yumeru-chan-escape-from-the-uninvited-pervert.json](./82772-everyones-idol-yumeru-chan-escape-from-the-uninvited-pervert.json) |
 | Everyone's Tier List! | 420875 | [420875-everyones-tier-list.json](./420875-everyones-tier-list.json) |
 | Everyone's Tsume Shogi: Intermediate 1 | 218895 | [218895-everyones-tsume-shogi-intermediate-1.json](./218895-everyones-tsume-shogi-intermediate-1.json) |
@@ -8408,7 +8392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ex-Fraktion | 181370 | [181370-ex-fraktion.json](./181370-ex-fraktion.json) |
 | Ex-Master, Zombie | 419260 | [419260-ex-master-zombie.json](./419260-ex-master-zombie.json) |
 | Ex-Mutants | 36738 | [36738-ex-mutants.json](./36738-ex-mutants.json) |
-| Ex-Wife Demon Hunter | 421127 | [421127-ex-wife-demon-hunter.json](./421127-ex-wife-demon-hunter.json) |
 | EX-Xdriver | 272339 | [272339-ex-xdriver.json](./272339-ex-xdriver.json) |
 | Ex-Zodiac | 133089 | [133089-ex-zodiac.json](./133089-ex-zodiac.json) |
 | EX: Extra | 242154 | [242154-ex-extra.json](./242154-ex-extra.json) |
@@ -8650,7 +8633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Existential | 193503 | [193503-existential.json](./193503-existential.json) |
 | Existential Dilogy | 199819 | [199819-existential-dilogy.json](./199819-existential-dilogy.json) |
 | Existential Dread | 265996 | [265996-existential-dread.json](./265996-existential-dread.json) |
-| Existlist | 421205 | [421205-existlist.json](./421205-existlist.json) |
 | Exit | 21938 | [21938-exit.json](./21938-exit.json) |
 | Exit | 380337 | [380337-exit.json](./380337-exit.json) |
 | Exit 13 Gallery Escape | 291243 | [291243-exit-13-gallery-escape.json](./291243-exit-13-gallery-escape.json) |
@@ -8683,7 +8665,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exit Path 2 | 213282 | [213282-exit-path-2.json](./213282-exit-path-2.json) |
 | Exit Plan | 391229 | [391229-exit-plan.json](./391229-exit-plan.json) |
 | Exit Plan b | 364515 | [364515-exit-plan-b.json](./364515-exit-plan-b.json) |
-| Exit Please | 421454 | [421454-exit-please.json](./421454-exit-please.json) |
 | Exit Slum 11 | 296400 | [296400-exit-slum-11.json](./296400-exit-slum-11.json) |
 | Exit Station 7 | 309958 | [309958-exit-station-7.json](./309958-exit-station-7.json) |
 | Exit Strategy | 143103 | [143103-exit-strategy.json](./143103-exit-strategy.json) |
