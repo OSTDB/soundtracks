@@ -4649,7 +4649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pengy | 15337 | [15337-pengy.json](./15337-pengy.json) |
 | Penile Devastation | 271059 | [271059-penile-devastation.json](./271059-penile-devastation.json) |
 | Penimorta | 166954 | [166954-penimorta.json](./166954-penimorta.json) |
-| Penis Bird | 418629 | [418629-penis-bird.json](./418629-penis-bird.json) |
 | Penis Simulator | 403024 | [403024-penis-simulator.json](./403024-penis-simulator.json) |
 | Penitence | 201684 | [201684-penitence.json](./201684-penitence.json) |
 | Penitent Dead | 246139 | [246139-penitent-dead.json](./246139-penitent-dead.json) |
