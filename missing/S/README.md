@@ -4067,6 +4067,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Story | 113595 | [113595-scrap-story.json](./113595-scrap-story.json) |
 | Scrap TD | 434606 | [434606-scrap-td.json](./434606-scrap-td.json) |
 | Scrap the Giant | 433171 | [433171-scrap-the-giant.json](./433171-scrap-the-giant.json) |
+| Scrap to Shelf | 435947 | [435947-scrap-to-shelf.json](./435947-scrap-to-shelf.json) |
 | Scrap Warden | 258752 | [258752-scrap-warden.json](./258752-scrap-warden.json) |
 | Scrap Wars: Td | 348797 | [348797-scrap-wars-td.json](./348797-scrap-wars-td.json) |
 | Scrap Yard Idle | 406496 | [406496-scrap-yard-idle.json](./406496-scrap-yard-idle.json) |
@@ -11609,6 +11610,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sif and the Labyrinth | 190474 | [190474-sif-and-the-labyrinth.json](./190474-sif-and-the-labyrinth.json) |
 | SIFC: Survival - In First Contact | 266022 | [266022-sifc-survival-in-first-contact.json](./266022-sifc-survival-in-first-contact.json) |
 | Sifera | 298147 | [298147-sifera.json](./298147-sifera.json) |
+| Sifra | 435940 | [435940-sifra.json](./435940-sifra.json) |
 | Sift Heads | 209633 | [209633-sift-heads.json](./209633-sift-heads.json) |
 | Sift Heads 0: The Starting Point | 357302 | [357302-sift-heads-0-the-starting-point.json](./357302-sift-heads-0-the-starting-point.json) |
 | Sift Heads 1: Remasterized | 359423 | [359423-sift-heads-1-remasterized.json](./359423-sift-heads-1-remasterized.json) |
@@ -21027,6 +21029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Fucker | 98092 | [98092-soul-fucker.json](./98092-soul-fucker.json) |
 | Soul Gambler | 17625 | [17625-soul-gambler.json](./17625-soul-gambler.json) |
 | Soul Gather | 372012 | [372012-soul-gather.json](./372012-soul-gather.json) |
+| Soul Gear | 435939 | [435939-soul-gear.json](./435939-soul-gear.json) |
 | Soul Getter | 63294 | [63294-soul-getter.json](./63294-soul-getter.json) |
 | Soul Grabber | 83537 | [83537-soul-grabber.json](./83537-soul-grabber.json) |
 | Soul Grinder | 184649 | [184649-soul-grinder.json](./184649-soul-grinder.json) |
@@ -24230,6 +24233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellt | 232088 | [232088-spellt.json](./232088-spellt.json) |
 | SpellTanks | 236863 | [236863-spelltanks.json](./236863-spelltanks.json) |
 | Spellthief Erinn | 158851 | [158851-spellthief-erinn.json](./158851-spellthief-erinn.json) |
+| Spellthief: The Borrowed Galaxy | 435951 | [435951-spellthief-the-borrowed-galaxy.json](./435951-spellthief-the-borrowed-galaxy.json) |
 | SpellTome | 197445 | [197445-spelltome.json](./197445-spelltome.json) |
 | Spelltooth | 383063 | [383063-spelltooth.json](./383063-spelltooth.json) |
 | SpellTower+ | 136455 | [136455-spelltower.json](./136455-spelltower.json) |
@@ -26467,6 +26471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squeen's Adventure: Definitive Edition | 288684 | [288684-squeens-adventure-definitive-edition.json](./288684-squeens-adventure-definitive-edition.json) |
 | Squeeze | 344987 | [344987-squeeze.json](./344987-squeeze.json) |
 | Squeeze Box | 22802 | [22802-squeeze-box.json](./22802-squeeze-box.json) |
+| Squeeze the Day | 435953 | [435953-squeeze-the-day.json](./435953-squeeze-the-day.json) |
 | Squeezils | 206708 | [206708-squeezils.json](./206708-squeezils.json) |
 | Squelchies | 366451 | [366451-squelchies.json](./366451-squelchies.json) |
 | Squewe Run | 312884 | [312884-squewe-run.json](./312884-squewe-run.json) |
@@ -26523,6 +26528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squigs | 79750 | [79750-squigs.json](./79750-squigs.json) |
 | Squiigee | 260304 | [260304-squiigee.json](./260304-squiigee.json) |
 | Squillamorph | 126652 | [126652-squillamorph.json](./126652-squillamorph.json) |
+| Squillion Game | 435941 | [435941-squillion-game.json](./435941-squillion-game.json) |
 | Squingle Arcade | 397933 | [397933-squingle-arcade.json](./397933-squingle-arcade.json) |
 | Squinkies | 8679 | [8679-squinkies.json](./8679-squinkies.json) |
 | Squinkies 2: Adventure Mall Surprize! | 8910 | [8910-squinkies-2-adventure-mall-surprize.json](./8910-squinkies-2-adventure-mall-surprize.json) |
@@ -28514,6 +28520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starmind | 172321 | [172321-starmind.json](./172321-starmind.json) |
 | Starminer | 280353 | [280353-starminer.json](./280353-starminer.json) |
 | StarMoon Forest | 331590 | [331590-starmoon-forest.json](./331590-starmoon-forest.json) |
+| Starmoor | 435949 | [435949-starmoor.json](./435949-starmoor.json) |
 | Starmount | 327323 | [327323-starmount.json](./327323-starmount.json) |
 | Starmourn | 122849 | [122849-starmourn.json](./122849-starmourn.json) |
 | Starnded: Gardens of the Rubellite | 391541 | [391541-starnded-gardens-of-the-rubellite.json](./391541-starnded-gardens-of-the-rubellite.json) |
@@ -39945,6 +39952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SwingShot | 185384 | [185384-swingshot.json](./185384-swingshot.json) |
 | SwingStar VR | 32578 | [32578-swingstar-vr.json](./32578-swingstar-vr.json) |
 | Swingularity | 333566 | [333566-swingularity.json](./333566-swingularity.json) |
+| Swingverse | 435956 | [435956-swingverse.json](./435956-swingverse.json) |
 | Swingworm | 213791 | [213791-swingworm.json](./213791-swingworm.json) |
 | Swingy boy | 150444 | [150444-swingy-boy.json](./150444-swingy-boy.json) |
 | Swingy Sword | 90210 | [90210-swingy-sword.json](./90210-swingy-sword.json) |
