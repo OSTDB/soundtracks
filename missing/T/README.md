@@ -5287,6 +5287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tessallation | 62829 | [62829-tessallation.json](./62829-tessallation.json) |
 | Tessel Run | 391753 | [391753-tessel-run.json](./391753-tessel-run.json) |
 | Tessera | 333113 | [333113-tessera.json](./333113-tessera.json) |
+| Tessera | 435934 | [435934-tessera.json](./435934-tessera.json) |
 | TesserAct | 17496 | [17496-tesseract.json](./17496-tesseract.json) |
 | Tesseract VR | 99602 | [99602-tesseract-vr.json](./99602-tesseract-vr.json) |
 | TesserActive | 120633 | [120633-tesseractive.json](./120633-tesseractive.json) |
@@ -10551,6 +10552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fellowship Saga | 149338 | [149338-the-fellowship-saga.json](./149338-the-fellowship-saga.json) |
 | The Female Teacher's Sex Training | 97789 | [97789-the-female-teachers-sex-training.json](./97789-the-female-teachers-sex-training.json) |
 | The Femboy Next Door Thinks I'm Cute | 286173 | [286173-the-femboy-next-door-thinks-im-cute.json](./286173-the-femboy-next-door-thinks-im-cute.json) |
+| The Femboy Trial | 435920 | [435920-the-femboy-trial.json](./435920-the-femboy-trial.json) |
 | The Femdom Project | 392981 | [392981-the-femdom-project.json](./392981-the-femdom-project.json) |
 | The Femdom Project 2 | 418827 | [418827-the-femdom-project-2.json](./418827-the-femdom-project-2.json) |
 | The Femdom Project 3 | 418830 | [418830-the-femdom-project-3.json](./418830-the-femdom-project-3.json) |
@@ -11504,6 +11506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Grandma from Coco in Sonic 1 | 325693 | [325693-the-grandma-from-coco-in-sonic-1.json](./325693-the-grandma-from-coco-in-sonic-1.json) |
 | The Grandmaster | 118010 | [118010-the-grandmaster.json](./118010-the-grandmaster.json) |
 | The Granstream Saga | 19156 | [19156-the-granstream-saga.json](./19156-the-granstream-saga.json) |
+| The Grant Wish Hotel | 435936 | [435936-the-grant-wish-hotel.json](./435936-the-grant-wish-hotel.json) |
 | The Graphic Adventure Creator | 73572 | [73572-the-graphic-adventure-creator.json](./73572-the-graphic-adventure-creator.json) |
 | The Grappler | 331394 | [331394-the-grappler.json](./331394-the-grappler.json) |
 | The Grass | 163955 | [163955-the-grass.json](./163955-the-grass.json) |
@@ -23321,6 +23324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thug Racer! | 185203 | [185203-thug-racer.json](./185203-thug-racer.json) |
 | Thug Wars | 407084 | [407084-thug-wars.json](./407084-thug-wars.json) |
 | Thugging | 370682 | [370682-thugging.json](./370682-thugging.json) |
+| Thugs in Fantasy | 435961 | [435961-thugs-in-fantasy.json](./435961-thugs-in-fantasy.json) |
 | Thugs Law | 114827 | [114827-thugs-law.json](./114827-thugs-law.json) |
 | Thugsters Battle Royale | 126233 | [126233-thugsters-battle-royale.json](./126233-thugsters-battle-royale.json) |
 | Thukothea Defender | 159855 | [159855-thukothea-defender.json](./159855-thukothea-defender.json) |
@@ -28612,6 +28616,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tonpuso | 37312 | [37312-tonpuso.json](./37312-tonpuso.json) |
 | Tons of Guns | 343845 | [343845-tons-of-guns.json](./343845-tons-of-guns.json) |
 | Tonsil Terror | 209945 | [209945-tonsil-terror.json](./209945-tonsil-terror.json) |
+| Tontics: Gallery Heist | 435944 | [435944-tontics-gallery-heist.json](./435944-tontics-gallery-heist.json) |
 | Tontie ver.0 | 281157 | [281157-tontie-ver-0.json](./281157-tontie-ver-0.json) |
 | Tontie ver.1 | 281158 | [281158-tontie-ver-1.json](./281158-tontie-ver-1.json) |
 | Tonto Run: Lone Ranger Edition | 239223 | [239223-tonto-run-lone-ranger-edition.json](./239223-tonto-run-lone-ranger-edition.json) |
