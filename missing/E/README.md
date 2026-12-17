@@ -1212,6 +1212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ecos da Mata | 402126 | [402126-ecos-da-mata.json](./402126-ecos-da-mata.json) |
 | Ecosphere | 260535 | [260535-ecosphere.json](./260535-ecosphere.json) |
 | Ecosystem | 123804 | [123804-ecosystem.json](./123804-ecosystem.json) |
+| Ecosystems | 435326 | [435326-ecosystems.json](./435326-ecosystems.json) |
 | Ecrazeus Castle | 389401 | [389401-ecrazeus-castle.json](./389401-ecrazeus-castle.json) |
 | eCrew Development Program | 141196 | [141196-ecrew-development-program.json](./141196-ecrew-development-program.json) |
 | eCribbage | 56067 | [56067-ecribbage.json](./56067-ecribbage.json) |
@@ -3425,6 +3426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emerald Caravan | 279139 | [279139-emerald-caravan.json](./279139-emerald-caravan.json) |
 | Emerald City | 257139 | [257139-emerald-city.json](./257139-emerald-city.json) |
 | Emerald City Confidential | 16072 | [16072-emerald-city-confidential.json](./16072-emerald-city-confidential.json) |
+| Emerald Cove | 435178 | [435178-emerald-cove.json](./435178-emerald-cove.json) |
 | Emerald Dragon | 15834 | [15834-emerald-dragon.json](./15834-emerald-dragon.json) |
 | Emerald Dreams: Sanity - Platformer Quest | 349372 | [349372-emerald-dreams-sanity-platformer-quest.json](./349372-emerald-dreams-sanity-platformer-quest.json) |
 | Emerald Eyes | 168394 | [168394-emerald-eyes.json](./168394-emerald-eyes.json) |
@@ -8365,6 +8367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ex-Fraktion | 181370 | [181370-ex-fraktion.json](./181370-ex-fraktion.json) |
 | Ex-Master, Zombie | 419260 | [419260-ex-master-zombie.json](./419260-ex-master-zombie.json) |
 | Ex-Mutants | 36738 | [36738-ex-mutants.json](./36738-ex-mutants.json) |
+| EX-Traterrestrial | 435328 | [435328-ex-traterrestrial.json](./435328-ex-traterrestrial.json) |
 | EX-Xdriver | 272339 | [272339-ex-xdriver.json](./272339-ex-xdriver.json) |
 | Ex-Zodiac | 133089 | [133089-ex-zodiac.json](./133089-ex-zodiac.json) |
 | EX: Extra | 242154 | [242154-ex-extra.json](./242154-ex-extra.json) |
