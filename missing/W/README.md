@@ -1460,7 +1460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: Fortuna | 111285 | [111285-warframe-fortuna.json](./111285-warframe-fortuna.json) |
 | Warframe: Gunblade Battlekit | 353310 | [353310-warframe-gunblade-battlekit.json](./353310-warframe-gunblade-battlekit.json) |
 | Warframe: Heart of Deimos | 137295 | [137295-warframe-heart-of-deimos.json](./137295-warframe-heart-of-deimos.json) |
-| Warframe: Iceblade of Narin | 419360 | [419360-warframe-iceblade-of-narin.json](./419360-warframe-iceblade-of-narin.json) |
 | Warframe: Initiate Pack | 223713 | [223713-warframe-initiate-pack.json](./223713-warframe-initiate-pack.json) |
 | Warframe: Initiate Pack II | 223714 | [223714-warframe-initiate-pack-ii.json](./223714-warframe-initiate-pack-ii.json) |
 | Warframe: Initiate Power Pack | 374143 | [374143-warframe-initiate-power-pack.json](./374143-warframe-initiate-power-pack.json) |
