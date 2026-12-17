@@ -15651,6 +15651,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Missing: Itsuka Kitto | 257653 | [257653-missing-itsuka-kitto.json](./257653-missing-itsuka-kitto.json) |
 | Missing: Since January | 68204 | [68204-missing-since-january.json](./68204-missing-since-january.json) |
 | Missing: The 13th Victim | 71091 | [71091-missing-the-13th-victim.json](./71091-missing-the-13th-victim.json) |
+| Missing: The Late Night Rice Noodle | 435954 | [435954-missing-the-late-night-rice-noodle.json](./435954-missing-the-late-night-rice-noodle.json) |
 | Mission | 179530 | [179530-mission.json](./179530-mission.json) |
 | Mission | 246351 | [246351-mission.json](./246351-mission.json) |
 | Mission 1545 | 76561 | [76561-mission-1545.json](./76561-mission-1545.json) |
@@ -19323,6 +19324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morita Shogi for WonderSwan | 37460 | [37460-morita-shogi-for-wonderswan.json](./37460-morita-shogi-for-wonderswan.json) |
 | Morita Shogi PC | 37672 | [37672-morita-shogi-pc.json](./37672-morita-shogi-pc.json) |
 | Moritaka Chisato Safari Tokyo | 313065 | [313065-moritaka-chisato-safari-tokyo.json](./313065-moritaka-chisato-safari-tokyo.json) |
+| Morituri | 435952 | [435952-morituri.json](./435952-morituri.json) |
 | Morituri Te Salutant | 305809 | [305809-morituri-te-salutant.json](./305809-morituri-te-salutant.json) |
 | Morituria | 347798 | [347798-morituria.json](./347798-morituria.json) |
 | Moriya Rhythm Rainbow | 214937 | [214937-moriya-rhythm-rainbow.json](./214937-moriya-rhythm-rainbow.json) |
