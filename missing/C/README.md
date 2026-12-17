@@ -13228,7 +13228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Contours: Intake | 407822 | [407822-cold-contours-intake.json](./407822-cold-contours-intake.json) |
 | Cold Contract | 60601 | [60601-cold-contract.json](./60601-cold-contract.json) |
 | Cold Cuts | 77171 | [77171-cold-cuts.json](./77171-cold-cuts.json) |
-| Cold Dark | 420367 | [420367-cold-dark.json](./420367-cold-dark.json) |
 | Cold Dead Hands | 367606 | [367606-cold-dead-hands.json](./367606-cold-dead-hands.json) |
 | Cold Depth | 157202 | [157202-cold-depth.json](./157202-cold-depth.json) |
 | Cold Dreams | 286703 | [286703-cold-dreams.json](./286703-cold-dreams.json) |
