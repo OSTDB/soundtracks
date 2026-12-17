@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T07:15:54.641Z",
-  "total_soundtracks": 4140,
+  "generated_at": "2026-12-17T07:25:55.827Z",
+  "total_soundtracks": 4141,
   "games": [
     {
       "igdb_id": 292844,
@@ -28353,6 +28353,20 @@
         {
           "album_name": "Mini Bash Volume I (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Fjxi8TYwGADpLOsdbvTQV",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 419516,
+      "game_name": "Mini Ninjas",
+      "game_url": "https://ostdb.net/games/mini-ninjas",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27327ff72af08ece0c2d5d0ccf1",
+      "albums": [
+        {
+          "album_name": "Mini Ninjas (The Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5eMXiqT0YdIeACzNdkph4L",
           "apple_music_url": "",
           "album_link_url": ""
         }
