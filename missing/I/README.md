@@ -540,6 +540,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Raised a Flag | 308861 | [308861-i-raised-a-flag.json](./308861-i-raised-a-flag.json) |
 | I Rarely Go Outside | 178934 | [178934-i-rarely-go-outside.json](./178934-i-rarely-go-outside.json) |
 | I Read a Post Online about Monarch Butterflies | 247456 | [247456-i-read-a-post-online-about-monarch-butterflies.json](./247456-i-read-a-post-online-about-monarch-butterflies.json) |
+| I Refuse the Bad Ending for Fear of Muscle Loss | 435977 | [435977-i-refuse-the-bad-ending-for-fear-of-muscle-loss.json](./435977-i-refuse-the-bad-ending-for-fear-of-muscle-loss.json) |
 | I Remember | 240643 | [240643-i-remember.json](./240643-i-remember.json) |
 | I Remember It All | 185288 | [185288-i-remember-it-all.json](./185288-i-remember-it-all.json) |
 | I Remember the Light | 152864 | [152864-i-remember-the-light.json](./152864-i-remember-the-light.json) |
@@ -6792,6 +6793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Irritating Ship | 256776 | [256776-irritating-ship.json](./256776-irritating-ship.json) |
 | Irritating Stick | 92863 | [92863-irritating-stick.json](./92863-irritating-stick.json) |
 | Irritum | 62933 | [62933-irritum.json](./62933-irritum.json) |
+| Irsen | 435942 | [435942-irsen.json](./435942-irsen.json) |
 | Irth Worlds | 92717 | [92717-irth-worlds.json](./92717-irth-worlds.json) |
 | Iruka Iru Ka | 187491 | [187491-iruka-iru-ka.json](./187491-iruka-iru-ka.json) |
 | Iruka ni Uroko ga Nai Wake | 273352 | [273352-iruka-ni-uroko-ga-nai-wake.json](./273352-iruka-ni-uroko-ga-nai-wake.json) |
