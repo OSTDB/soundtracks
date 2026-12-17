@@ -2252,6 +2252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Things | 335174 | [335174-dark-things.json](./335174-dark-things.json) |
 | Dark Threads | 164137 | [164137-dark-threads.json](./164137-dark-threads.json) |
 | Dark Throne | 303074 | [303074-dark-throne.json](./303074-dark-throne.json) |
+| Dark Throne: Isekai RPG | 436123 | [436123-dark-throne-isekai-rpg.json](./436123-dark-throne-isekai-rpg.json) |
 | Dark Throne: The Queen Rises | 220587 | [220587-dark-throne-the-queen-rises.json](./220587-dark-throne-the-queen-rises.json) |
 | Dark Thrones | 165173 | [165173-dark-thrones.json](./165173-dark-thrones.json) |
 | Dark Thrones / Witch Hunter Double Pack | 165175 | [165175-dark-thrones-witch-hunter-double-pack.json](./165175-dark-thrones-witch-hunter-double-pack.json) |
@@ -3278,6 +3279,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Day in the Life of a Harpy | 126877 | [126877-day-in-the-life-of-a-harpy.json](./126877-day-in-the-life-of-a-harpy.json) |
 | Day in the Life of a Harpy 2 | 130553 | [130553-day-in-the-life-of-a-harpy-2.json](./130553-day-in-the-life-of-a-harpy-2.json) |
 | Day Island | 135747 | [135747-day-island.json](./135747-day-island.json) |
+| Day of a Doll | 436137 | [436137-day-of-a-doll.json](./436137-day-of-a-doll.json) |
 | Day of Apocalypse: Escape from Earth | 183730 | [183730-day-of-apocalypse-escape-from-earth.json](./183730-day-of-apocalypse-escape-from-earth.json) |
 | Day of Atonement | 307889 | [307889-day-of-atonement.json](./307889-day-of-atonement.json) |
 | Day Of Dead | 246856 | [246856-day-of-dead.json](./246856-day-of-dead.json) |
@@ -15436,6 +15438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dormitory Love | 246609 | [246609-dormitory-love.json](./246609-dormitory-love.json) |
 | Dormiveglia | 142527 | [142527-dormiveglia.json](./142527-dormiveglia.json) |
 | Dorobune to Zainin | 389381 | [389381-dorobune-to-zainin.json](./389381-dorobune-to-zainin.json) |
+| Doroche no Hakoniwa | 436148 | [436148-doroche-no-hakoniwa.json](./436148-doroche-no-hakoniwa.json) |
 | Dorodon | 40100 | [40100-dorodon.json](./40100-dorodon.json) |
 | Dorohedoro 8Bit Edition | 389279 | [389279-dorohedoro-8bit-edition.json](./389279-dorohedoro-8bit-edition.json) |
 | Doronko Wanko: Bulldog | 356790 | [356790-doronko-wanko-bulldog.json](./356790-doronko-wanko-bulldog.json) |
@@ -15568,6 +15571,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dottie Dreads Nought | 313475 | [313475-dottie-dreads-nought.json](./313475-dottie-dreads-nought.json) |
 | Dottie Flowers | 290260 | [290260-dottie-flowers.json](./290260-dottie-flowers.json) |
 | Dotto Botto | 192218 | [192218-dotto-botto.json](./192218-dotto-botto.json) |
+| Dottore and the Spy | 436134 | [436134-dottore-and-the-spy.json](./436134-dottore-and-the-spy.json) |
+| Dottore and the Spy 2 | 436138 | [436138-dottore-and-the-spy-2.json](./436138-dottore-and-the-spy-2.json) |
+| Dottore and the Spy: Easter Special | 436144 | [436144-dottore-and-the-spy-easter-special.json](./436144-dottore-and-the-spy-easter-special.json) |
+| Dottore and the Spy: Valentine Special | 436143 | [436143-dottore-and-the-spy-valentine-special.json](./436143-dottore-and-the-spy-valentine-special.json) |
 | Dottori-kun | 40099 | [40099-dottori-kun.json](./40099-dottori-kun.json) |
 | Dotty | 265692 | [265692-dotty.json](./265692-dotty.json) |
 | Dotu | 330110 | [330110-dotu.json](./330110-dotu.json) |
@@ -21402,6 +21409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusk Till Dawn | 275269 | [275269-dusk-till-dawn.json](./275269-dusk-till-dawn.json) |
 | Dusk Warlocks | 128200 | [128200-dusk-warlocks.json](./128200-dusk-warlocks.json) |
 | Dusk: Intruder Edition | 124950 | [124950-dusk-intruder-edition.json](./124950-dusk-intruder-edition.json) |
+| Dusk&Dawn | 436107 | [436107-dusk-and-dawn.json](./436107-dusk-and-dawn.json) |
 | Duskborn | 265095 | [265095-duskborn.json](./265095-duskborn.json) |
 | Duskbound | 258197 | [258197-duskbound.json](./258197-duskbound.json) |
 | DuskBreakers | 194239 | [194239-duskbreakers.json](./194239-duskbreakers.json) |
@@ -21679,6 +21687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dyestributor | 231569 | [231569-dyestributor.json](./231569-dyestributor.json) |
 | Dyeversion | 409163 | [409163-dyeversion.json](./409163-dyeversion.json) |
 | Dyflexion | 189067 | [189067-dyflexion.json](./189067-dyflexion.json) |
+| DYFWAS: Destroy Your Friends With Awesome Stuff | 436113 | [436113-dyfwas-destroy-your-friends-with-awesome-stuff.json](./436113-dyfwas-destroy-your-friends-with-awesome-stuff.json) |
 | Dyg | 208581 | [208581-dyg.json](./208581-dyg.json) |
 | Dyger | 39673 | [39673-dyger.json](./39673-dyger.json) |
 | Dyhard Infinity | 92310 | [92310-dyhard-infinity.json](./92310-dyhard-infinity.json) |
