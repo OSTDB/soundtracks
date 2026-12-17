@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,138" src="https://img.shields.io/badge/soundtracks-4%2C138-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,655" src="https://img.shields.io/badge/games-3%2C655-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 361,052" src="https://img.shields.io/badge/missing-361%2C052-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 359,990" src="https://img.shields.io/badge/missing-359%2C990-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-the-shadowgrapher"><img src="https://i.scdn.co/image/ab67616d0000b273b812e593bff0dc6de3ff5b93" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: The Shadowgrapher</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/possessed-by-fate"><img src="https://i.scdn.co/image/ab67616d0000b273dd566eddd3d7fc51af7aeb84" width="120" height="120" alt="" /></a><br /><sub><b>Possessed By Fate</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tidy-up-the-halloween-shop"><img src="https://i.scdn.co/image/ab67616d0000b2737020e286bea4a4032cc9a6b1" width="120" height="120" alt="" /></a><br /><sub><b>Tidy Up the Halloween Shop</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/factorized"><img src="https://i.scdn.co/image/ab67616d0000b2732723f211d5cf34e99faff161" width="120" height="120" alt="" /></a><br /><sub><b>Factorized</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crusader-kings-iii-by-god-alone"><img src="https://i.scdn.co/image/ab67616d0000b273bbc24a3e57224322b0933ab3" width="120" height="120" alt="" /></a><br /><sub><b>Crusader Kings III: By God Alone</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/reincarnage"><img src="https://i.scdn.co/image/ab67616d0000b2739183a3489a1d4774a8c298f6" width="120" height="120" alt="" /></a><br /><sub><b>Reincarnage</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wrenny-lee-witch-for-hire"><img src="https://i.scdn.co/image/ab67616d0000b2735544ba2a98e2a4c4fb01d913" width="120" height="120" alt="" /></a><br /><sub><b>Wrenny Lee: Witch-for-Hire!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nature-hike"><img src="https://i.scdn.co/image/ab67616d0000b27378c34581d659dc12ec8aa3fe" width="120" height="120" alt="" /></a><br /><sub><b>Nature Hike</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sea-monkeys"><img src="https://i.scdn.co/image/ab67616d0000b2732a02c24335ae63c38986e63c" width="120" height="120" alt="" /></a><br /><sub><b>Sea Monkeys</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dead-space"><img src="https://i.scdn.co/image/ab67616d0000b2730ac9aa7c74d7c95934486c8c" width="120" height="120" alt="" /></a><br /><sub><b>Dead Space</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nightmare-neighborhood"><img src="https://i.scdn.co/image/ab67616d0000b2732a4e97960d854038e8abf2ab" width="120" height="120" alt="" /></a><br /><sub><b>Nightmare Neighborhood</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cold-dark"><img src="https://i.scdn.co/image/ab67616d0000b2731ebc5de4da246daeb58a941f" width="120" height="120" alt="" /></a><br /><sub><b>Cold Dark</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/horiforge"><img src="https://i.scdn.co/image/ab67616d0000b27316b84f702f1d54b2451fc5aa" width="120" height="120" alt="" /></a><br /><sub><b>Horiforge</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sheeps"><img src="https://i.scdn.co/image/ab67616d0000b273f0ca6d3cdd89b566dd49ce9d" width="120" height="120" alt="" /></a><br /><sub><b>Sheeps</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pew-pew-magic-wizard-fighter"><img src="https://i.scdn.co/image/ab67616d0000b27310ade3a30b3a105b1a2dd402" width="120" height="120" alt="" /></a><br /><sub><b>Pew Pew Magic Wizard Fighter</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cybersprawl-survivors"><img src="https://i.scdn.co/image/ab67616d0000b273d24991dd65a28a21b73b5782" width="120" height="120" alt="" /></a><br /><sub><b>CyberSprawl: Survivors</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/drowse"><img src="https://i.scdn.co/image/ab67616d0000b27342f858a1842bcf78527bdda6" width="120" height="120" alt="" /></a><br /><sub><b>Drowse</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kingdom-two-crowns-pharaoh-lands"><img src="https://i.scdn.co/image/ab67616d0000b27302a8463c53db73157cfb2ce6" width="120" height="120" alt="" /></a><br /><sub><b>Kingdom Two Crowns: Pharaoh Lands</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rail-spirits"><img src="https://i.scdn.co/image/ab67616d0000b2735128411b762e66c4d2069823" width="120" height="120" alt="" /></a><br /><sub><b>Rail Spirits</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kpop-idol-dress-up"><img src="https://i.scdn.co/image/ab67616d0000b273413cdf13e39b2cc031c43b08" width="120" height="120" alt="" /></a><br /><sub><b>Kpop idol Dress Up</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/teardown-rally"><img src="https://i.scdn.co/image/ab67616d0000b273d44f47d0d17e7b2b70776df0" width="120" height="120" alt="" /></a><br /><sub><b>Teardown: Rally</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bowling-mayhem"><img src="https://i.scdn.co/image/ab67616d0000b273e2a5cf3b56ad08af103e7da1" width="120" height="120" alt="" /></a><br /><sub><b>Bowling Mayhem</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-the-shadowgrapher"><img src="https://i.scdn.co/image/ab67616d0000b273b812e593bff0dc6de3ff5b93" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: The Shadowgrapher</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/possessed-by-fate"><img src="https://i.scdn.co/image/ab67616d0000b273dd566eddd3d7fc51af7aeb84" width="120" height="120" alt="" /></a><br /><sub><b>Possessed By Fate</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (361,052 games).
+More in **[missing/](missing/README.md)** (359,990 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,138 soundtracks &middot; last updated 2026-12-17T05:55:53.747Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,138 soundtracks &middot; last updated 2026-12-17T06:41:06.332Z</sub>
