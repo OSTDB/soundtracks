@@ -10736,6 +10736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homonculus | 395627 | [395627-homonculus.json](./395627-homonculus.json) |
 | Homoworld | 361387 | [361387-homoworld.json](./361387-homoworld.json) |
 | Homuha no X 1.5: Sukisuki Date Daisakusen | 59020 | [59020-homuha-no-x-1-5-sukisuki-date-daisakusen.json](./59020-homuha-no-x-1-5-sukisuki-date-daisakusen.json) |
+| Homunculeye: Seer's Ascent | 435970 | [435970-homunculeye-seers-ascent.json](./435970-homunculeye-seers-ascent.json) |
 | Homunculus | 255669 | [255669-homunculus.json](./255669-homunculus.json) |
 | Homunculus | 319807 | [319807-homunculus.json](./319807-homunculus.json) |
 | Homunculus Hotel | 192268 | [192268-homunculus-hotel.json](./192268-homunculus-hotel.json) |
@@ -11877,6 +11878,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hostile Terrain | 308319 | [308319-hostile-terrain.json](./308319-hostile-terrain.json) |
 | Hostile User Interface | 112794 | [112794-hostile-user-interface.json](./112794-hostile-user-interface.json) |
 | Hostile Waters | 308449 | [308449-hostile-waters.json](./308449-hostile-waters.json) |
+| Hostile Work Environment | 435964 | [435964-hostile-work-environment.json](./435964-hostile-work-environment.json) |
 | Hosting Simulator: 2026 | 406312 | [406312-hosting-simulator-2026.json](./406312-hosting-simulator-2026.json) |
 | Hostlight | 197465 | [197465-hostlight.json](./197465-hostlight.json) |
 | Hostyle | 397700 | [397700-hostyle.json](./397700-hostyle.json) |
