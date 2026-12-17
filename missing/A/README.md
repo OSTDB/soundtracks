@@ -3099,6 +3099,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ace of Gifts | 310537 | [310537-ace-of-gifts.json](./310537-ace-of-gifts.json) |
 | Ace of Hearts | 98902 | [98902-ace-of-hearts.json](./98902-ace-of-hearts.json) |
 | Ace of Jackpot | 285085 | [285085-ace-of-jackpot.json](./285085-ace-of-jackpot.json) |
+| Ace of Jianghu | 435975 | [435975-ace-of-jianghu.json](./435975-ace-of-jianghu.json) |
 | Ace of Protectors | 34558 | [34558-ace-of-protectors.json](./34558-ace-of-protectors.json) |
 | Ace of Rope | 177475 | [177475-ace-of-rope.json](./177475-ace-of-rope.json) |
 | Ace of Seafood | 33309 | [33309-ace-of-seafood.json](./33309-ace-of-seafood.json) |
@@ -7796,6 +7797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alice: An Interactive Museum | 74064 | [74064-alice-an-interactive-museum.json](./74064-alice-an-interactive-museum.json) |
 | Alice: Asylum | 82393 | [82393-alice-asylum.json](./82393-alice-asylum.json) |
 | Alice: Dark Fairytale | 174656 | [174656-alice-dark-fairytale.json](./174656-alice-dark-fairytale.json) |
+| Alice: Defense | 435921 | [435921-alice-defense.json](./435921-alice-defense.json) |
 | Alice: Madness Returns - Ultimate Edition | 99962 | [99962-alice-madness-returns-ultimate-edition.json](./99962-alice-madness-returns-ultimate-edition.json) |
 | Alice! | 186324 | [186324-alice.json](./186324-alice.json) |
 | Alice's 1997 | 315592 | [315592-alices-1997.json](./315592-alices-1997.json) |
