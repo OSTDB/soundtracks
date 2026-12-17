@@ -1508,7 +1508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: The Sacrifice | 103321 | [103321-warframe-the-sacrifice.json](./103321-warframe-the-sacrifice.json) |
 | Warframe: The Second Dream | 198413 | [198413-warframe-the-second-dream.json](./198413-warframe-the-second-dream.json) |
 | Warframe: The Seven Crimes of Kullervo | 263491 | [263491-warframe-the-seven-crimes-of-kullervo.json](./263491-warframe-the-seven-crimes-of-kullervo.json) |
-| Warframe: The Shadowgrapher | 420948 | [420948-warframe-the-shadowgrapher.json](./420948-warframe-the-shadowgrapher.json) |
 | Warframe: The Vallis Undermind | 374217 | [374217-warframe-the-vallis-undermind.json](./374217-warframe-the-vallis-undermind.json) |
 | Warframe: The War Within | 198429 | [198429-warframe-the-war-within.json](./198429-warframe-the-war-within.json) |
 | Warframe: Valkyr Prime Access Pack | 26083 | [26083-warframe-valkyr-prime-access-pack.json](./26083-warframe-valkyr-prime-access-pack.json) |
