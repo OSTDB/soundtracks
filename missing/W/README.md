@@ -3613,6 +3613,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weird Shit is Going to Happen | 240960 | [240960-weird-shit-is-going-to-happen.json](./240960-weird-shit-is-going-to-happen.json) |
 | Weird Simulator | 186470 | [186470-weird-simulator.json](./186470-weird-simulator.json) |
 | Weird Store | 252135 | [252135-weird-store.json](./252135-weird-store.json) |
+| Weird Summer: The Sunken Crown | 435930 | [435930-weird-summer-the-sunken-crown.json](./435930-weird-summer-the-sunken-crown.json) |
 | Weird War: The Unknown Episode of World War II | 129543 | [129543-weird-war-the-unknown-episode-of-world-war-ii.json](./129543-weird-war-the-unknown-episode-of-world-war-ii.json) |
 | Weird Water World | 409629 | [409629-weird-water-world.json](./409629-weird-water-world.json) |
 | Weird West: Definitive Edition | 250504 | [250504-weird-west-definitive-edition.json](./250504-weird-west-definitive-edition.json) |
@@ -6041,6 +6042,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildfrost | 200899 | [200899-wildfrost.json](./200899-wildfrost.json) |
 | Wildheart Gourmet | 356753 | [356753-wildheart-gourmet.json](./356753-wildheart-gourmet.json) |
 | Wildhollow | 25496 | [25496-wildhollow.json](./25496-wildhollow.json) |
+| Wildillion | 435922 | [435922-wildillion.json](./435922-wildillion.json) |
 | WildIsland | 129038 | [129038-wildisland.json](./129038-wildisland.json) |
 | Wildixir | 418845 | [418845-wildixir.json](./418845-wildixir.json) |
 | Wildkeepers Rising | 324076 | [324076-wildkeepers-rising.json](./324076-wildkeepers-rising.json) |
@@ -10385,6 +10387,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wumbo's Adventure | 102750 | [102750-wumbos-adventure.json](./102750-wumbos-adventure.json) |
 | Wumbrik | 360868 | [360868-wumbrik.json](./360868-wumbrik.json) |
 | Wúmián Yèqǔ | 149799 | [149799-wumian-yequ.json](./149799-wumian-yequ.json) |
+| Wúmíngzhě | 435931 | [435931-wumingzhe.json](./435931-wumingzhe.json) |
 | Wummsen Village | 361118 | [361118-wummsen-village.json](./361118-wummsen-village.json) |
 | Wumpus | 61029 | [61029-wumpus.json](./61029-wumpus.json) |
 | Wunder: The Double-sided Deckbuilder | 391435 | [391435-wunder-the-double-sided-deckbuilder.json](./391435-wunder-the-double-sided-deckbuilder.json) |
