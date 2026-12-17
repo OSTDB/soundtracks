@@ -290,7 +290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valden Saga | 250694 | [250694-valden-saga.json](./250694-valden-saga.json) |
 | Valdis | 361991 | [361991-valdis.json](./361991-valdis.json) |
 | Valdis | 377296 | [377296-valdis.json](./377296-valdis.json) |
-| Valdrys | 418391 | [418391-valdrys.json](./418391-valdrys.json) |
 | Vale | 263012 | [263012-vale.json](./263012-vale.json) |
 | Vale | 304641 | [304641-vale.json](./304641-vale.json) |
 | Vale's Echo | 373588 | [373588-vales-echo.json](./373588-vales-echo.json) |
@@ -1413,7 +1412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vektropolis | 64782 | [64782-vektropolis.json](./64782-vektropolis.json) |
 | VekWars | 135009 | [135009-vekwars.json](./135009-vekwars.json) |
 | Vela | 176740 | [176740-vela.json](./176740-vela.json) |
-| Velada StreamHub | 418280 | [418280-velada-streamhub.json](./418280-velada-streamhub.json) |
 | Velana Adventures: Chapter I | 335348 | [335348-velana-adventures-chapter-i.json](./335348-velana-adventures-chapter-i.json) |
 | Velanit: The Forgotten Cottage | 403019 | [403019-velanit-the-forgotten-cottage.json](./403019-velanit-the-forgotten-cottage.json) |
 | Velarune | 263721 | [263721-velarune.json](./263721-velarune.json) |
@@ -1803,7 +1801,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vertex Dispenser | 15133 | [15133-vertex-dispenser.json](./15133-vertex-dispenser.json) |
 | Vertex Rush | 243480 | [243480-vertex-rush.json](./243480-vertex-rush.json) |
 | Vertex Vortex Remix Cortex | 65076 | [65076-vertex-vortex-remix-cortex.json](./65076-vertex-vortex-remix-cortex.json) |
-| Vertex-1: Ainia | 418523 | [418523-vertex-1-ainia.json](./418523-vertex-1-ainia.json) |
 | Verti-Go Home! | 118690 | [118690-verti-go-home.json](./118690-verti-go-home.json) |
 | Vertiball | 86123 | [86123-vertiball.json](./86123-vertiball.json) |
 | Vertical Adventure: Jump, Die, Retry | 207857 | [207857-vertical-adventure-jump-die-retry.json](./207857-vertical-adventure-jump-die-retry.json) |
@@ -1856,7 +1853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Verum Titan | 412684 | [412684-verum-titan.json](./412684-verum-titan.json) |
 | Verve | 311220 | [311220-verve.json](./311220-verve.json) |
 | Verwandlung | 230004 | [230004-verwandlung.json](./230004-verwandlung.json) |
-| VerX | 418099 | [418099-verx.json](./418099-verx.json) |
 | Very Bad Company | 196617 | [196617-very-bad-company.json](./196617-very-bad-company.json) |
 | Very Bad Dreams | 269860 | [269860-very-bad-dreams.json](./269860-very-bad-dreams.json) |
 | Very Busy Business Owner | 433923 | [433923-very-busy-business-owner.json](./433923-very-busy-business-owner.json) |
@@ -1928,7 +1924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vestige of V'othlog | 277095 | [277095-vestige-of-vothlog.json](./277095-vestige-of-vothlog.json) |
 | Vestiges | 144694 | [144694-vestiges.json](./144694-vestiges.json) |
 | Vestiges: Fallen Tribes | 273566 | [273566-vestiges-fallen-tribes.json](./273566-vestiges-fallen-tribes.json) |
-| Vestigia | 417980 | [417980-vestigia.json](./417980-vestigia.json) |
 | Vestigia: Joust | 364706 | [364706-vestigia-joust.json](./364706-vestigia-joust.json) |
 | Vestigial | 233325 | [233325-vestigial.json](./233325-vestigial.json) |
 | Vestigios | 414032 | [414032-vestigios.json](./414032-vestigios.json) |
@@ -2566,7 +2561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Villages & Dungeons | 344054 | [344054-villages-and-dungeons.json](./344054-villages-and-dungeons.json) |
 | Villaging | 249906 | [249906-villaging.json](./249906-villaging.json) |
 | Villain Academy | 379694 | [379694-villain-academy.json](./379694-villain-academy.json) |
-| Villain Boys: Date the Dark Side | 418321 | [418321-villain-boys-date-the-dark-side.json](./418321-villain-boys-date-the-dark-side.json) |
 | Villain Master: Dead or Alive | 197356 | [197356-villain-master-dead-or-alive.json](./197356-villain-master-dead-or-alive.json) |
 | Villain Project | 225638 | [225638-villain-project.json](./225638-villain-project.json) |
 | Villain Rehabilitation | 181621 | [181621-villain-rehabilitation.json](./181621-villain-rehabilitation.json) |
@@ -2641,7 +2635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vineyard Valley | 247328 | [247328-vineyard-valley.json](./247328-vineyard-valley.json) |
 | Vinhomes Metropolis VR Interior | 105009 | [105009-vinhomes-metropolis-vr-interior.json](./105009-vinhomes-metropolis-vr-interior.json) |
 | Vinios | 118107 | [118107-vinios.json](./118107-vinios.json) |
-| Vinland 1000 | 418116 | [418116-vinland-1000.json](./418116-vinland-1000.json) |
 | Vinland Tales | 324719 | [324719-vinland-tales.json](./324719-vinland-tales.json) |
 | Vinni Pukh i vse, vse, vse | 325045 | [325045-vinni-pukh-i-vse-vse-vse.json](./325045-vinni-pukh-i-vse-vse-vse.json) |
 | Vinnie Vole's Existential Nightmare | 63367 | [63367-vinnie-voles-existential-nightmare.json](./63367-vinnie-voles-existential-nightmare.json) |
@@ -3301,8 +3294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vista Game Box | 84396 | [84396-vista-game-box.json](./84396-vista-game-box.json) |
 | Vista Golf | 95551 | [95551-vista-golf.json](./95551-vista-golf.json) |
 | Vista Golf Rivals | 106982 | [106982-vista-golf-rivals.json](./106982-vista-golf-rivals.json) |
-| Vista Quest | 418079 | [418079-vista-quest.json](./418079-vista-quest.json) |
-| Vista Quest 2 | 418083 | [418083-vista-quest-2.json](./418083-vista-quest-2.json) |
 | Vista World | 244372 | [244372-vista-world.json](./244372-vista-world.json) |
 | Visual DOS 2024 | 364528 | [364528-visual-dos-2024.json](./364528-visual-dos-2024.json) |
 | Visual DOS: Integer Overflow | 364520 | [364520-visual-dos-integer-overflow.json](./364520-visual-dos-integer-overflow.json) |
@@ -3424,7 +3415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ViViD | 61070 | [61070-vivid.json](./61070-vivid.json) |
 | Vivid Army | 389485 | [389485-vivid-army.json](./389485-vivid-army.json) |
 | Vivid Conceptions | 93152 | [93152-vivid-conceptions.json](./93152-vivid-conceptions.json) |
-| Vivid Days | 418076 | [418076-vivid-days.json](./418076-vivid-days.json) |
 | Vivid Dolls | 306823 | [306823-vivid-dolls.json](./306823-vivid-dolls.json) |
 | Vivid Intrusion | 399379 | [399379-vivid-intrusion.json](./399379-vivid-intrusion.json) |
 | Vivid Knight | 148301 | [148301-vivid-knight.json](./148301-vivid-knight.json) |
@@ -3621,7 +3611,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Drift | 372522 | [372522-void-drift.json](./372522-void-drift.json) |
 | Void Dungeon | 322694 | [322694-void-dungeon.json](./322694-void-dungeon.json) |
 | Void Eagle | 215671 | [215671-void-eagle.json](./215671-void-eagle.json) |
-| Void Eaters | 418415 | [418415-void-eaters.json](./418415-void-eaters.json) |
 | Void Echo | 333258 | [333258-void-echo.json](./333258-void-echo.json) |
 | Void Eclipse | 126372 | [126372-void-eclipse.json](./126372-void-eclipse.json) |
 | Void Encounter | 172185 | [172185-void-encounter.json](./172185-void-encounter.json) |
@@ -3806,8 +3795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidstepper | 384035 | [384035-voidstepper.json](./384035-voidstepper.json) |
 | Voidstorm | 309549 | [309549-voidstorm.json](./309549-voidstorm.json) |
 | Voidtrain | 123925 | [123925-voidtrain.json](./123925-voidtrain.json) |
-| Voidtrain: Big Catch | 418237 | [418237-voidtrain-big-catch.json](./418237-voidtrain-big-catch.json) |
-| Voidtrain: Tour de Void | 418236 | [418236-voidtrain-tour-de-void.json](./418236-voidtrain-tour-de-void.json) |
 | Voidwalker | 278349 | [278349-voidwalker.json](./278349-voidwalker.json) |
 | Voidwalker | 385383 | [385383-voidwalker.json](./385383-voidwalker.json) |
 | VoidWalker: Call of Insomnia | 345080 | [345080-voidwalker-call-of-insomnia.json](./345080-voidwalker-call-of-insomnia.json) |
@@ -4075,7 +4062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vox Battles | 282026 | [282026-vox-battles.json](./282026-vox-battles.json) |
 | Vox in Tenebris | 349314 | [349314-vox-in-tenebris.json](./349314-vox-in-tenebris.json) |
 | Vox Manipuli | 365319 | [365319-vox-manipuli.json](./365319-vox-manipuli.json) |
-| Vox Populi II: 2026-2029 | 418822 | [418822-vox-populi-ii-2026-2029.json](./418822-vox-populi-ii-2026-2029.json) |
 | Vox Populi, Vox Dei | 242914 | [242914-vox-populi-vox-dei.json](./242914-vox-populi-vox-dei.json) |
 | Vox Populi: Australia 2025 | 371806 | [371806-vox-populi-australia-2025.json](./371806-vox-populi-australia-2025.json) |
 | Vox Populi: Brazil 2022 | 220522 | [220522-vox-populi-brazil-2022.json](./220522-vox-populi-brazil-2022.json) |
