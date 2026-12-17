@@ -830,7 +830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Japanese Level Design Collab | 381999 | [381999-japanese-level-design-collab.json](./381999-japanese-level-design-collab.json) |
 | Japanese Love | 349864 | [349864-japanese-love.json](./349864-japanese-love.json) |
 | Japanese Mah-jongg | 100711 | [100711-japanese-mah-jongg.json](./100711-japanese-mah-jongg.json) |
-| Japanese Mature: Sex Dreams | 418091 | [418091-japanese-mature-sex-dreams.json](./418091-japanese-mature-sex-dreams.json) |
 | Japanese Milf | 275436 | [275436-japanese-milf.json](./275436-japanese-milf.json) |
 | Japanese Money Simulator | 182596 | [182596-japanese-money-simulator.json](./182596-japanese-money-simulator.json) |
 | Japanese Neko-sama Escape: The Local Train | 207889 | [207889-japanese-neko-sama-escape-the-local-train.json](./207889-japanese-neko-sama-escape-the-local-train.json) |
@@ -1649,7 +1648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jewel Match: Winter Wonderland | 295053 | [295053-jewel-match-winter-wonderland.json](./295053-jewel-match-winter-wonderland.json) |
 | Jewel Match: Winter Wonderland 2 - Collector's Edition | 228045 | [228045-jewel-match-winter-wonderland-2-collectors-edition.json](./228045-jewel-match-winter-wonderland-2-collectors-edition.json) |
 | Jewel Matrix | 77763 | [77763-jewel-matrix.json](./77763-jewel-matrix.json) |
-| Jewel Miner Quest | 418002 | [418002-jewel-miner-quest.json](./418002-jewel-miner-quest.json) |
 | Jewel Mines | 146432 | [146432-jewel-mines.json](./146432-jewel-mines.json) |
 | Jewel Monsters | 213811 | [213811-jewel-monsters.json](./213811-jewel-monsters.json) |
 | Jewel of Arabia: Dreamers | 139124 | [139124-jewel-of-arabia-dreamers.json](./139124-jewel-of-arabia-dreamers.json) |
@@ -2924,7 +2922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jolly Riot | 113903 | [113903-jolly-riot.json](./113903-jolly-riot.json) |
 | Jolly Roger | 176828 | [176828-jolly-roger.json](./176828-jolly-roger.json) |
 | Jolly Rogers Pirates Rumble | 291530 | [291530-jolly-rogers-pirates-rumble.json](./291530-jolly-rogers-pirates-rumble.json) |
-| Jolly: Anniversary Edition | 418067 | [418067-jolly-anniversary-edition.json](./418067-jolly-anniversary-edition.json) |
 | Jolly's Hardcore Mod | 269866 | [269866-jollys-hardcore-mod.json](./269866-jollys-hardcore-mod.json) |
 | JollyRoll | 365318 | [365318-jollyroll.json](./365318-jollyroll.json) |
 | JollyWorld | 162408 | [162408-jollyworld.json](./162408-jollyworld.json) |
@@ -4140,7 +4137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junk Sec | 394901 | [394901-junk-sec.json](./394901-junk-sec.json) |
 | Junk Shop Telescope | 145475 | [145475-junk-shop-telescope.json](./145475-junk-shop-telescope.json) |
 | Junk Survivor | 246075 | [246075-junk-survivor.json](./246075-junk-survivor.json) |
-| Junk Trash Hop | 418036 | [418036-junk-trash-hop.json](./418036-junk-trash-hop.json) |
 | Junk Truck | 105461 | [105461-junk-truck.json](./105461-junk-truck.json) |
 | Junk-o-Tron | 402603 | [402603-junk-o-tron.json](./402603-junk-o-tron.json) |
 | Junk: The Legend of Junichi Kato | 164235 | [164235-junk-the-legend-of-junichi-kato.json](./164235-junk-the-legend-of-junichi-kato.json) |
