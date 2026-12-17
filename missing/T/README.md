@@ -3458,7 +3458,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teardown: Folkrace | 307673 | [307673-teardown-folkrace.json](./307673-teardown-folkrace.json) |
 | Teardown: Multiplayer | 393378 | [393378-teardown-multiplayer.json](./393378-teardown-multiplayer.json) |
 | Teardown: Quilez R0113R Robot | 407708 | [407708-teardown-quilez-r0113r-robot.json](./407708-teardown-quilez-r0113r-robot.json) |
-| Teardown: Rally | 420797 | [420797-teardown-rally.json](./420797-teardown-rally.json) |
 | Teardown: Relics of Barkuna | 407709 | [407709-teardown-relics-of-barkuna.json](./407709-teardown-relics-of-barkuna.json) |
 | Teardown: The Greenwash Gambit | 344647 | [344647-teardown-the-greenwash-gambit.json](./344647-teardown-the-greenwash-gambit.json) |
 | Teardown: Time Campers | 276809 | [276809-teardown-time-campers.json](./276809-teardown-time-campers.json) |
