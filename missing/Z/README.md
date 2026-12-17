@@ -355,6 +355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zap Lena World | 267607 | [267607-zap-lena-world.json](./267607-zap-lena-world.json) |
 | Zap Line : Connect the Ends Puzzle Game | 105915 | [105915-zap-line-connect-the-ends-puzzle-game.json](./105915-zap-line-connect-the-ends-puzzle-game.json) |
 | ZAP Master | 52073 | [52073-zap-master.json](./52073-zap-master.json) |
+| Zap Rat | 435968 | [435968-zap-rat.json](./435968-zap-rat.json) |
 | Zap to It! | 234893 | [234893-zap-to-it.json](./234893-zap-to-it.json) |
 | Zap Zap Zombie Cats | 99065 | [99065-zap-zap-zombie-cats.json](./99065-zap-zap-zombie-cats.json) |
 | Zap Zone | 30111 | [30111-zap-zone.json](./30111-zap-zone.json) |
