@@ -9983,6 +9983,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fobos | 79830 | [79830-fobos.json](./79830-fobos.json) |
 | Foc/us | 223677 | [223677-foc-us.json](./223677-foc-us.json) |
 | Focalpoint | 221653 | [221653-focalpoint.json](./221653-focalpoint.json) |
+| FOCOM: Forward Operations Commander | 436127 | [436127-focom-forward-operations-commander.json](./436127-focom-forward-operations-commander.json) |
 | Focumon | 397828 | [397828-focumon.json](./397828-focumon.json) |
 | Focus | 182941 | [182941-focus.json](./182941-focus.json) |
 | Focus | 238679 | [238679-focus.json](./238679-focus.json) |
@@ -10280,7 +10281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fool's Paradise | 293051 | [293051-fools-paradise.json](./293051-fools-paradise.json) |
 | Fool's Pub | 325264 | [325264-fools-pub.json](./325264-fools-pub.json) |
 | Foolball | 232603 | [232603-foolball.json](./232603-foolball.json) |
-| Foole's World | 419541 | [419541-fooles-world.json](./419541-fooles-world.json) |
 | Foolhearted | 390309 | [390309-foolhearted.json](./390309-foolhearted.json) |
 | FoolHut Pack: 3 games in 1 | 295123 | [295123-foolhut-pack-3-games-in-1.json](./295123-foolhut-pack-3-games-in-1.json) |
 | Fooling Dead | 392709 | [392709-fooling-dead.json](./392709-fooling-dead.json) |
