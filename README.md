@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,144" src="https://img.shields.io/badge/soundtracks-4%2C144-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,661" src="https://img.shields.io/badge/games-3%2C661-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 359,990" src="https://img.shields.io/badge/missing-359%2C990-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 359,393" src="https://img.shields.io/badge/missing-359%2C393-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ball-x-pit-risen-ballbylon"><img src="https://i.scdn.co/image/ab67616d0000b27364aeb4ba5e0cf0f24faf649f" width="120" height="120" alt="" /></a><br /><sub><b>Ball x Pit: Risen Ballbylon</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fluxwerks"><img src="https://i.scdn.co/image/ab67616d0000b2732e0ffd5bbffabfd353ff51ad" width="120" height="120" alt="" /></a><br /><sub><b>FluxWerks</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-iceblade-of-narin"><img src="https://i.scdn.co/image/ab67616d0000b2739b91de3daec156965d928a29" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: Iceblade of Narin</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mini-ninjas"><img src="https://i.scdn.co/image/ab67616d0000b27327ff72af08ece0c2d5d0ccf1" width="120" height="120" alt="" /></a><br /><sub><b>Mini Ninjas</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fooles-world"><img src="https://i.scdn.co/image/ab67616d0000b273efb1633cc8900ffc74bd7db1" width="120" height="120" alt="" /></a><br /><sub><b>Foole's World</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/welcome-to-victorville"><img src="https://i.scdn.co/image/ab67616d0000b2735a4f1ba0a51fc8cc3100e58f" width="120" height="120" alt="" /></a><br /><sub><b>Welcome to Victorville</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wrenny-lee-witch-for-hire"><img src="https://i.scdn.co/image/ab67616d0000b2735544ba2a98e2a4c4fb01d913" width="120" height="120" alt="" /></a><br /><sub><b>Wrenny Lee: Witch-for-Hire!</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nature-hike"><img src="https://i.scdn.co/image/ab67616d0000b27378c34581d659dc12ec8aa3fe" width="120" height="120" alt="" /></a><br /><sub><b>Nature Hike</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sea-monkeys"><img src="https://i.scdn.co/image/ab67616d0000b2732a02c24335ae63c38986e63c" width="120" height="120" alt="" /></a><br /><sub><b>Sea Monkeys</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dead-space"><img src="https://i.scdn.co/image/ab67616d0000b2730ac9aa7c74d7c95934486c8c" width="120" height="120" alt="" /></a><br /><sub><b>Dead Space</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/nightmare-neighborhood"><img src="https://i.scdn.co/image/ab67616d0000b2732a4e97960d854038e8abf2ab" width="120" height="120" alt="" /></a><br /><sub><b>Nightmare Neighborhood</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cold-dark"><img src="https://i.scdn.co/image/ab67616d0000b2731ebc5de4da246daeb58a941f" width="120" height="120" alt="" /></a><br /><sub><b>Cold Dark</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rail-spirits"><img src="https://i.scdn.co/image/ab67616d0000b2735128411b762e66c4d2069823" width="120" height="120" alt="" /></a><br /><sub><b>Rail Spirits</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kpop-idol-dress-up"><img src="https://i.scdn.co/image/ab67616d0000b273413cdf13e39b2cc031c43b08" width="120" height="120" alt="" /></a><br /><sub><b>Kpop idol Dress Up</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/teardown-rally"><img src="https://i.scdn.co/image/ab67616d0000b273d44f47d0d17e7b2b70776df0" width="120" height="120" alt="" /></a><br /><sub><b>Teardown: Rally</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bowling-mayhem"><img src="https://i.scdn.co/image/ab67616d0000b273e2a5cf3b56ad08af103e7da1" width="120" height="120" alt="" /></a><br /><sub><b>Bowling Mayhem</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-the-shadowgrapher"><img src="https://i.scdn.co/image/ab67616d0000b273b812e593bff0dc6de3ff5b93" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: The Shadowgrapher</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/possessed-by-fate"><img src="https://i.scdn.co/image/ab67616d0000b273dd566eddd3d7fc51af7aeb84" width="120" height="120" alt="" /></a><br /><sub><b>Possessed By Fate</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (359,990 games).
+More in **[missing/](missing/README.md)** (359,393 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,144 soundtracks &middot; last updated 2026-12-17T09:45:49.974Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,144 soundtracks &middot; last updated 2026-12-17T12:41:08.224Z</sub>
