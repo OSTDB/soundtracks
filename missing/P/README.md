@@ -5374,7 +5374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perspective | 148362 | [148362-perspective.json](./148362-perspective.json) |
 | Perspective | 80820 | [80820-perspective.json](./80820-perspective.json) |
 | Perspective Classic | 50318 | [50318-perspective-classic.json](./50318-perspective-classic.json) |
-| Perspective Remastered | 418395 | [418395-perspective-remastered.json](./418395-perspective-remastered.json) |
 | Perspectives: Aleppo-Helsinki | 75160 | [75160-perspectives-aleppo-helsinki.json](./75160-perspectives-aleppo-helsinki.json) |
 | Perspectives: Paradise | 115007 | [115007-perspectives-paradise.json](./115007-perspectives-paradise.json) |
 | Perspecto | 101276 | [101276-perspecto.json](./101276-perspecto.json) |
@@ -9240,7 +9239,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Pro Winter Sports | 243175 | [243175-pixel-pro-winter-sports.json](./243175-pixel-pro-winter-sports.json) |
 | Pixel Prom Pregnancy | 417740 | [417740-pixel-prom-pregnancy.json](./417740-pixel-prom-pregnancy.json) |
 | Pixel Punk | 252275 | [252275-pixel-punk.json](./252275-pixel-punk.json) |
-| Pixel Pup | 418423 | [418423-pixel-pup.json](./418423-pixel-pup.json) |
 | Pixel Pursuit | 43147 | [43147-pixel-pursuit.json](./43147-pixel-pursuit.json) |
 | Pixel Push Football | 240868 | [240868-pixel-push-football.json](./240868-pixel-push-football.json) |
 | Pixel Puzzle Collection | 110865 | [110865-pixel-puzzle-collection.json](./110865-pixel-puzzle-collection.json) |
