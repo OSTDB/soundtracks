@@ -4588,7 +4588,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sea Loot | 176275 | [176275-sea-loot.json](./176275-sea-loot.json) |
 | Sea Lords | 219950 | [219950-sea-lords.json](./219950-sea-lords.json) |
 | Sea Magic | 411961 | [411961-sea-magic.json](./411961-sea-magic.json) |
-| Sea Monkeys | 419846 | [419846-sea-monkeys.json](./419846-sea-monkeys.json) |
 | Sea Monster | 92823 | [92823-sea-monster.json](./92823-sea-monster.json) |
 | Sea Monster Attacks Hunter | 176446 | [176446-sea-monster-attacks-hunter.json](./176446-sea-monster-attacks-hunter.json) |
 | Sea Monster Simulator | 239987 | [239987-sea-monster-simulator.json](./239987-sea-monster-simulator.json) |
