@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T22:45:54.279Z",
-  "total_soundtracks": 4161,
+  "generated_at": "2026-12-17T23:15:54.917Z",
+  "total_soundtracks": 4162,
   "games": [
     {
       "igdb_id": 292844,
@@ -52062,6 +52062,20 @@
           "album_name": "Warhawk (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2tFlJ8HIVzwQ6Qy5DFH1s1",
           "apple_music_url": "https://music.apple.com/us/album/warhawk-original-video-game-soundtrack/1768797382",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 417248,
+      "game_name": "Warlord: Awaji",
+      "game_url": "https://ostdb.net/games/warlord-awaji",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c5622e364fb9fe979d93688",
+      "albums": [
+        {
+          "album_name": "Warlord: Awaji (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/52N2mw9C3wJKwk0067TBt5",
+          "apple_music_url": "https://music.apple.com/us/album/warlord-awaji-original-video-game-soundtrack/6807511598",
           "album_link_url": ""
         }
       ]
