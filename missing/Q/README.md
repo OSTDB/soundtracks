@@ -134,7 +134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qīngwā Tiào Mónǐqì | 114530 | [114530-qingwa-tiao-moniqi.json](./114530-qingwa-tiao-moniqi.json) |
 | Qinoto | 96130 | [96130-qinoto.json](./96130-qinoto.json) |
 | Qipa World-Hello Big Adventure | 111893 | [111893-qipa-world-hello-big-adventure.json](./111893-qipa-world-hello-big-adventure.json) |
-| Qisah Tactics: Prelude to Deliverance | 421237 | [421237-qisah-tactics-prelude-to-deliverance.json](./421237-qisah-tactics-prelude-to-deliverance.json) |
 | Qisah Tomang: Cycle Ends | 235989 | [235989-qisah-tomang-cycle-ends.json](./235989-qisah-tomang-cycle-ends.json) |
 | QiuQiu Town | 374612 | [374612-qiuqiu-town.json](./374612-qiuqiu-town.json) |
 | Qix | 12266 | [12266-qix.json](./12266-qix.json) |
@@ -837,7 +836,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen's Wish: The Conqueror | 109539 | [109539-queens-wish-the-conqueror.json](./109539-queens-wish-the-conqueror.json) |
 | Queen’s Wish: The Judgment | 387078 | [387078-queen-s-wish-the-judgment.json](./387078-queen-s-wish-the-judgment.json) |
 | Queenchantment | 192801 | [192801-queenchantment.json](./192801-queenchantment.json) |
-| Queendomia: Black & Pink | 421138 | [421138-queendomia-black-and-pink.json](./421138-queendomia-black-and-pink.json) |
 | Queenlash | 352161 | [352161-queenlash.json](./352161-queenlash.json) |
 | Queens | 242695 | [242695-queens.json](./242695-queens.json) |
 | Queens | 320636 | [320636-queens.json](./320636-queens.json) |
@@ -992,7 +990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest: The Adventure for the 6 Stones | 335751 | [335751-quest-the-adventure-for-the-6-stones.json](./335751-quest-the-adventure-for-the-6-stones.json) |
 | Quest? Quest! | 118643 | [118643-quest-quest.json](./118643-quest-quest.json) |
 | Quest64: Recompiled | 385279 | [385279-quest64-recompiled.json](./385279-quest64-recompiled.json) |
-| QuestAway | 421976 | [421976-questaway.json](./421976-questaway.json) |
 | QuestBall | 245019 | [245019-questball.json](./245019-questball.json) |
 | Questboard | 333914 | [333914-questboard.json](./333914-questboard.json) |
 | Quester | 197387 | [197387-quester.json](./197387-quester.json) |
