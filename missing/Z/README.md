@@ -1001,7 +1001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zepton | 134742 | [134742-zepton.json](./134742-zepton.json) |
 | ZEQ2 Lite | 209072 | [209072-zeq2-lite.json](./209072-zeq2-lite.json) |
 | ZerA Imperan Intrigue | 97246 | [97246-zera-imperan-intrigue.json](./97246-zera-imperan-intrigue.json) |
-| Zera-chan Puzzle: Pitatto Pair | 419859 | [419859-zera-chan-puzzle-pitatto-pair.json](./419859-zera-chan-puzzle-pitatto-pair.json) |
 | Zera: Myths Awaken | 115069 | [115069-zera-myths-awaken.json](./115069-zera-myths-awaken.json) |
 | Zera: Other Worlds | 124308 | [124308-zera-other-worlds.json](./124308-zera-other-worlds.json) |
 | Zerahypt | 47041 | [47041-zerahypt.json](./47041-zerahypt.json) |
@@ -2123,7 +2122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Shooting Star: Arcade | 227758 | [227758-zombie-shooting-star-arcade.json](./227758-zombie-shooting-star-arcade.json) |
 | Zombie Shot | 285581 | [285581-zombie-shot.json](./285581-zombie-shot.json) |
 | Zombie Shotgun Rampage | 188743 | [188743-zombie-shotgun-rampage.json](./188743-zombie-shotgun-rampage.json) |
-| Zombie Siege | 420653 | [420653-zombie-siege.json](./420653-zombie-siege.json) |
 | Zombie Siege City | 337750 | [337750-zombie-siege-city.json](./337750-zombie-siege-city.json) |
 | Zombie Simulator | 150278 | [150278-zombie-simulator.json](./150278-zombie-simulator.json) |
 | Zombie Skape | 84968 | [84968-zombie-skape.json](./84968-zombie-skape.json) |
@@ -2438,7 +2436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombs Royale | 101161 | [101161-zombs-royale.json](./101161-zombs-royale.json) |
 | Zombs.io | 76570 | [76570-zombs-io.json](./76570-zombs-io.json) |
 | Zombuds | 404357 | [404357-zombuds.json](./404357-zombuds.json) |
-| Zombuffoonery | 420634 | [420634-zombuffoonery.json](./420634-zombuffoonery.json) |
 | Zombusters | 50804 | [50804-zombusters.json](./50804-zombusters.json) |
 | Zombusters: Enhanced Edition | 184304 | [184304-zombusters-enhanced-edition.json](./184304-zombusters-enhanced-edition.json) |
 | Zombutcher | 379585 | [379585-zombutcher.json](./379585-zombutcher.json) |
