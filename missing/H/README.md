@@ -11797,7 +11797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Host Security Guard | 278641 | [278641-host-security-guard.json](./278641-host-security-guard.json) |
 | Host Security Guard | 280062 | [280062-host-security-guard.json](./280062-host-security-guard.json) |
 | Hostage | 184226 | [184226-hostage.json](./184226-hostage.json) |
-| Hostage Heart | 417565 | [417565-hostage-heart.json](./417565-hostage-heart.json) |
 | Hostage Negotiator | 87494 | [87494-hostage-negotiator.json](./87494-hostage-negotiator.json) |
 | HostageHub | 263988 | [263988-hostagehub.json](./263988-hostagehub.json) |
 | Hostages | 14900 | [14900-hostages.json](./14900-hostages.json) |
