@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T00:45:55.700Z",
-  "total_soundtracks": 4129,
+  "generated_at": "2026-12-17T00:55:56.872Z",
+  "total_soundtracks": 4130,
   "games": [
     {
       "igdb_id": 292844,
@@ -44060,6 +44060,20 @@
           "album_name": "Fight Songs: The Music of Team Fortress 2",
           "spotify_url": "https://open.spotify.com/album/4XbdQcRcywvBSp1cD7DgyO",
           "apple_music_url": "https://music.apple.com/us/album/fight-songs-the-music-of-team-fortress-2/1891388870",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 420797,
+      "game_name": "Teardown: Rally",
+      "game_url": "https://ostdb.net/games/teardown-rally",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d44f47d0d17e7b2b70776df0",
+      "albums": [
+        {
+          "album_name": "Teardown, Rally (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2vMNNyweGd8AEVn4XZtVzE",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
