@@ -1513,6 +1513,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Handle With Care.. | 330816 | [330816-handle-with-care.json](./330816-handle-with-care.json) |
 | Handlebar | 414270 | [414270-handlebar.json](./414270-handlebar.json) |
 | HandleIt | 370610 | [370610-handleit.json](./370610-handleit.json) |
+| Handler | 436106 | [436106-handler.json](./436106-handler.json) |
 | Handless Millionaire | 383473 | [383473-handless-millionaire.json](./383473-handless-millionaire.json) |
 | Handless show | 235580 | [235580-handless-show.json](./235580-handless-show.json) |
 | Handlime | 402439 | [402439-handlime.json](./402439-handlime.json) |
@@ -7656,6 +7657,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hey Duggee: The Big Badge App | 88593 | [88593-hey-duggee-the-big-badge-app.json](./88593-hey-duggee-the-big-badge-app.json) |
 | Hey Duggee: The Big Outdoor App | 88308 | [88308-hey-duggee-the-big-outdoor-app.json](./88308-hey-duggee-the-big-outdoor-app.json) |
 | Hey Duggee: We Love Animals | 96184 | [96184-hey-duggee-we-love-animals.json](./96184-hey-duggee-we-love-animals.json) |
+| Hey Kids! This Is Advertising! | 436152 | [436152-hey-kids-this-is-advertising.json](./436152-hey-kids-this-is-advertising.json) |
 | Hey Ma I'm a Dragon Now | 279586 | [279586-hey-ma-im-a-dragon-now.json](./279586-hey-ma-im-a-dragon-now.json) |
 | Hey Stranger! I Dare You to Love Me! | 212201 | [212201-hey-stranger-i-dare-you-to-love-me.json](./212201-hey-stranger-i-dare-you-to-love-me.json) |
 | Hey Tom! | 406972 | [406972-hey-tom.json](./406972-hey-tom.json) |
@@ -10354,6 +10356,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Holy Dungeon | 287577 | [287577-holy-dungeon.json](./287577-holy-dungeon.json) |
 | Holy Fire Meow Meow: Special Forces | 370182 | [370182-holy-fire-meow-meow-special-forces.json](./370182-holy-fire-meow-meow-special-forces.json) |
 | Holy Ghost Story | 229808 | [229808-holy-ghost-story.json](./229808-holy-ghost-story.json) |
+| Holy Grail | 436153 | [436153-holy-grail.json](./436153-holy-grail.json) |
 | Holy Grail for Dummies | 400327 | [400327-holy-grail-for-dummies.json](./400327-holy-grail-for-dummies.json) |
 | Holy Grain | 305778 | [305778-holy-grain.json](./305778-holy-grain.json) |
 | Holy Heroes | 309758 | [309758-holy-heroes.json](./309758-holy-heroes.json) |
