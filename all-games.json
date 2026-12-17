@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T14:45:55.364Z",
-  "total_soundtracks": 4147,
+  "generated_at": "2026-12-17T15:06:03.301Z",
+  "total_soundtracks": 4149,
   "games": [
     {
       "igdb_id": 292844,
@@ -32945,6 +32945,20 @@
       ]
     },
     {
+      "igdb_id": 418395,
+      "game_name": "Perspective Remastered",
+      "game_url": "https://ostdb.net/games/perspective-remastered",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737d2185ea9a96b864ee659b27",
+      "albums": [
+        {
+          "album_name": "Perspective Remastered (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1u4CvZb2qrGDpWrnIVxzx9",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 422169,
       "game_name": "Pew Pew Magic Wizard Fighter",
       "game_url": "https://ostdb.net/games/pew-pew-magic-wizard-fighter",
@@ -33260,6 +33274,20 @@
           "album_name": "Pixel Privateers (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1vdlMKTk1RZowGpmUksE15",
           "apple_music_url": "https://music.apple.com/us/album/pixel-privateers-original-soundtrack/1209719231",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 418423,
+      "game_name": "Pixel Pup",
+      "game_url": "https://ostdb.net/games/pixel-pup",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734db5fe3726b0803986a7a372",
+      "albums": [
+        {
+          "album_name": "Pixel Pup (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2VyUefenFnLMtRCTsRX3m0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
