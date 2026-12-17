@@ -36,7 +36,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | O---O | 148100 | [148100-o-o.json](./148100-o-o.json) |
 | O-Bot The Robot | 336608 | [336608-o-bot-the-robot.json](./336608-o-bot-the-robot.json) |
 | O-Bot The Robot 2 | 266225 | [266225-o-bot-the-robot-2.json](./266225-o-bot-the-robot-2.json) |
-| O-Bot The Robot: Re-Botted | 418740 | [418740-o-bot-the-robot-re-botted.json](./418740-o-bot-the-robot-re-botted.json) |
 | O-Box: Ball Shooter | 47170 | [47170-o-box-ball-shooter.json](./47170-o-box-ball-shooter.json) |
 | O-chan no Oekaki Logic | 186657 | [186657-o-chan-no-oekaki-logic.json](./186657-o-chan-no-oekaki-logic.json) |
 | O-chan no Oekaki Logic | 37561 | [37561-o-chan-no-oekaki-logic.json](./37561-o-chan-no-oekaki-logic.json) |
@@ -298,7 +297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscure Doubt | 117068 | [117068-obscure-doubt.json](./117068-obscure-doubt.json) |
 | Obscure Figures | 387648 | [387648-obscure-figures.json](./387648-obscure-figures.json) |
 | Obscure Horrors | 386684 | [386684-obscure-horrors.json](./386684-obscure-horrors.json) |
-| Obscure Legends: Curse of the Ring | 418191 | [418191-obscure-legends-curse-of-the-ring.json](./418191-obscure-legends-curse-of-the-ring.json) |
 | Obscure Realm | 74198 | [74198-obscure-realm.json](./74198-obscure-realm.json) |
 | Obscure: Dark Aura | 66408 | [66408-obscure-dark-aura.json](./66408-obscure-dark-aura.json) |
 | ObsCure: The Aftermath | 5080 | [5080-obscure-the-aftermath.json](./5080-obscure-the-aftermath.json) |
@@ -596,7 +594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Octet | 184249 | [184249-octet.json](./184249-octet.json) |
 | Octillery Vs. Collection | 399055 | [399055-octillery-vs-collection.json](./399055-octillery-vs-collection.json) |
 | Octillery Vs. Xi Jinping | 403276 | [403276-octillery-vs-xi-jinping.json](./403276-octillery-vs-xi-jinping.json) |
-| Octo Crank | 418589 | [418589-octo-crank.json](./418589-octo-crank.json) |
 | Octo Curse | 251015 | [251015-octo-curse.json](./251015-octo-curse.json) |
 | Octo Gravity | 104203 | [104203-octo-gravity.json](./104203-octo-gravity.json) |
 | Octo Vinctum: Saga of the Galactic Stardom War | 197124 | [197124-octo-vinctum-saga-of-the-galactic-stardom-war.json](./197124-octo-vinctum-saga-of-the-galactic-stardom-war.json) |
@@ -826,7 +823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odiumfloreo | 371823 | [371823-odiumfloreo.json](./371823-odiumfloreo.json) |
 | Odo Odo Oddity | 143676 | [143676-odo-odo-oddity.json](./143676-odo-odo-oddity.json) |
 | Odonata Augmenta: Rogue Dragonfly | 415314 | [415314-odonata-augmenta-rogue-dragonfly.json](./415314-odonata-augmenta-rogue-dragonfly.json) |
-| Odoru Daisousasen: The Game - Sensuikan ni Sennyuu Seyo! | 418271 | [418271-odoru-daisousasen-the-game-sensuikan-ni-sennyuu-seyo.json](./418271-odoru-daisousasen-the-game-sensuikan-ni-sennyuu-seyo.json) |
 | Odoru? Pokémon Ongakutai | 60055 | [60055-odoru-pokemon-ongakutai.json](./60055-odoru-pokemon-ongakutai.json) |
 | Odot Tamat On | 69955 | [69955-odot-tamat-on.json](./69955-odot-tamat-on.json) |
 | ODouzy!!! | 326176 | [326176-odouzy.json](./326176-odouzy.json) |
@@ -888,7 +884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of a Feather | 178515 | [178515-of-a-feather.json](./178515-of-a-feather.json) |
 | Of Ash and Dust | 313253 | [313253-of-ash-and-dust.json](./313253-of-ash-and-dust.json) |
 | Of Ash and Steel | 322389 | [322389-of-ash-and-steel.json](./322389-of-ash-and-steel.json) |
-| Of Ash and Steel: Shattered Faith | 418063 | [418063-of-ash-and-steel-shattered-faith.json](./418063-of-ash-and-steel-shattered-faith.json) |
 | Of Blades & Tails | 187655 | [187655-of-blades-and-tails.json](./187655-of-blades-and-tails.json) |
 | Of Blood and Descent | 317601 | [317601-of-blood-and-descent.json](./317601-of-blood-and-descent.json) |
 | Of Blood and Shadows | 183109 | [183109-of-blood-and-shadows.json](./183109-of-blood-and-shadows.json) |
@@ -1119,7 +1114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Official Formula One Racing | 77790 | [77790-official-formula-one-racing.json](./77790-official-formula-one-racing.json) |
 | Official Spacefarer Card Game | 279863 | [279863-official-spacefarer-card-game.json](./279863-official-spacefarer-card-game.json) |
 | Official Wicked Vixen Silicone Scramble | 169537 | [169537-official-wicked-vixen-silicone-scramble.json](./169537-official-wicked-vixen-silicone-scramble.json) |
-| Official Wicked Vixen: Whack-A-Dick Pro | 418723 | [418723-official-wicked-vixen-whack-a-dick-pro.json](./418723-official-wicked-vixen-whack-a-dick-pro.json) |
 | Offlands | 433271 | [433271-offlands.json](./433271-offlands.json) |
 | Offline | 216977 | [216977-offline.json](./216977-offline.json) |
 | Offline | 390174 | [390174-offline.json](./390174-offline.json) |
@@ -1657,7 +1651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Old World: Wrath of Gods | 330024 | [330024-old-world-wrath-of-gods.json](./330024-old-world-wrath-of-gods.json) |
 | Old Young: RPG Mini | 331922 | [331922-old-young-rpg-mini.json](./331922-old-young-rpg-mini.json) |
 | Old-Fashioned Way to Die | 246701 | [246701-old-fashioned-way-to-die.json](./246701-old-fashioned-way-to-die.json) |
-| Old-Timer | 417973 | [417973-old-timer.json](./417973-old-timer.json) |
 | Oldage | 72353 | [72353-oldage.json](./72353-oldage.json) |
 | Oldage: Tactics Online | 74823 | [74823-oldage-tactics-online.json](./74823-oldage-tactics-online.json) |
 | OldBerserker | 180760 | [180760-oldberserker.json](./180760-oldberserker.json) |
@@ -1712,7 +1705,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oliver & Company | 93103 | [93103-oliver-and-company.json](./93103-oliver-and-company.json) |
 | Oliver & Spike: Dimension Jumpers | 63894 | [63894-oliver-and-spike-dimension-jumpers.json](./63894-oliver-and-spike-dimension-jumpers.json) |
 | Oliver and Spike | 51660 | [51660-oliver-and-spike.json](./51660-oliver-and-spike.json) |
-| Oliver Renhelf | 418105 | [418105-oliver-renhelf.json](./418105-oliver-renhelf.json) |
 | Oliver's Crosswords | 133547 | [133547-olivers-crosswords.json](./133547-olivers-crosswords.json) |
 | Oliver's Last Run | 407076 | [407076-olivers-last-run.json](./407076-olivers-last-run.json) |
 | Oliver's Tale | 248502 | [248502-olivers-tale.json](./248502-olivers-tale.json) |
@@ -1947,7 +1939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omerta: City of Gangsters Bundle | 154701 | [154701-omerta-city-of-gangsters-bundle.json](./154701-omerta-city-of-gangsters-bundle.json) |
 | Omerta: City of Gangsters Gold Edition | 51863 | [51863-omerta-city-of-gangsters-gold-edition.json](./51863-omerta-city-of-gangsters-gold-edition.json) |
 | Omertà: Mafia Novel | 373539 | [373539-omerta-mafia-novel.json](./373539-omerta-mafia-novel.json) |
-| Omexyan | 418737 | [418737-omexyan.json](./418737-omexyan.json) |
 | OMFG: One Million Fatal Guns | 145435 | [145435-omfg-one-million-fatal-guns.json](./145435-omfg-one-million-fatal-guns.json) |
 | OMG HD Zombies! | 52643 | [52643-omg-hd-zombies.json](./52643-omg-hd-zombies.json) |
 | OMG Police: Car Chase TV Simulator | 147907 | [147907-omg-police-car-chase-tv-simulator.json](./147907-omg-police-car-chase-tv-simulator.json) |
@@ -2303,7 +2294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once Ever After | 111467 | [111467-once-ever-after.json](./111467-once-ever-after.json) |
 | Once First-Person Adventure | 277633 | [277633-once-first-person-adventure.json](./277633-once-first-person-adventure.json) |
 | Once Heroes | 110031 | [110031-once-heroes.json](./110031-once-heroes.json) |
-| Once Human: Isles of Abyss | 418499 | [418499-once-human-isles-of-abyss.json](./418499-once-human-isles-of-abyss.json) |
 | Once in a Blue Moon | 226163 | [226163-once-in-a-blue-moon.json](./226163-once-in-a-blue-moon.json) |
 | Once in a Lifetime | 209627 | [209627-once-in-a-lifetime.json](./209627-once-in-a-lifetime.json) |
 | Once in Flowerlake | 190188 | [190188-once-in-flowerlake.json](./190188-once-in-flowerlake.json) |
@@ -2620,7 +2610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Military Camp: Multiplayer Mode | 277370 | [277370-one-military-camp-multiplayer-mode.json](./277370-one-military-camp-multiplayer-mode.json) |
 | One Million Checkboxes | 307172 | [307172-one-million-checkboxes.json](./307172-one-million-checkboxes.json) |
 | One Million Cubes | 433238 | [433238-one-million-cubes.json](./433238-one-million-cubes.json) |
-| One Million Kisses | 417967 | [417967-one-million-kisses.json](./417967-one-million-kisses.json) |
 | One Million Miles | 223610 | [223610-one-million-miles.json](./223610-one-million-miles.json) |
 | One Million Stars | 333652 | [333652-one-million-stars.json](./333652-one-million-stars.json) |
 | One Million Worlds | 114599 | [114599-one-million-worlds.json](./114599-one-million-worlds.json) |
@@ -2628,7 +2617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Minute | 332372 | [332372-one-minute.json](./332372-one-minute.json) |
 | One minute of death | 112936 | [112936-one-minute-of-death.json](./112936-one-minute-of-death.json) |
 | One Minute To Close | 310005 | [310005-one-minute-to-close.json](./310005-one-minute-to-close.json) |
-| One Mistake | 418245 | [418245-one-mistake.json](./418245-one-mistake.json) |
 | One Monster RPG: Running out of slime | 121819 | [121819-one-monster-rpg-running-out-of-slime.json](./121819-one-monster-rpg-running-out-of-slime.json) |
 | One More Band | 435207 | [435207-one-more-band.json](./435207-one-more-band.json) |
 | One More Bounce | 260107 | [260107-one-more-bounce.json](./260107-one-more-bounce.json) |
@@ -3311,7 +3299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Online Retro Tennis | 156702 | [156702-online-retro-tennis.json](./156702-online-retro-tennis.json) |
 | Online Soccer Manager | 77576 | [77576-online-soccer-manager.json](./77576-online-soccer-manager.json) |
 | Online Sparkler | 151770 | [151770-online-sparkler.json](./151770-online-sparkler.json) |
-| Online Wife | 418817 | [418817-online-wife.json](./418817-online-wife.json) |
 | Online World Drifting Championships | 373672 | [373672-online-world-drifting-championships.json](./373672-online-world-drifting-championships.json) |
 | Online Yuki Gassen DX | 151778 | [151778-online-yuki-gassen-dx.json](./151778-online-yuki-gassen-dx.json) |
 | Online: 404 | 403155 | [403155-online-404.json](./403155-online-404.json) |
@@ -3598,7 +3585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oops Unit | 407632 | [407632-oops-unit.json](./407632-oops-unit.json) |
 | Oops You Started An Intergalactic War | 202020 | [202020-oops-you-started-an-intergalactic-war.json](./202020-oops-you-started-an-intergalactic-war.json) |
 | Oops, All Archers! | 263389 | [263389-oops-all-archers.json](./263389-oops-all-archers.json) |
-| Oops, All Tanks! | 417987 | [417987-oops-all-tanks.json](./417987-oops-all-tanks.json) |
 | Oops, I said Yes?! | 239870 | [239870-oops-i-said-yes.json](./239870-oops-i-said-yes.json) |
 | Oops! All Greyboxes! | 262548 | [262548-oops-all-greyboxes.json](./262548-oops-all-greyboxes.json) |
 | Oops! All Gyarus! | 294991 | [294991-oops-all-gyarus.json](./294991-oops-all-gyarus.json) |
@@ -3680,7 +3666,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Hunting XL | 265313 | [265313-open-hunting-xl.json](./265313-open-hunting-xl.json) |
 | Open in the Groove | 144393 | [144393-open-in-the-groove.json](./144393-open-in-the-groove.json) |
 | Open Kart | 61979 | [61979-open-kart.json](./61979-open-kart.json) |
-| Open Land | 418055 | [418055-open-land.json](./418055-open-land.json) |
 | Open Me! | 64291 | [64291-open-me.json](./64291-open-me.json) |
 | Open Mod | 173929 | [173929-open-mod.json](./173929-open-mod.json) |
 | Open Mortal | 113539 | [113539-open-mortal.json](./113539-open-mortal.json) |
@@ -4484,7 +4469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ordinary Human Game | 164653 | [164653-ordinary-human-game.json](./164653-ordinary-human-game.json) |
 | Ordinary Rooms | 253237 | [253237-ordinary-rooms.json](./253237-ordinary-rooms.json) |
 | Ordinary Stickman Goes For A Walk | 289245 | [289245-ordinary-stickman-goes-for-a-walk.json](./289245-ordinary-stickman-goes-for-a-walk.json) |
-| Ordinary Suspects | 418211 | [418211-ordinary-suspects.json](./418211-ordinary-suspects.json) |
 | Ordinary World the Video Game | 336192 | [336192-ordinary-world-the-video-game.json](./336192-ordinary-world-the-video-game.json) |
 | Ordinem | 114339 | [114339-ordinem.json](./114339-ordinem.json) |
 | Ordinem | 279146 | [279146-ordinem.json](./279146-ordinem.json) |
@@ -4605,7 +4589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ori and the Will of the Wisps: Collector's Edition | 136149 | [136149-ori-and-the-will-of-the-wisps-collectors-edition.json](./136149-ori-and-the-will-of-the-wisps-collectors-edition.json) |
 | Ori Collector's Edition | 138965 | [138965-ori-collectors-edition.json](./138965-ori-collectors-edition.json) |
 | Ori Hunter | 100442 | [100442-ori-hunter.json](./100442-ori-hunter.json) |
-| Ori, Ochi, Onoe. | 417959 | [417959-ori-ochi-onoe.json](./417959-ori-ochi-onoe.json) |
 | Ori: The Collection | 143447 | [143447-ori-the-collection.json](./143447-ori-the-collection.json) |
 | Oricmunch | 137472 | [137472-oricmunch.json](./137472-oricmunch.json) |
 | Orient Arcadia | 197331 | [197331-orient-arcadia.json](./197331-orient-arcadia.json) |
@@ -5461,7 +5444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out Board | 71935 | [71935-out-board.json](./71935-out-board.json) |
 | Out Fishing | 344699 | [344699-out-fishing.json](./344699-out-fishing.json) |
 | Out for Blood | 276380 | [276380-out-for-blood.json](./276380-out-for-blood.json) |
-| Out for Blood | 418660 | [418660-out-for-blood.json](./418660-out-for-blood.json) |
 | Out For Delivery | 152380 | [152380-out-for-delivery.json](./152380-out-for-delivery.json) |
 | Out From the White | 176452 | [176452-out-from-the-white.json](./176452-out-from-the-white.json) |
 | Out Here | 410555 | [410555-out-here.json](./410555-out-here.json) |
@@ -6376,7 +6358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overstimulacrum | 415461 | [415461-overstimulacrum.json](./415461-overstimulacrum.json) |
 | Overstorm | 267498 | [267498-overstorm.json](./267498-overstorm.json) |
 | Overstrike Arena | 235650 | [235650-overstrike-arena.json](./235650-overstrike-arena.json) |
-| Overstrum | 418786 | [418786-overstrum.json](./418786-overstrum.json) |
 | Oversynth | 401946 | [401946-oversynth.json](./401946-oversynth.json) |
 | Overtake | 94193 | [94193-overtake.json](./94193-overtake.json) |
 | OverTake: The Elite Challenge | 124295 | [124295-overtake-the-elite-challenge.json](./124295-overtake-the-elite-challenge.json) |
@@ -6514,7 +6495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Owlboy: Collector's Edition | 51858 | [51858-owlboy-collectors-edition.json](./51858-owlboy-collectors-edition.json) |
 | Owlboy: Limited Edition | 68672 | [68672-owlboy-limited-edition.json](./68672-owlboy-limited-edition.json) |
 | Owlen and the Spirits of the Past | 385084 | [385084-owlen-and-the-spirits-of-the-past.json](./385084-owlen-and-the-spirits-of-the-past.json) |
-| Owlen and the Starbound Mountain | 417922 | [417922-owlen-and-the-starbound-mountain.json](./417922-owlen-and-the-starbound-mountain.json) |
 | Owlen and the Whispering Woods | 396433 | [396433-owlen-and-the-whispering-woods.json](./396433-owlen-and-the-whispering-woods.json) |
 | Owlet's Embrace | 272485 | [272485-owlets-embrace.json](./272485-owlets-embrace.json) |
 | Owlette in the Sky | 359434 | [359434-owlette-in-the-sky.json](./359434-owlette-in-the-sky.json) |
