@@ -1564,6 +1564,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Okunoka Madness | 136462 | [136462-okunoka-madness.json](./136462-okunoka-madness.json) |
 | Okuplok Slaughter Map | 144389 | [144389-okuplok-slaughter-map.json](./144389-okuplok-slaughter-map.json) |
 | Okuri | 286131 | [286131-okuri.json](./286131-okuri.json) |
+| Okuri | 436150 | [436150-okuri.json](./436150-okuri.json) |
 | Okuri Inu | 104968 | [104968-okuri-inu.json](./104968-okuri-inu.json) |
 | Ol' No Name | 273734 | [273734-ol-no-name.json](./273734-ol-no-name.json) |
 | Ola! Borijin Hore Yuke! Brazil | 291707 | [291707-ola-borijin-hore-yuke-brazil.json](./291707-ola-borijin-hore-yuke-brazil.json) |
