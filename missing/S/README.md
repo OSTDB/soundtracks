@@ -15880,6 +15880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slots of the Season | 147975 | [147975-slots-of-the-season.json](./147975-slots-of-the-season.json) |
 | Slots Royale: 777 Casino Games | 231072 | [231072-slots-royale-777-casino-games.json](./231072-slots-royale-777-casino-games.json) |
 | Slots: Pharaoh's Way Casino | 232358 | [232358-slots-pharaohs-way-casino.json](./232358-slots-pharaohs-way-casino.json) |
+| Slotsmith | 436142 | [436142-slotsmith.json](./436142-slotsmith.json) |
 | SlotsNStocks | 399718 | [399718-slotsnstocks.json](./399718-slotsnstocks.json) |
 | Slotter Chou Mania: Antonio Inoki ga Genki ni Suru Pachi-Slot Ki | 77014 | [77014-slotter-chou-mania-antonio-inoki-ga-genki-ni-suru-pachi-slot-ki.json](./77014-slotter-chou-mania-antonio-inoki-ga-genki-ni-suru-pachi-slot-ki.json) |
 | Slotter Mania 2 | 98867 | [98867-slotter-mania-2.json](./98867-slotter-mania-2.json) |
@@ -15990,6 +15991,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SlumberspaVIE: Visual Interactive Experience | 224861 | [224861-slumberspavie-visual-interactive-experience.json](./224861-slumberspavie-visual-interactive-experience.json) |
 | Slumhack | 171198 | [171198-slumhack.json](./171198-slumhack.json) |
 | Slumlord Simulator | 75629 | [75629-slumlord-simulator.json](./75629-slumlord-simulator.json) |
+| Slump Terror Hotel | 436163 | [436163-slump-terror-hotel.json](./436163-slump-terror-hotel.json) |
 | Slumpunk | 382505 | [382505-slumpunk.json](./382505-slumpunk.json) |
 | Slums of Tetsoidea | 186820 | [186820-slums-of-tetsoidea.json](./186820-slums-of-tetsoidea.json) |
 | slurdgery | 307523 | [307523-slurdgery.json](./307523-slurdgery.json) |
@@ -20597,6 +20599,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sons of Anarchy: The Prospect | 360487 | [360487-sons-of-anarchy-the-prospect.json](./360487-sons-of-anarchy-the-prospect.json) |
 | Sons of Eye Championship | 132006 | [132006-sons-of-eye-championship.json](./132006-sons-of-eye-championship.json) |
 | Sons of Liberty | 70013 | [70013-sons-of-liberty.json](./70013-sons-of-liberty.json) |
+| Sons of Mercury | 436102 | [436102-sons-of-mercury.json](./436102-sons-of-mercury.json) |
 | Sons of Odin | 346570 | [346570-sons-of-odin.json](./346570-sons-of-odin.json) |
 | Sons of Poseidon | 379800 | [379800-sons-of-poseidon.json](./379800-sons-of-poseidon.json) |
 | Sons of Ra | 120889 | [120889-sons-of-ra.json](./120889-sons-of-ra.json) |
