@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T01:35:54.679Z",
-  "total_soundtracks": 4131,
+  "generated_at": "2026-12-17T02:45:53.675Z",
+  "total_soundtracks": 4132,
   "games": [
     {
       "igdb_id": 292844,
@@ -24189,7 +24189,7 @@
         {
           "album_name": "Kpop Idol Dress Up (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5QM9qNM0qpK4Xota2B2MYN",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/kpop-idol-dress-up-original-videogame-soundtrack-ep/6814331484",
           "album_link_url": ""
         }
       ]
@@ -34677,6 +34677,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/raidou-remastered-the-mystery-of-the-soulless/1818244861?uo=4",
           "album_link_url": "https://album.link/i/1818244861"
+        }
+      ]
+    },
+    {
+      "igdb_id": 420413,
+      "game_name": "Rail Spirits",
+      "game_url": "https://ostdb.net/games/rail-spirits",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735128411b762e66c4d2069823",
+      "albums": [
+        {
+          "album_name": "Rail Spirits (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4ihoCJSm3ax2mpaEi4G03Y",
+          "apple_music_url": "https://music.apple.com/us/album/rail-spirits-original-game-soundtrack/1892291548",
+          "album_link_url": ""
         }
       ]
     },
