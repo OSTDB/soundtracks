@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T05:45:57.072Z",
-  "total_soundtracks": 4136,
+  "generated_at": "2026-12-17T05:56:00.512Z",
+  "total_soundtracks": 4138,
   "games": [
     {
       "igdb_id": 292844,
@@ -29547,6 +29547,20 @@
       ]
     },
     {
+      "igdb_id": 419812,
+      "game_name": "Nature Hike",
+      "game_url": "https://ostdb.net/games/nature-hike",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27378c34581d659dc12ec8aa3fe",
+      "albums": [
+        {
+          "album_name": "Nature Hike (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5t6QIZSUgor31ndI0U45GX",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6037,
       "game_name": "Naughty Bear: Panic in Paradise",
       "game_url": "https://ostdb.net/games/naughty-bear-panic-in-paradise",
@@ -53216,6 +53230,20 @@
           "album_name": "Wraith: The Oblivion - Afterlife (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/48cvpFJPI288Le5z5avwmN",
           "apple_music_url": "https://music.apple.com/us/album/wraith-the-oblivion-afterlife-original-soundtrack/1585090061",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 419807,
+      "game_name": "Wrenny Lee: Witch-for-Hire!",
+      "game_url": "https://ostdb.net/games/wrenny-lee-witch-for-hire",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735544ba2a98e2a4c4fb01d913",
+      "albums": [
+        {
+          "album_name": "Wrenny Lee: Witch-for-Hire! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79YVHVFJxrMGlkokITWRWE",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
