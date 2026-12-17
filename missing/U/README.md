@@ -2271,7 +2271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unearthed | 323765 | [323765-unearthed.json](./323765-unearthed.json) |
 | Unearthed | 75400 | [75400-unearthed.json](./75400-unearthed.json) |
 | Unearthed Arsenal | 80237 | [80237-unearthed-arsenal.json](./80237-unearthed-arsenal.json) |
-| Unearthed Memoirs | 419094 | [419094-unearthed-memoirs.json](./419094-unearthed-memoirs.json) |
 | Unearthed VR | 293379 | [293379-unearthed-vr.json](./293379-unearthed-vr.json) |
 | Unearthed: Trail of Ibn Battuta - Episode 1: Gold Edition | 30256 | [30256-unearthed-trail-of-ibn-battuta-episode-1-gold-edition.json](./30256-unearthed-trail-of-ibn-battuta-episode-1-gold-edition.json) |
 | Unearther | 326245 | [326245-unearther.json](./326245-unearther.json) |
@@ -3556,7 +3555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upon the Eldritch Planet | 261750 | [261750-upon-the-eldritch-planet.json](./261750-upon-the-eldritch-planet.json) |
 | Upper Ball | 239091 | [239091-upper-ball.json](./239091-upper-ball.json) |
 | Upper Gumtree | 319098 | [319098-upper-gumtree.json](./319098-upper-gumtree.json) |
-| Uppercase | 419562 | [419562-uppercase.json](./419562-uppercase.json) |
 | Uppercute | 336613 | [336613-uppercute.json](./336613-uppercute.json) |
 | Uppers | 53029 | [53029-uppers.json](./53029-uppers.json) |
 | Upperz | 102794 | [102794-upperz.json](./102794-upperz.json) |
