@@ -10140,6 +10140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greenhouse | 231738 | [231738-greenhouse.json](./231738-greenhouse.json) |
 | Greenhouse | 295073 | [295073-greenhouse.json](./295073-greenhouse.json) |
 | Greenhouse | 332315 | [332315-greenhouse.json](./332315-greenhouse.json) |
+| Greenhouse: Dead Sun | 435943 | [435943-greenhouse-dead-sun.json](./435943-greenhouse-dead-sun.json) |
 | Greenhouse: Schism | 377269 | [377269-greenhouse-schism.json](./377269-greenhouse-schism.json) |
 | Greenhouse: Tidy Up! | 416831 | [416831-greenhouse-tidy-up.json](./416831-greenhouse-tidy-up.json) |
 | Greenie - The Eccentric Egyptologist | 58515 | [58515-greenie-the-eccentric-egyptologist.json](./58515-greenie-the-eccentric-egyptologist.json) |
@@ -12421,6 +12422,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunjutsu | 408374 | [408374-gunjutsu.json](./408374-gunjutsu.json) |
 | Gunk | 126921 | [126921-gunk.json](./126921-gunk.json) |
 | Gunk | 404388 | [404388-gunk.json](./404388-gunk.json) |
+| Gunki | 435962 | [435962-gunki.json](./435962-gunki.json) |
 | Gunkid 99 | 116197 | [116197-gunkid-99.json](./116197-gunkid-99.json) |
 | GunKinger Bonanza | 22016 | [22016-gunkinger-bonanza.json](./22016-gunkinger-bonanza.json) |
 | Gunkour | 150085 | [150085-gunkour.json](./150085-gunkour.json) |
