@@ -10296,6 +10296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greyroad | 184856 | [184856-greyroad.json](./184856-greyroad.json) |
 | Greyskin | 214049 | [214049-greyskin.json](./214049-greyskin.json) |
 | GreySky&StarNavigator | 373689 | [373689-greysky-and-starnavigator.json](./373689-greysky-and-starnavigator.json) |
+| GreySpire | 435186 | [435186-greyspire.json](./435186-greyspire.json) |
 | Greystone | 92926 | [92926-greystone.json](./92926-greystone.json) |
 | Greystorm | 73557 | [73557-greystorm.json](./73557-greystorm.json) |
 | Grezzo 2 | 146678 | [146678-grezzo-2.json](./146678-grezzo-2.json) |
