@@ -1956,7 +1956,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warlord | 184287 | [184287-warlord.json](./184287-warlord.json) |
 | Warlord Arena: Evolution | 232318 | [232318-warlord-arena-evolution.json](./232318-warlord-arena-evolution.json) |
 | Warlord: Attrition | 117260 | [117260-warlord-attrition.json](./117260-warlord-attrition.json) |
-| Warlord: Awaji | 417248 | [417248-warlord-awaji.json](./417248-warlord-awaji.json) |
 | Warlord: Britannia | 199476 | [199476-warlord-britannia.json](./199476-warlord-britannia.json) |
 | WarLord: Edenui Churak | 220281 | [220281-warlord-edenui-churak.json](./220281-warlord-edenui-churak.json) |
 | Warlordocracy | 190023 | [190023-warlordocracy.json](./190023-warlordocracy.json) |
