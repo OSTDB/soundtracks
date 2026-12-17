@@ -22251,7 +22251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curse | 31822 | [31822-curse.json](./31822-curse.json) |
 | Curse | 4448 | [4448-curse.json](./4448-curse.json) |
 | Curse Ahoy! | 176305 | [176305-curse-ahoy.json](./176305-curse-ahoy.json) |
-| Curse at Twilight: Thief of Souls | 417770 | [417770-curse-at-twilight-thief-of-souls.json](./417770-curse-at-twilight-thief-of-souls.json) |
 | Curse at Twilight: Thief of Souls - Extended Edition | 417771 | [417771-curse-at-twilight-thief-of-souls-extended-edition.json](./417771-curse-at-twilight-thief-of-souls-extended-edition.json) |
 | Curse Bringer | 301714 | [301714-curse-bringer.json](./301714-curse-bringer.json) |
 | Curse Chapter: Dawnthief | 382365 | [382365-curse-chapter-dawnthief.json](./382365-curse-chapter-dawnthief.json) |
