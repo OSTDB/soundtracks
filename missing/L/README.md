@@ -6631,6 +6631,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Cities: Sandbox Update | 251574 | [251574-little-cities-sandbox-update.json](./251574-little-cities-sandbox-update.json) |
 | Little Cities: Snowy Islands DLC | 251572 | [251572-little-cities-snowy-islands-dlc.json](./251572-little-cities-snowy-islands-dlc.json) |
 | Little City | 9544 | [9544-little-city.json](./9544-little-city.json) |
+| Little Cleaner | 435194 | [435194-little-cleaner.json](./435194-little-cleaner.json) |
 | Little Climber | 174482 | [174482-little-climber.json](./174482-little-climber.json) |
 | Little Comet | 112597 | [112597-little-comet.json](./112597-little-comet.json) |
 | Little Corner Tea House | 327278 | [327278-little-corner-tea-house.json](./327278-little-corner-tea-house.json) |
@@ -8242,6 +8243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Long Long: A Snake Lies in the Past | 185353 | [185353-long-long-a-snake-lies-in-the-past.json](./185353-long-long-a-snake-lies-in-the-past.json) |
 | Long Loot the King | 127416 | [127416-long-loot-the-king.json](./127416-long-loot-the-king.json) |
 | Long Lost | 277321 | [277321-long-lost.json](./277321-long-lost.json) |
+| Long March | 435196 | [435196-long-march.json](./435196-long-march.json) |
 | Long Nardy | 264362 | [264362-long-nardy.json](./264362-long-nardy.json) |
 | Long Nights | 177732 | [177732-long-nights.json](./177732-long-nights.json) |
 | Long Nose Dog | 239425 | [239425-long-nose-dog.json](./239425-long-nose-dog.json) |
