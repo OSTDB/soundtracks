@@ -7617,7 +7617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iteriba: Olokun's Wrath | 255355 | [255355-iteriba-olokuns-wrath.json](./255355-iteriba-olokuns-wrath.json) |
 | Iterria Zone | 171609 | [171609-iterria-zone.json](./171609-iterria-zone.json) |
 | Iterum | 237231 | [237231-iterum.json](./237231-iterum.json) |
-| Iterum | 417961 | [417961-iterum.json](./417961-iterum.json) |
 | ITGmania | 297623 | [297623-itgmania.json](./297623-itgmania.json) |
 | Ithya: Magic Studies | 342482 | [342482-ithya-magic-studies.json](./342482-ithya-magic-studies.json) |
 | Itoi Shigesato no Bass Tsuri No. 1 | 3518 | [3518-itoi-shigesato-no-bass-tsuri-no-1.json](./3518-itoi-shigesato-no-bass-tsuri-no-1.json) |
