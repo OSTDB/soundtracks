@@ -287,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yandere Goth BDSM 7 | 371613 | [371613-yandere-goth-bdsm-7.json](./371613-yandere-goth-bdsm-7.json) |
 | Yandere Goth BDSM 8 | 372261 | [372261-yandere-goth-bdsm-8.json](./372261-yandere-goth-bdsm-8.json) |
 | Yandere Goth BDSM 9 | 372262 | [372262-yandere-goth-bdsm-9.json](./372262-yandere-goth-bdsm-9.json) |
-| Yandere Goth Boss 2: First Session | 418805 | [418805-yandere-goth-boss-2-first-session.json](./418805-yandere-goth-boss-2-first-session.json) |
 | Yandere Goth Boss: Valentine's Day | 338362 | [338362-yandere-goth-boss-valentines-day.json](./338362-yandere-goth-boss-valentines-day.json) |
 | Yandere Goth Delinquent Trouble 3 | 389805 | [389805-yandere-goth-delinquent-trouble-3.json](./389805-yandere-goth-delinquent-trouble-3.json) |
 | Yandere Goth Delinquent Trouble 4 | 389810 | [389810-yandere-goth-delinquent-trouble-4.json](./389810-yandere-goth-delinquent-trouble-4.json) |
@@ -591,7 +590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yes, No, Goodbye | 365359 | [365359-yes-no-goodbye.json](./365359-yes-no-goodbye.json) |
 | Yes, Sir | 284252 | [284252-yes-sir.json](./284252-yes-sir.json) |
 | Yes, the Queen is the Best! | 125522 | [125522-yes-the-queen-is-the-best.json](./125522-yes-the-queen-is-the-best.json) |
-| Yes, the Snow. | 418117 | [418117-yes-the-snow.json](./418117-yes-the-snow.json) |
 | Yes, Your Grace | 122729 | [122729-yes-your-grace.json](./122729-yes-your-grace.json) |
 | Yes, Your Grace: Snowfall | 252483 | [252483-yes-your-grace-snowfall.json](./252483-yes-your-grace-snowfall.json) |
 | Yes! PreCure 5 | 168328 | [168328-yes-precure-5.json](./168328-yes-precure-5.json) |
@@ -708,7 +706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yindy | 357150 | [357150-yindy.json](./357150-yindy.json) |
 | Yìnéng Chóngzǔ | 373704 | [373704-yineng-chongzu.json](./373704-yineng-chongzu.json) |
 | Yìnéng Dūshì | 368464 | [368464-yineng-dushi.json](./368464-yineng-dushi.json) |
-| Yīngtáo Xiǎowánzi | 417877 | [417877-yingtao-xiaowanzi.json](./417877-yingtao-xiaowanzi.json) |
 | Yīngxióng Qúnxiá Zhuàn | 120088 | [120088-yingxiong-qunxia-zhuan.json](./120088-yingxiong-qunxia-zhuan.json) |
 | Yīngxióng Tánshuō X: Guīlái | 156641 | [156641-yingxiong-tanshuo-x-guilai.json](./156641-yingxiong-tanshuo-x-guilai.json) |
 | Yīngyǔ Shā | 164237 | [164237-yingyu-sha.json](./164237-yingyu-sha.json) |
@@ -907,7 +904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokai Buster: Ruka no Daibouken | 38190 | [38190-yokai-buster-ruka-no-daibouken.json](./38190-yokai-buster-ruka-no-daibouken.json) |
 | Yokai Busters | 320225 | [320225-yokai-busters.json](./320225-yokai-busters.json) |
 | Yokai City | 282188 | [282188-yokai-city.json](./282188-yokai-city.json) |
-| Yokai Crossing | 417947 | [417947-yokai-crossing.json](./417947-yokai-crossing.json) |
 | Yokai Dungeon | 120563 | [120563-yokai-dungeon.json](./120563-yokai-dungeon.json) |
 | Yokai Goddess | 374851 | [374851-yokai-goddess.json](./374851-yokai-goddess.json) |
 | Yokai Hero | 244611 | [244611-yokai-hero.json](./244611-yokai-hero.json) |
@@ -1182,7 +1178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are Elon Musk | 403396 | [403396-you-are-elon-musk.json](./403396-you-are-elon-musk.json) |
 | You Are Empty | 54651 | [54651-you-are-empty.json](./54651-you-are-empty.json) |
 | You Are Empty: Absolute Edition | 414126 | [414126-you-are-empty-absolute-edition.json](./414126-you-are-empty-absolute-edition.json) |
-| You Are Family | 418531 | [418531-you-are-family.json](./418531-you-are-family.json) |
 | You Are Grounded | 370191 | [370191-you-are-grounded.json](./370191-you-are-grounded.json) |
 | You are Grounded! | 272062 | [272062-you-are-grounded.json](./272062-you-are-grounded.json) |
 | You Are Here | 114169 | [114169-you-are-here.json](./114169-you-are-here.json) |
@@ -2245,7 +2240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yummy Nuts | 150580 | [150580-yummy-nuts.json](./150580-yummy-nuts.json) |
 | Yummy Pancake Factory | 238287 | [238287-yummy-pancake-factory.json](./238287-yummy-pancake-factory.json) |
 | Yummy Tales 2 | 205023 | [205023-yummy-tales-2.json](./205023-yummy-tales-2.json) |
-| Yummy Yummy Cook Book | 417902 | [417902-yummy-yummy-cook-book.json](./417902-yummy-yummy-cook-book.json) |
 | Yummy Yummy Cooking Jam | 69279 | [69279-yummy-yummy-cooking-jam.json](./69279-yummy-yummy-cooking-jam.json) |
 | Yummyland Solitaire | 386122 | [386122-yummyland-solitaire.json](./386122-yummyland-solitaire.json) |
 | Yummyland Solitaire 2 | 386130 | [386130-yummyland-solitaire-2.json](./386130-yummyland-solitaire-2.json) |
