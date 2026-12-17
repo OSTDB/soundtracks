@@ -7442,6 +7442,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alder's Blood | 90277 | [90277-alders-blood.json](./90277-alders-blood.json) |
 | Alder's Blood: Definitive Edition | 173167 | [173167-alders-blood-definitive-edition.json](./173167-alders-blood-definitive-edition.json) |
 | Alder's Blood: Prologue | 129232 | [129232-alders-blood-prologue.json](./129232-alders-blood-prologue.json) |
+| Alderford | 436149 | [436149-alderford.json](./436149-alderford.json) |
 | Aldian of Ancients | 317384 | [317384-aldian-of-ancients.json](./317384-aldian-of-ancients.json) |
 | Aldo Again | 50087 | [50087-aldo-again.json](./50087-aldo-again.json) |
 | Aldo: Memory of the Kingdom | 318114 | [318114-aldo-memory-of-the-kingdom.json](./318114-aldo-memory-of-the-kingdom.json) |
@@ -11481,6 +11482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animal Anatomy VR | 377359 | [377359-animal-anatomy-vr.json](./377359-animal-anatomy-vr.json) |
 | Animal Appetite: Link | 411240 | [411240-animal-appetite-link.json](./411240-animal-appetite-link.json) |
 | Animal Arena | 274950 | [274950-animal-arena.json](./274950-animal-arena.json) |
+| Animal Avenue | 436117 | [436117-animal-avenue.json](./436117-animal-avenue.json) |
 | Animal Away Jam | 297651 | [297651-animal-away-jam.json](./297651-animal-away-jam.json) |
 | Animal Babies Puzzle | 222053 | [222053-animal-babies-puzzle.json](./222053-animal-babies-puzzle.json) |
 | Animal Babysister Fighter | 200474 | [200474-animal-babysister-fighter.json](./200474-animal-babysister-fighter.json) |
