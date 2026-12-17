@@ -1992,6 +1992,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2025: Battle for Fatherland | 72917 | [72917-2025-battle-for-fatherland.json](./72917-2025-battle-for-fatherland.json) |
 | 2025: Mosaic Retrospective | 396466 | [396466-2025-mosaic-retrospective.json](./396466-2025-mosaic-retrospective.json) |
 | 2025: Tobi | 328157 | [328157-2025-tobi.json](./328157-2025-tobi.json) |
+| 2026: Resisters | 435929 | [435929-2026-resisters.json](./435929-2026-resisters.json) |
 | 2027 | 213129 | [213129-2027.json](./213129-2027.json) |
 | 2029 Online | 27733 | [27733-2029-online.json](./27733-2029-online.json) |
 | 203 Game Pack | 273903 | [273903-203-game-pack.json](./273903-203-game-pack.json) |
