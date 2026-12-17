@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T18:15:56.589Z",
-  "total_soundtracks": 4156,
+  "generated_at": "2026-12-17T20:05:56.103Z",
+  "total_soundtracks": 4157,
   "games": [
     {
       "igdb_id": 292844,
@@ -42051,6 +42051,20 @@
         {
           "album_name": "Starbreak (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4hHU13zhAVp7euAGcLatDQ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 417642,
+      "game_name": "Starcraft",
+      "game_url": "https://ostdb.net/games/starcraft",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ecfbe57592649dfad8c709b0",
+      "albums": [
+        {
+          "album_name": "StarCraft Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2xbVEaxFjTkMDUuk3fSt0d",
           "apple_music_url": "",
           "album_link_url": ""
         }
