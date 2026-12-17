@@ -723,7 +723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Was Lost | 203245 | [203245-i-was-lost.json](./203245-i-was-lost.json) |
 | I was rebuilt | 415821 | [415821-i-was-rebuilt.json](./415821-i-was-rebuilt.json) |
 | I Was Seen as the Weakest Hero But I Can Secretly Edit the Metadata of the World?!? | 413410 | [413410-i-was-seen-as-the-weakest-hero-but-i-can-secretly-edit-the-metadata-of-the-world.json](./413410-i-was-seen-as-the-weakest-hero-but-i-can-secretly-edit-the-metadata-of-the-world.json) |
-| I Was Summoned to Another World, but All I Do Is Organize a Run-Down Village | 419235 | [419235-i-was-summoned-to-another-world-but-all-i-do-is-organize-a-run-down-village.json](./419235-i-was-summoned-to-another-world-but-all-i-do-is-organize-a-run-down-village.json) |
 | I Was the Cat | 240138 | [240138-i-was-the-cat.json](./240138-i-was-the-cat.json) |
 | I Was Trying to Make a Game, But My Dog Was Sitting On My Lap | 135924 | [135924-i-was-trying-to-make-a-game-but-my-dog-was-sitting-on-my-lap.json](./135924-i-was-trying-to-make-a-game-but-my-dog-was-sitting-on-my-lap.json) |
 | I Was Wrong | 207499 | [207499-i-was-wrong.json](./207499-i-was-wrong.json) |
@@ -954,7 +953,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I'm UFO | 340502 | [340502-im-ufo.json](./340502-im-ufo.json) |
 | I'm Yearning for a Train Journey | 266056 | [266056-im-yearning-for-a-train-journey.json](./266056-im-yearning-for-a-train-journey.json) |
 | I'm Your Host | 404584 | [404584-im-your-host.json](./404584-im-your-host.json) |
-| I'Max Shougi II | 419312 | [419312-imax-shougi-ii.json](./419312-imax-shougi-ii.json) |
 | I'mitation: The Eight Suicide Note | 132258 | [132258-imitation-the-eight-suicide-note.json](./132258-imitation-the-eight-suicide-note.json) |
 | I's Long Night | 271880 | [271880-is-long-night.json](./271880-is-long-night.json) |
 | I've Been Busy Being Dead | 182131 | [182131-ive-been-busy-being-dead.json](./182131-ive-been-busy-being-dead.json) |
@@ -1403,7 +1401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idaten Jump DS: Moero! Flame Kaiser | 124504 | [124504-idaten-jump-ds-moero-flame-kaiser.json](./124504-idaten-jump-ds-moero-flame-kaiser.json) |
 | Ide do szkoly | 318487 | [318487-ide-do-szkoly.json](./318487-ide-do-szkoly.json) |
 | Ide Yosuke Meijin no Shin Jissen Mahjong | 246575 | [246575-ide-yosuke-meijin-no-shin-jissen-mahjong.json](./246575-ide-yosuke-meijin-no-shin-jissen-mahjong.json) |
-| Ide Yosuke no Mahjong Kazoku | 419503 | [419503-ide-yosuke-no-mahjong-kazoku.json](./419503-ide-yosuke-no-mahjong-kazoku.json) |
 | Ide Yosuke no Mahjong Kazoku 2 | 319695 | [319695-ide-yosuke-no-mahjong-kazoku-2.json](./319695-ide-yosuke-no-mahjong-kazoku-2.json) |
 | Ide Yosuke no Mahjong Kyoushitsu | 354912 | [354912-ide-yosuke-no-mahjong-kyoushitsu.json](./354912-ide-yosuke-no-mahjong-kyoushitsu.json) |
 | Ide Yosuke no Mahjong Kyoushitsu GB | 65243 | [65243-ide-yosuke-no-mahjong-kyoushitsu-gb.json](./65243-ide-yosuke-no-mahjong-kyoushitsu-gb.json) |
@@ -1470,7 +1467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Armada | 156750 | [156750-idle-armada.json](./156750-idle-armada.json) |
 | Idle Army Base | 135406 | [135406-idle-army-base.json](./135406-idle-army-base.json) |
 | Idle Asterix | 347940 | [347940-idle-asterix.json](./347940-idle-asterix.json) |
-| Idle Asteroids | 419194 | [419194-idle-asteroids.json](./419194-idle-asteroids.json) |
 | Idle Awakening: Mages Path | 346654 | [346654-idle-awakening-mages-path.json](./346654-idle-awakening-mages-path.json) |
 | Idle Awards 2 | 101701 | [101701-idle-awards-2.json](./101701-idle-awards-2.json) |
 | Idle Badger | 378007 | [378007-idle-badger.json](./378007-idle-badger.json) |
@@ -1975,7 +1971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol Janshi R: Janguru Project | 248627 | [248627-idol-janshi-r-janguru-project.json](./248627-idol-janshi-r-janguru-project.json) |
 | Idol Janshi Suchi-Pai III Remix | 98808 | [98808-idol-janshi-suchi-pai-iii-remix.json](./98808-idol-janshi-suchi-pai-iii-remix.json) |
 | Idol Janshi Suchie-Pai II | 92136 | [92136-idol-janshi-suchie-pai-ii.json](./92136-idol-janshi-suchie-pai-ii.json) |
-| Idol Janshi Suchie-Pai II Limited | 419505 | [419505-idol-janshi-suchie-pai-ii-limited.json](./419505-idol-janshi-suchie-pai-ii-limited.json) |
 | Idol Janshi Suchie-Pai III | 76610 | [76610-idol-janshi-suchie-pai-iii.json](./76610-idol-janshi-suchie-pai-iii.json) |
 | Idol Janshi Suchie-Pai IV | 92135 | [92135-idol-janshi-suchie-pai-iv.json](./92135-idol-janshi-suchie-pai-iv.json) |
 | Idol Janshi Suchie-Pai IV Portable | 379905 | [379905-idol-janshi-suchie-pai-iv-portable.json](./379905-idol-janshi-suchie-pai-iv-portable.json) |
@@ -2285,7 +2280,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IKEA VR Experience | 33400 | [33400-ikea-vr-experience.json](./33400-ikea-vr-experience.json) |
 | IKEA VR Pancake Kitchen | 43982 | [43982-ikea-vr-pancake-kitchen.json](./43982-ikea-vr-pancake-kitchen.json) |
 | Ikebana | 352962 | [352962-ikebana.json](./352962-ikebana.json) |
-| Ikebana Dones and the Great Adventure | 419298 | [419298-ikebana-dones-and-the-great-adventure.json](./419298-ikebana-dones-and-the-great-adventure.json) |
 | Ikeda: The Scrap Hunter E.P. | 120668 | [120668-ikeda-the-scrap-hunter-e-p.json](./120668-ikeda-the-scrap-hunter-e-p.json) |
 | Ikeelya | 379329 | [379329-ikeelya.json](./379329-ikeelya.json) |
 | Ikemen Bakumatsu: Unmei no Koi Hana no Miyako to Koi no Ran | 226082 | [226082-ikemen-bakumatsu-unmei-no-koi-hana-no-miyako-to-koi-no-ran.json](./226082-ikemen-bakumatsu-unmei-no-koi-hana-no-miyako-to-koi-no-ran.json) |
@@ -2612,7 +2606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imagine Lifetimes | 128937 | [128937-imagine-lifetimes.json](./128937-imagine-lifetimes.json) |
 | Imagine Nations | 62521 | [62521-imagine-nations.json](./62521-imagine-nations.json) |
 | Imagine Sisyphus Happy | 366716 | [366716-imagine-sisyphus-happy.json](./366716-imagine-sisyphus-happy.json) |
-| Imagine Wind | 418891 | [418891-imagine-wind.json](./418891-imagine-wind.json) |
 | Imagine: Animal Doctor | 4925 | [4925-imagine-animal-doctor.json](./4925-imagine-animal-doctor.json) |
 | Imagine: Animal Doctor Care Center | 7948 | [7948-imagine-animal-doctor-care-center.json](./7948-imagine-animal-doctor-care-center.json) |
 | Imagine: Artist | 7944 | [7944-imagine-artist.json](./7944-imagine-artist.json) |
@@ -2870,7 +2863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imomushi | 270856 | [270856-imomushi.json](./270856-imomushi.json) |
 | Imoto | 174051 | [174051-imoto.json](./174051-imoto.json) |
 | Imoto No Yume | 392522 | [392522-imoto-no-yume.json](./392522-imoto-no-yume.json) |
-| Imouto Choukyou Nikki | 418997 | [418997-imouto-choukyou-nikki.json](./418997-imouto-choukyou-nikki.json) |
 | Imouto Daisakusen: Project i-mote | 97398 | [97398-imouto-daisakusen-project-i-mote.json](./97398-imouto-daisakusen-project-i-mote.json) |
 | Imouto Ikenie | 108125 | [108125-imouto-ikenie.json](./108125-imouto-ikenie.json) |
 | Imouto no Seiiki | 59880 | [59880-imouto-no-seiiki.json](./59880-imouto-no-seiiki.json) |
@@ -3376,7 +3368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In the World End, You and Me the Forget's Legend | 93724 | [93724-in-the-world-end-you-and-me-the-forgets-legend.json](./93724-in-the-world-end-you-and-me-the-forgets-legend.json) |
 | In the World Unknown | 203215 | [203215-in-the-world-unknown.json](./203215-in-the-world-unknown.json) |
 | In Their Shoes | 372717 | [372717-in-their-shoes.json](./372717-in-their-shoes.json) |
-| In These Hallowed Halls | 419317 | [419317-in-these-hallowed-halls.json](./419317-in-these-hallowed-halls.json) |
 | In This House | 327375 | [327375-in-this-house.json](./327375-in-this-house.json) |
 | In Time | 380768 | [380768-in-time.json](./380768-in-time.json) |
 | In to the 029 | 207783 | [207783-in-to-the-029.json](./207783-in-to-the-029.json) |
@@ -3677,7 +3668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Independence War 2: Edge of Chaos | 758 | [758-independence-war-2-edge-of-chaos.json](./758-independence-war-2-edge-of-chaos.json) |
 | Independence War: Defiance | 62990 | [62990-independence-war-defiance.json](./62990-independence-war-defiance.json) |
 | Independence War: Deluxe Edition | 36201 | [36201-independence-war-deluxe-edition.json](./36201-independence-war-deluxe-edition.json) |
-| Independence, Missouri | 419384 | [419384-independence-missouri.json](./419384-independence-missouri.json) |
 | Independent Days | 26799 | [26799-independent-days.json](./26799-independent-days.json) |
 | Independent Games | 210063 | [210063-independent-games.json](./210063-independent-games.json) |
 | Independent Games Volume 2 | 23814 | [23814-independent-games-volume-2.json](./23814-independent-games-volume-2.json) |
@@ -4013,7 +4003,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infamous: Second Son - Paper Trail | 308598 | [308598-infamous-second-son-paper-trail.json](./308598-infamous-second-son-paper-trail.json) |
 | Infamous: Special Edition | 44669 | [44669-infamous-special-edition.json](./44669-infamous-special-edition.json) |
 | Infans Solaris | 54130 | [54130-infans-solaris.json](./54130-infans-solaris.json) |
-| Infant God | 418999 | [418999-infant-god.json](./418999-infant-god.json) |
 | Infanticide | 158541 | [158541-infanticide.json](./158541-infanticide.json) |
 | Infantry | 44238 | [44238-infantry.json](./44238-infantry.json) |
 | Infantry | 85840 | [85840-infantry.json](./85840-infantry.json) |
@@ -4861,7 +4850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inky and the Alien Aquarium | 259673 | [259673-inky-and-the-alien-aquarium.json](./259673-inky-and-the-alien-aquarium.json) |
 | Inky Blinky Bob | 389665 | [389665-inky-blinky-bob.json](./389665-inky-blinky-bob.json) |
 | Inky Caps Clash | 175428 | [175428-inky-caps-clash.json](./175428-inky-caps-clash.json) |
-| Inky Fingers | 419545 | [419545-inky-fingers.json](./419545-inky-fingers.json) |
 | Inkya Danshi de Asobou! | 314851 | [314851-inkya-danshi-de-asobou.json](./314851-inkya-danshi-de-asobou.json) |
 | Inland | 155422 | [155422-inland.json](./155422-inland.json) |
 | Inline Race | 94560 | [94560-inline-race.json](./94560-inline-race.json) |
@@ -5468,7 +5456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interballistic Symphony | 264804 | [264804-interballistic-symphony.json](./264804-interballistic-symphony.json) |
 | Interblocked | 257529 | [257529-interblocked.json](./257529-interblocked.json) |
 | Intercept | 234087 | [234087-intercept.json](./234087-intercept.json) |
-| Intercept | 418988 | [418988-intercept.json](./418988-intercept.json) |
 | Intercept 2 | 215346 | [215346-intercept-2.json](./215346-intercept-2.json) |
 | Interception | 263023 | [263023-interception.json](./263023-interception.json) |
 | Interception II | 263024 | [263024-interception-ii.json](./263024-interception-ii.json) |
@@ -5871,7 +5858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Dark | 6613 | [6613-into-the-dark.json](./6613-into-the-dark.json) |
 | Into the Dark: Narakan | 198009 | [198009-into-the-dark-narakan.json](./198009-into-the-dark-narakan.json) |
 | Into the Dark: Ultimate Trash Edition | 69429 | [69429-into-the-dark-ultimate-trash-edition.json](./69429-into-the-dark-ultimate-trash-edition.json) |
-| Into the Darkness | 419145 | [419145-into-the-darkness.json](./419145-into-the-darkness.json) |
 | Into the Darkness VR | 220141 | [220141-into-the-darkness-vr.json](./220141-into-the-darkness-vr.json) |
 | Into the Dataswarm | 363144 | [363144-into-the-dataswarm.json](./363144-into-the-dataswarm.json) |
 | Into the Dead | 20911 | [20911-into-the-dead.json](./20911-into-the-dead.json) |
@@ -5976,7 +5962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intonight | 302978 | [302978-intonight.json](./302978-intonight.json) |
 | Intown Nightmares | 290581 | [290581-intown-nightmares.json](./290581-intown-nightmares.json) |
 | Intoxicated Driver | 286136 | [286136-intoxicated-driver.json](./286136-intoxicated-driver.json) |
-| Intoxico | 419175 | [419175-intoxico.json](./419175-intoxico.json) |
 | Intra | 332673 | [332673-intra.json](./332673-intra.json) |
 | Intra Corpus | 158876 | [158876-intra-corpus.json](./158876-intra-corpus.json) |
 | Intra-System: Trust Issues | 194282 | [194282-intra-system-trust-issues.json](./194282-intra-system-trust-issues.json) |
@@ -6814,7 +6799,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Is it Normal to be Down Bad For My Friend? | 410025 | [410025-is-it-normal-to-be-down-bad-for-my-friend.json](./410025-is-it-normal-to-be-down-bad-for-my-friend.json) |
 | Is it OK to pick up Anomalies at a University? | 301946 | [301946-is-it-ok-to-pick-up-anomalies-at-a-university.json](./301946-is-it-ok-to-pick-up-anomalies-at-a-university.json) |
 | Is It Okay for Me to Live | 321003 | [321003-is-it-okay-for-me-to-live.json](./321003-is-it-okay-for-me-to-live.json) |
-| Is It Okay to Trust a Talkative Turtle? | 419091 | [419091-is-it-okay-to-trust-a-talkative-turtle.json](./419091-is-it-okay-to-trust-a-talkative-turtle.json) |
 | Is It Possible With Accurate Hitboxes? | 399415 | [399415-is-it-possible-with-accurate-hitboxes.json](./399415-is-it-possible-with-accurate-hitboxes.json) |
 | Is It That Deep, Bro? | 141982 | [141982-is-it-that-deep-bro.json](./141982-is-it-that-deep-bro.json) |
 | Is it True? Castle True-or-False Quiz | 385096 | [385096-is-it-true-castle-true-or-false-quiz.json](./385096-is-it-true-castle-true-or-false-quiz.json) |
@@ -6982,7 +6966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iskib | 138526 | [138526-iskib.json](./138526-iskib.json) |
 | Isla de la Muerte | 399734 | [399734-isla-de-la-muerte.json](./399734-isla-de-la-muerte.json) |
 | Isla Dorada: Episode 1 - The Sands of Ephranis | 210046 | [210046-isla-dorada-episode-1-the-sands-of-ephranis.json](./210046-isla-dorada-episode-1-the-sands-of-ephranis.json) |
-| Isla Hearts | 418849 | [418849-isla-hearts.json](./418849-isla-hearts.json) |
 | Isla Mosa Adventure: The Secret of the Southern Capital | 265606 | [265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json](./265606-isla-mosa-adventure-the-secret-of-the-southern-capital.json) |
 | Isla Semilla | 435432 | [435432-isla-semilla.json](./435432-isla-semilla.json) |
 | Isla Sinaloa | 212838 | [212838-isla-sinaloa.json](./212838-isla-sinaloa.json) |
@@ -7070,7 +7053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island of Mine | 273959 | [273959-island-of-mine.json](./273959-island-of-mine.json) |
 | Island of Mogambo | 268986 | [268986-island-of-mogambo.json](./268986-island-of-mogambo.json) |
 | Island of Penance | 150877 | [150877-island-of-penance.json](./150877-island-of-penance.json) |
-| Island of Rebirth: NTR and Love | 419446 | [419446-island-of-rebirth-ntr-and-love.json](./419446-island-of-rebirth-ntr-and-love.json) |
 | Island of Ruin | 391622 | [391622-island-of-ruin.json](./391622-island-of-ruin.json) |
 | Island of Sacrifice | 326008 | [326008-island-of-sacrifice.json](./326008-island-of-sacrifice.json) |
 | Island of the Ancients | 154368 | [154368-island-of-the-ancients.json](./154368-island-of-the-ancients.json) |
