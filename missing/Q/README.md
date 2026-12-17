@@ -174,7 +174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qomp | 142475 | [142475-qomp.json](./142475-qomp.json) |
 | Qomp2 | 263923 | [263923-qomp2.json](./263923-qomp2.json) |
 | QontoWars | 190492 | [190492-qontowars.json](./190492-qontowars.json) |
-| Qoosh | 418460 | [418460-qoosh.json](./418460-qoosh.json) |
 | Qop 2 | 76379 | [76379-qop-2.json](./76379-qop-2.json) |
 | qop: DLC | 171435 | [171435-qop-dlc.json](./171435-qop-dlc.json) |
 | Qorbit | 213181 | [213181-qorbit.json](./213181-qorbit.json) |
@@ -620,7 +619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarter Fraction | 181190 | [181190-quarter-fraction.json](./181190-quarter-fraction.json) |
 | Quarter Horse Racing | 130223 | [130223-quarter-horse-racing.json](./130223-quarter-horse-racing.json) |
 | Quarter Monkey | 233759 | [233759-quarter-monkey.json](./233759-quarter-monkey.json) |
-| Quarter of Severance | 418128 | [418128-quarter-of-severance.json](./418128-quarter-of-severance.json) |
 | Quarter Past Curse | 185548 | [185548-quarter-past-curse.json](./185548-quarter-past-curse.json) |
 | Quarterback | 46853 | [46853-quarterback.json](./46853-quarterback.json) |
 | Quarterback Attack | 4282 | [4282-quarterback-attack.json](./4282-quarterback-attack.json) |
@@ -1111,7 +1109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quickerflak_Ruthlessmod | 203628 | [203628-quickerflak-ruthlessmod.json](./203628-quickerflak-ruthlessmod.json) |
 | QuickFire | 363107 | [363107-quickfire.json](./363107-quickfire.json) |
 | Quickflash: A Fabula Story | 192431 | [192431-quickflash-a-fabula-story.json](./192431-quickflash-a-fabula-story.json) |
-| Quickie Takeout | 417993 | [417993-quickie-takeout.json](./417993-quickie-takeout.json) |
 | Quickie World | 201267 | [201267-quickie-world.json](./201267-quickie-world.json) |
 | Quickie World 2 | 268338 | [268338-quickie-world-2.json](./268338-quickie-world-2.json) |
 | Quickie: A Love Hotel Story | 158549 | [158549-quickie-a-love-hotel-story.json](./158549-quickie-a-love-hotel-story.json) |
@@ -1269,7 +1266,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Express | 241339 | [241339-quiz-express.json](./241339-quiz-express.json) |
 | Quiz F1 1,2 Finish | 252336 | [252336-quiz-f1-1-2-finish.json](./252336-quiz-f1-1-2-finish.json) |
 | Quiz Gakumon no Susume | 210808 | [210808-quiz-gakumon-no-susume.json](./210808-quiz-gakumon-no-susume.json) |
-| Quiz Game Museum | 418534 | [418534-quiz-game-museum.json](./418534-quiz-game-museum.json) |
 | Quiz Game Night | 270068 | [270068-quiz-game-night.json](./270068-quiz-game-night.json) |
 | Quiz Impact: Habitto no Daibouken | 141922 | [141922-quiz-impact-habitto-no-daibouken.json](./141922-quiz-impact-habitto-no-daibouken.json) |
 | Quiz It | 102758 | [102758-quiz-it.json](./102758-quiz-it.json) |
