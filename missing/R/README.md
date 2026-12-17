@@ -7883,6 +7883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rich Mahogany and Human Leather-Bound Books | 271749 | [271749-rich-mahogany-and-human-leather-bound-books.json](./271749-rich-mahogany-and-human-leather-bound-books.json) |
 | Rich Man | 175826 | [175826-rich-man.json](./175826-rich-man.json) |
 | Rich Maser: Cash King | 254960 | [254960-rich-maser-cash-king.json](./254960-rich-maser-cash-king.json) |
+| Rich PaPa | 435191 | [435191-rich-papa.json](./435191-rich-papa.json) |
 | Rich Party | 370860 | [370860-rich-party.json](./370860-rich-party.json) |
 | Rich Racer | 394058 | [394058-rich-racer.json](./394058-rich-racer.json) |
 | Rich River | 391203 | [391203-rich-river.json](./391203-rich-river.json) |
@@ -13415,6 +13416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugida | 169384 | [169384-rugida.json](./169384-rugida.json) |
 | Rugon | 108991 | [108991-rugon.json](./108991-rugon.json) |
 | Rugosi | 106417 | [106417-rugosi.json](./106417-rugosi.json) |
+| Rugösi: Golden Hat | 435318 | [435318-rugosi-golden-hat.json](./435318-rugosi-golden-hat.json) |
 | Rugrats Adventure Game | 8089 | [8089-rugrats-adventure-game.json](./8089-rugrats-adventure-game.json) |
 | Rugrats Food Fight | 8090 | [8090-rugrats-food-fight.json](./8090-rugrats-food-fight.json) |
 | Rugrats Go Wild Wildlife Rescue | 333250 | [333250-rugrats-go-wild-wildlife-rescue.json](./333250-rugrats-go-wild-wildlife-rescue.json) |
