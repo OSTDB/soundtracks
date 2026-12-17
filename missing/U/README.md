@@ -339,7 +339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uh Oh, UFO! | 232020 | [232020-uh-oh-ufo.json](./232020-uh-oh-ufo.json) |
 | Uh Oh! | 381653 | [381653-uh-oh.json](./381653-uh-oh.json) |
 | Uh-Oh! | 223950 | [223950-uh-oh.json](./223950-uh-oh.json) |
-| Uh? | 419847 | [419847-uh.json](./419847-uh.json) |
 | Uhilant | 337294 | [337294-uhilant.json](./337294-uhilant.json) |
 | UHR-Warlords | 175526 | [175526-uhr-warlords.json](./175526-uhr-warlords.json) |
 | UIM | 261711 | [261711-uim.json](./261711-uim.json) |
@@ -1809,7 +1808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under Leaves | 28236 | [28236-under-leaves.json](./28236-under-leaves.json) |
 | Under Lock | 142265 | [142265-under-lock.json](./142265-under-lock.json) |
 | Under Maintenance | 215428 | [215428-under-maintenance.json](./215428-under-maintenance.json) |
-| Under Mythos | 419966 | [419966-under-mythos.json](./419966-under-mythos.json) |
 | Under Night In-Birth | 190982 | [190982-under-night-in-birth.json](./190982-under-night-in-birth.json) |
 | Under Night In-Birth Exe:Late[cl-r] - Collector's Edition | 136316 | [136316-under-night-in-birth-exe-late-cl-r-collectors-edition.json](./136316-under-night-in-birth-exe-late-cl-r-collectors-edition.json) |
 | Under Night In-Birth II Sys:Celes - 25 Announcer Characters | 288064 | [288064-under-night-in-birth-ii-sys-celes-25-announcer-characters.json](./288064-under-night-in-birth-ii-sys-celes-25-announcer-characters.json) |
@@ -2069,7 +2067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undersea 8 | 302863 | [302863-undersea-8.json](./302863-undersea-8.json) |
 | Undersea Adventure | 69837 | [69837-undersea-adventure.json](./69837-undersea-adventure.json) |
 | Undersea Escape | 315599 | [315599-undersea-escape.json](./315599-undersea-escape.json) |
-| Undersea Post Office Sim | 420239 | [420239-undersea-post-office-sim.json](./420239-undersea-post-office-sim.json) |
 | Undersea: Waves and Adventures | 369328 | [369328-undersea-waves-and-adventures.json](./369328-undersea-waves-and-adventures.json) |
 | Undershadows | 252548 | [252548-undershadows.json](./252548-undershadows.json) |
 | Underside: The Lift | 347945 | [347945-underside-the-lift.json](./347945-underside-the-lift.json) |
@@ -2297,8 +2294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnEpic: Collector's Edition | 166178 | [166178-unepic-collectors-edition.json](./166178-unepic-collectors-edition.json) |
 | Uneven Dream | 141411 | [141411-uneven-dream.json](./141411-uneven-dream.json) |
 | UnExist: Yume Kanawanu Douketachi | 393298 | [393298-unexist-yume-kanawanu-douketachi.json](./393298-unexist-yume-kanawanu-douketachi.json) |
-| Unexpected | 420180 | [420180-unexpected.json](./420180-unexpected.json) |
-| Unexpected 2 | 420182 | [420182-unexpected-2.json](./420182-unexpected-2.json) |
 | Unexpected Circumstances | 108007 | [108007-unexpected-circumstances.json](./108007-unexpected-circumstances.json) |
 | Unexpected Consequences | 268218 | [268218-unexpected-consequences.json](./268218-unexpected-consequences.json) |
 | Unexpected End | 75807 | [75807-unexpected-end.json](./75807-unexpected-end.json) |
@@ -2377,7 +2372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ungaria | 62396 | [62396-ungaria.json](./62396-ungaria.json) |
 | Ungate | 246048 | [246048-ungate.json](./246048-ungate.json) |
 | Ungeon | 172268 | [172268-ungeon.json](./172268-ungeon.json) |
-| Unglamorous | 420252 | [420252-unglamorous.json](./420252-unglamorous.json) |
 | Ungodly | 375516 | [375516-ungodly.json](./375516-ungodly.json) |
 | Ungra Walker | 54748 | [54748-ungra-walker.json](./54748-ungra-walker.json) |
 | Ungrateful Birds | 136532 | [136532-ungrateful-birds.json](./136532-ungrateful-birds.json) |
@@ -2401,7 +2395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unhappy Hour | 197106 | [197106-unhappy-hour.json](./197106-unhappy-hour.json) |
 | UnHappy Place | 213781 | [213781-unhappy-place.json](./213781-unhappy-place.json) |
 | Unhappy Raccoon | 221431 | [221431-unhappy-raccoon.json](./221431-unhappy-raccoon.json) |
-| Unharvest | 420600 | [420600-unharvest.json](./420600-unharvest.json) |
 | Unhatched | 144113 | [144113-unhatched.json](./144113-unhatched.json) |
 | Unheard | 109148 | [109148-unheard.json](./109148-unheard.json) |
 | Unheard Screams: King Leopold II's Rule Over the Congo | 35383 | [35383-unheard-screams-king-leopold-iis-rule-over-the-congo.json](./35383-unheard-screams-king-leopold-iis-rule-over-the-congo.json) |
@@ -2742,7 +2735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknown Nightmare | 93779 | [93779-unknown-nightmare.json](./93779-unknown-nightmare.json) |
 | Unknown Number: A First Person Talker | 190796 | [190796-unknown-number-a-first-person-talker.json](./190796-unknown-number-a-first-person-talker.json) |
 | Unknown Pain: Hardcore | 96694 | [96694-unknown-pain-hardcore.json](./96694-unknown-pain-hardcore.json) |
-| Unknown Passenger 47 | 420420 | [420420-unknown-passenger-47.json](./420420-unknown-passenger-47.json) |
 | Unknown Path | 172964 | [172964-unknown-path.json](./172964-unknown-path.json) |
 | Unknown Place | 287226 | [287226-unknown-place.json](./287226-unknown-place.json) |
 | Unknown Planet | 149470 | [149470-unknown-planet.json](./149470-unknown-planet.json) |
@@ -2852,7 +2844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlucky Mummy | 401627 | [401627-unlucky-mummy.json](./401627-unlucky-mummy.json) |
 | Unlucky Seven | 29783 | [29783-unlucky-seven.json](./29783-unlucky-seven.json) |
 | Unlucky Sniper | 195397 | [195397-unlucky-sniper.json](./195397-unlucky-sniper.json) |
-| Unlucky Swordsmith | 420508 | [420508-unlucky-swordsmith.json](./420508-unlucky-swordsmith.json) |
 | Unmaker | 217452 | [217452-unmaker.json](./217452-unmaker.json) |
 | Unmanned | 128744 | [128744-unmanned.json](./128744-unmanned.json) |
 | Unmanned helicopter | 105365 | [105365-unmanned-helicopter.json](./105365-unmanned-helicopter.json) |
