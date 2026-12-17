@@ -29217,7 +29217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tornuktu | 191554 | [191554-tornuktu.json](./191554-tornuktu.json) |
 | Toro | 202982 | [202982-toro.json](./202982-toro.json) |
 | Toro | 34099 | [34099-toro.json](./34099-toro.json) |
-| Toro 2 | 417861 | [417861-toro-2.json](./417861-toro-2.json) |
 | Toro and Friends: Onsen Town | 119233 | [119233-toro-and-friends-onsen-town.json](./119233-toro-and-friends-onsen-town.json) |
 | Toro Farcito e la maledizione della Piramide | 394691 | [394691-toro-farcito-e-la-maledizione-della-piramide.json](./394691-toro-farcito-e-la-maledizione-della-piramide.json) |
 | Toro to Kyuujistu | 246059 | [246059-toro-to-kyuujistu.json](./246059-toro-to-kyuujistu.json) |
