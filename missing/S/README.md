@@ -5421,6 +5421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Security Guard Sex: Episode 2 | 301649 | [301649-security-guard-sex-episode-2.json](./301649-security-guard-sex-episode-2.json) |
 | Security Guard Sex: Episode 3 | 312000 | [312000-security-guard-sex-episode-3.json](./312000-security-guard-sex-episode-3.json) |
 | Security Guard Sex: Episode 6 | 371064 | [371064-security-guard-sex-episode-6.json](./371064-security-guard-sex-episode-6.json) |
+| Security Guard: Supernatural | 435179 | [435179-security-guard-supernatural.json](./435179-security-guard-supernatural.json) |
 | Security Guy | 271882 | [271882-security-guy.json](./271882-security-guy.json) |
 | Security Guy vs. AI: The Dawn of AI | 157374 | [157374-security-guy-vs-ai-the-dawn-of-ai.json](./157374-security-guy-vs-ai-the-dawn-of-ai.json) |
 | Security Hole | 24642 | [24642-security-hole.json](./24642-security-hole.json) |
@@ -6028,6 +6029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Self Made Man: Life of an Entrepreneur | 204937 | [204937-self-made-man-life-of-an-entrepreneur.json](./204937-self-made-man-life-of-an-entrepreneur.json) |
 | Self Made: Investment Life Sim | 393879 | [393879-self-made-investment-life-sim.json](./393879-self-made-investment-life-sim.json) |
 | Self Portrait (Interior) | 180512 | [180512-self-portrait-interior.json](./180512-self-portrait-interior.json) |
+| Self Recurse | 435205 | [435205-self-recurse.json](./435205-self-recurse.json) |
 | Self Reflection | 178011 | [178011-self-reflection.json](./178011-self-reflection.json) |
 | Self-care for wizards | 176946 | [176946-self-care-for-wizards.json](./176946-self-care-for-wizards.json) |
 | Self-Checkout Unlimited | 131673 | [131673-self-checkout-unlimited.json](./131673-self-checkout-unlimited.json) |
@@ -8909,6 +8911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheeperzzz | 348734 | [348734-sheeperzzz.json](./348734-sheeperzzz.json) |
 | Sheepfold | 393188 | [393188-sheepfold.json](./393188-sheepfold.json) |
 | Sheepherds! | 334710 | [334710-sheepherds.json](./334710-sheepherds.json) |
+| Sheepherds!: Supporter Pack | 435327 | [435327-sheepherds-supporter-pack.json](./435327-sheepherds-supporter-pack.json) |
 | Sheepish | 263471 | [263471-sheepish.json](./263471-sheepish.json) |
 | Sheepland | 175269 | [175269-sheepland.json](./175269-sheepland.json) |
 | Sheeple | 337502 | [337502-sheeple.json](./337502-sheeple.json) |
@@ -9007,6 +9010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shelter 3 | 116905 | [116905-shelter-3.json](./116905-shelter-3.json) |
 | Shelter 78: Mutant Protocol | 376404 | [376404-shelter-78-mutant-protocol.json](./376404-shelter-78-mutant-protocol.json) |
 | Shelter from the Storm | 340377 | [340377-shelter-from-the-storm.json](./340377-shelter-from-the-storm.json) |
+| Shelter from the Storm: The Cloak of Kindness | 435310 | [435310-shelter-from-the-storm-the-cloak-of-kindness.json](./435310-shelter-from-the-storm-the-cloak-of-kindness.json) |
 | Shelter Generations | 70806 | [70806-shelter-generations.json](./70806-shelter-generations.json) |
 | Shelter in Place | 126537 | [126537-shelter-in-place.json](./126537-shelter-in-place.json) |
 | Shelter in the Doomsday | 268247 | [268247-shelter-in-the-doomsday.json](./268247-shelter-in-the-doomsday.json) |
@@ -12019,6 +12023,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silent World | 132945 | [132945-silent-world.json](./132945-silent-world.json) |
 | Silent World | 202481 | [202481-silent-world.json](./202481-silent-world.json) |
 | Silent Wounds - The Doll | 414540 | [414540-silent-wounds-the-doll.json](./414540-silent-wounds-the-doll.json) |
+| Silent Wreckage | 435201 | [435201-silent-wreckage.json](./435201-silent-wreckage.json) |
 | Silent: Abandoned | 309437 | [309437-silent-abandoned.json](./309437-silent-abandoned.json) |
 | SilentDarkness | 419647 | [419647-silentdarkness.json](./419647-silentdarkness.json) |
 | Silenthead: Ducks hunt | 150823 | [150823-silenthead-ducks-hunt.json](./150823-silenthead-ducks-hunt.json) |
@@ -12230,6 +12235,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silverfall: Earth Awakening | 11353 | [11353-silverfall-earth-awakening.json](./11353-silverfall-earth-awakening.json) |
 | Silverfish DX | 102425 | [102425-silverfish-dx.json](./102425-silverfish-dx.json) |
 | SilverFrame | 110100 | [110100-silverframe.json](./110100-silverframe.json) |
+| Silverglow Academy Magical Tales | 435319 | [435319-silverglow-academy-magical-tales.json](./435319-silverglow-academy-magical-tales.json) |
 | Silverio Ragnarok | 130410 | [130410-silverio-ragnarok.json](./130410-silverio-ragnarok.json) |
 | Silverio Saga Series: Artemis Package | 113205 | [113205-silverio-saga-series-artemis-package.json](./113205-silverio-saga-series-artemis-package.json) |
 | Silverio Trinity | 113204 | [113204-silverio-trinity.json](./113204-silverio-trinity.json) |
@@ -15614,6 +15620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SlimeGear | 106389 | [106389-slimegear.json](./106389-slimegear.json) |
 | Slimegeon | 254145 | [254145-slimegeon.json](./254145-slimegeon.json) |
 | Slimehead | 416935 | [416935-slimehead.json](./416935-slimehead.json) |
+| Slimeicide | 435182 | [435182-slimeicide.json](./435182-slimeicide.json) |
 | SlimeJumper: Ultimate Jump | 156639 | [156639-slimejumper-ultimate-jump.json](./156639-slimejumper-ultimate-jump.json) |
 | Slimekeep | 157387 | [157387-slimekeep.json](./157387-slimekeep.json) |
 | Slimekoban | 179306 | [179306-slimekoban.json](./179306-slimekoban.json) |
@@ -30369,6 +30376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StickmanThug3D | 220506 | [220506-stickmanthug3d.json](./220506-stickmanthug3d.json) |
 | Stickmen Castle Defense | 183882 | [183882-stickmen-castle-defense.json](./183882-stickmen-castle-defense.json) |
 | Stickmen Empire | 103043 | [103043-stickmen-empire.json](./103043-stickmen-empire.json) |
+| Stickmen Ragdoll: The Game | 435195 | [435195-stickmen-ragdoll-the-game.json](./435195-stickmen-ragdoll-the-game.json) |
 | StickMUD | 228427 | [228427-stickmud.json](./228427-stickmud.json) |
 | Stickney Installation | 258133 | [258133-stickney-installation.json](./258133-stickney-installation.json) |
 | Stickplosion | 414052 | [414052-stickplosion.json](./414052-stickplosion.json) |
@@ -36772,6 +36780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Pinkie World 2 | 231497 | [231497-super-pinkie-world-2.json](./231497-super-pinkie-world-2.json) |
 | Super Pinkie World 3 | 231498 | [231498-super-pinkie-world-3.json](./231498-super-pinkie-world-3.json) |
 | Super Pionero | 321730 | [321730-super-pionero.json](./321730-super-pionero.json) |
+| Super Piotr Deluxe | 435320 | [435320-super-piotr-deluxe.json](./435320-super-piotr-deluxe.json) |
 | Super Pipeline | 24662 | [24662-super-pipeline.json](./24662-super-pipeline.json) |
 | Super Pipeline 2 | 13039 | [13039-super-pipeline-2.json](./13039-super-pipeline-2.json) |
 | Super Pipeline II | 39135 | [39135-super-pipeline-ii.json](./39135-super-pipeline-ii.json) |
@@ -39609,6 +39618,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweet Dreams Bear | 181151 | [181151-sweet-dreams-bear.json](./181151-sweet-dreams-bear.json) |
 | Sweet Dreams Café | 410683 | [410683-sweet-dreams-cafe.json](./410683-sweet-dreams-cafe.json) |
 | Sweet Dreams Dahlia | 240694 | [240694-sweet-dreams-dahlia.json](./240694-sweet-dreams-dahlia.json) |
+| Sweet Dreams in Midnight Kingdom | 435197 | [435197-sweet-dreams-in-midnight-kingdom.json](./435197-sweet-dreams-in-midnight-kingdom.json) |
 | Sweet Dreams on Christmas Eve | 334697 | [334697-sweet-dreams-on-christmas-eve.json](./334697-sweet-dreams-on-christmas-eve.json) |
 | Sweet Driver | 372484 | [372484-sweet-driver.json](./372484-sweet-driver.json) |
 | Sweet Drmzzz | 102013 | [102013-sweet-drmzzz.json](./102013-sweet-drmzzz.json) |
