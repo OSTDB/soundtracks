@@ -597,7 +597,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarantine Town | 258156 | [258156-quarantine-town.json](./258156-quarantine-town.json) |
 | Quarantine Wing: Horror | 412571 | [412571-quarantine-wing-horror.json](./412571-quarantine-wing-horror.json) |
 | Quarantine Zombies | 373349 | [373349-quarantine-zombies.json](./373349-quarantine-zombies.json) |
-| Quarantine Zone: Miami Zero | 419027 | [419027-quarantine-zone-miami-zero.json](./419027-quarantine-zone-miami-zero.json) |
 | Quarantine Zone: The Last Check | 342760 | [342760-quarantine-zone-the-last-check.json](./342760-quarantine-zone-the-last-check.json) |
 | Quarantine-Z | 258541 | [258541-quarantine-z.json](./258541-quarantine-z.json) |
 | Quarantine: Global Pandemic | 164047 | [164047-quarantine-global-pandemic.json](./164047-quarantine-global-pandemic.json) |
@@ -1047,7 +1046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qui Veut Gagner Des Millions | 313505 | [313505-qui-veut-gagner-des-millions.json](./313505-qui-veut-gagner-des-millions.json) |
 | Quibble Race | 318301 | [318301-quibble-race.json](./318301-quibble-race.json) |
 | Quibbles | 61797 | [61797-quibbles.json](./61797-quibbles.json) |
-| Quibi | 419492 | [419492-quibi.json](./419492-quibi.json) |
 | Quible Sphere | 105281 | [105281-quible-sphere.json](./105281-quible-sphere.json) |
 | Quical | 129661 | [129661-quical.json](./129661-quical.json) |
 | Quicar | 307264 | [307264-quicar.json](./307264-quicar.json) |
@@ -1254,8 +1252,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Academy | 398689 | [398689-quiz-academy.json](./398689-quiz-academy.json) |
 | Quiz Animania | 209744 | [209744-quiz-animania.json](./209744-quiz-animania.json) |
 | Quiz Avenue | 371015 | [371015-quiz-avenue.json](./371015-quiz-avenue.json) |
-| Quiz Avenue II | 419037 | [419037-quiz-avenue-ii.json](./419037-quiz-avenue-ii.json) |
-| Quiz Avenue III | 419045 | [419045-quiz-avenue-iii.json](./419045-quiz-avenue-iii.json) |
 | Quiz Brain Workout | 358626 | [358626-quiz-brain-workout.json](./358626-quiz-brain-workout.json) |
 | Quiz Caravan Cult Q | 97683 | [97683-quiz-caravan-cult-q.json](./97683-quiz-caravan-cult-q.json) |
 | Quiz Carnival 2 -Meguriai Version- | 106284 | [106284-quiz-carnival-2-meguriai-version.json](./106284-quiz-carnival-2-meguriai-version.json) |
@@ -1267,7 +1263,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Club | 97059 | [97059-quiz-club.json](./97059-quiz-club.json) |
 | Quiz Country Flags | 104110 | [104110-quiz-country-flags.json](./104110-quiz-country-flags.json) |
 | Quiz Daisousa Sen: The Last Count Down | 75510 | [75510-quiz-daisousa-sen-the-last-count-down.json](./75510-quiz-daisousa-sen-the-last-count-down.json) |
-| Quiz de Gakuensai | 419046 | [419046-quiz-de-gakuensai.json](./419046-quiz-de-gakuensai.json) |
 | Quiz de Idol! Hot Debut | 137147 | [137147-quiz-de-idol-hot-debut.json](./137147-quiz-de-idol-hot-debut.json) |
 | Quiz Econosaurus | 97677 | [97677-quiz-econosaurus.json](./97677-quiz-econosaurus.json) |
 | Quiz en Français | 90325 | [90325-quiz-en-francais.json](./90325-quiz-en-francais.json) |
@@ -1426,7 +1421,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quotle | 321113 | [321113-quotle.json](./321113-quotle.json) |
 | QuoVadis | 125792 | [125792-quovadis.json](./125792-quovadis.json) |
 | QuoVadis 2: Wakusei Kyoushuu Ovan Rei | 123631 | [123631-quovadis-2-wakusei-kyoushuu-ovan-rei.json](./123631-quovadis-2-wakusei-kyoushuu-ovan-rei.json) |
-| QuoVadis: Iberukatsu Seneki | 419716 | [419716-quovadis-iberukatsu-seneki.json](./419716-quovadis-iberukatsu-seneki.json) |
 | Quraish | 191688 | [191688-quraish.json](./191688-quraish.json) |
 | Qurare: Magic Library | 19605 | [19605-qurare-magic-library.json](./19605-qurare-magic-library.json) |
 | Quriocity | 221073 | [221073-quriocity.json](./221073-quriocity.json) |
