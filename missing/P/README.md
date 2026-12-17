@@ -515,6 +515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacific | 94135 | [94135-pacific.json](./94135-pacific.json) |
 | Pacific Battle | 195051 | [195051-pacific-battle.json](./195051-pacific-battle.json) |
 | Pacific Coast Hwy | 46915 | [46915-pacific-coast-hwy.json](./46915-pacific-coast-hwy.json) |
+| Pacific Dominion | 436133 | [436133-pacific-dominion.json](./436133-pacific-dominion.json) |
 | Pacific Drive: Anomalous Customization Pack | 318169 | [318169-pacific-drive-anomalous-customization-pack.json](./318169-pacific-drive-anomalous-customization-pack.json) |
 | Pacific Drive: Deluxe Edition | 278208 | [278208-pacific-drive-deluxe-edition.json](./278208-pacific-drive-deluxe-edition.json) |
 | Pacific Drive: Friendly Dumpster Customization Pack | 314622 | [314622-pacific-drive-friendly-dumpster-customization-pack.json](./314622-pacific-drive-friendly-dumpster-customization-pack.json) |
@@ -10771,6 +10772,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plate | 339280 | [339280-plate.json](./339280-plate.json) |
 | Plate Panic | 436025 | [436025-plate-panic.json](./436025-plate-panic.json) |
 | Plate Spinning | 202006 | [202006-plate-spinning.json](./202006-plate-spinning.json) |
+| Plateau | 436146 | [436146-plateau.json](./436146-plateau.json) |
 | Plateman | 240776 | [240776-plateman.json](./240776-plateman.json) |
 | Plates | 32188 | [32188-plates.json](./32188-plates.json) |
 | PlateUp! | 151353 | [151353-plateup.json](./151353-plateup.json) |
