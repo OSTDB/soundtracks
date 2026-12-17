@@ -173,6 +173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Macabre Stage Vol. 1: Cursed Cartridge | 270998 | [270998-macabre-stage-vol-1-cursed-cartridge.json](./270998-macabre-stage-vol-1-cursed-cartridge.json) |
 | Macadam Bumper | 37269 | [37269-macadam-bumper.json](./37269-macadam-bumper.json) |
 | Macadam: Futari Yogari | 66125 | [66125-macadam-futari-yogari.json](./66125-macadam-futari-yogari.json) |
+| Macadamia and Betel | 436114 | [436114-macadamia-and-betel.json](./436114-macadamia-and-betel.json) |
 | Macaroni Houren-sou Interactive | 234183 | [234183-macaroni-houren-sou-interactive.json](./234183-macaroni-houren-sou-interactive.json) |
 | Macaroni in a Pot | 299156 | [299156-macaroni-in-a-pot.json](./299156-macaroni-in-a-pot.json) |
 | MacArthur's War: Battles for Korea | 62152 | [62152-macarthurs-war-battles-for-korea.json](./62152-macarthurs-war-battles-for-korea.json) |
@@ -3783,6 +3784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mappy Atari | 321213 | [321213-mappy-atari.json](./321213-mappy-atari.json) |
 | Mappy Kids | 48625 | [48625-mappy-kids.json](./48625-mappy-kids.json) |
 | Mappy Micro Player | 304231 | [304231-mappy-micro-player.json](./304231-mappy-micro-player.json) |
+| Mappy World | 436136 | [436136-mappy-world.json](./436136-mappy-world.json) |
 | Mappy-Land | 48179 | [48179-mappy-land.json](./48179-mappy-land.json) |
 | Mappy: Revenge of Nyamco | 243828 | [243828-mappy-revenge-of-nyamco.json](./243828-mappy-revenge-of-nyamco.json) |
 | MAPS (My Apocalyptic Plan for Survival) | 402668 | [402668-maps-my-apocalyptic-plan-for-survival.json](./402668-maps-my-apocalyptic-plan-for-survival.json) |
