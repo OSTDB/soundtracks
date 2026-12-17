@@ -2590,6 +2590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maimaimaigoen: Episode 5 - That Which Connects Us | 343934 | [343934-maimaimaigoen-episode-5-that-which-connects-us.json](./343934-maimaimaigoen-episode-5-that-which-connects-us.json) |
 | Maimaimaigoen: Episode 6 - The Red Mask | 343937 | [343937-maimaimaigoen-episode-6-the-red-mask.json](./343937-maimaimaigoen-episode-6-the-red-mask.json) |
 | Maimaimaigoen: Episode 7 - The Lost Path | 343940 | [343940-maimaimaigoen-episode-7-the-lost-path.json](./343940-maimaimaigoen-episode-7-the-lost-path.json) |
+| Maimcoil | 435192 | [435192-maimcoil.json](./435192-maimcoil.json) |
 | Maimu | 229391 | [229391-maimu.json](./229391-maimu.json) |
 | Main Action | 254777 | [254777-main-action.json](./254777-main-action.json) |
 | Main Assembly | 121229 | [121229-main-assembly.json](./121229-main-assembly.json) |
@@ -22497,6 +22498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutland | 113307 | [113307-mutland.json](./113307-mutland.json) |
 | MutoReRe | 85975 | [85975-mutorere.json](./85975-mutorere.json) |
 | Mutrix | 253449 | [253449-mutrix.json](./253449-mutrix.json) |
+| Muts No Typo | 435322 | [435322-muts-no-typo.json](./435322-muts-no-typo.json) |
 | Mutsu: Water Looper Mutsu | 49709 | [49709-mutsu-water-looper-mutsu.json](./49709-mutsu-water-looper-mutsu.json) |
 | Mutter | 380981 | [380981-mutter.json](./380981-mutter.json) |
 | Mutton | 384882 | [384882-mutton.json](./384882-mutton.json) |
@@ -23729,6 +23731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Oasis - Relaxing Sanctuary | 77512 | [77512-my-oasis-relaxing-sanctuary.json](./77512-my-oasis-relaxing-sanctuary.json) |
 | My Ocean Project | 239967 | [239967-my-ocean-project.json](./239967-my-ocean-project.json) |
 | My Ocean Sim | 209066 | [209066-my-ocean-sim.json](./209066-my-ocean-sim.json) |
+| My Octopus Friend | 435314 | [435314-my-octopus-friend.json](./435314-my-octopus-friend.json) |
 | My Oil Empire | 212480 | [212480-my-oil-empire.json](./212480-my-oil-empire.json) |
 | My Old Car Was Green | 413415 | [413415-my-old-car-was-green.json](./413415-my-old-car-was-green.json) |
 | My Older Sister Left the Computer So I Got on & Found Myself Trying to Coordinate a Raid in a Game & I Don't Play MMO's | 146394 | [146394-my-older-sister-left-the-computer-so-i-got-on-and-found-myself-trying-to-coordinate-a-raid-in-a-game-and-i-dont-play-mmos.json](./146394-my-older-sister-left-the-computer-so-i-got-on-and-found-myself-trying-to-coordinate-a-raid-in-a-game-and-i-dont-play-mmos.json) |
