@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T00:55:56.872Z",
-  "total_soundtracks": 4130,
+  "generated_at": "2026-12-17T01:35:54.679Z",
+  "total_soundtracks": 4131,
   "games": [
     {
       "igdb_id": 292844,
@@ -24181,6 +24181,20 @@
       ]
     },
     {
+      "igdb_id": 420670,
+      "game_name": "Kpop idol Dress Up",
+      "game_url": "https://ostdb.net/games/kpop-idol-dress-up",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273413cdf13e39b2cc031c43b08",
+      "albums": [
+        {
+          "album_name": "Kpop Idol Dress Up (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5QM9qNM0qpK4Xota2B2MYN",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 114094,
       "game_name": "Kunai",
       "game_url": "https://ostdb.net/games/kunai",
@@ -44073,7 +44087,7 @@
         {
           "album_name": "Teardown, Rally (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2vMNNyweGd8AEVn4XZtVzE",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/teardown-rally-original-game-soundtrack/6828771363",
           "album_link_url": ""
         }
       ]
