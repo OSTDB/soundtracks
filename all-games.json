@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-17T20:05:56.103Z",
-  "total_soundtracks": 4157,
+  "generated_at": "2026-12-17T20:55:55.792Z",
+  "total_soundtracks": 4158,
   "games": [
     {
       "igdb_id": 292844,
@@ -37604,6 +37604,20 @@
           "album_name": "RV There Yet? (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ceZp3sb8alQ7kWFgSzYOm",
           "apple_music_url": "https://music.apple.com/us/album/rv-there-yet-original-soundtrack/1856645890",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 417609,
+      "game_name": "RV There Yet? St. Búttin Bay",
+      "game_url": "https://ostdb.net/games/rv-there-yet-st-buttin-bay",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738b18d8663833d6086eea2664",
+      "albums": [
+        {
+          "album_name": "RV There Yet? St. Buttin Bay (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1NnId4cJ6lJSDXNmqN6hho",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
