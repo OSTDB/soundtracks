@@ -1256,7 +1256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rail Route: The Story of Jozic | 199127 | [199127-rail-route-the-story-of-jozic.json](./199127-rail-route-the-story-of-jozic.json) |
 | Rail Rush | 57771 | [57771-rail-rush.json](./57771-rail-rush.json) |
 | Rail Simulator | 10740 | [10740-rail-simulator.json](./10740-rail-simulator.json) |
-| Rail Spirits | 420413 | [420413-rail-spirits.json](./420413-rail-spirits.json) |
 | Rail Theory | 28773 | [28773-rail-theory.json](./28773-rail-theory.json) |
 | Rail Trail | 199173 | [199173-rail-trail.json](./199173-rail-trail.json) |
 | Rail Walkers | 197174 | [197174-rail-walkers.json](./197174-rail-walkers.json) |
