@@ -1099,7 +1099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ICBM: Escalation | 274321 | [274321-icbm-escalation.json](./274321-icbm-escalation.json) |
 | ICBM: Escalation - Endless October | 372533 | [372533-icbm-escalation-endless-october.json](./372533-icbm-escalation-endless-october.json) |
 | Ice | 342173 | [342173-ice.json](./342173-ice.json) |
-| Ice & Bond | 418445 | [418445-ice-and-bond.json](./418445-ice-and-bond.json) |
 | Ice Age | 280045 | [280045-ice-age.json](./280045-ice-age.json) |
 | Ice Age | 400477 | [400477-ice-age.json](./400477-ice-age.json) |
 | Ice Age | 6446 | [6446-ice-age.json](./6446-ice-age.json) |
@@ -1928,7 +1927,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idleant | 376104 | [376104-idleant.json](./376104-idleant.json) |
 | idleBeer | 55814 | [55814-idlebeer.json](./55814-idlebeer.json) |
 | IdleCoin | 301497 | [301497-idlecoin.json](./301497-idlecoin.json) |
-| Idlecraft | 417795 | [417795-idlecraft.json](./417795-idlecraft.json) |
 | IdleCraft | 289438 | [289438-idlecraft.json](./289438-idlecraft.json) |
 | IdleDev | 264782 | [264782-idledev.json](./264782-idledev.json) |
 | IdleDiablo | 406143 | [406143-idlediablo.json](./406143-idlediablo.json) |
@@ -2020,7 +2018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol-Mahjong Final Romance | 56055 | [56055-idol-mahjong-final-romance.json](./56055-idol-mahjong-final-romance.json) |
 | Idol-Mahjong Final Romance 2 | 75471 | [75471-idol-mahjong-final-romance-2.json](./75471-idol-mahjong-final-romance-2.json) |
 | Idol-Mahjong: Final Romance R | 221438 | [221438-idol-mahjong-final-romance-r.json](./221438-idol-mahjong-final-romance-r.json) |
-| Idol/Type | 417954 | [417954-idol-type.json](./417954-idol-type.json) |
 | Idola Phantasy Star Saga | 106103 | [106103-idola-phantasy-star-saga.json](./106103-idola-phantasy-star-saga.json) |
 | Idolaters | 401470 | [401470-idolaters.json](./401470-idolaters.json) |
 | Idolish7 | 57270 | [57270-idolish7.json](./57270-idolish7.json) |
@@ -2695,7 +2692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imitation City | 64680 | [64680-imitation-city.json](./64680-imitation-city.json) |
 | Imitation Girl | 382343 | [382343-imitation-girl.json](./382343-imitation-girl.json) |
 | Imitation ha Aisenai | 250207 | [250207-imitation-ha-aisenai.json](./250207-imitation-ha-aisenai.json) |
-| Imitators | 418754 | [418754-imitators.json](./418754-imitators.json) |
 | Imitosis | 292454 | [292454-imitosis.json](./292454-imitosis.json) |
 | IMM Defense | 86769 | [86769-imm-defense.json](./86769-imm-defense.json) |
 | IMM Defense 2 | 129354 | [129354-imm-defense-2.json](./129354-imm-defense-2.json) |
@@ -3216,7 +3212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Rays of the Light | 144416 | [144416-in-rays-of-the-light.json](./144416-in-rays-of-the-light.json) |
 | In Requiem | 178460 | [178460-in-requiem.json](./178460-in-requiem.json) |
 | In Retrospect | 121112 | [121112-in-retrospect.json](./121112-in-retrospect.json) |
-| In Ruins | 418307 | [418307-in-ruins.json](./418307-in-ruins.json) |
 | In Search of a Home | 123722 | [123722-in-search-of-a-home.json](./123722-in-search-of-a-home.json) |
 | In Search of Dr. Riptide | 69578 | [69578-in-search-of-dr-riptide.json](./69578-in-search-of-dr-riptide.json) |
 | In Search of Fon Vitae | 149784 | [149784-in-search-of-fon-vitae.json](./149784-in-search-of-fon-vitae.json) |
@@ -3418,7 +3413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inagawa Junji: Kyoufu no Yashiki | 112554 | [112554-inagawa-junji-kyoufu-no-yashiki.json](./112554-inagawa-junji-kyoufu-no-yashiki.json) |
 | Inagawa Junji: Mayonaka no Taxi | 112549 | [112549-inagawa-junji-mayonaka-no-taxi.json](./112549-inagawa-junji-mayonaka-no-taxi.json) |
 | Inago Rage | 335797 | [335797-inago-rage.json](./335797-inago-rage.json) |
-| INAIE | 418361 | [418361-inaie.json](./418361-inaie.json) |
 | Inaka Gurashi: Minami no Shima no Monogatari | 56385 | [56385-inaka-gurashi-minami-no-shima-no-monogatari.json](./56385-inaka-gurashi-minami-no-shima-no-monogatari.json) |
 | Inaka no Koukou de Atta Kowai Hanashi | 381546 | [381546-inaka-no-koukou-de-atta-kowai-hanashi.json](./381546-inaka-no-koukou-de-atta-kowai-hanashi.json) |
 | Inamina | 273895 | [273895-inamina.json](./273895-inamina.json) |
@@ -3596,7 +3590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incredipede | 16467 | [16467-incredipede.json](./16467-incredipede.json) |
 | IncreKnight | 391822 | [391822-increknight.json](./391822-increknight.json) |
 | Increlution | 158719 | [158719-increlution.json](./158719-increlution.json) |
-| Incremedieval | 417754 | [417754-incremedieval.json](./417754-incremedieval.json) |
 | Increment | 197532 | [197532-increment.json](./197532-increment.json) |
 | Incremental Adventures | 282410 | [282410-incremental-adventures.json](./282410-incremental-adventures.json) |
 | Incremental Cats | 387314 | [387314-incremental-cats.json](./387314-incremental-cats.json) |
@@ -3619,7 +3612,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incremental Wars | 414707 | [414707-incremental-wars.json](./414707-incremental-wars.json) |
 | Incrempire | 407857 | [407857-incrempire.json](./407857-incrempire.json) |
 | Incretyper | 385428 | [385428-incretyper.json](./385428-incretyper.json) |
-| Increvaders | 418743 | [418743-increvaders.json](./418743-increvaders.json) |
 | Incubation: Alien Apocalypse | 273175 | [273175-incubation-alien-apocalypse.json](./273175-incubation-alien-apocalypse.json) |
 | Incubation: Hidden Worlds | 70133 | [70133-incubation-hidden-worlds.json](./70133-incubation-hidden-worlds.json) |
 | Incubation: The Wilderness Missions | 78480 | [78480-incubation-the-wilderness-missions.json](./78480-incubation-the-wilderness-missions.json) |
@@ -3881,7 +3873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indoor Sports World | 52246 | [52246-indoor-sports-world.json](./52246-indoor-sports-world.json) |
 | Indoorlands | 151517 | [151517-indoorlands.json](./151517-indoorlands.json) |
 | Indoors: The Alston Manor | 269005 | [269005-indoors-the-alston-manor.json](./269005-indoors-the-alston-manor.json) |
-| Indoors: Trespasser | 418544 | [418544-indoors-trespasser.json](./418544-indoors-trespasser.json) |
 | Indoras: The Whispering Shard | 333134 | [333134-indoras-the-whispering-shard.json](./333134-indoras-the-whispering-shard.json) |
 | Indra no Hikari | 48461 | [48461-indra-no-hikari.json](./48461-indra-no-hikari.json) |
 | Induction | 18194 | [18194-induction.json](./18194-induction.json) |
@@ -4081,7 +4072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infees | 152904 | [152904-infees.json](./152904-infees.json) |
 | Infektor | 30561 | [30561-infektor.json](./30561-infektor.json) |
 | Inferiae | 399001 | [399001-inferiae.json](./399001-inferiae.json) |
-| Inferior | 418101 | [418101-inferior.json](./418101-inferior.json) |
 | Inferis: Dead Below | 359923 | [359923-inferis-dead-below.json](./359923-inferis-dead-below.json) |
 | Inferius | 272351 | [272351-inferius.json](./272351-inferius.json) |
 | Inferna | 126774 | [126774-inferna.json](./126774-inferna.json) |
@@ -4487,7 +4477,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Loop: Blueprints | 254202 | [254202-infinity-loop-blueprints.json](./254202-infinity-loop-blueprints.json) |
 | Infinity Master | 205150 | [205150-infinity-master.json](./205150-infinity-master.json) |
 | Infinity Mechs | 235150 | [235150-infinity-mechs.json](./235150-infinity-mechs.json) |
-| Infinity Nikki: Bloom Beneath Bright Skies | 417849 | [417849-infinity-nikki-bloom-beneath-bright-skies.json](./417849-infinity-nikki-bloom-beneath-bright-skies.json) |
 | Infinity Nikki: Blue Tears Season | 353286 | [353286-infinity-nikki-blue-tears-season.json](./353286-infinity-nikki-blue-tears-season.json) |
 | Infinity Nikki: Bubble Season | 341797 | [341797-infinity-nikki-bubble-season.json](./341797-infinity-nikki-bubble-season.json) |
 | Infinity Nikki: Chromatic Beings Everbright | 387824 | [387824-infinity-nikki-chromatic-beings-everbright.json](./387824-infinity-nikki-chromatic-beings-everbright.json) |
@@ -4697,7 +4686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Initializing Maintenance Run: We're Good to Go. | 187049 | [187049-initializing-maintenance-run-were-good-to-go.json](./187049-initializing-maintenance-run-were-good-to-go.json) |
 | Initiate | 180890 | [180890-initiate.json](./180890-initiate.json) |
 | Initiating Station Plus | 374225 | [374225-initiating-station-plus.json](./374225-initiating-station-plus.json) |
-| Initiation | 418189 | [418189-initiation.json](./418189-initiation.json) |
 | Initiation | 81027 | [81027-initiation.json](./81027-initiation.json) |
 | Initiative: Red Dawn | 56609 | [56609-initiative-red-dawn.json](./56609-initiative-red-dawn.json) |
 | Initium | 112219 | [112219-initium.json](./112219-initium.json) |
@@ -5633,7 +5621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | International Superstar Soccer Deluxe Plus | 259343 | [259343-international-superstar-soccer-deluxe-plus.json](./259343-international-superstar-soccer-deluxe-plus.json) |
 | International Superstar Soccer Pro 98 | 44932 | [44932-international-superstar-soccer-pro-98.json](./44932-international-superstar-soccer-pro-98.json) |
 | International Table Tennis | 194251 | [194251-international-table-tennis.json](./194251-international-table-tennis.json) |
-| International Table Tennis | 418679 | [418679-international-table-tennis.json](./418679-international-table-tennis.json) |
 | International Tennis | 70039 | [70039-international-tennis.json](./70039-international-tennis.json) |
 | International Tennis Open | 19078 | [19078-international-tennis-open.json](./19078-international-tennis-open.json) |
 | International Tennis Pro | 10440 | [10440-international-tennis-pro.json](./10440-international-tennis-pro.json) |
@@ -6020,7 +6007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intrusion | 265988 | [265988-intrusion.json](./265988-intrusion.json) |
 | Intrusion of Alice | 223175 | [223175-intrusion-of-alice.json](./223175-intrusion-of-alice.json) |
 | Intrusive Thoughts | 325517 | [325517-intrusive-thoughts.json](./325517-intrusive-thoughts.json) |
-| Intus | 418685 | [418685-intus.json](./418685-intus.json) |
 | Inu : Loas'Fate | 244964 | [244964-inu-loasfate.json](./244964-inu-loasfate.json) |
 | Inu Dai Suki! | 46604 | [46604-inu-dai-suki.json](./46604-inu-dai-suki.json) |
 | Inu no Osanpo | 169323 | [169323-inu-no-osanpo.json](./169323-inu-no-osanpo.json) |
@@ -6589,7 +6575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Helix | 5394 | [5394-iron-helix.json](./5394-iron-helix.json) |
 | Iron Hopper | 256155 | [256155-iron-hopper.json](./256155-iron-hopper.json) |
 | Iron Horse | 39373 | [39373-iron-horse.json](./39373-iron-horse.json) |
-| Iron Horse | 418682 | [418682-iron-horse.json](./418682-iron-horse.json) |
 | Iron Hunters | 296943 | [296943-iron-hunters.json](./296943-iron-hunters.json) |
 | Iron Impact | 33007 | [33007-iron-impact.json](./33007-iron-impact.json) |
 | Iron Inc. | 399373 | [399373-iron-inc.json](./399373-iron-inc.json) |
@@ -6746,7 +6731,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IronSurvival | 155890 | [155890-ironsurvival.json](./155890-ironsurvival.json) |
 | Ironsword: Wizards & Warriors II | 48053 | [48053-ironsword-wizards-and-warriors-ii.json](./48053-ironsword-wizards-and-warriors-ii.json) |
 | IronTusk's Diablo3D | 202847 | [202847-irontusks-diablo3d.json](./202847-irontusks-diablo3d.json) |
-| Ironwake | 418751 | [418751-ironwake.json](./418751-ironwake.json) |
 | Ironweld | 346346 | [346346-ironweld.json](./346346-ironweld.json) |
 | IronWolf: Free Non-VR Edition | 265342 | [265342-ironwolf-free-non-vr-edition.json](./265342-ironwolf-free-non-vr-edition.json) |
 | IronWood | 394370 | [394370-ironwood.json](./394370-ironwood.json) |
@@ -6877,7 +6861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai Eternal | 157537 | [157537-isekai-eternal.json](./157537-isekai-eternal.json) |
 | Isekai Frontier | 244714 | [244714-isekai-frontier.json](./244714-isekai-frontier.json) |
 | Isekai Frontline | 273887 | [273887-isekai-frontline.json](./273887-isekai-frontline.json) |
-| Isekai Guild | 417935 | [417935-isekai-guild.json](./417935-isekai-guild.json) |
 | Isekai Guild Simulation | 407811 | [407811-isekai-guild-simulation.json](./407811-isekai-guild-simulation.json) |
 | Isekai Harem Quest: Love, Blades, and Power | 334180 | [334180-isekai-harem-quest-love-blades-and-power.json](./334180-isekai-harem-quest-love-blades-and-power.json) |
 | Isekai Harem Saver | 223760 | [223760-isekai-harem-saver.json](./223760-isekai-harem-saver.json) |
@@ -7089,7 +7072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Survival 2026: Craft, Build, Grow | 393047 | [393047-island-survival-2026-craft-build-grow.json](./393047-island-survival-2026-craft-build-grow.json) |
 | Island Survival: Craft, Build, Grow | 314858 | [314858-island-survival-craft-build-grow.json](./314858-island-survival-craft-build-grow.json) |
 | Island Survival: Craft, Build, Grow & Zombie Harvest: Survival Farming Simulator Bundle Collection | 345723 | [345723-island-survival-craft-build-grow-and-zombie-harvest-survival-farming-simulator-bundle-collection.json](./345723-island-survival-craft-build-grow-and-zombie-harvest-survival-farming-simulator-bundle-collection.json) |
-| Island Survival: Deluxe Bundle - Craft, Build, Grow | 418345 | [418345-island-survival-deluxe-bundle-craft-build-grow.json](./418345-island-survival-deluxe-bundle-craft-build-grow.json) |
 | Island Survival: Escape from Paradise | 413088 | [413088-island-survival-escape-from-paradise.json](./413088-island-survival-escape-from-paradise.json) |
 | Island Time VR | 88301 | [88301-island-time-vr.json](./88301-island-time-vr.json) |
 | Island Town Zombie Paradise | 117478 | [117478-island-town-zombie-paradise.json](./117478-island-town-zombie-paradise.json) |
@@ -7545,7 +7527,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's Still a Space Thing | 200053 | [200053-its-still-a-space-thing.json](./200053-its-still-a-space-thing.json) |
 | It's Summer | 153159 | [153159-its-summer.json](./153159-its-summer.json) |
 | It's T-Time | 230843 | [230843-its-t-time.json](./230843-its-t-time.json) |
-| It’s the Insides That Count | 418680 | [418680-it-s-the-insides-that-count.json](./418680-it-s-the-insides-that-count.json) |
 | It's Time | 201246 | [201246-its-time.json](./201246-its-time.json) |
 | It's Time | 23888 | [23888-its-time.json](./23888-its-time.json) |
 | It's time to get out from the solar system | 34534 | [34534-its-time-to-get-out-from-the-solar-system.json](./34534-its-time-to-get-out-from-the-solar-system.json) |
