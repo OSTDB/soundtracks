@@ -11975,6 +11975,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blockhead 2D | 208274 | [208274-blockhead-2d.json](./208274-blockhead-2d.json) |
 | Blockhead II | 14324 | [14324-blockhead-ii.json](./14324-blockhead-ii.json) |
 | Blocki! | 233875 | [233875-blocki.json](./233875-blocki.json) |
+| Blockia | 435955 | [435955-blockia.json](./435955-blockia.json) |
 | Blockicker | 148808 | [148808-blockicker.json](./148808-blockicker.json) |
 | Blockids | 45082 | [45082-blockids.json](./45082-blockids.json) |
 | Blockies VR | 193204 | [193204-blockies-vr.json](./193204-blockies-vr.json) |
@@ -13560,6 +13561,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bobble League | 254430 | [254430-bobble-league.json](./254430-bobble-league.json) |
 | Bobble Shop Simulator | 386240 | [386240-bobble-shop-simulator.json](./386240-bobble-shop-simulator.json) |
 | Bobble Wobble | 338657 | [338657-bobble-wobble.json](./338657-bobble-wobble.json) |
+| Bobbleclick Racing | 435925 | [435925-bobbleclick-racing.json](./435925-bobbleclick-racing.json) |
 | Bobblehead Baseball | 269140 | [269140-bobblehead-baseball.json](./269140-bobblehead-baseball.json) |
 | Bobblehead College Football | 247171 | [247171-bobblehead-college-football.json](./247171-bobblehead-college-football.json) |
 | Bobbo's Crappy Birthday | 404649 | [404649-bobbos-crappy-birthday.json](./404649-bobbos-crappy-birthday.json) |
@@ -14705,6 +14707,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bookie | 359696 | [359696-bookie.json](./359696-bookie.json) |
 | Booking Revolution | 76991 | [76991-booking-revolution.json](./76991-booking-revolution.json) |
 | Booking Revolution HD | 89018 | [89018-booking-revolution-hd.json](./89018-booking-revolution-hd.json) |
+| Bookkrillion.org | 435937 | [435937-bookkrillion-org.json](./435937-bookkrillion-org.json) |
 | Booklet's Big Story | 359697 | [359697-booklets-big-story.json](./359697-booklets-big-story.json) |
 | Bookmark Hero | 404936 | [404936-bookmark-hero.json](./404936-bookmark-hero.json) |
 | Books | 55327 | [55327-books.json](./55327-books.json) |
@@ -19611,6 +19614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bump Battle Royale | 198822 | [198822-bump-battle-royale.json](./198822-bump-battle-royale.json) |
 | Bump Bump Bump | 95182 | [95182-bump-bump-bump.json](./95182-bump-bump-bump.json) |
 | Bump Guardian | 386504 | [386504-bump-guardian.json](./386504-bump-guardian.json) |
+| Bump Guys: King Donut Party | 435966 | [435966-bump-guys-king-donut-party.json](./435966-bump-guys-king-donut-party.json) |
 | Bump in the Night | 289555 | [289555-bump-in-the-night.json](./289555-bump-in-the-night.json) |
 | Bump in the Night | 304843 | [304843-bump-in-the-night.json](./304843-bump-in-the-night.json) |
 | Bump Jump | 210670 | [210670-bump-jump.json](./210670-bump-jump.json) |
