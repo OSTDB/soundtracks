@@ -9287,6 +9287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Departure | 81981 | [81981-the-departure.json](./81981-the-departure.json) |
 | The Depraved Vampire Slut | 152207 | [152207-the-depraved-vampire-slut.json](./152207-the-depraved-vampire-slut.json) |
 | The Depths | 158902 | [158902-the-depths.json](./158902-the-depths.json) |
+| The Depths Are Hungry | 436131 | [436131-the-depths-are-hungry.json](./436131-the-depths-are-hungry.json) |
 | The Depths of Avalon | 339207 | [339207-the-depths-of-avalon.json](./339207-the-depths-of-avalon.json) |
 | The Depths of Depravity | 345133 | [345133-the-depths-of-depravity.json](./345133-the-depths-of-depravity.json) |
 | The Depths of Despair | 317305 | [317305-the-depths-of-despair.json](./317305-the-depths-of-despair.json) |
@@ -20003,6 +20004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Third Tourist | 356563 | [356563-the-third-tourist.json](./356563-the-third-tourist.json) |
 | The Third Wish | 253079 | [253079-the-third-wish.json](./253079-the-third-wish.json) |
 | The Thirst Road | 318735 | [318735-the-thirst-road.json](./318735-the-thirst-road.json) |
+| The Thirteenth Ferry | 436121 | [436121-the-thirteenth-ferry.json](./436121-the-thirteenth-ferry.json) |
 | The Thirteenth Floor | 177309 | [177309-the-thirteenth-floor.json](./177309-the-thirteenth-floor.json) |
 | The Thirty Nine Steps | 63664 | [63664-the-thirty-nine-steps.json](./63664-the-thirty-nine-steps.json) |
 | The Thompson Twins Adventure | 84397 | [84397-the-thompson-twins-adventure.json](./84397-the-thompson-twins-adventure.json) |
@@ -28731,6 +28733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Clankers | 419242 | [419242-too-many-clankers.json](./419242-too-many-clankers.json) |
 | Too Many Cooks | 250700 | [250700-too-many-cooks.json](./250700-too-many-cooks.json) |
 | Too Many Cooks | 375838 | [375838-too-many-cooks.json](./375838-too-many-cooks.json) |
+| Too Many Crates! | 436139 | [436139-too-many-crates.json](./436139-too-many-crates.json) |
 | Too Many F*cking Nazis | 396335 | [396335-too-many-f-cking-nazis.json](./396335-too-many-f-cking-nazis.json) |
 | Too many Geckos! | 148127 | [148127-too-many-geckos.json](./148127-too-many-geckos.json) |
 | Too Many Humans | 181014 | [181014-too-many-humans.json](./181014-too-many-humans.json) |
