@@ -2177,6 +2177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rap Pop Jump Core | 303999 | [303999-rap-pop-jump-core.json](./303999-rap-pop-jump-core.json) |
 | Rap Quest | 295037 | [295037-rap-quest.json](./295037-rap-quest.json) |
 | Rap Simulator | 250303 | [250303-rap-simulator.json](./250303-rap-simulator.json) |
+| Rap Trivia | 436159 | [436159-rap-trivia.json](./436159-rap-trivia.json) |
 | Rap Uncle | 317769 | [317769-rap-uncle.json](./317769-rap-uncle.json) |
 | Rapala Fishing Frenzy 2009 | 7155 | [7155-rapala-fishing-frenzy-2009.json](./7155-rapala-fishing-frenzy-2009.json) |
 | Rapala Fishing: Daily Catch | 110569 | [110569-rapala-fishing-daily-catch.json](./110569-rapala-fishing-daily-catch.json) |
@@ -8549,6 +8550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ringborn | 231146 | [231146-ringborn.json](./231146-ringborn.json) |
 | Ringbound | 397931 | [397931-ringbound.json](./397931-ringbound.json) |
 | Ringer | 324336 | [324336-ringer.json](./324336-ringer.json) |
+| Ringfall TD | 436109 | [436109-ringfall-td.json](./436109-ringfall-td.json) |
 | Ringies | 34637 | [34637-ringies.json](./34637-ringies.json) |
 | Ringing the Bells for Jim | 397108 | [397108-ringing-the-bells-for-jim.json](./397108-ringing-the-bells-for-jim.json) |
 | Ringleaders | 263013 | [263013-ringleaders.json](./263013-ringleaders.json) |
@@ -8882,6 +8884,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rise of the Triad: Dark War | 2380 | [2380-rise-of-the-triad-dark-war.json](./2380-rise-of-the-triad-dark-war.json) |
 | Rise of the Triad: Ludicrous Edition | 218098 | [218098-rise-of-the-triad-ludicrous-edition.json](./218098-rise-of-the-triad-ludicrous-edition.json) |
 | Rise of the Triad: The Hunt Begins | 84147 | [84147-rise-of-the-triad-the-hunt-begins.json](./84147-rise-of-the-triad-the-hunt-begins.json) |
+| Rise of the Troupe | 436112 | [436112-rise-of-the-troupe.json](./436112-rise-of-the-troupe.json) |
 | Rise of the Underdog King! | 333409 | [333409-rise-of-the-underdog-king.json](./333409-rise-of-the-underdog-king.json) |
 | Rise of the Vanguard | 346525 | [346525-rise-of-the-vanguard.json](./346525-rise-of-the-vanguard.json) |
 | Rise of the Village Hero | 296484 | [296484-rise-of-the-village-hero.json](./296484-rise-of-the-village-hero.json) |
@@ -13221,6 +13224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rubbadubbers | 335108 | [335108-rubbadubbers.json](./335108-rubbadubbers.json) |
 | Rubber | 217272 | [217272-rubber.json](./217272-rubber.json) |
 | Rubber Ball VR | 29254 | [29254-rubber-ball-vr.json](./29254-rubber-ball-vr.json) |
+| Rubber Band Ball | 436101 | [436101-rubber-band-ball.json](./436101-rubber-band-ball.json) |
 | Rubber Bandits | 139684 | [139684-rubber-bandits.json](./139684-rubber-bandits.json) |
 | Rubber Bandits: Animal Bandits | 297456 | [297456-rubber-bandits-animal-bandits.json](./297456-rubber-bandits-animal-bandits.json) |
 | Rubber Bandits: Go Wild Pack | 225071 | [225071-rubber-bandits-go-wild-pack.json](./225071-rubber-bandits-go-wild-pack.json) |
@@ -14717,6 +14721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ryudragon | 296188 | [296188-ryudragon.json](./296188-ryudragon.json) |
 | Ryuki Densyo: Dragoon | 60064 | [60064-ryuki-densyo-dragoon.json](./60064-ryuki-densyo-dragoon.json) |
 | Ryuko: Legend of Shadow Hunter | 174778 | [174778-ryuko-legend-of-shadow-hunter.json](./174778-ryuko-legend-of-shadow-hunter.json) |
+| Ryukyu II | 436154 | [436154-ryukyu-ii.json](./436154-ryukyu-ii.json) |
 | Ryuthela | 353928 | [353928-ryuthela.json](./353928-ryuthela.json) |
 | Ryuu ga Gotoku 0 Kihon Muryou App | 316113 | [316113-ryuu-ga-gotoku-0-kihon-muryou-app.json](./316113-ryuu-ga-gotoku-0-kihon-muryou-app.json) |
 | Ryuu ga Gotoku Ishin! | 12736 | [12736-ryuu-ga-gotoku-ishin.json](./12736-ryuu-ga-gotoku-ishin.json) |
