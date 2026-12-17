@@ -1149,7 +1149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultranium3D | 99824 | [99824-ultranium3d.json](./99824-ultranium3d.json) |
 | UltraNothing | 277832 | [277832-ultranothing.json](./277832-ultranothing.json) |
 | Ultranova | 248025 | [248025-ultranova.json](./248025-ultranova.json) |
-| Ultrapolis | 421464 | [421464-ultrapolis.json](./421464-ultrapolis.json) |
 | Ultrapong: Sega Version | 398657 | [398657-ultrapong-sega-version.json](./398657-ultrapong-sega-version.json) |
 | Ultrapool | 380523 | [380523-ultrapool.json](./380523-ultrapool.json) |
 | Ultraprocessor Ribbon | 412692 | [412692-ultraprocessor-ribbon.json](./412692-ultraprocessor-ribbon.json) |
@@ -1950,7 +1949,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undercroft Warriors | 263727 | [263727-undercroft-warriors.json](./263727-undercroft-warriors.json) |
 | Undercurrent | 187067 | [187067-undercurrent.json](./187067-undercurrent.json) |
 | Undercurrent | 399199 | [399199-undercurrent.json](./399199-undercurrent.json) |
-| Undercurrent: The Hollow Crown | 421578 | [421578-undercurrent-the-hollow-crown.json](./421578-undercurrent-the-hollow-crown.json) |
 | Underdark | 357535 | [357535-underdark.json](./357535-underdark.json) |
 | UnderDark | 313950 | [313950-underdark.json](./313950-underdark.json) |
 | Underdog Arena | 133515 | [133515-underdog-arena.json](./133515-underdog-arena.json) |
@@ -2260,7 +2258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undying Lantern | 197131 | [197131-undying-lantern.json](./197131-undying-lantern.json) |
 | Undying Memoir | 270646 | [270646-undying-memoir.json](./270646-undying-memoir.json) |
 | Undying One | 390250 | [390250-undying-one.json](./390250-undying-one.json) |
-| Undying Renewal | 420947 | [420947-undying-renewal.json](./420947-undying-renewal.json) |
 | Undying Symphony | 163194 | [163194-undying-symphony.json](./163194-undying-symphony.json) |
 | Undying West | 389226 | [389226-undying-west.json](./389226-undying-west.json) |
 | Undying: Halloween 2023 Free DLC | 274656 | [274656-undying-halloween-2023-free-dlc.json](./274656-undying-halloween-2023-free-dlc.json) |
@@ -2454,7 +2451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uni Turret | 116738 | [116738-uni-turret.json](./116738-uni-turret.json) |
 | Uni Ver Se | 185635 | [185635-uni-ver-se.json](./185635-uni-ver-se.json) |
 | Uni-Code | 347197 | [347197-uni-code.json](./347197-uni-code.json) |
-| Uni! | 421884 | [421884-uni.json](./421884-uni.json) |
 | Uni's On Air | 246227 | [246227-unis-on-air.json](./246227-unis-on-air.json) |
 | UniBall | 34331 | [34331-uniball.json](./34331-uniball.json) |
 | Unibat | 252225 | [252225-unibat.json](./252225-unibat.json) |
@@ -2576,7 +2572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | United Force of Osiris | 112168 | [112168-united-force-of-osiris.json](./112168-united-force-of-osiris.json) |
 | United Heist | 215677 | [215677-united-heist.json](./215677-united-heist.json) |
 | United Heist: Facility Zero | 372081 | [372081-united-heist-facility-zero.json](./372081-united-heist-facility-zero.json) |
-| United Online | 420930 | [420930-united-online.json](./420930-united-online.json) |
 | United Penguin Kingdom | 277330 | [277330-united-penguin-kingdom.json](./277330-united-penguin-kingdom.json) |
 | United Penguin Kingdom: Huddle up | 277167 | [277167-united-penguin-kingdom-huddle-up.json](./277167-united-penguin-kingdom-huddle-up.json) |
 | United Sects of America | 275385 | [275385-united-sects-of-america.json](./275385-united-sects-of-america.json) |
@@ -2758,7 +2753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknown Rules | 302477 | [302477-unknown-rules.json](./302477-unknown-rules.json) |
 | Unknown Scrolls | 113719 | [113719-unknown-scrolls.json](./113719-unknown-scrolls.json) |
 | Unknown Seas | 297849 | [297849-unknown-seas.json](./297849-unknown-seas.json) |
-| Unknown Signal | 421651 | [421651-unknown-signal.json](./421651-unknown-signal.json) |
 | Unknown Signal: Invasion | 290695 | [290695-unknown-signal-invasion.json](./290695-unknown-signal-invasion.json) |
 | Unknown Soldier: Mokuba no Houkou | 267396 | [267396-unknown-soldier-mokuba-no-houkou.json](./267396-unknown-soldier-mokuba-no-houkou.json) |
 | Unknown Soul With Me | 281920 | [281920-unknown-soul-with-me.json](./281920-unknown-soul-with-me.json) |
@@ -2825,7 +2819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlimited World Book: Retro | 193513 | [193513-unlimited-world-book-retro.json](./193513-unlimited-world-book-retro.json) |
 | Unlimited Worlds | 298616 | [298616-unlimited-worlds.json](./298616-unlimited-worlds.json) |
 | Unline | 278501 | [278501-unline.json](./278501-unline.json) |
-| Unlisted | 422034 | [422034-unlisted.json](./422034-unlisted.json) |
 | Unlit | 126831 | [126831-unlit.json](./126831-unlit.json) |
 | Unlit | 181815 | [181815-unlit.json](./181815-unlit.json) |
 | Unlit: Side Scrolling Arcade | 122092 | [122092-unlit-side-scrolling-arcade.json](./122092-unlit-side-scrolling-arcade.json) |
@@ -3093,7 +3086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unrestricted Pest Control | 262824 | [262824-unrestricted-pest-control.json](./262824-unrestricted-pest-control.json) |
 | Unreturning | 350152 | [350152-unreturning.json](./350152-unreturning.json) |
 | Unriddle | 187435 | [187435-unriddle.json](./187435-unriddle.json) |
-| Unrivaled | 421359 | [421359-unrivaled.json](./421359-unrivaled.json) |
 | Unrivaled Heroes | 278933 | [278933-unrivaled-heroes.json](./278933-unrivaled-heroes.json) |
 | Unrivaled Under the Sun | 433931 | [433931-unrivaled-under-the-sun.json](./433931-unrivaled-under-the-sun.json) |
 | Unroaded | 115440 | [115440-unroaded.json](./115440-unroaded.json) |
@@ -3293,7 +3285,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Criterion Racing Game | 61510 | [61510-untitled-criterion-racing-game.json](./61510-untitled-criterion-racing-game.json) |
 | Untitled Cuphead Sequel | 404675 | [404675-untitled-cuphead-sequel.json](./404675-untitled-cuphead-sequel.json) |
 | Untitled Darkness | 164302 | [164302-untitled-darkness.json](./164302-untitled-darkness.json) |
-| Untitled Dog Game | 421767 | [421767-untitled-dog-game.json](./421767-untitled-dog-game.json) |
 | Untitled Dragon Age Game | 130891 | [130891-untitled-dragon-age-game.json](./130891-untitled-dragon-age-game.json) |
 | Untitled Dungeons & Dragons Game | 291609 | [291609-untitled-dungeons-and-dragons-game.json](./291609-untitled-dungeons-and-dragons-game.json) |
 | Untitled Experimental Platformer by KG | 316699 | [316699-untitled-experimental-platformer-by-kg.json](./316699-untitled-experimental-platformer-by-kg.json) |
@@ -3812,7 +3803,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Yeti! | 6647 | [6647-urban-yeti.json](./6647-urban-yeti.json) |
 | Urban Yuri: A Lady's Romance Manifesto | 370060 | [370060-urban-yuri-a-ladys-romance-manifesto.json](./370060-urban-yuri-a-ladys-romance-manifesto.json) |
 | Urbance Clans Card Battle! | 107879 | [107879-urbance-clans-card-battle.json](./107879-urbance-clans-card-battle.json) |
-| Urbanism | 421114 | [421114-urbanism.json](./421114-urbanism.json) |
 | Urbanix | 65091 | [65091-urbanix.json](./65091-urbanix.json) |
 | Urbano: Legends' Debut | 216853 | [216853-urbano-legends-debut.json](./216853-urbano-legends-debut.json) |
 | Urbek City Builder | 151535 | [151535-urbek-city-builder.json](./151535-urbek-city-builder.json) |
@@ -3975,7 +3965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Usual | 296624 | [296624-usual.json](./296624-usual.json) |
 | Usual John | 105141 | [105141-usual-john.json](./105141-usual-john.json) |
 | Usual June | 279615 | [279615-usual-june.json](./279615-usual-june.json) |
-| Usurpatio | 421001 | [421001-usurpatio.json](./421001-usurpatio.json) |
 | Usurpator | 120025 | [120025-usurpator.json](./120025-usurpator.json) |
 | Usurper | 267788 | [267788-usurper.json](./267788-usurper.json) |
 | Usurper | 345530 | [345530-usurper.json](./345530-usurper.json) |
