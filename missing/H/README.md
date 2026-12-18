@@ -2848,6 +2848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haters, kill them all! | 86540 | [86540-haters-kill-them-all.json](./86540-haters-kill-them-all.json) |
 | Hatetris | 280702 | [280702-hatetris.json](./280702-hatetris.json) |
 | Hatfields and McCoys | 209864 | [209864-hatfields-and-mccoys.json](./209864-hatfields-and-mccoys.json) |
+| Hatfinity | 436218 | [436218-hatfinity.json](./436218-hatfinity.json) |
 | HatLand | 247970 | [247970-hatland.json](./247970-hatland.json) |
 | Hatland Adventures | 35818 | [35818-hatland-adventures.json](./35818-hatland-adventures.json) |
 | Hatman | 427773 | [427773-hatman.json](./427773-hatman.json) |
@@ -4586,6 +4587,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Builder | 352221 | [352221-hell-builder.json](./352221-hell-builder.json) |
 | Hell Cab | 57625 | [57625-hell-cab.json](./57625-hell-cab.json) |
 | Hell Can Wait | 133412 | [133412-hell-can-wait.json](./133412-hell-can-wait.json) |
+| Hell Can Wait | 436258 | [436258-hell-can-wait.json](./436258-hell-can-wait.json) |
 | Hell Cleaners | 407771 | [407771-hell-cleaners.json](./407771-hell-cleaners.json) |
 | Hell Clock: Cursed War | 404456 | [404456-hell-clock-cursed-war.json](./404456-hell-clock-cursed-war.json) |
 | Hell Corp | 154568 | [154568-hell-corp.json](./154568-hell-corp.json) |
@@ -6437,6 +6439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herd is Coming | 118300 | [118300-herd-is-coming.json](./118300-herd-is-coming.json) |
 | Herd!!! | 234004 | [234004-herd.json](./234004-herd.json) |
 | Herder | 149862 | [149862-herder.json](./149862-herder.json) |
+| Herdict | 436203 | [436203-herdict.json](./436203-herdict.json) |
 | Herding Cats | 208262 | [208262-herding-cats.json](./208262-herding-cats.json) |
 | Herdles | 258749 | [258749-herdles.json](./258749-herdles.json) |
 | Herdy Gerdy | 43657 | [43657-herdy-gerdy.json](./43657-herdy-gerdy.json) |
@@ -9578,6 +9581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hive | 14113 | [14113-hive.json](./14113-hive.json) |
 | Hive | 172032 | [172032-hive.json](./172032-hive.json) |
 | Hive | 212144 | [212144-hive.json](./212144-hive.json) |
+| Hive | 436242 | [436242-hive.json](./436242-hive.json) |
 | Hive | 5604 | [5604-hive.json](./5604-hive.json) |
 | Hive | 94858 | [94858-hive.json](./94858-hive.json) |
 | Hive and Seek | 304176 | [304176-hive-and-seek.json](./304176-hive-and-seek.json) |
@@ -12520,6 +12524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | House of Wolves | 200847 | [200847-house-of-wolves.json](./200847-house-of-wolves.json) |
 | House of Wonders: Kitty Kat Wedding | 53195 | [53195-house-of-wonders-kitty-kat-wedding.json](./53195-house-of-wonders-kitty-kat-wedding.json) |
 | House on [Redacted] Street | 352197 | [352197-house-on-redacted-street.json](./352197-house-on-redacted-street.json) |
+| House on Wheels | 436202 | [436202-house-on-wheels.json](./436202-house-on-wheels.json) |
 | House Painting: Simulator | 328513 | [328513-house-painting-simulator.json](./328513-house-painting-simulator.json) |
 | House Party: Business and Pleasure Style Pack | 312251 | [312251-house-party-business-and-pleasure-style-pack.json](./312251-house-party-business-and-pleasure-style-pack.json) |
 | House Party: Detective Liz Katz in a Gritty Kitty Murder Mystery | 249114 | [249114-house-party-detective-liz-katz-in-a-gritty-kitty-murder-mystery.json](./249114-house-party-detective-liz-katz-in-a-gritty-kitty-murder-mystery.json) |
