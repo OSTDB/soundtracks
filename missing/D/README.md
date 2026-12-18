@@ -10726,7 +10726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino Crisis | 317628 | [317628-dino-crisis.json](./317628-dino-crisis.json) |
 | Dino Crisis | 329772 | [329772-dino-crisis.json](./329772-dino-crisis.json) |
 | Dino Crisis 2 | 329776 | [329776-dino-crisis-2.json](./329776-dino-crisis-2.json) |
-| Dino Crisis 2 | 416083 | [416083-dino-crisis-2.json](./416083-dino-crisis-2.json) |
 | Dino Crisis 3 | 5813 | [5813-dino-crisis-3.json](./5813-dino-crisis-3.json) |
 | Dino Crisis Bundle | 329777 | [329777-dino-crisis-bundle.json](./329777-dino-crisis-bundle.json) |
 | Dino Crisis Rebirth | 389501 | [389501-dino-crisis-rebirth.json](./389501-dino-crisis-rebirth.json) |
@@ -15477,6 +15476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dottore and XXII: New Year's Story | 436080 | [436080-dottore-and-xxii-new-years-story.json](./436080-dottore-and-xxii-new-years-story.json) |
 | Dottori-kun | 40099 | [40099-dottori-kun.json](./40099-dottori-kun.json) |
 | Dotty | 265692 | [265692-dotty.json](./265692-dotty.json) |
+| Dotty Bead | 423075 | [423075-dotty-bead.json](./423075-dotty-bead.json) |
 | Dotu | 330110 | [330110-dotu.json](./330110-dotu.json) |
 | DotX | 110633 | [110633-dotx.json](./110633-dotx.json) |
 | Dotzz | 26536 | [26536-dotzz.json](./26536-dotzz.json) |
