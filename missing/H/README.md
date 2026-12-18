@@ -336,6 +336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hai! Tetsuman-desu | 242860 | [242860-hai-tetsuman-desu.json](./242860-hai-tetsuman-desu.json) |
 | Hǎidǐ Xúnbǎo | 110136 | [110136-haidi-xunbao.json](./110136-haidi-xunbao.json) |
 | Haifa | 338098 | [338098-haifa.json](./338098-haifa.json) |
+| Haigla | 435491 | [435491-haigla.json](./435491-haigla.json) |
 | Haiiro no Umi nite Kimi wo Matsu | 285899 | [285899-haiiro-no-umi-nite-kimi-wo-matsu.json](./285899-haiiro-no-umi-nite-kimi-wo-matsu.json) |
 | Haikei, Kanshu Hajimemashita | 135446 | [135446-haikei-kanshu-hajimemashita.json](./135446-haikei-kanshu-hajimemashita.json) |
 | Haiki | 141134 | [141134-haiki.json](./141134-haiki.json) |
@@ -2170,6 +2171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hard Winter | 25769 | [25769-hard-winter.json](./25769-hard-winter.json) |
 | Hard Work | 133262 | [133262-hard-work.json](./133262-hard-work.json) |
 | Hard Work | 343766 | [343766-hard-work.json](./343766-hard-work.json) |
+| Hard Worker | 435037 | [435037-hard-worker.json](./435037-hard-worker.json) |
 | Hard Yardage | 84406 | [84406-hard-yardage.json](./84406-hard-yardage.json) |
 | Hard-Hat Domo | 69134 | [69134-hard-hat-domo.json](./69134-hard-hat-domo.json) |
 | Hard-Life | 219809 | [219809-hard-life.json](./219809-hard-life.json) |
@@ -2637,6 +2639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harvest Island | 133155 | [133155-harvest-island.json](./133155-harvest-island.json) |
 | Harvest Island: Beginnings | 159878 | [159878-harvest-island-beginnings.json](./159878-harvest-island-beginnings.json) |
 | Harvest Island: Ending Expansion | 358240 | [358240-harvest-island-ending-expansion.json](./358240-harvest-island-ending-expansion.json) |
+| Harvest King | 435515 | [435515-harvest-king.json](./435515-harvest-king.json) |
 | Harvest Knight | 276840 | [276840-harvest-knight.json](./276840-harvest-knight.json) |
 | Harvest Land | 101485 | [101485-harvest-land.json](./101485-harvest-land.json) |
 | Harvest Life + Castaway Paradise | 247494 | [247494-harvest-life-castaway-paradise.json](./247494-harvest-life-castaway-paradise.json) |
@@ -3853,6 +3856,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearth's Neighbor | 388350 | [388350-hearths-neighbor.json](./388350-hearths-neighbor.json) |
 | Hearth's Neighbor 2: Magistarium | 389024 | [389024-hearths-neighbor-2-magistarium.json](./389024-hearths-neighbor-2-magistarium.json) |
 | Hearth's Pantheon | 251957 | [251957-hearths-pantheon.json](./251957-hearths-pantheon.json) |
+| Hearthfelt | 435020 | [435020-hearthfelt.json](./435020-hearthfelt.json) |
 | Hearthguard | 356677 | [356677-hearthguard.json](./356677-hearthguard.json) |
 | Hearthkeeper | 253489 | [253489-hearthkeeper.json](./253489-hearthkeeper.json) |
 | Hearthlands | 28325 | [28325-hearthlands.json](./28325-hearthlands.json) |
