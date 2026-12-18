@@ -7323,6 +7323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fishing Clash | 91230 | [91230-fishing-clash.json](./91230-fishing-clash.json) |
 | Fishing Clash 2020: Fish Catching Games | 135263 | [135263-fishing-clash-2020-fish-catching-games.json](./135263-fishing-clash-2020-fish-catching-games.json) |
 | Fishing Clicker | 333667 | [333667-fishing-clicker.json](./333667-fishing-clicker.json) |
+| Fishing Company Tycoon: Harbor to Market | 436229 | [436229-fishing-company-tycoon-harbor-to-market.json](./436229-fishing-company-tycoon-harbor-to-market.json) |
 | Fishing Corner | 373289 | [373289-fishing-corner.json](./373289-fishing-corner.json) |
 | Fishing Craze | 294739 | [294739-fishing-craze.json](./294739-fishing-craze.json) |
 | Fishing Derby | 18105 | [18105-fishing-derby.json](./18105-fishing-derby.json) |
@@ -15210,6 +15211,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Furball | 92127 | [92127-furball.json](./92127-furball.json) |
 | Furball Blitz! | 297873 | [297873-furball-blitz.json](./297873-furball-blitz.json) |
 | Furball Farm | 324317 | [324317-furball-farm.json](./324317-furball-farm.json) |
+| Furball Fortress | 436238 | [436238-furball-fortress.json](./436238-furball-fortress.json) |
 | Furball Over the Front: 1938 | 219190 | [219190-furball-over-the-front-1938.json](./219190-furball-over-the-front-1938.json) |
 | Furballs | 180467 | [180467-furballs.json](./180467-furballs.json) |
 | FurBalls Racing | 207299 | [207299-furballs-racing.json](./207299-furballs-racing.json) |
