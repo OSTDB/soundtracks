@@ -1065,6 +1065,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultracore | 107188 | [107188-ultracore.json](./107188-ultracore.json) |
 | Ultracore: Collector's Edition | 116153 | [116153-ultracore-collectors-edition.json](./116153-ultracore-collectors-edition.json) |
 | UltraCorps | 62245 | [62245-ultracorps.json](./62245-ultracorps.json) |
+| UltraCrack | 436455 | [436455-ultracrack.json](./436455-ultracrack.json) |
 | UltraDeep | 367866 | [367866-ultradeep.json](./367866-ultradeep.json) |
 | Ultradian | 265132 | [265132-ultradian.json](./265132-ultradian.json) |
 | Ultrafeminine | 411305 | [411305-ultrafeminine.json](./411305-ultrafeminine.json) |
