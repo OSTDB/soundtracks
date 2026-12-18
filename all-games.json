@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T03:45:56.161Z",
-  "total_soundtracks": 4165,
+  "generated_at": "2026-12-18T04:05:54.231Z",
+  "total_soundtracks": 4166,
   "games": [
     {
       "igdb_id": 292844,
@@ -31074,6 +31074,20 @@
           "album_name": "Nuclear Throne OST",
           "spotify_url": "https://open.spotify.com/album/18KT43i3EMpBQgoGFx0MVP",
           "apple_music_url": "https://music.apple.com/us/album/nuclear-throne-ost/1069230786",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 416258,
+      "game_name": "Nudge",
+      "game_url": "https://ostdb.net/games/nudge",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736560a51fb367dbeedf150240",
+      "albums": [
+        {
+          "album_name": "nudge (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/00Q6IxA7yAoPen1aC6nFCP",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
