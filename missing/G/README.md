@@ -2767,6 +2767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gebo | 178196 | [178196-gebo.json](./178196-gebo.json) |
 | Gebockers | 165260 | [165260-gebockers.json](./165260-gebockers.json) |
 | Gecko Blaster | 43256 | [43256-gecko-blaster.json](./43256-gecko-blaster.json) |
+| Gecko Glide | 436283 | [436283-gecko-glide.json](./436283-gecko-glide.json) |
 | Gecko Gods | 151312 | [151312-gecko-gods.json](./151312-gecko-gods.json) |
 | Gecko Shuffle | 402846 | [402846-gecko-shuffle.json](./402846-gecko-shuffle.json) |
 | Geckorientalism | 370998 | [370998-geckorientalism.json](./370998-geckorientalism.json) |
@@ -3120,6 +3121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | General Population | 169820 | [169820-general-population.json](./169820-general-population.json) |
 | General Practice | 402720 | [402720-general-practice.json](./402720-general-practice.json) |
 | General Practitioner 2 | 196468 | [196468-general-practitioner-2.json](./196468-general-practitioner-2.json) |
+| General Quarters 1942 | 436312 | [436312-general-quarters-1942.json](./436312-general-quarters-1942.json) |
 | General Room | 176979 | [176979-general-room.json](./176979-general-room.json) |
 | General Staff: Black Powder | 249226 | [249226-general-staff-black-powder.json](./249226-general-staff-black-powder.json) |
 | General Tactics: An Shi Rebellion | 363138 | [363138-general-tactics-an-shi-rebellion.json](./363138-general-tactics-an-shi-rebellion.json) |
@@ -9310,6 +9312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grave-Queen | 219806 | [219806-grave-queen.json](./219806-grave-queen.json) |
 | Graveball | 26169 | [26169-graveball.json](./26169-graveball.json) |
 | Gravebind | 350696 | [350696-gravebind.json](./350696-gravebind.json) |
+| Graveblight | 436305 | [436305-graveblight.json](./436305-graveblight.json) |
 | GraveBond | 272390 | [272390-gravebond.json](./272390-gravebond.json) |
 | Gravebound | 345195 | [345195-gravebound.json](./345195-gravebound.json) |
 | Gravebound | 347427 | [347427-gravebound.json](./347427-gravebound.json) |
@@ -10276,6 +10279,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grid Games: Color Coded | 105566 | [105566-grid-games-color-coded.json](./105566-grid-games-color-coded.json) |
 | Grid Gladiators | 343310 | [343310-grid-gladiators.json](./343310-grid-gladiators.json) |
 | Grid Glyphs | 316281 | [316281-grid-glyphs.json](./316281-grid-glyphs.json) |
+| Grid Grief | 436293 | [436293-grid-grief.json](./436293-grid-grief.json) |
 | Grid Gunner | 105179 | [105179-grid-gunner.json](./105179-grid-gunner.json) |
 | Grid Iron 2 | 94220 | [94220-grid-iron-2.json](./94220-grid-iron-2.json) |
 | Grid Leaper | 167502 | [167502-grid-leaper.json](./167502-grid-leaper.json) |
