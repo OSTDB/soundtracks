@@ -1534,6 +1534,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetscout: Mystery of Valunians | 174211 | [174211-jetscout-mystery-of-valunians.json](./174211-jetscout-mystery-of-valunians.json) |
 | Jetset | 84327 | [84327-jetset.json](./84327-jetset.json) |
 | JetSet Secrets | 64262 | [64262-jetset-secrets.json](./64262-jetset-secrets.json) |
+| Jetsoccer | 435064 | [435064-jetsoccer.json](./435064-jetsoccer.json) |
 | Jetsons: The Computer Game | 15233 | [15233-jetsons-the-computer-game.json](./15233-jetsons-the-computer-game.json) |
 | Jetstrike | 37108 | [37108-jetstrike.json](./37108-jetstrike.json) |
 | Jett Rider | 260657 | [260657-jett-rider.json](./260657-jett-rider.json) |
