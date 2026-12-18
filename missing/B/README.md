@@ -10317,6 +10317,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackguards: Untold Legends | 11105 | [11105-blackguards-untold-legends.json](./11105-blackguards-untold-legends.json) |
 | Blackhaven | 160683 | [160683-blackhaven.json](./160683-blackhaven.json) |
 | Blackhawk Striker 2 | 206293 | [206293-blackhawk-striker-2.json](./206293-blackhawk-striker-2.json) |
+| Blackhead Removal Game | 436450 | [436450-blackhead-removal-game.json](./436450-blackhead-removal-game.json) |
 | Blackheart | 249897 | [249897-blackheart.json](./249897-blackheart.json) |
 | BlackHill | 211005 | [211005-blackhill.json](./211005-blackhill.json) |
 | Blackhole | 13220 | [13220-blackhole.json](./13220-blackhole.json) |
@@ -12037,6 +12038,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloki | 276965 | [276965-bloki.json](./276965-bloki.json) |
 | Bloki | 384888 | [384888-bloki.json](./384888-bloki.json) |
 | Bloki | 96143 | [96143-bloki.json](./96143-bloki.json) |
+| Blokia Designer | 436423 | [436423-blokia-designer.json](./436423-blokia-designer.json) |
 | Blokin | 102695 | [102695-blokin.json](./102695-blokin.json) |
 | Blokin | 111633 | [111633-blokin.json](./111633-blokin.json) |
 | Blokker | 156585 | [156585-blokker.json](./156585-blokker.json) |
@@ -15026,6 +15028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Borobodur: The Planet of Doom | 14334 | [14334-borobodur-the-planet-of-doom.json](./14334-borobodur-the-planet-of-doom.json) |
 | Borodino | 14335 | [14335-borodino.json](./14335-borodino.json) |
 | Borrowed Book | 314071 | [314071-borrowed-book.json](./314071-borrowed-book.json) |
+| Borrowed Glow | 436408 | [436408-borrowed-glow.json](./436408-borrowed-glow.json) |
 | Borrowed Landscapes | 176776 | [176776-borrowed-landscapes.json](./176776-borrowed-landscapes.json) |
 | Borrowed Light | 402503 | [402503-borrowed-light.json](./402503-borrowed-light.json) |
 | Borrowed Sight | 414866 | [414866-borrowed-sight.json](./414866-borrowed-sight.json) |
@@ -16840,6 +16843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Break the Game | 74983 | [74983-break-the-game.json](./74983-break-the-game.json) |
 | Break the Glass Cup: Breaking Physics Puzzle | 269364 | [269364-break-the-glass-cup-breaking-physics-puzzle.json](./269364-break-the-glass-cup-breaking-physics-puzzle.json) |
 | Break the Ice | 359739 | [359739-break-the-ice.json](./359739-break-the-ice.json) |
+| Break the Ice (Cubes) | 436442 | [436442-break-the-ice-cubes.json](./436442-break-the-ice-cubes.json) |
 | Break the Ice Sushi Pack | 77610 | [77610-break-the-ice-sushi-pack.json](./77610-break-the-ice-sushi-pack.json) |
 | Break The Line | 296500 | [296500-break-the-line.json](./296500-break-the-line.json) |
 | Break the Loop | 267161 | [267161-break-the-loop.json](./267161-break-the-loop.json) |
@@ -19953,6 +19957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burning Ball | 169347 | [169347-burning-ball.json](./169347-burning-ball.json) |
 | Burning Birds | 341853 | [341853-burning-birds.json](./341853-burning-birds.json) |
 | Burning Blade | 60648 | [60648-burning-blade.json](./60648-burning-blade.json) |
+| Burning Boat | 436407 | [436407-burning-boat.json](./436407-burning-boat.json) |
 | Burning Branch | 250724 | [250724-burning-branch.json](./250724-burning-branch.json) |
 | Burning Brick Breaker | 170070 | [170070-burning-brick-breaker.json](./170070-burning-brick-breaker.json) |
 | Burning Bridges | 414750 | [414750-burning-bridges.json](./414750-burning-bridges.json) |
