@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T18:25:57.118Z",
-  "total_soundtracks": 4177,
+  "generated_at": "2026-12-18T19:25:56.923Z",
+  "total_soundtracks": 4179,
   "games": [
     {
       "igdb_id": 292844,
@@ -33797,6 +33797,20 @@
       ]
     },
     {
+      "igdb_id": 413592,
+      "game_name": "Plasmaborne",
+      "game_url": "https://ostdb.net/games/plasmaborne",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730fabd4037c5e6a47262d15a1",
+      "albums": [
+        {
+          "album_name": "Plasmaborne (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5x5vOxaymeYDywmr0oX6f8",
+          "apple_music_url": "https://music.apple.com/us/album/plasmaborne-original-game-soundtrack/1886129440",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2161,
       "game_name": "Playboy: The Mansion",
       "game_url": "https://ostdb.net/games/playboy-the-mansion",
@@ -48205,7 +48219,7 @@
         {
           "album_name": "The Watcher (Original Score)",
           "spotify_url": "https://open.spotify.com/album/16Sf3AzpaR5PgvdDJoUZLQ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-watcher-original-score/6844151789",
           "album_link_url": ""
         }
       ]
@@ -48840,6 +48854,20 @@
           "album_name": "Tiny Bunny (Original Game Soundtrack Compilation 1-4 Episode)",
           "spotify_url": "https://open.spotify.com/album/5kL3FbRjyYQnpqik4vsIgP",
           "apple_music_url": "https://music.apple.com/us/album/tiny-bunny-original-game-soundtrack-compilation-1-4/1807193130",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413532,
+      "game_name": "Tiny Flock",
+      "game_url": "https://ostdb.net/games/tiny-flock",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b8d19ad227c8f16d171682ad",
+      "albums": [
+        {
+          "album_name": "Tiny Flock (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6qBlhEeBZ8COYsB3WxAAA0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
