@@ -1110,6 +1110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sal. | 266231 | [266231-sal.json](./266231-sal.json) |
 | Sal's Sublime Sundae | 146592 | [146592-sals-sublime-sundae.json](./146592-sals-sublime-sundae.json) |
 | Sala de Juegos 3D | 414507 | [414507-sala-de-juegos-3d.json](./414507-sala-de-juegos-3d.json) |
+| Sala Manager | 435991 | [435991-sala-manager.json](./435991-sala-manager.json) |
 | Salaam | 127341 | [127341-salaam.json](./127341-salaam.json) |
 | Salacot Jack: Deluxe | 316400 | [316400-salacot-jack-deluxe.json](./316400-salacot-jack-deluxe.json) |
 | Salad Bar Tycoon | 147924 | [147924-salad-bar-tycoon.json](./147924-salad-bar-tycoon.json) |
@@ -2679,6 +2680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Save Rob | 354909 | [354909-save-rob.json](./354909-save-rob.json) |
 | Save Room: Organization Game | 199573 | [199573-save-room-organization-game.json](./199573-save-room-organization-game.json) |
 | Save Room: The Merchant | 256726 | [256726-save-room-the-merchant.json](./256726-save-room-the-merchant.json) |
+| Save Rupiah | 435984 | [435984-save-rupiah.json](./435984-save-rupiah.json) |
 | Save Santa | 219611 | [219611-save-santa.json](./219611-save-santa.json) |
 | Save Scream and Run | 319279 | [319279-save-scream-and-run.json](./319279-save-scream-and-run.json) |
 | Save Scummer | 228313 | [228313-save-scummer.json](./228313-save-scummer.json) |
