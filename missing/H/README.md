@@ -1565,6 +1565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Handyman Flipper: House Stories | 411166 | [411166-handyman-flipper-house-stories.json](./411166-handyman-flipper-house-stories.json) |
 | Handyman Legend | 220032 | [220032-handyman-legend.json](./220032-handyman-legend.json) |
 | Handyman: House Repair and Flip | 378758 | [378758-handyman-house-repair-and-flip.json](./378758-handyman-house-repair-and-flip.json) |
+| Handymen Together | 436300 | [436300-handymen-together.json](./436300-handymen-together.json) |
 | Handyworker's Tale | 176590 | [176590-handyworkers-tale.json](./176590-handyworkers-tale.json) |
 | Haneda Girl | 222901 | [222901-haneda-girl.json](./222901-haneda-girl.json) |
 | Hanefield Asylum | 159502 | [159502-hanefield-asylum.json](./159502-hanefield-asylum.json) |
@@ -7263,6 +7264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hex of the Lich | 164889 | [164889-hex-of-the-lich.json](./164889-hex-of-the-lich.json) |
 | Hex Park | 380134 | [380134-hex-park.json](./380134-hex-park.json) |
 | Hex Park: Master DLC | 411828 | [411828-hex-park-master-dlc.json](./411828-hex-park-master-dlc.json) |
+| Hex Party | 436341 | [436341-hex-party.json](./436341-hex-party.json) |
 | Hex Phase | 30609 | [30609-hex-phase.json](./30609-hex-phase.json) |
 | Hex Picross | 213362 | [213362-hex-picross.json](./213362-hex-picross.json) |
 | Hex Pipe | 403665 | [403665-hex-pipe.json](./403665-hex-pipe.json) |
@@ -9526,11 +9528,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hitman Trilogy | 20084 | [20084-hitman-trilogy.json](./20084-hitman-trilogy.json) |
 | Hitman World of Assassination Celebrity Bundle | 331525 | [331525-hitman-world-of-assassination-celebrity-bundle.json](./331525-hitman-world-of-assassination-celebrity-bundle.json) |
 | Hitman World of Assassination: 25th Anniversary Edition | 347699 | [347699-hitman-world-of-assassination-25th-anniversary-edition.json](./347699-hitman-world-of-assassination-25th-anniversary-edition.json) |
+| Hitman World of Assassination: Alter Ego Pack | 436321 | [436321-hitman-world-of-assassination-alter-ego-pack.json](./436321-hitman-world-of-assassination-alter-ego-pack.json) |
 | Hitman World of Assassination: Bruce Lee | 370132 | [370132-hitman-world-of-assassination-bruce-lee.json](./370132-hitman-world-of-assassination-bruce-lee.json) |
 | Hitman World of Assassination: Deluxe Edition | 279246 | [279246-hitman-world-of-assassination-deluxe-edition.json](./279246-hitman-world-of-assassination-deluxe-edition.json) |
 | Hitman World of Assassination: Episode - Sapienza | 331904 | [331904-hitman-world-of-assassination-episode-sapienza.json](./331904-hitman-world-of-assassination-episode-sapienza.json) |
 | Hitman World of Assassination: Part One | 284857 | [284857-hitman-world-of-assassination-part-one.json](./284857-hitman-world-of-assassination-part-one.json) |
+| Hitman World of Assassination: Rockstar Pack | 436320 | [436320-hitman-world-of-assassination-rockstar-pack.json](./436320-hitman-world-of-assassination-rockstar-pack.json) |
 | Hitman World of Assassination: Signature Edition | 338082 | [338082-hitman-world-of-assassination-signature-edition.json](./338082-hitman-world-of-assassination-signature-edition.json) |
+| Hitman World of Assassination: The Getaway Pack | 436322 | [436322-hitman-world-of-assassination-the-getaway-pack.json](./436322-hitman-world-of-assassination-the-getaway-pack.json) |
+| Hitman World of Assassination: The Herbalist Pack | 436323 | [436323-hitman-world-of-assassination-the-herbalist-pack.json](./436323-hitman-world-of-assassination-the-herbalist-pack.json) |
 | Hitman World of Assassination: The Undying Pack | 287866 | [287866-hitman-world-of-assassination-the-undying-pack.json](./287866-hitman-world-of-assassination-the-undying-pack.json) |
 | Hitman World of Assassination: The Wizard Pack | 405098 | [405098-hitman-world-of-assassination-the-wizard-pack.json](./405098-hitman-world-of-assassination-the-wizard-pack.json) |
 | Hitman World of Assassination: VR Access | 317632 | [317632-hitman-world-of-assassination-vr-access.json](./317632-hitman-world-of-assassination-vr-access.json) |
