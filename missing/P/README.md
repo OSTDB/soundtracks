@@ -13450,6 +13450,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polly Pocket!: Super Splash Island | 49434 | [49434-polly-pocket-super-splash-island.json](./49434-polly-pocket-super-splash-island.json) |
 | Polly the Frog | 182713 | [182713-polly-the-frog.json](./182713-polly-the-frog.json) |
 | Polly the Frog 2: Island Hopper | 182711 | [182711-polly-the-frog-2-island-hopper.json](./182711-polly-the-frog-2-island-hopper.json) |
+| Polly The Warrior | 436430 | [436430-polly-the-warrior.json](./436430-polly-the-warrior.json) |
 | Polly's Puzzle Box | 403327 | [403327-pollys-puzzle-box.json](./403327-pollys-puzzle-box.json) |
 | Pollywog | 386398 | [386398-pollywog.json](./386398-pollywog.json) |
 | Pollywog Peril | 245180 | [245180-pollywog-peril.json](./245180-pollywog-peril.json) |
