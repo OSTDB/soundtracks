@@ -539,6 +539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fade Memory | 236119 | [236119-fade-memory.json](./236119-fade-memory.json) |
 | Fade Out | 118292 | [118292-fade-out.json](./118292-fade-out.json) |
 | Fade Out | 380755 | [380755-fade-out.json](./380755-fade-out.json) |
+| Fade Out | 435027 | [435027-fade-out.json](./435027-fade-out.json) |
 | Fade to Black | 12427 | [12427-fade-to-black.json](./12427-fade-to-black.json) |
 | Fade to Silence | 76887 | [76887-fade-to-silence.json](./76887-fade-to-silence.json) |
 | Fade: A Ghost Story | 307742 | [307742-fade-a-ghost-story.json](./307742-fade-a-ghost-story.json) |
@@ -3444,6 +3445,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fatal Curse | 156901 | [156901-fatal-curse.json](./156901-fatal-curse.json) |
 | Fatal Delivery | 323530 | [323530-fatal-delivery.json](./323530-fatal-delivery.json) |
 | Fatal Dopamine | 336840 | [336840-fatal-dopamine.json](./336840-fatal-dopamine.json) |
+| Fatal Draw | 434990 | [434990-fatal-draw.json](./434990-fatal-draw.json) |
 | Fatal Error | 150806 | [150806-fatal-error.json](./150806-fatal-error.json) |
 | Fatal Escape | 60485 | [60485-fatal-escape.json](./60485-fatal-escape.json) |
 | Fatal Evidence: Art of Murder | 323847 | [323847-fatal-evidence-art-of-murder.json](./323847-fatal-evidence-art-of-murder.json) |
@@ -15080,6 +15082,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fungal Colony Simulator | 257690 | [257690-fungal-colony-simulator.json](./257690-fungal-colony-simulator.json) |
 | Fungal Descent | 220370 | [220370-fungal-descent.json](./220370-fungal-descent.json) |
 | Fungal Fiefdom | 293567 | [293567-fungal-fiefdom.json](./293567-fungal-fiefdom.json) |
+| Fungal Front | 435024 | [435024-fungal-front.json](./435024-fungal-front.json) |
 | FungEye | 291235 | [291235-fungeye.json](./291235-fungeye.json) |
 | Funghi Explosion | 112100 | [112100-funghi-explosion.json](./112100-funghi-explosion.json) |
 | Fungi | 127590 | [127590-fungi.json](./127590-fungi.json) |
