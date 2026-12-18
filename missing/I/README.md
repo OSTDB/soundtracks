@@ -388,7 +388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Have a Dream | 255703 | [255703-i-have-a-dream.json](./255703-i-have-a-dream.json) |
 | I Have A Fear | 229468 | [229468-i-have-a-fear.json](./229468-i-have-a-fear.json) |
 | I Have a Sect in the Mountains | 374903 | [374903-i-have-a-sect-in-the-mountains.json](./374903-i-have-a-sect-in-the-mountains.json) |
-| I Have an Adventure House | 417345 | [417345-i-have-an-adventure-house.json](./417345-i-have-an-adventure-house.json) |
 | I Have an Item | 384113 | [384113-i-have-an-item.json](./384113-i-have-an-item.json) |
 | I Have Been There Twice | 274282 | [274282-i-have-been-there-twice.json](./274282-i-have-been-there-twice.json) |
 | I Have Bingo but Cannot Scream | 436047 | [436047-i-have-bingo-but-cannot-scream.json](./436047-i-have-bingo-but-cannot-scream.json) |
@@ -631,7 +630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wanna Be the Guy | 14143 | [14143-i-wanna-be-the-guy.json](./14143-i-wanna-be-the-guy.json) |
 | I Wanna Be The Guy Remastered | 328426 | [328426-i-wanna-be-the-guy-remastered.json](./328426-i-wanna-be-the-guy-remastered.json) |
 | I Wanna Be the Guy: Gaiden | 80531 | [80531-i-wanna-be-the-guy-gaiden.json](./80531-i-wanna-be-the-guy-gaiden.json) |
-| I Wanna Be the Hedgehog | 417434 | [417434-i-wanna-be-the-hedgehog.json](./417434-i-wanna-be-the-hedgehog.json) |
 | I Wanna be the Justice Guy | 139074 | [139074-i-wanna-be-the-justice-guy.json](./139074-i-wanna-be-the-justice-guy.json) |
 | I Wanna Be the King! | 367960 | [367960-i-wanna-be-the-king.json](./367960-i-wanna-be-the-king.json) |
 | I Wanna Be The ROM Hack: Prototype | 339023 | [339023-i-wanna-be-the-rom-hack-prototype.json](./339023-i-wanna-be-the-rom-hack-prototype.json) |
@@ -1775,7 +1773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Panzer | 165288 | [165288-idle-panzer.json](./165288-idle-panzer.json) |
 | idle Party Leader | 235653 | [235653-idle-party-leader.json](./235653-idle-party-leader.json) |
 | Idle Percent | 277345 | [277345-idle-percent.json](./277345-idle-percent.json) |
-| Idle Physio: Clinic Tycoon | 417461 | [417461-idle-physio-clinic-tycoon.json](./417461-idle-physio-clinic-tycoon.json) |
 | Idle Pinball | 330171 | [330171-idle-pinball.json](./330171-idle-pinball.json) |
 | Idle Pins | 176704 | [176704-idle-pins.json](./176704-idle-pins.json) |
 | Idle Pirate Legend | 281448 | [281448-idle-pirate-legend.json](./281448-idle-pirate-legend.json) |
@@ -2055,7 +2052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If Enemy: Smack! | 413078 | [413078-if-enemy-smack.json](./413078-if-enemy-smack.json) |
 | If Found, Please Return | 120347 | [120347-if-found-please-return.json](./120347-if-found-please-return.json) |
 | If Fusion Were That Easy | 149765 | [149765-if-fusion-were-that-easy.json](./149765-if-fusion-were-that-easy.json) |
-| If I Still Had Tomorrow | 417422 | [417422-if-i-still-had-tomorrow.json](./417422-if-i-still-had-tomorrow.json) |
 | If I Was A Worm | 399374 | [399374-if-i-was-a-worm.json](./399374-if-i-was-a-worm.json) |
 | If I Were in a Sealed Room With a Girl, I'd Probably XXX | 93530 | [93530-if-i-were-in-a-sealed-room-with-a-girl-id-probably-xxx.json](./93530-if-i-were-in-a-sealed-room-with-a-girl-id-probably-xxx.json) |
 | If I'm broken, you are too. | 178803 | [178803-if-im-broken-you-are-too.json](./178803-if-im-broken-you-are-too.json) |
@@ -2076,7 +2072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If Only... | 75012 | [75012-if-only.json](./75012-if-only.json) |
 | If Platformers Were Rpgs | 181796 | [181796-if-platformers-were-rpgs.json](./181796-if-platformers-were-rpgs.json) |
 | If Red Then Stop | 382241 | [382241-if-red-then-stop.json](./382241-if-red-then-stop.json) |
-| If Solitaire | 417476 | [417476-if-solitaire.json](./417476-if-solitaire.json) |
 | If the Dream of Star | 191999 | [191999-if-the-dream-of-star.json](./191999-if-the-dream-of-star.json) |
 | If the Shoe Fits | 433307 | [433307-if-the-shoe-fits.json](./433307-if-the-shoe-fits.json) |
 | If U Seek Amy | 327415 | [327415-if-u-seek-amy.json](./327415-if-u-seek-amy.json) |
@@ -3449,7 +3444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inazuma Eleven Strikers | 4930 | [4930-inazuma-eleven-strikers.json](./4930-inazuma-eleven-strikers.json) |
 | Inazuma Eleven Strikers 2012 Xtreme | 4931 | [4931-inazuma-eleven-strikers-2012-xtreme.json](./4931-inazuma-eleven-strikers-2012-xtreme.json) |
 | Inazuma Eleven: Balance of Ares | 90507 | [90507-inazuma-eleven-balance-of-ares.json](./90507-inazuma-eleven-balance-of-ares.json) |
-| Inazuma Eleven: Bold Revolution | 417336 | [417336-inazuma-eleven-bold-revolution.json](./417336-inazuma-eleven-bold-revolution.json) |
 | Inazuma Eleven: Cross | 397928 | [397928-inazuma-eleven-cross.json](./397928-inazuma-eleven-cross.json) |
 | Inazuma Eleven: Victory Road | 72812 | [72812-inazuma-eleven-victory-road.json](./72812-inazuma-eleven-victory-road.json) |
 | Inazuma Eleven: Victory Road - Deluxe Edition | 376247 | [376247-inazuma-eleven-victory-road-deluxe-edition.json](./376247-inazuma-eleven-victory-road-deluxe-edition.json) |
@@ -3824,7 +3818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indiepocalypse #75 | 402283 | [402283-indiepocalypse-75.json](./402283-indiepocalypse-75.json) |
 | Indiepocalypse #77 | 412930 | [412930-indiepocalypse-77.json](./412930-indiepocalypse-77.json) |
 | Indiepocalypse #8 | 176539 | [176539-indiepocalypse-8.json](./176539-indiepocalypse-8.json) |
-| Indiepocalypse #80 | 417636 | [417636-indiepocalypse-80.json](./417636-indiepocalypse-80.json) |
 | Indiepocalypse #82 | 433872 | [433872-indiepocalypse-82.json](./433872-indiepocalypse-82.json) |
 | Indies' Lies | 153219 | [153219-indies-lies.json](./153219-indies-lies.json) |
 | Indies' Lies 2: Fire Seed | 292942 | [292942-indies-lies-2-fire-seed.json](./292942-indies-lies-2-fire-seed.json) |
@@ -4860,7 +4853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inn Trouble | 336298 | [336298-inn-trouble.json](./336298-inn-trouble.json) |
 | Inn: the Countryside | 106460 | [106460-inn-the-countryside.json](./106460-inn-the-countryside.json) |
 | Innadreem | 383938 | [383938-innadreem.json](./383938-innadreem.json) |
-| Innards | 417665 | [417665-innards.json](./417665-innards.json) |
 | Innawoods | 227126 | [227126-innawoods.json](./227126-innawoods.json) |
 | Innbc Starfighter | 397394 | [397394-innbc-starfighter.json](./397394-innbc-starfighter.json) |
 | Innchanted | 138239 | [138239-innchanted.json](./138239-innchanted.json) |
@@ -4886,7 +4878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inner Rooms | 405938 | [405938-inner-rooms.json](./405938-inner-rooms.json) |
 | Inner Seasons | 258964 | [258964-inner-seasons.json](./258964-inner-seasons.json) |
 | Inner silence | 29869 | [29869-inner-silence.json](./29869-inner-silence.json) |
-| Inner Space | 417484 | [417484-inner-space.json](./417484-inner-space.json) |
 | Inner Struggle | 297918 | [297918-inner-struggle.json](./297918-inner-struggle.json) |
 | Inner Tao | 143956 | [143956-inner-tao.json](./143956-inner-tao.json) |
 | Inner Universe 1F0000 | 236065 | [236065-inner-universe-1f0000.json](./236065-inner-universe-1f0000.json) |
@@ -6166,7 +6157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inventor Labs | 94242 | [94242-inventor-labs.json](./94242-inventor-labs.json) |
 | Inventor’s Cabin | 381622 | [381622-inventor-s-cabin.json](./381622-inventor-s-cabin.json) |
 | Inventorious | 181236 | [181236-inventorious.json](./181236-inventorious.json) |
-| Inventorism | 417079 | [417079-inventorism.json](./417079-inventorism.json) |
 | Inventorix | 258604 | [258604-inventorix.json](./258604-inventorix.json) |
 | Inventory | 181180 | [181180-inventory.json](./181180-inventory.json) |
 | Inventory Full | 338833 | [338833-inventory-full.json](./338833-inventory-full.json) |
@@ -6556,7 +6546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Front: Liberation 1944 D-Day | 53236 | [53236-iron-front-liberation-1944-d-day.json](./53236-iron-front-liberation-1944-d-day.json) |
 | Iron Frontier | 224787 | [224787-iron-frontier.json](./224787-iron-frontier.json) |
 | Iron Frost | 197030 | [197030-iron-frost.json](./197030-iron-frost.json) |
-| Iron Fury: Robot Boxing | 417070 | [417070-iron-fury-robot-boxing.json](./417070-iron-fury-robot-boxing.json) |
 | Iron Fuse | 410047 | [410047-iron-fuse.json](./410047-iron-fuse.json) |
 | Iron Grip: Marauders | 50831 | [50831-iron-grip-marauders.json](./50831-iron-grip-marauders.json) |
 | Iron Grip: Warlord | 8720 | [8720-iron-grip-warlord.json](./8720-iron-grip-warlord.json) |
@@ -7376,7 +7365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Lives in the Woods | 313737 | [313737-it-lives-in-the-woods.json](./313737-it-lives-in-the-woods.json) |
 | It Lives Under the House. | 234661 | [234661-it-lives-under-the-house.json](./234661-it-lives-under-the-house.json) |
 | It Lives Within | 300413 | [300413-it-lives-within.json](./300413-it-lives-within.json) |
-| It Lurks | 417353 | [417353-it-lurks.json](./417353-it-lurks.json) |
 | It Lurks Below | 85662 | [85662-it-lurks-below.json](./85662-it-lurks-below.json) |
 | It Lurks in the Woods | 29513 | [29513-it-lurks-in-the-woods.json](./29513-it-lurks-in-the-woods.json) |
 | It Lurks! | 231157 | [231157-it-lurks.json](./231157-it-lurks.json) |
@@ -7414,7 +7402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes Two | 397436 | [397436-it-takes-two.json](./397436-it-takes-two.json) |
 | It Takes Two Girls | 190073 | [190073-it-takes-two-girls.json](./190073-it-takes-two-girls.json) |
 | It Takes Two to Tangle | 321129 | [321129-it-takes-two-to-tangle.json](./321129-it-takes-two-to-tangle.json) |
-| It Thinks! | 417229 | [417229-it-thinks.json](./417229-it-thinks.json) |
 | It Tolls for Thee | 154756 | [154756-it-tolls-for-thee.json](./154756-it-tolls-for-thee.json) |
 | It Was a Human | 218522 | [218522-it-was-a-human.json](./218522-it-was-a-human.json) |
 | It Was Beautiful | 380618 | [380618-it-was-beautiful.json](./380618-it-was-beautiful.json) |
