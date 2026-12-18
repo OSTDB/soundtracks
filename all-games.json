@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T04:55:54.593Z",
-  "total_soundtracks": 4168,
+  "generated_at": "2026-12-18T06:05:54.485Z",
+  "total_soundtracks": 4169,
   "games": [
     {
       "igdb_id": 292844,
@@ -53234,6 +53234,20 @@
           "album_name": "Word Puzzles by POWGI (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7oYeV82w45a74NgKUIQrto",
           "apple_music_url": "https://music.apple.com/us/album/word-puzzles-by-powgi-original-game-soundtrack/1691655878",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 415835,
+      "game_name": "Words Of Power",
+      "game_url": "https://ostdb.net/games/words-of-power",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f244a12cc6a5ad571f114af5",
+      "albums": [
+        {
+          "album_name": "Words of Power (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0a7so7JkaY5EONJpM5MXCl",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
