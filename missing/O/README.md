@@ -873,6 +873,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oedoshigusa | 310163 | [310163-oedoshigusa.json](./310163-oedoshigusa.json) |
 | Oeka Kids: Anpanman no Hiragana Daisuki | 48800 | [48800-oeka-kids-anpanman-no-hiragana-daisuki.json](./48800-oeka-kids-anpanman-no-hiragana-daisuki.json) |
 | Oeka Kids: Anpanman to Oekaki Shiyou!! | 48799 | [48799-oeka-kids-anpanman-to-oekaki-shiyou.json](./48799-oeka-kids-anpanman-to-oekaki-shiyou.json) |
+| Oekaki Golf | 436328 | [436328-oekaki-golf.json](./436328-oekaki-golf.json) |
 | Oekaki Logic | 344163 | [344163-oekaki-logic.json](./344163-oekaki-logic.json) |
 | Oekaki Logic | 44388 | [44388-oekaki-logic.json](./44388-oekaki-logic.json) |
 | Oekaki Logic 2 | 44387 | [44387-oekaki-logic-2.json](./44387-oekaki-logic-2.json) |
