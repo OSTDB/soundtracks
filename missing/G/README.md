@@ -2766,6 +2766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gebinden | 387616 | [387616-gebinden.json](./387616-gebinden.json) |
 | Gebo | 178196 | [178196-gebo.json](./178196-gebo.json) |
 | Gebockers | 165260 | [165260-gebockers.json](./165260-gebockers.json) |
+| Geck REKT | 436074 | [436074-geck-rekt.json](./436074-geck-rekt.json) |
 | Gecko Blaster | 43256 | [43256-gecko-blaster.json](./43256-gecko-blaster.json) |
 | Gecko Glide | 436283 | [436283-gecko-glide.json](./436283-gecko-glide.json) |
 | Gecko Gods | 151312 | [151312-gecko-gods.json](./151312-gecko-gods.json) |
@@ -7620,6 +7621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golfinite | 219801 | [219801-golfinite.json](./219801-golfinite.json) |
 | Golfinity | 60075 | [60075-golfinity.json](./60075-golfinity.json) |
 | Golfish | 409519 | [409519-golfish.json](./409519-golfish.json) |
+| Golfkrillion.org | 435987 | [435987-golfkrillion-org.json](./435987-golfkrillion-org.json) |
 | Golfle | 396995 | [396995-golfle.json](./396995-golfle.json) |
 | Golfme | 390748 | [390748-golfme.json](./390748-golfme.json) |
 | Golfslinger | 330943 | [330943-golfslinger.json](./330943-golfslinger.json) |
