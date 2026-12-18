@@ -8289,7 +8289,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nude Crisis | 211603 | [211603-nude-crisis.json](./211603-nude-crisis.json) |
 | Nude in the Castle | 204055 | [204055-nude-in-the-castle.json](./204055-nude-in-the-castle.json) |
 | Nudel Tag | 270113 | [270113-nudel-tag.json](./270113-nudel-tag.json) |
-| Nudge | 416258 | [416258-nudge.json](./416258-nudge.json) |
 | NudGirls | 298413 | [298413-nudgirls.json](./298413-nudgirls.json) |
 | Nudist Beach Survival Simulator | 59150 | [59150-nudist-beach-survival-simulator.json](./59150-nudist-beach-survival-simulator.json) |
 | Nudist Beach Survival Simulator 2 | 171465 | [171465-nudist-beach-survival-simulator-2.json](./171465-nudist-beach-survival-simulator-2.json) |
