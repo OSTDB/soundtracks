@@ -19,7 +19,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Y2K Directive | 278245 | [278245-y2k-directive.json](./278245-y2k-directive.json) |
 | Y2K II: Benevolent Psychosis | 348292 | [348292-y2k-ii-benevolent-psychosis.json](./348292-y2k-ii-benevolent-psychosis.json) |
 | Y2K: The Game | 84208 | [84208-y2k-the-game.json](./84208-y2k-the-game.json) |
-| Y2kill | 414801 | [414801-y2kill.json](./414801-y2kill.json) |
 | Y2Kthulhu | 185072 | [185072-y2kthulhu.json](./185072-y2kthulhu.json) |
 | Y2Roll | 329783 | [329783-y2roll.json](./329783-y2roll.json) |
 | Ya Budu Kosmonavtom | 171969 | [171969-ya-budu-kosmonavtom.json](./171969-ya-budu-kosmonavtom.json) |
@@ -102,7 +101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakimochi Stream | 373023 | [373023-yakimochi-stream.json](./373023-yakimochi-stream.json) |
 | Yakiniku Bugyou | 65769 | [65769-yakiniku-bugyou.json](./65769-yakiniku-bugyou.json) |
 | Yakiniku Bugyou Bonfire! | 394685 | [394685-yakiniku-bugyou-bonfire.json](./394685-yakiniku-bugyou-bonfire.json) |
-| Yakiniku Party Survival | 413961 | [413961-yakiniku-party-survival.json](./413961-yakiniku-party-survival.json) |
 | Yakiniku Simulatior | 203886 | [203886-yakiniku-simulatior.json](./203886-yakiniku-simulatior.json) |
 | Yakitate!! Japan | 124154 | [124154-yakitate-japan.json](./124154-yakitate-japan.json) |
 | Yakitori Musume: Sugo Ude Hanjouki | 376529 | [376529-yakitori-musume-sugo-ude-hanjouki.json](./376529-yakitori-musume-sugo-ude-hanjouki.json) |
@@ -415,7 +413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yatagarasu | 80617 | [80617-yatagarasu.json](./80617-yatagarasu.json) |
 | Yatagarasu Enter the Eastward | 282127 | [282127-yatagarasu-enter-the-eastward.json](./282127-yatagarasu-enter-the-eastward.json) |
 | Yatagarasu: Attack on Cataclysm | 17763 | [17763-yatagarasu-attack-on-cataclysm.json](./17763-yatagarasu-attack-on-cataclysm.json) |
-| Yatai 8 | 414075 | [414075-yatai-8.json](./414075-yatai-8.json) |
 | YATB: You Are the Best - Egypt Chapter | 143943 | [143943-yatb-you-are-the-best-egypt-chapter.json](./143943-yatb-you-are-the-best-egypt-chapter.json) |
 | YATC | 62029 | [62029-yatc.json](./62029-yatc.json) |
 | Yaten's Horror Session | 284230 | [284230-yatens-horror-session.json](./284230-yatens-horror-session.json) |
@@ -509,7 +506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeeraffe | 325300 | [325300-yeeraffe.json](./325300-yeeraffe.json) |
 | Yeerk Pool | 257435 | [257435-yeerk-pool.json](./257435-yeerk-pool.json) |
 | Yeet | 264516 | [264516-yeet.json](./264516-yeet.json) |
-| Yeet the Chest | 414084 | [414084-yeet-the-chest.json](./414084-yeet-the-chest.json) |
 | Yeet Up! | 363111 | [363111-yeet-up.json](./363111-yeet-up.json) |
 | Yeetus | 276582 | [276582-yeetus.json](./276582-yeetus.json) |
 | YeGung | 306238 | [306238-yegung.json](./306238-yegung.json) |
@@ -739,12 +735,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ylands: Nintendo Switch Edition - Bamboo Base Bundle | 303848 | [303848-ylands-nintendo-switch-edition-bamboo-base-bundle.json](./303848-ylands-nintendo-switch-edition-bamboo-base-bundle.json) |
 | Ylands: Nintendo Switch Edition - Enticing East Bundle | 303851 | [303851-ylands-nintendo-switch-edition-enticing-east-bundle.json](./303851-ylands-nintendo-switch-edition-enticing-east-bundle.json) |
 | Ylands: Supporter Pack | 305546 | [305546-ylands-supporter-pack.json](./305546-ylands-supporter-pack.json) |
-| Ylem's Cat | 414903 | [414903-ylems-cat.json](./414903-ylems-cat.json) |
 | Ylvar | 185573 | [185573-ylvar.json](./185573-ylvar.json) |
 | YMF500G | 272040 | [272040-ymf500g.json](./272040-ymf500g.json) |
 | Ymn7 | 302401 | [302401-ymn7.json](./302401-ymn7.json) |
 | Yn | 229272 | [229272-yn.json](./229272-yn.json) |
-| Yn Moddey Dhoo | 414389 | [414389-yn-moddey-dhoo.json](./414389-yn-moddey-dhoo.json) |
 | Ynglet | 129802 | [129802-ynglet.json](./129802-ynglet.json) |
 | Yni^ | 339804 | [339804-yni.json](./339804-yni.json) |
 | YNN | 222206 | [222206-ynn.json](./222206-ynn.json) |
@@ -1171,7 +1165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You are Dough | 243643 | [243643-you-are-dough.json](./243643-you-are-dough.json) |
 | You Are Elon Musk | 403396 | [403396-you-are-elon-musk.json](./403396-you-are-elon-musk.json) |
 | You Are Empty | 54651 | [54651-you-are-empty.json](./54651-you-are-empty.json) |
-| You Are Empty: Absolute Edition | 414126 | [414126-you-are-empty-absolute-edition.json](./414126-you-are-empty-absolute-edition.json) |
 | You Are Grounded | 370191 | [370191-you-are-grounded.json](./370191-you-are-grounded.json) |
 | You are Grounded! | 272062 | [272062-you-are-grounded.json](./272062-you-are-grounded.json) |
 | You Are Here | 114169 | [114169-you-are-here.json](./114169-you-are-here.json) |
@@ -1251,7 +1244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Did It Faster Before | 177186 | [177186-you-did-it-faster-before.json](./177186-you-did-it-faster-before.json) |
 | You Die Today | 332378 | [332378-you-die-today.json](./332378-you-die-today.json) |
 | You Died but a Necromancer Revived You | 116041 | [116041-you-died-but-a-necromancer-revived-you.json](./116041-you-died-but-a-necromancer-revived-you.json) |
-| You Dig | 414026 | [414026-you-dig.json](./414026-you-dig.json) |
 | You Do Jump | 202012 | [202012-you-do-jump.json](./202012-you-do-jump.json) |
 | You Do Not Exist | 349058 | [349058-you-do-not-exist.json](./349058-you-do-not-exist.json) |
 | You Do Voodoo | 294751 | [294751-you-do-voodoo.json](./294751-you-do-voodoo.json) |
@@ -1408,7 +1400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You're a Dad | 318109 | [318109-youre-a-dad.json](./318109-youre-a-dad.json) |
 | You're A Dick | 27705 | [27705-youre-a-dick.json](./27705-youre-a-dick.json) |
 | You’re a Scalper, Aren’t You? | 403531 | [403531-you-re-a-scalper-aren-t-you.json](./403531-you-re-a-scalper-aren-t-you.json) |
-| You're Alive, Phil | 413919 | [413919-youre-alive-phil.json](./413919-youre-alive-phil.json) |
 | You're Boned | 287672 | [287672-youre-boned.json](./287672-youre-boned.json) |
 | You're Cookin', Good Lookin'! | 264403 | [264403-youre-cookin-good-lookin.json](./264403-youre-cookin-good-lookin.json) |
 | You're Doomed | 112154 | [112154-youre-doomed.json](./112154-youre-doomed.json) |
@@ -1557,7 +1548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Computer Might Be at Risk | 200034 | [200034-your-computer-might-be-at-risk.json](./200034-your-computer-might-be-at-risk.json) |
 | Your courier is on their way! | 192845 | [192845-your-courier-is-on-their-way.json](./192845-your-courier-is-on-their-way.json) |
 | Your Cow | 387485 | [387485-your-cow.json](./387485-your-cow.json) |
-| Your Cozy Unboxing | 414538 | [414538-your-cozy-unboxing.json](./414538-your-cozy-unboxing.json) |
 | Your Crown Is Mine | 332580 | [332580-your-crown-is-mine.json](./332580-your-crown-is-mine.json) |
 | Your Cute Wife | 401265 | [401265-your-cute-wife.json](./401265-your-cute-wife.json) |
 | Your Dead Majesty | 149021 | [149021-your-dead-majesty.json](./149021-your-dead-majesty.json) |
@@ -1662,7 +1652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Turn To Die: Final Chapter, Part One | 359329 | [359329-your-turn-to-die-final-chapter-part-one.json](./359329-your-turn-to-die-final-chapter-part-one.json) |
 | Your Turn To Die: Final Chapter, Part Two | 359369 | [359369-your-turn-to-die-final-chapter-part-two.json](./359369-your-turn-to-die-final-chapter-part-two.json) |
 | Your Turn to Disembark | 288448 | [288448-your-turn-to-disembark.json](./288448-your-turn-to-disembark.json) |
-| Your Turn To Thrive | 413776 | [413776-your-turn-to-thrive.json](./413776-your-turn-to-thrive.json) |
 | Your Very Last Words | 352760 | [352760-your-very-last-words.json](./352760-your-very-last-words.json) |
 | Your Voice in the Autumn Leaves | 225819 | [225819-your-voice-in-the-autumn-leaves.json](./225819-your-voice-in-the-autumn-leaves.json) |
 | Your Waifu Juice | 216478 | [216478-your-waifu-juice.json](./216478-your-waifu-juice.json) |
