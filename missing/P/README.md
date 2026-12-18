@@ -14795,6 +14795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Postal: Special Delivery | 73074 | [73074-postal-special-delivery.json](./73074-postal-special-delivery.json) |
 | PostApo | 386421 | [386421-postapo.json](./386421-postapo.json) |
 | Postapo Mechanic Simulator | 211632 | [211632-postapo-mechanic-simulator.json](./211632-postapo-mechanic-simulator.json) |
+| PostBear Tales | 436057 | [436057-postbear-tales.json](./436057-postbear-tales.json) |
 | Postbird in Provence | 185225 | [185225-postbird-in-provence.json](./185225-postbird-in-provence.json) |
 | Postbound! | 291581 | [291581-postbound.json](./291581-postbound.json) |
 | Postcard Puzzle | 239945 | [239945-postcard-puzzle.json](./239945-postcard-puzzle.json) |
@@ -15706,6 +15707,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prepare the First RPG Village: The Adventures of Nyanzou&Kumakichi - Escape Game Series | 173143 | [173143-prepare-the-first-rpg-village-the-adventures-of-nyanzou-and-kumakichi-escape-game-series.json](./173143-prepare-the-first-rpg-village-the-adventures-of-nyanzou-and-kumakichi-escape-game-series.json) |
 | Prepare to Dine | 28140 | [28140-prepare-to-dine.json](./28140-prepare-to-dine.json) |
 | Prepare Uranus: Exploring Black Holes for Adults | 216549 | [216549-prepare-uranus-exploring-black-holes-for-adults.json](./216549-prepare-uranus-exploring-black-holes-for-adults.json) |
+| Preparedness Pals: Nuclear Survival | 436079 | [436079-preparedness-pals-nuclear-survival.json](./436079-preparedness-pals-nuclear-survival.json) |
 | Prepped: Tower Defense | 276619 | [276619-prepped-tower-defense.json](./276619-prepped-tower-defense.json) |
 | Prepper | 229790 | [229790-prepper.json](./229790-prepper.json) |
 | Preppie! | 22766 | [22766-preppie.json](./22766-preppie.json) |
@@ -16493,6 +16495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prism Pets | 85349 | [85349-prism-pets.json](./85349-prism-pets.json) |
 | Prism Pop | 434662 | [434662-prism-pop.json](./434662-prism-pop.json) |
 | Prism Queen's Heroine | 83934 | [83934-prism-queens-heroine.json](./83934-prism-queens-heroine.json) |
+| Prism Rules | 436091 | [436091-prism-rules.json](./436091-prism-rules.json) |
 | Prism Shift | 347090 | [347090-prism-shift.json](./347090-prism-shift.json) |
 | Prism Warriors DX | 346621 | [346621-prism-warriors-dx.json](./346621-prism-warriors-dx.json) |
 | Prism Wilds | 382404 | [382404-prism-wilds.json](./382404-prism-wilds.json) |
@@ -18679,6 +18682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Proton Pulse + | 56526 | [56526-proton-pulse.json](./56526-proton-pulse.json) |
 | Proton VR | 392133 | [392133-proton-vr.json](./392133-proton-vr.json) |
 | Protoplanet Express | 269224 | [269224-protoplanet-express.json](./269224-protoplanet-express.json) |
+| Protoplasm | 436094 | [436094-protoplasm.json](./436094-protoplasm.json) |
 | Protoplasm Mutiny | 150637 | [150637-protoplasm-mutiny.json](./150637-protoplasm-mutiny.json) |
 | ProtoRace | 412710 | [412710-protorace.json](./412710-protorace.json) |
 | Protorunner | 220662 | [220662-protorunner.json](./220662-protorunner.json) |
