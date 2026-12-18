@@ -2121,6 +2121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rangers Football Coach Season 2001-2002 | 59385 | [59385-rangers-football-coach-season-2001-2002.json](./59385-rangers-football-coach-season-2001-2002.json) |
 | Rangers of Oblivion | 113636 | [113636-rangers-of-oblivion.json](./113636-rangers-of-oblivion.json) |
 | RangerSteve.io | 56400 | [56400-rangersteve-io.json](./56400-rangersteve-io.json) |
+| Rangierbahnhof: I Will Play Solitaire Until the Sun Explodes | 436331 | [436331-rangierbahnhof-i-will-play-solitaire-until-the-sun-explodes.json](./436331-rangierbahnhof-i-will-play-solitaire-until-the-sun-explodes.json) |
 | Rangingstrike | 224824 | [224824-rangingstrike.json](./224824-rangingstrike.json) |
 | Rango | 248575 | [248575-rango.json](./248575-rango.json) |
 | Rango | 248576 | [248576-rango.json](./248576-rango.json) |
@@ -3666,6 +3667,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RealSports Tennis | 239516 | [239516-realsports-tennis.json](./239516-realsports-tennis.json) |
 | RealSports Volleyball | 18420 | [18420-realsports-volleyball.json](./18420-realsports-volleyball.json) |
 | RealSports Volleyball | 239517 | [239517-realsports-volleyball.json](./239517-realsports-volleyball.json) |
+| RealStrategy RTS | 436333 | [436333-realstrategy-rts.json](./436333-realstrategy-rts.json) |
 | Realtime Mining Simulator | 376191 | [376191-realtime-mining-simulator.json](./376191-realtime-mining-simulator.json) |
 | Realtor | 273445 | [273445-realtor.json](./273445-realtor.json) |
 | Reanimal: Collector's Edition | 378339 | [378339-reanimal-collectors-edition.json](./378339-reanimal-collectors-edition.json) |
@@ -6783,6 +6785,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro Mystery Club Vol.1: The Ise-Shima Case | 260478 | [260478-retro-mystery-club-vol-1-the-ise-shima-case.json](./260478-retro-mystery-club-vol-1-the-ise-shima-case.json) |
 | Retro Mystery Club Vol.2: The Beppu Case | 289264 | [289264-retro-mystery-club-vol-2-the-beppu-case.json](./289264-retro-mystery-club-vol-2-the-beppu-case.json) |
 | Retro Ninja Runner | 74810 | [74810-retro-ninja-runner.json](./74810-retro-ninja-runner.json) |
+| Retro Offline: 1 & 2 Players | 436303 | [436303-retro-offline-1-and-2-players.json](./436303-retro-offline-1-and-2-players.json) |
 | Retro One | 78092 | [78092-retro-one.json](./78092-retro-one.json) |
 | Retro One - Part 2 | 78809 | [78809-retro-one-part-2.json](./78809-retro-one-part-2.json) |
 | Retro Otrop | 400288 | [400288-retro-otrop.json](./400288-retro-otrop.json) |
