@@ -8252,6 +8252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rift of the NecroDancer: VA-11 Hall-A - "Yliad" - Garoad | 401874 | [401874-rift-of-the-necrodancer-va-11-hall-a-yliad-garoad.json](./401874-rift-of-the-necrodancer-va-11-hall-a-yliad-garoad.json) |
 | Rift of the NecroDancer: VA-11 Hall-A Music Pack | 401873 | [401873-rift-of-the-necrodancer-va-11-hall-a-music-pack.json](./401873-rift-of-the-necrodancer-va-11-hall-a-music-pack.json) |
 | Rift One | 118461 | [118461-rift-one.json](./118461-rift-one.json) |
+| Rift Punks | 435624 | [435624-rift-punks.json](./435624-rift-punks.json) |
 | Rift Racoon | 121905 | [121905-rift-racoon.json](./121905-rift-racoon.json) |
 | Rift Rangers | 226949 | [226949-rift-rangers.json](./226949-rift-rangers.json) |
 | Rift Riff | 293543 | [293543-rift-riff.json](./293543-rift-riff.json) |
@@ -8456,6 +8457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ring Sculptors | 313155 | [313155-ring-sculptors.json](./313155-ring-sculptors.json) |
 | Ring Stars | 261508 | [261508-ring-stars.json](./261508-ring-stars.json) |
 | Ring the City | 118005 | [118005-ring-the-city.json](./118005-ring-the-city.json) |
+| Ring the Dead Home | 435610 | [435610-ring-the-dead-home.json](./435610-ring-the-dead-home.json) |
 | Ring Toss Legend | 408939 | [408939-ring-toss-legend.json](./408939-ring-toss-legend.json) |
 | Ring Toss Simulator | 391003 | [391003-ring-toss-simulator.json](./391003-ring-toss-simulator.json) |
 | Ring War | 203662 | [203662-ring-war.json](./203662-ring-war.json) |
@@ -10721,6 +10723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockman Dash Zhěngjiù Dìqiú Dàmàoxiǎn | 290875 | [290875-rockman-dash-zhengjiu-diqiu-damaoxian.json](./290875-rockman-dash-zhengjiu-diqiu-damaoxian.json) |
 | Rockman Dash: 5tsu no Shima no Daibouken! | 229209 | [229209-rockman-dash-5tsu-no-shima-no-daibouken.json](./229209-rockman-dash-5tsu-no-shima-no-daibouken.json) |
 | Rockman Dash: Hagane no Boukenshin | 44060 | [44060-rockman-dash-hagane-no-boukenshin.json](./44060-rockman-dash-hagane-no-boukenshin.json) |
+| Rockman Diver | 435460 | [435460-rockman-diver.json](./435460-rockman-diver.json) |
 | Rockman EXE 4: Kaizou Card - Part 1 | 352763 | [352763-rockman-exe-4-kaizou-card-part-1.json](./352763-rockman-exe-4-kaizou-card-part-1.json) |
 | Rockman EXE 4: Kaizou Card - Part 2 | 352764 | [352764-rockman-exe-4-kaizou-card-part-2.json](./352764-rockman-exe-4-kaizou-card-part-2.json) |
 | Rockman EXE 4: Kaizou Card - Part 3 | 352765 | [352765-rockman-exe-4-kaizou-card-part-3.json](./352765-rockman-exe-4-kaizou-card-part-3.json) |
@@ -13226,6 +13229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rufus Snow Ride | 338404 | [338404-rufus-snow-ride.json](./338404-rufus-snow-ride.json) |
 | Rug Cleaning Simulator | 298219 | [298219-rug-cleaning-simulator.json](./298219-rug-cleaning-simulator.json) |
 | Rug Rats | 292037 | [292037-rug-rats.json](./292037-rug-rats.json) |
+| Rug Restorer | 435688 | [435688-rug-restorer.json](./435688-rug-restorer.json) |
 | Rugby | 77083 | [77083-rugby.json](./77083-rugby.json) |
 | Rugby | 94199 | [94199-rugby.json](./94199-rugby.json) |
 | Rugby 15 | 10788 | [10788-rugby-15.json](./10788-rugby-15.json) |
