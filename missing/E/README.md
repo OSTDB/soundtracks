@@ -848,7 +848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echo 91 | 374197 | [374197-echo-91.json](./374197-echo-91.json) |
 | Echo Beach | 178233 | [178233-echo-beach.json](./178233-echo-beach.json) |
 | Echo Blade | 252308 | [252308-echo-blade.json](./252308-echo-blade.json) |
-| Echo Canyon Band | 417441 | [417441-echo-canyon-band.json](./417441-echo-canyon-band.json) |
 | Echo Chambers | 285508 | [285508-echo-chambers.json](./285508-echo-chambers.json) |
 | Echo Chess | 316998 | [316998-echo-chess.json](./316998-echo-chess.json) |
 | Echo Combat | 103345 | [103345-echo-combat.json](./103345-echo-combat.json) |
@@ -3361,7 +3360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Embervale.TV | 239577 | [239577-embervale-tv.json](./239577-embervale-tv.json) |
 | Emberville | 272981 | [272981-emberville.json](./272981-emberville.json) |
 | Emberwake | 320530 | [320530-emberwake.json](./320530-emberwake.json) |
-| Emberwall | 417300 | [417300-emberwall.json](./417300-emberwall.json) |
 | Emberward | 260224 | [260224-emberward.json](./260224-emberward.json) |
 | Emberwind | 53998 | [53998-emberwind.json](./53998-emberwind.json) |
 | Emberwing: Lost Legacy - Collector's Edition | 416612 | [416612-emberwing-lost-legacy-collectors-edition.json](./416612-emberwing-lost-legacy-collectors-edition.json) |
@@ -4277,7 +4275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Love | 152933 | [152933-endless-love.json](./152933-endless-love.json) |
 | Endless Machines | 414044 | [414044-endless-machines.json](./414044-endless-machines.json) |
 | Endless mahjong | 165782 | [165782-endless-mahjong.json](./165782-endless-mahjong.json) |
-| Endless Mall | 417046 | [417046-endless-mall.json](./417046-endless-mall.json) |
 | Endless Maneuver | 112445 | [112445-endless-maneuver.json](./112445-endless-maneuver.json) |
 | Endless Martian Pit | 185692 | [185692-endless-martian-pit.json](./185692-endless-martian-pit.json) |
 | Endless Match | 191147 | [191147-endless-match.json](./191147-endless-match.json) |
@@ -5690,7 +5687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape | 98433 | [98433-escape.json](./98433-escape.json) |
 | Escape - Norm's World XL | 76176 | [76176-escape-norms-world-xl.json](./76176-escape-norms-world-xl.json) |
 | Escape & Avenge | 239242 | [239242-escape-and-avenge.json](./239242-escape-and-avenge.json) |
-| Escape + Rooms Horror Bundle | 417286 | [417286-escape-rooms-horror-bundle.json](./417286-escape-rooms-horror-bundle.json) |
 | Escape 2: The Closet | 317400 | [317400-escape-2-the-closet.json](./317400-escape-2-the-closet.json) |
 | Escape 2042: The Truth Defenders | 29373 | [29373-escape-2042-the-truth-defenders.json](./29373-escape-2042-the-truth-defenders.json) |
 | Escape 2088 | 147658 | [147658-escape-2088.json](./147658-escape-2088.json) |
@@ -5771,7 +5767,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Arcturus | 280948 | [280948-escape-from-arcturus.json](./280948-escape-from-arcturus.json) |
 | Escape From Area 51 | 390439 | [390439-escape-from-area-51.json](./390439-escape-from-area-51.json) |
 | Escape from Area 99 | 284390 | [284390-escape-from-area-99.json](./284390-escape-from-area-99.json) |
-| Escape From Argos 7 | 417054 | [417054-escape-from-argos-7.json](./417054-escape-from-argos-7.json) |
 | Escape from Asura | 135336 | [135336-escape-from-asura.json](./135336-escape-from-asura.json) |
 | Escape from Baba Yaga | 297995 | [297995-escape-from-baba-yaga.json](./297995-escape-from-baba-yaga.json) |
 | Escape from Bash Street School! | 312818 | [312818-escape-from-bash-street-school.json](./312818-escape-from-bash-street-school.json) |
@@ -6155,7 +6150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Panda | 302992 | [302992-escape-panda.json](./302992-escape-panda.json) |
 | Escape parking lot | 109406 | [109406-escape-parking-lot.json](./109406-escape-parking-lot.json) |
 | Escape Party | 278419 | [278419-escape-party.json](./278419-escape-party.json) |
-| Escape Path | 417243 | [417243-escape-path.json](./417243-escape-path.json) |
 | Escape Peng | 303520 | [303520-escape-peng.json](./303520-escape-peng.json) |
 | Escape Plan | 18371 | [18371-escape-plan.json](./18371-escape-plan.json) |
 | Escape Plan: Add-On Bundle | 26070 | [26070-escape-plan-add-on-bundle.json](./26070-escape-plan-add-on-bundle.json) |
@@ -6433,7 +6427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EscapeSimulator | 358633 | [358633-escapesimulator.json](./358633-escapesimulator.json) |
 | Escapeteers | 434879 | [434879-escapeteers.json](./434879-escapeteers.json) |
 | EscapeTheBrainrots | 350932 | [350932-escapethebrainrots.json](./350932-escapethebrainrots.json) |
-| EscapeTheMech | 417134 | [417134-escapethemech.json](./417134-escapethemech.json) |
 | EscapeTrick: 35 Fateful Enigmas | 85120 | [85120-escapetrick-35-fateful-enigmas.json](./85120-escapetrick-35-fateful-enigmas.json) |
 | EscapeVektor: Chapter 1 | 50944 | [50944-escapevektor-chapter-1.json](./50944-escapevektor-chapter-1.json) |
 | EscapeVr | 343762 | [343762-escapevr.json](./343762-escapevr.json) |
@@ -6687,7 +6680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Estigma | 142497 | [142497-estigma.json](./142497-estigma.json) |
 | Estilhaço | 294922 | [294922-estilhaco.json](./294922-estilhaco.json) |
 | Estiman | 30396 | [30396-estiman.json](./30396-estiman.json) |
-| Estium Online | 417541 | [417541-estium-online.json](./417541-estium-online.json) |
 | Estória | 379815 | [379815-estoria.json](./379815-estoria.json) |
 | Estra | 13711 | [13711-estra.json](./13711-estra.json) |
 | Estrada Real: Caminho das Almas | 398931 | [398931-estrada-real-caminho-das-almas.json](./398931-estrada-real-caminho-das-almas.json) |
@@ -6735,8 +6727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Afterlife | 257851 | [257851-eternal-afterlife.json](./257851-eternal-afterlife.json) |
 | Eternal Afternoon | 388497 | [388497-eternal-afternoon.json](./388497-eternal-afternoon.json) |
 | Eternal Alien | 128821 | [128821-eternal-alien.json](./128821-eternal-alien.json) |
-| Eternal Anima | 417174 | [417174-eternal-anima.json](./417174-eternal-anima.json) |
-| Eternal Anima: Limited Edition | 417196 | [417196-eternal-anima-limited-edition.json](./417196-eternal-anima-limited-edition.json) |
 | Eternal Arena | 38691 | [38691-eternal-arena.json](./38691-eternal-arena.json) |
 | Eternal Battle VR | 262819 | [262819-eternal-battle-vr.json](./262819-eternal-battle-vr.json) |
 | Eternal Battlefield | 126600 | [126600-eternal-battlefield.json](./126600-eternal-battlefield.json) |
@@ -6836,7 +6826,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal League | 320106 | [320106-eternal-league.json](./320106-eternal-league.json) |
 | Eternal Legacy | 78178 | [78178-eternal-legacy.json](./78178-eternal-legacy.json) |
 | Eternal Legend | 45794 | [45794-eternal-legend.json](./45794-eternal-legend.json) |
-| Eternal Levels | 417086 | [417086-eternal-levels.json](./417086-eternal-levels.json) |
 | Eternal Light | 300736 | [300736-eternal-light.json](./300736-eternal-light.json) |
 | Eternal Liiivie EP2: Hiding in the dark | 196068 | [196068-eternal-liiivie-ep2-hiding-in-the-dark.json](./196068-eternal-liiivie-ep2-hiding-in-the-dark.json) |
 | Eternal Liiivie: EP1 Liiivie - Isolated From the World | 284348 | [284348-eternal-liiivie-ep1-liiivie-isolated-from-the-world.json](./284348-eternal-liiivie-ep1-liiivie-isolated-from-the-world.json) |
@@ -8625,7 +8614,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exitium - Saviors of Vardonia | 38706 | [38706-exitium-saviors-of-vardonia.json](./38706-exitium-saviors-of-vardonia.json) |
 | ExitMan Deluxe | 233802 | [233802-exitman-deluxe.json](./233802-exitman-deluxe.json) |
 | Exitor | 230958 | [230958-exitor.json](./230958-exitor.json) |
-| Exitrance | 417537 | [417537-exitrance.json](./417537-exitrance.json) |
 | Exits | 314964 | [314964-exits.json](./314964-exits.json) |
 | Exitus | 290619 | [290619-exitus.json](./290619-exitus.json) |
 | Exive | 110551 | [110551-exive.json](./110551-exive.json) |
