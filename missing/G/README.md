@@ -5821,6 +5821,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glow Unblock | 232287 | [232287-glow-unblock.json](./232287-glow-unblock.json) |
 | Glow Up 1 | 306278 | [306278-glow-up-1.json](./306278-glow-up-1.json) |
 | Glow Up 2 | 320023 | [320023-glow-up-2.json](./320023-glow-up-2.json) |
+| Glow Up Hero | 435140 | [435140-glow-up-hero.json](./435140-glow-up-hero.json) |
 | Glow Worm | 209755 | [209755-glow-worm.json](./209755-glow-worm.json) |
 | GlowBoard: WinterFest | 251449 | [251449-glowboard-winterfest.json](./251449-glowboard-winterfest.json) |
 | GlowBoarding | 199742 | [199742-glowboarding.json](./199742-glowboarding.json) |
