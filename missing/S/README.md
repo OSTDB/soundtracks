@@ -8809,6 +8809,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheep's Symphony | 294455 | [294455-sheeps-symphony.json](./294455-sheeps-symphony.json) |
 | Sheep's Territory | 195458 | [195458-sheeps-territory.json](./195458-sheeps-territory.json) |
 | Sheepageddon | 108429 | [108429-sheepageddon.json](./108429-sheepageddon.json) |
+| Sheepdog Heroes | 435618 | [435618-sheepdog-heroes.json](./435618-sheepdog-heroes.json) |
 | Sheepdog Simulator | 132658 | [132658-sheepdog-simulator.json](./132658-sheepdog-simulator.json) |
 | Sheepdogs | 244878 | [244878-sheepdogs.json](./244878-sheepdogs.json) |
 | Sheepers | 315287 | [315287-sheepers.json](./315287-sheepers.json) |
@@ -16604,6 +16605,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnackHunter | 193047 | [193047-snackhunter.json](./193047-snackhunter.json) |
 | Snackjack | 54378 | [54378-snackjack.json](./54378-snackjack.json) |
 | Snacko | 130618 | [130618-snacko.json](./130618-snacko.json) |
+| Snackrifice | 435463 | [435463-snackrifice.json](./435463-snackrifice.json) |
 | Snackroach | 257251 | [257251-snackroach.json](./257251-snackroach.json) |
 | Snacks 'n Jaxson | 39410 | [39410-snacks-n-jaxson.json](./39410-snacks-n-jaxson.json) |
 | SnackTimeActionGame | 371593 | [371593-snacktimeactiongame.json](./371593-snacktimeactiongame.json) |
@@ -28013,6 +28015,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starfall Numbers | 74753 | [74753-starfall-numbers.json](./74753-starfall-numbers.json) |
 | Starfall Odyssey | 293054 | [293054-starfall-odyssey.json](./293054-starfall-odyssey.json) |
 | Starfall Online | 131612 | [131612-starfall-online.json](./131612-starfall-online.json) |
+| Starfall Online | 435693 | [435693-starfall-online.json](./435693-starfall-online.json) |
 | Starfall Serenity | 278366 | [278366-starfall-serenity.json](./278366-starfall-serenity.json) |
 | Starfall Tactics | 23246 | [23246-starfall-tactics.json](./23246-starfall-tactics.json) |
 | Starfall: Inferno of Worlds | 348113 | [348113-starfall-inferno-of-worlds.json](./348113-starfall-inferno-of-worlds.json) |
@@ -32950,6 +32953,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sudoku Party | 84915 | [84915-sudoku-party.json](./84915-sudoku-party.json) |
 | Sudoku Plug & Play | 264992 | [264992-sudoku-plug-and-play.json](./264992-sudoku-plug-and-play.json) |
 | Sudoku Pocket | 364427 | [364427-sudoku-pocket.json](./364427-sudoku-pocket.json) |
+| Sudoku Portable | 435615 | [435615-sudoku-portable.json](./435615-sudoku-portable.json) |
 | Sudoku Portal | 232380 | [232380-sudoku-portal.json](./232380-sudoku-portal.json) |
 | Sudoku Pro | 348394 | [348394-sudoku-pro.json](./348394-sudoku-pro.json) |
 | Sudoku Pro+ | 267454 | [267454-sudoku-pro.json](./267454-sudoku-pro.json) |
@@ -38798,6 +38802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Susie's Buttons and Baubles | 246536 | [246536-susies-buttons-and-baubles.json](./246536-susies-buttons-and-baubles.json) |
 | Suske en Wiske: De Texas Rakkers | 305432 | [305432-suske-en-wiske-de-texas-rakkers.json](./305432-suske-en-wiske-de-texas-rakkers.json) |
 | Suske the Robber | 50784 | [50784-suske-the-robber.json](./50784-suske-the-robber.json) |
+| Suspecies | 435612 | [435612-suspecies.json](./435612-suspecies.json) |
 | Suspect | 12625 | [12625-suspect.json](./12625-suspect.json) |
 | Suspect Enemy | 161942 | [161942-suspect-enemy.json](./161942-suspect-enemy.json) |
 | Suspect: The Run! | 235143 | [235143-suspect-the-run.json](./235143-suspect-the-run.json) |
