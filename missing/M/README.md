@@ -5288,7 +5288,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Super-Heroes | 290325 | [290325-marvel-super-heroes.json](./290325-marvel-super-heroes.json) |
 | Marvel Tokon: Fighting Souls - Animated Chromatic Color Unlock | 414684 | [414684-marvel-tokon-fighting-souls-animated-chromatic-color-unlock.json](./414684-marvel-tokon-fighting-souls-animated-chromatic-color-unlock.json) |
 | Marvel Tokon: Fighting Souls - Captain America Classic Costume | 414772 | [414772-marvel-tokon-fighting-souls-captain-america-classic-costume.json](./414772-marvel-tokon-fighting-souls-captain-america-classic-costume.json) |
+| Marvel Tokon: Fighting Souls - Carnage King in Black Costume Pack | 435497 | [435497-marvel-tokon-fighting-souls-carnage-king-in-black-costume-pack.json](./435497-marvel-tokon-fighting-souls-carnage-king-in-black-costume-pack.json) |
 | Marvel Tokon: Fighting Souls - Digital Deluxe Edition | 405236 | [405236-marvel-tokon-fighting-souls-digital-deluxe-edition.json](./405236-marvel-tokon-fighting-souls-digital-deluxe-edition.json) |
+| Marvel Tokon: Fighting Souls - Doctor Doom Classic Costume Pack | 435496 | [435496-marvel-tokon-fighting-souls-doctor-doom-classic-costume-pack.json](./435496-marvel-tokon-fighting-souls-doctor-doom-classic-costume-pack.json) |
 | Marvel Tokon: Fighting Souls - Doctor Doom Supreme Ruler Costume | 414776 | [414776-marvel-tokon-fighting-souls-doctor-doom-supreme-ruler-costume.json](./414776-marvel-tokon-fighting-souls-doctor-doom-supreme-ruler-costume.json) |
 | Marvel Tokon: Fighting Souls - Howard the Duck Lobby Avatar and Cosmo Lobby Pet | 414774 | [414774-marvel-tokon-fighting-souls-howard-the-duck-lobby-avatar-and-cosmo-lobby-pet.json](./414774-marvel-tokon-fighting-souls-howard-the-duck-lobby-avatar-and-cosmo-lobby-pet.json) |
 | Marvel Tokon: Fighting Souls - Iron Man Classic Costume | 414687 | [414687-marvel-tokon-fighting-souls-iron-man-classic-costume.json](./414687-marvel-tokon-fighting-souls-iron-man-classic-costume.json) |
@@ -17383,6 +17385,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monochrono | 57937 | [57937-monochrono.json](./57937-monochrono.json) |
 | Monocity | 220680 | [220680-monocity.json](./220680-monocity.json) |
 | Monocre | 396637 | [396637-monocre.json](./396637-monocre.json) |
+| Monocular Odyssey | 435472 | [435472-monocular-odyssey.json](./435472-monocular-odyssey.json) |
 | Monodot | 207828 | [207828-monodot.json](./207828-monodot.json) |
 | Monogatari Series Puc Puc | 133755 | [133755-monogatari-series-puc-puc.json](./133755-monogatari-series-puc-puc.json) |
 | Monogatari: Love Letter | 297029 | [297029-monogatari-love-letter.json](./297029-monogatari-love-letter.json) |
@@ -17498,6 +17501,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monoshiri Quiz Sekai no Konchuu | 278203 | [278203-monoshiri-quiz-sekai-no-konchuu.json](./278203-monoshiri-quiz-sekai-no-konchuu.json) |
 | Monoshiri Quiz: Sekai no Doubutsu | 253230 | [253230-monoshiri-quiz-sekai-no-doubutsu.json](./253230-monoshiri-quiz-sekai-no-doubutsu.json) |
 | Monospaced Lovers | 130844 | [130844-monospaced-lovers.json](./130844-monospaced-lovers.json) |
+| Monotone | 435499 | [435499-monotone.json](./435499-monotone.json) |
 | Monotonia | 267031 | [267031-monotonia.json](./267031-monotonia.json) |
 | Monotonia: EXP_01 | 228514 | [228514-monotonia-exp-01.json](./228514-monotonia-exp-01.json) |
 | Monotonia: First Contact | 268091 | [268091-monotonia-first-contact.json](./268091-monotonia-first-contact.json) |
@@ -21856,6 +21860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Murk | 143924 | [143924-murk.json](./143924-murk.json) |
 | Murkon's Refuge | 65490 | [65490-murkons-refuge.json](./65490-murkons-refuge.json) |
 | Murkon's Vengeance | 65491 | [65491-murkons-vengeance.json](./65491-murkons-vengeance.json) |
+| Murkwick Confidential | 435481 | [435481-murkwick-confidential.json](./435481-murkwick-confidential.json) |
 | Murky | 184237 | [184237-murky.json](./184237-murky.json) |
 | Murky Divers | 303304 | [303304-murky-divers.json](./303304-murky-divers.json) |
 | Murky Horizon | 66622 | [66622-murky-horizon.json](./66622-murky-horizon.json) |
@@ -24219,6 +24224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mysteries of the Past: Shadow of the Daemon | 140196 | [140196-mysteries-of-the-past-shadow-of-the-daemon.json](./140196-mysteries-of-the-past-shadow-of-the-daemon.json) |
 | Mysteries of the Past: Shadow of the Deamon | 87275 | [87275-mysteries-of-the-past-shadow-of-the-deamon.json](./87275-mysteries-of-the-past-shadow-of-the-deamon.json) |
 | Mysteries Under Lake Ophelia | 178415 | [178415-mysteries-under-lake-ophelia.json](./178415-mysteries-under-lake-ophelia.json) |
+| Mysteriet på Greveholm | 435001 | [435001-mysteriet-pa-greveholm.json](./435001-mysteriet-pa-greveholm.json) |
 | Mysterious Adventure of Michael | 44205 | [44205-mysterious-adventure-of-michael.json](./44205-mysterious-adventure-of-michael.json) |
 | Mysterious Adventure of Michael 2 | 190103 | [190103-mysterious-adventure-of-michael-2.json](./190103-mysterious-adventure-of-michael-2.json) |
 | Mysterious Birds | 106881 | [106881-mysterious-birds.json](./106881-mysterious-birds.json) |
