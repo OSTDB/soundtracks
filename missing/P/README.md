@@ -13285,6 +13285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polaris | 305654 | [305654-polaris.json](./305654-polaris.json) |
 | Polaris | 380125 | [380125-polaris.json](./380125-polaris.json) |
 | Polaris | 402259 | [402259-polaris.json](./402259-polaris.json) |
+| Polaris | 436330 | [436330-polaris.json](./436330-polaris.json) |
 | Polaris Chord | 263343 | [263343-polaris-chord.json](./263343-polaris-chord.json) |
 | Polaris Outpost | 226991 | [226991-polaris-outpost.json](./226991-polaris-outpost.json) |
 | Polaris Outpost | 272037 | [272037-polaris-outpost.json](./272037-polaris-outpost.json) |
@@ -14899,6 +14900,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Potion Craft Together | 389950 | [389950-potion-craft-together.json](./389950-potion-craft-together.json) |
 | Potion Dealer | 411087 | [411087-potion-dealer.json](./411087-potion-dealer.json) |
 | Potion Drifter | 414722 | [414722-potion-drifter.json](./414722-potion-drifter.json) |
+| Potion Drop | 436336 | [436336-potion-drop.json](./436336-potion-drop.json) |
 | Potion Explosion: The Fifth Ingredient | 171463 | [171463-potion-explosion-the-fifth-ingredient.json](./171463-potion-explosion-the-fifth-ingredient.json) |
 | Potion in Motion | 341559 | [341559-potion-in-motion.json](./341559-potion-in-motion.json) |
 | Potion island | 109775 | [109775-potion-island.json](./109775-potion-island.json) |
@@ -15955,6 +15957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prichal | 377525 | [377525-prichal.json](./377525-prichal.json) |
 | Pricia Defense | 225204 | [225204-pricia-defense.json](./225204-pricia-defense.json) |
 | Prickle | 297186 | [297186-prickle.json](./297186-prickle.json) |
+| Prickles | 436343 | [436343-prickles.json](./436343-prickles.json) |
 | Prickly Goo To The Rescue | 328051 | [328051-prickly-goo-to-the-rescue.json](./328051-prickly-goo-to-the-rescue.json) |
 | Prickly Pistoleros | 377362 | [377362-prickly-pistoleros.json](./377362-prickly-pistoleros.json) |
 | Pricolage: Idolized | 260237 | [260237-pricolage-idolized.json](./260237-pricolage-idolized.json) |
@@ -17872,6 +17875,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Mikhail | 135569 | [135569-project-mikhail.json](./135569-project-mikhail.json) |
 | Project Mind | 197108 | [197108-project-mind.json](./197108-project-mind.json) |
 | Project Mirror | 156058 | [156058-project-mirror.json](./156058-project-mirror.json) |
+| Project Misplace | 436324 | [436324-project-misplace.json](./436324-project-misplace.json) |
 | Project Missionary: The Reckoning of Hizzokahpolis | 319074 | [319074-project-missionary-the-reckoning-of-hizzokahpolis.json](./319074-project-missionary-the-reckoning-of-hizzokahpolis.json) |
 | Project Mix | 266039 | [266039-project-mix.json](./266039-project-mix.json) |
 | Project Mnemosyne | 370706 | [370706-project-mnemosyne.json](./370706-project-mnemosyne.json) |
