@@ -602,7 +602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeldo's Challenge Ch. 1: Bingo's Revenge | 243618 | [243618-zeldos-challenge-ch-1-bingos-revenge.json](./243618-zeldos-challenge-ch-1-bingos-revenge.json) |
 | Zeldo's Challenge Ch. 2: The Tower of Memories | 243619 | [243619-zeldos-challenge-ch-2-the-tower-of-memories.json](./243619-zeldos-challenge-ch-2-the-tower-of-memories.json) |
 | Zelene Lux: Spirit Notes | 387548 | [387548-zelene-lux-spirit-notes.json](./387548-zelene-lux-spirit-notes.json) |
-| Zelene Lux: Spirit Notes - Collector's Edition | 415959 | [415959-zelene-lux-spirit-notes-collectors-edition.json](./415959-zelene-lux-spirit-notes-collectors-edition.json) |
 | Zelenhgorm: Episode I - Land of the Blue Moon | 21499 | [21499-zelenhgorm-episode-i-land-of-the-blue-moon.json](./21499-zelenhgorm-episode-i-land-of-the-blue-moon.json) |
 | Zelensky vs Poroshenko: The Destiny of Ukraine | 371931 | [371931-zelensky-vs-poroshenko-the-destiny-of-ukraine.json](./371931-zelensky-vs-poroshenko-the-destiny-of-ukraine.json) |
 | Zeliard | 2409 | [2409-zeliard.json](./2409-zeliard.json) |
@@ -661,7 +660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zen L'Initié | 181634 | [181634-zen-linitie.json](./181634-zen-linitie.json) |
 | Zen Lines | 219772 | [219772-zen-lines.json](./219772-zen-lines.json) |
 | Zen Match | 185681 | [185681-zen-match.json](./185681-zen-match.json) |
-| Zen Mosaics | 415860 | [415860-zen-mosaics.json](./415860-zen-mosaics.json) |
 | Zen of Clover | 89520 | [89520-zen-of-clover.json](./89520-zen-of-clover.json) |
 | Zen of Sudoku | 14826 | [14826-zen-of-sudoku.json](./14826-zen-of-sudoku.json) |
 | Zen Paint | 367649 | [367649-zen-paint.json](./367649-zen-paint.json) |
@@ -948,7 +946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenoken | 326633 | [326633-zenoken.json](./326633-zenoken.json) |
 | Zenomatrix | 332450 | [332450-zenomatrix.json](./332450-zenomatrix.json) |
 | Zenonia | 38725 | [38725-zenonia.json](./38725-zenonia.json) |
-| Zenonia | 415849 | [415849-zenonia.json](./415849-zenonia.json) |
 | Zenonia 2: The Lost Memories | 39232 | [39232-zenonia-2-the-lost-memories.json](./39232-zenonia-2-the-lost-memories.json) |
 | Zenonia 3: The Midgard Story | 38724 | [38724-zenonia-3-the-midgard-story.json](./38724-zenonia-3-the-midgard-story.json) |
 | Zenonia 4 | 38722 | [38722-zenonia-4.json](./38722-zenonia-4.json) |
@@ -1992,7 +1989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Legion | 302767 | [302767-zombie-legion.json](./302767-zombie-legion.json) |
 | Zombie Life | 198886 | [198886-zombie-life.json](./198886-zombie-life.json) |
 | Zombie Liminal Fishing | 347049 | [347049-zombie-liminal-fishing.json](./347049-zombie-liminal-fishing.json) |
-| Zombie Lines | 415928 | [415928-zombie-lines.json](./415928-zombie-lines.json) |
 | Zombie Lockdown Simulator | 361112 | [361112-zombie-lockdown-simulator.json](./361112-zombie-lockdown-simulator.json) |
 | Zombie Madness | 289130 | [289130-zombie-madness.json](./289130-zombie-madness.json) |
 | Zombie Madness: The Awakening | 408052 | [408052-zombie-madness-the-awakening.json](./408052-zombie-madness-the-awakening.json) |
@@ -2236,7 +2232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie World Apocalypse VR | 127576 | [127576-zombie-world-apocalypse-vr.json](./127576-zombie-world-apocalypse-vr.json) |
 | Zombie World Pixel | 231584 | [231584-zombie-world-pixel.json](./231584-zombie-world-pixel.json) |
 | Zombie Wranglers | 51623 | [51623-zombie-wranglers.json](./51623-zombie-wranglers.json) |
-| Zombie Wrap Simulator | 416341 | [416341-zombie-wrap-simulator.json](./416341-zombie-wrap-simulator.json) |
 | Zombie Zoeds | 35346 | [35346-zombie-zoeds.json](./35346-zombie-zoeds.json) |
 | Zombie Zombie | 316091 | [316091-zombie-zombie.json](./316091-zombie-zombie.json) |
 | Zombie Zombie Zombie | 62849 | [62849-zombie-zombie-zombie.json](./62849-zombie-zombie-zombie.json) |
@@ -2266,8 +2261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombieland: Survivors | 297758 | [297758-zombieland-survivors.json](./297758-zombieland-survivors.json) |
 | Zombielantis | 212070 | [212070-zombielantis.json](./212070-zombielantis.json) |
 | Zombiemachia | 345404 | [345404-zombiemachia.json](./345404-zombiemachia.json) |
-| Zombieman | 416955 | [416955-zombieman.json](./416955-zombieman.json) |
-| Zombieman 2 | 416956 | [416956-zombieman-2.json](./416956-zombieman-2.json) |
 | Zombien | 121383 | [121383-zombien.json](./121383-zombien.json) |
 | Zombienator | 270431 | [270431-zombienator.json](./270431-zombienator.json) |
 | ZombieOrNotZombie | 116736 | [116736-zombieornotzombie.json](./116736-zombieornotzombie.json) |
@@ -2649,6 +2642,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoom | 356025 | [356025-zoom.json](./356025-zoom.json) |
 | Zoom | 80351 | [80351-zoom.json](./80351-zoom.json) |
 | Zoom 909 | 6144 | [6144-zoom-909.json](./6144-zoom-909.json) |
+| Zoom Out | 435509 | [435509-zoom-out.json](./435509-zoom-out.json) |
 | Zoom: Paparazzi in Action | 344453 | [344453-zoom-paparazzi-in-action.json](./344453-zoom-paparazzi-in-action.json) |
 | Zoom! | 28001 | [28001-zoom.json](./28001-zoom.json) |
 | Zooma | 128169 | [128169-zooma.json](./128169-zooma.json) |
@@ -2870,7 +2864,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumbi Blocks | 32074 | [32074-zumbi-blocks.json](./32074-zumbi-blocks.json) |
 | Zumbi Olé: The Minigame | 390119 | [390119-zumbi-ole-the-minigame.json](./390119-zumbi-ole-the-minigame.json) |
 | Zumbido Seele | 276578 | [276578-zumbido-seele.json](./276578-zumbido-seele.json) |
-| Zumble Ocean | 415938 | [415938-zumble-ocean.json](./415938-zumble-ocean.json) |
 | Zumery | 369606 | [369606-zumery.json](./369606-zumery.json) |
 | Zumiman | 231209 | [231209-zumiman.json](./231209-zumiman.json) |
 | Zumoubattoru | 119800 | [119800-zumoubattoru.json](./119800-zumoubattoru.json) |
