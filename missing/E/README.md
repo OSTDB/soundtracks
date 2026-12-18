@@ -1375,6 +1375,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edge of Hearts | 38805 | [38805-edge-of-hearts.json](./38805-edge-of-hearts.json) |
 | Edge of Infinity | 201059 | [201059-edge-of-infinity.json](./201059-edge-of-infinity.json) |
 | Edge of Insanity | 40709 | [40709-edge-of-insanity.json](./40709-edge-of-insanity.json) |
+| Edge of Madness | 435074 | [435074-edge-of-madness.json](./435074-edge-of-madness.json) |
 | Edge of Memories | 333201 | [333201-edge-of-memories.json](./333201-edge-of-memories.json) |
 | Edge of Oblivion | 258597 | [258597-edge-of-oblivion.json](./258597-edge-of-oblivion.json) |
 | Edge of Reality | 70850 | [70850-edge-of-reality.json](./70850-edge-of-reality.json) |
@@ -5618,6 +5619,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Esc4pe! | 347967 | [347967-esc4pe.json](./347967-esc4pe.json) |
 | Esca | 339765 | [339765-esca.json](./339765-esca.json) |
 | Escalar | 245925 | [245925-escalar.json](./245925-escalar.json) |
+| Escalate | 435144 | [435144-escalate.json](./435144-escalate.json) |
 | Escalating Duel | 347002 | [347002-escalating-duel.json](./347002-escalating-duel.json) |
 | Escalation 1985 | 54734 | [54734-escalation-1985.json](./54734-escalation-1985.json) |
 | Escalation Titan | 327361 | [327361-escalation-titan.json](./327361-escalation-titan.json) |
@@ -8917,6 +8919,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exploding Judo Federation | 372240 | [372240-exploding-judo-federation.json](./372240-exploding-judo-federation.json) |
 | Exploding Kittens | 88938 | [88938-exploding-kittens.json](./88938-exploding-kittens.json) |
 | Exploding Kittens 2 | 336644 | [336644-exploding-kittens-2.json](./336644-exploding-kittens-2.json) |
+| Exploding Kittens 2: Beach Day Pack | 435070 | [435070-exploding-kittens-2-beach-day-pack.json](./435070-exploding-kittens-2-beach-day-pack.json) |
 | Exploding Kittens VR | 318810 | [318810-exploding-kittens-vr.json](./318810-exploding-kittens-vr.json) |
 | Exploding Lips | 92861 | [92861-exploding-lips.json](./92861-exploding-lips.json) |
 | Exploding Pandas | 294349 | [294349-exploding-pandas.json](./294349-exploding-pandas.json) |
