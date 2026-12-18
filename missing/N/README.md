@@ -165,6 +165,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naious | 213623 | [213623-naious.json](./213623-naious.json) |
 | Nair | 151951 | [151951-nair.json](./151951-nair.json) |
 | Nair Pico | 364265 | [364265-nair-pico.json](./364265-nair-pico.json) |
+| Nairi: Blinding Light | 435475 | [435475-nairi-blinding-light.json](./435475-nairi-blinding-light.json) |
 | Nairi: Rising Tide | 161468 | [161468-nairi-rising-tide.json](./161468-nairi-rising-tide.json) |
 | Nairi: Tower of Shirin | 57192 | [57192-nairi-tower-of-shirin.json](./57192-nairi-tower-of-shirin.json) |
 | Nairi: Tower of Shirin - Deluxe Edition | 226527 | [226527-nairi-tower-of-shirin-deluxe-edition.json](./226527-nairi-tower-of-shirin-deluxe-edition.json) |
@@ -1153,6 +1154,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nature Picross | 337002 | [337002-nature-picross.json](./337002-nature-picross.json) |
 | Nature Prhysm | 206374 | [206374-nature-prhysm.json](./206374-nature-prhysm.json) |
 | Nature Puzzle | 238708 | [238708-nature-puzzle.json](./238708-nature-puzzle.json) |
+| Nature Reserve | 435502 | [435502-nature-reserve.json](./435502-nature-reserve.json) |
 | Nature Strikes Back | 143273 | [143273-nature-strikes-back.json](./143273-nature-strikes-back.json) |
 | Nature Treks: Healing With Color | 65589 | [65589-nature-treks-healing-with-color.json](./65589-nature-treks-healing-with-color.json) |
 | Nature Treks: Together | 152817 | [152817-nature-treks-together.json](./152817-nature-treks-together.json) |
@@ -7156,6 +7158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nomad Defender | 278951 | [278951-nomad-defender.json](./278951-nomad-defender.json) |
 | Nomad Drive | 340570 | [340570-nomad-drive.json](./340570-nomad-drive.json) |
 | Nomad Idle | 323533 | [323533-nomad-idle.json](./323533-nomad-idle.json) |
+| Nomad Idle 2 | 435039 | [435039-nomad-idle-2.json](./435039-nomad-idle-2.json) |
 | Nomad of Time | 12957 | [12957-nomad-of-time.json](./12957-nomad-of-time.json) |
 | Nomad Revisited | 163583 | [163583-nomad-revisited.json](./163583-nomad-revisited.json) |
 | Nomad Station | 247608 | [247608-nomad-station.json](./247608-nomad-station.json) |
