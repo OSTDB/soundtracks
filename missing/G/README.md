@@ -3558,6 +3558,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geocells Tricells | 107869 | [107869-geocells-tricells.json](./107869-geocells-tricells.json) |
 | GeoChampion | 233627 | [233627-geochampion.json](./233627-geochampion.json) |
 | GeoChatter | 191423 | [191423-geochatter.json](./191423-geochatter.json) |
+| GeoConquer | 435028 | [435028-geoconquer.json](./435028-geoconquer.json) |
 | Geocraft | 388241 | [388241-geocraft.json](./388241-geocraft.json) |
 | Geode Climb | 261592 | [261592-geode-climb.json](./261592-geode-climb.json) |
 | geoDefence Swarm | 23254 | [23254-geodefence-swarm.json](./23254-geodefence-swarm.json) |
@@ -5967,6 +5968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome 2048 | 122775 | [122775-gnome-2048.json](./122775-gnome-2048.json) |
 | Gnome Aisleriot | 122783 | [122783-gnome-aisleriot.json](./122783-gnome-aisleriot.json) |
 | Gnome Chess | 122754 | [122754-gnome-chess.json](./122754-gnome-chess.json) |
+| Gnome Cottage Cleanup! | 434994 | [434994-gnome-cottage-cleanup.json](./434994-gnome-cottage-cleanup.json) |
 | Gnome Dash: Rise of the Trolls | 233148 | [233148-gnome-dash-rise-of-the-trolls.json](./233148-gnome-dash-rise-of-the-trolls.json) |
 | Gnome Enchanted Jigsaw Puzzles | 257388 | [257388-gnome-enchanted-jigsaw-puzzles.json](./257388-gnome-enchanted-jigsaw-puzzles.json) |
 | Gnome Enchanted Jigsaw Puzzles: Expansion Pack 1 | 257390 | [257390-gnome-enchanted-jigsaw-puzzles-expansion-pack-1.json](./257390-gnome-enchanted-jigsaw-puzzles-expansion-pack-1.json) |
@@ -6001,6 +6003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome Rampage | 126243 | [126243-gnome-rampage.json](./126243-gnome-rampage.json) |
 | Gnome Ranger | 15492 | [15492-gnome-ranger.json](./15492-gnome-ranger.json) |
 | Gnome Ranger II: Ingrid's Back | 47109 | [47109-gnome-ranger-ii-ingrids-back.json](./47109-gnome-ranger-ii-ingrids-back.json) |
+| Gnome Reduction | 435479 | [435479-gnome-reduction.json](./435479-gnome-reduction.json) |
 | Gnome Robots | 122779 | [122779-gnome-robots.json](./122779-gnome-robots.json) |
 | Gnome RTS | 433677 | [433677-gnome-rts.json](./433677-gnome-rts.json) |
 | Gnome Runner | 289124 | [289124-gnome-runner.json](./289124-gnome-runner.json) |
@@ -10809,6 +10812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grocery Shop Simulator | 322408 | [322408-grocery-shop-simulator.json](./322408-grocery-shop-simulator.json) |
 | Grocery Simulator | 306657 | [306657-grocery-simulator.json](./306657-grocery-simulator.json) |
 | Grocery Store Simulator | 326420 | [326420-grocery-store-simulator.json](./326420-grocery-store-simulator.json) |
+| Grocery Store Tidy Up | 435489 | [435489-grocery-store-tidy-up.json](./435489-grocery-store-tidy-up.json) |
 | Grocery Store Tycoon | 297116 | [297116-grocery-store-tycoon.json](./297116-grocery-store-tycoon.json) |
 | Grocket | 192741 | [192741-grocket.json](./192741-grocket.json) |
 | Groda | 338537 | [338537-groda.json](./338537-groda.json) |
@@ -11564,6 +11568,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guess the Movie: Quiz Game | 255911 | [255911-guess-the-movie-quiz-game.json](./255911-guess-the-movie-quiz-game.json) |
 | Guess The Movie.Name | 387316 | [387316-guess-the-movie-name.json](./387316-guess-the-movie-name.json) |
 | Guess The Object | 306750 | [306750-guess-the-object.json](./306750-guess-the-object.json) |
+| Guess The Password | 434993 | [434993-guess-the-password.json](./434993-guess-the-password.json) |
 | Guess the Word | 115339 | [115339-guess-the-word.json](./115339-guess-the-word.json) |
 | Guess the Word | 277341 | [277341-guess-the-word.json](./277341-guess-the-word.json) |
 | Guess The.Game | 210398 | [210398-guess-the-game.json](./210398-guess-the-game.json) |
