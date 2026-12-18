@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T06:05:54.485Z",
-  "total_soundtracks": 4169,
+  "generated_at": "2026-12-18T06:15:53.935Z",
+  "total_soundtracks": 4170,
   "games": [
     {
       "igdb_id": 292844,
@@ -22124,6 +22124,20 @@
           "album_name": "I Wanna Be the Cat (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1rXCnzsp7HWkEB9rqHCfR2",
           "apple_music_url": "https://music.apple.com/us/album/i-wanna-be-the-cat-original-soundtrack/1326697708",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 415821,
+      "game_name": "I was rebuilt",
+      "game_url": "https://ostdb.net/games/i-was-rebuilt",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e67a82f38216558412dc3c8c",
+      "albums": [
+        {
+          "album_name": "I was rebuilt (Original video game soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1LK3xKMoFVDlVnu1IaofZ9",
+          "apple_music_url": "https://music.apple.com/us/album/i-was-rebuilt-original-video-game-soundtrack/6808869039",
           "album_link_url": ""
         }
       ]
