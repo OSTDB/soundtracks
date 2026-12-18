@@ -2801,6 +2801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unline | 278501 | [278501-unline.json](./278501-unline.json) |
 | Unlit | 126831 | [126831-unlit.json](./126831-unlit.json) |
 | Unlit | 181815 | [181815-unlit.json](./181815-unlit.json) |
+| Unlit Night | 436307 | [436307-unlit-night.json](./436307-unlit-night.json) |
 | Unlit: Side Scrolling Arcade | 122092 | [122092-unlit-side-scrolling-arcade.json](./122092-unlit-side-scrolling-arcade.json) |
 | Unlitten | 217114 | [217114-unlitten.json](./217114-unlitten.json) |
 | Unload | 412472 | [412472-unload.json](./412472-unload.json) |
