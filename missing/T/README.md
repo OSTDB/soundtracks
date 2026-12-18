@@ -22690,6 +22690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thousands of Heroes | 282035 | [282035-thousands-of-heroes.json](./282035-thousands-of-heroes.json) |
 | Thousands of Years Later | 33224 | [33224-thousands-of-years-later.json](./33224-thousands-of-years-later.json) |
 | Thousands Rooms Under the Reality | 258091 | [258091-thousands-rooms-under-the-reality.json](./258091-thousands-rooms-under-the-reality.json) |
+| Thousands Will Fall | 435614 | [435614-thousands-will-fall.json](./435614-thousands-will-fall.json) |
 | Thrae | 337576 | [337576-thrae.json](./337576-thrae.json) |
 | Thrall | 270357 | [270357-thrall.json](./270357-thrall.json) |
 | Thrall of the Dying Sun | 177517 | [177517-thrall-of-the-dying-sun.json](./177517-thrall-of-the-dying-sun.json) |
@@ -22913,6 +22914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Throne and Crown | 193277 | [193277-throne-and-crown.json](./193277-throne-and-crown.json) |
 | Throne and Liberty | 117294 | [117294-throne-and-liberty.json](./117294-throne-and-liberty.json) |
 | Throne of Ages | 349119 | [349119-throne-of-ages.json](./349119-throne-of-ages.json) |
+| Throne of Ash | 435608 | [435608-throne-of-ash.json](./435608-throne-of-ash.json) |
 | Throne of Belial | 299851 | [299851-throne-of-belial.json](./299851-throne-of-belial.json) |
 | Throne of Blood | 358823 | [358823-throne-of-blood.json](./358823-throne-of-blood.json) |
 | Throne of Bone | 207355 | [207355-throne-of-bone.json](./207355-throne-of-bone.json) |
@@ -26379,6 +26381,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Shadows Interwoven Hearts | 374078 | [374078-tiny-shadows-interwoven-hearts.json](./374078-tiny-shadows-interwoven-hearts.json) |
 | Tiny Sheep: Pet Sim on a Farm | 232342 | [232342-tiny-sheep-pet-sim-on-a-farm.json](./232342-tiny-sheep-pet-sim-on-a-farm.json) |
 | Tiny Sheriff | 335217 | [335217-tiny-sheriff.json](./335217-tiny-sheriff.json) |
+| Tiny Ship | 435605 | [435605-tiny-ship.json](./435605-tiny-ship.json) |
 | Tiny Shooters | 338961 | [338961-tiny-shooters.json](./338961-tiny-shooters.json) |
 | Tiny Shop | 297576 | [297576-tiny-shop.json](./297576-tiny-shop.json) |
 | Tiny Shop | 365094 | [365094-tiny-shop.json](./365094-tiny-shop.json) |
