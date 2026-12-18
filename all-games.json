@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T06:15:53.935Z",
-  "total_soundtracks": 4170,
+  "generated_at": "2026-12-18T09:25:58.180Z",
+  "total_soundtracks": 4171,
   "games": [
     {
       "igdb_id": 292844,
@@ -25294,6 +25294,20 @@
           "album_name": "Liberté (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5QDFH9dnoV002eq47ODj6Z",
           "apple_music_url": "https://music.apple.com/us/album/libert%C3%A9-original-game-soundtrack/1719550534",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 415105,
+      "game_name": "Lichtung",
+      "game_url": "https://ostdb.net/games/lichtung",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27312072bd196d29d5a9bea9099",
+      "albums": [
+        {
+          "album_name": "Lichtung (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/493ZjsMLSRFWKKNMXkwKjH",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
