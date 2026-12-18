@@ -325,6 +325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valerian Tales | 104038 | [104038-valerian-tales.json](./104038-valerian-tales.json) |
 | Valerie | 337109 | [337109-valerie.json](./337109-valerie.json) |
 | Valerie Porter and the Scarlet Scandal | 27881 | [27881-valerie-porter-and-the-scarlet-scandal.json](./27881-valerie-porter-and-the-scarlet-scandal.json) |
+| Valerix CommuCards Collections | 435694 | [435694-valerix-commucards-collections.json](./435694-valerix-commucards-collections.json) |
 | Valerosa | 264192 | [264192-valerosa.json](./264192-valerosa.json) |
 | Valet Hero | 65437 | [65437-valet-hero.json](./65437-valet-hero.json) |
 | Valet Parking 1989 | 85472 | [85472-valet-parking-1989.json](./85472-valet-parking-1989.json) |
@@ -1097,6 +1098,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vault of Fallen | 355573 | [355573-vault-of-fallen.json](./355573-vault-of-fallen.json) |
 | Vault of Honor | 43187 | [43187-vault-of-honor.json](./43187-vault-of-honor.json) |
 | Vault of Power | 260390 | [260390-vault-of-power.json](./260390-vault-of-power.json) |
+| Vault of Seraphim | 436261 | [436261-vault-of-seraphim.json](./436261-vault-of-seraphim.json) |
+| Vault of Seraphim XL | 436263 | [436263-vault-of-seraphim-xl.json](./436263-vault-of-seraphim-xl.json) |
 | Vault of Stars | 187628 | [187628-vault-of-stars.json](./187628-vault-of-stars.json) |
 | Vault of Terror | 356661 | [356661-vault-of-terror.json](./356661-vault-of-terror.json) |
 | Vault of The Vanquished | 391101 | [391101-vault-of-the-vanquished.json](./391101-vault-of-the-vanquished.json) |
