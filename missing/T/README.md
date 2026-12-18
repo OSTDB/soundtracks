@@ -9905,6 +9905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Elysian Fields and Other Greek Myths | 122985 | [122985-the-elysian-fields-and-other-greek-myths.json](./122985-the-elysian-fields-and-other-greek-myths.json) |
 | The Elysium Enigma | 60125 | [60125-the-elysium-enigma.json](./60125-the-elysium-enigma.json) |
 | The Ember Guardian | 342161 | [342161-the-ember-guardian.json](./342161-the-ember-guardian.json) |
+| The Ember Oath | 436081 | [436081-the-ember-oath.json](./436081-the-ember-oath.json) |
 | The Ember Saga: A New Fire | 129959 | [129959-the-ember-saga-a-new-fire.json](./129959-the-ember-saga-a-new-fire.json) |
 | The Embodiment of Scarlet Hair Portable: I'm Lovin' It | 403446 | [403446-the-embodiment-of-scarlet-hair-portable-im-lovin-it.json](./403446-the-embodiment-of-scarlet-hair-portable-im-lovin-it.json) |
 | The Emerald Flower Theory | 408351 | [408351-the-emerald-flower-theory.json](./408351-the-emerald-flower-theory.json) |
@@ -36423,6 +36424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tuff E Nuff | 46006 | [46006-tuff-e-nuff.json](./46006-tuff-e-nuff.json) |
 | Tuff Stuff | 317614 | [317614-tuff-stuff.json](./317614-tuff-stuff.json) |
 | Tuffy the Corgi and the Tower of Bones | 61402 | [61402-tuffy-the-corgi-and-the-tower-of-bones.json](./61402-tuffy-the-corgi-and-the-tower-of-bones.json) |
+| Tuftwood: Rug Tufting Simulation | 436059 | [436059-tuftwood-rug-tufting-simulation.json](./436059-tuftwood-rug-tufting-simulation.json) |
 | Tug Boat | 40495 | [40495-tug-boat.json](./40495-tug-boat.json) |
 | Tug of War A | 354371 | [354371-tug-of-war-a.json](./354371-tug-of-war-a.json) |
 | Tug of War B | 354375 | [354375-tug-of-war-b.json](./354375-tug-of-war-b.json) |
