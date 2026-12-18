@@ -1078,6 +1078,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Badaboo | 77071 | [77071-badaboo.json](./77071-badaboo.json) |
 | Badaboom | 233203 | [233203-badaboom.json](./233203-badaboom.json) |
 | Badaboom: Deluxe Edition | 281948 | [281948-badaboom-deluxe-edition.json](./281948-badaboom-deluxe-edition.json) |
+| Badajoz: El Juego | 436206 | [436206-badajoz-el-juego.json](./436206-badajoz-el-juego.json) |
 | Badanamu First Step | 201094 | [201094-badanamu-first-step.json](./201094-badanamu-first-step.json) |
 | Badass Banger | 77533 | [77533-badass-banger.json](./77533-badass-banger.json) |
 | Badass Brigade | 376209 | [376209-badass-brigade.json](./376209-badass-brigade.json) |
@@ -6987,6 +6988,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Below Nowhere | 343824 | [343824-below-nowhere.json](./343824-below-nowhere.json) |
 | Below Surface | 298110 | [298110-below-surface.json](./298110-below-surface.json) |
 | Below the Crown | 363946 | [363946-below-the-crown.json](./363946-below-the-crown.json) |
+| Below the Ether | 436230 | [436230-below-the-ether.json](./436230-below-the-ether.json) |
 | Below the Oak | 323584 | [323584-below-the-oak.json](./323584-below-the-oak.json) |
 | Below the Ocean | 173312 | [173312-below-the-ocean.json](./173312-below-the-ocean.json) |
 | Below the Root | 13813 | [13813-below-the-root.json](./13813-below-the-root.json) |
@@ -13345,6 +13347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bob Ross: The Joy of Painting | 205647 | [205647-bob-ross-the-joy-of-painting.json](./205647-bob-ross-the-joy-of-painting.json) |
 | Bob Saget Killer 2000 | 76459 | [76459-bob-saget-killer-2000.json](./76459-bob-saget-killer-2000.json) |
 | Bob Saves the Princess | 373726 | [373726-bob-saves-the-princess.json](./373726-bob-saves-the-princess.json) |
+| Bob Sees | 436235 | [436235-bob-sees.json](./436235-bob-sees.json) |
 | Bob Shop | 246549 | [246549-bob-shop.json](./246549-bob-shop.json) |
 | Bob Smith and the Unsolved Case of Mystery | 318475 | [318475-bob-smith-and-the-unsolved-case-of-mystery.json](./318475-bob-smith-and-the-unsolved-case-of-mystery.json) |
 | Bob The Astronaut | 289404 | [289404-bob-the-astronaut.json](./289404-bob-the-astronaut.json) |
@@ -15149,6 +15152,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Botanik | 129569 | [129569-botanik.json](./129569-botanik.json) |
 | Botaniki | 229673 | [229673-botaniki.json](./229673-botaniki.json) |
 | Botany? | 185183 | [185183-botany.json](./185183-botany.json) |
+| Botapult | 436272 | [436272-botapult.json](./436272-botapult.json) |
 | Botborgs | 191323 | [191323-botborgs.json](./191323-botborgs.json) |
 | Boter, kaas en eieren | 100034 | [100034-boter-kaas-en-eieren.json](./100034-boter-kaas-en-eieren.json) |
 | Botfestation | 291305 | [291305-botfestation.json](./291305-botfestation.json) |
@@ -15934,6 +15938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boxing Pro Simulator | 407647 | [407647-boxing-pro-simulator.json](./407647-boxing-pro-simulator.json) |
 | Boxing Pun | 183843 | [183843-boxing-pun.json](./183843-boxing-pun.json) |
 | Boxing Revolution: Boxing Games - Knock Out | 104434 | [104434-boxing-revolution-boxing-games-knock-out.json](./104434-boxing-revolution-boxing-games-knock-out.json) |
+| Boxing Rogue | 436212 | [436212-boxing-rogue.json](./436212-boxing-rogue.json) |
 | Boxing Room | 318911 | [318911-boxing-room.json](./318911-boxing-room.json) |
 | Boxing School | 110119 | [110119-boxing-school.json](./110119-boxing-school.json) |
 | Boxing School II | 342182 | [342182-boxing-school-ii.json](./342182-boxing-school-ii.json) |
@@ -17192,6 +17197,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick Blaster | 281968 | [281968-brick-blaster.json](./281968-brick-blaster.json) |
 | Brick Blaster | 287292 | [287292-brick-blaster.json](./287292-brick-blaster.json) |
 | Brick Blaster | 47087 | [47087-brick-blaster.json](./47087-brick-blaster.json) |
+| Brick Blitz | 436273 | [436273-brick-blitz.json](./436273-brick-blitz.json) |
 | Brick Block | 304041 | [304041-brick-block.json](./304041-brick-block.json) |
 | Brick Break Blitz | 61966 | [61966-brick-break-blitz.json](./61966-brick-break-blitz.json) |
 | Brick Breaker | 188217 | [188217-brick-breaker.json](./188217-brick-breaker.json) |
@@ -18729,6 +18735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buddy, No! | 234191 | [234191-buddy-no.json](./234191-buddy-no.json) |
 | Buddy's Creative Quest! | 157983 | [157983-buddys-creative-quest.json](./157983-buddys-creative-quest.json) |
 | Buddyman Run | 266129 | [266129-buddyman-run.json](./266129-buddyman-run.json) |
+| BuddySkill | 436265 | [436265-buddyskill.json](./436265-buddyskill.json) |
 | Buddytale | 246305 | [246305-buddytale.json](./246305-buddytale.json) |
 | Budget | 131116 | [131116-budget.json](./131116-budget.json) |
 | Budget Backrooms | 266290 | [266290-budget-backrooms.json](./266290-budget-backrooms.json) |
