@@ -228,7 +228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quacktangled | 185525 | [185525-quacktangled.json](./185525-quacktangled.json) |
 | Quacktown Smackdown | 239062 | [239062-quacktown-smackdown.json](./239062-quacktown-smackdown.json) |
 | Quacky Oliver | 216945 | [216945-quacky-oliver.json](./216945-quacky-oliver.json) |
-| Quackyard | 414759 | [414759-quackyard.json](./414759-quackyard.json) |
 | Quacolé Tennis | 352305 | [352305-quacole-tennis.json](./352305-quacole-tennis.json) |
 | Quad | 241762 | [241762-quad.json](./241762-quad.json) |
 | Quad | 390985 | [390985-quad.json](./390985-quad.json) |
@@ -516,7 +515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Gate | 73723 | [73723-quantum-gate.json](./73723-quantum-gate.json) |
 | Quantum Gravity | 214213 | [214213-quantum-gravity.json](./214213-quantum-gravity.json) |
 | Quantum Gravity: Campaign | 235631 | [235631-quantum-gravity-campaign.json](./235631-quantum-gravity-campaign.json) |
-| Quantum Hell | 413862 | [413862-quantum-hell.json](./413862-quantum-hell.json) |
 | Quantum Joe | 326098 | [326098-quantum-joe.json](./326098-quantum-joe.json) |
 | Quantum Knights | 258570 | [258570-quantum-knights.json](./258570-quantum-knights.json) |
 | Quantum Lake | 26604 | [26604-quantum-lake.json](./26604-quantum-lake.json) |
@@ -941,7 +939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest of D | 65686 | [65686-quest-of-d.json](./65686-quest-of-d.json) |
 | Quest of Dungeloria | 293057 | [293057-quest-of-dungeloria.json](./293057-quest-of-dungeloria.json) |
 | Quest of Dungeons | 16932 | [16932-quest-of-dungeons.json](./16932-quest-of-dungeons.json) |
-| Quest of Dungeons | 414880 | [414880-quest-of-dungeons.json](./414880-quest-of-dungeons.json) |
 | Quest of Goddess | 277945 | [277945-quest-of-goddess.json](./277945-quest-of-goddess.json) |
 | Quest of Graal | 182930 | [182930-quest-of-graal.json](./182930-quest-of-graal.json) |
 | Quest of Graal DX | 192320 | [192320-quest-of-graal-dx.json](./192320-quest-of-graal-dx.json) |
@@ -1016,7 +1013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Questprobe featuring The Hulk | 12934 | [12934-questprobe-featuring-the-hulk.json](./12934-questprobe-featuring-the-hulk.json) |
 | Questr | 55458 | [55458-questr.json](./55458-questr.json) |
 | Questria: Rise of the Robot Skullfaces | 35147 | [35147-questria-rise-of-the-robot-skullfaces.json](./35147-questria-rise-of-the-robot-skullfaces.json) |
-| Questris | 413871 | [413871-questris.json](./413871-questris.json) |
 | Questron | 24650 | [24650-questron.json](./24650-questron.json) |
 | Questron II | 55324 | [55324-questron-ii.json](./55324-questron-ii.json) |
 | QuestRun | 17160 | [17160-questrun.json](./17160-questrun.json) |
@@ -1248,7 +1244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Brain Workout | 358626 | [358626-quiz-brain-workout.json](./358626-quiz-brain-workout.json) |
 | Quiz Caravan Cult Q | 97683 | [97683-quiz-caravan-cult-q.json](./97683-quiz-caravan-cult-q.json) |
 | Quiz Carnival 2 -Meguriai Version- | 106284 | [106284-quiz-carnival-2-meguriai-version.json](./106284-quiz-carnival-2-meguriai-version.json) |
-| Quiz Challenge Multiplayer | 413939 | [413939-quiz-challenge-multiplayer.json](./413939-quiz-challenge-multiplayer.json) |
 | Quiz Charaokedon! Toei Tokusatsu Hero Part 1 | 387675 | [387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json](./387675-quiz-charaokedon-toei-tokusatsu-hero-part-1.json) |
 | Quiz Charaokedon! Toei Tokusatsu Hero Part 2 | 387676 | [387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json](./387676-quiz-charaokedon-toei-tokusatsu-hero-part-2.json) |
 | Quiz Climber | 94122 | [94122-quiz-climber.json](./94122-quiz-climber.json) |
@@ -1369,7 +1364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuizKnock Stadium | 153511 | [153511-quizknock-stadium.json](./153511-quizknock-stadium.json) |
 | Quizl | 225272 | [225272-quizl.json](./225272-quizl.json) |
 | QuizMania | 320156 | [320156-quizmania.json](./320156-quizmania.json) |
-| Quizmaster | 413988 | [413988-quizmaster.json](./413988-quizmaster.json) |
 | QuizMasters | 408423 | [408423-quizmasters.json](./408423-quizmasters.json) |
 | QuizMi | 318989 | [318989-quizmi.json](./318989-quizmi.json) |
 | QuizPig | 232262 | [232262-quizpig.json](./232262-quizpig.json) |
