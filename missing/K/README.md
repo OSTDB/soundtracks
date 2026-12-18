@@ -253,6 +253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaidan of Rules: Shengya Community | 321897 | [321897-kaidan-of-rules-shengya-community.json](./321897-kaidan-of-rules-shengya-community.json) |
 | Kaidan Restaurant: Ura Menu 100-Sen | 112525 | [112525-kaidan-restaurant-ura-menu-100-sen.json](./112525-kaidan-restaurant-ura-menu-100-sen.json) |
 | Kaidan Restaurant: Zoku! Shin Menu 100-Sen | 112526 | [112526-kaidan-restaurant-zoku-shin-menu-100-sen.json](./112526-kaidan-restaurant-zoku-shin-menu-100-sen.json) |
+| Kaidandera | 436151 | [436151-kaidandera.json](./436151-kaidandera.json) |
 | Kaidann | 290470 | [290470-kaidann.json](./290470-kaidann.json) |
 | Kaidi Armed With a Cat | 113501 | [113501-kaidi-armed-with-a-cat.json](./113501-kaidi-armed-with-a-cat.json) |
 | Kaido Battle 2: Chain Reaction | 36744 | [36744-kaido-battle-2-chain-reaction.json](./36744-kaido-battle-2-chain-reaction.json) |
@@ -884,6 +885,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kanojo no Imouto no Azato Yuuwaku: Junai Nante Gomi desu yo Senpai | 414276 | [414276-kanojo-no-imouto-no-azato-yuuwaku-junai-nante-gomi-desu-yo-senpai.json](./414276-kanojo-no-imouto-no-azato-yuuwaku-junai-nante-gomi-desu-yo-senpai.json) |
 | Kanojo no Negau Koto. Boku no Omou Koto | 112528 | [112528-kanojo-no-negau-koto-boku-no-omou-koto.json](./112528-kanojo-no-negau-koto-boku-no-omou-koto.json) |
 | Kanojo no Seiiki | 59879 | [59879-kanojo-no-seiiki.json](./59879-kanojo-no-seiiki.json) |
+| Kanojo no Shinyuu ni Karada de Yuuwaku Sareru Himitsu no Kankei | 436075 | [436075-kanojo-no-shinyuu-ni-karada-de-yuuwaku-sareru-himitsu-no-kankei.json](./436075-kanojo-no-shinyuu-ni-karada-de-yuuwaku-sareru-himitsu-no-kankei.json) |
 | Kanojo to Ore no Koisome Dousei | 402722 | [402722-kanojo-to-ore-no-koisome-dousei.json](./402722-kanojo-to-ore-no-koisome-dousei.json) |
 | Kanojo to Ore to Koibito to. | 194609 | [194609-kanojo-to-ore-to-koibito-to.json](./194609-kanojo-to-ore-to-koibito-to.json) |
 | Kanojo wa Dare to demo Sex suru. | 82984 | [82984-kanojo-wa-dare-to-demo-sex-suru.json](./82984-kanojo-wa-dare-to-demo-sex-suru.json) |
@@ -2478,6 +2480,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kickflip Kobie | 414712 | [414712-kickflip-kobie.json](./414712-kickflip-kobie.json) |
 | Kickflip Quake | 196518 | [196518-kickflip-quake.json](./196518-kickflip-quake.json) |
 | Kickflip the Horse | 180693 | [180693-kickflip-the-horse.json](./180693-kickflip-the-horse.json) |
+| Kickfloor | 436076 | [436076-kickfloor.json](./436076-kickfloor.json) |
 | KickHim | 31369 | [31369-kickhim.json](./31369-kickhim.json) |
 | Kickin Kong | 261532 | [261532-kickin-kong.json](./261532-kickin-kong.json) |
 | Kickin Momma | 92489 | [92489-kickin-momma.json](./92489-kickin-momma.json) |
