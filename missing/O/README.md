@@ -1914,6 +1914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omen of Rain | 180377 | [180377-omen-of-rain.json](./180377-omen-of-rain.json) |
 | Omen: Flesh Metal & Magic | 36934 | [36934-omen-flesh-metal-and-magic.json](./36934-omen-flesh-metal-and-magic.json) |
 | Omensight: Definitive Edition | 112879 | [112879-omensight-definitive-edition.json](./112879-omensight-definitive-edition.json) |
+| Omenwake | 436216 | [436216-omenwake.json](./436216-omenwake.json) |
 | Omerta | 411191 | [411191-omerta.json](./411191-omerta.json) |
 | Omerta | 413190 | [413190-omerta.json](./413190-omerta.json) |
 | Omerta - Damsel in Distress | 53428 | [53428-omerta-damsel-in-distress.json](./53428-omerta-damsel-in-distress.json) |
@@ -2604,6 +2605,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Bounce | 260107 | [260107-one-more-bounce.json](./260107-one-more-bounce.json) |
 | One More Brick | 87170 | [87170-one-more-brick.json](./87170-one-more-brick.json) |
 | One More Button | 106299 | [106299-one-more-button.json](./106299-one-more-button.json) |
+| One More Chest! | 436219 | [436219-one-more-chest.json](./436219-one-more-chest.json) |
 | One More Core | 399868 | [399868-one-more-core.json](./399868-one-more-core.json) |
 | One More Dash | 260105 | [260105-one-more-dash.json](./260105-one-more-dash.json) |
 | One More Day | 291885 | [291885-one-more-day.json](./291885-one-more-day.json) |
@@ -4200,6 +4202,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbita | 404659 | [404659-orbita.json](./404659-orbita.json) |
 | Orbital | 208895 | [208895-orbital.json](./208895-orbital.json) |
 | Orbital | 378679 | [378679-orbital.json](./378679-orbital.json) |
+| Orbital | 436240 | [436240-orbital.json](./436240-orbital.json) |
 | Orbital | 71675 | [71675-orbital.json](./71675-orbital.json) |
 | Orbital | 80363 | [80363-orbital.json](./80363-orbital.json) |
 | Orbital 1 | 96089 | [96089-orbital-1.json](./96089-orbital-1.json) |
