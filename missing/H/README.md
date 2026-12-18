@@ -1445,6 +1445,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hand Maid Mahjong 2 | 97823 | [97823-hand-maid-mahjong-2.json](./97823-hand-maid-mahjong-2.json) |
 | Hand Me A Lighter | 273816 | [273816-hand-me-a-lighter.json](./273816-hand-me-a-lighter.json) |
 | Hand Meat Walker | 372683 | [372683-hand-meat-walker.json](./372683-hand-meat-walker.json) |
+| Hand of Ages | 435607 | [435607-hand-of-ages.json](./435607-hand-of-ages.json) |
 | Hand of Anima | 294364 | [294364-hand-of-anima.json](./294364-hand-of-anima.json) |
 | Hand of Daggers | 398393 | [398393-hand-of-daggers.json](./398393-hand-of-daggers.json) |
 | Hand of Doom | 201681 | [201681-hand-of-doom.json](./201681-hand-of-doom.json) |
@@ -2601,6 +2602,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haruoto Alice Gram: Snow Drop | 113585 | [113585-haruoto-alice-gram-snow-drop.json](./113585-haruoto-alice-gram-snow-drop.json) |
 | Harusame Youbi | 71191 | [71191-harusame-youbi.json](./71191-harusame-youbi.json) |
 | Harve | 275851 | [275851-harve.json](./275851-harve.json) |
+| Harvenia Online | 435695 | [435695-harvenia-online.json](./435695-harvenia-online.json) |
 | Harventure | 349279 | [349279-harventure.json](./349279-harventure.json) |
 | Harvest | 229365 | [229365-harvest.json](./229365-harvest.json) |
 | Harvest | 349009 | [349009-harvest.json](./349009-harvest.json) |
@@ -3832,6 +3834,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HeartFinder | 322099 | [322099-heartfinder.json](./322099-heartfinder.json) |
 | Heartfire | 332388 | [332388-heartfire.json](./332388-heartfire.json) |
 | HeartFix Express | 391195 | [391195-heartfix-express.json](./391195-heartfix-express.json) |
+| Heartflame | 435603 | [435603-heartflame.json](./435603-heartflame.json) |
 | Heartful Memories: Little Witch Parfait 2 | 332419 | [332419-heartful-memories-little-witch-parfait-2.json](./332419-heartful-memories-little-witch-parfait-2.json) |
 | Heartful Simulator Pachi-Slot: ToHeart2 | 62344 | [62344-heartful-simulator-pachi-slot-toheart2.json](./62344-heartful-simulator-pachi-slot-toheart2.json) |
 | Hearth | 109116 | [109116-hearth.json](./109116-hearth.json) |
@@ -12938,6 +12941,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hua-Z | 397788 | [397788-hua-z.json](./397788-hua-z.json) |
 | HuaBing | 236583 | [236583-huabing.json](./236583-huabing.json) |
 | Huáijiù Bǎn Sānguózhì Idle RPG | 369188 | [369188-huaijiu-ban-sanguozhi-idle-rpg.json](./369188-huaijiu-ban-sanguozhi-idle-rpg.json) |
+| Huāmǔ | 435613 | [435613-huamu.json](./435613-huamu.json) |
 | Huàn Shì Lù | 369350 | [369350-huan-shi-lu.json](./369350-huan-shi-lu.json) |
 | Huáng Dì: Zhuōlù zhī Zhàn | 319611 | [319611-huang-di-zhuolu-zhi-zhan.json](./319611-huang-di-zhuolu-zhi-zhan.json) |
 | Huang Quan Dream | 355194 | [355194-huang-quan-dream.json](./355194-huang-quan-dream.json) |
