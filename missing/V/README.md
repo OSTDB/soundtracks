@@ -1384,6 +1384,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veilfall: True Strength | 333066 | [333066-veilfall-true-strength.json](./333066-veilfall-true-strength.json) |
 | Veilia | 31616 | [31616-veilia.json](./31616-veilia.json) |
 | Veiling Mask | 226382 | [226382-veiling-mask.json](./226382-veiling-mask.json) |
+| Veilkeeper | 435511 | [435511-veilkeeper.json](./435511-veilkeeper.json) |
 | Veils of the Past | 394283 | [394283-veils-of-the-past.json](./394283-veils-of-the-past.json) |
 | Veilslash | 282266 | [282266-veilslash.json](./282266-veilslash.json) |
 | VeilStalker | 406850 | [406850-veilstalker.json](./406850-veilstalker.json) |
@@ -3517,6 +3518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vocaluxe | 50878 | [50878-vocaluxe.json](./50878-vocaluxe.json) |
 | Vocanova | 198307 | [198307-vocanova.json](./198307-vocanova.json) |
 | Você é um Defunto Mecânico | 185808 | [185808-voce-e-um-defunto-mecanico.json](./185808-voce-e-um-defunto-mecanico.json) |
+| Você Rouba um Banco | 435528 | [435528-voce-rouba-um-banco.json](./435528-voce-rouba-um-banco.json) |
 | Voce. | 183238 | [183238-voce.json](./183238-voce.json) |
 | Voden's Job | 350110 | [350110-vodens-job.json](./350110-vodens-job.json) |
 | Vodobanka | 207831 | [207831-vodobanka.json](./207831-vodobanka.json) |
