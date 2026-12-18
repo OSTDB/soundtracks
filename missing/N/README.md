@@ -8119,6 +8119,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nqc: Non Qualia Character | 258235 | [258235-nqc-non-qualia-character.json](./258235-nqc-non-qualia-character.json) |
 | NRA High Power Competition | 67835 | [67835-nra-high-power-competition.json](./67835-nra-high-power-competition.json) |
 | NRA Varmint Hunter | 67834 | [67834-nra-varmint-hunter.json](./67834-nra-varmint-hunter.json) |
+| NRC: Incremental Rails | 436435 | [436435-nrc-incremental-rails.json](./436435-nrc-incremental-rails.json) |
 | Nrem | 349755 | [349755-nrem.json](./349755-nrem.json) |
 | Nrg | 174348 | [174348-nrg.json](./174348-nrg.json) |
 | NRL Mascot Mania | 124026 | [124026-nrl-mascot-mania.json](./124026-nrl-mascot-mania.json) |
