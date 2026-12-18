@@ -2220,6 +2220,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warriors of Ras | 68871 | [68871-warriors-of-ras.json](./68871-warriors-of-ras.json) |
 | Warriors of Releyne | 12820 | [12820-warriors-of-releyne.json](./12820-warriors-of-releyne.json) |
 | Warriors of Thalyrion | 310749 | [310749-warriors-of-thalyrion.json](./310749-warriors-of-thalyrion.json) |
+| Warriors of the End | 435983 | [435983-warriors-of-the-end.json](./435983-warriors-of-the-end.json) |
 | Warriors of the Lost Empire | 42839 | [42839-warriors-of-the-lost-empire.json](./42839-warriors-of-the-lost-empire.json) |
 | Warriors of the Nile | 139079 | [139079-warriors-of-the-nile.json](./139079-warriors-of-the-nile.json) |
 | Warriors of the Nile 2 | 166945 | [166945-warriors-of-the-nile-2.json](./166945-warriors-of-the-nile-2.json) |
@@ -4589,6 +4590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whendle | 387313 | [387313-whendle.json](./387313-whendle.json) |
 | Whenever You Can Breathe | 203378 | [203378-whenever-you-can-breathe.json](./203378-whenever-you-can-breathe.json) |
 | WhenNightComes | 193102 | [193102-whennightcomes.json](./193102-whennightcomes.json) |
+| Whenster | 436096 | [436096-whenster.json](./436096-whenster.json) |
 | WhenTaken | 289005 | [289005-whentaken.json](./289005-whentaken.json) |
 | Where | 399359 | [399359-where.json](./399359-where.json) |
 | Where | 94855 | [94855-where.json](./94855-where.json) |
