@@ -102,7 +102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pac 'n Roll Remix | 203270 | [203270-pac-n-roll-remix.json](./203270-pac-n-roll-remix.json) |
 | Pac & Pal | 18381 | [18381-pac-and-pal.json](./18381-pac-and-pal.json) |
 | Pac 16 | 313499 | [313499-pac-16.json](./313499-pac-16.json) |
-| Pac Adventure: Dracula's Castle | 416880 | [416880-pac-adventure-draculas-castle.json](./416880-pac-adventure-draculas-castle.json) |
 | Pac Adventures 3D | 105307 | [105307-pac-adventures-3d.json](./105307-pac-adventures-3d.json) |
 | Pac Brothers | 47025 | [47025-pac-brothers.json](./47025-pac-brothers.json) |
 | Pac Cat | 313948 | [313948-pac-cat.json](./313948-pac-cat.json) |
@@ -647,7 +646,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pact of Steel | 235724 | [235724-pact-of-steel.json](./235724-pact-of-steel.json) |
 | Pact of the Ancients | 212142 | [212142-pact-of-the-ancients.json](./212142-pact-of-the-ancients.json) |
 | Pact of the Black Tide | 409077 | [409077-pact-of-the-black-tide.json](./409077-pact-of-the-black-tide.json) |
-| Pact or Peril: World Domination | 416246 | [416246-pact-or-peril-world-domination.json](./416246-pact-or-peril-world-domination.json) |
 | Pact Warden | 348676 | [348676-pact-warden.json](./348676-pact-warden.json) |
 | Pact With a Demon | 345105 | [345105-pact-with-a-demon.json](./345105-pact-with-a-demon.json) |
 | Pact with a Demon EP01 | 378993 | [378993-pact-with-a-demon-ep01.json](./378993-pact-with-a-demon-ep01.json) |
@@ -1094,7 +1092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pale Roots | 172888 | [172888-pale-roots.json](./172888-pale-roots.json) |
 | Pale Sand, Dark Skies | 179508 | [179508-pale-sand-dark-skies.json](./179508-pale-sand-dark-skies.json) |
 | Pale Tide | 403823 | [403823-pale-tide.json](./403823-pale-tide.json) |
-| Paleo Dive | 416816 | [416816-paleo-dive.json](./416816-paleo-dive.json) |
 | Paleo Pines | 133454 | [133454-paleo-pines.json](./133454-paleo-pines.json) |
 | Paleo Pines: Halloween Bundle | 317956 | [317956-paleo-pines-halloween-bundle.json](./317956-paleo-pines-halloween-bundle.json) |
 | Paleo Pines: Spooktacular DLC | 360598 | [360598-paleo-pines-spooktacular-dlc.json](./360598-paleo-pines-spooktacular-dlc.json) |
@@ -1139,7 +1136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pallet Panic | 273786 | [273786-pallet-panic.json](./273786-pallet-panic.json) |
 | Palliative: Reach for an Angel | 191194 | [191194-palliative-reach-for-an-angel.json](./191194-palliative-reach-for-an-angel.json) |
 | Pallurikio | 67222 | [67222-pallurikio.json](./67222-pallurikio.json) |
-| Palm City | 416303 | [416303-palm-city.json](./416303-palm-city.json) |
 | Palm Cracker | 333625 | [333625-palm-cracker.json](./333625-palm-cracker.json) |
 | Palm House Pursuit | 284706 | [284706-palm-house-pursuit.json](./284706-palm-house-pursuit.json) |
 | Palm Kingdoms 2 Deluxe | 54260 | [54260-palm-kingdoms-2-deluxe.json](./54260-palm-kingdoms-2-deluxe.json) |
@@ -1232,7 +1228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panchin is Frustrated | 258875 | [258875-panchin-is-frustrated.json](./258875-panchin-is-frustrated.json) |
 | PanChira Concentration | 186452 | [186452-panchira-concentration.json](./186452-panchira-concentration.json) |
 | Panchito Chepas | 325639 | [325639-panchito-chepas.json](./325639-panchito-chepas.json) |
-| Panchito Delivery: Project Elevator | 416084 | [416084-panchito-delivery-project-elevator.json](./416084-panchito-delivery-project-elevator.json) |
 | Pancho's Mission | 278140 | [278140-panchos-mission.json](./278140-panchos-mission.json) |
 | PancitoMerge | 347847 | [347847-pancitomerge.json](./347847-pancitomerge.json) |
 | Panco's Journey | 109680 | [109680-pancos-journey.json](./109680-pancos-journey.json) |
@@ -1406,7 +1401,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panfu | 89508 | [89508-panfu.json](./89508-panfu.json) |
 | Pang Adventures | 23372 | [23372-pang-adventures.json](./23372-pang-adventures.json) |
 | Pang Adventures: Buster Edition | 139846 | [139846-pang-adventures-buster-edition.json](./139846-pang-adventures-buster-edition.json) |
-| Pang in Time | 416313 | [416313-pang-in-time.json](./416313-pang-in-time.json) |
 | Pang Pang | 46827 | [46827-pang-pang.json](./46827-pang-pang.json) |
 | Pang Pang Terrible | 287571 | [287571-pang-pang-terrible.json](./287571-pang-pang-terrible.json) |
 | Pang Pom's | 40373 | [40373-pang-poms.json](./40373-pang-poms.json) |
@@ -1507,7 +1501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pánico en el IPA | 325792 | [325792-panico-en-el-ipa.json](./325792-panico-en-el-ipa.json) |
 | Panicore | 277278 | [277278-panicore.json](./277278-panicore.json) |
 | Panik | 289300 | [289300-panik.json](./289300-panik.json) |
-| Panik in Chocoland | 416885 | [416885-panik-in-chocoland.json](./416885-panik-in-chocoland.json) |
 | Panilla Saga | 159068 | [159068-panilla-saga.json](./159068-panilla-saga.json) |
 | Panin | 358331 | [358331-panin.json](./358331-panin.json) |
 | Panini Adventure | 208104 | [208104-panini-adventure.json](./208104-panini-adventure.json) |
@@ -2193,7 +2186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paradise Beach Girls | 202208 | [202208-paradise-beach-girls.json](./202208-paradise-beach-girls.json) |
 | Paradise Beyond the Nightmare | 368932 | [368932-paradise-beyond-the-nightmare.json](./368932-paradise-beyond-the-nightmare.json) |
 | Paradise Café | 256504 | [256504-paradise-cafe.json](./256504-paradise-cafe.json) |
-| Paradise Chateau | 416373 | [416373-paradise-chateau.json](./416373-paradise-chateau.json) |
 | Paradise checkers | 112946 | [112946-paradise-checkers.json](./112946-paradise-checkers.json) |
 | Paradise Checkers VR | 105098 | [105098-paradise-checkers-vr.json](./105098-paradise-checkers-vr.json) |
 | Paradise City VR | 113060 | [113060-paradise-city-vr.json](./113060-paradise-city-vr.json) |
@@ -2441,7 +2433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paranormal Entities | 177402 | [177402-paranormal-entities.json](./177402-paranormal-entities.json) |
 | Paranormal Escape | 69380 | [69380-paranormal-escape.json](./69380-paranormal-escape.json) |
 | Paranormal Fear | 237227 | [237227-paranormal-fear.json](./237227-paranormal-fear.json) |
-| Paranormal Files: Chaos Weekend | 416704 | [416704-paranormal-files-chaos-weekend.json](./416704-paranormal-files-chaos-weekend.json) |
 | Paranormal Files: Chaos Weekend - Collector's Edition | 358094 | [358094-paranormal-files-chaos-weekend-collectors-edition.json](./358094-paranormal-files-chaos-weekend-collectors-edition.json) |
 | Paranormal Files: Counterpart - Collector's Edition | 337238 | [337238-paranormal-files-counterpart-collectors-edition.json](./337238-paranormal-files-counterpart-collectors-edition.json) |
 | Paranormal Files: Enjoy the Shopping | 142012 | [142012-paranormal-files-enjoy-the-shopping.json](./142012-paranormal-files-enjoy-the-shopping.json) |
@@ -3107,7 +3098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Passage IV: Race to the Grave | 342183 | [342183-passage-iv-race-to-the-grave.json](./342183-passage-iv-race-to-the-grave.json) |
 | Passage to Demarr | 395980 | [395980-passage-to-demarr.json](./395980-passage-to-demarr.json) |
 | Passage to Malkuth | 132744 | [132744-passage-to-malkuth.json](./132744-passage-to-malkuth.json) |
-| Passage Zero | 416540 | [416540-passage-zero.json](./416540-passage-zero.json) |
 | Passage: A Job Interview Simulator! | 237360 | [237360-passage-a-job-interview-simulator.json](./237360-passage-a-job-interview-simulator.json) |
 | Passage: Path of Betrayal | 70958 | [70958-passage-path-of-betrayal.json](./70958-passage-path-of-betrayal.json) |
 | Passage!: Passage of Life | 415197 | [415197-passage-passage-of-life.json](./415197-passage-passage-of-life.json) |
@@ -3735,7 +3725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawn or Die | 436009 | [436009-pawn-or-die.json](./436009-pawn-or-die.json) |
 | Pawn Planet | 258783 | [258783-pawn-planet.json](./258783-pawn-planet.json) |
 | Pawn Planet: First Sales | 306351 | [306351-pawn-planet-first-sales.json](./306351-pawn-planet-first-sales.json) |
-| Pawn Shop | 416428 | [416428-pawn-shop.json](./416428-pawn-shop.json) |
 | Pawn Shop Simulator | 208605 | [208605-pawn-shop-simulator.json](./208605-pawn-shop-simulator.json) |
 | Pawn Shop Simulator | 297178 | [297178-pawn-shop-simulator.json](./297178-pawn-shop-simulator.json) |
 | Pawn Shop: Simulator | 347209 | [347209-pawn-shop-simulator.json](./347209-pawn-shop-simulator.json) |
@@ -3988,7 +3977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PBA Pro Bowling 2021 | 142172 | [142172-pba-pro-bowling-2021.json](./142172-pba-pro-bowling-2021.json) |
 | PBA Pro Bowling 2023 | 214247 | [214247-pba-pro-bowling-2023.json](./214247-pba-pro-bowling-2023.json) |
 | PBA Pro Bowling 2026 | 369592 | [369592-pba-pro-bowling-2026.json](./369592-pba-pro-bowling-2026.json) |
-| PBA Pro Bowling 2027 | 416842 | [416842-pba-pro-bowling-2027.json](./416842-pba-pro-bowling-2027.json) |
 | PBA Tour Bowling 2001 | 92946 | [92946-pba-tour-bowling-2001.json](./92946-pba-tour-bowling-2001.json) |
 | PBA Tour Bowling II | 210011 | [210011-pba-tour-bowling-ii.json](./210011-pba-tour-bowling-ii.json) |
 | PBA: Basketball Slam - Arcade Edition | 171353 | [171353-pba-basketball-slam-arcade-edition.json](./171353-pba-basketball-slam-arcade-edition.json) |
@@ -4336,7 +4324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peestal 6: With Cheese | 366704 | [366704-peestal-6-with-cheese.json](./366704-peestal-6-with-cheese.json) |
 | Peetan | 41786 | [41786-peetan.json](./41786-peetan.json) |
 | PeeTee Babybuu | 103197 | [103197-peetee-babybuu.json](./103197-peetee-babybuu.json) |
-| PeeVPee | 416220 | [416220-peevpee.json](./416220-peevpee.json) |
 | PeeWee Purpdrank's Foenem Clicker | 403014 | [403014-peewee-purpdranks-foenem-clicker.json](./403014-peewee-purpdranks-foenem-clicker.json) |
 | Peg | 68823 | [68823-peg.json](./68823-peg.json) |
 | Peg Adventure - Solo Noble | 148841 | [148841-peg-adventure-solo-noble.json](./148841-peg-adventure-solo-noble.json) |
@@ -4388,7 +4375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peglotto! | 389839 | [389839-peglotto.json](./389839-peglotto.json) |
 | Pegote | 398714 | [398714-pegote.json](./398714-pegote.json) |
 | PegPigeon | 405549 | [405549-pegpigeon.json](./405549-pegpigeon.json) |
-| Pegs of Hell | 416008 | [416008-pegs-of-hell.json](./416008-pegs-of-hell.json) |
 | Pegs X Stickers | 399929 | [399929-pegs-x-stickers.json](./399929-pegs-x-stickers.json) |
 | Pegshot: Vendetta | 346743 | [346743-pegshot-vendetta.json](./346743-pegshot-vendetta.json) |
 | PegSoli+ | 211650 | [211650-pegsoli.json](./211650-pegsoli.json) |
@@ -5484,7 +5470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Store Panic | 32789 | [32789-pet-store-panic.json](./32789-pet-store-panic.json) |
 | Pet Street Story | 373691 | [373691-pet-street-story.json](./373691-pet-street-story.json) |
 | Pet That VTuber! | 403799 | [403799-pet-that-vtuber.json](./403799-pet-that-vtuber.json) |
-| Pet the Cat | 416978 | [416978-pet-the-cat.json](./416978-pet-the-cat.json) |
 | Pet the Dog? | 179587 | [179587-pet-the-dog.json](./179587-pet-the-dog.json) |
 | Pet the Duck! | 180633 | [180633-pet-the-duck.json](./180633-pet-the-duck.json) |
 | Pet the Pup at the Party | 70714 | [70714-pet-the-pup-at-the-party.json](./70714-pet-the-pup-at-the-party.json) |
@@ -5932,7 +5917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phantom | 47147 | [47147-phantom.json](./47147-phantom.json) |
 | Phantom 2040 | 19713 | [19713-phantom-2040.json](./19713-phantom-2040.json) |
 | Phantom 3D | 387492 | [387492-phantom-3d.json](./387492-phantom-3d.json) |
-| Phantom 9 | 416629 | [416629-phantom-9.json](./416629-phantom-9.json) |
 | Phantom Abyss | 147021 | [147021-phantom-abyss.json](./147021-phantom-abyss.json) |
 | Phantom Air Mission | 49041 | [49041-phantom-air-mission.json](./49041-phantom-air-mission.json) |
 | Phantom Alchemy: Silvia's Dynamic Urban Planning | 213515 | [213515-phantom-alchemy-silvias-dynamic-urban-planning.json](./213515-phantom-alchemy-silvias-dynamic-urban-planning.json) |
@@ -7176,7 +7160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piggy's Great Adventure | 292986 | [292986-piggys-great-adventure.json](./292986-piggys-great-adventure.json) |
 | Pight | 275839 | [275839-pight.json](./275839-pight.json) |
 | Pigillionaire | 327256 | [327256-pigillionaire.json](./327256-pigillionaire.json) |
-| Pigkour | 416682 | [416682-pigkour.json](./416682-pigkour.json) |
 | Piglet's Big Game | 248453 | [248453-piglets-big-game.json](./248453-piglets-big-game.json) |
 | Piglet's Big Game | 314629 | [314629-piglets-big-game.json](./314629-piglets-big-game.json) |
 | Piglet's Big Game | 4066 | [4066-piglets-big-game.json](./4066-piglets-big-game.json) |
@@ -7221,7 +7204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pikabuu: Stop! | 357230 | [357230-pikabuu-stop.json](./357230-pikabuu-stop.json) |
 | Pikachin-Kit: Game de Pirameki Daisakusen | 111828 | [111828-pikachin-kit-game-de-pirameki-daisakusen.json](./111828-pikachin-kit-game-de-pirameki-daisakusen.json) |
 | Pikachu | 247269 | [247269-pikachu.json](./247269-pikachu.json) |
-| Pikachu for the Rescue | 416887 | [416887-pikachu-for-the-rescue.json](./416887-pikachu-for-the-rescue.json) |
 | Pikachu Teeth Problem | 380551 | [380551-pikachu-teeth-problem.json](./380551-pikachu-teeth-problem.json) |
 | Pikachu Volleyball | 349641 | [349641-pikachu-volleyball.json](./349641-pikachu-volleyball.json) |
 | Pikari Walk | 230503 | [230503-pikari-walk.json](./230503-pikari-walk.json) |
@@ -8436,7 +8418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piradice | 176290 | [176290-piradice.json](./176290-piradice.json) |
 | Piraka Attack | 409761 | [409761-piraka-attack.json](./409761-piraka-attack.json) |
 | Piramide Inca | 246733 | [246733-piramide-inca.json](./246733-piramide-inca.json) |
-| Piranesian | 416034 | [416034-piranesian.json](./416034-piranesian.json) |
 | Piranha | 223280 | [223280-piranha.json](./223280-piranha.json) |
 | Piranha | 351661 | [351661-piranha.json](./351661-piranha.json) |
 | Piranha | 92881 | [92881-piranha.json](./92881-piranha.json) |
@@ -8556,7 +8537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirate Treasure | 201879 | [201879-pirate-treasure.json](./201879-pirate-treasure.json) |
 | Pirate Treasure: Island of Mazes | 187489 | [187489-pirate-treasure-island-of-mazes.json](./187489-pirate-treasure-island-of-mazes.json) |
 | Pirate Treasures: Jewel & Gems | 204874 | [204874-pirate-treasures-jewel-and-gems.json](./204874-pirate-treasures-jewel-and-gems.json) |
-| Pirate Twist | 415971 | [415971-pirate-twist.json](./415971-pirate-twist.json) |
 | Pirate Year Thousand: The Kraken Piece | 309031 | [309031-pirate-year-thousand-the-kraken-piece.json](./309031-pirate-year-thousand-the-kraken-piece.json) |
 | Pirate's Boom Boom | 264963 | [264963-pirates-boom-boom.json](./264963-pirates-boom-boom.json) |
 | Pirate's Chase | 66808 | [66808-pirates-chase.json](./66808-pirates-chase.json) |
@@ -8915,7 +8895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Caveman | 118435 | [118435-pixel-caveman.json](./118435-pixel-caveman.json) |
 | Pixel Champions | 59648 | [59648-pixel-champions.json](./59648-pixel-champions.json) |
 | Pixel Chan | 220466 | [220466-pixel-chan.json](./220466-pixel-chan.json) |
-| Pixel Chess | 416592 | [416592-pixel-chess.json](./416592-pixel-chess.json) |
 | Pixel Chess Idle RPG | 414174 | [414174-pixel-chess-idle-rpg.json](./414174-pixel-chess-idle-rpg.json) |
 | Pixel Chix | 296823 | [296823-pixel-chix.json](./296823-pixel-chix.json) |
 | Pixel Chix: Love 2 Shop Mall | 355978 | [355978-pixel-chix-love-2-shop-mall.json](./355978-pixel-chix-love-2-shop-mall.json) |
@@ -9843,7 +9822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixplode | 36494 | [36494-pixplode.json](./36494-pixplode.json) |
 | Pixplorer | 379950 | [379950-pixplorer.json](./379950-pixplorer.json) |
 | PixPuzzle | 241702 | [241702-pixpuzzle.json](./241702-pixpuzzle.json) |
-| PixReveal | 416604 | [416604-pixreveal.json](./416604-pixreveal.json) |
 | Pixross | 142195 | [142195-pixross.json](./142195-pixross.json) |
 | Pixsaw | 279112 | [279112-pixsaw.json](./279112-pixsaw.json) |
 | Pixsteps: Gamified Pedometer | 251338 | [251338-pixsteps-gamified-pedometer.json](./251338-pixsteps-gamified-pedometer.json) |
@@ -9863,7 +9841,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piyo Blocks 2 | 175413 | [175413-piyo-blocks-2.json](./175413-piyo-blocks-2.json) |
 | Piyo Blocks Chick Hunt | 409142 | [409142-piyo-blocks-chick-hunt.json](./409142-piyo-blocks-chick-hunt.json) |
 | Piyo Puzz: Piyokoro x Puzzle | 328493 | [328493-piyo-puzz-piyokoro-x-puzzle.json](./328493-piyo-puzz-piyokoro-x-puzzle.json) |
-| Piyo-piyo Fruits Daisakusen | 416888 | [416888-piyo-piyo-fruits-daisakusen.json](./416888-piyo-piyo-fruits-daisakusen.json) |
 | Piyokoro | 280072 | [280072-piyokoro.json](./280072-piyokoro.json) |
 | Piyomori DX | 248986 | [248986-piyomori-dx.json](./248986-piyomori-dx.json) |
 | Piyopoyon | 394481 | [394481-piyopoyon.json](./394481-piyopoyon.json) |
@@ -10071,7 +10048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plague Doctor and Panacea | 365211 | [365211-plague-doctor-and-panacea.json](./365211-plague-doctor-and-panacea.json) |
 | Plague Doctor: Contagion - 430 BCE-2020 AD | 174100 | [174100-plague-doctor-contagion-430-bce-2020-ad.json](./174100-plague-doctor-contagion-430-bce-2020-ad.json) |
 | Plague Doctor: Life in Pestilence | 380349 | [380349-plague-doctor-life-in-pestilence.json](./380349-plague-doctor-life-in-pestilence.json) |
-| Plague Doctor: Medieval Apothecary | 416824 | [416824-plague-doctor-medieval-apothecary.json](./416824-plague-doctor-medieval-apothecary.json) |
 | Plague Hunter | 106694 | [106694-plague-hunter.json](./106694-plague-hunter.json) |
 | Plague Hunters | 375743 | [375743-plague-hunters.json](./375743-plague-hunters.json) |
 | Plague Huntress | 28288 | [28288-plague-huntress.json](./28288-plague-huntress.json) |
@@ -10726,7 +10702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Platform Anomaly | 373068 | [373068-platform-anomaly.json](./373068-platform-anomaly.json) |
 | Platform Builder | 105571 | [105571-platform-builder.json](./105571-platform-builder.json) |
 | Platform Challenge | 95754 | [95754-platform-challenge.json](./95754-platform-challenge.json) |
-| Platform Chess | 416205 | [416205-platform-chess.json](./416205-platform-chess.json) |
 | Platform Control | 315346 | [315346-platform-control.json](./315346-platform-control.json) |
 | Platform Game Maker | 257534 | [257534-platform-game-maker.json](./257534-platform-game-maker.json) |
 | Platform Golf | 79997 | [79997-platform-golf.json](./79997-platform-golf.json) |
@@ -11468,7 +11443,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Academy 3 | 213787 | [213787-pocket-academy-3.json](./213787-pocket-academy-3.json) |
 | Pocket Academy Zero | 239258 | [239258-pocket-academy-zero.json](./239258-pocket-academy-zero.json) |
 | Pocket Action: Pro Football | 245423 | [245423-pocket-action-pro-football.json](./245423-pocket-action-pro-football.json) |
-| Pocket Adventurer | 416043 | [416043-pocket-adventurer.json](./416043-pocket-adventurer.json) |
 | Pocket Animal GO | 56793 | [56793-pocket-animal-go.json](./56793-pocket-animal-go.json) |
 | Pocket Ants | 193954 | [193954-pocket-ants.json](./193954-pocket-ants.json) |
 | Pocket Aquarium | 104712 | [104712-pocket-aquarium.json](./104712-pocket-aquarium.json) |
@@ -13495,7 +13469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pollito & Xiang Xiang: Adventure in the Forest | 172809 | [172809-pollito-and-xiang-xiang-adventure-in-the-forest.json](./172809-pollito-and-xiang-xiang-adventure-in-the-forest.json) |
 | Pollucean | 347792 | [347792-pollucean.json](./347792-pollucean.json) |
 | Pollute & Conquer | 161221 | [161221-pollute-and-conquer.json](./161221-pollute-and-conquer.json) |
-| Polluted Flesh | 416117 | [416117-polluted-flesh.json](./416117-polluted-flesh.json) |
 | Pollution | 316416 | [316416-pollution.json](./316416-pollution.json) |
 | Pollux | 40255 | [40255-pollux.json](./40255-pollux.json) |
 | Polly Pocket | 198868 | [198868-polly-pocket.json](./198868-polly-pocket.json) |
@@ -13868,7 +13841,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pongerground | 379132 | [379132-pongerground.json](./379132-pongerground.json) |
 | PongIdle | 184138 | [184138-pongidle.json](./184138-pongidle.json) |
 | Pongis | 98223 | [98223-pongis.json](./98223-pongis.json) |
-| Pongis 2 | 416654 | [416654-pongis-2.json](./416654-pongis-2.json) |
 | Pongis Golf | 143258 | [143258-pongis-golf.json](./143258-pongis-golf.json) |
 | Pongis Jump | 126000 | [126000-pongis-jump.json](./126000-pongis-jump.json) |
 | Pongis Run | 126084 | [126084-pongis-run.json](./126084-pongis-run.json) |
@@ -14331,7 +14303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Popgoes Arcade | 140319 | [140319-popgoes-arcade.json](./140319-popgoes-arcade.json) |
 | Popgoes Arcade 2 | 208516 | [208516-popgoes-arcade-2.json](./208516-popgoes-arcade-2.json) |
 | Popgoes Arcade: Fighting Chance | 306983 | [306983-popgoes-arcade-fighting-chance.json](./306983-popgoes-arcade-fighting-chance.json) |
-| Popgoes Arcade: VR | 417014 | [417014-popgoes-arcade-vr.json](./417014-popgoes-arcade-vr.json) |
 | Popgoes Encore! | 238959 | [238959-popgoes-encore.json](./238959-popgoes-encore.json) |
 | Popgoes Evergreen | 234342 | [234342-popgoes-evergreen.json](./234342-popgoes-evergreen.json) |
 | Popgoes Finale | 208573 | [208573-popgoes-finale.json](./208573-popgoes-finale.json) |
@@ -14446,7 +14417,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PopUp Blockers - Block Web Browser Simulator 2k16 | 100994 | [100994-popup-blockers-block-web-browser-simulator-2k16.json](./100994-popup-blockers-block-web-browser-simulator-2k16.json) |
 | Popup Dungeon | 82531 | [82531-popup-dungeon.json](./82531-popup-dungeon.json) |
 | Popup.exe | 398504 | [398504-popup-exe.json](./398504-popup-exe.json) |
-| PopyAlive | 416319 | [416319-popyalive.json](./416319-popyalive.json) |
 | Por um Punhado de Trólares | 298405 | [298405-por-um-punhado-de-trolares.json](./298405-por-um-punhado-de-trolares.json) |
 | Poradora vs. Monsters of the World | 324015 | [324015-poradora-vs-monsters-of-the-world.json](./324015-poradora-vs-monsters-of-the-world.json) |
 | Poramid | 185438 | [185438-poramid.json](./185438-poramid.json) |
@@ -15497,7 +15467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pratfall | 382522 | [382522-pratfall.json](./382522-pratfall.json) |
 | Pravda: Concept25 | 414827 | [414827-pravda-concept25.json](./414827-pravda-concept25.json) |
 | Prawngeon | 266234 | [266234-prawngeon.json](./266234-prawngeon.json) |
-| Praxion-7 | 416332 | [416332-praxion-7.json](./416332-praxion-7.json) |
 | Praxis Fighter X | 286379 | [286379-praxis-fighter-x.json](./286379-praxis-fighter-x.json) |
 | Praxium | 385626 | [385626-praxium.json](./385626-praxium.json) |
 | Pray and Spray | 160120 | [160120-pray-and-spray.json](./160120-pray-and-spray.json) |
@@ -16156,7 +16125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prince of Darkness Jr. | 371973 | [371973-prince-of-darkness-jr.json](./371973-prince-of-darkness-jr.json) |
 | Prince of Destruction | 171528 | [171528-prince-of-destruction.json](./171528-prince-of-destruction.json) |
 | Prince of Egypt | 404332 | [404332-prince-of-egypt.json](./404332-prince-of-egypt.json) |
-| Prince of Egypt | 416710 | [416710-prince-of-egypt.json](./416710-prince-of-egypt.json) |
 | Prince of Evil | 78911 | [78911-prince-of-evil.json](./78911-prince-of-evil.json) |
 | Prince of Persia | 204643 | [204643-prince-of-persia.json](./204643-prince-of-persia.json) |
 | Prince of Persia | 248579 | [248579-prince-of-persia.json](./248579-prince-of-persia.json) |
@@ -16427,7 +16395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prinny: Can I Really Be the Hero? | 19101 | [19101-prinny-can-i-really-be-the-hero.json](./19101-prinny-can-i-really-be-the-hero.json) |
 | Prinsess of Da Hell | 122305 | [122305-prinsess-of-da-hell.json](./122305-prinsess-of-da-hell.json) |
 | Print Gallery of an Artist | 399606 | [399606-print-gallery-of-an-artist.json](./399606-print-gallery-of-an-artist.json) |
-| Print I Love U | 415837 | [415837-print-i-love-u.json](./415837-print-i-love-u.json) |
 | Printed Mars | 185044 | [185044-printed-mars.json](./185044-printed-mars.json) |
 | Printersim | 170652 | [170652-printersim.json](./170652-printersim.json) |
 | Printfarm Simulator | 371522 | [371522-printfarm-simulator.json](./371522-printfarm-simulator.json) |
@@ -16636,7 +16603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prisoner of War | 5990 | [5990-prisoner-of-war.json](./5990-prisoner-of-war.json) |
 | Prisoner: The Mystery Complex | 122243 | [122243-prisoner-the-mystery-complex.json](./122243-prisoner-the-mystery-complex.json) |
 | Prisoners | 285470 | [285470-prisoners.json](./285470-prisoners.json) |
-| Prisoners Chess | 416713 | [416713-prisoners-chess.json](./416713-prisoners-chess.json) |
 | Prisoners Hunt | 344584 | [344584-prisoners-hunt.json](./344584-prisoners-hunt.json) |
 | Prisoners of Ulag'Bol | 333358 | [333358-prisoners-of-ulagbol.json](./333358-prisoners-of-ulagbol.json) |
 | Prisonfall | 237203 | [237203-prisonfall.json](./237203-prisonfall.json) |
@@ -17401,7 +17367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Adaloria | 266436 | [266436-project-adaloria.json](./266436-project-adaloria.json) |
 | Project Adam: AI Attack | 268322 | [268322-project-adam-ai-attack.json](./268322-project-adam-ai-attack.json) |
 | Project Adder | 266433 | [266433-project-adder.json](./266433-project-adder.json) |
-| Project Adjusted | 416991 | [416991-project-adjusted.json](./416991-project-adjusted.json) |
 | Project Adrenaline | 310882 | [310882-project-adrenaline.json](./310882-project-adrenaline.json) |
 | Project Adventure Game: The Cycle of the Cave | 124578 | [124578-project-adventure-game-the-cycle-of-the-cave.json](./124578-project-adventure-game-the-cycle-of-the-cave.json) |
 | Project Adventurer | 137523 | [137523-project-adventurer.json](./137523-project-adventurer.json) |
@@ -17769,7 +17734,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project I.G.I.: I'm Going In | 3201 | [3201-project-i-g-i-im-going-in.json](./3201-project-i-g-i-im-going-in.json) |
 | Project Ichr | 174585 | [174585-project-ichr.json](./174585-project-ichr.json) |
 | Project Ictos | 286057 | [286057-project-ictos.json](./286057-project-ictos.json) |
-| Project Ignite | 416405 | [416405-project-ignite.json](./416405-project-ignite.json) |
 | Project II: Final Fantasy IV | 379344 | [379344-project-ii-final-fantasy-iv.json](./379344-project-ii-final-fantasy-iv.json) |
 | Project II: Silent Valley | 369605 | [369605-project-ii-silent-valley.json](./369605-project-ii-silent-valley.json) |
 | Project Immortal | 124518 | [124518-project-immortal.json](./124518-project-immortal.json) |
@@ -17970,10 +17934,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Rayssus | 151057 | [151057-project-rayssus.json](./151057-project-rayssus.json) |
 | Project Raze: Fall of Terra | 379859 | [379859-project-raze-fall-of-terra.json](./379859-project-raze-fall-of-terra.json) |
 | Project Re-Rainbow | 321785 | [321785-project-re-rainbow.json](./321785-project-re-rainbow.json) |
-| Project Readjusted | 416994 | [416994-project-readjusted.json](./416994-project-readjusted.json) |
-| Project Readjusted 2 | 416996 | [416996-project-readjusted-2.json](./416996-project-readjusted-2.json) |
-| Project Readjusted 4: Jet Black | 417008 | [417008-project-readjusted-4-jet-black.json](./417008-project-readjusted-4-jet-black.json) |
-| Project Readjusted III | 416997 | [416997-project-readjusted-iii.json](./416997-project-readjusted-iii.json) |
 | Project Reality | 294572 | [294572-project-reality.json](./294572-project-reality.json) |
 | Project Reality | 315026 | [315026-project-reality.json](./315026-project-reality.json) |
 | Project Reality | 331779 | [331779-project-reality.json](./331779-project-reality.json) |
@@ -18220,7 +18180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Zero Deaths | 119375 | [119375-project-zero-deaths.json](./119375-project-zero-deaths.json) |
 | Project Zeta | 333777 | [333777-project-zeta.json](./333777-project-zeta.json) |
 | Project ZipZap | 341443 | [341443-project-zipzap.json](./341443-project-zipzap.json) |
-| Project Zircon | 416136 | [416136-project-zircon.json](./416136-project-zircon.json) |
 | Project ZM | 153581 | [153581-project-zm.json](./153581-project-zm.json) |
 | Project Zombie | 345672 | [345672-project-zombie.json](./345672-project-zombie.json) |
 | Project Zomboid | 3189 | [3189-project-zomboid.json](./3189-project-zomboid.json) |
@@ -18453,7 +18412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prop Hunt Rumble | 326012 | [326012-prop-hunt-rumble.json](./326012-prop-hunt-rumble.json) |
 | Prop of the Class | 412940 | [412940-prop-of-the-class.json](./412940-prop-of-the-class.json) |
 | Prop Pack | 358096 | [358096-prop-pack.json](./358096-prop-pack.json) |
-| Prop Revolt | 416793 | [416793-prop-revolt.json](./416793-prop-revolt.json) |
 | Prop Sumo | 355620 | [355620-prop-sumo.json](./355620-prop-sumo.json) |
 | Propa. | 326255 | [326255-propa.json](./326255-propa.json) |
 | Propaganda Inc. | 237225 | [237225-propaganda-inc.json](./237225-propaganda-inc.json) |
@@ -19174,7 +19132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puckman | 47280 | [47280-puckman.json](./47280-puckman.json) |
 | Puckman Pockimon Genie 2000 | 382664 | [382664-puckman-pockimon-genie-2000.json](./382664-puckman-pockimon-genie-2000.json) |
 | Puckoff | 191060 | [191060-puckoff.json](./191060-puckoff.json) |
-| Puckoff: Reloaded | 416447 | [416447-puckoff-reloaded.json](./416447-puckoff-reloaded.json) |
 | Pud Pud in Weird World | 77461 | [77461-pud-pud-in-weird-world.json](./77461-pud-pud-in-weird-world.json) |
 | Puda + The Kid | 263198 | [263198-puda-the-kid.json](./263198-puda-the-kid.json) |
 | Puddies | 256601 | [256601-puddies.json](./256601-puddies.json) |
@@ -19281,7 +19238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pull Dots | 67622 | [67622-pull-dots.json](./67622-pull-dots.json) |
 | Pull Him Up: Pull the Pin Out | 227952 | [227952-pull-him-up-pull-the-pin-out.json](./227952-pull-him-up-pull-the-pin-out.json) |
 | Pull Me Out | 105618 | [105618-pull-me-out.json](./105618-pull-me-out.json) |
-| Pull My Finger | 416656 | [416656-pull-my-finger.json](./416656-pull-my-finger.json) |
 | Pull My Tongue | 100500 | [100500-pull-my-tongue.json](./100500-pull-my-tongue.json) |
 | Pull Pull Pullpy | 210780 | [210780-pull-pull-pullpy.json](./210780-pull-pull-pullpy.json) |
 | Pull Stay | 126994 | [126994-pull-stay.json](./126994-pull-stay.json) |
@@ -19692,7 +19648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puppy Moon | 251446 | [251446-puppy-moon.json](./251446-puppy-moon.json) |
 | Puppy Palace | 122204 | [122204-puppy-palace.json](./122204-puppy-palace.json) |
 | Puppy Park | 392208 | [392208-puppy-park.json](./392208-puppy-park.json) |
-| Puppy Paw Match | 416507 | [416507-puppy-paw-match.json](./416507-puppy-paw-match.json) |
 | Puppy Pipy | 151149 | [151149-puppy-pipy.json](./151149-puppy-pipy.json) |
 | Puppy Sanctuary | 61215 | [61215-puppy-sanctuary.json](./61215-puppy-sanctuary.json) |
 | Puppy Shelter | 207140 | [207140-puppy-shelter.json](./207140-puppy-shelter.json) |
@@ -20080,7 +20035,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Put Your Brain On | 199728 | [199728-put-your-brain-on.json](./199728-put-your-brain-on.json) |
 | Put Your Brain on 2 | 234150 | [234150-put-your-brain-on-2.json](./234150-put-your-brain-on-2.json) |
 | Put Your Stamp On | 226434 | [226434-put-your-stamp-on.json](./226434-put-your-stamp-on.json) |
-| Put Your Toys Away Together! | 416292 | [416292-put-your-toys-away-together.json](./416292-put-your-toys-away-together.json) |
 | Putahe ng Ina Mo | 153080 | [153080-putahe-ng-ina-mo.json](./153080-putahe-ng-ina-mo.json) |
 | Putin Destroys Alien | 230901 | [230901-putin-destroys-alien.json](./230901-putin-destroys-alien.json) |
 | Putin In Jail | 214427 | [214427-putin-in-jail.json](./214427-putin-in-jail.json) |
@@ -20207,7 +20161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puyo! Sokoban | 367944 | [367944-puyo-sokoban.json](./367944-puyo-sokoban.json) |
 | Puyolin | 198873 | [198873-puyolin.json](./198873-puyolin.json) |
 | Puyoman-Eating Carbuncle | 253720 | [253720-puyoman-eating-carbuncle.json](./253720-puyoman-eating-carbuncle.json) |
-| Puzigo | 416601 | [416601-puzigo.json](./416601-puzigo.json) |
 | Puzkend | 68930 | [68930-puzkend.json](./68930-puzkend.json) |
 | Puzkin: Magnetic Odyssey | 326506 | [326506-puzkin-magnetic-odyssey.json](./326506-puzkin-magnetic-odyssey.json) |
 | Puzletun: Curse of the unfortunate. | 368735 | [368735-puzletun-curse-of-the-unfortunate.json](./368735-puzletun-curse-of-the-unfortunate.json) |
@@ -20313,7 +20266,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Bobble 2X & Space Invaders | 79528 | [79528-puzzle-bobble-2x-and-space-invaders.json](./79528-puzzle-bobble-2x-and-space-invaders.json) |
 | Puzzle Bobble 2X/Bust-A-Move 2: Arcade Edition & Puzzle Bobble 3/Bust-A-Move 3: S-Tribute | 233580 | [233580-puzzle-bobble-2x-bust-a-move-2-arcade-edition-and-puzzle-bobble-3-bust-a-move-3-s-tribute.json](./233580-puzzle-bobble-2x-bust-a-move-2-arcade-edition-and-puzzle-bobble-3-bust-a-move-3-s-tribute.json) |
 | Puzzle Bobble 3D: Vacation Odyssey | 152214 | [152214-puzzle-bobble-3d-vacation-odyssey.json](./152214-puzzle-bobble-3d-vacation-odyssey.json) |
-| Puzzle Bobble DS | 416577 | [416577-puzzle-bobble-ds.json](./416577-puzzle-bobble-ds.json) |
 | Puzzle Bobble Everybubble! | 215033 | [215033-puzzle-bobble-everybubble.json](./215033-puzzle-bobble-everybubble.json) |
 | Puzzle Bobble Online | 64297 | [64297-puzzle-bobble-online.json](./64297-puzzle-bobble-online.json) |
 | Puzzle Bobble Pocket | 42774 | [42774-puzzle-bobble-pocket.json](./42774-puzzle-bobble-pocket.json) |
@@ -20698,7 +20650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle to Go Sightseeing | 84791 | [84791-puzzle-to-go-sightseeing.json](./84791-puzzle-to-go-sightseeing.json) |
 | Puzzle to Go Wildlife | 84790 | [84790-puzzle-to-go-wildlife.json](./84790-puzzle-to-go-wildlife.json) |
 | Puzzle to the Center of Earth | 344826 | [344826-puzzle-to-the-center-of-earth.json](./344826-puzzle-to-the-center-of-earth.json) |
-| Puzzle to the End | 415839 | [415839-puzzle-to-the-end.json](./415839-puzzle-to-the-end.json) |
 | Puzzle Together | 141838 | [141838-puzzle-together.json](./141838-puzzle-together.json) |
 | Puzzle Together: Animals Jigsaw Super Pack | 241311 | [241311-puzzle-together-animals-jigsaw-super-pack.json](./241311-puzzle-together-animals-jigsaw-super-pack.json) |
 | Puzzle Together: Architecture Jigsaw Super Pack | 241312 | [241312-puzzle-together-architecture-jigsaw-super-pack.json](./241312-puzzle-together-architecture-jigsaw-super-pack.json) |
@@ -20879,7 +20830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzleverse | 358453 | [358453-puzzleverse.json](./358453-puzzleverse.json) |
 | Puzzlewood Quests Premium | 194899 | [194899-puzzlewood-quests-premium.json](./194899-puzzlewood-quests-premium.json) |
 | PuzzleXor | 412258 | [412258-puzzlexor.json](./412258-puzzlexor.json) |
-| Puzzlez: A Shapez Game | 416764 | [416764-puzzlez-a-shapez-game.json](./416764-puzzlez-a-shapez-game.json) |
 | Puzzlezon | 181013 | [181013-puzzlezon.json](./181013-puzzlezon.json) |
 | Puzzli | 64814 | [64814-puzzli.json](./64814-puzzli.json) |
 | Puzzline | 224541 | [224541-puzzline.json](./224541-puzzline.json) |
@@ -20939,7 +20889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzling Places: Premium Puzzles Bundle | 353887 | [353887-puzzling-places-premium-puzzles-bundle.json](./353887-puzzling-places-premium-puzzles-bundle.json) |
 | Puzzling Places: Return to Greece | 363676 | [363676-puzzling-places-return-to-greece.json](./363676-puzzling-places-return-to-greece.json) |
 | Puzzling Places: Summer Dive | 353475 | [353475-puzzling-places-summer-dive.json](./353475-puzzling-places-summer-dive.json) |
-| Puzzling Places: The King's Port | 416344 | [416344-puzzling-places-the-kings-port.json](./416344-puzzling-places-the-kings-port.json) |
 | Puzzling Places: The Wave | 353466 | [353466-puzzling-places-the-wave.json](./353466-puzzling-places-the-wave.json) |
 | Puzzling Places: Undead Afterparty | 379660 | [379660-puzzling-places-undead-afterparty.json](./379660-puzzling-places-undead-afterparty.json) |
 | Puzzling Places: Variety Pack - Volume 2 | 353446 | [353446-puzzling-places-variety-pack-volume-2.json](./353446-puzzling-places-variety-pack-volume-2.json) |
