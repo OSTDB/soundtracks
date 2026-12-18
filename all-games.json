@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T12:05:56.444Z",
-  "total_soundtracks": 4173,
+  "generated_at": "2026-12-18T13:15:54.940Z",
+  "total_soundtracks": 4174,
   "games": [
     {
       "igdb_id": 292844,
@@ -5838,6 +5838,20 @@
           "album_name": "Blasphemous (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1oGyVpRrssPhtz23UDTYYS",
           "apple_music_url": "https://music.apple.com/us/album/blasphemous-original-game-soundtrack/1478671831",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 414844,
+      "game_name": "Blasterbug: Last Bug Standing",
+      "game_url": "https://ostdb.net/games/blasterbug-last-bug-standing",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27383072be071ef30d609337959",
+      "albums": [
+        {
+          "album_name": "Blasterbug: Last Bug Standing (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6lSlRywNF8mGkTK7210sqo",
+          "apple_music_url": "https://music.apple.com/us/album/blasterbug-last-bug-standing-original-game-soundtrack/6808227648",
           "album_link_url": ""
         }
       ]
