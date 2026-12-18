@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,163" src="https://img.shields.io/badge/soundtracks-4%2C163-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,680" src="https://img.shields.io/badge/games-3%2C680-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 358,450" src="https://img.shields.io/badge/missing-358%2C450-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 357,983" src="https://img.shields.io/badge/missing-357%2C983-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/popgoes-lost-love"><img src="https://i.scdn.co/image/ab67616d0000b273a50a81fc0a085f8432efd017" width="120" height="120" alt="" /></a><br /><sub><b>Popgoes: Lost Love</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warlord-awaji"><img src="https://i.scdn.co/image/ab67616d0000b2734c5622e364fb9fe979d93688" width="120" height="120" alt="" /></a><br /><sub><b>Warlord: Awaji</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/where-is-my-pet"><img src="https://i.scdn.co/image/ab67616d0000b273f5aa1dd4256d4ae7bae3e10a" width="120" height="120" alt="" /></a><br /><sub><b>Where Is My Pet?</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hellevator"><img src="https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6" width="120" height="120" alt="" /></a><br /><sub><b>Hellevator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hostage-heart"><img src="https://i.scdn.co/image/ab67616d0000b2733b00674c42bafae95925f9bb" width="120" height="120" alt="" /></a><br /><sub><b>Hostage Heart</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rv-there-yet-st-buttin-bay"><img src="https://i.scdn.co/image/ab67616d0000b2738b18d8663833d6086eea2664" width="120" height="120" alt="" /></a><br /><sub><b>RV There Yet? St. Búttin Bay</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starcraft"><img src="https://i.scdn.co/image/ab67616d0000b273ecfbe57592649dfad8c709b0" width="120" height="120" alt="" /></a><br /><sub><b>Starcraft</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/curse-at-twilight-thief-of-souls"><img src="https://i.scdn.co/image/ab67616d0000b273bac4074dd49460896b73f769" width="120" height="120" alt="" /></a><br /><sub><b>Curse at Twilight: Thief of Souls</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/artillery-miner"><img src="https://i.scdn.co/image/ab67616d0000b2730298fd42540a658c01267d51" width="120" height="120" alt="" /></a><br /><sub><b>Artillery Miner</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/class-of-the-titans"><img src="https://i.scdn.co/image/ab67616d0000b273e4125a4c30a16a45269e710d" width="120" height="120" alt="" /></a><br /><sub><b>Class of the Titans</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/catch-meow-if-you-can"><img src="https://i.scdn.co/image/ab67616d0000b273b41ece258669cc40210c98f5" width="120" height="120" alt="" /></a><br /><sub><b>Catch Meow if You Can</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/toro-2"><img src="https://i.scdn.co/image/ab67616d0000b27341c5e5f8089515745257c495" width="120" height="120" alt="" /></a><br /><sub><b>Toro 2</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/iterum"><img src="https://i.scdn.co/image/ab67616d0000b2738b3d881a4273b848c1dccbf8" width="120" height="120" alt="" /></a><br /><sub><b>Iterum</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tds-v0-1-3"><img src="https://i.scdn.co/image/ab67616d0000b2730061e99fe2dd70d14e09d068" width="120" height="120" alt="" /></a><br /><sub><b>TDS v0.1.3</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/perspective-remastered"><img src="https://i.scdn.co/image/ab67616d0000b2737d2185ea9a96b864ee659b27" width="120" height="120" alt="" /></a><br /><sub><b>Perspective Remastered</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pixel-pup"><img src="https://i.scdn.co/image/ab67616d0000b2734db5fe3726b0803986a7a372" width="120" height="120" alt="" /></a><br /><sub><b>Pixel Pup</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hex-pop"><img src="https://i.scdn.co/image/ab67616d0000b2732d340e4364ad069bba0d925b" width="120" height="120" alt="" /></a><br /><sub><b>Hex Pop</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-last-zeppelin"><img src="https://i.scdn.co/image/ab67616d0000b273e179dce1ece1284d7845a587" width="120" height="120" alt="" /></a><br /><sub><b>The Last Zeppelin</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/penis-bird"><img src="https://i.scdn.co/image/ab67616d0000b273280f669d8d8874acc16e7ffd" width="120" height="120" alt="" /></a><br /><sub><b>Penis Bird</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (358,450 games).
+More in **[missing/](missing/README.md)** (357,983 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,163 soundtracks &middot; last updated 2026-12-18T00:35:53.045Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,163 soundtracks &middot; last updated 2026-12-18T00:41:12.967Z</sub>
