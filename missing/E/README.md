@@ -2505,6 +2505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elefunk | 21808 | [21808-elefunk.json](./21808-elefunk.json) |
 | Elegant Engineering | 52964 | [52964-elegant-engineering.json](./52964-elegant-engineering.json) |
 | Elegant Sleuth: Mystic Family | 349311 | [349311-elegant-sleuth-mystic-family.json](./349311-elegant-sleuth-mystic-family.json) |
+| Elegiac | 435518 | [435518-elegiac.json](./435518-elegiac.json) |
 | Elegies: Aya | 202483 | [202483-elegies-aya.json](./202483-elegies-aya.json) |
 | Elegon | 384613 | [384613-elegon.json](./384613-elegon.json) |
 | Elegorithm | 415738 | [415738-elegorithm.json](./415738-elegorithm.json) |
@@ -4604,6 +4605,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enginefall | 283354 | [283354-enginefall.json](./283354-enginefall.json) |
 | Engines of Destruction | 211032 | [211032-engines-of-destruction.json](./211032-engines-of-destruction.json) |
 | Engines of Fury | 307259 | [307259-engines-of-fury.json](./307259-engines-of-fury.json) |
+| Engines of Hate | 435021 | [435021-engines-of-hate.json](./435021-engines-of-hate.json) |
 | Engines Override | 248855 | [248855-engines-override.json](./248855-engines-override.json) |
 | Enginillion | 435635 | [435635-enginillion.json](./435635-enginillion.json) |
 | England Championship Special | 71470 | [71470-england-championship-special.json](./71470-england-championship-special.json) |
@@ -8867,6 +8869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Expedia Cenote Experience | 109626 | [109626-expedia-cenote-experience.json](./109626-expedia-cenote-experience.json) |
 | Expedição Antártica | 395802 | [395802-expedicao-antartica.json](./395802-expedicao-antartica.json) |
 | Expediente Ñ | 322368 | [322368-expediente-n.json](./322368-expediente-n.json) |
+| Expediente VS | 434989 | [434989-expediente-vs.json](./434989-expediente-vs.json) |
 | Expedition | 110612 | [110612-expedition.json](./110612-expedition.json) |
 | Expedition | 141078 | [141078-expedition.json](./141078-expedition.json) |
 | Expedition | 146495 | [146495-expedition.json](./146495-expedition.json) |
