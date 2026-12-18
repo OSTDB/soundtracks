@@ -6732,6 +6732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Knight | 341169 | [341169-little-knight.json](./341169-little-knight.json) |
 | Little Knight | 341170 | [341170-little-knight.json](./341170-little-knight.json) |
 | Little Knight 2: Old Dreams | 341171 | [341171-little-knight-2-old-dreams.json](./341171-little-knight-2-old-dreams.json) |
+| Little Knight Cliche | 435078 | [435078-little-knight-cliche.json](./435078-little-knight-cliche.json) |
 | Little Knight Wars | 221575 | [221575-little-knight-wars.json](./221575-little-knight-wars.json) |
 | Little Kong: Jungle Fun | 219285 | [219285-little-kong-jungle-fun.json](./219285-little-kong-jungle-fun.json) |
 | Little Kong: Jungle Fun - Deluxe Edition | 227672 | [227672-little-kong-jungle-fun-deluxe-edition.json](./227672-little-kong-jungle-fun-deluxe-edition.json) |
@@ -7504,6 +7505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Local Zombies | 389712 | [389712-local-zombies.json](./389712-local-zombies.json) |
 | Localhost | 68110 | [68110-localhost.json](./68110-localhost.json) |
 | Locally Sourced Anthology I: A Space Atlas | 309188 | [309188-locally-sourced-anthology-i-a-space-atlas.json](./309188-locally-sourced-anthology-i-a-space-atlas.json) |
+| Locating Echo | 435053 | [435053-locating-echo.json](./435053-locating-echo.json) |
 | Location Withheld | 134812 | [134812-location-withheld.json](./134812-location-withheld.json) |
 | Location Withheld: Demake | 134876 | [134876-location-withheld-demake.json](./134876-location-withheld-demake.json) |
 | Locator: The Search for Abigail Lidari | 257990 | [257990-locator-the-search-for-abigail-lidari.json](./257990-locator-the-search-for-abigail-lidari.json) |
@@ -10892,6 +10894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumo Idle Park | 400291 | [400291-lumo-idle-park.json](./400291-lumo-idle-park.json) |
 | Lumo: Deluxe Edition | 51839 | [51839-lumo-deluxe-edition.json](./51839-lumo-deluxe-edition.json) |
 | Lumo's Cat | 14303 | [14303-lumos-cat.json](./14303-lumos-cat.json) |
+| Lumory: A Distant Summer | 435072 | [435072-lumory-a-distant-summer.json](./435072-lumory-a-distant-summer.json) |
 | Lumos | 295613 | [295613-lumos.json](./295613-lumos.json) |
 | Lumote: Digital Deluxe Edition | 199189 | [199189-lumote-digital-deluxe-edition.json](./199189-lumote-digital-deluxe-edition.json) |
 | Lumote: The Mastermote Chronicles - Digital Deluxe Edition | 199413 | [199413-lumote-the-mastermote-chronicles-digital-deluxe-edition.json](./199413-lumote-the-mastermote-chronicles-digital-deluxe-edition.json) |
