@@ -259,7 +259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamizome Liberator | 327834 | [327834-yamizome-liberator.json](./327834-yamizome-liberator.json) |
 | Yammix: Bubble Smash | 109988 | [109988-yammix-bubble-smash.json](./109988-yammix-bubble-smash.json) |
 | YamYam | 37760 | [37760-yamyam.json](./37760-yamyam.json) |
-| Yan Loong Legend: The Fighting Legend | 416941 | [416941-yan-loong-legend-the-fighting-legend.json](./416941-yan-loong-legend-the-fighting-legend.json) |
 | Yan Love Remake | 296727 | [296727-yan-love-remake.json](./296727-yan-love-remake.json) |
 | Yan's World | 322103 | [322103-yans-world.json](./322103-yans-world.json) |
 | Yanchat | 333080 | [333080-yanchat.json](./333080-yanchat.json) |
@@ -658,7 +657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YetiSports | 202185 | [202185-yetisports.json](./202185-yetisports.json) |
 | Yetisports Arctic Adventure | 43239 | [43239-yetisports-arctic-adventure.json](./43239-yetisports-arctic-adventure.json) |
 | Yetisports Deluxe | 44774 | [44774-yetisports-deluxe.json](./44774-yetisports-deluxe.json) |
-| Yetisports: Flamingo Drive | 416953 | [416953-yetisports-flamingo-drive.json](./416953-yetisports-flamingo-drive.json) |
 | Yetisports: Penguin Party Island | 50932 | [50932-yetisports-penguin-party-island.json](./50932-yetisports-penguin-party-island.json) |
 | Yetisports: World Tour | 279227 | [279227-yetisports-world-tour.json](./279227-yetisports-world-tour.json) |
 | Yewdow | 289586 | [289586-yewdow.json](./289586-yewdow.json) |
@@ -1434,7 +1432,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You're Not a Rogue | 141657 | [141657-youre-not-a-rogue.json](./141657-youre-not-a-rogue.json) |
 | You're Not Actually Supposed To Die (At The Tournament Of Death) | 259365 | [259365-youre-not-actually-supposed-to-die-at-the-tournament-of-death.json](./259365-youre-not-actually-supposed-to-die-at-the-tournament-of-death.json) |
 | You're Not Family | 264515 | [264515-youre-not-family.json](./264515-youre-not-family.json) |
-| You're the Boss | 415950 | [415950-youre-the-boss.json](./415950-youre-the-boss.json) |
 | You're the OS! | 261911 | [261911-youre-the-os.json](./261911-youre-the-os.json) |
 | You're Toast | 407781 | [407781-youre-toast.json](./407781-youre-toast.json) |
 | You're Toast 2 | 407782 | [407782-youre-toast-2.json](./407782-youre-toast-2.json) |
@@ -1484,7 +1481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youkai Kori Kassen | 291029 | [291029-youkai-kori-kassen.json](./291029-youkai-kori-kassen.json) |
 | Youkai Poetry | 118478 | [118478-youkai-poetry.json](./118478-youkai-poetry.json) |
 | YoukaiMaki | 235370 | [235370-youkaimaki.json](./235370-youkaimaki.json) |
-| Youkashi no Haitokuai: Junshin Tenshi ha Dakarete Iromeku | 416596 | [416596-youkashi-no-haitokuai-junshin-tenshi-ha-dakarete-iromeku.json](./416596-youkashi-no-haitokuai-junshin-tenshi-ha-dakarete-iromeku.json) |
 | Youko to Anata | 66056 | [66056-youko-to-anata.json](./66056-youko-to-anata.json) |
 | Youkoso Jitsuryoku Shijoushugi no Kyoushitu he: Merge Puzzle Tokubetsu Shiken | 332680 | [332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json](./332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json) |
 | Yōulì: Yasashii Lìxiǎn | 394186 | [394186-youli-yasashii-lixian.json](./394186-youli-yasashii-lixian.json) |
@@ -2074,7 +2070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yul-Hyul Kangho M: Ruler of the Land | 174624 | [174624-yul-hyul-kangho-m-ruler-of-the-land.json](./174624-yul-hyul-kangho-m-ruler-of-the-land.json) |
 | Yuldigard's Fate | 133463 | [133463-yuldigards-fate.json](./133463-yuldigards-fate.json) |
 | Yule Sock | 178610 | [178610-yule-sock.json](./178610-yule-sock.json) |
-| Yuletide Legends: Frozen Hearts | 415949 | [415949-yuletide-legends-frozen-hearts.json](./415949-yuletide-legends-frozen-hearts.json) |
 | Yuletide Legends: Frozen Hearts - Collector's Edition | 365954 | [365954-yuletide-legends-frozen-hearts-collectors-edition.json](./365954-yuletide-legends-frozen-hearts-collectors-edition.json) |
 | Yuletide Legends: Who Framed Santa Claus | 127738 | [127738-yuletide-legends-who-framed-santa-claus.json](./127738-yuletide-legends-who-framed-santa-claus.json) |
 | Yuletide Machine | 402856 | [402856-yuletide-machine.json](./402856-yuletide-machine.json) |
