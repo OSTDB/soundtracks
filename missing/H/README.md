@@ -3343,6 +3343,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hay Day | 7434 | [7434-hay-day.json](./7434-hay-day.json) |
 | Hay Day Pop | 165527 | [165527-hay-day-pop.json](./165527-hay-day-pop.json) |
 | Hay Ewe | 22736 | [22736-hay-ewe.json](./22736-hay-ewe.json) |
+| Hay in a Needle Stack Simulator | 436090 | [436090-hay-in-a-needle-stack-simulator.json](./436090-hay-in-a-needle-stack-simulator.json) |
+| Hay in a Needlestack | 436089 | [436089-hay-in-a-needlestack.json](./436089-hay-in-a-needlestack.json) |
 | Hayabusa | 130596 | [130596-hayabusa.json](./130596-hayabusa.json) |
 | Hayai | 200715 | [200715-hayai.json](./200715-hayai.json) |
 | Hayaku! Island of Darkness | 249626 | [249626-hayaku-island-of-darkness.json](./249626-hayaku-island-of-darkness.json) |
@@ -5411,6 +5413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Henry's Escape: Prison | 280327 | [280327-henrys-escape-prison.json](./280327-henrys-escape-prison.json) |
 | Henry's Forgotten Performance | 295778 | [295778-henrys-forgotten-performance.json](./295778-henrys-forgotten-performance.json) |
 | Henry's Hoard | 354568 | [354568-henrys-hoard.json](./354568-henrys-hoard.json) |
+| Hensfield | 436084 | [436084-hensfield.json](./436084-hensfield.json) |
 | Henshin Inma Shoujo Karin: Midara na Akuma wa H ga Osuki | 97546 | [97546-henshin-inma-shoujo-karin-midara-na-akuma-wa-h-ga-osuki.json](./97546-henshin-inma-shoujo-karin-midara-na-akuma-wa-h-ga-osuki.json) |
 | Henshin MyBro! | 338627 | [338627-henshin-mybro.json](./338627-henshin-mybro.json) |
 | Henshinko! | 205757 | [205757-henshinko.json](./205757-henshinko.json) |
@@ -10529,6 +10532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Home: Postmortem Edition | 146776 | [146776-home-postmortem-edition.json](./146776-home-postmortem-edition.json) |
 | Home's Embrace | 177403 | [177403-homes-embrace.json](./177403-homes-embrace.json) |
 | Homebase | 69720 | [69720-homebase.json](./69720-homebase.json) |
+| Homebit | 436083 | [436083-homebit.json](./436083-homebit.json) |
 | Homebody | 202698 | [202698-homebody.json](./202698-homebody.json) |
 | Homebound | 154317 | [154317-homebound.json](./154317-homebound.json) |
 | Homebound | 176709 | [176709-homebound.json](./176709-homebound.json) |
@@ -10642,6 +10646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homeward | 271395 | [271395-homeward.json](./271395-homeward.json) |
 | Homeward Duck | 117589 | [117589-homeward-duck.json](./117589-homeward-duck.json) |
 | Homeward in the Roil | 345596 | [345596-homeward-in-the-roil.json](./345596-homeward-in-the-roil.json) |
+| Homewave | 435995 | [435995-homewave.json](./435995-homewave.json) |
 | Homewords | 153947 | [153947-homewords.json](./153947-homewords.json) |
 | Homework | 392325 | [392325-homework.json](./392325-homework.json) |
 | Homework is Crazy | 118334 | [118334-homework-is-crazy.json](./118334-homework-is-crazy.json) |
