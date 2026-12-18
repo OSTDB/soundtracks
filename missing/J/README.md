@@ -367,7 +367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jaded Journey | 180109 | [180109-jaded-journey.json](./180109-jaded-journey.json) |
 | Jaden & Jasmine: Lost Memories | 259600 | [259600-jaden-and-jasmine-lost-memories.json](./259600-jaden-and-jasmine-lost-memories.json) |
 | Jaden & Jasmine: The Curse of Deception | 152692 | [152692-jaden-and-jasmine-the-curse-of-deception.json](./152692-jaden-and-jasmine-the-curse-of-deception.json) |
-| Jaden Industries | 414005 | [414005-jaden-industries.json](./414005-jaden-industries.json) |
 | Jaden's Nether Expansion | 344016 | [344016-jadens-nether-expansion.json](./344016-jadens-nether-expansion.json) |
 | Jaderaze Inferno | 412465 | [412465-jaderaze-inferno.json](./412465-jaderaze-inferno.json) |
 | Jadoraki | 238574 | [238574-jadoraki.json](./238574-jadoraki.json) |
@@ -849,14 +848,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Japanese Rail Sim: Hakone Town of Natural Beauty and Hot Springs | 315837 | [315837-japanese-rail-sim-hakone-town-of-natural-beauty-and-hot-springs.json](./315837-japanese-rail-sim-hakone-town-of-natural-beauty-and-hot-springs.json) |
 | Japanese Rail Sim: Journey to Kyoto | 139991 | [139991-japanese-rail-sim-journey-to-kyoto.json](./139991-japanese-rail-sim-journey-to-kyoto.json) |
 | Japanese Rail Sim: Operating the Meitetsu Line | 246822 | [246822-japanese-rail-sim-operating-the-meitetsu-line.json](./246822-japanese-rail-sim-operating-the-meitetsu-line.json) |
-| Japanese Ramen Simulator | 414484 | [414484-japanese-ramen-simulator.json](./414484-japanese-ramen-simulator.json) |
 | Japanese Romaji Adventure | 134179 | [134179-japanese-romaji-adventure.json](./134179-japanese-romaji-adventure.json) |
 | Japanese Romaji Adventure 3D | 200889 | [200889-japanese-romaji-adventure-3d.json](./200889-japanese-romaji-adventure-3d.json) |
 | Japanese Rural Life Adventure | 265453 | [265453-japanese-rural-life-adventure.json](./265453-japanese-rural-life-adventure.json) |
 | Japanese Salaryman | 323017 | [323017-japanese-salaryman.json](./323017-japanese-salaryman.json) |
 | Japanese School Life | 26136 | [26136-japanese-school-life.json](./26136-japanese-school-life.json) |
 | Japanese Style Tien Gow | 258577 | [258577-japanese-style-tien-gow.json](./258577-japanese-style-tien-gow.json) |
-| Japanese Swordsmith | 414530 | [414530-japanese-swordsmith.json](./414530-japanese-swordsmith.json) |
 | Japanese TeTris | 211156 | [211156-japanese-tetris.json](./211156-japanese-tetris.json) |
 | Japanese Women - Animated Jigsaws | 28920 | [28920-japanese-women-animated-jigsaws.json](./28920-japanese-women-animated-jigsaws.json) |
 | Japaritale | 313292 | [313292-japaritale.json](./313292-japaritale.json) |
@@ -1222,7 +1219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jeopardy! | 28472 | [28472-jeopardy.json](./28472-jeopardy.json) |
 | Jeopardy! | 297599 | [297599-jeopardy.json](./297599-jeopardy.json) |
 | Jeopardy! | 350913 | [350913-jeopardy.json](./350913-jeopardy.json) |
-| Jeopardy! | 414513 | [414513-jeopardy.json](./414513-jeopardy.json) |
 | Jeopardy! | 64476 | [64476-jeopardy.json](./64476-jeopardy.json) |
 | Jeopardy! | 78592 | [78592-jeopardy.json](./78592-jeopardy.json) |
 | Jeopardy! | 94102 | [94102-jeopardy.json](./94102-jeopardy.json) |
@@ -1699,7 +1695,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JeweliX | 54142 | [54142-jewelix.json](./54142-jewelix.json) |
 | Jewellust | 61030 | [61030-jewellust.json](./61030-jewellust.json) |
 | Jewellust Platinum: match 3 | 107280 | [107280-jewellust-platinum-match-3.json](./107280-jewellust-platinum-match-3.json) |
-| Jewelmix | 414679 | [414679-jewelmix.json](./414679-jewelmix.json) |
 | Jewelpet: Kawaii Mahou no Fantasy | 269787 | [269787-jewelpet-kawaii-mahou-no-fantasy.json](./269787-jewelpet-kawaii-mahou-no-fantasy.json) |
 | Jewelpet: Magical Dance in Style Deco! | 6831 | [6831-jewelpet-magical-dance-in-style-deco.json](./6831-jewelpet-magical-dance-in-style-deco.json) |
 | Jewelpet: Mahou no DS Kirapikarin | 67227 | [67227-jewelpet-mahou-no-ds-kirapikarin.json](./67227-jewelpet-mahou-no-ds-kirapikarin.json) |
@@ -2074,7 +2069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw Puzzle: Cozy Fantasy Worlds | 399908 | [399908-jigsaw-puzzle-cozy-fantasy-worlds.json](./399908-jigsaw-puzzle-cozy-fantasy-worlds.json) |
 | Jigsaw Puzzle: Delicious Foods | 282135 | [282135-jigsaw-puzzle-delicious-foods.json](./282135-jigsaw-puzzle-delicious-foods.json) |
 | Jigsaw puzzle: Evolution | 100720 | [100720-jigsaw-puzzle-evolution.json](./100720-jigsaw-puzzle-evolution.json) |
-| Jigsaw Puzzle: Frog | 413950 | [413950-jigsaw-puzzle-frog.json](./413950-jigsaw-puzzle-frog.json) |
 | Jigsaw Puzzle: Futanari Massage | 286495 | [286495-jigsaw-puzzle-futanari-massage.json](./286495-jigsaw-puzzle-futanari-massage.json) |
 | Jigsaw Puzzle: Futanari Pool Party | 211364 | [211364-jigsaw-puzzle-futanari-pool-party.json](./211364-jigsaw-puzzle-futanari-pool-party.json) |
 | Jigsaw Puzzle: Futanari Roomate | 286735 | [286735-jigsaw-puzzle-futanari-roomate.json](./286735-jigsaw-puzzle-futanari-roomate.json) |
@@ -2481,7 +2475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jītuì Guàishòu | 114957 | [114957-jitui-guaishou.json](./114957-jitui-guaishou.json) |
 | Jiu Li | 196391 | [196391-jiu-li.json](./196391-jiu-li.json) |
 | Jiǔdiàn | 109864 | [109864-jiudian.json](./109864-jiudian.json) |
-| Jiǔguǎn Zhànzhēng | 414119 | [414119-jiuguan-zhanzheng.json](./414119-jiuguan-zhanzheng.json) |
 | Jiǔlóng Mahjong | 104539 | [104539-jiulong-mahjong.json](./104539-jiulong-mahjong.json) |
 | Jiǔlóng Mófǎzhèn | 394200 | [394200-jiulong-mofazhen.json](./394200-jiulong-mofazhen.json) |
 | Jiǔměizǐ zhī Sǐ: Zhāohé Shàonǚ Xuèsè Gàobái | 374628 | [374628-jiumeizi-zhi-si-zhaohe-shaonu-xuese-gaobai.json](./374628-jiumeizi-zhi-si-zhaohe-shaonu-xuese-gaobai.json) |
@@ -2539,7 +2532,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Job Applications | 343041 | [343041-job-applications.json](./343041-job-applications.json) |
 | Job at Risk | 236172 | [236172-job-at-risk.json](./236172-job-at-risk.json) |
 | Job Battle Simulator: Accurate Physics Showdown | 348253 | [348253-job-battle-simulator-accurate-physics-showdown.json](./348253-job-battle-simulator-accurate-physics-showdown.json) |
-| Job Burnout | 414153 | [414153-job-burnout.json](./414153-job-burnout.json) |
 | Job Fit For a Devil | 369044 | [369044-job-fit-for-a-devil.json](./369044-job-fit-for-a-devil.json) |
 | Job Hunter 202X | 375822 | [375822-job-hunter-202x.json](./375822-job-hunter-202x.json) |
 | Job Hunting | 374535 | [374535-job-hunting.json](./374535-job-hunting.json) |
@@ -3415,7 +3407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juiced 2: Hot Import Nights | 7024 | [7024-juiced-2-hot-import-nights.json](./7024-juiced-2-hot-import-nights.json) |
 | Juiced Fruit Racing | 369719 | [369719-juiced-fruit-racing.json](./369719-juiced-fruit-racing.json) |
 | Juiced! | 133349 | [133349-juiced.json](./133349-juiced.json) |
-| Juicicora | 414071 | [414071-juicicora.json](./414071-juicicora.json) |
 | Juicy Army | 128182 | [128182-juicy-army.json](./128182-juicy-army.json) |
 | Juicy Ass | 264114 | [264114-juicy-ass.json](./264114-juicy-ass.json) |
 | Juicy Blast | 346158 | [346158-juicy-blast.json](./346158-juicy-blast.json) |
@@ -3726,7 +3717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump1000 | 189131 | [189131-jump1000.json](./189131-jump1000.json) |
 | Jump3Match | 184291 | [184291-jump3match.json](./184291-jump3match.json) |
 | Jump4 | 269975 | [269975-jump4.json](./269975-jump4.json) |
-| Jump5 Video Director | 414544 | [414544-jump5-video-director.json](./414544-jump5-video-director.json) |
 | Jumpah | 254755 | [254755-jumpah.json](./254755-jumpah.json) |
 | Jumpala | 131934 | [131934-jumpala.json](./131934-jumpala.json) |
 | JumpBall | 30986 | [30986-jumpball.json](./30986-jumpball.json) |
@@ -4153,7 +4143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkyard Builder | 154905 | [154905-junkyard-builder.json](./154905-junkyard-builder.json) |
 | Junkyard Builder Simulator | 174883 | [174883-junkyard-builder-simulator.json](./174883-junkyard-builder-simulator.json) |
 | Junkyard Builder Simulator | 390537 | [390537-junkyard-builder-simulator.json](./390537-junkyard-builder-simulator.json) |
-| Junkyard Builder: King Of Scrap | 414445 | [414445-junkyard-builder-king-of-scrap.json](./414445-junkyard-builder-king-of-scrap.json) |
 | Junkyard Dive | 260932 | [260932-junkyard-dive.json](./260932-junkyard-dive.json) |
 | Junkyard Empire Simulator | 334378 | [334378-junkyard-empire-simulator.json](./334378-junkyard-empire-simulator.json) |
 | Junkyard File | 392683 | [392683-junkyard-file.json](./392683-junkyard-file.json) |
@@ -4399,7 +4388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Another Day at the Office | 134507 | [134507-just-another-day-at-the-office.json](./134507-just-another-day-at-the-office.json) |
 | Just Another Escape | 383567 | [383567-just-another-escape.json](./383567-just-another-escape.json) |
 | Just another generic: FPS | 291219 | [291219-just-another-generic-fps.json](./291219-just-another-generic-fps.json) |
-| Just Another Guild Day | 414156 | [414156-just-another-guild-day.json](./414156-just-another-guild-day.json) |
 | Just Another Jump and Run | 195554 | [195554-just-another-jump-and-run.json](./195554-just-another-jump-and-run.json) |
 | Just Another Life | 235904 | [235904-just-another-life.json](./235904-just-another-life.json) |
 | Just Another Memory | 120914 | [120914-just-another-memory.json](./120914-just-another-memory.json) |
@@ -4752,8 +4740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juufuutei Raden's Guide for Pixel Museum | 324609 | [324609-juufuutei-radens-guide-for-pixel-museum.json](./324609-juufuutei-radens-guide-for-pixel-museum.json) |
 | Juuken Sentai Gekiranger: Niki-niki! Kazu Katachi ni Challenge! | 327594 | [327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json](./327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json) |
 | Juukou Senki: Bullet Battlers | 228567 | [228567-juukou-senki-bullet-battlers.json](./228567-juukou-senki-bullet-battlers.json) |
-| Juuni Kokuki: Guren no Shirube, Koujin no Michi | 414494 | [414494-juuni-kokuki-guren-no-shirube-koujin-no-michi.json](./414494-juuni-kokuki-guren-no-shirube-koujin-no-michi.json) |
-| Juuni Kokuki: Kakukakutaru Oudou Kouryoku no Uka | 414495 | [414495-juuni-kokuki-kakukakutaru-oudou-kouryoku-no-uka.json](./414495-juuni-kokuki-kakukakutaru-oudou-kouryoku-no-uka.json) |
 | Juuni-ban-me ni Warui Yume no Sachi | 320793 | [320793-juuni-ban-me-ni-warui-yume-no-sachi.json](./320793-juuni-ban-me-ni-warui-yume-no-sachi.json) |
 | Juuouki | 38073 | [38073-juuouki.json](./38073-juuouki.json) |
 | Juuouki | 86410 | [86410-juuouki.json](./86410-juuouki.json) |
