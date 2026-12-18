@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T02:35:58.931Z",
-  "total_soundtracks": 4164,
+  "generated_at": "2026-12-18T03:45:56.161Z",
+  "total_soundtracks": 4165,
   "games": [
     {
       "igdb_id": 292844,
@@ -1613,7 +1613,7 @@
         {
           "album_name": "ALIEN EXPRESS (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7havs5wEazsoQkEdPeqjWW",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/alien-express-original-game-soundtrack-ep/6778594158",
           "album_link_url": ""
         }
       ]
@@ -41212,6 +41212,20 @@
           "album_name": "Space Quest I+II: The Sarien Encounter + Vohaul's Revenge: Roland MT-32 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0fJa954PznMqCmHBV8jwbe",
           "apple_music_url": "https://music.apple.com/us/album/space-quest-i-ii-the-sarien-encounter-vohauls-revenge/1805934028",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 416306,
+      "game_name": "Spaces of Mine",
+      "game_url": "https://ostdb.net/games/spaces-of-mine",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27329571ad583cbf99723a22ac8",
+      "albums": [
+        {
+          "album_name": "spaces of mine (original soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3p0tLy5DHUw5tpgWedc7bL",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
