@@ -6964,6 +6964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Firestriker | 42553 | [42553-firestriker.json](./42553-firestriker.json) |
 | Fireteam | 195394 | [195394-fireteam.json](./195394-fireteam.json) |
 | FireTeam | 22740 | [22740-fireteam.json](./22740-fireteam.json) |
+| Fireteam Breach | 436065 | [436065-fireteam-breach.json](./436065-fireteam-breach.json) |
 | Fireteam Rogue | 42244 | [42244-fireteam-rogue.json](./42244-fireteam-rogue.json) |
 | Firetrack | 38926 | [38926-firetrack.json](./38926-firetrack.json) |
 | FireTrap | 40943 | [40943-firetrap.json](./40943-firetrap.json) |
@@ -10575,6 +10576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | for Give | 134334 | [134334-for-give.json](./134334-for-give.json) |
 | For God's Sake | 110793 | [110793-for-gods-sake.json](./110793-for-gods-sake.json) |
 | For God's Sake, Help Him! | 373647 | [373647-for-gods-sake-help-him.json](./373647-for-gods-sake-help-him.json) |
+| For God's Sake, Tidy Up! | 436085 | [436085-for-gods-sake-tidy-up.json](./436085-for-gods-sake-tidy-up.json) |
 | For Goodness Sake | 228748 | [228748-for-goodness-sake.json](./228748-for-goodness-sake.json) |
 | For Hell's Sake | 310027 | [310027-for-hells-sake.json](./310027-for-hells-sake.json) |
 | For Her | 338327 | [338327-for-her.json](./338327-for-her.json) |
@@ -13977,6 +13979,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frogs | 46803 | [46803-frogs.json](./46803-frogs.json) |
 | Frogs Also Struggle | 258202 | [258202-frogs-also-struggle.json](./258202-frogs-also-struggle.json) |
 | Frogs In Love | 79986 | [79986-frogs-in-love.json](./79986-frogs-in-love.json) |
+| Frogs Logic | 436068 | [436068-frogs-logic.json](./436068-frogs-logic.json) |
 | Frogs vs. Storks | 10336 | [10336-frogs-vs-storks.json](./10336-frogs-vs-storks.json) |
 | Frogshot Adventure | 380559 | [380559-frogshot-adventure.json](./380559-frogshot-adventure.json) |
 | Frogsong | 132630 | [132630-frogsong.json](./132630-frogsong.json) |
