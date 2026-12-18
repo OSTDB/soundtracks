@@ -3080,6 +3080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ace of Jackpot | 285085 | [285085-ace-of-jackpot.json](./285085-ace-of-jackpot.json) |
 | Ace of Jianghu | 435975 | [435975-ace-of-jianghu.json](./435975-ace-of-jianghu.json) |
 | Ace of Protectors | 34558 | [34558-ace-of-protectors.json](./34558-ace-of-protectors.json) |
+| Ace of Protectors 2 | 436409 | [436409-ace-of-protectors-2.json](./436409-ace-of-protectors-2.json) |
 | Ace of Rope | 177475 | [177475-ace-of-rope.json](./177475-ace-of-rope.json) |
 | Ace of Seafood | 33309 | [33309-ace-of-seafood.json](./33309-ace-of-seafood.json) |
 | Ace of Space | 123544 | [123544-ace-of-space.json](./123544-ace-of-space.json) |
@@ -18926,6 +18927,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Athletic Land | 41662 | [41662-athletic-land.json](./41662-athletic-land.json) |
 | Athletic Land | 55859 | [55859-athletic-land.json](./55859-athletic-land.json) |
 | Athletic World | 9104 | [9104-athletic-world.json](./9104-athletic-world.json) |
+| Athletico | 436453 | [436453-athletico.json](./436453-athletico.json) |
 | Athletics 3: Summer Sports | 152434 | [152434-athletics-3-summer-sports.json](./152434-athletics-3-summer-sports.json) |
 | Athletics Championship | 252957 | [252957-athletics-championship.json](./252957-athletics-championship.json) |
 | Athletics Mania | 272442 | [272442-athletics-mania.json](./272442-athletics-mania.json) |
