@@ -3687,6 +3687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Map My Mind | 60910 | [60910-map-my-mind.json](./60910-map-my-mind.json) |
 | Map of Materials | 195663 | [195663-map-of-materials.json](./195663-map-of-materials.json) |
 | Map Snap | 112338 | [112338-map-snap.json](./112338-map-snap.json) |
+| Mapa.games | 436439 | [436439-mapa-games.json](./436439-mapa-games.json) |
 | MapaboX: Trivia & Quiz game | 232045 | [232045-mapabox-trivia-and-quiz-game.json](./232045-mapabox-trivia-and-quiz-game.json) |
 | Mapas do Horizonte - Um jogo para conhecer BH | 95588 | [95588-mapas-do-horizonte-um-jogo-para-conhecer-bh.json](./95588-mapas-do-horizonte-um-jogo-para-conhecer-bh.json) |
 | MapFriend | 226085 | [226085-mapfriend.json](./226085-mapfriend.json) |
@@ -6877,6 +6878,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mayhem on a Rainbow: VR | 195807 | [195807-mayhem-on-a-rainbow-vr.json](./195807-mayhem-on-a-rainbow-vr.json) |
 | Mayhem Pantera | 271807 | [271807-mayhem-pantera.json](./271807-mayhem-pantera.json) |
 | Mayhem Space Cinema | 158103 | [158103-mayhem-space-cinema.json](./158103-mayhem-space-cinema.json) |
+| Mayhem Survivors | 436419 | [436419-mayhem-survivors.json](./436419-mayhem-survivors.json) |
 | Mayhem Survivors: Animals | 261312 | [261312-mayhem-survivors-animals.json](./261312-mayhem-survivors-animals.json) |
 | Mayhem ZX | 74755 | [74755-mayhem-zx.json](./74755-mayhem-zx.json) |
 | Mayhem’s Adventure | 269984 | [269984-mayhem-s-adventure.json](./269984-mayhem-s-adventure.json) |
