@@ -66,7 +66,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uanamon: Rugly Invasion | 260001 | [260001-uanamon-rugly-invasion.json](./260001-uanamon-rugly-invasion.json) |
 | UAV Wars | 92672 | [92672-uav-wars.json](./92672-uav-wars.json) |
 | Uayeb | 29539 | [29539-uayeb.json](./29539-uayeb.json) |
-| Ubai Ending | 417218 | [417218-ubai-ending.json](./417218-ubai-ending.json) |
 | Ubai Hospital | 433393 | [433393-ubai-hospital.json](./433393-ubai-hospital.json) |
 | Ubai: To Take Another Man's Property | 384000 | [384000-ubai-to-take-another-mans-property.json](./384000-ubai-to-take-another-mans-property.json) |
 | Ubaste | 218474 | [218474-ubaste.json](./218474-ubaste.json) |
@@ -721,7 +720,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Panic Flight | 90014 | [90014-ultimate-panic-flight.json](./90014-ultimate-panic-flight.json) |
 | Ultimate Panzer | 216490 | [216490-ultimate-panzer.json](./216490-ultimate-panzer.json) |
 | Ultimate Party Challenge | 51059 | [51059-ultimate-party-challenge.json](./51059-ultimate-party-challenge.json) |
-| Ultimate Pet Shop Simulator | 417322 | [417322-ultimate-pet-shop-simulator.json](./417322-ultimate-pet-shop-simulator.json) |
 | Ultimate Physical Wrestling | 166286 | [166286-ultimate-physical-wrestling.json](./166286-ultimate-physical-wrestling.json) |
 | Ultimate Pinball | 146840 | [146840-ultimate-pinball.json](./146840-ultimate-pinball.json) |
 | Ultimate Pinball | 206621 | [206621-ultimate-pinball.json](./206621-ultimate-pinball.json) |
@@ -1075,7 +1073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UltraCorps | 62245 | [62245-ultracorps.json](./62245-ultracorps.json) |
 | UltraDeep | 367866 | [367866-ultradeep.json](./367866-ultradeep.json) |
 | Ultradian | 265132 | [265132-ultradian.json](./265132-ultradian.json) |
-| Ultradimensional | 417088 | [417088-ultradimensional.json](./417088-ultradimensional.json) |
 | Ultrafeminine | 411305 | [411305-ultrafeminine.json](./411305-ultrafeminine.json) |
 | Ultraflow | 11130 | [11130-ultraflow.json](./11130-ultraflow.json) |
 | Ultraflow 2 | 129790 | [129790-ultraflow-2.json](./129790-ultraflow-2.json) |
@@ -1411,7 +1408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unawake | 173247 | [173247-unawake.json](./173247-unawake.json) |
 | Unaware | 197104 | [197104-unaware.json](./197104-unaware.json) |
 | UNB | 335890 | [335890-unb.json](./335890-unb.json) |
-| Unbaitable | 417442 | [417442-unbaitable.json](./417442-unbaitable.json) |
 | Unbalance | 55786 | [55786-unbalance.json](./55786-unbalance.json) |
 | Unbearable | 202427 | [202427-unbearable.json](./202427-unbearable.json) |
 | Unbeatable | 144859 | [144859-unbeatable.json](./144859-unbeatable.json) |
@@ -1492,7 +1488,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncanny Cat Golf | 323318 | [323318-uncanny-cat-golf.json](./323318-uncanny-cat-golf.json) |
 | Uncanny Desire | 378153 | [378153-uncanny-desire.json](./378153-uncanny-desire.json) |
 | Uncanny Islands | 81787 | [81787-uncanny-islands.json](./81787-uncanny-islands.json) |
-| Uncanny Reports: Shift Delivery | 417072 | [417072-uncanny-reports-shift-delivery.json](./417072-uncanny-reports-shift-delivery.json) |
 | Uncanny Tales: 1992 | 348579 | [348579-uncanny-tales-1992.json](./348579-uncanny-tales-1992.json) |
 | Uncanny Tales: Cold Road | 340276 | [340276-uncanny-tales-cold-road.json](./340276-uncanny-tales-cold-road.json) |
 | Uncanny Tales: The Watcher | 390221 | [390221-uncanny-tales-the-watcher.json](./390221-uncanny-tales-the-watcher.json) |
@@ -1957,7 +1952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Underfell: One Hell of a Show | 280946 | [280946-underfell-one-hell-of-a-show.json](./280946-underfell-one-hell-of-a-show.json) |
 | Underfire | 157935 | [157935-underfire.json](./157935-underfire.json) |
 | Underflow | 101229 | [101229-underflow.json](./101229-underflow.json) |
-| Underfoot | 417209 | [417209-underfoot.json](./417209-underfoot.json) |
 | Underfoot Queens | 217054 | [217054-underfoot-queens.json](./217054-underfoot-queens.json) |
 | UnderForged | 414474 | [414474-underforged.json](./414474-underforged.json) |
 | UnderGirl: Submission Path | 382080 | [382080-undergirl-submission-path.json](./382080-undergirl-submission-path.json) |
@@ -3211,7 +3205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untangled: Payback | 168578 | [168578-untangled-payback.json](./168578-untangled-payback.json) |
 | Untapped | 364160 | [364160-untapped.json](./364160-untapped.json) |
 | Untei DX | 295918 | [295918-untei-dx.json](./295918-untei-dx.json) |
-| Untergrund Raceways: Arena | 417518 | [417518-untergrund-raceways-arena.json](./417518-untergrund-raceways-arena.json) |
 | Unterholz | 322255 | [322255-unterholz.json](./322255-unterholz.json) |
 | Unternity | 276904 | [276904-unternity.json](./276904-unternity.json) |
 | Unterwegs in Düsterburg | 125499 | [125499-unterwegs-in-dusterburg.json](./125499-unterwegs-in-dusterburg.json) |
