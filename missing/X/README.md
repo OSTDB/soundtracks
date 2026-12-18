@@ -879,7 +879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiaoxiao No. 9: Fight Man | 185777 | [185777-xiaoxiao-no-9-fight-man.json](./185777-xiaoxiao-no-9-fight-man.json) |
 | Xiaoyao Kezhan | 279183 | [279183-xiaoyao-kezhan.json](./279183-xiaoyao-kezhan.json) |
 | Xiǎoyuán Kǒusuàn | 333446 | [333446-xiaoyuan-kousuan.json](./333446-xiaoyuan-kousuan.json) |
-| Xiàozhǎng Mónǐqì | 415515 | [415515-xiaozhang-moniqi.json](./415515-xiaozhang-moniqi.json) |
 | Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
 | Xiàrì de Huíyì | 163905 | [163905-xiari-de-huiyi.json](./163905-xiari-de-huiyi.json) |
 | Xiàrì Wùyǔ | 397625 | [397625-xiari-wuyu.json](./397625-xiari-wuyu.json) |
