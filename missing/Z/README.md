@@ -2249,6 +2249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie's Cool | 147261 | [147261-zombies-cool.json](./147261-zombies-cool.json) |
 | Zombie's Cool 2 | 222338 | [222338-zombies-cool-2.json](./222338-zombies-cool-2.json) |
 | Zombie's Retreat | 127634 | [127634-zombies-retreat.json](./127634-zombies-retreat.json) |
+| Zombie's Retreat 2: Gridlocked | 436311 | [436311-zombies-retreat-2-gridlocked.json](./436311-zombies-retreat-2-gridlocked.json) |
 | ZombieBoy | 137337 | [137337-zombieboy.json](./137337-zombieboy.json) |
 | ZombieBoy 2: Crazy Love | 137338 | [137338-zombieboy-2-crazy-love.json](./137338-zombieboy-2-crazy-love.json) |
 | ZombieCam | 292567 | [292567-zombiecam.json](./292567-zombiecam.json) |
