@@ -1503,6 +1503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Superplanet Called KG | 374899 | [374899-a-superplanet-called-kg.json](./374899-a-superplanet-called-kg.json) |
 | A Surgery Beyond The Heart | 301231 | [301231-a-surgery-beyond-the-heart.json](./301231-a-surgery-beyond-the-heart.json) |
 | A Survivor Girl | 215466 | [215466-a-survivor-girl.json](./215466-a-survivor-girl.json) |
+| A Sweet Trade | 436233 | [436233-a-sweet-trade.json](./436233-a-sweet-trade.json) |
 | A Symmetric Escape | 237162 | [237162-a-symmetric-escape.json](./237162-a-symmetric-escape.json) |
 | A Taça Mágica | 242127 | [242127-a-taca-magica.json](./242127-a-taca-magica.json) |
 | A Tag Knight | 196575 | [196575-a-tag-knight.json](./196575-a-tag-knight.json) |
@@ -9406,6 +9407,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amapani! | 204660 | [204660-amapani.json](./204660-amapani.json) |
 | Amaranth | 239560 | [239560-amaranth.json](./239560-amaranth.json) |
 | Amaranth III | 69264 | [69264-amaranth-iii.json](./69264-amaranth-iii.json) |
+| Amaranth IV | 436271 | [436271-amaranth-iv.json](./436271-amaranth-iv.json) |
+| Amaranth KH | 436262 | [436262-amaranth-kh.json](./436262-amaranth-kh.json) |
 | Amaranthine Voyage: Legacy of the Guardians | 98344 | [98344-amaranthine-voyage-legacy-of-the-guardians.json](./98344-amaranthine-voyage-legacy-of-the-guardians.json) |
 | Amaranthine Voyage: The Living Mountain | 58027 | [58027-amaranthine-voyage-the-living-mountain.json](./58027-amaranthine-voyage-the-living-mountain.json) |
 | Amaranthine Voyage: The Living Mountain - Collector's Edition | 22074 | [22074-amaranthine-voyage-the-living-mountain-collectors-edition.json](./22074-amaranthine-voyage-the-living-mountain-collectors-edition.json) |
@@ -16421,6 +16424,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Art Master | 2389 | [2389-art-master.json](./2389-art-master.json) |
 | Art Master 2 | 227374 | [227374-art-master-2.json](./227374-art-master-2.json) |
 | Art na Esagashi Adventure | 251529 | [251529-art-na-esagashi-adventure.json](./251529-art-na-esagashi-adventure.json) |
+| Art Noire: Christmas | 436225 | [436225-art-noire-christmas.json](./436225-art-noire-christmas.json) |
+| Art Noire: Paris | 436224 | [436224-art-noire-paris.json](./436224-art-noire-paris.json) |
 | Art of Air War | 120755 | [120755-art-of-air-war.json](./120755-art-of-air-war.json) |
 | Art of Balance Touch! | 47654 | [47654-art-of-balance-touch.json](./47654-art-of-balance-touch.json) |
 | Art of Battle | 411747 | [411747-art-of-battle.json](./411747-art-of-battle.json) |
