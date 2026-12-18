@@ -10893,7 +10893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blasterball 3 | 205983 | [205983-blasterball-3.json](./205983-blasterball-3.json) |
 | Blasterball Wild | 206297 | [206297-blasterball-wild.json](./206297-blasterball-wild.json) |
 | BlasterBeat | 169654 | [169654-blasterbeat.json](./169654-blasterbeat.json) |
-| Blasterbug: Last Bug Standing | 414844 | [414844-blasterbug-last-bug-standing.json](./414844-blasterbug-last-bug-standing.json) |
 | Blastercell | 29146 | [29146-blastercell.json](./29146-blastercell.json) |
 | Blastermancer | 363170 | [363170-blastermancer.json](./363170-blastermancer.json) |
 | Blasteroids | 11967 | [11967-blasteroids.json](./11967-blasteroids.json) |
