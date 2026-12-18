@@ -2790,6 +2790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Homestead | 404614 | [404614-card-homestead.json](./404614-card-homestead.json) |
 | Card Hunter | 17231 | [17231-card-hunter.json](./17231-card-hunter.json) |
 | Card Killer | 158089 | [158089-card-killer.json](./158089-card-killer.json) |
+| Card Kingdom | 435992 | [435992-card-kingdom.json](./435992-card-kingdom.json) |
 | Card Knight: Astral Arcana | 435247 | [435247-card-knight-astral-arcana.json](./435247-card-knight-astral-arcana.json) |
 | Card Linker | 333341 | [333341-card-linker.json](./333341-card-linker.json) |
 | Card Lords | 251203 | [251203-card-lords.json](./251203-card-lords.json) |
@@ -9338,6 +9339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma Cross | 319403 | [319403-chroma-cross.json](./319403-chroma-cross.json) |
 | Chroma Crush | 343955 | [343955-chroma-crush.json](./343955-chroma-crush.json) |
 | Chroma Deluxe: Sexy Hentai Girls | 368062 | [368062-chroma-deluxe-sexy-hentai-girls.json](./368062-chroma-deluxe-sexy-hentai-girls.json) |
+| Chroma Key | 435997 | [435997-chroma-key.json](./435997-chroma-key.json) |
 | Chroma Knight | 429329 | [429329-chroma-knight.json](./429329-chroma-knight.json) |
 | Chroma Lab | 51382 | [51382-chroma-lab.json](./51382-chroma-lab.json) |
 | Chroma Match | 102822 | [102822-chroma-match.json](./102822-chroma-match.json) |
@@ -17636,6 +17638,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Couronne Deluxe | 398538 | [398538-couronne-deluxe.json](./398538-couronne-deluxe.json) |
 | Course of Temptation | 321249 | [321249-course-of-temptation.json](./321249-course-of-temptation.json) |
 | Court of Ashes | 120941 | [120941-court-of-ashes.json](./120941-court-of-ashes.json) |
+| Court of Awe | 435985 | [435985-court-of-awe.json](./435985-court-of-awe.json) |
 | Court of Crowns | 207561 | [207561-court-of-crowns.json](./207561-court-of-crowns.json) |
 | Court of Darkness | 228937 | [228937-court-of-darkness.json](./228937-court-of-darkness.json) |
 | Court of Darkness: Adoration's Kiss | 414790 | [414790-court-of-darkness-adorations-kiss.json](./414790-court-of-darkness-adorations-kiss.json) |
@@ -22955,6 +22958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyber Manhunt: A Company Man of Titan | 211901 | [211901-cyber-manhunt-a-company-man-of-titan.json](./211901-cyber-manhunt-a-company-man-of-titan.json) |
 | Cyber Manhunt: Hello World | 188493 | [188493-cyber-manhunt-hello-world.json](./188493-cyber-manhunt-hello-world.json) |
 | Cyber Manhunt: Home Sweet Home | 172220 | [172220-cyber-manhunt-home-sweet-home.json](./172220-cyber-manhunt-home-sweet-home.json) |
+| Cyber Maze | 436088 | [436088-cyber-maze.json](./436088-cyber-maze.json) |
 | Cyber Mice Party | 273692 | [273692-cyber-mice-party.json](./273692-cyber-mice-party.json) |
 | Cyber Miner | 412616 | [412616-cyber-miner.json](./412616-cyber-miner.json) |
 | Cyber Mission | 241294 | [241294-cyber-mission.json](./241294-cyber-mission.json) |
