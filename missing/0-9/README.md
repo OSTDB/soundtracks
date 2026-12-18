@@ -122,7 +122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | "A" Find & Touch | 83204 | [83204-a-find-and-touch.json](./83204-a-find-and-touch.json) |
 | "Alone" | 406633 | [406633-alone.json](./406633-alone.json) |
 | "Comrades, We Have a Mole Problem." | 303423 | [303423-comrades-we-have-a-mole-problem.json](./303423-comrades-we-have-a-mole-problem.json) |
-| "Did You Submit a Ticket?" Simulator | 417551 | [417551-did-you-submit-a-ticket-simulator.json](./417551-did-you-submit-a-ticket-simulator.json) |
 | "Draw a card" Simulator | 168659 | [168659-draw-a-card-simulator.json](./168659-draw-a-card-simulator.json) |
 | "Edna & Harvey" Bundle | 271701 | [271701-edna-and-harvey-bundle.json](./271701-edna-and-harvey-bundle.json) |
 | "Gamer"+ Crossroad of Sympathy | 186065 | [186065-gamer-crossroad-of-sympathy.json](./186065-gamer-crossroad-of-sympathy.json) |
@@ -2427,7 +2426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3-D Escape!: 1000 Mazes | 245577 | [245577-3-d-escape-1000-mazes.json](./245577-3-d-escape-1000-mazes.json) |
 | 3-D Frog Man | 85896 | [85896-3-d-frog-man.json](./85896-3-d-frog-man.json) |
 | 3-D Genesis | 40665 | [40665-3-d-genesis.json](./40665-3-d-genesis.json) |
-| 3-D Glooper | 417735 | [417735-3-d-glooper.json](./417735-3-d-glooper.json) |
 | 3-D Golf Simulation: Super Version | 67414 | [67414-3-d-golf-simulation-super-version.json](./67414-3-d-golf-simulation-super-version.json) |
 | 3-D Havoc | 40664 | [40664-3-d-havoc.json](./40664-3-d-havoc.json) |
 | 3-D Hunting 2010 | 27442 | [27442-3-d-hunting-2010.json](./27442-3-d-hunting-2010.json) |
@@ -2435,7 +2433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3-D Maze | 15576 | [15576-3-d-maze.json](./15576-3-d-maze.json) |
 | 3-D Monster Chase | 13267 | [13267-3-d-monster-chase.json](./13267-3-d-monster-chase.json) |
 | 3-D Pinball | 255435 | [255435-3-d-pinball.json](./255435-3-d-pinball.json) |
-| 3-D Skramble | 417737 | [417737-3-d-skramble.json](./417737-3-d-skramble.json) |
 | 3-D Tank Zone | 15579 | [15579-3-d-tank-zone.json](./15579-3-d-tank-zone.json) |
 | 3-D Tetris | 84680 | [84680-3-d-tetris.json](./84680-3-d-tetris.json) |
 | 3-D Tic-Tac-Toe | 11854 | [11854-3-d-tic-tac-toe.json](./11854-3-d-tic-tac-toe.json) |
