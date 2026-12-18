@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T15:35:56.089Z",
-  "total_soundtracks": 4175,
+  "generated_at": "2026-12-18T18:05:55.048Z",
+  "total_soundtracks": 4176,
   "games": [
     {
       "igdb_id": 292844,
@@ -15589,7 +15589,7 @@
         {
           "album_name": "Farm & Feast (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/517no8oDdnEacvHrJxZ8WZ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/farm-feast-original-game-soundtrack/6832129740",
           "album_link_url": ""
         }
       ]
@@ -26248,6 +26248,20 @@
           "album_name": "Lovers in a Dangerous Spacetime (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7lCIuRb5u4LzZQAoaMKUCo",
           "apple_music_url": "https://music.apple.com/us/album/lovers-in-a-dangerous-spacetime-original-soundtrack/1034160899",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413796,
+      "game_name": "Lovesick",
+      "game_url": "https://ostdb.net/games/lovesick",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c818fc5979ea9dd08fbe7771",
+      "albums": [
+        {
+          "album_name": "LOVESICK (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Zi7HW0f1b19XyCnrKuOKK",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
