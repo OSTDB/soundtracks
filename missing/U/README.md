@@ -756,6 +756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Rivals: The Court | 150098 | [150098-ultimate-rivals-the-court.json](./150098-ultimate-rivals-the-court.json) |
 | Ultimate Rivals: The Rink | 127349 | [127349-ultimate-rivals-the-rink.json](./127349-ultimate-rivals-the-rink.json) |
 | Ultimate Robot Fighting | 334939 | [334939-ultimate-robot-fighting.json](./334939-ultimate-robot-fighting.json) |
+| Ultimate Robot League | 435604 | [435604-ultimate-robot-league.json](./435604-ultimate-robot-league.json) |
 | Ultimate Robotoru: Super Alpha Z | 397133 | [397133-ultimate-robotoru-super-alpha-z.json](./397133-ultimate-robotoru-super-alpha-z.json) |
 | Ultimate Rock Climbing Challenge | 306892 | [306892-ultimate-rock-climbing-challenge.json](./306892-ultimate-rock-climbing-challenge.json) |
 | Ultimate Romance Test | 399794 | [399794-ultimate-romance-test.json](./399794-ultimate-romance-test.json) |
@@ -846,6 +847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Sudoku Collection: Tight-Fit-8 Pack | 163333 | [163333-ultimate-sudoku-collection-tight-fit-8-pack.json](./163333-ultimate-sudoku-collection-tight-fit-8-pack.json) |
 | Ultimate Sudoku Collection: Tight-Fit-9 Pack | 163327 | [163327-ultimate-sudoku-collection-tight-fit-9-pack.json](./163327-ultimate-sudoku-collection-tight-fit-9-pack.json) |
 | Ultimate Sudoku Collection: Tridoku Pack | 163326 | [163326-ultimate-sudoku-collection-tridoku-pack.json](./163326-ultimate-sudoku-collection-tridoku-pack.json) |
+| Ultimate Sudoku: Handheld Edition | 435616 | [435616-ultimate-sudoku-handheld-edition.json](./435616-ultimate-sudoku-handheld-edition.json) |
 | Ultimate Sudoku: The Emperor's Challenge | 206270 | [206270-ultimate-sudoku-the-emperors-challenge.json](./206270-ultimate-sudoku-the-emperors-challenge.json) |
 | Ultimate Summer | 142268 | [142268-ultimate-summer.json](./142268-ultimate-summer.json) |
 | Ultimate Summer Boat | 51982 | [51982-ultimate-summer-boat.json](./51982-ultimate-summer-boat.json) |
@@ -3063,6 +3065,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unsanctioned | 180354 | [180354-unsanctioned.json](./180354-unsanctioned.json) |
 | Unsane 2 | 258342 | [258342-unsane-2.json](./258342-unsane-2.json) |
 | UnScared | 164142 | [164142-unscared.json](./164142-unscared.json) |
+| Unscheduled | 435617 | [435617-unscheduled.json](./435617-unscheduled.json) |
 | Unscramble Heroes | 218108 | [218108-unscramble-heroes.json](./218108-unscramble-heroes.json) |
 | Unscripted | 150764 | [150764-unscripted.json](./150764-unscripted.json) |
 | Unscripted | 223383 | [223383-unscripted.json](./223383-unscripted.json) |
