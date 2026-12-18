@@ -521,7 +521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeebo Sports Queimada | 66309 | [66309-zeebo-sports-queimada.json](./66309-zeebo-sports-queimada.json) |
 | Zeebo Sports Tênis | 91901 | [91901-zeebo-sports-tenis.json](./91901-zeebo-sports-tenis.json) |
 | Zeebo Sports Vôlei | 92374 | [92374-zeebo-sports-volei.json](./92374-zeebo-sports-volei.json) |
-| Zeemenshu -Aftermath- | 415463 | [415463-zeemenshu-aftermath.json](./415463-zeemenshu-aftermath.json) |
 | Zeeshan: L'avènement des Djinns | 409815 | [409815-zeeshan-lavenement-des-djinns.json](./409815-zeeshan-lavenement-des-djinns.json) |
 | Zeeverse | 224119 | [224119-zeeverse.json](./224119-zeeverse.json) |
 | Zeewolf | 12629 | [12629-zeewolf.json](./12629-zeewolf.json) |
@@ -2028,7 +2027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Outbreak: Undead Survival | 354949 | [354949-zombie-outbreak-undead-survival.json](./354949-zombie-outbreak-undead-survival.json) |
 | Zombie Overdrive | 317727 | [317727-zombie-overdrive.json](./317727-zombie-overdrive.json) |
 | Zombie Pandemia 2D | 324755 | [324755-zombie-pandemia-2d.json](./324755-zombie-pandemia-2d.json) |
-| Zombie Panic | 415541 | [415541-zombie-panic.json](./415541-zombie-panic.json) |
 | Zombie Panic in Wonderland | 50980 | [50980-zombie-panic-in-wonderland.json](./50980-zombie-panic-in-wonderland.json) |
 | Zombie Panic in Wonderland DX | 84969 | [84969-zombie-panic-in-wonderland-dx.json](./84969-zombie-panic-in-wonderland-dx.json) |
 | Zombie Panic in Wonderland Plus | 22320 | [22320-zombie-panic-in-wonderland-plus.json](./22320-zombie-panic-in-wonderland-plus.json) |
@@ -2758,7 +2756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zotrix: Solar Division | 96371 | [96371-zotrix-solar-division.json](./96371-zotrix-solar-division.json) |
 | Zotto suru Kowai Toshi Densetsu | 252406 | [252406-zotto-suru-kowai-toshi-densetsu.json](./252406-zotto-suru-kowai-toshi-densetsu.json) |
 | Zou's App | 52300 | [52300-zous-app.json](./52300-zous-app.json) |
-| Zouge no Tou -Decode the Words- | 415741 | [415741-zouge-no-tou-decode-the-words.json](./415741-zouge-no-tou-decode-the-words.json) |
 | Zoul Dungeon | 316677 | [316677-zoul-dungeon.json](./316677-zoul-dungeon.json) |
 | Zovid-19 Remake | 195905 | [195905-zovid-19-remake.json](./195905-zovid-19-remake.json) |
 | ZoX Universe: Space Arena | 94372 | [94372-zox-universe-space-arena.json](./94372-zox-universe-space-arena.json) |
