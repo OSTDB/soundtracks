@@ -774,7 +774,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen of The Hill | 306061 | [306061-queen-of-the-hill.json](./306061-queen-of-the-hill.json) |
 | Queen of the Otaku: There can be Only One | 251992 | [251992-queen-of-the-otaku-there-can-be-only-one.json](./251992-queen-of-the-otaku-there-can-be-only-one.json) |
 | Queen of the Pack | 161577 | [161577-queen-of-the-pack.json](./161577-queen-of-the-pack.json) |
-| Queen Of The Sands | 415079 | [415079-queen-of-the-sands.json](./415079-queen-of-the-sands.json) |
 | Queen of the Vesparians | 326015 | [326015-queen-of-the-vesparians.json](./326015-queen-of-the-vesparians.json) |
 | Queen of Treasure Isle | 330045 | [330045-queen-of-treasure-isle.json](./330045-queen-of-treasure-isle.json) |
 | Queen of Zarkov | 173288 | [173288-queen-of-zarkov.json](./173288-queen-of-zarkov.json) |
@@ -1146,7 +1145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet Floors | 435015 | [435015-quiet-floors.json](./435015-quiet-floors.json) |
 | Quiet Godo | 160058 | [160058-quiet-godo.json](./160058-quiet-godo.json) |
 | Quiet Grid | 435758 | [435758-quiet-grid.json](./435758-quiet-grid.json) |
-| Quiet Hour | 415779 | [415779-quiet-hour.json](./415779-quiet-hour.json) |
 | Quiet House Massacre | 317023 | [317023-quiet-house-massacre.json](./317023-quiet-house-massacre.json) |
 | Quiet in the Library | 390688 | [390688-quiet-in-the-library.json](./390688-quiet-in-the-library.json) |
 | Quiet Invasion | 248871 | [248871-quiet-invasion.json](./248871-quiet-invasion.json) |
@@ -1187,7 +1185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quing's Quest VII: The Death of Videogames | 128593 | [128593-quings-quest-vii-the-death-of-videogames.json](./128593-quings-quest-vii-the-death-of-videogames.json) |
 | Quinidiom | 226988 | [226988-quinidiom.json](./226988-quinidiom.json) |
 | Quink | 15353 | [15353-quink.json](./15353-quink.json) |
-| Quinn | 414940 | [414940-quinn.json](./414940-quinn.json) |
 | Quinn & Flynn | 272728 | [272728-quinn-and-flynn.json](./272728-quinn-and-flynn.json) |
 | Quinn's Aquarium | 354994 | [354994-quinns-aquarium.json](./354994-quinns-aquarium.json) |
 | Quinpl | 94452 | [94452-quinpl.json](./94452-quinpl.json) |
@@ -1381,7 +1378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuizTheMovie | 413380 | [413380-quizthemovie.json](./413380-quizthemovie.json) |
 | Quiztopia: The Ultimate Trivia | 312136 | [312136-quiztopia-the-ultimate-trivia.json](./312136-quiztopia-the-ultimate-trivia.json) |
 | QuizTreff | 397785 | [397785-quiztreff.json](./397785-quiztreff.json) |
-| Quizumba | 415282 | [415282-quizumba.json](./415282-quizumba.json) |
 | QuizWitz | 57119 | [57119-quizwitz.json](./57119-quizwitz.json) |
 | Quizz | 277976 | [277976-quizz.json](./277976-quizz.json) |
 | Quizz: Multiplayer Pack | 285325 | [285325-quizz-multiplayer-pack.json](./285325-quizz-multiplayer-pack.json) |
