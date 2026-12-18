@@ -7792,6 +7792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cake is Alive | 330811 | [330811-the-cake-is-alive.json](./330811-the-cake-is-alive.json) |
 | The Cakeman | 274493 | [274493-the-cakeman.json](./274493-the-cakeman.json) |
 | The Caldecott Caper | 305872 | [305872-the-caldecott-caper.json](./305872-the-caldecott-caper.json) |
+| The Calendar in the Room | 435526 | [435526-the-calendar-in-the-room.json](./435526-the-calendar-in-the-room.json) |
 | The California Raisins | 73306 | [73306-the-california-raisins.json](./73306-the-california-raisins.json) |
 | The California Raisins: The Grape Escape | 48702 | [48702-the-california-raisins-the-grape-escape.json](./48702-the-california-raisins-the-grape-escape.json) |
 | The Caligula Effect | 24954 | [24954-the-caligula-effect.json](./24954-the-caligula-effect.json) |
@@ -10466,6 +10467,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fast Food Nation Game | 396165 | [396165-the-fast-food-nation-game.json](./396165-the-fast-food-nation-game.json) |
 | The Fast Journey | 276309 | [276309-the-fast-journey.json](./276309-the-fast-journey.json) |
 | The Fat Cat Fest | 332317 | [332317-the-fat-cat-fest.json](./332317-the-fat-cat-fest.json) |
+| The Fatal Card | 435492 | [435492-the-fatal-card.json](./435492-the-fatal-card.json) |
 | The Fate | 27618 | [27618-the-fate.json](./27618-the-fate.json) |
 | The Fate of Baldr | 211209 | [211209-the-fate-of-baldr.json](./211209-the-fate-of-baldr.json) |
 | The Fate of the Bombiwa | 218075 | [218075-the-fate-of-the-bombiwa.json](./218075-the-fate-of-the-bombiwa.json) |
@@ -11613,6 +11615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Green Book | 311569 | [311569-the-green-book.json](./311569-the-green-book.json) |
 | The Green Hook Fighter | 377075 | [377075-the-green-hook-fighter.json](./377075-the-green-hook-fighter.json) |
 | The Green Hornet: Wheels of Justice | 66022 | [66022-the-green-hornet-wheels-of-justice.json](./66022-the-green-hornet-wheels-of-justice.json) |
+| The Green Inferno: Survival | 435578 | [435578-the-green-inferno-survival.json](./435578-the-green-inferno-survival.json) |
 | The Green Legion | 179776 | [179776-the-green-legion.json](./179776-the-green-legion.json) |
 | The Green Light | 211743 | [211743-the-green-light.json](./211743-the-green-light.json) |
 | The Green Machine | 265992 | [265992-the-green-machine.json](./265992-the-green-machine.json) |
@@ -31074,6 +31077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Track & Field in Barcelona | 48893 | [48893-track-and-field-in-barcelona.json](./48893-track-and-field-in-barcelona.json) |
 | Track & Field: Running Type | 218294 | [218294-track-and-field-running-type.json](./218294-track-and-field-running-type.json) |
 | Track & Field: Throwing Type | 218293 | [218293-track-and-field-throwing-type.json](./218293-track-and-field-throwing-type.json) |
+| Track and Field PR | 435514 | [435514-track-and-field-pr.json](./435514-track-and-field-pr.json) |
 | Track Attack: Changes Everything | 251202 | [251202-track-attack-changes-everything.json](./251202-track-attack-changes-everything.json) |
 | Track Attack! | 25322 | [25322-track-attack.json](./25322-track-attack.json) |
 | Track Craft | 318717 | [318717-track-craft.json](./318717-track-craft.json) |
