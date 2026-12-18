@@ -8304,6 +8304,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pip 4 | 220465 | [220465-pip-4.json](./220465-pip-4.json) |
 | Pip 5 | 221132 | [221132-pip-5.json](./221132-pip-5.json) |
 | Pip 6 | 223269 | [223269-pip-6.json](./223269-pip-6.json) |
+| Pip and the Great Layers | 435485 | [435485-pip-and-the-great-layers.json](./435485-pip-and-the-great-layers.json) |
 | Pip D | 235895 | [235895-pip-d.json](./235895-pip-d.json) |
 | Pip L | 226685 | [226685-pip-l.json](./226685-pip-l.json) |
 | Pip My Dice | 314288 | [314288-pip-my-dice.json](./314288-pip-my-dice.json) |
@@ -14337,7 +14338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Popgoes Reprinted | 238962 | [238962-popgoes-reprinted.json](./238962-popgoes-reprinted.json) |
 | Popgoes: Archives | 238956 | [238956-popgoes-archives.json](./238956-popgoes-archives.json) |
 | Popgoes: Lost Dreams | 250606 | [250606-popgoes-lost-dreams.json](./250606-popgoes-lost-dreams.json) |
-| Popgoes: Lost Love | 416964 | [416964-popgoes-lost-love.json](./416964-popgoes-lost-love.json) |
 | Popgoes: Silent Night | 238958 | [238958-popgoes-silent-night.json](./238958-popgoes-silent-night.json) |
 | PopIdle | 294461 | [294461-popidle.json](./294461-popidle.json) |
 | Popil | 264314 | [264314-popil.json](./264314-popil.json) |
@@ -16733,6 +16733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Private Model | 169229 | [169229-private-model.json](./169229-private-model.json) |
 | Private Nurse | 92791 | [92791-private-nurse.json](./92791-private-nurse.json) |
 | Private Property | 199378 | [199378-private-property.json](./199378-private-property.json) |
+| Private Sales: The Art Market | 435513 | [435513-private-sales-the-art-market.json](./435513-private-sales-the-art-market.json) |
 | Private Ward: VIP Floor - She Was My Nurse | 385821 | [385821-private-ward-vip-floor-she-was-my-nurse.json](./385821-private-ward-vip-floor-she-was-my-nurse.json) |
 | Private: Pornmania | 254545 | [254545-private-pornmania.json](./254545-private-pornmania.json) |
 | Privateer | 269222 | [269222-privateer.json](./269222-privateer.json) |
@@ -18593,6 +18594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Proto Mecha Game | 363906 | [363906-proto-mecha-game.json](./363906-proto-mecha-game.json) |
 | Proto Shooter Lychee | 189820 | [189820-proto-shooter-lychee.json](./189820-proto-shooter-lychee.json) |
 | Proto Sonic | 316601 | [316601-proto-sonic.json](./316601-proto-sonic.json) |
+| Proto Trigger | 435480 | [435480-proto-trigger.json](./435480-proto-trigger.json) |
 | Proto Type | 92885 | [92885-proto-type.json](./92885-proto-type.json) |
 | Proto Zero | 406152 | [406152-proto-zero.json](./406152-proto-zero.json) |
 | Proto_1987_01_IT | 339817 | [339817-proto-1987-01-it.json](./339817-proto-1987-01-it.json) |
