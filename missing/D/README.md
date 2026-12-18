@@ -1842,6 +1842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Jungle | 207194 | [207194-dark-jungle.json](./207194-dark-jungle.json) |
 | Dark Killing | 266967 | [266967-dark-killing.json](./266967-dark-killing.json) |
 | Dark Kingdom | 42317 | [42317-dark-kingdom.json](./42317-dark-kingdom.json) |
+| Dark Kitchen | 436058 | [436058-dark-kitchen.json](./436058-dark-kitchen.json) |
 | Dark Knight | 361965 | [361965-dark-knight.json](./361965-dark-knight.json) |
 | Dark Labyrinth | 348165 | [348165-dark-labyrinth.json](./348165-dark-labyrinth.json) |
 | Dark Lady | 368713 | [368713-dark-lady.json](./368713-dark-lady.json) |
@@ -5680,6 +5681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deck of Treads | 392085 | [392085-deck-of-treads.json](./392085-deck-of-treads.json) |
 | Deck Remover | 295535 | [295535-deck-remover.json](./295535-deck-remover.json) |
 | Deck RX | 180509 | [180509-deck-rx.json](./180509-deck-rx.json) |
+| Deck the Halls | 436055 | [436055-deck-the-halls.json](./436055-deck-the-halls.json) |
 | Deck the Halls, Gieves | 371403 | [371403-deck-the-halls-gieves.json](./371403-deck-the-halls-gieves.json) |
 | Deck the Underhalls | 326803 | [326803-deck-the-underhalls.json](./326803-deck-the-underhalls.json) |
 | Deck vs. Doom | 363175 | [363175-deck-vs-doom.json](./363175-deck-vs-doom.json) |
@@ -6587,6 +6589,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defoliation | 103079 | [103079-defoliation.json](./103079-defoliation.json) |
 | Defoliation | 339509 | [339509-defoliation.json](./339509-defoliation.json) |
 | Deforb | 333464 | [333464-deforb.json](./333464-deforb.json) |
+| Deforest a Planet | 435990 | [435990-deforest-a-planet.json](./435990-deforest-a-planet.json) |
 | Deformed | 244248 | [244248-deformed.json](./244248-deformed.json) |
 | Deformers | 207118 | [207118-deformers.json](./207118-deformers.json) |
 | Deformity | 189854 | [189854-deformity.json](./189854-deformity.json) |
@@ -15491,6 +15494,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dottore and the Spy 2 | 436138 | [436138-dottore-and-the-spy-2.json](./436138-dottore-and-the-spy-2.json) |
 | Dottore and the Spy: Easter Special | 436144 | [436144-dottore-and-the-spy-easter-special.json](./436144-dottore-and-the-spy-easter-special.json) |
 | Dottore and the Spy: Valentine Special | 436143 | [436143-dottore-and-the-spy-valentine-special.json](./436143-dottore-and-the-spy-valentine-special.json) |
+| Dottore and XXII Shadow of the Experiment | 436062 | [436062-dottore-and-xxii-shadow-of-the-experiment.json](./436062-dottore-and-xxii-shadow-of-the-experiment.json) |
+| Dottore and XXII: New Year's Story | 436080 | [436080-dottore-and-xxii-new-years-story.json](./436080-dottore-and-xxii-new-years-story.json) |
 | Dottori-kun | 40099 | [40099-dottori-kun.json](./40099-dottori-kun.json) |
 | Dotty | 265692 | [265692-dotty.json](./265692-dotty.json) |
 | Dotu | 330110 | [330110-dotu.json](./330110-dotu.json) |
@@ -21405,6 +21410,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusty Secrets | 339582 | [339582-dusty-secrets.json](./339582-dusty-secrets.json) |
 | Dusty's Challenge | 359392 | [359392-dustys-challenge.json](./359392-dustys-challenge.json) |
 | Dusty's Sweeping Cleanup | 339584 | [339584-dustys-sweeping-cleanup.json](./339584-dustys-sweeping-cleanup.json) |
+| Dutch | 436082 | [436082-dutch.json](./436082-dutch.json) |
 | Dutch Maximus: Out of the Toy Box | 217004 | [217004-dutch-maximus-out-of-the-toy-box.json](./217004-dutch-maximus-out-of-the-toy-box.json) |
 | Dutch's Chickens | 234541 | [234541-dutchs-chickens.json](./234541-dutchs-chickens.json) |
 | Dutchman's Dash | 358587 | [358587-dutchmans-dash.json](./358587-dutchmans-dash.json) |
