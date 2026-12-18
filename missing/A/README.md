@@ -7950,7 +7950,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Evaders | 94052 | [94052-alien-evaders.json](./94052-alien-evaders.json) |
 | Alien Evolution | 13948 | [13948-alien-evolution.json](./13948-alien-evolution.json) |
 | Alien Evolution | 347457 | [347457-alien-evolution.json](./347457-alien-evolution.json) |
-| Alien Express | 416573 | [416573-alien-express.json](./416573-alien-express.json) |
 | Alien Extraction | 195691 | [195691-alien-extraction.json](./195691-alien-extraction.json) |
 | Alien Fear | 52031 | [52031-alien-fear.json](./52031-alien-fear.json) |
 | Alien Field | 113179 | [113179-alien-field.json](./113179-alien-field.json) |
