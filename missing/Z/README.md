@@ -997,6 +997,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZerA Imperan Intrigue | 97246 | [97246-zera-imperan-intrigue.json](./97246-zera-imperan-intrigue.json) |
 | Zera: Myths Awaken | 115069 | [115069-zera-myths-awaken.json](./115069-zera-myths-awaken.json) |
 | Zera: Other Worlds | 124308 | [124308-zera-other-worlds.json](./124308-zera-other-worlds.json) |
+| Zera: Spooky Adventure | 436413 | [436413-zera-spooky-adventure.json](./436413-zera-spooky-adventure.json) |
 | Zerahypt | 47041 | [47041-zerahypt.json](./47041-zerahypt.json) |
 | Zeramida | 274018 | [274018-zeramida.json](./274018-zeramida.json) |
 | Zereoton Hauntings | 360662 | [360662-zereoton-hauntings.json](./360662-zereoton-hauntings.json) |
@@ -2829,6 +2830,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zuma Deluxe | 20509 | [20509-zuma-deluxe.json](./20509-zuma-deluxe.json) |
 | Zuma Girls | 369564 | [369564-zuma-girls.json](./369564-zuma-girls.json) |
 | Zuma Legend VR | 112381 | [112381-zuma-legend-vr.json](./112381-zuma-legend-vr.json) |
+| Zuma's Revenge with Peggle | 436438 | [436438-zumas-revenge-with-peggle.json](./436438-zumas-revenge-with-peggle.json) |
 | Zuma's Revenge! | 8322 | [8322-zumas-revenge.json](./8322-zumas-revenge.json) |
 | Zumaji Delux | 276546 | [276546-zumaji-delux.json](./276546-zumaji-delux.json) |
 | Zumania: Magic Casual Puzzle | 175813 | [175813-zumania-magic-casual-puzzle.json](./175813-zumania-magic-casual-puzzle.json) |
