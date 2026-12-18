@@ -5237,6 +5237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tessa's Ark | 50753 | [50753-tessas-ark.json](./50753-tessas-ark.json) |
 | Tessa's Fate | 140583 | [140583-tessas-fate.json](./140583-tessas-fate.json) |
 | Tessallation | 62829 | [62829-tessallation.json](./62829-tessallation.json) |
+| Tessel | 436245 | [436245-tessel.json](./436245-tessel.json) |
 | Tessel Run | 391753 | [391753-tessel-run.json](./391753-tessel-run.json) |
 | Tessera | 333113 | [333113-tessera.json](./333113-tessera.json) |
 | Tessera | 435934 | [435934-tessera.json](./435934-tessera.json) |
@@ -13689,6 +13690,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Spell: Tales of Torment | 387768 | [387768-the-last-spell-tales-of-torment.json](./387768-the-last-spell-tales-of-torment.json) |
 | The Last Sphinx ARG | 111473 | [111473-the-last-sphinx-arg.json](./111473-the-last-sphinx-arg.json) |
 | The Last Spin | 298632 | [298632-the-last-spin.json](./298632-the-last-spin.json) |
+| The Last Spire 2 | 436213 | [436213-the-last-spire-2.json](./436213-the-last-spire-2.json) |
 | The Last Squad | 349107 | [349107-the-last-squad.json](./349107-the-last-squad.json) |
 | The Last Stand | 148353 | [148353-the-last-stand.json](./148353-the-last-stand.json) |
 | The Last Stand | 182730 | [182730-the-last-stand.json](./182730-the-last-stand.json) |
@@ -28431,6 +28433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many F*cking Nazis | 396335 | [396335-too-many-f-cking-nazis.json](./396335-too-many-f-cking-nazis.json) |
 | Too many Geckos! | 148127 | [148127-too-many-geckos.json](./148127-too-many-geckos.json) |
 | Too Many Humans | 181014 | [181014-too-many-humans.json](./181014-too-many-humans.json) |
+| Too Many Jellies | 436221 | [436221-too-many-jellies.json](./436221-too-many-jellies.json) |
 | Too Many Kittens | 269839 | [269839-too-many-kittens.json](./269839-too-many-kittens.json) |
 | Too Many Me | 11011 | [11011-too-many-me.json](./11011-too-many-me.json) |
 | Too Many Nights | 315475 | [315475-too-many-nights.json](./315475-too-many-nights.json) |
@@ -34127,6 +34130,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treasure Trolls | 217700 | [217700-treasure-trolls.json](./217700-treasure-trolls.json) |
 | Treasure Trove Through Time | 176282 | [176282-treasure-trove-through-time.json](./176282-treasure-trove-through-time.json) |
 | Treasure-hunting on Sekai Camera | 108135 | [108135-treasure-hunting-on-sekai-camera.json](./108135-treasure-hunting-on-sekai-camera.json) |
+| Treasure's Mine! | 436217 | [436217-treasures-mine.json](./436217-treasures-mine.json) |
 | Treasured | 157736 | [157736-treasured.json](./157736-treasured.json) |
 | TreasureHunter by R.Garfield | 175579 | [175579-treasurehunter-by-r-garfield.json](./175579-treasurehunter-by-r-garfield.json) |
 | Treasurenauts | 27447 | [27447-treasurenauts.json](./27447-treasurenauts.json) |
@@ -37351,6 +37355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two Atmospheric Atrocities | 331685 | [331685-two-atmospheric-atrocities.json](./331685-two-atmospheric-atrocities.json) |
 | Two Bad Fellas | 298215 | [298215-two-bad-fellas.json](./298215-two-bad-fellas.json) |
 | Two Beasts Or Not To Beast! | 396674 | [396674-two-beasts-or-not-to-beast.json](./396674-two-beasts-or-not-to-beast.json) |
+| Two Billion Chimneys | 436220 | [436220-two-billion-chimneys.json](./436220-two-billion-chimneys.json) |
 | Two Bit Hero | 157498 | [157498-two-bit-hero.json](./157498-two-bit-hero.json) |
 | Two Bot's Journey | 56821 | [56821-two-bots-journey.json](./56821-two-bots-journey.json) |
 | Two Brain Sides | 157421 | [157421-two-brain-sides.json](./157421-two-brain-sides.json) |
@@ -37386,6 +37391,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two Handed Mage | 187223 | [187223-two-handed-mage.json](./187223-two-handed-mage.json) |
 | Two Hands Eggs | 276149 | [276149-two-hands-eggs.json](./276149-two-hands-eggs.json) |
 | Two Hands Hospital Assistant Simulator | 370007 | [370007-two-hands-hospital-assistant-simulator.json](./370007-two-hands-hospital-assistant-simulator.json) |
+| Two Happy Geese | 436255 | [436255-two-happy-geese.json](./436255-two-happy-geese.json) |
 | Two Heads of the Coin | 86082 | [86082-two-heads-of-the-coin.json](./86082-two-heads-of-the-coin.json) |
 | Two Hoops | 234317 | [234317-two-hoops.json](./234317-two-hoops.json) |
 | Two Hour Escape Mystery: A Puzzling Voyage | 272902 | [272902-two-hour-escape-mystery-a-puzzling-voyage.json](./272902-two-hour-escape-mystery-a-puzzling-voyage.json) |
