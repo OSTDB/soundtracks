@@ -2136,6 +2136,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa's Christmas Solitaire 2 | 127688 | [127688-santas-christmas-solitaire-2.json](./127688-santas-christmas-solitaire-2.json) |
 | Santa's Christmas Solitaire 3 | 337283 | [337283-santas-christmas-solitaire-3.json](./337283-santas-christmas-solitaire-3.json) |
 | Santa's Christmas Story 2 The Frozen Gift War | 376762 | [376762-santas-christmas-story-2-the-frozen-gift-war.json](./376762-santas-christmas-story-2-the-frozen-gift-war.json) |
+| Santa's Escape | 436451 | [436451-santas-escape.json](./436451-santas-escape.json) |
 | Santa's Factory | 279588 | [279588-santas-factory.json](./279588-santas-factory.json) |
 | Santa's Gift Grab | 272588 | [272588-santas-gift-grab.json](./272588-santas-gift-grab.json) |
 | Santa's Gifts | 225074 | [225074-santas-gifts.json](./225074-santas-gifts.json) |
@@ -6875,6 +6876,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Stars 3D 2 | 381262 | [381262-seven-stars-3d-2.json](./381262-seven-stars-3d-2.json) |
 | Seven Steps to Limbo | 262049 | [262049-seven-steps-to-limbo.json](./262049-seven-steps-to-limbo.json) |
 | Seven Trials of Magic | 285955 | [285955-seven-trials-of-magic.json](./285955-seven-trials-of-magic.json) |
+| Seven Twelve: Tidy Up! Thai Store | 436411 | [436411-seven-twelve-tidy-up-thai-store.json](./436411-seven-twelve-tidy-up-thai-store.json) |
 | Seven Weeks of Cat Monarchy | 59338 | [59338-seven-weeks-of-cat-monarchy.json](./59338-seven-weeks-of-cat-monarchy.json) |
 | Seven Wonders | 216536 | [216536-seven-wonders.json](./216536-seven-wonders.json) |
 | Seven Wonders of St. Clementine | 120944 | [120944-seven-wonders-of-st-clementine.json](./120944-seven-wonders-of-st-clementine.json) |
@@ -13247,6 +13249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sitting Ducks | 210727 | [210727-sitting-ducks.json](./210727-sitting-ducks.json) |
 | Sitting Ducks | 402482 | [402482-sitting-ducks.json](./402482-sitting-ducks.json) |
 | Sitting Ducks | 49428 | [49428-sitting-ducks.json](./49428-sitting-ducks.json) |
+| Situation Contained | 436417 | [436417-situation-contained.json](./436417-situation-contained.json) |
 | Situation Elevator | 97749 | [97749-situation-elevator.json](./97749-situation-elevator.json) |
 | Situation Normal | 236149 | [236149-situation-normal.json](./236149-situation-normal.json) |
 | Situation Outbreak | 91456 | [91456-situation-outbreak.json](./91456-situation-outbreak.json) |
@@ -18523,6 +18526,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sole Light: Cool Puzzle Game | 187789 | [187789-sole-light-cool-puzzle-game.json](./187789-sole-light-cool-puzzle-game.json) |
 | Sole Saga | 211940 | [211940-sole-saga.json](./211940-sole-saga.json) |
 | Sole Seeker | 266429 | [266429-sole-seeker.json](./266429-sole-seeker.json) |
+| Sole Strikers | 436420 | [436420-sole-strikers.json](./436420-sole-strikers.json) |
 | Solebon | 63806 | [63806-solebon.json](./63806-solebon.json) |
 | Solebon Solitaire | 87541 | [87541-solebon-solitaire.json](./87541-solebon-solitaire.json) |
 | Soleil | 259381 | [259381-soleil.json](./259381-soleil.json) |
@@ -29554,6 +29558,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stellar Interface: Stellar Spacecrafts | 243229 | [243229-stellar-interface-stellar-spacecrafts.json](./243229-stellar-interface-stellar-spacecrafts.json) |
 | Stellar Larceny | 309308 | [309308-stellar-larceny.json](./309308-stellar-larceny.json) |
 | Stellar Legacy | 291206 | [291206-stellar-legacy.json](./291206-stellar-legacy.json) |
+| Stellar Mage | 436414 | [436414-stellar-mage.json](./436414-stellar-mage.json) |
 | Stellar Mercenaries | 62773 | [62773-stellar-mercenaries.json](./62773-stellar-mercenaries.json) |
 | Stellar Mess: Operation Kush | 380122 | [380122-stellar-mess-operation-kush.json](./380122-stellar-mess-operation-kush.json) |
 | Stellar Mess: The Princess Conundrum - Chapter 1 | 220504 | [220504-stellar-mess-the-princess-conundrum-chapter-1.json](./220504-stellar-mess-the-princess-conundrum-chapter-1.json) |
@@ -37806,6 +37811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Superman: The New Superman Adventures | 3005 | [3005-superman-the-new-superman-adventures.json](./3005-superman-the-new-superman-adventures.json) |
 | Superman: World's Finest | 112876 | [112876-superman-worlds-finest.json](./112876-superman-worlds-finest.json) |
 | Supermaneuver | 397777 | [397777-supermaneuver.json](./397777-supermaneuver.json) |
+| SupermarCat | 436461 | [436461-supermarcat.json](./436461-supermarcat.json) |
 | Supermarket | 234804 | [234804-supermarket.json](./234804-supermarket.json) |
 | Supermarket | 329556 | [329556-supermarket.json](./329556-supermarket.json) |
 | Supermarket & Clothing Store Simulator | 404258 | [404258-supermarket-and-clothing-store-simulator.json](./404258-supermarket-and-clothing-store-simulator.json) |
