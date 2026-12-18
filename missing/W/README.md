@@ -4417,6 +4417,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wheel Smash | 149352 | [149352-wheel-smash.json](./149352-wheel-smash.json) |
 | Wheel Stars | 236313 | [236313-wheel-stars.json](./236313-wheel-stars.json) |
 | Wheel Up the Hill | 341732 | [341732-wheel-up-the-hill.json](./341732-wheel-up-the-hill.json) |
+| Wheel Wills | 435599 | [435599-wheel-wills.json](./435599-wheel-wills.json) |
 | Wheelbarrow Warrior | 107365 | [107365-wheelbarrow-warrior.json](./107365-wheelbarrow-warrior.json) |
 | Wheelborn | 282222 | [282222-wheelborn.json](./282222-wheelborn.json) |
 | Wheelborne | 359144 | [359144-wheelborne.json](./359144-wheelborne.json) |
