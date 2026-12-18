@@ -7310,6 +7310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Living the Dream | 259763 | [259763-living-the-dream.json](./259763-living-the-dream.json) |
 | Living the Nightmare | 151144 | [151144-living-the-nightmare.json](./151144-living-the-nightmare.json) |
 | Living together with Fox Demon | 159757 | [159757-living-together-with-fox-demon.json](./159757-living-together-with-fox-demon.json) |
+| Living With a Runaway Girl: A Lovey-Dovey Life With Lowkey Gamer High School Girl | 435457 | [435457-living-with-a-runaway-girl-a-lovey-dovey-life-with-lowkey-gamer-high-school-girl.json](./435457-living-with-a-runaway-girl-a-lovey-dovey-life-with-lowkey-gamer-high-school-girl.json) |
 | Living with a Scarecrow | 126263 | [126263-living-with-a-scarecrow.json](./126263-living-with-a-scarecrow.json) |
 | Living with an Elf: A Cozy Forest Retreat | 263195 | [263195-living-with-an-elf-a-cozy-forest-retreat.json](./263195-living-with-an-elf-a-cozy-forest-retreat.json) |
 | Living with Demon Lord chan | 263259 | [263259-living-with-demon-lord-chan.json](./263259-living-with-demon-lord-chan.json) |
