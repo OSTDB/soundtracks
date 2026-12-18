@@ -2525,6 +2525,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unique Ladies | 339873 | [339873-unique-ladies.json](./339873-unique-ladies.json) |
 | Unique Lady | 370345 | [370345-unique-lady.json](./370345-unique-lady.json) |
 | Uniracers | 16743 | [16743-uniracers.json](./16743-uniracers.json) |
+| UniSchool: University Tycoon | 436056 | [436056-unischool-university-tycoon.json](./436056-unischool-university-tycoon.json) |
 | Uniseas | 131555 | [131555-uniseas.json](./131555-uniseas.json) |
 | Unislot | 128572 | [128572-unislot.json](./128572-unislot.json) |
 | Unison League | 38697 | [38697-unison-league.json](./38697-unison-league.json) |
