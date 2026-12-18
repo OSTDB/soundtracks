@@ -1763,6 +1763,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keep the Last Train Running | 434083 | [434083-keep-the-last-train-running.json](./434083-keep-the-last-train-running.json) |
 | Keep the Lights On | 253547 | [253547-keep-the-lights-on.json](./253547-keep-the-lights-on.json) |
 | Keep the Lights On! | 225975 | [225975-keep-the-lights-on.json](./225975-keep-the-lights-on.json) |
+| Keep the Sheep | 435019 | [435019-keep-the-sheep.json](./435019-keep-the-sheep.json) |
 | Keep Them Below | 59037 | [59037-keep-them-below.json](./59037-keep-them-below.json) |
 | Keep This Land | 311548 | [311548-keep-this-land.json](./311548-keep-this-land.json) |
 | Keep Those Bugs Away From The Bomb | 276513 | [276513-keep-those-bugs-away-from-the-bomb.json](./276513-keep-those-bugs-away-from-the-bomb.json) |
@@ -5550,6 +5551,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koe de Asobou! HeartCatch PreCure! | 123342 | [123342-koe-de-asobou-heartcatch-precure.json](./123342-koe-de-asobou-heartcatch-precure.json) |
 | Koe wo Tayori ni SP | 83818 | [83818-koe-wo-tayori-ni-sp.json](./83818-koe-wo-tayori-ni-sp.json) |
 | Koegasuru | 341799 | [341799-koegasuru.json](./341799-koegasuru.json) |
+| Koemane | 435049 | [435049-koemane.json](./435049-koemane.json) |
 | Koen Hunter | 97769 | [97769-koen-hunter.json](./97769-koen-hunter.json) |
 | Koenchu! The Tale of the Voice Actress: You, the Sky, and that Summer | 82714 | [82714-koenchu-the-tale-of-the-voice-actress-you-the-sky-and-that-summer.json](./82714-koenchu-the-tale-of-the-voice-actress-you-the-sky-and-that-summer.json) |
 | Koewotayorini | 90006 | [90006-koewotayorini.json](./90006-koewotayorini.json) |
