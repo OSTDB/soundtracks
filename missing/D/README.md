@@ -621,6 +621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dakkan! Monster no Shima | 253650 | [253650-dakkan-monster-no-shima.json](./253650-dakkan-monster-no-shima.json) |
 | Dakko-chan House | 65234 | [65234-dakko-chan-house.json](./65234-dakko-chan-house.json) |
 | Dakkoshite! Chimpanzee | 67358 | [67358-dakkoshite-chimpanzee.json](./67358-dakkoshite-chimpanzee.json) |
+| Dakota Keys and the Secret of the Ancients | 435017 | [435017-dakota-keys-and-the-secret-of-the-ancients.json](./435017-dakota-keys-and-the-secret-of-the-ancients.json) |
 | Dakota Winchester's Adventures | 90222 | [90222-dakota-winchesters-adventures.json](./90222-dakota-winchesters-adventures.json) |
 | Dakota Winchester's Adventures 2 | 310557 | [310557-dakota-winchesters-adventures-2.json](./310557-dakota-winchesters-adventures-2.json) |
 | Dakota Winchester's Adventures 3 | 310558 | [310558-dakota-winchesters-adventures-3.json](./310558-dakota-winchesters-adventures-3.json) |
@@ -6859,6 +6860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery INC | 211732 | [211732-delivery-inc.json](./211732-delivery-inc.json) |
 | Delivery INC: Large Cargo | 274759 | [274759-delivery-inc-large-cargo.json](./274759-delivery-inc-large-cargo.json) |
 | Delivery Issues | 369017 | [369017-delivery-issues.json](./369017-delivery-issues.json) |
+| Delivery Keeper | 435522 | [435522-delivery-keeper.json](./435522-delivery-keeper.json) |
 | Delivery Kore | 239769 | [239769-delivery-kore.json](./239769-delivery-kore.json) |
 | Delivery Life Simulator | 269262 | [269262-delivery-life-simulator.json](./269262-delivery-life-simulator.json) |
 | Delivery Man | 226005 | [226005-delivery-man.json](./226005-delivery-man.json) |
@@ -8143,6 +8145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desert War 1940-1942 | 129593 | [129593-desert-war-1940-1942.json](./129593-desert-war-1940-1942.json) |
 | Desert War WWII | 224676 | [224676-desert-war-wwii.json](./224676-desert-war-wwii.json) |
 | Desert War: Military Combat Shooter | 376711 | [376711-desert-war-military-combat-shooter.json](./376711-desert-war-military-combat-shooter.json) |
+| Desert Wheel: Last Stop | 435018 | [435018-desert-wheel-last-stop.json](./435018-desert-wheel-last-stop.json) |
 | Desert Witch | 291693 | [291693-desert-witch.json](./291693-desert-witch.json) |
 | Desert Worms | 243851 | [243851-desert-worms.json](./243851-desert-worms.json) |
 | Deserted | 149203 | [149203-deserted.json](./149203-deserted.json) |
@@ -11300,6 +11303,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disappearance: Takeshi. You were right. That Abandoned Village is Too Bad | 283096 | [283096-disappearance-takeshi-you-were-right-that-abandoned-village-is-too-bad.json](./283096-disappearance-takeshi-you-were-right-that-abandoned-village-is-too-bad.json) |
 | Disappeared | 348120 | [348120-disappeared.json](./348120-disappeared.json) |
 | Disarmed | 158866 | [158866-disarmed.json](./158866-disarmed.json) |
+| Disarmed Forces | 435046 | [435046-disarmed-forces.json](./435046-disarmed-forces.json) |
 | Disassembled | 55404 | [55404-disassembled.json](./55404-disassembled.json) |
 | Disassembly 3D | 75660 | [75660-disassembly-3d.json](./75660-disassembly-3d.json) |
 | Disassembly Line | 77161 | [77161-disassembly-line.json](./77161-disassembly-line.json) |
@@ -12050,6 +12054,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disney's The Jungle Book | 204575 | [204575-disneys-the-jungle-book.json](./204575-disneys-the-jungle-book.json) |
 | Disney's The Jungle Book | 204576 | [204576-disneys-the-jungle-book.json](./204576-disneys-the-jungle-book.json) |
 | Disney's The Jungle Book | 204616 | [204616-disneys-the-jungle-book.json](./204616-disneys-the-jungle-book.json) |
+| Disney's The Jungle Book: Key Stage 1 | 435030 | [435030-disneys-the-jungle-book-key-stage-1.json](./435030-disneys-the-jungle-book-key-stage-1.json) |
+| Disney's The Jungle Book: Key Stage 2 | 435032 | [435032-disneys-the-jungle-book-key-stage-2.json](./435032-disneys-the-jungle-book-key-stage-2.json) |
 | Disney's The Lion King | 198801 | [198801-disneys-the-lion-king.json](./198801-disneys-the-lion-king.json) |
 | Disney's The Lion King | 204571 | [204571-disneys-the-lion-king.json](./204571-disneys-the-lion-king.json) |
 | Disney's The Lion King | 204572 | [204572-disneys-the-lion-king.json](./204572-disneys-the-lion-king.json) |
@@ -13384,6 +13390,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doguu Senki: Haou | 77570 | [77570-doguu-senki-haou.json](./77570-doguu-senki-haou.json) |
 | Dogville | 272032 | [272032-dogville.json](./272032-dogville.json) |
 | Dogwalk | 348639 | [348639-dogwalk.json](./348639-dogwalk.json) |
+| Dogwash | 435471 | [435471-dogwash.json](./435471-dogwash.json) |
 | Dogwood | 385448 | [385448-dogwood.json](./385448-dogwood.json) |
 | Dogworld | 142914 | [142914-dogworld.json](./142914-dogworld.json) |
 | DogWorld 3D: My Dalmatian - The Cute Puppy Dog | 71259 | [71259-dogworld-3d-my-dalmatian-the-cute-puppy-dog.json](./71259-dogworld-3d-my-dalmatian-the-cute-puppy-dog.json) |
@@ -17476,6 +17483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drake | 134654 | [134654-drake.json](./134654-drake.json) |
 | Drake | 217467 | [217467-drake.json](./217467-drake.json) |
 | Drake & Josh | 6385 | [6385-drake-and-josh.json](./6385-drake-and-josh.json) |
+| Drake & Josh: Micro Game Madness | 434991 | [434991-drake-and-josh-micro-game-madness.json](./434991-drake-and-josh-micro-game-madness.json) |
 | Drake Hollow | 125630 | [125630-drake-hollow.json](./125630-drake-hollow.json) |
 | Drake of the 99 Dragons | 5815 | [5815-drake-of-the-99-dragons.json](./5815-drake-of-the-99-dragons.json) |
 | Drake's Dungeon | 247804 | [247804-drakes-dungeon.json](./247804-drakes-dungeon.json) |
