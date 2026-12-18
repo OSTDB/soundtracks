@@ -20964,7 +20964,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Watch | 377135 | [377135-the-watch.json](./377135-the-watch.json) |
 | The Watcher | 184139 | [184139-the-watcher.json](./184139-the-watcher.json) |
 | The Watcher | 238515 | [238515-the-watcher.json](./238515-the-watcher.json) |
-| The Watcher | 413734 | [413734-the-watcher.json](./413734-the-watcher.json) |
 | The Watcher's Curse | 304497 | [304497-the-watchers-curse.json](./304497-the-watchers-curse.json) |
 | The Watchers | 122139 | [122139-the-watchers.json](./122139-the-watchers.json) |
 | The Watching Woods: The Friend | 405837 | [405837-the-watching-woods-the-friend.json](./405837-the-watching-woods-the-friend.json) |
