@@ -14754,7 +14754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MiniWorld | 184032 | [184032-miniworld.json](./184032-miniworld.json) |
 | Miniworld Royale | 208969 | [208969-miniworld-royale.json](./208969-miniworld-royale.json) |
 | Mink | 335980 | [335980-mink.json](./335980-mink.json) |
-| Minkle's Masks of Mayhem | 413142 | [413142-minkles-masks-of-mayhem.json](./413142-minkles-masks-of-mayhem.json) |
 | Minky | 246979 | [246979-minky.json](./246979-minky.json) |
 | Minky Momo no Panic Ball | 310519 | [310519-minky-momo-no-panic-ball.json](./310519-minky-momo-no-panic-ball.json) |
 | Minky Monkey | 125525 | [125525-minky-monkey.json](./125525-minky-monkey.json) |
