@@ -9312,6 +9312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chromatron 1, 2, 3, 4: The Complete Collection | 93284 | [93284-chromatron-1-2-3-4-the-complete-collection.json](./93284-chromatron-1-2-3-4-the-complete-collection.json) |
 | Chromatron 2 | 371798 | [371798-chromatron-2.json](./371798-chromatron-2.json) |
 | Chromavaders | 180731 | [180731-chromavaders.json](./180731-chromavaders.json) |
+| Chromavolt | 436275 | [436275-chromavolt.json](./436275-chromavolt.json) |
 | ChromaZone | 316704 | [316704-chromazone.json](./316704-chromazone.json) |
 | Chromb | 316398 | [316398-chromb.json](./316398-chromb.json) |
 | Chrome | 7873 | [7873-chrome.json](./7873-chrome.json) |
@@ -9665,6 +9666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chukcha v Bolshom Gorode | 403576 | [403576-chukcha-v-bolshom-gorode.json](./403576-chukcha-v-bolshom-gorode.json) |
 | Chukgwi | 369102 | [369102-chukgwi.json](./369102-chukgwi.json) |
 | Chulip | 20657 | [20657-chulip.json](./20657-chulip.json) |
+| Chum: Bottom Feeders | 436201 | [436201-chum-bottom-feeders.json](./436201-chum-bottom-feeders.json) |
 | Chumaky | 361042 | [361042-chumaky.json](./361042-chumaky.json) |
 | Chumbo Texas | 335709 | [335709-chumbo-texas.json](./335709-chumbo-texas.json) |
 | Chumbo.Zone | 133899 | [133899-chumbo-zone.json](./133899-chumbo-zone.json) |
@@ -11748,6 +11750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clockwork Ambrosia | 288975 | [288975-clockwork-ambrosia.json](./288975-clockwork-ambrosia.json) |
 | Clockwork Apple | 182934 | [182934-clockwork-apple.json](./182934-clockwork-apple.json) |
 | Clockwork Aquario | 141317 | [141317-clockwork-aquario.json](./141317-clockwork-aquario.json) |
+| Clockwork Bakery | 436277 | [436277-clockwork-bakery.json](./436277-clockwork-bakery.json) |
 | Clockwork Blackout | 400649 | [400649-clockwork-blackout.json](./400649-clockwork-blackout.json) |
 | Clockwork Calamity in Mushroom World | 180886 | [180886-clockwork-calamity-in-mushroom-world.json](./180886-clockwork-calamity-in-mushroom-world.json) |
 | Clockwork Calamity in Mushroom World: What would you do if the time stopped ticking? | 153424 | [153424-clockwork-calamity-in-mushroom-world-what-would-you-do-if-the-time-stopped-ticking.json](./153424-clockwork-calamity-in-mushroom-world-what-would-you-do-if-the-time-stopped-ticking.json) |
@@ -15598,6 +15601,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Consumables | 333324 | [333324-consumables.json](./333324-consumables.json) |
 | Consume | 179514 | [179514-consume.json](./179514-consume.json) |
 | Consume Me | 123255 | [123255-consume-me.json](./123255-consume-me.json) |
+| Consume p/pixelplace | 436241 | [436241-consume-p-pixelplace.json](./436241-consume-p-pixelplace.json) |
 | Consume Thy Flesh: The Pumpkin Smashing Sim | 189137 | [189137-consume-thy-flesh-the-pumpkin-smashing-sim.json](./189137-consume-thy-flesh-the-pumpkin-smashing-sim.json) |
 | Consumed Awakening | 126726 | [126726-consumed-awakening.json](./126726-consumed-awakening.json) |
 | Consumption | 179537 | [179537-consumption.json](./179537-consumption.json) |
@@ -16351,6 +16355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coral Cove | 203975 | [203975-coral-cove.json](./203975-coral-cove.json) |
 | Coral Drive | 192781 | [192781-coral-drive.json](./192781-coral-drive.json) |
 | Coral Island: Multiplayer & Romance | 347857 | [347857-coral-island-multiplayer-and-romance.json](./347857-coral-island-multiplayer-and-romance.json) |
+| Coral Pop | 436278 | [436278-coral-pop.json](./436278-coral-pop.json) |
 | Coral Quest | 164269 | [164269-coral-quest.json](./164269-coral-quest.json) |
 | Coral: A Halo Fan Game | 142245 | [142245-coral-a-halo-fan-game.json](./142245-coral-a-halo-fan-game.json) |
 | Corala: Deity's Loom | 388388 | [388388-corala-deitys-loom.json](./388388-corala-deitys-loom.json) |
@@ -20653,6 +20658,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crymelight | 399408 | [399408-crymelight.json](./399408-crymelight.json) |
 | Crymelight: Tea Party Box | 399436 | [399436-crymelight-tea-party-box.json](./399436-crymelight-tea-party-box.json) |
 | Cryo | 374688 | [374688-cryo.json](./374688-cryo.json) |
+| Cryo Corps | 436264 | [436264-cryo-corps.json](./436264-cryo-corps.json) |
 | Cryodeath VR | 235666 | [235666-cryodeath-vr.json](./235666-cryodeath-vr.json) |
 | CryoFall | 107712 | [107712-cryofall.json](./107712-cryofall.json) |
 | Cryogear | 123302 | [123302-cryogear.json](./123302-cryogear.json) |
