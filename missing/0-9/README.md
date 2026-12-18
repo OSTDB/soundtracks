@@ -2459,6 +2459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3, 2, 1... WordsUp! | 84583 | [84583-3-2-1-wordsup.json](./84583-3-2-1-wordsup.json) |
 | 3, 2, 1...SuperCrash! | 42786 | [42786-3-2-1-supercrash.json](./42786-3-2-1-supercrash.json) |
 | 3,2,1...SuperCrash! + Dr. MiniGames | 409393 | [409393-3-2-1-supercrash-dr-minigames.json](./409393-3-2-1-supercrash-dr-minigames.json) |
+| 3:00 AM | 436231 | [436231-3-00-am.json](./436231-3-00-am.json) |
 | 3:00 AM at The Krusty Krab | 177975 | [177975-3-00-am-at-the-krusty-krab.json](./177975-3-00-am-at-the-krusty-krab.json) |
 | 3:28am | 215861 | [215861-3-28am.json](./215861-3-28am.json) |
 | 3:30 am. at Floater's Cemetery | 184959 | [184959-3-30-am-at-floaters-cemetery.json](./184959-3-30-am-at-floaters-cemetery.json) |
