@@ -976,6 +976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Landstalker | 15072 | [15072-landstalker.json](./15072-landstalker.json) |
 | Landwars | 90175 | [90175-landwars.json](./90175-landwars.json) |
 | Landy Land | 283129 | [283129-landy-land.json](./283129-landy-land.json) |
+| Lane 4: Track and Field Coach Simulator | 436457 | [436457-lane-4-track-and-field-coach-simulator.json](./436457-lane-4-track-and-field-coach-simulator.json) |
 | Lane Drifter | 365901 | [365901-lane-drifter.json](./365901-lane-drifter.json) |
 | Lane Master | 396625 | [396625-lane-master.json](./396625-lane-master.json) |
 | Lane Mastodon vs. the Blubbermen | 59855 | [59855-lane-mastodon-vs-the-blubbermen.json](./59855-lane-mastodon-vs-the-blubbermen.json) |
@@ -2679,6 +2680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leedmees | 20158 | [20158-leedmees.json](./20158-leedmees.json) |
 | Leeds United Club Football | 267889 | [267889-leeds-united-club-football.json](./267889-leeds-united-club-football.json) |
 | Leek Factory Tycoon | 297613 | [297613-leek-factory-tycoon.json](./297613-leek-factory-tycoon.json) |
+| Leek Wars | 436406 | [436406-leek-wars.json](./436406-leek-wars.json) |
 | Leeloo's Talent Agency | 210180 | [210180-leeloos-talent-agency.json](./210180-leeloos-talent-agency.json) |
 | Leen | 204797 | [204797-leen.json](./204797-leen.json) |
 | Leena | 333972 | [333972-leena.json](./333972-leena.json) |
@@ -6674,6 +6676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Guy Adventure | 240439 | [240439-little-guy-adventure.json](./240439-little-guy-adventure.json) |
 | Little Guy in Hell Fighting Demons | 337374 | [337374-little-guy-in-hell-fighting-demons.json](./337374-little-guy-in-hell-fighting-demons.json) |
 | Little H.O.P.E. | 360805 | [360805-little-h-o-p-e.json](./360805-little-h-o-p-e.json) |
+| Little Hamster: Find and Organize | 436456 | [436456-little-hamster-find-and-organize.json](./436456-little-hamster-find-and-organize.json) |
 | Little Harvest | 254783 | [254783-little-harvest.json](./254783-little-harvest.json) |
 | Little Hats | 155880 | [155880-little-hats.json](./155880-little-hats.json) |
 | Little Hawk | 36772 | [36772-little-hawk.json](./36772-little-hawk.json) |
