@@ -315,7 +315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yánhuáng Dàlù | 130150 | [130150-yanhuang-dalu.json](./130150-yanhuang-dalu.json) |
 | Yankai's Triangle | 25950 | [25950-yankais-triangle.json](./25950-yankais-triangle.json) |
 | Yankee Rabbits | 367827 | [367827-yankee-rabbits.json](./367827-yankee-rabbits.json) |
-| Yankii Zuwari | 415034 | [415034-yankii-zuwari.json](./415034-yankii-zuwari.json) |
 | Yanny vs. Laurel | 102705 | [102705-yanny-vs-laurel.json](./102705-yanny-vs-laurel.json) |
 | Yanone: Letter Splatter | 75781 | [75781-yanone-letter-splatter.json](./75781-yanone-letter-splatter.json) |
 | Yanvania 2022 | 227977 | [227977-yanvania-2022.json](./227977-yanvania-2022.json) |
@@ -560,7 +559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yenght | 94258 | [94258-yenght.json](./94258-yenght.json) |
 | Yeolhyeol Kangho W | 215830 | [215830-yeolhyeol-kangho-w.json](./215830-yeolhyeol-kangho-w.json) |
 | Yeolleb Warrior | 187145 | [187145-yeolleb-warrior.json](./187145-yeolleb-warrior.json) |
-| Yeommae | 415339 | [415339-yeommae.json](./415339-yeommae.json) |
 | Yeomna: The Legend of Dongbaek | 152239 | [152239-yeomna-the-legend-of-dongbaek.json](./152239-yeomna-the-legend-of-dongbaek.json) |
 | Yeon-oh and Seo | 265788 | [265788-yeon-oh-and-seo.json](./265788-yeon-oh-and-seo.json) |
 | Yeonghon Gibyeong Lazenca | 321895 | [321895-yeonghon-gibyeong-lazenca.json](./321895-yeonghon-gibyeong-lazenca.json) |
@@ -1869,7 +1867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YTP All-Stars | 370903 | [370903-ytp-all-stars.json](./370903-ytp-all-stars.json) |
 | Yttr | 275766 | [275766-yttr.json](./275766-yttr.json) |
 | Yttrium | 316918 | [316918-yttrium.json](./316918-yttrium.json) |
-| Yttrium X | 415523 | [415523-yttrium-x.json](./415523-yttrium-x.json) |
 | Yu Crossing Animals | 219037 | [219037-yu-crossing-animals.json](./219037-yu-crossing-animals.json) |
 | Yu Escape / Monday | 141467 | [141467-yu-escape-monday.json](./141467-yu-escape-monday.json) |
 | Yu Hayami no American Kids: Eigo de Bikkuri | 293911 | [293911-yu-hayami-no-american-kids-eigo-de-bikkuri.json](./293911-yu-hayami-no-american-kids-eigo-de-bikkuri.json) |
