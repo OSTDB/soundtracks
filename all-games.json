@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T18:05:55.048Z",
-  "total_soundtracks": 4176,
+  "generated_at": "2026-12-18T18:25:57.118Z",
+  "total_soundtracks": 4177,
   "games": [
     {
       "igdb_id": 292844,
@@ -26261,7 +26261,7 @@
         {
           "album_name": "LOVESICK (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Zi7HW0f1b19XyCnrKuOKK",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/lovesick-original-soundtrack/1804333787",
           "album_link_url": ""
         }
       ]
@@ -48191,6 +48191,20 @@
         {
           "album_name": "The Wandering Village (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0fCMMLX7pyPQ8YmUtffOMP",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413734,
+      "game_name": "The Watcher",
+      "game_url": "https://ostdb.net/games/the-watcher",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273509f4b80bf82fcf95add35cb",
+      "albums": [
+        {
+          "album_name": "The Watcher (Original Score)",
+          "spotify_url": "https://open.spotify.com/album/16Sf3AzpaR5PgvdDJoUZLQ",
           "apple_music_url": "",
           "album_link_url": ""
         }
