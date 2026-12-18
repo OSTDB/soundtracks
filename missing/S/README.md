@@ -15672,7 +15672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slots - Pharaoh's Riches | 85386 | [85386-slots-pharaohs-riches.json](./85386-slots-pharaohs-riches.json) |
 | Slots & Daggers | 356904 | [356904-slots-and-daggers.json](./356904-slots-and-daggers.json) |
 | Slots & Diapers | 392541 | [392541-slots-and-diapers.json](./392541-slots-and-diapers.json) |
-| Slots & Skulls | 413379 | [413379-slots-and-skulls.json](./413379-slots-and-skulls.json) |
 | Slots & Slaughter | 411731 | [411731-slots-and-slaughter.json](./411731-slots-and-slaughter.json) |
 | Slots Ancient | 232572 | [232572-slots-ancient.json](./232572-slots-ancient.json) |
 | Slots Casino Game | 267493 | [267493-slots-casino-game.json](./267493-slots-casino-game.json) |
