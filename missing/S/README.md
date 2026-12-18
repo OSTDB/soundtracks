@@ -23042,7 +23042,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spaceruler | 227493 | [227493-spaceruler.json](./227493-spaceruler.json) |
 | Spacerunner | 41070 | [41070-spacerunner.json](./41070-spacerunner.json) |
 | SpacerX: Dome Survivals | 55101 | [55101-spacerx-dome-survivals.json](./55101-spacerx-dome-survivals.json) |
-| Spaces of Mine | 416306 | [416306-spaces-of-mine.json](./416306-spaces-of-mine.json) |
 | SpaceScape | 154871 | [154871-spacescape.json](./154871-spacescape.json) |
 | SpaceSeals | 163655 | [163655-spaceseals.json](./163655-spaceseals.json) |
 | Spacesheep | 356047 | [356047-spacesheep.json](./356047-spacesheep.json) |
@@ -29967,6 +29966,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stick Combat | 57175 | [57175-stick-combat.json](./57175-stick-combat.json) |
 | Stick Combat: Fighting Platformer | 319330 | [319330-stick-combat-fighting-platformer.json](./319330-stick-combat-fighting-platformer.json) |
 | Stick Cricket | 138002 | [138002-stick-cricket.json](./138002-stick-cricket.json) |
+| Stick Cricket | 388050 | [388050-stick-cricket.json](./388050-stick-cricket.json) |
 | Stick Cricket 2 | 238792 | [238792-stick-cricket-2.json](./238792-stick-cricket-2.json) |
 | Stick Cricket Super League | 229878 | [229878-stick-cricket-super-league.json](./229878-stick-cricket-super-league.json) |
 | Stick Death | 70130 | [70130-stick-death.json](./70130-stick-death.json) |
