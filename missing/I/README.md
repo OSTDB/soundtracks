@@ -422,6 +422,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Know This Place..? | 244472 | [244472-i-know-this-place.json](./244472-i-know-this-place.json) |
 | I Know This Place..?: Chapter II | 291780 | [291780-i-know-this-place-chapter-ii.json](./291780-i-know-this-place-chapter-ii.json) |
 | I Know Your Address | 288776 | [288776-i-know-your-address.json](./288776-i-know-your-address.json) |
+| I Lampaclima e la stele climotta | 435696 | [435696-i-lampaclima-e-la-stele-climotta.json](./435696-i-lampaclima-e-la-stele-climotta.json) |
 | I Like Being With You | 236989 | [236989-i-like-being-with-you.json](./236989-i-like-being-with-you.json) |
 | I Like the Flowers | 121801 | [121801-i-like-the-flowers.json](./121801-i-like-the-flowers.json) |
 | I Like Walking Very Much | 126447 | [126447-i-like-walking-very-much.json](./126447-i-like-walking-very-much.json) |
@@ -491,6 +492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Love You, Colonel Sanders! A Finger Lickin' Good Dating Simulator | 122318 | [122318-i-love-you-colonel-sanders-a-finger-lickin-good-dating-simulator.json](./122318-i-love-you-colonel-sanders-a-finger-lickin-good-dating-simulator.json) |
 | I Love You! | 144457 | [144457-i-love-you.json](./144457-i-love-you.json) |
 | I Ludicrus | 14987 | [14987-i-ludicrus.json](./14987-i-ludicrus.json) |
+| I Lunes e la Sfera di Lasifer | 435689 | [435689-i-lunes-e-la-sfera-di-lasifer.json](./435689-i-lunes-e-la-sfera-di-lasifer.json) |
 | I Luv House Pets | 210081 | [210081-i-luv-house-pets.json](./210081-i-luv-house-pets.json) |
 | I made a ... | 158368 | [158368-i-made-a.json](./158368-i-made-a.json) |
 | I Made A Contract with 3 Cute Devils?! | 206949 | [206949-i-made-a-contract-with-3-cute-devils.json](./206949-i-made-a-contract-with-3-cute-devils.json) |
@@ -502,6 +504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Made this Game in 3 Days | 263505 | [263505-i-made-this-game-in-3-days.json](./263505-i-made-this-game-in-3-days.json) |
 | I Made This Game on a Shitty Chromebook | 240092 | [240092-i-made-this-game-on-a-shitty-chromebook.json](./240092-i-made-this-game-on-a-shitty-chromebook.json) |
 | I Maed a Gam3 W1th Z0mb1es 1n it!!!1 | 181112 | [181112-i-maed-a-gam3-w1th-z0mb1es-1n-it-1.json](./181112-i-maed-a-gam3-w1th-z0mb1es-1n-it-1.json) |
+| I Magicanti e i 3 Elementi | 435690 | [435690-i-magicanti-e-i-3-elementi.json](./435690-i-magicanti-e-i-3-elementi.json) |
 | I Magotti e la Pentola Magica | 435686 | [435686-i-magotti-e-la-pentola-magica.json](./435686-i-magotti-e-la-pentola-magica.json) |
 | I Make Saints | 206926 | [206926-i-make-saints.json](./206926-i-make-saints.json) |
 | I Miss the Sunrise | 130895 | [130895-i-miss-the-sunrise.json](./130895-i-miss-the-sunrise.json) |
@@ -547,6 +550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Rented a Boat | 229469 | [229469-i-rented-a-boat.json](./229469-i-rented-a-boat.json) |
 | I ride a Scooter | 117444 | [117444-i-ride-a-scooter.json](./117444-i-ride-a-scooter.json) |
 | I Rizzed Up a Femboy | 382092 | [382092-i-rizzed-up-a-femboy.json](./382092-i-rizzed-up-a-femboy.json) |
+| I Roteò e la Magia dello Specchio | 435691 | [435691-i-roteo-e-la-magia-dello-specchio.json](./435691-i-roteo-e-la-magia-dello-specchio.json) |
 | I Saw a Flying Saucer | 369092 | [369092-i-saw-a-flying-saucer.json](./369092-i-saw-a-flying-saucer.json) |
 | I Saw A Strange Little Man | 301368 | [301368-i-saw-a-strange-little-man.json](./301368-i-saw-a-strange-little-man.json) |
 | I Saw Black Clouds | 145055 | [145055-i-saw-black-clouds.json](./145055-i-saw-black-clouds.json) |
