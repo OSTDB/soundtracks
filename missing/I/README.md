@@ -3357,6 +3357,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In Ukrainian Soil | 241276 | [241276-in-ukrainian-soil.json](./241276-in-ukrainian-soil.json) |
 | In Us | 399437 | [399437-in-us.json](./399437-in-us.json) |
 | In Vein | 181320 | [181320-in-vein.json](./181320-in-vein.json) |
+| In Waiting | 436227 | [436227-in-waiting.json](./436227-in-waiting.json) |
 | In Winter: A New Apartment | 337354 | [337354-in-winter-a-new-apartment.json](./337354-in-winter-a-new-apartment.json) |
 | In Wonderland | 260344 | [260344-in-wonderland.json](./260344-in-wonderland.json) |
 | In Woods | 217140 | [217140-in-woods.json](./217140-in-woods.json) |
@@ -6595,6 +6596,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Nest: Heavy Turret Simulator | 377917 | [377917-iron-nest-heavy-turret-simulator.json](./377917-iron-nest-heavy-turret-simulator.json) |
 | Iron Onslaught | 339917 | [339917-iron-onslaught.json](./339917-iron-onslaught.json) |
 | Iron Order 1919 | 196333 | [196333-iron-order-1919.json](./196333-iron-order-1919.json) |
+| Iron Outpost | 436251 | [436251-iron-outpost.json](./436251-iron-outpost.json) |
 | Iron Phoenix | 47340 | [47340-iron-phoenix.json](./47340-iron-phoenix.json) |
 | Iron Power | 59251 | [59251-iron-power.json](./59251-iron-power.json) |
 | Iron Psycho: Retro | 348543 | [348543-iron-psycho-retro.json](./348543-iron-psycho-retro.json) |
@@ -6642,6 +6644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Tank: The Invasion of Normandy | 19956 | [19956-iron-tank-the-invasion-of-normandy.json](./19956-iron-tank-the-invasion-of-normandy.json) |
 | Iron Throne: Kingdoms | 101518 | [101518-iron-throne-kingdoms.json](./101518-iron-throne-kingdoms.json) |
 | Iron Trackers | 67721 | [67721-iron-trackers.json](./67721-iron-trackers.json) |
+| Iron Trails | 436228 | [436228-iron-trails.json](./436228-iron-trails.json) |
 | Iron Trails: Outlaw Pursuit | 322242 | [322242-iron-trails-outlaw-pursuit.json](./322242-iron-trails-outlaw-pursuit.json) |
 | Iron Village | 325377 | [325377-iron-village.json](./325377-iron-village.json) |
 | Iron Vulture | 132734 | [132734-iron-vulture.json](./132734-iron-vulture.json) |
