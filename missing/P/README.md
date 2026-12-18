@@ -1458,6 +1458,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panic Files: Buried Sanity | 391090 | [391090-panic-files-buried-sanity.json](./391090-panic-files-buried-sanity.json) |
 | Panic Floor!! | 202658 | [202658-panic-floor.json](./202658-panic-floor.json) |
 | Panic House | 248859 | [248859-panic-house.json](./248859-panic-house.json) |
+| Panic House: Awakening | 435143 | [435143-panic-house-awakening.json](./435143-panic-house-awakening.json) |
 | Panic in Nakayoshi World | 42374 | [42374-panic-in-nakayoshi-world.json](./42374-panic-in-nakayoshi-world.json) |
 | Panic in Puzzle World | 358035 | [358035-panic-in-puzzle-world.json](./358035-panic-in-puzzle-world.json) |
 | Panic In Store! | 305692 | [305692-panic-in-store.json](./305692-panic-in-store.json) |
@@ -9962,6 +9963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PIzza Wizard+ | 338632 | [338632-pizza-wizard.json](./338632-pizza-wizard.json) |
 | Pizza Worm | 9079 | [9079-pizza-worm.json](./9079-pizza-worm.json) |
 | PizzaBoy | 319955 | [319955-pizzaboy.json](./319955-pizzaboy.json) |
+| Pizzah! | 435069 | [435069-pizzah.json](./435069-pizzah.json) |
 | Pizzaïolo-Ninja | 374603 | [374603-pizzaiolo-ninja.json](./374603-pizzaiolo-ninja.json) |
 | Pizzakai | 293665 | [293665-pizzakai.json](./293665-pizzakai.json) |
 | PizzaMaker | 362821 | [362821-pizzamaker.json](./362821-pizzamaker.json) |
@@ -19857,6 +19859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pururun! Shizuku-chan: Asonde Tanoshiku Nouryoku Up | 327618 | [327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json](./327618-pururun-shizuku-chan-asonde-tanoshiku-nouryoku-up.json) |
 | Push | 266965 | [266965-push.json](./266965-push.json) |
 | Push | 55799 | [55799-push.json](./55799-push.json) |
+| Push & Crush | 435067 | [435067-push-and-crush.json](./435067-push-and-crush.json) |
 | Push & Plunder | 312669 | [312669-push-and-plunder.json](./312669-push-and-plunder.json) |
 | Push 3D | 341432 | [341432-push-3d.json](./341432-push-3d.json) |
 | Push a Block | 221171 | [221171-push-a-block.json](./221171-push-a-block.json) |
