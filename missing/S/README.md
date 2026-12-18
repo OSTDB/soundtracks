@@ -2110,6 +2110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa Rockstar: Steam Edition | 90562 | [90562-santa-rockstar-steam-edition.json](./90562-santa-rockstar-steam-edition.json) |
 | Santa Run | 281527 | [281527-santa-run.json](./281527-santa-run.json) |
 | Santa Run | 76475 | [76475-santa-run.json](./76475-santa-run.json) |
+| Santa Run: Around the World | 435010 | [435010-santa-run-around-the-world.json](./435010-santa-run-around-the-world.json) |
 | Santa Runner | 111687 | [111687-santa-runner.json](./111687-santa-runner.json) |
 | Santa Scramble | 206664 | [206664-santa-scramble.json](./206664-santa-scramble.json) |
 | Santa Showdown | 141898 | [141898-santa-showdown.json](./141898-santa-showdown.json) |
@@ -8893,6 +8894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shell Kingdom | 185087 | [185087-shell-kingdom.json](./185087-shell-kingdom.json) |
 | Shell of a King | 250961 | [250961-shell-of-a-king.json](./250961-shell-of-a-king.json) |
 | Shell of the Coward | 391236 | [391236-shell-of-the-coward.json](./391236-shell-of-the-coward.json) |
+| Shell Operations | 434995 | [434995-shell-operations.json](./434995-shell-operations.json) |
 | Shell Out | 328047 | [328047-shell-out.json](./328047-shell-out.json) |
 | Shell Out Showdown | 148437 | [148437-shell-out-showdown.json](./148437-shell-out-showdown.json) |
 | Shell Racers | 116463 | [116463-shell-racers.json](./116463-shell-racers.json) |
@@ -13041,6 +13043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sinless | 36004 | [36004-sinless.json](./36004-sinless.json) |
 | Sinless Night | 172943 | [172943-sinless-night.json](./172943-sinless-night.json) |
 | Sinless: Remastered | 197237 | [197237-sinless-remastered.json](./197237-sinless-remastered.json) |
+| Sinnar | 435016 | [435016-sinnar.json](./435016-sinnar.json) |
 | Sinned | 217411 | [217411-sinned.json](./217411-sinned.json) |
 | Sinned Arena | 305111 | [305111-sinned-arena.json](./305111-sinned-arena.json) |
 | Sinner | 118817 | [118817-sinner.json](./118817-sinner.json) |
