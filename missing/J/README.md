@@ -163,7 +163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack and Sara: Educational game | 96646 | [96646-jack-and-sara-educational-game.json](./96646-jack-and-sara-educational-game.json) |
 | Jack and the Beanstalk | 25724 | [25724-jack-and-the-beanstalk.json](./25724-jack-and-the-beanstalk.json) |
 | Jack and the Beanstalk | 394188 | [394188-jack-and-the-beanstalk.json](./394188-jack-and-the-beanstalk.json) |
-| Jack and the Beanstalk | 415377 | [415377-jack-and-the-beanstalk.json](./415377-jack-and-the-beanstalk.json) |
 | Jack and the Beanstalk Jigsaw Puzzle | 163406 | [163406-jack-and-the-beanstalk-jigsaw-puzzle.json](./163406-jack-and-the-beanstalk-jigsaw-puzzle.json) |
 | Jack and the Beanstalk: A Hidden Story | 368037 | [368037-jack-and-the-beanstalk-a-hidden-story.json](./368037-jack-and-the-beanstalk-a-hidden-story.json) |
 | Jack Attack | 24379 | [24379-jack-attack.json](./24379-jack-attack.json) |
@@ -221,7 +220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack Nicklaus' Unlimited Golf & Course Design | 72175 | [72175-jack-nicklaus-unlimited-golf-and-course-design.json](./72175-jack-nicklaus-unlimited-golf-and-course-design.json) |
 | Jack O Lantern | 103144 | [103144-jack-o-lantern.json](./103144-jack-o-lantern.json) |
 | Jack of All Trades | 54133 | [54133-jack-of-all-trades.json](./54133-jack-of-all-trades.json) |
-| Jack of All Tribes | 415579 | [415579-jack-of-all-tribes.json](./415579-jack-of-all-tribes.json) |
 | Jack of All Worlds | 384273 | [384273-jack-of-all-worlds.json](./384273-jack-of-all-worlds.json) |
 | Jack of Clubs | 319394 | [319394-jack-of-clubs.json](./319394-jack-of-clubs.json) |
 | Jack of Skies | 176833 | [176833-jack-of-skies.json](./176833-jack-of-skies.json) |
@@ -915,7 +913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jasper's Dream | 220044 | [220044-jaspers-dream.json](./220044-jaspers-dream.json) |
 | Jasper's Island | 274978 | [274978-jaspers-island.json](./274978-jaspers-island.json) |
 | Jasper's Journeys | 50439 | [50439-jaspers-journeys.json](./50439-jaspers-journeys.json) |
-| JassPro | 415637 | [415637-jasspro.json](./415637-jasspro.json) |
 | Jataí: The Bee | 321710 | [321710-jatai-the-bee.json](./321710-jatai-the-bee.json) |
 | Jaunt | 154382 | [154382-jaunt.json](./154382-jaunt.json) |
 | Java Jim in Square Shaped Trouble | 37069 | [37069-java-jim-in-square-shaped-trouble.json](./37069-java-jim-in-square-shaped-trouble.json) |
@@ -2474,7 +2471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jitaku Keibin | 316645 | [316645-jitaku-keibin.json](./316645-jitaku-keibin.json) |
 | Jith-Win-Yarn | 74164 | [74164-jith-win-yarn.json](./74164-jith-win-yarn.json) |
 | Jitsu Squad | 145440 | [145440-jitsu-squad.json](./145440-jitsu-squad.json) |
-| Jitsuni Hana Nari Sousabuyo -Brother In Arms- | 415559 | [415559-jitsuni-hana-nari-sousabuyo-brother-in-arms.json](./415559-jitsuni-hana-nari-sousabuyo-brother-in-arms.json) |
 | Jitsuroku Oniyome Nikki | 56813 | [56813-jitsuroku-oniyome-nikki.json](./56813-jitsuroku-oniyome-nikki.json) |
 | Jitsuroku Powerful Yakyuuken: Slugger Yamada | 256053 | [256053-jitsuroku-powerful-yakyuuken-slugger-yamada.json](./256053-jitsuroku-powerful-yakyuuken-slugger-yamada.json) |
 | Jitsuryoku!! Pro Yakyuu | 40211 | [40211-jitsuryoku-pro-yakyuu.json](./40211-jitsuryoku-pro-yakyuu.json) |
@@ -4144,7 +4140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JunkMetal | 283818 | [283818-junkmetal.json](./283818-junkmetal.json) |
 | Junko | 286124 | [286124-junko.json](./286124-junko.json) |
 | Junkoid | 215859 | [215859-junkoid.json](./215859-junkoid.json) |
-| Junkpot | 414947 | [414947-junkpot.json](./414947-junkpot.json) |
 | JunkPunk | 180420 | [180420-junkpunk.json](./180420-junkpunk.json) |
 | Junkpunk: Arena | 153856 | [153856-junkpunk-arena.json](./153856-junkpunk-arena.json) |
 | Junkraft | 177211 | [177211-junkraft.json](./177211-junkraft.json) |
@@ -4462,7 +4457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Cause Mobile | 141548 | [141548-just-cause-mobile.json](./141548-just-cause-mobile.json) |
 | Just Chatting | 393228 | [393228-just-chatting.json](./393228-just-chatting.json) |
 | Just Chill Buddhist Sports VR | 221297 | [221297-just-chill-buddhist-sports-vr.json](./221297-just-chill-buddhist-sports-vr.json) |
-| Just Clean Your Room | 415502 | [415502-just-clean-your-room.json](./415502-just-clean-your-room.json) |
 | Just Click the Button | 264738 | [264738-just-click-the-button.json](./264738-just-click-the-button.json) |
 | Just Climb | 286011 | [286011-just-climb.json](./286011-just-climb.json) |
 | Just Colored | 28117 | [28117-just-colored.json](./28117-just-colored.json) |
@@ -4557,7 +4551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Find It: Collector's Edition | 286884 | [286884-just-find-it-collectors-edition.json](./286884-just-find-it-collectors-edition.json) |
 | Just Fishing | 68764 | [68764-just-fishing.json](./68764-just-fishing.json) |
 | Just For Killing Time | 82791 | [82791-just-for-killing-time.json](./82791-just-for-killing-time.json) |
-| Just Forgot to Eat | 415507 | [415507-just-forgot-to-eat.json](./415507-just-forgot-to-eat.json) |
 | Just Futanari | 236899 | [236899-just-futanari.json](./236899-just-futanari.json) |
 | Just Futanari 2 | 365646 | [365646-just-futanari-2.json](./365646-just-futanari-2.json) |
 | Just Futanari 3 | 406450 | [406450-just-futanari-3.json](./406450-just-futanari-3.json) |
@@ -4683,7 +4676,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Waiting Cats | 364863 | [364863-just-waiting-cats.json](./364863-just-waiting-cats.json) |
 | Just Wak and Beats | 233959 | [233959-just-wak-and-beats.json](./233959-just-wak-and-beats.json) |
 | Just Walk | 303603 | [303603-just-walk.json](./303603-just-walk.json) |
-| Just Want to Eat | 415525 | [415525-just-want-to-eat.json](./415525-just-want-to-eat.json) |
 | Just War Trains | 313752 | [313752-just-war-trains.json](./313752-just-war-trains.json) |
 | Just Wing It | 294312 | [294312-just-wing-it.json](./294312-just-wing-it.json) |
 | Just Work | 364788 | [364788-just-work.json](./364788-just-work.json) |
