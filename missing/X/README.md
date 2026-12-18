@@ -178,7 +178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men: Mojo World | 46326 | [46326-x-men-mojo-world.json](./46326-x-men-mojo-world.json) |
 | X-Men: Mutant Academy | 259648 | [259648-x-men-mutant-academy.json](./259648-x-men-mutant-academy.json) |
 | X-Men: Mutant Academy | 4109 | [4109-x-men-mutant-academy.json](./4109-x-men-mutant-academy.json) |
-| X-Men: Mutant Academy 2 - Recompiled | 417031 | [417031-x-men-mutant-academy-2-recompiled.json](./417031-x-men-mutant-academy-2-recompiled.json) |
 | X-Men: Mutant Apocalypse | 42576 | [42576-x-men-mutant-apocalypse.json](./42576-x-men-mutant-apocalypse.json) |
 | X-Men: Mutant Wars | 49887 | [49887-x-men-mutant-wars.json](./49887-x-men-mutant-wars.json) |
 | X-Men: Next Dimension | 4577 | [4577-x-men-next-dimension.json](./4577-x-men-next-dimension.json) |
@@ -430,7 +429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Tactics | 19482 | [19482-x-tactics.json](./19482-x-tactics.json) |
 | X-Team | 127631 | [127631-x-team.json](./127631-x-team.json) |
 | X-Tension | 9317 | [9317-x-tension.json](./9317-x-tension.json) |
-| X-Terminator | 417730 | [417730-x-terminator.json](./417730-x-terminator.json) |
 | X-Town 3D game | 96124 | [96124-x-town-3d-game.json](./96124-x-town-3d-game.json) |
 | X-Treme Express | 44696 | [44696-x-treme-express.json](./44696-x-treme-express.json) |
 | X-treme Quads | 66924 | [66924-x-treme-quads.json](./66924-x-treme-quads.json) |
