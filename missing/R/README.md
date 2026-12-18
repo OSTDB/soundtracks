@@ -1112,6 +1112,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raid over Moscow | 251636 | [251636-raid-over-moscow.json](./251636-raid-over-moscow.json) |
 | Raid Run | 302869 | [302869-raid-run.json](./302869-raid-run.json) |
 | Raid Rush | 355014 | [355014-raid-rush.json](./355014-raid-rush.json) |
+| Raid Squad RPG | 436432 | [436432-raid-squad-rpg.json](./436432-raid-squad-rpg.json) |
 | Raid the Dungeon | 299200 | [299200-raid-the-dungeon.json](./299200-raid-the-dungeon.json) |
 | Raid: World War II | 10403 | [10403-raid-world-war-ii.json](./10403-raid-world-war-ii.json) |
 | Raid! | 171156 | [171156-raid.json](./171156-raid.json) |
@@ -8283,6 +8284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RiftGuard | 365368 | [365368-riftguard.json](./365368-riftguard.json) |
 | Riftinvaders | 363594 | [363594-riftinvaders.json](./363594-riftinvaders.json) |
 | Riftlight | 61222 | [61222-riftlight.json](./61222-riftlight.json) |
+| Riftline | 436418 | [436418-riftline.json](./436418-riftline.json) |
 | Riftnote | 158920 | [158920-riftnote.json](./158920-riftnote.json) |
 | Riftopia | 346234 | [346234-riftopia.json](./346234-riftopia.json) |
 | Rifts: Promise of Power | 6275 | [6275-rifts-promise-of-power.json](./6275-rifts-promise-of-power.json) |
@@ -9581,6 +9583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rob Blanc II: Planet of the Pasteurised Pestilence | 171552 | [171552-rob-blanc-ii-planet-of-the-pasteurised-pestilence.json](./171552-rob-blanc-ii-planet-of-the-pasteurised-pestilence.json) |
 | Rob Blanc III: The Temporal Terrorists | 171553 | [171553-rob-blanc-iii-the-temporal-terrorists.json](./171553-rob-blanc-iii-the-temporal-terrorists.json) |
 | Rob for Two | 179920 | [179920-rob-for-two.json](./179920-rob-for-two.json) |
+| Rob o Bot | 436454 | [436454-rob-o-bot.json](./436454-rob-o-bot.json) |
 | Rob Riches | 159909 | [159909-rob-riches.json](./159909-rob-riches.json) |
 | Rob Run | 416015 | [416015-rob-run.json](./416015-rob-run.json) |
 | Rob Zombie's Spookshow International | 83040 | [83040-rob-zombies-spookshow-international.json](./83040-rob-zombies-spookshow-international.json) |
@@ -12707,6 +12710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rox Fling | 232605 | [232605-rox-fling.json](./232605-rox-fling.json) |
 | Rox II | 315507 | [315507-rox-ii.json](./315507-rox-ii.json) |
 | Rox III | 254996 | [254996-rox-iii.json](./254996-rox-iii.json) |
+| Rox Solid Pro Football | 436422 | [436422-rox-solid-pro-football.json](./436422-rox-solid-pro-football.json) |
 | Roxanne | 382316 | [382316-roxanne.json](./382316-roxanne.json) |
 | Roxanne The Forgotten Path | 365846 | [365846-roxanne-the-forgotten-path.json](./365846-roxanne-the-forgotten-path.json) |
 | Roxie's Reading Fish | 66857 | [66857-roxies-reading-fish.json](./66857-roxies-reading-fish.json) |
@@ -14584,6 +14588,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ryuuteki Gosennen: Dragons of China | 214812 | [214812-ryuuteki-gosennen-dragons-of-china.json](./214812-ryuuteki-gosennen-dragons-of-china.json) |
 | Ryuuyoku no Melodia: Diva With the Blessed Dragonol | 145083 | [145083-ryuuyoku-no-melodia-diva-with-the-blessed-dragonol.json](./145083-ryuuyoku-no-melodia-diva-with-the-blessed-dragonol.json) |
 | Ryza Roads | 135365 | [135365-ryza-roads.json](./135365-ryza-roads.json) |
+| Ryze | 436403 | [436403-ryze.json](./436403-ryze.json) |
 | Ryzer: The Reflectors Path | 187561 | [187561-ryzer-the-reflectors-path.json](./187561-ryzer-the-reflectors-path.json) |
 | Ryzy Nyil | 394292 | [394292-ryzy-nyil.json](./394292-ryzy-nyil.json) |
 | RZR | 340676 | [340676-rzr.json](./340676-rzr.json) |
