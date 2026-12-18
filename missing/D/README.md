@@ -193,6 +193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Da New Guys: Day of the Jackass | 65296 | [65296-da-new-guys-day-of-the-jackass.json](./65296-da-new-guys-day-of-the-jackass.json) |
 | Da Paper Boy | 259017 | [259017-da-paper-boy.json](./259017-da-paper-boy.json) |
 | Da Rock | 332579 | [332579-da-rock.json](./332579-da-rock.json) |
+| Da Rong | 436339 | [436339-da-rong.json](./436339-da-rong.json) |
 | Dà Sānguó Shídài | 347226 | [347226-da-sanguo-shidai.json](./347226-da-sanguo-shidai.json) |
 | Dà Táng Xīyù Jì | 149892 | [149892-da-tang-xiyu-ji.json](./149892-da-tang-xiyu-ji.json) |
 | Da Tutu | 370365 | [370365-da-tutu.json](./370365-da-tutu.json) |
@@ -14969,6 +14970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doomfields | 354929 | [354929-doomfields.json](./354929-doomfields.json) |
 | DoomGals | 202836 | [202836-doomgals.json](./202836-doomgals.json) |
 | Doomies | 253972 | [253972-doomies.json](./253972-doomies.json) |
+| Doomigos | 436329 | [436329-doomigos.json](./436329-doomigos.json) |
 | Dooming The Bar | 308183 | [308183-dooming-the-bar.json](./308183-dooming-the-bar.json) |
 | Doomium | 307817 | [307817-doomium.json](./307817-doomium.json) |
 | Doomium II | 305806 | [305806-doomium-ii.json](./305806-doomium-ii.json) |
