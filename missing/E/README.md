@@ -4784,6 +4784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enter the Gungeon: Collector's Edition | 52985 | [52985-enter-the-gungeon-collectors-edition.json](./52985-enter-the-gungeon-collectors-edition.json) |
 | Enter the Gungeon: Deluxe Edition | 136309 | [136309-enter-the-gungeon-deluxe-edition.json](./136309-enter-the-gungeon-deluxe-edition.json) |
 | Enter the Gungeon: House of the Gundead | 119317 | [119317-enter-the-gungeon-house-of-the-gundead.json](./119317-enter-the-gungeon-house-of-the-gundead.json) |
+| Enter the kOS | 436425 | [436425-enter-the-kos.json](./436425-enter-the-kos.json) |
 | Enter The Lost Chamber | 294005 | [294005-enter-the-lost-chamber.json](./294005-enter-the-lost-chamber.json) |
 | Enter the Matrix | 1003 | [1003-enter-the-matrix.json](./1003-enter-the-matrix.json) |
 | Enter the Moon | 107454 | [107454-enter-the-moon.json](./107454-enter-the-moon.json) |
@@ -5011,6 +5012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epic Blood Quest | 180185 | [180185-epic-blood-quest.json](./180185-epic-blood-quest.json) |
 | Epic Boss Fighter | 242592 | [242592-epic-boss-fighter.json](./242592-epic-boss-fighter.json) |
 | Epic Boss Fighter 2 | 101998 | [101998-epic-boss-fighter-2.json](./101998-epic-boss-fighter-2.json) |
+| Epic Car Factory 2 | 436441 | [436441-epic-car-factory-2.json](./436441-epic-car-factory-2.json) |
 | Epic Card Battle Simulator | 407476 | [407476-epic-card-battle-simulator.json](./407476-epic-card-battle-simulator.json) |
 | Epic Card Game | 56420 | [56420-epic-card-game.json](./56420-epic-card-game.json) |
 | Epic Cards Battle | 34973 | [34973-epic-cards-battle.json](./34973-epic-cards-battle.json) |
@@ -7036,6 +7038,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Euclyca | 158031 | [158031-euclyca.json](./158031-euclyca.json) |
 | EUcraft | 398401 | [398401-eucraft.json](./398401-eucraft.json) |
 | Eudemons Online | 76594 | [76594-eudemons-online.json](./76594-eudemons-online.json) |
+| Eudia of the Sky City | 436404 | [436404-eudia-of-the-sky-city.json](./436404-eudia-of-the-sky-city.json) |
 | Eudora | 184804 | [184804-eudora.json](./184804-eudora.json) |
 | Euexorista | 333820 | [333820-euexorista.json](./333820-euexorista.json) |
 | Eufloria | 7596 | [7596-eufloria.json](./7596-eufloria.json) |
