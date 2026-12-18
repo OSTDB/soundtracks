@@ -968,6 +968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Take Care of the Paperwork | 103455 | [103455-take-care-of-the-paperwork.json](./103455-take-care-of-the-paperwork.json) |
 | Take Care VR | 236507 | [236507-take-care-vr.json](./236507-take-care-vr.json) |
 | Take Care, Out There | 181736 | [181736-take-care-out-there.json](./181736-take-care-out-there.json) |
+| Take Care!!! | 436337 | [436337-take-care.json](./436337-take-care.json) |
 | Take Command: 2nd Manassas | 23144 | [23144-take-command-2nd-manassas.json](./23144-take-command-2nd-manassas.json) |
 | Take Control | 211337 | [211337-take-control.json](./211337-take-control.json) |
 | Take Cover Now | 304754 | [304754-take-cover-now.json](./304754-take-cover-now.json) |
@@ -26737,6 +26738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tip Top Table Tennis | 301537 | [301537-tip-top-table-tennis.json](./301537-tip-top-table-tennis.json) |
 | Tip Top: Don't Fall! | 217814 | [217814-tip-top-dont-fall.json](./217814-tip-top-dont-fall.json) |
 | Tip-Toeing Around an Empty House | 374173 | [374173-tip-toeing-around-an-empty-house.json](./374173-tip-toeing-around-an-empty-house.json) |
+| Tip-Top Tortoise Truck | 436291 | [436291-tip-top-tortoise-truck.json](./436291-tip-top-tortoise-truck.json) |
 | Tip-Up Ice Fishing | 178578 | [178578-tip-up-ice-fishing.json](./178578-tip-up-ice-fishing.json) |
 | Tipping Point | 116050 | [116050-tipping-point.json](./116050-tipping-point.json) |
 | Tippy Pads | 287883 | [287883-tippy-pads.json](./287883-tippy-pads.json) |
@@ -27807,6 +27809,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tokyo Walled City | 402258 | [402258-tokyo-walled-city.json](./402258-tokyo-walled-city.json) |
 | Tokyo Waning Moon | 244567 | [244567-tokyo-waning-moon.json](./244567-tokyo-waning-moon.json) |
 | Tokyo Wars | 66860 | [66860-tokyo-wars.json](./66860-tokyo-wars.json) |
+| Tokyo Wave Rush | 436342 | [436342-tokyo-wave-rush.json](./436342-tokyo-wave-rush.json) |
 | Tokyo Wizard | 106838 | [106838-tokyo-wizard.json](./106838-tokyo-wizard.json) |
 | Tokyo Xanadu | 11455 | [11455-tokyo-xanadu.json](./11455-tokyo-xanadu.json) |
 | Tokyo Xanadu eX+ | 26915 | [26915-tokyo-xanadu-ex.json](./26915-tokyo-xanadu-ex.json) |
