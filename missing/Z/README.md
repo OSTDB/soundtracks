@@ -269,9 +269,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zahmahrel | 365773 | [365773-zahmahrel.json](./365773-zahmahrel.json) |
 | Zai Metajo | 146657 | [146657-zai-metajo.json](./146657-zai-metajo.json) |
 | Zài Mòrì Qiánxī Děngdài Fàngqíng | 115346 | [115346-zai-mori-qianxi-dengdai-fangqing.json](./115346-zai-mori-qianxi-dengdai-fangqing.json) |
-| Zaibaly | 414164 | [414164-zaibaly.json](./414164-zaibaly.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: KanKen DS | 288658 | [288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json](./288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json) |
-| Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: Kanken DS 2 + Jouyou Kanji Jiten | 414611 | [414611-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds-2-jouyou-kanji-jiten.json](./414611-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds-2-jouyou-kanji-jiten.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kyouryoku: Kanken DS Training | 123032 | [123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json](./123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json) |
 | Zàijiàn Duàn Dāo | 395912 | [395912-zaijian-duan-dao.json](./395912-zaijian-duan-dao.json) |
 | Zaijian Eurydice | 403638 | [403638-zaijian-eurydice.json](./403638-zaijian-eurydice.json) |
@@ -494,7 +492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zecha Tactics | 142593 | [142593-zecha-tactics.json](./142593-zecha-tactics.json) |
 | Zector 7 | 299103 | [299103-zector-7.json](./299103-zector-7.json) |
 | Zed | 227650 | [227650-zed.json](./227650-zed.json) |
-| Zed and Zee | 414885 | [414885-zed-and-zee.json](./414885-zed-and-zee.json) |
 | Zed Blade | 39345 | [39345-zed-blade.json](./39345-zed-blade.json) |
 | Zed Patrol | 264185 | [264185-zed-patrol.json](./264185-zed-patrol.json) |
 | Zed Shot | 107041 | [107041-zed-shot.json](./107041-zed-shot.json) |
@@ -1609,7 +1606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zolg | 30529 | [30529-zolg.json](./30529-zolg.json) |
 | Zolo | 272658 | [272658-zolo.json](./272658-zolo.json) |
 | ZOLO: Zombies Only Live Once | 112823 | [112823-zolo-zombies-only-live-once.json](./112823-zolo-zombies-only-live-once.json) |
-| Zolotoj Teljonok | 414633 | [414633-zolotoj-teljonok.json](./414633-zolotoj-teljonok.json) |
 | Zoltan's Curse | 302158 | [302158-zoltans-curse.json](./302158-zoltans-curse.json) |
 | Zolyx | 52202 | [52202-zolyx.json](./52202-zolyx.json) |
 | Zom Mat Taeng | 389927 | [389927-zom-mat-taeng.json](./389927-zom-mat-taeng.json) |
@@ -1813,7 +1809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Defense | 18464 | [18464-zombie-defense.json](./18464-zombie-defense.json) |
 | Zombie Defense | 246752 | [246752-zombie-defense.json](./246752-zombie-defense.json) |
 | Zombie Defense | 271703 | [271703-zombie-defense.json](./271703-zombie-defense.json) |
-| Zombie Defense | 414899 | [414899-zombie-defense.json](./414899-zombie-defense.json) |
 | Zombie Defense HNG | 88353 | [88353-zombie-defense-hng.json](./88353-zombie-defense-hng.json) |
 | Zombie Defense Shelter | 130195 | [130195-zombie-defense-shelter.json](./130195-zombie-defense-shelter.json) |
 | Zombie Defense Squad | 59550 | [59550-zombie-defense-squad.json](./59550-zombie-defense-squad.json) |
@@ -2858,7 +2853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba: Marble Jungle Adventure | 410365 | [410365-zumba-marble-jungle-adventure.json](./410365-zumba-marble-jungle-adventure.json) |
 | Zumba: Soccer Marble League | 364083 | [364083-zumba-soccer-marble-league.json](./364083-zumba-soccer-marble-league.json) |
 | Zumba: The Marble Shooter Tikki Adventure | 329421 | [329421-zumba-the-marble-shooter-tikki-adventure.json](./329421-zumba-the-marble-shooter-tikki-adventure.json) |
-| Zumba: The Pharaoh's Marble Revenge | 414436 | [414436-zumba-the-pharaohs-marble-revenge.json](./414436-zumba-the-pharaohs-marble-revenge.json) |
 | Zumba: Treasure of the Marble Sea | 360243 | [360243-zumba-treasure-of-the-marble-sea.json](./360243-zumba-treasure-of-the-marble-sea.json) |
 | Zumbi Blocks | 32074 | [32074-zumbi-blocks.json](./32074-zumbi-blocks.json) |
 | Zumbi Olé: The Minigame | 390119 | [390119-zumbi-ole-the-minigame.json](./390119-zumbi-ole-the-minigame.json) |
