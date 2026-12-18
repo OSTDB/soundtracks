@@ -387,7 +387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1-2-Dynamic Word Search! | 401355 | [401355-1-2-dynamic-word-search.json](./401355-1-2-dynamic-word-search.json) |
 | 1-2-Exquisite Word Search! | 370593 | [370593-1-2-exquisite-word-search.json](./370593-1-2-exquisite-word-search.json) |
 | 1-2-Fantastic Word Search! | 343493 | [343493-1-2-fantastic-word-search.json](./343493-1-2-fantastic-word-search.json) |
-| 1-2-Splendid Word Search! | 414432 | [414432-1-2-splendid-word-search.json](./414432-1-2-splendid-word-search.json) |
 | 1-2-Swift | 29690 | [29690-1-2-swift.json](./29690-1-2-swift.json) |
 | 1-2-Switch | 26762 | [26762-1-2-switch.json](./26762-1-2-switch.json) |
 | 1-2-Whopping Word Search! | 316806 | [316806-1-2-whopping-word-search.json](./316806-1-2-whopping-word-search.json) |
@@ -1369,7 +1368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 13th House on Halloween | 321454 | [321454-13th-house-on-halloween.json](./321454-13th-house-on-halloween.json) |
 | 13Z: The Zodiac Trials | 301031 | [301031-13z-the-zodiac-trials.json](./301031-13z-the-zodiac-trials.json) |
 | 14 Days With You | 251073 | [251073-14-days-with-you.json](./251073-14-days-with-you.json) |
-| 14 de Septiembre | 414348 | [414348-14-de-septiembre.json](./414348-14-de-septiembre.json) |
 | 14 Locks | 225637 | [225637-14-locks.json](./225637-14-locks.json) |
 | 14 Minesweeper Variants | 203858 | [203858-14-minesweeper-variants.json](./203858-14-minesweeper-variants.json) |
 | 14 Minesweeper Variants 2 | 272869 | [272869-14-minesweeper-variants-2.json](./272869-14-minesweeper-variants-2.json) |
@@ -1704,7 +1702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1x! Space Adventure | 169847 | [169847-1x-space-adventure.json](./169847-1x-space-adventure.json) |
 | 1x1 | 262086 | [262086-1x1.json](./262086-1x1.json) |
 | 1x1 | 328156 | [328156-1x1.json](./328156-1x1.json) |
-| 1x1 Street Football: mini soccer PvP | 414926 | [414926-1x1-street-football-mini-soccer-pvp.json](./414926-1x1-street-football-mini-soccer-pvp.json) |
 | 1x111 | 322853 | [322853-1x111.json](./322853-1x111.json) |
 | 2 | 178139 | [178139-2.json](./178139-2.json) |
 | 2 3 4 Player Games | 125921 | [125921-2-3-4-player-games.json](./125921-2-3-4-player-games.json) |
@@ -2450,7 +2447,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3-Legged Race A | 354400 | [354400-3-legged-race-a.json](./354400-3-legged-race-a.json) |
 | 3-Legged Race B | 354403 | [354403-3-legged-race-b.json](./354403-3-legged-race-b.json) |
 | 3-nen B-Gumi Kinpachi-sensei: Densetsu no Kyoudan ni Tate! | 65022 | [65022-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate.json](./65022-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate.json) |
-| 3-nen B-Gumi Kinpachi-sensei: Densetsu no Kyoudan ni Tate! Kanzenban | 414593 | [414593-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban.json](./414593-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban.json) |
 | 3-pun Tenkatouitsu: Bakumatsu Quiz-hen | 261058 | [261058-3-pun-tenkatouitsu-bakumatsu-quiz-hen.json](./261058-3-pun-tenkatouitsu-bakumatsu-quiz-hen.json) |
 | 3-pun Tenkatouitsu: Higashi Nippon Sengoku Quiz-hen | 261060 | [261060-3-pun-tenkatouitsu-higashi-nippon-sengoku-quiz-hen.json](./261060-3-pun-tenkatouitsu-higashi-nippon-sengoku-quiz-hen.json) |
 | 3-pun Tenkatouitsu: Nishi Nippon Sengoku Quiz-hen | 261061 | [261061-3-pun-tenkatouitsu-nishi-nippon-sengoku-quiz-hen.json](./261061-3-pun-tenkatouitsu-nishi-nippon-sengoku-quiz-hen.json) |
@@ -3146,7 +3142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 408: The Forbidden Room | 166865 | [166865-408-the-forbidden-room.json](./166865-408-the-forbidden-room.json) |
 | 4089: Ghost Within | 11433 | [11433-4089-ghost-within.json](./11433-4089-ghost-within.json) |
 | 4096 | 157721 | [157721-4096.json](./157721-4096.json) |
-| 4096 Space Traders Era | 414799 | [414799-4096-space-traders-era.json](./414799-4096-space-traders-era.json) |
 | 40D40M | 348566 | [348566-40d40m.json](./348566-40d40m.json) |
 | 40oz Bounce | 271968 | [271968-40oz-bounce.json](./271968-40oz-bounce.json) |
 | 41 Days: Minimalist Pandemic Simulator | 183451 | [183451-41-days-minimalist-pandemic-simulator.json](./183451-41-days-minimalist-pandemic-simulator.json) |
@@ -3280,7 +3275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5 Arcade Gems | 51054 | [51054-5-arcade-gems.json](./51054-5-arcade-gems.json) |
 | 5 Bucks for the Bus | 291289 | [291289-5-bucks-for-the-bus.json](./291289-5-bucks-for-the-bus.json) |
 | 5 Card Slingo | 321768 | [321768-5-card-slingo.json](./321768-5-card-slingo.json) |
-| 5 Card Slingo | 414394 | [414394-5-card-slingo.json](./414394-5-card-slingo.json) |
 | 5 Days | 226096 | [226096-5-days.json](./226096-5-days.json) |
 | 5 Days a Stranger | 79139 | [79139-5-days-a-stranger.json](./79139-5-days-a-stranger.json) |
 | 5 Days, Minimum Wage. | 308953 | [308953-5-days-minimum-wage.json](./308953-5-days-minimum-wage.json) |
@@ -4049,7 +4043,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 99 Managers Futsal Edition | 359667 | [359667-99-managers-futsal-edition.json](./359667-99-managers-futsal-edition.json) |
 | 99 Moves | 221991 | [221991-99-moves.json](./221991-99-moves.json) |
 | 99 Nendohan: Eitango Center 1500 | 133254 | [133254-99-nendohan-eitango-center-1500.json](./133254-99-nendohan-eitango-center-1500.json) |
-| 99 Nights In The Apocalypse | 414522 | [414522-99-nights-in-the-apocalypse.json](./414522-99-nights-in-the-apocalypse.json) |
 | 99 no Namida | 66970 | [66970-99-no-namida.json](./66970-99-no-namida.json) |
 | 99 Pixel Cats | 188700 | [188700-99-pixel-cats.json](./188700-99-pixel-cats.json) |
 | 99 Problems | 353316 | [353316-99-problems.json](./353316-99-problems.json) |
