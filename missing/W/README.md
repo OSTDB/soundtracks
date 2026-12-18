@@ -8566,6 +8566,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordies | 192334 | [192334-wordies.json](./192334-wordies.json) |
 | Wordify | 147461 | [147461-wordify.json](./147461-wordify.json) |
 | Wordimagesoundplay | 178180 | [178180-wordimagesoundplay.json](./178180-wordimagesoundplay.json) |
+| WORDING: Word Duel | 436436 | [436436-wording-word-duel.json](./436436-wording-word-duel.json) |
 | Wordish | 187434 | [187434-wordish.json](./187434-wordish.json) |
 | Wordism | 239093 | [239093-wordism.json](./239093-wordism.json) |
 | Wordium | 232195 | [232195-wordium.json](./232195-wordium.json) |
@@ -10561,6 +10562,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wyrd World | 360571 | [360571-wyrd-world.json](./360571-wyrd-world.json) |
 | Wyrdbonds | 365841 | [365841-wyrdbonds.json](./365841-wyrdbonds.json) |
 | Wyrdsong | 214419 | [214419-wyrdsong.json](./214419-wyrdsong.json) |
+| Wyrdtide | 436444 | [436444-wyrdtide.json](./436444-wyrdtide.json) |
 | Wyred | 261764 | [261764-wyred.json](./261764-wyred.json) |
 | Wyrm Climb | 305795 | [305795-wyrm-climb.json](./305795-wyrm-climb.json) |
 | WYRM Plus | 383540 | [383540-wyrm-plus.json](./383540-wyrm-plus.json) |
