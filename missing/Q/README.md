@@ -694,6 +694,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quattro Super Hits | 57619 | [57619-quattro-super-hits.json](./57619-quattro-super-hits.json) |
 | QuattroMan | 367068 | [367068-quattroman.json](./367068-quattroman.json) |
 | Quaver | 109068 | [109068-quaver.json](./109068-quaver.json) |
+| Quaywise | 435507 | [435507-quaywise.json](./435507-quaywise.json) |
 | Quazatron | 23061 | [23061-quazatron.json](./23061-quazatron.json) |
 | Quazzi | 234842 | [234842-quazzi.json](./234842-quazzi.json) |
 | Qub | 362305 | [362305-qub.json](./362305-qub.json) |
@@ -1144,6 +1145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet Evidence: A Detective Mystery Case | 402052 | [402052-quiet-evidence-a-detective-mystery-case.json](./402052-quiet-evidence-a-detective-mystery-case.json) |
 | Quiet Express: Cabin 909 | 366348 | [366348-quiet-express-cabin-909.json](./366348-quiet-express-cabin-909.json) |
 | Quiet Farm | 190450 | [190450-quiet-farm.json](./190450-quiet-farm.json) |
+| Quiet Floors | 435015 | [435015-quiet-floors.json](./435015-quiet-floors.json) |
 | Quiet Godo | 160058 | [160058-quiet-godo.json](./160058-quiet-godo.json) |
 | Quiet Grid | 435758 | [435758-quiet-grid.json](./435758-quiet-grid.json) |
 | Quiet Hour | 415779 | [415779-quiet-hour.json](./415779-quiet-hour.json) |
