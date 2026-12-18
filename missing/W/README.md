@@ -481,6 +481,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walking Simulator | 188052 | [188052-walking-simulator.json](./188052-walking-simulator.json) |
 | Walking Simulator A Month Club (Complete Edition) | 136100 | [136100-walking-simulator-a-month-club-complete-edition.json](./136100-walking-simulator-a-month-club-complete-edition.json) |
 | Walking Steel | 313645 | [313645-walking-steel.json](./313645-walking-steel.json) |
+| Walking Street Survivors | 436210 | [436210-walking-street-survivors.json](./436210-walking-street-survivors.json) |
 | Walking Survival | 366576 | [366576-walking-survival.json](./366576-walking-survival.json) |
 | Walking Tourist | 134935 | [134935-walking-tourist.json](./134935-walking-tourist.json) |
 | Walking War Robots | 59759 | [59759-walking-war-robots.json](./59759-walking-war-robots.json) |
@@ -7155,6 +7156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witches at Summer's End | 225518 | [225518-witches-at-summers-end.json](./225518-witches-at-summers-end.json) |
 | Witches Brew | 120574 | [120574-witches-brew.json](./120574-witches-brew.json) |
 | Witches Craft | 103956 | [103956-witches-craft.json](./103956-witches-craft.json) |
+| Witches Inc. | 436223 | [436223-witches-inc.json](./436223-witches-inc.json) |
 | Witches Legacy: Slumbering Darkness & Dark Throne | 201824 | [201824-witches-legacy-slumbering-darkness-and-dark-throne.json](./201824-witches-legacy-slumbering-darkness-and-dark-throne.json) |
 | Witches Legacy: The Charleston Curse | 60302 | [60302-witches-legacy-the-charleston-curse.json](./60302-witches-legacy-the-charleston-curse.json) |
 | Witches Tavern | 223318 | [223318-witches-tavern.json](./223318-witches-tavern.json) |
