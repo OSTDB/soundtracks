@@ -4156,6 +4156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Édgimon | 287729 | [287729-edgimon.json](./287729-edgimon.json) |
 | Élan | 203825 | [203825-elan.json](./203825-elan.json) |
 | Élan Vital | 114545 | [114545-elan-vital.json](./114545-elan-vital.json) |
+| Équipe Actimel contre les Mégakrasses | 436077 | [436077-equipe-actimel-contre-les-megakrasses.json](./436077-equipe-actimel-contre-les-megakrasses.json) |
 | Été | 118265 | [118265-ete.json](./118265-ete.json) |
 | ​Gooseball Playdate: Plus Slingshot / Spars | 271699 | [271699-gooseball-playdate-plus-slingshot-spars.json](./271699-gooseball-playdate-plus-slingshot-spars.json) |
 | Île d'Or | 335517 | [335517-ile-dor.json](./335517-ile-dor.json) |
@@ -4192,6 +4193,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Última Mensagem 2 | 316171 | [316171-ultima-mensagem-2.json](./316171-ultima-mensagem-2.json) |
 | Ürs | 300433 | [300433-urs.json](./300433-urs.json) |
 | Život Není Krásný: Poslední Exekuce | 401633 | [401633-zivot-neni-krasny-posledni-exekuce.json](./401633-zivot-neni-krasny-posledni-exekuce.json) |
+| Żulionerzy | 436086 | [436086-zulionerzy.json](./436086-zulionerzy.json) |
 | ΔV: Rings of Saturn - Space Furry Edition | 210944 | [210944-v-rings-of-saturn-space-furry-edition.json](./210944-v-rings-of-saturn-space-furry-edition.json) |
 | μ | 232824 | [232824-.json](./232824-.json) |
 | µTanks | 66920 | [66920-tanks.json](./66920-tanks.json) |
