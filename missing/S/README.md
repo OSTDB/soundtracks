@@ -4142,6 +4142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Screen Boy | 364503 | [364503-screen-boy.json](./364503-screen-boy.json) |
 | Screen Bridge | 88152 | [88152-screen-bridge.json](./88152-screen-bridge.json) |
 | Screen Cat | 328023 | [328023-screen-cat.json](./328023-screen-cat.json) |
+| Screen Fish: Desk Water World | 435071 | [435071-screen-fish-desk-water-world.json](./435071-screen-fish-desk-water-world.json) |
 | Screen King | 259181 | [259181-screen-king.json](./259181-screen-king.json) |
 | Screen TRPG | 371119 | [371119-screen-trpg.json](./371119-screen-trpg.json) |
 | Screen VR | 121596 | [121596-screen-vr.json](./121596-screen-vr.json) |
@@ -6754,6 +6755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Set Sail! Arena | 302897 | [302897-set-sail-arena.json](./302897-set-sail-arena.json) |
 | Set with Friends | 319614 | [319614-set-with-friends.json](./319614-set-with-friends.json) |
 | Set Yourself on Fire | 306616 | [306616-set-yourself-on-fire.json](./306616-set-yourself-on-fire.json) |
+| Setan! Survive the Demonic Horde | 435060 | [435060-setan-survive-the-demonic-horde.json](./435060-setan-survive-the-demonic-horde.json) |
 | Setback | 198558 | [198558-setback.json](./198558-setback.json) |
 | Seterra | 130072 | [130072-seterra.json](./130072-seterra.json) |
 | Seth | 278380 | [278380-seth.json](./278380-seth.json) |
@@ -10251,6 +10253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shoot Trip Die | 198414 | [198414-shoot-trip-die.json](./198414-shoot-trip-die.json) |
 | Shoot Up Basketball Pro | 377636 | [377636-shoot-up-basketball-pro.json](./377636-shoot-up-basketball-pro.json) |
 | Shoot Your Friends | 154562 | [154562-shoot-your-friends.json](./154562-shoot-your-friends.json) |
+| Shoot Your Pal | 435056 | [435056-shoot-your-pal.json](./435056-shoot-your-pal.json) |
 | Shoot Yourself With a Rifle | 336531 | [336531-shoot-yourself-with-a-rifle.json](./336531-shoot-yourself-with-a-rifle.json) |
 | Shoot-No-Shoot | 107805 | [107805-shoot-no-shoot.json](./107805-shoot-no-shoot.json) |
 | Shoot-Out | 71588 | [71588-shoot-out.json](./71588-shoot-out.json) |
@@ -16138,6 +16141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Bear | 294939 | [294939-smash-bear.json](./294939-smash-bear.json) |
 | Smash Boats | 147677 | [147677-smash-boats.json](./147677-smash-boats.json) |
 | Smash Boats: Waterlogged Edition | 213658 | [213658-smash-boats-waterlogged-edition.json](./213658-smash-boats-waterlogged-edition.json) |
+| Smash Bones | 435058 | [435058-smash-bones.json](./435058-smash-bones.json) |
 | Smash Bowling 3D | 84881 | [84881-smash-bowling-3d.json](./84881-smash-bowling-3d.json) |
 | Smash Boy Ver.KZ | 106547 | [106547-smash-boy-ver-kz.json](./106547-smash-boy-ver-kz.json) |
 | Smash Bros. Rumble | 210677 | [210677-smash-bros-rumble.json](./210677-smash-bros-rumble.json) |
@@ -18981,6 +18985,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Something a Little Super | 352844 | [352844-something-a-little-super.json](./352844-something-a-little-super.json) |
 | Something Amazing Room | 235411 | [235411-something-amazing-room.json](./235411-something-amazing-room.json) |
 | Something Ate My Alien | 116749 | [116749-something-ate-my-alien.json](./116749-something-ate-my-alien.json) |
+| Something Awful: Static | 435139 | [435139-something-awful-static.json](./435139-something-awful-static.json) |
 | Something Bad is on the Moon | 309207 | [309207-something-bad-is-on-the-moon.json](./309207-something-bad-is-on-the-moon.json) |
 | Something Beautiful | 408372 | [408372-something-beautiful.json](./408372-something-beautiful.json) |
 | Something Dark Beyond The Light | 353871 | [353871-something-dark-beyond-the-light.json](./353871-something-dark-beyond-the-light.json) |
@@ -19101,6 +19106,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Son of the Dragon King | 266027 | [266027-son-of-the-dragon-king.json](./266027-son-of-the-dragon-king.json) |
 | Son of the Lion King | 43589 | [43589-son-of-the-lion-king.json](./43589-son-of-the-lion-king.json) |
 | Son of the Mask | 265638 | [265638-son-of-the-mask.json](./265638-son-of-the-mask.json) |
+| Son of Y | 435057 | [435057-son-of-y.json](./435057-son-of-y.json) |
 | Son Savaşçı | 149374 | [149374-son-savasc.json](./149374-son-savasc.json) |
 | Son Son | 40010 | [40010-son-son.json](./40010-son-son.json) |
 | Son Son II | 37689 | [37689-son-son-ii.json](./37689-son-son-ii.json) |
@@ -31264,6 +31270,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Streamline | 177552 | [177552-streamline.json](./177552-streamline.json) |
 | Streamline | 81180 | [81180-streamline.json](./81180-streamline.json) |
 | Streamonaire | 215310 | [215310-streamonaire.json](./215310-streamonaire.json) |
+| Streams Upon Memories: Dawn of the Fractured Mind | 435136 | [435136-streams-upon-memories-dawn-of-the-fractured-mind.json](./435136-streams-upon-memories-dawn-of-the-fractured-mind.json) |
 | StreamSavers | 160196 | [160196-streamsavers.json](./160196-streamsavers.json) |
 | StreamTeam | 153479 | [153479-streamteam.json](./153479-streamteam.json) |
 | Streamtubers | 370565 | [370565-streamtubers.json](./370565-streamtubers.json) |
