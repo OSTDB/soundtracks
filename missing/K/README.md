@@ -438,7 +438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kakele Online: MMORPG - Bonanza | 265732 | [265732-kakele-online-mmorpg-bonanza.json](./265732-kakele-online-mmorpg-bonanza.json) |
 | Kakenuke Forward to Our Sparking Youth! | 146793 | [146793-kakenuke-forward-to-our-sparking-youth.json](./146793-kakenuke-forward-to-our-sparking-youth.json) |
 | Kakenuke Seishun Sparking!: Limited Edition | 146794 | [146794-kakenuke-seishun-sparking-limited-edition.json](./146794-kakenuke-seishun-sparking-limited-edition.json) |
-| Kakeochi | 415133 | [415133-kakeochi.json](./415133-kakeochi.json) |
 | Kaki Raid | 123745 | [123745-kaki-raid.json](./123745-kaki-raid.json) |
 | Kakikuku Jump! | 234590 | [234590-kakikuku-jump.json](./234590-kakikuku-jump.json) |
 | Kakinoki Shogi | 37968 | [37968-kakinoki-shogi.json](./37968-kakinoki-shogi.json) |
@@ -1576,7 +1575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaya's Prophecy | 317866 | [317866-kayas-prophecy.json](./317866-kayas-prophecy.json) |
 | Kayak Extreme | 209844 | [209844-kayak-extreme.json](./209844-kayak-extreme.json) |
 | Kayak League | 236467 | [236467-kayak-league.json](./236467-kayak-league.json) |
-| Kayak Photography Sim | 415109 | [415109-kayak-photography-sim.json](./415109-kayak-photography-sim.json) |
 | Kayak VR: Mirage | 157244 | [157244-kayak-vr-mirage.json](./157244-kayak-vr-mirage.json) |
 | Kayak VR: Mirage - Soča Valley | 305363 | [305363-kayak-vr-mirage-soca-valley.json](./305363-kayak-vr-mirage-soca-valley.json) |
 | Kayaking | 363097 | [363097-kayaking.json](./363097-kayaking.json) |
@@ -2307,7 +2305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KeyWords | 72079 | [72079-keywords.json](./72079-keywords.json) |
 | Keywords of A Life | 210767 | [210767-keywords-of-a-life.json](./210767-keywords-of-a-life.json) |
 | Keyworker Simulator | 217152 | [217152-keyworker-simulator.json](./217152-keyworker-simulator.json) |
-| Keywraith | 415638 | [415638-keywraith.json](./415638-keywraith.json) |
 | Keziah's Realm | 329100 | [329100-keziahs-realm.json](./329100-keziahs-realm.json) |
 | KFC Kitchen | 334928 | [334928-kfc-kitchen.json](./334928-kfc-kitchen.json) |
 | KFC The Hard Way | 98551 | [98551-kfc-the-hard-way.json](./98551-kfc-the-hard-way.json) |
@@ -2349,7 +2346,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Khodam: The Contract | 320437 | [320437-khodam-the-contract.json](./320437-khodam-the-contract.json) |
 | Khok | 362732 | [362732-khok.json](./362732-khok.json) |
 | Kholat | 7965 | [7965-kholat.json](./7965-kholat.json) |
-| Kholin Echo | 415311 | [415311-kholin-echo.json](./415311-kholin-echo.json) |
 | Khoros | 200516 | [200516-khoros.json](./200516-khoros.json) |
 | Khorus | 257057 | [257057-khorus.json](./257057-khorus.json) |
 | Khorus' Speedy Shit | 261024 | [261024-khorus-speedy-shit.json](./261024-khorus-speedy-shit.json) |
@@ -2434,7 +2430,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kick The Buddy: No Mercy | 413474 | [413474-kick-the-buddy-no-mercy.json](./413474-kick-the-buddy-no-mercy.json) |
 | Kick the Buddy: Remastered | 212447 | [212447-kick-the-buddy-remastered.json](./212447-kick-the-buddy-remastered.json) |
 | Kick the Buddy: Second Kick | 230417 | [230417-kick-the-buddy-second-kick.json](./230417-kick-the-buddy-second-kick.json) |
-| Kick the Piñata! | 415333 | [415333-kick-the-pinata.json](./415333-kick-the-pinata.json) |
 | Kick the Puppet | 112486 | [112486-kick-the-puppet.json](./112486-kick-the-puppet.json) |
 | Kick the Sumo-Smash the Buddy | 106084 | [106084-kick-the-sumo-smash-the-buddy.json](./106084-kick-the-sumo-smash-the-buddy.json) |
 | Kick the Virus | 369905 | [369905-kick-the-virus.json](./369905-kick-the-virus.json) |
@@ -3824,7 +3819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Heroes M | 368685 | [368685-kingdom-heroes-m.json](./368685-kingdom-heroes-m.json) |
 | Kingdom Idle Heart | 272872 | [272872-kingdom-idle-heart.json](./272872-kingdom-idle-heart.json) |
 | Kingdom II: Shadoan | 45920 | [45920-kingdom-ii-shadoan.json](./45920-kingdom-ii-shadoan.json) |
-| Kingdom III: Rising Realms | 415172 | [415172-kingdom-iii-rising-realms.json](./415172-kingdom-iii-rising-realms.json) |
 | Kingdom Imperial Collection | 301195 | [301195-kingdom-imperial-collection.json](./301195-kingdom-imperial-collection.json) |
 | Kingdom Incremental | 247843 | [247843-kingdom-incremental.json](./247843-kingdom-incremental.json) |
 | Kingdom Island HD: Online Virtual World | 175531 | [175531-kingdom-island-hd-online-virtual-world.json](./175531-kingdom-island-hd-online-virtual-world.json) |
@@ -5079,7 +5073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knight's Tour: Logic Puzzles | 56331 | [56331-knights-tour-logic-puzzles.json](./56331-knights-tour-logic-puzzles.json) |
 | Knight's Try | 188435 | [188435-knights-try.json](./188435-knights-try.json) |
 | Knight´s Quest | 379182 | [379182-knight-s-quest.json](./379182-knight-s-quest.json) |
-| Knightbane | 415612 | [415612-knightbane.json](./415612-knightbane.json) |
 | Knightblade | 194900 | [194900-knightblade.json](./194900-knightblade.json) |
 | Knightborn | 292176 | [292176-knightborn.json](./292176-knightborn.json) |
 | Knightcore | 398647 | [398647-knightcore.json](./398647-knightcore.json) |
@@ -5669,7 +5662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koikoi | 105266 | [105266-koikoi.json](./105266-koikoi.json) |
 | KoiKoi Revolution RX | 97850 | [97850-koikoi-revolution-rx.json](./97850-koikoi-revolution-rx.json) |
 | Koino no Kokoro Ikusei Game | 49683 | [49683-koino-no-kokoro-ikusei-game.json](./49683-koino-no-kokoro-ikusei-game.json) |
-| Koinori | 415117 | [415117-koinori.json](./415117-koinori.json) |
 | Koinu de Kururin | 412988 | [412988-koinu-de-kururin.json](./412988-koinu-de-kururin.json) |
 | Koinu to Issho Special | 287267 | [287267-koinu-to-issho-special.json](./287267-koinu-to-issho-special.json) |
 | Koinu to Issho! 2 | 49684 | [49684-koinu-to-issho-2.json](./49684-koinu-to-issho-2.json) |
@@ -5806,7 +5798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Komora: Real World Escape | 167506 | [167506-komora-real-world-escape.json](./167506-komora-real-world-escape.json) |
 | Komorebi | 182409 | [182409-komorebi.json](./182409-komorebi.json) |
 | Komori Fruit Rush | 126633 | [126633-komori-fruit-rush.json](./126633-komori-fruit-rush.json) |
-| Komparet | 415481 | [415481-komparet.json](./415481-komparet.json) |
 | Kompete | 271681 | [271681-kompete.json](./271681-kompete.json) |
 | Komrad | 171774 | [171774-komrad.json](./171774-komrad.json) |
 | Komu | 409598 | [409598-komu.json](./409598-komu.json) |
@@ -6440,7 +6431,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krampus | 427933 | [427933-krampus.json](./427933-krampus.json) |
 | Krampus is Home | 105081 | [105081-krampus-is-home.json](./105081-krampus-is-home.json) |
 | Krampus Kills | 191094 | [191094-krampus-kills.json](./191094-krampus-kills.json) |
-| Krampus of Kirkwall | 415520 | [415520-krampus-of-kirkwall.json](./415520-krampus-of-kirkwall.json) |
 | Krampus Quest | 76674 | [76674-krampus-quest.json](./76674-krampus-quest.json) |
 | Krampus: Night of Horror | 326490 | [326490-krampus-night-of-horror.json](./326490-krampus-night-of-horror.json) |
 | Krampusnacht | 134929 | [134929-krampusnacht.json](./134929-krampusnacht.json) |
@@ -7068,9 +7058,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kuukiyomi 2: Consider It More! - New Era | 135640 | [135640-kuukiyomi-2-consider-it-more-new-era.json](./135640-kuukiyomi-2-consider-it-more-new-era.json) |
 | Kuukiyomi 3: Consider It More and More!! - Father to Son | 147060 | [147060-kuukiyomi-3-consider-it-more-and-more-father-to-son.json](./147060-kuukiyomi-3-consider-it-more-and-more-father-to-son.json) |
 | Kuukiyomi 4: Consider It | 324139 | [324139-kuukiyomi-4-consider-it.json](./324139-kuukiyomi-4-consider-it.json) |
-| Kuukiyomi 4: Consider It - Dire Situations DLC | 415718 | [415718-kuukiyomi-4-consider-it-dire-situations-dlc.json](./415718-kuukiyomi-4-consider-it-dire-situations-dlc.json) |
 | Kuukiyomi 4: Consider It - Nintendo Switch 2 Edition | 378813 | [378813-kuukiyomi-4-consider-it-nintendo-switch-2-edition.json](./378813-kuukiyomi-4-consider-it-nintendo-switch-2-edition.json) |
-| Kuukiyomi 4: Consider It + "Dire Situations" DLC | 415719 | [415719-kuukiyomi-4-consider-it-dire-situations-dlc.json](./415719-kuukiyomi-4-consider-it-dire-situations-dlc.json) |
 | Kuukiyomi: Consider It World - Thailand Ver. | 355970 | [355970-kuukiyomi-consider-it-world-thailand-ver.json](./355970-kuukiyomi-consider-it-world-thailand-ver.json) |
 | Kuukiyomi: Consider It! | 129239 | [129239-kuukiyomi-consider-it.json](./129239-kuukiyomi-consider-it.json) |
 | Kuukiyomi: Consider It! 123 Bundle | 328731 | [328731-kuukiyomi-consider-it-123-bundle.json](./328731-kuukiyomi-consider-it-123-bundle.json) |
