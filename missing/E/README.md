@@ -1814,6 +1814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eggman Hates Furries | 213183 | [213183-eggman-hates-furries.json](./213183-eggman-hates-furries.json) |
 | Eggman no Kazuate Panic! | 261249 | [261249-eggman-no-kazuate-panic.json](./261249-eggman-no-kazuate-panic.json) |
 | Eggman Strikes | 330956 | [330956-eggman-strikes.json](./330956-eggman-strikes.json) |
+| Eggmart | 436054 | [436054-eggmart.json](./436054-eggmart.json) |
 | Eggness | 290587 | [290587-eggness.json](./290587-eggness.json) |
 | Eggnog Incorporated | 142013 | [142013-eggnog-incorporated.json](./142013-eggnog-incorporated.json) |
 | Eggnogg+ | 50288 | [50288-eggnogg.json](./50288-eggnogg.json) |
@@ -4461,6 +4462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endurance Labyrinth | 161707 | [161707-endurance-labyrinth.json](./161707-endurance-labyrinth.json) |
 | Endurance Motorsport Series | 288854 | [288854-endurance-motorsport-series.json](./288854-endurance-motorsport-series.json) |
 | Endurance: Space Action | 143111 | [143111-endurance-space-action.json](./143111-endurance-space-action.json) |
+| Endurant | 436098 | [436098-endurant.json](./436098-endurant.json) |
 | Endure | 171884 | [171884-endure.json](./171884-endure.json) |
 | Endure | 280205 | [280205-endure.json](./280205-endure.json) |
 | Endure | 81037 | [81037-endure.json](./81037-endure.json) |
