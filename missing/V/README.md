@@ -371,7 +371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valhalla, Vikings, Ragnarok! | 404617 | [404617-valhalla-vikings-ragnarok.json](./404617-valhalla-vikings-ragnarok.json) |
 | Valhalla: Awakening of Valkyrie | 214200 | [214200-valhalla-awakening-of-valkyrie.json](./214200-valhalla-awakening-of-valkyrie.json) |
 | Valhalla: Before the War | 12809 | [12809-valhalla-before-the-war.json](./12809-valhalla-before-the-war.json) |
-| Valheim: 1.0 | 417164 | [417164-valheim-1-0.json](./417164-valheim-1-0.json) |
 | Valheim: Ashlands | 300972 | [300972-valheim-ashlands.json](./300972-valheim-ashlands.json) |
 | Valheim: Hearth & Home | 222087 | [222087-valheim-hearth-and-home.json](./222087-valheim-hearth-and-home.json) |
 | Valheim: Mistlands | 227760 | [227760-valheim-mistlands.json](./227760-valheim-mistlands.json) |
@@ -1690,7 +1689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veritas Tales: Witch of the Dark Castle | 399423 | [399423-veritas-tales-witch-of-the-dark-castle.json](./399423-veritas-tales-witch-of-the-dark-castle.json) |
 | Veritex | 81166 | [81166-veritex.json](./81166-veritex.json) |
 | Veritus | 260627 | [260627-veritus.json](./260627-veritus.json) |
-| Verity JE | 417531 | [417531-verity-je.json](./417531-verity-je.json) |
 | Veriventure | 400851 | [400851-veriventure.json](./400851-veriventure.json) |
 | Verjaded | 179512 | [179512-verjaded.json](./179512-verjaded.json) |
 | Verkehrsspiele 1 | 283016 | [283016-verkehrsspiele-1.json](./283016-verkehrsspiele-1.json) |
@@ -2057,7 +2055,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VICCP 2 Core | 244840 | [244840-viccp-2-core.json](./244840-viccp-2-core.json) |
 | Vice City Big Mission Pack | 403800 | [403800-vice-city-big-mission-pack.json](./403800-vice-city-big-mission-pack.json) |
 | Vice City Race | 272392 | [272392-vice-city-race.json](./272392-vice-city-race.json) |
-| Vice Club Simulator | 417145 | [417145-vice-club-simulator.json](./417145-vice-club-simulator.json) |
 | Vice Extended | 414843 | [414843-vice-extended.json](./414843-vice-extended.json) |
 | Vice Grill: Synthwave Survival | 297885 | [297885-vice-grill-synthwave-survival.json](./297885-vice-grill-synthwave-survival.json) |
 | Vice Signalling | 412097 | [412097-vice-signalling.json](./412097-vice-signalling.json) |
@@ -2578,7 +2575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Villainy | 370562 | [370562-villainy.json](./370562-villainy.json) |
 | VilleTown | 31322 | [31322-villetown.json](./31322-villetown.json) |
 | Villion:Code | 387425 | [387425-villion-code.json](./387425-villion-code.json) |
-| Villion:Code - Special Edition | 417362 | [417362-villion-code-special-edition.json](./417362-villion-code-special-edition.json) |
 | Villnoire | 143562 | [143562-villnoire.json](./143562-villnoire.json) |
 | Villwars | 203575 | [203575-villwars.json](./203575-villwars.json) |
 | Vilomah | 215672 | [215672-vilomah.json](./215672-vilomah.json) |
@@ -2602,7 +2598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vincit | 407067 | [407067-vincit.json](./407067-vincit.json) |
 | Vincula | 150275 | [150275-vincula.json](./150275-vincula.json) |
 | Vínculo | 355077 | [355077-vinculo.json](./355077-vinculo.json) |
-| Vinculum | 417644 | [417644-vinculum.json](./417644-vinculum.json) |
 | Vind | 115721 | [115721-vind.json](./115721-vind.json) |
 | Vindefiant | 296366 | [296366-vindefiant.json](./296366-vindefiant.json) |
 | Vindex | 72471 | [72471-vindex.json](./72471-vindex.json) |
@@ -3248,7 +3243,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Visceratum | 132696 | [132696-visceratum.json](./132696-visceratum.json) |
 | Visco Collection | 267789 | [267789-visco-collection.json](./267789-visco-collection.json) |
 | Viscous Realms | 269103 | [269103-viscous-realms.json](./269103-viscous-realms.json) |
-| Vise | 417473 | [417473-vise.json](./417473-vise.json) |
 | Visegunne | 317775 | [317775-visegunne.json](./317775-visegunne.json) |
 | Visible Solar System | 125824 | [125824-visible-solar-system.json](./125824-visible-solar-system.json) |
 | Vision | 313955 | [313955-vision.json](./313955-vision.json) |
@@ -3646,7 +3640,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Islands | 288486 | [288486-void-islands.json](./288486-void-islands.json) |
 | Void Jump VR | 359051 | [359051-void-jump-vr.json](./359051-void-jump-vr.json) |
 | Void Keeper | 294508 | [294508-void-keeper.json](./294508-void-keeper.json) |
-| Void Keeper | 417150 | [417150-void-keeper.json](./417150-void-keeper.json) |
 | Void Lands | 322245 | [322245-void-lands.json](./322245-void-lands.json) |
 | Void Light | 387363 | [387363-void-light.json](./387363-void-light.json) |
 | Void Marauders | 157386 | [157386-void-marauders.json](./157386-void-marauders.json) |
