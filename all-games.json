@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T20:15:57.596Z",
-  "total_soundtracks": 4181,
+  "generated_at": "2026-12-18T20:45:57.737Z",
+  "total_soundtracks": 4182,
   "games": [
     {
       "igdb_id": 292844,
@@ -2348,6 +2348,20 @@
           "album_name": "Anomaly Agent (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/43W7ieSDXe7pAVYh6PIBi1",
           "apple_music_url": "https://music.apple.com/us/album/anomaly-agent-original-game-soundtrack/1721945744",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413274,
+      "game_name": "Another Bible",
+      "game_url": "https://ostdb.net/games/another-bible",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27349fe75359e16f7dba7fa5b90",
+      "albums": [
+        {
+          "album_name": "Another Bible Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3IZWb3FXjhAMlAOlHXBmjA",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
