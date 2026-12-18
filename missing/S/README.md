@@ -2539,6 +2539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saunageddon | 348837 | [348837-saunageddon.json](./348837-saunageddon.json) |
 | Saurian | 19384 | [19384-saurian.json](./19384-saurian.json) |
 | Sauro | 40414 | [40414-sauro.json](./40414-sauro.json) |
+| Saurora | 436297 | [436297-saurora.json](./436297-saurora.json) |
 | Saurusland | 42139 | [42139-saurusland.json](./42139-saurusland.json) |
 | Sausage | 234095 | [234095-sausage.json](./234095-sausage.json) |
 | Sausage Bomber | 56802 | [56802-sausage-bomber.json](./56802-sausage-bomber.json) |
@@ -4724,6 +4725,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seafrog | 215796 | [215796-seafrog.json](./215796-seafrog.json) |
 | Seaglass | 225763 | [225763-seaglass.json](./225763-seaglass.json) |
 | Seaglass | 66312 | [66312-seaglass.json](./66312-seaglass.json) |
+| Seagod Survivors | 436288 | [436288-seagod-survivors.json](./436288-seagod-survivors.json) |
 | Seagull Kart Racing | 258240 | [258240-seagull-kart-racing.json](./258240-seagull-kart-racing.json) |
 | Seagull Simulator: Leiden | 434758 | [434758-seagull-simulator-leiden.json](./434758-seagull-simulator-leiden.json) |
 | Seagull Wars | 286165 | [286165-seagull-wars.json](./286165-seagull-wars.json) |
@@ -8452,6 +8454,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shard Shuffle | 288052 | [288052-shard-shuffle.json](./288052-shard-shuffle.json) |
 | Shard Squad | 323529 | [323529-shard-squad.json](./323529-shard-squad.json) |
 | Shard Squad - Wind Character Pack | 394955 | [394955-shard-squad-wind-character-pack.json](./394955-shard-squad-wind-character-pack.json) |
+| Shard Squad: Onyx Character Pack | 436295 | [436295-shard-squad-onyx-character-pack.json](./436295-shard-squad-onyx-character-pack.json) |
+| Shard Squad: Onyx Rising | 436294 | [436294-shard-squad-onyx-rising.json](./436294-shard-squad-onyx-rising.json) |
 | Shard Storm | 41043 | [41043-shard-storm.json](./41043-shard-storm.json) |
 | Shardbound | 27747 | [27747-shardbound.json](./27747-shardbound.json) |
 | Shardbreakers | 351254 | [351254-shardbreakers.json](./351254-shardbreakers.json) |
@@ -8493,6 +8497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shards Reunited: Kintsugi | 341746 | [341746-shards-reunited-kintsugi.json](./341746-shards-reunited-kintsugi.json) |
 | Shards Reunited: Kintsugi - Expansion Pack | 435398 | [435398-shards-reunited-kintsugi-expansion-pack.json](./435398-shards-reunited-kintsugi-expansion-pack.json) |
 | Shards the Deckbuilder | 97413 | [97413-shards-the-deckbuilder.json](./97413-shards-the-deckbuilder.json) |
+| ShardStriders | 436287 | [436287-shardstriders.json](./436287-shardstriders.json) |
 | Share | 33417 | [33417-share.json](./33417-share.json) |
 | Sharecare You | 150840 | [150840-sharecare-you.json](./150840-sharecare-you.json) |
 | Shared Beauty | 270760 | [270760-shared-beauty.json](./270760-shared-beauty.json) |
@@ -18929,6 +18934,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solo | 28315 | [28315-solo.json](./28315-solo.json) |
 | Solo | 68144 | [68144-solo.json](./68144-solo.json) |
 | Solo Chess | 372985 | [372985-solo-chess.json](./372985-solo-chess.json) |
+| Solo Chudding | 436310 | [436310-solo-chudding.json](./436310-solo-chudding.json) |
 | Solo Crisis | 62975 | [62975-solo-crisis.json](./62975-solo-crisis.json) |
 | Solo Defender | 333110 | [333110-solo-defender.json](./333110-solo-defender.json) |
 | Solo Defender | 389390 | [389390-solo-defender.json](./389390-solo-defender.json) |
@@ -34560,6 +34566,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Buzzy: Star of Eternity | 323902 | [323902-super-buzzy-star-of-eternity.json](./323902-super-buzzy-star-of-eternity.json) |
 | Super Byoon | 270236 | [270236-super-byoon.json](./270236-super-byoon.json) |
 | Super C | 84919 | [84919-super-c.json](./84919-super-c.json) |
+| Super C SNES | 436326 | [436326-super-c-snes.json](./436326-super-c-snes.json) |
 | Super Cabbage Kabumi | 352187 | [352187-super-cabbage-kabumi.json](./352187-super-cabbage-kabumi.json) |
 | Super Cable Boy | 139217 | [139217-super-cable-boy.json](./139217-super-cable-boy.json) |
 | Super Caesars Palace | 9622 | [9622-super-caesars-palace.json](./9622-super-caesars-palace.json) |
