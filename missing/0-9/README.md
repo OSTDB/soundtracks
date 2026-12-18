@@ -665,11 +665,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Doors: Escape from Work | 167806 | [167806-100-doors-escape-from-work.json](./167806-100-doors-escape-from-work.json) |
 | 100 Dragon Cats | 413287 | [413287-100-dragon-cats.json](./413287-100-dragon-cats.json) |
 | 100 Dubai Cats | 334120 | [334120-100-dubai-cats.json](./334120-100-dubai-cats.json) |
-| 100 Dwarf Cats | 416421 | [416421-100-dwarf-cats.json](./416421-100-dwarf-cats.json) |
-| 100 Easter Cats | 416422 | [416422-100-easter-cats.json](./416422-100-easter-cats.json) |
 | 100 Egypt Cats | 304666 | [304666-100-egypt-cats.json](./304666-100-egypt-cats.json) |
 | 100 Factory Cats | 387776 | [387776-100-factory-cats.json](./387776-100-factory-cats.json) |
-| 100 Fairyland Cats | 416423 | [416423-100-fairyland-cats.json](./416423-100-fairyland-cats.json) |
 | 100 Familien Spiele | 91608 | [91608-100-familien-spiele.json](./91608-100-familien-spiele.json) |
 | 100 Fantasy Cats | 315288 | [315288-100-fantasy-cats.json](./315288-100-fantasy-cats.json) |
 | 100 Flaps | 183899 | [183899-100-flaps.json](./183899-100-flaps.json) |
@@ -778,7 +775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 People Said | 83056 | [83056-100-people-said.json](./83056-100-people-said.json) |
 | 100 Percent Star | 45233 | [45233-100-percent-star.json](./45233-100-percent-star.json) |
 | 100 Pet Cats | 387775 | [387775-100-pet-cats.json](./387775-100-pet-cats.json) |
-| 100 Petopia Cats | 416424 | [416424-100-petopia-cats.json](./416424-100-petopia-cats.json) |
 | 100 Pics Quiz | 70890 | [70890-100-pics-quiz.json](./70890-100-pics-quiz.json) |
 | 100 Pirate Cats | 283036 | [283036-100-pirate-cats.json](./283036-100-pirate-cats.json) |
 | 100 Pirate Cats: Extra Content | 288731 | [288731-100-pirate-cats-extra-content.json](./288731-100-pirate-cats-extra-content.json) |
@@ -1228,7 +1224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 11wol Sonyeon | 98427 | [98427-11wol-sonyeon.json](./98427-11wol-sonyeon.json) |
 | 11x11: Soccer Club Manager | 104716 | [104716-11x11-soccer-club-manager.json](./104716-11x11-soccer-club-manager.json) |
 | 12 | 97108 | [97108-12.json](./97108-12.json) |
-| 12 Angry Tests | 416778 | [416778-12-angry-tests.json](./416778-12-angry-tests.json) |
 | 12 Bananas | 151376 | [151376-12-bananas.json](./151376-12-bananas.json) |
 | 12 Bullets to Midnight | 349287 | [349287-12-bullets-to-midnight.json](./349287-12-bullets-to-midnight.json) |
 | 12 Dino Games in 1 | 54970 | [54970-12-dino-games-in-1.json](./54970-12-dino-games-in-1.json) |
@@ -1274,7 +1269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 12 Labours of Hercules XVII: Feathered Fury | 318605 | [318605-12-labours-of-hercules-xvii-feathered-fury.json](./318605-12-labours-of-hercules-xvii-feathered-fury.json) |
 | 12 Labours of Hercules XVIII: Ghost Sheep | 355039 | [355039-12-labours-of-hercules-xviii-ghost-sheep.json](./355039-12-labours-of-hercules-xviii-ghost-sheep.json) |
 | 12 Labours of Hercules XVIII: Ghost Sheep - Collector's Edition | 356770 | [356770-12-labours-of-hercules-xviii-ghost-sheep-collectors-edition.json](./356770-12-labours-of-hercules-xviii-ghost-sheep-collectors-edition.json) |
-| 12 Labours of Hercules XX: Hold My Gold - Collector's Edition | 416479 | [416479-12-labours-of-hercules-xx-hold-my-gold-collectors-edition.json](./416479-12-labours-of-hercules-xx-hold-my-gold-collectors-edition.json) |
 | 12 Locks and Keys | 160118 | [160118-12-locks-and-keys.json](./160118-12-locks-and-keys.json) |
 | 12 Locks: Plasticine Room | 308527 | [308527-12-locks-plasticine-room.json](./308527-12-locks-plasticine-room.json) |
 | 12 MiniBattles | 139356 | [139356-12-minibattles.json](./139356-12-minibattles.json) |
@@ -1726,7 +1720,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 Cubes 1 Ball | 107206 | [107206-2-cubes-1-ball.json](./107206-2-cubes-1-ball.json) |
 | 2 Days to Vegas | 27751 | [27751-2-days-to-vegas.json](./27751-2-days-to-vegas.json) |
 | 2 Disney Games: Disney Sports Skateboarding + Disney Sports Football | 147310 | [147310-2-disney-games-disney-sports-skateboarding-disney-sports-football.json](./147310-2-disney-games-disney-sports-skateboarding-disney-sports-football.json) |
-| 2 Disney Games: Phineas and Ferb + Phineas and Ferb Ride Again | 416337 | [416337-2-disney-games-phineas-and-ferb-phineas-and-ferb-ride-again.json](./416337-2-disney-games-phineas-and-ferb-phineas-and-ferb-ride-again.json) |
 | 2 Étoiles sont nées | 413264 | [413264-2-etoiles-sont-nees.json](./413264-2-etoiles-sont-nees.json) |
 | 2 Expensive 2 Break | 95023 | [95023-2-expensive-2-break.json](./95023-2-expensive-2-break.json) |
 | 2 Fast 2 Furious | 222122 | [222122-2-fast-2-furious.json](./222122-2-fast-2-furious.json) |
@@ -1906,7 +1899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 20 Squares | 92974 | [92974-20-squares.json](./92974-20-squares.json) |
 | 20 Stone sling | 27226 | [27226-20-stone-sling.json](./27226-20-stone-sling.json) |
 | 20 Tons | 83140 | [83140-20-tons.json](./83140-20-tons.json) |
-| 20 Trials to Heaven | 416104 | [416104-20-trials-to-heaven.json](./416104-20-trials-to-heaven.json) |
 | 20 Useless Apps | 243962 | [243962-20-useless-apps.json](./243962-20-useless-apps.json) |
 | 20 Words // 20 Seconds | 280751 | [280751-20-words-20-seconds.json](./280751-20-words-20-seconds.json) |
 | 20,000 Leagues Above the Clouds | 61726 | [61726-20-000-leagues-above-the-clouds.json](./61726-20-000-leagues-above-the-clouds.json) |
@@ -2050,7 +2042,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2048 Infinite: The Circle of Fifths | 61286 | [61286-2048-infinite-the-circle-of-fifths.json](./61286-2048-infinite-the-circle-of-fifths.json) |
 | 2048 Knight | 57437 | [57437-2048-knight.json](./57437-2048-knight.json) |
 | 2048 Maniac | 317633 | [317633-2048-maniac.json](./317633-2048-maniac.json) |
-| 2048 Nexus | 416195 | [416195-2048-nexus.json](./416195-2048-nexus.json) |
 | 2048 Numbers Mania | 233515 | [233515-2048-numbers-mania.json](./233515-2048-numbers-mania.json) |
 | 2048 Plus | 113347 | [113347-2048-plus.json](./113347-2048-plus.json) |
 | 2048 Pool | 264475 | [264475-2048-pool.json](./264475-2048-pool.json) |
@@ -2463,7 +2454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3-K Trivia | 100108 | [100108-3-k-trivia.json](./100108-3-k-trivia.json) |
 | 3-Legged Race A | 354400 | [354400-3-legged-race-a.json](./354400-3-legged-race-a.json) |
 | 3-Legged Race B | 354403 | [354403-3-legged-race-b.json](./354403-3-legged-race-b.json) |
-| 3-Letter Competitive Crossword | 416745 | [416745-3-letter-competitive-crossword.json](./416745-3-letter-competitive-crossword.json) |
 | 3-nen B-Gumi Kinpachi-sensei: Densetsu no Kyoudan ni Tate! | 65022 | [65022-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate.json](./65022-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate.json) |
 | 3-nen B-Gumi Kinpachi-sensei: Densetsu no Kyoudan ni Tate! Kanzenban | 414593 | [414593-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban.json](./414593-3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban.json) |
 | 3-pun Tenkatouitsu: Bakumatsu Quiz-hen | 261058 | [261058-3-pun-tenkatouitsu-bakumatsu-quiz-hen.json](./261058-3-pun-tenkatouitsu-bakumatsu-quiz-hen.json) |
@@ -3160,7 +3150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 404 Shinigami | 176753 | [176753-404-shinigami.json](./176753-404-shinigami.json) |
 | 404 Survivor | 390894 | [390894-404-survivor.json](./390894-404-survivor.json) |
 | 404: Game Not Found | 379456 | [379456-404-game-not-found.json](./379456-404-game-not-found.json) |
-| 404: The Absent God | 416093 | [416093-404-the-absent-god.json](./416093-404-the-absent-god.json) |
 | 408: The Forbidden Room | 166865 | [166865-408-the-forbidden-room.json](./166865-408-the-forbidden-room.json) |
 | 4089: Ghost Within | 11433 | [11433-4089-ghost-within.json](./11433-4089-ghost-within.json) |
 | 4096 | 157721 | [157721-4096.json](./157721-4096.json) |
@@ -3373,7 +3362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5-nin no Koi Prince: Himitsu no Keiyaku Kekkon | 60150 | [60150-5-nin-no-koi-prince-himitsu-no-keiyaku-kekkon.json](./60150-5-nin-no-koi-prince-himitsu-no-keiyaku-kekkon.json) |
 | 5-Star | 298942 | [298942-5-star.json](./298942-5-star.json) |
 | 5-Star 1000 Top Rated | 91008 | [91008-5-star-1000-top-rated.json](./91008-5-star-1000-top-rated.json) |
-| 5-Star Taxi | 415875 | [415875-5-star-taxi.json](./415875-5-star-taxi.json) |
 | 5-Step Steve | 251585 | [251585-5-step-steve.json](./251585-5-step-steve.json) |
 | 5:48AM | 277038 | [277038-5-48am.json](./277038-5-48am.json) |
 | 5.0 | 230142 | [230142-5-0.json](./230142-5-0.json) |
@@ -3712,7 +3700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 768^2 | 271238 | [271238-768-2.json](./271238-768-2.json) |
 | 77 Oleander Avenue Ghost House Investigation | 205674 | [205674-77-oleander-avenue-ghost-house-investigation.json](./205674-77-oleander-avenue-ghost-house-investigation.json) |
 | 77: Beyond the Milky Way | 58053 | [58053-77-beyond-the-milky-way.json](./58053-77-beyond-the-milky-way.json) |
-| 771 | 416809 | [416809-771.json](./416809-771.json) |
 | 774 Deaths | 214862 | [214862-774-deaths.json](./214862-774-deaths.json) |
 | 7743 | 412624 | [412624-7743.json](./412624-7743.json) |
 | 777 Lucky Bingo | 247305 | [247305-777-lucky-bingo.json](./247305-777-lucky-bingo.json) |
@@ -4011,7 +3998,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9-nine-: New Episode | 194644 | [194644-9-nine-new-episode.json](./194644-9-nine-new-episode.json) |
 | 9: Nine | 191963 | [191963-9-nine.json](./191963-9-nine.json) |
 | 9: The Dark Side of Notre Dame | 63776 | [63776-9-the-dark-side-of-notre-dame.json](./63776-9-the-dark-side-of-notre-dame.json) |
-| 9: The Dark Side of Notre Dame - Collector's Edition | 416852 | [416852-9-the-dark-side-of-notre-dame-collectors-edition.json](./416852-9-the-dark-side-of-notre-dame-collectors-edition.json) |
 | 9: The Last Resort | 92783 | [92783-9-the-last-resort.json](./92783-9-the-last-resort.json) |
 | 9:05 | 204205 | [204205-9-05.json](./204205-9-05.json) |
 | 9:05 | 79451 | [79451-9-05.json](./79451-9-05.json) |
@@ -4146,7 +4132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Āsh | 408828 | [408828-ash.json](./408828-ash.json) |
 | Čendovy Patálie | 243439 | [243439-cendovy-patalie.json](./243439-cendovy-patalie.json) |
 | Çimen Adventures: Story Teller | 338528 | [338528-cimen-adventures-story-teller.json](./338528-cimen-adventures-story-teller.json) |
-| Čtyřka | 416576 | [416576-ctyrka.json](./416576-ctyrka.json) |
 | ​Cubeetle: Game of Creation | 179877 | [179877-cubeetle-game-of-creation.json](./179877-cubeetle-game-of-creation.json) |
 | ​Dechika: Island of Love and Bonds | 374119 | [374119-dechika-island-of-love-and-bonds.json](./374119-dechika-island-of-love-and-bonds.json) |
 | Đồng CỎ Lau: The Reed Field | 366138 | [366138-ong-co-lau-the-reed-field.json](./366138-ong-co-lau-the-reed-field.json) |
