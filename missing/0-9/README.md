@@ -280,6 +280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 001 Earth | 191250 | [191250-001-earth.json](./191250-001-earth.json) |
 | 005 | 38521 | [38521-005.json](./38521-005.json) |
 | 007 Charles 2 | 349891 | [349891-007-charles-2.json](./349891-007-charles-2.json) |
+| 007 First Light: Crown of Aleph | 436426 | [436426-007-first-light-crown-of-aleph.json](./436426-007-first-light-crown-of-aleph.json) |
 | 007 First Light: Deluxe Edition | 405431 | [405431-007-first-light-deluxe-edition.json](./405431-007-first-light-deluxe-edition.json) |
 | 007 First Light: Desert Explorer | 404669 | [404669-007-first-light-desert-explorer.json](./404669-007-first-light-desert-explorer.json) |
 | 007 First Light: Gentleman Operator | 404672 | [404672-007-first-light-gentleman-operator.json](./404672-007-first-light-gentleman-operator.json) |
