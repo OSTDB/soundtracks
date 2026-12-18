@@ -3082,6 +3082,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FarmingCat | 204369 | [204369-farmingcat.json](./204369-farmingcat.json) |
 | Farmington Tales | 44093 | [44093-farmington-tales.json](./44093-farmington-tales.json) |
 | Farmington Tales 2: Winter Crop | 294225 | [294225-farmington-tales-2-winter-crop.json](./294225-farmington-tales-2-winter-crop.json) |
+| Farmion | 436446 | [436446-farmion.json](./436446-farmion.json) |
 | Farmistic | 224263 | [224263-farmistic.json](./224263-farmistic.json) |
 | Farmland Realm | 203990 | [203990-farmland-realm.json](./203990-farmland-realm.json) |
 | Farmnana Defence | 404863 | [404863-farmnana-defence.json](./404863-farmnana-defence.json) |
@@ -10250,6 +10251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Clubs | 306056 | [306056-football-clubs.json](./306056-football-clubs.json) |
 | Football Coach the Game 2022 | 167482 | [167482-football-coach-the-game-2022.json](./167482-football-coach-the-game-2022.json) |
 | Football Coach: College Dynasty | 219314 | [219314-football-coach-college-dynasty.json](./219314-football-coach-college-dynasty.json) |
+| Football Commissioner | 436452 | [436452-football-commissioner.json](./436452-football-commissioner.json) |
 | Football Crazy Challenge | 84258 | [84258-football-crazy-challenge.json](./84258-football-crazy-challenge.json) |
 | Football Cup 2021 | 147253 | [147253-football-cup-2021.json](./147253-football-cup-2021.json) |
 | Football Cup 2022 | 187296 | [187296-football-cup-2022.json](./187296-football-cup-2022.json) |
@@ -14112,6 +14114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frontier Quest | 139637 | [139637-frontier-quest.json](./139637-frontier-quest.json) |
 | Frontier Roots | 349515 | [349515-frontier-roots.json](./349515-frontier-roots.json) |
 | Frontier Runner | 76800 | [76800-frontier-runner.json](./76800-frontier-runner.json) |
+| Frontier Tavern | 436445 | [436445-frontier-tavern.json](./436445-frontier-tavern.json) |
 | Frontier VR | 29150 | [29150-frontier-vr.json](./29150-frontier-vr.json) |
 | Frontier Wars: Defense Heroes | 129609 | [129609-frontier-wars-defense-heroes.json](./129609-frontier-wars-defense-heroes.json) |
 | Frontier: Battle Royale | 340263 | [340263-frontier-battle-royale.json](./340263-frontier-battle-royale.json) |
