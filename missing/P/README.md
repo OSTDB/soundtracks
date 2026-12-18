@@ -1486,6 +1486,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panic Room | 326871 | [326871-panic-room.json](./326871-panic-room.json) |
 | Panic Room 2: Hide and Seek | 104882 | [104882-panic-room-2-hide-and-seek.json](./104882-panic-room-2-hide-and-seek.json) |
 | Panic Sell | 363132 | [363132-panic-sell.json](./363132-panic-sell.json) |
+| Panic Soldier | 436234 | [436234-panic-soldier.json](./436234-panic-soldier.json) |
 | Panic Space | 41371 | [41371-panic-space.json](./41371-panic-space.json) |
 | Panic Station | 172113 | [172113-panic-station.json](./172113-panic-station.json) |
 | Panic Station VR | 130151 | [130151-panic-station-vr.json](./130151-panic-station-vr.json) |
@@ -9561,6 +9562,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Washer | 263778 | [263778-pixel-washer.json](./263778-pixel-washer.json) |
 | Pixel Wheels | 186054 | [186054-pixel-wheels.json](./186054-pixel-wheels.json) |
 | Pixel Whirled | 66640 | [66640-pixel-whirled.json](./66640-pixel-whirled.json) |
+| Pixel Wings: Air Force | 436211 | [436211-pixel-wings-air-force.json](./436211-pixel-wings-air-force.json) |
 | Pixel With Your Friends | 308152 | [308152-pixel-with-your-friends.json](./308152-pixel-with-your-friends.json) |
 | Pixel Wizard | 356996 | [356996-pixel-wizard.json](./356996-pixel-wizard.json) |
 | Pixel World | 111336 | [111336-pixel-world.json](./111336-pixel-world.json) |
@@ -16681,6 +16683,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prize Fighter: Heavyweight Edition | 375599 | [375599-prize-fighter-heavyweight-edition.json](./375599-prize-fighter-heavyweight-edition.json) |
 | Prize Fighter: Remastered | 203790 | [203790-prize-fighter-remastered.json](./203790-prize-fighter-remastered.json) |
 | Prize Machine | 269341 | [269341-prize-machine.json](./269341-prize-machine.json) |
+| Prize Money: Age of Sail | 436199 | [436199-prize-money-age-of-sail.json](./436199-prize-money-age-of-sail.json) |
 | Prize Pact | 309770 | [309770-prize-pact.json](./309770-prize-pact.json) |
 | Prize Space Invaders | 269145 | [269145-prize-space-invaders.json](./269145-prize-space-invaders.json) |
 | Prize Tetris | 269146 | [269146-prize-tetris.json](./269146-prize-tetris.json) |
