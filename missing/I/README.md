@@ -2539,6 +2539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ilyad | 366984 | [366984-ilyad.json](./366984-ilyad.json) |
 | Ilysia | 123575 | [123575-ilysia.json](./123575-ilysia.json) |
 | Im Bann Der Dunklen Jagd | 324674 | [324674-im-bann-der-dunklen-jagd.json](./324674-im-bann-der-dunklen-jagd.json) |
+| Im Bann Der Dunklen Jagd: Anomaly Protocol | 435525 | [435525-im-bann-der-dunklen-jagd-anomaly-protocol.json](./435525-im-bann-der-dunklen-jagd-anomaly-protocol.json) |
 | Im Bannkreis | 405660 | [405660-im-bannkreis.json](./405660-im-bannkreis.json) |
 | Im Doing Better Now | 246184 | [246184-im-doing-better-now.json](./246184-im-doing-better-now.json) |
 | Im Namen des Gesetzes | 69661 | [69661-im-namen-des-gesetzes.json](./69661-im-namen-des-gesetzes.json) |
