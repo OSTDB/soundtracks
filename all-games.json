@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T09:25:58.180Z",
-  "total_soundtracks": 4171,
+  "generated_at": "2026-12-18T11:15:54.972Z",
+  "total_soundtracks": 4172,
   "games": [
     {
       "igdb_id": 292844,
@@ -2781,6 +2781,20 @@
         {
           "album_name": "Arma 3: Marksmen (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0K1hLWCHHG4TY9CFmF3m7X",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 414974,
+      "game_name": "Armed-Mageddon",
+      "game_url": "https://ostdb.net/games/armed-mageddon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730ed676633715916606fe812e",
+      "albums": [
+        {
+          "album_name": "Armed-Mageddon (Early Access Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6V8B2Tlg8IT7qkJbCNOHjm",
           "apple_music_url": "",
           "album_link_url": ""
         }
