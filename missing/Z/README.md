@@ -504,7 +504,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeddas | 242258 | [242258-zeddas.json](./242258-zeddas.json) |
 | Zeddas: Servant of Sheol | 74003 | [74003-zeddas-servant-of-sheol.json](./74003-zeddas-servant-of-sheol.json) |
 | Zeddytron 2081 | 293360 | [293360-zeddytron-2081.json](./293360-zeddytron-2081.json) |
-| Zedfall: Outbreak | 417244 | [417244-zedfall-outbreak.json](./417244-zedfall-outbreak.json) |
 | Zedfest | 127436 | [127436-zedfest.json](./127436-zedfest.json) |
 | Zedipede | 279732 | [279732-zedipede.json](./279732-zedipede.json) |
 | Zedwolf | 287364 | [287364-zedwolf.json](./287364-zedwolf.json) |
@@ -937,7 +936,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenless Zone Zero: Update 2.8 - New Eridan Sunset | 400497 | [400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json](./400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json) |
 | Zenless Zone Zero: Update 3.0 - A Sleepwalker's Confession | 406810 | [406810-zenless-zone-zero-update-3-0-a-sleepwalkers-confession.json](./406810-zenless-zone-zero-update-3-0-a-sleepwalkers-confession.json) |
 | Zenless Zone Zero: Update 3.1 - The Long Goodbye | 411735 | [411735-zenless-zone-zero-update-3-1-the-long-goodbye.json](./411735-zenless-zone-zero-update-3-1-the-long-goodbye.json) |
-| Zenless Zone Zero: Update 3.2 - Their Secret Histories | 417098 | [417098-zenless-zone-zero-update-3-2-their-secret-histories.json](./417098-zenless-zone-zero-update-3-2-their-secret-histories.json) |
 | Zenmai Zamurai | 124128 | [124128-zenmai-zamurai.json](./124128-zenmai-zamurai.json) |
 | Zeno | 186429 | [186429-zeno.json](./186429-zeno.json) |
 | Zeno | 281232 | [281232-zeno.json](./281232-zeno.json) |
@@ -1024,7 +1022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Clearance | 406396 | [406396-zero-clearance.json](./406396-zero-clearance.json) |
 | Zero Comico | 185970 | [185970-zero-comico.json](./185970-zero-comico.json) |
 | Zero Conflict TD | 271276 | [271276-zero-conflict-td.json](./271276-zero-conflict-td.json) |
-| Zero Contact | 417638 | [417638-zero-contact.json](./417638-zero-contact.json) |
 | Zero Core: Exile | 140579 | [140579-zero-core-exile.json](./140579-zero-core-exile.json) |
 | Zero Critical | 8418 | [8418-zero-critical.json](./8418-zero-critical.json) |
 | Zero Days Since | 289337 | [289337-zero-days-since.json](./289337-zero-days-since.json) |
@@ -1057,7 +1054,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Gravity | 106303 | [106303-zero-gravity.json](./106303-zero-gravity.json) |
 | Zero Gravity | 229795 | [229795-zero-gravity.json](./229795-zero-gravity.json) |
 | Zero Gravity | 28517 | [28517-zero-gravity.json](./28517-zero-gravity.json) |
-| Zero Gravity Heroes | 417179 | [417179-zero-gravity-heroes.json](./417179-zero-gravity-heroes.json) |
 | Zero Gravity Pool | 81990 | [81990-zero-gravity-pool.json](./81990-zero-gravity-pool.json) |
 | Zero Grounds | 249073 | [249073-zero-grounds.json](./249073-zero-grounds.json) |
 | Zero Gumbit | 433477 | [433477-zero-gumbit.json](./433477-zero-gumbit.json) |
@@ -1109,7 +1105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Pilot: Kosora no Kiseki | 59348 | [59348-zero-pilot-kosora-no-kiseki.json](./59348-zero-pilot-kosora-no-kiseki.json) |
 | Zero Pixel Dawn | 353620 | [353620-zero-pixel-dawn.json](./353620-zero-pixel-dawn.json) |
 | Zero Plan | 161428 | [161428-zero-plan.json](./161428-zero-plan.json) |
-| Zero Players Online | 417097 | [417097-zero-players-online.json](./417097-zero-players-online.json) |
 | Zero Point | 434868 | [434868-zero-point.json](./434868-zero-point.json) |
 | Zero point 2 | 39815 | [39815-zero-point-2.json](./39815-zero-point-2.json) |
 | Zero Point Survivor | 371308 | [371308-zero-point-survivor.json](./371308-zero-point-survivor.json) |
@@ -2866,7 +2861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba: Dragon's Marble Trial | 381714 | [381714-zumba-dragons-marble-trial.json](./381714-zumba-dragons-marble-trial.json) |
 | Zumba: Galactic Marble Blast | 394389 | [394389-zumba-galactic-marble-blast.json](./394389-zumba-galactic-marble-blast.json) |
 | Zumba: Jurassic Marble Quest | 405921 | [405921-zumba-jurassic-marble-quest.json](./405921-zumba-jurassic-marble-quest.json) |
-| Zumba: Magical Marble Saga | 417284 | [417284-zumba-magical-marble-saga.json](./417284-zumba-magical-marble-saga.json) |
 | Zumba: Marble Candy Rush | 385172 | [385172-zumba-marble-candy-rush.json](./385172-zumba-marble-candy-rush.json) |
 | Zumba: Marble Jungle Adventure | 410365 | [410365-zumba-marble-jungle-adventure.json](./410365-zumba-marble-jungle-adventure.json) |
 | Zumba: Soccer Marble League | 364083 | [364083-zumba-soccer-marble-league.json](./364083-zumba-soccer-marble-league.json) |
