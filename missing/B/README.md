@@ -8140,6 +8140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bible Verse Challenge | 317848 | [317848-bible-verse-challenge.json](./317848-bible-verse-challenge.json) |
 | Bible Word Puzzle | 103547 | [103547-bible-word-puzzle.json](./103547-bible-word-puzzle.json) |
 | BibleGirl's Big Apple | 56448 | [56448-biblegirls-big-apple.json](./56448-biblegirls-big-apple.json) |
+| BibleKrillion | 435047 | [435047-biblekrillion.json](./435047-biblekrillion.json) |
 | Biblically Inaccurate | 374043 | [374043-biblically-inaccurate.json](./374043-biblically-inaccurate.json) |
 | Biblinthus | 130586 | [130586-biblinthus.json](./130586-biblinthus.json) |
 | BiblioMania | 204963 | [204963-bibliomania.json](./204963-bibliomania.json) |
@@ -11399,6 +11400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blip 1977: The Digital Game | 175528 | [175528-blip-1977-the-digital-game.json](./175528-blip-1977-the-digital-game.json) |
 | Blip Blup | 153634 | [153634-blip-blup.json](./153634-blip-blup.json) |
 | BLiP Football | 93418 | [93418-blip-football.json](./93418-blip-football.json) |
+| Blip Parade | 435011 | [435011-blip-parade.json](./435011-blip-parade.json) |
 | Blip's Supermassive Adventure | 322707 | [322707-blips-supermassive-adventure.json](./322707-blips-supermassive-adventure.json) |
 | Blippo+ | 325283 | [325283-blippo.json](./325283-blippo.json) |
 | Blips | 320157 | [320157-blips.json](./320157-blips.json) |
@@ -18138,6 +18140,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brutal Chase Turbo | 211461 | [211461-brutal-chase-turbo.json](./211461-brutal-chase-turbo.json) |
 | Brutal Company Plus | 285940 | [285940-brutal-company-plus.json](./285940-brutal-company-plus.json) |
 | Brutal Complex | 262183 | [262183-brutal-complex.json](./262183-brutal-complex.json) |
+| Brutal Cube | 435050 | [435050-brutal-cube.json](./435050-brutal-cube.json) |
 | Brutal Dinosaur | 148074 | [148074-brutal-dinosaur.json](./148074-brutal-dinosaur.json) |
 | Brutal Doom | 126295 | [126295-brutal-doom.json](./126295-brutal-doom.json) |
 | Brutal Doom 64 | 25583 | [25583-brutal-doom-64.json](./25583-brutal-doom-64.json) |
