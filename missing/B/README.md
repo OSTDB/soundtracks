@@ -3012,6 +3012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barn & Farm Renovator | 152984 | [152984-barn-and-farm-renovator.json](./152984-barn-and-farm-renovator.json) |
 | Barn 51 | 300561 | [300561-barn-51.json](./300561-barn-51.json) |
 | Barn Bashers | 177009 | [177009-barn-bashers.json](./177009-barn-bashers.json) |
+| Barn Brawl | 436335 | [436335-barn-brawl.json](./436335-barn-brawl.json) |
 | Barn Finders | 114437 | [114437-barn-finders.json](./114437-barn-finders.json) |
 | Barn Finders VR | 172184 | [172184-barn-finders-vr.json](./172184-barn-finders-vr.json) |
 | Barn Finders: Amerykan Dream | 150886 | [150886-barn-finders-amerykan-dream.json](./150886-barn-finders-amerykan-dream.json) |
@@ -14482,6 +14483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonsai Blast | 65235 | [65235-bonsai-blast.json](./65235-bonsai-blast.json) |
 | Bonsai Calendar | 142859 | [142859-bonsai-calendar.json](./142859-bonsai-calendar.json) |
 | Bonsai Castles | 126684 | [126684-bonsai-castles.json](./126684-bonsai-castles.json) |
+| Bonsai Island | 436285 | [436285-bonsai-island.json](./436285-bonsai-island.json) |
 | Bonsai Worlds | 223653 | [223653-bonsai-worlds.json](./223653-bonsai-worlds.json) |
 | Bontãgo | 93086 | [93086-bontago.json](./93086-bontago.json) |
 | Bonus Mania Slots Vol. 3 | 24457 | [24457-bonus-mania-slots-vol-3.json](./24457-bonus-mania-slots-vol-3.json) |
