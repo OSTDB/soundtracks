@@ -3022,6 +3022,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tavern Crawl | 192234 | [192234-tavern-crawl.json](./192234-tavern-crawl.json) |
 | Tavern Crawler | 177362 | [177362-tavern-crawler.json](./177362-tavern-crawler.json) |
 | Tavern Deep Cauldron | 401024 | [401024-tavern-deep-cauldron.json](./401024-tavern-deep-cauldron.json) |
+| Tavern Game Night | 436402 | [436402-tavern-game-night.json](./436402-tavern-game-night.json) |
 | Tavern Girl | 290949 | [290949-tavern-girl.json](./290949-tavern-girl.json) |
 | Tavern Girl: Expansion Pack | 297738 | [297738-tavern-girl-expansion-pack.json](./297738-tavern-girl-expansion-pack.json) |
 | Tavern Guardians | 56955 | [56955-tavern-guardians.json](./56955-tavern-guardians.json) |
@@ -14837,6 +14838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lost Glitches | 262226 | [262226-the-lost-glitches.json](./262226-the-lost-glitches.json) |
 | The Lost Goblin Tower | 111589 | [111589-the-lost-goblin-tower.json](./111589-the-lost-goblin-tower.json) |
 | The Lost Heaven | 375903 | [375903-the-lost-heaven.json](./375903-the-lost-heaven.json) |
+| The Lost Heir | 436410 | [436410-the-lost-heir.json](./436410-the-lost-heir.json) |
 | The Lost Heir 2: Forging a Kingdom | 33593 | [33593-the-lost-heir-2-forging-a-kingdom.json](./33593-the-lost-heir-2-forging-a-kingdom.json) |
 | The Lost Heir 3: Demon War | 27875 | [27875-the-lost-heir-3-demon-war.json](./27875-the-lost-heir-3-demon-war.json) |
 | The Lost Heir: The Fall of Daria | 33594 | [33594-the-lost-heir-the-fall-of-daria.json](./33594-the-lost-heir-the-fall-of-daria.json) |
@@ -23462,6 +23464,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Up | 412006 | [412006-tidy-up.json](./412006-tidy-up.json) |
 | Tidy Up Christmas Shop | 434539 | [434539-tidy-up-christmas-shop.json](./434539-tidy-up-christmas-shop.json) |
 | Tidy Up History | 412000 | [412000-tidy-up-history.json](./412000-tidy-up-history.json) |
+| Tidy Up Me Eggs! | 436458 | [436458-tidy-up-me-eggs.json](./436458-tidy-up-me-eggs.json) |
 | Tidy Up the Christmas Market | 435650 | [435650-tidy-up-the-christmas-market.json](./435650-tidy-up-the-christmas-market.json) |
 | Tidy Up: Spaceship | 410257 | [410257-tidy-up-spaceship.json](./410257-tidy-up-spaceship.json) |
 | Tidy Up: Street Market | 436036 | [436036-tidy-up-street-market.json](./436036-tidy-up-street-market.json) |
@@ -29280,6 +29283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Totally Normal Boyfriend | 189864 | [189864-totally-normal-boyfriend.json](./189864-totally-normal-boyfriend.json) |
 | Totally Normal Day | 304759 | [304759-totally-normal-day.json](./304759-totally-normal-day.json) |
 | Totally Normal Journey: The Interactive Musical | 157021 | [157021-totally-normal-journey-the-interactive-musical.json](./157021-totally-normal-journey-the-interactive-musical.json) |
+| Totally Not Infected | 436460 | [436460-totally-not-infected.json](./436460-totally-not-infected.json) |
 | Totally Not Sumo | 306043 | [306043-totally-not-sumo.json](./306043-totally-not-sumo.json) |
 | Totally planet | 178195 | [178195-totally-planet.json](./178195-totally-planet.json) |
 | Totally Rad Metal Detector League | 220714 | [220714-totally-rad-metal-detector-league.json](./220714-totally-rad-metal-detector-league.json) |
@@ -33646,6 +33650,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trappy Duck | 177761 | [177761-trappy-duck.json](./177761-trappy-duck.json) |
 | Trappy Dungeon | 180563 | [180563-trappy-dungeon.json](./180563-trappy-dungeon.json) |
 | Trappy Mine | 181859 | [181859-trappy-mine.json](./181859-trappy-mine.json) |
+| TrapRush | 436421 | [436421-traprush.json](./436421-traprush.json) |
 | Traps 'n' Treasures | 37275 | [37275-traps-n-treasures.json](./37275-traps-n-treasures.json) |
 | Traps Ahead! | 126850 | [126850-traps-ahead.json](./126850-traps-ahead.json) |
 | Traps in Space | 142482 | [142482-traps-in-space.json](./142482-traps-in-space.json) |
@@ -33929,6 +33934,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trazo! | 434000 | [434000-trazo.json](./434000-trazo.json) |
 | Trazz | 173185 | [173185-trazz.json](./173185-trazz.json) |
 | TRE HUN: Unity-Chan x Action | 114602 | [114602-tre-hun-unity-chan-x-action.json](./114602-tre-hun-unity-chan-x-action.json) |
+| Treacherous Hunt | 436443 | [436443-treacherous-hunt.json](./436443-treacherous-hunt.json) |
 | Treacherous Journeys | 176207 | [176207-treacherous-journeys.json](./176207-treacherous-journeys.json) |
 | Treacherous Trials | 360456 | [360456-treacherous-trials.json](./360456-treacherous-trials.json) |
 | Treachery | 277292 | [277292-treachery.json](./277292-treachery.json) |
