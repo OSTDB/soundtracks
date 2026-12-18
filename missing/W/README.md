@@ -122,6 +122,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waffle Painter | 379263 | [379263-waffle-painter.json](./379263-waffle-painter.json) |
 | Waffle Painter | 383699 | [383699-waffle-painter.json](./383699-waffle-painter.json) |
 | Waffle Spin Ball | 360671 | [360671-waffle-spin-ball.json](./360671-waffle-spin-ball.json) |
+| WaffleQuest | 435510 | [435510-wafflequest.json](./435510-wafflequest.json) |
 | Waffles' Cranked Stories | 382500 | [382500-waffles-cranked-stories.json](./382500-waffles-cranked-stories.json) |
 | Wag | 312562 | [312562-wag.json](./312562-wag.json) |
 | Wag Royale | 124613 | [124613-wag-royale.json](./124613-wag-royale.json) |
@@ -3678,6 +3679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Welcome to Free Will: Episode 1 | 195327 | [195327-welcome-to-free-will-episode-1.json](./195327-welcome-to-free-will-episode-1.json) |
 | Welcome to Free Will: Episode 3 | 237060 | [237060-welcome-to-free-will-episode-3.json](./237060-welcome-to-free-will-episode-3.json) |
 | Welcome to GameCube World!! | 175969 | [175969-welcome-to-gamecube-world.json](./175969-welcome-to-gamecube-world.json) |
+| Welcome to Gary's Warehouse | 435022 | [435022-welcome-to-garys-warehouse.json](./435022-welcome-to-garys-warehouse.json) |
 | Welcome to Genius High! | 208317 | [208317-welcome-to-genius-high.json](./208317-welcome-to-genius-high.json) |
 | Welcome to Goodland | 178238 | [178238-welcome-to-goodland.json](./178238-welcome-to-goodland.json) |
 | Welcome to Graymount | 133336 | [133336-welcome-to-graymount.json](./133336-welcome-to-graymount.json) |
@@ -4773,6 +4775,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where Thoughts Go: Resolutions | 113606 | [113606-where-thoughts-go-resolutions.json](./113606-where-thoughts-go-resolutions.json) |
 | Where Time Ends | 363568 | [363568-where-time-ends.json](./363568-where-time-ends.json) |
 | Where Time Stood Still | 12489 | [12489-where-time-stood-still.json](./12489-where-time-stood-still.json) |
+| Where to Pee? | 435482 | [435482-where-to-pee.json](./435482-where-to-pee.json) |
 | Where To? | 177937 | [177937-where-to.json](./177937-where-to.json) |
 | Where To? | 415434 | [415434-where-to.json](./415434-where-to.json) |
 | Where We Remain | 242922 | [242922-where-we-remain.json](./242922-where-we-remain.json) |
