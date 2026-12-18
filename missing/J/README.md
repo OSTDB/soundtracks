@@ -500,7 +500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jaleco Rally: Big Run - The Supreme 4WD Challenge | 38169 | [38169-jaleco-rally-big-run-the-supreme-4wd-challenge.json](./38169-jaleco-rally-big-run-the-supreme-4wd-challenge.json) |
 | Jaleco Sports: Bases Loaded | 338551 | [338551-jaleco-sports-bases-loaded.json](./338551-jaleco-sports-bases-loaded.json) |
 | Jaleco Sports: Bases Loaded 2 | 396872 | [396872-jaleco-sports-bases-loaded-2.json](./396872-jaleco-sports-bases-loaded-2.json) |
-| Jaleco Sports: Faceoffs | 417317 | [417317-jaleco-sports-faceoffs.json](./417317-jaleco-sports-faceoffs.json) |
 | Jaleco Sports: Goal! | 347556 | [347556-jaleco-sports-goal.json](./347556-jaleco-sports-goal.json) |
 | Jalecolle Famicom Ver. Bio Warrior Dan: The Increaser War | 317557 | [317557-jalecolle-famicom-ver-bio-warrior-dan-the-increaser-war.json](./317557-jalecolle-famicom-ver-bio-warrior-dan-the-increaser-war.json) |
 | Jalecolle Famicom Ver. Magic John & Totally RAD | 342413 | [342413-jalecolle-famicom-ver-magic-john-and-totally-rad.json](./342413-jalecolle-famicom-ver-magic-john-and-totally-rad.json) |
@@ -890,7 +889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jarokn Cricket 2 | 62176 | [62176-jarokn-cricket-2.json](./62176-jarokn-cricket-2.json) |
 | Jarokn Tic-Tac-Toe Club | 62630 | [62630-jarokn-tic-tac-toe-club.json](./62630-jarokn-tic-tac-toe-club.json) |
 | Jarpug | 259012 | [259012-jarpug.json](./259012-jarpug.json) |
-| Jarred Defense | 417727 | [417727-jarred-defense.json](./417727-jarred-defense.json) |
 | Jarrett & Labonte Stock Car Racing | 80496 | [80496-jarrett-and-labonte-stock-car-racing.json](./80496-jarrett-and-labonte-stock-car-racing.json) |
 | Jars | 167184 | [167184-jars.json](./167184-jars.json) |
 | Jars' Revenge | 41168 | [41168-jars-revenge.json](./41168-jars-revenge.json) |
@@ -1018,7 +1016,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JBMod | 222836 | [222836-jbmod.json](./222836-jbmod.json) |
 | JBomb | 340769 | [340769-jbomb.json](./340769-jbomb.json) |
 | JCB Digger | 13730 | [13730-jcb-digger.json](./13730-jcb-digger.json) |
-| JD Ware Advance | 417567 | [417567-jd-ware-advance.json](./417567-jd-ware-advance.json) |
 | JDG & le RPG | 354052 | [354052-jdg-and-le-rpg.json](./354052-jdg-and-le-rpg.json) |
 | JDM Drag Racing | 219457 | [219457-jdm-drag-racing.json](./219457-jdm-drag-racing.json) |
 | JDM Euphoria | 264739 | [264739-jdm-euphoria.json](./264739-jdm-euphoria.json) |
@@ -1330,7 +1327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jester Match | 436014 | [436014-jester-match.json](./436014-jester-match.json) |
 | Jester Party | 374931 | [374931-jester-party.json](./374931-jester-party.json) |
 | Jester Street: Card Counting Trainer | 186029 | [186029-jester-street-card-counting-trainer.json](./186029-jester-street-card-counting-trainer.json) |
-| Jester Under Pressure | 417265 | [417265-jester-under-pressure.json](./417265-jester-under-pressure.json) |
 | Jester: A Foolish Ritual | 340157 | [340157-jester-a-foolish-ritual.json](./340157-jester-a-foolish-ritual.json) |
 | Jester's Helper | 363047 | [363047-jesters-helper.json](./363047-jesters-helper.json) |
 | Jester's Quest | 221163 | [221163-jesters-quest.json](./221163-jesters-quest.json) |
@@ -4482,7 +4478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Clean Your Room | 415502 | [415502-just-clean-your-room.json](./415502-just-clean-your-room.json) |
 | Just Click the Button | 264738 | [264738-just-click-the-button.json](./264738-just-click-the-button.json) |
 | Just Climb | 286011 | [286011-just-climb.json](./286011-just-climb.json) |
-| Just Coffee with the Café Guy | 417582 | [417582-just-coffee-with-the-cafe-guy.json](./417582-just-coffee-with-the-cafe-guy.json) |
 | Just Colored | 28117 | [28117-just-colored.json](./28117-just-colored.json) |
 | Just Crow Things | 264321 | [264321-just-crow-things.json](./264321-just-crow-things.json) |
 | Just Dance | 2704 | [2704-just-dance.json](./2704-just-dance.json) |
@@ -4646,7 +4641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Pool | 411711 | [411711-just-pool.json](./411711-just-pool.json) |
 | Just Power: The Papal States | 197155 | [197155-just-power-the-papal-states.json](./197155-just-power-the-papal-states.json) |
 | Just Push the Button | 224117 | [224117-just-push-the-button.json](./224117-just-push-the-button.json) |
-| Just Puzzles: Water | 417715 | [417715-just-puzzles-water.json](./417715-just-puzzles-water.json) |
 | Just Random Squares | 120394 | [120394-just-random-squares.json](./120394-just-random-squares.json) |
 | Just Read the Instructions | 149208 | [149208-just-read-the-instructions.json](./149208-just-read-the-instructions.json) |
 | Just Ride | 105260 | [105260-just-ride.json](./105260-just-ride.json) |
