@@ -2441,6 +2441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electronic Shop Simulator | 344354 | [344354-electronic-shop-simulator.json](./344354-electronic-shop-simulator.json) |
 | Electronic Space Battle | 245492 | [245492-electronic-space-battle.json](./245492-electronic-space-battle.json) |
 | Electronic Stock Trading System | 107736 | [107736-electronic-stock-trading-system.json](./107736-electronic-stock-trading-system.json) |
+| Electronic Sudoku Advance | 435622 | [435622-electronic-sudoku-advance.json](./435622-electronic-sudoku-advance.json) |
 | Electronic Super Joy | 210289 | [210289-electronic-super-joy.json](./210289-electronic-super-joy.json) |
 | Electronic Super Joy | 3151 | [3151-electronic-super-joy.json](./3151-electronic-super-joy.json) |
 | Electronic Super Joy 2 | 120745 | [120745-electronic-super-joy-2.json](./120745-electronic-super-joy-2.json) |
