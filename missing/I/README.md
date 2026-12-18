@@ -6862,6 +6862,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai Frontier | 244714 | [244714-isekai-frontier.json](./244714-isekai-frontier.json) |
 | Isekai Frontline | 273887 | [273887-isekai-frontline.json](./273887-isekai-frontline.json) |
 | Isekai Guild Simulation | 407811 | [407811-isekai-guild-simulation.json](./407811-isekai-guild-simulation.json) |
+| Isekai Guild: Crimson Pact | 436296 | [436296-isekai-guild-crimson-pact.json](./436296-isekai-guild-crimson-pact.json) |
 | Isekai Harem Quest: Love, Blades, and Power | 334180 | [334180-isekai-harem-quest-love-blades-and-power.json](./334180-isekai-harem-quest-love-blades-and-power.json) |
 | Isekai Harem Saver | 223760 | [223760-isekai-harem-saver.json](./223760-isekai-harem-saver.json) |
 | Isekai HKV | 388726 | [388726-isekai-hkv.json](./388726-isekai-hkv.json) |
