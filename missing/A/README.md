@@ -800,6 +800,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A la Fenetre | 182797 | [182797-a-la-fenetre.json](./182797-a-la-fenetre.json) |
 | A Lab of One's Own | 177848 | [177848-a-lab-of-ones-own.json](./177848-a-lab-of-ones-own.json) |
 | A Labyrinth Game / Supermind | 92166 | [92166-a-labyrinth-game-supermind.json](./92166-a-labyrinth-game-supermind.json) |
+| A Lady's Pyre | 435045 | [435045-a-ladys-pyre.json](./435045-a-ladys-pyre.json) |
 | A Lakeside Walk in the Dolomites | 341085 | [341085-a-lakeside-walk-in-the-dolomites.json](./341085-a-lakeside-walk-in-the-dolomites.json) |
 | A Land Fit For Heroes | 22441 | [22441-a-land-fit-for-heroes.json](./22441-a-land-fit-for-heroes.json) |
 | A Land Goo's Crazy | 238733 | [238733-a-land-goos-crazy.json](./238733-a-land-goos-crazy.json) |
@@ -13882,6 +13883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquium | 290553 | [290553-aquium.json](./290553-aquium.json) |
 | Aqumana | 175376 | [175376-aqumana.json](./175376-aqumana.json) |
 | Aquor | 335790 | [335790-aquor.json](./335790-aquor.json) |
+| Aquora | 435003 | [435003-aquora.json](./435003-aquora.json) |
 | Aquris | 148076 | [148076-aquris.json](./148076-aquris.json) |
 | AR Basketball | 63247 | [63247-ar-basketball.json](./63247-ar-basketball.json) |
 | AR Butterflies and Flowers | 105773 | [105773-ar-butterflies-and-flowers.json](./105773-ar-butterflies-and-flowers.json) |
@@ -19502,6 +19504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ATV Offroad Fury 2 | 8270 | [8270-atv-offroad-fury-2.json](./8270-atv-offroad-fury-2.json) |
 | ATV Offroad Fury 4 | 8273 | [8273-atv-offroad-fury-4.json](./8273-atv-offroad-fury-4.json) |
 | ATV Offroad Simulator 24 | 271091 | [271091-atv-offroad-simulator-24.json](./271091-atv-offroad-simulator-24.json) |
+| ATV Proving Grounds | 434992 | [434992-atv-proving-grounds.json](./434992-atv-proving-grounds.json) |
 | ATV Pure | 99978 | [99978-atv-pure.json](./99978-atv-pure.json) |
 | ATV Quad Bike Simulator 2018: Bike Taxi Games | 103666 | [103666-atv-quad-bike-simulator-2018-bike-taxi-games.json](./103666-atv-quad-bike-simulator-2018-bike-taxi-games.json) |
 | ATV Quad Frenzy | 69810 | [69810-atv-quad-frenzy.json](./69810-atv-quad-frenzy.json) |
