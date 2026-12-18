@@ -10477,6 +10477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Analogic | 11506 | [11506-analogic.json](./11506-analogic.json) |
 | Analogue: A Hate Story | 10037 | [10037-analogue-a-hate-story.json](./10037-analogue-a-hate-story.json) |
 | Analytical World | 156845 | [156845-analytical-world.json](./156845-analytical-world.json) |
+| Anamir: Web Runner | 435523 | [435523-anamir-web-runner.json](./435523-anamir-web-runner.json) |
 | Anamnesia: Part 1 - Am I my Body? | 284151 | [284151-anamnesia-part-1-am-i-my-body.json](./284151-anamnesia-part-1-am-i-my-body.json) |
 | Anamnesis | 150856 | [150856-anamnesis.json](./150856-anamnesis.json) |
 | Anamnesis | 254026 | [254026-anamnesis.json](./254026-anamnesis.json) |
@@ -12928,6 +12929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anvil & Ember | 336279 | [336279-anvil-and-ember.json](./336279-anvil-and-ember.json) |
 | Anvil Awareness | 73875 | [73875-anvil-awareness.json](./73875-anvil-awareness.json) |
 | Anvil Empires | 243273 | [243273-anvil-empires.json](./243273-anvil-empires.json) |
+| Anvil Flow | 435498 | [435498-anvil-flow.json](./435498-anvil-flow.json) |
 | Anvil Life | 212235 | [212235-anvil-life.json](./212235-anvil-life.json) |
 | Anvil of Tristheim | 263977 | [263977-anvil-of-tristheim.json](./263977-anvil-of-tristheim.json) |
 | Anvil Saga | 152766 | [152766-anvil-saga.json](./152766-anvil-saga.json) |
@@ -19955,6 +19957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Automation of Sorts | 174490 | [174490-automation-of-sorts.json](./174490-automation-of-sorts.json) |
 | Automation Station | 201069 | [201069-automation-station.json](./201069-automation-station.json) |
 | Automation: The Car Company Tycoon Game | 17239 | [17239-automation-the-car-company-tycoon-game.json](./17239-automation-the-car-company-tycoon-game.json) |
+| Automatism | 435501 | [435501-automatism.json](./435501-automatism.json) |
 | Automaton | 148852 | [148852-automaton.json](./148852-automaton.json) |
 | Automaton | 266852 | [266852-automaton.json](./266852-automaton.json) |
 | Automaton Arena | 116891 | [116891-automaton-arena.json](./116891-automaton-arena.json) |
