@@ -5742,6 +5742,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interstice | 278263 | [278263-interstice.json](./278263-interstice.json) |
 | Interstice Academy: Love is Blind | 284735 | [284735-interstice-academy-love-is-blind.json](./284735-interstice-academy-love-is-blind.json) |
 | Interstice: Journey Into Darkness | 361945 | [361945-interstice-journey-into-darkness.json](./361945-interstice-journey-into-darkness.json) |
+| Interstitial | 435141 | [435141-interstitial.json](./435141-interstitial.json) |
 | Intertwine | 282851 | [282851-intertwine.json](./282851-intertwine.json) |
 | Intertwined | 177921 | [177921-intertwined.json](./177921-intertwined.json) |
 | Intertwined | 231570 | [231570-intertwined.json](./231570-intertwined.json) |
