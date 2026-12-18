@@ -8160,6 +8160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Syndrome | 4478 | [4478-alien-syndrome.json](./4478-alien-syndrome.json) |
 | Alien Tag | 275396 | [275396-alien-tag.json](./275396-alien-tag.json) |
 | Alien Tales | 77495 | [77495-alien-tales.json](./77495-alien-tales.json) |
+| Alien Task Force | 435993 | [435993-alien-task-force.json](./435993-alien-task-force.json) |
 | Alien Tentacles: Attack Master | 233411 | [233411-alien-tentacles-attack-master.json](./233411-alien-tentacles-attack-master.json) |
 | Alien Tequila | 73263 | [73263-alien-tequila.json](./73263-alien-tequila.json) |
 | Alien Time | 207416 | [207416-alien-time.json](./207416-alien-time.json) |
@@ -14133,8 +14134,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Archives 2: Pinball Action | 413936 | [413936-arcade-archives-2-pinball-action.json](./413936-arcade-archives-2-pinball-action.json) |
 | Arcade Archives 2: Polaris | 398191 | [398191-arcade-archives-2-polaris.json](./398191-arcade-archives-2-polaris.json) |
 | Arcade Archives 2: Rack'em Up | 406053 | [406053-arcade-archives-2-rackem-up.json](./406053-arcade-archives-2-rackem-up.json) |
+| Arcade Archives 2: Radical Radial | 436069 | [436069-arcade-archives-2-radical-radial.json](./436069-arcade-archives-2-radical-radial.json) |
 | Arcade Archives 2: Rave Racer | 388443 | [388443-arcade-archives-2-rave-racer.json](./388443-arcade-archives-2-rave-racer.json) |
 | Arcade Archives 2: Ridge Racer | 338097 | [338097-arcade-archives-2-ridge-racer.json](./338097-arcade-archives-2-ridge-racer.json) |
+| Arcade Archives 2: Ridge Racer 2 | 436072 | [436072-arcade-archives-2-ridge-racer-2.json](./436072-arcade-archives-2-ridge-racer-2.json) |
 | Arcade Archives 2: Roc'n Rope | 381796 | [381796-arcade-archives-2-rocn-rope.json](./381796-arcade-archives-2-rocn-rope.json) |
 | Arcade Archives 2: Satan of Saturn | 415720 | [415720-arcade-archives-2-satan-of-saturn.json](./415720-arcade-archives-2-satan-of-saturn.json) |
 | Arcade Archives 2: Scion | 375698 | [375698-arcade-archives-2-scion.json](./375698-arcade-archives-2-scion.json) |
@@ -15727,6 +15730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ARK Park | 31250 | [31250-ark-park.json](./31250-ark-park.json) |
 | ARK Park: Deluxe Edition | 136646 | [136646-ark-park-deluxe-edition.json](./136646-ark-park-deluxe-edition.json) |
 | Ark Re:Code | 367393 | [367393-ark-re-code.json](./367393-ark-re-code.json) |
+| Ark Rot | 435986 | [435986-ark-rot.json](./435986-ark-rot.json) |
 | Ark Saver | 256225 | [256225-ark-saver.json](./256225-ark-saver.json) |
 | Ark: Aberration | 76206 | [76206-ark-aberration.json](./76206-ark-aberration.json) |
 | Ark: Aberration Ascended | 316101 | [316101-ark-aberration-ascended.json](./316101-ark-aberration-ascended.json) |
