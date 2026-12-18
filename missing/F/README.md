@@ -3734,6 +3734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Father's Love | 364983 | [364983-fathers-love.json](./364983-fathers-love.json) |
 | Father's Love | 433886 | [433886-fathers-love.json](./433886-fathers-love.json) |
 | Fatherhood | 235564 | [235564-fatherhood.json](./235564-fatherhood.json) |
+| Fatherlode | 436325 | [436325-fatherlode.json](./436325-fatherlode.json) |
 | Fathers Farm | 377851 | [377851-fathers-farm.json](./377851-fathers-farm.json) |
 | Fathom | 10966 | [10966-fathom.json](./10966-fathom.json) |
 | Fathom | 13892 | [13892-fathom.json](./13892-fathom.json) |
@@ -9135,6 +9136,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flood | 12104 | [12104-flood.json](./12104-flood.json) |
 | Flood | 186966 | [186966-flood.json](./186966-flood.json) |
 | Flood | 320187 | [320187-flood.json](./320187-flood.json) |
+| Flood Control Protocol | 436298 | [436298-flood-control-protocol.json](./436298-flood-control-protocol.json) |
 | Flood Descendance | 355024 | [355024-flood-descendance.json](./355024-flood-descendance.json) |
 | Flood Escape | 369683 | [369683-flood-escape.json](./369683-flood-escape.json) |
 | Flood Escape 64 | 243112 | [243112-flood-escape-64.json](./243112-flood-escape-64.json) |
