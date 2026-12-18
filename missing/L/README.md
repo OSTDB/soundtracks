@@ -10168,7 +10168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lovers’ Fun! | 402457 | [402457-lovers-fun.json](./402457-lovers-fun.json) |
 | Lovesick | 177738 | [177738-lovesick.json](./177738-lovesick.json) |
 | Lovesick | 306933 | [306933-lovesick.json](./306933-lovesick.json) |
-| Lovesick | 413796 | [413796-lovesick.json](./413796-lovesick.json) |
 | LoveSick Darlings | 123107 | [123107-lovesick-darlings.json](./123107-lovesick-darlings.json) |
 | LoveSoTea | 250279 | [250279-lovesotea.json](./250279-lovesotea.json) |
 | Lovestory | 105578 | [105578-lovestory.json](./105578-lovestory.json) |
