@@ -3095,6 +3095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legend of the Sword: Hongwu Age | 267268 | [267268-legend-of-the-sword-hongwu-age.json](./267268-legend-of-the-sword-hongwu-age.json) |
 | Legend of the Tetrarchs | 117738 | [117738-legend-of-the-tetrarchs.json](./117738-legend-of-the-tetrarchs.json) |
 | Legend of the Time Sword: Episode 1 | 303814 | [303814-legend-of-the-time-sword-episode-1.json](./303814-legend-of-the-time-sword-episode-1.json) |
+| Legend of the Ultimate Dragon | 436340 | [436340-legend-of-the-ultimate-dragon.json](./436340-legend-of-the-ultimate-dragon.json) |
 | Legend of the Unicorn Girl | 62567 | [62567-legend-of-the-unicorn-girl.json](./62567-legend-of-the-unicorn-girl.json) |
 | Legend Of The Valley | 280399 | [280399-legend-of-the-valley.json](./280399-legend-of-the-valley.json) |
 | Legend of the Wargod | 275395 | [275395-legend-of-the-wargod.json](./275395-legend-of-the-wargod.json) |
