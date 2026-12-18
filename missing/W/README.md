@@ -3380,6 +3380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Weave the Line - Puzzle games | 108278 | [108278-weave-the-line-puzzle-games.json](./108278-weave-the-line-puzzle-games.json) |
 | Weaveborn Heroes | 323517 | [323517-weaveborn-heroes.json](./323517-weaveborn-heroes.json) |
 | Weaver | 209979 | [209979-weaver.json](./209979-weaver.json) |
+| Weavercraft | 436338 | [436338-weavercraft.json](./436338-weavercraft.json) |
 | Weaverse | 107678 | [107678-weaverse.json](./107678-weaverse.json) |
 | Weaving | 118601 | [118601-weaving.json](./118601-weaving.json) |
 | Weaving Tides | 118076 | [118076-weaving-tides.json](./118076-weaving-tides.json) |
@@ -5238,6 +5239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | White Whisper | 372892 | [372892-white-whisper.json](./372892-white-whisper.json) |
 | White Wings | 126705 | [126705-white-wings.json](./126705-white-wings.json) |
 | White Witch | 346108 | [346108-white-witch.json](./346108-white-witch.json) |
+| White Wolf Wedding | 436289 | [436289-white-wolf-wedding.json](./436289-white-wolf-wedding.json) |
 | White Wolf: Darkside Chronicles | 243483 | [243483-white-wolf-darkside-chronicles.json](./243483-white-wolf-darkside-chronicles.json) |
 | White Wolf: Treasure Hunter | 243612 | [243612-white-wolf-treasure-hunter.json](./243612-white-wolf-treasure-hunter.json) |
 | White Wolf: Treasure Hunter 2 | 273382 | [273382-white-wolf-treasure-hunter-2.json](./273382-white-wolf-treasure-hunter-2.json) |
