@@ -7376,6 +7376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reverthion | 266333 | [266333-reverthion.json](./266333-reverthion.json) |
 | Revertia | 114049 | [114049-revertia.json](./114049-revertia.json) |
 | Revertices | 415420 | [415420-revertices.json](./415420-revertices.json) |
+| Revery Effect | 435023 | [435023-revery-effect.json](./435023-revery-effect.json) |
 | Revery Realm | 433685 | [433685-revery-realm.json](./433685-revery-realm.json) |
 | Revery Rebirth | 121619 | [121619-revery-rebirth.json](./121619-revery-rebirth.json) |
 | Rêves: Lettres et Ciel | 228423 | [228423-reves-lettres-et-ciel.json](./228423-reves-lettres-et-ciel.json) |
@@ -10797,6 +10798,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rockman no Huángjīn Dìguó | 66918 | [66918-rockman-no-huangjin-diguo.json](./66918-rockman-no-huangjin-diguo.json) |
 | Rockman Online | 66610 | [66610-rockman-online.json](./66610-rockman-online.json) |
 | Rockman Panic Fire | 281347 | [281347-rockman-panic-fire.json](./281347-rockman-panic-fire.json) |
+| Rockman Poker | 435476 | [435476-rockman-poker.json](./435476-rockman-poker.json) |
+| Rockman Slot | 435484 | [435484-rockman-slot.json](./435484-rockman-slot.json) |
 | Rockman Strategy | 84307 | [84307-rockman-strategy.json](./84307-rockman-strategy.json) |
 | Rockman Tennis | 288142 | [288142-rockman-tennis.json](./288142-rockman-tennis.json) |
 | Rockman The Puzzle Battle | 290956 | [290956-rockman-the-puzzle-battle.json](./290956-rockman-the-puzzle-battle.json) |
@@ -12064,6 +12067,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rooftop Freerunning: Leap! Leap!! Leap!!! | 101414 | [101414-rooftop-freerunning-leap-leap-leap.json](./101414-rooftop-freerunning-leap-leap-leap.json) |
 | Rooftop Garden Simulator | 208246 | [208246-rooftop-garden-simulator.json](./208246-rooftop-garden-simulator.json) |
 | Rooftop Mischief | 248862 | [248862-rooftop-mischief.json](./248862-rooftop-mischief.json) |
+| Rooftop Ninja Express | 435041 | [435041-rooftop-ninja-express.json](./435041-rooftop-ninja-express.json) |
 | Rooftop Postgirl | 216756 | [216756-rooftop-postgirl.json](./216756-rooftop-postgirl.json) |
 | Rooftop Rascal: The Alien Cat | 393933 | [393933-rooftop-rascal-the-alien-cat.json](./393933-rooftop-rascal-the-alien-cat.json) |
 | Rooftop Rascal: The Claus Cat | 328386 | [328386-rooftop-rascal-the-claus-cat.json](./328386-rooftop-rascal-the-claus-cat.json) |
@@ -14407,6 +14411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rust and Resolve | 244213 | [244213-rust-and-resolve.json](./244213-rust-and-resolve.json) |
 | Rust Buccaneers | 52812 | [52812-rust-buccaneers.json](./52812-rust-buccaneers.json) |
 | Rust Bucket | 59281 | [59281-rust-bucket.json](./59281-rust-bucket.json) |
+| Rust Circuit | 435014 | [435014-rust-circuit.json](./435014-rust-circuit.json) |
 | Rust in Peace | 271765 | [271765-rust-in-peace.json](./271765-rust-in-peace.json) |
 | Rust Knight | 193948 | [193948-rust-knight.json](./193948-rust-knight.json) |
 | Rust Mobile | 358975 | [358975-rust-mobile.json](./358975-rust-mobile.json) |
