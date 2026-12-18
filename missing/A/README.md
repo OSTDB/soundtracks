@@ -12330,7 +12330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Another Attack: Woudrichem War | 270685 | [270685-another-attack-woudrichem-war.json](./270685-another-attack-woudrichem-war.json) |
 | Another Bad Day in the Future | 114097 | [114097-another-bad-day-in-the-future.json](./114097-another-bad-day-in-the-future.json) |
 | Another Bar Game | 235780 | [235780-another-bar-game.json](./235780-another-bar-game.json) |
-| Another Bible | 413274 | [413274-another-bible.json](./413274-another-bible.json) |
 | Another Bible | 78310 | [78310-another-bible.json](./78310-another-bible.json) |
 | Another Big Base Attacked | 270694 | [270694-another-big-base-attacked.json](./270694-another-big-base-attacked.json) |
 | Another Blue | 367671 | [367671-another-blue.json](./367671-another-blue.json) |
