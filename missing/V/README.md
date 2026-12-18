@@ -109,7 +109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vac Attack | 308488 | [308488-vac-attack.json](./308488-vac-attack.json) |
 | Vaca Bullet | 373789 | [373789-vaca-bullet.json](./373789-vaca-bullet.json) |
 | Vacancy Unlimited | 153956 | [153956-vacancy-unlimited.json](./153956-vacancy-unlimited.json) |
-| Vacant | 414747 | [414747-vacant.json](./414747-vacant.json) |
 | Vacant | 55554 | [55554-vacant.json](./55554-vacant.json) |
 | Vacant Ark | 266188 | [266188-vacant-ark.json](./266188-vacant-ark.json) |
 | Vacant Kingdom | 189845 | [189845-vacant-kingdom.json](./189845-vacant-kingdom.json) |
@@ -924,7 +923,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanished Anniversary | 305366 | [305366-vanished-anniversary.json](./305366-vanished-anniversary.json) |
 | Vanished Maiden | 403042 | [403042-vanished-maiden.json](./403042-vanished-maiden.json) |
 | Vanished Puzzle Quest | 397395 | [397395-vanished-puzzle-quest.json](./397395-vanished-puzzle-quest.json) |
-| Vanishing Evidence: Mystery Cases | 413960 | [413960-vanishing-evidence-mystery-cases.json](./413960-vanishing-evidence-mystery-cases.json) |
 | Vanishing Grace | 133883 | [133883-vanishing-grace.json](./133883-vanishing-grace.json) |
 | Vanishing Point | 33969 | [33969-vanishing-point.json](./33969-vanishing-point.json) |
 | Vanishing Point: Tenshi no Kieta Machi | 308971 | [308971-vanishing-point-tenshi-no-kieta-machi.json](./308971-vanishing-point-tenshi-no-kieta-machi.json) |
@@ -1185,7 +1183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vector Space | 310086 | [310086-vector-space.json](./310086-vector-space.json) |
 | Vector Strain | 34046 | [34046-vector-strain.json](./34046-vector-strain.json) |
 | Vector Strike | 329465 | [329465-vector-strike.json](./329465-vector-strike.json) |
-| Vector Surge | 414181 | [414181-vector-surge.json](./414181-vector-surge.json) |
 | Vector TD | 42804 | [42804-vector-td.json](./42804-vector-td.json) |
 | Vector the Crocodile in Sonic the Hedgehog | 198530 | [198530-vector-the-crocodile-in-sonic-the-hedgehog.json](./198530-vector-the-crocodile-in-sonic-the-hedgehog.json) |
 | Vector Vaders | 41983 | [41983-vector-vaders.json](./41983-vector-vaders.json) |
@@ -1476,7 +1473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velocity: The Race Begins | 408903 | [408903-velocity-the-race-begins.json](./408903-velocity-the-race-begins.json) |
 | Velocity.io | 256350 | [256350-velocity-io.json](./256350-velocity-io.json) |
 | VelocityLoop, Zero to Lightspeed | 280365 | [280365-velocityloop-zero-to-lightspeed.json](./280365-velocityloop-zero-to-lightspeed.json) |
-| Velocrash | 414618 | [414618-velocrash.json](./414618-velocrash.json) |
 | Velone | 198247 | [198247-velone.json](./198247-velone.json) |
 | Veloren | 121445 | [121445-veloren.json](./121445-veloren.json) |
 | Veloria: The Knot of Candles | 331277 | [331277-veloria-the-knot-of-candles.json](./331277-veloria-the-knot-of-candles.json) |
@@ -1910,7 +1906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vestiges: Fallen Tribes | 273566 | [273566-vestiges-fallen-tribes.json](./273566-vestiges-fallen-tribes.json) |
 | Vestigia: Joust | 364706 | [364706-vestigia-joust.json](./364706-vestigia-joust.json) |
 | Vestigial | 233325 | [233325-vestigial.json](./233325-vestigial.json) |
-| Vestigios | 414032 | [414032-vestigios.json](./414032-vestigios.json) |
 | Vestigium | 147507 | [147507-vestigium.json](./147507-vestigium.json) |
 | Vestria Story | 193940 | [193940-vestria-story.json](./193940-vestria-story.json) |
 | Vestron | 93018 | [93018-vestron.json](./93018-vestron.json) |
@@ -2040,13 +2035,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VICCP 2 Core | 244840 | [244840-viccp-2-core.json](./244840-viccp-2-core.json) |
 | Vice City Big Mission Pack | 403800 | [403800-vice-city-big-mission-pack.json](./403800-vice-city-big-mission-pack.json) |
 | Vice City Race | 272392 | [272392-vice-city-race.json](./272392-vice-city-race.json) |
-| Vice Extended | 414843 | [414843-vice-extended.json](./414843-vice-extended.json) |
 | Vice Grill: Synthwave Survival | 297885 | [297885-vice-grill-synthwave-survival.json](./297885-vice-grill-synthwave-survival.json) |
 | Vice Signalling | 412097 | [412097-vice-signalling.json](./412097-vice-signalling.json) |
 | Vice Thief Simulator: 80s Nostalgia | 365344 | [365344-vice-thief-simulator-80s-nostalgia.json](./365344-vice-thief-simulator-80s-nostalgia.json) |
 | Vice Undercover | 204447 | [204447-vice-undercover.json](./204447-vice-undercover.json) |
 | Vice Versa | 387762 | [387762-vice-versa.json](./387762-vice-versa.json) |
-| Vice Vision Runner | 414262 | [414262-vice-vision-runner.json](./414262-vice-vision-runner.json) |
 | Vice: Magic City Mayhem | 331378 | [331378-vice-magic-city-mayhem.json](./331378-vice-magic-city-mayhem.json) |
 | Vice: Project Doom | 48262 | [48262-vice-project-doom.json](./48262-vice-project-doom.json) |
 | Vicera | 275941 | [275941-vicera.json](./275941-vicera.json) |
@@ -2701,7 +2694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VIP Rebels | 154376 | [154376-vip-rebels.json](./154376-vip-rebels.json) |
 | VIP Shuttle | 116240 | [116240-vip-shuttle.json](./116240-vip-shuttle.json) |
 | VIP Spades | 84289 | [84289-vip-spades.json](./84289-vip-spades.json) |
-| VIP Woodland Casino | 414634 | [414634-vip-woodland-casino.json](./414634-vip-woodland-casino.json) |
 | Viper | 12901 | [12901-viper.json](./12901-viper.json) |
 | Viper | 238847 | [238847-viper.json](./238847-viper.json) |
 | Viper Attack | 121809 | [121809-viper-attack.json](./121809-viper-attack.json) |
@@ -3579,7 +3571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Dementia | 182492 | [182492-void-dementia.json](./182492-void-dementia.json) |
 | Void Destroyer 2: Ashes | 168377 | [168377-void-destroyer-2-ashes.json](./168377-void-destroyer-2-ashes.json) |
 | Void Destroyer 2: Big Red | 168376 | [168376-void-destroyer-2-big-red.json](./168376-void-destroyer-2-big-red.json) |
-| Void Disciple | 413885 | [413885-void-disciple.json](./413885-void-disciple.json) |
 | Void Drift | 372522 | [372522-void-drift.json](./372522-void-drift.json) |
 | Void Dungeon | 322694 | [322694-void-dungeon.json](./322694-void-dungeon.json) |
 | Void Eagle | 215671 | [215671-void-eagle.json](./215671-void-eagle.json) |
@@ -3634,13 +3625,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void of Heroes | 126958 | [126958-void-of-heroes.json](./126958-void-of-heroes.json) |
 | Void of Lilly | 366284 | [366284-void-of-lilly.json](./366284-void-of-lilly.json) |
 | Void of Space | 173295 | [173295-void-of-space.json](./173295-void-of-space.json) |
-| Void Operators | 413874 | [413874-void-operators.json](./413874-void-operators.json) |
 | Void Outcasts | 398770 | [398770-void-outcasts.json](./398770-void-outcasts.json) |
 | Void Pachinko | 384212 | [384212-void-pachinko.json](./384212-void-pachinko.json) |
 | Void Path | 319821 | [319821-void-path.json](./319821-void-path.json) |
 | Void Phantom | 388256 | [388256-void-phantom.json](./388256-void-phantom.json) |
 | Void Point | 384047 | [384047-void-point.json](./384047-void-point.json) |
-| VOID PRIEST | 414163 | [414163-void-priest.json](./414163-void-priest.json) |
 | Void Prison | 199274 | [199274-void-prison.json](./199274-void-prison.json) |
 | Void Protocol | 294505 | [294505-void-protocol.json](./294505-void-protocol.json) |
 | Void Protocol | 346634 | [346634-void-protocol.json](./346634-void-protocol.json) |
@@ -4724,6 +4713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vylan | 157088 | [157088-vylan.json](./157088-vylan.json) |
 | Vyper | 130799 | [130799-vyper.json](./130799-vyper.json) |
 | Vyperspace | 181231 | [181231-vyperspace.json](./181231-vyperspace.json) |
+| Vyrn | 433150 | [433150-vyrn.json](./433150-vyrn.json) |
 | Vyrox | 94665 | [94665-vyrox.json](./94665-vyrox.json) |
 | Vyruz: Destruction of the Untel Empire | 112224 | [112224-vyruz-destruction-of-the-untel-empire.json](./112224-vyruz-destruction-of-the-untel-empire.json) |
 | Vysions | 290957 | [290957-vysions.json](./290957-vysions.json) |
