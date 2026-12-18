@@ -4727,6 +4727,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Lights | 26698 | [26698-night-lights.json](./26698-night-lights.json) |
 | Night Lights | 409018 | [409018-night-lights.json](./409018-night-lights.json) |
 | Night Lights: After Dark | 409019 | [409019-night-lights-after-dark.json](./409019-night-lights-after-dark.json) |
+| Night Line: Budapest | 435692 | [435692-night-line-budapest.json](./435692-night-line-budapest.json) |
 | Night Loops | 201352 | [201352-night-loops.json](./201352-night-loops.json) |
 | Night Lurker | 403550 | [403550-night-lurker.json](./403550-night-lurker.json) |
 | Night Machine | 308033 | [308033-night-machine.json](./308033-night-machine.json) |
