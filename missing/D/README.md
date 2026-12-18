@@ -10101,6 +10101,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig for Your Lives | 410513 | [410513-dig-for-your-lives.json](./410513-dig-for-your-lives.json) |
 | Dig Girl | 260197 | [260197-dig-girl.json](./260197-dig-girl.json) |
 | Dig In | 399207 | [399207-dig-in.json](./399207-dig-in.json) |
+| Dig Inc. | 435062 | [435062-dig-inc.json](./435062-dig-inc.json) |
 | Dig Island | 372930 | [372930-dig-island.json](./372930-dig-island.json) |
 | Dig It! | 14490 | [14490-dig-it.json](./14490-dig-it.json) |
 | Dig Mania | 129200 | [129200-dig-mania.json](./129200-dig-mania.json) |
@@ -10503,6 +10504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dimension Drive: Limited Edition | 167045 | [167045-dimension-drive-limited-edition.json](./167045-dimension-drive-limited-edition.json) |
 | Dimension Escape | 330111 | [330111-dimension-escape.json](./330111-dimension-escape.json) |
 | Dimension Fight | 286789 | [286789-dimension-fight.json](./286789-dimension-fight.json) |
+| Dimension Girlfriend | 435059 | [435059-dimension-girlfriend.json](./435059-dimension-girlfriend.json) |
 | Dimension Hunter VR | 98212 | [98212-dimension-hunter-vr.json](./98212-dimension-hunter-vr.json) |
 | Dimension Jump | 30272 | [30272-dimension-jump.json](./30272-dimension-jump.json) |
 | Dimension M | 213969 | [213969-dimension-m.json](./213969-dimension-m.json) |
@@ -21284,6 +21286,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dusttale: The Genocide's End | 362333 | [362333-dusttale-the-genocides-end.json](./362333-dusttale-the-genocides-end.json) |
 | Dusttale: The Murderous Comedy | 320339 | [320339-dusttale-the-murderous-comedy.json](./320339-dusttale-the-murderous-comedy.json) |
 | Dusttrust X | 329675 | [329675-dusttrust-x.json](./329675-dusttrust-x.json) |
+| Dustward | 435054 | [435054-dustward.json](./435054-dustward.json) |
 | Dustwind | 76127 | [76127-dustwind.json](./76127-dustwind.json) |
 | Dustwind: Resistance | 347081 | [347081-dustwind-resistance.json](./347081-dustwind-resistance.json) |
 | Dustwind: Resistance - Canyon Cross | 435113 | [435113-dustwind-resistance-canyon-cross.json](./435113-dustwind-resistance-canyon-cross.json) |
