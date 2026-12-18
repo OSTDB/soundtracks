@@ -8161,6 +8161,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desire & Decorum: First Winter | 313716 | [313716-desire-and-decorum-first-winter.json](./313716-desire-and-decorum-first-winter.json) |
 | Desire City | 175708 | [175708-desire-city.json](./175708-desire-city.json) |
 | Desire Den | 367267 | [367267-desire-den.json](./367267-desire-den.json) |
+| Desire Flowers | 435459 | [435459-desire-flowers.json](./435459-desire-flowers.json) |
 | Desire For Power: Council Intrigues | 350146 | [350146-desire-for-power-council-intrigues.json](./350146-desire-for-power-council-intrigues.json) |
 | Desire Gambling House | 284339 | [284339-desire-gambling-house.json](./284339-desire-gambling-house.json) |
 | Desire Ninja | 195641 | [195641-desire-ninja.json](./195641-desire-ninja.json) |
@@ -8237,6 +8238,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Meadow | 142795 | [142795-desktop-meadow.json](./142795-desktop-meadow.json) |
 | Desktop Nard | 389544 | [389544-desktop-nard.json](./389544-desktop-nard.json) |
 | Desktop Pals | 306687 | [306687-desktop-pals.json](./306687-desktop-pals.json) |
+| Desktop Party: An Idle Fantasy RPG | 435461 | [435461-desktop-party-an-idle-fantasy-rpg.json](./435461-desktop-party-an-idle-fantasy-rpg.json) |
 | Desktop Pasture | 360667 | [360667-desktop-pasture.json](./360667-desktop-pasture.json) |
 | Desktop Pet | 265195 | [265195-desktop-pet.json](./265195-desktop-pet.json) |
 | Desktop Pet Project | 367527 | [367527-desktop-pet-project.json](./367527-desktop-pet-project.json) |
@@ -9991,6 +9993,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dies Irae: Interview with Kaziklu Bey | 115243 | [115243-dies-irae-interview-with-kaziklu-bey.json](./115243-dies-irae-interview-with-kaziklu-bey.json) |
 | Dies irae: Pantheon | 105060 | [105060-dies-irae-pantheon.json](./105060-dies-irae-pantheon.json) |
 | Dies Mortis | 185163 | [185163-dies-mortis.json](./185163-dies-mortis.json) |
+| Dies Ultima | 436259 | [436259-dies-ultima.json](./436259-dies-ultima.json) |
 | Diesel and Death | 194872 | [194872-diesel-and-death.json](./194872-diesel-and-death.json) |
 | Diesel Attack | 125044 | [125044-diesel-attack.json](./125044-diesel-attack.json) |
 | Diesel Brothers: Truck Building Simulator Editor | 152910 | [152910-diesel-brothers-truck-building-simulator-editor.json](./152910-diesel-brothers-truck-building-simulator-editor.json) |
@@ -10827,6 +10830,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dino V. Xeno | 238382 | [238382-dino-v-xeno.json](./238382-dino-v-xeno.json) |
 | Dino VR : Jurassic World | 108212 | [108212-dino-vr-jurassic-world.json](./108212-dino-vr-jurassic-world.json) |
 | Dino Walk Simulator | 175866 | [175866-dino-walk-simulator.json](./175866-dino-walk-simulator.json) |
+| Dino Want to Survive | 435621 | [435621-dino-want-to-survive.json](./435621-dino-want-to-survive.json) |
 | Dino War | 100811 | [100811-dino-war.json](./100811-dino-war.json) |
 | Dino War: Survival | 99242 | [99242-dino-war-survival.json](./99242-dino-war-survival.json) |
 | Dino Warband | 435184 | [435184-dino-warband.json](./435184-dino-warband.json) |
@@ -12055,6 +12059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Disney's You Can Fly! with Tinker Bell | 209033 | [209033-disneys-you-can-fly-with-tinker-bell.json](./209033-disneys-you-can-fly-with-tinker-bell.json) |
 | Disney/Pixar Learning: 2nd & 3rd Grade | 202076 | [202076-disney-pixar-learning-2nd-and-3rd-grade.json](./202076-disney-pixar-learning-2nd-and-3rd-grade.json) |
 | Disney/Pixar Toy Story and Beyond! | 245504 | [245504-disney-pixar-toy-story-and-beyond.json](./245504-disney-pixar-toy-story-and-beyond.json) |
+| DisneyKrillion | 435625 | [435625-disneykrillion.json](./435625-disneykrillion.json) |
 | Disneyland Adventures | 108251 | [108251-disneyland-adventures.json](./108251-disneyland-adventures.json) |
 | Disobedient Sheep | 115623 | [115623-disobedient-sheep.json](./115623-disobedient-sheep.json) |
 | Disobey - Revolt Simulator | 33031 | [33031-disobey-revolt-simulator.json](./33031-disobey-revolt-simulator.json) |
@@ -12773,6 +12778,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Do Robots Dream of Ice Cream? | 230175 | [230175-do-robots-dream-of-ice-cream.json](./230175-do-robots-dream-of-ice-cream.json) |
 | Do Something | 192752 | [192752-do-something.json](./192752-do-something.json) |
 | Do the Cat | 326267 | [326267-do-the-cat.json](./326267-do-the-cat.json) |
+| Do the Dishes: Tidy Up the Restaurant | 435687 | [435687-do-the-dishes-tidy-up-the-restaurant.json](./435687-do-the-dishes-tidy-up-the-restaurant.json) |
 | Do They Know | 399256 | [399256-do-they-know.json](./399256-do-they-know.json) |
 | Do U Copy? | 181488 | [181488-do-u-copy.json](./181488-do-u-copy.json) |
 | Do Unto Others | 177252 | [177252-do-unto-others.json](./177252-do-unto-others.json) |
@@ -14883,6 +14889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doomed Stars | 304933 | [304933-doomed-stars.json](./304933-doomed-stars.json) |
 | Doomed to Hell | 194195 | [194195-doomed-to-hell.json](./194195-doomed-to-hell.json) |
 | Doomed Urbex | 283731 | [283731-doomed-urbex.json](./283731-doomed-urbex.json) |
+| Doomed Village | 436269 | [436269-doomed-village.json](./436269-doomed-village.json) |
 | Doomed: By the Hour | 276901 | [276901-doomed-by-the-hour.json](./276901-doomed-by-the-hour.json) |
 | Doomed: By the Hour 2 | 276902 | [276902-doomed-by-the-hour-2.json](./276902-doomed-by-the-hour-2.json) |
 | Doomed'n Damned | 34918 | [34918-doomedn-damned.json](./34918-doomedn-damned.json) |
