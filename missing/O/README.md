@@ -100,7 +100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oaken Tower | 345143 | [345143-oaken-tower.json](./345143-oaken-tower.json) |
 | Oakenfold | 163742 | [163742-oakenfold.json](./163742-oakenfold.json) |
 | Oakley's World | 337601 | [337601-oakleys-world.json](./337601-oakleys-world.json) |
-| Oaks vs. Orcs | 417257 | [417257-oaks-vs-orcs.json](./417257-oaks-vs-orcs.json) |
 | Oakwood | 112433 | [112433-oakwood.json](./112433-oakwood.json) |
 | OAOA: Off and on Again | 115139 | [115139-oaoa-off-and-on-again.json](./115139-oaoa-off-and-on-again.json) |
 | Oar'some Adventures | 411805 | [411805-oarsome-adventures.json](./411805-oarsome-adventures.json) |
@@ -133,7 +132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oath of Genesis | 367868 | [367868-oath-of-genesis.json](./367868-oath-of-genesis.json) |
 | Oath of Miko | 171470 | [171470-oath-of-miko.json](./171470-oath-of-miko.json) |
 | Oath of peak | 231920 | [231920-oath-of-peak.json](./231920-oath-of-peak.json) |
-| Oath of Stigmata | 417034 | [417034-oath-of-stigmata.json](./417034-oath-of-stigmata.json) |
 | Oath of the Necromancer | 328330 | [328330-oath-of-the-necromancer.json](./328330-oath-of-the-necromancer.json) |
 | Oath: There is a You That Remains | 375414 | [375414-oath-there-is-a-you-that-remains.json](./375414-oath-there-is-a-you-that-remains.json) |
 | Oathborn: The Chronicle of Ruin | 25320 | [25320-oathborn-the-chronicle-of-ruin.json](./25320-oathborn-the-chronicle-of-ruin.json) |
@@ -2373,7 +2371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OncPangTzu Man | 116341 | [116341-oncpangtzu-man.json](./116341-oncpangtzu-man.json) |
 | Ondal | 345022 | [345022-ondal.json](./345022-ondal.json) |
 | Onde | 165276 | [165276-onde.json](./165276-onde.json) |
-| Ondeh Ondeh Kaya's Tasty Tale | 417173 | [417173-ondeh-ondeh-kayas-tasty-tale.json](./417173-ondeh-ondeh-kayas-tasty-tale.json) |
 | Ondeki | 148410 | [148410-ondeki.json](./148410-ondeki.json) |
 | Onder | 159781 | [159781-onder.json](./159781-onder.json) |
 | Ondine: Prototype | 363070 | [363070-ondine-prototype.json](./363070-ondine-prototype.json) |
@@ -2530,7 +2527,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Iced Latte: Milk Song | 387052 | [387052-one-iced-latte-milk-song.json](./387052-one-iced-latte-milk-song.json) |
 | One in 20,000 Raindrops | 405674 | [405674-one-in-20-000-raindrops.json](./405674-one-in-20-000-raindrops.json) |
 | One in a Krillion | 305633 | [305633-one-in-a-krillion.json](./305633-one-in-a-krillion.json) |
-| One in a Thousand: Clover Book | 417358 | [417358-one-in-a-thousand-clover-book.json](./417358-one-in-a-thousand-clover-book.json) |
 | One in a Trillion | 146873 | [146873-one-in-a-trillion.json](./146873-one-in-a-trillion.json) |
 | One in One Million | 394266 | [394266-one-in-one-million.json](./394266-one-in-one-million.json) |
 | One in the Back | 370247 | [370247-one-in-the-back.json](./370247-one-in-the-back.json) |
@@ -3519,7 +3515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onyx | 285814 | [285814-onyx.json](./285814-onyx.json) |
 | Onyx | 35244 | [35244-onyx.json](./35244-onyx.json) |
 | Onyx Clad | 135344 | [135344-onyx-clad.json](./135344-onyx-clad.json) |
-| Onyx: The Dark Grip | 417170 | [417170-onyx-the-dark-grip.json](./417170-onyx-the-dark-grip.json) |
 | oO | 35316 | [35316-oo.json](./35316-oo.json) |
 | Oo-Topos | 25611 | [25611-oo-topos.json](./25611-oo-topos.json) |
 | OO.Inc | 113310 | [113310-oo-inc.json](./113310-oo-inc.json) |
@@ -3646,7 +3641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Country | 144412 | [144412-open-country.json](./144412-open-country.json) |
 | Open Course | 220964 | [220964-open-course.json](./220964-open-course.json) |
 | Open Day | 214622 | [214622-open-day.json](./214622-open-day.json) |
-| Open Doctrines | 417557 | [417557-open-doctrines.json](./417557-open-doctrines.json) |
 | Open Door | 214177 | [214177-open-door.json](./214177-open-door.json) |
 | Open Doors | 368946 | [368946-open-doors.json](./368946-open-doors.json) |
 | Open Drive | 411958 | [411958-open-drive.json](./411958-open-drive.json) |
@@ -5108,7 +5102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otiiz's adventure - Sushi Champ | 113178 | [113178-otiizs-adventure-sushi-champ.json](./113178-otiizs-adventure-sushi-champ.json) |
 | Otiiz's adventure 2 | 118531 | [118531-otiizs-adventure-2.json](./118531-otiizs-adventure-2.json) |
 | Otis | 64428 | [64428-otis.json](./64428-otis.json) |
-| Otisdub Tag Plus | 417651 | [417651-otisdub-tag-plus.json](./417651-otisdub-tag-plus.json) |
 | Oto Naki Sekai Sono Kawari | 396546 | [396546-oto-naki-sekai-sono-kawari.json](./396546-oto-naki-sekai-sono-kawari.json) |
 | Oto-hime | 319640 | [319640-oto-hime.json](./319640-oto-hime.json) |
 | Otoboke Ninja Colosseum | 38118 | [38118-otoboke-ninja-colosseum.json](./38118-otoboke-ninja-colosseum.json) |
@@ -6217,7 +6210,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overhead | 86745 | [86745-overhead.json](./86745-overhead.json) |
 | Overhead Kick | 248319 | [248319-overhead-kick.json](./248319-overhead-kick.json) |
 | Overheat | 163156 | [163156-overheat.json](./163156-overheat.json) |
-| Overheat | 417171 | [417171-overheat.json](./417171-overheat.json) |
 | Overheat: Kitchen Chaos | 324134 | [324134-overheat-kitchen-chaos.json](./324134-overheat-kitchen-chaos.json) |
 | Overhills | 279108 | [279108-overhills.json](./279108-overhills.json) |
 | Overhit | 119204 | [119204-overhit.json](./119204-overhit.json) |
