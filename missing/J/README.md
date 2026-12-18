@@ -491,6 +491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jaksaljabi | 171105 | [171105-jaksaljabi.json](./171105-jaksaljabi.json) |
 | jalada Chungu | 191928 | [191928-jalada-chungu.json](./191928-jalada-chungu.json) |
 | Jalapeño Newt | 141811 | [141811-jalapeno-newt.json](./141811-jalapeno-newt.json) |
+| Jalbert | 436100 | [436100-jalbert.json](./436100-jalbert.json) |
 | Jalebi: A Desi Adda | 233529 | [233529-jalebi-a-desi-adda.json](./233529-jalebi-a-desi-adda.json) |
 | Jaleco Arcade 1 | 214534 | [214534-jaleco-arcade-1.json](./214534-jaleco-arcade-1.json) |
 | Jaleco Brawler's Pack | 77430 | [77430-jaleco-brawlers-pack.json](./77430-jaleco-brawlers-pack.json) |
