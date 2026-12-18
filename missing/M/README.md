@@ -10328,6 +10328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meowstery Wisp | 383067 | [383067-meowstery-wisp.json](./383067-meowstery-wisp.json) |
 | Meowstoria | 355579 | [355579-meowstoria.json](./355579-meowstoria.json) |
 | Meowstro | 320094 | [320094-meowstro.json](./320094-meowstro.json) |
+| Meowsweeper | 435602 | [435602-meowsweeper.json](./435602-meowsweeper.json) |
 | Meowtabolism: Examining Feline Behavior Within Unicellular Algae | 390879 | [390879-meowtabolism-examining-feline-behavior-within-unicellular-algae.json](./390879-meowtabolism-examining-feline-behavior-within-unicellular-algae.json) |
 | Meowter Space | 239607 | [239607-meowter-space.json](./239607-meowter-space.json) |
 | Meowth's Party | 255838 | [255838-meowths-party.json](./255838-meowths-party.json) |
@@ -13305,6 +13306,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Million Dungeon | 130059 | [130059-million-dungeon.json](./130059-million-dungeon.json) |
 | Million Hits | 266898 | [266898-million-hits.json](./266898-million-hits.json) |
 | Million KNights Vermilion | 79270 | [79270-million-knights-vermilion.json](./79270-million-knights-vermilion.json) |
+| Million Layer Gift Simulator | 435470 | [435470-million-layer-gift-simulator.json](./435470-million-layer-gift-simulator.json) |
 | Million Lords | 124637 | [124637-million-lords.json](./124637-million-lords.json) |
 | Million Mazes | 57421 | [57421-million-mazes.json](./57421-million-mazes.json) |
 | Million Monster Militia | 242149 | [242149-million-monster-militia.json](./242149-million-monster-militia.json) |
@@ -17165,6 +17167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monkey GO Happy 5 | 401787 | [401787-monkey-go-happy-5.json](./401787-monkey-go-happy-5.json) |
 | Monkey GO Happy 6 | 401800 | [401800-monkey-go-happy-6.json](./401800-monkey-go-happy-6.json) |
 | Monkey GO Happy Four Worlds | 435816 | [435816-monkey-go-happy-four-worlds.json](./435816-monkey-go-happy-four-worlds.json) |
+| Monkey GO Happy Four Worlds 2 | 435601 | [435601-monkey-go-happy-four-worlds-2.json](./435601-monkey-go-happy-four-worlds-2.json) |
 | Monkey GO Happy Four Worlds 3 | 435840 | [435840-monkey-go-happy-four-worlds-3.json](./435840-monkey-go-happy-four-worlds-3.json) |
 | Monkey GO Happy Marathon | 395226 | [395226-monkey-go-happy-marathon.json](./395226-monkey-go-happy-marathon.json) |
 | Monkey GO Happy Maze | 435844 | [435844-monkey-go-happy-maze.json](./435844-monkey-go-happy-maze.json) |
@@ -17567,6 +17570,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster DNA | 307413 | [307413-monster-dna.json](./307413-monster-dna.json) |
 | Monster Dot | 76154 | [76154-monster-dot.json](./76154-monster-dot.json) |
 | Monster Dream Company | 188239 | [188239-monster-dream-company.json](./188239-monster-dream-company.json) |
+| Monster Drop Evolution | 435620 | [435620-monster-drop-evolution.json](./435620-monster-drop-evolution.json) |
 | Monster Dungeon | 192666 | [192666-monster-dungeon.json](./192666-monster-dungeon.json) |
 | Monster Dunk | 130333 | [130333-monster-dunk.json](./130333-monster-dunk.json) |
 | Monster Dynamite | 115752 | [115752-monster-dynamite.json](./115752-monster-dynamite.json) |
@@ -22261,6 +22265,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutiny!!: Grozdana Kakra - Bonus Route | 174515 | [174515-mutiny-grozdana-kakra-bonus-route.json](./174515-mutiny-grozdana-kakra-bonus-route.json) |
 | Mutiny's Wake | 399867 | [399867-mutinys-wake.json](./399867-mutinys-wake.json) |
 | Mutland | 113307 | [113307-mutland.json](./113307-mutland.json) |
+| Mutoid 2 | 435600 | [435600-mutoid-2.json](./435600-mutoid-2.json) |
 | MutoReRe | 85975 | [85975-mutorere.json](./85975-mutorere.json) |
 | Mutrix | 253449 | [253449-mutrix.json](./253449-mutrix.json) |
 | Muts No Typo | 435322 | [435322-muts-no-typo.json](./435322-muts-no-typo.json) |
@@ -24035,6 +24040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Myriad Tower Defense | 126710 | [126710-myriad-tower-defense.json](./126710-myriad-tower-defense.json) |
 | Myriad: A Rogue Adventure | 172336 | [172336-myriad-a-rogue-adventure.json](./172336-myriad-a-rogue-adventure.json) |
 | Myriads: Renaissance | 176168 | [176168-myriads-renaissance.json](./176168-myriads-renaissance.json) |
+| MyriaSands | 435626 | [435626-myriasands.json](./435626-myriasands.json) |
 | Myriavora | 154584 | [154584-myriavora.json](./154584-myriavora.json) |
 | Myridian: The Last Stand | 128969 | [128969-myridian-the-last-stand.json](./128969-myridian-the-last-stand.json) |
 | Myristica | 234277 | [234277-myristica.json](./234277-myristica.json) |
