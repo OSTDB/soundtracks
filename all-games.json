@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T21:15:56.378Z",
-  "total_soundtracks": 4184,
+  "generated_at": "2026-12-18T21:25:53.142Z",
+  "total_soundtracks": 4185,
   "games": [
     {
       "igdb_id": 292844,
@@ -78,6 +78,20 @@
           "album_name": "0rbitalis (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2EH0Ijl6R7tzntZ2NwFLwe",
           "apple_music_url": "https://music.apple.com/us/album/0rbitalis-original-soundtrack/1094047450",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413109,
+      "game_name": "10 Million Pixels",
+      "game_url": "https://ostdb.net/games/10-million-pixels",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273105c958d62ffbcc80ec1caf0",
+      "albums": [
+        {
+          "album_name": "10 Million Pixels (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4ojNAeaOc1kdQ8lgGtlSq7",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
