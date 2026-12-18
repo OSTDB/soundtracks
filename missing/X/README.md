@@ -501,7 +501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xaladia: Rise of the Space Pirates X2 | 254730 | [254730-xaladia-rise-of-the-space-pirates-x2.json](./254730-xaladia-rise-of-the-space-pirates-x2.json) |
 | Xalx no Monshou 98 | 92120 | [92120-xalx-no-monshou-98.json](./92120-xalx-no-monshou-98.json) |
 | Xam | 107154 | [107154-xam.json](./107154-xam.json) |
-| Xam Delivery | 414095 | [414095-xam-delivery.json](./414095-xam-delivery.json) |
 | Xanadu | 11543 | [11543-xanadu.json](./11543-xanadu.json) |
 | Xanadu II | 37640 | [37640-xanadu-ii.json](./37640-xanadu-ii.json) |
 | Xanadu Land | 284247 | [284247-xanadu-land.json](./284247-xanadu-land.json) |
