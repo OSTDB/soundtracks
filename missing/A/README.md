@@ -11110,6 +11110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angels Bleeding | 223189 | [223189-angels-bleeding.json](./223189-angels-bleeding.json) |
 | Angels Blue Collection | 52579 | [52579-angels-blue-collection.json](./52579-angels-blue-collection.json) |
 | Angels Cove | 172879 | [172879-angels-cove.json](./172879-angels-cove.json) |
+| Angels Cove: Awake | 436332 | [436332-angels-cove-awake.json](./436332-angels-cove-awake.json) |
 | Angels in Orbit | 389021 | [389021-angels-in-orbit.json](./389021-angels-in-orbit.json) |
 | Angels of Amsterdam | 223488 | [223488-angels-of-amsterdam.json](./223488-angels-of-amsterdam.json) |
 | Angels of Battle | 177247 | [177247-angels-of-battle.json](./177247-angels-of-battle.json) |
@@ -17184,6 +17185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes of Vaelmoor | 412591 | [412591-ashes-of-vaelmoor.json](./412591-ashes-of-vaelmoor.json) |
 | Ashes of War | 369665 | [369665-ashes-of-war.json](./369665-ashes-of-war.json) |
 | Ashes of Xun | 377678 | [377678-ashes-of-xun.json](./377678-ashes-of-xun.json) |
+| Ashes Protocol | 436334 | [436334-ashes-protocol.json](./436334-ashes-protocol.json) |
 | Ashes Remember Us | 372746 | [372746-ashes-remember-us.json](./372746-ashes-remember-us.json) |
 | Ashes to Ashes | 247903 | [247903-ashes-to-ashes.json](./247903-ashes-to-ashes.json) |
 | Ashes to Ashes | 258104 | [258104-ashes-to-ashes.json](./258104-ashes-to-ashes.json) |
