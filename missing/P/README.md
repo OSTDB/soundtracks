@@ -2748,6 +2748,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parking Simulator | 188094 | [188094-parking-simulator.json](./188094-parking-simulator.json) |
 | Parking Simulator: Retro Car Driving | 406061 | [406061-parking-simulator-retro-car-driving.json](./406061-parking-simulator-retro-car-driving.json) |
 | Parking Slide | 163748 | [163748-parking-slide.json](./163748-parking-slide.json) |
+| Parking Spot Knockout | 435619 | [435619-parking-spot-knockout.json](./435619-parking-spot-knockout.json) |
 | Parking Star 3D | 85330 | [85330-parking-star-3d.json](./85330-parking-star-3d.json) |
 | Parking Swipe | 259803 | [259803-parking-swipe.json](./259803-parking-swipe.json) |
 | Parking Ticket Mayhem | 391221 | [391221-parking-ticket-mayhem.json](./391221-parking-ticket-mayhem.json) |
