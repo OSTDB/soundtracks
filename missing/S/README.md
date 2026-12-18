@@ -4191,6 +4191,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scribble Hunt | 409358 | [409358-scribble-hunt.json](./409358-scribble-hunt.json) |
 | Scribble It! | 120649 | [120649-scribble-it.json](./120649-scribble-it.json) |
 | Scribble It!: Premium Edition | 254083 | [254083-scribble-it-premium-edition.json](./254083-scribble-it-premium-edition.json) |
+| Scribble Skies | 436254 | [436254-scribble-skies.json](./436254-scribble-skies.json) |
 | Scribble Wolf | 368812 | [368812-scribble-wolf.json](./368812-scribble-wolf.json) |
 | Scribble Worm | 259076 | [259076-scribble-worm.json](./259076-scribble-worm.json) |
 | Scribble+ | 113498 | [113498-scribble.json](./113498-scribble.json) |
@@ -13426,6 +13427,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skate Jam | 251207 | [251207-skate-jam.json](./251207-skate-jam.json) |
 | Skate Lines | 196343 | [196343-skate-lines.json](./196343-skate-lines.json) |
 | Skate Mates | 406098 | [406098-skate-mates.json](./406098-skate-mates.json) |
+| Skate N Chill | 436244 | [436244-skate-n-chill.json](./436244-skate-n-chill.json) |
 | Skate O'Clock | 298093 | [298093-skate-oclock.json](./298093-skate-oclock.json) |
 | Skate of Emergency | 74773 | [74773-skate-of-emergency.json](./74773-skate-of-emergency.json) |
 | Skate of the Art | 38049 | [38049-skate-of-the-art.json](./38049-skate-of-the-art.json) |
@@ -23116,6 +23118,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SparkBlast | 301507 | [301507-sparkblast.json](./301507-sparkblast.json) |
 | SparkChess | 110728 | [110728-sparkchess.json](./110728-sparkchess.json) |
 | Sparked | 382199 | [382199-sparked.json](./382199-sparked.json) |
+| Sparkfall | 436207 | [436207-sparkfall.json](./436207-sparkfall.json) |
 | SparkFyre | 373478 | [373478-sparkfyre.json](./373478-sparkfyre.json) |
 | Sparkhunt | 270153 | [270153-sparkhunt.json](./270153-sparkhunt.json) |
 | Sparkie | 41760 | [41760-sparkie.json](./41760-sparkie.json) |
@@ -25798,6 +25801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spud Keeper | 406489 | [406489-spud-keeper.json](./406489-spud-keeper.json) |
 | Spud! | 35649 | [35649-spud.json](./35649-spud.json) |
 | Spud's Adventure | 48970 | [48970-spuds-adventure.json](./48970-spuds-adventure.json) |
+| SpudFall | 436249 | [436249-spudfall.json](./436249-spudfall.json) |
 | Spuds | 54421 | [54421-spuds.json](./54421-spuds.json) |
 | Spuds Unearthed | 113161 | [113161-spuds-unearthed.json](./113161-spuds-unearthed.json) |
 | Spuk im Wirtshaus | 92257 | [92257-spuk-im-wirtshaus.json](./92257-spuk-im-wirtshaus.json) |
@@ -26651,6 +26655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stan James Original Free Kick Challenge | 324738 | [324738-stan-james-original-free-kick-challenge.json](./324738-stan-james-original-free-kick-challenge.json) |
 | Stan Lee's Verticus | 148860 | [148860-stan-lees-verticus.json](./148860-stan-lees-verticus.json) |
 | Stan Skates | 227649 | [227649-stan-skates.json](./227649-stan-skates.json) |
+| Stan the Dumpling | 436215 | [436215-stan-the-dumpling.json](./436215-stan-the-dumpling.json) |
 | Stan's Magic Museum: Olympian Trouble | 367924 | [367924-stans-magic-museum-olympian-trouble.json](./367924-stans-magic-museum-olympian-trouble.json) |
 | StanÇact: Sexy Tenacious Girls | 264621 | [264621-stancact-sexy-tenacious-girls.json](./264621-stancact-sexy-tenacious-girls.json) |
 | Stancie | 105061 | [105061-stancie.json](./105061-stancie.json) |
@@ -28635,6 +28640,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starship Pegasus | 42166 | [42166-starship-pegasus.json](./42166-starship-pegasus.json) |
 | Starship Quasar | 136537 | [136537-starship-quasar.json](./136537-starship-quasar.json) |
 | Starship Rendezvous | 47508 | [47508-starship-rendezvous.json](./47508-starship-rendezvous.json) |
+| Starship Rivals | 436268 | [436268-starship-rivals.json](./436268-starship-rivals.json) |
 | Starship Saboteur Prototype | 133249 | [133249-starship-saboteur-prototype.json](./133249-starship-saboteur-prototype.json) |
 | Starship Scarwolf | 371933 | [371933-starship-scarwolf.json](./371933-starship-scarwolf.json) |
 | Starship Scramble | 263077 | [263077-starship-scramble.json](./263077-starship-scramble.json) |
@@ -33641,6 +33647,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sumo | 110716 | [110716-sumo.json](./110716-sumo.json) |
 | Sumo | 281686 | [281686-sumo.json](./281686-sumo.json) |
 | Sumo | 303084 | [303084-sumo.json](./303084-sumo.json) |
+| Sumo Dynasty | 436252 | [436252-sumo-dynasty.json](./436252-sumo-dynasty.json) |
 | Sumo Fighter | 49006 | [49006-sumo-fighter.json](./49006-sumo-fighter.json) |
 | Sumo Revise | 35024 | [35024-sumo-revise.json](./35024-sumo-revise.json) |
 | Sumo Rumble | 307974 | [307974-sumo-rumble.json](./307974-sumo-rumble.json) |
@@ -39542,6 +39549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swing Robot | 255172 | [255172-swing-robot.json](./255172-swing-robot.json) |
 | Swing Saga | 187465 | [187465-swing-saga.json](./187465-swing-saga.json) |
 | Swing Scale | 302223 | [302223-swing-scale.json](./302223-swing-scale.json) |
+| Swing Shift: Supper Club | 436246 | [436246-swing-shift-supper-club.json](./436246-swing-shift-supper-club.json) |
 | Swing Solver | 277293 | [277293-swing-solver.json](./277293-swing-solver.json) |
 | Swing Star | 58590 | [58590-swing-star.json](./58590-swing-star.json) |
 | Swing Striker | 133471 | [133471-swing-striker.json](./133471-swing-striker.json) |
