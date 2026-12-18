@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T21:05:54.424Z",
-  "total_soundtracks": 4183,
+  "generated_at": "2026-12-18T21:15:56.378Z",
+  "total_soundtracks": 4184,
   "games": [
     {
       "igdb_id": 292844,
@@ -28639,6 +28639,20 @@
       ]
     },
     {
+      "igdb_id": 413142,
+      "game_name": "Minkle's Masks of Mayhem",
+      "game_url": "https://ostdb.net/games/minkles-masks-of-mayhem",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27362e0ac750288801f915a29bc",
+      "albums": [
+        {
+          "album_name": "Minkle's Masks of Mayhem (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2CCePeChQYvPQ5AIFMTtEM",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 306141,
       "game_name": "Mio: Memories in Orbit",
       "game_url": "https://ostdb.net/games/mio-memories-in-orbit",
@@ -54057,7 +54071,7 @@
         {
           "album_name": "X4: Hyperion Pack (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5LLK7v2R484bKK15xbmA3y",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/x4-hyperion-pack-original-video-game-soundtrack/1798946070",
           "album_link_url": ""
         }
       ]
