@@ -1322,6 +1322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Know The Drill | 362980 | [362980-you-know-the-drill.json](./362980-you-know-the-drill.json) |
 | You Left Me. | 99119 | [99119-you-left-me.json](./99119-you-left-me.json) |
 | You Left Us | 293968 | [293968-you-left-us.json](./293968-you-left-us.json) |
+| You Lose You Scream | 435138 | [435138-you-lose-you-scream.json](./435138-you-lose-you-scream.json) |
 | You Lose. Good Day, Sir. | 180454 | [180454-you-lose-good-day-sir.json](./180454-you-lose-good-day-sir.json) |
 | You Love Him | 179102 | [179102-you-love-him.json](./179102-you-love-him.json) |
 | You Make the Game | 342878 | [342878-you-make-the-game.json](./342878-you-make-the-game.json) |
