@@ -504,7 +504,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Years Apart | 323989 | [323989-years-apart.json](./323989-years-apart.json) |
 | Years of Division | 244554 | [244554-years-of-division.json](./244554-years-of-division.json) |
 | Yebushou: Defeat Pirates | 261853 | [261853-yebushou-defeat-pirates.json](./261853-yebushou-defeat-pirates.json) |
-| Yecid | 417139 | [417139-yecid.json](./417139-yecid.json) |
 | Yedesna Shoots 2 | 315847 | [315847-yedesna-shoots-2.json](./315847-yedesna-shoots-2.json) |
 | Yedesna Shoots 3 | 327748 | [327748-yedesna-shoots-3.json](./327748-yedesna-shoots-3.json) |
 | Yedoma Globula | 140051 | [140051-yedoma-globula.json](./140051-yedoma-globula.json) |
@@ -769,7 +768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-kai Watch 1 Smartphone | 308252 | [308252-yo-kai-watch-1-smartphone.json](./308252-yo-kai-watch-1-smartphone.json) |
 | Yo-Kai Watch 2: Bony Spirits | 11658 | [11658-yo-kai-watch-2-bony-spirits.json](./11658-yo-kai-watch-2-bony-spirits.json) |
 | Yo-Kai Watch 2: Fleshy Souls | 24470 | [24470-yo-kai-watch-2-fleshy-souls.json](./24470-yo-kai-watch-2-fleshy-souls.json) |
-| Yo-kai Watch 2: Haunted Domain | 417168 | [417168-yo-kai-watch-2-haunted-domain.json](./417168-yo-kai-watch-2-haunted-domain.json) |
 | Yo-Kai Watch 2: Psychic Specters | 27129 | [27129-yo-kai-watch-2-psychic-specters.json](./27129-yo-kai-watch-2-psychic-specters.json) |
 | Yo-kai Watch 3 | 113249 | [113249-yo-kai-watch-3.json](./113249-yo-kai-watch-3.json) |
 | Yo-kai Watch 3: Sukiyaki | 113248 | [113248-yo-kai-watch-3-sukiyaki.json](./113248-yo-kai-watch-3-sukiyaki.json) |
@@ -787,7 +785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-Kai Watch Gerapo Rhythm | 337940 | [337940-yo-kai-watch-gerapo-rhythm.json](./337940-yo-kai-watch-gerapo-rhythm.json) |
 | Yo-kai Watch Land | 137418 | [137418-yo-kai-watch-land.json](./137418-yo-kai-watch-land.json) |
 | Yo-Kai Watch Wibble Wobble | 79191 | [79191-yo-kai-watch-wibble-wobble.json](./79191-yo-kai-watch-wibble-wobble.json) |
-| Yo-Kai Watch Wibble Wobble Mini | 417267 | [417267-yo-kai-watch-wibble-wobble-mini.json](./417267-yo-kai-watch-wibble-wobble-mini.json) |
 | Yo-Kai Watch Wibble Wobble: The Great Detective Nekomata | 397922 | [397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json](./397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json) |
 | Yo-kai Watch World | 104254 | [104254-yo-kai-watch-world.json](./104254-yo-kai-watch-world.json) |
 | Yo-kai Watch: Medal Wars | 109272 | [109272-yo-kai-watch-medal-wars.json](./109272-yo-kai-watch-medal-wars.json) |
@@ -1969,7 +1966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale | 159242 | [159242-yu-gi-oh-rush-duel-dawn-of-the-battle-royale.json](./159242-yu-gi-oh-rush-duel-dawn-of-the-battle-royale.json) |
 | Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale - Let's Go! Go Rush!! | 217963 | [217963-yu-gi-oh-rush-duel-dawn-of-the-battle-royale-lets-go-go-rush.json](./217963-yu-gi-oh-rush-duel-dawn-of-the-battle-royale-lets-go-go-rush.json) |
 | Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale - Let's Go! Go Rush!! Special Edition | 225342 | [225342-yu-gi-oh-rush-duel-dawn-of-the-battle-royale-lets-go-go-rush-special-edition.json](./225342-yu-gi-oh-rush-duel-dawn-of-the-battle-royale-lets-go-go-rush-special-edition.json) |
-| Yu-Gi-Oh! Tag Force GX | 417178 | [417178-yu-gi-oh-tag-force-gx.json](./417178-yu-gi-oh-tag-force-gx.json) |
 | Yu-Gi-Oh! The Dawn of Destiny | 6257 | [6257-yu-gi-oh-the-dawn-of-destiny.json](./6257-yu-gi-oh-the-dawn-of-destiny.json) |
 | Yu-Gi-Oh! The Eternal Duelist Soul | 11672 | [11672-yu-gi-oh-the-eternal-duelist-soul.json](./11672-yu-gi-oh-the-eternal-duelist-soul.json) |
 | Yu-Gi-Oh! The Falsebound Kingdom | 4582 | [4582-yu-gi-oh-the-falsebound-kingdom.json](./4582-yu-gi-oh-the-falsebound-kingdom.json) |
