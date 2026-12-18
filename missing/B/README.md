@@ -14288,6 +14288,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bones and Coins | 388776 | [388776-bones-and-coins.json](./388776-bones-and-coins.json) |
 | Bones and Magic | 197431 | [197431-bones-and-magic.json](./197431-bones-and-magic.json) |
 | Bones Beneath | 298073 | [298073-bones-beneath.json](./298073-bones-beneath.json) |
+| Bones for Soup | 435468 | [435468-bones-for-soup.json](./435468-bones-for-soup.json) |
 | Bones game online | 63726 | [63726-bones-game-online.json](./63726-bones-game-online.json) |
 | Bones in the Boneyard | 319339 | [319339-bones-in-the-boneyard.json](./319339-bones-in-the-boneyard.json) |
 | Bones of Halloween | 221096 | [221096-bones-of-halloween.json](./221096-bones-of-halloween.json) |
