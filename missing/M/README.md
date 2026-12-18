@@ -3267,6 +3267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mana Khemia: Student Alliance | 24307 | [24307-mana-khemia-student-alliance.json](./24307-mana-khemia-student-alliance.json) |
 | Mana Land | 369063 | [369063-mana-land.json](./369063-mana-land.json) |
 | Mana Launcher | 197443 | [197443-mana-launcher.json](./197443-mana-launcher.json) |
+| Mana Logic | 435082 | [435082-mana-logic.json](./435082-mana-logic.json) |
 | Mana Maker | 156940 | [156940-mana-maker.json](./156940-mana-maker.json) |
 | Mana Monsters | 321504 | [321504-mana-monsters.json](./321504-mana-monsters.json) |
 | Mana Quest | 272201 | [272201-mana-quest.json](./272201-mana-quest.json) |
@@ -3931,6 +3932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marcella Moon: Saboteurs on the River | 157731 | [157731-marcella-moon-saboteurs-on-the-river.json](./157731-marcella-moon-saboteurs-on-the-river.json) |
 | Marcella Moon: Secret on the Hill | 172088 | [172088-marcella-moon-secret-on-the-hill.json](./172088-marcella-moon-secret-on-the-hill.json) |
 | Marcella Moon: The Phantom of Harvest Grove | 373762 | [373762-marcella-moon-the-phantom-of-harvest-grove.json](./373762-marcella-moon-the-phantom-of-harvest-grove.json) |
+| March | 435145 | [435145-march.json](./435145-march.json) |
 | March Forward | 123936 | [123936-march-forward.json](./123936-march-forward.json) |
 | March March! | 203455 | [203455-march-march.json](./203455-march-march.json) |
 | March of Empires | 58926 | [58926-march-of-empires.json](./58926-march-of-empires.json) |
@@ -14019,6 +14021,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Walt Disney World Magic Kingdom Adventure | 254261 | [254261-minecraft-walt-disney-world-magic-kingdom-adventure.json](./254261-minecraft-walt-disney-world-magic-kingdom-adventure.json) |
 | MInecraft: Weapon Fusion 2 | 333585 | [333585-minecraft-weapon-fusion-2.json](./333585-minecraft-weapon-fusion-2.json) |
 | Minecraft: Wii U Edition | 84610 | [84610-minecraft-wii-u-edition.json](./84610-minecraft-wii-u-edition.json) |
+| Minecraft: Wilderness Bound - Haunts and Harvest | 434987 | [434987-minecraft-wilderness-bound-haunts-and-harvest.json](./434987-minecraft-wilderness-bound-haunts-and-harvest.json) |
 | Minecraft: Winter Whimsy Skin Pack | 324892 | [324892-minecraft-winter-whimsy-skin-pack.json](./324892-minecraft-winter-whimsy-skin-pack.json) |
 | Minecraft: World of Color Update | 221878 | [221878-minecraft-world-of-color-update.json](./221878-minecraft-world-of-color-update.json) |
 | Minecraft: Wukong Uproar In Heaven | 332582 | [332582-minecraft-wukong-uproar-in-heaven.json](./332582-minecraft-wukong-uproar-in-heaven.json) |
@@ -21530,6 +21533,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Munchies! | 78261 | [78261-munchies.json](./78261-munchies.json) |
 | MunchiesGretel | 406394 | [406394-munchiesgretel.json](./406394-munchiesgretel.json) |
 | Munchkin Digital | 220682 | [220682-munchkin-digital.json](./220682-munchkin-digital.json) |
+| Munchkin Digital: Clerical Errors | 435066 | [435066-munchkin-digital-clerical-errors.json](./435066-munchkin-digital-clerical-errors.json) |
 | Munchkin Digital: Unnatural Axe | 255020 | [255020-munchkin-digital-unnatural-axe.json](./255020-munchkin-digital-unnatural-axe.json) |
 | Munchkin Match: Magic Home Building | 106223 | [106223-munchkin-match-magic-home-building.json](./106223-munchkin-match-magic-home-building.json) |
 | Munchkin: Quacked Quest | 110314 | [110314-munchkin-quacked-quest.json](./110314-munchkin-quacked-quest.json) |
@@ -24832,6 +24836,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mythrera | 238676 | [238676-mythrera.json](./238676-mythrera.json) |
 | Myths & Fairy Tales Bundle | 274418 | [274418-myths-and-fairy-tales-bundle.json](./274418-myths-and-fairy-tales-bundle.json) |
 | Myths & Rites | 381296 | [381296-myths-and-rites.json](./381296-myths-and-rites.json) |
+| Myths and Legends | 435077 | [435077-myths-and-legends.json](./435077-myths-and-legends.json) |
 | Myths and Legends Bundle: Tunche & Black Book | 188026 | [188026-myths-and-legends-bundle-tunche-and-black-book.json](./188026-myths-and-legends-bundle-tunche-and-black-book.json) |
 | Myths and Legends Online | 130686 | [130686-myths-and-legends-online.json](./130686-myths-and-legends-online.json) |
 | Myths are 100% True | 307806 | [307806-myths-are-100-true.json](./307806-myths-are-100-true.json) |
