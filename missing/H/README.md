@@ -3239,6 +3239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Have You Ever? - Harry Potter Edition | 98832 | [98832-have-you-ever-harry-potter-edition.json](./98832-have-you-ever-harry-potter-edition.json) |
 | Have You Heard | 299263 | [299263-have-you-heard.json](./299263-have-you-heard.json) |
 | Have You Herd? | 235970 | [235970-have-you-herd.json](./235970-have-you-herd.json) |
+| Have You Seen My Knife? | 436459 | [436459-have-you-seen-my-knife.json](./436459-have-you-seen-my-knife.json) |
 | Have You Seen the Moon? | 407400 | [407400-have-you-seen-the-moon.json](./407400-have-you-seen-the-moon.json) |
 | Have You Seen This Cat? | 391457 | [391457-have-you-seen-this-cat.json](./391457-have-you-seen-this-cat.json) |
 | Have Your Monster | 314368 | [314368-have-your-monster.json](./314368-have-your-monster.json) |
@@ -6396,6 +6397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herald of the Mists | 310501 | [310501-herald-of-the-mists.json](./310501-herald-of-the-mists.json) |
 | Herald: An Interactive Period Drama - Book I & II | 27411 | [27411-herald-an-interactive-period-drama-book-i-and-ii.json](./27411-herald-an-interactive-period-drama-book-i-and-ii.json) |
 | Herald: The Interactive Period Drama - Complete Edition | 226443 | [226443-herald-the-interactive-period-drama-complete-edition.json](./226443-herald-the-interactive-period-drama-complete-edition.json) |
+| Heraldia | 436429 | [436429-heraldia.json](./436429-heraldia.json) |
 | Heralds of Silence. Chapter one | 238682 | [238682-heralds-of-silence-chapter-one.json](./238682-heralds-of-silence-chapter-one.json) |
 | Heralds of the Avirentes: Ch. 1 - Wings of Change | 244474 | [244474-heralds-of-the-avirentes-ch-1-wings-of-change.json](./244474-heralds-of-the-avirentes-ch-1-wings-of-change.json) |
 | Heralds of The Order | 108466 | [108466-heralds-of-the-order.json](./108466-heralds-of-the-order.json) |
