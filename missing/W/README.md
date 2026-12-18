@@ -2764,6 +2764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waterfall Canyon | 223683 | [223683-waterfall-canyon.json](./223683-waterfall-canyon.json) |
 | Waterfall Prisoner | 244932 | [244932-waterfall-prisoner.json](./244932-waterfall-prisoner.json) |
 | Waterflow | 377533 | [377533-waterflow.json](./377533-waterflow.json) |
+| Waterfowl | 435061 | [435061-waterfowl.json](./435061-waterfowl.json) |
 | Waterful | 404861 | [404861-waterful.json](./404861-waterful.json) |
 | Watergate Xtreme | 52090 | [52090-watergate-xtreme.json](./52090-watergate-xtreme.json) |
 | Waterhead | 433497 | [433497-waterhead.json](./433497-waterhead.json) |
@@ -5712,6 +5713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wild Chorus | 368994 | [368994-wild-chorus.json](./368994-wild-chorus.json) |
 | Wild City | 253481 | [253481-wild-city.json](./253481-wild-city.json) |
 | Wild City | 350594 | [350594-wild-city.json](./350594-wild-city.json) |
+| Wild Combat | 435075 | [435075-wild-combat.json](./435075-wild-combat.json) |
 | Wild Cosmos | 381862 | [381862-wild-cosmos.json](./381862-wild-cosmos.json) |
 | Wild Country | 151014 | [151014-wild-country.json](./151014-wild-country.json) |
 | Wild Cup Soccer | 38841 | [38841-wild-cup-soccer.json](./38841-wild-cup-soccer.json) |
