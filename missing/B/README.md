@@ -6645,6 +6645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beer Shooter | 101526 | [101526-beer-shooter.json](./101526-beer-shooter.json) |
 | Beer Simulator | 303920 | [303920-beer-simulator.json](./303920-beer-simulator.json) |
 | Beer Strip | 367024 | [367024-beer-strip.json](./367024-beer-strip.json) |
+| Beer Thirty | 435527 | [435527-beer-thirty.json](./435527-beer-thirty.json) |
 | Beer Trivia | 72012 | [72012-beer-trivia.json](./72012-beer-trivia.json) |
 | Beer, Babes and Dragons | 56642 | [56642-beer-babes-and-dragons.json](./56642-beer-babes-and-dragons.json) |
 | Beer! | 57091 | [57091-beer.json](./57091-beer.json) |
@@ -17214,6 +17215,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brewery Simulator | 434503 | [434503-brewery-simulator.json](./434503-brewery-simulator.json) |
 | Brewess | 245835 | [245835-brewess.json](./245835-brewess.json) |
 | Brewgether | 406123 | [406123-brewgether.json](./406123-brewgether.json) |
+| Brewhaven | 435521 | [435521-brewhaven.json](./435521-brewhaven.json) |
 | Brewing Drawings | 184891 | [184891-brewing-drawings.json](./184891-brewing-drawings.json) |
 | Brewing Haus | 267744 | [267744-brewing-haus.json](./267744-brewing-haus.json) |
 | Brewmaster | 145287 | [145287-brewmaster.json](./145287-brewmaster.json) |
