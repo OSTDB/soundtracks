@@ -3880,6 +3880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fear Below Zero | 353615 | [353615-fear-below-zero.json](./353615-fear-below-zero.json) |
 | Fear Calibration | 303072 | [303072-fear-calibration.json](./303072-fear-calibration.json) |
 | Fear Corporation | 165767 | [165767-fear-corporation.json](./165767-fear-corporation.json) |
+| Fear Deeps | 435051 | [435051-fear-deeps.json](./435051-fear-deeps.json) |
 | Fear Dog The Bolota Escape | 379159 | [379159-fear-dog-the-bolota-escape.json](./379159-fear-dog-the-bolota-escape.json) |
 | Fear Drive | 408843 | [408843-fear-drive.json](./408843-fear-drive.json) |
 | Fear Effect | 320361 | [320361-fear-effect.json](./320361-fear-effect.json) |
@@ -4474,6 +4475,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ferra | 344144 | [344144-ferra.json](./344144-ferra.json) |
 | Ferra | 400922 | [400922-ferra.json](./400922-ferra.json) |
 | Ferral Quest | 308182 | [308182-ferral-quest.json](./308182-ferral-quest.json) |
+| Ferrano: Beyond Redline | 435142 | [435142-ferrano-beyond-redline.json](./435142-ferrano-beyond-redline.json) |
 | Ferrari Challenge: Trofeo Pirelli | 259269 | [259269-ferrari-challenge-trofeo-pirelli.json](./259269-ferrari-challenge-trofeo-pirelli.json) |
 | Ferrari Challenge: Trofeo Pirelli | 259270 | [259270-ferrari-challenge-trofeo-pirelli.json](./259270-ferrari-challenge-trofeo-pirelli.json) |
 | Ferrari Challenge: Trofeo Pirelli | 4855 | [4855-ferrari-challenge-trofeo-pirelli.json](./4855-ferrari-challenge-trofeo-pirelli.json) |
@@ -5342,6 +5344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fill me up | 190050 | [190050-fill-me-up.json](./190050-fill-me-up.json) |
 | Fill Missing Letters | 187977 | [187977-fill-missing-letters.json](./187977-fill-missing-letters.json) |
 | Fill Multicolor | 283380 | [283380-fill-multicolor.json](./283380-fill-multicolor.json) |
+| Fill the Bucket | 435148 | [435148-fill-the-bucket.json](./435148-fill-the-bucket.json) |
 | Fill the Cup | 228220 | [228220-fill-the-cup.json](./228220-fill-the-cup.json) |
 | Fill The Cup | 315705 | [315705-fill-the-cup.json](./315705-fill-the-cup.json) |
 | Fill The Cup 2 | 353560 | [353560-fill-the-cup-2.json](./353560-fill-the-cup-2.json) |
@@ -7371,6 +7374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fishing Mega-Game | 373002 | [373002-fishing-mega-game.json](./373002-fishing-mega-game.json) |
 | Fishing Minigame 2 | 273921 | [273921-fishing-minigame-2.json](./273921-fishing-minigame-2.json) |
 | Fishing Nation | 252686 | [252686-fishing-nation.json](./252686-fishing-nation.json) |
+| Fishing on My Desktop | 435076 | [435076-fishing-on-my-desktop.json](./435076-fishing-on-my-desktop.json) |
 | Fishing on the Fly | 98620 | [98620-fishing-on-the-fly.json](./98620-fishing-on-the-fly.json) |
 | Fishing Online | 274975 | [274975-fishing-online.json](./274975-fishing-online.json) |
 | Fishing Paradise 3D | 25744 | [25744-fishing-paradise-3d.json](./25744-fishing-paradise-3d.json) |
@@ -12354,6 +12358,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FP Runner | 90329 | [90329-fp-runner.json](./90329-fp-runner.json) |
 | FPAH: Foul Play Air Hockey | 197653 | [197653-fpah-foul-play-air-hockey.json](./197653-fpah-foul-play-air-hockey.json) |
 | FPBI Test Program | 403377 | [403377-fpbi-test-program.json](./403377-fpbi-test-program.json) |
+| FPI Bank: Cryptocalypse | 435052 | [435052-fpi-bank-cryptocalypse.json](./435052-fpi-bank-cryptocalypse.json) |
 | FPJ's Ang Probinsyano | 83707 | [83707-fpjs-ang-probinsyano.json](./83707-fpjs-ang-probinsyano.json) |
 | FPS Arena Online | 195707 | [195707-fps-arena-online.json](./195707-fps-arena-online.json) |
 | FPS Bullet Storm | 356531 | [356531-fps-bullet-storm.json](./356531-fps-bullet-storm.json) |
@@ -13010,6 +13015,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freecell Solitaire Deluxe | 125682 | [125682-freecell-solitaire-deluxe.json](./125682-freecell-solitaire-deluxe.json) |
 | Freecell Ultimate | 88395 | [88395-freecell-ultimate.json](./88395-freecell-ultimate.json) |
 | FreeCell X | 100993 | [100993-freecell-x.json](./100993-freecell-x.json) |
+| FreeChance | 435083 | [435083-freechance.json](./435083-freechance.json) |
 | FreeChicken | 274800 | [274800-freechicken.json](./274800-freechicken.json) |
 | Freeciv | 73190 | [73190-freeciv.json](./73190-freeciv.json) |
 | FreeCol | 92716 | [92716-freecol.json](./92716-freecol.json) |
