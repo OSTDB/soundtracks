@@ -2894,6 +2894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neonicum | 76797 | [76797-neonicum.json](./76797-neonicum.json) |
 | Neonimo | 187797 | [187797-neonimo.json](./187797-neonimo.json) |
 | Neonis | 121190 | [121190-neonis.json](./121190-neonis.json) |
+| Neonix | 436060 | [436060-neonix.json](./436060-neonix.json) |
 | NeonLore | 197916 | [197916-neonlore.json](./197916-neonlore.json) |
 | NeonNoir | 233832 | [233832-neonnoir.json](./233832-neonnoir.json) |
 | Neonoen | 120782 | [120782-neonoen.json](./120782-neonoen.json) |
