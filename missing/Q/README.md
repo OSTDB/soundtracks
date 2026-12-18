@@ -207,7 +207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QT | 130386 | [130386-qt.json](./130386-qt.json) |
 | QTE Champ | 79657 | [79657-qte-champ.json](./79657-qte-champ.json) |
 | QTI: Quantum Tunnel Idle | 388154 | [388154-qti-quantum-tunnel-idle.json](./388154-qti-quantum-tunnel-idle.json) |
-| Qti129 | 416191 | [416191-qti129.json](./416191-qti129.json) |
 | Qū Mèi: Jiàohuà | 98330 | [98330-qu-mei-jiaohua.json](./98330-qu-mei-jiaohua.json) |
 | Qu Zone | 360873 | [360873-qu-zone.json](./360873-qu-zone.json) |
 | Qu-tros | 112582 | [112582-qu-tros.json](./112582-qu-tros.json) |
@@ -501,7 +500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Conundrum: The Desmond Debacle | 172125 | [172125-quantum-conundrum-the-desmond-debacle.json](./172125-quantum-conundrum-the-desmond-debacle.json) |
 | Quantum Cortex | 261681 | [261681-quantum-cortex.json](./261681-quantum-cortex.json) |
 | Quantum Covenant | 113718 | [113718-quantum-covenant.json](./113718-quantum-covenant.json) |
-| Quantum Covenant | 416236 | [416236-quantum-covenant.json](./416236-quantum-covenant.json) |
 | Quantum Curse | 385776 | [385776-quantum-curse.json](./385776-quantum-curse.json) |
 | Quantum Derail | 182939 | [182939-quantum-derail.json](./182939-quantum-derail.json) |
 | Quantum Derelict | 254408 | [254408-quantum-derelict.json](./254408-quantum-derelict.json) |
