@@ -453,6 +453,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Racecar Crashers | 391835 | [391835-racecar-crashers.json](./391835-racecar-crashers.json) |
 | RaceClub | 391381 | [391381-raceclub.json](./391381-raceclub.json) |
 | RaceCraft | 238861 | [238861-racecraft.json](./238861-racecraft.json) |
+| Racedle | 434985 | [434985-racedle.json](./434985-racedle.json) |
 | RaceLeague | 168128 | [168128-raceleague.json](./168128-raceleague.json) |
 | Racer | 282668 | [282668-racer.json](./282668-racer.json) |
 | Racer | 79859 | [79859-racer.json](./79859-racer.json) |
