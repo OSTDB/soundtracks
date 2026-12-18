@@ -220,7 +220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kago | 412327 | [412327-kago.json](./412327-kago.json) |
 | Kago no Naka no Alicis | 218383 | [218383-kago-no-naka-no-alicis.json](./218383-kago-no-naka-no-alicis.json) |
 | Kagura Genesis: Kuon's Story | 277258 | [277258-kagura-genesis-kuons-story.json](./277258-kagura-genesis-kuons-story.json) |
-| Kagura Survivors x Summer Memories | 417099 | [417099-kagura-survivors-x-summer-memories.json](./417099-kagura-survivors-x-summer-memories.json) |
 | Kagura Survivors: Endless Night | 243538 | [243538-kagura-survivors-endless-night.json](./243538-kagura-survivors-endless-night.json) |
 | Kagura's Dreamland | 156767 | [156767-kaguras-dreamland.json](./156767-kaguras-dreamland.json) |
 | Kaguya | 357821 | [357821-kaguya.json](./357821-kaguya.json) |
@@ -1004,7 +1003,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karagon | 190048 | [190048-karagon.json](./190048-karagon.json) |
 | Karakage The Sky Shadow | 356934 | [356934-karakage-the-sky-shadow.json](./356934-karakage-the-sky-shadow.json) |
 | Karakai Simuation Game | 133248 | [133248-karakai-simuation-game.json](./133248-karakai-simuation-game.json) |
-| Karakam: Call of the Dark Manor | 417071 | [417071-karakam-call-of-the-dark-manor.json](./417071-karakam-call-of-the-dark-manor.json) |
 | Karakara | 19811 | [19811-karakara.json](./19811-karakara.json) |
 | Karakara 2 | 75797 | [75797-karakara-2.json](./75797-karakara-2.json) |
 | Karakia Shooter | 158139 | [158139-karakia-shooter.json](./158139-karakia-shooter.json) |
@@ -1239,7 +1237,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kart kids | 129433 | [129433-kart-kids.json](./129433-kart-kids.json) |
 | Kart Krashers | 23588 | [23588-kart-krashers.json](./23588-kart-krashers.json) |
 | Kart Life | 260589 | [260589-kart-life.json](./260589-kart-life.json) |
-| Kart n' Crazy | 417059 | [417059-kart-n-crazy.json](./417059-kart-n-crazy.json) |
 | Kart Race | 50308 | [50308-kart-race.json](./50308-kart-race.json) |
 | Kart Race Kimete wa Drift! | 286363 | [286363-kart-race-kimete-wa-drift.json](./286363-kart-race-kimete-wa-drift.json) |
 | Kart Racer | 50968 | [50968-kart-racer.json](./50968-kart-racer.json) |
@@ -1667,7 +1664,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kebab Bar Tycoon: Extended Edition | 295675 | [295675-kebab-bar-tycoon-extended-edition.json](./295675-kebab-bar-tycoon-extended-edition.json) |
 | Kebab Bar Tycoon: Premium Edition | 303845 | [303845-kebab-bar-tycoon-premium-edition.json](./303845-kebab-bar-tycoon-premium-edition.json) |
 | Kebab Chefs!: Restaurant Simulator | 156653 | [156653-kebab-chefs-restaurant-simulator.json](./156653-kebab-chefs-restaurant-simulator.json) |
-| Kebab Dynasty | 417064 | [417064-kebab-dynasty.json](./417064-kebab-dynasty.json) |
 | Kebab House | 158587 | [158587-kebab-house.json](./158587-kebab-house.json) |
 | Kebab it Up! | 81091 | [81091-kebab-it-up.json](./81091-kebab-it-up.json) |
 | Kebab Simulator | 301359 | [301359-kebab-simulator.json](./301359-kebab-simulator.json) |
@@ -2529,7 +2525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kid Icarus: Uprising | 3665 | [3665-kid-icarus-uprising.json](./3665-kid-icarus-uprising.json) |
 | Kid Kharagma | 344323 | [344323-kid-kharagma.json](./344323-kid-kharagma.json) |
 | Kid Kirby | 176042 | [176042-kid-kirby.json](./176042-kid-kirby.json) |
-| Kid Kirby Recreated | 417293 | [417293-kid-kirby-recreated.json](./417293-kid-kirby-recreated.json) |
 | Kid Klown in Crazy Chase | 6349 | [6349-kid-klown-in-crazy-chase.json](./6349-kid-klown-in-crazy-chase.json) |
 | Kid Klown in Crazy Chase 2: Love Love Hani Soudatsusen | 64508 | [64508-kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen.json](./64508-kid-klown-in-crazy-chase-2-love-love-hani-soudatsusen.json) |
 | Kid Kool and the Quest for the Seven Wonder Herbs | 48150 | [48150-kid-kool-and-the-quest-for-the-seven-wonder-herbs.json](./48150-kid-kool-and-the-quest-for-the-seven-wonder-herbs.json) |
@@ -4280,7 +4275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kirby and the Forgotten Land | 208400 | [208400-kirby-and-the-forgotten-land.json](./208400-kirby-and-the-forgotten-land.json) |
 | Kirby and the Forgotten Land: Nintendo Switch 2 Edition + Star-Crossed World | 338074 | [338074-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world.json](./338074-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world.json) |
 | Kirby and the Rainbow Curse | 7338 | [7338-kirby-and-the-rainbow-curse.json](./7338-kirby-and-the-rainbow-curse.json) |
-| Kirby and the World Beyond | 417186 | [417186-kirby-and-the-world-beyond.json](./417186-kirby-and-the-world-beyond.json) |
 | Kirby Battle Blitz! | 278474 | [278474-kirby-battle-blitz.json](./278474-kirby-battle-blitz.json) |
 | Kirby Battle Royale | 66788 | [66788-kirby-battle-royale.json](./66788-kirby-battle-royale.json) |
 | Kirby Bowl 64 | 298858 | [298858-kirby-bowl-64.json](./298858-kirby-bowl-64.json) |
@@ -4392,7 +4386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kisaragi Gold Star: Nonstop Go Go!! | 272535 | [272535-kisaragi-gold-star-nonstop-go-go.json](./272535-kisaragi-gold-star-nonstop-go-go.json) |
 | Kisaragi no Hougyoku | 32132 | [32132-kisaragi-no-hougyoku.json](./32132-kisaragi-no-hougyoku.json) |
 | Kisaragi's Dangerously Erotic Certification Exam! Resistance Is Futile | 82752 | [82752-kisaragis-dangerously-erotic-certification-exam-resistance-is-futile.json](./82752-kisaragis-dangerously-erotic-certification-exam-resistance-is-futile.json) |
-| Kisei Joker | 417457 | [417457-kisei-joker.json](./417457-kisei-joker.json) |
 | Kisekae Monogatari | 228612 | [228612-kisekae-monogatari.json](./228612-kisekae-monogatari.json) |
 | Kisekae Series 2: Oshare Nikki | 281695 | [281695-kisekae-series-2-oshare-nikki.json](./281695-kisekae-series-2-oshare-nikki.json) |
 | Kisekae Series 3: Kisekae Hamster | 281697 | [281697-kisekae-series-3-kisekae-hamster.json](./281697-kisekae-series-3-kisekae-hamster.json) |
@@ -4606,7 +4599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitten Adventure: A Very Meow Christmas | 232859 | [232859-kitten-adventure-a-very-meow-christmas.json](./232859-kitten-adventure-a-very-meow-christmas.json) |
 | Kitten Adventure: Ultimate Meow! | 217869 | [217869-kitten-adventure-ultimate-meow.json](./217869-kitten-adventure-ultimate-meow.json) |
 | Kitten Adventures in City Park | 44165 | [44165-kitten-adventures-in-city-park.json](./44165-kitten-adventures-in-city-park.json) |
-| Kitten Airsoft | 417250 | [417250-kitten-airsoft.json](./417250-kitten-airsoft.json) |
 | Kitten and Food: Adventure Park | 108022 | [108022-kitten-and-food-adventure-park.json](./108022-kitten-and-food-adventure-park.json) |
 | Kitten Burst | 201690 | [201690-kitten-burst.json](./201690-kitten-burst.json) |
 | Kitten Cannon | 25889 | [25889-kitten-cannon.json](./25889-kitten-cannon.json) |
@@ -4878,7 +4870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Klonoa Phantasy Reverie Series: Digital Deluxe Edition | 218506 | [218506-klonoa-phantasy-reverie-series-digital-deluxe-edition.json](./218506-klonoa-phantasy-reverie-series-digital-deluxe-edition.json) |
 | Klonoa Phantasy Reverie Series: Special Edition | 201032 | [201032-klonoa-phantasy-reverie-series-special-edition.json](./201032-klonoa-phantasy-reverie-series-special-edition.json) |
 | Klonoa: Door to Phantomile | 270725 | [270725-klonoa-door-to-phantomile.json](./270725-klonoa-door-to-phantomile.json) |
-| Klonoa: Door to Phantomile - Recompiled | 417038 | [417038-klonoa-door-to-phantomile-recompiled.json](./417038-klonoa-door-to-phantomile-recompiled.json) |
 | Klonoa: Empire of Dreams | 6492 | [6492-klonoa-empire-of-dreams.json](./6492-klonoa-empire-of-dreams.json) |
 | Klonoa: Project Moonlight | 316309 | [316309-klonoa-project-moonlight.json](./316309-klonoa-project-moonlight.json) |
 | Klonoa: The Dream Chapter | 326551 | [326551-klonoa-the-dream-chapter.json](./326551-klonoa-the-dream-chapter.json) |
