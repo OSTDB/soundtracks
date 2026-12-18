@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-18T20:45:57.737Z",
-  "total_soundtracks": 4182,
+  "generated_at": "2026-12-18T21:05:54.424Z",
+  "total_soundtracks": 4183,
   "games": [
     {
       "igdb_id": 292844,
@@ -54044,6 +54044,20 @@
           "album_name": "X4:Foundations (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3DvAeJqtE53XmHAxLSzD8q",
           "apple_music_url": "https://music.apple.com/us/album/x4-foundations-original-soundtrack/1444763016",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 413188,
+      "game_name": "X4: Hyperion Pack",
+      "game_url": "https://ostdb.net/games/x4-hyperion-pack",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27383222bf03c2ca1861e8a73b5",
+      "albums": [
+        {
+          "album_name": "X4: Hyperion Pack (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5LLK7v2R484bKK15xbmA3y",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
