@@ -1980,6 +1980,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BallStrike | 142758 | [142758-ballstrike.json](./142758-ballstrike.json) |
 | Ballsvoid | 242492 | [242492-ballsvoid.json](./242492-ballsvoid.json) |
 | Ballsy! World Cup 2020 | 143800 | [143800-ballsy-world-cup-2020.json](./143800-ballsy-world-cup-2020.json) |
+| BallsyDrop | 435146 | [435146-ballsydrop.json](./435146-ballsydrop.json) |
 | Balltopia | 375529 | [375529-balltopia.json](./375529-balltopia.json) |
 | Balltris | 119291 | [119291-balltris.json](./119291-balltris.json) |
 | Bally Fears: The Introduction Game | 317403 | [317403-bally-fears-the-introduction-game.json](./317403-bally-fears-the-introduction-game.json) |
@@ -3110,6 +3111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Barrels Up | 75181 | [75181-barrels-up.json](./75181-barrels-up.json) |
 | Barren Depths | 224841 | [224841-barren-depths.json](./224841-barren-depths.json) |
 | Barren Realms Elite | 97310 | [97310-barren-realms-elite.json](./97310-barren-realms-elite.json) |
+| Barrenny | 435081 | [435081-barrenny.json](./435081-barrenny.json) |
 | Barrett Foster: Chapter One | 250403 | [250403-barrett-foster-chapter-one.json](./250403-barrett-foster-chapter-one.json) |
 | Barrhell | 276702 | [276702-barrhell.json](./276702-barrhell.json) |
 | Barricade | 18116 | [18116-barricade.json](./18116-barricade.json) |
@@ -4971,6 +4973,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battleships: Command of the Sea | 193399 | [193399-battleships-command-of-the-sea.json](./193399-battleships-command-of-the-sea.json) |
 | Battleshots: Chaos Edition | 321945 | [321945-battleshots-chaos-edition.json](./321945-battleshots-chaos-edition.json) |
 | BattleSide | 267477 | [267477-battleside.json](./267477-battleside.json) |
+| BattleSiege | 435134 | [435134-battlesiege.json](./435134-battlesiege.json) |
 | Battlesight | 132128 | [132128-battlesight.json](./132128-battlesight.json) |
 | BattleSky Brigade: Harpooner | 122764 | [122764-battlesky-brigade-harpooner.json](./122764-battlesky-brigade-harpooner.json) |
 | BattleSky Brigade: TapTap | 122763 | [122763-battlesky-brigade-taptap.json](./122763-battlesky-brigade-taptap.json) |
@@ -10019,6 +10022,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Geyser: Couriers of Darkness | 57853 | [57853-black-geyser-couriers-of-darkness.json](./57853-black-geyser-couriers-of-darkness.json) |
 | Black Geyser: Couriers of Darkness - Tales of the Moon Cult | 379444 | [379444-black-geyser-couriers-of-darkness-tales-of-the-moon-cult.json](./379444-black-geyser-couriers-of-darkness-tales-of-the-moon-cult.json) |
 | Black Goat | 355193 | [355193-black-goat.json](./355193-black-goat.json) |
+| Black Goblin | 435073 | [435073-black-goblin.json](./435073-black-goblin.json) |
 | Black Gold | 136436 | [136436-black-gold.json](./136436-black-gold.json) |
 | Black Gold | 14609 | [14609-black-gold.json](./14609-black-gold.json) |
 | Black Gold | 156052 | [156052-black-gold.json](./156052-black-gold.json) |
