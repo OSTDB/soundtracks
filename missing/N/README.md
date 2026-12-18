@@ -2084,6 +2084,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Negative | 183781 | [183781-negative.json](./183781-negative.json) |
 | Negative Atmosphere | 117273 | [117273-negative-atmosphere.json](./117273-negative-atmosphere.json) |
 | Negative Atmosphere: Emergency Room | 232667 | [232667-negative-atmosphere-emergency-room.json](./232667-negative-atmosphere-emergency-room.json) |
+| Negative Edge | 436222 | [436222-negative-edge.json](./436222-negative-edge.json) |
 | Negative Energy | 333320 | [333320-negative-energy.json](./333320-negative-energy.json) |
 | Negative Nancy | 125474 | [125474-negative-nancy.json](./125474-negative-nancy.json) |
 | Negative One | 229779 | [229779-negative-one.json](./229779-negative-one.json) |
@@ -6037,6 +6038,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nintendo World Championships 1990 | 9250 | [9250-nintendo-world-championships-1990.json](./9250-nintendo-world-championships-1990.json) |
 | Nintendo World Championships: NES Edition | 299862 | [299862-nintendo-world-championships-nes-edition.json](./299862-nintendo-world-championships-nes-edition.json) |
 | Nintendo World Championships: NES Edition - Deluxe Set | 313619 | [313619-nintendo-world-championships-nes-edition-deluxe-set.json](./313619-nintendo-world-championships-nes-edition-deluxe-set.json) |
+| Nintendo World Class Service: Control Deck Test Cartridge | 436267 | [436267-nintendo-world-class-service-control-deck-test-cartridge.json](./436267-nintendo-world-class-service-control-deck-test-cartridge.json) |
 | Nintendo World Cup | 191743 | [191743-nintendo-world-cup.json](./191743-nintendo-world-cup.json) |
 | Nintendogs + Cats: French Bulldog & New Friends | 85600 | [85600-nintendogs-cats-french-bulldog-and-new-friends.json](./85600-nintendogs-cats-french-bulldog-and-new-friends.json) |
 | Nintendogs + Cats: Golden Retriever & New Friends | 21935 | [21935-nintendogs-cats-golden-retriever-and-new-friends.json](./21935-nintendogs-cats-golden-retriever-and-new-friends.json) |
@@ -6531,6 +6533,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Place Like | 215430 | [215430-no-place-like.json](./215430-no-place-like.json) |
 | No Place To Hide | 274855 | [274855-no-place-to-hide.json](./274855-no-place-to-hide.json) |
 | No Plan B | 132448 | [132448-no-plan-b.json](./132448-no-plan-b.json) |
+| No Plates | 436270 | [436270-no-plates.json](./436270-no-plates.json) |
 | No Play No Die | 233534 | [233534-no-play-no-die.json](./233534-no-play-no-die.json) |
 | No Players Online | 296122 | [296122-no-players-online.json](./296122-no-players-online.json) |
 | No Players Online Classic | 125275 | [125275-no-players-online-classic.json](./125275-no-players-online-classic.json) |
