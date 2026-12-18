@@ -1155,6 +1155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Camelia | 125144 | [125144-camelia.json](./125144-camelia.json) |
 | Camellia Train | 200530 | [200530-camellia-train.json](./200530-camellia-train.json) |
 | Camellia VR | 236131 | [236131-camellia-vr.json](./236131-camellia-vr.json) |
+| Camellia's Desktop Garden | 435135 | [435135-camellias-desktop-garden.json](./435135-camellias-desktop-garden.json) |
 | Camelot | 13989 | [13989-camelot.json](./13989-camelot.json) |
 | Camelot | 141242 | [141242-camelot.json](./141242-camelot.json) |
 | Camelot | 260089 | [260089-camelot.json](./260089-camelot.json) |
@@ -5964,6 +5965,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cellfish | 287063 | [287063-cellfish.json](./287063-cellfish.json) |
 | Cellings | 190202 | [190202-cellings.json](./190202-cellings.json) |
 | Cellitaire | 338713 | [338713-cellitaire.json](./338713-cellitaire.json) |
+| Cellka | 435079 | [435079-cellka.json](./435079-cellka.json) |
 | Cellmons | 204562 | [204562-cellmons.json](./204562-cellmons.json) |
 | Cellmount: Automata | 341633 | [341633-cellmount-automata.json](./341633-cellmount-automata.json) |
 | Cellofania | 279580 | [279580-cellofania.json](./279580-cellofania.json) |
