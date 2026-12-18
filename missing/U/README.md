@@ -851,7 +851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Sudoku: The Emperor's Challenge | 206270 | [206270-ultimate-sudoku-the-emperors-challenge.json](./206270-ultimate-sudoku-the-emperors-challenge.json) |
 | Ultimate Summer | 142268 | [142268-ultimate-summer.json](./142268-ultimate-summer.json) |
 | Ultimate Summer Boat | 51982 | [51982-ultimate-summer-boat.json](./51982-ultimate-summer-boat.json) |
-| Ultimate Super Bean | 414299 | [414299-ultimate-super-bean.json](./414299-ultimate-super-bean.json) |
 | Ultimate Super Luigi Wii: Ultimate Green Team | 245452 | [245452-ultimate-super-luigi-wii-ultimate-green-team.json](./245452-ultimate-super-luigi-wii-ultimate-green-team.json) |
 | Ultimate Super Powers Old Maid: 3Days | 185217 | [185217-ultimate-super-powers-old-maid-3days.json](./185217-ultimate-super-powers-old-maid-3days.json) |
 | Ultimate Surfing | 49984 | [49984-ultimate-surfing.json](./49984-ultimate-surfing.json) |
@@ -1367,7 +1366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Un-Dead Raids V.R. | 116477 | [116477-un-dead-raids-v-r.json](./116477-un-dead-raids-v-r.json) |
 | Un-Matching Game | 307293 | [307293-un-matching-game.json](./307293-un-matching-game.json) |
 | Un-Usual Hotline | 352520 | [352520-un-usual-hotline.json](./352520-un-usual-hotline.json) |
-| Un, Dos, Tres Responda Otra Vez | 413987 | [413987-un-dos-tres-responda-otra-vez.json](./413987-un-dos-tres-responda-otra-vez.json) |
 | Un:Birthday Song ~Ai wo Utau Shinigami~ | 54919 | [54919-un-birthday-song-ai-wo-utau-shinigami.json](./54919-un-birthday-song-ai-wo-utau-shinigami.json) |
 | Un:Birthday Song: Ai wo Utau Shinigami - Another Record | 199219 | [199219-un-birthday-song-ai-wo-utau-shinigami-another-record.json](./199219-un-birthday-song-ai-wo-utau-shinigami-another-record.json) |
 | Un:logical | 320393 | [320393-un-logical.json](./320393-un-logical.json) |
@@ -1612,7 +1610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncopy | 104698 | [104698-uncopy.json](./104698-uncopy.json) |
 | Uncorporeal: Alcatraz Island Lofts | 32089 | [32089-uncorporeal-alcatraz-island-lofts.json](./32089-uncorporeal-alcatraz-island-lofts.json) |
 | Uncorporeal: Fluffy! | 32120 | [32120-uncorporeal-fluffy.json](./32120-uncorporeal-fluffy.json) |
-| Uncosy | 414076 | [414076-uncosy.json](./414076-uncosy.json) |
 | Uncounted Isles | 219532 | [219532-uncounted-isles.json](./219532-uncounted-isles.json) |
 | Uncoven: The Seventh Day | 187053 | [187053-uncoven-the-seventh-day.json](./187053-uncoven-the-seventh-day.json) |
 | Uncover | 273390 | [273390-uncover.json](./273390-uncover.json) |
@@ -1946,7 +1943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Underfire | 157935 | [157935-underfire.json](./157935-underfire.json) |
 | Underflow | 101229 | [101229-underflow.json](./101229-underflow.json) |
 | Underfoot Queens | 217054 | [217054-underfoot-queens.json](./217054-underfoot-queens.json) |
-| UnderForged | 414474 | [414474-underforged.json](./414474-underforged.json) |
 | UnderGirl: Submission Path | 382080 | [382080-undergirl-submission-path.json](./382080-undergirl-submission-path.json) |
 | Undergod | 276153 | [276153-undergod.json](./276153-undergod.json) |
 | Undergoes | 312993 | [312993-undergoes.json](./312993-undergoes.json) |
@@ -2491,7 +2487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Union of Gnomes | 213004 | [213004-union-of-gnomes.json](./213004-union-of-gnomes.json) |
 | Union of Gnomes: Deluxe Edition | 401944 | [401944-union-of-gnomes-deluxe-edition.json](./401944-union-of-gnomes-deluxe-edition.json) |
 | Union of Koi Musubi | 53879 | [53879-union-of-koi-musubi.json](./53879-union-of-koi-musubi.json) |
-| Union of Rivals | 414845 | [414845-union-of-rivals.json](./414845-union-of-rivals.json) |
 | Unionatic | 166904 | [166904-unionatic.json](./166904-unionatic.json) |
 | UniOne | 47994 | [47994-unione.json](./47994-unione.json) |
 | Unionism Quartet | 399196 | [399196-unionism-quartet.json](./399196-unionism-quartet.json) |
@@ -3576,7 +3571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upward Restriction | 184155 | [184155-upward-restriction.json](./184155-upward-restriction.json) |
 | Upwards, Lonely Robot | 34066 | [34066-upwards-lonely-robot.json](./34066-upwards-lonely-robot.json) |
 | Upwards, Rain! The Post Office of Farewells | 318818 | [318818-upwards-rain-the-post-office-of-farewells.json](./318818-upwards-rain-the-post-office-of-farewells.json) |
-| Upwell | 414184 | [414184-upwell.json](./414184-upwell.json) |
 | Upwind | 433928 | [433928-upwind.json](./433928-upwind.json) |
 | Upwords | 78356 | [78356-upwords.json](./78356-upwords.json) |
 | UpWords, Boggle, Hangman & Word Hunter Collection | 84291 | [84291-upwords-boggle-hangman-and-word-hunter-collection.json](./84291-upwords-boggle-hangman-and-word-hunter-collection.json) |
