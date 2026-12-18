@@ -10160,6 +10160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Menateus | 72168 | [72168-menateus.json](./72168-menateus.json) |
 | Mencabrona | 299724 | [299724-mencabrona.json](./299724-mencabrona.json) |
 | Mencia: A Never Was Tale | 254727 | [254727-mencia-a-never-was-tale.json](./254727-mencia-a-never-was-tale.json) |
+| Mend | 436236 | [436236-mend.json](./436236-mend.json) |
 | Mend Arcade Battle | 169959 | [169959-mend-arcade-battle.json](./169959-mend-arcade-battle.json) |
 | Mend Game | 134928 | [134928-mend-game.json](./134928-mend-game.json) |
 | Mendacium | 273466 | [273466-mendacium.json](./273466-mendacium.json) |
@@ -11772,6 +11773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mickey Mousecapade | 8126 | [8126-mickey-mousecapade.json](./8126-mickey-mousecapade.json) |
 | Mickey no Boku ha Meitantei | 63051 | [63051-mickey-no-boku-ha-meitantei.json](./63051-mickey-no-boku-ha-meitantei.json) |
 | Mickey no Tokyo Disneyland Daibouken | 42543 | [42543-mickey-no-tokyo-disneyland-daibouken.json](./42543-mickey-no-tokyo-disneyland-daibouken.json) |
+| Mickey Palooka | 436248 | [436248-mickey-palooka.json](./436248-mickey-palooka.json) |
 | Mickey Storm and the Cursed Mask | 165587 | [165587-mickey-storm-and-the-cursed-mask.json](./165587-mickey-storm-and-the-cursed-mask.json) |
 | Mickey to Donald Magical Adventure 3 | 42489 | [42489-mickey-to-donald-magical-adventure-3.json](./42489-mickey-to-donald-magical-adventure-3.json) |
 | Mickey to Ooki na Furudokei | 299463 | [299463-mickey-to-ooki-na-furudokei.json](./299463-mickey-to-ooki-na-furudokei.json) |
@@ -22044,6 +22046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Music Soul | 63339 | [63339-music-soul.json](./63339-music-soul.json) |
 | Music Star: Life Simulator | 232093 | [232093-music-star-life-simulator.json](./232093-music-star-life-simulator.json) |
 | Music Store Simulator | 207326 | [207326-music-store-simulator.json](./207326-music-store-simulator.json) |
+| Music Studio Tycoon | 436197 | [436197-music-studio-tycoon.json](./436197-music-studio-tycoon.json) |
 | Music Summoner | 249874 | [249874-music-summoner.json](./249874-music-summoner.json) |
 | Music Talent Tycoon | 434101 | [434101-music-talent-tycoon.json](./434101-music-talent-tycoon.json) |
 | Music Thief | 191813 | [191813-music-thief.json](./191813-music-thief.json) |
