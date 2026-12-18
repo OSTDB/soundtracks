@@ -473,7 +473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate 4x4 Offroad Parking Trucks: Car Driving Racing Simulator 2023 | 242976 | [242976-ultimate-4x4-offroad-parking-trucks-car-driving-racing-simulator-2023.json](./242976-ultimate-4x4-offroad-parking-trucks-car-driving-racing-simulator-2023.json) |
 | Ultimate 4x4 Offroad Trucks: Car Racing Driving Simulator 2022 | 212619 | [212619-ultimate-4x4-offroad-trucks-car-racing-driving-simulator-2022.json](./212619-ultimate-4x4-offroad-trucks-car-racing-driving-simulator-2022.json) |
 | Ultimate 8 Ball | 44927 | [44927-ultimate-8-ball.json](./44927-ultimate-8-ball.json) |
-| Ultimate 8 Ball Pool | 415309 | [415309-ultimate-8-ball-pool.json](./415309-ultimate-8-ball-pool.json) |
 | Ultimate Action 4 Pack | 85749 | [85749-ultimate-action-4-pack.json](./85749-ultimate-action-4-pack.json) |
 | Ultimate Action Hero | 124708 | [124708-ultimate-action-hero.json](./124708-ultimate-action-hero.json) |
 | Ultimate Action Hero | 306364 | [306364-ultimate-action-hero.json](./306364-ultimate-action-hero.json) |
@@ -1243,7 +1242,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umi no Nushi Tsuri 2 | 61848 | [61848-umi-no-nushi-tsuri-2.json](./61848-umi-no-nushi-tsuri-2.json) |
 | Umi no Nushi Tsuri: Takara-jima ni Mukatte | 61850 | [61850-umi-no-nushi-tsuri-takara-jima-ni-mukatte.json](./61850-umi-no-nushi-tsuri-takara-jima-ni-mukatte.json) |
 | Umi no Oh! Yah! | 384496 | [384496-umi-no-oh-yah.json](./384496-umi-no-oh-yah.json) |
-| Umi to Mamono no Kodomo-tachi | 415268 | [415268-umi-to-mamono-no-kodomo-tachi.json](./415268-umi-to-mamono-no-kodomo-tachi.json) |
 | Umi Tsuri Mejin: Suzuki-hen | 37773 | [37773-umi-tsuri-mejin-suzuki-hen.json](./37773-umi-tsuri-mejin-suzuki-hen.json) |
 | Umichan Sentoryu | 309700 | [309700-umichan-sentoryu.json](./309700-umichan-sentoryu.json) |
 | Umichan Sorani | 201147 | [201147-umichan-sorani.json](./201147-umichan-sorani.json) |
@@ -1558,7 +1556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncivilized | 176176 | [176176-uncivilized.json](./176176-uncivilized.json) |
 | Unclaimed World | 17130 | [17130-unclaimed-world.json](./17130-unclaimed-world.json) |
 | Unclaimed World | 81528 | [81528-unclaimed-world.json](./81528-unclaimed-world.json) |
-| Unclaimed: Loot or Junk | 415035 | [415035-unclaimed-loot-or-junk.json](./415035-unclaimed-loot-or-junk.json) |
 | Uncle Albert's Fabulous Voyage | 25916 | [25916-uncle-alberts-fabulous-voyage.json](./25916-uncle-alberts-fabulous-voyage.json) |
 | Uncle Albert's Magical Album | 147321 | [147321-uncle-alberts-magical-album.json](./147321-uncle-alberts-magical-album.json) |
 | Uncle Albert's Mysterious Island | 411252 | [411252-uncle-alberts-mysterious-island.json](./411252-uncle-alberts-mysterious-island.json) |
@@ -2093,7 +2090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undertale: Call of the Void - Placek's Take | 329609 | [329609-undertale-call-of-the-void-placeks-take.json](./329609-undertale-call-of-the-void-placeks-take.json) |
 | Undertale: Chara Boss Fight | 283766 | [283766-undertale-chara-boss-fight.json](./283766-undertale-chara-boss-fight.json) |
 | Undertale: Collector's Edition | 136341 | [136341-undertale-collectors-edition.json](./136341-undertale-collectors-edition.json) |
-| Undertale: Cooking with Kindness | 415425 | [415425-undertale-cooking-with-kindness.json](./415425-undertale-cooking-with-kindness.json) |
 | Undertale: Disbelief | 136869 | [136869-undertale-disbelief.json](./136869-undertale-disbelief.json) |
 | UnderTale: DoctorTale | 330046 | [330046-undertale-doctortale.json](./330046-undertale-doctortale.json) |
 | Undertale: Gameboy Edition | 351529 | [351529-undertale-gameboy-edition.json](./351529-undertale-gameboy-edition.json) |
@@ -2450,7 +2446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unicorns on Unicycles | 158894 | [158894-unicorns-on-unicycles.json](./158894-unicorns-on-unicycles.json) |
 | Unicorns: The Troll Adventure | 360228 | [360228-unicorns-the-troll-adventure.json](./360228-unicorns-the-troll-adventure.json) |
 | Unicycle Giraffe | 318984 | [318984-unicycle-giraffe.json](./318984-unicycle-giraffe.json) |
-| Unicycle Journey | 415082 | [415082-unicycle-journey.json](./415082-unicycle-journey.json) |
 | Unicycle Legend | 244087 | [244087-unicycle-legend.json](./244087-unicycle-legend.json) |
 | Unicycle Pizza Time! | 314910 | [314910-unicycle-pizza-time.json](./314910-unicycle-pizza-time.json) |
 | Unicycle Rage | 350712 | [350712-unicycle-rage.json](./350712-unicycle-rage.json) |
@@ -3072,7 +3067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unscripted Fate | 295210 | [295210-unscripted-fate.json](./295210-unscripted-fate.json) |
 | Unseal | 404472 | [404472-unseal.json](./404472-unseal.json) |
 | Unsealed: The Mare | 384922 | [384922-unsealed-the-mare.json](./384922-unsealed-the-mare.json) |
-| Unsealed: Vigil | 414948 | [414948-unsealed-vigil.json](./414948-unsealed-vigil.json) |
 | Unseasonable Flowering | 399221 | [399221-unseasonable-flowering.json](./399221-unseasonable-flowering.json) |
 | Unseen | 165918 | [165918-unseen.json](./165918-unseen.json) |
 | Unseen | 328940 | [328940-unseen.json](./328940-unseen.json) |
@@ -3574,7 +3568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upward | 234353 | [234353-upward.json](./234353-upward.json) |
 | Upward | 281907 | [281907-upward.json](./281907-upward.json) |
 | Upward | 409921 | [409921-upward.json](./409921-upward.json) |
-| Upward | 415602 | [415602-upward.json](./415602-upward.json) |
 | Upward Restriction | 184155 | [184155-upward-restriction.json](./184155-upward-restriction.json) |
 | Upwards, Lonely Robot | 34066 | [34066-upwards-lonely-robot.json](./34066-upwards-lonely-robot.json) |
 | Upwards, Rain! The Post Office of Farewells | 318818 | [318818-upwards-rain-the-post-office-of-farewells.json](./318818-upwards-rain-the-post-office-of-farewells.json) |
@@ -4005,7 +3998,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utopian Mining | 408744 | [408744-utopian-mining.json](./408744-utopian-mining.json) |
 | Utopias: Navigating Without Coordinates | 132635 | [132635-utopias-navigating-without-coordinates.json](./132635-utopias-navigating-without-coordinates.json) |
 | Utopos | 156635 | [156635-utopos.json](./156635-utopos.json) |
-| uTris | 415733 | [415733-utris.json](./415733-utris.json) |
 | Utsuho's Great Hunger Battle | 262101 | [262101-utsuhos-great-hunger-battle.json](./262101-utsuhos-great-hunger-battle.json) |
 | Utsukushii Nihongo no Kakikata Hanashikata DS | 124114 | [124114-utsukushii-nihongo-no-kakikata-hanashikata-ds.json](./124114-utsukushii-nihongo-no-kakikata-hanashikata-ds.json) |
 | Utsurobi no Serentia | 301608 | [301608-utsurobi-no-serentia.json](./301608-utsurobi-no-serentia.json) |
