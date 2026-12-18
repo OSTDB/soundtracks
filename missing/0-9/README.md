@@ -3216,6 +3216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4ever Transit Authority | 95773 | [95773-4ever-transit-authority.json](./95773-4ever-transit-authority.json) |
 | 4evolve: Deep Stars | 23505 | [23505-4evolve-deep-stars.json](./23505-4evolve-deep-stars.json) |
 | 4Fools1 | 349958 | [349958-4fools1.json](./349958-4fools1.json) |
+| 4GG | 434998 | [434998-4gg.json](./434998-4gg.json) |
 | 4ife | 164127 | [164127-4ife.json](./164127-4ife.json) |
 | 4in1: Bomb Disposer/Armour Force/Black Forest Tale/2nd Space | 77296 | [77296-4in1-bomb-disposer-armour-force-black-forest-tale-2nd-space.json](./77296-4in1-bomb-disposer-armour-force-black-forest-tale-2nd-space.json) |
 | 4Islands | 124190 | [124190-4islands.json](./124190-4islands.json) |
@@ -4116,6 +4117,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9mm Roulette | 377408 | [377408-9mm-roulette.json](./377408-9mm-roulette.json) |
 | 9pm | 177510 | [177510-9pm.json](./177510-9pm.json) |
 | 9PM Football Managers | 243078 | [243078-9pm-football-managers.json](./243078-9pm-football-managers.json) |
+| 9R: Override Humanity | 435031 | [435031-9r-override-humanity.json](./435031-9r-override-humanity.json) |
 | 9Shot | 301034 | [301034-9shot.json](./301034-9shot.json) |
 | 9Squares | 94273 | [94273-9squares.json](./94273-9squares.json) |
 | 9th Dawn | 50404 | [50404-9th-dawn.json](./50404-9th-dawn.json) |
