@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T07:15:52.989Z",
-  "total_soundtracks": 4199,
+  "generated_at": "2026-12-19T07:35:59.222Z",
+  "total_soundtracks": 4200,
   "games": [
     {
       "igdb_id": 292844,
@@ -12191,7 +12191,7 @@
         {
           "album_name": "DIEATHLON (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1G38xZqkUfuNh1otWVBdp3",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dieathlon-original-game-soundtrack/6836953251",
           "album_link_url": ""
         }
       ]
@@ -47507,6 +47507,20 @@
         {
           "album_name": "The Ocean, Like Time (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4FWf3rdWJfPAtDXWq7p0qH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410892,
+      "game_name": "The One Fish",
+      "game_url": "https://ostdb.net/games/the-one-fish",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e34c196bd06e14e15f0d55ef",
+      "albums": [
+        {
+          "album_name": "The One Fish (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4ETbC2fobZnvyotiuH7aUH",
           "apple_music_url": "",
           "album_link_url": ""
         }
