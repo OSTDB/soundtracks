@@ -3224,6 +3224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Have You Seen My Knife? | 436459 | [436459-have-you-seen-my-knife.json](./436459-have-you-seen-my-knife.json) |
 | Have You Seen the Moon? | 407400 | [407400-have-you-seen-the-moon.json](./407400-have-you-seen-the-moon.json) |
 | Have You Seen This Cat? | 391457 | [391457-have-you-seen-this-cat.json](./391457-have-you-seen-this-cat.json) |
+| Have You Seen This Man? | 436633 | [436633-have-you-seen-this-man.json](./436633-have-you-seen-this-man.json) |
 | Have Your Monster | 314368 | [314368-have-your-monster.json](./314368-have-your-monster.json) |
 | Havelyn | 401019 | [401019-havelyn.json](./401019-havelyn.json) |
 | Haven | 296138 | [296138-haven.json](./296138-haven.json) |
@@ -7537,6 +7538,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hey, Man!: Born in the Electric | 273968 | [273968-hey-man-born-in-the-electric.json](./273968-hey-man-born-in-the-electric.json) |
 | Hey, That's My Fish! HD | 103930 | [103930-hey-thats-my-fish-hd.json](./103930-hey-thats-my-fish-hd.json) |
 | Hey! Here Are Some Letters | 296955 | [296955-hey-here-are-some-letters.json](./296955-hey-here-are-some-letters.json) |
+| Hey! Move Yer Butt! Lazy Hero! | 436613 | [436613-hey-move-yer-butt-lazy-hero.json](./436613-hey-move-yer-butt-lazy-hero.json) |
 | Hey! Pikmin | 28124 | [28124-hey-pikmin.json](./28124-hey-pikmin.json) |
 | Hey! Shopkeeper! | 400682 | [400682-hey-shopkeeper.json](./400682-hey-shopkeeper.json) |
 | Hey! Stop! | 40735 | [40735-hey-stop.json](./40735-hey-stop.json) |
