@@ -10347,6 +10347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackout | 85674 | [85674-blackout.json](./85674-blackout.json) |
 | BlackOut | 63061 | [63061-blackout.json](./63061-blackout.json) |
 | Blackout Arena | 390436 | [390436-blackout-arena.json](./390436-blackout-arena.json) |
+| Blackout City | 436390 | [436390-blackout-city.json](./436390-blackout-city.json) |
 | Blackout Hospital | 238533 | [238533-blackout-hospital.json](./238533-blackout-hospital.json) |
 | Blackout Memphis | 253414 | [253414-blackout-memphis.json](./253414-blackout-memphis.json) |
 | Blackout Rugby Manager | 126260 | [126260-blackout-rugby-manager.json](./126260-blackout-rugby-manager.json) |
@@ -17079,6 +17080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick | 92294 | [92294-brick.json](./92294-brick.json) |
 | Brick Bat Crazy | 147576 | [147576-brick-bat-crazy.json](./147576-brick-bat-crazy.json) |
 | Brick Battalion | 32208 | [32208-brick-battalion.json](./32208-brick-battalion.json) |
+| Brick Battle | 436349 | [436349-brick-battle.json](./436349-brick-battle.json) |
 | Brick BiuBiu | 154924 | [154924-brick-biubiu.json](./154924-brick-biubiu.json) |
 | Brick Blast | 376107 | [376107-brick-blast.json](./376107-brick-blast.json) |
 | Brick Blaster | 133326 | [133326-brick-blaster.json](./133326-brick-blaster.json) |
