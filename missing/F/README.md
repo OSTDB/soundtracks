@@ -8634,6 +8634,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FlightChess | 181061 | [181061-flightchess.json](./181061-flightchess.json) |
 | FlightGear | 51200 | [51200-flightgear.json](./51200-flightgear.json) |
 | Flightless | 218283 | [218283-flightless.json](./218283-flightless.json) |
+| Flightless | 436786 | [436786-flightless.json](./436786-flightless.json) |
 | Flightless | 62931 | [62931-flightless.json](./62931-flightless.json) |
 | Flightless | 74678 | [74678-flightless.json](./74678-flightless.json) |
 | Flightless Fighters | 391710 | [391710-flightless-fighters.json](./391710-flightless-fighters.json) |
