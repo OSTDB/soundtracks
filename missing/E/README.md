@@ -921,7 +921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echoes in White | 110723 | [110723-echoes-in-white.json](./110723-echoes-in-white.json) |
 | Echoes of a Thread | 393053 | [393053-echoes-of-a-thread.json](./393053-echoes-of-a-thread.json) |
 | Echoes of a Turnabout: Franziska von Karma | 318768 | [318768-echoes-of-a-turnabout-franziska-von-karma.json](./318768-echoes-of-a-turnabout-franziska-von-karma.json) |
-| Echoes of Above | 407874 | [407874-echoes-of-above.json](./407874-echoes-of-above.json) |
 | Echoes of Adventure | 346261 | [346261-echoes-of-adventure.json](./346261-echoes-of-adventure.json) |
 | Echoes of Aeons | 139142 | [139142-echoes-of-aeons.json](./139142-echoes-of-aeons.json) |
 | Echoes of Aetheria | 27759 | [27759-echoes-of-aetheria.json](./27759-echoes-of-aetheria.json) |
