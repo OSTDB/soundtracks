@@ -997,7 +997,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yōngbīng Zhàngē | 127232 | [127232-yongbing-zhange.json](./127232-yongbing-zhange.json) |
 | Yongjiang River | 376275 | [376275-yongjiang-river.json](./376275-yongjiang-river.json) |
 | Yǒngshì Chōng Chōng Chōng | 93675 | [93675-yongshi-chong-chong-chong.json](./93675-yongshi-chong-chong-chong.json) |
-| Yongye Xiezouqu | 411106 | [411106-yongye-xiezouqu.json](./411106-yongye-xiezouqu.json) |
 | Yǒngzhě de Shí Rì Rénshēng | 161573 | [161573-yongzhe-de-shi-ri-rensheng.json](./161573-yongzhe-de-shi-ri-rensheng.json) |
 | Yoobot Vs. Yoonot | 320350 | [320350-yoobot-vs-yoonot.json](./320350-yoobot-vs-yoonot.json) |
 | Yooca: Next Horizon | 369058 | [369058-yooca-next-horizon.json](./369058-yooca-next-horizon.json) |
@@ -1735,11 +1734,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys I & II: Complete | 80682 | [80682-ys-i-and-ii-complete.json](./80682-ys-i-and-ii-complete.json) |
 | Ys I & II: Eternal Story | 124499 | [124499-ys-i-and-ii-eternal-story.json](./124499-ys-i-and-ii-eternal-story.json) |
 | Ys I & II: Lost Ancient Kingdom | 206827 | [206827-ys-i-and-ii-lost-ancient-kingdom.json](./206827-ys-i-and-ii-lost-ancient-kingdom.json) |
-| Ys I Chronicals | 410166 | [410166-ys-i-chronicals.json](./410166-ys-i-chronicals.json) |
 | Ys I Chronicles+ | 145897 | [145897-ys-i-chronicles.json](./145897-ys-i-chronicles.json) |
 | Ys I Complete | 124501 | [124501-ys-i-complete.json](./124501-ys-i-complete.json) |
 | Ys II | 206537 | [206537-ys-ii.json](./206537-ys-ii.json) |
-| Ys II Chronicals | 410167 | [410167-ys-ii-chronicals.json](./410167-ys-ii-chronicals.json) |
 | Ys II Chronicles+ | 146074 | [146074-ys-ii-chronicles.json](./146074-ys-ii-chronicles.json) |
 | Ys II Complete | 124500 | [124500-ys-ii-complete.json](./124500-ys-ii-complete.json) |
 | Ys II DS | 112196 | [112196-ys-ii-ds.json](./112196-ys-ii-ds.json) |
@@ -1758,29 +1755,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys IX: Monstrum Nox - Attachments Bundle | 224380 | [224380-ys-ix-monstrum-nox-attachments-bundle.json](./224380-ys-ix-monstrum-nox-attachments-bundle.json) |
 | Ys IX: Monstrum Nox - Collector's Box | 136695 | [136695-ys-ix-monstrum-nox-collectors-box.json](./136695-ys-ix-monstrum-nox-collectors-box.json) |
 | Ys IX: Monstrum Nox - Consumable Bundle | 224381 | [224381-ys-ix-monstrum-nox-consumable-bundle.json](./224381-ys-ix-monstrum-nox-consumable-bundle.json) |
-| Ys IX: Monstrum Nox - Crimson King's "Monstrum Troupe" Costume | 411011 | [411011-ys-ix-monstrum-nox-crimson-kings-monstrum-troupe-costume.json](./411011-ys-ix-monstrum-nox-crimson-kings-monstrum-troupe-costume.json) |
 | Ys IX: Monstrum Nox - Deluxe Edition | 222952 | [222952-ys-ix-monstrum-nox-deluxe-edition.json](./222952-ys-ix-monstrum-nox-deluxe-edition.json) |
 | Ys IX: Monstrum Nox - Digital Deluxe Edition | 164624 | [164624-ys-ix-monstrum-nox-digital-deluxe-edition.json](./164624-ys-ix-monstrum-nox-digital-deluxe-edition.json) |
 | Ys IX: Monstrum Nox - Digital Ultimate Edition | 164623 | [164623-ys-ix-monstrum-nox-digital-ultimate-edition.json](./164623-ys-ix-monstrum-nox-digital-ultimate-edition.json) |
-| Ys IX: Monstrum Nox - Doll's "Monstrum Troupe" Costume | 411012 | [411012-ys-ix-monstrum-nox-dolls-monstrum-troupe-costume.json](./411012-ys-ix-monstrum-nox-dolls-monstrum-troupe-costume.json) |
-| Ys IX: Monstrum Nox - Eyewear Set A | 411013 | [411013-ys-ix-monstrum-nox-eyewear-set-a.json](./411013-ys-ix-monstrum-nox-eyewear-set-a.json) |
-| Ys IX: Monstrum Nox - Eyewear Set B | 411014 | [411014-ys-ix-monstrum-nox-eyewear-set-b.json](./411014-ys-ix-monstrum-nox-eyewear-set-b.json) |
-| Ys IX: Monstrum Nox - Haute Cuisine Weapon Set | 411015 | [411015-ys-ix-monstrum-nox-haute-cuisine-weapon-set.json](./411015-ys-ix-monstrum-nox-haute-cuisine-weapon-set.json) |
-| Ys IX: Monstrum Nox - Hawk's "Monstrum Troupe" Costume | 411016 | [411016-ys-ix-monstrum-nox-hawks-monstrum-troupe-costume.json](./411016-ys-ix-monstrum-nox-hawks-monstrum-troupe-costume.json) |
 | Ys IX: Monstrum Nox - Launch Edition | 237908 | [237908-ys-ix-monstrum-nox-launch-edition.json](./237908-ys-ix-monstrum-nox-launch-edition.json) |
-| Ys IX: Monstrum Nox - Monstrum Musings Set | 411017 | [411017-ys-ix-monstrum-nox-monstrum-musings-set.json](./411017-ys-ix-monstrum-nox-monstrum-musings-set.json) |
 | Ys IX: Monstrum Nox - Monstrum Troupe Bundle | 224379 | [224379-ys-ix-monstrum-nox-monstrum-troupe-bundle.json](./224379-ys-ix-monstrum-nox-monstrum-troupe-bundle.json) |
-| Ys IX: Monstrum Nox - Monstrum Troupe Costume Bundle | 411018 | [411018-ys-ix-monstrum-nox-monstrum-troupe-costume-bundle.json](./411018-ys-ix-monstrum-nox-monstrum-troupe-costume-bundle.json) |
 | Ys IX: Monstrum Nox - Pact Edition | 136189 | [136189-ys-ix-monstrum-nox-pact-edition.json](./136189-ys-ix-monstrum-nox-pact-edition.json) |
-| Ys IX: Monstrum Nox - Renegade's "Monstrum Troupe" Costume | 411019 | [411019-ys-ix-monstrum-nox-renegades-monstrum-troupe-costume.json](./411019-ys-ix-monstrum-nox-renegades-monstrum-troupe-costume.json) |
-| Ys IX: Monstrum Nox - Ride-Along Aprilis | 411020 | [411020-ys-ix-monstrum-nox-ride-along-aprilis.json](./411020-ys-ix-monstrum-nox-ride-along-aprilis.json) |
-| Ys IX: Monstrum Nox - Ride-Along Geis | 411021 | [411021-ys-ix-monstrum-nox-ride-along-geis.json](./411021-ys-ix-monstrum-nox-ride-along-geis.json) |
-| Ys IX: Monstrum Nox - Ride-Along Morbihan | 411022 | [411022-ys-ix-monstrum-nox-ride-along-morbihan.json](./411022-ys-ix-monstrum-nox-ride-along-morbihan.json) |
-| Ys IX: Monstrum Nox - Ride-Along Raging Bull | 411023 | [411023-ys-ix-monstrum-nox-ride-along-raging-bull.json](./411023-ys-ix-monstrum-nox-ride-along-raging-bull.json) |
-| Ys IX: Monstrum Nox - Ride-Along White Cat | 411024 | [411024-ys-ix-monstrum-nox-ride-along-white-cat.json](./411024-ys-ix-monstrum-nox-ride-along-white-cat.json) |
-| Ys IX: Monstrum Nox - Unique Mask Set | 411025 | [411025-ys-ix-monstrum-nox-unique-mask-set.json](./411025-ys-ix-monstrum-nox-unique-mask-set.json) |
-| Ys IX: Monstrum Nox - Variety Mask Set | 411026 | [411026-ys-ix-monstrum-nox-variety-mask-set.json](./411026-ys-ix-monstrum-nox-variety-mask-set.json) |
-| Ys IX: Monstrum Nox - White Cat's "Monstrum Troupe" Costume | 411027 | [411027-ys-ix-monstrum-nox-white-cats-monstrum-troupe-costume.json](./411027-ys-ix-monstrum-nox-white-cats-monstrum-troupe-costume.json) |
 | Ys Memoire: Revelations in Celceta | 363998 | [363998-ys-memoire-revelations-in-celceta.json](./363998-ys-memoire-revelations-in-celceta.json) |
 | Ys Memoire: The Oath in Felghana | 232700 | [232700-ys-memoire-the-oath-in-felghana.json](./232700-ys-memoire-the-oath-in-felghana.json) |
 | Ys Online: The Ark of Napishtim | 214085 | [214085-ys-online-the-ark-of-napishtim.json](./214085-ys-online-the-ark-of-napishtim.json) |
@@ -2358,8 +2338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuuna and the Haunted Hot Springs: Steam Dungeon | 104818 | [104818-yuuna-and-the-haunted-hot-springs-steam-dungeon.json](./104818-yuuna-and-the-haunted-hot-springs-steam-dungeon.json) |
 | Yuuna and the Haunted Hot Springs: Steam Dungeon - Limited Edition | 166252 | [166252-yuuna-and-the-haunted-hot-springs-steam-dungeon-limited-edition.json](./166252-yuuna-and-the-haunted-hot-springs-steam-dungeon-limited-edition.json) |
 | Yuuna and the Haunted Hot Springs: The Thrilling Steamy Maze Kiwami | 278244 | [278244-yuuna-and-the-haunted-hot-springs-the-thrilling-steamy-maze-kiwami.json](./278244-yuuna-and-the-haunted-hot-springs-the-thrilling-steamy-maze-kiwami.json) |
-| Yuunagi-sou no S-kyuu no Kanojo-tachi | 410605 | [410605-yuunagi-sou-no-s-kyuu-no-kanojo-tachi.json](./410605-yuunagi-sou-no-s-kyuu-no-kanojo-tachi.json) |
-| Yuunagi-sou no S-kyuu no Kanojo-tachi 2 | 410606 | [410606-yuunagi-sou-no-s-kyuu-no-kanojo-tachi-2.json](./410606-yuunagi-sou-no-s-kyuu-no-kanojo-tachi-2.json) |
 | Yuurei Station | 179669 | [179669-yuurei-station.json](./179669-yuurei-station.json) |
 | Yuurei Yashiki no Nijuuyon Jikan | 112541 | [112541-yuurei-yashiki-no-nijuuyon-jikan.json](./112541-yuurei-yashiki-no-nijuuyon-jikan.json) |
 | Yuurei-kun | 141848 | [141848-yuurei-kun.json](./141848-yuurei-kun.json) |
