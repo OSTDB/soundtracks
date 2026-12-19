@@ -16075,7 +16075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The One | 297439 | [297439-the-one.json](./297439-the-one.json) |
 | The One Behind You | 408284 | [408284-the-one-behind-you.json](./408284-the-one-behind-you.json) |
 | The One Chapter 1 | 211578 | [211578-the-one-chapter-1.json](./211578-the-one-chapter-1.json) |
-| The One Fish | 410892 | [410892-the-one-fish.json](./410892-the-one-fish.json) |
 | The One Fork Restaurant | 175255 | [175255-the-one-fork-restaurant.json](./175255-the-one-fork-restaurant.json) |
 | The One Fork Restaurant DX | 396174 | [396174-the-one-fork-restaurant-dx.json](./396174-the-one-fork-restaurant-dx.json) |
 | The One Penny Adventure | 211039 | [211039-the-one-penny-adventure.json](./211039-the-one-penny-adventure.json) |
