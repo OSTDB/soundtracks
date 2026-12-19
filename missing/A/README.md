@@ -3109,7 +3109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aces High III | 55527 | [55527-aces-high-iii.json](./55527-aces-high-iii.json) |
 | Aces High! | 328246 | [328246-aces-high.json](./328246-aces-high.json) |
 | Aces in the Dust | 160054 | [160054-aces-in-the-dust.json](./160054-aces-in-the-dust.json) |
-| Aces of Avalon | 410690 | [410690-aces-of-avalon.json](./410690-aces-of-avalon.json) |
 | Aces of the Air | 43938 | [43938-aces-of-the-air.json](./43938-aces-of-the-air.json) |
 | Aces of the Deep | 12384 | [12384-aces-of-the-deep.json](./12384-aces-of-the-deep.json) |
 | Aces of the Deep Expansion Disk | 79075 | [79075-aces-of-the-deep-expansion-disk.json](./79075-aces-of-the-deep-expansion-disk.json) |
@@ -16687,6 +16686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascend From Nine Mountains | 374310 | [374310-ascend-from-nine-mountains.json](./374310-ascend-from-nine-mountains.json) |
 | Ascend of Arlo | 252011 | [252011-ascend-of-arlo.json](./252011-ascend-of-arlo.json) |
 | Ascend The Well | 367864 | [367864-ascend-the-well.json](./367864-ascend-the-well.json) |
+| Ascend to Immortal Throne | 435160 | [435160-ascend-to-immortal-throne.json](./435160-ascend-to-immortal-throne.json) |
 | Ascend to Zero | 316425 | [316425-ascend-to-zero.json](./316425-ascend-to-zero.json) |
 | Ascend: Reborn | 219712 | [219712-ascend-reborn.json](./219712-ascend-reborn.json) |
 | Ascendance | 117530 | [117530-ascendance.json](./117530-ascendance.json) |
