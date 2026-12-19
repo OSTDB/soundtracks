@@ -13401,7 +13401,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DokiDoki LoveUnholyc Class | 200012 | [200012-dokidoki-loveunholyc-class.json](./200012-dokidoki-loveunholyc-class.json) |
 | DokiDoki Massage | 401976 | [401976-dokidoki-massage.json](./401976-dokidoki-massage.json) |
 | Dokimon | 315726 | [315726-dokimon.json](./315726-dokimon.json) |
+| Dokimon Frontier | 436382 | [436382-dokimon-frontier.json](./436382-dokimon-frontier.json) |
 | Dokimon: The Great Fairy Island | 436580 | [436580-dokimon-the-great-fairy-island.json](./436580-dokimon-the-great-fairy-island.json) |
+| Dokimon: The Living Soil | 436380 | [436380-dokimon-the-living-soil.json](./436380-dokimon-the-living-soil.json) |
 | Dokingan | 203995 | [203995-dokingan.json](./203995-dokingan.json) |
 | Dokis & Dragons | 334008 | [334008-dokis-and-dragons.json](./334008-dokis-and-dragons.json) |
 | Dokis World | 269030 | [269030-dokis-world.json](./269030-dokis-world.json) |
