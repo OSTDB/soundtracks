@@ -10461,7 +10461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Short Creepy Tales: 7PM | 138420 | [138420-short-creepy-tales-7pm.json](./138420-short-creepy-tales-7pm.json) |
 | Short Fuse | 120476 | [120476-short-fuse.json](./120476-short-fuse.json) |
 | Short Fuse | 296804 | [296804-short-fuse.json](./296804-short-fuse.json) |
-| Short Fuse | 412068 | [412068-short-fuse.json](./412068-short-fuse.json) |
 | Short Haired Girls | 271876 | [271876-short-haired-girls.json](./271876-short-haired-girls.json) |
 | Short Hop Laser | 172976 | [172976-short-hop-laser.json](./172976-short-hop-laser.json) |
 | Short Horror Story | 236044 | [236044-short-horror-story.json](./236044-short-horror-story.json) |
