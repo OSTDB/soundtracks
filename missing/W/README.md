@@ -5499,6 +5499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wicked West | 383281 | [383281-wicked-west.json](./383281-wicked-west.json) |
 | Wicked Willow | 137647 | [137647-wicked-willow.json](./137647-wicked-willow.json) |
 | Wicked World #1 | 197780 | [197780-wicked-world-1.json](./197780-wicked-world-1.json) |
+| Wicked Worlds: Wicked Wyoming | 436752 | [436752-wicked-worlds-wicked-wyoming.json](./436752-wicked-worlds-wicked-wyoming.json) |
 | Wicked! | 297463 | [297463-wicked.json](./297463-wicked.json) |
 | WickedWhims | 259219 | [259219-wickedwhims.json](./259219-wickedwhims.json) |
 | Wicket Cricket Manager | 243977 | [243977-wicket-cricket-manager.json](./243977-wicket-cricket-manager.json) |
@@ -5573,6 +5574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wijita: City of Makers | 292271 | [292271-wijita-city-of-makers.json](./292271-wijita-city-of-makers.json) |
 | Wika Wicked's Egg | 199450 | [199450-wika-wickeds-egg.json](./199450-wika-wickeds-egg.json) |
 | Wiki Hunt | 86062 | [86062-wiki-hunt.json](./86062-wiki-hunt.json) |
+| Wiki-Pick | 436749 | [436749-wiki-pick.json](./436749-wiki-pick.json) |
 | Wiki's Wild Ride | 261759 | [261759-wikis-wild-ride.json](./261759-wikis-wild-ride.json) |
 | WikiAdventure | 143253 | [143253-wikiadventure.json](./143253-wikiadventure.json) |
 | WikiArena | 194710 | [194710-wikiarena.json](./194710-wikiarena.json) |
@@ -6468,6 +6470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WinKings | 33889 | [33889-winkings.json](./33889-winkings.json) |
 | Winky the Little Bear | 213857 | [213857-winky-the-little-bear.json](./213857-winky-the-little-bear.json) |
 | Winky Trap | 131582 | [131582-winky-trap.json](./131582-winky-trap.json) |
+| Winky!: Feed the World | 436777 | [436777-winky-feed-the-world.json](./436777-winky-feed-the-world.json) |
 | Winlinez | 246313 | [246313-winlinez.json](./246313-winlinez.json) |
 | WinMon | 365978 | [365978-winmon.json](./365978-winmon.json) |
 | Winner | 130946 | [130946-winner.json](./130946-winner.json) |
@@ -9193,6 +9196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Zellians | 146467 | [146467-world-of-zellians.json](./146467-world-of-zellians.json) |
 | World of Zombies | 99900 | [99900-world-of-zombies.json](./99900-world-of-zombies.json) |
 | World of Zoo | 5287 | [5287-world-of-zoo.json](./5287-world-of-zoo.json) |
+| World on a Plate | 436773 | [436773-world-on-a-plate.json](./436773-world-on-a-plate.json) |
 | World on Fire | 117171 | [117171-world-on-fire.json](./117171-world-on-fire.json) |
 | World on Paper | 307572 | [307572-world-on-paper.json](./307572-world-on-paper.json) |
 | World Order | 173340 | [173340-world-order.json](./173340-world-order.json) |
