@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T10:55:58.747Z",
-  "total_soundtracks": 4208,
+  "generated_at": "2026-12-19T11:25:53.394Z",
+  "total_soundtracks": 4209,
   "games": [
     {
       "igdb_id": 292844,
@@ -4146,6 +4146,20 @@
           "album_name": "Bad Piggies (Original Game Soundtrack) [Extended Edition]",
           "spotify_url": "https://open.spotify.com/album/550M5MVMWxao6M40K2xZlS",
           "apple_music_url": "https://music.apple.com/us/album/bad-piggies-original-game-soundtrack-extended-edition/1391633990",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410068,
+      "game_name": "Badd Bunny Breakout",
+      "game_url": "https://ostdb.net/games/badd-bunny-breakout",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273885127fd4fa0c841066f13c3",
+      "albums": [
+        {
+          "album_name": "Badd Bunny Breakout (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1TL3CEtWIWIv2pSBO8h53F",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -20125,7 +20139,7 @@
         {
           "album_name": "Half Step Princess (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7f3eph7vSHbBnJZYNN0ZQR",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/half-step-princess-original-soundtrack/6791203014",
           "album_link_url": ""
         }
       ]
