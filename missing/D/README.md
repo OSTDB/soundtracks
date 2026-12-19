@@ -7597,6 +7597,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deponia Doomsday | 19300 | [19300-deponia-doomsday.json](./19300-deponia-doomsday.json) |
 | Deponia: The Complete Journey | 17224 | [17224-deponia-the-complete-journey.json](./17224-deponia-the-complete-journey.json) |
 | Depopulation | 75398 | [75398-depopulation.json](./75398-depopulation.json) |
+| Deposit Billionaire | 436753 | [436753-deposit-billionaire.json](./436753-deposit-billionaire.json) |
 | Depot Dungeons | 223821 | [223821-depot-dungeons.json](./223821-depot-dungeons.json) |
 | DepotDash | 385363 | [385363-depotdash.json](./385363-depotdash.json) |
 | DepowerBall | 126607 | [126607-depowerball.json](./126607-depowerball.json) |
