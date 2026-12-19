@@ -3820,6 +3820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cast & Conquer | 61808 | [61808-cast-and-conquer.json](./61808-cast-and-conquer.json) |
 | Cast & Spell | 344066 | [344066-cast-and-spell.json](./344066-cast-and-spell.json) |
 | Cast Ashore | 152815 | [152815-cast-ashore.json](./152815-cast-ashore.json) |
+| Cast Aside | 436629 | [436629-cast-aside.json](./436629-cast-aside.json) |
 | Cast Away | 105242 | [105242-cast-away.json](./105242-cast-away.json) |
 | Cast Away: The Oddysee | 311061 | [311061-cast-away-the-oddysee.json](./311061-cast-away-the-oddysee.json) |
 | Cast Cats | 312755 | [312755-cast-cats.json](./312755-cast-cats.json) |
@@ -6787,6 +6788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chaos Saw | 236771 | [236771-chaos-saw.json](./236771-chaos-saw.json) |
 | Chaos Seed: Feng Shui Kairouki | 15833 | [15833-chaos-seed-feng-shui-kairouki.json](./15833-chaos-seed-feng-shui-kairouki.json) |
 | Chaos Sisters | 177248 | [177248-chaos-sisters.json](./177248-chaos-sisters.json) |
+| Chaos Soccer | 436585 | [436585-chaos-soccer.json](./436585-chaos-soccer.json) |
 | Chaos Souls | 75042 | [75042-chaos-souls.json](./75042-chaos-souls.json) |
 | Chaos Squad | 371843 | [371843-chaos-squad.json](./371843-chaos-squad.json) |
 | Chaos Stone Wars | 331382 | [331382-chaos-stone-wars.json](./331382-chaos-stone-wars.json) |
@@ -12231,6 +12233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coach Bus Simulator Parking | 104891 | [104891-coach-bus-simulator-parking.json](./104891-coach-bus-simulator-parking.json) |
 | Coach Fight | 304104 | [304104-coach-fight.json](./304104-coach-fight.json) |
 | Coach K College Basketball | 46226 | [46226-coach-k-college-basketball.json](./46226-coach-k-college-basketball.json) |
+| Coaches Box 27 | 436601 | [436601-coaches-box-27.json](./436601-coaches-box-27.json) |
 | Coaching Simulator | 312448 | [312448-coaching-simulator.json](./312448-coaching-simulator.json) |
 | Coagula | 271436 | [271436-coagula.json](./271436-coagula.json) |
 | Coagula Mappack #3 | 271482 | [271482-coagula-mappack-3.json](./271482-coagula-mappack-3.json) |
