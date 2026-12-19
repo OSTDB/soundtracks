@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T01:35:58.332Z",
-  "total_soundtracks": 4189,
+  "generated_at": "2026-12-19T01:40:55.848Z",
+  "total_soundtracks": 4190,
   "games": [
     {
       "igdb_id": 292844,
@@ -33234,6 +33234,20 @@
           "album_name": "Perspective Remastered (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1u4CvZb2qrGDpWrnIVxzx9",
           "apple_music_url": "https://music.apple.com/us/album/perspective-remastered-official-game-soundtrack/1795750500",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412223,
+      "game_name": "Pet Simulator",
+      "game_url": "https://ostdb.net/games/pet-simulator",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b72fbf69a405018fcc97e67e",
+      "albums": [
+        {
+          "album_name": "Pet Simulator (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FwoY6LmznJ8vUFVSm4FTe",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
