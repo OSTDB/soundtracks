@@ -4475,6 +4475,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nicktoons Unite! | 202111 | [202111-nicktoons-unite.json](./202111-nicktoons-unite.json) |
 | Nicktoons Volleyball | 243826 | [243826-nicktoons-volleyball.json](./243826-nicktoons-volleyball.json) |
 | Nicktoons Winners Cup Racing | 2771 | [2771-nicktoons-winners-cup-racing.json](./2771-nicktoons-winners-cup-racing.json) |
+| Nicktoons: A Shot at Love | 435738 | [435738-nicktoons-a-shot-at-love.json](./435738-nicktoons-a-shot-at-love.json) |
 | Nicktoons: Android Invasion | 312233 | [312233-nicktoons-android-invasion.json](./312233-nicktoons-android-invasion.json) |
 | Nicktoons: Android Invasion | 65157 | [65157-nicktoons-android-invasion.json](./65157-nicktoons-android-invasion.json) |
 | Nicktoons: Attack of the Toybots | 240986 | [240986-nicktoons-attack-of-the-toybots.json](./240986-nicktoons-attack-of-the-toybots.json) |
@@ -5483,6 +5484,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninelives | 301159 | [301159-ninelives.json](./301159-ninelives.json) |
 | NineLives | 273449 | [273449-ninelives.json](./273449-ninelives.json) |
 | Ninepetal Mahjong | 434778 | [434778-ninepetal-mahjong.json](./434778-ninepetal-mahjong.json) |
+| Ninepetal Puzzle | 435721 | [435721-ninepetal-puzzle.json](./435721-ninepetal-puzzle.json) |
+| Ninepetal Sudoku | 435724 | [435724-ninepetal-sudoku.json](./435724-ninepetal-sudoku.json) |
 | Ninepin Bowling | 54251 | [54251-ninepin-bowling.json](./54251-ninepin-bowling.json) |
 | Nines | 131745 | [131745-nines.json](./131745-nines.json) |
 | Nineteen | 128654 | [128654-nineteen.json](./128654-nineteen.json) |
@@ -6438,6 +6441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No More Regrets | 195857 | [195857-no-more-regrets.json](./195857-no-more-regrets.json) |
 | No More Room in Hell | 15407 | [15407-no-more-room-in-hell.json](./15407-no-more-room-in-hell.json) |
 | No More Room in Hell 2 | 149340 | [149340-no-more-room-in-hell-2.json](./149340-no-more-room-in-hell-2.json) |
+| No More Seats | 435717 | [435717-no-more-seats.json](./435717-no-more-seats.json) |
 | No More Shopping | 334867 | [334867-no-more-shopping.json](./334867-no-more-shopping.json) |
 | No More Snow | 176548 | [176548-no-more-snow.json](./176548-no-more-snow.json) |
 | No More Stumpie-Wumples | 73910 | [73910-no-more-stumpie-wumples.json](./73910-no-more-stumpie-wumples.json) |
