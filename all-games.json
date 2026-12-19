@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T00:25:55.855Z",
-  "total_soundtracks": 4186,
+  "generated_at": "2026-12-19T00:45:54.566Z",
+  "total_soundtracks": 4187,
   "games": [
     {
       "igdb_id": 292844,
@@ -34212,6 +34212,20 @@
           "album_name": "Portal: Revolution (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0cdzYl8WfuMde96Czr8vtJ",
           "apple_music_url": "https://music.apple.com/us/album/portal-revolution-original-game-soundtrack/1746345833",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412401,
+      "game_name": "Portentum",
+      "game_url": "https://ostdb.net/games/portentum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273378e382ea208b932148ce2a8",
+      "albums": [
+        {
+          "album_name": "Portentum (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1j2JxKJdaaVjLRX9pzzulD",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
