@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T09:26:08.269Z",
-  "total_soundtracks": 4205,
+  "generated_at": "2026-12-19T10:05:53.248Z",
+  "total_soundtracks": 4206,
   "games": [
     {
       "igdb_id": 292844,
@@ -8263,7 +8263,7 @@
         {
           "album_name": "Childmare (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0kBT1HvBedaoOPdzeLA7Cp",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/childmare-original-soundtrack/1810445475",
           "album_link_url": ""
         }
       ]
@@ -31965,7 +31965,7 @@
         {
           "album_name": "Only Good Babysitters Go To Heaven (Original game soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6KkqiIrR2ZhUsvOHdVLbFA",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/only-good-babysitters-go-to-heaven-original-game-soundtrack/6792029756",
           "album_link_url": ""
         }
       ]
@@ -51621,7 +51621,7 @@
         {
           "album_name": "Vecchio Furioso: เดือดสะท้านทุ่ง (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2zMg3pgAGohPzA4PRHqRt3",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/vecchio-furioso-%E0%B9%80%E0%B8%94-%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B8%B0%E0%B8%97-%E0%B8%B2%E0%B8%99%E0%B8%97-%E0%B8%87-original-game-soundtrack/1893385965",
           "album_link_url": ""
         }
       ]
@@ -51734,6 +51734,20 @@
           "album_name": "Verdun (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2T0DaSknCDAZXjjILkNDZ1",
           "apple_music_url": "https://music.apple.com/us/album/verdun-original-game-soundtrack/1645164103",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410369,
+      "game_name": "Verho: Curse of Faces",
+      "game_url": "https://ostdb.net/games/verho-curse-of-faces",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738cc52558de1d96e64e2d15dc",
+      "albums": [
+        {
+          "album_name": "Verho - Curse of Faces (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0UGvWFu59ICBhK9o1Ak7dL",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
