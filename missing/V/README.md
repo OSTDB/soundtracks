@@ -710,6 +710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Survivors: Chaos Update | 237316 | [237316-vampire-survivors-chaos-update.json](./237316-vampire-survivors-chaos-update.json) |
 | Vampire Survivors: Emerald Diorama | 339620 | [339620-vampire-survivors-emerald-diorama.json](./339620-vampire-survivors-emerald-diorama.json) |
 | Vampire Survivors: Emergency Meeting | 279377 | [279377-vampire-survivors-emergency-meeting.json](./279377-vampire-survivors-emergency-meeting.json) |
+| Vampire Survivors: Final Update | 435716 | [435716-vampire-survivors-final-update.json](./435716-vampire-survivors-final-update.json) |
 | Vampire Survivors: Game + All DLC + OST Bundle | 327723 | [327723-vampire-survivors-game-all-dlc-ost-bundle.json](./327723-vampire-survivors-game-all-dlc-ost-bundle.json) |
 | Vampire Survivors: Laborratory Update | 299594 | [299594-vampire-survivors-laborratory-update.json](./299594-vampire-survivors-laborratory-update.json) |
 | Vampire Survivors: Legacy of the Bloodmoon | 404912 | [404912-vampire-survivors-legacy-of-the-bloodmoon.json](./404912-vampire-survivors-legacy-of-the-bloodmoon.json) |
@@ -2005,6 +2006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vibe Clicker | 352311 | [352311-vibe-clicker.json](./352311-vibe-clicker.json) |
 | Vibe or Dare | 404046 | [404046-vibe-or-dare.json](./404046-vibe-or-dare.json) |
 | Vibe Punch | 383302 | [383302-vibe-punch.json](./383302-vibe-punch.json) |
+| VibeDev Simulator | 435723 | [435723-vibedev-simulator.json](./435723-vibedev-simulator.json) |
 | Vibes | 354901 | [354901-vibes.json](./354901-vibes.json) |
 | Vibes | 94126 | [94126-vibes.json](./94126-vibes.json) |
 | Vibin'Vendetta | 302671 | [302671-vibinvendetta.json](./302671-vibinvendetta.json) |
