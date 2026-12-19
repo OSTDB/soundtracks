@@ -2689,7 +2689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card Chase | 385523 | [385523-card-chase.json](./385523-card-chase.json) |
 | Card Chronicles: Devious Deck | 312308 | [312308-card-chronicles-devious-deck.json](./312308-card-chronicles-devious-deck.json) |
 | Card City Nights | 14565 | [14565-card-city-nights.json](./14565-card-city-nights.json) |
-| Card City Nights Forever | 407880 | [407880-card-city-nights-forever.json](./407880-card-city-nights-forever.json) |
 | Card Clash Chronicles | 297942 | [297942-card-clash-chronicles.json](./297942-card-clash-chronicles.json) |
 | Card Coder | 328022 | [328022-card-coder.json](./328022-card-coder.json) |
 | Card Collection Simulator | 378372 | [378372-card-collection-simulator.json](./378372-card-collection-simulator.json) |
