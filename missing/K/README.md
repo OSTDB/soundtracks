@@ -48,7 +48,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | K-pop Idols Dating: Anime Love for B.SeveT | 334098 | [334098-k-pop-idols-dating-anime-love-for-b-sevet.json](./334098-k-pop-idols-dating-anime-love-for-b-sevet.json) |
 | K-pop Idols Dating: Anime Love for PinkOrbil T. | 335009 | [335009-k-pop-idols-dating-anime-love-for-pinkorbil-t.json](./335009-k-pop-idols-dating-anime-love-for-pinkorbil-t.json) |
 | K-Pop Puzzle Idols: Music Festival | 360236 | [360236-k-pop-puzzle-idols-music-festival.json](./360236-k-pop-puzzle-idols-music-festival.json) |
-| K-Pop Rising: Dream to Shine | 408838 | [408838-k-pop-rising-dream-to-shine.json](./408838-k-pop-rising-dream-to-shine.json) |
 | K-Pop VR | 76441 | [76441-k-pop-vr.json](./76441-k-pop-vr.json) |
 | K-Pop! | 309741 | [309741-k-pop.json](./309741-k-pop.json) |
 | K-Razy Antiks | 22768 | [22768-k-razy-antiks.json](./22768-k-razy-antiks.json) |
