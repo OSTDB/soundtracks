@@ -5002,6 +5002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Afritis | 266569 | [266569-afritis.json](./266569-afritis.json) |
 | Afro Frog | 185378 | [185378-afro-frog.json](./185378-afro-frog.json) |
 | Afro Samurai 2: Revenge of Kuma | 20030 | [20030-afro-samurai-2-revenge-of-kuma.json](./20030-afro-samurai-2-revenge-of-kuma.json) |
+| Afro Samurai Recomp | 436586 | [436586-afro-samurai-recomp.json](./436586-afro-samurai-recomp.json) |
 | Afro Santa | 247247 | [247247-afro-santa.json](./247247-afro-santa.json) |
 | Afrodite The Game | 246670 | [246670-afrodite-the-game.json](./246670-afrodite-the-game.json) |
 | AfroPenguin & The Forbidden Ramen | 244866 | [244866-afropenguin-and-the-forbidden-ramen.json](./244866-afropenguin-and-the-forbidden-ramen.json) |
@@ -16961,6 +16962,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes: Hard Reset | 305124 | [305124-ashes-hard-reset.json](./305124-ashes-hard-reset.json) |
 | Ashfall | 218167 | [218167-ashfall.json](./218167-ashfall.json) |
 | Ashfall Directive | 435225 | [435225-ashfall-directive.json](./435225-ashfall-directive.json) |
+| Ashfeud | 436594 | [436594-ashfeud.json](./436594-ashfeud.json) |
 | Ashfield Hollow | 349713 | [349713-ashfield-hollow.json](./349713-ashfield-hollow.json) |
 | Ashford Luxury Hotel | 435774 | [435774-ashford-luxury-hotel.json](./435774-ashford-luxury-hotel.json) |
 | Ashforge: Whispers of the Deep | 358875 | [358875-ashforge-whispers-of-the-deep.json](./358875-ashforge-whispers-of-the-deep.json) |
@@ -20393,6 +20395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Awsome Metal Detecting | 74730 | [74730-awsome-metal-detecting.json](./74730-awsome-metal-detecting.json) |
 | Awss | 366146 | [366146-awss.json](./366146-awss.json) |
 | Awurda First Wave | 353759 | [353759-awurda-first-wave.json](./353759-awurda-first-wave.json) |
+| AWZ Wrestling: The Video Game | 436604 | [436604-awz-wrestling-the-video-game.json](./436604-awz-wrestling-the-video-game.json) |
 | Ax Battler GG2SMS | 369480 | [369480-ax-battler-gg2sms.json](./369480-ax-battler-gg2sms.json) |
 | Ax Battler: A Legend of Golden Axe | 19485 | [19485-ax-battler-a-legend-of-golden-axe.json](./19485-ax-battler-a-legend-of-golden-axe.json) |
 | Ax RPG II | 404596 | [404596-ax-rpg-ii.json](./404596-ax-rpg-ii.json) |
