@@ -13648,7 +13648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Froggin' Around | 265777 | [265777-froggin-around.json](./265777-froggin-around.json) |
 | Froggin' Around | 376406 | [376406-froggin-around.json](./376406-froggin-around.json) |
 | Frogging Up | 378753 | [378753-frogging-up.json](./378753-frogging-up.json) |
-| Froggle | 407506 | [407506-froggle.json](./407506-froggle.json) |
 | Froggo | 115678 | [115678-froggo.json](./115678-froggo.json) |
 | Froggo Swing 'n Grapple | 197194 | [197194-froggo-swing-n-grapple.json](./197194-froggo-swing-n-grapple.json) |
 | Froggo's Adventure: Drifting Sky | 326759 | [326759-froggos-adventure-drifting-sky.json](./326759-froggos-adventure-drifting-sky.json) |
