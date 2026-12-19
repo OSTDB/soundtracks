@@ -13393,7 +13393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Switch Trivia | 89751 | [89751-color-switch-trivia.json](./89751-color-switch-trivia.json) |
 | Color Symphony | 17725 | [17725-color-symphony.json](./17725-color-symphony.json) |
 | Color Symphony 2 | 34396 | [34396-color-symphony-2.json](./34396-color-symphony-2.json) |
-| Color Tanks | 407624 | [407624-color-tanks.json](./407624-color-tanks.json) |
 | Color Teaser | 261527 | [261527-color-teaser.json](./261527-color-teaser.json) |
 | Color the Truth | 57512 | [57512-color-the-truth.json](./57512-color-the-truth.json) |
 | Color Theory | 315452 | [315452-color-theory.json](./315452-color-theory.json) |
