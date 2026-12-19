@@ -1663,7 +1663,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vergilius | 225533 | [225533-vergilius.json](./225533-vergilius.json) |
 | Vergjorn | 160003 | [160003-vergjorn.json](./160003-vergjorn.json) |
 | Verho: Curse of Faces | 318767 | [318767-verho-curse-of-faces.json](./318767-verho-curse-of-faces.json) |
-| Verho: Curse of Faces | 410369 | [410369-verho-curse-of-faces.json](./410369-verho-curse-of-faces.json) |
 | Veridian Expanse | 219399 | [219399-veridian-expanse.json](./219399-veridian-expanse.json) |
 | Verify: Please Prove That you are Human | 367675 | [367675-verify-please-prove-that-you-are-human.json](./367675-verify-please-prove-that-you-are-human.json) |
 | Veriscape | 249651 | [249651-veriscape.json](./249651-veriscape.json) |
