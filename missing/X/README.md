@@ -699,7 +699,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
 | XenoMiner | 62728 | [62728-xenominer.json](./62728-xenominer.json) |
-| Xenomire | 411532 | [411532-xenomire.json](./411532-xenomire.json) |
 | XenoMoon | 216359 | [216359-xenomoon.json](./216359-xenomoon.json) |
 | Xenomorph | 2281 | [2281-xenomorph.json](./2281-xenomorph.json) |
 | Xenomorph | 231999 | [231999-xenomorph.json](./231999-xenomorph.json) |
