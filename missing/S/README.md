@@ -1841,6 +1841,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sandy & Junior: Aventura Virtual | 132863 | [132863-sandy-and-junior-aventura-virtual.json](./132863-sandy-and-junior-aventura-virtual.json) |
 | Sandy at the Telephone Company | 229980 | [229980-sandy-at-the-telephone-company.json](./229980-sandy-at-the-telephone-company.json) |
 | Sandy Beach | 85366 | [85366-sandy-beach.json](./85366-sandy-beach.json) |
+| Sandy Is Missing | 436348 | [436348-sandy-is-missing.json](./436348-sandy-is-missing.json) |
 | Sandy Path | 105589 | [105589-sandy-path.json](./105589-sandy-path.json) |
 | Sandy's Circus Adventure | 45895 | [45895-sandys-circus-adventure.json](./45895-sandys-circus-adventure.json) |
 | Sandy's Great Escape | 253867 | [253867-sandys-great-escape.json](./253867-sandys-great-escape.json) |
@@ -4727,6 +4728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SeaQuest DSV | 138802 | [138802-seaquest-dsv.json](./138802-seaquest-dsv.json) |
 | SeaQuest Dungeon | 379346 | [379346-seaquest-dungeon.json](./379346-seaquest-dungeon.json) |
 | Seaquest Find the Difference | 344414 | [344414-seaquest-find-the-difference.json](./344414-seaquest-find-the-difference.json) |
+| Sear | 436350 | [436350-sear.json](./436350-sear.json) |
 | Search | 231877 | [231877-search.json](./231877-search.json) |
 | Search | 233771 | [233771-search.json](./233771-search.json) |
 | Search | 250425 | [250425-search.json](./250425-search.json) |
@@ -10597,6 +10599,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shovel or Whip | 183095 | [183095-shovel-or-whip.json](./183095-shovel-or-whip.json) |
 | Shovel Pirate | 286312 | [286312-shovel-pirate.json](./286312-shovel-pirate.json) |
 | Shovel Software Insurance Claim | 213809 | [213809-shovel-software-insurance-claim.json](./213809-shovel-software-insurance-claim.json) |
+| Shovel That Snow: Nordic Cleaner | 436396 | [436396-shovel-that-snow-nordic-cleaner.json](./436396-shovel-that-snow-nordic-cleaner.json) |
 | Shovelboy | 246789 | [246789-shovelboy.json](./246789-shovelboy.json) |
 | Shovelboy: Zone X | 290114 | [290114-shovelboy-zone-x.json](./290114-shovelboy-zone-x.json) |
 | ShovelFall | 241784 | [241784-shovelfall.json](./241784-shovelfall.json) |
@@ -14548,6 +14551,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slap Cats | 298190 | [298190-slap-cats.json](./298190-slap-cats.json) |
 | Slap Circle | 237644 | [237644-slap-circle.json](./237644-slap-circle.json) |
 | Slap Dab | 72011 | [72011-slap-dab.json](./72011-slap-dab.json) |
+| Slap Down! Arena Kings | 436388 | [436388-slap-down-arena-kings.json](./436388-slap-down-arena-kings.json) |
 | Slap Fight | 37296 | [37296-slap-fight.json](./37296-slap-fight.json) |
 | Slap Fight MD | 4521 | [4521-slap-fight-md.json](./4521-slap-fight-md.json) |
 | Slap Happy Rhythm Busters | 44861 | [44861-slap-happy-rhythm-busters.json](./44861-slap-happy-rhythm-busters.json) |
@@ -15456,6 +15460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slippy Bear | 337746 | [337746-slippy-bear.json](./337746-slippy-bear.json) |
 | Slippy Santa | 185515 | [185515-slippy-santa.json](./185515-slippy-santa.json) |
 | Slippy the Frog | 258027 | [258027-slippy-the-frog.json](./258027-slippy-the-frog.json) |
+| Slips Happen | 436347 | [436347-slips-happen.json](./436347-slips-happen.json) |
 | SlipSlop | 119736 | [119736-slipslop.json](./119736-slipslop.json) |
 | SlipSpeed | 132818 | [132818-slipspeed.json](./132818-slipspeed.json) |
 | Slipstream | 358437 | [358437-slipstream.json](./358437-slipstream.json) |
@@ -15959,6 +15964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smart Technology 2 | 230267 | [230267-smart-technology-2.json](./230267-smart-technology-2.json) |
 | Smart Thief | 157341 | [157341-smart-thief.json](./157341-smart-thief.json) |
 | Smart Tracks: Think and Run | 168568 | [168568-smart-tracks-think-and-run.json](./168568-smart-tracks-think-and-run.json) |
+| Smart Train Simulator | 436384 | [436384-smart-train-simulator.json](./436384-smart-train-simulator.json) |
 | Smart Truco | 370913 | [370913-smart-truco.json](./370913-smart-truco.json) |
 | Smart Way | 266550 | [266550-smart-way.json](./266550-smart-way.json) |
 | Smart-Attack! | 369446 | [369446-smart-attack.json](./369446-smart-attack.json) |
@@ -21216,6 +21222,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sova | 366163 | [366163-sova.json](./366163-sova.json) |
 | Soverain: An Eternal Legend | 377176 | [377176-soverain-an-eternal-legend.json](./377176-soverain-an-eternal-legend.json) |
 | Sovereign | 169907 | [169907-sovereign.json](./169907-sovereign.json) |
+| Sovereign | 436376 | [436376-sovereign.json](./436376-sovereign.json) |
 | Sovereign | 61128 | [61128-sovereign.json](./61128-sovereign.json) |
 | Sovereign Brain Empire | 333072 | [333072-sovereign-brain-empire.json](./333072-sovereign-brain-empire.json) |
 | Sovereign Call: Origins | 396842 | [396842-sovereign-call-origins.json](./396842-sovereign-call-origins.json) |
@@ -39375,6 +39382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Switchcars | 33541 | [33541-switchcars.json](./33541-switchcars.json) |
 | Switchcraft | 191802 | [191802-switchcraft.json](./191802-switchcraft.json) |
 | Switchcraft: Magical Match 3 | 219829 | [219829-switchcraft-magical-match-3.json](./219829-switchcraft-magical-match-3.json) |
+| SwitcHead | 436353 | [436353-switchead.json](./436353-switchead.json) |
 | Switched Destiny | 333879 | [333879-switched-destiny.json](./333879-switched-destiny.json) |
 | Switcher | 105710 | [105710-switcher.json](./105710-switcher.json) |
 | Switchero - Dash n' retry | 75552 | [75552-switchero-dash-n-retry.json](./75552-switchero-dash-n-retry.json) |
