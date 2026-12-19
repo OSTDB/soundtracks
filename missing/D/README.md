@@ -7934,7 +7934,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Descent 3 | 667 | [667-descent-3.json](./667-descent-3.json) |
 | Descent 3: Mercenary | 11401 | [11401-descent-3-mercenary.json](./11401-descent-3-mercenary.json) |
 | Descent 3: White Label Edition | 70336 | [70336-descent-3-white-label-edition.json](./70336-descent-3-white-label-edition.json) |
-| Descent Down Infinity | 411612 | [411612-descent-down-infinity.json](./411612-descent-down-infinity.json) |
 | Descent from Arkov's Tower | 277273 | [277273-descent-from-arkovs-tower.json](./277273-descent-from-arkovs-tower.json) |
 | Descent II | 668 | [668-descent-ii.json](./668-descent-ii.json) |
 | Descent II: The Vertigo Series | 82175 | [82175-descent-ii-the-vertigo-series.json](./82175-descent-ii-the-vertigo-series.json) |
