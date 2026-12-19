@@ -4653,6 +4653,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gift of Life: Key of Solomon | 88228 | [88228-gift-of-life-key-of-solomon.json](./88228-gift-of-life-key-of-solomon.json) |
 | Gift of Parthax | 96162 | [96162-gift-of-parthax.json](./96162-gift-of-parthax.json) |
 | Gift of Spring | 82189 | [82189-gift-of-spring.json](./82189-gift-of-spring.json) |
+| Gift of the Primordials | 436358 | [436358-gift-of-the-primordials.json](./436358-gift-of-the-primordials.json) |
 | Gift Panic | 58968 | [58968-gift-panic.json](./58968-gift-panic.json) |
 | Gift Quest: Christmas Edition | 255643 | [255643-gift-quest-christmas-edition.json](./255643-gift-quest-christmas-edition.json) |
 | Gift Quest: Valentine's Day | 255655 | [255655-gift-quest-valentines-day.json](./255655-gift-quest-valentines-day.json) |
@@ -12702,6 +12703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GymBeasts | 194836 | [194836-gymbeasts.json](./194836-gymbeasts.json) |
 | GymBro | 309954 | [309954-gymbro.json](./309954-gymbro.json) |
 | GymFistprint | 289522 | [289522-gymfistprint.json](./289522-gymfistprint.json) |
+| GymKrillion | 436375 | [436375-gymkrillion.json](./436375-gymkrillion.json) |
 | Gymnastics Girl | 90349 | [90349-gymnastics-girl.json](./90349-gymnastics-girl.json) |
 | Gymnastics Queen | 96606 | [96606-gymnastics-queen.json](./96606-gymnastics-queen.json) |
 | Gymnastics Queen - Go for the Olympic Champion! | 97218 | [97218-gymnastics-queen-go-for-the-olympic-champion.json](./97218-gymnastics-queen-go-for-the-olympic-champion.json) |
