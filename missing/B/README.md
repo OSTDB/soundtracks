@@ -4023,6 +4023,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle Chess | 2603 | [2603-battle-chess.json](./2603-battle-chess.json) |
 | Battle Chess | 280808 | [280808-battle-chess.json](./280808-battle-chess.json) |
 | Battle Chess | 283606 | [283606-battle-chess.json](./283606-battle-chess.json) |
+| Battle Chess | 436638 | [436638-battle-chess.json](./436638-battle-chess.json) |
+| Battle Chess | 436640 | [436640-battle-chess.json](./436640-battle-chess.json) |
 | Battle Chess 3 | 144402 | [144402-battle-chess-3.json](./144402-battle-chess-3.json) |
 | Battle Chess 4000 | 11099 | [11099-battle-chess-4000.json](./11099-battle-chess-4000.json) |
 | Battle Chess Enhanced | 144453 | [144453-battle-chess-enhanced.json](./144453-battle-chess-enhanced.json) |
@@ -15508,6 +15510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boushoku no Gaburion: The Good Eater | 206038 | [206038-boushoku-no-gaburion-the-good-eater.json](./206038-boushoku-no-gaburion-the-good-eater.json) |
 | Bousou! Orient Kyuukou | 91758 | [91758-bousou-orient-kyuukou.json](./91758-bousou-orient-kyuukou.json) |
 | Bout | 205212 | [205212-bout.json](./205212-bout.json) |
+| Boutalles | 436628 | [436628-boutalles.json](./436628-boutalles.json) |
 | Boutique Boulevard | 341069 | [341069-boutique-boulevard.json](./341069-boutique-boulevard.json) |
 | Boutique Builder Simulator | 337580 | [337580-boutique-builder-simulator.json](./337580-boutique-builder-simulator.json) |
 | Bovine Battles | 292511 | [292511-bovine-battles.json](./292511-bovine-battles.json) |
@@ -19922,6 +19925,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burnstation | 405338 | [405338-burnstation.json](./405338-burnstation.json) |
 | Burnt | 273137 | [273137-burnt.json](./273137-burnt.json) |
 | Burnt Ashes | 151454 | [151454-burnt-ashes.json](./151454-burnt-ashes.json) |
+| Burnt Island | 436620 | [436620-burnt-island.json](./436620-burnt-island.json) |
 | Burnt Legacy | 302482 | [302482-burnt-legacy.json](./302482-burnt-legacy.json) |
 | Burnt Rubber | 112850 | [112850-burnt-rubber.json](./112850-burnt-rubber.json) |
 | Burntcrust | 389089 | [389089-burntcrust.json](./389089-burntcrust.json) |
