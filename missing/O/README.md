@@ -3294,7 +3294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Only Go Up | 263305 | [263305-only-go-up.json](./263305-only-go-up.json) |
 | Only Go Up 2 | 370819 | [370819-only-go-up-2.json](./370819-only-go-up-2.json) |
 | Only Golf | 291397 | [291397-only-golf.json](./291397-only-golf.json) |
-| Only Good Babysitters Go to Heaven | 410495 | [410495-only-good-babysitters-go-to-heaven.json](./410495-only-good-babysitters-go-to-heaven.json) |
 | Only Hard | 359167 | [359167-only-hard.json](./359167-only-hard.json) |
 | Only High | 291144 | [291144-only-high.json](./291144-only-high.json) |
 | Only Hope: Episode 1 | 170917 | [170917-only-hope-episode-1.json](./170917-only-hope-episode-1.json) |
