@@ -6604,6 +6604,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pichu Bros. Mini | 92303 | [92303-pichu-bros-mini.json](./92303-pichu-bros-mini.json) |
 | Pick 'n Pile | 40765 | [40765-pick-n-pile.json](./40765-pick-n-pile.json) |
 | Pick 'N Pile | 15341 | [15341-pick-n-pile.json](./15341-pick-n-pile.json) |
+| Pick 'n Plunder | 436605 | [436605-pick-n-plunder.json](./436605-pick-n-plunder.json) |
 | Pick & Match | 87223 | [87223-pick-and-match.json](./87223-pick-and-match.json) |
 | Pick & Place | 402298 | [402298-pick-and-place.json](./402298-pick-and-place.json) |
 | Pick & Roll Manager | 434005 | [434005-pick-and-roll-manager.json](./434005-pick-and-roll-manager.json) |
@@ -11115,6 +11116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plop Saga | 207478 | [207478-plop-saga.json](./207478-plop-saga.json) |
 | Plop, Fizz, Boom! | 297418 | [297418-plop-fizz-boom.json](./297418-plop-fizz-boom.json) |
 | Ploppy Pairs | 197245 | [197245-ploppy-pairs.json](./197245-ploppy-pairs.json) |
+| Plorpo Quest: Escape from Planet Zorplon | 436609 | [436609-plorpo-quest-escape-from-planet-zorplon.json](./436609-plorpo-quest-escape-from-planet-zorplon.json) |
 | Plot | 68748 | [68748-plot.json](./68748-plot.json) |
 | Plot Armor | 123422 | [123422-plot-armor.json](./123422-plot-armor.json) |
 | Plot Hole | 238455 | [238455-plot-hole.json](./238455-plot-hole.json) |
@@ -14703,6 +14705,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Potion Dealer | 411087 | [411087-potion-dealer.json](./411087-potion-dealer.json) |
 | Potion Drop | 436336 | [436336-potion-drop.json](./436336-potion-drop.json) |
 | Potion Explosion: The Fifth Ingredient | 171463 | [171463-potion-explosion-the-fifth-ingredient.json](./171463-potion-explosion-the-fifth-ingredient.json) |
+| Potion Hut | 436615 | [436615-potion-hut.json](./436615-potion-hut.json) |
 | Potion in Motion | 341559 | [341559-potion-in-motion.json](./341559-potion-in-motion.json) |
 | Potion island | 109775 | [109775-potion-island.json](./109775-potion-island.json) |
 | Potion Knight | 387805 | [387805-potion-knight.json](./387805-potion-knight.json) |
@@ -18884,6 +18887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PUBG: Battlegrounds - Summer Ready Pack | 349518 | [349518-pubg-battlegrounds-summer-ready-pack.json](./349518-pubg-battlegrounds-summer-ready-pack.json) |
 | PUBG: Blindspot | 321135 | [321135-pubg-blindspot.json](./321135-pubg-blindspot.json) |
 | Public Access TV: Superstar! | 184235 | [184235-public-access-tv-superstar.json](./184235-public-access-tv-superstar.json) |
+| Public Backrooms | 436631 | [436631-public-backrooms.json](./436631-public-backrooms.json) |
 | Public Bounce | 216940 | [216940-public-bounce.json](./216940-public-bounce.json) |
 | Public Defense Corp | 118761 | [118761-public-defense-corp.json](./118761-public-defense-corp.json) |
 | Public Defense Corp: The Ambassador of Peace | 206952 | [206952-public-defense-corp-the-ambassador-of-peace.json](./206952-public-defense-corp-the-ambassador-of-peace.json) |
