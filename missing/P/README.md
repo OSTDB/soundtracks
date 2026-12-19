@@ -14499,7 +14499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Portals World | 171123 | [171123-portals-world.json](./171123-portals-world.json) |
 | Portals: Escape the Infinity | 264151 | [264151-portals-escape-the-infinity.json](./264151-portals-escape-the-infinity.json) |
 | PortalSnake | 272204 | [272204-portalsnake.json](./272204-portalsnake.json) |
-| Portentum | 412401 | [412401-portentum.json](./412401-portentum.json) |
 | Porter | 196807 | [196807-porter.json](./196807-porter.json) |
 | Porter | 229060 | [229060-porter.json](./229060-porter.json) |
 | Porter | 298785 | [298785-porter.json](./298785-porter.json) |
