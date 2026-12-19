@@ -15597,7 +15597,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Naked Brothers Band: The Video Game | 47955 | [47955-the-naked-brothers-band-the-video-game.json](./47955-the-naked-brothers-band-the-video-game.json) |
 | The Naked Gun: I.C.U.P. | 65083 | [65083-the-naked-gun-i-c-u-p.json](./65083-the-naked-gun-i-c-u-p.json) |
 | The Naki Files | 332937 | [332937-the-naki-files.json](./332937-the-naki-files.json) |
-| The Name I Wear | 408022 | [408022-the-name-i-wear.json](./408022-the-name-i-wear.json) |
 | The Name is Dio | 305110 | [305110-the-name-is-dio.json](./305110-the-name-is-dio.json) |
 | The Named | 405207 | [405207-the-named.json](./405207-the-named.json) |
 | The Nameless | 178458 | [178458-the-nameless.json](./178458-the-nameless.json) |
