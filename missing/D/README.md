@@ -1495,6 +1495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Avenger | 38510 | [38510-dark-avenger.json](./38510-dark-avenger.json) |
 | Dark Avenger X | 194069 | [194069-dark-avenger-x.json](./194069-dark-avenger-x.json) |
 | Dark Awake: The King Has No Name | 52183 | [52183-dark-awake-the-king-has-no-name.json](./52183-dark-awake-the-king-has-no-name.json) |
+| Dark Awakening | 435719 | [435719-dark-awakening.json](./435719-dark-awakening.json) |
 | Dark Bestiary | 117565 | [117565-dark-bestiary.json](./117565-dark-bestiary.json) |
 | Dark Blocks | 167517 | [167517-dark-blocks.json](./167517-dark-blocks.json) |
 | Dark Blood | 62625 | [62625-dark-blood.json](./62625-dark-blood.json) |
