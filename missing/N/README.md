@@ -3557,6 +3557,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Home: Medieval Village | 153903 | [153903-new-home-medieval-village.json](./153903-new-home-medieval-village.json) |
 | New Homestead | 159721 | [159721-new-homestead.json](./159721-new-homestead.json) |
 | New Hope | 304058 | [304058-new-hope.json](./304058-new-hope.json) |
+| New Hope | 436783 | [436783-new-hope.json](./436783-new-hope.json) |
 | New Horizon | 197295 | [197295-new-horizon.json](./197295-new-horizon.json) |
 | New Horizons Remastered | 176654 | [176654-new-horizons-remastered.json](./176654-new-horizons-remastered.json) |
 | New HR Job | 301465 | [301465-new-hr-job.json](./301465-new-hr-job.json) |
