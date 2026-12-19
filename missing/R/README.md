@@ -1798,6 +1798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rallycross Track Racing | 221383 | [221383-rallycross-track-racing.json](./221383-rallycross-track-racing.json) |
 | Rallye Racing 97 | 73062 | [73062-rallye-racing-97.json](./73062-rallye-racing-97.json) |
 | Rallygator | 212053 | [212053-rallygator.json](./212053-rallygator.json) |
+| RallyRun | 436355 | [436355-rallyrun.json](./436355-rallyrun.json) |
 | Rallyween | 376146 | [376146-rallyween.json](./376146-rallyween.json) |
 | RaLo | 226371 | [226371-ralo.json](./226371-ralo.json) |
 | Ralph and the Blue Ball | 220479 | [220479-ralph-and-the-blue-ball.json](./220479-ralph-and-the-blue-ball.json) |
@@ -7541,6 +7542,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RHI Roller Hockey '95 | 42468 | [42468-rhi-roller-hockey-95.json](./42468-rhi-roller-hockey-95.json) |
 | Rhianna Ford & The Da Vinci Letter | 64620 | [64620-rhianna-ford-and-the-da-vinci-letter.json](./64620-rhianna-ford-and-the-da-vinci-letter.json) |
 | Rhiannon: Curse of the Four Branches | 17349 | [17349-rhiannon-curse-of-the-four-branches.json](./17349-rhiannon-curse-of-the-four-branches.json) |
+| Rhino Delivery | 436290 | [436290-rhino-delivery.json](./436290-rhino-delivery.json) |
 | Rhino Express | 357000 | [357000-rhino-express.json](./357000-rhino-express.json) |
 | Rhino Puzzle | 263757 | [263757-rhino-puzzle.json](./263757-rhino-puzzle.json) |
 | Rhino Rumble | 49947 | [49947-rhino-rumble.json](./49947-rhino-rumble.json) |
@@ -10210,6 +10212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock Crusher | 333032 | [333032-rock-crusher.json](./333032-rock-crusher.json) |
 | Rock Defender | 26650 | [26650-rock-defender.json](./26650-rock-defender.json) |
 | Rock Digger | 312986 | [312986-rock-digger.json](./312986-rock-digger.json) |
+| Rock Diver | 436364 | [436364-rock-diver.json](./436364-rock-diver.json) |
 | Rock Flipper | 332808 | [332808-rock-flipper.json](./332808-rock-flipper.json) |
 | Rock Garden Deluxe | 193542 | [193542-rock-garden-deluxe.json](./193542-rock-garden-deluxe.json) |
 | Rock God Tycoon | 27336 | [27336-rock-god-tycoon.json](./27336-rock-god-tycoon.json) |
