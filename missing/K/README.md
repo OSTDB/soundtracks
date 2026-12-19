@@ -5912,6 +5912,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Konran;Zanki | 353452 | [353452-konran-zanki.json](./353452-konran-zanki.json) |
 | Konsairi | 158337 | [158337-konsairi.json](./158337-konsairi.json) |
 | Konsui Fighter | 105555 | [105555-konsui-fighter.json](./105555-konsui-fighter.json) |
+| Kontexto | 436781 | [436781-kontexto.json](./436781-kontexto.json) |
 | Kontra | 238396 | [238396-kontra.json](./238396-kontra.json) |
 | Kontrakt | 107464 | [107464-kontrakt.json](./107464-kontrakt.json) |
 | Kontrol Flow | 142196 | [142196-kontrol-flow.json](./142196-kontrol-flow.json) |
