@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,198" src="https://img.shields.io/badge/soundtracks-4%2C198-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,715" src="https://img.shields.io/badge/games-3%2C715-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 354,641" src="https://img.shields.io/badge/missing-354%2C641-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 353,674" src="https://img.shields.io/badge/missing-353%2C674-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/salus-per-aquam"><img src="https://i.scdn.co/image/ab67616d0000b273cfb47f6c24accfb04669af73" width="120" height="120" alt="" /></a><br /><sub><b>Salus Per Aquam</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/10-million-pixels"><img src="https://i.scdn.co/image/ab67616d0000b273105c958d62ffbcc80ec1caf0" width="120" height="120" alt="" /></a><br /><sub><b>10 Million Pixels</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/minkles-masks-of-mayhem"><img src="https://i.scdn.co/image/ab67616d0000b27362e0ac750288801f915a29bc" width="120" height="120" alt="" /></a><br /><sub><b>Minkle's Masks of Mayhem</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/x4-hyperion-pack"><img src="https://i.scdn.co/image/ab67616d0000b27383222bf03c2ca1861e8a73b5" width="120" height="120" alt="" /></a><br /><sub><b>X4: Hyperion Pack</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/another-bible"><img src="https://i.scdn.co/image/ab67616d0000b27349fe75359e16f7dba7fa5b90" width="120" height="120" alt="" /></a><br /><sub><b>Another Bible</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/slots-and-skulls"><img src="https://i.scdn.co/image/ab67616d0000b27357ae6078f20d129c876279ce" width="120" height="120" alt="" /></a><br /><sub><b>Slots &amp; Skulls</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ho-ho-ho-sokoban"><img src="https://i.scdn.co/image/ab67616d0000b273f0e5bd402a0ec5bcd962837e" width="120" height="120" alt="" /></a><br /><sub><b>Ho Ho Ho Sokoban</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wobbly-heist"><img src="https://i.scdn.co/image/ab67616d0000b273e88670c8406146c1ea7ae240" width="120" height="120" alt="" /></a><br /><sub><b>Wobbly Heist</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/descent-down-infinity"><img src="https://i.scdn.co/image/ab67616d0000b2736b3f5159bca64c0fdd81694f" width="120" height="120" alt="" /></a><br /><sub><b>Descent Down Infinity</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kinetic-twinz"><img src="https://i.scdn.co/image/ab67616d0000b2733d552bf79178ba022cb41e91" width="120" height="120" alt="" /></a><br /><sub><b>Kinetic TwinZ</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/globulous"><img src="https://i.scdn.co/image/ab67616d0000b273aec994c6124cabff67f73e2f" width="120" height="120" alt="" /></a><br /><sub><b>Globulous</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/short-fuse"><img src="https://i.scdn.co/image/ab67616d0000b273dbf5386ab63c68cbaf0e40d8" width="120" height="120" alt="" /></a><br /><sub><b>Short Fuse</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/solemnfable"><img src="https://i.scdn.co/image/ab67616d0000b2731a4eccbcda5d1805b354e3af" width="120" height="120" alt="" /></a><br /><sub><b>Solemnfable</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tiny-flock"><img src="https://i.scdn.co/image/ab67616d0000b273b8d19ad227c8f16d171682ad" width="120" height="120" alt="" /></a><br /><sub><b>Tiny Flock</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/plasmaborne"><img src="https://i.scdn.co/image/ab67616d0000b2730fabd4037c5e6a47262d15a1" width="120" height="120" alt="" /></a><br /><sub><b>Plasmaborne</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-watcher"><img src="https://i.scdn.co/image/ab67616d0000b273509f4b80bf82fcf95add35cb" width="120" height="120" alt="" /></a><br /><sub><b>The Watcher</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lovesick"><img src="https://i.scdn.co/image/ab67616d0000b273c818fc5979ea9dd08fbe7771" width="120" height="120" alt="" /></a><br /><sub><b>Lovesick</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/farm-and-feast"><img src="https://i.scdn.co/image/ab67616d0000b273194abf20c5cb1941eaa81d5a" width="120" height="120" alt="" /></a><br /><sub><b>Farm &amp; Feast</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/space-savory"><img src="https://i.scdn.co/image/ab67616d0000b27338b78aeaa89d16b366a246c6" width="120" height="120" alt="" /></a><br /><sub><b>Space Savory</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dash-n-cry-bursting"><img src="https://i.scdn.co/image/ab67616d0000b273ebe068c6ee39fee2e7cbf09e" width="120" height="120" alt="" /></a><br /><sub><b>Dash n Cry: Bursting</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pet-simulator"><img src="https://i.scdn.co/image/ab67616d0000b273b72fbf69a405018fcc97e67e" width="120" height="120" alt="" /></a><br /><sub><b>Pet Simulator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/snap-and-print"><img src="https://i.scdn.co/image/ab67616d0000b2735334fa2d6264e111c08dfe0f" width="120" height="120" alt="" /></a><br /><sub><b>Snap &amp; Print</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/egg-hunt-2026-the-grand-eggspress"><img src="https://i.scdn.co/image/ab67616d0000b2733a227fcfc3b9cfd183dd1208" width="120" height="120" alt="" /></a><br /><sub><b>Egg Hunt 2026: The Grand Eggspress</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/portentum"><img src="https://i.scdn.co/image/ab67616d0000b273378e382ea208b932148ce2a8" width="120" height="120" alt="" /></a><br /><sub><b>Portentum</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (354,641 games).
+More in **[missing/](missing/README.md)** (353,674 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,198 soundtracks &middot; last updated 2026-12-19T06:35:49.407Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,198 soundtracks &middot; last updated 2026-12-19T06:41:08.299Z</sub>
