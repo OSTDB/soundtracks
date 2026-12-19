@@ -4,6 +4,7 @@
 
 | Cover | Game | Albums |
 |---|---|---|
+| <img src="https://i.scdn.co/image/ab67616d0000b2736cd51cffba7819e634d23d11" width="60" /> | [K-Pop Rising: Dream to Shine](https://ostdb.net/games/k-pop-rising-dream-to-shine) | **K-Pop Rising - Dream to Shine (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2s9P7kfEsmtw3Y51qcGKPy) |
 | <img src="https://i.scdn.co/image/ab67616d0000b2734e65b6ce2a819e26c6526b00" width="60" /> | [Kabuto Park](https://ostdb.net/games/kabuto-park) | **Kabuto Park (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/36fjoyKwYcUAS4ctRRfOdC) · [Apple Music](https://music.apple.com/us/album/kabuto-park-original-soundtrack-ep/1816613511) |
 | <img src="https://i.scdn.co/image/ab67616d0000b27347fbeb6b2faa56d51edc735e" width="60" /> | [Kamiko](https://ostdb.net/games/kamiko) | **KAMIKO ORIGINAL SOUNDTRACK** · [Spotify](https://open.spotify.com/album/1LJdNct41ToL28ZTFQkDMl) |
 | <img src="https://i.scdn.co/image/ab67616d0000b273eb70c201142bebc2853acfd3" width="60" /> | [Kao the Kangaroo](https://ostdb.net/games/kao-the-kangaroo) | **Kao the Kangaroo Original Game Soundtrack** · [Spotify](https://open.spotify.com/album/2nT2n4q87Ktp8Kxu5MHwfB) · [Apple Music](https://music.apple.com/us/album/kao-the-kangaroo-original-game-soundtrack/1678770117) |
