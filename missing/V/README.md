@@ -827,7 +827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampolitics: Vassals of the Void | 375375 | [375375-vampolitics-vassals-of-the-void.json](./375375-vampolitics-vassals-of-the-void.json) |
 | Vamps For the Memories | 192422 | [192422-vamps-for-the-memories.json](./192422-vamps-for-the-memories.json) |
 | Vamps-Imulator | 251817 | [251817-vamps-imulator.json](./251817-vamps-imulator.json) |
-| Vampvasion | 410896 | [410896-vampvasion.json](./410896-vampvasion.json) |
 | Vampy's Big Day | 408420 | [408420-vampys-big-day.json](./408420-vampys-big-day.json) |
 | Vampyr: Special Edition | 139984 | [139984-vampyr-special-edition.json](./139984-vampyr-special-edition.json) |
 | Vampyr: Talisman of Invocation | 69916 | [69916-vampyr-talisman-of-invocation.json](./69916-vampyr-talisman-of-invocation.json) |
@@ -953,7 +952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vantage Master Portable | 196855 | [196855-vantage-master-portable.json](./196855-vantage-master-portable.json) |
 | Vantageous | 197016 | [197016-vantageous.json](./197016-vantageous.json) |
 | Vantastic | 293563 | [293563-vantastic.json](./293563-vantastic.json) |
-| Vanya Online | 410719 | [410719-vanya-online.json](./410719-vanya-online.json) |
 | VanySlash | 297333 | [297333-vanyslash.json](./297333-vanyslash.json) |
 | vApe Escape | 115700 | [115700-vape-escape.json](./115700-vape-escape.json) |
 | Vape Store Miami | 406824 | [406824-vape-store-miami.json](./406824-vape-store-miami.json) |
@@ -1800,7 +1798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vertical Slice: A Game Dev Story | 157310 | [157310-vertical-slice-a-game-dev-story.json](./157310-vertical-slice-a-game-dev-story.json) |
 | Vertical Strike Endless Challenge | 28293 | [28293-vertical-strike-endless-challenge.json](./28293-vertical-strike-endless-challenge.json) |
 | Verticality | 306971 | [306971-verticality.json](./306971-verticality.json) |
-| Verticopolis | 410821 | [410821-verticopolis.json](./410821-verticopolis.json) |
 | Verticow | 330117 | [330117-verticow.json](./330117-verticow.json) |
 | Vertig8 | 303071 | [303071-vertig8.json](./303071-vertig8.json) |
 | VertiGhoul | 344537 | [344537-vertighoul.json](./344537-vertighoul.json) |
@@ -3542,7 +3539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Bound | 244055 | [244055-void-bound.json](./244055-void-bound.json) |
 | Void Breach | 127708 | [127708-void-breach.json](./127708-void-breach.json) |
 | Void Breaker | 333451 | [333451-void-breaker.json](./333451-void-breaker.json) |
-| Void Captains | 410395 | [410395-void-captains.json](./410395-void-captains.json) |
 | Void Carrier | 304698 | [304698-void-carrier.json](./304698-void-carrier.json) |
 | Void Chaser | 261709 | [261709-void-chaser.json](./261709-void-chaser.json) |
 | Void Climber | 316062 | [316062-void-climber.json](./316062-void-climber.json) |
@@ -3689,7 +3685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidblade | 392912 | [392912-voidblade.json](./392912-voidblade.json) |
 | Voidblade Shadows of The Realm | 374064 | [374064-voidblade-shadows-of-the-realm.json](./374064-voidblade-shadows-of-the-realm.json) |
 | Voidblazers | 253286 | [253286-voidblazers.json](./253286-voidblazers.json) |
-| Voidbloom | 410248 | [410248-voidbloom.json](./410248-voidbloom.json) |
 | Voidborn | 211924 | [211924-voidborn.json](./211924-voidborn.json) |
 | Voidcall | 287608 | [287608-voidcall.json](./287608-voidcall.json) |
 | VoidCraft Island Chronicles: Sky Survival | 322401 | [322401-voidcraft-island-chronicles-sky-survival.json](./322401-voidcraft-island-chronicles-sky-survival.json) |
@@ -4015,7 +4010,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxel Battle Simulator | 145843 | [145843-voxel-battle-simulator.json](./145843-voxel-battle-simulator.json) |
 | Voxel Blast | 34652 | [34652-voxel-blast.json](./34652-voxel-blast.json) |
 | Voxel Bot | 119473 | [119473-voxel-bot.json](./119473-voxel-bot.json) |
-| Voxel Breakers | 410587 | [410587-voxel-breakers.json](./410587-voxel-breakers.json) |
 | Voxel Clicker | 107606 | [107606-voxel-clicker.json](./107606-voxel-clicker.json) |
 | Voxel Crusade | 120689 | [120689-voxel-crusade.json](./120689-voxel-crusade.json) |
 | Voxel Delvers | 381686 | [381686-voxel-delvers.json](./381686-voxel-delvers.json) |
@@ -4061,7 +4055,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxelgram | 122807 | [122807-voxelgram.json](./122807-voxelgram.json) |
 | Voxelgram + Voxelgram 2 | 407275 | [407275-voxelgram-voxelgram-2.json](./407275-voxelgram-voxelgram-2.json) |
 | Voxelgram 2 | 335067 | [335067-voxelgram-2.json](./335067-voxelgram-2.json) |
-| Voxelgram Complete Bundle | 409944 | [409944-voxelgram-complete-bundle.json](./409944-voxelgram-complete-bundle.json) |
 | Voxelgram: DLC #1 | 306803 | [306803-voxelgram-dlc-1.json](./306803-voxelgram-dlc-1.json) |
 | Voxelia Defenders | 151344 | [151344-voxelia-defenders.json](./151344-voxelia-defenders.json) |
 | Voxeliens | 53153 | [53153-voxeliens.json](./53153-voxeliens.json) |
@@ -4082,7 +4075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxie Tactics | 178092 | [178092-voxie-tactics.json](./178092-voxie-tactics.json) |
 | Voxile | 272585 | [272585-voxile.json](./272585-voxile.json) |
 | Voxiom.io | 139381 | [139381-voxiom-io.json](./139381-voxiom-io.json) |
-| VoxLand | 410640 | [410640-voxland.json](./410640-voxland.json) |
 | Voxorp | 178628 | [178628-voxorp.json](./178628-voxorp.json) |
 | Voxotron | 405237 | [405237-voxotron.json](./405237-voxotron.json) |
 | Voxquarter | 366461 | [366461-voxquarter.json](./366461-voxquarter.json) |
