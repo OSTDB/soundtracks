@@ -13531,6 +13531,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aqua Bubble 2 | 70927 | [70927-aqua-bubble-2.json](./70927-aqua-bubble-2.json) |
 | Aqua Cat: Clean it All! | 248873 | [248873-aqua-cat-clean-it-all.json](./248873-aqua-cat-clean-it-all.json) |
 | Aqua Cube | 82583 | [82583-aqua-cube.json](./82583-aqua-cube.json) |
+| Aqua Digger 3D | 435769 | [435769-aqua-digger-3d.json](./435769-aqua-digger-3d.json) |
 | Aqua Energizer | 197666 | [197666-aqua-energizer.json](./197666-aqua-energizer.json) |
 | Aqua Forest | 72989 | [72989-aqua-forest.json](./72989-aqua-forest.json) |
 | Aqua Fortis Aqua Valis | 291963 | [291963-aqua-fortis-aqua-valis.json](./291963-aqua-fortis-aqua-valis.json) |
@@ -16312,6 +16313,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Art of Fighting 3: The Path of The Warrior | 6566 | [6566-art-of-fighting-3-the-path-of-the-warrior.json](./6566-art-of-fighting-3-the-path-of-the-warrior.json) |
 | Art of Fighting Anthology | 21530 | [21530-art-of-fighting-anthology.json](./21530-art-of-fighting-anthology.json) |
 | Art of Fighting: Trouble in South Town | 230256 | [230256-art-of-fighting-trouble-in-south-town.json](./230256-art-of-fighting-trouble-in-south-town.json) |
+| Art of Flora | 435735 | [435735-art-of-flora.json](./435735-art-of-flora.json) |
 | Art of Glide | 285662 | [285662-art-of-glide.json](./285662-art-of-glide.json) |
 | Art of Glide 3 | 332325 | [332325-art-of-glide-3.json](./332325-art-of-glide-3.json) |
 | Art of Glide II | 306530 | [306530-art-of-glide-ii.json](./306530-art-of-glide-ii.json) |
