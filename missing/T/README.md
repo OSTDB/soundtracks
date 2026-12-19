@@ -16688,6 +16688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Price of Flesh | 197293 | [197293-the-price-of-flesh.json](./197293-the-price-of-flesh.json) |
 | The Price of Freedom | 30388 | [30388-the-price-of-freedom.json](./30388-the-price-of-freedom.json) |
 | The Price of Magik | 28458 | [28458-the-price-of-magik.json](./28458-the-price-of-magik.json) |
+| The Price of Taking Risks | 436782 | [436782-the-price-of-taking-risks.json](./436782-the-price-of-taking-risks.json) |
 | The Prime MoVR | 76659 | [76659-the-prime-movr.json](./76659-the-prime-movr.json) |
 | The Primitive | 392334 | [392334-the-primitive.json](./392334-the-primitive.json) |
 | The Primordial World | 147121 | [147121-the-primordial-world.json](./147121-the-primordial-world.json) |
@@ -17787,6 +17788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The secret of the stone | 164150 | [164150-the-secret-of-the-stone.json](./164150-the-secret-of-the-stone.json) |
 | The Secret of Timberland | 278361 | [278361-the-secret-of-timberland.json](./278361-the-secret-of-timberland.json) |
 | The Secret of Tremendous Corporation | 34994 | [34994-the-secret-of-tremendous-corporation.json](./34994-the-secret-of-tremendous-corporation.json) |
+| The Secret of Turtle Island | 436759 | [436759-the-secret-of-turtle-island.json](./436759-the-secret-of-turtle-island.json) |
 | The Secret of Varonis | 244780 | [244780-the-secret-of-varonis.json](./244780-the-secret-of-varonis.json) |
 | The Secret of Velmora | 363105 | [363105-the-secret-of-velmora.json](./363105-the-secret-of-velmora.json) |
 | The Secret of Weepstone | 360921 | [360921-the-secret-of-weepstone.json](./360921-the-secret-of-weepstone.json) |
@@ -20557,6 +20559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wake | 33682 | [33682-the-wake.json](./33682-the-wake.json) |
 | The Wake: Mourning Father, Mourning Mother | 135439 | [135439-the-wake-mourning-father-mourning-mother.json](./135439-the-wake-mourning-father-mourning-mother.json) |
 | The Wakers | 204330 | [204330-the-wakers.json](./204330-the-wakers.json) |
+| The Waking Ashes | 436755 | [436755-the-waking-ashes.json](./436755-the-waking-ashes.json) |
 | The Waking Knot | 226393 | [226393-the-waking-knot.json](./226393-the-waking-knot.json) |
 | The Walk | 375939 | [375939-the-walk.json](./375939-the-walk.json) |
 | The Walk | 62402 | [62402-the-walk.json](./62402-the-walk.json) |
@@ -21318,6 +21321,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Z Land: FPS Survival | 153472 | [153472-the-z-land-fps-survival.json](./153472-the-z-land-fps-survival.json) |
 | The Zachtronics Puzzle Pack | 263588 | [263588-the-zachtronics-puzzle-pack.json](./263588-the-zachtronics-puzzle-pack.json) |
 | The Zachtronics Solitaire Collection | 214973 | [214973-the-zachtronics-solitaire-collection.json](./214973-the-zachtronics-solitaire-collection.json) |
+| The ZDoom Community Map Project | 436763 | [436763-the-zdoom-community-map-project.json](./436763-the-zdoom-community-map-project.json) |
 | The Zebra Z | 233018 | [233018-the-zebra-z.json](./233018-the-zebra-z.json) |
 | The Zebra-Man! | 236250 | [236250-the-zebra-man.json](./236250-the-zebra-man.json) |
 | The Zen Garden | 393738 | [393738-the-zen-garden.json](./393738-the-zen-garden.json) |
@@ -22390,6 +22394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thousand N' Thousand: Mimico | 376665 | [376665-thousand-n-thousand-mimico.json](./376665-thousand-n-thousand-mimico.json) |
 | Thousand Threads | 109999 | [109999-thousand-threads.json](./109999-thousand-threads.json) |
 | Thousand Week Reich | 256452 | [256452-thousand-week-reich.json](./256452-thousand-week-reich.json) |
+| Thousandfold | 436767 | [436767-thousandfold.json](./436767-thousandfold.json) |
 | Thousands | 103354 | [103354-thousands.json](./103354-thousands.json) |
 | Thousands Layered Blade: Reforged | 327168 | [327168-thousands-layered-blade-reforged.json](./327168-thousands-layered-blade-reforged.json) |
 | Thousands Layered Edge | 142123 | [142123-thousands-layered-edge.json](./142123-thousands-layered-edge.json) |
@@ -32888,6 +32893,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trajectory of summer flower Ⅱ | 289922 | [289922-trajectory-of-summer-flower-ii.json](./289922-trajectory-of-summer-flower-ii.json) |
 | Trajes Fatais Minimal | 176844 | [176844-trajes-fatais-minimal.json](./176844-trajes-fatais-minimal.json) |
 | Trajes Fatais: Suits of Fate | 124245 | [124245-trajes-fatais-suits-of-fate.json](./124245-trajes-fatais-suits-of-fate.json) |
+| Trakatrá: Asalto al Boyberry | 436775 | [436775-trakatra-asalto-al-boyberry.json](./436775-trakatra-asalto-al-boyberry.json) |
 | Trakker | 104898 | [104898-trakker.json](./104898-trakker.json) |
 | Trakonius | 268220 | [268220-trakonius.json](./268220-trakonius.json) |
 | Traktor | 46958 | [46958-traktor.json](./46958-traktor.json) |
