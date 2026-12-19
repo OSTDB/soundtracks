@@ -3231,6 +3231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fast Burger Simulator | 230411 | [230411-fast-burger-simulator.json](./230411-fast-burger-simulator.json) |
 | Fast Burger Simulator | 231178 | [231178-fast-burger-simulator.json](./231178-fast-burger-simulator.json) |
 | Fast Car | 309931 | [309931-fast-car.json](./309931-fast-car.json) |
+| Fast Car Simulation | 435713 | [435713-fast-car-simulation.json](./435713-fast-car-simulation.json) |
 | Fast cars racing | 108381 | [108381-fast-cars-racing.json](./108381-fast-cars-racing.json) |
 | Fast Cars Small Islands | 284912 | [284912-fast-cars-small-islands.json](./284912-fast-cars-small-islands.json) |
 | Fast Coffee Simulator | 235525 | [235525-fast-coffee-simulator.json](./235525-fast-coffee-simulator.json) |
