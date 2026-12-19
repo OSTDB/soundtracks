@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T03:05:57.968Z",
-  "total_soundtracks": 4195,
+  "generated_at": "2026-12-19T04:26:04.995Z",
+  "total_soundtracks": 4197,
   "games": [
     {
       "igdb_id": 292844,
@@ -11698,6 +11698,20 @@
           "album_name": "Derelict (Original Game Score)",
           "spotify_url": "https://open.spotify.com/album/4nsIigKnyFO0iN0OwqJHsr",
           "apple_music_url": "https://music.apple.com/us/album/derelict-original-game-score/1830252881",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 411612,
+      "game_name": "Descent Down Infinity",
+      "game_url": "https://ostdb.net/games/descent-down-infinity",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736b3f5159bca64c0fdd81694f",
+      "albums": [
+        {
+          "album_name": "DESCENT DOWN INFINITY (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/13cAaU0vbgzNoh8Wkn0UUL",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -53472,6 +53486,20 @@
           "album_name": "Wobbledogs Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0OJfXS08KekdYL8q4cmc75",
           "apple_music_url": "https://music.apple.com/us/album/wobbledogs-official-soundtrack/1697426035",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 411623,
+      "game_name": "Wobbly Heist",
+      "game_url": "https://ostdb.net/games/wobbly-heist",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e88670c8406146c1ea7ae240",
+      "albums": [
+        {
+          "album_name": "Wobbly Heist (Original Game Soundtrack 2026)",
+          "spotify_url": "https://open.spotify.com/album/0lETv1zXHmyq5AKdOeH5GD",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
