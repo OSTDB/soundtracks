@@ -13511,7 +13511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colorama Cubes | 308302 | [308302-colorama-cubes.json](./308302-colorama-cubes.json) |
 | Coloramba! | 200036 | [200036-coloramba.json](./200036-coloramba.json) |
 | Colorami | 378517 | [378517-colorami.json](./378517-colorami.json) |
-| Coloratura | 410054 | [410054-coloratura.json](./410054-coloratura.json) |
 | Coloratura | 60129 | [60129-coloratura.json](./60129-coloratura.json) |
 | Colorbind | 79525 | [79525-colorbind.json](./79525-colorbind.json) |
 | ColorBlend FX: Desaturation | 95024 | [95024-colorblend-fx-desaturation.json](./95024-colorblend-fx-desaturation.json) |
