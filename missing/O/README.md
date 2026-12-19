@@ -3931,6 +3931,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oplitak | 155982 | [155982-oplitak.json](./155982-oplitak.json) |
 | OplitisAV | 189813 | [189813-oplitisav.json](./189813-oplitisav.json) |
 | Opollo | 360718 | [360718-opollo.json](./360718-opollo.json) |
+| Opolution | 436750 | [436750-opolution.json](./436750-opolution.json) |
 | Opona | 380822 | [380822-opona.json](./380822-opona.json) |
 | Opossession | 312619 | [312619-opossession.json](./312619-opossession.json) |
 | Opossum Country | 181837 | [181837-opossum-country.json](./181837-opossum-country.json) |
