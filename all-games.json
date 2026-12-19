@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T04:26:04.995Z",
-  "total_soundtracks": 4197,
+  "generated_at": "2026-12-19T06:35:54.095Z",
+  "total_soundtracks": 4198,
   "games": [
     {
       "igdb_id": 292844,
@@ -11711,7 +11711,7 @@
         {
           "album_name": "DESCENT DOWN INFINITY (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/13cAaU0vbgzNoh8Wkn0UUL",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/descent-down-infinity-original-game-soundtrack/6790563798",
           "album_link_url": ""
         }
       ]
@@ -21502,6 +21502,20 @@
           "album_name": "Hiveswap Act 1 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3tnaRJZ5sKquPocw0y8ycO",
           "apple_music_url": "https://music.apple.com/us/album/hiveswap-act-1-original-soundtrack/6786403747",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 411131,
+      "game_name": "Ho Ho Ho Sokoban",
+      "game_url": "https://ostdb.net/games/ho-ho-ho-sokoban",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f0e5bd402a0ec5bcd962837e",
+      "albums": [
+        {
+          "album_name": "HO HO HO SOKOBAN (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4WUXURf9olkyRXni6BeE8C",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
