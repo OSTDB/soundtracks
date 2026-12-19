@@ -1801,6 +1801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Day | 158165 | [158165-happy-day.json](./158165-happy-day.json) |
 | Happy Day | 388974 | [388974-happy-day.json](./388974-happy-day.json) |
 | Happy Diet | 194352 | [194352-happy-diet.json](./194352-happy-diet.json) |
+| Happy Dumplings | 436368 | [436368-happy-dumplings.json](./436368-happy-dumplings.json) |
 | Happy Dungeons | 52238 | [52238-happy-dungeons.json](./52238-happy-dungeons.json) |
 | Happy Easter | 311383 | [311383-happy-easter.json](./311383-happy-easter.json) |
 | Happy Empire - The Marriage Voyage | 105650 | [105650-happy-empire-the-marriage-voyage.json](./105650-happy-empire-the-marriage-voyage.json) |
@@ -9589,6 +9590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoa 2 | 394282 | [394282-hoa-2.json](./394282-hoa-2.json) |
 | Hoard | 7402 | [7402-hoard.json](./7402-hoard.json) |
 | Hoard Defender VR | 346371 | [346371-hoard-defender-vr.json](./346371-hoard-defender-vr.json) |
+| Hoard Hotel | 436466 | [436466-hoard-hotel.json](./436466-hoard-hotel.json) |
 | Hoard It! | 184210 | [184210-hoard-it.json](./184210-hoard-it.json) |
 | Hoard: Dynamite Roll! | 171075 | [171075-hoard-dynamite-roll.json](./171075-hoard-dynamite-roll.json) |
 | Hoard: Flame-Broiled Sandwich | 171076 | [171076-hoard-flame-broiled-sandwich.json](./171076-hoard-flame-broiled-sandwich.json) |
@@ -14031,6 +14033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyper-5 | 145378 | [145378-hyper-5.json](./145378-hyper-5.json) |
 | Hyper-Casual Hentai | 366528 | [366528-hyper-casual-hentai.json](./366528-hyper-casual-hentai.json) |
 | Hyper-Galactic Spiders from Mars | 109180 | [109180-hyper-galactic-spiders-from-mars.json](./109180-hyper-galactic-spiders-from-mars.json) |
+| Hyper-Realistic Fishing Sim | 436468 | [436468-hyper-realistic-fishing-sim.json](./436468-hyper-realistic-fishing-sim.json) |
 | Hyper! Danganronpa H20: Abandon All Hope | 267987 | [267987-hyper-danganronpa-h20-abandon-all-hope.json](./267987-hyper-danganronpa-h20-abandon-all-hope.json) |
 | Hyper's Quest 2: High Voltage | 316307 | [316307-hypers-quest-2-high-voltage.json](./316307-hypers-quest-2-high-voltage.json) |
 | Hyper's Quest Reborn | 316969 | [316969-hypers-quest-reborn.json](./316969-hypers-quest-reborn.json) |
