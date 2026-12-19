@@ -285,6 +285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hae | 121837 | [121837-hae.json](./121837-hae.json) |
 | HAE Stack | 400502 | [400502-hae-stack.json](./400502-hae-stack.json) |
 | Haecia | 125903 | [125903-haecia.json](./125903-haecia.json) |
+| Haedong Bisa: Secret Records of the East | 435157 | [435157-haedong-bisa-secret-records-of-the-east.json](./435157-haedong-bisa-secret-records-of-the-east.json) |
 | Haegemonia: Gold Edition | 51824 | [51824-haegemonia-gold-edition.json](./51824-haegemonia-gold-edition.json) |
 | Haegemonia: Legions of Iron | 8785 | [8785-haegemonia-legions-of-iron.json](./8785-haegemonia-legions-of-iron.json) |
 | Haegemonia: The Solon Heritage | 17299 | [17299-haegemonia-the-solon-heritage.json](./17299-haegemonia-the-solon-heritage.json) |
@@ -551,7 +552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half Past Fate: Romantic Distancing | 143589 | [143589-half-past-fate-romantic-distancing.json](./143589-half-past-fate-romantic-distancing.json) |
 | Half Past Impossible | 76292 | [76292-half-past-impossible.json](./76292-half-past-impossible.json) |
 | Half Plan | 301058 | [301058-half-plan.json](./301058-half-plan.json) |
-| Half Step Princess | 410179 | [410179-half-step-princess.json](./410179-half-step-princess.json) |
 | Half Wing | 171667 | [171667-half-wing.json](./171667-half-wing.json) |
 | Half-A-Cado | 354953 | [354953-half-a-cado.json](./354953-half-a-cado.json) |
 | Half-Baked Girls | 151801 | [151801-half-baked-girls.json](./151801-half-baked-girls.json) |
@@ -9778,6 +9778,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold My Pistaches | 310335 | [310335-hold-my-pistaches.json](./310335-hold-my-pistaches.json) |
 | Hold On | 211023 | [211023-hold-on.json](./211023-hold-on.json) |
 | Hold On | 419843 | [419843-hold-on.json](./419843-hold-on.json) |
+| Hold On | 434979 | [434979-hold-on.json](./434979-hold-on.json) |
 | Hold or Die | 212110 | [212110-hold-or-die.json](./212110-hold-or-die.json) |
 | Hold Position:Zombie | 239586 | [239586-hold-position-zombie.json](./239586-hold-position-zombie.json) |
 | Hold Still | 433902 | [433902-hold-still.json](./433902-hold-still.json) |
