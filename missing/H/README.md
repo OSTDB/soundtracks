@@ -1859,6 +1859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Lesson | 78643 | [78643-happy-lesson.json](./78643-happy-lesson.json) |
 | Happy Lesson: First Lesson | 64753 | [64753-happy-lesson-first-lesson.json](./64753-happy-lesson-first-lesson.json) |
 | Happy Little Farm | 405906 | [405906-happy-little-farm.json](./405906-happy-little-farm.json) |
+| Happy Live, Show Up: Encore!! | 436758 | [436758-happy-live-show-up-encore.json](./436758-happy-live-show-up-encore.json) |
 | Happy Live, Show Up! | 194472 | [194472-happy-live-show-up.json](./194472-happy-live-show-up.json) |
 | Happy Manager | 57838 | [57838-happy-manager.json](./57838-happy-manager.json) |
 | Happy Margaret! | 60479 | [60479-happy-margaret.json](./60479-happy-margaret.json) |
@@ -6854,6 +6855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes of Karn | 13876 | [13876-heroes-of-karn.json](./13876-heroes-of-karn.json) |
 | Heroes of Larkwood | 107602 | [107602-heroes-of-larkwood.json](./107602-heroes-of-larkwood.json) |
 | Heroes of Latera | 295863 | [295863-heroes-of-latera.json](./295863-heroes-of-latera.json) |
+| Heroes of Legend | 436774 | [436774-heroes-of-legend.json](./436774-heroes-of-legend.json) |
 | Heroes of Legionwood: Episode 2 | 171561 | [171561-heroes-of-legionwood-episode-2.json](./171561-heroes-of-legionwood-episode-2.json) |
 | Heroes of Legionwood: Episode 3 | 171562 | [171562-heroes-of-legionwood-episode-3.json](./171562-heroes-of-legionwood-episode-3.json) |
 | Heroes of Loot | 13624 | [13624-heroes-of-loot.json](./13624-heroes-of-loot.json) |
