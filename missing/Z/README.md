@@ -93,7 +93,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z9 Star | 98506 | [98506-z9-star.json](./98506-z9-star.json) |
 | Za Bee Avoid Game | 96934 | [96934-za-bee-avoid-game.json](./96934-za-bee-avoid-game.json) |
 | Za češtiny ve hrách! | 282187 | [282187-za-cestiny-ve-hrach.json](./282187-za-cestiny-ve-hrach.json) |
-| Zaa-zaa. | 408710 | [408710-zaa-zaa.json](./408710-zaa-zaa.json) |
 | Zaacar | 169377 | [169377-zaacar.json](./169377-zaacar.json) |
 | Zaag | 335529 | [335529-zaag.json](./335529-zaag.json) |
 | ZaaLord | 136236 | [136236-zaalord.json](./136236-zaalord.json) |
@@ -511,7 +510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zeebo Sports Queimada | 66309 | [66309-zeebo-sports-queimada.json](./66309-zeebo-sports-queimada.json) |
 | Zeebo Sports Tênis | 91901 | [91901-zeebo-sports-tenis.json](./91901-zeebo-sports-tenis.json) |
 | Zeebo Sports Vôlei | 92374 | [92374-zeebo-sports-volei.json](./92374-zeebo-sports-volei.json) |
-| Zeeshan: L'avènement des Djinns | 409815 | [409815-zeeshan-lavenement-des-djinns.json](./409815-zeeshan-lavenement-des-djinns.json) |
 | Zeeverse | 224119 | [224119-zeeverse.json](./224119-zeeverse.json) |
 | Zeewolf | 12629 | [12629-zeewolf.json](./12629-zeewolf.json) |
 | Zeewolf 2: Wild Justice | 28516 | [28516-zeewolf-2-wild-justice.json](./28516-zeewolf-2-wild-justice.json) |
@@ -562,7 +560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zelda II: Resurrection of Ganon | 339257 | [339257-zelda-ii-resurrection-of-ganon.json](./339257-zelda-ii-resurrection-of-ganon.json) |
 | Zelda II: The Adventure of Link Randomizer | 241862 | [241862-zelda-ii-the-adventure-of-link-randomizer.json](./241862-zelda-ii-the-adventure-of-link-randomizer.json) |
 | Zelda II: The Adventure of Link SNES | 377747 | [377747-zelda-ii-the-adventure-of-link-snes.json](./377747-zelda-ii-the-adventure-of-link-snes.json) |
-| Zelda II: The Adventure of Mario | 408731 | [408731-zelda-ii-the-adventure-of-mario.json](./408731-zelda-ii-the-adventure-of-mario.json) |
 | Zelda II: The Nightmare of Ganon | 215167 | [215167-zelda-ii-the-nightmare-of-ganon.json](./215167-zelda-ii-the-nightmare-of-ganon.json) |
 | Zelda II: The Triforce of Courage | 269899 | [269899-zelda-ii-the-triforce-of-courage.json](./269899-zelda-ii-the-triforce-of-courage.json) |
 | Zelda III: Hyrule Explorer | 219085 | [219085-zelda-iii-hyrule-explorer.json](./219085-zelda-iii-hyrule-explorer.json) |
@@ -2139,7 +2136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Survival | 231077 | [231077-zombie-survival.json](./231077-zombie-survival.json) |
 | Zombie Survival | 241116 | [241116-zombie-survival.json](./241116-zombie-survival.json) |
 | Zombie Survival | 306756 | [306756-zombie-survival.json](./306756-zombie-survival.json) |
-| Zombie Survival 3D | 409578 | [409578-zombie-survival-3d.json](./409578-zombie-survival-3d.json) |
 | Zombie Survival Game Online | 253658 | [253658-zombie-survival-game-online.json](./253658-zombie-survival-game-online.json) |
 | Zombie Survival Online | 157491 | [157491-zombie-survival-online.json](./157491-zombie-survival-online.json) |
 | Zombie Survival: The Walking Pandemic | 300830 | [300830-zombie-survival-the-walking-pandemic.json](./300830-zombie-survival-the-walking-pandemic.json) |
