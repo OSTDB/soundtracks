@@ -4155,6 +4155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit Putt | 323779 | [323779-orbit-putt.json](./323779-orbit-putt.json) |
 | Orbit Puzzle | 312691 | [312691-orbit-puzzle.json](./312691-orbit-puzzle.json) |
 | Orbit Quest | 107201 | [107201-orbit-quest.json](./107201-orbit-quest.json) |
+| Orbit Rivals | 436346 | [436346-orbit-rivals.json](./436346-orbit-rivals.json) |
 | Orbit Salvager | 267556 | [267556-orbit-salvager.json](./267556-orbit-salvager.json) |
 | Orbit VR | 199320 | [199320-orbit-vr.json](./199320-orbit-vr.json) |
 | Orbit Zero | 260593 | [260593-orbit-zero.json](./260593-orbit-zero.json) |
