@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T17:15:54.251Z",
-  "total_soundtracks": 4218,
+  "generated_at": "2026-12-19T17:26:01.353Z",
+  "total_soundtracks": 4220,
   "games": [
     {
       "igdb_id": 292844,
@@ -640,6 +640,20 @@
           "album_name": "Abo Khashem (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5JLiPdBRe1rQtF9IBTyEEB",
           "apple_music_url": "https://music.apple.com/us/album/abo-khashem-original-game-soundtrack/1544654325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 408821,
+      "game_name": "Above Average Guy",
+      "game_url": "https://ostdb.net/games/above-average-guy",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735ddfa1b57ab1c0f25baa7315",
+      "albums": [
+        {
+          "album_name": "Above Average Guy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6wctEZiVntjYrWayvFbIIx",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -13279,7 +13293,7 @@
         {
           "album_name": "DREAM TAPE LLC (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2N48tWNNNahWaTnOlLEmGo",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dream-tape-llc-original-soundtrack/6786549235",
           "album_link_url": ""
         }
       ]
@@ -23929,7 +23943,7 @@
         {
           "album_name": "K-Pop Rising - Dream to Shine (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2s9P7kfEsmtw3Y51qcGKPy",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/k-pop-rising-dream-to-shine-original-game-soundtrack/6827170990",
           "album_link_url": ""
         }
       ]
@@ -48430,6 +48444,20 @@
           "album_name": "The Stanley Parable: Ultra Deluxe (Additional Music from the Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/26yMmck9922U47xc62MbOw",
           "apple_music_url": "https://music.apple.com/us/album/the-stanley-parable-ultra-deluxe-additional-music/1772400690",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 408790,
+      "game_name": "The Stone Ship",
+      "game_url": "https://ostdb.net/games/the-stone-ship",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e1384951eab8a0fc3ea8fd9e",
+      "albums": [
+        {
+          "album_name": "The Stone Ship (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4xK9D5hDQ3Jt6BQq1u4UbM",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
