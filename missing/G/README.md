@@ -4217,6 +4217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Puncher | 211171 | [211171-ghost-puncher.json](./211171-ghost-puncher.json) |
 | Ghost Punishment | 121590 | [121590-ghost-punishment.json](./121590-ghost-punishment.json) |
 | Ghost Pursuit VR | 31977 | [31977-ghost-pursuit-vr.json](./31977-ghost-pursuit-vr.json) |
+| Ghost Race | 436757 | [436757-ghost-race.json](./436757-ghost-race.json) |
 | Ghost Racer | 174212 | [174212-ghost-racer.json](./174212-ghost-racer.json) |
 | Ghost Racing: Formula E | 130324 | [130324-ghost-racing-formula-e.json](./130324-ghost-racing-formula-e.json) |
 | Ghost Reaper | 235603 | [235603-ghost-reaper.json](./235603-ghost-reaper.json) |
@@ -5913,6 +5914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gnome Tournament | 149680 | [149680-gnome-tournament.json](./149680-gnome-tournament.json) |
 | Gnome Valley | 69485 | [69485-gnome-valley.json](./69485-gnome-valley.json) |
 | Gnome: Jigsaw Puzzles | 162211 | [162211-gnome-jigsaw-puzzles.json](./162211-gnome-jigsaw-puzzles.json) |
+| Gnomeageddon | 436748 | [436748-gnomeageddon.json](./436748-gnomeageddon.json) |
 | Gnomeball | 364209 | [364209-gnomeball.json](./364209-gnomeball.json) |
 | Gnomecart Havoc | 319006 | [319006-gnomecart-havoc.json](./319006-gnomecart-havoc.json) |
 | Gnomedrome | 202575 | [202575-gnomedrome.json](./202575-gnomedrome.json) |
