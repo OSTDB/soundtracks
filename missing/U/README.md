@@ -441,7 +441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima Underworld 1+2 | 164631 | [164631-ultima-underworld-1-2.json](./164631-ultima-underworld-1-2.json) |
 | Ultima Underworld II: Labyrinth of Worlds | 2530 | [2530-ultima-underworld-ii-labyrinth-of-worlds.json](./2530-ultima-underworld-ii-labyrinth-of-worlds.json) |
 | Ultima Underworld: The Stygian Abyss | 321879 | [321879-ultima-underworld-the-stygian-abyss.json](./321879-ultima-underworld-the-stygian-abyss.json) |
-| Ultima V: Lazarus | 412664 | [412664-ultima-v-lazarus.json](./412664-ultima-v-lazarus.json) |
 | Ultima V: Warriors of Destiny | 12229 | [12229-ultima-v-warriors-of-destiny.json](./12229-ultima-v-warriors-of-destiny.json) |
 | Ultima VI: The False Prophet | 12230 | [12230-ultima-vi-the-false-prophet.json](./12230-ultima-vi-the-false-prophet.json) |
 | Ultima VII: Part Two - Serpent Isle | 9574 | [9574-ultima-vii-part-two-serpent-isle.json](./9574-ultima-vii-part-two-serpent-isle.json) |
@@ -966,7 +965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultra Kaiju Monster Rancher | 206833 | [206833-ultra-kaiju-monster-rancher.json](./206833-ultra-kaiju-monster-rancher.json) |
 | Ultra Kaiju Monster Rancher: Starter Pack | 221697 | [221697-ultra-kaiju-monster-rancher-starter-pack.json](./221697-ultra-kaiju-monster-rancher-starter-pack.json) |
 | Ultra Kaiju: Battle Breeders | 223965 | [223965-ultra-kaiju-battle-breeders.json](./223965-ultra-kaiju-battle-breeders.json) |
-| Ultra Keibitai: Monster Attack | 413184 | [413184-ultra-keibitai-monster-attack.json](./413184-ultra-keibitai-monster-attack.json) |
 | Ultra Kingdoms | 410865 | [410865-ultra-kingdoms.json](./410865-ultra-kingdoms.json) |
 | Ultra League: Moero! Soccer Daikessen!! | 42354 | [42354-ultra-league-moero-soccer-daikessen.json](./42354-ultra-league-moero-soccer-daikessen.json) |
 | Ultra LMAD | 231320 | [231320-ultra-lmad.json](./231320-ultra-lmad.json) |
@@ -1136,7 +1134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultranova | 248025 | [248025-ultranova.json](./248025-ultranova.json) |
 | Ultrapong: Sega Version | 398657 | [398657-ultrapong-sega-version.json](./398657-ultrapong-sega-version.json) |
 | Ultrapool | 380523 | [380523-ultrapool.json](./380523-ultrapool.json) |
-| Ultraprocessor Ribbon | 412692 | [412692-ultraprocessor-ribbon.json](./412692-ultraprocessor-ribbon.json) |
 | Ultraquarium | 405020 | [405020-ultraquarium.json](./405020-ultraquarium.json) |
 | Ultrarush | 201661 | [201661-ultrarush.json](./201661-ultrarush.json) |
 | Ultras - Beer & Brawls | 109995 | [109995-ultras-beer-and-brawls.json](./109995-ultras-beer-and-brawls.json) |
@@ -1472,7 +1469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbridled: That Horse Game | 217136 | [217136-unbridled-that-horse-game.json](./217136-unbridled-that-horse-game.json) |
 | Unbroken | 298600 | [298600-unbroken.json](./298600-unbroken.json) |
 | Unbroken Soul | 119913 | [119913-unbroken-soul.json](./119913-unbroken-soul.json) |
-| Unbroken Valor | 413164 | [413164-unbroken-valor.json](./413164-unbroken-valor.json) |
 | Unbroken Warrior | 104366 | [104366-unbroken-warrior.json](./104366-unbroken-warrior.json) |
 | Unbroken: The Awakening | 247829 | [247829-unbroken-the-awakening.json](./247829-unbroken-the-awakening.json) |
 | Unbuild | 150063 | [150063-unbuild.json](./150063-unbuild.json) |
@@ -3983,7 +3979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utopia 9: A Volatile Vacation | 20360 | [20360-utopia-9-a-volatile-vacation.json](./20360-utopia-9-a-volatile-vacation.json) |
 | Utopia City | 36659 | [36659-utopia-city.json](./36659-utopia-city.json) |
 | Utopia Colony | 131680 | [131680-utopia-colony.json](./131680-utopia-colony.json) |
-| Utopia Gatekeeper | 412617 | [412617-utopia-gatekeeper.json](./412617-utopia-gatekeeper.json) |
 | Utopia Must Fall | 301870 | [301870-utopia-must-fall.json](./301870-utopia-must-fall.json) |
 | Utopia no Soubou | 378191 | [378191-utopia-no-soubou.json](./378191-utopia-no-soubou.json) |
 | Utopia No.8 | 244416 | [244416-utopia-no-8.json](./244416-utopia-no-8.json) |
