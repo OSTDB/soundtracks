@@ -2720,6 +2720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gears Unchained: The Rise of Revolution | 309380 | [309380-gears-unchained-the-rise-of-revolution.json](./309380-gears-unchained-the-rise-of-revolution.json) |
 | Gearshifters | 157821 | [157821-gearshifters.json](./157821-gearshifters.json) |
 | Gearshifters: Collector's Edition | 159021 | [159021-gearshifters-collectors-edition.json](./159021-gearshifters-collectors-edition.json) |
+| Gearsmith | 435167 | [435167-gearsmith.json](./435167-gearsmith.json) |
 | Gearspark | 385450 | [385450-gearspark.json](./385450-gearspark.json) |
 | GearToyGear | 237615 | [237615-geartoygear.json](./237615-geartoygear.json) |
 | Gearverse | 181159 | [181159-gearverse.json](./181159-gearverse.json) |
@@ -7289,6 +7290,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goldilock One: The Mists of Jakaira | 253940 | [253940-goldilock-one-the-mists-of-jakaira.json](./253940-goldilock-one-the-mists-of-jakaira.json) |
 | Goldilocks and the Three Bears - Search and find | 88520 | [88520-goldilocks-and-the-three-bears-search-and-find.json](./88520-goldilocks-and-the-three-bears-search-and-find.json) |
 | Goldio | 316185 | [316185-goldio.json](./316185-goldio.json) |
+| GoldLine Online | 434895 | [434895-goldline-online.json](./434895-goldline-online.json) |
 | GoldMan HD | 89794 | [89794-goldman-hd.json](./89794-goldman-hd.json) |
 | Goldo: Lost Goblin | 370128 | [370128-goldo-lost-goblin.json](./370128-goldo-lost-goblin.json) |
 | Goldorak | 304479 | [304479-goldorak.json](./304479-goldorak.json) |
@@ -7545,7 +7547,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golgothica | 381323 | [381323-golgothica.json](./381323-golgothica.json) |
 | Goliath | 268929 | [268929-goliath.json](./268929-goliath.json) |
 | Goliath | 325737 | [325737-goliath.json](./325737-goliath.json) |
-| Goliath | 410260 | [410260-goliath.json](./410260-goliath.json) |
 | Goliath Depot | 260432 | [260432-goliath-depot.json](./260432-goliath-depot.json) |
 | Goliath: Playing With Reality | 219802 | [219802-goliath-playing-with-reality.json](./219802-goliath-playing-with-reality.json) |
 | Goliath: Summertime Gnarkness | 155330 | [155330-goliath-summertime-gnarkness.json](./155330-goliath-summertime-gnarkness.json) |
@@ -8670,6 +8671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grand Fleet | 71221 | [71221-grand-fleet.json](./71221-grand-fleet.json) |
 | Grand Foodventure | 221088 | [221088-grand-foodventure.json](./221088-grand-foodventure.json) |
 | Grand Forest | 266102 | [266102-grand-forest.json](./266102-grand-forest.json) |
+| Grand Gammon | 435170 | [435170-grand-gammon.json](./435170-grand-gammon.json) |
 | Grand Gardens | 295497 | [295497-grand-gardens.json](./295497-grand-gardens.json) |
 | Grand Gate | 208601 | [208601-grand-gate.json](./208601-grand-gate.json) |
 | Grand Guilds | 109774 | [109774-grand-guilds.json](./109774-grand-guilds.json) |
