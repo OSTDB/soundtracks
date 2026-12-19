@@ -22361,7 +22361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Salvager | 17760 | [17760-space-salvager.json](./17760-space-salvager.json) |
 | Space Samurai | 179787 | [179787-space-samurai.json](./179787-space-samurai.json) |
 | Space Saviour Special | 224800 | [224800-space-saviour-special.json](./224800-space-saviour-special.json) |
-| Space Savory | 412084 | [412084-space-savory.json](./412084-space-savory.json) |
 | Space Scaven | 33156 | [33156-space-scaven.json](./33156-space-scaven.json) |
 | Space Scavenger | 113597 | [113597-space-scavenger.json](./113597-space-scavenger.json) |
 | Space Scavenger 2 | 235507 | [235507-space-scavenger-2.json](./235507-space-scavenger-2.json) |
