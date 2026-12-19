@@ -1840,7 +1840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Theme Park Tycoon | 193921 | [193921-idle-theme-park-tycoon.json](./193921-idle-theme-park-tycoon.json) |
 | Idle Three Kingdoms | 224039 | [224039-idle-three-kingdoms.json](./224039-idle-three-kingdoms.json) |
 | Idle Tick | 274043 | [274043-idle-tick.json](./274043-idle-tick.json) |
-| Idle Tides | 409814 | [409814-idle-tides.json](./409814-idle-tides.json) |
 | Idle Tiers | 369577 | [369577-idle-tiers.json](./369577-idle-tiers.json) |
 | Idle Time Slime | 366787 | [366787-idle-time-slime.json](./366787-idle-time-slime.json) |
 | Idle Tiny Wizard | 212516 | [212516-idle-tiny-wizard.json](./212516-idle-tiny-wizard.json) |
