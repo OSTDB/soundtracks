@@ -7831,6 +7831,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evhacon | 267961 | [267961-evhacon.json](./267961-evhacon.json) |
 | Evhacon 2 | 129607 | [129607-evhacon-2.json](./129607-evhacon-2.json) |
 | Evhacon 2: Collector's Edition | 212372 | [212372-evhacon-2-collectors-edition.json](./212372-evhacon-2-collectors-edition.json) |
+| Evi Alba | 436623 | [436623-evi-alba.json](./436623-evi-alba.json) |
 | Eviction | 267800 | [267800-eviction.json](./267800-eviction.json) |
 | Eviction | 276365 | [276365-eviction.json](./276365-eviction.json) |
 | Evidence 111 | 232401 | [232401-evidence-111.json](./232401-evidence-111.json) |
@@ -8852,6 +8853,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exploding Wall | 13652 | [13652-exploding-wall.json](./13652-exploding-wall.json) |
 | Explody Bomb | 85133 | [85133-explody-bomb.json](./85133-explody-bomb.json) |
 | Exploit | 173424 | [173424-exploit.json](./173424-exploit.json) |
+| Explora | 436577 | [436577-explora.json](./436577-explora.json) |
 | Explora III: Sous le Signe du Serpent | 14181 | [14181-explora-iii-sous-le-signe-du-serpent.json](./14181-explora-iii-sous-le-signe-du-serpent.json) |
 | Exploración: Casa Barroso | 302563 | [302563-exploracion-casa-barroso.json](./302563-exploracion-casa-barroso.json) |
 | Exploration | 94317 | [94317-exploration.json](./94317-exploration.json) |
