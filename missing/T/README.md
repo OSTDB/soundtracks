@@ -19029,7 +19029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Stone of Madness: Special Edition | 331255 | [331255-the-stone-of-madness-special-edition.json](./331255-the-stone-of-madness-special-edition.json) |
 | The Stone of Sisyphus | 24902 | [24902-the-stone-of-sisyphus.json](./24902-the-stone-of-sisyphus.json) |
 | The Stone of Wisdom | 320575 | [320575-the-stone-of-wisdom.json](./320575-the-stone-of-wisdom.json) |
-| The Stone Ship | 408790 | [408790-the-stone-ship.json](./408790-the-stone-ship.json) |
 | The Stonecutter | 84955 | [84955-the-stonecutter.json](./84955-the-stonecutter.json) |
 | The Stones | 371482 | [371482-the-stones.json](./371482-the-stones.json) |
 | The Stonks Market | 146698 | [146698-the-stonks-market.json](./146698-the-stonks-market.json) |
