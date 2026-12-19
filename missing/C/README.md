@@ -9372,6 +9372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicon: The Mechanist | 233560 | [233560-chronicon-the-mechanist.json](./233560-chronicon-the-mechanist.json) |
 | Chronime Puzzle: Birds | 435697 | [435697-chronime-puzzle-birds.json](./435697-chronime-puzzle-birds.json) |
 | Chronime Puzzle: Girls | 407844 | [407844-chronime-puzzle-girls.json](./407844-chronime-puzzle-girls.json) |
+| Chronime Puzzle: Horses | 435701 | [435701-chronime-puzzle-horses.json](./435701-chronime-puzzle-horses.json) |
 | Chronique des Silencieux | 218671 | [218671-chronique-des-silencieux.json](./218671-chronique-des-silencieux.json) |
 | Chroniric | 107251 | [107251-chroniric.json](./107251-chroniric.json) |
 | Chronis | 394957 | [394957-chronis.json](./394957-chronis.json) |
@@ -20419,6 +20420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crushed | 326898 | [326898-crushed.json](./326898-crushed.json) |
 | Crushed | 377307 | [377307-crushed.json](./377307-crushed.json) |
 | Crushed Baseball | 49306 | [49306-crushed-baseball.json](./49306-crushed-baseball.json) |
+| Crushed Nuts | 435720 | [435720-crushed-nuts.json](./435720-crushed-nuts.json) |
 | Crusher | 93121 | [93121-crusher.json](./93121-crusher.json) |
 | Crusher Makochan | 40109 | [40109-crusher-makochan.json](./40109-crusher-makochan.json) |
 | Crushiator | 339676 | [339676-crushiator.json](./339676-crushiator.json) |
