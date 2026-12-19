@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T13:25:54.050Z",
-  "total_soundtracks": 4213,
+  "generated_at": "2026-12-19T13:45:56.931Z",
+  "total_soundtracks": 4214,
   "games": [
     {
       "igdb_id": 292844,
@@ -40926,6 +40926,20 @@
           "album_name": "SOLEMNFABLE (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ivKLoVU9N7YGMBUSFqdIq",
           "apple_music_url": "https://music.apple.com/us/album/solemnfable-original-game-soundtrack/6823738503",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 409582,
+      "game_name": "Solipsistic",
+      "game_url": "https://ostdb.net/games/solipsistic",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736b1d4bbb00507a58525cdf02",
+      "albums": [
+        {
+          "album_name": "Solipsistic (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/12daTsqP9DWhF4E0ydBsYQ",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
