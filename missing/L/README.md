@@ -792,6 +792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lancen Adventure | 321814 | [321814-lancen-adventure.json](./321814-lancen-adventure.json) |
 | Lancer Lords | 251150 | [251150-lancer-lords.json](./251150-lancer-lords.json) |
 | Lancer Tactics | 375255 | [375255-lancer-tactics.json](./375255-lancer-tactics.json) |
+| Lancers Cup | 436632 | [436632-lancers-cup.json](./436632-lancers-cup.json) |
 | Land Above Sea Below | 197434 | [197434-land-above-sea-below.json](./197434-land-above-sea-below.json) |
 | Land Air Sea Warfare HD | 109017 | [109017-land-air-sea-warfare-hd.json](./109017-land-air-sea-warfare-hd.json) |
 | Land Battle | 41473 | [41473-land-battle.json](./41473-land-battle.json) |
@@ -9625,6 +9626,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love Decision | 156775 | [156775-love-decision.json](./156775-love-decision.json) |
 | Love Delation! | 77685 | [77685-love-delation.json](./77685-love-delation.json) |
 | Love Delivery | 185632 | [185632-love-delivery.json](./185632-love-delivery.json) |
+| Love Delivery: Juhee's After Story (Secret Plus) | 436587 | [436587-love-delivery-juhees-after-story-secret-plus.json](./436587-love-delivery-juhees-after-story-secret-plus.json) |
 | Love Delivery2 | 274014 | [274014-love-delivery2.json](./274014-love-delivery2.json) |
 | Love Doki-doki! Yakusoku no Basho! Sweet Melody! | 214096 | [214096-love-doki-doki-yakusoku-no-basho-sweet-melody.json](./214096-love-doki-doki-yakusoku-no-basho-sweet-melody.json) |
 | Love Drops | 204395 | [204395-love-drops.json](./204395-love-drops.json) |
@@ -9690,6 +9692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love in an Enchanted Realm | 318966 | [318966-love-in-an-enchanted-realm.json](./318966-love-in-an-enchanted-realm.json) |
 | Love in Belarus | 152465 | [152465-love-in-belarus.json](./152465-love-in-belarus.json) |
 | Love In Drawing | 112461 | [112461-love-in-drawing.json](./112461-love-in-drawing.json) |
+| Love in Everblood!!!! | 436618 | [436618-love-in-everblood.json](./436618-love-in-everblood.json) |
 | Love in Lockdown: Eli Version | 215772 | [215772-love-in-lockdown-eli-version.json](./215772-love-in-lockdown-eli-version.json) |
 | Love in Lockdown: Ella version | 259479 | [259479-love-in-lockdown-ella-version.json](./259479-love-in-lockdown-ella-version.json) |
 | Love in Login | 229512 | [229512-love-in-login.json](./229512-love-in-login.json) |
