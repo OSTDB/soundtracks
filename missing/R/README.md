@@ -4824,6 +4824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reel Talk: A Thoughtful Fishcussion | 408172 | [408172-reel-talk-a-thoughtful-fishcussion.json](./408172-reel-talk-a-thoughtful-fishcussion.json) |
 | Reel Tiny | 390306 | [390306-reel-tiny.json](./390306-reel-tiny.json) |
 | Reel-istic Fishing | 259823 | [259823-reel-istic-fishing.json](./259823-reel-istic-fishing.json) |
+| ReelBreaker | 436584 | [436584-reelbreaker.json](./436584-reelbreaker.json) |
 | Reelect JFK | 71833 | [71833-reelect-jfk.json](./71833-reelect-jfk.json) |
 | Reelism | 141643 | [141643-reelism.json](./141643-reelism.json) |
 | Reelism 2 | 144641 | [144641-reelism-2.json](./144641-reelism-2.json) |
@@ -6473,6 +6474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Restore Your Island | 363903 | [363903-restore-your-island.json](./363903-restore-your-island.json) |
 | Restore, Reflect, Retry | 335839 | [335839-restore-reflect-retry.json](./335839-restore-reflect-retry.json) |
 | Restorer | 355056 | [355056-restorer.json](./355056-restorer.json) |
+| Restoria: Cozy Artifact Restoration | 436634 | [436634-restoria-cozy-artifact-restoration.json](./436634-restoria-cozy-artifact-restoration.json) |
 | Restoring Falmay | 326979 | [326979-restoring-falmay.json](./326979-restoring-falmay.json) |
 | Restoring the Past | 340697 | [340697-restoring-the-past.json](./340697-restoring-the-past.json) |
 | Restoring the Past: The Beauty of Porcelain 3 | 382885 | [382885-restoring-the-past-the-beauty-of-porcelain-3.json](./382885-restoring-the-past-the-beauty-of-porcelain-3.json) |
@@ -9193,6 +9195,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RNG Quest | 338866 | [338866-rng-quest.json](./338866-rng-quest.json) |
 | RNG Royale | 191532 | [191532-rng-royale.json](./191532-rng-royale.json) |
 | RnGesus Slayer | 303932 | [303932-rngesus-slayer.json](./303932-rngesus-slayer.json) |
+| RNGrimoire | 436610 | [436610-rngrimoire.json](./436610-rngrimoire.json) |
 | RNLI Storm Force Rescue | 370398 | [370398-rnli-storm-force-rescue.json](./370398-rnli-storm-force-rescue.json) |
 | Ro | 238286 | [238286-ro.json](./238286-ro.json) |
 | Rô + Fire Race + Scrap Bolts + Milk Seller + Home Sweet Home + Rafa's World | 306552 | [306552-ro-fire-race-scrap-bolts-milk-seller-home-sweet-home-rafas-world.json](./306552-ro-fire-race-scrap-bolts-milk-seller-home-sweet-home-rafas-world.json) |
@@ -11576,6 +11579,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rolling Hamster | 139528 | [139528-rolling-hamster.json](./139528-rolling-hamster.json) |
 | Rolling Hare | 359904 | [359904-rolling-hare.json](./359904-rolling-hare.json) |
 | Rolling Hare 2 | 359905 | [359905-rolling-hare-2.json](./359905-rolling-hare-2.json) |
+| Rolling Heads | 436579 | [436579-rolling-heads.json](./436579-rolling-heads.json) |
 | Rolling Hero | 404338 | [404338-rolling-hero.json](./404338-rolling-hero.json) |
 | Rolling Hills: Make Sushi, Make Friends | 129621 | [129621-rolling-hills-make-sushi-make-friends.json](./129621-rolling-hills-make-sushi-make-friends.json) |
 | Rolling in the Maze | 286498 | [286498-rolling-in-the-maze.json](./286498-rolling-in-the-maze.json) |
