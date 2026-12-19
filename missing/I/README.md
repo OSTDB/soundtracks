@@ -1779,6 +1779,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Shelter: Dog Rescue Tycoon | 400825 | [400825-idle-shelter-dog-rescue-tycoon.json](./400825-idle-shelter-dog-rescue-tycoon.json) |
 | Idle Shields | 368413 | [368413-idle-shields.json](./368413-idle-shields.json) |
 | Idle Shooter | 379834 | [379834-idle-shooter.json](./379834-idle-shooter.json) |
+| Idle Shopping Mall: Tycoon | 436742 | [436742-idle-shopping-mall-tycoon.json](./436742-idle-shopping-mall-tycoon.json) |
 | Idle ShowOff | 368683 | [368683-idle-showoff.json](./368683-idle-showoff.json) |
 | Idle Siege: Army Tycoon Game | 246982 | [246982-idle-siege-army-tycoon-game.json](./246982-idle-siege-army-tycoon-game.json) |
 | Idle Simple RPG | 243212 | [243212-idle-simple-rpg.json](./243212-idle-simple-rpg.json) |
@@ -1813,6 +1814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Strikers 1945 | 303181 | [303181-idle-strikers-1945.json](./303181-idle-strikers-1945.json) |
 | Idle Submarine | 255747 | [255747-idle-submarine.json](./255747-idle-submarine.json) |
 | Idle Summoners: Heroes VIP | 100756 | [100756-idle-summoners-heroes-vip.json](./100756-idle-summoners-heroes-vip.json) |
+| Idle Super Mall | 436745 | [436745-idle-super-mall.json](./436745-idle-super-mall.json) |
 | Idle Supermarket Tycoon | 115994 | [115994-idle-supermarket-tycoon.json](./115994-idle-supermarket-tycoon.json) |
 | Idle Superpowers | 182300 | [182300-idle-superpowers.json](./182300-idle-superpowers.json) |
 | Idle Surge | 230733 | [230733-idle-surge.json](./230733-idle-surge.json) |
@@ -3460,6 +3462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incompatible Fusion Machine | 312585 | [312585-incompatible-fusion-machine.json](./312585-incompatible-fusion-machine.json) |
 | Incompatible Species | 55129 | [55129-incompatible-species.json](./55129-incompatible-species.json) |
 | Incompetent Alchemist | 120087 | [120087-incompetent-alchemist.json](./120087-incompetent-alchemist.json) |
+| Inconceivable Cubes | 436736 | [436736-inconceivable-cubes.json](./436736-inconceivable-cubes.json) |
 | Inconceivable Rat Endeavour | 330087 | [330087-inconceivable-rat-endeavour.json](./330087-inconceivable-rat-endeavour.json) |
 | Inconsistencies | 143900 | [143900-inconsistencies.json](./143900-inconsistencies.json) |
 | Incontri ravvicinati di un tipo | 433762 | [433762-incontri-ravvicinati-di-un-tipo.json](./433762-incontri-ravvicinati-di-un-tipo.json) |
@@ -6769,6 +6772,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai'd | 265438 | [265438-isekaid.json](./265438-isekaid.json) |
 | IsekaiMMOidle | 434973 | [434973-isekaimmoidle.json](./434973-isekaimmoidle.json) |
 | Isekaing: From Zero to Zero | 323548 | [323548-isekaing-from-zero-to-zero.json](./323548-isekaing-from-zero-to-zero.json) |
+| Isekaria | 436741 | [436741-isekaria.json](./436741-isekaria.json) |
 | Isekat: Crushed by a Computer, My Beloved Kitten is Transported to a Fantasy World where its Typing Skills Save the Kingdom! | 346161 | [346161-isekat-crushed-by-a-computer-my-beloved-kitten-is-transported-to-a-fantasy-world-where-its-typing-skills-save-the-kingdom.json](./346161-isekat-crushed-by-a-computer-my-beloved-kitten-is-transported-to-a-fantasy-world-where-its-typing-skills-save-the-kingdom.json) |
 | Isekijima to Nanatsu no Mahou | 398680 | [398680-isekijima-to-nanatsu-no-mahou.json](./398680-isekijima-to-nanatsu-no-mahou.json) |
 | isekizima: Ruins and Tails Journey | 285950 | [285950-isekizima-ruins-and-tails-journey.json](./285950-isekizima-ruins-and-tails-journey.json) |
