@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T17:35:54.053Z",
-  "total_soundtracks": 4221,
+  "generated_at": "2026-12-19T18:40:53.259Z",
+  "total_soundtracks": 4222,
   "games": [
     {
       "igdb_id": 292844,
@@ -653,7 +653,7 @@
         {
           "album_name": "Above Average Guy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6wctEZiVntjYrWayvFbIIx",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/above-average-guy-original-game-soundtrack-ep/6840555192",
           "album_link_url": ""
         }
       ]
@@ -32383,6 +32383,20 @@
       ]
     },
     {
+      "igdb_id": 408537,
+      "game_name": "Our Light Affliction: Spider's Covenant",
+      "game_url": "https://ostdb.net/games/our-light-affliction-spiders-covenant",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737f889a5c7a44008c832ab2c8",
+      "albums": [
+        {
+          "album_name": "Our Light Affliction: Spider's Covenant (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/47syNQESeNNHJyrK33Z8yP",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111878,
       "game_name": "Our Lovely Escape",
       "game_url": "https://ostdb.net/games/our-lovely-escape",
@@ -48471,7 +48485,7 @@
         {
           "album_name": "The Stone Ship (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4xK9D5hDQ3Jt6BQq1u4UbM",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-stone-ship-original-game-soundtrack/6812796189",
           "album_link_url": ""
         }
       ]
