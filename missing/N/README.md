@@ -2828,6 +2828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Struct: Carrion Carrier | 158211 | [158211-neon-struct-carrion-carrier.json](./158211-neon-struct-carrion-carrier.json) |
 | Neon Struct: Desperation Column | 187444 | [187444-neon-struct-desperation-column.json](./187444-neon-struct-desperation-column.json) |
 | Neon Sundown | 193421 | [193421-neon-sundown.json](./193421-neon-sundown.json) |
+| Neon Survivor | 436357 | [436357-neon-survivor.json](./436357-neon-survivor.json) |
 | Neon Survivors | 245759 | [245759-neon-survivors.json](./245759-neon-survivors.json) |
 | Neon Sword | 107169 | [107169-neon-sword.json](./107169-neon-sword.json) |
 | Neon Tail | 119431 | [119431-neon-tail.json](./119431-neon-tail.json) |
@@ -2922,6 +2923,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neotrie VR | 112706 | [112706-neotrie-vr.json](./112706-neotrie-vr.json) |
 | Neotrogla | 246692 | [246692-neotrogla.json](./246692-neotrogla.json) |
 | Neoverse | 113750 | [113750-neoverse.json](./113750-neoverse.json) |
+| Neoverse 2: Companion Star | 436389 | [436389-neoverse-2-companion-star.json](./436389-neoverse-2-companion-star.json) |
 | Neoverse Trinity Edition | 144451 | [144451-neoverse-trinity-edition.json](./144451-neoverse-trinity-edition.json) |
 | NEP League DS | 61403 | [61403-nep-league-ds.json](./61403-nep-league-ds.json) |
 | Nepenthe | 100600 | [100600-nepenthe.json](./100600-nepenthe.json) |
