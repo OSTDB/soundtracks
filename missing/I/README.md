@@ -4752,6 +4752,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inklings | 32800 | [32800-inklings.json](./32800-inklings.json) |
 | Inko Beasts | 334974 | [334974-inko-beasts.json](./334974-inko-beasts.json) |
 | Inko Joshikosei | 97692 | [97692-inko-joshikosei.json](./97692-inko-joshikosei.json) |
+| Inkogita | 436395 | [436395-inkogita.json](./436395-inkogita.json) |
 | Inkognito for iPad | 175081 | [175081-inkognito-for-ipad.json](./175081-inkognito-for-ipad.json) |
 | Inkoid | 390615 | [390615-inkoid.json](./390615-inkoid.json) |
 | Inkonbini: One Store. Many Stories - Digital Deluxe Edition | 434624 | [434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json](./434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json) |
