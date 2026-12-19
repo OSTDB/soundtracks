@@ -9864,7 +9864,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Die!Die!Die! | 62945 | [62945-die-die-die.json](./62945-die-die-die.json) |
 | Die. Respawn. Repeat. | 368468 | [368468-die-respawn-repeat.json](./368468-die-respawn-repeat.json) |
 | Die2Nite | 126127 | [126127-die2nite.json](./126127-die2nite.json) |
-| Dieathlon | 410981 | [410981-dieathlon.json](./410981-dieathlon.json) |
 | Diebrary | 244734 | [244734-diebrary.json](./244734-diebrary.json) |
 | Died | 305915 | [305915-died.json](./305915-died.json) |
 | Died of Fear | 44183 | [44183-died-of-fear.json](./44183-died-of-fear.json) |
