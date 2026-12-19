@@ -173,7 +173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Became a Dog 3 | 319086 | [319086-i-became-a-dog-3.json](./319086-i-became-a-dog-3.json) |
 | I Became a Femboy to Date One | 288059 | [288059-i-became-a-femboy-to-date-one.json](./288059-i-became-a-femboy-to-date-one.json) |
 | I Became a Proper Member and Got a Girlfriend | 264404 | [264404-i-became-a-proper-member-and-got-a-girlfriend.json](./264404-i-became-a-proper-member-and-got-a-girlfriend.json) |
-| I Became an Evil Witch that Cursed the Male Lead | 409843 | [409843-i-became-an-evil-witch-that-cursed-the-male-lead.json](./409843-i-became-an-evil-witch-that-cursed-the-male-lead.json) |
 | I Became Gay from Translating My New Roommate's Short Story | 182306 | [182306-i-became-gay-from-translating-my-new-roommates-short-story.json](./182306-i-became-gay-from-translating-my-new-roommates-short-story.json) |
 | I Believe in Capybara Supremacy! | 250992 | [250992-i-believe-in-capybara-supremacy.json](./250992-i-believe-in-capybara-supremacy.json) |
 | I Believe In Giants | 217068 | [217068-i-believe-in-giants.json](./217068-i-believe-in-giants.json) |
@@ -415,7 +414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Klopi tou Krasiou | 314768 | [314768-i-klopi-tou-krasiou.json](./314768-i-klopi-tou-krasiou.json) |
 | I Knew You Would Find This | 177816 | [177816-i-knew-you-would-find-this.json](./177816-i-knew-you-would-find-this.json) |
 | I Know a Guy | 389006 | [389006-i-know-a-guy.json](./389006-i-know-a-guy.json) |
-| I Know a Spot | 408984 | [408984-i-know-a-spot.json](./408984-i-know-a-spot.json) |
 | I Know This Place..? | 244472 | [244472-i-know-this-place.json](./244472-i-know-this-place.json) |
 | I Know This Place..?: Chapter II | 291780 | [291780-i-know-this-place-chapter-ii.json](./291780-i-know-this-place-chapter-ii.json) |
 | I Know Your Address | 288776 | [288776-i-know-your-address.json](./288776-i-know-your-address.json) |
@@ -558,7 +556,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Scream Ice Cream | 358298 | [358298-i-scream-ice-cream.json](./358298-i-scream-ice-cream.json) |
 | I See Me | 348563 | [348563-i-see-me.json](./348563-i-see-me.json) |
 | I See Red | 149625 | [149625-i-see-red.json](./149625-i-see-red.json) |
-| I See Sue ... The T. Rex | 409614 | [409614-i-see-sue-the-t-rex.json](./409614-i-see-sue-the-t-rex.json) |
 | I See You | 113642 | [113642-i-see-you.json](./113642-i-see-you.json) |
 | I See You | 135609 | [135609-i-see-you.json](./135609-i-see-you.json) |
 | I See You | 259630 | [259630-i-see-you.json](./259630-i-see-you.json) |
@@ -1128,14 +1125,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ice Cream Break: Head to Head | 194397 | [194397-ice-cream-break-head-to-head.json](./194397-ice-cream-break-head-to-head.json) |
 | Ice Cream Disaster | 208007 | [208007-ice-cream-disaster.json](./208007-ice-cream-disaster.json) |
 | Ice Cream Drop | 274423 | [274423-ice-cream-drop.json](./274423-ice-cream-drop.json) |
-| Ice Cream Express | 409856 | [409856-ice-cream-express.json](./409856-ice-cream-express.json) |
 | Ice Cream Factory | 86755 | [86755-ice-cream-factory.json](./86755-ice-cream-factory.json) |
 | Ice Cream Fantasy: Ecchi Game | 286719 | [286719-ice-cream-fantasy-ecchi-game.json](./286719-ice-cream-fantasy-ecchi-game.json) |
 | Ice Cream Flap | 274426 | [274426-ice-cream-flap.json](./274426-ice-cream-flap.json) |
 | Ice Cream Float | 335738 | [335738-ice-cream-float.json](./335738-ice-cream-float.json) |
 | Ice Cream Jump | 274415 | [274415-ice-cream-jump.json](./274415-ice-cream-jump.json) |
 | Ice Cream Killer | 215259 | [215259-ice-cream-killer.json](./215259-ice-cream-killer.json) |
-| Ice Cream Man | 409013 | [409013-ice-cream-man.json](./409013-ice-cream-man.json) |
 | Ice Cream Mania | 234064 | [234064-ice-cream-mania.json](./234064-ice-cream-mania.json) |
 | Ice Cream Master: Free Food Making Cooking Games | 95787 | [95787-ice-cream-master-free-food-making-cooking-games.json](./95787-ice-cream-master-free-food-making-cooking-games.json) |
 | Ice Cream Mixer | 102605 | [102605-ice-cream-mixer.json](./102605-ice-cream-mixer.json) |
@@ -1208,7 +1203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ice Sisters: Princesses of the Frozen Age | 332354 | [332354-ice-sisters-princesses-of-the-frozen-age.json](./332354-ice-sisters-princesses-of-the-frozen-age.json) |
 | Ice Slide | 435849 | [435849-ice-slide.json](./435849-ice-slide.json) |
 | Ice Slider | 355232 | [355232-ice-slider.json](./355232-ice-slider.json) |
-| Ice Slider | 409373 | [409373-ice-slider.json](./409373-ice-slider.json) |
 | Ice Slider Z | 294403 | [294403-ice-slider-z.json](./294403-ice-slider-z.json) |
 | Ice Star | 150630 | [150630-ice-star.json](./150630-ice-star.json) |
 | Ice Star Tribes | 149622 | [149622-ice-star-tribes.json](./149622-ice-star-tribes.json) |
@@ -1343,7 +1337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ICP: The Gathering | 105537 | [105537-icp-the-gathering.json](./105537-icp-the-gathering.json) |
 | ICU: Intensive Care Unit 8 | 405772 | [405772-icu-intensive-care-unit-8.json](./405772-icu-intensive-care-unit-8.json) |
 | Icup | 369333 | [369333-icup.json](./369333-icup.json) |
-| Icy Cave | 409242 | [409242-icy-cave.json](./409242-icy-cave.json) |
 | Icy Dungeon | 294515 | [294515-icy-dungeon.json](./294515-icy-dungeon.json) |
 | Icy Fishes | 286643 | [286643-icy-fishes.json](./286643-icy-fishes.json) |
 | Icy Gifts | 342232 | [342232-icy-gifts.json](./342232-icy-gifts.json) |
@@ -1400,8 +1393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IDentity Rebels | 236474 | [236474-identity-rebels.json](./236474-identity-rebels.json) |
 | Identity Sector | 119694 | [119694-identity-sector.json](./119694-identity-sector.json) |
 | Identity V: Ashes of Memory Episode I | 399371 | [399371-identity-v-ashes-of-memory-episode-i.json](./399371-identity-v-ashes-of-memory-episode-i.json) |
-| Identity V: Ashes of Memory Episode II | 409134 | [409134-identity-v-ashes-of-memory-episode-ii.json](./409134-identity-v-ashes-of-memory-episode-ii.json) |
-| Identity V: Cage of Yesteryear | 409186 | [409186-identity-v-cage-of-yesteryear.json](./409186-identity-v-cage-of-yesteryear.json) |
 | Identity V: Closing Night | 354123 | [354123-identity-v-closing-night.json](./354123-identity-v-closing-night.json) |
 | Ideology in Friction: Append | 170990 | [170990-ideology-in-friction-append.json](./170990-ideology-in-friction-append.json) |
 | Ideology in Friction: Deluxe Edition | 186899 | [186899-ideology-in-friction-deluxe-edition.json](./186899-ideology-in-friction-deluxe-edition.json) |
@@ -1580,7 +1571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Cooking Emperor | 117480 | [117480-idle-cooking-emperor.json](./117480-idle-cooking-emperor.json) |
 | Idle Craft | 333081 | [333081-idle-craft.json](./333081-idle-craft.json) |
 | Idle Critter Adventure | 348130 | [348130-idle-critter-adventure.json](./348130-idle-critter-adventure.json) |
-| Idle Crown | 409201 | [409201-idle-crown.json](./409201-idle-crown.json) |
 | Idle Crush Factory | 435208 | [435208-idle-crush-factory.json](./435208-idle-crush-factory.json) |
 | Idle Crypto Capitalist | 262924 | [262924-idle-crypto-capitalist.json](./262924-idle-crypto-capitalist.json) |
 | Idle Cultivation | 369241 | [369241-idle-cultivation.json](./369241-idle-cultivation.json) |
@@ -1676,7 +1666,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Huntress: Dragon Realm | 193906 | [193906-idle-huntress-dragon-realm.json](./193906-idle-huntress-dragon-realm.json) |
 | Idle Idle | 366093 | [366093-idle-idle.json](./366093-idle-idle.json) |
 | Idle Idol | 180916 | [180916-idle-idol.json](./180916-idle-idol.json) |
-| Idle Immortal | 409663 | [409663-idle-immortal.json](./409663-idle-immortal.json) |
 | Idle Industries | 159115 | [159115-idle-industries.json](./159115-idle-industries.json) |
 | Idle Industries | 255701 | [255701-idle-industries.json](./255701-idle-industries.json) |
 | Idle Inn Empire | 248255 | [248255-idle-inn-empire.json](./248255-idle-inn-empire.json) |
@@ -1974,7 +1963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idol Time PriPara | 285041 | [285041-idol-time-pripara.json](./285041-idol-time-pripara.json) |
 | Idol Time PriPara Yume All Star Live! | 136938 | [136938-idol-time-pripara-yume-all-star-live.json](./136938-idol-time-pripara-yume-all-star-live.json) |
 | Idol to Stalker: Tashika ni Kimi ga Suki Deshita | 347734 | [347734-idol-to-stalker-tashika-ni-kimi-ga-suki-deshita.json](./347734-idol-to-stalker-tashika-ni-kimi-ga-suki-deshita.json) |
-| Idol Ura Eigyou: Kegasareta Stage Ishou | 409425 | [409425-idol-ura-eigyou-kegasareta-stage-ishou.json](./409425-idol-ura-eigyou-kegasareta-stage-ishou.json) |
 | Idol vs Furries | 264798 | [264798-idol-vs-furries.json](./264798-idol-vs-furries.json) |
 | Idol Wars Online | 110261 | [110261-idol-wars-online.json](./110261-idol-wars-online.json) |
 | Idol-Mahjong Final Romance | 56055 | [56055-idol-mahjong-final-romance.json](./56055-idol-mahjong-final-romance.json) |
@@ -3414,7 +3402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incadia | 94373 | [94373-incadia.json](./94373-incadia.json) |
 | Incandescent | 34997 | [34997-incandescent.json](./34997-incandescent.json) |
 | Incandescent 2 | 113713 | [113713-incandescent-2.json](./113713-incandescent-2.json) |
-| Incandescent X | 408708 | [408708-incandescent-x.json](./408708-incandescent-x.json) |
 | Incantation | 278670 | [278670-incantation.json](./278670-incantation.json) |
 | Incantation | 44454 | [44454-incantation.json](./44454-incantation.json) |
 | Incarceration | 333978 | [333978-incarceration.json](./333978-incarceration.json) |
@@ -3568,7 +3555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incursion: The Thing | 30723 | [30723-incursion-the-thing.json](./30723-incursion-the-thing.json) |
 | Incursion2D | 284887 | [284887-incursion2d.json](./284887-incursion2d.json) |
 | Incwreckmental | 432738 | [432738-incwreckmental.json](./432738-incwreckmental.json) |
-| Incyanspace | 409359 | [409359-incyanspace.json](./409359-incyanspace.json) |
 | Inda Karane: Turnabout Tsundere | 341801 | [341801-inda-karane-turnabout-tsundere.json](./341801-inda-karane-turnabout-tsundere.json) |
 | Indagator | 249390 | [249390-indagator.json](./249390-indagator.json) |
 | Inde Rally | 47090 | [47090-inde-rally.json](./47090-inde-rally.json) |
@@ -3593,7 +3579,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Independence Day Break Head to Head | 152409 | [152409-independence-day-break-head-to-head.json](./152409-independence-day-break-head-to-head.json) |
 | Independence Day Resurgence: Battle Heroes | 354411 | [354411-independence-day-resurgence-battle-heroes.json](./354411-independence-day-resurgence-battle-heroes.json) |
 | Independence Day Run | 229039 | [229039-independence-day-run.json](./229039-independence-day-run.json) |
-| Independence Day: Festive Finds | 409161 | [409161-independence-day-festive-finds.json](./409161-independence-day-festive-finds.json) |
 | Independence War 2: Edge of Chaos | 758 | [758-independence-war-2-edge-of-chaos.json](./758-independence-war-2-edge-of-chaos.json) |
 | Independence War: Defiance | 62990 | [62990-independence-war-defiance.json](./62990-independence-war-defiance.json) |
 | Independence War: Deluxe Edition | 36201 | [36201-independence-war-deluxe-edition.json](./36201-independence-war-deluxe-edition.json) |
@@ -4465,7 +4450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity: Battlescape | 26990 | [26990-infinity-battlescape.json](./26990-infinity-battlescape.json) |
 | Infinity: HexaDome Tactics | 275699 | [275699-infinity-hexadome-tactics.json](./275699-infinity-hexadome-tactics.json) |
 | InfinityAngel | 214928 | [214928-infinityangel.json](./214928-infinityangel.json) |
-| InfinityMine | 408592 | [408592-infinitymine.json](./408592-infinitymine.json) |
 | Infinitype | 195470 | [195470-infinitype.json](./195470-infinitype.json) |
 | Infinium | 311192 | [311192-infinium.json](./311192-infinium.json) |
 | Infinium | 314700 | [314700-infinium.json](./314700-infinium.json) |
@@ -5072,7 +5056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inside the Machine | 290844 | [290844-inside-the-machine.json](./290844-inside-the-machine.json) |
 | Inside the Memories | 152862 | [152862-inside-the-memories.json](./152862-inside-the-memories.json) |
 | Inside The Memory | 286216 | [286216-inside-the-memory.json](./286216-inside-the-memory.json) |
-| Inside The Mind Of Irene Moroz | 409701 | [409701-inside-the-mind-of-irene-moroz.json](./409701-inside-the-mind-of-irene-moroz.json) |
 | Inside the Mirror | 132456 | [132456-inside-the-mirror.json](./132456-inside-the-mirror.json) |
 | Inside the Park Baseball | 23800 | [23800-inside-the-park-baseball.json](./23800-inside-the-park-baseball.json) |
 | Inside The Park VR | 393106 | [393106-inside-the-park-vr.json](./393106-inside-the-park-vr.json) |
@@ -6589,7 +6572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ironclads: High Seas | 16151 | [16151-ironclads-high-seas.json](./16151-ironclads-high-seas.json) |
 | Ironclads: Schleswig War 1864 | 16155 | [16155-ironclads-schleswig-war-1864.json](./16155-ironclads-schleswig-war-1864.json) |
 | IronCommando | 381583 | [381583-ironcommando.json](./381583-ironcommando.json) |
-| Irondrive | 409778 | [409778-irondrive.json](./409778-irondrive.json) |
 | Ironfall | 405752 | [405752-ironfall.json](./405752-ironfall.json) |
 | Ironfall Invasion | 324220 | [324220-ironfall-invasion.json](./324220-ironfall-invasion.json) |
 | IronFall: Invasion | 8610 | [8610-ironfall-invasion.json](./8610-ironfall-invasion.json) |
@@ -7074,9 +7056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | iso-Sphere | 34146 | [34146-iso-sphere.json](./34146-iso-sphere.json) |
 | ISO/2004 | 402492 | [402492-iso-2004.json](./402492-iso-2004.json) |
 | Isoball | 243779 | [243779-isoball.json](./243779-isoball.json) |
-| Isoball 2 | 409157 | [409157-isoball-2.json](./409157-isoball-2.json) |
-| Isoball 3 | 409239 | [409239-isoball-3.json](./409239-isoball-3.json) |
-| Isoball X1 | 409240 | [409240-isoball-x1.json](./409240-isoball-x1.json) |
 | IsoBoom | 55504 | [55504-isoboom.json](./55504-isoboom.json) |
 | IsoChess | 236779 | [236779-isochess.json](./236779-isochess.json) |
 | Isochronism | 222123 | [222123-isochronism.json](./222123-isochronism.json) |
@@ -7537,7 +7516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ItzaBitza | 16108 | [16108-itzabitza.json](./16108-itzabitza.json) |
 | ItzaZoo | 16109 | [16109-itzazoo.json](./16109-itzazoo.json) |
 | Itzo | 393206 | [393206-itzo.json](./393206-itzo.json) |
-| ItzVerse: The Last File | 409209 | [409209-itzverse-the-last-file.json](./409209-itzverse-the-last-file.json) |
 | Ivan | 365151 | [365151-ivan.json](./365151-ivan.json) |
 | Ivan ''Ironman'' Stewart's Super Off Road | 12735 | [12735-ivan-ironman-stewarts-super-off-road.json](./12735-ivan-ironman-stewarts-super-off-road.json) |
 | Ivan ''Ironman'' Stewart's Super Off Road | 365886 | [365886-ivan-ironman-stewarts-super-off-road.json](./365886-ivan-ironman-stewarts-super-off-road.json) |
