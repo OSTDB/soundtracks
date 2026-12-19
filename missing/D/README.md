@@ -17870,7 +17870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dream Swing | 221565 | [221565-dream-swing.json](./221565-dream-swing.json) |
 | Dream Syndrome | 138269 | [138269-dream-syndrome.json](./138269-dream-syndrome.json) |
 | Dream Tactics | 211623 | [211623-dream-tactics.json](./211623-dream-tactics.json) |
-| Dream Tape LLC | 408910 | [408910-dream-tape-llc.json](./408910-dream-tape-llc.json) |
 | Dream Team | 225825 | [225825-dream-team.json](./225825-dream-team.json) |
 | Dream Team Basketball | 229005 | [229005-dream-team-basketball.json](./229005-dream-team-basketball.json) |
 | Dream Team Supreme | 328045 | [328045-dream-team-supreme.json](./328045-dream-team-supreme.json) |
