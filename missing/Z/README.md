@@ -129,8 +129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Combat 2017 Table | 158469 | [158469-zaccaria-pinball-combat-2017-table.json](./158469-zaccaria-pinball-combat-2017-table.json) |
 | Zaccaria Pinball: Combat Deluxe Pinball Table | 158449 | [158449-zaccaria-pinball-combat-deluxe-pinball-table.json](./158449-zaccaria-pinball-combat-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Combat Table | 158447 | [158447-zaccaria-pinball-combat-table.json](./158447-zaccaria-pinball-combat-table.json) |
-| Zaccaria Pinball: Deluxe Table Pack 2 | 411006 | [411006-zaccaria-pinball-deluxe-table-pack-2.json](./411006-zaccaria-pinball-deluxe-table-pack-2.json) |
-| Zaccaria Pinball: Deluxe Table Pack 3 | 411007 | [411007-zaccaria-pinball-deluxe-table-pack-3.json](./411007-zaccaria-pinball-deluxe-table-pack-3.json) |
 | Zaccaria Pinball: Deluxe Tables Pack 1 | 208453 | [208453-zaccaria-pinball-deluxe-tables-pack-1.json](./208453-zaccaria-pinball-deluxe-tables-pack-1.json) |
 | Zaccaria Pinball: Devil Riders 2019 Table | 158470 | [158470-zaccaria-pinball-devil-riders-2019-table.json](./158470-zaccaria-pinball-devil-riders-2019-table.json) |
 | Zaccaria Pinball: Devil Riders Deluxe Pinball Table | 435380 | [435380-zaccaria-pinball-devil-riders-deluxe-pinball-table.json](./435380-zaccaria-pinball-devil-riders-deluxe-pinball-table.json) |
@@ -138,7 +136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Earth Wind Fire 2017 Table | 158463 | [158463-zaccaria-pinball-earth-wind-fire-2017-table.json](./158463-zaccaria-pinball-earth-wind-fire-2017-table.json) |
 | Zaccaria Pinball: Earth Wind Fire Deluxe Pinball Table | 349922 | [349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json](./349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Earth Wind Fire Table | 158441 | [158441-zaccaria-pinball-earth-wind-fire-table.json](./158441-zaccaria-pinball-earth-wind-fire-table.json) |
-| Zaccaria Pinball: Electro-Mechanical Table Pack 2 | 411008 | [411008-zaccaria-pinball-electro-mechanical-table-pack-2.json](./411008-zaccaria-pinball-electro-mechanical-table-pack-2.json) |
 | Zaccaria Pinball: Electro-Mechanical Tables Pack 1 | 224154 | [224154-zaccaria-pinball-electro-mechanical-tables-pack-1.json](./224154-zaccaria-pinball-electro-mechanical-tables-pack-1.json) |
 | Zaccaria Pinball: Fallen Aces Table Pack | 395459 | [395459-zaccaria-pinball-fallen-aces-table-pack.json](./395459-zaccaria-pinball-fallen-aces-table-pack.json) |
 | Zaccaria Pinball: Farfalla 2017 Table | 158450 | [158450-zaccaria-pinball-farfalla-2017-table.json](./158450-zaccaria-pinball-farfalla-2017-table.json) |
@@ -191,7 +188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Soccer Kings Deluxe Pinball Table | 349917 | [349917-zaccaria-pinball-soccer-kings-deluxe-pinball-table.json](./349917-zaccaria-pinball-soccer-kings-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Soccer Kings Table | 158471 | [158471-zaccaria-pinball-soccer-kings-table.json](./158471-zaccaria-pinball-soccer-kings-table.json) |
 | Zaccaria Pinball: Solid-State Table Pack 2 | 237985 | [237985-zaccaria-pinball-solid-state-table-pack-2.json](./237985-zaccaria-pinball-solid-state-table-pack-2.json) |
-| Zaccaria Pinball: Solid-State Table Pack 3 | 411009 | [411009-zaccaria-pinball-solid-state-table-pack-3.json](./411009-zaccaria-pinball-solid-state-table-pack-3.json) |
 | Zaccaria Pinball: Solid-State Tables Pack 1 | 208691 | [208691-zaccaria-pinball-solid-state-tables-pack-1.json](./208691-zaccaria-pinball-solid-state-tables-pack-1.json) |
 | Zaccaria Pinball: Space Shuttle 2016 Table | 158432 | [158432-zaccaria-pinball-space-shuttle-2016-table.json](./158432-zaccaria-pinball-space-shuttle-2016-table.json) |
 | Zaccaria Pinball: Space Shuttle Deluxe Pinball Table | 242327 | [242327-zaccaria-pinball-space-shuttle-deluxe-pinball-table.json](./242327-zaccaria-pinball-space-shuttle-deluxe-pinball-table.json) |
@@ -1865,7 +1861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Football | 130708 | [130708-zombie-football.json](./130708-zombie-football.json) |
 | Zombie Football Carnage | 52780 | [52780-zombie-football-carnage.json](./52780-zombie-football-carnage.json) |
 | Zombie Football Simulator | 283720 | [283720-zombie-football-simulator.json](./283720-zombie-football-simulator.json) |
-| Zombie For Real | 410016 | [410016-zombie-for-real.json](./410016-zombie-for-real.json) |
 | Zombie Forest 2 | 102313 | [102313-zombie-forest-2.json](./102313-zombie-forest-2.json) |
 | Zombie Forest 3: Underground | 251231 | [251231-zombie-forest-3-underground.json](./251231-zombie-forest-3-underground.json) |
 | Zombie Freaks | 163963 | [163963-zombie-freaks.json](./163963-zombie-freaks.json) |
@@ -2204,7 +2199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Waiting | 52075 | [52075-zombie-waiting.json](./52075-zombie-waiting.json) |
 | Zombie Walking: VIP | 95827 | [95827-zombie-walking-vip.json](./95827-zombie-walking-vip.json) |
 | Zombie War | 187378 | [187378-zombie-war.json](./187378-zombie-war.json) |
-| Zombie War | 411138 | [411138-zombie-war.json](./411138-zombie-war.json) |
 | Zombie War: New World | 194157 | [194157-zombie-war-new-world.json](./194157-zombie-war-new-world.json) |
 | Zombie Warrior Man | 349890 | [349890-zombie-warrior-man.json](./349890-zombie-warrior-man.json) |
 | Zombie Wars | 151263 | [151263-zombie-wars.json](./151263-zombie-wars.json) |
@@ -2424,7 +2418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoms & Guns | 190201 | [190201-zoms-and-guns.json](./190201-zoms-and-guns.json) |
 | Zomt | 397171 | [397171-zomt.json](./397171-zomt.json) |
 | Zomvac | 354131 | [354131-zomvac.json](./354131-zomvac.json) |
-| ZomVox | 410705 | [410705-zomvox.json](./410705-zomvox.json) |
 | ZomWick | 264262 | [264262-zomwick.json](./264262-zomwick.json) |
 | Zomzoms | 130381 | [130381-zomzoms.json](./130381-zomzoms.json) |
 | Zona 0 | 45374 | [45374-zona-0.json](./45374-zona-0.json) |
@@ -2840,7 +2833,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba: Galactic Marble Blast | 394389 | [394389-zumba-galactic-marble-blast.json](./394389-zumba-galactic-marble-blast.json) |
 | Zumba: Jurassic Marble Quest | 405921 | [405921-zumba-jurassic-marble-quest.json](./405921-zumba-jurassic-marble-quest.json) |
 | Zumba: Marble Candy Rush | 385172 | [385172-zumba-marble-candy-rush.json](./385172-zumba-marble-candy-rush.json) |
-| Zumba: Marble Jungle Adventure | 410365 | [410365-zumba-marble-jungle-adventure.json](./410365-zumba-marble-jungle-adventure.json) |
 | Zumba: Soccer Marble League | 364083 | [364083-zumba-soccer-marble-league.json](./364083-zumba-soccer-marble-league.json) |
 | Zumba: The Marble Shooter Tikki Adventure | 329421 | [329421-zumba-the-marble-shooter-tikki-adventure.json](./329421-zumba-the-marble-shooter-tikki-adventure.json) |
 | Zumba: Treasure of the Marble Sea | 360243 | [360243-zumba-treasure-of-the-marble-sea.json](./360243-zumba-treasure-of-the-marble-sea.json) |
@@ -2897,7 +2889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zusi 3 Hobby | 112236 | [112236-zusi-3-hobby.json](./112236-zusi-3-hobby.json) |
 | Zutto Atai no Turn! | 216458 | [216458-zutto-atai-no-turn.json](./216458-zutto-atai-no-turn.json) |
 | Zutto Issho: With Me Everytime | 166389 | [166389-zutto-issho-with-me-everytime.json](./166389-zutto-issho-with-me-everytime.json) |
-| Zutto Tsukushite Ageru no! | 410951 | [410951-zutto-tsukushite-ageru-no.json](./410951-zutto-tsukushite-ageru-no.json) |
 | Zuumtype | 361110 | [361110-zuumtype.json](./361110-zuumtype.json) |
 | Zuwaka | 231996 | [231996-zuwaka.json](./231996-zuwaka.json) |
 | Zvezda | 111791 | [111791-zvezda.json](./111791-zvezda.json) |
