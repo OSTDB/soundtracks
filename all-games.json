@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T06:35:54.095Z",
-  "total_soundtracks": 4198,
+  "generated_at": "2026-12-19T07:15:52.989Z",
+  "total_soundtracks": 4199,
   "games": [
     {
       "igdb_id": 292844,
@@ -12177,6 +12177,20 @@
         {
           "album_name": "Die by the Blade (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Z2I9vYXbGxMmSkh1JmgY8",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410981,
+      "game_name": "Dieathlon",
+      "game_url": "https://ostdb.net/games/dieathlon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27358197ff7c30945b242362649",
+      "albums": [
+        {
+          "album_name": "DIEATHLON (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1G38xZqkUfuNh1otWVBdp3",
           "apple_music_url": "",
           "album_link_url": ""
         }
