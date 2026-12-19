@@ -1144,7 +1144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XueFeng Mountain: Secret Opera | 197539 | [197539-xuefeng-mountain-secret-opera.json](./197539-xuefeng-mountain-secret-opera.json) |
 | Xuěgāo Māo | 157914 | [157914-xuegao-mao.json](./157914-xuegao-mao.json) |
 | Xuéyuàn Táoshēng | 164094 | [164094-xueyuan-taosheng.json](./164094-xueyuan-taosheng.json) |
-| Xuèzhàn Shāchéng: Wángzhě Guīlái | 410638 | [410638-xuezhan-shacheng-wangzhe-guilai.json](./410638-xuezhan-shacheng-wangzhe-guilai.json) |
 | Xuhivan's Autonomous Cube | 216479 | [216479-xuhivans-autonomous-cube.json](./216479-xuhivans-autonomous-cube.json) |
 | Xulaph Kaizo World | 267926 | [267926-xulaph-kaizo-world.json](./267926-xulaph-kaizo-world.json) |
 | Xump 2: Back to Space | 311040 | [311040-xump-2-back-to-space.json](./311040-xump-2-back-to-space.json) |
@@ -1164,7 +1163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xwung | 77017 | [77017-xwung.json](./77017-xwung.json) |
 | XWVM | 346853 | [346853-xwvm.json](./346853-xwvm.json) |
 | XX Delicto | 297336 | [297336-xx-delicto.json](./297336-xx-delicto.json) |
-| XX Game: The Evolution Merge Puzzle | 411133 | [411133-xx-game-the-evolution-merge-puzzle.json](./411133-xx-game-the-evolution-merge-puzzle.json) |
 | XX Mission | 39423 | [39423-xx-mission.json](./39423-xx-mission.json) |
 | XXL | 400570 | [400570-xxl.json](./400570-xxl.json) |
 | XXL Woofia | 354748 | [354748-xxl-woofia.json](./354748-xxl-woofia.json) |
