@@ -125,7 +125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oath | 169955 | [169955-oath.json](./169955-oath.json) |
 | Oath | 311762 | [311762-oath.json](./311762-oath.json) |
 | Oath | 350666 | [350666-oath.json](./350666-oath.json) |
-| Oath Eternal | 409858 | [409858-oath-eternal.json](./409858-oath-eternal.json) |
 | Oath MMORPG | 124532 | [124532-oath-mmorpg.json](./124532-oath-mmorpg.json) |
 | Oath of Genesis | 367868 | [367868-oath-of-genesis.json](./367868-oath-of-genesis.json) |
 | Oath of Miko | 171470 | [171470-oath-of-miko.json](./171470-oath-of-miko.json) |
@@ -796,7 +795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odin Sphere: Leifthrasir - Storybook Edition | 42958 | [42958-odin-sphere-leifthrasir-storybook-edition.json](./42958-odin-sphere-leifthrasir-storybook-edition.json) |
 | Odin: Valhalla Rising | 137939 | [137939-odin-valhalla-rising.json](./137939-odin-valhalla-rising.json) |
 | Odin's Adventures | 232081 | [232081-odins-adventures.json](./232081-odins-adventures.json) |
-| Odin's Chess | 409166 | [409166-odins-chess.json](./409166-odins-chess.json) |
 | Odin's Ring | 213443 | [213443-odins-ring.json](./213443-odins-ring.json) |
 | Odin's Tea Party | 226131 | [226131-odins-tea-party.json](./226131-odins-tea-party.json) |
 | Odinfall | 244574 | [244574-odinfall.json](./244574-odinfall.json) |
@@ -892,7 +890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of Light and Darkness: The Prophecy | 50385 | [50385-of-light-and-darkness-the-prophecy.json](./50385-of-light-and-darkness-the-prophecy.json) |
 | Of Light and Darkness: The Prophecy - Premonitions | 79564 | [79564-of-light-and-darkness-the-prophecy-premonitions.json](./79564-of-light-and-darkness-the-prophecy-premonitions.json) |
 | Of Love and Eternity | 176129 | [176129-of-love-and-eternity.json](./176129-of-love-and-eternity.json) |
-| Of Love and Violence | 409236 | [409236-of-love-and-violence.json](./409236-of-love-and-violence.json) |
 | Of Man and War | 184865 | [184865-of-man-and-war.json](./184865-of-man-and-war.json) |
 | Of Me and My Mirror | 380680 | [380680-of-me-and-my-mirror.json](./380680-of-me-and-my-mirror.json) |
 | Of Mice and Dice | 293468 | [293468-of-mice-and-dice.json](./293468-of-mice-and-dice.json) |
@@ -1733,7 +1730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Olympic 2024 Journey | 315925 | [315925-olympic-2024-journey.json](./315925-olympic-2024-journey.json) |
 | Olympic Basketball | 147463 | [147463-olympic-basketball.json](./147463-olympic-basketball.json) |
 | Olympic Boxing | 147751 | [147751-olympic-boxing.json](./147751-olympic-boxing.json) |
-| Olympic Boxing | 409569 | [409569-olympic-boxing.json](./409569-olympic-boxing.json) |
 | Olympic Decathlon | 178060 | [178060-olympic-decathlon.json](./178060-olympic-decathlon.json) |
 | Olympic Decathlon | 78618 | [78618-olympic-decathlon.json](./78618-olympic-decathlon.json) |
 | Olympic Games Jam Beijing 2022 | 232084 | [232084-olympic-games-jam-beijing-2022.json](./232084-olympic-games-jam-beijing-2022.json) |
@@ -2315,7 +2311,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once Upon an Electric Dream | 132802 | [132802-once-upon-an-electric-dream.json](./132802-once-upon-an-electric-dream.json) |
 | Once Upon an Island | 344857 | [344857-once-upon-an-island.json](./344857-once-upon-an-island.json) |
 | Once Upon Atrocity | 271245 | [271245-once-upon-atrocity.json](./271245-once-upon-atrocity.json) |
-| Once You Understand the Meaning These Comics Become Scary | 409696 | [409696-once-you-understand-the-meaning-these-comics-become-scary.json](./409696-once-you-understand-the-meaning-these-comics-become-scary.json) |
 | Once,in Times of Chaos | 164248 | [164248-once-in-times-of-chaos.json](./164248-once-in-times-of-chaos.json) |
 | Once' | 113662 | [113662-once.json](./113662-once.json) |
 | Once10 | 113664 | [113664-once10.json](./113664-once10.json) |
@@ -2359,7 +2354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Button Games 5-in-1 Vol. 3 | 388479 | [388479-one-button-games-5-in-1-vol-3.json](./388479-one-button-games-5-in-1-vol-3.json) |
 | One Button Games 5-in-1 Vol. 4 | 394464 | [394464-one-button-games-5-in-1-vol-4.json](./394464-one-button-games-5-in-1-vol-4.json) |
 | One Button Games 5-in-1 Vol. 6 | 400556 | [400556-one-button-games-5-in-1-vol-6.json](./400556-one-button-games-5-in-1-vol-6.json) |
-| One Button Games 5-in-1 Vol. 7 | 409803 | [409803-one-button-games-5-in-1-vol-7.json](./409803-one-button-games-5-in-1-vol-7.json) |
 | One Button Ninja Mayhem! | 184702 | [184702-one-button-ninja-mayhem.json](./184702-one-button-ninja-mayhem.json) |
 | One Button Nipple Golf | 176769 | [176769-one-button-nipple-golf.json](./176769-one-button-nipple-golf.json) |
 | One Button Run | 267692 | [267692-one-button-run.json](./267692-one-button-run.json) |
@@ -2828,7 +2822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Punch Man: World | 174694 | [174694-one-punch-man-world.json](./174694-one-punch-man-world.json) |
 | One Putt Wonder | 181709 | [181709-one-putt-wonder.json](./181709-one-putt-wonder.json) |
 | One Py Berry Match | 97317 | [97317-one-py-berry-match.json](./97317-one-py-berry-match.json) |
-| One Question and You'll Want to Share It! 1000 Trivia Quiz Questions | 409554 | [409554-one-question-and-youll-want-to-share-it-1000-trivia-quiz-questions.json](./409554-one-question-and-youll-want-to-share-it-1000-trivia-quiz-questions.json) |
 | One Rainy Night | 159506 | [159506-one-rainy-night.json](./159506-one-rainy-night.json) |
 | One Room Dungeon | 176165 | [176165-one-room-dungeon.json](./176165-one-room-dungeon.json) |
 | One Room Dungeon | 182164 | [182164-one-room-dungeon.json](./182164-one-room-dungeon.json) |
@@ -4069,9 +4062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orb | 17119 | [17119-orb.json](./17119-orb.json) |
 | Orb | 229551 | [229551-orb.json](./229551-orb.json) |
 | Orb | 236643 | [236643-orb.json](./236643-orb.json) |
-| Orb 2 | 408650 | [408650-orb-2.json](./408650-orb-2.json) |
-| Orb 2: The New Levels | 408716 | [408716-orb-2-the-new-levels.json](./408716-orb-2-the-new-levels.json) |
-| Orb 3 | 408720 | [408720-orb-3.json](./408720-orb-3.json) |
 | Orb and the Stars | 139612 | [139612-orb-and-the-stars.json](./139612-orb-and-the-stars.json) |
 | Orb Boy | 180184 | [180184-orb-boy.json](./180184-orb-boy.json) |
 | Orb Breaker | 405318 | [405318-orb-breaker.json](./405318-orb-breaker.json) |
@@ -4193,7 +4183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Overdrive | 383113 | [383113-orbital-overdrive.json](./383113-orbital-overdrive.json) |
 | Orbital Paladin Melchior Y | 184805 | [184805-orbital-paladin-melchior-y.json](./184805-orbital-paladin-melchior-y.json) |
 | Orbital Patrol | 244783 | [244783-orbital-patrol.json](./244783-orbital-patrol.json) |
-| Orbital Physics Simulator | 409329 | [409329-orbital-physics-simulator.json](./409329-orbital-physics-simulator.json) |
 | Orbital Racer | 74130 | [74130-orbital-racer.json](./74130-orbital-racer.json) |
 | Orbital Shipyards | 123945 | [123945-orbital-shipyards.json](./123945-orbital-shipyards.json) |
 | Orbital Siege | 365057 | [365057-orbital-siege.json](./365057-orbital-siege.json) |
@@ -4382,7 +4371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Order Up!! To Go | 208150 | [208150-order-up-to-go.json](./208150-order-up-to-go.json) |
 | Order Us! | 264031 | [264031-order-us.json](./264031-order-us.json) |
 | Order: VR | 53093 | [53093-order-vr.json](./53093-order-vr.json) |
-| Order!! | 408868 | [408868-order.json](./408868-order.json) |
 | Order's Up | 234005 | [234005-orders-up.json](./234005-orders-up.json) |
 | Order9 | 319412 | [319412-order9.json](./319412-order9.json) |
 | Orderbound | 398716 | [398716-orderbound.json](./398716-orderbound.json) |
@@ -4493,7 +4481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Organic Dissociation | 271298 | [271298-organic-dissociation.json](./271298-organic-dissociation.json) |
 | Organic Engine | 212794 | [212794-organic-engine.json](./212794-organic-engine.json) |
 | Organic Engine Escape | 315675 | [315675-organic-engine-escape.json](./315675-organic-engine-escape.json) |
-| Organic Evolution | 408603 | [408603-organic-evolution.json](./408603-organic-evolution.json) |
 | Organic Growth | 297403 | [297403-organic-growth.json](./297403-organic-growth.json) |
 | Organic Panic | 36418 | [36418-organic-panic.json](./36418-organic-panic.json) |
 | Organised Crime | 204795 | [204795-organised-crime.json](./204795-organised-crime.json) |
@@ -4934,7 +4921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Othello | 306151 | [306151-othello.json](./306151-othello.json) |
 | Othello | 332704 | [332704-othello.json](./332704-othello.json) |
 | Othello | 341376 | [341376-othello.json](./341376-othello.json) |
-| Othello | 408869 | [408869-othello.json](./408869-othello.json) |
 | Othello | 54795 | [54795-othello.json](./54795-othello.json) |
 | Othello | 54937 | [54937-othello.json](./54937-othello.json) |
 | Othello | 79732 | [79732-othello.json](./79732-othello.json) |
@@ -5152,7 +5138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ouch! So Many Beauties! | 298602 | [298602-ouch-so-many-beauties.json](./298602-ouch-so-many-beauties.json) |
 | Ouch! War! | 103258 | [103258-ouch-war.json](./103258-ouch-war.json) |
 | Ouchi de Amaeru Shakaijin Kanojo no Renai Moyou | 382957 | [382957-ouchi-de-amaeru-shakaijin-kanojo-no-renai-moyou.json](./382957-ouchi-de-amaeru-shakaijin-kanojo-no-renai-moyou.json) |
-| Ouchi de Mugen Puchi Puchi Wii | 408870 | [408870-ouchi-de-mugen-puchi-puchi-wii.json](./408870-ouchi-de-mugen-puchi-puchi-wii.json) |
 | Ouchi de Rilakkuma: Rilakkuma ga Ouchi ni Yatte Kita | 145396 | [145396-ouchi-de-rilakkuma-rilakkuma-ga-ouchi-ni-yatte-kita.json](./145396-ouchi-de-rilakkuma-rilakkuma-ga-ouchi-ni-yatte-kita.json) |
 | Ouchi Mainichi Tamagotchi | 77629 | [77629-ouchi-mainichi-tamagotchi.json](./77629-ouchi-mainichi-tamagotchi.json) |
 | Ouchi Otofuda | 206371 | [206371-ouchi-otofuda.json](./206371-ouchi-otofuda.json) |
@@ -5379,7 +5364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of Fix | 184978 | [184978-out-of-fix.json](./184978-out-of-fix.json) |
 | Out of Frame | 141886 | [141886-out-of-frame.json](./141886-out-of-frame.json) |
 | Out of Fuel | 257358 | [257358-out-of-fuel.json](./257358-out-of-fuel.json) |
-| Out of Galaxy: Gin no Koushika | 408871 | [408871-out-of-galaxy-gin-no-koushika.json](./408871-out-of-galaxy-gin-no-koushika.json) |
 | Out of Gas | 171254 | [171254-out-of-gas.json](./171254-out-of-gas.json) |
 | Out of Gas | 274254 | [274254-out-of-gas.json](./274254-out-of-gas.json) |
 | Out of Gas | 288325 | [288325-out-of-gas.json](./288325-out-of-gas.json) |
@@ -5857,7 +5841,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outrunner: Complete Edition | 53436 | [53436-outrunner-complete-edition.json](./53436-outrunner-complete-edition.json) |
 | Outrunner: Neon Nights | 258371 | [258371-outrunner-neon-nights.json](./258371-outrunner-neon-nights.json) |
 | OutRunners | 39574 | [39574-outrunners.json](./39574-outrunners.json) |
-| Outsail The Sun | 409600 | [409600-outsail-the-sun.json](./409600-outsail-the-sun.json) |
 | Outsanity | 343304 | [343304-outsanity.json](./343304-outsanity.json) |
 | Outscore | 182529 | [182529-outscore.json](./182529-outscore.json) |
 | Outscratched | 404375 | [404375-outscratched.json](./404375-outscratched.json) |
@@ -5900,7 +5883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outstation | 121858 | [121858-outstation.json](./121858-outstation.json) |
 | Outta Hand | 253175 | [253175-outta-hand.json](./253175-outta-hand.json) |
 | Outta Hell | 346797 | [346797-outta-hell.json](./346797-outta-hell.json) |
-| Outta Space | 409330 | [409330-outta-space.json](./409330-outta-space.json) |
 | Outta This Kingdom | 25509 | [25509-outta-this-kingdom.json](./25509-outta-this-kingdom.json) |
 | Outter Carrier | 327382 | [327382-outter-carrier.json](./327382-outter-carrier.json) |
 | Outtrigger | 39605 | [39605-outtrigger.json](./39605-outtrigger.json) |
@@ -6003,7 +5985,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overage: Child of Chaos | 203306 | [203306-overage-child-of-chaos.json](./203306-overage-child-of-chaos.json) |
 | Overall The Ball | 303711 | [303711-overall-the-ball.json](./303711-overall-the-ball.json) |
 | Overball | 208899 | [208899-overball.json](./208899-overball.json) |
-| Overball | 409222 | [409222-overball.json](./409222-overball.json) |
 | Overbeast | 247169 | [247169-overbeast.json](./247169-overbeast.json) |
 | Overbit | 403881 | [403881-overbit.json](./403881-overbit.json) |
 | OverBite | 184753 | [184753-overbite.json](./184753-overbite.json) |
@@ -6326,7 +6307,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overwatch: Reign of Talon - Season 1: Conquest | 388391 | [388391-overwatch-reign-of-talon-season-1-conquest.json](./388391-overwatch-reign-of-talon-season-1-conquest.json) |
 | Overwatch: Reign of Talon - Season 2: Summit | 398289 | [398289-overwatch-reign-of-talon-season-2-summit.json](./398289-overwatch-reign-of-talon-season-2-summit.json) |
 | Overwatch: Reign of Talon - Season 3: Into the Tigers Den | 406719 | [406719-overwatch-reign-of-talon-season-3-into-the-tigers-den.json](./406719-overwatch-reign-of-talon-season-3-into-the-tigers-den.json) |
-| Overwatch: Safari Ashe Bonus Pack | 409069 | [409069-overwatch-safari-ashe-bonus-pack.json](./409069-overwatch-safari-ashe-bonus-pack.json) |
 | Overwatch: Season 6 - Chasing Shadows | 433969 | [433969-overwatch-season-6-chasing-shadows.json](./433969-overwatch-season-6-chasing-shadows.json) |
 | Overwhelm | 103324 | [103324-overwhelm.json](./103324-overwhelm.json) |
 | Overwhelmed | 249033 | [249033-overwhelmed.json](./249033-overwhelmed.json) |
@@ -6439,7 +6419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oxygen Not Included: The Aquatic Planet Pack | 404459 | [404459-oxygen-not-included-the-aquatic-planet-pack.json](./404459-oxygen-not-included-the-aquatic-planet-pack.json) |
 | Oxygen Not Included: The Frosty Planet Pack | 310683 | [310683-oxygen-not-included-the-frosty-planet-pack.json](./310683-oxygen-not-included-the-frosty-planet-pack.json) |
 | Oxyjet | 112811 | [112811-oxyjet.json](./112811-oxyjet.json) |
-| OxyRail | 409596 | [409596-oxyrail.json](./409596-oxyrail.json) |
 | Oxytone | 267287 | [267287-oxytone.json](./267287-oxytone.json) |
 | Oyabu Clinic Deathcare Corporation | 244264 | [244264-oyabu-clinic-deathcare-corporation.json](./244264-oyabu-clinic-deathcare-corporation.json) |
 | Oyadori no Ko | 150552 | [150552-oyadori-no-ko.json](./150552-oyadori-no-ko.json) |
