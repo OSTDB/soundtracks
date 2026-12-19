@@ -6629,6 +6629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | THE ART: Metamorphosis | 123492 | [123492-the-art-metamorphosis.json](./123492-the-art-metamorphosis.json) |
 | The Artefacts lost in the Galaxy | 128158 | [128158-the-artefacts-lost-in-the-galaxy.json](./128158-the-artefacts-lost-in-the-galaxy.json) |
 | The Artful Adventures Bundle | 223738 | [223738-the-artful-adventures-bundle.json](./223738-the-artful-adventures-bundle.json) |
+| The Artful Intelligence Museum | 436385 | [436385-the-artful-intelligence-museum.json](./436385-the-artful-intelligence-museum.json) |
 | The Artifact Hunter | 159918 | [159918-the-artifact-hunter.json](./159918-the-artifact-hunter.json) |
 | The Artifact of Ancients | 301838 | [301838-the-artifact-of-ancients.json](./301838-the-artifact-of-ancients.json) |
 | The Artifact Protocol | 365775 | [365775-the-artifact-protocol.json](./365775-the-artifact-protocol.json) |
