@@ -8050,7 +8050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meeting Myself | 275919 | [275919-meeting-myself.json](./275919-meeting-myself.json) |
 | Meeting Places | 373287 | [373287-meeting-places.json](./373287-meeting-places.json) |
 | MeetLight and the Secrets of the Universe | 209765 | [209765-meetlight-and-the-secrets-of-the-universe.json](./209765-meetlight-and-the-secrets-of-the-universe.json) |
-| Meetrix | 407770 | [407770-meetrix.json](./407770-meetrix.json) |
 | Meeuw | 135829 | [135829-meeuw.json](./135829-meeuw.json) |
 | MEFB | 130736 | [130736-mefb.json](./130736-mefb.json) |
 | MEG 9: Lost Echoes | 59944 | [59944-meg-9-lost-echoes.json](./59944-meg-9-lost-echoes.json) |
@@ -21473,6 +21472,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Murica | 114890 | [114890-murica.json](./114890-murica.json) |
 | Murim Survival | 336777 | [336777-murim-survival.json](./336777-murim-survival.json) |
 | Murk | 143924 | [143924-murk.json](./143924-murk.json) |
+| Murklight | 436794 | [436794-murklight.json](./436794-murklight.json) |
 | Murkon's Refuge | 65490 | [65490-murkons-refuge.json](./65490-murkons-refuge.json) |
 | Murkon's Vengeance | 65491 | [65491-murkons-vengeance.json](./65491-murkons-vengeance.json) |
 | Murkwick Confidential | 435481 | [435481-murkwick-confidential.json](./435481-murkwick-confidential.json) |
