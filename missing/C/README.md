@@ -8800,6 +8800,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chorus of the Night | 235395 | [235395-chorus-of-the-night.json](./235395-chorus-of-the-night.json) |
 | Chorus: Day One Edition | 172575 | [172575-chorus-day-one-edition.json](./172575-chorus-day-one-edition.json) |
 | Chosen | 384064 | [384064-chosen.json](./384064-chosen.json) |
+| Chosen | 436762 | [436762-chosen.json](./436762-chosen.json) |
 | Chosen Angels | 255998 | [255998-chosen-angels.json](./255998-chosen-angels.json) |
 | Chosen Anyway: Card Game | 404958 | [404958-chosen-anyway-card-game.json](./404958-chosen-anyway-card-game.json) |
 | Chosen Card Chronicles | 324622 | [324622-chosen-card-chronicles.json](./324622-chosen-card-chronicles.json) |
@@ -12205,8 +12206,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coastal Postal | 366176 | [366176-coastal-postal.json](./366176-coastal-postal.json) |
 | Coastal Super-Combat | 343491 | [343491-coastal-super-combat.json](./343491-coastal-super-combat.json) |
 | Coastal World | 325038 | [325038-coastal-world.json](./325038-coastal-world.json) |
+| Coastcoil | 436789 | [436789-coastcoil.json](./436789-coastcoil.json) |
 | Coaster | 188148 | [188148-coaster.json](./188148-coaster.json) |
 | Coaster | 79883 | [79883-coaster.json](./79883-coaster.json) |
+| Coaster Clash | 436756 | [436756-coaster-clash.json](./436756-coaster-clash.json) |
 | Coaster Combat | 193681 | [193681-coaster-combat.json](./193681-coaster-combat.json) |
 | Coaster Crash Course | 373065 | [373065-coaster-crash-course.json](./373065-coaster-crash-course.json) |
 | Coaster Crazy | 63522 | [63522-coaster-crazy.json](./63522-coaster-crazy.json) |
@@ -12707,6 +12710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cogen: Sword of Rewind: Additional Story & Playable Character - Akasha | 274997 | [274997-cogen-sword-of-rewind-additional-story-and-playable-character-akasha.json](./274997-cogen-sword-of-rewind-additional-story-and-playable-character-akasha.json) |
 | Cogito Ergo Sum | 299852 | [299852-cogito-ergo-sum.json](./299852-cogito-ergo-sum.json) |
 | Cogito: Requiem | 402434 | [402434-cogito-requiem.json](./402434-cogito-requiem.json) |
+| Coglumi | 436790 | [436790-coglumi.json](./436790-coglumi.json) |
 | Cogmind | 60212 | [60212-cogmind.json](./60212-cogmind.json) |
 | Cogmo | 286072 | [286072-cogmo.json](./286072-cogmo.json) |
 | Cogmount | 341638 | [341638-cogmount.json](./341638-cogmount.json) |
