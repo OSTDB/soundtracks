@@ -818,6 +818,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radon Break | 195006 | [195006-radon-break.json](./195006-radon-break.json) |
 | RADS: The Radioactive Apocalypse Dating Simulator | 290822 | [290822-rads-the-radioactive-apocalypse-dating-simulator.json](./290822-rads-the-radioactive-apocalypse-dating-simulator.json) |
 | Radventure: The Rise of Ryle | 346530 | [346530-radventure-the-rise-of-ryle.json](./346530-radventure-the-rise-of-ryle.json) |
+| Radzima | 435705 | [435705-radzima.json](./435705-radzima.json) |
 | Radzone | 256248 | [256248-radzone.json](./256248-radzone.json) |
 | Raef | 131588 | [131588-raef.json](./131588-raef.json) |
 | Raev: Kingdom on the Distant Shores | 336154 | [336154-raev-kingdom-on-the-distant-shores.json](./336154-raev-kingdom-on-the-distant-shores.json) |
@@ -6735,6 +6736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro Santa Run | 327434 | [327434-retro-santa-run.json](./327434-retro-santa-run.json) |
 | Retro Shooter Rampage Bundle | 154489 | [154489-retro-shooter-rampage-bundle.json](./154489-retro-shooter-rampage-bundle.json) |
 | Retro Shooting | 57329 | [57329-retro-shooting.json](./57329-retro-shooting.json) |
+| Retro Shop: Tidy Up the Video Game Store! | 435703 | [435703-retro-shop-tidy-up-the-video-game-store.json](./435703-retro-shop-tidy-up-the-video-game-store.json) |
 | Retro Short Game | 241269 | [241269-retro-short-game.json](./241269-retro-short-game.json) |
 | Retro Slam Tennis | 410360 | [410360-retro-slam-tennis.json](./410360-retro-slam-tennis.json) |
 | Retro Snake | 104012 | [104012-retro-snake.json](./104012-retro-snake.json) |
@@ -11989,6 +11991,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Room 202 | 313926 | [313926-room-202.json](./313926-room-202.json) |
 | Room 208 | 119857 | [119857-room-208.json](./119857-room-208.json) |
 | Room 303 | 183174 | [183174-room-303.json](./183174-room-303.json) |
+| Room 307 | 435718 | [435718-room-307.json](./435718-room-307.json) |
 | Room 40 | 120364 | [120364-room-40.json](./120364-room-40.json) |
 | Room 400 | 180376 | [180376-room-400.json](./180376-room-400.json) |
 | Room 404 | 374404 | [374404-room-404.json](./374404-room-404.json) |
