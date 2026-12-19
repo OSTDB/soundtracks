@@ -16757,7 +16757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snaky Tickets | 125785 | [125785-snaky-tickets.json](./125785-snaky-tickets.json) |
 | Snaliens | 128346 | [128346-snaliens.json](./128346-snaliens.json) |
 | Snap & Grab | 347669 | [347669-snap-and-grab.json](./347669-snap-and-grab.json) |
-| Snap & Print | 412248 | [412248-snap-and-print.json](./412248-snap-and-print.json) |
 | Snap Dragon | 73189 | [73189-snap-dragon.json](./73189-snap-dragon.json) |
 | Snap Fishing | 183821 | [183821-snap-fishing.json](./183821-snap-fishing.json) |
 | Snap Flex | 334169 | [334169-snap-flex.json](./334169-snap-flex.json) |
