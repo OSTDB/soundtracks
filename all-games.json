@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T00:45:54.566Z",
-  "total_soundtracks": 4187,
+  "generated_at": "2026-12-19T01:15:55.078Z",
+  "total_soundtracks": 4188,
   "games": [
     {
       "igdb_id": 292844,
@@ -14008,6 +14008,20 @@
           "album_name": "Edge of Nowhere (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7v3DXLQ7w0KGi2FGmd0QTM",
           "apple_music_url": "https://music.apple.com/us/album/edge-of-nowhere-original-game-soundtrack/1239572156",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412312,
+      "game_name": "Egg Hunt 2026: The Grand Eggspress",
+      "game_url": "https://ostdb.net/games/egg-hunt-2026-the-grand-eggspress",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733a227fcfc3b9cfd183dd1208",
+      "albums": [
+        {
+          "album_name": "Egg Hunt 2026: The Grand Eggspress (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/28M7SYbdLfq8HFCxkROrpO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -38079,7 +38093,7 @@
         {
           "album_name": "Salus Per Aquam (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3JsQ4EEXMNHArO8HUCcNKg",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/salus-per-aquam-original-video-game-soundtrack/1795327627",
           "album_link_url": ""
         }
       ]
