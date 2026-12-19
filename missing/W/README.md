@@ -3036,6 +3036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wayward Souls: Curse of Shadow | 19270 | [19270-wayward-souls-curse-of-shadow.json](./19270-wayward-souls-curse-of-shadow.json) |
 | Wayward Tide | 94066 | [94066-wayward-tide.json](./94066-wayward-tide.json) |
 | WaywaY | 76925 | [76925-wayway.json](./76925-wayway.json) |
+| Wazamonogatari | 436379 | [436379-wazamonogatari.json](./436379-wazamonogatari.json) |
 | Waznk Zahb | 320275 | [320275-waznk-zahb.json](./320275-waznk-zahb.json) |
 | WBTR: Welcome Back to Reality | 130376 | [130376-wbtr-welcome-back-to-reality.json](./130376-wbtr-welcome-back-to-reality.json) |
 | WC | 172335 | [172335-wc.json](./172335-wc.json) |
@@ -3189,6 +3190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | We Must Praise Our Glorious Leader the Flumf | 111403 | [111403-we-must-praise-our-glorious-leader-the-flumf.json](./111403-we-must-praise-our-glorious-leader-the-flumf.json) |
 | We Need an Army | 363952 | [363952-we-need-an-army.json](./363952-we-need-an-army.json) |
 | We Need More Guns | 277778 | [277778-we-need-more-guns.json](./277778-we-need-more-guns.json) |
+| We Need More Guts | 436359 | [436359-we-need-more-guts.json](./436359-we-need-more-guts.json) |
 | We Need More Steam! | 282221 | [282221-we-need-more-steam.json](./282221-we-need-more-steam.json) |
 | We Need Space | 297859 | [297859-we-need-space.json](./297859-we-need-space.json) |
 | We Need the Sun | 185610 | [185610-we-need-the-sun.json](./185610-we-need-the-sun.json) |
@@ -4911,6 +4913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whiskers & Wags Cleaning Co. | 325196 | [325196-whiskers-and-wags-cleaning-co.json](./325196-whiskers-and-wags-cleaning-co.json) |
 | Whiskers and Wizardry | 345084 | [345084-whiskers-and-wizardry.json](./345084-whiskers-and-wizardry.json) |
 | Whiskers in the Dark | 309131 | [309131-whiskers-in-the-dark.json](./309131-whiskers-in-the-dark.json) |
+| Whiskers of Rage | 436363 | [436363-whiskers-of-rage.json](./436363-whiskers-of-rage.json) |
 | Whiskers on Time's Corner | 370098 | [370098-whiskers-on-times-corner.json](./370098-whiskers-on-times-corner.json) |
 | Whiskers Reborn | 267348 | [267348-whiskers-reborn.json](./267348-whiskers-reborn.json) |
 | Whiskers Tale | 390371 | [390371-whiskers-tale.json](./390371-whiskers-tale.json) |
@@ -8044,6 +8047,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wood Shop Simulator | 326319 | [326319-wood-shop-simulator.json](./326319-wood-shop-simulator.json) |
 | Wood Unroll Ball | 214283 | [214283-wood-unroll-ball.json](./214283-wood-unroll-ball.json) |
 | Wood Walker | 395874 | [395874-wood-walker.json](./395874-wood-walker.json) |
+| Wood You Settle?! | 436394 | [436394-wood-you-settle.json](./436394-wood-you-settle.json) |
 | Wood'N'Destroy | 396367 | [396367-woodndestroy.json](./396367-woodndestroy.json) |
 | Woodbound | 140971 | [140971-woodbound.json](./140971-woodbound.json) |
 | Woodboy | 118241 | [118241-woodboy.json](./118241-woodboy.json) |
@@ -8604,6 +8608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordstalk | 83437 | [83437-wordstalk.json](./83437-wordstalk.json) |
 | Wordstine - Anagram Word Game | 27369 | [27369-wordstine-anagram-word-game.json](./27369-wordstine-anagram-word-game.json) |
 | WordStorm | 96304 | [96304-wordstorm.json](./96304-wordstorm.json) |
+| Wordstrand: Word Association | 436373 | [436373-wordstrand-word-association.json](./436373-wordstrand-word-association.json) |
 | Wordsum Blitz | 135067 | [135067-wordsum-blitz.json](./135067-wordsum-blitz.json) |
 | WordsUp! Academy | 84961 | [84961-wordsup-academy.json](./84961-wordsup-academy.json) |
 | Wordsweeper by Powgi | 121643 | [121643-wordsweeper-by-powgi.json](./121643-wordsweeper-by-powgi.json) |
