@@ -4359,6 +4359,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pelican Empyrean | 373187 | [373187-pelican-empyrean.json](./373187-pelican-empyrean.json) |
 | Pelican Harbor | 302057 | [302057-pelican-harbor.json](./302057-pelican-harbor.json) |
 | Pelican Post | 338966 | [338966-pelican-post.json](./338966-pelican-post.json) |
+| Pelicook | 436738 | [436738-pelicook.json](./436738-pelicook.json) |
 | Pelikeeper | 381193 | [381193-pelikeeper.json](./381193-pelikeeper.json) |
 | Pellet Dodge | 232782 | [232782-pellet-dodge.json](./232782-pellet-dodge.json) |
 | Pellet Packer: Cookie Crunch | 270965 | [270965-pellet-packer-cookie-crunch.json](./270965-pellet-packer-cookie-crunch.json) |
@@ -8374,6 +8375,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirate Island Survival Simulator 3D | 351038 | [351038-pirate-island-survival-simulator-3d.json](./351038-pirate-island-survival-simulator-3d.json) |
 | Pirate Jam | 193024 | [193024-pirate-jam.json](./193024-pirate-jam.json) |
 | Pirate Jam: Space DLC | 280331 | [280331-pirate-jam-space-dlc.json](./280331-pirate-jam-space-dlc.json) |
+| Pirate Jazz Kitties | 436784 | [436784-pirate-jazz-kitties.json](./436784-pirate-jazz-kitties.json) |
 | Pirate Jigsaw | 156095 | [156095-pirate-jigsaw.json](./156095-pirate-jigsaw.json) |
 | Pirate Jigsaw 2 | 98778 | [98778-pirate-jigsaw-2.json](./98778-pirate-jigsaw-2.json) |
 | Pirate Jump 2 | 55328 | [55328-pirate-jump-2.json](./55328-pirate-jump-2.json) |
