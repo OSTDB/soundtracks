@@ -12721,6 +12721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue | 380034 | [380034-blue.json](./380034-blue.json) |
 | Blue Almanac | 45645 | [45645-blue-almanac.json](./45645-blue-almanac.json) |
 | Blue Angel 69 | 11970 | [11970-blue-angel-69.json](./11970-blue-angel-69.json) |
+| Blue Angel Down | 436791 | [436791-blue-angel-down.json](./436791-blue-angel-down.json) |
 | Blue Angelo | 18253 | [18253-blue-angelo.json](./18253-blue-angelo.json) |
 | Blue Angelo: Angels from the Shrine | 66051 | [66051-blue-angelo-angels-from-the-shrine.json](./66051-blue-angelo-angels-from-the-shrine.json) |
 | Blue Angels: Aerobatic Sim | 110206 | [110206-blue-angels-aerobatic-sim.json](./110206-blue-angels-aerobatic-sim.json) |
@@ -19681,6 +19682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burn | 311118 | [311118-burn.json](./311118-burn.json) |
 | Burn | 365241 | [365241-burn.json](./365241-burn.json) |
 | Burn | 94391 | [94391-burn.json](./94391-burn.json) |
+| Burn & Land | 436766 | [436766-burn-and-land.json](./436766-burn-and-land.json) |
 | Burn Ban | 104776 | [104776-burn-ban.json](./104776-burn-ban.json) |
 | Burn Depth | 203891 | [203891-burn-depth.json](./203891-burn-depth.json) |
 | Burn in Health | 361369 | [361369-burn-in-health.json](./361369-burn-in-health.json) |
