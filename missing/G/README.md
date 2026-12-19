@@ -5630,7 +5630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Globulation 2 | 124609 | [124609-globulation-2.json](./124609-globulation-2.json) |
 | Globulos Mania | 62447 | [62447-globulos-mania.json](./62447-globulos-mania.json) |
 | Globulos Party | 66981 | [66981-globulos-party.json](./66981-globulos-party.json) |
-| Globulous | 411987 | [411987-globulous.json](./411987-globulous.json) |
 | Globulus | 354655 | [354655-globulus.json](./354655-globulus.json) |
 | Globy | 326061 | [326061-globy.json](./326061-globy.json) |
 | Glocal Hexcite | 37529 | [37529-glocal-hexcite.json](./37529-glocal-hexcite.json) |
