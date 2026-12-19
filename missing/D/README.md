@@ -4094,6 +4094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Lasso: Temple Of Shadows | 398423 | [398423-dead-lasso-temple-of-shadows.json](./398423-dead-lasso-temple-of-shadows.json) |
 | Dead Letter Dept. | 157024 | [157024-dead-letter-dept.json](./157024-dead-letter-dept.json) |
 | Dead Letters | 276358 | [276358-dead-letters.json](./276358-dead-letters.json) |
+| Dead Letters in December | 436636 | [436636-dead-letters-in-december.json](./436636-dead-letters-in-december.json) |
 | Dead Like Ants | 216240 | [216240-dead-like-ants.json](./216240-dead-like-ants.json) |
 | Dead Line | 55435 | [55435-dead-line.json](./55435-dead-line.json) |
 | Dead Link: Pages Torn | 75808 | [75808-dead-link-pages-torn.json](./75808-dead-link-pages-torn.json) |
@@ -13400,6 +13401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DokiDoki LoveUnholyc Class | 200012 | [200012-dokidoki-loveunholyc-class.json](./200012-dokidoki-loveunholyc-class.json) |
 | DokiDoki Massage | 401976 | [401976-dokidoki-massage.json](./401976-dokidoki-massage.json) |
 | Dokimon | 315726 | [315726-dokimon.json](./315726-dokimon.json) |
+| Dokimon: The Great Fairy Island | 436580 | [436580-dokimon-the-great-fairy-island.json](./436580-dokimon-the-great-fairy-island.json) |
 | Dokingan | 203995 | [203995-dokingan.json](./203995-dokingan.json) |
 | Dokis & Dragons | 334008 | [334008-dokis-and-dragons.json](./334008-dokis-and-dragons.json) |
 | Dokis World | 269030 | [269030-dokis-world.json](./269030-dokis-world.json) |
@@ -14382,6 +14384,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donut Fun | 221076 | [221076-donut-fun.json](./221076-donut-fun.json) |
 | Donut Get! | 51173 | [51173-donut-get.json](./51173-donut-get.json) |
 | Donut Hockey | 373558 | [373558-donut-hockey.json](./373558-donut-hockey.json) |
+| Donut Killer | 436619 | [436619-donut-killer.json](./436619-donut-killer.json) |
 | Donut Land Clicker | 255493 | [255493-donut-land-clicker.json](./255493-donut-land-clicker.json) |
 | Donut Maker | 232179 | [232179-donut-maker.json](./232179-donut-maker.json) |
 | Donut Match | 186952 | [186952-donut-match.json](./186952-donut-match.json) |
