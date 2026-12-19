@@ -778,6 +778,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tainted | 271846 | [271846-tainted.json](./271846-tainted.json) |
 | Tainted | 415211 | [415211-tainted.json](./415211-tainted.json) |
 | Tainted | 433964 | [433964-tainted.json](./433964-tainted.json) |
+| Tainted Grail: A King Foretold | 435727 | [435727-tainted-grail-a-king-foretold.json](./435727-tainted-grail-a-king-foretold.json) |
 | Tainted Grail: The Fall of Avalon | 127697 | [127697-tainted-grail-the-fall-of-avalon.json](./127697-tainted-grail-the-fall-of-avalon.json) |
 | Tainted Grail: The Fall of Avalon - Excalibur Edition | 401967 | [401967-tainted-grail-the-fall-of-avalon-excalibur-edition.json](./401967-tainted-grail-the-fall-of-avalon-excalibur-edition.json) |
 | Tainted Grail: The Fall of Avalon - Sanctuary of Sarras | 380816 | [380816-tainted-grail-the-fall-of-avalon-sanctuary-of-sarras.json](./380816-tainted-grail-the-fall-of-avalon-sanctuary-of-sarras.json) |
@@ -8094,6 +8095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Citizen Returns | 222562 | [222562-the-citizen-returns.json](./222562-the-citizen-returns.json) |
 | The City Cards Challenge | 215810 | [215810-the-city-cards-challenge.json](./215810-the-city-cards-challenge.json) |
 | The City Must Grow | 180243 | [180243-the-city-must-grow.json](./180243-the-city-must-grow.json) |
+| The City of Akhetaten | 435714 | [435714-the-city-of-akhetaten.json](./435714-the-city-of-akhetaten.json) |
 | The City of Damned Children | 257164 | [257164-the-city-of-damned-children.json](./257164-the-city-of-damned-children.json) |
 | The City of Fury | 260642 | [260642-the-city-of-fury.json](./260642-the-city-of-fury.json) |
 | The City Of Hope | 276571 | [276571-the-city-of-hope.json](./276571-the-city-of-hope.json) |
@@ -11127,6 +11129,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Giraffe World | 174095 | [174095-the-giraffe-world.json](./174095-the-giraffe-world.json) |
 | The Girl and the Angel | 182575 | [182575-the-girl-and-the-angel.json](./182575-the-girl-and-the-angel.json) |
 | The Girl and the Robot | 22777 | [22777-the-girl-and-the-robot.json](./22777-the-girl-and-the-robot.json) |
+| The Girl at the Shrine | 435712 | [435712-the-girl-at-the-shrine.json](./435712-the-girl-at-the-shrine.json) |
 | The Girl from Arkanya | 140818 | [140818-the-girl-from-arkanya.json](./140818-the-girl-from-arkanya.json) |
 | The Girl From Gunma Kai | 344884 | [344884-the-girl-from-gunma-kai.json](./344884-the-girl-from-gunma-kai.json) |
 | The Girl From the Snuff Video | 247742 | [247742-the-girl-from-the-snuff-video.json](./247742-the-girl-from-the-snuff-video.json) |
@@ -26155,6 +26158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Pasture | 322923 | [322923-tiny-pasture.json](./322923-tiny-pasture.json) |
 | Tiny Pasture: Baabaa and Moomoo | 383623 | [383623-tiny-pasture-baabaa-and-moomoo.json](./383623-tiny-pasture-baabaa-and-moomoo.json) |
 | Tiny Pasture: Ribbitribbit and Quackquack | 383625 | [383625-tiny-pasture-ribbitribbit-and-quackquack.json](./383625-tiny-pasture-ribbitribbit-and-quackquack.json) |
+| Tiny Paws, Big Shadows | 435728 | [435728-tiny-paws-big-shadows.json](./435728-tiny-paws-big-shadows.json) |
 | Tiny Pharaoh: Pixel Strategy | 264011 | [264011-tiny-pharaoh-pixel-strategy.json](./264011-tiny-pharaoh-pixel-strategy.json) |
 | Tiny Pirate Ship | 255044 | [255044-tiny-pirate-ship.json](./255044-tiny-pirate-ship.json) |
 | Tiny Pirates - Activity Book | 104421 | [104421-tiny-pirates-activity-book.json](./104421-tiny-pirates-activity-book.json) |
@@ -30691,6 +30695,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Track & Field in Barcelona | 48893 | [48893-track-and-field-in-barcelona.json](./48893-track-and-field-in-barcelona.json) |
 | Track & Field: Running Type | 218294 | [218294-track-and-field-running-type.json](./218294-track-and-field-running-type.json) |
 | Track & Field: Throwing Type | 218293 | [218293-track-and-field-throwing-type.json](./218293-track-and-field-throwing-type.json) |
+| Track and Field Manager | 435811 | [435811-track-and-field-manager.json](./435811-track-and-field-manager.json) |
 | Track and Field PR | 435514 | [435514-track-and-field-pr.json](./435514-track-and-field-pr.json) |
 | Track Attack: Changes Everything | 251202 | [251202-track-attack-changes-everything.json](./251202-track-attack-changes-everything.json) |
 | Track Attack! | 25322 | [25322-track-attack.json](./25322-track-attack.json) |
