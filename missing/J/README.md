@@ -4713,6 +4713,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jutsu Online | 143766 | [143766-jutsu-online.json](./143766-jutsu-online.json) |
 | Juuden Youshuugi: Crimson Paraselene | 253929 | [253929-juuden-youshuugi-crimson-paraselene.json](./253929-juuden-youshuugi-crimson-paraselene.json) |
 | Juufuutei Raden's Guide for Pixel Museum | 324609 | [324609-juufuutei-radens-guide-for-pixel-museum.json](./324609-juufuutei-radens-guide-for-pixel-museum.json) |
+| Juufuutei Raden's Guide for Pixel Museum: Hakone Travelogue | 436393 | [436393-juufuutei-radens-guide-for-pixel-museum-hakone-travelogue.json](./436393-juufuutei-radens-guide-for-pixel-museum-hakone-travelogue.json) |
 | Juuken Sentai Gekiranger: Niki-niki! Kazu Katachi ni Challenge! | 327594 | [327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json](./327594-juuken-sentai-gekiranger-niki-niki-kazu-katachi-ni-challenge.json) |
 | Juukou Senki: Bullet Battlers | 228567 | [228567-juukou-senki-bullet-battlers.json](./228567-juukou-senki-bullet-battlers.json) |
 | Juuni-ban-me ni Warui Yume no Sachi | 320793 | [320793-juuni-ban-me-ni-warui-yume-no-sachi.json](./320793-juuni-ban-me-ni-warui-yume-no-sachi.json) |
