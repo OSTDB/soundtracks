@@ -411,6 +411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valis: The Fantasm Soldier Collection III | 276457 | [276457-valis-the-fantasm-soldier-collection-iii.json](./276457-valis-the-fantasm-soldier-collection-iii.json) |
 | Valis: The Fantasm Soldier II | 278810 | [278810-valis-the-fantasm-soldier-ii.json](./278810-valis-the-fantasm-soldier-ii.json) |
 | Valist Leznalt | 206377 | [206377-valist-leznalt.json](./206377-valist-leznalt.json) |
+| Valka | 434972 | [434972-valka.json](./434972-valka.json) |
 | Valkalim | 192983 | [192983-valkalim.json](./192983-valkalim.json) |
 | Valkeala Birds | 338577 | [338577-valkeala-birds.json](./338577-valkeala-birds.json) |
 | Valkeala Climb Race | 394075 | [394075-valkeala-climb-race.json](./394075-valkeala-climb-race.json) |
@@ -1144,7 +1145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VDSC Battle Royal | 243487 | [243487-vdsc-battle-royal.json](./243487-vdsc-battle-royal.json) |
 | Vec Sports Boxing | 273284 | [273284-vec-sports-boxing.json](./273284-vec-sports-boxing.json) |
 | Vec-Man | 273908 | [273908-vec-man.json](./273908-vec-man.json) |
-| Vecchio Furioso | 410506 | [410506-vecchio-furioso.json](./410506-vecchio-furioso.json) |
 | Veccol | 111535 | [111535-veccol.json](./111535-veccol.json) |
 | Veccy Bird | 311978 | [311978-veccy-bird.json](./311978-veccy-bird.json) |
 | Vecdrift | 273711 | [273711-vecdrift.json](./273711-vecdrift.json) |
