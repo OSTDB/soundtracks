@@ -2637,6 +2637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Universe999999 | 150259 | [150259-universe999999.json](./150259-universe999999.json) |
 | UniverseV: Star Domination | 207967 | [207967-universev-star-domination.json](./207967-universev-star-domination.json) |
 | University | 252205 | [252205-university.json](./252205-university.json) |
+| University Architect | 436600 | [436600-university-architect.json](./436600-university-architect.json) |
 | University between the streets | 180369 | [180369-university-between-the-streets.json](./180369-university-between-the-streets.json) |
 | University Days: Season 1 | 303060 | [303060-university-days-season-1.json](./303060-university-days-season-1.json) |
 | University Is Hell | 363106 | [363106-university-is-hell.json](./363106-university-is-hell.json) |
@@ -3012,6 +3013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnrealGundy | 231800 | [231800-unrealgundy.json](./231800-unrealgundy.json) |
 | Unreality | 286176 | [286176-unreality.json](./286176-unreality.json) |
 | Unreally Survivors | 330786 | [330786-unreally-survivors.json](./330786-unreally-survivors.json) |
+| UnrealRTX | 436576 | [436576-unrealrtx.json](./436576-unrealrtx.json) |
 | UnReaMod | 265333 | [265333-unreamod.json](./265333-unreamod.json) |
 | Unrecord | 246417 | [246417-unrecord.json](./246417-unrecord.json) |
 | Unrect | 81713 | [81713-unrect.json](./81713-unrect.json) |
