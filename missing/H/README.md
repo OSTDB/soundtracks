@@ -9578,7 +9578,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HMUR | 359893 | [359893-hmur.json](./359893-hmur.json) |
 | Hnefatafl | 133083 | [133083-hnefatafl.json](./133083-hnefatafl.json) |
 | Hnefatafl Online | 291399 | [291399-hnefatafl-online.json](./291399-hnefatafl-online.json) |
-| Ho Ho Ho Sokoban | 411131 | [411131-ho-ho-ho-sokoban.json](./411131-ho-ho-ho-sokoban.json) |
 | Ho Tu Lo Shu: The Books of Dragon | 110943 | [110943-ho-tu-lo-shu-the-books-of-dragon.json](./110943-ho-tu-lo-shu-the-books-of-dragon.json) |
 | Ho-Ho-Home Invasion | 141655 | [141655-ho-ho-home-invasion.json](./141655-ho-ho-home-invasion.json) |
 | Ho-Ho-Maze! | 340476 | [340476-ho-ho-maze.json](./340476-ho-ho-maze.json) |
