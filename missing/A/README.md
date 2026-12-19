@@ -2340,7 +2340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Above | 406287 | [406287-above.json](./406287-above.json) |
 | Above | 91138 | [91138-above.json](./91138-above.json) |
 | Above & Below | 52289 | [52289-above-and-below.json](./52289-above-and-below.json) |
-| Above Average Guy | 408821 | [408821-above-average-guy.json](./408821-above-average-guy.json) |
 | Above Below | 216462 | [216462-above-below.json](./216462-above-below.json) |
 | Above Eden | 400942 | [400942-above-eden.json](./400942-above-eden.json) |
 | Above Land: Rhapsody | 399971 | [399971-above-land-rhapsody.json](./399971-above-land-rhapsody.json) |
