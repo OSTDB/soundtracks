@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T19:45:57.108Z",
-  "total_soundtracks": 4224,
+  "generated_at": "2026-12-19T20:25:53.775Z",
+  "total_soundtracks": 4225,
   "games": [
     {
       "igdb_id": 292844,
@@ -5263,7 +5263,7 @@
         {
           "album_name": "Beghost (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2me9wtKlWr9tL1XNMLzCmq",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/beghost-original-video-game-soundtrack/6797569280",
           "album_link_url": ""
         }
       ]
@@ -15007,6 +15007,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/europa-universalis-v-original-game-soundtrack/1819494174?uo=4",
           "album_link_url": "https://album.link/i/1819494174"
+        }
+      ]
+    },
+    {
+      "igdb_id": 408150,
+      "game_name": "Europa Universalis V: Fate of the Phoenix",
+      "game_url": "https://ostdb.net/games/europa-universalis-v-fate-of-the-phoenix",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27346af33b5ca0ffa1098b8cf3c",
+      "albums": [
+        {
+          "album_name": "Europa Universalis V: Fate of the Phoenix (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7mWyuTQM5AYCY6F2NS0zKE",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -48401,7 +48415,7 @@
         {
           "album_name": "The Sims Medieval, Vol. 1 (Original Score Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/49qqOOK7Ah3FBeGwP3Lg7A",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-sims-medieval-vol-1-original-score-soundtrack/1518691011",
           "album_link_url": ""
         }
       ]
