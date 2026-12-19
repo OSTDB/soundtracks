@@ -3052,6 +3052,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnScared | 164142 | [164142-unscared.json](./164142-unscared.json) |
 | Unscheduled | 435617 | [435617-unscheduled.json](./435617-unscheduled.json) |
 | Unscramble Heroes | 218108 | [218108-unscramble-heroes.json](./218108-unscramble-heroes.json) |
+| Unscrew & Spell | 436398 | [436398-unscrew-and-spell.json](./436398-unscrew-and-spell.json) |
 | Unscripted | 150764 | [150764-unscripted.json](./150764-unscripted.json) |
 | Unscripted | 223383 | [223383-unscripted.json](./223383-unscripted.json) |
 | Unscripted Fate | 295210 | [295210-unscripted-fate.json](./295210-unscripted-fate.json) |
