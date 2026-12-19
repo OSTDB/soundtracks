@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T20:25:53.775Z",
-  "total_soundtracks": 4225,
+  "generated_at": "2026-12-19T20:56:01.599Z",
+  "total_soundtracks": 4227,
   "games": [
     {
       "igdb_id": 292844,
@@ -15019,7 +15019,7 @@
         {
           "album_name": "Europa Universalis V: Fate of the Phoenix (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7mWyuTQM5AYCY6F2NS0zKE",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/europa-universalis-v-fate-of-the-phoenix-official/1889878085",
           "album_link_url": ""
         }
       ]
@@ -31457,6 +31457,20 @@
       ]
     },
     {
+      "igdb_id": 408026,
+      "game_name": "Northward",
+      "game_url": "https://ostdb.net/games/northward",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27369181dd490849af2ab92209d",
+      "albums": [
+        {
+          "album_name": "Northward (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6rq7oJ0XHgxVnbidTWD8E0",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 324225,
       "game_name": "Nubby's Number Factory",
       "game_url": "https://ostdb.net/games/nubbys-number-factory",
@@ -47746,6 +47760,20 @@
           "album_name": "The Mummy Demastered (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2vjurMsiRtFg7zzpB68yZ7",
           "apple_music_url": "https://music.apple.com/us/album/the-mummy-demastered-original-video-game-soundtrack/1300275955",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 408022,
+      "game_name": "The Name I Wear",
+      "game_url": "https://ostdb.net/games/the-name-i-wear",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27305c987cf094d87bb3987da7f",
+      "albums": [
+        {
+          "album_name": "The Name I Wear (Original Game Soundtrack 2026)",
+          "spotify_url": "https://open.spotify.com/album/7o74tt7AU3IdTcehrsg649",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
