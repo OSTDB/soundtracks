@@ -3600,6 +3600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mantra | 223438 | [223438-mantra.json](./223438-mantra.json) |
 | Mantra | 285301 | [285301-mantra.json](./285301-mantra.json) |
 | Mantra II: The Blood of Saric | 171234 | [171234-mantra-ii-the-blood-of-saric.json](./171234-mantra-ii-the-blood-of-saric.json) |
+| Mantradox Untitled | 435748 | [435748-mantradox-untitled.json](./435748-mantradox-untitled.json) |
 | Mantras 3D | 100114 | [100114-mantras-3d.json](./100114-mantras-3d.json) |
 | Manu | 307435 | [307435-manu.json](./307435-manu.json) |
 | Manual | 319421 | [319421-manual.json](./319421-manual.json) |
@@ -17659,20 +17660,27 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Jam Game | 260194 | [260194-monster-jam-game.json](./260194-monster-jam-game.json) |
 | Monster Jam Mania | 434304 | [434304-monster-jam-mania.json](./434304-monster-jam-mania.json) |
 | Monster Jam Showdown | 289698 | [289698-monster-jam-showdown.json](./289698-monster-jam-showdown.json) |
+| Monster Jam Showdown: Aloha Expansion | 435741 | [435741-monster-jam-showdown-aloha-expansion.json](./435741-monster-jam-showdown-aloha-expansion.json) |
+| Monster Jam Showdown: Always On Duty | 435743 | [435743-monster-jam-showdown-always-on-duty.json](./435743-monster-jam-showdown-always-on-duty.json) |
 | Monster Jam Showdown: Bad News Travels Fast | 339291 | [339291-monster-jam-showdown-bad-news-travels-fast.json](./339291-monster-jam-showdown-bad-news-travels-fast.json) |
 | Monster Jam Showdown: Big Air Edition | 308808 | [308808-monster-jam-showdown-big-air-edition.json](./308808-monster-jam-showdown-big-air-edition.json) |
 | Monster Jam Showdown: Day One Edition | 293931 | [293931-monster-jam-showdown-day-one-edition.json](./293931-monster-jam-showdown-day-one-edition.json) |
 | Monster Jam Showdown: Digatron | 324483 | [324483-monster-jam-showdown-digatron.json](./324483-monster-jam-showdown-digatron.json) |
+| Monster Jam Showdown: Grave Digger Legacy | 435740 | [435740-monster-jam-showdown-grave-digger-legacy.json](./435740-monster-jam-showdown-grave-digger-legacy.json) |
 | Monster Jam Showdown: Law & Disorder | 308821 | [308821-monster-jam-showdown-law-and-disorder.json](./308821-monster-jam-showdown-law-and-disorder.json) |
 | Monster Jam Showdown: Mega Bite | 382124 | [382124-monster-jam-showdown-mega-bite.json](./382124-monster-jam-showdown-mega-bite.json) |
 | Monster Jam Showdown: Off The Leash | 330441 | [330441-monster-jam-showdown-off-the-leash.json](./330441-monster-jam-showdown-off-the-leash.json) |
 | Monster Jam Showdown: Season Pass | 316275 | [316275-monster-jam-showdown-season-pass.json](./316275-monster-jam-showdown-season-pass.json) |
+| Monster Jam Showdown: Soldiers & Pirates | 435739 | [435739-monster-jam-showdown-soldiers-and-pirates.json](./435739-monster-jam-showdown-soldiers-and-pirates.json) |
+| Monster Jam Showdown: Spike Unleashed | 435742 | [435742-monster-jam-showdown-spike-unleashed.json](./435742-monster-jam-showdown-spike-unleashed.json) |
 | Monster Jam Showdown: The Odd Couple | 308822 | [308822-monster-jam-showdown-the-odd-couple.json](./308822-monster-jam-showdown-the-odd-couple.json) |
 | Monster Jam Showdown: Yeti | 332228 | [332228-monster-jam-showdown-yeti.json](./332228-monster-jam-showdown-yeti.json) |
 | Monster Jam Steel Titans | 115477 | [115477-monster-jam-steel-titans.json](./115477-monster-jam-steel-titans.json) |
 | Monster Jam Steel Titans 2 | 142603 | [142603-monster-jam-steel-titans-2.json](./142603-monster-jam-steel-titans-2.json) |
+| Monster Jam Steel Titans 2: Inverse Higher Education | 435747 | [435747-monster-jam-steel-titans-2-inverse-higher-education.json](./435747-monster-jam-steel-titans-2-inverse-higher-education.json) |
 | Monster Jam Steel Titans 2: Inverse Truck Pack | 223548 | [223548-monster-jam-steel-titans-2-inverse-truck-pack.json](./223548-monster-jam-steel-titans-2-inverse-truck-pack.json) |
 | Monster Jam Steel Titans Power Out Bundle | 164614 | [164614-monster-jam-steel-titans-power-out-bundle.json](./164614-monster-jam-steel-titans-power-out-bundle.json) |
+| Monster Jam Steel Titans: Bakugan Dragonoid Truck | 435746 | [435746-monster-jam-steel-titans-bakugan-dragonoid-truck.json](./435746-monster-jam-steel-titans-bakugan-dragonoid-truck.json) |
 | Monster Jam Steel Titans: Fire & Ice Truck Bundle | 225943 | [225943-monster-jam-steel-titans-fire-and-ice-truck-bundle.json](./225943-monster-jam-steel-titans-fire-and-ice-truck-bundle.json) |
 | Monster Jam: Maximum Destruction | 242805 | [242805-monster-jam-maximum-destruction.json](./242805-monster-jam-maximum-destruction.json) |
 | Monster Jam: Maximum Destruction | 4019 | [4019-monster-jam-maximum-destruction.json](./4019-monster-jam-maximum-destruction.json) |
@@ -21156,6 +21164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Multi Maze 3D: Complete Edition | 298574 | [298574-multi-maze-3d-complete-edition.json](./298574-multi-maze-3d-complete-edition.json) |
 | Multi Maze 3D: Roll Pack | 293156 | [293156-multi-maze-3d-roll-pack.json](./293156-multi-maze-3d-roll-pack.json) |
 | Multi Play Volleyball | 38363 | [38363-multi-play-volleyball.json](./38363-multi-play-volleyball.json) |
+| Multi Purpose Wheel Incremental | 435734 | [435734-multi-purpose-wheel-incremental.json](./435734-multi-purpose-wheel-incremental.json) |
 | Multi Quiz | 147850 | [147850-multi-quiz.json](./147850-multi-quiz.json) |
 | Multi Race: Match the Car | 213806 | [213806-multi-race-match-the-car.json](./213806-multi-race-match-the-car.json) |
 | Multi Robot Transform Army Tank War 2 | 99368 | [99368-multi-robot-transform-army-tank-war-2.json](./99368-multi-robot-transform-army-tank-war-2.json) |
