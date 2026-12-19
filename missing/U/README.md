@@ -28,7 +28,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | U-Sing: Johnny Hallyday | 83638 | [83638-u-sing-johnny-hallyday.json](./83638-u-sing-johnny-hallyday.json) |
 | U.A.S | 323196 | [323196-u-a-s.json](./323196-u-a-s.json) |
 | U.B. Funkeys | 66744 | [66744-u-b-funkeys.json](./66744-u-b-funkeys.json) |
-| U.F.F.C: Ultra Fuckin' Fuckable Championship | 411058 | [411058-u-f-f-c-ultra-fuckin-fuckable-championship.json](./411058-u-f-f-c-ultra-fuckin-fuckable-championship.json) |
 | U.F.O. | 41034 | [41034-u-f-o.json](./41034-u-f-o.json) |
 | U.F.O. K.O. Tower Defense | 152907 | [152907-u-f-o-k-o-tower-defense.json](./152907-u-f-o-k-o-tower-defense.json) |
 | U.F.O. Kamen Yakisoban: Kettler no Kuroi Inbou | 44445 | [44445-u-f-o-kamen-yakisoban-kettler-no-kuroi-inbou.json](./44445-u-f-o-kamen-yakisoban-kettler-no-kuroi-inbou.json) |
@@ -222,7 +221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UFC Personal Trainer: The Ultimate Fitness System | 22948 | [22948-ufc-personal-trainer-the-ultimate-fitness-system.json](./22948-ufc-personal-trainer-the-ultimate-fitness-system.json) |
 | UFC Undisputed 2010 | 7228 | [7228-ufc-undisputed-2010.json](./7228-ufc-undisputed-2010.json) |
 | UFC Undisputed 3 | 7229 | [7229-ufc-undisputed-3.json](./7229-ufc-undisputed-3.json) |
-| UFC Undisputed Forever | 410484 | [410484-ufc-undisputed-forever.json](./410484-ufc-undisputed-forever.json) |
 | UFC: Sudden Impact | 92763 | [92763-ufc-sudden-impact.json](./92763-ufc-sudden-impact.json) |
 | UFC: Tapout 2 | 6219 | [6219-ufc-tapout-2.json](./6219-ufc-tapout-2.json) |
 | Ufflegrim | 118587 | [118587-ufflegrim.json](./118587-ufflegrim.json) |
@@ -528,7 +526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Cartridge Collection Deluxe | 207709 | [207709-ultimate-cartridge-collection-deluxe.json](./207709-ultimate-cartridge-collection-deluxe.json) |
 | Ultimate Casino | 203349 | [203349-ultimate-casino.json](./203349-ultimate-casino.json) |
 | Ultimate Casino 3 Pack | 69246 | [69246-ultimate-casino-3-pack.json](./69246-ultimate-casino-3-pack.json) |
-| Ultimate Chaos Gambling Battle | 410538 | [410538-ultimate-chaos-gambling-battle.json](./410538-ultimate-chaos-gambling-battle.json) |
 | Ultimate Chess | 133638 | [133638-ultimate-chess.json](./133638-ultimate-chess.json) |
 | Ultimate Chess 3D | 91895 | [91895-ultimate-chess-3d.json](./91895-ultimate-chess-3d.json) |
 | Ultimate Chicken Horse: A-Neigh-Versary Edition | 159206 | [159206-ultimate-chicken-horse-a-neigh-versary-edition.json](./159206-ultimate-chicken-horse-a-neigh-versary-edition.json) |
@@ -962,7 +959,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultra Kaiju Monster Rancher | 206833 | [206833-ultra-kaiju-monster-rancher.json](./206833-ultra-kaiju-monster-rancher.json) |
 | Ultra Kaiju Monster Rancher: Starter Pack | 221697 | [221697-ultra-kaiju-monster-rancher-starter-pack.json](./221697-ultra-kaiju-monster-rancher-starter-pack.json) |
 | Ultra Kaiju: Battle Breeders | 223965 | [223965-ultra-kaiju-battle-breeders.json](./223965-ultra-kaiju-battle-breeders.json) |
-| Ultra Kingdoms | 410865 | [410865-ultra-kingdoms.json](./410865-ultra-kingdoms.json) |
 | Ultra League: Moero! Soccer Daikessen!! | 42354 | [42354-ultra-league-moero-soccer-daikessen.json](./42354-ultra-league-moero-soccer-daikessen.json) |
 | Ultra LMAD | 231320 | [231320-ultra-lmad.json](./231320-ultra-lmad.json) |
 | Ultra Man | 218291 | [218291-ultra-man.json](./218291-ultra-man.json) |
@@ -2285,7 +2281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfamiliar | 275214 | [275214-unfamiliar.json](./275214-unfamiliar.json) |
 | Unfamiliar Lands | 330584 | [330584-unfamiliar-lands.json](./330584-unfamiliar-lands.json) |
 | Unfated | 267672 | [267672-unfated.json](./267672-unfated.json) |
-| Unfated | 410974 | [410974-unfated.json](./410974-unfated.json) |
 | Unfathomable Villa | 112971 | [112971-unfathomable-villa.json](./112971-unfathomable-villa.json) |
 | Unfazed | 31948 | [31948-unfazed.json](./31948-unfazed.json) |
 | Unfeigned Depths | 302049 | [302049-unfeigned-depths.json](./302049-unfeigned-depths.json) |
@@ -2839,7 +2834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unnamed Experiment | 265145 | [265145-unnamed-experiment.json](./265145-unnamed-experiment.json) |
 | Unnamed Fiasco | 34775 | [34775-unnamed-fiasco.json](./34775-unnamed-fiasco.json) |
 | Unnamed Hero in the Underworld | 323564 | [323564-unnamed-hero-in-the-underworld.json](./323564-unnamed-hero-in-the-underworld.json) |
-| Unnamed Pogo Game | 410176 | [410176-unnamed-pogo-game.json](./410176-unnamed-pogo-game.json) |
 | Unnamed Project | 286012 | [286012-unnamed-project.json](./286012-unnamed-project.json) |
 | Unnamed SDVX Clone | 127486 | [127486-unnamed-sdvx-clone.json](./127486-unnamed-sdvx-clone.json) |
 | Unnamed Shovel Knight Sequel | 305758 | [305758-unnamed-shovel-knight-sequel.json](./305758-unnamed-shovel-knight-sequel.json) |
@@ -2918,7 +2912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unou no Tatsujin: Soukai! Machigai Museum 2 | 311380 | [311380-unou-no-tatsujin-soukai-machigai-museum-2.json](./311380-unou-no-tatsujin-soukai-machigai-museum-2.json) |
 | Unou Paradise | 289905 | [289905-unou-paradise.json](./289905-unou-paradise.json) |
 | Unou Tanren UnoTan DS: Shichida Shiki Otona no Shun Kan Training | 124115 | [124115-unou-tanren-unotan-ds-shichida-shiki-otona-no-shun-kan-training.json](./124115-unou-tanren-unotan-ds-shichida-shiki-otona-no-shun-kan-training.json) |
-| Unova Nights | 410358 | [410358-unova-nights.json](./410358-unova-nights.json) |
 | UnovaRPG | 250667 | [250667-unovarpg.json](./250667-unovarpg.json) |
 | Unoxi | 268164 | [268164-unoxi.json](./268164-unoxi.json) |
 | Unpacking | 134276 | [134276-unpacking.json](./134276-unpacking.json) |
@@ -3231,7 +3224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Dragon Age Game | 130891 | [130891-untitled-dragon-age-game.json](./130891-untitled-dragon-age-game.json) |
 | Untitled Dungeons & Dragons Game | 291609 | [291609-untitled-dungeons-and-dragons-game.json](./291609-untitled-dungeons-and-dragons-game.json) |
 | Untitled Experimental Platformer by KG | 316699 | [316699-untitled-experimental-platformer-by-kg.json](./316699-untitled-experimental-platformer-by-kg.json) |
-| Untitled Fallout Project | 410466 | [410466-untitled-fallout-project.json](./410466-untitled-fallout-project.json) |
 | Untitled Game | 180257 | [180257-untitled-game.json](./180257-untitled-game.json) |
 | Untitled GB Game | 181835 | [181835-untitled-gb-game.json](./181835-untitled-gb-game.json) |
 | Untitled Ghost Game | 222916 | [222916-untitled-ghost-game.json](./222916-untitled-ghost-game.json) |
@@ -3556,7 +3548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upward | 156944 | [156944-upward.json](./156944-upward.json) |
 | Upward | 234353 | [234353-upward.json](./234353-upward.json) |
 | Upward | 281907 | [281907-upward.json](./281907-upward.json) |
-| Upward | 409921 | [409921-upward.json](./409921-upward.json) |
 | Upward Restriction | 184155 | [184155-upward-restriction.json](./184155-upward-restriction.json) |
 | Upwards, Lonely Robot | 34066 | [34066-upwards-lonely-robot.json](./34066-upwards-lonely-robot.json) |
 | Upwards, Rain! The Post Office of Farewells | 318818 | [318818-upwards-rain-the-post-office-of-farewells.json](./318818-upwards-rain-the-post-office-of-farewells.json) |
@@ -3654,7 +3645,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Hero's Edition | 390908 | [390908-urban-flow-heros-edition.json](./390908-urban-flow-heros-edition.json) |
 | Urban Flow: London Extended Edition | 222049 | [222049-urban-flow-london-extended-edition.json](./222049-urban-flow-london-extended-edition.json) |
 | Urban Flow: London Rules | 237925 | [237925-urban-flow-london-rules.json](./237925-urban-flow-london-rules.json) |
-| Urban Flow: Luxury Edition | 409983 | [409983-urban-flow-luxury-edition.json](./409983-urban-flow-luxury-edition.json) |
 | Urban Flow: Mega Edition | 328807 | [328807-urban-flow-mega-edition.json](./328807-urban-flow-mega-edition.json) |
 | Urban Flow: Metropolis Edition | 303846 | [303846-urban-flow-metropolis-edition.json](./303846-urban-flow-metropolis-edition.json) |
 | Urban Flow: Platinum Edition | 238741 | [238741-urban-flow-platinum-edition.json](./238741-urban-flow-platinum-edition.json) |
@@ -3666,7 +3656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Streets Supplement | 240403 | [240403-urban-flow-streets-supplement.json](./240403-urban-flow-streets-supplement.json) |
 | Urban Flow: Summer Edition | 256021 | [256021-urban-flow-summer-edition.json](./256021-urban-flow-summer-edition.json) |
 | Urban Flow: Supreme Edition | 320671 | [320671-urban-flow-supreme-edition.json](./320671-urban-flow-supreme-edition.json) |
-| Urban Flow: Throne Edition | 409985 | [409985-urban-flow-throne-edition.json](./409985-urban-flow-throne-edition.json) |
 | Urban Flow: Ultimate DLC Pack | 256019 | [256019-urban-flow-ultimate-dlc-pack.json](./256019-urban-flow-ultimate-dlc-pack.json) |
 | Urban Flow: Winter Expansion Pack | 238353 | [238353-urban-flow-winter-expansion-pack.json](./238353-urban-flow-winter-expansion-pack.json) |
 | Urban Flow: Winter Extended Edition | 222190 | [222190-urban-flow-winter-extended-edition.json](./222190-urban-flow-winter-extended-edition.json) |
@@ -3772,7 +3761,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | URLIRL | 394837 | [394837-urlirl.json](./394837-urlirl.json) |
 | UrlX | 350541 | [350541-urlx.json](./350541-urlx.json) |
 | Urmă | 343152 | [343152-urma.json](./343152-urma.json) |
-| Urmels großer Flug | 410090 | [410090-urmels-gro-er-flug.json](./410090-urmels-gro-er-flug.json) |
 | Uro | 111784 | [111784-uro.json](./111784-uro.json) |
 | Uro2 | 125121 | [125121-uro2.json](./125121-uro2.json) |
 | Uroboros | 399020 | [399020-uroboros.json](./399020-uroboros.json) |
@@ -3809,7 +3797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Us Against Aliens | 181033 | [181033-us-against-aliens.json](./181033-us-against-aliens.json) |
 | US Basketball HD | 233060 | [233060-us-basketball-hd.json](./233060-us-basketball-hd.json) |
 | US Bus Simulator 2020 | 188372 | [188372-us-bus-simulator-2020.json](./188372-us-bus-simulator-2020.json) |
-| US Conflict: Tank Battles | 410368 | [410368-us-conflict-tank-battles.json](./410368-us-conflict-tank-battles.json) |
 | Us Five Forever | 394984 | [394984-us-five-forever.json](./394984-us-five-forever.json) |
 | US History: Western Settlement to Modern Day | 70303 | [70303-us-history-western-settlement-to-modern-day.json](./70303-us-history-western-settlement-to-modern-day.json) |
 | US Long Trucks : Road Simulator | 46495 | [46495-us-long-trucks-road-simulator.json](./46495-us-long-trucks-road-simulator.json) |
@@ -3837,7 +3824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | USA Today: Puzzle Craze | 206213 | [206213-usa-today-puzzle-craze.json](./206213-usa-today-puzzle-craze.json) |
 | USA Truck Driving School: Off-road Transport Games | 103690 | [103690-usa-truck-driving-school-off-road-transport-games.json](./103690-usa-truck-driving-school-off-road-transport-games.json) |
 | USA Truck Simulator | 150807 | [150807-usa-truck-simulator.json](./150807-usa-truck-simulator.json) |
-| Usa-Jong: Haja-ou no Fukkatsu | 410409 | [410409-usa-jong-haja-ou-no-fukkatsu.json](./410409-usa-jong-haja-ou-no-fukkatsu.json) |
 | USAC: Code Breach | 211445 | [211445-usac-code-breach.json](./211445-usac-code-breach.json) |
 | UsadaMaze | 384004 | [384004-usadamaze.json](./384004-usadamaze.json) |
 | Usagi | 202342 | [202342-usagi.json](./202342-usagi.json) |
@@ -3993,7 +3979,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utter a Name | 326216 | [326216-utter-a-name.json](./326216-utter-a-name.json) |
 | Utter Inverse | 213415 | [213415-utter-inverse.json](./213415-utter-inverse.json) |
 | Utter Takedown | 244607 | [244607-utter-takedown.json](./244607-utter-takedown.json) |
-| Utterance | 410721 | [410721-utterance.json](./410721-utterance.json) |
 | UTXMP | 403197 | [403197-utxmp.json](./403197-utxmp.json) |
 | Uuno Turhapuro muuttaa maalle | 9074 | [9074-uuno-turhapuro-muuttaa-maalle.json](./9074-uuno-turhapuro-muuttaa-maalle.json) |
 | Uurnog | 27402 | [27402-uurnog.json](./27402-uurnog.json) |
