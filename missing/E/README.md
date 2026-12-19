@@ -1606,7 +1606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Egg Hop | 211509 | [211509-egg-hop.json](./211509-egg-hop.json) |
 | Egg Hunt | 110375 | [110375-egg-hunt.json](./110375-egg-hunt.json) |
 | Egg Hunt | 46846 | [46846-egg-hunt.json](./46846-egg-hunt.json) |
-| Egg Hunt 2026: The Grand Eggspress | 412312 | [412312-egg-hunt-2026-the-grand-eggspress.json](./412312-egg-hunt-2026-the-grand-eggspress.json) |
 | Egg Hunt Truck | 97143 | [97143-egg-hunt-truck.json](./97143-egg-hunt-truck.json) |
 | Egg Hunt VR | 28784 | [28784-egg-hunt-vr.json](./28784-egg-hunt-vr.json) |
 | Egg Journey Pro | 175107 | [175107-egg-journey-pro.json](./175107-egg-journey-pro.json) |
