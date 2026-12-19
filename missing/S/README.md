@@ -18363,7 +18363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solipsis | 391885 | [391885-solipsis.json](./391885-solipsis.json) |
 | Solipsism Reigns | 183434 | [183434-solipsism-reigns.json](./183434-solipsism-reigns.json) |
 | Solipsism Reigns BxG | 259478 | [259478-solipsism-reigns-bxg.json](./259478-solipsism-reigns-bxg.json) |
-| Solipsistic | 409582 | [409582-solipsistic.json](./409582-solipsistic.json) |
 | Solipskier | 76132 | [76132-solipskier.json](./76132-solipskier.json) |
 | Solir | 332529 | [332529-solir.json](./332529-solir.json) |
 | Solis | 213067 | [213067-solis.json](./213067-solis.json) |
