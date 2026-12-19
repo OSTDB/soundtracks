@@ -20991,7 +20991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Source of the Nile: Digital Edition | 293587 | [293587-source-of-the-nile-digital-edition.json](./293587-source-of-the-nile-digital-edition.json) |
 | SourceForts | 129949 | [129949-sourceforts.json](./129949-sourceforts.json) |
 | Sourcelight RPG | 174282 | [174282-sourcelight-rpg.json](./174282-sourcelight-rpg.json) |
-| Sourcevoid Online | 407768 | [407768-sourcevoid-online.json](./407768-sourcevoid-online.json) |
 | SourceWorld | 347416 | [347416-sourceworld.json](./347416-sourceworld.json) |
 | SourceWorlds | 164136 | [164136-sourceworlds.json](./164136-sourceworlds.json) |
 | Sous Raccoon | 366299 | [366299-sous-raccoon.json](./366299-sous-raccoon.json) |
