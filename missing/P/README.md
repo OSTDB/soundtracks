@@ -7044,6 +7044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigeon Hunter | 369121 | [369121-pigeon-hunter.json](./369121-pigeon-hunter.json) |
 | Pigeon in Hurry | 272951 | [272951-pigeon-in-hurry.json](./272951-pigeon-in-hurry.json) |
 | Pigeon Out | 433819 | [433819-pigeon-out.json](./433819-pigeon-out.json) |
+| Pigeon Pals | 436372 | [436372-pigeon-pals.json](./436372-pigeon-pals.json) |
 | Pigeon Phew | 387729 | [387729-pigeon-phew.json](./387729-pigeon-phew.json) |
 | Pigeon Pop | 87728 | [87728-pigeon-pop.json](./87728-pigeon-pop.json) |
 | Pigeon Protocol | 245880 | [245880-pigeon-protocol.json](./245880-pigeon-protocol.json) |
@@ -9068,6 +9069,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Paint: Under The Water | 403421 | [403421-pixel-paint-under-the-water.json](./403421-pixel-paint-under-the-water.json) |
 | Pixel Painter Story | 58618 | [58618-pixel-painter-story.json](./58618-pixel-painter-story.json) |
 | Pixel Panic | 285902 | [285902-pixel-panic.json](./285902-pixel-panic.json) |
+| Pixel Pause: Color by Number | 436467 | [436467-pixel-pause-color-by-number.json](./436467-pixel-pause-color-by-number.json) |
 | Pixel Pegz | 374648 | [374648-pixel-pegz.json](./374648-pixel-pegz.json) |
 | Pixel People | 22178 | [22178-pixel-people.json](./22178-pixel-people.json) |
 | Pixel Petals | 269218 | [269218-pixel-petals.json](./269218-pixel-petals.json) |
@@ -16390,6 +16392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prison Life: Idle Game | 408750 | [408750-prison-life-idle-game.json](./408750-prison-life-idle-game.json) |
 | Prison Loop | 300350 | [300350-prison-loop.json](./300350-prison-loop.json) |
 | Prison Love | 389769 | [389769-prison-love.json](./389769-prison-love.json) |
+| Prison Manager | 436356 | [436356-prison-manager.json](./436356-prison-manager.json) |
 | Prison Manager 2 | 194002 | [194002-prison-manager-2.json](./194002-prison-manager-2.json) |
 | Prison Miners | 333546 | [333546-prison-miners.json](./333546-prison-miners.json) |
 | Prison Notes | 328192 | [328192-prison-notes.json](./328192-prison-notes.json) |
@@ -19636,6 +19639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Purr Bricks | 396012 | [396012-purr-bricks.json](./396012-purr-bricks.json) |
 | Purr Pals | 5110 | [5110-purr-pals.json](./5110-purr-pals.json) |
 | Purr Pals Purrfection | 209375 | [209375-purr-pals-purrfection.json](./209375-purr-pals-purrfection.json) |
+| Purr Pier | 436282 | [436282-purr-pier.json](./436282-purr-pier.json) |
 | Purr-fect Chef: Cats Can Cook | 391993 | [391993-purr-fect-chef-cats-can-cook.json](./391993-purr-fect-chef-cats-can-cook.json) |
 | Purr-suit of Happiness | 348686 | [348686-purr-suit-of-happiness.json](./348686-purr-suit-of-happiness.json) |
 | Purranoia | 385218 | [385218-purranoia.json](./385218-purranoia.json) |
@@ -19669,6 +19673,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Purrgatory | 165363 | [165363-purrgatory.json](./165363-purrgatory.json) |
 | Purrgonia | 326007 | [326007-purrgonia.json](./326007-purrgonia.json) |
 | Purrkour | 122925 | [122925-purrkour.json](./122925-purrkour.json) |
+| Purrmission Denied | 436463 | [436463-purrmission-denied.json](./436463-purrmission-denied.json) |
 | Purrplate | 372987 | [372987-purrplate.json](./372987-purrplate.json) |
 | Purrrfect Love | 204066 | [204066-purrrfect-love.json](./204066-purrrfect-love.json) |
 | Purrrification | 365161 | [365161-purrrification.json](./365161-purrrification.json) |
