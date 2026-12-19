@@ -15099,7 +15099,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Furry 2 | 87807 | [87807-furry-2.json](./87807-furry-2.json) |
 | Furry Adventure Club and the Holy Grail | 312742 | [312742-furry-adventure-club-and-the-holy-grail.json](./312742-furry-adventure-club-and-the-holy-grail.json) |
 | Furry Aim Trainer | 326741 | [326741-furry-aim-trainer.json](./326741-furry-aim-trainer.json) |
-| Furry Aim Trainer 2: Multiplayer Gooning | 407696 | [407696-furry-aim-trainer-2-multiplayer-gooning.json](./407696-furry-aim-trainer-2-multiplayer-gooning.json) |
 | Furry Aim Trainer: Gooning Mode | 326206 | [326206-furry-aim-trainer-gooning-mode.json](./326206-furry-aim-trainer-gooning-mode.json) |
 | Furry Android Hentai | 211767 | [211767-furry-android-hentai.json](./211767-furry-android-hentai.json) |
 | Furry Angel Take In | 380358 | [380358-furry-angel-take-in.json](./380358-furry-angel-take-in.json) |
