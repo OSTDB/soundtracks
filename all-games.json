@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T22:15:56.193Z",
-  "total_soundtracks": 4231,
+  "generated_at": "2026-12-19T22:25:55.429Z",
+  "total_soundtracks": 4232,
   "games": [
     {
       "igdb_id": 292844,
@@ -27973,7 +27973,7 @@
         {
           "album_name": "Meetrix Original Soundtrack, Vol. 1",
           "spotify_url": "https://open.spotify.com/album/41hybKdJrcwdV7rxX8VynI",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/meetrix-original-soundtrack-vol-1/1851815603",
           "album_link_url": ""
         }
       ]
@@ -41691,7 +41691,7 @@
         {
           "album_name": "SOURCEVOID ONLINE - OFFICIAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/0SNojBnlaXR5gXguURbOzl",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sourcevoid-online-official-soundtrack/6805529601",
           "album_link_url": ""
         }
       ]
@@ -45180,6 +45180,20 @@
           "album_name": "Teardown, Rally (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2vMNNyweGd8AEVn4XZtVzE",
           "apple_music_url": "https://music.apple.com/us/album/teardown-rally-original-game-soundtrack/6828771363",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407709,
+      "game_name": "Teardown: Relics of Barkuna",
+      "game_url": "https://ostdb.net/games/teardown-relics-of-barkuna",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a3363087b2fbf7d2bf9c938e",
+      "albums": [
+        {
+          "album_name": "Teardown, Relics of Barkuna (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5b05gllgUmCdyDzXJzGZPr",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
