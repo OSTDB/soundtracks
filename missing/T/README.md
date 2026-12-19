@@ -5964,7 +5964,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Abyss | 237353 | [237353-the-abyss.json](./237353-the-abyss.json) |
 | The Abyss | 239717 | [239717-the-abyss.json](./239717-the-abyss.json) |
 | The Abyss | 379095 | [379095-the-abyss.json](./379095-the-abyss.json) |
-| The Abyss Below | 408981 | [408981-the-abyss-below.json](./408981-the-abyss-below.json) |
 | The Abyss Book | 379097 | [379097-the-abyss-book.json](./379097-the-abyss-book.json) |
 | The Abyss Break | 379098 | [379098-the-abyss-break.json](./379098-the-abyss-break.json) |
 | The Abyss Desire | 342525 | [342525-the-abyss-desire.json](./342525-the-abyss-desire.json) |
