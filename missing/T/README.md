@@ -258,6 +258,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tabula | 376545 | [376545-tabula.json](./376545-tabula.json) |
 | Tabula Rasa | 177739 | [177739-tabula-rasa.json](./177739-tabula-rasa.json) |
 | Tabula Sono | 219563 | [219563-tabula-sono.json](./219563-tabula-sono.json) |
+| Tabulakas II: RogueClicker | 434909 | [434909-tabulakas-ii-rogueclicker.json](./434909-tabulakas-ii-rogueclicker.json) |
 | Tabulakas: The Roguelike Clicker | 433445 | [433445-tabulakas-the-roguelike-clicker.json](./433445-tabulakas-the-roguelike-clicker.json) |
 | Tabulo | 337994 | [337994-tabulo.json](./337994-tabulo.json) |
 | Tabuto | 389340 | [389340-tabuto.json](./389340-tabuto.json) |
@@ -2645,6 +2646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tapestry | 216327 | [216327-tapestry.json](./216327-tapestry.json) |
 | Tapestry | 406224 | [406224-tapestry.json](./406224-tapestry.json) |
 | Tapestry of the Month Before | 180081 | [180081-tapestry-of-the-month-before.json](./180081-tapestry-of-the-month-before.json) |
+| TapeSurfer | 435176 | [435176-tapesurfer.json](./435176-tapesurfer.json) |
 | Tapeworm | 130772 | [130772-tapeworm.json](./130772-tapeworm.json) |
 | Tapeworm Disco Puzzle | 153952 | [153952-tapeworm-disco-puzzle.json](./153952-tapeworm-disco-puzzle.json) |
 | Tapeworm Disco Puzzle | 240978 | [240978-tapeworm-disco-puzzle.json](./240978-tapeworm-disco-puzzle.json) |
@@ -8580,6 +8582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Crypts | 268469 | [268469-the-crypts.json](./268469-the-crypts.json) |
 | The Crypts of Plumbous | 74026 | [74026-the-crypts-of-plumbous.json](./74026-the-crypts-of-plumbous.json) |
 | The Crystal Archer Girl | 295342 | [295342-the-crystal-archer-girl.json](./295342-the-crystal-archer-girl.json) |
+| The Crystal Atelier | 435172 | [435172-the-crystal-atelier.json](./435172-the-crystal-atelier.json) |
 | The Crystal Frog | 317147 | [317147-the-crystal-frog.json](./317147-the-crystal-frog.json) |
 | The Crystal Golem | 152273 | [152273-the-crystal-golem.json](./152273-the-crystal-golem.json) |
 | The Crystal Key | 47063 | [47063-the-crystal-key.json](./47063-the-crystal-key.json) |
@@ -14351,7 +14354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Light of Vertical | 435117 | [435117-the-light-of-vertical.json](./435117-the-light-of-vertical.json) |
 | The Light Prince | 362791 | [362791-the-light-prince.json](./362791-the-light-prince.json) |
 | The Light Remake | 123791 | [123791-the-light-remake.json](./123791-the-light-remake.json) |
-| The Light That Binds Us | 410035 | [410035-the-light-that-binds-us.json](./410035-the-light-that-binds-us.json) |
 | The Light Will Lead You Home | 165375 | [165375-the-light-will-lead-you-home.json](./165375-the-light-will-lead-you-home.json) |
 | The Light: Remastered Edition | 394806 | [394806-the-light-remastered-edition.json](./394806-the-light-remastered-edition.json) |
 | The Lightbringers | 156758 | [156758-the-lightbringers.json](./156758-the-lightbringers.json) |
@@ -23298,6 +23300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Master | 433198 | [433198-tidy-master.json](./433198-tidy-master.json) |
 | Tidy Room | 434842 | [434842-tidy-room.json](./434842-tidy-room.json) |
 | Tidy Tidy | 407034 | [407034-tidy-tidy.json](./407034-tidy-tidy.json) |
+| Tidy Tokens | 435165 | [435165-tidy-tokens.json](./435165-tidy-tokens.json) |
 | Tidy Toys | 364033 | [364033-tidy-toys.json](./364033-tidy-toys.json) |
 | Tidy Up | 406153 | [406153-tidy-up.json](./406153-tidy-up.json) |
 | Tidy Up Christmas Shop | 434539 | [434539-tidy-up-christmas-shop.json](./434539-tidy-up-christmas-shop.json) |
@@ -26245,6 +26248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny the Mole | 322539 | [322539-tiny-the-mole.json](./322539-tiny-the-mole.json) |
 | Tiny Thief | 7554 | [7554-tiny-thief.json](./7554-tiny-thief.json) |
 | Tiny Thor's Revenge | 30970 | [30970-tiny-thors-revenge.json](./30970-tiny-thors-revenge.json) |
+| Tiny Tidy Rooms | 434976 | [434976-tiny-tidy-rooms.json](./434976-tiny-tidy-rooms.json) |
 | Tiny Tied | 244843 | [244843-tiny-tied.json](./244843-tiny-tied.json) |
 | Tiny Tiles | 205195 | [205195-tiny-tiles.json](./205195-tiny-tiles.json) |
 | Tiny Tim | 312272 | [312272-tiny-tim.json](./312272-tiny-tim.json) |
@@ -27081,6 +27085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tofu Tower | 164296 | [164296-tofu-tower.json](./164296-tofu-tower.json) |
 | Tofu Tower | 249421 | [249421-tofu-tower.json](./249421-tofu-tower.json) |
 | Tofu'Drift | 242629 | [242629-tofudrift.json](./242629-tofudrift.json) |
+| Tofush | 435156 | [435156-tofush.json](./435156-tofush.json) |
 | Toga | 256987 | [256987-toga.json](./256987-toga.json) |
 | Togabito no Senritsu | 222107 | [222107-togabito-no-senritsu.json](./222107-togabito-no-senritsu.json) |
 | Togainu no Chi | 17267 | [17267-togainu-no-chi.json](./17267-togainu-no-chi.json) |
@@ -28875,6 +28880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Total Control | 288583 | [288583-total-control.json](./288583-total-control.json) |
 | Total Control Football | 78782 | [78782-total-control-football.json](./78782-total-control-football.json) |
 | Total Dark | 156834 | [156834-total-dark.json](./156834-total-dark.json) |
+| Total Destruction | 435164 | [435164-total-destruction.json](./435164-total-destruction.json) |
 | Total Domination | 194782 | [194782-total-domination.json](./194782-total-domination.json) |
 | Total Driftin': Touge Dreams | 351713 | [351713-total-driftin-touge-dreams.json](./351713-total-driftin-touge-dreams.json) |
 | Total Drive | 175244 | [175244-total-drive.json](./175244-total-drive.json) |
@@ -31428,6 +31434,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: BR 194 & E94 Railtour Pack | 434540 | [434540-train-sim-world-7-br-194-and-e94-railtour-pack.json](./434540-train-sim-world-7-br-194-and-e94-railtour-pack.json) |
 | Train Sim World 7: BR Class 86/2 & Mk2F Coaches Loco Add-On | 434531 | [434531-train-sim-world-7-br-class-86-2-and-mk2f-coaches-loco-add-on.json](./434531-train-sim-world-7-br-class-86-2-and-mk2f-coaches-loco-add-on.json) |
 | Train Sim World 7: BR Class 90 Electric Freight Loco Add-On | 434383 | [434383-train-sim-world-7-br-class-90-electric-freight-loco-add-on.json](./434383-train-sim-world-7-br-class-90-electric-freight-loco-add-on.json) |
+| Train Sim World 7: Cardiff City Network: Radur & Coryton – Penarth & Bae Caerdydd Route Add-On | 434953 | [434953-train-sim-world-7-cardiff-city-network-radur-and-coryton-penarth-and-bae-caerdydd-route-add-on.json](./434953-train-sim-world-7-cardiff-city-network-radur-and-coryton-penarth-and-bae-caerdydd-route-add-on.json) |
 | Train Sim World 7: Cargo Line Vol. 3 - Intermodal | 434546 | [434546-train-sim-world-7-cargo-line-vol-3-intermodal.json](./434546-train-sim-world-7-cargo-line-vol-3-intermodal.json) |
 | Train Sim World 7: Cargo Line Vol. 4 - Military | 434543 | [434543-train-sim-world-7-cargo-line-vol-4-military.json](./434543-train-sim-world-7-cargo-line-vol-4-military.json) |
 | Train Sim World 7: Cargo Line Vol. 5 - Nuclear | 434517 | [434517-train-sim-world-7-cargo-line-vol-5-nuclear.json](./434517-train-sim-world-7-cargo-line-vol-5-nuclear.json) |
@@ -34275,6 +34282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tribal Jump | 387426 | [387426-tribal-jump.json](./387426-tribal-jump.json) |
 | Tribal Legends | 243491 | [243491-tribal-legends.json](./243491-tribal-legends.json) |
 | Tribal Mania | 377799 | [377799-tribal-mania.json](./377799-tribal-mania.json) |
+| Tribal Mischief | 435171 | [435171-tribal-mischief.json](./435171-tribal-mischief.json) |
 | Tribal Pass | 32646 | [32646-tribal-pass.json](./32646-tribal-pass.json) |
 | Tribal Rage | 78304 | [78304-tribal-rage.json](./78304-tribal-rage.json) |
 | Tribal Ritual | 311913 | [311913-tribal-ritual.json](./311913-tribal-ritual.json) |
