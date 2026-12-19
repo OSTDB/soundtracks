@@ -5418,7 +5418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Show: Wild Edition | 362216 | [362216-pet-show-wild-edition.json](./362216-pet-show-wild-edition.json) |
 | Pet Show: Winter Animals | 353601 | [353601-pet-show-winter-animals.json](./353601-pet-show-winter-animals.json) |
 | Pet Shows | 9736 | [9736-pet-shows.json](./9736-pet-shows.json) |
-| Pet Simulator | 412223 | [412223-pet-simulator.json](./412223-pet-simulator.json) |
 | Pet Soccer | 65105 | [65105-pet-soccer.json](./65105-pet-soccer.json) |
 | Pet Squad Racing | 72397 | [72397-pet-squad-racing.json](./72397-pet-squad-racing.json) |
 | Pet Store Panic | 32789 | [32789-pet-store-panic.json](./32789-pet-store-panic.json) |
