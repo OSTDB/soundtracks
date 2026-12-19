@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T07:35:59.222Z",
-  "total_soundtracks": 4200,
+  "generated_at": "2026-12-19T08:35:55.238Z",
+  "total_soundtracks": 4201,
   "games": [
     {
       "igdb_id": 292844,
@@ -780,6 +780,20 @@
           "album_name": "ACE COMBAT ASSAULT HORIZON LEGACY Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2XPhZxHXhGc8H2OOmcgwoM",
           "apple_music_url": "https://music.apple.com/us/album/ace-combat-assault-horizon-legacy-original-soundtrack/1883606841",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410690,
+      "game_name": "Aces of Avalon",
+      "game_url": "https://ostdb.net/games/aces-of-avalon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273fc584ebfbaad2fd371569fae",
+      "albums": [
+        {
+          "album_name": "Aces of Avalon (The Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3UmwTdAgOl27ffaA5gicJg",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -47521,7 +47535,7 @@
         {
           "album_name": "The One Fish (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4ETbC2fobZnvyotiuH7aUH",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-one-fish-original-game-soundtrack/6800827026",
           "album_link_url": ""
         }
       ]
