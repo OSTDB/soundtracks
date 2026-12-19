@@ -338,7 +338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Fell for Her | 400715 | [400715-i-fell-for-her.json](./400715-i-fell-for-her.json) |
 | I fell from Grace | 51718 | [51718-i-fell-from-grace.json](./51718-i-fell-from-grace.json) |
 | I Fell In Love With A Fantasy Farmer | 296609 | [296609-i-fell-in-love-with-a-fantasy-farmer.json](./296609-i-fell-in-love-with-a-fantasy-farmer.json) |
-| I Fell in Love with the Mentally Unstable Depressed Goth on Campus | 410903 | [410903-i-fell-in-love-with-the-mentally-unstable-depressed-goth-on-campus.json](./410903-i-fell-in-love-with-the-mentally-unstable-depressed-goth-on-campus.json) |
 | I Fetch Rocks | 153351 | [153351-i-fetch-rocks.json](./153351-i-fetch-rocks.json) |
 | i Fishing Fly Fishing Edition | 175564 | [175564-i-fishing-fly-fishing-edition.json](./175564-i-fishing-fly-fishing-edition.json) |
 | i Fishing HD | 90811 | [90811-i-fishing-hd.json](./90811-i-fishing-hd.json) |
@@ -618,7 +617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Walk Among Zombies Vol. 3 | 161519 | [161519-i-walk-among-zombies-vol-3.json](./161519-i-walk-among-zombies-vol-3.json) |
 | I Wani Hug that Gator! | 197078 | [197078-i-wani-hug-that-gator.json](./197078-i-wani-hug-that-gator.json) |
 | I Wanna Ascend | 368702 | [368702-i-wanna-ascend.json](./368702-i-wanna-ascend.json) |
-| I Wanna Ascend | 410116 | [410116-i-wanna-ascend.json](./410116-i-wanna-ascend.json) |
 | I Wanna Be A Game Dev! | 302083 | [302083-i-wanna-be-a-game-dev.json](./302083-i-wanna-be-a-game-dev.json) |
 | I Wanna Be Car | 402635 | [402635-i-wanna-be-car.json](./402635-i-wanna-be-car.json) |
 | I Wanna Be the Boshy | 50286 | [50286-i-wanna-be-the-boshy.json](./50286-i-wanna-be-the-boshy.json) |
@@ -645,7 +643,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wanna Fuck My Mom's Best Friend | 313004 | [313004-i-wanna-fuck-my-moms-best-friend.json](./313004-i-wanna-fuck-my-moms-best-friend.json) |
 | I Wanna Go for a Walk | 381767 | [381767-i-wanna-go-for-a-walk.json](./381767-i-wanna-go-for-a-walk.json) |
 | I Wanna Go Home | 220043 | [220043-i-wanna-go-home.json](./220043-i-wanna-go-home.json) |
-| I Wanna Go Up to the Sky | 410115 | [410115-i-wanna-go-up-to-the-sky.json](./410115-i-wanna-go-up-to-the-sky.json) |
 | I Wanna How Many Bottles of Coke Zero Can Badlands Chug in 3 Minutes? Watch & See! | 210657 | [210657-i-wanna-how-many-bottles-of-coke-zero-can-badlands-chug-in-3-minutes-watch-and-see.json](./210657-i-wanna-how-many-bottles-of-coke-zero-can-badlands-chug-in-3-minutes-watch-and-see.json) |
 | I Wanna Kill Stink Terios | 325193 | [325193-i-wanna-kill-stink-terios.json](./325193-i-wanna-kill-stink-terios.json) |
 | I Wanna Kill the Guy | 80532 | [80532-i-wanna-kill-the-guy.json](./80532-i-wanna-kill-the-guy.json) |
@@ -722,7 +719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Will Become a Swordsman | 284343 | [284343-i-will-become-a-swordsman.json](./284343-i-will-become-a-swordsman.json) |
 | I will Blow up the Earth Muahahahahahahaha!!! | 239565 | [239565-i-will-blow-up-the-earth-muahahahahahahaha.json](./239565-i-will-blow-up-the-earth-muahahahahahahaha.json) |
 | I Will Definitely Be the CEO! | 400969 | [400969-i-will-definitely-be-the-ceo.json](./400969-i-will-definitely-be-the-ceo.json) |
-| I Will Do It Soon Maybe Later Tomorrow | 410682 | [410682-i-will-do-it-soon-maybe-later-tomorrow.json](./410682-i-will-do-it-soon-maybe-later-tomorrow.json) |
 | I Will Drown A Guy | 385891 | [385891-i-will-drown-a-guy.json](./385891-i-will-drown-a-guy.json) |
 | I Will Make You Scared of This Red Box. | 291439 | [291439-i-will-make-you-scared-of-this-red-box.json](./291439-i-will-make-you-scared-of-this-red-box.json) |
 | I Will Never Fall for My Tsundere Classmate, so I Will Just Date a Background Character Instead! | 372598 | [372598-i-will-never-fall-for-my-tsundere-classmate-so-i-will-just-date-a-background-character-instead.json](./372598-i-will-never-fall-for-my-tsundere-classmate-so-i-will-just-date-a-background-character-instead.json) |
@@ -879,7 +875,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I'm Keyboardman | 125720 | [125720-im-keyboardman.json](./125720-im-keyboardman.json) |
 | I'm Late | 223173 | [223173-im-late.json](./223173-im-late.json) |
 | I'm looking for 3024 people | 221069 | [221069-im-looking-for-3024-people.json](./221069-im-looking-for-3024-people.json) |
-| I'm Loopy for Doop Loops!!! | 410684 | [410684-im-loopy-for-doop-loops.json](./410684-im-loopy-for-doop-loops.json) |
 | I'm Lost | 75189 | [75189-im-lost.json](./75189-im-lost.json) |
 | I'm Not a Creep (I Promise) | 288011 | [288011-im-not-a-creep-i-promise.json](./288011-im-not-a-creep-i-promise.json) |
 | I'm Not a Robot | 368175 | [368175-im-not-a-robot.json](./368175-im-not-a-robot.json) |
@@ -1250,7 +1245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Icebreaker: A Viking Voyage | 69454 | [69454-icebreaker-a-viking-voyage.json](./69454-icebreaker-a-viking-voyage.json) |
 | Icebreaker: The Text Adventure | 60175 | [60175-icebreaker-the-text-adventure.json](./60175-icebreaker-the-text-adventure.json) |
 | Icebreakers | 66963 | [66963-icebreakers.json](./66963-icebreakers.json) |
-| Icebroken | 410335 | [410335-icebroken.json](./410335-icebroken.json) |
 | Iceburg | 373525 | [373525-iceburg.json](./373525-iceburg.json) |
 | Icecream Cone Cupcake Baking | 224041 | [224041-icecream-cone-cupcake-baking.json](./224041-icecream-cone-cupcake-baking.json) |
 | Iced Fish | 402441 | [402441-iced-fish.json](./402441-iced-fish.json) |
@@ -1287,8 +1281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Icewords | 186006 | [186006-icewords.json](./186006-icewords.json) |
 | Icey | 25964 | [25964-icey.json](./25964-icey.json) |
 | Icey: Ucey's Awakening | 171943 | [171943-icey-uceys-awakening.json](./171943-icey-uceys-awakening.json) |
-| Icha Icha Steady | 410608 | [410608-icha-icha-steady.json](./410608-icha-icha-steady.json) |
-| Icha x2 Study Yuno: Dear Future | 410609 | [410609-icha-x2-study-yuno-dear-future.json](./410609-icha-x2-study-yuno-dear-future.json) |
 | Icharko | 277255 | [277255-icharko.json](./277255-icharko.json) |
 | iChess Park | 175054 | [175054-ichess-park.json](./175054-ichess-park.json) |
 | Ichido ha Yonde Okitai: Nihon Bungaku 100-sen | 269639 | [269639-ichido-ha-yonde-okitai-nihon-bungaku-100-sen.json](./269639-ichido-ha-yonde-okitai-nihon-bungaku-100-sen.json) |
@@ -1641,7 +1633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Fishing | 280117 | [280117-idle-fishing.json](./280117-idle-fishing.json) |
 | Idle Fishing Tycoon | 212517 | [212517-idle-fishing-tycoon.json](./212517-idle-fishing-tycoon.json) |
 | Idle Fitness Gym Tycoon | 392447 | [392447-idle-fitness-gym-tycoon.json](./392447-idle-fitness-gym-tycoon.json) |
-| Idle Fleet | 410723 | [410723-idle-fleet.json](./410723-idle-fleet.json) |
 | Idle Food Empire Tycoon | 219268 | [219268-idle-food-empire-tycoon.json](./219268-idle-food-empire-tycoon.json) |
 | Idle Frontier | 348573 | [348573-idle-frontier.json](./348573-idle-frontier.json) |
 | Idle Frontier: Tap Town Tycoon | 134287 | [134287-idle-frontier-tap-town-tycoon.json](./134287-idle-frontier-tap-town-tycoon.json) |
@@ -1686,9 +1677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Idle | 366093 | [366093-idle-idle.json](./366093-idle-idle.json) |
 | Idle Idol | 180916 | [180916-idle-idol.json](./180916-idle-idol.json) |
 | Idle Immortal | 409663 | [409663-idle-immortal.json](./409663-idle-immortal.json) |
-| Idle Immortal: Daughter of Fate | 410849 | [410849-idle-immortal-daughter-of-fate.json](./410849-idle-immortal-daughter-of-fate.json) |
-| Idle Immortal: Deluxe Edition | 410846 | [410846-idle-immortal-deluxe-edition.json](./410846-idle-immortal-deluxe-edition.json) |
-| Idle Immortal: Seven-Star Strategist | 410850 | [410850-idle-immortal-seven-star-strategist.json](./410850-idle-immortal-seven-star-strategist.json) |
 | Idle Industries | 159115 | [159115-idle-industries.json](./159115-idle-industries.json) |
 | Idle Industries | 255701 | [255701-idle-industries.json](./255701-idle-industries.json) |
 | Idle Inn Empire | 248255 | [248255-idle-inn-empire.json](./248255-idle-inn-empire.json) |
@@ -1751,7 +1739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Nine Heavens | 294072 | [294072-idle-nine-heavens.json](./294072-idle-nine-heavens.json) |
 | Idle Obelisk Miner | 256567 | [256567-idle-obelisk-miner.json](./256567-idle-obelisk-miner.json) |
 | Idle Ocean Cleaner Eco Tycoon | 247211 | [247211-idle-ocean-cleaner-eco-tycoon.json](./247211-idle-ocean-cleaner-eco-tycoon.json) |
-| Idle Offworld Foundry | 410399 | [410399-idle-offworld-foundry.json](./410399-idle-offworld-foundry.json) |
 | Idle Outpost | 302674 | [302674-idle-outpost.json](./302674-idle-outpost.json) |
 | Idle Paladin | 192181 | [192181-idle-paladin.json](./192181-idle-paladin.json) |
 | Idle Panzer | 165288 | [165288-idle-panzer.json](./165288-idle-panzer.json) |
@@ -2255,7 +2242,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ikemen Live: Koi no Uta wo Kimi ni | 175002 | [175002-ikemen-live-koi-no-uta-wo-kimi-ni.json](./175002-ikemen-live-koi-no-uta-wo-kimi-ni.json) |
 | Ikemen Oukoku Joou to Shinjitsu no Kiss | 229030 | [229030-ikemen-oukoku-joou-to-shinjitsu-no-kiss.json](./229030-ikemen-oukoku-joou-to-shinjitsu-no-kiss.json) |
 | Ikemen Prince: Beauty and Her Beast | 229032 | [229032-ikemen-prince-beauty-and-her-beast.json](./229032-ikemen-prince-beauty-and-her-beast.json) |
-| Ikemen Quest | 410754 | [410754-ikemen-quest.json](./410754-ikemen-quest.json) |
 | Ikemen Rensen: Taira no Kiyomori | 227422 | [227422-ikemen-rensen-taira-no-kiyomori.json](./227422-ikemen-rensen-taira-no-kiyomori.json) |
 | Ikemen Revolution: Love & Magic in Wonderland | 103124 | [103124-ikemen-revolution-love-and-magic-in-wonderland.json](./103124-ikemen-revolution-love-and-magic-in-wonderland.json) |
 | Ikemen Sengoku: Romances Across Time | 145953 | [145953-ikemen-sengoku-romances-across-time.json](./145953-ikemen-sengoku-romances-across-time.json) |
@@ -3233,7 +3219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In The Dark | 343581 | [343581-in-the-dark.json](./343581-in-the-dark.json) |
 | In The Dark | 353904 | [353904-in-the-dark.json](./353904-in-the-dark.json) |
 | In The Dark 2 | 307743 | [307743-in-the-dark-2.json](./307743-in-the-dark-2.json) |
-| In The Dark Collection | 410282 | [410282-in-the-dark-collection.json](./410282-in-the-dark-collection.json) |
 | In the dark forest | 158251 | [158251-in-the-dark-forest.json](./158251-in-the-dark-forest.json) |
 | In the Darkness | 212990 | [212990-in-the-darkness.json](./212990-in-the-darkness.json) |
 | In the Darkness of the Sea | 29559 | [29559-in-the-darkness-of-the-sea.json](./29559-in-the-darkness-of-the-sea.json) |
@@ -3791,7 +3776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indigo Loop | 207570 | [207570-indigo-loop.json](./207570-indigo-loop.json) |
 | Indigo Park: Chapter 2 | 402870 | [402870-indigo-park-chapter-2.json](./402870-indigo-park-chapter-2.json) |
 | Indigo Prohecy: 15th Anniversary Edition | 139933 | [139933-indigo-prohecy-15th-anniversary-edition.json](./139933-indigo-prohecy-15th-anniversary-edition.json) |
-| Indigo Prophecy | 410247 | [410247-indigo-prophecy.json](./410247-indigo-prophecy.json) |
 | Indigo Satellite | 337327 | [337327-indigo-satellite.json](./337327-indigo-satellite.json) |
 | Indika: Deluxe Edition | 380153 | [380153-indika-deluxe-edition.json](./380153-indika-deluxe-edition.json) |
 | Indirection | 186000 | [186000-indirection.json](./186000-indirection.json) |
@@ -3882,7 +3866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indy y el pollo maldito | 323051 | [323051-indy-y-el-pollo-maldito.json](./323051-indy-y-el-pollo-maldito.json) |
 | IndyCar Racing | 77644 | [77644-indycar-racing.json](./77644-indycar-racing.json) |
 | IndyCar Racing II | 71514 | [71514-indycar-racing-ii.json](./71514-indycar-racing-ii.json) |
-| Indycar Racing: The Game | 410972 | [410972-indycar-racing-the-game.json](./410972-indycar-racing-the-game.json) |
 | IndyCar Series | 5866 | [5866-indycar-series.json](./5866-indycar-series.json) |
 | IndyCar Series 2005 | 23543 | [23543-indycar-series-2005.json](./23543-indycar-series-2005.json) |
 | Indygo | 55632 | [55632-indygo.json](./55632-indygo.json) |
@@ -4426,7 +4409,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Nikki: Encore Season | 375611 | [375611-infinity-nikki-encore-season.json](./375611-infinity-nikki-encore-season.json) |
 | Infinity Nikki: Exploration Season | 334414 | [334414-infinity-nikki-exploration-season.json](./334414-infinity-nikki-exploration-season.json) |
 | Infinity Nikki: Firework Season | 328586 | [328586-infinity-nikki-firework-season.json](./328586-infinity-nikki-firework-season.json) |
-| Infinity Nikki: Golden Dust | 410212 | [410212-infinity-nikki-golden-dust.json](./410212-infinity-nikki-golden-dust.json) |
 | Infinity Nikki: Golden Season | 370959 | [370959-infinity-nikki-golden-season.json](./370959-infinity-nikki-golden-season.json) |
 | Infinity Nikki: Life as a Poem | 383945 | [383945-infinity-nikki-life-as-a-poem.json](./383945-infinity-nikki-life-as-a-poem.json) |
 | Infinity Nikki: Playful Season | 348488 | [348488-infinity-nikki-playful-season.json](./348488-infinity-nikki-playful-season.json) |
@@ -5338,7 +5320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intellivision Shark! Shark! Gen2 | 61858 | [61858-intellivision-shark-shark-gen2.json](./61858-intellivision-shark-shark-gen2.json) |
 | Intellivision Skiing | 228882 | [228882-intellivision-skiing.json](./228882-intellivision-skiing.json) |
 | Intellivision Sprint | 400125 | [400125-intellivision-sprint.json](./400125-intellivision-sprint.json) |
-| Intelroach | 410013 | [410013-intelroach.json](./410013-intelroach.json) |
 | Intemporel | 132537 | [132537-intemporel.json](./132537-intemporel.json) |
 | Intense Love Shot | 186514 | [186514-intense-love-shot.json](./186514-intense-love-shot.json) |
 | Intense! Miyu-chan and Teacher's Rock-Paper-Scissors Battle! | 340756 | [340756-intense-miyu-chan-and-teachers-rock-paper-scissors-battle.json](./340756-intense-miyu-chan-and-teachers-rock-paper-scissors-battle.json) |
@@ -5401,7 +5382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intergalactic Cage Match | 45373 | [45373-intergalactic-cage-match.json](./45373-intergalactic-cage-match.json) |
 | Intergalactic Cleaning Squad | 382732 | [382732-intergalactic-cleaning-squad.json](./382732-intergalactic-cleaning-squad.json) |
 | Intergalactic Defenders | 340757 | [340757-intergalactic-defenders.json](./340757-intergalactic-defenders.json) |
-| Intergalactic Ecstasy | 411057 | [411057-intergalactic-ecstasy.json](./411057-intergalactic-ecstasy.json) |
 | Intergalactic Galactic Dinosaur Banana | 85537 | [85537-intergalactic-galactic-dinosaur-banana.json](./85537-intergalactic-galactic-dinosaur-banana.json) |
 | Intergalactic Genocide | 240607 | [240607-intergalactic-genocide.json](./240607-intergalactic-genocide.json) |
 | Intergalactic Gus | 109482 | [109482-intergalactic-gus.json](./109482-intergalactic-gus.json) |
@@ -5574,7 +5554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Internet Cafe Mini Games 10 in 1 | 267852 | [267852-internet-cafe-mini-games-10-in-1.json](./267852-internet-cafe-mini-games-10-in-1.json) |
 | Internet Cafe Simulator | 125426 | [125426-internet-cafe-simulator.json](./125426-internet-cafe-simulator.json) |
 | Internet Cafe Simulator 2025 | 324999 | [324999-internet-cafe-simulator-2025.json](./324999-internet-cafe-simulator-2025.json) |
-| Internet Cafe Tycoon | 410715 | [410715-internet-cafe-tycoon.json](./410715-internet-cafe-tycoon.json) |
 | Internet Checkers | 298734 | [298734-internet-checkers.json](./298734-internet-checkers.json) |
 | Internet Checkers | 63071 | [63071-internet-checkers.json](./63071-internet-checkers.json) |
 | Internet City | 231753 | [231753-internet-city.json](./231753-internet-city.json) |
@@ -5801,7 +5780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Eagle's Nest | 12616 | [12616-into-the-eagles-nest.json](./12616-into-the-eagles-nest.json) |
 | Into the Emberlands | 304726 | [304726-into-the-emberlands.json](./304726-into-the-emberlands.json) |
 | Into the Emberlands: Supporter Pack | 321161 | [321161-into-the-emberlands-supporter-pack.json](./321161-into-the-emberlands-supporter-pack.json) |
-| Into the End (Of the World) | 410711 | [410711-into-the-end-of-the-world.json](./410711-into-the-end-of-the-world.json) |
 | Into the Eternal | 167431 | [167431-into-the-eternal.json](./167431-into-the-eternal.json) |
 | Into the Evernight | 356798 | [356798-into-the-evernight.json](./356798-into-the-evernight.json) |
 | Into the Farlands | 226437 | [226437-into-the-farlands.json](./226437-into-the-farlands.json) |
@@ -5940,7 +5918,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inu Dai Suki! | 46604 | [46604-inu-dai-suki.json](./46604-inu-dai-suki.json) |
 | Inu no Osanpo | 169323 | [169323-inu-no-osanpo.json](./169323-inu-no-osanpo.json) |
 | Inu Oh | 245221 | [245221-inu-oh.json](./245221-inu-oh.json) |
-| Inu to Neko, Tokidoki Panda | 410088 | [410088-inu-to-neko-tokidoki-panda.json](./410088-inu-to-neko-tokidoki-panda.json) |
 | Inu: A Glimpse of Infinity | 192860 | [192860-inu-a-glimpse-of-infinity.json](./192860-inu-a-glimpse-of-infinity.json) |
 | Inu's Adventure | 212092 | [212092-inus-adventure.json](./212092-inus-adventure.json) |
 | Inua: A Story in Ice and Time | 159773 | [159773-inua-a-story-in-ice-and-time.json](./159773-inua-a-story-in-ice-and-time.json) |
@@ -6014,7 +5991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invaliens | 155721 | [155721-invaliens.json](./155721-invaliens.json) |
 | Invariance | 236089 | [236089-invariance.json](./236089-invariance.json) |
 | Invariant | 326224 | [326224-invariant.json](./326224-invariant.json) |
-| Invariant | 410973 | [410973-invariant.json](./410973-invariant.json) |
 | Invasão | 299473 | [299473-invasao.json](./299473-invasao.json) |
 | Invaseave | 229525 | [229525-invaseave.json](./229525-invaseave.json) |
 | Invasion | 100298 | [100298-invasion.json](./100298-invasion.json) |
@@ -6173,8 +6149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invincible Vs.: Deluxe Edition | 400037 | [400037-invincible-vs-deluxe-edition.json](./400037-invincible-vs-deluxe-edition.json) |
 | Invincible Vs.: Invincible - Burger Mark Skin | 433851 | [433851-invincible-vs-invincible-burger-mark-skin.json](./433851-invincible-vs-invincible-burger-mark-skin.json) |
 | Invincible Vs.: Love, Immortalized - Skin Bundle | 433849 | [433849-invincible-vs-love-immortalized-skin-bundle.json](./433849-invincible-vs-love-immortalized-skin-bundle.json) |
-| Invincible Vs.: The Immortal - Additional Fighter | 410817 | [410817-invincible-vs-the-immortal-additional-fighter.json](./410817-invincible-vs-the-immortal-additional-fighter.json) |
-| Invincible Vs.: Zero-Suit Mark Cosmetic Skin | 410816 | [410816-invincible-vs-zero-suit-mark-cosmetic-skin.json](./410816-invincible-vs-zero-suit-mark-cosmetic-skin.json) |
 | Invincible: Guarding the Globe | 257102 | [257102-invincible-guarding-the-globe.json](./257102-invincible-guarding-the-globe.json) |
 | Invinco | 39992 | [39992-invinco.json](./39992-invinco.json) |
 | Invirium | 143346 | [143346-invirium.json](./143346-invirium.json) |
@@ -6431,7 +6405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Bramble | 401010 | [401010-iron-bramble.json](./401010-iron-bramble.json) |
 | Iron Brigade | 7668 | [7668-iron-brigade.json](./7668-iron-brigade.json) |
 | Iron Carnage | 368292 | [368292-iron-carnage.json](./368292-iron-carnage.json) |
-| Iron Carrot | 410063 | [410063-iron-carrot.json](./410063-iron-carrot.json) |
 | Iron Cauldron: Guess the Colorblock | 340762 | [340762-iron-cauldron-guess-the-colorblock.json](./340762-iron-cauldron-guess-the-colorblock.json) |
 | Iron Chef | 64456 | [64456-iron-chef.json](./64456-iron-chef.json) |
 | Iron Chef II | 64454 | [64454-iron-chef-ii.json](./64454-iron-chef-ii.json) |
@@ -6473,7 +6446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Front: Liberation 1944 D-Day | 53236 | [53236-iron-front-liberation-1944-d-day.json](./53236-iron-front-liberation-1944-d-day.json) |
 | Iron Frontier | 224787 | [224787-iron-frontier.json](./224787-iron-frontier.json) |
 | Iron Frost | 197030 | [197030-iron-frost.json](./197030-iron-frost.json) |
-| Iron Fuse | 410047 | [410047-iron-fuse.json](./410047-iron-fuse.json) |
 | Iron Grip: Marauders | 50831 | [50831-iron-grip-marauders.json](./50831-iron-grip-marauders.json) |
 | Iron Grip: Warlord | 8720 | [8720-iron-grip-warlord.json](./8720-iron-grip-warlord.json) |
 | Iron Ground | 104188 | [104188-iron-ground.json](./104188-iron-ground.json) |
@@ -6697,7 +6669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Is it Love? Blue Swan Hospital | 116392 | [116392-is-it-love-blue-swan-hospital.json](./116392-is-it-love-blue-swan-hospital.json) |
 | Is It Love? Stories | 133702 | [133702-is-it-love-stories.json](./133702-is-it-love-stories.json) |
 | Is it Love?: Adam | 103110 | [103110-is-it-love-adam.json](./103110-is-it-love-adam.json) |
-| Is it Normal to be Down Bad For My Friend? | 410025 | [410025-is-it-normal-to-be-down-bad-for-my-friend.json](./410025-is-it-normal-to-be-down-bad-for-my-friend.json) |
 | Is it OK to pick up Anomalies at a University? | 301946 | [301946-is-it-ok-to-pick-up-anomalies-at-a-university.json](./301946-is-it-ok-to-pick-up-anomalies-at-a-university.json) |
 | Is It Okay for Me to Live | 321003 | [321003-is-it-okay-for-me-to-live.json](./321003-is-it-okay-for-me-to-live.json) |
 | Is It Possible With Accurate Hitboxes? | 399415 | [399415-is-it-possible-with-accurate-hitboxes.json](./399415-is-it-possible-with-accurate-hitboxes.json) |
@@ -6815,12 +6786,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai: Slow Life | 261796 | [261796-isekai-slow-life.json](./261796-isekai-slow-life.json) |
 | Isekai: Warrior's Kiss | 298997 | [298997-isekai-warriors-kiss.json](./298997-isekai-warriors-kiss.json) |
 | Isekai'd | 265438 | [265438-isekaid.json](./265438-isekaid.json) |
+| IsekaiMMOidle | 434973 | [434973-isekaimmoidle.json](./434973-isekaimmoidle.json) |
 | Isekaing: From Zero to Zero | 323548 | [323548-isekaing-from-zero-to-zero.json](./323548-isekaing-from-zero-to-zero.json) |
 | Isekat: Crushed by a Computer, My Beloved Kitten is Transported to a Fantasy World where its Typing Skills Save the Kingdom! | 346161 | [346161-isekat-crushed-by-a-computer-my-beloved-kitten-is-transported-to-a-fantasy-world-where-its-typing-skills-save-the-kingdom.json](./346161-isekat-crushed-by-a-computer-my-beloved-kitten-is-transported-to-a-fantasy-world-where-its-typing-skills-save-the-kingdom.json) |
 | Isekijima to Nanatsu no Mahou | 398680 | [398680-isekijima-to-nanatsu-no-mahou.json](./398680-isekijima-to-nanatsu-no-mahou.json) |
 | isekizima: Ruins and Tails Journey | 285950 | [285950-isekizima-ruins-and-tails-journey.json](./285950-isekizima-ruins-and-tails-journey.json) |
 | Iselin Saga | 154923 | [154923-iselin-saga.json](./154923-iselin-saga.json) |
-| Isemono | 410422 | [410422-isemono.json](./410422-isemono.json) |
 | ISEPS Idle Particle Simulator | 256524 | [256524-iseps-idle-particle-simulator.json](./256524-iseps-idle-particle-simulator.json) |
 | Iseran: Isekai Rantou | 257675 | [257675-iseran-isekai-rantou.json](./257675-iseran-isekai-rantou.json) |
 | Isernsmith | 382331 | [382331-isernsmith.json](./382331-isernsmith.json) |
