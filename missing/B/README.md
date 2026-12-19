@@ -6689,7 +6689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beggar's Life | 391612 | [391612-beggars-life.json](./391612-beggars-life.json) |
 | Beggar's Paradise | 272061 | [272061-beggars-paradise.json](./272061-beggars-paradise.json) |
 | Beggar's Road | 406195 | [406195-beggars-road.json](./406195-beggars-road.json) |
-| Beghost | 408381 | [408381-beghost.json](./408381-beghost.json) |
 | Begie Ade: A lyric of Lie and Retribution | 153533 | [153533-begie-ade-a-lyric-of-lie-and-retribution.json](./153533-begie-ade-a-lyric-of-lie-and-retribution.json) |
 | Begin | 108131 | [108131-begin.json](./108131-begin.json) |
 | Beginner'sGame | 96643 | [96643-beginnersgame.json](./96643-beginnersgame.json) |
