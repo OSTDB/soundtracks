@@ -6644,6 +6644,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retro First Friday Collection #3 | 186295 | [186295-retro-first-friday-collection-3.json](./186295-retro-first-friday-collection-3.json) |
 | Retro First Friday Collection #4 | 186296 | [186296-retro-first-friday-collection-4.json](./186296-retro-first-friday-collection-4.json) |
 | Retro Fit - Zordak's Revenge | 105756 | [105756-retro-fit-zordaks-revenge.json](./105756-retro-fit-zordaks-revenge.json) |
+| Retro Fix | 434977 | [434977-retro-fix.json](./434977-retro-fix.json) |
 | Retro Force | 45017 | [45017-retro-force.json](./45017-retro-force.json) |
 | Retro Formula 3D | 239226 | [239226-retro-formula-3d.json](./239226-retro-formula-3d.json) |
 | Retro Gadgets | 219688 | [219688-retro-gadgets.json](./219688-retro-gadgets.json) |
@@ -12965,7 +12966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RSDKv4 Decompilation | 202233 | [202233-rsdkv4-decompilation.json](./202233-rsdkv4-decompilation.json) |
 | RSII: Riding Spirits 2 | 137790 | [137790-rsii-riding-spirits-2.json](./137790-rsii-riding-spirits-2.json) |
 | RSSU: Retro Style Soviet Undies | 298065 | [298065-rssu-retro-style-soviet-undies.json](./298065-rssu-retro-style-soviet-undies.json) |
-| RSVP | 410501 | [410501-rsvp.json](./410501-rsvp.json) |
 | RSweeps | 107081 | [107081-rsweeps.json](./107081-rsweeps.json) |
 | RTA Adventure | 407447 | [407447-rta-adventure.json](./407447-rta-adventure.json) |
 | RTA New York Street | 359992 | [359992-rta-new-york-street.json](./359992-rta-new-york-street.json) |
