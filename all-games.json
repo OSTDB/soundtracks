@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T11:25:53.394Z",
-  "total_soundtracks": 4209,
+  "generated_at": "2026-12-19T11:35:58.919Z",
+  "total_soundtracks": 4211,
   "games": [
     {
       "igdb_id": 292844,
@@ -8958,6 +8958,20 @@
           "album_name": "Color Zen (Official Soundtrack) [feat. Steve Woodzell]",
           "spotify_url": "https://open.spotify.com/album/46jqsTHyDZNtNNwRAM7kF3",
           "apple_music_url": "https://music.apple.com/us/album/color-zen-official-soundtrack-feat-steve-woodzell/706020595",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410054,
+      "game_name": "Coloratura",
+      "game_url": "https://ostdb.net/games/coloratura",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273405f97e97eb225163528556a",
+      "albums": [
+        {
+          "album_name": "Coloratura (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/38Oe0p0uNB2St1N3GMQAHV",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -47340,6 +47354,20 @@
           "album_name": "The Legend of Zelda: The Wind Waker - Covers",
           "spotify_url": "https://open.spotify.com/album/2wVI94YhcGv662x7pZ2eec",
           "apple_music_url": "https://music.apple.com/us/album/the-legend-of-zelda-the-wind-waker-covers/1584820029",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410035,
+      "game_name": "The Light That Binds Us",
+      "game_url": "https://ostdb.net/games/the-light-that-binds-us",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b15d973c465a156ac30d2f1c",
+      "albums": [
+        {
+          "album_name": "The Light That Binds Us (Original Game Soundtrack 2026)",
+          "spotify_url": "https://open.spotify.com/album/5PMeISVGtOuN6fTCBaOFkT",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
