@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T17:26:01.353Z",
-  "total_soundtracks": 4220,
+  "generated_at": "2026-12-19T17:35:54.053Z",
+  "total_soundtracks": 4221,
   "games": [
     {
       "igdb_id": 292844,
@@ -31953,6 +31953,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E4%B8%83%E6%97%A5%E4%B8%96%E7%95%8C-original-soundtrack-pt-1/1756061492?uo=4",
           "album_link_url": "https://album.link/i/1756061492"
+        }
+      ]
+    },
+    {
+      "igdb_id": 408765,
+      "game_name": "Once Upon A Card",
+      "game_url": "https://ostdb.net/games/once-upon-a-card",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a4c10eab8202fe353e40d5f7",
+      "albums": [
+        {
+          "album_name": "Once Upon a Card (Original Game Soundtrack 2026)",
+          "spotify_url": "https://open.spotify.com/album/4F05tJ13LvA8Ma1XdfyCaq",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
