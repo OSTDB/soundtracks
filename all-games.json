@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T08:35:55.238Z",
-  "total_soundtracks": 4201,
+  "generated_at": "2026-12-19T09:26:08.269Z",
+  "total_soundtracks": 4205,
   "games": [
     {
       "igdb_id": 292844,
@@ -793,7 +793,7 @@
         {
           "album_name": "Aces of Avalon (The Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3UmwTdAgOl27ffaA5gicJg",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/aces-of-avalon-the-game-soundtrack/1844993712",
           "album_link_url": ""
         }
       ]
@@ -8250,6 +8250,20 @@
           "album_name": "Child of Light",
           "spotify_url": "https://open.spotify.com/album/2Gy2IQbKCWP3ax77OVQk3r",
           "apple_music_url": "https://music.apple.com/us/album/child-of-light/869483221",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410489,
+      "game_name": "ChildMare",
+      "game_url": "https://ostdb.net/games/childmare",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f14765c76d2d3c9e17da6827",
+      "albums": [
+        {
+          "album_name": "Childmare (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0kBT1HvBedaoOPdzeLA7Cp",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -31943,6 +31957,20 @@
       ]
     },
     {
+      "igdb_id": 410495,
+      "game_name": "Only Good Babysitters Go to Heaven",
+      "game_url": "https://ostdb.net/games/only-good-babysitters-go-to-heaven",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ca56156287404a5651853bd3",
+      "albums": [
+        {
+          "album_name": "Only Good Babysitters Go To Heaven (Original game soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6KkqiIrR2ZhUsvOHdVLbFA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17354,
       "game_name": "Only If",
       "game_url": "https://ostdb.net/games/only-if",
@@ -37772,6 +37800,20 @@
           "album_name": "RPG Tycoon (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/16RdS1bOGXLZsjgrJlFGSQ",
           "apple_music_url": "https://music.apple.com/us/album/rpg-tycoon-original-game-soundtrack/1153326393",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410501,
+      "game_name": "RSVP",
+      "game_url": "https://ostdb.net/games/rsvp",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c38a58c2f638783be227609",
+      "albums": [
+        {
+          "album_name": "RSVP (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5sPy0SOeQyuUstoKm2x7Dw",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -51565,6 +51607,20 @@
         {
           "album_name": "Varius Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7BSIoGKFj3DGtpYSexdmMA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 410506,
+      "game_name": "Vecchio Furioso",
+      "game_url": "https://ostdb.net/games/vecchio-furioso",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731a18300403661770d00c6cc4",
+      "albums": [
+        {
+          "album_name": "Vecchio Furioso: เดือดสะท้านทุ่ง (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2zMg3pgAGohPzA4PRHqRt3",
           "apple_music_url": "",
           "album_link_url": ""
         }
