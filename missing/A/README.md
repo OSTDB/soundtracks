@@ -2358,6 +2358,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Above the Sun | 409353 | [409353-above-the-sun.json](./409353-above-the-sun.json) |
 | Above the Waters | 145510 | [145510-above-the-waters.json](./145510-above-the-waters.json) |
 | Above Top Secret | 51996 | [51996-above-top-secret.json](./51996-above-top-secret.json) |
+| Above Water, Below Hell | 436351 | [436351-above-water-below-hell.json](./436351-above-water-below-hell.json) |
 | Above: Colonies of the Mist | 388001 | [388001-above-colonies-of-the-mist.json](./388001-above-colonies-of-the-mist.json) |
 | Above: The Fallen | 68799 | [68799-above-the-fallen.json](./68799-above-the-fallen.json) |
 | ABPA Backgammon | 5653 | [5653-abpa-backgammon.json](./5653-abpa-backgammon.json) |
@@ -8719,6 +8720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Almanaque Recreio | 227215 | [227215-almanaque-recreio.json](./227215-almanaque-recreio.json) |
 | Almania | 377971 | [377971-almania.json](./377971-almania.json) |
 | Almari | 167076 | [167076-almari.json](./167076-almari.json) |
+| Almarti: Trade in the Woods | 436469 | [436469-almarti-trade-in-the-woods.json](./436469-almarti-trade-in-the-woods.json) |
 | Almastriga: Relics of Azathoth | 156618 | [156618-almastriga-relics-of-azathoth.json](./156618-almastriga-relics-of-azathoth.json) |
 | Almazuela Picross | 403877 | [403877-almazuela-picross.json](./403877-almazuela-picross.json) |
 | Almazy | 170077 | [170077-almazy.json](./170077-almazy.json) |
@@ -16871,6 +16873,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashen World | 379451 | [379451-ashen-world.json](./379451-ashen-world.json) |
 | Ashen: Definitive Edition | 165871 | [165871-ashen-definitive-edition.json](./165871-ashen-definitive-edition.json) |
 | Ashen: Nightstorm Isle | 133044 | [133044-ashen-nightstorm-isle.json](./133044-ashen-nightstorm-isle.json) |
+| Ashen's Domain | 436392 | [436392-ashens-domain.json](./436392-ashens-domain.json) |
 | Ashentia Hauntings | 386822 | [386822-ashentia-hauntings.json](./386822-ashentia-hauntings.json) |
 | Ashentia Hauntings 2 | 433797 | [433797-ashentia-hauntings-2.json](./433797-ashentia-hauntings-2.json) |
 | Asher | 184726 | [184726-asher.json](./184726-asher.json) |
