@@ -2820,6 +2820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unmaze | 159363 | [159363-unmaze.json](./159363-unmaze.json) |
 | Unmechanical | 16368 | [16368-unmechanical.json](./16368-unmechanical.json) |
 | Unmechanical: Extended Edition | 20310 | [20310-unmechanical-extended-edition.json](./20310-unmechanical-extended-edition.json) |
+| Unmei ga Kimi no Oya wo Erabu Kimi no Yuujin ha Kimi ga Erabu | 435456 | [435456-unmei-ga-kimi-no-oya-wo-erabu-kimi-no-yuujin-ha-kimi-ga-erabu.json](./435456-unmei-ga-kimi-no-oya-wo-erabu-kimi-no-yuujin-ha-kimi-ga-erabu.json) |
 | Unmemory | 131565 | [131565-unmemory.json](./131565-unmemory.json) |
 | UnMetal | 132312 | [132312-unmetal.json](./132312-unmetal.json) |
 | UnMetal: Collector's Edition | 240034 | [240034-unmetal-collectors-edition.json](./240034-unmetal-collectors-edition.json) |
