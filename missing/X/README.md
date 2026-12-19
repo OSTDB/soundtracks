@@ -54,7 +54,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Booster | 137950 | [137950-x-booster.json](./137950-x-booster.json) |
 | X-Bundle: Windows and Xbox games bundle | 331507 | [331507-x-bundle-windows-and-xbox-games-bundle.json](./331507-x-bundle-windows-and-xbox-games-bundle.json) |
 | X-Car Stunts | 102156 | [102156-x-car-stunts.json](./102156-x-car-stunts.json) |
-| X-Clash | 409603 | [409603-x-clash.json](./409603-x-clash.json) |
 | X-COM Alliance | 85869 | [85869-x-com-alliance.json](./85869-x-com-alliance.json) |
 | X-COM: Apocalypse | 26 | [26-x-com-apocalypse.json](./26-x-com-apocalypse.json) |
 | X-COM: em@il Games | 96507 | [96507-x-com-em-il-games.json](./96507-x-com-em-il-games.json) |
@@ -1110,7 +1109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Sports Arcade: Summer Edition | 205808 | [205808-xtreme-sports-arcade-summer-edition.json](./205808-xtreme-sports-arcade-summer-edition.json) |
 | Xtreme Sports Bundle 2 in 1 | 378839 | [378839-xtreme-sports-bundle-2-in-1.json](./378839-xtreme-sports-bundle-2-in-1.json) |
 | Xtreme Tankz Madness II | 71831 | [71831-xtreme-tankz-madness-ii.json](./71831-xtreme-tankz-madness-ii.json) |
-| Xtreme Traffic Racing | 409310 | [409310-xtreme-traffic-racing.json](./409310-xtreme-traffic-racing.json) |
 | Xtreme Typing | 150660 | [150660-xtreme-typing.json](./150660-xtreme-typing.json) |
 | Xtreme Vertical Racer | 394340 | [394340-xtreme-vertical-racer.json](./394340-xtreme-vertical-racer.json) |
 | Xtreme Wheels | 175475 | [175475-xtreme-wheels.json](./175475-xtreme-wheels.json) |
