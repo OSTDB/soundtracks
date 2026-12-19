@@ -206,8 +206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | F1 24 | 287578 | [287578-f1-24.json](./287578-f1-24.json) |
 | F1 24: Champion Edition | 288653 | [288653-f1-24-champion-edition.json](./288653-f1-24-champion-edition.json) |
 | F1 25 | 336964 | [336964-f1-25.json](./336964-f1-25.json) |
-| F1 25: 2026 Season Edition | 408775 | [408775-f1-25-2026-season-edition.json](./408775-f1-25-2026-season-edition.json) |
-| F1 25: 2026 Season Pack | 408774 | [408774-f1-25-2026-season-pack.json](./408774-f1-25-2026-season-pack.json) |
 | F1 25: Iconic Edition | 337977 | [337977-f1-25-iconic-edition.json](./337977-f1-25-iconic-edition.json) |
 | F1 Career Challenge | 5830 | [5830-f1-career-challenge.json](./5830-f1-career-challenge.json) |
 | F1 Challenge | 95383 | [95383-f1-challenge.json](./95383-f1-challenge.json) |
@@ -640,7 +638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faily Rider | 101534 | [101534-faily-rider.json](./101534-faily-rider.json) |
 | Faily Skater | 90787 | [90787-faily-skater.json](./90787-faily-skater.json) |
 | Faily Tumbler | 90351 | [90351-faily-tumbler.json](./90351-faily-tumbler.json) |
-| Fainara Fantasy | 409049 | [409049-fainara-fantasy.json](./409049-fainara-fantasy.json) |
 | Faint Call | 301699 | [301699-faint-call.json](./301699-faint-call.json) |
 | Fair | 57508 | [57508-fair.json](./57508-fair.json) |
 | Fair and Square | 266068 | [266068-fair-and-square.json](./266068-fair-and-square.json) |
@@ -1545,7 +1542,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | False God | 399172 | [399172-false-god.json](./399172-false-god.json) |
 | False Hero | 275734 | [275734-false-hero.json](./275734-false-hero.json) |
 | False Hope | 323138 | [323138-false-hope.json](./323138-false-hope.json) |
-| False Hope | 408987 | [408987-false-hope.json](./408987-false-hope.json) |
 | False Mall | 311570 | [311570-false-mall.json](./311570-false-mall.json) |
 | False Myth | 132742 | [132742-false-myth.json](./132742-false-myth.json) |
 | False Positive Paradox | 401006 | [401006-false-positive-paradox.json](./401006-false-positive-paradox.json) |
@@ -1812,7 +1808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Family Rush | 101992 | [101992-family-rush.json](./101992-family-rush.json) |
 | Family School | 48767 | [48767-family-school.json](./48767-family-school.json) |
 | Family Secret | 75185 | [75185-family-secret.json](./75185-family-secret.json) |
-| Family Secrets 1: Empty Plate | 409137 | [409137-family-secrets-1-empty-plate.json](./409137-family-secrets-1-empty-plate.json) |
 | Family Slot Car Racing | 67779 | [67779-family-slot-car-racing.json](./67779-family-slot-car-racing.json) |
 | Family Sport | 346056 | [346056-family-sport.json](./346056-family-sport.json) |
 | Family Sport 200 in 1 | 307457 | [307457-family-sport-200-in-1.json](./307457-family-sport-200-in-1.json) |
@@ -3691,7 +3686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fathomless | 280009 | [280009-fathomless.json](./280009-fathomless.json) |
 | Fathoms | 338287 | [338287-fathoms.json](./338287-fathoms.json) |
 | Fatigue | 341613 | [341613-fatigue.json](./341613-fatigue.json) |
-| Fatimopolis | 409636 | [409636-fatimopolis.json](./409636-fatimopolis.json) |
 | Fatman Adventures | 250229 | [250229-fatman-adventures.json](./250229-fatman-adventures.json) |
 | Fatman Simulator | 104871 | [104871-fatman-simulator.json](./104871-fatman-simulator.json) |
 | Fatman: The Caped Consumer | 92951 | [92951-fatman-the-caped-consumer.json](./92951-fatman-the-caped-consumer.json) |
@@ -3820,7 +3814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FCK: Lille Leo Bruger Bolden | 129778 | [129778-fck-lille-leo-bruger-bolden.json](./129778-fck-lille-leo-bruger-bolden.json) |
 | Fcorvus | 377516 | [377516-fcorvus.json](./377516-fcorvus.json) |
 | FD 27: Direct Your Football Club | 402996 | [402996-fd-27-direct-your-football-club.json](./402996-fd-27-direct-your-football-club.json) |
-| FD's Industry Tycoon | 409588 | [409588-fds-industry-tycoon.json](./409588-fds-industry-tycoon.json) |
 | FDNY Firefighter: American Heroes | 206050 | [206050-fdny-firefighter-american-heroes.json](./206050-fdny-firefighter-american-heroes.json) |
 | Fe | 19525 | [19525-fe.json](./19525-fe.json) |
 | Fealty | 175213 | [175213-fealty.json](./175213-fealty.json) |
@@ -3841,7 +3834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fear Corporation | 165767 | [165767-fear-corporation.json](./165767-fear-corporation.json) |
 | Fear Deeps | 435051 | [435051-fear-deeps.json](./435051-fear-deeps.json) |
 | Fear Dog The Bolota Escape | 379159 | [379159-fear-dog-the-bolota-escape.json](./379159-fear-dog-the-bolota-escape.json) |
-| Fear Drive | 408843 | [408843-fear-drive.json](./408843-fear-drive.json) |
 | Fear Effect | 320361 | [320361-fear-effect.json](./320361-fear-effect.json) |
 | Fear Effect | 8600 | [8600-fear-effect.json](./8600-fear-effect.json) |
 | Fear Effect 2: Retro Helix | 375601 | [375601-fear-effect-2-retro-helix.json](./375601-fear-effect-2-retro-helix.json) |
@@ -5608,7 +5600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Fantasy XII: The Zodiac Age - Collector's Edition | 136364 | [136364-final-fantasy-xii-the-zodiac-age-collectors-edition.json](./136364-final-fantasy-xii-the-zodiac-age-collectors-edition.json) |
 | Final Fantasy XII: The Zodiac Age - Limited Steelbook Edition | 136173 | [136173-final-fantasy-xii-the-zodiac-age-limited-steelbook-edition.json](./136173-final-fantasy-xii-the-zodiac-age-limited-steelbook-edition.json) |
 | Final Fantasy XIII Trilogy | 112093 | [112093-final-fantasy-xiii-trilogy.json](./112093-final-fantasy-xiii-trilogy.json) |
-| Final Fantasy XIII-2 DLC Bundle Pack | 409709 | [409709-final-fantasy-xiii-2-dlc-bundle-pack.json](./409709-final-fantasy-xiii-2-dlc-bundle-pack.json) |
 | Final Fantasy XIII-2: Collector's Edition | 41834 | [41834-final-fantasy-xiii-2-collectors-edition.json](./41834-final-fantasy-xiii-2-collectors-edition.json) |
 | Final Fantasy XIII-2: Heads or Tails? | 382801 | [382801-final-fantasy-xiii-2-heads-or-tails.json](./382801-final-fantasy-xiii-2-heads-or-tails.json) |
 | Final Fantasy XIII-2: Limited Collector's Edition | 41845 | [41845-final-fantasy-xiii-2-limited-collectors-edition.json](./41845-final-fantasy-xiii-2-limited-collectors-edition.json) |
@@ -5763,7 +5754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Furlong 2 | 355862 | [355862-final-furlong-2.json](./355862-final-furlong-2.json) |
 | Final Fury | 204336 | [204336-final-fury.json](./204336-final-fury.json) |
 | Final Gear | 130494 | [130494-final-gear.json](./130494-final-gear.json) |
-| Final Generation | 409162 | [409162-final-generation.json](./409162-final-generation.json) |
 | Final Goal | 253002 | [253002-final-goal.json](./253002-final-goal.json) |
 | Final Guardian | 233406 | [233406-final-guardian.json](./233406-final-guardian.json) |
 | Final Guardian 2 | 197348 | [197348-final-guardian-2.json](./197348-final-guardian-2.json) |
@@ -6031,7 +6021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Find the Alien | 214325 | [214325-find-the-alien.json](./214325-find-the-alien.json) |
 | Find The Backdoor | 290493 | [290493-find-the-backdoor.json](./290493-find-the-backdoor.json) |
 | Find the Balance | 99881 | [99881-find-the-balance.json](./99881-find-the-balance.json) |
-| Find the Beer | 409198 | [409198-find-the-beer.json](./409198-find-the-beer.json) |
 | Find the Birds | 230912 | [230912-find-the-birds.json](./230912-find-the-birds.json) |
 | Find the Bug | 234076 | [234076-find-the-bug.json](./234076-find-the-bug.json) |
 | Find The Candy | 245645 | [245645-find-the-candy.json](./245645-find-the-candy.json) |
@@ -7459,7 +7448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fishtopia | 346844 | [346844-fishtopia.json](./346844-fishtopia.json) |
 | Fishtopia Tycoon 2 | 101916 | [101916-fishtopia-tycoon-2.json](./101916-fishtopia-tycoon-2.json) |
 | Fishtronomy | 304934 | [304934-fishtronomy.json](./304934-fishtronomy.json) |
-| Fishu | 409120 | [409120-fishu.json](./409120-fishu.json) |
 | FishVerse: Ultimate Fishing | 279140 | [279140-fishverse-ultimate-fishing.json](./279140-fishverse-ultimate-fishing.json) |
 | FishVille | 92386 | [92386-fishville.json](./92386-fishville.json) |
 | FishWitch Halloween | 180971 | [180971-fishwitch-halloween.json](./180971-fishwitch-halloween.json) |
@@ -7810,9 +7798,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Old Toy Factory | 239951 | [239951-five-nights-at-old-toy-factory.json](./239951-five-nights-at-old-toy-factory.json) |
 | Five Nights at Pikachu's | 360770 | [360770-five-nights-at-pikachus.json](./360770-five-nights-at-pikachus.json) |
 | Five Nights At Pingas | 403829 | [403829-five-nights-at-pingas.json](./403829-five-nights-at-pingas.json) |
-| Five Nights at Pingas 3 | 409419 | [409419-five-nights-at-pingas-3.json](./409419-five-nights-at-pingas-3.json) |
 | Five Nights at Pinkie's | 228654 | [228654-five-nights-at-pinkies.json](./228654-five-nights-at-pinkies.json) |
-| Five Nights at PP World Official: Remastered | 409212 | [409212-five-nights-at-pp-world-official-remastered.json](./409212-five-nights-at-pp-world-official-remastered.json) |
 | Five Nights at Raiden's | 327792 | [327792-five-nights-at-raidens.json](./327792-five-nights-at-raidens.json) |
 | Five Nights at Roblox 2 RePartyin | 262219 | [262219-five-nights-at-roblox-2-repartyin.json](./262219-five-nights-at-roblox-2-repartyin.json) |
 | Five Nights at Roner's 2 | 302308 | [302308-five-nights-at-roners-2.json](./302308-five-nights-at-roners-2.json) |
@@ -8401,7 +8387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleapit | 307781 | [307781-fleapit.json](./307781-fleapit.json) |
 | Fleazer | 84024 | [84024-fleazer.json](./84024-fleazer.json) |
 | Fleck | 58420 | [58420-fleck.json](./58420-fleck.json) |
-| Fleck & Grus | 409085 | [409085-fleck-and-grus.json](./409085-fleck-and-grus.json) |
 | Flecto | 407325 | [407325-flecto.json](./407325-flecto.json) |
 | Fled fierce city | 163775 | [163775-fled-fierce-city.json](./163775-fled-fierce-city.json) |
 | Fledge | 225537 | [225537-fledge.json](./225537-fledge.json) |
@@ -8506,7 +8491,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flibbius McDoogle and the Mysterious Flying Machine | 333908 | [333908-flibbius-mcdoogle-and-the-mysterious-flying-machine.json](./333908-flibbius-mcdoogle-and-the-mysterious-flying-machine.json) |
 | Flibble | 64125 | [64125-flibble.json](./64125-flibble.json) |
 | Flibbles | 211253 | [211253-flibbles.json](./211253-flibbles.json) |
-| Flick | 409649 | [409649-flick.json](./409649-flick.json) |
 | Flick Arena | 103998 | [103998-flick-arena.json](./103998-flick-arena.json) |
 | Flick Arena | 104094 | [104094-flick-arena.json](./104094-flick-arena.json) |
 | Flick Ball - Physics Game | 106776 | [106776-flick-ball-physics-game.json](./106776-flick-ball-physics-game.json) |
@@ -8847,7 +8831,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flippy Knife | 91216 | [91216-flippy-knife.json](./91216-flippy-knife.json) |
 | Flippy Uncle | 58436 | [58436-flippy-uncle.json](./58436-flippy-uncle.json) |
 | Flippy's Circus Coins | 70151 | [70151-flippys-circus-coins.json](./70151-flippys-circus-coins.json) |
-| FlipRide Rush | 409526 | [409526-flipride-rush.json](./409526-flipride-rush.json) |
 | Flips: Artemis Fowl | 66667 | [66667-flips-artemis-fowl.json](./66667-flips-artemis-fowl.json) |
 | Flips: Cathy Cassidy | 66668 | [66668-flips-cathy-cassidy.json](./66668-flips-cathy-cassidy.json) |
 | Flips: Enid Blyton - Faraway Tree Stories | 66665 | [66665-flips-enid-blyton-faraway-tree-stories.json](./66665-flips-enid-blyton-faraway-tree-stories.json) |
@@ -8894,7 +8877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flix and Chill | 29418 | [29418-flix-and-chill.json](./29418-flix-and-chill.json) |
 | Flix and Chill 2: Millennials | 44087 | [44087-flix-and-chill-2-millennials.json](./44087-flix-and-chill-2-millennials.json) |
 | Flix the Flea | 10323 | [10323-flix-the-flea.json](./10323-flix-the-flea.json) |
-| Flixfam Abenteuer | 409215 | [409215-flixfam-abenteuer.json](./409215-flixfam-abenteuer.json) |
 | FlixMix | 21410 | [21410-flixmix.json](./21410-flixmix.json) |
 | Flixy Cats | 165034 | [165034-flixy-cats.json](./165034-flixy-cats.json) |
 | Flo Boarding | 47563 | [47563-flo-boarding.json](./47563-flo-boarding.json) |
@@ -9036,7 +9018,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floor Plan Remastered | 273589 | [273589-floor-plan-remastered.json](./273589-floor-plan-remastered.json) |
 | Floor Plan: Hands-On Edition | 55801 | [55801-floor-plan-hands-on-edition.json](./55801-floor-plan-hands-on-edition.json) |
 | Floor X | 323263 | [323263-floor-x.json](./323263-floor-x.json) |
-| Floor404 | 409741 | [409741-floor404.json](./409741-floor404.json) |
 | Floor44 | 213011 | [213011-floor44.json](./213011-floor44.json) |
 | FloorBreaker | 358990 | [358990-floorbreaker.json](./358990-floorbreaker.json) |
 | Floors | 309374 | [309374-floors.json](./309374-floors.json) |
@@ -9053,7 +9034,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floppy Bird | 144085 | [144085-floppy-bird.json](./144085-floppy-bird.json) |
 | Floppy Cat Adventures | 197017 | [197017-floppy-cat-adventures.json](./197017-floppy-cat-adventures.json) |
 | Floppy Cat Bow Golf! | 252981 | [252981-floppy-cat-bow-golf.json](./252981-floppy-cat-bow-golf.json) |
-| Floppy Dick | 408952 | [408952-floppy-dick.json](./408952-floppy-dick.json) |
 | Floppy Disks from Hell | 236946 | [236946-floppy-disks-from-hell.json](./236946-floppy-disks-from-hell.json) |
 | Floppy Fish | 402997 | [402997-floppy-fish.json](./402997-floppy-fish.json) |
 | Floppy Frenzy | 25137 | [25137-floppy-frenzy.json](./25137-floppy-frenzy.json) |
@@ -9912,7 +9892,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fonz | 80064 | [80064-fonz.json](./80064-fonz.json) |
 | Fonzi Fuddy: Ace Defective | 322050 | [322050-fonzi-fuddy-ace-defective.json](./322050-fonzi-fuddy-ace-defective.json) |
 | Foo Foo | 138148 | [138148-foo-foo.json](./138148-foo-foo.json) |
-| Foo Is Missing | 409314 | [409314-foo-is-missing.json](./409314-foo-is-missing.json) |
 | Fooaaahh! | 182451 | [182451-fooaaahh.json](./182451-fooaaahh.json) |
 | Foobar 0 | 176722 | [176722-foobar-0.json](./176722-foobar-0.json) |
 | Foobar Versus the DEA | 178186 | [178186-foobar-versus-the-dea.json](./178186-foobar-versus-the-dea.json) |
@@ -10136,7 +10115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Clash: Soccer | 239441 | [239441-football-clash-soccer.json](./239441-football-clash-soccer.json) |
 | Football Club | 187058 | [187058-football-club.json](./187058-football-club.json) |
 | Football Club 2019-2023 | 282705 | [282705-football-club-2019-2023.json](./282705-football-club-2019-2023.json) |
-| Football Club Builder | 409577 | [409577-football-club-builder.json](./409577-football-club-builder.json) |
 | Football Club Inside | 390711 | [390711-football-club-inside.json](./390711-football-club-inside.json) |
 | Football Club Management 2023 | 214062 | [214062-football-club-management-2023.json](./214062-football-club-management-2023.json) |
 | Football Club Manager 26 Live | 403972 | [403972-football-club-manager-26-live.json](./403972-football-club-manager-26-live.json) |
@@ -10316,7 +10294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football, Tactics & Glory: Football Stars | 170718 | [170718-football-tactics-and-glory-football-stars.json](./170718-football-tactics-and-glory-football-stars.json) |
 | Football, Tactics & Glory: Manager's Journey | 192149 | [192149-football-tactics-and-glory-managers-journey.json](./192149-football-tactics-and-glory-managers-journey.json) |
 | Football, Tactics & Glory: Treble Deluxe Edition | 378754 | [378754-football-tactics-and-glory-treble-deluxe-edition.json](./378754-football-tactics-and-glory-treble-deluxe-edition.json) |
-| Football, Tactics & Glory: World Championship | 409181 | [409181-football-tactics-and-glory-world-championship.json](./409181-football-tactics-and-glory-world-championship.json) |
 | Football: Breakthrough Gaming Arcade | 145489 | [145489-football-breakthrough-gaming-arcade.json](./145489-football-breakthrough-gaming-arcade.json) |
 | Football: The Beautiful Game | 257008 | [257008-football-the-beautiful-game.json](./257008-football-the-beautiful-game.json) |
 | Football: The Hardest Job | 123574 | [123574-football-the-hardest-job.json](./123574-football-the-hardest-job.json) |
@@ -10399,20 +10376,16 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Home | 288687 | [288687-for-home.json](./288687-for-home.json) |
 | For Honor / Tom Clancy's Ghost Recon: Wildlands | 144636 | [144636-for-honor-tom-clancys-ghost-recon-wildlands.json](./144636-for-honor-tom-clancys-ghost-recon-wildlands.json) |
 | For Honor: Afeera Hero | 234539 | [234539-for-honor-afeera-hero.json](./234539-for-honor-afeera-hero.json) |
-| For Honor: Assassin's Creed Shadows Hero Skin Bundle | 408889 | [408889-for-honor-assassins-creed-shadows-hero-skin-bundle.json](./408889-for-honor-assassins-creed-shadows-hero-skin-bundle.json) |
-| For Honor: Assassin's Creed Ultimate Hero Skin Bundle | 409029 | [409029-for-honor-assassins-creed-ultimate-hero-skin-bundle.json](./409029-for-honor-assassins-creed-ultimate-hero-skin-bundle.json) |
 | For Honor: Battle Bundle – Year 8 Season 1 | 297132 | [297132-for-honor-battle-bundle-year-8-season-1.json](./297132-for-honor-battle-bundle-year-8-season-1.json) |
 | For Honor: Black Prior Hero Skin | 237128 | [237128-for-honor-black-prior-hero-skin.json](./237128-for-honor-black-prior-hero-skin.json) |
 | For Honor: Complete Edition | 118695 | [118695-for-honor-complete-edition.json](./118695-for-honor-complete-edition.json) |
 | For Honor: Deluxe Edition | 53036 | [53036-for-honor-deluxe-edition.json](./53036-for-honor-deluxe-edition.json) |
-| For Honor: Eivor Wolf-Kissed – Berserker Hero Skin | 408890 | [408890-for-honor-eivor-wolf-kissed-berserker-hero-skin.json](./408890-for-honor-eivor-wolf-kissed-berserker-hero-skin.json) |
 | For Honor: Ezio Auditore – Peacekeeper Hero Skin | 305765 | [305765-for-honor-ezio-auditore-peacekeeper-hero-skin.json](./305765-for-honor-ezio-auditore-peacekeeper-hero-skin.json) |
 | For Honor: General Zhi - Zhanhu Hero Skin | 367112 | [367112-for-honor-general-zhi-zhanhu-hero-skin.json](./367112-for-honor-general-zhi-zhanhu-hero-skin.json) |
 | For Honor: Gold Edition | 25440 | [25440-for-honor-gold-edition.json](./25440-for-honor-gold-edition.json) |
 | For Honor: Gold Heroes Pack | 305766 | [305766-for-honor-gold-heroes-pack.json](./305766-for-honor-gold-heroes-pack.json) |
 | For Honor: Gryphon Hero | 170438 | [170438-for-honor-gryphon-hero.json](./170438-for-honor-gryphon-hero.json) |
 | For Honor: Gudmundr the Great - Warlord Hero Skin | 367108 | [367108-for-honor-gudmundr-the-great-warlord-hero-skin.json](./367108-for-honor-gudmundr-the-great-warlord-hero-skin.json) |
-| For Honor: Juren - Hero | 408969 | [408969-for-honor-juren-hero.json](./408969-for-honor-juren-hero.json) |
 | For Honor: Khatun - Hero | 367107 | [367107-for-honor-khatun-hero.json](./367107-for-honor-khatun-hero.json) |
 | For Honor: Kyoshin Hero | 170437 | [170437-for-honor-kyoshin-hero.json](./170437-for-honor-kyoshin-hero.json) |
 | For Honor: Lady Saori – Nobushi Hero Skin | 367116 | [367116-for-honor-lady-saori-nobushi-hero-skin.json](./367116-for-honor-lady-saori-nobushi-hero-skin.json) |
@@ -10421,11 +10394,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Honor: Master Katashi - Orochi Hero Skin | 305768 | [305768-for-honor-master-katashi-orochi-hero-skin.json](./305768-for-honor-master-katashi-orochi-hero-skin.json) |
 | For Honor: Medjay Hero | 227337 | [227337-for-honor-medjay-hero.json](./227337-for-honor-medjay-hero.json) |
 | For Honor: Monkey King Hero | 274654 | [274654-for-honor-monkey-king-hero.json](./274654-for-honor-monkey-king-hero.json) |
-| For Honor: Naoe the Swift – Shinobi Hero Skin | 408891 | [408891-for-honor-naoe-the-swift-shinobi-hero-skin.json](./408891-for-honor-naoe-the-swift-shinobi-hero-skin.json) |
 | For Honor: Ocelotl Hero | 259295 | [259295-for-honor-ocelotl-hero.json](./259295-for-honor-ocelotl-hero.json) |
 | For Honor: Pirate Hero | 227338 | [227338-for-honor-pirate-hero.json](./227338-for-honor-pirate-hero.json) |
 | For Honor: Pirate Hero Skin | 241964 | [241964-for-honor-pirate-hero-skin.json](./241964-for-honor-pirate-hero-skin.json) |
-| For Honor: Prince Yi – Tiandi Hero Skin | 408968 | [408968-for-honor-prince-yi-tiandi-hero-skin.json](./408968-for-honor-prince-yi-tiandi-hero-skin.json) |
 | For Honor: Queen Kalliopi Gladiator Hero Skin | 367114 | [367114-for-honor-queen-kalliopi-gladiator-hero-skin.json](./367114-for-honor-queen-kalliopi-gladiator-hero-skin.json) |
 | For Honor: Raider Hero Skin | 227315 | [227315-for-honor-raider-hero-skin.json](./227315-for-honor-raider-hero-skin.json) |
 | For Honor: Season 10 - Sakura | 154723 | [154723-for-honor-season-10-sakura.json](./154723-for-honor-season-10-sakura.json) |
@@ -10454,8 +10425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Honor: Starter Edition | 216232 | [216232-for-honor-starter-edition.json](./216232-for-honor-starter-edition.json) |
 | For Honor: The Crucible Lord – Centurion Hero Skin | 360851 | [360851-for-honor-the-crucible-lord-centurion-hero-skin.json](./360851-for-honor-the-crucible-lord-centurion-hero-skin.json) |
 | For Honor: The Muramasa Blade | 305235 | [305235-for-honor-the-muramasa-blade.json](./305235-for-honor-the-muramasa-blade.json) |
-| For Honor: The Oni's Wrath – Sohei Hero Skin | 408965 | [408965-for-honor-the-onis-wrath-sohei-hero-skin.json](./408965-for-honor-the-onis-wrath-sohei-hero-skin.json) |
-| For Honor: The Scorching Herald – Gryphon Legendary Hero Skin | 408967 | [408967-for-honor-the-scorching-herald-gryphon-legendary-hero-skin.json](./408967-for-honor-the-scorching-herald-gryphon-legendary-hero-skin.json) |
 | For Honor: The Unsung Knight - Warden Hero Skin | 367109 | [367109-for-honor-the-unsung-knight-warden-hero-skin.json](./367109-for-honor-the-unsung-knight-warden-hero-skin.json) |
 | For Honor: The Violet King - Lawbringer Hero Skin | 360852 | [360852-for-honor-the-violet-king-lawbringer-hero-skin.json](./360852-for-honor-the-violet-king-lawbringer-hero-skin.json) |
 | For Honor: The Warrior Prince - Aramusha Hero Skin | 367113 | [367113-for-honor-the-warrior-prince-aramusha-hero-skin.json](./367113-for-honor-the-warrior-prince-aramusha-hero-skin.json) |
@@ -10466,7 +10435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Honor: Virtuosa - Hero | 367117 | [367117-for-honor-virtuosa-hero.json](./367117-for-honor-virtuosa-hero.json) |
 | For Honor: Warmonger Hero | 170436 | [170436-for-honor-warmonger-hero.json](./170436-for-honor-warmonger-hero.json) |
 | For Honor: Warmonger Hero Skin | 345779 | [345779-for-honor-warmonger-hero-skin.json](./345779-for-honor-warmonger-hero-skin.json) |
-| For Honor: Yasuke the Brave – Shugoki Hero Skin | 408963 | [408963-for-honor-yasuke-the-brave-shugoki-hero-skin.json](./408963-for-honor-yasuke-the-brave-shugoki-hero-skin.json) |
 | For Honor: Year 1 - Heroes Bundle | 256746 | [256746-for-honor-year-1-heroes-bundle.json](./256746-for-honor-year-1-heroes-bundle.json) |
 | For Honor: Yokai Banishers - Hero Skin Bundle | 375240 | [375240-for-honor-yokai-banishers-hero-skin-bundle.json](./375240-for-honor-yokai-banishers-hero-skin-bundle.json) |
 | For Honor: Yoshiro the Damned - Orochi Hero Skin | 375239 | [375239-for-honor-yoshiro-the-damned-orochi-hero-skin.json](./375239-for-honor-yoshiro-the-damned-orochi-hero-skin.json) |
@@ -11533,7 +11501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortnite OG: Chapter 1 Season 6 | 381073 | [381073-fortnite-og-chapter-1-season-6.json](./381073-fortnite-og-chapter-1-season-6.json) |
 | Fortnite OG: Chapter 1 Season 7 | 381174 | [381174-fortnite-og-chapter-1-season-7.json](./381174-fortnite-og-chapter-1-season-7.json) |
 | Fortnite OG: Chapter 1 Season 8 | 398281 | [398281-fortnite-og-chapter-1-season-8.json](./398281-fortnite-og-chapter-1-season-8.json) |
-| Fortnite OG: Chapter 1 Season 9 | 409733 | [409733-fortnite-og-chapter-1-season-9.json](./409733-fortnite-og-chapter-1-season-9.json) |
 | Fortnite Reload | 324921 | [324921-fortnite-reload.json](./324921-fortnite-reload.json) |
 | Fortnite: Agency Renegades Pack | 325855 | [325855-fortnite-agency-renegades-pack.json](./325855-fortnite-agency-renegades-pack.json) |
 | Fortnite: Airphoria Pack | 260134 | [260134-fortnite-airphoria-pack.json](./260134-fortnite-airphoria-pack.json) |
@@ -11851,7 +11818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forza Horizon 5: Summer Party | 256985 | [256985-forza-horizon-5-summer-party.json](./256985-forza-horizon-5-summer-party.json) |
 | Forza Horizon 5: VIP | 387371 | [387371-forza-horizon-5-vip.json](./387371-forza-horizon-5-vip.json) |
 | Forza Horizon 5: Welcome Pack | 387369 | [387369-forza-horizon-5-welcome-pack.json](./387369-forza-horizon-5-welcome-pack.json) |
-| Forza Horizon 6 1998 Nissan Skyline Gt-r 40th Anniversary | 409011 | [409011-forza-horizon-6-1998-nissan-skyline-gt-r-40th-anniversary.json](./409011-forza-horizon-6-1998-nissan-skyline-gt-r-40th-anniversary.json) |
 | Forza Horizon 6: 1990 Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC | 402245 | [402245-forza-horizon-6-1990-nissan-12-skyline-gt-r-bnr32-gr-a-jtc.json](./402245-forza-horizon-6-1990-nissan-12-skyline-gt-r-bnr32-gr-a-jtc.json) |
 | Forza Horizon 6: Deluxe Edition | 386816 | [386816-forza-horizon-6-deluxe-edition.json](./386816-forza-horizon-6-deluxe-edition.json) |
 | Forza Horizon 6: Italian Passion Car Pack | 402244 | [402244-forza-horizon-6-italian-passion-car-pack.json](./402244-forza-horizon-6-italian-passion-car-pack.json) |
@@ -11983,7 +11949,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foundations | 382131 | [382131-foundations.json](./382131-foundations.json) |
 | Founder of the Final Cult | 309175 | [309175-founder-of-the-final-cult.json](./309175-founder-of-the-final-cult.json) |
 | Founders' Fortune | 120455 | [120455-founders-fortune.json](./120455-founders-fortune.json) |
-| Founding Paws: How America Began | 409525 | [409525-founding-paws-how-america-began.json](./409525-founding-paws-how-america-began.json) |
 | Foundland City Builders | 390124 | [390124-foundland-city-builders.json](./390124-foundland-city-builders.json) |
 | Foundling's Puzzle | 434423 | [434423-foundlings-puzzle.json](./434423-foundlings-puzzle.json) |
 | Foundlings | 350439 | [350439-foundlings.json](./350439-foundlings.json) |
@@ -12213,7 +12178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foxy Land | 341734 | [341734-foxy-land.json](./341734-foxy-land.json) |
 | Foxy Land 2 | 215554 | [215554-foxy-land-2.json](./215554-foxy-land-2.json) |
 | Foxy Tales | 276674 | [276674-foxy-tales.json](./276674-foxy-tales.json) |
-| Foxy the First Steps | 409412 | [409412-foxy-the-first-steps.json](./409412-foxy-the-first-steps.json) |
 | Foxy Trouble | 374444 | [374444-foxy-trouble.json](./374444-foxy-trouble.json) |
 | Foxy's Adventure | 159893 | [159893-foxys-adventure.json](./159893-foxys-adventure.json) |
 | Foxy's Coin Hunt | 235301 | [235301-foxys-coin-hunt.json](./235301-foxys-coin-hunt.json) |
@@ -12406,7 +12370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fragment | 310980 | [310980-fragment.json](./310980-fragment.json) |
 | Fragment | 371153 | [371153-fragment.json](./371153-fragment.json) |
 | Fragment | 381506 | [381506-fragment.json](./381506-fragment.json) |
-| Fragment Collapse | 409678 | [409678-fragment-collapse.json](./409678-fragment-collapse.json) |
 | Fragment Hunter | 101725 | [101725-fragment-hunter.json](./101725-fragment-hunter.json) |
 | Fragment Hunters | 213009 | [213009-fragment-hunters.json](./213009-fragment-hunters.json) |
 | Fragment of CISCD | 244357 | [244357-fragment-of-ciscd.json](./244357-fragment-of-ciscd.json) |
@@ -12576,7 +12539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frankie's FunClub | 340244 | [340244-frankies-funclub.json](./340244-frankies-funclub.json) |
 | Franklin the Turtle | 49400 | [49400-franklin-the-turtle.json](./49400-franklin-the-turtle.json) |
 | Franklin the Turtle Learns Math | 289742 | [289742-franklin-the-turtle-learns-math.json](./289742-franklin-the-turtle-learns-math.json) |
-| Franklin's Activity Center | 409777 | [409777-franklins-activity-center.json](./409777-franklins-activity-center.json) |
 | Franklin's Great Adventures | 48044 | [48044-franklins-great-adventures.json](./48044-franklins-great-adventures.json) |
 | FranknJohn | 17506 | [17506-franknjohn.json](./17506-franknjohn.json) |
 | Franko: The Crazy Revenge | 46996 | [46996-franko-the-crazy-revenge.json](./46996-franko-the-crazy-revenge.json) |
@@ -12824,8 +12786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Free Rider Lite | 350924 | [350924-free-rider-lite.json](./350924-free-rider-lite.json) |
 | Free Road | 99464 | [99464-free-road.json](./99464-free-road.json) |
 | Free Royale | 137976 | [137976-free-royale.json](./137976-free-royale.json) |
-| Free Running | 409046 | [409046-free-running.json](./409046-free-running.json) |
-| Free Running 2 | 409047 | [409047-free-running-2.json](./409047-free-running-2.json) |
 | Free Shot Frenzy | 118538 | [118538-free-shot-frenzy.json](./118538-free-shot-frenzy.json) |
 | Free Skies | 316175 | [316175-free-skies.json](./316175-free-skies.json) |
 | Free Slots Fun Factory | 299573 | [299573-free-slots-fun-factory.json](./299573-free-slots-fun-factory.json) |
@@ -13471,7 +13431,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frobbutt 3D | 379139 | [379139-frobbutt-3d.json](./379139-frobbutt-3d.json) |
 | Frobot | 21763 | [21763-frobot.json](./21763-frobot.json) |
 | Frobozz Magic Support | 217781 | [217781-frobozz-magic-support.json](./217781-frobozz-magic-support.json) |
-| Frocat Puzzles | 409205 | [409205-frocat-puzzles.json](./409205-frocat-puzzles.json) |
 | Frocket | 63807 | [63807-frocket.json](./63807-frocket.json) |
 | Frodoric the Driver | 142689 | [142689-frodoric-the-driver.json](./142689-frodoric-the-driver.json) |
 | Frog | 100997 | [100997-frog.json](./100997-frog.json) |
@@ -13501,7 +13460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Box | 319237 | [319237-frog-box.json](./319237-frog-box.json) |
 | Frog Bridge Scape | 262884 | [262884-frog-bridge-scape.json](./262884-frog-bridge-scape.json) |
 | Frog Clan Official Server 24/7 ZK Map | 395868 | [395868-frog-clan-official-server-24-7-zk-map.json](./395868-frog-clan-official-server-24-7-zk-map.json) |
-| Frog Climb | 409202 | [409202-frog-climb.json](./409202-frog-climb.json) |
 | Frog Climbers | 24925 | [24925-frog-climbers.json](./24925-frog-climbers.json) |
 | Frog Collector: Supporter Pack | 435423 | [435423-frog-collector-supporter-pack.json](./435423-frog-collector-supporter-pack.json) |
 | Frog Corner | 293683 | [293683-frog-corner.json](./293683-frog-corner.json) |
@@ -13574,7 +13532,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Telephone | 407163 | [407163-frog-telephone.json](./407163-frog-telephone.json) |
 | Frog Up! | 390816 | [390816-frog-up.json](./390816-frog-up.json) |
 | Frog Up! | 400664 | [400664-frog-up.json](./400664-frog-up.json) |
-| Frog vs Mural Girl 2: The Back Layer | 409762 | [409762-frog-vs-mural-girl-2-the-back-layer.json](./409762-frog-vs-mural-girl-2-the-back-layer.json) |
 | Frog Wizard Gem Quest | 228993 | [228993-frog-wizard-gem-quest.json](./228993-frog-wizard-gem-quest.json) |
 | Frog World | 313518 | [313518-frog-world.json](./313518-frog-world.json) |
 | Frog X Bird | 55642 | [55642-frog-x-bird.json](./55642-frog-x-bird.json) |
@@ -13675,7 +13632,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frogger: Helmet Chaos | 11481 | [11481-frogger-helmet-chaos.json](./11481-frogger-helmet-chaos.json) |
 | Frogger: Hyper Arcade Edition | 11478 | [11478-frogger-hyper-arcade-edition.json](./11478-frogger-hyper-arcade-edition.json) |
 | Frogger: The Great Quest | 11467 | [11467-frogger-the-great-quest.json](./11467-frogger-the-great-quest.json) |
-| Frogger: Walkable City | 408851 | [408851-frogger-walkable-city.json](./408851-frogger-walkable-city.json) |
 | Frogger's Adventures 2: The Lost Wand | 11468 | [11468-froggers-adventures-2-the-lost-wand.json](./11468-froggers-adventures-2-the-lost-wand.json) |
 | Frogger's Adventures: Temple of the Frog | 6411 | [6411-froggers-adventures-temple-of-the-frog.json](./6411-froggers-adventures-temple-of-the-frog.json) |
 | Frogger's Adventures: The Rescue | 3923 | [3923-froggers-adventures-the-rescue.json](./3923-froggers-adventures-the-rescue.json) |
@@ -14385,7 +14341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FTL Team | 377629 | [377629-ftl-team.json](./377629-ftl-team.json) |
 | FTL: Multiverse | 203369 | [203369-ftl-multiverse.json](./203369-ftl-multiverse.json) |
 | Fu Sha 3: Night Clinic | 405552 | [405552-fu-sha-3-night-clinic.json](./405552-fu-sha-3-night-clinic.json) |
-| Fu-Fu-Chan: Way Up! | 408933 | [408933-fu-fu-chan-way-up.json](./408933-fu-fu-chan-way-up.json) |
 | Fu-un Bakumatsu-den | 71947 | [71947-fu-un-bakumatsu-den.json](./71947-fu-un-bakumatsu-den.json) |
 | Fu-un Shinsengumi | 72428 | [72428-fu-un-shinsengumi.json](./72428-fu-un-shinsengumi.json) |
 | Fu'un Super Combo | 84318 | [84318-fuun-super-combo.json](./84318-fuun-super-combo.json) |
@@ -14862,7 +14817,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fungi | 127590 | [127590-fungi.json](./127590-fungi.json) |
 | Fungi Crossing | 333157 | [333157-fungi-crossing.json](./333157-fungi-crossing.json) |
 | Fungi Fantastico | 333013 | [333013-fungi-fantastico.json](./333013-fungi-fantastico.json) |
-| Fungi Simulator | 409350 | [409350-fungi-simulator.json](./409350-fungi-simulator.json) |
 | Fungiculture | 369906 | [369906-fungiculture.json](./369906-fungiculture.json) |
 | Fungidemi | 407146 | [407146-fungidemi.json](./407146-fungidemi.json) |
 | Fungiman | 207562 | [207562-fungiman.json](./207562-fungiman.json) |
@@ -14985,7 +14939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Funny Farm Animal Jigsaw Puzzle Game for Kids and Toddlers | 165619 | [165619-funny-farm-animal-jigsaw-puzzle-game-for-kids-and-toddlers.json](./165619-funny-farm-animal-jigsaw-puzzle-game-for-kids-and-toddlers.json) |
 | Funny Farm Learning Games for Toddlers and Kids | 295263 | [295263-funny-farm-learning-games-for-toddlers-and-kids.json](./295263-funny-farm-learning-games-for-toddlers-and-kids.json) |
 | Funny Fingers | 99589 | [99589-funny-fingers.json](./99589-funny-fingers.json) |
-| Funny Folks Cafe | 409524 | [409524-funny-folks-cafe.json](./409524-funny-folks-cafe.json) |
 | Funny Football | 287218 | [287218-funny-football.json](./287218-funny-football.json) |
 | Funny Girl | 423686 | [423686-funny-girl.json](./423686-funny-girl.json) |
 | Funny Money | 69644 | [69644-funny-money.json](./69644-funny-money.json) |
