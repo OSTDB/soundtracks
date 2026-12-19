@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T01:40:55.848Z",
-  "total_soundtracks": 4190,
+  "generated_at": "2026-12-19T02:16:01.687Z",
+  "total_soundtracks": 4192,
   "games": [
     {
       "igdb_id": 292844,
@@ -10672,6 +10672,20 @@
           "album_name": "Darwin's Paradox! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4FmdOdOT9eoEnnpdVKWrcc",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412070,
+      "game_name": "Dash n Cry: Bursting",
+      "game_url": "https://ostdb.net/games/dash-n-cry-bursting",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ebe068c6ee39fee2e7cbf09e",
+      "albums": [
+        {
+          "album_name": "Dash n Cry: Bursting (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/25IEz8HLUPfPm84ZcUwljg",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40505,7 +40519,7 @@
         {
           "album_name": "Snap & Print (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6kPiAZyExttPqGVBxNxLTj",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/snap-print-original-game-soundtrack-ep/6848154519",
           "album_link_url": ""
         }
       ]
@@ -41492,6 +41506,20 @@
           "album_name": "Space Quest I+II: The Sarien Encounter + Vohaul's Revenge: Roland MT-32 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0fJa954PznMqCmHBV8jwbe",
           "apple_music_url": "https://music.apple.com/us/album/space-quest-i-ii-the-sarien-encounter-vohauls-revenge/1805934028",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412084,
+      "game_name": "Space Savory",
+      "game_url": "https://ostdb.net/games/space-savory",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27338b78aeaa89d16b366a246c6",
+      "albums": [
+        {
+          "album_name": "Space Savory (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1FYQeRDdCFRejaS4o3DCfW",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
