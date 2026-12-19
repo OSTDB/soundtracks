@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T22:55:55.331Z",
-  "total_soundtracks": 4234,
+  "generated_at": "2026-12-19T23:25:58.726Z",
+  "total_soundtracks": 4235,
   "games": [
     {
       "igdb_id": 292844,
@@ -8999,7 +8999,7 @@
         {
           "album_name": "Color Tanks (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/14qdolv5hXzwpospdBgenK",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/color-tanks-original-game-soundtrack-ep/6840025883",
           "album_link_url": ""
         }
       ]
@@ -17751,6 +17751,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/friday-the-13th-the-game-official-game-soundtrack/1440201796?uo=4",
           "album_link_url": "https://album.link/i/1440201796"
+        }
+      ]
+    },
+    {
+      "igdb_id": 407506,
+      "game_name": "Froggle",
+      "game_url": "https://ostdb.net/games/froggle",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e8fea3a9a9cbec9c5ae3a9c9",
+      "albums": [
+        {
+          "album_name": "FROGGLE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0qxMJ2Hl2UwEhcBDJOByqz",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
