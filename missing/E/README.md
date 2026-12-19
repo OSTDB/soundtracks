@@ -824,6 +824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echo | 388923 | [388923-echo.json](./388923-echo.json) |
 | Echo | 388934 | [388934-echo.json](./388934-echo.json) |
 | Echo | 84104 | [84104-echo.json](./84104-echo.json) |
+| Echo 1986 | 436465 | [436465-echo-1986.json](./436465-echo-1986.json) |
 | Echo 9 | 410936 | [410936-echo-9.json](./410936-echo-9.json) |
 | Echo 91 | 374197 | [374197-echo-91.json](./374197-echo-91.json) |
 | Echo Beach | 178233 | [178233-echo-beach.json](./178233-echo-beach.json) |
@@ -947,6 +948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echoes of Elpis | 310891 | [310891-echoes-of-elpis.json](./310891-echoes-of-elpis.json) |
 | Echoes of Elysium | 295589 | [295589-echoes-of-elysium.json](./295589-echoes-of-elysium.json) |
 | Echoes of Eternea | 65281 | [65281-echoes-of-eternea.json](./65281-echoes-of-eternea.json) |
+| Echoes of Eternity 2 | 436386 | [436386-echoes-of-eternity-2.json](./436386-echoes-of-eternity-2.json) |
 | Echoes of Etheria | 266788 | [266788-echoes-of-etheria.json](./266788-echoes-of-etheria.json) |
 | Echoes of Exile | 311936 | [311936-echoes-of-exile.json](./311936-echoes-of-exile.json) |
 | Echoes of Extinction | 302834 | [302834-echoes-of-extinction.json](./302834-echoes-of-extinction.json) |
@@ -6576,6 +6578,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Esther - Interactive Bible Stories | 87534 | [87534-esther-interactive-bible-stories.json](./87534-esther-interactive-bible-stories.json) |
 | Esther and the Fallen Star | 340594 | [340594-esther-and-the-fallen-star.json](./340594-esther-and-the-fallen-star.json) |
 | Estiah | 126146 | [126146-estiah.json](./126146-estiah.json) |
+| Estigia | 436361 | [436361-estigia.json](./436361-estigia.json) |
 | Estigma | 142497 | [142497-estigma.json](./142497-estigma.json) |
 | Estilhaço | 294922 | [294922-estilhaco.json](./294922-estilhaco.json) |
 | Estiman | 30396 | [30396-estiman.json](./30396-estiman.json) |
