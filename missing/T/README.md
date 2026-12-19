@@ -296,6 +296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taco Cat Jump Game | 96935 | [96935-taco-cat-jump-game.json](./96935-taco-cat-jump-game.json) |
 | Taco Cat Taco | 100759 | [100759-taco-cat-taco.json](./100759-taco-cat-taco.json) |
 | Taco Fiction | 60136 | [60136-taco-fiction.json](./60136-taco-fiction.json) |
+| Taco Fortuna | 436630 | [436630-taco-fortuna.json](./436630-taco-fortuna.json) |
 | Taco Fun | 213229 | [213229-taco-fun.json](./213229-taco-fun.json) |
 | Taco Gun | 99152 | [99152-taco-gun.json](./99152-taco-gun.json) |
 | Taco Joe: Endless Taco Tosser | 268451 | [268451-taco-joe-endless-taco-tosser.json](./268451-taco-joe-endless-taco-tosser.json) |
@@ -754,6 +755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tailside: Cozy Cafe Sim | 296995 | [296995-tailside-cozy-cafe-sim.json](./296995-tailside-cozy-cafe-sim.json) |
 | Tailspin! | 177371 | [177371-tailspin.json](./177371-tailspin.json) |
 | Tailuge Billiards | 409749 | [409749-tailuge-billiards.json](./409749-tailuge-billiards.json) |
+| Tailwhip | 436583 | [436583-tailwhip.json](./436583-tailwhip.json) |
 | Tailwind | 90648 | [90648-tailwind.json](./90648-tailwind.json) |
 | Tailwind: Prologue | 22714 | [22714-tailwind-prologue.json](./22714-tailwind-prologue.json) |
 | Tailwinds | 316298 | [316298-tailwinds.json](./316298-tailwinds.json) |
@@ -2214,6 +2216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TankFall Arena | 406845 | [406845-tankfall-arena.json](./406845-tankfall-arena.json) |
 | Tankfight | 159537 | [159537-tankfight.json](./159537-tankfight.json) |
 | Tankful: Aquarium Shop Simulator | 435313 | [435313-tankful-aquarium-shop-simulator.json](./435313-tankful-aquarium-shop-simulator.json) |
+| Tankgal Saves the World? | 436612 | [436612-tankgal-saves-the-world.json](./436612-tankgal-saves-the-world.json) |
 | TankHead | 324944 | [324944-tankhead.json](./324944-tankhead.json) |
 | TankHero | 254313 | [254313-tankhero.json](./254313-tankhero.json) |
 | Tanki 2.0 | 344902 | [344902-tanki-2-0.json](./344902-tanki-2-0.json) |
@@ -21296,6 +21299,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The World Beyond | 389409 | [389409-the-world-beyond.json](./389409-the-world-beyond.json) |
 | The World Eater & Probiotic Hero Dungeon of Roguelike | 334613 | [334613-the-world-eater-and-probiotic-hero-dungeon-of-roguelike.json](./334613-the-world-eater-and-probiotic-hero-dungeon-of-roguelike.json) |
 | The World End Eclipse | 13546 | [13546-the-world-end-eclipse.json](./13546-the-world-end-eclipse.json) |
+| The World Ends in 3 Seconds | 436611 | [436611-the-world-ends-in-3-seconds.json](./436611-the-world-ends-in-3-seconds.json) |
 | The World Ends in Ohio | 333146 | [333146-the-world-ends-in-ohio.json](./333146-the-world-ends-in-ohio.json) |
 | The World Ends with You | 1343 | [1343-the-world-ends-with-you.json](./1343-the-world-ends-with-you.json) |
 | The World Ends with You: Final Remix | 81143 | [81143-the-world-ends-with-you-final-remix.json](./81143-the-world-ends-with-you-final-remix.json) |
@@ -25516,6 +25520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time of Heroes | 341087 | [341087-time-of-heroes.json](./341087-time-of-heroes.json) |
 | Time of Heroes | 341375 | [341375-time-of-heroes.json](./341375-time-of-heroes.json) |
 | Time of Piracy | 158882 | [158882-time-of-piracy.json](./158882-time-of-piracy.json) |
+| Time of Rats | 436617 | [436617-time-of-rats.json](./436617-time-of-rats.json) |
 | Time of Sorrow | 316606 | [316606-time-of-sorrow.json](./316606-time-of-sorrow.json) |
 | Time of Special Team | 168462 | [168462-time-of-special-team.json](./168462-time-of-special-team.json) |
 | Time of the Clones | 174053 | [174053-time-of-the-clones.json](./174053-time-of-the-clones.json) |
@@ -25989,6 +25994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Bullets | 4146 | [4146-tiny-bullets.json](./4146-tiny-bullets.json) |
 | Tiny Cafe | 319297 | [319297-tiny-cafe.json](./319297-tiny-cafe.json) |
 | Tiny Candy Guardian | 264034 | [264034-tiny-candy-guardian.json](./264034-tiny-candy-guardian.json) |
+| Tiny Caps | 436578 | [436578-tiny-caps.json](./436578-tiny-caps.json) |
 | Tiny Capsule Collector | 404491 | [404491-tiny-capsule-collector.json](./404491-tiny-capsule-collector.json) |
 | Tiny Car | 246598 | [246598-tiny-car.json](./246598-tiny-car.json) |
 | Tiny Car Mess | 276591 | [276591-tiny-car-mess.json](./276591-tiny-car-mess.json) |
@@ -35981,6 +35987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tuk Tuk Race | 248236 | [248236-tuk-tuk-race.json](./248236-tuk-tuk-race.json) |
 | Tuk Tuk Taxi | 272573 | [272573-tuk-tuk-taxi.json](./272573-tuk-tuk-taxi.json) |
 | Tuk Tuk Trials | 109502 | [109502-tuk-tuk-trials.json](./109502-tuk-tuk-trials.json) |
+| Tuk-Tuk Tales | 436582 | [436582-tuk-tuk-tales.json](./436582-tuk-tuk-tales.json) |
 | Tukiyono | 205668 | [205668-tukiyono.json](./205668-tukiyono.json) |
 | Tukki & Champ | 188812 | [188812-tukki-and-champ.json](./188812-tukki-and-champ.json) |
 | Tukoni: Forest Keepers | 141273 | [141273-tukoni-forest-keepers.json](./141273-tukoni-forest-keepers.json) |
