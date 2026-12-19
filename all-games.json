@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T01:15:55.078Z",
-  "total_soundtracks": 4188,
+  "generated_at": "2026-12-19T01:35:58.332Z",
+  "total_soundtracks": 4189,
   "games": [
     {
       "igdb_id": 292844,
@@ -14021,7 +14021,7 @@
         {
           "album_name": "Egg Hunt 2026: The Grand Eggspress (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/28M7SYbdLfq8HFCxkROrpO",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/egg-hunt-2026-the-grand-eggspress-official-game-soundtrack/6795200725",
           "album_link_url": ""
         }
       ]
@@ -40478,6 +40478,20 @@
           "album_name": "Smushi Come Home (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Bj0QqXpGN2oyKpI0I82fO",
           "apple_music_url": "https://music.apple.com/us/album/smushi-come-home-original-game-soundtrack/1763998147",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 412248,
+      "game_name": "Snap & Print",
+      "game_url": "https://ostdb.net/games/snap-and-print",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735334fa2d6264e111c08dfe0f",
+      "albums": [
+        {
+          "album_name": "Snap & Print (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6kPiAZyExttPqGVBxNxLTj",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
