@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T12:35:54.664Z",
-  "total_soundtracks": 4212,
+  "generated_at": "2026-12-19T13:25:54.050Z",
+  "total_soundtracks": 4213,
   "games": [
     {
       "igdb_id": 292844,
@@ -22493,7 +22493,7 @@
         {
           "album_name": "Idle Tides (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2eZA71pJKeUZfzRFrQZrqB",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/idle-tides-original-game-soundtrack/6791803804",
           "album_link_url": ""
         }
       ]
@@ -27960,6 +27960,20 @@
           "album_name": "MemoriaPolis (Original Game Soundtrack), Vol. 1",
           "spotify_url": "https://open.spotify.com/album/6WkAg4umYPJ7pfoJST5ICY",
           "apple_music_url": "https://music.apple.com/us/album/memoriapolis-original-game-soundtrack-vol-1/1761467547",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 409654,
+      "game_name": "Memory of Memorie: A Chill Story",
+      "game_url": "https://ostdb.net/games/memory-of-memorie-a-chill-story",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bff207e02af4efb627dbadf6",
+      "albums": [
+        {
+          "album_name": "Memory of Memorie : A Chill Story ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/3SBPGvS7xGc40VgoAExvPw",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
