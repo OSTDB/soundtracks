@@ -2696,7 +2696,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dash King | 240670 | [240670-dash-king.json](./240670-dash-king.json) |
 | Dash Lamb | 154064 | [154064-dash-lamb.json](./154064-dash-lamb.json) |
 | Dash n Cry | 305709 | [305709-dash-n-cry.json](./305709-dash-n-cry.json) |
-| Dash n Cry: Bursting | 412070 | [412070-dash-n-cry-bursting.json](./412070-dash-n-cry-bursting.json) |
 | Dash N Slash | 332869 | [332869-dash-n-slash.json](./332869-dash-n-slash.json) |
 | Dash of Destruction | 8981 | [8981-dash-of-destruction.json](./8981-dash-of-destruction.json) |
 | Dash or Die | 285441 | [285441-dash-or-die.json](./285441-dash-or-die.json) |
