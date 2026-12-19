@@ -11138,6 +11138,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gt-r Car Simulator | 254184 | [254184-gt-r-car-simulator.json](./254184-gt-r-car-simulator.json) |
 | GT-R Touring | 232412 | [232412-gt-r-touring.json](./232412-gt-r-touring.json) |
 | GTA Long Night | 309592 | [309592-gta-long-night.json](./309592-gta-long-night.json) |
+| GTA San Andreas PS2 Recompiled | 436599 | [436599-gta-san-andreas-ps2-recompiled.json](./436599-gta-san-andreas-ps2-recompiled.json) |
 | GTA: La Heist | 121176 | [121176-gta-la-heist.json](./121176-gta-la-heist.json) |
 | GTA: Rio de Janeiro | 432827 | [432827-gta-rio-de-janeiro.json](./432827-gta-rio-de-janeiro.json) |
 | GtaGuessr | 322025 | [322025-gtaguessr.json](./322025-gtaguessr.json) |
