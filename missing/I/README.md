@@ -2537,6 +2537,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ImageStriker | 200794 | [200794-imagestriker.json](./200794-imagestriker.json) |
 | ImageStriker2 | 230796 | [230796-imagestriker2.json](./230796-imagestriker2.json) |
 | Imagic 1-2-3 | 94495 | [94495-imagic-1-2-3.json](./94495-imagic-1-2-3.json) |
+| Imagical | 435725 | [435725-imagical.json](./435725-imagical.json) |
 | Imagicard: PAW Patrol | 137612 | [137612-imagicard-paw-patrol.json](./137612-imagicard-paw-patrol.json) |
 | Imagicard: Teenage Mutant Ninja Turtles | 137905 | [137905-imagicard-teenage-mutant-ninja-turtles.json](./137905-imagicard-teenage-mutant-ninja-turtles.json) |
 | ImaginAction | 210082 | [210082-imaginaction.json](./210082-imaginaction.json) |
@@ -2688,6 +2689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immersys | 171824 | [171824-immersys.json](./171824-immersys.json) |
 | Immies & Aggies | 40685 | [40685-immies-and-aggies.json](./40685-immies-and-aggies.json) |
 | Imminent | 384346 | [384346-imminent.json](./384346-imminent.json) |
+| Immiscere | 435707 | [435707-immiscere.json](./435707-immiscere.json) |
 | Immoral Quartet | 147316 | [147316-immoral-quartet.json](./147316-immoral-quartet.json) |
 | Immoral Shadows | 236829 | [236829-immoral-shadows.json](./236829-immoral-shadows.json) |
 | Immoral Study Scenario 2: Iijima Yuka | 71616 | [71616-immoral-study-scenario-2-iijima-yuka.json](./71616-immoral-study-scenario-2-iijima-yuka.json) |
@@ -7312,6 +7314,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes Another Two | 434478 | [434478-it-takes-another-two.json](./434478-it-takes-another-two.json) |
 | It Takes Many | 370188 | [370188-it-takes-many.json](./370188-it-takes-many.json) |
 | It Takes One Year To Beat This Game | 339307 | [339307-it-takes-one-year-to-beat-this-game.json](./339307-it-takes-one-year-to-beat-this-game.json) |
+| It Takes Poop | 435730 | [435730-it-takes-poop.json](./435730-it-takes-poop.json) |
 | It Takes the Ball | 151586 | [151586-it-takes-the-ball.json](./151586-it-takes-the-ball.json) |
 | It Takes Three to Tango | 396847 | [396847-it-takes-three-to-tango.json](./396847-it-takes-three-to-tango.json) |
 | It Takes Two | 397436 | [397436-it-takes-two.json](./397436-it-takes-two.json) |
