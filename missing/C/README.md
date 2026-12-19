@@ -19597,6 +19597,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Croc's World Construction Kit (Level Maker) | 88729 | [88729-crocs-world-construction-kit-level-maker.json](./88729-crocs-world-construction-kit-level-maker.json) |
 | Croc's World Run | 115465 | [115465-crocs-world-run.json](./115465-crocs-world-run.json) |
 | CrocApoca!! Crocodile maiden at the End of the World | 133157 | [133157-crocapoca-crocodile-maiden-at-the-end-of-the-world.json](./133157-crocapoca-crocodile-maiden-at-the-end-of-the-world.json) |
+| Crocau | 436366 | [436366-crocau.json](./436366-crocau.json) |
 | Crochet Cavalcade | 235569 | [235569-crochet-cavalcade.json](./235569-crochet-cavalcade.json) |
 | Crock | 184390 | [184390-crock.json](./184390-crock.json) |
 | Crockpot | 306766 | [306766-crockpot.json](./306766-crockpot.json) |
@@ -20082,6 +20083,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown & Capital | 318331 | [318331-crown-and-capital.json](./318331-crown-and-capital.json) |
 | Crown & Cauldron | 184921 | [184921-crown-and-cauldron.json](./184921-crown-and-cauldron.json) |
 | Crown and Adventure | 309573 | [309573-crown-and-adventure.json](./309573-crown-and-adventure.json) |
+| Crown and Clutter: Tidy Up Together | 436383 | [436383-crown-and-clutter-tidy-up-together.json](./436383-crown-and-clutter-tidy-up-together.json) |
 | Crown Champion: Legends of the Arena | 31349 | [31349-crown-champion-legends-of-the-arena.json](./31349-crown-champion-legends-of-the-arena.json) |
 | Crown Claimer | 187528 | [187528-crown-claimer.json](./187528-crown-claimer.json) |
 | Crown Clash | 376370 | [376370-crown-clash.json](./376370-crown-clash.json) |
@@ -23031,6 +23033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cycle Maabou | 375607 | [375607-cycle-maabou.json](./375607-cycle-maabou.json) |
 | Cycle of Carnations | 398797 | [398797-cycle-of-carnations.json](./398797-cycle-of-carnations.json) |
 | Cycle of Cinder | 398628 | [398628-cycle-of-cinder.json](./398628-cycle-of-cinder.json) |
+| Cycle of Echoes | 436352 | [436352-cycle-of-echoes.json](./436352-cycle-of-echoes.json) |
 | Cycle of Eternity: Space Anomaly | 90686 | [90686-cycle-of-eternity-space-anomaly.json](./90686-cycle-of-eternity-space-anomaly.json) |
 | Cycle of Pawmerce | 176803 | [176803-cycle-of-pawmerce.json](./176803-cycle-of-pawmerce.json) |
 | Cycle of Steel | 339360 | [339360-cycle-of-steel.json](./339360-cycle-of-steel.json) |
