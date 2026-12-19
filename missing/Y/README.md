@@ -1002,6 +1002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoobot Vs. Yoonot | 320350 | [320350-yoobot-vs-yoonot.json](./320350-yoobot-vs-yoonot.json) |
 | Yooca: Next Horizon | 369058 | [369058-yooca-next-horizon.json](./369058-yooca-next-horizon.json) |
 | Yooca: Your Life | 390516 | [390516-yooca-your-life.json](./390516-yooca-your-life.json) |
+| Yooka-Laylee and the Impossible Lair: Definitive Edition | 436370 | [436370-yooka-laylee-and-the-impossible-lair-definitive-edition.json](./436370-yooka-laylee-and-the-impossible-lair-definitive-edition.json) |
 | Yooka-Laylee and the Impossible Lair: Digital Deluxe Edition | 154557 | [154557-yooka-laylee-and-the-impossible-lair-digital-deluxe-edition.json](./154557-yooka-laylee-and-the-impossible-lair-digital-deluxe-edition.json) |
 | Yooka-Laylee and the Impossible Lair: Trowzer's Top Tonic Pack | 237816 | [237816-yooka-laylee-and-the-impossible-lair-trowzers-top-tonic-pack.json](./237816-yooka-laylee-and-the-impossible-lair-trowzers-top-tonic-pack.json) |
 | Yooka-Laylee: Buddy Duo Pack | 154556 | [154556-yooka-laylee-buddy-duo-pack.json](./154556-yooka-laylee-buddy-duo-pack.json) |
@@ -1386,6 +1387,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You: The Untold Stories | 106543 | [106543-you-the-untold-stories.json](./106543-you-the-untold-stories.json) |
 | You. Me. Heaven. | 329483 | [329483-you-me-heaven.json](./329483-you-me-heaven.json) |
 | You. Me. Hell. | 329480 | [329480-you-me-hell.json](./329480-you-me-hell.json) |
+| You.Tapes | 436391 | [436391-you-tapes.json](./436391-you-tapes.json) |
 | You’d Be Surprised!? Everyday English Vocabulary Fill-in-the-Blank Quiz | 396869 | [396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json](./396869-you-d-be-surprised-everyday-english-vocabulary-fill-in-the-blank-quiz.json) |
 | You'll Stay Here Forever | 250346 | [250346-youll-stay-here-forever.json](./250346-youll-stay-here-forever.json) |
 | You're a Dad | 318109 | [318109-youre-a-dad.json](./318109-youre-a-dad.json) |
