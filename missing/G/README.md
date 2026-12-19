@@ -5388,6 +5388,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gleylancer | 175816 | [175816-gleylancer.json](./175816-gleylancer.json) |
 | Gleylancer & Gynoug Combo Pack | 286566 | [286566-gleylancer-and-gynoug-combo-pack.json](./286566-gleylancer-and-gynoug-combo-pack.json) |
 | Gli Animotosi e la Macchina Motante | 213625 | [213625-gli-animotosi-e-la-macchina-motante.json](./213625-gli-animotosi-e-la-macchina-motante.json) |
+| Gli Skatenini e le Dune Dorate | 435700 | [435700-gli-skatenini-e-le-dune-dorate.json](./435700-gli-skatenini-e-le-dune-dorate.json) |
+| Gli Straspeed e la StraRace | 435709 | [435709-gli-straspeed-e-la-strarace.json](./435709-gli-straspeed-e-la-strarace.json) |
 | Glib | 40672 | [40672-glib.json](./40672-glib.json) |
 | Glide | 145856 | [145856-glide.json](./145856-glide.json) |
 | Glide Collide | 96927 | [96927-glide-collide.json](./96927-glide-collide.json) |
@@ -10569,6 +10571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grind Stormer | 4420 | [4420-grind-stormer.json](./4420-grind-stormer.json) |
 | Grind Survivors | 361967 | [361967-grind-survivors.json](./361967-grind-survivors.json) |
 | Grind TD | 389987 | [389987-grind-td.json](./389987-grind-td.json) |
+| Grind With Your Friends | 435699 | [435699-grind-with-your-friends.json](./435699-grind-with-your-friends.json) |
 | Grind X Grind | 400552 | [400552-grind-x-grind.json](./400552-grind-x-grind.json) |
 | Grind XR | 434394 | [434394-grind-xr.json](./434394-grind-xr.json) |
 | Grind Zones | 36217 | [36217-grind-zones.json](./36217-grind-zones.json) |
