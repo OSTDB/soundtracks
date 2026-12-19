@@ -867,6 +867,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oel | 62611 | [62611-oel.json](./62611-oel.json) |
 | Oeuf | 375317 | [375317-oeuf.json](./375317-oeuf.json) |
 | Of a Feather | 178515 | [178515-of-a-feather.json](./178515-of-a-feather.json) |
+| Of Angels and Demons | 436627 | [436627-of-angels-and-demons.json](./436627-of-angels-and-demons.json) |
 | Of Ash and Dust | 313253 | [313253-of-ash-and-dust.json](./313253-of-ash-and-dust.json) |
 | Of Ash and Steel | 322389 | [322389-of-ash-and-steel.json](./322389-of-ash-and-steel.json) |
 | Of Blades & Tails | 187655 | [187655-of-blades-and-tails.json](./187655-of-blades-and-tails.json) |
@@ -2197,6 +2198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On the Run | 361697 | [361697-on-the-run.json](./361697-on-the-run.json) |
 | On the Run | 57778 | [57778-on-the-run.json](./57778-on-the-run.json) |
 | On the Run: Rogue Heroes | 285296 | [285296-on-the-run-rogue-heroes.json](./285296-on-the-run-rogue-heroes.json) |
+| On the Spot! Hotpot | 436624 | [436624-on-the-spot-hotpot.json](./436624-on-the-spot-hotpot.json) |
 | On the Stairs | 324035 | [324035-on-the-stairs.json](./324035-on-the-stairs.json) |
 | On The Table | 434567 | [434567-on-the-table.json](./434567-on-the-table.json) |
 | On the Tiles | 54578 | [54578-on-the-tiles.json](./54578-on-the-tiles.json) |
@@ -6030,6 +6032,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overbold | 318728 | [318728-overbold.json](./318728-overbold.json) |
 | Overboss | 214604 | [214604-overboss.json](./214604-overboss.json) |
 | Overbowed | 189098 | [189098-overbowed.json](./189098-overbowed.json) |
+| Overbright | 436597 | [436597-overbright.json](./436597-overbright.json) |
 | Overcast - Walden and the Werewolf | 17228 | [17228-overcast-walden-and-the-werewolf.json](./17228-overcast-walden-and-the-werewolf.json) |
 | Overcast and Light Rain | 185011 | [185011-overcast-and-light-rain.json](./185011-overcast-and-light-rain.json) |
 | Overcat | 373530 | [373530-overcat.json](./373530-overcat.json) |
