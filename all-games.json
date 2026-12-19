@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T13:45:56.931Z",
-  "total_soundtracks": 4214,
+  "generated_at": "2026-12-19T15:15:54.764Z",
+  "total_soundtracks": 4215,
   "games": [
     {
       "igdb_id": 292844,
@@ -27973,7 +27973,7 @@
         {
           "album_name": "Memory of Memorie : A Chill Story ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/3SBPGvS7xGc40VgoAExvPw",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/memory-of-memorie-a-chill-story-original-soundtrack/6809294608",
           "album_link_url": ""
         }
       ]
@@ -40939,7 +40939,7 @@
         {
           "album_name": "Solipsistic (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/12daTsqP9DWhF4E0ydBsYQ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/solipsistic-original-soundtrack/6804737258",
           "album_link_url": ""
         }
       ]
@@ -51818,6 +51818,20 @@
           "album_name": "Vengeful Guardian: Moonrider (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4hbfZuoqN4b2rexeXWYbl2",
           "apple_music_url": "https://music.apple.com/us/album/vengeful-guardian-moonrider-original-game-soundtrack/1672028456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 409262,
+      "game_name": "Venture",
+      "game_url": "https://ostdb.net/games/venture",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27385e523a4938fd6978799df14",
+      "albums": [
+        {
+          "album_name": "Venture (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0a11aI9VnxC3uhUX9Ll0hF",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
