@@ -2262,7 +2262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once Up | 345005 | [345005-once-up.json](./345005-once-up.json) |
 | Once Upon | 398141 | [398141-once-upon.json](./398141-once-upon.json) |
 | Once Upon a Breeze | 163989 | [163989-once-upon-a-breeze.json](./163989-once-upon-a-breeze.json) |
-| Once Upon A Card | 408765 | [408765-once-upon-a-card.json](./408765-once-upon-a-card.json) |
 | Once Upon a Child - Full Stop | 375294 | [375294-once-upon-a-child-full-stop.json](./375294-once-upon-a-child-full-stop.json) |
 | Once Upon a Crime | 73951 | [73951-once-upon-a-crime.json](./73951-once-upon-a-crime.json) |
 | Once Upon a Crime in the West | 118841 | [118841-once-upon-a-crime-in-the-west.json](./118841-once-upon-a-crime-in-the-west.json) |
