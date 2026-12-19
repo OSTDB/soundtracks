@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T20:56:01.599Z",
-  "total_soundtracks": 4227,
+  "generated_at": "2026-12-19T21:36:00.563Z",
+  "total_soundtracks": 4229,
   "games": [
     {
       "igdb_id": 292844,
@@ -7641,6 +7641,20 @@
       ]
     },
     {
+      "igdb_id": 407880,
+      "game_name": "Card City Nights Forever",
+      "game_url": "https://ostdb.net/games/card-city-nights-forever",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27389c13e83612728c409a91142",
+      "albums": [
+        {
+          "album_name": "Card City Nights Forever (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5PL2vq6zdJAulNyURgMzKY",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17752,
       "game_name": "Cargo 3",
       "game_url": "https://ostdb.net/games/cargo-3",
@@ -14051,6 +14065,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/its-no-problem-easy-delivery-co-original-soundtrack-single/1844623248?uo=4",
           "album_link_url": "https://album.link/i/1844623248"
+        }
+      ]
+    },
+    {
+      "igdb_id": 407874,
+      "game_name": "Echoes of Above",
+      "game_url": "https://ostdb.net/games/echoes-of-above",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a588994a60615d7ed202fcc5",
+      "albums": [
+        {
+          "album_name": "Echoes of Above (Original Game Soundtrack 2026)",
+          "spotify_url": "https://open.spotify.com/album/21gvV63mfKqVd40Ltp2vY2",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -31465,7 +31493,7 @@
         {
           "album_name": "Northward (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6rq7oJ0XHgxVnbidTWD8E0",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/northward-original-soundtrack-ep/1541061710",
           "album_link_url": ""
         }
       ]
