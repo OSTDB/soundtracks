@@ -7956,6 +7956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shagster Online 2 | 176812 | [176812-shagster-online-2.json](./176812-shagster-online-2.json) |
 | Shǎguāshì SGB Cūlòu Xīndé | 161597 | [161597-shaguashi-sgb-culou-xinde.json](./161597-shaguashi-sgb-culou-xinde.json) |
 | Shahmaran | 337047 | [337047-shahmaran.json](./337047-shahmaran.json) |
+| ShahPlay | 435710 | [435710-shahplay.json](./435710-shahplay.json) |
 | Shahrzad: The Storyteller | 108378 | [108378-shahrzad-the-storyteller.json](./108378-shahrzad-the-storyteller.json) |
 | Shaiya | 85841 | [85841-shaiya.json](./85841-shaiya.json) |
 | Shajra Namla | 286773 | [286773-shajra-namla.json](./286773-shajra-namla.json) |
@@ -16193,6 +16194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SMH | 277393 | [277393-smh.json](./277393-smh.json) |
 | SMIB: Mission Cure | 157415 | [157415-smib-mission-cure.json](./157415-smib-mission-cure.json) |
 | Smile | 129706 | [129706-smile.json](./129706-smile.json) |
+| Smile and Go! e Stravaganzia sottosopra | 435702 | [435702-smile-and-go-e-stravaganzia-sottosopra.json](./435702-smile-and-go-e-stravaganzia-sottosopra.json) |
 | Smile Dog | 361620 | [361620-smile-dog.json](./361620-smile-dog.json) |
 | Smile For Me | 116851 | [116851-smile-for-me.json](./116851-smile-for-me.json) |
 | Smile For Me: Collector's Edition | 229691 | [229691-smile-for-me-collectors-edition.json](./229691-smile-for-me-collectors-edition.json) |
@@ -20479,6 +20481,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
 | Sort the Teddies | 434847 | [434847-sort-the-teddies.json](./434847-sort-the-teddies.json) |
 | Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
+| Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
 | Sort Tiles | 364023 | [364023-sort-tiles.json](./364023-sort-tiles.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
 | Sorted | 392265 | [392265-sorted.json](./392265-sorted.json) |
@@ -28362,6 +28365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starsation | 150987 | [150987-starsation.json](./150987-starsation.json) |
 | StarSavior | 350191 | [350191-starsavior.json](./350191-starsavior.json) |
 | StarsAway | 291195 | [291195-starsaway.json](./291195-starsaway.json) |
+| StarScoop | 435726 | [435726-starscoop.json](./435726-starscoop.json) |
 | StarScraper | 148405 | [148405-starscraper.json](./148405-starscraper.json) |
 | Starsector | 18349 | [18349-starsector.json](./18349-starsector.json) |
 | Starseed | 150998 | [150998-starseed.json](./150998-starseed.json) |
