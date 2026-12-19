@@ -7464,7 +7464,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northrealm Tribes | 281849 | [281849-northrealm-tribes.json](./281849-northrealm-tribes.json) |
 | NorthStar | 55207 | [55207-northstar.json](./55207-northstar.json) |
 | Northstar Courier | 357367 | [357367-northstar-courier.json](./357367-northstar-courier.json) |
-| Northward | 408026 | [408026-northward.json](./408026-northward.json) |
 | Northwest Fur Trader | 387691 | [387691-northwest-fur-trader.json](./387691-northwest-fur-trader.json) |
 | Northwick | 391972 | [391972-northwick.json](./391972-northwick.json) |
 | Northwind | 190958 | [190958-northwind.json](./190958-northwind.json) |
