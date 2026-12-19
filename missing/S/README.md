@@ -2036,6 +2036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa Claus no Takara-bako | 41250 | [41250-santa-claus-no-takara-bako.json](./41250-santa-claus-no-takara-bako.json) |
 | Santa Claus Saves The Earth | 49237 | [49237-santa-claus-saves-the-earth.json](./49237-santa-claus-saves-the-earth.json) |
 | Santa Claus: Breakthrough Gaming Arcade | 229475 | [229475-santa-claus-breakthrough-gaming-arcade.json](./229475-santa-claus-breakthrough-gaming-arcade.json) |
+| Santa Claws | 436770 | [436770-santa-claws.json](./436770-santa-claws.json) |
 | Santa Clicker Tycoon | 209630 | [209630-santa-clicker-tycoon.json](./209630-santa-clicker-tycoon.json) |
 | Santa Draw Ride | 243725 | [243725-santa-draw-ride.json](./243725-santa-draw-ride.json) |
 | Santa Elena | 348473 | [348473-santa-elena.json](./348473-santa-elena.json) |
@@ -11794,6 +11795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silkroad Origin Mobile | 361403 | [361403-silkroad-origin-mobile.json](./361403-silkroad-origin-mobile.json) |
 | Silkroad Project | 398494 | [398494-silkroad-project.json](./398494-silkroad-project.json) |
 | Silks of Mind | 304502 | [304502-silks-of-mind.json](./304502-silks-of-mind.json) |
+| Silkspoke | 436793 | [436793-silkspoke.json](./436793-silkspoke.json) |
 | Silktrails: Cats in the Grove | 351059 | [351059-silktrails-cats-in-the-grove.json](./351059-silktrails-cats-in-the-grove.json) |
 | Silktrails: Cats in the Grove 2 | 373271 | [373271-silktrails-cats-in-the-grove-2.json](./373271-silktrails-cats-in-the-grove-2.json) |
 | Silky Road | 355565 | [355565-silky-road.json](./355565-silky-road.json) |
@@ -25242,6 +25244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spotter | 110163 | [110163-spotter.json](./110163-spotter.json) |
 | Spotterbot | 340832 | [340832-spotterbot.json](./340832-spotterbot.json) |
 | Spotto! | 80154 | [80154-spotto.json](./80154-spotto.json) |
+| Spotwhim | 436792 | [436792-spotwhim.json](./436792-spotwhim.json) |
 | SPQR: Crime Stories in Ancient Rome | 216524 | [216524-spqr-crime-stories-in-ancient-rome.json](./216524-spqr-crime-stories-in-ancient-rome.json) |
 | SPQR: The Empire's Darkest Hour | 73328 | [73328-spqr-the-empires-darkest-hour.json](./73328-spqr-the-empires-darkest-hour.json) |
 | Spram's Metroid Doom | 142220 | [142220-sprams-metroid-doom.json](./142220-sprams-metroid-doom.json) |
@@ -27498,6 +27501,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starbucks | 378167 | [378167-starbucks.json](./378167-starbucks.json) |
 | Starbug Troopers: The 4 Horseflies of the Apocalypse | 347072 | [347072-starbug-troopers-the-4-horseflies-of-the-apocalypse.json](./347072-starbug-troopers-the-4-horseflies-of-the-apocalypse.json) |
 | Starbump | 377734 | [377734-starbump.json](./377734-starbump.json) |
+| Starbun Island | 436785 | [436785-starbun-island.json](./436785-starbun-island.json) |
 | Starburst Fever Night | 390669 | [390669-starburst-fever-night.json](./390669-starburst-fever-night.json) |
 | Starburst Waterslide Slalom | 191306 | [191306-starburst-waterslide-slalom.json](./191306-starburst-waterslide-slalom.json) |
 | Starbust | 181378 | [181378-starbust.json](./181378-starbust.json) |
@@ -30091,6 +30095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Storage Master | 212483 | [212483-storage-master.json](./212483-storage-master.json) |
 | Storage Warfare | 303220 | [303220-storage-warfare.json](./303220-storage-warfare.json) |
 | Store Crasher | 105574 | [105574-store-crasher.json](./105574-store-crasher.json) |
+| Store Crew Simulator | 436739 | [436739-store-crew-simulator.json](./436739-store-crew-simulator.json) |
 | Store Empire | 332944 | [332944-store-empire.json](./332944-store-empire.json) |
 | Store Galore | 180915 | [180915-store-galore.json](./180915-store-galore.json) |
 | Store It! | 355035 | [355035-store-it.json](./355035-store-it.json) |
@@ -32052,6 +32057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Submachine: FLF | 259983 | [259983-submachine-flf.json](./259983-submachine-flf.json) |
 | Submachine: Future Loop Foundation | 19296 | [19296-submachine-future-loop-foundation.json](./19296-submachine-future-loop-foundation.json) |
 | Submachine: Legacy | 149666 | [149666-submachine-legacy.json](./149666-submachine-legacy.json) |
+| SubMain CoinPusher | 436795 | [436795-submain-coinpusher.json](./436795-submain-coinpusher.json) |
 | Submansion | 334264 | [334264-submansion.json](./334264-submansion.json) |
 | Submarine | 11520 | [11520-submarine.json](./11520-submarine.json) |
 | Submarine | 274867 | [274867-submarine.json](./274867-submarine.json) |
