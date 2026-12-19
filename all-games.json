@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T21:36:00.563Z",
-  "total_soundtracks": 4229,
+  "generated_at": "2026-12-19T22:15:56.193Z",
+  "total_soundtracks": 4231,
   "games": [
     {
       "igdb_id": 292844,
@@ -27965,6 +27965,20 @@
       ]
     },
     {
+      "igdb_id": 407770,
+      "game_name": "Meetrix",
+      "game_url": "https://ostdb.net/games/meetrix",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27350cfe20d92b078c97419d4a1",
+      "albums": [
+        {
+          "album_name": "Meetrix Original Soundtrack, Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/41hybKdJrcwdV7rxX8VynI",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1715,
       "game_name": "Mega Man 2",
       "game_url": "https://ostdb.net/games/mega-man-2",
@@ -41663,6 +41677,20 @@
         {
           "album_name": "Soundfall Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5bZzeJ0rOnhmAhQGLXsqcc",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407768,
+      "game_name": "Sourcevoid Online",
+      "game_url": "https://ostdb.net/games/sourcevoid-online",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d77bbc23b102e244db3c7b40",
+      "albums": [
+        {
+          "album_name": "SOURCEVOID ONLINE - OFFICIAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/0SNojBnlaXR5gXguURbOzl",
           "apple_music_url": "",
           "album_link_url": ""
         }
