@@ -261,7 +261,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack's House | 88314 | [88314-jacks-house.json](./88314-jacks-house.json) |
 | Jack's Labyrinth | 159969 | [159969-jacks-labyrinth.json](./159969-jacks-labyrinth.json) |
 | Jack's Pea | 230694 | [230694-jacks-pea.json](./230694-jacks-pea.json) |
-| Jack's Quest: Akuma Otasuke-tai | 413282 | [413282-jacks-quest-akuma-otasuke-tai.json](./413282-jacks-quest-akuma-otasuke-tai.json) |
 | Jack*Bot | 92155 | [92155-jack-bot.json](./92155-jack-bot.json) |
 | Jackal | 14133 | [14133-jackal.json](./14133-jackal.json) |
 | Jackal | 25334 | [25334-jackal.json](./25334-jackal.json) |
@@ -773,7 +772,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Japan Scenery Disk | 69703 | [69703-japan-scenery-disk.json](./69703-japan-scenery-disk.json) |
 | Japan Stigmatized Property | 357171 | [357171-japan-stigmatized-property.json](./357171-japan-stigmatized-property.json) |
 | Japan Stigmatized Property 2 | 382003 | [382003-japan-stigmatized-property-2.json](./382003-japan-stigmatized-property-2.json) |
-| Japan Stigmatized Property 3 | 412670 | [412670-japan-stigmatized-property-3.json](./412670-japan-stigmatized-property-3.json) |
 | Japan Studio VR Music Festival | 68296 | [68296-japan-studio-vr-music-festival.json](./68296-japan-studio-vr-music-festival.json) |
 | Japan Sumo Cup: Yokozuna vs. Street Fighter | 59468 | [59468-japan-sumo-cup-yokozuna-vs-street-fighter.json](./59468-japan-sumo-cup-yokozuna-vs-street-fighter.json) |
 | Japan Taxi Simulator | 297271 | [297271-japan-taxi-simulator.json](./297271-japan-taxi-simulator.json) |
@@ -889,7 +887,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jarvis | 59383 | [59383-jarvis.json](./59383-jarvis.json) |
 | JASBIAC | 302619 | [302619-jasbiac.json](./302619-jasbiac.json) |
 | Jasei no In: The Serpent's Lust | 269154 | [269154-jasei-no-in-the-serpents-lust.json](./269154-jasei-no-in-the-serpents-lust.json) |
-| Jaseiken Necromancer 2 | 412787 | [412787-jaseiken-necromancer-2.json](./412787-jaseiken-necromancer-2.json) |
 | JASEM: Just Another Shooter with Electronic Music | 29109 | [29109-jasem-just-another-shooter-with-electronic-music.json](./29109-jasem-just-another-shooter-with-electronic-music.json) |
 | JASF: Jane's Advanced Strike Fighters | 7022 | [7022-jasf-janes-advanced-strike-fighters.json](./7022-jasf-janes-advanced-strike-fighters.json) |
 | Jash | 187443 | [187443-jash.json](./187443-jash.json) |
@@ -2540,10 +2537,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Job Interview | 295508 | [295508-job-interview.json](./295508-job-interview.json) |
 | Job Joust | 293226 | [293226-job-joust.json](./293226-job-joust.json) |
 | Job Lozenge | 182626 | [182626-job-lozenge.json](./182626-job-lozenge.json) |
-| Job Simulator: Human Relations | 413169 | [413169-job-simulator-human-relations.json](./413169-job-simulator-human-relations.json) |
 | Job Simulator: The 2050 Archives | 12596 | [12596-job-simulator-the-2050-archives.json](./12596-job-simulator-the-2050-archives.json) |
 | Job the Leprechaun | 210435 | [210435-job-the-leprechaun.json](./210435-job-the-leprechaun.json) |
-| Jobby | 413335 | [413335-jobby.json](./413335-jobby.json) |
 | Jobhunt | 178465 | [178465-jobhunt.json](./178465-jobhunt.json) |
 | Jobifai | 340774 | [340774-jobifai.json](./340774-jobifai.json) |
 | Jobmania: Eternal Dungeon | 176883 | [176883-jobmania-eternal-dungeon.json](./176883-jobmania-eternal-dungeon.json) |
@@ -2601,7 +2596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joe Quake | 381655 | [381655-joe-quake.json](./381655-joe-quake.json) |
 | Joe Rules: Reloaded | 341950 | [341950-joe-rules-reloaded.json](./341950-joe-rules-reloaded.json) |
 | Joe Story | 77441 | [77441-joe-story.json](./77441-joe-story.json) |
-| Joe Terror | 413247 | [413247-joe-terror.json](./413247-joe-terror.json) |
 | Joe vs. The Joneses | 175170 | [175170-joe-vs-the-joneses.json](./175170-joe-vs-the-joneses.json) |
 | Joe vs. The Wall | 264308 | [264308-joe-vs-the-wall.json](./264308-joe-vs-the-wall.json) |
 | Joe Wander and the Enigmatic Adventures | 222929 | [222929-joe-wander-and-the-enigmatic-adventures.json](./222929-joe-wander-and-the-enigmatic-adventures.json) |
@@ -2843,7 +2837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JoJo's Bizarre Adventure: All-Star Battle R - Yuya Fungami | 272972 | [272972-jojos-bizarre-adventure-all-star-battle-r-yuya-fungami.json](./272972-jojos-bizarre-adventure-all-star-battle-r-yuya-fungami.json) |
 | JoJo's Bizarre Adventure: Diamond Records | 75966 | [75966-jojos-bizarre-adventure-diamond-records.json](./75966-jojos-bizarre-adventure-diamond-records.json) |
 | JoJo's Bizarre Adventure: Eyes of Heaven | 11565 | [11565-jojos-bizarre-adventure-eyes-of-heaven.json](./11565-jojos-bizarre-adventure-eyes-of-heaven.json) |
-| JoJo's Bizarre Adventure: Golden Spirit | 413426 | [413426-jojos-bizarre-adventure-golden-spirit.json](./413426-jojos-bizarre-adventure-golden-spirit.json) |
 | JoJo's Bizarre Adventure: Heritage for the Future | 75962 | [75962-jojos-bizarre-adventure-heritage-for-the-future.json](./75962-jojos-bizarre-adventure-heritage-for-the-future.json) |
 | JoJo's Bizarre Adventure: Last Survivor | 113433 | [113433-jojos-bizarre-adventure-last-survivor.json](./113433-jojos-bizarre-adventure-last-survivor.json) |
 | JoJo's Bizarre Adventure: Ora Ora Overdrive | 372767 | [372767-jojos-bizarre-adventure-ora-ora-overdrive.json](./372767-jojos-bizarre-adventure-ora-ora-overdrive.json) |
@@ -2918,7 +2911,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jonah Considers What Is Asked of Him | 375384 | [375384-jonah-considers-what-is-asked-of-him.json](./375384-jonah-considers-what-is-asked-of-him.json) |
 | Jonah Lomu Rugby | 2401 | [2401-jonah-lomu-rugby.json](./2401-jonah-lomu-rugby.json) |
 | Jonah Lomu Rugby Challenge 4 | 333520 | [333520-jonah-lomu-rugby-challenge-4.json](./333520-jonah-lomu-rugby-challenge-4.json) |
-| Jonah Lomu Rugby Challenge 4 Remastered | 413311 | [413311-jonah-lomu-rugby-challenge-4-remastered.json](./413311-jonah-lomu-rugby-challenge-4-remastered.json) |
 | Jonah Lomu Rugby Challenge: Quick Match | 175156 | [175156-jonah-lomu-rugby-challenge-quick-match.json](./175156-jonah-lomu-rugby-challenge-quick-match.json) |
 | Jonah: A VeggieTales Game | 80600 | [80600-jonah-a-veggietales-game.json](./80600-jonah-a-veggietales-game.json) |
 | Jonah's Path | 32305 | [32305-jonahs-path.json](./32305-jonahs-path.json) |
@@ -4380,7 +4372,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Act Natural: Premium Version | 195317 | [195317-just-act-natural-premium-version.json](./195317-just-act-natural-premium-version.json) |
 | Just an Ordinary Bike Ride | 403620 | [403620-just-an-ordinary-bike-ride.json](./403620-just-an-ordinary-bike-ride.json) |
 | Just Anomalies | 337582 | [337582-just-anomalies.json](./337582-just-anomalies.json) |
-| Just Anomaly: Hospital | 413208 | [413208-just-anomaly-hospital.json](./413208-just-anomaly-hospital.json) |
 | Just Another Boomer Shooter | 385340 | [385340-just-another-boomer-shooter.json](./385340-just-another-boomer-shooter.json) |
 | Just Another Christmas | 272033 | [272033-just-another-christmas.json](./272033-just-another-christmas.json) |
 | Just Another Day | 177766 | [177766-just-another-day.json](./177766-just-another-day.json) |
@@ -4757,7 +4748,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juvei Quest | 48449 | [48449-juvei-quest.json](./48449-juvei-quest.json) |
 | Juvenate | 366104 | [366104-juvenate.json](./366104-juvenate.json) |
 | Juvenile God | 123562 | [123562-juvenile-god.json](./123562-juvenile-god.json) |
-| Juvenile Power Fantasy | 413459 | [413459-juvenile-power-fantasy.json](./413459-juvenile-power-fantasy.json) |
 | JuVentures | 81804 | [81804-juventures.json](./81804-juventures.json) |
 | Juventus Club Football | 267879 | [267879-juventus-club-football.json](./267879-juventus-club-football.json) |
 | Juventus Club Football 2005 | 267900 | [267900-juventus-club-football-2005.json](./267900-juventus-club-football-2005.json) |
