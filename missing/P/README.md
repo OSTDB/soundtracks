@@ -8458,6 +8458,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirate Trails: Tentacles and Treasures | 349585 | [349585-pirate-trails-tentacles-and-treasures.json](./349585-pirate-trails-tentacles-and-treasures.json) |
 | Pirate Treasure | 201879 | [201879-pirate-treasure.json](./201879-pirate-treasure.json) |
 | Pirate Treasure: Island of Mazes | 187489 | [187489-pirate-treasure-island-of-mazes.json](./187489-pirate-treasure-island-of-mazes.json) |
+| Pirate Treasure: Tidy Up! | 435704 | [435704-pirate-treasure-tidy-up.json](./435704-pirate-treasure-tidy-up.json) |
 | Pirate Treasures: Jewel & Gems | 204874 | [204874-pirate-treasures-jewel-and-gems.json](./204874-pirate-treasures-jewel-and-gems.json) |
 | Pirate Year Thousand: The Kraken Piece | 309031 | [309031-pirate-year-thousand-the-kraken-piece.json](./309031-pirate-year-thousand-the-kraken-piece.json) |
 | Pirate's Boom Boom | 264963 | [264963-pirates-boom-boom.json](./264963-pirates-boom-boom.json) |
@@ -8495,6 +8496,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirates Bay | 211802 | [211802-pirates-bay.json](./211802-pirates-bay.json) |
 | Pirates Crew | 176297 | [176297-pirates-crew.json](./176297-pirates-crew.json) |
 | Pirates Deck | 35643 | [35643-pirates-deck.json](./35643-pirates-deck.json) |
+| Pirates Empire | 435733 | [435733-pirates-empire.json](./435733-pirates-empire.json) |
 | Pirates Girls | 148971 | [148971-pirates-girls.json](./148971-pirates-girls.json) |
 | Pirates Gold | 235539 | [235539-pirates-gold.json](./235539-pirates-gold.json) |
 | Pirates Golden Quest | 300854 | [300854-pirates-golden-quest.json](./300854-pirates-golden-quest.json) |
@@ -8659,6 +8661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pitapat | 62870 | [62870-pitapat.json](./62870-pitapat.json) |
 | Pitapat-Beat | 202908 | [202908-pitapat-beat.json](./202908-pitapat-beat.json) |
 | Pitball: Winter Waifus | 239218 | [239218-pitball-winter-waifus.json](./239218-pitball-winter-waifus.json) |
+| Pitboss | 435732 | [435732-pitboss.json](./435732-pitboss.json) |
 | PitBots | 149895 | [149895-pitbots.json](./149895-pitbots.json) |
 | Pitbull Dale 10 | 360445 | [360445-pitbull-dale-10.json](./360445-pitbull-dale-10.json) |
 | Pitch & Pixel | 405605 | [405605-pitch-and-pixel.json](./405605-pitch-and-pixel.json) |
@@ -19564,6 +19567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Purgatory | 27773 | [27773-purgatory.json](./27773-purgatory.json) |
 | Purgatory | 325999 | [325999-purgatory.json](./325999-purgatory.json) |
 | Purgatory | 383013 | [383013-purgatory.json](./383013-purgatory.json) |
+| Purgatory | 435708 | [435708-purgatory.json](./435708-purgatory.json) |
 | Purgatory 2 | 145185 | [145185-purgatory-2.json](./145185-purgatory-2.json) |
 | Purgatory Ashes | 87769 | [87769-purgatory-ashes.json](./87769-purgatory-ashes.json) |
 | Purgatory Dungeoneer | 202581 | [202581-purgatory-dungeoneer.json](./202581-purgatory-dungeoneer.json) |
