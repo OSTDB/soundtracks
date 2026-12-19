@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T10:35:57.281Z",
-  "total_soundtracks": 4207,
+  "generated_at": "2026-12-19T10:55:58.747Z",
+  "total_soundtracks": 4208,
   "games": [
     {
       "igdb_id": 292844,
@@ -19049,7 +19049,7 @@
         {
           "album_name": "GOLIATH (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0YgugQ3ySaN8XuZp7ph8Ax",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/goliath-original-game-soundtrack/6801187568",
           "album_link_url": ""
         }
       ]
@@ -20113,6 +20113,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/hail-to-the-rainbow-original-game-soundtrack/1856182636?uo=4",
           "album_link_url": "https://album.link/i/1856182636"
+        }
+      ]
+    },
+    {
+      "igdb_id": 410179,
+      "game_name": "Half Step Princess",
+      "game_url": "https://ostdb.net/games/half-step-princess",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27368532ac48c91654d09743203",
+      "albums": [
+        {
+          "album_name": "Half Step Princess (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7f3eph7vSHbBnJZYNN0ZQR",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
