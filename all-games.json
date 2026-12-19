@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T02:16:01.687Z",
-  "total_soundtracks": 4192,
+  "generated_at": "2026-12-19T02:25:56.826Z",
+  "total_soundtracks": 4193,
   "games": [
     {
       "igdb_id": 292844,
@@ -10685,7 +10685,7 @@
         {
           "album_name": "Dash n Cry: Bursting (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25IEz8HLUPfPm84ZcUwljg",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dash-n-cry-bursting-original-soundtrack/6802828931",
           "album_link_url": ""
         }
       ]
@@ -39547,6 +39547,20 @@
       ]
     },
     {
+      "igdb_id": 412068,
+      "game_name": "Short Fuse",
+      "game_url": "https://ostdb.net/games/short-fuse",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dbf5386ab63c68cbaf0e40d8",
+      "albums": [
+        {
+          "album_name": "Short Fuse Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1Y325AK2IEcdNqfak75vgy",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 7444,
       "game_name": "Shovel Knight",
       "game_url": "https://ostdb.net/games/shovel-knight",
@@ -41519,7 +41533,7 @@
         {
           "album_name": "Space Savory (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FYQeRDdCFRejaS4o3DCfW",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/space-savory-original-video-game-soundtrack/6825674719",
           "album_link_url": ""
         }
       ]
