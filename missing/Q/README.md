@@ -369,7 +369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Contract Revoked | 280187 | [280187-quake-contract-revoked.json](./280187-quake-contract-revoked.json) |
 | Quake: Coppertone Summer Jam | 196500 | [196500-quake-coppertone-summer-jam.json](./196500-quake-coppertone-summer-jam.json) |
 | Quake: Coppertone Summer Jam 2 | 213157 | [213157-quake-coppertone-summer-jam-2.json](./213157-quake-coppertone-summer-jam-2.json) |
-| Quake: Dawn of the Machine | 412530 | [412530-quake-dawn-of-the-machine.json](./412530-quake-dawn-of-the-machine.json) |
 | Quake: Death's Dominion | 202932 | [202932-quake-deaths-dominion.json](./202932-quake-deaths-dominion.json) |
 | Quake: DM4 Jam | 203156 | [203156-quake-dm4-jam.json](./203156-quake-dm4-jam.json) |
 | Quake: Doom Tintin Jam | 196646 | [196646-quake-doom-tintin-jam.json](./196646-quake-doom-tintin-jam.json) |
@@ -589,7 +588,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarantine Run | 155999 | [155999-quarantine-run.json](./155999-quarantine-run.json) |
 | Quarantine Simulator | 171736 | [171736-quarantine-simulator.json](./171736-quarantine-simulator.json) |
 | Quarantine Town | 258156 | [258156-quarantine-town.json](./258156-quarantine-town.json) |
-| Quarantine Wing: Horror | 412571 | [412571-quarantine-wing-horror.json](./412571-quarantine-wing-horror.json) |
 | Quarantine Zombies | 373349 | [373349-quarantine-zombies.json](./373349-quarantine-zombies.json) |
 | Quarantine Zone: The Last Check | 342760 | [342760-quarantine-zone-the-last-check.json](./342760-quarantine-zone-the-last-check.json) |
 | Quarantine-Z | 258541 | [258541-quarantine-z.json](./258541-quarantine-z.json) |
@@ -1211,7 +1209,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quisisana | 344493 | [344493-quisisana.json](./344493-quisisana.json) |
 | Quit the Game to Win | 179167 | [179167-quit-the-game-to-win.json](./179167-quit-the-game-to-win.json) |
 | Quit Today | 192015 | [192015-quit-today.json](./192015-quit-today.json) |
-| Quit Your Job | 413605 | [413605-quit-your-job.json](./413605-quit-your-job.json) |
 | Quit Your Job! Become A VTuber Fanartist! | 372478 | [372478-quit-your-job-become-a-vtuber-fanartist.json](./372478-quit-your-job-become-a-vtuber-fanartist.json) |
 | Quite a Ride | 336891 | [336891-quite-a-ride.json](./336891-quite-a-ride.json) |
 | Quite Soulless | 216189 | [216189-quite-soulless.json](./216189-quite-soulless.json) |
@@ -1369,7 +1366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuizPig | 232262 | [232262-quizpig.json](./232262-quizpig.json) |
 | QuizPoker: Mix of Quiz and Poker | 185972 | [185972-quizpoker-mix-of-quiz-and-poker.json](./185972-quizpoker-mix-of-quiz-and-poker.json) |
 | Quiztastic | 342281 | [342281-quiztastic.json](./342281-quiztastic.json) |
-| QuizTheMovie | 413380 | [413380-quizthemovie.json](./413380-quizthemovie.json) |
 | Quiztopia: The Ultimate Trivia | 312136 | [312136-quiztopia-the-ultimate-trivia.json](./312136-quiztopia-the-ultimate-trivia.json) |
 | QuizTreff | 397785 | [397785-quiztreff.json](./397785-quiztreff.json) |
 | QuizWitz | 57119 | [57119-quizwitz.json](./57119-quizwitz.json) |
