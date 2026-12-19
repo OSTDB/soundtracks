@@ -7946,6 +7946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicken Hunter: Jewel of Darkness | 69088 | [69088-chicken-hunter-jewel-of-darkness.json](./69088-chicken-hunter-jewel-of-darkness.json) |
 | Chicken in the Darkness | 110341 | [110341-chicken-in-the-darkness.json](./110341-chicken-in-the-darkness.json) |
 | Chicken in the Henhouse | 199362 | [199362-chicken-in-the-henhouse.json](./199362-chicken-in-the-henhouse.json) |
+| Chicken Inc. | 435149 | [435149-chicken-inc.json](./435149-chicken-inc.json) |
 | Chicken Invaders | 11713 | [11713-chicken-invaders.json](./11713-chicken-invaders.json) |
 | Chicken Invaders 2 Deluxe | 52704 | [52704-chicken-invaders-2-deluxe.json](./52704-chicken-invaders-2-deluxe.json) |
 | Chicken Invaders 2 Xmas | 99974 | [99974-chicken-invaders-2-xmas.json](./99974-chicken-invaders-2-xmas.json) |
@@ -8177,7 +8178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Childhood's Rush | 293541 | [293541-childhoods-rush.json](./293541-childhoods-rush.json) |
 | Childish Life Prologue | 374609 | [374609-childish-life-prologue.json](./374609-childish-life-prologue.json) |
 | Childlike | 191171 | [191171-childlike.json](./191171-childlike.json) |
-| ChildMare | 410489 | [410489-childmare.json](./410489-childmare.json) |
 | Children of a Dead Earth | 25221 | [25221-children-of-a-dead-earth.json](./25221-children-of-a-dead-earth.json) |
 | Children of Apollo | 55526 | [55526-children-of-apollo.json](./55526-children-of-apollo.json) |
 | Children of Belgrade Metro | 150204 | [150204-children-of-belgrade-metro.json](./150204-children-of-belgrade-metro.json) |
@@ -12617,6 +12617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Codename: Mystery Babylon | 157154 | [157154-codename-mystery-babylon.json](./157154-codename-mystery-babylon.json) |
 | Codename: Nanxiangzi | 288826 | [288826-codename-nanxiangzi.json](./288826-codename-nanxiangzi.json) |
 | Codename: Ocean Keeper | 297366 | [297366-codename-ocean-keeper.json](./297366-codename-ocean-keeper.json) |
+| Codename: Operation Go | 435162 | [435162-codename-operation-go.json](./435162-codename-operation-go.json) |
 | Codename: Outbreak | 9283 | [9283-codename-outbreak.json](./9283-codename-outbreak.json) |
 | Codename: Panzers - Cold War | 15762 | [15762-codename-panzers-cold-war.json](./15762-codename-panzers-cold-war.json) |
 | Codename: Panzers - Phase One | 640 | [640-codename-panzers-phase-one.json](./640-codename-panzers-phase-one.json) |
@@ -20267,6 +20268,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crumpets 2 | 287308 | [287308-crumpets-2.json](./287308-crumpets-2.json) |
 | Crumps | 334270 | [334270-crumps.json](./334270-crumps.json) |
 | Crunch | 119478 | [119478-crunch.json](./119478-crunch.json) |
+| Crunch | 434978 | [434978-crunch.json](./434978-crunch.json) |
 | Crunch Bandicoot: Submarine Hunt | 314660 | [314660-crunch-bandicoot-submarine-hunt.json](./314660-crunch-bandicoot-submarine-hunt.json) |
 | Crunch Element | 119770 | [119770-crunch-element.json](./119770-crunch-element.json) |
 | Crunch Time! | 218161 | [218161-crunch-time.json](./218161-crunch-time.json) |
