@@ -356,7 +356,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Got Isekai'd Into a Shmup | 311229 | [311229-i-got-isekaid-into-a-shmup.json](./311229-i-got-isekaid-into-a-shmup.json) |
 | I Got Sticky with a Femboy | 296700 | [296700-i-got-sticky-with-a-femboy.json](./296700-i-got-sticky-with-a-femboy.json) |
 | I Got Straddled by a Femboy | 295648 | [295648-i-got-straddled-by-a-femboy.json](./295648-i-got-straddled-by-a-femboy.json) |
-| I Got the Zoomies!!!!!!!!!!!!!!!! | 411878 | [411878-i-got-the-zoomies.json](./411878-i-got-the-zoomies.json) |
 | I Got Trapped in the Succubus's Dream! | 264810 | [264810-i-got-trapped-in-the-succubuss-dream.json](./264810-i-got-trapped-in-the-succubuss-dream.json) |
 | I Got Turned Into a Girl and This Yuri Death Angel Will Only Turn Me Back if I Can Find All the Hidden Props | 395106 | [395106-i-got-turned-into-a-girl-and-this-yuri-death-angel-will-only-turn-me-back-if-i-can-find-all-the-hidden-props.json](./395106-i-got-turned-into-a-girl-and-this-yuri-death-angel-will-only-turn-me-back-if-i-can-find-all-the-hidden-props.json) |
 | I H8 Ur Face | 197910 | [197910-i-h8-ur-face.json](./197910-i-h8-ur-face.json) |
@@ -614,7 +613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Took Away My Idol Friend’s Virginity, and Did Something Similar to NTR | 393857 | [393857-i-took-away-my-idol-friend-s-virginity-and-did-something-similar-to-ntr.json](./393857-i-took-away-my-idol-friend-s-virginity-and-did-something-similar-to-ntr.json) |
 | I Touched Tips with a Femboy | 385244 | [385244-i-touched-tips-with-a-femboy.json](./385244-i-touched-tips-with-a-femboy.json) |
 | I Traveled Back to 5 Days Before the Apocalypse | 379554 | [379554-i-traveled-back-to-5-days-before-the-apocalypse.json](./379554-i-traveled-back-to-5-days-before-the-apocalypse.json) |
-| I Unplugged the Kids | 412243 | [412243-i-unplugged-the-kids.json](./412243-i-unplugged-the-kids.json) |
 | I wa Sanjutsu Nari | 141426 | [141426-i-wa-sanjutsu-nari.json](./141426-i-wa-sanjutsu-nari.json) |
 | I Walk Among Zombies Vol. 0 | 163740 | [163740-i-walk-among-zombies-vol-0.json](./163740-i-walk-among-zombies-vol-0.json) |
 | I Walk Among Zombies Vol. 3 | 161519 | [161519-i-walk-among-zombies-vol-3.json](./161519-i-walk-among-zombies-vol-3.json) |
@@ -992,7 +990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | iAmBored Throw It Deluxe | 101527 | [101527-iambored-throw-it-deluxe.json](./101527-iambored-throw-it-deluxe.json) |
 | Ian Botham's Cricket | 74062 | [74062-ian-bothams-cricket.json](./74062-ian-bothams-cricket.json) |
 | Ian Botham's Test Match | 15574 | [15574-ian-bothams-test-match.json](./15574-ian-bothams-test-match.json) |
-| Ian's Rocket | 411524 | [411524-ians-rocket.json](./411524-ians-rocket.json) |
 | IAssociate | 254453 | [254453-iassociate.json](./254453-iassociate.json) |
 | IAssociate 2 | 254457 | [254457-iassociate-2.json](./254457-iassociate-2.json) |
 | iB Cricket | 132324 | [132324-ib-cricket.json](./132324-ib-cricket.json) |
@@ -1764,7 +1761,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Pins | 176704 | [176704-idle-pins.json](./176704-idle-pins.json) |
 | Idle Pirate Legend | 281448 | [281448-idle-pirate-legend.json](./281448-idle-pirate-legend.json) |
 | Idle Pirate Ship | 220164 | [220164-idle-pirate-ship.json](./220164-idle-pirate-ship.json) |
-| Idle Pixel Battle | 411410 | [411410-idle-pixel-battle.json](./411410-idle-pixel-battle.json) |
 | Idle Pixel Crush - Ball Crush | 105876 | [105876-idle-pixel-crush-ball-crush.json](./105876-idle-pixel-crush-ball-crush.json) |
 | Idle Pixel Fantasy | 369699 | [369699-idle-pixel-fantasy.json](./369699-idle-pixel-fantasy.json) |
 | Idle Pixel Heroes | 243986 | [243986-idle-pixel-heroes.json](./243986-idle-pixel-heroes.json) |
@@ -2705,7 +2701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortal Cities: Children of the Nile | 7507 | [7507-immortal-cities-children-of-the-nile.json](./7507-immortal-cities-children-of-the-nile.json) |
 | Immortal Cities: Nile Online | 11274 | [11274-immortal-cities-nile-online.json](./11274-immortal-cities-nile-online.json) |
 | Immortal Clan: Grandmastery | 395726 | [395726-immortal-clan-grandmastery.json](./395726-immortal-clan-grandmastery.json) |
-| Immortal Coil | 411722 | [411722-immortal-coil.json](./411722-immortal-coil.json) |
 | Immortal Conquest | 174830 | [174830-immortal-conquest.json](./174830-immortal-conquest.json) |
 | Immortal Darkness: Curse of The Pale King | 104874 | [104874-immortal-darkness-curse-of-the-pale-king.json](./104874-immortal-darkness-curse-of-the-pale-king.json) |
 | Immortal Desire | 245535 | [245535-immortal-desire.json](./245535-immortal-desire.json) |
@@ -3246,7 +3241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In The Disorderly Courtyard | 303588 | [303588-in-the-disorderly-courtyard.json](./303588-in-the-disorderly-courtyard.json) |
 | In the Dog House | 222731 | [222731-in-the-dog-house.json](./222731-in-the-dog-house.json) |
 | In The Dog House | 103996 | [103996-in-the-dog-house.json](./103996-in-the-dog-house.json) |
-| In the Doghouse | 411960 | [411960-in-the-doghouse.json](./411960-in-the-doghouse.json) |
 | In the Drift | 404847 | [404847-in-the-drift.json](./404847-in-the-drift.json) |
 | In the Drink | 288876 | [288876-in-the-drink.json](./288876-in-the-drink.json) |
 | In the Ember | 111963 | [111963-in-the-ember.json](./111963-in-the-ember.json) |
@@ -3625,7 +3619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Indestructotank | 9682 | [9682-indestructotank.json](./9682-indestructotank.json) |
 | Indestructotank Anniversary Edition | 279748 | [279748-indestructotank-anniversary-edition.json](./279748-indestructotank-anniversary-edition.json) |
 | IndestructoTank! | 144588 | [144588-indestructotank.json](./144588-indestructotank.json) |
-| Index 1391 | 412217 | [412217-index-1391.json](./412217-index-1391.json) |
 | Index: Purger | 285896 | [285896-index-purger.json](./285896-index-purger.json) |
 | India Garden | 36824 | [36824-india-garden.json](./36824-india-garden.json) |
 | Indian Army: Mission Pok | 171399 | [171399-indian-army-mission-pok.json](./171399-indian-army-mission-pok.json) |
@@ -3984,7 +3977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infected spaceship generator | 164062 | [164062-infected-spaceship-generator.json](./164062-infected-spaceship-generator.json) |
 | Infected Swarm | 384860 | [384860-infected-swarm.json](./384860-infected-swarm.json) |
 | Infected Town | 150958 | [150958-infected-town.json](./150958-infected-town.json) |
-| Infected World | 412279 | [412279-infected-world.json](./412279-infected-world.json) |
 | Infected zone | 159786 | [159786-infected-zone.json](./159786-infected-zone.json) |
 | Infected: Outpost | 276267 | [276267-infected-outpost.json](./276267-infected-outpost.json) |
 | Infected: Super Soldier Project | 270088 | [270088-infected-super-soldier-project.json](./270088-infected-super-soldier-project.json) |
@@ -4036,7 +4028,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernal Bloodrush | 310286 | [310286-infernal-bloodrush.json](./310286-infernal-bloodrush.json) |
 | Infernal Cave | 269970 | [269970-infernal-cave.json](./269970-infernal-cave.json) |
 | Infernal Chess | 333398 | [333398-infernal-chess.json](./333398-infernal-chess.json) |
-| Infernal Cleaner | 411806 | [411806-infernal-cleaner.json](./411806-infernal-cleaner.json) |
 | Infernal Dream Collection | 53230 | [53230-infernal-dream-collection.json](./53230-infernal-dream-collection.json) |
 | Infernal Eclipse of Ragnarok | 379350 | [379350-infernal-eclipse-of-ragnarok.json](./379350-infernal-eclipse-of-ragnarok.json) |
 | Infernal Elements | 240618 | [240618-infernal-elements.json](./240618-infernal-elements.json) |
@@ -4390,7 +4381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinity Blaster | 294307 | [294307-infinity-blaster.json](./294307-infinity-blaster.json) |
 | Infinity Blocks | 301612 | [301612-infinity-blocks.json](./301612-infinity-blocks.json) |
 | Infinity Boob Clicker | 289500 | [289500-infinity-boob-clicker.json](./289500-infinity-boob-clicker.json) |
-| Infinity Bounce | 412398 | [412398-infinity-bounce.json](./412398-infinity-bounce.json) |
 | Infinity Castle Dungeon | 274331 | [274331-infinity-castle-dungeon.json](./274331-infinity-castle-dungeon.json) |
 | Infinity Cats Project | 332964 | [332964-infinity-cats-project.json](./332964-infinity-cats-project.json) |
 | Infinity Cave | 313422 | [313422-infinity-cave.json](./313422-infinity-cave.json) |
@@ -4725,7 +4715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ink Reverie | 331367 | [331367-ink-reverie.json](./331367-ink-reverie.json) |
 | Ink Sans Phase 3: Shanghaivania | 332887 | [332887-ink-sans-phase-3-shanghaivania.json](./332887-ink-sans-phase-3-shanghaivania.json) |
 | Ink Shapes: Book One | 161392 | [161392-ink-shapes-book-one.json](./161392-ink-shapes-book-one.json) |
-| Ink Splash | 411815 | [411815-ink-splash.json](./411815-ink-splash.json) |
 | Ink Studio: Tattoo Artist Simulator | 155769 | [155769-ink-studio-tattoo-artist-simulator.json](./155769-ink-studio-tattoo-artist-simulator.json) |
 | Ink Wars | 57359 | [57359-ink-wars.json](./57359-ink-wars.json) |
 | Ink World | 202758 | [202758-ink-world.json](./202758-ink-world.json) |
@@ -5576,7 +5565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Internet Backgammon | 298735 | [298735-internet-backgammon.json](./298735-internet-backgammon.json) |
 | Internet Backgammon | 63073 | [63073-internet-backgammon.json](./63073-internet-backgammon.json) |
 | Internet Cafe & Supermarket Simulator 2024 | 297831 | [297831-internet-cafe-and-supermarket-simulator-2024.json](./297831-internet-cafe-and-supermarket-simulator-2024.json) |
-| Internet Cafe 98 | 412441 | [412441-internet-cafe-98.json](./412441-internet-cafe-98.json) |
 | Internet Cafe Creator | 262243 | [262243-internet-cafe-creator.json](./262243-internet-cafe-creator.json) |
 | Internet Cafe Evolution | 272209 | [272209-internet-cafe-evolution.json](./272209-internet-cafe-evolution.json) |
 | Internet Cafe Manager 2025 | 323306 | [323306-internet-cafe-manager-2025.json](./323306-internet-cafe-manager-2025.json) |
@@ -6177,20 +6165,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Invincible Medusa | 231359 | [231359-invincible-medusa.json](./231359-invincible-medusa.json) |
 | Invincible Presents: Atom Eve | 260366 | [260366-invincible-presents-atom-eve.json](./260366-invincible-presents-atom-eve.json) |
 | Invincible Tiger: The Legend of Han Tao | 15937 | [15937-invincible-tiger-the-legend-of-han-tao.json](./15937-invincible-tiger-the-legend-of-han-tao.json) |
-| Invincible Vs: Undercover and Overdressed - Skin Bundle | 411382 | [411382-invincible-vs-undercover-and-overdressed-skin-bundle.json](./411382-invincible-vs-undercover-and-overdressed-skin-bundle.json) |
 | Invincible Vs.: Agent Spider - Additional Fighter | 433847 | [433847-invincible-vs-agent-spider-additional-fighter.json](./433847-invincible-vs-agent-spider-additional-fighter.json) |
 | Invincible Vs.: Allen the Alien - Coalition Casual Skin | 433852 | [433852-invincible-vs-allen-the-alien-coalition-casual-skin.json](./433852-invincible-vs-allen-the-alien-coalition-casual-skin.json) |
-| Invincible Vs.: Bots & Monsters - Skin Bundle | 411380 | [411380-invincible-vs-bots-and-monsters-skin-bundle.json](./411380-invincible-vs-bots-and-monsters-skin-bundle.json) |
 | Invincible Vs.: Deluxe Edition | 400037 | [400037-invincible-vs-deluxe-edition.json](./400037-invincible-vs-deluxe-edition.json) |
-| Invincible Vs.: Dupli-Kate - Hidden Zero Skin | 411386 | [411386-invincible-vs-dupli-kate-hidden-zero-skin.json](./411386-invincible-vs-dupli-kate-hidden-zero-skin.json) |
 | Invincible Vs.: Invincible - Burger Mark Skin | 433851 | [433851-invincible-vs-invincible-burger-mark-skin.json](./433851-invincible-vs-invincible-burger-mark-skin.json) |
 | Invincible Vs.: Love, Immortalized - Skin Bundle | 433849 | [433849-invincible-vs-love-immortalized-skin-bundle.json](./433849-invincible-vs-love-immortalized-skin-bundle.json) |
-| Invincible Vs.: Rex Splode - Towel Skin | 411385 | [411385-invincible-vs-rex-splode-towel-skin.json](./411385-invincible-vs-rex-splode-towel-skin.json) |
 | Invincible Vs.: The Immortal - Additional Fighter | 410817 | [410817-invincible-vs-the-immortal-additional-fighter.json](./410817-invincible-vs-the-immortal-additional-fighter.json) |
-| Invincible Vs.: The Immortal - Honest Abe Skin | 411384 | [411384-invincible-vs-the-immortal-honest-abe-skin.json](./411384-invincible-vs-the-immortal-honest-abe-skin.json) |
-| Invincible Vs.: Titan - Streetwear Skin | 411377 | [411377-invincible-vs-titan-streetwear-skin.json](./411377-invincible-vs-titan-streetwear-skin.json) |
-| Invincible Vs.: Universa - Additional Fighter | 411383 | [411383-invincible-vs-universa-additional-fighter.json](./411383-invincible-vs-universa-additional-fighter.json) |
-| Invincible Vs.: Universa - GDA Prisoner Skin | 411388 | [411388-invincible-vs-universa-gda-prisoner-skin.json](./411388-invincible-vs-universa-gda-prisoner-skin.json) |
 | Invincible Vs.: Zero-Suit Mark Cosmetic Skin | 410816 | [410816-invincible-vs-zero-suit-mark-cosmetic-skin.json](./410816-invincible-vs-zero-suit-mark-cosmetic-skin.json) |
 | Invincible: Guarding the Globe | 257102 | [257102-invincible-guarding-the-globe.json](./257102-invincible-guarding-the-globe.json) |
 | Invinco | 39992 | [39992-invinco.json](./39992-invinco.json) |
@@ -6691,7 +6671,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Irreminiscence | 392479 | [392479-irreminiscence.json](./392479-irreminiscence.json) |
 | Irresistible Love | 340764 | [340764-irresistible-love.json](./340764-irresistible-love.json) |
 | Irresistible Mistakes | 212630 | [212630-irresistible-mistakes.json](./212630-irresistible-mistakes.json) |
-| Irreverence | 412428 | [412428-irreverence.json](./412428-irreverence.json) |
 | Irreversible | 290737 | [290737-irreversible.json](./290737-irreversible.json) |
 | Irreversible | 375839 | [375839-irreversible.json](./375839-irreversible.json) |
 | Irritability & Mood Swings | 195182 | [195182-irritability-and-mood-swings.json](./195182-irritability-and-mood-swings.json) |
