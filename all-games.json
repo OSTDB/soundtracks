@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T22:25:55.429Z",
-  "total_soundtracks": 4232,
+  "generated_at": "2026-12-19T22:35:58.367Z",
+  "total_soundtracks": 4233,
   "games": [
     {
       "igdb_id": 292844,
@@ -17911,6 +17911,20 @@
           "spotify_url": "https://open.spotify.com/album/1NCt4W6d8fNGkBQAjXDVrA",
           "apple_music_url": "https://music.apple.com/us/album/furi-original-game-soundtrack/1131342238",
           "album_link_url": "https://album.link/i/1131342238"
+        }
+      ]
+    },
+    {
+      "igdb_id": 407696,
+      "game_name": "Furry Aim Trainer 2: Multiplayer Gooning",
+      "game_url": "https://ostdb.net/games/furry-aim-trainer-2-multiplayer-gooning",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273776c0c309467d31f8fdd97b5",
+      "albums": [
+        {
+          "album_name": "Furry Aim Trainer 2 : Multiplayer Gooning (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Ul9pWdaE9w3oaw1PZDyGA",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
