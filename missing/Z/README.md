@@ -1545,6 +1545,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoe Begone! | 292380 | [292380-zoe-begone.json](./292380-zoe-begone.json) |
 | Zoe The Exhibitionist | 311739 | [311739-zoe-the-exhibitionist.json](./311739-zoe-the-exhibitionist.json) |
 | ZOE: Interactive Story | 101157 | [101157-zoe-interactive-story.json](./101157-zoe-interactive-story.json) |
+| Zoe's Game | 436365 | [436365-zoes-game.json](./436365-zoes-game.json) |
 | Zoelie | 161169 | [161169-zoelie.json](./161169-zoelie.json) |
 | Zoeti | 151780 | [151780-zoeti.json](./151780-zoeti.json) |
 | Zoey 101 | 18325 | [18325-zoey-101.json](./18325-zoey-101.json) |
