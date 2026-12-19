@@ -463,7 +463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qualle Party | 292640 | [292640-qualle-party.json](./292640-qualle-party.json) |
 | Qualle Party: Bonus Maps | 296869 | [296869-qualle-party-bonus-maps.json](./296869-qualle-party-bonus-maps.json) |
 | Quallet | 287725 | [287725-quallet.json](./287725-quallet.json) |
-| Quallet 2 | 411271 | [411271-quallet-2.json](./411271-quallet-2.json) |
 | Quan min zhao bu tong | 402360 | [402360-quan-min-zhao-bu-tong.json](./402360-quan-min-zhao-bu-tong.json) |
 | Quán Zhàn Tiānxià | 156616 | [156616-quan-zhan-tianxia.json](./156616-quan-zhan-tianxia.json) |
 | Quandaries | 94166 | [94166-quandaries.json](./94166-quandaries.json) |
@@ -791,7 +790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen's Crown | 80571 | [80571-queens-crown.json](./80571-queens-crown.json) |
 | Queen's Crown 2 | 38734 | [38734-queens-crown-2.json](./38734-queens-crown-2.json) |
 | Queen's Domain | 258775 | [258775-queens-domain.json](./258775-queens-domain.json) |
-| Queen's Gamble | 411234 | [411234-queens-gamble.json](./411234-queens-gamble.json) |
 | Queen's Garden | 54269 | [54269-queens-garden.json](./54269-queens-garden.json) |
 | Queen's Garden 2 | 101504 | [101504-queens-garden-2.json](./101504-queens-garden-2.json) |
 | Queen's Garden 4: Sakura Season | 100960 | [100960-queens-garden-4-sakura-season.json](./100960-queens-garden-4-sakura-season.json) |
@@ -988,7 +986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Question Mark | 388254 | [388254-question-mark.json](./388254-question-mark.json) |
 | Question Mark 2 | 359166 | [359166-question-mark-2.json](./359166-question-mark-2.json) |
 | Question Roulette | 399925 | [399925-question-roulette.json](./399925-question-roulette.json) |
-| Questionable Countdowns | 411631 | [411631-questionable-countdowns.json](./411631-questionable-countdowns.json) |
 | Questionable Ethics | 356929 | [356929-questionable-ethics.json](./356929-questionable-ethics.json) |
 | Questionable Ethics: Alpha Test | 356931 | [356931-questionable-ethics-alpha-test.json](./356931-questionable-ethics-alpha-test.json) |
 | Questionaut | 56703 | [56703-questionaut.json](./56703-questionaut.json) |
@@ -1126,7 +1123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quién Habla | 139533 | [139533-quien-habla.json](./139533-quien-habla.json) |
 | Quién Quiere ser Millonario? | 106037 | [106037-quien-quiere-ser-millonario.json](./106037-quien-quiere-ser-millonario.json) |
 | Quiero un mate | 434561 | [434561-quiero-un-mate.json](./434561-quiero-un-mate.json) |
-| Quiet | 412220 | [412220-quiet.json](./412220-quiet.json) |
 | Quiet as a Mouse | 315230 | [315230-quiet-as-a-mouse.json](./315230-quiet-as-a-mouse.json) |
 | Quiet Basement | 178783 | [178783-quiet-basement.json](./178783-quiet-basement.json) |
 | Quiet Bruise | 406665 | [406665-quiet-bruise.json](./406665-quiet-bruise.json) |
@@ -1422,7 +1418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qwerty Warriors 2 | 334229 | [334229-qwerty-warriors-2.json](./334229-qwerty-warriors-2.json) |
 | Qwerty's Prison | 120602 | [120602-qwertys-prison.json](./120602-qwertys-prison.json) |
 | Qwess | 276192 | [276192-qwess.json](./276192-qwess.json) |
-| Qwick | 411499 | [411499-qwick.json](./411499-qwick.json) |
 | QwikWits | 314866 | [314866-qwikwits.json](./314866-qwikwits.json) |
 | Qwilight | 203526 | [203526-qwilight.json](./203526-qwilight.json) |
 | Qwirkle | 97290 | [97290-qwirkle.json](./97290-qwirkle.json) |
