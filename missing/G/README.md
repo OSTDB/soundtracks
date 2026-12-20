@@ -1206,6 +1206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gals Panic SS | 74822 | [74822-gals-panic-ss.json](./74822-gals-panic-ss.json) |
 | Gals Quest | 82704 | [82704-gals-quest.json](./82704-gals-quest.json) |
 | GALSAD: Galactic Salvage and Disposal | 173889 | [173889-galsad-galactic-salvage-and-disposal.json](./173889-galsad-galactic-salvage-and-disposal.json) |
+| Galseed 2 | 436889 | [436889-galseed-2.json](./436889-galseed-2.json) |
 | Galshell 2 | 224500 | [224500-galshell-2.json](./224500-galshell-2.json) |
 | Galshell: Blood Red Skies | 266564 | [266564-galshell-blood-red-skies.json](./266564-galshell-blood-red-skies.json) |
 | Galt-Rio Maximum Position | 210773 | [210773-galt-rio-maximum-position.json](./210773-galt-rio-maximum-position.json) |
