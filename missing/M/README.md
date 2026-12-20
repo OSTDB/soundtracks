@@ -14505,6 +14505,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mining Mechs: Camel Chaos | 340578 | [340578-mining-mechs-camel-chaos.json](./340578-mining-mechs-camel-chaos.json) |
 | Mining Mechs: Magnetic Mystery | 278988 | [278988-mining-mechs-magnetic-mystery.json](./278988-mining-mechs-magnetic-mystery.json) |
 | Mining Merchant | 364518 | [364518-mining-merchant.json](./364518-mining-merchant.json) |
+| Mining Mike | 435449 | [435449-mining-mike.json](./435449-mining-mike.json) |
 | Mining My Own Business | 361987 | [361987-mining-my-own-business.json](./361987-mining-my-own-business.json) |
 | Mining Odyssey | 215597 | [215597-mining-odyssey.json](./215597-mining-odyssey.json) |
 | Mining Platform | 361033 | [361033-mining-platform.json](./361033-mining-platform.json) |
@@ -17677,6 +17678,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Maze | 200336 | [200336-monster-maze.json](./200336-monster-maze.json) |
 | Monster Maze | 23302 | [23302-monster-maze.json](./23302-monster-maze.json) |
 | Monster Meals | 305677 | [305677-monster-meals.json](./305677-monster-meals.json) |
+| Monster Meals: Big Bite Diner | 435910 | [435910-monster-meals-big-bite-diner.json](./435910-monster-meals-big-bite-diner.json) |
 | Monster Medic | 18236 | [18236-monster-medic.json](./18236-monster-medic.json) |
 | Monster Meltdown | 63284 | [63284-monster-meltdown.json](./63284-monster-meltdown.json) |
 | Monster Memory | 247498 | [247498-monster-memory.json](./247498-monster-memory.json) |
