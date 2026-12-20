@@ -6797,6 +6797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternum Ao | 255413 | [255413-eternum-ao.json](./255413-eternum-ao.json) |
 | Eternum Dreamland | 282176 | [282176-eternum-dreamland.json](./282176-eternum-dreamland.json) |
 | Eternum Ex | 111128 | [111128-eternum-ex.json](./111128-eternum-ex.json) |
+| Eternya Tactics | 436866 | [436866-eternya-tactics.json](./436866-eternya-tactics.json) |
 | Eterspire | 143526 | [143526-eterspire.json](./143526-eterspire.json) |
 | ETGold | 434742 | [434742-etgold.json](./434742-etgold.json) |
 | Ethan Lit 2 | 180404 | [180404-ethan-lit-2.json](./180404-ethan-lit-2.json) |
