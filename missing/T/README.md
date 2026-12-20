@@ -25998,7 +25998,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Toyfare | 55513 | [55513-tiny-toyfare.json](./55513-tiny-toyfare.json) |
 | Tiny TrackZ | 175208 | [175208-tiny-trackz.json](./175208-tiny-trackz.json) |
 | Tiny Traffic | 145322 | [145322-tiny-traffic.json](./145322-tiny-traffic.json) |
-| Tiny Train Adventures | 405190 | [405190-tiny-train-adventures.json](./405190-tiny-train-adventures.json) |
 | Tiny Train Tycoon | 381355 | [381355-tiny-train-tycoon.json](./381355-tiny-train-tycoon.json) |
 | Tiny Transit | 389957 | [389957-tiny-transit.json](./389957-tiny-transit.json) |
 | Tiny Traps | 109994 | [109994-tiny-traps.json](./109994-tiny-traps.json) |
