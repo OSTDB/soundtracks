@@ -104,6 +104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kabi-Island: Gold in Island | 62340 | [62340-kabi-island-gold-in-island.json](./62340-kabi-island-gold-in-island.json) |
 | Kabitis | 32615 | [32615-kabitis.json](./32615-kabitis.json) |
 | Kabitis 2 | 122041 | [122041-kabitis-2.json](./122041-kabitis-2.json) |
+| Kabloom Game | 435980 | [435980-kabloom-game.json](./435980-kabloom-game.json) |
 | Kabobber | 40684 | [40684-kabobber.json](./40684-kabobber.json) |
 | KabochaFarm | 150970 | [150970-kabochafarm.json](./150970-kabochafarm.json) |
 | Kabod Online | 65209 | [65209-kabod-online.json](./65209-kabod-online.json) |
@@ -2001,6 +2002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kennan Simulator | 177166 | [177166-kennan-simulator.json](./177166-kennan-simulator.json) |
 | Kennedy Approach | 25920 | [25920-kennedy-approach.json](./25920-kennedy-approach.json) |
 | Kenneth Rice: Vampire Detective | 325222 | [325222-kenneth-rice-vampire-detective.json](./325222-kenneth-rice-vampire-detective.json) |
+| Kenney Solitaire | 435904 | [435904-kenney-solitaire.json](./435904-kenney-solitaire.json) |
 | Kenney's Zombies | 184224 | [184224-kenneys-zombies.json](./184224-kenneys-zombies.json) |
 | Kenny 7 | 253310 | [253310-kenny-7.json](./253310-kenny-7.json) |
 | Kenny Dalglish Soccer Manager | 93085 | [93085-kenny-dalglish-soccer-manager.json](./93085-kenny-dalglish-soccer-manager.json) |
