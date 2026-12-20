@@ -1430,6 +1430,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edo Bunka Rekishi Kentei | 123308 | [123308-edo-bunka-rekishi-kentei.json](./123308-edo-bunka-rekishi-kentei.json) |
 | Edo Mono | 250476 | [250476-edo-mono.json](./250476-edo-mono.json) |
 | Edo no Kiba | 42389 | [42389-edo-no-kiba.json](./42389-edo-no-kiba.json) |
+| Edo Yokai Slayer | 437035 | [437035-edo-yokai-slayer.json](./437035-edo-yokai-slayer.json) |
 | eDominations | 99043 | [99043-edominations.json](./99043-edominations.json) |
 | EdoPro | 234123 | [234123-edopro.json](./234123-edopro.json) |
 | Edouard Roivas: The Eye of Law | 310413 | [310413-edouard-roivas-the-eye-of-law.json](./310413-edouard-roivas-the-eye-of-law.json) |
