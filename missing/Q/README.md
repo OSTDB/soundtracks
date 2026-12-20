@@ -775,7 +775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen,Don't be afraid | 294365 | [294365-queen-dont-be-afraid.json](./294365-queen-dont-be-afraid.json) |
 | Queen: Rock Tour | 231466 | [231466-queen-rock-tour.json](./231466-queen-rock-tour.json) |
 | Queen: The Eye | 71958 | [71958-queen-the-eye.json](./71958-queen-the-eye.json) |
-| Queen's Blade Re:Build | 406940 | [406940-queens-blade-re-build.json](./406940-queens-blade-re-build.json) |
 | Queen's Blade: Spiral Chaos | 38458 | [38458-queens-blade-spiral-chaos.json](./38458-queens-blade-spiral-chaos.json) |
 | Queen's Blade: White Triangle | 112658 | [112658-queens-blade-white-triangle.json](./112658-queens-blade-white-triangle.json) |
 | Queen's Brothel | 237460 | [237460-queens-brothel.json](./237460-queens-brothel.json) |
@@ -1109,7 +1108,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuickSpot | 20677 | [20677-quickspot.json](./20677-quickspot.json) |
 | QuickSpot: Master of the Right Brain | 144080 | [144080-quickspot-master-of-the-right-brain.json](./144080-quickspot-master-of-the-right-brain.json) |
 | QuickSwitch | 341315 | [341315-quickswitch.json](./341315-quickswitch.json) |
-| Quid Pro Quo | 407179 | [407179-quid-pro-quo.json](./407179-quid-pro-quo.json) |
 | Quidditch Manager | 60730 | [60730-quidditch-manager.json](./60730-quidditch-manager.json) |
 | Quidget the Wonderwiener | 314948 | [314948-quidget-the-wonderwiener.json](./314948-quidget-the-wonderwiener.json) |
 | Quien es Cualo? | 93243 | [93243-quien-es-cualo.json](./93243-quien-es-cualo.json) |
@@ -1118,7 +1116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiero un mate | 434561 | [434561-quiero-un-mate.json](./434561-quiero-un-mate.json) |
 | Quiet as a Mouse | 315230 | [315230-quiet-as-a-mouse.json](./315230-quiet-as-a-mouse.json) |
 | Quiet Basement | 178783 | [178783-quiet-basement.json](./178783-quiet-basement.json) |
-| Quiet Bruise | 406665 | [406665-quiet-bruise.json](./406665-quiet-bruise.json) |
 | Quiet Christmas | 58236 | [58236-quiet-christmas.json](./58236-quiet-christmas.json) |
 | Quiet City | 82557 | [82557-quiet-city.json](./82557-quiet-city.json) |
 | Quiet Dan | 379335 | [379335-quiet-dan.json](./379335-quiet-dan.json) |
