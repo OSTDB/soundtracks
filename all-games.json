@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-19T23:25:58.726Z",
-  "total_soundtracks": 4235,
+  "generated_at": "2026-12-20T00:35:55.177Z",
+  "total_soundtracks": 4236,
   "games": [
     {
       "igdb_id": 292844,
@@ -4048,6 +4048,20 @@
           "album_name": "Aztech Forgotten Gods (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2AuW3pYRszfhbEtWcKO8Cm",
           "apple_music_url": "https://music.apple.com/us/album/aztech-forgotten-gods-original-game-soundtrack/1614464551",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407241,
+      "game_name": "B.O.B.Y's Journey",
+      "game_url": "https://ostdb.net/games/b-o-b-ys-journey",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735eaf64666418698089ba8549",
+      "albums": [
+        {
+          "album_name": "B.O.B.Y's Journey (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/06P1k71Le4mkmHyAmoEvmh",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -17763,7 +17777,7 @@
         {
           "album_name": "FROGGLE (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0qxMJ2Hl2UwEhcBDJOByqz",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/froggle-original-game-soundtrack/6782803444",
           "album_link_url": ""
         }
       ]
