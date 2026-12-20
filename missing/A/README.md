@@ -8643,6 +8643,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Almazy | 170077 | [170077-almazy.json](./170077-almazy.json) |
 | Almazz | 13799 | [13799-almazz.json](./13799-almazz.json) |
 | Almeria's Conection | 279822 | [279822-almerias-conection.json](./279822-almerias-conection.json) |
+| Almericus: Scarred Islands | 437016 | [437016-almericus-scarred-islands.json](./437016-almericus-scarred-islands.json) |
 | Almighty: God Idle Clicker | 132013 | [132013-almighty-god-idle-clicker.json](./132013-almighty-god-idle-clicker.json) |
 | Almighty: Kill Your Gods | 134781 | [134781-almighty-kill-your-gods.json](./134781-almighty-kill-your-gods.json) |
 | Almirante Graf Spee | 39098 | [39098-almirante-graf-spee.json](./39098-almirante-graf-spee.json) |
