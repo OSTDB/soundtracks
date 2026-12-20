@@ -3544,6 +3544,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scooby-Doo and the Mystery of the Castle | 220107 | [220107-scooby-doo-and-the-mystery-of-the-castle.json](./220107-scooby-doo-and-the-mystery-of-the-castle.json) |
 | Scooby-Doo Cloning | 403005 | [403005-scooby-doo-cloning.json](./403005-scooby-doo-cloning.json) |
 | Scooby-Doo DVD Game: Funland of Freaky Frights | 231471 | [231471-scooby-doo-dvd-game-funland-of-freaky-frights.json](./231471-scooby-doo-dvd-game-funland-of-freaky-frights.json) |
+| Scooby-Doo in Spooky Speed | 435911 | [435911-scooby-doo-in-spooky-speed.json](./435911-scooby-doo-in-spooky-speed.json) |
 | Scooby-Doo Mystery | 137094 | [137094-scooby-doo-mystery.json](./137094-scooby-doo-mystery.json) |
 | Scooby-Doo: Case File #2 - The Scary Stone Dragon | 138946 | [138946-scooby-doo-case-file-2-the-scary-stone-dragon.json](./138946-scooby-doo-case-file-2-the-scary-stone-dragon.json) |
 | Scooby-Doo: Case File 1 - The Glowing Bug Man | 78685 | [78685-scooby-doo-case-file-1-the-glowing-bug-man.json](./78685-scooby-doo-case-file-1-the-glowing-bug-man.json) |
@@ -11616,6 +11617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silent House | 177304 | [177304-silent-house.json](./177304-silent-house.json) |
 | Silent Howl | 405758 | [405758-silent-howl.json](./405758-silent-howl.json) |
 | Silent Hunt | 374694 | [374694-silent-hunt.json](./374694-silent-hunt.json) |
+| Silent Hunt: Horror Escape | 435889 | [435889-silent-hunt-horror-escape.json](./435889-silent-hunt-horror-escape.json) |
 | Silent Hunter | 15517 | [15517-silent-hunter.json](./15517-silent-hunter.json) |
 | Silent Hunter | 287557 | [287557-silent-hunter.json](./287557-silent-hunter.json) |
 | Silent Hunter 4: Wolves of the Pacific - Gold Edition | 25369 | [25369-silent-hunter-4-wolves-of-the-pacific-gold-edition.json](./25369-silent-hunter-4-wolves-of-the-pacific-gold-edition.json) |
@@ -18042,6 +18044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solace State | 107594 | [107594-solace-state.json](./107594-solace-state.json) |
 | Solace: Begin Your Escape | 391557 | [391557-solace-begin-your-escape.json](./391557-solace-begin-your-escape.json) |
 | Solais | 335523 | [335523-solais.json](./335523-solais.json) |
+| Solakrats | 435455 | [435455-solakrats.json](./435455-solakrats.json) |
 | Solana and Sunny's Atelier | 216783 | [216783-solana-and-sunnys-atelier.json](./216783-solana-and-sunnys-atelier.json) |
 | Solanaceae: After All | 216530 | [216530-solanaceae-after-all.json](./216530-solanaceae-after-all.json) |
 | Solanaceae: Another Time | 225251 | [225251-solanaceae-another-time.json](./225251-solanaceae-another-time.json) |
@@ -21986,6 +21989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Ninja Simulator | 157404 | [157404-space-ninja-simulator.json](./157404-space-ninja-simulator.json) |
 | Space Nomads | 51675 | [51675-space-nomads.json](./51675-space-nomads.json) |
 | Space Oddity | 384924 | [384924-space-oddity.json](./384924-space-oddity.json) |
+| Space Oddity | 435897 | [435897-space-oddity.json](./435897-space-oddity.json) |
 | Space Oddity 2 | 392732 | [392732-space-oddity-2.json](./392732-space-oddity-2.json) |
 | Space Odyssey | 24829 | [24829-space-odyssey.json](./24829-space-odyssey.json) |
 | Space Odyssey | 295448 | [295448-space-odyssey.json](./295448-space-odyssey.json) |
@@ -24955,6 +24959,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spooky Milk Life | 208631 | [208631-spooky-milk-life.json](./208631-spooky-milk-life.json) |
 | Spooky Monkey | 383269 | [383269-spooky-monkey.json](./383269-spooky-monkey.json) |
 | Spooky Monster | 374372 | [374372-spooky-monster.json](./374372-spooky-monster.json) |
+| Spooky Month: The High House | 435885 | [435885-spooky-month-the-high-house.json](./435885-spooky-month-the-high-house.json) |
 | Spooky Murder House | 369242 | [369242-spooky-murder-house.json](./369242-spooky-murder-house.json) |
 | Spooky Night | 30481 | [30481-spooky-night.json](./30481-spooky-night.json) |
 | Spooky Night 2 | 125104 | [125104-spooky-night-2.json](./125104-spooky-night-2.json) |
@@ -25936,6 +25941,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squirrel and Nuts | 239645 | [239645-squirrel-and-nuts.json](./239645-squirrel-and-nuts.json) |
 | Squirrel Away | 226614 | [226614-squirrel-away.json](./226614-squirrel-away.json) |
 | Squirrel Bobble | 246392 | [246392-squirrel-bobble.json](./246392-squirrel-bobble.json) |
+| Squirrel Boy: One Squirrelly Summer | 435913 | [435913-squirrel-boy-one-squirrelly-summer.json](./435913-squirrel-boy-one-squirrelly-summer.json) |
+| Squirrel Boy: Screwball Squeeze | 435914 | [435914-squirrel-boy-screwball-squeeze.json](./435914-squirrel-boy-screwball-squeeze.json) |
 | Squirrel Day | 278693 | [278693-squirrel-day.json](./278693-squirrel-day.json) |
 | Squirrel Divorce | 157409 | [157409-squirrel-divorce.json](./157409-squirrel-divorce.json) |
 | Squirrel Escape | 386745 | [386745-squirrel-escape.json](./386745-squirrel-escape.json) |
