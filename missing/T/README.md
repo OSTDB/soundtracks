@@ -5782,6 +5782,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | That's a lot of pixels! | 229830 | [229830-thats-a-lot-of-pixels.json](./229830-thats-a-lot-of-pixels.json) |
 | That's a Thing | 344942 | [344942-thats-a-thing.json](./344942-thats-a-thing.json) |
 | That's a Warp | 282058 | [282058-thats-a-warp.json](./282058-thats-a-warp.json) |
+| That’s Against Company Policy | 436526 | [436526-that-s-against-company-policy.json](./436526-that-s-against-company-policy.json) |
 | That’s An Order Ensign | 402638 | [402638-that-s-an-order-ensign.json](./402638-that-s-an-order-ensign.json) |
 | That's How Sumireko's Roach Stomping Mafia Works | 123593 | [123593-thats-how-sumirekos-roach-stomping-mafia-works.json](./123593-thats-how-sumirekos-roach-stomping-mafia-works.json) |
 | That's My Exploit Keeper! | 324017 | [324017-thats-my-exploit-keeper.json](./324017-thats-my-exploit-keeper.json) |
@@ -6308,6 +6309,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Alpinist | 201610 | [201610-the-alpinist.json](./201610-the-alpinist.json) |
 | The Altered Lands | 151443 | [151443-the-altered-lands.json](./151443-the-altered-lands.json) |
 | The Alternate Universe | 405648 | [405648-the-alternate-universe.json](./405648-the-alternate-universe.json) |
+| The Alters: Complete Edition | 436564 | [436564-the-alters-complete-edition.json](./436564-the-alters-complete-edition.json) |
 | The Alters: Deluxe Edition | 380147 | [380147-the-alters-deluxe-edition.json](./380147-the-alters-deluxe-edition.json) |
 | The Alters: Last Variable | 404914 | [404914-the-alters-last-variable.json](./404914-the-alters-last-variable.json) |
 | The Alters: Signature Edition | 381720 | [381720-the-alters-signature-edition.json](./381720-the-alters-signature-edition.json) |
@@ -10813,6 +10815,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Full-Ass Tricky Mod | 365225 | [365225-the-full-ass-tricky-mod.json](./365225-the-full-ass-tricky-mod.json) |
 | The Fullness of the Air | 401263 | [401263-the-fullness-of-the-air.json](./401263-the-fullness-of-the-air.json) |
 | The Funbrain Arcade! | 317476 | [317476-the-funbrain-arcade.json](./317476-the-funbrain-arcade.json) |
+| The Funeral | 436568 | [436568-the-funeral.json](./436568-the-funeral.json) |
 | The Funeral of Sachertorte | 289046 | [289046-the-funeral-of-sachertorte.json](./289046-the-funeral-of-sachertorte.json) |
 | The Funhouse of Satan | 176274 | [176274-the-funhouse-of-satan.json](./176274-the-funhouse-of-satan.json) |
 | The Funnel | 373796 | [373796-the-funnel.json](./373796-the-funnel.json) |
@@ -18896,6 +18899,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Stalked | 273803 | [273803-the-stalked.json](./273803-the-stalked.json) |
 | The Stalked 2 | 309798 | [309798-the-stalked-2.json](./309798-the-stalked-2.json) |
 | The Stalked 3 | 372947 | [372947-the-stalked-3.json](./372947-the-stalked-3.json) |
+| The Stalled Sun | 436546 | [436546-the-stalled-sun.json](./436546-the-stalled-sun.json) |
 | The Stamp | 332591 | [332591-the-stamp.json](./332591-the-stamp.json) |
 | The Standard Model | 307208 | [307208-the-standard-model.json](./307208-the-standard-model.json) |
 | The Standing Stones | 24786 | [24786-the-standing-stones.json](./24786-the-standing-stones.json) |
@@ -27806,6 +27810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tomebound | 366553 | [366553-tomebound.json](./366553-tomebound.json) |
 | Tomeling | 85448 | [85448-tomeling.json](./85448-tomeling.json) |
 | Tomeling in Trouble | 85447 | [85447-tomeling-in-trouble.json](./85447-tomeling-in-trouble.json) |
+| Tomelloso Vice | 436575 | [436575-tomelloso-vice.json](./436575-tomelloso-vice.json) |
 | Tomena Sanner | 21158 | [21158-tomena-sanner.json](./21158-tomena-sanner.json) |
 | TomeNet | 98397 | [98397-tomenet.json](./98397-tomenet.json) |
 | Tomes and Quests: A Word RPG | 157525 | [157525-tomes-and-quests-a-word-rpg.json](./157525-tomes-and-quests-a-word-rpg.json) |
@@ -30676,6 +30681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Traffic | 92787 | [92787-traffic.json](./92787-traffic.json) |
 | Traffic Brains 2 | 235560 | [235560-traffic-brains-2.json](./235560-traffic-brains-2.json) |
 | Traffic Chase | 173303 | [173303-traffic-chase.json](./173303-traffic-chase.json) |
+| Traffic Check | 436641 | [436641-traffic-check.json](./436641-traffic-check.json) |
 | Traffic City | 169476 | [169476-traffic-city.json](./169476-traffic-city.json) |
 | Traffic Command | 150900 | [150900-traffic-command.json](./150900-traffic-command.json) |
 | Traffic Command: Reborn | 169137 | [169137-traffic-command-reborn.json](./169137-traffic-command-reborn.json) |
@@ -33083,6 +33089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Transmission: Shortwave | 377208 | [377208-transmission-shortwave.json](./377208-transmission-shortwave.json) |
 | Transmissions | 213412 | [213412-transmissions.json](./213412-transmissions.json) |
 | Transmissions: Element 120 | 35389 | [35389-transmissions-element-120.json](./35389-transmissions-element-120.json) |
+| Transmit | 436528 | [436528-transmit.json](./436528-transmit.json) |
 | Transmogrified! | 288561 | [288561-transmogrified.json](./288561-transmogrified.json) |
 | Transmogrify | 103036 | [103036-transmogrify.json](./103036-transmogrify.json) |
 | Transmorpher | 262510 | [262510-transmorpher.json](./262510-transmorpher.json) |
