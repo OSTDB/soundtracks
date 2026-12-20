@@ -866,7 +866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jarheads | 55510 | [55510-jarheads.json](./55510-jarheads.json) |
 | Jarinko Chie | 346029 | [346029-jarinko-chie.json](./346029-jarinko-chie.json) |
 | Jarinko Chie: Bakudan Musume no Shiawase Sagashi | 48453 | [48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json](./48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json) |
-| Jarnasmal | 405569 | [405569-jarnasmal.json](./405569-jarnasmal.json) |
 | Jaro Adventures | 305927 | [305927-jaro-adventures.json](./305927-jaro-adventures.json) |
 | Jaro TCG | 339874 | [339874-jaro-tcg.json](./339874-jaro-tcg.json) |
 | Jarokn Cricket | 78255 | [78255-jarokn-cricket.json](./78255-jarokn-cricket.json) |
@@ -2594,7 +2593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Joey and Penguin's 2 Player Adventure | 216181 | [216181-joey-and-penguins-2-player-adventure.json](./216181-joey-and-penguins-2-player-adventure.json) |
 | Joey The Duck | 370217 | [370217-joey-the-duck.json](./370217-joey-the-duck.json) |
 | Joey Wamoney's: The Metamorphosis | 278464 | [278464-joey-wamoneys-the-metamorphosis.json](./278464-joey-wamoneys-the-metamorphosis.json) |
-| Joey's Nightmare II | 405792 | [405792-joeys-nightmare-ii.json](./405792-joeys-nightmare-ii.json) |
 | Joey's Shisha Simulator | 326412 | [326412-joeys-shisha-simulator.json](./326412-joeys-shisha-simulator.json) |
 | Jogger | 14137 | [14137-jogger.json](./14137-jogger.json) |
 | JoggerKnight | 183774 | [183774-joggerknight.json](./183774-joggerknight.json) |
@@ -3425,7 +3423,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Julian & Friends | 328143 | [328143-julian-and-friends.json](./328143-julian-and-friends.json) |
 | Julie's Sweets | 111960 | [111960-julies-sweets.json](./111960-julies-sweets.json) |
 | Juliette's Fashion Empire | 54162 | [54162-juliettes-fashion-empire.json](./54162-juliettes-fashion-empire.json) |
-| Julius | 405771 | [405771-julius.json](./405771-julius.json) |
 | Julius Styles: The International | 65732 | [65732-julius-styles-the-international.json](./65732-julius-styles-the-international.json) |
 | Julkalender med Kosmos & Co | 399391 | [399391-julkalender-med-kosmos-and-co.json](./399391-julkalender-med-kosmos-and-co.json) |
 | July | 200946 | [200946-july.json](./200946-july.json) |
@@ -4103,7 +4100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkyard Keeper | 208930 | [208930-junkyard-keeper.json](./208930-junkyard-keeper.json) |
 | Junkyard Killbots | 310293 | [310293-junkyard-killbots.json](./310293-junkyard-killbots.json) |
 | Junkyard Rush Racing | 326268 | [326268-junkyard-rush-racing.json](./326268-junkyard-rush-racing.json) |
-| Junkyard Saints: Scrapstorm | 405930 | [405930-junkyard-saints-scrapstorm.json](./405930-junkyard-saints-scrapstorm.json) |
 | Junkyard Simulator | 44242 | [44242-junkyard-simulator.json](./44242-junkyard-simulator.json) |
 | Junkyard Space Agency | 356045 | [356045-junkyard-space-agency.json](./356045-junkyard-space-agency.json) |
 | Junkyard Stories: Rebirth | 401973 | [401973-junkyard-stories-rebirth.json](./401973-junkyard-stories-rebirth.json) |
@@ -4301,7 +4297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just a Game | 111431 | [111431-just-a-game.json](./111431-just-a-game.json) |
 | Just A Game | 167864 | [167864-just-a-game.json](./167864-just-a-game.json) |
 | Just a Game to Test Your lQ | 168625 | [168625-just-a-game-to-test-your-lq.json](./168625-just-a-game-to-test-your-lq.json) |
-| Just a Gun | 405558 | [405558-just-a-gun.json](./405558-just-a-gun.json) |
 | Just A Guy | 217465 | [217465-just-a-guy.json](./217465-just-a-guy.json) |
 | Just A Humble Swordsmith | 202630 | [202630-just-a-humble-swordsmith.json](./202630-just-a-humble-swordsmith.json) |
 | Just a Jumping Square | 87186 | [87186-just-a-jumping-square.json](./87186-just-a-jumping-square.json) |
