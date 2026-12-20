@@ -1154,7 +1154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jellyfish Egg | 348740 | [348740-jellyfish-egg.json](./348740-jellyfish-egg.json) |
 | JellyFish Girls | 368764 | [368764-jellyfish-girls.json](./368764-jellyfish-girls.json) |
 | Jellyfish Season | 109726 | [109726-jellyfish-season.json](./109726-jellyfish-season.json) |
-| Jellyfish Sting | 405161 | [405161-jellyfish-sting.json](./405161-jellyfish-sting.json) |
 | Jellyfish the Ghost | 108387 | [108387-jellyfish-the-ghost.json](./108387-jellyfish-the-ghost.json) |
 | Jellyfish: The Healing Friend | 171854 | [171854-jellyfish-the-healing-friend.json](./171854-jellyfish-the-healing-friend.json) |
 | Jellyfishers | 143088 | [143088-jellyfishers.json](./143088-jellyfishers.json) |
@@ -3342,7 +3341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juggling | 340778 | [340778-juggling.json](./340778-juggling.json) |
 | Juggling | 359749 | [359749-juggling.json](./359749-juggling.json) |
 | Juggling BBQ HD | 253260 | [253260-juggling-bbq-hd.json](./253260-juggling-bbq-hd.json) |
-| Juggling Cup | 405304 | [405304-juggling-cup.json](./405304-juggling-cup.json) |
 | Juggling Seal | 385711 | [385711-juggling-seal.json](./385711-juggling-seal.json) |
 | Juggly | 113608 | [113608-juggly.json](./113608-juggly.json) |
 | JugiPaint | 105990 | [105990-jugipaint.json](./105990-jugipaint.json) |
@@ -3386,7 +3384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jujubos | 170936 | [170936-jujubos.json](./170936-jujubos.json) |
 | JuJuJu Club: Potsunen | 255353 | [255353-jujuju-club-potsunen.json](./255353-jujuju-club-potsunen.json) |
 | Jujump | 328447 | [328447-jujump.json](./328447-jujump.json) |
-| Jujutsu Kaisen Rumble: Survivaton | 405441 | [405441-jujutsu-kaisen-rumble-survivaton.json](./405441-jujutsu-kaisen-rumble-survivaton.json) |
 | Jujutsu Kaisen: Cursed Clash | 255396 | [255396-jujutsu-kaisen-cursed-clash.json](./255396-jujutsu-kaisen-cursed-clash.json) |
 | Jujutsu Kaisen: Cursed Clash - Anime Ending Theme 1 Outfit Set | 302292 | [302292-jujutsu-kaisen-cursed-clash-anime-ending-theme-1-outfit-set.json](./302292-jujutsu-kaisen-cursed-clash-anime-ending-theme-1-outfit-set.json) |
 | Jujutsu Kaisen: Cursed Clash - Deluxe Edition | 276324 | [276324-jujutsu-kaisen-cursed-clash-deluxe-edition.json](./276324-jujutsu-kaisen-cursed-clash-deluxe-edition.json) |
@@ -3551,7 +3548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump Jeroba | 301442 | [301442-jump-jeroba.json](./301442-jump-jeroba.json) |
 | Jump Jet | 26027 | [26027-jump-jet.json](./26027-jump-jet.json) |
 | Jump Journey | 215589 | [215589-jump-journey.json](./215589-jump-journey.json) |
-| Jump Jump | 405337 | [405337-jump-jump.json](./405337-jump-jump.json) |
 | Jump Jump Cyberpunk | 242603 | [242603-jump-jump-cyberpunk.json](./242603-jump-jump-cyberpunk.json) |
 | Jump Jumpz | 111679 | [111679-jump-jumpz.json](./111679-jump-jumpz.json) |
 | Jump Kid | 217022 | [217022-jump-kid.json](./217022-jump-kid.json) |
@@ -4459,7 +4455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Drive Simulator | 205151 | [205151-just-drive-simulator.json](./205151-just-drive-simulator.json) |
 | Just Dumb Little Dances | 184000 | [184000-just-dumb-little-dances.json](./184000-just-dumb-little-dances.json) |
 | Just Dying | 400470 | [400470-just-dying.json](./400470-just-dying.json) |
-| Just Eat Sushi! | 405354 | [405354-just-eat-sushi.json](./405354-just-eat-sushi.json) |
 | Just Eat the Rich | 397920 | [397920-just-eat-the-rich.json](./397920-just-eat-the-rich.json) |
 | Just English | 56829 | [56829-just-english.json](./56829-just-english.json) |
 | Just Fajitas | 108592 | [108592-just-fajitas.json](./108592-just-fajitas.json) |
@@ -4503,7 +4498,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Jump | 214230 | [214230-just-jump.json](./214230-just-jump.json) |
 | Just Jumping | 96294 | [96294-just-jumping.json](./96294-just-jumping.json) |
 | Just Keep Digging | 304370 | [304370-just-keep-digging.json](./304370-just-keep-digging.json) |
-| Just Keep Fishing | 405319 | [405319-just-keep-fishing.json](./405319-just-keep-fishing.json) |
 | Just Keep Looting | 352837 | [352837-just-keep-looting.json](./352837-just-keep-looting.json) |
 | Just Keep Running | 248325 | [248325-just-keep-running.json](./248325-just-keep-running.json) |
 | Just Kill Me 3 | 220244 | [220244-just-kill-me-3.json](./220244-just-kill-me-3.json) |
