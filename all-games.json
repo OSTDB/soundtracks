@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T21:56:05.257Z",
-  "total_soundtracks": 4259,
+  "generated_at": "2026-12-20T22:26:06.602Z",
+  "total_soundtracks": 4262,
   "games": [
     {
       "igdb_id": 292844,
@@ -13405,7 +13405,7 @@
         {
           "album_name": "Dread Admiral Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4ozxGzCBTGiBsxZQc5L2Bh",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dread-admiral-soundtrack/6807553406",
           "album_link_url": ""
         }
       ]
@@ -15945,6 +15945,20 @@
       ]
     },
     {
+      "igdb_id": 403852,
+      "game_name": "Farsight",
+      "game_url": "https://ostdb.net/games/farsight",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733b704a460939bd8b1525de19",
+      "albums": [
+        {
+          "album_name": "FARSIGHT (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FMuFgEXIguiHnU0klVncO",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 142688,
       "game_name": "Farthest Frontier",
       "game_url": "https://ostdb.net/games/farthest-frontier",
@@ -18399,7 +18413,7 @@
         {
           "album_name": "Geist Heist (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5Sp6H9yDaV84K6xi9g9PIn",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/geist-heist-original-game-soundtrack/6766325361",
           "album_link_url": ""
         }
       ]
@@ -33363,6 +33377,20 @@
       ]
     },
     {
+      "igdb_id": 403843,
+      "game_name": "Parasomnia Verum 2",
+      "game_url": "https://ostdb.net/games/parasomnia-verum-2",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733dcd93e421007bf72313d105",
+      "albums": [
+        {
+          "album_name": "Parasomnia Verum 2 (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0tT1nddDi0vqhXWcxEozKH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17699,
       "game_name": "Parcel",
       "game_url": "https://ostdb.net/games/parcel",
@@ -34057,7 +34085,7 @@
         {
           "album_name": "Pibcremental (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3gJ1LmHodo3jRxKD77ZSAH",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/pibcremental-original-game-soundtrack/6826467609",
           "album_link_url": ""
         }
       ]
@@ -49428,6 +49456,20 @@
           "album_name": "The Witches Tea Party (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4inJqTmkEuReJGvEggOEzX",
           "apple_music_url": "https://music.apple.com/us/album/the-witches-tea-party-original-soundtrack/1458730186",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 403819,
+      "game_name": "Theos: Cities of Myth",
+      "game_url": "https://ostdb.net/games/theos-cities-of-myth",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733f7c8a10c6a91ecb081dc7ae",
+      "albums": [
+        {
+          "album_name": "Theos: Cities of Myth (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1q3mv0YNaMcgIgvLZw1tVa",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
