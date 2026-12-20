@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T19:15:54.504Z",
-  "total_soundtracks": 4251,
+  "generated_at": "2026-12-20T19:25:58.572Z",
+  "total_soundtracks": 4253,
   "games": [
     {
       "igdb_id": 292844,
@@ -21250,6 +21250,20 @@
           "album_name": "Hell Clock (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/60JcjB1qAe0UGvFvPp47Up",
           "apple_music_url": "https://music.apple.com/us/album/hell-clock-original-soundtrack/1833015749",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404456,
+      "game_name": "Hell Clock: Cursed War",
+      "game_url": "https://ostdb.net/games/hell-clock-cursed-war",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e226f2f6d19bf481f6a00f87",
+      "albums": [
+        {
+          "album_name": "Hell Clock: Cursed War (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4s2nuya8Yh6ajR4rFXMQh5",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -54255,6 +54269,20 @@
         {
           "album_name": "Wobbly Heist (Original Game Soundtrack 2026)",
           "spotify_url": "https://open.spotify.com/album/0lETv1zXHmyq5AKdOeH5GD",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404431,
+      "game_name": "Woim",
+      "game_url": "https://ostdb.net/games/woim",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273872ecca5569fd26c1d1c4c87",
+      "albums": [
+        {
+          "album_name": "WOIM (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/05o7c0ruNplGHoFkJTMPY0",
           "apple_music_url": "",
           "album_link_url": ""
         }
