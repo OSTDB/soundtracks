@@ -6435,7 +6435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piatka | 55779 | [55779-piatka.json](./55779-piatka.json) |
 | PiAwk | 75550 | [75550-piawk.json](./75550-piawk.json) |
 | Pibby: Apocalypse | 266182 | [266182-pibby-apocalypse.json](./266182-pibby-apocalypse.json) |
-| Pibcremental | 403940 | [403940-pibcremental.json](./403940-pibcremental.json) |
 | Pic Guesser | 28736 | [28736-pic-guesser.json](./28736-pic-guesser.json) |
 | Pic Happens! | 386471 | [386471-pic-happens.json](./386471-pic-happens.json) |
 | Pic Nic do Mickey | 281884 | [281884-pic-nic-do-mickey.json](./281884-pic-nic-do-mickey.json) |
