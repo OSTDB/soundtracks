@@ -1121,7 +1121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultranova | 248025 | [248025-ultranova.json](./248025-ultranova.json) |
 | Ultrapong: Sega Version | 398657 | [398657-ultrapong-sega-version.json](./398657-ultrapong-sega-version.json) |
 | Ultrapool | 380523 | [380523-ultrapool.json](./380523-ultrapool.json) |
-| Ultraquarium | 405020 | [405020-ultraquarium.json](./405020-ultraquarium.json) |
 | Ultrarush | 201661 | [201661-ultrarush.json](./201661-ultrarush.json) |
 | Ultras - Beer & Brawls | 109995 | [109995-ultras-beer-and-brawls.json](./109995-ultras-beer-and-brawls.json) |
 | Ultrasclash V | 211002 | [211002-ultrasclash-v.json](./211002-ultrasclash-v.json) |
@@ -1204,7 +1203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umbral | 273389 | [273389-umbral.json](./273389-umbral.json) |
 | Umbral Astral Dreamers | 333440 | [333440-umbral-astral-dreamers.json](./333440-umbral-astral-dreamers.json) |
 | Umbral Core | 219257 | [219257-umbral-core.json](./219257-umbral-core.json) |
-| Umbral Coterie | 405147 | [405147-umbral-coterie.json](./405147-umbral-coterie.json) |
 | Umbral Omen | 212837 | [212837-umbral-omen.json](./212837-umbral-omen.json) |
 | Umbral Platinum | 257182 | [257182-umbral-platinum.json](./257182-umbral-platinum.json) |
 | Umbral Soul | 218281 | [218281-umbral-soul.json](./218281-umbral-soul.json) |
@@ -2916,7 +2914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unpuzzle 2 | 95924 | [95924-unpuzzle-2.json](./95924-unpuzzle-2.json) |
 | Unpuzzle Quest | 358012 | [358012-unpuzzle-quest.json](./358012-unpuzzle-quest.json) |
 | Unquiet Grey | 374183 | [374183-unquiet-grey.json](./374183-unquiet-grey.json) |
-| UnQuollified | 404959 | [404959-unquollified.json](./404959-unquollified.json) |
 | Unrailed 2: Back on Track | 278600 | [278600-unrailed-2-back-on-track.json](./278600-unrailed-2-back-on-track.json) |
 | Unravel Cyndy | 114949 | [114949-unravel-cyndy.json](./114949-unravel-cyndy.json) |
 | Unravel Lines Puzzle | 234049 | [234049-unravel-lines-puzzle.json](./234049-unravel-lines-puzzle.json) |
@@ -3043,7 +3040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unshaken | 217405 | [217405-unshaken.json](./217405-unshaken.json) |
 | Unshaken | 372823 | [372823-unshaken.json](./372823-unshaken.json) |
 | Unsheltered | 250843 | [250843-unsheltered.json](./250843-unsheltered.json) |
-| Unshelved | 405254 | [405254-unshelved.json](./405254-unshelved.json) |
 | Unshuffle | 356609 | [356609-unshuffle.json](./356609-unshuffle.json) |
 | Unsigned Character | 185587 | [185587-unsigned-character.json](./185587-unsigned-character.json) |
 | Unslaad | 373834 | [373834-unslaad.json](./373834-unslaad.json) |
@@ -3189,7 +3185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Block Platformer | 218384 | [218384-untitled-block-platformer.json](./218384-untitled-block-platformer.json) |
 | Untitled Car Game | 373018 | [373018-untitled-car-game.json](./373018-untitled-car-game.json) |
 | Untitled Criterion Racing Game | 61510 | [61510-untitled-criterion-racing-game.json](./61510-untitled-criterion-racing-game.json) |
-| Untitled Cuphead Sequel | 404675 | [404675-untitled-cuphead-sequel.json](./404675-untitled-cuphead-sequel.json) |
 | Untitled Darkness | 164302 | [164302-untitled-darkness.json](./164302-untitled-darkness.json) |
 | Untitled Dragon Age Game | 130891 | [130891-untitled-dragon-age-game.json](./130891-untitled-dragon-age-game.json) |
 | Untitled Dungeons & Dragons Game | 291609 | [291609-untitled-dungeons-and-dragons-game.json](./291609-untitled-dungeons-and-dragons-game.json) |
@@ -3302,7 +3297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unwanted visitors | 154090 | [154090-unwanted-visitors.json](./154090-unwanted-visitors.json) |
 | Unwanted Xmas Gift Burning Simulator | 326324 | [326324-unwanted-xmas-gift-burning-simulator.json](./326324-unwanted-xmas-gift-burning-simulator.json) |
 | Unwashed | 244294 | [244294-unwashed.json](./244294-unwashed.json) |
-| Unwavering Love | 405465 | [405465-unwavering-love.json](./405465-unwavering-love.json) |
 | Unwelcome | 195951 | [195951-unwelcome.json](./195951-unwelcome.json) |
 | Unwelcome | 262285 | [262285-unwelcome.json](./262285-unwelcome.json) |
 | Unwelcome | 276586 | [276586-unwelcome.json](./276586-unwelcome.json) |
