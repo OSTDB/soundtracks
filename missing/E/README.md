@@ -207,6 +207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earl's Minecart Adventures | 237218 | [237218-earls-minecart-adventures.json](./237218-earls-minecart-adventures.json) |
 | Early Bird | 368229 | [368229-early-bird.json](./368229-early-bird.json) |
 | Early Bird Gets the Space Worm | 390469 | [390469-early-bird-gets-the-space-worm.json](./390469-early-bird-gets-the-space-worm.json) |
+| Early Birds | 436565 | [436565-early-birds.json](./436565-early-birds.json) |
 | Early Kingdom | 363411 | [363411-early-kingdom.json](./363411-early-kingdom.json) |
 | Early Learning Games for Kids, Toddlers & Babies | 302259 | [302259-early-learning-games-for-kids-toddlers-and-babies.json](./302259-early-learning-games-for-kids-toddlers-and-babies.json) |
 | Early Man Run | 332727 | [332727-early-man-run.json](./332727-early-man-run.json) |
@@ -1093,6 +1094,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eclipse the Light Divided | 380301 | [380301-eclipse-the-light-divided.json](./380301-eclipse-the-light-divided.json) |
 | Eclipse: 2nd Dawn for the Galaxy | 368711 | [368711-eclipse-2nd-dawn-for-the-galaxy.json](./368711-eclipse-2nd-dawn-for-the-galaxy.json) |
 | Eclipse: Anomaly Research | 391459 | [391459-eclipse-anomaly-research.json](./391459-eclipse-anomaly-research.json) |
+| Eclipse: Corrupted Galaxy | 436527 | [436527-eclipse-corrupted-galaxy.json](./436527-eclipse-corrupted-galaxy.json) |
 | Eclipse: Defending the motherland | 32643 | [32643-eclipse-defending-the-motherland.json](./32643-eclipse-defending-the-motherland.json) |
 | Eclipse: Echo of Dimension | 295490 | [295490-eclipse-echo-of-dimension.json](./295490-eclipse-echo-of-dimension.json) |
 | Eclipse: Edge of Light | 27809 | [27809-eclipse-edge-of-light.json](./27809-eclipse-edge-of-light.json) |
@@ -5441,6 +5443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eros Raiders | 331095 | [331095-eros-raiders.json](./331095-eros-raiders.json) |
 | Erosion | 177437 | [177437-erosion.json](./177437-erosion.json) |
 | Erosion | 378230 | [378230-erosion.json](./378230-erosion.json) |
+| Erosion of Faith | 436566 | [436566-erosion-of-faith.json](./436566-erosion-of-faith.json) |
 | Erostasis | 222826 | [222826-erostasis.json](./222826-erostasis.json) |
 | Erotic Colouring Book | 110356 | [110356-erotic-colouring-book.json](./110356-erotic-colouring-book.json) |
 | Erotic Dream Puzzle | 312696 | [312696-erotic-dream-puzzle.json](./312696-erotic-dream-puzzle.json) |
@@ -6218,6 +6221,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape The Void | 302196 | [302196-escape-the-void.json](./302196-escape-the-void.json) |
 | Escape This | 32762 | [32762-escape-this.json](./32762-escape-this.json) |
 | Escape This Big Maze! | 165746 | [165746-escape-this-big-maze.json](./165746-escape-this-big-maze.json) |
+| Escape to Ariah | 436548 | [436548-escape-to-ariah.json](./436548-escape-to-ariah.json) |
 | Escape to Dating | 228149 | [228149-escape-to-dating.json](./228149-escape-to-dating.json) |
 | Escape to Hell | 179517 | [179517-escape-to-hell.json](./179517-escape-to-hell.json) |
 | Escape to Mars | 159707 | [159707-escape-to-mars.json](./159707-escape-to-mars.json) |
