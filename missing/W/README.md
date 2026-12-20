@@ -7534,7 +7534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woebegone Woods | 149897 | [149897-woebegone-woods.json](./149897-woebegone-woods.json) |
 | Woeful Woebots | 37019 | [37019-woeful-woebots.json](./37019-woeful-woebots.json) |
 | Wogger | 256495 | [256495-wogger.json](./256495-wogger.json) |
-| Woim | 404431 | [404431-woim.json](./404431-woim.json) |
 | Wojak Rush | 232936 | [232936-wojak-rush.json](./232936-wojak-rush.json) |
 | Wojak This Game | 221633 | [221633-wojak-this-game.json](./221633-wojak-this-game.json) |
 | Wojak Wants Hentai | 243484 | [243484-wojak-wants-hentai.json](./243484-wojak-wants-hentai.json) |
