@@ -7380,6 +7380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bombs Have Been Dropped, I am Listening to Steely Dan and Wearing Cheap Sunglasses. | 218610 | [218610-the-bombs-have-been-dropped-i-am-listening-to-steely-dan-and-wearing-cheap-sunglasses.json](./218610-the-bombs-have-been-dropped-i-am-listening-to-steely-dan-and-wearing-cheap-sunglasses.json) |
 | The Bond | 368010 | [368010-the-bond.json](./368010-the-bond.json) |
 | The Bone Crypt | 406235 | [406235-the-bone-crypt.json](./406235-the-bone-crypt.json) |
+| The Bone Dancer's Bane | 435903 | [435903-the-bone-dancers-bane.json](./435903-the-bone-dancers-bane.json) |
 | The Bone Maze | 267557 | [267557-the-bone-maze.json](./267557-the-bone-maze.json) |
 | The Bonehoard | 300670 | [300670-the-bonehoard.json](./300670-the-bonehoard.json) |
 | The Bonerooms | 282494 | [282494-the-bonerooms.json](./282494-the-bonerooms.json) |
@@ -10110,6 +10111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fairly OddParents: Shadow Showdown | 332836 | [332836-the-fairly-oddparents-shadow-showdown.json](./332836-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Shadow Showdown | 3912 | [3912-the-fairly-oddparents-shadow-showdown.json](./3912-the-fairly-oddparents-shadow-showdown.json) |
 | The Fairly OddParents: Sugar Rush | 433744 | [433744-the-fairly-oddparents-sugar-rush.json](./433744-the-fairly-oddparents-sugar-rush.json) |
+| The Fairly OddParents: Whoa, Baby! | 435906 | [435906-the-fairly-oddparents-whoa-baby.json](./435906-the-fairly-oddparents-whoa-baby.json) |
 | The Fairview Files: Episode Zero | 378732 | [378732-the-fairview-files-episode-zero.json](./378732-the-fairview-files-episode-zero.json) |
 | The Fairway Club | 264572 | [264572-the-fairway-club.json](./264572-the-fairway-club.json) |
 | The fairy tale you don't know | 169046 | [169046-the-fairy-tale-you-dont-know.json](./169046-the-fairy-tale-you-dont-know.json) |
@@ -11421,8 +11423,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Grim Adventures of Billy & Mandy | 248521 | [248521-the-grim-adventures-of-billy-and-mandy.json](./248521-the-grim-adventures-of-billy-and-mandy.json) |
 | The Grim Adventures of Billy & Mandy: Billy the Kid | 333844 | [333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json](./333844-the-grim-adventures-of-billy-and-mandy-billy-the-kid.json) |
 | The Grim Adventures of Billy & Mandy: Bone by Bone | 435848 | [435848-the-grim-adventures-of-billy-and-mandy-bone-by-bone.json](./435848-the-grim-adventures-of-billy-and-mandy-bone-by-bone.json) |
+| The Grim Adventures of Billy & Mandy: Escape from the Shadows | 435900 | [435900-the-grim-adventures-of-billy-and-mandy-escape-from-the-shadows.json](./435900-the-grim-adventures-of-billy-and-mandy-escape-from-the-shadows.json) |
 | The Grim Adventures of Billy & Mandy: Freaky Freezeday | 98632 | [98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json](./98632-the-grim-adventures-of-billy-and-mandy-freaky-freezeday.json) |
 | The Grim Adventures of Billy & Mandy: One Day's Reign | 435843 | [435843-the-grim-adventures-of-billy-and-mandy-one-days-reign.json](./435843-the-grim-adventures-of-billy-and-mandy-one-days-reign.json) |
+| The Grim Adventures of Billy & Mandy: Super Zero | 435894 | [435894-the-grim-adventures-of-billy-and-mandy-super-zero.json](./435894-the-grim-adventures-of-billy-and-mandy-super-zero.json) |
 | The Grim and I | 120837 | [120837-the-grim-and-i.json](./120837-the-grim-and-i.json) |
 | The Grim Ending | 148919 | [148919-the-grim-ending.json](./148919-the-grim-ending.json) |
 | The Grim Nightmare of Nibras | 207792 | [207792-the-grim-nightmare-of-nibras.json](./207792-the-grim-nightmare-of-nibras.json) |
@@ -12511,6 +12515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Jig Is Up! | 215152 | [215152-the-jig-is-up.json](./215152-the-jig-is-up.json) |
 | The Jigsaw Puzzle Room | 30168 | [30168-the-jigsaw-puzzle-room.json](./30168-the-jigsaw-puzzle-room.json) |
 | The Jimi Hendrix Case | 317508 | [317508-the-jimi-hendrix-case.json](./317508-the-jimi-hendrix-case.json) |
+| The Jimmy Timmy Power Hour: Co-Pilot Chaos | 435902 | [435902-the-jimmy-timmy-power-hour-co-pilot-chaos.json](./435902-the-jimmy-timmy-power-hour-co-pilot-chaos.json) |
 | The Jimmy's Souls | 104894 | [104894-the-jimmys-souls.json](./104894-the-jimmys-souls.json) |
 | The Jingol | 306972 | [306972-the-jingol.json](./306972-the-jingol.json) |
 | The Johnny Papa | 265124 | [265124-the-johnny-papa.json](./265124-the-johnny-papa.json) |
@@ -17202,6 +17207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Renovator: Origins | 193413 | [193413-the-renovator-origins.json](./193413-the-renovator-origins.json) |
 | The Repair House | 234542 | [234542-the-repair-house.json](./234542-the-repair-house.json) |
 | The Repairing Mantis | 171295 | [171295-the-repairing-mantis.json](./171295-the-repairing-mantis.json) |
+| The Replacements at Red Lake | 435959 | [435959-the-replacements-at-red-lake.json](./435959-the-replacements-at-red-lake.json) |
 | The Report: The Eastwind Creature | 319767 | [319767-the-report-the-eastwind-creature.json](./319767-the-report-the-eastwind-creature.json) |
 | The Reposessor | 71161 | [71161-the-reposessor.json](./71161-the-reposessor.json) |
 | The Repossessor | 81338 | [81338-the-repossessor.json](./81338-the-repossessor.json) |
@@ -22979,6 +22985,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tianlao Sokoban | 107820 | [107820-tianlao-sokoban.json](./107820-tianlao-sokoban.json) |
 | Tiānqì | 167820 | [167820-tianqi.json](./167820-tianqi.json) |
 | Tiānrén zhī Xuè: Ancient Relic | 394213 | [394213-tianren-zhi-xue-ancient-relic.json](./394213-tianren-zhi-xue-ancient-relic.json) |
+| Tiāntiān Dìxiàchéng | 435895 | [435895-tiantian-dixiacheng.json](./435895-tiantian-dixiacheng.json) |
 | Tiāntiān Tuōlājī | 96041 | [96041-tiantian-tuolaji.json](./96041-tiantian-tuolaji.json) |
 | Tianxia | 110023 | [110023-tianxia.json](./110023-tianxia.json) |
 | Tianxia Escort Agency | 433315 | [433315-tianxia-escort-agency.json](./433315-tianxia-escort-agency.json) |
@@ -35784,6 +35791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tug-of-War: Cybertruck | 252953 | [252953-tug-of-war-cybertruck.json](./252953-tug-of-war-cybertruck.json) |
 | Tuga Boy Adventures | 239094 | [239094-tuga-boy-adventures.json](./239094-tuga-boy-adventures.json) |
 | Tugboat Terror | 272715 | [272715-tugboat-terror.json](./272715-tugboat-terror.json) |
+| Tugboat's Boneventure | 435896 | [435896-tugboats-boneventure.json](./435896-tugboats-boneventure.json) |
 | Tuggowar | 187225 | [187225-tuggowar.json](./187225-tuggowar.json) |
 | Tuggowar: Arsenal Management | 358260 | [358260-tuggowar-arsenal-management.json](./358260-tuggowar-arsenal-management.json) |
 | Tugtics | 166323 | [166323-tugtics.json](./166323-tugtics.json) |
