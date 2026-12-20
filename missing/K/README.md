@@ -968,7 +968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaptein Sabeltann og Skatten i Lama Rama | 114623 | [114623-kaptein-sabeltann-og-skatten-i-lama-rama.json](./114623-kaptein-sabeltann-og-skatten-i-lama-rama.json) |
 | Kaputte Kranz Chap1 | 370992 | [370992-kaputte-kranz-chap1.json](./370992-kaputte-kranz-chap1.json) |
 | Kar Racing | 209845 | [209845-kar-racing.json](./209845-kar-racing.json) |
-| Kara | 405836 | [405836-kara.json](./405836-kara.json) |
 | Kara Fantasy | 334024 | [334024-kara-fantasy.json](./334024-kara-fantasy.json) |
 | Kara Legends | 133134 | [133134-kara-legends.json](./133134-kara-legends.json) |
 | Kara no Oukoku | 380433 | [380433-kara-no-oukoku.json](./380433-kara-no-oukoku.json) |
@@ -2106,7 +2105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kessen Daikaiju | 218231 | [218231-kessen-daikaiju.json](./218231-kessen-daikaiju.json) |
 | Kessen III | 20200 | [20200-kessen-iii.json](./20200-kessen-iii.json) |
 | Kessen! Dokapon Okukoku IV: Densetsu no Yuusha-tachi | 37963 | [37963-kessen-dokapon-okukoku-iv-densetsu-no-yuusha-tachi.json](./37963-kessen-dokapon-okukoku-iv-densetsu-no-yuusha-tachi.json) |
-| Kessis and her Geeky Secret | 405932 | [405932-kessis-and-her-geeky-secret.json](./405932-kessis-and-her-geeky-secret.json) |
 | Kessler Effect | 132520 | [132520-kessler-effect.json](./132520-kessler-effect.json) |
 | Kessler Syndrome | 247887 | [247887-kessler-syndrome.json](./247887-kessler-syndrome.json) |
 | Kessler: Orbital Incremental | 434038 | [434038-kessler-orbital-incremental.json](./434038-kessler-orbital-incremental.json) |
@@ -2138,7 +2136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keturan | 358470 | [358470-keturan.json](./358470-keturan.json) |
 | Ketz: Galactic Overlords | 327549 | [327549-ketz-galactic-overlords.json](./327549-ketz-galactic-overlords.json) |
 | Ketzal's Corridors | 47651 | [47651-ketzals-corridors.json](./47651-ketzals-corridors.json) |
-| Ketzer | 405720 | [405720-ketzer.json](./405720-ketzer.json) |
 | Kevin Costner's Waterworld | 221224 | [221224-kevin-costners-waterworld.json](./221224-kevin-costners-waterworld.json) |
 | Kevin Keegan's Player Manager | 42618 | [42618-kevin-keegans-player-manager.json](./42618-kevin-keegans-player-manager.json) |
 | Kevin Sheedy's AFL Coach 2002 | 79667 | [79667-kevin-sheedys-afl-coach-2002.json](./79667-kevin-sheedys-afl-coach-2002.json) |
@@ -3049,7 +3046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killzone 3 | 1867 | [1867-killzone-3.json](./1867-killzone-3.json) |
 | Killzone 3: Collector's Edition | 163151 | [163151-killzone-3-collectors-edition.json](./163151-killzone-3-collectors-edition.json) |
 | Killzone 3: Helghast Edition | 163147 | [163147-killzone-3-helghast-edition.json](./163147-killzone-3-helghast-edition.json) |
-| Killzone Extraction | 405907 | [405907-killzone-extraction.json](./405907-killzone-extraction.json) |
 | Killzone HD | 20003 | [20003-killzone-hd.json](./20003-killzone-hd.json) |
 | Killzone Trilogy | 23729 | [23729-killzone-trilogy.json](./23729-killzone-trilogy.json) |
 | Killzone: Collector's Edition | 43422 | [43422-killzone-collectors-edition.json](./43422-killzone-collectors-edition.json) |
@@ -4111,7 +4107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kiosk 199X | 390332 | [390332-kiosk-199x.json](./390332-kiosk-199x.json) |
 | Kiosk Simulator | 280398 | [280398-kiosk-simulator.json](./280398-kiosk-simulator.json) |
 | Kiospoly | 188785 | [188785-kiospoly.json](./188785-kiospoly.json) |
-| Kiou | 405681 | [405681-kiou.json](./405681-kiou.json) |
 | Kip 2: Beyond Boundaries | 360693 | [360693-kip-2-beyond-boundaries.json](./360693-kip-2-beyond-boundaries.json) |
 | Kip and Odosan | 236938 | [236938-kip-and-odosan.json](./236938-kip-and-odosan.json) |
 | Kip!: Space Runner | 101376 | [101376-kip-space-runner.json](./101376-kip-space-runner.json) |
@@ -6136,7 +6131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kotonoha Maichiru Natsu no Koe | 229998 | [229998-kotonoha-maichiru-natsu-no-koe.json](./229998-kotonoha-maichiru-natsu-no-koe.json) |
 | Kotonoha Tango | 194524 | [194524-kotonoha-tango.json](./194524-kotonoha-tango.json) |
 | Kotori Love Ex P | 139018 | [139018-kotori-love-ex-p.json](./139018-kotori-love-ex-p.json) |
-| Kotori no Tsubasa | 405511 | [405511-kotori-no-tsubasa.json](./405511-kotori-no-tsubasa.json) |
 | Kotori with a gun | 148384 | [148384-kotori-with-a-gun.json](./148384-kotori-with-a-gun.json) |
 | Kotoro | 218964 | [218964-kotoro.json](./218964-kotoro.json) |
 | Kotowari no Sketch | 367723 | [367723-kotowari-no-sketch.json](./367723-kotowari-no-sketch.json) |
