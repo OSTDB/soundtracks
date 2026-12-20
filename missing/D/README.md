@@ -7600,6 +7600,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depopulation | 75398 | [75398-depopulation.json](./75398-depopulation.json) |
 | Deposit Billionaire | 436753 | [436753-deposit-billionaire.json](./436753-deposit-billionaire.json) |
 | Depot Dungeons | 223821 | [223821-depot-dungeons.json](./223821-depot-dungeons.json) |
+| Depot Rush: Night Dispatch | 435881 | [435881-depot-rush-night-dispatch.json](./435881-depot-rush-night-dispatch.json) |
 | DepotDash | 385363 | [385363-depotdash.json](./385363-depotdash.json) |
 | DepowerBall | 126607 | [126607-depowerball.json](./126607-depowerball.json) |
 | Deppart Prototype | 256802 | [256802-deppart-prototype.json](./256802-deppart-prototype.json) |
@@ -13883,6 +13884,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Let Me Fade | 352220 | [352220-dont-let-me-fade.json](./352220-dont-let-me-fade.json) |
 | Don't Let Me Rot | 365209 | [365209-dont-let-me-rot.json](./365209-dont-let-me-rot.json) |
 | Don't Let the Teacher Know | 214281 | [214281-dont-let-the-teacher-know.json](./214281-dont-let-the-teacher-know.json) |
+| Don't Let Them Land Inc. | 435901 | [435901-dont-let-them-land-inc.json](./435901-dont-let-them-land-inc.json) |
 | Don't Lie Pack 1 | 256068 | [256068-dont-lie-pack-1.json](./256068-dont-lie-pack-1.json) |
 | Don't Lie Pack 2 | 256069 | [256069-dont-lie-pack-2.json](./256069-dont-lie-pack-2.json) |
 | Don't Look | 156708 | [156708-dont-look.json](./156708-dont-look.json) |
@@ -15837,6 +15839,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dr. Mini Games | 202163 | [202163-dr-mini-games.json](./202163-dr-mini-games.json) |
 | Dr. Moni Little Hospital | 232219 | [232219-dr-moni-little-hospital.json](./232219-dr-moni-little-hospital.json) |
 | Dr. Moonlight's Happyworld | 387515 | [387515-dr-moonlights-happyworld.json](./387515-dr-moonlights-happyworld.json) |
+| Dr. Moreau's Experiment | 435445 | [435445-dr-moreaus-experiment.json](./435445-dr-moreaus-experiment.json) |
 | Dr. Murph | 304703 | [304703-dr-murph.json](./304703-dr-murph.json) |
 | Dr. Muto | 248455 | [248455-dr-muto.json](./248455-dr-muto.json) |
 | Dr. Muto | 3895 | [3895-dr-muto.json](./3895-dr-muto.json) |
@@ -18298,6 +18301,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drift Clash Online Racing | 227241 | [227241-drift-clash-online-racing.json](./227241-drift-clash-online-racing.json) |
 | Drift Clicker | 233496 | [233496-drift-clicker.json](./233496-drift-clicker.json) |
 | Drift Desert Race | 339570 | [339570-drift-desert-race.json](./339570-drift-desert-race.json) |
+| Drift Dispatch | 435450 | [435450-drift-dispatch.json](./435450-drift-dispatch.json) |
 | Drift Draft Destroy | 240927 | [240927-drift-draft-destroy.json](./240927-drift-draft-destroy.json) |
 | Drift Empire | 390257 | [390257-drift-empire.json](./390257-drift-empire.json) |
 | Drift Experience Japan | 234533 | [234533-drift-experience-japan.json](./234533-drift-experience-japan.json) |
@@ -19291,6 +19295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dubspace: Chapter 1 | 394775 | [394775-dubspace-chapter-1.json](./394775-dubspace-chapter-1.json) |
 | Dubstep Bird | 143588 | [143588-dubstep-bird.json](./143588-dubstep-bird.json) |
 | Dubstep Sound Pack | 343860 | [343860-dubstep-sound-pack.json](./343860-dubstep-sound-pack.json) |
+| Dubstep: Solar System | 435916 | [435916-dubstep-solar-system.json](./435916-dubstep-solar-system.json) |
 | Dubu Rush | 195583 | [195583-dubu-rush.json](./195583-dubu-rush.json) |
 | DubWars | 36348 | [36348-dubwars.json](./36348-dubwars.json) |
 | Ducati Challenge | 118892 | [118892-ducati-challenge.json](./118892-ducati-challenge.json) |
@@ -19442,6 +19447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duckside | 295239 | [295239-duckside.json](./295239-duckside.json) |
 | DuckSoup Dungeon | 177471 | [177471-ducksoup-dungeon.json](./177471-ducksoup-dungeon.json) |
 | Duckstazy Classic | 265755 | [265755-duckstazy-classic.json](./265755-duckstazy-classic.json) |
+| Duckstorm | 435882 | [435882-duckstorm.json](./435882-duckstorm.json) |
 | Duckstroma | 370296 | [370296-duckstroma.json](./370296-duckstroma.json) |
 | DuckStruck | 371326 | [371326-duckstruck.json](./371326-duckstruck.json) |
 | DuckTales QuackShots | 140087 | [140087-ducktales-quackshots.json](./140087-ducktales-quackshots.json) |
