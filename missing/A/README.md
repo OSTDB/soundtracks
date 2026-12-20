@@ -10427,7 +10427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ancient | 271352 | [271352-ancient.json](./271352-ancient.json) |
 | Ancient | 371889 | [371889-ancient.json](./371889-ancient.json) |
 | Ancient Abyss | 107024 | [107024-ancient-abyss.json](./107024-ancient-abyss.json) |
-| Ancient Adventure | 406222 | [406222-ancient-adventure.json](./406222-ancient-adventure.json) |
 | Ancient Adventures | 205841 | [205841-ancient-adventures.json](./205841-ancient-adventures.json) |
 | Ancient Aliens | 136707 | [136707-ancient-aliens.json](./136707-ancient-aliens.json) |
 | Ancient Aliens: Chapter 1 - The Roots of Sound | 58017 | [58017-ancient-aliens-chapter-1-the-roots-of-sound.json](./58017-ancient-aliens-chapter-1-the-roots-of-sound.json) |
