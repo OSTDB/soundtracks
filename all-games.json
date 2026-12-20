@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T00:56:01.197Z",
-  "total_soundtracks": 4237,
+  "generated_at": "2026-12-20T01:25:54.928Z",
+  "total_soundtracks": 4238,
   "games": [
     {
       "igdb_id": 292844,
@@ -9425,7 +9425,7 @@
         {
           "album_name": "Copy Cats Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/220x4fIkplMTTaz7SuK1Km",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/copy-cats-original-soundtrack/6836513363",
           "album_link_url": ""
         }
       ]
@@ -20760,6 +20760,20 @@
           "album_name": "Happy Game (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/22wfKDQQWIZnqyZ4GDhgLf",
           "apple_music_url": "https://music.apple.com/us/album/happy-game-original-game-soundtrack/1596483230",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407065,
+      "game_name": "Happy's Humble Burger Cult",
+      "game_url": "https://ostdb.net/games/happys-humble-burger-cult",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273778bb8ded52634e86ef649ea",
+      "albums": [
+        {
+          "album_name": "Happy's Humble Burger Cult Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7mJTZAgMYHES98WT23tgYq",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
