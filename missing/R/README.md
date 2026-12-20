@@ -2908,6 +2908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re:Birthday Song: Koi wo Utau Shinigami - Another Record | 199220 | [199220-re-birthday-song-koi-wo-utau-shinigami-another-record.json](./199220-re-birthday-song-koi-wo-utau-shinigami-another-record.json) |
 | Re:Blade | 388692 | [388692-re-blade.json](./388692-re-blade.json) |
 | Re:bound | 229012 | [229012-re-bound.json](./229012-re-bound.json) |
+| Re:Bound | 435893 | [435893-re-bound.json](./435893-re-bound.json) |
 | Re:Bounding | 107668 | [107668-re-bounding.json](./107668-re-bounding.json) |
 | Re:Burn The Bonfire of Taiwan | 369448 | [369448-re-burn-the-bonfire-of-taiwan.json](./369448-re-burn-the-bonfire-of-taiwan.json) |
 | Re:Call | 364068 | [364068-re-call.json](./364068-re-call.json) |
