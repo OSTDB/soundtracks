@@ -917,7 +917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenless Zone Zero: Update 2.6 - Encore for an Old Dream | 388532 | [388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json](./388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json) |
 | Zenless Zone Zero: Update 2.7 - Champions Never Fall to the Past | 395633 | [395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json](./395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json) |
 | Zenless Zone Zero: Update 2.8 - New Eridan Sunset | 400497 | [400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json](./400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json) |
-| Zenless Zone Zero: Update 3.0 - A Sleepwalker's Confession | 406810 | [406810-zenless-zone-zero-update-3-0-a-sleepwalkers-confession.json](./406810-zenless-zone-zero-update-3-0-a-sleepwalkers-confession.json) |
 | Zenmai Zamurai | 124128 | [124128-zenmai-zamurai.json](./124128-zenmai-zamurai.json) |
 | Zeno | 186429 | [186429-zeno.json](./186429-zeno.json) |
 | Zeno | 281232 | [281232-zeno.json](./281232-zeno.json) |
@@ -1000,7 +999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Caliber: Reloaded | 174559 | [174559-zero-caliber-reloaded.json](./174559-zero-caliber-reloaded.json) |
 | Zero Chastity: A Sultry Summer Holiday | 192566 | [192566-zero-chastity-a-sultry-summer-holiday.json](./192566-zero-chastity-a-sultry-summer-holiday.json) |
 | Zero City: Try to Survive | 140935 | [140935-zero-city-try-to-survive.json](./140935-zero-city-try-to-survive.json) |
-| Zero Clearance | 406396 | [406396-zero-clearance.json](./406396-zero-clearance.json) |
 | Zero Comico | 185970 | [185970-zero-comico.json](./185970-zero-comico.json) |
 | Zero Conflict TD | 271276 | [271276-zero-conflict-td.json](./271276-zero-conflict-td.json) |
 | Zero Core: Exile | 140579 | [140579-zero-core-exile.json](./140579-zero-core-exile.json) |
@@ -1102,7 +1100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero spring episode 3 | 114305 | [114305-zero-spring-episode-3.json](./114305-zero-spring-episode-3.json) |
 | Zero Strain | 118002 | [118002-zero-strain.json](./118002-zero-strain.json) |
 | Zero Stress King: Idle Defense | 389938 | [389938-zero-stress-king-idle-defense.json](./389938-zero-stress-king-idle-defense.json) |
-| Zero Sum | 406149 | [406149-zero-sum.json](./406149-zero-sum.json) |
 | Zero Sum Future | 107751 | [107751-zero-sum-future.json](./107751-zero-sum-future.json) |
 | Zero Target | 272797 | [272797-zero-target.json](./272797-zero-target.json) |
 | Zero Team USA | 40207 | [40207-zero-team-usa.json](./40207-zero-team-usa.json) |
@@ -1165,7 +1162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zerone | 172338 | [172338-zerone.json](./172338-zerone.json) |
 | Zerone 2D | 161899 | [161899-zerone-2d.json](./161899-zerone-2d.json) |
 | Zerone Episode 1 Gunner | 114870 | [114870-zerone-episode-1-gunner.json](./114870-zerone-episode-1-gunner.json) |
-| ZeroOut | 406514 | [406514-zeroout.json](./406514-zeroout.json) |
 | ZeroPrompt | 399860 | [399860-zeroprompt.json](./399860-zeroprompt.json) |
 | Zeroptian Invasion | 111576 | [111576-zeroptian-invasion.json](./111576-zeroptian-invasion.json) |
 | ZeroRanger | 59737 | [59737-zeroranger.json](./59737-zeroranger.json) |
@@ -1206,7 +1202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZetaZania Part 1: Vampire Pirates from Uranus | 336871 | [336871-zetazania-part-1-vampire-pirates-from-uranus.json](./336871-zetazania-part-1-vampire-pirates-from-uranus.json) |
 | Zether | 111582 | [111582-zether.json](./111582-zether.json) |
 | Zetria | 199554 | [199554-zetria.json](./199554-zetria.json) |
-| Zetrya: Dungeon Dive | 406138 | [406138-zetrya-dungeon-dive.json](./406138-zetrya-dungeon-dive.json) |
 | Zetsubou Prison | 123778 | [123778-zetsubou-prison.json](./123778-zetsubou-prison.json) |
 | Zettai Fukujuu Princess ~Kijoku Kakumeiroku~ | 133263 | [133263-zettai-fukujuu-princess-kijoku-kakumeiroku.json](./133263-zettai-fukujuu-princess-kijoku-kakumeiroku.json) |
 | Zettai Kaikyuu Gakuen Shiawase-iro no Tobira | 224195 | [224195-zettai-kaikyuu-gakuen-shiawase-iro-no-tobira.json](./224195-zettai-kaikyuu-gakuen-shiawase-iro-no-tobira.json) |
