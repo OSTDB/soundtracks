@@ -1522,6 +1522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FallThru | 229317 | [229317-fallthru.json](./229317-fallthru.json) |
 | FallTower | 166801 | [166801-falltower.json](./166801-falltower.json) |
 | Fallumns | 163139 | [163139-fallumns.json](./163139-fallumns.json) |
+| Fallwing | 436569 | [436569-fallwing.json](./436569-fallwing.json) |
 | Falnarion Tactics | 111931 | [111931-falnarion-tactics.json](./111931-falnarion-tactics.json) |
 | Falnarion Tactics II | 118040 | [118040-falnarion-tactics-ii.json](./118040-falnarion-tactics-ii.json) |
 | Falnarion Tactics III | 280159 | [280159-falnarion-tactics-iii.json](./280159-falnarion-tactics-iii.json) |
@@ -6275,6 +6276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Finis | 213013 | [213013-finis.json](./213013-finis.json) |
 | Finis Actus | 389730 | [389730-finis-actus.json](./389730-finis-actus.json) |
 | Finish Report | 255306 | [255306-finish-report.json](./255306-finish-report.json) |
+| Finish the Kabsa | 436560 | [436560-finish-the-kabsa.json](./436560-finish-the-kabsa.json) |
 | Finished! | 249765 | [249765-finished.json](./249765-finished.json) |
 | Finishline | 320096 | [320096-finishline.json](./320096-finishline.json) |
 | Finite State Automaton Challenges | 271106 | [271106-finite-state-automaton-challenges.json](./271106-finite-state-automaton-challenges.json) |
