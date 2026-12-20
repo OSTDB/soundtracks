@@ -6930,6 +6930,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kusari Kingdom | 190974 | [190974-kusari-kingdom.json](./190974-kusari-kingdom.json) |
 | Kusarihime: Euthanasia | 138804 | [138804-kusarihime-euthanasia.json](./138804-kusarihime-euthanasia.json) |
 | Kusarihime: Jamais Vu | 331686 | [331686-kusarihime-jamais-vu.json](./331686-kusarihime-jamais-vu.json) |
+| Kusatta Kajitsu: Rotten Fruit | 436571 | [436571-kusatta-kajitsu-rotten-fruit.json](./436571-kusatta-kajitsu-rotten-fruit.json) |
 | Kush Quest | 336255 | [336255-kush-quest.json](./336255-kush-quest.json) |
 | Kuso | 146743 | [146743-kuso.json](./146743-kuso.json) |
 | Kuso Ecstasy | 277058 | [277058-kuso-ecstasy.json](./277058-kuso-ecstasy.json) |
