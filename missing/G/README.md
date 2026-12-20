@@ -2766,7 +2766,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geisha's Heart: Romance Among the Cherry Blossoms | 378852 | [378852-geishas-heart-romance-among-the-cherry-blossoms.json](./378852-geishas-heart-romance-among-the-cherry-blossoms.json) |
 | Geist | 267033 | [267033-geist.json](./267033-geist.json) |
 | Geist Force | 62131 | [62131-geist-force.json](./62131-geist-force.json) |
-| Geist Heist | 403931 | [403931-geist-heist.json](./403931-geist-heist.json) |
 | Geisterbahnhof | 362990 | [362990-geisterbahnhof.json](./362990-geisterbahnhof.json) |
 | Geisterland | 159382 | [159382-geisterland.json](./159382-geisterland.json) |
 | Geki Atsu!! Pachige Damashii Vol.2: Evangelion - Shinjitsu no Tsubasa | 178404 | [178404-geki-atsu-pachige-damashii-vol-2-evangelion-shinjitsu-no-tsubasa.json](./178404-geki-atsu-pachige-damashii-vol-2-evangelion-shinjitsu-no-tsubasa.json) |
