@@ -22167,6 +22167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Ambitious Girlfriend | 299522 | [299522-my-ambitious-girlfriend.json](./299522-my-ambitious-girlfriend.json) |
 | My Amusement Park | 230438 | [230438-my-amusement-park.json](./230438-my-amusement-park.json) |
 | My Amusement Park | 47929 | [47929-my-amusement-park.json](./47929-my-amusement-park.json) |
+| My Amusement Park / Digging for Dinosaurs - 2 Game Pack | 436561 | [436561-my-amusement-park-digging-for-dinosaurs-2-game-pack.json](./436561-my-amusement-park-digging-for-dinosaurs-2-game-pack.json) |
 | My Angel | 217770 | [217770-my-angel.json](./217770-my-angel.json) |
 | My Angel Girlfriend | 218657 | [218657-my-angel-girlfriend.json](./218657-my-angel-girlfriend.json) |
 | My Angel Romance | 299621 | [299621-my-angel-romance.json](./299621-my-angel-romance.json) |
