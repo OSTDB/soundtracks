@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T00:35:55.177Z",
-  "total_soundtracks": 4236,
+  "generated_at": "2026-12-20T00:56:01.197Z",
+  "total_soundtracks": 4237,
   "games": [
     {
       "igdb_id": 292844,
@@ -4061,7 +4061,7 @@
         {
           "album_name": "B.O.B.Y's Journey (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/06P1k71Le4mkmHyAmoEvmh",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/b-o-b-ys-journey-original-video-game-soundtrack/6819299015",
           "album_link_url": ""
         }
       ]
@@ -9412,6 +9412,20 @@
           "album_name": "Copoka (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3BsS234quALtkvQnhowb7N",
           "apple_music_url": "https://music.apple.com/us/album/copoka-original-soundtrack/1217628792",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407162,
+      "game_name": "Copy Cats",
+      "game_url": "https://ostdb.net/games/copy-cats",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735c62881a3890747ed259836b",
+      "albums": [
+        {
+          "album_name": "Copy Cats Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/220x4fIkplMTTaz7SuK1Km",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
