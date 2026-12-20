@@ -13641,7 +13641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Caves & Cliffs - Part I | 222587 | [222587-minecraft-caves-and-cliffs-part-i.json](./222587-minecraft-caves-and-cliffs-part-i.json) |
 | Minecraft: Caves & Cliffs - Part II | 222606 | [222606-minecraft-caves-and-cliffs-part-ii.json](./222606-minecraft-caves-and-cliffs-part-ii.json) |
 | Minecraft: Caves & Cliffs - Part II | 223159 | [223159-minecraft-caves-and-cliffs-part-ii.json](./223159-minecraft-caves-and-cliffs-part-ii.json) |
-| Minecraft: Chaos Cubed | 406874 | [406874-minecraft-chaos-cubed.json](./406874-minecraft-chaos-cubed.json) |
 | Minecraft: Chase the Skies | 336254 | [336254-minecraft-chase-the-skies.json](./336254-minecraft-chase-the-skies.json) |
 | Minecraft: Chase the Skies | 336257 | [336257-minecraft-chase-the-skies.json](./336257-minecraft-chase-the-skies.json) |
 | Minecraft: China Edition | 129496 | [129496-minecraft-china-edition.json](./129496-minecraft-china-edition.json) |
