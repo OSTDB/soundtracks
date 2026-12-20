@@ -211,7 +211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | G.G. Series: Shin Hero Ouga | 67370 | [67370-g-g-series-shin-hero-ouga.json](./67370-g-g-series-shin-hero-ouga.json) |
 | G.H.O.S.T. Chronicles: Phantom of the Faire | 209598 | [209598-g-h-o-s-t-chronicles-phantom-of-the-faire.json](./209598-g-h-o-s-t-chronicles-phantom-of-the-faire.json) |
 | G.H.O.S.T. Hunters: The Haunting of Majesty Manor | 209751 | [209751-g-h-o-s-t-hunters-the-haunting-of-majesty-manor.json](./209751-g-h-o-s-t-hunters-the-haunting-of-majesty-manor.json) |
-| G.H.O.S.T.: Ghost Hunt Ops Special Team | 405787 | [405787-g-h-o-s-t-ghost-hunt-ops-special-team.json](./405787-g-h-o-s-t-ghost-hunt-ops-special-team.json) |
 | G.I. Joe | 178246 | [178246-g-i-joe.json](./178246-g-i-joe.json) |
 | G.I. Joe: A Real American Hero | 218433 | [218433-g-i-joe-a-real-american-hero.json](./218433-g-i-joe-a-real-american-hero.json) |
 | G.I. Joe: A Real American Hero | 25981 | [25981-g-i-joe-a-real-american-hero.json](./25981-g-i-joe-a-real-american-hero.json) |
@@ -2338,7 +2337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gaslamp Cases XIII: The Crimson Portrait | 393710 | [393710-gaslamp-cases-xiii-the-crimson-portrait.json](./393710-gaslamp-cases-xiii-the-crimson-portrait.json) |
 | Gaslamp Cases: The Deadly Machine | 171648 | [171648-gaslamp-cases-the-deadly-machine.json](./171648-gaslamp-cases-the-deadly-machine.json) |
 | Gaslighters | 348668 | [348668-gaslighters.json](./348668-gaslighters.json) |
-| Gaslit Bay | 405686 | [405686-gaslit-bay.json](./405686-gaslit-bay.json) |
 | Gasnator | 229796 | [229796-gasnator.json](./229796-gasnator.json) |
 | Gasoline Gypsies Game | 218788 | [218788-gasoline-gypsies-game.json](./218788-gasoline-gypsies-game.json) |
 | Gasp | 34152 | [34152-gasp.json](./34152-gasp.json) |
@@ -2346,7 +2344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gasparilla: Quest for the Key | 69628 | [69628-gasparilla-quest-for-the-key.json](./69628-gasparilla-quest-for-the-key.json) |
 | Gasping.2 | 303994 | [303994-gasping-2.json](./303994-gasping-2.json) |
 | Gassy Choose Your Own Adventure Weirdo | 260457 | [260457-gassy-choose-your-own-adventure-weirdo.json](./260457-gassy-choose-your-own-adventure-weirdo.json) |
-| Gassy GaoGao | 405545 | [405545-gassy-gaogao.json](./405545-gassy-gaogao.json) |
 | Gassy Getaway | 310076 | [310076-gassy-getaway.json](./310076-gassy-getaway.json) |
 | Gassy Man | 137364 | [137364-gassy-man.json](./137364-gassy-man.json) |
 | Gassy Mob | 59816 | [59816-gassy-mob.json](./59816-gassy-mob.json) |
@@ -2443,7 +2440,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gather | 247841 | [247841-gather.json](./247841-gather.json) |
 | Gather CCG | 401543 | [401543-gather-ccg.json](./401543-gather-ccg.json) |
 | Gather the Gems! | 100013 | [100013-gather-the-gems.json](./100013-gather-the-gems.json) |
-| Gathera | 405563 | [405563-gathera.json](./405563-gathera.json) |
 | Gatherers | 208179 | [208179-gatherers.json](./208179-gatherers.json) |
 | Gathering Our Childhoods | 249756 | [249756-gathering-our-childhoods.json](./249756-gathering-our-childhoods.json) |
 | Gatherings | 301483 | [301483-gatherings.json](./301483-gatherings.json) |
@@ -3404,7 +3400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gensokyo no Nazo | 62253 | [62253-gensokyo-no-nazo.json](./62253-gensokyo-no-nazo.json) |
 | Gensokyo Odyssey | 192364 | [192364-gensokyo-odyssey.json](./192364-gensokyo-odyssey.json) |
 | Gensokyo Pro Wrestling Muscle Tag Match | 287891 | [287891-gensokyo-pro-wrestling-muscle-tag-match.json](./287891-gensokyo-pro-wrestling-muscle-tag-match.json) |
-| Gensokyo Recollection | 405977 | [405977-gensokyo-recollection.json](./405977-gensokyo-recollection.json) |
 | Gensokyo Rolling Force | 105313 | [105313-gensokyo-rolling-force.json](./105313-gensokyo-rolling-force.json) |
 | Gensokyo: Presumption of Guilt - Pansies Before Dawn | 311149 | [311149-gensokyo-presumption-of-guilt-pansies-before-dawn.json](./311149-gensokyo-presumption-of-guilt-pansies-before-dawn.json) |
 | Gensou Gold Rush | 362023 | [362023-gensou-gold-rush.json](./362023-gensou-gold-rush.json) |
@@ -4032,7 +4027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghost Code: Ignite | 365393 | [365393-ghost-code-ignite.json](./365393-ghost-code-ignite.json) |
 | Ghost College | 150640 | [150640-ghost-college.json](./150640-ghost-college.json) |
 | Ghost College: Hotel Fright - Chapter 1 | 193427 | [193427-ghost-college-hotel-fright-chapter-1.json](./193427-ghost-college-hotel-fright-chapter-1.json) |
-| Ghost Control | 405546 | [405546-ghost-control.json](./405546-ghost-control.json) |
 | Ghost Croquet | 32751 | [32751-ghost-croquet.json](./32751-ghost-croquet.json) |
 | Ghost Dance | 301324 | [301324-ghost-dance.json](./301324-ghost-dance.json) |
 | Ghost Deliverer | 350393 | [350393-ghost-deliverer.json](./350393-ghost-deliverer.json) |
@@ -5628,7 +5622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gloria in Somnium | 308426 | [308426-gloria-in-somnium.json](./308426-gloria-in-somnium.json) |
 | Gloria Union: Twin Fates in Blue Ocean | 66057 | [66057-gloria-union-twin-fates-in-blue-ocean.json](./66057-gloria-union-twin-fates-in-blue-ocean.json) |
 | Gloria Victis | 23282 | [23282-gloria-victis.json](./23282-gloria-victis.json) |
-| Gloria Victis: Merchant Pack | 405949 | [405949-gloria-victis-merchant-pack.json](./405949-gloria-victis-merchant-pack.json) |
 | Gloria: Kindan no Ketsuzoku | 94940 | [94940-gloria-kindan-no-ketsuzoku.json](./94940-gloria-kindan-no-ketsuzoku.json) |
 | Gloria's House | 363648 | [363648-glorias-house.json](./363648-glorias-house.json) |
 | Gloriana | 169888 | [169888-gloriana.json](./169888-gloriana.json) |
@@ -6573,7 +6566,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God: The Game | 264872 | [264872-god-the-game.json](./264872-god-the-game.json) |
 | God'n Spy Add-on: Power & Revolution 2023 Edition | 256989 | [256989-godn-spy-add-on-power-and-revolution-2023-edition.json](./256989-godn-spy-add-on-power-and-revolution-2023-edition.json) |
 | God's Basement | 87965 | [87965-gods-basement.json](./87965-gods-basement.json) |
-| God’s Blessing on That Desire World! | 405872 | [405872-god-s-blessing-on-that-desire-world.json](./405872-god-s-blessing-on-that-desire-world.json) |
 | God's Challenge | 128080 | [128080-gods-challenge.json](./128080-gods-challenge.json) |
 | God's Continent | 365355 | [365355-gods-continent.json](./365355-gods-continent.json) |
 | God's Death | 32747 | [32747-gods-death.json](./32747-gods-death.json) |
@@ -7013,7 +7005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Scrapping Simulator | 289528 | [289528-gold-scrapping-simulator.json](./289528-gold-scrapping-simulator.json) |
 | Gold Seeker | 285490 | [285490-gold-seeker.json](./285490-gold-seeker.json) |
 | Gold Taker | 239112 | [239112-gold-taker.json](./239112-gold-taker.json) |
-| Gold Up | 405619 | [405619-gold-up.json](./405619-gold-up.json) |
 | Gold Wiper | 197966 | [197966-gold-wiper.json](./197966-gold-wiper.json) |
 | Gold, Silver, Bronze | 70300 | [70300-gold-silver-bronze.json](./70300-gold-silver-bronze.json) |
 | Gold's Gym Dance Workout | 51074 | [51074-golds-gym-dance-workout.json](./51074-golds-gym-dance-workout.json) |
@@ -7611,8 +7602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Good Girl Gone Bad | 127911 | [127911-good-girl-gone-bad.json](./127911-good-girl-gone-bad.json) |
 | Good Girls | 148175 | [148175-good-girls.json](./148175-good-girls.json) |
 | Good Girls: Angels With Dirty Intentions | 399638 | [399638-good-girls-angels-with-dirty-intentions.json](./399638-good-girls-angels-with-dirty-intentions.json) |
-| Good Girls: Seduction Starts With a Smile | 406066 | [406066-good-girls-seduction-starts-with-a-smile.json](./406066-good-girls-seduction-starts-with-a-smile.json) |
-| Good Girls: Sweet Faces | 405909 | [405909-good-girls-sweet-faces.json](./405909-good-girls-sweet-faces.json) |
 | Good Girls: Temptation in Disguise | 402006 | [402006-good-girls-temptation-in-disguise.json](./402006-good-girls-temptation-in-disguise.json) |
 | Good God! | 400882 | [400882-good-god.json](./400882-good-god.json) |
 | Good Goliath | 132187 | [132187-good-goliath.json](./132187-good-goliath.json) |
@@ -8997,7 +8986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grass Simulator | 36193 | [36193-grass-simulator.json](./36193-grass-simulator.json) |
 | Grass Toucher | 373091 | [373091-grass-toucher.json](./373091-grass-toucher.json) |
 | Grassassins | 310049 | [310049-grassassins.json](./310049-grassassins.json) |
-| GrassChopper | 405840 | [405840-grasschopper.json](./405840-grasschopper.json) |
 | Grassfires of Veldstar | 183328 | [183328-grassfires-of-veldstar.json](./183328-grassfires-of-veldstar.json) |
 | GrassGames Cribbage | 88220 | [88220-grassgames-cribbage.json](./88220-grassgames-cribbage.json) |
 | GrassGames Hearts 3 | 224835 | [224835-grassgames-hearts-3.json](./224835-grassgames-hearts-3.json) |
@@ -10070,7 +10058,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GridBeat! | 366584 | [366584-gridbeat.json](./366584-gridbeat.json) |
 | Gridberd | 35212 | [35212-gridberd.json](./35212-gridberd.json) |
 | Gridblocked | 204719 | [204719-gridblocked.json](./204719-gridblocked.json) |
-| Gridbound Tactics | 405892 | [405892-gridbound-tactics.json](./405892-gridbound-tactics.json) |
 | Gridbug | 67680 | [67680-gridbug.json](./67680-gridbug.json) |
 | Gridbusters | 382494 | [382494-gridbusters.json](./382494-gridbusters.json) |
 | Gridcannon Evolution | 123946 | [123946-gridcannon-evolution.json](./123946-gridcannon-evolution.json) |
@@ -10132,7 +10119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridspech | 238610 | [238610-gridspech.json](./238610-gridspech.json) |
 | Gridtrap | 297246 | [297246-gridtrap.json](./297246-gridtrap.json) |
 | GridVR | 29780 | [29780-gridvr.json](./29780-gridvr.json) |
-| Gridwalker | 405587 | [405587-gridwalker.json](./405587-gridwalker.json) |
 | Gridwardens | 395905 | [395905-gridwardens.json](./395905-gridwardens.json) |
 | GridWars | 92989 | [92989-gridwars.json](./92989-gridwars.json) |
 | Gridz | 229815 | [229815-gridz.json](./229815-gridz.json) |
@@ -11406,7 +11392,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guilded Youth | 172506 | [172506-guilded-youth.json](./172506-guilded-youth.json) |
 | Guildford Castle VR | 268043 | [268043-guildford-castle-vr.json](./268043-guildford-castle-vr.json) |
 | Guildlings | 96257 | [96257-guildlings.json](./96257-guildlings.json) |
-| Guildmaker | 405855 | [405855-guildmaker.json](./405855-guildmaker.json) |
 | Guildmaster Story | 115475 | [115475-guildmaster-story.json](./115475-guildmaster-story.json) |
 | Guildmaster: Gratuitous Subtitle | 141021 | [141021-guildmaster-gratuitous-subtitle.json](./141021-guildmaster-gratuitous-subtitle.json) |
 | Guildmasters | 197990 | [197990-guildmasters.json](./197990-guildmasters.json) |
@@ -11417,7 +11402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guilds of Gods | 130775 | [130775-guilds-of-gods.json](./130775-guilds-of-gods.json) |
 | Guilds of Gods | 182098 | [182098-guilds-of-gods.json](./182098-guilds-of-gods.json) |
 | Guilds of Greybrook | 373166 | [373166-guilds-of-greybrook.json](./373166-guilds-of-greybrook.json) |
-| Guilds of Mountgate | 405523 | [405523-guilds-of-mountgate.json](./405523-guilds-of-mountgate.json) |
 | Guile | 13249 | [13249-guile.json](./13249-guile.json) |
 | Guile & Glory: Firstborn | 116597 | [116597-guile-and-glory-firstborn.json](./116597-guile-and-glory-firstborn.json) |
 | Guiling's Adventure | 355200 | [355200-guilings-adventure.json](./355200-guilings-adventure.json) |
@@ -11909,7 +11893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guncotton | 270850 | [270850-guncotton.json](./270850-guncotton.json) |
 | Guncraft | 10382 | [10382-guncraft.json](./10382-guncraft.json) |
 | Guncrafter | 343805 | [343805-guncrafter.json](./343805-guncrafter.json) |
-| Guncrypt | 405589 | [405589-guncrypt.json](./405589-guncrypt.json) |
 | Gundam 0079: The War for Earth | 70795 | [70795-gundam-0079-the-war-for-earth.json](./70795-gundam-0079-the-war-for-earth.json) |
 | Gundam Assault Survive | 67126 | [67126-gundam-assault-survive.json](./67126-gundam-assault-survive.json) |
 | Gundam Battle Assault 2 | 45007 | [45007-gundam-battle-assault-2.json](./45007-gundam-battle-assault-2.json) |
@@ -12453,7 +12436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gutsy Grid | 402438 | [402438-gutsy-grid.json](./402438-gutsy-grid.json) |
 | Gutsy the Guinea Pig | 185736 | [185736-gutsy-the-guinea-pig.json](./185736-gutsy-the-guinea-pig.json) |
 | Guttang Gottong | 91509 | [91509-guttang-gottong.json](./91509-guttang-gottong.json) |
-| Gutted: Infested Crypts | 405682 | [405682-gutted-infested-crypts.json](./405682-gutted-infested-crypts.json) |
 | Gutter | 94371 | [94371-gutter.json](./94371-gutter.json) |
 | Gutter Night | 376028 | [376028-gutter-night.json](./376028-gutter-night.json) |
 | Gutter Priestess | 345619 | [345619-gutter-priestess.json](./345619-gutter-priestess.json) |
@@ -12480,7 +12462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guy vs. The Wicked and Nefarious Land | 62413 | [62413-guy-vs-the-wicked-and-nefarious-land.json](./62413-guy-vs-the-wicked-and-nefarious-land.json) |
 | Guy Who Sells Jars | 353778 | [353778-guy-who-sells-jars.json](./353778-guy-who-sells-jars.json) |
 | Guy: By Hook or by Crook | 170266 | [170266-guy-by-hook-or-by-crook.json](./170266-guy-by-hook-or-by-crook.json) |
-| Guys with Magnets | 405741 | [405741-guys-with-magnets.json](./405741-guys-with-magnets.json) |
 | GuyzGamez A Nightmare on GuyGamez Street: The Cursed Forest of Doom | 289517 | [289517-guyzgamez-a-nightmare-on-guygamez-street-the-cursed-forest-of-doom.json](./289517-guyzgamez-a-nightmare-on-guygamez-street-the-cursed-forest-of-doom.json) |
 | Gūzhùyīzhì de Míngtiān | 221048 | [221048-guzhuyizhi-de-mingtian.json](./221048-guzhuyizhi-de-mingtian.json) |
 | Guzzler | 13865 | [13865-guzzler.json](./13865-guzzler.json) |
