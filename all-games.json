@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T01:45:53.256Z",
-  "total_soundtracks": 4239,
+  "generated_at": "2026-12-20T02:25:55.905Z",
+  "total_soundtracks": 4240,
   "games": [
     {
       "igdb_id": 292844,
@@ -20773,7 +20773,7 @@
         {
           "album_name": "Happy's Humble Burger Cult Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7mJTZAgMYHES98WT23tgYq",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/happys-humble-burger-cult-original-game-soundtrack/6794498550",
           "album_link_url": ""
         }
       ]
@@ -28733,7 +28733,7 @@
         {
           "album_name": "Mind Inc (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1LJcYhe9Jsw1wqXWW1otIr",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mind-inc-original-game-soundtrack/6810343480",
           "album_link_url": ""
         }
       ]
@@ -28913,6 +28913,20 @@
         {
           "album_name": "Minecraft Earth (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2drEQYv4eaDTX4psee3eLU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 406874,
+      "game_name": "Minecraft: Chaos Cubed",
+      "game_url": "https://ostdb.net/games/minecraft-chaos-cubed",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273fdccea62e74a53e0818819b8",
+      "albums": [
+        {
+          "album_name": "Minecraft: Chaos Cubed (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7qP2RO8Zm1u47l8pbgtU25",
           "apple_music_url": "",
           "album_link_url": ""
         }
