@@ -1061,6 +1061,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Palamedes | 344064 | [344064-palamedes.json](./344064-palamedes.json) |
 | Palamedes | 40563 | [40563-palamedes.json](./40563-palamedes.json) |
 | Palamedes II: Star Twinkles | 48808 | [48808-palamedes-ii-star-twinkles.json](./48808-palamedes-ii-star-twinkles.json) |
+| Palavra Certa | 436543 | [436543-palavra-certa.json](./436543-palavra-certa.json) |
 | Palavras Cruzadas: O Globo | 252063 | [252063-palavras-cruzadas-o-globo.json](./252063-palavras-cruzadas-o-globo.json) |
 | Palavrinhas | 329784 | [329784-palavrinhas.json](./329784-palavrinhas.json) |
 | Paldorian Defense | 394331 | [394331-paldorian-defense.json](./394331-paldorian-defense.json) |
@@ -5413,6 +5414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Petal Runner | 305031 | [305031-petal-runner.json](./305031-petal-runner.json) |
 | Petal to the Metal | 141957 | [141957-petal-to-the-metal.json](./141957-petal-to-the-metal.json) |
 | Petals | 222614 | [222614-petals.json](./222614-petals.json) |
+| Petals and Pots: Plant Shop Simulator | 436522 | [436522-petals-and-pots-plant-shop-simulator.json](./436522-petals-and-pots-plant-shop-simulator.json) |
 | Petals Around the Rose | 282378 | [282378-petals-around-the-rose.json](./282378-petals-around-the-rose.json) |
 | Petals of Doom | 133682 | [133682-petals-of-doom.json](./133682-petals-of-doom.json) |
 | Petals of the Star Curtain | 153331 | [153331-petals-of-the-star-curtain.json](./153331-petals-of-the-star-curtain.json) |
@@ -11613,6 +11615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Podageddon | 252559 | [252559-podageddon.json](./252559-podageddon.json) |
 | Podd | 66704 | [66704-podd.json](./66704-podd.json) |
 | Pode | 94054 | [94054-pode.json](./94054-pode.json) |
+| Poder | 436524 | [436524-poder.json](./436524-poder.json) |
 | Podium Bash | 74955 | [74955-podium-bash.json](./74955-podium-bash.json) |
 | Podnabu | 291256 | [291256-podnabu.json](./291256-podnabu.json) |
 | Podvodsk | 360472 | [360472-podvodsk.json](./360472-podvodsk.json) |
