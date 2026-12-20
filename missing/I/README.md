@@ -732,6 +732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Wish... Todoke, Kono Omoi | 77940 | [77940-i-wish-todoke-kono-omoi.json](./77940-i-wish-todoke-kono-omoi.json) |
 | I Witness | 298139 | [298139-i-witness.json](./298139-i-witness.json) |
 | I woke up and now I'm a knight?! | 210519 | [210519-i-woke-up-and-now-im-a-knight.json](./210519-i-woke-up-and-now-im-a-knight.json) |
+| I Woke Up Before the World | 436541 | [436541-i-woke-up-before-the-world.json](./436541-i-woke-up-before-the-world.json) |
 | I woke up in the house of a fat man: he's over 30 years old and loves beer and games | 376469 | [376469-i-woke-up-in-the-house-of-a-fat-man-hes-over-30-years-old-and-loves-beer-and-games.json](./376469-i-woke-up-in-the-house-of-a-fat-man-hes-over-30-years-old-and-loves-beer-and-games.json) |
 | I Woke Up Next to You Again | 68376 | [68376-i-woke-up-next-to-you-again.json](./68376-i-woke-up-next-to-you-again.json) |
 | I won't finish this game | 350972 | [350972-i-wont-finish-this-game.json](./350972-i-wont-finish-this-game.json) |
