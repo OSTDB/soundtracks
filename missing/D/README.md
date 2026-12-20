@@ -5866,6 +5866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Immersion | 87698 | [87698-deep-immersion.json](./87698-deep-immersion.json) |
 | Deep in Brixen Space | 140585 | [140585-deep-in-brixen-space.json](./140585-deep-in-brixen-space.json) |
 | Deep in hell | 185448 | [185448-deep-in-hell.json](./185448-deep-in-hell.json) |
+| Deep in Salem | 436539 | [436539-deep-in-salem.json](./436539-deep-in-salem.json) |
 | Deep in the Dungeon | 403647 | [403647-deep-in-the-dungeon.json](./403647-deep-in-the-dungeon.json) |
 | Deep in The Fear | 295282 | [295282-deep-in-the-fear.json](./295282-deep-in-the-fear.json) |
 | Deep in the fields | 402904 | [402904-deep-in-the-fields.json](./402904-deep-in-the-fields.json) |
