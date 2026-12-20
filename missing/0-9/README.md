@@ -776,7 +776,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Screamers | 325498 | [325498-100-screamers.json](./325498-100-screamers.json) |
 | 100 Sea Cats | 315291 | [315291-100-sea-cats.json](./315291-100-sea-cats.json) |
 | 100 Seconds | 89387 | [89387-100-seconds.json](./89387-100-seconds.json) |
-| 100 Sherwood Cats | 405826 | [405826-100-sherwood-cats.json](./405826-100-sherwood-cats.json) |
 | 100 Singapore Cats | 335192 | [335192-100-singapore-cats.json](./335192-100-singapore-cats.json) |
 | 100 Snack Cats | 387773 | [387773-100-snack-cats.json](./387773-100-snack-cats.json) |
 | 100 Space Cats | 288398 | [288398-100-space-cats.json](./288398-100-space-cats.json) |
@@ -1162,7 +1161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1112: Episode 02 | 213563 | [213563-1112-episode-02.json](./213563-1112-episode-02.json) |
 | 1112: Episode 03 | 213565 | [213565-1112-episode-03.json](./213565-1112-episode-03.json) |
 | 1114: Robin Hood Survivors | 287917 | [287917-1114-robin-hood-survivors.json](./287917-1114-robin-hood-survivors.json) |
-| 112 Meters | 405817 | [405817-112-meters.json](./405817-112-meters.json) |
 | 112 Operator | 115270 | [115270-112-operator.json](./115270-112-operator.json) |
 | 112 Operator: Pandemic Outbreak | 168948 | [168948-112-operator-pandemic-outbreak.json](./168948-112-operator-pandemic-outbreak.json) |
 | 112 Operator: The Last Duty | 168946 | [168946-112-operator-the-last-duty.json](./168946-112-operator-the-last-duty.json) |
@@ -1298,7 +1296,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 13 Jellyfish | 176793 | [176793-13-jellyfish.json](./176793-13-jellyfish.json) |
 | 13 Laurel Road | 177834 | [177834-13-laurel-road.json](./177834-13-laurel-road.json) |
 | 13 Letters | 98416 | [98416-13-letters.json](./98416-13-letters.json) |
-| 13 Masca | 405725 | [405725-13-masca.json](./405725-13-masca.json) |
 | 13 Minutes of Light | 98413 | [98413-13-minutes-of-light.json](./98413-13-minutes-of-light.json) |
 | 13 Page | 201304 | [201304-13-page.json](./201304-13-page.json) |
 | 13 Playing Cards of Demon | 264166 | [264166-13-playing-cards-of-demon.json](./264166-13-playing-cards-of-demon.json) |
