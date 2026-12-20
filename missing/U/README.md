@@ -1397,7 +1397,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbeatable Professional Me With 100 Girlfriends! | 282257 | [282257-unbeatable-professional-me-with-100-girlfriends.json](./282257-unbeatable-professional-me-with-100-girlfriends.json) |
 | Unbeatable Wilderness | 111417 | [111417-unbeatable-wilderness.json](./111417-unbeatable-wilderness.json) |
 | Unbeatable: Breakout Edition | 402444 | [402444-unbeatable-breakout-edition.json](./402444-unbeatable-breakout-edition.json) |
-| Unbeatable: The Jamie Paige Content Companion | 408174 | [408174-unbeatable-the-jamie-paige-content-companion.json](./408174-unbeatable-the-jamie-paige-content-companion.json) |
 | Unbeatable: White Label | 146969 | [146969-unbeatable-white-label.json](./146969-unbeatable-white-label.json) |
 | Unbeknown | 59682 | [59682-unbeknown.json](./59682-unbeknown.json) |
 | Unbelievaboom! | 232815 | [232815-unbelievaboom.json](./232815-unbelievaboom.json) |
@@ -1434,10 +1433,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbothered | 329033 | [329033-unbothered.json](./329033-unbothered.json) |
 | Unbound | 167249 | [167249-unbound.json](./167249-unbound.json) |
 | Unbound | 380749 | [380749-unbound.json](./380749-unbound.json) |
-| Unbound | 407799 | [407799-unbound.json](./407799-unbound.json) |
 | Unbound | 94274 | [94274-unbound.json](./94274-unbound.json) |
 | UnBound | 380748 | [380748-unbound.json](./380748-unbound.json) |
-| Unbound Drift | 407900 | [407900-unbound-drift.json](./407900-unbound-drift.json) |
 | Unbound Eternity | 338592 | [338592-unbound-eternity.json](./338592-unbound-eternity.json) |
 | Unbounded | 396496 | [396496-unbounded.json](./396496-unbounded.json) |
 | Unbox | 19001 | [19001-unbox.json](./19001-unbox.json) |
@@ -2365,7 +2362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unhinged | 93858 | [93858-unhinged.json](./93858-unhinged.json) |
 | Unhinged 2 | 245864 | [245864-unhinged-2.json](./245864-unhinged-2.json) |
 | Unhinged Pet Store Simulator | 349457 | [349457-unhinged-pet-store-simulator.json](./349457-unhinged-pet-store-simulator.json) |
-| Unhold | 407330 | [407330-unhold.json](./407330-unhold.json) |
 | Unholy Adventure | 223888 | [223888-unholy-adventure.json](./223888-unholy-adventure.json) |
 | Unholy Adventure 2 | 295933 | [295933-unholy-adventure-2.json](./295933-unholy-adventure-2.json) |
 | Unholy Adventure: Mystery | 381711 | [381711-unholy-adventure-mystery.json](./381711-unholy-adventure-mystery.json) |
@@ -2950,7 +2946,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unraveled: Tale of the Shipbreaker's Daughter | 35991 | [35991-unraveled-tale-of-the-shipbreakers-daughter.json](./35991-unraveled-tale-of-the-shipbreakers-daughter.json) |
 | Unraveling Angel | 275643 | [275643-unraveling-angel.json](./275643-unraveling-angel.json) |
 | Unreachable | 258065 | [258065-unreachable.json](./258065-unreachable.json) |
-| Unreachable | 407541 | [407541-unreachable.json](./407541-unreachable.json) |
 | Unread | 267523 | [267523-unread.json](./267523-unread.json) |
 | Unread Messages | 262935 | [262935-unread-messages.json](./262935-unread-messages.json) |
 | Unread Messages | 291570 | [291570-unread-messages.json](./291570-unread-messages.json) |
@@ -3879,7 +3874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Usurper | 267788 | [267788-usurper.json](./267788-usurper.json) |
 | Usurper | 345530 | [345530-usurper.json](./345530-usurper.json) |
 | Usurper Ghoul | 316688 | [316688-usurper-ghoul.json](./316688-usurper-ghoul.json) |
-| Usurper of Fire | 408035 | [408035-usurper-of-fire.json](./408035-usurper-of-fire.json) |
 | Usurper Reborn | 400414 | [400414-usurper-reborn.json](./400414-usurper-reborn.json) |
 | Usurper: Soulbound | 156815 | [156815-usurper-soulbound.json](./156815-usurper-soulbound.json) |
 | UT Adventure | 294861 | [294861-ut-adventure.json](./294861-ut-adventure.json) |
