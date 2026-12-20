@@ -117,7 +117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qi Shen Nong Gui | 277960 | [277960-qi-shen-nong-gui.json](./277960-qi-shen-nong-gui.json) |
 | Qian-Shan Village | 119626 | [119626-qian-shan-village.json](./119626-qian-shan-village.json) |
 | Qiánfú zhī Chìtú | 372775 | [372775-qianfu-zhi-chitu.json](./372775-qianfu-zhi-chitu.json) |
-| Qiāng Shén Chūjī | 407749 | [407749-qiang-shen-chuji.json](./407749-qiang-shen-chuji.json) |
 | Qiángjūn | 98982 | [98982-qiangjun.json](./98982-qiangjun.json) |
 | Qianhu Miao Village in Guizhou Province | 392854 | [392854-qianhu-miao-village-in-guizhou-province.json](./392854-qianhu-miao-village-in-guizhou-province.json) |
 | Qianli: The Vastscape Scroll | 399598 | [399598-qianli-the-vastscape-scroll.json](./399598-qianli-the-vastscape-scroll.json) |
@@ -165,7 +164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qlione | 50840 | [50840-qlione.json](./50840-qlione.json) |
 | Qlione 2 | 65629 | [65629-qlione-2.json](./65629-qlione-2.json) |
 | Qlione Evolve | 52680 | [52680-qlione-evolve.json](./52680-qlione-evolve.json) |
-| Qliphah in Providence's Shadow | 408068 | [408068-qliphah-in-providences-shadow.json](./408068-qliphah-in-providences-shadow.json) |
 | Qloister | 381928 | [381928-qloister.json](./381928-qloister.json) |
 | Qlorb 2 | 88241 | [88241-qlorb-2.json](./88241-qlorb-2.json) |
 | Qlrz | 134514 | [134514-qlrz.json](./134514-qlrz.json) |
@@ -253,7 +251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quadoban | 200027 | [200027-quadoban.json](./200027-quadoban.json) |
 | Quadpawn | 41154 | [41154-quadpawn.json](./41154-quadpawn.json) |
 | Quadpop | 57428 | [57428-quadpop.json](./57428-quadpop.json) |
-| Quadra | 407504 | [407504-quadra.json](./407504-quadra.json) |
 | Quadra | 81023 | [81023-quadra.json](./81023-quadra.json) |
 | Quadra Break Tetris | 348732 | [348732-quadra-break-tetris.json](./348732-quadra-break-tetris.json) |
 | Quadrablaze | 68710 | [68710-quadrablaze.json](./68710-quadrablaze.json) |
@@ -293,7 +290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quadrium 2 | 250882 | [250882-quadrium-2.json](./250882-quadrium-2.json) |
 | Quadrium 3 | 287228 | [287228-quadrium-3.json](./287228-quadrium-3.json) |
 | Quadrivium: Paths of History | 341317 | [341317-quadrivium-paths-of-history.json](./341317-quadrivium-paths-of-history.json) |
-| Quadrix | 408418 | [408418-quadrix.json](./408418-quadrix.json) |
 | Quadrobat | 209950 | [209950-quadrobat.json](./209950-quadrobat.json) |
 | Quadrober Simulator | 326375 | [326375-quadrober-simulator.json](./326375-quadrober-simulator.json) |
 | Quadrofriend | 347172 | [347172-quadrofriend.json](./347172-quadrofriend.json) |
@@ -505,7 +501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Drive | 278395 | [278395-quantum-drive.json](./278395-quantum-drive.json) |
 | Quantum Engine | 27557 | [27557-quantum-engine.json](./27557-quantum-engine.json) |
 | Quantum Entanglement | 332277 | [332277-quantum-entanglement.json](./332277-quantum-entanglement.json) |
-| Quantum Era | 407392 | [407392-quantum-era.json](./407392-quantum-era.json) |
 | Quantum Error | 132226 | [132226-quantum-error.json](./132226-quantum-error.json) |
 | Quantum Eternity | 169237 | [169237-quantum-eternity.json](./169237-quantum-eternity.json) |
 | Quantum Eye | 391737 | [391737-quantum-eye.json](./391737-quantum-eye.json) |
@@ -1036,7 +1031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quical | 129661 | [129661-quical.json](./129661-quical.json) |
 | Quicar | 307264 | [307264-quicar.json](./307264-quicar.json) |
 | Quichotte’s Never-Ending Watch: A Lofi Companion | 360722 | [360722-quichotte-s-never-ending-watch-a-lofi-companion.json](./360722-quichotte-s-never-ending-watch-a-lofi-companion.json) |
-| Quick & Crash | 407539 | [407539-quick-and-crash.json](./407539-quick-and-crash.json) |
 | Quick Brain | 238915 | [238915-quick-brain.json](./238915-quick-brain.json) |
 | Quick Brain Letter Hunt | 394561 | [394561-quick-brain-letter-hunt.json](./394561-quick-brain-letter-hunt.json) |
 | Quick Brain: Number Hunt | 394562 | [394562-quick-brain-number-hunt.json](./394562-quick-brain-number-hunt.json) |
@@ -1106,7 +1100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quickn | 191028 | [191028-quickn.json](./191028-quickn.json) |
 | QuickPick Farmer | 80028 | [80028-quickpick-farmer.json](./80028-quickpick-farmer.json) |
 | Quicksand | 261054 | [261054-quicksand.json](./261054-quicksand.json) |
-| Quickscope King | 407773 | [407773-quickscope-king.json](./407773-quickscope-king.json) |
 | Quickscope Simulator | 226086 | [226086-quickscope-simulator.json](./226086-quickscope-simulator.json) |
 | Quickscoper Doge: The Dank Illuminati Memes | 57219 | [57219-quickscoper-doge-the-dank-illuminati-memes.json](./57219-quickscoper-doge-the-dank-illuminati-memes.json) |
 | Quickshot | 89593 | [89593-quickshot.json](./89593-quickshot.json) |
@@ -1216,7 +1209,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiverless | 353791 | [353791-quiverless.json](./353791-quiverless.json) |
 | QuiVr | 32870 | [32870-quivr.json](./32870-quivr.json) |
 | QuiVr Vanguard | 111696 | [111696-quivr-vanguard.json](./111696-quivr-vanguard.json) |
-| Quixotic | 408244 | [408244-quixotic.json](./408244-quixotic.json) |
 | Quixzel Rush Halloween Party | 180048 | [180048-quixzel-rush-halloween-party.json](./180048-quixzel-rush-halloween-party.json) |
 | Quixzel Rush Pumpkin Bash | 180061 | [180061-quixzel-rush-pumpkin-bash.json](./180061-quixzel-rush-pumpkin-bash.json) |
 | Quixzel Rush: Christmas Helper | 109791 | [109791-quixzel-rush-christmas-helper.json](./109791-quixzel-rush-christmas-helper.json) |
@@ -1357,7 +1349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QuizKnock Stadium | 153511 | [153511-quizknock-stadium.json](./153511-quizknock-stadium.json) |
 | Quizl | 225272 | [225272-quizl.json](./225272-quizl.json) |
 | QuizMania | 320156 | [320156-quizmania.json](./320156-quizmania.json) |
-| QuizMasters | 408423 | [408423-quizmasters.json](./408423-quizmasters.json) |
 | QuizMi | 318989 | [318989-quizmi.json](./318989-quizmi.json) |
 | QuizPig | 232262 | [232262-quizpig.json](./232262-quizpig.json) |
 | QuizPoker: Mix of Quiz and Poker | 185972 | [185972-quizpoker-mix-of-quiz-and-poker.json](./185972-quizpoker-mix-of-quiz-and-poker.json) |
