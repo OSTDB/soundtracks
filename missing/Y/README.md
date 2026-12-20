@@ -1658,7 +1658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yousei | 62968 | [62968-yousei.json](./62968-yousei.json) |
 | Yousei Daisensou: Touhou Sangetsusei | 27172 | [27172-yousei-daisensou-touhou-sangetsusei.json](./27172-yousei-daisensou-touhou-sangetsusei.json) |
 | Yousei Rasutaru-chan to no hibi | 223009 | [223009-yousei-rasutaru-chan-to-no-hibi.json](./223009-yousei-rasutaru-chan-to-no-hibi.json) |
-| Yousei Shou Meikyuu: Fairies Odyssey | 406307 | [406307-yousei-shou-meikyuu-fairies-odyssey.json](./406307-yousei-shou-meikyuu-fairies-odyssey.json) |
 | Yousician | 57222 | [57222-yousician.json](./57222-yousician.json) |
 | Youso Warriors | 166208 | [166208-youso-warriors.json](./166208-youso-warriors.json) |
 | YouTD 2 | 383589 | [383589-youtd-2.json](./383589-youtd-2.json) |
@@ -2305,7 +2304,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuukyuu Gensoukyoku | 45394 | [45394-yuukyuu-gensoukyoku.json](./45394-yuukyuu-gensoukyoku.json) |
 | Yuukyuu Gensoukyoku 2nd Album | 45475 | [45475-yuukyuu-gensoukyoku-2nd-album.json](./45475-yuukyuu-gensoukyoku-2nd-album.json) |
 | Yuukyuu Gensoukyoku 3: Perpetual Blue | 112575 | [112575-yuukyuu-gensoukyoku-3-perpetual-blue.json](./112575-yuukyuu-gensoukyoku-3-perpetual-blue.json) |
-| Yuukyuu Gensoukyoku Revival | 407155 | [407155-yuukyuu-gensoukyoku-revival.json](./407155-yuukyuu-gensoukyoku-revival.json) |
 | Yuukyuu Gensoukyoku: 2nd Album | 125979 | [125979-yuukyuu-gensoukyoku-2nd-album.json](./125979-yuukyuu-gensoukyoku-2nd-album.json) |
 | Yuukyuu Gensoukyoku: Perpetual Collection | 86161 | [86161-yuukyuu-gensoukyoku-perpetual-collection.json](./86161-yuukyuu-gensoukyoku-perpetual-collection.json) |
 | Yuukyuu no Campanella | 221239 | [221239-yuukyuu-no-campanella.json](./221239-yuukyuu-no-campanella.json) |
