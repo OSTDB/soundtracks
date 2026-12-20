@@ -649,7 +649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles 2 and Xenoblade Chronicles 2 Expansion Pass Bundle | 254099 | [254099-xenoblade-chronicles-2-and-xenoblade-chronicles-2-expansion-pass-bundle.json](./254099-xenoblade-chronicles-2-and-xenoblade-chronicles-2-expansion-pass-bundle.json) |
 | Xenoblade Chronicles 2: Collector's Edition | 136021 | [136021-xenoblade-chronicles-2-collectors-edition.json](./136021-xenoblade-chronicles-2-collectors-edition.json) |
 | Xenoblade Chronicles 2: Expansion Pass | 245690 | [245690-xenoblade-chronicles-2-expansion-pass.json](./245690-xenoblade-chronicles-2-expansion-pass.json) |
-| Xenoblade Chronicles 2: Nintendo Switch 2 Edition | 405447 | [405447-xenoblade-chronicles-2-nintendo-switch-2-edition.json](./405447-xenoblade-chronicles-2-nintendo-switch-2-edition.json) |
 | Xenoblade Chronicles 2: Special Edition | 27298 | [27298-xenoblade-chronicles-2-special-edition.json](./27298-xenoblade-chronicles-2-special-edition.json) |
 | Xenoblade Chronicles 2: Torna - The Golden Country | 103340 | [103340-xenoblade-chronicles-2-torna-the-golden-country.json](./103340-xenoblade-chronicles-2-torna-the-golden-country.json) |
 | Xenoblade Chronicles 3 | 191411 | [191411-xenoblade-chronicles-3.json](./191411-xenoblade-chronicles-3.json) |
@@ -660,7 +659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles 3: DLC Wave 3 | 236668 | [236668-xenoblade-chronicles-3-dlc-wave-3.json](./236668-xenoblade-chronicles-3-dlc-wave-3.json) |
 | Xenoblade Chronicles 3: Expansion Pass | 236670 | [236670-xenoblade-chronicles-3-expansion-pass.json](./236670-xenoblade-chronicles-3-expansion-pass.json) |
 | Xenoblade Chronicles 3: Future Redeemed | 236669 | [236669-xenoblade-chronicles-3-future-redeemed.json](./236669-xenoblade-chronicles-3-future-redeemed.json) |
-| Xenoblade Chronicles 3: Nintendo Switch 2 Edition | 405448 | [405448-xenoblade-chronicles-3-nintendo-switch-2-edition.json](./405448-xenoblade-chronicles-3-nintendo-switch-2-edition.json) |
 | Xenoblade Chronicles 3: Special Edition | 198151 | [198151-xenoblade-chronicles-3-special-edition.json](./198151-xenoblade-chronicles-3-special-edition.json) |
 | Xenoblade Chronicles 3D | 9553 | [9553-xenoblade-chronicles-3d.json](./9553-xenoblade-chronicles-3d.json) |
 | Xenoblade Chronicles X | 2366 | [2366-xenoblade-chronicles-x.json](./2366-xenoblade-chronicles-x.json) |
@@ -672,7 +670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles: Definitive Edition - Collector's Set | 136777 | [136777-xenoblade-chronicles-definitive-edition-collectors-set.json](./136777-xenoblade-chronicles-definitive-edition-collectors-set.json) |
 | Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition | 405446 | [405446-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition.json](./405446-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition.json) |
 | Xenoblade Chronicles: Future Connected | 134328 | [134328-xenoblade-chronicles-future-connected.json](./134328-xenoblade-chronicles-future-connected.json) |
-| Xenoblade Genesis | 405450 | [405450-xenoblade-genesis.json](./405450-xenoblade-genesis.json) |
 | Xenobox VR | 43062 | [43062-xenobox-vr.json](./43062-xenobox-vr.json) |
 | Xenobreakers: Classic Tower Defense | 337065 | [337065-xenobreakers-classic-tower-defense.json](./337065-xenobreakers-classic-tower-defense.json) |
 | XenoCave | 97072 | [97072-xenocave.json](./97072-xenocave.json) |
