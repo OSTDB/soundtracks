@@ -12757,6 +12757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blue Breaker: Ken Yorimo Hohoemi wo | 45411 | [45411-blue-breaker-ken-yorimo-hohoemi-wo.json](./45411-blue-breaker-ken-yorimo-hohoemi-wo.json) |
 | Blue Chairs | 60124 | [60124-blue-chairs.json](./60124-blue-chairs.json) |
 | Blue Chips | 191126 | [191126-blue-chips.json](./191126-blue-chips.json) |
+| Blue Collar Co. | 435905 | [435905-blue-collar-co.json](./435905-blue-collar-co.json) |
 | Blue Cradle: Signifie | 265143 | [265143-blue-cradle-signifie.json](./265143-blue-cradle-signifie.json) |
 | Blue Crow | 385822 | [385822-blue-crow.json](./385822-blue-crow.json) |
 | Blue Crystal | 116914 | [116914-blue-crystal.json](./116914-blue-crystal.json) |
@@ -14286,6 +14287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Booby Kids | 7796 | [7796-booby-kids.json](./7796-booby-kids.json) |
 | BoobyRogue: Tumor Takedown | 373295 | [373295-boobyrogue-tumor-takedown.json](./373295-boobyrogue-tumor-takedown.json) |
 | Boobytales | 270356 | [270356-boobytales.json](./270356-boobytales.json) |
+| Boobytrap Defense | 435907 | [435907-boobytrap-defense.json](./435907-boobytrap-defense.json) |
 | Boodunnit | 143556 | [143556-boodunnit.json](./143556-boodunnit.json) |
 | Booeys: Rip in the Rift | 292246 | [292246-booeys-rip-in-the-rift.json](./292246-booeys-rip-in-the-rift.json) |
 | Boofie's Birthday Adventure | 340246 | [340246-boofies-birthday-adventure.json](./340246-boofies-birthday-adventure.json) |
@@ -14692,6 +14694,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bordercide | 168711 | [168711-bordercide.json](./168711-bordercide.json) |
 | BorderCollie Blaster | 175768 | [175768-bordercollie-blaster.json](./175768-bordercollie-blaster.json) |
 | BorderCollie Game | 393011 | [393011-bordercollie-game.json](./393011-bordercollie-game.json) |
+| Borderfall | 435888 | [435888-borderfall.json](./435888-borderfall.json) |
 | Borderflip | 435671 | [435671-borderflip.json](./435671-borderflip.json) |
 | Borderlands 2 : Ultimate Vault Hunter Upgrade Pack | 186627 | [186627-borderlands-2-ultimate-vault-hunter-upgrade-pack.json](./186627-borderlands-2-ultimate-vault-hunter-upgrade-pack.json) |
 | Borderlands 2 : Ultimate Vault Hunter Upgrade Pack 2 | 186628 | [186628-borderlands-2-ultimate-vault-hunter-upgrade-pack-2.json](./186628-borderlands-2-ultimate-vault-hunter-upgrade-pack-2.json) |
