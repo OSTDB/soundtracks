@@ -13319,7 +13319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Hunt | 220444 | [220444-mind-hunt.json](./220444-mind-hunt.json) |
 | Mind if I drop in? | 176288 | [176288-mind-if-i-drop-in.json](./176288-mind-if-i-drop-in.json) |
 | Mind In Despair | 231917 | [231917-mind-in-despair.json](./231917-mind-in-despair.json) |
-| Mind Inc | 407021 | [407021-mind-inc.json](./407021-mind-inc.json) |
 | Mind Jab | 227846 | [227846-mind-jab.json](./227846-mind-jab.json) |
 | Mind Keeper | 296974 | [296974-mind-keeper.json](./296974-mind-keeper.json) |
 | Mind Labyrinth | 85291 | [85291-mind-labyrinth.json](./85291-mind-labyrinth.json) |
