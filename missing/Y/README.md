@@ -194,6 +194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yama | 55698 | [55698-yama.json](./55698-yama.json) |
 | Yama no Susume: Next Summit - Ano Yama ni, Mou Ichido | 277306 | [277306-yama-no-susume-next-summit-ano-yama-ni-mou-ichido.json](./277306-yama-no-susume-next-summit-ano-yama-ni-mou-ichido.json) |
 | Yamabiko ha Ojou-sama no Osoba ni | 208478 | [208478-yamabiko-ha-ojou-sama-no-osoba-ni.json](./208478-yamabiko-ha-ojou-sama-no-osoba-ni.json) |
+| Yamada Days | 435443 | [435443-yamada-days.json](./435443-yamada-days.json) |
 | Yamada Kamachi Bijutsukan: Kamachi's Museum | 243208 | [243208-yamada-kamachi-bijutsukan-kamachis-museum.json](./243208-yamada-kamachi-bijutsukan-kamachis-museum.json) |
 | Yamafuda! 2nd station | 173209 | [173209-yamafuda-2nd-station.json](./173209-yamafuda-2nd-station.json) |
 | Yamafuda! Summit | 283857 | [283857-yamafuda-summit.json](./283857-yamafuda-summit.json) |
@@ -502,6 +503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeerk Pool | 257435 | [257435-yeerk-pool.json](./257435-yeerk-pool.json) |
 | Yeet | 264516 | [264516-yeet.json](./264516-yeet.json) |
 | Yeet Up! | 363111 | [363111-yeet-up.json](./363111-yeet-up.json) |
+| Yeetpowder | 435439 | [435439-yeetpowder.json](./435439-yeetpowder.json) |
 | Yeetus | 276582 | [276582-yeetus.json](./276582-yeetus.json) |
 | YeGung | 306238 | [306238-yegung.json](./306238-yegung.json) |
 | Yeh Yeh Tennis | 58519 | [58519-yeh-yeh-tennis.json](./58519-yeh-yeh-tennis.json) |
@@ -1576,7 +1578,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Otherworldly Harem | 235723 | [235723-your-otherworldly-harem.json](./235723-your-otherworldly-harem.json) |
 | Your Own Reality | 141702 | [141702-your-own-reality.json](./141702-your-own-reality.json) |
 | Your Painting, Sir | 383657 | [383657-your-painting-sir.json](./383657-your-painting-sir.json) |
-| Your Party Died Again | 404990 | [404990-your-party-died-again.json](./404990-your-party-died-again.json) |
 | Your Path of Destruction | 195863 | [195863-your-path-of-destruction.json](./195863-your-path-of-destruction.json) |
 | Your PC Will Explode in 2 Minutes | 433787 | [433787-your-pc-will-explode-in-2-minutes.json](./433787-your-pc-will-explode-in-2-minutes.json) |
 | Your Personal Chill Apartment | 199365 | [199365-your-personal-chill-apartment.json](./199365-your-personal-chill-apartment.json) |
@@ -1990,7 +1991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yukinas Diary | 114254 | [114254-yukinas-diary.json](./114254-yukinas-diary.json) |
 | Yukinko Burning | 167122 | [167122-yukinko-burning.json](./167122-yukinko-burning.json) |
 | Yukiusa | 277270 | [277270-yukiusa.json](./277270-yukiusa.json) |
-| YukiyaMarisa | 405246 | [405246-yukiyamarisa.json](./405246-yukiyamarisa.json) |
 | Yukkuri Diary | 373010 | [373010-yukkuri-diary.json](./373010-yukkuri-diary.json) |
 | Yukkuri Iru | 221304 | [221304-yukkuri-iru.json](./221304-yukkuri-iru.json) |
 | Yukkuri Labo: Touhou Yukkuri no Ragdoll Simulator Game | 220302 | [220302-yukkuri-labo-touhou-yukkuri-no-ragdoll-simulator-game.json](./220302-yukkuri-labo-touhou-yukkuri-no-ragdoll-simulator-game.json) |
