@@ -12944,7 +12944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Labyrinth of Grisaia | 11457 | [11457-the-labyrinth-of-grisaia.json](./11457-the-labyrinth-of-grisaia.json) |
 | The Labyrinth of Ragnarok | 193981 | [193981-the-labyrinth-of-ragnarok.json](./193981-the-labyrinth-of-ragnarok.json) |
 | The Labyrinth of Time | 7670 | [7670-the-labyrinth-of-time.json](./7670-the-labyrinth-of-time.json) |
-| The Labyrinth on Burrow Hill | 403545 | [403545-the-labyrinth-on-burrow-hill.json](./403545-the-labyrinth-on-burrow-hill.json) |
 | The Labyrinth Plus! Edition | 95502 | [95502-the-labyrinth-plus-edition.json](./95502-the-labyrinth-plus-edition.json) |
 | The Lacerator | 240478 | [240478-the-lacerator.json](./240478-the-lacerator.json) |
 | The Ladle Fly | 179723 | [179723-the-ladle-fly.json](./179723-the-ladle-fly.json) |
