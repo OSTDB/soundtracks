@@ -537,8 +537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kalpa: Cosmic Symphony | 292295 | [292295-kalpa-cosmic-symphony.json](./292295-kalpa-cosmic-symphony.json) |
 | Kalpa: Cosmic Symphony - Camellia Pack | 397712 | [397712-kalpa-cosmic-symphony-camellia-pack.json](./397712-kalpa-cosmic-symphony-camellia-pack.json) |
 | Kalpa: Cosmic Symphony - Mass Recall Omega Pack | 397595 | [397595-kalpa-cosmic-symphony-mass-recall-omega-pack.json](./397595-kalpa-cosmic-symphony-mass-recall-omega-pack.json) |
-| Kalpa: Cosmic Symphony - Origin Vol. 1 | 405002 | [405002-kalpa-cosmic-symphony-origin-vol-1.json](./405002-kalpa-cosmic-symphony-origin-vol-1.json) |
-| Kalpa: Cosmic Symphony - Origin Vol. 2 Pack | 405003 | [405003-kalpa-cosmic-symphony-origin-vol-2-pack.json](./405003-kalpa-cosmic-symphony-origin-vol-2-pack.json) |
 | Kalpa: The Sign of Omen | 238918 | [238918-kalpa-the-sign-of-omen.json](./238918-kalpa-the-sign-of-omen.json) |
 | Kalt | 219871 | [219871-kalt.json](./219871-kalt.json) |
 | Kalterkrieg | 356057 | [356057-kalterkrieg.json](./356057-kalterkrieg.json) |
@@ -1007,7 +1005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karaoke Joysound | 131250 | [131250-karaoke-joysound.json](./131250-karaoke-joysound.json) |
 | Karaoke Joysound | 4948 | [4948-karaoke-joysound.json](./4948-karaoke-joysound.json) |
 | Karaoke Joysound for Nintendo Switch | 146313 | [146313-karaoke-joysound-for-nintendo-switch.json](./146313-karaoke-joysound-for-nintendo-switch.json) |
-| Karaoke Joysound for Steam | 405311 | [405311-karaoke-joysound-for-steam.json](./405311-karaoke-joysound-for-steam.json) |
 | Karaoke Joysound for Streamer | 316469 | [316469-karaoke-joysound-for-streamer.json](./316469-karaoke-joysound-for-streamer.json) |
 | Karaoke Joysound Wii Super DX: Hitori de Minna de Utai Houdai! | 83680 | [83680-karaoke-joysound-wii-super-dx-hitori-de-minna-de-utai-houdai.json](./83680-karaoke-joysound-wii-super-dx-hitori-de-minna-de-utai-houdai.json) |
 | Karaoke Joysound Wii: Duet Kyoku-hen | 83679 | [83679-karaoke-joysound-wii-duet-kyoku-hen.json](./83679-karaoke-joysound-wii-duet-kyoku-hen.json) |
@@ -1295,7 +1292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kasumi | 285383 | [285383-kasumi.json](./285383-kasumi.json) |
 | Kasumi Ninja | 40798 | [40798-kasumi-ninja.json](./40798-kasumi-ninja.json) |
 | Kat Trap: Planet of the Cat-Men | 13010 | [13010-kat-trap-planet-of-the-cat-men.json](./13010-kat-trap-planet-of-the-cat-men.json) |
-| Kat-tastic Hidden Object | 405373 | [405373-kat-tastic-hidden-object.json](./405373-kat-tastic-hidden-object.json) |
 | Kat's Run: Zen-Nippon K-Car Senshuken | 38267 | [38267-kats-run-zen-nippon-k-car-senshuken.json](./38267-kats-run-zen-nippon-k-car-senshuken.json) |
 | Kata | 57094 | [57094-kata.json](./57094-kata.json) |
 | Katabasis: Monsters Arise | 151804 | [151804-katabasis-monsters-arise.json](./151804-katabasis-monsters-arise.json) |
@@ -1748,7 +1744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keeper: The Hunter of Insect | 68619 | [68619-keeper-the-hunter-of-insect.json](./68619-keeper-the-hunter-of-insect.json) |
 | Keeper's Curse | 298670 | [298670-keepers-curse.json](./298670-keepers-curse.json) |
 | Keeper's Toll | 216882 | [216882-keepers-toll.json](./216882-keepers-toll.json) |
-| Keeper's Vigil | 405041 | [405041-keepers-vigil.json](./405041-keepers-vigil.json) |
 | KeeperFX | 300654 | [300654-keeperfx.json](./300654-keeperfx.json) |
 | KeeperRL | 17968 | [17968-keeperrl.json](./17968-keeperrl.json) |
 | Keepers | 257385 | [257385-keepers.json](./257385-keepers.json) |
@@ -2406,6 +2401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kickerinho | 28543 | [28543-kickerinho.json](./28543-kickerinho.json) |
 | Kickerinho World | 153829 | [153829-kickerinho-world.json](./153829-kickerinho-world.json) |
 | Kickflip Quake | 196518 | [196518-kickflip-quake.json](./196518-kickflip-quake.json) |
+| Kickflip Rush | 436183 | [436183-kickflip-rush.json](./436183-kickflip-rush.json) |
 | Kickflip the Horse | 180693 | [180693-kickflip-the-horse.json](./180693-kickflip-the-horse.json) |
 | Kickfloor | 436076 | [436076-kickfloor.json](./436076-kickfloor.json) |
 | KickHim | 31369 | [31369-kickhim.json](./31369-kickhim.json) |
@@ -3387,7 +3383,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of Hearts | 264204 | [264204-king-of-hearts.json](./264204-king-of-hearts.json) |
 | King of Hell | 298671 | [298671-king-of-hell.json](./298671-king-of-hell.json) |
 | King of Heroes | 188773 | [188773-king-of-heroes.json](./188773-king-of-heroes.json) |
-| King of Holo | 405116 | [405116-king-of-holo.json](./405116-king-of-holo.json) |
 | King of Hunters | 125501 | [125501-king-of-hunters.json](./125501-king-of-hunters.json) |
 | King of Kalimpong | 203312 | [203312-king-of-kalimpong.json](./203312-king-of-kalimpong.json) |
 | King of Karts | 88306 | [88306-king-of-karts.json](./88306-king-of-karts.json) |
@@ -3691,7 +3686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Hearts Final Mix | 20283 | [20283-kingdom-hearts-final-mix.json](./20283-kingdom-hearts-final-mix.json) |
 | Kingdom Hearts Final Mix | 212758 | [212758-kingdom-hearts-final-mix.json](./212758-kingdom-hearts-final-mix.json) |
 | Kingdom Hearts Final Mix: Platinum Limited Edition | 151255 | [151255-kingdom-hearts-final-mix-platinum-limited-edition.json](./151255-kingdom-hearts-final-mix-platinum-limited-edition.json) |
-| Kingdom Hearts Gummiship Studio | 405370 | [405370-kingdom-hearts-gummiship-studio.json](./405370-kingdom-hearts-gummiship-studio.json) |
 | Kingdom Hearts HD 1.5 + 2.5 Remix | 27979 | [27979-kingdom-hearts-hd-1-5-2-5-remix.json](./27979-kingdom-hearts-hd-1-5-2-5-remix.json) |
 | Kingdom Hearts HD 1.5 + 2.5 Remix: Cloud Version | 176090 | [176090-kingdom-hearts-hd-1-5-2-5-remix-cloud-version.json](./176090-kingdom-hearts-hd-1-5-2-5-remix-cloud-version.json) |
 | Kingdom Hearts HD 1.5 Remix: Limited Edition | 81206 | [81206-kingdom-hearts-hd-1-5-remix-limited-edition.json](./81206-kingdom-hearts-hd-1-5-remix-limited-edition.json) |
@@ -3713,7 +3707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Hearts Integrum Masterpiece | 305216 | [305216-kingdom-hearts-integrum-masterpiece.json](./305216-kingdom-hearts-integrum-masterpiece.json) |
 | Kingdom Hearts Integrum Masterpiece for Cloud | 187460 | [187460-kingdom-hearts-integrum-masterpiece-for-cloud.json](./187460-kingdom-hearts-integrum-masterpiece-for-cloud.json) |
 | Kingdom Hearts IV | 196761 | [196761-kingdom-hearts-iv.json](./196761-kingdom-hearts-iv.json) |
-| Kingdom Hearts Magical Canvas | 405372 | [405372-kingdom-hearts-magical-canvas.json](./405372-kingdom-hearts-magical-canvas.json) |
 | Kingdom Hearts Magical Puzzle Clash | 303861 | [303861-kingdom-hearts-magical-puzzle-clash.json](./303861-kingdom-hearts-magical-puzzle-clash.json) |
 | Kingdom Hearts Re:Chain of Memories | 20286 | [20286-kingdom-hearts-re-chain-of-memories.json](./20286-kingdom-hearts-re-chain-of-memories.json) |
 | Kingdom Hearts Re:Chain of Memories | 214986 | [214986-kingdom-hearts-re-chain-of-memories.json](./214986-kingdom-hearts-re-chain-of-memories.json) |
@@ -3978,7 +3971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kings of Soccer | 99265 | [99265-kings-of-soccer.json](./99265-kings-of-soccer.json) |
 | Kings of Streets | 149402 | [149402-kings-of-streets.json](./149402-kings-of-streets.json) |
 | Kings of the Beach | 198795 | [198795-kings-of-the-beach.json](./198795-kings-of-the-beach.json) |
-| Kings of the Beach | 405048 | [405048-kings-of-the-beach.json](./405048-kings-of-the-beach.json) |
 | Kings of the Beach | 41117 | [41117-kings-of-the-beach.json](./41117-kings-of-the-beach.json) |
 | Kings of the Castle | 123693 | [123693-kings-of-the-castle.json](./123693-kings-of-the-castle.json) |
 | Kings of the Realm | 344914 | [344914-kings-of-the-realm.json](./344914-kings-of-the-realm.json) |
