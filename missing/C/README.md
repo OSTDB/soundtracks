@@ -2010,6 +2010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capsule: A Piece of Me | 97652 | [97652-capsule-a-piece-of-me.json](./97652-capsule-a-piece-of-me.json) |
 | CapsuleMan | 274296 | [274296-capsuleman.json](./274296-capsuleman.json) |
 | Capsulemon Fight! | 138358 | [138358-capsulemon-fight.json](./138358-capsulemon-fight.json) |
+| Capsulepia | 437050 | [437050-capsulepia.json](./437050-capsulepia.json) |
 | CapsuleToy | 232586 | [232586-capsuletoy.json](./232586-capsuletoy.json) |
 | Capsulitas | 390201 | [390201-capsulitas.json](./390201-capsulitas.json) |
 | Capt Crabs a Slimy Adventure | 249821 | [249821-capt-crabs-a-slimy-adventure.json](./249821-capt-crabs-a-slimy-adventure.json) |
@@ -8940,6 +8941,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Journey to Santa | 294923 | [294923-christmas-journey-to-santa.json](./294923-christmas-journey-to-santa.json) |
 | Christmas Jumper Jam | 326981 | [326981-christmas-jumper-jam.json](./326981-christmas-jumper-jam.json) |
 | Christmas Land: Opposite Worlds | 231200 | [231200-christmas-land-opposite-worlds.json](./231200-christmas-land-opposite-worlds.json) |
+| Christmas Legacy | 437032 | [437032-christmas-legacy.json](./437032-christmas-legacy.json) |
 | Christmas Luge | 236521 | [236521-christmas-luge.json](./236521-christmas-luge.json) |
 | Christmas Magic | 257442 | [257442-christmas-magic.json](./257442-christmas-magic.json) |
 | Christmas Mahjong | 109346 | [109346-christmas-mahjong.json](./109346-christmas-mahjong.json) |
@@ -17717,6 +17719,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crank It Up! | 305911 | [305911-crank-it-up.json](./305911-crank-it-up.json) |
 | Crank It! | 361088 | [361088-crank-it.json](./361088-crank-it.json) |
 | Crank It! | 389391 | [389391-crank-it.json](./389391-crank-it.json) |
+| Crank Shank | 437011 | [437011-crank-shank.json](./437011-crank-shank.json) |
 | Crank Snake Saga | 346916 | [346916-crank-snake-saga.json](./346916-crank-snake-saga.json) |
 | Crank Sudoku | 383965 | [383965-crank-sudoku.json](./383965-crank-sudoku.json) |
 | Crank Tanks | 233297 | [233297-crank-tanks.json](./233297-crank-tanks.json) |
@@ -22470,6 +22473,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cybercum 2069 | 305763 | [305763-cybercum-2069.json](./305763-cybercum-2069.json) |
 | CyberCum: Pussy Attack! | 243164 | [243164-cybercum-pussy-attack.json](./243164-cybercum-pussy-attack.json) |
 | Cyberdad | 173908 | [173908-cyberdad.json](./173908-cyberdad.json) |
+| Cyberdeck: Packet | 437030 | [437030-cyberdeck-packet.json](./437030-cyberdeck-packet.json) |
+| Cyberdeck: Runtime | 437029 | [437029-cyberdeck-runtime.json](./437029-cyberdeck-runtime.json) |
+| Cyberdeck: Silent Night | 437034 | [437034-cyberdeck-silent-night.json](./437034-cyberdeck-silent-night.json) |
 | Cyberdekay | 203493 | [203493-cyberdekay.json](./203493-cyberdekay.json) |
 | Cyberdelic | 275757 | [275757-cyberdelic.json](./275757-cyberdelic.json) |
 | Cyberdillo | 39014 | [39014-cyberdillo.json](./39014-cyberdillo.json) |
