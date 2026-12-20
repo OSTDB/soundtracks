@@ -17413,6 +17413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DreadOut 3 | 343697 | [343697-dreadout-3.json](./343697-dreadout-3.json) |
 | DreadOut: Keepers of The Dark | 20179 | [20179-dreadout-keepers-of-the-dark.json](./20179-dreadout-keepers-of-the-dark.json) |
 | DreadOut: Remastered Collection | 52944 | [52944-dreadout-remastered-collection.json](./52944-dreadout-remastered-collection.json) |
+| Dreadreel | 436875 | [436875-dreadreel.json](./436875-dreadreel.json) |
 | Dreadrun | 295805 | [295805-dreadrun.json](./295805-dreadrun.json) |
 | Dreadshot | 292520 | [292520-dreadshot.json](./292520-dreadshot.json) |
 | Dreadsite Survival | 288370 | [288370-dreadsite-survival.json](./288370-dreadsite-survival.json) |
