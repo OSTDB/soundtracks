@@ -268,7 +268,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obox | 166353 | [166353-obox.json](./166353-obox.json) |
 | Obreno: Chapter One | 138585 | [138585-obreno-chapter-one.json](./138585-obreno-chapter-one.json) |
 | Obrii | 371028 | [371028-obrii.json](./371028-obrii.json) |
-| Obrum | 406129 | [406129-obrum.json](./406129-obrum.json) |
 | Obsccurus Somulum | 335236 | [335236-obsccurus-somulum.json](./335236-obsccurus-somulum.json) |
 | Obscene Mansion | 223279 | [223279-obscene-mansion.json](./223279-obscene-mansion.json) |
 | Obscula | 341293 | [341293-obscula.json](./341293-obscula.json) |
@@ -719,7 +718,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oddsparks: An Automation Adventure | 261144 | [261144-oddsparks-an-automation-adventure.json](./261144-oddsparks-an-automation-adventure.json) |
 | Oddsparks: An Automation Adventure - Animal Costumes Pack | 366853 | [366853-oddsparks-an-automation-adventure-animal-costumes-pack.json](./366853-oddsparks-an-automation-adventure-animal-costumes-pack.json) |
 | Oddsparks: An Automation Adventure - Coaster Rush | 385449 | [385449-oddsparks-an-automation-adventure-coaster-rush.json](./385449-oddsparks-an-automation-adventure-coaster-rush.json) |
-| Oddsparks: An Automation Adventure - Craftsman's Elemental Decorations Pack | 406333 | [406333-oddsparks-an-automation-adventure-craftsmans-elemental-decorations-pack.json](./406333-oddsparks-an-automation-adventure-craftsmans-elemental-decorations-pack.json) |
 | Oddsparks: An Automation Adventure - Deluxe Edition | 403586 | [403586-oddsparks-an-automation-adventure-deluxe-edition.json](./403586-oddsparks-an-automation-adventure-deluxe-edition.json) |
 | Oddsparks: An Automation Adventure - Deluxe Upgrade | 403587 | [403587-oddsparks-an-automation-adventure-deluxe-upgrade.json](./403587-oddsparks-an-automation-adventure-deluxe-upgrade.json) |
 | Oddsparks: An Automation Adventure - Making Music | 365965 | [365965-oddsparks-an-automation-adventure-making-music.json](./365965-oddsparks-an-automation-adventure-making-music.json) |
@@ -867,7 +865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Of Blades & Tails | 187655 | [187655-of-blades-and-tails.json](./187655-of-blades-and-tails.json) |
 | Of Blood and Descent | 317601 | [317601-of-blood-and-descent.json](./317601-of-blood-and-descent.json) |
 | Of Blood and Shadows | 183109 | [183109-of-blood-and-shadows.json](./183109-of-blood-and-shadows.json) |
-| Of Bricks and Patterns | 406362 | [406362-of-bricks-and-patterns.json](./406362-of-bricks-and-patterns.json) |
 | Of Crowns & Chains | 377546 | [377546-of-crowns-and-chains.json](./377546-of-crowns-and-chains.json) |
 | Of Dead Earth | 285078 | [285078-of-dead-earth.json](./285078-of-dead-earth.json) |
 | Of Evil and Darkness | 129729 | [129729-of-evil-and-darkness.json](./129729-of-evil-and-darkness.json) |
@@ -1030,7 +1027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office Jerk | 316739 | [316739-office-jerk.json](./316739-office-jerk.json) |
 | Office Jigsaw Puzzle - Work Environment | 89284 | [89284-office-jigsaw-puzzle-work-environment.json](./89284-office-jigsaw-puzzle-work-environment.json) |
 | Office Kissing | 239978 | [239978-office-kissing.json](./239978-office-kissing.json) |
-| Office Leveling | 406366 | [406366-office-leveling.json](./406366-office-leveling.json) |
 | Office Life | 154258 | [154258-office-life.json](./154258-office-life.json) |
 | Office Life | 267026 | [267026-office-life.json](./267026-office-life.json) |
 | Office Love Affair | 157708 | [157708-office-love-affair.json](./157708-office-love-affair.json) |
@@ -1562,7 +1558,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Old Man's Guilt | 96081 | [96081-old-mans-guilt.json](./96081-old-mans-guilt.json) |
 | Old Man's Journey | 21604 | [21604-old-mans-journey.json](./21604-old-mans-journey.json) |
 | Old Market Simulator | 291232 | [291232-old-market-simulator.json](./291232-old-market-simulator.json) |
-| Old Mate Dave | 406105 | [406105-old-mate-dave.json](./406105-old-mate-dave.json) |
 | Old Monastery Escape | 114753 | [114753-old-monastery-escape.json](./114753-old-monastery-escape.json) |
 | Old Quarry | 163746 | [163746-old-quarry.json](./163746-old-quarry.json) |
 | Old Retro Shooter | 209668 | [209668-old-retro-shooter.json](./209668-old-retro-shooter.json) |
@@ -1666,7 +1661,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oliver & Spike: Dimension Jumpers | 63894 | [63894-oliver-and-spike-dimension-jumpers.json](./63894-oliver-and-spike-dimension-jumpers.json) |
 | Oliver and Spike | 51660 | [51660-oliver-and-spike.json](./51660-oliver-and-spike.json) |
 | Oliver's Crosswords | 133547 | [133547-olivers-crosswords.json](./133547-olivers-crosswords.json) |
-| Oliver's Last Run | 407076 | [407076-olivers-last-run.json](./407076-olivers-last-run.json) |
 | Oliver's Tale | 248502 | [248502-olivers-tale.json](./248502-olivers-tale.json) |
 | Olivers äventyr: Drakens förbannelse | 320948 | [320948-olivers-aventyr-drakens-forbannelse.json](./320948-olivers-aventyr-drakens-forbannelse.json) |
 | Olivia | 230395 | [230395-olivia.json](./230395-olivia.json) |
@@ -3123,7 +3117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onigami Korinden Oni | 67612 | [67612-onigami-korinden-oni.json](./67612-onigami-korinden-oni.json) |
 | Onigashima | 385619 | [385619-onigashima.json](./385619-onigashima.json) |
 | Onigashima Pachinko-ten | 97626 | [97626-onigashima-pachinko-ten.json](./97626-onigashima-pachinko-ten.json) |
-| Onigashima: Awakening | 406103 | [406103-onigashima-awakening.json](./406103-onigashima-awakening.json) |
 | Onigiri | 18132 | [18132-onigiri.json](./18132-onigiri.json) |
 | Onigiri Heroes | 174699 | [174699-onigiri-heroes.json](./174699-onigiri-heroes.json) |
 | Onigiri Run | 351781 | [351781-onigiri-run.json](./351781-onigiri-run.json) |
@@ -3154,26 +3147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onimusha: Warlords | 5845 | [5845-onimusha-warlords.json](./5845-onimusha-warlords.json) |
 | Onimusha: Warlords - Genma Seal Box | 294703 | [294703-onimusha-warlords-genma-seal-box.json](./294703-onimusha-warlords-genma-seal-box.json) |
 | Onimusha: Way of the Sword | 325602 | [325602-onimusha-way-of-the-sword.json](./325602-onimusha-way-of-the-sword.json) |
-| Onimusha: Way of the Sword - Charm: Little Dancer | 407118 | [407118-onimusha-way-of-the-sword-charm-little-dancer.json](./407118-onimusha-way-of-the-sword-charm-little-dancer.json) |
-| Onimusha: Way of the Sword - Charm: Mentor | 407119 | [407119-onimusha-way-of-the-sword-charm-mentor.json](./407119-onimusha-way-of-the-sword-charm-mentor.json) |
-| Onimusha: Way of the Sword - Charm: Oni Lady | 407120 | [407120-onimusha-way-of-the-sword-charm-oni-lady.json](./407120-onimusha-way-of-the-sword-charm-oni-lady.json) |
-| Onimusha: Way of the Sword - Cloudbiter Haori | 407121 | [407121-onimusha-way-of-the-sword-cloudbiter-haori.json](./407121-onimusha-way-of-the-sword-cloudbiter-haori.json) |
-| Onimusha: Way of the Sword - Deluxe Edition | 407110 | [407110-onimusha-way-of-the-sword-deluxe-edition.json](./407110-onimusha-way-of-the-sword-deluxe-edition.json) |
-| Onimusha: Way of the Sword - Hellfire Haori | 407122 | [407122-onimusha-way-of-the-sword-hellfire-haori.json](./407122-onimusha-way-of-the-sword-hellfire-haori.json) |
-| Onimusha: Way of the Sword - Moonlight Haori | 407124 | [407124-onimusha-way-of-the-sword-moonlight-haori.json](./407124-onimusha-way-of-the-sword-moonlight-haori.json) |
-| Onimusha: Way of the Sword - Oni Gauntlet: Crimson Lotus | 407125 | [407125-onimusha-way-of-the-sword-oni-gauntlet-crimson-lotus.json](./407125-onimusha-way-of-the-sword-oni-gauntlet-crimson-lotus.json) |
-| Onimusha: Way of the Sword - Outfit for Musashi: Red Armor | 407126 | [407126-onimusha-way-of-the-sword-outfit-for-musashi-red-armor.json](./407126-onimusha-way-of-the-sword-outfit-for-musashi-red-armor.json) |
-| Onimusha: Way of the Sword - Outfit for Okuni: Flower Dance | 407127 | [407127-onimusha-way-of-the-sword-outfit-for-okuni-flower-dance.json](./407127-onimusha-way-of-the-sword-outfit-for-okuni-flower-dance.json) |
-| Onimusha: Way of the Sword - Outfit for Okuni: Goldfish Dance | 407128 | [407128-onimusha-way-of-the-sword-outfit-for-okuni-goldfish-dance.json](./407128-onimusha-way-of-the-sword-outfit-for-okuni-goldfish-dance.json) |
-| Onimusha: Way of the Sword - Outfit for Okuni: Oni Dance | 407129 | [407129-onimusha-way-of-the-sword-outfit-for-okuni-oni-dance.json](./407129-onimusha-way-of-the-sword-outfit-for-okuni-oni-dance.json) |
-| Onimusha: Way of the Sword - Outfit for the Oni Lady: Bird Call | 407130 | [407130-onimusha-way-of-the-sword-outfit-for-the-oni-lady-bird-call.json](./407130-onimusha-way-of-the-sword-outfit-for-the-oni-lady-bird-call.json) |
-| Onimusha: Way of the Sword - Outfit for the Oni Lady: Elegance | 407131 | [407131-onimusha-way-of-the-sword-outfit-for-the-oni-lady-elegance.json](./407131-onimusha-way-of-the-sword-outfit-for-the-oni-lady-elegance.json) |
-| Onimusha: Way of the Sword - Outfit for the Oni Lady: Snow Camellia | 407132 | [407132-onimusha-way-of-the-sword-outfit-for-the-oni-lady-snow-camellia.json](./407132-onimusha-way-of-the-sword-outfit-for-the-oni-lady-snow-camellia.json) |
-| Onimusha: Way of the Sword - Premium Deluxe Edition | 407109 | [407109-onimusha-way-of-the-sword-premium-deluxe-edition.json](./407109-onimusha-way-of-the-sword-premium-deluxe-edition.json) |
-| Onimusha: Way of the Sword - Sword Appearance: Bamboo & Panda | 407133 | [407133-onimusha-way-of-the-sword-sword-appearance-bamboo-and-panda.json](./407133-onimusha-way-of-the-sword-sword-appearance-bamboo-and-panda.json) |
-| Onimusha: Way of the Sword - Sword Appearance: Enryuu | 407134 | [407134-onimusha-way-of-the-sword-sword-appearance-enryuu.json](./407134-onimusha-way-of-the-sword-sword-appearance-enryuu.json) |
-| Onimusha: Way of the Sword - Sword Appearance: Raizan | 407135 | [407135-onimusha-way-of-the-sword-sword-appearance-raizan.json](./407135-onimusha-way-of-the-sword-sword-appearance-raizan.json) |
-| Onimusha: Way of the Sword - Sword Appearance: Whittled Oar | 407136 | [407136-onimusha-way-of-the-sword-sword-appearance-whittled-oar.json](./407136-onimusha-way-of-the-sword-sword-appearance-whittled-oar.json) |
 | Oninaki | 115280 | [115280-oninaki.json](./115280-oninaki.json) |
 | Onion Assault | 231024 | [231024-onion-assault.json](./231024-onion-assault.json) |
 | Onion Delivery | 318730 | [318730-onion-delivery.json](./318730-onion-delivery.json) |
@@ -3521,7 +3494,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oopstacles | 174648 | [174648-oopstacles.json](./174648-oopstacles.json) |
 | Oopz-Oofs | 310026 | [310026-oopz-oofs.json](./310026-oopz-oofs.json) |
 | Oort Online | 9551 | [9551-oort-online.json](./9551-oort-online.json) |
-| Oort Protocol: Perihelion | 406961 | [406961-oort-protocol-perihelion.json](./406961-oort-protocol-perihelion.json) |
 | Ooshige! Momohana Hanten | 227376 | [227376-ooshige-momohana-hanten.json](./227376-ooshige-momohana-hanten.json) |
 | OOTP Baseball 26 Go! | 367635 | [367635-ootp-baseball-26-go.json](./367635-ootp-baseball-26-go.json) |
 | OOTP Baseball Go 23 | 211280 | [211280-ootp-baseball-go-23.json](./211280-ootp-baseball-go-23.json) |
@@ -3819,7 +3791,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Spacehog | 19228 | [19228-operation-spacehog.json](./19228-operation-spacehog.json) |
 | Operation Spruance: The Naval Warfare Simulation | 75527 | [75527-operation-spruance-the-naval-warfare-simulation.json](./75527-operation-spruance-the-naval-warfare-simulation.json) |
 | Operation Steel | 151732 | [151732-operation-steel.json](./151732-operation-steel.json) |
-| Operation Stutter | 406888 | [406888-operation-stutter.json](./406888-operation-stutter.json) |
 | Operation Teddy Bear | 137505 | [137505-operation-teddy-bear.json](./137505-operation-teddy-bear.json) |
 | Operation Temple | 293874 | [293874-operation-temple.json](./293874-operation-temple.json) |
 | Operation Terra | 268277 | [268277-operation-terra.json](./268277-operation-terra.json) |
@@ -4180,7 +4151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Traffic Controller | 399778 | [399778-orbital-traffic-controller.json](./399778-orbital-traffic-controller.json) |
 | Orbitality | 81007 | [81007-orbitality.json](./81007-orbitality.json) |
 | Orbitals | 133119 | [133119-orbitals.json](./133119-orbitals.json) |
-| Orbitals: Deluxe Edition | 407108 | [407108-orbitals-deluxe-edition.json](./407108-orbitals-deluxe-edition.json) |
 | OrbiTank | 210796 | [210796-orbitank.json](./210796-orbitank.json) |
 | Orbitblazers | 127509 | [127509-orbitblazers.json](./127509-orbitblazers.json) |
 | Orbitect | 156858 | [156858-orbitect.json](./156858-orbitect.json) |
@@ -4189,7 +4159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbiter | 15330 | [15330-orbiter.json](./15330-orbiter.json) |
 | Orbiter 2016 | 139258 | [139258-orbiter-2016.json](./139258-orbiter-2016.json) |
 | Orbiterrion | 153359 | [153359-orbiterrion.json](./153359-orbiterrion.json) |
-| OrbitFix | 406966 | [406966-orbitfix.json](./406966-orbitfix.json) |
 | Orbitmine | 398502 | [398502-orbitmine.json](./398502-orbitmine.json) |
 | Orbitous | 362383 | [362383-orbitous.json](./362383-orbitous.json) |
 | OrbiTower | 404603 | [404603-orbitower.json](./404603-orbitower.json) |
@@ -4211,7 +4180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbo's Exodus | 314907 | [314907-orbos-exodus.json](./314907-orbos-exodus.json) |
 | Orbo's Odyssey | 260493 | [260493-orbos-odyssey.json](./260493-orbos-odyssey.json) |
 | Orbos | 90123 | [90123-orbos.json](./90123-orbos.json) |
-| Orbosis Gloriosis | 406238 | [406238-orbosis-gloriosis.json](./406238-orbosis-gloriosis.json) |
 | Orbox C | 30786 | [30786-orbox-c.json](./30786-orbox-c.json) |
 | OrbQuest: The Search for Seven Wards | 140450 | [140450-orbquest-the-search-for-seven-wards.json](./140450-orbquest-the-search-for-seven-wards.json) |
 | OrbRider | 243525 | [243525-orbrider.json](./243525-orbrider.json) |
@@ -4954,7 +4922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otherskin | 312401 | [312401-otherskin.json](./312401-otherskin.json) |
 | OtherSoul | 189241 | [189241-othersoul.json](./189241-othersoul.json) |
 | Otherwar | 190983 | [190983-otherwar.json](./190983-otherwar.json) |
-| Otherwar: Deluxe Edition | 406196 | [406196-otherwar-deluxe-edition.json](./406196-otherwar-deluxe-edition.json) |
 | OtherWordly | 152150 | [152150-otherwordly.json](./152150-otherwordly.json) |
 | Otherworld Apocalypse | 288409 | [288409-otherworld-apocalypse.json](./288409-otherworld-apocalypse.json) |
 | Otherworld Hero | 253631 | [253631-otherworld-hero.json](./253631-otherworld-hero.json) |
@@ -5910,7 +5877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Over City | 202728 | [202728-over-city.json](./202728-over-city.json) |
 | Over Clock | 336693 | [336693-over-clock.json](./336693-over-clock.json) |
 | Over Drive | 40376 | [40376-over-drive.json](./40376-over-drive.json) |
-| Over Engineered | 406076 | [406076-over-engineered.json](./406076-over-engineered.json) |
 | Over G Fighters | 7127 | [7127-over-g-fighters.json](./7127-over-g-fighters.json) |
 | Over Hazed | 193997 | [193997-over-hazed.json](./193997-over-hazed.json) |
 | Over Heroes | 341527 | [341527-over-heroes.json](./341527-over-heroes.json) |
@@ -6240,7 +6206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overtime Pay | 333261 | [333261-overtime-pay.json](./333261-overtime-pay.json) |
 | Overtime Syndrome: A Late Night Shift Story | 385984 | [385984-overtime-syndrome-a-late-night-shift-story.json](./385984-overtime-syndrome-a-late-night-shift-story.json) |
 | Overtime: Paper Trail | 404426 | [404426-overtime-paper-trail.json](./404426-overtime-paper-trail.json) |
-| OvertimeGM: Hockey Manager | 407080 | [407080-overtimegm-hockey-manager.json](./407080-overtimegm-hockey-manager.json) |
 | Overtop | 212580 | [212580-overtop.json](./212580-overtop.json) |
 | Overtrick | 379623 | [379623-overtrick.json](./379623-overtrick.json) |
 | OverTrip | 307818 | [307818-overtrip.json](./307818-overtrip.json) |
@@ -6288,7 +6253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overwatch: Loverwatch - Love Never Dies | 237797 | [237797-overwatch-loverwatch-love-never-dies.json](./237797-overwatch-loverwatch-love-never-dies.json) |
 | Overwatch: Reign of Talon - Season 1: Conquest | 388391 | [388391-overwatch-reign-of-talon-season-1-conquest.json](./388391-overwatch-reign-of-talon-season-1-conquest.json) |
 | Overwatch: Reign of Talon - Season 2: Summit | 398289 | [398289-overwatch-reign-of-talon-season-2-summit.json](./398289-overwatch-reign-of-talon-season-2-summit.json) |
-| Overwatch: Reign of Talon - Season 3: Into the Tigers Den | 406719 | [406719-overwatch-reign-of-talon-season-3-into-the-tigers-den.json](./406719-overwatch-reign-of-talon-season-3-into-the-tigers-den.json) |
 | Overwatch: Season 6 - Chasing Shadows | 433969 | [433969-overwatch-season-6-chasing-shadows.json](./433969-overwatch-season-6-chasing-shadows.json) |
 | Overwhelm | 103324 | [103324-overwhelm.json](./103324-overwhelm.json) |
 | Overwhelmed | 249033 | [249033-overwhelmed.json](./249033-overwhelmed.json) |
@@ -6317,7 +6281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OVR Dynamic Resolution | 319793 | [319793-ovr-dynamic-resolution.json](./319793-ovr-dynamic-resolution.json) |
 | Ovrdark: A Do Not Open Story | 258122 | [258122-ovrdark-a-do-not-open-story.json](./258122-ovrdark-a-do-not-open-story.json) |
 | Ovrlrd | 218223 | [218223-ovrlrd.json](./218223-ovrlrd.json) |
-| Ovrshade | 406925 | [406925-ovrshade.json](./406925-ovrshade.json) |
 | Ovum | 145068 | [145068-ovum.json](./145068-ovum.json) |
 | Ovum City | 221428 | [221428-ovum-city.json](./221428-ovum-city.json) |
 | Ovus Nova | 185623 | [185623-ovus-nova.json](./185623-ovus-nova.json) |
