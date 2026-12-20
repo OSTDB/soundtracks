@@ -15111,7 +15111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Mesh | 88259 | [88259-the-mesh.json](./88259-the-mesh.json) |
 | The Message | 170458 | [170458-the-message.json](./170458-the-message.json) |
 | The Message | 60409 | [60409-the-message.json](./60409-the-message.json) |
-| The Message From Deep Space | 406341 | [406341-the-message-from-deep-space.json](./406341-the-message-from-deep-space.json) |
 | The Messenger | 44838 | [44838-the-messenger.json](./44838-the-messenger.json) |
 | The Messenger | 71628 | [71628-the-messenger.json](./71628-the-messenger.json) |
 | The Messenger: Picnic Panic Bundle | 237906 | [237906-the-messenger-picnic-panic-bundle.json](./237906-the-messenger-picnic-panic-bundle.json) |
