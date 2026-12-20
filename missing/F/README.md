@@ -3075,7 +3075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farsh | 61791 | [61791-farsh.json](./61791-farsh.json) |
 | Farside | 103179 | [103179-farside.json](./103179-farside.json) |
 | Farsiders | 235983 | [235983-farsiders.json](./235983-farsiders.json) |
-| Farsight | 403852 | [403852-farsight.json](./403852-farsight.json) |
 | FarSky | 17164 | [17164-farsky.json](./17164-farsky.json) |
 | Farstar: Exodus | 132132 | [132132-farstar-exodus.json](./132132-farstar-exodus.json) |
 | Fart Cat! | 64867 | [64867-fart-cat.json](./64867-fart-cat.json) |
