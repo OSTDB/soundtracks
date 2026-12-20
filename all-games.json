@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T22:26:06.602Z",
-  "total_soundtracks": 4262,
+  "generated_at": "2026-12-20T23:35:54.601Z",
+  "total_soundtracks": 4263,
   "games": [
     {
       "igdb_id": 292844,
@@ -14622,6 +14622,20 @@
           "album_name": "Enclave OST",
           "spotify_url": "https://open.spotify.com/album/6wB6K7afRpiqir6UWQNDrC",
           "apple_music_url": "https://music.apple.com/us/album/enclave-original-soundtrack/1462350188",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 403601,
+      "game_name": "Encore",
+      "game_url": "https://ostdb.net/games/encore",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736ec3f8d3752afaa12b3f1acf",
+      "albums": [
+        {
+          "album_name": "Encore! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1NeiAMfCzU1bcOPFz0JkiY",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -33385,7 +33399,7 @@
         {
           "album_name": "Parasomnia Verum 2 (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0tT1nddDi0vqhXWcxEozKH",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/parasomnia-verum-2-original-video-game-soundtrack-ep/6766394497",
           "album_link_url": ""
         }
       ]
@@ -49469,7 +49483,7 @@
         {
           "album_name": "Theos: Cities of Myth (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1q3mv0YNaMcgIgvLZw1tVa",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/theos-cities-of-myth-original-video-game-soundtrack/6842833233",
           "album_link_url": ""
         }
       ]
