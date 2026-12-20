@@ -3271,6 +3271,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carpet 101 | 436551 | [436551-carpet-101.json](./436551-carpet-101.json) |
 | Carpet Bombing | 128148 | [128148-carpet-bombing.json](./128148-carpet-bombing.json) |
 | Carpet Capers | 379613 | [379613-carpet-capers.json](./379613-carpet-capers.json) |
+| Carpet Cleaning | 436884 | [436884-carpet-cleaning.json](./436884-carpet-cleaning.json) |
 | Carpet Diem | 176604 | [176604-carpet-diem.json](./176604-carpet-diem.json) |
 | Carpet Gallery | 320314 | [320314-carpet-gallery.json](./320314-carpet-gallery.json) |
 | Carpet Kitty | 238295 | [238295-carpet-kitty.json](./238295-carpet-kitty.json) |
@@ -15317,6 +15318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Contact Protocol | 373878 | [373878-contact-protocol.json](./373878-contact-protocol.json) |
 | Contact Sam Cruise | 36680 | [36680-contact-sam-cruise.json](./36680-contact-sam-cruise.json) |
 | Contact Spotted | 137254 | [137254-contact-spotted.json](./137254-contact-spotted.json) |
+| Contact Wound | 436900 | [436900-contact-wound.json](./436900-contact-wound.json) |
 | Contact: Nyannyan to issho | 341532 | [341532-contact-nyannyan-to-issho.json](./341532-contact-nyannyan-to-issho.json) |
 | Contacts | 379591 | [379591-contacts.json](./379591-contacts.json) |
 | Contador de Histórias | 290093 | [290093-contador-de-historias.json](./290093-contador-de-historias.json) |
