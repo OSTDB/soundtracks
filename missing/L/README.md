@@ -1649,6 +1649,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Resort | 172037 | [172037-last-resort.json](./172037-last-resort.json) |
 | Last Resort | 261617 | [261617-last-resort.json](./261617-last-resort.json) |
 | Last Resort | 36750 | [36750-last-resort.json](./36750-last-resort.json) |
+| Last Resort | 436553 | [436553-last-resort.json](./436553-last-resort.json) |
 | Last Resort Island | 99026 | [99026-last-resort-island.json](./99026-last-resort-island.json) |
 | Last Respects | 290717 | [290717-last-respects.json](./290717-last-respects.json) |
 | Last Ride | 296368 | [296368-last-ride.json](./296368-last-ride.json) |
@@ -2141,6 +2142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lazarian | 23917 | [23917-lazarian.json](./23917-lazarian.json) |
 | Lazarus | 28273 | [28273-lazarus.json](./28273-lazarus.json) |
 | Lazarus A.D. 2222 | 258384 | [258384-lazarus-a-d-2222.json](./258384-lazarus-a-d-2222.json) |
+| Lazarus Colony | 436573 | [436573-lazarus-colony.json](./436573-lazarus-colony.json) |
 | Lazarus Doom | 198354 | [198354-lazarus-doom.json](./198354-lazarus-doom.json) |
 | Lazarus Trials: Trial 101 | 173877 | [173877-lazarus-trials-trial-101.json](./173877-lazarus-trials-trial-101.json) |
 | Lazarus: Side Story of Comrade Force | 349220 | [349220-lazarus-side-story-of-comrade-force.json](./349220-lazarus-side-story-of-comrade-force.json) |
