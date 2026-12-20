@@ -1637,6 +1637,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Turn To Die: Final Chapter, Part One | 359329 | [359329-your-turn-to-die-final-chapter-part-one.json](./359329-your-turn-to-die-final-chapter-part-one.json) |
 | Your Turn To Die: Final Chapter, Part Two | 359369 | [359369-your-turn-to-die-final-chapter-part-two.json](./359369-your-turn-to-die-final-chapter-part-two.json) |
 | Your Turn to Disembark | 288448 | [288448-your-turn-to-disembark.json](./288448-your-turn-to-disembark.json) |
+| Your Type, My Style | 435446 | [435446-your-type-my-style.json](./435446-your-type-my-style.json) |
 | Your Very Last Words | 352760 | [352760-your-very-last-words.json](./352760-your-very-last-words.json) |
 | Your Voice in the Autumn Leaves | 225819 | [225819-your-voice-in-the-autumn-leaves.json](./225819-your-voice-in-the-autumn-leaves.json) |
 | Your Waifu Juice | 216478 | [216478-your-waifu-juice.json](./216478-your-waifu-juice.json) |
