@@ -9934,6 +9934,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black One Blood Brothers | 150255 | [150255-black-one-blood-brothers.json](./150255-black-one-blood-brothers.json) |
 | Black Ops | 221904 | [221904-black-ops.json](./221904-black-ops.json) |
 | Black Ops SWAT | 216136 | [216136-black-ops-swat.json](./216136-black-ops-swat.json) |
+| Black Orbit | 437054 | [437054-black-orbit.json](./437054-black-orbit.json) |
 | Black Orchestra: Worldfront 37-54 | 370986 | [370986-black-orchestra-worldfront-37-54.json](./370986-black-orchestra-worldfront-37-54.json) |
 | Black Otaku 2: Taekwondo is in my Blood | 261770 | [261770-black-otaku-2-taekwondo-is-in-my-blood.json](./261770-black-otaku-2-taekwondo-is-in-my-blood.json) |
 | Black Otaku: SOS HD | 69352 | [69352-black-otaku-sos-hd.json](./69352-black-otaku-sos-hd.json) |
@@ -12841,6 +12842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlueGlow | 116283 | [116283-blueglow.json](./116283-blueglow.json) |
 | BlueGlow: Operation Blue Rain | 174175 | [174175-blueglow-operation-blue-rain.json](./174175-blueglow-operation-blue-rain.json) |
 | Bluegrass | 386930 | [386930-bluegrass.json](./386930-bluegrass.json) |
+| Bluehour Incarnation 3 | 437028 | [437028-bluehour-incarnation-3.json](./437028-bluehour-incarnation-3.json) |
 | Bluejeweled | 327679 | [327679-bluejeweled.json](./327679-bluejeweled.json) |
 | BlueLine | 367923 | [367923-blueline.json](./367923-blueline.json) |
 | Bluem | 199396 | [199396-bluem.json](./199396-bluem.json) |
@@ -19080,6 +19082,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bumping Buggies | 13891 | [13891-bumping-buggies.json](./13891-bumping-buggies.json) |
 | Bumpkin & Sprout | 369531 | [369531-bumpkin-and-sprout.json](./369531-bumpkin-and-sprout.json) |
 | Bumpkin and Sprout | 270025 | [270025-bumpkin-and-sprout.json](./270025-bumpkin-and-sprout.json) |
+| Bumpo: Car vs. Police | 437051 | [437051-bumpo-car-vs-police.json](./437051-bumpo-car-vs-police.json) |
 | Bumpstick | 211484 | [211484-bumpstick.json](./211484-bumpstick.json) |
 | Bumptz Science Carnival | 339040 | [339040-bumptz-science-carnival.json](./339040-bumptz-science-carnival.json) |
 | BumpUpGhostBuster | 234717 | [234717-bumpupghostbuster.json](./234717-bumpupghostbuster.json) |
@@ -19905,6 +19908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bust A Groove 2 | 4139 | [4139-bust-a-groove-2.json](./4139-bust-a-groove-2.json) |
 | Bust a Move Online | 64298 | [64298-bust-a-move-online.json](./64298-bust-a-move-online.json) |
 | Bust Buddies | 389817 | [389817-bust-buddies.json](./389817-bust-buddies.json) |
+| Bust Evolution: Bunnygirl VIP Paizuri! | 437033 | [437033-bust-evolution-bunnygirl-vip-paizuri.json](./437033-bust-evolution-bunnygirl-vip-paizuri.json) |
 | Bust Hillary 3D | 227689 | [227689-bust-hillary-3d.json](./227689-bust-hillary-3d.json) |
 | Bust Out | 174878 | [174878-bust-out.json](./174878-bust-out.json) |
 | Bust Up | 262622 | [262622-bust-up.json](./262622-bust-up.json) |
