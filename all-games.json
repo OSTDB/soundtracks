@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T15:55:55.598Z",
-  "total_soundtracks": 4247,
+  "generated_at": "2026-12-20T17:25:58.358Z",
+  "total_soundtracks": 4249,
   "games": [
     {
       "igdb_id": 292844,
@@ -2738,6 +2738,20 @@
           "album_name": "Arise: A Simple Story (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1wjckJLcjjpZecmsi0m5QJ",
           "apple_music_url": "https://music.apple.com/us/album/arise-a-simple-story-original-soundtrack/1522720741",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404896,
+      "game_name": "Arizona Sunshine",
+      "game_url": "https://ostdb.net/games/arizona-sunshine",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c03059792e71472f444db126",
+      "albums": [
+        {
+          "album_name": "Arizona Sunshine (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1U4mGsGimdEFbHoObYcmeo",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -21866,6 +21880,20 @@
           "album_name": "Hohokum (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1tw5RIi23yCOWlyPKRx8zx",
           "apple_music_url": "https://music.apple.com/us/album/hohokum-original-game-soundtrack/903151216",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404866,
+      "game_name": "Hokko Spaces",
+      "game_url": "https://ostdb.net/games/hokko-spaces",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d539960b60eff9fd4c678037",
+      "albums": [
+        {
+          "album_name": "Hokko Spaces (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6CQsYr6Ww6Sj7HnASg4qrm",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -49819,7 +49847,7 @@
         {
           "album_name": "Tiny Train Adventures (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1jiR7n3rpeKc7zO0q4nqhr",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/tiny-train-adventures-original-game-soundtrack-ep/6798460620",
           "album_link_url": ""
         }
       ]
