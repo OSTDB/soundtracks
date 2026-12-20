@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T10:35:54.443Z",
-  "total_soundtracks": 4245,
+  "generated_at": "2026-12-20T14:05:56.202Z",
+  "total_soundtracks": 4246,
   "games": [
     {
       "igdb_id": 292844,
@@ -21039,7 +21039,7 @@
         {
           "album_name": "Heart of the Mountain (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0U4qNTL0e5FGH0OHCh8PZB",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/heart-of-the-mountain-original-game-soundtrack/1874912906",
           "album_link_url": ""
         }
       ]
@@ -39696,6 +39696,20 @@
           "album_name": "Shape Up (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/12ISWyXlQhM4UIF0eg3bI9",
           "apple_music_url": "https://music.apple.com/us/album/shape-up-original-game-soundtrack/1594187419",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 405413,
+      "game_name": "Shatter",
+      "game_url": "https://ostdb.net/games/shatter",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731794fce3f54c4ed38bb83499",
+      "albums": [
+        {
+          "album_name": "Shatter the Official Videogame Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5JrvE0c17hJrMY5ShoEEq9",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
