@@ -6716,6 +6716,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeliveryGuy | 177793 | [177793-deliveryguy.json](./177793-deliveryguy.json) |
 | Delivoo Delivery Sim | 236330 | [236330-delivoo-delivery-sim.json](./236330-delivoo-delivery-sim.json) |
 | Dell Magazine Crosswords | 209098 | [209098-dell-magazine-crosswords.json](./209098-dell-magazine-crosswords.json) |
+| Delo №17 | 437027 | [437027-delo-o17.json](./437027-delo-o17.json) |
 | Delores: A Thimbleweed Park Mini-Adventure | 134408 | [134408-delores-a-thimbleweed-park-mini-adventure.json](./134408-delores-a-thimbleweed-park-mini-adventure.json) |
 | Delos: Space Traffic Control | 339299 | [339299-delos-space-traffic-control.json](./339299-delos-space-traffic-control.json) |
 | Delphine Software Collection 1 | 251897 | [251897-delphine-software-collection-1.json](./251897-delphine-software-collection-1.json) |
@@ -6934,6 +6935,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demise: Rise of the Ku'tan | 27313 | [27313-demise-rise-of-the-kutan.json](./27313-demise-rise-of-the-kutan.json) |
 | Demise: Survival Uncharted | 260311 | [260311-demise-survival-uncharted.json](./260311-demise-survival-uncharted.json) |
 | Demise: The Revelation | 69922 | [69922-demise-the-revelation.json](./69922-demise-the-revelation.json) |
+| Demiurge | 437017 | [437017-demiurge.json](./437017-demiurge.json) |
 | Demiurge Sacrifice | 380691 | [380691-demiurge-sacrifice.json](./380691-demiurge-sacrifice.json) |
 | Demiurges | 221110 | [221110-demiurges.json](./221110-demiurges.json) |
 | Demiurgos | 330023 | [330023-demiurgos.json](./330023-demiurgos.json) |
@@ -13421,6 +13423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Domestic Dreams and Robots | 264402 | [264402-domestic-dreams-and-robots.json](./264402-domestic-dreams-and-robots.json) |
 | Domestic Elementalism | 207217 | [207217-domestic-elementalism.json](./207217-domestic-elementalism.json) |
 | Domestic Revolt | 267271 | [267271-domestic-revolt.json](./267271-domestic-revolt.json) |
+| Domface | 437036 | [437036-domface.json](./437036-domface.json) |
 | DomiCard | 107904 | [107904-domicard.json](./107904-domicard.json) |
 | DomiDo | 118144 | [118144-domido.json](./118144-domido.json) |
 | Domin'Ant | 131948 | [131948-dominant.json](./131948-dominant.json) |
@@ -18291,6 +18294,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drifto: Infinite Touge | 305914 | [305914-drifto-infinite-touge.json](./305914-drifto-infinite-touge.json) |
 | Driftpunk Racer | 106456 | [106456-driftpunk-racer.json](./106456-driftpunk-racer.json) |
 | Driftscape: Void | 435945 | [435945-driftscape-void.json](./435945-driftscape-void.json) |
+| Driftsong | 437055 | [437055-driftsong.json](./437055-driftsong.json) |
 | Driftwatch VR | 30919 | [30919-driftwatch-vr.json](./30919-driftwatch-vr.json) |
 | Driftwave | 328932 | [328932-driftwave.json](./328932-driftwave.json) |
 | Driftwave | 332144 | [332144-driftwave.json](./332144-driftwave.json) |
