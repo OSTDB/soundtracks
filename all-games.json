@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T02:25:55.905Z",
-  "total_soundtracks": 4240,
+  "generated_at": "2026-12-20T05:05:55.546Z",
+  "total_soundtracks": 4241,
   "games": [
     {
       "igdb_id": 292844,
@@ -28927,7 +28927,7 @@
         {
           "album_name": "Minecraft: Chaos Cubed (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7qP2RO8Zm1u47l8pbgtU25",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/minecraft-chaos-cubed-original-game-soundtrack-ep/6766853548",
           "album_link_url": ""
         }
       ]
@@ -47859,6 +47859,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-medium-original-game-soundtrack/1746308052?uo=4",
           "album_link_url": "https://album.link/i/1746308052"
+        }
+      ]
+    },
+    {
+      "igdb_id": 406341,
+      "game_name": "The Message From Deep Space",
+      "game_url": "https://ostdb.net/games/the-message-from-deep-space",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a9addc8bd8d59a4721f0edb6",
+      "albums": [
+        {
+          "album_name": "The Message from Deep Space (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6P9R6J3p5ml70r3LhKhoNH",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
