@@ -18581,6 +18581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Psychose | 121141 | [121141-psychose.json](./121141-psychose.json) |
 | Psychosis | 237263 | [237263-psychosis.json](./237263-psychosis.json) |
 | Psychosis | 42099 | [42099-psychosis.json](./42099-psychosis.json) |
+| Psychosis Recon β | 436876 | [436876-psychosis-recon.json](./436876-psychosis-recon.json) |
 | Psychosis: Teaser | 222863 | [222863-psychosis-teaser.json](./222863-psychosis-teaser.json) |
 | Psychosoft Ltd. | 114211 | [114211-psychosoft-ltd.json](./114211-psychosoft-ltd.json) |
 | Psychosomnium | 84249 | [84249-psychosomnium.json](./84249-psychosomnium.json) |
