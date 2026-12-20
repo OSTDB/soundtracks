@@ -2052,6 +2052,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa Run | 76475 | [76475-santa-run.json](./76475-santa-run.json) |
 | Santa Run: Around the World | 435010 | [435010-santa-run-around-the-world.json](./435010-santa-run-around-the-world.json) |
 | Santa Runner | 111687 | [111687-santa-runner.json](./111687-santa-runner.json) |
+| Santa Saw You | 437018 | [437018-santa-saw-you.json](./437018-santa-saw-you.json) |
 | Santa Scramble | 206664 | [206664-santa-scramble.json](./206664-santa-scramble.json) |
 | Santa Showdown | 141898 | [141898-santa-showdown.json](./141898-santa-showdown.json) |
 | Santa Simon | 79953 | [79953-santa-simon.json](./79953-santa-simon.json) |
@@ -7066,6 +7067,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SeXoniX | 71680 | [71680-sexonix.json](./71680-sexonix.json) |
 | Sexorcism: Lust Confession | 396404 | [396404-sexorcism-lust-confession.json](./396404-sexorcism-lust-confession.json) |
 | Sexorcist Academy | 147557 | [147557-sexorcist-academy.json](./147557-sexorcist-academy.json) |
+| SexSeal | 437038 | [437038-sexseal.json](./437038-sexseal.json) |
 | SexSide | 389759 | [389759-sexside.json](./389759-sexside.json) |
 | Sexstellar | 379531 | [379531-sexstellar.json](./379531-sexstellar.json) |
 | SexStone | 367206 | [367206-sexstone.json](./367206-sexstone.json) |
@@ -28495,6 +28497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Steadfast | 427803 | [427803-steadfast.json](./427803-steadfast.json) |
 | Steady | 169642 | [169642-steady.json](./169642-steady.json) |
 | Steady, Steady, Steady! | 348254 | [348254-steady-steady-steady.json](./348254-steady-steady-steady.json) |
+| Steak and Jake | 437042 | [437042-steak-and-jake.json](./437042-steak-and-jake.json) |
 | Steak Stacker | 350597 | [350597-steak-stacker.json](./350597-steak-stacker.json) |
 | Steal | 213784 | [213784-steal.json](./213784-steal.json) |
 | Steal a Monke | 370849 | [370849-steal-a-monke.json](./370849-steal-a-monke.json) |
