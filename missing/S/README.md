@@ -13755,6 +13755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skript | 75307 | [75307-skript.json](./75307-skript.json) |
 | Skronchulonch: The Game of Shooting at an Orb | 176375 | [176375-skronchulonch-the-game-of-shooting-at-an-orb.json](./176375-skronchulonch-the-game-of-shooting-at-an-orb.json) |
 | Skrotens Hjältar | 328676 | [328676-skrotens-hjaltar.json](./328676-skrotens-hjaltar.json) |
+| Skroyder Rumble | 436530 | [436530-skroyder-rumble.json](./436530-skroyder-rumble.json) |
 | Skrunkly Fighters | 327778 | [327778-skrunkly-fighters.json](./327778-skrunkly-fighters.json) |
 | Skrunkly gets a Meal Deal | 332984 | [332984-skrunkly-gets-a-meal-deal.json](./332984-skrunkly-gets-a-meal-deal.json) |
 | Skuf Backrooms | 295219 | [295219-skuf-backrooms.json](./295219-skuf-backrooms.json) |
@@ -20404,6 +20405,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sotsugyou M: Male Graduation - Seitokai Naga no Kareinaru Inbou | 166395 | [166395-sotsugyou-m-male-graduation-seitokai-naga-no-kareinaru-inbou.json](./166395-sotsugyou-m-male-graduation-seitokai-naga-no-kareinaru-inbou.json) |
 | Sotsugyou R: Graduation Real | 166396 | [166396-sotsugyou-r-graduation-real.json](./166396-sotsugyou-r-graduation-real.json) |
 | Sotsugyou Ryokou | 263955 | [263955-sotsugyou-ryokou.json](./263955-sotsugyou-ryokou.json) |
+| Sotsugyou Shashin 2: Raspberry Dream | 436570 | [436570-sotsugyou-shashin-2-raspberry-dream.json](./436570-sotsugyou-shashin-2-raspberry-dream.json) |
 | Sotsugyou Vacation | 166398 | [166398-sotsugyou-vacation.json](./166398-sotsugyou-vacation.json) |
 | Sotsugyou Vacation | 381647 | [381647-sotsugyou-vacation.json](./381647-sotsugyou-vacation.json) |
 | Sotsugyou: Graduation | 242774 | [242774-sotsugyou-graduation.json](./242774-sotsugyou-graduation.json) |
@@ -30022,6 +30024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stoneveil | 376439 | [376439-stoneveil.json](./376439-stoneveil.json) |
 | Stoneveil | 377591 | [377591-stoneveil.json](./377591-stoneveil.json) |
 | Stoneville Manor | 366262 | [366262-stoneville-manor.json](./366262-stoneville-manor.json) |
+| Stoneway | 436549 | [436549-stoneway.json](./436549-stoneway.json) |
 | Stoney's Adventure | 207608 | [207608-stoneys-adventure.json](./207608-stoneys-adventure.json) |
 | Stonga Bird | 233690 | [233690-stonga-bird.json](./233690-stonga-bird.json) |
 | Stonies | 86637 | [86637-stonies.json](./86637-stonies.json) |
