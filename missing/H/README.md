@@ -4499,7 +4499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Cab | 57625 | [57625-hell-cab.json](./57625-hell-cab.json) |
 | Hell Can Wait | 133412 | [133412-hell-can-wait.json](./133412-hell-can-wait.json) |
 | Hell Can Wait | 436258 | [436258-hell-can-wait.json](./436258-hell-can-wait.json) |
-| Hell Clock: Cursed War | 404456 | [404456-hell-clock-cursed-war.json](./404456-hell-clock-cursed-war.json) |
 | Hell Corp | 154568 | [154568-hell-corp.json](./154568-hell-corp.json) |
 | Hell Court | 179534 | [179534-hell-court.json](./179534-hell-court.json) |
 | Hell Crusher | 202845 | [202845-hell-crusher.json](./202845-hell-crusher.json) |
