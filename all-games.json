@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T18:15:53.831Z",
-  "total_soundtracks": 4250,
+  "generated_at": "2026-12-20T19:15:54.504Z",
+  "total_soundtracks": 4251,
   "games": [
     {
       "igdb_id": 292844,
@@ -133,7 +133,7 @@
         {
           "album_name": "1666 Amsterdam (Original Video Soundtrack) - volume 1",
           "spotify_url": "https://open.spotify.com/album/4KHS0VyB8R3BTcZn0uNXKK",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/1666-amsterdam-original-video-soundtrack-volume-1/6814567004",
           "album_link_url": ""
         }
       ]
@@ -52939,6 +52939,20 @@
         {
           "album_name": "Warframe: Iceblade of Narin (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3EDT8FYKPWibDaCcmWPOYo",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404480,
+      "game_name": "Warframe: Jade Shadows - Constellations",
+      "game_url": "https://ostdb.net/games/warframe-jade-shadows-constellations",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ae4ce3892fad1d4673daf7cc",
+      "albums": [
+        {
+          "album_name": "Warframe: Jade Shadows: Constellations (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6NFjQzwiVkd5jHlRjaFuie",
           "apple_music_url": "",
           "album_link_url": ""
         }
