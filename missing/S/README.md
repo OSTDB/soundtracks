@@ -22273,7 +22273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Warlord Organ Trading Simulator | 144317 | [144317-space-warlord-organ-trading-simulator.json](./144317-space-warlord-organ-trading-simulator.json) |
 | Space Warp | 141430 | [141430-space-warp.json](./141430-space-warp.json) |
 | Space Warp | 17905 | [17905-space-warp.json](./17905-space-warp.json) |
-| Space Warpster | 404031 | [404031-space-warpster.json](./404031-space-warpster.json) |
 | Space Warrior | 146220 | [146220-space-warrior.json](./146220-space-warrior.json) |
 | Space Warrior | 310126 | [310126-space-warrior.json](./310126-space-warrior.json) |
 | Space Warrior | 354664 | [354664-space-warrior.json](./354664-space-warrior.json) |
