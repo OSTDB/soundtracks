@@ -891,7 +891,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanguard Princess: Hilda Rize | 170929 | [170929-vanguard-princess-hilda-rize.json](./170929-vanguard-princess-hilda-rize.json) |
 | Vanguard Princess: Online Deluxe | 168167 | [168167-vanguard-princess-online-deluxe.json](./168167-vanguard-princess-online-deluxe.json) |
 | Vanguard Run | 57345 | [57345-vanguard-run.json](./57345-vanguard-run.json) |
-| Vanguard Tides | 405596 | [405596-vanguard-tides.json](./405596-vanguard-tides.json) |
 | Vanguard V | 38798 | [38798-vanguard-v.json](./38798-vanguard-v.json) |
 | Vanguard Valiants | 394826 | [394826-vanguard-valiants.json](./394826-vanguard-valiants.json) |
 | Vanguard: Fight For Rudiarius | 110996 | [110996-vanguard-fight-for-rudiarius.json](./110996-vanguard-fight-for-rudiarius.json) |
@@ -1028,7 +1027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Varlet | 341552 | [341552-varlet.json](./341552-varlet.json) |
 | Varlet: Digital DX Edition | 358664 | [358664-varlet-digital-dx-edition.json](./358664-varlet-digital-dx-edition.json) |
 | Varmalis | 169500 | [169500-varmalis.json](./169500-varmalis.json) |
-| Varmint's Eittris | 405759 | [405759-varmints-eittris.json](./405759-varmints-eittris.json) |
 | Varmintz | 9063 | [9063-varmintz.json](./9063-varmintz.json) |
 | Varney Lake | 210565 | [210565-varney-lake.json](./210565-varney-lake.json) |
 | Varnir of the Dragon Star: Ecdysis of the Dragon Limited Edition | 116234 | [116234-varnir-of-the-dragon-star-ecdysis-of-the-dragon-limited-edition.json](./116234-varnir-of-the-dragon-star-ecdysis-of-the-dragon-limited-edition.json) |
@@ -1410,7 +1408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velhokissa Kloridi Klaviatuuri ja Kadonneet Aakkoset | 7639 | [7639-velhokissa-kloridi-klaviatuuri-ja-kadonneet-aakkoset.json](./7639-velhokissa-kloridi-klaviatuuri-ja-kadonneet-aakkoset.json) |
 | Velistra: Failed State | 336759 | [336759-velistra-failed-state.json](./336759-velistra-failed-state.json) |
 | Velkyn | 282018 | [282018-velkyn.json](./282018-velkyn.json) |
-| Vellar | 405723 | [405723-vellar.json](./405723-vellar.json) |
 | Velldeselba Senki: Tsubasa no Kunshou | 140026 | [140026-velldeselba-senki-tsubasa-no-kunshou.json](./140026-velldeselba-senki-tsubasa-no-kunshou.json) |
 | Vellum | 273394 | [273394-vellum.json](./273394-vellum.json) |
 | Vellum Quest: Kami no Zanshi | 331895 | [331895-vellum-quest-kami-no-zanshi.json](./331895-vellum-quest-kami-no-zanshi.json) |
@@ -2438,7 +2435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vile: Exhumed | 320741 | [320741-vile-exhumed.json](./320741-vile-exhumed.json) |
 | Villa de la Muerte | 264473 | [264473-villa-de-la-muerte.json](./264473-villa-de-la-muerte.json) |
 | Villa Escape | 272874 | [272874-villa-escape.json](./272874-villa-escape.json) |
-| Villa Morgana | 405659 | [405659-villa-morgana.json](./405659-villa-morgana.json) |
 | Villa No. 1 | 358229 | [358229-villa-no-1.json](./358229-villa-no-1.json) |
 | Villa Nocturne | 377796 | [377796-villa-nocturne.json](./377796-villa-nocturne.json) |
 | Villa's Blinds | 142157 | [142157-villas-blinds.json](./142157-villas-blinds.json) |
