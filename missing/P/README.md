@@ -20181,6 +20181,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Quest: Galactrix | 8980 | [8980-puzzle-quest-galactrix.json](./8980-puzzle-quest-galactrix.json) |
 | Puzzle Quest: The Legend Returns | 122246 | [122246-puzzle-quest-the-legend-returns.json](./122246-puzzle-quest-the-legend-returns.json) |
 | Puzzle RailRoad | 94447 | [94447-puzzle-railroad.json](./94447-puzzle-railroad.json) |
+| Puzzle Realms | 437008 | [437008-puzzle-realms.json](./437008-puzzle-realms.json) |
 | Puzzle Rescue: Prime | 396745 | [396745-puzzle-rescue-prime.json](./396745-puzzle-rescue-prime.json) |
 | Puzzle Retreat | 38867 | [38867-puzzle-retreat.json](./38867-puzzle-retreat.json) |
 | Puzzle Rocks | 85356 | [85356-puzzle-rocks.json](./85356-puzzle-rocks.json) |
