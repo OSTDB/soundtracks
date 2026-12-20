@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,244" src="https://img.shields.io/badge/soundtracks-4%2C244-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,761" src="https://img.shields.io/badge/games-3%2C761-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 351,075" src="https://img.shields.io/badge/missing-351%2C075-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 350,104" src="https://img.shields.io/badge/missing-350%2C104-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/destiny-2-monument-of-triumph"><img src="https://i.scdn.co/image/ab67616d0000b273d99af7e5b3d04158460b228a" width="120" height="120" alt="" /></a><br /><sub><b>Destiny 2: Monument of Triumph</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sombras-negative-frames"><img src="https://i.scdn.co/image/ab67616d0000b273906d5d45f1e9362f2e009d15" width="120" height="120" alt="" /></a><br /><sub><b>Sombras: Negative Frames</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ancient-adventure"><img src="https://i.scdn.co/image/ab67616d0000b27310f819b4d070fba013d43374" width="120" height="120" alt="" /></a><br /><sub><b>Ancient Adventure</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-message-from-deep-space"><img src="https://i.scdn.co/image/ab67616d0000b273a9addc8bd8d59a4721f0edb6" width="120" height="120" alt="" /></a><br /><sub><b>The Message From Deep Space</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/minecraft-chaos-cubed"><img src="https://i.scdn.co/image/ab67616d0000b273fdccea62e74a53e0818819b8" width="120" height="120" alt="" /></a><br /><sub><b>Minecraft: Chaos Cubed</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mind-inc"><img src="https://i.scdn.co/image/ab67616d0000b27376f26176ff2ee3c63e63b0c3" width="120" height="120" alt="" /></a><br /><sub><b>Mind Inc</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/happys-humble-burger-cult"><img src="https://i.scdn.co/image/ab67616d0000b273778bb8ded52634e86ef649ea" width="120" height="120" alt="" /></a><br /><sub><b>Happy's Humble Burger Cult</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/copy-cats"><img src="https://i.scdn.co/image/ab67616d0000b2735c62881a3890747ed259836b" width="120" height="120" alt="" /></a><br /><sub><b>Copy Cats</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/b-o-b-ys-journey"><img src="https://i.scdn.co/image/ab67616d0000b2735eaf64666418698089ba8549" width="120" height="120" alt="" /></a><br /><sub><b>B.O.B.Y's Journey</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/froggle"><img src="https://i.scdn.co/image/ab67616d0000b273e8fea3a9a9cbec9c5ae3a9c9" width="120" height="120" alt="" /></a><br /><sub><b>Froggle</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/color-tanks"><img src="https://i.scdn.co/image/ab67616d0000b2735d093a286be5dd536304a097" width="120" height="120" alt="" /></a><br /><sub><b>Color Tanks</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/furry-aim-trainer-2-multiplayer-gooning"><img src="https://i.scdn.co/image/ab67616d0000b273776c0c309467d31f8fdd97b5" width="120" height="120" alt="" /></a><br /><sub><b>Furry Aim Trainer 2: Multiplayer Gooning</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/teardown-relics-of-barkuna"><img src="https://i.scdn.co/image/ab67616d0000b273a3363087b2fbf7d2bf9c938e" width="120" height="120" alt="" /></a><br /><sub><b>Teardown: Relics of Barkuna</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sourcevoid-online"><img src="https://i.scdn.co/image/ab67616d0000b273d77bbc23b102e244db3c7b40" width="120" height="120" alt="" /></a><br /><sub><b>Sourcevoid Online</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/meetrix"><img src="https://i.scdn.co/image/ab67616d0000b27350cfe20d92b078c97419d4a1" width="120" height="120" alt="" /></a><br /><sub><b>Meetrix</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/card-city-nights-forever"><img src="https://i.scdn.co/image/ab67616d0000b27389c13e83612728c409a91142" width="120" height="120" alt="" /></a><br /><sub><b>Card City Nights Forever</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/echoes-of-above"><img src="https://i.scdn.co/image/ab67616d0000b273a588994a60615d7ed202fcc5" width="120" height="120" alt="" /></a><br /><sub><b>Echoes of Above</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/northward"><img src="https://i.scdn.co/image/ab67616d0000b27369181dd490849af2ab92209d" width="120" height="120" alt="" /></a><br /><sub><b>Northward</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-name-i-wear"><img src="https://i.scdn.co/image/ab67616d0000b27305c987cf094d87bb3987da7f" width="120" height="120" alt="" /></a><br /><sub><b>The Name I Wear</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/europa-universalis-v-fate-of-the-phoenix"><img src="https://i.scdn.co/image/ab67616d0000b27346af33b5ca0ffa1098b8cf3c" width="120" height="120" alt="" /></a><br /><sub><b>Europa Universalis V: Fate of the Phoenix</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (351,075 games).
+More in **[missing/](missing/README.md)** (350,104 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,244 soundtracks &middot; last updated 2026-12-20T06:35:49.701Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,244 soundtracks &middot; last updated 2026-12-20T06:41:04.452Z</sub>
