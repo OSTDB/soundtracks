@@ -391,7 +391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Occult Rewrite | 204053 | [204053-occult-rewrite.json](./204053-occult-rewrite.json) |
 | Occult Secrets of the Third Reich on Mars | 257158 | [257158-occult-secrets-of-the-third-reich-on-mars.json](./257158-occult-secrets-of-the-third-reich-on-mars.json) |
 | Occult: Satanic interrogation | 174574 | [174574-occult-satanic-interrogation.json](./174574-occult-satanic-interrogation.json) |
-| Occult: Scarlet Elegy | 404973 | [404973-occult-scarlet-elegy.json](./404973-occult-scarlet-elegy.json) |
 | OcculThieves | 272374 | [272374-occulthieves.json](./272374-occulthieves.json) |
 | Occultic;Nine | 11774 | [11774-occultic-nine.json](./11774-occultic-nine.json) |
 | Occultic;Nine: New World | 264833 | [264833-occultic-nine-new-world.json](./264833-occultic-nine-new-world.json) |
@@ -2786,7 +2785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Piu Day | 107747 | [107747-one-piu-day.json](./107747-one-piu-day.json) |
 | One Pixel | 155895 | [155895-one-pixel.json](./155895-one-pixel.json) |
 | One Pixel TWB | 173388 | [173388-one-pixel-twb.json](./173388-one-pixel-twb.json) |
-| One Possible Future | 404702 | [404702-one-possible-future.json](./404702-one-possible-future.json) |
 | One Potion Please | 371151 | [371151-one-potion-please.json](./371151-one-potion-please.json) |
 | One Pump Chump | 379333 | [379333-one-pump-chump.json](./379333-one-pump-chump.json) |
 | One Punch | 151657 | [151657-one-punch.json](./151657-one-punch.json) |
@@ -4017,7 +4015,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orb | 236643 | [236643-orb.json](./236643-orb.json) |
 | Orb and the Stars | 139612 | [139612-orb-and-the-stars.json](./139612-orb-and-the-stars.json) |
 | Orb Boy | 180184 | [180184-orb-boy.json](./180184-orb-boy.json) |
-| Orb Breaker | 405318 | [405318-orb-breaker.json](./405318-orb-breaker.json) |
 | Orb Devils | 239606 | [239606-orb-devils.json](./239606-orb-devils.json) |
 | Orb Flight | 248942 | [248942-orb-flight.json](./248942-orb-flight.json) |
 | Orb Flo | 68325 | [68325-orb-flo.json](./68325-orb-flo.json) |
@@ -4257,6 +4254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orcs Must Die!: Lost Adventures | 14541 | [14541-orcs-must-die-lost-adventures.json](./14541-orcs-must-die-lost-adventures.json) |
 | Orcs Will Never Be Slaves | 323687 | [323687-orcs-will-never-be-slaves.json](./323687-orcs-will-never-be-slaves.json) |
 | Orcus | 315444 | [315444-orcus.json](./315444-orcus.json) |
+| Orcvivor | 436173 | [436173-orcvivor.json](./436173-orcvivor.json) |
 | Orcz Evolve | 81721 | [81721-orcz-evolve.json](./81721-orcz-evolve.json) |
 | Orcz Evolve VR | 83172 | [83172-orcz-evolve-vr.json](./83172-orcz-evolve-vr.json) |
 | Orczz | 32034 | [32034-orczz.json](./32034-orczz.json) |
@@ -4578,7 +4576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oroborus: Planes of the Dead | 152709 | [152709-oroborus-planes-of-the-dead.json](./152709-oroborus-planes-of-the-dead.json) |
 | Orogenesis | 103047 | [103047-orogenesis.json](./103047-orogenesis.json) |
 | Orompaquenga | 184025 | [184025-orompaquenga.json](./184025-orompaquenga.json) |
-| Ororo | 404983 | [404983-ororo.json](./404983-ororo.json) |
 | Orpega | 57250 | [57250-orpega.json](./57250-orpega.json) |
 | Orph: The Lost Boy | 173328 | [173328-orph-the-lost-boy.json](./173328-orph-the-lost-boy.json) |
 | Orphan Age | 103133 | [103133-orphan-age.json](./103133-orphan-age.json) |
@@ -5637,7 +5634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outlandia | 192747 | [192747-outlandia.json](./192747-outlandia.json) |
 | Outlands | 277984 | [277984-outlands.json](./277984-outlands.json) |
 | Outlands | 69495 | [69495-outlands.json](./69495-outlands.json) |
-| Outlands Safehouse | 405475 | [405475-outlands-safehouse.json](./405475-outlands-safehouse.json) |
 | Outlast Mobile | 281781 | [281781-outlast-mobile.json](./281781-outlast-mobile.json) |
 | Outlast: Bundle of Terror | 82441 | [82441-outlast-bundle-of-terror.json](./82441-outlast-bundle-of-terror.json) |
 | Outlast: Journey of a Gladiator | 157186 | [157186-outlast-journey-of-a-gladiator.json](./157186-outlast-journey-of-a-gladiator.json) |
@@ -6017,7 +6013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overflow | 65086 | [65086-overflow.json](./65086-overflow.json) |
 | Overflower | 316858 | [316858-overflower.json](./316858-overflower.json) |
 | Overgame | 177129 | [177129-overgame.json](./177129-overgame.json) |
-| Overgeared Hero | 405029 | [405029-overgeared-hero.json](./405029-overgeared-hero.json) |
 | Overglow | 327098 | [327098-overglow.json](./327098-overglow.json) |
 | Overgravity | 35104 | [35104-overgravity.json](./35104-overgravity.json) |
 | Overground | 178495 | [178495-overground.json](./178495-overground.json) |
