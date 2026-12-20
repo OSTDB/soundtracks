@@ -12591,6 +12591,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Might'n Mow'em | 204042 | [204042-mightn-mowem.json](./204042-mightn-mowem.json) |
 | Mightier | 341696 | [341696-mightier.json](./341696-mightier.json) |
 | Mightier | 50136 | [50136-mightier.json](./50136-mightier.json) |
+| Mightmancer | 437046 | [437046-mightmancer.json](./437046-mightmancer.json) |
 | Mightreya | 314489 | [314489-mightreya.json](./314489-mightreya.json) |
 | Mighty & Ray in Sonic the Hedgehog 2 | 201720 | [201720-mighty-and-ray-in-sonic-the-hedgehog-2.json](./201720-mighty-and-ray-in-sonic-the-hedgehog-2.json) |
 | Mighty Action Heroes | 288660 | [288660-mighty-action-heroes.json](./288660-mighty-action-heroes.json) |
@@ -21054,6 +21055,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Multiworlds | 278257 | [278257-multiworlds.json](./278257-multiworlds.json) |
 | Multiworlds | 377850 | [377850-multiworlds.json](./377850-multiworlds.json) |
 | Multris | 190786 | [190786-multris.json](./190786-multris.json) |
+| Mum’s Ludo | 437002 | [437002-mum-s-ludo.json](./437002-mum-s-ludo.json) |
+| Mum’s Sudoku | 437001 | [437001-mum-s-sudoku.json](./437001-mum-s-sudoku.json) |
 | Muma Rope | 226678 | [226678-muma-rope.json](./226678-muma-rope.json) |
 | Mumba IV: Egypt Jewels | 156636 | [156636-mumba-iv-egypt-jewels.json](./156636-mumba-iv-egypt-jewels.json) |
 | Mumbai Gullies | 154126 | [154126-mumbai-gullies.json](./154126-mumbai-gullies.json) |
