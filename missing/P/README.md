@@ -1426,6 +1426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panic | 245858 | [245858-panic.json](./245858-panic.json) |
 | Panic 64 | 130373 | [130373-panic-64.json](./130373-panic-64.json) |
 | Panic at Community | 168544 | [168544-panic-at-community.json](./168544-panic-at-community.json) |
+| Panic at the Pole | 435887 | [435887-panic-at-the-pole.json](./435887-panic-at-the-pole.json) |
 | Panic Attack | 163845 | [163845-panic-attack.json](./163845-panic-attack.json) |
 | Panic Attack - Devil's Favorite | 66161 | [66161-panic-attack-devils-favorite.json](./66161-panic-attack-devils-favorite.json) |
 | Panic Ball! | 315841 | [315841-panic-ball.json](./315841-panic-ball.json) |
@@ -3017,6 +3018,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Party Words: Deck Pack 3 | 435396 | [435396-party-words-deck-pack-3.json](./435396-party-words-deck-pack-3.json) |
 | Party, Darling? | 187210 | [187210-party-darling.json](./187210-party-darling.json) |
 | Party.io | 193795 | [193795-party-io.json](./193795-party-io.json) |
+| Partydita | 435909 | [435909-partydita.json](./435909-partydita.json) |
 | Partygoer! | 329035 | [329035-partygoer.json](./329035-partygoer.json) |
 | PartyIcons | 336943 | [336943-partyicons.json](./336943-partyicons.json) |
 | Partypit Games | 214905 | [214905-partypit-games.json](./214905-partypit-games.json) |
@@ -7105,6 +7107,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pike & Shot | 368998 | [368998-pike-and-shot.json](./368998-pike-and-shot.json) |
 | Pike and Shot: Campaigns | 35035 | [35035-pike-and-shot-campaigns.json](./35035-pike-and-shot-campaigns.json) |
 | Pike: Operacija Gromoverzhec | 72306 | [72306-pike-operacija-gromoverzhec.json](./72306-pike-operacija-gromoverzhec.json) |
+| Pikebound | 435915 | [435915-pikebound.json](./435915-pikebound.json) |
 | Pikelets | 183947 | [183947-pikelets.json](./183947-pikelets.json) |
 | Pikes and Pursestrings | 387291 | [387291-pikes-and-pursestrings.json](./387291-pikes-and-pursestrings.json) |
 | Pikes.io | 306978 | [306978-pikes-io.json](./306978-pikes-io.json) |
@@ -9407,6 +9410,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Shrine: Jinja | 219913 | [219913-pixel-shrine-jinja.json](./219913-pixel-shrine-jinja.json) |
 | Pixel Skater | 190205 | [190205-pixel-skater.json](./190205-pixel-skater.json) |
 | Pixel Skater | 241699 | [241699-pixel-skater.json](./241699-pixel-skater.json) |
+| Pixel Skirmish | 435912 | [435912-pixel-skirmish.json](./435912-pixel-skirmish.json) |
 | Pixel Slayer | 231141 | [231141-pixel-slayer.json](./231141-pixel-slayer.json) |
 | Pixel Slime U | 84817 | [84817-pixel-slime-u.json](./84817-pixel-slime-u.json) |
 | Pixel Sniper | 402343 | [402343-pixel-sniper.json](./402343-pixel-sniper.json) |
@@ -10892,6 +10896,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PlayStation Home Arcade | 80197 | [80197-playstation-home-arcade.json](./80197-playstation-home-arcade.json) |
 | PlayStation Network Collection: Power Pack | 79651 | [79651-playstation-network-collection-power-pack.json](./79651-playstation-network-collection-power-pack.json) |
 | PlayStation Network Collection: Puzzle Pack | 80160 | [80160-playstation-network-collection-puzzle-pack.json](./80160-playstation-network-collection-puzzle-pack.json) |
+| PlayStation Underground Jampack: Fall 2001 | 435891 | [435891-playstation-underground-jampack-fall-2001.json](./435891-playstation-underground-jampack-fall-2001.json) |
 | PlayStation Vita Pets | 63011 | [63011-playstation-vita-pets.json](./63011-playstation-vita-pets.json) |
 | PlayStation VR Worlds | 24781 | [24781-playstation-vr-worlds.json](./24781-playstation-vr-worlds.json) |
 | Plaything | 142827 | [142827-plaything.json](./142827-plaything.json) |
@@ -11611,6 +11616,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pod Speedboat | 53972 | [53972-pod-speedboat.json](./53972-pod-speedboat.json) |
 | POD SpeedZone | 84320 | [84320-pod-speedzone.json](./84320-pod-speedzone.json) |
 | POD: Back to Hell | 93467 | [93467-pod-back-to-hell.json](./93467-pod-back-to-hell.json) |
+| Pod's Itty Bitty Adventure | 435454 | [435454-pods-itty-bitty-adventure.json](./435454-pods-itty-bitty-adventure.json) |
 | Poda Wants a Statue | 260699 | [260699-poda-wants-a-statue.json](./260699-poda-wants-a-statue.json) |
 | Podageddon | 252559 | [252559-podageddon.json](./252559-podageddon.json) |
 | Podd | 66704 | [66704-podd.json](./66704-podd.json) |
