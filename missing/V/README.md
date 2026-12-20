@@ -827,7 +827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampolitics: Vassals of the Void | 375375 | [375375-vampolitics-vassals-of-the-void.json](./375375-vampolitics-vassals-of-the-void.json) |
 | Vamps For the Memories | 192422 | [192422-vamps-for-the-memories.json](./192422-vamps-for-the-memories.json) |
 | Vamps-Imulator | 251817 | [251817-vamps-imulator.json](./251817-vamps-imulator.json) |
-| Vampy's Big Day | 408420 | [408420-vampys-big-day.json](./408420-vampys-big-day.json) |
 | Vampyr: Special Edition | 139984 | [139984-vampyr-special-edition.json](./139984-vampyr-special-edition.json) |
 | Vampyr: Talisman of Invocation | 69916 | [69916-vampyr-talisman-of-invocation.json](./69916-vampyr-talisman-of-invocation.json) |
 | Vampyr: The Hunters Heirlooms | 119287 | [119287-vampyr-the-hunters-heirlooms.json](./119287-vampyr-the-hunters-heirlooms.json) |
@@ -1061,7 +1060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vast | 116103 | [116103-vast.json](./116103-vast.json) |
 | Vast | 184787 | [184787-vast.json](./184787-vast.json) |
 | Vast | 265785 | [265785-vast.json](./265785-vast.json) |
-| Vast | 407623 | [407623-vast.json](./407623-vast.json) |
 | Vast Haven-1 VR | 350495 | [350495-vast-haven-1-vr.json](./350495-vast-haven-1-vr.json) |
 | Vast Survival | 174774 | [174774-vast-survival.json](./174774-vast-survival.json) |
 | Vast Trivia of the Void | 166459 | [166459-vast-trivia-of-the-void.json](./166459-vast-trivia-of-the-void.json) |
@@ -1837,7 +1835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Very Pink Game | 151580 | [151580-very-pink-game.json](./151580-very-pink-game.json) |
 | Very Real Chess | 31371 | [31371-very-real-chess.json](./31371-very-real-chess.json) |
 | Very Retrouvaille | 142584 | [142584-very-retrouvaille.json](./142584-very-retrouvaille.json) |
-| Very Safe Dino Park | 408586 | [408586-very-safe-dino-park.json](./408586-very-safe-dino-park.json) |
 | Very Scary Backrooms Game | 274336 | [274336-very-scary-backrooms-game.json](./274336-very-scary-backrooms-game.json) |
 | Very Scary Eatery | 185172 | [185172-very-scary-eatery.json](./185172-very-scary-eatery.json) |
 | Very Scary Gays | 177909 | [177909-very-scary-gays.json](./177909-very-scary-gays.json) |
@@ -1876,7 +1873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vessels | 141520 | [141520-vessels.json](./141520-vessels.json) |
 | Vessels | 375938 | [375938-vessels.json](./375938-vessels.json) |
 | Vessels of Decay | 143715 | [143715-vessels-of-decay.json](./143715-vessels-of-decay.json) |
-| Vessels: Noiret Mansion | 408365 | [408365-vessels-noiret-mansion.json](./408365-vessels-noiret-mansion.json) |
 | Vest A Life | 302186 | [302186-vest-a-life.json](./302186-vest-a-life.json) |
 | Vesta | 76845 | [76845-vesta.json](./76845-vesta.json) |
 | Vesta: Limited Edition | 166267 | [166267-vesta-limited-edition.json](./166267-vesta-limited-edition.json) |
@@ -3158,7 +3154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virus Shooter XX | 65317 | [65317-virus-shooter-xx.json](./65317-virus-shooter-xx.json) |
 | Virus Survivor | 368201 | [368201-virus-survivor.json](./368201-virus-survivor.json) |
 | Virus Wars | 22867 | [22867-virus-wars.json](./22867-virus-wars.json) |
-| Virus X | 407840 | [407840-virus-x.json](./407840-virus-x.json) |
 | Virus Z | 43098 | [43098-virus-z.json](./43098-virus-z.json) |
 | Virus-Farm | 80025 | [80025-virus-farm.json](./80025-virus-farm.json) |
 | Virus: It is Aware | 43794 | [43794-virus-it-is-aware.json](./43794-virus-it-is-aware.json) |
@@ -3556,7 +3551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Fighters | 403667 | [403667-void-fighters.json](./403667-void-fighters.json) |
 | Void Flesh | 362168 | [362168-void-flesh.json](./362168-void-flesh.json) |
 | Void Foundation: Into The Void | 295287 | [295287-void-foundation-into-the-void.json](./295287-void-foundation-into-the-void.json) |
-| Void Fragment | 407602 | [407602-void-fragment.json](./407602-void-fragment.json) |
 | Void Frame | 185811 | [185811-void-frame.json](./185811-void-frame.json) |
 | Void Frontiers | 384049 | [384049-void-frontiers.json](./384049-void-frontiers.json) |
 | Void Funk | 250846 | [250846-void-funk.json](./250846-void-funk.json) |
@@ -3693,7 +3687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidland Mystery Goodnight | 215225 | [215225-voidland-mystery-goodnight.json](./215225-voidland-mystery-goodnight.json) |
 | Voidless | 244914 | [244914-voidless.json](./244914-voidless.json) |
 | Voidlifted | 123487 | [123487-voidlifted.json](./123487-voidlifted.json) |
-| Voidline | 408037 | [408037-voidline.json](./408037-voidline.json) |
 | Voidling Bound | 341400 | [341400-voidling-bound.json](./341400-voidling-bound.json) |
 | Voidloop | 388179 | [388179-voidloop.json](./388179-voidloop.json) |
 | Voidnomaly | 378415 | [378415-voidnomaly.json](./378415-voidnomaly.json) |
@@ -4061,7 +4054,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxenvale | 404900 | [404900-voxenvale.json](./404900-voxenvale.json) |
 | VoxFox | 156772 | [156772-voxfox.json](./156772-voxfox.json) |
 | Voxide | 434862 | [434862-voxide.json](./434862-voxide.json) |
-| Voxie Survivor | 407861 | [407861-voxie-survivor.json](./407861-voxie-survivor.json) |
 | Voxie Tactics | 178092 | [178092-voxie-tactics.json](./178092-voxie-tactics.json) |
 | Voxile | 272585 | [272585-voxile.json](./272585-voxile.json) |
 | Voxiom.io | 139381 | [139381-voxiom-io.json](./139381-voxiom-io.json) |
