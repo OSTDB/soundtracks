@@ -17305,7 +17305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drazen Petrovic Basket | 69676 | [69676-drazen-petrovic-basket.json](./69676-drazen-petrovic-basket.json) |
 | DRazor | 156084 | [156084-drazor.json](./156084-drazor.json) |
 | Dread | 130910 | [130910-dread.json](./130910-dread.json) |
-| Dread Admiral | 403933 | [403933-dread-admiral.json](./403933-dread-admiral.json) |
 | Dread Chess | 338338 | [338338-dread-chess.json](./338338-dread-chess.json) |
 | Dread Dawn | 250233 | [250233-dread-dawn.json](./250233-dread-dawn.json) |
 | Dread Days | 322624 | [322624-dread-days.json](./322624-dread-days.json) |
