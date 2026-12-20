@@ -506,6 +506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ladderhead | 129848 | [129848-ladderhead.json](./129848-ladderhead.json) |
 | Ladders by Powgi | 146927 | [146927-ladders-by-powgi.json](./146927-ladders-by-powgi.json) |
 | Ladderway | 255990 | [255990-ladderway.json](./255990-ladderway.json) |
+| Laddlet | 437047 | [437047-laddlet.json](./437047-laddlet.json) |
 | Laddy Maze | 434672 | [434672-laddy-maze.json](./434672-laddy-maze.json) |
 | Lade's Sandbox | 303621 | [303621-lades-sandbox.json](./303621-lades-sandbox.json) |
 | Laden vs. USA | 307675 | [307675-laden-vs-usa.json](./307675-laden-vs-usa.json) |
@@ -1445,6 +1446,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Fantasy | 234482 | [234482-last-fantasy.json](./234482-last-fantasy.json) |
 | Last Fantasy Hentai | 149388 | [149388-last-fantasy-hentai.json](./149388-last-fantasy-hentai.json) |
 | Last Farewell | 132890 | [132890-last-farewell.json](./132890-last-farewell.json) |
+| Last Fight | 437012 | [437012-last-fight.json](./437012-last-fight.json) |
 | Last Fish | 134142 | [134142-last-fish.json](./134142-last-fish.json) |
 | Last Fisherman | 385001 | [385001-last-fisherman.json](./385001-last-fisherman.json) |
 | Last Fishing: Monster Clash | 220208 | [220208-last-fishing-monster-clash.json](./220208-last-fishing-monster-clash.json) |
@@ -4351,6 +4353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lethal Crash Race | 39930 | [39930-lethal-crash-race.json](./39930-lethal-crash-race.json) |
 | Lethal Crisis | 259719 | [259719-lethal-crisis.json](./259719-lethal-crisis.json) |
 | Lethal Dose | 241950 | [241950-lethal-dose.json](./241950-lethal-dose.json) |
+| Lethal Dreams: The Circle of Fate | 437022 | [437022-lethal-dreams-the-circle-of-fate.json](./437022-lethal-dreams-the-circle-of-fate.json) |
 | Lethal Dungeon | 361075 | [361075-lethal-dungeon.json](./361075-lethal-dungeon.json) |
 | Lethal Encounter | 297477 | [297477-lethal-encounter.json](./297477-lethal-encounter.json) |
 | Lethal Enforcers | 4501 | [4501-lethal-enforcers.json](./4501-lethal-enforcers.json) |
