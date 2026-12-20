@@ -5352,6 +5352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remain 3 | 260855 | [260855-remain-3.json](./260855-remain-3.json) |
 | Remain At Your Desk | 401513 | [401513-remain-at-your-desk.json](./401513-remain-at-your-desk.json) |
 | Remain on Earth | 316135 | [316135-remain-on-earth.json](./316135-remain-on-earth.json) |
+| Remain Seated | 436859 | [436859-remain-seated.json](./436859-remain-seated.json) |
 | Remaindr | 434702 | [434702-remaindr.json](./434702-remaindr.json) |
 | Remains | 151910 | [151910-remains.json](./151910-remains.json) |
 | Remains | 274157 | [274157-remains.json](./274157-remains.json) |
@@ -12920,6 +12921,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruby Crush | 270417 | [270417-ruby-crush.json](./270417-ruby-crush.json) |
 | Ruby Dreams: Immortal Promise | 298375 | [298375-ruby-dreams-immortal-promise.json](./298375-ruby-dreams-immortal-promise.json) |
 | Ruby Heart | 159871 | [159871-ruby-heart.json](./159871-ruby-heart.json) |
+| Ruby in the Mire | 436868 | [436868-ruby-in-the-mire.json](./436868-ruby-in-the-mire.json) |
 | Ruby Journey | 337734 | [337734-ruby-journey.json](./337734-ruby-journey.json) |
 | Ruby Maze Adventure | 88698 | [88698-ruby-maze-adventure.json](./88698-ruby-maze-adventure.json) |
 | Ruby Rei | 109514 | [109514-ruby-rei.json](./109514-ruby-rei.json) |
