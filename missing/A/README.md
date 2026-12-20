@@ -9075,6 +9075,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alternity | 59974 | [59974-alternity.json](./59974-alternity.json) |
 | Alternoidz | 134388 | [134388-alternoidz.json](./134388-alternoidz.json) |
 | Altero | 81253 | [81253-altero.json](./81253-altero.json) |
+| Alterpoint | 436306 | [436306-alterpoint.json](./436306-alterpoint.json) |
 | AlterSpace | 250458 | [250458-alterspace.json](./250458-alterspace.json) |
 | Alterum | 390173 | [390173-alterum.json](./390173-alterum.json) |
 | AlterVerse: Disruption | 70394 | [70394-alterverse-disruption.json](./70394-alterverse-disruption.json) |
@@ -9255,6 +9256,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amaoto to Taikutsu | 395504 | [395504-amaoto-to-taikutsu.json](./395504-amaoto-to-taikutsu.json) |
 | Amapani! | 204660 | [204660-amapani.json](./204660-amapani.json) |
 | Amaranth | 239560 | [239560-amaranth.json](./239560-amaranth.json) |
+| Amaranth II | 436165 | [436165-amaranth-ii.json](./436165-amaranth-ii.json) |
 | Amaranth III | 69264 | [69264-amaranth-iii.json](./69264-amaranth-iii.json) |
 | Amaranth IV | 436271 | [436271-amaranth-iv.json](./436271-amaranth-iv.json) |
 | Amaranth KH | 436262 | [436262-amaranth-kh.json](./436262-amaranth-kh.json) |
@@ -15330,7 +15332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arizona Derby 2 | 188873 | [188873-arizona-derby-2.json](./188873-arizona-derby-2.json) |
 | Arizona Rose and the Pharaohs' Riddles | 29870 | [29870-arizona-rose-and-the-pharaohs-riddles.json](./29870-arizona-rose-and-the-pharaohs-riddles.json) |
 | Arizona Sunshine | 18303 | [18303-arizona-sunshine.json](./18303-arizona-sunshine.json) |
-| Arizona Sunshine | 404896 | [404896-arizona-sunshine.json](./404896-arizona-sunshine.json) |
 | Arizona Sunshine II | 250628 | [250628-arizona-sunshine-ii.json](./250628-arizona-sunshine-ii.json) |
 | Arizona Sunshine VR Remake | 313768 | [313768-arizona-sunshine-vr-remake.json](./313768-arizona-sunshine-vr-remake.json) |
 | Arizona Sunshine: Dead Man | 171323 | [171323-arizona-sunshine-dead-man.json](./171323-arizona-sunshine-dead-man.json) |
