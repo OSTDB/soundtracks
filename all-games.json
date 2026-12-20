@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T01:25:54.928Z",
-  "total_soundtracks": 4238,
+  "generated_at": "2026-12-20T01:45:53.256Z",
+  "total_soundtracks": 4239,
   "games": [
     {
       "igdb_id": 292844,
@@ -28719,6 +28719,20 @@
         {
           "album_name": "Minami Lane Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6SRAcMScFwXVOMNAh3LqYU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 407021,
+      "game_name": "Mind Inc",
+      "game_url": "https://ostdb.net/games/mind-inc",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27376f26176ff2ee3c63e63b0c3",
+      "albums": [
+        {
+          "album_name": "Mind Inc (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1LJcYhe9Jsw1wqXWW1otIr",
           "apple_music_url": "",
           "album_link_url": ""
         }
