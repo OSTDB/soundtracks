@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T23:35:54.601Z",
-  "total_soundtracks": 4263,
+  "generated_at": "2026-12-20T23:46:03.196Z",
+  "total_soundtracks": 4265,
   "games": [
     {
       "igdb_id": 292844,
@@ -42075,6 +42075,20 @@
       ]
     },
     {
+      "igdb_id": 403548,
+      "game_name": "Sovereign's End",
+      "game_url": "https://ostdb.net/games/sovereigns-end",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739fb2b5debf67db433a7fad02",
+      "albums": [
+        {
+          "album_name": "Sovereign's End (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2q0RcHwgnuvQ4q3UAAtsgf",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 127188,
       "game_name": "Soviet Jump Game",
       "game_url": "https://ostdb.net/games/soviet-jump-game",
@@ -47666,6 +47680,20 @@
           "album_name": "The Knightling (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3UimAZEWhNhLc5Q9APr8fc",
           "apple_music_url": "https://music.apple.com/us/album/the-knightling-original-game-soundtrack/1833461021",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 403545,
+      "game_name": "The Labyrinth on Burrow Hill",
+      "game_url": "https://ostdb.net/games/the-labyrinth-on-burrow-hill",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e7b6e6c29b2537131350dd0",
+      "albums": [
+        {
+          "album_name": "The Labyrinth on Burrow Hill (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2PHmxeLuaOnIYE40diuv4g",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
