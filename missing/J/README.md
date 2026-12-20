@@ -4176,6 +4176,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jurassic Island: The Legend of Makumaku | 373968 | [373968-jurassic-island-the-legend-of-makumaku.json](./373968-jurassic-island-the-legend-of-makumaku.json) |
 | Jurassic Knights: Tactics | 311898 | [311898-jurassic-knights-tactics.json](./311898-jurassic-knights-tactics.json) |
 | Jurassic Lab: Dinosarium DNA | 211780 | [211780-jurassic-lab-dinosarium-dna.json](./211780-jurassic-lab-dinosarium-dna.json) |
+| Jurassic Legacy | 437025 | [437025-jurassic-legacy.json](./437025-jurassic-legacy.json) |
 | Jurassic Mahjong | 148060 | [148060-jurassic-mahjong.json](./148060-jurassic-mahjong.json) |
 | Jurassic Monster World | 141508 | [141508-jurassic-monster-world.json](./141508-jurassic-monster-world.json) |
 | Jurassic Park | 128888 | [128888-jurassic-park.json](./128888-jurassic-park.json) |
