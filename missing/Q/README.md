@@ -354,7 +354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Abyss of Pandemonium | 165308 | [165308-quake-abyss-of-pandemonium.json](./165308-quake-abyss-of-pandemonium.json) |
 | Quake: Alkaline Jam | 196802 | [196802-quake-alkaline-jam.json](./196802-quake-alkaline-jam.json) |
 | Quake: Altars of Storm | 196460 | [196460-quake-altars-of-storm.json](./196460-quake-altars-of-storm.json) |
-| Quake: Arcade Tournament Edition | 405632 | [405632-quake-arcade-tournament-edition.json](./405632-quake-arcade-tournament-edition.json) |
 | Quake: Arcanum | 196457 | [196457-quake-arcanum.json](./196457-quake-arcanum.json) |
 | Quake: Autumn Haunting | 202931 | [202931-quake-autumn-haunting.json](./202931-quake-autumn-haunting.json) |
 | Quake: Backsteingotik | 196494 | [196494-quake-backsteingotik.json](./196494-quake-backsteingotik.json) |
@@ -453,7 +452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qualia/Delta | 242066 | [242066-qualia-delta.json](./242066-qualia-delta.json) |
 | Qualial Nature | 392940 | [392940-qualial-nature.json](./392940-qualial-nature.json) |
 | Qualification as Rogue | 238774 | [238774-qualification-as-rogue.json](./238774-qualification-as-rogue.json) |
-| Quality Assurance | 405980 | [405980-quality-assurance.json](./405980-quality-assurance.json) |
 | Quality Control | 141357 | [141357-quality-control.json](./141357-quality-control.json) |
 | Quality Dreams, Reasonably Priced | 318478 | [318478-quality-dreams-reasonably-priced.json](./318478-quality-dreams-reasonably-priced.json) |
 | Quality Television | 180697 | [180697-quality-television.json](./180697-quality-television.json) |
