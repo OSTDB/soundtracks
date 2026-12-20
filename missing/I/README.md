@@ -1244,7 +1244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IceHockey: Lucky Puck | 245462 | [245462-icehockey-lucky-puck.json](./245462-icehockey-lucky-puck.json) |
 | iceicellClicker | 313760 | [313760-iceicellclicker.json](./313760-iceicellclicker.json) |
 | Iceland 2 | 25492 | [25492-iceland-2.json](./25492-iceland-2.json) |
-| Iceland South Coast | 405309 | [405309-iceland-south-coast.json](./405309-iceland-south-coast.json) |
 | IceLine | 221129 | [221129-iceline.json](./221129-iceline.json) |
 | Iceman | 264370 | [264370-iceman.json](./264370-iceman.json) |
 | Iceman: Digital PlayStage | 180837 | [180837-iceman-digital-playstage.json](./180837-iceman-digital-playstage.json) |
@@ -1663,7 +1662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Interstellar Factory 2 | 234522 | [234522-idle-interstellar-factory-2.json](./234522-idle-interstellar-factory-2.json) |
 | Idle Inventor: Factory Tycoon | 167288 | [167288-idle-inventor-factory-tycoon.json](./167288-idle-inventor-factory-tycoon.json) |
 | Idle Iron Knight | 196355 | [196355-idle-iron-knight.json](./196355-idle-iron-knight.json) |
-| Idle Keep | 405434 | [405434-idle-keep.json](./405434-idle-keep.json) |
 | Idle Kingdom Builder | 97401 | [97401-idle-kingdom-builder.json](./97401-idle-kingdom-builder.json) |
 | Idle Kingdom Defense | 248866 | [248866-idle-kingdom-defense.json](./248866-idle-kingdom-defense.json) |
 | Idle Kitchen Tycoon | 237642 | [237642-idle-kitchen-tycoon.json](./237642-idle-kitchen-tycoon.json) |
@@ -2755,7 +2753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortelle | 212825 | [212825-immortelle.json](./212825-immortelle.json) |
 | Immortum | 332246 | [332246-immortum.json](./332246-immortum.json) |
 | Immortus Temporus | 152678 | [152678-immortus-temporus.json](./152678-immortus-temporus.json) |
-| Immotro | 405432 | [405432-immotro.json](./405432-immotro.json) |
 | Immune Attack | 366828 | [366828-immune-attack.json](./366828-immune-attack.json) |
 | Immune Simulator | 264057 | [264057-immune-simulator.json](./264057-immune-simulator.json) |
 | Immune Simulator Type Z | 265345 | [265345-immune-simulator-type-z.json](./265345-immune-simulator-type-z.json) |
@@ -2888,7 +2885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imperivm III: Great Battles of Rome | 290 | [290-imperivm-iii-great-battles-of-rome.json](./290-imperivm-iii-great-battles-of-rome.json) |
 | Imperivm: Great Battles of Rome - HD Edition | 165540 | [165540-imperivm-great-battles-of-rome-hd-edition.json](./165540-imperivm-great-battles-of-rome-hd-edition.json) |
 | Impermanence | 365837 | [365837-impermanence.json](./365837-impermanence.json) |
-| Impermanence | 404915 | [404915-impermanence.json](./404915-impermanence.json) |
 | Impersonal | 340503 | [340503-impersonal.json](./340503-impersonal.json) |
 | Impetum | 317725 | [317725-impetum.json](./317725-impetum.json) |
 | Impetus | 266701 | [266701-impetus.json](./266701-impetus.json) |
@@ -4060,7 +4056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infiltration at Dusk | 397164 | [397164-infiltration-at-dusk.json](./397164-infiltration-at-dusk.json) |
 | Infiltration: Alone in Combat | 151196 | [151196-infiltration-alone-in-combat.json](./151196-infiltration-alone-in-combat.json) |
 | Infiltrator | 26455 | [26455-infiltrator.json](./26455-infiltrator.json) |
-| Infiltrator | 405040 | [405040-infiltrator.json](./405040-infiltrator.json) |
 | Infiltrator II | 36582 | [36582-infiltrator-ii.json](./36582-infiltrator-ii.json) |
 | Infiltrator: The Adventure | 117272 | [117272-infiltrator-the-adventure.json](./117272-infiltrator-the-adventure.json) |
 | Infiltria | 113499 | [113499-infiltria.json](./113499-infiltria.json) |
@@ -4570,7 +4565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Injection π 23: No Name, No Number | 121486 | [121486-injection-23-no-name-no-number.json](./121486-injection-23-no-name-no-number.json) |
 | Injection π 23: No Name, No Number - Complete Edition | 199164 | [199164-injection-23-no-name-no-number-complete-edition.json](./199164-injection-23-no-name-no-number-complete-edition.json) |
 | Injection π 23: No Name, No Number - Expansion Events | 199158 | [199158-injection-23-no-name-no-number-expansion-events.json](./199158-injection-23-no-name-no-number-expansion-events.json) |
-| Injection π23 'Tabula Rasa' | 404706 | [404706-injection-23-tabula-rasa.json](./404706-injection-23-tabula-rasa.json) |
 | Injection π23: Ars Regia | 199166 | [199166-injection-23-ars-regia.json](./199166-injection-23-ars-regia.json) |
 | Injection π23: No Name, No Number - Expansion Events | 274653 | [274653-injection-23-no-name-no-number-expansion-events.json](./274653-injection-23-no-name-no-number-expansion-events.json) |
 | Injoku Densha 2 | 97608 | [97608-injoku-densha-2.json](./97608-injoku-densha-2.json) |
@@ -5074,6 +5068,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inspection | 294188 | [294188-inspection.json](./294188-inspection.json) |
 | Inspection Report | 309923 | [309923-inspection-report.json](./309923-inspection-report.json) |
 | Inspector | 123958 | [123958-inspector.json](./123958-inspector.json) |
+| Inspector Corbi | 436168 | [436168-inspector-corbi.json](./436168-inspector-corbi.json) |
 | Inspector Detective: Private Eye | 223281 | [223281-inspector-detective-private-eye.json](./223281-inspector-detective-private-eye.json) |
 | Inspector Douglas's Diary | 316634 | [316634-inspector-douglass-diary.json](./316634-inspector-douglass-diary.json) |
 | Inspector Gadget | 198766 | [198766-inspector-gadget.json](./198766-inspector-gadget.json) |
@@ -5702,7 +5697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Dead 2: Ghostbusters | 237848 | [237848-into-the-dead-2-ghostbusters.json](./237848-into-the-dead-2-ghostbusters.json) |
 | Into the Dead 2: Unleashed | 197325 | [197325-into-the-dead-2-unleashed.json](./197325-into-the-dead-2-unleashed.json) |
 | Into the Dead 2: Zombie Survival | 101418 | [101418-into-the-dead-2-zombie-survival.json](./101418-into-the-dead-2-zombie-survival.json) |
-| Into the Dead: Crimson Heights | 404913 | [404913-into-the-dead-crimson-heights.json](./404913-into-the-dead-crimson-heights.json) |
 | Into the Dead: Our Darkest Days | 230366 | [230366-into-the-dead-our-darkest-days.json](./230366-into-the-dead-our-darkest-days.json) |
 | Into the Deep Web | 184608 | [184608-into-the-deep-web.json](./184608-into-the-deep-web.json) |
 | Into the Depth of the Sky | 318825 | [318825-into-the-depth-of-the-sky.json](./318825-into-the-depth-of-the-sky.json) |
@@ -5789,7 +5783,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Into the Wild | 304610 | [304610-into-the-wild.json](./304610-into-the-wild.json) |
 | Into The Wild | 310940 | [310940-into-the-wild.json](./310940-into-the-wild.json) |
 | Into The Wild | 377583 | [377583-into-the-wild.json](./377583-into-the-wild.json) |
-| Into the Wind | 405164 | [405164-into-the-wind.json](./405164-into-the-wind.json) |
 | Into the Winds: Zen Flowers | 242389 | [242389-into-the-winds-zen-flowers.json](./242389-into-the-winds-zen-flowers.json) |
 | Into the Woods | 230293 | [230293-into-the-woods.json](./230293-into-the-woods.json) |
 | Into the Woolderness | 435093 | [435093-into-the-woolderness.json](./435093-into-the-woolderness.json) |
