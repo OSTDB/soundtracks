@@ -1967,7 +1967,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy! The Hippo | 269988 | [269988-happy-the-hippo.json](./269988-happy-the-hippo.json) |
 | Happy's Clocks | 207594 | [207594-happys-clocks.json](./207594-happys-clocks.json) |
 | Happy's Humble Burger Barn | 133612 | [133612-happys-humble-burger-barn.json](./133612-happys-humble-burger-barn.json) |
-| Happy's Humble Burger Cult | 407065 | [407065-happys-humble-burger-cult.json](./407065-happys-humble-burger-cult.json) |
 | Happy's Humble Burger Farm | 140654 | [140654-happys-humble-burger-farm.json](./140654-happys-humble-burger-farm.json) |
 | Happybluebear | 114454 | [114454-happybluebear.json](./114454-happybluebear.json) |
 | HappyBoxDodging | 104518 | [104518-happyboxdodging.json](./104518-happyboxdodging.json) |
