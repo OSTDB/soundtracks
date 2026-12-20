@@ -898,6 +898,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halls of Kairos | 15215 | [15215-halls-of-kairos.json](./15215-halls-of-kairos.json) |
 | Halls of Montezuma: A Battle History of the United States Marine Corps | 12432 | [12432-halls-of-montezuma-a-battle-history-of-the-united-states-marine-corps.json](./12432-halls-of-montezuma-a-battle-history-of-the-united-states-marine-corps.json) |
 | Halls of Nyarlathotep | 373660 | [373660-halls-of-nyarlathotep.json](./373660-halls-of-nyarlathotep.json) |
+| Halls of State | 436562 | [436562-halls-of-state.json](./436562-halls-of-state.json) |
 | Halls of the Dead: Faery Tale Adventure II | 2493 | [2493-halls-of-the-dead-faery-tale-adventure-ii.json](./2493-halls-of-the-dead-faery-tale-adventure-ii.json) |
 | Halls of The Goat Child | 262605 | [262605-halls-of-the-goat-child.json](./262605-halls-of-the-goat-child.json) |
 | Halls of the Shambler God | 271313 | [271313-halls-of-the-shambler-god.json](./271313-halls-of-the-shambler-god.json) |
@@ -1958,6 +1959,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Wagon | 254763 | [254763-happy-wagon.json](./254763-happy-wagon.json) |
 | Happy Wars | 8410 | [8410-happy-wars.json](./8410-happy-wars.json) |
 | Happy Weekend | 333579 | [333579-happy-weekend.json](./333579-happy-weekend.json) |
+| Happy Weekend Mini Fandisc Vol.01: Shiina Yuki & Hanasaki Koharu | 436536 | [436536-happy-weekend-mini-fandisc-vol-01-shiina-yuki-and-hanasaki-koharu.json](./436536-happy-weekend-mini-fandisc-vol-01-shiina-yuki-and-hanasaki-koharu.json) |
+| Happy Weekend Mini Fandisc Vol.02: Mizugame Hinata & Izumi Akina | 436538 | [436538-happy-weekend-mini-fandisc-vol-02-mizugame-hinata-and-izumi-akina.json](./436538-happy-weekend-mini-fandisc-vol-02-mizugame-hinata-and-izumi-akina.json) |
 | Happy Wheels 2 | 95839 | [95839-happy-wheels-2.json](./95839-happy-wheels-2.json) |
 | Happy Wonderland Solitaire | 276200 | [276200-happy-wonderland-solitaire.json](./276200-happy-wonderland-solitaire.json) |
 | Happy World | 118445 | [118445-happy-world.json](./118445-happy-world.json) |
@@ -8805,6 +8808,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hiiro: Collector's Edition | 53211 | [53211-hiiro-collectors-edition.json](./53211-hiiro-collectors-edition.json) |
 | Hiirun | 257112 | [257112-hiirun.json](./257112-hiirun.json) |
 | Hiis | 143579 | [143579-hiis.json](./143579-hiis.json) |
+| Hiit: Stranded on Zaruma | 436534 | [436534-hiit-stranded-on-zaruma.json](./436534-hiit-stranded-on-zaruma.json) |
 | Hijack | 13005 | [13005-hijack.json](./13005-hijack.json) |
 | Hijack | 273230 | [273230-hijack.json](./273230-hijack.json) |
 | Hijack Jump | 362920 | [362920-hijack-jump.json](./362920-hijack-jump.json) |
@@ -11419,6 +11423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horse Evolutions | 357853 | [357853-horse-evolutions.json](./357853-horse-evolutions.json) |
 | Horse Farm | 105275 | [105275-horse-farm.json](./105275-horse-farm.json) |
 | Horse Farm Simulator | 312442 | [312442-horse-farm-simulator.json](./312442-horse-farm-simulator.json) |
+| Horse Friends | 436574 | [436574-horse-friends.json](./436574-horse-friends.json) |
 | Horse Haven World Adventures | 99850 | [99850-horse-haven-world-adventures.json](./99850-horse-haven-world-adventures.json) |
 | Horse Illustrated Championship Season | 60929 | [60929-horse-illustrated-championship-season.json](./60929-horse-illustrated-championship-season.json) |
 | Horse Isle | 60048 | [60048-horse-isle.json](./60048-horse-isle.json) |
