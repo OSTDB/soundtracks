@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T14:05:56.202Z",
-  "total_soundtracks": 4246,
+  "generated_at": "2026-12-20T15:55:55.598Z",
+  "total_soundtracks": 4247,
   "games": [
     {
       "igdb_id": 292844,
@@ -39709,7 +39709,7 @@
         {
           "album_name": "Shatter the Official Videogame Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5JrvE0c17hJrMY5ShoEEq9",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/shatter-the-official-videogame-soundtrack/345743185",
           "album_link_url": ""
         }
       ]
@@ -49806,6 +49806,20 @@
           "album_name": "Tiny Tina's Wonderlands (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0rXkn2jvlAgQIH4Z1Jvlbk",
           "apple_music_url": "https://music.apple.com/us/album/tiny-tinas-wonderlands-original-soundtrack/1745068424",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 405190,
+      "game_name": "Tiny Train Adventures",
+      "game_url": "https://ostdb.net/games/tiny-train-adventures",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739cfa84c711fbe1843de2908d",
+      "albums": [
+        {
+          "album_name": "Tiny Train Adventures (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1jiR7n3rpeKc7zO0q4nqhr",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
