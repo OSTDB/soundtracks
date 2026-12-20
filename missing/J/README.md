@@ -224,7 +224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jack of Spades | 182861 | [182861-jack-of-spades.json](./182861-jack-of-spades.json) |
 | Jack Orlando | 10465 | [10465-jack-orlando.json](./10465-jack-orlando.json) |
 | Jack Pilgrim: Space Within | 195150 | [195150-jack-pilgrim-space-within.json](./195150-jack-pilgrim-space-within.json) |
-| Jack Pottwin: House of Odds | 407876 | [407876-jack-pottwin-house-of-odds.json](./407876-jack-pottwin-house-of-odds.json) |
 | Jack Rabbit | 40052 | [40052-jack-rabbit.json](./40052-jack-rabbit.json) |
 | Jack Saves Easter | 193479 | [193479-jack-saves-easter.json](./193479-jack-saves-easter.json) |
 | Jack Spriggan | 40848 | [40848-jack-spriggan.json](./40848-jack-spriggan.json) |
@@ -351,7 +350,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jade Legends: Immortal Realm | 304214 | [304214-jade-legends-immortal-realm.json](./304214-jade-legends-immortal-realm.json) |
 | Jade Order | 203582 | [203582-jade-order.json](./203582-jade-order.json) |
 | Jade Rousseau: The Secret Revelations | 18886 | [18886-jade-rousseau-the-secret-revelations.json](./18886-jade-rousseau-the-secret-revelations.json) |
-| Jade Shadows: Constellations | 408525 | [408525-jade-shadows-constellations.json](./408525-jade-shadows-constellations.json) |
 | Jade Spring | 349863 | [349863-jade-spring.json](./349863-jade-spring.json) |
 | Jade Wolf | 197899 | [197899-jade-wolf.json](./197899-jade-wolf.json) |
 | Jade Wolf 2 | 197900 | [197900-jade-wolf-2.json](./197900-jade-wolf-2.json) |
@@ -959,7 +957,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jay Arnold's Immortal Quest | 179427 | [179427-jay-arnolds-immortal-quest.json](./179427-jay-arnolds-immortal-quest.json) |
 | Jay Fighter | 80118 | [80118-jay-fighter.json](./80118-jay-fighter.json) |
 | Jay Fighter: Remastered | 75363 | [75363-jay-fighter-remastered.json](./75363-jay-fighter-remastered.json) |
-| Jay Jay the Jet Plane: Sky Heroes to the Rescue | 408569 | [408569-jay-jay-the-jet-plane-sky-heroes-to-the-rescue.json](./408569-jay-jay-the-jet-plane-sky-heroes-to-the-rescue.json) |
 | Jay Jay: The Jet Plane - Jay Jay Earns His Wings | 71331 | [71331-jay-jay-the-jet-plane-jay-jay-earns-his-wings.json](./71331-jay-jay-the-jet-plane-jay-jay-earns-his-wings.json) |
 | Jay Schilling's Edge of Chaos | 189025 | [189025-jay-schillings-edge-of-chaos.json](./189025-jay-schillings-edge-of-chaos.json) |
 | Jay Walker | 109410 | [109410-jay-walker.json](./109410-jay-walker.json) |
@@ -1189,7 +1186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jennifer's Nonsensical Christmas Adventure | 399253 | [399253-jennifers-nonsensical-christmas-adventure.json](./399253-jennifers-nonsensical-christmas-adventure.json) |
 | Jenny | 369182 | [369182-jenny.json](./369182-jenny.json) |
 | Jenny LeClue: Detectivu | 21344 | [21344-jenny-leclue-detectivu.json](./21344-jenny-leclue-detectivu.json) |
-| Jenny Love You | 408122 | [408122-jenny-love-you.json](./408122-jenny-love-you.json) |
 | Jenny Lusby: Intergalactic Adventures | 307257 | [307257-jenny-lusby-intergalactic-adventures.json](./307257-jenny-lusby-intergalactic-adventures.json) |
 | Jenny of the Prairie | 307556 | [307556-jenny-of-the-prairie.json](./307556-jenny-of-the-prairie.json) |
 | Jenny the Witch | 384852 | [384852-jenny-the-witch.json](./384852-jenny-the-witch.json) |
@@ -1263,7 +1259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jericho Road | 14135 | [14135-jericho-road.json](./14135-jericho-road.json) |
 | Jericho's Prophecies | 132368 | [132368-jerichos-prophecies.json](./132368-jerichos-prophecies.json) |
 | Jericho's Rose | 173246 | [173246-jerichos-rose.json](./173246-jerichos-rose.json) |
-| Jerico Proxyma: Zsiványűr | 408443 | [408443-jerico-proxyma-zsivanyur.json](./408443-jerico-proxyma-zsivanyur.json) |
 | Jerking Off in Class Simulator | 367843 | [367843-jerking-off-in-class-simulator.json](./367843-jerking-off-in-class-simulator.json) |
 | Jerkmate: Ranked | 331083 | [331083-jerkmate-ranked.json](./331083-jerkmate-ranked.json) |
 | Jerma & Otto: The Curse of the Late Streamer | 176105 | [176105-jerma-and-otto-the-curse-of-the-late-streamer.json](./176105-jerma-and-otto-the-curse-of-the-late-streamer.json) |
@@ -1327,7 +1322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jesus Pang | 61266 | [61266-jesus-pang.json](./61266-jesus-pang.json) |
 | Jesus Puzzle | 109801 | [109801-jesus-puzzle.json](./109801-jesus-puzzle.json) |
 | Jesus Sacred Heart | 392792 | [392792-jesus-sacred-heart.json](./392792-jesus-sacred-heart.json) |
-| Jesus Saves | 408017 | [408017-jesus-saves.json](./408017-jesus-saves.json) |
 | Jesus Simulator | 387742 | [387742-jesus-simulator.json](./387742-jesus-simulator.json) |
 | Jesus Take The Wheel | 395914 | [395914-jesus-take-the-wheel.json](./395914-jesus-take-the-wheel.json) |
 | Jesus vs. Muhammad | 100530 | [100530-jesus-vs-muhammad.json](./100530-jesus-vs-muhammad.json) |
@@ -1746,7 +1740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jian Po | 119700 | [119700-jian-po.json](./119700-jian-po.json) |
 | Jian Wang 3: Heavy Plate | 76953 | [76953-jian-wang-3-heavy-plate.json](./76953-jian-wang-3-heavy-plate.json) |
 | Jian Wei Jun Wu | 126753 | [126753-jian-wei-jun-wu.json](./126753-jian-wei-jun-wu.json) |
-| Jiàn Wǔ Xuánhuàn Zhī Lǚ | 407752 | [407752-jian-wu-xuanhuan-zhi-lu.json](./407752-jian-wu-xuanhuan-zhi-lu.json) |
 | Jiàn Xiá Qíngyuán Wàizhuàn: Yuè Yǐng Chuánshuō | 350567 | [350567-jian-xia-qingyuan-waizhuan-yue-ying-chuanshuo.json](./350567-jian-xia-qingyuan-waizhuan-yue-ying-chuanshuo.json) |
 | Jian Xiao Travel | 303325 | [303325-jian-xiao-travel.json](./303325-jian-xiao-travel.json) |
 | Jian Yu Ji Ban | 158853 | [158853-jian-yu-ji-ban.json](./158853-jian-yu-ji-ban.json) |
@@ -2105,7 +2098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw Realms: Villages | 386370 | [386370-jigsaw-realms-villages.json](./386370-jigsaw-realms-villages.json) |
 | Jigsaw Rogue | 355182 | [355182-jigsaw-rogue.json](./355182-jigsaw-rogue.json) |
 | Jigsaw Royal Princess | 295684 | [295684-jigsaw-royal-princess.json](./295684-jigsaw-royal-princess.json) |
-| Jigsaw Savant | 408547 | [408547-jigsaw-savant.json](./408547-jigsaw-savant.json) |
 | JigSaw Solace | 126191 | [126191-jigsaw-solace.json](./126191-jigsaw-solace.json) |
 | Jigsaw Souls | 190289 | [190289-jigsaw-souls.json](./190289-jigsaw-souls.json) |
 | Jigsaw Swimsuit | 326186 | [326186-jigsaw-swimsuit.json](./326186-jigsaw-swimsuit.json) |
@@ -3525,7 +3517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump de Pon | 235550 | [235550-jump-de-pon.json](./235550-jump-de-pon.json) |
 | Jump Doll Super | 175562 | [175562-jump-doll-super.json](./175562-jump-doll-super.json) |
 | Jump Doper | 114863 | [114863-jump-doper.json](./114863-jump-doper.json) |
-| Jump Duck | 407306 | [407306-jump-duck.json](./407306-jump-duck.json) |
 | Jump Fall | 309698 | [309698-jump-fall.json](./309698-jump-fall.json) |
 | Jump Force | 78143 | [78143-jump-force.json](./78143-jump-force.json) |
 | Jump Force: Character Pack 1 - Seto Kaiba | 187989 | [187989-jump-force-character-pack-1-seto-kaiba.json](./187989-jump-force-character-pack-1-seto-kaiba.json) |
@@ -3698,7 +3689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumpcore | 335746 | [335746-jumpcore.json](./335746-jumpcore.json) |
 | Jumpcore | 376802 | [376802-jumpcore.json](./376802-jumpcore.json) |
 | JumpCubox | 149173 | [149173-jumpcubox.json](./149173-jumpcubox.json) |
-| Jumpcut Jigsaws | 407311 | [407311-jumpcut-jigsaws.json](./407311-jumpcut-jigsaws.json) |
 | Jumper | 182368 | [182368-jumper.json](./182368-jumper.json) |
 | Jumper | 205099 | [205099-jumper.json](./205099-jumper.json) |
 | Jumper | 43578 | [43578-jumper.json](./43578-jumper.json) |
@@ -3873,7 +3863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JumpStart Pet Party | 210170 | [210170-jumpstart-pet-party.json](./210170-jumpstart-pet-party.json) |
 | Jumpstart Pet Rescue | 50669 | [50669-jumpstart-pet-rescue.json](./50669-jumpstart-pet-rescue.json) |
 | JumpStart Phonics | 358412 | [358412-jumpstart-phonics.json](./358412-jumpstart-phonics.json) |
-| JumpStart Pre-K | 407433 | [407433-jumpstart-pre-k.json](./407433-jumpstart-pre-k.json) |
 | JumpStart Preschool | 129104 | [129104-jumpstart-preschool.json](./129104-jumpstart-preschool.json) |
 | JumpStart Preschool | 315521 | [315521-jumpstart-preschool.json](./315521-jumpstart-preschool.json) |
 | JumpStart Reading for Second Graders | 144929 | [144929-jumpstart-reading-for-second-graders.json](./144929-jumpstart-reading-for-second-graders.json) |
@@ -4066,7 +4055,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junk | 301731 | [301731-junk.json](./301731-junk.json) |
 | Junk Architect | 149189 | [149189-junk-architect.json](./149189-junk-architect.json) |
 | Junk Connect | 435102 | [435102-junk-connect.json](./435102-junk-connect.json) |
-| Junk Force | 408455 | [408455-junk-force.json](./408455-junk-force.json) |
 | Junk Jack | 26307 | [26307-junk-jack.json](./26307-junk-jack.json) |
 | Junk Jack Retro | 89003 | [89003-junk-jack-retro.json](./89003-junk-jack-retro.json) |
 | Junk Jack X | 78767 | [78767-junk-jack-x.json](./78767-junk-jack-x.json) |
@@ -4133,7 +4121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkybots | 292959 | [292959-junkybots.json](./292959-junkybots.json) |
 | Juno | 150416 | [150416-juno.json](./150416-juno.json) |
 | Juno 06 | 217148 | [217148-juno-06.json](./217148-juno-06.json) |
-| Juno and Hope Destroy Capitalism | 407357 | [407357-juno-and-hope-destroy-capitalism.json](./407357-juno-and-hope-destroy-capitalism.json) |
 | Juno First | 24062 | [24062-juno-first.json](./24062-juno-first.json) |
 | Juno Markev | 112235 | [112235-juno-markev.json](./112235-juno-markev.json) |
 | Juno Nemesis Remix | 73279 | [73279-juno-nemesis-remix.json](./73279-juno-nemesis-remix.json) |
