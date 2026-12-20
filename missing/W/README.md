@@ -1142,6 +1142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War Room Football | 403797 | [403797-war-room-football.json](./403797-war-room-football.json) |
 | War Room: Blitz | 302812 | [302812-war-room-blitz.json](./302812-war-room-blitz.json) |
 | War Saber | 137689 | [137689-war-saber.json](./137689-war-saber.json) |
+| War Sandbox | 436556 | [436556-war-sandbox.json](./436556-war-sandbox.json) |
 | War Selection | 116499 | [116499-war-selection.json](./116499-war-selection.json) |
 | War Shore | 244710 | [244710-war-shore.json](./244710-war-shore.json) |
 | War Smith | 132203 | [132203-war-smith.json](./132203-war-smith.json) |
@@ -5924,6 +5925,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildland: Initial Attack | 185627 | [185627-wildland-initial-attack.json](./185627-wildland-initial-attack.json) |
 | Wildlands | 265559 | [265559-wildlands.json](./265559-wildlands.json) |
 | Wildlands Resurgence | 267095 | [267095-wildlands-resurgence.json](./267095-wildlands-resurgence.json) |
+| Wildlane | 436552 | [436552-wildlane.json](./436552-wildlane.json) |
 | Wildlife Adventures Collection: 3 in 1 | 302245 | [302245-wildlife-adventures-collection-3-in-1.json](./302245-wildlife-adventures-collection-3-in-1.json) |
 | Wildlife Greenhouse | 393431 | [393431-wildlife-greenhouse.json](./393431-wildlife-greenhouse.json) |
 | Wildlife Hunter: Survival | 250437 | [250437-wildlife-hunter-survival.json](./250437-wildlife-hunter-survival.json) |
