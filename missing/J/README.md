@@ -964,7 +964,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jayce | 177500 | [177500-jayce.json](./177500-jayce.json) |
 | JaygiWare | 329515 | [329515-jaygiware.json](./329515-jaygiware.json) |
 | Jayraid | 436772 | [436772-jayraid.json](./436772-jayraid.json) |
-| Jaywalk: An Endless Arcade Hopper Game | 406233 | [406233-jaywalk-an-endless-arcade-hopper-game.json](./406233-jaywalk-an-endless-arcade-hopper-game.json) |
 | Jazon and the Dead | 180340 | [180340-jazon-and-the-dead.json](./180340-jazon-and-the-dead.json) |
 | Jazz Age | 126954 | [126954-jazz-age.json](./126954-jazz-age.json) |
 | Jazz and Faust | 127331 | [127331-jazz-and-faust.json](./127331-jazz-and-faust.json) |
@@ -1469,7 +1468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetpack Cat | 72694 | [72694-jetpack-cat.json](./72694-jetpack-cat.json) |
 | Jetpack Christmas Special | 19238 | [19238-jetpack-christmas-special.json](./19238-jetpack-christmas-special.json) |
 | Jetpack City Action VR | 165083 | [165083-jetpack-city-action-vr.json](./165083-jetpack-city-action-vr.json) |
-| Jetpack Clankers | 406180 | [406180-jetpack-clankers.json](./406180-jetpack-clankers.json) |
 | Jetpack Dog | 103969 | [103969-jetpack-dog.json](./103969-jetpack-dog.json) |
 | Jetpack Dragon Hunting | 241052 | [241052-jetpack-dragon-hunting.json](./241052-jetpack-dragon-hunting.json) |
 | Jetpack Fighter | 24052 | [24052-jetpack-fighter.json](./24052-jetpack-fighter.json) |
@@ -2853,7 +2851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jolly 3: Chapter 1 | 184507 | [184507-jolly-3-chapter-1.json](./184507-jolly-3-chapter-1.json) |
 | Jolly 3: Chapter 2 | 184508 | [184508-jolly-3-chapter-2.json](./184508-jolly-3-chapter-2.json) |
 | Jolly 4 | 254111 | [254111-jolly-4.json](./254111-jolly-4.json) |
-| Jolly and Whimsy | 406872 | [406872-jolly-and-whimsy.json](./406872-jolly-and-whimsy.json) |
 | Jolly Bunny's Adventure | 151592 | [151592-jolly-bunnys-adventure.json](./151592-jolly-bunnys-adventure.json) |
 | Jolly Chimp Champ | 291587 | [291587-jolly-chimp-champ.json](./291587-jolly-chimp-champ.json) |
 | Jolly Essentials | 327526 | [327526-jolly-essentials.json](./327526-jolly-essentials.json) |
@@ -2873,7 +2870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JollyRoll | 365318 | [365318-jollyroll.json](./365318-jollyroll.json) |
 | JollyWorld | 162408 | [162408-jollyworld.json](./162408-jollyworld.json) |
 | Jolt Family Robot Racer | 85217 | [85217-jolt-family-robot-racer.json](./85217-jolt-family-robot-racer.json) |
-| Jolt: Neon Breaker | 406234 | [406234-jolt-neon-breaker.json](./406234-jolt-neon-breaker.json) |
 | Jolt: Super Robot Racer | 32450 | [32450-jolt-super-robot-racer.json](./32450-jolt-super-robot-racer.json) |
 | Joltt: Battle Pillars | 351784 | [351784-joltt-battle-pillars.json](./351784-joltt-battle-pillars.json) |
 | Joltz | 99350 | [99350-joltz.json](./99350-joltz.json) |
@@ -3808,14 +3804,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumpmaster | 303747 | [303747-jumpmaster.json](./303747-jumpmaster.json) |
 | Jumpng Disable | 329193 | [329193-jumpng-disable.json](./329193-jumpng-disable.json) |
 | Jumpo World | 327528 | [327528-jumpo-world.json](./327528-jumpo-world.json) |
-| JumpoCalypse | 406124 | [406124-jumpocalypse.json](./406124-jumpocalypse.json) |
 | Jumponaut | 102978 | [102978-jumponaut.json](./102978-jumponaut.json) |
 | JumpoPitec | 111968 | [111968-jumpopitec.json](./111968-jumpopitec.json) |
 | JumpOut | 300987 | [300987-jumpout.json](./300987-jumpout.json) |
 | Jumpox | 243735 | [243735-jumpox.json](./243735-jumpox.json) |
 | Jumppy Egg | 27152 | [27152-jumppy-egg.json](./27152-jumppy-egg.json) |
 | Jumps VR | 156041 | [156041-jumps-vr.json](./156041-jumps-vr.json) |
-| Jumpscare Scare Jump | 407180 | [407180-jumpscare-scare-jump.json](./407180-jumpscare-scare-jump.json) |
 | Jumpscare Simulator | 337568 | [337568-jumpscare-simulator.json](./337568-jumpscare-simulator.json) |
 | Jumpscare Slayer | 348470 | [348470-jumpscare-slayer.json](./348470-jumpscare-slayer.json) |
 | Jumpscare Storey Loop | 395757 | [395757-jumpscare-storey-loop.json](./395757-jumpscare-storey-loop.json) |
@@ -3841,7 +3835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JumpStart Advanced Preschool: World Premium Edition | 210150 | [210150-jumpstart-advanced-preschool-world-premium-edition.json](./210150-jumpstart-advanced-preschool-world-premium-edition.json) |
 | JumpStart Adventure Challenge | 274271 | [274271-jumpstart-adventure-challenge.json](./274271-jumpstart-adventure-challenge.json) |
 | JumpStart Adventures 4th Grade: Haunted Island | 129146 | [129146-jumpstart-adventures-4th-grade-haunted-island.json](./129146-jumpstart-adventures-4th-grade-haunted-island.json) |
-| JumpStart Adventures 4th Grade: Sapphire Falls | 406755 | [406755-jumpstart-adventures-4th-grade-sapphire-falls.json](./406755-jumpstart-adventures-4th-grade-sapphire-falls.json) |
 | JumpStart Adventures 5th Grade: Jo Hammet, Kid Detective | 71317 | [71317-jumpstart-adventures-5th-grade-jo-hammet-kid-detective.json](./71317-jumpstart-adventures-5th-grade-jo-hammet-kid-detective.json) |
 | JumpStart Adventures 6th Grade: Mission EarthQuest | 203452 | [203452-jumpstart-adventures-6th-grade-mission-earthquest.json](./203452-jumpstart-adventures-6th-grade-mission-earthquest.json) |
 | JumpStart Adventures: 3rd Grade - Mystery Mountain | 176012 | [176012-jumpstart-adventures-3rd-grade-mystery-mountain.json](./176012-jumpstart-adventures-3rd-grade-mystery-mountain.json) |
@@ -4254,8 +4247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jurassic World Evolution 2: Prehistoric Marine Species Pack | 259955 | [259955-jurassic-world-evolution-2-prehistoric-marine-species-pack.json](./259955-jurassic-world-evolution-2-prehistoric-marine-species-pack.json) |
 | Jurassic World Evolution 2: Secret Species Pack | 290758 | [290758-jurassic-world-evolution-2-secret-species-pack.json](./290758-jurassic-world-evolution-2-secret-species-pack.json) |
 | Jurassic World Evolution 3 | 347650 | [347650-jurassic-world-evolution-3.json](./347650-jurassic-world-evolution-3.json) |
-| Jurassic World Evolution 3: Deluxe Edition | 406704 | [406704-jurassic-world-evolution-3-deluxe-edition.json](./406704-jurassic-world-evolution-3-deluxe-edition.json) |
-| Jurassic World Evolution 3: Rebirth Expansion | 407074 | [407074-jurassic-world-evolution-3-rebirth-expansion.json](./407074-jurassic-world-evolution-3-rebirth-expansion.json) |
 | Jurassic World Evolution 3: Sanctuary Expansion | 434027 | [434027-jurassic-world-evolution-3-sanctuary-expansion.json](./434027-jurassic-world-evolution-3-sanctuary-expansion.json) |
 | Jurassic World Evolution: Carnivore Dinosaur Pack | 152605 | [152605-jurassic-world-evolution-carnivore-dinosaur-pack.json](./152605-jurassic-world-evolution-carnivore-dinosaur-pack.json) |
 | Jurassic World Evolution: Claire's Sanctuary | 141943 | [141943-jurassic-world-evolution-claires-sanctuary.json](./141943-jurassic-world-evolution-claires-sanctuary.json) |
@@ -4314,7 +4305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just A Guy | 217465 | [217465-just-a-guy.json](./217465-just-a-guy.json) |
 | Just A Humble Swordsmith | 202630 | [202630-just-a-humble-swordsmith.json](./202630-just-a-humble-swordsmith.json) |
 | Just a Jumping Square | 87186 | [87186-just-a-jumping-square.json](./87186-just-a-jumping-square.json) |
-| Just a Little Longer | 406317 | [406317-just-a-little-longer.json](./406317-just-a-little-longer.json) |
 | Just a Little Purr Suit | 326228 | [326228-just-a-little-purr-suit.json](./326228-just-a-little-purr-suit.json) |
 | Just a Lullaby | 305522 | [305522-just-a-lullaby.json](./305522-just-a-lullaby.json) |
 | Just a Manager | 435418 | [435418-just-a-manager.json](./435418-just-a-manager.json) |
@@ -4491,7 +4481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just For Killing Time | 82791 | [82791-just-for-killing-time.json](./82791-just-for-killing-time.json) |
 | Just Futanari | 236899 | [236899-just-futanari.json](./236899-just-futanari.json) |
 | Just Futanari 2 | 365646 | [365646-just-futanari-2.json](./365646-just-futanari-2.json) |
-| Just Futanari 3 | 406450 | [406450-just-futanari-3.json](./406450-just-futanari-3.json) |
 | Just Get 10 | 324806 | [324806-just-get-10.json](./324806-just-get-10.json) |
 | Just Get 2048: A Simple Puzzle Game! | 264218 | [264218-just-get-2048-a-simple-puzzle-game.json](./264218-just-get-2048-a-simple-puzzle-game.json) |
 | Just Get In Through the Door | 158677 | [158677-just-get-in-through-the-door.json](./158677-just-get-in-through-the-door.json) |
