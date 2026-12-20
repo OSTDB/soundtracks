@@ -126,6 +126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qilich Izidan | 376422 | [376422-qilich-izidan.json](./376422-qilich-izidan.json) |
 | Qǐluó Sìshí Tán | 130935 | [130935-qiluo-sishi-tan.json](./130935-qiluo-sishi-tan.json) |
 | Qimen Tower Defense | 344705 | [344705-qimen-tower-defense.json](./344705-qimen-tower-defense.json) |
+| Qín Fù Tiānxià | 435899 | [435899-qin-fu-tianxia.json](./435899-qin-fu-tianxia.json) |
 | Qin: Tomb of the Middle Kingdom | 12463 | [12463-qin-tomb-of-the-middle-kingdom.json](./12463-qin-tomb-of-the-middle-kingdom.json) |
 | Qīnglán Xuèfēng | 120850 | [120850-qinglan-xuefeng.json](./120850-qinglan-xuefeng.json) |
 | Qīngmèng Tán: Wèng zhī Piān | 128987 | [128987-qingmeng-tan-weng-zhi-pian.json](./128987-qingmeng-tan-weng-zhi-pian.json) |
