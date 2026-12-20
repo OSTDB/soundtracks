@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T05:35:59.014Z",
-  "total_soundtracks": 4242,
+  "generated_at": "2026-12-20T06:05:54.328Z",
+  "total_soundtracks": 4243,
   "games": [
     {
       "igdb_id": 292844,
@@ -2131,7 +2131,7 @@
         {
           "album_name": "Ancient Adventure Original Soundtrack, Vol. 01",
           "spotify_url": "https://open.spotify.com/album/1Pp1035CjbvayTThw7JAQW",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ancient-adventure-original-soundtrack-vol-01/6776220743",
           "album_link_url": ""
         }
       ]
@@ -41262,6 +41262,20 @@
           "album_name": "SOMA (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/19nBFW5TDocB8rQTBHO9Qc",
           "apple_music_url": "https://music.apple.com/us/album/soma-original-video-game-soundtrack/1504455699",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 406115,
+      "game_name": "Sombras: Negative Frames",
+      "game_url": "https://ostdb.net/games/sombras-negative-frames",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273906d5d45f1e9362f2e009d15",
+      "albums": [
+        {
+          "album_name": "SOMBRAS: negative frames (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5gjqE1WMzqUxf2l5lSKIWw",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
