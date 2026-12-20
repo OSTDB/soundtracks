@@ -1580,7 +1580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncontained | 270305 | [270305-uncontained.json](./270305-uncontained.json) |
 | Uncontrollable Dream | 182677 | [182677-uncontrollable-dream.json](./182677-uncontrollable-dream.json) |
 | UnControlled Shooter | 331179 | [331179-uncontrolled-shooter.json](./331179-uncontrolled-shooter.json) |
-| Unconventional Broadcasting Department Mika & Luna | 405948 | [405948-unconventional-broadcasting-department-mika-and-luna.json](./405948-unconventional-broadcasting-department-mika-and-luna.json) |
 | Unconventional Fantasy | 375078 | [375078-unconventional-fantasy.json](./375078-unconventional-fantasy.json) |
 | Unconventional Ragdoll Game | 151525 | [151525-unconventional-ragdoll-game.json](./151525-unconventional-ragdoll-game.json) |
 | Unconventional Warfare | 119907 | [119907-unconventional-warfare.json](./119907-unconventional-warfare.json) |
@@ -1716,7 +1715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undefined Game Pack | 346500 | [346500-undefined-game-pack.json](./346500-undefined-game-pack.json) |
 | Undeliverable | 289688 | [289688-undeliverable.json](./289688-undeliverable.json) |
 | Undelivered | 104327 | [104327-undelivered.json](./104327-undelivered.json) |
-| Undelve | 406050 | [406050-undelve.json](./406050-undelve.json) |
 | Undemon | 182363 | [182363-undemon.json](./182363-undemon.json) |
 | Undeniable Feelings | 185176 | [185176-undeniable-feelings.json](./185176-undeniable-feelings.json) |
 | Under | 200292 | [200292-under.json](./200292-under.json) |
@@ -1852,9 +1850,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Witch's Trial | 247201 | [247201-under-the-witchs-trial.json](./247201-under-the-witchs-trial.json) |
 | Under the Woods | 433714 | [433714-under-the-woods.json](./433714-under-the-woods.json) |
 | Under The Yoke | 268939 | [268939-under-the-yoke.json](./268939-under-the-yoke.json) |
-| Under Tower Idle | 405585 | [405585-under-tower-idle.json](./405585-under-tower-idle.json) |
 | Under Training | 434583 | [434583-under-training.json](./434583-under-training.json) |
-| Under Us | 405827 | [405827-under-us.json](./405827-under-us.json) |
 | Under Walls | 289926 | [289926-under-walls.json](./289926-under-walls.json) |
 | Under Water : Abyss Survival VR | 118081 | [118081-under-water-abyss-survival-vr.json](./118081-under-water-abyss-survival-vr.json) |
 | Under Waves | 211645 | [211645-under-waves.json](./211645-under-waves.json) |
@@ -2228,7 +2224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unemployment Simulator | 326322 | [326322-unemployment-simulator.json](./326322-unemployment-simulator.json) |
 | Unemployment Simulator 2018 | 326323 | [326323-unemployment-simulator-2018.json](./326323-unemployment-simulator-2018.json) |
 | Unending | 260416 | [260416-unending.json](./260416-unending.json) |
-| Unending Aqua | 405732 | [405732-unending-aqua.json](./405732-unending-aqua.json) |
 | UnEnding Bloody Call | 218276 | [218276-unending-bloody-call.json](./218276-unending-bloody-call.json) |
 | Unending Dawn | 298846 | [298846-unending-dawn.json](./298846-unending-dawn.json) |
 | Unending War: Grand-Strategy Chess | 163681 | [163681-unending-war-grand-strategy-chess.json](./163681-unending-war-grand-strategy-chess.json) |
@@ -2515,7 +2510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | United Students Academy | 180409 | [180409-united-students-academy.json](./180409-united-students-academy.json) |
 | United Tactics | 41815 | [41815-united-tactics.json](./41815-united-tactics.json) |
 | United We Chess | 181635 | [181635-united-we-chess.json](./181635-united-we-chess.json) |
-| United2030 | 405779 | [405779-united2030.json](./405779-united2030.json) |
 | UniteStar | 104375 | [104375-unitestar.json](./104375-unitestar.json) |
 | Unitied | 126373 | [126373-unitied.json](./126373-unitied.json) |
 | uniTower | 121693 | [121693-unitower.json](./121693-unitower.json) |
@@ -2912,7 +2906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unplugged | 322446 | [322446-unplugged.json](./322446-unplugged.json) |
 | Unpogable | 210338 | [210338-unpogable.json](./210338-unpogable.json) |
 | Unpossess | 302429 | [302429-unpossess.json](./302429-unpossess.json) |
-| Unpossess 2 | 405731 | [405731-unpossess-2.json](./405731-unpossess-2.json) |
 | unPredictable | 90728 | [90728-unpredictable.json](./90728-unpredictable.json) |
 | Unpredictable Star | 364967 | [364967-unpredictable-star.json](./364967-unpredictable-star.json) |
 | Unpredictable Storyline Twists 2 | 128632 | [128632-unpredictable-storyline-twists-2.json](./128632-unpredictable-storyline-twists-2.json) |
@@ -3293,7 +3286,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unusual Ghost | 232008 | [232008-unusual-ghost.json](./232008-unusual-ghost.json) |
 | Unusual Night Shift | 248828 | [248828-unusual-night-shift.json](./248828-unusual-night-shift.json) |
 | Unusual Quest | 272885 | [272885-unusual-quest.json](./272885-unusual-quest.json) |
-| Unusual Tales: After Bark | 405824 | [405824-unusual-tales-after-bark.json](./405824-unusual-tales-after-bark.json) |
 | Unusual Tales: Deep Below | 380447 | [380447-unusual-tales-deep-below.json](./380447-unusual-tales-deep-below.json) |
 | Unusual Times | 221393 | [221393-unusual-times.json](./221393-unusual-times.json) |
 | Unvanquished | 139329 | [139329-unvanquished.json](./139329-unvanquished.json) |
