@@ -1388,6 +1388,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rain Drop | 142034 | [142034-rain-drop.json](./142034-rain-drop.json) |
 | Rain Drops | 69194 | [69194-rain-drops.json](./69194-rain-drops.json) |
 | Rain Games Steampunk Bundle | 154964 | [154964-rain-games-steampunk-bundle.json](./154964-rain-games-steampunk-bundle.json) |
+| Rain Heart | 436563 | [436563-rain-heart.json](./436563-rain-heart.json) |
 | Rain in Rio | 94076 | [94076-rain-in-rio.json](./94076-rain-in-rio.json) |
 | Rain in the Abyss | 194611 | [194611-rain-in-the-abyss.json](./194611-rain-in-the-abyss.json) |
 | Rain in the Month of January | 112019 | [112019-rain-in-the-month-of-january.json](./112019-rain-in-the-month-of-january.json) |
