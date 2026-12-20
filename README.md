@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,250" src="https://img.shields.io/badge/soundtracks-4%2C250-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,767" src="https://img.shields.io/badge/games-3%2C767-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 349,639" src="https://img.shields.io/badge/missing-349%2C639-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 349,208" src="https://img.shields.io/badge/missing-349%2C208-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/1666-amsterdam"><img src="https://i.scdn.co/image/ab67616d0000b2736f081dbbddddcfb2a9cbefa4" width="120" height="120" alt="" /></a><br /><sub><b>1666: Amsterdam</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hokko-spaces"><img src="https://i.scdn.co/image/ab67616d0000b273d539960b60eff9fd4c678037" width="120" height="120" alt="" /></a><br /><sub><b>Hokko Spaces</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arizona-sunshine"><img src="https://i.scdn.co/image/ab67616d0000b273c03059792e71472f444db126" width="120" height="120" alt="" /></a><br /><sub><b>Arizona Sunshine</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tiny-train-adventures"><img src="https://i.scdn.co/image/ab67616d0000b2739cfa84c711fbe1843de2908d" width="120" height="120" alt="" /></a><br /><sub><b>Tiny Train Adventures</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/shatter"><img src="https://i.scdn.co/image/ab67616d0000b2731794fce3f54c4ed38bb83499" width="120" height="120" alt="" /></a><br /><sub><b>Shatter</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/heart-of-the-mountain"><img src="https://i.scdn.co/image/ab67616d0000b273beabf5b678d9fb82f7304326" width="120" height="120" alt="" /></a><br /><sub><b>Heart of the Mountain</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/destiny-2-monument-of-triumph"><img src="https://i.scdn.co/image/ab67616d0000b273d99af7e5b3d04158460b228a" width="120" height="120" alt="" /></a><br /><sub><b>Destiny 2: Monument of Triumph</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sombras-negative-frames"><img src="https://i.scdn.co/image/ab67616d0000b273906d5d45f1e9362f2e009d15" width="120" height="120" alt="" /></a><br /><sub><b>Sombras: Negative Frames</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ancient-adventure"><img src="https://i.scdn.co/image/ab67616d0000b27310f819b4d070fba013d43374" width="120" height="120" alt="" /></a><br /><sub><b>Ancient Adventure</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-message-from-deep-space"><img src="https://i.scdn.co/image/ab67616d0000b273a9addc8bd8d59a4721f0edb6" width="120" height="120" alt="" /></a><br /><sub><b>The Message From Deep Space</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/minecraft-chaos-cubed"><img src="https://i.scdn.co/image/ab67616d0000b273fdccea62e74a53e0818819b8" width="120" height="120" alt="" /></a><br /><sub><b>Minecraft: Chaos Cubed</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mind-inc"><img src="https://i.scdn.co/image/ab67616d0000b27376f26176ff2ee3c63e63b0c3" width="120" height="120" alt="" /></a><br /><sub><b>Mind Inc</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/happys-humble-burger-cult"><img src="https://i.scdn.co/image/ab67616d0000b273778bb8ded52634e86ef649ea" width="120" height="120" alt="" /></a><br /><sub><b>Happy's Humble Burger Cult</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/copy-cats"><img src="https://i.scdn.co/image/ab67616d0000b2735c62881a3890747ed259836b" width="120" height="120" alt="" /></a><br /><sub><b>Copy Cats</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/b-o-b-ys-journey"><img src="https://i.scdn.co/image/ab67616d0000b2735eaf64666418698089ba8549" width="120" height="120" alt="" /></a><br /><sub><b>B.O.B.Y's Journey</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/froggle"><img src="https://i.scdn.co/image/ab67616d0000b273e8fea3a9a9cbec9c5ae3a9c9" width="120" height="120" alt="" /></a><br /><sub><b>Froggle</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/color-tanks"><img src="https://i.scdn.co/image/ab67616d0000b2735d093a286be5dd536304a097" width="120" height="120" alt="" /></a><br /><sub><b>Color Tanks</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (349,639 games).
+More in **[missing/](missing/README.md)** (349,208 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,250 soundtracks &middot; last updated 2026-12-20T18:15:48.135Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,250 soundtracks &middot; last updated 2026-12-20T18:41:15.688Z</sub>
