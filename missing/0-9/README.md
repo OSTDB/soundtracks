@@ -271,11 +271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 005 | 38521 | [38521-005.json](./38521-005.json) |
 | 007 Charles 2 | 349891 | [349891-007-charles-2.json](./349891-007-charles-2.json) |
 | 007 First Light: Crown of Aleph | 436426 | [436426-007-first-light-crown-of-aleph.json](./436426-007-first-light-crown-of-aleph.json) |
-| 007 First Light: Deluxe Edition | 405431 | [405431-007-first-light-deluxe-edition.json](./405431-007-first-light-deluxe-edition.json) |
-| 007 First Light: Desert Explorer | 404669 | [404669-007-first-light-desert-explorer.json](./404669-007-first-light-desert-explorer.json) |
-| 007 First Light: Gentleman Operator | 404672 | [404672-007-first-light-gentleman-operator.json](./404672-007-first-light-gentleman-operator.json) |
-| 007 First Light: Gleaming Lighter | 404671 | [404671-007-first-light-gleaming-lighter.json](./404671-007-first-light-gleaming-lighter.json) |
-| 007 First Light: Gleaming Pen | 404670 | [404670-007-first-light-gleaming-pen.json](./404670-007-first-light-gleaming-pen.json) |
 | 007 First Light: You Only Live Once | 434470 | [434470-007-first-light-you-only-live-once.json](./434470-007-first-light-you-only-live-once.json) |
 | 007 GoldenEye | 217634 | [217634-007-goldeneye.json](./217634-007-goldeneye.json) |
 | 007 Legends | 1649 | [1649-007-legends.json](./1649-007-legends.json) |
@@ -1592,7 +1587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1994Pool+ | 2375 | [2375-1994pool.json](./2375-1994pool.json) |
 | 1995Card+ | 295238 | [295238-1995card.json](./295238-1995card.json) |
 | 1997 | 207473 | [207473-1997.json](./207473-1997.json) |
-| 1997 Reloaded | 405044 | [405044-1997-reloaded.json](./405044-1997-reloaded.json) |
 | 1998 | 178550 | [178550-1998.json](./178550-1998.json) |
 | 1998: The Toll Keeper Story | 343429 | [343429-1998-the-toll-keeper-story.json](./343429-1998-the-toll-keeper-story.json) |
 | 1999 | 13932 | [13932-1999.json](./13932-1999.json) |
@@ -1672,7 +1666,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 Fast 2 Furious | 301502 | [301502-2-fast-2-furious.json](./301502-2-fast-2-furious.json) |
 | 2 Fast 4 You | 25700 | [25700-2-fast-4-you.json](./25700-2-fast-4-you.json) |
 | 2 Fast Driver | 52358 | [52358-2-fast-driver.json](./52358-2-fast-driver.json) |
-| 2 Fights in 2 Tight Spaces | 405126 | [405126-2-fights-in-2-tight-spaces.json](./405126-2-fights-in-2-tight-spaces.json) |
 | 2 for one 1 Power Pack I Kawasaki Jet Ski / Summer Sports 2: Island Sports Party | 141969 | [141969-2-for-one-1-power-pack-i-kawasaki-jet-ski-summer-sports-2-island-sports-party.json](./141969-2-for-one-1-power-pack-i-kawasaki-jet-ski-summer-sports-2-island-sports-party.json) |
 | 2 Foxes and the Puzzling Forest | 185095 | [185095-2-foxes-and-the-puzzling-forest.json](./185095-2-foxes-and-the-puzzling-forest.json) |
 | 2 Game Collector Pack: 99 Action Arcade & Ultimate Riders | 365018 | [365018-2-game-collector-pack-99-action-arcade-and-ultimate-riders.json](./365018-2-game-collector-pack-99-action-arcade-and-ultimate-riders.json) |
@@ -1830,7 +1823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 20 em 1: Game 7 | 245224 | [245224-20-em-1-game-7.json](./245224-20-em-1-game-7.json) |
 | 20 em 1: Game 8 | 245225 | [245225-20-em-1-game-8.json](./245225-20-em-1-game-8.json) |
 | 20 em 1: Game 9 | 245226 | [245226-20-em-1-game-9.json](./245226-20-em-1-game-9.json) |
-| 20 Floors | 405472 | [405472-20-floors.json](./405472-20-floors.json) |
 | 20 Games to Play With Your Mates | 98877 | [98877-20-games-to-play-with-your-mates.json](./98877-20-games-to-play-with-your-mates.json) |
 | 20 in 1 | 263636 | [263636-20-in-1.json](./263636-20-in-1.json) |
 | 20 in 1 Family Games Mega Collection | 386365 | [386365-20-in-1-family-games-mega-collection.json](./386365-20-in-1-family-games-mega-collection.json) |
@@ -2326,7 +2318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Player Battle | 58720 | [58720-3-player-battle.json](./58720-3-player-battle.json) |
 | 3 Point Basketball | 2376 | [2376-3-point-basketball.json](./2376-3-point-basketball.json) |
 | 3 Point Contest | 64319 | [64319-3-point-contest.json](./64319-3-point-contest.json) |
-| 3 Puck Chuck | 405215 | [405215-3-puck-chuck.json](./405215-3-puck-chuck.json) |
 | 3 Scary Games | 254035 | [254035-3-scary-games.json](./254035-3-scary-games.json) |
 | 3 Seasons | 221208 | [221208-3-seasons.json](./221208-3-seasons.json) |
 | 3 Seconds Remaining | 365045 | [365045-3-seconds-remaining.json](./365045-3-seconds-remaining.json) |
@@ -3133,7 +3124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4Islands | 124190 | [124190-4islands.json](./124190-4islands.json) |
 | 4K Adventure | 140624 | [140624-4k-adventure.json](./140624-4k-adventure.json) |
 | 4Line | 158609 | [158609-4line.json](./158609-4line.json) |
-| 4Mecheros | 405042 | [405042-4mecheros.json](./405042-4mecheros.json) |
 | 4NR | 55975 | [55975-4nr.json](./55975-4nr.json) |
 | 4ordle | 301040 | [301040-4ordle.json](./301040-4ordle.json) |
 | 4P Ping-Pong | 93492 | [93492-4p-ping-pong.json](./93492-4p-ping-pong.json) |
