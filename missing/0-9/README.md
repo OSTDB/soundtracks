@@ -114,7 +114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 'Til Cows Tear Us Apart | 101921 | [101921-til-cows-tear-us-apart.json](./101921-til-cows-tear-us-apart.json) |
 | 'Till Death Do Us Part | 398026 | [398026-till-death-do-us-part.json](./398026-till-death-do-us-part.json) |
 | "A" Find & Touch | 83204 | [83204-a-find-and-touch.json](./83204-a-find-and-touch.json) |
-| "Alone" | 406633 | [406633-alone.json](./406633-alone.json) |
 | "Comrades, We Have a Mole Problem." | 303423 | [303423-comrades-we-have-a-mole-problem.json](./303423-comrades-we-have-a-mole-problem.json) |
 | "Draw a card" Simulator | 168659 | [168659-draw-a-card-simulator.json](./168659-draw-a-card-simulator.json) |
 | "Edna & Harvey" Bundle | 271701 | [271701-edna-and-harvey-bundle.json](./271701-edna-and-harvey-bundle.json) |
@@ -1070,10 +1069,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in Los Angeles | 386868 | [386868-101-dogs-hidden-in-los-angeles.json](./386868-101-dogs-hidden-in-los-angeles.json) |
 | 101 Dogs Hidden in Madrid | 386748 | [386748-101-dogs-hidden-in-madrid.json](./386748-101-dogs-hidden-in-madrid.json) |
 | 101 Dogs Hidden in Mexico | 379071 | [379071-101-dogs-hidden-in-mexico.json](./379071-101-dogs-hidden-in-mexico.json) |
-| 101 Dogs Hidden in Milan | 407182 | [407182-101-dogs-hidden-in-milan.json](./407182-101-dogs-hidden-in-milan.json) |
 | 101 Dogs Hidden in Shanghai | 374136 | [374136-101-dogs-hidden-in-shanghai.json](./374136-101-dogs-hidden-in-shanghai.json) |
 | 101 Dogs Hidden in Shenzhen | 434236 | [434236-101-dogs-hidden-in-shenzhen.json](./434236-101-dogs-hidden-in-shenzhen.json) |
-| 101 Dogs Hidden in Singapore | 407181 | [407181-101-dogs-hidden-in-singapore.json](./407181-101-dogs-hidden-in-singapore.json) |
 | 101 Dogs Hidden in Tokyo | 386751 | [386751-101-dogs-hidden-in-tokyo.json](./386751-101-dogs-hidden-in-tokyo.json) |
 | 101 Dolphin Pets | 52340 | [52340-101-dolphin-pets.json](./52340-101-dolphin-pets.json) |
 | 101 Easy-Peasy Things to Do With Your Computer | 379610 | [379610-101-easy-peasy-things-to-do-with-your-computer.json](./379610-101-easy-peasy-things-to-do-with-your-computer.json) |
@@ -1476,7 +1473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 180 Seconds | 203861 | [203861-180-seconds.json](./203861-180-seconds.json) |
 | 180 Seconds: A Firefighter's Call | 312480 | [312480-180-seconds-a-firefighters-call.json](./312480-180-seconds-a-firefighters-call.json) |
 | 180! Darts | 261965 | [261965-180-darts.json](./261965-180-darts.json) |
-| 180° | 406392 | [406392-180.json](./406392-180.json) |
 | 180° Connect | 386733 | [386733-180-connect.json](./386733-180-connect.json) |
 | 1811 | 343812 | [343812-1811.json](./343812-1811.json) |
 | 1812: Heart of Winter | 144409 | [144409-1812-heart-of-winter.json](./144409-1812-heart-of-winter.json) |
@@ -1573,7 +1569,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1979: The Game | 137172 | [137172-1979-the-game.json](./137172-1979-the-game.json) |
 | 1980 | 148608 | [148608-1980.json](./148608-1980.json) |
 | 1982 | 43126 | [43126-1982.json](./43126-1982.json) |
-| 1983, 18th Floor | 406096 | [406096-1983-18th-floor.json](./406096-1983-18th-floor.json) |
 | 1984 | 247611 | [247611-1984.json](./247611-1984.json) |
 | 1984 Locospotter | 83110 | [83110-1984-locospotter.json](./83110-1984-locospotter.json) |
 | 1984 Rewired | 123940 | [123940-1984-rewired.json](./123940-1984-rewired.json) |
@@ -2124,7 +2119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 24H Stories: The Rule 7 | 283077 | [283077-24h-stories-the-rule-7.json](./283077-24h-stories-the-rule-7.json) |
 | 25 | 223926 | [223926-25.json](./223926-25.json) |
 | 25 Cadre of Death | 105635 | [105635-25-cadre-of-death.json](./105635-25-cadre-of-death.json) |
-| 25 Days in the Dark | 406509 | [406509-25-days-in-the-dark.json](./406509-25-days-in-the-dark.json) |
 | 25 in 1 Family Games Mega Collection | 385159 | [385159-25-in-1-family-games-mega-collection.json](./385159-25-in-1-family-games-mega-collection.json) |
 | 25 Layers of Pain | 172917 | [172917-25-layers-of-pain.json](./172917-25-layers-of-pain.json) |
 | 25 Pferdespiele | 91592 | [91592-25-pferdespiele.json](./91592-25-pferdespiele.json) |
@@ -2195,7 +2189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2Deez | 349772 | [349772-2deez.json](./349772-2deez.json) |
 | 2DGameManias Taken | 109652 | [109652-2dgamemanias-taken.json](./109652-2dgamemanias-taken.json) |
 | 2do Arukotoha Sand-R | 45451 | [45451-2do-arukotoha-sand-r.json](./45451-2do-arukotoha-sand-r.json) |
-| 2Dom! | 407054 | [407054-2dom.json](./407054-2dom.json) |
 | 2econds to Starlivht: Forever My Diamond | 144193 | [144193-2econds-to-starlivht-forever-my-diamond.json](./144193-2econds-to-starlivht-forever-my-diamond.json) |
 | 2econds to Starlivht: My Heart's Reflection | 144194 | [144194-2econds-to-starlivht-my-hearts-reflection.json](./144194-2econds-to-starlivht-my-hearts-reflection.json) |
 | 2in1 | 285173 | [285173-2in1.json](./285173-2in1.json) |
@@ -2320,7 +2313,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Ninjas Kick Back | 356910 | [356910-3-ninjas-kick-back.json](./356910-3-ninjas-kick-back.json) |
 | 3 Ninjas Kick Back | 5337 | [5337-3-ninjas-kick-back.json](./5337-3-ninjas-kick-back.json) |
 | 3 O'clock Horror | 157261 | [157261-3-oclock-horror.json](./157261-3-oclock-horror.json) |
-| 3 on 3 Dunk Madness | 406696 | [406696-3-on-3-dunk-madness.json](./406696-3-on-3-dunk-madness.json) |
 | 3 on 3 NHL Arcade | 21258 | [21258-3-on-3-nhl-arcade.json](./21258-3-on-3-nhl-arcade.json) |
 | 3 on 3 Soccer | 351237 | [351237-3-on-3-soccer.json](./351237-3-on-3-soccer.json) |
 | 3 on 3 Super Robot Hockey | 115805 | [115805-3-on-3-super-robot-hockey.json](./115805-3-on-3-super-robot-hockey.json) |
@@ -3482,7 +3474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 67 | 388231 | [388231-67.json](./388231-67.json) |
 | 67 Game Online | 395009 | [395009-67-game-online.json](./395009-67-game-online.json) |
 | 67 Minutes in Heaven | 399325 | [399325-67-minutes-in-heaven.json](./399325-67-minutes-in-heaven.json) |
-| 67 Simulator | 407063 | [407063-67-simulator.json](./407063-67-simulator.json) |
 | 688 Attack Sub | 5338 | [5338-688-attack-sub.json](./5338-688-attack-sub.json) |
 | 688(I) Hunter/Killer | 585 | [585-688-i-hunter-killer.json](./585-688-i-hunter-killer.json) |
 | 69 | 334791 | [334791-69.json](./334791-69.json) |
@@ -3699,7 +3690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8 Bitty Games | 240550 | [240550-8-bitty-games.json](./240550-8-bitty-games.json) |
 | 8 Eyes | 1975 | [1975-8-eyes.json](./1975-8-eyes.json) |
 | 8 Floor, Only Me? | 379076 | [379076-8-floor-only-me.json](./379076-8-floor-only-me.json) |
-| 8 Hours Till Dawn | 407153 | [407153-8-hours-till-dawn.json](./407153-8-hours-till-dawn.json) |
 | 8 Legs to Love | 181252 | [181252-8-legs-to-love.json](./181252-8-legs-to-love.json) |
 | 8 Links | 173075 | [173075-8-links.json](./173075-8-links.json) |
 | 8 More Lives | 370984 | [370984-8-more-lives.json](./370984-8-more-lives.json) |
