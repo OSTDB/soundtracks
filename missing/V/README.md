@@ -681,6 +681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire on Trial | 394169 | [394169-vampire-on-trial.json](./394169-vampire-on-trial.json) |
 | Vampire Origins Reloaded | 63013 | [63013-vampire-origins-reloaded.json](./63013-vampire-origins-reloaded.json) |
 | Vampire Panic | 77665 | [77665-vampire-panic.json](./77665-vampire-panic.json) |
+| Vampire Party | 436558 | [436558-vampire-party.json](./436558-vampire-party.json) |
 | Vampire Physics | 117877 | [117877-vampire-physics.json](./117877-vampire-physics.json) |
 | Vampire Prison | 343035 | [343035-vampire-prison.json](./343035-vampire-prison.json) |
 | Vampire Rage | 66347 | [66347-vampire-rage.json](./66347-vampire-rage.json) |
@@ -3176,6 +3177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virvius | 244888 | [244888-virvius.json](./244888-virvius.json) |
 | VirZoom Arcade | 33356 | [33356-virzoom-arcade.json](./33356-virzoom-arcade.json) |
 | Visa Control: USA Border Simulator | 315934 | [315934-visa-control-usa-border-simulator.json](./315934-visa-control-usa-border-simulator.json) |
+| Visagem: Mid-Year Break | 436544 | [436544-visagem-mid-year-break.json](./436544-visagem-mid-year-break.json) |
 | Visagens | 282020 | [282020-visagens.json](./282020-visagens.json) |
 | Visca's Earth Conquest | 288483 | [288483-viscas-earth-conquest.json](./288483-viscas-earth-conquest.json) |
 | Viscera | 321899 | [321899-viscera.json](./321899-viscera.json) |
