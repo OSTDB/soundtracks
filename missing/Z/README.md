@@ -327,6 +327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zankyou Chitai | 397971 | [397971-zankyou-chitai.json](./397971-zankyou-chitai.json) |
 | Zanma Chouougi: Valhollian | 45396 | [45396-zanma-chouougi-valhollian.json](./45396-zanma-chouougi-valhollian.json) |
 | Zannon | 152569 | [152569-zannon.json](./152569-zannon.json) |
+| Zanoka | 436169 | [436169-zanoka.json](./436169-zanoka.json) |
 | Zanshin | 81615 | [81615-zanshin.json](./81615-zanshin.json) |
 | Zany Bounce | 245748 | [245748-zany-bounce.json](./245748-zany-bounce.json) |
 | Zany Golf | 12237 | [12237-zany-golf.json](./12237-zany-golf.json) |
@@ -378,6 +379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZAR | 161374 | [161374-zar.json](./161374-zar.json) |
 | Zara the Fastest Fairy | 117959 | [117959-zara-the-fastest-fairy.json](./117959-zara-the-fastest-fairy.json) |
 | Zaraq | 319054 | [319054-zaraq.json](./319054-zaraq.json) |
+| ZARASAS: Zombies & Robots & Savages & Stuff | 436166 | [436166-zarasas-zombies-and-robots-and-savages-and-stuff.json](./436166-zarasas-zombies-and-robots-and-savages-and-stuff.json) |
 | Zarathrusta | 28514 | [28514-zarathrusta.json](./28514-zarathrusta.json) |
 | Zarathustra: Cybergeddon | 276096 | [276096-zarathustra-cybergeddon.json](./276096-zarathustra-cybergeddon.json) |
 | Zarch | 37222 | [37222-zarch.json](./37222-zarch.json) |
@@ -1067,7 +1069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero One | 115811 | [115811-zero-one.json](./115811-zero-one.json) |
 | Zero One | 257546 | [257546-zero-one.json](./257546-zero-one.json) |
 | Zero One | 65657 | [65657-zero-one.json](./65657-zero-one.json) |
-| Zero One Protocol | 405142 | [405142-zero-one-protocol.json](./405142-zero-one-protocol.json) |
 | Zero One SP | 93952 | [93952-zero-one-sp.json](./93952-zero-one-sp.json) |
 | Zero Online | 66767 | [66767-zero-online.json](./66767-zero-online.json) |
 | Zero Ops | 213626 | [213626-zero-ops.json](./213626-zero-ops.json) |
@@ -1579,7 +1580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoku Segare Ijiri | 98644 | [98644-zoku-segare-ijiri.json](./98644-zoku-segare-ijiri.json) |
 | Zoku Sono Higurashi vs Touhou Universe 2 | 135659 | [135659-zoku-sono-higurashi-vs-touhou-universe-2.json](./135659-zoku-sono-higurashi-vs-touhou-universe-2.json) |
 | Zoku: The Legend of Bishin | 38239 | [38239-zoku-the-legend-of-bishin.json](./38239-zoku-the-legend-of-bishin.json) |
-| Zolana: Girl Galactic | 404943 | [404943-zolana-girl-galactic.json](./404943-zolana-girl-galactic.json) |
 | Zolaris | 153454 | [153454-zolaris.json](./153454-zolaris.json) |
 | Zold:out | 188328 | [188328-zold-out.json](./188328-zold-out.json) |
 | Zoldout Global | 234420 | [234420-zoldout-global.json](./234420-zoldout-global.json) |
