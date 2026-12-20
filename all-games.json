@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T19:25:58.572Z",
-  "total_soundtracks": 4253,
+  "generated_at": "2026-12-20T19:45:57.125Z",
+  "total_soundtracks": 4254,
   "games": [
     {
       "igdb_id": 292844,
@@ -47746,6 +47746,20 @@
           "album_name": "The Last of Us - Vol. 2 (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4NXjMFIEp6eJWM3ZRxWDoV",
           "apple_music_url": "https://music.apple.com/us/album/the-last-of-us-vol-2-video-game-soundtrack/813686936",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 404387,
+      "game_name": "The Last Show",
+      "game_url": "https://ostdb.net/games/the-last-show",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27333dd06a7ff997677d457fa7f",
+      "albums": [
+        {
+          "album_name": "The Last Show (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7CI7xCw5Yx5pxvPI3rjNe7",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
