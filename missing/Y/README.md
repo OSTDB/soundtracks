@@ -300,7 +300,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yandere Simulator: Midori Adventure - The Visual Novel | 296375 | [296375-yandere-simulator-midori-adventure-the-visual-novel.json](./296375-yandere-simulator-midori-adventure-the-visual-novel.json) |
 | Yandere Tensei: I Can't Beat The Programming! | 321421 | [321421-yandere-tensei-i-cant-beat-the-programming.json](./321421-yandere-tensei-i-cant-beat-the-programming.json) |
 | Yandere Ura-kano Jirai-chan | 251516 | [251516-yandere-ura-kano-jirai-chan.json](./251516-yandere-ura-kano-jirai-chan.json) |
-| Yandere Virus | 405829 | [405829-yandere-virus.json](./405829-yandere-virus.json) |
 | Yandere-Chan | 125998 | [125998-yandere-chan.json](./125998-yandere-chan.json) |
 | Yandere: Love & Madness | 338643 | [338643-yandere-love-and-madness.json](./338643-yandere-love-and-madness.json) |
 | Yanderella | 125858 | [125858-yanderella.json](./125858-yanderella.json) |
@@ -1270,7 +1269,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Got Crabs | 276817 | [276817-you-got-crabs.json](./276817-you-got-crabs.json) |
 | You Gotta Get Off the Train | 123106 | [123106-you-gotta-get-off-the-train.json](./123106-you-gotta-get-off-the-train.json) |
 | You Green Elephant | 99702 | [99702-you-green-elephant.json](./99702-you-green-elephant.json) |
-| You Had a Bad Dream | 405593 | [405593-you-had-a-bad-dream.json](./405593-you-had-a-bad-dream.json) |
 | You Had, Like, So Much Going On | 181751 | [181751-you-had-like-so-much-going-on.json](./181751-you-had-like-so-much-going-on.json) |
 | You Have 1 HP | 269656 | [269656-you-have-1-hp.json](./269656-you-have-1-hp.json) |
 | You Have 10 Seconds: 2023 | 256443 | [256443-you-have-10-seconds-2023.json](./256443-you-have-10-seconds-2023.json) |
@@ -2142,7 +2140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumemiru Sepia | 383609 | [383609-yumemiru-sepia.json](./383609-yumemiru-sepia.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
 | Yumemori | 238561 | [238561-yumemori.json](./238561-yumemori.json) |
-| YumeNoka | 405978 | [405978-yumenoka.json](./405978-yumenoka.json) |
 | Yumeochi no Melme | 370853 | [370853-yumeochi-no-melme.json](./370853-yumeochi-no-melme.json) |
 | Yumeria | 63934 | [63934-yumeria.json](./63934-yumeria.json) |
 | YumeSD | 202345 | [202345-yumesd.json](./202345-yumesd.json) |
@@ -2203,7 +2200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yunoha na Spring!: Mellow Times for Nintendo Switch | 136836 | [136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json](./136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json) |
 | Yunoha na Spring!: Welcome to Fukujuro | 13019 | [13019-yunoha-na-spring-welcome-to-fukujuro.json](./13019-yunoha-na-spring-welcome-to-fukujuro.json) |
 | Yunoia | 249649 | [249649-yunoia.json](./249649-yunoia.json) |
-| Yuntai | 405776 | [405776-yuntai.json](./405776-yuntai.json) |
 | Yunyun Syndrome!?: Rhythm Psychosis | 302655 | [302655-yunyun-syndrome-rhythm-psychosis.json](./302655-yunyun-syndrome-rhythm-psychosis.json) |
 | Yuonger Adventure | 203624 | [203624-yuonger-adventure.json](./203624-yuonger-adventure.json) |
 | Yuoni | 146806 | [146806-yuoni.json](./146806-yuoni.json) |
