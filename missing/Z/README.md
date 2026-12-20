@@ -2272,7 +2272,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombies Don't Drive | 150014 | [150014-zombies-dont-drive.json](./150014-zombies-dont-drive.json) |
 | Zombies Everywhere | 166858 | [166858-zombies-everywhere.json](./166858-zombies-everywhere.json) |
 | Zombies Everywhere 2 | 174068 | [174068-zombies-everywhere-2.json](./174068-zombies-everywhere-2.json) |
-| Zombies Everywhere 3 | 405736 | [405736-zombies-everywhere-3.json](./405736-zombies-everywhere-3.json) |
 | Zombies Everywhere! Augmented Reality Apocalypse (Halloween Edition) | 102652 | [102652-zombies-everywhere-augmented-reality-apocalypse-halloween-edition.json](./102652-zombies-everywhere-augmented-reality-apocalypse-halloween-edition.json) |
 | Zombies Hate to Die | 381477 | [381477-zombies-hate-to-die.json](./381477-zombies-hate-to-die.json) |
 | Zombies in City: Apocalypse Survival | 215115 | [215115-zombies-in-city-apocalypse-survival.json](./215115-zombies-in-city-apocalypse-survival.json) |
@@ -2361,7 +2360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombo Buster Advance | 138393 | [138393-zombo-buster-advance.json](./138393-zombo-buster-advance.json) |
 | Zombo Buster Rising | 24823 | [24823-zombo-buster-rising.json](./24823-zombo-buster-rising.json) |
 | Zomboard | 336055 | [336055-zomboard.json](./336055-zomboard.json) |
-| Zombobox: Bredo Story | 405602 | [405602-zombobox-bredo-story.json](./405602-zombobox-bredo-story.json) |
 | Zombocalypse | 345383 | [345383-zombocalypse.json](./345383-zombocalypse.json) |
 | Zombocalypse | 345559 | [345559-zombocalypse.json](./345559-zombocalypse.json) |
 | Zombocalypse | 389509 | [389509-zombocalypse.json](./389509-zombocalypse.json) |
@@ -2816,7 +2814,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba: Burn it Up! | 121223 | [121223-zumba-burn-it-up.json](./121223-zumba-burn-it-up.json) |
 | Zumba: Dragon's Marble Trial | 381714 | [381714-zumba-dragons-marble-trial.json](./381714-zumba-dragons-marble-trial.json) |
 | Zumba: Galactic Marble Blast | 394389 | [394389-zumba-galactic-marble-blast.json](./394389-zumba-galactic-marble-blast.json) |
-| Zumba: Jurassic Marble Quest | 405921 | [405921-zumba-jurassic-marble-quest.json](./405921-zumba-jurassic-marble-quest.json) |
 | Zumba: Marble Candy Rush | 385172 | [385172-zumba-marble-candy-rush.json](./385172-zumba-marble-candy-rush.json) |
 | Zumba: Soccer Marble League | 364083 | [364083-zumba-soccer-marble-league.json](./364083-zumba-soccer-marble-league.json) |
 | Zumba: The Marble Shooter Tikki Adventure | 329421 | [329421-zumba-the-marble-shooter-tikki-adventure.json](./329421-zumba-the-marble-shooter-tikki-adventure.json) |
