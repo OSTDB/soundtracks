@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T21:25:55.995Z",
-  "total_soundtracks": 4256,
+  "generated_at": "2026-12-20T21:56:05.257Z",
+  "total_soundtracks": 4259,
   "games": [
     {
       "igdb_id": 292844,
@@ -13397,6 +13397,20 @@
       ]
     },
     {
+      "igdb_id": 403933,
+      "game_name": "Dread Admiral",
+      "game_url": "https://ostdb.net/games/dread-admiral",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273159e4c57fd8bbf29d6474475",
+      "albums": [
+        {
+          "album_name": "Dread Admiral Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4ozxGzCBTGiBsxZQc5L2Bh",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 144585,
       "game_name": "Dread Templar",
       "game_url": "https://ostdb.net/games/dread-templar",
@@ -18372,6 +18386,20 @@
           "album_name": "Gebub's Adventure (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4uXsrDZHPiV5x0IFH456sE",
           "apple_music_url": "https://music.apple.com/us/album/gebubs-adventure-original-soundtrack/1314566724",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 403931,
+      "game_name": "Geist Heist",
+      "game_url": "https://ostdb.net/games/geist-heist",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c61880a543361e3b0b866710",
+      "albums": [
+        {
+          "album_name": "Geist Heist (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Sp6H9yDaV84K6xi9g9PIn",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -34021,6 +34049,20 @@
       ]
     },
     {
+      "igdb_id": 403940,
+      "game_name": "Pibcremental",
+      "game_url": "https://ostdb.net/games/pibcremental",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9bd50348a6500b0daa15518",
+      "albums": [
+        {
+          "album_name": "Pibcremental (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3gJ1LmHodo3jRxKD77ZSAH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 122766,
       "game_name": "Pilgrims",
       "game_url": "https://ostdb.net/games/pilgrims",
@@ -42191,7 +42233,7 @@
         {
           "album_name": "Space Warpster (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/765o1XAzkrbBp0BsIHwMrb",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/space-warpster-original-game-soundtrack/6769563944",
           "album_link_url": ""
         }
       ]
