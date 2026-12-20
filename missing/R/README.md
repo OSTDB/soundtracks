@@ -7730,6 +7730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rick Shaw's Radical Rickshaw | 180685 | [180685-rick-shaws-radical-rickshaw.json](./180685-rick-shaws-radical-rickshaw.json) |
 | Rick's Konbini | 387647 | [387647-ricks-konbini.json](./387647-ricks-konbini.json) |
 | Rickdle | 396406 | [396406-rickdle.json](./396406-rickdle.json) |
+| Rickety Trip | 437043 | [437043-rickety-trip.json](./437043-rickety-trip.json) |
 | Ricko's Island | 84044 | [84044-rickos-island.json](./84044-rickos-island.json) |
 | Rickstones | 223225 | [223225-rickstones.json](./223225-rickstones.json) |
 | Ricky Did Nothing Wrong | 155965 | [155965-ricky-did-nothing-wrong.json](./155965-ricky-did-nothing-wrong.json) |
@@ -9230,6 +9231,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Riot Combat Racing | 344930 | [344930-road-riot-combat-racing.json](./344930-road-riot-combat-racing.json) |
 | Road Riot's Revenge | 405263 | [405263-road-riots-revenge.json](./405263-road-riots-revenge.json) |
 | Road Roller | 108525 | [108525-road-roller.json](./108525-road-roller.json) |
+| Road Roller Da! | 437049 | [437049-road-roller-da.json](./437049-road-roller-da.json) |
 | Road Runner | 277205 | [277205-road-runner.json](./277205-road-runner.json) |
 | Road Runner | 277206 | [277206-road-runner.json](./277206-road-runner.json) |
 | Road Runner | 277208 | [277208-road-runner.json](./277208-road-runner.json) |
@@ -9431,6 +9433,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rob Riches | 159909 | [159909-rob-riches.json](./159909-rob-riches.json) |
 | Rob Run | 416015 | [416015-rob-run.json](./416015-rob-run.json) |
 | Rob Zombie's Spookshow International | 83040 | [83040-rob-zombies-spookshow-international.json](./83040-rob-zombies-spookshow-international.json) |
+| Rob-Ball | 437021 | [437021-rob-ball.json](./437021-rob-ball.json) |
 | Rob'n Run | 183029 | [183029-robn-run.json](./183029-robn-run.json) |
 | Robabekya | 309817 | [309817-robabekya.json](./309817-robabekya.json) |
 | Roball | 150819 | [150819-roball.json](./150819-roball.json) |
@@ -12582,6 +12585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Game of Ur | 101201 | [101201-royal-game-of-ur.json](./101201-royal-game-of-ur.json) |
 | Royal Garden Tales | 95801 | [95801-royal-garden-tales.json](./95801-royal-garden-tales.json) |
 | Royal Garden Tales | 95878 | [95878-royal-garden-tales.json](./95878-royal-garden-tales.json) |
+| Royal Garden: Otome ni Koi Suru Ouji no Gikyoku | 437026 | [437026-royal-garden-otome-ni-koi-suru-ouji-no-gikyoku.json](./437026-royal-garden-otome-ni-koi-suru-ouji-no-gikyoku.json) |
 | Royal Gems | 116332 | [116332-royal-gems.json](./116332-royal-gems.json) |
 | Royal Guard | 84351 | [84351-royal-guard.json](./84351-royal-guard.json) |
 | Royal Hentai: Boobs & Pussies | 366538 | [366538-royal-hentai-boobs-and-pussies.json](./366538-royal-hentai-boobs-and-pussies.json) |
@@ -13432,6 +13436,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run the Gamut | 32880 | [32880-run-the-gamut.json](./32880-run-the-gamut.json) |
 | Run the Gauntlet | 47203 | [47203-run-the-gauntlet.json](./47203-run-the-gauntlet.json) |
 | Run the Race | 247327 | [247327-run-the-race.json](./247327-run-the-race.json) |
+| Run the Range | 437039 | [437039-run-the-range.json](./437039-run-the-range.json) |
 | Run the Rings | 323520 | [323520-run-the-rings.json](./323520-run-the-rings.json) |
 | Run The Words | 310275 | [310275-run-the-words.json](./310275-run-the-words.json) |
 | Run Thief | 121467 | [121467-run-thief.json](./121467-run-thief.json) |
