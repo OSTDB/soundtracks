@@ -2529,7 +2529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parasomnia | 429300 | [429300-parasomnia.json](./429300-parasomnia.json) |
 | Parasomnia | 430653 | [430653-parasomnia.json](./430653-parasomnia.json) |
 | Parasomnia Verum | 153972 | [153972-parasomnia-verum.json](./153972-parasomnia-verum.json) |
-| Parasomnia Verum 2 | 403843 | [403843-parasomnia-verum-2.json](./403843-parasomnia-verum-2.json) |
 | Parasomnia: No Rem | 318531 | [318531-parasomnia-no-rem.json](./318531-parasomnia-no-rem.json) |
 | Parasomnum | 269981 | [269981-parasomnum.json](./269981-parasomnum.json) |
 | Paratives | 235412 | [235412-paratives.json](./235412-paratives.json) |
