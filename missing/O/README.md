@@ -2513,7 +2513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Core | 399868 | [399868-one-more-core.json](./399868-one-more-core.json) |
 | One More Dash | 260105 | [260105-one-more-dash.json](./260105-one-more-dash.json) |
 | One More Day | 291885 | [291885-one-more-day.json](./291885-one-more-day.json) |
-| One More Delve | 399394 | [399394-one-more-delve.json](./399394-one-more-delve.json) |
 | One More Donut | 433403 | [433403-one-more-donut.json](./433403-one-more-donut.json) |
 | One More Dream | 216981 | [216981-one-more-dream.json](./216981-one-more-dream.json) |
 | One More Dungeon | 14764 | [14764-one-more-dungeon.json](./14764-one-more-dungeon.json) |
