@@ -135,7 +135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uchu Mega Fight | 196791 | [196791-uchu-mega-fight.json](./196791-uchu-mega-fight.json) |
 | Uchu Shinshuchu | 147490 | [147490-uchu-shinshuchu.json](./147490-uchu-shinshuchu.json) |
 | Uchusen: Ultimate Ploid Battle | 159709 | [159709-uchusen-ultimate-ploid-battle.json](./159709-uchusen-ultimate-ploid-battle.json) |
-| Uchuu Bouken Shoujo Nami: Davie Jones - Umi no Akuma | 400501 | [400501-uchuu-bouken-shoujo-nami-davie-jones-umi-no-akuma.json](./400501-uchuu-bouken-shoujo-nami-davie-jones-umi-no-akuma.json) |
 | Uchuu Daisakusen Choco Vader: Contactee | 158988 | [158988-uchuu-daisakusen-choco-vader-contactee.json](./158988-uchuu-daisakusen-choco-vader-contactee.json) |
 | Uchuu Daisakusen Choco Vader: Jinrui Yuukai Keikaku Abduction | 158989 | [158989-uchuu-daisakusen-choco-vader-jinrui-yuukai-keikaku-abduction.json](./158989-uchuu-daisakusen-choco-vader-jinrui-yuukai-keikaku-abduction.json) |
 | Uchuu Daisakusen Choco Vader: Uchuu Kara No Shinryakusha | 158987 | [158987-uchuu-daisakusen-choco-vader-uchuu-kara-no-shinryakusha.json](./158987-uchuu-daisakusen-choco-vader-uchuu-kara-no-shinryakusha.json) |
@@ -1103,7 +1102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultraman: Ultraman Chinou UP Dai Sakusen | 63941 | [63941-ultraman-ultraman-chinou-up-dai-sakusen.json](./63941-ultraman-ultraman-chinou-up-dai-sakusen.json) |
 | Ultramarine | 270843 | [270843-ultramarine.json](./270843-ultramarine.json) |
 | Ultramarine | 393561 | [393561-ultramarine.json](./393561-ultramarine.json) |
-| Ultramarine: The Retro Game | 400450 | [400450-ultramarine-the-retro-game.json](./400450-ultramarine-the-retro-game.json) |
 | Ultramassive | 263978 | [263978-ultramassive.json](./263978-ultramassive.json) |
 | Ultramegon | 30563 | [30563-ultramegon.json](./30563-ultramegon.json) |
 | Ultranatural | 337447 | [337447-ultranatural.json](./337447-ultranatural.json) |
@@ -1344,7 +1342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UN:Me | 381080 | [381080-un-me.json](./381080-un-me.json) |
 | Un/Fragment | 289925 | [289925-un-fragment.json](./289925-un-fragment.json) |
 | Una ad Astra | 330086 | [330086-una-ad-astra.json](./330086-una-ad-astra.json) |
-| Una Gesta Draconiana | 400870 | [400870-una-gesta-draconiana.json](./400870-una-gesta-draconiana.json) |
 | Una noche en órbita | 391669 | [391669-una-noche-en-orbita.json](./391669-una-noche-en-orbita.json) |
 | Una noche sin nombre | 314510 | [314510-una-noche-sin-nombre.json](./314510-una-noche-sin-nombre.json) |
 | Una Raíz Para Mí | 327562 | [327562-una-raiz-para-mi.json](./327562-una-raiz-para-mi.json) |
@@ -2350,7 +2347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnHolY ToRturEr | 127912 | [127912-unholy-torturer.json](./127912-unholy-torturer.json) |
 | Unholy Trinity | 368808 | [368808-unholy-trinity.json](./368808-unholy-trinity.json) |
 | Unhomely | 389822 | [389822-unhomely.json](./389822-unhomely.json) |
-| Unhost | 400251 | [400251-unhost.json](./400251-unhost.json) |
 | Unhuman | 430747 | [430747-unhuman.json](./430747-unhuman.json) |
 | Unhuman Nightmare | 336826 | [336826-unhuman-nightmare.json](./336826-unhuman-nightmare.json) |
 | UnHumanize | 319011 | [319011-unhumanize.json](./319011-unhumanize.json) |
@@ -2654,7 +2650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknown Soldier: Mokuba no Houkou | 267396 | [267396-unknown-soldier-mokuba-no-houkou.json](./267396-unknown-soldier-mokuba-no-houkou.json) |
 | Unknown Soul With Me | 281920 | [281920-unknown-soul-with-me.json](./281920-unknown-soul-with-me.json) |
 | Unknown Space | 123149 | [123149-unknown-space.json](./123149-unknown-space.json) |
-| Unknown Space | 400860 | [400860-unknown-space.json](./400860-unknown-space.json) |
 | Unknown Surge | 129047 | [129047-unknown-surge.json](./129047-unknown-surge.json) |
 | Unknown Survival battleground | 92197 | [92197-unknown-survival-battleground.json](./92197-unknown-survival-battleground.json) |
 | Unknown Tank Game | 286948 | [286948-unknown-tank-game.json](./286948-unknown-tank-game.json) |
@@ -2827,7 +2822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uno God | 390230 | [390230-uno-god.json](./390230-uno-god.json) |
 | Uno Online | 242116 | [242116-uno-online.json](./242116-uno-online.json) |
 | Uno Rush | 22534 | [22534-uno-rush.json](./22534-uno-rush.json) |
-| Uno Spin | 400513 | [400513-uno-spin.json](./400513-uno-spin.json) |
 | UNO Undercover | 206269 | [206269-uno-undercover.json](./206269-uno-undercover.json) |
 | Uno Wonder | 320503 | [320503-uno-wonder.json](./320503-uno-wonder.json) |
 | Uno x Anime | 387575 | [387575-uno-x-anime.json](./387575-uno-x-anime.json) |
@@ -3186,7 +3180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled One | 202340 | [202340-untitled-one.json](./202340-untitled-one.json) |
 | Untitled Paper Mario Fangame | 266509 | [266509-untitled-paper-mario-fangame.json](./266509-untitled-paper-mario-fangame.json) |
 | Untitled Paper RPG | 138373 | [138373-untitled-paper-rpg.json](./138373-untitled-paper-rpg.json) |
-| Untitled Planescape Project | 400345 | [400345-untitled-planescape-project.json](./400345-untitled-planescape-project.json) |
 | Untitled Project 1 | 109286 | [109286-untitled-project-1.json](./109286-untitled-project-1.json) |
 | Untitled Prologue | 68417 | [68417-untitled-prologue.json](./68417-untitled-prologue.json) |
 | Untitled Racing Game | 219063 | [219063-untitled-racing-game.json](./219063-untitled-racing-game.json) |
@@ -3305,7 +3298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Up | 277656 | [277656-up.json](./277656-up.json) |
 | Up | 360706 | [360706-up.json](./360706-up.json) |
 | Up | 5254 | [5254-up.json](./5254-up.json) |
-| Up ' N ' Up: Mountain Express | 400846 | [400846-up-n-up-mountain-express.json](./400846-up-n-up-mountain-express.json) |
 | Up & Away | 226490 | [226490-up-and-away.json](./226490-up-and-away.json) |
 | Up & Down | 289686 | [289686-up-and-down.json](./289686-up-and-down.json) |
 | Up & Down | 312568 | [312568-up-and-down.json](./312568-up-and-down.json) |
@@ -3816,7 +3808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Usurper | 267788 | [267788-usurper.json](./267788-usurper.json) |
 | Usurper | 345530 | [345530-usurper.json](./345530-usurper.json) |
 | Usurper Ghoul | 316688 | [316688-usurper-ghoul.json](./316688-usurper-ghoul.json) |
-| Usurper Reborn | 400414 | [400414-usurper-reborn.json](./400414-usurper-reborn.json) |
 | Usurper: Soulbound | 156815 | [156815-usurper-soulbound.json](./156815-usurper-soulbound.json) |
 | UT Adventure | 294861 | [294861-ut-adventure.json](./294861-ut-adventure.json) |
 | UT Realms Reborn | 122992 | [122992-ut-realms-reborn.json](./122992-ut-realms-reborn.json) |
