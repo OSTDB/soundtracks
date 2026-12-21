@@ -3124,6 +3124,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Until Last Breath | 148539 | [148539-until-last-breath.json](./148539-until-last-breath.json) |
 | Until Last Tomorrow | 224815 | [224815-until-last-tomorrow.json](./224815-until-last-tomorrow.json) |
 | Until Lights Out | 217059 | [217059-until-lights-out.json](./217059-until-lights-out.json) |
+| Until Midnight Pastry Shop | 437307 | [437307-until-midnight-pastry-shop.json](./437307-until-midnight-pastry-shop.json) |
 | Until None Remain | 345765 | [345765-until-none-remain.json](./345765-until-none-remain.json) |
 | Until North Ends | 391385 | [391385-until-north-ends.json](./391385-until-north-ends.json) |
 | Until Oblivion | 309908 | [309908-until-oblivion.json](./309908-until-oblivion.json) |
@@ -3717,6 +3718,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uruz: Return of the Er Kishi | 122162 | [122162-uruz-return-of-the-er-kishi.json](./122162-uruz-return-of-the-er-kishi.json) |
 | US AAF Mustang | 39857 | [39857-us-aaf-mustang.json](./39857-us-aaf-mustang.json) |
 | Us Against Aliens | 181033 | [181033-us-against-aliens.json](./181033-us-against-aliens.json) |
+| Us Against Wood | 437288 | [437288-us-against-wood.json](./437288-us-against-wood.json) |
 | US Basketball HD | 233060 | [233060-us-basketball-hd.json](./233060-us-basketball-hd.json) |
 | US Bus Simulator 2020 | 188372 | [188372-us-bus-simulator-2020.json](./188372-us-bus-simulator-2020.json) |
 | Us Five Forever | 394984 | [394984-us-five-forever.json](./394984-us-five-forever.json) |
