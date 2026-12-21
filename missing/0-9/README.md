@@ -991,7 +991,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Dublin | 397637 | [397637-101-cats-in-dublin.json](./397637-101-cats-in-dublin.json) |
 | 101 Cats in Florence | 397636 | [397636-101-cats-in-florence.json](./397636-101-cats-in-florence.json) |
 | 101 Cats in Greece | 350323 | [350323-101-cats-in-greece.json](./350323-101-cats-in-greece.json) |
-| 101 Cats in Hanoi | 400875 | [400875-101-cats-in-hanoi.json](./400875-101-cats-in-hanoi.json) |
 | 101 Cats in Hong Kong | 350327 | [350327-101-cats-in-hong-kong.json](./350327-101-cats-in-hong-kong.json) |
 | 101 Cats in Hungary | 385292 | [385292-101-cats-in-hungary.json](./385292-101-cats-in-hungary.json) |
 | 101 Cats in India | 311506 | [311506-101-cats-in-india.json](./311506-101-cats-in-india.json) |
@@ -1029,7 +1028,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Cats in Taiwan | 350325 | [350325-101-cats-in-taiwan.json](./350325-101-cats-in-taiwan.json) |
 | 101 Cats in Thailand | 350329 | [350329-101-cats-in-thailand.json](./350329-101-cats-in-thailand.json) |
 | 101 Cats in Tokyo | 322089 | [322089-101-cats-in-tokyo.json](./322089-101-cats-in-tokyo.json) |
-| 101 Cats in Toronto | 400578 | [400578-101-cats-in-toronto.json](./400578-101-cats-in-toronto.json) |
 | 101 Cats in Vancouver | 386749 | [386749-101-cats-in-vancouver.json](./386749-101-cats-in-vancouver.json) |
 | 101 Cats in Venice | 350322 | [350322-101-cats-in-venice.json](./350322-101-cats-in-venice.json) |
 | 101 Cats in Vienna | 337611 | [337611-101-cats-in-vienna.json](./337611-101-cats-in-vienna.json) |
@@ -1933,7 +1931,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2048 | 358071 | [358071-2048.json](./358071-2048.json) |
 | 2048 | 387159 | [387159-2048.json](./387159-2048.json) |
 | 2048 | 392962 | [392962-2048.json](./392962-2048.json) |
-| 2048 | 400357 | [400357-2048.json](./400357-2048.json) |
 | 2048 | 9105 | [9105-2048.json](./9105-2048.json) |
 | 2048 10x10 | 281417 | [281417-2048-10x10.json](./281417-2048-10x10.json) |
 | 2048 11x11 | 316548 | [316548-2048-11x11.json](./316548-2048-11x11.json) |
@@ -2520,7 +2517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3Buttons | 110352 | [110352-3buttons.json](./110352-3buttons.json) |
 | 3C Wonderland Coaster | 111071 | [111071-3c-wonderland-coaster.json](./111071-3c-wonderland-coaster.json) |
 | 3Chess | 324041 | [324041-3chess.json](./324041-3chess.json) |
-| 3Chess | 400449 | [400449-3chess.json](./400449-3chess.json) |
 | 3D Advantime | 159401 | [159401-3d-advantime.json](./159401-3d-advantime.json) |
 | 3D After Burner II | 84678 | [84678-3d-after-burner-ii.json](./84678-3d-after-burner-ii.json) |
 | 3D Aim Trainer | 133615 | [133615-3d-aim-trainer.json](./133615-3d-aim-trainer.json) |
@@ -3295,7 +3291,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 500 for Windows | 98681 | [98681-500-for-windows.json](./98681-500-for-windows.json) |
 | 500 GP | 249253 | [249253-500-gp.json](./249253-500-gp.json) |
 | 500 Milliliters of vr | 276447 | [276447-500-milliliters-of-vr.json](./276447-500-milliliters-of-vr.json) |
-| 500 Saints | 400752 | [400752-500-saints.json](./400752-500-saints.json) |
 | 500 Second Challenge | 219514 | [219514-500-second-challenge.json](./219514-500-second-challenge.json) |
 | 500 Years Act 1 | 35587 | [35587-500-years-act-1.json](./35587-500-years-act-1.json) |
 | 500,000 Games 3.0 | 146423 | [146423-500-000-games-3-0.json](./146423-500-000-games-3-0.json) |
@@ -3429,7 +3424,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 64th Street: A Detective Story | 6735 | [6735-64th-street-a-detective-story.json](./6735-64th-street-a-detective-story.json) |
 | 65536-in-1 | 309143 | [309143-65536-in-1.json](./309143-65536-in-1.json) |
 | 65536: Super 2048 | 95316 | [95316-65536-super-2048.json](./95316-65536-super-2048.json) |
-| 66 | 400754 | [400754-66.json](./400754-66.json) |
 | 66 Balls | 232139 | [232139-66-balls.json](./232139-66-balls.json) |
 | 66 Bricks | 241353 | [241353-66-bricks.json](./241353-66-bricks.json) |
 | 66 Confessions of St.Pinel Castle | 365634 | [365634-66-confessions-of-st-pinel-castle.json](./365634-66-confessions-of-st-pinel-castle.json) |
@@ -3958,7 +3952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 9999 in 1 | 279737 | [279737-9999-in-1.json](./279737-9999-in-1.json) |
 | 99999 Ryo | 359668 | [359668-99999-ryo.json](./359668-99999-ryo.json) |
 | 999999 | 263385 | [263385-999999.json](./263385-999999.json) |
-| 999Seconds!Survivors | 400259 | [400259-999seconds-survivors.json](./400259-999seconds-survivors.json) |
 | 99Bullets | 84689 | [84689-99bullets.json](./84689-99bullets.json) |
 | 99Floors | 109093 | [109093-99floors.json](./109093-99floors.json) |
 | 99Moves | 84926 | [84926-99moves.json](./84926-99moves.json) |
