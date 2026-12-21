@@ -2999,6 +2999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mallard Hunt | 228276 | [228276-mallard-hunt.json](./228276-mallard-hunt.json) |
 | Malleable Girl Simulator | 383327 | [383327-malleable-girl-simulator.json](./383327-malleable-girl-simulator.json) |
 | Malleable Intent | 275190 | [275190-malleable-intent.json](./275190-malleable-intent.json) |
+| Mallet Knights: The Puck of Destiny | 437325 | [437325-mallet-knights-the-puck-of-destiny.json](./437325-mallet-knights-the-puck-of-destiny.json) |
 | Mallet Legend's Whac-A-Critter | 47054 | [47054-mallet-legends-whac-a-critter.json](./47054-mallet-legends-whac-a-critter.json) |
 | Mallet Mania | 308063 | [308063-mallet-mania.json](./308063-mallet-mania.json) |
 | Malleus Cocconum: The Heiress | 328106 | [328106-malleus-cocconum-the-heiress.json](./328106-malleus-cocconum-the-heiress.json) |
@@ -3724,6 +3725,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marble Drop | 69994 | [69994-marble-drop.json](./69994-marble-drop.json) |
 | Marble Flow | 319311 | [319311-marble-flow.json](./319311-marble-flow.json) |
 | Marble Hill | 312995 | [312995-marble-hill.json](./312995-marble-hill.json) |
+| Marble Hoarder | 437332 | [437332-marble-hoarder.json](./437332-marble-hoarder.json) |
 | Marble It Up: Mayhem! | 130696 | [130696-marble-it-up-mayhem.json](./130696-marble-it-up-mayhem.json) |
 | Marble It Up! | 107302 | [107302-marble-it-up.json](./107302-marble-it-up.json) |
 | Marble It Up! Ultra | 255877 | [255877-marble-it-up-ultra.json](./255877-marble-it-up-ultra.json) |
@@ -4872,6 +4874,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marsaction: Infinite Ambition | 219870 | [219870-marsaction-infinite-ambition.json](./219870-marsaction-infinite-ambition.json) |
 | Marscape | 210973 | [210973-marscape.json](./210973-marscape.json) |
 | Marscapes | 188274 | [188274-marscapes.json](./188274-marscapes.json) |
+| Marschwerk: Tug of War Strategy | 437286 | [437286-marschwerk-tug-of-war-strategy.json](./437286-marschwerk-tug-of-war-strategy.json) |
 | Marsel: The Alien Clown | 245920 | [245920-marsel-the-alien-clown.json](./245920-marsel-the-alien-clown.json) |
 | Marselo: The Game | 286921 | [286921-marselo-the-game.json](./286921-marselo-the-game.json) |
 | Marsh | 270151 | [270151-marsh.json](./270151-marsh.json) |
@@ -16322,6 +16325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moment of Moonset | 284599 | [284599-moment-of-moonset.json](./284599-moment-of-moonset.json) |
 | Moment of the Sword | 214078 | [214078-moment-of-the-sword.json](./214078-moment-of-the-sword.json) |
 | Moment to Midnight | 229248 | [229248-moment-to-midnight.json](./229248-moment-to-midnight.json) |
+| MOMENT: A Clockwork Melody | 437300 | [437300-moment-a-clockwork-melody.json](./437300-moment-a-clockwork-melody.json) |
 | Momenta | 346906 | [346906-momenta.json](./346906-momenta.json) |
 | Momento | 279123 | [279123-momento.json](./279123-momento.json) |
 | Momento Isles | 385393 | [385393-momento-isles.json](./385393-momento-isles.json) |
@@ -22205,6 +22209,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My First Songs | 84715 | [84715-my-first-songs.json](./84715-my-first-songs.json) |
 | My First Songs 2 | 84630 | [84630-my-first-songs-2.json](./84630-my-first-songs-2.json) |
 | My First Tangrams for iPad | 95569 | [95569-my-first-tangrams-for-ipad.json](./95569-my-first-tangrams-for-ipad.json) |
+| My First Tarot Reading!: A Tale From Arcana Academy of Magic - Major Arcana | 437313 | [437313-my-first-tarot-reading-a-tale-from-arcana-academy-of-magic-major-arcana.json](./437313-my-first-tarot-reading-a-tale-from-arcana-academy-of-magic-major-arcana.json) |
 | My First Trainz Set | 11019 | [11019-my-first-trainz-set.json](./11019-my-first-trainz-set.json) |
 | My First: Skydiving Academy | 69967 | [69967-my-first-skydiving-academy.json](./69967-my-first-skydiving-academy.json) |
 | My Fish Farm | 212492 | [212492-my-fish-farm.json](./212492-my-fish-farm.json) |
