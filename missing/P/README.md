@@ -18811,7 +18811,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Punch The Undead | 291519 | [291519-punch-the-undead.json](./291519-punch-the-undead.json) |
 | Punch to Glory | 347374 | [347374-punch-to-glory.json](./347374-punch-to-glory.json) |
 | Punch TV | 361367 | [361367-punch-tv.json](./361367-punch-tv.json) |
-| Punch Upon a Time | 399204 | [399204-punch-upon-a-time.json](./399204-punch-upon-a-time.json) |
 | Punch-Out!! | 191439 | [191439-punch-out.json](./191439-punch-out.json) |
 | Punch-Out!! | 2194 | [2194-punch-out.json](./2194-punch-out.json) |
 | Punch-Out!! | 84799 | [84799-punch-out.json](./84799-punch-out.json) |
