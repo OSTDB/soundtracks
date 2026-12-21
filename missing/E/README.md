@@ -5594,6 +5594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape From Chancellor's Chambers | 348996 | [348996-escape-from-chancellors-chambers.json](./348996-escape-from-chancellors-chambers.json) |
 | Escape from Chernobyl | 115110 | [115110-escape-from-chernobyl.json](./115110-escape-from-chernobyl.json) |
 | Escape from Chernobyl: Jailbreak | 121873 | [121873-escape-from-chernobyl-jailbreak.json](./121873-escape-from-chernobyl-jailbreak.json) |
+| Escape From ChuPink | 437064 | [437064-escape-from-chupink.json](./437064-escape-from-chupink.json) |
 | Escape from Classroom | 120018 | [120018-escape-from-classroom.json](./120018-escape-from-classroom.json) |
 | Escape From Clive | 339767 | [339767-escape-from-clive.json](./339767-escape-from-clive.json) |
 | Escape From Cluckov | 378314 | [378314-escape-from-cluckov.json](./378314-escape-from-cluckov.json) |
@@ -6756,6 +6757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eterspire | 143526 | [143526-eterspire.json](./143526-eterspire.json) |
 | ETGold | 434742 | [434742-etgold.json](./434742-etgold.json) |
 | Ethan Lit 2 | 180404 | [180404-ethan-lit-2.json](./180404-ethan-lit-2.json) |
+| Ethan's Flag Quiz Game | 437086 | [437086-ethans-flag-quiz-game.json](./437086-ethans-flag-quiz-game.json) |
 | Ethan's Watch | 390613 | [390613-ethans-watch.json](./390613-ethans-watch.json) |
 | Ethanol in dungeon | 118253 | [118253-ethanol-in-dungeon.json](./118253-ethanol-in-dungeon.json) |
 | Ethel | 290728 | [290728-ethel.json](./290728-ethel.json) |
