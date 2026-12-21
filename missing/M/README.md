@@ -9512,6 +9512,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Memento Mori 2 | 16529 | [16529-memento-mori-2.json](./16529-memento-mori-2.json) |
 | Memento Mori II | 141064 | [141064-memento-mori-ii.json](./141064-memento-mori-ii.json) |
 | Memento of Spring | 80923 | [80923-memento-of-spring.json](./80923-memento-of-spring.json) |
+| Memento Pulveris | 437479 | [437479-memento-pulveris.json](./437479-memento-pulveris.json) |
 | Memento Reverse | 435217 | [435217-memento-reverse.json](./435217-memento-reverse.json) |
 | Memento Vivere | 161355 | [161355-memento-vivere.json](./161355-memento-vivere.json) |
 | Mementos | 201629 | [201629-mementos.json](./201629-mementos.json) |
@@ -16481,6 +16482,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monaco: What's Yours Is Mine | 8739 | [8739-monaco-whats-yours-is-mine.json](./8739-monaco-whats-yours-is-mine.json) |
 | Monaco: What's Yours Is Mine - Complete Edition | 124988 | [124988-monaco-whats-yours-is-mine-complete-edition.json](./124988-monaco-whats-yours-is-mine-complete-edition.json) |
 | Monad | 134192 | [134192-monad.json](./134192-monad.json) |
+| Monado Reborn | 437481 | [437481-monado-reborn.json](./437481-monado-reborn.json) |
 | Monads | 109428 | [109428-monads.json](./109428-monads.json) |
 | Monads II | 166842 | [166842-monads-ii.json](./166842-monads-ii.json) |
 | Monarch Cocoon | 379847 | [379847-monarch-cocoon.json](./379847-monarch-cocoon.json) |
