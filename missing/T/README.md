@@ -20825,7 +20825,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Witcher 3: Wild Hunt - New Quest 'Contract: Skellige's Most Wanted' | 157580 | [157580-the-witcher-3-wild-hunt-new-quest-contract-skelliges-most-wanted.json](./157580-the-witcher-3-wild-hunt-new-quest-contract-skelliges-most-wanted.json) |
 | The Witcher 3: Wild Hunt - New Quest 'Fool's Gold' | 170450 | [170450-the-witcher-3-wild-hunt-new-quest-fools-gold.json](./170450-the-witcher-3-wild-hunt-new-quest-fools-gold.json) |
 | The Witcher 3: Wild Hunt - New Quest 'Where the Cat and Wolf Play...' | 170449 | [170449-the-witcher-3-wild-hunt-new-quest-where-the-cat-and-wolf-play.json](./170449-the-witcher-3-wild-hunt-new-quest-where-the-cat-and-wolf-play.json) |
-| The Witcher 3: Wild Hunt - Songs of the Past | 403150 | [403150-the-witcher-3-wild-hunt-songs-of-the-past.json](./403150-the-witcher-3-wild-hunt-songs-of-the-past.json) |
 | The Witcher 3: Wild Hunt + Dark Souls III | 141472 | [141472-the-witcher-3-wild-hunt-dark-souls-iii.json](./141472-the-witcher-3-wild-hunt-dark-souls-iii.json) |
 | The Witcher Battle Arena | 9689 | [9689-the-witcher-battle-arena.json](./9689-the-witcher-battle-arena.json) |
 | The Witcher Franchise Bundle | 154960 | [154960-the-witcher-franchise-bundle.json](./154960-the-witcher-franchise-bundle.json) |
