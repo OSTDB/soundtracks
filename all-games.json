@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T08:35:54.170Z",
-  "total_soundtracks": 4272,
+  "generated_at": "2026-12-21T08:45:57.355Z",
+  "total_soundtracks": 4273,
   "games": [
     {
       "igdb_id": 292844,
@@ -55876,6 +55876,20 @@
           "album_name": "Zet Zillions (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6W4R3Cy5Zxhdq7F2UkFvpe",
           "apple_music_url": "https://music.apple.com/us/album/zet-zillions-original-game-soundtrack/1762761690",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 401633,
+      "game_name": "Život Není Krásný: Poslední Exekuce",
+      "game_url": "https://ostdb.net/games/zivot-neni-krasny-posledni-exekuce",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27301f60d5d1e7cb674dbab9daa",
+      "albums": [
+        {
+          "album_name": "Život Není Krásný: Poslední Exekuce (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/35u2Nt1wPWojdYfSFHv0l8",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
