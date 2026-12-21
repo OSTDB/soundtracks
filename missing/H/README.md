@@ -533,6 +533,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half Past Fate: Romantic Distancing | 143589 | [143589-half-past-fate-romantic-distancing.json](./143589-half-past-fate-romantic-distancing.json) |
 | Half Past Impossible | 76292 | [76292-half-past-impossible.json](./76292-half-past-impossible.json) |
 | Half Plan | 301058 | [301058-half-plan.json](./301058-half-plan.json) |
+| Half Thawed | 437316 | [437316-half-thawed.json](./437316-half-thawed.json) |
 | Half Wing | 171667 | [171667-half-wing.json](./171667-half-wing.json) |
 | Half-A-Cado | 354953 | [354953-half-a-cado.json](./354953-half-a-cado.json) |
 | Half-Baked Girls | 151801 | [151801-half-baked-girls.json](./151801-half-baked-girls.json) |
@@ -1540,6 +1541,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hangcliff | 252598 | [252598-hangcliff.json](./252598-hangcliff.json) |
 | Hanger | 238858 | [238858-hanger.json](./238858-hanger.json) |
 | Hanger 2 | 340158 | [340158-hanger-2.json](./340158-hanger-2.json) |
+| Hanger University: School of Explosive Arts | 437312 | [437312-hanger-university-school-of-explosive-arts.json](./437312-hanger-university-school-of-explosive-arts.json) |
 | Hanger World | 32504 | [32504-hanger-world.json](./32504-hanger-world.json) |
 | Hangin' Off! | 409331 | [409331-hangin-off.json](./409331-hangin-off.json) |
 | Hanging Crosswords | 383338 | [383338-hanging-crosswords.json](./383338-hanging-crosswords.json) |
@@ -1936,6 +1938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy's Clocks | 207594 | [207594-happys-clocks.json](./207594-happys-clocks.json) |
 | Happy's Humble Burger Barn | 133612 | [133612-happys-humble-burger-barn.json](./133612-happys-humble-burger-barn.json) |
 | Happy's Humble Burger Farm | 140654 | [140654-happys-humble-burger-farm.json](./140654-happys-humble-burger-farm.json) |
+| HappyBirthdayOnline | 437310 | [437310-happybirthdayonline.json](./437310-happybirthdayonline.json) |
 | Happybluebear | 114454 | [114454-happybluebear.json](./114454-happybluebear.json) |
 | HappyBoxDodging | 104518 | [104518-happyboxdodging.json](./104518-happyboxdodging.json) |
 | Happyface | 68623 | [68623-happyface.json](./68623-happyface.json) |
@@ -9738,6 +9741,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow | 186257 | [186257-hollow.json](./186257-hollow.json) |
 | Hollow 2 | 116756 | [116756-hollow-2.json](./116756-hollow-2.json) |
 | Hollow Ascent | 370840 | [370840-hollow-ascent.json](./370840-hollow-ascent.json) |
+| Hollow Barrage | 437285 | [437285-hollow-barrage.json](./437285-hollow-barrage.json) |
 | Hollow Bequest | 386714 | [386714-hollow-bequest.json](./386714-hollow-bequest.json) |
 | Hollow Bliss | 90569 | [90569-hollow-bliss.json](./90569-hollow-bliss.json) |
 | Hollow Cocoon | 255114 | [255114-hollow-cocoon.json](./255114-hollow-cocoon.json) |
