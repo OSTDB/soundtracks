@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T20:55:55.193Z",
-  "total_soundtracks": 4289,
+  "generated_at": "2026-12-21T21:35:54.371Z",
+  "total_soundtracks": 4290,
   "games": [
     {
       "igdb_id": 292844,
@@ -7643,7 +7643,7 @@
         {
           "album_name": "Canvas of Thoughts (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30gXhk4lIyb8r2uY5NwWY5",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/canvas-of-thoughts-original-game-soundtrack/6793200960",
           "album_link_url": ""
         }
       ]
@@ -52854,6 +52854,20 @@
           "album_name": "Verho - Curse of Faces (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0UGvWFu59ICBhK9o1Ak7dL",
           "apple_music_url": "https://music.apple.com/us/album/verho-curse-of-faces-original-game-soundtrack/1869779728",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 399423,
+      "game_name": "Veritas Tales: Witch of the Dark Castle",
+      "game_url": "https://ostdb.net/games/veritas-tales-witch-of-the-dark-castle",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737f4416cf8eb3f5a2b85f2eb1",
+      "albums": [
+        {
+          "album_name": "Veritas Tales: Witch of the Dark Castle Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3luMyNmALHwP6Sc0hyjwEH",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
