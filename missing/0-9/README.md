@@ -160,8 +160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | [Untitled] | 261441 | [261441-untitled.json](./261441-untitled.json) |
 | [untitled] 2: chMonika's Revenge | 194691 | [194691-untitled-2-chmonikas-revenge.json](./194691-untitled-2-chmonikas-revenge.json) |
 | [Visible] | 381404 | [381404-visible.json](./381404-visible.json) |
-| [Visible] II | 404016 | [404016-visible-ii.json](./404016-visible-ii.json) |
-| [Visible] III | 404018 | [404018-visible-iii.json](./404018-visible-iii.json) |
 | [Vlast] | 399048 | [399048-vlast.json](./399048-vlast.json) |
 | {Undefined} | 159190 | [159190-undefined.json](./159190-undefined.json) |
 | @ Home Mate | 22467 | [22467-home-mate.json](./22467-home-mate.json) |
@@ -393,7 +391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1, 2 Blame! | 146107 | [146107-1-2-blame.json](./146107-1-2-blame.json) |
 | 1, 2, 3... Bruegel! | 118319 | [118319-1-2-3-bruegel.json](./118319-1-2-3-bruegel.json) |
 | 1,000,000 Zombies | 433733 | [433733-1-000-000-zombies.json](./433733-1-000-000-zombies.json) |
-| 1,000,000,000 Spells | 403530 | [403530-1-000-000-000-spells.json](./403530-1-000-000-000-spells.json) |
 | 1... 2... 3... Kick It!: Drop That Beat Like an Ugly Baby | 15938 | [15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json](./15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json) |
 | 1.5-Hour Community Build Project | 308481 | [308481-1-5-hour-community-build-project.json](./308481-1-5-hour-community-build-project.json) |
 | 1.96.9 All Update | 334940 | [334940-1-96-9-all-update.json](./334940-1-96-9-all-update.json) |
@@ -888,7 +885,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1000 of Single Stroke | 297641 | [297641-1000-of-single-stroke.json](./297641-1000-of-single-stroke.json) |
 | 1000 Princes | 323686 | [323686-1000-princes.json](./323686-1000-princes.json) |
 | 1000 Questions Quiz! National Flag | 317903 | [317903-1000-questions-quiz-national-flag.json](./317903-1000-questions-quiz-national-flag.json) |
-| 1000 Questions to Be Chosen by the Cat Lord | 404260 | [404260-1000-questions-to-be-chosen-by-the-cat-lord.json](./404260-1000-questions-to-be-chosen-by-the-cat-lord.json) |
 | 1000 Rogues | 244067 | [244067-1000-rogues.json](./244067-1000-rogues.json) |
 | 1000 Score: 2D Platformer | 389990 | [389990-1000-score-2d-platformer.json](./389990-1000-score-2d-platformer.json) |
 | 1000 Seconds | 301027 | [301027-1000-seconds.json](./301027-1000-seconds.json) |
@@ -2267,7 +2263,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Deep Space | 83269 | [83269-3-deep-space.json](./83269-3-deep-space.json) |
 | 3 Foot Ninja | 241472 | [241472-3-foot-ninja.json](./241472-3-foot-ninja.json) |
 | 3 Foot Ninja II | 323623 | [323623-3-foot-ninja-ii.json](./323623-3-foot-ninja-ii.json) |
-| 3 for 1 Value Pack: Volume #6 | 404517 | [404517-3-for-1-value-pack-volume-6.json](./404517-3-for-1-value-pack-volume-6.json) |
 | 3 Games in 1: Tak and the Power of Juju / SpongeBob SquarePants: SuperSponge / Rugrats: I Gotta Go Party | 82098 | [82098-3-games-in-1-tak-and-the-power-of-juju-spongebob-squarepants-supersponge-rugrats-i-gotta-go-party.json](./82098-3-games-in-1-tak-and-the-power-of-juju-spongebob-squarepants-supersponge-rugrats-i-gotta-go-party.json) |
 | 3 Geeks | 115242 | [115242-3-geeks.json](./115242-3-geeks.json) |
 | 3 Haikus a Little Guy Can Walk Around & Talk | 285163 | [285163-3-haikus-a-little-guy-can-walk-around-and-talk.json](./285163-3-haikus-a-little-guy-can-walk-around-and-talk.json) |
@@ -2712,7 +2707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Pinball Express | 97104 | [97104-3d-pinball-express.json](./97104-3d-pinball-express.json) |
 | 3D Pinball Hentai | 292717 | [292717-3d-pinball-hentai.json](./292717-3d-pinball-hentai.json) |
 | 3D Pinball Space Attack | 65061 | [65061-3d-pinball-space-attack.json](./65061-3d-pinball-space-attack.json) |
-| 3D Pinball: Space Cadet | 403520 | [403520-3d-pinball-space-cadet.json](./403520-3d-pinball-space-cadet.json) |
 | 3D Pinball: Space Cadet | 79247 | [79247-3d-pinball-space-cadet.json](./79247-3d-pinball-space-cadet.json) |
 | 3D Pinball: Space Cadet NDS | 307323 | [307323-3d-pinball-space-cadet-nds.json](./307323-3d-pinball-space-cadet-nds.json) |
 | 3D Pitfall | 92859 | [92859-3d-pitfall.json](./92859-3d-pitfall.json) |
@@ -3725,7 +3719,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8-BIT Yu-No's Great Adventure | 209737 | [209737-8-bit-yu-nos-great-adventure.json](./209737-8-bit-yu-nos-great-adventure.json) |
 | 8-bitBot | 377123 | [377123-8-bitbot.json](./377123-8-bitbot.json) |
 | 8-Colors Star Guardians + | 258599 | [258599-8-colors-star-guardians.json](./258599-8-colors-star-guardians.json) |
-| 8-gatsu 7-ka no Amayadori | 403956 | [403956-8-gatsu-7-ka-no-amayadori.json](./403956-8-gatsu-7-ka-no-amayadori.json) |
 | 8-Hour Workday | 399003 | [399003-8-hour-workday.json](./399003-8-hour-workday.json) |
 | 8-in-1 Games | 247011 | [247011-8-in-1-games.json](./247011-8-in-1-games.json) |
 | 8-man Iriguchi | 316664 | [316664-8-man-iriguchi.json](./316664-8-man-iriguchi.json) |
