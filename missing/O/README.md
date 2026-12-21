@@ -716,8 +716,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oddsparks: An Automation Adventure | 261144 | [261144-oddsparks-an-automation-adventure.json](./261144-oddsparks-an-automation-adventure.json) |
 | Oddsparks: An Automation Adventure - Animal Costumes Pack | 366853 | [366853-oddsparks-an-automation-adventure-animal-costumes-pack.json](./366853-oddsparks-an-automation-adventure-animal-costumes-pack.json) |
 | Oddsparks: An Automation Adventure - Coaster Rush | 385449 | [385449-oddsparks-an-automation-adventure-coaster-rush.json](./385449-oddsparks-an-automation-adventure-coaster-rush.json) |
-| Oddsparks: An Automation Adventure - Deluxe Edition | 403586 | [403586-oddsparks-an-automation-adventure-deluxe-edition.json](./403586-oddsparks-an-automation-adventure-deluxe-edition.json) |
-| Oddsparks: An Automation Adventure - Deluxe Upgrade | 403587 | [403587-oddsparks-an-automation-adventure-deluxe-upgrade.json](./403587-oddsparks-an-automation-adventure-deluxe-upgrade.json) |
 | Oddsparks: An Automation Adventure - Making Music | 365965 | [365965-oddsparks-an-automation-adventure-making-music.json](./365965-oddsparks-an-automation-adventure-making-music.json) |
 | Oddsparks: An Automation Adventure - Ultimate Edition | 402701 | [402701-oddsparks-an-automation-adventure-ultimate-edition.json](./402701-oddsparks-an-automation-adventure-ultimate-edition.json) |
 | Oddventure | 137646 | [137646-oddventure.json](./137646-oddventure.json) |
@@ -1031,7 +1029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office Lovers | 32319 | [32319-office-lovers.json](./32319-office-lovers.json) |
 | Office Madness 2: Corporation | 200026 | [200026-office-madness-2-corporation.json](./200026-office-madness-2-corporation.json) |
 | Office Management 101 | 60585 | [60585-office-management-101.json](./60585-office-management-101.json) |
-| Office Manager | 403785 | [403785-office-manager.json](./403785-office-manager.json) |
 | Office Masters | 127626 | [127626-office-masters.json](./127626-office-masters.json) |
 | Office Mayhem | 237104 | [237104-office-mayhem.json](./237104-office-mayhem.json) |
 | Office Nightmare | 302045 | [302045-office-nightmare.json](./302045-office-nightmare.json) |
@@ -1090,7 +1087,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Offline Games | 336389 | [336389-offline-games.json](./336389-offline-games.json) |
 | OffRoad | 85839 | [85839-offroad.json](./85839-offroad.json) |
 | Offroad Arcade | 389981 | [389981-offroad-arcade.json](./389981-offroad-arcade.json) |
-| Offroad Craft Runner 4x4 Simulator | 403747 | [403747-offroad-craft-runner-4x4-simulator.json](./403747-offroad-craft-runner-4x4-simulator.json) |
 | Offroad Delivery Service | 216979 | [216979-offroad-delivery-service.json](./216979-offroad-delivery-service.json) |
 | OffRoad Drive Desert | 90087 | [90087-offroad-drive-desert.json](./90087-offroad-drive-desert.json) |
 | Offroad Driving Simulator 4x4: Trucks & SUV Trophy | 147933 | [147933-offroad-driving-simulator-4x4-trucks-and-suv-trophy.json](./147933-offroad-driving-simulator-4x4-trucks-and-suv-trophy.json) |
@@ -1154,7 +1150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Offworld Trading Company: Scenario Toolkit | 154479 | [154479-offworld-trading-company-scenario-toolkit.json](./154479-offworld-trading-company-scenario-toolkit.json) |
 | Offworld Trading Company: The Europa Wager Expansion | 167926 | [167926-offworld-trading-company-the-europa-wager-expansion.json](./167926-offworld-trading-company-the-europa-wager-expansion.json) |
 | Offworld Trading Company: The Patron and the Patriot | 124817 | [124817-offworld-trading-company-the-patron-and-the-patriot.json](./124817-offworld-trading-company-the-patron-and-the-patriot.json) |
-| OfMiceAndMechs | 403893 | [403893-ofmiceandmechs.json](./403893-ofmiceandmechs.json) |
 | Oftalmogarden | 189176 | [189176-oftalmogarden.json](./189176-oftalmogarden.json) |
 | Ofuxë the Guardian of Nature | 291216 | [291216-ofuxe-the-guardian-of-nature.json](./291216-ofuxe-the-guardian-of-nature.json) |
 | Og Frog Fr | 376418 | [376418-og-frog-fr.json](./376418-og-frog-fr.json) |
@@ -1237,7 +1232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oh My Cooking Gun | 76276 | [76276-oh-my-cooking-gun.json](./76276-oh-my-cooking-gun.json) |
 | Oh My Dog | 362890 | [362890-oh-my-dog.json](./362890-oh-my-dog.json) |
 | Oh My Dollz | 351160 | [351160-oh-my-dollz.json](./351160-oh-my-dollz.json) |
-| Oh My Doug! | 403816 | [403816-oh-my-doug.json](./403816-oh-my-doug.json) |
 | Oh My Eggs | 302765 | [302765-oh-my-eggs.json](./302765-oh-my-eggs.json) |
 | Oh My Giraffe | 177204 | [177204-oh-my-giraffe.json](./177204-oh-my-giraffe.json) |
 | Oh My Goat | 51172 | [51172-oh-my-goat.json](./51172-oh-my-goat.json) |
@@ -2081,7 +2075,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omusubikororin Kurenai | 359120 | [359120-omusubikororin-kurenai.json](./359120-omusubikororin-kurenai.json) |
 | Omut | 317184 | [317184-omut.json](./317184-omut.json) |
 | Omvorm | 109494 | [109494-omvorm.json](./109494-omvorm.json) |
-| Omvros | 404187 | [404187-omvros.json](./404187-omvros.json) |
 | On & Off | 412468 | [412468-on-and-off.json](./412468-on-and-off.json) |
 | On & Off Racing | 356302 | [356302-on-and-off-racing.json](./356302-on-and-off-racing.json) |
 | On a Cloudy Day | 266052 | [266052-on-a-cloudy-day.json](./266052-on-a-cloudy-day.json) |
@@ -2195,8 +2188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On-Court Tennis | 26244 | [26244-on-court-tennis.json](./26244-on-court-tennis.json) |
 | On-looker | 129203 | [129203-on-looker.json](./129203-on-looker.json) |
 | On-Together | 347835 | [347835-on-together.json](./347835-on-together.json) |
-| On-Together: Summer Studies | 404484 | [404484-on-together-summer-studies.json](./404484-on-together-summer-studies.json) |
-| On-Together: Summer Update | 404483 | [404483-on-together-summer-update.json](./404483-on-together-summer-update.json) |
 | On.Off | 178822 | [178822-on-off.json](./178822-on-off.json) |
 | On/off | 217798 | [217798-on-off.json](./217798-on-off.json) |
 | Ona-Ken! International | 113315 | [113315-ona-ken-international.json](./113315-ona-ken-international.json) |
@@ -2656,7 +2647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One of the Victims | 195100 | [195100-one-of-the-victims.json](./195100-one-of-the-victims.json) |
 | One of Them | 306088 | [306088-one-of-them.json](./306088-one-of-them.json) |
 | One of These People is a Vampire | 184663 | [184663-one-of-these-people-is-a-vampire.json](./184663-one-of-these-people-is-a-vampire.json) |
-| One of Us | 403863 | [403863-one-of-us.json](./403863-one-of-us.json) |
 | One On One | 295981 | [295981-one-on-one.json](./295981-one-on-one.json) |
 | One on One: Dr. J vs. Larry Bird | 69833 | [69833-one-on-one-dr-j-vs-larry-bird.json](./69833-one-on-one-dr-j-vs-larry-bird.json) |
 | One Paradox | 341507 | [341507-one-paradox.json](./341507-one-paradox.json) |
@@ -3051,7 +3041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OneShot: World Machine Edition | 200905 | [200905-oneshot-world-machine-edition.json](./200905-oneshot-world-machine-edition.json) |
 | OneShotRogue | 197281 | [197281-oneshotrogue.json](./197281-oneshotrogue.json) |
 | Onesimus: A Quest for Freedom | 68971 | [68971-onesimus-a-quest-for-freedom.json](./68971-onesimus-a-quest-for-freedom.json) |
-| OneStarHotel | 404630 | [404630-onestarhotel.json](./404630-onestarhotel.json) |
 | OneState | 291920 | [291920-onestate.json](./291920-onestate.json) |
 | Onet 3D | 231921 | [231921-onet-3d.json](./231921-onet-3d.json) |
 | OneTale | 335690 | [335690-onetale.json](./335690-onetale.json) |
@@ -3137,7 +3126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onimusha Tactics | 6526 | [6526-onimusha-tactics.json](./6526-onimusha-tactics.json) |
 | Onimusha: Blade Warriors | 10551 | [10551-onimusha-blade-warriors.json](./10551-onimusha-blade-warriors.json) |
 | Onimusha: Dawn of Dreams | 11759 | [11759-onimusha-dawn-of-dreams.json](./11759-onimusha-dawn-of-dreams.json) |
-| Onimusha: Dawn of Dreams | 404056 | [404056-onimusha-dawn-of-dreams.json](./404056-onimusha-dawn-of-dreams.json) |
 | Onimusha: Warlords | 5845 | [5845-onimusha-warlords.json](./5845-onimusha-warlords.json) |
 | Onimusha: Warlords - Genma Seal Box | 294703 | [294703-onimusha-warlords-genma-seal-box.json](./294703-onimusha-warlords-genma-seal-box.json) |
 | Onimusha: Way of the Sword | 325602 | [325602-onimusha-way-of-the-sword.json](./325602-onimusha-way-of-the-sword.json) |
@@ -4034,7 +4022,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orb Tour | 169496 | [169496-orb-tour.json](./169496-orb-tour.json) |
 | Orb Tower | 331951 | [331951-orb-tower.json](./331951-orb-tower.json) |
 | Orb-3D | 48191 | [48191-orb-3d.json](./48191-orb-3d.json) |
-| Orb.Farm | 403679 | [403679-orb-farm.json](./403679-orb-farm.json) |
 | Orb's Betrayal | 271732 | [271732-orbs-betrayal.json](./271732-orbs-betrayal.json) |
 | Orba | 391987 | [391987-orba.json](./391987-orba.json) |
 | Orbals | 145437 | [145437-orbals.json](./145437-orbals.json) |
@@ -4091,7 +4078,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbit: Satellite Defense | 83942 | [83942-orbit-satellite-defense.json](./83942-orbit-satellite-defense.json) |
 | Orbit: Twin Lanes | 435872 | [435872-orbit-twin-lanes.json](./435872-orbit-twin-lanes.json) |
 | Orbit.Industries | 194457 | [194457-orbit-industries.json](./194457-orbit-industries.json) |
-| Orbita | 404659 | [404659-orbita.json](./404659-orbita.json) |
 | Orbital | 208895 | [208895-orbital.json](./208895-orbital.json) |
 | Orbital | 378679 | [378679-orbital.json](./378679-orbital.json) |
 | Orbital | 436240 | [436240-orbital.json](./436240-orbital.json) |
@@ -4118,7 +4104,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbital Defense Force | 267042 | [267042-orbital-defense-force.json](./267042-orbital-defense-force.json) |
 | Orbital Descent | 339275 | [339275-orbital-descent.json](./339275-orbital-descent.json) |
 | Orbital Dogfight VR | 117661 | [117661-orbital-dogfight-vr.json](./117661-orbital-dogfight-vr.json) |
-| Orbital Drift | 403954 | [403954-orbital-drift.json](./403954-orbital-drift.json) |
 | Orbital Drop Shipping | 257919 | [257919-orbital-drop-shipping.json](./257919-orbital-drop-shipping.json) |
 | Orbital Frenzy | 376452 | [376452-orbital-frenzy.json](./376452-orbital-frenzy.json) |
 | Orbital HD | 175574 | [175574-orbital-hd.json](./175574-orbital-hd.json) |
@@ -4150,7 +4135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbiterrion | 153359 | [153359-orbiterrion.json](./153359-orbiterrion.json) |
 | Orbitmine | 398502 | [398502-orbitmine.json](./398502-orbitmine.json) |
 | Orbitous | 362383 | [362383-orbitous.json](./362383-orbitous.json) |
-| OrbiTower | 404603 | [404603-orbitower.json](./404603-orbitower.json) |
 | Orbitron | 120146 | [120146-orbitron.json](./120146-orbitron.json) |
 | Orbitron | 59601 | [59601-orbitron.json](./59601-orbitron.json) |
 | Orbitron: Revolution | 54264 | [54264-orbitron-revolution.json](./54264-orbitron-revolution.json) |
@@ -4492,7 +4476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Origin of Destiny: Crimson Awakening | 33351 | [33351-origin-of-destiny-crimson-awakening.json](./33351-origin-of-destiny-crimson-awakening.json) |
 | Origin of Digital | 104557 | [104557-origin-of-digital.json](./104557-origin-of-digital.json) |
 | Origin of Storms | 276981 | [276981-origin-of-storms.json](./276981-origin-of-storms.json) |
-| Origin of the Magic Book | 404363 | [404363-origin-of-the-magic-book.json](./404363-origin-of-the-magic-book.json) |
 | Origin Online | 139279 | [139279-origin-online.json](./139279-origin-online.json) |
 | Origin Unknown | 247859 | [247859-origin-unknown.json](./247859-origin-unknown.json) |
 | Original | 117226 | [117226-original.json](./117226-original.json) |
@@ -4567,9 +4550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orn: The Tiny Forest Sprite | 55393 | [55393-orn-the-tiny-forest-sprite.json](./55393-orn-the-tiny-forest-sprite.json) |
 | Orna | 105733 | [105733-orna.json](./105733-orna.json) |
 | Ornament Express | 234214 | [234214-ornament-express.json](./234214-ornament-express.json) |
-| Ornament Tower | 404393 | [404393-ornament-tower.json](./404393-ornament-tower.json) |
 | Ornamental | 230739 | [230739-ornamental.json](./230739-ornamental.json) |
-| Ornélia | 403776 | [403776-ornelia.json](./403776-ornelia.json) |
 | Oroboro | 311203 | [311203-oroboro.json](./311203-oroboro.json) |
 | Oroboros | 223259 | [223259-oroboros.json](./223259-oroboros.json) |
 | Oroboros Square | 340821 | [340821-oroboros-square.json](./340821-oroboros-square.json) |
@@ -5422,7 +5403,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outback Defender | 74842 | [74842-outback-defender.json](./74842-outback-defender.json) |
 | Outback Joey | 281554 | [281554-outback-joey.json](./281554-outback-joey.json) |
 | Outback Pet Rescue 3D | 85321 | [85321-outback-pet-rescue-3d.json](./85321-outback-pet-rescue-3d.json) |
-| Outblast | 403928 | [403928-outblast.json](./403928-outblast.json) |
 | Outbound | 286869 | [286869-outbound.json](./286869-outbound.json) |
 | Outbound: School Bus Adventures | 401492 | [401492-outbound-school-bus-adventures.json](./401492-outbound-school-bus-adventures.json) |
 | Outbraking | 188883 | [188883-outbraking.json](./188883-outbraking.json) |
@@ -5778,7 +5758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OutRunners | 39574 | [39574-outrunners.json](./39574-outrunners.json) |
 | Outsanity | 343304 | [343304-outsanity.json](./343304-outsanity.json) |
 | Outscore | 182529 | [182529-outscore.json](./182529-outscore.json) |
-| Outscratched | 404375 | [404375-outscratched.json](./404375-outscratched.json) |
 | Outset | 143949 | [143949-outset.json](./143949-outset.json) |
 | Outshine | 192359 | [192359-outshine.json](./192359-outshine.json) |
 | Outside | 339895 | [339895-outside.json](./339895-outside.json) |
@@ -5806,7 +5785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outsiders | 230663 | [230663-outsiders.json](./230663-outsiders.json) |
 | Outsiders | 325982 | [325982-outsiders.json](./325982-outsiders.json) |
 | Outsiders | 391871 | [391871-outsiders.json](./391871-outsiders.json) |
-| Outsiders & Insiders | 404024 | [404024-outsiders-and-insiders.json](./404024-outsiders-and-insiders.json) |
 | Outskirts | 55219 | [55219-outskirts.json](./55219-outskirts.json) |
 | Outsmart! | 183393 | [183393-outsmart.json](./183393-outsmart.json) |
 | Outsourcing: IT company simulator | 166864 | [166864-outsourcing-it-company-simulator.json](./166864-outsourcing-it-company-simulator.json) |
@@ -5918,7 +5896,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overall The Ball | 303711 | [303711-overall-the-ball.json](./303711-overall-the-ball.json) |
 | Overball | 208899 | [208899-overball.json](./208899-overball.json) |
 | Overbeast | 247169 | [247169-overbeast.json](./247169-overbeast.json) |
-| Overbit | 403881 | [403881-overbit.json](./403881-overbit.json) |
 | OverBite | 184753 | [184753-overbite.json](./184753-overbite.json) |
 | OverBlood | 19999 | [19999-overblood.json](./19999-overblood.json) |
 | OverBlood 2 | 20000 | [20000-overblood-2.json](./20000-overblood-2.json) |
@@ -6188,7 +6165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overtime Heroes Exit 8 | 310729 | [310729-overtime-heroes-exit-8.json](./310729-overtime-heroes-exit-8.json) |
 | Overtime Pay | 333261 | [333261-overtime-pay.json](./333261-overtime-pay.json) |
 | Overtime Syndrome: A Late Night Shift Story | 385984 | [385984-overtime-syndrome-a-late-night-shift-story.json](./385984-overtime-syndrome-a-late-night-shift-story.json) |
-| Overtime: Paper Trail | 404426 | [404426-overtime-paper-trail.json](./404426-overtime-paper-trail.json) |
 | Overtop | 212580 | [212580-overtop.json](./212580-overtop.json) |
 | Overtrick | 379623 | [379623-overtrick.json](./379623-overtrick.json) |
 | OverTrip | 307818 | [307818-overtrip.json](./307818-overtrip.json) |
@@ -6343,7 +6319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oxygen Cocktail | 249275 | [249275-oxygen-cocktail.json](./249275-oxygen-cocktail.json) |
 | Oxygen Not Included | 19542 | [19542-oxygen-not-included.json](./19542-oxygen-not-included.json) |
 | Oxygen Not Included: Spaced Out! | 145292 | [145292-oxygen-not-included-spaced-out.json](./145292-oxygen-not-included-spaced-out.json) |
-| Oxygen Not Included: The Aquatic Planet Pack | 404459 | [404459-oxygen-not-included-the-aquatic-planet-pack.json](./404459-oxygen-not-included-the-aquatic-planet-pack.json) |
 | Oxygen Not Included: The Frosty Planet Pack | 310683 | [310683-oxygen-not-included-the-frosty-planet-pack.json](./310683-oxygen-not-included-the-frosty-planet-pack.json) |
 | Oxyjet | 112811 | [112811-oxyjet.json](./112811-oxyjet.json) |
 | Oxytone | 267287 | [267287-oxytone.json](./267287-oxytone.json) |
