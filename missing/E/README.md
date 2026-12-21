@@ -7441,6 +7441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everhood: Eternity Edition | 267154 | [267154-everhood-eternity-edition.json](./267154-everhood-eternity-edition.json) |
 | Evering | 182386 | [182386-evering.json](./182386-evering.json) |
 | Everise | 388980 | [388980-everise.json](./388980-everise.json) |
+| Everlamp | 437194 | [437194-everlamp.json](./437194-everlamp.json) |
 | Everland | 38669 | [38669-everland.json](./38669-everland.json) |
 | Everlands | 200130 | [200130-everlands.json](./200130-everlands.json) |
 | Everlast | 210416 | [210416-everlast.json](./210416-everlast.json) |
