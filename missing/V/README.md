@@ -274,6 +274,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valand | 208814 | [208814-valand.json](./208814-valand.json) |
 | Valar | 124451 | [124451-valar.json](./124451-valar.json) |
 | Valbrace | 318603 | [318603-valbrace.json](./318603-valbrace.json) |
+| Valbruma | 436497 | [436497-valbruma.json](./436497-valbruma.json) |
 | Valcarta: Rise of the Demon | 32887 | [32887-valcarta-rise-of-the-demon.json](./32887-valcarta-rise-of-the-demon.json) |
 | Valdamour | 264531 | [264531-valdamour.json](./264531-valdamour.json) |
 | Valden Saga | 250694 | [250694-valden-saga.json](./250694-valden-saga.json) |
@@ -297,7 +298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valentine Disaster | 184893 | [184893-valentine-disaster.json](./184893-valentine-disaster.json) |
 | Valentine for Futureless Butterfly | 396031 | [396031-valentine-for-futureless-butterfly.json](./396031-valentine-for-futureless-butterfly.json) |
 | Valentine Revolution | 339057 | [339057-valentine-revolution.json](./339057-valentine-revolution.json) |
-| Valentine's Day Bikini Femdom | 400903 | [400903-valentines-day-bikini-femdom.json](./400903-valentines-day-bikini-femdom.json) |
 | Valentine's Day Griddlers | 181073 | [181073-valentines-day-griddlers.json](./181073-valentines-day-griddlers.json) |
 | Valentine's Day Griddlers 2 | 199333 | [199333-valentines-day-griddlers-2.json](./199333-valentines-day-griddlers-2.json) |
 | Valentine's Day Virus | 214967 | [214967-valentines-day-virus.json](./214967-valentines-day-virus.json) |
@@ -599,7 +599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valyria Tear | 60586 | [60586-valyria-tear.json](./60586-valyria-tear.json) |
 | Valz | 114155 | [114155-valz.json](./114155-valz.json) |
 | Valzar | 34391 | [34391-valzar.json](./34391-valzar.json) |
-| Vambina | 401260 | [401260-vambina.json](./401260-vambina.json) |
 | Vambrace: Cold Soul | 111253 | [111253-vambrace-cold-soul.json](./111253-vambrace-cold-soul.json) |
 | Vambrace: Dungeon Monarch | 294339 | [294339-vambrace-dungeon-monarch.json](./294339-vambrace-dungeon-monarch.json) |
 | Vamp Night | 148918 | [148918-vamp-night.json](./148918-vamp-night.json) |
@@ -660,7 +659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Legends: The True Story of Kisilova - Collector’s Edition | 228249 | [228249-vampire-legends-the-true-story-of-kisilova-collector-s-edition.json](./228249-vampire-legends-the-true-story-of-kisilova-collector-s-edition.json) |
 | Vampire Legends: The Untold Story of Elizabeth Bathory | 94793 | [94793-vampire-legends-the-untold-story-of-elizabeth-bathory.json](./94793-vampire-legends-the-untold-story-of-elizabeth-bathory.json) |
 | Vampire Legends: The Untold Story of Elizabeth Bathory - Collector's Edition | 228250 | [228250-vampire-legends-the-untold-story-of-elizabeth-bathory-collectors-edition.json](./228250-vampire-legends-the-untold-story-of-elizabeth-bathory-collectors-edition.json) |
-| Vampire Lollipop | 401004 | [401004-vampire-lollipop.json](./401004-vampire-lollipop.json) |
 | Vampire Love | 268661 | [268661-vampire-love.json](./268661-vampire-love.json) |
 | Vampire Mansion | 260463 | [260463-vampire-mansion.json](./260463-vampire-mansion.json) |
 | Vampire Martina-Bloody Day 228 | 124222 | [124222-vampire-martina-bloody-day-228.json](./124222-vampire-martina-bloody-day-228.json) |
@@ -790,9 +788,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampires vs. Mechas | 334376 | [334376-vampires-vs-mechas.json](./334376-vampires-vs-mechas.json) |
 | Vampires vs. Zombies | 53933 | [53933-vampires-vs-zombies.json](./53933-vampires-vs-zombies.json) |
 | Vampires: Bloodlord Rising | 278348 | [278348-vampires-bloodlord-rising.json](./278348-vampires-bloodlord-rising.json) |
-| Vampires: Bloodlord Rising - Moonweaver's Edition | 401971 | [401971-vampires-bloodlord-rising-moonweavers-edition.json](./401971-vampires-bloodlord-rising-moonweavers-edition.json) |
-| Vampires: Bloodlord Rising - Moonweaver's Pack | 401970 | [401970-vampires-bloodlord-rising-moonweavers-pack.json](./401970-vampires-bloodlord-rising-moonweavers-pack.json) |
-| Vampires: Bloodlord Rising - Ultimate Edition | 401969 | [401969-vampires-bloodlord-rising-ultimate-edition.json](./401969-vampires-bloodlord-rising-ultimate-edition.json) |
 | Vampires: Bloodlust | 68009 | [68009-vampires-bloodlust.json](./68009-vampires-bloodlust.json) |
 | Vampires: Guide Them to Safety! | 17945 | [17945-vampires-guide-them-to-safety.json](./17945-vampires-guide-them-to-safety.json) |
 | Vampires: The New Birth | 184778 | [184778-vampires-the-new-birth.json](./184778-vampires-the-new-birth.json) |
@@ -1204,7 +1199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vectron | 18647 | [18647-vectron.json](./18647-vectron.json) |
 | Vectron | 287572 | [287572-vectron.json](./287572-vectron.json) |
 | Vectron | 295639 | [295639-vectron.json](./295639-vectron.json) |
-| Vectronic | 401501 | [401501-vectronic.json](./401501-vectronic.json) |
 | Vecxis | 59058 | [59058-vecxis.json](./59058-vecxis.json) |
 | Ved | 126673 | [126673-ved.json](./126673-ved.json) |
 | Ved: Journey Beyond the Cube | 346240 | [346240-ved-journey-beyond-the-cube.json](./346240-ved-journey-beyond-the-cube.json) |
@@ -1222,7 +1216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veera | 434447 | [434447-veera.json](./434447-veera.json) |
 | Veg Out Crew | 158357 | [158357-veg-out-crew.json](./158357-veg-out-crew.json) |
 | Veg out Crew FPS | 211890 | [211890-veg-out-crew-fps.json](./211890-veg-out-crew-fps.json) |
-| Veg Slop | 401955 | [401955-veg-slop.json](./401955-veg-slop.json) |
 | Vega | 231107 | [231107-vega.json](./231107-vega.json) |
 | Vega | 235272 | [235272-vega.json](./235272-vega.json) |
 | Vega Conflict | 23627 | [23627-vega-conflict.json](./23627-vega-conflict.json) |
@@ -1492,7 +1485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vending Machine Simulator 2025 | 366225 | [366225-vending-machine-simulator-2025.json](./366225-vending-machine-simulator-2025.json) |
 | Vending Mayhem | 276737 | [276737-vending-mayhem.json](./276737-vending-mayhem.json) |
 | Vendir: Plague of Lies | 190212 | [190212-vendir-plague-of-lies.json](./190212-vendir-plague-of-lies.json) |
-| Vendir: Plague of Lies + Vampire's Fall: Origins | 401942 | [401942-vendir-plague-of-lies-vampires-fall-origins.json](./401942-vendir-plague-of-lies-vampires-fall-origins.json) |
 | Vendrán las aves | 329630 | [329630-vendran-las-aves.json](./329630-vendran-las-aves.json) |
 | Veneficium | 144539 | [144539-veneficium.json](./144539-veneficium.json) |
 | Veneficium | 162952 | [162952-veneficium.json](./162952-veneficium.json) |
@@ -3460,7 +3452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voice Quest | 258756 | [258756-voice-quest.json](./258756-voice-quest.json) |
 | Voice: Legacy of Hale | 253815 | [253815-voice-legacy-of-hale.json](./253815-voice-legacy-of-hale.json) |
 | VoiceActress | 275158 | [275158-voiceactress.json](./275158-voiceactress.json) |
-| VoiceATC Simulator | 401763 | [401763-voiceatc-simulator.json](./401763-voiceatc-simulator.json) |
 | Voiceless | 288482 | [288482-voiceless.json](./288482-voiceless.json) |
 | Voiceless Elegy | 382175 | [382175-voiceless-elegy.json](./382175-voiceless-elegy.json) |
 | Voicemail: Laura | 383074 | [383074-voicemail-laura.json](./383074-voicemail-laura.json) |
@@ -3799,7 +3790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voltage Drop | 110665 | [110665-voltage-drop.json](./110665-voltage-drop.json) |
 | Voltage Fighter Gowcaizer | 39590 | [39590-voltage-fighter-gowcaizer.json](./39590-voltage-fighter-gowcaizer.json) |
 | Voltage High Society | 208420 | [208420-voltage-high-society.json](./208420-voltage-high-society.json) |
-| Voltage Vamp | 401927 | [401927-voltage-vamp.json](./401927-voltage-vamp.json) |
 | Voltage Veil | 435248 | [435248-voltage-veil.json](./435248-voltage-veil.json) |
 | Voltage: Episode 2 | 170303 | [170303-voltage-episode-2.json](./170303-voltage-episode-2.json) |
 | Voltage: Super Retro | 170188 | [170188-voltage-super-retro.json](./170188-voltage-super-retro.json) |
@@ -4063,7 +4053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voyeur Sex Toons | 297932 | [297932-voyeur-sex-toons.json](./297932-voyeur-sex-toons.json) |
 | Voyeur Villa: Harem Manager | 296654 | [296654-voyeur-villa-harem-manager.json](./296654-voyeur-villa-harem-manager.json) |
 | Voyna | 224781 | [224781-voyna.json](./224781-voyna.json) |
-| VP Voyage | 401517 | [401517-vp-voyage.json](./401517-vp-voyage.json) |
 | VPet-Simulator | 292021 | [292021-vpet-simulator.json](./292021-vpet-simulator.json) |
 | VPet: Pancake Cat Skin package | 294798 | [294798-vpet-pancake-cat-skin-package.json](./294798-vpet-pancake-cat-skin-package.json) |
 | VPetlings | 395580 | [395580-vpetlings.json](./395580-vpetlings.json) |
@@ -4605,7 +4594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VVVV | 225771 | [225771-vvvv.json](./225771-vvvv.json) |
 | VVVVK: Rogue Vampire Hunter | 209017 | [209017-vvvvk-rogue-vampire-hunter.json](./209017-vvvvk-rogue-vampire-hunter.json) |
 | VVVVV | 128234 | [128234-vvvvv.json](./128234-vvvvv.json) |
-| VVVVV | 400927 | [400927-vvvvv.json](./400927-vvvvv.json) |
 | VVVVVV | 1990 | [1990-vvvvvv.json](./1990-vvvvvv.json) |
 | VVVVVV: The Depths | 360473 | [360473-vvvvvv-the-depths.json](./360473-vvvvvv-the-depths.json) |
 | VWisher | 382168 | [382168-vwisher.json](./382168-vwisher.json) |
