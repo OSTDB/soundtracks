@@ -553,6 +553,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I See Your Pain | 52253 | [52253-i-see-your-pain.json](./52253-i-see-your-pain.json) |
 | I Seek! Where is "Picto"-san? | 280584 | [280584-i-seek-where-is-picto-san.json](./280584-i-seek-where-is-picto-san.json) |
 | I Sell Lemonade | 373996 | [373996-i-sell-lemonade.json](./373996-i-sell-lemonade.json) |
+| I Shall Seek Immortality | 436678 | [436678-i-shall-seek-immortality.json](./436678-i-shall-seek-immortality.json) |
 | I Shouldn’t Have Drawn That! | 382713 | [382713-i-shouldn-t-have-drawn-that.json](./382713-i-shouldn-t-have-drawn-that.json) |
 | I Slay Zombies: VR Shooter | 174343 | [174343-i-slay-zombies-vr-shooter.json](./174343-i-slay-zombies-vr-shooter.json) |
 | I Spoke to God | 176143 | [176143-i-spoke-to-god.json](./176143-i-spoke-to-god.json) |
