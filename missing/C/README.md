@@ -3012,6 +3012,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cargo 19 | 325632 | [325632-cargo-19.json](./325632-cargo-19.json) |
 | Cargo Ahoy | 434092 | [434092-cargo-ahoy.json](./434092-cargo-ahoy.json) |
 | Cargo Bay Deluxe | 92799 | [92799-cargo-bay-deluxe.json](./92799-cargo-bay-deluxe.json) |
+| Cargo Boats | 437224 | [437224-cargo-boats.json](./437224-cargo-boats.json) |
 | Cargo Breach | 372575 | [372575-cargo-breach.json](./372575-cargo-breach.json) |
 | Cargo Breach | 72511 | [72511-cargo-breach.json](./72511-cargo-breach.json) |
 | Cargo Bridge | 233767 | [233767-cargo-bridge.json](./233767-cargo-bridge.json) |
@@ -4607,6 +4608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat World | 201988 | [201988-cat-world.json](./201988-cat-world.json) |
 | Cat-a-strophic | 354914 | [354914-cat-a-strophic.json](./354914-cat-a-strophic.json) |
 | Cat-aclysm | 251948 | [251948-cat-aclysm.json](./251948-cat-aclysm.json) |
+| Cat-astrophe | 437191 | [437191-cat-astrophe.json](./437191-cat-astrophe.json) |
 | Cat-Astrophy | 318082 | [318082-cat-astrophy.json](./318082-cat-astrophy.json) |
 | Cat-Car Mission | 359421 | [359421-cat-car-mission.json](./359421-cat-car-mission.json) |
 | Cat-Like Concentration | 276721 | [276721-cat-like-concentration.json](./276721-cat-like-concentration.json) |
@@ -8300,6 +8302,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chipmunk's Adventures | 139712 | [139712-chipmunks-adventures.json](./139712-chipmunks-adventures.json) |
 | Chipped | 329313 | [329313-chipped.json](./329313-chipped.json) |
 | Chipper & Sons Lumber Co. | 59984 | [59984-chipper-and-sons-lumber-co.json](./59984-chipper-and-sons-lumber-co.json) |
+| Chipper Boss | 437208 | [437208-chipper-boss.json](./437208-chipper-boss.json) |
 | Chippy & Noppo | 240228 | [240228-chippy-and-noppo.json](./240228-chippy-and-noppo.json) |
 | Chippy's Escape from Seaberry Keep | 224681 | [224681-chippys-escape-from-seaberry-keep.json](./224681-chippys-escape-from-seaberry-keep.json) |
 | Chippy's Stash | 336877 | [336877-chippys-stash.json](./336877-chippys-stash.json) |
@@ -8966,6 +8969,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Town: Passion House | 207795 | [207795-christmas-town-passion-house.json](./207795-christmas-town-passion-house.json) |
 | Christmas Tree Decorating Simulator | 324993 | [324993-christmas-tree-decorating-simulator.json](./324993-christmas-tree-decorating-simulator.json) |
 | Christmas Tree Decorator | 323445 | [323445-christmas-tree-decorator.json](./323445-christmas-tree-decorator.json) |
+| Christmas Tree Simulator | 437189 | [437189-christmas-tree-simulator.json](./437189-christmas-tree-simulator.json) |
 | Christmas Tree: Holiday Decorate Simulator | 330236 | [330236-christmas-tree-holiday-decorate-simulator.json](./330236-christmas-tree-holiday-decorate-simulator.json) |
 | Christmas with Freddy's | 239286 | [239286-christmas-with-freddys.json](./239286-christmas-with-freddys.json) |
 | Christmas With My Family: Jigsaw Puzzle | 384063 | [384063-christmas-with-my-family-jigsaw-puzzle.json](./384063-christmas-with-my-family-jigsaw-puzzle.json) |
@@ -9362,6 +9366,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chubmen's Strange Case File: Chapter of Corridor | 163242 | [163242-chubmens-strange-case-file-chapter-of-corridor.json](./163242-chubmens-strange-case-file-chapter-of-corridor.json) |
 | Chuchel | 57263 | [57263-chuchel.json](./57263-chuchel.json) |
 | Chuchel: Cherry Edition | 124964 | [124964-chuchel-cherry-edition.json](./124964-chuchel-cherry-edition.json) |
+| Chucho | 437232 | [437232-chucho.json](./437232-chucho.json) |
 | ChuChu Pancake | 346344 | [346344-chuchu-pancake.json](./346344-chuchu-pancake.json) |
 | ChuChu Rocket! | 6347 | [6347-chuchu-rocket.json](./6347-chuchu-rocket.json) |
 | ChuChu Rocket! Universe | 122316 | [122316-chuchu-rocket-universe.json](./122316-chuchu-rocket-universe.json) |
@@ -20155,6 +20160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crypto Girls: SexCoin | 175796 | [175796-crypto-girls-sexcoin.json](./175796-crypto-girls-sexcoin.json) |
 | Crypto Hex | 18557 | [18557-crypto-hex.json](./18557-crypto-hex.json) |
 | Crypto Is Dead | 159138 | [159138-crypto-is-dead.json](./159138-crypto-is-dead.json) |
+| Crypto Market Rivals | 437190 | [437190-crypto-market-rivals.json](./437190-crypto-market-rivals.json) |
 | Crypto Miner Tycoon Simulator | 191122 | [191122-crypto-miner-tycoon-simulator.json](./191122-crypto-miner-tycoon-simulator.json) |
 | Crypto Mining | 358295 | [358295-crypto-mining.json](./358295-crypto-mining.json) |
 | Crypto Mining Simulator | 146434 | [146434-crypto-mining-simulator.json](./146434-crypto-mining-simulator.json) |
