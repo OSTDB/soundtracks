@@ -32636,7 +32636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summit: Virtual Pro-Wrestling Gamma | 259200 | [259200-summit-virtual-pro-wrestling-gamma.json](./259200-summit-virtual-pro-wrestling-gamma.json) |
 | SummitX 2 | 200267 | [200267-summitx-2.json](./200267-summitx-2.json) |
 | Summon | 263754 | [263754-summon.json](./263754-summon.json) |
-| Summon a Sweetheart | 400605 | [400605-summon-a-sweetheart.json](./400605-summon-a-sweetheart.json) |
 | Summon And Fusion | 392524 | [392524-summon-and-fusion.json](./392524-summon-and-fusion.json) |
 | Summon Dragons 2 | 287453 | [287453-summon-dragons-2.json](./287453-summon-dragons-2.json) |
 | Summon Elemental | 223402 | [223402-summon-elemental.json](./223402-summon-elemental.json) |
