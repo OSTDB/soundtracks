@@ -93,7 +93,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oak Beats | 306754 | [306754-oak-beats.json](./306754-oak-beats.json) |
 | Oak Defenders | 183514 | [183514-oak-defenders.json](./183514-oak-defenders.json) |
 | Oak Hill | 219043 | [219043-oak-hill.json](./219043-oak-hill.json) |
-| Oak Quercana | 401479 | [401479-oak-quercana.json](./401479-oak-quercana.json) |
 | Oakbound Quest | 379316 | [379316-oakbound-quest.json](./379316-oakbound-quest.json) |
 | Oaken Tower | 345143 | [345143-oaken-tower.json](./345143-oaken-tower.json) |
 | Oakenfold | 163742 | [163742-oakenfold.json](./163742-oakenfold.json) |
@@ -297,7 +296,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscurity | 99661 | [99661-obscurity.json](./99661-obscurity.json) |
 | Obscurity: Unknown Threat | 194240 | [194240-obscurity-unknown-threat.json](./194240-obscurity-unknown-threat.json) |
 | Obscurium | 371409 | [371409-obscurium.json](./371409-obscurium.json) |
-| Obscurium | 401700 | [401700-obscurium.json](./401700-obscurium.json) |
 | Obscurum | 276184 | [276184-obscurum.json](./276184-obscurum.json) |
 | Obscury: The Last | 150846 | [150846-obscury-the-last.json](./150846-obscury-the-last.json) |
 | Observa | 386168 | [386168-observa.json](./386168-observa.json) |
@@ -308,7 +306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Observation Daruma Log | 400262 | [400262-observation-daruma-log.json](./400262-observation-daruma-log.json) |
 | Observatory: A VR Variety Pack | 19062 | [19062-observatory-a-vr-variety-pack.json](./19062-observatory-a-vr-variety-pack.json) |
 | Observe | 285619 | [285619-observe.json](./285619-observe.json) |
-| Observe | 401918 | [401918-observe.json](./401918-observe.json) |
 | Observe and Report | 297168 | [297168-observe-and-report.json](./297168-observe-and-report.json) |
 | Observer | 19545 | [19545-observer.json](./19545-observer.json) |
 | Observer | 265130 | [265130-observer.json](./265130-observer.json) |
@@ -528,7 +525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ochin ni Toshi Puzzle Tonjan!? | 48798 | [48798-ochin-ni-toshi-puzzle-tonjan.json](./48798-ochin-ni-toshi-puzzle-tonjan.json) |
 | Ochitsubaki | 151918 | [151918-ochitsubaki.json](./151918-ochitsubaki.json) |
 | Ochkarik | 105634 | [105634-ochkarik.json](./105634-ochkarik.json) |
-| Ochre | 400963 | [400963-ochre.json](./400963-ochre.json) |
 | Ochrebound | 434527 | [434527-ochrebound.json](./434527-ochrebound.json) |
 | Ocmo | 113930 | [113930-ocmo.json](./113930-ocmo.json) |
 | Ocnus Theory | 216602 | [216602-ocnus-theory.json](./216602-ocnus-theory.json) |
@@ -1104,7 +1100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Offroad Quest Simulator | 315906 | [315906-offroad-quest-simulator.json](./315906-offroad-quest-simulator.json) |
 | Offroad Racing | 125843 | [125843-offroad-racing.json](./125843-offroad-racing.json) |
 | Offroad Racing | 221416 | [221416-offroad-racing.json](./221416-offroad-racing.json) |
-| Offroad Racing League | 402058 | [402058-offroad-racing-league.json](./402058-offroad-racing-league.json) |
 | Offroad Racing on Line | 172161 | [172161-offroad-racing-on-line.json](./172161-offroad-racing-on-line.json) |
 | Offroad Rally Racing | 382163 | [382163-offroad-rally-racing.json](./382163-offroad-rally-racing.json) |
 | Offroad Scientist | 58079 | [58079-offroad-scientist.json](./58079-offroad-scientist.json) |
@@ -1348,7 +1343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oids | 15328 | [15328-oids.json](./15328-oids.json) |
 | Oiia | 371196 | [371196-oiia.json](./371196-oiia.json) |
 | Oiia The Game | 346198 | [346198-oiia-the-game.json](./346198-oiia-the-game.json) |
-| Oiiai Typing Challenge | 401899 | [401899-oiiai-typing-challenge.json](./401899-oiiai-typing-challenge.json) |
 | Oik 3D | 139619 | [139619-oik-3d.json](./139619-oik-3d.json) |
 | Oik 5: DLC | 171626 | [171626-oik-5-dlc.json](./171626-oik-5-dlc.json) |
 | Oik Memory 3 | 114976 | [114976-oik-memory-3.json](./114976-oik-memory-3.json) |
@@ -2191,7 +2185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onamae nan dakke? Otona mo Kodomo mo Kantan Tanoshii Namae Ate Quiz Game | 233941 | [233941-onamae-nan-dakke-otona-mo-kodomo-mo-kantan-tanoshii-namae-ate-quiz-game.json](./233941-onamae-nan-dakke-otona-mo-kodomo-mo-kantan-tanoshii-namae-ate-quiz-game.json) |
 | Onanigan | 181383 | [181383-onanigan.json](./181383-onanigan.json) |
 | Onar | 211525 | [211525-onar.json](./211525-onar.json) |
-| Onaraburu Samurai | 401773 | [401773-onaraburu-samurai.json](./401773-onaraburu-samurai.json) |
 | Onasu | 229397 | [229397-onasu.json](./229397-onasu.json) |
 | Onc' Picsou | 198841 | [198841-onc-picsou.json](./198841-onc-picsou.json) |
 | OnCall | 276185 | [276185-oncall.json](./276185-oncall.json) |
@@ -2629,7 +2622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One of | 132326 | [132326-one-of.json](./132326-one-of.json) |
 | One of 500 | 141637 | [141637-one-of-500.json](./141637-one-of-500.json) |
 | One of a Kind | 325551 | [325551-one-of-a-kind.json](./325551-one-of-a-kind.json) |
-| One of Everything | 401471 | [401471-one-of-everything.json](./401471-one-of-everything.json) |
 | One of the Last | 30706 | [30706-one-of-the-last.json](./30706-one-of-the-last.json) |
 | One of the Victims | 195100 | [195100-one-of-the-victims.json](./195100-one-of-the-victims.json) |
 | One of Them | 306088 | [306088-one-of-them.json](./306088-one-of-them.json) |
@@ -3094,7 +3086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onigiri Shop Simulator | 361911 | [361911-onigiri-shop-simulator.json](./361911-onigiri-shop-simulator.json) |
 | Onigo Hunter | 133618 | [133618-onigo-hunter.json](./133618-onigo-hunter.json) |
 | Onigokko! | 153767 | [153767-onigokko.json](./153767-onigokko.json) |
-| Onii Kiss: Onii-chan, Where's My Kiss? | 401171 | [401171-onii-kiss-onii-chan-wheres-my-kiss.json](./401171-onii-kiss-onii-chan-wheres-my-kiss.json) |
 | Onii-chan Continue!: Secret Love With Yuri | 396239 | [396239-onii-chan-continue-secret-love-with-yuri.json](./396239-onii-chan-continue-secret-love-with-yuri.json) |
 | Oniken | 8963 | [8963-oniken.json](./8963-oniken.json) |
 | Oniken + Odallus Collection | 124320 | [124320-oniken-odallus-collection.json](./124320-oniken-odallus-collection.json) |
@@ -3372,7 +3363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onward Blocks | 183088 | [183088-onward-blocks.json](./183088-onward-blocks.json) |
 | Onward to walls! | 176268 | [176268-onward-to-walls.json](./176268-onward-to-walls.json) |
 | Onward: Asylum | 314556 | [314556-onward-asylum.json](./314556-onward-asylum.json) |
-| Onwards and Upwards | 401215 | [401215-onwards-and-upwards.json](./401215-onwards-and-upwards.json) |
 | Onwelt | 278881 | [278881-onwelt.json](./278881-onwelt.json) |
 | Onyanko Town | 48405 | [48405-onyanko-town.json](./48405-onyanko-town.json) |
 | Onychomp: Lush Journey | 296300 | [296300-onychomp-lush-journey.json](./296300-onychomp-lush-journey.json) |
@@ -3569,7 +3559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Up! | 220559 | [220559-open-up.json](./220559-open-up.json) |
 | Open Up! It's Me | 434079 | [434079-open-up-its-me.json](./434079-open-up-its-me.json) |
 | Open Wall | 370396 | [370396-open-wall.json](./370396-open-wall.json) |
-| Open Waters | 402069 | [402069-open-waters.json](./402069-open-waters.json) |
 | Open Wheel Manager 2 | 244433 | [244433-open-wheel-manager-2.json](./244433-open-wheel-manager-2.json) |
 | Open World Foreva | 152772 | [152772-open-world-foreva.json](./152772-open-world-foreva.json) |
 | Open World Game: The Open World Game | 130270 | [130270-open-world-game-the-open-world-game.json](./130270-open-world-game-the-open-world-game.json) |
@@ -3674,7 +3663,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Eco-Nightmare | 210686 | [210686-operation-eco-nightmare.json](./210686-operation-eco-nightmare.json) |
 | Operation Empty Quiver | 380497 | [380497-operation-empty-quiver.json](./380497-operation-empty-quiver.json) |
 | Operation Enduring Pretzel | 341955 | [341955-operation-enduring-pretzel.json](./341955-operation-enduring-pretzel.json) |
-| Operation Epic Furious: Strait to Hell | 401453 | [401453-operation-epic-furious-strait-to-hell.json](./401453-operation-epic-furious-strait-to-hell.json) |
 | Operation Europe: Path to Victory 1939-45 | 4417 | [4417-operation-europe-path-to-victory-1939-45.json](./4417-operation-europe-path-to-victory-1939-45.json) |
 | Operation Eventide | 337477 | [337477-operation-eventide.json](./337477-operation-eventide.json) |
 | Operation Eventide | 392457 | [392457-operation-eventide.json](./392457-operation-eventide.json) |
@@ -3736,9 +3724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Satoshi | 223278 | [223278-operation-satoshi.json](./223278-operation-satoshi.json) |
 | Operation Save Anna | 369551 | [369551-operation-save-anna.json](./369551-operation-save-anna.json) |
 | Operation Sci-Fi: Hentai Girls | 349301 | [349301-operation-sci-fi-hentai-girls.json](./349301-operation-sci-fi-hentai-girls.json) |
-| Operation Scorched Earth | 402153 | [402153-operation-scorched-earth.json](./402153-operation-scorched-earth.json) |
-| Operation Scorched Earth III | 402155 | [402155-operation-scorched-earth-iii.json](./402155-operation-scorched-earth-iii.json) |
-| Operation Scorched Earth Part II | 402154 | [402154-operation-scorched-earth-part-ii.json](./402154-operation-scorched-earth-part-ii.json) |
 | Operation Scorpion: Take Down | 303871 | [303871-operation-scorpion-take-down.json](./303871-operation-scorpion-take-down.json) |
 | Operation Sea Wolf | 241463 | [241463-operation-sea-wolf.json](./241463-operation-sea-wolf.json) |
 | Operation Secret Storm | 3143 | [3143-operation-secret-storm.json](./3143-operation-secret-storm.json) |
@@ -4320,7 +4305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ore No Animism: Hell Chapter | 171803 | [171803-ore-no-animism-hell-chapter.json](./171803-ore-no-animism-hell-chapter.json) |
 | Ore no Animism: Resurrection Chapter | 171805 | [171805-ore-no-animism-resurrection-chapter.json](./171805-ore-no-animism-resurrection-chapter.json) |
 | Ore no Dungeon | 58165 | [58165-ore-no-dungeon.json](./58165-ore-no-dungeon.json) |
-| Ore no Hitomi de Maruhadaka! Fukachi na Mirai to Misukasu Vision | 401162 | [401162-ore-no-hitomi-de-maruhadaka-fukachi-na-mirai-to-misukasu-vision.json](./401162-ore-no-hitomi-de-maruhadaka-fukachi-na-mirai-to-misukasu-vision.json) |
 | Ore no Imouto ga Konna ni Kawaii wake ga Nai Portable | 66192 | [66192-ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai-portable.json](./66192-ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai-portable.json) |
 | Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable ga Tsuzuku Wake ga Nai | 65174 | [65174-ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai-portable-ga-tsuzuku-wake-ga-nai.json](./65174-ore-no-imouto-ga-konna-ni-kawaii-wake-ga-nai-portable-ga-tsuzuku-wake-ga-nai.json) |
 | Ore no Imouto ga Konnani Kawaii Wake ga Nai. HappyenD | 62803 | [62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json](./62803-ore-no-imouto-ga-konnani-kawaii-wake-ga-nai-happyend.json) |
@@ -4344,7 +4328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ore to Imouto no Kankei | 97766 | [97766-ore-to-imouto-no-kankei.json](./97766-ore-to-imouto-no-kankei.json) |
 | Ore to Mahou no Koibito | 259308 | [259308-ore-to-mahou-no-koibito.json](./259308-ore-to-mahou-no-koibito.json) |
 | Ore to Omae ga Ai ni Tsuite Kataru dake | 337727 | [337727-ore-to-omae-ga-ai-ni-tsuite-kataru-dake.json](./337727-ore-to-omae-ga-ai-ni-tsuite-kataru-dake.json) |
-| ORE x TRACTOR | 401823 | [401823-ore-x-tractor.json](./401823-ore-x-tractor.json) |
 | Ore-sama Kingdom: Ikemen Kareshi wo Get Shiyo! Moe Kyun School Days | 141587 | [141587-ore-sama-kingdom-ikemen-kareshi-wo-get-shiyo-moe-kyun-school-days.json](./141587-ore-sama-kingdom-ikemen-kareshi-wo-get-shiyo-moe-kyun-school-days.json) |
 | Ore-sama Kingdom: Koi mo Manga mo Debut wo Mezase! Doki-doki Love Lesson | 202704 | [202704-ore-sama-kingdom-koi-mo-manga-mo-debut-wo-mezase-doki-doki-love-lesson.json](./202704-ore-sama-kingdom-koi-mo-manga-mo-debut-wo-mezase-doki-doki-love-lesson.json) |
 | Ore-tachi Gesen-zoku | 324600 | [324600-ore-tachi-gesen-zoku.json](./324600-ore-tachi-gesen-zoku.json) |
@@ -4557,7 +4540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orpheus | 237084 | [237084-orpheus.json](./237084-orpheus.json) |
 | Orpheus | 262090 | [262090-orpheus.json](./262090-orpheus.json) |
 | Orpheus in the Underworld | 60278 | [60278-orpheus-in-the-underworld.json](./60278-orpheus-in-the-underworld.json) |
-| Orpheus: Echo of Hades | 401774 | [401774-orpheus-echo-of-hades.json](./401774-orpheus-echo-of-hades.json) |
 | Orpheus: Fall For Eurydice | 144654 | [144654-orpheus-fall-for-eurydice.json](./144654-orpheus-fall-for-eurydice.json) |
 | Orpheus: Tale of a Lover | 258095 | [258095-orpheus-tale-of-a-lover.json](./258095-orpheus-tale-of-a-lover.json) |
 | Orpheus: To Hell and Back | 383410 | [383410-orpheus-to-hell-and-back.json](./383410-orpheus-to-hell-and-back.json) |
@@ -4630,7 +4612,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Osaka Kowloonjo | 394451 | [394451-osaka-kowloonjo.json](./394451-osaka-kowloonjo.json) |
 | Osaka's Dream | 325667 | [325667-osakas-dream.json](./325667-osakas-dream.json) |
 | Osakabe | 159144 | [159144-osakabe.json](./159144-osakabe.json) |
-| Osamuraisann | 401758 | [401758-osamuraisann.json](./401758-osamuraisann.json) |
 | Osananajimi no Iru Kurashi | 396954 | [396954-osananajimi-no-iru-kurashi.json](./396954-osananajimi-no-iru-kurashi.json) |
 | Osananajimi no Onee-chan wa Senzoku Maid!: Natsuyasumi Dousei Seikatsu | 280643 | [280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json](./280643-osananajimi-no-onee-chan-wa-senzoku-maid-natsuyasumi-dousei-seikatsu.json) |
 | Osananajimi Ojou-sama to H de Himitsu na Dousei Seikatsu | 396903 | [396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json](./396903-osananajimi-ojou-sama-to-h-de-himitsu-na-dousei-seikatsu.json) |
@@ -4699,7 +4680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oshigoto Theme Park 2 | 141218 | [141218-oshigoto-theme-park-2.json](./141218-oshigoto-theme-park-2.json) |
 | OshiIro | 233793 | [233793-oshiiro.json](./233793-oshiiro.json) |
 | Oshikake Petit Lily | 278209 | [278209-oshikake-petit-lily.json](./278209-oshikake-petit-lily.json) |
-| Oshino Ruka ha Iyashite Agetai | 401183 | [401183-oshino-ruka-ha-iyashite-agetai.json](./401183-oshino-ruka-ha-iyashite-agetai.json) |
 | Oshinui Tune | 345355 | [345355-oshinui-tune.json](./345355-oshinui-tune.json) |
 | Oshioki Kirai! 2 | 130769 | [130769-oshioki-kirai-2.json](./130769-oshioki-kirai-2.json) |
 | OshiRabu: Waifus Over Husbandos | 131629 | [131629-oshirabu-waifus-over-husbandos.json](./131629-oshirabu-waifus-over-husbandos.json) |
@@ -5382,7 +5362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outback Joey | 281554 | [281554-outback-joey.json](./281554-outback-joey.json) |
 | Outback Pet Rescue 3D | 85321 | [85321-outback-pet-rescue-3d.json](./85321-outback-pet-rescue-3d.json) |
 | Outbound | 286869 | [286869-outbound.json](./286869-outbound.json) |
-| Outbound: School Bus Adventures | 401492 | [401492-outbound-school-bus-adventures.json](./401492-outbound-school-bus-adventures.json) |
 | Outbraking | 188883 | [188883-outbraking.json](./188883-outbraking.json) |
 | Outbreak | 26909 | [26909-outbreak.json](./26909-outbreak.json) |
 | Outbreak | 275475 | [275475-outbreak.json](./275475-outbreak.json) |
@@ -6122,7 +6101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overstep | 25199 | [25199-overstep.json](./25199-overstep.json) |
 | Overstorm | 267498 | [267498-overstorm.json](./267498-overstorm.json) |
 | Overstrike Arena | 235650 | [235650-overstrike-arena.json](./235650-overstrike-arena.json) |
-| Oversynth | 401946 | [401946-oversynth.json](./401946-oversynth.json) |
 | Overtake | 94193 | [94193-overtake.json](./94193-overtake.json) |
 | OverTake: The Elite Challenge | 124295 | [124295-overtake-the-elite-challenge.json](./124295-overtake-the-elite-challenge.json) |
 | Overtake! | 248878 | [248878-overtake.json](./248878-overtake.json) |
@@ -6324,7 +6302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ozark | 151045 | [151045-ozark.json](./151045-ozark.json) |
 | Ozawa-Ken | 363765 | [363765-ozawa-ken.json](./363765-ozawa-ken.json) |
 | Ozeki Thrust | 92632 | [92632-ozeki-thrust.json](./92632-ozeki-thrust.json) |
-| Ozera | 401932 | [401932-ozera.json](./401932-ozera.json) |
 | OzGrind Virtual Reality Showroom | 43065 | [43065-ozgrind-virtual-reality-showroom.json](./43065-ozgrind-virtual-reality-showroom.json) |
 | Ozma Wars | 40069 | [40069-ozma-wars.json](./40069-ozma-wars.json) |
 | Ozmafia!! | 21061 | [21061-ozmafia.json](./21061-ozmafia.json) |
