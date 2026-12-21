@@ -4707,7 +4707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perch | 29944 | [29944-perch.json](./29944-perch.json) |
 | Perchance to Dream | 266937 | [266937-perchance-to-dream.json](./266937-perchance-to-dream.json) |
 | Perchang | 58242 | [58242-perchang.json](./58242-perchang.json) |
-| Perchang World | 400242 | [400242-perchang-world.json](./400242-perchang-world.json) |
 | Perciflette | 384002 | [384002-perciflette.json](./384002-perciflette.json) |
 | Percipio | 339634 | [339634-percipio.json](./339634-percipio.json) |
 | Percussion Master | 382980 | [382980-percussion-master.json](./382980-percussion-master.json) |
