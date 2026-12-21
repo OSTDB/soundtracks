@@ -2380,6 +2380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bar Simulator | 236561 | [236561-bar-simulator.json](./236561-bar-simulator.json) |
 | Bar Soviet | 346544 | [346544-bar-soviet.json](./346544-bar-soviet.json) |
 | Bar Stella Abyss | 277489 | [277489-bar-stella-abyss.json](./277489-bar-stella-abyss.json) |
+| Bar the Door: A Yule Horror | 436716 | [436716-bar-the-door-a-yule-horror.json](./436716-bar-the-door-a-yule-horror.json) |
 | Bar the Gates | 185467 | [185467-bar-the-gates.json](./185467-bar-the-gates.json) |
 | Bara Beach Bear | 207166 | [207166-bara-beach-bear.json](./207166-bara-beach-bear.json) |
 | Bara Blackjack | 207169 | [207169-bara-blackjack.json](./207169-bara-blackjack.json) |
@@ -7706,6 +7707,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond the Skies | 226492 | [226492-beyond-the-skies.json](./226492-beyond-the-skies.json) |
 | Beyond the Sky | 110748 | [110748-beyond-the-sky.json](./110748-beyond-the-sky.json) |
 | Beyond the Space Wall | 348662 | [348662-beyond-the-space-wall.json](./348662-beyond-the-space-wall.json) |
+| Beyond the Star | 436687 | [436687-beyond-the-star.json](./436687-beyond-the-star.json) |
 | Beyond the Stars VR | 119721 | [119721-beyond-the-stars-vr.json](./119721-beyond-the-stars-vr.json) |
 | Beyond the Storm | 159001 | [159001-beyond-the-storm.json](./159001-beyond-the-storm.json) |
 | Beyond the Sunset | 68671 | [68671-beyond-the-sunset.json](./68671-beyond-the-sunset.json) |
@@ -12312,6 +12314,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blooming Panic: Full Bloom Edition | 178113 | [178113-blooming-panic-full-bloom-edition.json](./178113-blooming-panic-full-bloom-edition.json) |
 | Blooming Suspicion | 365308 | [365308-blooming-suspicion.json](./365308-blooming-suspicion.json) |
 | BloomKeeper | 352998 | [352998-bloomkeeper.json](./352998-bloomkeeper.json) |
+| Bloomless | 436700 | [436700-bloomless.json](./436700-bloomless.json) |
 | Bloompunk | 249355 | [249355-bloompunk.json](./249355-bloompunk.json) |
 | Blooms | 202241 | [202241-blooms.json](./202241-blooms.json) |
 | Blooms of April | 372280 | [372280-blooms-of-april.json](./372280-blooms-of-april.json) |
@@ -14299,6 +14302,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boosted | 264053 | [264053-boosted.json](./264053-boosted.json) |
 | Boosted Survivors | 314666 | [314666-boosted-survivors.json](./314666-boosted-survivors.json) |
 | Booster | 363118 | [363118-booster.json](./363118-booster.json) |
+| Booster Buster | 436724 | [436724-booster-buster.json](./436724-booster-buster.json) |
 | Booster Logic | 70010 | [70010-booster-logic.json](./70010-booster-logic.json) |
 | Booster Racers | 303105 | [303105-booster-racers.json](./303105-booster-racers.json) |
 | Booster Trooper | 14948 | [14948-booster-trooper.json](./14948-booster-trooper.json) |
