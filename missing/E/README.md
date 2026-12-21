@@ -6372,6 +6372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ESPN's 2-Minute Drill | 69010 | [69010-espns-2-minute-drill.json](./69010-espns-2-minute-drill.json) |
 | ESPNU College Town | 93571 | [93571-espnu-college-town.json](./93571-espnu-college-town.json) |
 | Esport Club Tycoon | 197370 | [197370-esport-club-tycoon.json](./197370-esport-club-tycoon.json) |
+| Esports Career Simulator 2027 | 437335 | [437335-esports-career-simulator-2027.json](./437335-esports-career-simulator-2027.json) |
 | Esports Godfather | 159504 | [159504-esports-godfather.json](./159504-esports-godfather.json) |
 | Esports Godfather Origin | 282161 | [282161-esports-godfather-origin.json](./282161-esports-godfather-origin.json) |
 | ESports Hero | 335458 | [335458-esports-hero.json](./335458-esports-hero.json) |
@@ -7660,6 +7661,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everything is Going to be OK | 75861 | [75861-everything-is-going-to-be-ok.json](./75861-everything-is-going-to-be-ok.json) |
 | Everything is Mayo | 121326 | [121326-everything-is-mayo.json](./121326-everything-is-mayo.json) |
 | Everything Nice | 54009 | [54009-everything-nice.json](./54009-everything-nice.json) |
+| Everything Starts Small | 437317 | [437317-everything-starts-small.json](./437317-everything-starts-small.json) |
 | Everything Store | 391194 | [391194-everything-store.json](./391194-everything-store.json) |
 | Everything Will Be Fine! | 393969 | [393969-everything-will-be-fine.json](./393969-everything-will-be-fine.json) |
 | Everything Will Flow | 105708 | [105708-everything-will-flow.json](./105708-everything-will-flow.json) |
