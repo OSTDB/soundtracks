@@ -112,7 +112,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | R.E.E.L. | 133367 | [133367-r-e-e-l.json](./133367-r-e-e-l.json) |
 | R.E.M. Rage | 359103 | [359103-r-e-m-rage.json](./359103-r-e-m-rage.json) |
 | R.E.M. scape | 178432 | [178432-r-e-m-scape.json](./178432-r-e-m-scape.json) |
-| R.G.B | 403898 | [403898-r-g-b.json](./403898-r-g-b.json) |
 | R.H. | 237198 | [237198-r-h.json](./237198-r-h.json) |
 | R.I.C.A | 115013 | [115013-r-i-c-a.json](./115013-r-i-c-a.json) |
 | R.I.P | 240076 | [240076-r-i-p.json](./240076-r-i-p.json) |
@@ -127,7 +126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | R.O.O.T.S | 35543 | [35543-r-o-o-t-s.json](./35543-r-o-o-t-s.json) |
 | R.O.V.E.R. | 102979 | [102979-r-o-v-e-r.json](./102979-r-o-v-e-r.json) |
 | R.O.V.E.R. | 401624 | [401624-r-o-v-e-r.json](./401624-r-o-v-e-r.json) |
-| R.override | 403832 | [403832-r-override.json](./403832-r-override.json) |
 | R.P.G | 234326 | [234326-r-p-g.json](./234326-r-p-g.json) |
 | R.R.S Cape | 301480 | [301480-r-r-s-cape.json](./301480-r-r-s-cape.json) |
 | R.T.O. Tales of the Dark Lands: Deluxe Edition | 157560 | [157560-r-t-o-tales-of-the-dark-lands-deluxe-edition.json](./157560-r-t-o-tales-of-the-dark-lands-deluxe-edition.json) |
@@ -181,7 +179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raanaa: The Shaman Girl - Valhalla | 342142 | [342142-raanaa-the-shaman-girl-valhalla.json](./342142-raanaa-the-shaman-girl-valhalla.json) |
 | RaaSool | 326021 | [326021-raasool.json](./326021-raasool.json) |
 | Raatihuone | 116219 | [116219-raatihuone.json](./116219-raatihuone.json) |
-| Rabanaz | 403571 | [403571-rabanaz.json](./403571-rabanaz.json) |
 | Rabat Protocol: Metal Rhapsody | 236490 | [236490-rabat-protocol-metal-rhapsody.json](./236490-rabat-protocol-metal-rhapsody.json) |
 | Rabauken: Spirit Resort | 400394 | [400394-rabauken-spirit-resort.json](./400394-rabauken-spirit-resort.json) |
 | Rabbat | 365908 | [365908-rabbat.json](./365908-rabbat.json) |
@@ -706,7 +703,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radiation Pigeon | 120614 | [120614-radiation-pigeon.json](./120614-radiation-pigeon.json) |
 | Radiator | 141723 | [141723-radiator.json](./141723-radiator.json) |
 | Radiator Forever | 20269 | [20269-radiator-forever.json](./20269-radiator-forever.json) |
-| Radica Junior Bass Fishin' | 403834 | [403834-radica-junior-bass-fishin.json](./403834-radica-junior-bass-fishin.json) |
 | Radical Aces | 320919 | [320919-radical-aces.json](./320919-radical-aces.json) |
 | Radical Bomber!! Jirai-kun | 41392 | [41392-radical-bomber-jirai-kun.json](./41392-radical-bomber-jirai-kun.json) |
 | Radical Castle | 171241 | [171241-radical-castle.json](./171241-radical-castle.json) |
@@ -1003,7 +999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ragnarok Battle Offline: Extra Scenario 3 | 126301 | [126301-ragnarok-battle-offline-extra-scenario-3.json](./126301-ragnarok-battle-offline-extra-scenario-3.json) |
 | Ragnarok Begins | 223978 | [223978-ragnarok-begins.json](./223978-ragnarok-begins.json) |
 | Ragnarok Chess | 151035 | [151035-ragnarok-chess.json](./151035-ragnarok-chess.json) |
-| Ragnarok Console Project | 403762 | [403762-ragnarok-console-project.json](./403762-ragnarok-console-project.json) |
 | Ragnarok Crush | 353877 | [353877-ragnarok-crush.json](./353877-ragnarok-crush.json) |
 | Ragnarok DS | 21097 | [21097-ragnarok-ds.json](./21097-ragnarok-ds.json) |
 | Ragnarok Idle Adventure Plus | 335646 | [335646-ragnarok-idle-adventure-plus.json](./335646-ragnarok-idle-adventure-plus.json) |
@@ -1089,7 +1084,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raid on the Zone | 157300 | [157300-raid-on-the-zone.json](./157300-raid-on-the-zone.json) |
 | Raid on Tri City | 306721 | [306721-raid-on-tri-city.json](./306721-raid-on-tri-city.json) |
 | Raid on Tri City: Second Wave | 289129 | [289129-raid-on-tri-city-second-wave.json](./289129-raid-on-tri-city-second-wave.json) |
-| Raid One: 1 vs 5 Online Boss Battle | 403854 | [403854-raid-one-1-vs-5-online-boss-battle.json](./403854-raid-one-1-vs-5-online-boss-battle.json) |
 | Raid over Moscow | 18168 | [18168-raid-over-moscow.json](./18168-raid-over-moscow.json) |
 | Raid over Moscow | 251636 | [251636-raid-over-moscow.json](./251636-raid-over-moscow.json) |
 | Raid Run | 302869 | [302869-raid-run.json](./302869-raid-run.json) |
@@ -1609,7 +1603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raise the Flag | 274677 | [274677-raise-the-flag.json](./274677-raise-the-flag.json) |
 | Raise Your Own Clone | 32634 | [32634-raise-your-own-clone.json](./32634-raise-your-own-clone.json) |
 | Raise Your Tribe | 197440 | [197440-raise-your-tribe.json](./197440-raise-your-tribe.json) |
-| Raise-a-Wish | 404255 | [404255-raise-a-wish.json](./404255-raise-a-wish.json) |
 | Raised From Hell | 374018 | [374018-raised-from-hell.json](./374018-raised-from-hell.json) |
 | Raishi | 222500 | [222500-raishi.json](./222500-raishi.json) |
 | Raishi Konpeki no Shou | 145064 | [145064-raishi-konpeki-no-shou.json](./145064-raishi-konpeki-no-shou.json) |
@@ -2103,7 +2096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ranma ½: Chounai Gekitou-hen | 75857 | [75857-ranma-1-2-chounai-gekitou-hen.json](./75857-ranma-1-2-chounai-gekitou-hen.json) |
 | Ranma ½: Datou, Ganso Musabetsu Kakutou-ryuu! | 75858 | [75858-ranma-1-2-datou-ganso-musabetsu-kakutou-ryuu.json](./75858-ranma-1-2-datou-ganso-musabetsu-kakutou-ryuu.json) |
 | Ranma ½: Netsuretsu Kakutou-hen | 49129 | [49129-ranma-1-2-netsuretsu-kakutou-hen.json](./49129-ranma-1-2-netsuretsu-kakutou-hen.json) |
-| Ranman | 403979 | [403979-ranman.json](./403979-ranman.json) |
 | Ranocta | 292239 | [292239-ranocta.json](./292239-ranocta.json) |
 | Ranphon | 258623 | [258623-ranphon.json](./258623-ranphon.json) |
 | Ransack | 57814 | [57814-ransack.json](./57814-ransack.json) |
@@ -2194,7 +2186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raptor Evolution: Celestosaurus | 378716 | [378716-raptor-evolution-celestosaurus.json](./378716-raptor-evolution-celestosaurus.json) |
 | Raptor Evolution: Complete Edition | 385207 | [385207-raptor-evolution-complete-edition.json](./385207-raptor-evolution-complete-edition.json) |
 | Raptor Evolution: Godly Edition | 396140 | [396140-raptor-evolution-godly-edition.json](./396140-raptor-evolution-godly-edition.json) |
-| Raptor Evolution: Gold Edition | 404283 | [404283-raptor-evolution-gold-edition.json](./404283-raptor-evolution-gold-edition.json) |
 | Raptor Evolution: Infermadon | 378718 | [378718-raptor-evolution-infermadon.json](./378718-raptor-evolution-infermadon.json) |
 | Raptor Evolution: Vectoraptor | 378717 | [378717-raptor-evolution-vectoraptor.json](./378717-raptor-evolution-vectoraptor.json) |
 | Raptor Rampage: Dino Hunter | 317208 | [317208-raptor-rampage-dino-hunter.json](./317208-raptor-rampage-dino-hunter.json) |
@@ -2216,7 +2207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rapture: The Beginning | 187598 | [187598-rapture-the-beginning.json](./187598-rapture-the-beginning.json) |
 | Rapture: World Conquest | 47163 | [47163-rapture-world-conquest.json](./47163-rapture-world-conquest.json) |
 | Rapunzel | 398265 | [398265-rapunzel.json](./398265-rapunzel.json) |
-| Rapunzel & Thumbelina: The Tiny Adventure | 404536 | [404536-rapunzel-and-thumbelina-the-tiny-adventure.json](./404536-rapunzel-and-thumbelina-the-tiny-adventure.json) |
 | Rapz | 264325 | [264325-rapz.json](./264325-rapz.json) |
 | Rara Magic | 298790 | [298790-rara-magic.json](./298790-rara-magic.json) |
 | Rara Racer | 125769 | [125769-rara-racer.json](./125769-rara-racer.json) |
@@ -2491,7 +2481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ravensdale | 47424 | [47424-ravensdale.json](./47424-ravensdale.json) |
 | Ravensgard Arena | 110454 | [110454-ravensgard-arena.json](./110454-ravensgard-arena.json) |
 | Ravenskull | 5874 | [5874-ravenskull.json](./5874-ravenskull.json) |
-| RavenStar | 404613 | [404613-ravenstar.json](./404613-ravenstar.json) |
 | Ravensthorn | 316730 | [316730-ravensthorn.json](./316730-ravensthorn.json) |
 | Ravenswatch: Legendary Edition | 331840 | [331840-ravenswatch-legendary-edition.json](./331840-ravenswatch-legendary-edition.json) |
 | Ravenswatch: Merlin | 382681 | [382681-ravenswatch-merlin.json](./382681-ravenswatch-merlin.json) |
@@ -3024,7 +3013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Read Only Memories: Neurodiver - Collector's Edition | 292138 | [292138-read-only-memories-neurodiver-collectors-edition.json](./292138-read-only-memories-neurodiver-collectors-edition.json) |
 | Read the Unfinished Donkey Kong Country Story...and then Finish the Adventure! | 328601 | [328601-read-the-unfinished-donkey-kong-country-story-and-then-finish-the-adventure.json](./328601-read-the-unfinished-donkey-kong-country-story-and-then-finish-the-adventure.json) |
 | Read This When You Turn 15 | 329289 | [329289-read-this-when-you-turn-15.json](./329289-read-this-when-you-turn-15.json) |
-| Read Watch Listen Plan | 404658 | [404658-read-watch-listen-plan.json](./404658-read-watch-listen-plan.json) |
 | Read, Write, & Type | 314139 | [314139-read-write-and-type.json](./314139-read-write-and-type.json) |
 | Readback | 54560 | [54560-readback.json](./54560-readback.json) |
 | Reader Rabbit | 131100 | [131100-reader-rabbit.json](./131100-reader-rabbit.json) |
@@ -3502,7 +3490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | REalM: Walk of Soul | 34104 | [34104-realm-walk-of-soul.json](./34104-realm-walk-of-soul.json) |
 | Realmbound | 297926 | [297926-realmbound.json](./297926-realmbound.json) |
 | RealmCraft | 86509 | [86509-realmcraft.json](./86509-realmcraft.json) |
-| Realmguard | 404341 | [404341-realmguard.json](./404341-realmguard.json) |
 | RealmLess | 188777 | [188777-realmless.json](./188777-realmless.json) |
 | Realms | 12741 | [12741-realms.json](./12741-realms.json) |
 | Realms | 203606 | [203606-realms.json](./203606-realms.json) |
@@ -3890,7 +3877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reclaim The Living | 293576 | [293576-reclaim-the-living.json](./293576-reclaim-the-living.json) |
 | Reclaim the Sea | 216954 | [216954-reclaim-the-sea.json](./216954-reclaim-the-sea.json) |
 | Reclaimer | 394967 | [394967-reclaimer.json](./394967-reclaimer.json) |
-| Reclaimer | 404308 | [404308-reclaimer.json](./404308-reclaimer.json) |
 | Reclaimers | 339706 | [339706-reclaimers.json](./339706-reclaimers.json) |
 | Reclaiming the Lost | 340716 | [340716-reclaiming-the-lost.json](./340716-reclaiming-the-lost.json) |
 | Reclamation | 268463 | [268463-reclamation.json](./268463-reclamation.json) |
@@ -4765,7 +4751,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reel Greed | 401749 | [401749-reel-greed.json](./401749-reel-greed.json) |
 | Reel Horror | 386387 | [386387-reel-horror.json](./386387-reel-horror.json) |
 | Reel it! Ocean Fishing | 362350 | [362350-reel-it-ocean-fishing.json](./362350-reel-it-ocean-fishing.json) |
-| Reel it! World Fishing | 403749 | [403749-reel-it-world-fishing.json](./403749-reel-it-world-fishing.json) |
 | Reel Life | 251963 | [251963-reel-life.json](./251963-reel-life.json) |
 | Reel Me In | 316949 | [316949-reel-me-in.json](./316949-reel-me-in.json) |
 | Reel Run | 367743 | [367743-reel-run.json](./367743-reel-run.json) |
@@ -5133,7 +5118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reiterland: Meine Rennpferde | 173988 | [173988-reiterland-meine-rennpferde.json](./173988-reiterland-meine-rennpferde.json) |
 | Reiwa Outliers | 277358 | [277358-reiwa-outliers.json](./277358-reiwa-outliers.json) |
 | Rejected Custom Night | 299569 | [299569-rejected-custom-night.json](./299569-rejected-custom-night.json) |
-| Rejected Draft | 404174 | [404174-rejected-draft.json](./404174-rejected-draft.json) |
 | Rejection Thesis | 249530 | [249530-rejection-thesis.json](./249530-rejection-thesis.json) |
 | Rejection: Den-no Senshi | 386394 | [386394-rejection-den-no-senshi.json](./386394-rejection-den-no-senshi.json) |
 | Rejoice: Aretha Oukoku no Kanata | 42288 | [42288-rejoice-aretha-oukoku-no-kanata.json](./42288-rejoice-aretha-oukoku-no-kanata.json) |
@@ -5145,7 +5129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rekesh Gaal | 292232 | [292232-rekesh-gaal.json](./292232-rekesh-gaal.json) |
 | Rekindle | 155922 | [155922-rekindle.json](./155922-rekindle.json) |
 | Rekindle | 318709 | [318709-rekindle.json](./318709-rekindle.json) |
-| Rekindled | 404192 | [404192-rekindled.json](./404192-rekindled.json) |
 | Rekindled Trails | 342079 | [342079-rekindled-trails.json](./342079-rekindled-trails.json) |
 | Rekindling | 117059 | [117059-rekindling.json](./117059-rekindling.json) |
 | Rekindling The Flame | 276833 | [276833-rekindling-the-flame.json](./276833-rekindling-the-flame.json) |
@@ -5387,7 +5370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remember: A Horror Puzzle Game | 174484 | [174484-remember-a-horror-puzzle-game.json](./174484-remember-a-horror-puzzle-game.json) |
 | Remember? | 224863 | [224863-remember.json](./224863-remember.json) |
 | Remember11: The Age of Infinity | 18040 | [18040-remember11-the-age-of-infinity.json](./18040-remember11-the-age-of-infinity.json) |
-| Remember11: The Age of Infinity - Limited Edition | 404503 | [404503-remember11-the-age-of-infinity-limited-edition.json](./404503-remember11-the-age-of-infinity-limited-edition.json) |
 | Remembering Emily | 348865 | [348865-remembering-emily.json](./348865-remembering-emily.json) |
 | Remembering Which Buttons Take However Long to Press | 57713 | [57713-remembering-which-buttons-take-however-long-to-press.json](./57713-remembering-which-buttons-take-however-long-to-press.json) |
 | Remembering/Not remembering Sin | 239439 | [239439-remembering-not-remembering-sin.json](./239439-remembering-not-remembering-sin.json) |
@@ -5718,7 +5700,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Replaying: The Game | 191568 | [191568-replaying-the-game.json](./191568-replaying-the-game.json) |
 | Replica | 20125 | [20125-replica.json](./20125-replica.json) |
 | Replica : A Little Temporary Safety | 98846 | [98846-replica-a-little-temporary-safety.json](./98846-replica-a-little-temporary-safety.json) |
-| Replica Club Route D | 404249 | [404249-replica-club-route-d.json](./404249-replica-club-route-d.json) |
 | Replica Island | 61625 | [61625-replica-island.json](./61625-replica-island.json) |
 | Replica: A Little Temporary Safety | 89758 | [89758-replica-a-little-temporary-safety.json](./89758-replica-a-little-temporary-safety.json) |
 | Replica: Atomic Punk | 61045 | [61045-replica-atomic-punk.json](./61045-replica-atomic-punk.json) |
@@ -6155,7 +6136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil Village: Winters' Expansion | 204721 | [204721-resident-evil-village-winters-expansion.json](./204721-resident-evil-village-winters-expansion.json) |
 | Resident Evil Village: Winters' Expansion - Cloud Version | 222561 | [222561-resident-evil-village-winters-expansion-cloud-version.json](./222561-resident-evil-village-winters-expansion-cloud-version.json) |
 | Resident Evil Zero | 970 | [970-resident-evil-zero.json](./970-resident-evil-zero.json) |
-| Resident Evil: Barry's Mod | 404003 | [404003-resident-evil-barrys-mod.json](./404003-resident-evil-barrys-mod.json) |
 | Resident Evil: Code - Madman | 387029 | [387029-resident-evil-code-madman.json](./387029-resident-evil-code-madman.json) |
 | Resident Evil: Cold Blood | 222311 | [222311-resident-evil-cold-blood.json](./222311-resident-evil-cold-blood.json) |
 | Resident Evil: Confidential Report | 251364 | [251364-resident-evil-confidential-report.json](./251364-resident-evil-confidential-report.json) |
@@ -6207,7 +6187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Fear: Redistribution | 264102 | [264102-resident-fear-redistribution.json](./264102-resident-fear-redistribution.json) |
 | Resident Lover | 276525 | [276525-resident-lover.json](./276525-resident-lover.json) |
 | Residential Crusaders | 285109 | [285109-residential-crusaders.json](./285109-residential-crusaders.json) |
-| Residential Evaluation | 404029 | [404029-residential-evaluation.json](./404029-residential-evaluation.json) |
 | Residentvania | 175773 | [175773-residentvania.json](./175773-residentvania.json) |
 | Residiuum: Tales of Coral | 307430 | [307430-residiuum-tales-of-coral.json](./307430-residiuum-tales-of-coral.json) |
 | Residual | 143797 | [143797-residual.json](./143797-residual.json) |
@@ -6239,7 +6218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resistance Collection | 45291 | [45291-resistance-collection.json](./45291-resistance-collection.json) |
 | Resistance Element | 127923 | [127923-resistance-element.json](./127923-resistance-element.json) |
 | Resistance Forces | 235445 | [235445-resistance-forces.json](./235445-resistance-forces.json) |
-| Resistance Is Brutal | 403572 | [403572-resistance-is-brutal.json](./403572-resistance-is-brutal.json) |
 | Resistance is Fruitile | 117621 | [117621-resistance-is-fruitile.json](./117621-resistance-is-fruitile.json) |
 | Resistance Rocks | 270711 | [270711-resistance-rocks.json](./270711-resistance-rocks.json) |
 | Resistance TD | 132463 | [132463-resistance-td.json](./132463-resistance-td.json) |
@@ -6323,7 +6301,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rest In Peace | 30057 | [30057-rest-in-peace.json](./30057-rest-in-peace.json) |
 | Rest in Pieces | 115315 | [115315-rest-in-pieces.json](./115315-rest-in-pieces.json) |
 | Rest in Pieces | 126106 | [126106-rest-in-pieces.json](./126106-rest-in-pieces.json) |
-| Rest Stop | 404476 | [404476-rest-stop.json](./404476-rest-stop.json) |
 | Rest to Landia | 292279 | [292279-rest-to-landia.json](./292279-rest-to-landia.json) |
 | Rest: In a Dark Room | 391447 | [391447-rest-in-a-dark-room.json](./391447-rest-in-a-dark-room.json) |
 | Resta um | 230716 | [230716-resta-um.json](./230716-resta-um.json) |
@@ -6916,7 +6893,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Returning Nightmares | 202363 | [202363-returning-nightmares.json](./202363-returning-nightmares.json) |
 | Returning the favor of the dog | 169358 | [169358-returning-the-favor-of-the-dog.json](./169358-returning-the-favor-of-the-dog.json) |
 | Returning to Mia | 226726 | [226726-returning-to-mia.json](./226726-returning-to-mia.json) |
-| Returnless | 404495 | [404495-returnless.json](./404495-returnless.json) |
 | Returns Outlet Simulator | 361272 | [361272-returns-outlet-simulator.json](./361272-returns-outlet-simulator.json) |
 | ReturnState | 75607 | [75607-returnstate.json](./75607-returnstate.json) |
 | ReTux | 22181 | [22181-retux.json](./22181-retux.json) |
@@ -8192,7 +8168,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rigs of Rods | 50775 | [50775-rigs-of-rods.json](./50775-rigs-of-rods.json) |
 | Rigs: Mechanized Combat League | 11253 | [11253-rigs-mechanized-combat-league.json](./11253-rigs-mechanized-combat-league.json) |
 | Riichi Advanced | 335766 | [335766-riichi-advanced.json](./335766-riichi-advanced.json) |
-| Riichi Mahjong | 403729 | [403729-riichi-mahjong.json](./403729-riichi-mahjong.json) |
 | Riichi Plaza | 433459 | [433459-riichi-plaza.json](./433459-riichi-plaza.json) |
 | RIIIP | 394922 | [394922-riiip.json](./394922-riiip.json) |
 | RiiMajor | 294771 | [294771-riimajor.json](./294771-riimajor.json) |
@@ -8783,7 +8758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk One's Neck | 109454 | [109454-risk-ones-neck.json](./109454-risk-ones-neck.json) |
 | Risk Ranch | 259695 | [259695-risk-ranch.json](./259695-risk-ranch.json) |
 | Risk System | 117781 | [117781-risk-system.json](./117781-risk-system.json) |
-| Risk the Crown | 403868 | [403868-risk-the-crown.json](./403868-risk-the-crown.json) |
 | Risk the Dark | 343149 | [343149-risk-the-dark.json](./343149-risk-the-dark.json) |
 | Risk Urban Assault | 58036 | [58036-risk-urban-assault.json](./58036-risk-urban-assault.json) |
 | Risk your life to get your dinner back Nyanzou action game | 231070 | [231070-risk-your-life-to-get-your-dinner-back-nyanzou-action-game.json](./231070-risk-your-life-to-get-your-dinner-back-nyanzou-action-game.json) |
@@ -9519,12 +9493,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robinson Crusoe and the Cursed Pirates | 36129 | [36129-robinson-crusoe-and-the-cursed-pirates.json](./36129-robinson-crusoe-and-the-cursed-pirates.json) |
 | Robinson's Requiem | 2511 | [2511-robinsons-requiem.json](./2511-robinsons-requiem.json) |
 | Robinson's Requiem Collection | 51871 | [51871-robinsons-requiem-collection.json](./51871-robinsons-requiem-collection.json) |
-| Robinsons Simulations World | 403974 | [403974-robinsons-simulations-world.json](./403974-robinsons-simulations-world.json) |
 | Robinsons: Play the Game with Tim Henman | 307361 | [307361-robinsons-play-the-game-with-tim-henman.json](./307361-robinsons-play-the-game-with-tim-henman.json) |
 | RobinWords | 303237 | [303237-robinwords.json](./303237-robinwords.json) |
 | Robits | 183968 | [183968-robits.json](./183968-robits.json) |
 | Roblox 64 | 245382 | [245382-roblox-64.json](./245382-roblox-64.json) |
-| Roblox: Captain Bristlejaw | 403872 | [403872-roblox-captain-bristlejaw.json](./403872-roblox-captain-bristlejaw.json) |
 | RobloxTale: Noob Fight | 262220 | [262220-robloxtale-noob-fight.json](./262220-robloxtale-noob-fight.json) |
 | Robman | 178614 | [178614-robman.json](./178614-robman.json) |
 | Robmembor | 332566 | [332566-robmembor.json](./332566-robmembor.json) |
@@ -10783,7 +10755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rodent People: Origins | 145164 | [145164-rodent-people-origins.json](./145164-rodent-people-origins.json) |
 | Rodent Rampage | 393127 | [393127-rodent-rampage.json](./393127-rodent-rampage.json) |
 | Rodent Retribution | 275707 | [275707-rodent-retribution.json](./275707-rodent-retribution.json) |
-| Rodent Rooms | 403449 | [403449-rodent-rooms.json](./403449-rodent-rooms.json) |
 | Rodent Rumble | 272943 | [272943-rodent-rumble.json](./272943-rodent-rumble.json) |
 | Rodent Warriors | 114081 | [114081-rodent-warriors.json](./114081-rodent-warriors.json) |
 | Rodent's Revenge | 56881 | [56881-rodents-revenge.json](./56881-rodents-revenge.json) |
@@ -10839,7 +10810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Alliance | 78968 | [78968-rogue-alliance.json](./78968-rogue-alliance.json) |
 | Rogue Arrows | 139635 | [139635-rogue-arrows.json](./139635-rogue-arrows.json) |
 | Rogue Ascent VR | 191914 | [191914-rogue-ascent-vr.json](./191914-rogue-ascent-vr.json) |
-| Rogue Assault | 404373 | [404373-rogue-assault.json](./404373-rogue-assault.json) |
 | Rogue Balls | 388658 | [388658-rogue-balls.json](./388658-rogue-balls.json) |
 | Rogue Bit | 110363 | [110363-rogue-bit.json](./110363-rogue-bit.json) |
 | Rogue Blaster | 232435 | [232435-rogue-blaster.json](./232435-rogue-blaster.json) |
@@ -10864,8 +10834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Company: Rogue Edition | 164621 | [164621-rogue-company-rogue-edition.json](./164621-rogue-company-rogue-edition.json) |
 | Rogue Company: Season 1 | 403225 | [403225-rogue-company-season-1.json](./403225-rogue-company-season-1.json) |
 | Rogue Company: Season 14 - The Winter Warfare | 403214 | [403214-rogue-company-season-14-the-winter-warfare.json](./403214-rogue-company-season-14-the-winter-warfare.json) |
-| Rogue Company: Season 2 | 404140 | [404140-rogue-company-season-2.json](./404140-rogue-company-season-2.json) |
-| Rogue Company: Season 3 | 404145 | [404145-rogue-company-season-3.json](./404145-rogue-company-season-3.json) |
 | Rogue Company: Season Three PlayStation Plus Pack | 433169 | [433169-rogue-company-season-three-playstation-plus-pack.json](./433169-rogue-company-season-three-playstation-plus-pack.json) |
 | Rogue Company: Ultimate Edition | 164751 | [164751-rogue-company-ultimate-edition.json](./164751-rogue-company-ultimate-edition.json) |
 | Rogue Company: ViVi Starter Pack | 257356 | [257356-rogue-company-vivi-starter-pack.json](./257356-rogue-company-vivi-starter-pack.json) |
@@ -11129,7 +11097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogues or Heroes | 31221 | [31221-rogues-or-heroes.json](./31221-rogues-or-heroes.json) |
 | Rogues' Tales | 174779 | [174779-rogues-tales.json](./174779-rogues-tales.json) |
 | Roguescape | 131936 | [131936-roguescape.json](./131936-roguescape.json) |
-| RogueScape | 404080 | [404080-roguescape.json](./404080-roguescape.json) |
 | Rogueslide | 172308 | [172308-rogueslide.json](./172308-rogueslide.json) |
 | Roguesphere | 297227 | [297227-roguesphere.json](./297227-roguesphere.json) |
 | RogueStone | 196418 | [196418-roguestone.json](./196418-roguestone.json) |
@@ -11400,7 +11367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rolling Atop It | 256379 | [256379-rolling-atop-it.json](./256379-rolling-atop-it.json) |
 | Rolling Ball | 345116 | [345116-rolling-ball.json](./345116-rolling-ball.json) |
 | Rolling Ball Game DX: Director's Cut | 316517 | [316517-rolling-ball-game-dx-directors-cut.json](./316517-rolling-ball-game-dx-directors-cut.json) |
-| Rolling Ball: HD Remaster | 403978 | [403978-rolling-ball-hd-remaster.json](./403978-rolling-ball-hd-remaster.json) |
 | Rolling Balls | 106898 | [106898-rolling-balls.json](./106898-rolling-balls.json) |
 | Rolling Balls | 193428 | [193428-rolling-balls.json](./193428-rolling-balls.json) |
 | Rolling Bird | 113510 | [113510-rolling-bird.json](./113510-rolling-bird.json) |
@@ -11428,7 +11394,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rolling Hare | 359904 | [359904-rolling-hare.json](./359904-rolling-hare.json) |
 | Rolling Hare 2 | 359905 | [359905-rolling-hare-2.json](./359905-rolling-hare-2.json) |
 | Rolling Heads | 436579 | [436579-rolling-heads.json](./436579-rolling-heads.json) |
-| Rolling Hero | 404338 | [404338-rolling-hero.json](./404338-rolling-hero.json) |
 | Rolling Hills: Make Sushi, Make Friends | 129621 | [129621-rolling-hills-make-sushi-make-friends.json](./129621-rolling-hills-make-sushi-make-friends.json) |
 | Rolling in the Maze | 286498 | [286498-rolling-in-the-maze.json](./286498-rolling-in-the-maze.json) |
 | Rolling in the Sheepe | 201119 | [201119-rolling-in-the-sheepe.json](./201119-rolling-in-the-sheepe.json) |
@@ -11534,7 +11499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roman Sands | 124748 | [124748-roman-sands.json](./124748-roman-sands.json) |
 | Roman Sands RE:Build | 229067 | [229067-roman-sands-re-build.json](./229067-roman-sands-re-build.json) |
 | Roman the Worm | 105336 | [105336-roman-the-worm.json](./105336-roman-the-worm.json) |
-| Roman Trahtenberg: V poiskah ideal'nogo anekdota | 403581 | [403581-roman-trahtenberg-v-poiskah-idealnogo-anekdota.json](./403581-roman-trahtenberg-v-poiskah-idealnogo-anekdota.json) |
 | Roman Triumph | 186413 | [186413-roman-triumph.json](./186413-roman-triumph.json) |
 | Roman Wars: Deck Building Game | 189867 | [189867-roman-wars-deck-building-game.json](./189867-roman-wars-deck-building-game.json) |
 | Roman Way | 137888 | [137888-roman-way.json](./137888-roman-way.json) |
@@ -11733,7 +11697,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rondoku | 374514 | [374514-rondoku.json](./374514-rondoku.json) |
 | Rong Yu Zhi Hui Guan | 283406 | [283406-rong-yu-zhi-hui-guan.json](./283406-rong-yu-zhi-hui-guan.json) |
 | Róngshēn zhī Dìtiě | 117649 | [117649-rongshen-zhi-ditie.json](./117649-rongshen-zhi-ditie.json) |
-| Rongu | 403719 | [403719-rongu.json](./403719-rongu.json) |
 | Ronics.io | 434649 | [434649-ronics-io.json](./434649-ronics-io.json) |
 | Ronin | 11183 | [11183-ronin.json](./11183-ronin.json) |
 | Ronin 1999 | 434373 | [434373-ronin-1999.json](./434373-ronin-1999.json) |
@@ -11928,7 +11891,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roommates | 9885 | [9885-roommates.json](./9885-roommates.json) |
 | Roommates with Benefits | 313802 | [313802-roommates-with-benefits.json](./313802-roommates-with-benefits.json) |
 | RoomRental | 94190 | [94190-roomrental.json](./94190-roomrental.json) |
-| Roomrush Racer | 404166 | [404166-roomrush-racer.json](./404166-roomrush-racer.json) |
 | Rooms | 215268 | [215268-rooms.json](./215268-rooms.json) |
 | Rooms | 260280 | [260280-rooms.json](./260280-rooms.json) |
 | Rooms | 265556 | [265556-rooms.json](./265556-rooms.json) |
@@ -12269,7 +12231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rotox | 15360 | [15360-rotox.json](./15360-rotox.json) |
 | Rotrex | 290978 | [290978-rotrex.json](./290978-rotrex.json) |
 | Rotschwert | 333660 | [333660-rotschwert.json](./333660-rotschwert.json) |
-| Rotted: A Brain Rot Simulator | 403927 | [403927-rotted-a-brain-rot-simulator.json](./403927-rotted-a-brain-rot-simulator.json) |
 | rotten angel | 377879 | [377879-rotten-angel.json](./377879-rotten-angel.json) |
 | Rotten Apple | 238539 | [238539-rotten-apple.json](./238539-rotten-apple.json) |
 | Rotten Apple: New York Fallen | 211639 | [211639-rotten-apple-new-york-fallen.json](./211639-rotten-apple-new-york-fallen.json) |
@@ -12313,7 +12274,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rough Souls | 267116 | [267116-rough-souls.json](./267116-rough-souls.json) |
 | Rough Waters Decentralised Tarots | 176810 | [176810-rough-waters-decentralised-tarots.json](./176810-rough-waters-decentralised-tarots.json) |
 | Rough Waves | 309619 | [309619-rough-waves.json](./309619-rough-waves.json) |
-| Roughhousing | 403907 | [403907-roughhousing.json](./403907-roughhousing.json) |
 | Roughly Crafted | 376432 | [376432-roughly-crafted.json](./376432-roughly-crafted.json) |
 | RoughTrain | 180867 | [180867-roughtrain.json](./180867-roughtrain.json) |
 | Rougien | 292097 | [292097-rougien.json](./292097-rougien.json) |
@@ -12710,7 +12670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RPG non RPG: Valhalla | 295107 | [295107-rpg-non-rpg-valhalla.json](./295107-rpg-non-rpg-valhalla.json) |
 | RPG NPC Simulator VR | 286733 | [286733-rpg-npc-simulator-vr.json](./286733-rpg-npc-simulator-vr.json) |
 | RPG Paper Maker | 117594 | [117594-rpg-paper-maker.json](./117594-rpg-paper-maker.json) |
-| RPG Plus: Virtual Tabletop | 404364 | [404364-rpg-plus-virtual-tabletop.json](./404364-rpg-plus-virtual-tabletop.json) |
 | RPG Quest: Minimae | 104595 | [104595-rpg-quest-minimae.json](./104595-rpg-quest-minimae.json) |
 | RPG Quiz | 368498 | [368498-rpg-quiz.json](./368498-rpg-quiz.json) |
 | RPG Raiders: Battle of Realms | 364810 | [364810-rpg-raiders-battle-of-realms.json](./364810-rpg-raiders-battle-of-realms.json) |
@@ -13383,7 +13342,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run Run Bird! | 296272 | [296272-run-run-bird.json](./296272-run-run-bird.json) |
 | Run Run Boy | 225073 | [225073-run-run-boy.json](./225073-run-run-boy.json) |
 | Run Run Boy 2 | 306251 | [306251-run-run-boy-2.json](./306251-run-run-boy-2.json) |
-| Run Run Iguana! | 403669 | [403669-run-run-iguana.json](./403669-run-run-iguana.json) |
 | Run Run Kyousoukyoku | 210821 | [210821-run-run-kyousoukyoku.json](./210821-run-run-kyousoukyoku.json) |
 | Run Run My Bride! | 309428 | [309428-run-run-my-bride.json](./309428-run-run-my-bride.json) |
 | Run Run Piñata | 187261 | [187261-run-run-pinata.json](./187261-run-run-pinata.json) |
@@ -13674,7 +13632,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runeverse | 137597 | [137597-runeverse.json](./137597-runeverse.json) |
 | Runeverse: Sea Brawls | 165429 | [165429-runeverse-sea-brawls.json](./165429-runeverse-sea-brawls.json) |
 | Runewaker | 186803 | [186803-runewaker.json](./186803-runewaker.json) |
-| Runeward Online | 404033 | [404033-runeward-online.json](./404033-runeward-online.json) |
 | Runewards | 57315 | [57315-runewards.json](./57315-runewards.json) |
 | Runewatch: Age of Arcanum | 208464 | [208464-runewatch-age-of-arcanum.json](./208464-runewatch-age-of-arcanum.json) |
 | Runewood: Hundred Nights | 377016 | [377016-runewood-hundred-nights.json](./377016-runewood-hundred-nights.json) |
@@ -14053,7 +14010,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RussianPunk 2007 | 157070 | [157070-russianpunk-2007.json](./157070-russianpunk-2007.json) |
 | Russiaphobia | 182605 | [182605-russiaphobia.json](./182605-russiaphobia.json) |
 | Russki Duck | 282102 | [282102-russki-duck.json](./282102-russki-duck.json) |
-| Russkie Strip-Shashki | 403973 | [403973-russkie-strip-shashki.json](./403973-russkie-strip-shashki.json) |
 | Russpuppy Kid Books | 256051 | [256051-russpuppy-kid-books.json](./256051-russpuppy-kid-books.json) |
 | Rust | 299432 | [299432-rust.json](./299432-rust.json) |
 | Rust 'n Dust | 165693 | [165693-rust-n-dust.json](./165693-rust-n-dust.json) |
@@ -14189,7 +14145,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RV Escape | 210286 | [210286-rv-escape.json](./210286-rv-escape.json) |
 | RV Kingdom 0x0297 | 260563 | [260563-rv-kingdom-0x0297.json](./260563-rv-kingdom-0x0297.json) |
 | RV Park Life | 228452 | [228452-rv-park-life.json](./228452-rv-park-life.json) |
-| RV Roadtrip Simulator | 403730 | [403730-rv-roadtrip-simulator.json](./403730-rv-roadtrip-simulator.json) |
 | RV There Yet? Mt. Yurbuttsk | 381944 | [381944-rv-there-yet-mt-yurbuttsk.json](./381944-rv-there-yet-mt-yurbuttsk.json) |
 | RV-7 My Drone | 84909 | [84909-rv-7-my-drone.json](./84909-rv-7-my-drone.json) |
 | RVF Honda | 12927 | [12927-rvf-honda.json](./12927-rvf-honda.json) |
