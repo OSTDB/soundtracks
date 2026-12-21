@@ -5328,6 +5328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beandejo | 381529 | [381529-beandejo.json](./381529-beandejo.json) |
 | BeanKind by Ketnipz | 249657 | [249657-beankind-by-ketnipz.json](./249657-beankind-by-ketnipz.json) |
 | Beanland | 384469 | [384469-beanland.json](./384469-beanland.json) |
+| Beanman | 436970 | [436970-beanman.json](./436970-beanman.json) |
 | Beanman Gets His Cool Back | 434937 | [434937-beanman-gets-his-cool-back.json](./434937-beanman-gets-his-cool-back.json) |
 | Beanotown Racing | 57608 | [57608-beanotown-racing.json](./57608-beanotown-racing.json) |
 | Beanrise | 322273 | [322273-beanrise.json](./322273-beanrise.json) |
@@ -13447,6 +13448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boltcraft | 203914 | [203914-boltcraft.json](./203914-boltcraft.json) |
 | BoltHalt | 120785 | [120785-bolthalt.json](./120785-bolthalt.json) |
 | BoltHead | 368701 | [368701-bolthead.json](./368701-bolthead.json) |
+| Boltique | 437080 | [437080-boltique.json](./437080-boltique.json) |
 | Bolty | 184579 | [184579-bolty.json](./184579-bolty.json) |
 | Boltzmann Brain | 95211 | [95211-boltzmann-brain.json](./95211-boltzmann-brain.json) |
 | Bolu | 204987 | [204987-bolu.json](./204987-bolu.json) |
@@ -18715,6 +18717,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bullet Grinder | 190952 | [190952-bullet-grinder.json](./190952-bullet-grinder.json) |
 | Bullet Harmony | 117235 | [117235-bullet-harmony.json](./117235-bullet-harmony.json) |
 | Bullet Head | 393531 | [393531-bullet-head.json](./393531-bullet-head.json) |
+| Bullet Heart | 436969 | [436969-bullet-heart.json](./436969-bullet-heart.json) |
 | Bullet Heat | 166836 | [166836-bullet-heat.json](./166836-bullet-heat.json) |
 | Bullet Heaven | 228297 | [228297-bullet-heaven.json](./228297-bullet-heaven.json) |
 | Bullet Heaven 2 | 34164 | [34164-bullet-heaven-2.json](./34164-bullet-heaven-2.json) |
