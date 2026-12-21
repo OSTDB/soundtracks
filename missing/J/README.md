@@ -115,7 +115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | J.League Winning Eleven Tactics | 221002 | [221002-j-league-winning-eleven-tactics.json](./221002-j-league-winning-eleven-tactics.json) |
 | J.League Winning Goal | 48459 | [48459-j-league-winning-goal.json](./48459-j-league-winning-goal.json) |
 | J.M.Rhythm | 288424 | [288424-j-m-rhythm.json](./288424-j-m-rhythm.json) |
-| J.Q.V Jinrui Kyuusai-bu: With Love From Isotope - Lost Route Eden no Shoumei | 400412 | [400412-j-q-v-jinrui-kyuusai-bu-with-love-from-isotope-lost-route-eden-no-shoumei.json](./400412-j-q-v-jinrui-kyuusai-bu-with-love-from-isotope-lost-route-eden-no-shoumei.json) |
 | J.R.R. Tolkien's Lord of the Rings: Volume 1 | 81467 | [81467-j-r-r-tolkiens-lord-of-the-rings-volume-1.json](./81467-j-r-r-tolkiens-lord-of-the-rings-volume-1.json) |
 | J.R.R. Tolkien's Riders of Rohan | 78742 | [78742-j-r-r-tolkiens-riders-of-rohan.json](./78742-j-r-r-tolkiens-riders-of-rohan.json) |
 | J.R.R. Tolkien's The Lord of the Rings, Vol II: The Two Towers | 50417 | [50417-j-r-r-tolkiens-the-lord-of-the-rings-vol-ii-the-two-towers.json](./50417-j-r-r-tolkiens-the-lord-of-the-rings-vol-ii-the-two-towers.json) |
@@ -685,7 +684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jane's Zoo | 25486 | [25486-janes-zoo.json](./25486-janes-zoo.json) |
 | Jane`s Hotel 2: Family Hero | 180092 | [180092-jane-s-hotel-2-family-hero.json](./180092-jane-s-hotel-2-family-hero.json) |
 | Janet DeMornay is a Slumlord (and a witch) | 262766 | [262766-janet-demornay-is-a-slumlord-and-a-witch.json](./262766-janet-demornay-is-a-slumlord-and-a-witch.json) |
-| Janet's Planets | 400672 | [400672-janets-planets.json](./400672-janets-planets.json) |
 | Jang Pung 3 | 64793 | [64793-jang-pung-3.json](./64793-jang-pung-3.json) |
 | Jang Pung II | 46298 | [46298-jang-pung-ii.json](./46298-jang-pung-ii.json) |
 | Jang-Du Jin Baduk Gyosil Ibmunpyeon | 130465 | [130465-jang-du-jin-baduk-gyosil-ibmunpyeon.json](./130465-jang-du-jin-baduk-gyosil-ibmunpyeon.json) |
@@ -1048,7 +1046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jeff's Shoot'Em Up | 42494 | [42494-jeffs-shootem-up.json](./42494-jeffs-shootem-up.json) |
 | JEFN | 256529 | [256529-jefn.json](./256529-jefn.json) |
 | Jehard | 381328 | [381328-jehard.json](./381328-jehard.json) |
-| Jehovah's Witness Simulator 2018 | 400271 | [400271-jehovahs-witness-simulator-2018.json](./400271-jehovahs-witness-simulator-2018.json) |
 | Jei VR | 159469 | [159469-jei-vr.json](./159469-jei-vr.json) |
 | Jeju's Fantasy | 236137 | [236137-jejus-fantasy.json](./236137-jejus-fantasy.json) |
 | Jeklynn Heights | 30247 | [30247-jeklynn-heights.json](./30247-jeklynn-heights.json) |
@@ -4085,7 +4082,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jupiter | 313468 | [313468-jupiter.json](./313468-jupiter.json) |
 | Jupiter | 370136 | [370136-jupiter.json](./370136-jupiter.json) |
 | Jupiter & Mars | 76962 | [76962-jupiter-and-mars.json](./76962-jupiter-and-mars.json) |
-| Jupiter Defender | 400321 | [400321-jupiter-defender.json](./400321-jupiter-defender.json) |
 | Jupiter Hell Classic | 321554 | [321554-jupiter-hell-classic.json](./321554-jupiter-hell-classic.json) |
 | Jupiter Jackpot Casino | 374025 | [374025-jupiter-jackpot-casino.json](./374025-jupiter-jackpot-casino.json) |
 | Jupiter Jump | 370231 | [370231-jupiter-jump.json](./370231-jupiter-jump.json) |
@@ -4414,7 +4410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Just Drive a Lil: It's a Mini Racing Game! | 217516 | [217516-just-drive-a-lil-its-a-mini-racing-game.json](./217516-just-drive-a-lil-its-a-mini-racing-game.json) |
 | Just Drive Simulator | 205151 | [205151-just-drive-simulator.json](./205151-just-drive-simulator.json) |
 | Just Dumb Little Dances | 184000 | [184000-just-dumb-little-dances.json](./184000-just-dumb-little-dances.json) |
-| Just Dying | 400470 | [400470-just-dying.json](./400470-just-dying.json) |
 | Just Eat the Rich | 397920 | [397920-just-eat-the-rich.json](./397920-just-eat-the-rich.json) |
 | Just English | 56829 | [56829-just-english.json](./56829-just-english.json) |
 | Just Fajitas | 108592 | [108592-just-fajitas.json](./108592-just-fajitas.json) |
