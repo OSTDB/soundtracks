@@ -3824,7 +3824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operius DX | 347184 | [347184-operius-dx.json](./347184-operius-dx.json) |
 | OPG: Clan Wars | 217200 | [217200-opg-clan-wars.json](./217200-opg-clan-wars.json) |
 | Ophelia's Chapter | 272327 | [272327-ophelias-chapter.json](./272327-ophelias-chapter.json) |
-| Ophelia´s Paradise | 400313 | [400313-ophelia-s-paradise.json](./400313-ophelia-s-paradise.json) |
 | Ophidia | 36523 | [36523-ophidia.json](./36523-ophidia.json) |
 | Ophidian | 54856 | [54856-ophidian.json](./54856-ophidian.json) |
 | Ophidian Wars: Opac's Journey | 66491 | [66491-ophidian-wars-opacs-journey.json](./66491-ophidian-wars-opacs-journey.json) |
