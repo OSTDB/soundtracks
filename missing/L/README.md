@@ -5323,6 +5323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lighthouse Simulator | 262802 | [262802-lighthouse-simulator.json](./262802-lighthouse-simulator.json) |
 | Lighthouse Stories: Book One - Part One | 367647 | [367647-lighthouse-stories-book-one-part-one.json](./367647-lighthouse-stories-book-one-part-one.json) |
 | Lighthouse: The Dark Being | 12439 | [12439-lighthouse-the-dark-being.json](./12439-lighthouse-the-dark-being.json) |
+| Lighthusk | 436691 | [436691-lighthusk.json](./436691-lighthusk.json) |
 | Lighting Climbing | 195391 | [195391-lighting-climbing.json](./195391-lighting-climbing.json) |
 | Lighting End VR | 29677 | [29677-lighting-end-vr.json](./29677-lighting-end-vr.json) |
 | Lighting Lanterns | 346593 | [346593-lighting-lanterns.json](./346593-lighting-lanterns.json) |
@@ -6950,6 +6951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Live Action Football | 210182 | [210182-live-action-football.json](./210182-live-action-football.json) |
 | Live Action-Bit Theater "Route Yonroku" | 319312 | [319312-live-action-bit-theater-route-yonroku.json](./319312-live-action-bit-theater-route-yonroku.json) |
 | Live Adventure | 187298 | [187298-live-adventure.json](./187298-live-adventure.json) |
+| Live Again | 436674 | [436674-live-again.json](./436674-live-again.json) |
 | Live Ammo | 93030 | [93030-live-ammo.json](./93030-live-ammo.json) |
 | Live and Learn | 76931 | [76931-live-and-learn.json](./76931-live-and-learn.json) |
 | Live Armor | 107478 | [107478-live-armor.json](./107478-live-armor.json) |
@@ -8197,6 +8199,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loopy Ball | 239290 | [239290-loopy-ball.json](./239290-loopy-ball.json) |
 | Loopy Blocks | 254151 | [254151-loopy-blocks.json](./254151-loopy-blocks.json) |
 | Loopy Goes Fishing | 364650 | [364650-loopy-goes-fishing.json](./364650-loopy-goes-fishing.json) |
+| Loopy Larry DX | 436718 | [436718-loopy-larry-dx.json](./436718-loopy-larry-dx.json) |
 | Loopy Particle Simulator | 182079 | [182079-loopy-particle-simulator.json](./182079-loopy-particle-simulator.json) |
 | Loopy Tennis | 317228 | [317228-loopy-tennis.json](./317228-loopy-tennis.json) |
 | Loopy Town no Oheya ga Hoshii! | 66247 | [66247-loopy-town-no-oheya-ga-hoshii.json](./66247-loopy-town-no-oheya-ga-hoshii.json) |
