@@ -526,7 +526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yellow History | 237155 | [237155-yellow-history.json](./237155-yellow-history.json) |
 | Yellow House | 309512 | [309512-yellow-house.json](./309512-yellow-house.json) |
 | Yellow Lemon | 92149 | [92149-yellow-lemon.json](./92149-yellow-lemon.json) |
-| Yellow Ninja's Extreme Zero | 401572 | [401572-yellow-ninjas-extreme-zero.json](./401572-yellow-ninjas-extreme-zero.json) |
 | Yellow or Red? | 174308 | [174308-yellow-or-red.json](./174308-yellow-or-red.json) |
 | Yellow Peril | 69929 | [69929-yellow-peril.json](./69929-yellow-peril.json) |
 | Yellow Rose | 288151 | [288151-yellow-rose.json](./288151-yellow-rose.json) |
@@ -616,7 +615,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yet Another Level | 120447 | [120447-yet-another-level.json](./120447-yet-another-level.json) |
 | Yet Another One | 338117 | [338117-yet-another-one.json](./338117-yet-another-one.json) |
 | Yet Another Pixel Dungeon | 129772 | [129772-yet-another-pixel-dungeon.json](./129772-yet-another-pixel-dungeon.json) |
-| Yet Another PS2 Half-Life Port | 401274 | [401274-yet-another-ps2-half-life-port.json](./401274-yet-another-ps2-half-life-port.json) |
 | Yet Another RPG | 58022 | [58022-yet-another-rpg.json](./58022-yet-another-rpg.json) |
 | Yet Another Snake Game | 111195 | [111195-yet-another-snake-game.json](./111195-yet-another-snake-game.json) |
 | Yet Another Solitaire Game | 316981 | [316981-yet-another-solitaire-game.json](./316981-yet-another-solitaire-game.json) |
@@ -870,7 +868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yojigen no Ie: 4 Dimension House | 67420 | [67420-yojigen-no-ie-4-dimension-house.json](./67420-yojigen-no-ie-4-dimension-house.json) |
 | Yojijukugo Flash | 141329 | [141329-yojijukugo-flash.json](./141329-yojijukugo-flash.json) |
 | Yojimbrawl | 87819 | [87819-yojimbrawl.json](./87819-yojimbrawl.json) |
-| Yoka | 401197 | [401197-yoka.json](./401197-yoka.json) |
 | Yokai Art 2: Tales of the Nine-Tails | 345808 | [345808-yokai-art-2-tales-of-the-nine-tails.json](./345808-yokai-art-2-tales-of-the-nine-tails.json) |
 | Yokai Art: Night Parade of One Hundred Demons | 195726 | [195726-yokai-art-night-parade-of-one-hundred-demons.json](./195726-yokai-art-night-parade-of-one-hundred-demons.json) |
 | Yokai Art: Survival | 254036 | [254036-yokai-art-survival.json](./254036-yokai-art-survival.json) |
@@ -1105,7 +1102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yosuga no Sora | 329518 | [329518-yosuga-no-sora.json](./329518-yosuga-no-sora.json) |
 | Yotsume God | 202709 | [202709-yotsume-god.json](./202709-yotsume-god.json) |
 | Yotsume God: Reunion | 193025 | [193025-yotsume-god-reunion.json](./193025-yotsume-god-reunion.json) |
-| Yotsunoha | 401170 | [401170-yotsunoha.json](./401170-yotsunoha.json) |
 | Yotsunoha ~A Journey of Sincerity~ | 140528 | [140528-yotsunoha-a-journey-of-sincerity.json](./140528-yotsunoha-a-journey-of-sincerity.json) |
 | You | 321681 | [321681-you.json](./321681-you.json) |
 | You | 372568 | [372568-you.json](./372568-you.json) |
@@ -1520,7 +1516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your courier is on their way! | 192845 | [192845-your-courier-is-on-their-way.json](./192845-your-courier-is-on-their-way.json) |
 | Your Cow | 387485 | [387485-your-cow.json](./387485-your-cow.json) |
 | Your Crown Is Mine | 332580 | [332580-your-crown-is-mine.json](./332580-your-crown-is-mine.json) |
-| Your Cute Wife | 401265 | [401265-your-cute-wife.json](./401265-your-cute-wife.json) |
 | Your Dead Majesty | 149021 | [149021-your-dead-majesty.json](./149021-your-dead-majesty.json) |
 | Your Dead Weight | 433474 | [433474-your-dead-weight.json](./433474-your-dead-weight.json) |
 | Your Diary | 77683 | [77683-your-diary.json](./77683-your-diary.json) |
@@ -1782,10 +1777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys X: Nordics - The Pikkard Set | 291099 | [291099-ys-x-nordics-the-pikkard-set.json](./291099-ys-x-nordics-the-pikkard-set.json) |
 | Ys X: Proud Nordics | 326507 | [326507-ys-x-proud-nordics.json](./326507-ys-x-proud-nordics.json) |
 | Ys X: Proud Nordics - Balduq Mascot Set | 393070 | [393070-ys-x-proud-nordics-balduq-mascot-set.json](./393070-ys-x-proud-nordics-balduq-mascot-set.json) |
-| Ys X: Proud Nordics - Costume Pack | 402141 | [402141-ys-x-proud-nordics-costume-pack.json](./402141-ys-x-proud-nordics-costume-pack.json) |
-| Ys X: Proud Nordics - Deluxe Edition | 402124 | [402124-ys-x-proud-nordics-deluxe-edition.json](./402124-ys-x-proud-nordics-deluxe-edition.json) |
 | Ys X: Proud Nordics - Isle of Seiren Mascot Set | 393071 | [393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json](./393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json) |
-| Ys X: Proud Nordics - Ultimate Edition | 401733 | [401733-ys-x-proud-nordics-ultimate-edition.json](./401733-ys-x-proud-nordics-ultimate-edition.json) |
 | Ys: Ancient Ys Vanished | 399551 | [399551-ys-ancient-ys-vanished.json](./399551-ys-ancient-ys-vanished.json) |
 | Ys: Book I & II | 70166 | [70166-ys-book-i-and-ii.json](./70166-ys-book-i-and-ii.json) |
 | Ys: Memories of Celceta | 117495 | [117495-ys-memories-of-celceta.json](./117495-ys-memories-of-celceta.json) |
@@ -2132,6 +2124,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumeochi no Melme | 370853 | [370853-yumeochi-no-melme.json](./370853-yumeochi-no-melme.json) |
 | Yumeria | 63934 | [63934-yumeria.json](./63934-yumeria.json) |
 | YumeSD | 202345 | [202345-yumesd.json](./202345-yumesd.json) |
+| Yumetoiro: Our Times Are Made of Dreams and Colors | 436501 | [436501-yumetoiro-our-times-are-made-of-dreams-and-colors.json](./436501-yumetoiro-our-times-are-made-of-dreams-and-colors.json) |
 | Yumeutsutsu Re:After | 132943 | [132943-yumeutsutsu-re-after.json](./132943-yumeutsutsu-re-after.json) |
 | Yumeutsutsu Re:Idol | 132939 | [132939-yumeutsutsu-re-idol.json](./132939-yumeutsutsu-re-idol.json) |
 | Yumeutsutsu Re:Master | 109602 | [109602-yumeutsutsu-re-master.json](./109602-yumeutsutsu-re-master.json) |
@@ -2301,7 +2294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuurei Station | 179669 | [179669-yuurei-station.json](./179669-yuurei-station.json) |
 | Yuurei Yashiki no Nijuuyon Jikan | 112541 | [112541-yuurei-yashiki-no-nijuuyon-jikan.json](./112541-yuurei-yashiki-no-nijuuyon-jikan.json) |
 | Yuurei-kun | 141848 | [141848-yuurei-kun.json](./141848-yuurei-kun.json) |
-| Yuuri to Marin ha Iyashite Agetai | 401180 | [401180-yuuri-to-marin-ha-iyashite-agetai.json](./401180-yuuri-to-marin-ha-iyashite-agetai.json) |
 | Yuurou: Transient Sands | 327422 | [327422-yuurou-transient-sands.json](./327422-yuurou-transient-sands.json) |
 | Yuusha | 22480 | [22480-yuusha.json](./22480-yuusha.json) |
 | Yuusha 30 Fun | 396721 | [396721-yuusha-30-fun.json](./396721-yuusha-30-fun.json) |
