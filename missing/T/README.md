@@ -6243,6 +6243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Amazing Digital Circus Visual Novel: Candy Chaos | 364875 | [364875-the-amazing-digital-circus-visual-novel-candy-chaos.json](./364875-the-amazing-digital-circus-visual-novel-candy-chaos.json) |
 | The Amazing Digital Circus: Fan VN Game | 350771 | [350771-the-amazing-digital-circus-fan-vn-game.json](./350771-the-amazing-digital-circus-fan-vn-game.json) |
 | The Amazing Digital Circus: Lost Demo | 366164 | [366164-the-amazing-digital-circus-lost-demo.json](./366164-the-amazing-digital-circus-lost-demo.json) |
+| The Amazing Digital Circus: Tribute Game | 436719 | [436719-the-amazing-digital-circus-tribute-game.json](./436719-the-amazing-digital-circus-tribute-game.json) |
 | The Amazing Digital Funkin' | 276091 | [276091-the-amazing-digital-funkin.json](./276091-the-amazing-digital-funkin.json) |
 | The Amazing Eternals | 31189 | [31189-the-amazing-eternals.json](./31189-the-amazing-eternals.json) |
 | The Amazing Fantastics | 58228 | [58228-the-amazing-fantastics.json](./58228-the-amazing-fantastics.json) |
@@ -12975,6 +12976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last day of Han Dynasty | 284602 | [284602-the-last-day-of-han-dynasty.json](./284602-the-last-day-of-han-dynasty.json) |
 | The Last Days | 147772 | [147772-the-last-days.json](./147772-the-last-days.json) |
 | The Last Days | 223873 | [223873-the-last-days.json](./223873-the-last-days.json) |
+| The Last Days of Baltaseth | 436713 | [436713-the-last-days-of-baltaseth.json](./436713-the-last-days-of-baltaseth.json) |
 | The Last Days of Friendship Valley | 289999 | [289999-the-last-days-of-friendship-valley.json](./289999-the-last-days-of-friendship-valley.json) |
 | The Last Days of Our Castle | 135942 | [135942-the-last-days-of-our-castle.json](./135942-the-last-days-of-our-castle.json) |
 | The Last Days of Sodom | 192662 | [192662-the-last-days-of-sodom.json](./192662-the-last-days-of-sodom.json) |
@@ -29651,6 +29653,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Towers of Scale | 381624 | [381624-towers-of-scale.json](./381624-towers-of-scale.json) |
 | Towers of Thana | 238595 | [238595-towers-of-thana.json](./238595-towers-of-thana.json) |
 | Towers of the Apocalypse | 64827 | [64827-towers-of-the-apocalypse.json](./64827-towers-of-the-apocalypse.json) |
+| Towers of the Bane | 436705 | [436705-towers-of-the-bane.json](./436705-towers-of-the-bane.json) |
 | Towers of Twilight | 53835 | [53835-towers-of-twilight.json](./53835-towers-of-twilight.json) |
 | Towers Saga | 391719 | [391719-towers-saga.json](./391719-towers-saga.json) |
 | Towers That Don't Like Each Other | 51997 | [51997-towers-that-dont-like-each-other.json](./51997-towers-that-dont-like-each-other.json) |
@@ -34673,6 +34676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | True Abstraction: Plus | 265598 | [265598-true-abstraction-plus.json](./265598-true-abstraction-plus.json) |
 | True Abstraction: Rewind | 264538 | [264538-true-abstraction-rewind.json](./264538-true-abstraction-rewind.json) |
 | True Backrooms | 288557 | [288557-true-backrooms.json](./288557-true-backrooms.json) |
+| True Bad Happy End | 436694 | [436694-true-bad-happy-end.json](./436694-true-bad-happy-end.json) |
 | True Beauty | 242019 | [242019-true-beauty.json](./242019-true-beauty.json) |
 | True Blood: The Karthanian Ultimatum | 312810 | [312810-true-blood-the-karthanian-ultimatum.json](./312810-true-blood-the-karthanian-ultimatum.json) |
 | True Boxing VR | 263732 | [263732-true-boxing-vr.json](./263732-true-boxing-vr.json) |
