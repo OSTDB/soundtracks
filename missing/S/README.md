@@ -9675,6 +9675,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shitty Cactus | 129450 | [129450-shitty-cactus.json](./129450-shitty-cactus.json) |
 | Shitty Fish: High Speed Combat Arena | 236064 | [236064-shitty-fish-high-speed-combat-arena.json](./236064-shitty-fish-high-speed-combat-arena.json) |
 | Shitty Game | 374645 | [374645-shitty-game.json](./374645-shitty-game.json) |
+| Shitu | 437306 | [437306-shitu.json](./437306-shitu.json) |
 | Shivah | 7418 | [7418-shivah.json](./7418-shivah.json) |
 | Shiver | 325717 | [325717-shiver.json](./325717-shiver.json) |
 | Shiver | 83877 | [83877-shiver.json](./83877-shiver.json) |
@@ -17111,6 +17112,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SnowTraxx | 206997 | [206997-snowtraxx.json](./206997-snowtraxx.json) |
 | Snowtrix | 301300 | [301300-snowtrix.json](./301300-snowtrix.json) |
 | SnowTunes Island | 189263 | [189263-snowtunes-island.json](./189263-snowtunes-island.json) |
+| Snowy Day | 437291 | [437291-snowy-day.json](./437291-snowy-day.json) |
 | Snowy Flag | 291444 | [291444-snowy-flag.json](./291444-snowy-flag.json) |
 | Snowy Leaps | 233436 | [233436-snowy-leaps.json](./233436-snowy-leaps.json) |
 | Snowy Love | 151458 | [151458-snowy-love.json](./151458-snowy-love.json) |
@@ -19976,6 +19978,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soroban Anzan Flash Anzan Kanzenban | 222472 | [222472-soroban-anzan-flash-anzan-kanzenban.json](./222472-soroban-anzan-flash-anzan-kanzenban.json) |
 | Soroban Gu | 37318 | [37318-soroban-gu.json](./37318-soroban-gu.json) |
 | Soroekes Addictive Puzzle | 206560 | [206560-soroekes-addictive-puzzle.json](./206560-soroekes-addictive-puzzle.json) |
+| Sorokoviny | 437293 | [437293-sorokoviny.json](./437293-sorokoviny.json) |
 | Sorority Life | 65948 | [65948-sorority-life.json](./65948-sorority-life.json) |
 | Sorority Panty Raid | 337138 | [337138-sorority-panty-raid.json](./337138-sorority-panty-raid.json) |
 | Sorority Rites | 246748 | [246748-sorority-rites.json](./246748-sorority-rites.json) |
@@ -20362,6 +20365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soulash | 118457 | [118457-soulash.json](./118457-soulash.json) |
 | Soulash 2 | 249194 | [249194-soulash-2.json](./249194-soulash-2.json) |
 | Soulbaby: Remastered | 201437 | [201437-soulbaby-remastered.json](./201437-soulbaby-remastered.json) |
+| Soulbanner | 437279 | [437279-soulbanner.json](./437279-soulbanner.json) |
 | Soulbind: Prologue | 289263 | [289263-soulbind-prologue.json](./289263-soulbind-prologue.json) |
 | Soulbind: Tales of the Underworld | 257866 | [257866-soulbind-tales-of-the-underworld.json](./257866-soulbind-tales-of-the-underworld.json) |
 | Soulblade Ascendant | 397476 | [397476-soulblade-ascendant.json](./397476-soulblade-ascendant.json) |
@@ -39407,6 +39411,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Synthwave Runner | 277519 | [277519-synthwave-runner.json](./277519-synthwave-runner.json) |
 | Synthwave Tunnel | 333427 | [333427-synthwave-tunnel.json](./333427-synthwave-tunnel.json) |
 | SynthWaves | 205740 | [205740-synthwaves.json](./205740-synthwaves.json) |
+| Syntra | 437308 | [437308-syntra.json](./437308-syntra.json) |
 | Synzzball | 123499 | [123499-synzzball.json](./123499-synzzball.json) |
 | Syobon Action | 388561 | [388561-syobon-action.json](./388561-syobon-action.json) |
 | Syobon Action 2 HD | 365136 | [365136-syobon-action-2-hd.json](./365136-syobon-action-2-hd.json) |
