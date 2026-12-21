@@ -2608,6 +2608,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Park Control Simulator | 226470 | [226470-park-control-simulator.json](./226470-park-control-simulator.json) |
 | Park Escape | 362740 | [362740-park-escape.json](./362740-park-escape.json) |
 | Park Inc | 146878 | [146878-park-inc.json](./146878-park-inc.json) |
+| Park It All | 436675 | [436675-park-it-all.json](./436675-park-it-all.json) |
 | Park It at All Costs! | 373125 | [373125-park-it-at-all-costs.json](./373125-park-it-at-all-costs.json) |
 | Park It! | 310740 | [310740-park-it.json](./310740-park-it.json) |
 | Park Life: Circuit of Happiness | 195918 | [195918-park-life-circuit-of-happiness.json](./195918-park-life-circuit-of-happiness.json) |
@@ -3863,6 +3864,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pazuru | 85595 | [85595-pazuru.json](./85595-pazuru.json) |
 | Pazuru in Airou | 65177 | [65177-pazuru-in-airou.json](./65177-pazuru-in-airou.json) |
 | Pazuzu | 274169 | [274169-pazuzu.json](./274169-pazuzu.json) |
+| Pazuzu's Dungeon | 436704 | [436704-pazuzus-dungeon.json](./436704-pazuzus-dungeon.json) |
 | Pazzon | 92649 | [92649-pazzon.json](./92649-pazzon.json) |
 | PB Makes Lunch | 177411 | [177411-pb-makes-lunch.json](./177411-pb-makes-lunch.json) |
 | PBA Bowling | 75210 | [75210-pba-bowling.json](./75210-pba-bowling.json) |
@@ -11577,6 +11579,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Adventures: Green Chapter | 234372 | [234372-pokemon-adventures-green-chapter.json](./234372-pokemon-adventures-green-chapter.json) |
 | Pokémon Adventures: Red Chapter | 145931 | [145931-pokemon-adventures-red-chapter.json](./145931-pokemon-adventures-red-chapter.json) |
 | Pokémon Aesthetic Red | 396606 | [396606-pokemon-aesthetic-red.json](./396606-pokemon-aesthetic-red.json) |
+| Pokémon Aether White 2 | 436732 | [436732-pokemon-aether-white-2.json](./436732-pokemon-aether-white-2.json) |
 | Pokémon Africanus | 298010 | [298010-pokemon-africanus.json](./298010-pokemon-africanus.json) |
 | Pokémon Ageless | 360182 | [360182-pokemon-ageless.json](./360182-pokemon-ageless.json) |
 | Pokemon Alchemist | 342974 | [342974-pokemon-alchemist.json](./342974-pokemon-alchemist.json) |
@@ -12321,6 +12324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Resolute | 165254 | [165254-pokemon-resolute.json](./165254-pokemon-resolute.json) |
 | Pokémon Revelation | 226211 | [226211-pokemon-revelation.json](./226211-pokemon-revelation.json) |
 | Pokémon Revolution Online | 129561 | [129561-pokemon-revolution-online.json](./129561-pokemon-revolution-online.json) |
+| Pokémon Rhythm | 436728 | [436728-pokemon-rhythm.json](./436728-pokemon-rhythm.json) |
 | Pokémon Rising Ruby | 309184 | [309184-pokemon-rising-ruby.json](./309184-pokemon-rising-ruby.json) |
 | Pokémon Rocket Edition | 342579 | [342579-pokemon-rocket-edition.json](./342579-pokemon-rocket-edition.json) |
 | Pokemon Roulette | 365067 | [365067-pokemon-roulette.json](./365067-pokemon-roulette.json) |
