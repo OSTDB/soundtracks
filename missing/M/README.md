@@ -14548,6 +14548,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minotaur Rescue | 94757 | [94757-minotaur-rescue.json](./94757-minotaur-rescue.json) |
 | Minotaur: The Labyrinths of Crete | 38779 | [38779-minotaur-the-labyrinths-of-crete.json](./38779-minotaur-the-labyrinths-of-crete.json) |
 | Minotaur's Maze | 31232 | [31232-minotaurs-maze.json](./31232-minotaurs-maze.json) |
+| Minotauro | 437068 | [437068-minotauro.json](./437068-minotauro.json) |
 | Minotauros | 296257 | [296257-minotauros.json](./296257-minotauros.json) |
 | Minotron: 2112 | 91790 | [91790-minotron-2112.json](./91790-minotron-2112.json) |
 | MinQ | 322348 | [322348-minq.json](./322348-minq.json) |
@@ -15868,6 +15869,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mobiloid | 64104 | [64104-mobiloid.json](./64104-mobiloid.json) |
 | Mobius | 104646 | [104646-mobius.json](./104646-mobius.json) |
 | Mobius | 267119 | [267119-mobius.json](./267119-mobius.json) |
+| Mobius | 436984 | [436984-mobius.json](./436984-mobius.json) |
 | Mobius & Elegy Belongs to Nobody | 127432 | [127432-mobius-and-elegy-belongs-to-nobody.json](./127432-mobius-and-elegy-belongs-to-nobody.json) |
 | Mobius Band | 217491 | [217491-mobius-band.json](./217491-mobius-band.json) |
 | Mobius Evolution | 198574 | [198574-mobius-evolution.json](./198574-mobius-evolution.json) |
