@@ -7882,7 +7882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flagfights | 127721 | [127721-flagfights.json](./127721-flagfights.json) |
 | Flagged Down | 297076 | [297076-flagged-down.json](./297076-flagged-down.json) |
 | Flaggle | 315137 | [315137-flaggle.json](./315137-flaggle.json) |
-| Flaghead | 400219 | [400219-flaghead.json](./400219-flaghead.json) |
 | Flagi | 215574 | [215574-flagi.json](./215574-flagi.json) |
 | Flagle | 246245 | [246245-flagle.json](./246245-flagle.json) |
 | Flagle | 246246 | [246246-flagle.json](./246246-flagle.json) |
