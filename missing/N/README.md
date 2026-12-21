@@ -1786,6 +1786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necromancer Rising | 66572 | [66572-necromancer-rising.json](./66572-necromancer-rising.json) |
 | Necromancer RPG | 225324 | [225324-necromancer-rpg.json](./225324-necromancer-rpg.json) |
 | Necromancer: Winter | 156183 | [156183-necromancer-winter.json](./156183-necromancer-winter.json) |
+| Necromancer's Domain | 437292 | [437292-necromancers-domain.json](./437292-necromancers-domain.json) |
 | Necromancer's Gift | 173317 | [173317-necromancers-gift.json](./173317-necromancers-gift.json) |
 | Necromancer's Revenge | 301880 | [301880-necromancers-revenge.json](./301880-necromancers-revenge.json) |
 | Necromancers' Arena | 249008 | [249008-necromancers-arena.json](./249008-necromancers-arena.json) |
@@ -2682,6 +2683,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Knives | 349204 | [349204-neon-knives.json](./349204-neon-knives.json) |
 | Neon Krieger Yamato | 82357 | [82357-neon-krieger-yamato.json](./82357-neon-krieger-yamato.json) |
 | Neon Ladder | 311803 | [311803-neon-ladder.json](./311803-neon-ladder.json) |
+| Neon Lancer | 437334 | [437334-neon-lancer.json](./437334-neon-lancer.json) |
 | Neon Life | 279859 | [279859-neon-life.json](./279859-neon-life.json) |
 | Neon Light | 155410 | [155410-neon-light.json](./155410-neon-light.json) |
 | Neon Little Soul | 258562 | [258562-neon-little-soul.json](./258562-neon-little-soul.json) |
@@ -2775,6 +2777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Survivor | 436357 | [436357-neon-survivor.json](./436357-neon-survivor.json) |
 | Neon Survivors | 245759 | [245759-neon-survivors.json](./245759-neon-survivors.json) |
 | Neon Sword | 107169 | [107169-neon-sword.json](./107169-neon-sword.json) |
+| Neon Syntax | 437273 | [437273-neon-syntax.json](./437273-neon-syntax.json) |
 | Neon Tail | 119431 | [119431-neon-tail.json](./119431-neon-tail.json) |
 | Neon Tea | 363169 | [363169-neon-tea.json](./363169-neon-tea.json) |
 | Neon Tide | 120912 | [120912-neon-tide.json](./120912-neon-tide.json) |
@@ -2842,6 +2845,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neopets: The Darkest Faerie | 43641 | [43641-neopets-the-darkest-faerie.json](./43641-neopets-the-darkest-faerie.json) |
 | Neopets: The Wheel of Monotony | 97687 | [97687-neopets-the-wheel-of-monotony.json](./97687-neopets-the-wheel-of-monotony.json) |
 | Neophyte | 197366 | [197366-neophyte.json](./197366-neophyte.json) |
+| Neophyte Protocol | 437271 | [437271-neophyte-protocol.json](./437271-neophyte-protocol.json) |
 | Neophyte: Koplio's Story | 145695 | [145695-neophyte-koplios-story.json](./145695-neophyte-koplios-story.json) |
 | Neophyte: The Journey Begins | 66403 | [66403-neophyte-the-journey-begins.json](./66403-neophyte-the-journey-begins.json) |
 | Neophyte: The Spirit Master | 145696 | [145696-neophyte-the-spirit-master.json](./145696-neophyte-the-spirit-master.json) |
@@ -8130,6 +8134,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Number 94 | 239527 | [239527-number-94.json](./239527-number-94.json) |
 | Number 99 | 221095 | [221095-number-99.json](./221095-number-99.json) |
 | Number Balls | 359312 | [359312-number-balls.json](./359312-number-balls.json) |
+| Number Bound | 437276 | [437276-number-bound.json](./437276-number-bound.json) |
 | Number Builder | 41201 | [41201-number-builder.json](./41201-number-builder.json) |
 | Number Chain - Logic Puzzle | 96048 | [96048-number-chain-logic-puzzle.json](./96048-number-chain-logic-puzzle.json) |
 | Number Chaser | 41011 | [41011-number-chaser.json](./41011-number-chaser.json) |
