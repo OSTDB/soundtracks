@@ -414,7 +414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Racer | 220730 | [220730-x-racer.json](./220730-x-racer.json) |
 | X-Racing | 220633 | [220633-x-racing.json](./220633-x-racing.json) |
 | X-Ray & Dilligas | 144319 | [144319-x-ray-and-dilligas.json](./144319-x-ray-and-dilligas.json) |
-| X-Ray 2D | 402220 | [402220-x-ray-2d.json](./402220-x-ray-2d.json) |
 | X-Ray Ball | 68976 | [68976-x-ray-ball.json](./68976-x-ray-ball.json) |
 | X-Ray Ball: Winter Storm | 62159 | [62159-x-ray-ball-winter-storm.json](./62159-x-ray-ball-winter-storm.json) |
 | X-ray hospital | 97117 | [97117-x-ray-hospital.json](./97117-x-ray-hospital.json) |
@@ -1188,7 +1187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xylith | 130102 | [130102-xylith.json](./130102-xylith.json) |
 | Xylometazoline | 401951 | [401951-xylometazoline.json](./401951-xylometazoline.json) |
 | Xyonix | 39807 | [39807-xyonix.json](./39807-xyonix.json) |
-| Xyphoe's Nightmare | 402885 | [402885-xyphoes-nightmare.json](./402885-xyphoes-nightmare.json) |
 | Xyphoe’s Nightmare | 354587 | [354587-xyphoe-s-nightmare.json](./354587-xyphoe-s-nightmare.json) |
 | Xyphoes Fantasy | 10854 | [10854-xyphoes-fantasy.json](./10854-xyphoes-fantasy.json) |
 | Xyphr | 71812 | [71812-xyphr.json](./71812-xyphr.json) |
