@@ -4343,6 +4343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | When Aster Falls | 177899 | [177899-when-aster-falls.json](./177899-when-aster-falls.json) |
 | When Bricks Fly | 224534 | [224534-when-bricks-fly.json](./224534-when-bricks-fly.json) |
 | When Clones Attack! | 69945 | [69945-when-clones-attack.json](./69945-when-clones-attack.json) |
+| When Dawn Fails | 437287 | [437287-when-dawn-fails.json](./437287-when-dawn-fails.json) |
 | When Day Breaks | 216346 | [216346-when-day-breaks.json](./216346-when-day-breaks.json) |
 | When Destiny Comes Knocking | 238909 | [238909-when-destiny-comes-knocking.json](./238909-when-destiny-comes-knocking.json) |
 | When Dreams Wake | 398342 | [398342-when-dreams-wake.json](./398342-when-dreams-wake.json) |
