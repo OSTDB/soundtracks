@@ -1186,6 +1186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salty Hounds | 194727 | [194727-salty-hounds.json](./194727-salty-hounds.json) |
 | Salty Seabird Bay | 102959 | [102959-salty-seabird-bay.json](./102959-salty-seabird-bay.json) |
 | Salubrious Scales | 167265 | [167265-salubrious-scales.json](./167265-salubrious-scales.json) |
+| Salva's Ludo | 437183 | [437183-salvas-ludo.json](./437183-salvas-ludo.json) |
 | Salvador | 241645 | [241645-salvador.json](./241645-salvador.json) |
 | Salvador Dali painting match | 103529 | [103529-salvador-dali-painting-match.json](./103529-salvador-dali-painting-match.json) |
 | Salvage | 137927 | [137927-salvage.json](./137927-salvage.json) |
@@ -1199,6 +1200,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salvage Solitude 8140 | 134729 | [134729-salvage-solitude-8140.json](./134729-salvage-solitude-8140.json) |
 | Salvage Title | 308464 | [308464-salvage-title.json](./308464-salvage-title.json) |
 | Salvage Unlimited | 391302 | [391302-salvage-unlimited.json](./391302-salvage-unlimited.json) |
+| Salvage Wars | 437217 | [437217-salvage-wars.json](./437217-salvage-wars.json) |
 | Salvage Yard Simulator | 129888 | [129888-salvage-yard-simulator.json](./129888-salvage-yard-simulator.json) |
 | Salvagers | 329398 | [329398-salvagers.json](./329398-salvagers.json) |
 | Salvagers | 365885 | [365885-salvagers.json](./365885-salvagers.json) |
@@ -2756,6 +2758,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SawCon 64 | 262761 | [262761-sawcon-64.json](./262761-sawcon-64.json) |
 | Sawdust | 219612 | [219612-sawdust.json](./219612-sawdust.json) |
 | Sawdust | 314039 | [314039-sawdust.json](./314039-sawdust.json) |
+| SawedoffMysteries: Hidden Objects in Copper Gulch | 437192 | [437192-sawedoffmysteries-hidden-objects-in-copper-gulch.json](./437192-sawedoffmysteries-hidden-objects-in-copper-gulch.json) |
 | Sawmania | 355124 | [355124-sawmania.json](./355124-sawmania.json) |
 | Sawmill | 312894 | [312894-sawmill.json](./312894-sawmill.json) |
 | Sawmill Simulator | 389735 | [389735-sawmill-simulator.json](./389735-sawmill-simulator.json) |
@@ -10720,6 +10723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shuriken Sentai Ninninger: Game de Wasshoi!! | 59748 | [59748-shuriken-sentai-ninninger-game-de-wasshoi.json](./59748-shuriken-sentai-ninninger-game-de-wasshoi.json) |
 | Shuriken Trigger | 326074 | [326074-shuriken-trigger.json](./326074-shuriken-trigger.json) |
 | Shurikoo Sprint | 308994 | [308994-shurikoo-sprint.json](./308994-shurikoo-sprint.json) |
+| ShuriSeek | 437220 | [437220-shuriseek.json](./437220-shuriseek.json) |
 | Shuruka Boxing | 348844 | [348844-shuruka-boxing.json](./348844-shuruka-boxing.json) |
 | Shush | 295224 | [295224-shush.json](./295224-shush.json) |
 | Shǔshān: Chū Zhāng Mǎiduàn Bǎn | 368536 | [368536-shushan-chu-zhang-maiduan-ban.json](./368536-shushan-chu-zhang-maiduan-ban.json) |
@@ -14790,6 +14794,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slide Mini | 157814 | [157814-slide-mini.json](./157814-slide-mini.json) |
 | Slide N' Go | 218534 | [218534-slide-n-go.json](./218534-slide-n-go.json) |
 | Slide On Ice | 243714 | [243714-slide-on-ice.json](./243714-slide-on-ice.json) |
+| Slide or Fry | 437186 | [437186-slide-or-fry.json](./437186-slide-or-fry.json) |
 | Slide Puzzle | 301167 | [301167-slide-puzzle.json](./301167-slide-puzzle.json) |
 | Slide Puzzle | 357989 | [357989-slide-puzzle.json](./357989-slide-puzzle.json) |
 | Slide Puzzle World History | 300850 | [300850-slide-puzzle-world-history.json](./300850-slide-puzzle-world-history.json) |
@@ -18055,6 +18060,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solenars Edge Rebirth: After Story | 174173 | [174173-solenars-edge-rebirth-after-story.json](./174173-solenars-edge-rebirth-after-story.json) |
 | Solendara | 297980 | [297980-solendara.json](./297980-solendara.json) |
 | Solene's Spin Story | 349219 | [349219-solenes-spin-story.json](./349219-solenes-spin-story.json) |
+| Solenoid | 437219 | [437219-solenoid.json](./437219-solenoid.json) |
 | Soletrando | 181575 | [181575-soletrando.json](./181575-soletrando.json) |
 | Soletrando: Nova Ortografia | 181940 | [181940-soletrando-nova-ortografia.json](./181940-soletrando-nova-ortografia.json) |
 | Solfege | 240067 | [240067-solfege.json](./240067-solfege.json) |
@@ -27178,6 +27184,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starbump | 377734 | [377734-starbump.json](./377734-starbump.json) |
 | Starbun Island | 436785 | [436785-starbun-island.json](./436785-starbun-island.json) |
 | Starburst Fever Night | 390669 | [390669-starburst-fever-night.json](./390669-starburst-fever-night.json) |
+| StarBurst Incremental | 437209 | [437209-starburst-incremental.json](./437209-starburst-incremental.json) |
 | Starburst Waterslide Slalom | 191306 | [191306-starburst-waterslide-slalom.json](./191306-starburst-waterslide-slalom.json) |
 | Starbust | 181378 | [181378-starbust.json](./181378-starbust.json) |
 | Starbuster | 139004 | [139004-starbuster.json](./139004-starbuster.json) |
@@ -31349,6 +31356,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stuck at Home | 355845 | [355845-stuck-at-home.json](./355845-stuck-at-home.json) |
 | Stuck at Home | 71004 | [71004-stuck-at-home.json](./71004-stuck-at-home.json) |
 | Stuck At Lv. 1 | 305126 | [305126-stuck-at-lv-1.json](./305126-stuck-at-lv-1.json) |
+| Stuck in a Trench | 437207 | [437207-stuck-in-a-trench.json](./437207-stuck-in-a-trench.json) |
 | Stuck in a Well with a Frog | 386083 | [386083-stuck-in-a-well-with-a-frog.json](./386083-stuck-in-a-well-with-a-frog.json) |
 | Stuck in a Yandere Visual Novel... HELP!! | 306888 | [306888-stuck-in-a-yandere-visual-novel-help.json](./306888-stuck-in-a-yandere-visual-novel-help.json) |
 | Stuck in Fears: North-east | 383471 | [383471-stuck-in-fears-north-east.json](./383471-stuck-in-fears-north-east.json) |
