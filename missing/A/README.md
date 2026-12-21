@@ -866,6 +866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Lost Whisker | 381531 | [381531-a-lost-whisker.json](./381531-a-lost-whisker.json) |
 | A Lot Like Love | 102175 | [102175-a-lot-like-love.json](./102175-a-lot-like-love.json) |
 | A Lot of Asteroids | 185347 | [185347-a-lot-of-asteroids.json](./185347-a-lot-of-asteroids.json) |
+| A Lot of Snow | 437469 | [437469-a-lot-of-snow.json](./437469-a-lot-of-snow.json) |
 | A Lot of Universes | 135727 | [135727-a-lot-of-universes.json](./135727-a-lot-of-universes.json) |
 | A Lounge Somewhere | 352388 | [352388-a-lounge-somewhere.json](./352388-a-lounge-somewhere.json) |
 | A Love Colored Blackbird | 217611 | [217611-a-love-colored-blackbird.json](./217611-a-love-colored-blackbird.json) |
@@ -9857,6 +9858,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amnork | 62239 | [62239-amnork.json](./62239-amnork.json) |
 | Amnyam | 345280 | [345280-amnyam.json](./345280-amnyam.json) |
 | Amo | 293087 | [293087-amo.json](./293087-amo.json) |
+| Amochiroom Puzzle: Room Sort | 437436 | [437436-amochiroom-puzzle-room-sort.json](./437436-amochiroom-puzzle-room-sort.json) |
 | Amoeba Battle: Microscopic RTS Action | 131972 | [131972-amoeba-battle-microscopic-rts-action.json](./131972-amoeba-battle-microscopic-rts-action.json) |
 | Amoeba Jump | 195568 | [195568-amoeba-jump.json](./195568-amoeba-jump.json) |
 | Amoebae | 253789 | [253789-amoebae.json](./253789-amoebae.json) |
@@ -10578,6 +10580,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Andy Capp | 13322 | [13322-andy-capp.json](./13322-andy-capp.json) |
 | Andy Capp | 296132 | [296132-andy-capp.json](./296132-andy-capp.json) |
 | Andy Capp | 296133 | [296133-andy-capp.json](./296133-andy-capp.json) |
+| Andy Presents: Cribbage | 437463 | [437463-andy-presents-cribbage.json](./437463-andy-presents-cribbage.json) |
 | Andy Runner | 386818 | [386818-andy-runner.json](./386818-andy-runner.json) |
 | Andy Volcano: Tile Match Story | 247235 | [247235-andy-volcano-tile-match-story.json](./247235-andy-volcano-tile-match-story.json) |
 | Andy's Adventure Game | 316760 | [316760-andys-adventure-game.json](./316760-andys-adventure-game.json) |
@@ -16501,6 +16504,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashen Falls | 78490 | [78490-ashen-falls.json](./78490-ashen-falls.json) |
 | Ashen Knights: Foreshadow | 211412 | [211412-ashen-knights-foreshadow.json](./211412-ashen-knights-foreshadow.json) |
 | Ashen Knights: One Passage | 211181 | [211181-ashen-knights-one-passage.json](./211181-ashen-knights-one-passage.json) |
+| Ashen Reach | 437460 | [437460-ashen-reach.json](./437460-ashen-reach.json) |
 | Ashen Seed | 385547 | [385547-ashen-seed.json](./385547-ashen-seed.json) |
 | Ashen Sky | 299596 | [299596-ashen-sky.json](./299596-ashen-sky.json) |
 | Ashen Throne | 399765 | [399765-ashen-throne.json](./399765-ashen-throne.json) |
