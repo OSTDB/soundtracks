@@ -11048,6 +11048,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Forradia Forever | 102054 | [102054-forradia-forever.json](./102054-forradia-forever.json) |
 | Forrest Byrnes: Up in Smoke | 151970 | [151970-forrest-byrnes-up-in-smoke.json](./151970-forrest-byrnes-up-in-smoke.json) |
 | Forrest Gump: Match 3 Game | 208389 | [208389-forrest-gump-match-3-game.json](./208389-forrest-gump-match-3-game.json) |
+| Fors Magika | 437476 | [437476-fors-magika.json](./437476-fors-magika.json) |
 | Forsake | 181576 | [181576-forsake.json](./181576-forsake.json) |
 | Forsake The Rake | 240240 | [240240-forsake-the-rake.json](./240240-forsake-the-rake.json) |
 | Forsaken | 196138 | [196138-forsaken.json](./196138-forsaken.json) |
