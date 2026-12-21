@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T02:25:55.484Z",
-  "total_soundtracks": 4269,
+  "generated_at": "2026-12-21T04:15:53.194Z",
+  "total_soundtracks": 4270,
   "games": [
     {
       "igdb_id": 292844,
@@ -14650,6 +14650,20 @@
           "album_name": "Encore! (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1NeiAMfCzU1bcOPFz0JkiY",
           "apple_music_url": "https://music.apple.com/us/album/encore-original-game-soundtrack-ep/1790402791",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 402625,
+      "game_name": "Encore",
+      "game_url": "https://ostdb.net/games/encore",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736ec3f8d3752afaa12b3f1acf",
+      "albums": [
+        {
+          "album_name": "Encore! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1NeiAMfCzU1bcOPFz0JkiY",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40185,7 +40199,7 @@
         {
           "album_name": "Ship Miner Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/42pUGK7c5JEz2OHtdYY1EL",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ship-miner-original-soundtrack/6847616590",
           "album_link_url": ""
         }
       ]
