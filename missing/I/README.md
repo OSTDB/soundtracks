@@ -102,6 +102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I am Machine | 371877 | [371877-i-am-machine.json](./371877-i-am-machine.json) |
 | I am Magicami | 172840 | [172840-i-am-magicami.json](./172840-i-am-magicami.json) |
 | I Am Marble | 194058 | [194058-i-am-marble.json](./194058-i-am-marble.json) |
+| I Am Milk | 437432 | [437432-i-am-milk.json](./437432-i-am-milk.json) |
 | I Am Monkey | 372054 | [372054-i-am-monkey.json](./372054-i-am-monkey.json) |
 | I Am Mouse | 197085 | [197085-i-am-mouse.json](./197085-i-am-mouse.json) |
 | I am Neutron | 294172 | [294172-i-am-neutron.json](./294172-i-am-neutron.json) |
@@ -863,6 +864,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I’m Not Allowed in that Store Anymore | 364424 | [364424-i-m-not-allowed-in-that-store-anymore.json](./364424-i-m-not-allowed-in-that-store-anymore.json) |
 | I'm Not Alone | 346713 | [346713-im-not-alone.json](./346713-im-not-alone.json) |
 | I'm Not Alone | 66893 | [66893-im-not-alone.json](./66893-im-not-alone.json) |
+| I'm Not an Idiot | 437474 | [437474-im-not-an-idiot.json](./437474-im-not-an-idiot.json) |
 | I'm Not Crazy | 309866 | [309866-im-not-crazy.json](./309866-im-not-crazy.json) |
 | I'm Not Crazy, Right?: The Cell | 322912 | [322912-im-not-crazy-right-the-cell.json](./322912-im-not-crazy-right-the-cell.json) |
 | I'm Not Crazy, Right?: The Well | 322914 | [322914-im-not-crazy-right-the-well.json](./322914-im-not-crazy-right-the-well.json) |
@@ -1841,6 +1843,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle: Multipliers | 250186 | [250186-idle-multipliers.json](./250186-idle-multipliers.json) |
 | Idleant | 376104 | [376104-idleant.json](./376104-idleant.json) |
 | idleBeer | 55814 | [55814-idlebeer.json](./55814-idlebeer.json) |
+| IdleBound | 437433 | [437433-idlebound.json](./437433-idlebound.json) |
 | IdleCoin | 301497 | [301497-idlecoin.json](./301497-idlecoin.json) |
 | IdleCraft | 289438 | [289438-idlecraft.json](./289438-idlecraft.json) |
 | IdleDev | 264782 | [264782-idledev.json](./264782-idledev.json) |
