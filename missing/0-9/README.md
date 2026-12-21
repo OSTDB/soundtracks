@@ -137,7 +137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | (Not) Just another Space Shooter | 71931 | [71931-not-just-another-space-shooter.json](./71931-not-just-another-space-shooter.json) |
 | (O_O) | 209770 | [209770-o-o.json](./209770-o-o.json) |
 | (T)Raumschiff Surprise - Periode 1 | 131283 | [131283-t-raumschiff-surprise-periode-1.json](./131283-t-raumschiff-surprise-periode-1.json) |
-| (You're Not) Welcome to Rennville | 403239 | [403239-youre-not-welcome-to-rennville.json](./403239-youre-not-welcome-to-rennville.json) |
 | [ Content Deleted ] | 355606 | [355606-content-deleted.json](./355606-content-deleted.json) |
 | [ VOID ] | 384048 | [384048-void.json](./384048-void.json) |
 | [Afantasia] | 346494 | [346494-afantasia.json](./346494-afantasia.json) |
@@ -1335,7 +1334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1428: Shadows over Silesia - Tourney at the Bear Rock | 289334 | [289334-1428-shadows-over-silesia-tourney-at-the-bear-rock.json](./289334-1428-shadows-over-silesia-tourney-at-the-bear-rock.json) |
 | 144 | 370382 | [370382-144.json](./370382-144.json) |
 | 1492 | 309159 | [309159-1492.json](./309159-1492.json) |
-| 1492: Anno Domini | 402829 | [402829-1492-anno-domini.json](./402829-1492-anno-domini.json) |
 | 1492: Colonization of the New World | 373086 | [373086-1492-colonization-of-the-new-world.json](./373086-1492-colonization-of-the-new-world.json) |
 | 1497: Five Years After | 38856 | [38856-1497-five-years-after.json](./38856-1497-five-years-after.json) |
 | 14Days | 98412 | [98412-14days.json](./98412-14days.json) |
@@ -1545,7 +1543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1958: Dancing with Fear | 216434 | [216434-1958-dancing-with-fear.json](./216434-1958-dancing-with-fear.json) |
 | 1960: What Was Left Behind | 433346 | [433346-1960-what-was-left-behind.json](./433346-1960-what-was-left-behind.json) |
 | 1960s Locospotter | 83109 | [83109-1960s-locospotter.json](./83109-1960s-locospotter.json) |
-| 1964: Echos of the Past | 402830 | [402830-1964-echos-of-the-past.json](./402830-1964-echos-of-the-past.json) |
 | 1968 | 141731 | [141731-1968.json](./141731-1968.json) |
 | 1971 Project Helios | 124919 | [124919-1971-project-helios.json](./124919-1971-project-helios.json) |
 | 1971 Project Helios: Collector's Edition | 136006 | [136006-1971-project-helios-collectors-edition.json](./136006-1971-project-helios-collectors-edition.json) |
@@ -2068,7 +2065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2260 | 106385 | [106385-2260.json](./106385-2260.json) |
 | 23 Miles Deep | 172555 | [172555-23-miles-deep.json](./172555-23-miles-deep.json) |
 | 23 Seconds to 5 | 164309 | [164309-23-seconds-to-5.json](./164309-23-seconds-to-5.json) |
-| 23:61 | 403401 | [403401-23-61.json](./403401-23-61.json) |
 | 2310 seconds in Hell | 189954 | [189954-2310-seconds-in-hell.json](./189954-2310-seconds-in-hell.json) |
 | 2351: Apocalypsis | 304667 | [304667-2351-apocalypsis.json](./304667-2351-apocalypsis.json) |
 | 23UL | 157314 | [157314-23ul.json](./157314-23ul.json) |
@@ -3658,7 +3654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8 Ball Legend: Online Pool | 233120 | [233120-8-ball-legend-online-pool.json](./233120-8-ball-legend-online-pool.json) |
 | 8 Ball Pool | 39185 | [39185-8-ball-pool.json](./39185-8-ball-pool.json) |
 | 8 Ball Pool Classic | 277416 | [277416-8-ball-pool-classic.json](./277416-8-ball-pool-classic.json) |
-| 8 Ball Pool Online | 403400 | [403400-8-ball-pool-online.json](./403400-8-ball-pool-online.json) |
 | 8 Ball: Reborn | 337783 | [337783-8-ball-reborn.json](./337783-8-ball-reborn.json) |
 | 8 beat Story | 56167 | [56167-8-beat-story.json](./56167-8-beat-story.json) |
 | 8 Bit Armies: Limited Edition | 185707 | [185707-8-bit-armies-limited-edition.json](./185707-8-bit-armies-limited-edition.json) |
