@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T22:45:54.965Z",
-  "total_soundtracks": 4292,
+  "generated_at": "2026-12-21T22:55:54.967Z",
+  "total_soundtracks": 4293,
   "games": [
     {
       "igdb_id": 292844,
@@ -24229,6 +24229,20 @@
       ]
     },
     {
+      "igdb_id": 399154,
+      "game_name": "Jotunnslayer: Hordes of Hel - Conan",
+      "game_url": "https://ostdb.net/games/jotunnslayer-hordes-of-hel-conan",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732c92fa8b6f0d585554c0932e",
+      "albums": [
+        {
+          "album_name": "Jotunnslayer: Hordes of Hel Conan (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5cs31Ine960kp1pddC3YMC",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1352,
       "game_name": "Journey",
       "game_url": "https://ostdb.net/games/journey",
@@ -35657,7 +35671,7 @@
         {
           "album_name": "Punch Upon a Time (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3oRhYDksxnkH0fS4kyBEGZ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/punch-upon-a-time-official-game-soundtrack/6846728977",
           "album_link_url": ""
         }
       ]
