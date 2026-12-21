@@ -669,6 +669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Call of Duty 3: Gold Edition | 47466 | [47466-call-of-duty-3-gold-edition.json](./47466-call-of-duty-3-gold-edition.json) |
 | Call of Duty 3: Special Edition | 294563 | [294563-call-of-duty-3-special-edition.json](./294563-call-of-duty-3-special-edition.json) |
 | Call of Duty 3: Valor Map Pack | 294569 | [294569-call-of-duty-3-valor-map-pack.json](./294569-call-of-duty-3-valor-map-pack.json) |
+| Call of Duty 3: XEX Recomp | 437457 | [437457-call-of-duty-3-xex-recomp.json](./437457-call-of-duty-3-xex-recomp.json) |
 | Call of Duty 4: Modern Warfare | 134651 | [134651-call-of-duty-4-modern-warfare.json](./134651-call-of-duty-4-modern-warfare.json) |
 | Call of Duty 4: Modern Warfare | 135294 | [135294-call-of-duty-4-modern-warfare.json](./135294-call-of-duty-4-modern-warfare.json) |
 | Call of Duty 4: Modern Warfare - Game of the Year Edition | 290723 | [290723-call-of-duty-4-modern-warfare-game-of-the-year-edition.json](./290723-call-of-duty-4-modern-warfare-game-of-the-year-edition.json) |
@@ -1931,6 +1932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capitals Quizzer: Regions Mode | 257463 | [257463-capitals-quizzer-regions-mode.json](./257463-capitals-quizzer-regions-mode.json) |
 | Capitan Sevilla | 39087 | [39087-capitan-sevilla.json](./39087-capitan-sevilla.json) |
 | Capitol Hill | 94621 | [94621-capitol-hill.json](./94621-capitol-hill.json) |
+| Capo Rising | 437473 | [437473-capo-rising.json](./437473-capo-rising.json) |
 | Capoeira Fighter | 291503 | [291503-capoeira-fighter.json](./291503-capoeira-fighter.json) |
 | Capoeira Fighter 3 | 93988 | [93988-capoeira-fighter-3.json](./93988-capoeira-fighter-3.json) |
 | Capoeira Legends: Path to Freedom - Chapter 1 | 196192 | [196192-capoeira-legends-path-to-freedom-chapter-1.json](./196192-capoeira-legends-path-to-freedom-chapter-1.json) |
@@ -8826,6 +8828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Fun | 226312 | [226312-christmas-fun.json](./226312-christmas-fun.json) |
 | Christmas Games Puzzle For Kids | 93862 | [93862-christmas-games-puzzle-for-kids.json](./93862-christmas-games-puzzle-for-kids.json) |
 | Christmas Gift Catcher | 325789 | [325789-christmas-gift-catcher.json](./325789-christmas-gift-catcher.json) |
+| Christmas Gingerbread Cookie Shop | 437437 | [437437-christmas-gingerbread-cookie-shop.json](./437437-christmas-gingerbread-cookie-shop.json) |
 | Christmas Girls | 279522 | [279522-christmas-girls.json](./279522-christmas-girls.json) |
 | Christmas Griddlers | 168903 | [168903-christmas-griddlers.json](./168903-christmas-griddlers.json) |
 | Christmas Griddlers: Journey to Santa | 88653 | [88653-christmas-griddlers-journey-to-santa.json](./88653-christmas-griddlers-journey-to-santa.json) |
@@ -15721,6 +15724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CoolPaintrVR | 99771 | [99771-coolpaintrvr.json](./99771-coolpaintrvr.json) |
 | Coolson’s Chocolate Alphabet | 266835 | [266835-coolson-s-chocolate-alphabet.json](./266835-coolson-s-chocolate-alphabet.json) |
 | Coolson's Pocket Pack | 41515 | [41515-coolsons-pocket-pack.json](./41515-coolsons-pocket-pack.json) |
+| Cooltopia Survivors | 437431 | [437431-cooltopia-survivors.json](./437431-cooltopia-survivors.json) |
 | Cooly Skunk | 132647 | [132647-cooly-skunk.json](./132647-cooly-skunk.json) |
 | Coonwood | 215010 | [215010-coonwood.json](./215010-coonwood.json) |
 | Coop Catacombs | 293895 | [293895-coop-catacombs.json](./293895-coop-catacombs.json) |
@@ -18060,6 +18064,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Dungeon Tavern | 359545 | [359545-crazy-dungeon-tavern.json](./359545-crazy-dungeon-tavern.json) |
 | Crazy Economy Craft | 71047 | [71047-crazy-economy-craft.json](./71047-crazy-economy-craft.json) |
 | Crazy Edition of Stunts | 219230 | [219230-crazy-edition-of-stunts.json](./219230-crazy-edition-of-stunts.json) |
+| Crazy Eights | 437468 | [437468-crazy-eights.json](./437468-crazy-eights.json) |
 | Crazy Eights | 70353 | [70353-crazy-eights.json](./70353-crazy-eights.json) |
 | Crazy Eights 3D Premium | 391931 | [391931-crazy-eights-3d-premium.json](./391931-crazy-eights-3d-premium.json) |
 | Crazy Empress | 385798 | [385798-crazy-empress.json](./385798-crazy-empress.json) |
@@ -21812,6 +21817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cutie Pets Pick Berries | 85068 | [85068-cutie-pets-pick-berries.json](./85068-cutie-pets-pick-berries.json) |
 | Cutie Q | 21674 | [21674-cutie-q.json](./21674-cutie-q.json) |
 | Cutie Smile: Kimi to Issho ni | 398994 | [398994-cutie-smile-kimi-to-issho-ni.json](./398994-cutie-smile-kimi-to-issho-ni.json) |
+| Cutie Sort | 437441 | [437441-cutie-sort.json](./437441-cutie-sort.json) |
 | Cutie Suzuki no Ringside Angel | 45732 | [45732-cutie-suzuki-no-ringside-angel.json](./45732-cutie-suzuki-no-ringside-angel.json) |
 | Cutie Tutti Frutti | 207534 | [207534-cutie-tutti-frutti.json](./207534-cutie-tutti-frutti.json) |
 | Cutieheart | 182064 | [182064-cutieheart.json](./182064-cutieheart.json) |
