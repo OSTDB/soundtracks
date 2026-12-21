@@ -1416,6 +1416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Game of Evolution | 310024 | [310024-game-of-evolution.json](./310024-game-of-evolution.json) |
 | Game of Fate | 319669 | [319669-game-of-fate.json](./319669-game-of-fate.json) |
 | Game of Fate 2: A Century's Promise | 326290 | [326290-game-of-fate-2-a-centurys-promise.json](./326290-game-of-fate-2-a-centurys-promise.json) |
+| Game of Games and Games | 436725 | [436725-game-of-games-and-games.json](./436725-game-of-games-and-games.json) |
 | Game of Goats | 139020 | [139020-game-of-goats.json](./139020-game-of-goats.json) |
 | Game of Gods | 336588 | [336588-game-of-gods.json](./336588-game-of-gods.json) |
 | Game of Hearts | 348766 | [348766-game-of-hearts.json](./348766-game-of-hearts.json) |
@@ -4645,6 +4646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gigglebug | 175094 | [175094-gigglebug.json](./175094-gigglebug.json) |
 | Giggleland | 340535 | [340535-giggleland.json](./340535-giggleland.json) |
 | Giggly's Park | 285083 | [285083-gigglys-park.json](./285083-gigglys-park.json) |
+| Gigi Murin's World of Whimsy | 436771 | [436771-gigi-murins-world-of-whimsy.json](./436771-gigi-murins-world-of-whimsy.json) |
 | Gigils | 391762 | [391762-gigils.json](./391762-gigils.json) |
 | Gigolo | 40777 | [40777-gigolo.json](./40777-gigolo.json) |
 | Gigolo Assassin | 397359 | [397359-gigolo-assassin.json](./397359-gigolo-assassin.json) |
@@ -5028,6 +5030,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Give It Up! Plus | 114160 | [114160-give-it-up-plus.json](./114160-give-it-up-plus.json) |
 | Give Me All Your Love | 282520 | [282520-give-me-all-your-love.json](./282520-give-me-all-your-love.json) |
 | Give Me Back My Fruit | 351519 | [351519-give-me-back-my-fruit.json](./351519-give-me-back-my-fruit.json) |
+| Give Me Back My Goat! | 436699 | [436699-give-me-back-my-goat.json](./436699-give-me-back-my-goat.json) |
 | Give Me Back! | 391099 | [391099-give-me-back.json](./391099-give-me-back.json) |
 | Give Me Clair Back | 290944 | [290944-give-me-clair-back.json](./290944-give-me-clair-back.json) |
 | Give Me More Pills | 181094 | [181094-give-me-more-pills.json](./181094-give-me-more-pills.json) |
@@ -8711,6 +8714,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grandma With A Gun | 335276 | [335276-grandma-with-a-gun.json](./335276-grandma-with-a-gun.json) |
 | Grandma, No! | 328915 | [328915-grandma-no.json](./328915-grandma-no.json) |
 | Grandma: Black Sea | 433517 | [433517-grandma-black-sea.json](./433517-grandma-black-sea.json) |
+| Grandma's Button Shop | 437333 | [437333-grandmas-button-shop.json](./437333-grandmas-button-shop.json) |
 | Grandma's Cane | 256044 | [256044-grandmas-cane.json](./256044-grandmas-cane.json) |
 | Grandma's Cheese | 246836 | [246836-grandmas-cheese.json](./246836-grandmas-cheese.json) |
 | GrandMa’s Delicious Cakes: A Forgotten Hill Tale | 388677 | [388677-grandma-s-delicious-cakes-a-forgotten-hill-tale.json](./388677-grandma-s-delicious-cakes-a-forgotten-hill-tale.json) |
@@ -8718,6 +8722,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grandma's Garden | 376810 | [376810-grandmas-garden.json](./376810-grandmas-garden.json) |
 | Grandma's Garden | 99669 | [99669-grandmas-garden.json](./99669-grandmas-garden.json) |
 | Grandma's Ghosts | 176307 | [176307-grandmas-ghosts.json](./176307-grandmas-ghosts.json) |
+| Grandma's House | 437330 | [437330-grandmas-house.json](./437330-grandmas-house.json) |
 | Grandma's House: College Days | 274923 | [274923-grandmas-house-college-days.json](./274923-grandmas-house-college-days.json) |
 | Grandma's In Hell | 323009 | [323009-grandmas-in-hell.json](./323009-grandmas-in-hell.json) |
 | Grandma's Kitchen | 264007 | [264007-grandmas-kitchen.json](./264007-grandmas-kitchen.json) |
@@ -11998,6 +12003,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guns & Ammo: Point of Impact Reloaded | 60843 | [60843-guns-and-ammo-point-of-impact-reloaded.json](./60843-guns-and-ammo-point-of-impact-reloaded.json) |
 | Guns & Bots | 304906 | [304906-guns-and-bots.json](./304906-guns-and-bots.json) |
 | Guns & Fishes | 234403 | [234403-guns-and-fishes.json](./234403-guns-and-fishes.json) |
+| Guns & Gargoyles | 437331 | [437331-guns-and-gargoyles.json](./437331-guns-and-gargoyles.json) |
 | Guns & Thorns | 393193 | [393193-guns-and-thorns.json](./393193-guns-and-thorns.json) |
 | Guns 30 | 198476 | [198476-guns-30.json](./198476-guns-30.json) |
 | Guns 4 Hire | 117728 | [117728-guns-4-hire.json](./117728-guns-4-hire.json) |
