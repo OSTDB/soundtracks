@@ -1333,6 +1333,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quizee | 171897 | [171897-quizee.json](./171897-quizee.json) |
 | Quizei | 375799 | [375799-quizei.json](./375799-quizei.json) |
 | QuizFizz | 255140 | [255140-quizfizz.json](./255140-quizfizz.json) |
+| QuizHub: Revived | 437464 | [437464-quizhub-revived.json](./437464-quizhub-revived.json) |
 | QuizKnock Stadium | 153511 | [153511-quizknock-stadium.json](./153511-quizknock-stadium.json) |
 | Quizl | 225272 | [225272-quizl.json](./225272-quizl.json) |
 | QuizMania | 320156 | [320156-quizmania.json](./320156-quizmania.json) |
