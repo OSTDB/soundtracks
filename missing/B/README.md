@@ -10002,6 +10002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blackhaven | 160683 | [160683-blackhaven.json](./160683-blackhaven.json) |
 | Blackhawk Striker 2 | 206293 | [206293-blackhawk-striker-2.json](./206293-blackhawk-striker-2.json) |
 | Blackhead Removal Game | 436450 | [436450-blackhead-removal-game.json](./436450-blackhead-removal-game.json) |
+| Blackhead Removal Game: 3D ASMR Pore Clinic | 437430 | [437430-blackhead-removal-game-3d-asmr-pore-clinic.json](./437430-blackhead-removal-game-3d-asmr-pore-clinic.json) |
 | Blackheart | 249897 | [249897-blackheart.json](./249897-blackheart.json) |
 | BlackHill | 211005 | [211005-blackhill.json](./211005-blackhill.json) |
 | Blackhole | 13220 | [13220-blackhole.json](./13220-blackhole.json) |
