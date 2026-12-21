@@ -4653,6 +4653,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inko Beasts | 334974 | [334974-inko-beasts.json](./334974-inko-beasts.json) |
 | Inko Joshikosei | 97692 | [97692-inko-joshikosei.json](./97692-inko-joshikosei.json) |
 | Inkogita | 436395 | [436395-inkogita.json](./436395-inkogita.json) |
+| Inkognito | 436493 | [436493-inkognito.json](./436493-inkognito.json) |
 | Inkognito for iPad | 175081 | [175081-inkognito-for-ipad.json](./175081-inkognito-for-ipad.json) |
 | Inkoid | 390615 | [390615-inkoid.json](./390615-inkoid.json) |
 | Inkonbini: One Store. Many Stories - Digital Deluxe Edition | 434624 | [434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json](./434624-inkonbini-one-store-many-stories-digital-deluxe-edition.json) |
@@ -6274,7 +6275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iroha Nihoheto | 347554 | [347554-iroha-nihoheto.json](./347554-iroha-nihoheto.json) |
 | Iromaze Ink Shop | 250244 | [250244-iromaze-ink-shop.json](./250244-iromaze-ink-shop.json) |
 | Iron | 394633 | [394633-iron.json](./394633-iron.json) |
-| Iron & Ivory | 401037 | [401037-iron-and-ivory.json](./401037-iron-and-ivory.json) |
 | Iron & Lead | 271005 | [271005-iron-and-lead.json](./271005-iron-and-lead.json) |
 | Iron & Rust: Complete Edition | 183985 | [183985-iron-and-rust-complete-edition.json](./183985-iron-and-rust-complete-edition.json) |
 | Iron Aces | 45853 | [45853-iron-aces.json](./45853-iron-aces.json) |
