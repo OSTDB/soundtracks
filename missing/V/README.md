@@ -995,7 +995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Variant 22 | 234674 | [234674-variant-22.json](./234674-variant-22.json) |
 | Variant: Limits | 69317 | [69317-variant-limits.json](./69317-variant-limits.json) |
 | Variations on Coda to Yellow Sky (Im/Perfect Dawn: Repeat) | 140136 | [140136-variations-on-coda-to-yellow-sky-im-perfect-dawn-repeat.json](./140136-variations-on-coda-to-yellow-sky-im-perfect-dawn-repeat.json) |
-| Variator | 400703 | [400703-variator.json](./400703-variator.json) |
 | Varicella | 9519 | [9519-varicella.json](./9519-varicella.json) |
 | VariDungeon | 307350 | [307350-varidungeon.json](./307350-varidungeon.json) |
 | Variety Mecha | 196352 | [196352-variety-mecha.json](./196352-variety-mecha.json) |
@@ -1633,7 +1632,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veritas Tales: Witch of the Dark Castle | 399423 | [399423-veritas-tales-witch-of-the-dark-castle.json](./399423-veritas-tales-witch-of-the-dark-castle.json) |
 | Veritex | 81166 | [81166-veritex.json](./81166-veritex.json) |
 | Veritus | 260627 | [260627-veritus.json](./260627-veritus.json) |
-| Veriventure | 400851 | [400851-veriventure.json](./400851-veriventure.json) |
 | Verjaded | 179512 | [179512-verjaded.json](./179512-verjaded.json) |
 | Verkehrsspiele 1 | 283016 | [283016-verkehrsspiele-1.json](./283016-verkehrsspiele-1.json) |
 | Verkehrsspiele 2 | 283017 | [283017-verkehrsspiele-2.json](./283017-verkehrsspiele-2.json) |
@@ -1732,7 +1730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Versus: The Lost Ones | 34598 | [34598-versus-the-lost-ones.json](./34598-versus-the-lost-ones.json) |
 | Versus: Unfriendly Frenzy | 198008 | [198008-versus-unfriendly-frenzy.json](./198008-versus-unfriendly-frenzy.json) |
 | Versus. | 201700 | [201700-versus.json](./201700-versus.json) |
-| VertalStrike | 400892 | [400892-vertalstrike.json](./400892-vertalstrike.json) |
 | Vertebreaker | 128764 | [128764-vertebreaker.json](./128764-vertebreaker.json) |
 | Vertex | 142255 | [142255-vertex.json](./142255-vertex.json) |
 | Vertex | 314185 | [314185-vertex.json](./314185-vertex.json) |
@@ -2614,7 +2611,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Violet's Party Mania | 219518 | [219518-violets-party-mania.json](./219518-violets-party-mania.json) |
 | Violeta | 176940 | [176940-violeta.json](./176940-violeta.json) |
 | Violeta | 327043 | [327043-violeta.json](./327043-violeta.json) |
-| Violeta Goes to the Dentist | 400583 | [400583-violeta-goes-to-the-dentist.json](./400583-violeta-goes-to-the-dentist.json) |
 | Violetshift | 260501 | [260501-violetshift.json](./260501-violetshift.json) |
 | Violett | 18734 | [18734-violett.json](./18734-violett.json) |
 | Violett Remastered | 164712 | [164712-violett-remastered.json](./164712-violett-remastered.json) |
@@ -3208,7 +3204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vital | 232013 | [232013-vital.json](./232013-vital.json) |
 | Vital Bracelet Arena | 270627 | [270627-vital-bracelet-arena.json](./270627-vital-bracelet-arena.json) |
 | Vital Bracelet Digital Monster | 336184 | [336184-vital-bracelet-digital-monster.json](./336184-vital-bracelet-digital-monster.json) |
-| Vital Charge | 400312 | [400312-vital-charge.json](./400312-vital-charge.json) |
 | Vital Device: Entrapped by the Queen | 124497 | [124497-vital-device-entrapped-by-the-queen.json](./124497-vital-device-entrapped-by-the-queen.json) |
 | Vital Force | 62188 | [62188-vital-force.json](./62188-vital-force.json) |
 | Vital Light | 38838 | [38838-vital-light.json](./38838-vital-light.json) |
@@ -3909,7 +3904,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vosaria: Lair of the Forgotten | 118576 | [118576-vosaria-lair-of-the-forgotten.json](./118576-vosaria-lair-of-the-forgotten.json) |
 | Vospetka Simulator | 392549 | [392549-vospetka-simulator.json](./392549-vospetka-simulator.json) |
 | Vosphia | 224558 | [224558-vosphia.json](./224558-vosphia.json) |
-| Vossarium | 400517 | [400517-vossarium.json](./400517-vossarium.json) |
 | Vostok 2061 | 216849 | [216849-vostok-2061.json](./216849-vostok-2061.json) |
 | Vostok Inc. | 44141 | [44141-vostok-inc.json](./44141-vostok-inc.json) |
 | Vote: The Game | 93554 | [93554-vote-the-game.json](./93554-vote-the-game.json) |
@@ -4011,7 +4005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voxrush | 211138 | [211138-voxrush.json](./211138-voxrush.json) |
 | VoxStory | 137887 | [137887-voxstory.json](./137887-voxstory.json) |
 | VoxSys | 247847 | [247847-voxsys.json](./247847-voxsys.json) |
-| Voxtale | 400733 | [400733-voxtale.json](./400733-voxtale.json) |
 | Voya Nui Online Game | 155023 | [155023-voya-nui-online-game.json](./155023-voya-nui-online-game.json) |
 | Voyage | 119617 | [119617-voyage.json](./119617-voyage.json) |
 | Voyage | 232012 | [232012-voyage.json](./232012-voyage.json) |
