@@ -1174,6 +1174,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 12 | 97108 | [97108-12.json](./97108-12.json) |
 | 12 Bananas | 151376 | [151376-12-bananas.json](./151376-12-bananas.json) |
 | 12 Bullets to Midnight | 349287 | [349287-12-bullets-to-midnight.json](./349287-12-bullets-to-midnight.json) |
+| 12 Days of Madvent | 436354 | [436354-12-days-of-madvent.json](./436354-12-days-of-madvent.json) |
 | 12 Dino Games in 1 | 54970 | [54970-12-dino-games-in-1.json](./54970-12-dino-games-in-1.json) |
 | 12 Gatsu Monogatari: December Story | 98098 | [98098-12-gatsu-monogatari-december-story.json](./98098-12-gatsu-monogatari-december-story.json) |
 | 12 Hours | 117354 | [117354-12-hours.json](./117354-12-hours.json) |
@@ -1731,6 +1732,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 jeux en 1 I Titeuf: Ze Gag Machine + Titeuf: Méga-Compet' | 82103 | [82103-2-jeux-en-1-i-titeuf-ze-gag-machine-titeuf-mega-compet.json](./82103-2-jeux-en-1-i-titeuf-ze-gag-machine-titeuf-mega-compet.json) |
 | 2 Lane Racers | 239430 | [239430-2-lane-racers.json](./239430-2-lane-racers.json) |
 | 2 Late 2 Evade | 216773 | [216773-2-late-2-evade.json](./216773-2-late-2-evade.json) |
+| 2 Mages 2 Manus | 436505 | [436505-2-mages-2-manus.json](./436505-2-mages-2-manus.json) |
 | 2 Many Pixels | 236037 | [236037-2-many-pixels.json](./236037-2-many-pixels.json) |
 | 2 Minutes 16 Seconds | 367672 | [367672-2-minutes-16-seconds.json](./367672-2-minutes-16-seconds.json) |
 | 2 Minutes in Space | 311679 | [311679-2-minutes-in-space.json](./311679-2-minutes-in-space.json) |
@@ -4060,7 +4062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Übercat Overdrive | 315649 | [315649-ubercat-overdrive.json](./315649-ubercat-overdrive.json) |
 | Última Mensagem 2 | 316171 | [316171-ultima-mensagem-2.json](./316171-ultima-mensagem-2.json) |
 | Ürs | 300433 | [300433-urs.json](./300433-urs.json) |
-| Život Není Krásný: Poslední Exekuce | 401633 | [401633-zivot-neni-krasny-posledni-exekuce.json](./401633-zivot-neni-krasny-posledni-exekuce.json) |
 | Żulionerzy | 436086 | [436086-zulionerzy.json](./436086-zulionerzy.json) |
 | ΔV: Rings of Saturn - Space Furry Edition | 210944 | [210944-v-rings-of-saturn-space-furry-edition.json](./210944-v-rings-of-saturn-space-furry-edition.json) |
 | μ | 232824 | [232824-.json](./232824-.json) |
