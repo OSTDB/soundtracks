@@ -5428,6 +5428,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Decimals | 44355 | [44355-decimals.json](./44355-decimals.json) |
 | Decimals 2 | 44356 | [44356-decimals-2.json](./44356-decimals-2.json) |
 | Decimate Drive | 243460 | [243460-decimate-drive.json](./243460-decimate-drive.json) |
+| Decimate Drive 2 | 436721 | [436721-decimate-drive-2.json](./436721-decimate-drive-2.json) |
 | Decimated | 206358 | [206358-decimated.json](./206358-decimated.json) |
 | Decimation | 390437 | [390437-decimation.json](./390437-decimation.json) |
 | Decimation X | 66374 | [66374-decimation-x.json](./66374-decimation-x.json) |
@@ -6798,6 +6799,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delver Quest | 384015 | [384015-delver-quest.json](./384015-delver-quest.json) |
 | Delver's Drop | 64697 | [64697-delvers-drop.json](./64697-delvers-drop.json) |
 | Delverium | 291342 | [291342-delverium.json](./291342-delverium.json) |
+| DelveWright | 436695 | [436695-delvewright.json](./436695-delvewright.json) |
 | Delvin: Origins | 369303 | [369303-delvin-origins.json](./369303-delvin-origins.json) |
 | Delving Deep | 226748 | [226748-delving-deep.json](./226748-delving-deep.json) |
 | Delving The Depths | 349994 | [349994-delving-the-depths.json](./349994-delving-the-depths.json) |
@@ -11916,6 +11918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dive or Die: Children of Rain | 391055 | [391055-dive-or-die-children-of-rain.json](./391055-dive-or-die-children-of-rain.json) |
 | Dive The Depths | 285021 | [285021-dive-the-depths.json](./285021-dive-the-depths.json) |
 | Dive to the Abyssal Void | 235404 | [235404-dive-to-the-abyssal-void.json](./235404-dive-to-the-abyssal-void.json) |
+| Dive Up | 436706 | [436706-dive-up.json](./436706-dive-up.json) |
 | Dive with Sylvia VR | 119870 | [119870-dive-with-sylvia-vr.json](./119870-dive-with-sylvia-vr.json) |
 | Dive: Starpath | 83941 | [83941-dive-starpath.json](./83941-dive-starpath.json) |
 | Dive: The Conquest of Silver Eye | 72538 | [72538-dive-the-conquest-of-silver-eye.json](./72538-dive-the-conquest-of-silver-eye.json) |
@@ -19117,6 +19120,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ducks in a Row | 208268 | [208268-ducks-in-a-row.json](./208268-ducks-in-a-row.json) |
 | Ducks in a Row | 288811 | [288811-ducks-in-a-row.json](./288811-ducks-in-a-row.json) |
 | Ducks in Space | 123344 | [123344-ducks-in-space.json](./123344-ducks-in-space.json) |
+| Ducks vs Geese TD | 436703 | [436703-ducks-vs-geese-td.json](./436703-ducks-vs-geese-td.json) |
 | Ducks' Wrath | 148892 | [148892-ducks-wrath.json](./148892-ducks-wrath.json) |
 | Duckside | 295239 | [295239-duckside.json](./295239-duckside.json) |
 | DuckSoup Dungeon | 177471 | [177471-ducksoup-dungeon.json](./177471-ducksoup-dungeon.json) |
@@ -20575,10 +20579,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duskborn | 265095 | [265095-duskborn.json](./265095-duskborn.json) |
 | Duskbound | 258197 | [258197-duskbound.json](./258197-duskbound.json) |
 | DuskBreakers | 194239 | [194239-duskbreakers.json](./194239-duskbreakers.json) |
+| Duskcrown | 436698 | [436698-duskcrown.json](./436698-duskcrown.json) |
 | Duskers | 16707 | [16707-duskers.json](./16707-duskers.json) |
 | Duskfade | 310665 | [310665-duskfade.json](./310665-duskfade.json) |
 | Duskfall | 316260 | [316260-duskfall.json](./316260-duskfall.json) |
 | Duskfire | 435183 | [435183-duskfire.json](./435183-duskfire.json) |
+| Duskhold | 436714 | [436714-duskhold.json](./436714-duskhold.json) |
 | Duskless: The Clockwork Army | 118057 | [118057-duskless-the-clockwork-army.json](./118057-duskless-the-clockwork-army.json) |
 | Dusklight Manor | 255096 | [255096-dusklight-manor.json](./255096-dusklight-manor.json) |
 | Duskmarch | 348042 | [348042-duskmarch.json](./348042-duskmarch.json) |
