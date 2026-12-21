@@ -1,10 +1,10 @@
 {
-  "license": "CC-BY-NC-SA-4.0",
-  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
-  "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T17:55:55.989Z",
-  "total_soundtracks": 4284,
+  "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
+  "generated_at": "2026-12-21T18:55:57.790Z",
+  "total_soundtracks": 4285,
   "games": [
     {
       "igdb_id": 292844,
@@ -17057,7 +17057,7 @@
         {
           "album_name": "Flaghead Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0eQyli1MIE5lDWfIMeAGvH",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/flaghead-original-soundtrack/1895543277",
           "album_link_url": ""
         }
       ]
@@ -43776,6 +43776,20 @@
           "album_name": "Stellaris: Megacorp (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/311OOzX7zp064DwXsd9e71",
           "apple_music_url": "https://music.apple.com/us/album/stellaris-megacorp-original-game-soundtrack-ep/1532053721",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 400035,
+      "game_name": "Stellaris: Willpower",
+      "game_url": "https://ostdb.net/games/stellaris-willpower",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b69a9f67977f273d31d8cd4",
+      "albums": [
+        {
+          "album_name": "Stellaris: Willpower (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/25vYxja0dbg5RZ5Tr05C7s",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
