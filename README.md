@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,275" src="https://img.shields.io/badge/soundtracks-4%2C275-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,792" src="https://img.shields.io/badge/games-3%2C792-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 347,253" src="https://img.shields.io/badge/missing-347%2C253-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 346,406" src="https://img.shields.io/badge/missing-346%2C406-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/yokus-island-express"><img src="https://i.scdn.co/image/ab67616d0000b273f62eb8e41ffe9caa2b0b6ba5" width="120" height="120" alt="" /></a><br /><sub><b>Yoku's Island Express</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/iron-and-ivory"><img src="https://i.scdn.co/image/ab67616d0000b27336a1f41a11a80216562599b7" width="120" height="120" alt="" /></a><br /><sub><b>Iron &amp; Ivory</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/zivot-neni-krasny-posledni-exekuce"><img src="https://i.scdn.co/image/ab67616d0000b27301f60d5d1e7cb674dbab9daa" width="120" height="120" alt="" /></a><br /><sub><b>Život Není Krásný: Poslední Exekuce</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/candellum"><img src="https://i.scdn.co/image/ab67616d0000b273e88c69526ab2cedcd01f0c70" width="120" height="120" alt="" /></a><br /><sub><b>Candellum</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rogue-quest"><img src="https://i.scdn.co/image/ab67616d0000b27328b9a99c6c5a109fe96a9e59" width="120" height="120" alt="" /></a><br /><sub><b>Rogue Quest</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/encore"><img src="https://i.scdn.co/image/ab67616d0000b2736ec3f8d3752afaa12b3f1acf" width="120" height="120" alt="" /></a><br /><sub><b>Encore</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ship-miner"><img src="https://i.scdn.co/image/ab67616d0000b273108784a1ea6f2447ecff8fe5" width="120" height="120" alt="" /></a><br /><sub><b>Ship Miner</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/astreias-gift"><img src="https://i.scdn.co/image/ab67616d0000b273220e24a83c7609d46088785f" width="120" height="120" alt="" /></a><br /><sub><b>Astreia's Gift</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-witcher-3-wild-hunt-songs-of-the-past"><img src="https://i.scdn.co/image/ab67616d0000b273847bd094afa85cd974a97f1a" width="120" height="120" alt="" /></a><br /><sub><b>The Witcher 3: Wild Hunt - Songs of the Past</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/union-max"><img src="https://i.scdn.co/image/ab67616d0000b2730d11081b0db519072353a8ac" width="120" height="120" alt="" /></a><br /><sub><b>Union Max</b></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-labyrinth-on-burrow-hill"><img src="https://i.scdn.co/image/ab67616d0000b2732e7b6e6c29b2537131350dd0" width="120" height="120" alt="" /></a><br /><sub><b>The Labyrinth on Burrow Hill</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sovereigns-end"><img src="https://i.scdn.co/image/ab67616d0000b2739fb2b5debf67db433a7fad02" width="120" height="120" alt="" /></a><br /><sub><b>Sovereign's End</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/encore"><img src="https://i.scdn.co/image/ab67616d0000b2736ec3f8d3752afaa12b3f1acf" width="120" height="120" alt="" /></a><br /><sub><b>Encore</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parasomnia-verum-2"><img src="https://i.scdn.co/image/ab67616d0000b2733dcd93e421007bf72313d105" width="120" height="120" alt="" /></a><br /><sub><b>Parasomnia Verum 2</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/theos-cities-of-myth"><img src="https://i.scdn.co/image/ab67616d0000b2733f7c8a10c6a91ecb081dc7ae" width="120" height="120" alt="" /></a><br /><sub><b>Theos: Cities of Myth</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/farsight"><img src="https://i.scdn.co/image/ab67616d0000b2733b704a460939bd8b1525de19" width="120" height="120" alt="" /></a><br /><sub><b>Farsight</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (347,253 games).
+More in **[missing/](missing/README.md)** (346,406 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -103,4 +103,4 @@ Commercial use needs permission ([support@ostdb.net](mailto:support@ostdb.net)).
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,275 soundtracks &middot; last updated 2026-12-21T12:30:49.242Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,275 soundtracks &middot; last updated 2026-12-21T12:41:04.704Z</sub>
