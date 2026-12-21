@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T01:45:56.270Z",
-  "total_soundtracks": 4267,
+  "generated_at": "2026-12-21T02:05:54.746Z",
+  "total_soundtracks": 4268,
   "games": [
     {
       "igdb_id": 292844,
@@ -3571,6 +3571,20 @@
         {
           "album_name": "Asteroids (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Jr84kOwZyhcTUeglHe6FZ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 403054,
+      "game_name": "Astreia's Gift",
+      "game_url": "https://ostdb.net/games/astreias-gift",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273220e24a83c7609d46088785f",
+      "albums": [
+        {
+          "album_name": "Astreia's Gift (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7wJJto31S842kIKzSIEah1",
           "apple_music_url": "",
           "album_link_url": ""
         }
