@@ -17702,7 +17702,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astray | 9769 | [9769-astray.json](./9769-astray.json) |
 | Astray: Zero | 378246 | [378246-astray-zero.json](./378246-astray-zero.json) |
 | Astrd | 173245 | [173245-astrd.json](./173245-astrd.json) |
-| Astreia's Gift | 403054 | [403054-astreias-gift.json](./403054-astreias-gift.json) |
 | Astrela Starlight | 107914 | [107914-astrela-starlight.json](./107914-astrela-starlight.json) |
 | Astrelia Horizons | 434109 | [434109-astrelia-horizons.json](./434109-astrelia-horizons.json) |
 | Astria | 169971 | [169971-astria.json](./169971-astria.json) |
