@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-20T23:46:03.196Z",
-  "total_soundtracks": 4265,
+  "generated_at": "2026-12-21T00:45:55.221Z",
+  "total_soundtracks": 4266,
   "games": [
     {
       "igdb_id": 292844,
@@ -14635,7 +14635,7 @@
         {
           "album_name": "Encore! (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1NeiAMfCzU1bcOPFz0JkiY",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/encore-original-game-soundtrack-ep/1790402791",
           "album_link_url": ""
         }
       ]
@@ -42083,7 +42083,7 @@
         {
           "album_name": "Sovereign's End (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2q0RcHwgnuvQ4q3UAAtsgf",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sovereigns-end-original-soundtrack/6791160810",
           "album_link_url": ""
         }
       ]
@@ -47693,7 +47693,7 @@
         {
           "album_name": "The Labyrinth on Burrow Hill (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2PHmxeLuaOnIYE40diuv4g",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-labyrinth-on-burrow-hill-original-game-soundtrack/6782133863",
           "album_link_url": ""
         }
       ]
@@ -51809,6 +51809,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E3%83%A6%E3%83%8B%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%89-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1729313125?uo=4",
           "album_link_url": "https://album.link/i/1729313125"
+        }
+      ]
+    },
+    {
+      "igdb_id": 403351,
+      "game_name": "Union Max",
+      "game_url": "https://ostdb.net/games/union-max",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730d11081b0db519072353a8ac",
+      "albums": [
+        {
+          "album_name": "Union Max (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7sRAqYjmiJUEfm2qxcv3Si",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
