@@ -13272,7 +13272,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Shift | 186461 | [186461-the-last-shift.json](./186461-the-last-shift.json) |
 | The Last Shot | 143860 | [143860-the-last-shot.json](./143860-the-last-shot.json) |
 | The Last Shot: Arcades | 351723 | [351723-the-last-shot-arcades.json](./351723-the-last-shot-arcades.json) |
-| The Last Show | 399035 | [399035-the-last-show.json](./399035-the-last-show.json) |
 | The Last Show of Mr. Chardish: Act I | 170386 | [170386-the-last-show-of-mr-chardish-act-i.json](./170386-the-last-show-of-mr-chardish-act-i.json) |
 | The Last Sigh(t) | 390209 | [390209-the-last-sigh-t.json](./390209-the-last-sigh-t.json) |
 | The Last Sight | 260063 | [260063-the-last-sight.json](./260063-the-last-sight.json) |
