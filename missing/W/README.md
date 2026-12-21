@@ -3441,6 +3441,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WEGO World War II: Stalingrad | 357819 | [357819-wego-world-war-ii-stalingrad.json](./357819-wego-world-war-ii-stalingrad.json) |
 | WEGO: WW2 Stalingrad | 194491 | [194491-wego-ww2-stalingrad.json](./194491-wego-ww2-stalingrad.json) |
 | Wehrschach | 139335 | [139335-wehrschach.json](./139335-wehrschach.json) |
+| Wèi Jìn Xíng Yè | 436978 | [436978-wei-jin-xing-ye.json](./436978-wei-jin-xing-ye.json) |
 | Wei Qing | 435736 | [435736-wei-qing.json](./435736-wei-qing.json) |
 | Weighsies | 434278 | [434278-weighsies.json](./434278-weighsies.json) |
 | Weightless | 183689 | [183689-weightless.json](./183689-weightless.json) |
