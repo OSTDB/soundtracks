@@ -2441,7 +2441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Union | 226751 | [226751-union.json](./226751-union.json) |
 | Union Arena Tutorial App | 328901 | [328901-union-arena-tutorial-app.json](./328901-union-arena-tutorial-app.json) |
 | Union Drive | 191432 | [191432-union-drive.json](./191432-union-drive.json) |
-| Union Max | 403351 | [403351-union-max.json](./403351-union-max.json) |
 | Union of Gnomes | 213004 | [213004-union-of-gnomes.json](./213004-union-of-gnomes.json) |
 | Union of Gnomes: Deluxe Edition | 401944 | [401944-union-of-gnomes-deluxe-edition.json](./401944-union-of-gnomes-deluxe-edition.json) |
 | Union of Koi Musubi | 53879 | [53879-union-of-koi-musubi.json](./53879-union-of-koi-musubi.json) |
