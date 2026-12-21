@@ -145,6 +145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wagon 00 | 390998 | [390998-wagon-00.json](./390998-wagon-00.json) |
 | Wagon Gloom | 288474 | [288474-wagon-gloom.json](./288474-wagon-gloom.json) |
 | Wagon Wreck | 109943 | [109943-wagon-wreck.json](./109943-wagon-wreck.json) |
+| Wagonlings | 437456 | [437456-wagonlings.json](./437456-wagonlings.json) |
 | Wagotabi | 283132 | [283132-wagotabi.json](./283132-wagotabi.json) |
 | Wagrrr | 129058 | [129058-wagrrr.json](./129058-wagrrr.json) |
 | Wagyan Land | 206760 | [206760-wagyan-land.json](./206760-wagyan-land.json) |
@@ -647,6 +648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wanba Warriors: Character Pack 2 | 170994 | [170994-wanba-warriors-character-pack-2.json](./170994-wanba-warriors-character-pack-2.json) |
 | Wanba Warriors: Character Pack 3 | 170993 | [170993-wanba-warriors-character-pack-3.json](./170993-wanba-warriors-character-pack-3.json) |
 | Wanba Warriors: Character Pack 5 | 202623 | [202623-wanba-warriors-character-pack-5.json](./202623-wanba-warriors-character-pack-5.json) |
+| Wand | 437472 | [437472-wand.json](./437472-wand.json) |
 | Wand & Order: Tidy Up the Magic Shop! | 411997 | [411997-wand-and-order-tidy-up-the-magic-shop.json](./411997-wand-and-order-tidy-up-the-magic-shop.json) |
 | Wand Art Online | 392607 | [392607-wand-art-online.json](./392607-wand-art-online.json) |
 | Wand Mart | 371451 | [371451-wand-mart.json](./371451-wand-mart.json) |
@@ -4719,6 +4721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | While Mom is Away | 312552 | [312552-while-mom-is-away.json](./312552-while-mom-is-away.json) |
 | While Sleeping | 312553 | [312553-while-sleeping.json](./312553-while-sleeping.json) |
 | While the Iron’s Hot | 252781 | [252781-while-the-iron-s-hot.json](./252781-while-the-iron-s-hot.json) |
+| While the Lights Are On | 437467 | [437467-while-the-lights-are-on.json](./437467-while-the-lights-are-on.json) |
 | While the Whole World Laughs | 241486 | [241486-while-the-whole-world-laughs.json](./241486-while-the-whole-world-laughs.json) |
 | while True: learn() | 76840 | [76840-while-true-learn.json](./76840-while-true-learn.json) |
 | while True: learn() - Chief Technology Officer Edition | 186368 | [186368-while-true-learn-chief-technology-officer-edition.json](./186368-while-true-learn-chief-technology-officer-edition.json) |
