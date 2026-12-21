@@ -5951,7 +5951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reshape | 293634 | [293634-reshape.json](./293634-reshape.json) |
 | Reshaper | 183838 | [183838-reshaper.json](./183838-reshaper.json) |
 | Reshaping Mars | 149676 | [149676-reshaping-mars.json](./149676-reshaping-mars.json) |
-| Reshine | 399078 | [399078-reshine.json](./399078-reshine.json) |
 | Reshoot Proxima 3 | 284122 | [284122-reshoot-proxima-3.json](./284122-reshoot-proxima-3.json) |
 | ReShot | 364646 | [364646-reshot.json](./364646-reshot.json) |
 | Residence | 259179 | [259179-residence.json](./259179-residence.json) |
@@ -8178,6 +8177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ring Man in the Castle | 304268 | [304268-ring-man-in-the-castle.json](./304268-ring-man-in-the-castle.json) |
 | Ring Miner | 141910 | [141910-ring-miner.json](./141910-ring-miner.json) |
 | Ring ni Kakero | 38241 | [38241-ring-ni-kakero.json](./38241-ring-ni-kakero.json) |
+| Ring of Bricks | 436685 | [436685-ring-of-bricks.json](./436685-ring-of-bricks.json) |
 | Ring of Destruction: Slam Masters II | 39567 | [39567-ring-of-destruction-slam-masters-ii.json](./39567-ring-of-destruction-slam-masters-ii.json) |
 | Ring of Elysium | 95308 | [95308-ring-of-elysium.json](./95308-ring-of-elysium.json) |
 | Ring of Fire | 115464 | [115464-ring-of-fire.json](./115464-ring-of-fire.json) |
@@ -8512,6 +8512,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rise of the Ronin: Digital Deluxe Edition | 284585 | [284585-rise-of-the-ronin-digital-deluxe-edition.json](./284585-rise-of-the-ronin-digital-deluxe-edition.json) |
 | Rise of the samurai in VR | 150331 | [150331-rise-of-the-samurai-in-vr.json](./150331-rise-of-the-samurai-in-vr.json) |
 | Rise of the Savage | 95274 | [95274-rise-of-the-savage.json](./95274-rise-of-the-savage.json) |
+| Rise of the Seraphyn | 436731 | [436731-rise-of-the-seraphyn.json](./436731-rise-of-the-seraphyn.json) |
 | Rise of the Successor | 384168 | [384168-rise-of-the-successor.json](./384168-rise-of-the-successor.json) |
 | Rise of the Teenage Mutant Ninja Turtles: Bumper Bros | 146287 | [146287-rise-of-the-teenage-mutant-ninja-turtles-bumper-bros.json](./146287-rise-of-the-teenage-mutant-ninja-turtles-bumper-bros.json) |
 | Rise of the Teenage Mutant Ninja Turtles: City Showdown | 146288 | [146288-rise-of-the-teenage-mutant-ninja-turtles-city-showdown.json](./146288-rise-of-the-teenage-mutant-ninja-turtles-city-showdown.json) |
@@ -11132,6 +11133,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roll.io | 108260 | [108260-roll-io.json](./108260-roll-io.json) |
 | Roll'd | 33076 | [33076-rolld.json](./33076-rolld.json) |
 | Roll'N With Da Punchez | 316513 | [316513-rolln-with-da-punchez.json](./316513-rolln-with-da-punchez.json) |
+| Roll'n'Spot | 436710 | [436710-rollnspot.json](./436710-rollnspot.json) |
 | Roll+Heart | 119718 | [119718-roll-heart.json](./119718-roll-heart.json) |
 | Rolla | 374635 | [374635-rolla.json](./374635-rolla.json) |
 | Rollage | 95667 | [95667-rollage.json](./95667-rollage.json) |
@@ -13962,6 +13964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rusty Junkyard Simulator | 312429 | [312429-rusty-junkyard-simulator.json](./312429-rusty-junkyard-simulator.json) |
 | Rusty Lines Remastered | 253216 | [253216-rusty-lines-remastered.json](./253216-rusty-lines-remastered.json) |
 | Rusty Orb | 95560 | [95560-rusty-orb.json](./95560-rusty-orb.json) |
+| Rusty Pick | 436671 | [436671-rusty-pick.json](./436671-rusty-pick.json) |
 | Rusty Punk | 177923 | [177923-rusty-punk.json](./177923-rusty-punk.json) |
 | Rusty Rabbit | 267796 | [267796-rusty-rabbit.json](./267796-rusty-rabbit.json) |
 | Rusty Rangers | 211997 | [211997-rusty-rangers.json](./211997-rusty-rangers.json) |
