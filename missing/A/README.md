@@ -10591,6 +10591,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ane-san | 44316 | [44316-ane-san.json](./44316-ane-san.json) |
 | AnEarth Fantasy Stories: The First Volume | 45441 | [45441-anearth-fantasy-stories-the-first-volume.json](./45441-anearth-fantasy-stories-the-first-volume.json) |
 | AneeMate | 305989 | [305989-aneemate.json](./305989-aneemate.json) |
+| Anef Liffa: Tree of Hope | 437294 | [437294-anef-liffa-tree-of-hope.json](./437294-anef-liffa-tree-of-hope.json) |
 | Anekan | 97621 | [97621-anekan.json](./97621-anekan.json) |
 | Anekan: Onechan Kansatsu Nikki | 108144 | [108144-anekan-onechan-kansatsu-nikki.json](./108144-anekan-onechan-kansatsu-nikki.json) |
 | Anekouji Naoko to Gin'iro no Shinigami | 60476 | [60476-anekouji-naoko-to-giniro-no-shinigami.json](./60476-anekouji-naoko-to-giniro-no-shinigami.json) |
@@ -12662,6 +12663,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aotearoa | 60137 | [60137-aotearoa.json](./60137-aotearoa.json) |
 | Aotenjo: Infinite Hands | 309815 | [309815-aotenjo-infinite-hands.json](./309815-aotenjo-infinite-hands.json) |
 | Aotu World | 241502 | [241502-aotu-world.json](./241502-aotu-world.json) |
+| Aowoo: Key Garden | 437299 | [437299-aowoo-key-garden.json](./437299-aowoo-key-garden.json) |
 | Aozora Stripe | 77722 | [77722-aozora-stripe.json](./77722-aozora-stripe.json) |
 | Aozora Under Girls: Karsome Irony | 119755 | [119755-aozora-under-girls-karsome-irony.json](./119755-aozora-under-girls-karsome-irony.json) |
 | Aozora Under Girls! | 54933 | [54933-aozora-under-girls.json](./54933-aozora-under-girls.json) |
