@@ -28807,7 +28807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stellaris: Lithoids | 148795 | [148795-stellaris-lithoids.json](./148795-stellaris-lithoids.json) |
 | Stellaris: Necroids Species Pack | 148799 | [148799-stellaris-necroids-species-pack.json](./148799-stellaris-necroids-species-pack.json) |
 | Stellaris: Nemesis | 148794 | [148794-stellaris-nemesis.json](./148794-stellaris-nemesis.json) |
-| Stellaris: Nomads | 399970 | [399970-stellaris-nomads.json](./399970-stellaris-nomads.json) |
 | Stellaris: Nova Edition | 53671 | [53671-stellaris-nova-edition.json](./53671-stellaris-nova-edition.json) |
 | Stellaris: Overlord | 196297 | [196297-stellaris-overlord.json](./196297-stellaris-overlord.json) |
 | Stellaris: Plantoids | 53669 | [53669-stellaris-plantoids.json](./53669-stellaris-plantoids.json) |
