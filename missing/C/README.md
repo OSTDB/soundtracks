@@ -1391,7 +1391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candance Kane's Candy Factory | 137475 | [137475-candance-kanes-candy-factory.json](./137475-candance-kanes-candy-factory.json) |
 | Candela | 193258 | [193258-candela.json](./193258-candela.json) |
 | Candelabra Estoscerro | 143077 | [143077-candelabra-estoscerro.json](./143077-candelabra-estoscerro.json) |
-| Candellum | 401706 | [401706-candellum.json](./401706-candellum.json) |
 | Candera: The Forgotten Realm | 127809 | [127809-candera-the-forgotten-realm.json](./127809-candera-the-forgotten-realm.json) |
 | Candice DeBebe's Tantalising Tricks | 223396 | [223396-candice-debebes-tantalising-tricks.json](./223396-candice-debebes-tantalising-tricks.json) |
 | Candidus Caves | 297429 | [297429-candidus-caves.json](./297429-candidus-caves.json) |
@@ -8518,6 +8517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chomp Hero | 392253 | [392253-chomp-hero.json](./392253-chomp-hero.json) |
 | Chomp! | 137067 | [137067-chomp.json](./137067-chomp.json) |
 | Chompania | 284969 | [284969-chompania.json](./284969-chompania.json) |
+| ChompBurg | 436516 | [436516-chompburg.json](./436516-chompburg.json) |
 | Chomper | 291838 | [291838-chomper.json](./291838-chomper.json) |
 | Chomper 3D | 146198 | [146198-chomper-3d.json](./146198-chomper-3d.json) |
 | Chomper and Friends Jump! | 59355 | [59355-chomper-and-friends-jump.json](./59355-chomper-and-friends-jump.json) |
@@ -20545,6 +20545,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ctrl/Esc | 213293 | [213293-ctrl-esc.json](./213293-ctrl-esc.json) |
 | Ctrl+Alt+Destroy | 265382 | [265382-ctrl-alt-destroy.json](./265382-ctrl-alt-destroy.json) |
 | Ctrl+Alt+Repeat | 274088 | [274088-ctrl-alt-repeat.json](./274088-ctrl-alt-repeat.json) |
+| Ctrl+Opt+Out | 436519 | [436519-ctrl-opt-out.json](./436519-ctrl-opt-out.json) |
 | CtrlC | 239735 | [239735-ctrlc.json](./239735-ctrlc.json) |
 | Ctrlsink | 390252 | [390252-ctrlsink.json](./390252-ctrlsink.json) |
 | CTU: Marine Sharpshooter | 27560 | [27560-ctu-marine-sharpshooter.json](./27560-ctu-marine-sharpshooter.json) |
