@@ -2074,6 +2074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kerplunk! / Toss Across / Tip It | 137995 | [137995-kerplunk-toss-across-tip-it.json](./137995-kerplunk-toss-across-tip-it.json) |
 | Kerry and Alice Run into Some Trouble | 267550 | [267550-kerry-and-alice-run-into-some-trouble.json](./267550-kerry-and-alice-run-into-some-trouble.json) |
 | Kersploosh! | 84894 | [84894-kersploosh.json](./84894-kersploosh.json) |
+| Kervan | 436751 | [436751-kervan.json](./436751-kervan.json) |
 | Kesenai Boken no Sho | 97693 | [97693-kesenai-boken-no-sho.json](./97693-kesenai-boken-no-sho.json) |
 | Kesha Jump | 380921 | [380921-kesha-jump.json](./380921-kesha-jump.json) |
 | Keshtat | 72368 | [72368-keshtat.json](./72368-keshtat.json) |
@@ -4871,6 +4872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knight Shooter | 319943 | [319943-knight-shooter.json](./319943-knight-shooter.json) |
 | Knight Sim Life | 300868 | [300868-knight-sim-life.json](./300868-knight-sim-life.json) |
 | Knight Slave: The Dark Valkyrie of Depravity | 154139 | [154139-knight-slave-the-dark-valkyrie-of-depravity.json](./154139-knight-slave-the-dark-valkyrie-of-depravity.json) |
+| Knight Slide | 436673 | [436673-knight-slide.json](./436673-knight-slide.json) |
 | Knight Slinger | 64103 | [64103-knight-slinger.json](./64103-knight-slinger.json) |
 | Knight Solitaire | 58719 | [58719-knight-solitaire.json](./58719-knight-solitaire.json) |
 | Knight Solitaire 2 | 102559 | [102559-knight-solitaire-2.json](./102559-knight-solitaire-2.json) |
