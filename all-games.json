@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T14:15:54.698Z",
-  "total_soundtracks": 4277,
+  "generated_at": "2026-12-21T14:26:01.424Z",
+  "total_soundtracks": 4278,
   "games": [
     {
       "igdb_id": 292844,
@@ -44989,6 +44989,20 @@
       ]
     },
     {
+      "igdb_id": 400462,
+      "game_name": "Sushiamo",
+      "game_url": "https://ostdb.net/games/sushiamo",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734510aaf0fbf2e017a3e1e4a3",
+      "albums": [
+        {
+          "album_name": "Sushiamo (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4aXCvZq9pFOiDEcLAvaeo2",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 115309,
       "game_name": "Suzerain",
       "game_url": "https://ostdb.net/games/suzerain",
@@ -51515,7 +51529,7 @@
         {
           "album_name": "U.V.S. Nirmana (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2EKQyAvHXZjy5cRgr1f8SS",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/u-v-s-nirmana-original-soundtrack/1896043258",
           "album_link_url": ""
         }
       ]
