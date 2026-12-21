@@ -6483,6 +6483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Guy in Hell Fighting Demons | 337374 | [337374-little-guy-in-hell-fighting-demons.json](./337374-little-guy-in-hell-fighting-demons.json) |
 | Little H.O.P.E. | 360805 | [360805-little-h-o-p-e.json](./360805-little-h-o-p-e.json) |
 | Little Hamster: Find and Organize | 436456 | [436456-little-hamster-find-and-organize.json](./436456-little-hamster-find-and-organize.json) |
+| Little Hands, Heavy Things | 437302 | [437302-little-hands-heavy-things.json](./437302-little-hands-heavy-things.json) |
 | Little Harvest | 254783 | [254783-little-harvest.json](./254783-little-harvest.json) |
 | Little Hats | 155880 | [155880-little-hats.json](./155880-little-hats.json) |
 | Little Hawk | 36772 | [36772-little-hawk.json](./36772-little-hawk.json) |
@@ -7226,6 +7227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Load Shedding | 301704 | [301704-load-shedding.json](./301704-load-shedding.json) |
 | Load Slinging VR Training | 224599 | [224599-load-slinging-vr-training.json](./224599-load-slinging-vr-training.json) |
 | Loaded | 18682 | [18682-loaded.json](./18682-loaded.json) |
+| Loaded Hotel | 437326 | [437326-loaded-hotel.json](./437326-loaded-hotel.json) |
 | Loader | 96679 | [96679-loader.json](./96679-loader.json) |
 | Loader Larry | 73809 | [73809-loader-larry.json](./73809-loader-larry.json) |
 | Loaders | 355569 | [355569-loaders.json](./355569-loaders.json) |
@@ -8281,6 +8283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lootale Slash | 398330 | [398330-lootale-slash.json](./398330-lootale-slash.json) |
 | Lootbane | 370125 | [370125-lootbane.json](./370125-lootbane.json) |
 | Lootbawx | 309471 | [309471-lootbawx.json](./309471-lootbawx.json) |
+| Lootbay | 437298 | [437298-lootbay.json](./437298-lootbay.json) |
 | Lootborn Warriors | 373270 | [373270-lootborn-warriors.json](./373270-lootborn-warriors.json) |
 | Lootbound | 338988 | [338988-lootbound.json](./338988-lootbound.json) |
 | Lootbox Gungeon | 179162 | [179162-lootbox-gungeon.json](./179162-lootbox-gungeon.json) |
@@ -10458,6 +10461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen | 164330 | [164330-lumen.json](./164330-lumen.json) |
 | Lumen | 201924 | [201924-lumen.json](./201924-lumen.json) |
 | Lumen | 292608 | [292608-lumen.json](./292608-lumen.json) |
+| Lumen Dark | 437320 | [437320-lumen-dark.json](./437320-lumen-dark.json) |
 | Lumen Inferius | 311536 | [311536-lumen-inferius.json](./311536-lumen-inferius.json) |
 | Lumen Race | 370776 | [370776-lumen-race.json](./370776-lumen-race.json) |
 | Lumen Rider | 256749 | [256749-lumen-rider.json](./256749-lumen-rider.json) |
