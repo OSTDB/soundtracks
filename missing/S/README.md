@@ -20017,6 +20017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Teddies | 434847 | [434847-sort-the-teddies.json](./434847-sort-the-teddies.json) |
 | Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
 | Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
+| Sort Them Pebbles | 437450 | [437450-sort-them-pebbles.json](./437450-sort-them-pebbles.json) |
 | Sort Tiles | 364023 | [364023-sort-tiles.json](./364023-sort-tiles.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
 | Sorted | 392265 | [392265-sorted.json](./392265-sorted.json) |
@@ -22212,6 +22213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spacejump | 250598 | [250598-spacejump.json](./250598-spacejump.json) |
 | Spaceketball | 96225 | [96225-spaceketball.json](./96225-spaceketball.json) |
 | SpaceKraft! | 207671 | [207671-spacekraft.json](./207671-spacekraft.json) |
+| Spacel | 437471 | [437471-spacel.json](./437471-spacel.json) |
 | Spacelair | 114444 | [114444-spacelair.json](./114444-spacelair.json) |
 | Spaceland: Cooperative | 170524 | [170524-spaceland-cooperative.json](./170524-spaceland-cooperative.json) |
 | Spaceland: Frontier | 195785 | [195785-spaceland-frontier.json](./195785-spaceland-frontier.json) |
@@ -25672,6 +25674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stack Pro | 96068 | [96068-stack-pro.json](./96068-stack-pro.json) |
 | Stack Slayer | 287745 | [287745-stack-slayer.json](./287745-stack-slayer.json) |
 | Stack Smash | 214282 | [214282-stack-smash.json](./214282-stack-smash.json) |
+| Stack Sort | 437451 | [437451-stack-sort.json](./437451-stack-sort.json) |
 | Stack Stones | 226615 | [226615-stack-stones.json](./226615-stack-stones.json) |
 | Stack Surge | 297003 | [297003-stack-surge.json](./297003-stack-surge.json) |
 | Stack the Blocks! | 380475 | [380475-stack-the-blocks.json](./380475-stack-the-blocks.json) |
@@ -25898,6 +25901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Standoffish | 348020 | [348020-standoffish.json](./348020-standoffish.json) |
 | Standpoint | 10885 | [10885-standpoint.json](./10885-standpoint.json) |
 | Stanga | 133210 | [133210-stanga.json](./133210-stanga.json) |
+| Stanillion | 437440 | [437440-stanillion.json](./437440-stanillion.json) |
 | Stanislav | 214114 | [214114-stanislav.json](./214114-stanislav.json) |
 | Stanley Saga | 324073 | [324073-stanley-saga.json](./324073-stanley-saga.json) |
 | Stanley Says | 367654 | [367654-stanley-says.json](./367654-stanley-says.json) |
@@ -31867,6 +31871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sudoki | 219089 | [219089-sudoki.json](./219089-sudoki.json) |
 | Sudokku Elite Collection | 58256 | [58256-sudokku-elite-collection.json](./58256-sudokku-elite-collection.json) |
 | Sudokolorful | 162524 | [162524-sudokolorful.json](./162524-sudokolorful.json) |
+| SudoKoum | 437425 | [437425-sudokoum.json](./437425-sudokoum.json) |
 | Sudoku | 130985 | [130985-sudoku.json](./130985-sudoku.json) |
 | Sudoku | 131070 | [131070-sudoku.json](./131070-sudoku.json) |
 | Sudoku | 131490 | [131490-sudoku.json](./131490-sudoku.json) |
@@ -32061,6 +32066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Suffer | 203187 | [203187-suffer.json](./203187-suffer.json) |
 | Suffer 2 | 211689 | [211689-suffer-2.json](./211689-suffer-2.json) |
 | Suffer the Night | 220795 | [220795-suffer-the-night.json](./220795-suffer-the-night.json) |
+| Sufferance | 437461 | [437461-sufferance.json](./437461-sufferance.json) |
 | Suffering | 156560 | [156560-suffering.json](./156560-suffering.json) |
 | Sufferix Six: Attack of X | 369457 | [369457-sufferix-six-attack-of-x.json](./369457-sufferix-six-attack-of-x.json) |
 | Sufficiency | 262922 | [262922-sufficiency.json](./262922-sufficiency.json) |
@@ -36257,6 +36263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Super Super Super | 176331 | [176331-super-super-super-super.json](./176331-super-super-super-super.json) |
 | Super Supermarket | 124547 | [124547-super-supermarket.json](./124547-super-supermarket.json) |
 | Super Surf Bros | 128609 | [128609-super-surf-bros.json](./128609-super-surf-bros.json) |
+| Super Surprise Party...? | 437482 | [437482-super-surprise-party.json](./437482-super-surprise-party.json) |
 | Super Sus | 198201 | [198201-super-sus.json](./198201-super-sus.json) |
 | Super Sushi Pinball | 200781 | [200781-super-sushi-pinball.json](./200781-super-sushi-pinball.json) |
 | Super Sushi Roll | 219575 | [219575-super-sushi-roll.json](./219575-super-sushi-roll.json) |
