@@ -1916,6 +1916,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tanggle | 280489 | [280489-tanggle.json](./280489-tanggle.json) |
 | Tanggle's Magic Square | 65312 | [65312-tanggles-magic-square.json](./65312-tanggles-magic-square.json) |
 | Tangiers | 11578 | [11578-tangiers.json](./11578-tangiers.json) |
+| Tangle | 436972 | [436972-tangle.json](./436972-tangle.json) |
 | Tangle Bee | 70445 | [70445-tangle-bee.json](./70445-tangle-bee.json) |
 | Tangled | 230404 | [230404-tangled.json](./230404-tangled.json) |
 | Tangled | 230552 | [230552-tangled.json](./230552-tangled.json) |
@@ -2286,6 +2287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tantalus | 330577 | [330577-tantalus.json](./330577-tantalus.json) |
 | Tantalus | 377197 | [377197-tantalus.json](./377197-tantalus.json) |
 | TanTan Teo | 395987 | [395987-tantan-teo.json](./395987-tantan-teo.json) |
+| Tantan's Hangout: The Backrooms | 436985 | [436985-tantans-hangout-the-backrooms.json](./436985-tantans-hangout-the-backrooms.json) |
 | Tantei Bokumetsu | 143281 | [143281-tantei-bokumetsu.json](./143281-tantei-bokumetsu.json) |
 | Tantei Gakuen Q: Kioukan no Satsui | 359064 | [359064-tantei-gakuen-q-kioukan-no-satsui.json](./359064-tantei-gakuen-q-kioukan-no-satsui.json) |
 | Tantei Gakuen Q: Kyuukyoku no Trick ni Idome! | 49824 | [49824-tantei-gakuen-q-kyuukyoku-no-trick-ni-idome.json](./49824-tantei-gakuen-q-kyuukyoku-no-trick-ni-idome.json) |
@@ -5435,6 +5437,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tetrisphere | 3612 | [3612-tetrisphere.json](./3612-tetrisphere.json) |
 | TetriStory 110% | 202454 | [202454-tetristory-110.json](./202454-tetristory-110.json) |
 | Tetrisweeper | 295637 | [295637-tetrisweeper.json](./295637-tetrisweeper.json) |
+| Tetrite | 436971 | [436971-tetrite.json](./436971-tetrite.json) |
 | Tetrius | 147325 | [147325-tetrius.json](./147325-tetrius.json) |
 | Tetrius 0 | 147561 | [147561-tetrius-0.json](./147561-tetrius-0.json) |
 | Tetrix 3D | 165926 | [165926-tetrix-3d.json](./165926-tetrix-3d.json) |
@@ -15731,6 +15734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Official Everton FC Intelligensia | 314965 | [314965-the-official-everton-fc-intelligensia.json](./314965-the-official-everton-fc-intelligensia.json) |
 | The Official Father Christmas | 71350 | [71350-the-official-father-christmas.json](./71350-the-official-father-christmas.json) |
 | The Official GamingTaylor Game, Great Job! | 104346 | [104346-the-official-gamingtaylor-game-great-job.json](./104346-the-official-gamingtaylor-game-great-job.json) |
+| The Official Minutes | 436999 | [436999-the-official-minutes.json](./436999-the-official-minutes.json) |
 | The Offscreen | 180858 | [180858-the-offscreen.json](./180858-the-offscreen.json) |
 | The OG Cake Factory | 274919 | [274919-the-og-cake-factory.json](./274919-the-og-cake-factory.json) |
 | The Ogi: Cycles | 280250 | [280250-the-ogi-cycles.json](./280250-the-ogi-cycles.json) |
@@ -17459,6 +17463,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sea God | 304229 | [304229-the-sea-god.json](./304229-the-sea-god.json) |
 | The Sea Has No Claim | 185646 | [185646-the-sea-has-no-claim.json](./185646-the-sea-has-no-claim.json) |
 | The Sea Hotel: Umineko Tei | 169416 | [169416-the-sea-hotel-umineko-tei.json](./169416-the-sea-hotel-umineko-tei.json) |
+| The Sea Is Broken | 437072 | [437072-the-sea-is-broken.json](./437072-the-sea-is-broken.json) |
 | The Sea Lion | 386845 | [386845-the-sea-lion.json](./386845-the-sea-lion.json) |
 | The Sea of Death | 208001 | [208001-the-sea-of-death.json](./208001-the-sea-of-death.json) |
 | The Sea of Glomp | 396568 | [396568-the-sea-of-glomp.json](./396568-the-sea-of-glomp.json) |
@@ -27505,6 +27510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tomorrow Never Dies 64 | 194838 | [194838-tomorrow-never-dies-64.json](./194838-tomorrow-never-dies-64.json) |
 | Tomorrow Will Be Dying | 177874 | [177874-tomorrow-will-be-dying.json](./177874-tomorrow-will-be-dying.json) |
 | Tomorrow Won't Come For Those Without | 135658 | [135658-tomorrow-wont-come-for-those-without.json](./135658-tomorrow-wont-come-for-those-without.json) |
+| Tomorrow, You Won’t Remember Me | 436996 | [436996-tomorrow-you-won-t-remember-me.json](./436996-tomorrow-you-won-t-remember-me.json) |
 | Tomorrow's Land | 338958 | [338958-tomorrows-land.json](./338958-tomorrows-land.json) |
 | Tomorrow's Love Puzzle | 287722 | [287722-tomorrows-love-puzzle.json](./287722-tomorrows-love-puzzle.json) |
 | Tomorrow's Past | 189898 | [189898-tomorrows-past.json](./189898-tomorrows-past.json) |
