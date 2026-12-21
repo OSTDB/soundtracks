@@ -5336,6 +5336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Erosion | 177437 | [177437-erosion.json](./177437-erosion.json) |
 | Erosion | 378230 | [378230-erosion.json](./378230-erosion.json) |
 | Erosion of Faith | 436566 | [436566-erosion-of-faith.json](./436566-erosion-of-faith.json) |
+| Erosion Simulator | 436722 | [436722-erosion-simulator.json](./436722-erosion-simulator.json) |
 | Erostasis | 222826 | [222826-erostasis.json](./222826-erostasis.json) |
 | Erotic Colouring Book | 110356 | [110356-erotic-colouring-book.json](./110356-erotic-colouring-book.json) |
 | Erotic Dream Puzzle | 312696 | [312696-erotic-dream-puzzle.json](./312696-erotic-dream-puzzle.json) |
