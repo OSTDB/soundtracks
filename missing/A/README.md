@@ -16641,6 +16641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashore & Away | 389253 | [389253-ashore-and-away.json](./389253-ashore-and-away.json) |
 | Ashton's Family Resort | 52420 | [52420-ashtons-family-resort.json](./52420-ashtons-family-resort.json) |
 | Ashton's Family Resort | 52604 | [52604-ashtons-family-resort.json](./52604-ashtons-family-resort.json) |
+| Ashtory | 436711 | [436711-ashtory.json](./436711-ashtory.json) |
 | Ashuk and Mashuk | 342978 | [342978-ashuk-and-mashuk.json](./342978-ashuk-and-mashuk.json) |
 | Ashunnor's Game | 314760 | [314760-ashunnors-game.json](./314760-ashunnors-game.json) |
 | Ashura Blaster | 38516 | [38516-ashura-blaster.json](./38516-ashura-blaster.json) |
@@ -19021,6 +19022,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aura Battler Dunbine: Seisenshi Densetsu | 64754 | [64754-aura-battler-dunbine-seisenshi-densetsu.json](./64754-aura-battler-dunbine-seisenshi-densetsu.json) |
 | Aura Farmer 67 | 435152 | [435152-aura-farmer-67.json](./435152-aura-farmer-67.json) |
 | Aura Farmers | 329698 | [329698-aura-farmers.json](./329698-aura-farmers.json) |
+| Aura II: Lust of the Gods | 436708 | [436708-aura-ii-lust-of-the-gods.json](./436708-aura-ii-lust-of-the-gods.json) |
 | Aura Kingdom | 8746 | [8746-aura-kingdom.json](./8746-aura-kingdom.json) |
 | Aura Kingdom 2 | 133637 | [133637-aura-kingdom-2.json](./133637-aura-kingdom-2.json) |
 | Aura Kingdom 2: Evolution | 265752 | [265752-aura-kingdom-2-evolution.json](./265752-aura-kingdom-2-evolution.json) |
