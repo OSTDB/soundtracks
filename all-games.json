@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T21:35:54.371Z",
-  "total_soundtracks": 4290,
+  "generated_at": "2026-12-21T21:45:54.979Z",
+  "total_soundtracks": 4291,
   "games": [
     {
       "igdb_id": 292844,
@@ -32512,6 +32512,20 @@
           "album_name": "One Hand Clapping (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0nQqB6AJAyENQffiRxcehN",
           "apple_music_url": "https://music.apple.com/us/album/one-hand-clapping-original-soundtrack-ep/1454983213",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 399394,
+      "game_name": "One More Delve",
+      "game_url": "https://ostdb.net/games/one-more-delve",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b605ceae0bf68eddb3f47837",
+      "albums": [
+        {
+          "album_name": "One More Delve (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6AE68NBYDrwlDVP5Yd6Pxe",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
