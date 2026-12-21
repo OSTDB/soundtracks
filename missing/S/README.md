@@ -29353,7 +29353,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stitched | 28121 | [28121-stitched.json](./28121-stitched.json) |
 | Stitched Together | 285303 | [285303-stitched-together.json](./285303-stitched-together.json) |
 | Stitched: Mother's Nightmare | 152636 | [152636-stitched-mothers-nightmare.json](./152636-stitched-mothers-nightmare.json) |
-| Stitchlings | 399879 | [399879-stitchlings.json](./399879-stitchlings.json) |
 | Stitchy in Tooki Trouble | 145804 | [145804-stitchy-in-tooki-trouble.json](./145804-stitchy-in-tooki-trouble.json) |
 | Stivenelvro Legends | 238701 | [238701-stivenelvro-legends.json](./238701-stivenelvro-legends.json) |
 | Stix: Combat Devolved | 190699 | [190699-stix-combat-devolved.json](./190699-stix-combat-devolved.json) |
