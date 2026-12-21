@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T04:45:54.136Z",
-  "total_soundtracks": 4271,
+  "generated_at": "2026-12-21T08:35:54.170Z",
+  "total_soundtracks": 4272,
   "games": [
     {
       "igdb_id": 292844,
@@ -7588,6 +7588,20 @@
           "album_name": "Caller's Bane (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7GPwXOkcAmX2gGodydiqmq",
           "apple_music_url": "https://music.apple.com/us/album/callers-bane-original-game-soundtrack/1752727298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 401706,
+      "game_name": "Candellum",
+      "game_url": "https://ostdb.net/games/candellum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e88c69526ab2cedcd01f0c70",
+      "albums": [
+        {
+          "album_name": "Candellum (Original Game Soundtrack 2025)",
+          "spotify_url": "https://open.spotify.com/album/1tj9lTkGh7oV3ge7gWO9aA",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -38135,7 +38149,7 @@
         {
           "album_name": "Rogue Quest (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3l0jgiXgguHXTmYyfmTTGB",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/rogue-quest-original-video-game-soundtrack/1497498424",
           "album_link_url": ""
         }
       ]
