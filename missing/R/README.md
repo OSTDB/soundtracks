@@ -9249,6 +9249,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roadside | 286079 | [286079-roadside.json](./286079-roadside.json) |
 | Roadside Assistance Simulator | 154268 | [154268-roadside-assistance-simulator.json](./154268-roadside-assistance-simulator.json) |
 | Roadside Egg Stand | 342310 | [342310-roadside-egg-stand.json](./342310-roadside-egg-stand.json) |
+| Roadside Empire | 437445 | [437445-roadside-empire.json](./437445-roadside-empire.json) |
 | Roadside In Hell | 358557 | [358557-roadside-in-hell.json](./358557-roadside-in-hell.json) |
 | Roadside Store Simulator | 382741 | [382741-roadside-store-simulator.json](./382741-roadside-store-simulator.json) |
 | Roadster | 78529 | [78529-roadster.json](./78529-roadster.json) |
@@ -14103,6 +14104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ryuki Densyo: Dragoon | 60064 | [60064-ryuki-densyo-dragoon.json](./60064-ryuki-densyo-dragoon.json) |
 | Ryuko: Legend of Shadow Hunter | 174778 | [174778-ryuko-legend-of-shadow-hunter.json](./174778-ryuko-legend-of-shadow-hunter.json) |
 | Ryukyu II | 436154 | [436154-ryukyu-ii.json](./436154-ryukyu-ii.json) |
+| Ryumiluche | 437448 | [437448-ryumiluche.json](./437448-ryumiluche.json) |
 | Ryuthela | 353928 | [353928-ryuthela.json](./353928-ryuthela.json) |
 | Ryuu ga Gotoku 0 Kihon Muryou App | 316113 | [316113-ryuu-ga-gotoku-0-kihon-muryou-app.json](./316113-ryuu-ga-gotoku-0-kihon-muryou-app.json) |
 | Ryuu ga Gotoku Ishin! | 12736 | [12736-ryuu-ga-gotoku-ishin.json](./12736-ryuu-ga-gotoku-ishin.json) |
