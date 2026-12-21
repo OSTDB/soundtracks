@@ -1110,7 +1110,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karl's Kooky Warehouse | 190346 | [190346-karls-kooky-warehouse.json](./190346-karls-kooky-warehouse.json) |
 | Karl's Tiny Adventure | 58505 | [58505-karls-tiny-adventure.json](./58505-karls-tiny-adventure.json) |
 | Karl's Treasure Hunt | 39103 | [39103-karls-treasure-hunt.json](./39103-karls-treasure-hunt.json) |
-| Karless | 400867 | [400867-karless.json](./400867-karless.json) |
 | Karloman and His Iced Muffins | 113795 | [113795-karloman-and-his-iced-muffins.json](./113795-karloman-and-his-iced-muffins.json) |
 | Karls Kavern | 348944 | [348944-karls-kavern.json](./348944-karls-kavern.json) |
 | Karlson | 129033 | [129033-karlson.json](./129033-karlson.json) |
@@ -1753,7 +1752,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KeepUp Survival: Red Desert Map | 200790 | [200790-keepup-survival-red-desert-map.json](./200790-keepup-survival-red-desert-map.json) |
 | KeepUp Survival: Tropical Island | 195345 | [195345-keepup-survival-tropical-island.json](./195345-keepup-survival-tropical-island.json) |
 | Keepy Ducky | 57267 | [57267-keepy-ducky.json](./57267-keepy-ducky.json) |
-| Keepy Up | 400344 | [400344-keepy-up.json](./400344-keepy-up.json) |
 | Keepy Uppy | 229353 | [229353-keepy-uppy.json](./229353-keepy-uppy.json) |
 | Keezeh: The Spector of Time | 160268 | [160268-keezeh-the-spector-of-time.json](./160268-keezeh-the-spector-of-time.json) |
 | Kef-Li Goes to the Camp | 69632 | [69632-kef-li-goes-to-the-camp.json](./69632-kef-li-goes-to-the-camp.json) |
@@ -1956,7 +1954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kenka Bancho 5: Otoko no Hosoku | 63625 | [63625-kenka-bancho-5-otoko-no-hosoku.json](./63625-kenka-bancho-5-otoko-no-hosoku.json) |
 | Kenka Bancho 6: Soul & Blood | 60691 | [60691-kenka-bancho-6-soul-and-blood.json](./60691-kenka-bancho-6-soul-and-blood.json) |
 | Kenka Bancho Bros.: Tokyo Battle Royale | 64878 | [64878-kenka-bancho-bros-tokyo-battle-royale.json](./64878-kenka-bancho-bros-tokyo-battle-royale.json) |
-| Kenka Bancho Otome Double Pack | 400616 | [400616-kenka-bancho-otome-double-pack.json](./400616-kenka-bancho-otome-double-pack.json) |
 | Kenka Bancho: Badass Rumble | 21891 | [21891-kenka-bancho-badass-rumble.json](./21891-kenka-bancho-badass-rumble.json) |
 | Kenka Bancho: Zenkoku Seiha | 61498 | [61498-kenka-bancho-zenkoku-seiha.json](./61498-kenka-bancho-zenkoku-seiha.json) |
 | Kenka Banchou Otome | 28497 | [28497-kenka-banchou-otome.json](./28497-kenka-banchou-otome.json) |
@@ -2455,7 +2452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kid-Venture 3: Old McDonald's Farm | 55827 | [55827-kid-venture-3-old-mcdonalds-farm.json](./55827-kid-venture-3-old-mcdonalds-farm.json) |
 | Kid's - Paints and Colors | 88681 | [88681-kids-paints-and-colors.json](./88681-kids-paints-and-colors.json) |
 | Kid's Art & Puzzle | 205110 | [205110-kids-art-and-puzzle.json](./205110-kids-art-and-puzzle.json) |
-| Kid's Art Coloring Book | 400191 | [400191-kids-art-coloring-book.json](./400191-kids-art-coloring-book.json) |
 | Kid's Cards | 49335 | [49335-kids-cards.json](./49335-kids-cards.json) |
 | Kid's Kards | 108539 | [108539-kids-kards.json](./108539-kids-kards.json) |
 | Kid's Literacy Games | 88212 | [88212-kids-literacy-games.json](./88212-kids-literacy-games.json) |
@@ -2927,7 +2923,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killest Fights Craw-Mech | 399900 | [399900-killest-fights-craw-mech.json](./399900-killest-fights-craw-mech.json) |
 | Killfest | 232932 | [232932-killfest.json](./232932-killfest.json) |
 | KillFish | 278925 | [278925-killfish.json](./278925-killfish.json) |
-| Killflow | 400500 | [400500-killflow.json](./400500-killflow.json) |
 | Killgore | 396642 | [396642-killgore.json](./396642-killgore.json) |
 | Killgun | 399045 | [399045-killgun.json](./399045-killgun.json) |
 | Killigan's Treasure | 137292 | [137292-killigans-treasure.json](./137292-killigans-treasure.json) |
@@ -3115,7 +3110,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kimulator : Fight for your destiny | 32569 | [32569-kimulator-fight-for-your-destiny.json](./32569-kimulator-fight-for-your-destiny.json) |
 | Kin | 84169 | [84169-kin.json](./84169-kin.json) |
 | Kin | 98306 | [98306-kin.json](./98306-kin.json) |
-| Kin and Conquest | 400228 | [400228-kin-and-conquest.json](./400228-kin-and-conquest.json) |
 | Kin:D | 202143 | [202143-kin-d.json](./202143-kin-d.json) |
 | Kin:d Barabin's Expedition | 372698 | [372698-kin-d-barabins-expedition.json](./372698-kin-d-barabins-expedition.json) |
 | Kin'iro Loveriche | 136754 | [136754-kiniro-loveriche.json](./136754-kiniro-loveriche.json) |
@@ -3458,7 +3452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Safety | 197320 | [197320-king-safety.json](./197320-king-safety.json) |
 | King Salmon: The Big Catch | 4480 | [4480-king-salmon-the-big-catch.json](./4480-king-salmon-the-big-catch.json) |
 | King Scribble | 382775 | [382775-king-scribble.json](./382775-king-scribble.json) |
-| King Slime in Cashtle | 400651 | [400651-king-slime-in-cashtle.json](./400651-king-slime-in-cashtle.json) |
 | King Smash | 226540 | [226540-king-smash.json](./226540-king-smash.json) |
 | King Sol Solitare | 209833 | [209833-king-sol-solitare.json](./209833-king-sol-solitare.json) |
 | King Solomon's Lost Mines | 209832 | [209832-king-solomons-lost-mines.json](./209832-king-solomons-lost-mines.json) |
@@ -4752,7 +4745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knee-Deep in Kdizd | 260668 | [260668-knee-deep-in-kdizd.json](./260668-knee-deep-in-kdizd.json) |
 | Kneedle Knight | 291531 | [291531-kneedle-knight.json](./291531-kneedle-knight.json) |
 | Knell of St. Godhrkar | 172356 | [172356-knell-of-st-godhrkar.json](./172356-knell-of-st-godhrkar.json) |
-| Knick Knack Stack | 400351 | [400351-knick-knack-stack.json](./400351-knick-knack-stack.json) |
 | Knife 2 Meat U | 117264 | [117264-knife-2-meat-u.json](./117264-knife-2-meat-u.json) |
 | Knife Aim Hit: Throwing Games | 235297 | [235297-knife-aim-hit-throwing-games.json](./235297-knife-aim-hit-throwing-games.json) |
 | Knife Battle - Hit the target | 95794 | [95794-knife-battle-hit-the-target.json](./95794-knife-battle-hit-the-target.json) |
@@ -5283,7 +5275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knuckles' Chaotix | 19762 | [19762-knuckles-chaotix.json](./19762-knuckles-chaotix.json) |
 | Knuckles' Emerald Hunt | 129184 | [129184-knuckles-emerald-hunt.json](./129184-knuckles-emerald-hunt.json) |
 | Knuckles' Emerald Hunt Mania | 333422 | [333422-knuckles-emerald-hunt-mania.json](./333422-knuckles-emerald-hunt-mania.json) |
-| Knuckles' Week At Sonic's | 400429 | [400429-knuckles-week-at-sonics.json](./400429-knuckles-week-at-sonics.json) |
 | Knudde: World Sports Tournament | 138915 | [138915-knudde-world-sports-tournament.json](./138915-knudde-world-sports-tournament.json) |
 | Knuffi | 295900 | [295900-knuffi.json](./295900-knuffi.json) |
 | Knyaz' Vladimir | 306566 | [306566-knyaz-vladimir.json](./306566-knyaz-vladimir.json) |
@@ -6349,7 +6340,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kromaticube | 192570 | [192570-kromaticube.json](./192570-kromaticube.json) |
 | Kromazone | 83379 | [83379-kromazone.json](./83379-kromazone.json) |
 | Kromer Kollector | 181875 | [181875-kromer-kollector.json](./181875-kromer-kollector.json) |
-| Kromex | 400850 | [400850-kromex.json](./400850-kromex.json) |
 | Kromlech | 253588 | [253588-kromlech.json](./253588-kromlech.json) |
 | Kronian Titans | 244177 | [244177-kronian-titans.json](./244177-kronian-titans.json) |
 | Kronii is Hungry | 203302 | [203302-kronii-is-hungry.json](./203302-kronii-is-hungry.json) |
