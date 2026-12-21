@@ -8142,6 +8142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RigorZ | 350565 | [350565-rigorz.json](./350565-rigorz.json) |
 | Rigs of Rods | 50775 | [50775-rigs-of-rods.json](./50775-rigs-of-rods.json) |
 | Rigs: Mechanized Combat League | 11253 | [11253-rigs-mechanized-combat-league.json](./11253-rigs-mechanized-combat-league.json) |
+| RIHTIM: Istanbul Kiosk Simulator | 437079 | [437079-rihtim-istanbul-kiosk-simulator.json](./437079-rihtim-istanbul-kiosk-simulator.json) |
 | Riichi Advanced | 335766 | [335766-riichi-advanced.json](./335766-riichi-advanced.json) |
 | Riichi Plaza | 433459 | [433459-riichi-plaza.json](./433459-riichi-plaza.json) |
 | RIIIP | 394922 | [394922-riiip.json](./394922-riiip.json) |
