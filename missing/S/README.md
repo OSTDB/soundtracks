@@ -37764,7 +37764,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sushi Wildlands | 121880 | [121880-sushi-wildlands.json](./121880-sushi-wildlands.json) |
 | Sushi Yummy | 399183 | [399183-sushi-yummy.json](./399183-sushi-yummy.json) |
 | Sushi'd | 56268 | [56268-sushid.json](./56268-sushid.json) |
-| Sushiamo | 400462 | [400462-sushiamo.json](./400462-sushiamo.json) |
 | SushiCat: Bento | 363948 | [363948-sushicat-bento.json](./363948-sushicat-bento.json) |
 | SushiChop | 181958 | [181958-sushichop.json](./181958-sushichop.json) |
 | SushiCup Legend | 342618 | [342618-sushicup-legend.json](./342618-sushicup-legend.json) |
