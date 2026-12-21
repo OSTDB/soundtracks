@@ -4880,6 +4880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Drive | 197775 | [197775-death-drive.json](./197775-death-drive.json) |
 | Death Drive | 273158 | [273158-death-drive.json](./273158-death-drive.json) |
 | Death Drive | 376056 | [376056-death-drive.json](./376056-death-drive.json) |
+| Death Drive | 437087 | [437087-death-drive.json](./437087-death-drive.json) |
 | Death Drive | 66481 | [66481-death-drive.json](./66481-death-drive.json) |
 | Death Drives a Bus | 138531 | [138531-death-drives-a-bus.json](./138531-death-drives-a-bus.json) |
 | Death Drome | 73755 | [73755-death-drome.json](./73755-death-drome.json) |
@@ -6593,6 +6594,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delisoba Deluxe | 213864 | [213864-delisoba-deluxe.json](./213864-delisoba-deluxe.json) |
 | DeliSpace | 291441 | [291441-delispace.json](./291441-delispace.json) |
 | Deliver It 3D | 214324 | [214324-deliver-it-3d.json](./214324-deliver-it-3d.json) |
+| Deliver Lingo | 436991 | [436991-deliver-lingo.json](./436991-deliver-lingo.json) |
 | Deliver or Die! | 193089 | [193089-deliver-or-die.json](./193089-deliver-or-die.json) |
 | Deliver This! | 365152 | [365152-deliver-this.json](./365152-deliver-this.json) |
 | Deliver to When You Came | 309236 | [309236-deliver-to-when-you-came.json](./309236-deliver-to-when-you-came.json) |
@@ -8000,6 +8002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desktop Hacker: Echoes of Pandora | 288061 | [288061-desktop-hacker-echoes-of-pandora.json](./288061-desktop-hacker-echoes-of-pandora.json) |
 | Desktop Heroes | 361291 | [361291-desktop-heroes.json](./361291-desktop-heroes.json) |
 | Desktop Kitten Girl | 370622 | [370622-desktop-kitten-girl.json](./370622-desktop-kitten-girl.json) |
+| Desktop Maidens | 437076 | [437076-desktop-maidens.json](./437076-desktop-maidens.json) |
 | Desktop Mark | 253589 | [253589-desktop-mark.json](./253589-desktop-mark.json) |
 | Desktop Mars | 388330 | [388330-desktop-mars.json](./388330-desktop-mars.json) |
 | Desktop Meadow | 142795 | [142795-desktop-meadow.json](./142795-desktop-meadow.json) |
@@ -9747,6 +9750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig & Spike Volleyball | 94194 | [94194-dig-and-spike-volleyball.json](./94194-dig-and-spike-volleyball.json) |
 | Dig a Little Deeper | 273507 | [273507-dig-a-little-deeper.json](./273507-dig-a-little-deeper.json) |
 | Dig a Road | 310048 | [310048-dig-a-road.json](./310048-dig-a-road.json) |
+| Dig Addict | 437077 | [437077-dig-addict.json](./437077-dig-addict.json) |
 | Dig and Fish | 434459 | [434459-dig-and-fish.json](./434459-dig-and-fish.json) |
 | Dig and Shoot | 84026 | [84026-dig-and-shoot.json](./84026-dig-and-shoot.json) |
 | Dig Baby Dig Company | 376450 | [376450-dig-baby-dig-company.json](./376450-dig-baby-dig-company.json) |
@@ -12730,6 +12734,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doeoriki | 339485 | [339485-doeoriki.json](./339485-doeoriki.json) |
 | Does Blood: VR | 21953 | [21953-does-blood-vr.json](./21953-does-blood-vr.json) |
 | Does Canned Rice Dream of a Napkin Heap? | 141752 | [141752-does-canned-rice-dream-of-a-napkin-heap.json](./141752-does-canned-rice-dream-of-a-napkin-heap.json) |
+| Does He Hear? | 437078 | [437078-does-he-hear.json](./437078-does-he-hear.json) |
 | Does It Shoot? | 88174 | [88174-does-it-shoot.json](./88174-does-it-shoot.json) |
 | Does it Stack? | 261196 | [261196-does-it-stack.json](./261196-does-it-stack.json) |
 | Does It Stack?: Full Stack Edition | 278672 | [278672-does-it-stack-full-stack-edition.json](./278672-does-it-stack-full-stack-edition.json) |
@@ -15834,6 +15839,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Draft Day Sports: Pro Golf | 105388 | [105388-draft-day-sports-pro-golf.json](./105388-draft-day-sports-pro-golf.json) |
 | Draft of Darkness | 137247 | [137247-draft-of-darkness.json](./137247-draft-of-darkness.json) |
 | Draft: In the Woods | 240611 | [240611-draft-in-the-woods.json](./240611-draft-in-the-woods.json) |
+| DraftBlind | 436989 | [436989-draftblind.json](./436989-draftblind.json) |
 | Drafting Tales | 116055 | [116055-drafting-tales.json](./116055-drafting-tales.json) |
 | Drafting Towers | 181812 | [181812-drafting-towers.json](./181812-drafting-towers.json) |
 | DraftPunk | 388916 | [388916-draftpunk.json](./388916-draftpunk.json) |
