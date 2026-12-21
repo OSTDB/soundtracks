@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T16:55:54.514Z",
-  "total_soundtracks": 4280,
+  "generated_at": "2026-12-21T17:05:55.367Z",
+  "total_soundtracks": 4281,
   "games": [
     {
       "igdb_id": 292844,
@@ -25798,6 +25798,20 @@
           "album_name": "Marvel Superheroes Compilation, Vol. one",
           "spotify_url": "https://open.spotify.com/album/4HyhfPFm4VjGygwV3As5ef",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 400300,
+      "game_name": "LEGO Ninjago: Rebooted",
+      "game_url": "https://ostdb.net/games/lego-ninjago-rebooted",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27307c6468f799f33fd6de8fb59",
+      "albums": [
+        {
+          "album_name": "LEGO Ninjago: Rebooted (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5cssdrmxv4dul4JFmvuele",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
