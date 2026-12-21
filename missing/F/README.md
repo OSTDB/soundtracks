@@ -5268,6 +5268,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fimbul Winter | 149891 | [149891-fimbul-winter.json](./149891-fimbul-winter.json) |
 | Fimbul Winter VR | 151264 | [151264-fimbul-winter-vr.json](./151264-fimbul-winter-vr.json) |
 | Fimbul's Gemboree | 277621 | [277621-fimbuls-gemboree.json](./277621-fimbuls-gemboree.json) |
+| Fin and Flora | 437218 | [437218-fin-and-flora.json](./437218-fin-and-flora.json) |
 | Fin and the Ancient Mystery | 123312 | [123312-fin-and-the-ancient-mystery.json](./123312-fin-and-the-ancient-mystery.json) |
 | Fin Fin: On Teo, the Magic Planet | 172775 | [172775-fin-fin-on-teo-the-magic-planet.json](./172775-fin-fin-on-teo-the-magic-planet.json) |
 | Fin Lapin 3 | 130471 | [130471-fin-lapin-3.json](./130471-fin-lapin-3.json) |
@@ -9684,6 +9685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Folder Dungeon | 267357 | [267357-folder-dungeon.json](./267357-folder-dungeon.json) |
 | Folders on the Run | 398497 | [398497-folders-on-the-run.json](./398497-folders-on-the-run.json) |
 | Folding Maze | 195700 | [195700-folding-maze.json](./195700-folding-maze.json) |
+| Folding to You | 437206 | [437206-folding-to-you.json](./437206-folding-to-you.json) |
 | Foldit | 92609 | [92609-foldit.json](./92609-foldit.json) |
 | Folds of a Separation | 218609 | [218609-folds-of-a-separation.json](./218609-folds-of-a-separation.json) |
 | Foldy Bird | 393408 | [393408-foldy-bird.json](./393408-foldy-bird.json) |
