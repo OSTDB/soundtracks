@@ -11745,6 +11745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Room of Halloween | 229153 | [229153-room-of-halloween.json](./229153-room-of-halloween.json) |
 | Room of Pandora | 117326 | [117326-room-of-pandora.json](./117326-room-of-pandora.json) |
 | Room of Roilands | 177501 | [177501-room-of-roilands.json](./177501-room-of-roilands.json) |
+| Room of Secrets | 437280 | [437280-room-of-secrets.json](./437280-room-of-secrets.json) |
 | Room Planner | 183268 | [183268-room-planner.json](./183268-room-planner.json) |
 | Room Racer AR | 200080 | [200080-room-racer-ar.json](./200080-room-racer-ar.json) |
 | Room Renovator: Furniture Decor Simulator | 305588 | [305588-room-renovator-furniture-decor-simulator.json](./305588-room-renovator-furniture-decor-simulator.json) |
@@ -12453,6 +12454,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Revolt Survivors | 309810 | [309810-royal-revolt-survivors.json](./309810-royal-revolt-survivors.json) |
 | Royal Revolt! | 336181 | [336181-royal-revolt.json](./336181-royal-revolt.json) |
 | Royal Riders | 190943 | [190943-royal-riders.json](./190943-royal-riders.json) |
+| Royal Risk | 437275 | [437275-royal-risk.json](./437275-royal-risk.json) |
 | Royal Roads | 111971 | [111971-royal-roads.json](./111971-royal-roads.json) |
 | Royal Roads 2: The Magic Box | 161401 | [161401-royal-roads-2-the-magic-box.json](./161401-royal-roads-2-the-magic-box.json) |
 | Royal Roads 3 Portal | 212653 | [212653-royal-roads-3-portal.json](./212653-royal-roads-3-portal.json) |
