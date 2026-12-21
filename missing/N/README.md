@@ -2909,6 +2909,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neptune | 18805 | [18805-neptune.json](./18805-neptune.json) |
 | Neptune | 313451 | [313451-neptune.json](./313451-neptune.json) |
 | Neptune | 363812 | [363812-neptune.json](./363812-neptune.json) |
+| Neptune | 437088 | [437088-neptune.json](./437088-neptune.json) |
 | Neptune Have Mercy | 59758 | [59758-neptune-have-mercy.json](./59758-neptune-have-mercy.json) |
 | Neptune Island | 319796 | [319796-neptune-island.json](./319796-neptune-island.json) |
 | Neptune Spear | 371424 | [371424-neptune-spear.json](./371424-neptune-spear.json) |
@@ -3741,6 +3742,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Year Girls | 191085 | [191085-new-year-girls.json](./191085-new-year-girls.json) |
 | New Year Home | 387753 | [387753-new-year-home.json](./387753-new-year-home.json) |
 | New Year Simulator 2025 | 326390 | [326390-new-year-simulator-2025.json](./326390-new-year-simulator-2025.json) |
+| New Year Without Her | 436982 | [436982-new-year-without-her.json](./436982-new-year-without-her.json) |
 | New Year, New Nanos | 302613 | [302613-new-year-new-nanos.json](./302613-new-year-new-nanos.json) |
 | New Year's Eve 2020 | 127187 | [127187-new-years-eve-2020.json](./127187-new-years-eve-2020.json) |
 | New Year's Eve Miracle | 199285 | [199285-new-years-eve-miracle.json](./199285-new-years-eve-miracle.json) |
@@ -8441,6 +8443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nyasha Winter | 115952 | [115952-nyasha-winter.json](./115952-nyasha-winter.json) |
 | Nyassembled! | 332979 | [332979-nyassembled.json](./332979-nyassembled.json) |
 | Nyaz | 311556 | [311556-nyaz.json](./311556-nyaz.json) |
+| Nybble | 437060 | [437060-nybble.json](./437060-nybble.json) |
 | Nyctoban | 252204 | [252204-nyctoban.json](./252204-nyctoban.json) |
 | Nyctophilia | 34424 | [34424-nyctophilia.json](./34424-nyctophilia.json) |
 | Nyctophobia | 35052 | [35052-nyctophobia.json](./35052-nyctophobia.json) |
