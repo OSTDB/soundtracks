@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T11:45:55.286Z",
-  "total_soundtracks": 4274,
+  "generated_at": "2026-12-21T12:30:55.110Z",
+  "total_soundtracks": 4275,
   "games": [
     {
       "igdb_id": 292844,
@@ -23775,7 +23775,7 @@
         {
           "album_name": "Iron & Ivory: Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2Sj5UKyokbHBHMpjvRG4oQ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/iron-ivory-original-soundtrack/1835543743",
           "album_link_url": ""
         }
       ]
@@ -55610,6 +55610,20 @@
           "album_name": "Yi and the Thousand Moons (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4OoKgr1HXDsrzNedEMQrUY",
           "apple_music_url": "https://music.apple.com/us/album/yi-and-the-thousand-moons-original-soundtrack/1310845914",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 27367,
+      "game_name": "Yoku's Island Express",
+      "game_url": "https://ostdb.net/games/yokus-island-express",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f62eb8e41ffe9caa2b0b6ba5",
+      "albums": [
+        {
+          "album_name": "Yoku's Island Express (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79GClNopPgpgKspD3zIFx1",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
