@@ -20736,6 +20736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubes Crush Legend | 174819 | [174819-cubes-crush-legend.json](./174819-cubes-crush-legend.json) |
 | Cubes Empire Champions | 234423 | [234423-cubes-empire-champions.json](./234423-cubes-empire-champions.json) |
 | Cubes Go | 364945 | [364945-cubes-go.json](./364945-cubes-go.json) |
+| Cubes in Danger 3 | 437278 | [437278-cubes-in-danger-3.json](./437278-cubes-in-danger-3.json) |
 | Cubes of Death | 190326 | [190326-cubes-of-death.json](./190326-cubes-of-death.json) |
 | Cubes on the floor | 176161 | [176161-cubes-on-the-floor.json](./176161-cubes-on-the-floor.json) |
 | Cubes Problem | 347102 | [347102-cubes-problem.json](./347102-cubes-problem.json) |
