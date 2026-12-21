@@ -1154,7 +1154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XWVM | 346853 | [346853-xwvm.json](./346853-xwvm.json) |
 | XX Delicto | 297336 | [297336-xx-delicto.json](./297336-xx-delicto.json) |
 | XX Mission | 39423 | [39423-xx-mission.json](./39423-xx-mission.json) |
-| XXL | 400570 | [400570-xxl.json](./400570-xxl.json) |
 | XXL Woofia | 354748 | [354748-xxl-woofia.json](./354748-xxl-woofia.json) |
 | XXOO | 277718 | [277718-xxoo.json](./277718-xxoo.json) |
 | XxU | 389627 | [389627-xxu.json](./389627-xxu.json) |
@@ -1191,7 +1190,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyphr | 71812 | [71812-xyphr.json](./71812-xyphr.json) |
 | Xyphus | 25231 | [25231-xyphus.json](./25231-xyphus.json) |
 | Xyz Crossing | 214149 | [214149-xyz-crossing.json](./214149-xyz-crossing.json) |
-| XYZ Toy | 400381 | [400381-xyz-toy.json](./400381-xyz-toy.json) |
 | Xyzolog | 41766 | [41766-xyzolog.json](./41766-xyzolog.json) |
 | Xyzygy | 184075 | [184075-xyzygy.json](./184075-xyzygy.json) |
 | XZ: XL | 102291 | [102291-xz-xl.json](./102291-xz-xl.json) |
