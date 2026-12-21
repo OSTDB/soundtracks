@@ -311,6 +311,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pac-Man: Ralph Breaks the Maze | 112300 | [112300-pac-man-ralph-breaks-the-maze.json](./112300-pac-man-ralph-breaks-the-maze.json) |
 | Pac-Man: Special Color Edition | 49833 | [49833-pac-man-special-color-edition.json](./49833-pac-man-special-color-edition.json) |
 | Pac-Man: Ticket Mania | 146284 | [146284-pac-man-ticket-mania.json](./146284-pac-man-ticket-mania.json) |
+| Pac-Man: Ultimate Mix | 437458 | [437458-pac-man-ultimate-mix.json](./437458-pac-man-ultimate-mix.json) |
 | Pac-Man's Arcade Party | 220255 | [220255-pac-mans-arcade-party.json](./220255-pac-mans-arcade-party.json) |
 | Pac-Man's Pixel Bash | 219391 | [219391-pac-mans-pixel-bash.json](./219391-pac-mans-pixel-bash.json) |
 | PAC-MANGAMES | 131311 | [131311-pac-mangames.json](./131311-pac-mangames.json) |
@@ -423,6 +424,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pachinko | 6123 | [6123-pachinko.json](./6123-pachinko.json) |
 | Pachinko | 85898 | [85898-pachinko.json](./85898-pachinko.json) |
 | Pachinko 365 Nichi | 136737 | [136737-pachinko-365-nichi.json](./136737-pachinko-365-nichi.json) |
+| Pachinko Bills | 437477 | [437477-pachinko-bills.json](./437477-pachinko-bills.json) |
 | Pachinko Challenger | 42237 | [42237-pachinko-challenger.json](./42237-pachinko-challenger.json) |
 | Pachinko CR Daiku no Gen-san GB | 55962 | [55962-pachinko-cr-daiku-no-gen-san-gb.json](./55962-pachinko-cr-daiku-no-gen-san-gb.json) |
 | Pachinko CR Mouretsu Genjin T | 97624 | [97624-pachinko-cr-mouretsu-genjin-t.json](./97624-pachinko-cr-mouretsu-genjin-t.json) |
@@ -10528,6 +10530,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PlayCrafter | 351768 | [351768-playcrafter.json](./351768-playcrafter.json) |
 | PlayDaPon | 226787 | [226787-playdapon.json](./226787-playdapon.json) |
 | Playdate Bunny Bundle | 245320 | [245320-playdate-bunny-bundle.json](./245320-playdate-bunny-bundle.json) |
+| Playdate Season 0 | 437462 | [437462-playdate-season-0.json](./437462-playdate-season-0.json) |
 | Playdate Season 1 | 398519 | [398519-playdate-season-1.json](./398519-playdate-season-1.json) |
 | Playdate Season 2 | 362805 | [362805-playdate-season-2.json](./362805-playdate-season-2.json) |
 | Playdate Season 3 | 398535 | [398535-playdate-season-3.json](./398535-playdate-season-3.json) |
@@ -10869,6 +10872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plugged | 148777 | [148777-plugged.json](./148777-plugged.json) |
 | PlugMax | 132614 | [132614-plugmax.json](./132614-plugmax.json) |
 | Pluk van de Petteflet | 269556 | [269556-pluk-van-de-petteflet.json](./269556-pluk-van-de-petteflet.json) |
+| Plum Blossom Ascent | 437426 | [437426-plum-blossom-ascent.json](./437426-plum-blossom-ascent.json) |
 | Plum Blossom Divination | 265521 | [265521-plum-blossom-divination.json](./265521-plum-blossom-divination.json) |
 | Plum Bun Reformatted | 190063 | [190063-plum-bun-reformatted.json](./190063-plum-bun-reformatted.json) |
 | Plum Road Tea Dream | 361293 | [361293-plum-road-tea-dream.json](./361293-plum-road-tea-dream.json) |
@@ -14117,6 +14121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Porthole | 203437 | [203437-porthole.json](./203437-porthole.json) |
 | Portile | 322360 | [322360-portile.json](./322360-portile.json) |
 | Portland 2024 | 323214 | [323214-portland-2024.json](./323214-portland-2024.json) |
+| Porto Fosco | 437484 | [437484-porto-fosco.json](./437484-porto-fosco.json) |
 | Portobello Beat | 228954 | [228954-portobello-beat.json](./228954-portobello-beat.json) |
 | Portobugia | 217377 | [217377-portobugia.json](./217377-portobugia.json) |
 | Porton Make a Sandwich: An Edible Adventure | 206535 | [206535-porton-make-a-sandwich-an-edible-adventure.json](./206535-porton-make-a-sandwich-an-edible-adventure.json) |
@@ -18544,6 +18549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puffer Pop | 250464 | [250464-puffer-pop.json](./250464-puffer-pop.json) |
 | Puffi | 200340 | [200340-puffi.json](./200340-puffi.json) |
 | Puffies. | 335141 | [335141-puffies.json](./335141-puffies.json) |
+| Puffin Captcha | 437446 | [437446-puffin-captcha.json](./437446-puffin-captcha.json) |
 | Puffin Parcel Post | 346106 | [346106-puffin-parcel-post.json](./346106-puffin-parcel-post.json) |
 | Puffin Planes | 302205 | [302205-puffin-planes.json](./302205-puffin-planes.json) |
 | Puffins: Island Adventure | 68030 | [68030-puffins-island-adventure.json](./68030-puffins-island-adventure.json) |
@@ -19368,6 +19374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Put One In for Johnny Minn | 366710 | [366710-put-one-in-for-johnny-minn.json](./366710-put-one-in-for-johnny-minn.json) |
 | Put Out the Fire | 366882 | [366882-put-out-the-fire.json](./366882-put-out-the-fire.json) |
 | Put Pud Nudli's Adventure | 202512 | [202512-put-pud-nudlis-adventure.json](./202512-put-pud-nudlis-adventure.json) |
+| Put the Ball in the Hole | 437470 | [437470-put-the-ball-in-the-hole.json](./437470-put-the-ball-in-the-hole.json) |
 | Put the Fries in the Bag | 335692 | [335692-put-the-fries-in-the-bag.json](./335692-put-the-fries-in-the-bag.json) |
 | Put the Sausage in the Bun | 322281 | [322281-put-the-sausage-in-the-bun.json](./322281-put-the-sausage-in-the-bun.json) |
 | Put Up | 300136 | [300136-put-up.json](./300136-put-up.json) |
