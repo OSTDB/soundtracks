@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T17:46:02.092Z",
-  "total_soundtracks": 4283,
+  "generated_at": "2026-12-21T17:55:55.989Z",
+  "total_soundtracks": 4284,
   "games": [
     {
       "igdb_id": 292844,
@@ -17049,6 +17049,20 @@
       ]
     },
     {
+      "igdb_id": 400219,
+      "game_name": "Flaghead",
+      "game_url": "https://ostdb.net/games/flaghead",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e61ee939c97c30bc155e7fb3",
+      "albums": [
+        {
+          "album_name": "Flaghead Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0eQyli1MIE5lDWfIMeAGvH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 189275,
       "game_name": "Flat Eye",
       "game_url": "https://ostdb.net/games/flat-eye",
@@ -33823,7 +33837,7 @@
         {
           "album_name": "Perchang World (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4xiyALqeFycfrShVIV6082",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/perchang-world-original-soundtrack/1895754153",
           "album_link_url": ""
         }
       ]
@@ -46871,7 +46885,7 @@
         {
           "album_name": "The Comeback King (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3JEWq5GeCrPfotIh9unXPp",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-comeback-king-original-soundtrack/1895769339",
           "album_link_url": ""
         }
       ]
