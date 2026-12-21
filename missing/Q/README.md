@@ -999,6 +999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quests Unlimited | 86319 | [86319-quests-unlimited.json](./86319-quests-unlimited.json) |
 | Questscape | 294145 | [294145-questscape.json](./294145-questscape.json) |
 | Questscape: Survival | 310128 | [310128-questscape-survival.json](./310128-questscape-survival.json) |
+| Questwing | 437277 | [437277-questwing.json](./437277-questwing.json) |
 | Questwood | 346843 | [346843-questwood.json](./346843-questwood.json) |
 | Questy Chess | 151976 | [151976-questy-chess.json](./151976-questy-chess.json) |
 | Quetzal | 299302 | [299302-quetzal.json](./299302-quetzal.json) |
