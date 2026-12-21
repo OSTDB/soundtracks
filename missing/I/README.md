@@ -2698,6 +2698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortal Road Battle | 284266 | [284266-immortal-road-battle.json](./284266-immortal-road-battle.json) |
 | Immortal Rogue | 113638 | [113638-immortal-rogue.json](./113638-immortal-rogue.json) |
 | Immortal Saga | 144484 | [144484-immortal-saga.json](./144484-immortal-saga.json) |
+| Immortal Sect Story | 437065 | [437065-immortal-sect-story.json](./437065-immortal-sect-story.json) |
 | Immortal Seeker | 370882 | [370882-immortal-seeker.json](./370882-immortal-seeker.json) |
 | Immortal Sins | 22029 | [22029-immortal-sins.json](./22029-immortal-sins.json) |
 | Immortal Snake Nest | 282845 | [282845-immortal-snake-nest.json](./282845-immortal-snake-nest.json) |
@@ -3935,6 +3936,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernal | 7018 | [7018-infernal.json](./7018-infernal.json) |
 | Infernal Apocalypse: Rise of the Underworld | 258688 | [258688-infernal-apocalypse-rise-of-the-underworld.json](./258688-infernal-apocalypse-rise-of-the-underworld.json) |
 | Infernal Ascent | 271851 | [271851-infernal-ascent.json](./271851-infernal-ascent.json) |
+| Infernal Balloon | 437074 | [437074-infernal-balloon.json](./437074-infernal-balloon.json) |
 | Infernal Bloodrush | 310286 | [310286-infernal-bloodrush.json](./310286-infernal-bloodrush.json) |
 | Infernal Cave | 269970 | [269970-infernal-cave.json](./269970-infernal-cave.json) |
 | Infernal Chess | 333398 | [333398-infernal-chess.json](./333398-infernal-chess.json) |
