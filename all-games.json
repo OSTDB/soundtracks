@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T21:45:54.979Z",
-  "total_soundtracks": 4291,
+  "generated_at": "2026-12-21T22:45:54.965Z",
+  "total_soundtracks": 4292,
   "games": [
     {
       "igdb_id": 292844,
@@ -35643,6 +35643,20 @@
         {
           "album_name": "Pumped BMX (Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/52SRQNqVhSMkNakrZO2TsA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 399204,
+      "game_name": "Punch Upon a Time",
+      "game_url": "https://ostdb.net/games/punch-upon-a-time",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e60ddc1046037f9431d34175",
+      "albums": [
+        {
+          "album_name": "Punch Upon a Time (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3oRhYDksxnkH0fS4kyBEGZ",
           "apple_music_url": "",
           "album_link_url": ""
         }
