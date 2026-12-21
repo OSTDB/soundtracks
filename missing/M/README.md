@@ -14550,7 +14550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mio and the Hot Summer | 271617 | [271617-mio-and-the-hot-summer.json](./271617-mio-and-the-hot-summer.json) |
 | Mio Garden | 107422 | [107422-mio-garden.json](./107422-mio-garden.json) |
 | Mio no Mystery Adventure | 137627 | [137627-mio-no-mystery-adventure.json](./137627-mio-no-mystery-adventure.json) |
-| MIO: Memories in Orbit | 399686 | [399686-mio-memories-in-orbit.json](./399686-mio-memories-in-orbit.json) |
 | Mio's Fruit Hunt | 134191 | [134191-mios-fruit-hunt.json](./134191-mios-fruit-hunt.json) |
 | MioAquaria | 390577 | [390577-mioaquaria.json](./390577-mioaquaria.json) |
 | Miodesopsia: Whispering Stories | 282846 | [282846-miodesopsia-whispering-stories.json](./282846-miodesopsia-whispering-stories.json) |
