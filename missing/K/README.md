@@ -200,7 +200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kage, Souzou, In | 201199 | [201199-kage-souzou-in.json](./201199-kage-souzou-in.json) |
 | Kaged | 6519 | [6519-kaged.json](./6519-kaged.json) |
 | Kageki | 39726 | [39726-kageki.json](./39726-kageki.json) |
-| Kagenazo | 403985 | [403985-kagenazo.json](./403985-kagenazo.json) |
 | Kageninja | 385743 | [385743-kageninja.json](./385743-kageninja.json) |
 | Kagero: Deception II | 4124 | [4124-kagero-deception-ii.json](./4124-kagero-deception-ii.json) |
 | Kagerou | 181658 | [181658-kagerou.json](./181658-kagerou.json) |
@@ -580,7 +579,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kamen Rider | 61919 | [61919-kamen-rider.json](./61919-kamen-rider.json) |
 | Kamen Rider | 76061 | [76061-kamen-rider.json](./76061-kamen-rider.json) |
 | Kamen Rider | 76063 | [76063-kamen-rider.json](./76063-kamen-rider.json) |
-| Kamen Rider 555 | 404098 | [404098-kamen-rider-555.json](./404098-kamen-rider-555.json) |
 | Kamen Rider 555 | 43424 | [43424-kamen-rider-555.json](./43424-kamen-rider-555.json) |
 | Kamen Rider Agito | 43864 | [43864-kamen-rider-agito.json](./43864-kamen-rider-agito.json) |
 | Kamen Rider Agito & Kuuga: Wild Battle | 62742 | [62742-kamen-rider-agito-and-kuuga-wild-battle.json](./62742-kamen-rider-agito-and-kuuga-wild-battle.json) |
@@ -1150,7 +1148,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Karma: Curse of the 12 Caves | 94458 | [94458-karma-curse-of-the-12-caves.json](./94458-karma-curse-of-the-12-caves.json) |
 | Karma: Immortal Wrath | 145619 | [145619-karma-immortal-wrath.json](./145619-karma-immortal-wrath.json) |
 | Karma: Operation Barbossa | 67232 | [67232-karma-operation-barbossa.json](./67232-karma-operation-barbossa.json) |
-| Karma: The Dark World - Deluxe Edition | 403590 | [403590-karma-the-dark-world-deluxe-edition.json](./403590-karma-the-dark-world-deluxe-edition.json) |
 | Karma: The Dark World - Limited Edition | 351141 | [351141-karma-the-dark-world-limited-edition.json](./351141-karma-the-dark-world-limited-edition.json) |
 | Karmadillos | 191215 | [191215-karmadillos.json](./191215-karmadillos.json) |
 | Karmaflow: The Rock Opera Videogame | 8439 | [8439-karmaflow-the-rock-opera-videogame.json](./8439-karmaflow-the-rock-opera-videogame.json) |
@@ -2445,7 +2442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kid Hallow | 179210 | [179210-kid-hallow.json](./179210-kid-hallow.json) |
 | Kid Icarus | 279751 | [279751-kid-icarus.json](./279751-kid-icarus.json) |
 | Kid Icarus | 3663 | [3663-kid-icarus.json](./3663-kid-icarus.json) |
-| Kid Icarus Enlightenment | 404256 | [404256-kid-icarus-enlightenment.json](./404256-kid-icarus-enlightenment.json) |
 | Kid Icarus SNES Port | 377221 | [377221-kid-icarus-snes-port.json](./377221-kid-icarus-snes-port.json) |
 | Kid Icarus: Infinite Underworld | 379930 | [379930-kid-icarus-infinite-underworld.json](./379930-kid-icarus-infinite-underworld.json) |
 | Kid Icarus: Of Myths and Monsters | 3664 | [3664-kid-icarus-of-myths-and-monsters.json](./3664-kid-icarus-of-myths-and-monsters.json) |
@@ -3702,7 +3698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Hearts III + Re Mind | 306474 | [306474-kingdom-hearts-iii-re-mind.json](./306474-kingdom-hearts-iii-re-mind.json) |
 | Kingdom Hearts III + Re Mind: Cloud Version | 187459 | [187459-kingdom-hearts-iii-re-mind-cloud-version.json](./187459-kingdom-hearts-iii-re-mind-cloud-version.json) |
 | Kingdom Hearts III Integrum Masterpiece: e-Store Limited Edition | 167000 | [167000-kingdom-hearts-iii-integrum-masterpiece-e-store-limited-edition.json](./167000-kingdom-hearts-iii-integrum-masterpiece-e-store-limited-edition.json) |
-| Kingdom Hearts III Light vs. Darkness Edition | 403641 | [403641-kingdom-hearts-iii-light-vs-darkness-edition.json](./403641-kingdom-hearts-iii-light-vs-darkness-edition.json) |
 | Kingdom Hearts III: Deluxe Edition | 136130 | [136130-kingdom-hearts-iii-deluxe-edition.json](./136130-kingdom-hearts-iii-deluxe-edition.json) |
 | Kingdom Hearts Integrum Masterpiece | 305216 | [305216-kingdom-hearts-integrum-masterpiece.json](./305216-kingdom-hearts-integrum-masterpiece.json) |
 | Kingdom Hearts Integrum Masterpiece for Cloud | 187460 | [187460-kingdom-hearts-integrum-masterpiece-for-cloud.json](./187460-kingdom-hearts-integrum-masterpiece-for-cloud.json) |
@@ -5389,7 +5384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kodama | 262067 | [262067-kodama.json](./262067-kodama.json) |
 | Kodama | 62050 | [62050-kodama.json](./62050-kodama.json) |
 | Kodama Battles | 233332 | [233332-kodama-battles.json](./233332-kodama-battles.json) |
-| Kodama: Slumber of the Gods | 404612 | [404612-kodama-slumber-of-the-gods.json](./404612-kodama-slumber-of-the-gods.json) |
 | Kodamachi | 262022 | [262022-kodamachi.json](./262022-kodamachi.json) |
 | Kodawari Ramen Kan | 221468 | [221468-kodawari-ramen-kan.json](./221468-kodawari-ramen-kan.json) |
 | Kodawari Saihai Simulation: Ocha no Ma Pro Yakyuu DS | 122959 | [122959-kodawari-saihai-simulation-ocha-no-ma-pro-yakyuu-ds.json](./122959-kodawari-saihai-simulation-ocha-no-ma-pro-yakyuu-ds.json) |
@@ -5650,7 +5644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Komako | 165051 | [165051-komako.json](./165051-komako.json) |
 | Komando II | 72225 | [72225-komando-ii.json](./72225-komando-ii.json) |
 | Komatta Shain-chan Kaisha Aru Aru Yutori Satori Z na Illustration Quiz | 233936 | [233936-komatta-shain-chan-kaisha-aru-aru-yutori-satori-z-na-illustration-quiz.json](./233936-komatta-shain-chan-kaisha-aru-aru-yutori-satori-z-na-illustration-quiz.json) |
-| Komayama Kiri ha Zenbu Yari ni Iku | 404250 | [404250-komayama-kiri-ha-zenbu-yari-ni-iku.json](./404250-komayama-kiri-ha-zenbu-yari-ni-iku.json) |
 | Kombat Fighters: King of the Kards | 390567 | [390567-kombat-fighters-king-of-the-kards.json](./390567-kombat-fighters-king-of-the-kards.json) |
 | Kombat Hamster | 309880 | [309880-kombat-hamster.json](./309880-kombat-hamster.json) |
 | Kombat Kars | 70446 | [70446-kombat-kars.json](./70446-kombat-kars.json) |
@@ -5885,7 +5878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kool-Aid Man | 5676 | [5676-kool-aid-man.json](./5676-kool-aid-man.json) |
 | Koolah | 111309 | [111309-koolah.json](./111309-koolah.json) |
 | Koongya Draw Party | 251264 | [251264-koongya-draw-party.json](./251264-koongya-draw-party.json) |
-| Kooo to Jump! | 403432 | [403432-kooo-to-jump.json](./403432-kooo-to-jump.json) |
 | Koopa CD | 233599 | [233599-koopa-cd.json](./233599-koopa-cd.json) |
 | Koopa Troopa Forest | 198425 | [198425-koopa-troopa-forest.json](./198425-koopa-troopa-forest.json) |
 | Koopa: A Winter's Tale | 250062 | [250062-koopa-a-winters-tale.json](./250062-koopa-a-winters-tale.json) |
@@ -5896,7 +5888,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kooring VR Wonderland: Red Queen's Black Magic | 195306 | [195306-kooring-vr-wonderland-red-queens-black-magic.json](./195306-kooring-vr-wonderland-red-queens-black-magic.json) |
 | KooZac | 65050 | [65050-koozac.json](./65050-koozac.json) |
 | Kopanito All-Stars Soccer | 25962 | [25962-kopanito-all-stars-soccer.json](./25962-kopanito-all-stars-soccer.json) |
-| Kopernicus: Extraction | 403556 | [403556-kopernicus-extraction.json](./403556-kopernicus-extraction.json) |
 | Kopi | 351307 | [351307-kopi.json](./351307-kopi.json) |
 | KopiCat | 364237 | [364237-kopicat.json](./364237-kopicat.json) |
 | Koppotate's Rescue Mission | 294581 | [294581-koppotates-rescue-mission.json](./294581-koppotates-rescue-mission.json) |
@@ -6218,7 +6209,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kowloon's Curse | 178268 | [178268-kowloons-curse.json](./178268-kowloons-curse.json) |
 | Kowloon's Curse: Lost Report | 217159 | [217159-kowloons-curse-lost-report.json](./217159-kowloons-curse-lost-report.json) |
 | Kowloon's Gate | 66177 | [66177-kowloons-gate.json](./66177-kowloons-gate.json) |
-| Kowloon's Gate Suzaku | 403947 | [403947-kowloons-gate-suzaku.json](./403947-kowloons-gate-suzaku.json) |
 | Kowloon's Gate VR: Suzaku | 49511 | [49511-kowloons-gate-vr-suzaku.json](./49511-kowloons-gate-vr-suzaku.json) |
 | Kowloon's Rhizome: A Day of the Fire | 154861 | [154861-kowloons-rhizome-a-day-of-the-fire.json](./154861-kowloons-rhizome-a-day-of-the-fire.json) |
 | Kowloon's Rhizome: A Day of the Fire - Vol. 1 | 255804 | [255804-kowloons-rhizome-a-day-of-the-fire-vol-1.json](./255804-kowloons-rhizome-a-day-of-the-fire-vol-1.json) |
@@ -6564,7 +6554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kuky Adventure | 388286 | [388286-kuky-adventure.json](./388286-kuky-adventure.json) |
 | Kula | 164992 | [164992-kula.json](./164992-kula.json) |
 | Kula Blox | 65614 | [65614-kula-blox.json](./65614-kula-blox.json) |
-| Kula Collection | 403969 | [403969-kula-collection.json](./403969-kula-collection.json) |
 | Kulan | 149749 | [149749-kulan.json](./149749-kulan.json) |
 | Kulebra and the Souls of Limbo | 204533 | [204533-kulebra-and-the-souls-of-limbo.json](./204533-kulebra-and-the-souls-of-limbo.json) |
 | Kulipari: United | 383198 | [383198-kulipari-united.json](./383198-kulipari-united.json) |
