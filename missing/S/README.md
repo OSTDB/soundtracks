@@ -3040,6 +3040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scary Humans | 31094 | [31094-scary-humans.json](./31094-scary-humans.json) |
 | Scary Husband HD | 196204 | [196204-scary-husband-hd.json](./196204-scary-husband-hd.json) |
 | Scary In The Journey | 295582 | [295582-scary-in-the-journey.json](./295582-scary-in-the-journey.json) |
+| Scary Land: The Potion Goes Wrong | 436676 | [436676-scary-land-the-potion-goes-wrong.json](./436676-scary-land-the-potion-goes-wrong.json) |
 | Scary Library | 263383 | [263383-scary-library.json](./263383-scary-library.json) |
 | Scary Loop | 264194 | [264194-scary-loop.json](./264194-scary-loop.json) |
 | Scary Loop | 376083 | [376083-scary-loop.json](./376083-scary-loop.json) |
@@ -8264,6 +8265,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sharks | 245132 | [245132-sharks.json](./245132-sharks.json) |
 | Sharks 3D | 328305 | [328305-sharks-3d.json](./328305-sharks-3d.json) |
 | Sharks and Minnows | 340956 | [340956-sharks-and-minnows.json](./340956-sharks-and-minnows.json) |
+| Sharks and Turtles | 436684 | [436684-sharks-and-turtles.json](./436684-sharks-and-turtles.json) |
 | Sharks! In Space?! | 178840 | [178840-sharks-in-space.json](./178840-sharks-in-space.json) |
 | SharkSketch | 60576 | [60576-sharksketch.json](./60576-sharksketch.json) |
 | Sharkstorm | 297606 | [297606-sharkstorm.json](./297606-sharkstorm.json) |
@@ -11115,6 +11117,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siegecraft Defender Zero | 251259 | [251259-siegecraft-defender-zero.json](./251259-siegecraft-defender-zero.json) |
 | Siegecraft TD | 39212 | [39212-siegecraft-td.json](./39212-siegecraft-td.json) |
 | Siegefall | 58924 | [58924-siegefall.json](./58924-siegefall.json) |
+| Siegefolk | 436715 | [436715-siegefolk.json](./436715-siegefolk.json) |
 | Siegelord | 23633 | [23633-siegelord.json](./23633-siegelord.json) |
 | Siegeturtle | 364242 | [364242-siegeturtle.json](./364242-siegeturtle.json) |
 | SiegeVR | 90784 | [90784-siegevr.json](./90784-siegevr.json) |
@@ -14937,6 +14940,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slime Squisher | 331657 | [331657-slime-squisher.json](./331657-slime-squisher.json) |
 | Slime Store Simulator | 344988 | [344988-slime-store-simulator.json](./344988-slime-store-simulator.json) |
 | Slime Story | 154163 | [154163-slime-story.json](./154163-slime-story.json) |
+| Slime Story: The Eternal Tower | 436709 | [436709-slime-story-the-eternal-tower.json](./436709-slime-story-the-eternal-tower.json) |
 | Slime Summoner | 184141 | [184141-slime-summoner.json](./184141-slime-summoner.json) |
 | Slime Survivor | 256395 | [256395-slime-survivor.json](./256395-slime-survivor.json) |
 | Slime Survivors | 304878 | [304878-slime-survivors.json](./304878-slime-survivors.json) |
@@ -15729,6 +15733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash simulator | 320833 | [320833-smash-simulator.json](./320833-smash-simulator.json) |
 | Smash Simulator | 344622 | [344622-smash-simulator.json](./344622-smash-simulator.json) |
 | Smash Simulator | 391550 | [391550-smash-simulator.json](./391550-smash-simulator.json) |
+| Smash Slime | 436723 | [436723-smash-slime.json](./436723-smash-slime.json) |
 | Smash Slug | 194877 | [194877-smash-slug.json](./194877-smash-slug.json) |
 | Smash Splat Deluxe Set | 231788 | [231788-smash-splat-deluxe-set.json](./231788-smash-splat-deluxe-set.json) |
 | Smash Squad | 113959 | [113959-smash-squad.json](./113959-smash-squad.json) |
@@ -36887,6 +36892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SuperPower: World at War | 250177 | [250177-superpower-world-at-war.json](./250177-superpower-world-at-war.json) |
 | SuperPro Snowboarding | 233525 | [233525-superpro-snowboarding.json](./233525-superpro-snowboarding.json) |
 | SuperQuest | 342636 | [342636-superquest.json](./342636-superquest.json) |
+| Supers | 436697 | [436697-supers.json](./436697-supers.json) |
 | Superscout | 296238 | [296238-superscout.json](./296238-superscout.json) |
 | SuperSecret | 163211 | [163211-supersecret.json](./163211-supersecret.json) |
 | Supershot | 339476 | [339476-supershot.json](./339476-supershot.json) |
@@ -37092,6 +37098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Surf Dance | 333243 | [333243-surf-dance.json](./333243-surf-dance.json) |
 | Surf Game | 296007 | [296007-surf-game.json](./296007-surf-game.json) |
 | Surf Girls Love Sex | 389764 | [389764-surf-girls-love-sex.json](./389764-surf-girls-love-sex.json) |
+| Surf N Destroy | 436734 | [436734-surf-n-destroy.json](./436734-surf-n-destroy.json) |
 | Surf Ninjas | 181670 | [181670-surf-ninjas.json](./181670-surf-ninjas.json) |
 | Surf Ninjas | 38836 | [38836-surf-ninjas.json](./38836-surf-ninjas.json) |
 | Surf Park | 270883 | [270883-surf-park.json](./270883-surf-park.json) |
@@ -37599,6 +37606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survivors | 265811 | [265811-survivors.json](./265811-survivors.json) |
 | Survivors | 291906 | [291906-survivors.json](./291906-survivors.json) |
 | Survivors | 292413 | [292413-survivors.json](./292413-survivors.json) |
+| Survivors Again?! | 436720 | [436720-survivors-again.json](./436720-survivors-again.json) |
 | Survivors Dawn: Zombie World | 364787 | [364787-survivors-dawn-zombie-world.json](./364787-survivors-dawn-zombie-world.json) |
 | Survivors Gate | 390865 | [390865-survivors-gate.json](./390865-survivors-gate.json) |
 | Survivors Guild | 389352 | [389352-survivors-guild.json](./389352-survivors-guild.json) |
