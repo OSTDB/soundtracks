@@ -6958,6 +6958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herolike | 26785 | [26785-herolike.json](./26785-herolike.json) |
 | Heromantic | 293561 | [293561-heromantic.json](./293561-heromantic.json) |
 | Heron: Steam Machine | 67239 | [67239-heron-steam-machine.json](./67239-heron-steam-machine.json) |
+| HeroNet | 437215 | [437215-heronet.json](./437215-heronet.json) |
 | HeroQuest | 12142 | [12142-heroquest.json](./12142-heroquest.json) |
 | HeroQuest II: Legacy of Sorasil | 12609 | [12609-heroquest-ii-legacy-of-sorasil.json](./12609-heroquest-ii-legacy-of-sorasil.json) |
 | HeroQuest: Return of the Witch Lord | 47226 | [47226-heroquest-return-of-the-witch-lord.json](./47226-heroquest-return-of-the-witch-lord.json) |
@@ -9396,6 +9397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HMUR | 359893 | [359893-hmur.json](./359893-hmur.json) |
 | Hnefatafl | 133083 | [133083-hnefatafl.json](./133083-hnefatafl.json) |
 | Hnefatafl Online | 291399 | [291399-hnefatafl-online.json](./291399-hnefatafl-online.json) |
+| Ho Ho Hang On! | 437230 | [437230-ho-ho-hang-on.json](./437230-ho-ho-hang-on.json) |
 | Ho Tu Lo Shu: The Books of Dragon | 110943 | [110943-ho-tu-lo-shu-the-books-of-dragon.json](./110943-ho-tu-lo-shu-the-books-of-dragon.json) |
 | Ho-Ho-Home Invasion | 141655 | [141655-ho-ho-home-invasion.json](./141655-ho-ho-home-invasion.json) |
 | Ho-Ho-Maze! | 340476 | [340476-ho-ho-maze.json](./340476-ho-ho-maze.json) |
