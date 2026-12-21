@@ -2495,7 +2495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Match | 84928 | [84928-zoo-match.json](./84928-zoo-match.json) |
 | Zoo Merge | 349307 | [349307-zoo-merge.json](./349307-zoo-merge.json) |
 | Zoo Orbs | 396870 | [396870-zoo-orbs.json](./396870-zoo-orbs.json) |
-| Zoo Orbs: Safari | 401726 | [401726-zoo-orbs-safari.json](./401726-zoo-orbs-safari.json) |
 | Zoo Packs | 129568 | [129568-zoo-packs.json](./129568-zoo-packs.json) |
 | Zoo Park | 9293 | [9293-zoo-park.json](./9293-zoo-park.json) |
 | Zoo Park Story | 249386 | [249386-zoo-park-story.json](./249386-zoo-park-story.json) |
@@ -2870,7 +2869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zwölfzehn | 93186 | [93186-zwolfzehn.json](./93186-zwolfzehn.json) |
 | Zworx | 93489 | [93489-zworx.json](./93489-zworx.json) |
 | ZX Asteroids | 319602 | [319602-zx-asteroids.json](./319602-zx-asteroids.json) |
-| ZX Bomber | 401913 | [401913-zx-bomber.json](./401913-zx-bomber.json) |
 | ZX Chess II | 319524 | [319524-zx-chess-ii.json](./319524-zx-chess-ii.json) |
 | ZX Compendium | 319525 | [319525-zx-compendium.json](./319525-zx-compendium.json) |
 | ZX Spectrum Pac-Man Arcade | 281479 | [281479-zx-spectrum-pac-man-arcade.json](./281479-zx-spectrum-pac-man-arcade.json) |
