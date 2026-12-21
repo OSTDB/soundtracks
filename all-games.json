@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T19:35:55.996Z",
-  "total_soundtracks": 4287,
+  "generated_at": "2026-12-21T20:25:56.630Z",
+  "total_soundtracks": 4288,
   "games": [
     {
       "igdb_id": 292844,
@@ -29381,6 +29381,20 @@
       ]
     },
     {
+      "igdb_id": 399686,
+      "game_name": "MIO: Memories in Orbit",
+      "game_url": "https://ostdb.net/games/mio-memories-in-orbit",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273adacd2c69aabd53c50edd68a",
+      "albums": [
+        {
+          "album_name": "MIO: Memories in Orbit (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5RyKJQMMiMQTjfW6lvTF3m",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 77734,
       "game_name": "Miracle Merchant",
       "game_url": "https://ostdb.net/games/miracle-merchant",
@@ -43929,7 +43943,7 @@
         {
           "album_name": "Stitchlings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3CfQ7Gmc8wAHtlqWlMJC56",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/stitchlings-original-game-soundtrack/6767997684",
           "album_link_url": ""
         }
       ]
