@@ -912,7 +912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenless Zone Zero: Update 2.5 - To Be Fuel for the Night | 381220 | [381220-zenless-zone-zero-update-2-5-to-be-fuel-for-the-night.json](./381220-zenless-zone-zero-update-2-5-to-be-fuel-for-the-night.json) |
 | Zenless Zone Zero: Update 2.6 - Encore for an Old Dream | 388532 | [388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json](./388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json) |
 | Zenless Zone Zero: Update 2.7 - Champions Never Fall to the Past | 395633 | [395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json](./395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json) |
-| Zenless Zone Zero: Update 2.8 - New Eridan Sunset | 400497 | [400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json](./400497-zenless-zone-zero-update-2-8-new-eridan-sunset.json) |
 | Zenmai Zamurai | 124128 | [124128-zenmai-zamurai.json](./124128-zenmai-zamurai.json) |
 | Zeno | 186429 | [186429-zeno.json](./186429-zeno.json) |
 | Zeno | 281232 | [281232-zeno.json](./281232-zeno.json) |
@@ -1788,7 +1787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Defense: Breach of the Undead | 392584 | [392584-zombie-defense-breach-of-the-undead.json](./392584-zombie-defense-breach-of-the-undead.json) |
 | Zombie Defense: Commando Edition | 277914 | [277914-zombie-defense-commando-edition.json](./277914-zombie-defense-commando-edition.json) |
 | Zombie Defense: Definitive Edition | 275047 | [275047-zombie-defense-definitive-edition.json](./275047-zombie-defense-definitive-edition.json) |
-| Zombie Defense: Emerald Edition | 400206 | [400206-zombie-defense-emerald-edition.json](./400206-zombie-defense-emerald-edition.json) |
 | Zombie Defense: Flaming Edition | 300880 | [300880-zombie-defense-flaming-edition.json](./300880-zombie-defense-flaming-edition.json) |
 | Zombie Defense: Fruity Edition | 320672 | [320672-zombie-defense-fruity-edition.json](./320672-zombie-defense-fruity-edition.json) |
 | Zombie Defense: Jungle Edition | 371432 | [371432-zombie-defense-jungle-edition.json](./371432-zombie-defense-jungle-edition.json) |
@@ -1861,7 +1859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Gunship | 65326 | [65326-zombie-gunship.json](./65326-zombie-gunship.json) |
 | Zombie Gunship Revenant AR | 87281 | [87281-zombie-gunship-revenant-ar.json](./87281-zombie-gunship-revenant-ar.json) |
 | Zombie Gunship Survival | 70865 | [70865-zombie-gunship-survival.json](./70865-zombie-gunship-survival.json) |
-| Zombie Hamsters | 400376 | [400376-zombie-hamsters.json](./400376-zombie-hamsters.json) |
 | Zombie Harvest | 87158 | [87158-zombie-harvest.json](./87158-zombie-harvest.json) |
 | Zombie Harvest: Survival Farming Simulator | 308484 | [308484-zombie-harvest-survival-farming-simulator.json](./308484-zombie-harvest-survival-farming-simulator.json) |
 | Zombie Hazard | 166776 | [166776-zombie-hazard.json](./166776-zombie-hazard.json) |
@@ -2793,7 +2790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba Royal Marble Shooter Mania | 323107 | [323107-zumba-royal-marble-shooter-mania.json](./323107-zumba-royal-marble-shooter-mania.json) |
 | Zumba World: The Crazy Marble Dimension | 389076 | [389076-zumba-world-the-crazy-marble-dimension.json](./389076-zumba-world-the-crazy-marble-dimension.json) |
 | Zumba World: The Lost Marble Island | 376766 | [376766-zumba-world-the-lost-marble-island.json](./376766-zumba-world-the-lost-marble-island.json) |
-| Zumba World: The Marble Monster Adventure | 400172 | [400172-zumba-world-the-marble-monster-adventure.json](./400172-zumba-world-the-marble-monster-adventure.json) |
 | Zumba: Burn it Up! | 121223 | [121223-zumba-burn-it-up.json](./121223-zumba-burn-it-up.json) |
 | Zumba: Dragon's Marble Trial | 381714 | [381714-zumba-dragons-marble-trial.json](./381714-zumba-dragons-marble-trial.json) |
 | Zumba: Galactic Marble Blast | 394389 | [394389-zumba-galactic-marble-blast.json](./394389-zumba-galactic-marble-blast.json) |
