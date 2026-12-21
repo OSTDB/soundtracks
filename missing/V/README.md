@@ -73,7 +73,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | V: The Video Game | 45313 | [45313-v-the-video-game.json](./45313-v-the-video-game.json) |
 | V! Yuusha no Kuse ni Namaikida R | 167140 | [167140-v-yuusha-no-kuse-ni-namaikida-r.json](./167140-v-yuusha-no-kuse-ni-namaikida-r.json) |
 | V.A Proxy | 207718 | [207718-v-a-proxy.json](./207718-v-a-proxy.json) |
-| V.A.U.L.T Protocol | 402873 | [402873-v-a-u-l-t-protocol.json](./402873-v-a-u-l-t-protocol.json) |
 | V.D.O | 201774 | [201774-v-d-o.json](./201774-v-d-o.json) |
 | V.G. Re-birth | 180273 | [180273-v-g-re-birth.json](./180273-v-g-re-birth.json) |
 | V.G.: Variable Geo | 98254 | [98254-v-g-variable-geo.json](./98254-v-g-variable-geo.json) |
@@ -242,7 +241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vague | 274809 | [274809-vague.json](./274809-vague.json) |
 | Vague Lizards | 310779 | [310779-vague-lizards.json](./310779-vague-lizards.json) |
 | Vahluna Corp. | 262623 | [262623-vahluna-corp.json](./262623-vahluna-corp.json) |
-| Vahnora | 403128 | [403128-vahnora.json](./403128-vahnora.json) |
 | Vai Juliette! | 248758 | [248758-vai-juliette.json](./248758-vai-juliette.json) |
 | Vail | 142985 | [142985-vail.json](./142985-vail.json) |
 | Vail: Enigmia Pack | 290780 | [290780-vail-enigmia-pack.json](./290780-vail-enigmia-pack.json) |
@@ -774,7 +772,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire's Slave | 149387 | [149387-vampires-slave.json](./149387-vampires-slave.json) |
 | Vampire's Veil | 336466 | [336466-vampires-veil.json](./336466-vampires-veil.json) |
 | Vampire+Hunter | 300019 | [300019-vampire-hunter.json](./300019-vampire-hunter.json) |
-| VampireBlaze | 402935 | [402935-vampireblaze.json](./402935-vampireblaze.json) |
 | Vampirelands | 244453 | [244453-vampirelands.json](./244453-vampirelands.json) |
 | Vampirem | 136411 | [136411-vampirem.json](./136411-vampirem.json) |
 | Vampires and Afternoon Tea | 282185 | [282185-vampires-and-afternoon-tea.json](./282185-vampires-and-afternoon-tea.json) |
@@ -909,7 +906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanish | 28150 | [28150-vanish.json](./28150-vanish.json) |
 | Vanisha | 398305 | [398305-vanisha.json](./398305-vanisha.json) |
 | Vanished Anniversary | 305366 | [305366-vanished-anniversary.json](./305366-vanished-anniversary.json) |
-| Vanished Maiden | 403042 | [403042-vanished-maiden.json](./403042-vanished-maiden.json) |
 | Vanished Puzzle Quest | 397395 | [397395-vanished-puzzle-quest.json](./397395-vanished-puzzle-quest.json) |
 | Vanishing Grace | 133883 | [133883-vanishing-grace.json](./133883-vanishing-grace.json) |
 | Vanishing Point | 33969 | [33969-vanishing-point.json](./33969-vanishing-point.json) |
@@ -1327,7 +1323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veil of Dust: A Homesteading Game | 157104 | [157104-veil-of-dust-a-homesteading-game.json](./157104-veil-of-dust-a-homesteading-game.json) |
 | Veil of Madness | 294335 | [294335-veil-of-madness.json](./294335-veil-of-madness.json) |
 | Veil of Maia | 211994 | [211994-veil-of-maia.json](./211994-veil-of-maia.json) |
-| Veil of Mist | 402560 | [402560-veil-of-mist.json](./402560-veil-of-mist.json) |
 | Veil of Sanity | 338135 | [338135-veil-of-sanity.json](./338135-veil-of-sanity.json) |
 | Veil of Secrets | 313817 | [313817-veil-of-secrets.json](./313817-veil-of-secrets.json) |
 | Veil of Shadows | 271551 | [271551-veil-of-shadows.json](./271551-veil-of-shadows.json) |
@@ -1385,7 +1380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VekWars | 135009 | [135009-vekwars.json](./135009-vekwars.json) |
 | Vela | 176740 | [176740-vela.json](./176740-vela.json) |
 | Velana Adventures: Chapter I | 335348 | [335348-velana-adventures-chapter-i.json](./335348-velana-adventures-chapter-i.json) |
-| Velanit: The Forgotten Cottage | 403019 | [403019-velanit-the-forgotten-cottage.json](./403019-velanit-the-forgotten-cottage.json) |
 | Velarune | 263721 | [263721-velarune.json](./263721-velarune.json) |
 | Velaster | 212213 | [212213-velaster.json](./212213-velaster.json) |
 | Velato | 398989 | [398989-velato.json](./398989-velato.json) |
@@ -1895,11 +1889,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VEV: Viva Ex Vivo - VR Edition | 187513 | [187513-vev-viva-ex-vivo-vr-edition.json](./187513-vev-viva-ex-vivo-vr-edition.json) |
 | Vex | 100266 | [100266-vex.json](./100266-vex.json) |
 | Vex | 32236 | [32236-vex.json](./32236-vex.json) |
-| Vex | 402253 | [402253-vex.json](./402253-vex.json) |
-| Vex 2 | 402308 | [402308-vex-2.json](./402308-vex-2.json) |
 | Vex 3 | 213227 | [213227-vex-3.json](./213227-vex-3.json) |
 | Vex 4 | 133770 | [133770-vex-4.json](./133770-vex-4.json) |
-| Vex 5 | 402315 | [402315-vex-5.json](./402315-vex-5.json) |
 | Vex 6 | 188039 | [188039-vex-6.json](./188039-vex-6.json) |
 | Vex Blocks | 38872 | [38872-vex-blocks.json](./38872-vex-blocks.json) |
 | Vex Clock | 216857 | [216857-vex-clock.json](./216857-vex-clock.json) |
@@ -3651,7 +3642,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidface | 332424 | [332424-voidface.json](./332424-voidface.json) |
 | VoidFront: Galactic Warfare | 394390 | [394390-voidfront-galactic-warfare.json](./394390-voidfront-galactic-warfare.json) |
 | VoidGate | 111447 | [111447-voidgate.json](./111447-voidgate.json) |
-| VoidHue | 403319 | [403319-voidhue.json](./403319-voidhue.json) |
 | Voidhunter | 184221 | [184221-voidhunter.json](./184221-voidhunter.json) |
 | Voidhunter | 216851 | [216851-voidhunter.json](./216851-voidhunter.json) |
 | Voidigo | 143639 | [143639-voidigo.json](./143639-voidigo.json) |
