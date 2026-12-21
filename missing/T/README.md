@@ -8098,7 +8098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Combatribes | 337198 | [337198-the-combatribes.json](./337198-the-combatribes.json) |
 | The Combatribes | 39639 | [39639-the-combatribes.json](./39639-the-combatribes.json) |
 | The Come Up | 116587 | [116587-the-come-up.json](./116587-the-come-up.json) |
-| The Comeback King | 400273 | [400273-the-comeback-king.json](./400273-the-comeback-king.json) |
 | The Comedian Adventure | 266884 | [266884-the-comedian-adventure.json](./266884-the-comedian-adventure.json) |
 | The Comet Game | 79411 | [79411-the-comet-game.json](./79411-the-comet-game.json) |
 | The Comfort Zone | 177417 | [177417-the-comfort-zone.json](./177417-the-comfort-zone.json) |
