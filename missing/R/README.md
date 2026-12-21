@@ -8770,6 +8770,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risky Chronicles and the Curse of Destiny | 296595 | [296595-risky-chronicles-and-the-curse-of-destiny.json](./296595-risky-chronicles-and-the-curse-of-destiny.json) |
 | Risky Floors | 167374 | [167374-risky-floors.json](./167374-risky-floors.json) |
 | Risky Mining | 382702 | [382702-risky-mining.json](./382702-risky-mining.json) |
+| Risky Renovations | 437213 | [437213-risky-renovations.json](./437213-risky-renovations.json) |
 | Risky Rider 3D | 175598 | [175598-risky-rider-3d.json](./175598-risky-rider-3d.json) |
 | Risky Roads | 300993 | [300993-risky-roads.json](./300993-risky-roads.json) |
 | Risky Rocket | 360615 | [360615-risky-rocket.json](./360615-risky-rocket.json) |
@@ -12776,6 +12777,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rubble Trouble Moscow | 326730 | [326730-rubble-trouble-moscow.json](./326730-rubble-trouble-moscow.json) |
 | Rubble Trouble New York | 246578 | [246578-rubble-trouble-new-york.json](./246578-rubble-trouble-new-york.json) |
 | Rubble Trouble Tokyo | 326729 | [326729-rubble-trouble-tokyo.json](./326729-rubble-trouble-tokyo.json) |
+| Rubblebound | 437223 | [437223-rubblebound.json](./437223-rubblebound.json) |
 | Rube Goldberg Workshop | 250452 | [250452-rube-goldberg-workshop.json](./250452-rube-goldberg-workshop.json) |
 | Rube Works: The Official Rube Goldberg Invention Game | 17212 | [17212-rube-works-the-official-rube-goldberg-invention-game.json](./17212-rube-works-the-official-rube-goldberg-invention-game.json) |
 | Rube-like Gold-berger | 364606 | [364606-rube-like-gold-berger.json](./364606-rube-like-gold-berger.json) |
