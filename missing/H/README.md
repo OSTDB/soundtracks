@@ -4592,7 +4592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Typing | 98090 | [98090-hell-typing.json](./98090-hell-typing.json) |
 | Hell Unearthed | 261445 | [261445-hell-unearthed.json](./261445-hell-unearthed.json) |
 | Hell University | 264140 | [264140-hell-university.json](./264140-hell-university.json) |
-| Hell Wait | 399052 | [399052-hell-wait.json](./399052-hell-wait.json) |
 | Hell Warders | 28009 | [28009-hell-warders.json](./28009-hell-warders.json) |
 | Hell Warriors | 127380 | [127380-hell-warriors.json](./127380-hell-warriors.json) |
 | Hell Weaver | 192714 | [192714-hell-weaver.json](./192714-hell-weaver.json) |
