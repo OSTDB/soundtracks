@@ -105,7 +105,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uboat Attack: Cloverfield DLC | 316235 | [316235-uboat-attack-cloverfield-dlc.json](./316235-uboat-attack-cloverfield-dlc.json) |
 | Uboat Attack: Cloverfield Edition | 320670 | [320670-uboat-attack-cloverfield-edition.json](./320670-uboat-attack-cloverfield-edition.json) |
 | Uboat Attack: Complete Edition | 317245 | [317245-uboat-attack-complete-edition.json](./317245-uboat-attack-complete-edition.json) |
-| Uboat Attack: Double Attack Edition | 404547 | [404547-uboat-attack-double-attack-edition.json](./404547-uboat-attack-double-attack-edition.json) |
 | Uboat Attack: Gold Edition | 385212 | [385212-uboat-attack-gold-edition.json](./385212-uboat-attack-gold-edition.json) |
 | Uboat Attack: Vortice DLC | 316234 | [316234-uboat-attack-vortice-dlc.json](./316234-uboat-attack-vortice-dlc.json) |
 | Uboat Attack: Zeppelin DLC | 316233 | [316233-uboat-attack-zeppelin-dlc.json](./316233-uboat-attack-zeppelin-dlc.json) |
@@ -538,7 +537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Combat Fighting | 323317 | [323317-ultimate-combat-fighting.json](./323317-ultimate-combat-fighting.json) |
 | Ultimate Control Machine | 391429 | [391429-ultimate-control-machine.json](./391429-ultimate-control-machine.json) |
 | Ultimate Crab Battle | 388102 | [388102-ultimate-crab-battle.json](./388102-ultimate-crab-battle.json) |
-| Ultimate Custom Dash | 403708 | [403708-ultimate-custom-dash.json](./403708-ultimate-custom-dash.json) |
 | Ultimate Custom Night | 103629 | [103629-ultimate-custom-night.json](./103629-ultimate-custom-night.json) |
 | Ultimate Custom Night | 265919 | [265919-ultimate-custom-night.json](./265919-ultimate-custom-night.json) |
 | Ultimate Custom Night Demo | 230990 | [230990-ultimate-custom-night-demo.json](./230990-ultimate-custom-night-demo.json) |
@@ -1308,7 +1306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umineko When They Cry: Episode 8 - Twilight of the Golden Witch | 272318 | [272318-umineko-when-they-cry-episode-8-twilight-of-the-golden-witch.json](./272318-umineko-when-they-cry-episode-8-twilight-of-the-golden-witch.json) |
 | Umineko When They Cry: Question Arcs | 124948 | [124948-umineko-when-they-cry-question-arcs.json](./124948-umineko-when-they-cry-question-arcs.json) |
 | Umineko: Golden Fantasia | 76137 | [76137-umineko-golden-fantasia.json](./76137-umineko-golden-fantasia.json) |
-| Umineko: Golden Forgery | 403537 | [403537-umineko-golden-forgery.json](./403537-umineko-golden-forgery.json) |
 | Umineko: Letter to the Golden Witch | 382661 | [382661-umineko-letter-to-the-golden-witch.json](./382661-umineko-letter-to-the-golden-witch.json) |
 | Umineko: Ougon Musou Kyoku - Cross | 79850 | [79850-umineko-ougon-musou-kyoku-cross.json](./79850-umineko-ougon-musou-kyoku-cross.json) |
 | Umineko: When They Cry - Saku | 401952 | [401952-umineko-when-they-cry-saku.json](./401952-umineko-when-they-cry-saku.json) |
@@ -1463,7 +1460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncanny Tales: Cold Road | 340276 | [340276-uncanny-tales-cold-road.json](./340276-uncanny-tales-cold-road.json) |
 | Uncanny Tales: The Watcher | 390221 | [390221-uncanny-tales-the-watcher.json](./390221-uncanny-tales-the-watcher.json) |
 | Uncanny Valley | 10140 | [10140-uncanny-valley.json](./10140-uncanny-valley.json) |
-| Uncanny Valley: Checkpoint | 404186 | [404186-uncanny-valley-checkpoint.json](./404186-uncanny-valley-checkpoint.json) |
 | Uncaptive | 251999 | [251999-uncaptive.json](./251999-uncaptive.json) |
 | Uncarta | 57757 | [57757-uncarta.json](./57757-uncarta.json) |
 | Uncatchable Homers Master | 211772 | [211772-uncatchable-homers-master.json](./211772-uncatchable-homers-master.json) |
@@ -2187,7 +2183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnDuster | 281911 | [281911-unduster.json](./281911-unduster.json) |
 | Undying | 119360 | [119360-undying.json](./119360-undying.json) |
 | Undying Dusk | 146286 | [146286-undying-dusk.json](./146286-undying-dusk.json) |
-| Undying Flame | 404173 | [404173-undying-flame.json](./404173-undying-flame.json) |
 | Undying Flower | 329481 | [329481-undying-flower.json](./329481-undying-flower.json) |
 | Undying Fortress | 258297 | [258297-undying-fortress.json](./258297-undying-fortress.json) |
 | Undying Lantern | 197131 | [197131-undying-lantern.json](./197131-undying-lantern.json) |
@@ -2795,7 +2790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnMetal: Collector's Edition | 240034 | [240034-unmetal-collectors-edition.json](./240034-unmetal-collectors-edition.json) |
 | UnMetal: UnDeluxe Edition | 173099 | [173099-unmetal-undeluxe-edition.json](./173099-unmetal-undeluxe-edition.json) |
 | Unmetaverse | 190251 | [190251-unmetaverse.json](./190251-unmetaverse.json) |
-| Unmixable Syrup | 404404 | [404404-unmixable-syrup.json](./404404-unmixable-syrup.json) |
 | Unmoor | 89341 | [89341-unmoor.json](./89341-unmoor.json) |
 | Unmourned | 330058 | [330058-unmourned.json](./330058-unmourned.json) |
 | Unmourned VR | 399238 | [399238-unmourned-vr.json](./399238-unmourned-vr.json) |
@@ -3020,7 +3014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unscripted | 150764 | [150764-unscripted.json](./150764-unscripted.json) |
 | Unscripted | 223383 | [223383-unscripted.json](./223383-unscripted.json) |
 | Unscripted Fate | 295210 | [295210-unscripted-fate.json](./295210-unscripted-fate.json) |
-| Unseal | 404472 | [404472-unseal.json](./404472-unseal.json) |
 | Unsealed: The Mare | 384922 | [384922-unsealed-the-mare.json](./384922-unsealed-the-mare.json) |
 | Unseasonable Flowering | 399221 | [399221-unseasonable-flowering.json](./399221-unseasonable-flowering.json) |
 | Unseen | 165918 | [165918-unseen.json](./165918-unseen.json) |
@@ -3141,7 +3134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unterwegs in Düsterburg | 125499 | [125499-unterwegs-in-dusterburg.json](./125499-unterwegs-in-dusterburg.json) |
 | Unthread | 183152 | [183152-unthread.json](./183152-unthread.json) |
 | Until Biglight | 394400 | [394400-until-biglight.json](./394400-until-biglight.json) |
-| Until Dawn 2 | 404058 | [404058-until-dawn-2.json](./404058-until-dawn-2.json) |
 | Until Dawn Tomorrow | 177726 | [177726-until-dawn-tomorrow.json](./177726-until-dawn-tomorrow.json) |
 | Until Dawn: Extended Edition | 42947 | [42947-until-dawn-extended-edition.json](./42947-until-dawn-extended-edition.json) |
 | Until Dawn: Rush of Blood | 14366 | [14366-until-dawn-rush-of-blood.json](./14366-until-dawn-rush-of-blood.json) |
@@ -3869,7 +3861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uta no Prince-sama: Shining Live | 71192 | [71192-uta-no-prince-sama-shining-live.json](./71192-uta-no-prince-sama-shining-live.json) |
 | Uta no Prince-sama: Sweet Serenade | 56299 | [56299-uta-no-prince-sama-sweet-serenade.json](./56299-uta-no-prince-sama-sweet-serenade.json) |
 | Uta Pri Island | 56316 | [56316-uta-pri-island.json](./56316-uta-pri-island.json) |
-| Uta Quta | 404450 | [404450-uta-quta.json](./404450-uta-quta.json) |
 | Utacchi | 80482 | [80482-utacchi.json](./80482-utacchi.json) |
 | Utaho no Tatari | 194829 | [194829-utaho-no-tatari.json](./194829-utaho-no-tatari.json) |
 | Utaho no Tatari 2 | 209812 | [209812-utaho-no-tatari-2.json](./209812-utaho-no-tatari-2.json) |
@@ -3942,7 +3933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uuultra C | 153662 | [153662-uuultra-c.json](./153662-uuultra-c.json) |
 | UVAO Forever | 349903 | [349903-uvao-forever.json](./349903-uvao-forever.json) |
 | Uvirith's Legacy | 388322 | [388322-uviriths-legacy.json](./388322-uviriths-legacy.json) |
-| UviUvi | 403634 | [403634-uviuvi.json](./403634-uviuvi.json) |
 | uVolley | 149921 | [149921-uvolley.json](./149921-uvolley.json) |
 | UvsU | 258704 | [258704-uvsu.json](./258704-uvsu.json) |
 | UvsU: You vs. You | 375250 | [375250-uvsu-you-vs-you.json](./375250-uvsu-you-vs-you.json) |
