@@ -4224,6 +4224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kirei Zukin Seikatsu 2 | 325723 | [325723-kirei-zukin-seikatsu-2.json](./325723-kirei-zukin-seikatsu-2.json) |
 | Kirel | 36917 | [36917-kirel.json](./36917-kirel.json) |
 | Kiri Desu ne | 220291 | [220291-kiri-desu-ne.json](./220291-kiri-desu-ne.json) |
+| Kirian | 437234 | [437234-kirian.json](./437234-kirian.json) |
 | Kirigami | 183384 | [183384-kirigami.json](./183384-kirigami.json) |
 | Kirigirisou | 198027 | [198027-kirigirisou.json](./198027-kirigirisou.json) |
 | Kirikou | 220785 | [220785-kirikou.json](./220785-kirikou.json) |
