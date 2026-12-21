@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T02:05:54.746Z",
-  "total_soundtracks": 4268,
+  "generated_at": "2026-12-21T02:25:55.484Z",
+  "total_soundtracks": 4269,
   "games": [
     {
       "igdb_id": 292844,
@@ -3585,7 +3585,7 @@
         {
           "album_name": "Astreia's Gift (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7wJJto31S842kIKzSIEah1",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/astreias-gift-original-game-soundtrack/1575791866",
           "album_link_url": ""
         }
       ]
@@ -40172,6 +40172,20 @@
           "album_name": "Shinobi Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/41QgZ8doUjuQkAkvsYFlp1",
           "apple_music_url": "https://music.apple.com/us/album/shinobi-original-soundtrack/897413610",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 402999,
+      "game_name": "Ship Miner",
+      "game_url": "https://ostdb.net/games/ship-miner",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273108784a1ea6f2447ecff8fe5",
+      "albums": [
+        {
+          "album_name": "Ship Miner Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/42pUGK7c5JEz2OHtdYY1EL",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
