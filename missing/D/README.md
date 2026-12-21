@@ -2071,6 +2071,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dark Souls Trilogy | 114143 | [114143-dark-souls-trilogy.json](./114143-dark-souls-trilogy.json) |
 | Dark Souls Trilogy Box | 81201 | [81201-dark-souls-trilogy-box.json](./81201-dark-souls-trilogy-box.json) |
 | Dark Souls Trilogy: Collector's Edition | 114144 | [114144-dark-souls-trilogy-collectors-edition.json](./114144-dark-souls-trilogy-collectors-edition.json) |
+| Dark Souls: Age of Sunlight | 437444 | [437444-dark-souls-age-of-sunlight.json](./437444-dark-souls-age-of-sunlight.json) |
 | Dark Souls: Archthrones | 292062 | [292062-dark-souls-archthrones.json](./292062-dark-souls-archthrones.json) |
 | Dark Souls: Artorias of the Abyss | 21988 | [21988-dark-souls-artorias-of-the-abyss.json](./21988-dark-souls-artorias-of-the-abyss.json) |
 | Dark Souls: Artorias of the Abyss Edition | 136857 | [136857-dark-souls-artorias-of-the-abyss-edition.json](./136857-dark-souls-artorias-of-the-abyss-edition.json) |
@@ -5906,6 +5907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Storm | 246323 | [246323-deep-storm.json](./246323-deep-storm.json) |
 | Deep Strike | 13583 | [13583-deep-strike.json](./13583-deep-strike.json) |
 | Deep Strike | 379923 | [379923-deep-strike.json](./379923-deep-strike.json) |
+| Deep Sweep | 437459 | [437459-deep-sweep.json](./437459-deep-sweep.json) |
 | Deep the Game: The Darkest Cave | 169957 | [169957-deep-the-game-the-darkest-cave.json](./169957-deep-the-game-the-darkest-cave.json) |
 | Deep Therapy | 158868 | [158868-deep-therapy.json](./158868-deep-therapy.json) |
 | Deep Town | 98532 | [98532-deep-town.json](./98532-deep-town.json) |
@@ -14852,6 +14854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dot | 230965 | [230965-dot.json](./230965-dot.json) |
 | Dot | 328021 | [328021-dot.json](./328021-dot.json) |
 | Dot & Dot Dungeons | 295766 | [295766-dot-and-dot-dungeons.json](./295766-dot-and-dot-dungeons.json) |
+| Dot & Drill | 437483 | [437483-dot-and-drill.json](./437483-dot-and-drill.json) |
 | Dot Arcade | 59290 | [59290-dot-arcade.json](./59290-dot-arcade.json) |
 | Dot Art Logic | 386990 | [386990-dot-art-logic.json](./386990-dot-art-logic.json) |
 | Dot Artist | 56248 | [56248-dot-artist.json](./56248-dot-artist.json) |
@@ -19954,6 +19957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dungeon Riddle | 302017 | [302017-dungeon-riddle.json](./302017-dungeon-riddle.json) |
 | Dungeon Rise | 396305 | [396305-dungeon-rise.json](./396305-dungeon-rise.json) |
 | Dungeon Robber | 62269 | [62269-dungeon-robber.json](./62269-dungeon-robber.json) |
+| Dungeon Roll | 437434 | [437434-dungeon-roll.json](./437434-dungeon-roll.json) |
 | Dungeon Rollers | 151449 | [151449-dungeon-rollers.json](./151449-dungeon-rollers.json) |
 | Dungeon Rollers | 184623 | [184623-dungeon-rollers.json](./184623-dungeon-rollers.json) |
 | Dungeon Rose | 131626 | [131626-dungeon-rose.json](./131626-dungeon-rose.json) |
