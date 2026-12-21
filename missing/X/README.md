@@ -612,7 +612,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xena: Warrior Princess - Girls Just Wanna Have Fun | 205823 | [205823-xena-warrior-princess-girls-just-wanna-have-fun.json](./205823-xena-warrior-princess-girls-just-wanna-have-fun.json) |
 | Xena: Warrior Princess - The Talisman of Fate | 3647 | [3647-xena-warrior-princess-the-talisman-of-fate.json](./3647-xena-warrior-princess-the-talisman-of-fate.json) |
 | Xendless | 164069 | [164069-xendless.json](./164069-xendless.json) |
-| Xenia is Online | 403680 | [403680-xenia-is-online.json](./403680-xenia-is-online.json) |
 | Xenia's Ark | 110535 | [110535-xenias-ark.json](./110535-xenias-ark.json) |
 | Xenic | 74059 | [74059-xenic.json](./74059-xenic.json) |
 | Xenimus | 66968 | [66968-xenimus.json](./66968-xenimus.json) |
@@ -683,7 +682,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenocite Clad | 64694 | [64694-xenocite-clad.json](./64694-xenocite-clad.json) |
 | Xenocracy | 71646 | [71646-xenocracy.json](./71646-xenocracy.json) |
 | Xenocrystal TD | 312525 | [312525-xenocrystal-td.json](./312525-xenocrystal-td.json) |
-| XenoFeels | 404624 | [404624-xenofeels.json](./404624-xenofeels.json) |
 | XenoFeud | 235488 | [235488-xenofeud.json](./235488-xenofeud.json) |
 | Xenoform | 104855 | [104855-xenoform.json](./104855-xenoform.json) |
 | Xenogen | 381675 | [381675-xenogen.json](./381675-xenogen.json) |
@@ -940,7 +938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xkcd: Garden | 113966 | [113966-xkcd-garden.json](./113966-xkcd-garden.json) |
 | xkcd: Hoverboard | 59459 | [59459-xkcd-hoverboard.json](./59459-xkcd-hoverboard.json) |
 | XL1: Clipping Point | 86621 | [86621-xl1-clipping-point.json](./86621-xl1-clipping-point.json) |
-| Xlands | 403750 | [403750-xlands.json](./403750-xlands.json) |
 | XLM's Dr. Harrison | 361277 | [361277-xlms-dr-harrison.json](./361277-xlms-dr-harrison.json) |
 | Xmas Apocalypse | 226114 | [226114-xmas-apocalypse.json](./226114-xmas-apocalypse.json) |
 | Xmas Boom | 254136 | [254136-xmas-boom.json](./254136-xmas-boom.json) |
