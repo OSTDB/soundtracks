@@ -419,7 +419,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yatsuakari | 361942 | [361942-yatsuakari.json](./361942-yatsuakari.json) |
 | Yatsumeguri | 309055 | [309055-yatsumeguri.json](./309055-yatsumeguri.json) |
 | Yatsumitsu Fists of Wrath | 54850 | [54850-yatsumitsu-fists-of-wrath.json](./54850-yatsumitsu-fists-of-wrath.json) |
-| Yatte mo Derarenai Heya ni Tojikomerareta no de Hikitsuzuki Motto Yaru Hanashi | 402630 | [402630-yatte-mo-derarenai-heya-ni-tojikomerareta-no-de-hikitsuzuki-motto-yaru-hanashi.json](./402630-yatte-mo-derarenai-heya-ni-tojikomerareta-no-de-hikitsuzuki-motto-yaru-hanashi.json) |
 | Yatterman DS 2: Bikkuri Dokkiri Animal Daibouken | 124150 | [124150-yatterman-ds-2-bikkuri-dokkiri-animal-daibouken.json](./124150-yatterman-ds-2-bikkuri-dokkiri-animal-daibouken.json) |
 | Yatterman DS: Bikkuri Dokkiri Daisakusen da Koron | 354955 | [354955-yatterman-ds-bikkuri-dokkiri-daisakusen-da-koron.json](./354955-yatterman-ds-bikkuri-dokkiri-daisakusen-da-koron.json) |
 | Yatterman Wii: Bikkuridokkiri Machine de Mou Race da Koron | 67009 | [67009-yatterman-wii-bikkuridokkiri-machine-de-mou-race-da-koron.json](./67009-yatterman-wii-bikkuridokkiri-machine-de-mou-race-da-koron.json) |
@@ -816,7 +815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoga Therapy | 235220 | [235220-yoga-therapy.json](./235220-yoga-therapy.json) |
 | Yoga tte! Oku-sama | 157547 | [157547-yoga-tte-oku-sama.json](./157547-yoga-tte-oku-sama.json) |
 | Yoga Wii | 19655 | [19655-yoga-wii.json](./19655-yoga-wii.json) |
-| Yogenkyo | 402840 | [402840-yogenkyo.json](./402840-yogenkyo.json) |
 | Yogho Yogho spel | 78953 | [78953-yogho-yogho-spel.json](./78953-yogho-yogho-spel.json) |
 | Yogi Bear | 259278 | [259278-yogi-bear.json](./259278-yogi-bear.json) |
 | Yogi Bear | 54667 | [54667-yogi-bear.json](./54667-yogi-bear.json) |
@@ -1146,7 +1144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are Dead! | 323798 | [323798-you-are-dead.json](./323798-you-are-dead.json) |
 | You Are Disabled | 14739 | [14739-you-are-disabled.json](./14739-you-are-disabled.json) |
 | You are Dough | 243643 | [243643-you-are-dough.json](./243643-you-are-dough.json) |
-| You Are Elon Musk | 403396 | [403396-you-are-elon-musk.json](./403396-you-are-elon-musk.json) |
 | You Are Empty | 54651 | [54651-you-are-empty.json](./54651-you-are-empty.json) |
 | You Are Grounded | 370191 | [370191-you-are-grounded.json](./370191-you-are-grounded.json) |
 | You are Grounded! | 272062 | [272062-you-are-grounded.json](./272062-you-are-grounded.json) |
@@ -1200,7 +1197,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Arrive In A Town | 138653 | [138653-you-arrive-in-a-town.json](./138653-you-arrive-in-a-town.json) |
 | You Belong Here | 382695 | [382695-you-belong-here.json](./382695-you-belong-here.json) |
 | You Better Run | 190116 | [190116-you-better-run.json](./190116-you-better-run.json) |
-| You Broke Me | 403257 | [403257-you-broke-me.json](./403257-you-broke-me.json) |
 | You Brought a Shield to a Tentacle Fight | 181791 | [181791-you-brought-a-shield-to-a-tentacle-fight.json](./181791-you-brought-a-shield-to-a-tentacle-fight.json) |
 | You Call Yourself a Wizard?! | 435722 | [435722-you-call-yourself-a-wizard.json](./435722-you-call-yourself-a-wizard.json) |
 | You Can Buy Every Upgrade | 368743 | [368743-you-can-buy-every-upgrade.json](./368743-you-can-buy-every-upgrade.json) |
@@ -2006,7 +2002,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yule Sock | 178610 | [178610-yule-sock.json](./178610-yule-sock.json) |
 | Yuletide Legends: Frozen Hearts - Collector's Edition | 365954 | [365954-yuletide-legends-frozen-hearts-collectors-edition.json](./365954-yuletide-legends-frozen-hearts-collectors-edition.json) |
 | Yuletide Legends: Who Framed Santa Claus | 127738 | [127738-yuletide-legends-who-framed-santa-claus.json](./127738-yuletide-legends-who-framed-santa-claus.json) |
-| Yuletide Machine | 402856 | [402856-yuletide-machine.json](./402856-yuletide-machine.json) |
 | Yuletide Regicide | 381113 | [381113-yuletide-regicide.json](./381113-yuletide-regicide.json) |
 | YuleTown | 396686 | [396686-yuletown.json](./396686-yuletown.json) |
 | Yulgang 2 | 23593 | [23593-yulgang-2.json](./23593-yulgang-2.json) |
@@ -2228,7 +2223,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuri Sword Saga | 291062 | [291062-yuri-sword-saga.json](./291062-yuri-sword-saga.json) |
 | Yuri's Enlightenment | 387761 | [387761-yuris-enlightenment.json](./387761-yuris-enlightenment.json) |
 | Yurikago | 150898 | [150898-yurikago.json](./150898-yurikago.json) |
-| Yurikago yori Tenshi made | 402470 | [402470-yurikago-yori-tenshi-made.json](./402470-yurikago-yori-tenshi-made.json) |
 | Yurius's house of spooks | 28339 | [28339-yuriuss-house-of-spooks.json](./28339-yuriuss-house-of-spooks.json) |
 | Yurivania 0: Soul Night Prelude | 206157 | [206157-yurivania-0-soul-night-prelude.json](./206157-yurivania-0-soul-night-prelude.json) |
 | Yurivania 1: Uhaul of the Night | 176931 | [176931-yurivania-1-uhaul-of-the-night.json](./176931-yurivania-1-uhaul-of-the-night.json) |
