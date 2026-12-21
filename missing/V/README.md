@@ -1379,6 +1379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velberan In Miracle World | 253692 | [253692-velberan-in-miracle-world.json](./253692-velberan-in-miracle-world.json) |
 | Velcira Chronicles: The Veil of Alba | 349539 | [349539-velcira-chronicles-the-veil-of-alba.json](./349539-velcira-chronicles-the-veil-of-alba.json) |
 | Velcro Mind | 69617 | [69617-velcro-mind.json](./69617-velcro-mind.json) |
+| Veldrak: Dark Revenant | 437272 | [437272-veldrak-dark-revenant.json](./437272-veldrak-dark-revenant.json) |
 | Velen | 398785 | [398785-velen.json](./398785-velen.json) |
 | Velev | 299556 | [299556-velev.json](./299556-velev.json) |
 | Velgress | 318313 | [318313-velgress.json](./318313-velgress.json) |
@@ -3816,6 +3817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volzerk: Monsters and Lands Unknown | 231295 | [231295-volzerk-monsters-and-lands-unknown.json](./231295-volzerk-monsters-and-lands-unknown.json) |
 | Vom Drachentöten | 389120 | [389120-vom-drachentoten.json](./389120-vom-drachentoten.json) |
 | Vomitoreum | 142271 | [142271-vomitoreum.json](./142271-vomitoreum.json) |
+| Von Neumann | 437304 | [437304-von-neumann.json](./437304-von-neumann.json) |
 | Vona: She | 241263 | [241263-vona-she.json](./241263-vona-she.json) |
 | Vonbit | 195360 | [195360-vonbit.json](./195360-vonbit.json) |
 | Vong | 91494 | [91494-vong.json](./91494-vong.json) |
