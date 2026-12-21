@@ -3850,7 +3850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearts of Iron IV: La Résistance | 151254 | [151254-hearts-of-iron-iv-la-resistance.json](./151254-hearts-of-iron-iv-la-resistance.json) |
 | Hearts of Iron IV: Man the Guns | 115063 | [115063-hearts-of-iron-iv-man-the-guns.json](./115063-hearts-of-iron-iv-man-the-guns.json) |
 | Hearts of Iron IV: No Step Back | 178116 | [178116-hearts-of-iron-iv-no-step-back.json](./178116-hearts-of-iron-iv-no-step-back.json) |
-| Hearts of Iron IV: Peace for Our Time | 399142 | [399142-hearts-of-iron-iv-peace-for-our-time.json](./399142-hearts-of-iron-iv-peace-for-our-time.json) |
 | Hearts of Iron IV: The Great War | 321861 | [321861-hearts-of-iron-iv-the-great-war.json](./321861-hearts-of-iron-iv-the-great-war.json) |
 | Hearts of Iron IV: Together for Victory | 53182 | [53182-hearts-of-iron-iv-together-for-victory.json](./53182-hearts-of-iron-iv-together-for-victory.json) |
 | Hearts of Iron IV: Waking the Tiger | 115112 | [115112-hearts-of-iron-iv-waking-the-tiger.json](./115112-hearts-of-iron-iv-waking-the-tiger.json) |
