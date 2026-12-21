@@ -6805,6 +6805,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deluxe Trivial Pursuit | 265974 | [265974-deluxe-trivial-pursuit.json](./265974-deluxe-trivial-pursuit.json) |
 | Delve | 102445 | [102445-delve.json](./102445-delve.json) |
 | Delve | 361676 | [361676-delve.json](./361676-delve.json) |
+| Delve & Ditch | 437182 | [437182-delve-and-ditch.json](./437182-delve-and-ditch.json) |
 | Delve Deeper | 16204 | [16204-delve-deeper.json](./16204-delve-deeper.json) |
 | Delve Deeper: Gratis Grottos | 26640 | [26640-delve-deeper-gratis-grottos.json](./26640-delve-deeper-gratis-grottos.json) |
 | Delve Deeper: Treasures and Tunnels | 171487 | [171487-delve-deeper-treasures-and-tunnels.json](./171487-delve-deeper-treasures-and-tunnels.json) |
@@ -9321,6 +9322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice Chess | 401607 | [401607-dice-chess.json](./401607-dice-chess.json) |
 | Dice City Roller | 366417 | [366417-dice-city-roller.json](./366417-dice-city-roller.json) |
 | Dice City Roller HD | 354971 | [354971-dice-city-roller-hd.json](./354971-dice-city-roller-hd.json) |
+| Dice Clash RPG | 437203 | [437203-dice-clash-rpg.json](./437203-dice-clash-rpg.json) |
 | Dice Craft | 252156 | [252156-dice-craft.json](./252156-dice-craft.json) |
 | Dice Crypt | 266317 | [266317-dice-crypt.json](./266317-dice-crypt.json) |
 | Dice Defenders | 124394 | [124394-dice-defenders.json](./124394-dice-defenders.json) |
@@ -9368,6 +9370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice Mice | 184615 | [184615-dice-mice.json](./184615-dice-mice.json) |
 | Dice Odyssey | 390736 | [390736-dice-odyssey.json](./390736-dice-odyssey.json) |
 | Dice of Arcana | 320065 | [320065-dice-of-arcana.json](./320065-dice-of-arcana.json) |
+| Dice of Babel | 437193 | [437193-dice-of-babel.json](./437193-dice-of-babel.json) |
 | Dice of Fate | 136867 | [136867-dice-of-fate.json](./136867-dice-of-fate.json) |
 | Dice of God | 283318 | [283318-dice-of-god.json](./283318-dice-of-god.json) |
 | Dice of Kalma | 357258 | [357258-dice-of-kalma.json](./357258-dice-of-kalma.json) |
@@ -14142,6 +14145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doodieman Voodoo | 387970 | [387970-doodieman-voodoo.json](./387970-doodieman-voodoo.json) |
 | Doodle | 136587 | [136587-doodle.json](./136587-doodle.json) |
 | Doodle | 340659 | [340659-doodle.json](./340659-doodle.json) |
+| Doodle Academy | 437201 | [437201-doodle-academy.json](./437201-doodle-academy.json) |
 | Doodle Adventure of Chameleon | 274317 | [274317-doodle-adventure-of-chameleon.json](./274317-doodle-adventure-of-chameleon.json) |
 | Doodle Adventures | 56770 | [56770-doodle-adventures.json](./56770-doodle-adventures.json) |
 | Doodle Alchemy | 348502 | [348502-doodle-alchemy.json](./348502-doodle-alchemy.json) |
@@ -14488,6 +14492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doomer7 | 178226 | [178226-doomer7.json](./178226-doomer7.json) |
 | Doomfields | 354929 | [354929-doomfields.json](./354929-doomfields.json) |
 | DoomGals | 202836 | [202836-doomgals.json](./202836-doomgals.json) |
+| Doomgard | 437196 | [437196-doomgard.json](./437196-doomgard.json) |
 | Doomies | 253972 | [253972-doomies.json](./253972-doomies.json) |
 | Doomigos | 436329 | [436329-doomigos.json](./436329-doomigos.json) |
 | Dooming The Bar | 308183 | [308183-dooming-the-bar.json](./308183-dooming-the-bar.json) |
@@ -18150,6 +18155,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drifting Hearts | 182952 | [182952-drifting-hearts.json](./182952-drifting-hearts.json) |
 | Drifting in Space | 129680 | [129680-drifting-in-space.json](./129680-drifting-in-space.json) |
 | Drifting Kings | 203451 | [203451-drifting-kings.json](./203451-drifting-kings.json) |
+| Drifting Mania | 437198 | [437198-drifting-mania.json](./437198-drifting-mania.json) |
 | Drifting: Weight of Feathers | 172818 | [172818-drifting-weight-of-feathers.json](./172818-drifting-weight-of-feathers.json) |
 | Driftkhana | 197345 | [197345-driftkhana.json](./197345-driftkhana.json) |
 | DriftKing 2D | 135464 | [135464-driftking-2d.json](./135464-driftking-2d.json) |
