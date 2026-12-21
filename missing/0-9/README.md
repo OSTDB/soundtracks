@@ -21,7 +21,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | -Space Hunter- | 125156 | [125156-space-hunter.json](./125156-space-hunter.json) |
 | -Sprout- | 170321 | [170321-sprout.json](./170321-sprout.json) |
 | -Top Bear- | 133863 | [133863-top-bear.json](./133863-top-bear.json) |
-| :(Blues Clean | 401590 | [401590-blues-clean.json](./401590-blues-clean.json) |
 | :) | 139909 | [139909-.json](./139909-.json) |
 | :) Sudoku + | 88712 | [88712-sudoku.json](./88712-sudoku.json) |
 | :3 | 328162 | [328162-3.json](./328162-3.json) |
@@ -37,7 +36,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ¡Shin Chan: Flipa en colores! | 93591 | [93591-shin-chan-flipa-en-colores.json](./93591-shin-chan-flipa-en-colores.json) |
 | ?? Movie Theater | 343834 | [343834-movie-theater.json](./343834-movie-theater.json) |
 | ¿ Y ? A Short Memoir Told in Bits | 381331 | [381331-y-a-short-memoir-told-in-bits.json](./381331-y-a-short-memoir-told-in-bits.json) |
-| ¿Me verán? | 401164 | [401164-me-veran.json](./401164-me-veran.json) |
 | ...In White | 367678 | [367678-in-white.json](./367678-in-white.json) |
 | ...Iru! | 93548 | [93548-iru.json](./93548-iru.json) |
 | ...Knew the Beginning | 195155 | [195155-knew-the-beginning.json](./195155-knew-the-beginning.json) |
@@ -320,7 +318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 Ball 1 Cup | 59435 | [59435-1-ball-1-cup.json](./59435-1-ball-1-cup.json) |
 | 1 Bit Survivor | 233992 | [233992-1-bit-survivor.json](./233992-1-bit-survivor.json) |
 | 1 Bit, 2 Bit, 3 Bit, Four. | 178703 | [178703-1-bit-2-bit-3-bit-four.json](./178703-1-bit-2-bit-3-bit-four.json) |
-| 1 Button 2 Language | 401606 | [401606-1-button-2-language.json](./401606-1-button-2-language.json) |
 | 1 CatLine | 391649 | [391649-1-catline.json](./391649-1-catline.json) |
 | 1 Date Danger | 255815 | [255815-1-date-danger.json](./255815-1-date-danger.json) |
 | 1 Day a Mosquito | 308198 | [308198-1-day-a-mosquito.json](./308198-1-day-a-mosquito.json) |
@@ -347,7 +344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 Screen Platformer 2 | 133473 | [133473-1-screen-platformer-2.json](./133473-1-screen-platformer-2.json) |
 | 1 Shot 1 Kill | 297759 | [297759-1-shot-1-kill.json](./297759-1-shot-1-kill.json) |
 | 1 Shot Pool | 241205 | [241205-1-shot-pool.json](./241205-1-shot-pool.json) |
-| 1 Shot Putter Golf R | 402029 | [402029-1-shot-putter-golf-r.json](./402029-1-shot-putter-golf-r.json) |
 | 1 Square | 279165 | [279165-1-square.json](./279165-1-square.json) |
 | 1 Teratoaster | 184343 | [184343-1-teratoaster.json](./184343-1-teratoaster.json) |
 | 1 to 1 Humanoid Edible Toys | 301033 | [301033-1-to-1-humanoid-edible-toys.json](./301033-1-to-1-humanoid-edible-toys.json) |
@@ -363,7 +359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1-2 in Rich District | 395191 | [395191-1-2-in-rich-district.json](./395191-1-2-in-rich-district.json) |
 | 1-2-3 Bumblebee | 329489 | [329489-1-2-3-bumblebee.json](./329489-1-2-3-bumblebee.json) |
 | 1-2-3 or 4-5-6 | 342215 | [342215-1-2-3-or-4-5-6.json](./342215-1-2-3-or-4-5-6.json) |
-| 1-2-Dynamic Word Search! | 401355 | [401355-1-2-dynamic-word-search.json](./401355-1-2-dynamic-word-search.json) |
 | 1-2-Exquisite Word Search! | 370593 | [370593-1-2-exquisite-word-search.json](./370593-1-2-exquisite-word-search.json) |
 | 1-2-Fantastic Word Search! | 343493 | [343493-1-2-fantastic-word-search.json](./343493-1-2-fantastic-word-search.json) |
 | 1-2-Swift | 29690 | [29690-1-2-swift.json](./29690-1-2-swift.json) |
@@ -654,7 +649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Halloweens | 265726 | [265726-100-halloweens.json](./265726-100-halloweens.json) |
 | 100 Hidden Aliens | 164164 | [164164-100-hidden-aliens.json](./164164-100-hidden-aliens.json) |
 | 100 Hidden Animalnaults: Felicat & Laika | 192532 | [192532-100-hidden-animalnaults-felicat-and-laika.json](./192532-100-hidden-animalnaults-felicat-and-laika.json) |
-| 100 Hidden ASCII Cats | 401847 | [401847-100-hidden-ascii-cats.json](./401847-100-hidden-ascii-cats.json) |
 | 100 Hidden Birds | 161611 | [161611-100-hidden-birds.json](./161611-100-hidden-birds.json) |
 | 100 Hidden Birds 2 | 173342 | [173342-100-hidden-birds-2.json](./173342-100-hidden-birds-2.json) |
 | 100 Hidden Capybaras | 321544 | [321544-100-hidden-capybaras.json](./321544-100-hidden-capybaras.json) |
@@ -1052,7 +1046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 101 Dogs Hidden in Brazil | 379070 | [379070-101-dogs-hidden-in-brazil.json](./379070-101-dogs-hidden-in-brazil.json) |
 | 101 Dogs Hidden in India | 376896 | [376896-101-dogs-hidden-in-india.json](./376896-101-dogs-hidden-in-india.json) |
 | 101 Dogs Hidden in Ireland | 376895 | [376895-101-dogs-hidden-in-ireland.json](./376895-101-dogs-hidden-in-ireland.json) |
-| 101 Dogs Hidden in Istanbul | 401547 | [401547-101-dogs-hidden-in-istanbul.json](./401547-101-dogs-hidden-in-istanbul.json) |
 | 101 Dogs Hidden in Kuala Lumpur | 434237 | [434237-101-dogs-hidden-in-kuala-lumpur.json](./434237-101-dogs-hidden-in-kuala-lumpur.json) |
 | 101 Dogs Hidden in Las Vegas | 362242 | [362242-101-dogs-hidden-in-las-vegas.json](./362242-101-dogs-hidden-in-las-vegas.json) |
 | 101 Dogs Hidden in Los Angeles | 386868 | [386868-101-dogs-hidden-in-los-angeles.json](./386868-101-dogs-hidden-in-los-angeles.json) |
@@ -2227,7 +2220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2x0ng | 342039 | [342039-2x0ng.json](./342039-2x0ng.json) |
 | 2x4 Nails | 258003 | [258003-2x4-nails.json](./258003-2x4-nails.json) |
 | 2XKO: PS+ Benefit Bundle Y1S1 | 386485 | [386485-2xko-ps-benefit-bundle-y1s1.json](./386485-2xko-ps-benefit-bundle-y1s1.json) |
-| 2XKO: PS+ Benefit Bundle Y1S2 | 402039 | [402039-2xko-ps-benefit-bundle-y1s2.json](./402039-2xko-ps-benefit-bundle-y1s2.json) |
 | 2XKO: Starter Edition Standard | 386484 | [386484-2xko-starter-edition-standard.json](./386484-2xko-starter-edition-standard.json) |
 | 2XL ATV Offroad | 197676 | [197676-2xl-atv-offroad.json](./197676-2xl-atv-offroad.json) |
 | 2XL MX Offroad | 232614 | [232614-2xl-mx-offroad.json](./232614-2xl-mx-offroad.json) |
@@ -3197,9 +3189,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5 Dice | 328171 | [328171-5-dice.json](./328171-5-dice.json) |
 | 5 Differences | 261070 | [261070-5-differences.json](./261070-5-differences.json) |
 | 5 Force Fighters | 153691 | [153691-5-force-fighters.json](./153691-5-force-fighters.json) |
-| 5 ft. 10 Pak: Award Winning Collection | 401082 | [401082-5-ft-10-pak-award-winning-collection.json](./401082-5-ft-10-pak-award-winning-collection.json) |
-| 5 ft. 10 Pak: Vol. I | 401081 | [401081-5-ft-10-pak-vol-i.json](./401081-5-ft-10-pak-vol-i.json) |
-| 5 Ft. 10 Pak: Volume Two | 401080 | [401080-5-ft-10-pak-volume-two.json](./401080-5-ft-10-pak-volume-two.json) |
 | 5 Golden Skulls | 377390 | [377390-5-golden-skulls.json](./377390-5-golden-skulls.json) |
 | 5 in 1 Arcade Hits | 42763 | [42763-5-in-1-arcade-hits.json](./42763-5-in-1-arcade-hits.json) |
 | 5 in 1 Classics: Fashion Bubble Mania | 400057 | [400057-5-in-1-classics-fashion-bubble-mania.json](./400057-5-in-1-classics-fashion-bubble-mania.json) |
@@ -3645,7 +3634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8 Ball | 14150 | [14150-8-ball.json](./14150-8-ball.json) |
 | 8 Ball 2 | 219515 | [219515-8-ball-2.json](./219515-8-ball-2.json) |
 | 8 Ball 3 | 232450 | [232450-8-ball-3.json](./232450-8-ball-3.json) |
-| 8 Ball 4 | 400987 | [400987-8-ball-4.json](./400987-8-ball-4.json) |
 | 8 Ball Action | 38566 | [38566-8-ball-action.json](./38566-8-ball-action.json) |
 | 8 Ball Billiards Classic | 300667 | [300667-8-ball-billiards-classic.json](./300667-8-ball-billiards-classic.json) |
 | 8 Ball by Pokerist | 377125 | [377125-8-ball-by-pokerist.json](./377125-8-ball-by-pokerist.json) |
