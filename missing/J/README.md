@@ -497,6 +497,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jalecolle Famicom Ver. The Last Ninja | 347320 | [347320-jalecolle-famicom-ver-the-last-ninja.json](./347320-jalecolle-famicom-ver-the-last-ninja.json) |
 | Jalecolle Famicom Ver. Yokai Club | 312088 | [312088-jalecolle-famicom-ver-yokai-club.json](./312088-jalecolle-famicom-ver-yokai-club.json) |
 | Jalopy: Limited Edition | 96023 | [96023-jalopy-limited-edition.json](./96023-jalopy-limited-edition.json) |
+| Jalsa Trivia | 436717 | [436717-jalsa-trivia.json](./436717-jalsa-trivia.json) |
 | Jam | 332595 | [332595-jam.json](./332595-jam.json) |
 | Jam Above Jam Below | 234114 | [234114-jam-above-jam-below.json](./234114-jam-above-jam-below.json) |
 | Jam and the Mystery of the Mysteriously Spooky Mansion | 134098 | [134098-jam-and-the-mystery-of-the-mysteriously-spooky-mansion.json](./134098-jam-and-the-mystery-of-the-mysteriously-spooky-mansion.json) |
@@ -2298,6 +2299,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jingle | 81694 | [81694-jingle.json](./81694-jingle.json) |
 | Jingle Balls | 235393 | [235393-jingle-balls.json](./235393-jingle-balls.json) |
 | Jingle Balls | 434936 | [434936-jingle-balls.json](./434936-jingle-balls.json) |
+| Jingle Belts | 436682 | [436682-jingle-belts.json](./436682-jingle-belts.json) |
 | Jingle Brawl | 210347 | [210347-jingle-brawl.json](./210347-jingle-brawl.json) |
 | Jingle Cats | 63293 | [63293-jingle-cats.json](./63293-jingle-cats.json) |
 | Jingle Flight: Santa's Sleigh | 433710 | [433710-jingle-flight-santas-sleigh.json](./433710-jingle-flight-santas-sleigh.json) |
