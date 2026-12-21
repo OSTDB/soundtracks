@@ -3216,6 +3216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Only One | 81975 | [81975-only-one.json](./81975-only-one.json) |
 | Only One Hope | 29727 | [29727-only-one-hope.json](./29727-only-one-hope.json) |
 | Only One Mosquito | 181354 | [181354-only-one-mosquito.json](./181354-only-one-mosquito.json) |
+| Only One Move | 437327 | [437327-only-one-move.json](./437327-only-one-move.json) |
 | Only One Night | 234802 | [234802-only-one-night.json](./234802-only-one-night.json) |
 | Only One Night | 394222 | [394222-only-one-night.json](./394222-only-one-night.json) |
 | Only One Rectangle | 161513 | [161513-only-one-rectangle.json](./161513-only-one-rectangle.json) |
@@ -5375,6 +5376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outbreak Overlord | 291789 | [291789-outbreak-overlord.json](./291789-outbreak-overlord.json) |
 | Outbreak Survivors | 317976 | [317976-outbreak-survivors.json](./317976-outbreak-survivors.json) |
 | Outbreak Ultimate Apocalypse | 251284 | [251284-outbreak-ultimate-apocalypse.json](./251284-outbreak-ultimate-apocalypse.json) |
+| Outbreak Vengeance | 437270 | [437270-outbreak-vengeance.json](./437270-outbreak-vengeance.json) |
 | Outbreak Zero | 365085 | [365085-outbreak-zero.json](./365085-outbreak-zero.json) |
 | OutBreak Zombie | 84095 | [84095-outbreak-zombie.json](./84095-outbreak-zombie.json) |
 | Outbreak Zombie Plague | 291528 | [291528-outbreak-zombie-plague.json](./291528-outbreak-zombie-plague.json) |
@@ -5992,6 +5994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overload: Anniversary Level Pack | 238864 | [238864-overload-anniversary-level-pack.json](./238864-overload-anniversary-level-pack.json) |
 | Overload: Community Level Pack | 238863 | [238863-overload-community-level-pack.json](./238863-overload-community-level-pack.json) |
 | Overload: First Strike | 274242 | [274242-overload-first-strike.json](./274242-overload-first-strike.json) |
+| Overloaded: Tower Delivery | 437296 | [437296-overloaded-tower-delivery.json](./437296-overloaded-tower-delivery.json) |
 | Overlode | 260258 | [260258-overlode.json](./260258-overlode.json) |
 | Overlook | 195941 | [195941-overlook.json](./195941-overlook.json) |
 | Overlook Trail | 93732 | [93732-overlook-trail.json](./93732-overlook-trail.json) |
