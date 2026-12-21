@@ -2498,6 +2498,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Million Checkboxes | 307172 | [307172-one-million-checkboxes.json](./307172-one-million-checkboxes.json) |
 | One Million Cubes | 433238 | [433238-one-million-cubes.json](./433238-one-million-cubes.json) |
 | One Million Miles | 223610 | [223610-one-million-miles.json](./223610-one-million-miles.json) |
+| One Million Pounds of Snow | 436733 | [436733-one-million-pounds-of-snow.json](./436733-one-million-pounds-of-snow.json) |
 | One Million Stars | 333652 | [333652-one-million-stars.json](./333652-one-million-stars.json) |
 | One Million Worlds | 114599 | [114599-one-million-worlds.json](./114599-one-million-worlds.json) |
 | One Mind | 390594 | [390594-one-mind.json](./390594-one-mind.json) |
@@ -3675,6 +3676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Operation Full Moon | 245068 | [245068-operation-full-moon.json](./245068-operation-full-moon.json) |
 | Operation Fungus | 124576 | [124576-operation-fungus.json](./124576-operation-fungus.json) |
 | Operation G.H.O.S.T. | 124431 | [124431-operation-g-h-o-s-t.json](./124431-operation-g-h-o-s-t.json) |
+| Operation Gang Bank | 436726 | [436726-operation-gang-bank.json](./436726-operation-gang-bank.json) |
 | Operation Gekkou | 210688 | [210688-operation-gekkou.json](./210688-operation-gekkou.json) |
 | Operation Get Bike Back 2: Pedal Recall | 330766 | [330766-operation-get-bike-back-2-pedal-recall.json](./330766-operation-get-bike-back-2-pedal-recall.json) |
 | Operation Gunship | 72585 | [72585-operation-gunship.json](./72585-operation-gunship.json) |
@@ -4157,6 +4159,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orca 3: A Maldição dos Barbatantes | 261951 | [261951-orca-3-a-maldicao-dos-barbatantes.json](./261951-orca-3-a-maldicao-dos-barbatantes.json) |
 | Orca Simulator | 104287 | [104287-orca-simulator.json](./104287-orca-simulator.json) |
 | Orca: a lenda dos mares | 261949 | [261949-orca-a-lenda-dos-mares.json](./261949-orca-a-lenda-dos-mares.json) |
+| Orcbreak Ridge | 436707 | [436707-orcbreak-ridge.json](./436707-orcbreak-ridge.json) |
 | OrcCraft | 97080 | [97080-orccraft.json](./97080-orccraft.json) |
 | Orcdom | 309794 | [309794-orcdom.json](./309794-orcdom.json) |
 | Orcen Axe | 223748 | [223748-orcen-axe.json](./223748-orcen-axe.json) |
