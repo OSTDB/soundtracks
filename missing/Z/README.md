@@ -551,7 +551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zelda II: Boss Endurance | 280757 | [280757-zelda-ii-boss-endurance.json](./280757-zelda-ii-boss-endurance.json) |
 | Zelda II: End of Day | 144640 | [144640-zelda-ii-end-of-day.json](./144640-zelda-ii-end-of-day.json) |
 | Zelda II: Life is Meaningless | 269897 | [269897-zelda-ii-life-is-meaningless.json](./269897-zelda-ii-life-is-meaningless.json) |
-| Zelda II: Monster Festival | 403268 | [403268-zelda-ii-monster-festival.json](./403268-zelda-ii-monster-festival.json) |
 | Zelda II: Ocarina of Time | 269898 | [269898-zelda-ii-ocarina-of-time.json](./269898-zelda-ii-ocarina-of-time.json) |
 | Zelda II: Paracosm | 305342 | [305342-zelda-ii-paracosm.json](./305342-zelda-ii-paracosm.json) |
 | Zelda II: Resurrection of Ganon | 339257 | [339257-zelda-ii-resurrection-of-ganon.json](./339257-zelda-ii-resurrection-of-ganon.json) |
@@ -1521,7 +1520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zodiax | 383378 | [383378-zodiax.json](./383378-zodiax.json) |
 | ZodiaX | 259849 | [259849-zodiax.json](./259849-zodiax.json) |
 | Zodicat | 107752 | [107752-zodicat.json](./107752-zodicat.json) |
-| Zoe and the Cursed Dreamer | 402282 | [402282-zoe-and-the-cursed-dreamer.json](./402282-zoe-and-the-cursed-dreamer.json) |
 | Zoe Begone! | 292380 | [292380-zoe-begone.json](./292380-zoe-begone.json) |
 | Zoe The Exhibitionist | 311739 | [311739-zoe-the-exhibitionist.json](./311739-zoe-the-exhibitionist.json) |
 | ZOE: Interactive Story | 101157 | [101157-zoe-interactive-story.json](./101157-zoe-interactive-story.json) |
@@ -2657,7 +2655,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zorg: The Typing Warrior | 119835 | [119835-zorg-the-typing-warrior.json](./119835-zorg-the-typing-warrior.json) |
 | Zoria and the Cursed Land | 152227 | [152227-zoria-and-the-cursed-land.json](./152227-zoria-and-the-cursed-land.json) |
 | Zoria: Age of Shattering | 123928 | [123928-zoria-age-of-shattering.json](./123928-zoria-age-of-shattering.json) |
-| Zoria: Age of Shattering - Ancestors' Weapon Pack | 402944 | [402944-zoria-age-of-shattering-ancestors-weapon-pack.json](./402944-zoria-age-of-shattering-ancestors-weapon-pack.json) |
 | Zork | 1944 | [1944-zork.json](./1944-zork.json) |
 | Zork AI | 399072 | [399072-zork-ai.json](./399072-zork-ai.json) |
 | Zork Classics: Interactive Fiction | 71755 | [71755-zork-classics-interactive-fiction.json](./71755-zork-classics-interactive-fiction.json) |
@@ -2893,7 +2890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zylo and the magic souls | 120214 | [120214-zylo-and-the-magic-souls.json](./120214-zylo-and-the-magic-souls.json) |
 | Zylogon | 363561 | [363561-zylogon.json](./363561-zylogon.json) |
 | Zynaps | 12628 | [12628-zynaps.json](./12628-zynaps.json) |
-| Zyndeck VX: Card Battler | 402400 | [402400-zyndeck-vx-card-battler.json](./402400-zyndeck-vx-card-battler.json) |
 | Zynet | 161447 | [161447-zynet.json](./161447-zynet.json) |
 | Zynga Poker | 241723 | [241723-zynga-poker.json](./241723-zynga-poker.json) |
 | Zyphoid | 115085 | [115085-zyphoid.json](./115085-zyphoid.json) |
