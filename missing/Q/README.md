@@ -218,7 +218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quack Jump | 313636 | [313636-quack-jump.json](./313636-quack-jump.json) |
 | Quack Magic | 338649 | [338649-quack-magic.json](./338649-quack-magic.json) |
 | Quack my Duck | 258392 | [258392-quack-my-duck.json](./258392-quack-my-duck.json) |
-| Quack Quack Up | 402884 | [402884-quack-quack-up.json](./402884-quack-quack-up.json) |
 | Quackdzilla: Pool Cleaning Simulator | 302003 | [302003-quackdzilla-pool-cleaning-simulator.json](./302003-quackdzilla-pool-cleaning-simulator.json) |
 | Quacker Blaster | 63286 | [63286-quacker-blaster.json](./63286-quacker-blaster.json) |
 | Quacker Bros: First Heist | 310346 | [310346-quacker-bros-first-heist.json](./310346-quacker-bros-first-heist.json) |
@@ -312,7 +311,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake | 332258 | [332258-quake.json](./332258-quake.json) |
 | Quake + Quake II Enhanced Bundle | 283197 | [283197-quake-quake-ii-enhanced-bundle.json](./283197-quake-quake-ii-enhanced-bundle.json) |
 | Quake 1.5 | 117771 | [117771-quake-1-5.json](./117771-quake-1-5.json) |
-| Quake 2 25th Anniversary Collaborative Unit | 402807 | [402807-quake-2-25th-anniversary-collaborative-unit.json](./402807-quake-2-25th-anniversary-collaborative-unit.json) |
 | Quake 2 TC | 201187 | [201187-quake-2-tc.json](./201187-quake-2-tc.json) |
 | Quake 2: Co-Op or Die! | 94997 | [94997-quake-2-co-op-or-die.json](./94997-quake-2-co-op-or-die.json) |
 | Quake 3 Fortress | 397034 | [397034-quake-3-fortress.json](./397034-quake-3-fortress.json) |
@@ -457,7 +455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qualle Party | 292640 | [292640-qualle-party.json](./292640-qualle-party.json) |
 | Qualle Party: Bonus Maps | 296869 | [296869-qualle-party-bonus-maps.json](./296869-qualle-party-bonus-maps.json) |
 | Quallet | 287725 | [287725-quallet.json](./287725-quallet.json) |
-| Quan min zhao bu tong | 402360 | [402360-quan-min-zhao-bu-tong.json](./402360-quan-min-zhao-bu-tong.json) |
 | Quán Zhàn Tiānxià | 156616 | [156616-quan-zhan-tianxia.json](./156616-quan-zhan-tianxia.json) |
 | Quandaries | 94166 | [94166-quandaries.json](./94166-quandaries.json) |
 | Quandary | 336585 | [336585-quandary.json](./336585-quandary.json) |
@@ -835,7 +832,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quell Logic Collection | 15816 | [15816-quell-logic-collection.json](./15816-quell-logic-collection.json) |
 | Quell Memento | 15743 | [15743-quell-memento.json](./15743-quell-memento.json) |
 | Quell the Disaster | 289272 | [289272-quell-the-disaster.json](./289272-quell-the-disaster.json) |
-| Quemarropa | 402341 | [402341-quemarropa.json](./402341-quemarropa.json) |
 | Quench | 106138 | [106138-quench.json](./106138-quench.json) |
 | QuentBlast | 218666 | [218666-quentblast.json](./218666-quentblast.json) |
 | Quento | 90205 | [90205-quento.json](./90205-quento.json) |
