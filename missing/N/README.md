@@ -1008,7 +1008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Natsu no Hi no Resonance | 201810 | [201810-natsu-no-hi-no-resonance.json](./201810-natsu-no-hi-no-resonance.json) |
 | Natsu no Iro no Nostalgia | 60672 | [60672-natsu-no-iro-no-nostalgia.json](./60672-natsu-no-iro-no-nostalgia.json) |
 | Natsu no Sagashimono: What We Found That Summer | 331121 | [331121-natsu-no-sagashimono-what-we-found-that-summer.json](./331121-natsu-no-sagashimono-what-we-found-that-summer.json) |
-| Natsu no Sippo wo Oikakete | 400755 | [400755-natsu-no-sippo-wo-oikakete.json](./400755-natsu-no-sippo-wo-oikakete.json) |
 | Natsu to Hakaba to Urameshiya | 285378 | [285378-natsu-to-hakaba-to-urameshiya.json](./285378-natsu-to-hakaba-to-urameshiya.json) |
 | Natsu Uso: Ahead of the Reminiscence | 379631 | [379631-natsu-uso-ahead-of-the-reminiscence.json](./379631-natsu-uso-ahead-of-the-reminiscence.json) |
 | Natsu Yume Kanata | 391261 | [391261-natsu-yume-kanata.json](./391261-natsu-yume-kanata.json) |
@@ -1737,7 +1736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necro Rumble | 285906 | [285906-necro-rumble.json](./285906-necro-rumble.json) |
 | Necro Saga | 219504 | [219504-necro-saga.json](./219504-necro-saga.json) |
 | Necro Story | 125711 | [125711-necro-story.json](./125711-necro-story.json) |
-| Necro Survivors | 400666 | [400666-necro-survivors.json](./400666-necro-survivors.json) |
 | Necro Wars | 127261 | [127261-necro-wars.json](./127261-necro-wars.json) |
 | Necroa Village | 370052 | [370052-necroa-village.json](./370052-necroa-village.json) |
 | NecroArcher | 199359 | [199359-necroarcher.json](./199359-necroarcher.json) |
@@ -1846,7 +1844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necrosphere64 | 311882 | [311882-necrosphere64.json](./311882-necrosphere64.json) |
 | NecroStone | 310893 | [310893-necrostone.json](./310893-necrostone.json) |
 | NecroTactics | 223418 | [223418-necrotactics.json](./223418-necrotactics.json) |
-| Necrotel: No Checkout | 400665 | [400665-necrotel-no-checkout.json](./400665-necrotel-no-checkout.json) |
 | Necrotic Drift | 76179 | [76179-necrotic-drift.json](./76179-necrotic-drift.json) |
 | Necrotic Haze | 256420 | [256420-necrotic-haze.json](./256420-necrotic-haze.json) |
 | Necrotopia | 189087 | [189087-necrotopia.json](./189087-necrotopia.json) |
@@ -2456,7 +2453,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neo Titan | 399362 | [399362-neo-titan.json](./399362-neo-titan.json) |
 | Neo Turf Masters | 20323 | [20323-neo-turf-masters.json](./20323-neo-turf-masters.json) |
 | Neo Turf Masters | 392403 | [392403-neo-turf-masters.json](./392403-neo-turf-masters.json) |
-| Neo Turf Masters Scotland | 400237 | [400237-neo-turf-masters-scotland.json](./400237-neo-turf-masters-scotland.json) |
 | Neo Twenty One | 47607 | [47607-neo-twenty-one.json](./47607-neo-twenty-one.json) |
 | Neo Utopia Project | 228858 | [228858-neo-utopia-project.json](./228858-neo-utopia-project.json) |
 | Neo XYX | 45814 | [45814-neo-xyx.json](./45814-neo-xyx.json) |
@@ -2606,7 +2602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Drive | 31180 | [31180-neon-drive.json](./31180-neon-drive.json) |
 | Neon Drive - '80s style arcade | 90749 | [90749-neon-drive-80s-style-arcade.json](./90749-neon-drive-80s-style-arcade.json) |
 | Neon Dungeon | 213243 | [213243-neon-dungeon.json](./213243-neon-dungeon.json) |
-| Neon Dystopia | 400571 | [400571-neon-dystopia.json](./400571-neon-dystopia.json) |
 | Neon Echo | 246299 | [246299-neon-echo.json](./246299-neon-echo.json) |
 | Neon Eclipse: Dominium | 346155 | [346155-neon-eclipse-dominium.json](./346155-neon-eclipse-dominium.json) |
 | Neon Exile | 120652 | [120652-neon-exile.json](./120652-neon-exile.json) |
@@ -3481,7 +3476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Face On The Block | 388185 | [388185-new-face-on-the-block.json](./388185-new-face-on-the-block.json) |
 | New fantasia | 39810 | [39810-new-fantasia.json](./39810-new-fantasia.json) |
 | New Fief | 318296 | [318296-new-fief.json](./318296-new-fief.json) |
-| New Folder | 400603 | [400603-new-folder.json](./400603-new-folder.json) |
 | New Fortress | 130875 | [130875-new-fortress.json](./130875-new-fortress.json) |
 | New FreeCell Solitaire HD | 232369 | [232369-new-freecell-solitaire-hd.json](./232369-new-freecell-solitaire-hd.json) |
 | New Frontier | 120855 | [120855-new-frontier.json](./120855-new-frontier.json) |
@@ -5056,7 +5050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NightmareZ | 31849 | [31849-nightmarez.json](./31849-nightmarez.json) |
 | Nightmarise | 376859 | [376859-nightmarise.json](./376859-nightmarise.json) |
 | Nightmarish Paranoia | 379308 | [379308-nightmarish-paranoia.json](./379308-nightmarish-paranoia.json) |
-| Nightmaze | 400722 | [400722-nightmaze.json](./400722-nightmaze.json) |
 | NightMetal | 247846 | [247846-nightmetal.json](./247846-nightmetal.json) |
 | Nightmist Online | 140434 | [140434-nightmist-online.json](./140434-nightmist-online.json) |
 | Nightomb | 260857 | [260857-nightomb.json](./260857-nightomb.json) |
@@ -6101,7 +6094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Anglerfish | 195104 | [195104-no-anglerfish.json](./195104-no-anglerfish.json) |
 | No Arm | 360010 | [360010-no-arm.json](./360010-no-arm.json) |
 | No Backup | 383315 | [383315-no-backup.json](./383315-no-backup.json) |
-| No Blink Allowed | 400560 | [400560-no-blink-allowed.json](./400560-no-blink-allowed.json) |
 | No Blood, No Fowl | 314906 | [314906-no-blood-no-fowl.json](./314906-no-blood-no-fowl.json) |
 | No Body | 211674 | [211674-no-body.json](./211674-no-body.json) |
 | No Body Home | 111338 | [111338-no-body-home.json](./111338-no-body-home.json) |
@@ -7605,7 +7597,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nothing | 282550 | [282550-nothing.json](./282550-nothing.json) |
 | Nothing | 331747 | [331747-nothing.json](./331747-nothing.json) |
 | Nothing & Nowhere | 133413 | [133413-nothing-and-nowhere.json](./133413-nothing-and-nowhere.json) |
-| Nothing at Stake | 400507 | [400507-nothing-at-stake.json](./400507-nothing-at-stake.json) |
 | Nothing Bad Ever Happens to Me | 249697 | [249697-nothing-bad-ever-happens-to-me.json](./249697-nothing-bad-ever-happens-to-me.json) |
 | Nothing Between Us... | 360895 | [360895-nothing-between-us.json](./360895-nothing-between-us.json) |
 | Nothing Beyond This Point | 323479 | [323479-nothing-beyond-this-point.json](./323479-nothing-beyond-this-point.json) |
