@@ -4471,6 +4471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LettersFall 110% | 392794 | [392794-lettersfall-110.json](./392794-lettersfall-110.json) |
 | LetterStealth | 250171 | [250171-letterstealth.json](./250171-letterstealth.json) |
 | Letterswirl | 236972 | [236972-letterswirl.json](./236972-letterswirl.json) |
+| Lettravia | 437083 | [437083-lettravia.json](./437083-lettravia.json) |
 | Lettriq: Evaluez Votre QI Lettrique | 154733 | [154733-lettriq-evaluez-votre-qi-lettrique.json](./154733-lettriq-evaluez-votre-qi-lettrique.json) |
 | Lettters | 340564 | [340564-lettters.json](./340564-lettters.json) |
 | Letty9 | 218081 | [218081-letty9.json](./218081-letty9.json) |
@@ -6329,6 +6330,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Artist - Drawing and Coloring Book | 104598 | [104598-little-artist-drawing-and-coloring-book.json](./104598-little-artist-drawing-and-coloring-book.json) |
 | Little Astronaut | 199133 | [199133-little-astronaut.json](./199133-little-astronaut.json) |
 | Little Avenger | 212378 | [212378-little-avenger.json](./212378-little-avenger.json) |
+| Little Avenues | 436994 | [436994-little-avenues.json](./436994-little-avenues.json) |
 | Little Aviary | 350694 | [350694-little-aviary.json](./350694-little-aviary.json) |
 | Little Bartmares | 328955 | [328955-little-bartmares.json](./328955-little-bartmares.json) |
 | Little Bear | 308582 | [308582-little-bear.json](./308582-little-bear.json) |
