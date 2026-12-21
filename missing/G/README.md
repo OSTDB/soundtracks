@@ -1981,6 +1981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garden Bots | 395900 | [395900-garden-bots.json](./395900-garden-bots.json) |
 | Garden Box | 314675 | [314675-garden-box.json](./314675-garden-box.json) |
 | Garden Buddies | 271860 | [271860-garden-buddies.json](./271860-garden-buddies.json) |
+| Garden Bugs TD | 436992 | [436992-garden-bugs-td.json](./436992-garden-bugs-td.json) |
 | Garden Bundle | 164825 | [164825-garden-bundle.json](./164825-garden-bundle.json) |
 | Garden Business | 215902 | [215902-garden-business.json](./215902-garden-business.json) |
 | Garden Catcher | 364803 | [364803-garden-catcher.json](./364803-garden-catcher.json) |
@@ -2743,6 +2744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Geimos | 64012 | [64012-geimos.json](./64012-geimos.json) |
 | Geimu Chagama Monogatari | 368721 | [368721-geimu-chagama-monogatari.json](./368721-geimu-chagama-monogatari.json) |
 | Geisha | 12116 | [12116-geisha.json](./12116-geisha.json) |
+| Geisha | 437056 | [437056-geisha.json](./437056-geisha.json) |
 | Geisha Novia | 64058 | [64058-geisha-novia.json](./64058-geisha-novia.json) |
 | Geisha World | 292710 | [292710-geisha-world.json](./292710-geisha-world.json) |
 | Geisha: The Secret Garden | 88111 | [88111-geisha-the-secret-garden.json](./88111-geisha-the-secret-garden.json) |
@@ -5040,6 +5042,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Give 1 Bit to GustavoGek | 365369 | [365369-give-1-bit-to-gustavogek.json](./365369-give-1-bit-to-gustavogek.json) |
 | Give a Dam! | 248066 | [248066-give-a-dam.json](./248066-give-a-dam.json) |
 | Give an imp a chance! | 330931 | [330931-give-an-imp-a-chance.json](./330931-give-an-imp-a-chance.json) |
+| Give Evil a Face | 437061 | [437061-give-evil-a-face.json](./437061-give-evil-a-face.json) |
 | Give Gifts Give Life | 397240 | [397240-give-gifts-give-life.json](./397240-give-gifts-give-life.json) |
 | Give It Up: Spring Festival | 200293 | [200293-give-it-up-spring-festival.json](./200293-give-it-up-spring-festival.json) |
 | Give It Up! | 59302 | [59302-give-it-up.json](./59302-give-it-up.json) |
@@ -10015,6 +10018,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
 | Gridiron Dynasty | 436274 | [436274-gridiron-dynasty.json](./436274-gridiron-dynasty.json) |
 | Gridiron Fight | 39731 | [39731-gridiron-fight.json](./39731-gridiron-fight.json) |
+| Gridiron Foundry Pro Football Manager | 436990 | [436990-gridiron-foundry-pro-football-manager.json](./436990-gridiron-foundry-pro-football-manager.json) |
+| Gridiron Manager 2026 | 436988 | [436988-gridiron-manager-2026.json](./436988-gridiron-manager-2026.json) |
 | Gridiron Masters '98 | 401535 | [401535-gridiron-masters-98.json](./401535-gridiron-masters-98.json) |
 | Gridiron Thunder | 51171 | [51171-gridiron-thunder.json](./51171-gridiron-thunder.json) |
 | Gridiron! | 137091 | [137091-gridiron.json](./137091-gridiron.json) |
