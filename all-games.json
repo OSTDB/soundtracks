@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T17:05:55.367Z",
-  "total_soundtracks": 4281,
+  "generated_at": "2026-12-21T17:46:02.092Z",
+  "total_soundtracks": 4283,
   "games": [
     {
       "igdb_id": 292844,
@@ -25811,7 +25811,7 @@
         {
           "album_name": "LEGO Ninjago: Rebooted (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5cssdrmxv4dul4JFmvuele",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/lego-ninjago-rebooted-original-soundtrack/1598550835",
           "album_link_url": ""
         }
       ]
@@ -32609,7 +32609,7 @@
         {
           "album_name": "Ophelia's Paradise (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4SQTeUOHHkElsqwZs9oF4f",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ophelias-paradise-original-game-soundtrack/6831597799",
           "album_link_url": ""
         }
       ]
@@ -33811,6 +33811,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/pepper-grinder-original-soundtrack/1745068247?uo=4",
           "album_link_url": "https://album.link/i/1745068247"
+        }
+      ]
+    },
+    {
+      "igdb_id": 400242,
+      "game_name": "Perchang World",
+      "game_url": "https://ostdb.net/games/perchang-world",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b6633f708d12fbd5d90222b2",
+      "albums": [
+        {
+          "album_name": "Perchang World (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4xiyALqeFycfrShVIV6082",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -46844,6 +46858,20 @@
           "album_name": "The Coma: Recut - Original SoundTrack",
           "spotify_url": "https://open.spotify.com/album/1hIvrKBLWph0V2oBQZHxBM",
           "apple_music_url": "https://music.apple.com/us/album/the-coma-recut-original-soundtrack/1306523484",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 400273,
+      "game_name": "The Comeback King",
+      "game_url": "https://ostdb.net/games/the-comeback-king",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733b304e11f46dd8acdbd28cde",
+      "albums": [
+        {
+          "album_name": "The Comeback King (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3JEWq5GeCrPfotIh9unXPp",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
