@@ -2087,6 +2087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | iGobang | 109216 | [109216-igobang.json](./109216-igobang.json) |
 | Igor | 94894 | [94894-igor.json](./94894-igor.json) |
 | Igor Maks: The Meme Lord | 126905 | [126905-igor-maks-the-meme-lord.json](./126905-igor-maks-the-meme-lord.json) |
+| Igor the Penguin | 437319 | [437319-igor-the-penguin.json](./437319-igor-the-penguin.json) |
 | Igor: Objective Uikokahonia | 7652 | [7652-igor-objective-uikokahonia.json](./7652-igor-objective-uikokahonia.json) |
 | Igor: The Game | 212667 | [212667-igor-the-game.json](./212667-igor-the-game.json) |
 | Igor: The Time Machine | 73060 | [73060-igor-the-time-machine.json](./73060-igor-the-time-machine.json) |
