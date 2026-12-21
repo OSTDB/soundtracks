@@ -2943,7 +2943,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jotun: Valhalla Edition | 18149 | [18149-jotun-valhalla-edition.json](./18149-jotun-valhalla-edition.json) |
 | Jotunn: Day of Judgement | 223069 | [223069-jotunn-day-of-judgement.json](./223069-jotunn-day-of-judgement.json) |
 | Jötunn's Greed | 298384 | [298384-jotunns-greed.json](./298384-jotunns-greed.json) |
-| Jotunnslayer: Hordes of Hel - Conan | 399154 | [399154-jotunnslayer-hordes-of-hel-conan.json](./399154-jotunnslayer-hordes-of-hel-conan.json) |
 | Joubutsu Saseko RoRoRoRoRo | 82612 | [82612-joubutsu-saseko-rororororo.json](./82612-joubutsu-saseko-rororororo.json) |
 | Jouka no Monshou | 274223 | [274223-jouka-no-monshou.json](./274223-jouka-no-monshou.json) |
 | Joulumato | 178589 | [178589-joulumato.json](./178589-joulumato.json) |
