@@ -263,6 +263,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tac Tiles | 38057 | [38057-tac-tiles.json](./38057-tac-tiles.json) |
 | Tac-Scan | 18667 | [18667-tac-scan.json](./18667-tac-scan.json) |
 | TAC: Tactical Armor Command | 23969 | [23969-tac-tactical-armor-command.json](./23969-tac-tactical-armor-command.json) |
+| Tacacos | 437323 | [437323-tacacos.json](./437323-tacacos.json) |
 | Tacape | 185033 | [185033-tacape.json](./185033-tacape.json) |
 | Tachanka Simulator | 312906 | [312906-tachanka-simulator.json](./312906-tachanka-simulator.json) |
 | Tache Noire | 396857 | [396857-tache-noire.json](./396857-tache-noire.json) |
@@ -1841,6 +1842,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tamed Faces Jigsaw Puzzle - Domesticated Animals | 89027 | [89027-tamed-faces-jigsaw-puzzle-domesticated-animals.json](./89027-tamed-faces-jigsaw-puzzle-domesticated-animals.json) |
 | Tamed: Chapter 1 | 186497 | [186497-tamed-chapter-1.json](./186497-tamed-chapter-1.json) |
 | Tamer Saga | 56489 | [56489-tamer-saga.json](./56489-tamer-saga.json) |
+| Tamer Tactics | 437321 | [437321-tamer-tactics.json](./437321-tamer-tactics.json) |
 | Tamer Town | 355839 | [355839-tamer-town.json](./355839-tamer-town.json) |
 | Tamer Vale | 253840 | [253840-tamer-vale.json](./253840-tamer-vale.json) |
 | Tamer: King of Dinosaurs | 305702 | [305702-tamer-king-of-dinosaurs.json](./305702-tamer-king-of-dinosaurs.json) |
@@ -8369,6 +8371,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cruel King and the Great Hero | 144208 | [144208-the-cruel-king-and-the-great-hero.json](./144208-the-cruel-king-and-the-great-hero.json) |
 | The Cruel King and the Great Hero: Storybook Edition | 146031 | [146031-the-cruel-king-and-the-great-hero-storybook-edition.json](./146031-the-cruel-king-and-the-great-hero-storybook-edition.json) |
 | The Cruel kings | 166629 | [166629-the-cruel-kings.json](./166629-the-cruel-kings.json) |
+| The Cruel One 2 | 437318 | [437318-the-cruel-one-2.json](./437318-the-cruel-one-2.json) |
 | The Cruise 2 | 174385 | [174385-the-cruise-2.json](./174385-the-cruise-2.json) |
 | The Crusade Is Nigh | 303943 | [303943-the-crusade-is-nigh.json](./303943-the-crusade-is-nigh.json) |
 | The Crust | 176109 | [176109-the-crust.json](./176109-the-crust.json) |
@@ -12380,6 +12383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Joy of Mapping 5: Winter Weekend | 269453 | [269453-the-joy-of-mapping-5-winter-weekend.json](./269453-the-joy-of-mapping-5-winter-weekend.json) |
 | The Joy of Mapping 6: Joy Eternal | 269454 | [269454-the-joy-of-mapping-6-joy-eternal.json](./269454-the-joy-of-mapping-6-joy-eternal.json) |
 | The Joy of Putting | 386699 | [386699-the-joy-of-putting.json](./386699-the-joy-of-putting.json) |
+| The Joy of Sculpting | 437338 | [437338-the-joy-of-sculpting.json](./437338-the-joy-of-sculpting.json) |
 | The Joy of Sex | 46561 | [46561-the-joy-of-sex.json](./46561-the-joy-of-sex.json) |
 | The Joycare | 350583 | [350583-the-joycare.json](./350583-the-joycare.json) |
 | The Joys of Discovery | 173847 | [173847-the-joys-of-discovery.json](./173847-the-joys-of-discovery.json) |
@@ -13273,6 +13277,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Sigh(t) | 390209 | [390209-the-last-sigh-t.json](./390209-the-last-sigh-t.json) |
 | The Last Sight | 260063 | [260063-the-last-sight.json](./260063-the-last-sight.json) |
 | The Last Signal | 294120 | [294120-the-last-signal.json](./294120-the-last-signal.json) |
+| The Last Silence | 437281 | [437281-the-last-silence.json](./437281-the-last-silence.json) |
 | The Last Sin | 44110 | [44110-the-last-sin.json](./44110-the-last-sin.json) |
 | The Last Sip | 350953 | [350953-the-last-sip.json](./350953-the-last-sip.json) |
 | The Last Ski Trip | 357586 | [357586-the-last-ski-trip.json](./357586-the-last-ski-trip.json) |
@@ -13345,6 +13350,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Transmission | 356685 | [356685-the-last-transmission.json](./356685-the-last-transmission.json) |
 | The Last Tree | 211529 | [211529-the-last-tree.json](./211529-the-last-tree.json) |
 | The Last Tree | 38813 | [38813-the-last-tree.json](./38813-the-last-tree.json) |
+| The Last Tree | 437337 | [437337-the-last-tree.json](./437337-the-last-tree.json) |
 | The Last Trooper | 15245 | [15245-the-last-trooper.json](./15245-the-last-trooper.json) |
 | The Last Trophy | 212920 | [212920-the-last-trophy.json](./212920-the-last-trophy.json) |
 | The Last Turret | 132966 | [132966-the-last-turret.json](./132966-the-last-turret.json) |
@@ -32714,6 +32720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trapformer | 361310 | [361310-trapformer.json](./361310-trapformer.json) |
 | Traphouse Druglord | 172244 | [172244-traphouse-druglord.json](./172244-traphouse-druglord.json) |
 | Trapmania | 151152 | [151152-trapmania.json](./151152-trapmania.json) |
+| TrapMates | 437303 | [437303-trapmates.json](./437303-trapmates.json) |
 | Trapnoid 2 | 109743 | [109743-trapnoid-2.json](./109743-trapnoid-2.json) |
 | Trapped | 128055 | [128055-trapped.json](./128055-trapped.json) |
 | Trapped | 148725 | [148725-trapped.json](./148725-trapped.json) |
