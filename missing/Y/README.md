@@ -1187,7 +1187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Are the Inch Valley Captive | 319180 | [319180-you-are-the-inch-valley-captive.json](./319180-you-are-the-inch-valley-captive.json) |
 | You are the Judge! | 238472 | [238472-you-are-the-judge.json](./238472-you-are-the-judge.json) |
 | You Are the Light | 389138 | [389138-you-are-the-light.json](./389138-you-are-the-light.json) |
-| You Are The Monster | 404068 | [404068-you-are-the-monster.json](./404068-you-are-the-monster.json) |
 | You are the Muncher | 179556 | [179556-you-are-the-muncher.json](./179556-you-are-the-muncher.json) |
 | You Are the Ref | 64323 | [64323-you-are-the-ref.json](./64323-you-are-the-ref.json) |
 | You Are The Road | 257277 | [257277-you-are-the-road.json](./257277-you-are-the-road.json) |
@@ -1380,7 +1379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You'll Stay Here Forever | 250346 | [250346-youll-stay-here-forever.json](./250346-youll-stay-here-forever.json) |
 | You're a Dad | 318109 | [318109-youre-a-dad.json](./318109-youre-a-dad.json) |
 | You're A Dick | 27705 | [27705-youre-a-dick.json](./27705-youre-a-dick.json) |
-| You’re a Scalper, Aren’t You? | 403531 | [403531-you-re-a-scalper-aren-t-you.json](./403531-you-re-a-scalper-aren-t-you.json) |
 | You're Boned | 287672 | [287672-youre-boned.json](./287672-youre-boned.json) |
 | You're Cookin', Good Lookin'! | 264403 | [264403-youre-cookin-good-lookin.json](./264403-youre-cookin-good-lookin.json) |
 | You're Doomed | 112154 | [112154-youre-doomed.json](./112154-youre-doomed.json) |
@@ -1566,7 +1564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Majesty | 285350 | [285350-your-majesty.json](./285350-your-majesty.json) |
 | Your Majesty | 292166 | [292166-your-majesty.json](./292166-your-majesty.json) |
 | Your Majesty's Arrival | 339132 | [339132-your-majestys-arrival.json](./339132-your-majestys-arrival.json) |
-| Your Meal, My Lord | 404082 | [404082-your-meal-my-lord.json](./404082-your-meal-my-lord.json) |
 | Your Memories Off: Girl's Style | 64797 | [64797-your-memories-off-girls-style.json](./64797-your-memories-off-girls-style.json) |
 | Your Merman Boyfriend | 177352 | [177352-your-merman-boyfriend.json](./177352-your-merman-boyfriend.json) |
 | Your Mom | 195615 | [195615-your-mom.json](./195615-your-mom.json) |
@@ -1667,8 +1664,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youtooz Presents: Five Nights at Freddy's | 265061 | [265061-youtooz-presents-five-nights-at-freddys.json](./265061-youtooz-presents-five-nights-at-freddys.json) |
 | YouTube Snake | 239129 | [239129-youtube-snake.json](./239129-youtube-snake.json) |
 | YouTube: Missile Command | 337716 | [337716-youtube-missile-command.json](./337716-youtube-missile-command.json) |
-| Youtuber Boys: Love Behind the Camera | 403722 | [403722-youtuber-boys-love-behind-the-camera.json](./403722-youtuber-boys-love-behind-the-camera.json) |
-| Youtuber Girls: Love Behind the Camera | 404266 | [404266-youtuber-girls-love-behind-the-camera.json](./404266-youtuber-girls-love-behind-the-camera.json) |
 | Youtuber Survivors | 244155 | [244155-youtuber-survivors.json](./244155-youtuber-survivors.json) |
 | Youtubers Life | 19331 | [19331-youtubers-life.json](./19331-youtubers-life.json) |
 | Youtubers Life - Cooking Channel | 89533 | [89533-youtubers-life-cooking-channel.json](./89533-youtubers-life-cooking-channel.json) |
@@ -1795,7 +1790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys X: Proud Nordics - Deluxe Edition | 402124 | [402124-ys-x-proud-nordics-deluxe-edition.json](./402124-ys-x-proud-nordics-deluxe-edition.json) |
 | Ys X: Proud Nordics - Isle of Seiren Mascot Set | 393071 | [393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json](./393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json) |
 | Ys X: Proud Nordics - Ultimate Edition | 401733 | [401733-ys-x-proud-nordics-ultimate-edition.json](./401733-ys-x-proud-nordics-ultimate-edition.json) |
-| Ys X: Proud Nordics: Launch Edition | 403562 | [403562-ys-x-proud-nordics-launch-edition.json](./403562-ys-x-proud-nordics-launch-edition.json) |
 | Ys: Ancient Ys Vanished | 399551 | [399551-ys-ancient-ys-vanished.json](./399551-ys-ancient-ys-vanished.json) |
 | Ys: Book I & II | 70166 | [70166-ys-book-i-and-ii.json](./70166-ys-book-i-and-ii.json) |
 | Ys: Memories of Celceta | 117495 | [117495-ys-memories-of-celceta.json](./117495-ys-memories-of-celceta.json) |
@@ -2172,7 +2166,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yummy Yummy Cooking Jam | 69279 | [69279-yummy-yummy-cooking-jam.json](./69279-yummy-yummy-cooking-jam.json) |
 | Yummyland Solitaire | 386122 | [386122-yummyland-solitaire.json](./386122-yummyland-solitaire.json) |
 | Yummyland Solitaire 2 | 386130 | [386130-yummyland-solitaire-2.json](./386130-yummyland-solitaire-2.json) |
-| Yummyland Solitaire 3 | 403837 | [403837-yummyland-solitaire-3.json](./403837-yummyland-solitaire-3.json) |
 | Yumori Forest | 107426 | [107426-yumori-forest.json](./107426-yumori-forest.json) |
 | Yump | 261127 | [261127-yump.json](./261127-yump.json) |
 | Yump 2 | 336492 | [336492-yump-2.json](./336492-yump-2.json) |
