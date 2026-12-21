@@ -316,6 +316,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 AM Moscow Time | 304848 | [304848-1-am-moscow-time.json](./304848-1-am-moscow-time.json) |
 | 1 Bad Wad | 259374 | [259374-1-bad-wad.json](./259374-1-bad-wad.json) |
 | 1 Ball 1 Cup | 59435 | [59435-1-ball-1-cup.json](./59435-1-ball-1-cup.json) |
+| 1 Billion Cows | 436681 | [436681-1-billion-cows.json](./436681-1-billion-cows.json) |
 | 1 Bit Survivor | 233992 | [233992-1-bit-survivor.json](./233992-1-bit-survivor.json) |
 | 1 Bit, 2 Bit, 3 Bit, Four. | 178703 | [178703-1-bit-2-bit-3-bit-four.json](./178703-1-bit-2-bit-3-bit-four.json) |
 | 1 CatLine | 391649 | [391649-1-catline.json](./391649-1-catline.json) |
