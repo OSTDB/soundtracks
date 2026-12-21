@@ -124,7 +124,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ucchan Nanchan no Honoo no Challenger: Denryuu Iraira Bou | 44053 | [44053-ucchan-nanchan-no-honoo-no-challenger-denryuu-iraira-bou.json](./44053-ucchan-nanchan-no-honoo-no-challenger-denryuu-iraira-bou.json) |
 | Uchi Mata | 28467 | [28467-uchi-mata.json](./28467-uchi-mata.json) |
 | Uchi ni Pochi ga Yattekita: In My Pocket | 387124 | [387124-uchi-ni-pochi-ga-yattekita-in-my-pocket.json](./387124-uchi-ni-pochi-ga-yattekita-in-my-pocket.json) |
-| Uchi No Heya! | 403050 | [403050-uchi-no-heya.json](./403050-uchi-no-heya.json) |
 | Uchi no Tama: Wakarimasen ka? | 218269 | [218269-uchi-no-tama-wakarimasen-ka.json](./218269-uchi-no-tama-wakarimasen-ka.json) |
 | Uchi no Tama: Wakarimasen ka? - Kocchi Muite Tama! | 218295 | [218295-uchi-no-tama-wakarimasen-ka-kocchi-muite-tama.json](./218295-uchi-no-tama-wakarimasen-ka-kocchi-muite-tama.json) |
 | Uchi no Tama: Wakarimasen ka? - Pochi to Tama Gohan | 218296 | [218296-uchi-no-tama-wakarimasen-ka-pochi-to-tama-gohan.json](./218296-uchi-no-tama-wakarimasen-ka-pochi-to-tama-gohan.json) |
@@ -1024,7 +1023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultra Vertigo | 373032 | [373032-ultra-vertigo.json](./373032-ultra-vertigo.json) |
 | Ultra Violet | 150057 | [150057-ultra-violet.json](./150057-ultra-violet.json) |
 | Ultra Vleurette | 267356 | [267356-ultra-vleurette.json](./267356-ultra-vleurette.json) |
-| Ultra Void | 402985 | [402985-ultra-void.json](./402985-ultra-void.json) |
 | Ultra Vortek | 40822 | [40822-ultra-vortek.json](./40822-ultra-vortek.json) |
 | Ultra Vortex | 78986 | [78986-ultra-vortex.json](./78986-ultra-vortex.json) |
 | Ultra Wheels Street Jam | 208761 | [208761-ultra-wheels-street-jam.json](./208761-ultra-wheels-street-jam.json) |
@@ -1386,7 +1384,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbeatable Professional me with 100 Girlfriends | 280655 | [280655-unbeatable-professional-me-with-100-girlfriends.json](./280655-unbeatable-professional-me-with-100-girlfriends.json) |
 | Unbeatable Professional Me With 100 Girlfriends! | 282257 | [282257-unbeatable-professional-me-with-100-girlfriends.json](./282257-unbeatable-professional-me-with-100-girlfriends.json) |
 | Unbeatable Wilderness | 111417 | [111417-unbeatable-wilderness.json](./111417-unbeatable-wilderness.json) |
-| Unbeatable: Breakout Edition | 402444 | [402444-unbeatable-breakout-edition.json](./402444-unbeatable-breakout-edition.json) |
 | Unbeatable: White Label | 146969 | [146969-unbeatable-white-label.json](./146969-unbeatable-white-label.json) |
 | Unbeknown | 59682 | [59682-unbeknown.json](./59682-unbeknown.json) |
 | Unbelievaboom! | 232815 | [232815-unbelievaboom.json](./232815-unbelievaboom.json) |
@@ -1717,7 +1714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under a Desert Sun | 29561 | [29561-under-a-desert-sun.json](./29561-under-a-desert-sun.json) |
 | Under a Desert Sun: Seekers of the Cursed Vessel | 372637 | [372637-under-a-desert-sun-seekers-of-the-cursed-vessel.json](./372637-under-a-desert-sun-seekers-of-the-cursed-vessel.json) |
 | Under a Freezing Sea | 143362 | [143362-under-a-freezing-sea.json](./143362-under-a-freezing-sea.json) |
-| Under a Groove | 402667 | [402667-under-a-groove.json](./402667-under-a-groove.json) |
 | Under A New Sun | 212953 | [212953-under-a-new-sun.json](./212953-under-a-new-sun.json) |
 | Under a Porcelain Sun | 90761 | [90761-under-a-porcelain-sun.json](./90761-under-a-porcelain-sun.json) |
 | Under a Rock | 211912 | [211912-under-a-rock.json](./211912-under-a-rock.json) |
@@ -2271,7 +2267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unforeseen Incidents | 81275 | [81275-unforeseen-incidents.json](./81275-unforeseen-incidents.json) |
 | Unforetold: Witchstone | 117841 | [117841-unforetold-witchstone.json](./117841-unforetold-witchstone.json) |
 | Unforgettable | 349986 | [349986-unforgettable.json](./349986-unforgettable.json) |
-| Unforgettable Love | 402619 | [402619-unforgettable-love.json](./402619-unforgettable-love.json) |
 | Unforgettable Paradise | 107049 | [107049-unforgettable-paradise.json](./107049-unforgettable-paradise.json) |
 | Unforgettable Voyage | 219398 | [219398-unforgettable-voyage.json](./219398-unforgettable-voyage.json) |
 | Unforgettable You | 147231 | [147231-unforgettable-you.json](./147231-unforgettable-you.json) |
@@ -3095,7 +3090,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnsTruck | 434593 | [434593-unstruck.json](./434593-unstruck.json) |
 | UnSummoning: the Spectral Horde | 34058 | [34058-unsummoning-the-spectral-horde.json](./34058-unsummoning-the-spectral-horde.json) |
 | Unsung Ballads | 244618 | [244618-unsung-ballads.json](./244618-unsung-ballads.json) |
-| Unsung Cascade | 402744 | [402744-unsung-cascade.json](./402744-unsung-cascade.json) |
 | Unsung Empires: The Cholas | 244379 | [244379-unsung-empires-the-cholas.json](./244379-unsung-empires-the-cholas.json) |
 | Unsung Empires: The Cholas II Legacy of Rajendra Chola | 297825 | [297825-unsung-empires-the-cholas-ii-legacy-of-rajendra-chola.json](./297825-unsung-empires-the-cholas-ii-legacy-of-rajendra-chola.json) |
 | Unsung Escape | 356830 | [356830-unsung-escape.json](./356830-unsung-escape.json) |
@@ -3924,7 +3918,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utter a Name | 326216 | [326216-utter-a-name.json](./326216-utter-a-name.json) |
 | Utter Inverse | 213415 | [213415-utter-inverse.json](./213415-utter-inverse.json) |
 | Utter Takedown | 244607 | [244607-utter-takedown.json](./244607-utter-takedown.json) |
-| UTXMP | 403197 | [403197-utxmp.json](./403197-utxmp.json) |
 | Uuno Turhapuro muuttaa maalle | 9074 | [9074-uuno-turhapuro-muuttaa-maalle.json](./9074-uuno-turhapuro-muuttaa-maalle.json) |
 | Uurnog | 27402 | [27402-uurnog.json](./27402-uurnog.json) |
 | Uurnog Uurnlimited | 55228 | [55228-uurnog-uurnlimited.json](./55228-uurnog-uurnlimited.json) |
