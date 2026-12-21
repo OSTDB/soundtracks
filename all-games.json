@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T13:46:01.643Z",
-  "total_soundtracks": 4276,
+  "generated_at": "2026-12-21T14:15:54.698Z",
+  "total_soundtracks": 4277,
   "games": [
     {
       "igdb_id": 292844,
@@ -51502,6 +51502,20 @@
           "album_name": "Typoman (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4ao9esvqqB09mufu1pStVX",
           "apple_music_url": "https://music.apple.com/us/album/typoman-original-game-soundtrack/1779863225",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 400475,
+      "game_name": "U.V.S. Nirmana",
+      "game_url": "https://ostdb.net/games/u-v-s-nirmana",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735828215827fa99f256ddb157",
+      "albums": [
+        {
+          "album_name": "U.V.S. Nirmana (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2EKQyAvHXZjy5cRgr1f8SS",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
