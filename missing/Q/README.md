@@ -478,7 +478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Break: Timeless Collector's Edition | 103387 | [103387-quantum-break-timeless-collectors-edition.json](./103387-quantum-break-timeless-collectors-edition.json) |
 | Quantum Bummer Blues | 206846 | [206846-quantum-bummer-blues.json](./206846-quantum-bummer-blues.json) |
 | Quantum Castle | 145409 | [145409-quantum-castle.json](./145409-quantum-castle.json) |
-| Quantum Coffee Conundrum: Director's Cut | 400937 | [400937-quantum-coffee-conundrum-directors-cut.json](./400937-quantum-coffee-conundrum-directors-cut.json) |
 | Quantum Coherence | 215901 | [215901-quantum-coherence.json](./215901-quantum-coherence.json) |
 | Quantum Conquest | 295329 | [295329-quantum-conquest.json](./295329-quantum-conquest.json) |
 | Quantum Contact | 175150 | [175150-quantum-contact.json](./175150-quantum-contact.json) |
@@ -1111,7 +1110,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet Christmas | 58236 | [58236-quiet-christmas.json](./58236-quiet-christmas.json) |
 | Quiet City | 82557 | [82557-quiet-city.json](./82557-quiet-city.json) |
 | Quiet Dan | 379335 | [379335-quiet-dan.json](./379335-quiet-dan.json) |
-| Quiet Evidence: A Detective Mystery Case | 402052 | [402052-quiet-evidence-a-detective-mystery-case.json](./402052-quiet-evidence-a-detective-mystery-case.json) |
 | Quiet Express: Cabin 909 | 366348 | [366348-quiet-express-cabin-909.json](./366348-quiet-express-cabin-909.json) |
 | Quiet Farm | 190450 | [190450-quiet-farm.json](./190450-quiet-farm.json) |
 | Quiet Floors | 435015 | [435015-quiet-floors.json](./435015-quiet-floors.json) |
