@@ -4452,6 +4452,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letters & Sodas | 116005 | [116005-letters-and-sodas.json](./116005-letters-and-sodas.json) |
 | Letters From a Rainy Day: Oceans and Lace | 152812 | [152812-letters-from-a-rainy-day-oceans-and-lace.json](./152812-letters-from-a-rainy-day-oceans-and-lace.json) |
 | Letters From the Moon | 186407 | [186407-letters-from-the-moon.json](./186407-letters-from-the-moon.json) |
+| Letters from the Springs | 437225 | [437225-letters-from-the-springs.json](./437225-letters-from-the-springs.json) |
 | Letters from the War | 340916 | [340916-letters-from-the-war.json](./340916-letters-from-the-war.json) |
 | Letters Home from Camp Tadpole | 133542 | [133542-letters-home-from-camp-tadpole.json](./133542-letters-home-from-camp-tadpole.json) |
 | Letters Long Lost | 153762 | [153762-letters-long-lost.json](./153762-letters-long-lost.json) |
@@ -5010,6 +5011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life Overhaul | 436129 | [436129-life-overhaul.json](./436129-life-overhaul.json) |
 | Life Quest | 98154 | [98154-life-quest.json](./98154-life-quest.json) |
 | Life Redemption | 123904 | [123904-life-redemption.json](./123904-life-redemption.json) |
+| Life Ruckus | 437231 | [437231-life-ruckus.json](./437231-life-ruckus.json) |
 | Life Save Service | 376677 | [376677-life-save-service.json](./376677-life-save-service.json) |
 | Life Saver | 247989 | [247989-life-saver.json](./247989-life-saver.json) |
 | Life Seeker | 398802 | [398802-life-seeker.json](./398802-life-seeker.json) |
