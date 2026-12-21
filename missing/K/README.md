@@ -3850,6 +3850,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom: The Far Reaches | 4250 | [4250-kingdom-the-far-reaches.json](./4250-kingdom-the-far-reaches.json) |
 | Kingdom: Two Crowns - Royal Edition | 154953 | [154953-kingdom-two-crowns-royal-edition.json](./154953-kingdom-two-crowns-royal-edition.json) |
 | Kingdom's Architect | 313648 | [313648-kingdoms-architect.json](./313648-kingdoms-architect.json) |
+| Kingdom's Conflict | 436986 | [436986-kingdoms-conflict.json](./436986-kingdoms-conflict.json) |
 | Kingdom's Deck | 280095 | [280095-kingdoms-deck.json](./280095-kingdoms-deck.json) |
 | Kingdom's Dungeon Rage | 306746 | [306746-kingdoms-dungeon-rage.json](./306746-kingdoms-dungeon-rage.json) |
 | Kingdom's Edge | 207610 | [207610-kingdoms-edge.json](./207610-kingdoms-edge.json) |
@@ -4395,6 +4396,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitchen Carnage | 291336 | [291336-kitchen-carnage.json](./291336-kitchen-carnage.json) |
 | Kitchen Chaos | 232921 | [232921-kitchen-chaos.json](./232921-kitchen-chaos.json) |
 | Kitchen Confidence | 236855 | [236855-kitchen-confidence.json](./236855-kitchen-confidence.json) |
+| Kitchen Crew: Seoul | 437069 | [437069-kitchen-crew-seoul.json](./437069-kitchen-crew-seoul.json) |
 | Kitchen Crisis | 258674 | [258674-kitchen-crisis.json](./258674-kitchen-crisis.json) |
 | Kitchen Delights | 290889 | [290889-kitchen-delights.json](./290889-kitchen-delights.json) |
 | Kitchen Frenzy | 174787 | [174787-kitchen-frenzy.json](./174787-kitchen-frenzy.json) |
@@ -6222,6 +6224,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KrabbitWorld Origins | 67297 | [67297-krabbitworld-origins.json](./67297-krabbitworld-origins.json) |
 | Krabby Kats | 97205 | [97205-krabby-kats.json](./97205-krabby-kats.json) |
 | Krack The Hack | 268341 | [268341-krack-the-hack.json](./268341-krack-the-hack.json) |
+| Kracked | 437082 | [437082-kracked.json](./437082-kracked.json) |
 | Kraden's Crypt | 60725 | [60725-kradens-crypt.json](./60725-kradens-crypt.json) |
 | Kraft & Slash | 176348 | [176348-kraft-and-slash.json](./176348-kraft-and-slash.json) |
 | Krafteers | 174863 | [174863-krafteers.json](./174863-krafteers.json) |
