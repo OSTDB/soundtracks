@@ -319,6 +319,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zanki Zero: Last Beginning | 28245 | [28245-zanki-zero-last-beginning.json](./28245-zanki-zero-last-beginning.json) |
 | Zankinzoken | 226112 | [226112-zankinzoken.json](./226112-zankinzoken.json) |
 | Zankoi's Chronicles | 255959 | [255959-zankois-chronicles.json](./255959-zankois-chronicles.json) |
+| Zankou | 437228 | [437228-zankou.json](./437228-zankou.json) |
 | Zankyou Chitai | 397971 | [397971-zankyou-chitai.json](./397971-zankyou-chitai.json) |
 | Zanma Chouougi: Valhollian | 45396 | [45396-zanma-chouougi-valhollian.json](./45396-zanma-chouougi-valhollian.json) |
 | Zannon | 152569 | [152569-zannon.json](./152569-zannon.json) |
@@ -2558,6 +2559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoobles! Spring to Life! | 9753 | [9753-zoobles-spring-to-life.json](./9753-zoobles-spring-to-life.json) |
 | Zooblies | 231104 | [231104-zooblies.json](./231104-zooblies.json) |
 | Zoocastle | 234991 | [234991-zoocastle.json](./234991-zoocastle.json) |
+| Zoocatchers | 437188 | [437188-zoocatchers.json](./437188-zoocatchers.json) |
 | Zooclan | 394137 | [394137-zooclan.json](./394137-zooclan.json) |
 | Zooconomy | 149141 | [149141-zooconomy.json](./149141-zooconomy.json) |
 | Zoocube | 248467 | [248467-zoocube.json](./248467-zoocube.json) |
