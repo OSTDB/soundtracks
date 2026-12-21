@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T19:05:57.285Z",
-  "total_soundtracks": 4286,
+  "generated_at": "2026-12-21T19:35:55.996Z",
+  "total_soundtracks": 4287,
   "games": [
     {
       "igdb_id": 292844,
@@ -43789,7 +43789,7 @@
         {
           "album_name": "Stellaris: Nomads (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4fpy5Goh7WLYjlW3C1xppS",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/stellaris-nomads-original-game-soundtrack/6783363814",
           "album_link_url": ""
         }
       ]
@@ -43803,7 +43803,7 @@
         {
           "album_name": "Stellaris: Willpower (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25vYxja0dbg5RZ5Tr05C7s",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/stellaris-willpower-original-game-soundtrack-ep/6841502054",
           "album_link_url": ""
         }
       ]
@@ -43916,6 +43916,20 @@
           "album_name": "Still Wakes The Deep: Siren's Rest (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2IM9eHKOzGx4m7PiipNsBz",
           "apple_music_url": "https://music.apple.com/us/album/still-wakes-the-deep-sirens-rest-original-soundtrack/1830301640",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 399879,
+      "game_name": "Stitchlings",
+      "game_url": "https://ostdb.net/games/stitchlings",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735df46c76510f27c50a4dbb01",
+      "albums": [
+        {
+          "album_name": "Stitchlings (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3CfQ7Gmc8wAHtlqWlMJC56",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
