@@ -847,6 +847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saishuu Shiken Kujira: Alive | 166453 | [166453-saishuu-shiken-kujira-alive.json](./166453-saishuu-shiken-kujira-alive.json) |
 | Saitama Zombie Parade | 314852 | [314852-saitama-zombie-parade.json](./314852-saitama-zombie-parade.json) |
 | Saitekikai Spy Simulator | 284323 | [284323-saitekikai-spy-simulator.json](./284323-saitekikai-spy-simulator.json) |
+| Saitoverse Backgammon | 436997 | [436997-saitoverse-backgammon.json](./436997-saitoverse-backgammon.json) |
 | Sáivu | 252268 | [252268-saivu.json](./252268-saivu.json) |
 | Sáivu | 293889 | [293889-saivu.json](./293889-saivu.json) |
 | Sáivu | 293893 | [293893-saivu.json](./293893-saivu.json) |
@@ -5836,6 +5837,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Semantica: Semantic game | 231905 | [231905-semantica-semantic-game.json](./231905-semantica-semantic-game.json) |
 | Semantics | 388255 | [388255-semantics.json](./388255-semantics.json) |
 | Semantle | 191636 | [191636-semantle.json](./191636-semantle.json) |
+| Semaphore | 437057 | [437057-semaphore.json](./437057-semaphore.json) |
 | Seme COM Dungeon: Drururuaga | 59876 | [59876-seme-com-dungeon-drururuaga.json](./59876-seme-com-dungeon-drururuaga.json) |
 | Semester Begins! Xiaomi | 173385 | [173385-semester-begins-xiaomi.json](./173385-semester-begins-xiaomi.json) |
 | Semi-Sweet Tofu | 96904 | [96904-semi-sweet-tofu.json](./96904-semi-sweet-tofu.json) |
@@ -34868,6 +34870,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Country | 321888 | [321888-super-mario-country.json](./321888-super-mario-country.json) |
 | Super Mario Coz | 322890 | [322890-super-mario-coz.json](./322890-super-mario-coz.json) |
 | Super Mario Craft | 313112 | [313112-super-mario-craft.json](./313112-super-mario-craft.json) |
+| Super Mario Cross | 436979 | [436979-super-mario-cross.json](./436979-super-mario-cross.json) |
 | Super Mario Cyclone Fighter | 350754 | [350754-super-mario-cyclone-fighter.json](./350754-super-mario-cyclone-fighter.json) |
 | Super Mario Death Row 2: Shroomshank Redemption | 220042 | [220042-super-mario-death-row-2-shroomshank-redemption.json](./220042-super-mario-death-row-2-shroomshank-redemption.json) |
 | Super Mario Death Row! | 220006 | [220006-super-mario-death-row.json](./220006-super-mario-death-row.json) |
@@ -34929,6 +34932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Green Star Groove | 314098 | [314098-super-mario-green-star-groove.json](./314098-super-mario-green-star-groove.json) |
 | Super Mario Greetings | 318865 | [318865-super-mario-greetings.json](./318865-super-mario-greetings.json) |
 | Super Mario Halloween Madness | 375570 | [375570-super-mario-halloween-madness.json](./375570-super-mario-halloween-madness.json) |
+| Super Mario Hardcore | 436975 | [436975-super-mario-hardcore.json](./436975-super-mario-hardcore.json) |
 | Super Mario Heardle | 203826 | [203826-super-mario-heardle.json](./203826-super-mario-heardle.json) |
 | Super Mario Holidays | 318553 | [318553-super-mario-holidays.json](./318553-super-mario-holidays.json) |
 | Super Mario Horizons | 276784 | [276784-super-mario-horizons.json](./276784-super-mario-horizons.json) |
@@ -34945,6 +34949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Journey | 324010 | [324010-super-mario-journey.json](./324010-super-mario-journey.json) |
 | Super Mario Journey Lane | 281017 | [281017-super-mario-journey-lane.json](./281017-super-mario-journey-lane.json) |
 | Super Mario Journey to Infinity | 313107 | [313107-super-mario-journey-to-infinity.json](./313107-super-mario-journey-to-infinity.json) |
+| Super Mario Jump | 436976 | [436976-super-mario-jump.json](./436976-super-mario-jump.json) |
 | Super Mario Kart 20XX: Enhanced Edition | 313417 | [313417-super-mario-kart-20xx-enhanced-edition.json](./313417-super-mario-kart-20xx-enhanced-edition.json) |
 | Super Mario Kart 8 | 198451 | [198451-super-mario-kart-8.json](./198451-super-mario-kart-8.json) |
 | Super Mario Kart Deluxe | 314559 | [314559-super-mario-kart-deluxe.json](./314559-super-mario-kart-deluxe.json) |
@@ -38151,6 +38156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swarm Grinder | 223371 | [223371-swarm-grinder.json](./223371-swarm-grinder.json) |
 | Swarm Horror | 235416 | [235416-swarm-horror.json](./235416-swarm-horror.json) |
 | Swarm Hunter | 345557 | [345557-swarm-hunter.json](./345557-swarm-hunter.json) |
+| Swarm Idle | 437071 | [437071-swarm-idle.json](./437071-swarm-idle.json) |
 | Swarm Madness | 326868 | [326868-swarm-madness.json](./326868-swarm-madness.json) |
 | Swarm Me | 374722 | [374722-swarm-me.json](./374722-swarm-me.json) |
 | Swarm of the Plague Babies | 178789 | [178789-swarm-of-the-plague-babies.json](./178789-swarm-of-the-plague-babies.json) |
