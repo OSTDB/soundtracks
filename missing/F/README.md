@@ -5429,7 +5429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Fantasy Ultra | 143194 | [143194-final-fantasy-ultra.json](./143194-final-fantasy-ultra.json) |
 | Final Fantasy V | 146069 | [146069-final-fantasy-v.json](./146069-final-fantasy-v.json) |
 | Final Fantasy V | 288349 | [288349-final-fantasy-v.json](./288349-final-fantasy-v.json) |
-| Final Fantasy V | 400427 | [400427-final-fantasy-v.json](./400427-final-fantasy-v.json) |
 | Final Fantasy V | 419 | [419-final-fantasy-v.json](./419-final-fantasy-v.json) |
 | Final Fantasy V Advance | 20597 | [20597-final-fantasy-v-advance.json](./20597-final-fantasy-v-advance.json) |
 | Final Fantasy V Spoof | 298939 | [298939-final-fantasy-v-spoof.json](./298939-final-fantasy-v-spoof.json) |
