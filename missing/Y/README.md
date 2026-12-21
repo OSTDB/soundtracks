@@ -104,7 +104,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakitate!! Japan | 124154 | [124154-yakitate-japan.json](./124154-yakitate-japan.json) |
 | Yakitori Musume: Sugo Ude Hanjouki | 376529 | [376529-yakitori-musume-sugo-ude-hanjouki.json](./376529-yakitori-musume-sugo-ude-hanjouki.json) |
 | Yako | 220731 | [220731-yako.json](./220731-yako.json) |
-| Yãkoana: Dreams of Resistance | 400389 | [400389-yakoana-dreams-of-resistance.json](./400389-yakoana-dreams-of-resistance.json) |
 | Yakoh: Shinobi Ops | 389431 | [389431-yakoh-shinobi-ops.json](./389431-yakoh-shinobi-ops.json) |
 | Yakouchuu | 37761 | [37761-yakouchuu.json](./37761-yakouchuu.json) |
 | Yakouchuu GB | 282797 | [282797-yakouchuu-gb.json](./282797-yakouchuu-gb.json) |
@@ -225,7 +224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamasen-Chan's Hermit Home Designer | 142336 | [142336-yamasen-chans-hermit-home-designer.json](./142336-yamasen-chans-hermit-home-designer.json) |
 | Yamato | 388242 | [388242-yamato.json](./388242-yamato.json) |
 | Yamato | 6143 | [6143-yamato.json](./6143-yamato.json) |
-| Yamato Mahoroba Kunitama Collection | 400725 | [400725-yamato-mahoroba-kunitama-collection.json](./400725-yamato-mahoroba-kunitama-collection.json) |
 | YamaYama | 33194 | [33194-yamayama.json](./33194-yamayama.json) |
 | Yamb | 252306 | [252306-yamb.json](./252306-yamb.json) |
 | YAMC: Yet Another Minesweeper Client | 226113 | [226113-yamc-yet-another-minesweeper-client.json](./226113-yamc-yet-another-minesweeper-client.json) |
@@ -314,7 +312,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yanny vs. Laurel | 102705 | [102705-yanny-vs-laurel.json](./102705-yanny-vs-laurel.json) |
 | Yanone: Letter Splatter | 75781 | [75781-yanone-letter-splatter.json](./75781-yanone-letter-splatter.json) |
 | Yanvania 2022 | 227977 | [227977-yanvania-2022.json](./227977-yanvania-2022.json) |
-| Yánwáng Fù: Chīmèi | 400820 | [400820-yanwang-fu-chimei.json](./400820-yanwang-fu-chimei.json) |
 | Yanya Caballista City Skater | 43379 | [43379-yanya-caballista-city-skater.json](./43379-yanya-caballista-city-skater.json) |
 | Yanyu | 158932 | [158932-yanyu.json](./158932-yanyu.json) |
 | YanYueDao Kill | 312518 | [312518-yanyuedao-kill.json](./312518-yanyuedao-kill.json) |
@@ -960,7 +957,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yomi 2: Complete edition | 399830 | [399830-yomi-2-complete-edition.json](./399830-yomi-2-complete-edition.json) |
 | Yomi 2: Renegades | 289877 | [289877-yomi-2-renegades.json](./289877-yomi-2-renegades.json) |
 | Yomi Domini | 141346 | [141346-yomi-domini.json](./141346-yomi-domini.json) |
-| Yomi No Kuni | 400387 | [400387-yomi-no-kuni.json](./400387-yomi-no-kuni.json) |
 | Yomi: Expansion Characters | 169329 | [169329-yomi-expansion-characters.json](./169329-yomi-expansion-characters.json) |
 | Yomifuda: Kanji Survivors | 383146 | [383146-yomifuda-kanji-survivors.json](./383146-yomifuda-kanji-survivors.json) |
 | Yomo | 308011 | [308011-yomo.json](./308011-yomo.json) |
@@ -1352,7 +1348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Will Select a Decision | 60015 | [60015-you-will-select-a-decision.json](./60015-you-will-select-a-decision.json) |
 | You Will Thank Me as Fast as You Thank a Werewolf | 139305 | [139305-you-will-thank-me-as-fast-as-you-thank-a-werewolf.json](./139305-you-will-thank-me-as-fast-as-you-thank-a-werewolf.json) |
 | You Will Travel No More | 177825 | [177825-you-will-travel-no-more.json](./177825-you-will-travel-no-more.json) |
-| You Within Me | 400741 | [400741-you-within-me.json](./400741-you-within-me.json) |
 | You You N Music | 159800 | [159800-you-you-n-music.json](./159800-you-you-n-music.json) |
 | You-Realm | 138277 | [138277-you-realm.json](./138277-you-realm.json) |
 | You, A Man, and A Knife | 183245 | [183245-you-a-man-and-a-knife.json](./183245-you-a-man-and-a-knife.json) |
@@ -2022,7 +2017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume 3 | 258176 | [258176-yume-3.json](./258176-yume-3.json) |
 | Yume 4 | 269185 | [269185-yume-4.json](./269185-yume-4.json) |
 | Yume 5 | 337381 | [337381-yume-5.json](./337381-yume-5.json) |
-| Yume 5: Spring Festival of Lust | 400245 | [400245-yume-5-spring-festival-of-lust.json](./400245-yume-5-spring-festival-of-lust.json) |
 | Yume Aruki | 166464 | [166464-yume-aruki.json](./166464-yume-aruki.json) |
 | Yume Cyber | 286130 | [286130-yume-cyber.json](./286130-yume-cyber.json) |
 | Yume Doodle | 201843 | [201843-yume-doodle.json](./201843-yume-doodle.json) |
