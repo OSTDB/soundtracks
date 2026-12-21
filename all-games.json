@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T14:35:56.327Z",
-  "total_soundtracks": 4279,
+  "generated_at": "2026-12-21T16:55:54.514Z",
+  "total_soundtracks": 4280,
   "games": [
     {
       "igdb_id": 292844,
@@ -16541,7 +16541,7 @@
         {
           "album_name": "FINAL FANTASY V Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4Gm1PKfsnSdxz4BQGrvpv8",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/final-fantasy-v-original-soundtrack/62441166",
           "album_link_url": ""
         }
       ]
@@ -32582,6 +32582,20 @@
           "album_name": "Operation Tango Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7M6UQir2d07cvQXWpIMryt",
           "apple_music_url": "https://music.apple.com/us/album/operation-tango-original-soundtrack/1571191652",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 400313,
+      "game_name": "Ophelia´s Paradise",
+      "game_url": "https://ostdb.net/games/ophelia-s-paradise",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732ba4383a73d312b0468ffcd3",
+      "albums": [
+        {
+          "album_name": "Ophelia's Paradise (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4SQTeUOHHkElsqwZs9oF4f",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
