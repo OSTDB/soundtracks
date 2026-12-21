@@ -7410,6 +7410,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess Match | 231202 | [231202-chess-match.json](./231202-chess-match.json) |
 | Chess Mate | 398149 | [398149-chess-mate.json](./398149-chess-mate.json) |
 | Chess Mates | 93402 | [93402-chess-mates.json](./93402-chess-mates.json) |
+| Chess Mayhem! | 436677 | [436677-chess-mayhem.json](./436677-chess-mayhem.json) |
 | Chess Mega Bundle | 152872 | [152872-chess-mega-bundle.json](./152872-chess-mega-bundle.json) |
 | Chess Mess | 353772 | [353772-chess-mess.json](./353772-chess-mess.json) |
 | Chess Minimal | 147955 | [147955-chess-minimal.json](./147955-chess-minimal.json) |
@@ -9225,6 +9226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrono Trigger: Crimson Echoes | 38266 | [38266-chrono-trigger-crimson-echoes.json](./38266-chrono-trigger-crimson-echoes.json) |
 | Chrono Trigger: Flames of Eternity | 42332 | [42332-chrono-trigger-flames-of-eternity.json](./42332-chrono-trigger-flames-of-eternity.json) |
 | Chrono Trigger: Jet Bike Special | 38105 | [38105-chrono-trigger-jet-bike-special.json](./38105-chrono-trigger-jet-bike-special.json) |
+| Chrono Trigger: Lavos' Awakening | 436727 | [436727-chrono-trigger-lavos-awakening.json](./436727-chrono-trigger-lavos-awakening.json) |
 | Chrono Trigger: Music Library | 79448 | [79448-chrono-trigger-music-library.json](./79448-chrono-trigger-music-library.json) |
 | Chrono Trigger: Prophet's Guile | 315449 | [315449-chrono-trigger-prophets-guile.json](./315449-chrono-trigger-prophets-guile.json) |
 | Chrono Trigger: Schala Edition | 246580 | [246580-chrono-trigger-schala-edition.json](./246580-chrono-trigger-schala-edition.json) |
@@ -12682,6 +12684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Shot | 264295 | [264295-cold-shot.json](./264295-cold-shot.json) |
 | Cold Shuulathoi | 308067 | [308067-cold-shuulathoi.json](./308067-cold-shuulathoi.json) |
 | Cold Silence | 118024 | [118024-cold-silence.json](./118024-cold-silence.json) |
+| Cold Start | 436730 | [436730-cold-start.json](./436730-cold-start.json) |
 | Cold Steel | 314630 | [314630-cold-steel.json](./314630-cold-steel.json) |
 | Cold Steel | 373518 | [373518-cold-steel.json](./373518-cold-steel.json) |
 | Cold Stone Creamery: Scoop It Up | 51013 | [51013-cold-stone-creamery-scoop-it-up.json](./51013-cold-stone-creamery-scoop-it-up.json) |
@@ -16612,6 +16615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cosmotrons | 130675 | [130675-cosmotrons.json](./130675-cosmotrons.json) |
 | CosmoWarrior Zero | 43875 | [43875-cosmowarrior-zero.json](./43875-cosmowarrior-zero.json) |
 | Cosmula | 306348 | [306348-cosmula.json](./306348-cosmula.json) |
+| COSPECO: Greedy Bullets | 436702 | [436702-cospeco-greedy-bullets.json](./436702-cospeco-greedy-bullets.json) |
 | Cospida | 138873 | [138873-cospida.json](./138873-cospida.json) |
 | Cosplay Alien | 78407 | [78407-cosplay-alien.json](./78407-cosplay-alien.json) |
 | Cosplay Chu | 97771 | [97771-cosplay-chu.json](./97771-cosplay-chu.json) |
@@ -16813,6 +16817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countermeasure | 12306 | [12306-countermeasure.json](./12306-countermeasure.json) |
 | Counterpact | 221155 | [221155-counterpact.json](./221155-counterpact.json) |
 | Counterpick Labs | 260744 | [260744-counterpick-labs.json](./260744-counterpick-labs.json) |
+| Counterpull | 436683 | [436683-counterpull.json](./436683-counterpull.json) |
 | Counterrealstic Syndrome γ | 130588 | [130588-counterrealstic-syndrome.json](./130588-counterrealstic-syndrome.json) |
 | CounterShots 1.0 | 131309 | [131309-countershots-1-0.json](./131309-countershots-1-0.json) |
 | CounterSide | 132648 | [132648-counterside.json](./132648-counterside.json) |
