@@ -62,7 +62,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | O.R.I.G.I.N | 119118 | [119118-o-r-i-g-i-n.json](./119118-o-r-i-g-i-n.json) |
 | O.T.D | 130330 | [130330-o-t-d.json](./130330-o-t-d.json) |
 | O.To.I.Re: Dreamcast Sequencer | 283303 | [283303-o-to-i-re-dreamcast-sequencer.json](./283303-o-to-i-re-dreamcast-sequencer.json) |
-| O.U.T.T. | 400324 | [400324-o-u-t-t.json](./400324-o-u-t-t.json) |
 | O.V.N.I. Abduction | 145104 | [145104-o-v-n-i-abduction.json](./145104-o-v-n-i-abduction.json) |
 | O.W.L Projekt | 309527 | [309527-o-w-l-projekt.json](./309527-o-w-l-projekt.json) |
 | O.W.L Projekt 2 | 333291 | [333291-o-w-l-projekt-2.json](./333291-o-w-l-projekt-2.json) |
@@ -288,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscuria | 295906 | [295906-obscuria.json](./295906-obscuria.json) |
 | Obscuria | 74552 | [74552-obscuria.json](./74552-obscuria.json) |
 | Obscuria 2 | 369917 | [369917-obscuria-2.json](./369917-obscuria-2.json) |
-| Obscuris | 400538 | [400538-obscuris.json](./400538-obscuris.json) |
 | Obscuritas | 18431 | [18431-obscuritas.json](./18431-obscuritas.json) |
 | Obscurite Magie 3: The Divine Stones | 364855 | [364855-obscurite-magie-3-the-divine-stones.json](./364855-obscurite-magie-3-the-divine-stones.json) |
 | Obscurite Magie: The Blood of Kings | 245948 | [245948-obscurite-magie-the-blood-of-kings.json](./245948-obscurite-magie-the-blood-of-kings.json) |
@@ -303,7 +301,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Observation | 110807 | [110807-observation.json](./110807-observation.json) |
 | Observation at Freddy's | 318639 | [318639-observation-at-freddys.json](./318639-observation-at-freddys.json) |
 | Observation Beauty | 398913 | [398913-observation-beauty.json](./398913-observation-beauty.json) |
-| Observation Daruma Log | 400262 | [400262-observation-daruma-log.json](./400262-observation-daruma-log.json) |
 | Observatory: A VR Variety Pack | 19062 | [19062-observatory-a-vr-variety-pack.json](./19062-observatory-a-vr-variety-pack.json) |
 | Observe | 285619 | [285619-observe.json](./285619-observe.json) |
 | Observe and Report | 297168 | [297168-observe-and-report.json](./297168-observe-and-report.json) |
@@ -1579,7 +1576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Old World Blues | 321740 | [321740-old-world-blues.json](./321740-old-world-blues.json) |
 | Old World: Behind the Throne | 296841 | [296841-old-world-behind-the-throne.json](./296841-old-world-behind-the-throne.json) |
 | Old World: Complete | 219778 | [219778-old-world-complete.json](./219778-old-world-complete.json) |
-| Old World: Empires of the Indus | 400418 | [400418-old-world-empires-of-the-indus.json](./400418-old-world-empires-of-the-indus.json) |
 | Old World: Heroes of the Aegean | 199580 | [199580-old-world-heroes-of-the-aegean.json](./199580-old-world-heroes-of-the-aegean.json) |
 | Old World: Pharaohs of the Nile | 269215 | [269215-old-world-pharaohs-of-the-nile.json](./269215-old-world-pharaohs-of-the-nile.json) |
 | Old World: The Sacred and The Profane | 231188 | [231188-old-world-the-sacred-and-the-profane.json](./231188-old-world-the-sacred-and-the-profane.json) |
@@ -2084,7 +2080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On Border | 229396 | [229396-on-border.json](./229396-on-border.json) |
 | On Christmas He Will Return Home | 281462 | [281462-on-christmas-he-will-return-home.json](./281462-on-christmas-he-will-return-home.json) |
 | On Closer Inspection | 164942 | [164942-on-closer-inspection.json](./164942-on-closer-inspection.json) |
-| On Constant Delay | 400296 | [400296-on-constant-delay.json](./400296-on-constant-delay.json) |
 | On Cue | 83375 | [83375-on-cue.json](./83375-on-cue.json) |
 | On Dark Terms | 221134 | [221134-on-dark-terms.json](./221134-on-dark-terms.json) |
 | On Donuts and Holes | 347432 | [347432-on-donuts-and-holes.json](./347432-on-donuts-and-holes.json) |
@@ -2310,7 +2305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Button Games 5-in-1 Vol. 2 | 349818 | [349818-one-button-games-5-in-1-vol-2.json](./349818-one-button-games-5-in-1-vol-2.json) |
 | One Button Games 5-in-1 Vol. 3 | 388479 | [388479-one-button-games-5-in-1-vol-3.json](./388479-one-button-games-5-in-1-vol-3.json) |
 | One Button Games 5-in-1 Vol. 4 | 394464 | [394464-one-button-games-5-in-1-vol-4.json](./394464-one-button-games-5-in-1-vol-4.json) |
-| One Button Games 5-in-1 Vol. 6 | 400556 | [400556-one-button-games-5-in-1-vol-6.json](./400556-one-button-games-5-in-1-vol-6.json) |
 | One Button Ninja Mayhem! | 184702 | [184702-one-button-ninja-mayhem.json](./184702-one-button-ninja-mayhem.json) |
 | One Button Nipple Golf | 176769 | [176769-one-button-nipple-golf.json](./176769-one-button-nipple-golf.json) |
 | One Button Run | 267692 | [267692-one-button-run.json](./267692-one-button-run.json) |
@@ -2553,7 +2547,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Spin | 384495 | [384495-one-more-spin.json](./384495-one-more-spin.json) |
 | One More Step | 164236 | [164236-one-more-step.json](./164236-one-more-step.json) |
 | One more time... From the Top! | 178661 | [178661-one-more-time-from-the-top.json](./178661-one-more-time-from-the-top.json) |
-| One More Trail | 400855 | [400855-one-more-trail.json](./400855-one-more-trail.json) |
 | One More Treasure | 369133 | [369133-one-more-treasure.json](./369133-one-more-treasure.json) |
 | One More Try | 244135 | [244135-one-more-try.json](./244135-one-more-try.json) |
 | One More Try | 426432 | [426432-one-more-try.json](./426432-one-more-try.json) |
@@ -3502,7 +3495,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Open Flower | 254229 | [254229-open-flower.json](./254229-open-flower.json) |
 | Open For Business | 399958 | [399958-open-for-business.json](./399958-open-for-business.json) |
 | Open Fortress | 134576 | [134576-open-fortress.json](./134576-open-fortress.json) |
-| Open Gizmy Zimy | 400186 | [400186-open-gizmy-zimy.json](./400186-open-gizmy-zimy.json) |
 | Open Heart: Book 1 | 313721 | [313721-open-heart-book-1.json](./313721-open-heart-book-1.json) |
 | Open Heart: Second Year | 313722 | [313722-open-heart-second-year.json](./313722-open-heart-second-year.json) |
 | Open Heart: Third Year | 313723 | [313723-open-heart-third-year.json](./313723-open-heart-third-year.json) |
@@ -4287,7 +4279,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ordo Et Chao: New World | 113562 | [113562-ordo-et-chao-new-world.json](./113562-ordo-et-chao-new-world.json) |
 | Ordy: The Rise of Clara | 385524 | [385524-ordy-the-rise-of-clara.json](./385524-ordy-the-rise-of-clara.json) |
 | Ordyne | 39968 | [39968-ordyne.json](./39968-ordyne.json) |
-| Ore & Odds | 400688 | [400688-ore-and-odds.json](./400688-ore-and-odds.json) |
 | Ore Dake no Idol: eye no Sainou | 194594 | [194594-ore-dake-no-idol-eye-no-sainou.json](./194594-ore-dake-no-idol-eye-no-sainou.json) |
 | Ore Excavation | 233697 | [233697-ore-excavation.json](./233697-ore-excavation.json) |
 | Ore Factory Squad | 395307 | [395307-ore-factory-squad.json](./395307-ore-factory-squad.json) |
