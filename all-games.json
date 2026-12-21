@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Non-commercial use only; credit OSTDB with a link. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T00:45:55.221Z",
-  "total_soundtracks": 4266,
+  "generated_at": "2026-12-21T01:45:56.270Z",
+  "total_soundtracks": 4267,
   "games": [
     {
       "igdb_id": 292844,
@@ -49461,6 +49461,20 @@
       ]
     },
     {
+      "igdb_id": 403150,
+      "game_name": "The Witcher 3: Wild Hunt - Songs of the Past",
+      "game_url": "https://ostdb.net/games/the-witcher-3-wild-hunt-songs-of-the-past",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273847bd094afa85cd974a97f1a",
+      "albums": [
+        {
+          "album_name": "The Witcher 3: Wild Hunt - Songs of the Past (Official gamescom 2026 Soundtrack EP)",
+          "spotify_url": "https://open.spotify.com/album/3QKk2yZiKD9U8SnQRJjLA4",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 194662,
       "game_name": "The Witcher IV",
       "game_url": "https://ostdb.net/games/the-witcher-iv",
@@ -51821,7 +51835,7 @@
         {
           "album_name": "Union Max (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7sRAqYjmiJUEfm2qxcv3Si",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/union-max-original-video-game-soundtrack/6809144944",
           "album_link_url": ""
         }
       ]
