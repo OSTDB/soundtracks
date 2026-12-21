@@ -3851,7 +3851,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Encodya: Save the World Edition | 154533 | [154533-encodya-save-the-world-edition.json](./154533-encodya-save-the-world-edition.json) |
 | Encompassed | 89437 | [89437-encompassed.json](./89437-encompassed.json) |
 | Encore | 274949 | [274949-encore.json](./274949-encore.json) |
-| Encore | 402625 | [402625-encore.json](./402625-encore.json) |
 | EnCore | 94678 | [94678-encore.json](./94678-encore.json) |
 | Encore Card Games | 130706 | [130706-encore-card-games.json](./130706-encore-card-games.json) |
 | Encore Classic Card Games | 136300 | [136300-encore-classic-card-games.json](./136300-encore-classic-card-games.json) |
