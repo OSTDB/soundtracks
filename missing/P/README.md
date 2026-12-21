@@ -6772,6 +6772,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PieceFall VR | 270606 | [270606-piecefall-vr.json](./270606-piecefall-vr.json) |
 | Pieceful | 138237 | [138237-pieceful.json](./138237-pieceful.json) |
 | Pieceful Gallery | 375884 | [375884-pieceful-gallery.json](./375884-pieceful-gallery.json) |
+| PieceMonsters | 437195 | [437195-piecemonsters.json](./437195-piecemonsters.json) |
 | Pieces | 46587 | [46587-pieces.json](./46587-pieces.json) |
 | Pieces I: A Maskros Nebula Game | 296503 | [296503-pieces-i-a-maskros-nebula-game.json](./296503-pieces-i-a-maskros-nebula-game.json) |
 | Pieces of Beauty | 174069 | [174069-pieces-of-beauty.json](./174069-pieces-of-beauty.json) |
@@ -10900,6 +10901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plug It In | 288232 | [288232-plug-it-in.json](./288232-plug-it-in.json) |
 | Plug Priority | 386894 | [386894-plug-priority.json](./386894-plug-priority.json) |
 | Plug the Man | 184148 | [184148-plug-the-man.json](./184148-plug-the-man.json) |
+| Plug the Strip | 437210 | [437210-plug-the-strip.json](./437210-plug-the-strip.json) |
 | Plug Wars: The Game | 148476 | [148476-plug-wars-the-game.json](./148476-plug-wars-the-game.json) |
 | Plug-in PET | 352783 | [352783-plug-in-pet.json](./352783-plug-in-pet.json) |
 | Plugemons: Part 1 | 78139 | [78139-plugemons-part-1.json](./78139-plugemons-part-1.json) |
@@ -11160,6 +11162,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Fishing | 286199 | [286199-pocket-fishing.json](./286199-pocket-fishing.json) |
 | Pocket Flight | 391388 | [391388-pocket-flight.json](./391388-pocket-flight.json) |
 | Pocket Foosball | 280150 | [280150-pocket-foosball.json](./280150-pocket-foosball.json) |
+| Pocket Forge | 437199 | [437199-pocket-forge.json](./437199-pocket-forge.json) |
 | Pocket Frogs | 66320 | [66320-pocket-frogs.json](./66320-pocket-frogs.json) |
 | Pocket Frogs Splash | 267633 | [267633-pocket-frogs-splash.json](./267633-pocket-frogs-splash.json) |
 | Pocket Gal | 39501 | [39501-pocket-gal.json](./39501-pocket-gal.json) |
