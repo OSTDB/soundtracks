@@ -9135,6 +9135,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Megaris | 395988 | [395988-megaris.json](./395988-megaris.json) |
 | Megas XLR: Final Battle | 343395 | [343395-megas-xlr-final-battle.json](./343395-megas-xlr-final-battle.json) |
 | Megashigi Too | 359287 | [359287-megashigi-too.json](./359287-megashigi-too.json) |
+| Megaslop | 436679 | [436679-megaslop.json](./436679-megaslop.json) |
 | MegaSokoban | 311399 | [311399-megasokoban.json](./311399-megasokoban.json) |
 | Megaspectre | 70361 | [70361-megaspectre.json](./70361-megaspectre.json) |
 | MegaSphere | 34846 | [34846-megasphere.json](./34846-megasphere.json) |
@@ -11016,6 +11017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meteos: Disney Magic | 1166 | [1166-meteos-disney-magic.json](./1166-meteos-disney-magic.json) |
 | MeteoStorm | 295140 | [295140-meteostorm.json](./295140-meteostorm.json) |
 | Meter Maid City! | 344823 | [344823-meter-maid-city.json](./344823-meter-maid-city.json) |
+| Metera Gear | 436712 | [436712-metera-gear.json](./436712-metera-gear.json) |
 | Meth Master | 199481 | [199481-meth-master.json](./199481-meth-master.json) |
 | Method | 394776 | [394776-method.json](./394776-method.json) |
 | Method of Entry | 329369 | [329369-method-of-entry.json](./329369-method-of-entry.json) |
@@ -16315,6 +16317,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mom Hid My Game! Collection | 315390 | [315390-mom-hid-my-game-collection.json](./315390-mom-hid-my-game-collection.json) |
 | Mom Life Simulator | 380163 | [380163-mom-life-simulator.json](./380163-mom-life-simulator.json) |
 | Mom Simulator 2023 | 277841 | [277841-mom-simulator-2023.json](./277841-mom-simulator-2023.json) |
+| Mom Stolen in Space | 436688 | [436688-mom-stolen-in-space.json](./436688-mom-stolen-in-space.json) |
 | Mom-chan Diet Wii Figureobics by Jung Da-yeon | 5013 | [5013-mom-chan-diet-wii-figureobics-by-jung-da-yeon.json](./5013-mom-chan-diet-wii-figureobics-by-jung-da-yeon.json) |
 | Mom's Hotel | 378450 | [378450-moms-hotel.json](./378450-moms-hotel.json) |
 | Mom's Tent | 302998 | [302998-moms-tent.json](./302998-moms-tent.json) |
@@ -16682,6 +16685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monkey Hit | 147757 | [147757-monkey-hit.json](./147757-monkey-hit.json) |
 | Monkey in the Zoo | 391855 | [391855-monkey-in-the-zoo.json](./391855-monkey-in-the-zoo.json) |
 | Monkey Island 2 Special Edition: LeChuck's Revenge | 66 | [66-monkey-island-2-special-edition-lechucks-revenge.json](./66-monkey-island-2-special-edition-lechucks-revenge.json) |
+| Monkey Island 2: LeChuck's Revenge - Part V: The Awakening | 436701 | [436701-monkey-island-2-lechucks-revenge-part-v-the-awakening.json](./436701-monkey-island-2-lechucks-revenge-part-v-the-awakening.json) |
 | Monkey Island 2.5: El Parque de las Pesadillas | 324164 | [324164-monkey-island-2-5-el-parque-de-las-pesadillas.json](./324164-monkey-island-2-5-el-parque-de-las-pesadillas.json) |
 | Monkey Island Special Edition Collection | 43036 | [43036-monkey-island-special-edition-collection.json](./43036-monkey-island-special-edition-collection.json) |
 | Monkey Island Zero | 324221 | [324221-monkey-island-zero.json](./324221-monkey-island-zero.json) |
