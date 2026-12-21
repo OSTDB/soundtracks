@@ -17570,6 +17570,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astral Chronicles | 124444 | [124444-astral-chronicles.json](./124444-astral-chronicles.json) |
 | Astral Coconut | 235834 | [235834-astral-coconut.json](./235834-astral-coconut.json) |
 | Astral Codec | 336546 | [336546-astral-codec.json](./336546-astral-codec.json) |
+| Astral Core | 437221 | [437221-astral-core.json](./437221-astral-core.json) |
 | Astral Court DX | 368081 | [368081-astral-court-dx.json](./368081-astral-court-dx.json) |
 | Astral Courthouse | 341268 | [341268-astral-courthouse.json](./341268-astral-courthouse.json) |
 | Astral Cube | 158344 | [158344-astral-cube.json](./158344-astral-cube.json) |
