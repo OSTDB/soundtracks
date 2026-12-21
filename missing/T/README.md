@@ -21967,6 +21967,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Those I hate 1 | 356984 | [356984-those-i-hate-1.json](./356984-those-i-hate-1.json) |
 | Those Infernal Girls! | 225744 | [225744-those-infernal-girls.json](./225744-those-infernal-girls.json) |
 | Those Left Behind | 212854 | [212854-those-left-behind.json](./212854-those-left-behind.json) |
+| Those Left Inside | 437480 | [437480-those-left-inside.json](./437480-those-left-inside.json) |
 | Those Nights at Fredbear's | 209295 | [209295-those-nights-at-fredbears.json](./209295-those-nights-at-fredbears.json) |
 | Those Nights at Fredbear's | 382094 | [382094-those-nights-at-fredbears.json](./382094-those-nights-at-fredbears.json) |
 | Those Nights at Fredbear's: Reboot | 209310 | [209310-those-nights-at-fredbears-reboot.json](./209310-those-nights-at-fredbears-reboot.json) |
@@ -36732,6 +36733,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tyrone vs Cops | 191512 | [191512-tyrone-vs-cops.json](./191512-tyrone-vs-cops.json) |
 | Tyrone vs Cops VR | 211909 | [211909-tyrone-vs-cops-vr.json](./211909-tyrone-vs-cops-vr.json) |
 | Tyrone vs. Cops 2 | 372927 | [372927-tyrone-vs-cops-2.json](./372927-tyrone-vs-cops-2.json) |
+| Tyrone vs. Cops: Golden Blicky | 437466 | [437466-tyrone-vs-cops-golden-blicky.json](./437466-tyrone-vs-cops-golden-blicky.json) |
 | Tyroom vs. Typing Gunner | 188499 | [188499-tyroom-vs-typing-gunner.json](./188499-tyroom-vs-typing-gunner.json) |
 | Tyto | 398472 | [398472-tyto.json](./398472-tyto.json) |
 | Tyto Ecology: Alaskan Tundra Ecosystem | 171001 | [171001-tyto-ecology-alaskan-tundra-ecosystem.json](./171001-tyto-ecology-alaskan-tundra-ecosystem.json) |
