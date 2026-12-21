@@ -12084,6 +12084,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bloodmoon | 380024 | [380024-bloodmoon.json](./380024-bloodmoon.json) |
 | BloodMoon | 267484 | [267484-bloodmoon.json](./267484-bloodmoon.json) |
 | Bloodmoon Church | 144129 | [144129-bloodmoon-church.json](./144129-bloodmoon-church.json) |
+| Bloodmoon Forest | 437282 | [437282-bloodmoon-forest.json](./437282-bloodmoon-forest.json) |
 | Bloodmoon Rush | 333152 | [333152-bloodmoon-rush.json](./333152-bloodmoon-rush.json) |
 | Bloodmoon Survivors | 398629 | [398629-bloodmoon-survivors.json](./398629-bloodmoon-survivors.json) |
 | Bloodmoored | 399147 | [399147-bloodmoored.json](./399147-bloodmoored.json) |
@@ -14315,6 +14316,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boot Hill Heroes | 17264 | [17264-boot-hill-heroes.json](./17264-boot-hill-heroes.json) |
 | Boot Hill Heroes 2 | 60561 | [60561-boot-hill-heroes-2.json](./60561-boot-hill-heroes-2.json) |
 | Boot Hill Heroes: The Hangman's Ballad | 18388 | [18388-boot-hill-heroes-the-hangmans-ballad.json](./18388-boot-hill-heroes-the-hangmans-ballad.json) |
+| Boot Loot | 437274 | [437274-boot-loot.json](./437274-boot-loot.json) |
 | Bootèe | 195499 | [195499-bootee.json](./195499-bootee.json) |
 | Booth: A Dystopian Adventure | 138480 | [138480-booth-a-dystopian-adventure.json](./138480-booth-a-dystopian-adventure.json) |
 | Bootleg Alchemist | 390255 | [390255-bootleg-alchemist.json](./390255-bootleg-alchemist.json) |
@@ -16175,6 +16177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brawlhalla: Winter Championship 2018 Pack | 342625 | [342625-brawlhalla-winter-championship-2018-pack.json](./342625-brawlhalla-winter-championship-2018-pack.json) |
 | Brawlhalla: Winter Championship 2024 Pack | 292744 | [292744-brawlhalla-winter-championship-2024-pack.json](./292744-brawlhalla-winter-championship-2024-pack.json) |
 | Brawlin' Sailor | 201288 | [201288-brawlin-sailor.json](./201288-brawlin-sailor.json) |
+| Brawlmancer | 437283 | [437283-brawlmancer.json](./437283-brawlmancer.json) |
 | BrawlMart | 392015 | [392015-brawlmart.json](./392015-brawlmart.json) |
 | Brawlout: Deluxe Edition | 119077 | [119077-brawlout-deluxe-edition.json](./119077-brawlout-deluxe-edition.json) |
 | BrawlQuest | 103637 | [103637-brawlquest.json](./103637-brawlquest.json) |
@@ -16612,6 +16615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brew | 211459 | [211459-brew.json](./211459-brew.json) |
 | Brew & Brawl: Gnomes vs. Dwarves | 140530 | [140530-brew-and-brawl-gnomes-vs-dwarves.json](./140530-brew-and-brawl-gnomes-vs-dwarves.json) |
 | Brew & Dash | 381282 | [381282-brew-and-dash.json](./381282-brew-and-dash.json) |
+| Brew Almighty | 437289 | [437289-brew-almighty.json](./437289-brew-almighty.json) |
 | Brew Besties | 290877 | [290877-brew-besties.json](./290877-brew-besties.json) |
 | Brew in Blizzard | 327658 | [327658-brew-in-blizzard.json](./327658-brew-in-blizzard.json) |
 | Brew or Die | 356999 | [356999-brew-or-die.json](./356999-brew-or-die.json) |
