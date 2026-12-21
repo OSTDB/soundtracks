@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T23:20:53.878Z",
-  "total_soundtracks": 4295,
+  "generated_at": "2026-12-21T23:26:07.287Z",
+  "total_soundtracks": 4297,
   "games": [
     {
       "igdb_id": 292844,
@@ -21483,6 +21483,20 @@
       ]
     },
     {
+      "igdb_id": 399052,
+      "game_name": "Hell Wait",
+      "game_url": "https://ostdb.net/games/hell-wait",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739bea592d590d7dbbc47a522b",
+      "albums": [
+        {
+          "album_name": "HELL WAIT (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/30Z2g09Vk1smaodfbPWVEh",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 7603,
       "game_name": "Hellblade: Senua's Sacrifice",
       "game_url": "https://ostdb.net/games/hellblade-senuas-sacrifice",
@@ -30354,6 +30368,20 @@
           "album_name": "MX vs. ATV Reflex (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4ZqXuXC0ZZOIxIbTrnPhum",
           "apple_music_url": "https://music.apple.com/us/album/mx-vs-atv-reflex-official-soundtrack/1450545468",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 399059,
+      "game_name": "My Beautiful Faraway, Please Don't Be Cruel to Me",
+      "game_url": "https://ostdb.net/games/my-beautiful-faraway-please-dont-be-cruel-to-me",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730b5313457a545566b86ff4ac",
+      "albums": [
+        {
+          "album_name": "My Beautiful Faraway, Please Don't Be Cruel To Me (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/01KO3J2YEPzfFjlfhFfDrb",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
