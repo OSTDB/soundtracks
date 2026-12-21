@@ -102,7 +102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QBob | 342685 | [342685-qbob.json](./342685-qbob.json) |
 | QBob: Remastered | 358309 | [358309-qbob-remastered.json](./358309-qbob-remastered.json) |
 | Qbots | 63548 | [63548-qbots.json](./63548-qbots.json) |
-| QBReader | 404548 | [404548-qbreader.json](./404548-qbreader.json) |
 | QBz | 78079 | [78079-qbz.json](./78079-qbz.json) |
 | QChat | 243510 | [243510-qchat.json](./243510-qchat.json) |
 | Qdice | 232975 | [232975-qdice.json](./232975-qdice.json) |
@@ -1018,7 +1017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queue Simulator | 183629 | [183629-queue-simulator.json](./183629-queue-simulator.json) |
 | Queue Simulator | 276715 | [276715-queue-simulator.json](./276715-queue-simulator.json) |
 | Queued | 256538 | [256538-queued.json](./256538-queued.json) |
-| Queueue | 404162 | [404162-queueue.json](./404162-queueue.json) |
 | Qui Domi | 179092 | [179092-qui-domi.json](./179092-qui-domi.json) |
 | Qui Qui | 282516 | [282516-qui-qui.json](./282516-qui-qui.json) |
 | Qui Veut Gagner Des Millions | 313505 | [313505-qui-veut-gagner-des-millions.json](./313505-qui-veut-gagner-des-millions.json) |
@@ -1366,7 +1364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quo Vadis | 25828 | [25828-quo-vadis.json](./25828-quo-vadis.json) |
 | Quoala | 181475 | [181475-quoala.json](./181475-quoala.json) |
 | Quod | 392690 | [392690-quod.json](./392690-quod.json) |
-| Quod Init Exit IIo | 403558 | [403558-quod-init-exit-iio.json](./403558-quod-init-exit-iio.json) |
 | Quod: Episode 1 | 288185 | [288185-quod-episode-1.json](./288185-quod-episode-1.json) |
 | Quodan: Treachery on the Arheid | 333137 | [333137-quodan-treachery-on-the-arheid.json](./333137-quodan-treachery-on-the-arheid.json) |
 | Quoin | 216380 | [216380-quoin.json](./216380-quoin.json) |
