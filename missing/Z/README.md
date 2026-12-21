@@ -17,12 +17,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z Day Shootout | 240007 | [240007-z-day-shootout.json](./240007-z-day-shootout.json) |
 | Z Day: Hearts of Heroes | 105797 | [105797-z-day-hearts-of-heroes.json](./105797-z-day-hearts-of-heroes.json) |
 | Z Escape | 270462 | [270462-z-escape.json](./270462-z-escape.json) |
-| Z Escape: Balloons And Guns | 404565 | [404565-z-escape-balloons-and-guns.json](./404565-z-escape-balloons-and-guns.json) |
 | Z Escape: Complete Edition | 277911 | [277911-z-escape-complete-edition.json](./277911-z-escape-complete-edition.json) |
-| Z Escape: Fire and Choppers | 404566 | [404566-z-escape-fire-and-choppers.json](./404566-z-escape-fire-and-choppers.json) |
 | Z Escape: Floaty Edition | 300881 | [300881-z-escape-floaty-edition.json](./300881-z-escape-floaty-edition.json) |
 | Z Escape: Laser Edition | 362218 | [362218-z-escape-laser-edition.json](./362218-z-escape-laser-edition.json) |
-| Z Escape: Lasers and Choppers | 404567 | [404567-z-escape-lasers-and-choppers.json](./404567-z-escape-lasers-and-choppers.json) |
 | Z Evil Road | 374886 | [374886-z-evil-road.json](./374886-z-evil-road.json) |
 | Z is for Zombie | 223623 | [223623-z-is-for-zombie.json](./223623-z-is-for-zombie.json) |
 | Z Juice | 311812 | [311812-z-juice.json](./311812-z-juice.json) |
@@ -217,7 +214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Zankor Deluxe Pinball Table | 174389 | [174389-zaccaria-pinball-zankor-deluxe-pinball-table.json](./174389-zaccaria-pinball-zankor-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Zankor Table | 158491 | [158491-zaccaria-pinball-zankor-table.json](./158491-zaccaria-pinball-zankor-table.json) |
 | Zaccaria Pinball: Zombie Invasion | 208455 | [208455-zaccaria-pinball-zombie-invasion.json](./208455-zaccaria-pinball-zombie-invasion.json) |
-| Zaccaria Pinball: Zombie Invasion Mode | 404563 | [404563-zaccaria-pinball-zombie-invasion-mode.json](./404563-zaccaria-pinball-zombie-invasion-mode.json) |
 | Zach-Like | 119788 | [119788-zach-like.json](./119788-zach-like.json) |
 | ZaciSa: Defense of the Crayon Dimensions! | 84971 | [84971-zacisa-defense-of-the-crayon-dimensions.json](./84971-zacisa-defense-of-the-crayon-dimensions.json) |
 | ZaciSa's Last Stand | 84957 | [84957-zacisas-last-stand.json](./84957-zacisas-last-stand.json) |
@@ -264,7 +260,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: KanKen DS | 288658 | [288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json](./288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kyouryoku: Kanken DS Training | 123032 | [123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json](./123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json) |
 | Zàijiàn Duàn Dāo | 395912 | [395912-zaijian-duan-dao.json](./395912-zaijian-duan-dao.json) |
-| Zaijian Eurydice | 403638 | [403638-zaijian-eurydice.json](./403638-zaijian-eurydice.json) |
 | Zaitaku Touhyou System: Spat4-Wide | 37749 | [37749-zaitaku-touhyou-system-spat4-wide.json](./37749-zaitaku-touhyou-system-spat4-wide.json) |
 | Zak | 125835 | [125835-zak.json](./125835-zak.json) |
 | Zak McKracken and the Alien Mindbenders | 106 | [106-zak-mckracken-and-the-alien-mindbenders.json](./106-zak-mckracken-and-the-alien-mindbenders.json) |
@@ -880,7 +875,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenith | 377137 | [377137-zenith.json](./377137-zenith.json) |
 | Zenith | 78723 | [78723-zenith.json](./78723-zenith.json) |
 | Zenith Armada | 312495 | [312495-zenith-armada.json](./312495-zenith-armada.json) |
-| Zenith Drift | 403935 | [403935-zenith-drift.json](./403935-zenith-drift.json) |
 | Zenith Falls | 140481 | [140481-zenith-falls.json](./140481-zenith-falls.json) |
 | Zenith Frontier | 149354 | [149354-zenith-frontier.json](./149354-zenith-frontier.json) |
 | Zenith Heroes | 306371 | [306371-zenith-heroes.json](./306371-zenith-heroes.json) |
@@ -986,7 +980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zerahypt | 47041 | [47041-zerahypt.json](./47041-zerahypt.json) |
 | Zeramida | 274018 | [274018-zeramida.json](./274018-zeramida.json) |
 | Zereoton Hauntings | 360662 | [360662-zereoton-hauntings.json](./360662-zereoton-hauntings.json) |
-| Zereoton Hauntings 2 | 403649 | [403649-zereoton-hauntings-2.json](./403649-zereoton-hauntings-2.json) |
 | Zeri Factory | 393534 | [393534-zeri-factory.json](./393534-zeri-factory.json) |
 | Zeriliah Chronicles | 153924 | [153924-zeriliah-chronicles.json](./153924-zeriliah-chronicles.json) |
 | Zerion 12 | 371506 | [371506-zerion-12.json](./371506-zerion-12.json) |
@@ -1793,21 +1786,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Defense Shelter | 130195 | [130195-zombie-defense-shelter.json](./130195-zombie-defense-shelter.json) |
 | Zombie Defense Squad | 59550 | [59550-zombie-defense-squad.json](./59550-zombie-defense-squad.json) |
 | Zombie Defense Squad 2 | 59549 | [59549-zombie-defense-squad-2.json](./59549-zombie-defense-squad-2.json) |
-| Zombie Defense: Banana | 404557 | [404557-zombie-defense-banana.json](./404557-zombie-defense-banana.json) |
 | Zombie Defense: Breach of the Undead | 392584 | [392584-zombie-defense-breach-of-the-undead.json](./392584-zombie-defense-breach-of-the-undead.json) |
 | Zombie Defense: Commando Edition | 277914 | [277914-zombie-defense-commando-edition.json](./277914-zombie-defense-commando-edition.json) |
 | Zombie Defense: Definitive Edition | 275047 | [275047-zombie-defense-definitive-edition.json](./275047-zombie-defense-definitive-edition.json) |
 | Zombie Defense: Emerald Edition | 400206 | [400206-zombie-defense-emerald-edition.json](./400206-zombie-defense-emerald-edition.json) |
-| Zombie Defense: Flamethrower | 404562 | [404562-zombie-defense-flamethrower.json](./404562-zombie-defense-flamethrower.json) |
 | Zombie Defense: Flaming Edition | 300880 | [300880-zombie-defense-flaming-edition.json](./300880-zombie-defense-flaming-edition.json) |
 | Zombie Defense: Fruity Edition | 320672 | [320672-zombie-defense-fruity-edition.json](./320672-zombie-defense-fruity-edition.json) |
 | Zombie Defense: Jungle Edition | 371432 | [371432-zombie-defense-jungle-edition.json](./371432-zombie-defense-jungle-edition.json) |
-| Zombie Defense: Laser Katana | 404560 | [404560-zombie-defense-laser-katana.json](./404560-zombie-defense-laser-katana.json) |
-| Zombie Defense: Lasergun | 404561 | [404561-zombie-defense-lasergun.json](./404561-zombie-defense-lasergun.json) |
 | Zombie Defense: Perfect Cut Edition | 284932 | [284932-zombie-defense-perfect-cut-edition.json](./284932-zombie-defense-perfect-cut-edition.json) |
 | Zombie Defense: Pew Pew Edition | 306518 | [306518-zombie-defense-pew-pew-edition.json](./306518-zombie-defense-pew-pew-edition.json) |
-| Zombie Defense: Quad Rocket Launcher | 404559 | [404559-zombie-defense-quad-rocket-launcher.json](./404559-zombie-defense-quad-rocket-launcher.json) |
-| Zombie Defense: Thunder Hammer | 404558 | [404558-zombie-defense-thunder-hammer.json](./404558-zombie-defense-thunder-hammer.json) |
 | Zombie Defense: War | 340994 | [340994-zombie-defense-war.json](./340994-zombie-defense-war.json) |
 | Zombie Demolition: Infinite Zombie Shooter | 344558 | [344558-zombie-demolition-infinite-zombie-shooter.json](./344558-zombie-demolition-infinite-zombie-shooter.json) |
 | Zombie Derby | 96622 | [96622-zombie-derby.json](./96622-zombie-derby.json) |
@@ -2382,7 +2369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombrio | 156905 | [156905-zombrio.json](./156905-zombrio.json) |
 | Zombs Royale | 101161 | [101161-zombs-royale.json](./101161-zombs-royale.json) |
 | Zombs.io | 76570 | [76570-zombs-io.json](./76570-zombs-io.json) |
-| Zombuds | 404357 | [404357-zombuds.json](./404357-zombuds.json) |
 | Zombusters | 50804 | [50804-zombusters.json](./50804-zombusters.json) |
 | Zombusters: Enhanced Edition | 184304 | [184304-zombusters-enhanced-edition.json](./184304-zombusters-enhanced-edition.json) |
 | Zombutcher | 379585 | [379585-zombutcher.json](./379585-zombutcher.json) |
@@ -2757,7 +2743,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | zTime (Danger Noodles!) | 31444 | [31444-ztime-danger-noodles.json](./31444-ztime-danger-noodles.json) |
 | Ztime Story | 227162 | [227162-ztime-story.json](./227162-ztime-story.json) |
 | Zu Online | 92730 | [92730-zu-online.json](./92730-zu-online.json) |
-| Zu Xing | 404606 | [404606-zu-xing.json](./404606-zu-xing.json) |
 | Zub | 83382 | [83382-zub.json](./83382-zub.json) |
 | Zubash | 262891 | [262891-zubash.json](./262891-zubash.json) |
 | Zueirama | 110641 | [110641-zueirama.json](./110641-zueirama.json) |
