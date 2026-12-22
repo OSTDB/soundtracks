@@ -1172,7 +1172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jennifer Wilde: Unlikely Revolutionaries | 151177 | [151177-jennifer-wilde-unlikely-revolutionaries.json](./151177-jennifer-wilde-unlikely-revolutionaries.json) |
 | Jennifer's Fragments | 270056 | [270056-jennifers-fragments.json](./270056-jennifers-fragments.json) |
 | Jennifer's Lustful Journey | 340771 | [340771-jennifers-lustful-journey.json](./340771-jennifers-lustful-journey.json) |
-| Jennifer's Nonsensical Christmas Adventure | 399253 | [399253-jennifers-nonsensical-christmas-adventure.json](./399253-jennifers-nonsensical-christmas-adventure.json) |
 | Jenny | 369182 | [369182-jenny.json](./369182-jenny.json) |
 | Jenny LeClue: Detectivu | 21344 | [21344-jenny-leclue-detectivu.json](./21344-jenny-leclue-detectivu.json) |
 | Jenny Lusby: Intergalactic Adventures | 307257 | [307257-jenny-lusby-intergalactic-adventures.json](./307257-jenny-lusby-intergalactic-adventures.json) |
@@ -1469,7 +1468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetpack Joyride Arcade | 228829 | [228829-jetpack-joyride-arcade.json](./228829-jetpack-joyride-arcade.json) |
 | Jetpack Joyride Deluxe | 99802 | [99802-jetpack-joyride-deluxe.json](./99802-jetpack-joyride-deluxe.json) |
 | Jetpack Joyride India Exclusive | 238204 | [238204-jetpack-joyride-india-exclusive.json](./238204-jetpack-joyride-india-exclusive.json) |
-| Jetpack Joyride Racing | 399050 | [399050-jetpack-joyride-racing.json](./399050-jetpack-joyride-racing.json) |
 | Jetpack Joyride: Test Labs | 336326 | [336326-jetpack-joyride-test-labs.json](./336326-jetpack-joyride-test-labs.json) |
 | Jetpack Joyride+ | 228869 | [228869-jetpack-joyride.json](./228869-jetpack-joyride.json) |
 | Jetpack Jump | 119206 | [119206-jetpack-jump.json](./119206-jetpack-jump.json) |
@@ -1507,7 +1505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jetsons: The Computer Game | 15233 | [15233-jetsons-the-computer-game.json](./15233-jetsons-the-computer-game.json) |
 | Jetstrike | 37108 | [37108-jetstrike.json](./37108-jetstrike.json) |
 | Jett Rider | 260657 | [260657-jett-rider.json](./260657-jett-rider.json) |
-| Jett Rider Mini H.E.R.O. | 398965 | [398965-jett-rider-mini-h-e-r-o.json](./398965-jett-rider-mini-h-e-r-o.json) |
 | Jett Rocket | 50722 | [50722-jett-rocket.json](./50722-jett-rocket.json) |
 | Jett Rocket II: The Wrath of Taikai | 63769 | [63769-jett-rocket-ii-the-wrath-of-taikai.json](./63769-jett-rocket-ii-the-wrath-of-taikai.json) |
 | Jett Tailfin Racers | 60759 | [60759-jett-tailfin-racers.json](./60759-jett-tailfin-racers.json) |
@@ -1743,7 +1740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jiangshi x Daoshi: Episode III - Lady Hexers | 170576 | [170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json](./170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json) |
 | Jianling: The Chosen Soul | 327519 | [327519-jianling-the-chosen-soul.json](./327519-jianling-the-chosen-soul.json) |
 | JianLong Mountain in Chongzuo City | 377041 | [377041-jianlong-mountain-in-chongzuo-city.json](./377041-jianlong-mountain-in-chongzuo-city.json) |
-| Jiànpán Xiá | 399176 | [399176-jianpan-xia.json](./399176-jianpan-xia.json) |
 | Jiànxí Sǐshén | 374622 | [374622-jianxi-sishen.json](./374622-jianxi-sishen.json) |
 | Jiànxiá Qíngyuán Èr | 350553 | [350553-jianxia-qingyuan-er.json](./350553-jianxia-qingyuan-er.json) |
 | Jiànxiá Tú | 157674 | [157674-jianxia-tu.json](./157674-jianxia-tu.json) |
@@ -1799,7 +1795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw 360 | 112490 | [112490-jigsaw-360.json](./112490-jigsaw-360.json) |
 | JigSaw Abundance | 147718 | [147718-jigsaw-abundance.json](./147718-jigsaw-abundance.json) |
 | Jigsaw Advent Calendar | 276845 | [276845-jigsaw-advent-calendar.json](./276845-jigsaw-advent-calendar.json) |
-| Jigsaw Art: 100+ Famous Masterpieces | 400070 | [400070-jigsaw-art-100-famous-masterpieces.json](./400070-jigsaw-art-100-famous-masterpieces.json) |
 | Jigsaw Bestiary | 192995 | [192995-jigsaw-bestiary.json](./192995-jigsaw-bestiary.json) |
 | Jigsaw Blocks | 70213 | [70213-jigsaw-blocks.json](./70213-jigsaw-blocks.json) |
 | Jigsaw Boom | 25279 | [25279-jigsaw-boom.json](./25279-jigsaw-boom.json) |
@@ -2030,7 +2025,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw Puzzle: Beach Season 2 | 213316 | [213316-jigsaw-puzzle-beach-season-2.json](./213316-jigsaw-puzzle-beach-season-2.json) |
 | Jigsaw Puzzle: Belgium Through the Lens | 214276 | [214276-jigsaw-puzzle-belgium-through-the-lens.json](./214276-jigsaw-puzzle-belgium-through-the-lens.json) |
 | Jigsaw Puzzle: Best Places | 238993 | [238993-jigsaw-puzzle-best-places.json](./238993-jigsaw-puzzle-best-places.json) |
-| Jigsaw Puzzle: Cozy Fantasy Worlds | 399908 | [399908-jigsaw-puzzle-cozy-fantasy-worlds.json](./399908-jigsaw-puzzle-cozy-fantasy-worlds.json) |
 | Jigsaw Puzzle: Delicious Foods | 282135 | [282135-jigsaw-puzzle-delicious-foods.json](./282135-jigsaw-puzzle-delicious-foods.json) |
 | Jigsaw puzzle: Evolution | 100720 | [100720-jigsaw-puzzle-evolution.json](./100720-jigsaw-puzzle-evolution.json) |
 | Jigsaw Puzzle: Futanari Massage | 286495 | [286495-jigsaw-puzzle-futanari-massage.json](./286495-jigsaw-puzzle-futanari-massage.json) |
@@ -2052,7 +2046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jigsaw Puzzle: Pro Edition - Expansion Pack 8 | 162238 | [162238-jigsaw-puzzle-pro-edition-expansion-pack-8.json](./162238-jigsaw-puzzle-pro-edition-expansion-pack-8.json) |
 | Jigsaw Puzzle: Pro Edition - Expansion Pack 9 | 162234 | [162234-jigsaw-puzzle-pro-edition-expansion-pack-9.json](./162234-jigsaw-puzzle-pro-edition-expansion-pack-9.json) |
 | Jigsaw Puzzle: Swingers Party | 202438 | [202438-jigsaw-puzzle-swingers-party.json](./202438-jigsaw-puzzle-swingers-party.json) |
-| Jigsaw Puzzle: Worlds Beyond | 399646 | [399646-jigsaw-puzzle-worlds-beyond.json](./399646-jigsaw-puzzle-worlds-beyond.json) |
 | Jigsaw Puzzle. Women's Day | 105903 | [105903-jigsaw-puzzle-womens-day.json](./105903-jigsaw-puzzle-womens-day.json) |
 | Jigsaw Puzzles | 357894 | [357894-jigsaw-puzzles.json](./357894-jigsaw-puzzles.json) |
 | Jigsaw Puzzles | 56658 | [56658-jigsaw-puzzles.json](./56658-jigsaw-puzzles.json) |
@@ -2792,7 +2785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JoJo's Bizarre Adventure: Phantom Blood | 37045 | [37045-jojos-bizarre-adventure-phantom-blood.json](./37045-jojos-bizarre-adventure-phantom-blood.json) |
 | JoJo's Bizarre Adventure: Stardust Shooters | 62019 | [62019-jojos-bizarre-adventure-stardust-shooters.json](./62019-jojos-bizarre-adventure-stardust-shooters.json) |
 | Jojo's Bizarre Adventure: The 7th Stand User | 128606 | [128606-jojos-bizarre-adventure-the-7th-stand-user.json](./128606-jojos-bizarre-adventure-the-7th-stand-user.json) |
-| JoJo's Bizarre Hyperdodge Hell!! | 399014 | [399014-jojos-bizarre-hyperdodge-hell.json](./399014-jojos-bizarre-hyperdodge-hell.json) |
 | JoJo's Bizarre RPG: Battle Tendency | 172764 | [172764-jojos-bizarre-rpg-battle-tendency.json](./172764-jojos-bizarre-rpg-battle-tendency.json) |
 | JoJo's Bizarre RPG: Phantom Blood | 172763 | [172763-jojos-bizarre-rpg-phantom-blood.json](./172763-jojos-bizarre-rpg-phantom-blood.json) |
 | JoJo's Diner | 225295 | [225295-jojos-diner.json](./225295-jojos-diner.json) |
@@ -3372,7 +3364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juken Jigoku | 127745 | [127745-juken-jigoku.json](./127745-juken-jigoku.json) |
 | Jukugon | 56830 | [56830-jukugon.json](./56830-jukugon.json) |
 | Julai | 434022 | [434022-julai.json](./434022-julai.json) |
-| Julens Hjältar | 399388 | [399388-julens-hjaltar.json](./399388-julens-hjaltar.json) |
 | Jules | 187368 | [187368-jules.json](./187368-jules.json) |
 | Jules Verne's Journey to the center of the moon | 95908 | [95908-jules-vernes-journey-to-the-center-of-the-moon.json](./95908-jules-vernes-journey-to-the-center-of-the-moon.json) |
 | Jules Verne's Mystery of the Nautilus | 104368 | [104368-jules-vernes-mystery-of-the-nautilus.json](./104368-jules-vernes-mystery-of-the-nautilus.json) |
@@ -3387,7 +3378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Julie's Sweets | 111960 | [111960-julies-sweets.json](./111960-julies-sweets.json) |
 | Juliette's Fashion Empire | 54162 | [54162-juliettes-fashion-empire.json](./54162-juliettes-fashion-empire.json) |
 | Julius Styles: The International | 65732 | [65732-julius-styles-the-international.json](./65732-julius-styles-the-international.json) |
-| Julkalender med Kosmos & Co | 399391 | [399391-julkalender-med-kosmos-and-co.json](./399391-julkalender-med-kosmos-and-co.json) |
 | July | 200946 | [200946-july.json](./200946-july.json) |
 | July | 62243 | [62243-july.json](./62243-july.json) |
 | July 4th, 1976 | 348976 | [348976-july-4th-1976.json](./348976-july-4th-1976.json) |
@@ -3835,7 +3825,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumpwad | 228063 | [228063-jumpwad.json](./228063-jumpwad.json) |
 | JumpWheel | 64068 | [64068-jumpwheel.json](./64068-jumpwheel.json) |
 | Jumpy | 250127 | [250127-jumpy.json](./250127-jumpy.json) |
-| Jumpy | 399327 | [399327-jumpy.json](./399327-jumpy.json) |
 | Jumpy 1D: Christmas Edition | 273950 | [273950-jumpy-1d-christmas-edition.json](./273950-jumpy-1d-christmas-edition.json) |
 | Jumpy Ball Happy Fun Time | 371302 | [371302-jumpy-ball-happy-fun-time.json](./371302-jumpy-ball-happy-fun-time.json) |
 | Jumpy Bunny | 307309 | [307309-jumpy-bunny.json](./307309-jumpy-bunny.json) |
@@ -4592,7 +4581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Justice Monsters Five | 122572 | [122572-justice-monsters-five.json](./122572-justice-monsters-five.json) |
 | Justice Ninja Casey | 326645 | [326645-justice-ninja-casey.json](./326645-justice-ninja-casey.json) |
 | Justice Online | 104711 | [104711-justice-online.json](./104711-justice-online.json) |
-| Justice Project | 398968 | [398968-justice-project.json](./398968-justice-project.json) |
 | Justice Royale | 100525 | [100525-justice-royale.json](./100525-justice-royale.json) |
 | Justice Seeker: Unsafe Data | 236772 | [236772-justice-seeker-unsafe-data.json](./236772-justice-seeker-unsafe-data.json) |
 | Justice Strikes | 129017 | [129017-justice-strikes.json](./129017-justice-strikes.json) |
