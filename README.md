@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,312" src="https://img.shields.io/badge/soundtracks-4%2C312-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,829" src="https://img.shields.io/badge/games-3%2C829-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 345,060" src="https://img.shields.io/badge/missing-345%2C060-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 344,068" src="https://img.shields.io/badge/missing-344%2C068-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-last-show"><img src="https://i.scdn.co/image/ab67616d0000b27333dd06a7ff997677d457fa7f" width="120" height="120" alt="" /></a><br /><sub><b>The Last Show</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hell-wait"><img src="https://i.scdn.co/image/ab67616d0000b2739bea592d590d7dbbc47a522b" width="120" height="120" alt="" /></a><br /><sub><b>Hell Wait</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/my-beautiful-faraway-please-dont-be-cruel-to-me"><img src="https://i.scdn.co/image/ab67616d0000b2730b5313457a545566b86ff4ac" width="120" height="120" alt="" /></a><br /><sub><b>My Beautiful Faraway, Please Don't Be Cruel to Me</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/reshine"><img src="https://i.scdn.co/image/ab67616d0000b27387143a3d686fc813fc4fc0b9" width="120" height="120" alt="" /></a><br /><sub><b>Reshine</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearts-of-iron-iv-peace-for-our-time"><img src="https://i.scdn.co/image/ab67616d0000b273395f344f5cb6742ae0f0d9a2" width="120" height="120" alt="" /></a><br /><sub><b>Hearts of Iron IV: Peace for Our Time</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/jotunnslayer-hordes-of-hel-conan"><img src="https://i.scdn.co/image/ab67616d0000b2732c92fa8b6f0d585554c0932e" width="120" height="120" alt="" /></a><br /><sub><b>Jotunnslayer: Hordes of Hel - Conan</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/home-invader"><img src="https://i.scdn.co/image/ab67616d0000b273e9250e376d5a810da6d2c9f1" width="120" height="120" alt="" /></a><br /><sub><b>Home Invader</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ufo-50-nonograms"><img src="https://i.scdn.co/image/ab67616d0000b273068213ecc5659b8492ec796c" width="120" height="120" alt="" /></a><br /><sub><b>UFO 50 Nonograms</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/risk-of-rain-2-hallowed-concepts"><img src="https://i.scdn.co/image/ab67616d0000b2739957d6cae31bcb1e8488580b" width="120" height="120" alt="" /></a><br /><sub><b>Risk of Rain 2: Hallowed Concepts</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/vals-adventures-at-scure-manor"><img src="https://i.scdn.co/image/ab67616d0000b273d200ca60cfae89928ff90ae6" width="120" height="120" alt="" /></a><br /><sub><b>Val's Adventures at Scure Manor</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/under-the-heavens"><img src="https://i.scdn.co/image/ab67616d0000b273c5b3a7f847cfbe728d7030e1" width="120" height="120" alt="" /></a><br /><sub><b>Under the Heavens</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/killnetic"><img src="https://i.scdn.co/image/ab67616d0000b273c67108ce289d278d876292f3" width="120" height="120" alt="" /></a><br /><sub><b>Killnetic</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/punch-upon-a-time"><img src="https://i.scdn.co/image/ab67616d0000b273e60ddc1046037f9431d34175" width="120" height="120" alt="" /></a><br /><sub><b>Punch Upon a Time</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/one-more-delve"><img src="https://i.scdn.co/image/ab67616d0000b273b605ceae0bf68eddb3f47837" width="120" height="120" alt="" /></a><br /><sub><b>One More Delve</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/veritas-tales-witch-of-the-dark-castle"><img src="https://i.scdn.co/image/ab67616d0000b2737f4416cf8eb3f5a2b85f2eb1" width="120" height="120" alt="" /></a><br /><sub><b>Veritas Tales: Witch of the Dark Castle</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/canvas-of-thoughts"><img src="https://i.scdn.co/image/ab67616d0000b27316284095e9ae575f14260c00" width="120" height="120" alt="" /></a><br /><sub><b>Canvas of Thoughts</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mio-memories-in-orbit"><img src="https://i.scdn.co/image/ab67616d0000b273adacd2c69aabd53c50edd68a" width="120" height="120" alt="" /></a><br /><sub><b>MIO: Memories in Orbit</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/stitchlings"><img src="https://i.scdn.co/image/ab67616d0000b2735df46c76510f27c50a4dbb01" width="120" height="120" alt="" /></a><br /><sub><b>Stitchlings</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/copycat"><img src="https://i.scdn.co/image/ab67616d0000b27326ba44df40ccbcdfbff2826f" width="120" height="120" alt="" /></a><br /><sub><b>Copycat</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/youre-nuts"><img src="https://i.scdn.co/image/ab67616d0000b2734398421b5fa1bf022234b403" width="120" height="120" alt="" /></a><br /><sub><b>You're Nuts!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/planted"><img src="https://i.scdn.co/image/ab67616d0000b273a9a2d2dbc4a0ea37da05fe3b" width="120" height="120" alt="" /></a><br /><sub><b>Planted!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mini-ninjas"><img src="https://i.scdn.co/image/ab67616d0000b27327ff72af08ece0c2d5d0ccf1" width="120" height="120" alt="" /></a><br /><sub><b>Mini Ninjas</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hellevator"><img src="https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6" width="120" height="120" alt="" /></a><br /><sub><b>Hellevator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kalanoro"><img src="https://i.scdn.co/image/ab67616d0000b2736c21f2973b628eec4e6be3a2" width="120" height="120" alt="" /></a><br /><sub><b>Kalanoro</b></sub></td>
 </tr>
 </table>
 
@@ -55,9 +55,9 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 3 | **Don't Starve Together** | [🔎 Find on Spotify](https://open.spotify.com/search/Don't%20Starve%20Together%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/17832-dont-starve-together.json) |
 | 4 | **BioShock Remastered** | [🔎 Find on Spotify](https://open.spotify.com/search/BioShock%20Remastered%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/B/34293-bioshock-remastered.json) |
 | 5 | **Heroes of Might and Magic V** | [🔎 Find on Spotify](https://open.spotify.com/search/Heroes%20of%20Might%20and%20Magic%20V%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/H/370-heroes-of-might-and-magic-v.json) |
-| 6 | **Call of Duty: Modern Warfare Remastered** | [🔎 Find on Spotify](https://open.spotify.com/search/Call%20of%20Duty%3A%20Modern%20Warfare%20Remastered%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/24920-call-of-duty-modern-warfare-remastered.json) |
-| 7 | **Need for Speed** | [🔎 Find on Spotify](https://open.spotify.com/search/Need%20for%20Speed%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/N/10965-need-for-speed.json) |
-| 8 | **Torchlight** | [🔎 Find on Spotify](https://open.spotify.com/search/Torchlight%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/2480-torchlight.json) |
+| 6 | **Need for Speed** | [🔎 Find on Spotify](https://open.spotify.com/search/Need%20for%20Speed%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/N/10965-need-for-speed.json) |
+| 7 | **Torchlight** | [🔎 Find on Spotify](https://open.spotify.com/search/Torchlight%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/2480-torchlight.json) |
+| 8 | **Call of Duty: Modern Warfare Remastered** | [🔎 Find on Spotify](https://open.spotify.com/search/Call%20of%20Duty%3A%20Modern%20Warfare%20Remastered%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/24920-call-of-duty-modern-warfare-remastered.json) |
 | 9 | **Europa Universalis IV** | [🔎 Find on Spotify](https://open.spotify.com/search/Europa%20Universalis%20IV%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/E/1904-europa-universalis-iv.json) |
 | 10 | **Sid Meier's Civilization** | [🔎 Find on Spotify](https://open.spotify.com/search/Sid%20Meier's%20Civilization%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/S/902-sid-meiers-civilization.json) |
 | 11 | **Divinity: Original Sin** | [🔎 Find on Spotify](https://open.spotify.com/search/Divinity%3A%20Original%20Sin%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/5082-divinity-original-sin.json) |
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (345,060 games).
+More in **[missing/](missing/README.md)** (344,068 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,312 soundtracks &middot; last updated 2026-12-22T06:35:49.841Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,312 soundtracks &middot; last updated 2026-12-22T06:41:08.905Z</sub>
