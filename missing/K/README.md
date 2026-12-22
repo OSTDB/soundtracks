@@ -521,6 +521,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kalling Kingdom | 130731 | [130731-kalling-kingdom.json](./130731-kalling-kingdom.json) |
 | Kallio | 337873 | [337873-kallio.json](./337873-kallio.json) |
 | Kalma | 349470 | [349470-kalma.json](./349470-kalma.json) |
+| Kalmareth: Rune Duel VR | 437864 | [437864-kalmareth-rune-duel-vr.json](./437864-kalmareth-rune-duel-vr.json) |
 | Kalonline | 32613 | [32613-kalonline.json](./32613-kalonline.json) |
 | Kalpa | 170466 | [170466-kalpa.json](./170466-kalpa.json) |
 | Kalpa of Sword | 328925 | [328925-kalpa-of-sword.json](./328925-kalpa-of-sword.json) |
