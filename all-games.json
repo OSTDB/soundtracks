@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T18:35:57.188Z",
-  "total_soundtracks": 4323,
+  "generated_at": "2026-12-22T19:15:57.704Z",
+  "total_soundtracks": 4324,
   "games": [
     {
       "igdb_id": 292844,
@@ -27354,6 +27354,20 @@
           "album_name": "Lunistice (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5dE3Q95MZnVi8JV8mLelbs",
           "apple_music_url": "https://music.apple.com/us/album/lunistice-original-game-soundtrack/1652622005",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 395423,
+      "game_name": "Lured In",
+      "game_url": "https://ostdb.net/games/lured-in",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738527598828f198f36ceea27f",
+      "albums": [
+        {
+          "album_name": "Lured In (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0mTCsmmkxmJldTXXVfuMr0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
