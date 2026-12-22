@@ -803,7 +803,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Japanese Goblins | 220871 | [220871-japanese-goblins.json](./220871-japanese-goblins.json) |
 | Japanese Hiragana & Katakana Review DS | 342834 | [342834-japanese-hiragana-and-katakana-review-ds.json](./342834-japanese-hiragana-and-katakana-review-ds.json) |
 | Japanese House Exploration | 308893 | [308893-japanese-house-exploration.json](./308893-japanese-house-exploration.json) |
-| Japanese Jello | 396169 | [396169-japanese-jello.json](./396169-japanese-jello.json) |
 | Japanese Level Design Collab | 381999 | [381999-japanese-level-design-collab.json](./381999-japanese-level-design-collab.json) |
 | Japanese Love | 349864 | [349864-japanese-love.json](./349864-japanese-love.json) |
 | Japanese Mah-jongg | 100711 | [100711-japanese-mah-jongg.json](./100711-japanese-mah-jongg.json) |
@@ -1306,7 +1305,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jesus Puzzle | 109801 | [109801-jesus-puzzle.json](./109801-jesus-puzzle.json) |
 | Jesus Sacred Heart | 392792 | [392792-jesus-sacred-heart.json](./392792-jesus-sacred-heart.json) |
 | Jesus Simulator | 387742 | [387742-jesus-simulator.json](./387742-jesus-simulator.json) |
-| Jesus Take The Wheel | 395914 | [395914-jesus-take-the-wheel.json](./395914-jesus-take-the-wheel.json) |
 | Jesus vs. Muhammad | 100530 | [100530-jesus-vs-muhammad.json](./100530-jesus-vs-muhammad.json) |
 | Jesús y Compañía | 323069 | [323069-jesus-y-compania.json](./323069-jesus-y-compania.json) |
 | JESUS: Kyoufu no Bio Monster | 48452 | [48452-jesus-kyoufu-no-bio-monster.json](./48452-jesus-kyoufu-no-bio-monster.json) |
@@ -1727,7 +1725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jianghu Simulator | 194062 | [194062-jianghu-simulator.json](./194062-jianghu-simulator.json) |
 | Jianghu Survivor | 230589 | [230589-jianghu-survivor.json](./230589-jianghu-survivor.json) |
 | Jiānghú Xíng | 154763 | [154763-jianghu-xing.json](./154763-jianghu-xing.json) |
-| Jiānghú Yúshēng: Yuánqǐ | 395753 | [395753-jianghu-yusheng-yuanqi.json](./395753-jianghu-yusheng-yuanqi.json) |
 | Jiangshi x Daoshi | 135880 | [135880-jiangshi-x-daoshi.json](./135880-jiangshi-x-daoshi.json) |
 | Jiangshi x Daoshi: Episode III - Lady Hexers | 170576 | [170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json](./170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json) |
 | Jianling: The Chosen Soul | 327519 | [327519-jianling-the-chosen-soul.json](./327519-jianling-the-chosen-soul.json) |
@@ -2335,7 +2332,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jinx | 22223 | [22223-jinx.json](./22223-jinx.json) |
 | Jinx | 369191 | [369191-jinx.json](./369191-jinx.json) |
 | Jinx & Minx's Tower Escape | 197824 | [197824-jinx-and-minxs-tower-escape.json](./197824-jinx-and-minxs-tower-escape.json) |
-| Jinx 2 1/2: Portal Peril | 395943 | [395943-jinx-2-1-2-portal-peril.json](./395943-jinx-2-1-2-portal-peril.json) |
 | Jinx 2: Miracle in the 34th Dimension | 191303 | [191303-jinx-2-miracle-in-the-34th-dimension.json](./191303-jinx-2-miracle-in-the-34th-dimension.json) |
 | Jinx 3: Escape From Area Fitty-Two | 383493 | [383493-jinx-3-escape-from-area-fitty-two.json](./383493-jinx-3-escape-from-area-fitty-two.json) |
 | Jinx: A Dark and Stormy Night | 186143 | [186143-jinx-a-dark-and-stormy-night.json](./186143-jinx-a-dark-and-stormy-night.json) |
@@ -2917,7 +2913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Josou Gal Bitch Gakuen: Half Musume Judy no Yuuwaku | 59049 | [59049-josou-gal-bitch-gakuen-half-musume-judy-no-yuuwaku.json](./59049-josou-gal-bitch-gakuen-half-musume-judy-no-yuuwaku.json) |
 | Josou Shite Onnayu ni Sennyuu Shiyou to Shitara, Machigaete Haitta Otokoyu ga Hattenba Datta Ken | 57877 | [57877-josou-shite-onnayu-ni-sennyuu-shiyou-to-shitara-machigaete-haitta-otokoyu-ga-hattenba-datta-ken.json](./57877-josou-shite-onnayu-ni-sennyuu-shiyou-to-shitara-machigaete-haitta-otokoyu-ga-hattenba-datta-ken.json) |
 | JosPlays' Escape: GameJam April 2024 | 303597 | [303597-josplays-escape-gamejam-april-2024.json](./303597-josplays-escape-gamejam-april-2024.json) |
-| Jostle Bastard | 395616 | [395616-jostle-bastard.json](./395616-jostle-bastard.json) |
 | Joth Fading | 372726 | [372726-joth-fading.json](./372726-joth-fading.json) |
 | Jottobots | 64245 | [64245-jottobots.json](./64245-jottobots.json) |
 | Jotun: Valhalla Edition | 14147 | [14147-jotun-valhalla-edition.json](./14147-jotun-valhalla-edition.json) |
@@ -3477,7 +3472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump Heroes | 290726 | [290726-jump-heroes.json](./290726-jump-heroes.json) |
 | Jump Higher | 310883 | [310883-jump-higher.json](./310883-jump-higher.json) |
 | Jump If You Can! | 193227 | [193227-jump-if-you-can.json](./193227-jump-if-you-can.json) |
-| Jump into the New Year | 395645 | [395645-jump-into-the-new-year.json](./395645-jump-into-the-new-year.json) |
 | Jump into the Plane | 174703 | [174703-jump-into-the-plane.json](./174703-jump-into-the-plane.json) |
 | Jump It Up | 334410 | [334410-jump-it-up.json](./334410-jump-it-up.json) |
 | Jump Jack | 85863 | [85863-jump-jack.json](./85863-jump-jack.json) |
@@ -3742,7 +3736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumps VR | 156041 | [156041-jumps-vr.json](./156041-jumps-vr.json) |
 | Jumpscare Simulator | 337568 | [337568-jumpscare-simulator.json](./337568-jumpscare-simulator.json) |
 | Jumpscare Slayer | 348470 | [348470-jumpscare-slayer.json](./348470-jumpscare-slayer.json) |
-| Jumpscare Storey Loop | 395757 | [395757-jumpscare-storey-loop.json](./395757-jumpscare-storey-loop.json) |
 | Jumpscare to Live | 374715 | [374715-jumpscare-to-live.json](./374715-jumpscare-to-live.json) |
 | JumpSky | 74472 | [74472-jumpsky.json](./74472-jumpsky.json) |
 | JumpStart 1st Grade | 176011 | [176011-jumpstart-1st-grade.json](./176011-jumpstart-1st-grade.json) |
