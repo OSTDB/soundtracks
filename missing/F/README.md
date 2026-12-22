@@ -3767,6 +3767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fear Effect: Inferno | 91675 | [91675-fear-effect-inferno.json](./91675-fear-effect-inferno.json) |
 | Fear Effect: Reinvented | 55026 | [55026-fear-effect-reinvented.json](./55026-fear-effect-reinvented.json) |
 | Fear Effect: Sedna - Collector's Edition | 124813 | [124813-fear-effect-sedna-collectors-edition.json](./124813-fear-effect-sedna-collectors-edition.json) |
+| Fear Evil Horror: Underworld Fighter | 437128 | [437128-fear-evil-horror-underworld-fighter.json](./437128-fear-evil-horror-underworld-fighter.json) |
 | Fear FA 98 | 332915 | [332915-fear-fa-98.json](./332915-fear-fa-98.json) |
 | Fear For Freedom | 56640 | [56640-fear-for-freedom.json](./56640-fear-for-freedom.json) |
 | Fear for Sale: City of the Past | 140250 | [140250-fear-for-sale-city-of-the-past.json](./140250-fear-for-sale-city-of-the-past.json) |
@@ -9883,6 +9884,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Football Club Management 2023 | 214062 | [214062-football-club-management-2023.json](./214062-football-club-management-2023.json) |
 | Football Club Simulator - FCS | 36247 | [36247-football-club-simulator-fcs.json](./36247-football-club-simulator-fcs.json) |
 | Football Clubs | 306056 | [306056-football-clubs.json](./306056-football-clubs.json) |
+| Football Coach Life Simulator | 437169 | [437169-football-coach-life-simulator.json](./437169-football-coach-life-simulator.json) |
 | Football Coach the Game 2022 | 167482 | [167482-football-coach-the-game-2022.json](./167482-football-coach-the-game-2022.json) |
 | Football Coach: College Dynasty | 219314 | [219314-football-coach-college-dynasty.json](./219314-football-coach-college-dynasty.json) |
 | Football Commissioner | 436452 | [436452-football-commissioner.json](./436452-football-commissioner.json) |
