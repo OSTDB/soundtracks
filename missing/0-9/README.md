@@ -2114,7 +2114,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2901 Freelancer | 198139 | [198139-2901-freelancer.json](./198139-2901-freelancer.json) |
 | 2945VR | 171733 | [171733-2945vr.json](./171733-2945vr.json) |
 | 2999 Game Kids | 209723 | [209723-2999-game-kids.json](./209723-2999-game-kids.json) |
-| 2AM Truck Stop | 396273 | [396273-2am-truck-stop.json](./396273-2am-truck-stop.json) |
 | 2BBee | 261789 | [261789-2bbee.json](./261789-2bbee.json) |
 | 2D Baseball Duel | 146064 | [146064-2d-baseball-duel.json](./146064-2d-baseball-duel.json) |
 | 2D Brick Breaker Game Remastered | 368060 | [368060-2d-brick-breaker-game-remastered.json](./368060-2d-brick-breaker-game-remastered.json) |
@@ -2176,7 +2175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2nd Obakeidoro! Fest Bundle | 328985 | [328985-2nd-obakeidoro-fest-bundle.json](./328985-2nd-obakeidoro-fest-bundle.json) |
 | 2nd Shot | 358084 | [358084-2nd-shot.json](./358084-2nd-shot.json) |
 | 2nd Space | 2362 | [2362-2nd-space.json](./2362-2nd-space.json) |
-| 2Pac Man | 396182 | [396182-2pac-man.json](./396182-2pac-man.json) |
 | 2Person | 371759 | [371759-2person.json](./371759-2person.json) |
 | 2Pupp | 203862 | [203862-2pupp.json](./203862-2pupp.json) |
 | 2Puzzle It: Fantasy | 84585 | [84585-2puzzle-it-fantasy.json](./84585-2puzzle-it-fantasy.json) |
@@ -2946,7 +2944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4 Moohrhuhn Teile | 282438 | [282438-4-moohrhuhn-teile.json](./282438-4-moohrhuhn-teile.json) |
 | 4 of Clubs | 308270 | [308270-4-of-clubs.json](./308270-4-of-clubs.json) |
 | 4 Pak All Action | 80748 | [80748-4-pak-all-action.json](./80748-4-pak-all-action.json) |
-| 4 Penny Coffins | 396126 | [396126-4-penny-coffins.json](./396126-4-penny-coffins.json) |
 | 4 Pics 1 Word | 63105 | [63105-4-pics-1-word.json](./63105-4-pics-1-word.json) |
 | 4 Pics 1 Word Quiz | 103685 | [103685-4-pics-1-word-quiz.json](./103685-4-pics-1-word-quiz.json) |
 | 4 Pics Heroes and Villains | 107184 | [107184-4-pics-heroes-and-villains.json](./107184-4-pics-heroes-and-villains.json) |
