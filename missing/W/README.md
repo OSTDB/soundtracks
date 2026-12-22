@@ -2939,6 +2939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wayward Sky | 24878 | [24878-wayward-sky.json](./24878-wayward-sky.json) |
 | Wayward Souls: Curse of Shadow | 19270 | [19270-wayward-souls-curse-of-shadow.json](./19270-wayward-souls-curse-of-shadow.json) |
 | Wayward Tide | 94066 | [94066-wayward-tide.json](./94066-wayward-tide.json) |
+| Wayward Valley | 437748 | [437748-wayward-valley.json](./437748-wayward-valley.json) |
 | WaywaY | 76925 | [76925-wayway.json](./76925-wayway.json) |
 | Wazamonogatari | 436379 | [436379-wazamonogatari.json](./436379-wazamonogatari.json) |
 | Waznk Zahb | 320275 | [320275-waznk-zahb.json](./320275-waznk-zahb.json) |
@@ -6673,6 +6674,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wish Upon a Cat | 356718 | [356718-wish-upon-a-cat.json](./356718-wish-upon-a-cat.json) |
 | Wish Upon a Llama | 258962 | [258962-wish-upon-a-llama.json](./258962-wish-upon-a-llama.json) |
 | Wish Us Luck | 251788 | [251788-wish-us-luck.json](./251788-wish-us-luck.json) |
+| Wish Witch | 437717 | [437717-wish-witch.json](./437717-wish-witch.json) |
 | Wish World | 197546 | [197546-wish-world.json](./197546-wish-world.json) |
 | Wish You Happiness | 310043 | [310043-wish-you-happiness.json](./310043-wish-you-happiness.json) |
 | Wish: Paradise High | 159968 | [159968-wish-paradise-high.json](./159968-wish-paradise-high.json) |
@@ -8005,6 +8007,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Fire | 104310 | [104310-word-fire.json](./104310-word-fire.json) |
 | Word Flyer | 367714 | [367714-word-flyer.json](./367714-word-flyer.json) |
 | Word Forward | 58298 | [58298-word-forward.json](./58298-word-forward.json) |
+| Word Gambits | 437762 | [437762-word-gambits.json](./437762-word-gambits.json) |
 | Word Game | 161224 | [161224-word-game.json](./161224-word-game.json) |
 | Word Game | 88428 | [88428-word-game.json](./88428-word-game.json) |
 | Word Game World | 339961 | [339961-word-game-world.json](./339961-word-game-world.json) |
@@ -8168,6 +8171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Word Vs Picture | 232478 | [232478-word-vs-picture.json](./232478-word-vs-picture.json) |
 | Word Waddle | 97196 | [97196-word-waddle.json](./97196-word-waddle.json) |
 | Word Waffle - Word Swipe Game | 107048 | [107048-word-waffle-word-swipe-game.json](./107048-word-waffle-word-swipe-game.json) |
+| Word War | 437742 | [437742-word-war.json](./437742-word-war.json) |
 | Word War Vi | 242591 | [242591-word-war-vi.json](./242591-word-war-vi.json) |
 | Word Warp | 377139 | [377139-word-warp.json](./377139-word-warp.json) |
 | Word Warp: Animal Edition | 396222 | [396222-word-warp-animal-edition.json](./396222-word-warp-animal-edition.json) |
