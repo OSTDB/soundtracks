@@ -414,7 +414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kajun's Lucid Room | 309566 | [309566-kajuns-lucid-room.json](./309566-kajuns-lucid-room.json) |
 | Kakapo-Go! | 112277 | [112277-kakapo-go.json](./112277-kakapo-go.json) |
 | Kakefu-kun no Jump Tengoku Speed Jigoku | 215129 | [215129-kakefu-kun-no-jump-tengoku-speed-jigoku.json](./215129-kakefu-kun-no-jump-tengoku-speed-jigoku.json) |
-| Kakegae no Nai Kimi he | 396471 | [396471-kakegae-no-nai-kimi-he.json](./396471-kakegae-no-nai-kimi-he.json) |
 | Kakegurui All In | 395906 | [395906-kakegurui-all-in.json](./395906-kakegurui-all-in.json) |
 | Kakegurui Cheating Allowed | 220311 | [220311-kakegurui-cheating-allowed.json](./220311-kakegurui-cheating-allowed.json) |
 | Kakegurui: Cheating Allowed | 123672 | [123672-kakegurui-cheating-allowed.json](./123672-kakegurui-cheating-allowed.json) |
@@ -675,7 +674,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kamikazo VR | 82142 | [82142-kamikazo-vr.json](./82142-kamikazo-vr.json) |
 | Kamikomori | 358504 | [358504-kamikomori.json](./358504-kamikomori.json) |
 | Kamikuishiki-mura Monogatari | 130768 | [130768-kamikuishiki-mura-monogatari.json](./130768-kamikuishiki-mura-monogatari.json) |
-| Kamikura Hina no Himitsu: Gohoubi ha Watashi no Karada | 396484 | [396484-kamikura-hina-no-himitsu-gohoubi-ha-watashi-no-karada.json](./396484-kamikura-hina-no-himitsu-gohoubi-ha-watashi-no-karada.json) |
 | Kamile VR | 121527 | [121527-kamile-vr.json](./121527-kamile-vr.json) |
 | Kamilia | 336672 | [336672-kamilia.json](./336672-kamilia.json) |
 | Kaminari | 371796 | [371796-kaminari.json](./371796-kaminari.json) |
@@ -783,7 +781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kane's Plight | 384415 | [384415-kanes-plight.json](./384415-kanes-plight.json) |
 | Kane's Shadow | 133169 | [133169-kanes-shadow.json](./133169-kanes-shadow.json) |
 | Kanenone Dynatic: Green Green | 294727 | [294727-kanenone-dynatic-green-green.json](./294727-kanenone-dynatic-green-green.json) |
-| Kang | 396587 | [396587-kang.json](./396587-kang.json) |
 | Kang Fu | 37109 | [37109-kang-fu.json](./37109-kang-fu.json) |
 | Kang's Adventures: The Escape | 163744 | [163744-kangs-adventures-the-escape.json](./163744-kangs-adventures-the-escape.json) |
 | Kangaroo | 12310 | [12310-kangaroo.json](./12310-kangaroo.json) |
@@ -846,7 +843,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kanojo ha Boku ni Kietehoshii | 221588 | [221588-kanojo-ha-boku-ni-kietehoshii.json](./221588-kanojo-ha-boku-ni-kietehoshii.json) |
 | Kanojo ha Ira-ira Jirai Girl | 251613 | [251613-kanojo-ha-ira-ira-jirai-girl.json](./251613-kanojo-ha-ira-ira-jirai-girl.json) |
 | Kanojo ha Sensei no Model | 97697 | [97697-kanojo-ha-sensei-no-model.json](./97697-kanojo-ha-sensei-no-model.json) |
-| Kanojo ha Toki no Neji wo Gyakumuki ni Mawashita | 396627 | [396627-kanojo-ha-toki-no-neji-wo-gyakumuki-ni-mawashita.json](./396627-kanojo-ha-toki-no-neji-wo-gyakumuki-ni-mawashita.json) |
 | Kanojo no Negau Koto. Boku no Omou Koto | 112528 | [112528-kanojo-no-negau-koto-boku-no-omou-koto.json](./112528-kanojo-no-negau-koto-boku-no-omou-koto.json) |
 | Kanojo no Seiiki | 59879 | [59879-kanojo-no-seiiki.json](./59879-kanojo-no-seiiki.json) |
 | Kanojo no Shinyuu ni Karada de Yuuwaku Sareru Himitsu no Kankei | 436075 | [436075-kanojo-no-shinyuu-ni-karada-de-yuuwaku-sareru-himitsu-no-kankei.json](./436075-kanojo-no-shinyuu-ni-karada-de-yuuwaku-sareru-himitsu-no-kankei.json) |
@@ -883,7 +879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kanuchi: Futatsu No Tsubasa | 56765 | [56765-kanuchi-futatsu-no-tsubasa.json](./56765-kanuchi-futatsu-no-tsubasa.json) |
 | Kanuchi: Kuroki Tsubasa no Shou | 218646 | [218646-kanuchi-kuroki-tsubasa-no-shou.json](./218646-kanuchi-kuroki-tsubasa-no-shou.json) |
 | Kanuchi: Shiroki Tsubasa no Shou | 218643 | [218643-kanuchi-shiroki-tsubasa-no-shou.json](./218643-kanuchi-shiroki-tsubasa-no-shou.json) |
-| Kanun 1919 | 396567 | [396567-kanun-1919.json](./396567-kanun-1919.json) |
 | Kanye Quest 3030 | 63104 | [63104-kanye-quest-3030.json](./63104-kanye-quest-3030.json) |
 | Kanye Zone | 274745 | [274745-kanye-zone.json](./274745-kanye-zone.json) |
 | Kanyu: Sword Tomb | 224033 | [224033-kanyu-sword-tomb.json](./224033-kanyu-sword-tomb.json) |
@@ -927,7 +922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kapital13 | 199299 | [199299-kapital13.json](./199299-kapital13.json) |
 | Kapitan Pronin: Odin protiv vseh | 202199 | [202199-kapitan-pronin-odin-protiv-vseh.json](./202199-kapitan-pronin-odin-protiv-vseh.json) |
 | Kaplow! | 435540 | [435540-kaplow.json](./435540-kaplow.json) |
-| Kaporanga | 396454 | [396454-kaporanga.json](./396454-kaporanga.json) |
 | Kapow Pets | 211367 | [211367-kapow-pets.json](./211367-kapow-pets.json) |
 | Kappa Kanji Adventure | 263803 | [263803-kappa-kanji-adventure.json](./263803-kappa-kanji-adventure.json) |
 | Kappa Nittori-chan | 205790 | [205790-kappa-nittori-chan.json](./205790-kappa-nittori-chan.json) |
@@ -1322,7 +1316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Katawa Crash | 251077 | [251077-katawa-crash.json](./251077-katawa-crash.json) |
 | Katawa Shoujo | 310603 | [310603-katawa-shoujo.json](./310603-katawa-shoujo.json) |
 | Katawa Shoujo | 9648 | [9648-katawa-shoujo.json](./9648-katawa-shoujo.json) |
-| KatchFoundry | 397209 | [397209-katchfoundry.json](./397209-katchfoundry.json) |
 | Kate | 253159 | [253159-kate.json](./253159-kate.json) |
 | Kate Don't Wait | 180018 | [180018-kate-dont-wait.json](./180018-kate-dont-wait.json) |
 | Kate Goes to Wildflower Grove | 177415 | [177415-kate-goes-to-wildflower-grove.json](./177415-kate-goes-to-wildflower-grove.json) |
@@ -1550,7 +1543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kazekao | 340786 | [340786-kazekao.json](./340786-kazekao.json) |
 | Kazoe Meshi | 258953 | [258953-kazoe-meshi.json](./258953-kazoe-meshi.json) |
 | Kazoete | 130030 | [130030-kazoete.json](./130030-kazoete.json) |
-| Kazoku Gokko | 396474 | [396474-kazoku-gokko.json](./396474-kazoku-gokko.json) |
 | Kazoku Keikaku | 56773 | [56773-kazoku-keikaku.json](./56773-kazoku-keikaku.json) |
 | Kazoku Keikaku Re:Tsumugu Ito | 62912 | [62912-kazoku-keikaku-re-tsumugu-ito.json](./62912-kazoku-keikaku-re-tsumugu-ito.json) |
 | Kazoku Keikaku Soshite Mata Kazoku Keikaku o | 237408 | [237408-kazoku-keikaku-soshite-mata-kazoku-keikaku-o.json](./237408-kazoku-keikaku-soshite-mata-kazoku-keikaku-o.json) |
@@ -2766,7 +2758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kill the Witch | 291098 | [291098-kill-the-witch.json](./291098-kill-the-witch.json) |
 | Kill Them All | 345399 | [345399-kill-them-all.json](./345399-kill-them-all.json) |
 | Kill Them With Cuteness | 152863 | [152863-kill-them-with-cuteness.json](./152863-kill-them-with-cuteness.json) |
-| Kill Thy Neighbor | 397360 | [397360-kill-thy-neighbor.json](./397360-kill-thy-neighbor.json) |
 | Kill Tiger | 113538 | [113538-kill-tiger.json](./113538-kill-tiger.json) |
 | Kill to Live | 187405 | [187405-kill-to-live.json](./187405-kill-to-live.json) |
 | Kill to Survive | 235167 | [235167-kill-to-survive.json](./235167-kill-to-survive.json) |
@@ -2789,7 +2780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killapede | 60247 | [60247-killapede.json](./60247-killapede.json) |
 | Killbeat | 293347 | [293347-killbeat.json](./293347-killbeat.json) |
 | Killbot General | 188816 | [188816-killbot-general.json](./188816-killbot-general.json) |
-| Killbot! | 396395 | [396395-killbot.json](./396395-killbot.json) |
 | Killbox | 304728 | [304728-killbox.json](./304728-killbox.json) |
 | Killbox | 55702 | [55702-killbox.json](./55702-killbox.json) |
 | Killbug | 246064 | [246064-killbug.json](./246064-killbug.json) |
@@ -2879,7 +2869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killer Sudoku | 153688 | [153688-killer-sudoku.json](./153688-killer-sudoku.json) |
 | Killer Sudoku | 387569 | [387569-killer-sudoku.json](./387569-killer-sudoku.json) |
 | Killer Tank | 47098 | [47098-killer-tank.json](./47098-killer-tank.json) |
-| Killer Toys | 396873 | [396873-killer-toys.json](./396873-killer-toys.json) |
 | Killer Trait | 333190 | [333190-killer-trait.json](./333190-killer-trait.json) |
 | Killer Vegetable | 298195 | [298195-killer-vegetable.json](./298195-killer-vegetable.json) |
 | Killer Watt | 25864 | [25864-killer-watt.json](./25864-killer-watt.json) |
@@ -2894,7 +2883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killerwatt | 61520 | [61520-killerwatt.json](./61520-killerwatt.json) |
 | Killfest | 232932 | [232932-killfest.json](./232932-killfest.json) |
 | KillFish | 278925 | [278925-killfish.json](./278925-killfish.json) |
-| Killgore | 396642 | [396642-killgore.json](./396642-killgore.json) |
 | Killigan's Treasure | 137292 | [137292-killigans-treasure.json](./137292-killigans-treasure.json) |
 | Killing a Superstar | 160228 | [160228-killing-a-superstar.json](./160228-killing-a-superstar.json) |
 | Killing Adventure | 261023 | [261023-killing-adventure.json](./261023-killing-adventure.json) |
@@ -3041,12 +3029,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kimi no Koto ga Dai-dai-dai-dai-daisuki na 100-nin no Kanojo Bibiin!! to Buzzle | 344106 | [344106-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo-bibiin-to-buzzle.json](./344106-kimi-no-koto-ga-dai-dai-dai-dai-daisuki-na-100-nin-no-kanojo-bibiin-to-buzzle.json) |
 | Kimi no Mirai | 251537 | [251537-kimi-no-mirai.json](./251537-kimi-no-mirai.json) |
 | Kimi no Nisemono ni Koi wo Suru | 366458 | [366458-kimi-no-nisemono-ni-koi-wo-suru.json](./366458-kimi-no-nisemono-ni-koi-wo-suru.json) |
-| Kimi no Nisemono ni Koi wo Suru Asterism | 396470 | [396470-kimi-no-nisemono-ni-koi-wo-suru-asterism.json](./396470-kimi-no-nisemono-ni-koi-wo-suru-asterism.json) |
 | Kimi no Shinzou to Cosmos wo Miru | 370394 | [370394-kimi-no-shinzou-to-cosmos-wo-miru.json](./370394-kimi-no-shinzou-to-cosmos-wo-miru.json) |
 | Kimi no Tonari de Koishiteru! | 194548 | [194548-kimi-no-tonari-de-koishiteru.json](./194548-kimi-no-tonari-de-koishiteru.json) |
 | Kimi no Tonari de Koishiteru!: The Respective Happiness | 194549 | [194549-kimi-no-tonari-de-koishiteru-the-respective-happiness.json](./194549-kimi-no-tonari-de-koishiteru-the-respective-happiness.json) |
 | Kimi no Yusha | 59401 | [59401-kimi-no-yusha.json](./59401-kimi-no-yusha.json) |
-| Kimi Omou Yoru ni Kengeki wo | 396572 | [396572-kimi-omou-yoru-ni-kengeki-wo.json](./396572-kimi-omou-yoru-ni-kengeki-wo.json) |
 | Kimi sae Ireba | 314705 | [314705-kimi-sae-ireba.json](./314705-kimi-sae-ireba.json) |
 | Kimi sae Ireba: Episode Sutelz | 311494 | [311494-kimi-sae-ireba-episode-sutelz.json](./311494-kimi-sae-ireba-episode-sutelz.json) |
 | Kimi to Boku to Hitorigoto | 314817 | [314817-kimi-to-boku-to-hitorigoto.json](./314817-kimi-to-boku-to-hitorigoto.json) |
@@ -3243,7 +3229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Flames | 243848 | [243848-king-flames.json](./243848-king-flames.json) |
 | King Flappy | 97460 | [97460-king-flappy.json](./97460-king-flappy.json) |
 | King for a Knight | 181269 | [181269-king-for-a-knight.json](./181269-king-for-a-knight.json) |
-| King For a Week | 397373 | [397373-king-for-a-week.json](./397373-king-for-a-week.json) |
 | King God Castle | 203220 | [203220-king-god-castle.json](./203220-king-god-castle.json) |
 | King God Domain | 159726 | [159726-king-god-domain.json](./159726-king-god-domain.json) |
 | King Hajwala | 153867 | [153867-king-hajwala.json](./153867-king-hajwala.json) |
@@ -3925,7 +3910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingster | 382808 | [382808-kingster.json](./382808-kingster.json) |
 | Kingsvein | 243670 | [243670-kingsvein.json](./243670-kingsvein.json) |
 | Kingsway | 27712 | [27712-kingsway.json](./27712-kingsway.json) |
-| Kinguin: Become a Streaming Legend | 396493 | [396493-kinguin-become-a-streaming-legend.json](./396493-kinguin-become-a-streaming-legend.json) |
 | Kingyo Chuuihou! 2 Gyopi-chan wo Sagase! | 194939 | [194939-kingyo-chuuihou-2-gyopi-chan-wo-sagase.json](./194939-kingyo-chuuihou-2-gyopi-chan-wo-sagase.json) |
 | Kingyo Chuuihou! Tobidase! Game Gakuen | 37959 | [37959-kingyo-chuuihou-tobidase-game-gakuen.json](./37959-kingyo-chuuihou-tobidase-game-gakuen.json) |
 | Kingyo Chuuihou! Wapiko no Waku-waku Stamp Rally | 194938 | [194938-kingyo-chuuihou-wapiko-no-waku-waku-stamp-rally.json](./194938-kingyo-chuuihou-wapiko-no-waku-waku-stamp-rally.json) |
@@ -4004,7 +3988,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kinstrife | 277774 | [277774-kinstrife.json](./277774-kinstrife.json) |
 | Kinstrike | 434874 | [434874-kinstrike.json](./434874-kinstrike.json) |
 | Kintsugi | 135682 | [135682-kintsugi.json](./135682-kintsugi.json) |
-| Kintsugi | 396400 | [396400-kintsugi.json](./396400-kintsugi.json) |
 | Kintsugi | 398303 | [398303-kintsugi.json](./398303-kintsugi.json) |
 | Kintsugi: A Journey Through the Broken Pieces | 339927 | [339927-kintsugi-a-journey-through-the-broken-pieces.json](./339927-kintsugi-a-journey-through-the-broken-pieces.json) |
 | Kintsukuroi | 57744 | [57744-kintsukuroi.json](./57744-kintsukuroi.json) |
@@ -4419,7 +4402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kitten Lost Her Box | 235490 | [235490-kitten-lost-her-box.json](./235490-kitten-lost-her-box.json) |
 | Kitten Madness | 81028 | [81028-kitten-madness.json](./81028-kitten-madness.json) |
 | Kitten Milk Replacer | 260080 | [260080-kitten-milk-replacer.json](./260080-kitten-milk-replacer.json) |
-| Kitten Mischief | 397183 | [397183-kitten-mischief.json](./397183-kitten-mischief.json) |
 | Kitten Sanctuary | 54149 | [54149-kitten-sanctuary.json](./54149-kitten-sanctuary.json) |
 | Kitten Space Agency | 377729 | [377729-kitten-space-agency.json](./377729-kitten-space-agency.json) |
 | Kitten Squad | 30825 | [30825-kitten-squad.json](./30825-kitten-squad.json) |
@@ -5354,7 +5336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kohana | 180399 | [180399-kohana.json](./180399-kohana.json) |
 | Kohana: The Northern Cry | 434138 | [434138-kohana-the-northern-cry.json](./434138-kohana-the-northern-cry.json) |
 | Kohate | 138876 | [138876-kohate.json](./138876-kohate.json) |
-| Kohinata Yuzuki to Shoya Shitai!: Kemomimi Kamisama to Yukemuri Koimoyou | 396942 | [396942-kohinata-yuzuki-to-shoya-shitai-kemomimi-kamisama-to-yukemuri-koimoyou.json](./396942-kohinata-yuzuki-to-shoya-shitai-kemomimi-kamisama-to-yukemuri-koimoyou.json) |
 | Kohitsuji Hokaku Keikaku! Sweet Boys Life | 289362 | [289362-kohitsuji-hokaku-keikaku-sweet-boys-life.json](./289362-kohitsuji-hokaku-keikaku-sweet-boys-life.json) |
 | Kohlrabi Starship | 244120 | [244120-kohlrabi-starship.json](./244120-kohlrabi-starship.json) |
 | Kohni Shogun | 112547 | [112547-kohni-shogun.json](./112547-kohni-shogun.json) |
@@ -5399,7 +5380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koi Suru Otome to Shugo no Tate: Re:boot the "Shield-9" - Adult Version | 141345 | [141345-koi-suru-otome-to-shugo-no-tate-re-boot-the-shield-9-adult-version.json](./141345-koi-suru-otome-to-shugo-no-tate-re-boot-the-shield-9-adult-version.json) |
 | Koi Suru Otome to Shugo no Tate: Re:boot the "Shield-9" - Limited Edition | 207923 | [207923-koi-suru-otome-to-shugo-no-tate-re-boot-the-shield-9-limited-edition.json](./207923-koi-suru-otome-to-shugo-no-tate-re-boot-the-shield-9-limited-edition.json) |
 | Koi Suru! Brother-kun | 301691 | [301691-koi-suru-brother-kun.json](./301691-koi-suru-brother-kun.json) |
-| Koi to H Shika Shiteinai! | 396673 | [396673-koi-to-h-shika-shiteinai.json](./396673-koi-to-h-shika-shiteinai.json) |
 | Koi Unleashed | 121342 | [121342-koi-unleashed.json](./121342-koi-unleashed.json) |
 | Koi wa Alf Laylah | 191691 | [191691-koi-wa-alf-laylah.json](./191691-koi-wa-alf-laylah.json) |
 | Koi wa Mofumofu! Love Me Teddy | 194479 | [194479-koi-wa-mofumofu-love-me-teddy.json](./194479-koi-wa-mofumofu-love-me-teddy.json) |
@@ -5454,10 +5434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koisuru Oukoku | 255535 | [255535-koisuru-oukoku.json](./255535-koisuru-oukoku.json) |
 | Koisuru Purin! Koi ha Daibouken! Dr. Kanmi no Yabou!? | 269581 | [269581-koisuru-purin-koi-ha-daibouken-dr-kanmi-no-yabou.json](./269581-koisuru-purin-koi-ha-daibouken-dr-kanmi-no-yabou.json) |
 | Koitsugi: Legend of the Water Guardian | 303616 | [303616-koitsugi-legend-of-the-water-guardian.json](./303616-koitsugi-legend-of-the-water-guardian.json) |
-| Koiyasumi Encore!: Everlasting Summer | 397388 | [397388-koiyasumi-encore-everlasting-summer.json](./397388-koiyasumi-encore-everlasting-summer.json) |
-| Koiyasumi Encore!: Lovely Golden Week | 397387 | [397387-koiyasumi-encore-lovely-golden-week.json](./397387-koiyasumi-encore-lovely-golden-week.json) |
-| Koiyasumi: Kanojo no Hada ni Tokeru Konayuki | 397385 | [397385-koiyasumi-kanojo-no-hada-ni-tokeru-konayuki.json](./397385-koiyasumi-kanojo-no-hada-ni-tokeru-konayuki.json) |
-| Koiyasumi: Yuudachi ni Nureta Osananajimi | 397384 | [397384-koiyasumi-yuudachi-ni-nureta-osananajimi.json](./397384-koiyasumi-yuudachi-ni-nureta-osananajimi.json) |
 | Koji the Frog | 381940 | [381940-koji-the-frog.json](./381940-koji-the-frog.json) |
 | Kojimachi Island | 197199 | [197199-kojimachi-island.json](./197199-kojimachi-island.json) |
 | Kojin Kyouju: La Lecon Particuliere | 166370 | [166370-kojin-kyouju-la-lecon-particuliere.json](./166370-kojin-kyouju-la-lecon-particuliere.json) |
@@ -5713,7 +5689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kono Aozora ni Yakusoku wo: Te no Hira no Rakuen | 324676 | [324676-kono-aozora-ni-yakusoku-wo-te-no-hira-no-rakuen.json](./324676-kono-aozora-ni-yakusoku-wo-te-no-hira-no-rakuen.json) |
 | Kono Bushitsu ha Kitaku Shinai-bu ga Senkyo Shimashita: Portable - Gakuen Dog Year-hen | 284392 | [284392-kono-bushitsu-ha-kitaku-shinai-bu-ga-senkyo-shimashita-portable-gakuen-dog-year-hen.json](./284392-kono-bushitsu-ha-kitaku-shinai-bu-ga-senkyo-shimashita-portable-gakuen-dog-year-hen.json) |
 | Kono Hareta Sora no Shita de | 77885 | [77885-kono-hareta-sora-no-shita-de.json](./77885-kono-hareta-sora-no-shita-de.json) |
-| Kono Koi, 5-fun de Owarimasu. | 396656 | [396656-kono-koi-5-fun-de-owarimasu.json](./396656-kono-koi-5-fun-de-owarimasu.json) |
 | Kono Koi, Seishun ni Yori. | 194585 | [194585-kono-koi-seishun-ni-yori.json](./194585-kono-koi-seishun-ni-yori.json) |
 | Kono Oozora ni, Tsubasa wo Hirogete Cruise Sign | 148653 | [148653-kono-oozora-ni-tsubasa-wo-hirogete-cruise-sign.json](./148653-kono-oozora-ni-tsubasa-wo-hirogete-cruise-sign.json) |
 | Kono Pawn | 355214 | [355214-kono-pawn.json](./355214-kono-pawn.json) |
@@ -6117,7 +6092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koyomin's Revenge | 343473 | [343473-koyomins-revenge.json](./343473-koyomins-revenge.json) |
 | Koyotl | 389257 | [389257-koyotl.json](./389257-koyotl.json) |
 | Koza | 183314 | [183314-koza.json](./183314-koza.json) |
-| Kozeni Mushi | 396453 | [396453-kozeni-mushi.json](./396453-kozeni-mushi.json) |
 | Koziolek Matolek idzie do szkoly | 318492 | [318492-koziolek-matolek-idzie-do-szkoly.json](./318492-koziolek-matolek-idzie-do-szkoly.json) |
 | Koziołek Matołek Wynalazca | 135255 | [135255-kozio-ek-mato-ek-wynalazca.json](./135255-kozio-ek-mato-ek-wynalazca.json) |
 | Kozmik Krooz'r | 245279 | [245279-kozmik-kroozr.json](./245279-kozmik-kroozr.json) |
@@ -6667,7 +6641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kurm Frog Teach ABC | 177180 | [177180-kurm-frog-teach-abc.json](./177180-kurm-frog-teach-abc.json) |
 | Kurmatron | 255505 | [255505-kurmatron.json](./255505-kurmatron.json) |
 | Kuro | 228004 | [228004-kuro.json](./228004-kuro.json) |
-| Kuro Gyaruko-chan to Shippori Onsen Ryokou: H Shimakuri Sanpaku Yokka no Tabi | 396941 | [396941-kuro-gyaruko-chan-to-shippori-onsen-ryokou-h-shimakuri-sanpaku-yokka-no-tabi.json](./396941-kuro-gyaruko-chan-to-shippori-onsen-ryokou-h-shimakuri-sanpaku-yokka-no-tabi.json) |
 | Kuro Neko | 153407 | [153407-kuro-neko.json](./153407-kuro-neko.json) |
 | Kuro no Juusan | 112564 | [112564-kuro-no-juusan.json](./112564-kuro-no-juusan.json) |
 | Kuro no Ken | 178243 | [178243-kuro-no-ken.json](./178243-kuro-no-ken.json) |
@@ -6708,7 +6681,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kuros | 16059 | [16059-kuros.json](./16059-kuros.json) |
 | Kuroshio: Awakening | 188252 | [188252-kuroshio-awakening.json](./188252-kuroshio-awakening.json) |
 | Kuroshitsuji: Phantom & Ghost | 36752 | [36752-kuroshitsuji-phantom-and-ghost.json](./36752-kuroshitsuji-phantom-and-ghost.json) |
-| Kurotsuki | 397468 | [397468-kurotsuki.json](./397468-kurotsuki.json) |
 | Kuroyuki Hime: Snow Black | 218951 | [218951-kuroyuki-hime-snow-black.json](./218951-kuroyuki-hime-snow-black.json) |
 | Kuroyuki Hime: Snow Magic | 218952 | [218952-kuroyuki-hime-snow-magic.json](./218952-kuroyuki-hime-snow-magic.json) |
 | Kurr Snaga | 117809 | [117809-kurr-snaga.json](./117809-kurr-snaga.json) |
@@ -6734,7 +6706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KuruKuru Princess: Tokimeki Figure Mezase! Vancouver | 67408 | [67408-kurukuru-princess-tokimeki-figure-mezase-vancouver.json](./67408-kurukuru-princess-tokimeki-figure-mezase-vancouver.json) |
 | KuruKuru Princess: Tokimeki Figure Mezase! Vancouver | 77135 | [77135-kurukuru-princess-tokimeki-figure-mezase-vancouver.json](./77135-kurukuru-princess-tokimeki-figure-mezase-vancouver.json) |
 | KuruKuru Princess: Yume no White Quartet | 70668 | [70668-kurukuru-princess-yume-no-white-quartet.json](./70668-kurukuru-princess-yume-no-white-quartet.json) |
-| Kurukuru Twinkle: Onegai Ohoshisama | 396331 | [396331-kurukuru-twinkle-onegai-ohoshisama.json](./396331-kurukuru-twinkle-onegai-ohoshisama.json) |
 | Kurulin Fusion | 42821 | [42821-kurulin-fusion.json](./42821-kurulin-fusion.json) |
 | Kuruma de DS | 302675 | [302675-kuruma-de-ds.json](./302675-kuruma-de-ds.json) |
 | Kurumi Diary | 233476 | [233476-kurumi-diary.json](./233476-kurumi-diary.json) |
@@ -6951,7 +6922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyuukyoku Tiger Heli: Toaplan Arcade Garage | 158967 | [158967-kyuukyoku-tiger-heli-toaplan-arcade-garage.json](./158967-kyuukyoku-tiger-heli-toaplan-arcade-garage.json) |
 | Kyuukyoku Tiger II Plus | 66146 | [66146-kyuukyoku-tiger-ii-plus.json](./66146-kyuukyoku-tiger-ii-plus.json) |
 | Kyuukyuu Sosei | 108134 | [108134-kyuukyuu-sosei.json](./108134-kyuukyuu-sosei.json) |
-| Kyuusei Megalomania | 396939 | [396939-kyuusei-megalomania.json](./396939-kyuusei-megalomania.json) |
 | Kyuusei Senjutsu Niyoru Heisei Kaiun Koyomi | 268510 | [268510-kyuusei-senjutsu-niyoru-heisei-kaiun-koyomi.json](./268510-kyuusei-senjutsu-niyoru-heisei-kaiun-koyomi.json) |
 | Kyuutenkai: Fantasic Pinball | 71332 | [71332-kyuutenkai-fantasic-pinball.json](./71332-kyuutenkai-fantasic-pinball.json) |
 | Kyuuyaku Megami Tensei | 23880 | [23880-kyuuyaku-megami-tensei.json](./23880-kyuuyaku-megami-tensei.json) |
