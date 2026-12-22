@@ -1770,7 +1770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Garden | 80362 | [80362-under-the-garden.json](./80362-under-the-garden.json) |
 | Under the Ghost Mountain | 156975 | [156975-under-the-ghost-mountain.json](./156975-under-the-ghost-mountain.json) |
 | Under the Ground | 121047 | [121047-under-the-ground.json](./121047-under-the-ground.json) |
-| Under the Heavens | 398011 | [398011-under-the-heavens.json](./398011-under-the-heavens.json) |
 | Under the Hood | 260026 | [260026-under-the-hood.json](./260026-under-the-hood.json) |
 | Under the Jolly Roger | 164300 | [164300-under-the-jolly-roger.json](./164300-under-the-jolly-roger.json) |
 | Under the Jolly Roger + Crossroads Inn: Bring Me That Horizon Bundle | 305487 | [305487-under-the-jolly-roger-crossroads-inn-bring-me-that-horizon-bundle.json](./305487-under-the-jolly-roger-crossroads-inn-bring-me-that-horizon-bundle.json) |
