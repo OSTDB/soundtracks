@@ -5684,6 +5684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seldon Crisis | 50331 | [50331-seldon-crisis.json](./50331-seldon-crisis.json) |
 | Select Oblige | 321778 | [321778-select-oblige.json](./321778-select-oblige.json) |
 | Select Quiz | 386283 | [386283-select-quiz.json](./386283-select-quiz.json) |
+| Select Track | 437723 | [437723-select-track.json](./437723-select-track.json) |
 | Selected Ambient Works Volume II for Half-Life 2 | 138366 | [138366-selected-ambient-works-volume-ii-for-half-life-2.json](./138366-selected-ambient-works-volume-ii-for-half-life-2.json) |
 | Selection I & II | 265194 | [265194-selection-i-and-ii.json](./265194-selection-i-and-ii.json) |
 | Selection Process | 152595 | [152595-selection-process.json](./152595-selection-process.json) |
@@ -19854,6 +19855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sorting Puzzles for Kids | 104128 | [104128-sorting-puzzles-for-kids.json](./104128-sorting-puzzles-for-kids.json) |
 | Sorting Sortilege | 176213 | [176213-sorting-sortilege.json](./176213-sorting-sortilege.json) |
 | Sortlandia | 372921 | [372921-sortlandia.json](./372921-sortlandia.json) |
+| Sortman | 437763 | [437763-sortman.json](./437763-sortman.json) |
 | SortPuz | 196340 | [196340-sortpuz.json](./196340-sortpuz.json) |
 | Sorvice | 70879 | [70879-sorvice.json](./70879-sorvice.json) |
 | SOS | 24008 | [24008-sos.json](./24008-sos.json) |
@@ -21515,6 +21517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Pop: Bubble Shooter | 239705 | [239705-space-pop-bubble-shooter.json](./239705-space-pop-bubble-shooter.json) |
 | Space Pope | 58613 | [58613-space-pope.json](./58613-space-pope.json) |
 | Space Porter | 157296 | [157296-space-porter.json](./157296-space-porter.json) |
+| Space Postal Service | 437764 | [437764-space-postal-service.json](./437764-space-postal-service.json) |
 | Space Postman Story | 180647 | [180647-space-postman-story.json](./180647-space-postman-story.json) |
 | Space Prevention Force | 179110 | [179110-space-prevention-force.json](./179110-space-prevention-force.json) |
 | Space Pricks | 248641 | [248641-space-pricks.json](./248641-space-pricks.json) |
@@ -25527,6 +25530,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stacky Spinners | 184386 | [184386-stacky-spinners.json](./184386-stacky-spinners.json) |
 | StackZap | 337983 | [337983-stackzap.json](./337983-stackzap.json) |
 | Stacy Sharp and the Night Of Too Many Monsters | 318364 | [318364-stacy-sharp-and-the-night-of-too-many-monsters.json](./318364-stacy-sharp-and-the-night-of-too-many-monsters.json) |
+| Stadaren: Stockholm Night Shift | 437720 | [437720-stadaren-stockholm-night-shift.json](./437720-stadaren-stockholm-night-shift.json) |
 | Staden under Gamlestaden | 119872 | [119872-staden-under-gamlestaden.json](./119872-staden-under-gamlestaden.json) |
 | Stadium | 371967 | [371967-stadium.json](./371967-stadium.json) |
 | Stadium Cross | 123004 | [123004-stadium-cross.json](./123004-stadium-cross.json) |
@@ -28331,6 +28335,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Steel Walker | 146952 | [146952-steel-walker.json](./146952-steel-walker.json) |
 | Steel Warrior | 324272 | [324272-steel-warrior.json](./324272-steel-warrior.json) |
 | Steel Wars Royale | 148368 | [148368-steel-wars-royale.json](./148368-steel-wars-royale.json) |
+| Steel Wing: Weavebreaker | 437753 | [437753-steel-wing-weavebreaker.json](./437753-steel-wing-weavebreaker.json) |
 | Steel Wool Studios Bundle | 240350 | [240350-steel-wool-studios-bundle.json](./240350-steel-wool-studios-bundle.json) |
 | Steel Worker | 299481 | [299481-steel-worker.json](./299481-steel-worker.json) |
 | Steel Wound | 217310 | [217310-steel-wound.json](./217310-steel-wound.json) |
@@ -32324,6 +32329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summit Way | 107321 | [107321-summit-way.json](./107321-summit-way.json) |
 | Summit: Steps of Solace | 339708 | [339708-summit-steps-of-solace.json](./339708-summit-steps-of-solace.json) |
 | Summit: Virtual Pro-Wrestling Gamma | 259200 | [259200-summit-virtual-pro-wrestling-gamma.json](./259200-summit-virtual-pro-wrestling-gamma.json) |
+| Summit's Wrong | 437727 | [437727-summits-wrong.json](./437727-summits-wrong.json) |
 | SummitX 2 | 200267 | [200267-summitx-2.json](./200267-summitx-2.json) |
 | Summon | 263754 | [263754-summon.json](./263754-summon.json) |
 | Summon And Fusion | 392524 | [392524-summon-and-fusion.json](./392524-summon-and-fusion.json) |
