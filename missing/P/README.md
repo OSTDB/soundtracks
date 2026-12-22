@@ -2818,6 +2818,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Partless Ron | 155928 | [155928-partless-ron.json](./155928-partless-ron.json) |
 | Partner In TV!!! O-Uchi ni Wan-chan ga Yattekita | 327623 | [327623-partner-in-tv-o-uchi-ni-wan-chan-ga-yattekita.json](./327623-partner-in-tv-o-uchi-ni-wan-chan-ga-yattekita.json) |
 | Parts of the Elephant | 310483 | [310483-parts-of-the-elephant.json](./310483-parts-of-the-elephant.json) |
+| Parts Survivor | 437757 | [437757-parts-survivor.json](./437757-parts-survivor.json) |
 | Parts Unknown | 237740 | [237740-parts-unknown.json](./237740-parts-unknown.json) |
 | Parts Unknown 2024 | 296866 | [296866-parts-unknown-2024.json](./296866-parts-unknown-2024.json) |
 | Partum Artifex | 186115 | [186115-partum-artifex.json](./186115-partum-artifex.json) |
@@ -9176,6 +9177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Troopers | 351752 | [351752-pixel-troopers.json](./351752-pixel-troopers.json) |
 | Pixel Trouble | 192235 | [192235-pixel-trouble.json](./192235-pixel-trouble.json) |
 | Pixel Tuzki Y | 241703 | [241703-pixel-tuzki-y.json](./241703-pixel-tuzki-y.json) |
+| Pixel Vendeta | 437731 | [437731-pixel-vendeta.json](./437731-pixel-vendeta.json) |
 | Pixel Volley | 245632 | [245632-pixel-volley.json](./245632-pixel-volley.json) |
 | Pixel vs. Zombies | 381159 | [381159-pixel-vs-zombies.json](./381159-pixel-vs-zombies.json) |
 | Pixel War | 54855 | [54855-pixel-war.json](./54855-pixel-war.json) |
@@ -9837,6 +9839,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planet Invasion | 70954 | [70954-planet-invasion.json](./70954-planet-invasion.json) |
 | Planet Iridium | 260172 | [260172-planet-iridium.json](./260172-planet-iridium.json) |
 | Planet IX | 348417 | [348417-planet-ix.json](./348417-planet-ix.json) |
+| Planet Jellham | 437751 | [437751-planet-jellham.json](./437751-planet-jellham.json) |
 | Planet Joker | 91954 | [91954-planet-joker.json](./91954-planet-joker.json) |
 | Planet Jump | 91324 | [91324-planet-jump.json](./91324-planet-jump.json) |
 | Planet Jump 2 | 118441 | [118441-planet-jump-2.json](./118441-planet-jump-2.json) |
@@ -17636,6 +17639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prom Night | 140704 | [140704-prom-night.json](./140704-prom-night.json) |
 | Prom Queen | 25439 | [25439-prom-queen.json](./25439-prom-queen.json) |
 | Prom Queen Girl - Date Night | 101645 | [101645-prom-queen-girl-date-night.json](./101645-prom-queen-girl-date-night.json) |
+| ProManager Retro | 437716 | [437716-promanager-retro.json](./437716-promanager-retro.json) |
 | Promenade | 181162 | [181162-promenade.json](./181162-promenade.json) |
 | Promesa | 139174 | [139174-promesa.json](./139174-promesa.json) |
 | Promessa | 329677 | [329677-promessa.json](./329677-promessa.json) |
