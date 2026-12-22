@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T05:15:54.259Z",
-  "total_soundtracks": 4310,
+  "generated_at": "2026-12-22T05:35:54.661Z",
+  "total_soundtracks": 4311,
   "games": [
     {
       "igdb_id": 292844,
@@ -38177,7 +38177,7 @@
         {
           "album_name": "Risk of Rain 2: Hallowed Concepts (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/79MXCx7xNQMypy1jNFfrU1",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/risk-of-rain-2-hallowed-concepts-original-video-game/6820643918",
           "album_link_url": ""
         }
       ]
@@ -51922,6 +51922,20 @@
           "album_name": "U.V.S. Nirmana (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2EKQyAvHXZjy5cRgr1f8SS",
           "apple_music_url": "https://music.apple.com/us/album/u-v-s-nirmana-original-soundtrack/1896043258",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 397748,
+      "game_name": "UFO 50 Nonograms",
+      "game_url": "https://ostdb.net/games/ufo-50-nonograms",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273068213ecc5659b8492ec796c",
+      "albums": [
+        {
+          "album_name": "UFO 50 Nonograms (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2fIPZaHpb32JbqLTCLFnaF",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
