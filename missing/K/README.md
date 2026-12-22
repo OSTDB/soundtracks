@@ -483,7 +483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kalahari’s End | 292776 | [292776-kalahari-s-end.json](./292776-kalahari-s-end.json) |
 | Kalak | 326766 | [326766-kalak.json](./326766-kalak.json) |
 | Kalamatic - Adventure with Words | 120343 | [120343-kalamatic-adventure-with-words.json](./120343-kalamatic-adventure-with-words.json) |
-| Kalanoro | 398583 | [398583-kalanoro.json](./398583-kalanoro.json) |
 | Kalasta | 303608 | [303608-kalasta.json](./303608-kalasta.json) |
 | Kaleido Chaos | 108400 | [108400-kaleido-chaos.json](./108400-kaleido-chaos.json) |
 | Kaleido Festival | 269149 | [269149-kaleido-festival.json](./269149-kaleido-festival.json) |
