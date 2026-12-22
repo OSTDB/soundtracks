@@ -418,7 +418,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zavod | 331602 | [331602-zavod.json](./331602-zavod.json) |
 | Zavod | 367584 | [367584-zavod.json](./367584-zavod.json) |
 | Zavod: Conveyor Logic | 298623 | [298623-zavod-conveyor-logic.json](./298623-zavod-conveyor-logic.json) |
-| Závody o jahody | 397107 | [397107-zavody-o-jahody.json](./397107-zavody-o-jahody.json) |
 | Zawisza The Black | 393894 | [393894-zawisza-the-black.json](./393894-zawisza-the-black.json) |
 | Zax: The Alien Hunter | 22013 | [22013-zax-the-alien-hunter.json](./22013-zax-the-alien-hunter.json) |
 | Zaxoid | 392247 | [392247-zaxoid.json](./392247-zaxoid.json) |
@@ -1564,7 +1563,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoku Hatsukoi Monogatari ~Shuugaku Ryokou~ | 330103 | [330103-zoku-hatsukoi-monogatari-shuugaku-ryokou.json](./330103-zoku-hatsukoi-monogatari-shuugaku-ryokou.json) |
 | Zoku Mikagura Shoujo Tanteidan: Kanketsuhen | 60574 | [60574-zoku-mikagura-shoujo-tanteidan-kanketsuhen.json](./60574-zoku-mikagura-shoujo-tanteidan-kanketsuhen.json) |
 | Zoku Ougon no Haka: Sphinx no Nazo - Golden Grave II | 67361 | [67361-zoku-ougon-no-haka-sphinx-no-nazo-golden-grave-ii.json](./67361-zoku-ougon-no-haka-sphinx-no-nazo-golden-grave-ii.json) |
-| Zoku San Baka Douchuuki | 396890 | [396890-zoku-san-baka-douchuuki.json](./396890-zoku-san-baka-douchuuki.json) |
 | Zoku Segare Ijiri | 98644 | [98644-zoku-segare-ijiri.json](./98644-zoku-segare-ijiri.json) |
 | Zoku Sono Higurashi vs Touhou Universe 2 | 135659 | [135659-zoku-sono-higurashi-vs-touhou-universe-2.json](./135659-zoku-sono-higurashi-vs-touhou-universe-2.json) |
 | Zoku: The Legend of Bishin | 38239 | [38239-zoku-the-legend-of-bishin.json](./38239-zoku-the-legend-of-bishin.json) |
@@ -1868,7 +1866,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Hill Race | 147265 | [147265-zombie-hill-race.json](./147265-zombie-hill-race.json) |
 | Zombie Hills | 139905 | [139905-zombie-hills.json](./139905-zombie-hills.json) |
 | Zombie Hobby VR | 41950 | [41950-zombie-hobby-vr.json](./41950-zombie-hobby-vr.json) |
-| Zombie Hooker Nightmare | 397165 | [397165-zombie-hooker-nightmare.json](./397165-zombie-hooker-nightmare.json) |
 | Zombie Horde | 126165 | [126165-zombie-horde.json](./126165-zombie-horde.json) |
 | Zombie Horde | 167196 | [167196-zombie-horde.json](./167196-zombie-horde.json) |
 | Zombie Horde Dominator | 263144 | [263144-zombie-horde-dominator.json](./263144-zombie-horde-dominator.json) |
@@ -2372,7 +2369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zompiercer | 132247 | [132247-zompiercer.json](./132247-zompiercer.json) |
 | Zompizza | 302102 | [302102-zompizza.json](./302102-zompizza.json) |
 | Zoms & Guns | 190201 | [190201-zoms-and-guns.json](./190201-zoms-and-guns.json) |
-| Zomt | 397171 | [397171-zomt.json](./397171-zomt.json) |
 | Zomvac | 354131 | [354131-zomvac.json](./354131-zomvac.json) |
 | ZomWick | 264262 | [264262-zomwick.json](./264262-zomwick.json) |
 | Zomzoms | 130381 | [130381-zomzoms.json](./130381-zomzoms.json) |
@@ -2437,7 +2433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zong | 242763 | [242763-zong.json](./242763-zong.json) |
 | Zong | 50382 | [50382-zong.json](./50382-zong.json) |
 | Zonic 4 My New Life Turbo HD Remastered Edition | 322594 | [322594-zonic-4-my-new-life-turbo-hd-remastered-edition.json](./322594-zonic-4-my-new-life-turbo-hd-remastered-edition.json) |
-| Zonk | 396956 | [396956-zonk.json](./396956-zonk.json) |
 | Zonnebloem | 228968 | [228968-zonnebloem.json](./228968-zonnebloem.json) |
 | ZOnOt'S Challenge | 175545 | [175545-zonots-challenge.json](./175545-zonots-challenge.json) |
 | ZonZon | 312487 | [312487-zonzon.json](./312487-zonzon.json) |
@@ -2479,7 +2474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Master | 133392 | [133392-zoo-master.json](./133392-zoo-master.json) |
 | Zoo Match | 84928 | [84928-zoo-match.json](./84928-zoo-match.json) |
 | Zoo Merge | 349307 | [349307-zoo-merge.json](./349307-zoo-merge.json) |
-| Zoo Orbs | 396870 | [396870-zoo-orbs.json](./396870-zoo-orbs.json) |
 | Zoo Packs | 129568 | [129568-zoo-packs.json](./129568-zoo-packs.json) |
 | Zoo Park | 9293 | [9293-zoo-park.json](./9293-zoo-park.json) |
 | Zoo Park Story | 249386 | [249386-zoo-park-story.json](./249386-zoo-park-story.json) |
@@ -2537,7 +2531,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo-phonics 7: The Shipwreck Fishpond | 101482 | [101482-zoo-phonics-7-the-shipwreck-fishpond.json](./101482-zoo-phonics-7-the-shipwreck-fishpond.json) |
 | Zoo-phonics 8. Make It Say with Inny Inchworm | 101483 | [101483-zoo-phonics-8-make-it-say-with-inny-inchworm.json](./101483-zoo-phonics-8-make-it-say-with-inny-inchworm.json) |
 | Zoo-phonics 9: The Zoo Billboard Mix-up | 101484 | [101484-zoo-phonics-9-the-zoo-billboard-mix-up.json](./101484-zoo-phonics-9-the-zoo-billboard-mix-up.json) |
-| Zoo-pocalypse | 396899 | [396899-zoo-pocalypse.json](./396899-zoo-pocalypse.json) |
 | Zoo's Mad | 187229 | [187229-zoos-mad.json](./187229-zoos-mad.json) |
 | Zooba | 123682 | [123682-zooba.json](./123682-zooba.json) |
 | Zoobles! Spring to Life! | 9753 | [9753-zoobles-spring-to-life.json](./9753-zoobles-spring-to-life.json) |
