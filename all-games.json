@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T06:45:55.189Z",
-  "total_soundtracks": 4313,
+  "generated_at": "2026-12-22T07:05:53.761Z",
+  "total_soundtracks": 4314,
   "games": [
     {
       "igdb_id": 292844,
@@ -6187,7 +6187,7 @@
         {
           "album_name": "Blood Gauntlet (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/60yR20jIh7zz1296fBvlws",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/blood-gauntlet-original-game-soundtrack/6767937858",
           "album_link_url": ""
         }
       ]
@@ -24014,6 +24014,20 @@
           "album_name": "It Takes Two (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1RVUhqrZ6vEkghRDhe76qV",
           "apple_music_url": "https://music.apple.com/us/album/it-takes-two-original-game-soundtrack/1563033984",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 397436,
+      "game_name": "It Takes Two",
+      "game_url": "https://ostdb.net/games/it-takes-two",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734e4094996e6638715e1c26d6",
+      "albums": [
+        {
+          "album_name": "It Takes Two (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1RVUhqrZ6vEkghRDhe76qV",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
