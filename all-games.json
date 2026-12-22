@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T01:55:53.807Z",
-  "total_soundtracks": 4302,
+  "generated_at": "2026-12-22T02:25:55.721Z",
+  "total_soundtracks": 4303,
   "games": [
     {
       "igdb_id": 292844,
@@ -21603,7 +21603,7 @@
         {
           "album_name": "HELLEVATOR VOL. I (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4yBZOib4MiPnIOEBeMigws",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hellevator-vol-i-original-game-soundtrack/1789811028",
           "album_link_url": ""
         }
       ]
@@ -29460,6 +29460,20 @@
           "album_name": "Mini Ninjas (The Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eMXiqT0YdIeACzNdkph4L",
           "apple_music_url": "https://music.apple.com/us/album/mini-ninjas-the-soundtrack/338677404",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398389,
+      "game_name": "Mini Ninjas",
+      "game_url": "https://ostdb.net/games/mini-ninjas",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27327ff72af08ece0c2d5d0ccf1",
+      "albums": [
+        {
+          "album_name": "Mini Ninjas (The Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5eMXiqT0YdIeACzNdkph4L",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
