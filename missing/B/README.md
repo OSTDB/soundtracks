@@ -4590,6 +4590,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battlefield Waltz | 253726 | [253726-battlefield-waltz.json](./253726-battlefield-waltz.json) |
 | Battlefield Waltz: Digital Deluxe Edition | 342336 | [342336-battlefield-waltz-digital-deluxe-edition.json](./342336-battlefield-waltz-digital-deluxe-edition.json) |
 | Battlefield World War Bundle | 112914 | [112914-battlefield-world-war-bundle.json](./112914-battlefield-world-war-bundle.json) |
+| Battlefield: Bad Company 2 | 424986 | [424986-battlefield-bad-company-2.json](./424986-battlefield-bad-company-2.json) |
 | Battlefield: Bad Company 2 - Digital Deluxe Edition | 202187 | [202187-battlefield-bad-company-2-digital-deluxe-edition.json](./202187-battlefield-bad-company-2-digital-deluxe-edition.json) |
 | Battlefield: Bad Company 2 - Limited Edition | 41890 | [41890-battlefield-bad-company-2-limited-edition.json](./41890-battlefield-bad-company-2-limited-edition.json) |
 | Battlefield: Bad Company 2 - Onslaught | 22962 | [22962-battlefield-bad-company-2-onslaught.json](./22962-battlefield-bad-company-2-onslaught.json) |
@@ -19243,7 +19244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Buried Alive: Breathless Rescue | 258999 | [258999-buried-alive-breathless-rescue.json](./258999-buried-alive-breathless-rescue.json) |
 | Buried Alive: Breathless Rescue & Whittingham Asylum: The Investigation | 360237 | [360237-buried-alive-breathless-rescue-and-whittingham-asylum-the-investigation.json](./360237-buried-alive-breathless-rescue-and-whittingham-asylum-the-investigation.json) |
 | Buried Alive: The Annihilation VR | 128911 | [128911-buried-alive-the-annihilation-vr.json](./128911-buried-alive-the-annihilation-vr.json) |
-| Buried Below | 398736 | [398736-buried-below.json](./398736-buried-below.json) |
 | Buried Beneath | 108849 | [108849-buried-beneath.json](./108849-buried-beneath.json) |
 | Buried Buck$ | 76595 | [76595-buried-buck.json](./76595-buried-buck.json) |
 | Buried Chambers | 129704 | [129704-buried-chambers.json](./129704-buried-chambers.json) |
