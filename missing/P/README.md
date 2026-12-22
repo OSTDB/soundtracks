@@ -10144,7 +10144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plantastic | 349197 | [349197-plantastic.json](./349197-plantastic.json) |
 | PlanTechtor | 110711 | [110711-plantechtor.json](./110711-plantechtor.json) |
 | Planted | 183411 | [183411-planted.json](./183411-planted.json) |
-| Planted! | 398336 | [398336-planted.json](./398336-planted.json) |
 | Plantera | 17004 | [17004-plantera.json](./17004-plantera.json) |
 | Plantera 2: Golden Acorn | 128835 | [128835-plantera-2-golden-acorn.json](./128835-plantera-2-golden-acorn.json) |
 | Plantera Deluxe | 84724 | [84724-plantera-deluxe.json](./84724-plantera-deluxe.json) |
