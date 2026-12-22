@@ -496,7 +496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earwyrm | 233189 | [233189-earwyrm.json](./233189-earwyrm.json) |
 | Earyh-Quake | 138523 | [138523-earyh-quake.json](./138523-earyh-quake.json) |
 | Ease Out | 224544 | [224544-ease-out.json](./224544-ease-out.json) |
-| Easoar | 396670 | [396670-easoar.json](./396670-easoar.json) |
 | Eason | 192695 | [192695-eason.json](./192695-eason.json) |
 | East | 182314 | [182314-east.json](./182314-east.json) |
 | East 73: Magenta Fairytale | 81806 | [81806-east-73-magenta-fairytale.json](./81806-east-73-magenta-fairytale.json) |
@@ -1014,7 +1013,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EchoEvade | 386295 | [386295-echoevade.json](./386295-echoevade.json) |
 | Echofall | 391560 | [391560-echofall.json](./391560-echofall.json) |
 | Echograph | 370967 | [370967-echograph.json](./370967-echograph.json) |
-| Echograve | 397346 | [397346-echograve.json](./397346-echograve.json) |
 | Echoic Memory | 151965 | [151965-echoic-memory.json](./151965-echoic-memory.json) |
 | Echoing Silence | 332957 | [332957-echoing-silence.json](./332957-echoing-silence.json) |
 | Echolight | 287712 | [287712-echolight.json](./287712-echolight.json) |
@@ -1118,7 +1116,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ecollapse 2030: the world is ending and also you are a penguin | 180857 | [180857-ecollapse-2030-the-world-is-ending-and-also-you-are-a-penguin.json](./180857-ecollapse-2030-the-world-is-ending-and-also-you-are-a-penguin.json) |
 | EcoMahjong | 247652 | [247652-ecomahjong.json](./247652-ecomahjong.json) |
 | Ecoman | 134920 | [134920-ecoman.json](./134920-ecoman.json) |
-| ECommerce '99 | 396604 | [396604-ecommerce-99.json](./396604-ecommerce-99.json) |
 | ECON | 112470 | [112470-econ.json](./112470-econ.json) |
 | Econia: Crypto Idle Tycoon! | 232376 | [232376-econia-crypto-idle-tycoon.json](./232376-econia-crypto-idle-tycoon.json) |
 | Economia: Millennium | 284834 | [284834-economia-millennium.json](./284834-economia-millennium.json) |
@@ -1325,25 +1322,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edge of Oblivion | 258597 | [258597-edge-of-oblivion.json](./258597-edge-of-oblivion.json) |
 | Edge of Reality | 70850 | [70850-edge-of-reality.json](./70850-edge-of-reality.json) |
 | Edge of Reality Visual Novel | 117551 | [117551-edge-of-reality-visual-novel.json](./117551-edge-of-reality-visual-novel.json) |
-| Edge of Reality: Call of the Hills | 397148 | [397148-edge-of-reality-call-of-the-hills.json](./397148-edge-of-reality-call-of-the-hills.json) |
-| Edge of Reality: Call of the Hills - Collector's Edition | 397149 | [397149-edge-of-reality-call-of-the-hills-collectors-edition.json](./397149-edge-of-reality-call-of-the-hills-collectors-edition.json) |
-| Edge of Reality: Fatal Luck | 397142 | [397142-edge-of-reality-fatal-luck.json](./397142-edge-of-reality-fatal-luck.json) |
-| Edge of Reality: Fatal Luck - Collector's Edition | 397143 | [397143-edge-of-reality-fatal-luck-collectors-edition.json](./397143-edge-of-reality-fatal-luck-collectors-edition.json) |
-| Edge of Reality: Great Deeds | 397146 | [397146-edge-of-reality-great-deeds.json](./397146-edge-of-reality-great-deeds.json) |
 | Edge of Reality: Great Deeds Collector's Edition | 357682 | [357682-edge-of-reality-great-deeds-collectors-edition.json](./357682-edge-of-reality-great-deeds-collectors-edition.json) |
-| Edge of Reality: Hunter's Legacy | 397144 | [397144-edge-of-reality-hunters-legacy.json](./397144-edge-of-reality-hunters-legacy.json) |
-| Edge of Reality: Hunter's Legacy - Collector's Edition | 397145 | [397145-edge-of-reality-hunters-legacy-collectors-edition.json](./397145-edge-of-reality-hunters-legacy-collectors-edition.json) |
-| Edge of Reality: Island of Shadows | 397152 | [397152-edge-of-reality-island-of-shadows.json](./397152-edge-of-reality-island-of-shadows.json) |
-| Edge of Reality: Island of Shadows - Collector's Edition | 397153 | [397153-edge-of-reality-island-of-shadows-collectors-edition.json](./397153-edge-of-reality-island-of-shadows-collectors-edition.json) |
 | Edge of Reality: Lethal Predictions | 88995 | [88995-edge-of-reality-lethal-predictions.json](./88995-edge-of-reality-lethal-predictions.json) |
-| Edge of Reality: Lethal Predictions - Collector's Edition | 397141 | [397141-edge-of-reality-lethal-predictions-collectors-edition.json](./397141-edge-of-reality-lethal-predictions-collectors-edition.json) |
-| Edge of Reality: Lost Secrets of the Forest | 397150 | [397150-edge-of-reality-lost-secrets-of-the-forest.json](./397150-edge-of-reality-lost-secrets-of-the-forest.json) |
 | Edge of Reality: Lost Secrets of the Forest Collector's Edition | 197290 | [197290-edge-of-reality-lost-secrets-of-the-forest-collectors-edition.json](./197290-edge-of-reality-lost-secrets-of-the-forest-collectors-edition.json) |
 | Edge of Reality: Mark of Fate | 187904 | [187904-edge-of-reality-mark-of-fate.json](./187904-edge-of-reality-mark-of-fate.json) |
-| Edge of Reality: Mark of Fate - Collector's Edition | 397147 | [397147-edge-of-reality-mark-of-fate-collectors-edition.json](./397147-edge-of-reality-mark-of-fate-collectors-edition.json) |
 | Edge of Reality: Ring of Destiny | 93841 | [93841-edge-of-reality-ring-of-destiny.json](./93841-edge-of-reality-ring-of-destiny.json) |
-| Edge of Reality: Ring of Destiny - Collector's Edition | 397139 | [397139-edge-of-reality-ring-of-destiny-collectors-edition.json](./397139-edge-of-reality-ring-of-destiny-collectors-edition.json) |
-| Edge of Reality: The Legend of Greenbush | 397151 | [397151-edge-of-reality-the-legend-of-greenbush.json](./397151-edge-of-reality-the-legend-of-greenbush.json) |
 | Edge of Reality: The Legend of Greenbush Collector's Edition | 339726 | [339726-edge-of-reality-the-legend-of-greenbush-collectors-edition.json](./339726-edge-of-reality-the-legend-of-greenbush-collectors-edition.json) |
 | Edge of Realm | 269180 | [269180-edge-of-realm.json](./269180-edge-of-realm.json) |
 | Edge of Sanity | 214504 | [214504-edge-of-sanity.json](./214504-edge-of-sanity.json) |
@@ -1358,7 +1341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edge of Time: Rise of the Aeus | 120091 | [120091-edge-of-time-rise-of-the-aeus.json](./120091-edge-of-time-rise-of-the-aeus.json) |
 | Edge of Tomorrow | 152002 | [152002-edge-of-tomorrow.json](./152002-edge-of-tomorrow.json) |
 | Edge of War | 262885 | [262885-edge-of-war.json](./262885-edge-of-war.json) |
-| Edge on Truth | 397008 | [397008-edge-on-truth.json](./397008-edge-on-truth.json) |
 | Edge Out : Escape Game | 90891 | [90891-edge-out-escape-game.json](./90891-edge-out-escape-game.json) |
 | Edge Poker | 394700 | [394700-edge-poker.json](./394700-edge-poker.json) |
 | Edge Road | 258904 | [258904-edge-road.json](./258904-edge-road.json) |
@@ -1478,7 +1460,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Efera & Jiliora: The Emblem From Darkness | 108923 | [108923-efera-and-jiliora-the-emblem-from-darkness.json](./108923-efera-and-jiliora-the-emblem-from-darkness.json) |
 | Effacer: Hangman from the 25th Century | 45932 | [45932-effacer-hangman-from-the-25th-century.json](./45932-effacer-hangman-from-the-25th-century.json) |
 | Effective Immediately | 310180 | [310180-effective-immediately.json](./310180-effective-immediately.json) |
-| Effeminate Touch | 396543 | [396543-effeminate-touch.json](./396543-effeminate-touch.json) |
 | Efficus: Kono Omoi wo Kimi ni... | 339910 | [339910-efficus-kono-omoi-wo-kimi-ni.json](./339910-efficus-kono-omoi-wo-kimi-ni.json) |
 | Effie | 111866 | [111866-effie.json](./111866-effie.json) |
 | Effie: Galand's Edition | 155147 | [155147-effie-galands-edition.json](./155147-effie-galands-edition.json) |
@@ -1643,7 +1624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eggconsole Riglas PC-8801 | 324189 | [324189-eggconsole-riglas-pc-8801.json](./324189-eggconsole-riglas-pc-8801.json) |
 | Eggconsole Rune Worth 2 PC-9801 | 385112 | [385112-eggconsole-rune-worth-2-pc-9801.json](./385112-eggconsole-rune-worth-2-pc-9801.json) |
 | Eggconsole Rune Worth PC-9801 | 343528 | [343528-eggconsole-rune-worth-pc-9801.json](./343528-eggconsole-rune-worth-pc-9801.json) |
-| Eggconsole Schwarzschild II PC-9801 | 396876 | [396876-eggconsole-schwarzschild-ii-pc-9801.json](./396876-eggconsole-schwarzschild-ii-pc-9801.json) |
 | Eggconsole Schwarzschild PC-9801 | 343529 | [343529-eggconsole-schwarzschild-pc-9801.json](./343529-eggconsole-schwarzschild-pc-9801.json) |
 | Eggconsole Seilane PC-8801MkIISR | 308640 | [308640-eggconsole-seilane-pc-8801mkiisr.json](./308640-eggconsole-seilane-pc-8801mkiisr.json) |
 | Eggconsole Shin Maou Golvellius MSX2 | 301180 | [301180-eggconsole-shin-maou-golvellius-msx2.json](./301180-eggconsole-shin-maou-golvellius-msx2.json) |
@@ -1699,7 +1679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Egggs | 181420 | [181420-egggs.json](./181420-egggs.json) |
 | Egghead | 84348 | [84348-egghead.json](./84348-egghead.json) |
 | Egghead Gumpty | 210852 | [210852-egghead-gumpty.json](./210852-egghead-gumpty.json) |
-| Eggheads | 397001 | [397001-eggheads.json](./397001-eggheads.json) |
 | Eggies | 233770 | [233770-eggies.json](./233770-eggies.json) |
 | Eggineer | 169767 | [169767-eggineer.json](./169767-eggineer.json) |
 | Egging On | 294270 | [294270-egging-on.json](./294270-egging-on.json) |
@@ -2193,7 +2172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eldritch Soul | 320839 | [320839-eldritch-soul.json](./320839-eldritch-soul.json) |
 | Eldritch Survivors | 335728 | [335728-eldritch-survivors.json](./335728-eldritch-survivors.json) |
 | Eldritch Tactics: Lichtmond | 301293 | [301293-eldritch-tactics-lichtmond.json](./301293-eldritch-tactics-lichtmond.json) |
-| Eldritch Tales: Inheritance | 396841 | [396841-eldritch-tales-inheritance.json](./396841-eldritch-tales-inheritance.json) |
 | Eldritch Town | 258540 | [258540-eldritch-town.json](./258540-eldritch-town.json) |
 | Eldritch University | 121475 | [121475-eldritch-university.json](./121475-eldritch-university.json) |
 | Eldritch Verdict | 316630 | [316630-eldritch-verdict.json](./316630-eldritch-verdict.json) |
@@ -2787,7 +2765,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elisabeth I. | 94444 | [94444-elisabeth-i.json](./94444-elisabeth-i.json) |
 | Elise | 245365 | [245365-elise.json](./245365-elise.json) |
 | Elise | 285130 | [285130-elise.json](./285130-elise.json) |
-| Elise and the Spellbinding Marionette | 396388 | [396388-elise-and-the-spellbinding-marionette.json](./396388-elise-and-the-spellbinding-marionette.json) |
 | Elise's Peepshow | 161377 | [161377-elises-peepshow.json](./161377-elises-peepshow.json) |
 | Eliseisk 2074 | 167572 | [167572-eliseisk-2074.json](./167572-eliseisk-2074.json) |
 | Elisius | 149040 | [149040-elisius.json](./149040-elisius.json) |
@@ -3940,7 +3917,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ending the Happy Route | 350045 | [350045-ending-the-happy-route.json](./350045-ending-the-happy-route.json) |
 | Ending Way | 189198 | [189198-ending-way.json](./189198-ending-way.json) |
 | Endings | 165668 | [165668-endings.json](./165668-endings.json) |
-| Endix | 396999 | [396999-endix.json](./396999-endix.json) |
 | Endlanders | 192502 | [192502-endlanders.json](./192502-endlanders.json) |
 | Endlanders: First Encounter | 210357 | [210357-endlanders-first-encounter.json](./210357-endlanders-first-encounter.json) |
 | Endless | 150302 | [150302-endless.json](./150302-endless.json) |
@@ -4540,7 +4516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enraged Red Ogre | 264080 | [264080-enraged-red-ogre.json](./264080-enraged-red-ogre.json) |
 | Enraged Rocket House | 57579 | [57579-enraged-rocket-house.json](./57579-enraged-rocket-house.json) |
 | Enscroll | 325754 | [325754-enscroll.json](./325754-enscroll.json) |
-| Ensemble Girls!!: Memories | 397257 | [397257-ensemble-girls-memories.json](./397257-ensemble-girls-memories.json) |
 | Ensemble Stars | 102567 | [102567-ensemble-stars.json](./102567-ensemble-stars.json) |
 | Ensemble Stars! 2 | 197334 | [197334-ensemble-stars-2.json](./197334-ensemble-stars-2.json) |
 | Ensemble Stars!! Music | 145907 | [145907-ensemble-stars-music.json](./145907-ensemble-stars-music.json) |
@@ -4990,7 +4965,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Epics of Distant Realm: Remastered Edition | 114266 | [114266-epics-of-distant-realm-remastered-edition.json](./114266-epics-of-distant-realm-remastered-edition.json) |
 | EpicShop | 176676 | [176676-epicshop.json](./176676-epicshop.json) |
 | Epicure | 133363 | [133363-epicure.json](./133363-epicure.json) |
-| Epicurean | 397261 | [397261-epicurean.json](./397261-epicurean.json) |
 | Epicus Royale | 262756 | [262756-epicus-royale.json](./262756-epicus-royale.json) |
 | EpicWin | 175469 | [175469-epicwin.json](./175469-epicwin.json) |
 | Epidemic | 170689 | [170689-epidemic.json](./170689-epidemic.json) |
@@ -5471,7 +5445,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Black Orion VR | 107408 | [107408-escape-black-orion-vr.json](./107408-escape-black-orion-vr.json) |
 | Escape Blocks | 295269 | [295269-escape-blocks.json](./295269-escape-blocks.json) |
 | Escape Blythe Castle | 250412 | [250412-escape-blythe-castle.json](./250412-escape-blythe-castle.json) |
-| Escape By Spoon | 396421 | [396421-escape-by-spoon.json](./396421-escape-by-spoon.json) |
 | Escape Camp Waddalooh | 75641 | [75641-escape-camp-waddalooh.json](./75641-escape-camp-waddalooh.json) |
 | Escape Capyland | 312620 | [312620-escape-capyland.json](./312620-escape-capyland.json) |
 | Escape Chase Monster | 219254 | [219254-escape-chase-monster.json](./219254-escape-chase-monster.json) |
@@ -7075,7 +7048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evade Zero | 169745 | [169745-evade-zero.json](./169745-evade-zero.json) |
 | Evader | 134786 | [134786-evader.json](./134786-evader.json) |
 | Evader | 290693 | [290693-evader.json](./290693-evader.json) |
-| Evades X | 396444 | [396444-evades-x.json](./396444-evades-x.json) |
 | Evades.io | 112223 | [112223-evades-io.json](./112223-evades-io.json) |
 | Evalina The Sorceress | 254086 | [254086-evalina-the-sorceress.json](./254086-evalina-the-sorceress.json) |
 | Evaluate | 329457 | [329457-evaluate.json](./329457-evaluate.json) |
@@ -7263,7 +7235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ever17: CrossOver Impression | 231449 | [231449-ever17-crossover-impression.json](./231449-ever17-crossover-impression.json) |
 | Ever17: The Out of Infinity | 18037 | [18037-ever17-the-out-of-infinity.json](./18037-ever17-the-out-of-infinity.json) |
 | Everafter Falls | 158629 | [158629-everafter-falls.json](./158629-everafter-falls.json) |
-| Everbark | 397202 | [397202-everbark.json](./397202-everbark.json) |
 | Everbee | 270130 | [270130-everbee.json](./270130-everbee.json) |
 | Everblade | 192806 | [192806-everblade.json](./192806-everblade.json) |
 | Everblood Arena | 167479 | [167479-everblood-arena.json](./167479-everblood-arena.json) |
@@ -7525,7 +7496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Every Morning My Alarm Clock Kills Me | 387001 | [387001-every-morning-my-alarm-clock-kills-me.json](./387001-every-morning-my-alarm-clock-kills-me.json) |
 | Every Party | 70529 | [70529-every-party.json](./70529-every-party.json) |
 | Every Second Counts | 13648 | [13648-every-second-counts.json](./13648-every-second-counts.json) |
-| Every Step Has a Sound | 396619 | [396619-every-step-has-a-sound.json](./396619-every-step-has-a-sound.json) |
 | Every Summer Holiday | 235812 | [235812-every-summer-holiday.json](./235812-every-summer-holiday.json) |
 | Every Wednesday | 387366 | [387366-every-wednesday.json](./387366-every-wednesday.json) |
 | Every Year Banjir | 254765 | [254765-every-year-banjir.json](./254765-every-year-banjir.json) |
