@@ -5393,7 +5393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remote Virtual Cockpit | 109010 | [109010-remote-virtual-cockpit.json](./109010-remote-virtual-cockpit.json) |
 | Remoteness | 190111 | [190111-remoteness.json](./190111-remoteness.json) |
 | Remothered: Broken Porcelain | 117309 | [117309-remothered-broken-porcelain.json](./117309-remothered-broken-porcelain.json) |
-| Remothered: Red Nun's Legacy | 394670 | [394670-remothered-red-nuns-legacy.json](./394670-remothered-red-nuns-legacy.json) |
 | Remothered: Tormented Fathers & Broken Porcelain - Double Pack | 139977 | [139977-remothered-tormented-fathers-and-broken-porcelain-double-pack.json](./139977-remothered-tormented-fathers-and-broken-porcelain-double-pack.json) |
 | Remove | 278749 | [278749-remove.json](./278749-remove.json) |
 | ReMove | 287773 | [287773-remove.json](./287773-remove.json) |
