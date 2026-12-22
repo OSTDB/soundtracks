@@ -55,7 +55,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | U1f439 | 371132 | [371132-u1f439.json](./371132-u1f439.json) |
 | U235 | 122637 | [122637-u235.json](./122637-u235.json) |
 | U27RA R3Z0NANC3 | 143334 | [143334-u27ra-r3z0nanc3.json](./143334-u27ra-r3z0nanc3.json) |
-| U7IF97_Compilation | 398952 | [398952-u7if97-compilation.json](./398952-u7if97-compilation.json) |
 | U96 | 207513 | [207513-u96.json](./207513-u96.json) |
 | UAC Invasion: The Supply Depot | 256868 | [256868-uac-invasion-the-supply-depot.json](./256868-uac-invasion-the-supply-depot.json) |
 | UAC Storage Surplus Project | 306864 | [306864-uac-storage-surplus-project.json](./306864-uac-storage-surplus-project.json) |
@@ -399,17 +398,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultima I | 378512 | [378512-ultima-i.json](./378512-ultima-i.json) |
 | Ultima II: The Revenge of the Enchantress | 2868 | [2868-ultima-ii-the-revenge-of-the-enchantress.json](./2868-ultima-ii-the-revenge-of-the-enchantress.json) |
 | Ultima III: Exodus | 2867 | [2867-ultima-iii-exodus.json](./2867-ultima-iii-exodus.json) |
-| Ultima IV | 400033 | [400033-ultima-iv.json](./400033-ultima-iv.json) |
 | Ultima IV: Quest of the Avatar | 2878 | [2878-ultima-iv-quest-of-the-avatar.json](./2878-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400011 | [400011-ultima-iv-quest-of-the-avatar.json](./400011-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400012 | [400012-ultima-iv-quest-of-the-avatar.json](./400012-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400015 | [400015-ultima-iv-quest-of-the-avatar.json](./400015-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400016 | [400016-ultima-iv-quest-of-the-avatar.json](./400016-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400017 | [400017-ultima-iv-quest-of-the-avatar.json](./400017-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400019 | [400019-ultima-iv-quest-of-the-avatar.json](./400019-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400030 | [400030-ultima-iv-quest-of-the-avatar.json](./400030-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400031 | [400031-ultima-iv-quest-of-the-avatar.json](./400031-ultima-iv-quest-of-the-avatar.json) |
-| Ultima IV: Quest of the Avatar | 400032 | [400032-ultima-iv-quest-of-the-avatar.json](./400032-ultima-iv-quest-of-the-avatar.json) |
 | Ultima IX: Ascension | 7083 | [7083-ultima-ix-ascension.json](./7083-ultima-ix-ascension.json) |
 | Ultima Nex | 365823 | [365823-ultima-nex.json](./365823-ultima-nex.json) |
 | Ultima Online | 3126 | [3126-ultima-online.json](./3126-ultima-online.json) |
@@ -742,7 +731,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Robot League | 435604 | [435604-ultimate-robot-league.json](./435604-ultimate-robot-league.json) |
 | Ultimate Robotoru: Super Alpha Z | 397133 | [397133-ultimate-robotoru-super-alpha-z.json](./397133-ultimate-robotoru-super-alpha-z.json) |
 | Ultimate Rock Climbing Challenge | 306892 | [306892-ultimate-rock-climbing-challenge.json](./306892-ultimate-rock-climbing-challenge.json) |
-| Ultimate Romance Test | 399794 | [399794-ultimate-romance-test.json](./399794-ultimate-romance-test.json) |
 | Ultimate Royal Battlegrounds | 95311 | [95311-ultimate-royal-battlegrounds.json](./95311-ultimate-royal-battlegrounds.json) |
 | Ultimate Runner | 113234 | [113234-ultimate-runner.json](./113234-ultimate-runner.json) |
 | Ultimate Russian Zombie Rush | 29611 | [29611-ultimate-russian-zombie-rush.json](./29611-ultimate-russian-zombie-rush.json) |
@@ -1426,7 +1414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unboxing the mind of a Cryptic Killer | 192087 | [192087-unboxing-the-mind-of-a-cryptic-killer.json](./192087-unboxing-the-mind-of-a-cryptic-killer.json) |
 | Unboxing: 1-Bit Paradox | 348572 | [348572-unboxing-1-bit-paradox.json](./348572-unboxing-1-bit-paradox.json) |
 | Unboxing: Cozy Home Simulator | 334104 | [334104-unboxing-cozy-home-simulator.json](./334104-unboxing-cozy-home-simulator.json) |
-| Unbreachable | 399831 | [399831-unbreachable.json](./399831-unbreachable.json) |
 | Unbreaded | 295731 | [295731-unbreaded.json](./295731-unbreaded.json) |
 | Unbreakable Kimmy Schmidt: Kimmy vs. the Reverend | 256848 | [256848-unbreakable-kimmy-schmidt-kimmy-vs-the-reverend.json](./256848-unbreakable-kimmy-schmidt-kimmy-vs-the-reverend.json) |
 | Unbridled Dungeon | 140702 | [140702-unbridled-dungeon.json](./140702-unbridled-dungeon.json) |
@@ -1888,7 +1875,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UnderDungeon + Cyber Protocol | 237570 | [237570-underdungeon-cyber-protocol.json](./237570-underdungeon-cyber-protocol.json) |
 | UnderDungeon: Deluxe Edition | 250367 | [250367-underdungeon-deluxe-edition.json](./250367-underdungeon-deluxe-edition.json) |
 | UnderEarth | 35066 | [35066-underearth.json](./35066-underearth.json) |
-| Underfang | 399713 | [399713-underfang.json](./399713-underfang.json) |
 | Underfell Neutral Run | 335065 | [335065-underfell-neutral-run.json](./335065-underfell-neutral-run.json) |
 | Underfell: One Hell of a Show | 280946 | [280946-underfell-one-hell-of-a-show.json](./280946-underfell-one-hell-of-a-show.json) |
 | Underfire | 157935 | [157935-underfire.json](./157935-underfire.json) |
@@ -2430,9 +2416,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Union of Koi Musubi | 53879 | [53879-union-of-koi-musubi.json](./53879-union-of-koi-musubi.json) |
 | Unionatic | 166904 | [166904-unionatic.json](./166904-unionatic.json) |
 | UniOne | 47994 | [47994-unione.json](./47994-unione.json) |
-| Unionism Quartet | 399196 | [399196-unionism-quartet.json](./399196-unionism-quartet.json) |
-| Unionism Quartet A3-Days | 399197 | [399197-unionism-quartet-a3-days.json](./399197-unionism-quartet-a3-days.json) |
-| Unionism Quartet B2-Style | 399198 | [399198-unionism-quartet-b2-style.json](./399198-unionism-quartet-b2-style.json) |
 | Unioverse Proving Grounds | 249919 | [249919-unioverse-proving-grounds.json](./249919-unioverse-proving-grounds.json) |
 | UniPlex | 186705 | [186705-uniplex.json](./186705-uniplex.json) |
 | UniqKiller | 307222 | [307222-uniqkiller.json](./307222-uniqkiller.json) |
@@ -2669,7 +2652,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unkore | 151750 | [151750-unkore.json](./151750-unkore.json) |
 | Unlanded | 133122 | [133122-unlanded.json](./133122-unlanded.json) |
 | Unlasting Horror | 29243 | [29243-unlasting-horror.json](./29243-unlasting-horror.json) |
-| Unleash | 398974 | [398974-unleash.json](./398974-unleash.json) |
 | Unleash Hell | 119643 | [119643-unleash-hell.json](./119643-unleash-hell.json) |
 | Unleash The Avatar | 395986 | [395986-unleash-the-avatar.json](./395986-unleash-the-avatar.json) |
 | Unleashed | 334938 | [334938-unleashed.json](./334938-unleashed.json) |
@@ -2677,7 +2659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unleashed Project | 145130 | [145130-unleashed-project.json](./145130-unleashed-project.json) |
 | Unleaving | 274707 | [274707-unleaving.json](./274707-unleaving.json) |
 | Unless | 314962 | [314962-unless.json](./314962-unless.json) |
-| Unless Terminalia | 399081 | [399081-unless-terminalia.json](./399081-unless-terminalia.json) |
 | Unlich | 315711 | [315711-unlich.json](./315711-unlich.json) |
 | Unlife | 151127 | [151127-unlife.json](./151127-unlife.json) |
 | Unlight | 59839 | [59839-unlight.json](./59839-unlight.json) |
@@ -2772,7 +2753,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unmetaverse | 190251 | [190251-unmetaverse.json](./190251-unmetaverse.json) |
 | Unmoor | 89341 | [89341-unmoor.json](./89341-unmoor.json) |
 | Unmourned | 330058 | [330058-unmourned.json](./330058-unmourned.json) |
-| Unmourned VR | 399238 | [399238-unmourned-vr.json](./399238-unmourned-vr.json) |
 | Unmurk | 350386 | [350386-unmurk.json](./350386-unmurk.json) |
 | Unnamed | 130139 | [130139-unnamed.json](./130139-unnamed.json) |
 | Unnamed | 401242 | [401242-unnamed.json](./401242-unnamed.json) |
@@ -2994,7 +2974,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unscripted | 223383 | [223383-unscripted.json](./223383-unscripted.json) |
 | Unscripted Fate | 295210 | [295210-unscripted-fate.json](./295210-unscripted-fate.json) |
 | Unsealed: The Mare | 384922 | [384922-unsealed-the-mare.json](./384922-unsealed-the-mare.json) |
-| Unseasonable Flowering | 399221 | [399221-unseasonable-flowering.json](./399221-unseasonable-flowering.json) |
 | Unseen | 165918 | [165918-unseen.json](./165918-unseen.json) |
 | Unseen | 328940 | [328940-unseen.json](./328940-unseen.json) |
 | Unseen | 372383 | [372383-unseen.json](./372383-unseen.json) |
@@ -3134,7 +3113,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Until the End | 370594 | [370594-until-the-end.json](./370594-until-the-end.json) |
 | Until the Last | 59144 | [59144-until-the-last.json](./59144-until-the-last.json) |
 | Until The Last Bullet | 270823 | [270823-until-the-last-bullet.json](./270823-until-the-last-bullet.json) |
-| Until the Last Philomel | 399077 | [399077-until-the-last-philomel.json](./399077-until-the-last-philomel.json) |
 | Until the Last Plane | 132414 | [132414-until-the-last-plane.json](./132414-until-the-last-plane.json) |
 | Until the Last Plane 1942 | 278347 | [278347-until-the-last-plane-1942.json](./278347-until-the-last-plane-1942.json) |
 | Until the Night | 202734 | [202734-until-the-night.json](./202734-until-the-night.json) |
@@ -3575,7 +3553,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Platinum Edition | 238741 | [238741-urban-flow-platinum-edition.json](./238741-urban-flow-platinum-edition.json) |
 | Urban Flow: Platinum Edition | 251493 | [251493-urban-flow-platinum-edition.json](./251493-urban-flow-platinum-edition.json) |
 | Urban Flow: Prime Edition | 242625 | [242625-urban-flow-prime-edition.json](./242625-urban-flow-prime-edition.json) |
-| Urban Flow: Pro Edition | 399829 | [399829-urban-flow-pro-edition.json](./399829-urban-flow-pro-edition.json) |
 | Urban Flow: Silver Edition | 250390 | [250390-urban-flow-silver-edition.json](./250390-urban-flow-silver-edition.json) |
 | Urban Flow: Street Symphony | 304788 | [304788-urban-flow-street-symphony.json](./304788-urban-flow-street-symphony.json) |
 | Urban Flow: Streets Supplement | 240403 | [240403-urban-flow-streets-supplement.json](./240403-urban-flow-streets-supplement.json) |
@@ -3652,7 +3629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urbek City Builder | 151535 | [151535-urbek-city-builder.json](./151535-urbek-city-builder.json) |
 | Urbek City Builder: Defend the City | 236234 | [236234-urbek-city-builder-defend-the-city.json](./236234-urbek-city-builder-defend-the-city.json) |
 | Urbek City Builder: Trains | 282261 | [282261-urbek-city-builder-trains.json](./282261-urbek-city-builder-trains.json) |
-| Urbex | 399156 | [399156-urbex.json](./399156-urbex.json) |
 | Urbex Alone | 285406 | [285406-urbex-alone.json](./285406-urbex-alone.json) |
 | Urbex Murder | 324060 | [324060-urbex-murder.json](./324060-urbex-murder.json) |
 | Urbex Night Security | 235953 | [235953-urbex-night-security.json](./235953-urbex-night-security.json) |
@@ -3686,7 +3662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urmă | 343152 | [343152-urma.json](./343152-urma.json) |
 | Uro | 111784 | [111784-uro.json](./111784-uro.json) |
 | Uro2 | 125121 | [125121-uro2.json](./125121-uro2.json) |
-| Uroboros | 399020 | [399020-uroboros.json](./399020-uroboros.json) |
 | Urok | 319766 | [319766-urok.json](./319766-urok.json) |
 | Urok | 380735 | [380735-urok.json](./380735-urok.json) |
 | Uropa 2: The Ulterior Colony | 91822 | [91822-uropa-2-the-ulterior-colony.json](./91822-uropa-2-the-ulterior-colony.json) |
