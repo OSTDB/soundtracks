@@ -50,7 +50,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z-End | 74691 | [74691-z-end.json](./74691-z-end.json) |
 | Z-Factor | 305933 | [305933-z-factor.json](./305933-z-factor.json) |
 | Z-Grav: Clash | 263222 | [263222-z-grav-clash.json](./263222-z-grav-clash.json) |
-| Z-Lestial | 395894 | [395894-z-lestial.json](./395894-z-lestial.json) |
 | Z-Man | 284305 | [284305-z-man.json](./284305-z-man.json) |
 | Z-MMO | 55919 | [55919-z-mmo.json](./55919-z-mmo.json) |
 | Z-ombie Apocalypse: Mark Feygin's War | 312499 | [312499-z-ombie-apocalypse-mark-feygins-war.json](./312499-z-ombie-apocalypse-mark-feygins-war.json) |
@@ -259,7 +258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zài Mòrì Qiánxī Děngdài Fàngqíng | 115346 | [115346-zai-mori-qianxi-dengdai-fangqing.json](./115346-zai-mori-qianxi-dengdai-fangqing.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kounin: KanKen DS | 288658 | [288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json](./288658-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-ds.json) |
 | Zaidan Houjin Nippon Kanji Nouryoku Kentei Kyoukai Kyouryoku: Kanken DS Training | 123032 | [123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json](./123032-zaidan-houjin-nippon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-ds-training.json) |
-| Zàijiàn Duàn Dāo | 395912 | [395912-zaijian-duan-dao.json](./395912-zaijian-duan-dao.json) |
 | Zaitaku Touhyou System: Spat4-Wide | 37749 | [37749-zaitaku-touhyou-system-spat4-wide.json](./37749-zaitaku-touhyou-system-spat4-wide.json) |
 | Zak | 125835 | [125835-zak.json](./125835-zak.json) |
 | Zak McKracken and the Alien Mindbenders | 106 | [106-zak-mckracken-and-the-alien-mindbenders.json](./106-zak-mckracken-and-the-alien-mindbenders.json) |
@@ -909,7 +907,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenless Zone Zero: Update 2.4 - On the Precipice of the Abyss | 377975 | [377975-zenless-zone-zero-update-2-4-on-the-precipice-of-the-abyss.json](./377975-zenless-zone-zero-update-2-4-on-the-precipice-of-the-abyss.json) |
 | Zenless Zone Zero: Update 2.5 - To Be Fuel for the Night | 381220 | [381220-zenless-zone-zero-update-2-5-to-be-fuel-for-the-night.json](./381220-zenless-zone-zero-update-2-5-to-be-fuel-for-the-night.json) |
 | Zenless Zone Zero: Update 2.6 - Encore for an Old Dream | 388532 | [388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json](./388532-zenless-zone-zero-update-2-6-encore-for-an-old-dream.json) |
-| Zenless Zone Zero: Update 2.7 - Champions Never Fall to the Past | 395633 | [395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json](./395633-zenless-zone-zero-update-2-7-champions-never-fall-to-the-past.json) |
 | Zenmai Zamurai | 124128 | [124128-zenmai-zamurai.json](./124128-zenmai-zamurai.json) |
 | Zeno | 186429 | [186429-zeno.json](./186429-zeno.json) |
 | Zeno | 281232 | [281232-zeno.json](./281232-zeno.json) |
@@ -1214,7 +1211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta | 11697 | [11697-zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta.json](./11697-zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta.json) |
 | Zettai Zetsumei Toshi 4: Summer Memories | 11698 | [11698-zettai-zetsumei-toshi-4-summer-memories.json](./11698-zettai-zetsumei-toshi-4-summer-memories.json) |
 | Zettavolt Trigger | 108051 | [108051-zettavolt-trigger.json](./108051-zettavolt-trigger.json) |
-| Zetton's One Trillion Degree Derby | 395895 | [395895-zettons-one-trillion-degree-derby.json](./395895-zettons-one-trillion-degree-derby.json) |
 | Zeus + Poseidon | 90554 | [90554-zeus-poseidon.json](./90554-zeus-poseidon.json) |
 | Zeus Battlegrounds | 76358 | [76358-zeus-battlegrounds.json](./76358-zeus-battlegrounds.json) |
 | Zeus Begins | 120726 | [120726-zeus-begins.json](./120726-zeus-begins.json) |
@@ -1392,7 +1388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zip | 60252 | [60252-zip.json](./60252-zip.json) |
 | Zip A Doo | 91377 | [91377-zip-a-doo.json](./91377-zip-a-doo.json) |
 | Zip Puzzle | 348119 | [348119-zip-puzzle.json](./348119-zip-puzzle.json) |
-| Zip Up | 395853 | [395853-zip-up.json](./395853-zip-up.json) |
 | Zip Zap | 45357 | [45357-zip-zap.json](./45357-zip-zap.json) |
 | Zip Zap | 95687 | [95687-zip-zap.json](./95687-zip-zap.json) |
 | Zip: Set One | 186160 | [186160-zip-set-one.json](./186160-zip-set-one.json) |
