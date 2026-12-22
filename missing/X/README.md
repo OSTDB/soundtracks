@@ -600,7 +600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xel: Save the World Edition | 210946 | [210946-xel-save-the-world-edition.json](./210946-xel-save-the-world-edition.json) |
 | Xelan Force | 277340 | [277340-xelan-force.json](./277340-xelan-force.json) |
 | Xelphi: Second Limit | 213894 | [213894-xelphi-second-limit.json](./213894-xelphi-second-limit.json) |
-| Xelvita | 398600 | [398600-xelvita.json](./398600-xelvita.json) |
 | Xemo: Robot Sim | 30939 | [30939-xemo-robot-sim.json](./30939-xemo-robot-sim.json) |
 | Xen | 312536 | [312536-xen.json](./312536-xen.json) |
 | Xen the Alien | 113567 | [113567-xen-the-alien.json](./113567-xen-the-alien.json) |
@@ -869,7 +868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiǎoyuán Kǒusuàn | 333446 | [333446-xiaoyuan-kousuan.json](./333446-xiaoyuan-kousuan.json) |
 | Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
 | Xiàrì de Huíyì | 163905 | [163905-xiari-de-huiyi.json](./163905-xiari-de-huiyi.json) |
-| Xiàrì Wùyǔ | 397625 | [397625-xiari-wuyu.json](./397625-xiari-wuyu.json) |
 | Xiàyīzhàn Jiānghú II | 150380 | [150380-xiayizhan-jianghu-ii.json](./150380-xiayizhan-jianghu-ii.json) |
 | Xibalba | 287599 | [287599-xibalba.json](./287599-xibalba.json) |
 | Xibalba | 61156 | [61156-xibalba.json](./61156-xibalba.json) |
