@@ -312,7 +312,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake 1.5 | 117771 | [117771-quake-1-5.json](./117771-quake-1-5.json) |
 | Quake 2 TC | 201187 | [201187-quake-2-tc.json](./201187-quake-2-tc.json) |
 | Quake 2: Co-Op or Die! | 94997 | [94997-quake-2-co-op-or-die.json](./94997-quake-2-co-op-or-die.json) |
-| Quake 3 Fortress | 397034 | [397034-quake-3-fortress.json](./397034-quake-3-fortress.json) |
 | Quake 3 Rally | 278874 | [278874-quake-3-rally.json](./278874-quake-3-rally.json) |
 | Quake 4 | 356 | [356-quake-4.json](./356-quake-4.json) |
 | Quake 4: Lightning Fast Mod Doom Edition | 159050 | [159050-quake-4-lightning-fast-mod-doom-edition.json](./159050-quake-4-lightning-fast-mod-doom-edition.json) |
@@ -831,7 +830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quench | 106138 | [106138-quench.json](./106138-quench.json) |
 | QuentBlast | 218666 | [218666-quentblast.json](./218666-quentblast.json) |
 | Quento | 90205 | [90205-quento.json](./90205-quento.json) |
-| Querent | 396859 | [396859-querent.json](./396859-querent.json) |
 | Quescaper | 306262 | [306262-quescaper.json](./306262-quescaper.json) |
 | Quest | 308451 | [308451-quest.json](./308451-quest.json) |
 | Quest | 394628 | [394628-quest.json](./394628-quest.json) |
@@ -1387,7 +1385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qwepoi | 292255 | [292255-qwepoi.json](./292255-qwepoi.json) |
 | Qwert: A New Type of Word Game! | 250270 | [250270-qwert-a-new-type-of-word-game.json](./250270-qwert-a-new-type-of-word-game.json) |
 | Qwerty | 209743 | [209743-qwerty.json](./209743-qwerty.json) |
-| Qwerty Garden | 396585 | [396585-qwerty-garden.json](./396585-qwerty-garden.json) |
 | Qwerty Quest | 238787 | [238787-qwerty-quest.json](./238787-qwerty-quest.json) |
 | Qwerty Warriors 2 | 334229 | [334229-qwerty-warriors-2.json](./334229-qwerty-warriors-2.json) |
 | Qwerty's Prison | 120602 | [120602-qwertys-prison.json](./120602-qwertys-prison.json) |
