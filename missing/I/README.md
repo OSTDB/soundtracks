@@ -6322,6 +6322,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iron Power | 59251 | [59251-iron-power.json](./59251-iron-power.json) |
 | Iron Psycho: Retro | 348543 | [348543-iron-psycho-retro.json](./348543-iron-psycho-retro.json) |
 | Iron Quest | 57754 | [57754-iron-quest.json](./57754-iron-quest.json) |
+| Iron Rail Girls: Last Train Draisine | 437851 | [437851-iron-rail-girls-last-train-draisine.json](./437851-iron-rail-girls-last-train-draisine.json) |
 | Iron Rails | 179588 | [179588-iron-rails.json](./179588-iron-rails.json) |
 | Iron Rain | 346591 | [346591-iron-rain.json](./346591-iron-rain.json) |
 | Iron Ranger | 351009 | [351009-iron-ranger.json](./351009-iron-ranger.json) |
