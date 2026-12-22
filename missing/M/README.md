@@ -14007,7 +14007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Moves: Among Stars | 160064 | [160064-mini-moves-among-stars.json](./160064-mini-moves-among-stars.json) |
 | Mini MSX | 273531 | [273531-mini-msx.json](./273531-mini-msx.json) |
 | Mini Ninjas | 2192 | [2192-mini-ninjas.json](./2192-mini-ninjas.json) |
-| Mini Ninjas | 398389 | [398389-mini-ninjas.json](./398389-mini-ninjas.json) |
 | Mini Nuts | 61481 | [61481-mini-nuts.json](./61481-mini-nuts.json) |
 | Mini Party | 83857 | [83857-mini-party.json](./83857-mini-party.json) |
 | Mini Pipes | 195147 | [195147-mini-pipes.json](./195147-mini-pipes.json) |
