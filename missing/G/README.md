@@ -283,6 +283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gacha Idle | 347579 | [347579-gacha-idle.json](./347579-gacha-idle.json) |
 | Gacha Life | 125828 | [125828-gacha-life.json](./125828-gacha-life.json) |
 | Gacha Life 2 | 307274 | [307274-gacha-life-2.json](./307274-gacha-life-2.json) |
+| Gacha Mash Fight | 437883 | [437883-gacha-mash-fight.json](./437883-gacha-mash-fight.json) |
 | Gacha Memories | 102680 | [102680-gacha-memories.json](./102680-gacha-memories.json) |
 | Gacha Pets | 296531 | [296531-gacha-pets.json](./296531-gacha-pets.json) |
 | Gacha Resort | 323076 | [323076-gacha-resort.json](./323076-gacha-resort.json) |
@@ -7889,6 +7890,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GoSickRogue | 260591 | [260591-gosickrogue.json](./260591-gosickrogue.json) |
 | Gospel of Abaddon | 148789 | [148789-gospel-of-abaddon.json](./148789-gospel-of-abaddon.json) |
 | Gospel of Eve | 225268 | [225268-gospel-of-eve.json](./225268-gospel-of-eve.json) |
+| Gospel of Steel | 437888 | [437888-gospel-of-steel.json](./437888-gospel-of-steel.json) |
 | Gossamer | 212184 | [212184-gossamer.json](./212184-gossamer.json) |
 | Gossamer | 387109 | [387109-gossamer.json](./387109-gossamer.json) |
 | Gossamer Matrix | 211722 | [211722-gossamer-matrix.json](./211722-gossamer-matrix.json) |
