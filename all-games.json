@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T05:35:54.661Z",
-  "total_soundtracks": 4311,
+  "generated_at": "2026-12-22T06:35:55.174Z",
+  "total_soundtracks": 4312,
   "games": [
     {
       "igdb_id": 292844,
@@ -22174,6 +22174,20 @@
           "album_name": "Hollow Knight: Silksong (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mvEK1s3lpArLiUVRkqoD5",
           "apple_music_url": "https://music.apple.com/us/album/hollow-knight-silksong-original-soundtrack/1838949732",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 397543,
+      "game_name": "Home Invader",
+      "game_url": "https://ostdb.net/games/home-invader",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9250e376d5a810da6d2c9f1",
+      "albums": [
+        {
+          "album_name": "Home Invader (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3BfAJxeJXsEs9YfxfgOnKa",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -51935,7 +51949,7 @@
         {
           "album_name": "UFO 50 Nonograms (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2fIPZaHpb32JbqLTCLFnaF",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ufo-50-nonograms-original-video-game-soundtrack/6783532393",
           "album_link_url": ""
         }
       ]
