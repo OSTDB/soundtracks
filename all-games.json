@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T00:55:56.109Z",
-  "total_soundtracks": 4299,
+  "generated_at": "2026-12-22T01:05:54.978Z",
+  "total_soundtracks": 4300,
   "games": [
     {
       "igdb_id": 292844,
@@ -24564,6 +24564,20 @@
           "album_name": "Katanaut (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7gm6WUmeHADQZJzctLJihT",
           "apple_music_url": "https://music.apple.com/us/album/katanaut-original-video-game-soundtrack/1838634096",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398683,
+      "game_name": "Katanegai",
+      "game_url": "https://ostdb.net/games/katanegai",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273acfd8cc39df1efa03ba56379",
+      "albums": [
+        {
+          "album_name": "Katanegai Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1RxALW70dzb4iXG3wRDzs0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
