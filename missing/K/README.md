@@ -2987,7 +2987,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Killmage | 292452 | [292452-killmage.json](./292452-killmage.json) |
 | Killmaiden | 295895 | [295895-killmaiden.json](./295895-killmaiden.json) |
 | Killmist Enclave | 244579 | [244579-killmist-enclave.json](./244579-killmist-enclave.json) |
-| Killnetic | 398059 | [398059-killnetic.json](./398059-killnetic.json) |
 | Killon | 261718 | [261718-killon.json](./261718-killon.json) |
 | Killover | 361815 | [361815-killover.json](./361815-killover.json) |
 | Killpaku! | 321380 | [321380-killpaku.json](./321380-killpaku.json) |
