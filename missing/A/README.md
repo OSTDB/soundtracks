@@ -1150,6 +1150,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Pointless Adventure | 213346 | [213346-a-pointless-adventure.json](./213346-a-pointless-adventure.json) |
 | A ponte | 231208 | [231208-a-ponte.json](./231208-a-ponte.json) |
 | A Porter Story | 365038 | [365038-a-porter-story.json](./365038-a-porter-story.json) |
+| A Portrait of a Gentleman | 437172 | [437172-a-portrait-of-a-gentleman.json](./437172-a-portrait-of-a-gentleman.json) |
 | A Portrait of Feathers | 217610 | [217610-a-portrait-of-feathers.json](./217610-a-portrait-of-feathers.json) |
 | A Postcard From Afthonia | 252069 | [252069-a-postcard-from-afthonia.json](./252069-a-postcard-from-afthonia.json) |
 | A Posteriori | 279809 | [279809-a-posteriori.json](./279809-a-posteriori.json) |
@@ -1791,6 +1792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A-Ressha de Ikou: The 21st Century - Perfect Set | 272679 | [272679-a-ressha-de-ikou-the-21st-century-perfect-set.json](./272679-a-ressha-de-ikou-the-21st-century-perfect-set.json) |
 | A-Sock-Ellipse Now! | 70077 | [70077-a-sock-ellipse-now.json](./70077-a-sock-ellipse-now.json) |
 | A-Spec: First Assault | 154160 | [154160-a-spec-first-assault.json](./154160-a-spec-first-assault.json) |
+| A-Star Runner 3D | 437135 | [437135-a-star-runner-3d.json](./437135-a-star-runner-3d.json) |
 | A-Star Theft | 156956 | [156956-a-star-theft.json](./156956-a-star-theft.json) |
 | A-Team | 131068 | [131068-a-team.json](./131068-a-team.json) |
 | A-Tech Cybernetic | 29806 | [29806-a-tech-cybernetic.json](./29806-a-tech-cybernetic.json) |
@@ -3148,6 +3150,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Acidtrip | 135324 | [135324-acidtrip.json](./135324-acidtrip.json) |
 | Acies: Battle Runes | 142594 | [142594-acies-battle-runes.json](./142594-acies-battle-runes.json) |
 | Aciiiiiiiiiiiiiiid | 147559 | [147559-aciiiiiiiiiiiiiiid.json](./147559-aciiiiiiiiiiiiiiid.json) |
+| Acinaces | 437127 | [437127-acinaces.json](./437127-acinaces.json) |
 | Ack-Ack Attack! | 79318 | [79318-ack-ack-attack.json](./79318-ack-ack-attack.json) |
 | Ackeron | 207970 | [207970-ackeron.json](./207970-ackeron.json) |
 | Acko's Mach-Bike Race | 343701 | [343701-ackos-mach-bike-race.json](./343701-ackos-mach-bike-race.json) |
@@ -16426,6 +16429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes of the Singularity: Escalation - Turtle Wars | 124925 | [124925-ashes-of-the-singularity-escalation-turtle-wars.json](./124925-ashes-of-the-singularity-escalation-turtle-wars.json) |
 | Ashes of the Singularity: Escalation - Turtle Wars | 170298 | [170298-ashes-of-the-singularity-escalation-turtle-wars.json](./170298-ashes-of-the-singularity-escalation-turtle-wars.json) |
 | Ashes of the Singularity: Escalation Gold | 52605 | [52605-ashes-of-the-singularity-escalation-gold.json](./52605-ashes-of-the-singularity-escalation-gold.json) |
+| Ashes of the Swarm | 437136 | [437136-ashes-of-the-swarm.json](./437136-ashes-of-the-swarm.json) |
 | Ashes of the Union | 309710 | [309710-ashes-of-the-union.json](./309710-ashes-of-the-union.json) |
 | Ashes of War | 369665 | [369665-ashes-of-war.json](./369665-ashes-of-war.json) |
 | Ashes of Xun | 377678 | [377678-ashes-of-xun.json](./377678-ashes-of-xun.json) |
