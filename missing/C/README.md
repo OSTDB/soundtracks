@@ -497,7 +497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Calamai Kid | 95688 | [95688-calamai-kid.json](./95688-calamai-kid.json) |
 | Calamari Capsize | 266346 | [266346-calamari-capsize.json](./266346-calamari-capsize.json) |
 | Calamari Clash | 127844 | [127844-calamari-clash.json](./127844-calamari-clash.json) |
-| Calame | 399999 | [399999-calame.json](./399999-calame.json) |
 | Calamity | 303719 | [303719-calamity.json](./303719-calamity.json) |
 | Calamity | 313596 | [313596-calamity.json](./313596-calamity.json) |
 | Calamity | 364103 | [364103-calamity.json](./364103-calamity.json) |
@@ -1063,7 +1062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Calm Horizon | 380050 | [380050-calm-horizon.json](./380050-calm-horizon.json) |
 | Calm Skies | 318295 | [318295-calm-skies.json](./318295-calm-skies.json) |
 | Calm the Storm | 350351 | [350351-calm-the-storm.json](./350351-calm-the-storm.json) |
-| Calm the Wolf | 399246 | [399246-calm-the-wolf.json](./399246-calm-the-wolf.json) |
 | Calm Time | 122999 | [122999-calm-time.json](./122999-calm-time.json) |
 | Calme | 217182 | [217182-calme.json](./217182-calme.json) |
 | Calmed by the Dark | 282356 | [282356-calmed-by-the-dark.json](./282356-calmed-by-the-dark.json) |
@@ -1381,7 +1379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CanBoom VR | 55375 | [55375-canboom-vr.json](./55375-canboom-vr.json) |
 | CanCan the Game | 158810 | [158810-cancan-the-game.json](./158810-cancan-the-game.json) |
 | Canceled! Super Puzzles Dream | 192034 | [192034-canceled-super-puzzles-dream.json](./192034-canceled-super-puzzles-dream.json) |
-| Cancelled Christmas | 399267 | [399267-cancelled-christmas.json](./399267-cancelled-christmas.json) |
 | Candace Kane's Candy Factory | 4744 | [4744-candace-kanes-candy-factory.json](./4744-candace-kanes-candy-factory.json) |
 | Candance Kane's Candy Factory | 137475 | [137475-candance-kanes-candy-factory.json](./137475-candance-kanes-candy-factory.json) |
 | Candela | 193258 | [193258-candela.json](./193258-candela.json) |
@@ -2100,7 +2097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Captain Planet and the Planeteers | 11991 | [11991-captain-planet-and-the-planeteers.json](./11991-captain-planet-and-the-planeteers.json) |
 | Captain Planet and the Planeteers | 203494 | [203494-captain-planet-and-the-planeteers.json](./203494-captain-planet-and-the-planeteers.json) |
 | Captain Planet and the Planeteers | 4384 | [4384-captain-planet-and-the-planeteers.json](./4384-captain-planet-and-the-planeteers.json) |
-| Captain Pogo | 399917 | [399917-captain-pogo.json](./399917-captain-pogo.json) |
 | Captain Power and the Soldiers of the Future | 84294 | [84294-captain-power-and-the-soldiers-of-the-future.json](./84294-captain-power-and-the-soldiers-of-the-future.json) |
 | Captain Power: Daisakusen Volcania-jou | 385526 | [385526-captain-power-daisakusen-volcania-jou.json](./385526-captain-power-daisakusen-volcania-jou.json) |
 | Captain Prosper | 158122 | [158122-captain-prosper.json](./158122-captain-prosper.json) |
@@ -2745,7 +2741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card-en-Ciel: The World of the "Blaster Master Zero Series" | 391867 | [391867-card-en-ciel-the-world-of-the-blaster-master-zero-series.json](./391867-card-en-ciel-the-world-of-the-blaster-master-zero-series.json) |
 | Card-Jitsu | 200379 | [200379-card-jitsu.json](./200379-card-jitsu.json) |
 | Card'em All! | 346201 | [346201-cardem-all.json](./346201-cardem-all.json) |
-| Card&Casino | 399617 | [399617-card-and-casino.json](./399617-card-and-casino.json) |
 | Cardaclysm | 133093 | [133093-cardaclysm.json](./133093-cardaclysm.json) |
 | Cardaire | 319691 | [319691-cardaire.json](./319691-cardaire.json) |
 | Cardaire: Eternal Aces | 378441 | [378441-cardaire-eternal-aces.json](./378441-cardaire-eternal-aces.json) |
@@ -2772,7 +2767,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cardbob | 217216 | [217216-cardbob.json](./217216-cardbob.json) |
 | Cardborne | 390144 | [390144-cardborne.json](./390144-cardborne.json) |
 | Cardbot | 159819 | [159819-cardbot.json](./159819-cardbot.json) |
-| Cardbound Heroes | 399138 | [399138-cardbound-heroes.json](./399138-cardbound-heroes.json) |
 | Cardburners | 346229 | [346229-cardburners.json](./346229-cardburners.json) |
 | Cardbuster | 211477 | [211477-cardbuster.json](./211477-cardbuster.json) |
 | Cardcaptor Sakura: Clow Card Magic | 69577 | [69577-cardcaptor-sakura-clow-card-magic.json](./69577-cardcaptor-sakura-clow-card-magic.json) |
@@ -2892,7 +2886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cardrottini | 347031 | [347031-cardrottini.json](./347031-cardrottini.json) |
 | Cardrunners | 348118 | [348118-cardrunners.json](./348118-cardrunners.json) |
 | Cards | 12918 | [12918-cards.json](./12918-cards.json) |
-| Cards & Cannons | 399261 | [399261-cards-and-cannons.json](./399261-cards-and-cannons.json) |
 | Cards & Crystals | 156007 | [156007-cards-and-crystals.json](./156007-cards-and-crystals.json) |
 | Cards & Dragon Sealed | 206430 | [206430-cards-and-dragon-sealed.json](./206430-cards-and-dragon-sealed.json) |
 | Cards & Tankards | 143354 | [143354-cards-and-tankards.json](./143354-cards-and-tankards.json) |
@@ -3649,7 +3642,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Casino Games II | 206891 | [206891-casino-games-ii.json](./206891-casino-games-ii.json) |
 | Casino Games Solitaire | 217659 | [217659-casino-games-solitaire.json](./217659-casino-games-solitaire.json) |
 | Casino Golf | 204283 | [204283-casino-golf.json](./204283-casino-golf.json) |
-| Casino Heaven: Slots & Bonus Games | 400046 | [400046-casino-heaven-slots-and-bonus-games.json](./400046-casino-heaven-slots-and-bonus-games.json) |
 | Casino Heist | 243587 | [243587-casino-heist.json](./243587-casino-heist.json) |
 | Casino Heist: Aruba | 327449 | [327449-casino-heist-aruba.json](./327449-casino-heist-aruba.json) |
 | Casino Heist: Escape Room | 302052 | [302052-casino-heist-escape-room.json](./302052-casino-heist-escape-room.json) |
@@ -3716,7 +3708,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cassandra's Fabulous Foray | 67931 | [67931-cassandras-fabulous-foray.json](./67931-cassandras-fabulous-foray.json) |
 | Cassandra's Journey 2: The Fifth Sun of Nostradamus | 56901 | [56901-cassandras-journey-2-the-fifth-sun-of-nostradamus.json](./56901-cassandras-journey-2-the-fifth-sun-of-nostradamus.json) |
 | Cassandra's Journey: The Legacy of Nostradamus | 64725 | [64725-cassandras-journey-the-legacy-of-nostradamus.json](./64725-cassandras-journey-the-legacy-of-nostradamus.json) |
-| Casse-Croute Deckbuilder | 399401 | [399401-casse-croute-deckbuilder.json](./399401-casse-croute-deckbuilder.json) |
 | Cassette | 295291 | [295291-cassette.json](./295291-cassette.json) |
 | Cassette 50 | 93344 | [93344-cassette-50.json](./93344-cassette-50.json) |
 | Cassette Beasts: Complete Edition | 434623 | [434623-cassette-beasts-complete-edition.json](./434623-cassette-beasts-complete-edition.json) |
@@ -4352,7 +4343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Commandos | 235009 | [235009-cat-commandos.json](./235009-cat-commandos.json) |
 | Cat Condo | 87500 | [87500-cat-condo.json](./87500-cat-condo.json) |
 | Cat Cosmic Puzzle | 347317 | [347317-cat-cosmic-puzzle.json](./347317-cat-cosmic-puzzle.json) |
-| Cat Cottage | 399553 | [399553-cat-cottage.json](./399553-cat-cottage.json) |
 | Cat Couple | 334804 | [334804-cat-couple.json](./334804-cat-couple.json) |
 | Cat Crunch | 304955 | [304955-cat-crunch.json](./304955-cat-crunch.json) |
 | Cat Cursor by Travellin Cats | 394275 | [394275-cat-cursor-by-travellin-cats.json](./394275-cat-cursor-by-travellin-cats.json) |
@@ -5031,7 +5021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cats & Late Nights | 435336 | [435336-cats-and-late-nights.json](./435336-cats-and-late-nights.json) |
 | Cats & Soup | 174818 | [174818-cats-and-soup.json](./174818-cats-and-soup.json) |
 | Cats & Soup: Fluffy Town | 383150 | [383150-cats-and-soup-fluffy-town.json](./383150-cats-and-soup-fluffy-town.json) |
-| Cats & Soup: Magic Recipe | 399748 | [399748-cats-and-soup-magic-recipe.json](./399748-cats-and-soup-magic-recipe.json) |
 | Cats Academy | 141766 | [141766-cats-academy.json](./141766-cats-academy.json) |
 | Cats and Coins | 183486 | [183486-cats-and-coins.json](./183486-cats-and-coins.json) |
 | Cats and Cows | 377933 | [377933-cats-and-cows.json](./377933-cats-and-cows.json) |
@@ -5523,7 +5512,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cazzarion: Jetpack Fighter | 378178 | [378178-cazzarion-jetpack-fighter.json](./378178-cazzarion-jetpack-fighter.json) |
 | Cazzarion: Jumping Tiger | 308304 | [308304-cazzarion-jumping-tiger.json](./308304-cazzarion-jumping-tiger.json) |
 | Cazzarion: Kutululu | 347065 | [347065-cazzarion-kutululu.json](./347065-cazzarion-kutululu.json) |
-| Cazzarion: Laser Puzzle | 399876 | [399876-cazzarion-laser-puzzle.json](./399876-cazzarion-laser-puzzle.json) |
 | Cazzarion: Little Dragon | 343497 | [343497-cazzarion-little-dragon.json](./343497-cazzarion-little-dragon.json) |
 | Cazzarion: Mosquito Hunt | 308305 | [308305-cazzarion-mosquito-hunt.json](./308305-cazzarion-mosquito-hunt.json) |
 | Cazzarion: Pop The Bubbles | 296737 | [296737-cazzarion-pop-the-bubbles.json](./296737-cazzarion-pop-the-bubbles.json) |
@@ -5641,7 +5629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Celerity | 185903 | [185903-celerity.json](./185903-celerity.json) |
 | Celeros | 294351 | [294351-celeros.json](./294351-celeros.json) |
 | Celestarium | 226300 | [226300-celestarium.json](./226300-celestarium.json) |
-| Celestay Craft&Slowlife | 399260 | [399260-celestay-craft-and-slowlife.json](./399260-celestay-craft-and-slowlife.json) |
 | Celeste 64: Fragments of the Mountain | 284430 | [284430-celeste-64-fragments-of-the-mountain.json](./284430-celeste-64-fragments-of-the-mountain.json) |
 | Celeste Advance | 364546 | [364546-celeste-advance.json](./364546-celeste-advance.json) |
 | Celeste Blue Wizard Luna | 383293 | [383293-celeste-blue-wizard-luna.json](./383293-celeste-blue-wizard-luna.json) |
@@ -5966,7 +5953,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ceradin | 126041 | [126041-ceradin.json](./126041-ceradin.json) |
 | Ceramic Crashers | 318529 | [318529-ceramic-crashers.json](./318529-ceramic-crashers.json) |
 | Ceramic Soul | 198556 | [198556-ceramic-soul.json](./198556-ceramic-soul.json) |
-| Ceraphic Requiem | 399700 | [399700-ceraphic-requiem.json](./399700-ceraphic-requiem.json) |
 | Cerasus | 202331 | [202331-cerasus.json](./202331-cerasus.json) |
 | Cerberus | 13474 | [13474-cerberus.json](./13474-cerberus.json) |
 | Cerberus | 25955 | [25955-cerberus.json](./25955-cerberus.json) |
@@ -6207,7 +6193,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Challenge ProMode Arena | 80048 | [80048-challenge-promode-arena.json](./80048-challenge-promode-arena.json) |
 | Challenge Shot | 385555 | [385555-challenge-shot.json](./385555-challenge-shot.json) |
 | Challenge Speedball | 157029 | [157029-challenge-speedball.json](./157029-challenge-speedball.json) |
-| Challenge Together! Elementary School Quiz | 399620 | [399620-challenge-together-elementary-school-quiz.json](./399620-challenge-together-elementary-school-quiz.json) |
 | Challenge Tour | 267727 | [267727-challenge-tour.json](./267727-challenge-tour.json) |
 | Challenge Up Base Ball | 385506 | [385506-challenge-up-base-ball.json](./385506-challenge-up-base-ball.json) |
 | Challenge! | 68608 | [68608-challenge.json](./68608-challenge.json) |
@@ -6335,7 +6320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Champions of Breakfast | 33423 | [33423-champions-of-breakfast.json](./33423-champions-of-breakfast.json) |
 | Champions of Chaos 2 | 35372 | [35372-champions-of-chaos-2.json](./35372-champions-of-chaos-2.json) |
 | Champions of Chaos II: Ambassadors of the Arena | 62653 | [62653-champions-of-chaos-ii-ambassadors-of-the-arena.json](./62653-champions-of-chaos-ii-ambassadors-of-the-arena.json) |
-| Champions of Chaxia | 399202 | [399202-champions-of-chaxia.json](./399202-champions-of-chaxia.json) |
 | Champions of Dawn | 74035 | [74035-champions-of-dawn.json](./74035-champions-of-dawn.json) |
 | Champions of Demah | 25347 | [25347-champions-of-demah.json](./25347-champions-of-demah.json) |
 | Champions of Europe | 45655 | [45655-champions-of-europe.json](./45655-champions-of-europe.json) |
@@ -6817,6 +6801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Charm Tale | 71052 | [71052-charm-tale.json](./71052-charm-tale.json) |
 | Charm Tale 2: Mermaid Lagoon | 111626 | [111626-charm-tale-2-mermaid-lagoon.json](./111626-charm-tale-2-mermaid-lagoon.json) |
 | Charm Tale Quest | 30703 | [30703-charm-tale-quest.json](./30703-charm-tale-quest.json) |
+| Charm Tower Simulator | 435834 | [435834-charm-tower-simulator.json](./435834-charm-tower-simulator.json) |
 | Charma: Land of Enchantment | 52498 | [52498-charma-land-of-enchantment.json](./52498-charma-land-of-enchantment.json) |
 | Charmareians | 203932 | [203932-charmareians.json](./203932-charmareians.json) |
 | Charmcraft Idle | 385957 | [385957-charmcraft-idle.json](./385957-charmcraft-idle.json) |
@@ -6825,7 +6810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Charming Girl | 392508 | [392508-charming-girl.json](./392508-charming-girl.json) |
 | Charming Girls | 154144 | [154144-charming-girls.json](./154144-charming-girls.json) |
 | Charming Hearts | 302345 | [302345-charming-hearts.json](./302345-charming-hearts.json) |
-| Charming Hill | 399262 | [399262-charming-hill.json](./399262-charming-hill.json) |
 | Charming Tails | 298987 | [298987-charming-tails.json](./298987-charming-tails.json) |
 | Charmolypi | 335781 | [335781-charmolypi.json](./335781-charmolypi.json) |
 | Charms of Lavender Blue | 101995 | [101995-charms-of-lavender-blue.json](./101995-charms-of-lavender-blue.json) |
@@ -7292,7 +7276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cherry Bomb | 285589 | [285589-cherry-bomb.json](./285589-cherry-bomb.json) |
 | Cherry Boy | 115833 | [115833-cherry-boy.json](./115833-cherry-boy.json) |
 | Cherry Cough Syrup | 374809 | [374809-cherry-cough-syrup.json](./374809-cherry-cough-syrup.json) |
-| Cherry Girls vs. Zombie Carnage: Brutal Anime Kawaii | 399619 | [399619-cherry-girls-vs-zombie-carnage-brutal-anime-kawaii.json](./399619-cherry-girls-vs-zombie-carnage-brutal-anime-kawaii.json) |
 | Cherry Hill | 368458 | [368458-cherry-hill.json](./368458-cherry-hill.json) |
 | Cherry in the Sky | 103623 | [103623-cherry-in-the-sky.json](./103623-cherry-in-the-sky.json) |
 | Cherry Island | 126552 | [126552-cherry-island.json](./126552-cherry-island.json) |
@@ -7339,7 +7322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess & Guns | 235700 | [235700-chess-and-guns.json](./235700-chess-and-guns.json) |
 | Chess 2 | 139060 | [139060-chess-2.json](./139060-chess-2.json) |
 | Chess 2 | 296807 | [296807-chess-2.json](./296807-chess-2.json) |
-| Chess 2 | 399406 | [399406-chess-2.json](./399406-chess-2.json) |
 | Chess 2000 | 286368 | [286368-chess-2000.json](./286368-chess-2000.json) |
 | Chess 2017 | 87454 | [87454-chess-2017.json](./87454-chess-2017.json) |
 | Chess 2048 | 373335 | [373335-chess-2048.json](./373335-chess-2048.json) |
@@ -7806,7 +7788,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicken Rescue | 213048 | [213048-chicken-rescue.json](./213048-chicken-rescue.json) |
 | Chicken Rescue | 393128 | [393128-chicken-rescue.json](./393128-chicken-rescue.json) |
 | Chicken Rider | 104878 | [104878-chicken-rider.json](./104878-chicken-rider.json) |
-| Chicken Royale | 399747 | [399747-chicken-royale.json](./399747-chicken-royale.json) |
 | Chicken Run | 198716 | [198716-chicken-run.json](./198716-chicken-run.json) |
 | Chicken Run | 248768 | [248768-chicken-run.json](./248768-chicken-run.json) |
 | Chicken Run | 248769 | [248769-chicken-run.json](./248769-chicken-run.json) |
@@ -8552,7 +8533,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chop Chop for the Old God | 390324 | [390324-chop-chop-for-the-old-god.json](./390324-chop-chop-for-the-old-god.json) |
 | Chop Chop Guys | 230096 | [230096-chop-chop-guys.json](./230096-chop-chop-guys.json) |
 | Chop Chop Hockey | 97055 | [97055-chop-chop-hockey.json](./97055-chop-chop-hockey.json) |
-| Chop Chop Inc. | 398967 | [398967-chop-chop-inc.json](./398967-chop-chop-inc.json) |
 | Chop Chop Kicker | 232489 | [232489-chop-chop-kicker.json](./232489-chop-chop-kicker.json) |
 | Chop Chop Ninja | 256383 | [256383-chop-chop-ninja.json](./256383-chop-chop-ninja.json) |
 | Chop Chop Princess! | 75028 | [75028-chop-chop-princess.json](./75028-chop-chop-princess.json) |
@@ -9236,7 +9216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrono-Shift | 310884 | [310884-chrono-shift.json](./310884-chrono-shift.json) |
 | Chrono's Arena | 126628 | [126628-chronos-arena.json](./126628-chronos-arena.json) |
 | Chrono's Arena: Characters Pack | 225858 | [225858-chronos-arena-characters-pack.json](./225858-chronos-arena-characters-pack.json) |
-| Chrono&Cash | 399328 | [399328-chrono-and-cash.json](./399328-chrono-and-cash.json) |
 | ChronoBabes | 338527 | [338527-chronobabes.json](./338527-chronobabes.json) |
 | ChronoBelt SchwarzOath: Ayakashibito & Bullet Butlers Crossover Disk | 259485 | [259485-chronobelt-schwarzoath-ayakashibito-and-bullet-butlers-crossover-disk.json](./259485-chronobelt-schwarzoath-ayakashibito-and-bullet-butlers-crossover-disk.json) |
 | ChronoBlade | 63877 | [63877-chronoblade.json](./63877-chronoblade.json) |
@@ -9488,7 +9467,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chuzzo | 316413 | [316413-chuzzo.json](./316413-chuzzo.json) |
 | CHV: VR Trunk Escape | 151306 | [151306-chv-vr-trunk-escape.json](./151306-chv-vr-trunk-escape.json) |
 | Chwæst: A Creeping Parasite Horror | 393633 | [393633-chw-st-a-creeping-parasite-horror.json](./393633-chw-st-a-creeping-parasite-horror.json) |
-| Chyma and the Toll of Time | 399348 | [399348-chyma-and-the-toll-of-time.json](./399348-chyma-and-the-toll-of-time.json) |
 | Chymera Chronicles: The Great Lush Forest | 384833 | [384833-chymera-chronicles-the-great-lush-forest.json](./384833-chymera-chronicles-the-great-lush-forest.json) |
 | Chymicalia | 294180 | [294180-chymicalia.json](./294180-chymicalia.json) |
 | Chyrza | 142395 | [142395-chyrza.json](./142395-chyrza.json) |
@@ -10295,18 +10273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Transport Map Volume 2 | 79405 | [79405-city-transport-map-volume-2.json](./79405-city-transport-map-volume-2.json) |
 | City Transport Map Volumes 1 & 2 - 2009 | 85032 | [85032-city-transport-map-volumes-1-and-2-2009.json](./85032-city-transport-map-volumes-1-and-2-2009.json) |
 | City Transport Simulator 2026 | 397389 | [397389-city-transport-simulator-2026.json](./397389-city-transport-simulator-2026.json) |
-| City Transport Simulator 2026: Bus DLC - Citybus C2 | 399274 | [399274-city-transport-simulator-2026-bus-dlc-citybus-c2.json](./399274-city-transport-simulator-2026-bus-dlc-citybus-c2.json) |
-| City Transport Simulator 2026: Bus DLC - MAN Lion's City A26 & A47 | 399279 | [399279-city-transport-simulator-2026-bus-dlc-man-lions-city-a26-and-a47.json](./399279-city-transport-simulator-2026-bus-dlc-man-lions-city-a26-and-a47.json) |
-| City Transport Simulator 2026: Bus DLC - MAN New Lion's City | 399275 | [399275-city-transport-simulator-2026-bus-dlc-man-new-lions-city.json](./399275-city-transport-simulator-2026-bus-dlc-man-new-lions-city.json) |
-| City Transport Simulator 2026: Cosmetic DLC - Basel Style | 399283 | [399283-city-transport-simulator-2026-cosmetic-dlc-basel-style.json](./399283-city-transport-simulator-2026-cosmetic-dlc-basel-style.json) |
-| City Transport Simulator 2026: Expert Upgrade | 399284 | [399284-city-transport-simulator-2026-expert-upgrade.json](./399284-city-transport-simulator-2026-expert-upgrade.json) |
-| City Transport Simulator 2026: Map DLC - Tram Depot + Southern-Route | 399276 | [399276-city-transport-simulator-2026-map-dlc-tram-depot-southern-route.json](./399276-city-transport-simulator-2026-map-dlc-tram-depot-southern-route.json) |
-| City Transport Simulator 2026: Season Pass | 399285 | [399285-city-transport-simulator-2026-season-pass.json](./399285-city-transport-simulator-2026-season-pass.json) |
-| City Transport Simulator 2026: Tram DLC - E1 Vienna | 399282 | [399282-city-transport-simulator-2026-tram-dlc-e1-vienna.json](./399282-city-transport-simulator-2026-tram-dlc-e1-vienna.json) |
-| City Transport Simulator 2026: Tram DLC - Flexity Vienna | 399278 | [399278-city-transport-simulator-2026-tram-dlc-flexity-vienna.json](./399278-city-transport-simulator-2026-tram-dlc-flexity-vienna.json) |
-| City Transport Simulator 2026: Tram DLC - GT6 | 399280 | [399280-city-transport-simulator-2026-tram-dlc-gt6.json](./399280-city-transport-simulator-2026-tram-dlc-gt6.json) |
-| City Transport Simulator 2026: Tram DLC - GT8N Mannheim | 399281 | [399281-city-transport-simulator-2026-tram-dlc-gt8n-mannheim.json](./399281-city-transport-simulator-2026-tram-dlc-gt8n-mannheim.json) |
-| City Transport Simulator 2026: Tram DLC - StadtRegioTram | 399277 | [399277-city-transport-simulator-2026-tram-dlc-stadtregiotram.json](./399277-city-transport-simulator-2026-tram-dlc-stadtregiotram.json) |
 | City Transport Simulator: Bus | 359609 | [359609-city-transport-simulator-bus.json](./359609-city-transport-simulator-bus.json) |
 | City Transport Simulator: Bus DLC - Gräf/Steyr NG235 | 359611 | [359611-city-transport-simulator-bus-dlc-graf-steyr-ng235.json](./359611-city-transport-simulator-bus-dlc-graf-steyr-ng235.json) |
 | City Transport Simulator: Bus DLC - MAN Lion's City A23 | 359612 | [359612-city-transport-simulator-bus-dlc-man-lions-city-a23.json](./359612-city-transport-simulator-bus-dlc-man-lions-city-a23.json) |
@@ -10363,7 +10329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cityscape Sprint | 208676 | [208676-cityscape-sprint.json](./208676-cityscape-sprint.json) |
 | Cityscapes | 386554 | [386554-cityscapes.json](./386554-cityscapes.json) |
 | Cityscapes: Sim Builder | 248581 | [248581-cityscapes-sim-builder.json](./248581-cityscapes-sim-builder.json) |
-| CitySpotter | 400023 | [400023-cityspotter.json](./400023-cityspotter.json) |
 | Citystate | 84003 | [84003-citystate.json](./84003-citystate.json) |
 | Citystate II | 142168 | [142168-citystate-ii.json](./142168-citystate-ii.json) |
 | Citytopia | 114791 | [114791-citytopia.json](./114791-citytopia.json) |
@@ -10445,7 +10410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cladun X3 | 317862 | [317862-cladun-x3.json](./317862-cladun-x3.json) |
 | Claim Jumper | 18508 | [18508-claim-jumper.json](./18508-claim-jumper.json) |
 | Claim the Forest | 366209 | [366209-claim-the-forest.json](./366209-claim-the-forest.json) |
-| Claim the Forest: Settling Peace | 399618 | [399618-claim-the-forest-settling-peace.json](./399618-claim-the-forest-settling-peace.json) |
 | Claim thy Land | 395079 | [395079-claim-thy-land.json](./395079-claim-thy-land.json) |
 | Claim to Power: Der Machtkampf | 123158 | [123158-claim-to-power-der-machtkampf.json](./123158-claim-to-power-der-machtkampf.json) |
 | Claim your Free BitBuddy Today! | 197064 | [197064-claim-your-free-bitbuddy-today.json](./197064-claim-your-free-bitbuddy-today.json) |
@@ -11309,7 +11273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Climber | 269843 | [269843-climber.json](./269843-climber.json) |
 | Climber Animals: Together | 284824 | [284824-climber-animals-together.json](./284824-climber-animals-together.json) |
 | Climber Girl | 350635 | [350635-climber-girl.json](./350635-climber-girl.json) |
-| Climber Toys: Together | 399269 | [399269-climber-toys-together.json](./399269-climber-toys-together.json) |
 | Climber: Sky is the Limit | 129701 | [129701-climber-sky-is-the-limit.json](./129701-climber-sky-is-the-limit.json) |
 | Climberia | 18355 | [18355-climberia.json](./18355-climberia.json) |
 | Climbing Back to the Mothership | 336698 | [336698-climbing-back-to-the-mothership.json](./336698-climbing-back-to-the-mothership.json) |
@@ -11488,7 +11451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clony | 303413 | [303413-clony.json](./303413-clony.json) |
 | Clop | 64819 | [64819-clop.json](./64819-clop.json) |
 | Clori | 434678 | [434678-clori.json](./434678-clori.json) |
-| Clorox 2 Mahjongg | 399309 | [399309-clorox-2-mahjongg.json](./399309-clorox-2-mahjongg.json) |
 | Clorox: Disinfector Protector | 307452 | [307452-clorox-disinfector-protector.json](./307452-clorox-disinfector-protector.json) |
 | Clorox: Sparkling Sudoku | 263433 | [263433-clorox-sparkling-sudoku.json](./263433-clorox-sparkling-sudoku.json) |
 | Close Air Support Hero | 100504 | [100504-close-air-support-hero.json](./100504-close-air-support-hero.json) |
@@ -13156,7 +13118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Splash: Dinosaurs | 291082 | [291082-color-splash-dinosaurs.json](./291082-color-splash-dinosaurs.json) |
 | Color Splash: Dogs | 261509 | [261509-color-splash-dogs.json](./261509-color-splash-dogs.json) |
 | Color Splash: Fairies | 301834 | [301834-color-splash-fairies.json](./301834-color-splash-fairies.json) |
-| Color Splash: Fruits | 399729 | [399729-color-splash-fruits.json](./399729-color-splash-fruits.json) |
 | Color Splash: Horses | 337633 | [337633-color-splash-horses.json](./337633-color-splash-horses.json) |
 | Color Splash: Monkeys | 336480 | [336480-color-splash-monkeys.json](./336480-color-splash-monkeys.json) |
 | Color Splash: Mushrooms | 383164 | [383164-color-splash-mushrooms.json](./383164-color-splash-mushrooms.json) |
@@ -13896,7 +13857,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Comfort Zone | 266724 | [266724-comfort-zone.json](./266724-comfort-zone.json) |
 | Comforting Sounds | 183924 | [183924-comforting-sounds.json](./183924-comforting-sounds.json) |
 | Comfwee Café | 393517 | [393517-comfwee-cafe.json](./393517-comfwee-cafe.json) |
-| Comfy Corners: Unpack and Decorate | 399656 | [399656-comfy-corners-unpack-and-decorate.json](./399656-comfy-corners-unpack-and-decorate.json) |
 | Comfy Cosmos | 339897 | [339897-comfy-cosmos.json](./339897-comfy-cosmos.json) |
 | Comfy Cozy | 233839 | [233839-comfy-cozy.json](./233839-comfy-cozy.json) |
 | Comfy Girl | 360608 | [360608-comfy-girl.json](./360608-comfy-girl.json) |
@@ -14146,7 +14106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Commandos: Complete Collection | 135951 | [135951-commandos-complete-collection.json](./135951-commandos-complete-collection.json) |
 | Commandos: Origins | 255936 | [255936-commandos-origins.json](./255936-commandos-origins.json) |
 | Commandos: Origins - Deluxe Edition | 339554 | [339554-commandos-origins-deluxe-edition.json](./339554-commandos-origins-deluxe-edition.json) |
-| Commandos: Origins - No Man Left Behind | 399159 | [399159-commandos-origins-no-man-left-behind.json](./399159-commandos-origins-no-man-left-behind.json) |
 | Commandos: Origins - Shadows over Crete | 377670 | [377670-commandos-origins-shadows-over-crete.json](./377670-commandos-origins-shadows-over-crete.json) |
 | Commandos: Strike Force | 275 | [275-commandos-strike-force.json](./275-commandos-strike-force.json) |
 | CommanDSKeen | 298943 | [298943-commandskeen.json](./298943-commandskeen.json) |
@@ -14708,7 +14667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Connect Four Cities | 73840 | [73840-connect-four-cities.json](./73840-connect-four-cities.json) |
 | Connect It! | 147778 | [147778-connect-it.json](./147778-connect-it.json) |
 | Connect Legend of Autumn | 280553 | [280553-connect-legend-of-autumn.json](./280553-connect-legend-of-autumn.json) |
-| Connect Lines | 399781 | [399781-connect-lines.json](./399781-connect-lines.json) |
 | Connect Lyrical Spectacle Forest | 258711 | [258711-connect-lyrical-spectacle-forest.json](./258711-connect-lyrical-spectacle-forest.json) |
 | Connect Master | 228115 | [228115-connect-master.json](./228115-connect-master.json) |
 | Connect Me | 360275 | [360275-connect-me.json](./360275-connect-me.json) |
@@ -14903,7 +14861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Consequence | 155782 | [155782-consequence.json](./155782-consequence.json) |
 | Consero | 391553 | [391553-consero.json](./391553-consero.json) |
 | Conservation Concentration | 344104 | [344104-conservation-concentration.json](./344104-conservation-concentration.json) |
-| Conservation of Bass | 399026 | [399026-conservation-of-bass.json](./399026-conservation-of-bass.json) |
 | Considerable Grandfather | 293643 | [293643-considerable-grandfather.json](./293643-considerable-grandfather.json) |
 | Consolation: Board Meeting | 153810 | [153810-consolation-board-meeting.json](./153810-consolation-board-meeting.json) |
 | Consolation: Board Meeting - Anthology Edition | 193217 | [193217-consolation-board-meeting-anthology-edition.json](./193217-consolation-board-meeting-anthology-edition.json) |
@@ -14913,7 +14870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Console Archives: Ishin no Arashi | 398773 | [398773-console-archives-ishin-no-arashi.json](./398773-console-archives-ishin-no-arashi.json) |
 | Console Archives: Nekozamurai | 436108 | [436108-console-archives-nekozamurai.json](./436108-console-archives-nekozamurai.json) |
 | Console Archives: Ninja Gaiden II - The Dark Sword of Chaos | 388447 | [388447-console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos.json](./388447-console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos.json) |
-| Console Archives: Ninja Gaiden III - The Ancient Ship of Doom | 399298 | [399298-console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom.json](./399298-console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom.json) |
 | Console Archives: Ninja-Kid II | 395248 | [395248-console-archives-ninja-kid-ii.json](./395248-console-archives-ninja-kid-ii.json) |
 | Console Archives: Nobunaga's Ambition | 394383 | [394383-console-archives-nobunagas-ambition.json](./394383-console-archives-nobunagas-ambition.json) |
 | Console Archives: Sonic Wings Special | 388445 | [388445-console-archives-sonic-wings-special.json](./388445-console-archives-sonic-wings-special.json) |
@@ -15536,7 +15492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cooking Arena: Sushi Master | 308810 | [308810-cooking-arena-sushi-master.json](./308810-cooking-arena-sushi-master.json) |
 | Cooking Arena: Sushi Time! | 260040 | [260040-cooking-arena-sushi-time.json](./260040-cooking-arena-sushi-time.json) |
 | Cooking Arena: Sweet Bakery Tycoon | 260036 | [260036-cooking-arena-sweet-bakery-tycoon.json](./260036-cooking-arena-sweet-bakery-tycoon.json) |
-| Cooking Arena: Value Edition | 399814 | [399814-cooking-arena-value-edition.json](./399814-cooking-arena-value-edition.json) |
 | Cooking Battle! | 194134 | [194134-cooking-battle.json](./194134-cooking-battle.json) |
 | Cooking Beena: o-Ryouri Dekichatta! | 327569 | [327569-cooking-beena-o-ryouri-dekichatta.json](./327569-cooking-beena-o-ryouri-dekichatta.json) |
 | Cooking by the Numbers | 364616 | [364616-cooking-by-the-numbers.json](./364616-cooking-by-the-numbers.json) |
@@ -15585,7 +15540,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cooking Mama: World Kitchen | 3064 | [3064-cooking-mama-world-kitchen.json](./3064-cooking-mama-world-kitchen.json) |
 | Cooking Mania | 174773 | [174773-cooking-mania.json](./174773-cooking-mania.json) |
 | Cooking master: YouTube blogger | 104768 | [104768-cooking-master-youtube-blogger.json](./104768-cooking-master-youtube-blogger.json) |
-| Cooking Misha | 399752 | [399752-cooking-misha.json](./399752-cooking-misha.json) |
 | Cooking Papa: Cookstar | 237641 | [237641-cooking-papa-cookstar.json](./237641-cooking-papa-cookstar.json) |
 | Cooking Pix | 257772 | [257772-cooking-pix.json](./257772-cooking-pix.json) |
 | Cooking Princess | 213766 | [213766-cooking-princess.json](./213766-cooking-princess.json) |
@@ -15613,7 +15567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cooking Trip: New Challenge | 163580 | [163580-cooking-trip-new-challenge.json](./163580-cooking-trip-new-challenge.json) |
 | Cooking Trip: New Challenge - Collector's Edition | 276299 | [276299-cooking-trip-new-challenge-collectors-edition.json](./276299-cooking-trip-new-challenge-collectors-edition.json) |
 | Cooking Truck | 227475 | [227475-cooking-truck.json](./227475-cooking-truck.json) |
-| Cooking Tycoons - 3 in 1 Bundle Upgrade Edition | 399815 | [399815-cooking-tycoons-3-in-1-bundle-upgrade-edition.json](./399815-cooking-tycoons-3-in-1-bundle-upgrade-edition.json) |
 | Cooking Tycoons 2: 3 in 1 Bundle | 147777 | [147777-cooking-tycoons-2-3-in-1-bundle.json](./147777-cooking-tycoons-2-3-in-1-bundle.json) |
 | Cooking Tycoons 3: 3 in 1 Bundle | 231045 | [231045-cooking-tycoons-3-3-in-1-bundle.json](./231045-cooking-tycoons-3-3-in-1-bundle.json) |
 | Cooking Tycoons: 3 in 1 Bundle | 129512 | [129512-cooking-tycoons-3-in-1-bundle.json](./129512-cooking-tycoons-3-in-1-bundle.json) |
@@ -15782,7 +15735,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Copper Jacket | 313466 | [313466-copper-jacket.json](./313466-copper-jacket.json) |
 | Copper Odyssey | 161375 | [161375-copper-odyssey.json](./161375-copper-odyssey.json) |
 | Copper Odyssey 2 | 321935 | [321935-copper-odyssey-2.json](./321935-copper-odyssey-2.json) |
-| Copper Odyssey 2 Demo | 399587 | [399587-copper-odyssey-2-demo.json](./399587-copper-odyssey-2-demo.json) |
 | Copper Quest | 184879 | [184879-copper-quest.json](./184879-copper-quest.json) |
 | Copperbell | 122841 | [122841-copperbell.json](./122841-copperbell.json) |
 | Copperfell | 373737 | [373737-copperfell.json](./373737-copperfell.json) |
@@ -16879,7 +16831,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Countryside Legends | 339327 | [339327-countryside-legends.json](./339327-countryside-legends.json) |
 | Countryside Life | 331798 | [331798-countryside-life.json](./331798-countryside-life.json) |
 | Countryside Life Simulator | 286988 | [286988-countryside-life-simulator.json](./286988-countryside-life-simulator.json) |
-| Countrytale 2010 | 399409 | [399409-countrytale-2010.json](./399409-countrytale-2010.json) |
 | Countup | 358882 | [358882-countup.json](./358882-countup.json) |
 | County Courier | 295782 | [295782-county-courier.json](./295782-county-courier.json) |
 | County Cricket | 13525 | [13525-county-cricket.json](./13525-county-cricket.json) |
@@ -16925,7 +16876,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Courageous Reasoning Nori Remaster | 349580 | [349580-courageous-reasoning-nori-remaster.json](./349580-courageous-reasoning-nori-remaster.json) |
 | Courier 79 | 264712 | [264712-courier-79.json](./264712-courier-79.json) |
 | Courier Bay | 366943 | [366943-courier-bay.json](./366943-courier-bay.json) |
-| Courier Beware | 399597 | [399597-courier-beware.json](./399597-courier-beware.json) |
 | Courier Chief Tycoon | 237086 | [237086-courier-chief-tycoon.json](./237086-courier-chief-tycoon.json) |
 | Courier Crisis | 45491 | [45491-courier-crisis.json](./45491-courier-crisis.json) |
 | Courier Life Simulator | 380089 | [380089-courier-life-simulator.json](./380089-courier-life-simulator.json) |
@@ -16939,7 +16889,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Court of Awe | 435985 | [435985-court-of-awe.json](./435985-court-of-awe.json) |
 | Court of Crowns | 207561 | [207561-court-of-crowns.json](./207561-court-of-crowns.json) |
 | Court of Darkness | 228937 | [228937-court-of-darkness.json](./228937-court-of-darkness.json) |
-| Court of Darkness: Captivation's Kiss | 399622 | [399622-court-of-darkness-captivations-kiss.json](./399622-court-of-darkness-captivations-kiss.json) |
 | Court of Darkness: Temptation's Kiss | 370803 | [370803-court-of-darkness-temptations-kiss.json](./370803-court-of-darkness-temptations-kiss.json) |
 | Court of the Damned | 436001 | [436001-court-of-the-damned.json](./436001-court-of-the-damned.json) |
 | Court Sort VR | 219745 | [219745-court-sort-vr.json](./219745-court-sort-vr.json) |
@@ -17127,7 +17076,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Campzone | 301994 | [301994-cozy-campzone.json](./301994-cozy-campzone.json) |
 | Cozy Caravan | 290500 | [290500-cozy-caravan.json](./290500-cozy-caravan.json) |
 | Cozy Cards | 209616 | [209616-cozy-cards.json](./209616-cozy-cards.json) |
-| Cozy Cat Cafe | 399630 | [399630-cozy-cat-cafe.json](./399630-cozy-cat-cafe.json) |
 | Cozy Catch | 352355 | [352355-cozy-catch.json](./352355-cozy-catch.json) |
 | Cozy Cats Fit | 395916 | [395916-cozy-cats-fit.json](./395916-cozy-cats-fit.json) |
 | Cozy Christmas Home Jigsaw Puzzles | 228114 | [228114-cozy-christmas-home-jigsaw-puzzles.json](./228114-cozy-christmas-home-jigsaw-puzzles.json) |
@@ -17189,7 +17137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Meadow | 335353 | [335353-cozy-meadow.json](./335353-cozy-meadow.json) |
 | Cozy Memory | 373960 | [373960-cozy-memory.json](./373960-cozy-memory.json) |
 | Cozy Monsters: The Mischievous Trabus | 356521 | [356521-cozy-monsters-the-mischievous-trabus.json](./356521-cozy-monsters-the-mischievous-trabus.json) |
-| Cozy Mozy | 399153 | [399153-cozy-mozy.json](./399153-cozy-mozy.json) |
 | Cozy Night | 295784 | [295784-cozy-night.json](./295784-cozy-night.json) |
 | Cozy Night | 337709 | [337709-cozy-night.json](./337709-cozy-night.json) |
 | Cozy Organizer | 333419 | [333419-cozy-organizer.json](./333419-cozy-organizer.json) |
@@ -17865,7 +17812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crayon Physics Deluxe | 14946 | [14946-crayon-physics-deluxe.json](./14946-crayon-physics-deluxe.json) |
 | Crayon Poke | 101918 | [101918-crayon-poke.json](./101918-crayon-poke.json) |
 | Crayon Run | 106365 | [106365-crayon-run.json](./106365-crayon-run.json) |
-| Crayon Sea Friends | 399629 | [399629-crayon-sea-friends.json](./399629-crayon-sea-friends.json) |
 | Crayon Shin Chan: The Storm Called! Flaming Kasukabe Runner!! | 130760 | [130760-crayon-shin-chan-the-storm-called-flaming-kasukabe-runner.json](./130760-crayon-shin-chan-the-storm-called-flaming-kasukabe-runner.json) |
 | Crayon Shin-Chan | 42331 | [42331-crayon-shin-chan.json](./42331-crayon-shin-chan.json) |
 | Crayon Shin-chan 2: Daimaou no Gyakushuu | 65378 | [65378-crayon-shin-chan-2-daimaou-no-gyakushuu.json](./65378-crayon-shin-chan-2-daimaou-no-gyakushuu.json) |
@@ -18085,7 +18031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Fight | 41091 | [41091-crazy-fight.json](./41091-crazy-fight.json) |
 | Crazy Fish Tank | 432729 | [432729-crazy-fish-tank.json](./432729-crazy-fish-tank.json) |
 | Crazy Fishing Champion | 256200 | [256200-crazy-fishing-champion.json](./256200-crazy-fishing-champion.json) |
-| Crazy Flasher 2 | 398917 | [398917-crazy-flasher-2.json](./398917-crazy-flasher-2.json) |
 | Crazy Flasher 3 | 62165 | [62165-crazy-flasher-3.json](./62165-crazy-flasher-3.json) |
 | Crazy Flasher 7: Mercenary Empire | 153470 | [153470-crazy-flasher-7-mercenary-empire.json](./153470-crazy-flasher-7-mercenary-empire.json) |
 | Crazy Flasher Series 2021 | 157146 | [157146-crazy-flasher-series-2021.json](./157146-crazy-flasher-series-2021.json) |
@@ -18134,7 +18079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Hit 2 | 275261 | [275261-crazy-hit-2.json](./275261-crazy-hit-2.json) |
 | Crazy Home Run! | 87878 | [87878-crazy-home-run.json](./87878-crazy-home-run.json) |
 | Crazy Hospital | 220209 | [220209-crazy-hospital.json](./220209-crazy-hospital.json) |
-| Crazy Hospital | 399742 | [399742-crazy-hospital.json](./399742-crazy-hospital.json) |
 | Crazy Hotel Together | 390053 | [390053-crazy-hotel-together.json](./390053-crazy-hotel-together.json) |
 | Crazy Hunter | 85057 | [85057-crazy-hunter.json](./85057-crazy-hunter.json) |
 | Crazy Indian | 157555 | [157555-crazy-indian.json](./157555-crazy-indian.json) |
@@ -18250,7 +18194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crazy Rings | 64604 | [64604-crazy-rings.json](./64604-crazy-rings.json) |
 | Crazy Road | 90189 | [90189-crazy-road.json](./90189-crazy-road.json) |
 | Crazy Road: Trouble Racer | 246251 | [246251-crazy-road-trouble-racer.json](./246251-crazy-road-trouble-racer.json) |
-| Crazy Roads | 399693 | [399693-crazy-roads.json](./399693-crazy-roads.json) |
 | Crazy Robot Ball | 356206 | [356206-crazy-robot-ball.json](./356206-crazy-robot-ball.json) |
 | Crazy Rocket | 362001 | [362001-crazy-rocket.json](./362001-crazy-rocket.json) |
 | Crazy Saloon VR | 30560 | [30560-crazy-saloon-vr.json](./30560-crazy-saloon-vr.json) |
@@ -18578,7 +18521,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Creepypasta Land | 130346 | [130346-creepypasta-land.json](./130346-creepypasta-land.json) |
 | Creepypasta Land 2: SCP Force | 130349 | [130349-creepypasta-land-2-scp-force.json](./130349-creepypasta-land-2-scp-force.json) |
 | Creepypasta Land MV Edition | 307888 | [307888-creepypasta-land-mv-edition.json](./307888-creepypasta-land-mv-edition.json) |
-| Creepytape Rewind: Not From Here | 399002 | [399002-creepytape-rewind-not-from-here.json](./399002-creepytape-rewind-not-from-here.json) |
 | Crelabeth: Unholy Lands | 229156 | [229156-crelabeth-unholy-lands.json](./229156-crelabeth-unholy-lands.json) |
 | Crelo Kingdom | 52818 | [52818-crelo-kingdom.json](./52818-crelo-kingdom.json) |
 | Creme de la Creme | 126884 | [126884-creme-de-la-creme.json](./126884-creme-de-la-creme.json) |
@@ -18680,7 +18622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cricket: Jae's Really Peculiar Game | 138882 | [138882-cricket-jaes-really-peculiar-game.json](./138882-cricket-jaes-really-peculiar-game.json) |
 | CricktoGame | 110862 | [110862-cricktogame.json](./110862-cricktogame.json) |
 | CricVRX: VR Cricket | 120772 | [120772-cricvrx-vr-cricket.json](./120772-cricvrx-vr-cricket.json) |
-| Crikeymas | 399235 | [399235-crikeymas.json](./399235-crikeymas.json) |
 | Crimanimals | 372082 | [372082-crimanimals.json](./372082-crimanimals.json) |
 | Crimax | 130912 | [130912-crimax.json](./130912-crimax.json) |
 | cRiMe | 93459 | [93459-crime.json](./93459-crime.json) |
@@ -18932,7 +18873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimsonland | 7587 | [7587-crimsonland.json](./7587-crimsonland.json) |
 | Crimsonwood | 319680 | [319680-crimsonwood.json](./319680-crimsonwood.json) |
 | Crimsonworld | 94796 | [94796-crimsonworld.json](./94796-crimsonworld.json) |
-| Crimsooon Sun | 400077 | [400077-crimsooon-sun.json](./400077-crimsooon-sun.json) |
 | Crimzon Clover | 137065 | [137065-crimzon-clover.json](./137065-crimzon-clover.json) |
 | Crimzon Clover: World EXplosion | 140395 | [140395-crimzon-clover-world-explosion.json](./140395-crimzon-clover-world-explosion.json) |
 | Crimzon Clover: World Ignition | 8763 | [8763-crimzon-clover-world-ignition.json](./8763-crimzon-clover-world-ignition.json) |
@@ -19314,18 +19254,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CrossCode | 35282 | [35282-crosscode.json](./35282-crosscode.json) |
 | CrossCode: A New Home | 143825 | [143825-crosscode-a-new-home.json](./143825-crosscode-a-new-home.json) |
 | CrossCode: Deluxe Edition | 164797 | [164797-crosscode-deluxe-edition.json](./164797-crosscode-deluxe-edition.json) |
-| Crosscountry BC | 399085 | [399085-crosscountry-bc.json](./399085-crosscountry-bc.json) |
-| Crosscountry California | 399068 | [399068-crosscountry-california.json](./399068-crosscountry-california.json) |
 | Crosscountry Canada | 67591 | [67591-crosscountry-canada.json](./67591-crosscountry-canada.json) |
 | Crosscountry Canada 2 | 97591 | [97591-crosscountry-canada-2.json](./97591-crosscountry-canada-2.json) |
-| Crosscountry Canada Photo Safari | 399084 | [399084-crosscountry-canada-photo-safari.json](./399084-crosscountry-canada-photo-safari.json) |
-| Crosscountry Canada Platinum | 399076 | [399076-crosscountry-canada-platinum.json](./399076-crosscountry-canada-platinum.json) |
-| Crosscountry North Dakota | 399071 | [399071-crosscountry-north-dakota.json](./399071-crosscountry-north-dakota.json) |
-| Crosscountry Texas | 399070 | [399070-crosscountry-texas.json](./399070-crosscountry-texas.json) |
-| Crosscountry USA | 399067 | [399067-crosscountry-usa.json](./399067-crosscountry-usa.json) |
 | Crosscountry USA | 63787 | [63787-crosscountry-usa.json](./63787-crosscountry-usa.json) |
 | Crosscountry USA 2 | 71484 | [71484-crosscountry-usa-2.json](./71484-crosscountry-usa-2.json) |
-| Crosscountry USA Photo Safari | 399082 | [399082-crosscountry-usa-photo-safari.json](./399082-crosscountry-usa-photo-safari.json) |
 | CrossCraze | 140504 | [140504-crosscraze.json](./140504-crosscraze.json) |
 | CrossCraze | 303435 | [303435-crosscraze.json](./303435-crosscraze.json) |
 | Crossdoku: Math Crossword Sudoku | 127789 | [127789-crossdoku-math-crossword-sudoku.json](./127789-crossdoku-math-crossword-sudoku.json) |
@@ -19633,7 +19565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowns Golf | 133532 | [133532-crowns-golf.json](./133532-crowns-golf.json) |
 | Crowns Golf In Hawaii | 65617 | [65617-crowns-golf-in-hawaii.json](./65617-crowns-golf-in-hawaii.json) |
 | Crowns of Power | 138544 | [138544-crowns-of-power.json](./138544-crowns-of-power.json) |
-| Crownseeker | 399443 | [399443-crownseeker.json](./399443-crownseeker.json) |
 | Crownslayers | 387416 | [387416-crownslayers.json](./387416-crownslayers.json) |
 | Crowntakers | 10070 | [10070-crowntakers.json](./10070-crowntakers.json) |
 | Crowntakers - The Ultimate Strategy RPG | 90053 | [90053-crowntakers-the-ultimate-strategy-rpg.json](./90053-crowntakers-the-ultimate-strategy-rpg.json) |
@@ -19880,10 +19811,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crush Roller | 72747 | [72747-crush-roller.json](./72747-crush-roller.json) |
 | Crush Rush | 352615 | [352615-crush-rush.json](./352615-crush-rush.json) |
 | Crush the Castle 2 | 192099 | [192099-crush-the-castle-2.json](./192099-crush-the-castle-2.json) |
-| Crush the Castle 2 Players Pack | 399454 | [399454-crush-the-castle-2-players-pack.json](./399454-crush-the-castle-2-players-pack.json) |
 | Crush the Castle Legacy Collection | 191138 | [191138-crush-the-castle-legacy-collection.json](./191138-crush-the-castle-legacy-collection.json) |
-| Crush the Castle Players Pack | 399453 | [399453-crush-the-castle-players-pack.json](./399453-crush-the-castle-players-pack.json) |
-| Crush the Castle TD | 399451 | [399451-crush-the-castle-td.json](./399451-crush-the-castle-td.json) |
 | Crush the Castle: Adventures | 393619 | [393619-crush-the-castle-adventures.json](./393619-crush-the-castle-adventures.json) |
 | Crush the Industry | 158700 | [158700-crush-the-industry.json](./158700-crush-the-industry.json) |
 | Crush the Jelly | 200253 | [200253-crush-the-jelly.json](./200253-crush-the-jelly.json) |
@@ -19967,8 +19895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crymachina: Standard Uniform Set | 312116 | [312116-crymachina-standard-uniform-set.json](./312116-crymachina-standard-uniform-set.json) |
 | Crymachina: Trinity Set | 312115 | [312115-crymachina-trinity-set.json](./312115-crymachina-trinity-set.json) |
 | Crymachina: Ultimate Hanamaru Edition | 255509 | [255509-crymachina-ultimate-hanamaru-edition.json](./255509-crymachina-ultimate-hanamaru-edition.json) |
-| Crymelight | 399408 | [399408-crymelight.json](./399408-crymelight.json) |
-| Crymelight: Tea Party Box | 399436 | [399436-crymelight-tea-party-box.json](./399436-crymelight-tea-party-box.json) |
 | Cryo | 374688 | [374688-cryo.json](./374688-cryo.json) |
 | Cryo Corps | 436264 | [436264-cryo-corps.json](./436264-cryo-corps.json) |
 | Cryodeath VR | 235666 | [235666-cryodeath-vr.json](./235666-cryodeath-vr.json) |
@@ -19995,7 +19921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crypt Architect | 236269 | [236269-crypt-architect.json](./236269-crypt-architect.json) |
 | Crypt Capers | 348938 | [348938-crypt-capers.json](./348938-crypt-capers.json) |
 | Crypt Cards | 30571 | [30571-crypt-cards.json](./30571-crypt-cards.json) |
-| Crypt Carnage | 399628 | [399628-crypt-carnage.json](./399628-crypt-carnage.json) |
 | Crypt Crawler | 289661 | [289661-crypt-crawler.json](./289661-crypt-crawler.json) |
 | Crypt Hunter | 55785 | [55785-crypt-hunter.json](./55785-crypt-hunter.json) |
 | Crypt Keeper | 340330 | [340330-crypt-keeper.json](./340330-crypt-keeper.json) |
@@ -20456,7 +20381,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cthulhu's Spelling Bee | 183813 | [183813-cthulhus-spelling-bee.json](./183813-cthulhus-spelling-bee.json) |
 | Cthuloop | 381119 | [381119-cthuloop.json](./381119-cthuloop.json) |
 | Cthuloot | 235448 | [235448-cthuloot.json](./235448-cthuloot.json) |
-| CTR: St. Patrick's Day Racing | 399179 | [399179-ctr-st-patricks-day-racing.json](./399179-ctr-st-patricks-day-racing.json) |
 | Ctrl | 78068 | [78068-ctrl.json](./78068-ctrl.json) |
 | Ctrl Alt Ego | 178378 | [178378-ctrl-alt-ego.json](./178378-ctrl-alt-ego.json) |
 | Ctrl Alt Survive | 110078 | [110078-ctrl-alt-survive.json](./110078-ctrl-alt-survive.json) |
@@ -21194,7 +21118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cupid's Chatroom | 309162 | [309162-cupids-chatroom.json](./309162-cupids-chatroom.json) |
 | Cupid's Kiss | 308742 | [308742-cupids-kiss.json](./308742-cupids-kiss.json) |
 | Cupid's Palace | 159431 | [159431-cupids-palace.json](./159431-cupids-palace.json) |
-| Cupids Arrow | 399422 | [399422-cupids-arrow.json](./399422-cupids-arrow.json) |
 | Cupids Love Crisis | 108348 | [108348-cupids-love-crisis.json](./108348-cupids-love-crisis.json) |
 | Cupig's Key Collectathon | 313183 | [313183-cupigs-key-collectathon.json](./313183-cupigs-key-collectathon.json) |
 | Cupky Jump | 252157 | [252157-cupky-jump.json](./252157-cupky-jump.json) |
@@ -21699,7 +21622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cut to the Core | 203963 | [203963-cut-to-the-core.json](./203963-cut-to-the-core.json) |
 | Cut WallStreet2 | 255031 | [255031-cut-wallstreet2.json](./255031-cut-wallstreet2.json) |
 | Cute & Cozy 5-in-1 | 390510 | [390510-cute-and-cozy-5-in-1.json](./390510-cute-and-cozy-5-in-1.json) |
-| Cute & Cozy Farm 5-in-1 | 399816 | [399816-cute-and-cozy-farm-5-in-1.json](./399816-cute-and-cozy-farm-5-in-1.json) |
 | Cute & Tiny Holidays - Summer Family Travel | 108242 | [108242-cute-and-tiny-holidays-summer-family-travel.json](./108242-cute-and-tiny-holidays-summer-family-travel.json) |
 | Cute Adblocker | 179334 | [179334-cute-adblocker.json](./179334-cute-adblocker.json) |
 | Cute Adventure | 114323 | [114323-cute-adventure.json](./114323-cute-adventure.json) |
@@ -21822,7 +21744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cutie Pets Jump Rope | 85069 | [85069-cutie-pets-jump-rope.json](./85069-cutie-pets-jump-rope.json) |
 | Cutie Pets Pick Berries | 85068 | [85068-cutie-pets-pick-berries.json](./85068-cutie-pets-pick-berries.json) |
 | Cutie Q | 21674 | [21674-cutie-q.json](./21674-cutie-q.json) |
-| Cutie Smile: Kimi to Issho ni | 398994 | [398994-cutie-smile-kimi-to-issho-ni.json](./398994-cutie-smile-kimi-to-issho-ni.json) |
 | Cutie Sort | 437441 | [437441-cutie-sort.json](./437441-cutie-sort.json) |
 | Cutie Suzuki no Ringside Angel | 45732 | [45732-cutie-suzuki-no-ringside-angel.json](./45732-cutie-suzuki-no-ringside-angel.json) |
 | Cutie Tutti Frutti | 207534 | [207534-cutie-tutti-frutti.json](./207534-cutie-tutti-frutti.json) |
@@ -22624,7 +22545,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyvern | 39835 | [39835-cyvern.json](./39835-cyvern.json) |
 | Cyvern: The Dragon Weapons | 65404 | [65404-cyvern-the-dragon-weapons.json](./65404-cyvern-the-dragon-weapons.json) |
 | CyVeRpunk | 212137 | [212137-cyverpunk.json](./212137-cyverpunk.json) |
-| Cywall | 399878 | [399878-cywall.json](./399878-cywall.json) |
 | Cyyer | 298698 | [298698-cyyer.json](./298698-cyyer.json) |
 | Czar Ry | 398705 | [398705-czar-ry.json](./398705-czar-ry.json) |
 | Czar: Decision | 129467 | [129467-czar-decision.json](./129467-czar-decision.json) |
