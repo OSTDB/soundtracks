@@ -145,13 +145,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | [OPT-OUT]: Uncanny | 153742 | [153742-opt-out-uncanny.json](./153742-opt-out-uncanny.json) |
 | [REC] Desolation | 333760 | [333760-rec-desolation.json](./333760-rec-desolation.json) |
 | [REC] Paroxysm | 302905 | [302905-rec-paroxysm.json](./302905-rec-paroxysm.json) |
-| [Redacted] | 396399 | [396399-redacted.json](./396399-redacted.json) |
 | [Redacted] Techbase | 315736 | [315736-redacted-techbase.json](./315736-redacted-techbase.json) |
 | [Siberia] | 125005 | [125005-siberia.json](./125005-siberia.json) |
 | [Snuffed] | 434840 | [434840-snuffed.json](./434840-snuffed.json) |
 | [Speer] | 134672 | [134672-speer.json](./134672-speer.json) |
 | [Temptation Kanojo] Erotic Girl Temumi's Merry Christmas | 83009 | [83009-temptation-kanojo-erotic-girl-temumis-merry-christmas.json](./83009-temptation-kanojo-erotic-girl-temumis-merry-christmas.json) |
-| [This Game Isn’t Fun] | 397003 | [397003-this-game-isn-t-fun.json](./397003-this-game-isn-t-fun.json) |
 | [Untitled] | 261441 | [261441-untitled.json](./261441-untitled.json) |
 | [untitled] 2: chMonika's Revenge | 194691 | [194691-untitled-2-chmonikas-revenge.json](./194691-untitled-2-chmonikas-revenge.json) |
 | [Visible] | 381404 | [381404-visible.json](./381404-visible.json) |
@@ -226,7 +224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | =7 | 197674 | [197674-7.json](./197674-7.json) |
 | > Terminal | 383380 | [383380-terminal.json](./383380-terminal.json) |
 | >Connect | 124224 | [124224-connect.json](./124224-connect.json) |
-| >Delivery | 397010 | [397010-delivery.json](./397010-delivery.json) |
 | >Meow | 315386 | [315386-meow.json](./315386-meow.json) |
 | >Start ai | 366670 | [366670-start-ai.json](./366670-start-ai.json) |
 | \|][-@I7 in vitro #Dead in Vitro | 253054 | [253054-i7-in-vitro-dead-in-vitro.json](./253054-i7-in-vitro-dead-in-vitro.json) |
@@ -626,7 +623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Doors Mystery Adventures | 252304 | [252304-100-doors-mystery-adventures.json](./252304-100-doors-mystery-adventures.json) |
 | 100 doors of artifact: Room Escape Challenge | 145001 | [145001-100-doors-of-artifact-room-escape-challenge.json](./145001-100-doors-of-artifact-room-escape-challenge.json) |
 | 100 Doors of Revenge | 234190 | [234190-100-doors-of-revenge.json](./234190-100-doors-of-revenge.json) |
-| 100 Doors Seasons | 397285 | [397285-100-doors-seasons.json](./397285-100-doors-seasons.json) |
 | 100 Doors: Escape from Prison | 195637 | [195637-100-doors-escape-from-prison.json](./195637-100-doors-escape-from-prison.json) |
 | 100 Doors: Escape from Work | 167806 | [167806-100-doors-escape-from-work.json](./167806-100-doors-escape-from-work.json) |
 | 100 Dubai Cats | 334120 | [334120-100-dubai-cats.json](./334120-100-dubai-cats.json) |
@@ -1106,7 +1102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10Minutes | 258997 | [258997-10minutes.json](./258997-10minutes.json) |
 | 10n: Ten Power N | 392455 | [392455-10n-ten-power-n.json](./392455-10n-ten-power-n.json) |
 | 10run | 328149 | [328149-10run.json](./328149-10run.json) |
-| 10s | 397234 | [397234-10s.json](./397234-10s.json) |
 | 10S | 134323 | [134323-10s.json](./134323-10s.json) |
 | 10S Forever | 343951 | [343951-10s-forever.json](./343951-10s-forever.json) |
 | 10SII | 143489 | [143489-10sii.json](./143489-10sii.json) |
@@ -1208,7 +1203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 12 no Tsuki no Eve | 60301 | [60301-12-no-tsuki-no-eve.json](./60301-12-no-tsuki-no-eve.json) |
 | 12 O'Clock High: Bombing the Reich | 71686 | [71686-12-oclock-high-bombing-the-reich.json](./71686-12-oclock-high-bombing-the-reich.json) |
 | 12 Orbits | 90578 | [90578-12-orbits.json](./90578-12-orbits.json) |
-| 12 oz. Mouse: Stagger | 397349 | [397349-12-oz-mouse-stagger.json](./397349-12-oz-mouse-stagger.json) |
 | 12 Party Games Collection | 378828 | [378828-12-party-games-collection.json](./378828-12-party-games-collection.json) |
 | 12 pm Break | 262992 | [262992-12-pm-break.json](./262992-12-pm-break.json) |
 | 12 Tails Online | 208758 | [208758-12-tails-online.json](./208758-12-tails-online.json) |
@@ -1345,7 +1339,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 15 Weeks Before Summer! | 358063 | [358063-15-weeks-before-summer.json](./358063-15-weeks-before-summer.json) |
 | 15 Years a Doomer | 262260 | [262260-15-years-a-doomer.json](./262260-15-years-a-doomer.json) |
 | 15 ﾠ | 240102 | [240102-15.json](./240102-15.json) |
-| 15-in-1 Mega Bundle | 396436 | [396436-15-in-1-mega-bundle.json](./396436-15-in-1-mega-bundle.json) |
 | 15-in-1 Mega Collection: Backtracking Ten Years | 37643 | [37643-15-in-1-mega-collection-backtracking-ten-years.json](./37643-15-in-1-mega-collection-backtracking-ten-years.json) |
 | 15,000 Sudoku Puzzles | 268914 | [268914-15-000-sudoku-puzzles.json](./268914-15-000-sudoku-puzzles.json) |
 | 15's | 83111 | [83111-15s.json](./83111-15s.json) |
@@ -1630,7 +1623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2 American | 306755 | [306755-2-american.json](./306755-2-american.json) |
 | 2 Bit Operative | 197119 | [197119-2-bit-operative.json](./197119-2-bit-operative.json) |
 | 2 Bows 1 Arrow | 358075 | [358075-2-bows-1-arrow.json](./358075-2-bows-1-arrow.json) |
-| 2 Cars | 397280 | [397280-2-cars.json](./397280-2-cars.json) |
 | 2 Cats & 1 Dog | 203696 | [203696-2-cats-and-1-dog.json](./203696-2-cats-and-1-dog.json) |
 | 2 Cooks 1 Mess | 387173 | [387173-2-cooks-1-mess.json](./387173-2-cooks-1-mess.json) |
 | 2 Cubes 1 Ball | 107206 | [107206-2-cubes-1-ball.json](./107206-2-cubes-1-ball.json) |
@@ -1888,7 +1880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2025 | 358068 | [358068-2025.json](./358068-2025.json) |
 | 2025 Advent Calendar | 383072 | [383072-2025-advent-calendar.json](./383072-2025-advent-calendar.json) |
 | 2025: Battle for Fatherland | 72917 | [72917-2025-battle-for-fatherland.json](./72917-2025-battle-for-fatherland.json) |
-| 2025: Mosaic Retrospective | 396466 | [396466-2025-mosaic-retrospective.json](./396466-2025-mosaic-retrospective.json) |
 | 2025: Tobi | 328157 | [328157-2025-tobi.json](./328157-2025-tobi.json) |
 | 2026: Resisters | 435929 | [435929-2026-resisters.json](./435929-2026-resisters.json) |
 | 2027 | 213129 | [213129-2027.json](./213129-2027.json) |
@@ -2367,7 +2358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3.14 Idle | 328165 | [328165-3-14-idle.json](./328165-3-14-idle.json) |
 | 3.2m2 | 328167 | [328167-3-2m2.json](./328167-3-2m2.json) |
 | 3.5 Ins Micro Disc Software: Adventure with Technician Ted / Heathrow International Air Traffic Control | 137331 | [137331-3-5-ins-micro-disc-software-adventure-with-technician-ted-heathrow-international-air-traffic-control.json](./137331-3-5-ins-micro-disc-software-adventure-with-technician-ted-heathrow-international-air-traffic-control.json) |
-| 3/4 Spell Swap | 397011 | [397011-3-4-spell-swap.json](./397011-3-4-spell-swap.json) |
 | 3°C | 312387 | [312387-3-c.json](./312387-3-c.json) |
 | 3°C: Sand Puzzle | 332708 | [332708-3-c-sand-puzzle.json](./332708-3-c-sand-puzzle.json) |
 | 30 Battlefield | 27236 | [27236-30-battlefield.json](./27236-30-battlefield.json) |
@@ -3538,7 +3528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 7.62mm | 79155 | [79155-7-62mm.json](./79155-7-62mm.json) |
 | 7.7 Gate | 371777 | [371777-7-7-gate.json](./371777-7-7-gate.json) |
 | 7'Scarlet | 12639 | [12639-7scarlet.json](./12639-7scarlet.json) |
-| 7° Continente | 397054 | [397054-7-continente.json](./397054-7-continente.json) |
 | 70 Seconds Survival | 106394 | [106394-70-seconds-survival.json](./106394-70-seconds-survival.json) |
 | 70 Seconds! Adventure | 121777 | [121777-70-seconds-adventure.json](./121777-70-seconds-adventure.json) |
 | 70's Robot Anime Geppy-X | 79588 | [79588-70s-robot-anime-geppy-x.json](./79588-70s-robot-anime-geppy-x.json) |
