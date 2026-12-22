@@ -17117,7 +17117,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Luminext | 372653 | [372653-project-luminext.json](./372653-project-luminext.json) |
 | Project Lumoria | 136481 | [136481-project-lumoria.json](./136481-project-lumoria.json) |
 | Project Luna | 220659 | [220659-project-luna.json](./220659-project-luna.json) |
-| Project Lunky | 396762 | [396762-project-lunky.json](./396762-project-lunky.json) |
 | Project LUX | 29955 | [29955-project-lux.json](./29955-project-lux.json) |
 | Project Lynx | 326165 | [326165-project-lynx.json](./326165-project-lynx.json) |
 | Project M | 127155 | [127155-project-m.json](./127155-project-m.json) |
