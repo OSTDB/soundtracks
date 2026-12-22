@@ -2395,6 +2395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Humanity | 261964 | [261964-one-humanity.json](./261964-one-humanity.json) |
 | One Hundred and Eighty | 73928 | [73928-one-hundred-and-eighty.json](./73928-one-hundred-and-eighty.json) |
 | One Hundred Courage | 133509 | [133509-one-hundred-courage.json](./133509-one-hundred-courage.json) |
+| One Hundred Steps | 437736 | [437736-one-hundred-steps.json](./437736-one-hundred-steps.json) |
 | One Hundred Times Me | 114818 | [114818-one-hundred-times-me.json](./114818-one-hundred-times-me.json) |
 | One Hunt | 105149 | [105149-one-hunt.json](./105149-one-hunt.json) |
 | One Iced Latte With Your Breast Milk, Please! | 296688 | [296688-one-iced-latte-with-your-breast-milk-please.json](./296688-one-iced-latte-with-your-breast-milk-please.json) |
@@ -4328,6 +4329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Organix | 435465 | [435465-organix.json](./435465-organix.json) |
 | Organization Master | 216098 | [216098-organization-master.json](./216098-organization-master.json) |
 | Organize My Shop 2: Pet Shop | 433650 | [433650-organize-my-shop-2-pet-shop.json](./433650-organize-my-shop-2-pet-shop.json) |
+| Organize My Shop 3: Christmas Store | 437712 | [437712-organize-my-shop-3-christmas-store.json](./437712-organize-my-shop-3-christmas-store.json) |
 | Organized Inside | 346555 | [346555-organized-inside.json](./346555-organized-inside.json) |
 | Organon | 92359 | [92359-organon.json](./92359-organon.json) |
 | Organosphere | 96117 | [96117-organosphere.json](./96117-organosphere.json) |
