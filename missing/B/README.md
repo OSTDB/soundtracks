@@ -3420,6 +3420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Basterd Blitz | 276703 | [276703-basterd-blitz.json](./276703-basterd-blitz.json) |
 | Bastet | 56985 | [56985-bastet.json](./56985-bastet.json) |
 | Bastide | 120723 | [120723-bastide.json](./120723-bastide.json) |
+| Bastion Chess | 437145 | [437145-bastion-chess.json](./437145-bastion-chess.json) |
 | Bastion Frontier | 353948 | [353948-bastion-frontier.json](./353948-bastion-frontier.json) |
 | Bastion of Beginnings | 297783 | [297783-bastion-of-beginnings.json](./297783-bastion-of-beginnings.json) |
 | Bastion of the Underworld | 271358 | [271358-bastion-of-the-underworld.json](./271358-bastion-of-the-underworld.json) |
@@ -6703,6 +6704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Belloncho Body Inspection | 264657 | [264657-belloncho-body-inspection.json](./264657-belloncho-body-inspection.json) |
 | Bells 'n' Whistles | 283364 | [283364-bells-n-whistles.json](./283364-bells-n-whistles.json) |
 | Bells & Whistles | 39878 | [39878-bells-and-whistles.json](./39878-bells-and-whistles.json) |
+| Bells of Velmora | 437142 | [437142-bells-of-velmora.json](./437142-bells-of-velmora.json) |
 | Bellular Hexatosis | 181793 | [181793-bellular-hexatosis.json](./181793-bellular-hexatosis.json) |
 | Bellum | 372154 | [372154-bellum.json](./372154-bellum.json) |
 | Bellum: Stellae | 112242 | [112242-bellum-stellae.json](./112242-bellum-stellae.json) |
@@ -10291,6 +10293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blades, Bows & Magic | 329403 | [329403-blades-bows-and-magic.json](./329403-blades-bows-and-magic.json) |
 | Bladeslinger | 63632 | [63632-bladeslinger.json](./63632-bladeslinger.json) |
 | Bladesong | 254662 | [254662-bladesong.json](./254662-bladesong.json) |
+| Bladestone: A Tale of Sword & Sorcery | 437146 | [437146-bladestone-a-tale-of-sword-and-sorcery.json](./437146-bladestone-a-tale-of-sword-and-sorcery.json) |
 | Bladestorm: Nightmare | 19927 | [19927-bladestorm-nightmare.json](./19927-bladestorm-nightmare.json) |
 | Bladestorm: The Hundred Years' War | 6919 | [6919-bladestorm-the-hundred-years-war.json](./6919-bladestorm-the-hundred-years-war.json) |
 | Blagger | 8527 | [8527-blagger.json](./8527-blagger.json) |
@@ -10898,6 +10901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blindfold | 356150 | [356150-blindfold.json](./356150-blindfold.json) |
 | Blindfold | 383669 | [383669-blindfold.json](./383669-blindfold.json) |
 | Blindfold Chess | 383872 | [383872-blindfold-chess.json](./383872-blindfold-chess.json) |
+| Blindfold Tag | 437154 | [437154-blindfold-tag.json](./437154-blindfold-tag.json) |
 | BlindGiRl | 23361 | [23361-blindgirl.json](./23361-blindgirl.json) |
 | BlindGiRl2 | 65449 | [65449-blindgirl2.json](./65449-blindgirl2.json) |
 | Blindia | 109799 | [109799-blindia.json](./109799-blindia.json) |
