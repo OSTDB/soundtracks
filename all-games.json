@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T10:25:56.506Z",
-  "total_soundtracks": 4317,
+  "generated_at": "2026-12-22T14:25:54.638Z",
+  "total_soundtracks": 4318,
   "games": [
     {
       "igdb_id": 292844,
@@ -14261,6 +14261,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/its-no-problem-easy-delivery-co-original-soundtrack-single/1844623248?uo=4",
           "album_link_url": "https://album.link/i/1844623248"
+        }
+      ]
+    },
+    {
+      "igdb_id": 396159,
+      "game_name": "Echobreaker",
+      "game_url": "https://ostdb.net/games/echobreaker",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c4934260db190b9bac0f538d",
+      "albums": [
+        {
+          "album_name": "Echobreaker (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rcgnOqYVY9awrPP1zemR5",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
