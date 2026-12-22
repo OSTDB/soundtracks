@@ -11652,6 +11652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HotDog TD | 264656 | [264656-hotdog-td.json](./264656-hotdog-td.json) |
 | Hotdog: The Videogame | 374505 | [374505-hotdog-the-videogame.json](./374505-hotdog-the-videogame.json) |
 | HotDogs HotGals | 209888 | [209888-hotdogs-hotgals.json](./209888-hotdogs-hotgals.json) |
+| Hotdogs: Kids War | 437890 | [437890-hotdogs-kids-war.json](./437890-hotdogs-kids-war.json) |
 | Hotel | 10417 | [10417-hotel.json](./10417-hotel.json) |
 | Hotel 12th | 317970 | [317970-hotel-12th.json](./317970-hotel-12th.json) |
 | Hotel 188 | 323008 | [323008-hotel-188.json](./323008-hotel-188.json) |
