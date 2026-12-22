@@ -10438,6 +10438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Andro Dunos II | 145610 | [145610-andro-dunos-ii.json](./145610-andro-dunos-ii.json) |
 | Andro Milk | 97656 | [97656-andro-milk.json](./97656-andro-milk.json) |
 | Andro's World | 99111 | [99111-andros-world.json](./99111-andros-world.json) |
+| Androfoco | 437759 | [437759-androfoco.json](./437759-androfoco.json) |
 | Android | 150966 | [150966-android.json](./150966-android.json) |
 | Android | 391270 | [391270-android.json](./391270-android.json) |
 | Android 2 Retro LodeRunner | 89833 | [89833-android-2-retro-loderunner.json](./89833-android-2-retro-loderunner.json) |
@@ -17144,6 +17145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Asteroid Invaders | 120375 | [120375-asteroid-invaders.json](./120375-asteroid-invaders.json) |
 | Asteroid Jungle | 297790 | [297790-asteroid-jungle.json](./297790-asteroid-jungle.json) |
 | Asteroid King | 276700 | [276700-asteroid-king.json](./276700-asteroid-king.json) |
+| Asteroid Lanes | 437752 | [437752-asteroid-lanes.json](./437752-asteroid-lanes.json) |
 | Asteroid Miner | 15603 | [15603-asteroid-miner.json](./15603-asteroid-miner.json) |
 | Asteroid Miner | 377499 | [377499-asteroid-miner.json](./377499-asteroid-miner.json) |
 | Asteroid Must Die! 2 | 178629 | [178629-asteroid-must-die-2.json](./178629-asteroid-must-die-2.json) |
