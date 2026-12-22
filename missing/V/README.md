@@ -595,7 +595,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valve Complete Pack | 55025 | [55025-valve-complete-pack.json](./55025-valve-complete-pack.json) |
 | Valve Limit R | 198311 | [198311-valve-limit-r.json](./198311-valve-limit-r.json) |
 | Valves | 270717 | [270717-valves.json](./270717-valves.json) |
-| Valvontaa | 399057 | [399057-valvontaa.json](./399057-valvontaa.json) |
 | Valyria Tear | 60586 | [60586-valyria-tear.json](./60586-valyria-tear.json) |
 | Valz | 114155 | [114155-valz.json](./114155-valz.json) |
 | Valzar | 34391 | [34391-valzar.json](./34391-valzar.json) |
@@ -1374,7 +1373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velana Adventures: Chapter I | 335348 | [335348-velana-adventures-chapter-i.json](./335348-velana-adventures-chapter-i.json) |
 | Velarune | 263721 | [263721-velarune.json](./263721-velarune.json) |
 | Velaster | 212213 | [212213-velaster.json](./212213-velaster.json) |
-| Velato | 398989 | [398989-velato.json](./398989-velato.json) |
 | Velaya: Tale of a Warrior | 383436 | [383436-velaya-tale-of-a-warrior.json](./383436-velaya-tale-of-a-warrior.json) |
 | Velberan In Miracle World | 253692 | [253692-velberan-in-miracle-world.json](./253692-velberan-in-miracle-world.json) |
 | Velcira Chronicles: The Veil of Alba | 349539 | [349539-velcira-chronicles-the-veil-of-alba.json](./349539-velcira-chronicles-the-veil-of-alba.json) |
@@ -1489,7 +1487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veneficium | 144539 | [144539-veneficium.json](./144539-veneficium.json) |
 | Veneficium | 162952 | [162952-veneficium.json](./162952-veneficium.json) |
 | Veneficium: A witch's tale | 169903 | [169903-veneficium-a-witchs-tale.json](./169903-veneficium-a-witchs-tale.json) |
-| Venera 31 | 399257 | [399257-venera-31.json](./399257-venera-31.json) |
 | Venetian Blinds | 40748 | [40748-venetian-blinds.json](./40748-venetian-blinds.json) |
 | Venetica | 7233 | [7233-venetica.json](./7233-venetica.json) |
 | Venetica: Gold Edition | 53932 | [53932-venetica-gold-edition.json](./53932-venetica-gold-edition.json) |
@@ -2023,7 +2020,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victor Vran: Overkill Edition | 27215 | [27215-victor-vran-overkill-edition.json](./27215-victor-vran-overkill-edition.json) |
 | Victor's Test Night | 285164 | [285164-victors-test-night.json](./285164-victors-test-night.json) |
 | Victor's Test Night: Reves | 346224 | [346224-victors-test-night-reves.json](./346224-victors-test-night-reves.json) |
-| Victor's Video Vault | 399194 | [399194-victors-video-vault.json](./399194-victors-video-vault.json) |
 | Victordle | 388749 | [388749-victordle.json](./388749-victordle.json) |
 | Victoria | 113452 | [113452-victoria.json](./113452-victoria.json) |
 | Victoria 3: American Buildings Pack | 258895 | [258895-victoria-3-american-buildings-pack.json](./258895-victoria-3-american-buildings-pack.json) |
@@ -2131,7 +2127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Video Game Fables | 156920 | [156920-video-game-fables.json](./156920-video-game-fables.json) |
 | Video Game Feminization Hypnosis | 146905 | [146905-video-game-feminization-hypnosis.json](./146905-video-game-feminization-hypnosis.json) |
 | Video Game Grid | 333195 | [333195-video-game-grid.json](./333195-video-game-grid.json) |
-| Video Game Menu: The Game | 399846 | [399846-video-game-menu-the-game.json](./399846-video-game-menu-the-game.json) |
 | Video Game Store: Supermarket Simulator | 319298 | [319298-video-game-store-supermarket-simulator.json](./319298-video-game-store-supermarket-simulator.json) |
 | Video Game Trivia | 252597 | [252597-video-game-trivia.json](./252597-video-game-trivia.json) |
 | Video Game Tutorial | 365277 | [365277-video-game-tutorial.json](./365277-video-game-tutorial.json) |
@@ -3218,7 +3213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vital Signs: Emergency Department - Pediatric Infant Cases Package | 225112 | [225112-vital-signs-emergency-department-pediatric-infant-cases-package.json](./225112-vital-signs-emergency-department-pediatric-infant-cases-package.json) |
 | Vital Signs: Emergency Department - Pediatric Rare Disease Package | 225113 | [225113-vital-signs-emergency-department-pediatric-rare-disease-package.json](./225113-vital-signs-emergency-department-pediatric-rare-disease-package.json) |
 | Vital Signs: Emergency Department - Pediatric Respiratory Disease Package | 225116 | [225116-vital-signs-emergency-department-pediatric-respiratory-disease-package.json](./225116-vital-signs-emergency-department-pediatric-respiratory-disease-package.json) |
-| Vitalis | 399000 | [399000-vitalis.json](./399000-vitalis.json) |
 | Vitality | 133369 | [133369-vitality.json](./133369-vitality.json) |
 | Vitality | 213040 | [213040-vitality.json](./213040-vitality.json) |
 | Vitality Cranker | 230790 | [230790-vitality-cranker.json](./230790-vitality-cranker.json) |
@@ -3301,7 +3295,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vivid Army | 389485 | [389485-vivid-army.json](./389485-vivid-army.json) |
 | Vivid Conceptions | 93152 | [93152-vivid-conceptions.json](./93152-vivid-conceptions.json) |
 | Vivid Dolls | 306823 | [306823-vivid-dolls.json](./306823-vivid-dolls.json) |
-| Vivid Intrusion | 399379 | [399379-vivid-intrusion.json](./399379-vivid-intrusion.json) |
 | Vivid Knight | 148301 | [148301-vivid-knight.json](./148301-vivid-knight.json) |
 | Vivid Relapse | 232239 | [232239-vivid-relapse.json](./232239-vivid-relapse.json) |
 | Vivid Spirit | 122012 | [122012-vivid-spirit.json](./122012-vivid-spirit.json) |
@@ -3527,7 +3520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void Martyrs | 335686 | [335686-void-martyrs.json](./335686-void-martyrs.json) |
 | Void Miner | 346911 | [346911-void-miner.json](./346911-void-miner.json) |
 | Void Miner | 385580 | [385580-void-miner.json](./385580-void-miner.json) |
-| Void Miner | 399780 | [399780-void-miner.json](./399780-void-miner.json) |
 | Void Monsters 2: The Blight | 130164 | [130164-void-monsters-2-the-blight.json](./130164-void-monsters-2-the-blight.json) |
 | Void Monsters: Spring City Tales | 89996 | [89996-void-monsters-spring-city-tales.json](./89996-void-monsters-spring-city-tales.json) |
 | Void Mother: Survivor | 304423 | [304423-void-mother-survivor.json](./304423-void-mother-survivor.json) |
