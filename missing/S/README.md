@@ -28601,7 +28601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Step On It! | 343001 | [343001-step-on-it.json](./343001-step-on-it.json) |
 | Step Quest | 240671 | [240671-step-quest.json](./240671-step-quest.json) |
 | Step Right Up: Adventure Isle | 310654 | [310654-step-right-up-adventure-isle.json](./310654-step-right-up-adventure-isle.json) |
-| Step Theater | 395007 | [395007-step-theater.json](./395007-step-theater.json) |
 | Step Up | 95481 | [95481-step-up.json](./95481-step-up.json) |
 | Step Up! | 84902 | [84902-step-up.json](./84902-step-up.json) |
 | Step Ups | 385432 | [385432-step-ups.json](./385432-step-ups.json) |
