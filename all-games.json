@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T10:16:00.719Z",
-  "total_soundtracks": 4316,
+  "generated_at": "2026-12-22T10:25:56.506Z",
+  "total_soundtracks": 4317,
   "games": [
     {
       "igdb_id": 292844,
@@ -18015,7 +18015,7 @@
         {
           "album_name": "FROGBLOCK (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/55xdMrSxE7TZEYIO4hrnb7",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/frogblock-original-soundtrack/1836383029",
           "album_link_url": ""
         }
       ]
@@ -35645,7 +35645,7 @@
         {
           "album_name": "Project Lunky (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2rQU5sdDK96EtjqQm2rZET",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/project-lunky-original-game-soundtrack/1854024899",
           "album_link_url": ""
         }
       ]
@@ -37412,6 +37412,20 @@
           "album_name": "Resident Evil 3 Nemesis Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3oQnsgnwv2hduhDK6rZ62m",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 396730,
+      "game_name": "Resident Evil 3: Nemesis",
+      "game_url": "https://ostdb.net/games/resident-evil-3-nemesis",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273efa85ee01345d442bd25cb0a",
+      "albums": [
+        {
+          "album_name": "Resident Evil 3 Nemesis Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3oQnsgnwv2hduhDK6rZ62m",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
