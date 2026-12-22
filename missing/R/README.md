@@ -456,6 +456,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RacetronicVR | 30746 | [30746-racetronicvr.json](./30746-racetronicvr.json) |
 | Raceway | 245416 | [245416-raceway.json](./245416-raceway.json) |
 | Raceway | 257248 | [257248-raceway.json](./257248-raceway.json) |
+| Raceway Sparks | 437865 | [437865-raceway-sparks.json](./437865-raceway-sparks.json) |
 | Raceway: Drag & Stock Racing | 168316 | [168316-raceway-drag-and-stock-racing.json](./168316-raceway-drag-and-stock-racing.json) |
 | RaceWorms | 373179 | [373179-raceworms.json](./373179-raceworms.json) |
 | RaceXXL Space | 367394 | [367394-racexxl-space.json](./367394-racexxl-space.json) |
@@ -3564,6 +3565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaper's Rite | 297561 | [297561-reapers-rite.json](./297561-reapers-rite.json) |
 | Reapers | 267448 | [267448-reapers.json](./267448-reapers.json) |
 | Reapers Inc. | 258573 | [258573-reapers-inc.json](./258573-reapers-inc.json) |
+| Reapers' Tide | 437860 | [437860-reapers-tide.json](./437860-reapers-tide.json) |
 | Reapertom | 217130 | [217130-reapertom.json](./217130-reapertom.json) |
 | Reaping Rewards | 41143 | [41143-reaping-rewards.json](./41143-reaping-rewards.json) |
 | Reaping the Dungeon | 72188 | [72188-reaping-the-dungeon.json](./72188-reaping-the-dungeon.json) |
@@ -12819,6 +12821,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruiner | 18857 | [18857-ruiner.json](./18857-ruiner.json) |
 | Ruiner 2 | 393936 | [393936-ruiner-2.json](./393936-ruiner-2.json) |
 | Ruiner Pinball | 40825 | [40825-ruiner-pinball.json](./40825-ruiner-pinball.json) |
+| Ruinhand | 437856 | [437856-ruinhand.json](./437856-ruinhand.json) |
 | Ruinic | 128144 | [128144-ruinic.json](./128144-ruinic.json) |
 | Ruinlander | 191152 | [191152-ruinlander.json](./191152-ruinlander.json) |
 | Ruins | 183198 | [183198-ruins.json](./183198-ruins.json) |
