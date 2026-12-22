@@ -11354,6 +11354,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hot Coffe Shop | 236773 | [236773-hot-coffe-shop.json](./236773-hot-coffe-shop.json) |
 | Hot Couture | 313849 | [313849-hot-couture.json](./313849-hot-couture.json) |
 | Hot Cross Buns | 329775 | [329775-hot-cross-buns.json](./329775-hot-cross-buns.json) |
+| Hot Dance 2000 | 437719 | [437719-hot-dance-2000.json](./437719-hot-dance-2000.json) |
 | Hot Dish | 15789 | [15789-hot-dish.json](./15789-hot-dish.json) |
 | Hot Dish 2 | 53202 | [53202-hot-dish-2.json](./53202-hot-dish-2.json) |
 | Hot Dish 2: Cross Country Cook-Off | 54083 | [54083-hot-dish-2-cross-country-cook-off.json](./54083-hot-dish-2-cross-country-cook-off.json) |
