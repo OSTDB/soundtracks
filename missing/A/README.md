@@ -8491,6 +8491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Almora Darkosen | 180955 | [180955-almora-darkosen.json](./180955-almora-darkosen.json) |
 | Almost | 244670 | [244670-almost.json](./244670-almost.json) |
 | Almost a Hero | 101454 | [101454-almost-a-hero.json](./101454-almost-a-hero.json) |
+| Almost a Planet | 436644 | [436644-almost-a-planet.json](./436644-almost-a-planet.json) |
 | Almost Dungeon | 303134 | [303134-almost-dungeon.json](./303134-almost-dungeon.json) |
 | Almost Hero | 56692 | [56692-almost-hero.json](./56692-almost-hero.json) |
 | Almost Heroic | 179538 | [179538-almost-heroic.json](./179538-almost-heroic.json) |
@@ -12344,7 +12345,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Antiyoy | 25554 | [25554-antiyoy.json](./25554-antiyoy.json) |
 | Antkeep | 249825 | [249825-antkeep.json](./249825-antkeep.json) |
 | AntKill | 2426 | [2426-antkill.json](./2426-antkill.json) |
-| Antlers | 395635 | [395635-antlers.json](./395635-antlers.json) |
 | Antlion Soccer | 290348 | [290348-antlion-soccer.json](./290348-antlion-soccer.json) |
 | Antlions Everywhere | 268034 | [268034-antlions-everywhere.json](./268034-antlions-everywhere.json) |
 | Antman 2 | 210820 | [210820-antman-2.json](./210820-antman-2.json) |
