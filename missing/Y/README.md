@@ -218,7 +218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamasa Digi World 3 | 61327 | [61327-yamasa-digi-world-3.json](./61327-yamasa-digi-world-3.json) |
 | Yamasa Digi World 4 | 61323 | [61323-yamasa-digi-world-4.json](./61323-yamasa-digi-world-4.json) |
 | Yamasa Digi World SP | 61324 | [61324-yamasa-digi-world-sp.json](./61324-yamasa-digi-world-sp.json) |
-| Yamasa Digi World SP: Bounty Killer | 398695 | [398695-yamasa-digi-world-sp-bounty-killer.json](./398695-yamasa-digi-world-sp-bounty-killer.json) |
 | Yamasa Digi World: Collaboration SP Pachi-Slot Ridge Racer | 62345 | [62345-yamasa-digi-world-collaboration-sp-pachi-slot-ridge-racer.json](./62345-yamasa-digi-world-collaboration-sp-pachi-slot-ridge-racer.json) |
 | Yamasa Digi World: Tetra Master | 61326 | [61326-yamasa-digi-world-tetra-master.json](./61326-yamasa-digi-world-tetra-master.json) |
 | Yamasen-Chan's Hermit Home Designer | 142336 | [142336-yamasen-chans-hermit-home-designer.json](./142336-yamasen-chans-hermit-home-designer.json) |
@@ -758,7 +757,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-Kai Watch Gerapo Rhythm | 337940 | [337940-yo-kai-watch-gerapo-rhythm.json](./337940-yo-kai-watch-gerapo-rhythm.json) |
 | Yo-kai Watch Land | 137418 | [137418-yo-kai-watch-land.json](./137418-yo-kai-watch-land.json) |
 | Yo-Kai Watch Wibble Wobble | 79191 | [79191-yo-kai-watch-wibble-wobble.json](./79191-yo-kai-watch-wibble-wobble.json) |
-| Yo-Kai Watch Wibble Wobble: The Great Detective Nekomata | 397922 | [397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json](./397922-yo-kai-watch-wibble-wobble-the-great-detective-nekomata.json) |
 | Yo-kai Watch World | 104254 | [104254-yo-kai-watch-world.json](./104254-yo-kai-watch-world.json) |
 | Yo-kai Watch: Medal Wars | 109272 | [109272-yo-kai-watch-medal-wars.json](./109272-yo-kai-watch-medal-wars.json) |
 | Yo-Kai Watch: Puni-Puni | 199971 | [199971-yo-kai-watch-puni-puni.json](./199971-yo-kai-watch-puni-puni.json) |
@@ -1902,7 +1900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yubu: The Shoeventure | 258495 | [258495-yubu-the-shoeventure.json](./258495-yubu-the-shoeventure.json) |
 | Yucan | 141866 | [141866-yucan.json](./141866-yucan.json) |
 | Yucatan | 113443 | [113443-yucatan.json](./113443-yucatan.json) |
-| Yùchí Gōng Shì Shénme Guǐ | 397856 | [397856-yuchi-gong-shi-shenme-gui.json](./397856-yuchi-gong-shi-shenme-gui.json) |
 | Yuckfu | 301137 | [301137-yuckfu.json](./301137-yuckfu.json) |
 | YuckFu! | 301141 | [301141-yuckfu.json](./301141-yuckfu.json) |
 | Yudashi Peril: Floraison | 254532 | [254532-yudashi-peril-floraison.json](./254532-yudashi-peril-floraison.json) |
@@ -2237,7 +2234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuugen Gaisha Chikyuu Boueitai | 166152 | [166152-yuugen-gaisha-chikyuu-boueitai.json](./166152-yuugen-gaisha-chikyuu-boueitai.json) |
 | Yuugen Gaisha London Star: Koi no Double Click | 77874 | [77874-yuugen-gaisha-london-star-koi-no-double-click.json](./77874-yuugen-gaisha-london-star-koi-no-double-click.json) |
 | Yuugen Mikaidou Tanteisha 1-Shou | 221260 | [221260-yuugen-mikaidou-tanteisha-1-shou.json](./221260-yuugen-mikaidou-tanteisha-1-shou.json) |
-| Yuugure Jojishi | 398080 | [398080-yuugure-jojishi.json](./398080-yuugure-jojishi.json) |
 | Yuuichi to Suihanki | 261471 | [261471-yuuichi-to-suihanki.json](./261471-yuuichi-to-suihanki.json) |
 | Yuujou no Victory Goal: 4v4 Arashi - Get the Goal‼ | 353873 | [353873-yuujou-no-victory-goal-4v4-arashi-get-the-goal.json](./353873-yuujou-no-victory-goal-4v4-arashi-get-the-goal.json) |
 | Yuuka's Mansion | 247574 | [247574-yuukas-mansion.json](./247574-yuukas-mansion.json) |
