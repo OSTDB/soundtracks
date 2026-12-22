@@ -233,7 +233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UFO : Brawlers from Beyond | 123753 | [123753-ufo-brawlers-from-beyond.json](./123753-ufo-brawlers-from-beyond.json) |
 | UFO 2: Extraterrestrials | 195935 | [195935-ufo-2-extraterrestrials.json](./195935-ufo-2-extraterrestrials.json) |
 | UFO 50 | 54555 | [54555-ufo-50.json](./54555-ufo-50.json) |
-| UFO 50 Nonograms | 397748 | [397748-ufo-50-nonograms.json](./397748-ufo-50-nonograms.json) |
 | UFO Blast | 288544 | [288544-ufo-blast.json](./288544-ufo-blast.json) |
 | UFO Builder | 340861 | [340861-ufo-builder.json](./340861-ufo-builder.json) |
 | UFO Chase | 110855 | [110855-ufo-chase.json](./110855-ufo-chase.json) |
