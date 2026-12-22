@@ -2253,6 +2253,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capybara Against Humanity | 377779 | [377779-capybara-against-humanity.json](./377779-capybara-against-humanity.json) |
 | Capybara and Friends Cozy Bundle | 357721 | [357721-capybara-and-friends-cozy-bundle.json](./357721-capybara-and-friends-cozy-bundle.json) |
 | Capybara Carbonara | 132760 | [132760-capybara-carbonara.json](./132760-capybara-carbonara.json) |
+| Capybara Clash | 437861 | [437861-capybara-clash.json](./437861-capybara-clash.json) |
 | Capybara Fighters! | 312609 | [312609-capybara-fighters.json](./312609-capybara-fighters.json) |
 | Capybara Go! | 318448 | [318448-capybara-go.json](./318448-capybara-go.json) |
 | Capybara Goes to Space | 361371 | [361371-capybara-goes-to-space.json](./361371-capybara-goes-to-space.json) |
@@ -4679,6 +4680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catarsis: Catventure | 295259 | [295259-catarsis-catventure.json](./295259-catarsis-catventure.json) |
 | Catass | 254758 | [254758-catass.json](./254758-catass.json) |
 | Catast | 274548 | [274548-catast.json](./274548-catast.json) |
+| CATastraffic | 437891 | [437891-catastraffic.json](./437891-catastraffic.json) |
 | Catastronauts | 96322 | [96322-catastronauts.json](./96322-catastronauts.json) |
 | Catastrophe | 203935 | [203935-catastrophe.json](./203935-catastrophe.json) |
 | Catastrophe | 380059 | [380059-catastrophe.json](./380059-catastrophe.json) |
@@ -11621,6 +11623,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clownfield 2042 | 186132 | [186132-clownfield-2042.json](./186132-clownfield-2042.json) |
 | Clownfield 6 | 383451 | [383451-clownfield-6.json](./383451-clownfield-6.json) |
 | Clownout | 373792 | [373792-clownout.json](./373792-clownout.json) |
+| Clownrot: Kyoukan | 437896 | [437896-clownrot-kyoukan.json](./437896-clownrot-kyoukan.json) |
 | Clowns | 165915 | [165915-clowns.json](./165915-clowns.json) |
 | Clowns and Balloons | 40781 | [40781-clowns-and-balloons.json](./40781-clowns-and-balloons.json) |
 | ClownScapades Rally | 257924 | [257924-clownscapades-rally.json](./257924-clownscapades-rally.json) |
@@ -19932,6 +19935,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cryptoforce | 247500 | [247500-cryptoforce.json](./247500-cryptoforce.json) |
 | Cryptogamous Flowers | 325151 | [325151-cryptogamous-flowers.json](./325151-cryptogamous-flowers.json) |
 | Cryptogram | 355105 | [355105-cryptogram.json](./355105-cryptogram.json) |
+| Cryptogram | 437881 | [437881-cryptogram.json](./437881-cryptogram.json) |
 | Cryptogram Nature Facts | 377537 | [377537-cryptogram-nature-facts.json](./377537-cryptogram-nature-facts.json) |
 | Cryptogram Puzzles | 71260 | [71260-cryptogram-puzzles.json](./71260-cryptogram-puzzles.json) |
 | Cryptograms | 116955 | [116955-cryptograms.json](./116955-cryptograms.json) |
@@ -20281,6 +20285,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ctrl-U: Testing Facility | 434614 | [434614-ctrl-u-testing-facility.json](./434614-ctrl-u-testing-facility.json) |
 | Ctrl.Alt.Deal | 291738 | [291738-ctrl-alt-deal.json](./291738-ctrl-alt-deal.json) |
 | Ctrl/Esc | 213293 | [213293-ctrl-esc.json](./213293-ctrl-esc.json) |
+| Ctrl+Alt+Burn | 437895 | [437895-ctrl-alt-burn.json](./437895-ctrl-alt-burn.json) |
 | Ctrl+Alt+Destroy | 265382 | [265382-ctrl-alt-destroy.json](./265382-ctrl-alt-destroy.json) |
 | Ctrl+Alt+Repeat | 274088 | [274088-ctrl-alt-repeat.json](./274088-ctrl-alt-repeat.json) |
 | Ctrl+Opt+Out | 436519 | [436519-ctrl-opt-out.json](./436519-ctrl-opt-out.json) |
