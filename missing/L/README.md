@@ -429,7 +429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Labyrinth.os | 144691 | [144691-labyrinth-os.json](./144691-labyrinth-os.json) |
 | Labyrinthatory | 258639 | [258639-labyrinthatory.json](./258639-labyrinthatory.json) |
 | Labyrinthe | 242259 | [242259-labyrinthe.json](./242259-labyrinthe.json) |
-| LabyrinTheam | 399687 | [399687-labyrintheam.json](./399687-labyrintheam.json) |
 | Labyrinthesis | 391106 | [391106-labyrinthesis.json](./391106-labyrinthesis.json) |
 | Labyrinthia Nightmares: The Journey of Little Fluffypuff | 291654 | [291654-labyrinthia-nightmares-the-journey-of-little-fluffypuff.json](./291654-labyrinthia-nightmares-the-journey-of-little-fluffypuff.json) |
 | Labyrinthian | 55650 | [55650-labyrinthian.json](./55650-labyrinthian.json) |
@@ -477,7 +476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lackgirl II: De Docta Ignorantia | 314282 | [314282-lackgirl-ii-de-docta-ignorantia.json](./314282-lackgirl-ii-de-docta-ignorantia.json) |
 | Lacrimal Eye | 312713 | [312713-lacrimal-eye.json](./312713-lacrimal-eye.json) |
 | Lacrosse 15 | 52529 | [52529-lacrosse-15.json](./52529-lacrosse-15.json) |
-| Lacrosse 26 | 399383 | [399383-lacrosse-26.json](./399383-lacrosse-26.json) |
 | Lacrosse Arcade | 61040 | [61040-lacrosse-arcade.json](./61040-lacrosse-arcade.json) |
 | Lacrosse Dodge | 61038 | [61038-lacrosse-dodge.json](./61038-lacrosse-dodge.json) |
 | Lacrosse Shot | 61041 | [61041-lacrosse-shot.json](./61041-lacrosse-shot.json) |
@@ -517,7 +515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lady & Lonely Boy: Ojou-sama to Bocchi-kun | 308619 | [308619-lady-and-lonely-boy-ojou-sama-to-bocchi-kun.json](./308619-lady-and-lonely-boy-ojou-sama-to-bocchi-kun.json) |
 | Lady and Blade | 121869 | [121869-lady-and-blade.json](./121869-lady-and-blade.json) |
 | Lady and the Papyrus | 392528 | [392528-lady-and-the-papyrus.json](./392528-lady-and-the-papyrus.json) |
-| Lady At The Costco Gave Me Her Extra Hot Dog Soda Combo | 399751 | [399751-lady-at-the-costco-gave-me-her-extra-hot-dog-soda-combo.json](./399751-lady-at-the-costco-gave-me-her-extra-hot-dog-soda-combo.json) |
 | Lady Blue | 376688 | [376688-lady-blue.json](./376688-lady-blue.json) |
 | Lady Bono!! | 239939 | [239939-lady-bono.json](./239939-lady-bono.json) |
 | Lady Bono!! Dynamites | 242339 | [242339-lady-bono-dynamites.json](./242339-lady-bono-dynamites.json) |
@@ -580,7 +577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lafuma Unlimit | 69942 | [69942-lafuma-unlimit.json](./69942-lafuma-unlimit.json) |
 | Lafuma Unlimit 2 | 94694 | [94694-lafuma-unlimit-2.json](./94694-lafuma-unlimit-2.json) |
 | Lag | 278018 | [278018-lag.json](./278018-lag.json) |
-| Lag Kills | 399364 | [399364-lag-kills.json](./399364-lag-kills.json) |
 | Lag Simulator | 343958 | [343958-lag-simulator.json](./343958-lag-simulator.json) |
 | Lagaf': Les Aventures de Moktar: Vol 1 - La Zoubida | 307197 | [307197-lagaf-les-aventures-de-moktar-vol-1-la-zoubida.json](./307197-lagaf-les-aventures-de-moktar-vol-1-la-zoubida.json) |
 | Laggerjack | 334813 | [334813-laggerjack.json](./334813-laggerjack.json) |
@@ -686,7 +682,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lalli | 311161 | [311161-lalli.json](./311161-lalli.json) |
 | Lalulu Island Survival | 385093 | [385093-lalulu-island-survival.json](./385093-lalulu-island-survival.json) |
 | Lam Lam | 223317 | [223317-lam-lam.json](./223317-lam-lam.json) |
-| Lam's Untitled Neon | 399027 | [399027-lams-untitled-neon.json](./399027-lams-untitled-neon.json) |
 | Lama Azavtani | 151446 | [151446-lama-azavtani.json](./151446-lama-azavtani.json) |
 | Lama by Reiner Knizia | 223602 | [223602-lama-by-reiner-knizia.json](./223602-lama-by-reiner-knizia.json) |
 | Lama Drama FPS | 122370 | [122370-lama-drama-fps.json](./122370-lama-drama-fps.json) |
@@ -1571,7 +1566,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Neko | 134184 | [134184-last-neko.json](./134184-last-neko.json) |
 | Last Night in Tokyo | 148050 | [148050-last-night-in-tokyo.json](./148050-last-night-in-tokyo.json) |
 | Last Night in Zombie Village | 231182 | [231182-last-night-in-zombie-village.json](./231182-last-night-in-zombie-village.json) |
-| Last Night Last Call | 399241 | [399241-last-night-last-call.json](./399241-last-night-last-call.json) |
 | Last Night of Winter | 154024 | [154024-last-night-of-winter.json](./154024-last-night-of-winter.json) |
 | Last Night on Actaeon | 237141 | [237141-last-night-on-actaeon.json](./237141-last-night-on-actaeon.json) |
 | Last Night Shift | 273471 | [273471-last-night-shift.json](./273471-last-night-shift.json) |
@@ -2448,7 +2442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Leapventure: Countless Biomes | 317730 | [317730-leapventure-countless-biomes.json](./317730-leapventure-countless-biomes.json) |
 | Learn & Discover Home | 326588 | [326588-learn-and-discover-home.json](./326588-learn-and-discover-home.json) |
 | Learn & Play Collection | 330631 | [330631-learn-and-play-collection.json](./330631-learn-and-play-collection.json) |
-| Learn & Play: Dino Coloring | 400073 | [400073-learn-and-play-dino-coloring.json](./400073-learn-and-play-dino-coloring.json) |
 | Learn 2 Kaizo | 135545 | [135545-learn-2-kaizo.json](./135545-learn-2-kaizo.json) |
 | Learn and Play: Blackjack & Solitaire | 322540 | [322540-learn-and-play-blackjack-and-solitaire.json](./322540-learn-and-play-blackjack-and-solitaire.json) |
 | Learn Basic Kanji!! | 324032 | [324032-learn-basic-kanji.json](./324032-learn-basic-kanji.json) |
@@ -2499,7 +2492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Learn to Play: Jungle Frog | 358660 | [358660-learn-to-play-jungle-frog.json](./358660-learn-to-play-jungle-frog.json) |
 | Learn to Play: Pumpkin Smash! | 375132 | [375132-learn-to-play-pumpkin-smash.json](./375132-learn-to-play-pumpkin-smash.json) |
 | Learn to Write with Mr. Pencil | 137150 | [137150-learn-to-write-with-mr-pencil.json](./137150-learn-to-write-with-mr-pencil.json) |
-| Learn with Illustrations! English Prepositions 4-Choice Quiz | 399658 | [399658-learn-with-illustrations-english-prepositions-4-choice-quiz.json](./399658-learn-with-illustrations-english-prepositions-4-choice-quiz.json) |
 | Learn Words: Use Syllables | 243329 | [243329-learn-words-use-syllables.json](./243329-learn-words-use-syllables.json) |
 | LearnEng | 110595 | [110595-learneng.json](./110595-learneng.json) |
 | LearnEng - The Word Maker | 110856 | [110856-learneng-the-word-maker.json](./110856-learneng-the-word-maker.json) |
@@ -3270,7 +3262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legion TD 2: Floating Isles Campaign | 270995 | [270995-legion-td-2-floating-isles-campaign.json](./270995-legion-td-2-floating-isles-campaign.json) |
 | Legion Was Here | 347168 | [347168-legion-was-here.json](./347168-legion-was-here.json) |
 | Legion: Dead Metal | 249214 | [249214-legion-dead-metal.json](./249214-legion-dead-metal.json) |
-| Legion: Immortal Survivors | 399963 | [399963-legion-immortal-survivors.json](./399963-legion-immortal-survivors.json) |
 | Legion: Legend of Excalibur | 44714 | [44714-legion-legend-of-excalibur.json](./44714-legion-legend-of-excalibur.json) |
 | Legion's Crawl | 105215 | [105215-legions-crawl.json](./105215-legions-crawl.json) |
 | Legion's Crawl 2 | 132899 | [132899-legions-crawl-2.json](./132899-legions-crawl-2.json) |
@@ -4411,7 +4402,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letter To A Friend | 251451 | [251451-letter-to-a-friend.json](./251451-letter-to-a-friend.json) |
 | Letter to a Landlord | 309345 | [309345-letter-to-a-landlord.json](./309345-letter-to-a-landlord.json) |
 | Letter to Neml | 392710 | [392710-letter-to-neml.json](./392710-letter-to-neml.json) |
-| Letter Trek | 399036 | [399036-letter-trek.json](./399036-letter-trek.json) |
 | Letter Vetter | 149084 | [149084-letter-vetter.json](./149084-letter-vetter.json) |
 | Letter Wizard | 175856 | [175856-letter-wizard.json](./175856-letter-wizard.json) |
 | Letter Wizard Arcade | 233201 | [233201-letter-wizard-arcade.json](./233201-letter-wizard-arcade.json) |
@@ -4472,7 +4462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Levántate: All Stars | 332750 | [332750-levantate-all-stars.json](./332750-levantate-all-stars.json) |
 | Levantera: Tale of The Winds | 71598 | [71598-levantera-tale-of-the-winds.json](./71598-levantera-tale-of-the-winds.json) |
 | Levar's Life | 180156 | [180156-levars-life.json](./180156-levars-life.json) |
-| Levate | 399038 | [399038-levate.json](./399038-levate.json) |
 | Levedad | 176244 | [176244-levedad.json](./176244-levedad.json) |
 | Level | 326614 | [326614-level.json](./326614-level.json) |
 | Level 20 | 150739 | [150739-level-20.json](./150739-level-20.json) |
@@ -4763,7 +4752,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lich Clicker | 224675 | [224675-lich-clicker.json](./224675-lich-clicker.json) |
 | Lich Defense 2 | 244817 | [244817-lich-defense-2.json](./244817-lich-defense-2.json) |
 | Lich Legend | 159238 | [159238-lich-legend.json](./159238-lich-legend.json) |
-| Lich of Might | 399777 | [399777-lich-of-might.json](./399777-lich-of-might.json) |
 | Lich Queen's Curse | 211883 | [211883-lich-queens-curse.json](./211883-lich-queens-curse.json) |
 | Lich's Dungeon | 295604 | [295604-lichs-dungeon.json](./295604-lichs-dungeon.json) |
 | Lichbound | 258666 | [258666-lichbound.json](./258666-lichbound.json) |
@@ -4828,7 +4816,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life and Death 2 | 187804 | [187804-life-and-death-2.json](./187804-life-and-death-2.json) |
 | Life And Death Are Predetermined by Heaven | 330555 | [330555-life-and-death-are-predetermined-by-heaven.json](./330555-life-and-death-are-predetermined-by-heaven.json) |
 | Life and Death: A Journey of Star-Crossed Lovers | 314296 | [314296-life-and-death-a-journey-of-star-crossed-lovers.json](./314296-life-and-death-a-journey-of-star-crossed-lovers.json) |
-| Life and Lemon | 399934 | [399934-life-and-lemon.json](./399934-life-and-lemon.json) |
 | Life and Minimalism | 202962 | [202962-life-and-minimalism.json](./202962-life-and-minimalism.json) |
 | Life as a Lich | 295901 | [295901-life-as-a-lich.json](./295901-life-as-a-lich.json) |
 | Life as Designed | 153348 | [153348-life-as-designed.json](./153348-life-as-designed.json) |
@@ -4944,7 +4931,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life Not Supported | 210704 | [210704-life-not-supported.json](./210704-life-not-supported.json) |
 | Life of a Capitalist | 118407 | [118407-life-of-a-capitalist.json](./118407-life-of-a-capitalist.json) |
 | Life of a caveman | 31484 | [31484-life-of-a-caveman.json](./31484-life-of-a-caveman.json) |
-| Life of a Cockroach | 398904 | [398904-life-of-a-cockroach.json](./398904-life-of-a-cockroach.json) |
 | Life of A Commenter | 183917 | [183917-life-of-a-commenter.json](./183917-life-of-a-commenter.json) |
 | Life of a Dispatch English Teacher in Japan | 356557 | [356557-life-of-a-dispatch-english-teacher-in-japan.json](./356557-life-of-a-dispatch-english-teacher-in-japan.json) |
 | Life of a Goldfish | 364670 | [364670-life-of-a-goldfish.json](./364670-life-of-a-goldfish.json) |
@@ -5707,7 +5693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liminal | 105106 | [105106-liminal.json](./105106-liminal.json) |
 | Liminal | 220391 | [220391-liminal.json](./220391-liminal.json) |
 | Liminal | 344277 | [344277-liminal.json](./344277-liminal.json) |
-| Liminal Aero | 399213 | [399213-liminal-aero.json](./399213-liminal-aero.json) |
 | Liminal Border Part I | 265813 | [265813-liminal-border-part-i.json](./265813-liminal-border-part-i.json) |
 | Liminal Border Part II | 285128 | [285128-liminal-border-part-ii.json](./285128-liminal-border-part-ii.json) |
 | Liminal Border Part III | 315044 | [315044-liminal-border-part-iii.json](./315044-liminal-border-part-iii.json) |
@@ -6266,7 +6251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Liteboxer | 125949 | [125949-liteboxer.json](./125949-liteboxer.json) |
 | LiteBringer | 178150 | [178150-litebringer.json](./178150-litebringer.json) |
 | LiteracyPlanet: Word Mania | 203372 | [203372-literacyplanet-word-mania.json](./203372-literacyplanet-word-mania.json) |
-| Literalchemy | 399680 | [399680-literalchemy.json](./399680-literalchemy.json) |
 | Literalism | 261463 | [261463-literalism.json](./261463-literalism.json) |
 | Literally Every FNF Mod Ever | 303961 | [303961-literally-every-fnf-mod-ever.json](./303961-literally-every-fnf-mod-ever.json) |
 | Literally Free Will (From Prison) | 180750 | [180750-literally-free-will-from-prison.json](./180750-literally-free-will-from-prison.json) |
@@ -6676,7 +6660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Odyssey | 253473 | [253473-little-odyssey.json](./253473-little-odyssey.json) |
 | Little Old One and the Witch | 376548 | [376548-little-old-one-and-the-witch.json](./376548-little-old-one-and-the-witch.json) |
 | Little One | 118638 | [118638-little-one.json](./118638-little-one.json) |
-| Little One | 399702 | [399702-little-one.json](./399702-little-one.json) |
 | Little Otter's Fishing Life | 386944 | [386944-little-otters-fishing-life.json](./386944-little-otters-fishing-life.json) |
 | Little Packaging Crew | 149257 | [149257-little-packaging-crew.json](./149257-little-packaging-crew.json) |
 | Little Panda Restaurant | 108177 | [108177-little-panda-restaurant.json](./108177-little-panda-restaurant.json) |
@@ -6721,13 +6704,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Red Hood | 48184 | [48184-little-red-hood.json](./48184-little-red-hood.json) |
 | Little Red in the Woods | 364493 | [364493-little-red-in-the-woods.json](./364493-little-red-in-the-woods.json) |
 | Little Red Memories | 278634 | [278634-little-red-memories.json](./278634-little-red-memories.json) |
+| Little Red Mushroom Head | 433701 | [433701-little-red-mushroom-head.json](./433701-little-red-mushroom-head.json) |
 | Little Red Riding Hood | 128235 | [128235-little-red-riding-hood.json](./128235-little-red-riding-hood.json) |
 | Little Red Riding Hood | 372124 | [372124-little-red-riding-hood.json](./372124-little-red-riding-hood.json) |
 | Little Red Riding Hood | 409767 | [409767-little-red-riding-hood.json](./409767-little-red-riding-hood.json) |
 | Little Red Riding Hood A | 225313 | [225313-little-red-riding-hood-a.json](./225313-little-red-riding-hood-a.json) |
 | Little Red Riding Hood B | 225312 | [225312-little-red-riding-hood-b.json](./225312-little-red-riding-hood-b.json) |
 | Little Red Riding Hood: Endless Zoom Tale | 336769 | [336769-little-red-riding-hood-endless-zoom-tale.json](./336769-little-red-riding-hood-endless-zoom-tale.json) |
-| Little Red Riding Hood: Interactive Book | 400066 | [400066-little-red-riding-hood-interactive-book.json](./400066-little-red-riding-hood-interactive-book.json) |
 | Little Red Riding Hood: Wonder Animals | 288301 | [288301-little-red-riding-hood-wonder-animals.json](./288301-little-red-riding-hood-wonder-animals.json) |
 | Little Red Riding Hood: Wonder Animals Vol.2 | 288300 | [288300-little-red-riding-hood-wonder-animals-vol-2.json](./288300-little-red-riding-hood-wonder-animals-vol-2.json) |
 | Little Red Riding Hood's Wolf | 125863 | [125863-little-red-riding-hoods-wolf.json](./125863-little-red-riding-hoods-wolf.json) |
@@ -7386,7 +7369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locked Up | 195357 | [195357-locked-up.json](./195357-locked-up.json) |
 | Locked-In | 146138 | [146138-locked-in.json](./146138-locked-in.json) |
 | Locked-in syndrome | 33787 | [33787-locked-in-syndrome.json](./33787-locked-in-syndrome.json) |
-| Locked-Room Mystery: Hidden Truths in Everyday Life | 399657 | [399657-locked-room-mystery-hidden-truths-in-everyday-life.json](./399657-locked-room-mystery-hidden-truths-in-everyday-life.json) |
 | Locker of Death | 206861 | [206861-locker-of-death.json](./206861-locker-of-death.json) |
 | Lockes the Thief | 211793 | [211793-lockes-the-thief.json](./211793-lockes-the-thief.json) |
 | Lockheart Indigo | 121956 | [121956-lockheart-indigo.json](./121956-lockheart-indigo.json) |
@@ -7452,7 +7434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LocoRoco Remastered | 26234 | [26234-locoroco-remastered.json](./26234-locoroco-remastered.json) |
 | LocoSoccer 2 | 300540 | [300540-locosoccer-2.json](./300540-locosoccer-2.json) |
 | Locospotter | 83128 | [83128-locospotter.json](./83128-locospotter.json) |
-| Locostation | 399311 | [399311-locostation.json](./399311-locostation.json) |
 | Locotier | 193489 | [193489-locotier.json](./193489-locotier.json) |
 | Locum Tenens | 383870 | [383870-locum-tenens.json](./383870-locum-tenens.json) |
 | Locura | 265334 | [265334-locura.json](./265334-locura.json) |
@@ -7515,7 +7496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lofi Waifu Jigsaw | 220401 | [220401-lofi-waifu-jigsaw.json](./220401-lofi-waifu-jigsaw.json) |
 | Lofi: A Year to Fulfill my Dream.mp3 | 214260 | [214260-lofi-a-year-to-fulfill-my-dream-mp3.json](./214260-lofi-a-year-to-fulfill-my-dream-mp3.json) |
 | Lofirunner | 332844 | [332844-lofirunner.json](./332844-lofirunner.json) |
-| Lofsöng | 399232 | [399232-lofsong.json](./399232-lofsong.json) |
 | Loft is in the air | 315798 | [315798-loft-is-in-the-air.json](./315798-loft-is-in-the-air.json) |
 | Loftia | 252774 | [252774-loftia.json](./252774-loftia.json) |
 | Loftlock | 301455 | [301455-loftlock.json](./301455-loftlock.json) |
@@ -8517,7 +8497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lorhaven: Cursed War | 278927 | [278927-lorhaven-cursed-war.json](./278927-lorhaven-cursed-war.json) |
 | Lorn Vale | 305172 | [305172-lorn-vale.json](./305172-lorn-vale.json) |
 | Lorn's Lure: Danny's Song | 321662 | [321662-lorns-lure-dannys-song.json](./321662-lorns-lure-dannys-song.json) |
-| Lorn's Lure: Parkour Map Pack | 399300 | [399300-lorns-lure-parkour-map-pack.json](./399300-lorns-lure-parkour-map-pack.json) |
 | Lorna | 46936 | [46936-lorna.json](./46936-lorna.json) |
 | Lorne | 235754 | [235754-lorne.json](./235754-lorne.json) |
 | Lornsword Winter Chronicle | 117358 | [117358-lornsword-winter-chronicle.json](./117358-lornsword-winter-chronicle.json) |
@@ -9017,7 +8996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Mars | 92584 | [92584-lost-mars.json](./92584-lost-mars.json) |
 | Lost Mastery | 304633 | [304633-lost-mastery.json](./304633-lost-mastery.json) |
 | Lost Maze | 256220 | [256220-lost-maze.json](./256220-lost-maze.json) |
-| Lost Media Agency | 400004 | [400004-lost-media-agency.json](./400004-lost-media-agency.json) |
 | Lost Melody | 211195 | [211195-lost-melody.json](./211195-lost-melody.json) |
 | Lost Memories | 224779 | [224779-lost-memories.json](./224779-lost-memories.json) |
 | Lost Memories 3 Side Stories | 369569 | [369569-lost-memories-3-side-stories.json](./369569-lost-memories-3-side-stories.json) |
@@ -9186,7 +9164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost:Smile Memories | 120778 | [120778-lost-smile-memories.json](./120778-lost-smile-memories.json) |
 | Lost2 | 211565 | [211565-lost2.json](./211565-lost2.json) |
 | Lostade | 377694 | [377694-lostade.json](./377694-lostade.json) |
-| Lostbound | 399324 | [399324-lostbound.json](./399324-lostbound.json) |
 | Lostboy.exe | 255566 | [255566-lostboy-exe.json](./255566-lostboy-exe.json) |
 | Losted | 190962 | [190962-losted.json](./190962-losted.json) |
 | Losted Mind | 348256 | [348256-losted-mind.json](./348256-losted-mind.json) |
@@ -9354,7 +9331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love at First Sight | 342424 | [342424-love-at-first-sight.json](./342424-love-at-first-sight.json) |
 | Love At First Squeak | 251068 | [251068-love-at-first-squeak.json](./251068-love-at-first-squeak.json) |
 | Love at The Milky Way Diner | 298467 | [298467-love-at-the-milky-way-diner.json](./298467-love-at-the-milky-way-diner.json) |
-| Love at the RatbagTrash Cabin! | 399040 | [399040-love-at-the-ratbagtrash-cabin.json](./399040-love-at-the-ratbagtrash-cabin.json) |
 | Love Bakudan | 152390 | [152390-love-bakudan.json](./152390-love-bakudan.json) |
 | Love Ball | 101111 | [101111-love-ball.json](./101111-love-ball.json) |
 | Love Balls | 100812 | [100812-love-balls.json](./100812-love-balls.json) |
@@ -9404,8 +9380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love Cult | 348998 | [348998-love-cult.json](./348998-love-cult.json) |
 | Love Cupid | 199995 | [199995-love-cupid.json](./199995-love-cupid.json) |
 | Love Curse: Find Your Soulmate | 310714 | [310714-love-curse-find-your-soulmate.json](./310714-love-curse-find-your-soulmate.json) |
-| Love Curse: Find Your Soulmate - Epilogue Update | 399549 | [399549-love-curse-find-your-soulmate-epilogue-update.json](./399549-love-curse-find-your-soulmate-epilogue-update.json) |
-| Love Curse: Find Your Soulmate - Free Epilogue | 399544 | [399544-love-curse-find-your-soulmate-free-epilogue.json](./399544-love-curse-find-your-soulmate-free-epilogue.json) |
 | Love Date | 119669 | [119669-love-date.json](./119669-love-date.json) |
 | Love Death | 259259 | [259259-love-death.json](./259259-love-death.json) |
 | Love Decision | 156775 | [156775-love-decision.json](./156775-love-decision.json) |
@@ -9703,7 +9677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Love, Ghostie | 204529 | [204529-love-ghostie.json](./204529-love-ghostie.json) |
 | Love, Guitars, and the Nashville Skyline | 30532 | [30532-love-guitars-and-the-nashville-skyline.json](./30532-love-guitars-and-the-nashville-skyline.json) |
 | Love, Hate and the Mysterious Ocean Tower | 300381 | [300381-love-hate-and-the-mysterious-ocean-tower.json](./300381-love-hate-and-the-mysterious-ocean-tower.json) |
-| Love, I'm Not Good For You | 398915 | [398915-love-im-not-good-for-you.json](./398915-love-im-not-good-for-you.json) |
 | Love, in Debt!? | 279548 | [279548-love-in-debt.json](./279548-love-in-debt.json) |
 | Love, Internet, and Murder Magic | 328013 | [328013-love-internet-and-murder-magic.json](./328013-love-internet-and-murder-magic.json) |
 | Love, Kyoko | 134187 | [134187-love-kyoko.json](./134187-love-kyoko.json) |
@@ -10635,7 +10608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunacy | 262993 | [262993-lunacy.json](./262993-lunacy.json) |
 | Lunacy | 71493 | [71493-lunacy.json](./71493-lunacy.json) |
 | Lunacy: Saint Rhodes | 26710 | [26710-lunacy-saint-rhodes.json](./26710-lunacy-saint-rhodes.json) |
-| Lunadun: Lunatic Dungeon | 399578 | [399578-lunadun-lunatic-dungeon.json](./399578-lunadun-lunatic-dungeon.json) |
 | Lunaela | 200430 | [200430-lunaela.json](./200430-lunaela.json) |
 | Lunaform | 44131 | [44131-lunaform.json](./44131-lunaform.json) |
 | LunaM: SG | 174602 | [174602-lunam-sg.json](./174602-lunam-sg.json) |
@@ -10707,7 +10679,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Odyssey | 190276 | [190276-lunar-odyssey.json](./190276-lunar-odyssey.json) |
 | Lunar Outpost | 317545 | [317545-lunar-outpost.json](./317545-lunar-outpost.json) |
 | Lunar Pool | 7550 | [7550-lunar-pool.json](./7550-lunar-pool.json) |
-| Lunar Pulse | 399416 | [399416-lunar-pulse.json](./399416-lunar-pulse.json) |
 | Lunar Racer | 259246 | [259246-lunar-racer.json](./259246-lunar-racer.json) |
 | Lunar Racing Championship | 67855 | [67855-lunar-racing-championship.json](./67855-lunar-racing-championship.json) |
 | Lunar Radiation | 114671 | [114671-lunar-radiation.json](./114671-lunar-radiation.json) |
