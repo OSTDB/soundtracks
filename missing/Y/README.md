@@ -952,6 +952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yomi 2: Renegades | 289877 | [289877-yomi-2-renegades.json](./289877-yomi-2-renegades.json) |
 | Yomi Domini | 141346 | [141346-yomi-domini.json](./141346-yomi-domini.json) |
 | Yomi: Expansion Characters | 169329 | [169329-yomi-expansion-characters.json](./169329-yomi-expansion-characters.json) |
+| YomiChoice | 437734 | [437734-yomichoice.json](./437734-yomichoice.json) |
 | Yomifuda: Kanji Survivors | 383146 | [383146-yomifuda-kanji-survivors.json](./383146-yomifuda-kanji-survivors.json) |
 | Yomo | 308011 | [308011-yomo.json](./308011-yomo.json) |
 | Yomotsu | 110719 | [110719-yomotsu.json](./110719-yomotsu.json) |
