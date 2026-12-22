@@ -229,6 +229,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yametei | 114842 | [114842-yametei.json](./114842-yametei.json) |
 | Yami | 138518 | [138518-yami.json](./138518-yami.json) |
 | Yami Fuku Natsu: Teito Monogatari Futatabi | 147956 | [147956-yami-fuku-natsu-teito-monogatari-futatabi.json](./147956-yami-fuku-natsu-teito-monogatari-futatabi.json) |
+| Yami Ghost of Paper | 437885 | [437885-yami-ghost-of-paper.json](./437885-yami-ghost-of-paper.json) |
 | Yami Kids | 365969 | [365969-yami-kids.json](./365969-yami-kids.json) |
 | Yami Mura | 392945 | [392945-yami-mura.json](./392945-yami-mura.json) |
 | Yami no Ketsuzoku | 112035 | [112035-yami-no-ketsuzoku.json](./112035-yami-no-ketsuzoku.json) |
