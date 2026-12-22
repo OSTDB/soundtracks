@@ -2244,7 +2244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rat Hotel | 296230 | [296230-rat-hotel.json](./296230-rat-hotel.json) |
 | Rat Hunter | 54308 | [54308-rat-hunter.json](./54308-rat-hunter.json) |
 | Rat it! | 263119 | [263119-rat-it.json](./263119-rat-it.json) |
-| Rat King | 394876 | [394876-rat-king.json](./394876-rat-king.json) |
 | Rat Lines | 383272 | [383272-rat-lines.json](./383272-rat-lines.json) |
 | Rat Memory | 204018 | [204018-rat-memory.json](./204018-rat-memory.json) |
 | Rat on a Jet Ski | 100383 | [100383-rat-on-a-jet-ski.json](./100383-rat-on-a-jet-ski.json) |
