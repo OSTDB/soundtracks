@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T04:06:05.669Z",
-  "total_soundtracks": 4307,
+  "generated_at": "2026-12-22T04:15:53.340Z",
+  "total_soundtracks": 4308,
   "games": [
     {
       "igdb_id": 292844,
@@ -52207,6 +52207,20 @@
         {
           "album_name": "UNDER NIGHT IN-BIRTH II Sys:Celes (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5CnfpicJfNICnbRJCGtP8d",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398011,
+      "game_name": "Under the Heavens",
+      "game_url": "https://ostdb.net/games/under-the-heavens",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c5b3a7f847cfbe728d7030e1",
+      "albums": [
+        {
+          "album_name": "Under the Heavens (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3shRaTQ89eEQbZ1JlFWZhJ",
           "apple_music_url": "",
           "album_link_url": ""
         }
