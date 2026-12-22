@@ -1086,7 +1086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Reflex | 15494 | [15494-zero-reflex.json](./15494-zero-reflex.json) |
 | Zero Reflex: Black Eye Edition | 52107 | [52107-zero-reflex-black-eye-edition.json](./52107-zero-reflex-black-eye-edition.json) |
 | Zero Sievert | 182335 | [182335-zero-sievert.json](./182335-zero-sievert.json) |
-| Zero Sievert 2 | 400088 | [400088-zero-sievert-2.json](./400088-zero-sievert-2.json) |
 | Zero Six: Behind Enemy Lines | 129131 | [129131-zero-six-behind-enemy-lines.json](./129131-zero-six-behind-enemy-lines.json) |
 | Zero Spring Episode 1 | 112125 | [112125-zero-spring-episode-1.json](./112125-zero-spring-episode-1.json) |
 | Zero spring episode 2 | 112370 | [112370-zero-spring-episode-2.json](./112370-zero-spring-episode-2.json) |
@@ -1155,7 +1154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zerone | 172338 | [172338-zerone.json](./172338-zerone.json) |
 | Zerone 2D | 161899 | [161899-zerone-2d.json](./161899-zerone-2d.json) |
 | Zerone Episode 1 Gunner | 114870 | [114870-zerone-episode-1-gunner.json](./114870-zerone-episode-1-gunner.json) |
-| ZeroPrompt | 399860 | [399860-zeroprompt.json](./399860-zeroprompt.json) |
 | Zeroptian Invasion | 111576 | [111576-zeroptian-invasion.json](./111576-zeroptian-invasion.json) |
 | ZeroRanger | 59737 | [59737-zeroranger.json](./59737-zeroranger.json) |
 | Zerosen | 345918 | [345918-zerosen.json](./345918-zerosen.json) |
@@ -1607,7 +1605,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombeez: A Killer Queen Remix | 166441 | [166441-zombeez-a-killer-queen-remix.json](./166441-zombeez-a-killer-queen-remix.json) |
 | ZomBehead! | 264217 | [264217-zombehead.json](./264217-zombehead.json) |
 | Zombei Match Defense | 107335 | [107335-zombei-match-defense.json](./107335-zombei-match-defense.json) |
-| Zombeo and Vampireta | 399696 | [399696-zombeo-and-vampireta.json](./399696-zombeo-and-vampireta.json) |
 | Zombetes | 312498 | [312498-zombetes.json](./312498-zombetes.json) |
 | ZombFarm | 315936 | [315936-zombfarm.json](./315936-zombfarm.json) |
 | Zombi | 11491 | [11491-zombi.json](./11491-zombi.json) |
@@ -1798,7 +1795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Derby Collection | 280230 | [280230-zombie-derby-collection.json](./280230-zombie-derby-collection.json) |
 | Zombie Derby: Pixel Survival | 169364 | [169364-zombie-derby-pixel-survival.json](./169364-zombie-derby-pixel-survival.json) |
 | Zombie Diary | 356651 | [356651-zombie-diary.json](./356651-zombie-diary.json) |
-| Zombie Diary 2: Evolution | 399880 | [399880-zombie-diary-2-evolution.json](./399880-zombie-diary-2-evolution.json) |
 | Zombie Dice | 252134 | [252134-zombie-dice.json](./252134-zombie-dice.json) |
 | Zombie Dinos From Planet Zeltoid | 2379 | [2379-zombie-dinos-from-planet-zeltoid.json](./2379-zombie-dinos-from-planet-zeltoid.json) |
 | Zombie Disaster Drill | 376765 | [376765-zombie-disaster-drill.json](./376765-zombie-disaster-drill.json) |
@@ -1863,8 +1859,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Harvest: Survival Farming Simulator | 308484 | [308484-zombie-harvest-survival-farming-simulator.json](./308484-zombie-harvest-survival-farming-simulator.json) |
 | Zombie Hazard | 166776 | [166776-zombie-hazard.json](./166776-zombie-hazard.json) |
 | Zombie Head | 104836 | [104836-zombie-head.json](./104836-zombie-head.json) |
-| Zombie Hearts: Turn the Undead into Anime Boys | 399651 | [399651-zombie-hearts-turn-the-undead-into-anime-boys.json](./399651-zombie-hearts-turn-the-undead-into-anime-boys.json) |
-| Zombie Hearts: Turn the Undead into Anime Girls | 399650 | [399650-zombie-hearts-turn-the-undead-into-anime-girls.json](./399650-zombie-hearts-turn-the-undead-into-anime-girls.json) |
 | Zombie Hell: Infected City | 216814 | [216814-zombie-hell-infected-city.json](./216814-zombie-hell-infected-city.json) |
 | Zombie High | 45686 | [45686-zombie-high.json](./45686-zombie-high.json) |
 | Zombie High Dive | 344004 | [344004-zombie-high-dive.json](./344004-zombie-high-dive.json) |
@@ -2372,7 +2366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zomby Soldier | 81799 | [81799-zomby-soldier.json](./81799-zomby-soldier.json) |
 | Zomcade | 148825 | [148825-zomcade.json](./148825-zomcade.json) |
 | Zomcats Invasion | 277989 | [277989-zomcats-invasion.json](./277989-zomcats-invasion.json) |
-| Zomdied | 399432 | [399432-zomdied.json](./399432-zomdied.json) |
 | ZOMG! | 25020 | [25020-zomg.json](./25020-zomg.json) |
 | zOMG!es | 388114 | [388114-zomg-es.json](./388114-zomg-es.json) |
 | ZomGoBo | 303886 | [303886-zomgobo.json](./303886-zomgobo.json) |
@@ -2654,7 +2647,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoria and the Cursed Land | 152227 | [152227-zoria-and-the-cursed-land.json](./152227-zoria-and-the-cursed-land.json) |
 | Zoria: Age of Shattering | 123928 | [123928-zoria-age-of-shattering.json](./123928-zoria-age-of-shattering.json) |
 | Zork | 1944 | [1944-zork.json](./1944-zork.json) |
-| Zork AI | 399072 | [399072-zork-ai.json](./399072-zork-ai.json) |
 | Zork Classics: Interactive Fiction | 71755 | [71755-zork-classics-interactive-fiction.json](./71755-zork-classics-interactive-fiction.json) |
 | Zork Collection | 137464 | [137464-zork-collection.json](./137464-zork-collection.json) |
 | Zork II: The Wizard of Frobozz | 1945 | [1945-zork-ii-the-wizard-of-frobozz.json](./1945-zork-ii-the-wizard-of-frobozz.json) |
@@ -2896,7 +2888,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zytron II | 51654 | [51654-zytron-ii.json](./51654-zytron-ii.json) |
 | Zyuden Sentai Kyoryuger: Game de Gaburincho!! | 61909 | [61909-zyuden-sentai-kyoryuger-game-de-gaburincho.json](./61909-zyuden-sentai-kyoryuger-game-de-gaburincho.json) |
 | ZYX Story | 105343 | [105343-zyx-story.json](./105343-zyx-story.json) |
-| ZYX: Children. | 399046 | [399046-zyx-children.json](./399046-zyx-children.json) |
 | Zyxia: Neon Termination | 122797 | [122797-zyxia-neon-termination.json](./122797-zyxia-neon-termination.json) |
 | Zzap! | 194422 | [194422-zzap.json](./194422-zzap.json) |
 | Zzed | 18936 | [18936-zzed.json](./18936-zzed.json) |
