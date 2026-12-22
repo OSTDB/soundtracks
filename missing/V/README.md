@@ -294,7 +294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valentine Candy Break 2 Head to Head | 194393 | [194393-valentine-candy-break-2-head-to-head.json](./194393-valentine-candy-break-2-head-to-head.json) |
 | Valentine Candy: Break Head to Head | 214567 | [214567-valentine-candy-break-head-to-head.json](./214567-valentine-candy-break-head-to-head.json) |
 | Valentine Disaster | 184893 | [184893-valentine-disaster.json](./184893-valentine-disaster.json) |
-| Valentine for Futureless Butterfly | 396031 | [396031-valentine-for-futureless-butterfly.json](./396031-valentine-for-futureless-butterfly.json) |
 | Valentine Revolution | 339057 | [339057-valentine-revolution.json](./339057-valentine-revolution.json) |
 | Valentine's Day Griddlers | 181073 | [181073-valentines-day-griddlers.json](./181073-valentines-day-griddlers.json) |
 | Valentine's Day Griddlers 2 | 199333 | [199333-valentines-day-griddlers-2.json](./199333-valentines-day-griddlers-2.json) |
@@ -1080,7 +1079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaultframe | 325768 | [325768-vaultframe.json](./325768-vaultframe.json) |
 | Vaulting Champions | 325780 | [325780-vaulting-champions.json](./325780-vaulting-champions.json) |
 | Vaulting Over It | 350538 | [350538-vaulting-over-it.json](./350538-vaulting-over-it.json) |
-| Vaunted | 396028 | [396028-vaunted.json](./396028-vaunted.json) |
 | Vavala | 188412 | [188412-vavala.json](./188412-vavala.json) |
 | Vavio | 181923 | [181923-vavio.json](./181923-vavio.json) |
 | Vaxinator | 373850 | [373850-vaxinator.json](./373850-vaxinator.json) |
@@ -1161,7 +1159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vectorball | 13043 | [13043-vectorball.json](./13043-vectorball.json) |
 | VectorBall | 161454 | [161454-vectorball.json](./161454-vectorball.json) |
 | VectorBall | 263720 | [263720-vectorball.json](./263720-vectorball.json) |
-| Vectored | 395662 | [395662-vectored.json](./395662-vectored.json) |
 | VectorField | 181524 | [181524-vectorfield.json](./181524-vectorfield.json) |
 | Vectorgeddon | 64191 | [64191-vectorgeddon.json](./64191-vectorgeddon.json) |
 | Vectorial Rush | 365762 | [365762-vectorial-rush.json](./365762-vectorial-rush.json) |
@@ -3352,7 +3349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vladimir Putin Style | 125362 | [125362-vladimir-putin-style.json](./125362-vladimir-putin-style.json) |
 | Vlak | 273190 | [273190-vlak.json](./273190-vlak.json) |
 | Vlak | 377281 | [377281-vlak.json](./377281-vlak.json) |
-| Vlare | 395911 | [395911-vlare.json](./395911-vlare.json) |
 | Vlinder Avatar Town Simulator | 301177 | [301177-vlinder-avatar-town-simulator.json](./301177-vlinder-avatar-town-simulator.json) |
 | Vlinder Gacha | 301172 | [301172-vlinder-gacha.json](./301172-vlinder-gacha.json) |
 | Vlinder Life | 301133 | [301133-vlinder-life.json](./301133-vlinder-life.json) |
