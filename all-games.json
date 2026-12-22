@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T02:45:55.386Z",
-  "total_soundtracks": 4304,
+  "generated_at": "2026-12-22T03:15:54.077Z",
+  "total_soundtracks": 4305,
   "games": [
     {
       "igdb_id": 292844,
@@ -29473,7 +29473,7 @@
         {
           "album_name": "Mini Ninjas (The Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eMXiqT0YdIeACzNdkph4L",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mini-ninjas-the-soundtrack/338677404",
           "album_link_url": ""
         }
       ]
@@ -34813,7 +34813,7 @@
         {
           "album_name": "Planted! (Original Game Soundtrack) [Side A]",
           "spotify_url": "https://open.spotify.com/album/7IW9VCVWJ7iNv0oLyBRKT7",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/planted-original-game-soundtrack-side-a/6827418592",
           "album_link_url": ""
         }
       ]
@@ -56114,6 +56114,20 @@
           "album_name": "You Will (Not) Remain (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Jr42Fk07D3chUPbngQEQk",
           "apple_music_url": "https://music.apple.com/us/album/you-will-not-remain-original-game-soundtrack-ep/1607849839",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398212,
+      "game_name": "You're Nuts!",
+      "game_url": "https://ostdb.net/games/youre-nuts",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734398421b5fa1bf022234b403",
+      "albums": [
+        {
+          "album_name": "You're Nuts! (Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/57pFpMumDXG8K8BJFO0Qq2",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
