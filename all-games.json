@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T04:15:53.340Z",
-  "total_soundtracks": 4308,
+  "generated_at": "2026-12-22T04:25:55.366Z",
+  "total_soundtracks": 4309,
   "games": [
     {
       "igdb_id": 292844,
@@ -9551,7 +9551,7 @@
         {
           "album_name": "Copycat (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7HhA2Q9Q0vD29duKhxuRIt",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/copycat-original-soundtrack/1775355350",
           "album_link_url": ""
         }
       ]
@@ -24779,7 +24779,7 @@
         {
           "album_name": "KILLNETIC (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0wdI43RthIt2LQ8vjxPUNy",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/killnetic-original-game-soundtrack-ep/6796172524",
           "album_link_url": ""
         }
       ]
@@ -52221,7 +52221,7 @@
         {
           "album_name": "Under the Heavens (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3shRaTQ89eEQbZ1JlFWZhJ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/under-the-heavens-original-game-soundtrack/1894211065",
           "album_link_url": ""
         }
       ]
@@ -52626,6 +52626,20 @@
           "album_name": "Vacation Simulator (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1UcvHkTsPlcas69aqpbjQc",
           "apple_music_url": "https://music.apple.com/us/album/vacation-simulator-original-game-soundtrack/1460626983",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 397965,
+      "game_name": "Val's Adventures at Scure Manor",
+      "game_url": "https://ostdb.net/games/vals-adventures-at-scure-manor",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d200ca60cfae89928ff90ae6",
+      "albums": [
+        {
+          "album_name": "Val's Adventures at Scure Manor (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/50sQqg7Mplisc1JnK4ianq",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
