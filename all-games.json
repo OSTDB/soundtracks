@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T18:05:56.868Z",
-  "total_soundtracks": 4321,
+  "generated_at": "2026-12-22T18:15:54.971Z",
+  "total_soundtracks": 4322,
   "games": [
     {
       "igdb_id": 292844,
@@ -24061,20 +24061,6 @@
       ]
     },
     {
-      "igdb_id": 397436,
-      "game_name": "It Takes Two",
-      "game_url": "https://ostdb.net/games/it-takes-two",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734e4094996e6638715e1c26d6",
-      "albums": [
-        {
-          "album_name": "It Takes Two (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/1RVUhqrZ6vEkghRDhe76qV",
-          "apple_music_url": "https://music.apple.com/us/album/it-takes-two-original-game-soundtrack/1563033984",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 417961,
       "game_name": "Iterum",
       "game_url": "https://ostdb.net/games/iterum",
@@ -24752,6 +24738,20 @@
           "album_name": "Kensho (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54uhPoTYlwQPNZPhpTQlQo",
           "apple_music_url": "https://music.apple.com/us/album/kensho-original-game-soundtrack/1867465252",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 395607,
+      "game_name": "Keyboard Warrior",
+      "game_url": "https://ostdb.net/games/keyboard-warrior",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739e00a5318c14ccdf42650e5c",
+      "albums": [
+        {
+          "album_name": "Keyboard Warrior (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6OsCBywNsFnk2HNaU1yP8t",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
