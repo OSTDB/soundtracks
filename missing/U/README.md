@@ -370,7 +370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uldor Dread Arena | 247096 | [247096-uldor-dread-arena.json](./247096-uldor-dread-arena.json) |
 | UldreVoid | 133206 | [133206-uldrevoid.json](./133206-uldrevoid.json) |
 | Ulia Chronicles | 304913 | [304913-ulia-chronicles.json](./304913-ulia-chronicles.json) |
-| Ulichnye Gonki | 396949 | [396949-ulichnye-gonki.json](./396949-ulichnye-gonki.json) |
 | Uligo: A Slime's Hike | 200429 | [200429-uligo-a-slimes-hike.json](./200429-uligo-a-slimes-hike.json) |
 | Ulimek | 279892 | [279892-ulimek.json](./279892-ulimek.json) |
 | Ulises | 41776 | [41776-ulises.json](./41776-ulises.json) |
@@ -726,7 +725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Rivals: The Rink | 127349 | [127349-ultimate-rivals-the-rink.json](./127349-ultimate-rivals-the-rink.json) |
 | Ultimate Robot Fighting | 334939 | [334939-ultimate-robot-fighting.json](./334939-ultimate-robot-fighting.json) |
 | Ultimate Robot League | 435604 | [435604-ultimate-robot-league.json](./435604-ultimate-robot-league.json) |
-| Ultimate Robotoru: Super Alpha Z | 397133 | [397133-ultimate-robotoru-super-alpha-z.json](./397133-ultimate-robotoru-super-alpha-z.json) |
 | Ultimate Rock Climbing Challenge | 306892 | [306892-ultimate-rock-climbing-challenge.json](./306892-ultimate-rock-climbing-challenge.json) |
 | Ultimate Royal Battlegrounds | 95311 | [95311-ultimate-royal-battlegrounds.json](./95311-ultimate-royal-battlegrounds.json) |
 | Ultimate Runner | 113234 | [113234-ultimate-runner.json](./113234-ultimate-runner.json) |
@@ -1311,7 +1309,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Un indien dans la ville | 117973 | [117973-un-indien-dans-la-ville.json](./117973-un-indien-dans-la-ville.json) |
 | Un juego de huevos | 81390 | [81390-un-juego-de-huevos.json](./81390-un-juego-de-huevos.json) |
 | Un Lugar Otro Que El Cielo | 271430 | [271430-un-lugar-otro-que-el-cielo.json](./271430-un-lugar-otro-que-el-cielo.json) |
-| Un Paseo Por Villa Tronco | 396527 | [396527-un-paseo-por-villa-tronco.json](./396527-un-paseo-por-villa-tronco.json) |
 | Un Presagio de Huesos | 259751 | [259751-un-presagio-de-huesos.json](./259751-un-presagio-de-huesos.json) |
 | Un Profe | 327561 | [327561-un-profe.json](./327561-un-profe.json) |
 | Un Pueblo de Nada | 131740 | [131740-un-pueblo-de-nada.json](./131740-un-pueblo-de-nada.json) |
@@ -1396,7 +1393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unbound | 94274 | [94274-unbound.json](./94274-unbound.json) |
 | UnBound | 380748 | [380748-unbound.json](./380748-unbound.json) |
 | Unbound Eternity | 338592 | [338592-unbound-eternity.json](./338592-unbound-eternity.json) |
-| Unbounded | 396496 | [396496-unbounded.json](./396496-unbounded.json) |
 | Unbox | 19001 | [19001-unbox.json](./19001-unbox.json) |
 | Unbox The Cats | 337009 | [337009-unbox-the-cats.json](./337009-unbox-the-cats.json) |
 | Unbox the Room | 304642 | [304642-unbox-the-room.json](./304642-unbox-the-room.json) |
@@ -2033,7 +2029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undertale: The Otherground | 331933 | [331933-undertale-the-otherground.json](./331933-undertale-the-otherground.json) |
 | Undertale: True Genocide | 280771 | [280771-undertale-true-genocide.json](./280771-undertale-true-genocide.json) |
 | Undertale: Wildfire | 314045 | [314045-undertale-wildfire.json](./314045-undertale-wildfire.json) |
-| UndertaleForFree | 397049 | [397049-undertaleforfree.json](./397049-undertaleforfree.json) |
 | UndertaleNDS | 376724 | [376724-undertalends.json](./376724-undertalends.json) |
 | Undertide | 323401 | [323401-undertide.json](./323401-undertide.json) |
 | Undertinge | 330048 | [330048-undertinge.json](./330048-undertinge.json) |
@@ -2886,7 +2881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unreal Gold | 29116 | [29116-unreal-gold.json](./29116-unreal-gold.json) |
 | Unreal Golf | 154408 | [154408-unreal-golf.json](./154408-unreal-golf.json) |
 | Unreal Heroes | 31680 | [31680-unreal-heroes.json](./31680-unreal-heroes.json) |
-| Unreal Hospital 8 | 396662 | [396662-unreal-hospital-8.json](./396662-unreal-hospital-8.json) |
 | Unreal II: eXpanded MultiPlayer | 100089 | [100089-unreal-ii-expanded-multiplayer.json](./100089-unreal-ii-expanded-multiplayer.json) |
 | Unreal II: The Awakening | 6222 | [6222-unreal-ii-the-awakening.json](./6222-unreal-ii-the-awakening.json) |
 | Unreal II: The Awakening - Special Edition | 46625 | [46625-unreal-ii-the-awakening-special-edition.json](./46625-unreal-ii-the-awakening-special-edition.json) |
@@ -2974,7 +2968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unseen: 2002 | 292348 | [292348-unseen-2002.json](./292348-unseen-2002.json) |
 | Unsent | 343314 | [343314-unsent.json](./343314-unsent.json) |
 | Unsettled | 59244 | [59244-unsettled.json](./59244-unsettled.json) |
-| Unsettled: Night Shift | 397305 | [397305-unsettled-night-shift.json](./397305-unsettled-night-shift.json) |
 | Unshaded | 167783 | [167783-unshaded.json](./167783-unshaded.json) |
 | Unshaken | 217405 | [217405-unshaken.json](./217405-unshaken.json) |
 | Unshaken | 372823 | [372823-unshaken.json](./372823-unshaken.json) |
@@ -3338,7 +3331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upgrade Complete | 196800 | [196800-upgrade-complete.json](./196800-upgrade-complete.json) |
 | Upgrade Complete 2 | 196801 | [196801-upgrade-complete-2.json](./196801-upgrade-complete-2.json) |
 | Upgrade Complete 3mium | 101821 | [101821-upgrade-complete-3mium.json](./101821-upgrade-complete-3mium.json) |
-| Upgrade It | 396581 | [396581-upgrade-it.json](./396581-upgrade-it.json) |
 | Upgrade My Heart | 344614 | [344614-upgrade-my-heart.json](./344614-upgrade-my-heart.json) |
 | Upgrade the game | 118561 | [118561-upgrade-the-game.json](./118561-upgrade-the-game.json) |
 | Upgrade the game 2 | 118655 | [118655-upgrade-the-game-2.json](./118655-upgrade-the-game-2.json) |
