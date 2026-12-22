@@ -6582,6 +6582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Stars 3D | 381261 | [381261-seven-stars-3d.json](./381261-seven-stars-3d.json) |
 | Seven Stars 3D 2 | 381262 | [381262-seven-stars-3d-2.json](./381262-seven-stars-3d-2.json) |
 | Seven Steps to Limbo | 262049 | [262049-seven-steps-to-limbo.json](./262049-seven-steps-to-limbo.json) |
+| Seven Stops: A Trotillions Story | 437143 | [437143-seven-stops-a-trotillions-story.json](./437143-seven-stops-a-trotillions-story.json) |
 | Seven Trials of Magic | 285955 | [285955-seven-trials-of-magic.json](./285955-seven-trials-of-magic.json) |
 | Seven Twelve: Tidy Up! Thai Store | 436411 | [436411-seven-twelve-tidy-up-thai-store.json](./436411-seven-twelve-tidy-up-thai-store.json) |
 | Seven Weeks of Cat Monarchy | 59338 | [59338-seven-weeks-of-cat-monarchy.json](./59338-seven-weeks-of-cat-monarchy.json) |
@@ -12469,6 +12470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sink! | 287255 | [287255-sink.json](./287255-sink.json) |
 | Sink/Swim | 179006 | [179006-sink-swim.json](./179006-sink-swim.json) |
 | Sinker Sound | 346522 | [346522-sinker-sound.json](./346522-sinker-sound.json) |
+| Sinkhole Outlaw Chase | 437168 | [437168-sinkhole-outlaw-chase.json](./437168-sinkhole-outlaw-chase.json) |
 | Sinking Feeling | 174478 | [174478-sinking-feeling.json](./174478-sinking-feeling.json) |
 | Sinking Inn | 151111 | [151111-sinking-inn.json](./151111-sinking-inn.json) |
 | Sinking Iron | 251176 | [251176-sinking-iron.json](./251176-sinking-iron.json) |
@@ -15067,6 +15069,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slot Cave | 393245 | [393245-slot-cave.json](./393245-slot-cave.json) |
 | Slot City | 130991 | [130991-slot-city.json](./130991-slot-city.json) |
 | Slot Fever | 289286 | [289286-slot-fever.json](./289286-slot-fever.json) |
+| Slot Forge | 437167 | [437167-slot-forge.json](./437167-slot-forge.json) |
 | Slot Gun | 311124 | [311124-slot-gun.json](./311124-slot-gun.json) |
 | Slot Heroes: Reels of Fate | 374951 | [374951-slot-heroes-reels-of-fate.json](./374951-slot-heroes-reels-of-fate.json) |
 | Slot Machine | 18421 | [18421-slot-machine.json](./18421-slot-machine.json) |
@@ -22079,6 +22082,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spacer Project | 128260 | [128260-spacer-project.json](./128260-spacer-project.json) |
 | Spacer Rescue: To Valhalla | 251901 | [251901-spacer-rescue-to-valhalla.json](./251901-spacer-rescue-to-valhalla.json) |
 | Spacer: Legacies | 133516 | [133516-spacer-legacies.json](./133516-spacer-legacies.json) |
+| SpaceRabbit | 437159 | [437159-spacerabbit.json](./437159-spacerabbit.json) |
 | SpaceRace | 267688 | [267688-spacerace.json](./267688-spacerace.json) |
 | Spacerat Miner | 275659 | [275659-spacerat-miner.json](./275659-spacerat-miner.json) |
 | Spacerift: Arcanum System | 122213 | [122213-spacerift-arcanum-system.json](./122213-spacerift-arcanum-system.json) |
@@ -25365,6 +25369,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sram | 131904 | [131904-sram.json](./131904-sram.json) |
 | Srazhenie | 83059 | [83059-srazhenie.json](./83059-srazhenie.json) |
 | SRB2 Heroes | 326954 | [326954-srb2-heroes.json](./326954-srb2-heroes.json) |
+| SRD: Slightly Random Dungeons | 437140 | [437140-srd-slightly-random-dungeons.json](./437140-srd-slightly-random-dungeons.json) |
 | SRG Mixtape Volume #1 | 209948 | [209948-srg-mixtape-volume-1.json](./209948-srg-mixtape-volume-1.json) |
 | SRG Mixtape Volume #2 | 194977 | [194977-srg-mixtape-volume-2.json](./194977-srg-mixtape-volume-2.json) |
 | SRG Mixtape Volume #3 | 222800 | [222800-srg-mixtape-volume-3.json](./222800-srg-mixtape-volume-3.json) |
