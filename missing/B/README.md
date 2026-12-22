@@ -11785,7 +11785,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood for the Queen | 383070 | [383070-blood-for-the-queen.json](./383070-blood-for-the-queen.json) |
 | Blood for the Throne | 370202 | [370202-blood-for-the-throne.json](./370202-blood-for-the-throne.json) |
 | Blood Foundry | 309205 | [309205-blood-foundry.json](./309205-blood-foundry.json) |
-| Blood Gauntlet | 397488 | [397488-blood-gauntlet.json](./397488-blood-gauntlet.json) |
 | Blood Gazm | 248672 | [248672-blood-gazm.json](./248672-blood-gazm.json) |
 | Blood Gear | 42020 | [42020-blood-gear.json](./42020-blood-gear.json) |
 | Blood girl | 177854 | [177854-blood-girl.json](./177854-blood-girl.json) |
