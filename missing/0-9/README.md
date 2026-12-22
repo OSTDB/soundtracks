@@ -157,7 +157,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | [Untitled] | 261441 | [261441-untitled.json](./261441-untitled.json) |
 | [untitled] 2: chMonika's Revenge | 194691 | [194691-untitled-2-chmonikas-revenge.json](./194691-untitled-2-chmonikas-revenge.json) |
 | [Visible] | 381404 | [381404-visible.json](./381404-visible.json) |
-| [Vlast] | 399048 | [399048-vlast.json](./399048-vlast.json) |
 | {Undefined} | 159190 | [159190-undefined.json](./159190-undefined.json) |
 | @ Home Mate | 22467 | [22467-home-mate.json](./22467-home-mate.json) |
 | @Card SD Gundam Gaiden | 130888 | [130888-card-sd-gundam-gaiden.json](./130888-card-sd-gundam-gaiden.json) |
@@ -235,7 +234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | \|][-@I7 in vitro #Dead in Vitro | 253054 | [253054-i7-in-vitro-dead-in-vitro.json](./253054-i7-in-vitro-dead-in-vitro.json) |
 | \|\|[}}}°.•°.°•..°•°[\|\|\|{{{ | 141830 | [141830-.json](./141830-.json) |
 | △ to X no Nazotoki | 267246 | [267246-to-x-no-nazotoki.json](./267246-to-x-no-nazotoki.json) |
-| $$$://Somnialys, I Am Tired So I Bought a Couple Dreams | 399563 | [399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json](./399563-somnialys-i-am-tired-so-i-bought-a-couple-dreams.json) |
 | $1,000,000 Kid: Maboroshi no Teiou-hen | 215126 | [215126-1-000-000-kid-maboroshi-no-teiou-hen.json](./215126-1-000-000-kid-maboroshi-no-teiou-hen.json) |
 | 0 = 0 = 0 | 249535 | [249535-0-0-0.json](./249535-0-0-0.json) |
 | 0 Day | 30555 | [30555-0-day.json](./30555-0-day.json) |
@@ -389,7 +387,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1... 2... 3... Kick It!: Drop That Beat Like an Ugly Baby | 15938 | [15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json](./15938-1-2-3-kick-it-drop-that-beat-like-an-ugly-baby.json) |
 | 1.5-Hour Community Build Project | 308481 | [308481-1-5-hour-community-build-project.json](./308481-1-5-hour-community-build-project.json) |
 | 1.96.9 All Update | 334940 | [334940-1-96-9-all-update.json](./334940-1-96-9-all-update.json) |
-| 1/1 Kareshi Kanojo | 399306 | [399306-1-1-kareshi-kanojo.json](./399306-1-1-kareshi-kanojo.json) |
 | 1/2 Blood | 98422 | [98422-1-2-blood.json](./98422-1-2-blood.json) |
 | 1/2 Halfway | 141267 | [141267-1-2-halfway.json](./141267-1-2-halfway.json) |
 | 1/2 Red Riding Hood | 190045 | [190045-1-2-red-riding-hood.json](./190045-1-2-red-riding-hood.json) |
@@ -1317,8 +1314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 14 Minesweeper Variants 2 | 272869 | [272869-14-minesweeper-variants-2.json](./272869-14-minesweeper-variants-2.json) |
 | 14 Nights With Beatrice | 381403 | [381403-14-nights-with-beatrice.json](./381403-14-nights-with-beatrice.json) |
 | 14/? | 259464 | [259464-14.json](./259464-14.json) |
-| 14/?? | 398948 | [398948-14.json](./398948-14.json) |
-| 14/??? | 398949 | [398949-14.json](./398949-14.json) |
 | 1402 | 358062 | [358062-1402.json](./358062-1402.json) |
 | 1406 | 116102 | [116102-1406.json](./116102-1406.json) |
 | 141 | 126351 | [126351-141.json](./126351-141.json) |
@@ -2306,7 +2301,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 Seasons | 221208 | [221208-3-seasons.json](./221208-3-seasons.json) |
 | 3 Seconds Remaining | 365045 | [365045-3-seconds-remaining.json](./365045-3-seconds-remaining.json) |
 | 3 Shapes | 252715 | [252715-3-shapes.json](./252715-3-shapes.json) |
-| 3 Sheep Puzzle | 399851 | [399851-3-sheep-puzzle.json](./399851-3-sheep-puzzle.json) |
 | 3 Shots Left | 294243 | [294243-3-shots-left.json](./294243-3-shots-left.json) |
 | 3 Skulls of the Toltecs | 2204 | [2204-3-skulls-of-the-toltecs.json](./2204-3-skulls-of-the-toltecs.json) |
 | 3 Slices | 132105 | [132105-3-slices.json](./132105-3-slices.json) |
@@ -2354,7 +2348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3-D WorldRunner | 48030 | [48030-3-d-worldrunner.json](./48030-3-d-worldrunner.json) |
 | 3-D Zapper | 268566 | [268566-3-d-zapper.json](./268566-3-d-zapper.json) |
 | 3-Demon | 14470 | [14470-3-demon.json](./14470-3-demon.json) |
-| 3-in-1 Animated Jigsaws Bundle | 399632 | [399632-3-in-1-animated-jigsaws-bundle.json](./399632-3-in-1-animated-jigsaws-bundle.json) |
 | 3-in-1 Bundle Brain Trainings | 84581 | [84581-3-in-1-bundle-brain-trainings.json](./84581-3-in-1-bundle-brain-trainings.json) |
 | 3-in-1 Christmas Collection | 331411 | [331411-3-in-1-christmas-collection.json](./331411-3-in-1-christmas-collection.json) |
 | 3-in-1 Easter Collection | 339066 | [339066-3-in-1-easter-collection.json](./339066-3-in-1-easter-collection.json) |
@@ -3189,7 +3182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5 Force Fighters | 153691 | [153691-5-force-fighters.json](./153691-5-force-fighters.json) |
 | 5 Golden Skulls | 377390 | [377390-5-golden-skulls.json](./377390-5-golden-skulls.json) |
 | 5 in 1 Arcade Hits | 42763 | [42763-5-in-1-arcade-hits.json](./42763-5-in-1-arcade-hits.json) |
-| 5 in 1 Classics: Fashion Bubble Mania | 400057 | [400057-5-in-1-classics-fashion-bubble-mania.json](./400057-5-in-1-classics-fashion-bubble-mania.json) |
 | 5 in 1 FunPak | 282490 | [282490-5-in-1-funpak.json](./282490-5-in-1-funpak.json) |
 | 5 in 1 Mahjong | 79874 | [79874-5-in-1-mahjong.json](./79874-5-in-1-mahjong.json) |
 | 5 in 1 Solitaire | 51053 | [51053-5-in-1-solitaire.json](./51053-5-in-1-solitaire.json) |
@@ -3700,7 +3692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8-BIT Yu-No's Great Adventure | 209737 | [209737-8-bit-yu-nos-great-adventure.json](./209737-8-bit-yu-nos-great-adventure.json) |
 | 8-bitBot | 377123 | [377123-8-bitbot.json](./377123-8-bitbot.json) |
 | 8-Colors Star Guardians + | 258599 | [258599-8-colors-star-guardians.json](./258599-8-colors-star-guardians.json) |
-| 8-Hour Workday | 399003 | [399003-8-hour-workday.json](./399003-8-hour-workday.json) |
 | 8-in-1 Games | 247011 | [247011-8-in-1-games.json](./247011-8-in-1-games.json) |
 | 8-man Iriguchi | 316664 | [316664-8-man-iriguchi.json](./316664-8-man-iriguchi.json) |
 | 8-Second Records | 379077 | [379077-8-second-records.json](./379077-8-second-records.json) |
