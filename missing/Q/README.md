@@ -118,7 +118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qiánfú zhī Chìtú | 372775 | [372775-qianfu-zhi-chitu.json](./372775-qianfu-zhi-chitu.json) |
 | Qiángjūn | 98982 | [98982-qiangjun.json](./98982-qiangjun.json) |
 | Qianhu Miao Village in Guizhou Province | 392854 | [392854-qianhu-miao-village-in-guizhou-province.json](./392854-qianhu-miao-village-in-guizhou-province.json) |
-| Qianli: The Vastscape Scroll | 399598 | [399598-qianli-the-vastscape-scroll.json](./399598-qianli-the-vastscape-scroll.json) |
 | Qianling Mainland | 220744 | [220744-qianling-mainland.json](./220744-qianling-mainland.json) |
 | Qika | 121143 | [121143-qika.json](./121143-qika.json) |
 | Qilich Izidan | 376422 | [376422-qilich-izidan.json](./376422-qilich-izidan.json) |
@@ -571,7 +570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quarantine Cutz | 150519 | [150519-quarantine-cutz.json](./150519-quarantine-cutz.json) |
 | Quarantine Diary | 142539 | [142539-quarantine-diary.json](./142539-quarantine-diary.json) |
 | Quarantine Lockdown Simulator: Zombie Border | 366217 | [366217-quarantine-lockdown-simulator-zombie-border.json](./366217-quarantine-lockdown-simulator-zombie-border.json) |
-| Quarantine Market Simulator | 399218 | [399218-quarantine-market-simulator.json](./399218-quarantine-market-simulator.json) |
 | Quarantine Run | 155999 | [155999-quarantine-run.json](./155999-quarantine-run.json) |
 | Quarantine Simulator | 171736 | [171736-quarantine-simulator.json](./171736-quarantine-simulator.json) |
 | Quarantine Town | 258156 | [258156-quarantine-town.json](./258156-quarantine-town.json) |
@@ -970,7 +968,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Question Cube | 56944 | [56944-question-cube.json](./56944-question-cube.json) |
 | Question Mark | 388254 | [388254-question-mark.json](./388254-question-mark.json) |
 | Question Mark 2 | 359166 | [359166-question-mark-2.json](./359166-question-mark-2.json) |
-| Question Roulette | 399925 | [399925-question-roulette.json](./399925-question-roulette.json) |
 | Questionable Ethics | 356929 | [356929-questionable-ethics.json](./356929-questionable-ethics.json) |
 | Questionable Ethics: Alpha Test | 356931 | [356931-questionable-ethics-alpha-test.json](./356931-questionable-ethics-alpha-test.json) |
 | Questionaut | 56703 | [56703-questionaut.json](./56703-questionaut.json) |
@@ -1320,7 +1317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz x RPG | 193253 | [193253-quiz-x-rpg.json](./193253-quiz-x-rpg.json) |
 | Quiz-Race | 102696 | [102696-quiz-race.json](./102696-quiz-race.json) |
 | Quiz: Adult Edition | 104168 | [104168-quiz-adult-edition.json](./104168-quiz-adult-edition.json) |
-| Quiz: Don’t Lose to a Kid! | 399786 | [399786-quiz-don-t-lose-to-a-kid.json](./399786-quiz-don-t-lose-to-a-kid.json) |
 | Quiz: Tac Toe | 93122 | [93122-quiz-tac-toe.json](./93122-quiz-tac-toe.json) |
 | Quiz: Toukou Shashin | 37659 | [37659-quiz-toukou-shashin.json](./37659-quiz-toukou-shashin.json) |
 | Quiz.com | 221386 | [221386-quiz-com.json](./221386-quiz-com.json) |
