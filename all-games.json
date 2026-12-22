@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T17:05:56.757Z",
-  "total_soundtracks": 4320,
+  "generated_at": "2026-12-22T18:05:56.868Z",
+  "total_soundtracks": 4321,
   "games": [
     {
       "igdb_id": 292844,
@@ -2474,6 +2474,20 @@
           "album_name": "Antigraviator (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1gy5Hjb5nNXzfnZMhivs5q",
           "apple_music_url": "https://music.apple.com/us/album/antigraviator-original-game-soundtrack/1386315358",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 395635,
+      "game_name": "Antlers",
+      "game_url": "https://ostdb.net/games/antlers",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e85dde754bfe0e5c5974d44f",
+      "albums": [
+        {
+          "album_name": "Antlers (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2FBccydHwUswxVDk1EYWoL",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
