@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T19:15:57.704Z",
-  "total_soundtracks": 4324,
+  "generated_at": "2026-12-22T21:05:57.039Z",
+  "total_soundtracks": 4325,
   "games": [
     {
       "igdb_id": 292844,
@@ -3110,20 +3110,6 @@
     },
     {
       "igdb_id": 17001,
-      "game_name": "Ashen",
-      "game_url": "https://ostdb.net/games/ashen",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ea6604b612adde6f00d8af04",
-      "albums": [
-        {
-          "album_name": "Ashen (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/6on5VDqh0Fpp5yFWlyo8kk",
-          "apple_music_url": "https://music.apple.com/us/album/ashen-original-soundtrack/1450541556",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 6259,
       "game_name": "Ashen",
       "game_url": "https://ostdb.net/games/ashen",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b273ea6604b612adde6f00d8af04",
@@ -9585,20 +9571,6 @@
       ]
     },
     {
-      "igdb_id": 398058,
-      "game_name": "Copycat",
-      "game_url": "https://ostdb.net/games/copycat",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27326ba44df40ccbcdfbff2826f",
-      "albums": [
-        {
-          "album_name": "Copycat (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/7HhA2Q9Q0vD29duKhxuRIt",
-          "apple_music_url": "https://music.apple.com/us/album/copycat-original-soundtrack/1775355350",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 143061,
       "game_name": "Coral Island",
       "game_url": "https://ostdb.net/games/coral-island",
@@ -11305,20 +11277,6 @@
       ]
     },
     {
-      "igdb_id": 420186,
-      "game_name": "Dead Space",
-      "game_url": "https://ostdb.net/games/dead-space",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730ac9aa7c74d7c95934486c8c",
-      "albums": [
-        {
-          "album_name": "Dead Space (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/6hiqqJJ6Fo7hGU54CvM9MM",
-          "apple_music_url": "https://music.apple.com/us/album/dead-space-original-soundtrack/1477648521",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 38,
       "game_name": "Dead Space 2",
       "game_url": "https://ostdb.net/games/dead-space-2",
@@ -11782,20 +11740,6 @@
           "album_name": "Delta Force: Black Hawk Down (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7omRW4DZ1gRVLHoBIs1Dat",
           "apple_music_url": null,
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 666,
-      "game_name": "Delta Force",
-      "game_url": "https://ostdb.net/games/delta-force",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a79376c0546c760682d2caa2",
-      "albums": [
-        {
-          "album_name": "Delta Force (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/2tEqsiqKb86sMMWRHfhYPw",
-          "apple_music_url": "https://music.apple.com/us/album/delta-force-original-game-soundtrack/1833963482",
           "album_link_url": ""
         }
       ]
@@ -27367,7 +27311,7 @@
         {
           "album_name": "Lured In (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0mTCsmmkxmJldTXXVfuMr0",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/lured-in-original-soundtrack/6788489091",
           "album_link_url": ""
         }
       ]
@@ -28932,20 +28876,6 @@
     },
     {
       "igdb_id": 115657,
-      "game_name": "Metamorphosis",
-      "game_url": "https://ostdb.net/games/metamorphosis",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27380e9efd91b5eec18158341da",
-      "albums": [
-        {
-          "album_name": "Metamorphosis (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/6IBI9CVASylv4DxUjazi4I",
-          "apple_music_url": "https://music.apple.com/us/album/metamorphosis-original-soundtrack/1726329012",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 319216,
       "game_name": "Metamorphosis",
       "game_url": "https://ostdb.net/games/metamorphosis",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b27380e9efd91b5eec18158341da",
@@ -41743,20 +41673,6 @@
       ]
     },
     {
-      "igdb_id": 431104,
-      "game_name": "Smash Hit",
-      "game_url": "https://ostdb.net/games/smash-hit",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a51b317a77171e17cd6aa0a6",
-      "albums": [
-        {
-          "album_name": "Smash Hit (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/3jwyqoiT89YydTUvzONZYj",
-          "apple_music_url": "https://music.apple.com/us/album/smash-hit-original-soundtrack/1434376619",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 282566,
       "game_name": "Smite 2",
       "game_url": "https://ostdb.net/games/smite-2",
@@ -44224,6 +44140,20 @@
           "album_name": "Stellaris: Willpower (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25vYxja0dbg5RZ5Tr05C7s",
           "apple_music_url": "https://music.apple.com/us/album/stellaris-willpower-original-game-soundtrack-ep/6841502054",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 395007,
+      "game_name": "Step Theater",
+      "game_url": "https://ostdb.net/games/step-theater",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730ddb2403cba7c37ac035439e",
+      "albums": [
+        {
+          "album_name": "ステップシアター - STEP THEATER オリジナル・サウンドトラック",
+          "spotify_url": "https://open.spotify.com/album/4yAOPmBSFK0zyylvYXhwAN",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -51106,20 +51036,6 @@
     },
     {
       "igdb_id": 90106,
-      "game_name": "Torn",
-      "game_url": "https://ostdb.net/games/torn",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27308908a473e09b8fd8a07c844",
-      "albums": [
-        {
-          "album_name": "Torn (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/1m176O4fqH1HxCmigbM1Wp",
-          "apple_music_url": "https://music.apple.com/us/album/torn-original-video-game-soundtrack/1429309710",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 60675,
       "game_name": "Torn",
       "game_url": "https://ostdb.net/games/torn",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b27308908a473e09b8fd8a07c844",
