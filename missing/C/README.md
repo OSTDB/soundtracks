@@ -12110,6 +12110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cocoto Tennis Master | 80476 | [80476-cocoto-tennis-master.json](./80476-cocoto-tennis-master.json) |
 | Cocotte Adventure | 181465 | [181465-cocotte-adventure.json](./181465-cocotte-adventure.json) |
 | Cod Quest! | 323673 | [323673-cod-quest.json](./323673-cod-quest.json) |
+| CoD3Recomp | 423205 | [423205-cod3recomp.json](./423205-cod3recomp.json) |
 | Coda | 251876 | [251876-coda.json](./251876-coda.json) |
 | Coda | 252211 | [252211-coda.json](./252211-coda.json) |
 | Coda | 338681 | [338681-coda.json](./338681-coda.json) |
@@ -15772,7 +15773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Copy: Two Man Too Many | 359010 | [359010-copy-two-man-too-many.json](./359010-copy-two-man-too-many.json) |
 | Copy! Right? | 280734 | [280734-copy-right.json](./280734-copy-right.json) |
 | Copycat | 255631 | [255631-copycat.json](./255631-copycat.json) |
-| Copycat | 398058 | [398058-copycat.json](./398058-copycat.json) |
 | CopyCat | 120448 | [120448-copycat.json](./120448-copycat.json) |
 | Copycat: Cee Ann | 185480 | [185480-copycat-cee-ann.json](./185480-copycat-cee-ann.json) |
 | Copycat's Phenomenon | 178736 | [178736-copycats-phenomenon.json](./178736-copycats-phenomenon.json) |
