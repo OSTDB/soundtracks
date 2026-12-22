@@ -9534,6 +9534,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fog | 204841 | [204841-fog.json](./204841-fog.json) |
 | Fog | 257153 | [257153-fog.json](./257153-fog.json) |
 | FOG ...Seek the hidden truth | 126323 | [126323-fog-seek-the-hidden-truth.json](./126323-fog-seek-the-hidden-truth.json) |
+| Fog & Iron: Broadside | 437718 | [437718-fog-and-iron-broadside.json](./437718-fog-and-iron-broadside.json) |
 | Fog & Silver | 214144 | [214144-fog-and-silver.json](./214144-fog-and-silver.json) |
 | Fog and Sea | 215419 | [215419-fog-and-sea.json](./215419-fog-and-sea.json) |
 | Fog and Sea | 304478 | [304478-fog-and-sea.json](./304478-fog-and-sea.json) |
@@ -11669,6 +11670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Four Directions | 347440 | [347440-four-directions.json](./347440-four-directions.json) |
 | Four Divine Abidings | 352265 | [352265-four-divine-abidings.json](./352265-four-divine-abidings.json) |
 | Four Divine Abidings: Supporter | 357510 | [357510-four-divine-abidings-supporter.json](./357510-four-divine-abidings-supporter.json) |
+| Four Edicts | 437730 | [437730-four-edicts.json](./437730-four-edicts.json) |
 | Four Elements Trainer | 141562 | [141562-four-elements-trainer.json](./141562-four-elements-trainer.json) |
 | Four Eyes | 179600 | [179600-four-eyes.json](./179600-four-eyes.json) |
 | Four Flush | 67269 | [67269-four-flush.json](./67269-four-flush.json) |
@@ -12467,6 +12469,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Free the Dragons | 117249 | [117249-free-the-dragons.json](./117249-free-the-dragons.json) |
 | Free the Fobbles! For Two | 219927 | [219927-free-the-fobbles-for-two.json](./219927-free-the-fobbles-for-two.json) |
 | Free the Lazy Dogs | 258516 | [258516-free-the-lazy-dogs.json](./258516-free-the-lazy-dogs.json) |
+| Free the Statue | 437726 | [437726-free-the-statue.json](./437726-free-the-statue.json) |
 | Free Throw | 107948 | [107948-free-throw.json](./107948-free-throw.json) |
 | Free Throw Basketball | 147868 | [147868-free-throw-basketball.json](./147868-free-throw-basketball.json) |
 | Free to Fit | 351346 | [351346-free-to-fit.json](./351346-free-to-fit.json) |
