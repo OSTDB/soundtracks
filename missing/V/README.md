@@ -287,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valence | 390853 | [390853-valence.json](./390853-valence.json) |
 | Valencia Saga: Sophia's rebirth | 109844 | [109844-valencia-saga-sophias-rebirth.json](./109844-valencia-saga-sophias-rebirth.json) |
 | Valencia Surehunter: Staff of the Irismancer | 360544 | [360544-valencia-surehunter-staff-of-the-irismancer.json](./360544-valencia-surehunter-staff-of-the-irismancer.json) |
-| Valendor | 398807 | [398807-valendor.json](./398807-valendor.json) |
 | Valenium | 382294 | [382294-valenium.json](./382294-valenium.json) |
 | Valentina | 147092 | [147092-valentina.json](./147092-valentina.json) |
 | Valentine Candy Break | 210695 | [210695-valentine-candy-break.json](./210695-valentine-candy-break.json) |
@@ -715,7 +714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Sweetie | 203779 | [203779-vampire-sweetie.json](./203779-vampire-sweetie.json) |
 | Vampire the Masquerade: We Eat Blood | 27424 | [27424-vampire-the-masquerade-we-eat-blood.json](./27424-vampire-the-masquerade-we-eat-blood.json) |
 | Vampire Therapist | 288502 | [288502-vampire-therapist.json](./288502-vampire-therapist.json) |
-| Vampire Therapist: Couples Therapy | 398340 | [398340-vampire-therapist-couples-therapy.json](./398340-vampire-therapist-couples-therapy.json) |
 | Vampire Tourist | 230199 | [230199-vampire-tourist.json](./230199-vampire-tourist.json) |
 | Vampire Vengeance | 184754 | [184754-vampire-vengeance.json](./184754-vampire-vengeance.json) |
 | Vampire Ventures | 61210 | [61210-vampire-ventures.json](./61210-vampire-ventures.json) |
@@ -897,7 +895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VanillaSugar | 356695 | [356695-vanillasugar.json](./356695-vanillasugar.json) |
 | VanimateApp | 270855 | [270855-vanimateapp.json](./270855-vanimateapp.json) |
 | Vanish | 28150 | [28150-vanish.json](./28150-vanish.json) |
-| Vanisha | 398305 | [398305-vanisha.json](./398305-vanisha.json) |
 | Vanished Anniversary | 305366 | [305366-vanished-anniversary.json](./305366-vanished-anniversary.json) |
 | Vanished Puzzle Quest | 397395 | [397395-vanished-puzzle-quest.json](./397395-vanished-puzzle-quest.json) |
 | Vanishing Grace | 133883 | [133883-vanishing-grace.json](./133883-vanishing-grace.json) |
@@ -1377,7 +1374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velcira Chronicles: The Veil of Alba | 349539 | [349539-velcira-chronicles-the-veil-of-alba.json](./349539-velcira-chronicles-the-veil-of-alba.json) |
 | Velcro Mind | 69617 | [69617-velcro-mind.json](./69617-velcro-mind.json) |
 | Veldrak: Dark Revenant | 437272 | [437272-veldrak-dark-revenant.json](./437272-veldrak-dark-revenant.json) |
-| Velen | 398785 | [398785-velen.json](./398785-velen.json) |
 | Velev | 299556 | [299556-velev.json](./299556-velev.json) |
 | Velgress | 318313 | [318313-velgress.json](./318313-velgress.json) |
 | Velgrym | 363762 | [363762-velgrym.json](./363762-velgrym.json) |
@@ -2008,7 +2004,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Victim Complex | 289916 | [289916-victim-complex.json](./289916-victim-complex.json) |
 | Victim Doll | 239195 | [239195-victim-doll.json](./239195-victim-doll.json) |
 | Victim.exe | 335344 | [335344-victim-exe.json](./335344-victim-exe.json) |
-| Victim's Tongue | 397765 | [397765-victims-tongue.json](./397765-victims-tongue.json) |
 | Victor | 172887 | [172887-victor.json](./172887-victor.json) |
 | Victor Banana | 171478 | [171478-victor-banana.json](./171478-victor-banana.json) |
 | Victor e o Jacaré | 292728 | [292728-victor-e-o-jacare.json](./292728-victor-e-o-jacare.json) |
@@ -3529,7 +3524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void of Heroes | 126958 | [126958-void-of-heroes.json](./126958-void-of-heroes.json) |
 | Void of Lilly | 366284 | [366284-void-of-lilly.json](./366284-void-of-lilly.json) |
 | Void of Space | 173295 | [173295-void-of-space.json](./173295-void-of-space.json) |
-| Void Outcasts | 398770 | [398770-void-outcasts.json](./398770-void-outcasts.json) |
 | Void Pachinko | 384212 | [384212-void-pachinko.json](./384212-void-pachinko.json) |
 | Void Path | 319821 | [319821-void-path.json](./319821-void-path.json) |
 | Void Phantom | 388256 | [388256-void-phantom.json](./388256-void-phantom.json) |
@@ -3983,7 +3977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoxelMaze | 58923 | [58923-voxelmaze.json](./58923-voxelmaze.json) |
 | Voxelony | 385358 | [385358-voxelony.json](./385358-voxelony.json) |
 | Voxelotl Garden | 149101 | [149101-voxelotl-garden.json](./149101-voxelotl-garden.json) |
-| Voxels.Place | 398436 | [398436-voxels-place.json](./398436-voxels-place.json) |
 | VoxelScaper | 272879 | [272879-voxelscaper.json](./272879-voxelscaper.json) |
 | Voxelstein 3D | 64768 | [64768-voxelstein-3d.json](./64768-voxelstein-3d.json) |
 | VoxFox | 156772 | [156772-voxfox.json](./156772-voxfox.json) |
@@ -4574,7 +4567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vuntra City | 295580 | [295580-vuntra-city.json](./295580-vuntra-city.json) |
 | Vuosterávdnjái | 223202 | [223202-vuosteravdnjai.json](./223202-vuosteravdnjai.json) |
 | Vupechat | 340125 | [340125-vupechat.json](./340125-vupechat.json) |
-| Vvintercore | 398119 | [398119-vvintercore.json](./398119-vvintercore.json) |
 | Vvlw | 184664 | [184664-vvlw.json](./184664-vvlw.json) |
 | VVVV | 225771 | [225771-vvvv.json](./225771-vvvv.json) |
 | VVVVK: Rogue Vampire Hunter | 209017 | [209017-vvvvk-rogue-vampire-hunter.json](./209017-vvvvk-rogue-vampire-hunter.json) |
