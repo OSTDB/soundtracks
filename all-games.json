@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T03:15:54.077Z",
-  "total_soundtracks": 4305,
+  "generated_at": "2026-12-22T04:06:05.669Z",
+  "total_soundtracks": 4307,
   "games": [
     {
       "igdb_id": 292844,
@@ -9538,6 +9538,20 @@
           "album_name": "Copycat (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7HhA2Q9Q0vD29duKhxuRIt",
           "apple_music_url": "https://music.apple.com/us/album/copycat-original-soundtrack/1775355350",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398058,
+      "game_name": "Copycat",
+      "game_url": "https://ostdb.net/games/copycat",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27326ba44df40ccbcdfbff2826f",
+      "albums": [
+        {
+          "album_name": "Copycat (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7HhA2Q9Q0vD29duKhxuRIt",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -24752,6 +24766,20 @@
           "album_name": "Killing Time (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Z8Z18k4of5i95kRSHcevv",
           "apple_music_url": "https://music.apple.com/us/album/killing-time-original-soundtrack/1631219395",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398059,
+      "game_name": "Killnetic",
+      "game_url": "https://ostdb.net/games/killnetic",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c67108ce289d278d876292f3",
+      "albums": [
+        {
+          "album_name": "KILLNETIC (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0wdI43RthIt2LQ8vjxPUNy",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -56127,7 +56155,7 @@
         {
           "album_name": "You're Nuts! (Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57pFpMumDXG8K8BJFO0Qq2",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/youre-nuts-videogame-soundtrack/6848234150",
           "album_link_url": ""
         }
       ]
