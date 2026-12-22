@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T16:45:57.173Z",
-  "total_soundtracks": 4319,
+  "generated_at": "2026-12-22T17:05:56.757Z",
+  "total_soundtracks": 4320,
   "games": [
     {
       "igdb_id": 292844,
@@ -33978,6 +33978,20 @@
           "album_name": "PAYDAY 3 Vol. 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1UjTN0TwUS0SxUUmRBdfC4",
           "apple_music_url": "https://music.apple.com/us/album/payday-3-vol-2-original-soundtrack/1770089064",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 395847,
+      "game_name": "Payday: Aces High",
+      "game_url": "https://ostdb.net/games/payday-aces-high",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27344ba63bc7de006ce8faeab68",
+      "albums": [
+        {
+          "album_name": "PAYDAY: Aces High (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5CINWYV9WNHUowNrRmOUcK",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
