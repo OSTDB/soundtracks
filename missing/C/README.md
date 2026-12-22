@@ -8502,6 +8502,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chop Suey | 47297 | [47297-chop-suey.json](./47297-chop-suey.json) |
 | Chop Sushi | 18252 | [18252-chop-sushi.json](./18252-chop-sushi.json) |
 | Chopcremental | 349329 | [349329-chopcremental.json](./349329-chopcremental.json) |
+| Chopex | 437144 | [437144-chopex.json](./437144-chopex.json) |
 | Choplifter | 320961 | [320961-choplifter.json](./320961-choplifter.json) |
 | Choplifter | 343893 | [343893-choplifter.json](./343893-choplifter.json) |
 | Choplifter | 343894 | [343894-choplifter.json](./343894-choplifter.json) |
@@ -10813,6 +10814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clay Soldiers: The Immortals | 237695 | [237695-clay-soldiers-the-immortals.json](./237695-clay-soldiers-the-immortals.json) |
 | Clay Soldiers: The Raiders | 237694 | [237694-clay-soldiers-the-raiders.json](./237694-clay-soldiers-the-raiders.json) |
 | Clay-Scape | 301905 | [301905-clay-scape.json](./301905-clay-scape.json) |
+| Clayboo | 437158 | [437158-clayboo.json](./437158-clayboo.json) |
 | Claybook | 28730 | [28730-claybook.json](./28730-claybook.json) |
 | Clayborn Idle | 382301 | [382301-clayborn-idle.json](./382301-clayborn-idle.json) |
 | Claybreaker: VR Clay Shooting | 41920 | [41920-claybreaker-vr-clay-shooting.json](./41920-claybreaker-vr-clay-shooting.json) |
@@ -14057,6 +14059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Common Ground | 60070 | [60070-common-ground.json](./60070-common-ground.json) |
 | Common Grounds | 349618 | [349618-common-grounds.json](./349618-common-grounds.json) |
 | Common Hanzi Quiz: Simplified Chinese | 101360 | [101360-common-hanzi-quiz-simplified-chinese.json](./101360-common-hanzi-quiz-simplified-chinese.json) |
+| Common Man | 437179 | [437179-common-man.json](./437179-common-man.json) |
 | Common Wealth | 294942 | [294942-common-wealth.json](./294942-common-wealth.json) |
 | Common'hood | 111600 | [111600-commonhood.json](./111600-commonhood.json) |
 | Commoners | 164038 | [164038-commoners.json](./164038-commoners.json) |
@@ -16690,6 +16693,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CounterSide | 132648 | [132648-counterside.json](./132648-counterside.json) |
 | Countersnipe | 127186 | [127186-countersnipe.json](./127186-countersnipe.json) |
 | Counterspell | 226388 | [226388-counterspell.json](./226388-counterspell.json) |
+| Counterspin | 437160 | [437160-counterspin.json](./437160-counterspin.json) |
 | CounterSpy | 7612 | [7612-counterspy.json](./7612-counterspy.json) |
 | Countess in Crimson | 169458 | [169458-countess-in-crimson.json](./169458-countess-in-crimson.json) |
 | Countess in Crimson: The Black Dawn | 318076 | [318076-countess-in-crimson-the-black-dawn.json](./318076-countess-in-crimson-the-black-dawn.json) |
@@ -19459,6 +19463,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crowned in Steel | 278482 | [278482-crowned-in-steel.json](./278482-crowned-in-steel.json) |
 | CrownFall | 82506 | [82506-crownfall.json](./82506-crownfall.json) |
 | Crownfall: Young Hero | 373649 | [373649-crownfall-young-hero.json](./373649-crownfall-young-hero.json) |
+| Crownibble | 437164 | [437164-crownibble.json](./437164-crownibble.json) |
 | Crowning Calamity | 284332 | [284332-crowning-calamity.json](./284332-crowning-calamity.json) |
 | Crownless Abyss | 251767 | [251767-crownless-abyss.json](./251767-crownless-abyss.json) |
 | Crowns and Pawns: Kingdom of Deceit | 121704 | [121704-crowns-and-pawns-kingdom-of-deceit.json](./121704-crowns-and-pawns-kingdom-of-deceit.json) |
