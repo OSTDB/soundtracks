@@ -3133,6 +3133,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tea House Simulator | 326338 | [326338-tea-house-simulator.json](./326338-tea-house-simulator.json) |
 | Tea Party Simulator 2015 | 35559 | [35559-tea-party-simulator-2015.json](./35559-tea-party-simulator-2015.json) |
 | Tea Party Zombie Must Die | 217600 | [217600-tea-party-zombie-must-die.json](./217600-tea-party-zombie-must-die.json) |
+| Tea Runners: Turkish Teahouse Simulator | 437868 | [437868-tea-runners-turkish-teahouse-simulator.json](./437868-tea-runners-turkish-teahouse-simulator.json) |
 | Tea Society of a Witch | 72664 | [72664-tea-society-of-a-witch.json](./72664-tea-society-of-a-witch.json) |
 | Tea Talk | 298198 | [298198-tea-talk.json](./298198-tea-talk.json) |
 | Tea Time | 195964 | [195964-tea-time.json](./195964-tea-time.json) |
@@ -4120,6 +4121,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temporal Deadzone | 323420 | [323420-temporal-deadzone.json](./323420-temporal-deadzone.json) |
 | Temporal Distortion: Discovery | 330598 | [330598-temporal-distortion-discovery.json](./330598-temporal-distortion-discovery.json) |
 | Temporal Gunslinger | 338308 | [338308-temporal-gunslinger.json](./338308-temporal-gunslinger.json) |
+| Temporal Minesweeper | 437870 | [437870-temporal-minesweeper.json](./437870-temporal-minesweeper.json) |
 | Temporal Odyssey | 277406 | [277406-temporal-odyssey.json](./277406-temporal-odyssey.json) |
 | Temporal Purge: Z | 154378 | [154378-temporal-purge-z.json](./154378-temporal-purge-z.json) |
 | Temporal Riff | 215864 | [215864-temporal-riff.json](./215864-temporal-riff.json) |
@@ -4199,6 +4201,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tenalatro | 305707 | [305707-tenalatro.json](./305707-tenalatro.json) |
 | Tenami | 139011 | [139011-tenami.json](./139011-tenami.json) |
 | Tenant | 134138 | [134138-tenant.json](./134138-tenant.json) |
+| Tenant Protocol | 437849 | [437849-tenant-protocol.json](./437849-tenant-protocol.json) |
 | Tenants | 129152 | [129152-tenants.json](./129152-tenants.json) |
 | Tenbin no La Dea: Ikusa Megami Memoria | 258818 | [258818-tenbin-no-la-dea-ikusa-megami-memoria.json](./258818-tenbin-no-la-dea-ikusa-megami-memoria.json) |
 | Tenbu Mega CD Special | 46384 | [46384-tenbu-mega-cd-special.json](./46384-tenbu-mega-cd-special.json) |
@@ -18236,6 +18239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Songbird Guild | 215721 | [215721-the-songbird-guild.json](./215721-the-songbird-guild.json) |
 | The Songs She Sings at the Other End of the Tunnel | 128666 | [128666-the-songs-she-sings-at-the-other-end-of-the-tunnel.json](./128666-the-songs-she-sings-at-the-other-end-of-the-tunnel.json) |
 | The Sons of Bostan | 430628 | [430628-the-sons-of-bostan.json](./430628-the-sons-of-bostan.json) |
+| The Sons of Earth | 437898 | [437898-the-sons-of-earth.json](./437898-the-sons-of-earth.json) |
 | The Sophisticated Art of Friendship | 255469 | [255469-the-sophisticated-art-of-friendship.json](./255469-the-sophisticated-art-of-friendship.json) |
 | The Sophomore: Book 1 | 313610 | [313610-the-sophomore-book-1.json](./313610-the-sophomore-book-1.json) |
 | The Sophomore: Book 2 | 313611 | [313611-the-sophomore-book-2.json](./313611-the-sophomore-book-2.json) |
@@ -20222,6 +20226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Warriors | 6030 | [6030-the-warriors.json](./6030-the-warriors.json) |
 | The Warriors: Street Brawl | 21218 | [21218-the-warriors-street-brawl.json](./21218-the-warriors-street-brawl.json) |
 | The Wars II Evolution | 255725 | [255725-the-wars-ii-evolution.json](./255725-the-wars-ii-evolution.json) |
+| The Washing Case | 437877 | [437877-the-washing-case.json](./437877-the-washing-case.json) |
 | The Wassie Games | 215730 | [215730-the-wassie-games.json](./215730-the-wassie-games.json) |
 | The Waste Land | 10987 | [10987-the-waste-land.json](./10987-the-waste-land.json) |
 | The Wasted Knight | 207325 | [207325-the-wasted-knight.json](./207325-the-wasted-knight.json) |
@@ -20416,6 +20421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Will of Dr. Frankenstein | 66715 | [66715-the-will-of-dr-frankenstein.json](./66715-the-will-of-dr-frankenstein.json) |
 | The will of space | 271567 | [271567-the-will-of-space.json](./271567-the-will-of-space.json) |
 | The Williams Family Sacrifice | 385860 | [385860-the-williams-family-sacrifice.json](./385860-the-williams-family-sacrifice.json) |
+| The Willing | 437893 | [437893-the-willing.json](./437893-the-willing.json) |
 | The Willow Man | 244557 | [244557-the-willow-man.json](./244557-the-willow-man.json) |
 | The Willowmist Emporium of Antiques & Curiosities | 332131 | [332131-the-willowmist-emporium-of-antiques-and-curiosities.json](./332131-the-willowmist-emporium-of-antiques-and-curiosities.json) |
 | The Wilting Amaranth | 102416 | [102416-the-wilting-amaranth.json](./102416-the-wilting-amaranth.json) |
