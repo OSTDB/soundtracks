@@ -908,8 +908,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokaizer: Yuuki-dou | 385720 | [385720-yokaizer-yuuki-dou.json](./385720-yokaizer-yuuki-dou.json) |
 | Yokaze | 150179 | [150179-yokaze.json](./150179-yokaze.json) |
 | YokeLight | 103421 | [103421-yokelight.json](./103421-yokelight.json) |
-| Yokiyo | 399855 | [399855-yokiyo.json](./399855-yokiyo.json) |
-| Yokiyo | 399856 | [399856-yokiyo.json](./399856-yokiyo.json) |
 | Yoko | 277754 | [277754-yoko.json](./277754-yoko.json) |
 | Yoko | 435822 | [435822-yoko.json](./435822-yoko.json) |
 | Yoko & Yuki: Dr. Rat's Revenge | 147271 | [147271-yoko-and-yuki-dr-rats-revenge.json](./147271-yoko-and-yuki-dr-rats-revenge.json) |
@@ -954,7 +952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yomegami: My Sweet Goddess | 361980 | [361980-yomegami-my-sweet-goddess.json](./361980-yomegami-my-sweet-goddess.json) |
 | Yomesou de Yomenai Kanji DS | 287632 | [287632-yomesou-de-yomenai-kanji-ds.json](./287632-yomesou-de-yomenai-kanji-ds.json) |
 | Yomi 2 | 223376 | [223376-yomi-2.json](./223376-yomi-2.json) |
-| Yomi 2: Complete edition | 399830 | [399830-yomi-2-complete-edition.json](./399830-yomi-2-complete-edition.json) |
 | Yomi 2: Renegades | 289877 | [289877-yomi-2-renegades.json](./289877-yomi-2-renegades.json) |
 | Yomi Domini | 141346 | [141346-yomi-domini.json](./141346-yomi-domini.json) |
 | Yomi: Expansion Characters | 169329 | [169329-yomi-expansion-characters.json](./169329-yomi-expansion-characters.json) |
@@ -1286,7 +1283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Love Him | 179102 | [179102-you-love-him.json](./179102-you-love-him.json) |
 | You Make the Game | 342878 | [342878-you-make-the-game.json](./342878-you-make-the-game.json) |
 | You Make The Game | 377138 | [377138-you-make-the-game.json](./377138-you-make-the-game.json) |
-| You Make This House a Home | 400028 | [400028-you-make-this-house-a-home.json](./400028-you-make-this-house-a-home.json) |
 | You May | 229709 | [229709-you-may.json](./229709-you-may.json) |
 | Yóu Mèng Zhèng: Dreamfarer | 394196 | [394196-you-meng-zheng-dreamfarer.json](./394196-you-meng-zheng-dreamfarer.json) |
 | You Must | 166604 | [166604-you-must.json](./166604-you-must.json) |
@@ -1476,7 +1472,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Young Wife Yuka's Good Day to Cheat | 98404 | [98404-young-wife-yukas-good-day-to-cheat.json](./98404-young-wife-yukas-good-day-to-cheat.json) |
 | Youngblood: Search and Destroy | 202395 | [202395-youngblood-search-and-destroy.json](./202395-youngblood-search-and-destroy.json) |
 | Youniverse | 337761 | [337761-youniverse.json](./337761-youniverse.json) |
-| Your “Hidden Side” Test | 399796 | [399796-your-hidden-side-test.json](./399796-your-hidden-side-test.json) |
 | Your Adventure | 174036 | [174036-your-adventure.json](./174036-your-adventure.json) |
 | Your AI Slop Bores Me | 394609 | [394609-your-ai-slop-bores-me.json](./394609-your-ai-slop-bores-me.json) |
 | Your Amazing T-Gotchi! | 140429 | [140429-your-amazing-t-gotchi.json](./140429-your-amazing-t-gotchi.json) |
@@ -1599,7 +1594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Time to Shine: Island Existence | 205610 | [205610-your-time-to-shine-island-existence.json](./205610-your-time-to-shine-island-existence.json) |
 | Your Train | 233369 | [233369-your-train.json](./233369-your-train.json) |
 | Your Train 2 | 267085 | [267085-your-train-2.json](./267085-your-train-2.json) |
-| Your True Nature Test | 399797 | [399797-your-true-nature-test.json](./399797-your-true-nature-test.json) |
 | Your Turn To Die: Chapter 1, Part One | 359313 | [359313-your-turn-to-die-chapter-1-part-one.json](./359313-your-turn-to-die-chapter-1-part-one.json) |
 | Your Turn To Die: Chapter 1, Part Two | 359315 | [359315-your-turn-to-die-chapter-1-part-two.json](./359315-your-turn-to-die-chapter-1-part-two.json) |
 | Your Turn To Die: Chapter 2, Part One | 359317 | [359317-your-turn-to-die-chapter-2-part-one.json](./359317-your-turn-to-die-chapter-2-part-one.json) |
@@ -1772,7 +1766,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys X: Proud Nordics | 326507 | [326507-ys-x-proud-nordics.json](./326507-ys-x-proud-nordics.json) |
 | Ys X: Proud Nordics - Balduq Mascot Set | 393070 | [393070-ys-x-proud-nordics-balduq-mascot-set.json](./393070-ys-x-proud-nordics-balduq-mascot-set.json) |
 | Ys X: Proud Nordics - Isle of Seiren Mascot Set | 393071 | [393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json](./393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json) |
-| Ys: Ancient Ys Vanished | 399551 | [399551-ys-ancient-ys-vanished.json](./399551-ys-ancient-ys-vanished.json) |
 | Ys: Book I & II | 70166 | [70166-ys-book-i-and-ii.json](./70166-ys-book-i-and-ii.json) |
 | Ys: Memories of Celceta | 117495 | [117495-ys-memories-of-celceta.json](./117495-ys-memories-of-celceta.json) |
 | Ys: Memories of Celceta | 15457 | [15457-ys-memories-of-celceta.json](./15457-ys-memories-of-celceta.json) |
@@ -1913,7 +1906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuckfu | 301137 | [301137-yuckfu.json](./301137-yuckfu.json) |
 | YuckFu! | 301141 | [301141-yuckfu.json](./301141-yuckfu.json) |
 | Yudashi Peril: Floraison | 254532 | [254532-yudashi-peril-floraison.json](./254532-yudashi-peril-floraison.json) |
-| Yuè Huá Huīyìng Zhī Kè | 399935 | [399935-yue-hua-huiying-zhi-ke.json](./399935-yue-hua-huiying-zhi-ke.json) |
 | Yuè Lán Chuánqí II: Zhòu Yìn Zú Chuánshuō | 394177 | [394177-yue-lan-chuanqi-ii-zhou-yin-zu-chuanshuo.json](./394177-yue-lan-chuanqi-ii-zhou-yin-zu-chuanshuo.json) |
 | Yuè Lán Chuánqí: Yì Jiè de Fǎngkè | 394179 | [394179-yue-lan-chuanqi-yi-jie-de-fangke.json](./394179-yue-lan-chuanqi-yi-jie-de-fangke.json) |
 | Yuèyálóu Fēngyún | 127172 | [127172-yueyalou-fengyun.json](./127172-yueyalou-fengyun.json) |
@@ -2029,7 +2021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume Henrī | 300975 | [300975-yume-henri.json](./300975-yume-henri.json) |
 | Yume Inu | 229680 | [229680-yume-inu.json](./229680-yume-inu.json) |
 | Yume Iro | 202348 | [202348-yume-iro.json](./202348-yume-iro.json) |
-| Yume ka Utsutsu ka Matryoshka | 399060 | [399060-yume-ka-utsutsu-ka-matryoshka.json](./399060-yume-ka-utsutsu-ka-matryoshka.json) |
 | Yume Kakigori | 319019 | [319019-yume-kakigori.json](./319019-yume-kakigori.json) |
 | Yume Kart | 227571 | [227571-yume-kart.json](./227571-yume-kart.json) |
 | Yume Kayoi | 166471 | [166471-yume-kayoi.json](./166471-yume-kayoi.json) |
@@ -2167,7 +2158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yúndiān | 129644 | [129644-yundian.json](./129644-yundian.json) |
 | Yúnduān zhī Yuē | 164280 | [164280-yunduan-zhi-yue.json](./164280-yunduan-zhi-yue.json) |
 | Yunhanzhi | 366115 | [366115-yunhanzhi.json](./366115-yunhanzhi.json) |
-| Yúnhuāng Xiāoyáozhuàn | 399741 | [399741-yunhuang-xiaoyaozhuan.json](./399741-yunhuang-xiaoyaozhuan.json) |
 | YunkMech | 363922 | [363922-yunkmech.json](./363922-yunkmech.json) |
 | Yunodream | 349800 | [349800-yunodream.json](./349800-yunodream.json) |
 | Yunoha na Spring!: Cherishing Time | 135855 | [135855-yunoha-na-spring-cherishing-time.json](./135855-yunoha-na-spring-cherishing-time.json) |
