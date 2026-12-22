@@ -145,11 +145,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uchuu Senkan Yamato | 255876 | [255876-uchuu-senkan-yamato.json](./255876-uchuu-senkan-yamato.json) |
 | Uchuu Senkan Yamato | 37350 | [37350-uchuu-senkan-yamato.json](./37350-uchuu-senkan-yamato.json) |
 | Uchuu Senkan Yamato HD Remaster | 255871 | [255871-uchuu-senkan-yamato-hd-remaster.json](./255871-uchuu-senkan-yamato-hd-remaster.json) |
-| Uchuu Senkan Yamato: Ankoku Seidan Teikoku no Gyakushuu | 395822 | [395822-uchuu-senkan-yamato-ankoku-seidan-teikoku-no-gyakushuu.json](./395822-uchuu-senkan-yamato-ankoku-seidan-teikoku-no-gyakushuu.json) |
-| Uchuu Senkan Yamato: Harukanaru Hoshi Iscandar | 395817 | [395817-uchuu-senkan-yamato-harukanaru-hoshi-iscandar.json](./395817-uchuu-senkan-yamato-harukanaru-hoshi-iscandar.json) |
-| Uchuu Senkan Yamato: Iscandar he no Tsuioku | 395821 | [395821-uchuu-senkan-yamato-iscandar-he-no-tsuioku.json](./395821-uchuu-senkan-yamato-iscandar-he-no-tsuioku.json) |
 | Uchuu Senkan Yamato: Kanketsu-hen | 385807 | [385807-uchuu-senkan-yamato-kanketsu-hen.json](./385807-uchuu-senkan-yamato-kanketsu-hen.json) |
-| Uchuu Senkan Yamato: Nijuu Ginga no Houkai | 395825 | [395825-uchuu-senkan-yamato-nijuu-ginga-no-houkai.json](./395825-uchuu-senkan-yamato-nijuu-ginga-no-houkai.json) |
 | Uchuujin Tanaka Tarou de RPG Tsukuuru GB2 | 63505 | [63505-uchuujin-tanaka-tarou-de-rpg-tsukuuru-gb2.json](./63505-uchuujin-tanaka-tarou-de-rpg-tsukuuru-gb2.json) |
 | Uchuusen Cosmo Carrier | 48559 | [48559-uchuusen-cosmo-carrier.json](./48559-uchuusen-cosmo-carrier.json) |
 | Uchuusen Damurei-go | 222437 | [222437-uchuusen-damurei-go.json](./222437-uchuusen-damurei-go.json) |
@@ -1637,7 +1633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead Syndrome Episode 1 | 152019 | [152019-undead-syndrome-episode-1.json](./152019-undead-syndrome-episode-1.json) |
 | Undead Syndrome Episode 2 | 152020 | [152020-undead-syndrome-episode-2.json](./152020-undead-syndrome-episode-2.json) |
 | Undead Syndrome Shiren no Tobira | 436045 | [436045-undead-syndrome-shiren-no-tobira.json](./436045-undead-syndrome-shiren-no-tobira.json) |
-| Undead Tide: Light's Defense | 396186 | [396186-undead-tide-lights-defense.json](./396186-undead-tide-lights-defense.json) |
 | Undead Tower Crusade | 200246 | [200246-undead-tower-crusade.json](./200246-undead-tower-crusade.json) |
 | Undead Tower Defense | 295732 | [295732-undead-tower-defense.json](./295732-undead-tower-defense.json) |
 | Undead Trail: Haunting Shadows | 304851 | [304851-undead-trail-haunting-shadows.json](./304851-undead-trail-haunting-shadows.json) |
@@ -2637,7 +2632,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlanded | 133122 | [133122-unlanded.json](./133122-unlanded.json) |
 | Unlasting Horror | 29243 | [29243-unlasting-horror.json](./29243-unlasting-horror.json) |
 | Unleash Hell | 119643 | [119643-unleash-hell.json](./119643-unleash-hell.json) |
-| Unleash The Avatar | 395986 | [395986-unleash-the-avatar.json](./395986-unleash-the-avatar.json) |
 | Unleashed | 334938 | [334938-unleashed.json](./334938-unleashed.json) |
 | Unleashed | 80858 | [80858-unleashed.json](./80858-unleashed.json) |
 | Unleashed Project | 145130 | [145130-unleashed-project.json](./145130-unleashed-project.json) |
@@ -2831,6 +2825,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unparalleled | 265801 | [265801-unparalleled.json](./265801-unparalleled.json) |
 | Unpatterned Cut | 333516 | [333516-unpatterned-cut.json](./333516-unpatterned-cut.json) |
 | Unpetrified: Echoes of Nature | 203925 | [203925-unpetrified-echoes-of-nature.json](./203925-unpetrified-echoes-of-nature.json) |
+| Unphased | 436654 | [436654-unphased.json](./436654-unphased.json) |
 | Unplagued | 307143 | [307143-unplagued.json](./307143-unplagued.json) |
 | Unplayable | 328969 | [328969-unplayable.json](./328969-unplayable.json) |
 | Unpleasant Horse | 66005 | [66005-unpleasant-horse.json](./66005-unpleasant-horse.json) |
@@ -3136,7 +3131,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Kirby Game | 245010 | [245010-untitled-kirby-game.json](./245010-untitled-kirby-game.json) |
 | Untitled Lord of the Rings MMO | 131430 | [131430-untitled-lord-of-the-rings-mmo.json](./131430-untitled-lord-of-the-rings-mmo.json) |
 | Untitled Marble Game | 152631 | [152631-untitled-marble-game.json](./152631-untitled-marble-game.json) |
-| Untitled Mech Game | 395908 | [395908-untitled-mech-game.json](./395908-untitled-mech-game.json) |
 | Untitled NieR:Automata Project | 391942 | [391942-untitled-nier-automata-project.json](./391942-untitled-nier-automata-project.json) |
 | Untitled One | 202340 | [202340-untitled-one.json](./202340-untitled-one.json) |
 | Untitled Paper Mario Fangame | 266509 | [266509-untitled-paper-mario-fangame.json](./266509-untitled-paper-mario-fangame.json) |
@@ -3230,7 +3224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unwelcome | 262285 | [262285-unwelcome.json](./262285-unwelcome.json) |
 | Unwelcome | 276586 | [276586-unwelcome.json](./276586-unwelcome.json) |
 | Unwelcome Guest | 337453 | [337453-unwelcome-guest.json](./337453-unwelcome-guest.json) |
-| Unwelcome Guests | 395626 | [395626-unwelcome-guests.json](./395626-unwelcome-guests.json) |
 | Unwell | 275381 | [275381-unwell.json](./275381-unwell.json) |
 | Unwell Known | 152829 | [152829-unwell-known.json](./152829-unwell-known.json) |
 | Unwell Mel | 16181 | [16181-unwell-mel.json](./16181-unwell-mel.json) |
@@ -3419,7 +3412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upsquid | 177579 | [177579-upsquid.json](./177579-upsquid.json) |
 | Upstage | 434203 | [434203-upstage.json](./434203-upstage.json) |
 | Upstairs | 366701 | [366701-upstairs.json](./366701-upstairs.json) |
-| Upstairs | 396007 | [396007-upstairs.json](./396007-upstairs.json) |
 | Upstream | 325350 | [325350-upstream.json](./325350-upstream.json) |
 | Upstream | 340936 | [340936-upstream.json](./340936-upstream.json) |
 | Upstream Ante | 298324 | [298324-upstream-ante.json](./298324-upstream-ante.json) |
@@ -3514,7 +3506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Capital Commute | 308834 | [308834-urban-flow-capital-commute.json](./308834-urban-flow-capital-commute.json) |
 | Urban Flow: Combo Edition | 328809 | [328809-urban-flow-combo-edition.json](./328809-urban-flow-combo-edition.json) |
 | Urban Flow: Complete Edition | 240226 | [240226-urban-flow-complete-edition.json](./240226-urban-flow-complete-edition.json) |
-| Urban Flow: Comprehensive Edition | 396144 | [396144-urban-flow-comprehensive-edition.json](./396144-urban-flow-comprehensive-edition.json) |
 | Urban Flow: Deluxe Edition | 240405 | [240405-urban-flow-deluxe-edition.json](./240405-urban-flow-deluxe-edition.json) |
 | Urban Flow: Diamond Edition | 273302 | [273302-urban-flow-diamond-edition.json](./273302-urban-flow-diamond-edition.json) |
 | Urban Flow: Elite Edition | 268544 | [268544-urban-flow-elite-edition.json](./268544-urban-flow-elite-edition.json) |
@@ -3723,7 +3714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | USD Clicker | 371916 | [371916-usd-clicker.json](./371916-usd-clicker.json) |
 | Use Boxmen | 242825 | [242825-use-boxmen.json](./242825-use-boxmen.json) |
 | Use Holy Water! | 243961 | [243961-use-holy-water.json](./243961-use-holy-water.json) |
-| Use Your Brainz Edu | 395718 | [395718-use-your-brainz-edu.json](./395718-use-your-brainz-edu.json) |
 | Use Your Mind | 241470 | [241470-use-your-mind.json](./241470-use-your-mind.json) |
 | Use Your Outside Voice, Richie Tozier! | 157520 | [157520-use-your-outside-voice-richie-tozier.json](./157520-use-your-outside-voice-richie-tozier.json) |
 | Use Your Psychic Powers at Applebee's | 222185 | [222185-use-your-psychic-powers-at-applebees.json](./222185-use-your-psychic-powers-at-applebees.json) |
