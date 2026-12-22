@@ -36014,6 +36014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Tank Attack | 256556 | [256556-super-tank-attack.json](./256556-super-tank-attack.json) |
 | Super Tank Battle | 175369 | [175369-super-tank-battle.json](./175369-super-tank-battle.json) |
 | Super Tank Rumble | 185695 | [185695-super-tank-rumble.json](./185695-super-tank-rumble.json) |
+| Super Tank Rumble: Unlimited | 437857 | [437857-super-tank-rumble-unlimited.json](./437857-super-tank-rumble-unlimited.json) |
 | Super Tank Simulator | 92780 | [92780-super-tank-simulator.json](./92780-super-tank-simulator.json) |
 | Super Tank War | 46289 | [46289-super-tank-war.json](./46289-super-tank-war.json) |
 | Super tanks RPG | 158312 | [158312-super-tanks-rpg.json](./158312-super-tanks-rpg.json) |
