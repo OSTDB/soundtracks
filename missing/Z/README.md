@@ -320,7 +320,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zankinzoken | 226112 | [226112-zankinzoken.json](./226112-zankinzoken.json) |
 | Zankoi's Chronicles | 255959 | [255959-zankois-chronicles.json](./255959-zankois-chronicles.json) |
 | Zankou | 437228 | [437228-zankou.json](./437228-zankou.json) |
-| Zankyou Chitai | 397971 | [397971-zankyou-chitai.json](./397971-zankyou-chitai.json) |
 | Zanma Chouougi: Valhollian | 45396 | [45396-zanma-chouougi-valhollian.json](./45396-zanma-chouougi-valhollian.json) |
 | Zannon | 152569 | [152569-zannon.json](./152569-zannon.json) |
 | Zanoka | 436169 | [436169-zanoka.json](./436169-zanoka.json) |
@@ -2147,7 +2146,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Tycoon | 9295 | [9295-zombie-tycoon.json](./9295-zombie-tycoon.json) |
 | Zombie Typing | 374384 | [374384-zombie-typing.json](./374384-zombie-typing.json) |
 | Zombie Valley | 126223 | [126223-zombie-valley.json](./126223-zombie-valley.json) |
-| Zombie Valley: Definitive Edition | 398766 | [398766-zombie-valley-definitive-edition.json](./398766-zombie-valley-definitive-edition.json) |
 | Zombie Vampires | 187285 | [187285-zombie-vampires.json](./187285-zombie-vampires.json) |
 | Zombie Variant | 130161 | [130161-zombie-variant.json](./130161-zombie-variant.json) |
 | Zombie Vegas | 190172 | [190172-zombie-vegas.json](./190172-zombie-vegas.json) |
@@ -2223,7 +2221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombies & Trains! | 51202 | [51202-zombies-and-trains.json](./51202-zombies-and-trains.json) |
 | Zombies 2.0 | 67679 | [67679-zombies-2-0.json](./67679-zombies-2-0.json) |
 | Zombies and Keys | 197393 | [197393-zombies-and-keys.json](./197393-zombies-and-keys.json) |
-| Zombies and Luig | 398156 | [398156-zombies-and-luig.json](./398156-zombies-and-luig.json) |
 | Zombies and Orcs | 327822 | [327822-zombies-and-orcs.json](./327822-zombies-and-orcs.json) |
 | Zombies and Pterodactyls 2005 | 71417 | [71417-zombies-and-pterodactyls-2005.json](./71417-zombies-and-pterodactyls-2005.json) |
 | Zombies and Strangers | 350512 | [350512-zombies-and-strangers.json](./350512-zombies-and-strangers.json) |
@@ -2455,7 +2452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo Block | 334260 | [334260-zoo-block.json](./334260-zoo-block.json) |
 | Zoo Chess | 213403 | [213403-zoo-chess.json](./213403-zoo-chess.json) |
 | Zoo Cleaner | 150799 | [150799-zoo-cleaner.json](./150799-zoo-cleaner.json) |
-| Zoo Clues | 397781 | [397781-zoo-clues.json](./397781-zoo-clues.json) |
 | Zoo Craft | 102464 | [102464-zoo-craft.json](./102464-zoo-craft.json) |
 | Zoo Dentist | 159017 | [159017-zoo-dentist.json](./159017-zoo-dentist.json) |
 | Zoo Dentist: Extended Edition | 199932 | [199932-zoo-dentist-extended-edition.json](./199932-zoo-dentist-extended-edition.json) |
@@ -2473,7 +2469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zoo keeper | 184408 | [184408-zoo-keeper.json](./184408-zoo-keeper.json) |
 | Zoo Keeper | 23872 | [23872-zoo-keeper.json](./23872-zoo-keeper.json) |
 | Zoo Keeper | 327638 | [327638-zoo-keeper.json](./327638-zoo-keeper.json) |
-| Zoo Keeper | 398095 | [398095-zoo-keeper.json](./398095-zoo-keeper.json) |
 | Zoo Keeper | 69987 | [69987-zoo-keeper.json](./69987-zoo-keeper.json) |
 | Zoo Keeper 3D | 222337 | [222337-zoo-keeper-3d.json](./222337-zoo-keeper-3d.json) |
 | Zoo Leap | 259961 | [259961-zoo-leap.json](./259961-zoo-leap.json) |
@@ -2747,7 +2742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zuìzhōng Huànxiǎng: Guāngmíng Piān | 340165 | [340165-zuizhong-huanxiang-guangming-pian.json](./340165-zuizhong-huanxiang-guangming-pian.json) |
 | Zuìzhōng Huànxiǎng: Hēi'àn Piān | 340164 | [340164-zuizhong-huanxiang-heian-pian.json](./340164-zuizhong-huanxiang-heian-pian.json) |
 | Zuìzhōng Huànxiǎng: Zhōngjié Piān | 340166 | [340166-zuizhong-huanxiang-zhongjie-pian.json](./340166-zuizhong-huanxiang-zhongjie-pian.json) |
-| Zukarii | 397749 | [397749-zukarii.json](./397749-zukarii.json) |
 | Zukkoke Threesome: Drama Murder Case | 289762 | [289762-zukkoke-threesome-drama-murder-case.json](./289762-zukkoke-threesome-drama-murder-case.json) |
 | ZukuRace | 308920 | [308920-zukurace.json](./308920-zukurace.json) |
 | Zula | 38029 | [38029-zula.json](./38029-zula.json) |
@@ -2852,7 +2846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zwei: The Ilvard Insurrection | 36701 | [36701-zwei-the-ilvard-insurrection.json](./36701-zwei-the-ilvard-insurrection.json) |
 | Zwei!! Online | 84366 | [84366-zwei-online.json](./84366-zwei-online.json) |
 | Zwei!!: The Arges Adventure | 61631 | [61631-zwei-the-arges-adventure.json](./61631-zwei-the-arges-adventure.json) |
-| Zwiadowca | 398710 | [398710-zwiadowca.json](./398710-zwiadowca.json) |
 | Zwift | 300513 | [300513-zwift.json](./300513-zwift.json) |
 | Zwölfzehn | 93186 | [93186-zwolfzehn.json](./93186-zwolfzehn.json) |
 | Zworx | 93489 | [93489-zworx.json](./93489-zworx.json) |
