@@ -1318,7 +1318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Katana Soul | 115074 | [115074-katana-soul.json](./115074-katana-soul.json) |
 | Katana Zero DLC | 339625 | [339625-katana-zero-dlc.json](./339625-katana-zero-dlc.json) |
 | Katana's Path | 289307 | [289307-katanas-path.json](./289307-katanas-path.json) |
-| Katanegai | 398683 | [398683-katanegai.json](./398683-katanegai.json) |
 | Katanga | 184945 | [184945-katanga.json](./184945-katanga.json) |
 | Katanirvana | 253028 | [253028-katanirvana.json](./253028-katanirvana.json) |
 | KataPazz | 263331 | [263331-katapazz.json](./263331-katapazz.json) |
