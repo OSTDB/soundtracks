@@ -4487,6 +4487,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat Search in The Wild West | 270526 | [270526-cat-search-in-the-wild-west.json](./270526-cat-search-in-the-wild-west.json) |
 | Cat Secretary | 292419 | [292419-cat-secretary.json](./292419-cat-secretary.json) |
 | Cat Seeker | 211492 | [211492-cat-seeker.json](./211492-cat-seeker.json) |
+| Cat Shelter Simulator | 437760 | [437760-cat-shelter-simulator.json](./437760-cat-shelter-simulator.json) |
 | Cat Shmat - Cut the rope like Action Physics Puzzle Game | 104758 | [104758-cat-shmat-cut-the-rope-like-action-physics-puzzle-game.json](./104758-cat-shmat-cut-the-rope-like-action-physics-puzzle-game.json) |
 | Cat Short Way | 296510 | [296510-cat-short-way.json](./296510-cat-short-way.json) |
 | Cat Sim Online: Play With Cats | 103863 | [103863-cat-sim-online-play-with-cats.json](./103863-cat-sim-online-play-with-cats.json) |
@@ -18738,6 +18739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Room: Decade | 25809 | [25809-crimson-room-decade.json](./25809-crimson-room-decade.json) |
 | Crimson Room: Reverse | 67281 | [67281-crimson-room-reverse.json](./67281-crimson-room-reverse.json) |
 | Crimson Royale ~Circumstances to serve a noble~ | 130006 | [130006-crimson-royale-circumstances-to-serve-a-noble.json](./130006-crimson-royale-circumstances-to-serve-a-noble.json) |
+| Crimson Sanity | 437729 | [437729-crimson-sanity.json](./437729-crimson-sanity.json) |
 | Crimson Sea 2 | 22166 | [22166-crimson-sea-2.json](./22166-crimson-sea-2.json) |
 | Crimson Seer | 378400 | [378400-crimson-seer.json](./378400-crimson-seer.json) |
 | Crimson Shift | 96964 | [96964-crimson-shift.json](./96964-crimson-shift.json) |
@@ -22313,6 +22315,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyclopean II: The Dreamlands | 369652 | [369652-cyclopean-ii-the-dreamlands.json](./369652-cyclopean-ii-the-dreamlands.json) |
 | Cyclopean: The Great Abyss | 303453 | [303453-cyclopean-the-great-abyss.json](./303453-cyclopean-the-great-abyss.json) |
 | Cyclopong | 253251 | [253251-cyclopong.json](./253251-cyclopong.json) |
+| Cyclops Rig | 437722 | [437722-cyclops-rig.json](./437722-cyclops-rig.json) |
 | Cyclopvania | 206145 | [206145-cyclopvania.json](./206145-cyclopvania.json) |
 | Cyclothymic | 202244 | [202244-cyclothymic.json](./202244-cyclothymic.json) |
 | Cyclotronica | 157233 | [157233-cyclotronica.json](./157233-cyclotronica.json) |
