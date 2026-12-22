@@ -871,6 +871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1000 Needles | 188439 | [188439-1000-needles.json](./188439-1000-needles.json) |
 | 1000 of Single Stroke | 297641 | [297641-1000-of-single-stroke.json](./297641-1000-of-single-stroke.json) |
 | 1000 Princes | 323686 | [323686-1000-princes.json](./323686-1000-princes.json) |
+| 1000 Princes 2: Loving You Is My Duty | 437739 | [437739-1000-princes-2-loving-you-is-my-duty.json](./437739-1000-princes-2-loving-you-is-my-duty.json) |
 | 1000 Questions Quiz! National Flag | 317903 | [317903-1000-questions-quiz-national-flag.json](./317903-1000-questions-quiz-national-flag.json) |
 | 1000 Rogues | 244067 | [244067-1000-rogues.json](./244067-1000-rogues.json) |
 | 1000 Score: 2D Platformer | 389990 | [389990-1000-score-2d-platformer.json](./389990-1000-score-2d-platformer.json) |
