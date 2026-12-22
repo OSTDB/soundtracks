@@ -2532,6 +2532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Baller 0.1 | 151706 | [151706-neon-baller-0-1.json](./151706-neon-baller-0-1.json) |
 | Neon Bash | 301804 | [301804-neon-bash.json](./301804-neon-bash.json) |
 | Neon Basketball | 88149 | [88149-neon-basketball.json](./88149-neon-basketball.json) |
+| Neon Bastion | 437738 | [437738-neon-bastion.json](./437738-neon-bastion.json) |
 | Neon Battle | 85607 | [85607-neon-battle.json](./85607-neon-battle.json) |
 | Neon Beat Rider | 163739 | [163739-neon-beat-rider.json](./163739-neon-beat-rider.json) |
 | Neon Beats | 117458 | [117458-neon-beats.json](./117458-neon-beats.json) |
