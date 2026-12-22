@@ -3178,6 +3178,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manaballs | 341207 | [341207-manaballs.json](./341207-manaballs.json) |
 | Manabaz | 255299 | [255299-manabaz.json](./255299-manabaz.json) |
 | Manabi Get! | 222205 | [222205-manabi-get.json](./222205-manabi-get.json) |
+| ManaBorne | 437721 | [437721-manaborne.json](./437721-manaborne.json) |
 | Manacaster | 334054 | [334054-manacaster.json](./334054-manacaster.json) |
 | Manacircle | 192501 | [192501-manacircle.json](./192501-manacircle.json) |
 | Manacle | 238453 | [238453-manacle.json](./238453-manacle.json) |
@@ -16988,6 +16989,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster F****r One: Vampire | 110858 | [110858-monster-f-r-one-vampire.json](./110858-monster-f-r-one-vampire.json) |
 | Monster Factory | 242280 | [242280-monster-factory.json](./242280-monster-factory.json) |
 | Monster Fair | 218156 | [218156-monster-fair.json](./218156-monster-fair.json) |
+| Monster Farm | 437744 | [437744-monster-farm.json](./437744-monster-farm.json) |
 | Monster Farm DS 2: Yomigaeru! Master Breeder Densetsu | 124479 | [124479-monster-farm-ds-2-yomigaeru-master-breeder-densetsu.json](./124479-monster-farm-ds-2-yomigaeru-master-breeder-densetsu.json) |
 | Monster Feeder | 344917 | [344917-monster-feeder.json](./344917-monster-feeder.json) |
 | Monster Fight | 196665 | [196665-monster-fight.json](./196665-monster-fight.json) |
