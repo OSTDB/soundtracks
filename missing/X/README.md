@@ -711,7 +711,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenophage: Alien BloodSport | 47105 | [47105-xenophage-alien-bloodsport.json](./47105-xenophage-alien-bloodsport.json) |
 | Xenophobe | 12245 | [12245-xenophobe.json](./12245-xenophobe.json) |
 | Xenophobe | 290276 | [290276-xenophobe.json](./290276-xenophobe.json) |
-| Xenophon | 397484 | [397484-xenophon.json](./397484-xenophon.json) |
 | Xenopods | 79492 | [79492-xenopods.json](./79492-xenopods.json) |
 | Xenopunch | 177990 | [177990-xenopunch.json](./177990-xenopunch.json) |
 | Xenopurge | 345292 | [345292-xenopurge.json](./345292-xenopurge.json) |
@@ -953,7 +952,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Zombie Rampage 2 | 81802 | [81802-xmas-zombie-rampage-2.json](./81802-xmas-zombie-rampage-2.json) |
 | Xmas, Super Puzzles Dream | 358013 | [358013-xmas-super-puzzles-dream.json](./358013-xmas-super-puzzles-dream.json) |
 | Xmasss Terror | 184503 | [184503-xmasss-terror.json](./184503-xmasss-terror.json) |
-| Xmax KPI | 397086 | [397086-xmax-kpi.json](./397086-xmax-kpi.json) |
 | XMinutes: Wings | 47132 | [47132-xminutes-wings.json](./47132-xminutes-wings.json) |
 | XModule | 31495 | [31495-xmodule.json](./31495-xmodule.json) |
 | xMoon | 116946 | [116946-xmoon.json](./116946-xmoon.json) |
@@ -1081,7 +1079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Boarders: Precision Skating | 205813 | [205813-xtreme-boarders-precision-skating.json](./205813-xtreme-boarders-precision-skating.json) |
 | Xtreme Break Chain Rivals | 96319 | [96319-xtreme-break-chain-rivals.json](./96319-xtreme-break-chain-rivals.json) |
 | Xtreme Club Racing | 117960 | [117960-xtreme-club-racing.json](./117960-xtreme-club-racing.json) |
-| Xtreme Drift Racing Simulator | 396651 | [396651-xtreme-drift-racing-simulator.json](./396651-xtreme-drift-racing-simulator.json) |
 | Xtreme Garage: Drifter | 234329 | [234329-xtreme-garage-drifter.json](./234329-xtreme-garage-drifter.json) |
 | Xtreme Golf 2003 | 181708 | [181708-xtreme-golf-2003.json](./181708-xtreme-golf-2003.json) |
 | Xtreme Hover | 103741 | [103741-xtreme-hover.json](./103741-xtreme-hover.json) |
@@ -1142,7 +1139,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuxa | 281455 | [281455-xuxa.json](./281455-xuxa.json) |
 | Xuxa e os Duendes 2: No Caminho das Fadas | 185904 | [185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json](./185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json) |
 | XV | 212778 | [212778-xv.json](./212778-xv.json) |
-| Xvirus | 397009 | [397009-xvirus.json](./397009-xvirus.json) |
 | XVM | 277404 | [277404-xvm.json](./277404-xvm.json) |
 | XVTM | 288457 | [288457-xvtm.json](./288457-xvtm.json) |
 | XWarShooterVR | 283856 | [283856-xwarshootervr.json](./283856-xwarshootervr.json) |
