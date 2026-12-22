@@ -182,6 +182,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Da Rong | 436339 | [436339-da-rong.json](./436339-da-rong.json) |
 | Dà Sānguó Shídài | 347226 | [347226-da-sanguo-shidai.json](./347226-da-sanguo-shidai.json) |
 | Dà Táng Xīyù Jì | 149892 | [149892-da-tang-xiyu-ji.json](./149892-da-tang-xiyu-ji.json) |
+| Dã Tràng: The Sand Bubbler Crab | 437133 | [437133-da-trang-the-sand-bubbler-crab.json](./437133-da-trang-the-sand-bubbler-crab.json) |
 | Da Tutu | 370365 | [370365-da-tutu.json](./370365-da-tutu.json) |
 | Da Vinci Cannon 2 | 219919 | [219919-da-vinci-cannon-2.json](./219919-da-vinci-cannon-2.json) |
 | Da Vinci Pinball | 89149 | [89149-da-vinci-pinball.json](./89149-da-vinci-pinball.json) |
