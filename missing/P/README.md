@@ -3474,6 +3474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Patton vs. Rommel | 36592 | [36592-patton-vs-rommel.json](./36592-patton-vs-rommel.json) |
 | Patton: Armored Assault | 210016 | [210016-patton-armored-assault.json](./210016-patton-armored-assault.json) |
 | Patty & Mr. Miles | 150218 | [150218-patty-and-mr-miles.json](./150218-patty-and-mr-miles.json) |
+| Patty State | 437882 | [437882-patty-state.json](./437882-patty-state.json) |
 | Patty's Pumpkin Patch | 223734 | [223734-pattys-pumpkin-patch.json](./223734-pattys-pumpkin-patch.json) |
 | Pau E Pedra | 362927 | [362927-pau-e-pedra.json](./362927-pau-e-pedra.json) |
 | Paug | 153874 | [153874-paug.json](./153874-paug.json) |
@@ -3932,6 +3933,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pea Pod Power | 264668 | [264668-pea-pod-power.json](./264668-pea-pod-power.json) |
 | Pea Shootin' Pete | 70481 | [70481-pea-shootin-pete.json](./70481-pea-shootin-pete.json) |
 | Pea-Guy: Vengeance... or bust | 63081 | [63081-pea-guy-vengeance-or-bust.json](./63081-pea-guy-vengeance-or-bust.json) |
+| Peace & Quiet | 437899 | [437899-peace-and-quiet.json](./437899-peace-and-quiet.json) |
 | Peace and Love | 82213 | [82213-peace-and-love.json](./82213-peace-and-love.json) |
 | Peace Breaker | 270144 | [270144-peace-breaker.json](./270144-peace-breaker.json) |
 | Peace Data | 128036 | [128036-peace-data.json](./128036-peace-data.json) |
@@ -4414,6 +4416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penguin Rocketeer | 351610 | [351610-penguin-rocketeer.json](./351610-penguin-rocketeer.json) |
 | Penguin Slide | 197457 | [197457-penguin-slide.json](./197457-penguin-slide.json) |
 | Penguin Take-Off!! | 305515 | [305515-penguin-take-off.json](./305515-penguin-take-off.json) |
+| Penguin Trails Together | 437852 | [437852-penguin-trails-together.json](./437852-penguin-trails-together.json) |
 | Penguin Wars | 392168 | [392168-penguin-wars.json](./392168-penguin-wars.json) |
 | Penguin Wars | 48919 | [48919-penguin-wars.json](./48919-penguin-wars.json) |
 | Penguin Wars: Limited Edition | 98084 | [98084-penguin-wars-limited-edition.json](./98084-penguin-wars-limited-edition.json) |
@@ -7792,6 +7795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pink | 142921 | [142921-pink.json](./142921-pink.json) |
 | Pink 2048 | 211737 | [211737-pink-2048.json](./211737-pink-2048.json) |
 | Pink Birdie | 175743 | [175743-pink-birdie.json](./175743-pink-birdie.json) |
+| Pink Chocolate | 437889 | [437889-pink-chocolate.json](./437889-pink-chocolate.json) |
 | Pink Devil | 384425 | [384425-pink-devil.json](./384425-pink-devil.json) |
 | Pink Dot Blue Dot | 84822 | [84822-pink-dot-blue-dot.json](./84822-pink-dot-blue-dot.json) |
 | Pink Elephant | 186310 | [186310-pink-elephant.json](./186310-pink-elephant.json) |
@@ -13234,6 +13238,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pong Consoles Simulation | 309228 | [309228-pong-consoles-simulation.json](./309228-pong-consoles-simulation.json) |
 | Pong de las Tortugas Ninja | 195513 | [195513-pong-de-las-tortugas-ninja.json](./195513-pong-de-las-tortugas-ninja.json) |
 | Pong Doubles | 18154 | [18154-pong-doubles.json](./18154-pong-doubles.json) |
+| Pong Emotional | 437892 | [437892-pong-emotional.json](./437892-pong-emotional.json) |
 | Pong for VideoPac and Odyssey 2! | 64118 | [64118-pong-for-videopac-and-odyssey-2.json](./64118-pong-for-videopac-and-odyssey-2.json) |
 | Pong It! VR | 31508 | [31508-pong-it-vr.json](./31508-pong-it-vr.json) |
 | Pong Kombat | 73326 | [73326-pong-kombat.json](./73326-pong-kombat.json) |
