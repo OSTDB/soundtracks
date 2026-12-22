@@ -2293,6 +2293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jingor Mine | 187181 | [187181-jingor-mine.json](./187181-jingor-mine.json) |
 | Jingor Sudoku | 188975 | [188975-jingor-sudoku.json](./188975-jingor-sudoku.json) |
 | Jini's Potion Shop | 311887 | [311887-jinis-potion-shop.json](./311887-jinis-potion-shop.json) |
+| Jinian: The Hand-Shadow Messenger | 437725 | [437725-jinian-the-hand-shadow-messenger.json](./437725-jinian-the-hand-shadow-messenger.json) |
 | Jinja | 313500 | [313500-jinja.json](./313500-jinja.json) |
 | Jìnjì | 129614 | [129614-jinji.json](./129614-jinji.json) |
 | Jinkaku Omotegu: Inei Menseki | 288439 | [288439-jinkaku-omotegu-inei-menseki.json](./288439-jinkaku-omotegu-inei-menseki.json) |
@@ -2720,6 +2721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Join Now! | 180928 | [180928-join-now.json](./180928-join-now.json) |
 | Join Our Cult n Chill | 269241 | [269241-join-our-cult-n-chill.json](./269241-join-our-cult-n-chill.json) |
 | Join Rush Attack | 172945 | [172945-join-rush-attack.json](./172945-join-rush-attack.json) |
+| Join the Band! | 437715 | [437715-join-the-band.json](./437715-join-the-band.json) |
 | Join the Pack | 207988 | [207988-join-the-pack.json](./207988-join-the-pack.json) |
 | Join Tiles: Anatolian Game to Play | 260720 | [260720-join-tiles-anatolian-game-to-play.json](./260720-join-tiles-anatolian-game-to-play.json) |
 | Join Us | 370723 | [370723-join-us.json](./370723-join-us.json) |
@@ -3915,6 +3917,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jungle Strike | 4368 | [4368-jungle-strike.json](./4368-jungle-strike.json) |
 | Jungle Strike: The Sequel to Desert Strike | 242319 | [242319-jungle-strike-the-sequel-to-desert-strike.json](./242319-jungle-strike-the-sequel-to-desert-strike.json) |
 | Jungle Strike: The Sequel to Desert Strike | 242320 | [242320-jungle-strike-the-sequel-to-desert-strike.json](./242320-jungle-strike-the-sequel-to-desert-strike.json) |
+| Jungle Survivors | 437761 | [437761-jungle-survivors.json](./437761-jungle-survivors.json) |
 | Jungle Taitei | 353329 | [353329-jungle-taitei.json](./353329-jungle-taitei.json) |
 | Jungle Tour | 273178 | [273178-jungle-tour.json](./273178-jungle-tour.json) |
 | Jungle Tour 2 | 273179 | [273179-jungle-tour-2.json](./273179-jungle-tour-2.json) |
