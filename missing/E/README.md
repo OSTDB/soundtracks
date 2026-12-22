@@ -43,7 +43,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | E.Hack//G.U. Vol1 | 124282 | [124282-e-hack-g-u-vol1.json](./124282-e-hack-g-u-vol1.json) |
 | E.R. Mania | 91748 | [91748-e-r-mania.json](./91748-e-r-mania.json) |
 | E.R.: The Game | 19857 | [19857-e-r-the-game.json](./19857-e-r-the-game.json) |
-| E.S.O: Don't Forget | 398069 | [398069-e-s-o-dont-forget.json](./398069-e-s-o-dont-forget.json) |
 | E.S.P. | 145658 | [145658-e-s-p.json](./145658-e-s-p.json) |
 | E.S.S. Mega | 84246 | [84246-e-s-s-mega.json](./84246-e-s-s-mega.json) |
 | E.T. Book Cart | 91493 | [91493-e-t-book-cart.json](./91493-e-t-book-cart.json) |
@@ -112,7 +111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EA Sports FC 24: Ultimate Edition | 256169 | [256169-ea-sports-fc-24-ultimate-edition.json](./256169-ea-sports-fc-24-ultimate-edition.json) |
 | EA Sports FC 25 | 308698 | [308698-ea-sports-fc-25.json](./308698-ea-sports-fc-25.json) |
 | EA Sports FC 25: Ultimate Edition | 309043 | [309043-ea-sports-fc-25-ultimate-edition.json](./309043-ea-sports-fc-25-ultimate-edition.json) |
-| EA Sports FC 26: Icons Edition | 397889 | [397889-ea-sports-fc-26-icons-edition.json](./397889-ea-sports-fc-26-icons-edition.json) |
 | EA Sports FC 26: TOTY Edition | 386799 | [386799-ea-sports-fc-26-toty-edition.json](./386799-ea-sports-fc-26-toty-edition.json) |
 | EA Sports FC 26: Ultimate Edition | 356805 | [356805-ea-sports-fc-26-ultimate-edition.json](./356805-ea-sports-fc-26-ultimate-edition.json) |
 | EA Sports FC 27 | 408819 | [408819-ea-sports-fc-27.json](./408819-ea-sports-fc-27.json) |
@@ -638,7 +636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | easy! A deluxe brainteaser! | 100613 | [100613-easy-a-deluxe-brainteaser.json](./100613-easy-a-deluxe-brainteaser.json) |
 | EasyAim Trainer | 339648 | [339648-easyaim-trainer.json](./339648-easyaim-trainer.json) |
 | EasyChemistryLab | 202755 | [202755-easychemistrylab.json](./202755-easychemistrylab.json) |
-| EasyCraft Online | 398620 | [398620-easycraft-online.json](./398620-easycraft-online.json) |
 | Easyland | 309231 | [309231-easyland.json](./309231-easyland.json) |
 | Easyland 2 | 328065 | [328065-easyland-2.json](./328065-easyland-2.json) |
 | Easyland 3 | 379973 | [379973-easyland-3.json](./379973-easyland-3.json) |
@@ -933,7 +930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echoes of Formosa: Agent Reborn | 325059 | [325059-echoes-of-formosa-agent-reborn.json](./325059-echoes-of-formosa-agent-reborn.json) |
 | Echoes of Heroes: Legends Never Die | 325929 | [325929-echoes-of-heroes-legends-never-die.json](./325929-echoes-of-heroes-legends-never-die.json) |
 | Echoes of Humanity | 265520 | [265520-echoes-of-humanity.json](./265520-echoes-of-humanity.json) |
-| Echoes of Isovios: A Legacy Undone | 398604 | [398604-echoes-of-isovios-a-legacy-undone.json](./398604-echoes-of-isovios-a-legacy-undone.json) |
 | Echoes of Karma | 259622 | [259622-echoes-of-karma.json](./259622-echoes-of-karma.json) |
 | Echoes of Light | 374939 | [374939-echoes-of-light.json](./374939-echoes-of-light.json) |
 | Echoes of Light: Child of the Balance | 351795 | [351795-echoes-of-light-child-of-the-balance.json](./351795-echoes-of-light-child-of-the-balance.json) |
@@ -1083,7 +1079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eclipsed Remnant | 385912 | [385912-eclipsed-remnant.json](./385912-eclipsed-remnant.json) |
 | Eclipsic | 341111 | [341111-eclipsic.json](./341111-eclipsic.json) |
 | Ecliptic | 337151 | [337151-ecliptic.json](./337151-ecliptic.json) |
-| Ecliptica | 398001 | [398001-ecliptica.json](./398001-ecliptica.json) |
 | Eclosion | 266695 | [266695-eclosion.json](./266695-eclosion.json) |
 | Eclosion | 67106 | [67106-eclosion.json](./67106-eclosion.json) |
 | Eco | 14791 | [14791-eco.json](./14791-eco.json) |
@@ -1091,7 +1086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eco - Battle with Detritus | 68861 | [68861-eco-battle-with-detritus.json](./68861-eco-battle-with-detritus.json) |
 | Eco Biz Tomorrow | 108137 | [108137-eco-biz-tomorrow.json](./108137-eco-biz-tomorrow.json) |
 | Eco Breaker | 213896 | [213896-eco-breaker.json](./213896-eco-breaker.json) |
-| Eco City | 397760 | [397760-eco-city.json](./397760-eco-city.json) |
 | Eco City Planner | 381304 | [381304-eco-city-planner.json](./381304-eco-city-planner.json) |
 | Eco East Africa | 71318 | [71318-eco-east-africa.json](./71318-eco-east-africa.json) |
 | Eco ego | 382515 | [382515-eco-ego.json](./382515-eco-ego.json) |
@@ -2069,7 +2063,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | El Shaddai for Android Vol. 1 | 63592 | [63592-el-shaddai-for-android-vol-1.json](./63592-el-shaddai-for-android-vol-1.json) |
 | El Shaddai: Ascension of the Metatron | 212311 | [212311-el-shaddai-ascension-of-the-metatron.json](./212311-el-shaddai-ascension-of-the-metatron.json) |
 | El Shaddai: Ascension of the Metatron | 6987 | [6987-el-shaddai-ascension-of-the-metatron.json](./6987-el-shaddai-ascension-of-the-metatron.json) |
-| El Shaddai: Zero Nine Reversi | 398072 | [398072-el-shaddai-zero-nine-reversi.json](./398072-el-shaddai-zero-nine-reversi.json) |
 | El Silla | 139288 | [139288-el-silla.json](./139288-el-silla.json) |
 | El Silla: Arcade Edition | 114182 | [114182-el-silla-arcade-edition.json](./114182-el-silla-arcade-edition.json) |
 | El Sorrado Speedway | 307402 | [307402-el-sorrado-speedway.json](./307402-el-sorrado-speedway.json) |
@@ -2129,7 +2122,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elden Ring: Collector's Edition | 180258 | [180258-elden-ring-collectors-edition.json](./180258-elden-ring-collectors-edition.json) |
 | Elden Ring: Dark Moon | 309346 | [309346-elden-ring-dark-moon.json](./309346-elden-ring-dark-moon.json) |
 | Elden Ring: Deluxe Edition | 186227 | [186227-elden-ring-deluxe-edition.json](./186227-elden-ring-deluxe-edition.json) |
-| Elden Ring: Golden Age | 398157 | [398157-elden-ring-golden-age.json](./398157-elden-ring-golden-age.json) |
 | Elden Ring: Launch Edition | 180259 | [180259-elden-ring-launch-edition.json](./180259-elden-ring-launch-edition.json) |
 | Elden Ring: Nightreign - Seeker's Edition | 375852 | [375852-elden-ring-nightreign-seekers-edition.json](./375852-elden-ring-nightreign-seekers-edition.json) |
 | Elden Ring: Shadow of the Erdtree - Collector's Edition | 288654 | [288654-elden-ring-shadow-of-the-erdtree-collectors-edition.json](./288654-elden-ring-shadow-of-the-erdtree-collectors-edition.json) |
@@ -2162,7 +2154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elderborn: Metal AF Edition | 154951 | [154951-elderborn-metal-af-edition.json](./154951-elderborn-metal-af-edition.json) |
 | Eldercraft: Mountaineers | 336591 | [336591-eldercraft-mountaineers.json](./336591-eldercraft-mountaineers.json) |
 | Elderine: Dreams to Destiny | 31132 | [31132-elderine-dreams-to-destiny.json](./31132-elderine-dreams-to-destiny.json) |
-| Elders K.O. | 398379 | [398379-elders-k-o.json](./398379-elders-k-o.json) |
 | Eldertrail | 197489 | [197489-eldertrail.json](./197489-eldertrail.json) |
 | Eldervale | 118089 | [118089-eldervale.json](./118089-eldervale.json) |
 | Elderwood | 428875 | [428875-elderwood.json](./428875-elderwood.json) |
@@ -2184,7 +2175,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eldr Legacy | 102881 | [102881-eldr-legacy.json](./102881-eldr-legacy.json) |
 | Eldrador Creatures | 139836 | [139836-eldrador-creatures.json](./139836-eldrador-creatures.json) |
 | Eldrador Creatures: Shadowfall | 324762 | [324762-eldrador-creatures-shadowfall.json](./324762-eldrador-creatures-shadowfall.json) |
-| Eldramoor: Haven in the Mist | 397671 | [397671-eldramoor-haven-in-the-mist.json](./397671-eldramoor-haven-in-the-mist.json) |
 | Eldrian Legacy | 109524 | [109524-eldrian-legacy.json](./109524-eldrian-legacy.json) |
 | Eldrimar | 244064 | [244064-eldrimar.json](./244064-eldrimar.json) |
 | Eldrimar: The Card Game | 261638 | [261638-eldrimar-the-card-game.json](./261638-eldrimar-the-card-game.json) |
@@ -2462,7 +2452,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elemental Engagements | 285801 | [285801-elemental-engagements.json](./285801-elemental-engagements.json) |
 | Elemental Escape | 264729 | [264729-elemental-escape.json](./264729-elemental-escape.json) |
 | Elemental Exiles | 295812 | [295812-elemental-exiles.json](./295812-elemental-exiles.json) |
-| Elemental Exogear | 398137 | [398137-elemental-exogear.json](./398137-elemental-exogear.json) |
 | Elemental Force | 274062 | [274062-elemental-force.json](./274062-elemental-force.json) |
 | Elemental Fury | 258685 | [258685-elemental-fury.json](./258685-elemental-fury.json) |
 | Elemental Gearbolt | 9137 | [9137-elemental-gearbolt.json](./9137-elemental-gearbolt.json) |
@@ -2650,7 +2639,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevator Game | 141433 | [141433-elevator-game.json](./141433-elevator-game.json) |
 | Elevator Goes Up? | 376701 | [376701-elevator-goes-up.json](./376701-elevator-goes-up.json) |
 | Elevator Madness | 248960 | [248960-elevator-madness.json](./248960-elevator-madness.json) |
-| Elevator Mayhem | 398704 | [398704-elevator-mayhem.json](./398704-elevator-mayhem.json) |
 | Elevator Music | 329588 | [329588-elevator-music.json](./329588-elevator-music.json) |
 | Elevator Orator | 178971 | [178971-elevator-orator.json](./178971-elevator-orator.json) |
 | Elevator Panic | 78843 | [78843-elevator-panic.json](./78843-elevator-panic.json) |
@@ -3449,7 +3437,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Emoji Squad | 389514 | [389514-emoji-squad.json](./389514-emoji-squad.json) |
 | Emoji Survival | 294264 | [294264-emoji-survival.json](./294264-emoji-survival.json) |
 | Emoji TD | 368671 | [368671-emoji-td.json](./368671-emoji-td.json) |
-| Emoji Wars | 397649 | [397649-emoji-wars.json](./397649-emoji-wars.json) |
 | Emoji-Connect | 291989 | [291989-emoji-connect.json](./291989-emoji-connect.json) |
 | Emojikara: A Clever Emoji Match Game | 58681 | [58681-emojikara-a-clever-emoji-match-game.json](./58681-emojikara-a-clever-emoji-match-game.json) |
 | Emojis Battle | 346863 | [346863-emojis-battle.json](./346863-emojis-battle.json) |
@@ -4239,7 +4226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endorfun | 22600 | [22600-endorfun.json](./22600-endorfun.json) |
 | Endorlight | 16280 | [16280-endorlight.json](./16280-endorlight.json) |
 | Endorlight: Deluxe Edition | 52948 | [52948-endorlight-deluxe-edition.json](./52948-endorlight-deluxe-edition.json) |
-| Endou-san | 398090 | [398090-endou-san.json](./398090-endou-san.json) |
 | Endowed | 279990 | [279990-endowed.json](./279990-endowed.json) |
 | Endquest | 268763 | [268763-endquest.json](./268763-endquest.json) |
 | Endragon | 192706 | [192706-endragon.json](./192706-endragon.json) |
@@ -6522,7 +6508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Guardian Rubine: The First Fight | 336552 | [336552-eternal-guardian-rubine-the-first-fight.json](./336552-eternal-guardian-rubine-the-first-fight.json) |
 | Eternal Guardian: Forbidden Portals | 393874 | [393874-eternal-guardian-forbidden-portals.json](./393874-eternal-guardian-forbidden-portals.json) |
 | Eternal Hand | 355184 | [355184-eternal-hand.json](./355184-eternal-hand.json) |
-| Eternal Hatred | 398719 | [398719-eternal-hatred.json](./398719-eternal-hatred.json) |
 | Eternal Haunt | 323887 | [323887-eternal-haunt.json](./323887-eternal-haunt.json) |
 | Eternal Hearts: Curse of the Endless | 207267 | [207267-eternal-hearts-curse-of-the-endless.json](./207267-eternal-hearts-curse-of-the-endless.json) |
 | Eternal Hell | 367741 | [367741-eternal-hell.json](./367741-eternal-hell.json) |
@@ -6530,7 +6515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Hope | 124198 | [124198-eternal-hope.json](./124198-eternal-hope.json) |
 | Eternal Horde | 433772 | [433772-eternal-horde.json](./433772-eternal-horde.json) |
 | Eternal Hour: Golden Hour | 76364 | [76364-eternal-hour-golden-hour.json](./76364-eternal-hour-golden-hour.json) |
-| Eternal Hunger | 397939 | [397939-eternal-hunger.json](./397939-eternal-hunger.json) |
 | Eternal Hunt | 351665 | [351665-eternal-hunt.json](./351665-eternal-hunt.json) |
 | Eternal Hunt | 370627 | [370627-eternal-hunt.json](./370627-eternal-hunt.json) |
 | Eternal Journey: New Atlantis | 52983 | [52983-eternal-journey-new-atlantis.json](./52983-eternal-journey-new-atlantis.json) |
@@ -6742,7 +6726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EthnoGuessr | 340230 | [340230-ethnoguessr.json](./340230-ethnoguessr.json) |
 | Ethos 2: Fall of Empires | 190433 | [190433-ethos-2-fall-of-empires.json](./190433-ethos-2-fall-of-empires.json) |
 | Ethos: Divinity's Curse | 201706 | [201706-ethos-divinitys-curse.json](./201706-ethos-divinitys-curse.json) |
-| Ethoterria's Last Soldier | 398042 | [398042-ethoterrias-last-soldier.json](./398042-ethoterrias-last-soldier.json) |
 | Ethra | 236489 | [236489-ethra.json](./236489-ethra.json) |
 | Ethyrial | 133073 | [133073-ethyrial.json](./133073-ethyrial.json) |
 | Eti Yami: Mekanik Istila | 92630 | [92630-eti-yami-mekanik-istila.json](./92630-eti-yami-mekanik-istila.json) |
@@ -6795,7 +6778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Euclidean Lands | 26708 | [26708-euclidean-lands.json](./26708-euclidean-lands.json) |
 | Euclidean Skies | 114482 | [114482-euclidean-skies.json](./114482-euclidean-skies.json) |
 | Euclyca | 158031 | [158031-euclyca.json](./158031-euclyca.json) |
-| EUcraft | 398401 | [398401-eucraft.json](./398401-eucraft.json) |
 | Eudemons Online | 76594 | [76594-eudemons-online.json](./76594-eudemons-online.json) |
 | Eudia of the Sky City | 436404 | [436404-eudia-of-the-sky-city.json](./436404-eudia-of-the-sky-city.json) |
 | Eudora | 184804 | [184804-eudora.json](./184804-eudora.json) |
@@ -6902,7 +6884,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Euro Truck Simulator 2: Scania S BEV | 312473 | [312473-euro-truck-simulator-2-scania-s-bev.json](./312473-euro-truck-simulator-2-scania-s-bev.json) |
 | Euro Truck Simulator 2: Schmitz Cargobull Trailer Pack | 312472 | [312472-euro-truck-simulator-2-schmitz-cargobull-trailer-pack.json](./312472-euro-truck-simulator-2-schmitz-cargobull-trailer-pack.json) |
 | Euro Truck Simulator 2: Schwarzmüller Trailer Pack | 168263 | [168263-euro-truck-simulator-2-schwarzmuller-trailer-pack.json](./168263-euro-truck-simulator-2-schwarzmuller-trailer-pack.json) |
-| Euro Truck Simulator 2: Soul of Anatolia | 398433 | [398433-euro-truck-simulator-2-soul-of-anatolia.json](./398433-euro-truck-simulator-2-soul-of-anatolia.json) |
 | Euro Truck Simulator 2: Special Transport | 125025 | [125025-euro-truck-simulator-2-special-transport.json](./125025-euro-truck-simulator-2-special-transport.json) |
 | Euro Truck Simulator 2: Street Art Paint Jobs Pack | 225577 | [225577-euro-truck-simulator-2-street-art-paint-jobs-pack.json](./225577-euro-truck-simulator-2-street-art-paint-jobs-pack.json) |
 | Euro Truck Simulator 2: Tirsan Trailer Pack | 265814 | [265814-euro-truck-simulator-2-tirsan-trailer-pack.json](./265814-euro-truck-simulator-2-tirsan-trailer-pack.json) |
@@ -7338,7 +7319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everfray: Eternal Arena | 435838 | [435838-everfray-eternal-arena.json](./435838-everfray-eternal-arena.json) |
 | Evergarden | 107191 | [107191-evergarden.json](./107191-evergarden.json) |
 | Evergarden | 269740 | [269740-evergarden.json](./269740-evergarden.json) |
-| Evergarden | 398021 | [398021-evergarden.json](./398021-evergarden.json) |
 | Evergate: Ki's Awakening | 167593 | [167593-evergate-kis-awakening.json](./167593-evergate-kis-awakening.json) |
 | EverGirl | 6399 | [6399-evergirl.json](./6399-evergirl.json) |
 | Everglen | 368993 | [368993-everglen.json](./368993-everglen.json) |
@@ -7353,7 +7333,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evergreen Meadow | 390495 | [390495-evergreen-meadow.json](./390495-evergreen-meadow.json) |
 | Evergreen South | 285691 | [285691-evergreen-south.json](./285691-evergreen-south.json) |
 | Evergreen Tavern | 349537 | [349537-evergreen-tavern.json](./349537-evergreen-tavern.json) |
-| Evergreen Valley: The Parkour Game | 398292 | [398292-evergreen-valley-the-parkour-game.json](./398292-evergreen-valley-the-parkour-game.json) |
 | Evergreen: Cacti Expansion | 298326 | [298326-evergreen-cacti-expansion.json](./298326-evergreen-cacti-expansion.json) |
 | Evergreen: Mountain Life Simulator | 217252 | [217252-evergreen-mountain-life-simulator.json](./217252-evergreen-mountain-life-simulator.json) |
 | Evergreen: Pines Expansion | 298325 | [298325-evergreen-pines-expansion.json](./298325-evergreen-pines-expansion.json) |
@@ -7381,7 +7360,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everlasting Alchemists | 298999 | [298999-everlasting-alchemists.json](./298999-everlasting-alchemists.json) |
 | Everlasting Curse | 394547 | [394547-everlasting-curse.json](./394547-everlasting-curse.json) |
 | Everlasting Flowers | 261194 | [261194-everlasting-flowers.json](./261194-everlasting-flowers.json) |
-| Everlasting Flowers: First Press Limited Special Edition | 397955 | [397955-everlasting-flowers-first-press-limited-special-edition.json](./397955-everlasting-flowers-first-press-limited-special-edition.json) |
 | Everlasting Guilt | 155084 | [155084-everlasting-guilt.json](./155084-everlasting-guilt.json) |
 | Everlasting Snooze | 297879 | [297879-everlasting-snooze.json](./297879-everlasting-snooze.json) |
 | Everlasting Song | 331741 | [331741-everlasting-song.json](./331741-everlasting-song.json) |
@@ -7400,7 +7378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everlong | 124650 | [124650-everlong.json](./124650-everlong.json) |
 | Everlong Swansong | 257086 | [257086-everlong-swansong.json](./257086-everlong-swansong.json) |
 | Everlords | 295299 | [295299-everlords.json](./295299-everlords.json) |
-| Everlost | 397695 | [397695-everlost.json](./397695-everlost.json) |
 | Everlove: Rose | 224346 | [224346-everlove-rose.json](./224346-everlove-rose.json) |
 | Everlune | 256056 | [256056-everlune.json](./256056-everlune.json) |
 | EverMatch | 237672 | [237672-evermatch.json](./237672-evermatch.json) |
@@ -7645,7 +7622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evidence 111 | 232401 | [232401-evidence-111.json](./232401-evidence-111.json) |
 | Evidence Destroyer | 257758 | [257758-evidence-destroyer.json](./257758-evidence-destroyer.json) |
 | Evidence Destroyer | 301160 | [301160-evidence-destroyer.json](./301160-evidence-destroyer.json) |
-| Evidence of 96' | 398358 | [398358-evidence-of-96.json](./398358-evidence-of-96.json) |
 | Evidence of Life | 111424 | [111424-evidence-of-life.json](./111424-evidence-of-life.json) |
 | Evidence: The Last Report | 71461 | [71461-evidence-the-last-report.json](./71461-evidence-the-last-report.json) |
 | Evidence: The Last Ritual | 20599 | [20599-evidence-the-last-ritual.json](./20599-evidence-the-last-ritual.json) |
@@ -8032,7 +8008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ExaSkeleton | 63019 | [63019-exaskeleton.json](./63019-exaskeleton.json) |
 | Exastra: Adastra Fan Sequel | 178693 | [178693-exastra-adastra-fan-sequel.json](./178693-exastra-adastra-fan-sequel.json) |
 | Exatron Quest 2 | 44201 | [44201-exatron-quest-2.json](./44201-exatron-quest-2.json) |
-| Exaverse | 397601 | [397601-exaverse.json](./397601-exaverse.json) |
 | Exc3lsior | 39899 | [39899-exc3lsior.json](./39899-exc3lsior.json) |
 | Excaliba | 13844 | [13844-excaliba.json](./13844-excaliba.json) |
 | Excalibots | 135712 | [135712-excalibots.json](./135712-excalibots.json) |
@@ -8301,7 +8276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exmortis 3 | 242163 | [242163-exmortis-3.json](./242163-exmortis-3.json) |
 | Exo | 170598 | [170598-exo.json](./170598-exo.json) |
 | Exo | 185737 | [185737-exo.json](./185737-exo.json) |
-| Exo | 398008 | [398008-exo.json](./398008-exo.json) |
 | Exo Attack | 346284 | [346284-exo-attack.json](./346284-exo-attack.json) |
 | EXO Encounter 667 | 179188 | [179188-exo-encounter-667.json](./179188-exo-encounter-667.json) |
 | Exo Engine | 436486 | [436486-exo-engine.json](./436486-exo-engine.json) |
@@ -8318,14 +8292,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exo-Adventures | 108232 | [108232-exo-adventures.json](./108232-exo-adventures.json) |
 | Exo-Calibre | 338927 | [338927-exo-calibre.json](./338927-exo-calibre.json) |
 | Exo-Card Collector | 365869 | [365869-exo-card-collector.json](./365869-exo-card-collector.json) |
-| Exo-Dino | 397624 | [397624-exo-dino.json](./397624-exo-dino.json) |
 | Exo-Leviathan | 259284 | [259284-exo-leviathan.json](./259284-exo-leviathan.json) |
 | Exo-Planet | 64292 | [64292-exo-planet.json](./64292-exo-planet.json) |
 | Exo-Ship Saga | 172537 | [172537-exo-ship-saga.json](./172537-exo-ship-saga.json) |
 | Exo-Squad | 45631 | [45631-exo-squad.json](./45631-exo-squad.json) |
 | Exo-tical | 334866 | [334866-exo-tical.json](./334866-exo-tical.json) |
 | Exo: Arena | 257473 | [257473-exo-arena.json](./257473-exo-arena.json) |
-| Exobiota | 398376 | [398376-exobiota.json](./398376-exobiota.json) |
 | Exoblast | 149265 | [149265-exoblast.json](./149265-exoblast.json) |
 | Exoborne | 279650 | [279650-exoborne.json](./279650-exoborne.json) |
 | Exobrave | 328701 | [328701-exobrave.json](./328701-exobrave.json) |
@@ -8558,9 +8530,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Expeditions: A MudRunner Game - Cotco Canyon | 287133 | [287133-expeditions-a-mudrunner-game-cotco-canyon.json](./287133-expeditions-a-mudrunner-game-cotco-canyon.json) |
 | Expeditions: A MudRunner Game - Day One Edition | 291542 | [291542-expeditions-a-mudrunner-game-day-one-edition.json](./291542-expeditions-a-mudrunner-game-day-one-edition.json) |
 | Expeditions: A MudRunner Game - Pioneer Pack | 287134 | [287134-expeditions-a-mudrunner-game-pioneer-pack.json](./287134-expeditions-a-mudrunner-game-pioneer-pack.json) |
-| Expeditions: A MudRunner Game - Season 1: Cave Odyssey | 397701 | [397701-expeditions-a-mudrunner-game-season-1-cave-odyssey.json](./397701-expeditions-a-mudrunner-game-season-1-cave-odyssey.json) |
-| Expeditions: A MudRunner Game - Season 2: White Dawn | 397703 | [397703-expeditions-a-mudrunner-game-season-2-white-dawn.json](./397703-expeditions-a-mudrunner-game-season-2-white-dawn.json) |
-| Expeditions: A MudRunner Game - Season 3: Icy Shores | 397702 | [397702-expeditions-a-mudrunner-game-season-3-icy-shores.json](./397702-expeditions-a-mudrunner-game-season-3-icy-shores.json) |
 | Expeditions: A MudRunner Game - Season 4: Amber Dusk | 375146 | [375146-expeditions-a-mudrunner-game-season-4-amber-dusk.json](./375146-expeditions-a-mudrunner-game-season-4-amber-dusk.json) |
 | Expeditions: A MudRunner Game - Supreme Edition | 280667 | [280667-expeditions-a-mudrunner-game-supreme-edition.json](./280667-expeditions-a-mudrunner-game-supreme-edition.json) |
 | Expeditions: A MudRunner Game - The Great Don 71 | 289860 | [289860-expeditions-a-mudrunner-game-the-great-don-71.json](./289860-expeditions-a-mudrunner-game-the-great-don-71.json) |
@@ -9180,7 +9149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ezekial S. Jackson's Amazing Truckology | 201743 | [201743-ezekial-s-jacksons-amazing-truckology.json](./201743-ezekial-s-jacksons-amazing-truckology.json) |
 | Ezekiel | 273722 | [273722-ezekiel.json](./273722-ezekiel.json) |
 | Ezekiel | 380334 | [380334-ezekiel.json](./380334-ezekiel.json) |
-| Ezekiel: Noa and the Automaton Urbis | 398495 | [398495-ezekiel-noa-and-the-automaton-urbis.json](./398495-ezekiel-noa-and-the-automaton-urbis.json) |
 | Ezerath 3D | 298683 | [298683-ezerath-3d.json](./298683-ezerath-3d.json) |
 | Ezerath Mini | 286558 | [286558-ezerath-mini.json](./286558-ezerath-mini.json) |
 | Ezerath Plus | 271100 | [271100-ezerath-plus.json](./271100-ezerath-plus.json) |
