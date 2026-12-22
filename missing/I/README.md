@@ -654,7 +654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Want It! | 79488 | [79488-i-want-it.json](./79488-i-want-it.json) |
 | I Want My Mommy | 40789 | [40789-i-want-my-mommy.json](./40789-i-want-my-mommy.json) |
 | I Want Out! | 179629 | [179629-i-want-out.json](./179629-i-want-out.json) |
-| I Want To Be A Circle When I Grow Up. | 396545 | [396545-i-want-to-be-a-circle-when-i-grow-up.json](./396545-i-want-to-be-a-circle-when-i-grow-up.json) |
 | I Want to Be a Girl and I Don't Know Why That's so Hard | 240121 | [240121-i-want-to-be-a-girl-and-i-dont-know-why-thats-so-hard.json](./240121-i-want-to-be-a-girl-and-i-dont-know-why-thats-so-hard.json) |
 | I Want to be a Triangle | 134734 | [134734-i-want-to-be-a-triangle.json](./134734-i-want-to-be-a-triangle.json) |
 | I Want to Be a Werewolf | 250676 | [250676-i-want-to-be-a-werewolf.json](./250676-i-want-to-be-a-werewolf.json) |
@@ -725,7 +724,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I Won't Slay Dragons for You | 206581 | [206581-i-wont-slay-dragons-for-you.json](./206581-i-wont-slay-dragons-for-you.json) |
 | I wonder... | 138330 | [138330-i-wonder.json](./138330-i-wonder.json) |
 | I Work As An Exorcist | 381980 | [381980-i-work-as-an-exorcist.json](./381980-i-work-as-an-exorcist.json) |
-| I Would Like a Snack | 397377 | [397377-i-would-like-a-snack.json](./397377-i-would-like-a-snack.json) |
 | I Would Love to Wish You Good Morning | 372970 | [372970-i-would-love-to-wish-you-good-morning.json](./372970-i-would-love-to-wish-you-good-morning.json) |
 | I Would Rather Have Cake | 246604 | [246604-i-would-rather-have-cake.json](./246604-i-would-rather-have-cake.json) |
 | I Write Games Not Tragedies | 342299 | [342299-i-write-games-not-tragedies.json](./342299-i-write-games-not-tragedies.json) |
@@ -1604,7 +1602,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Gumball Machine | 365835 | [365835-idle-gumball-machine.json](./365835-idle-gumball-machine.json) |
 | Idle Guy | 352244 | [352244-idle-guy.json](./352244-idle-guy.json) |
 | Idle Gym Sports | 227560 | [227560-idle-gym-sports.json](./227560-idle-gym-sports.json) |
-| Idle Hacking: An Inaction RPG | 397396 | [397396-idle-hacking-an-inaction-rpg.json](./397396-idle-hacking-an-inaction-rpg.json) |
 | Idle Hamburgers Save the World | 224215 | [224215-idle-hamburgers-save-the-world.json](./224215-idle-hamburgers-save-the-world.json) |
 | Idle Harem Dungeon | 374907 | [374907-idle-harem-dungeon.json](./374907-idle-harem-dungeon.json) |
 | Idle Heist | 101368 | [101368-idle-heist.json](./101368-idle-heist.json) |
@@ -1984,7 +1981,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If You Joined the Rugby Club... | 82698 | [82698-if-you-joined-the-rugby-club.json](./82698-if-you-joined-the-rugby-club.json) |
 | If you know what I mean | 88004 | [88004-if-you-know-what-i-mean.json](./88004-if-you-know-what-i-mean.json) |
 | If You Let Me In | 276760 | [276760-if-you-let-me-in.json](./276760-if-you-let-me-in.json) |
-| If You Stay | 396455 | [396455-if-you-stay.json](./396455-if-you-stay.json) |
 | If You Touch Me, I Will Marry You. | 307221 | [307221-if-you-touch-me-i-will-marry-you.json](./307221-if-you-touch-me-i-will-marry-you.json) |
 | If You Win...You Lose ! | 187423 | [187423-if-you-win-you-lose.json](./187423-if-you-win-you-lose.json) |
 | If You're a Ghost Call Me Here! | 151762 | [151762-if-youre-a-ghost-call-me-here.json](./151762-if-youre-a-ghost-call-me-here.json) |
@@ -2641,21 +2637,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Immortal life of Confucius | 196975 | [196975-immortal-life-of-confucius.json](./196975-immortal-life-of-confucius.json) |
 | Immortal Love: Bitter Awakening | 187951 | [187951-immortal-love-bitter-awakening.json](./187951-immortal-love-bitter-awakening.json) |
 | Immortal Love: Bitter Awakening - Collector's Edition | 358090 | [358090-immortal-love-bitter-awakening-collectors-edition.json](./358090-immortal-love-bitter-awakening-collectors-edition.json) |
-| Immortal Love: Black Lotus | 397121 | [397121-immortal-love-black-lotus.json](./397121-immortal-love-black-lotus.json) |
-| Immortal Love: Black Lotus - Collector's Edition | 397122 | [397122-immortal-love-black-lotus-collectors-edition.json](./397122-immortal-love-black-lotus-collectors-edition.json) |
 | Immortal Love: Blind Desire | 108560 | [108560-immortal-love-blind-desire.json](./108560-immortal-love-blind-desire.json) |
-| Immortal Love: Blind Desire - Collector's Edition | 397120 | [397120-immortal-love-blind-desire-collectors-edition.json](./397120-immortal-love-blind-desire-collectors-edition.json) |
 | Immortal Love: Kiss of the Night | 120796 | [120796-immortal-love-kiss-of-the-night.json](./120796-immortal-love-kiss-of-the-night.json) |
-| Immortal Love: Kiss of the Night - Collector's Edition | 397123 | [397123-immortal-love-kiss-of-the-night-collectors-edition.json](./397123-immortal-love-kiss-of-the-night-collectors-edition.json) |
 | Immortal Love: Letter from the Past | 53222 | [53222-immortal-love-letter-from-the-past.json](./53222-immortal-love-letter-from-the-past.json) |
-| Immortal Love: Polar Lights | 397125 | [397125-immortal-love-polar-lights.json](./397125-immortal-love-polar-lights.json) |
 | Immortal Love: Polar Lights Collector's Edition | 276649 | [276649-immortal-love-polar-lights-collectors-edition.json](./276649-immortal-love-polar-lights-collectors-edition.json) |
 | Immortal Love: Sparkle of Talent | 187956 | [187956-immortal-love-sparkle-of-talent.json](./187956-immortal-love-sparkle-of-talent.json) |
-| Immortal Love: Sparkle of Talent - Collector's Edition | 397126 | [397126-immortal-love-sparkle-of-talent-collectors-edition.json](./397126-immortal-love-sparkle-of-talent-collectors-edition.json) |
 | Immortal Love: Stone Beauty | 140198 | [140198-immortal-love-stone-beauty.json](./140198-immortal-love-stone-beauty.json) |
 | Immortal Love: Stone Beauty - Collector's Edition | 130156 | [130156-immortal-love-stone-beauty-collectors-edition.json](./130156-immortal-love-stone-beauty-collectors-edition.json) |
-| Immortal Love: The Price of a Miracle | 397118 | [397118-immortal-love-the-price-of-a-miracle.json](./397118-immortal-love-the-price-of-a-miracle.json) |
-| Immortal Love: The Price of a Miracle - Collector's Edition | 397119 | [397119-immortal-love-the-price-of-a-miracle-collectors-edition.json](./397119-immortal-love-the-price-of-a-miracle-collectors-edition.json) |
 | Immortal Love: True Treasure | 196288 | [196288-immortal-love-true-treasure.json](./196288-immortal-love-true-treasure.json) |
 | Immortal Love: True Treasure - Collector's Edition | 192778 | [192778-immortal-love-true-treasure-collectors-edition.json](./192778-immortal-love-true-treasure-collectors-edition.json) |
 | Immortal Lovers | 199993 | [199993-immortal-lovers.json](./199993-immortal-lovers.json) |
@@ -3983,7 +3971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infiltrating a Cult: Additional All-Ages Story & Graphics DLC | 256045 | [256045-infiltrating-a-cult-additional-all-ages-story-and-graphics-dlc.json](./256045-infiltrating-a-cult-additional-all-ages-story-and-graphics-dlc.json) |
 | Infiltrating Sam's Club | 278442 | [278442-infiltrating-sams-club.json](./278442-infiltrating-sams-club.json) |
 | Infiltration | 38766 | [38766-infiltration.json](./38766-infiltration.json) |
-| Infiltration at Dusk | 397164 | [397164-infiltration-at-dusk.json](./397164-infiltration-at-dusk.json) |
 | Infiltration: Alone in Combat | 151196 | [151196-infiltration-alone-in-combat.json](./151196-infiltration-alone-in-combat.json) |
 | Infiltrator | 26455 | [26455-infiltrator.json](./26455-infiltrator.json) |
 | Infiltrator II | 36582 | [36582-infiltrator-ii.json](./36582-infiltrator-ii.json) |
@@ -4648,7 +4635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inn: the Countryside | 106460 | [106460-inn-the-countryside.json](./106460-inn-the-countryside.json) |
 | Innadreem | 383938 | [383938-innadreem.json](./383938-innadreem.json) |
 | Innawoods | 227126 | [227126-innawoods.json](./227126-innawoods.json) |
-| Innbc Starfighter | 397394 | [397394-innbc-starfighter.json](./397394-innbc-starfighter.json) |
 | Innchanted | 138239 | [138239-innchanted.json](./138239-innchanted.json) |
 | Innecto | 87097 | [87097-innecto.json](./87097-innecto.json) |
 | Inner | 121487 | [121487-inner.json](./121487-inner.json) |
@@ -4883,7 +4869,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inside & Limbo Bundle | 165866 | [165866-inside-and-limbo-bundle.json](./165866-inside-and-limbo-bundle.json) |
 | Inside a Dead Skyscraper | 316687 | [316687-inside-a-dead-skyscraper.json](./316687-inside-a-dead-skyscraper.json) |
 | Inside a Dungeon | 244661 | [244661-inside-a-dungeon.json](./244661-inside-a-dungeon.json) |
-| Inside Darkness | 396703 | [396703-inside-darkness.json](./396703-inside-darkness.json) |
 | Inside Depth 6 | 144581 | [144581-inside-depth-6.json](./144581-inside-depth-6.json) |
 | Inside Explorer | 148966 | [148966-inside-explorer.json](./148966-inside-explorer.json) |
 | Inside Explorer: Mummy with figurines | 168709 | [168709-inside-explorer-mummy-with-figurines.json](./168709-inside-explorer-mummy-with-figurines.json) |
@@ -5702,7 +5687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Intrasslad | 252092 | [252092-intrasslad.json](./252092-intrasslad.json) |
 | Intravenous 2: IV1 Remaster | 334844 | [334844-intravenous-2-iv1-remaster.json](./334844-intravenous-2-iv1-remaster.json) |
 | Intravenous 2: Mercenarism | 274547 | [274547-intravenous-2-mercenarism.json](./274547-intravenous-2-mercenarism.json) |
-| Intravenous 3 | 397241 | [397241-intravenous-3.json](./397241-intravenous-3.json) |
 | Intravenous Collection | 357454 | [357454-intravenous-collection.json](./357454-intravenous-collection.json) |
 | Intrepid | 112999 | [112999-intrepid.json](./112999-intrepid.json) |
 | Intrepid | 135616 | [135616-intrepid.json](./135616-intrepid.json) |
@@ -6174,7 +6158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iris | 223674 | [223674-iris.json](./223674-iris.json) |
 | Iris | 297908 | [297908-iris.json](./297908-iris.json) |
 | Iris | 388935 | [388935-iris.json](./388935-iris.json) |
-| Iris | 396352 | [396352-iris.json](./396352-iris.json) |
 | Iris and the Giant | 121390 | [121390-iris-and-the-giant.json](./121390-iris-and-the-giant.json) |
 | Iris and the Giant: Deluxe Soundtrack Edition | 240337 | [240337-iris-and-the-giant-deluxe-soundtrack-edition.json](./240337-iris-and-the-giant-deluxe-soundtrack-edition.json) |
 | Iris Covenant: Song of the Forgotten Heroes | 173352 | [173352-iris-covenant-song-of-the-forgotten-heroes.json](./173352-iris-covenant-song-of-the-forgotten-heroes.json) |
@@ -6410,7 +6393,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ironfall Invasion | 324220 | [324220-ironfall-invasion.json](./324220-ironfall-invasion.json) |
 | IronFall: Invasion | 8610 | [8610-ironfall-invasion.json](./8610-ironfall-invasion.json) |
 | Ironfell | 64538 | [64538-ironfell.json](./64538-ironfell.json) |
-| Ironfront Express | 396624 | [396624-ironfront-express.json](./396624-ironfront-express.json) |
 | Irongate Arena | 189034 | [189034-irongate-arena.json](./189034-irongate-arena.json) |
 | Irongrave: Tactics | 149465 | [149465-irongrave-tactics.json](./149465-irongrave-tactics.json) |
 | Ironguard | 32973 | [32973-ironguard.json](./32973-ironguard.json) |
@@ -7077,7 +7059,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | IT Startup: Tech Fodder | 168121 | [168121-it-startup-tech-fodder.json](./168121-it-startup-tech-fodder.json) |
 | It Steals | 138512 | [138512-it-steals.json](./138512-it-steals.json) |
 | It sucks to be a succulent | 179668 | [179668-it-sucks-to-be-a-succulent.json](./179668-it-sucks-to-be-a-succulent.json) |
-| It Sucks to Be Us | 397062 | [397062-it-sucks-to-be-us.json](./397062-it-sucks-to-be-us.json) |
 | It sucks, y'know | 302661 | [302661-it-sucks-yknow.json](./302661-it-sucks-yknow.json) |
 | It Takes a Tribe | 377883 | [377883-it-takes-a-tribe.json](./377883-it-takes-a-tribe.json) |
 | It Takes a Village | 290861 | [290861-it-takes-a-village.json](./290861-it-takes-a-village.json) |
@@ -7087,7 +7068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes One Year To Beat This Game | 339307 | [339307-it-takes-one-year-to-beat-this-game.json](./339307-it-takes-one-year-to-beat-this-game.json) |
 | It Takes Poop | 435730 | [435730-it-takes-poop.json](./435730-it-takes-poop.json) |
 | It Takes the Ball | 151586 | [151586-it-takes-the-ball.json](./151586-it-takes-the-ball.json) |
-| It Takes Three to Tango | 396847 | [396847-it-takes-three-to-tango.json](./396847-it-takes-three-to-tango.json) |
 | It Takes Two Girls | 190073 | [190073-it-takes-two-girls.json](./190073-it-takes-two-girls.json) |
 | It Takes Two to Tangle | 321129 | [321129-it-takes-two-to-tangle.json](./321129-it-takes-two-to-tangle.json) |
 | It Tolls for Thee | 154756 | [154756-it-tolls-for-thee.json](./154756-it-tolls-for-thee.json) |
