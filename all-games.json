@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T04:25:55.366Z",
-  "total_soundtracks": 4309,
+  "generated_at": "2026-12-22T05:15:54.259Z",
+  "total_soundtracks": 4310,
   "games": [
     {
       "igdb_id": 292844,
@@ -38169,6 +38169,20 @@
       ]
     },
     {
+      "igdb_id": 397819,
+      "game_name": "Risk of Rain 2: Hallowed Concepts",
+      "game_url": "https://ostdb.net/games/risk-of-rain-2-hallowed-concepts",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739957d6cae31bcb1e8488580b",
+      "albums": [
+        {
+          "album_name": "Risk of Rain 2: Hallowed Concepts (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79MXCx7xNQMypy1jNFfrU1",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 281390,
       "game_name": "Ritual of Raven",
       "game_url": "https://ostdb.net/games/ritual-of-raven",
@@ -52639,7 +52653,7 @@
         {
           "album_name": "Val's Adventures at Scure Manor (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/50sQqg7Mplisc1JnK4ianq",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/vals-adventures-at-scure-manor-original-game-soundtrack/1894103962",
           "album_link_url": ""
         }
       ]
