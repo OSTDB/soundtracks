@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-21T23:35:54.668Z",
-  "total_soundtracks": 4298,
+  "generated_at": "2026-12-22T00:55:56.109Z",
+  "total_soundtracks": 4299,
   "games": [
     {
       "igdb_id": 292844,
@@ -7162,6 +7162,20 @@
           "album_name": "Bum Simulator (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mf06gndRCKJNYKdwQApP9",
           "apple_music_url": "https://music.apple.com/us/album/bum-simulator-original-game-soundtrack/1813446220",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 398736,
+      "game_name": "Buried Below",
+      "game_url": "https://ostdb.net/games/buried-below",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27303b549749e0d4a8a9c92f583",
+      "albums": [
+        {
+          "album_name": "Buried Below (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79FWcDr0YrjnUp1XmOFlGr",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -21491,7 +21505,7 @@
         {
           "album_name": "HELL WAIT (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30Z2g09Vk1smaodfbPWVEh",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hell-wait-original-soundtrack/6833795823",
           "album_link_url": ""
         }
       ]
@@ -30381,7 +30395,7 @@
         {
           "album_name": "My Beautiful Faraway, Please Don't Be Cruel To Me (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/01KO3J2YEPzfFjlfhFfDrb",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/my-beautiful-faraway-please-dont-be-cruel-to-me-original/6817080792",
           "album_link_url": ""
         }
       ]
@@ -48277,7 +48291,7 @@
         {
           "album_name": "The Last Show (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7CI7xCw5Yx5pxvPI3rjNe7",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-last-show-original-game-soundtrack/1810816474",
           "album_link_url": ""
         }
       ]
