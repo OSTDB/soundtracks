@@ -3952,6 +3952,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recurrence | 374412 | [374412-recurrence.json](./374412-recurrence.json) |
 | Recurring Dreams | 156719 | [156719-recurring-dreams.json](./156719-recurring-dreams.json) |
 | Recurring Nightmares | 376161 | [376161-recurring-nightmares.json](./376161-recurring-nightmares.json) |
+| Recurse.D | 437148 | [437148-recurse-d.json](./437148-recurse-d.json) |
 | Recursed | 32191 | [32191-recursed.json](./32191-recursed.json) |
 | Recursed: The Ice Palace | 322272 | [322272-recursed-the-ice-palace.json](./322272-recursed-the-ice-palace.json) |
 | Recursion | 296738 | [296738-recursion.json](./296738-recursion.json) |
@@ -4464,6 +4465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reddish | 212023 | [212023-reddish.json](./212023-reddish.json) |
 | Reddoor | 213205 | [213205-reddoor.json](./213205-reddoor.json) |
 | Reddy & Smoky's Flappy Storm | 434957 | [434957-reddy-and-smokys-flappy-storm.json](./434957-reddy-and-smokys-flappy-storm.json) |
+| ReDead Frontline | 437138 | [437138-redead-frontline.json](./437138-redead-frontline.json) |
 | Redeemart: A Convenient Apocalypse | 226448 | [226448-redeemart-a-convenient-apocalypse.json](./226448-redeemart-a-convenient-apocalypse.json) |
 | Redeemer: Enhanced Edition | 105418 | [105418-redeemer-enhanced-edition.json](./105418-redeemer-enhanced-edition.json) |
 | Redeemer's Run | 264562 | [264562-redeemers-run.json](./264562-redeemers-run.json) |
@@ -11697,6 +11699,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roommates | 9885 | [9885-roommates.json](./9885-roommates.json) |
 | Roommates with Benefits | 313802 | [313802-roommates-with-benefits.json](./313802-roommates-with-benefits.json) |
 | RoomRental | 94190 | [94190-roomrental.json](./94190-roomrental.json) |
+| RoomRush | 437131 | [437131-roomrush.json](./437131-roomrush.json) |
 | Rooms | 215268 | [215268-rooms.json](./215268-rooms.json) |
 | Rooms | 260280 | [260280-rooms.json](./260280-rooms.json) |
 | Rooms | 265556 | [265556-rooms.json](./265556-rooms.json) |
@@ -12507,6 +12510,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RPGolf Legends | 151813 | [151813-rpgolf-legends.json](./151813-rpgolf-legends.json) |
 | RPM Racing | 42466 | [42466-rpm-racing.json](./42466-rpm-racing.json) |
 | RPM: Road Punk Mayhem | 304521 | [304521-rpm-road-punk-mayhem.json](./304521-rpm-road-punk-mayhem.json) |
+| RPmods Beat | 437137 | [437137-rpmods-beat.json](./437137-rpmods-beat.json) |
 | RPS - Rock Paper Scissors | 106834 | [106834-rps-rock-paper-scissors.json](./106834-rps-rock-paper-scissors.json) |
 | RPS Duel | 366932 | [366932-rps-duel.json](./366932-rps-duel.json) |
 | RPS Hunger | 371426 | [371426-rps-hunger.json](./371426-rps-hunger.json) |
