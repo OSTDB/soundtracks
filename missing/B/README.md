@@ -10144,6 +10144,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blade and Wings: Future Fantasy 3D Anime MMORPG Game | 110819 | [110819-blade-and-wings-future-fantasy-3d-anime-mmorpg-game.json](./110819-blade-and-wings-future-fantasy-3d-anime-mmorpg-game.json) |
 | Blade Arcus from Shining | 121039 | [121039-blade-arcus-from-shining.json](./121039-blade-arcus-from-shining.json) |
 | Blade Arcus Rebellion from Shining | 112589 | [112589-blade-arcus-rebellion-from-shining.json](./112589-blade-arcus-rebellion-from-shining.json) |
+| Blade Arena | 437732 | [437732-blade-arena.json](./437732-blade-arena.json) |
 | Blade Arts: Tasogare no Miyako R'lyeh | 43855 | [43855-blade-arts-tasogare-no-miyako-rlyeh.json](./43855-blade-arts-tasogare-no-miyako-rlyeh.json) |
 | Blade Assault | 207392 | [207392-blade-assault.json](./207392-blade-assault.json) |
 | Blade Assault: Launch Edition | 289354 | [289354-blade-assault-launch-edition.json](./289354-blade-assault-launch-edition.json) |
