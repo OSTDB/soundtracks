@@ -7109,6 +7109,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's All Connected | 276654 | [276654-its-all-connected.json](./276654-its-all-connected.json) |
 | It's All In Your Head | 226043 | [226043-its-all-in-your-head.json](./226043-its-all-in-your-head.json) |
 | It's all in your mind | 181394 | [181394-its-all-in-your-mind.json](./181394-its-all-in-your-mind.json) |
+| It's All Ogre | 437750 | [437750-its-all-ogre.json](./437750-its-all-ogre.json) |
 | It's All Over | 353769 | [353769-its-all-over.json](./353769-its-all-over.json) |
 | It's Always Monday | 26222 | [26222-its-always-monday.json](./26222-its-always-monday.json) |
 | It's Always Sunny: The Gang Goes Mobile | 110286 | [110286-its-always-sunny-the-gang-goes-mobile.json](./110286-its-always-sunny-the-gang-goes-mobile.json) |
