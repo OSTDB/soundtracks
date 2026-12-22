@@ -4723,6 +4723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aether League | 382222 | [382222-aether-league.json](./382222-aether-league.json) |
 | Aether Rush | 379568 | [379568-aether-rush.json](./379568-aether-rush.json) |
 | Aether Singularity | 312381 | [312381-aether-singularity.json](./312381-aether-singularity.json) |
+| Aether Soul | 437879 | [437879-aether-soul.json](./437879-aether-soul.json) |
 | Aether Story | 138474 | [138474-aether-story.json](./138474-aether-story.json) |
 | Aether Wars | 115288 | [115288-aether-wars.json](./115288-aether-wars.json) |
 | Aether Way | 113506 | [113506-aether-way.json](./113506-aether-way.json) |
@@ -10422,6 +10423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Andre Agassi Tennis | 4525 | [4525-andre-agassi-tennis.json](./4525-andre-agassi-tennis.json) |
 | Andre Panza Kick Boxing | 42128 | [42128-andre-panza-kick-boxing.json](./42128-andre-panza-kick-boxing.json) |
 | André Ventura Dating Simulator | 300487 | [300487-andre-ventura-dating-simulator.json](./300487-andre-ventura-dating-simulator.json) |
+| Andrea | 437875 | [437875-andrea.json](./437875-andrea.json) |
 | Andread | 434407 | [434407-andread.json](./434407-andread.json) |
 | Andreas Osswald's Championship Soccer 2004-2005 Edition | 27468 | [27468-andreas-osswalds-championship-soccer-2004-2005-edition.json](./27468-andreas-osswalds-championship-soccer-2004-2005-edition.json) |
 | Andreas VII | 188588 | [188588-andreas-vii.json](./188588-andreas-vii.json) |
