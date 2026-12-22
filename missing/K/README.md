@@ -2137,7 +2137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keyboard Tennis | 306260 | [306260-keyboard-tennis.json](./306260-keyboard-tennis.json) |
 | Keyboard Warrior | 343590 | [343590-keyboard-warrior.json](./343590-keyboard-warrior.json) |
 | Keyboard Warrior | 343591 | [343591-keyboard-warrior.json](./343591-keyboard-warrior.json) |
-| Keyboard Warrior | 395607 | [395607-keyboard-warrior.json](./395607-keyboard-warrior.json) |
 | Keyboard Warrior | 81024 | [81024-keyboard-warrior.json](./81024-keyboard-warrior.json) |
 | Keyboard Warrior RPG | 327083 | [327083-keyboard-warrior-rpg.json](./327083-keyboard-warrior-rpg.json) |
 | Keyboard Warrior Simulator | 351711 | [351711-keyboard-warrior-simulator.json](./351711-keyboard-warrior-simulator.json) |
@@ -3988,6 +3987,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kinophobia | 375931 | [375931-kinophobia.json](./375931-kinophobia.json) |
 | KinPath | 354897 | [354897-kinpath.json](./354897-kinpath.json) |
 | Kinshin Ingo Doteigari | 108945 | [108945-kinshin-ingo-doteigari.json](./108945-kinshin-ingo-doteigari.json) |
+| Kinstead | 436648 | [436648-kinstead.json](./436648-kinstead.json) |
 | Kinstrife | 277774 | [277774-kinstrife.json](./277774-kinstrife.json) |
 | Kinstrike | 434874 | [434874-kinstrike.json](./434874-kinstrike.json) |
 | Kintsugi | 135682 | [135682-kintsugi.json](./135682-kintsugi.json) |
