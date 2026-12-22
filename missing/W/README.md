@@ -9547,6 +9547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wrap House Simulator | 333294 | [333294-wrap-house-simulator.json](./333294-wrap-house-simulator.json) |
 | Wrap It! | 164442 | [164442-wrap-it.json](./164442-wrap-it.json) |
 | Wrap The Zap | 392786 | [392786-wrap-the-zap.json](./392786-wrap-the-zap.json) |
+| Wrapocalypse | 437850 | [437850-wrapocalypse.json](./437850-wrapocalypse.json) |
 | Wrapped With a Kiss | 194225 | [194225-wrapped-with-a-kiss.json](./194225-wrapped-with-a-kiss.json) |
 | Wrapple | 91853 | [91853-wrapple.json](./91853-wrapple.json) |
 | Wrassling | 101853 | [101853-wrassling.json](./101853-wrassling.json) |
