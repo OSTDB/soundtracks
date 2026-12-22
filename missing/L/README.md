@@ -104,6 +104,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | L2 Love x Loop | 219132 | [219132-l2-love-x-loop.json](./219132-l2-love-x-loop.json) |
 | L30-P4RD | 227584 | [227584-l30-p4rd.json](./227584-l30-p4rd.json) |
 | l3bhm | 361280 | [361280-l3bhm.json](./361280-l3bhm.json) |
+| L4MB | 437147 | [437147-l4mb.json](./437147-l4mb.json) |
 | L4UR4 | 362230 | [362230-l4ur4.json](./362230-l4ur4.json) |
 | L5RC | 71324 | [71324-l5rc.json](./71324-l5rc.json) |
 | L8R | 229724 | [229724-l8r.json](./229724-l8r.json) |
@@ -8156,6 +8157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Loot & Ledger | 373055 | [373055-loot-and-ledger.json](./373055-loot-and-ledger.json) |
 | Loot & Legends | 22354 | [22354-loot-and-legends.json](./22354-loot-and-legends.json) |
 | Loot & Looter | 184209 | [184209-loot-and-looter.json](./184209-loot-and-looter.json) |
+| Loot & Run | 437139 | [437139-loot-and-run.json](./437139-loot-and-run.json) |
 | Loot all the Heroes | 53303 | [53303-loot-all-the-heroes.json](./53303-loot-all-the-heroes.json) |
 | Loot And Defend | 390336 | [390336-loot-and-defend.json](./390336-loot-and-defend.json) |
 | Loot and Order | 385336 | [385336-loot-and-order.json](./385336-loot-and-order.json) |
@@ -9812,6 +9814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Low Desert Punk | 65810 | [65810-low-desert-punk.json](./65810-low-desert-punk.json) |
 | Low Earth Orbit Adventures | 391168 | [391168-low-earth-orbit-adventures.json](./391168-low-earth-orbit-adventures.json) |
 | Low Effort Romance | 383733 | [383733-low-effort-romance.json](./383733-low-effort-romance.json) |
+| Low End | 437174 | [437174-low-end.json](./437174-low-end.json) |
 | Low Fast | 219148 | [219148-low-fast.json](./219148-low-fast.json) |
 | Low Frequency | 304111 | [304111-low-frequency.json](./304111-low-frequency.json) |
 | Low G Man: The Low Gravity Man | 48028 | [48028-low-g-man-the-low-gravity-man.json](./48028-low-g-man-the-low-gravity-man.json) |
@@ -10545,6 +10548,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunacid: Tears of the Moon | 335567 | [335567-lunacid-tears-of-the-moon.json](./335567-lunacid-tears-of-the-moon.json) |
 | Lunacraft | 383539 | [383539-lunacraft.json](./383539-lunacraft.json) |
 | Lunacy | 262993 | [262993-lunacy.json](./262993-lunacy.json) |
+| Lunacy | 437173 | [437173-lunacy.json](./437173-lunacy.json) |
 | Lunacy | 71493 | [71493-lunacy.json](./71493-lunacy.json) |
 | Lunacy: Saint Rhodes | 26710 | [26710-lunacy-saint-rhodes.json](./26710-lunacy-saint-rhodes.json) |
 | Lunaela | 200430 | [200430-lunaela.json](./200430-lunaela.json) |
