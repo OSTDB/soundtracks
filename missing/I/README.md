@@ -7088,7 +7088,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Takes Poop | 435730 | [435730-it-takes-poop.json](./435730-it-takes-poop.json) |
 | It Takes the Ball | 151586 | [151586-it-takes-the-ball.json](./151586-it-takes-the-ball.json) |
 | It Takes Three to Tango | 396847 | [396847-it-takes-three-to-tango.json](./396847-it-takes-three-to-tango.json) |
-| It Takes Two | 397436 | [397436-it-takes-two.json](./397436-it-takes-two.json) |
 | It Takes Two Girls | 190073 | [190073-it-takes-two-girls.json](./190073-it-takes-two-girls.json) |
 | It Takes Two to Tangle | 321129 | [321129-it-takes-two-to-tangle.json](./321129-it-takes-two-to-tangle.json) |
 | It Tolls for Thee | 154756 | [154756-it-tolls-for-thee.json](./154756-it-tolls-for-thee.json) |
