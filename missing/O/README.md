@@ -361,7 +361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Occidental Heroes | 388012 | [388012-occidental-heroes.json](./388012-occidental-heroes.json) |
 | Occlude | 340862 | [340862-occlude.json](./340862-occlude.json) |
 | Occula | 222626 | [222626-occula.json](./222626-occula.json) |
-| Occuleye | 395636 | [395636-occuleye.json](./395636-occuleye.json) |
 | Occult | 153954 | [153954-occult.json](./153954-occult.json) |
 | Occult Case Files: Case One | 273254 | [273254-occult-case-files-case-one.json](./273254-occult-case-files-case-one.json) |
 | Occult Chambers | 235186 | [235186-occult-chambers.json](./235186-occult-chambers.json) |
@@ -593,7 +592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Octoplex | 83376 | [83376-octoplex.json](./83376-octoplex.json) |
 | Octopo | 306050 | [306050-octopo.json](./306050-octopo.json) |
 | Octoportals | 387424 | [387424-octoportals.json](./387424-octoportals.json) |
-| Octopticom 3D | 395918 | [395918-octopticom-3d.json](./395918-octopticom-3d.json) |
 | Octopus | 145159 | [145159-octopus.json](./145159-octopus.json) |
 | Octopus | 231722 | [231722-octopus.json](./231722-octopus.json) |
 | Octopus | 231723 | [231723-octopus.json](./231723-octopus.json) |
@@ -677,7 +675,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oddest Sea | 133171 | [133171-oddest-sea.json](./133171-oddest-sea.json) |
 | OddFauna: Secret of the Terrabeast | 192830 | [192830-oddfauna-secret-of-the-terrabeast.json](./192830-oddfauna-secret-of-the-terrabeast.json) |
 | Oddhop | 174368 | [174368-oddhop.json](./174368-oddhop.json) |
-| Oddie's Doughnut Dash | 395610 | [395610-oddies-doughnut-dash.json](./395610-oddies-doughnut-dash.json) |
 | Oddinary Farm | 392291 | [392291-oddinary-farm.json](./392291-oddinary-farm.json) |
 | Oddinary Highway | 136589 | [136589-oddinary-highway.json](./136589-oddinary-highway.json) |
 | Oddity | 76093 | [76093-oddity.json](./76093-oddity.json) |
@@ -1181,7 +1178,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ogu and the Secret Forest: Winter Festival Blast | 376697 | [376697-ogu-and-the-secret-forest-winter-festival-blast.json](./376697-ogu-and-the-secret-forest-winter-festival-blast.json) |
 | Ogura Hyakunin Isshu | 268520 | [268520-ogura-hyakunin-isshu.json](./268520-ogura-hyakunin-isshu.json) |
 | Oguzok Horror | 280974 | [280974-oguzok-horror.json](./280974-oguzok-horror.json) |
-| Oh Apollo! | 396123 | [396123-oh-apollo.json](./396123-oh-apollo.json) |
 | Oh Baby! Kart | 278139 | [278139-oh-baby-kart.json](./278139-oh-baby-kart.json) |
 | Oh Balls 2 | 103527 | [103527-oh-balls-2.json](./103527-oh-balls-2.json) |
 | Oh Balls Merge | 278834 | [278834-oh-balls-merge.json](./278834-oh-balls-merge.json) |
@@ -1342,7 +1338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oil Barons | 24449 | [24449-oil-barons.json](./24449-oil-barons.json) |
 | Oil Coin | 279495 | [279495-oil-coin.json](./279495-oil-coin.json) |
 | Oil Drill | 22364 | [22364-oil-drill.json](./22364-oil-drill.json) |
-| Oil Empire | 395732 | [395732-oil-empire.json](./395732-oil-empire.json) |
 | Oil Enterprise | 24520 | [24520-oil-enterprise.json](./24520-oil-enterprise.json) |
 | Oil Era | 214286 | [214286-oil-era.json](./214286-oil-era.json) |
 | Oil Filling | 264103 | [264103-oil-filling.json](./264103-oil-filling.json) |
@@ -1431,7 +1426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Okashi Towers | 254991 | [254991-okashi-towers.json](./254991-okashi-towers.json) |
 | Okay? | 198402 | [198402-okay.json](./198402-okay.json) |
 | Okayu Nyumu! | 320166 | [320166-okayu-nyumu.json](./320166-okayu-nyumu.json) |
-| Okayu Nyumu! R | 395849 | [395849-okayu-nyumu-r.json](./395849-okayu-nyumu-r.json) |
 | Okekenuki | 280420 | [280420-okekenuki.json](./280420-okekenuki.json) |
 | Okey.gg | 339603 | [339603-okey-gg.json](./339603-okey-gg.json) |
 | Okhlos: Omega | 34521 | [34521-okhlos-omega.json](./34521-okhlos-omega.json) |
@@ -2416,7 +2410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Last Dinner | 295605 | [295605-one-last-dinner.json](./295605-one-last-dinner.json) |
 | One Last Dungeon | 170586 | [170586-one-last-dungeon.json](./170586-one-last-dungeon.json) |
 | One Last Game | 143742 | [143742-one-last-game.json](./143742-one-last-game.json) |
-| One Last Hand | 395982 | [395982-one-last-hand.json](./395982-one-last-hand.json) |
 | One Last Job | 330258 | [330258-one-last-job.json](./330258-one-last-job.json) |
 | One Last Journey | 350452 | [350452-one-last-journey.json](./350452-one-last-journey.json) |
 | One Last Memory | 178778 | [178778-one-last-memory.json](./178778-one-last-memory.json) |
@@ -3056,7 +3049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onigiri Shop Simulator | 361911 | [361911-onigiri-shop-simulator.json](./361911-onigiri-shop-simulator.json) |
 | Onigo Hunter | 133618 | [133618-onigo-hunter.json](./133618-onigo-hunter.json) |
 | Onigokko! | 153767 | [153767-onigokko.json](./153767-onigokko.json) |
-| Onii-chan Continue!: Secret Love With Yuri | 396239 | [396239-onii-chan-continue-secret-love-with-yuri.json](./396239-onii-chan-continue-secret-love-with-yuri.json) |
 | Oniken | 8963 | [8963-oniken.json](./8963-oniken.json) |
 | Oniken + Odallus Collection | 124320 | [124320-oniken-odallus-collection.json](./124320-oniken-odallus-collection.json) |
 | Oniken: Unstoppable Edition | 51861 | [51861-oniken-unstoppable-edition.json](./51861-oniken-unstoppable-edition.json) |
@@ -3177,7 +3169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Only Jump On Pogo | 361008 | [361008-only-jump-on-pogo.json](./361008-only-jump-on-pogo.json) |
 | Only Jump! | 260756 | [260756-only-jump.json](./260756-only-jump.json) |
 | Only Kick | 286349 | [286349-only-kick.json](./286349-only-kick.json) |
-| Only Kitty Cat Up | 395669 | [395669-only-kitty-cat-up.json](./395669-only-kitty-cat-up.json) |
 | Only Lead Can Stop Them | 197115 | [197115-only-lead-can-stop-them.json](./197115-only-lead-can-stop-them.json) |
 | Only Me | 154737 | [154737-only-me.json](./154737-only-me.json) |
 | Only Mine | 192586 | [192586-only-mine.json](./192586-only-mine.json) |
@@ -3350,7 +3341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ooga Booga: Troubles in Time | 309965 | [309965-ooga-booga-troubles-in-time.json](./309965-ooga-booga-troubles-in-time.json) |
 | Ooga Ooga! | 199919 | [199919-ooga-ooga.json](./199919-ooga-ooga.json) |
 | Ooglians | 223715 | [223715-ooglians.json](./223715-ooglians.json) |
-| OoglyBoogly | 396278 | [396278-ooglyboogly.json](./396278-ooglyboogly.json) |
 | Oogy: Can You Help | 190086 | [190086-oogy-can-you-help.json](./190086-oogy-can-you-help.json) |
 | Ooh and Aah's Coconutty Bowling | 228816 | [228816-ooh-and-aahs-coconutty-bowling.json](./228816-ooh-and-aahs-coconutty-bowling.json) |
 | Ooh, Aah, & You: Fetch-a-Fruit | 98316 | [98316-ooh-aah-and-you-fetch-a-fruit.json](./98316-ooh-aah-and-you-fetch-a-fruit.json) |
@@ -4835,7 +4825,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otis | 64428 | [64428-otis.json](./64428-otis.json) |
 | Oto-hime | 319640 | [319640-oto-hime.json](./319640-oto-hime.json) |
 | Otoboke Ninja Colosseum | 38118 | [38118-otoboke-ninja-colosseum.json](./38118-otoboke-ninja-colosseum.json) |
-| Otoca D'or | 395764 | [395764-otoca-dor.json](./395764-otoca-dor.json) |
 | Otocky | 41234 | [41234-otocky.json](./41234-otocky.json) |
 | Otogi 2: Immortal Warriors | 5976 | [5976-otogi-2-immortal-warriors.json](./5976-otogi-2-immortal-warriors.json) |
 | Otogi Banashi Taisen | 228629 | [228629-otogi-banashi-taisen.json](./228629-otogi-banashi-taisen.json) |
