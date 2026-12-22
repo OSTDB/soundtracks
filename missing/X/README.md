@@ -862,7 +862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiao Xiao No. 6 | 290868 | [290868-xiao-xiao-no-6.json](./290868-xiao-xiao-no-6.json) |
 | Xiǎoguàiwù Bìxū Sǐ | 369354 | [369354-xiaoguaiwu-bixu-si.json](./369354-xiaoguaiwu-bixu-si.json) |
 | Xiǎohēihé Jiāsùqì | 147369 | [147369-xiaoheihe-jiasuqi.json](./147369-xiaoheihe-jiasuqi.json) |
-| Xiǎojiě Wànsuì | 399289 | [399289-xiaojie-wansui.json](./399289-xiaojie-wansui.json) |
 | Xiaolin Showdown | 5742 | [5742-xiaolin-showdown.json](./5742-xiaolin-showdown.json) |
 | Xiaomei and the Flame Dragon's Fist | 242398 | [242398-xiaomei-and-the-flame-dragons-fist.json](./242398-xiaomei-and-the-flame-dragons-fist.json) |
 | Xiaoxiao No. 9: Fight Man | 185777 | [185777-xiaoxiao-no-9-fight-man.json](./185777-xiaoxiao-no-9-fight-man.json) |
