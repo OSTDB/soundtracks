@@ -7445,6 +7445,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Arcade | 394916 | [394916-five-arcade.json](./394916-five-arcade.json) |
 | Five Biggest Accomplishments | 381518 | [381518-five-biggest-accomplishments.json](./381518-five-biggest-accomplishments.json) |
 | Five Card Draw Poker | 279819 | [279819-five-card-draw-poker.json](./279819-five-card-draw-poker.json) |
+| Five Card Evolution | 437894 | [437894-five-card-evolution.json](./437894-five-card-evolution.json) |
 | Five Card Quest | 212379 | [212379-five-card-quest.json](./212379-five-card-quest.json) |
 | Five Card Stud Poker | 131732 | [131732-five-card-stud-poker.json](./131732-five-card-stud-poker.json) |
 | Five Dates | 141088 | [141088-five-dates.json](./141088-five-dates.json) |
@@ -8790,6 +8791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Floor 13 | 377578 | [377578-floor-13.json](./377578-floor-13.json) |
 | Floor 13: Deep State | 163791 | [163791-floor-13-deep-state.json](./163791-floor-13-deep-state.json) |
 | Floor 13: Onryo | 435174 | [435174-floor-13-onryo.json](./435174-floor-13-onryo.json) |
+| Floor 21 | 437886 | [437886-floor-21.json](./437886-floor-21.json) |
 | Floor 9 | 316478 | [316478-floor-9.json](./316478-floor-9.json) |
 | Floor 9: Beginning | 311526 | [311526-floor-9-beginning.json](./311526-floor-9-beginning.json) |
 | Floor By Floor | 95259 | [95259-floor-by-floor.json](./95259-floor-by-floor.json) |
