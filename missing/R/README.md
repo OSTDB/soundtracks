@@ -8643,7 +8643,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Risk of Rain 2: Alloyed Collective | 343014 | [343014-risk-of-rain-2-alloyed-collective.json](./343014-risk-of-rain-2-alloyed-collective.json) |
 | Risk of Rain 2: Devotion | 296833 | [296833-risk-of-rain-2-devotion.json](./296833-risk-of-rain-2-devotion.json) |
 | Risk of Rain 2: Devotion Update | 306700 | [306700-risk-of-rain-2-devotion-update.json](./306700-risk-of-rain-2-devotion-update.json) |
-| Risk of Rain 2: Hallowed Concepts | 397819 | [397819-risk-of-rain-2-hallowed-concepts.json](./397819-risk-of-rain-2-hallowed-concepts.json) |
 | Risk of Rain 2: Seekers of the Storm | 276287 | [276287-risk-of-rain-2-seekers-of-the-storm.json](./276287-risk-of-rain-2-seekers-of-the-storm.json) |
 | Risk of Rain 2: Starstorm 2 | 310529 | [310529-risk-of-rain-2-starstorm-2.json](./310529-risk-of-rain-2-starstorm-2.json) |
 | Risk of Rain 2: Survivors of the Void | 189842 | [189842-risk-of-rain-2-survivors-of-the-void.json](./189842-risk-of-rain-2-survivors-of-the-void.json) |
