@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T18:05:57.603Z",
-  "total_soundtracks": 4362,
+  "generated_at": "2026-12-23T18:35:55.728Z",
+  "total_soundtracks": 4363,
   "games": [
     {
       "igdb_id": 292844,
@@ -7148,6 +7148,20 @@
           "album_name": "Bugsnax: The Isle of Bigsnax (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5AILFy4wwjuZ487glyYkFk",
           "apple_music_url": "https://music.apple.com/us/album/bugsnax-the-isle-of-bigsnax-original-soundtrack-ep/1733283310",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390638,
+      "game_name": "Bulk",
+      "game_url": "https://ostdb.net/games/bulk",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d1f072ff9c73d1b48d589bdb",
+      "albums": [
+        {
+          "album_name": "BULK (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1FDn29evDnWfugnUZyYm8I",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
