@@ -10,7 +10,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | J and the Sewer World | 285598 | [285598-j-and-the-sewer-world.json](./285598-j-and-the-sewer-world.json) |
 | J Connect | 119849 | [119849-j-connect.json](./119849-j-connect.json) |
 | J v. Jury | 435801 | [435801-j-v-jury.json](./435801-j-v-jury.json) |
-| J_O_U_R_N_E_Y | 390696 | [390696-j-o-u-r-n-e-y.json](./390696-j-o-u-r-n-e-y.json) |
 | J-Bird | 78176 | [78176-j-bird.json](./78176-j-bird.json) |
 | J-Girl | 110141 | [110141-j-girl.json](./110141-j-girl.json) |
 | J-Jump Arena | 263483 | [263483-j-jump-arena.json](./263483-j-jump-arena.json) |
@@ -307,7 +306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jacktus Green: The Fluffy, the Spiky and the Spicy | 208826 | [208826-jacktus-green-the-fluffy-the-spiky-and-the-spicy.json](./208826-jacktus-green-the-fluffy-the-spiky-and-the-spicy.json) |
 | Jacky Lucky | 56806 | [56806-jacky-lucky.json](./56806-jacky-lucky.json) |
 | Jacky's Hidden Items | 232259 | [232259-jackys-hidden-items.json](./232259-jackys-hidden-items.json) |
-| Jacmena | 391789 | [391789-jacmena.json](./391789-jacmena.json) |
 | Jacob | 33314 | [33314-jacob.json](./33314-jacob.json) |
 | Jacob Jazz's Tamarindo's Freaking Dinner | 378811 | [378811-jacob-jazzs-tamarindos-freaking-dinner.json](./378811-jacob-jazzs-tamarindos-freaking-dinner.json) |
 | Jacob Jazz's The Bus | 250503 | [250503-jacob-jazzs-the-bus.json](./250503-jacob-jazzs-the-bus.json) |
@@ -935,7 +933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jax Payne – Part 1 | 252102 | [252102-jax-payne-part-1.json](./252102-jax-payne-part-1.json) |
 | Jax: History Repeats Itself | 275725 | [275725-jax-history-repeats-itself.json](./275725-jax-history-repeats-itself.json) |
 | Jaxon the Thief | 120823 | [120823-jaxon-the-thief.json](./120823-jaxon-the-thief.json) |
-| Jaxx Blorgin's UFO Jam | 391306 | [391306-jaxx-blorgins-ufo-jam.json](./391306-jaxx-blorgins-ufo-jam.json) |
 | Jay and Silent Bob in: Let Us Dance | 64859 | [64859-jay-and-silent-bob-in-let-us-dance.json](./64859-jay-and-silent-bob-in-let-us-dance.json) |
 | Jay Arnold's Immortal Quest | 179427 | [179427-jay-arnolds-immortal-quest.json](./179427-jay-arnolds-immortal-quest.json) |
 | Jay Fighter | 80118 | [80118-jay-fighter.json](./80118-jay-fighter.json) |
@@ -2197,7 +2194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jim Brimstone: Devil Advocate | 306231 | [306231-jim-brimstone-devil-advocate.json](./306231-jim-brimstone-devil-advocate.json) |
 | Jim Henson's Bear in the Big Blue House | 322328 | [322328-jim-hensons-bear-in-the-big-blue-house.json](./322328-jim-hensons-bear-in-the-big-blue-house.json) |
 | Jim Henson's Bear in the Big Blue House | 49914 | [49914-jim-hensons-bear-in-the-big-blue-house.json](./49914-jim-hensons-bear-in-the-big-blue-house.json) |
-| Jim Henson's Muppet Babies: What Do You Want to Be When You Grow Up? | 391485 | [391485-jim-hensons-muppet-babies-what-do-you-want-to-be-when-you-grow-up.json](./391485-jim-hensons-muppet-babies-what-do-you-want-to-be-when-you-grow-up.json) |
 | Jim Henson's Muppets Party Cruise | 43569 | [43569-jim-hensons-muppets-party-cruise.json](./43569-jim-hensons-muppets-party-cruise.json) |
 | Jim Henson's Muppets: Coach Kermit | 198780 | [198780-jim-hensons-muppets-coach-kermit.json](./198780-jim-hensons-muppets-coach-kermit.json) |
 | Jim Henson's Muppets: Street Surfin' | 198781 | [198781-jim-hensons-muppets-street-surfin.json](./198781-jim-hensons-muppets-street-surfin.json) |
@@ -2638,7 +2634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Johnny Doom | 336191 | [336191-johnny-doom.json](./336191-johnny-doom.json) |
 | Johnny Dynamite | 85212 | [85212-johnny-dynamite.json](./85212-johnny-dynamite.json) |
 | Johnny Graves: The Unchosen One | 32574 | [32574-johnny-graves-the-unchosen-one.json](./32574-johnny-graves-the-unchosen-one.json) |
-| Johnny Hardball: The Final Rebound | 390725 | [390725-johnny-hardball-the-final-rebound.json](./390725-johnny-hardball-the-final-rebound.json) |
 | Johnny Herbert's Grand Prix Championship 1998 | 70761 | [70761-johnny-herberts-grand-prix-championship-1998.json](./70761-johnny-herberts-grand-prix-championship-1998.json) |
 | Johnny Kung-Fu | 21038 | [21038-johnny-kung-fu.json](./21038-johnny-kung-fu.json) |
 | Johnny Lionface | 167541 | [167541-johnny-lionface.json](./167541-johnny-lionface.json) |
@@ -3001,7 +2996,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey to the Centre of Nirn | 314286 | [314286-journey-to-the-centre-of-nirn.json](./314286-journey-to-the-centre-of-nirn.json) |
 | Journey to the East | 128552 | [128552-journey-to-the-east.json](./128552-journey-to-the-east.json) |
 | Journey to the End | 281352 | [281352-journey-to-the-end.json](./281352-journey-to-the-end.json) |
-| Journey to the King | 390990 | [390990-journey-to-the-king.json](./390990-journey-to-the-king.json) |
 | Journey to the Moon | 62358 | [62358-journey-to-the-moon.json](./62358-journey-to-the-moon.json) |
 | Journey to the Place of Tomorrow | 389270 | [389270-journey-to-the-place-of-tomorrow.json](./389270-journey-to-the-place-of-tomorrow.json) |
 | Journey to the Planets | 25333 | [25333-journey-to-the-planets.json](./25333-journey-to-the-planets.json) |
@@ -3444,7 +3438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump Generation | 74995 | [74995-jump-generation.json](./74995-jump-generation.json) |
 | Jump Greed | 363563 | [363563-jump-greed.json](./363563-jump-greed.json) |
 | Jump Heading | 206555 | [206555-jump-heading.json](./206555-jump-heading.json) |
-| Jump Heat | 391104 | [391104-jump-heat.json](./391104-jump-heat.json) |
 | Jump Hero | 137956 | [137956-jump-hero.json](./137956-jump-hero.json) |
 | Jump Hero II: Jinsei wa Jabuun | 137620 | [137620-jump-hero-ii-jinsei-wa-jabuun.json](./137620-jump-hero-ii-jinsei-wa-jabuun.json) |
 | Jump Hero: Beginning | 166802 | [166802-jump-hero-beginning.json](./166802-jump-hero-beginning.json) |
@@ -3555,7 +3548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump, challenge 100 floors | 247662 | [247662-jump-challenge-100-floors.json](./247662-jump-challenge-100-floors.json) |
 | Jump, Dodge, Die, Repeat | 246821 | [246821-jump-dodge-die-repeat.json](./246821-jump-dodge-die-repeat.json) |
 | Jump, Froggy! Jump! | 286016 | [286016-jump-froggy-jump.json](./286016-jump-froggy-jump.json) |
-| Jump, Mouse, Jump! | 391252 | [391252-jump-mouse-jump.json](./391252-jump-mouse-jump.json) |
 | Jump, Race, Fly | 264903 | [264903-jump-race-fly.json](./264903-jump-race-fly.json) |
 | Jump, Smash! | 106999 | [106999-jump-smash.json](./106999-jump-smash.json) |
 | Jump, Step, Step | 29864 | [29864-jump-step-step.json](./29864-jump-step-step.json) |
@@ -3838,7 +3830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jungle Catz | 291786 | [291786-jungle-catz.json](./291786-jungle-catz.json) |
 | Jungle Crash Land | 66151 | [66151-jungle-crash-land.json](./66151-jungle-crash-land.json) |
 | Jungle Defence | 116208 | [116208-jungle-defence.json](./116208-jungle-defence.json) |
-| Jungle Defenders | 391623 | [391623-jungle-defenders.json](./391623-jungle-defenders.json) |
 | Jungle Dino VR | 29361 | [29361-jungle-dino-vr.json](./29361-jungle-dino-vr.json) |
 | Jungle Drummer | 305139 | [305139-jungle-drummer.json](./305139-jungle-drummer.json) |
 | Jungle Emperor Leo | 176031 | [176031-jungle-emperor-leo.json](./176031-jungle-emperor-leo.json) |
