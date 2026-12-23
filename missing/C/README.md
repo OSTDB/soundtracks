@@ -3613,6 +3613,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Casino Los Pixels | 378703 | [378703-casino-los-pixels.json](./378703-casino-los-pixels.json) |
 | Casino Madness | 206894 | [206894-casino-madness.json](./206894-casino-madness.json) |
 | Casino Management Simulator | 292464 | [292464-casino-management-simulator.json](./292464-casino-management-simulator.json) |
+| Casino Manager | 437811 | [437811-casino-manager.json](./437811-casino-manager.json) |
 | Casino Manager Simulator | 326459 | [326459-casino-manager-simulator.json](./326459-casino-manager-simulator.json) |
 | Casino Master | 206895 | [206895-casino-master.json](./206895-casino-master.json) |
 | Casino Master 4.0 | 206896 | [206896-casino-master-4-0.json](./206896-casino-master-4-0.json) |
@@ -4885,6 +4886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catjong 7: Purradise Heights | 436037 | [436037-catjong-7-purradise-heights.json](./436037-catjong-7-purradise-heights.json) |
 | CatJump | 256139 | [256139-catjump.json](./256139-catjump.json) |
 | Catkanoid | 373297 | [373297-catkanoid.json](./373297-catkanoid.json) |
+| Catkanoid | 437841 | [437841-catkanoid.json](./437841-catkanoid.json) |
 | Catlandia: Crisis at Fort Pawprint | 129259 | [129259-catlandia-crisis-at-fort-pawprint.json](./129259-catlandia-crisis-at-fort-pawprint.json) |
 | CatLands | 391950 | [391950-catlands.json](./391950-catlands.json) |
 | Catlateral Damage | 17966 | [17966-catlateral-damage.json](./17966-catlateral-damage.json) |
@@ -8737,6 +8739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Night | 236804 | [236804-christmas-night.json](./236804-christmas-night.json) |
 | Christmas Night Archery | 77667 | [77667-christmas-night-archery.json](./77667-christmas-night-archery.json) |
 | Christmas Night Shift | 88666 | [88666-christmas-night-shift.json](./88666-christmas-night-shift.json) |
+| Christmas Night: Brothers | 437839 | [437839-christmas-night-brothers.json](./437839-christmas-night-brothers.json) |
 | Christmas Nightmare | 277266 | [277266-christmas-nightmare.json](./277266-christmas-nightmare.json) |
 | Christmas Nights into Dreams | 45501 | [45501-christmas-nights-into-dreams.json](./45501-christmas-nights-into-dreams.json) |
 | Christmas Otome | 125412 | [125412-christmas-otome.json](./125412-christmas-otome.json) |
@@ -19139,6 +19142,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crossovers 2 by Powgi | 140417 | [140417-crossovers-2-by-powgi.json](./140417-crossovers-2-by-powgi.json) |
 | Crossovers by Powgi | 117488 | [117488-crossovers-by-powgi.json](./117488-crossovers-by-powgi.json) |
 | Crossovertale | 330368 | [330368-crossovertale.json](./330368-crossovertale.json) |
+| CrossPieces Arena | 437823 | [437823-crosspieces-arena.json](./437823-crosspieces-arena.json) |
 | CrossPlanet | 165433 | [165433-crossplanet.json](./165433-crossplanet.json) |
 | Crossquare | 175241 | [175241-crossquare.json](./175241-crossquare.json) |
 | Crossroad | 82343 | [82343-crossroad.json](./82343-crossroad.json) |
