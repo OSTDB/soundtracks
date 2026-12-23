@@ -127,7 +127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakuza 0: Digital Deluxe Edition | 106688 | [106688-yakuza-0-digital-deluxe-edition.json](./106688-yakuza-0-digital-deluxe-edition.json) |
 | Yakuza 0: Director's Cut | 338084 | [338084-yakuza-0-directors-cut.json](./338084-yakuza-0-directors-cut.json) |
 | Yakuza 0: The Business Launch Edition | 194767 | [194767-yakuza-0-the-business-launch-edition.json](./194767-yakuza-0-the-business-launch-edition.json) |
-| Yakuza 1 Kiwami | 393096 | [393096-yakuza-1-kiwami.json](./393096-yakuza-1-kiwami.json) |
 | Yakuza 2 | 2060 | [2060-yakuza-2.json](./2060-yakuza-2.json) |
 | Yakuza 2 Restored | 349856 | [349856-yakuza-2-restored.json](./349856-yakuza-2-restored.json) |
 | Yakuza 20th Anniversary Edition | 375525 | [375525-yakuza-20th-anniversary-edition.json](./375525-yakuza-20th-anniversary-edition.json) |
@@ -553,7 +552,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yerba Mate Tycoon | 153755 | [153755-yerba-mate-tycoon.json](./153755-yerba-mate-tycoon.json) |
 | Yerevan Drive | 214551 | [214551-yerevan-drive.json](./214551-yerevan-drive.json) |
 | Yerr Out | 201401 | [201401-yerr-out.json](./201401-yerr-out.json) |
-| Yes | 393957 | [393957-yes.json](./393957-yes.json) |
 | Yes Brother | 163813 | [163813-yes-brother.json](./163813-yes-brother.json) |
 | Yes Comrade | 329176 | [329176-yes-comrade.json](./329176-yes-comrade.json) |
 | Yes My Lord | 199090 | [199090-yes-my-lord.json](./199090-yes-my-lord.json) |
@@ -1253,7 +1251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Have No Legs | 242831 | [242831-you-have-no-legs.json](./242831-you-have-no-legs.json) |
 | You Have No Time | 244854 | [244854-you-have-no-time.json](./244854-you-have-no-time.json) |
 | You Have One Shot | 390120 | [390120-you-have-one-shot.json](./390120-you-have-one-shot.json) |
-| You Have Reached the End | 393259 | [393259-you-have-reached-the-end.json](./393259-you-have-reached-the-end.json) |
 | You Have to Burn the Rope | 218417 | [218417-you-have-to-burn-the-rope.json](./218417-you-have-to-burn-the-rope.json) |
 | You Have to Burn the Rope | 64078 | [64078-you-have-to-burn-the-rope.json](./64078-you-have-to-burn-the-rope.json) |
 | You Have To Climb Out | 308350 | [308350-you-have-to-climb-out.json](./308350-you-have-to-climb-out.json) |
@@ -1273,7 +1270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Make the Game | 342878 | [342878-you-make-the-game.json](./342878-you-make-the-game.json) |
 | You Make The Game | 377138 | [377138-you-make-the-game.json](./377138-you-make-the-game.json) |
 | You May | 229709 | [229709-you-may.json](./229709-you-may.json) |
-| Yóu Mèng Zhèng: Dreamfarer | 394196 | [394196-you-meng-zheng-dreamfarer.json](./394196-you-meng-zheng-dreamfarer.json) |
 | You Must | 166604 | [166604-you-must.json](./166604-you-must.json) |
 | You Must be 18 or Older to Enter | 68466 | [68466-you-must-be-18-or-older-to-enter.json](./68466-you-must-be-18-or-older-to-enter.json) |
 | You Must Become A Lich | 248653 | [248653-you-must-become-a-lich.json](./248653-you-must-become-a-lich.json) |
@@ -1416,7 +1412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YoukaiMaki | 235370 | [235370-youkaimaki.json](./235370-youkaimaki.json) |
 | Youko to Anata | 66056 | [66056-youko-to-anata.json](./66056-youko-to-anata.json) |
 | Youkoso Jitsuryoku Shijoushugi no Kyoushitu he: Merge Puzzle Tokubetsu Shiken | 332680 | [332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json](./332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json) |
-| Yōulì: Yasashii Lìxiǎn | 394186 | [394186-youli-yasashii-lixian.json](./394186-youli-yasashii-lixian.json) |
 | Youlogic | 267784 | [267784-youlogic.json](./267784-youlogic.json) |
 | Youma Kourin | 219152 | [219152-youma-kourin.json](./219152-youma-kourin.json) |
 | Youmais | 64341 | [64341-youmais.json](./64341-youmais.json) |
@@ -1747,8 +1742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys X: Nordics - Summer Adventure | 291126 | [291126-ys-x-nordics-summer-adventure.json](./291126-ys-x-nordics-summer-adventure.json) |
 | Ys X: Nordics - The Pikkard Set | 291099 | [291099-ys-x-nordics-the-pikkard-set.json](./291099-ys-x-nordics-the-pikkard-set.json) |
 | Ys X: Proud Nordics | 326507 | [326507-ys-x-proud-nordics.json](./326507-ys-x-proud-nordics.json) |
-| Ys X: Proud Nordics - Balduq Mascot Set | 393070 | [393070-ys-x-proud-nordics-balduq-mascot-set.json](./393070-ys-x-proud-nordics-balduq-mascot-set.json) |
-| Ys X: Proud Nordics - Isle of Seiren Mascot Set | 393071 | [393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json](./393071-ys-x-proud-nordics-isle-of-seiren-mascot-set.json) |
 | Ys: Book I & II | 70166 | [70166-ys-book-i-and-ii.json](./70166-ys-book-i-and-ii.json) |
 | Ys: Memories of Celceta | 117495 | [117495-ys-memories-of-celceta.json](./117495-ys-memories-of-celceta.json) |
 | Ys: Memories of Celceta | 15457 | [15457-ys-memories-of-celceta.json](./15457-ys-memories-of-celceta.json) |
@@ -1888,8 +1881,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuckfu | 301137 | [301137-yuckfu.json](./301137-yuckfu.json) |
 | YuckFu! | 301141 | [301141-yuckfu.json](./301141-yuckfu.json) |
 | Yudashi Peril: Floraison | 254532 | [254532-yudashi-peril-floraison.json](./254532-yudashi-peril-floraison.json) |
-| Yuè Lán Chuánqí II: Zhòu Yìn Zú Chuánshuō | 394177 | [394177-yue-lan-chuanqi-ii-zhou-yin-zu-chuanshuo.json](./394177-yue-lan-chuanqi-ii-zhou-yin-zu-chuanshuo.json) |
-| Yuè Lán Chuánqí: Yì Jiè de Fǎngkè | 394179 | [394179-yue-lan-chuanqi-yi-jie-de-fangke.json](./394179-yue-lan-chuanqi-yi-jie-de-fangke.json) |
 | Yuèyálóu Fēngyún | 127172 | [127172-yueyalou-fengyun.json](./127172-yueyalou-fengyun.json) |
 | Yufo | 187891 | [187891-yufo.json](./187891-yufo.json) |
 | Yuganda Hibi no Saiko Horror: Imi ga Wakaru to Kowai Youkai Toshi Densetsu Mystery | 233931 | [233931-yuganda-hibi-no-saiko-horror-imi-ga-wakaru-to-kowai-youkai-toshi-densetsu-mystery.json](./233931-yuganda-hibi-no-saiko-horror-imi-ga-wakaru-to-kowai-youkai-toshi-densetsu-mystery.json) |
