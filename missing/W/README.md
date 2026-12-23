@@ -5331,6 +5331,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wiggle Wiggle Bush | 362863 | [362863-wiggle-wiggle-bush.json](./362863-wiggle-wiggle-bush.json) |
 | Wiggly Boy | 139424 | [139424-wiggly-boy.json](./139424-wiggly-boy.json) |
 | Wiggly Pig | 181757 | [181757-wiggly-pig.json](./181757-wiggly-pig.json) |
+| Wight Butterfly | 437905 | [437905-wight-butterfly.json](./437905-wight-butterfly.json) |
 | Wigmaker | 335985 | [335985-wigmaker.json](./335985-wigmaker.json) |
 | Wigmund | 123970 | [123970-wigmund.json](./123970-wigmund.json) |
 | Wii Chess | 5280 | [5280-wii-chess.json](./5280-wii-chess.json) |
@@ -7320,6 +7321,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WobblyStack for Arcore | 95762 | [95762-wobblystack-for-arcore.json](./95762-wobblystack-for-arcore.json) |
 | Wobbuffet's Puzzle Pack | 233984 | [233984-wobbuffets-puzzle-pack.json](./233984-wobbuffets-puzzle-pack.json) |
 | Wobolob Classic | 180477 | [180477-wobolob-classic.json](./180477-wobolob-classic.json) |
+| Wocheneinkauf | 437834 | [437834-wocheneinkauf.json](./437834-wocheneinkauf.json) |
 | Woden GP | 149111 | [149111-woden-gp.json](./149111-woden-gp.json) |
 | Wodopom | 315677 | [315677-wodopom.json](./315677-wodopom.json) |
 | Woe | 211577 | [211577-woe.json](./211577-woe.json) |
@@ -9278,6 +9280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worm Jazz | 139368 | [139368-worm-jazz.json](./139368-worm-jazz.json) |
 | Worm Nom Nom | 182978 | [182978-worm-nom-nom.json](./182978-worm-nom-nom.json) |
 | Worm Odyssey | 275914 | [275914-worm-odyssey.json](./275914-worm-odyssey.json) |
+| Worm Overworld | 437828 | [437828-worm-overworld.json](./437828-worm-overworld.json) |
 | Worm Run | 196173 | [196173-worm-run.json](./196173-worm-run.json) |
 | Worm Run | 63768 | [63768-worm-run.json](./63768-worm-run.json) |
 | Worm Runner | 207354 | [207354-worm-runner.json](./207354-worm-runner.json) |
