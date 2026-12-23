@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T18:35:55.728Z",
-  "total_soundtracks": 4363,
+  "generated_at": "2026-12-23T19:25:58.110Z",
+  "total_soundtracks": 4364,
   "games": [
     {
       "igdb_id": 292844,
@@ -7161,7 +7161,7 @@
         {
           "album_name": "BULK (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FDn29evDnWfugnUZyYm8I",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/bulk-original-video-game-soundtrack/6811419788",
           "album_link_url": ""
         }
       ]
@@ -41098,6 +41098,20 @@
           "album_name": "Sid Meier's Civilization VII (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/17m1NgqYE9s4b2MYAdu0hA",
           "apple_music_url": "https://music.apple.com/us/album/sid-meiers-civilization-vii-original-game-soundtrack/1791534011",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390472,
+      "game_name": "Sidyq",
+      "game_url": "https://ostdb.net/games/sidyq",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e06a8174d58de4d90b7809b3",
+      "albums": [
+        {
+          "album_name": "Sidyq (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6qM1scoAldB8l3otZiQWBI",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
