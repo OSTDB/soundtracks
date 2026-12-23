@@ -6946,6 +6946,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Makes for Painful Work | 353817 | [353817-it-makes-for-painful-work.json](./353817-it-makes-for-painful-work.json) |
 | It Mimics | 280104 | [280104-it-mimics.json](./280104-it-mimics.json) |
 | It Moves | 98215 | [98215-it-moves.json](./98215-it-moves.json) |
+| It Moves!: Build Your Own Robot | 437401 | [437401-it-moves-build-your-own-robot.json](./437401-it-moves-build-your-own-robot.json) |
 | It Only Gets Worse | 261015 | [261015-it-only-gets-worse.json](./261015-it-only-gets-worse.json) |
 | It Paints Me | 283531 | [283531-it-paints-me.json](./283531-it-paints-me.json) |
 | It Pays to Be a Winner | 122410 | [122410-it-pays-to-be-a-winner.json](./122410-it-pays-to-be-a-winner.json) |
