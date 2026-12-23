@@ -25883,7 +25883,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | To the Edge of the Sky | 102534 | [102534-to-the-edge-of-the-sky.json](./102534-to-the-edge-of-the-sky.json) |
 | To the Eds-treme | 315086 | [315086-to-the-eds-treme.json](./315086-to-the-eds-treme.json) |
 | To the End 2 | 174304 | [174304-to-the-end-2.json](./174304-to-the-end-2.json) |
-| To the End of Days | 391874 | [391874-to-the-end-of-days.json](./391874-to-the-end-of-days.json) |
 | To the End of the Way | 327432 | [327432-to-the-end-of-the-way.json](./327432-to-the-end-of-the-way.json) |
 | To the Finale. | 373713 | [373713-to-the-finale.json](./373713-to-the-finale.json) |
 | To The Flame | 288587 | [288587-to-the-flame.json](./288587-to-the-flame.json) |
@@ -26540,6 +26539,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toll Booth Simulator | 357260 | [357260-toll-booth-simulator.json](./357260-toll-booth-simulator.json) |
 | Tollan Survivors | 345205 | [345205-tollan-survivors.json](./345205-tollan-survivors.json) |
 | Tollan Worlds | 252805 | [252805-tollan-worlds.json](./252805-tollan-worlds.json) |
+| Tollwick | 436812 | [436812-tollwick.json](./436812-tollwick.json) |
 | Tolom | 346361 | [346361-tolom.json](./346361-tolom.json) |
 | Tölt | 350931 | [350931-tolt.json](./350931-tolt.json) |
 | Toltec and the Mysteries of the Secret Island | 111401 | [111401-toltec-and-the-mysteries-of-the-secret-island.json](./111401-toltec-and-the-mysteries-of-the-secret-island.json) |
@@ -30396,6 +30396,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: Frankenbahn: Stuttgart - Heilbronn Route Add-On | 434513 | [434513-train-sim-world-7-frankenbahn-stuttgart-heilbronn-route-add-on.json](./434513-train-sim-world-7-frankenbahn-stuttgart-heilbronn-route-add-on.json) |
 | Train Sim World 7: Freightliner BR Class 70 Add-On | 434300 | [434300-train-sim-world-7-freightliner-br-class-70-add-on.json](./434300-train-sim-world-7-freightliner-br-class-70-add-on.json) |
 | Train Sim World 7: Great British Railways Class 802 BMU Add-On | 434375 | [434375-train-sim-world-7-great-british-railways-class-802-bmu-add-on.json](./434375-train-sim-world-7-great-british-railways-class-802-bmu-add-on.json) |
+| Train Sim World 7: Great Western Express Remastered Route Add-On | 436808 | [436808-train-sim-world-7-great-western-express-remastered-route-add-on.json](./436808-train-sim-world-7-great-western-express-remastered-route-add-on.json) |
 | Train Sim World 7: GWR HST Farewell Pack | 434377 | [434377-train-sim-world-7-gwr-hst-farewell-pack.json](./434377-train-sim-world-7-gwr-hst-farewell-pack.json) |
 | Train Sim World 7: Hauptstrecke Hamburg - Lübeck Route Add-On | 436901 | [436901-train-sim-world-7-hauptstrecke-hamburg-lubeck-route-add-on.json](./436901-train-sim-world-7-hauptstrecke-hamburg-lubeck-route-add-on.json) |
 | Train Sim World 7: Hauptstrecke Munchen - Augsburg Route Add-On | 436888 | [436888-train-sim-world-7-hauptstrecke-munchen-augsburg-route-add-on.json](./436888-train-sim-world-7-hauptstrecke-munchen-augsburg-route-add-on.json) |
@@ -30428,6 +30429,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 7: Peninsula Corridor: MP36PH-3C Express Loco Add-On | 436878 | [436878-train-sim-world-7-peninsula-corridor-mp36ph-3c-express-loco-add-on.json](./436878-train-sim-world-7-peninsula-corridor-mp36ph-3c-express-loco-add-on.json) |
 | Train Sim World 7: Peninsula Corridor: San Francisco - San Jose Route Add-On | 436871 | [436871-train-sim-world-7-peninsula-corridor-san-francisco-san-jose-route-add-on.json](./436871-train-sim-world-7-peninsula-corridor-san-francisco-san-jose-route-add-on.json) |
 | Train Sim World 7: Pfälzische Ludwigsbahn: Mannheim - Kaiserslautern Route Add-On | 435005 | [435005-train-sim-world-7-pfalzische-ludwigsbahn-mannheim-kaiserslautern-route-add-on.json](./435005-train-sim-world-7-pfalzische-ludwigsbahn-mannheim-kaiserslautern-route-add-on.json) |
+| Train Sim World 7: Rapid Transit Route Add-On | 436810 | [436810-train-sim-world-7-rapid-transit-route-add-on.json](./436810-train-sim-world-7-rapid-transit-route-add-on.json) |
 | Train Sim World 7: RhB Anniversary Collection Add-On | 436909 | [436909-train-sim-world-7-rhb-anniversary-collection-add-on.json](./436909-train-sim-world-7-rhb-anniversary-collection-add-on.json) |
 | Train Sim World 7: Rhein-Ruhr Osten: Wuppertal - Hagen Route Add-On | 436873 | [436873-train-sim-world-7-rhein-ruhr-osten-wuppertal-hagen-route-add-on.json](./436873-train-sim-world-7-rhein-ruhr-osten-wuppertal-hagen-route-add-on.json) |
 | Train Sim World 7: Riviera Line: Exeter – Plymouth & Paignton Route Add-On | 434519 | [434519-train-sim-world-7-riviera-line-exeter-plymouth-and-paignton-route-add-on.json](./434519-train-sim-world-7-riviera-line-exeter-plymouth-and-paignton-route-add-on.json) |
