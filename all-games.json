@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T08:05:55.072Z",
-  "total_soundtracks": 4344,
+  "generated_at": "2026-12-23T09:45:55.271Z",
+  "total_soundtracks": 4345,
   "games": [
     {
       "igdb_id": 292844,
@@ -22203,6 +22203,20 @@
         {
           "album_name": "Home Invader (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3BfAJxeJXsEs9YfxfgOnKa",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392326,
+      "game_name": "Homestuck: Strife Project",
+      "game_url": "https://ostdb.net/games/homestuck-strife-project",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27383dee3d2bd8f56d833eebd71",
+      "albums": [
+        {
+          "album_name": "The Homestuck Strife Project Vol. 1 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5q2iYd1dA3IXyyBYLLJxit",
           "apple_music_url": "",
           "album_link_url": ""
         }
