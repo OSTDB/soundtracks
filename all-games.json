@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T11:15:57.383Z",
-  "total_soundtracks": 4354,
+  "generated_at": "2026-12-23T11:55:57.248Z",
+  "total_soundtracks": 4355,
   "games": [
     {
       "igdb_id": 292844,
@@ -18353,7 +18353,7 @@
         {
           "album_name": "Garden Ink Soundtrack (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4cpoeg3mwpaTG6qPV9W9Xv",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/garden-ink-soundtrack-original-game-soundtrack/6804427946",
           "album_link_url": ""
         }
       ]
@@ -25367,7 +25367,7 @@
         {
           "album_name": "Knock-Knock (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/49AvrLXG3WQr0Zrqz0HCEw",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/knock-knock-original-soundtrack/739504468",
           "album_link_url": ""
         }
       ]
@@ -41440,6 +41440,20 @@
           "album_name": "Skellboy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3G1ieYt7rKbFF9HPUWaKe5",
           "apple_music_url": "https://music.apple.com/us/album/skellboy-original-game-soundtrack/1746303308",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 391920,
+      "game_name": "Skills & Raids",
+      "game_url": "https://ostdb.net/games/skills-and-raids",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b20efbed358d3d7878455c58",
+      "albums": [
+        {
+          "album_name": "Skills & Raids (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/35GWZBEfF876KcH3Ga7Zyy",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
