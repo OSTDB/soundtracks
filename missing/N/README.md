@@ -6679,6 +6679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Node Math | 370712 | [370712-node-math.json](./370712-node-math.json) |
 | Node Mine | 434732 | [434732-node-mine.json](./434732-node-mine.json) |
 | Node RPG | 373008 | [373008-node-rpg.json](./373008-node-rpg.json) |
+| Node Wars | 437384 | [437384-node-wars.json](./437384-node-wars.json) |
 | Node: The Last Favor of the Antarii | 287726 | [287726-node-the-last-favor-of-the-antarii.json](./287726-node-the-last-favor-of-the-antarii.json) |
 | NodeBeat | 68921 | [68921-nodebeat.json](./68921-nodebeat.json) |
 | NodeLord | 262800 | [262800-nodelord.json](./262800-nodelord.json) |
@@ -6871,6 +6872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Non-Linear Text Quests: The Barbarian and the Subterranean Caves | 170713 | [170713-non-linear-text-quests-the-barbarian-and-the-subterranean-caves.json](./170713-non-linear-text-quests-the-barbarian-and-the-subterranean-caves.json) |
 | Non-Stop Raiders | 216982 | [216982-non-stop-raiders.json](./216982-non-stop-raiders.json) |
 | Non-Stop Space Probe | 237389 | [237389-non-stop-space-probe.json](./237389-non-stop-space-probe.json) |
+| Non-Stop! | 438186 | [438186-non-stop.json](./438186-non-stop.json) |
 | Non-violent Hero | 372369 | [372369-non-violent-hero.json](./372369-non-violent-hero.json) |
 | Non-Virtual Reality Games | 371033 | [371033-non-virtual-reality-games.json](./371033-non-virtual-reality-games.json) |
 | Non: The First Warp | 154315 | [154315-non-the-first-warp.json](./154315-non-the-first-warp.json) |
