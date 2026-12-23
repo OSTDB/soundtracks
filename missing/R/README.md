@@ -3090,6 +3090,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real Fishing Ace Pro : Wild Trophy Catch 3D | 103578 | [103578-real-fishing-ace-pro-wild-trophy-catch-3d.json](./103578-real-fishing-ace-pro-wild-trophy-catch-3d.json) |
 | Real Fishing Pro 3D | 93703 | [93703-real-fishing-pro-3d.json](./93703-real-fishing-pro-3d.json) |
 | Real Fishing VR | 115634 | [115634-real-fishing-vr.json](./115634-real-fishing-vr.json) |
+| Real Flag / Fake Flag | 438130 | [438130-real-flag-fake-flag.json](./438130-real-flag-fake-flag.json) |
 | Real Flight 9 | 138408 | [138408-real-flight-9.json](./138408-real-flight-9.json) |
 | Real Football | 174812 | [174812-real-football.json](./174812-real-football.json) |
 | Real Football 2012 | 63975 | [63975-real-football-2012.json](./63975-real-football-2012.json) |
@@ -4254,6 +4255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Sea Crossing | 40773 | [40773-red-sea-crossing.json](./40773-red-sea-crossing.json) |
 | Red Season | 381614 | [381614-red-season.json](./381614-red-season.json) |
 | Red Sector | 167486 | [167486-red-sector.json](./167486-red-sector.json) |
+| Red Sell 01 | 438166 | [438166-red-sell-01.json](./438166-red-sell-01.json) |
 | Red Series | 270665 | [270665-red-series.json](./270665-red-series.json) |
 | Red Shark | 54318 | [54318-red-shark.json](./54318-red-shark.json) |
 | Red Silhouette | 285939 | [285939-red-silhouette.json](./285939-red-silhouette.json) |
@@ -5160,6 +5162,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reloadian | 389223 | [389223-reloadian.json](./389223-reloadian.json) |
 | Relocation Simulator | 293122 | [293122-relocation-simulator.json](./293122-relocation-simulator.json) |
 | Relumine | 174277 | [174277-relumine.json](./174277-relumine.json) |
+| Reluxe | 438160 | [438160-reluxe.json](./438160-reluxe.json) |
 | Relyctum | 261439 | [261439-relyctum.json](./261439-relyctum.json) |
 | Rem | 225427 | [225427-rem.json](./225427-rem.json) |
 | REM Cycles | 171170 | [171170-rem-cycles.json](./171170-rem-cycles.json) |
@@ -6491,6 +6494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Retrograde Arena: Deathmatch Pack | 226967 | [226967-retrograde-arena-deathmatch-pack.json](./226967-retrograde-arena-deathmatch-pack.json) |
 | Retrogram | 197742 | [197742-retrogram.json](./197742-retrogram.json) |
 | RetroGunX | 55557 | [55557-retrogunx.json](./55557-retrogunx.json) |
+| RetroHub | 437978 | [437978-retrohub.json](./437978-retrohub.json) |
 | Retroid | 181176 | [181176-retroid.json](./181176-retroid.json) |
 | Retroid | 268414 | [268414-retroid.json](./268414-retroid.json) |
 | Retroid | 339005 | [339005-retroid.json](./339005-retroid.json) |
@@ -7491,6 +7495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ricochet Lost Worlds: Recharged | 79393 | [79393-ricochet-lost-worlds-recharged.json](./79393-ricochet-lost-worlds-recharged.json) |
 | Ricochet Ranger | 183626 | [183626-ricochet-ranger.json](./183626-ricochet-ranger.json) |
 | Ricochet Raven | 370668 | [370668-ricochet-raven.json](./370668-ricochet-raven.json) |
+| Ricochet Realms | 437992 | [437992-ricochet-realms.json](./437992-ricochet-realms.json) |
 | Ricochet Rodeo | 223419 | [223419-ricochet-rodeo.json](./223419-ricochet-rodeo.json) |
 | Ricochet Squad | 364403 | [364403-ricochet-squad.json](./364403-ricochet-squad.json) |
 | Ricochet Theory | 57736 | [57736-ricochet-theory.json](./57736-ricochet-theory.json) |
@@ -9796,6 +9801,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock on: A SongPop Adventure | 232090 | [232090-rock-on-a-songpop-adventure.json](./232090-rock-on-a-songpop-adventure.json) |
 | Rock On! Island | 318739 | [318739-rock-on-island.json](./318739-rock-on-island.json) |
 | Rock Painting Story | 102997 | [102997-rock-painting-story.json](./102997-rock-painting-story.json) |
+| Rock Paper Chase | 438150 | [438150-rock-paper-chase.json](./438150-rock-paper-chase.json) |
 | Rock Paper Clash | 364441 | [364441-rock-paper-clash.json](./364441-rock-paper-clash.json) |
 | Rock Paper Clicker | 191856 | [191856-rock-paper-clicker.json](./191856-rock-paper-clicker.json) |
 | Rock Paper Everything | 312010 | [312010-rock-paper-everything.json](./312010-rock-paper-everything.json) |
@@ -9811,6 +9817,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rock Paper Sock | 136739 | [136739-rock-paper-sock.json](./136739-rock-paper-sock.json) |
 | Rock Pit | 288108 | [288108-rock-pit.json](./288108-rock-pit.json) |
 | Rock Quest: A Rhythm Adventure | 346173 | [346173-rock-quest-a-rhythm-adventure.json](./346173-rock-quest-a-rhythm-adventure.json) |
+| Rock Racer Gold | 437951 | [437951-rock-racer-gold.json](./437951-rock-racer-gold.json) |
 | Rock Revolution | 210456 | [210456-rock-revolution.json](./210456-rock-revolution.json) |
 | Rock Revolution | 7164 | [7164-rock-revolution.json](./7164-rock-revolution.json) |
 | Rock Rock Rock | 326105 | [326105-rock-rock-rock.json](./326105-rock-rock-rock.json) |
