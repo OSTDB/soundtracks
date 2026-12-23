@@ -2787,6 +2787,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeonPlat Raw | 61949 | [61949-neonplat-raw.json](./61949-neonplat-raw.json) |
 | NeonPlat's Cosmic Adventure | 59825 | [59825-neonplats-cosmic-adventure.json](./59825-neonplats-cosmic-adventure.json) |
 | NeonPowerUp! | 267841 | [267841-neonpowerup.json](./267841-neonpowerup.json) |
+| Neonrise | 437840 | [437840-neonrise.json](./437840-neonrise.json) |
 | Neonscape | 251777 | [251777-neonscape.json](./251777-neonscape.json) |
 | Neonskip Super | 433480 | [433480-neonskip-super.json](./433480-neonskip-super.json) |
 | Neonsomnia | 257087 | [257087-neonsomnia.json](./257087-neonsomnia.json) |
