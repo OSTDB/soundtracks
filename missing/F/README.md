@@ -13510,7 +13510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frost Dragon in Wonder Land | 199633 | [199633-frost-dragon-in-wonder-land.json](./199633-frost-dragon-in-wonder-land.json) |
 | Frost Fairies | 82211 | [82211-frost-fairies.json](./82211-frost-fairies.json) |
 | Frost Heart | 193760 | [193760-frost-heart.json](./193760-frost-heart.json) |
-| Frost Loop | 391230 | [391230-frost-loop.json](./391230-frost-loop.json) |
 | Frost Survival VR | 319916 | [319916-frost-survival-vr.json](./319916-frost-survival-vr.json) |
 | Frost Survivors: Text Game | 318197 | [318197-frost-survivors-text-game.json](./318197-frost-survivors-text-game.json) |
 | Frost Vale | 389056 | [389056-frost-vale.json](./389056-frost-vale.json) |
