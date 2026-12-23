@@ -4001,7 +4001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Remains of Us | 256288 | [256288-what-remains-of-us.json](./256288-what-remains-of-us.json) |
 | What She Didn't Say | 62366 | [62366-what-she-didnt-say.json](./62366-what-she-didnt-say.json) |
 | What Should I Eat | 360853 | [360853-what-should-i-eat.json](./360853-what-should-i-eat.json) |
-| What Surrounds Us | 390367 | [390367-what-surrounds-us.json](./390367-what-surrounds-us.json) |
 | What the Bat?: Batty Goes to Battywood | 306932 | [306932-what-the-bat-batty-goes-to-battywood.json](./306932-what-the-bat-batty-goes-to-battywood.json) |
 | What the Block | 65327 | [65327-what-the-block.json](./65327-what-the-block.json) |
 | What the Box? | 23943 | [23943-what-the-box.json](./23943-what-the-box.json) |
