@@ -242,7 +242,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yami Protocol | 340635 | [340635-yami-protocol.json](./340635-yami-protocol.json) |
 | Yami wo Hashiru Yaiba no Kirameki | 376965 | [376965-yami-wo-hashiru-yaiba-no-kirameki.json](./376965-yami-wo-hashiru-yaiba-no-kirameki.json) |
 | Yami-iro no Maju | 242070 | [242070-yami-iro-no-maju.json](./242070-yami-iro-no-maju.json) |
-| Yamigatari: For3st | 391021 | [391021-yamigatari-for3st.json](./391021-yamigatari-for3st.json) |
 | Yamikko Troublemaker | 332752 | [332752-yamikko-troublemaker.json](./332752-yamikko-troublemaker.json) |
 | Yamikore Ryousangata Yamika no Collection: Dokitto Mune Kyun Jiraikei Yandere Joshi Rennai Galge | 233930 | [233930-yamikore-ryousangata-yamika-no-collection-dokitto-mune-kyun-jiraikei-yandere-joshi-rennai-galge.json](./233930-yamikore-ryousangata-yamika-no-collection-dokitto-mune-kyun-jiraikei-yandere-joshi-rennai-galge.json) |
 | Yaminabe Aries: Asu e no Chousenjou | 57913 | [57913-yaminabe-aries-asu-e-no-chousenjou.json](./57913-yaminabe-aries-asu-e-no-chousenjou.json) |
@@ -1199,12 +1198,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Do Not Exist | 349058 | [349058-you-do-not-exist.json](./349058-you-do-not-exist.json) |
 | You Do Voodoo | 294751 | [294751-you-do-voodoo.json](./294751-you-do-voodoo.json) |
 | You Doesn't Exist | 65826 | [65826-you-doesnt-exist.json](./65826-you-doesnt-exist.json) |
-| You Don't Belong Here | 391115 | [391115-you-dont-belong-here.json](./391115-you-dont-belong-here.json) |
 | You Don't Know Jack | 100072 | [100072-you-dont-know-jack.json](./100072-you-dont-know-jack.json) |
 | You Don't Know Jack | 144785 | [144785-you-dont-know-jack.json](./144785-you-dont-know-jack.json) |
 | You Don't Know Jack | 198993 | [198993-you-dont-know-jack.json](./198993-you-dont-know-jack.json) |
 | You Don't Know Jack | 5304 | [5304-you-dont-know-jack.json](./5304-you-dont-know-jack.json) |
-| You Don't Know Jack Presented by Masatoshi Hamada | 391562 | [391562-you-dont-know-jack-presented-by-masatoshi-hamada.json](./391562-you-dont-know-jack-presented-by-masatoshi-hamada.json) |
 | You Don't Know Jack Sports | 16786 | [16786-you-dont-know-jack-sports.json](./16786-you-dont-know-jack-sports.json) |
 | You Don't Know Jack Vol. 4: The Ride | 16784 | [16784-you-dont-know-jack-vol-4-the-ride.json](./16784-you-dont-know-jack-vol-4-the-ride.json) |
 | You Don't Know Jack: 5th Dementia | 73383 | [73383-you-dont-know-jack-5th-dementia.json](./73383-you-dont-know-jack-5th-dementia.json) |
@@ -1217,10 +1214,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Don't Know Jack: Question Pack | 144792 | [144792-you-dont-know-jack-question-pack.json](./144792-you-dont-know-jack-question-pack.json) |
 | You Don't Know Jack: The In-Your-Face (Book) Trivia Game | 297611 | [297611-you-dont-know-jack-the-in-your-face-book-trivia-game.json](./297611-you-dont-know-jack-the-in-your-face-book-trivia-game.json) |
 | You Don't Know Jack: The Irreverent Collection | 205803 | [205803-you-dont-know-jack-the-irreverent-collection.json](./205803-you-dont-know-jack-the-irreverent-collection.json) |
-| You Don't Know Jack: The NetShow | 391588 | [391588-you-dont-know-jack-the-netshow.json](./391588-you-dont-know-jack-the-netshow.json) |
 | You Don't Know Richard | 73253 | [73253-you-dont-know-richard.json](./73253-you-dont-know-richard.json) |
 | You Don't Know the Half of It: Fins of the Father | 180506 | [180506-you-dont-know-the-half-of-it-fins-of-the-father.json](./180506-you-dont-know-the-half-of-it-fins-of-the-father.json) |
-| You Donut Get It | 391223 | [391223-you-donut-get-it.json](./391223-you-donut-get-it.json) |
 | You Draw I Puzzle | 286770 | [286770-you-draw-i-puzzle.json](./286770-you-draw-i-puzzle.json) |
 | You Draw, I Guess | 278498 | [278498-you-draw-i-guess.json](./278498-you-draw-i-guess.json) |
 | You Experience 365 Days of Being a Girl in This Simulator Game | 98449 | [98449-you-experience-365-days-of-being-a-girl-in-this-simulator-game.json](./98449-you-experience-365-days-of-being-a-girl-in-this-simulator-game.json) |
@@ -1328,7 +1323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You-Realm | 138277 | [138277-you-realm.json](./138277-you-realm.json) |
 | You, A Man, and A Knife | 183245 | [183245-you-a-man-and-a-knife.json](./183245-you-a-man-and-a-knife.json) |
 | You, Calligrapher | 148448 | [148448-you-calligrapher.json](./148448-you-calligrapher.json) |
-| You, Error. | 390716 | [390716-you-error.json](./390716-you-error.json) |
 | You, Me and Empty Words | 150153 | [150153-you-me-and-empty-words.json](./150153-you-me-and-empty-words.json) |
 | You, Me, and the Cubes | 21114 | [21114-you-me-and-the-cubes.json](./21114-you-me-and-the-cubes.json) |
 | You, With Me: A Kinetic Novel | 90490 | [90490-you-with-me-a-kinetic-novel.json](./90490-you-with-me-a-kinetic-novel.json) |
