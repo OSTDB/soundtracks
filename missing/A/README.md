@@ -5711,6 +5711,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AI Doll Repairer | 370581 | [370581-ai-doll-repairer.json](./370581-ai-doll-repairer.json) |
 | AI Drone Simulator | 148603 | [148603-ai-drone-simulator.json](./148603-ai-drone-simulator.json) |
 | AI Dungeon | 203870 | [203870-ai-dungeon.json](./203870-ai-dungeon.json) |
+| AI Eternal Companion | 437957 | [437957-ai-eternal-companion.json](./437957-ai-eternal-companion.json) |
 | AI Fantasy | 293500 | [293500-ai-fantasy.json](./293500-ai-fantasy.json) |
 | AI Fightclub | 303890 | [303890-ai-fightclub.json](./303890-ai-fightclub.json) |
 | Ai ga Mie Hajimetara | 151840 | [151840-ai-ga-mie-hajimetara.json](./151840-ai-ga-mie-hajimetara.json) |
@@ -7983,6 +7984,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alive: New Journey | 28371 | [28371-alive-new-journey.json](./28371-alive-new-journey.json) |
 | Alive! Jigsaw | 94344 | [94344-alive-jigsaw.json](./94344-alive-jigsaw.json) |
 | Alive? Dead? | 105514 | [105514-alive-dead.json](./105514-alive-dead.json) |
+| aliveCAPTCHA | 437964 | [437964-alivecaptcha.json](./437964-alivecaptcha.json) |
 | AliveInVR | 52060 | [52060-aliveinvr.json](./52060-aliveinvr.json) |
 | AliveZ | 327925 | [327925-alivez.json](./327925-alivez.json) |
 | Aliya | 278728 | [278728-aliya.json](./278728-aliya.json) |
@@ -9609,6 +9611,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amigo Fishing | 93681 | [93681-amigo-fishing.json](./93681-amigo-fishing.json) |
 | Amigo pancho | 19498 | [19498-amigo-pancho.json](./19498-amigo-pancho.json) |
 | Amigo Pancho 2 | 331149 | [331149-amigo-pancho-2.json](./331149-amigo-pancho-2.json) |
+| Amigo Pancho 6: In Afghanistan | 437973 | [437973-amigo-pancho-6-in-afghanistan.json](./437973-amigo-pancho-6-in-afghanistan.json) |
+| Amigo Pancho 7 and Treasures of Tutankhamun | 437977 | [437977-amigo-pancho-7-and-treasures-of-tutankhamun.json](./437977-amigo-pancho-7-and-treasures-of-tutankhamun.json) |
+| Amigo Pancho 8: The Death Star | 437983 | [437983-amigo-pancho-8-the-death-star.json](./437983-amigo-pancho-8-the-death-star.json) |
 | Amigo VR | 28675 | [28675-amigo-vr.json](./28675-amigo-vr.json) |
 | Amigo: Kebab Simulator | 243141 | [243141-amigo-kebab-simulator.json](./243141-amigo-kebab-simulator.json) |
 | Amigo: The Broken Loop | 387789 | [387789-amigo-the-broken-loop.json](./387789-amigo-the-broken-loop.json) |
@@ -13356,8 +13361,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcade Archives 2: Bomb Jack Twin | 386175 | [386175-arcade-archives-2-bomb-jack-twin.json](./386175-arcade-archives-2-bomb-jack-twin.json) |
 | Arcade Archives 2: Chopper 1 | 364793 | [364793-arcade-archives-2-chopper-1.json](./364793-arcade-archives-2-chopper-1.json) |
 | Arcade Archives 2: Front Line | 434199 | [434199-arcade-archives-2-front-line.json](./434199-arcade-archives-2-front-line.json) |
+| Arcade Archives 2: Gaiapolis | 438148 | [438148-arcade-archives-2-gaiapolis.json](./438148-arcade-archives-2-gaiapolis.json) |
 | Arcade Archives 2: Galactic Warriors | 377686 | [377686-arcade-archives-2-galactic-warriors.json](./377686-arcade-archives-2-galactic-warriors.json) |
 | Arcade Archives 2: Gee Bee | 371415 | [371415-arcade-archives-2-gee-bee.json](./371415-arcade-archives-2-gee-bee.json) |
+| Arcade Archives 2: Guzzler | 438146 | [438146-arcade-archives-2-guzzler.json](./438146-arcade-archives-2-guzzler.json) |
 | Arcade Archives 2: Labyrinth Runner | 386906 | [386906-arcade-archives-2-labyrinth-runner.json](./386906-arcade-archives-2-labyrinth-runner.json) |
 | Arcade Archives 2: Mach Breakers | 365534 | [365534-arcade-archives-2-mach-breakers.json](./365534-arcade-archives-2-mach-breakers.json) |
 | Arcade Archives 2: Mega Zone | 390481 | [390481-arcade-archives-2-mega-zone.json](./390481-arcade-archives-2-mega-zone.json) |
@@ -16150,6 +16157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashbourne | 32570 | [32570-ashbourne.json](./32570-ashbourne.json) |
 | Ashcroft | 265822 | [265822-ashcroft.json](./265822-ashcroft.json) |
 | Ashcrown | 236051 | [236051-ashcrown.json](./236051-ashcrown.json) |
+| AshEden | 438145 | [438145-asheden.json](./438145-asheden.json) |
 | Ashen Arrows | 211413 | [211413-ashen-arrows.json](./211413-ashen-arrows.json) |
 | Ashen Bonds | 435852 | [435852-ashen-bonds.json](./435852-ashen-bonds.json) |
 | Ashen Daughter | 349929 | [349929-ashen-daughter.json](./349929-ashen-daughter.json) |
