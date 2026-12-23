@@ -824,7 +824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XI Sai Jumbo | 165156 | [165156-xi-sai-jumbo.json](./165156-xi-sai-jumbo.json) |
 | Xī Yóujì | 64043 | [64043-xi-youji.json](./64043-xi-youji.json) |
 | Xi-Portal | 302333 | [302333-xi-portal.json](./302333-xi-portal.json) |
-| Xià Chán: Repent Too Late | 394212 | [394212-xia-chan-repent-too-late.json](./394212-xia-chan-repent-too-late.json) |
 | Xia-Xia | 9745 | [9745-xia-xia.json](./9745-xia-xia.json) |
 | Xiákè Yīngxióng Zhuán | 86019 | [86019-xiake-yingxiong-zhuan.json](./86019-xiake-yingxiong-zhuan.json) |
 | Xialuo: Kill All Flowers | 284613 | [284613-xialuo-kill-all-flowers.json](./284613-xialuo-kill-all-flowers.json) |
@@ -938,12 +937,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Jam 2017 | 271230 | [271230-xmas-jam-2017.json](./271230-xmas-jam-2017.json) |
 | Xmas Lemmings | 213867 | [213867-xmas-lemmings.json](./213867-xmas-lemmings.json) |
 | Xmas Lemmings | 70466 | [70466-xmas-lemmings.json](./70466-xmas-lemmings.json) |
-| Xmas Presents | 393452 | [393452-xmas-presents.json](./393452-xmas-presents.json) |
 | Xmas Problem | 376515 | [376515-xmas-problem.json](./376515-xmas-problem.json) |
 | Xmas Puzzle | 62036 | [62036-xmas-puzzle.json](./62036-xmas-puzzle.json) |
 | Xmas Santa Mad Sleigh Run | 232082 | [232082-xmas-santa-mad-sleigh-run.json](./232082-xmas-santa-mad-sleigh-run.json) |
 | Xmas Shooting: Scramble!! | 26594 | [26594-xmas-shooting-scramble.json](./26594-xmas-shooting-scramble.json) |
-| Xmas Surprise | 393706 | [393706-xmas-surprise.json](./393706-xmas-surprise.json) |
 | Xmas Survivors | 382876 | [382876-xmas-survivors.json](./382876-xmas-survivors.json) |
 | XMas Toy Merge | 279982 | [279982-xmas-toy-merge.json](./279982-xmas-toy-merge.json) |
 | Xmas Tripeaks | 95661 | [95661-xmas-tripeaks.json](./95661-xmas-tripeaks.json) |
