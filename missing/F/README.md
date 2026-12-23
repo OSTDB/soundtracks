@@ -3575,6 +3575,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fates Forever | 19247 | [19247-fates-forever.json](./19247-fates-forever.json) |
 | Fates of Ort | 112857 | [112857-fates-of-ort.json](./112857-fates-of-ort.json) |
 | Fates: Determination | 224823 | [224823-fates-determination.json](./224823-fates-determination.json) |
+| FateTrigger | 437262 | [437262-fatetrigger.json](./437262-fatetrigger.json) |
 | Fateweaver: Smash or Pass | 238598 | [238598-fateweaver-smash-or-pass.json](./238598-fateweaver-smash-or-pass.json) |
 | Fateweaver: The Alchemist's Quandary | 236930 | [236930-fateweaver-the-alchemists-quandary.json](./236930-fateweaver-the-alchemists-quandary.json) |
 | Fathammer Classics Pack | 70439 | [70439-fathammer-classics-pack.json](./70439-fathammer-classics-pack.json) |
@@ -4170,6 +4171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Femdom Waifu: Boot Fetish Pack | 280403 | [280403-femdom-waifu-boot-fetish-pack.json](./280403-femdom-waifu-boot-fetish-pack.json) |
 | Femdom Wife Game: Zoe | 367045 | [367045-femdom-wife-game-zoe.json](./367045-femdom-wife-game-zoe.json) |
 | FemDomination 2 | 286504 | [286504-femdomination-2.json](./286504-femdomination-2.json) |
+| Femidko Puzzle: Toddler 2+ | 437264 | [437264-femidko-puzzle-toddler-2.json](./437264-femidko-puzzle-toddler-2.json) |
 | Feminist Confessional | 176401 | [176401-feminist-confessional.json](./176401-feminist-confessional.json) |
 | Feminize Me! | 185683 | [185683-feminize-me.json](./185683-feminize-me.json) |
 | Femme | 181745 | [181745-femme.json](./181745-femme.json) |
@@ -8591,6 +8593,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flipside | 344616 | [344616-flipside.json](./344616-flipside.json) |
 | Flipside | 373597 | [373597-flipside.json](./373597-flipside.json) |
 | FlipSide | 92079 | [92079-flipside.json](./92079-flipside.json) |
+| Flipside '86 | 437344 | [437344-flipside-86.json](./437344-flipside-86.json) |
 | Flipsies | 434279 | [434279-flipsies.json](./434279-flipsies.json) |
 | Flipster | 209455 | [209455-flipster.json](./209455-flipster.json) |
 | Flipstown | 192843 | [192843-flipstown.json](./192843-flipstown.json) |
@@ -8825,6 +8828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Florida Survivor | 362173 | [362173-florida-survivor.json](./362173-florida-survivor.json) |
 | Floridale Man: The Joy of Chaos | 310855 | [310855-floridale-man-the-joy-of-chaos.json](./310855-floridale-man-the-joy-of-chaos.json) |
 | Florifer | 240307 | [240307-florifer.json](./240307-florifer.json) |
+| Florist Bar: Floristry Simulator | 437343 | [437343-florist-bar-floristry-simulator.json](./437343-florist-bar-floristry-simulator.json) |
 | Florist Business Simulator | 311215 | [311215-florist-business-simulator.json](./311215-florist-business-simulator.json) |
 | Florist Shop | 44070 | [44070-florist-shop.json](./44070-florist-shop.json) |
 | Floristry | 68956 | [68956-floristry.json](./68956-floristry.json) |
@@ -10000,6 +10004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Footballer of the Year | 41005 | [41005-footballer-of-the-year.json](./41005-footballer-of-the-year.json) |
 | Footballer of the Year 2 | 41004 | [41004-footballer-of-the-year-2.json](./41004-footballer-of-the-year-2.json) |
 | FootballTeam | 153801 | [153801-footballteam.json](./153801-footballteam.json) |
+| Footbik | 437258 | [437258-footbik.json](./437258-footbik.json) |
 | FootCareer Ult | 311910 | [311910-footcareer-ult.json](./311910-footcareer-ult.json) |
 | FootGoal! Tiki Taka | 147921 | [147921-footgoal-tiki-taka.json](./147921-footgoal-tiki-taka.json) |
 | Footgun: Underground | 226468 | [226468-footgun-underground.json](./226468-footgun-underground.json) |
@@ -11682,6 +11687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fourzy | 158870 | [158870-fourzy.json](./158870-fourzy.json) |
 | Foviki Empieria | 258636 | [258636-foviki-empieria.json](./258636-foviki-empieria.json) |
 | Fovos VR | 29907 | [29907-fovos-vr.json](./29907-fovos-vr.json) |
+| Fowl Brawl: When Chickens Fly | 437362 | [437362-fowl-brawl-when-chickens-fly.json](./437362-fowl-brawl-when-chickens-fly.json) |
 | Fowl Damage | 271874 | [271874-fowl-damage.json](./271874-fowl-damage.json) |
 | Fowl Goods | 181411 | [181411-fowl-goods.json](./181411-fowl-goods.json) |
 | Fowl Magic | 121543 | [121543-fowl-magic.json](./121543-fowl-magic.json) |
@@ -14332,6 +14338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fungoids: Steam Version | 93613 | [93613-fungoids-steam-version.json](./93613-fungoids-steam-version.json) |
 | Fungus | 13852 | [13852-fungus.json](./13852-fungus.json) |
 | Fungus and Delicacies | 342513 | [342513-fungus-and-delicacies.json](./342513-fungus-and-delicacies.json) |
+| Fungus Co. | 437367 | [437367-fungus-co.json](./437367-fungus-co.json) |
 | Fungus Reaper | 248882 | [248882-fungus-reaper.json](./248882-fungus-reaper.json) |
 | Fungus World | 344020 | [344020-fungus-world.json](./344020-fungus-world.json) |
 | Funguys Swarm | 332851 | [332851-funguys-swarm.json](./332851-funguys-swarm.json) |
