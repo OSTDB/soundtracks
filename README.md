@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,363" src="https://img.shields.io/badge/soundtracks-4%2C363-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,857" src="https://img.shields.io/badge/games-3%2C857-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 340,046" src="https://img.shields.io/badge/missing-340%2C046-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 339,078" src="https://img.shields.io/badge/missing-339%2C078-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bulk"><img src="https://i.scdn.co/image/ab67616d0000b273d1f072ff9c73d1b48d589bdb" width="120" height="120" alt="" /></a><br /><sub><b>Bulk</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/void-reaver"><img src="https://i.scdn.co/image/ab67616d0000b2739f81aba7fe3d1868295f8e1e" width="120" height="120" alt="" /></a><br /><sub><b>Void Reaver</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tied-to-the-beat"><img src="https://i.scdn.co/image/ab67616d0000b2738a397914ba4f12dff8f57b4b" width="120" height="120" alt="" /></a><br /><sub><b>Tied to the Beat</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/frost-loop"><img src="https://i.scdn.co/image/ab67616d0000b273174ee55d748bc243d63bc3b5" width="120" height="120" alt="" /></a><br /><sub><b>Frost Loop</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/plush-parade"><img src="https://i.scdn.co/image/ab67616d0000b27304b3ee7266e7b1f24fb623d7" width="120" height="120" alt="" /></a><br /><sub><b>Plush Parade</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/p-pan"><img src="https://i.scdn.co/image/ab67616d0000b27387c8f970ef90520fec2ec5be" width="120" height="120" alt="" /></a><br /><sub><b>P-Pan</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fortune-fragments"><img src="https://i.scdn.co/image/ab67616d0000b2736ef3d9c484ae848c4430d48f" width="120" height="120" alt="" /></a><br /><sub><b>Fortune Fragments</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/to-the-end-of-days"><img src="https://i.scdn.co/image/ab67616d0000b2730676d7c35d52058fb9f9aaee" width="120" height="120" alt="" /></a><br /><sub><b>To the End of Days</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/skills-and-raids"><img src="https://i.scdn.co/image/ab67616d0000b273b20efbed358d3d7878455c58" width="120" height="120" alt="" /></a><br /><sub><b>Skills &amp; Raids</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/garden-ink"><img src="https://i.scdn.co/image/ab67616d0000b273ea8c3e152600942c41bb13fa" width="120" height="120" alt="" /></a><br /><sub><b>Garden Ink</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/knock-knock"><img src="https://i.scdn.co/image/ab67616d0000b273857f017c404b9b64a064fd27" width="120" height="120" alt="" /></a><br /><sub><b>Knock Knock!</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/uktena-64"><img src="https://i.scdn.co/image/ab67616d0000b2733ffada97a2aafadb6c231e1c" width="120" height="120" alt="" /></a><br /><sub><b>Uktena 64</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/drft"><img src="https://i.scdn.co/image/ab67616d0000b273ff5aa20c737fb665229410e5" width="120" height="120" alt="" /></a><br /><sub><b>Drft</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/atomcraft"><img src="https://i.scdn.co/image/ab67616d0000b2732b1310e3fbe5047f49d1de1e" width="120" height="120" alt="" /></a><br /><sub><b>Atomcraft</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/zombie-assault-resurgence"><img src="https://i.scdn.co/image/ab67616d0000b273dea8f0cd2fbcc9d7da1eb047" width="120" height="120" alt="" /></a><br /><sub><b>Zombie Assault: Resurgence</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starship-crafter"><img src="https://i.scdn.co/image/ab67616d0000b273255db499615603c279c1761f" width="120" height="120" alt="" /></a><br /><sub><b>Starship Crafter</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hurling-herman"><img src="https://i.scdn.co/image/ab67616d0000b2730ce0cccecd6c0f1ea0c4b982" width="120" height="120" alt="" /></a><br /><sub><b>Hurling Herman</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/second-saga"><img src="https://i.scdn.co/image/ab67616d0000b273c8c0cf769ab4e2347abd1c79" width="120" height="120" alt="" /></a><br /><sub><b>Second Saga</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (340,046 games).
+More in **[missing/](missing/README.md)** (339,078 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,363 soundtracks &middot; last updated 2026-12-23T18:35:49.772Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,363 soundtracks &middot; last updated 2026-12-23T18:41:05.247Z</sub>
