@@ -2360,6 +2360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vile Halicarnassus | 386086 | [386086-vile-halicarnassus.json](./386086-vile-halicarnassus.json) |
 | Vile Matter | 126997 | [126997-vile-matter.json](./126997-vile-matter.json) |
 | Vile: Exhumed | 320741 | [320741-vile-exhumed.json](./320741-vile-exhumed.json) |
+| Villa Bigote | 437356 | [437356-villa-bigote.json](./437356-villa-bigote.json) |
 | Villa de la Muerte | 264473 | [264473-villa-de-la-muerte.json](./264473-villa-de-la-muerte.json) |
 | Villa Escape | 272874 | [272874-villa-escape.json](./272874-villa-escape.json) |
 | Villa No. 1 | 358229 | [358229-villa-no-1.json](./358229-villa-no-1.json) |
