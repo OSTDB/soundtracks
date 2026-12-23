@@ -4886,6 +4886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terrestrial | 311826 | [311826-terrestrial.json](./311826-terrestrial.json) |
 | Terri-Fried | 135074 | [135074-terri-fried.json](./135074-terri-fried.json) |
 | Terrianis | 269759 | [269759-terrianis.json](./269759-terrianis.json) |
+| Terriball | 438125 | [438125-terriball.json](./438125-terriball.json) |
 | Terrible Clicking Game | 215391 | [215391-terrible-clicking-game.json](./215391-terrible-clicking-game.json) |
 | Terrible Life Expectancy | 352386 | [352386-terrible-life-expectancy.json](./352386-terrible-life-expectancy.json) |
 | Terrible Teeth | 167156 | [167156-terrible-teeth.json](./167156-terrible-teeth.json) |
@@ -9165,6 +9166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dungeon of Naheulbeuk: The Amulet of Chaos - Splat Jaypak's Arenas | 226522 | [226522-the-dungeon-of-naheulbeuk-the-amulet-of-chaos-splat-jaypaks-arenas.json](./226522-the-dungeon-of-naheulbeuk-the-amulet-of-chaos-splat-jaypaks-arenas.json) |
 | The Dungeon Of Naheulbeuk: The Amulet Of Chaos - Ultimate Edition | 159705 | [159705-the-dungeon-of-naheulbeuk-the-amulet-of-chaos-ultimate-edition.json](./159705-the-dungeon-of-naheulbeuk-the-amulet-of-chaos-ultimate-edition.json) |
 | The Dungeon Paradox | 114806 | [114806-the-dungeon-paradox.json](./114806-the-dungeon-paradox.json) |
+| The Dungeon Pits | 438142 | [438142-the-dungeon-pits.json](./438142-the-dungeon-pits.json) |
 | The Dungeon Power | 44204 | [44204-the-dungeon-power.json](./44204-the-dungeon-power.json) |
 | The Dungeon Revealed | 171248 | [171248-the-dungeon-revealed.json](./171248-the-dungeon-revealed.json) |
 | The Dungeon Rules | 231114 | [231114-the-dungeon-rules.json](./231114-the-dungeon-rules.json) |
@@ -12745,6 +12747,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Defense | 195393 | [195393-the-last-defense.json](./195393-the-last-defense.json) |
 | The Last Defense TD | 194971 | [194971-the-last-defense-td.json](./194971-the-last-defense-td.json) |
 | The Last Defense! | 154264 | [154264-the-last-defense.json](./154264-the-last-defense.json) |
+| The Last Delivery | 438151 | [438151-the-last-delivery.json](./438151-the-last-delivery.json) |
 | The Last Delivery Man on Earth | 374593 | [374593-the-last-delivery-man-on-earth.json](./374593-the-last-delivery-man-on-earth.json) |
 | The Last Delivery: Nightmare Courier | 380066 | [380066-the-last-delivery-nightmare-courier.json](./380066-the-last-delivery-nightmare-courier.json) |
 | The Last Departure | 388691 | [388691-the-last-departure.json](./388691-the-last-departure.json) |
@@ -13660,6 +13663,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend of Zelda: Whomp's Fortress | 299484 | [299484-the-legend-of-zelda-whomps-fortress.json](./299484-the-legend-of-zelda-whomps-fortress.json) |
 | The Legend of Zelda: Winter Solstice | 254478 | [254478-the-legend-of-zelda-winter-solstice.json](./254478-the-legend-of-zelda-winter-solstice.json) |
 | The Legend of Zelda: Zelda's Eternal Youth | 268684 | [268684-the-legend-of-zelda-zeldas-eternal-youth.json](./268684-the-legend-of-zelda-zeldas-eternal-youth.json) |
+| The Legend of ZeldAAA: OcarinAAA of Time | 437976 | [437976-the-legend-of-zeldaaa-ocarinaaa-of-time.json](./437976-the-legend-of-zeldaaa-ocarinaaa-of-time.json) |
 | The Legend of Zeldo: Lonk's Awakening DX | 282982 | [282982-the-legend-of-zeldo-lonks-awakening-dx.json](./282982-the-legend-of-zeldo-lonks-awakening-dx.json) |
 | The Legend Returns | 347030 | [347030-the-legend-returns.json](./347030-the-legend-returns.json) |
 | The Legend: A University Story | 33797 | [33797-the-legend-a-university-story.json](./33797-the-legend-a-university-story.json) |
@@ -13990,6 +13994,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Looming Madness | 270841 | [270841-the-looming-madness.json](./270841-the-looming-madness.json) |
 | The Loop | 170528 | [170528-the-loop.json](./170528-the-loop.json) |
 | The Loop VR | 97919 | [97919-the-loop-vr.json](./97919-the-loop-vr.json) |
+| The Looper | 437984 | [437984-the-looper.json](./437984-the-looper.json) |
 | The Loopholes Chronicles | 124185 | [124185-the-loopholes-chronicles.json](./124185-the-loopholes-chronicles.json) |
 | The Loopler | 377087 | [377087-the-loopler.json](./377087-the-loopler.json) |
 | The Looter | 126817 | [126817-the-looter.json](./126817-the-looter.json) |
@@ -15672,6 +15677,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Pale Deep | 349740 | [349740-the-pale-deep.json](./349740-the-pale-deep.json) |
 | The Pale Man | 232547 | [232547-the-pale-man.json](./232547-the-pale-man.json) |
 | The Pale Piper | 335503 | [335503-the-pale-piper.json](./335503-the-pale-piper.json) |
+| The Pale Place | 438131 | [438131-the-pale-place.json](./438131-the-pale-place.json) |
 | The Pall | 434532 | [434532-the-pall.json](./434532-the-pall.json) |
 | The Palms | 137850 | [137850-the-palms.json](./137850-the-palms.json) |
 | The Pancake Paradox | 339013 | [339013-the-pancake-paradox.json](./339013-the-pancake-paradox.json) |
@@ -19738,6 +19744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Viking Way | 158610 | [158610-the-viking-way.json](./158610-the-viking-way.json) |
 | The Viking's Games: Madness Fight | 214683 | [214683-the-vikings-games-madness-fight.json](./214683-the-vikings-games-madness-fight.json) |
 | The Vikings | 37188 | [37188-the-vikings.json](./37188-the-vikings.json) |
+| The Vile Dungeon of Cairnmoor | 438172 | [438172-the-vile-dungeon-of-cairnmoor.json](./438172-the-vile-dungeon-of-cairnmoor.json) |
 | The Villa of Pain | 272925 | [272925-the-villa-of-pain.json](./272925-the-villa-of-pain.json) |
 | The Villa: Allison's Diary | 89639 | [89639-the-villa-allisons-diary.json](./89639-the-villa-allisons-diary.json) |
 | The Village | 152571 | [152571-the-village.json](./152571-the-village.json) |
@@ -32908,6 +32915,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Triage | 228341 | [228341-triage.json](./228341-triage.json) |
 | Triage | 353861 | [353861-triage.json](./353861-triage.json) |
 | Trial | 229402 | [229402-trial.json](./229402-trial.json) |
+| Trial 46-B | 438179 | [438179-trial-46-b.json](./438179-trial-46-b.json) |
 | Trial and Terror | 126915 | [126915-trial-and-terror.json](./126915-trial-and-terror.json) |
 | Trial by Magic | 2502 | [2502-trial-by-magic.json](./2502-trial-by-magic.json) |
 | Trial By Magic | 376809 | [376809-trial-by-magic.json](./376809-trial-by-magic.json) |
