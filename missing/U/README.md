@@ -352,7 +352,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ukrainian Fight Drone Simulator | 306326 | [306326-ukrainian-fight-drone-simulator.json](./306326-ukrainian-fight-drone-simulator.json) |
 | Ukrainian Ninja | 36021 | [36021-ukrainian-ninja.json](./36021-ukrainian-ninja.json) |
 | Ukrainian Shield: Iraq | 337388 | [337388-ukrainian-shield-iraq.json](./337388-ukrainian-shield-iraq.json) |
-| Ukrainian Warfare: Gostomel Heroes | 391787 | [391787-ukrainian-warfare-gostomel-heroes.json](./391787-ukrainian-warfare-gostomel-heroes.json) |
 | Ukrainien Agent | 207682 | [207682-ukrainien-agent.json](./207682-ukrainien-agent.json) |
 | Uktena | 150596 | [150596-uktena.json](./150596-uktena.json) |
 | Ukubata Tei no Roku Tengu | 221039 | [221039-ukubata-tei-no-roku-tengu.json](./221039-ukubata-tei-no-roku-tengu.json) |
@@ -506,7 +505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Civil War Battles: Robert E. Lee vs. Ulysses S. Grant | 69057 | [69057-ultimate-civil-war-battles-robert-e-lee-vs-ulysses-s-grant.json](./69057-ultimate-civil-war-battles-robert-e-lee-vs-ulysses-s-grant.json) |
 | Ultimate Coaster X | 115536 | [115536-ultimate-coaster-x.json](./115536-ultimate-coaster-x.json) |
 | Ultimate Combat Fighting | 323317 | [323317-ultimate-combat-fighting.json](./323317-ultimate-combat-fighting.json) |
-| Ultimate Control Machine | 391429 | [391429-ultimate-control-machine.json](./391429-ultimate-control-machine.json) |
 | Ultimate Crab Battle | 388102 | [388102-ultimate-crab-battle.json](./388102-ultimate-crab-battle.json) |
 | Ultimate Custom Night | 103629 | [103629-ultimate-custom-night.json](./103629-ultimate-custom-night.json) |
 | Ultimate Custom Night | 265919 | [265919-ultimate-custom-night.json](./265919-ultimate-custom-night.json) |
@@ -612,7 +610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimate Incremental Resource | 365960 | [365960-ultimate-incremental-resource.json](./365960-ultimate-incremental-resource.json) |
 | Ultimate Indie Racing | 306651 | [306651-ultimate-indie-racing.json](./306651-ultimate-indie-racing.json) |
 | Ultimate Jan Ken Pon | 22033 | [22033-ultimate-jan-ken-pon.json](./22033-ultimate-jan-ken-pon.json) |
-| Ultimate Janitor Simulator | 390866 | [390866-ultimate-janitor-simulator.json](./390866-ultimate-janitor-simulator.json) |
 | Ultimate Jazz Jackrabbit Doom | 196004 | [196004-ultimate-jazz-jackrabbit-doom.json](./196004-ultimate-jazz-jackrabbit-doom.json) |
 | Ultimate Jello Party | 306922 | [306922-ultimate-jello-party.json](./306922-ultimate-jello-party.json) |
 | Ultimate Jewel | 242209 | [242209-ultimate-jewel.json](./242209-ultimate-jewel.json) |
@@ -997,7 +994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultra-Gene Code | 115569 | [115569-ultra-gene-code.json](./115569-ultra-gene-code.json) |
 | Ultra-Quiz | 93145 | [93145-ultra-quiz.json](./93145-ultra-quiz.json) |
 | Ultra-Ultra Doggy Trainer!! | 368599 | [368599-ultra-ultra-doggy-trainer.json](./368599-ultra-ultra-doggy-trainer.json) |
-| Ultra0 | 391033 | [391033-ultra0.json](./391033-ultra0.json) |
 | Ultraball | 170897 | [170897-ultraball.json](./170897-ultraball.json) |
 | Ultraball | 79104 | [79104-ultraball.json](./79104-ultraball.json) |
 | Ultraball | 82318 | [82318-ultraball.json](./82318-ultraball.json) |
@@ -1306,7 +1302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | UN:Me | 381080 | [381080-un-me.json](./381080-un-me.json) |
 | Un/Fragment | 289925 | [289925-un-fragment.json](./289925-un-fragment.json) |
 | Una ad Astra | 330086 | [330086-una-ad-astra.json](./330086-una-ad-astra.json) |
-| Una noche en órbita | 391669 | [391669-una-noche-en-orbita.json](./391669-una-noche-en-orbita.json) |
 | Una noche sin nombre | 314510 | [314510-una-noche-sin-nombre.json](./314510-una-noche-sin-nombre.json) |
 | Una Raíz Para Mí | 327562 | [327562-una-raiz-para-mi.json](./327562-una-raiz-para-mi.json) |
 | Unable | 229403 | [229403-unable.json](./229403-unable.json) |
@@ -1754,7 +1749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Under the Rain | 180043 | [180043-under-the-rain.json](./180043-under-the-rain.json) |
 | Under the Rainbow: Prologue | 129010 | [129010-under-the-rainbow-prologue.json](./129010-under-the-rainbow-prologue.json) |
 | Under the Red Sky | 358253 | [358253-under-the-red-sky.json](./358253-under-the-red-sky.json) |
-| Under the River | 391026 | [391026-under-the-river.json](./391026-under-the-river.json) |
 | Under the Sand | 117364 | [117364-under-the-sand.json](./117364-under-the-sand.json) |
 | Under the Sea | 166877 | [166877-under-the-sea.json](./166877-under-the-sea.json) |
 | Under the Sea: A Hidden World of Wonders | 330222 | [330222-under-the-sea-a-hidden-world-of-wonders.json](./330222-under-the-sea-a-hidden-world-of-wonders.json) |
@@ -3058,7 +3052,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Until Lights Out | 217059 | [217059-until-lights-out.json](./217059-until-lights-out.json) |
 | Until Midnight Pastry Shop | 437307 | [437307-until-midnight-pastry-shop.json](./437307-until-midnight-pastry-shop.json) |
 | Until None Remain | 345765 | [345765-until-none-remain.json](./345765-until-none-remain.json) |
-| Until North Ends | 391385 | [391385-until-north-ends.json](./391385-until-north-ends.json) |
 | Until Oblivion | 309908 | [309908-until-oblivion.json](./309908-until-oblivion.json) |
 | Until September | 120047 | [120047-until-september.json](./120047-until-september.json) |
 | Until Sunset | 155917 | [155917-until-sunset.json](./155917-until-sunset.json) |
@@ -3080,7 +3073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled | 186022 | [186022-untitled.json](./186022-untitled.json) |
 | Untitled | 218540 | [218540-untitled.json](./218540-untitled.json) |
 | Untitled 007 First Light Sequel | 436475 | [436475-untitled-007-first-light-sequel.json](./436475-untitled-007-first-light-sequel.json) |
-| Untitled Automation Game | 391639 | [391639-untitled-automation-game.json](./391639-untitled-automation-game.json) |
 | Untitled Automaton Survival Game | 109947 | [109947-untitled-automaton-survival-game.json](./109947-untitled-automaton-survival-game.json) |
 | Untitled Black Panther Game | 256091 | [256091-untitled-black-panther-game.json](./256091-untitled-black-panther-game.json) |
 | Untitled Block Platformer | 218384 | [218384-untitled-block-platformer.json](./218384-untitled-block-platformer.json) |
@@ -3144,7 +3136,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untold Legends: Dark Kingdom | 7476 | [7476-untold-legends-dark-kingdom.json](./7476-untold-legends-dark-kingdom.json) |
 | Untold Legends: The Warrior's Code | 23006 | [23006-untold-legends-the-warriors-code.json](./23006-untold-legends-the-warriors-code.json) |
 | Untold Love Stories | 240135 | [240135-untold-love-stories.json](./240135-untold-love-stories.json) |
-| Untold Memories: Potter's Field | 391311 | [391311-untold-memories-potters-field.json](./391311-untold-memories-potters-field.json) |
 | Untold Riches | 59673 | [59673-untold-riches.json](./59673-untold-riches.json) |
 | Untold Secrets: Lost in Time | 206608 | [206608-untold-secrets-lost-in-time.json](./206608-untold-secrets-lost-in-time.json) |
 | Untold Stories 1: Goliath | 355054 | [355054-untold-stories-1-goliath.json](./355054-untold-stories-1-goliath.json) |
@@ -3488,7 +3479,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Urban Flow: Gold Edition | 237755 | [237755-urban-flow-gold-edition.json](./237755-urban-flow-gold-edition.json) |
 | Urban Flow: GOTY Edition | 278653 | [278653-urban-flow-goty-edition.json](./278653-urban-flow-goty-edition.json) |
 | Urban Flow: Grand Edition | 313215 | [313215-urban-flow-grand-edition.json](./313215-urban-flow-grand-edition.json) |
-| Urban Flow: Hero's Edition | 390908 | [390908-urban-flow-heros-edition.json](./390908-urban-flow-heros-edition.json) |
 | Urban Flow: London Extended Edition | 222049 | [222049-urban-flow-london-extended-edition.json](./222049-urban-flow-london-extended-edition.json) |
 | Urban Flow: London Rules | 237925 | [237925-urban-flow-london-rules.json](./237925-urban-flow-london-rules.json) |
 | Urban Flow: Mega Edition | 328807 | [328807-urban-flow-mega-edition.json](./328807-urban-flow-mega-edition.json) |
