@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T05:05:55.155Z",
-  "total_soundtracks": 4341,
+  "generated_at": "2026-12-23T05:15:55.872Z",
+  "total_soundtracks": 4342,
   "games": [
     {
       "igdb_id": 292844,
@@ -45798,6 +45798,20 @@
           "album_name": "Tainted Grail: Conquest — Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2AtZwBG5vQsDLgnEOfKX2w",
           "apple_music_url": "https://music.apple.com/us/album/tainted-grail-conquest-original-soundtrack/1589112603",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393250,
+      "game_name": "Takeover 2",
+      "game_url": "https://ostdb.net/games/takeover-2",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e7fe08a73d345b5c30298087",
+      "albums": [
+        {
+          "album_name": "Takeover 2 (Original Soundtrack) Steam Demo",
+          "spotify_url": "https://open.spotify.com/album/4y0hQa1QfZct6qbtdmF0Dq",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
