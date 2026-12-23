@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T22:16:08.644Z",
-  "total_soundtracks": 4376,
+  "generated_at": "2026-12-23T22:26:26.927Z",
+  "total_soundtracks": 4382,
   "games": [
     {
       "igdb_id": 292844,
@@ -668,6 +668,20 @@
           "album_name": "Absolum (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/23MImNdwzkpltH0gf111eJ",
           "apple_music_url": "https://music.apple.com/us/album/absolum-original-game-soundtrack/1842885298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 388778,
+      "game_name": "Absølve",
+      "game_url": "https://ostdb.net/games/abs-lve",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/66/89/1466896f-d289-bef1-d73a-acce85e49514/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "ABSØLVE (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/abs%C3%B8lve-original-game-soundtrack/1873099590",
           "album_link_url": ""
         }
       ]
@@ -10347,6 +10361,20 @@
       ]
     },
     {
+      "igdb_id": 388451,
+      "game_name": "Culdcept Begins",
+      "game_url": "https://ostdb.net/games/culdcept-begins",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c38c3575aa13dfee955f2cc8",
+      "albums": [
+        {
+          "album_name": "Culdcept BEGINS Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/28XF5OuoeACYgxaQ10euzX",
+          "apple_music_url": "https://music.apple.com/us/album/culdcept-begins-original-soundtrack/6810921627",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 165351,
       "game_name": "Cult of the Lamb",
       "game_url": "https://ostdb.net/games/cult-of-the-lamb",
@@ -14422,6 +14450,20 @@
           "album_name": "Edge of Nowhere (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7v3DXLQ7w0KGi2FGmd0QTM",
           "apple_music_url": "https://music.apple.com/us/album/edge-of-nowhere-original-game-soundtrack/1239572156",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 388431,
+      "game_name": "eFootball Kick-Off!",
+      "game_url": "https://ostdb.net/games/efootball-kick-off",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739ff8c4d186ec4b1189bb487a",
+      "albums": [
+        {
+          "album_name": "eFootball™ Kick-Off! (ORIGINAL SOUNDTRACK)",
+          "spotify_url": "https://open.spotify.com/album/25ujpVlaVq27Huld6qXq4R",
+          "apple_music_url": "https://music.apple.com/us/album/efootball-kick-off-original-soundtrack/6770491255",
           "album_link_url": ""
         }
       ]
@@ -25555,6 +25597,20 @@
       ]
     },
     {
+      "igdb_id": 388439,
+      "game_name": "Kyoto Xanadu: The Blooming Phantom",
+      "game_url": "https://ostdb.net/games/kyoto-xanadu-the-blooming-phantom",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/5a/22/dd5a2271-2570-9628-0b5b-7deeda10d215/NW10103700_KyoXana-OST_3000.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Kyoto Xanadu -the Blooming Phantom- Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/kyoto-xanadu-the-blooming-phantom-original-soundtrack/6833887893",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 424457,
       "game_name": "Kyoumei",
       "game_url": "https://ostdb.net/games/kyoumei",
@@ -32453,6 +32509,20 @@
       ]
     },
     {
+      "igdb_id": 388364,
+      "game_name": "Number Dungeon",
+      "game_url": "https://ostdb.net/games/number-dungeon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27327722d221cf9dba77217f002",
+      "albums": [
+        {
+          "album_name": "Number Dungeon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Q7pxbaLzYv95GANt1ywgr",
+          "apple_music_url": "https://music.apple.com/us/album/number-dungeon-original-game-soundtrack/1875047217",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 118757,
       "game_name": "Nuts",
       "game_url": "https://ostdb.net/games/nuts",
@@ -38054,6 +38124,20 @@
           "album_name": "Resonance: A Plague Tale Legacy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5gTB1Myqlxb2tbRJVW7Ayx",
           "apple_music_url": "https://music.apple.com/us/album/resonance-a-plague-tale-legacy-original-game-soundtrack/6793270478?l=cs",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 388784,
+      "game_name": "Resultare",
+      "game_url": "https://ostdb.net/games/resultare",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c96fdb2ca5da5da06c107e25",
+      "albums": [
+        {
+          "album_name": "Resultare (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/463z5OKfZYESsbhdPE6nso",
+          "apple_music_url": "https://music.apple.com/us/album/resultare-original-game-soundtrack-ep/1882478232",
           "album_link_url": ""
         }
       ]
