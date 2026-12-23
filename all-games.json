@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T22:26:26.927Z",
-  "total_soundtracks": 4382,
+  "generated_at": "2026-12-23T23:36:07.453Z",
+  "total_soundtracks": 4386,
   "games": [
     {
       "igdb_id": 292844,
@@ -13035,6 +13035,20 @@
       ]
     },
     {
+      "igdb_id": 387546,
+      "game_name": "Don't Go Up There",
+      "game_url": "https://ostdb.net/games/dont-go-up-there",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/c2/50/8ec25025-c100-5b1d-86df-ad48b695c2f0/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Don't Go Up There (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dont-go-up-there-original-game-soundtrack/1876084752",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 29302,
       "game_name": "Don't Look Back",
       "game_url": "https://ostdb.net/games/dont-look-back",
@@ -19163,6 +19177,20 @@
       ]
     },
     {
+      "igdb_id": 387835,
+      "game_name": "Give Up the Ghost",
+      "game_url": "https://ostdb.net/games/give-up-the-ghost",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733c61ddab784e63591fc85ffc",
+      "albums": [
+        {
+          "album_name": "Give Up The Ghost (Original Game Soundtrack) Preview Edition - EP",
+          "spotify_url": "https://open.spotify.com/album/3UpCjI31io8YWxyqxhfZgh",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 53079,
       "game_name": "Gladiabots",
       "game_url": "https://ostdb.net/games/gladiabots",
@@ -20424,6 +20452,20 @@
           "album_name": "GUILTY GEAR 2 -OVERTURE- Original Soundtrack Vol.2",
           "spotify_url": "https://open.spotify.com/album/4b8AdtfUZTeEYiNjYhukgZ",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 387828,
+      "game_name": "Gum Squad",
+      "game_url": "https://ostdb.net/games/gum-squad",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ce965ceb315b1b7f8d123e1b",
+      "albums": [
+        {
+          "album_name": "Gum Squad (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7JDJeFuPz1pxkmAqXMCB4b",
+          "apple_music_url": "https://music.apple.com/us/album/gum-squad-original-game-soundtrack/1892088101",
           "album_link_url": ""
         }
       ]
@@ -53670,6 +53712,20 @@
           "album_name": "Vengeful Guardian: Moonrider (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4hbfZuoqN4b2rexeXWYbl2",
           "apple_music_url": "https://music.apple.com/us/album/vengeful-guardian-moonrider-original-game-soundtrack/1672028456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 387672,
+      "game_name": "Venison County",
+      "game_url": "https://ostdb.net/games/venison-county",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737c39ac477ca0f92e13fc8452",
+      "albums": [
+        {
+          "album_name": "Venison County (Soundtrack, Vol. 1)",
+          "spotify_url": "https://open.spotify.com/album/2irQmgJTuCJ2XfCdPRyW09",
+          "apple_music_url": "https://music.apple.com/us/album/venison-county-soundtrack-vol-1/6819833182",
           "album_link_url": ""
         }
       ]
