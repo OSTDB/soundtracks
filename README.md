@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,343" src="https://img.shields.io/badge/soundtracks-4%2C343-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,837" src="https://img.shields.io/badge/games-3%2C837-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 341,783" src="https://img.shields.io/badge/missing-341%2C783-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 340,847" src="https://img.shields.io/badge/missing-340%2C847-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crepe-master"><img src="https://i.scdn.co/image/ab67616d0000b273e5e47d798cd502b35c222bbf" width="120" height="120" alt="" /></a><br /><sub><b>Crepe Master!</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/remothered-red-nuns-legacy"><img src="https://i.scdn.co/image/ab67616d0000b273ee9c93cf263aee0d579bf7da" width="120" height="120" alt="" /></a><br /><sub><b>Remothered: Red Nun's Legacy</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rat-king"><img src="https://i.scdn.co/image/ab67616d0000b273df823ec2e5d50a4bae4f9351" width="120" height="120" alt="" /></a><br /><sub><b>Rat King</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/harvest-reaper"><img src="https://i.scdn.co/image/ab67616d0000b2736d6ae2ccec1d6ba12d6a0662" width="120" height="120" alt="" /></a><br /><sub><b>Harvest Reaper</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/step-theater"><img src="https://i.scdn.co/image/ab67616d0000b2730ddb2403cba7c37ac035439e" width="120" height="120" alt="" /></a><br /><sub><b>Step Theater</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lured-in"><img src="https://i.scdn.co/image/ab67616d0000b2738527598828f198f36ceea27f" width="120" height="120" alt="" /></a><br /><sub><b>Lured In</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warhammer-40-000-rogue-trader-the-infinite-museion"><img src="https://i.scdn.co/image/ab67616d0000b2731d83a0f7efc94e68ee978824" width="120" height="120" alt="" /></a><br /><sub><b>Warhammer 40,000: Rogue Trader - The Infinite Museion</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/takeover-2"><img src="https://i.scdn.co/image/ab67616d0000b273e7fe08a73d345b5c30298087" width="120" height="120" alt="" /></a><br /><sub><b>Takeover 2</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/health-audit-simulator"><img src="https://i.scdn.co/image/ab67616d0000b273a0bd6d90976251b8577004f7" width="120" height="120" alt="" /></a><br /><sub><b>Health Audit Simulator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/furry-master-slutbunnies"><img src="https://i.scdn.co/image/ab67616d0000b273e4708d026af1953da447b898" width="120" height="120" alt="" /></a><br /><sub><b>Furry Master: Slutbunnies</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/maid-cafe-simulator"><img src="https://i.scdn.co/image/ab67616d0000b2734be4c9256e9ef2ab92904ce4" width="120" height="120" alt="" /></a><br /><sub><b>Maid Cafe Simulator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kingdom-hearts"><img src="https://i.scdn.co/image/ab67616d0000b2731171e1c3999edf37c33aa19c" width="120" height="120" alt="" /></a><br /><sub><b>Kingdom Hearts</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/azimuth"><img src="https://i.scdn.co/image/ab67616d0000b273f678012ac5993ee95816c43d" width="120" height="120" alt="" /></a><br /><sub><b>Azimuth</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/keyboard-warrior"><img src="https://i.scdn.co/image/ab67616d0000b2739e00a5318c14ccdf42650e5c" width="120" height="120" alt="" /></a><br /><sub><b>Keyboard Warrior</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/antlers"><img src="https://i.scdn.co/image/ab67616d0000b273e85dde754bfe0e5c5974d44f" width="120" height="120" alt="" /></a><br /><sub><b>Antlers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/payday-aces-high"><img src="https://i.scdn.co/image/ab67616d0000b27344ba63bc7de006ce8faeab68" width="120" height="120" alt="" /></a><br /><sub><b>Payday: Aces High</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/run-shiba-run"><img src="https://i.scdn.co/image/ab67616d0000b2733fa3d88eaa574c7b4762b877" width="120" height="120" alt="" /></a><br /><sub><b>Run Shiba Run!</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/echobreaker"><img src="https://i.scdn.co/image/ab67616d0000b273c4934260db190b9bac0f538d" width="120" height="120" alt="" /></a><br /><sub><b>Echobreaker</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/luhors-memory"><img src="https://i.scdn.co/image/ab67616d0000b273aeaeed7e437c7dcd3477cdfe" width="120" height="120" alt="" /></a><br /><sub><b>Luhor's Memory</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bussy-master-count-fuckulas-cum-castle"><img src="https://i.scdn.co/image/ab67616d0000b273209b694711e7234ebb4c5fdb" width="120" height="120" alt="" /></a><br /><sub><b>Bussy Master: Count Fuckula's Cum Castle</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/erebound"><img src="https://i.scdn.co/image/ab67616d0000b27318660d94e523d0e1231cb820" width="120" height="120" alt="" /></a><br /><sub><b>Erebound</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/peak-rhythm"><img src="https://i.scdn.co/image/ab67616d0000b273cd71e4bace3925b0139ea184" width="120" height="120" alt="" /></a><br /><sub><b>Peak Rhythm</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cozy-game-restoration"><img src="https://i.scdn.co/image/ab67616d0000b2735ff0030e5745f937b734e86e" width="120" height="120" alt="" /></a><br /><sub><b>Cozy Game Restoration</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearthstone"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/e1/59/a5e159cd-27f4-2aec-4ff5-4d40f27adc2c/196388484195_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Hearthstone</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (341,783 games).
+More in **[missing/](missing/README.md)** (340,847 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,343 soundtracks &middot; last updated 2026-12-23T06:25:49.047Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,343 soundtracks &middot; last updated 2026-12-23T06:41:15.293Z</sub>
