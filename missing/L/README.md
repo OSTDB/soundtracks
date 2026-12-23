@@ -10186,7 +10186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luggage Lane | 314474 | [314474-luggage-lane.json](./314474-luggage-lane.json) |
 | Luggage Retrieval Officer | 242147 | [242147-luggage-retrieval-officer.json](./242147-luggage-retrieval-officer.json) |
 | Lugh World | 267171 | [267171-lugh-world.json](./267171-lugh-world.json) |
-| Luhor's Memory | 393748 | [393748-luhors-memory.json](./393748-luhors-memory.json) |
 | Luigi & Spaghetti | 94408 | [94408-luigi-and-spaghetti.json](./94408-luigi-and-spaghetti.json) |
 | Luigi and the Christmas Quest | 229321 | [229321-luigi-and-the-christmas-quest.json](./229321-luigi-and-the-christmas-quest.json) |
 | Luigi and the Forest Ruins Rebooted: Green Comet | 350869 | [350869-luigi-and-the-forest-ruins-rebooted-green-comet.json](./350869-luigi-and-the-forest-ruins-rebooted-green-comet.json) |
