@@ -30,7 +30,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YAB! Baseball | 93407 | [93407-yab-baseball.json](./93407-yab-baseball.json) |
 | Yabai Girls: Ballet Beauty | 388065 | [388065-yabai-girls-ballet-beauty.json](./388065-yabai-girls-ballet-beauty.json) |
 | Yabai Girls: Elegant Egyptian | 356985 | [356985-yabai-girls-elegant-egyptian.json](./356985-yabai-girls-elegant-egyptian.json) |
-| Yabai Girls: Fairy Love | 395213 | [395213-yabai-girls-fairy-love.json](./395213-yabai-girls-fairy-love.json) |
 | Yabai Girls: Graceful Girlfriend | 345983 | [345983-yabai-girls-graceful-girlfriend.json](./345983-yabai-girls-graceful-girlfriend.json) |
 | Yabai Girls: Heavenly Homemaker | 385065 | [385065-yabai-girls-heavenly-homemaker.json](./385065-yabai-girls-heavenly-homemaker.json) |
 | Yabai Girls: Hot Hiker | 365549 | [365549-yabai-girls-hot-hiker.json](./365549-yabai-girls-hot-hiker.json) |
@@ -98,7 +97,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yaken Rodem | 333543 | [333543-yaken-rodem.json](./333543-yaken-rodem.json) |
 | Yakimochi Stream | 373023 | [373023-yakimochi-stream.json](./373023-yakimochi-stream.json) |
 | Yakiniku Bugyou | 65769 | [65769-yakiniku-bugyou.json](./65769-yakiniku-bugyou.json) |
-| Yakiniku Bugyou Bonfire! | 394685 | [394685-yakiniku-bugyou-bonfire.json](./394685-yakiniku-bugyou-bonfire.json) |
 | Yakiniku Simulatior | 203886 | [203886-yakiniku-simulatior.json](./203886-yakiniku-simulatior.json) |
 | Yakitate!! Japan | 124154 | [124154-yakitate-japan.json](./124154-yakitate-japan.json) |
 | Yakitori Musume: Sugo Ude Hanjouki | 376529 | [376529-yakitori-musume-sugo-ude-hanjouki.json](./376529-yakitori-musume-sugo-ude-hanjouki.json) |
@@ -502,7 +500,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeetus | 276582 | [276582-yeetus.json](./276582-yeetus.json) |
 | YeGung | 306238 | [306238-yegung.json](./306238-yegung.json) |
 | Yeh Yeh Tennis | 58519 | [58519-yeh-yeh-tennis.json](./58519-yeh-yeh-tennis.json) |
-| YEKO | 394811 | [394811-yeko.json](./394811-yeko.json) |
 | Yelaxot | 59065 | [59065-yelaxot.json](./59065-yelaxot.json) |
 | Yello Adventures | 242571 | [242571-yello-adventures.json](./242571-yello-adventures.json) |
 | Yello Bandana | 55418 | [55418-yello-bandana.json](./55418-yello-bandana.json) |
@@ -579,7 +576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yes! PreCure 5 GoGo! Zenin ShuuGO! Dream Festival | 124149 | [124149-yes-precure-5-gogo-zenin-shuugo-dream-festival.json](./124149-yes-precure-5-gogo-zenin-shuugo-dream-festival.json) |
 | Yes! PreCure 5 GoGo!: LoveLove Hiragana Lesson | 327604 | [327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json](./327604-yes-precure-5-gogo-lovelove-hiragana-lesson.json) |
 | Yes! PreCure 5: Asonde Oboeyou Hiragana! | 327605 | [327605-yes-precure-5-asonde-oboeyou-hiragana.json](./327605-yes-precure-5-asonde-oboeyou-hiragana.json) |
-| Yèsè zhī xià, Shàonǚ yǔ Wūnǚ | 394991 | [394991-yese-zhi-xia-shaonu-yu-wunu.json](./394991-yese-zhi-xia-shaonu-yu-wunu.json) |
 | Yesterday | 7647 | [7647-yesterday.json](./7647-yesterday.json) |
 | Yesterday | 81188 | [81188-yesterday.json](./81188-yesterday.json) |
 | Yesterday the D-Gate | 165497 | [165497-yesterday-the-d-gate.json](./165497-yesterday-the-d-gate.json) |
@@ -604,7 +600,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yet Another Hentai Puzzle: PTSD | 245846 | [245846-yet-another-hentai-puzzle-ptsd.json](./245846-yet-another-hentai-puzzle-ptsd.json) |
 | Yet Another Hero Legend | 118988 | [118988-yet-another-hero-legend.json](./118988-yet-another-hero-legend.json) |
 | Yet Another Hero Story | 120105 | [120105-yet-another-hero-story.json](./120105-yet-another-hero-story.json) |
-| Yet Another Jumping Game | 395082 | [395082-yet-another-jumping-game.json](./395082-yet-another-jumping-game.json) |
 | Yet Another Killing Game | 329407 | [329407-yet-another-killing-game.json](./329407-yet-another-killing-game.json) |
 | Yet Another Krappy Shooter | 281533 | [281533-yet-another-krappy-shooter.json](./281533-yet-another-krappy-shooter.json) |
 | Yet Another Level | 120447 | [120447-yet-another-level.json](./120447-yet-another-level.json) |
@@ -1070,7 +1065,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoshi's Woolly World: Special Edition | 51141 | [51141-yoshis-woolly-world-special-edition.json](./51141-yoshis-woolly-world-special-edition.json) |
 | Yoshida Gakuen Senki | 240065 | [240065-yoshida-gakuen-senki.json](./240065-yoshida-gakuen-senki.json) |
 | Yoshida Koumuten | 265650 | [265650-yoshida-koumuten.json](./265650-yoshida-koumuten.json) |
-| Yoshiko, Go to Your Relatives' House! | 394434 | [394434-yoshiko-go-to-your-relatives-house.json](./394434-yoshiko-go-to-your-relatives-house.json) |
 | Yoshima: Hentai Simulator | 326304 | [326304-yoshima-hentai-simulator.json](./326304-yoshima-hentai-simulator.json) |
 | Yoshima: Hentai Simulator - Horny Summer DLC | 360297 | [360297-yoshima-hentai-simulator-horny-summer-dlc.json](./360297-yoshima-hentai-simulator-horny-summer-dlc.json) |
 | Yoshimi Yahtzee | 202039 | [202039-yoshimi-yahtzee.json](./202039-yoshimi-yahtzee.json) |
@@ -1464,7 +1458,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youngblood: Search and Destroy | 202395 | [202395-youngblood-search-and-destroy.json](./202395-youngblood-search-and-destroy.json) |
 | Youniverse | 337761 | [337761-youniverse.json](./337761-youniverse.json) |
 | Your Adventure | 174036 | [174036-your-adventure.json](./174036-your-adventure.json) |
-| Your AI Slop Bores Me | 394609 | [394609-your-ai-slop-bores-me.json](./394609-your-ai-slop-bores-me.json) |
 | Your Amazing T-Gotchi! | 140429 | [140429-your-amazing-t-gotchi.json](./140429-your-amazing-t-gotchi.json) |
 | Your Android | 329644 | [329644-your-android.json](./329644-your-android.json) |
 | Your Anime Waifu | 368080 | [368080-your-anime-waifu.json](./368080-your-anime-waifu.json) |
@@ -2083,10 +2076,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumeiri | 186553 | [186553-yumeiri.json](./186553-yumeiri.json) |
 | Yumeiro Cast | 57271 | [57271-yumeiro-cast.json](./57271-yumeiro-cast.json) |
 | Yumeiro Cast: Take a Curtain Call | 315365 | [315365-yumeiro-cast-take-a-curtain-call.json](./315365-yumeiro-cast-take-a-curtain-call.json) |
-| Yumeiro Patisserie: My Sweets Cooking | 394778 | [394778-yumeiro-patisserie-my-sweets-cooking.json](./394778-yumeiro-patisserie-my-sweets-cooking.json) |
 | Yumemi Melancholy | 222994 | [222994-yumemi-melancholy.json](./222994-yumemi-melancholy.json) |
 | Yumemidori Nostalgia | 147272 | [147272-yumemidori-nostalgia.json](./147272-yumemidori-nostalgia.json) |
-| Yumemiru Kairou | 395293 | [395293-yumemiru-kairou.json](./395293-yumemiru-kairou.json) |
 | Yumemiru Pyon-pyon Land | 206442 | [206442-yumemiru-pyon-pyon-land.json](./206442-yumemiru-pyon-pyon-land.json) |
 | Yumemiru Sepia | 383609 | [383609-yumemiru-sepia.json](./383609-yumemiru-sepia.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
