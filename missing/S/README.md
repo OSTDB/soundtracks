@@ -2564,6 +2564,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Save the Date | 313845 | [313845-save-the-date.json](./313845-save-the-date.json) |
 | Save the Date | 44123 | [44123-save-the-date.json](./44123-save-the-date.json) |
 | Save The Deal | 263378 | [263378-save-the-deal.json](./263378-save-the-deal.json) |
+| Save the Dino's World | 437353 | [437353-save-the-dinos-world.json](./437353-save-the-dinos-world.json) |
 | Save the Dinos | 206660 | [206660-save-the-dinos.json](./206660-save-the-dinos.json) |
 | Save the Dodos: Special Edition | 53577 | [53577-save-the-dodos-special-edition.json](./53577-save-the-dodos-special-edition.json) |
 | Save The Dog | 243981 | [243981-save-the-dog.json](./243981-save-the-dog.json) |
@@ -5761,6 +5762,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Send | 133672 | [133672-send.json](./133672-send.json) |
 | Send In The Vampires | 386344 | [386344-send-in-the-vampires.json](./386344-send-in-the-vampires.json) |
 | Send It: The Game | 277833 | [277833-send-it-the-game.json](./277833-send-it-the-game.json) |
+| Send More Squires | 437268 | [437268-send-more-squires.json](./437268-send-more-squires.json) |
 | Send the Egg | 212550 | [212550-send-the-egg.json](./212550-send-the-egg.json) |
 | Send them to the sky | 130227 | [130227-send-them-to-the-sky.json](./130227-send-them-to-the-sky.json) |
 | Send You a Link | 229654 | [229654-send-you-a-link.json](./229654-send-you-a-link.json) |
@@ -14835,6 +14837,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slingshot Fun Collection | 386213 | [386213-slingshot-fun-collection.json](./386213-slingshot-fun-collection.json) |
 | Slingshot Hero VR | 50546 | [50546-slingshot-hero-vr.json](./50546-slingshot-hero-vr.json) |
 | Slingshot hunter | 53618 | [53618-slingshot-hunter.json](./53618-slingshot-hunter.json) |
+| Slingshot Junkyard | 437365 | [437365-slingshot-junkyard.json](./437365-slingshot-junkyard.json) |
 | Slingshot Pilot | 373208 | [373208-slingshot-pilot.json](./373208-slingshot-pilot.json) |
 | Slingshot Protocol | 260572 | [260572-slingshot-protocol.json](./260572-slingshot-protocol.json) |
 | Slingshot Puzzle | 43112 | [43112-slingshot-puzzle.json](./43112-slingshot-puzzle.json) |
@@ -25701,6 +25704,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Crusader | 15566 | [15566-star-crusader.json](./15566-star-crusader.json) |
 | Star Crystal Episode 1: Mertactor - The Volentine Gambit | 25982 | [25982-star-crystal-episode-1-mertactor-the-volentine-gambit.json](./25982-star-crystal-episode-1-mertactor-the-volentine-gambit.json) |
 | Star Crystal Warriors Go! | 278908 | [278908-star-crystal-warriors-go.json](./278908-star-crystal-warriors-go.json) |
+| Star Cube | 437252 | [437252-star-cube.json](./437252-star-cube.json) |
 | Star Cycle | 312900 | [312900-star-cycle.json](./312900-star-cycle.json) |
 | Star Daemon | 112309 | [112309-star-daemon.json](./112309-star-daemon.json) |
 | Star Darlings | 360009 | [360009-star-darlings.json](./360009-star-darlings.json) |
@@ -28663,6 +28667,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stick Warfare: Blood Strike | 240543 | [240543-stick-warfare-blood-strike.json](./240543-stick-warfare-blood-strike.json) |
 | Stick With It | 137747 | [137747-stick-with-it.json](./137747-stick-with-it.json) |
 | Stick With It | 366557 | [366557-stick-with-it.json](./366557-stick-with-it.json) |
+| Stickbit | 437347 | [437347-stickbit.json](./437347-stickbit.json) |
 | Stickbound | 269342 | [269342-stickbound.json](./269342-stickbound.json) |
 | Stickcross Classic | 390470 | [390470-stickcross-classic.json](./390470-stickcross-classic.json) |
 | StickDodgeVR | 51573 | [51573-stickdodgevr.json](./51573-stickdodgevr.json) |
@@ -33375,6 +33380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Galaxy Ball | 219579 | [219579-super-galaxy-ball.json](./219579-super-galaxy-ball.json) |
 | Super Galaxy Ball: Skin Pack 1 | 263069 | [263069-super-galaxy-ball-skin-pack-1.json](./263069-super-galaxy-ball-skin-pack-1.json) |
 | Super Galaxy Boy | 54867 | [54867-super-galaxy-boy.json](./54867-super-galaxy-boy.json) |
+| Super Galaxy Defenders | 437351 | [437351-super-galaxy-defenders.json](./437351-super-galaxy-defenders.json) |
 | Super Galaxy Ranger Luna | 327983 | [327983-super-galaxy-ranger-luna.json](./327983-super-galaxy-ranger-luna.json) |
 | Super Galaxy Squadron EX | 17991 | [17991-super-galaxy-squadron-ex.json](./17991-super-galaxy-squadron-ex.json) |
 | Super Galaxy Squadron EX Turbo | 27738 | [27738-super-galaxy-squadron-ex-turbo.json](./27738-super-galaxy-squadron-ex-turbo.json) |
@@ -38948,6 +38954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SystemCrash92 | 249505 | [249505-systemcrash92.json](./249505-systemcrash92.json) |
 | Systemic War | 365202 | [365202-systemic-war.json](./365202-systemic-war.json) |
 | Systemic\\Rem | 269736 | [269736-systemic-rem.json](./269736-systemic-rem.json) |
+| Systemrise | 437253 | [437253-systemrise.json](./437253-systemrise.json) |
 | Systems Nominal | 8586 | [8586-systems-nominal.json](./8586-systems-nominal.json) |
 | Syunsoku Mezase! Zenkoku Saikyou Runner | 222512 | [222512-syunsoku-mezase-zenkoku-saikyou-runner.json](./222512-syunsoku-mezase-zenkoku-saikyou-runner.json) |
 | Syuukun in Mirror World | 295194 | [295194-syuukun-in-mirror-world.json](./295194-syuukun-in-mirror-world.json) |
