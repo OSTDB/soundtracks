@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T01:16:00.132Z",
-  "total_soundtracks": 4332,
+  "generated_at": "2026-12-23T01:45:55.023Z",
+  "total_soundtracks": 4333,
   "games": [
     {
       "igdb_id": 292844,
@@ -9650,6 +9650,20 @@
           "album_name": "Counter-Strike 2",
           "spotify_url": "https://open.spotify.com/album/6T0iFELA3hoLXxdzk6cmD5",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 394023,
+      "game_name": "Cozy Game Restoration",
+      "game_url": "https://ostdb.net/games/cozy-game-restoration",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735ff0030e5745f937b734e86e",
+      "albums": [
+        {
+          "album_name": "Cozy Game Restoration (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3iqUbPOgHdJ5GIJ9A8ikxJ",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
