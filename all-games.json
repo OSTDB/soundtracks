@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T15:25:56.830Z",
-  "total_soundtracks": 4360,
+  "generated_at": "2026-12-23T16:25:58.324Z",
+  "total_soundtracks": 4361,
   "games": [
     {
       "igdb_id": 292844,
@@ -18081,7 +18081,7 @@
         {
           "album_name": "Frost Loop Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5LPiJzs7P7WoguwumrFosA",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/frost-loop-original-soundtrack-ep/1888776379",
           "album_link_url": ""
         }
       ]
@@ -50580,6 +50580,20 @@
           "album_name": "Tidy Up The Halloween Shop: Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4xhpWk99wIDBb37MghwsLB",
           "apple_music_url": "https://music.apple.com/us/album/tidy-up-the-halloween-shop-official-soundtrack/6823020947",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 391039,
+      "game_name": "Tied to the Beat",
+      "game_url": "https://ostdb.net/games/tied-to-the-beat",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738a397914ba4f12dff8f57b4b",
+      "albums": [
+        {
+          "album_name": "Tied to the Beat (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4u8ggf7gY6Czgxf5FBgZ8L",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
