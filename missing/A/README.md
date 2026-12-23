@@ -8528,6 +8528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alone in the War | 121325 | [121325-alone-in-the-war.json](./121325-alone-in-the-war.json) |
 | Alone Journey | 133150 | [133150-alone-journey.json](./133150-alone-journey.json) |
 | Alone Musc | 186700 | [186700-alone-musc.json](./186700-alone-musc.json) |
+| Alone Office | 409920 | [409920-alone-office.json](./409920-alone-office.json) |
 | Alone on Mars | 165544 | [165544-alone-on-mars.json](./165544-alone-on-mars.json) |
 | Alone To Melt | 365753 | [365753-alone-to-melt.json](./365753-alone-to-melt.json) |
 | Alone Together | 98214 | [98214-alone-together.json](./98214-alone-together.json) |
@@ -18246,7 +18247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atomaders | 94264 | [94264-atomaders.json](./94264-atomaders.json) |
 | Atomanta | 365222 | [365222-atomanta.json](./365222-atomanta.json) |
 | Atomas | 26997 | [26997-atomas.json](./26997-atomas.json) |
-| Atomcraft | 392209 | [392209-atomcraft.json](./392209-atomcraft.json) |
 | Atomega | 64204 | [64204-atomega.json](./64204-atomega.json) |
 | Atomfall | 305159 | [305159-atomfall.json](./305159-atomfall.json) |
 | Atomfall: Deluxe Edition | 327146 | [327146-atomfall-deluxe-edition.json](./327146-atomfall-deluxe-edition.json) |
@@ -18913,6 +18913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Auto Immune | 219716 | [219716-auto-immune.json](./219716-auto-immune.json) |
 | Auto Island | 159798 | [159798-auto-island.json](./159798-auto-island.json) |
 | Auto Jurassic Knights | 370866 | [370866-auto-jurassic-knights.json](./370866-auto-jurassic-knights.json) |
+| Auto Killer Mecha | 436801 | [436801-auto-killer-mecha.json](./436801-auto-killer-mecha.json) |
 | Auto Kingdom Crunch | 194913 | [194913-auto-kingdom-crunch.json](./194913-auto-kingdom-crunch.json) |
 | Auto Kitchen | 166905 | [166905-auto-kitchen.json](./166905-auto-kitchen.json) |
 | Auto Legends | 312257 | [312257-auto-legends.json](./312257-auto-legends.json) |
