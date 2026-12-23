@@ -355,7 +355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ukrainian Warfare: Gostomel Heroes | 391787 | [391787-ukrainian-warfare-gostomel-heroes.json](./391787-ukrainian-warfare-gostomel-heroes.json) |
 | Ukrainien Agent | 207682 | [207682-ukrainien-agent.json](./207682-ukrainien-agent.json) |
 | Uktena | 150596 | [150596-uktena.json](./150596-uktena.json) |
-| Uktena 64 | 392159 | [392159-uktena-64.json](./392159-uktena-64.json) |
 | Ukubata Tei no Roku Tengu | 221039 | [221039-ukubata-tei-no-roku-tengu.json](./221039-ukubata-tei-no-roku-tengu.json) |
 | Ukungu | 239947 | [239947-ukungu.json](./239947-ukungu.json) |
 | Ulala: Idle Adventure | 124346 | [124346-ulala-idle-adventure.json](./124346-ulala-idle-adventure.json) |
