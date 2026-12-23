@@ -14707,7 +14707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Furry Love & Sex | 221197 | [221197-furry-love-and-sex.json](./221197-furry-love-and-sex.json) |
 | Furry Love 2 | 165026 | [165026-furry-love-2.json](./165026-furry-love-2.json) |
 | Furry Lust | 214805 | [214805-furry-lust.json](./214805-furry-lust.json) |
-| Furry Master: Slutbunnies | 393381 | [393381-furry-master-slutbunnies.json](./393381-furry-master-slutbunnies.json) |
 | Furry Meow | 224241 | [224241-furry-meow.json](./224241-furry-meow.json) |
 | Furry Milfs | 248815 | [248815-furry-milfs.json](./248815-furry-milfs.json) |
 | Furry Myth | 262750 | [262750-furry-myth.json](./262750-furry-myth.json) |
