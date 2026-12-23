@@ -455,7 +455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X2: Wolverine's Revenge | 248452 | [248452-x2-wolverines-revenge.json](./248452-x2-wolverines-revenge.json) |
 | X2: Wolverine's Revenge | 4579 | [4579-x2-wolverines-revenge.json](./4579-x2-wolverines-revenge.json) |
 | X2O | 89802 | [89802-x2o.json](./89802-x2o.json) |
-| X2Roulette | 395369 | [395369-x2roulette.json](./395369-x2roulette.json) |
 | X3 Studios | 273207 | [273207-x3-studios.json](./273207-x3-studios.json) |
 | X3: Albion Prelude | 9321 | [9321-x3-albion-prelude.json](./9321-x3-albion-prelude.json) |
 | X3: Albion Prelude - Bonus Package | 224391 | [224391-x3-albion-prelude-bonus-package.json](./224391-x3-albion-prelude-bonus-package.json) |
@@ -917,7 +916,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiphos | 72242 | [72242-xiphos.json](./72242-xiphos.json) |
 | Xite | 278477 | [278477-xite.json](./278477-xite.json) |
 | Xiu's SuperMarket | 119816 | [119816-xius-supermarket.json](./119816-xius-supermarket.json) |
-| Xiuhcuetzin | 395166 | [395166-xiuhcuetzin.json](./395166-xiuhcuetzin.json) |
 | Xiūzhēn Fēngyún Lù | 107381 | [107381-xiuzhen-fengyun-lu.json](./107381-xiuzhen-fengyun-lu.json) |
 | Xiuzhen Idle | 237480 | [237480-xiuzhen-idle.json](./237480-xiuzhen-idle.json) |
 | XiuZhen Metaverse | 368650 | [368650-xiuzhen-metaverse.json](./368650-xiuzhen-metaverse.json) |
@@ -1096,7 +1094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Sports Bundle 2 in 1 | 378839 | [378839-xtreme-sports-bundle-2-in-1.json](./378839-xtreme-sports-bundle-2-in-1.json) |
 | Xtreme Tankz Madness II | 71831 | [71831-xtreme-tankz-madness-ii.json](./71831-xtreme-tankz-madness-ii.json) |
 | Xtreme Typing | 150660 | [150660-xtreme-typing.json](./150660-xtreme-typing.json) |
-| Xtreme Vertical Racer | 394340 | [394340-xtreme-vertical-racer.json](./394340-xtreme-vertical-racer.json) |
 | Xtreme Wheels | 175475 | [175475-xtreme-wheels.json](./175475-xtreme-wheels.json) |
 | Xtreme Wheels | 49980 | [49980-xtreme-wheels.json](./49980-xtreme-wheels.json) |
 | Xtrike | 55318 | [55318-xtrike.json](./55318-xtrike.json) |
