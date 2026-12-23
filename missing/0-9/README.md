@@ -857,6 +857,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1000 Man General | 240647 | [240647-1000-man-general.json](./240647-1000-man-general.json) |
 | 1000 Miglia | 2372 | [2372-1000-miglia.json](./2372-1000-miglia.json) |
 | 1000 Miglia: Great 1000 Miles Rally | 39354 | [39354-1000-miglia-great-1000-miles-rally.json](./39354-1000-miglia-great-1000-miles-rally.json) |
+| 1000 Milliarden Dollar: Kohle und Stahl | 438134 | [438134-1000-milliarden-dollar-kohle-und-stahl.json](./438134-1000-milliarden-dollar-kohle-und-stahl.json) |
 | 1000 Missiles: Defense of Tornwa | 328155 | [328155-1000-missiles-defense-of-tornwa.json](./328155-1000-missiles-defense-of-tornwa.json) |
 | 1000 Needles | 188439 | [188439-1000-needles.json](./188439-1000-needles.json) |
 | 1000 of Single Stroke | 297641 | [297641-1000-of-single-stroke.json](./297641-1000-of-single-stroke.json) |
@@ -940,6 +941,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1001 Jigsaw: World Tour - Great America | 91255 | [91255-1001-jigsaw-world-tour-great-america.json](./91255-1001-jigsaw-world-tour-great-america.json) |
 | 1001 Jigsaw: World Tour - London | 113087 | [113087-1001-jigsaw-world-tour-london.json](./113087-1001-jigsaw-world-tour-london.json) |
 | 1001 Jigsaw. World Tour Thailand | 256365 | [256365-1001-jigsaw-world-tour-thailand.json](./256365-1001-jigsaw-world-tour-thailand.json) |
+| 1001 Lives | 437387 | [437387-1001-lives.json](./437387-1001-lives.json) |
 | 1001 MiniGolf Challenge | 52343 | [52343-1001-minigolf-challenge.json](./52343-1001-minigolf-challenge.json) |
 | 1001 Nights | 283040 | [283040-1001-nights.json](./283040-1001-nights.json) |
 | 1001 Nights: The Adventures of Sindbad | 52342 | [52342-1001-nights-the-adventures-of-sindbad.json](./52342-1001-nights-the-adventures-of-sindbad.json) |
