@@ -220,7 +220,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zack Zero | 7490 | [7490-zack-zero.json](./7490-zack-zero.json) |
 | Zack! | 106300 | [106300-zack.json](./106300-zack.json) |
 | Zackman | 385842 | [385842-zackman.json](./385842-zackman.json) |
-| Zad Archery | 392540 | [392540-zad-archery.json](./392540-zad-archery.json) |
 | Zad Maldan My Bloody Sacrifice | 219679 | [219679-zad-maldan-my-bloody-sacrifice.json](./219679-zad-maldan-my-bloody-sacrifice.json) |
 | Zadel Princess | 191827 | [191827-zadel-princess.json](./191827-zadel-princess.json) |
 | Zadette | 142654 | [142654-zadette.json](./142654-zadette.json) |
@@ -450,7 +449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZDoom Adventures! | 252215 | [252215-zdoom-adventures.json](./252215-zdoom-adventures.json) |
 | ZDoom Community Map Project II | 312593 | [312593-zdoom-community-map-project-ii.json](./312593-zdoom-community-map-project-ii.json) |
 | ZDSimulator | 108792 | [108792-zdsimulator.json](./108792-zdsimulator.json) |
-| ZDSimulator: Shevchenko-Timkove Route | 392436 | [392436-zdsimulator-shevchenko-timkove-route.json](./392436-zdsimulator-shevchenko-timkove-route.json) |
 | ZDSS: Zombie Drone Survival Show | 289336 | [289336-zdss-zombie-drone-survival-show.json](./289336-zdss-zombie-drone-survival-show.json) |
 | Ze Bomber | 388155 | [388155-ze-bomber.json](./388155-ze-bomber.json) |
 | Ze Field | 183172 | [183172-ze-field.json](./183172-ze-field.json) |
@@ -1087,7 +1085,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Tenshi: Blue Sun | 364399 | [364399-zero-tenshi-blue-sun.json](./364399-zero-tenshi-blue-sun.json) |
 | Zero the Kamikaze Squirrel | 312050 | [312050-zero-the-kamikaze-squirrel.json](./312050-zero-the-kamikaze-squirrel.json) |
 | Zero the Kamikaze Squirrel | 38405 | [38405-zero-the-kamikaze-squirrel.json](./38405-zero-the-kamikaze-squirrel.json) |
-| Zero to Army | 391893 | [391893-zero-to-army.json](./391893-zero-to-army.json) |
 | Zero to Dance Hero | 322530 | [322530-zero-to-dance-hero.json](./322530-zero-to-dance-hero.json) |
 | Zero to Death | 297756 | [297756-zero-to-death.json](./297756-zero-to-death.json) |
 | Zero to Hero | 235325 | [235325-zero-to-hero.json](./235325-zero-to-hero.json) |
@@ -1765,7 +1762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Defense Shelter | 130195 | [130195-zombie-defense-shelter.json](./130195-zombie-defense-shelter.json) |
 | Zombie Defense Squad | 59550 | [59550-zombie-defense-squad.json](./59550-zombie-defense-squad.json) |
 | Zombie Defense Squad 2 | 59549 | [59549-zombie-defense-squad-2.json](./59549-zombie-defense-squad-2.json) |
-| Zombie Defense: Breach of the Undead | 392584 | [392584-zombie-defense-breach-of-the-undead.json](./392584-zombie-defense-breach-of-the-undead.json) |
 | Zombie Defense: Commando Edition | 277914 | [277914-zombie-defense-commando-edition.json](./277914-zombie-defense-commando-edition.json) |
 | Zombie Defense: Definitive Edition | 275047 | [275047-zombie-defense-definitive-edition.json](./275047-zombie-defense-definitive-edition.json) |
 | Zombie Defense: Flaming Edition | 300880 | [300880-zombie-defense-flaming-edition.json](./300880-zombie-defense-flaming-edition.json) |
@@ -1794,7 +1790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Dungeon | 158051 | [158051-zombie-dungeon.json](./158051-zombie-dungeon.json) |
 | Zombie Dungeon Breaker | 205011 | [205011-zombie-dungeon-breaker.json](./205011-zombie-dungeon-breaker.json) |
 | Zombie Elimnator: VR Shooter | 380479 | [380479-zombie-elimnator-vr-shooter.json](./380479-zombie-elimnator-vr-shooter.json) |
-| Zombie Epoch: Deck Apocalypse | 391952 | [391952-zombie-epoch-deck-apocalypse.json](./391952-zombie-epoch-deck-apocalypse.json) |
 | Zombie Escape | 376168 | [376168-zombie-escape.json](./376168-zombie-escape.json) |
 | Zombie Escape | 377131 | [377131-zombie-escape.json](./377131-zombie-escape.json) |
 | Zombie Escape: The Driving Dead | 213589 | [213589-zombie-escape-the-driving-dead.json](./213589-zombie-escape-the-driving-dead.json) |
