@@ -508,6 +508,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Game About Breaking A Cube | 379511 | [379511-a-game-about-breaking-a-cube.json](./379511-a-game-about-breaking-a-cube.json) |
 | A Game About Building A Tower | 357831 | [357831-a-game-about-building-a-tower.json](./357831-a-game-about-building-a-tower.json) |
 | A Game About Cards | 348570 | [348570-a-game-about-cards.json](./348570-a-game-about-cards.json) |
+| A Game About Cleaning a River | 437257 | [437257-a-game-about-cleaning-a-river.json](./437257-a-game-about-cleaning-a-river.json) |
 | A Game About Clicking Crystals | 379509 | [379509-a-game-about-clicking-crystals.json](./379509-a-game-about-clicking-crystals.json) |
 | A Game About Cutting A Tree | 347917 | [347917-a-game-about-cutting-a-tree.json](./347917-a-game-about-cutting-a-tree.json) |
 | A Game About Digging A Hole | 325554 | [325554-a-game-about-digging-a-hole.json](./325554-a-game-about-digging-a-hole.json) |
@@ -17211,6 +17212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astraea | 302349 | [302349-astraea.json](./302349-astraea.json) |
 | Astraeus | 101636 | [101636-astraeus.json](./101636-astraeus.json) |
 | Astraeus Odyssey | 365307 | [365307-astraeus-odyssey.json](./365307-astraeus-odyssey.json) |
+| Astraeus: Path of the Chosen | 437261 | [437261-astraeus-path-of-the-chosen.json](./437261-astraeus-path-of-the-chosen.json) |
 | Astrafall | 338653 | [338653-astrafall.json](./338653-astrafall.json) |
 | Astragali | 330861 | [330861-astragali.json](./330861-astragali.json) |
 | Astragaloi | 388160 | [388160-astragaloi.json](./388160-astragaloi.json) |
@@ -18858,6 +18860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Australia Did It | 365278 | [365278-australia-did-it.json](./365278-australia-did-it.json) |
 | Australia Zoo Quest: Puzzle Fun! | 64824 | [64824-australia-zoo-quest-puzzle-fun.json](./64824-australia-zoo-quest-puzzle-fun.json) |
 | Australian Cricket Captain | 74080 | [74080-australian-cricket-captain.json](./74080-australian-cricket-captain.json) |
+| Australian Federation | 437265 | [437265-australian-federation.json](./437265-australian-federation.json) |
 | Australian Football Coach | 54818 | [54818-australian-football-coach.json](./54818-australian-football-coach.json) |
 | Australian Football Coach 2020 | 133683 | [133683-australian-football-coach-2020.json](./133683-australian-football-coach-2020.json) |
 | Australian Football Coach 2023 | 235407 | [235407-australian-football-coach-2023.json](./235407-australian-football-coach-2023.json) |
@@ -19524,6 +19527,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AWA | 32877 | [32877-awa.json](./32877-awa.json) |
 | AWA 2024 | 278169 | [278169-awa-2024.json](./278169-awa-2024.json) |
 | Awagame | 303905 | [303905-awagame.json](./303905-awagame.json) |
+| Awaiting Orders: Machi | 437266 | [437266-awaiting-orders-machi.json](./437266-awaiting-orders-machi.json) |
 | Awaits: 10H | 201620 | [201620-awaits-10h.json](./201620-awaits-10h.json) |
 | Awake | 148290 | [148290-awake.json](./148290-awake.json) |
 | Awake | 203605 | [203605-awake.json](./203605-awake.json) |
