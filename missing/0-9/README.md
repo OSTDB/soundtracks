@@ -1093,7 +1093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10mg: You are such a Soft and Round Kitten. | 139903 | [139903-10mg-you-are-such-a-soft-and-round-kitten.json](./139903-10mg-you-are-such-a-soft-and-round-kitten.json) |
 | 10min Heroes | 326085 | [326085-10min-heroes.json](./326085-10min-heroes.json) |
 | 10Minutes | 258997 | [258997-10minutes.json](./258997-10minutes.json) |
-| 10n: Ten Power N | 392455 | [392455-10n-ten-power-n.json](./392455-10n-ten-power-n.json) |
 | 10run | 328149 | [328149-10run.json](./328149-10run.json) |
 | 10S | 134323 | [134323-10s.json](./134323-10s.json) |
 | 10S Forever | 343951 | [343951-10s-forever.json](./343951-10s-forever.json) |
@@ -1757,7 +1756,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 20 Challenges: Episode 2 - Witchcraft | 339249 | [339249-20-challenges-episode-2-witchcraft.json](./339249-20-challenges-episode-2-witchcraft.json) |
 | 20 Challenges: Episode 3 - The Tale from a Bone | 339244 | [339244-20-challenges-episode-3-the-tale-from-a-bone.json](./339244-20-challenges-episode-3-the-tale-from-a-bone.json) |
 | 20 Challenges: Episode 4 - Temple of the Elements | 344022 | [344022-20-challenges-episode-4-temple-of-the-elements.json](./344022-20-challenges-episode-4-temple-of-the-elements.json) |
-| 20 Challenges: Episode 5 - Community Vibe | 392352 | [392352-20-challenges-episode-5-community-vibe.json](./392352-20-challenges-episode-5-community-vibe.json) |
 | 20 Days | 184870 | [184870-20-days.json](./184870-20-days.json) |
 | 20 Days | 371267 | [371267-20-days.json](./371267-20-days.json) |
 | 20 Days to Find Amy | 380347 | [380347-20-days-to-find-amy.json](./380347-20-days-to-find-amy.json) |
@@ -1902,7 +1900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2048 | 320269 | [320269-2048.json](./320269-2048.json) |
 | 2048 | 358071 | [358071-2048.json](./358071-2048.json) |
 | 2048 | 387159 | [387159-2048.json](./387159-2048.json) |
-| 2048 | 392962 | [392962-2048.json](./392962-2048.json) |
 | 2048 | 9105 | [9105-2048.json](./9105-2048.json) |
 | 2048 10x10 | 281417 | [281417-2048-10x10.json](./281417-2048-10x10.json) |
 | 2048 11x11 | 316548 | [316548-2048-11x11.json](./316548-2048-11x11.json) |
@@ -3200,7 +3197,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5-kyuu kara 1-kyuu Kanzen Taiou Saishin Kako Mondai: Nijishiken Taisaku - Eiken Kanzenban | 269536 | [269536-5-kyuu-kara-1-kyuu-kanzen-taiou-saishin-kako-mondai-nijishiken-taisaku-eiken-kanzenban.json](./269536-5-kyuu-kara-1-kyuu-kanzen-taiou-saishin-kako-mondai-nijishiken-taisaku-eiken-kanzenban.json) |
 | 5-Letter-Kruiswoord | 92793 | [92793-5-letter-kruiswoord.json](./92793-5-letter-kruiswoord.json) |
 | 5-min-Clue | 301472 | [301472-5-min-clue.json](./301472-5-min-clue.json) |
-| 5-Minute Maid | 392314 | [392314-5-minute-maid.json](./392314-5-minute-maid.json) |
 | 5-Nen Kanji Keisan Nigate Hunter DS | 269537 | [269537-5-nen-kanji-keisan-nigate-hunter-ds.json](./269537-5-nen-kanji-keisan-nigate-hunter-ds.json) |
 | 5-nin no Koi Prince: Himitsu no Keiyaku Kekkon | 60150 | [60150-5-nin-no-koi-prince-himitsu-no-keiyaku-kekkon.json](./60150-5-nin-no-koi-prince-himitsu-no-keiyaku-kekkon.json) |
 | 5-Star | 298942 | [298942-5-star.json](./298942-5-star.json) |
@@ -3513,7 +3509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 70 Seconds! Adventure | 121777 | [121777-70-seconds-adventure.json](./121777-70-seconds-adventure.json) |
 | 70's Robot Anime Geppy-X | 79588 | [79588-70s-robot-anime-geppy-x.json](./79588-70s-robot-anime-geppy-x.json) |
 | 700,000 Games | 79223 | [79223-700-000-games.json](./79223-700-000-games.json) |
-| 70s-style Robot Anime Geppy-X | 392917 | [392917-70s-style-robot-anime-geppy-x.json](./392917-70s-style-robot-anime-geppy-x.json) |
 | 720 Degrees | 388317 | [388317-720-degrees.json](./388317-720-degrees.json) |
 | 720 Degrees | 8580 | [8580-720-degrees.json](./8580-720-degrees.json) |
 | 723 | 180145 | [180145-723.json](./180145-723.json) |
