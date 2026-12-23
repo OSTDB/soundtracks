@@ -5724,6 +5724,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Sea Tycoon: Diver's Paradise | 146201 | [146201-deep-sea-tycoon-divers-paradise.json](./146201-deep-sea-tycoon-divers-paradise.json) |
 | Deep Sea Valentine | 143485 | [143485-deep-sea-valentine.json](./143485-deep-sea-valentine.json) |
 | Deep Secret | 260450 | [260450-deep-secret.json](./260450-deep-secret.json) |
+| Deep Shaft | 437399 | [437399-deep-shaft.json](./437399-deep-shaft.json) |
 | Deep Sheol | 372838 | [372838-deep-sheol.json](./372838-deep-sheol.json) |
 | Deep Siege | 339506 | [339506-deep-siege.json](./339506-deep-siege.json) |
 | Deep Siren | 371010 | [371010-deep-siren.json](./371010-deep-siren.json) |
@@ -10616,6 +10617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirt Trackin' 3 | 347314 | [347314-dirt-trackin-3.json](./347314-dirt-trackin-3.json) |
 | Dirt Trax FX | 42622 | [42622-dirt-trax-fx.json](./42622-dirt-trax-fx.json) |
 | Dirtbag Mahjong | 324907 | [324907-dirtbag-mahjong.json](./324907-dirtbag-mahjong.json) |
+| Dirtillion | 437488 | [437488-dirtillion.json](./437488-dirtillion.json) |
 | DirtRace | 104761 | [104761-dirtrace.json](./104761-dirtrace.json) |
 | Dirty Aim Trainer VR | 266752 | [266752-dirty-aim-trainer-vr.json](./266752-dirty-aim-trainer-vr.json) |
 | Dirty and Lascivious Awakening RPG by Lecher Knight Reika | 173863 | [173863-dirty-and-lascivious-awakening-rpg-by-lecher-knight-reika.json](./173863-dirty-and-lascivious-awakening-rpg-by-lecher-knight-reika.json) |
@@ -13245,6 +13247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Die! Douche! | 149336 | [149336-dont-die-douche.json](./149336-dont-die-douche.json) |
 | Don't Dig Down | 269768 | [269768-dont-dig-down.json](./269768-dont-dig-down.json) |
 | Don't Dig Up the Dead | 298781 | [298781-dont-dig-up-the-dead.json](./298781-dont-dig-up-the-dead.json) |
+| Don't Disturb Together | 437492 | [437492-dont-disturb-together.json](./437492-dont-disturb-together.json) |
 | Don't Dive Deep | 164043 | [164043-dont-dive-deep.json](./164043-dont-dive-deep.json) |
 | Don't Drink & Drive Simulator 2018 | 182794 | [182794-dont-drink-and-drive-simulator-2018.json](./182794-dont-drink-and-drive-simulator-2018.json) |
 | Don't Drink That! | 364667 | [364667-dont-drink-that.json](./364667-dont-drink-that.json) |
@@ -17472,6 +17475,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreamscape Puzzles | 263870 | [263870-dreamscape-puzzles.json](./263870-dreamscape-puzzles.json) |
 | Dreamscape Return | 290920 | [290920-dreamscape-return.json](./290920-dreamscape-return.json) |
 | Dreamscape Runners | 238503 | [238503-dreamscape-runners.json](./238503-dreamscape-runners.json) |
+| Dreamscape: Tang Nocturne | 437395 | [437395-dreamscape-tang-nocturne.json](./437395-dreamscape-tang-nocturne.json) |
 | Dreamscaper | 201196 | [201196-dreamscaper.json](./201196-dreamscaper.json) |
 | Dreamscapes | 405821 | [405821-dreamscapes.json](./405821-dreamscapes.json) |
 | DreamScapes Dimensions | 189339 | [189339-dreamscapes-dimensions.json](./189339-dreamscapes-dimensions.json) |
