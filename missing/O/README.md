@@ -2258,6 +2258,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Boss One Fight | 323646 | [323646-one-boss-one-fight.json](./323646-one-boss-one-fight.json) |
 | One Box One Goal | 302879 | [302879-one-box-one-goal.json](./302879-one-box-one-goal.json) |
 | One Box, Blue Box | 364278 | [364278-one-box-blue-box.json](./364278-one-box-blue-box.json) |
+| One Braincell | 437369 | [437369-one-braincell.json](./437369-one-braincell.json) |
 | One Bullet - Flip the gun | 103553 | [103553-one-bullet-flip-the-gun.json](./103553-one-bullet-flip-the-gun.json) |
 | One Bullet left | 28888 | [28888-one-bullet-left.json](./28888-one-bullet-left.json) |
 | One Button Bob | 242830 | [242830-one-button-bob.json](./242830-one-button-bob.json) |
