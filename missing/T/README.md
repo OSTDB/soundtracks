@@ -1006,7 +1006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Takeover | 304587 | [304587-takeover.json](./304587-takeover.json) |
 | Takeover | 360505 | [360505-takeover.json](./360505-takeover.json) |
 | Takeover | 405600 | [405600-takeover.json](./405600-takeover.json) |
-| Takeover 2 | 393250 | [393250-takeover-2.json](./393250-takeover-2.json) |
 | Takepoint.io | 194571 | [194571-takepoint-io.json](./194571-takepoint-io.json) |
 | Takeshi and Hiroshi | 130698 | [130698-takeshi-and-hiroshi.json](./130698-takeshi-and-hiroshi.json) |
 | Takeshi no Chousenjou | 8531 | [8531-takeshi-no-chousenjou.json](./8531-takeshi-no-chousenjou.json) |
