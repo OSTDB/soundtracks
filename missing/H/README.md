@@ -3723,6 +3723,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heartreasure: Stellar Journey | 382357 | [382357-heartreasure-stellar-journey.json](./382357-heartreasure-stellar-journey.json) |
 | Heartrender | 258725 | [258725-heartrender.json](./258725-heartrender.json) |
 | Hearts | 433792 | [433792-hearts.json](./433792-hearts.json) |
+| Hearts | 436818 | [436818-hearts.json](./436818-hearts.json) |
 | Hearts | 88690 | [88690-hearts.json](./88690-hearts.json) |
 | Hearts & Hexes | 191906 | [191906-hearts-and-hexes.json](./191906-hearts-and-hexes.json) |
 | Hearts 3D Premium | 195330 | [195330-hearts-3d-premium.json](./195330-hearts-3d-premium.json) |
@@ -3847,6 +3848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heather The Smither | 297961 | [297961-heather-the-smither.json](./297961-heather-the-smither.json) |
 | Heather Wreath: The Reporter | 340423 | [340423-heather-wreath-the-reporter.json](./340423-heather-wreath-the-reporter.json) |
 | Heathkit DND | 2881 | [2881-heathkit-dnd.json](./2881-heathkit-dnd.json) |
+| Heathmere | 436847 | [436847-heathmere.json](./436847-heathmere.json) |
 | Heathrow | 92752 | [92752-heathrow.json](./92752-heathrow.json) |
 | Heathrow International Air Traffic Control | 133440 | [133440-heathrow-international-air-traffic-control.json](./133440-heathrow-international-air-traffic-control.json) |
 | Heatos | 57748 | [57748-heatos.json](./57748-heatos.json) |
