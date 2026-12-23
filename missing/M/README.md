@@ -2897,6 +2897,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malicious Mages | 216652 | [216652-malicious-mages.json](./216652-malicious-mages.json) |
 | Malicious Payload | 114509 | [114509-malicious-payload.json](./114509-malicious-payload.json) |
 | Malicious Rebirth | 26584 | [26584-malicious-rebirth.json](./26584-malicious-rebirth.json) |
+| Malignant | 437496 | [437496-malignant.json](./437496-malignant.json) |
 | Malignant Survivors | 286943 | [286943-malignant-survivors.json](./286943-malignant-survivors.json) |
 | Malignant Survivors II | 372715 | [372715-malignant-survivors-ii.json](./372715-malignant-survivors-ii.json) |
 | Maliguard | 278261 | [278261-maliguard.json](./278261-maliguard.json) |
@@ -5038,6 +5039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Rivals: PlayStation Exclusive | 355092 | [355092-marvel-rivals-playstation-exclusive.json](./355092-marvel-rivals-playstation-exclusive.json) |
 | Marvel Rivals: Season 0 - Dooms' Rise | 325047 | [325047-marvel-rivals-season-0-dooms-rise.json](./325047-marvel-rivals-season-0-dooms-rise.json) |
 | Marvel Rivals: Season 1 - Eternal Night Falls | 327796 | [327796-marvel-rivals-season-1-eternal-night-falls.json](./327796-marvel-rivals-season-1-eternal-night-falls.json) |
+| Marvel Rivals: Season 11 - Doomsday | 437489 | [437489-marvel-rivals-season-11-doomsday.json](./437489-marvel-rivals-season-11-doomsday.json) |
 | Marvel Rivals: Season 11.5 - Dracula | 434487 | [434487-marvel-rivals-season-11-5-dracula.json](./434487-marvel-rivals-season-11-5-dracula.json) |
 | Marvel Rivals: Season 12 - The Emperor Returns | 434486 | [434486-marvel-rivals-season-12-the-emperor-returns.json](./434486-marvel-rivals-season-12-the-emperor-returns.json) |
 | Marvel Rivals: Season 2 - Hellfire Gala | 339814 | [339814-marvel-rivals-season-2-hellfire-gala.json](./339814-marvel-rivals-season-2-hellfire-gala.json) |
