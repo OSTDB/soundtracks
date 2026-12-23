@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T11:55:57.248Z",
-  "total_soundtracks": 4355,
+  "generated_at": "2026-12-23T12:05:58.319Z",
+  "total_soundtracks": 4356,
   "games": [
     {
       "igdb_id": 292844,
@@ -50888,6 +50888,20 @@
           "album_name": "To Light: Ex Umbra (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6VnDK3IyjUk0FyrAbQucXd",
           "apple_music_url": "https://music.apple.com/us/album/to-light-ex-umbra-original-soundtrack/1477672742",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 391874,
+      "game_name": "To the End of Days",
+      "game_url": "https://ostdb.net/games/to-the-end-of-days",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730676d7c35d52058fb9f9aaee",
+      "albums": [
+        {
+          "album_name": "To the End of Days (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1rvXVfVrWg4p70ccFyEln9",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
