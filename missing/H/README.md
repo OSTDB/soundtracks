@@ -13078,7 +13078,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hurdles | 192295 | [192295-hurdles.json](./192295-hurdles.json) |
 | Hureemu Adventure | 137818 | [137818-hureemu-adventure.json](./137818-hureemu-adventure.json) |
 | Hurlements | 174634 | [174634-hurlements.json](./174634-hurlements.json) |
-| Hurling Herman | 392252 | [392252-hurling-herman.json](./392252-hurling-herman.json) |
 | Hurm's Odyssey | 341708 | [341708-hurms-odyssey.json](./341708-hurms-odyssey.json) |
 | Hurra Deutschland | 123167 | [123167-hurra-deutschland.json](./123167-hurra-deutschland.json) |
 | Hurrican | 94360 | [94360-hurrican.json](./94360-hurrican.json) |
