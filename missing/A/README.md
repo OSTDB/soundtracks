@@ -163,6 +163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Change of Heart: A Magical Girl Adventure | 249532 | [249532-a-change-of-heart-a-magical-girl-adventure.json](./249532-a-change-of-heart-a-magical-girl-adventure.json) |
 | A Chase in Rainsville | 185181 | [185181-a-chase-in-rainsville.json](./185181-a-chase-in-rainsville.json) |
 | A Chat with Charon | 138254 | [138254-a-chat-with-charon.json](./138254-a-chat-with-charon.json) |
+| A Chat with Naila | 437917 | [437917-a-chat-with-naila.json](./437917-a-chat-with-naila.json) |
 | A Cheesy Game | 111957 | [111957-a-cheesy-game.json](./111957-a-cheesy-game.json) |
 | A Chef's Oncoming Breakdown | 386163 | [386163-a-chefs-oncoming-breakdown.json](./386163-a-chefs-oncoming-breakdown.json) |
 | A Chicken In The Office | 379463 | [379463-a-chicken-in-the-office.json](./379463-a-chicken-in-the-office.json) |
@@ -2391,6 +2392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Absolutely Perfect Specimen | 257098 | [257098-absolutely-perfect-specimen.json](./257098-absolutely-perfect-specimen.json) |
 | Absolutely Unstoppable MineRun | 84861 | [84861-absolutely-unstoppable-minerun.json](./84861-absolutely-unstoppable-minerun.json) |
 | Absolutely: A True Crime Story | 117996 | [117996-absolutely-a-true-crime-story.json](./117996-absolutely-a-true-crime-story.json) |
+| AbsoluteNeko | 437825 | [437825-absoluteneko.json](./437825-absoluteneko.json) |
 | Absolution | 334380 | [334380-absolution.json](./334380-absolution.json) |
 | Absolution | 412708 | [412708-absolution.json](./412708-absolution.json) |
 | Absolution | 416525 | [416525-absolution.json](./416525-absolution.json) |
