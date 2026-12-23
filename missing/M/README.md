@@ -3679,6 +3679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marble It Up! | 107302 | [107302-marble-it-up.json](./107302-marble-it-up.json) |
 | Marble It Up! Ultra | 255877 | [255877-marble-it-up-ultra.json](./255877-marble-it-up-ultra.json) |
 | Marble Jetpack | 26720 | [26720-marble-jetpack.json](./26720-marble-jetpack.json) |
+| Marble Kingdoms | 437363 | [437363-marble-kingdoms.json](./437363-marble-kingdoms.json) |
 | Marble Knights | 141143 | [141143-marble-knights.json](./141143-marble-knights.json) |
 | Marble Launcher | 321292 | [321292-marble-launcher.json](./321292-marble-launcher.json) |
 | Marble Legends 3D Arcade | 106007 | [106007-marble-legends-3d-arcade.json](./106007-marble-legends-3d-arcade.json) |
@@ -10272,6 +10273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merry XMerge | 280128 | [280128-merry-xmerge.json](./280128-merry-xmerge.json) |
 | Merry's Errands | 208221 | [208221-merrys-errands.json](./208221-merrys-errands.json) |
 | Merry’s Seven Wishes | 390839 | [390839-merry-s-seven-wishes.json](./390839-merry-s-seven-wishes.json) |
+| MerryMess | 437340 | [437340-merrymess.json](./437340-merrymess.json) |
 | Merto's Part | 168644 | [168644-mertos-part.json](./168644-mertos-part.json) |
 | Meru Purana | 125421 | [125421-meru-purana.json](./125421-meru-purana.json) |
 | Merv Griffin's Crosswords | 50945 | [50945-merv-griffins-crosswords.json](./50945-merv-griffins-crosswords.json) |
@@ -16968,6 +16970,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster House | 208740 | [208740-monster-house.json](./208740-monster-house.json) |
 | Monster House | 4018 | [4018-monster-house.json](./4018-monster-house.json) |
 | Monster House Racing | 376708 | [376708-monster-house-racing.json](./376708-monster-house-racing.json) |
+| Monster Hug | 437339 | [437339-monster-hug.json](./437339-monster-hug.json) |
 | Monster Hunt | 79235 | [79235-monster-hunt.json](./79235-monster-hunt.json) |
 | Monster Hunter | 352353 | [352353-monster-hunter.json](./352353-monster-hunter.json) |
 | Monster Hunter | 69721 | [69721-monster-hunter.json](./69721-monster-hunter.json) |
@@ -18099,6 +18102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moorage | 390370 | [390370-moorage.json](./390370-moorage.json) |
 | Moorestech | 385545 | [385545-moorestech.json](./385545-moorestech.json) |
 | Moorfrog | 93346 | [93346-moorfrog.json](./93346-moorfrog.json) |
+| Moorhaven: Cozy Canal Life | 437349 | [437349-moorhaven-cozy-canal-life.json](./437349-moorhaven-cozy-canal-life.json) |
 | Moorhen 3: The Chicken Chase! | 49438 | [49438-moorhen-3-the-chicken-chase.json](./49438-moorhen-3-the-chicken-chase.json) |
 | Moorhen Playsuit | 364584 | [364584-moorhen-playsuit.json](./364584-moorhen-playsuit.json) |
 | Moorhen Seasons | 282544 | [282544-moorhen-seasons.json](./282544-moorhen-seasons.json) |
