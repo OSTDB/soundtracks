@@ -8407,6 +8407,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mega Man Legends 2 | 1754 | [1754-mega-man-legends-2.json](./1754-mega-man-legends-2.json) |
 | Mega Man Legends 3 Project | 78003 | [78003-mega-man-legends-3-project.json](./78003-mega-man-legends-3-project.json) |
 | Mega Man Maker | 102716 | [102716-mega-man-maker.json](./102716-mega-man-maker.json) |
+| Mega Man Maverick Hunter X Recompiled | 438162 | [438162-mega-man-maverick-hunter-x-recompiled.json](./438162-mega-man-maverick-hunter-x-recompiled.json) |
 | Mega Man Network Transmission | 1766 | [1766-mega-man-network-transmission.json](./1766-mega-man-network-transmission.json) |
 | Mega Man New Menace | 327479 | [327479-mega-man-new-menace.json](./327479-mega-man-new-menace.json) |
 | Mega Man NT Warrior: Battle Chip - WideShot1 | 352839 | [352839-mega-man-nt-warrior-battle-chip-wideshot1.json](./352839-mega-man-nt-warrior-battle-chip-wideshot1.json) |
@@ -9932,6 +9933,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mercenary Ops | 65175 | [65175-mercenary-ops.json](./65175-mercenary-ops.json) |
 | Mercenary Skirmish | 149119 | [149119-mercenary-skirmish.json](./149119-mercenary-skirmish.json) |
 | Mercenary Squad Auto Chess | 285366 | [285366-mercenary-squad-auto-chess.json](./285366-mercenary-squad-auto-chess.json) |
+| Mercenary Survivors | 437960 | [437960-mercenary-survivors.json](./437960-mercenary-survivors.json) |
 | Mercenary Tactics | 310800 | [310800-mercenary-tactics.json](./310800-mercenary-tactics.json) |
 | Mercenary Warriors | 272621 | [272621-mercenary-warriors.json](./272621-mercenary-warriors.json) |
 | Mercenary: The Second City | 15500 | [15500-mercenary-the-second-city.json](./15500-mercenary-the-second-city.json) |
@@ -21130,6 +21132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutant DNA | 341689 | [341689-mutant-dna.json](./341689-mutant-dna.json) |
 | Mutant Express | 264485 | [264485-mutant-express.json](./264485-mutant-express.json) |
 | Mutant Factions | 60989 | [60989-mutant-factions.json](./60989-mutant-factions.json) |
+| Mutant Farm | 437998 | [437998-mutant-farm.json](./437998-mutant-farm.json) |
 | Mutant Fighter | 40383 | [40383-mutant-fighter.json](./40383-mutant-fighter.json) |
 | Mutant Fighting Cup | 234193 | [234193-mutant-fighting-cup.json](./234193-mutant-fighting-cup.json) |
 | Mutant Fighting Cup 2 | 30367 | [30367-mutant-fighting-cup-2.json](./30367-mutant-fighting-cup-2.json) |
