@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T21:06:03.479Z",
-  "total_soundtracks": 4369,
+  "generated_at": "2026-12-23T21:15:58.586Z",
+  "total_soundtracks": 4370,
   "games": [
     {
       "igdb_id": 292844,
@@ -36948,6 +36948,20 @@
           "album_name": "RAYSTORM ORIGINAL SOUNDTRACK (PCB Version)",
           "spotify_url": "https://open.spotify.com/album/3w90duSyIPzCQu0r99JKYK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390314,
+      "game_name": "Re-Taped",
+      "game_url": "https://ostdb.net/games/re-taped",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a22da3bdec9235d8fcab20ed",
+      "albums": [
+        {
+          "album_name": "RE-TAPED Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7qPYsL9Jq6oEeDiA87vOdr",
+          "apple_music_url": "https://music.apple.com/us/album/re-taped-original-game-soundtrack-ep/6784935428",
           "album_link_url": ""
         }
       ]
