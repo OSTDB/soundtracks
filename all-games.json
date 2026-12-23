@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T09:45:55.271Z",
-  "total_soundtracks": 4345,
+  "generated_at": "2026-12-23T10:06:01.492Z",
+  "total_soundtracks": 4347,
   "games": [
     {
       "igdb_id": 292844,
@@ -22217,7 +22217,7 @@
         {
           "album_name": "The Homestuck Strife Project Vol. 1 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5q2iYd1dA3IXyyBYLLJxit",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-homestuck-strife-project-vol-1-original-soundtrack-ep/1750272957",
           "album_link_url": ""
         }
       ]
@@ -22666,6 +22666,20 @@
           "album_name": "Huntdown (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6JKUWcHBIwztCFBbYL2Zqi",
           "apple_music_url": "https://music.apple.com/us/album/huntdown-original-soundtrack/1583614606",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392252,
+      "game_name": "Hurling Herman",
+      "game_url": "https://ostdb.net/games/hurling-herman",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730ce0cccecd6c0f1ea0c4b982",
+      "albums": [
+        {
+          "album_name": "Hurling Herman (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1dTUmo6SjhQISmNnG3sWNP",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -39866,6 +39880,20 @@
           "album_name": "Season's Beatings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1cDuCs6AaqWFD9xgnKYxGL",
           "apple_music_url": "https://music.apple.com/us/album/seasons-beatings-original-game-soundtrack-ep/1566922708",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392251,
+      "game_name": "Second Saga",
+      "game_url": "https://ostdb.net/games/second-saga",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c8c0cf769ab4e2347abd1c79",
+      "albums": [
+        {
+          "album_name": "Second Saga (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4kRoEPQzNiDPkFr9og7C6h",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
