@@ -5395,6 +5395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deck of Defense | 336663 | [336663-deck-of-defense.json](./336663-deck-of-defense.json) |
 | Deck of Delirium | 293046 | [293046-deck-of-delirium.json](./293046-deck-of-delirium.json) |
 | Deck of Destiny: Battleforge | 346667 | [346667-deck-of-destiny-battleforge.json](./346667-deck-of-destiny-battleforge.json) |
+| Deck of Empires | 437371 | [437371-deck-of-empires.json](./437371-deck-of-empires.json) |
 | Deck of Haunts | 320726 | [320726-deck-of-haunts.json](./320726-deck-of-haunts.json) |
 | Deck of Life | 212831 | [212831-deck-of-life.json](./212831-deck-of-life.json) |
 | Deck of Memories | 348344 | [348344-deck-of-memories.json](./348344-deck-of-memories.json) |
@@ -5912,6 +5913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deer God | 278527 | [278527-deer-god.json](./278527-deer-god.json) |
 | Deer Hunt | 271073 | [271073-deer-hunt.json](./271073-deer-hunt.json) |
 | Deer Hunt Challenge | 78044 | [78044-deer-hunt-challenge.json](./78044-deer-hunt-challenge.json) |
+| Deer Hunt X | 437370 | [437370-deer-hunt-x.json](./437370-deer-hunt-x.json) |
 | Deer Hunter | 206345 | [206345-deer-hunter.json](./206345-deer-hunter.json) |
 | Deer Hunter | 49896 | [49896-deer-hunter.json](./49896-deer-hunter.json) |
 | Deer Hunter - Big Buck Hunter | 101470 | [101470-deer-hunter-big-buck-hunter.json](./101470-deer-hunter-big-buck-hunter.json) |
@@ -13402,6 +13404,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Go into the Woods | 119847 | [119847-dont-go-into-the-woods.json](./119847-dont-go-into-the-woods.json) |
 | Don't Go Maki-chan | 82715 | [82715-dont-go-maki-chan.json](./82715-dont-go-maki-chan.json) |
 | Don't Go Out | 350300 | [350300-dont-go-out.json](./350300-dont-go-out.json) |
+| Don't Go to Sleep | 437263 | [437263-dont-go-to-sleep.json](./437263-dont-go-to-sleep.json) |
 | Don't Go Up There | 387546 | [387546-dont-go-up-there.json](./387546-dont-go-up-there.json) |
 | Don't Go, Pikachu! | 250496 | [250496-dont-go-pikachu.json](./250496-dont-go-pikachu.json) |
 | Don't Grind | 96894 | [96894-dont-grind.json](./96894-dont-grind.json) |
