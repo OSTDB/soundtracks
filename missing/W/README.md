@@ -10055,6 +10055,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WYRM Plus | 383540 | [383540-wyrm-plus.json](./383540-wyrm-plus.json) |
 | Wyrm's Wrath | 184239 | [184239-wyrms-wrath.json](./184239-wyrms-wrath.json) |
 | WyrmBound | 290721 | [290721-wyrmbound.json](./290721-wyrmbound.json) |
+| Wyrmcellar | 436855 | [436855-wyrmcellar.json](./436855-wyrmcellar.json) |
 | Wyrmhall: Brush and Banter | 326221 | [326221-wyrmhall-brush-and-banter.json](./326221-wyrmhall-brush-and-banter.json) |
 | Wyrmhole: The Forbidden Knowledge | 253384 | [253384-wyrmhole-the-forbidden-knowledge.json](./253384-wyrmhole-the-forbidden-knowledge.json) |
 | Wyrmicide | 255183 | [255183-wyrmicide.json](./255183-wyrmicide.json) |
