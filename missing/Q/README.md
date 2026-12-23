@@ -223,7 +223,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quacky Oliver | 216945 | [216945-quacky-oliver.json](./216945-quacky-oliver.json) |
 | Quacolé Tennis | 352305 | [352305-quacole-tennis.json](./352305-quacole-tennis.json) |
 | Quad | 241762 | [241762-quad.json](./241762-quad.json) |
-| Quad | 390985 | [390985-quad.json](./390985-quad.json) |
 | Quad Battle | 294254 | [294254-quad-battle.json](./294254-quad-battle.json) |
 | Quad Bike Crazy Driver | 292470 | [292470-quad-bike-crazy-driver.json](./292470-quad-bike-crazy-driver.json) |
 | Quad Challenge | 46212 | [46212-quad-challenge.json](./46212-quad-challenge.json) |
@@ -489,7 +488,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Entanglement | 332277 | [332277-quantum-entanglement.json](./332277-quantum-entanglement.json) |
 | Quantum Error | 132226 | [132226-quantum-error.json](./132226-quantum-error.json) |
 | Quantum Eternity | 169237 | [169237-quantum-eternity.json](./169237-quantum-eternity.json) |
-| Quantum Eye | 391737 | [391737-quantum-eye.json](./391737-quantum-eye.json) |
 | Quantum Flux | 34608 | [34608-quantum-flux.json](./34608-quantum-flux.json) |
 | Quantum Galaxy | 249659 | [249659-quantum-galaxy.json](./249659-quantum-galaxy.json) |
 | Quantum Gate | 73723 | [73723-quantum-gate.json](./73723-quantum-gate.json) |
@@ -1095,7 +1093,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiet Godo | 160058 | [160058-quiet-godo.json](./160058-quiet-godo.json) |
 | Quiet Grid | 435758 | [435758-quiet-grid.json](./435758-quiet-grid.json) |
 | Quiet House Massacre | 317023 | [317023-quiet-house-massacre.json](./317023-quiet-house-massacre.json) |
-| Quiet in the Library | 390688 | [390688-quiet-in-the-library.json](./390688-quiet-in-the-library.json) |
 | Quiet Invasion | 248871 | [248871-quiet-invasion.json](./248871-quiet-invasion.json) |
 | Quiet is the Eyes | 279263 | [279263-quiet-is-the-eyes.json](./279263-quiet-is-the-eyes.json) |
 | Quiet Manor | 229906 | [229906-quiet-manor.json](./229906-quiet-manor.json) |
