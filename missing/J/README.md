@@ -648,7 +648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jane Angel 2: Fallen Heaven | 156606 | [156606-jane-angel-2-fallen-heaven.json](./156606-jane-angel-2-fallen-heaven.json) |
 | Jane Austen Simulator: Pride and Prejudice | 372611 | [372611-jane-austen-simulator-pride-and-prejudice.json](./372611-jane-austen-simulator-pride-and-prejudice.json) |
 | Jane Austen's 8-bit Adventure | 246823 | [246823-jane-austens-8-bit-adventure.json](./246823-jane-austens-8-bit-adventure.json) |
-| Jane Doe | 395351 | [395351-jane-doe.json](./395351-jane-doe.json) |
 | Jane Skriff | 138611 | [138611-jane-skriff.json](./138611-jane-skriff.json) |
 | Jane the Office Slut | 217988 | [217988-jane-the-office-slut.json](./217988-jane-the-office-slut.json) |
 | Jane the Reaper | 191133 | [191133-jane-the-reaper.json](./191133-jane-the-reaper.json) |
@@ -1716,7 +1715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jian Xiao Travel | 303325 | [303325-jian-xiao-travel.json](./303325-jian-xiao-travel.json) |
 | Jian Yu Ji Ban | 158853 | [158853-jian-yu-ji-ban.json](./158853-jian-yu-ji-ban.json) |
 | Jiàn zhī Hún | 68863 | [68863-jian-zhi-hun.json](./68863-jian-zhi-hun.json) |
-| Jiānchén Xǐyuān Lù | 395114 | [395114-jianchen-xiyuan-lu.json](./395114-jianchen-xiyuan-lu.json) |
 | Jiàndào Xiānyǔ | 147387 | [147387-jiandao-xianyu.json](./147387-jiandao-xianyu.json) |
 | Jiang Yao Shen Bing | 158502 | [158502-jiang-yao-shen-bing.json](./158502-jiang-yao-shen-bing.json) |
 | Jianghu Chronicles | 303591 | [303591-jianghu-chronicles.json](./303591-jianghu-chronicles.json) |
@@ -2308,7 +2306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jinni: Haunted House | 296534 | [296534-jinni-haunted-house.json](./296534-jinni-haunted-house.json) |
 | Jinro Metropolis | 325996 | [325996-jinro-metropolis.json](./325996-jinro-metropolis.json) |
 | Jinrou Game | 296100 | [296100-jinrou-game.json](./296100-jinrou-game.json) |
-| Jinrui no Minasama he: Suhaaya Shuka | 394890 | [394890-jinrui-no-minasama-he-suhaaya-shuka.json](./394890-jinrui-no-minasama-he-suhaaya-shuka.json) |
 | Jinsei 8-man-7000-kai no Shokuji wo Tanoshiku suru: Oishiku Kiwameru Shokutsuu DS - Otona no Shuumatsu Henshuu-bu Gensen no Osusume Tenpo Jouhou Iri | 269591 | [269591-jinsei-8-man-7000-kai-no-shokuji-wo-tanoshiku-suru-oishiku-kiwameru-shokutsuu-ds-otona-no-shuumatsu-henshuu-bu-gensen-no-osusume-tenpo-jouhou-iri.json](./269591-jinsei-8-man-7000-kai-no-shokuji-wo-tanoshiku-suru-oishiku-kiwameru-shokutsuu-ds-otona-no-shuumatsu-henshuu-bu-gensen-no-osusume-tenpo-jouhou-iri.json) |
 | Jinsei Game | 269780 | [269780-jinsei-game.json](./269780-jinsei-game.json) |
 | Jinsei Game | 344509 | [344509-jinsei-game.json](./344509-jinsei-game.json) |
@@ -2580,7 +2577,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | John Christian 2 | 195141 | [195141-john-christian-2.json](./195141-john-christian-2.json) |
 | John Christian 3.0 | 274458 | [274458-john-christian-3-0.json](./274458-john-christian-3-0.json) |
 | John Citizen | 388040 | [388040-john-citizen.json](./388040-john-citizen.json) |
-| John Clicker | 394705 | [394705-john-clicker.json](./394705-john-clicker.json) |
 | John Conway's Game of Life | 311354 | [311354-john-conways-game-of-life.json](./311354-john-conways-game-of-life.json) |
 | John Deere American Farmer: Deluxe Edition | 210132 | [210132-john-deere-american-farmer-deluxe-edition.json](./210132-john-deere-american-farmer-deluxe-edition.json) |
 | John Deere: American Builder Deluxe | 79589 | [79589-john-deere-american-builder-deluxe.json](./79589-john-deere-american-builder-deluxe.json) |
@@ -2933,7 +2929,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey | 85680 | [85680-journey.json](./85680-journey.json) |
 | Journey 2050 | 89801 | [89801-journey-2050.json](./89801-journey-2050.json) |
 | Journey Across Japan: Mysteries of Mt Aso | 326149 | [326149-journey-across-japan-mysteries-of-mt-aso.json](./326149-journey-across-japan-mysteries-of-mt-aso.json) |
-| Journey Back to Dreamspace | 394470 | [394470-journey-back-to-dreamspace.json](./394470-journey-back-to-dreamspace.json) |
 | Journey Beyond the Edge of the World | 261717 | [261717-journey-beyond-the-edge-of-the-world.json](./261717-journey-beyond-the-edge-of-the-world.json) |
 | Journey Card | 366143 | [366143-journey-card.json](./366143-journey-card.json) |
 | Journey Escape | 22415 | [22415-journey-escape.json](./22415-journey-escape.json) |
@@ -3331,7 +3326,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jujutsu Kaisen: Cursed Clash - The Shibuya Incident | 307753 | [307753-jujutsu-kaisen-cursed-clash-the-shibuya-incident.json](./307753-jujutsu-kaisen-cursed-clash-the-shibuya-incident.json) |
 | Jujutsu Kaisen: Cursed Clash - Ultimate Edition | 276325 | [276325-jujutsu-kaisen-cursed-clash-ultimate-edition.json](./276325-jujutsu-kaisen-cursed-clash-ultimate-edition.json) |
 | Jujutsu Kaisen: Phantom Parade | 174523 | [174523-jujutsu-kaisen-phantom-parade.json](./174523-jujutsu-kaisen-phantom-parade.json) |
-| Jujutsu RBI | 395311 | [395311-jujutsu-rbi.json](./395311-jujutsu-rbi.json) |
 | Jujutsutchi | 230075 | [230075-jujutsutchi.json](./230075-jujutsutchi.json) |
 | Jujutsutchi 0 | 230186 | [230186-jujutsutchi-0.json](./230186-jujutsutchi-0.json) |
 | Jukai Maze | 387051 | [387051-jukai-maze.json](./387051-jukai-maze.json) |
@@ -3976,7 +3970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junk on Wheels | 126316 | [126316-junk-on-wheels.json](./126316-junk-on-wheels.json) |
 | Junk Planet | 116637 | [116637-junk-planet.json](./116637-junk-planet.json) |
 | Junk Race | 246988 | [246988-junk-race.json](./246988-junk-race.json) |
-| Junk Sec | 394901 | [394901-junk-sec.json](./394901-junk-sec.json) |
 | Junk Shop Telescope | 145475 | [145475-junk-shop-telescope.json](./145475-junk-shop-telescope.json) |
 | Junk Survivor | 246075 | [246075-junk-survivor.json](./246075-junk-survivor.json) |
 | Junk Truck | 105461 | [105461-junk-truck.json](./105461-junk-truck.json) |
