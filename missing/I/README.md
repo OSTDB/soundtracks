@@ -5339,6 +5339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Internet Cafe Mini Games 10 in 1 | 267852 | [267852-internet-cafe-mini-games-10-in-1.json](./267852-internet-cafe-mini-games-10-in-1.json) |
 | Internet Cafe Simulator | 125426 | [125426-internet-cafe-simulator.json](./125426-internet-cafe-simulator.json) |
 | Internet Cafe Simulator 2025 | 324999 | [324999-internet-cafe-simulator-2025.json](./324999-internet-cafe-simulator-2025.json) |
+| Internet Cafe Simulator 3 | 438067 | [438067-internet-cafe-simulator-3.json](./438067-internet-cafe-simulator-3.json) |
 | Internet Checkers | 298734 | [298734-internet-checkers.json](./298734-internet-checkers.json) |
 | Internet Checkers | 63071 | [63071-internet-checkers.json](./63071-internet-checkers.json) |
 | Internet City | 231753 | [231753-internet-city.json](./231753-internet-city.json) |
