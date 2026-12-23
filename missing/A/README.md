@@ -4935,6 +4935,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Sunset | 258348 | [258348-after-sunset.json](./258348-after-sunset.json) |
 | After Tasks | 316457 | [316457-after-tasks.json](./316457-after-tasks.json) |
 | After The Afterlife | 361684 | [361684-after-the-afterlife.json](./361684-after-the-afterlife.json) |
+| After the Ash | 436849 | [436849-after-the-ash.json](./436849-after-the-ash.json) |
 | After the Bell Rings | 148052 | [148052-after-the-bell-rings.json](./148052-after-the-bell-rings.json) |
 | After the Crash: Colony | 379499 | [379499-after-the-crash-colony.json](./379499-after-the-crash-colony.json) |
 | After the Curtain Call | 377042 | [377042-after-the-curtain-call.json](./377042-after-the-curtain-call.json) |
@@ -9216,6 +9217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amber's Tale | 247948 | [247948-ambers-tale.json](./247948-ambers-tale.json) |
 | Amber's Tales: The Isle of Dead Ships | 58024 | [58024-ambers-tales-the-isle-of-dead-ships.json](./58024-ambers-tales-the-isle-of-dead-ships.json) |
 | AmberCity | 101062 | [101062-ambercity.json](./101062-ambercity.json) |
+| Ambercroft | 436856 | [436856-ambercroft.json](./436856-ambercroft.json) |
 | Amberial | 261918 | [261918-amberial.json](./261918-amberial.json) |
 | Amberial Dreams | 107773 | [107773-amberial-dreams.json](./107773-amberial-dreams.json) |
 | Amberial: Nebulosa Realms | 273698 | [273698-amberial-nebulosa-realms.json](./273698-amberial-nebulosa-realms.json) |
