@@ -412,7 +412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zavod | 331602 | [331602-zavod.json](./331602-zavod.json) |
 | Zavod | 367584 | [367584-zavod.json](./367584-zavod.json) |
 | Zavod: Conveyor Logic | 298623 | [298623-zavod-conveyor-logic.json](./298623-zavod-conveyor-logic.json) |
-| Zawisza The Black | 393894 | [393894-zawisza-the-black.json](./393894-zawisza-the-black.json) |
 | Zax: The Alien Hunter | 22013 | [22013-zax-the-alien-hunter.json](./22013-zax-the-alien-hunter.json) |
 | Zaxoid | 392247 | [392247-zaxoid.json](./392247-zaxoid.json) |
 | Zaxterion: Space Frenzy! | 203877 | [203877-zaxterion-space-frenzy.json](./203877-zaxterion-space-frenzy.json) |
@@ -970,7 +969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zerahypt | 47041 | [47041-zerahypt.json](./47041-zerahypt.json) |
 | Zeramida | 274018 | [274018-zeramida.json](./274018-zeramida.json) |
 | Zereoton Hauntings | 360662 | [360662-zereoton-hauntings.json](./360662-zereoton-hauntings.json) |
-| Zeri Factory | 393534 | [393534-zeri-factory.json](./393534-zeri-factory.json) |
 | Zeriliah Chronicles | 153924 | [153924-zeriliah-chronicles.json](./153924-zeriliah-chronicles.json) |
 | Zerion 12 | 371506 | [371506-zerion-12.json](./371506-zerion-12.json) |
 | Zerium War: Destiny | 345956 | [345956-zerium-war-destiny.json](./345956-zerium-war-destiny.json) |
@@ -1417,7 +1415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zippy the Circle: Special | 229474 | [229474-zippy-the-circle-special.json](./229474-zippy-the-circle-special.json) |
 | Zippy the Porcupine | 18411 | [18411-zippy-the-porcupine.json](./18411-zippy-the-porcupine.json) |
 | Zippy Zombi | 73813 | [73813-zippy-zombi.json](./73813-zippy-zombi.json) |
-| ZipZaps Street Rally | 394057 | [394057-zipzaps-street-rally.json](./394057-zipzaps-street-rally.json) |
 | Ziq | 105068 | [105068-ziq.json](./105068-ziq.json) |
 | Ziria | 106091 | [106091-ziria.json](./106091-ziria.json) |
 | Ziriax | 80305 | [80305-ziriax.json](./80305-ziriax.json) |
@@ -2521,7 +2518,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zooblies | 231104 | [231104-zooblies.json](./231104-zooblies.json) |
 | Zoocastle | 234991 | [234991-zoocastle.json](./234991-zoocastle.json) |
 | Zoocatchers | 437188 | [437188-zoocatchers.json](./437188-zoocatchers.json) |
-| Zooclan | 394137 | [394137-zooclan.json](./394137-zooclan.json) |
 | Zooconomy | 149141 | [149141-zooconomy.json](./149141-zooconomy.json) |
 | Zoocube | 248467 | [248467-zoocube.json](./248467-zoocube.json) |
 | Zoocube | 248468 | [248468-zoocube.json](./248468-zoocube.json) |
