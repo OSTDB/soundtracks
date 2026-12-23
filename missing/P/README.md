@@ -10040,6 +10040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plantoons | 341570 | [341570-plantoons.json](./341570-plantoons.json) |
 | Plants | 101330 | [101330-plants.json](./101330-plants.json) |
 | Plants | 185394 | [185394-plants.json](./185394-plants.json) |
+| Plants & Zombies | 438017 | [438017-plants-and-zombies.json](./438017-plants-and-zombies.json) |
 | Plants Huddled Together | 315303 | [315303-plants-huddled-together.json](./315303-plants-huddled-together.json) |
 | Plants in Rush | 287718 | [287718-plants-in-rush.json](./287718-plants-in-rush.json) |
 | Plants vs Animals | 298381 | [298381-plants-vs-animals.json](./298381-plants-vs-animals.json) |
@@ -10097,6 +10098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plants vs. Zombies: GOTY Edition | 20546 | [20546-plants-vs-zombies-goty-edition.json](./20546-plants-vs-zombies-goty-edition.json) |
 | Plants vs. Zombies: Heroes | 25230 | [25230-plants-vs-zombies-heroes.json](./25230-plants-vs-zombies-heroes.json) |
 | Plants vs. Zombies: Match | 287877 | [287877-plants-vs-zombies-match.json](./287877-plants-vs-zombies-match.json) |
+| Plants vs. Zombies: Mixed Bag | 438005 | [438005-plants-vs-zombies-mixed-bag.json](./438005-plants-vs-zombies-mixed-bag.json) |
 | Plants vs. Zombies: Original Edition | 310568 | [310568-plants-vs-zombies-original-edition.json](./310568-plants-vs-zombies-original-edition.json) |
 | Plants vs. Zombies: Project Hot Tub | 284391 | [284391-plants-vs-zombies-project-hot-tub.json](./284391-plants-vs-zombies-project-hot-tub.json) |
 | Plants vs. Zombies: Replanted | 358529 | [358529-plants-vs-zombies-replanted.json](./358529-plants-vs-zombies-replanted.json) |
@@ -11423,6 +11425,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Africanus | 298010 | [298010-pokemon-africanus.json](./298010-pokemon-africanus.json) |
 | Pokémon Ageless | 360182 | [360182-pokemon-ageless.json](./360182-pokemon-ageless.json) |
 | Pokemon Alchemist | 342974 | [342974-pokemon-alchemist.json](./342974-pokemon-alchemist.json) |
+| Pokémon All-22 | 438063 | [438063-pokemon-all-22.json](./438063-pokemon-all-22.json) |
 | Pokémon Alpha Sapphire | 6898 | [6898-pokemon-alpha-sapphire.json](./6898-pokemon-alpha-sapphire.json) |
 | Pokémon Altair | 129807 | [129807-pokemon-altair.json](./129807-pokemon-altair.json) |
 | Pokémon Altar | 232685 | [232685-pokemon-altar.json](./232685-pokemon-altar.json) |
