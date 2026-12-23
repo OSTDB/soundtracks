@@ -2380,7 +2380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Absolution | 416525 | [416525-absolution.json](./416525-absolution.json) |
 | Absolution of the Dead | 345661 | [345661-absolution-of-the-dead.json](./345661-absolution-of-the-dead.json) |
 | Absolution's Apple | 228164 | [228164-absolutions-apple.json](./228164-absolutions-apple.json) |
-| Absølve | 388778 | [388778-abs-lve.json](./388778-abs-lve.json) |
 | Absolved | 389697 | [389697-absolved.json](./389697-absolved.json) |
 | Absolver: Adalian Forest Pack | 223817 | [223817-absolver-adalian-forest-pack.json](./223817-absolver-adalian-forest-pack.json) |
 | Absolver: Deluxe Edition | 52555 | [52555-absolver-deluxe-edition.json](./52555-absolver-deluxe-edition.json) |
