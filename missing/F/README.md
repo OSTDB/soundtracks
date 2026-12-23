@@ -11277,7 +11277,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fortune Detective | 301485 | [301485-fortune-detective.json](./301485-fortune-detective.json) |
 | Fortune Familia | 235917 | [235917-fortune-familia.json](./235917-fortune-familia.json) |
 | Fortune Follow: The Mansion | 243301 | [243301-fortune-follow-the-mansion.json](./243301-fortune-follow-the-mansion.json) |
-| Fortune Fragments | 391788 | [391788-fortune-fragments.json](./391788-fortune-fragments.json) |
 | Fortune Handlers | 235493 | [235493-fortune-handlers.json](./235493-fortune-handlers.json) |
 | Fortune Hunter | 292047 | [292047-fortune-hunter.json](./292047-fortune-hunter.json) |
 | Fortune Hunters | 117729 | [117729-fortune-hunters.json](./117729-fortune-hunters.json) |
