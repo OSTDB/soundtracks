@@ -303,7 +303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zanda Bakumatsu Shinsengumi | 331079 | [331079-zanda-bakumatsu-shinsengumi.json](./331079-zanda-bakumatsu-shinsengumi.json) |
 | Zandronum | 229496 | [229496-zandronum.json](./229496-zandronum.json) |
 | Zane | 233734 | [233734-zane.json](./233734-zane.json) |
-| Zanerdin: The Unbound | 391286 | [391286-zanerdin-the-unbound.json](./391286-zanerdin-the-unbound.json) |
 | Zanfium Tower | 173838 | [173838-zanfium-tower.json](./173838-zanfium-tower.json) |
 | Zangeki no Reginleiv | 22965 | [22965-zangeki-no-reginleiv.json](./22965-zangeki-no-reginleiv.json) |
 | Zango's Shark Adventure | 150708 | [150708-zangos-shark-adventure.json](./150708-zangos-shark-adventure.json) |
@@ -1097,7 +1096,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero Visibility | 229506 | [229506-zero-visibility.json](./229506-zero-visibility.json) |
 | Zero Volt X | 176960 | [176960-zero-volt-x.json](./176960-zero-volt-x.json) |
 | Zero Vortex | 271549 | [271549-zero-vortex.json](./271549-zero-vortex.json) |
-| Zero Warning: Burnt Out | 391008 | [391008-zero-warning-burnt-out.json](./391008-zero-warning-burnt-out.json) |
 | Zero Wing | 4412 | [4412-zero-wing.json](./4412-zero-wing.json) |
 | Zero World | 211216 | [211216-zero-world.json](./211216-zero-world.json) |
 | Zero Wrath Vendetta | 149322 | [149322-zero-wrath-vendetta.json](./149322-zero-wrath-vendetta.json) |
@@ -1275,7 +1273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zhu Zhu Pets 2: The Wild Bunch | 47878 | [47878-zhu-zhu-pets-2-the-wild-bunch.json](./47878-zhu-zhu-pets-2-the-wild-bunch.json) |
 | Zhu Zhu Pets: Quest for Zhu | 122524 | [122524-zhu-zhu-pets-quest-for-zhu.json](./122524-zhu-zhu-pets-quest-for-zhu.json) |
 | Zhu Zhu Puppies | 60178 | [60178-zhu-zhu-puppies.json](./60178-zhu-zhu-puppies.json) |
-| Zhuan Zhu Assassinating King Liao | 391409 | [391409-zhuan-zhu-assassinating-king-liao.json](./391409-zhuan-zhu-assassinating-king-liao.json) |
 | Zhuishu | 330653 | [330653-zhuishu.json](./330653-zhuishu.json) |
 | Zhulik.exe | 81770 | [81770-zhulik-exe.json](./81770-zhulik-exe.json) |
 | Zhúlù | 434137 | [434137-zhulu.json](./434137-zhulu.json) |
