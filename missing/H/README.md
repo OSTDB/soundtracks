@@ -11164,6 +11164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoshikage no Yakata Satsujin Jiken | 295062 | [295062-hoshikage-no-yakata-satsujin-jiken.json](./295062-hoshikage-no-yakata-satsujin-jiken.json) |
 | Hoshimago | 236341 | [236341-hoshimago.json](./236341-hoshimago.json) |
 | Hoshimi Gakuen Cafe 3D2D | 438056 | [438056-hoshimi-gakuen-cafe-3d2d.json](./438056-hoshimi-gakuen-cafe-3d2d.json) |
+| Hoshimori no Oukoku | 437352 | [437352-hoshimori-no-oukoku.json](./437352-hoshimori-no-oukoku.json) |
 | Hoshis Elektronauts | 81957 | [81957-hoshis-elektronauts.json](./81957-hoshis-elektronauts.json) |
 | Hoshizora e Kakaru Hashi AA | 144889 | [144889-hoshizora-e-kakaru-hashi-aa.json](./144889-hoshizora-e-kakaru-hashi-aa.json) |
 | Hoshizora he Kakaru Hashi | 60656 | [60656-hoshizora-he-kakaru-hashi.json](./60656-hoshizora-he-kakaru-hashi.json) |
