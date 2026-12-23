@@ -3506,7 +3506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HealQuest | 292186 | [292186-healquest.json](./292186-healquest.json) |
 | Healslut | 217999 | [217999-healslut.json](./217999-healslut.json) |
 | Health & Fitness Club Tycoon | 146200 | [146200-health-and-fitness-club-tycoon.json](./146200-health-and-fitness-club-tycoon.json) |
-| Health Audit Simulator | 393295 | [393295-health-audit-simulator.json](./393295-health-audit-simulator.json) |
 | Health Insurance Claim Denier | 340422 | [340422-health-insurance-claim-denier.json](./340422-health-insurance-claim-denier.json) |
 | Health Ninja | 365760 | [365760-health-ninja.json](./365760-health-ninja.json) |
 | Healthy Breakfast | 117674 | [117674-healthy-breakfast.json](./117674-healthy-breakfast.json) |
