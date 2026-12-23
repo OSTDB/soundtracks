@@ -1518,6 +1518,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Talewarden: Riders of the New Day | 361248 | [361248-talewarden-riders-of-the-new-day.json](./361248-talewarden-riders-of-the-new-day.json) |
 | Tali: A Roman Empire Game of Chance | 344489 | [344489-tali-a-roman-empire-game-of-chance.json](./344489-tali-a-roman-empire-game-of-chance.json) |
 | Talif's Journey | 123726 | [123726-talifs-journey.json](./123726-talifs-journey.json) |
+| Talín: The Adventure Behind the Story | 437256 | [437256-talin-the-adventure-behind-the-story.json](./437256-talin-the-adventure-behind-the-story.json) |
 | Talion | 109508 | [109508-talion.json](./109508-talion.json) |
 | Talisman | 32540 | [32540-talisman.json](./32540-talisman.json) |
 | Talisman | 385400 | [385400-talisman.json](./385400-talisman.json) |
@@ -8072,6 +8073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Copper Age | 217913 | [217913-the-copper-age.json](./217913-the-copper-age.json) |
 | The Copper Canyon Dixie Dash | 144884 | [144884-the-copper-canyon-dixie-dash.json](./144884-the-copper-canyon-dixie-dash.json) |
 | The Copper Canyon Shoot Out | 116501 | [116501-the-copper-canyon-shoot-out.json](./116501-the-copper-canyon-shoot-out.json) |
+| The Copper Hill | 437354 | [437354-the-copper-hill.json](./437354-the-copper-hill.json) |
 | The Copperfield Department | 326967 | [326967-the-copperfield-department.json](./326967-the-copperfield-department.json) |
 | The Core | 320039 | [320039-the-core.json](./320039-the-core.json) |
 | The Core | 376279 | [376279-the-core.json](./376279-the-core.json) |
@@ -14184,6 +14186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lost City of Malathedra | 35670 | [35670-the-lost-city-of-malathedra.json](./35670-the-lost-city-of-malathedra.json) |
 | The Lost Clown | 268736 | [268736-the-lost-clown.json](./268736-the-lost-clown.json) |
 | The Lost Compressor | 305694 | [305694-the-lost-compressor.json](./305694-the-lost-compressor.json) |
+| The Lost Counter | 437358 | [437358-the-lost-counter.json](./437358-the-lost-counter.json) |
 | The Lost Crown | 11621 | [11621-the-lost-crown.json](./11621-the-lost-crown.json) |
 | The Lost Crown | 233731 | [233731-the-lost-crown.json](./233731-the-lost-crown.json) |
 | The Lost Crown of Queen Anne | 70072 | [70072-the-lost-crown-of-queen-anne.json](./70072-the-lost-crown-of-queen-anne.json) |
@@ -18123,6 +18126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Solivagants (or, Videogames Fail at Character Context) | 141914 | [141914-the-solivagants-or-videogames-fail-at-character-context.json](./141914-the-solivagants-or-videogames-fail-at-character-context.json) |
 | The Solus Project | 11221 | [11221-the-solus-project.json](./11221-the-solus-project.json) |
 | The Somerton Man | 201058 | [201058-the-somerton-man.json](./201058-the-somerton-man.json) |
+| The Somnus Fracture | 437267 | [437267-the-somnus-fracture.json](./437267-the-somnus-fracture.json) |
 | The Son of Art | 346279 | [346279-the-son-of-art.json](./346279-the-son-of-art.json) |
 | The Song of Awakening | 311178 | [311178-the-song-of-awakening.json](./311178-the-song-of-awakening.json) |
 | The Song of Calirum | 182890 | [182890-the-song-of-calirum.json](./182890-the-song-of-calirum.json) |
