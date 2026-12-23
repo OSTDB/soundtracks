@@ -894,7 +894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Echoes in the Deep: A Fateforge Tale | 302326 | [302326-echoes-in-the-deep-a-fateforge-tale.json](./302326-echoes-in-the-deep-a-fateforge-tale.json) |
 | Echoes in the Storm | 373216 | [373216-echoes-in-the-storm.json](./373216-echoes-in-the-storm.json) |
 | Echoes in White | 110723 | [110723-echoes-in-white.json](./110723-echoes-in-white.json) |
-| Echoes of a Thread | 393053 | [393053-echoes-of-a-thread.json](./393053-echoes-of-a-thread.json) |
 | Echoes of a Turnabout: Franziska von Karma | 318768 | [318768-echoes-of-a-turnabout-franziska-von-karma.json](./318768-echoes-of-a-turnabout-franziska-von-karma.json) |
 | Echoes of Adventure | 346261 | [346261-echoes-of-adventure.json](./346261-echoes-of-adventure.json) |
 | Echoes of Aeons | 139142 | [139142-echoes-of-aeons.json](./139142-echoes-of-aeons.json) |
@@ -1246,7 +1245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eden's Prison | 350517 | [350517-edens-prison.json](./350517-edens-prison.json) |
 | Eden's Quest: The Hunt for Akua | 53991 | [53991-edens-quest-the-hunt-for-akua.json](./53991-edens-quest-the-hunt-for-akua.json) |
 | Eden* | 36272 | [36272-eden.json](./36272-eden.json) |
-| EdeN404 | 392577 | [392577-eden404.json](./392577-eden404.json) |
 | Edenbound | 295813 | [295813-edenbound.json](./295813-edenbound.json) |
 | Edenfall | 321940 | [321940-edenfall.json](./321940-edenfall.json) |
 | Edenfall: Legacy of the First Wardens | 235937 | [235937-edenfall-legacy-of-the-first-wardens.json](./235937-edenfall-legacy-of-the-first-wardens.json) |
@@ -1408,7 +1406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EEK3 Virtual Show Floor | 145630 | [145630-eek3-virtual-show-floor.json](./145630-eek3-virtual-show-floor.json) |
 | EekoWorld | 234400 | [234400-eekoworld.json](./234400-eekoworld.json) |
 | Eel Game | 361295 | [361295-eel-game.json](./361295-eel-game.json) |
-| Eel on Mask | 392752 | [392752-eel-on-mask.json](./392752-eel-on-mask.json) |
 | Eelah | 190893 | [190893-eelah.json](./190893-eelah.json) |
 | Eelbay | 259326 | [259326-eelbay.json](./259326-eelbay.json) |
 | Een Wonderlijk Avontuur met Pardoes de Tovernar | 242643 | [242643-een-wonderlijk-avontuur-met-pardoes-de-tovernar.json](./242643-een-wonderlijk-avontuur-met-pardoes-de-tovernar.json) |
@@ -1452,7 +1449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Effigy | 218715 | [218715-effigy.json](./218715-effigy.json) |
 | Effigy: The Descent | 200385 | [200385-effigy-the-descent.json](./200385-effigy-the-descent.json) |
 | Effing Hail | 314706 | [314706-effing-hail.json](./314706-effing-hail.json) |
-| Effing Meteors | 392598 | [392598-effing-meteors.json](./392598-effing-meteors.json) |
 | Effing Worms | 210662 | [210662-effing-worms.json](./210662-effing-worms.json) |
 | Efflorescence of Lust | 286420 | [286420-efflorescence-of-lust.json](./286420-efflorescence-of-lust.json) |
 | Effortworld | 265655 | [265655-effortworld.json](./265655-effortworld.json) |
@@ -1705,7 +1701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eggsplorer | 240620 | [240620-eggsplorer.json](./240620-eggsplorer.json) |
 | Eggsplosion | 145202 | [145202-eggsplosion.json](./145202-eggsplosion.json) |
 | Eggsplosion | 304284 | [304284-eggsplosion.json](./304284-eggsplosion.json) |
-| Eggstinct! | 392254 | [392254-eggstinct.json](./392254-eggstinct.json) |
 | Eggstraction | 294300 | [294300-eggstraction.json](./294300-eggstraction.json) |
 | Eggstraordinary Goose Chase | 348002 | [348002-eggstraordinary-goose-chase.json](./348002-eggstraordinary-goose-chase.json) |
 | Eggtastic | 382805 | [382805-eggtastic.json](./382805-eggtastic.json) |
@@ -1791,7 +1786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EGZ | 386650 | [386650-egz.json](./386650-egz.json) |
 | Ehandcipation | 119874 | [119874-ehandcipation.json](./119874-ehandcipation.json) |
 | Ehrgeiz | 1361 | [1361-ehrgeiz.json](./1361-ehrgeiz.json) |
-| Ehub Cities: Blackout | 392004 | [392004-ehub-cities-blackout.json](./392004-ehub-cities-blackout.json) |
 | Eia | 149319 | [149319-eia.json](./149319-eia.json) |
 | Eidetus | 125898 | [125898-eidetus.json](./125898-eidetus.json) |
 | Eidolon | 122709 | [122709-eidolon.json](./122709-eidolon.json) |
@@ -1802,7 +1796,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eidolons: Nethergate | 116818 | [116818-eidolons-nethergate.json](./116818-eidolons-nethergate.json) |
 | Eidols | 210957 | [210957-eidols.json](./210957-eidols.json) |
 | Eien | 246738 | [246738-eien.json](./246738-eien.json) |
-| Eien | 392743 | [392743-eien.json](./392743-eien.json) |
 | Eien no Aselia Expansion: The Spirit of Eternity Sword | 63445 | [63445-eien-no-aselia-expansion-the-spirit-of-eternity-sword.json](./63445-eien-no-aselia-expansion-the-spirit-of-eternity-sword.json) |
 | Eien no Aselia: Kono Daichi no Hate de | 138301 | [138301-eien-no-aselia-kono-daichi-no-hate-de.json](./138301-eien-no-aselia-kono-daichi-no-hate-de.json) |
 | Eien no Filena | 15899 | [15899-eien-no-filena.json](./15899-eien-no-filena.json) |
@@ -2310,7 +2303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electronics Puzzle Lab | 264799 | [264799-electronics-puzzle-lab.json](./264799-electronics-puzzle-lab.json) |
 | Electronics Puzzle Lab 1 & 2 Collection | 378830 | [378830-electronics-puzzle-lab-1-and-2-collection.json](./378830-electronics-puzzle-lab-1-and-2-collection.json) |
 | Electronics Puzzle Lab 2 | 362342 | [362342-electronics-puzzle-lab-2.json](./362342-electronics-puzzle-lab-2.json) |
-| Electronics Shop Simulator | 392100 | [392100-electronics-shop-simulator.json](./392100-electronics-shop-simulator.json) |
 | Electronics Store Simulator | 372961 | [372961-electronics-store-simulator.json](./372961-electronics-store-simulator.json) |
 | Electronics Supermarket Simulator | 326445 | [326445-electronics-supermarket-simulator.json](./326445-electronics-supermarket-simulator.json) |
 | Electroplankton | 18340 | [18340-electroplankton.json](./18340-electroplankton.json) |
@@ -2622,7 +2614,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elevenses | 228178 | [228178-elevenses.json](./228178-elevenses.json) |
 | Elevenses: The Flask | 123974 | [123974-elevenses-the-flask.json](./123974-elevenses-the-flask.json) |
 | Eleventh: Unsacred | 255165 | [255165-eleventh-unsacred.json](./255165-eleventh-unsacred.json) |
-| Elevral | 393044 | [393044-elevral.json](./393044-elevral.json) |
 | Elewar: Fused Survivors | 258285 | [258285-elewar-fused-survivors.json](./258285-elewar-fused-survivors.json) |
 | Elex | 11567 | [11567-elex.json](./11567-elex.json) |
 | Elex II | 55147 | [55147-elex-ii.json](./55147-elex-ii.json) |
@@ -2650,7 +2641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elf Epizode One | 114356 | [114356-elf-epizode-one.json](./114356-elf-epizode-one.json) |
 | Elf Gets Pissed | 261183 | [261183-elf-gets-pissed.json](./261183-elf-gets-pissed.json) |
 | Elf Girl Pinball | 212891 | [212891-elf-girl-pinball.json](./212891-elf-girl-pinball.json) |
-| Elf Girls | 393045 | [393045-elf-girls.json](./393045-elf-girls.json) |
 | Elf Kicker | 285417 | [285417-elf-kicker.json](./285417-elf-kicker.json) |
 | Elf Kicker: Level Pack (10 Levels) | 293446 | [293446-elf-kicker-level-pack-10-levels.json](./293446-elf-kicker-level-pack-10-levels.json) |
 | Elf Manor | 126422 | [126422-elf-manor.json](./126422-elf-manor.json) |
@@ -2890,7 +2880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elmo's Deep Sea Adventure | 71513 | [71513-elmos-deep-sea-adventure.json](./71513-elmos-deep-sea-adventure.json) |
 | Elmo's Kangaroo of the damned: Punishment Edition | 171404 | [171404-elmos-kangaroo-of-the-damned-punishment-edition.json](./171404-elmos-kangaroo-of-the-damned-punishment-edition.json) |
 | Elmo's Preschool | 201886 | [201886-elmos-preschool.json](./201886-elmos-preschool.json) |
-| Elmo's Reading Basics | 392088 | [392088-elmos-reading-basics.json](./392088-elmos-reading-basics.json) |
 | Elmo's World: Elmo's Big Discoveries | 70700 | [70700-elmos-world-elmos-big-discoveries.json](./70700-elmos-world-elmos-big-discoveries.json) |
 | Elnark no Zaihou | 48507 | [48507-elnark-no-zaihou.json](./48507-elnark-no-zaihou.json) |
 | Elo 1100 Chess | 192404 | [192404-elo-1100-chess.json](./192404-elo-1100-chess.json) |
@@ -3587,7 +3576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empty Shell: The Loop | 302365 | [302365-empty-shell-the-loop.json](./302365-empty-shell-the-loop.json) |
 | Empty Soul | 139287 | [139287-empty-soul.json](./139287-empty-soul.json) |
 | Empty Soul: S&S Edition | 32914 | [32914-empty-soul-s-and-s-edition.json](./32914-empty-soul-s-and-s-edition.json) |
-| Empty the Ocean With a Bucket | 392927 | [392927-empty-the-ocean-with-a-bucket.json](./392927-empty-the-ocean-with-a-bucket.json) |
 | Empty Throne | 370175 | [370175-empty-throne.json](./370175-empty-throne.json) |
 | Empty Town | 102293 | [102293-empty-town.json](./102293-empty-town.json) |
 | Empty Universe | 129464 | [129464-empty-universe.json](./129464-empty-universe.json) |
@@ -4103,13 +4091,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endless Survival | 137856 | [137856-endless-survival.json](./137856-endless-survival.json) |
 | Endless Swarm | 70626 | [70626-endless-swarm.json](./70626-endless-swarm.json) |
 | Endless Tactics | 292379 | [292379-endless-tactics.json](./292379-endless-tactics.json) |
-| Endless Tactics: Trial Run | 392703 | [392703-endless-tactics-trial-run.json](./392703-endless-tactics-trial-run.json) |
 | Endless TD | 388515 | [388515-endless-td.json](./388515-endless-td.json) |
 | Endless Thief: a Furry Stealth Adventure | 201567 | [201567-endless-thief-a-furry-stealth-adventure.json](./201567-endless-thief-a-furry-stealth-adventure.json) |
 | Endless Thunder | 284278 | [284278-endless-thunder.json](./284278-endless-thunder.json) |
 | Endless Torture | 275186 | [275186-endless-torture.json](./275186-endless-torture.json) |
 | Endless Tower | 244532 | [244532-endless-tower.json](./244532-endless-tower.json) |
-| Endless Tower | 392594 | [392594-endless-tower.json](./392594-endless-tower.json) |
 | Endless Treasure Hunt | 74145 | [74145-endless-treasure-hunt.json](./74145-endless-treasure-hunt.json) |
 | Endless Truck | 261084 | [261084-endless-truck.json](./261084-endless-truck.json) |
 | Endless Turns | 117807 | [117807-endless-turns.json](./117807-endless-turns.json) |
@@ -4594,7 +4580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Entombed Enhanced | 71394 | [71394-entombed-enhanced.json](./71394-entombed-enhanced.json) |
 | Entomophobia | 195153 | [195153-entomophobia.json](./195153-entomophobia.json) |
 | Entomorph: Plague of the Darkfall | 3138 | [3138-entomorph-plague-of-the-darkfall.json](./3138-entomorph-plague-of-the-darkfall.json) |
-| Entrance 8 Iriguchi | 391864 | [391864-entrance-8-iriguchi.json](./391864-entrance-8-iriguchi.json) |
 | Entrance No.9 | 390875 | [390875-entrance-no-9.json](./390875-entrance-no-9.json) |
 | Entrapment | 148785 | [148785-entrapment.json](./148785-entrapment.json) |
 | Entre Laços e Amassos | 215790 | [215790-entre-lacos-e-amassos.json](./215790-entre-lacos-e-amassos.json) |
@@ -5442,7 +5427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Fishstop 3D | 149614 | [149614-escape-fishstop-3d.json](./149614-escape-fishstop-3d.json) |
 | Escape Floor 13 | 320650 | [320650-escape-floor-13.json](./320650-escape-floor-13.json) |
 | Escape from 1927 | 240498 | [240498-escape-from-1927.json](./240498-escape-from-1927.json) |
-| Escape from 8-Bit High | 392212 | [392212-escape-from-8-bit-high.json](./392212-escape-from-8-bit-high.json) |
 | Escape From a Deserted Island: The Adventures of Nyanzou & Kumakichi | 154979 | [154979-escape-from-a-deserted-island-the-adventures-of-nyanzou-and-kumakichi.json](./154979-escape-from-a-deserted-island-the-adventures-of-nyanzou-and-kumakichi.json) |
 | Escape From A Fairytale -Snow White- | 82158 | [82158-escape-from-a-fairytale-snow-white.json](./82158-escape-from-a-fairytale-snow-white.json) |
 | Escape From A Ruined Hospital with a Girl Who Lost Emotion | 98545 | [98545-escape-from-a-ruined-hospital-with-a-girl-who-lost-emotion.json](./98545-escape-from-a-ruined-hospital-with-a-girl-who-lost-emotion.json) |
@@ -6005,7 +5989,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape Tsunami: Take Brainrots! | 388523 | [388523-escape-tsunami-take-brainrots.json](./388523-escape-tsunami-take-brainrots.json) |
 | Escape Tung Sahur Backrooms | 343500 | [343500-escape-tung-sahur-backrooms.json](./343500-escape-tung-sahur-backrooms.json) |
 | Escape Until Friday | 117591 | [117591-escape-until-friday.json](./117591-escape-until-friday.json) |
-| Escape Up | 392557 | [392557-escape-up.json](./392557-escape-up.json) |
 | Escape Vauban | 183179 | [183179-escape-vauban.json](./183179-escape-vauban.json) |
 | Escape Velocity | 113399 | [113399-escape-velocity.json](./113399-escape-velocity.json) |
 | Escape Velocity | 334070 | [334070-escape-velocity.json](./334070-escape-velocity.json) |
@@ -6645,7 +6628,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ethernia | 371979 | [371979-ethernia.json](./371979-ethernia.json) |
 | EtherOrcs | 199204 | [199204-etherorcs.json](./199204-etherorcs.json) |
 | Etherrealm | 292248 | [292248-etherrealm.json](./292248-etherrealm.json) |
-| Etherwind | 392387 | [392387-etherwind.json](./392387-etherwind.json) |
 | Ethics Empire | 374008 | [374008-ethics-empire.json](./374008-ethics-empire.json) |
 | Ethics: Journalist's Way | 113939 | [113939-ethics-journalists-way.json](./113939-ethics-journalists-way.json) |
 | EthnoGuessr | 340230 | [340230-ethnoguessr.json](./340230-ethnoguessr.json) |
@@ -8594,7 +8576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Express No. 6 | 381091 | [381091-express-no-6.json](./381091-express-no-6.json) |
 | Express PD Galore | 131736 | [131736-express-pd-galore.json](./131736-express-pd-galore.json) |
 | Express Raider | 13654 | [13654-express-raider.json](./13654-express-raider.json) |
-| Express Rider Simulator | 392602 | [392602-express-rider-simulator.json](./392602-express-rider-simulator.json) |
 | Express Simulator | 152463 | [152463-express-simulator.json](./152463-express-simulator.json) |
 | Express Thru | 141303 | [141303-express-thru.json](./141303-express-thru.json) |
 | ExpressLane | 208488 | [208488-expresslane.json](./208488-expresslane.json) |
