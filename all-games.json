@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T03:05:58.199Z",
-  "total_soundtracks": 4338,
+  "generated_at": "2026-12-23T03:25:56.737Z",
+  "total_soundtracks": 4339,
   "games": [
     {
       "igdb_id": 292844,
@@ -27159,7 +27159,7 @@
         {
           "album_name": "Luhor's Memory (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5yJfXbgDkgGkBeKV8bbEMo",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/luhors-memory-original-game-soundtrack/1878941673",
           "album_link_url": ""
         }
       ]
@@ -27502,6 +27502,20 @@
           "album_name": "Magicka 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7pFhYkDvL6PHiLvhHAa1V3",
           "apple_music_url": "https://music.apple.com/us/album/magicka-2-original-game-soundtrack/1007769453",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393665,
+      "game_name": "Maid Cafe Simulator",
+      "game_url": "https://ostdb.net/games/maid-cafe-simulator",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734be4c9256e9ef2ab92904ce4",
+      "albums": [
+        {
+          "album_name": "MAID CAFE SIMULATOR (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1LV14FbeStjsoy1bUvANd6",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
