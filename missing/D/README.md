@@ -4187,6 +4187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dead Rising/Gears of War | 141217 | [141217-dead-rising-gears-of-war.json](./141217-dead-rising-gears-of-war.json) |
 | Dead Room | 301998 | [301998-dead-room.json](./301998-dead-room.json) |
 | Dead Route | 87095 | [87095-dead-route.json](./87095-dead-route.json) |
+| Dead Route: Outlaw Trail | 437909 | [437909-dead-route-outlaw-trail.json](./437909-dead-route-outlaw-trail.json) |
 | Dead Run | 136728 | [136728-dead-run.json](./136728-dead-run.json) |
 | Dead Rush | 327277 | [327277-dead-rush.json](./327277-dead-rush.json) |
 | Dead Rush | 67806 | [67806-dead-rush.json](./67806-dead-rush.json) |
