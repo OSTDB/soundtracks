@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T21:45:55.588Z",
-  "total_soundtracks": 4372,
+  "generated_at": "2026-12-23T21:56:00.686Z",
+  "total_soundtracks": 4373,
   "games": [
     {
       "igdb_id": 292844,
@@ -43664,6 +43664,20 @@
           "album_name": "Squirrel With A Gun Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/18zJEmwpMxMhM1PQDvG9ve",
           "apple_music_url": "https://music.apple.com/us/album/squirrel-with-a-gun-original-soundtrack/1766891765",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 389118,
+      "game_name": "Stackmon",
+      "game_url": "https://ostdb.net/games/stackmon",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737581e0fa9926b7aae69cb146",
+      "albums": [
+        {
+          "album_name": "Stackmon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7jwHdd5uYQQkhZAfVpBDUM",
+          "apple_music_url": "https://music.apple.com/us/album/stackmon-original-game-soundtrack/6801240622",
           "album_link_url": ""
         }
       ]
