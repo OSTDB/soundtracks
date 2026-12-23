@@ -13199,7 +13199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SkillGrid | 117881 | [117881-skillgrid.json](./117881-skillgrid.json) |
 | SkillGrid | 392785 | [392785-skillgrid.json](./392785-skillgrid.json) |
 | SkillQuest | 101861 | [101861-skillquest.json](./101861-skillquest.json) |
-| Skills & Raids | 391920 | [391920-skills-and-raids.json](./391920-skills-and-raids.json) |
 | Skills and Slimes | 340367 | [340367-skills-and-slimes.json](./340367-skills-and-slimes.json) |
 | Skills Hockey VR | 29431 | [29431-skills-hockey-vr.json](./29431-skills-hockey-vr.json) |
 | Skillshot City | 28014 | [28014-skillshot-city.json](./28014-skillshot-city.json) |
