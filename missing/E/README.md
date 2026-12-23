@@ -5140,7 +5140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EreaDrone: FPV Simulator | 112216 | [112216-ereadrone-fpv-simulator.json](./112216-ereadrone-fpv-simulator.json) |
 | Ereban: Shadow Legacy | 204624 | [204624-ereban-shadow-legacy.json](./204624-ereban-shadow-legacy.json) |
 | Erebe | 199344 | [199344-erebe.json](./199344-erebe.json) |
-| Erebound | 393875 | [393875-erebound.json](./393875-erebound.json) |
 | Erebus | 36919 | [36919-erebus.json](./36919-erebus.json) |
 | Erebus-9 | 371166 | [371166-erebus-9.json](./371166-erebus-9.json) |
 | Erect! | 77726 | [77726-erect.json](./77726-erect.json) |
