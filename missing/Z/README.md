@@ -1673,7 +1673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Army 4: Dead War - Zombie Headgear Pack | 224363 | [224363-zombie-army-4-dead-war-zombie-headgear-pack.json](./224363-zombie-army-4-dead-war-zombie-headgear-pack.json) |
 | Zombie Army Trilogy | 20871 | [20871-zombie-army-trilogy.json](./20871-zombie-army-trilogy.json) |
 | Zombie Army VR | 288444 | [288444-zombie-army-vr.json](./288444-zombie-army-vr.json) |
-| Zombie Assault: Resurgence | 392214 | [392214-zombie-assault-resurgence.json](./392214-zombie-assault-resurgence.json) |
 | Zombie Attack | 172551 | [172551-zombie-attack.json](./172551-zombie-attack.json) |
 | Zombie Attack 2: Second Wave | 66253 | [66253-zombie-attack-2-second-wave.json](./66253-zombie-attack-2-second-wave.json) |
 | Zombie Attack Girls | 221816 | [221816-zombie-attack-girls.json](./221816-zombie-attack-girls.json) |
