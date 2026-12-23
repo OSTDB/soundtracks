@@ -5893,6 +5893,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DeepStates VR | 154272 | [154272-deepstates-vr.json](./154272-deepstates-vr.json) |
 | Deepstone Rift | 372644 | [372644-deepstone-rift.json](./372644-deepstone-rift.json) |
 | DeepStorm Online | 197121 | [197121-deepstorm-online.json](./197121-deepstorm-online.json) |
+| DeepSweep | 434658 | [434658-deepsweep.json](./434658-deepsweep.json) |
 | DeepTrouble | 57629 | [57629-deeptrouble.json](./57629-deeptrouble.json) |
 | DeepWeb Simulator | 291448 | [291448-deepweb-simulator.json](./291448-deepweb-simulator.json) |
 | Deepworld | 35979 | [35979-deepworld.json](./35979-deepworld.json) |
@@ -12765,6 +12766,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doka-chan no Onigokko | 234039 | [234039-doka-chan-no-onigokko.json](./234039-doka-chan-no-onigokko.json) |
 | Doka-fli | 172866 | [172866-doka-fli.json](./172866-doka-fli.json) |
 | Dokaben | 40103 | [40103-dokaben.json](./40103-dokaben.json) |
+| Dokaben 2 | 436063 | [436063-dokaben-2.json](./436063-dokaben-2.json) |
 | Dokapon | 79598 | [79598-dokapon.json](./79598-dokapon.json) |
 | Dokapon 3-2-1: Arashi wo Yobu Yuujou | 38133 | [38133-dokapon-3-2-1-arashi-wo-yobu-yuujou.json](./38133-dokapon-3-2-1-arashi-wo-yobu-yuujou.json) |
 | Dokapon Gaiden: Honoo no Audition | 38132 | [38132-dokapon-gaiden-honoo-no-audition.json](./38132-dokapon-gaiden-honoo-no-audition.json) |
@@ -17707,7 +17709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drew | 176747 | [176747-drew.json](./176747-drew.json) |
 | Drew and the Floating Labyrinth | 35867 | [35867-drew-and-the-floating-labyrinth.json](./35867-drew-and-the-floating-labyrinth.json) |
 | Drewdler | 301079 | [301079-drewdler.json](./301079-drewdler.json) |
-| Drft | 392182 | [392182-drft.json](./392182-drft.json) |
 | drHackDream | 120248 | [120248-drhackdream.json](./120248-drhackdream.json) |
 | Driar | 191911 | [191911-driar.json](./191911-driar.json) |
 | Dribble | 209246 | [209246-dribble.json](./209246-dribble.json) |
