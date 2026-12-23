@@ -1425,6 +1425,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Fort | 89606 | [89606-last-fort.json](./89606-last-fort.json) |
 | Last Fort Night Craft Survival Battle Royale | 95843 | [95843-last-fort-night-craft-survival-battle-royale.json](./95843-last-fort-night-craft-survival-battle-royale.json) |
 | Last Fortress: Underground | 219164 | [219164-last-fortress-underground.json](./219164-last-fortress-underground.json) |
+| Last Friday | 437350 | [437350-last-friday.json](./437350-last-friday.json) |
 | Last Friend | 91968 | [91968-last-friend.json](./91968-last-friend.json) |
 | Last Front | 374206 | [374206-last-front.json](./374206-last-front.json) |
 | Last Galaxy Hero | 69784 | [69784-last-galaxy-hero.json](./69784-last-galaxy-hero.json) |
@@ -4531,6 +4532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lexica | 384573 | [384573-lexica.json](./384573-lexica.json) |
 | Lexica Word Finder for Scrabble | 93715 | [93715-lexica-word-finder-for-scrabble.json](./93715-lexica-word-finder-for-scrabble.json) |
 | Lexical | 88706 | [88706-lexical.json](./88706-lexical.json) |
+| Lexiclix | 437366 | [437366-lexiclix.json](./437366-lexiclix.json) |
 | Lexicon | 287757 | [287757-lexicon.json](./287757-lexicon.json) |
 | Lexicon | 352306 | [352306-lexicon.json](./352306-lexicon.json) |
 | Lexicon | 412907 | [412907-lexicon.json](./412907-lexicon.json) |
@@ -8788,6 +8790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost in Translation | 237705 | [237705-lost-in-translation.json](./237705-lost-in-translation.json) |
 | Lost in Translation | 394118 | [394118-lost-in-translation.json](./394118-lost-in-translation.json) |
 | Lost in Translation: Silly | 288716 | [288716-lost-in-translation-silly.json](./288716-lost-in-translation-silly.json) |
+| Lost in Trash | 437359 | [437359-lost-in-trash.json](./437359-lost-in-trash.json) |
 | Lost in Tropics | 319031 | [319031-lost-in-tropics.json](./319031-lost-in-tropics.json) |
 | Lost in Vivo | 111248 | [111248-lost-in-vivo.json](./111248-lost-in-vivo.json) |
 | Lost in Voice | 384831 | [384831-lost-in-voice.json](./384831-lost-in-voice.json) |
@@ -9065,6 +9068,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lot'zAmonsters | 107825 | [107825-lotzamonsters.json](./107825-lotzamonsters.json) |
 | Lotan | 185143 | [185143-lotan.json](./185143-lotan.json) |
 | LotAtc | 213717 | [213717-lotatc.json](./213717-lotatc.json) |
+| LOTH | 437360 | [437360-loth.json](./437360-loth.json) |
 | Lothar Matthäus Super Soccer | 42491 | [42491-lothar-matthaus-super-soccer.json](./42491-lothar-matthaus-super-soccer.json) |
 | Lotharus: Bacon, Ale & Repeat | 150865 | [150865-lotharus-bacon-ale-and-repeat.json](./150865-lotharus-bacon-ale-and-repeat.json) |
 | Lothgar Online | 56315 | [56315-lothgar-online.json](./56315-lothgar-online.json) |
