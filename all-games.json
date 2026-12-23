@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T14:25:58.141Z",
-  "total_soundtracks": 4358,
+  "generated_at": "2026-12-23T14:56:06.160Z",
+  "total_soundtracks": 4359,
   "games": [
     {
       "igdb_id": 292844,
@@ -33579,7 +33579,7 @@
         {
           "album_name": "P-PAN Original Soundtrack (オリジナルビデオゲームサウンドトラック)",
           "spotify_url": "https://open.spotify.com/album/2DUerMbHhvHl79OGtPyS74",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/p-pan-original-soundtrack-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%83%93%E3%83%87%E3%82%AA%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6789212622",
           "album_link_url": ""
         }
       ]
@@ -35166,6 +35166,20 @@
           "album_name": "Plunge (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0qPVnMl89LmxInFbSBY0xf",
           "apple_music_url": "https://music.apple.com/us/album/plunge-original-game-soundtrack-ep/1477822128",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 391336,
+      "game_name": "Plush Parade",
+      "game_url": "https://ostdb.net/games/plush-parade",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27304b3ee7266e7b1f24fb623d7",
+      "albums": [
+        {
+          "album_name": "Plush Parade (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7uxQHoPoHs1evBKdsF5qHH",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
