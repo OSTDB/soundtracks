@@ -6775,7 +6775,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kyoto Anomaly | 342108 | [342108-kyoto-anomaly.json](./342108-kyoto-anomaly.json) |
 | Kyoto Maiko Monogatari | 333558 | [333558-kyoto-maiko-monogatari.json](./333558-kyoto-maiko-monogatari.json) |
 | Kyoto Tanoji Quest | 30420 | [30420-kyoto-tanoji-quest.json](./30420-kyoto-tanoji-quest.json) |
-| Kyoto Xanadu: The Blooming Phantom | 388439 | [388439-kyoto-xanadu-the-blooming-phantom.json](./388439-kyoto-xanadu-the-blooming-phantom.json) |
 | Kyotokei | 85236 | [85236-kyotokei.json](./85236-kyotokei.json) |
 | Kyou Kara Maou! Shin Makoku no Kyuujitsu | 201192 | [201192-kyou-kara-maou-shin-makoku-no-kyuujitsu.json](./201192-kyou-kara-maou-shin-makoku-no-kyuujitsu.json) |
 | Kyou Kara Maou!: Hajimari no Tabi | 200991 | [200991-kyou-kara-maou-hajimari-no-tabi.json](./200991-kyou-kara-maou-hajimari-no-tabi.json) |
