@@ -1147,6 +1147,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gallipoli: Light Horse Pack | 435286 | [435286-gallipoli-light-horse-pack.json](./435286-gallipoli-light-horse-pack.json) |
 | Gallium | 314077 | [314077-gallium.json](./314077-gallium.json) |
 | Gallium | 362417 | [362417-gallium.json](./362417-gallium.json) |
+| Gallop | 437494 | [437494-gallop.json](./437494-gallop.json) |
 | Gallop & Ride! | 51073 | [51073-gallop-and-ride.json](./51073-gallop-and-ride.json) |
 | Gallop Champion | 286225 | [286225-gallop-champion.json](./286225-gallop-champion.json) |
 | Gallop Glory: Obstacle Racing & Horse Simulator | 300726 | [300726-gallop-glory-obstacle-racing-and-horse-simulator.json](./300726-gallop-glory-obstacle-racing-and-horse-simulator.json) |
@@ -6998,6 +6999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golem Builder | 235401 | [235401-golem-builder.json](./235401-golem-builder.json) |
 | Golem Epic Adventures | 238297 | [238297-golem-epic-adventures.json](./238297-golem-epic-adventures.json) |
 | Golem no Maigo | 64705 | [64705-golem-no-maigo.json](./64705-golem-no-maigo.json) |
+| Golem Paradox | 437386 | [437386-golem-paradox.json](./437386-golem-paradox.json) |
 | Golem Quest | 433727 | [433727-golem-quest.json](./433727-golem-quest.json) |
 | Golem Rage | 96378 | [96378-golem-rage.json](./96378-golem-rage.json) |
 | Golem Wars | 58752 | [58752-golem-wars.json](./58752-golem-wars.json) |
