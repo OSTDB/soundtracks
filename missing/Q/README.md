@@ -505,7 +505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum League | 118789 | [118789-quantum-league.json](./118789-quantum-league.json) |
 | Quantum Legend - vr show | 115604 | [115604-quantum-legend-vr-show.json](./115604-quantum-legend-vr-show.json) |
 | Quantum Lock | 34189 | [34189-quantum-lock.json](./34189-quantum-lock.json) |
-| Quantum Loop | 394483 | [394483-quantum-loop.json](./394483-quantum-loop.json) |
 | Quantum Maki | 139114 | [139114-quantum-maki.json](./139114-quantum-maki.json) |
 | Quantum Multiverse | 122022 | [122022-quantum-multiverse.json](./122022-quantum-multiverse.json) |
 | Quantum Odyssey | 289448 | [289448-quantum-odyssey.json](./289448-quantum-odyssey.json) |
@@ -551,7 +550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum:Fantasy | 235590 | [235590-quantum-fantasy.json](./235590-quantum-fantasy.json) |
 | Quantumleaper | 126807 | [126807-quantumleaper.json](./126807-quantumleaper.json) |
 | QuantumPulse 2A | 333349 | [333349-quantumpulse-2a.json](./333349-quantumpulse-2a.json) |
-| QuantumVR | 394625 | [394625-quantumvr.json](./394625-quantumvr.json) |
 | QuantZ | 10200 | [10200-quantz.json](./10200-quantz.json) |
 | Quanwang Gongdi: Gui Cun | 326901 | [326901-quanwang-gongdi-gui-cun.json](./326901-quanwang-gongdi-gui-cun.json) |
 | QuaQua | 188778 | [188778-quaqua.json](./188778-quaqua.json) |
@@ -832,7 +830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quento | 90205 | [90205-quento.json](./90205-quento.json) |
 | Quescaper | 306262 | [306262-quescaper.json](./306262-quescaper.json) |
 | Quest | 308451 | [308451-quest.json](./308451-quest.json) |
-| Quest | 394628 | [394628-quest.json](./394628-quest.json) |
 | Quest & Quest 3D: Short Short - Female Adventurer Arcana | 82763 | [82763-quest-and-quest-3d-short-short-female-adventurer-arcana.json](./82763-quest-and-quest-3d-short-short-female-adventurer-arcana.json) |
 | Quest & Quest 3D: Short Short - Female Adventurer Sina | 82762 | [82762-quest-and-quest-3d-short-short-female-adventurer-sina.json](./82762-quest-and-quest-3d-short-short-female-adventurer-sina.json) |
 | Quest & Quest 3D: Short Short - Female Adventurer Sina II | 82735 | [82735-quest-and-quest-3d-short-short-female-adventurer-sina-ii.json](./82735-quest-and-quest-3d-short-short-female-adventurer-sina-ii.json) |
@@ -1017,12 +1014,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quicar | 307264 | [307264-quicar.json](./307264-quicar.json) |
 | Quichotte’s Never-Ending Watch: A Lofi Companion | 360722 | [360722-quichotte-s-never-ending-watch-a-lofi-companion.json](./360722-quichotte-s-never-ending-watch-a-lofi-companion.json) |
 | Quick Brain | 238915 | [238915-quick-brain.json](./238915-quick-brain.json) |
-| Quick Brain Letter Hunt | 394561 | [394561-quick-brain-letter-hunt.json](./394561-quick-brain-letter-hunt.json) |
-| Quick Brain: Number Hunt | 394562 | [394562-quick-brain-number-hunt.json](./394562-quick-brain-number-hunt.json) |
 | Quick Brown | 393982 | [393982-quick-brown.json](./393982-quick-brown.json) |
 | Quick Cast Chaos | 298074 | [298074-quick-cast-chaos.json](./298074-quick-cast-chaos.json) |
 | Quick Choice Girl | 259715 | [259715-quick-choice-girl.json](./259715-quick-choice-girl.json) |
-| Quick Deduction Short Mysteries | 394558 | [394558-quick-deduction-short-mysteries.json](./394558-quick-deduction-short-mysteries.json) |
 | Quick Draw | 260150 | [260150-quick-draw.json](./260150-quick-draw.json) |
 | Quick Draw | 313033 | [313033-quick-draw.json](./313033-quick-draw.json) |
 | Quick Draw | 31468 | [31468-quick-draw.json](./31468-quick-draw.json) |
@@ -1188,7 +1182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiver & Die | 340336 | [340336-quiver-and-die.json](./340336-quiver-and-die.json) |
 | Quiver Dick's Epic Book of Fairy Fails | 119697 | [119697-quiver-dicks-epic-book-of-fairy-fails.json](./119697-quiver-dicks-epic-book-of-fairy-fails.json) |
 | Quiver Quarrel | 204942 | [204942-quiver-quarrel.json](./204942-quiver-quarrel.json) |
-| Quiver Quest | 394800 | [394800-quiver-quest.json](./394800-quiver-quest.json) |
 | Quiverless | 353791 | [353791-quiverless.json](./353791-quiverless.json) |
 | QuiVr | 32870 | [32870-quivr.json](./32870-quivr.json) |
 | QuiVr Vanguard | 111696 | [111696-quivr-vanguard.json](./111696-quivr-vanguard.json) |
