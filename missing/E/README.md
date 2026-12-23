@@ -1455,7 +1455,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | eFootball 2024 | 266157 | [266157-efootball-2024.json](./266157-efootball-2024.json) |
 | eFootball 2024: Leo Messi Edition | 265241 | [265241-efootball-2024-leo-messi-edition.json](./265241-efootball-2024-leo-messi-edition.json) |
 | eFootball Champion Squads | 242170 | [242170-efootball-champion-squads.json](./242170-efootball-champion-squads.json) |
-| eFootball Kick-Off! | 388431 | [388431-efootball-kick-off.json](./388431-efootball-kick-off.json) |
 | eFootball PES 2020 | 220987 | [220987-efootball-pes-2020.json](./220987-efootball-pes-2020.json) |
 | eFootball PES 2020: Legend Edition | 119573 | [119573-efootball-pes-2020-legend-edition.json](./119573-efootball-pes-2020-legend-edition.json) |
 | eFootball PES 2021 Season Update | 135881 | [135881-efootball-pes-2021-season-update.json](./135881-efootball-pes-2021-season-update.json) |
