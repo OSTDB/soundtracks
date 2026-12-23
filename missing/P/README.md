@@ -4004,7 +4004,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peak Immortal | 437141 | [437141-peak-immortal.json](./437141-peak-immortal.json) |
 | Peak Item Randomizer | 363315 | [363315-peak-item-randomizer.json](./363315-peak-item-randomizer.json) |
 | Peak or Die | 382886 | [382886-peak-or-die.json](./382886-peak-or-die.json) |
-| Peak Rhythm | 393870 | [393870-peak-rhythm.json](./393870-peak-rhythm.json) |
 | Peak Rider Snowboarding | 90033 | [90033-peak-rider-snowboarding.json](./90033-peak-rider-snowboarding.json) |
 | Peak: The Dillydally Update | 375509 | [375509-peak-the-dillydally-update.json](./375509-peak-the-dillydally-update.json) |
 | Peak: The Mesa Update | 363305 | [363305-peak-the-mesa-update.json](./363305-peak-the-mesa-update.json) |
