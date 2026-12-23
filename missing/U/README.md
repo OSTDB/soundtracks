@@ -1570,6 +1570,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead Battle Royale | 148320 | [148320-undead-battle-royale.json](./148320-undead-battle-royale.json) |
 | Undead Blackout | 34425 | [34425-undead-blackout.json](./34425-undead-blackout.json) |
 | Undead Blocks | 194766 | [194766-undead-blocks.json](./194766-undead-blocks.json) |
+| Undead Blood | 437260 | [437260-undead-blood.json](./437260-undead-blood.json) |
 | Undead Bowling | 62273 | [62273-undead-bowling.json](./62273-undead-bowling.json) |
 | Undead Breakout | 196625 | [196625-undead-breakout.json](./196625-undead-breakout.json) |
 | Undead Can Dance | 159914 | [159914-undead-can-dance.json](./159914-undead-can-dance.json) |
