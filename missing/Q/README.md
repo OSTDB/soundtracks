@@ -664,6 +664,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quattro Super Hits | 57619 | [57619-quattro-super-hits.json](./57619-quattro-super-hits.json) |
 | QuattroMan | 367068 | [367068-quattroman.json](./367068-quattroman.json) |
 | Quaver | 109068 | [109068-quaver.json](./109068-quaver.json) |
+| Quaymoor | 436834 | [436834-quaymoor.json](./436834-quaymoor.json) |
 | Quaywise | 435507 | [435507-quaywise.json](./435507-quaywise.json) |
 | Quazatron | 23061 | [23061-quazatron.json](./23061-quazatron.json) |
 | Quazzi | 234842 | [234842-quazzi.json](./234842-quazzi.json) |
@@ -948,6 +949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quester | 246156 | [246156-quester.json](./246156-quester.json) |
 | Quester | 46852 | [46852-quester.json](./46852-quester.json) |
 | Questery | 97082 | [97082-questery.json](./97082-questery.json) |
+| Questhall | 436850 | [436850-questhall.json](./436850-questhall.json) |
 | Questing | 341819 | [341819-questing.json](./341819-questing.json) |
 | Question Cube | 56944 | [56944-question-cube.json](./56944-question-cube.json) |
 | Question Mark | 388254 | [388254-question-mark.json](./388254-question-mark.json) |
@@ -1123,6 +1125,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quill > Pistol | 366240 | [366240-quill-pistol.json](./366240-quill-pistol.json) |
 | Quill This Love | 181281 | [181281-quill-this-love.json](./181281-quill-this-love.json) |
 | Quiller's Code | 301473 | [301473-quillers-code.json](./301473-quillers-code.json) |
+| Quillery | 436816 | [436816-quillery.json](./436816-quillery.json) |
 | Quilly | 123495 | [123495-quilly.json](./123495-quilly.json) |
 | quilt | 366801 | [366801-quilt.json](./366801-quilt.json) |
 | Quilts and Cats of Calico | 228793 | [228793-quilts-and-cats-of-calico.json](./228793-quilts-and-cats-of-calico.json) |
