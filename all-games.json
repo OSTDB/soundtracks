@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T12:05:58.319Z",
-  "total_soundtracks": 4356,
+  "generated_at": "2026-12-23T12:36:01.164Z",
+  "total_soundtracks": 4357,
   "games": [
     {
       "igdb_id": 292844,
@@ -17601,6 +17601,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/forspoken-original-soundtrack/1671501085?uo=4",
           "album_link_url": "https://album.link/i/1671501085"
+        }
+      ]
+    },
+    {
+      "igdb_id": 391788,
+      "game_name": "Fortune Fragments",
+      "game_url": "https://ostdb.net/games/fortune-fragments",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736ef3d9c484ae848c4430d48f",
+      "albums": [
+        {
+          "album_name": "Fortune Fragments (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/614dL4hJi2qWfpTNDmrpM3",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -41453,7 +41467,7 @@
         {
           "album_name": "Skills & Raids (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/35GWZBEfF876KcH3Ga7Zyy",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/skills-raids-original-game-soundtrack/6789830192",
           "album_link_url": ""
         }
       ]
@@ -50901,7 +50915,7 @@
         {
           "album_name": "To the End of Days (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1rvXVfVrWg4p70ccFyEln9",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/to-the-end-of-days-original-video-game-soundtrack/1528993299",
           "album_link_url": ""
         }
       ]
