@@ -5967,6 +5967,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil Portable | 84412 | [84412-resident-evil-portable.json](./84412-resident-evil-portable.json) |
 | Resident Evil Re:Verse | 142740 | [142740-resident-evil-re-verse.json](./142740-resident-evil-re-verse.json) |
 | Resident Evil Remake Trilogy | 341779 | [341779-resident-evil-remake-trilogy.json](./341779-resident-evil-remake-trilogy.json) |
+| Resident Evil Requiem: Anniversary Edition | 438048 | [438048-resident-evil-requiem-anniversary-edition.json](./438048-resident-evil-requiem-anniversary-edition.json) |
+| Resident Evil Requiem: Anniversary Kit | 438047 | [438047-resident-evil-requiem-anniversary-kit.json](./438047-resident-evil-requiem-anniversary-kit.json) |
 | Resident Evil Requiem: Deluxe Kit | 378871 | [378871-resident-evil-requiem-deluxe-kit.json](./378871-resident-evil-requiem-deluxe-kit.json) |
 | Resident Evil Requiem: Echoes of Spencer | 434476 | [434476-resident-evil-requiem-echoes-of-spencer.json](./434476-resident-evil-requiem-echoes-of-spencer.json) |
 | Resident Evil Requiem: Grace's Costume - Apocalypse | 392092 | [392092-resident-evil-requiem-graces-costume-apocalypse.json](./392092-resident-evil-requiem-graces-costume-apocalypse.json) |
@@ -11038,6 +11040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rollercoaster Dash | 104460 | [104460-rollercoaster-dash.json](./104460-rollercoaster-dash.json) |
 | Rollercoaster Dreams | 26784 | [26784-rollercoaster-dreams.json](./26784-rollercoaster-dreams.json) |
 | RollerCoaster Legends | 76932 | [76932-rollercoaster-legends.json](./76932-rollercoaster-legends.json) |
+| Rollercoaster Mania | 438059 | [438059-rollercoaster-mania.json](./438059-rollercoaster-mania.json) |
 | Rollercoaster Mechanic | 132624 | [132624-rollercoaster-mechanic.json](./132624-rollercoaster-mechanic.json) |
 | Rollercoaster Rush | 133915 | [133915-rollercoaster-rush.json](./133915-rollercoaster-rush.json) |
 | Rollercoaster Rush 3D | 133914 | [133914-rollercoaster-rush-3d.json](./133914-rollercoaster-rush-3d.json) |
@@ -11860,6 +11863,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | rOt 2 | 107519 | [107519-rot-2.json](./107519-rot-2.json) |
 | rOt 3D | 119783 | [119783-rot-3d.json](./119783-rot-3d.json) |
 | Rot Forever | 371260 | [371260-rot-forever.json](./371260-rot-forever.json) |
+| Rot From the Head | 438028 | [438028-rot-from-the-head.json](./438028-rot-from-the-head.json) |
 | Rot Gut | 34656 | [34656-rot-gut.json](./34656-rot-gut.json) |
 | Rot in a Porcelain Dream | 137157 | [137157-rot-in-a-porcelain-dream.json](./137157-rot-in-a-porcelain-dream.json) |
 | Rot In Hell | 278374 | [278374-rot-in-hell.json](./278374-rot-in-hell.json) |
@@ -12579,6 +12583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ruby's Rebalanced Reach Campaign | 142380 | [142380-rubys-rebalanced-reach-campaign.json](./142380-rubys-rebalanced-reach-campaign.json) |
 | Ruby's Vitten Party | 304033 | [304033-rubys-vitten-party.json](./304033-rubys-vitten-party.json) |
 | RubyDung | 262083 | [262083-rubydung.json](./262083-rubydung.json) |
+| Rubyfetch | 438021 | [438021-rubyfetch.json](./438021-rubyfetch.json) |
 | Rucida's Dream | 202328 | [202328-rucidas-dream.json](./202328-rucidas-dream.json) |
 | Ruck | 232422 | [232422-ruck.json](./232422-ruck.json) |
 | Ruckball | 76123 | [76123-ruckball.json](./76123-ruckball.json) |
