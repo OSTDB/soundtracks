@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T11:06:00.162Z",
-  "total_soundtracks": 4353,
+  "generated_at": "2026-12-23T11:15:57.383Z",
+  "total_soundtracks": 4354,
   "games": [
     {
       "igdb_id": 292844,
@@ -18340,6 +18340,20 @@
           "album_name": "Garden In! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1gsFWEF2wEODilgUJeECSg",
           "apple_music_url": "https://music.apple.com/us/album/garden-in-original-soundtrack/1730348177",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392039,
+      "game_name": "Garden Ink",
+      "game_url": "https://ostdb.net/games/garden-ink",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ea8c3e152600942c41bb13fa",
+      "albums": [
+        {
+          "album_name": "Garden Ink Soundtrack (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4cpoeg3mwpaTG6qPV9W9Xv",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
