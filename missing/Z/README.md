@@ -28,7 +28,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Z Mutants | 164541 | [164541-z-mutants.json](./164541-z-mutants.json) |
 | Z Ops: Campus | 258545 | [258545-z-ops-campus.json](./258545-z-ops-campus.json) |
 | Z Ops: DeadZone | 337764 | [337764-z-ops-deadzone.json](./337764-z-ops-deadzone.json) |
-| Z Route: Redemption | 395510 | [395510-z-route-redemption.json](./395510-z-route-redemption.json) |
 | Z Rush | 304579 | [304579-z-rush.json](./304579-z-rush.json) |
 | Z Virus: Outbreak | 362983 | [362983-z-virus-outbreak.json](./362983-z-virus-outbreak.json) |
 | Z ViRus: V.I.R.M Uprising | 44209 | [44209-z-virus-v-i-r-m-uprising.json](./44209-z-virus-v-i-r-m-uprising.json) |
@@ -111,9 +110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Blackbelt 2018 Table | 158475 | [158475-zaccaria-pinball-blackbelt-2018-table.json](./158475-zaccaria-pinball-blackbelt-2018-table.json) |
 | Zaccaria Pinball: Blackbelt Deluxe Pinball Table | 349924 | [349924-zaccaria-pinball-blackbelt-deluxe-pinball-table.json](./349924-zaccaria-pinball-blackbelt-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Blackbelt Table | 158494 | [158494-zaccaria-pinball-blackbelt-table.json](./158494-zaccaria-pinball-blackbelt-table.json) |
-| Zaccaria Pinball: Blood West Table Pack | 395458 | [395458-zaccaria-pinball-blood-west-table-pack.json](./395458-zaccaria-pinball-blood-west-table-pack.json) |
 | Zaccaria Pinball: Bronze Pack | 224378 | [224378-zaccaria-pinball-bronze-pack.json](./224378-zaccaria-pinball-bronze-pack.json) |
-| Zaccaria Pinball: Chernobylite Table Pack | 395457 | [395457-zaccaria-pinball-chernobylite-table-pack.json](./395457-zaccaria-pinball-chernobylite-table-pack.json) |
 | Zaccaria Pinball: Cine Star Deluxe Pinball Table | 158478 | [158478-zaccaria-pinball-cine-star-deluxe-pinball-table.json](./158478-zaccaria-pinball-cine-star-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Cine Star Table | 158486 | [158486-zaccaria-pinball-cine-star-table.json](./158486-zaccaria-pinball-cine-star-table.json) |
 | Zaccaria Pinball: Circus 2017 Table | 158436 | [158436-zaccaria-pinball-circus-2017-table.json](./158436-zaccaria-pinball-circus-2017-table.json) |
@@ -132,7 +129,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zaccaria Pinball: Earth Wind Fire Deluxe Pinball Table | 349922 | [349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json](./349922-zaccaria-pinball-earth-wind-fire-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Earth Wind Fire Table | 158441 | [158441-zaccaria-pinball-earth-wind-fire-table.json](./158441-zaccaria-pinball-earth-wind-fire-table.json) |
 | Zaccaria Pinball: Electro-Mechanical Tables Pack 1 | 224154 | [224154-zaccaria-pinball-electro-mechanical-tables-pack-1.json](./224154-zaccaria-pinball-electro-mechanical-tables-pack-1.json) |
-| Zaccaria Pinball: Fallen Aces Table Pack | 395459 | [395459-zaccaria-pinball-fallen-aces-table-pack.json](./395459-zaccaria-pinball-fallen-aces-table-pack.json) |
 | Zaccaria Pinball: Farfalla 2017 Table | 158450 | [158450-zaccaria-pinball-farfalla-2017-table.json](./158450-zaccaria-pinball-farfalla-2017-table.json) |
 | Zaccaria Pinball: Farfalla Deluxe Pinball Table | 158426 | [158426-zaccaria-pinball-farfalla-deluxe-pinball-table.json](./158426-zaccaria-pinball-farfalla-deluxe-pinball-table.json) |
 | Zaccaria Pinball: Farfalla Table | 158481 | [158481-zaccaria-pinball-farfalla-table.json](./158481-zaccaria-pinball-farfalla-table.json) |
@@ -1586,7 +1582,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombase | 377134 | [377134-zombase.json](./377134-zombase.json) |
 | Zombasite | 20460 | [20460-zombasite.json](./20460-zombasite.json) |
 | Zombasite: Orc Schism | 124877 | [124877-zombasite-orc-schism.json](./124877-zombasite-orc-schism.json) |
-| Zombastic | 394985 | [394985-zombastic.json](./394985-zombastic.json) |
 | ZomBay | 287002 | [287002-zombay.json](./287002-zombay.json) |
 | ZombCube | 305975 | [305975-zombcube.json](./305975-zombcube.json) |
 | Zombeast | 242859 | [242859-zombeast.json](./242859-zombeast.json) |
@@ -2069,14 +2064,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombie Sniper Shooting 3D | 284194 | [284194-zombie-sniper-shooting-3d.json](./284194-zombie-sniper-shooting-3d.json) |
 | Zombie Sniper Survival | 245191 | [245191-zombie-sniper-survival.json](./245191-zombie-sniper-survival.json) |
 | Zombie Society Dead Detective: A Cat's Chance in Hell | 95927 | [95927-zombie-society-dead-detective-a-cats-chance-in-hell.json](./95927-zombie-society-dead-detective-a-cats-chance-in-hell.json) |
-| Zombie Society Dead Detective: A Curse in Disguise | 395065 | [395065-zombie-society-dead-detective-a-curse-in-disguise.json](./395065-zombie-society-dead-detective-a-curse-in-disguise.json) |
-| Zombie Society Dead Detective: Back From The Dead | 395073 | [395073-zombie-society-dead-detective-back-from-the-dead.json](./395073-zombie-society-dead-detective-back-from-the-dead.json) |
 | Zombie Society Dead Detective: Brain Drain | 95950 | [95950-zombie-society-dead-detective-brain-drain.json](./95950-zombie-society-dead-detective-brain-drain.json) |
-| Zombie Society Dead Detective: Graves & Secrets | 395070 | [395070-zombie-society-dead-detective-graves-and-secrets.json](./395070-zombie-society-dead-detective-graves-and-secrets.json) |
-| Zombie Society Dead Detective: Murder Case | 395069 | [395069-zombie-society-dead-detective-murder-case.json](./395069-zombie-society-dead-detective-murder-case.json) |
-| Zombie Society Dead Detective: Pumpkin Dead | 395072 | [395072-zombie-society-dead-detective-pumpkin-dead.json](./395072-zombie-society-dead-detective-pumpkin-dead.json) |
-| Zombie Society Dead Detective: Rats in a Hole | 395071 | [395071-zombie-society-dead-detective-rats-in-a-hole.json](./395071-zombie-society-dead-detective-rats-in-a-hole.json) |
-| Zombie Society Dead Detective: Roving Eyes | 395068 | [395068-zombie-society-dead-detective-roving-eyes.json](./395068-zombie-society-dead-detective-roving-eyes.json) |
 | Zombie Society Dead Detective: Walls can Bleed | 95954 | [95954-zombie-society-dead-detective-walls-can-bleed.json](./95954-zombie-society-dead-detective-walls-can-bleed.json) |
 | Zombie Society: Dead Detective | 28019 | [28019-zombie-society-dead-detective.json](./28019-zombie-society-dead-detective.json) |
 | Zombie Sokoban for Playdate | 230792 | [230792-zombie-sokoban-for-playdate.json](./230792-zombie-sokoban-for-playdate.json) |
@@ -2545,7 +2533,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zook Hero 2 | 311018 | [311018-zook-hero-2.json](./311018-zook-hero-2.json) |
 | Zook Hero 3 | 342980 | [342980-zook-hero-3.json](./342980-zook-hero-3.json) |
 | Zook Hero Z | 231542 | [231542-zook-hero-z.json](./231542-zook-hero-z.json) |
-| Zookaa Fruits | 395583 | [395583-zookaa-fruits.json](./395583-zookaa-fruits.json) |
 | ZooKeeper | 116476 | [116476-zookeeper.json](./116476-zookeeper.json) |
 | Zookeeper Battle | 22189 | [22189-zookeeper-battle.json](./22189-zookeeper-battle.json) |
 | Zookeeper DX Touch Edition | 104109 | [104109-zookeeper-dx-touch-edition.json](./104109-zookeeper-dx-touch-edition.json) |
@@ -2767,7 +2754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zumba World: The Lost Marble Island | 376766 | [376766-zumba-world-the-lost-marble-island.json](./376766-zumba-world-the-lost-marble-island.json) |
 | Zumba: Burn it Up! | 121223 | [121223-zumba-burn-it-up.json](./121223-zumba-burn-it-up.json) |
 | Zumba: Dragon's Marble Trial | 381714 | [381714-zumba-dragons-marble-trial.json](./381714-zumba-dragons-marble-trial.json) |
-| Zumba: Galactic Marble Blast | 394389 | [394389-zumba-galactic-marble-blast.json](./394389-zumba-galactic-marble-blast.json) |
 | Zumba: Marble Candy Rush | 385172 | [385172-zumba-marble-candy-rush.json](./385172-zumba-marble-candy-rush.json) |
 | Zumba: Soccer Marble League | 364083 | [364083-zumba-soccer-marble-league.json](./364083-zumba-soccer-marble-league.json) |
 | Zumba: The Marble Shooter Tikki Adventure | 329421 | [329421-zumba-the-marble-shooter-tikki-adventure.json](./329421-zumba-the-marble-shooter-tikki-adventure.json) |
@@ -2829,7 +2815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zvezda | 111791 | [111791-zvezda.json](./111791-zvezda.json) |
 | Zwaard | 235973 | [235973-zwaard.json](./235973-zwaard.json) |
 | Zwackery | 40975 | [40975-zwackery.json](./40975-zwackery.json) |
-| Zwamman | 395176 | [395176-zwamman.json](./395176-zwamman.json) |
 | Zwart Wit | 187044 | [187044-zwart-wit.json](./187044-zwart-wit.json) |
 | Zwei Trigger | 371565 | [371565-zwei-trigger.json](./371565-zwei-trigger.json) |
 | Zwei: The Ilvard Insurrection | 36701 | [36701-zwei-the-ilvard-insurrection.json](./36701-zwei-the-ilvard-insurrection.json) |
