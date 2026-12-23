@@ -11002,6 +11002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocket Mystery EP DX | 322042 | [322042-pocket-mystery-ep-dx.json](./322042-pocket-mystery-ep-dx.json) |
 | Pocket Necromancer | 319383 | [319383-pocket-necromancer.json](./319383-pocket-necromancer.json) |
 | Pocket no Naka no Doraemon | 37357 | [37357-pocket-no-naka-no-doraemon.json](./37357-pocket-no-naka-no-doraemon.json) |
+| Pocket Noob | 437417 | [437417-pocket-noob.json](./437417-pocket-noob.json) |
 | Pocket Nook | 365343 | [365343-pocket-nook.json](./365343-pocket-nook.json) |
 | Pocket Oasis | 251982 | [251982-pocket-oasis.json](./251982-pocket-oasis.json) |
 | Pocket of Horror | 344566 | [344566-pocket-of-horror.json](./344566-pocket-of-horror.json) |
@@ -13354,6 +13355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pop Balloons | 247069 | [247069-pop-balloons.json](./247069-pop-balloons.json) |
 | Pop Balloons and Drop People | 390352 | [390352-pop-balloons-and-drop-people.json](./390352-pop-balloons-and-drop-people.json) |
 | Pop Battle | 208069 | [208069-pop-battle.json](./208069-pop-battle.json) |
+| Pop Blackhead | 437397 | [437397-pop-blackhead.json](./437397-pop-blackhead.json) |
 | Pop Blocks | 163165 | [163165-pop-blocks.json](./163165-pop-blocks.json) |
 | Pop Bowling VR | 207697 | [207697-pop-bowling-vr.json](./207697-pop-bowling-vr.json) |
 | Pop Breaker | 45251 | [45251-pop-breaker.json](./45251-pop-breaker.json) |
