@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T23:36:07.453Z",
-  "total_soundtracks": 4386,
+  "generated_at": "2026-12-23T23:56:03.102Z",
+  "total_soundtracks": 4388,
   "games": [
     {
       "igdb_id": 292844,
@@ -30333,6 +30333,20 @@
       ]
     },
     {
+      "igdb_id": 387479,
+      "game_name": "Monster Train 2: Destiny of the Railforged",
+      "game_url": "https://ostdb.net/games/monster-train-2-destiny-of-the-railforged",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ccc6e4bbcf6eb1b25411f156",
+      "albums": [
+        {
+          "album_name": "Monster Train 2: Destiny of the Railforged (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7zNpKk0Q6z0v5QzPEkF5v5",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8900,
       "game_name": "Monument Valley",
       "game_url": "https://ostdb.net/games/monument-valley",
@@ -34774,6 +34788,20 @@
           "album_name": "PHANTASY STAR ONLINE2 Original Soundtracks (Vol. 3)",
           "spotify_url": "https://open.spotify.com/album/6FGCcgz1Z2SHQs7k1jKRwC",
           "apple_music_url": "https://music.apple.com/us/album/phantasy-star-online2-original-soundtracks-vol-3/1699515274",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 387492,
+      "game_name": "Phantom 3D",
+      "game_url": "https://ostdb.net/games/phantom-3d",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ee8105d1d94012f20ee8b1e0",
+      "albums": [
+        {
+          "album_name": "Phantom 3D (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2YGbONiTkZkhN5iTFca1tc",
+          "apple_music_url": "https://music.apple.com/us/album/phantom-3d-original-video-game-soundtrack/1663967986",
           "album_link_url": ""
         }
       ]
