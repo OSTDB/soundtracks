@@ -1831,6 +1831,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Room: Robo | 194035 | [194035-happy-room-robo.json](./194035-happy-room-robo.json) |
 | Happy Runner | 359929 | [359929-happy-runner.json](./359929-happy-runner.json) |
 | Happy Saint Sheol | 250495 | [250495-happy-saint-sheol.json](./250495-happy-saint-sheol.json) |
+| Happy Saint Sheol: Mouja Shoujo Maya | 437965 | [437965-happy-saint-sheol-mouja-shoujo-maya.json](./437965-happy-saint-sheol-mouja-shoujo-maya.json) |
 | Happy Salvage | 143128 | [143128-happy-salvage.json](./143128-happy-salvage.json) |
 | Happy Sandwich Cafe | 159276 | [159276-happy-sandwich-cafe.json](./159276-happy-sandwich-cafe.json) |
 | Happy Santa | 75305 | [75305-happy-santa.json](./75305-happy-santa.json) |
@@ -4578,6 +4579,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HellCat | 102938 | [102938-hellcat.json](./102938-hellcat.json) |
 | HellCat 2: The Riot Inferno | 247149 | [247149-hellcat-2-the-riot-inferno.json](./247149-hellcat-2-the-riot-inferno.json) |
 | Hellcat Ace | 25042 | [25042-hellcat-ace.json](./25042-hellcat-ace.json) |
+| Hellcat Crisis: Bunny Warfare | 437967 | [437967-hellcat-crisis-bunny-warfare.json](./437967-hellcat-crisis-bunny-warfare.json) |
 | HellCat: Redux | 168044 | [168044-hellcat-redux.json](./168044-hellcat-redux.json) |
 | Hellcats Over the Pacific | 71323 | [71323-hellcats-over-the-pacific.json](./71323-hellcats-over-the-pacific.json) |
 | Hellcats: Missions at Leyte Gulf | 337196 | [337196-hellcats-missions-at-leyte-gulf.json](./337196-hellcats-missions-at-leyte-gulf.json) |
@@ -13085,6 +13087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HWY3310 | 182786 | [182786-hwy3310.json](./182786-hwy3310.json) |
 | HXH | 250721 | [250721-hxh.json](./250721-hxh.json) |
 | HxHxH = Hajimari wa H kara: Daisuki Dakara, Daikirai! | 108920 | [108920-hxhxh-hajimari-wa-h-kara-daisuki-dakara-daikirai.json](./108920-hxhxh-hajimari-wa-h-kara-daisuki-dakara-daikirai.json) |
+| HY-Pet Kingdom 7: Meteor | 437961 | [437961-hy-pet-kingdom-7-meteor.json](./437961-hy-pet-kingdom-7-meteor.json) |
 | Hyacinth | 225747 | [225747-hyacinth.json](./225747-hyacinth.json) |
 | Hyacinthus | 120942 | [120942-hyacinthus.json](./120942-hyacinthus.json) |
 | Hyades | 178730 | [178730-hyades.json](./178730-hyades.json) |
