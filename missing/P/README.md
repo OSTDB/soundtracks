@@ -1078,6 +1078,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pallas of Vines | 129762 | [129762-pallas-of-vines.json](./129762-pallas-of-vines.json) |
 | Palle wird pralle! | 177637 | [177637-palle-wird-pralle.json](./177637-palle-wird-pralle.json) |
 | Pallet | 250971 | [250971-pallet.json](./250971-pallet.json) |
+| Pallet Match | 438154 | [438154-pallet-match.json](./438154-pallet-match.json) |
 | Pallet Panic | 273786 | [273786-pallet-panic.json](./273786-pallet-panic.json) |
 | Palliative: Reach for an Angel | 191194 | [191194-palliative-reach-for-an-angel.json](./191194-palliative-reach-for-an-angel.json) |
 | Pallurikio | 67222 | [67222-pallurikio.json](./67222-pallurikio.json) |
@@ -2279,6 +2280,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parametric Engine | 240698 | [240698-parametric-engine.json](./240698-parametric-engine.json) |
 | Parámetro Zero: Calígine | 340820 | [340820-parametro-zero-caligine.json](./340820-parametro-zero-caligine.json) |
 | Paramnesia | 212123 | [212123-paramnesia.json](./212123-paramnesia.json) |
+| Paramnesia | 438187 | [438187-paramnesia.json](./438187-paramnesia.json) |
 | Paramnesia: Escape Together | 244489 | [244489-paramnesia-escape-together.json](./244489-paramnesia-escape-together.json) |
 | Paramon Clash | 105819 | [105819-paramon-clash.json](./105819-paramon-clash.json) |
 | ParaMonsters and the Haunted Escape Room | 153791 | [153791-paramonsters-and-the-haunted-escape-room.json](./153791-paramonsters-and-the-haunted-escape-room.json) |
@@ -3563,6 +3565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawn Tactics | 26487 | [26487-pawn-tactics.json](./26487-pawn-tactics.json) |
 | Pawn.OS() | 360647 | [360647-pawn-os.json](./360647-pawn-os.json) |
 | Pawnbarian | 122743 | [122743-pawnbarian.json](./122743-pawnbarian.json) |
+| Pawnbroke | 437954 | [437954-pawnbroke.json](./437954-pawnbroke.json) |
 | Pawnbroker Simulator | 312463 | [312463-pawnbroker-simulator.json](./312463-pawnbroker-simulator.json) |
 | Pawnchline | 292073 | [292073-pawnchline.json](./292073-pawnchline.json) |
 | Pawndemonium | 194412 | [194412-pawndemonium.json](./194412-pawndemonium.json) |
@@ -5322,6 +5325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Petroleum Explore: Drill & Sell | 227504 | [227504-petroleum-explore-drill-and-sell.json](./227504-petroleum-explore-drill-and-sell.json) |
 | Petrolhead Paradise | 252561 | [252561-petrolhead-paradise.json](./252561-petrolhead-paradise.json) |
 | PetrolHead: Epic Joyride | 236983 | [236983-petrolhead-epic-joyride.json](./236983-petrolhead-epic-joyride.json) |
+| PetrolHeads | 437999 | [437999-petrolheads.json](./437999-petrolheads.json) |
 | Petrovich and all, all, all... | 250572 | [250572-petrovich-and-all-all-all.json](./250572-petrovich-and-all-all-all.json) |
 | PetRPG | 166472 | [166472-petrpg.json](./166472-petrpg.json) |
 | Pets | 314303 | [314303-pets.json](./314303-pets.json) |
@@ -13916,6 +13920,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Post Apocalypse Microbe Lab | 375120 | [375120-post-apocalypse-microbe-lab.json](./375120-post-apocalypse-microbe-lab.json) |
 | Post Apocalyptic Mayhem | 16229 | [16229-post-apocalyptic-mayhem.json](./16229-post-apocalyptic-mayhem.json) |
 | Post Apocalyptic Petra | 185377 | [185377-post-apocalyptic-petra.json](./185377-post-apocalyptic-petra.json) |
+| Post Bird | 438127 | [438127-post-bird.json](./438127-post-bird.json) |
 | Post Brutal | 56263 | [56263-post-brutal.json](./56263-post-brutal.json) |
 | Post Cards | 142994 | [142994-post-cards.json](./142994-post-cards.json) |
 | Post Finem | 356001 | [356001-post-finem.json](./356001-post-finem.json) |
@@ -17883,6 +17888,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Psychic Idle | 281288 | [281288-psychic-idle.json](./281288-psychic-idle.json) |
 | Psychic Investigation of Sakuragi Haru | 241385 | [241385-psychic-investigation-of-sakuragi-haru.json](./241385-psychic-investigation-of-sakuragi-haru.json) |
 | Psychic Isolation | 55528 | [55528-psychic-isolation.json](./55528-psychic-isolation.json) |
+| Psychic Sam and the Postal Service of Doom | 438128 | [438128-psychic-sam-and-the-postal-service-of-doom.json](./438128-psychic-sam-and-the-postal-service-of-doom.json) |
 | Psychic Shadows | 298799 | [298799-psychic-shadows.json](./298799-psychic-shadows.json) |
 | Psychic Storm | 280322 | [280322-psychic-storm.json](./280322-psychic-storm.json) |
 | Psychic Storm | 37618 | [37618-psychic-storm.json](./37618-psychic-storm.json) |
@@ -17942,6 +17948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PsychoCudgel | 316641 | [316641-psychocudgel.json](./316641-psychocudgel.json) |
 | PsychoDive | 267288 | [267288-psychodive.json](./267288-psychodive.json) |
 | Psychoduck | 138506 | [138506-psychoduck.json](./138506-psychoduck.json) |
+| Psychofind: Anomalies | 438129 | [438129-psychofind-anomalies.json](./438129-psychofind-anomalies.json) |
 | Psychofinger | 273436 | [273436-psychofinger.json](./273436-psychofinger.json) |
 | Psychoflesh | 144575 | [144575-psychoflesh.json](./144575-psychoflesh.json) |
 | Psychofunk | 161776 | [161776-psychofunk.json](./161776-psychofunk.json) |
