@@ -7773,6 +7773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evoland 2: Deluxe Edition | 51814 | [51814-evoland-2-deluxe-edition.json](./51814-evoland-2-deluxe-edition.json) |
 | Evoland Classic | 315652 | [315652-evoland-classic.json](./315652-evoland-classic.json) |
 | Evoland Legendary Edition | 114910 | [114910-evoland-legendary-edition.json](./114910-evoland-legendary-edition.json) |
+| Evolicious | 437910 | [437910-evolicious.json](./437910-evolicious.json) |
 | EvoLife | 323744 | [323744-evolife.json](./323744-evolife.json) |
 | Evolings | 181255 | [181255-evolings.json](./181255-evolings.json) |
 | Evolit | 346152 | [346152-evolit.json](./346152-evolit.json) |
