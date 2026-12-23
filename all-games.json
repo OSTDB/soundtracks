@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T01:45:55.023Z",
-  "total_soundtracks": 4333,
+  "generated_at": "2026-12-23T02:25:58.915Z",
+  "total_soundtracks": 4335,
   "games": [
     {
       "igdb_id": 292844,
@@ -9663,7 +9663,7 @@
         {
           "album_name": "Cozy Game Restoration (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iqUbPOgHdJ5GIJ9A8ikxJ",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/cozy-game-restoration-original-video-game-soundtrack/6829356743",
           "album_link_url": ""
         }
       ]
@@ -14916,6 +14916,20 @@
           "album_name": "Equilinox (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6BYM02AyU8BEyeXyk2u8si",
           "apple_music_url": "https://music.apple.com/us/album/equilinox-original-game-soundtrack/6813356940",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393875,
+      "game_name": "Erebound",
+      "game_url": "https://ostdb.net/games/erebound",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27318660d94e523d0e1231cb820",
+      "albums": [
+        {
+          "album_name": "Erebound (Original Game Soundtrack) Demo Edition",
+          "spotify_url": "https://open.spotify.com/album/7wxrMOTH9OK4FOQGgDNE8v",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -33909,6 +33923,20 @@
         {
           "album_name": "PAYDAY: Aces High (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5CINWYV9WNHUowNrRmOUcK",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393870,
+      "game_name": "Peak Rhythm",
+      "game_url": "https://ostdb.net/games/peak-rhythm",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273cd71e4bace3925b0139ea184",
+      "albums": [
+        {
+          "album_name": "Peak Rhythm (Original Game Soundtrack) #1",
+          "spotify_url": "https://open.spotify.com/album/4eylVVtpIdpmeCvbhshH7b",
           "apple_music_url": "",
           "album_link_url": ""
         }
