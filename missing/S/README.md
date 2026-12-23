@@ -4730,6 +4730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Second Grade Learning Games | 89083 | [89083-second-grade-learning-games.json](./89083-second-grade-learning-games.json) |
 | Second Hazardous Course | 105158 | [105158-second-hazardous-course.json](./105158-second-hazardous-course.json) |
 | Second Humanity | 391869 | [391869-second-humanity.json](./391869-second-humanity.json) |
+| Second Koi | 436803 | [436803-second-koi.json](./436803-second-koi.json) |
 | Second Life | 10391 | [10391-second-life.json](./10391-second-life.json) |
 | Second Novel: Kanojo no Natsu, 15fun no Kioku | 138805 | [138805-second-novel-kanojo-no-natsu-15fun-no-kioku.json](./138805-second-novel-kanojo-no-natsu-15fun-no-kioku.json) |
 | Second Period Chemistry | 181660 | [181660-second-period-chemistry.json](./181660-second-period-chemistry.json) |
@@ -4738,7 +4739,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Second Puberty | 176923 | [176923-second-puberty.json](./176923-second-puberty.json) |
 | Second Rate Superheroes | 312803 | [312803-second-rate-superheroes.json](./312803-second-rate-superheroes.json) |
 | Second Room | 302577 | [302577-second-room.json](./302577-second-room.json) |
-| Second Saga | 392251 | [392251-second-saga.json](./392251-second-saga.json) |
 | Second Samurai | 4422 | [4422-second-samurai.json](./4422-second-samurai.json) |
 | Second Sight | 4101 | [4101-second-sight.json](./4101-second-sight.json) |
 | Second Sight Dilemma | 383073 | [383073-second-sight-dilemma.json](./383073-second-sight-dilemma.json) |
@@ -10949,6 +10949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siegecraft TD | 39212 | [39212-siegecraft-td.json](./39212-siegecraft-td.json) |
 | Siegefall | 58924 | [58924-siegefall.json](./58924-siegefall.json) |
 | Siegefolk | 436715 | [436715-siegefolk.json](./436715-siegefolk.json) |
+| SiegeKrillion | 436800 | [436800-siegekrillion.json](./436800-siegekrillion.json) |
 | Siegelord | 23633 | [23633-siegelord.json](./23633-siegelord.json) |
 | Siegeturtle | 364242 | [364242-siegeturtle.json](./364242-siegeturtle.json) |
 | SiegeVR | 90784 | [90784-siegevr.json](./90784-siegevr.json) |
