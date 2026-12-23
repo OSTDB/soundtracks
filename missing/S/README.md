@@ -10835,7 +10835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sidewize | 54569 | [54569-sidewize.json](./54569-sidewize.json) |
 | Sidewords | 59260 | [59260-sidewords.json](./59260-sidewords.json) |
 | Sidrial | 230164 | [230164-sidrial.json](./230164-sidrial.json) |
-| Sidyq | 390472 | [390472-sidyq.json](./390472-sidyq.json) |
 | Siebenpolis | 308458 | [308458-siebenpolis.json](./308458-siebenpolis.json) |
 | Siebenstreich | 121822 | [121822-siebenstreich.json](./121822-siebenstreich.json) |
 | Siebenstreich's Nerdventure | 150270 | [150270-siebenstreichs-nerdventure.json](./150270-siebenstreichs-nerdventure.json) |
