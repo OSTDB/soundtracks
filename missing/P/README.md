@@ -10788,7 +10788,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plush Dog | 287544 | [287544-plush-dog.json](./287544-plush-dog.json) |
 | Plush Hospital | 319999 | [319999-plush-hospital.json](./319999-plush-hospital.json) |
 | Plush Madness | 165720 | [165720-plush-madness.json](./165720-plush-madness.json) |
-| Plush Parade | 391336 | [391336-plush-parade.json](./391336-plush-parade.json) |
 | Plush Party | 342312 | [342312-plush-party.json](./342312-plush-party.json) |
 | Plush Rangers | 386766 | [386766-plush-rangers.json](./386766-plush-rangers.json) |
 | Plush Shop Simulator | 349852 | [349852-plush-shop-simulator.json](./349852-plush-shop-simulator.json) |
