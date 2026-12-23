@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T03:25:56.737Z",
-  "total_soundtracks": 4339,
+  "generated_at": "2026-12-23T04:45:55.504Z",
+  "total_soundtracks": 4340,
   "games": [
     {
       "igdb_id": 292844,
@@ -18157,6 +18157,20 @@
         {
           "album_name": "Furry Aim Trainer 2 : Multiplayer Gooning (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Ul9pWdaE9w3oaw1PZDyGA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393381,
+      "game_name": "Furry Master: Slutbunnies",
+      "game_url": "https://ostdb.net/games/furry-master-slutbunnies",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e4708d026af1953da447b898",
+      "albums": [
+        {
+          "album_name": "Furry Master: Slutbunnies (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Frc4fhSaLYbrM4SpNFYe7",
           "apple_music_url": "",
           "album_link_url": ""
         }
