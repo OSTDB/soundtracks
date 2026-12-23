@@ -19469,7 +19469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Busou Shinki: Battle Masters Mk. 2 | 56498 | [56498-busou-shinki-battle-masters-mk-2.json](./56498-busou-shinki-battle-masters-mk-2.json) |
 | Bussy Birds | 331161 | [331161-bussy-birds.json](./331161-bussy-birds.json) |
 | Bussy Master: Club Leather | 311795 | [311795-bussy-master-club-leather.json](./311795-bussy-master-club-leather.json) |
-| Bussy Master: Count Fuckula's Cum Castle | 393831 | [393831-bussy-master-count-fuckulas-cum-castle.json](./393831-bussy-master-count-fuckulas-cum-castle.json) |
 | Bussy Master: Cyberbussy 2069 | 338457 | [338457-bussy-master-cyberbussy-2069.json](./338457-bussy-master-cyberbussy-2069.json) |
 | Bussy Master: Firefuckers | 338458 | [338458-bussy-master-firefuckers.json](./338458-bussy-master-firefuckers.json) |
 | Bussy Master: Halloween Advent 2024 | 318421 | [318421-bussy-master-halloween-advent-2024.json](./318421-bussy-master-halloween-advent-2024.json) |
