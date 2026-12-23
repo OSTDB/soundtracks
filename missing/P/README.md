@@ -78,6 +78,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | P1: Anchor Light | 363808 | [363808-p1-anchor-light.json](./363808-p1-anchor-light.json) |
 | P1441vr | 186851 | [186851-p1441vr.json](./186851-p1441vr.json) |
 | P1r4t3s | 126937 | [126937-p1r4t3s.json](./126937-p1r4t3s.json) |
+| P2W: The Party Show | 437813 | [437813-p2w-the-party-show.json](./437813-p2w-the-party-show.json) |
 | P3 | 78137 | [78137-p3.json](./78137-p3.json) |
 | P3D/P5D: Accessory Season Pass | 362146 | [362146-p3d-p5d-accessory-season-pass.json](./362146-p3d-p5d-accessory-season-pass.json) |
 | P3D/P5D: Song Season Pass | 362145 | [362145-p3d-p5d-song-season-pass.json](./362145-p3d-p5d-song-season-pass.json) |
@@ -3152,6 +3153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Path of Aurora | 121108 | [121108-path-of-aurora.json](./121108-path-of-aurora.json) |
 | Path Of Balls | 332793 | [332793-path-of-balls.json](./332793-path-of-balls.json) |
 | Path of Becoming | 197316 | [197316-path-of-becoming.json](./197316-path-of-becoming.json) |
+| Path of Broken Builds | 437911 | [437911-path-of-broken-builds.json](./437911-path-of-broken-builds.json) |
 | Path of Clicks | 341967 | [341967-path-of-clicks.json](./341967-path-of-clicks.json) |
 | Path of Colors | 243762 | [243762-path-of-colors.json](./243762-path-of-colors.json) |
 | Path of Destruction | 195773 | [195773-path-of-destruction.json](./195773-path-of-destruction.json) |
@@ -17654,6 +17656,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protect the Kingdom | 179086 | [179086-protect-the-kingdom.json](./179086-protect-the-kingdom.json) |
 | Protect the Pit | 387282 | [387282-protect-the-pit.json](./387282-protect-the-pit.json) |
 | Protect the Planet | 257969 | [257969-protect-the-planet.json](./257969-protect-the-planet.json) |
+| Protect the President | 437903 | [437903-protect-the-president.json](./437903-protect-the-president.json) |
 | Protect The Town: Armageddon | 291165 | [291165-protect-the-town-armageddon.json](./291165-protect-the-town-armageddon.json) |
 | Protect the Treasure | 368235 | [368235-protect-the-treasure.json](./368235-protect-the-treasure.json) |
 | Protect Ukraine | 196776 | [196776-protect-ukraine.json](./196776-protect-ukraine.json) |
