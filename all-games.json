@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T02:25:58.915Z",
-  "total_soundtracks": 4335,
+  "generated_at": "2026-12-23T02:35:55.302Z",
+  "total_soundtracks": 4336,
   "games": [
     {
       "igdb_id": 292844,
@@ -7190,6 +7190,20 @@
           "album_name": "BURIED STARS (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0WOwuQO2cd4NwzLGGEEhLR",
           "apple_music_url": "https://music.apple.com/us/album/buried-stars-original-soundtrack/1698483556",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393831,
+      "game_name": "Bussy Master: Count Fuckula's Cum Castle",
+      "game_url": "https://ostdb.net/games/bussy-master-count-fuckulas-cum-castle",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273209b694711e7234ebb4c5fdb",
+      "albums": [
+        {
+          "album_name": "Bussy Master: Count Fuckula's Cum Castle (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6in96VkVq1cHsAB0km2pJk",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
