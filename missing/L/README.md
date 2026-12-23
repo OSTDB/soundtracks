@@ -1004,6 +1004,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lanternium | 51447 | [51447-lanternium.json](./51447-lanternium.json) |
 | Lanterns | 89967 | [89967-lanterns.json](./89967-lanterns.json) |
 | Lanterns: The Harvest Festival | 45248 | [45248-lanterns-the-harvest-festival.json](./45248-lanterns-the-harvest-festival.json) |
+| Lanternstair: Explore the Underneath | 437904 | [437904-lanternstair-explore-the-underneath.json](./437904-lanternstair-explore-the-underneath.json) |
 | Lanternwood | 375827 | [375827-lanternwood.json](./375827-lanternwood.json) |
 | Lanther | 437878 | [437878-lanther.json](./437878-lanther.json) |
 | LanthernStudio Paint | 131333 | [131333-lanthernstudio-paint.json](./131333-lanthernstudio-paint.json) |
@@ -1631,6 +1632,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Last Signal | 257982 | [257982-last-signal.json](./257982-last-signal.json) |
 | Last Sinner | 187164 | [187164-last-sinner.json](./187164-last-sinner.json) |
 | Last Slice | 131674 | [131674-last-slice.json](./131674-last-slice.json) |
+| Last Slime | 437819 | [437819-last-slime.json](./437819-last-slime.json) |
 | Last Soul | 142925 | [142925-last-soul.json](./142925-last-soul.json) |
 | Last Soul | 343776 | [343776-last-soul.json](./343776-last-soul.json) |
 | Last Souls | 195971 | [195971-last-souls.json](./195971-last-souls.json) |
@@ -4325,6 +4327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letter Bunny | 304202 | [304202-letter-bunny.json](./304202-letter-bunny.json) |
 | Letter Challenge | 85252 | [85252-letter-challenge.json](./85252-letter-challenge.json) |
 | Letter Club | 232480 | [232480-letter-club.json](./232480-letter-club.json) |
+| Letter Dragon | 437826 | [437826-letter-dragon.json](./437826-letter-dragon.json) |
 | Letter Drop | 67574 | [67574-letter-drop.json](./67574-letter-drop.json) |
 | Letter Drop 2 | 67573 | [67573-letter-drop-2.json](./67573-letter-drop-2.json) |
 | Letter Factory | 230383 | [230383-letter-factory.json](./230383-letter-factory.json) |
