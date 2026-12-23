@@ -3698,6 +3698,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Werthit | 342888 | [342888-werthit.json](./342888-werthit.json) |
 | Wes Craven's Principles of Fear | 291017 | [291017-wes-cravens-principles-of-fear.json](./291017-wes-cravens-principles-of-fear.json) |
 | Wesley Moons | 386637 | [386637-wesley-moons.json](./386637-wesley-moons.json) |
+| Wesley Smith's Repair Game | 437364 | [437364-wesley-smiths-repair-game.json](./437364-wesley-smiths-repair-game.json) |
 | Wesprau Senki | 167351 | [167351-wesprau-senki.json](./167351-wesprau-senki.json) |
 | West | 389685 | [389685-west.json](./389685-west.json) |
 | West & Guns | 434047 | [434047-west-and-guns.json](./434047-west-and-guns.json) |
