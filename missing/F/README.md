@@ -932,6 +932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Falcon Patrol II | 40945 | [40945-falcon-patrol-ii.json](./40945-falcon-patrol-ii.json) |
 | Falcon Squad | 227953 | [227953-falcon-squad.json](./227953-falcon-squad.json) |
 | Falcon: The Renegade Lord | 14062 | [14062-falcon-the-renegade-lord.json](./14062-falcon-the-renegade-lord.json) |
+| Falcone: Into the Maelstrom | 437966 | [437966-falcone-into-the-maelstrom.json](./437966-falcone-into-the-maelstrom.json) |
 | Falconet | 189102 | [189102-falconet.json](./189102-falconet.json) |
 | Falcons | 24884 | [24884-falcons.json](./24884-falcons.json) |
 | Falcross | 371454 | [371454-falcross.json](./371454-falcross.json) |
@@ -4581,6 +4582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fiete Soccer | 103585 | [103585-fiete-soccer.json](./103585-fiete-soccer.json) |
 | FIFA 06: Road to FIFA World Cup | 22342 | [22342-fifa-06-road-to-fifa-world-cup.json](./22342-fifa-06-road-to-fifa-world-cup.json) |
 | FIFA 07 | 240291 | [240291-fifa-07.json](./240291-fifa-07.json) |
+| FIFA 07 for PC | 437980 | [437980-fifa-07-for-pc.json](./437980-fifa-07-for-pc.json) |
 | FIFA 09 | 240317 | [240317-fifa-09.json](./240317-fifa-09.json) |
 | FIFA 09: Ultimate Team | 23015 | [23015-fifa-09-ultimate-team.json](./23015-fifa-09-ultimate-team.json) |
 | FIFA 10: Ultimate Team | 22973 | [22973-fifa-10-ultimate-team.json](./22973-fifa-10-ultimate-team.json) |
@@ -4641,6 +4643,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FIFA 23: Ultimate Edition | 209811 | [209811-fifa-23-ultimate-edition.json](./209811-fifa-23-ultimate-edition.json) |
 | FIFA 99 | 699 | [699-fifa-99.json](./699-fifa-99.json) |
 | FIFA Heroes | 371210 | [371210-fifa-heroes.json](./371210-fifa-heroes.json) |
+| FIFA Infinity Patch 16 | 437988 | [437988-fifa-infinity-patch-16.json](./437988-fifa-infinity-patch-16.json) |
 | FIFA International Soccer | 128887 | [128887-fifa-international-soccer.json](./128887-fifa-international-soccer.json) |
 | FIFA International Soccer | 228785 | [228785-fifa-international-soccer.json](./228785-fifa-international-soccer.json) |
 | FIFA International Soccer | 240238 | [240238-fifa-international-soccer.json](./240238-fifa-international-soccer.json) |
@@ -6851,6 +6854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish On! Bass | 313045 | [313045-fish-on-bass.json](./313045-fish-on-bass.json) |
 | Fish or Chicken | 250254 | [250254-fish-or-chicken.json](./250254-fish-or-chicken.json) |
 | Fish or Die | 34778 | [34778-fish-or-die.json](./34778-fish-or-die.json) |
+| Fish or Die | 437995 | [437995-fish-or-die.json](./437995-fish-or-die.json) |
 | Fish Orbit | 390543 | [390543-fish-orbit.json](./390543-fish-orbit.json) |
 | Fish Out | 108586 | [108586-fish-out.json](./108586-fish-out.json) |
 | Fish out of Water's Fish n' Ship | 343131 | [343131-fish-out-of-waters-fish-n-ship.json](./343131-fish-out-of-waters-fish-n-ship.json) |
