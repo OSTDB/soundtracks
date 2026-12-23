@@ -2495,6 +2495,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Night: BiO Clinic | 90867 | [90867-one-more-night-bio-clinic.json](./90867-one-more-night-bio-clinic.json) |
 | One More Nugget | 433717 | [433717-one-more-nugget.json](./433717-one-more-nugget.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
+| One More Potato | 437907 | [437907-one-more-potato.json](./437907-one-more-potato.json) |
 | One More Question | 341506 | [341506-one-more-question.json](./341506-one-more-question.json) |
 | One More Run | 338534 | [338534-one-more-run.json](./338534-one-more-run.json) |
 | One More Run: Endless Cricket Runner | 233161 | [233161-one-more-run-endless-cricket-runner.json](./233161-one-more-run-endless-cricket-runner.json) |
@@ -6005,6 +6006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Overtime Anomaly | 330533 | [330533-overtime-anomaly.json](./330533-overtime-anomaly.json) |
 | Overtime at Freddy's | 280919 | [280919-overtime-at-freddys.json](./280919-overtime-at-freddys.json) |
 | Overtime Heroes Exit 8 | 310729 | [310729-overtime-heroes-exit-8.json](./310729-overtime-heroes-exit-8.json) |
+| Overtime in Hell | 437829 | [437829-overtime-in-hell.json](./437829-overtime-in-hell.json) |
 | Overtime Pay | 333261 | [333261-overtime-pay.json](./333261-overtime-pay.json) |
 | Overtime Syndrome: A Late Night Shift Story | 385984 | [385984-overtime-syndrome-a-late-night-shift-story.json](./385984-overtime-syndrome-a-late-night-shift-story.json) |
 | Overtop | 212580 | [212580-overtop.json](./212580-overtop.json) |
