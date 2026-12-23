@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T12:36:01.164Z",
-  "total_soundtracks": 4357,
+  "generated_at": "2026-12-23T14:25:58.141Z",
+  "total_soundtracks": 4358,
   "games": [
     {
       "igdb_id": 292844,
@@ -17613,7 +17613,7 @@
         {
           "album_name": "Fortune Fragments (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/614dL4hJi2qWfpTNDmrpM3",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/fortune-fragments-original-game-soundtrack-ep/6844474480",
           "album_link_url": ""
         }
       ]
@@ -33565,6 +33565,20 @@
         {
           "album_name": "Overwatch Collector's Edition Soundtrack",
           "spotify_url": "https://open.spotify.com/album/73SENSYPOTAeBUy7LDvBtr",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 391446,
+      "game_name": "P-Pan",
+      "game_url": "https://ostdb.net/games/p-pan",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27387c8f970ef90520fec2ec5be",
+      "albums": [
+        {
+          "album_name": "P-PAN Original Soundtrack (オリジナルビデオゲームサウンドトラック)",
+          "spotify_url": "https://open.spotify.com/album/2DUerMbHhvHl79OGtPyS74",
           "apple_music_url": "",
           "album_link_url": ""
         }
