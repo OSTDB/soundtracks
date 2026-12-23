@@ -17334,6 +17334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Shooter | 84599 | [84599-monster-shooter.json](./84599-monster-shooter.json) |
 | Monster Shooter: The Lost Levels | 89807 | [89807-monster-shooter-the-lost-levels.json](./89807-monster-shooter-the-lost-levels.json) |
 | Monster Shopper | 236432 | [236432-monster-shopper.json](./236432-monster-shopper.json) |
+| Monster Shoukan Arena II | 438050 | [438050-monster-shoukan-arena-ii.json](./438050-monster-shoukan-arena-ii.json) |
 | Monster Showdown | 129971 | [129971-monster-showdown.json](./129971-monster-showdown.json) |
 | Monster Slayer | 152985 | [152985-monster-slayer.json](./152985-monster-slayer.json) |
 | Monster Slayer Extermination | 215602 | [215602-monster-slayer-extermination.json](./215602-monster-slayer-extermination.json) |
@@ -21172,6 +21173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Muskets of America | 102468 | [102468-muskets-of-america.json](./102468-muskets-of-america.json) |
 | Musle vs Zombies | 179371 | [179371-musle-vs-zombies.json](./179371-musle-vs-zombies.json) |
 | Muslim 3D | 155302 | [155302-muslim-3d.json](./155302-muslim-3d.json) |
+| MuslimKrillion | 438051 | [438051-muslimkrillion.json](./438051-muslimkrillion.json) |
 | Muso | 310985 | [310985-muso.json](./310985-muso.json) |
 | Musou Glory | 304240 | [304240-musou-glory.json](./304240-musou-glory.json) |
 | Musou Orochi Z | 7480 | [7480-musou-orochi-z.json](./7480-musou-orochi-z.json) |
