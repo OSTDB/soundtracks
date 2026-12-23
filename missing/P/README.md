@@ -22,7 +22,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | P-Bot | 128090 | [128090-p-bot.json](./128090-p-bot.json) |
 | P-Kara | 59365 | [59365-p-kara.json](./59365-p-kara.json) |
 | P-O-X | 290312 | [290312-p-o-x.json](./290312-p-o-x.json) |
-| P-Pan | 391446 | [391446-p-pan.json](./391446-p-pan.json) |
 | P-Racing | 245619 | [245619-p-racing.json](./245619-p-racing.json) |
 | P-Robots | 93029 | [93029-p-robots.json](./93029-p-robots.json) |
 | P-Type | 282377 | [282377-p-type.json](./282377-p-type.json) |
