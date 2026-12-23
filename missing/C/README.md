@@ -11153,7 +11153,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clockwatching | 340822 | [340822-clockwatching.json](./340822-clockwatching.json) |
 | Clockwerk | 285156 | [285156-clockwerk.json](./285156-clockwerk.json) |
 | ClockWerx | 38198 | [38198-clockwerx.json](./38198-clockwerx.json) |
-| Clockwillows Voy Quest | 389546 | [389546-clockwillows-voy-quest.json](./389546-clockwillows-voy-quest.json) |
 | Clockwind | 185029 | [185029-clockwind.json](./185029-clockwind.json) |
 | Clockwise | 28421 | [28421-clockwise.json](./28421-clockwise.json) |
 | Clockwise Jinx | 186338 | [186338-clockwise-jinx.json](./186338-clockwise-jinx.json) |
