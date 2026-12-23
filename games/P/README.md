@@ -4,6 +4,7 @@
 
 | Cover | Game | Albums |
 |---|---|---|
+| <img src="https://i.scdn.co/image/ab67616d0000b27387c8f970ef90520fec2ec5be" width="60" /> | [P-Pan](https://ostdb.net/games/p-pan) | **P-PAN Original Soundtrack (オリジナルビデオゲームサウンドトラック)** · [Spotify](https://open.spotify.com/album/2DUerMbHhvHl79OGtPyS74) |
 | <img src="https://i.scdn.co/image/ab67616d0000b2737e783afc7734cc3c36b4631e" width="60" /> | [PGA Tour 2K23](https://ostdb.net/games/pga-tour-2k23) | **PGA Tour 2K23 (Soundtrack)** · [Spotify](https://open.spotify.com/album/56Gz7htezpLsWBxk8SMPDA) · [Apple Music](https://music.apple.com/us/album/pga-tour-2k23-soundtrack-ep/1740372209) |
 | <img src="https://i.scdn.co/image/ab67616d0000b273bcbb72c5c1fcc083a47a8925" width="60" /> | [PUBG: Battlegrounds](https://ostdb.net/games/pubg-battlegrounds) | **Thank you, 5urvivors (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/6LWwIqfOPOJLxwhgwm8ECq) · [Apple Music](https://music.apple.com/us/album/thank-you-5urvivors-original-soundtrack/1828847587) |
 | <img src="https://i.scdn.co/image/ab67616d0000b2731ee0ced47d98c1dcc6c4c8b4" width="60" /> | [Pac-Man](https://ostdb.net/games/pac-man) | **PAC-MAN (Game Sound Effect) (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/4dDS7pNBiCGoUeQdhgOgKU) · [Apple Music](https://music.apple.com/us/album/pac-man-game-sound-effect-original-soundtrack/1746678779) |
