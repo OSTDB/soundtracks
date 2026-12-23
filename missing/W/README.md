@@ -6007,6 +6007,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Windowframe | 365849 | [365849-windowframe.json](./365849-windowframe.json) |
 | Windowframe | 70387 | [70387-windowframe.json](./70387-windowframe.json) |
 | Windowkill | 269953 | [269953-windowkill.json](./269953-windowkill.json) |
+| Windowlight | 438065 | [438065-windowlight.json](./438065-windowlight.json) |
 | Windows 95 Spiele | 323647 | [323647-windows-95-spiele.json](./323647-windows-95-spiele.json) |
 | Windows Doors | 348381 | [348381-windows-doors.json](./348381-windows-doors.json) |
 | Windows Mario World | 256297 | [256297-windows-mario-world.json](./256297-windows-mario-world.json) |
@@ -6375,6 +6376,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winter Heat | 45476 | [45476-winter-heat.json](./45476-winter-heat.json) |
 | Winter Hubris | 329845 | [329845-winter-hubris.json](./329845-winter-hubris.json) |
 | Winter Hunting | 373603 | [373603-winter-hunting.json](./373603-winter-hunting.json) |
+| Winter in Jakarta | 438040 | [438040-winter-in-jakarta.json](./438040-winter-in-jakarta.json) |
 | Winter Intrusion | 253156 | [253156-winter-intrusion.json](./253156-winter-intrusion.json) |
 | Winter is here | 294110 | [294110-winter-is-here.json](./294110-winter-is-here.json) |
 | Winter Is... | 92389 | [92389-winter-is.json](./92389-winter-is.json) |
@@ -9450,6 +9452,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Woven Words | 243317 | [243317-woven-words.json](./243317-woven-words.json) |
 | WoW Hentai 2! | 366542 | [366542-wow-hentai-2.json](./366542-wow-hentai-2.json) |
 | Wow! Wow! Wubbzy | 76890 | [76890-wow-wow-wubbzy.json](./76890-wow-wow-wubbzy.json) |
+| WoWKrillion | 438052 | [438052-wowkrillion.json](./438052-wowkrillion.json) |
 | Wowo Island | 375508 | [375508-wowo-island.json](./375508-wowo-island.json) |
 | Wowowow Korone Box | 165402 | [165402-wowowow-korone-box.json](./165402-wowowow-korone-box.json) |
 | Woxin Jianghu | 312529 | [312529-woxin-jianghu.json](./312529-woxin-jianghu.json) |
