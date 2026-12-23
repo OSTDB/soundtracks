@@ -283,6 +283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kaiju Panic | 13190 | [13190-kaiju-panic.json](./13190-kaiju-panic.json) |
 | Kaiju Princess | 229286 | [229286-kaiju-princess.json](./229286-kaiju-princess.json) |
 | Kaiju Princess 2 | 256650 | [256650-kaiju-princess-2.json](./256650-kaiju-princess-2.json) |
+| Kaiju Princess 3 | 437390 | [437390-kaiju-princess-3.json](./437390-kaiju-princess-3.json) |
 | Kaiju Rush | 297524 | [297524-kaiju-rush.json](./297524-kaiju-rush.json) |
 | Kaiju Super Datetech | 176609 | [176609-kaiju-super-datetech.json](./176609-kaiju-super-datetech.json) |
 | Kaiju Wars | 171757 | [171757-kaiju-wars.json](./171757-kaiju-wars.json) |
@@ -1055,6 +1056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KardVenture | 252720 | [252720-kardventure.json](./252720-kardventure.json) |
 | Kare Kano Trial: Toki wo Kakeru Toki-meki Daisakusen | 339124 | [339124-kare-kano-trial-toki-wo-kakeru-toki-meki-daisakusen.json](./339124-kare-kano-trial-toki-wo-kakeru-toki-meki-daisakusen.json) |
 | Kare wa Kanojo | 116215 | [116215-kare-wa-kanojo.json](./116215-kare-wa-kanojo.json) |
+| Karei: Endless Death Match | 438139 | [438139-karei-endless-death-match.json](./438139-karei-endless-death-match.json) |
 | Karen | 148591 | [148591-karen.json](./148591-karen.json) |
 | Karen and the Body pillow | 185360 | [185360-karen-and-the-body-pillow.json](./185360-karen-and-the-body-pillow.json) |
 | Karen Ready！ | 326095 | [326095-karen-ready.json](./326095-karen-ready.json) |
@@ -1238,6 +1240,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kasi | 141388 | [141388-kasi.json](./141388-kasi.json) |
 | Kasiori | 146821 | [146821-kasiori.json](./146821-kasiori.json) |
 | Kaskade | 351782 | [351782-kaskade.json](./351782-kaskade.json) |
+| Kaskade | 438152 | [438152-kaskade.json](./438152-kaskade.json) |
 | Kasmo | 156824 | [156824-kasmo.json](./156824-kasmo.json) |
 | Kaspar i Nudådalen | 297547 | [297547-kaspar-i-nudadalen.json](./297547-kaspar-i-nudadalen.json) |
 | Kasparov Chessmate | 23528 | [23528-kasparov-chessmate.json](./23528-kasparov-chessmate.json) |
@@ -2238,6 +2241,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kibbi Keeper | 190849 | [190849-kibbi-keeper.json](./190849-kibbi-keeper.json) |
 | Kibitz Bugs | 273852 | [273852-kibitz-bugs.json](./273852-kibitz-bugs.json) |
 | Kibo | 104395 | [104395-kibo.json](./104395-kibo.json) |
+| Kibo and the Cursed Lands | 438126 | [438126-kibo-and-the-cursed-lands.json](./438126-kibo-and-the-cursed-lands.json) |
 | Kiborg | 249998 | [249998-kiborg.json](./249998-kiborg.json) |
 | Kiborg: Arena | 306565 | [306565-kiborg-arena.json](./306565-kiborg-arena.json) |
 | Kibu | 252779 | [252779-kibu.json](./252779-kibu.json) |
