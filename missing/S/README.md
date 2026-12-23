@@ -13380,6 +13380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sky And Earth | 292051 | [292051-sky-and-earth.json](./292051-sky-and-earth.json) |
 | Sky and Ground Assault: Call of Warzone & Fighter Aces Bundle | 349611 | [349611-sky-and-ground-assault-call-of-warzone-and-fighter-aces-bundle.json](./349611-sky-and-ground-assault-call-of-warzone-and-fighter-aces-bundle.json) |
 | Sky Arena | 60556 | [60556-sky-arena.json](./60556-sky-arena.json) |
+| Sky Assault: Awakened Wings | 437392 | [437392-sky-assault-awakened-wings.json](./437392-sky-assault-awakened-wings.json) |
 | Sky Attack | 365603 | [365603-sky-attack.json](./365603-sky-attack.json) |
 | Sky Avenger | 245157 | [245157-sky-avenger.json](./245157-sky-avenger.json) |
 | Sky Ball | 80361 | [80361-sky-ball.json](./80361-sky-ball.json) |
@@ -27464,6 +27465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starzine | 55763 | [55763-starzine.json](./55763-starzine.json) |
 | Starzzle | 382218 | [382218-starzzle.json](./382218-starzzle.json) |
 | Stash | 32748 | [32748-stash.json](./32748-stash.json) |
+| Stash Mayhem | 437495 | [437495-stash-mayhem.json](./437495-stash-mayhem.json) |
 | Stash: A Card Looter | 367473 | [367473-stash-a-card-looter.json](./367473-stash-a-card-looter.json) |
 | Stasis | 223055 | [223055-stasis.json](./223055-stasis.json) |
 | Stasis Bundle | 353984 | [353984-stasis-bundle.json](./353984-stasis-bundle.json) |
