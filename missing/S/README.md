@@ -27413,7 +27413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starship Commander | 108965 | [108965-starship-commander.json](./108965-starship-commander.json) |
 | Starship Commander: Arcade | 171666 | [171666-starship-commander-arcade.json](./171666-starship-commander-arcade.json) |
 | Starship Corporation: Cruise Ships | 158793 | [158793-starship-corporation-cruise-ships.json](./158793-starship-corporation-cruise-ships.json) |
-| Starship Crafter | 392237 | [392237-starship-crafter.json](./392237-starship-crafter.json) |
 | Starship Danger! | 267315 | [267315-starship-danger.json](./267315-starship-danger.json) |
 | Starship Defender | 268022 | [268022-starship-defender.json](./268022-starship-defender.json) |
 | Starship Defense | 67153 | [67153-starship-defense.json](./67153-starship-defense.json) |
