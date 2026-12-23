@@ -248,6 +248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cadence of Hyrule: Crypt of the NecroDancer Featuring the Legend of Zelda - Season Pass | 141742 | [141742-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-season-pass.json](./141742-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-season-pass.json) |
 | Cadence of Hyrule: Crypt of the NecroDancer Featuring the Legend of Zelda - Symphony of the Mask | 135912 | [135912-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-symphony-of-the-mask.json](./135912-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-symphony-of-the-mask.json) |
 | Cadentia Farnese | 381955 | [381955-cadentia-farnese.json](./381955-cadentia-farnese.json) |
+| Cadenza: Fame, Theft and Murder | 438015 | [438015-cadenza-fame-theft-and-murder.json](./438015-cadenza-fame-theft-and-murder.json) |
 | Cadenza: Fame, Theft and Murder - Collector's Edition | 281786 | [281786-cadenza-fame-theft-and-murder-collectors-edition.json](./281786-cadenza-fame-theft-and-murder-collectors-edition.json) |
 | Cadenza: Havana Nights | 188030 | [188030-cadenza-havana-nights.json](./188030-cadenza-havana-nights.json) |
 | Cadenza: Havana Nights - Collector's Edition | 381375 | [381375-cadenza-havana-nights-collectors-edition.json](./381375-cadenza-havana-nights-collectors-edition.json) |
@@ -1272,6 +1273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Can Can Bunny Superior | 108893 | [108893-can-can-bunny-superior.json](./108893-can-can-bunny-superior.json) |
 | Can Do! | 298813 | [298813-can-do.json](./298813-can-do.json) |
 | Can Gym Break This? | 208519 | [208519-can-gym-break-this.json](./208519-can-gym-break-this.json) |
+| Can I Be a Hero? | 438023 | [438023-can-i-be-a-hero.json](./438023-can-i-be-a-hero.json) |
 | Can I Buy You a Cheeseburger? | 358486 | [358486-can-i-buy-you-a-cheeseburger.json](./358486-can-i-buy-you-a-cheeseburger.json) |
 | Can I Crash At Your Place? Oshikakene-chin | 342349 | [342349-can-i-crash-at-your-place-oshikakene-chin.json](./342349-can-i-crash-at-your-place-oshikakene-chin.json) |
 | Can I Get an Iced Coffee with Breastmilk!? | 391264 | [391264-can-i-get-an-iced-coffee-with-breastmilk.json](./391264-can-i-get-an-iced-coffee-with-breastmilk.json) |
@@ -1901,6 +1903,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capitals Quizzer: Regions Mode | 257463 | [257463-capitals-quizzer-regions-mode.json](./257463-capitals-quizzer-regions-mode.json) |
 | Capitan Sevilla | 39087 | [39087-capitan-sevilla.json](./39087-capitan-sevilla.json) |
 | Capitol Hill | 94621 | [94621-capitol-hill.json](./94621-capitol-hill.json) |
+| Capivaria | 438018 | [438018-capivaria.json](./438018-capivaria.json) |
 | Capo Rising | 437473 | [437473-capo-rising.json](./437473-capo-rising.json) |
 | Capoeira Fighter | 291503 | [291503-capoeira-fighter.json](./291503-capoeira-fighter.json) |
 | Capoeira Fighter 3 | 93988 | [93988-capoeira-fighter-3.json](./93988-capoeira-fighter-3.json) |
@@ -12488,6 +12491,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold Light | 271857 | [271857-cold-light.json](./271857-cold-light.json) |
 | Cold Massacre | 220585 | [220585-cold-massacre.json](./220585-cold-massacre.json) |
 | Cold Meat | 166716 | [166716-cold-meat.json](./166716-cold-meat.json) |
+| Cold Ones | 438014 | [438014-cold-ones.json](./438014-cold-ones.json) |
 | Cold Pines | 391877 | [391877-cold-pines.json](./391877-cold-pines.json) |
 | Cold Rails | 388798 | [388798-cold-rails.json](./388798-cold-rails.json) |
 | Cold Renegade | 219226 | [219226-cold-renegade.json](./219226-cold-renegade.json) |
