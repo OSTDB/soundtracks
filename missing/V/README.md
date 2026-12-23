@@ -1484,7 +1484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venice Mystery | 64731 | [64731-venice-mystery.json](./64731-venice-mystery.json) |
 | Venice Taxi Boats | 218373 | [218373-venice-taxi-boats.json](./218373-venice-taxi-boats.json) |
 | Venineth | 112608 | [112608-venineth.json](./112608-venineth.json) |
-| Venison County | 387672 | [387672-venison-county.json](./387672-venison-county.json) |
 | VeniVidiFutzi | 271731 | [271731-venividifutzi.json](./271731-venividifutzi.json) |
 | Venkazoid Blast | 158310 | [158310-venkazoid-blast.json](./158310-venkazoid-blast.json) |
 | Venny's Vinyl Shop | 381677 | [381677-vennys-vinyl-shop.json](./381677-vennys-vinyl-shop.json) |
