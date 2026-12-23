@@ -74,7 +74,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Q2Jump | 306164 | [306164-q2jump.json](./306164-q2jump.json) |
 | Q4Max | 252081 | [252081-q4max.json](./252081-q4max.json) |
 | Q73 | 229560 | [229560-q73.json](./229560-q73.json) |
-| QA Simulator | 393238 | [393238-qa-simulator.json](./393238-qa-simulator.json) |
 | Qabara the Artist | 207717 | [207717-qabara-the-artist.json](./207717-qabara-the-artist.json) |
 | QAD: Quintessential Art of Destruction | 72102 | [72102-qad-quintessential-art-of-destruction.json](./72102-qad-quintessential-art-of-destruction.json) |
 | Qajary Cat | 75940 | [75940-qajary-cat.json](./75940-qajary-cat.json) |
@@ -957,8 +956,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quester | 246156 | [246156-quester.json](./246156-quester.json) |
 | Quester | 46852 | [46852-quester.json](./46852-quester.json) |
 | Questery | 97082 | [97082-questery.json](./97082-questery.json) |
-| Questi Quest | 393079 | [393079-questi-quest.json](./393079-questi-quest.json) |
-| Questinarium | 393467 | [393467-questinarium.json](./393467-questinarium.json) |
 | Questing | 341819 | [341819-questing.json](./341819-questing.json) |
 | Question Cube | 56944 | [56944-question-cube.json](./56944-question-cube.json) |
 | Question Mark | 388254 | [388254-question-mark.json](./388254-question-mark.json) |
@@ -1014,7 +1011,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quicar | 307264 | [307264-quicar.json](./307264-quicar.json) |
 | Quichotte’s Never-Ending Watch: A Lofi Companion | 360722 | [360722-quichotte-s-never-ending-watch-a-lofi-companion.json](./360722-quichotte-s-never-ending-watch-a-lofi-companion.json) |
 | Quick Brain | 238915 | [238915-quick-brain.json](./238915-quick-brain.json) |
-| Quick Brown | 393982 | [393982-quick-brown.json](./393982-quick-brown.json) |
 | Quick Cast Chaos | 298074 | [298074-quick-cast-chaos.json](./298074-quick-cast-chaos.json) |
 | Quick Choice Girl | 259715 | [259715-quick-choice-girl.json](./259715-quick-choice-girl.json) |
 | Quick Draw | 260150 | [260150-quick-draw.json](./260150-quick-draw.json) |
