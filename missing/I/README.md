@@ -3401,6 +3401,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incremental Infinity | 390249 | [390249-incremental-infinity.json](./390249-incremental-infinity.json) |
 | Incremental Island | 295878 | [295878-incremental-island.json](./295878-incremental-island.json) |
 | Incremental Mass Rewritten | 309187 | [309187-incremental-mass-rewritten.json](./309187-incremental-mass-rewritten.json) |
+| Incremental Pachinko Heaven | 437269 | [437269-incremental-pachinko-heaven.json](./437269-incremental-pachinko-heaven.json) |
 | Incremental Ragebait | 388083 | [388083-incremental-ragebait.json](./388083-incremental-ragebait.json) |
 | Incremental School Tap Battle | 297647 | [297647-incremental-school-tap-battle.json](./297647-incremental-school-tap-battle.json) |
 | Incremental Town RPG | 295173 | [295173-incremental-town-rpg.json](./295173-incremental-town-rpg.json) |
