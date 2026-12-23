@@ -3083,6 +3083,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carnal Instinct | 146488 | [146488-carnal-instinct.json](./146488-carnal-instinct.json) |
 | Carnal Sins: Malum Incarnatum + Carne Vescens | 329693 | [329693-carnal-sins-malum-incarnatum-carne-vescens.json](./329693-carnal-sins-malum-incarnatum-carne-vescens.json) |
 | Carnasis | 360007 | [360007-carnasis.json](./360007-carnasis.json) |
+| Carnastra | 438132 | [438132-carnastra.json](./438132-carnastra.json) |
 | Carnaval | 304055 | [304055-carnaval.json](./304055-carnaval.json) |
 | Carnaval Marbles | 360327 | [360327-carnaval-marbles.json](./360327-carnaval-marbles.json) |
 | Carnaval Simulator | 275405 | [275405-carnaval-simulator.json](./275405-carnaval-simulator.json) |
@@ -8795,6 +8796,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma Wars | 265804 | [265804-chroma-wars.json](./265804-chroma-wars.json) |
 | Chroma Ways | 72022 | [72022-chroma-ways.json](./72022-chroma-ways.json) |
 | Chroma Zero | 319356 | [319356-chroma-zero.json](./319356-chroma-zero.json) |
+| Chroma-Null | 438175 | [438175-chroma-null.json](./438175-chroma-null.json) |
 | Chroma: Bloom and Blight | 128916 | [128916-chroma-bloom-and-blight.json](./128916-chroma-bloom-and-blight.json) |
 | Chroma+Elektron | 199564 | [199564-chroma-elektron.json](./199564-chroma-elektron.json) |
 | ChromaBeat | 171712 | [171712-chromabeat.json](./171712-chromabeat.json) |
@@ -14469,6 +14471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Connor | 285621 | [285621-connor.json](./285621-connor.json) |
 | Connor's Desert Adventure | 121848 | [121848-connors-desert-adventure.json](./121848-connors-desert-adventure.json) |
 | Conor Origins: T Trilogy | 292751 | [292751-conor-origins-t-trilogy.json](./292751-conor-origins-t-trilogy.json) |
+| Conplan Z | 438176 | [438176-conplan-z.json](./438176-conplan-z.json) |
 | Conquela | 286605 | [286605-conquela.json](./286605-conquela.json) |
 | Conquer | 83821 | [83821-conquer.json](./83821-conquer.json) |
 | Conquer and Breed the Demon Queen | 160057 | [160057-conquer-and-breed-the-demon-queen.json](./160057-conquer-and-breed-the-demon-queen.json) |
@@ -15093,6 +15096,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cook Out! | 250045 | [250045-cook-out.json](./250045-cook-out.json) |
 | Cook Saga | 302016 | [302016-cook-saga.json](./302016-cook-saga.json) |
 | Cook Serve Forever | 198021 | [198021-cook-serve-forever.json](./198021-cook-serve-forever.json) |
+| Cook the Facades | 437989 | [437989-cook-the-facades.json](./437989-cook-the-facades.json) |
 | Cook to the Beat | 136522 | [136522-cook-to-the-beat.json](./136522-cook-to-the-beat.json) |
 | Cook Wars | 50941 | [50941-cook-wars.json](./50941-cook-wars.json) |
 | Cook-A-Geddon | 265433 | [265433-cook-a-geddon.json](./265433-cook-a-geddon.json) |
@@ -16347,6 +16351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Couch Kittens | 272368 | [272368-couch-kittens.json](./272368-couch-kittens.json) |
 | Couch Monsters | 144532 | [144532-couch-monsters.json](./144532-couch-monsters.json) |
 | Couch Party Game Night | 109655 | [109655-couch-party-game-night.json](./109655-couch-party-game-night.json) |
+| Couch Potato | 438002 | [438002-couch-potato.json](./438002-couch-potato.json) |
 | Couch Racers | 363960 | [363960-couch-racers.json](./363960-couch-racers.json) |
 | Couch Storm: Battle Royale | 119735 | [119735-couch-storm-battle-royale.json](./119735-couch-storm-battle-royale.json) |
 | Couch Versus | 113669 | [113669-couch-versus.json](./113669-couch-versus.json) |
@@ -16850,6 +16855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CPA: Reports Bousy | 311123 | [311123-cpa-reports-bousy.json](./311123-cpa-reports-bousy.json) |
 | CPCMiniPac | 267217 | [267217-cpcminipac.json](./267217-cpcminipac.json) |
 | CPD | 262550 | [262550-cpd.json](./262550-cpd.json) |
+| CPL Manager | 437974 | [437974-cpl-manager.json](./437974-cpl-manager.json) |
 | CPRC: Extant Hunters | 103229 | [103229-cprc-extant-hunters.json](./103229-cprc-extant-hunters.json) |
 | Cpt. Balloney: Painful days at home | 153502 | [153502-cpt-balloney-painful-days-at-home.json](./153502-cpt-balloney-painful-days-at-home.json) |
 | CPU Architecture Sim | 116930 | [116930-cpu-architecture-sim.json](./116930-cpu-architecture-sim.json) |
