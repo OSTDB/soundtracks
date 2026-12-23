@@ -4028,6 +4028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scroomage | 253552 | [253552-scroomage.json](./253552-scroomage.json) |
 | Scroter | 243521 | [243521-scroter.json](./243521-scroter.json) |
 | Scrub Dudes | 390068 | [390068-scrub-dudes.json](./390068-scrub-dudes.json) |
+| Scrubbed | 437833 | [437833-scrubbed.json](./437833-scrubbed.json) |
 | Scrubbles | 92932 | [92932-scrubbles.json](./92932-scrubbles.json) |
 | Scrubs | 59625 | [59625-scrubs.json](./59625-scrubs.json) |
 | Scruffy 3: A Day in the Life | 265683 | [265683-scruffy-3-a-day-in-the-life.json](./265683-scruffy-3-a-day-in-the-life.json) |
@@ -11072,6 +11073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Signal | 270002 | [270002-signal.json](./270002-signal.json) |
 | Signal | 329155 | [329155-signal.json](./329155-signal.json) |
 | Signal & Echo: Iris is Missing | 225420 | [225420-signal-and-echo-iris-is-missing.json](./225420-signal-and-echo-iris-is-missing.json) |
+| Signal 7 | 437916 | [437916-signal-7.json](./437916-signal-7.json) |
 | Signal Control Simulator | 312424 | [312424-signal-control-simulator.json](./312424-signal-control-simulator.json) |
 | Signal Creek | 339922 | [339922-signal-creek.json](./339922-signal-creek.json) |
 | Signal Decay | 58715 | [58715-signal-decay.json](./58715-signal-decay.json) |
@@ -19492,6 +19494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sons of Tyr | 176424 | [176424-sons-of-tyr.json](./176424-sons-of-tyr.json) |
 | Sons of Valhalla | 166788 | [166788-sons-of-valhalla.json](./166788-sons-of-valhalla.json) |
 | Sonsgorod: The Archipelago | 311900 | [311900-sonsgorod-the-archipelago.json](./311900-sonsgorod-the-archipelago.json) |
+| Sontaku Soul: Read the Boss | 437822 | [437822-sontaku-soul-read-the-boss.json](./437822-sontaku-soul-read-the-boss.json) |
 | Sonucido: The Mage - A Dungeon Crawler by Daniel da Silva | 193200 | [193200-sonucido-the-mage-a-dungeon-crawler-by-daniel-da-silva.json](./193200-sonucido-the-mage-a-dungeon-crawler-by-daniel-da-silva.json) |
 | Sonya | 391412 | [391412-sonya.json](./391412-sonya.json) |
 | Sonya: The Great Adventure | 30423 | [30423-sonya-the-great-adventure.json](./30423-sonya-the-great-adventure.json) |
@@ -36771,6 +36774,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survival for Treasure | 246775 | [246775-survival-for-treasure.json](./246775-survival-for-treasure.json) |
 | Survival Fort | 233416 | [233416-survival-fort.json](./233416-survival-fort.json) |
 | Survival Frenzy | 116733 | [116733-survival-frenzy.json](./116733-survival-frenzy.json) |
+| Survival Fund Manager | 437815 | [437815-survival-fund-manager.json](./437815-survival-fund-manager.json) |
 | Survival Game Master | 212477 | [212477-survival-game-master.json](./212477-survival-game-master.json) |
 | Survival Games | 180378 | [180378-survival-games.json](./180378-survival-games.json) |
 | Survival Girls | 191140 | [191140-survival-girls.json](./191140-survival-girls.json) |
@@ -36876,6 +36880,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survive | 52256 | [52256-survive.json](./52256-survive.json) |
 | Survive | 79821 | [79821-survive.json](./79821-survive.json) |
 | Survive - Wilderness Survival | 58795 | [58795-survive-wilderness-survival.json](./58795-survive-wilderness-survival.json) |
+| Survive 'Til Dawn! | 437820 | [437820-survive-til-dawn.json](./437820-survive-til-dawn.json) |
 | Survive & Craft | 223520 | [223520-survive-and-craft.json](./223520-survive-and-craft.json) |
 | Survive 10 Minutes Please | 201323 | [201323-survive-10-minutes-please.json](./201323-survive-10-minutes-please.json) |
 | Survive 2 Thrive | 141375 | [141375-survive-2-thrive.json](./141375-survive-2-thrive.json) |
@@ -37008,6 +37013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survivor | 305666 | [305666-survivor.json](./305666-survivor.json) |
 | Survivor | 41059 | [41059-survivor.json](./41059-survivor.json) |
 | Survivor | 91467 | [91467-survivor.json](./91467-survivor.json) |
+| Survivor 01 | 437906 | [437906-survivor-01.json](./437906-survivor-01.json) |
 | Survivor Cells | 199590 | [199590-survivor-cells.json](./199590-survivor-cells.json) |
 | Survivor Cells: Virusbane | 310389 | [310389-survivor-cells-virusbane.json](./310389-survivor-cells-virusbane.json) |
 | Survivor Challenge TD | 276158 | [276158-survivor-challenge-td.json](./276158-survivor-challenge-td.json) |
