@@ -13180,7 +13180,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don Flatus: Poop Hunter | 157478 | [157478-don-flatus-poop-hunter.json](./157478-don-flatus-poop-hunter.json) |
 | Don Juan | 13602 | [13602-don-juan.json](./13602-don-juan.json) |
 | Don King Presents: Prizefighter | 6970 | [6970-don-king-presents-prizefighter.json](./6970-don-king-presents-prizefighter.json) |
-| Don Memo | 388704 | [388704-don-memo.json](./388704-don-memo.json) |
 | Don Orlo's Magazine: Issue #1 | 252545 | [252545-don-orlos-magazine-issue-1.json](./252545-don-orlos-magazine-issue-1.json) |
 | Don Pan | 55860 | [55860-don-pan.json](./55860-don-pan.json) |
 | Don Pepe & His Balloons | 381534 | [381534-don-pepe-and-his-balloons.json](./381534-don-pepe-and-his-balloons.json) |
