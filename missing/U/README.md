@@ -436,7 +436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultimagus | 29845 | [29845-ultimagus.json](./29845-ultimagus.json) |
 | UltiMahjong | 289928 | [289928-ultimahjong.json](./289928-ultimahjong.json) |
 | Ultimate 1v1 | 125902 | [125902-ultimate-1v1.json](./125902-ultimate-1v1.json) |
-| Ultimate 20-Game Bundle | 392766 | [392766-ultimate-20-game-bundle.json](./392766-ultimate-20-game-bundle.json) |
 | Ultimate 4x4 Offroad Parking Trucks: Car Driving Racing Simulator 2023 | 242976 | [242976-ultimate-4x4-offroad-parking-trucks-car-driving-racing-simulator-2023.json](./242976-ultimate-4x4-offroad-parking-trucks-car-driving-racing-simulator-2023.json) |
 | Ultimate 4x4 Offroad Trucks: Car Racing Driving Simulator 2022 | 212619 | [212619-ultimate-4x4-offroad-trucks-car-racing-driving-simulator-2022.json](./212619-ultimate-4x4-offroad-trucks-car-racing-driving-simulator-2022.json) |
 | Ultimate 8 Ball | 44927 | [44927-ultimate-8-ball.json](./44927-ultimate-8-ball.json) |
@@ -1470,7 +1469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncharted: Fortune Hunter | 19609 | [19609-uncharted-fortune-hunter.json](./19609-uncharted-fortune-hunter.json) |
 | Uncharted: The Lost Legacy - Remastered | 168669 | [168669-uncharted-the-lost-legacy-remastered.json](./168669-uncharted-the-lost-legacy-remastered.json) |
 | Uncharted: The Nathan Drake Collection - Special Edition | 89929 | [89929-uncharted-the-nathan-drake-collection-special-edition.json](./89929-uncharted-the-nathan-drake-collection-special-edition.json) |
-| Unchi | 392556 | [392556-unchi.json](./392556-unchi.json) |
 | Unchosen: Forsaken | 164592 | [164592-unchosen-forsaken.json](./164592-unchosen-forsaken.json) |
 | Unciv | 144487 | [144487-unciv.json](./144487-unciv.json) |
 | Uncivilized | 176176 | [176176-uncivilized.json](./176176-uncivilized.json) |
@@ -2094,7 +2092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undesired Harem: Harem Nanka Nozondenai! | 305591 | [305591-undesired-harem-harem-nanka-nozondenai.json](./305591-undesired-harem-harem-nanka-nozondenai.json) |
 | Undestroyed | 174995 | [174995-undestroyed.json](./174995-undestroyed.json) |
 | Undetected | 193334 | [193334-undetected.json](./193334-undetected.json) |
-| Undiscovered | 391902 | [391902-undiscovered.json](./391902-undiscovered.json) |
 | Undiscovered House | 149698 | [149698-undiscovered-house.json](./149698-undiscovered-house.json) |
 | Undiscovered Technology of the Pharaohs | 283553 | [283553-undiscovered-technology-of-the-pharaohs.json](./283553-undiscovered-technology-of-the-pharaohs.json) |
 | Undisputed | 146957 | [146957-undisputed.json](./146957-undisputed.json) |
@@ -2633,7 +2630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlimited | 44243 | [44243-unlimited.json](./44243-unlimited.json) |
 | Unlimited Adventures | 2531 | [2531-unlimited-adventures.json](./2531-unlimited-adventures.json) |
 | Unlimited Adventures | 71492 | [71492-unlimited-adventures.json](./71492-unlimited-adventures.json) |
-| Unlimited Ammo Survivor | 392504 | [392504-unlimited-ammo-survivor.json](./392504-unlimited-ammo-survivor.json) |
 | Unlimited Checkers | 71442 | [71442-unlimited-checkers.json](./71442-unlimited-checkers.json) |
 | Unlimited Elevators | 94790 | [94790-unlimited-elevators.json](./94790-unlimited-elevators.json) |
 | Unlimited Escape | 17825 | [17825-unlimited-escape.json](./17825-unlimited-escape.json) |
@@ -3074,7 +3070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Until the Last Plane 1942 | 278347 | [278347-until-the-last-plane-1942.json](./278347-until-the-last-plane-1942.json) |
 | Until the Night | 202734 | [202734-until-the-night.json](./202734-until-the-night.json) |
 | Until Then | 134165 | [134165-until-then.json](./134165-until-then.json) |
-| Until Then: Afterimages | 392987 | [392987-until-then-afterimages.json](./392987-until-then-afterimages.json) |
 | Until Tomorrow | 182022 | [182022-until-tomorrow.json](./182022-until-tomorrow.json) |
 | Until We Die | 127240 | [127240-until-we-die.json](./127240-until-we-die.json) |
 | Until You Fall | 115478 | [115478-until-you-fall.json](./115478-until-you-fall.json) |
@@ -3111,7 +3106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Kirby Game | 245010 | [245010-untitled-kirby-game.json](./245010-untitled-kirby-game.json) |
 | Untitled Lord of the Rings MMO | 131430 | [131430-untitled-lord-of-the-rings-mmo.json](./131430-untitled-lord-of-the-rings-mmo.json) |
 | Untitled Marble Game | 152631 | [152631-untitled-marble-game.json](./152631-untitled-marble-game.json) |
-| Untitled NieR:Automata Project | 391942 | [391942-untitled-nier-automata-project.json](./391942-untitled-nier-automata-project.json) |
 | Untitled One | 202340 | [202340-untitled-one.json](./202340-untitled-one.json) |
 | Untitled Paper Mario Fangame | 266509 | [266509-untitled-paper-mario-fangame.json](./266509-untitled-paper-mario-fangame.json) |
 | Untitled Paper RPG | 138373 | [138373-untitled-paper-rpg.json](./138373-untitled-paper-rpg.json) |
@@ -3587,7 +3581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | URBO | 271173 | [271173-urbo.json](./271173-urbo.json) |
 | Urbo: Dream One | 261661 | [261661-urbo-dream-one.json](./261661-urbo-dream-one.json) |
 | Urchins and Ink | 207609 | [207609-urchins-and-ink.json](./207609-urchins-and-ink.json) |
-| Urcicus | 391836 | [391836-urcicus.json](./391836-urcicus.json) |
 | Urd Monster | 179535 | [179535-urd-monster.json](./179535-urd-monster.json) |
 | URG | 143202 | [143202-urg.json](./143202-urg.json) |
 | Urge | 133065 | [133065-urge.json](./133065-urge.json) |
@@ -3684,7 +3677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Usavich - Game no Jikan | 133333 | [133333-usavich-game-no-jikan.json](./133333-usavich-game-no-jikan.json) |
 | USB-bot | 358302 | [358302-usb-bot.json](./358302-usb-bot.json) |
 | USC: Counterforce | 174930 | [174930-usc-counterforce.json](./174930-usc-counterforce.json) |
-| USCF Chess | 391892 | [391892-uscf-chess.json](./391892-uscf-chess.json) |
 | USCF Chess | 41448 | [41448-uscf-chess.json](./41448-uscf-chess.json) |
 | USD Clicker | 371916 | [371916-usd-clicker.json](./371916-usd-clicker.json) |
 | Use Boxmen | 242825 | [242825-use-boxmen.json](./242825-use-boxmen.json) |
