@@ -8755,6 +8755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Deepening: Eco-Offensive | 155992 | [155992-the-deepening-eco-offensive.json](./155992-the-deepening-eco-offensive.json) |
 | The Deepest | 155809 | [155809-the-deepest.json](./155809-the-deepest.json) |
 | The Deepest House | 75984 | [75984-the-deepest-house.json](./75984-the-deepest-house.json) |
+| The Deepest Shift | 437844 | [437844-the-deepest-shift.json](./437844-the-deepest-shift.json) |
 | The Deepest Sleep | 123703 | [123703-the-deepest-sleep.json](./123703-the-deepest-sleep.json) |
 | The Deepwatch | 341649 | [341649-the-deepwatch.json](./341649-the-deepwatch.json) |
 | The Deepwater Witch | 282518 | [282518-the-deepwater-witch.json](./282518-the-deepwater-witch.json) |
@@ -12725,6 +12726,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last AntLion | 120753 | [120753-the-last-antlion.json](./120753-the-last-antlion.json) |
 | The Last Archwing | 132898 | [132898-the-last-archwing.json](./132898-the-last-archwing.json) |
 | The Last Aura | 120871 | [120871-the-last-aura.json](./120871-the-last-aura.json) |
+| The Last Banner | 437817 | [437817-the-last-banner.json](./437817-the-last-banner.json) |
 | The Last Barbarian | 217745 | [217745-the-last-barbarian.json](./217745-the-last-barbarian.json) |
 | The last Baron's stunt | 89652 | [89652-the-last-barons-stunt.json](./89652-the-last-barons-stunt.json) |
 | The Last Bastion | 188504 | [188504-the-last-bastion.json](./188504-the-last-bastion.json) |
@@ -16560,6 +16562,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Reaper | 327224 | [327224-the-reaper.json](./327224-the-reaper.json) |
 | The Reaper | 63755 | [63755-the-reaper.json](./63755-the-reaper.json) |
 | The Reaper Survivors | 224760 | [224760-the-reaper-survivors.json](./224760-the-reaper-survivors.json) |
+| The Reaper: Links Quartz Chapter 2 | 437824 | [437824-the-reaper-links-quartz-chapter-2.json](./437824-the-reaper-links-quartz-chapter-2.json) |
 | The Reason for Your Smile | 287911 | [287911-the-reason-for-your-smile.json](./287911-the-reason-for-your-smile.json) |
 | The Reason Why Cavemen Painted on Walls | 179571 | [179571-the-reason-why-cavemen-painted-on-walls.json](./179571-the-reason-why-cavemen-painted-on-walls.json) |
 | The Reason Why Raeliana Ended up at the Duke's Mansion | 157357 | [157357-the-reason-why-raeliana-ended-up-at-the-dukes-mansion.json](./157357-the-reason-why-raeliana-ended-up-at-the-dukes-mansion.json) |
