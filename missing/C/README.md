@@ -20522,7 +20522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Culdcept | 138069 | [138069-culdcept.json](./138069-culdcept.json) |
 | Culdcept | 22100 | [22100-culdcept.json](./22100-culdcept.json) |
 | Culdcept | 78415 | [78415-culdcept.json](./78415-culdcept.json) |
-| Culdcept Begins | 388451 | [388451-culdcept-begins.json](./388451-culdcept-begins.json) |
 | Culdcept Expansion | 361753 | [361753-culdcept-expansion.json](./361753-culdcept-expansion.json) |
 | Culdcept Expansion Plus | 45039 | [45039-culdcept-expansion-plus.json](./45039-culdcept-expansion-plus.json) |
 | Culdcept II | 137524 | [137524-culdcept-ii.json](./137524-culdcept-ii.json) |
