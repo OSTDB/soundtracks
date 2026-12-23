@@ -1949,6 +1949,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santa | 322024 | [322024-santa.json](./322024-santa.json) |
 | Santa and Present Chaos | 278992 | [278992-santa-and-present-chaos.json](./278992-santa-and-present-chaos.json) |
 | Santa Arrow Master - Bowmaster | 104690 | [104690-santa-arrow-master-bowmaster.json](./104690-santa-arrow-master-bowmaster.json) |
+| Santa Ate My Friends | 438001 | [438001-santa-ate-my-friends.json](./438001-santa-ate-my-friends.json) |
 | Santa Challenge | 130959 | [130959-santa-challenge.json](./130959-santa-challenge.json) |
 | Santa Christmas Jump: Fun Game | 90292 | [90292-santa-christmas-jump-fun-game.json](./90292-santa-christmas-jump-fun-game.json) |
 | Santa Claus and Christmas: Happy Adventures | 328497 | [328497-santa-claus-and-christmas-happy-adventures.json](./328497-santa-claus-and-christmas-happy-adventures.json) |
@@ -2072,6 +2073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Santas Basement | 245808 | [245808-santas-basement.json](./245808-santas-basement.json) |
 | Santas Christmas Escape VR | 288229 | [288229-santas-christmas-escape-vr.json](./288229-santas-christmas-escape-vr.json) |
 | Santas Little Helper | 363372 | [363372-santas-little-helper.json](./363372-santas-little-helper.json) |
+| Santasfactory | 438000 | [438000-santasfactory.json](./438000-santasfactory.json) |
 | Santastic Santa! | 435813 | [435813-santastic-santa.json](./435813-santastic-santa.json) |
 | Santatlantean | 42047 | [42047-santatlantean.json](./42047-santatlantean.json) |
 | Santego Special Unit | 216343 | [216343-santego-special-unit.json](./216343-santego-special-unit.json) |
@@ -6996,6 +6998,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SGS Taipings | 230923 | [230923-sgs-taipings.json](./230923-sgs-taipings.json) |
 | SGS We The People | 388972 | [388972-sgs-we-the-people.json](./388972-sgs-we-the-people.json) |
 | SGS: Heia Safari | 192520 | [192520-sgs-heia-safari.json](./192520-sgs-heia-safari.json) |
+| Sgt. Cruise | 437949 | [437949-sgt-cruise.json](./437949-sgt-cruise.json) |
 | Sgt. Rock: On the Frontline | 62056 | [62056-sgt-rock-on-the-frontline.json](./62056-sgt-rock-on-the-frontline.json) |
 | Sgt. Saunders' Combat! | 42368 | [42368-sgt-saunders-combat.json](./42368-sgt-saunders-combat.json) |
 | Sgt. Slaughter's Mat Wars | 40951 | [40951-sgt-slaughters-mat-wars.json](./40951-sgt-slaughters-mat-wars.json) |
@@ -10589,6 +10592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siberian Way | 333237 | [333237-siberian-way.json](./333237-siberian-way.json) |
 | Sibijicheon M | 233547 | [233547-sibijicheon-m.json](./233547-sibijicheon-m.json) |
 | Sibling Souls | 343388 | [343388-sibling-souls.json](./343388-sibling-souls.json) |
+| Sibling Steelers: Forge & Family | 437994 | [437994-sibling-steelers-forge-and-family.json](./437994-sibling-steelers-forge-and-family.json) |
 | Siblings | 282607 | [282607-siblings.json](./282607-siblings.json) |
 | Siblings Role-play | 332706 | [332706-siblings-role-play.json](./332706-siblings-role-play.json) |
 | SIC-1 | 216526 | [216526-sic-1.json](./216526-sic-1.json) |
@@ -11470,6 +11474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silverfall: Earth Awakening | 11353 | [11353-silverfall-earth-awakening.json](./11353-silverfall-earth-awakening.json) |
 | Silverfish DX | 102425 | [102425-silverfish-dx.json](./102425-silverfish-dx.json) |
 | SilverFrame | 110100 | [110100-silverframe.json](./110100-silverframe.json) |
+| Silverfrost | 438157 | [438157-silverfrost.json](./438157-silverfrost.json) |
 | Silverglow Academy Magical Tales | 435319 | [435319-silverglow-academy-magical-tales.json](./435319-silverglow-academy-magical-tales.json) |
 | Silverio Ragnarok | 130410 | [130410-silverio-ragnarok.json](./130410-silverio-ragnarok.json) |
 | Silverio Saga Series: Artemis Package | 113205 | [113205-silverio-saga-series-artemis-package.json](./113205-silverio-saga-series-artemis-package.json) |
@@ -12442,6 +12447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sir Whoopass: Immortal Death | 142703 | [142703-sir-whoopass-immortal-death.json](./142703-sir-whoopass-immortal-death.json) |
 | Sir, You Are Being Hunted | 8478 | [8478-sir-you-are-being-hunted.json](./8478-sir-you-are-being-hunted.json) |
 | Sir, You Are Being Hunted: Reinvented Edition | 189832 | [189832-sir-you-are-being-hunted-reinvented-edition.json](./189832-sir-you-are-being-hunted-reinvented-edition.json) |
+| Sir, You See That Dons? | 437952 | [437952-sir-you-see-that-dons.json](./437952-sir-you-see-that-dons.json) |
 | Sir. Ball-Up | 251870 | [251870-sir-ball-up.json](./251870-sir-ball-up.json) |
 | Sir'Haxxx | 385709 | [385709-sirhaxxx.json](./385709-sirhaxxx.json) |
 | Sira | 61626 | [61626-sira.json](./61626-sira.json) |
@@ -14865,6 +14871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sloppy Forgeries | 306740 | [306740-sloppy-forgeries.json](./306740-sloppy-forgeries.json) |
 | Sloppy Goat | 93782 | [93782-sloppy-goat.json](./93782-sloppy-goat.json) |
 | Sloppy Shopping | 183298 | [183298-sloppy-shopping.json](./183298-sloppy-shopping.json) |
+| Slopticus Maximus | 438147 | [438147-slopticus-maximus.json](./438147-slopticus-maximus.json) |
 | Slordax: The Unknown Enemy | 73244 | [73244-slordax-the-unknown-enemy.json](./73244-slordax-the-unknown-enemy.json) |
 | Slot | 240442 | [240442-slot.json](./240442-slot.json) |
 | Slot & Dungeons | 333408 | [333408-slot-and-dungeons.json](./333408-slot-and-dungeons.json) |
@@ -19612,8 +19619,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
 | Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
 | Sort Them Pebbles | 437450 | [437450-sort-them-pebbles.json](./437450-sort-them-pebbles.json) |
+| Sort Them Sheep | 438167 | [438167-sort-them-sheep.json](./438167-sort-them-sheep.json) |
 | Sort Tiles | 364023 | [364023-sort-tiles.json](./364023-sort-tiles.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
+| Sorted in the Stars | 437959 | [437959-sorted-in-the-stars.json](./437959-sorted-in-the-stars.json) |
 | Sorted! | 219586 | [219586-sorted.json](./219586-sorted.json) |
 | Sorter | 388912 | [388912-sorter.json](./388912-sorter.json) |
 | Sorter - Toddler & Baby Educational Learning Games | 89021 | [89021-sorter-toddler-and-baby-educational-learning-games.json](./89021-sorter-toddler-and-baby-educational-learning-games.json) |
@@ -19912,6 +19921,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Stitcher | 270484 | [270484-soul-stitcher.json](./270484-soul-stitcher.json) |
 | Soul Street | 275511 | [275511-soul-street.json](./275511-soul-street.json) |
 | Soul Strike | 297712 | [297712-soul-strike.json](./297712-soul-strike.json) |
+| Soul Sucker: Romance Arcade | 438141 | [438141-soul-sucker-romance-arcade.json](./438141-soul-sucker-romance-arcade.json) |
 | Soul Surfer | 66566 | [66566-soul-surfer.json](./66566-soul-surfer.json) |
 | Soul Surge | 298189 | [298189-soul-surge.json](./298189-soul-surge.json) |
 | Soul Survival | 76390 | [76390-soul-survival.json](./76390-soul-survival.json) |
@@ -23337,6 +23347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spin Time | 228640 | [228640-spin-time.json](./228640-spin-time.json) |
 | Spin to Survive | 386388 | [386388-spin-to-survive.json](./386388-spin-to-survive.json) |
 | Spin To Win | 342480 | [342480-spin-to-win.json](./342480-spin-to-win.json) |
+| Spin Towers | 437996 | [437996-spin-towers.json](./437996-spin-towers.json) |
 | Spin Up | 277638 | [277638-spin-up.json](./277638-spin-up.json) |
 | Spin Wars | 63462 | [63462-spin-wars.json](./63462-spin-wars.json) |
 | Spin-Tyres 2018 Offroad | 96795 | [96795-spin-tyres-2018-offroad.json](./96795-spin-tyres-2018-offroad.json) |
@@ -28525,6 +28536,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stickfight Battle | 197328 | [197328-stickfight-battle.json](./197328-stickfight-battle.json) |
 | Stickfigurez | 259101 | [259101-stickfigurez.json](./259101-stickfigurez.json) |
 | Stickforge | 350801 | [350801-stickforge.json](./350801-stickforge.json) |
+| StickFury | 437956 | [437956-stickfury.json](./437956-stickfury.json) |
 | Stickility | 345101 | [345101-stickility.json](./345101-stickility.json) |
 | Stickin' the Landing | 283355 | [283355-stickin-the-landing.json](./283355-stickin-the-landing.json) |
 | Sticking Around | 217171 | [217171-sticking-around.json](./217171-sticking-around.json) |
